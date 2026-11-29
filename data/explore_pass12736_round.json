@@ -1,0 +1,115 @@
+{
+ "completeness": {
+  "params": 3,
+  "det_over_A3": 0.05570728492601395,
+  "det_formula": 0.05570728492601418,
+  "det_at_B2_2": 0.055702879873243405,
+  "cos3delta": 0.7858825493665277,
+  "scan": [
+   {
+    "delta": 0.18,
+    "mtau_over_mmu": 20.860306655499127,
+    "me_over_mmu": 0.02638742248138811
+   },
+   {
+    "delta": 0.2,
+    "mtau_over_mmu": 18.799163180761884,
+    "me_over_mmu": 0.013385839357220137
+   },
+   {
+    "delta": 0.2222,
+    "mtau_over_mmu": 16.819884553045213,
+    "me_over_mmu": 0.004842320341059493
+   },
+   {
+    "delta": 0.24,
+    "mtau_over_mmu": 15.429785558752128,
+    "me_over_mmu": 0.0013296951721104456
+   },
+   {
+    "delta": 0.2617993877991494,
+    "mtau_over_mmu": 13.928203230275559,
+    "me_over_mmu": 0.0
+   }
+  ],
+  "verdict": "no next-neighbour freedom on a triangle; delta = 2/9 is equivalent to sqrt(m_e m_mu m_tau)/A^3 = -1/2 + cos(2/3)/sqrt2 = 0.05571; the 13.9 -> 16.8 gap is the second-order effect of the same detuning"
+ },
+ "quarks_lattice": {
+  "up_B2": {
+   "median": 3.325513950427765,
+   "lo": 3.322412670634686,
+   "hi": 3.3285734536789864
+  },
+  "up_delta": {
+   "median": 0.0518228297183423,
+   "lo": 0.05154736681073012,
+   "hi": 0.05210023615197014
+  },
+  "up_Q": {
+   "median": 0.8875856584046271,
+   "lo": 0.8870687784391142,
+   "hi": 0.8880955756131642
+  },
+  "down_B2": {
+   "median": 2.493565135106228,
+   "lo": 2.490053262030019,
+   "hi": 2.497076585089696
+  },
+  "down_delta": {
+   "median": 0.09955720133973446,
+   "lo": 0.09919429540782222,
+   "hi": 0.09992293096371999
+  },
+  "down_Q": {
+   "median": 0.7489275225177047,
+   "lo": 0.7483422103383364,
+   "hi": 0.7495127641816159
+  }
+ },
+ "lfv": {
+  "BR_mu3e": {
+   "M=1TeV,theta=0.01": 6.1811775864065055e-09,
+   "M=1TeV,theta=0.1": 6.181177586406505e-07,
+   "M=3TeV,theta=0.01": 7.631083440008031e-11,
+   "M=3TeV,theta=0.1": 7.631083440008032e-09,
+   "M=10TeV,theta=0.01": 6.181177586406505e-13,
+   "M=10TeV,theta=0.1": 6.181177586406505e-11,
+   "M=30TeV,theta=0.01": 7.631083440008028e-15,
+   "M=30TeV,theta=0.1": 7.631083440008031e-13,
+   "M=100TeV,theta=0.01": 6.181177586406505e-17,
+   "M=100TeV,theta=0.1": 6.181177586406505e-15
+  },
+  "limits": {
+   "SINDRUM": 1e-12,
+   "Mu3e_I": 2e-15,
+   "Mu3e_II": 1e-16
+  },
+  "note": "order-of-magnitude contact estimate; with theta ~ 0.1 Mu3e phase II reaches M ~ 30-100 TeV"
+ },
+ "ensemble": {
+  "N": 300000,
+  "eps": 0.01,
+  "p_B2_window": 0.0021666666666666666,
+  "density_B2_at_2": 0.10833333333333332,
+  "p_zero_mode": 0.04969333333333333,
+  "p_zero_given_B2": 0.12307692307692308,
+  "p_joint": 0.0002666666666666667,
+  "verdict": "in a Gaussian Hermitian ensemble B^2 = 2 sits in the bulk (it is the 45-degree cone) and near-zero modes are common, so equipartition plus a near-massless state is not rare at percent level; the rarity is only the 1e-5 precision"
+ },
+ "flux_equals_Q": {
+  "Q_fit": 0.6666665548024,
+  "Q_minus_2_3": -1.1186426662757043e-07,
+  "m_tau_pred": 1776.967045565208,
+  "pull": 0.4116173912002018,
+  "verdict": "one relation (3 delta = Q) plus m_e/m_mu predicts m_tau and returns Q close to 2/3"
+ },
+ "conditional_delta": {
+  "delta_star": 0.22222204709786797,
+  "minus_2_9": -1.7512435424027473e-07,
+  "phases_in_window": 16,
+  "p_delta_given_Q": 1.867993111896264e-05,
+  "p_global": 2.1411869033372e-07,
+  "z_global": 5.055957197262277,
+  "caveat": "2/9 and the 'flux = Q' form were noticed after looking (Brannen 2006; Pass 12734); the phase set and trial count set the number; QED corrections are 1e-3, so a 1e-7 match of pole-mass relations has no known mechanism"
+ }
+}
