@@ -1,0 +1,27 @@
+{
+ "frozen_before_computation": "Pass 12735 pre-registration: simple set = all p/q (q<=10, 0<p<=2q) and p*pi/q (q<=12, 0<=p<=q); statistics = Koide Q (sorted masses) and Brannen delta; tolerance = 1 sigma propagated from PDG mass errors; hit = within tolerance of the simple set. Trios chosen by the rule 'three members of a natural flavour or radial family', not by looking at Q.",
+ "masses_MeV": {
+  "pi0": [134.9768, 0.0005], "pi+": [139.57039, 0.00018], "K+": [493.677, 0.015], "eta": [547.862, 0.017], "etap": [957.78, 0.06],
+  "rho0": [775.26, 0.23], "omega": [782.66, 0.13], "phi": [1019.461, 0.016],
+  "D0": [1864.84, 0.05], "D+": [1869.66, 0.05], "Ds": [1968.35, 0.07], "B+": [5279.41, 0.07], "Bs": [5366.93, 0.10], "Bc": [6274.47, 0.27],
+  "Jpsi": [3096.900, 0.006], "Y1S": [9460.40, 0.10], "Y2S": [10023.26, 0.31], "Y3S": [10355.2, 0.5],
+  "p": [938.27208816, 0.00000029], "Lambda": [1115.683, 0.006], "Xi0": [1314.86, 0.20], "Xi-": [1321.71, 0.07],
+  "Lambdac": [2286.46, 0.14], "Lambdab": [5619.60, 0.17], "Xic+": [2467.71, 0.23], "Xib-": [5797.0, 0.6],
+  "W": [80369.2, 13.3], "Z": [91187.6, 2.1], "H": [125200.0, 110.0], "t": [172800.0, 260.0]
+ },
+ "trios": {
+  "heavy-light pseudoscalars (K+, D+, B+)": ["K+", "D+", "B+"],
+  "quarkonium vectors (phi, J/psi, Y1S)": ["phi", "Jpsi", "Y1S"],
+  "bottomonium radials (Y1S, Y2S, Y3S)": ["Y1S", "Y2S", "Y3S"],
+  "isoscalar pseudoscalars (pi0, eta, eta')": ["pi0", "eta", "etap"],
+  "light vectors (rho, omega, phi)": ["rho0", "omega", "phi"],
+  "octet baryons by strangeness (p, Lambda, Xi0)": ["p", "Lambda", "Xi0"],
+  "Lambda baryons by heavy flavour (Lambda, Lambda_c, Lambda_b)": ["Lambda", "Lambdac", "Lambdab"],
+  "Xi baryons by heavy flavour (Xi-, Xi_c+, Xi_b-)": ["Xi-", "Xic+", "Xib-"],
+  "electroweak bosons (W, Z, H)": ["W", "Z", "H"],
+  "heaviest particles (Z, H, t)": ["Z", "H", "t"],
+  "octet pseudoscalars (pi+, K+, eta)": ["pi+", "K+", "eta"],
+  "b with u, s, c (B+, Bs, Bc)": ["B+", "Bs", "Bc"],
+  "c with u, d, s (D0, D+, Ds)": ["D0", "D+", "Ds"]
+ }
+}
