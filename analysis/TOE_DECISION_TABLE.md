@@ -1,6 +1,6 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12734)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12735)
 
-## Snapshot 2026-11-23 (through Pass 12734)
+## Snapshot 2026-11-23 (through Pass 12735)
 
 | item | status |
 |---|---|
@@ -82,3 +82,6 @@
 | item | status |
 |---|---|
 | Koide as a triangle with flux (12734) | Koide Q = 2/3 (−0.4σ) and flux δ = 2/9 = Q/3 (+0.4σ) predict m_τ = 1776.969 / 1776.967 MeV; look-elsewhere z ≈ 2.3 (Q) / ≈ 4.5 (both, a posteriori); pole masses only (MS-bar Q = 0.6678); neutrino Koide Σ = 59.3 meV (NO) |
+| Blind calibration (12735, pre-registered) | 0/13 natural trios hit a simple number (Q or δ); lepton Koide stays unique |
+| Zero mode (12735) | B² = 2 triangle has a zero mode at δ = π/12; electron = detuning (98% of offset); 2/3 rad is not a Z3 or qutrit phase |
+| Decisive tests (12735) | m_τ at 10 keV (3.9σ if PDG central holds); neutrino Koide: m_ββ 1.3–4.0 meV, JUNO ordering, Σ ≈ 59 meV |

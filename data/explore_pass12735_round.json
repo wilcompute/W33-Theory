@@ -1,0 +1,231 @@
+{
+ "sumino": {
+  "alpha_F_required": 0.014594705041011121,
+  "condition": "alpha_F c = 2 alpha with M_ii^2 proportional to m_i",
+  "limits_GeV": {
+   "MACS": 962.5752287006334,
+   "MACE_goal": 5272.24166055031,
+   "LEP_contact": 1812.128205792157
+  },
+  "M_ee_over_M_tautau": 0.01695800832197887,
+  "M_tautau_min_if_M_ee_at_LEP_GeV": 106859.73089442943,
+  "note": "leptonic data allow TeV-scale family bosons; Sumino's 1e2-1e3 TeV comes from quark-sector (K-Kbar) limits; no link to mu0 ~ 1e10 GeV"
+ },
+ "blind": {
+  "rows": {
+   "heavy-light pseudoscalars (K+, D+, B+)": {
+    "Q": 0.400635280083168,
+    "sigma_Q": 1.6359758543111984e-06,
+    "dist_Q": 0.0006352800831679883,
+    "hit_Q": false,
+    "p_chance_Q": 9.815855125867191e-05,
+    "delta": 0.42775439894533707,
+    "sigma_delta": 1.4582985489216454e-05,
+    "dist_delta": 0.0008170296260914811,
+    "hit_delta": false,
+    "p_chance_delta": 0.0014582985489216454
+   },
+   "quarkonium vectors (phi, J/psi, Y1S)": {
+    "Q": 0.3973638435207568,
+    "sigma_Q": 9.42078410578659e-07,
+    "dist_Q": 0.0026361564792432013,
+    "hit_Q": false,
+    "p_chance_Q": 5.652470463471954e-05,
+    "delta": 0.3667735766147004,
+    "sigma_delta": 4.3348731855343145e-06,
+    "dist_delta": 0.008226423385299608,
+    "hit_delta": false,
+    "p_chance_delta": 0.0005201847822641178
+   },
+   "bottomonium radials (Y1S, Y2S, Y3S)": {
+    "Q": 0.3334489898746124,
+    "sigma_Q": 1.1485802042123407e-07,
+    "dist_Q": 0.00011565654127909664,
+    "hit_Q": false,
+    "p_chance_Q": 8.040061429486385e-06,
+    "delta": 0.6774208813372778,
+    "sigma_delta": 0.0005527762859850018,
+    "dist_delta": 0.010754214670611217,
+    "hit_delta": false,
+    "p_chance_delta": 0.04422210287880014
+   },
+   "isoscalar pseudoscalars (pi0, eta, eta')": {
+    "Q": 0.3769491706211341,
+    "sigma_Q": 2.722328349535604e-06,
+    "dist_Q": 0.0019491706211340887,
+    "hit_Q": false,
+    "p_chance_Q": 0.00019056298446749228,
+    "delta": 0.6497722359116872,
+    "sigma_delta": 4.078964297392968e-05,
+    "dist_delta": 0.016894430754979428,
+    "hit_delta": false,
+    "p_chance_delta": 0.004078964297392968
+   },
+   "light vectors (rho, omega, phi)": {
+    "Q": 0.33473313753571293,
+    "sigma_Q": 1.8496726319991228e-06,
+    "dist_Q": 0.0013998042023796176,
+    "hit_Q": false,
+    "p_chance_Q": 0.00012947708423993859,
+    "delta": 0.028557211589481827,
+    "sigma_delta": 0.0010120373190959492,
+    "dist_delta": 0.028557211589481827,
+    "hit_delta": false,
+    "p_chance_delta": 0.04048149276383797
+   },
+   "octet baryons by strangeness (p, Lambda, Xi0)": {
+    "Q": 0.33490890000475426,
+    "sigma_Q": 1.4652936427732507e-06,
+    "dist_Q": 0.001575566671420947,
+    "hit_Q": false,
+    "p_chance_Q": 0.00010257055499412755,
+    "delta": 0.5145186552859687,
+    "sigma_delta": 0.00027880974349014936,
+    "dist_delta": 0.009080120312330076,
+    "hit_delta": false,
+    "p_chance_delta": 0.02509287691411344
+   },
+   "Lambda baryons by heavy flavour (Lambda, Lambda_c, Lambda_b)": {
+    "Q": 0.369848771217346,
+    "sigma_Q": 2.0035731537978852e-06,
+    "dist_Q": 0.005151228782654005,
+    "hit_Q": false,
+    "p_chance_Q": 0.00014025012076585196,
+    "delta": 0.3485463516907082,
+    "sigma_delta": 4.086604723057674e-05,
+    "dist_delta": 0.0005194987081577063,
+    "hit_delta": false,
+    "p_chance_delta": 0.005312586139974976
+   },
+   "Xi baryons by heavy flavour (Xi-, Xi_c+, Xi_b-)": {
+    "Q": 0.3645176516840492,
+    "sigma_Q": 5.617788868702402e-06,
+    "dist_Q": 0.010482348315950796,
+    "hit_Q": false,
+    "p_chance_Q": 0.0003932452208091681,
+    "delta": 0.3351479841133506,
+    "sigma_delta": 7.674685231611385e-05,
+    "dist_delta": 0.0018146507800173017,
+    "hit_delta": false,
+    "p_chance_delta": 0.009209622277933661
+   },
+   "electroweak bosons (W, Z, H)": {
+    "Q": 0.3363478974891151,
+    "sigma_Q": 1.347739060753136e-05,
+    "dist_Q": 0.0030145641557817737,
+    "hit_Q": false,
+    "p_chance_Q": 0.0009434173425271952,
+    "delta": 0.2561453612528349,
+    "sigma_delta": 0.0006777202041907176,
+    "dist_delta": 0.005654026546314528,
+    "hit_delta": false,
+    "p_chance_delta": 0.07454922246097895
+   },
+   "heaviest particles (Z, H, t)": {
+    "Q": 0.3389797094722743,
+    "sigma_Q": 2.8729420556169627e-05,
+    "dist_Q": 0.005646376138940978,
+    "hit_Q": false,
+    "p_chance_Q": 0.002011059438931874,
+    "delta": 0.47290904186323574,
+    "sigma_delta": 0.002133370068503616,
+    "dist_delta": 0.024110091350408147,
+    "hit_delta": false,
+    "p_chance_delta": 0.23467070753539773
+   },
+   "octet pseudoscalars (pi+, K+, eta)": {
+    "Q": 0.35799094811893223,
+    "sigma_Q": 7.13008406109468e-07,
+    "dist_Q": 0.01700905188106777,
+    "hit_Q": false,
+    "p_chance_Q": 4.991058842766276e-05,
+    "delta": 0.9539573340794596,
+    "sigma_delta": 3.860343067044812e-05,
+    "dist_delta": 0.011479538002521661,
+    "hit_delta": false,
+    "p_chance_delta": 0.003474308760340331
+   },
+   "b with u, s, c (B+, Bs, Bc)": {
+    "Q": 0.3338510367693258,
+    "sigma_Q": 2.813137943180156e-07,
+    "dist_Q": 0.0005177034359925003,
+    "hit_Q": false,
+    "p_chance_Q": 1.969196560226109e-05,
+    "delta": 0.08289026374330716,
+    "sigma_delta": 0.00011903057728227723,
+    "dist_delta": 0.017109736256692848,
+    "hit_delta": false,
+    "p_chance_delta": 0.007141834636936633
+   },
+   "c with u, d, s (D0, D+, Ds)": {
+    "Q": 0.33338536217207443,
+    "sigma_Q": 7.976721967749691e-08,
+    "dist_Q": 5.202883874111386e-05,
+    "hit_Q": false,
+    "p_chance_Q": 5.5837053774247836e-06,
+    "delta": 0.04181505690341459,
+    "sigma_delta": 0.0006136950267583261,
+    "dist_delta": 0.04181505690341459,
+    "hit_delta": false,
+    "p_chance_delta": 0.024547801070333043
+   }
+  },
+  "hits_Q": 0,
+  "expected_Q": 0.004148492323465874,
+  "hits_delta": 0,
+  "expected_delta": 0.4747600030672256,
+  "n": 13,
+  "best_precision_trio": "c with u, d, s (D0, D+, Ds)"
+ },
+ "zero_mode": {
+  "delta_zero_mode": 0.2617993877991494,
+  "total_flux_zero": 0.7853981633974483,
+  "lepton_delta": 0.2222247619040257,
+  "offset": 0.0395746258951237,
+  "sqrt_me_over_A": 0.040350441582763005,
+  "linearised_ratio": 0.9807730558277032,
+  "ratios_at_zero_mode": {
+   "mtau_over_mmu": 13.928203230275559
+  },
+  "ratios_obs": {
+   "mtau_over_mmu": 16.817691844978253
+  },
+  "Z3_flux": 2.0943951023931953,
+  "qutrit_T_phase": 0.6981317007977318,
+  "lepton_total_flux": 0.6666742857120771,
+  "verdict": "3 delta = 2/3 rad is neither a Z3 flux (2 pi/3) nor a qutrit-T phase (2 pi/9): it misses each by a factor pi; the natural special point of the B^2 = 2 triangle is the zero mode at total flux pi/4, and the electron is the small detuning from it"
+ },
+ "neutrino_tests": {
+  "m": [
+   0.000363,
+   0.008668,
+   0.05029
+  ],
+  "m_bb_range": [
+   0.0012501276260000005,
+   0.00395493703
+  ],
+  "experiments": {
+   "JUNO ordering (3 sigma ~2031-32)": "kills it if inverted ordering",
+   "LEGEND-1000 (m_bb 9-21 meV)": "a signal kills it (prediction 1.3-4.0 meV)",
+   "nEXO (m_bb 4.7-20 meV)": "a signal kills it",
+   "Project 8 (m_beta 40 meV goal)": "cannot reach 8.85 meV",
+   "cosmology (DESI + CMB, sigma ~ 15-20 meV by ~2030)": "kills it if sum < 58.9 meV at high significance or sum > ~0.1 eV"
+  }
+ },
+ "rivero_inverse": {
+  "K_inv_MZ": 0.6676325910898829,
+  "minus_2_3": 0.0009659244232163022,
+  "note": "dominated by m_d (10% error); not a precision relation"
+ },
+ "tau_precision": {
+  "offset_MeV": -0.03899999999998727,
+  "pull_by_sigma": {
+   "0.09": 0.43333333333319185,
+   "0.05": 0.7799999999997453,
+   "0.02": 1.9499999999993634,
+   "0.01": 3.8999999999987267,
+   "0.005": 7.799999999997453
+  }
+ }
+}
