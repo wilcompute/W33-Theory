@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "spin": {
+    "clifford_masks": [
+      1,
+      16,
+      51,
+      87,
+      125,
+      159,
+      185,
+      219,
+      245
+    ],
+    "clifford_checks": 81,
+    "unitary_trace_residual": 3.552713678800501e-15,
+    "projected_pair_variance": 0.025,
+    "projected_rotor_gap_over_kappa": 9,
+    "second_order_exchange_coefficient_over_t2_over_g": 8
+  },
+  "mesh": {
+    "boundary_modes": 6,
+    "affine_modes": 4,
+    "extra_bubbles": 2,
+    "target_shift": 0.15,
+    "rows": [
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "schur_residual": 2.7755575615628914e-17,
+        "minimum_cholesky_pivot": 0.3872983346207417
+      },
+      {
+        "x": [
+          0.2,
+          0.1,
+          0
+        ],
+        "schur_residual": 6.938893903907228e-17,
+        "minimum_cholesky_pivot": 0.4070971262185951
+      },
+      {
+        "x": [
+          0.15,
+          -0.1,
+          0.2
+        ],
+        "schur_residual": 1.3877787807814457e-16,
+        "minimum_cholesky_pivot": 0.42879038545346
+      },
+      {
+        "x": [
+          -0.2,
+          0.1,
+          0.15
+        ],
+        "schur_residual": 1.6653345369377348e-16,
+        "minimum_cholesky_pivot": 0.4429291697058725
+      }
+    ]
+  },
+  "vacuum": {
+    "gens": [
+      3,
+      17,
+      65
+    ],
+    "root_sector_counts": [
+      16,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "nontrivial_absolute_pairing_counts": [
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    ],
+    "sharp_cusp_ratio": 4,
+    "previous_b2_f1_anti_unstable": true,
+    "best": {
+      "f": 1,
+      "b": 5,
+      "b0": 50,
+      "x": 59,
+      "y": 51,
+      "cost": 1904,
+      "P": 0.5,
+      "Q": 0.5,
+      "cusp_margin": 1
+    }
+  }
+}
