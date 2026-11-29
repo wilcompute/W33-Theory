@@ -1,0 +1,338 @@
+{
+  "status": "PASS",
+  "gauge": {
+    "A2_roots": [
+      0,
+      2
+    ],
+    "centralizer_roots": 72,
+    "A2_weight_counts": {
+      "2,-1": 1,
+      "1,1": 1,
+      "-1,2": 1,
+      "-2,1": 1,
+      "-1,-1": 1,
+      "1,-2": 1,
+      "1,0": 27,
+      "0,1": 27,
+      "-1,1": 27,
+      "-1,0": 27,
+      "0,-1": 27,
+      "1,-1": 27,
+      "0,0": 72
+    },
+    "Z3_algebra_dims": [
+      86,
+      81,
+      81
+    ],
+    "root_bracket_counts": [
+      [
+        1452,
+        1458,
+        1458
+      ],
+      [
+        1458,
+        1620,
+        1458
+      ],
+      [
+        1458,
+        1458,
+        1620
+      ]
+    ],
+    "family_cubic_moments": [
+      0,
+      27,
+      -27
+    ],
+    "SM27": [
+      [
+        "Q",
+        6,
+        1,
+        1,
+        1
+      ],
+      [
+        "uc",
+        3,
+        -4,
+        -1,
+        0
+      ],
+      [
+        "dc",
+        3,
+        2,
+        -1,
+        0
+      ],
+      [
+        "L",
+        2,
+        -3,
+        0,
+        1
+      ],
+      [
+        "ec",
+        1,
+        6,
+        0,
+        0
+      ],
+      [
+        "nc",
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "D",
+        3,
+        -2,
+        1,
+        0
+      ],
+      [
+        "Dc",
+        3,
+        2,
+        -1,
+        0
+      ],
+      [
+        "Hu",
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        "Hd",
+        2,
+        -3,
+        0,
+        1
+      ],
+      [
+        "S",
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "SM_anomalies": {
+      "Y": 0,
+      "Y3": 0,
+      "SU3cub": 0,
+      "SU3sqY": 0,
+      "SU2sqY": 0,
+      "SU2doublets": 6
+    }
+  },
+  "rotor": {
+    "rows": [
+      {
+        "t": 0,
+        "u": 1,
+        "common_metric": 7.999999999199989,
+        "opposite_metric": 7.999999999199989,
+        "idempotence_residual": 0
+      },
+      {
+        "t": 0,
+        "u": 0,
+        "common_metric": 7.999999999199989,
+        "opposite_metric": 7.999999999199989,
+        "idempotence_residual": 0
+      },
+      {
+        "t": 0,
+        "u": -1,
+        "common_metric": 7.999999999199989,
+        "opposite_metric": 7.999999999199989,
+        "idempotence_residual": 0
+      },
+      {
+        "t": 0.25,
+        "u": 1,
+        "common_metric": 7.529411763952949,
+        "opposite_metric": 7.086505189678788,
+        "idempotence_residual": 0
+      },
+      {
+        "t": 0.25,
+        "u": 0,
+        "common_metric": 8.466926069086798,
+        "opposite_metric": 7.500973710053673,
+        "idempotence_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 0.25,
+        "u": -1,
+        "common_metric": 9.6711111098689,
+        "opposite_metric": 7.999999999199989,
+        "idempotence_residual": 0
+      },
+      {
+        "t": 0.5,
+        "u": 1,
+        "common_metric": 6.399999999359994,
+        "opposite_metric": 5.119999999631357,
+        "idempotence_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 0.5,
+        "u": 0,
+        "common_metric": 9.411764704498289,
+        "opposite_metric": 6.059714999227842,
+        "idempotence_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 0.5,
+        "u": -1,
+        "common_metric": 17.7777777728395,
+        "opposite_metric": 7.999999999199989,
+        "idempotence_residual": 0
+      },
+      {
+        "t": 0.9,
+        "u": 1,
+        "common_metric": 4.419889502320441,
+        "opposite_metric": 2.441927901906343,
+        "idempotence_residual": 5.551115123125783e-17
+      },
+      {
+        "t": 0.9,
+        "u": 0,
+        "common_metric": 8.74343336582064,
+        "opposite_metric": 2.9646260672267157,
+        "idempotence_residual": 2.220446049250313e-16
+      },
+      {
+        "t": 0.9,
+        "u": -1,
+        "common_metric": 401.10802960091314,
+        "opposite_metric": 7.999999999199986,
+        "idempotence_residual": 4.440892098500626e-16
+      },
+      {
+        "t": 1.1,
+        "u": 1,
+        "common_metric": 3.6199095019004512,
+        "opposite_metric": 1.6379681004395041,
+        "idempotence_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 1.1,
+        "u": 0,
+        "common_metric": 7.1750334793618995,
+        "opposite_metric": 1.8333941162232457,
+        "idempotence_residual": 1.1102230246251565e-16
+      },
+      {
+        "t": 1.1,
+        "u": -1,
+        "common_metric": 400.9070250383982,
+        "opposite_metric": 2.975470075518915e-28,
+        "idempotence_residual": 3.1086244689504383e-15
+      }
+    ],
+    "aligned_common": "8/(1+t²)",
+    "aligned_opposite": "8/(1+t²)^2",
+    "antiparallel_common": "4/(1-t)^2+4/(1+t)^2"
+  },
+  "potts": {
+    "q": 234,
+    "kinetic_gap": 0.5426275531630841,
+    "rows": [
+      {
+        "J": 0.01,
+        "ground_energy": -0.00004312950367798292,
+        "equal_probability": 0.004352758973097058
+      },
+      {
+        "J": 0.1,
+        "ground_energy": -0.00047035176163061105,
+        "equal_probability": 0.0051765752932331705
+      },
+      {
+        "J": 0.25,
+        "ground_energy": -0.0013845663716546708,
+        "equal_probability": 0.007174640885542088
+      },
+      {
+        "J": 0.5,
+        "ground_energy": -0.003925495685812845,
+        "equal_probability": 0.014380056120324055
+      },
+      {
+        "J": 1,
+        "ground_energy": -0.037017653669042694,
+        "equal_probability": 0.25611779393137224
+      },
+      {
+        "J": 2,
+        "ground_energy": -0.9214290306560087,
+        "equal_probability": 0.9941500197522619
+      },
+      {
+        "J": 4,
+        "ground_energy": -2.9177050431760936,
+        "equal_probability": 0.9994088268652258
+      },
+      {
+        "J": 8,
+        "ground_energy": -6.9167059640932855,
+        "equal_probability": 0.9998944873913881
+      }
+    ],
+    "scope": "Independent rank-one selector spin model, not derivation of spatial gauge-coupled dynamics."
+  },
+  "elasticity": {
+    "boundary_components": 36,
+    "affine_components": 12,
+    "rank_upper": 24,
+    "reference_rank": 30,
+    "rows": [
+      {
+        "x": [
+          0.1,
+          0.2,
+          0
+        ],
+        "rank_mod1009": 24
+      },
+      {
+        "x": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "rank_mod1009": 24
+      },
+      {
+        "x": [
+          0.2,
+          -0.1,
+          0.3
+        ],
+        "rank_mod1009": 24
+      },
+      {
+        "x": [
+          0.1,
+          0,
+          0
+        ],
+        "rank_mod1009": 24
+      }
+    ]
+  }
+}
