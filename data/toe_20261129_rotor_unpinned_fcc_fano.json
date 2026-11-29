@@ -1,0 +1,468 @@
+{
+  "status": "PASS",
+  "rotor": {
+    "cutoff": 24,
+    "rows": [
+      {
+        "J": 0,
+        "ground_lower": -4.0389678347315804e-28,
+        "ground_upper": -4.0389678347315804e-28,
+        "cutoff12": -4.0389678347315804e-28,
+        "gap_lower_minmax": 9,
+        "vector_first_order": 9
+      },
+      {
+        "J": 0.1,
+        "ground_lower": -0.00005555549982867769,
+        "ground_upper": -0.00005555549982867769,
+        "cutoff12": -0.00005555549982867769,
+        "gap_lower_minmax": 8.90005555549983,
+        "vector_first_order": 8.99
+      },
+      {
+        "J": 0.5,
+        "ground_lower": -0.0013888540617715043,
+        "ground_upper": -0.0013888540617715043,
+        "cutoff12": -0.0013888540617715043,
+        "gap_lower_minmax": 8.501388854061771,
+        "vector_first_order": 8.95
+      },
+      {
+        "J": 1,
+        "ground_lower": -0.005554998430704576,
+        "ground_upper": -0.005554998430704576,
+        "cutoff12": -0.005554998430704576,
+        "gap_lower_minmax": 8.005554998430705,
+        "vector_first_order": 8.9
+      },
+      {
+        "J": 2,
+        "ground_lower": -0.02221331519325359,
+        "ground_upper": -0.02221331519325359,
+        "cutoff12": -0.02221331519325359,
+        "gap_lower_minmax": 7.0222133151932535,
+        "vector_first_order": 8.8
+      },
+      {
+        "J": 4,
+        "ground_lower": -0.08874682010570906,
+        "ground_upper": -0.08874682010570906,
+        "cutoff12": -0.08874682010570906,
+        "gap_lower_minmax": 5.088746820105709,
+        "vector_first_order": 8.6
+      },
+      {
+        "J": 8,
+        "ground_lower": -0.3533102728969878,
+        "ground_upper": -0.3533102728969878,
+        "cutoff12": -0.3533102728969878,
+        "gap_lower_minmax": 1.3533102728969877,
+        "vector_first_order": 8.2
+      },
+      {
+        "J": 16,
+        "ground_lower": -1.3879435290914333,
+        "ground_upper": -1.3879435290914333,
+        "cutoff12": -1.3879435290914333,
+        "gap_lower_minmax": 0,
+        "vector_first_order": 7.4
+      },
+      {
+        "J": 32,
+        "ground_lower": -5.220905876983338,
+        "ground_upper": -5.220905876983338,
+        "cutoff12": -5.220905876983338,
+        "gap_lower_minmax": 0,
+        "vector_first_order": 5.8
+      },
+      {
+        "J": 64,
+        "ground_lower": -17.78196021234504,
+        "ground_upper": -17.78196021234504,
+        "cutoff12": -17.78196021234504,
+        "gap_lower_minmax": 0,
+        "vector_first_order": 2.5999999999999996
+      }
+    ],
+    "small_J_ground_coefficient": -0.005555555555555556,
+    "one_particle_hopping_coefficient": 0.1,
+    "scope": "Two-rotor invariant singlet Jacobi problem, uniform small-J phase by product-state perturbation theorem."
+  },
+  "selectors": {
+    "selectors": 234,
+    "norm_classes": [
+      117,
+      117
+    ],
+    "span_hist": [
+      {
+        "234": 1
+      },
+      {
+        "72": 130,
+        "81": 234
+      },
+      {
+        "18": 520,
+        "24": 5265,
+        "27": 3120,
+        "30": 2106
+      }
+    ],
+    "holonomy_pair_ground_hist": {
+      "18": 24960,
+      "24": 252720,
+      "27": 149760,
+      "30": 101088,
+      "72": 1040,
+      "81": 1872,
+      "234": 1
+    },
+    "total_ground_dimension": 13817466,
+    "scope": "Unpinned flat-sector degeneracy; symmetry equalizes trivial-holonomy selector energies; finite-volume tunneling not thermodynamic order."
+  },
+  "fcc": {
+    "boundary_vertices": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "triangular_terms": 32,
+    "nonaffine_modes": 8,
+    "polynomial_basis_rank": 12,
+    "rows": [
+      {
+        "x": [
+          0.1,
+          0.2,
+          0
+        ],
+        "exact_rank_mod1009": 8,
+        "max_difference": 0.10685611410404205
+      },
+      {
+        "x": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "exact_rank_mod1009": 8,
+        "max_difference": 0.19753470634148873
+      },
+      {
+        "x": [
+          0.2,
+          -0.1,
+          0.3
+        ],
+        "exact_rank_mod1009": 8,
+        "max_difference": 0.19753470634148873
+      },
+      {
+        "x": [
+          0.1,
+          0,
+          0
+        ],
+        "exact_rank_mod1009": 8,
+        "max_difference": 0.03238632084452675
+      }
+    ]
+  },
+  "fano": {
+    "supportPairs": [
+      [
+        85,
+        170
+      ],
+      [
+        153,
+        102
+      ],
+      [
+        51,
+        204
+      ],
+      [
+        240,
+        15
+      ],
+      [
+        165,
+        90
+      ],
+      [
+        105,
+        150
+      ],
+      [
+        195,
+        60
+      ]
+    ],
+    "root_sum_counts": [
+      [
+        0,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      [
+        128,
+        128,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      [
+        128,
+        256,
+        128,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      [
+        128,
+        256,
+        256,
+        128,
+        256,
+        256,
+        256,
+        256
+      ],
+      [
+        128,
+        256,
+        256,
+        256,
+        128,
+        256,
+        256,
+        256
+      ],
+      [
+        128,
+        256,
+        256,
+        256,
+        256,
+        128,
+        256,
+        256
+      ],
+      [
+        128,
+        256,
+        256,
+        256,
+        256,
+        256,
+        128,
+        256
+      ],
+      [
+        128,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        128
+      ]
+    ],
+    "opposite_root_counts": [
+      [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ]
+    ],
+    "Fano_lines": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        3,
+        5,
+        6
+      ]
+    ],
+    "subalgebra_dimensions": {
+      "fixed": 24,
+      "one_sector": 56,
+      "line": 120,
+      "full": 248
+    }
+  }
+}
