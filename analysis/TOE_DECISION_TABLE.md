@@ -1,6 +1,6 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12733)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12734)
 
-## Snapshot 2026-11-23 (through Pass 12733)
+## Snapshot 2026-11-23 (through Pass 12734)
 
 | item | status |
 |---|---|
@@ -76,3 +76,9 @@
 | analog crossbars | not cheaper per operation than binary |
 | attention | ternary matches full precision with 50% zeros; binary fails |
 | flash / ECC | +61% bits per cell, at the cost of ~6 dB SNR and extra reads |
+
+## Lepton triangle (new track)
+
+| item | status |
+|---|---|
+| Koide as a triangle with flux (12734) | Koide Q = 2/3 (−0.4σ) and flux δ = 2/9 = Q/3 (+0.4σ) predict m_τ = 1776.969 / 1776.967 MeV; look-elsewhere z ≈ 2.3 (Q) / ≈ 4.5 (both, a posteriori); pole masses only (MS-bar Q = 0.6678); neutrino Koide Σ = 59.3 meV (NO) |

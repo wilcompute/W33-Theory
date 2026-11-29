@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "gluing_cases": [
+    {
+      "half_path_length": 2,
+      "transverse_cycle_lengths": [],
+      "sites": 8,
+      "epsilon": 0.001,
+      "delta": 0.1,
+      "normalized_off_diagonal": 78.04076181208288,
+      "normalized_negative_eigenvalue": -77.04076181208288,
+      "minimum_uniform_log_weight_change": 2.17861563876139
+    },
+    {
+      "half_path_length": 2,
+      "transverse_cycle_lengths": [],
+      "sites": 8,
+      "epsilon": 0.09,
+      "delta": 0.1,
+      "normalized_off_diagonal": 1.085750522354941,
+      "normalized_negative_eigenvalue": -0.08575052235494111,
+      "minimum_uniform_log_weight_change": 0.041135736766622966
+    },
+    {
+      "half_path_length": 2,
+      "transverse_cycle_lengths": [],
+      "sites": 8,
+      "epsilon": 0.1,
+      "delta": 1.0,
+      "normalized_off_diagonal": 2.950041141394336,
+      "normalized_negative_eigenvalue": -1.950041141394336,
+      "minimum_uniform_log_weight_change": 0.5409095582449244
+    },
+    {
+      "half_path_length": 3,
+      "transverse_cycle_lengths": [
+        5
+      ],
+      "sites": 60,
+      "epsilon": 0.001,
+      "delta": 0.1,
+      "normalized_off_diagonal": 60.90353624917024,
+      "normalized_negative_eigenvalue": -59.90353624917024,
+      "minimum_uniform_log_weight_change": 2.054645619759448
+    },
+    {
+      "half_path_length": 3,
+      "transverse_cycle_lengths": [
+        5
+      ],
+      "sites": 60,
+      "epsilon": 0.09,
+      "delta": 0.1,
+      "normalized_off_diagonal": 1.06483711358192,
+      "normalized_negative_eigenvalue": -0.06483711358191999,
+      "minimum_uniform_log_weight_change": 0.031410921235303924
+    },
+    {
+      "half_path_length": 3,
+      "transverse_cycle_lengths": [
+        5
+      ],
+      "sites": 60,
+      "epsilon": 0.1,
+      "delta": 1.0,
+      "normalized_off_diagonal": 1.8281909202307034,
+      "normalized_negative_eigenvalue": -0.8281909202307034,
+      "minimum_uniform_log_weight_change": 0.3016634548587961
+    },
+    {
+      "half_path_length": 4,
+      "transverse_cycle_lengths": [
+        5,
+        6
+      ],
+      "sites": 480,
+      "epsilon": 0.001,
+      "delta": 0.1,
+      "normalized_off_diagonal": 45.80981016215734,
+      "normalized_negative_eigenvalue": -44.80981016215734,
+      "minimum_uniform_log_weight_change": 1.9122491319319055
+    },
+    {
+      "half_path_length": 4,
+      "transverse_cycle_lengths": [
+        5,
+        6
+      ],
+      "sites": 480,
+      "epsilon": 0.09,
+      "delta": 0.1,
+      "normalized_off_diagonal": 1.0455373752567076,
+      "normalized_negative_eigenvalue": -0.045537375256707736,
+      "minimum_uniform_log_weight_change": 0.022265493969418796
+    },
+    {
+      "half_path_length": 4,
+      "transverse_cycle_lengths": [
+        5,
+        6
+      ],
+      "sites": 480,
+      "epsilon": 0.1,
+      "delta": 1.0,
+      "normalized_off_diagonal": 1.3828152267271467,
+      "normalized_negative_eigenvalue": -0.3828152267271467,
+      "minimum_uniform_log_weight_change": 0.1620607202613734
+    },
+    {
+      "half_path_length": 3,
+      "transverse_cycle_lengths": [
+        5,
+        5,
+        5
+      ],
+      "sites": 1500,
+      "epsilon": 0.001,
+      "delta": 0.1,
+      "normalized_off_diagonal": 61.19060932482033,
+      "normalized_negative_eigenvalue": -60.19060932482033,
+      "minimum_uniform_log_weight_change": 2.056996867669947
+    },
+    {
+      "half_path_length": 3,
+      "transverse_cycle_lengths": [
+        5,
+        5,
+        5
+      ],
+      "sites": 1500,
+      "epsilon": 0.09,
+      "delta": 0.1,
+      "normalized_off_diagonal": 1.0652915802166518,
+      "normalized_negative_eigenvalue": -0.06529158021665181,
+      "minimum_uniform_log_weight_change": 0.03162427296515505
+    },
+    {
+      "half_path_length": 3,
+      "transverse_cycle_lengths": [
+        5,
+        5,
+        5
+      ],
+      "sites": 1500,
+      "epsilon": 0.1,
+      "delta": 1.0,
+      "normalized_off_diagonal": 1.8599342127417913,
+      "normalized_negative_eigenvalue": -0.8599342127417913,
+      "minimum_uniform_log_weight_change": 0.310270558802967
+    }
+  ],
+  "scope": "Reflection across four interfaces, two path matchings, simple equal-degree flat tori."
+}

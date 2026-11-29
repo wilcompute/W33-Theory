@@ -1,0 +1,202 @@
+{
+ "precision": {
+  "rows": {
+   "PDG 2024": {
+    "m_tau": 1776.93,
+    "sigma": 0.09,
+    "Q": 0.6666644634145,
+    "Q_minus_2_3": -2.2032521665993343e-06,
+    "sigma_Q": 5.080957810932318e-06,
+    "pull": -0.43362929758219226,
+    "m_tau_minus_koide": -0.03902708301416169
+   },
+   "Belle II 2023": {
+    "m_tau": 1777.09,
+    "sigma": 0.14,
+    "Q": 0.6666734958050056,
+    "Q_minus_2_3": 6.8291383389373905e-06,
+    "sigma_Q": 7.902971276563253e-06,
+    "pull": 0.8641228849191974,
+    "m_tau_minus_koide": 0.12097291698569279
+   },
+   "BESIII 2014": {
+    "m_tau": 1776.91,
+    "sigma": 0.17,
+    "Q": 0.6666633343061495,
+    "Q_minus_2_3": -3.3323605170831883e-06,
+    "sigma_Q": 9.597477239831065e-06,
+    "pull": -0.347212130209943,
+    "m_tau_minus_koide": -0.0590270830141435
+   }
+  },
+  "m_tau_koide": 1776.9690270830142,
+  "future": "BESIII aims at 0.05 MeV; STCF ~0.005 MeV (1e-5 of Koide's precision scale)"
+ },
+ "triangle": {
+  "A_sqrtMeV": 17.71583847806219,
+  "B": 1.414208888561729,
+  "B2": 1.9999867804870008,
+  "delta": 0.2222247619040257,
+  "sigma_delta": 6.260699313698215e-06,
+  "delta_minus_2_9": 2.5396818034983948e-06,
+  "pull_2_9": 0.4056546523391804,
+  "flux_3delta": 0.6666742857120771,
+  "scale_MeV": 313.8509329807888,
+  "mp_over_3": 312.75736333333333,
+  "scale_ratio": 1.003496543249375,
+  "equipartition": "tr(onsite^2) = 3 A^2, tr(hop^2) = (3/2) A^2 B^2: equal iff B^2 = 2 iff Q = 2/3",
+  "reconstructed_masses": [
+   0.5109989500000002,
+   105.65837549999995,
+   1776.9300000000007
+  ]
+ },
+ "look_elsewhere": {
+  "tolerance": 5.080957810932318e-06,
+  "simple_rationals": 32,
+  "p_local_Q1": 0.000355,
+  "p_any_formula": 0.00131,
+  "trials": {
+   "formulas": 4,
+   "triplets": 5,
+   "extra_numbers": 3
+  },
+  "n_effective": 8.75,
+  "p_global": 0.01140448466656685,
+  "z_local": 3.385688221505635,
+  "z_global": 2.2766193001804425,
+  "obs_formulas": {
+   "Q_half": 0.4780342899797032,
+   "Q_1": 0.6666644634145,
+   "Q_2": 0.893566739033976,
+   "Q_inv": 0.851449203972965
+  }
+ },
+ "radiative": {
+  "rows": {
+   "1777": {
+    "Q": 0.6678236380804258,
+    "dQ": 0.001159174665925744
+   },
+   "9.119e+04": {
+    "Q": 0.6678398990824664,
+    "dQ": 0.0011754356679664069
+   },
+   "1e+06": {
+    "Q": 0.6678500128951761,
+    "dQ": 0.0011855494806760625
+   }
+  },
+  "Q_pole": 0.6666644634145,
+  "Q_msbar_MZ_alpha0": 0.6678398990824664,
+  "Q_msbar_MZ_alphaMZ": 0.6679153621230575,
+  "ratio_to_precision": 231.3413556470218,
+  "note": "one-loop QED: the non-universal 3 alpha/(2 pi) ln m term shifts Q by the same amount at every mu (mu-independence of the log m piece), so Q(running) != 2/3 at any scale while Q(pole) = 2/3 to 1e-5: either coincidence or Sumino-type cancellation (U(3) family gauge bosons, 1e2-1e3 TeV)"
+ },
+ "neutrinos": {
+  "NO -++": {
+   "m": [
+    0.00036319716300839107,
+    0.008667866645214227,
+    0.05029047536243038
+   ],
+   "sum": 0.059321539170653,
+   "sum_err": 0.0002830790892006073,
+   "m_beta": 0.008848071099353651
+  },
+  "IO ++-": {
+   "m": [
+    0.04933115688279505,
+    0.050085557193615585,
+    0.0029262671434675865
+   ],
+   "sum": 0.10234298121987823,
+   "sum_err": 1.2574728314423966e-05,
+   "m_beta": 0.049017665074898645
+  },
+  "delta_nu": 0.4785568628121099,
+  "delta_nu_minus_delta_l": 0.2563321009080842,
+  "pi_over_12": 0.2617993877991494,
+  "limits": {
+   "DESI_DR2_LCDM_bayes": 0.064,
+   "Elbers_FC": 0.053,
+   "Chebat_freq": 0.285,
+   "w0wa": 0.163,
+   "oscillation_min_NO": 0.058949417880565014
+  },
+  "Alikhanov_2601_18781": {
+   "sum": 0.05895,
+   "m2": 0.00866,
+   "m3": 0.05029,
+   "m1": 0
+  },
+  "delta_nu_range": [
+   0.4751609497505645,
+   0.48193677196920054
+  ]
+ },
+ "quarks": {
+  "uds": 0.566745995369629,
+  "dsb": 0.7312875768271713,
+  "scb": 0.458429784404269,
+  "cbt(pole t)": 0.6693679414667946,
+  "cbt(MSbar t)": 0.66272936321788,
+  "uct(pole t)": 0.8488780348735558
+ },
+ "joint": {
+  "pred_me": 0.5109939258105853,
+  "pred_mtau": 1776.9674969317534,
+  "me_rel_miss": -9.832093421356822e-06,
+  "mtau_miss": 0.03749693175336688,
+  "mtau_pull": 0.4166325750374098,
+  "me_miss_in_delta_units": 0.02797256305749388,
+  "p_Q": 0.000305,
+  "p_delta": 0.0003,
+  "p_joint_MC_hits": 0,
+  "N": 400000,
+  "p_joint_est": 9.149999999999999e-08,
+  "p_joint_global": 3.202495457821364e-06,
+  "z_joint_global": 4.512559662606291,
+  "n_phases": 111,
+  "p_flux_equals_Q_est": 1.1457079744067733e-08,
+  "caveat": "delta's 2/9 was found a posteriori (Brannen 2006) among phases measured in radians; the trial factor for 'what counts as simple' is the dominant uncertainty"
+ },
+ "two_rules": {
+  "m_tau_from_Q": 1776.9690270830142,
+  "m_tau_from_delta": 1776.9665095166615,
+  "split_MeV": 0.002517566352707945,
+  "verdict": "Q = 2/3 and delta = 2/9 cannot both be exact (m_e, m_mu known to <1e-8); they predict m_tau 1776.969 vs 1776.967 MeV; a <=20 keV m_tau measurement (BESIII 50 keV goal, STCF ~5 keV) separates them"
+ },
+ "sectors": {
+  "lep": {
+   "B2": 2.0069439651188157,
+   "Q": 0.6678239941864693,
+   "delta": 0.22112939195284897,
+   "three_delta": 0.6633881758585469
+  },
+  "up": {
+   "B2": 3.3254153879123964,
+   "Q": 0.8875692313187328,
+   "delta": 0.051826346018068056,
+   "three_delta": 0.15547903805420416
+  },
+  "down": {
+   "B2": 2.4883903288188423,
+   "Q": 0.7480650548031403,
+   "delta": 0.10001748610717211,
+   "three_delta": 0.30005245832151634
+  },
+  "nu (Koide NO)": {
+   "B2": 1.9999999999999996,
+   "Q": 0.6666666666666666,
+   "delta": 0.4785568628121099,
+   "three_delta": 1.4356705884363297
+  },
+  "lep (pole)": {
+   "B2": 1.9999867804870008,
+   "Q": 0.6666644634145001,
+   "delta": 0.2222247619040257,
+   "three_delta": 0.6666742857120771
+  }
+ }
+}
