@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "overlap_hist": {
+    "0": 1260,
+    "1": 512,
+    "2": 224,
+    "4": 28,
+    "8": 1
+  },
+  "incidence_gram_eigenvalues": [
+    [
+      1080,
+      1
+    ],
+    [
+      180,
+      84
+    ],
+    [
+      0,
+      35
+    ]
+  ],
+  "adjacency_incidence_checks": 243000,
+  "mean_overlap": 0.5333333333333333,
+  "variance": 0.6637037037037324,
+  "second_order_two_site_coefficient": -0.022123456790124413,
+  "transfer": [
+    {
+      "betaJ": 0.1,
+      "same": 0.0010383041423846651,
+      "mean_overlap": 0.6055339231053538,
+      "free_energy_over_T": -7.670166529079212
+    },
+    {
+      "betaJ": 0.5,
+      "same": 0.01835520594348679,
+      "mean_overlap": 1.118258225309185,
+      "free_energy_over_T": -7.99784204207521
+    },
+    {
+      "betaJ": 1,
+      "same": 0.3381068550724429,
+      "mean_overlap": 3.931748628103419,
+      "free_energy_over_T": -9.084393294193024
+    },
+    {
+      "betaJ": 2,
+      "same": 0.9887902880246571,
+      "mean_overlap": 7.950615670757588,
+      "free_energy_over_T": -16.011273014308482
+    },
+    {
+      "betaJ": 4,
+      "same": 0.9999968401988167,
+      "mean_overlap": 7.999987342756842,
+      "free_energy_over_T": -32.00000315980618
+    },
+    {
+      "betaJ": 8,
+      "same": 0.9999999999996454,
+      "mean_overlap": 7.999999999998581,
+      "free_energy_over_T": -64.00000000000036
+    }
+  ]
+}
