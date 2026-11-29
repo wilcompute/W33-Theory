@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "wall": {
+    "selectors": 234,
+    "pair_hist": {
+      "1,0,1": 9360,
+      "0,1,0": 5265,
+      "1,1,2": 4212,
+      "0,0,2": 8424
+    },
+    "dependent_unordered_triples": 11544,
+    "independent_unordered_triples": 2096640,
+    "Lagrangian_size": 59049,
+    "common_gauge_order": 81,
+    "transmitted_quotient_anyons": 6561,
+    "condensed_per_side": 3,
+    "independent_triple_common_gauge_order": 27,
+    "dependent_triple_common_gauge_order": 81,
+    "mutual_generator_checks": 100
+  },
+  "regge": {
+    "vertices": 13,
+    "edges": 42,
+    "tetrahedra": 20,
+    "interior_edges": 12,
+    "rows": [
+      {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "ranks": [
+          33,
+          9,
+          9
+        ]
+      },
+      {
+        "center": [
+          0.1,
+          0.2,
+          0
+        ],
+        "ranks": [
+          33,
+          9,
+          9
+        ]
+      },
+      {
+        "center": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "ranks": [
+          33,
+          9,
+          9
+        ]
+      },
+      {
+        "center": [
+          0.2,
+          -0.1,
+          0.3
+        ],
+        "ranks": [
+          33,
+          9,
+          9
+        ]
+      },
+      {
+        "center": [
+          0.1,
+          0,
+          0
+        ],
+        "ranks": [
+          33,
+          9,
+          9
+        ]
+      }
+    ],
+    "exact_modular_prime": 1009
+  }
+}
