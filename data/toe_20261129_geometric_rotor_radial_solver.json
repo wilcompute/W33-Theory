@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "t_over_g": 0,
+      "g_over_kappa": 100,
+      "aligned_BH": 71.9999999928,
+      "antiparallel_BH": 71.9999999928,
+      "midpoint_BH": 71.9999999928,
+      "ground_shift_over_kappa": 71.99999999279993,
+      "cutoff12": 71.99999999279993,
+      "mean_alignment": 0
+    },
+    {
+      "t_over_g": 0.25,
+      "g_over_kappa": 100,
+      "aligned_BH": 65.77162629127376,
+      "antiparallel_BH": 79.51999999161455,
+      "midpoint_BH": 71.82088983453629,
+      "ground_shift_over_kappa": 105.63670050400415,
+      "cutoff12": 105.63670050400415,
+      "mean_alignment": 0.4253938757869946
+    },
+    {
+      "t_over_g": 0.5,
+      "g_over_kappa": 100,
+      "aligned_BH": 51.83999999543807,
+      "antiparallel_BH": 115.99999998414441,
+      "midpoint_BH": 69.1335201089925,
+      "ground_shift_over_kappa": 139.93522612474834,
+      "cutoff12": 139.93522612475363,
+      "mean_alignment": 0.6610734502032756
+    },
+    {
+      "t_over_g": 0.9,
+      "g_over_kappa": 100,
+      "aligned_BH": 30.878178319269807,
+      "antiparallel_BH": 1840.9861453263877,
+      "midpoint_BH": 50.60727937245988,
+      "ground_shift_over_kappa": 157.50335901545287,
+      "cutoff12": 157.50335910508863,
+      "mean_alignment": 0.7457295630217686
+    },
+    {
+      "t_over_g": 1.1,
+      "g_over_kappa": 100,
+      "aligned_BH": 23.660449210825167,
+      "antiparallel_BH": 1804.0816275430846,
+      "midpoint_BH": 38.442512178449014,
+      "ground_shift_over_kappa": 156.99224784858194,
+      "cutoff12": 156.99224817546963,
+      "mean_alignment": 0.7558249738792711
+    }
+  ],
+  "angular_cutoff": 24,
+  "quadrature_nodes": 256,
+  "scope": "projected Born-Oppenheimer Hamiltonian, not full moving fermions"
+}
