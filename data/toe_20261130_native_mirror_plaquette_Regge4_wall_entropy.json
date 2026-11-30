@@ -1,0 +1,210 @@
+{
+  "status": "PASS",
+  "mirror": {
+    "checks": 10000,
+    "cases": [
+      {
+        "axes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 16
+      },
+      {
+        "axes": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": -12
+      },
+      {
+        "axes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "coefficient": 2
+      },
+      {
+        "axes": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 16
+      },
+      {
+        "axes": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "coefficient": 0
+      },
+      {
+        "axes": "alternating antiparallel",
+        "coefficient": 0
+      }
+    ],
+    "uniform_frozen_gap": "g-z|t|",
+    "trace_expansion": "E4=Tr K^4/16-3Tr F² K²/32+5Tr F⁴/256"
+  },
+  "regge": {
+    "prime": 1009,
+    "rows": [
+      {
+        "center": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "simplex": {
+          "vertices": 6,
+          "edges": 15,
+          "hinges": 10,
+          "simplices": 5,
+          "spokes": 5,
+          "rankB": 14,
+          "rankR": 1,
+          "rankInterior": 1
+        },
+        "cross_polytope": {
+          "vertices": 9,
+          "edges": 32,
+          "hinges": 24,
+          "simplices": 16,
+          "spokes": 8,
+          "rankB": 26,
+          "rankR": 6,
+          "rankInterior": 4
+        }
+      },
+      {
+        "center": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "simplex": {
+          "vertices": 6,
+          "edges": 15,
+          "hinges": 10,
+          "simplices": 5,
+          "spokes": 5,
+          "rankB": 14,
+          "rankR": 1,
+          "rankInterior": 1
+        },
+        "cross_polytope": {
+          "vertices": 9,
+          "edges": 32,
+          "hinges": 24,
+          "simplices": 16,
+          "spokes": 8,
+          "rankB": 26,
+          "rankR": 6,
+          "rankInterior": 4
+        }
+      },
+      {
+        "center": [
+          1,
+          1,
+          -1,
+          0
+        ],
+        "simplex": {
+          "vertices": 6,
+          "edges": 15,
+          "hinges": 10,
+          "simplices": 5,
+          "spokes": 5,
+          "rankB": 14,
+          "rankR": 1,
+          "rankInterior": 1
+        },
+        "cross_polytope": {
+          "vertices": 9,
+          "edges": 32,
+          "hinges": 24,
+          "simplices": 16,
+          "spokes": 8,
+          "rankB": 26,
+          "rankR": 6,
+          "rankInterior": 4
+        }
+      }
+    ]
+  },
+  "walls": {
+    "uniform": {
+      "L": 4,
+      "components": 1,
+      "defective_bonds": 0,
+      "holonomy_constraint_rank": 2,
+      "selector_span": 1,
+      "holonomies": 59049,
+      "matter_orbits_per_holonomy": 1,
+      "total_exponent": 10
+    },
+    "stripes": {
+      "L": 4,
+      "components": 2,
+      "defective_bonds": 8,
+      "holonomy_constraint_rank": 2,
+      "selector_span": 2,
+      "holonomies": 59049,
+      "matter_orbits_per_holonomy": 1,
+      "total_exponent": 10
+    },
+    "island": {
+      "L": 4,
+      "components": 2,
+      "defective_bonds": 4,
+      "holonomy_constraint_rank": 2,
+      "selector_span": 2,
+      "holonomies": 59049,
+      "matter_orbits_per_holonomy": 1,
+      "total_exponent": 10
+    },
+    "checkerboard": {
+      "L": 4,
+      "components": 16,
+      "defective_bonds": 32,
+      "holonomy_constraint_rank": 0,
+      "selector_span": 2,
+      "holonomies": 531441,
+      "matter_orbits_per_holonomy": 4782969,
+      "total_exponent": 26
+    },
+    "three_dependent": {
+      "L": 6,
+      "components": 3,
+      "defective_bonds": 18,
+      "holonomy_constraint_rank": 2,
+      "selector_span": 2,
+      "holonomies": 59049,
+      "matter_orbits_per_holonomy": 3,
+      "total_exponent": 11
+    },
+    "three_independent": {
+      "L": 6,
+      "components": 3,
+      "defective_bonds": 18,
+      "holonomy_constraint_rank": 3,
+      "selector_span": 3,
+      "holonomies": 19683,
+      "matter_orbits_per_holonomy": 1,
+      "total_exponent": 9
+    }
+  }
+}
