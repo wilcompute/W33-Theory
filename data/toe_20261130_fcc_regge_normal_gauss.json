@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "symbolic_normal_variation": {
+    "height_form_rank": 4,
+    "height_form_inertia_positive_negative_zero": [
+      3,
+      1,
+      4
+    ],
+    "affine_height_directions_in_kernel": 4,
+    "mixed_height_form": "-T**2/2 - T*U - T*V - T*W - U*V - U*W - V*W",
+    "one_corner_intrinsic_deficit_coefficient": "-sqrt(3)/2",
+    "adjacent_slice_intrinsic_deficit_difference_squared_coefficient": "3/4",
+    "periodic_checkerboard_intrinsic_deficit_coefficient": "16*sqrt(3)",
+    "normal_gradient_polygon_matches_all_height_coefficients": true,
+    "unanchored_edge_length_reconstruction": {
+      "upper_spatial_edges": 19,
+      "upper_spatial_rank": 18,
+      "cross_layer_bridge_edges": 8,
+      "height_form_exact_from_first_order_lengths": true,
+      "upper_tangential_and_lower_anchor_motion_cancel_modulo_affine_heights": true
+    }
+  },
+  "finite_gauss_controls": {
+    "one_corner": [
+      {
+        "height": 0.025,
+        "intrinsic_deficit": -0.0005413786689967282,
+        "normal_polygon_area": -0.0005413786689949565,
+        "difference": -1.7716947700585628e-15
+      },
+      {
+        "height": 0.05,
+        "intrinsic_deficit": -0.00216686951651468,
+        "normal_polygon_area": -0.0021668695165165514,
+        "difference": 1.8713329497099807e-15
+      },
+      {
+        "height": 0.2,
+        "intrinsic_deficit": -0.03511034567363858,
+        "normal_polygon_area": -0.035110345673640096,
+        "difference": 1.519617764955683e-15
+      },
+      {
+        "height": 0.4,
+        "intrinsic_deficit": -0.14645938948356374,
+        "normal_polygon_area": -0.1464593894835641,
+        "difference": 3.608224830031759e-16
+      }
+    ],
+    "generic_flat_embedded_fans": 20,
+    "maximum_gauss_or_boost_error": 4.440892098500626e-15,
+    "anchored_time_edge_reconstruction_error": 7.147060721024445e-16
+  },
+  "cubic_cross_control": [
+    {
+      "step": 0.02,
+      "intrinsic_only_cross_coefficient": 3.0020258823727377,
+      "gauss_subtracted_cross_coefficient": 0.00087342161472347
+    },
+    {
+      "step": 0.01,
+      "intrinsic_only_cross_coefficient": 3.0005063052372014,
+      "gauss_subtracted_cross_coefficient": 0.00021826082122742595
+    },
+    {
+      "step": 0.005,
+      "intrinsic_only_cross_coefficient": 3.000126566111776,
+      "gauss_subtracted_cross_coefficient": 5.455942924011136e-05
+    }
+  ]
+}
