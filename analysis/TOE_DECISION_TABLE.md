@@ -1,6 +1,6 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12738)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12739)
 
-## Snapshot 2026-11-23 (through Pass 12738)
+## Snapshot 2026-11-23 (through Pass 12739)
 
 | item | status |
 |---|---|
@@ -90,3 +90,5 @@
 | No-go (12737) | no invariant of the ring gives Φ = Q at an extremum; needs an explicit flux action |
 | Prior art (12738) | circulant equipartition: Strumia 2610.10696; δ = 2/9: Brannen–Rosen, Żenczykowski; 9.83e-6 residual: Shulga 2605.10245. New: Φ = Q rule, ν prediction, no-go, blind tests |
 | Φ = Q on blind trios (12738) | 0/13; rule is lepton-specific; DESI ΛCDM Δχ² = 2.1 for its ν sum |
+| Link to quartic zero (12739) | none: running Q = 0.66783 at all scales; lepton track closed as a side result |
+| Ternary adder (12739) | 3.3× more binary gates; carry chains 2.4× shorter (corrects 3.5×) |

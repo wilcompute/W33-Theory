@@ -1,0 +1,218 @@
+{
+ "running": {
+  "points": {
+   "M_Z": {
+    "mu": 91.1876,
+    "y": {
+     "e": 2.7746086653219518e-06,
+     "mu": 0.0005845132701992543,
+     "tau": 0.009928328305481429
+    },
+    "Q": 0.6678239941864692,
+    "delta": 0.22112939195284906,
+    "yt": 0.9369,
+    "g": [
+     0.46153051542305046,
+     0.6517,
+     1.2104
+    ]
+   },
+   "mu0": {
+    "mu": 25019439081.37824,
+    "y": {
+     "e": 2.7849024981225235e-06,
+     "mu": 0.0005866818600216343,
+     "tau": 0.009965350178838005
+    },
+    "Q": 0.6678258757155793,
+    "delta": 0.2211270854516001,
+    "yt": 0.5199069740651985,
+    "g": [
+     0.5208841145364467,
+     0.5648893173048484,
+     0.6447834695752647
+    ]
+   },
+   "M_GUT": {
+    "mu": 2.000820677239045e+16,
+    "y": {
+     "e": 2.6232499099006296e-06,
+     "mu": 0.000552627318998129,
+     "tau": 0.009387014949070674
+    },
+    "Q": 0.6678270889668416,
+    "delta": 0.22112559818158103,
+    "yt": 0.41397523783767803,
+    "g": [
+     0.5792937208535412,
+     0.5213604947127404,
+     0.5262878549866774
+    ]
+   },
+   "M_Pl": {
+    "mu": 1.2211611349035264e+19,
+    "y": {
+     "e": 2.526790351166002e-06,
+     "mu": 0.0005323066617561018,
+     "tau": 0.009041891705915977
+    },
+    "Q": 0.667827606287211,
+    "delta": 0.22112496402487106,
+    "yt": 0.3778601973293339,
+    "g": [
+     0.6146601535091685,
+     0.5040361749857727,
+     0.489172017809031
+    ]
+   }
+  },
+  "verdict": "Q of running lepton masses stays at 0.6678 (+1.1e-3 above 2/3) from M_Z to M_Pl; the Yukawa self-term moves it by <1e-6; nothing special at mu0, where y_tau ~ 0.0077"
+ },
+ "both_circulant": {
+  "physical_assignment": {
+   "chi2": 1266.7049130859061,
+   "phi": 0.298942811772864,
+   "psi": 0.5978856235457282,
+   "octant_alt": true,
+   "s12": 0.03500184118345432,
+   "s13": 0.02410305747827604,
+   "s23": 0.03500184118345439,
+   "sin_delta": 7.966007626940306e-15
+  },
+  "best_any_assignment": {
+   "chi2": 1252.938693910326,
+   "phi": 3.889428053332759,
+   "psi": 1.4956707994859313,
+   "octant_alt": false,
+   "s12": 0.035107275101421975,
+   "s13": 0.024162138471135377,
+   "s23": 0.9648927248985785,
+   "sin_delta": -2.3632343619692535e-15,
+   "pl": [
+    1,
+    2,
+    0
+   ],
+   "pn": [
+    0,
+    2,
+    1
+   ]
+  },
+  "n_assignments": 36,
+  "note": "a product of two Fourier matrices with a diagonal phase is itself a circulant unitary: |U_ij| depends only on (i - j) mod 3 up to the row/column assignment"
+ },
+ "ternary_adder": {
+  "ternary_full_adder": {
+   "sp": {
+    "expr": "(cn & xp & yp) | (cp & xn & yp) | (cp & xp & yn) | (cn & xn & ~yn & ~yp) | (cn & yn & ~xn & ~xp) | (xn & yn & ~cn & ~cp) | (cp & ~xn & ~xp & ~yn & ~yp) | (xp & ~cn & ~cp & ~yn & ~yp) | (yp & ~cn & ~cp & ~xn & ~xp)",
+    "gates": 35,
+    "depth": 7
+   },
+   "sn": {
+    "expr": "(cn & xn & yp) | (cn & xp & yn) | (cp & xn & yn) | (cp & xp & ~yn & ~yp) | (cp & yp & ~xn & ~xp) | (xp & yp & ~cn & ~cp) | (cn & ~xn & ~xp & ~yn & ~yp) | (xn & ~cn & ~cp & ~yn & ~yp) | (yn & ~cn & ~cp & ~xn & ~xp)",
+    "gates": 35,
+    "depth": 7
+   },
+   "op": {
+    "expr": "(cp & xp & ~yn) | (cp & yp & ~xn) | (xp & yp & ~cn)",
+    "gates": 8,
+    "depth": 4
+   },
+   "on": {
+    "expr": "(cn & xn & ~yp) | (cn & yn & ~xp) | (xn & yn & ~cp)",
+    "gates": 8,
+    "depth": 4
+   }
+  },
+  "ternary_gates": 86,
+  "ternary_inverters": 6,
+  "ternary_depth": 7,
+  "binary_full_adder": {
+   "s": {
+    "expr": "(a & b & ci) | (a & ~b & ~ci) | (b & ~a & ~ci) | (ci & ~a & ~b)",
+    "gates": 11,
+    "depth": 4
+   },
+   "co": {
+    "expr": "(a & b) | (a & ci) | (b & ci)",
+    "gates": 5,
+    "depth": 3
+   }
+  },
+  "binary_gates": 16,
+  "binary_inverters": 3,
+  "binary_depth": 4,
+  "exhaustive_4trit_ok": true,
+  "propagate_prob_ternary": 0.6666666666666666,
+  "propagate_prob_binary": 0.5,
+  "equal_range": {
+   "8": {
+    "bits": 13,
+    "ternary_gates": 688,
+    "binary_gates": 208,
+    "ratio": 3.3076923076923075,
+    "ternary_ripple_depth": 56,
+    "binary_ripple_depth": 52,
+    "ternary_wires": 16,
+    "binary_wires": 13
+   },
+   "16": {
+    "bits": 26,
+    "ternary_gates": 1376,
+    "binary_gates": 416,
+    "ratio": 3.3076923076923075,
+    "ternary_ripple_depth": 112,
+    "binary_ripple_depth": 104,
+    "ternary_wires": 32,
+    "binary_wires": 26
+   },
+   "32": {
+    "bits": 51,
+    "ternary_gates": 2752,
+    "binary_gates": 816,
+    "ratio": 3.372549019607843,
+    "ternary_ripple_depth": 224,
+    "binary_ripple_depth": 204,
+    "ternary_wires": 64,
+    "binary_wires": 51
+   },
+   "64": {
+    "bits": 102,
+    "ternary_gates": 5504,
+    "binary_gates": 1632,
+    "ratio": 3.372549019607843,
+    "ternary_ripple_depth": 448,
+    "binary_ripple_depth": 408,
+    "ternary_wires": 128,
+    "binary_wires": 102
+   }
+  },
+  "carry_chains": {
+   "8": {
+    "bits": 13,
+    "mean_longest_chain_trits": 1.22355,
+    "mean_longest_chain_bits": 2.923,
+    "ratio_positions": 2.3889501859343714
+   },
+   "16": {
+    "bits": 26,
+    "mean_longest_chain_trits": 1.65385,
+    "mean_longest_chain_bits": 3.96505,
+    "ratio_positions": 2.3974665175197267
+   },
+   "32": {
+    "bits": 51,
+    "mean_longest_chain_trits": 2.1023,
+    "mean_longest_chain_bits": 4.94685,
+    "ratio_positions": 2.353065689958617
+   },
+   "64": {
+    "bits": 102,
+    "mean_longest_chain_trits": 2.56815,
+    "mean_longest_chain_bits": 5.99105,
+    "ratio_positions": 2.3328271323715515
+   }
+  }
+ }
+}

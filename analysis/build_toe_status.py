@@ -8,12 +8,13 @@ J = lambda name: json.load(open(os.path.join(ROOT, "data", name), encoding="utf-
 web = J("explore_pass12719_web.json"); misc = J("explore_pass12720_misc.json"); f24 = J("explore_pass12724_round.json")
 f25 = J("explore_pass12725_round.json"); ax = J("explore_pass12725_axion_shift.json"); f23 = J("explore_pass12723_round.json")
 f26 = J("explore_pass12726_round.json"); f27 = J("explore_pass12727_round.json")
+f34 = J("explore_pass12734_round.json"); f37 = J("explore_pass12737_round.json"); f38 = J("explore_pass12738_round.json")
 ps = [r["P_stable"] for r in misc["stability"]["rows"]]
 good = f25["partial_coupling"]["good"]; best = min(good, key=lambda p: p["chi2"]) if good else None
 b2 = {r["lumi_ab"]: r for r in f23["belle2"]["curve"]}
 mis = next(r for r in f26["misalignment"]["rows"] if abs(r["f_a"] - 2.48e10) < 1e9)
 status = {
-    "updated": datetime.date.today().isoformat(), "through_pass": 12733,
+    "updated": datetime.date.today().isoformat(), "through_pass": 12739,
     "Mt": "172.80 ± 0.26 GeV", "mu0": f"{web['top_mass']['rows'][1]['mu0']:.1e} GeV".replace("e+10", " × 10¹⁰"),
     "P_stable": f"{min(ps):.0e} to {max(ps):.0e}",
     "floor_today": f"{f24['y_floor_mc']['median']:.2f} (95%: {f24['y_floor_mc']['p2_5']:.2f}–{f24['y_floor_mc']['p97_5']:.2f})",
@@ -22,6 +23,10 @@ status = {
     "A_ma": f"{ax['rows'][1]['m_a_ueV']:.0f} μeV", "A_dm": f"{ax['rows'][1]['DM_fraction']:.0%}",
     "A_theta": f"{mis['theta_i'] / 3.14159265:.3f}π", "A_HI": f"{f27['isocurvature']['rows'][0]['H_I_max']:.0e} GeV",
     "Bp_chi2": f"{best['chi2']:.1f}" if best else "—", "Bp_sigma8": f"{best['sigma8_ratio']:.3f}" if best else "—",
+    "tau_pred": f"{f34['two_rules']['m_tau_from_delta']:.3f}–{f34['two_rules']['m_tau_from_Q']:.3f} MeV",
+    "tau_pull": f"{f34['precision']['rows']['PDG 2024']['pull']:+.1f}σ",
+    "nu_sum_rule": f"{f37['neutrinos_single_rule']['sum_band_eV'][0]*1e3:.1f}–{f37['neutrinos_single_rule']['sum_band_eV'][1]*1e3:.1f} meV",
+    "nu_dchi2": f"{f38['desi']['rules']['flux = Q']['dchi2_LCDM_vs_NOmin']:.1f}",
     "belle_10": f"{b2[10.0]['m4']['frac']:.0%}–{b2[10.0]['m1']['frac']:.0%}", "belle_50": f"{b2[50.0]['m4']['frac']:.0%}–{b2[50.0]['m1']['frac']:.0%}",
 }
 out = os.path.join(ROOT, "analysis", "toe_status.json")
