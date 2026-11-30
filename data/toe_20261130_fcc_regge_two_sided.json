@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "curved_control": {
+    "past_angle": 0.26905459554623856,
+    "future_angle": 0.2786898628311296,
+    "group_midpoint_angle": 0.27387235417016376,
+    "arithmetic_angle_mean": 0.2738722291886841,
+    "spin_lift_formula_error": 0.0,
+    "mean_squares_minus_midpoint_square": 2.3141135984311445e-05,
+    "midpoint_minus_angle_mean": 1.249814796655535e-07
+  },
+  "mixed_scaling_controls": [
+    {
+      "amplitude": 0.5,
+      "midpoint_minus_angle_mean_over_amplitude_fourth": 2.8415644059975875e-08,
+      "mean_squares_minus_midpoint_square_over_amplitude_fourth": 2.1521680832969903e-05
+    },
+    {
+      "amplitude": 0.25,
+      "midpoint_minus_angle_mean_over_amplitude_fourth": 6.761265325394561e-09,
+      "mean_squares_minus_midpoint_square_over_amplitude_fourth": 2.0712056874705453e-05
+    },
+    {
+      "amplitude": 0.125,
+      "midpoint_minus_angle_mean_over_amplitude_fourth": 1.6483170384162804e-09,
+      "mean_squares_minus_midpoint_square_over_amplitude_fourth": 2.0312803951760827e-05
+    }
+  ],
+  "pure_future_curvature_controls": [
+    {
+      "amplitude": 0.5,
+      "mean_squares_minus_midpoint_square_over_amplitude_fourth": 1.1936623242857055e-05
+    },
+    {
+      "amplitude": 0.25,
+      "mean_squares_minus_midpoint_square_over_amplitude_fourth": 1.1828869851775518e-05
+    },
+    {
+      "amplitude": 0.125,
+      "mean_squares_minus_midpoint_square_over_amplitude_fourth": 1.1775559084440171e-05
+    }
+  ],
+  "exact_quartic_square_difference_coefficient": "187561947/16000000000000",
+  "scalar_boundary_reflection_test": {
+    "angles_at_fixed_spatial_interface": [
+      0.2690545955462381,
+      0.2720027159082256,
+      0.2786898628311296,
+      0.28921584050727267
+    ],
+    "mean_only_kernel_minimum_eigenvalue": -0.00011082963652968633,
+    "mean_square_threshold_kernel_rank": 1,
+    "penalized_kernel_minimum_eigenvalue": 2.1889681530490739e-16,
+    "compact_difference_kernel_minimum_eigenvalue": 8.18014474134282e-14,
+    "positive_for_all_real_angles_iff_difference_weight_at_least_mean_weight": true
+  },
+  "Lorentz_central_reflection_control": {
+    "Lorentz_adjoint_boost_weights": [
+      -1,
+      1
+    ],
+    "trace_squared_three_point_leading_term": "-24*h**4",
+    "trace_squared_three_point_value": -0.002377578006785508,
+    "compact_SO2_rotor_controls": [
+      {
+        "kappa": 4,
+        "normalized_transfer_energy_gaps": [
+          0.5869407856695481,
+          2.260854847046262,
+          4.879271826166853
+        ]
+      },
+      {
+        "kappa": 16,
+        "normalized_transfer_energy_gaps": [
+          0.5166069575584303,
+          2.0640443239972304,
+          4.63526856586196
+        ]
+      },
+      {
+        "kappa": 64,
+        "normalized_transfer_energy_gaps": [
+          0.5039634269318003,
+          2.0157256947635243,
+          4.53490306271452
+        ]
+      },
+      {
+        "kappa": 256,
+        "normalized_transfer_energy_gaps": [
+          0.5009800780686722,
+          2.003912592636005,
+          4.508774385861111
+        ]
+      }
+    ]
+  }
+}

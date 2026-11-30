@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "finite_range_spatial_couplings": 5,
+  "factor_real_coefficients": [
+    57.66339505910344,
+    -23.889181615768667,
+    7.118575194710531,
+    1.7491909790624485,
+    0.07803910947989814
+  ],
+  "spectral_factor_coefficient_error": 5.002220859751105e-12,
+  "transfer": {
+    "samples": 257,
+    "minimum_squared_frequency": 1.999999390346798e-06,
+    "maximum_squared_frequency": 6.929632139047228,
+    "Nyquist_squared_frequencies": [
+      1.1428571428571397,
+      6.66666666666667
+    ],
+    "reflection_gram_outer_product_error": 1.1368683772161603e-13
+  },
+  "constant_mode": "fixed to zero in the finite-volume Gaussian construction"
+}
