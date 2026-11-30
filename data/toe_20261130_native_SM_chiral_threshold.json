@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "name": "S",
+      "rank": 10,
+      "kernel": 17,
+      "sterile": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "quark_heavy_norm": 1,
+      "doublet_heavy_norm": 1,
+      "ordinary_down_overlap": 1,
+      "ordinary_lepton_overlap": 1,
+      "quark_row": [
+        0,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      "doublet_row": [
+        0,
+        0,
+        -60,
+        0
+      ]
+    },
+    {
+      "name": "S+N2",
+      "rank": 11,
+      "kernel": 16,
+      "sterile": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "quark_heavy_norm": 1,
+      "doublet_heavy_norm": 1,
+      "ordinary_down_overlap": 1,
+      "ordinary_lepton_overlap": 1,
+      "quark_row": [
+        0,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      "doublet_row": [
+        0,
+        0,
+        -60,
+        0
+      ]
+    },
+    {
+      "name": "S+projected D dc",
+      "rank": 10,
+      "kernel": 17,
+      "sterile": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "quark_heavy_norm": 1.077032961426901,
+      "doublet_heavy_norm": 1.16619037896906,
+      "ordinary_down_overlap": 0.9284766908852592,
+      "ordinary_lepton_overlap": 0.8574929257125442,
+      "quark_row": [
+        24,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      "doublet_row": [
+        36,
+        0,
+        -60,
+        0
+      ]
+    },
+    {
+      "name": "S+projected D dc+N2+S2",
+      "rank": 12,
+      "kernel": 15,
+      "sterile": [
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          60
+        ]
+      ],
+      "quark_heavy_norm": 1.077032961426901,
+      "doublet_heavy_norm": 1.16619037896906,
+      "ordinary_down_overlap": 0.9284766908852592,
+      "ordinary_lepton_overlap": 0.8574929257125442,
+      "quark_row": [
+        24,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      "doublet_row": [
+        36,
+        0,
+        -60,
+        0
+      ]
+    },
+    {
+      "name": "S+generic X",
+      "rank": 12,
+      "kernel": 15,
+      "sterile": [
+        [
+          60,
+          120
+        ],
+        [
+          120,
+          660
+        ]
+      ],
+      "quark_heavy_norm": 9.402127418834528,
+      "doublet_heavy_norm": 11.603878661895772,
+      "ordinary_down_overlap": 0.999773730057065,
+      "ordinary_lepton_overlap": 0.9996657443593832,
+      "quark_row": [
+        12,
+        0,
+        0,
+        564,
+        0,
+        0
+      ],
+      "doublet_row": [
+        18,
+        0,
+        696,
+        0
+      ]
+    }
+  ],
+  "scope": "one family, common unit coupling, supplied relative scalar amplitudes and no electroweak VEV"
+}
