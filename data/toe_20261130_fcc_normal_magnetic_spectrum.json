@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "full_kernel": {
+    "maximum_spectral_diagonal_error": 6.8833827526759706e-15,
+    "maximum_off_diagonal_gluing_error": 8.881784197001252e-16,
+    "six_link_full_transfer_phase": 2.700780791393782,
+    "six_link_ground_phase": 2.700780791393782
+  },
+  "projection": {
+    "per_charge": [
+      {
+        "charge": 1,
+        "spectral_separation": 0.25,
+        "time_for_one_percent_operator_error": 18.420680743952367,
+        "controls": [
+          {
+            "time": 0.125,
+            "local_ground_fraction": 0.11527633293003955,
+            "relative_operator_norm_error": 0.9692332344763441
+          },
+          {
+            "time": 1,
+            "local_ground_fraction": 0.5803777901753643,
+            "relative_operator_norm_error": 0.7788007830714049
+          },
+          {
+            "time": 4,
+            "local_ground_fraction": 0.9322785975069737,
+            "relative_operator_norm_error": 0.36787944117144233
+          },
+          {
+            "time": 12,
+            "local_ground_fraction": 0.9974815597449198,
+            "relative_operator_norm_error": 0.049787068367863944
+          }
+        ]
+      },
+      {
+        "charge": 2,
+        "spectral_separation": 2,
+        "time_for_one_percent_operator_error": 2.302585092994046,
+        "controls": [
+          {
+            "time": 0.125,
+            "local_ground_fraction": 0.3075047490007701,
+            "relative_operator_norm_error": 0.7788007830714049
+          },
+          {
+            "time": 1,
+            "local_ground_fraction": 0.9278776743937407,
+            "relative_operator_norm_error": 0.1353352832366127
+          },
+          {
+            "time": 4,
+            "local_ground_fraction": 0.9998800707581686,
+            "relative_operator_norm_error": 0.00033546262790251185
+          },
+          {
+            "time": 12,
+            "local_ground_fraction": 0.9999999999873845,
+            "relative_operator_norm_error": 3.775134544279098e-11
+          }
+        ]
+      },
+      {
+        "charge": 3,
+        "spectral_separation": 4,
+        "time_for_one_percent_operator_error": 1.151292546497023,
+        "controls": [
+          {
+            "time": 0.125,
+            "local_ground_fraction": 0.45798949793335453,
+            "relative_operator_norm_error": 0.6065306597126334
+          },
+          {
+            "time": 1,
+            "local_ground_fraction": 0.9882950591962977,
+            "relative_operator_norm_error": 0.01831563888873418
+          },
+          {
+            "time": 4,
+            "local_ground_fraction": 0.999999932470801,
+            "relative_operator_norm_error": 1.1253517471925912e-07
+          },
+          {
+            "time": 12,
+            "local_ground_fraction": 1.0,
+            "relative_operator_norm_error": 1.4251640827409352e-21
+          }
+        ]
+      },
+      {
+        "charge": 4,
+        "spectral_separation": 6,
+        "time_for_one_percent_operator_error": 0.7675283643313486,
+        "controls": [
+          {
+            "time": 0.125,
+            "local_ground_fraction": 0.5758019235425674,
+            "relative_operator_norm_error": 0.4723665527410147
+          },
+          {
+            "time": 1,
+            "local_ground_fraction": 0.9982116970073817,
+            "relative_operator_norm_error": 0.0024787521766663585
+          },
+          {
+            "time": 4,
+            "local_ground_fraction": 0.9999999999730349,
+            "relative_operator_norm_error": 3.775134544279098e-11
+          },
+          {
+            "time": 12,
+            "local_ground_fraction": 1.0,
+            "relative_operator_norm_error": 5.380186160021138e-32
+          }
+        ]
+      }
+    ],
+    "global_error_exponent_with_exact_neutral_and_unit_rotor": 1.5
+  },
+  "heat_trace": {
+    "entries": [
+      {
+        "time": 0.01,
+        "full_density": 198.4782435539522,
+        "projected_density": 34.280098469399434,
+        "full_density_ratio_to_UV_limit": 0.9950223543828695,
+        "full_first_heat_coefficient_estimate": -0.4977645617130544,
+        "projected_density_ratio_to_UV_limit": 0.8615528441263999,
+        "retained_fraction_divided_by_sqrt_time": 1.7271464043403375
+      },
+      {
+        "time": 0.0025,
+        "full_density": 1593.776650597027,
+        "projected_density": 147.67607051648426,
+        "full_density_ratio_to_UV_limit": 0.9987514039583002,
+        "full_first_heat_coefficient_estimate": -0.4994384166799204,
+        "projected_density_ratio_to_UV_limit": 0.9278761164911904,
+        "retained_fraction_divided_by_sqrt_time": 1.853158916102391
+      },
+      {
+        "time": 0.000625,
+        "full_density": 12762.164671609027,
+        "projected_density": 613.179838541517,
+        "full_density_ratio_to_UV_limit": 0.9996875878547515,
+        "full_first_heat_coefficient_estimate": -0.4998594323975425,
+        "projected_density_ratio_to_UV_limit": 0.9631806380457026,
+        "retained_fraction_divided_by_sqrt_time": 1.9218678157495002
+      },
+      {
+        "time": 0.00015625,
+        "full_density": 102121.24549811403,
+        "projected_density": 2499.1062896633853,
+        "full_density_ratio_to_UV_limit": 0.9999218804926031,
+        "full_first_heat_coefficient_estimate": -0.4999648473400953,
+        "projected_density_ratio_to_UV_limit": 0.9813967450183171,
+        "retained_fraction_divided_by_sqrt_time": 1.9577562161319613
+      },
+      {
+        "time": 3.90625e-05,
+        "full_density": 817017.8328514161,
+        "projected_density": 10090.672337032222,
+        "full_density_ratio_to_UV_limit": 0.9999804690933127,
+        "full_first_heat_coefficient_estimate": -0.4999912111941285,
+        "projected_density_ratio_to_UV_limit": 0.990649440118818,
+        "retained_fraction_divided_by_sqrt_time": 1.9760983285890799
+      }
+    ],
+    "asymptotic_retained_fraction_coefficient": 1.9947114020071637
+  },
+  "bundle_geometry": {
+    "scalar_curvature": "-I - 2",
+    "first_heat_coefficient_at_unit_inertia": "-1/2"
+  }
+}
