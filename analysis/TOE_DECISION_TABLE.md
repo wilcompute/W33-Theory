@@ -1,6 +1,6 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12739)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12740)
 
-## Snapshot 2026-11-23 (through Pass 12739)
+## Snapshot 2026-11-23 (through Pass 12740)
 
 | item | status |
 |---|---|
@@ -92,3 +92,6 @@
 | Φ = Q on blind trios (12738) | 0/13; rule is lepton-specific; DESI ΛCDM Δχ² = 2.1 for its ν sum |
 | Link to quartic zero (12739) | none: running Q = 0.66783 at all scales; lepton track closed as a side result |
 | Ternary adder (12739) | 3.3× more binary gates; carry chains 2.4× shorter (corrects 3.5×) |
+| B′ coupled component (12740) | must be a light boson, 5e-21 eV < m < 0.02 eV (GeV coupled DM is radiatively off by 5e42) |
+| Hybrid + axino (12740) | evidence 0.006 → 0.034 (W = 15); shares f_a = μ0 axion with A |
+| A's axion target (12740) | 230 μeV = 55.6 GHz; g_eff (19% DM) 3.9e-14 KSVZ; MADMAX 2030s; above ALPHA |

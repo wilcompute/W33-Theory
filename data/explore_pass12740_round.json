@@ -1,0 +1,78 @@
+{
+ "Bprime_second_component": {
+  "naturalness": [
+   {
+    "beta": 0.05,
+    "m_max_eV": 0.02968592997437978
+   },
+   {
+    "beta": 0.1,
+    "m_max_eV": 0.02099112239071294
+   },
+   {
+    "beta": 0.3,
+    "m_max_eV": 0.012119230162870497
+   }
+  ],
+  "GeV_fermion_overshoot": 5.1505944633594613e+42,
+  "lyman_alpha_min_eV": {
+   "1.0": 2e-20,
+   "0.5": 5e-21,
+   "0.2": 1e-21
+  },
+  "window_eV": [
+   5e-21,
+   0.02099112239071294
+  ],
+  "verdict": "a GeV-scale coupled particle destabilises the quintessence potential by ~5e42; the coupled component must be a light boson, 5e-21 eV < m < ~0.02 eV (beta = 0.1), produced non-thermally (misalignment); fifth force acts only within the dark sector, so lunar laser ranging does not apply; stream and CMB limits (beta_eff = sqrt(f) beta ~ 0.07) are borderline"
+ },
+ "hybrid_axino": {
+  "coef": 15.956655760351465,
+  "rows": [
+   {
+    "T_R": 10000.0,
+    "m_axino_GeV": 0.0007520372802562537
+   },
+   {
+    "T_R": 1000000.0,
+    "m_axino_GeV": 7.520372802562538e-06
+   },
+   {
+    "T_R": 100000000.0,
+    "m_axino_GeV": 7.520372802562538e-08
+   }
+  ],
+  "dm_factor_bino": 0.007539834755264787,
+  "dm_factor_axino": 0.18095603412635494,
+  "evidence_bino_W15": 0.00565487606644859,
+  "evidence_axino_W15": 0.03392925639869155,
+  "A_escape_W15": 0.0565,
+  "Bprime_W15": 0.0545,
+  "verdict": "axino freeze-in is linear in T_R: tuning factor x24 better; with a 1/4 penalty for the extra PQ sector the hybrid rises from 0.006 to ~0.032 (still below A and B'); the hybrid then shares f_a = mu0 with completion A"
+ },
+ "axion_targets": {
+  "m_a_ueV": 230,
+  "freq_GHz": 55.61376193973064,
+  "g_KSVZ": 8.991559162239186e-14,
+  "g_DFSZ": 3.4967174519819053e-14,
+  "dm_fraction": 0.19,
+  "g_eff_KSVZ": 3.919329773306785e-14,
+  "g_eff_DFSZ": 1.524183800730416e-14,
+  "coverage": {
+   "ALPHA": "Phase I 40-80 ueV (axion search 2027-28); later 80-200 ueV -- stops below 230 ueV",
+   "MADMAX": "40-400 ueV goal; prototype booster during LHC LS3 (mid-2026 to 2029); full search 2030s",
+   "BREAD": "broadband; pilot results only",
+   "CADEx": "not confirmed in 2026 sources"
+  },
+  "kill_line": "MADMAX full run excluding g_eff = sqrt(0.19) g_KSVZ at 230 ueV (2030s); post-inflation A predicts a signal there"
+ },
+ "top_mass": {
+  "latest_combination": "ATLAS+CMS Run 1: 172.52 +- 0.33 GeV (2024)",
+  "new_2026": "ATLAS J/psi 172.17 +- 1.56 GeV (JHEP Apr 2026)",
+  "input_used": "172.80 +- 0.26 GeV (toponium-corrected, 2603.28865)",
+  "changed": false
+ },
+ "ternary_multiplier": {
+  "verdict": "carry-free addition is available in radix 2 (signed digits), so the carry-chain advantage of ternary disappears in carry-free multipliers; native 32 nm CNTFET ternary adders are less efficient than binary for carry-propagate adders (Etiemble); remaining ternary advantage: wire/storage density (log2 3 bits per line) and PAM3-style links"
+ }
+}
