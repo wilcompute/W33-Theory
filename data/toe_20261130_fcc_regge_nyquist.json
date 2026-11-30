@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "cell_closure": {
+    "cell_edge_count": 19,
+    "displacement_rank": 18,
+    "body_diagonal_deficit_derivative_in_units_of_C": "-sqrt(3)",
+    "finite_flat_vertex_move_linear_constraint_residual": "-h**2"
+  },
+  "nyquist_line": {
+    "dispersion_polynomial": "16*c**3*lambda - 16*c**3 + c**2*lambda**2 - 36*c**2*lambda + 112*c**2 + 2*c*lambda**2 + 56*c*lambda - 176*c + lambda**2 - 36*lambda + 80",
+    "discriminant": "16*(c - 1)**4*(16*c**2 - 4*c + 61)",
+    "nyquist_surviving_lambda": "8/3",
+    "near_nyquist_diverging_lambda_coefficient": 576,
+    "even_torus_time_step_bounds": [
+      {
+        "side": 16,
+        "necessary_time_step_upper_bound": 0.013297954358288998
+      },
+      {
+        "side": 32,
+        "necessary_time_step_upper_bound": 0.003240388450706047
+      },
+      {
+        "side": 64,
+        "necessary_time_step_upper_bound": 0.0008049123577848504
+      },
+      {
+        "side": 128,
+        "necessary_time_step_upper_bound": 0.00020090515956326652
+      },
+      {
+        "side": 256,
+        "necessary_time_step_upper_bound": 5.0206124230518464e-05
+      }
+    ]
+  },
+  "numeric_grid_control": {
+    "side": 12,
+    "time_squared": "1/64",
+    "maximum_relative_fit_error": 5.715890800092291e-13,
+    "character_counts": {
+      "unit_circle": 1606,
+      "off_unit_circle": 112,
+      "nearly_degenerate": 9
+    }
+  }
+}
