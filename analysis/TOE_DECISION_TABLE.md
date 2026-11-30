@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12747)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12748)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -126,3 +126,8 @@
 | Joint MCMC with lensing (12747) | ΛCDM 1404.7; w₀w_a −8.8 (2 params, w₀ −0.85, w_a −0.54, ΔAIC +4.8); B′ −5.8 (3 params, ΔAIC −0.2, lensing +3.1) → B′ coupled DM "allowed, not favoured" (fβ ≲ 0.06) |
 | y′ floor vs M_VL (12747) | 0.413 (1.74 TeV) → 0.373 (4 TeV); hits the 0.35 falsifier near 6.5 TeV — quote the falsifier as y′_floor(M_VL) |
 | Native ternary cell (12747) | 1.585 b/cell but 0.79 b/sense op and half the margin; packing loses 0.9% |
+| Apparent crossing (12748) | B′ best gives DESI-shaped w_app (−0.92 today, crosses at z ≈ 0.8, −1.07 at z = 2) at half the w₀w_a amplitude; β < 0 never crosses |
+| Signed β (12748) | best still β = +0.075 (χ² 1399.1 ≈ B′); β < 0 only near ΛCDM |
+| y′ floor band (12748) | 1.74 TeV: 0.397 (0.346–0.454); 6 TeV: 0.344 (0.265–0.400); 8 TeV: 0.331 |
+| Collider reach (12748) | HL-LHC pair ~2–2.3 TeV; FCC-hh pair ~8–11 TeV covers the whole floor-relevant range; κ ~ 0.02–0.04, Δκ_t ~ 1e-4–1e-3 (unmeasurable) |
+| Ternary codes (12748) | Golay [11,6,5]₃ dense (1.16 cells/bit) but 3-level cells err 80–2000× more at equal swing |

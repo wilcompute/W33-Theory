@@ -1,0 +1,273 @@
+{
+ "apparent_w": {
+  "rows": {
+   "LCDM best": {
+    "w_app": {
+     "0.0": -1.0000000000000073,
+     "0.3": -0.9999999999999906,
+     "0.5": -0.9999999999999858,
+     "0.8": -0.9999999999999764,
+     "1.0": -1.000000000000033,
+     "1.5": -0.999999999999981,
+     "2.0": -1.0000000000000284
+    },
+    "desi_like_crossing": false
+   },
+   "w0wa best": {
+    "w_app": {
+     "0.0": -0.8567438145033863,
+     "0.3": -0.9728553272807403,
+     "0.5": -1.0255968044124348,
+     "0.8": -1.082732999388971,
+     "1.0": -1.1113009602005093,
+     "1.5": -1.162723095602568,
+     "2.0": -1.19700440175464
+    },
+    "desi_like_crossing": true
+   },
+   "B' best (beta > 0)": {
+    "w_app": {
+     "0.0": -0.9211868371368155,
+     "0.3": -0.9586618527321917,
+     "0.5": -0.9782841397375535,
+     "0.8": -1.0012757870520659,
+     "1.0": -1.0138412744639613,
+     "1.5": -1.0412949540119882,
+     "2.0": -1.0689270173777932
+    },
+    "desi_like_crossing": true
+   },
+   "coupled f=0.8, beta=-0.06, lambda=0.7": {
+    "w_app": {
+     "0.0": -0.9258157200449983,
+     "0.3": -0.9384044645809174,
+     "0.5": -0.939784792072814,
+     "0.8": -0.9328261427919339,
+     "1.0": -0.9228976031872662,
+     "1.5": -0.8816490763000407,
+     "2.0": -0.8197097152659486
+    },
+    "desi_like_crossing": false
+   },
+   "coupled f=0.8, beta=-0.12, lambda=0.7": {
+    "w_app": {
+     "0.0": -0.9126305195891332,
+     "0.3": -0.9074069068230367,
+     "0.5": -0.8924875664107219,
+     "0.8": -0.854084108684674,
+     "1.0": -0.8187086558742275,
+     "1.5": -0.7033123365637266,
+     "2.0": -0.566987749645051
+    },
+    "desi_like_crossing": false
+   },
+   "coupled f=1.0, beta=-0.15, lambda=1.0": {
+    "w_app": {
+     "0.0": -0.8231314116923603,
+     "0.3": -0.7697391851931267,
+     "0.5": -0.7090451150780932,
+     "0.8": -0.5940503630188043,
+     "1.0": -0.5103000152553914,
+     "1.5": -0.31309067772736887,
+     "2.0": -0.16349549358329796
+    },
+    "desi_like_crossing": false
+   },
+   "coupled f=0.8, beta=0.1, lambda=0.3": {
+    "w_app": {
+     "0.0": -0.9926064357405842,
+     "0.3": -0.999528233301684,
+     "0.5": -1.0021616547329302,
+     "0.8": -1.0026681560207986,
+     "1.0": -1.0005678744853128,
+     "1.5": -0.9856801938018549,
+     "2.0": -0.9545965900716832
+    },
+    "desi_like_crossing": true
+   },
+   "coupled f=1.0, beta=0.15, lambda=0.0": {
+    "w_app": {
+     "0.0": -0.9951532077735066,
+     "0.3": -0.983875075422811,
+     "0.5": -0.9702220753927643,
+     "0.8": -0.9380548041368731,
+     "1.0": -0.9077810190578219,
+     "1.5": -0.8005759920122083,
+     "2.0": -0.6582776839768201
+    },
+    "desi_like_crossing": false
+   }
+  },
+  "nec": "canonical minimally coupled scalars obey w >= -1; crossing needs an interaction (apparent), a ghost, or modified gravity"
+ },
+ "reach": {
+  "assumed": {
+   "HL_LHC_pair_excl_TeV": [
+    1.9,
+    2.3
+   ],
+   "HL_LHC_single_TeV_at_kappa_0p1": [
+    1.5,
+    2.0
+   ],
+   "FCC_hh_pair_excl_TeV": [
+    8,
+    11
+   ],
+   "FCC_hh_single_TeV": "15-20 (large couplings)"
+  },
+  "rows": [
+   {
+    "M_TeV": 1.74,
+    "floor": 0.4134044817536952,
+    "kappa": 0.04132815727330647,
+    "dkappa_t": -0.0008540082918035774,
+    "HL_LHC_pair": "within reach",
+    "FCC_pair": "within reach"
+   },
+   {
+    "M_TeV": 2.1,
+    "floor": 0.404283283089413,
+    "kappa": 0.033487798544880765,
+    "dkappa_t": -0.0005607163256912592,
+    "HL_LHC_pair": "within reach",
+    "FCC_pair": "within reach"
+   },
+   {
+    "M_TeV": 2.5,
+    "floor": 0.39580098915987,
+    "kappa": 0.027539558642032263,
+    "dkappa_t": -0.00037921364509896696,
+    "HL_LHC_pair": "beyond",
+    "FCC_pair": "within reach"
+   },
+   {
+    "M_TeV": 3.0,
+    "floor": 0.3868825121057218,
+    "kappa": 0.022432514322260278,
+    "dkappa_t": -0.00025160884940920623,
+    "HL_LHC_pair": "beyond",
+    "FCC_pair": "within reach"
+   },
+   {
+    "M_TeV": 4.0,
+    "floor": 0.37264811950137483,
+    "kappa": 0.016205373756193978,
+    "dkappa_t": -0.00013130706928897025,
+    "HL_LHC_pair": "beyond",
+    "FCC_pair": "within reach"
+   }
+  ],
+  "verdict": "HL-LHC can discover/exclude the partner only up to ~2-2.3 TeV; FCC-hh covers the whole range up to ~10 TeV, i.e. past the 6.5 TeV point where the floor meets 0.35. y' itself is hard to measure: kappa ~ 0.02-0.04 gives single-production rates ~1e-3 of kappa = 0.5 benchmarks and a ttH shift ~1e-3 -- the testable statement is 'a top partner exists below ~6.5 TeV with y' above the floor', with y' inferred from the partner's width/single-production at FCC-hh"
+ },
+ "codes": {
+  "rows": [
+   {
+    "binary_cell_p": 0.001,
+    "code": "binary Golay [23,12,7]",
+    "cell_p": 0.0009999999999999998,
+    "cells_per_bit": 1.9166666666666667,
+    "fail_per_bit": 7.267840486646095e-10
+   },
+   {
+    "binary_cell_p": 0.001,
+    "code": "binary BCH [31,21,5]",
+    "cell_p": 0.0009999999999999998,
+    "cells_per_bit": 1.4761904761904763,
+    "fail_per_bit": 2.0960081630802482e-07
+   },
+   {
+    "binary_cell_p": 0.001,
+    "code": "binary BCH [15,7,5]",
+    "cell_p": 0.0009999999999999998,
+    "cells_per_bit": 2.142857142857143,
+    "fail_per_bit": 6.441756686376996e-08
+   },
+   {
+    "binary_cell_p": 0.001,
+    "code": "ternary Golay [11,6,5]_3",
+    "cell_p": 0.08154544700514951,
+    "cells_per_bit": 1.1567045482143388,
+    "fail_per_bit": 0.005725087007341511
+   },
+   {
+    "binary_cell_p": 0.001,
+    "code": "ternary Hamming [13,10,3]_3",
+    "cell_p": 0.08154544700514951,
+    "cells_per_bit": 0.8202086796428947,
+    "fail_per_bit": 0.018113014056326763
+   },
+   {
+    "binary_cell_p": 0.0001,
+    "code": "binary Golay [23,12,7]",
+    "cell_p": 9.999999999999995e-05,
+    "cells_per_bit": 1.9166666666666667,
+    "fail_per_bit": 7.3679587414988e-14
+   },
+   {
+    "binary_cell_p": 0.0001,
+    "code": "binary BCH [31,21,5]",
+    "cell_p": 9.999999999999995e-05,
+    "cells_per_bit": 1.4761904761904763,
+    "fail_per_bit": 2.135986041571966e-10
+   },
+   {
+    "binary_cell_p": 0.0001,
+    "code": "binary BCH [15,7,5]",
+    "cell_p": 9.999999999999995e-05,
+    "cells_per_bit": 2.142857142857143,
+    "fail_per_bit": 6.494152573285129e-11
+   },
+   {
+    "binary_cell_p": 0.0001,
+    "code": "ternary Golay [11,6,5]_3",
+    "cell_p": 0.041970087995271146,
+    "cells_per_bit": 1.1567045482143388,
+    "fail_per_bit": 0.000995128373884268
+   },
+   {
+    "binary_cell_p": 0.0001,
+    "code": "ternary Hamming [13,10,3]_3",
+    "cell_p": 0.041970087995271146,
+    "cells_per_bit": 0.8202086796428947,
+    "fail_per_bit": 0.006381099594405027
+   },
+   {
+    "binary_cell_p": 1e-05,
+    "code": "binary Golay [23,12,7]",
+    "cell_p": 9.99999999999997e-06,
+    "cells_per_bit": 1.9166666666666667,
+    "fail_per_bit": 7.378045117451665e-18
+   },
+   {
+    "binary_cell_p": 1e-05,
+    "code": "binary BCH [31,21,5]",
+    "cell_p": 9.99999999999997e-06,
+    "cells_per_bit": 1.4761904761904763,
+    "fail_per_bit": 2.1400267390186677e-13
+   },
+   {
+    "binary_cell_p": 1e-05,
+    "code": "binary BCH [15,7,5]",
+    "cell_p": 9.99999999999997e-06,
+    "cells_per_bit": 2.142857142857143,
+    "fail_per_bit": 6.499415025739232e-14
+   },
+   {
+    "binary_cell_p": 1e-05,
+    "code": "ternary Golay [11,6,5]_3",
+    "cell_p": 0.021980165846876697,
+    "cells_per_bit": 1.1567045482143388,
+    "fail_per_bit": 0.00016139255185590226
+   },
+   {
+    "binary_cell_p": 1e-05,
+    "code": "ternary Hamming [13,10,3]_3",
+    "cell_p": 0.021980165846876697,
+    "cells_per_bit": 0.8202086796428947,
+    "fail_per_bit": 0.0020243357597089875
+   }
+  ],
+  "verdict": "the ternary Golay code is perfect and dense (1.16 cells/bit vs 1.48-2.14 for binary t = 2 codes), but at equal swing and noise a 3-level cell's error rate is ~400x (p_b = 1e-4) higher, so per-bit failure is orders of magnitude worse; ternary codes only make sense on channels that are natively ternary at adequate SNR"
+ }
+}

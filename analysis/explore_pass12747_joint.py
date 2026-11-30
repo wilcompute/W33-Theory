@@ -3,7 +3,7 @@ Likelihood = Planck 2018 distance priors (R, l_A, omega_b) + DESI DR2 BAO + Pant
 amplitude.  Lensing: the Pass 12746 amplitude scan of act_dr6_lenslike (actplanck_baseline) relative to CAMB at the reference LCDM
 (h = 0.6752, omega_c = 0.12) is fitted by a parabola in A; for each sample A = I_Limber(model)/I_Limber(ref) x (omega_c/0.12)^p with
 p calibrated against CAMB (theta*-fixed omega_c variations).  Growth ODE solved together with the background (coupled for B').
-usage: PASS12745_DATA=<dir> py -3 analysis/explore_pass12747_joint.py <LCDM|w0wa|Bprime> <nsteps>"""
+usage: PASS12745_DATA=<dir> py -3 analysis/explore_pass12747_joint.py <LCDM|w0wa|Bprime|Bsigned> <nsteps>"""
 import json, math, os, sys, time
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -104,7 +104,8 @@ print(f"Limber-vs-CAMB omega_c correction exponent p = {pcorr:.2f} (CAMB C_kk ra
 
 bounds = {"LCDM": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5)],
           "w0wa": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (-1.5, -0.3), (-3.0, 1.5)],
-          "Bprime": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (0.0, 0.3), (0.0, 2.0)]}
+          "Bprime": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (0.0, 0.3), (0.0, 2.0)],
+          "Bsigned": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (-0.3, 0.3), (0.0, 2.0)]}
 
 
 def chi2_tot(th):
@@ -117,7 +118,7 @@ def chi2_tot(th):
         kw = dict(w0=th[3], wa=th[4])
         if th[3] + th[4] >= 0:
             return np.inf, None
-    elif MODEL == "Bprime":
+    elif MODEL in ("Bprime", "Bsigned"):
         kw = dict(f=th[3], beta=th[4], lam=th[5])
     try:
         E, cum, rho, dm = solve(wb, wc, v0, "w0wa" if MODEL == "w0wa" else "B", **kw)
@@ -136,7 +137,8 @@ def lnp(th):
     return -0.5 * c if np.isfinite(c) else -np.inf
 
 
-start = {"LCDM": [0.02240, 0.1190, 0.33], "w0wa": [0.02240, 0.1195, 0.30, -0.8, -0.7], "Bprime": [0.02240, 0.1200, 0.27, 0.7, 0.06, 0.7]}[MODEL]
+start = {"LCDM": [0.02240, 0.1190, 0.33], "w0wa": [0.02240, 0.1195, 0.30, -0.8, -0.7], "Bprime": [0.02240, 0.1200, 0.27, 0.7, 0.06, 0.7],
+         "Bsigned": [0.02240, 0.1195, 0.30, 0.7, -0.05, 0.7]}[MODEL]
 t0 = time.time(); c0, i0 = chi2_tot(start); print(f"{MODEL} start chi2 {c0:.2f} {i0} ({(time.time()-t0)*1e3:.1f} ms)", flush=True)
 from scipy.optimize import minimize
 best = start
@@ -171,7 +173,8 @@ out = dict(model=MODEL, nsteps=NSTEP, walkers=nw, tau=tau.tolist(), burn=burn, n
            acceptance=float(np.mean(S.acceptance_fraction)), best=list(map(float, bp)), chi2_best=cb, parts=info,
            mean=ch.mean(0).tolist(), std=ch.std(0).tolist(), q025=np.percentile(ch, 2.5, axis=0).tolist(), q975=np.percentile(ch, 97.5, axis=0).tolist(),
            logdet_cov=float(np.linalg.slogdet(2 * math.pi * np.cov(ch.T))[1]), runtime_s=time.time() - t0, lens=dict(A0=A0, sigA=sigA, pcorr=pcorr))
-if MODEL == "Bprime":
+if MODEL in ("Bprime", "Bsigned"):
+    out["P_beta_neg"] = float(np.mean(ch[:, 4] < 0))
     fb = ch[:, 3] * ch[:, 4]; b2f = ch[:, 4] ** 2 * ch[:, 3]
     out["f_beta"] = [float(np.percentile(fb, q)) for q in (2.5, 50, 97.5)]; out["beta2_f_95"] = float(np.percentile(b2f, 95))
     out["P_beta_gt_0p02"] = float(np.mean(ch[:, 4] > 0.02))
