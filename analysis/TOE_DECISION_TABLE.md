@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12740)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12741)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -95,3 +95,8 @@
 | B′ coupled component (12740) | must be a light boson, 5e-21 eV < m < 0.02 eV (GeV coupled DM is radiatively off by 5e42) |
 | Hybrid + axino (12740) | evidence 0.006 → 0.034 (W = 15); shares f_a = μ0 axion with A |
 | A's axion target (12740) | 230 μeV = 55.6 GHz; g_eff (19% DM) 3.9e-14 KSVZ; MADMAX 2030s; above ALPHA |
+| One axion for A and B′ (12741) | no in field theory (PQ radial mode overshoots by 2e84); only if f_a is set by the quintessence modulus; 50% needs θ_i = 0.94π |
+| Light axino (12741) | needs m₃/₂ ≥ 2e6 GeV sequestered to 3e-10 and KSVZ quarks < 85 TeV; hybrid+axino evidence 0.034 → 0.008 |
+| B′ light boson vs DESI (12741) | χ² 1.8 (ΛCDM 6.3); wave suppression at k ≥ 490 h/Mpc, off S8 scales |
+| B′ vs streams (12741) | survivors need force ≤ 4%: f = 1, β = 0.1 best; a 19% coupled fraction needs ~8% for its best fit |
+| Ternary radix (12741) | 3 levels optimal only for SNR 21.3–24.0 dB (GDDR7 PAM3); weights pack 5 trits/byte at 99.1% |

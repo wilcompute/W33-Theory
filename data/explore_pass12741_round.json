@@ -1,0 +1,472 @@
+{
+ "one_axion": {
+  "theta_needed": {
+   "0.19": {
+    "theta": 2.424417598589655,
+    "theta_over_pi": 0.7717160898690523
+   },
+   "0.5": {
+    "theta": 2.947639209528979,
+    "theta_over_pi": 0.938262701296048
+   }
+  },
+  "Lambda_cap_eV": 0.02099112239071294,
+  "overshoot": {
+   "field-theory PQ radial mode (Lambda ~ f_a)": 1.94833700839268e+84,
+   "QCD (Lambda ~ 0.2 GeV, also breaks EP via nucleon masses)": 8.240951141375134e+39
+  },
+  "hidden_alp": [
+   {
+    "m_eV": 5e-21,
+    "f_max_GeV": 88125443.84437801,
+    "omega_max": 6.503821723214699e-18
+   },
+   {
+    "m_eV": 1e-18,
+    "f_max_GeV": 440627.2192218901,
+    "omega_max": 2.2994482220567466e-21
+   },
+   {
+    "m_eV": 1e-12,
+    "f_max_GeV": 0.4406272192218901,
+    "omega_max": 2.2994482220567468e-30
+   },
+   {
+    "m_eV": 1e-06,
+    "f_max_GeV": 4.406272192218901e-07,
+    "omega_max": 2.299448222056747e-39
+   },
+   {
+    "m_eV": 0.00023,
+    "f_max_GeV": 1.9157705183560436e-09,
+    "omega_max": 6.592222857429904e-43
+   }
+  ],
+  "verdict": "a QCD axion cannot be B''s coupled component if m(phi) comes from any field-theory sector: the PQ radial mode overshoots the quintessence potential by ~2e84 and a phi-dependent Lambda_QCD by ~1e40 (and violates EP); a hidden ALP whose confining scale obeys the cap cannot be the dark matter (Omega << 1e-10). Only loophole: a geometric decay constant f(phi) set by the quintessence modulus itself (no radial mode); then rho ~ m n ~ n/f(phi), EP-safe. Even then 50% needs theta_i = 0.94 pi (19% needs theta_i = 0.77 pi). Unification is not generic."
+ },
+ "light_axino": {
+  "m32_min_GeV": 2340130.906679284,
+  "sequestering_eps": 3.204948910590103e-10,
+  "y_max_soft": 3.4414423257272857e-06,
+  "y_max_amsb": 0.0002249678301383613,
+  "M_KSVZ_max_GeV": 85347.76967803668,
+  "y_min": 8.064516129032257e-08,
+  "p_y": 0.22981323446343196,
+  "gravitino_lifetime_s": 1.9029490271909808e-06,
+  "evidence_hybrid_axino": 0.007813649971756688,
+  "verdict": "m_soft ~ 1e10 GeV forces m_3/2 >= 2e6 GeV for any mediation (M_mess >= sqrt F); an MeV axino needs the PQ sector sequestered to <= 3e-10 AND a KSVZ Yukawa y <= 3e-6, i.e. KSVZ quarks lighter than ~90 TeV -- a coloured state far below the soft scale. Log prior on y gives P ~ 0.23; hybrid+axino evidence 0.034 -> ~0.008, back near hybrid+bino"
+ },
+ "Bprime_light_boson_fit": {
+  "points": [
+   {
+    "f": 0.5,
+    "beta": 0.1,
+    "lam": 0.9,
+    "w0": -0.8795598023835797,
+    "wa": -0.28352576753293757,
+    "chi2": 3.3401041964415796,
+    "sigma8_ratio": 0.992783029863404
+   },
+   {
+    "f": 0.5,
+    "beta": 0.1,
+    "lam": 1.1,
+    "w0": -0.8122923398234483,
+    "wa": -0.4102730200230811,
+    "chi2": 9.516685727835597,
+    "sigma8_ratio": 0.983713105905653
+   },
+   {
+    "f": 0.5,
+    "beta": 0.1,
+    "lam": 1.3,
+    "w0": -0.7283514665974795,
+    "wa": -0.5511870270370428,
+    "chi2": 26.70271957018102,
+    "sigma8_ratio": 0.971050237292374
+   },
+   {
+    "f": 0.5,
+    "beta": 0.2,
+    "lam": 0.9,
+    "w0": -0.90139793166096,
+    "wa": -0.2730257702455475,
+    "chi2": 1.807206732162864,
+    "sigma8_ratio": 1.013070707813591
+   },
+   {
+    "f": 0.5,
+    "beta": 0.2,
+    "lam": 1.1,
+    "w0": -0.8285815041339618,
+    "wa": -0.45197228165688375,
+    "chi2": 4.194362881099266,
+    "sigma8_ratio": 1.0052035131624821
+   },
+   {
+    "f": 0.5,
+    "beta": 0.2,
+    "lam": 1.3,
+    "w0": -0.737854738618551,
+    "wa": -0.6500223969575224,
+    "chi2": 15.520858100785158,
+    "sigma8_ratio": 0.9939399010453778
+   },
+   {
+    "f": 0.5,
+    "beta": 0.3,
+    "lam": 0.9,
+    "w0": -0.9336786771859118,
+    "wa": -0.18181492399904342,
+    "chi2": 2.4768109643120804,
+    "sigma8_ratio": 1.037778028720082
+   },
+   {
+    "f": 0.5,
+    "beta": 0.3,
+    "lam": 1.1,
+    "w0": -0.8571384078462446,
+    "wa": -0.40008699584066626,
+    "chi2": 2.127207262425257,
+    "sigma8_ratio": 1.030814976920765
+   },
+   {
+    "f": 0.5,
+    "beta": 0.3,
+    "lam": 1.3,
+    "w0": -0.7597415193719855,
+    "wa": -0.6508191904428052,
+    "chi2": 9.35698774833702,
+    "sigma8_ratio": 1.020596483184985
+   },
+   {
+    "f": 0.19,
+    "beta": 0.16,
+    "lam": 0.9,
+    "w0": -0.8763928470106165,
+    "wa": -0.25328795005908517,
+    "chi2": 4.929985204476096,
+    "sigma8_ratio": 0.9870670010579133
+   },
+   {
+    "f": 0.19,
+    "beta": 0.16,
+    "lam": 1.1,
+    "w0": -0.8106866924553404,
+    "wa": -0.3618917650641791,
+    "chi2": 13.008475819902621,
+    "sigma8_ratio": 0.9774553695619093
+   },
+   {
+    "f": 0.19,
+    "beta": 0.16,
+    "lam": 1.3,
+    "w0": -0.7281419601397787,
+    "wa": -0.4859390853242081,
+    "chi2": 33.12731730150088,
+    "sigma8_ratio": 0.9641615458672194
+   },
+   {
+    "f": 0.19,
+    "beta": 0.3,
+    "lam": 0.9,
+    "w0": -0.8799489091497688,
+    "wa": -0.2872110778007743,
+    "chi2": 3.1693815568420023,
+    "sigma8_ratio": 0.994072781402233
+   },
+   {
+    "f": 0.19,
+    "beta": 0.3,
+    "lam": 1.1,
+    "w0": -0.8122534347374807,
+    "wa": -0.4179299454539784,
+    "chi2": 9.085507801538395,
+    "sigma8_ratio": 0.9851443696911927
+   },
+   {
+    "f": 0.19,
+    "beta": 0.3,
+    "lam": 1.3,
+    "w0": -0.7277910708586176,
+    "wa": -0.5634564652598357,
+    "chi2": 25.832229232180865,
+    "sigma8_ratio": 0.9726603399405113
+   },
+   {
+    "f": 0.19,
+    "beta": 0.45,
+    "lam": 0.9,
+    "w0": -0.8859564686279332,
+    "wa": -0.29517850238962906,
+    "chi2": 2.3280924885226706,
+    "sigma8_ratio": 1.0021381415035384
+   },
+   {
+    "f": 0.19,
+    "beta": 0.45,
+    "lam": 1.1,
+    "w0": -0.8161158791649505,
+    "wa": -0.4462285669948641,
+    "chi2": 6.734618990507877,
+    "sigma8_ratio": 0.9937734855768597
+   },
+   {
+    "f": 0.19,
+    "beta": 0.45,
+    "lam": 1.3,
+    "w0": -0.7291339085804854,
+    "wa": -0.6138202243151302,
+    "chi2": 21.102115606184324,
+    "sigma8_ratio": 0.9819657253509153
+   },
+   {
+    "f": 1.0,
+    "beta": 0.1,
+    "lam": 0.9,
+    "w0": -0.9079371831697379,
+    "wa": -0.25804335221913466,
+    "chi2": 1.8087375241118078,
+    "sigma8_ratio": 1.0162135799449445
+   },
+   {
+    "f": 1.0,
+    "beta": 0.1,
+    "lam": 1.1,
+    "w0": -0.8341750349851744,
+    "wa": -0.4460154062866883,
+    "chi2": 3.5530832753613755,
+    "sigma8_ratio": 1.0084514552950614
+   },
+   {
+    "f": 1.0,
+    "beta": 0.1,
+    "lam": 1.3,
+    "w0": -0.742145065455059,
+    "wa": -0.6542708625457834,
+    "chi2": 13.935658921070232,
+    "sigma8_ratio": 0.9972963906425407
+   }
+  ],
+  "best": {
+   "f=0.5": {
+    "f": 0.5,
+    "beta": 0.2,
+    "lam": 0.9,
+    "w0": -0.90139793166096,
+    "wa": -0.2730257702455475,
+    "chi2": 1.807206732162864,
+    "sigma8_ratio": 1.013070707813591
+   },
+   "f=0.19": {
+    "f": 0.19,
+    "beta": 0.45,
+    "lam": 0.9,
+    "w0": -0.8859564686279332,
+    "wa": -0.29517850238962906,
+    "chi2": 2.3280924885226706,
+    "sigma8_ratio": 1.0021381415035384
+   },
+   "f=1.0": {
+    "f": 1.0,
+    "beta": 0.1,
+    "lam": 0.9,
+    "w0": -0.9079371831697379,
+    "wa": -0.25804335221913466,
+    "chi2": 1.8087375241118078,
+    "sigma8_ratio": 1.0162135799449445
+   }
+  },
+  "chi2_LCDM": 6.32978571237748,
+  "jeans": [
+   {
+    "m_eV": 5e-21,
+    "kJ_hMpc": 491.59359496187454
+   },
+   {
+    "m_eV": 1e-20,
+    "kJ_hMpc": 695.2183291708291
+   },
+   {
+    "m_eV": 1e-18,
+    "kJ_hMpc": 6952.18329170829
+   },
+   {
+    "m_eV": 1e-12,
+    "kJ_hMpc": 6952183.291708291
+   }
+  ],
+  "verdict": "wave suppression sets in at k_J >= 470 h/Mpc for m >= 5e-21 eV: far below S8 scales (k <~ 1), so the light-boson identity changes nothing at the background/S8 level; the coupled-fluid fit stands"
+ },
+ "streams": {
+  "rows": [
+   {
+    "f": 0.5,
+    "beta": 0.1,
+    "force_coupled": 0.020000000000000004,
+    "host_extra": 0.010000000000000002,
+    "vs_KK_0p1": 0.10000000000000002,
+    "vs_sens_0p04": 0.25000000000000006
+   },
+   {
+    "f": 0.5,
+    "beta": 0.2,
+    "force_coupled": 0.08000000000000002,
+    "host_extra": 0.04000000000000001,
+    "vs_KK_0p1": 0.4000000000000001,
+    "vs_sens_0p04": 1.0000000000000002
+   },
+   {
+    "f": 0.5,
+    "beta": 0.3,
+    "force_coupled": 0.18,
+    "host_extra": 0.09,
+    "vs_KK_0p1": 0.8999999999999999,
+    "vs_sens_0p04": 2.25
+   },
+   {
+    "f": 0.19,
+    "beta": 0.16,
+    "force_coupled": 0.0512,
+    "host_extra": 0.009728,
+    "vs_KK_0p1": 0.09728,
+    "vs_sens_0p04": 0.2432
+   },
+   {
+    "f": 1.0,
+    "beta": 0.1,
+    "force_coupled": 0.020000000000000004,
+    "host_extra": 0.020000000000000004,
+    "vs_KK_0p1": 0.20000000000000004,
+    "vs_sens_0p04": 0.5000000000000001
+   }
+  ],
+  "KK06": "~10% of gravity excluded (Sgr leading arm lost); simulated sensitivity ~4%",
+  "caveat": "the bound assumes the satellite's stars sit in a coupled-DM halo; in B' only fraction f is coupled, so the satellite differential acceleration is ~ f * f_sat * 2 beta^2; Keselman et al. dispute strong-force regime",
+  "verdict": "beta = 0.1, f = 0.5: host-induced extra force 1% of gravity, 4x below KK06 sensitivity; beta = 0.2 reaches 4%; streams cap beta <~ 0.2 for f = 0.5, the same region the DESI fit uses at most -- a near-term but not decisive test",
+  "joint_ok": [
+   {
+    "f": 0.5,
+    "beta": 0.1,
+    "lam": 0.9,
+    "chi2": 3.3401041964415796,
+    "host_extra": 0.010000000000000002
+   },
+   {
+    "f": 0.19,
+    "beta": 0.3,
+    "lam": 0.9,
+    "chi2": 3.1693815568420023,
+    "host_extra": 0.0342
+   },
+   {
+    "f": 1.0,
+    "beta": 0.1,
+    "lam": 0.9,
+    "chi2": 1.8087375241118078,
+    "host_extra": 0.020000000000000004
+   },
+   {
+    "f": 1.0,
+    "beta": 0.1,
+    "lam": 1.1,
+    "chi2": 3.5530832753613755,
+    "host_extra": 0.020000000000000004
+   }
+  ],
+  "tradeoff": "DESI gain ~ f beta ~ 0.1; stream force = 2 (f beta)^2 / f = 0.02/f -> for the best chi2 ~1.8 a 19% component needs ~8% of gravity (near the KK 10% line), while f = 1 needs 2%; a 19% component survives only at chi2 ~3.2 (force 3.4%)"
+ },
+ "levels": {
+  "table": [
+   {
+    "snr_dB": 6,
+    "L_max_1e12": 1
+   },
+   {
+    "snr_dB": 8,
+    "L_max_1e12": 1
+   },
+   {
+    "snr_dB": 10,
+    "L_max_1e12": 1
+   },
+   {
+    "snr_dB": 12,
+    "L_max_1e12": 1
+   },
+   {
+    "snr_dB": 14,
+    "L_max_1e12": 1
+   },
+   {
+    "snr_dB": 16,
+    "L_max_1e12": 1
+   },
+   {
+    "snr_dB": 18,
+    "L_max_1e12": 2
+   },
+   {
+    "snr_dB": 20,
+    "L_max_1e12": 2
+   },
+   {
+    "snr_dB": 22,
+    "L_max_1e12": 3
+   },
+   {
+    "snr_dB": 24,
+    "L_max_1e12": 3
+   },
+   {
+    "snr_dB": 26,
+    "L_max_1e12": 4
+   },
+   {
+    "snr_dB": 28,
+    "L_max_1e12": 6
+   },
+   {
+    "snr_dB": 30,
+    "L_max_1e12": 7
+   }
+  ],
+  "snr_needed_dB": {
+   "2": 16.944644707631845,
+   "3": 21.253589362153534,
+   "4": 24.003611877099193,
+   "8": 30.262156943042466,
+   "16": 36.345763833799374
+  },
+  "gddr7_eff": 0.9463946303571862,
+  "trits_per_byte_eff": 0.9906015629507225,
+  "verdict": "at memory-class error rates 3 levels is optimal only in a 2.7 dB window (SNR 21.3-24.0 dB); above it 4+ levels win, below it binary; GDDR7 PAM3 sits there (1.5 b/symbol, 94.6% of log2 3); ternary weights pack 5 trits/byte at 99.1%, so native ternary storage cells buy density only via levels-per-cell, where flash already uses 8-16 levels"
+ },
+ "dark_dimension_vs_mu0": {
+  "rows": [
+   {
+    "inv_R_eV": 0.01,
+    "M_star_GeV": 211319392.8594745,
+    "ratio_to_mu0": 0.008520943260462682
+   },
+   {
+    "inv_R_eV": 0.1,
+    "M_star_GeV": 455273830.6529279,
+    "ratio_to_mu0": 0.018357815752134188
+   },
+   {
+    "inv_R_eV": 1.0,
+    "M_star_GeV": 980857734.2223688,
+    "ratio_to_mu0": 0.039550715089611645
+   }
+  ],
+  "inv_R_needed_eV": 16163.558513115586,
+  "verdict": "M_* = mu0 would need 1/R ~ 16 keV (R ~ 12 pm), far from the micron dark dimension; the 1e9-1e10 GeV species scale is a near-miss by 30-40x, not a coincidence"
+ },
+ "evidence_W15": {
+  "A-escape": 0.0565,
+  "Bprime": 0.0545,
+  "hybrid+axino (light-axino cost)": 0.007813649971756688,
+  "hybrid+bino": 0.006
+ }
+}
