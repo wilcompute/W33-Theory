@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "noncommuting_matrix_checks": 400,
+  "rows": [
+    {
+      "mu": 1000,
+      "lepton_over_down": [
+        0.21263157894736512,
+        2.2396992481202984,
+        0.7369992716678805
+      ],
+      "spread": 10.533239038189686,
+      "minimum_abs_Clebsch_ratio_or_inverse": 10.533239038189686,
+      "minimum_worst_multiplicative_error_with_c_1_5": 2.649935727294744,
+      "minimum_worst_multiplicative_error_with_c_3": 1.8737875224786193
+    },
+    {
+      "mu": 20000000000000000,
+      "lepton_over_down": [
+        0.42208106470635043,
+        4.446733697083195,
+        1.6195204861261583
+      ],
+      "spread": 10.53525985624792,
+      "minimum_abs_Clebsch_ratio_or_inverse": 10.53525985624792,
+      "minimum_worst_multiplicative_error_with_c_1_5": 2.6501899122198673,
+      "minimum_worst_multiplicative_error_with_c_3": 1.8739672583628493
+    }
+  ]
+}
