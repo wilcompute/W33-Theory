@@ -1,0 +1,479 @@
+{
+ "stream_sim": {
+  "runs": [
+   {
+    "eps": 0.0,
+    "lead": 1024,
+    "trail": 962,
+    "ratio": 1.0644490644490645,
+    "ratio_err": 0.04779439762286571,
+    "stripped_frac": 0.22066666666666665,
+    "r_peri": 11.884363099834099
+   },
+   {
+    "eps": 0.02,
+    "lead": 1097,
+    "trail": 979,
+    "ratio": 1.1205311542390195,
+    "ratio_err": 0.04926550633311994,
+    "stripped_frac": 0.23066666666666666,
+    "r_peri": 11.724854515093597
+   },
+   {
+    "eps": 0.04,
+    "lead": 1198,
+    "trail": 1127,
+    "ratio": 1.0629991126885536,
+    "ratio_err": 0.04411172218303379,
+    "stripped_frac": 0.2583333333333333,
+    "r_peri": 11.570825361965172
+   },
+   {
+    "eps": 0.07,
+    "lead": 1471,
+    "trail": 1333,
+    "ratio": 1.1035258814703677,
+    "ratio_err": 0.04173016643996003,
+    "stripped_frac": 0.3115555555555556,
+    "r_peri": 11.34939248074394
+   },
+   {
+    "eps": 0.1,
+    "lead": 1516,
+    "trail": 1692,
+    "ratio": 0.8959810874704491,
+    "ratio_err": 0.03168591423797711,
+    "stripped_frac": 0.3564444444444445,
+    "r_peri": 11.138695803351059
+   },
+   {
+    "eps": 0.15,
+    "lead": 1820,
+    "trail": 2379,
+    "ratio": 0.7650273224043715,
+    "ratio_err": 0.023824125504294538,
+    "stripped_frac": 0.46655555555555556,
+    "r_peri": 10.809260868886534
+   },
+   {
+    "eps": 0.25,
+    "lead": 2358,
+    "trail": 3607,
+    "ratio": 0.6537288605489326,
+    "ratio_err": 0.01731242523602523,
+    "stripped_frac": 0.6627777777777778,
+    "r_peri": 10.220711638391618
+   }
+  ],
+  "eps_star_25pct": 0.1372819708865876,
+  "cases": {
+   "f=1.0, beta=0.1": {
+    "f": 1.0,
+    "beta": 0.1,
+    "eps_full_formula": 0.020000000000000004,
+    "eps_partial": 0.020000000000000004
+   },
+   "f=0.5, beta=0.2": {
+    "f": 0.5,
+    "beta": 0.2,
+    "eps_full_formula": 0.04000000000000001,
+    "eps_partial": 0.020000000000000004
+   },
+   "f=0.5, beta=0.3": {
+    "f": 0.5,
+    "beta": 0.3,
+    "eps_full_formula": 0.09,
+    "eps_partial": 0.045
+   },
+   "f=0.19, beta=0.45": {
+    "f": 0.19,
+    "beta": 0.45,
+    "eps_full_formula": 0.07695,
+    "eps_partial": 0.014620500000000002
+   },
+   "f=0.19, beta=0.53": {
+    "f": 0.19,
+    "beta": 0.53,
+    "eps_full_formula": 0.10674200000000002,
+    "eps_partial": 0.020280980000000004
+   }
+  },
+  "verdict": "with a partly coupled satellite the satellite centre feels eps = 2 (f beta)^2 -- the SAME combination f beta that the DESI fit measures, so the stream test has no lever on f; all DESI-preferred points have eps ~ 0.015-0.045, while this toy needs eps ~ 0.14 for a 25% leading/trailing asymmetry (no signal within 5% below eps = 0.07); KK06 quote ~4% sensitivity with a live satellite, so B' sits at or below the most optimistic sensitivity"
+ },
+ "geometric_axion": {
+  "rows": [
+   {
+    "k": 1,
+    "beta": 1.4142135623730951,
+    "lam": 0.8,
+    "w0": -0.9118941125260327,
+    "wa": -0.2310420846387977,
+    "chi2": 2.193834579506342,
+    "sigma8_ratio": 1.0247428994606138,
+    "eps_stream": 0.14440000000000006,
+    "fa_drift_per_0p1Mpl": 0.15190991016890898
+   },
+   {
+    "k": 3,
+    "beta": 0.816496580927726,
+    "lam": 0.9,
+    "w0": -0.8922350987296671,
+    "wa": -0.28986595556080935,
+    "chi2": 1.9777584812912208,
+    "sigma8_ratio": 1.0162526735412674,
+    "eps_stream": 0.04813333333333333,
+    "fa_drift_per_0p1Mpl": 0.08507559577726931
+   },
+   {
+    "k": 7,
+    "beta": 0.5345224838248488,
+    "lam": 0.8,
+    "w0": -0.9182786265254675,
+    "wa": -0.2220440992737725,
+    "chi2": 2.1198870440615405,
+    "sigma8_ratio": 1.0093659433765225,
+    "eps_stream": 0.020628571428571434,
+    "fa_drift_per_0p1Mpl": 0.05490661706757183
+   }
+  ],
+  "chi2_LCDM": 6.32978571237748,
+  "caveat": "the modulus must not also set the SM gauge kinetic functions (else varying alpha / EP violation); f_a = mu0 then holds only today, drifting ~5-8% per 0.1 M_Pl of field motion"
+ },
+ "ksvz_quark": {
+  "relic": [
+   {
+    "M_TeV": 2.0,
+    "omega_h2": 0.047285521285715205
+   },
+   {
+    "M_TeV": 10.0,
+    "omega_h2": 1.18213803214288
+   },
+   {
+    "M_TeV": 30.0,
+    "omega_h2": 10.639242289285919
+   },
+   {
+    "M_TeV": 85.0,
+    "omega_h2": 85.40947282232308
+   }
+  ],
+  "window_TeV": [
+   10.0,
+   85
+  ],
+  "p_y": 0.1305337027693278,
+  "evidence_hybrid_axino": 0.004438145894157145,
+  "verdict": "a stable 10-85 TeV coloured quark overcloses (Omega h^2 ~ 1-90), so it must mix with SM quarks (hypercharge -1/3 or 2/3) and decay; the Brandenburg-Steffen rate needs M_Q > T_R = 10 TeV; window 10-85 TeV, P(y) = 0.13, hybrid evidence 0.0045 -- below hybrid+bino; FCC-hh reach for a vector-like quark is ~10 TeV, so only the bottom edge is testable"
+ },
+ "mesogenesis_share": {
+  "f_meso_min": 0.19900497512437812,
+  "f_meso_kin_max": 0.8638805970149255,
+  "belle_cap": 0.5,
+  "coupled_fraction_range": [
+   0.5,
+   0.8009950248756219
+  ],
+  "verdict": "dark-baryon carriers >= 1 GeV and n_dark = n_B give Omega_meso >= 20% of the dark matter; with the Belle cap of 50% B' has a coupled fraction 0.50-0.80 and f beta ~ 0.1 needs beta 0.12-0.20; mesogenesis cannot be squeezed out"
+ },
+ "coded_ternary": {
+  "table": [
+   {
+    "snr_dB": -2.0,
+    "C": 0.35285952538675674,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": -1.5,
+    "C": 0.3861310899846023,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": -1.0,
+    "C": 0.42172191260182623,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": -0.5,
+    "C": 0.4596703990374152,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 0.0,
+    "C": 0.5,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 0.5,
+    "C": 0.5427186014095992,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 1.0,
+    "C": 0.5878183173461944,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 1.5,
+    "C": 0.6352756971011545,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 2.0,
+    "C": 0.6850523348754931,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 2.5,
+    "C": 0.7370958488329611,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 3.0,
+    "C": 0.7913411774557781,
+    "L_min_90": 2
+   },
+   {
+    "snr_dB": 3.5,
+    "C": 0.8477121270390636,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 4.0,
+    "C": 0.9061230956503127,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 4.5,
+    "C": 0.9664808962286497,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 5.0,
+    "C": 1.0286866043033975,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 5.5,
+    "C": 1.092637363149104,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 6.0,
+    "C": 1.1582280898131299,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 6.5,
+    "C": 1.2253530379812365,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 7.0,
+    "C": 1.2939071867810155,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 7.5,
+    "C": 1.3637874372593235,
+    "L_min_90": 3
+   },
+   {
+    "snr_dB": 8.0,
+    "C": 1.4348936095851428,
+    "L_min_90": 4
+   },
+   {
+    "snr_dB": 8.5,
+    "C": 1.5071292435031576,
+    "L_min_90": 4
+   },
+   {
+    "snr_dB": 9.0,
+    "C": 1.580402211956512,
+    "L_min_90": 4
+   },
+   {
+    "snr_dB": 9.5,
+    "C": 1.6546251631020088,
+    "L_min_90": 4
+   },
+   {
+    "snr_dB": 10.0,
+    "C": 1.7297158093186487,
+    "L_min_90": 4
+   },
+   {
+    "snr_dB": 10.5,
+    "C": 1.8055970835280968,
+    "L_min_90": 4
+   },
+   {
+    "snr_dB": 11.0,
+    "C": 1.8821971835214308,
+    "L_min_90": 5
+   },
+   {
+    "snr_dB": 11.5,
+    "C": 1.959449524345991,
+    "L_min_90": 5
+   },
+   {
+    "snr_dB": 12.0,
+    "C": 2.0372926174527133,
+    "L_min_90": 5
+   },
+   {
+    "snr_dB": 12.5,
+    "C": 2.115669893501161,
+    "L_min_90": 5
+   },
+   {
+    "snr_dB": 13.0,
+    "C": 2.1945294836815226,
+    "L_min_90": 5
+   },
+   {
+    "snr_dB": 13.5,
+    "C": 2.2738239723057863,
+    "L_min_90": 6
+   },
+   {
+    "snr_dB": 14.0,
+    "C": 2.3535101313644176,
+    "L_min_90": 6
+   },
+   {
+    "snr_dB": 14.5,
+    "C": 2.433548645821068,
+    "L_min_90": 6
+   },
+   {
+    "snr_dB": 15.0,
+    "C": 2.5139038366752597,
+    "L_min_90": 6
+   },
+   {
+    "snr_dB": 15.5,
+    "C": 2.5945433872860195,
+    "L_min_90": 7
+   },
+   {
+    "snr_dB": 16.0,
+    "C": 2.6754380771243014,
+    "L_min_90": 7
+   },
+   {
+    "snr_dB": 16.5,
+    "C": 2.7565615260026353,
+    "L_min_90": 7
+   },
+   {
+    "snr_dB": 17.0,
+    "C": 2.837889950902442,
+    "L_min_90": 7
+   },
+   {
+    "snr_dB": 17.5,
+    "C": 2.919401936764064,
+    "L_min_90": 8
+   },
+   {
+    "snr_dB": 18.0,
+    "C": 3.00107822200099,
+    "L_min_90": 8
+   },
+   {
+    "snr_dB": 18.5,
+    "C": 3.082901499026808,
+    "L_min_90": 8
+   },
+   {
+    "snr_dB": 19.0,
+    "C": 3.1648562297209546,
+    "L_min_90": 9
+   },
+   {
+    "snr_dB": 19.5,
+    "C": 3.2469284754887595,
+    "L_min_90": 9
+   },
+   {
+    "snr_dB": 20.0,
+    "C": 3.3291057413758973,
+    "L_min_90": 10
+   },
+   {
+    "snr_dB": 20.5,
+    "C": 3.4113768335627683,
+    "L_min_90": 10
+   },
+   {
+    "snr_dB": 21.0,
+    "C": 3.4937317294779615,
+    "L_min_90": 10
+   },
+   {
+    "snr_dB": 21.5,
+    "C": 3.5761614597213986,
+    "L_min_90": 11
+   },
+   {
+    "snr_dB": 22.0,
+    "C": 3.658658000968274,
+    "L_min_90": 11
+   },
+   {
+    "snr_dB": 22.5,
+    "C": 3.7412141790272844,
+    "L_min_90": 12
+   },
+   {
+    "snr_dB": 23.0,
+    "C": 3.823823581245203,
+    "L_min_90": 13
+   },
+   {
+    "snr_dB": 23.5,
+    "C": 3.906480477479764,
+    "L_min_90": 13
+   },
+   {
+    "snr_dB": 24.0,
+    "C": 3.9891797489006238,
+    "L_min_90": 14
+   },
+   {
+    "snr_dB": 24.5,
+    "C": 4.071916823920809,
+    "L_min_90": 14
+   },
+   {
+    "snr_dB": 25.0,
+    "C": 4.154687620606403,
+    "L_min_90": 15
+   },
+   {
+    "snr_dB": 25.5,
+    "C": 4.237488494958638,
+    "L_min_90": 16
+   },
+   {
+    "snr_dB": 26.0,
+    "C": 4.320316194508696,
+    "L_min_90": 16
+   }
+  ],
+  "band_L3_dB": [
+   3.5,
+   7.5
+  ],
+  "verdict": "with capacity-approaching codes more levels never hurt; the smallest alphabet within 90% of capacity is 3 only in a narrow SNR band; ternary keeps a niche as the cheapest near-capacity alphabet there"
+ },
+ "evidence_W15": {
+  "A-escape": 0.0565,
+  "Bprime": 0.0545,
+  "hybrid+bino": 0.006,
+  "hybrid+axino (10-85 TeV window)": 0.004438145894157145
+ }
+}

@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12741)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12742)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -100,3 +100,8 @@
 | B′ light boson vs DESI (12741) | χ² 1.8 (ΛCDM 6.3); wave suppression at k ≥ 490 h/Mpc, off S8 scales |
 | B′ vs streams (12741) | survivors need force ≤ 4%: f = 1, β = 0.1 best; a 19% coupled fraction needs ~8% for its best fit |
 | Ternary radix (12741) | 3 levels optimal only for SNR 21.3–24.0 dB (GDDR7 PAM3); weights pack 5 trits/byte at 99.1% |
+| Streams, partial coupling (12742) | satellite feels ε = 2(fβ)², the same fβ DESI measures; B′ ε ≈ 0.02 vs toy threshold 0.14 (KK 4%): not decisive |
+| Geometric axion (12742) | K = −k ln(S+S̄): β = √(2/k); 19% axion with k = 3–7 fits DESI (χ² 2.0–2.1) at ε ≤ 0.05 → A+B′ merger viable if the modulus avoids SM gauge kinetics |
+| KSVZ quark window (12742) | 10–85 TeV (M_Q > T_R, decays via mixing); hybrid+axino evidence 0.004 → hybrid retired |
+| Mesogenesis share (12742) | ≥ 20% (dark baryons ≥ 1 GeV); coupled fraction 0.5–0.8 if not the axion |
+| Coded ternary (12742) | smallest near-capacity alphabet = 3 only for SNR 3.5–7.5 dB |
