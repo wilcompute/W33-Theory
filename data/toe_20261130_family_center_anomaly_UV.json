@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "reps": [
+    {
+      "p": 0,
+      "q": 0,
+      "d": 1,
+      "T": 0,
+      "A": 0,
+      "triality": 0
+    },
+    {
+      "p": 0,
+      "q": 1,
+      "d": 3,
+      "T": 0.5,
+      "A": -1,
+      "triality": 2
+    },
+    {
+      "p": 0,
+      "q": 2,
+      "d": 6,
+      "T": 2.5,
+      "A": -7,
+      "triality": 1
+    },
+    {
+      "p": 0,
+      "q": 3,
+      "d": 10,
+      "T": 7.5,
+      "A": -27,
+      "triality": 0
+    },
+    {
+      "p": 0,
+      "q": 4,
+      "d": 15,
+      "T": 17.5,
+      "A": -77,
+      "triality": 2
+    },
+    {
+      "p": 1,
+      "q": 0,
+      "d": 3,
+      "T": 0.5,
+      "A": 1,
+      "triality": 1
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "d": 8,
+      "T": 3,
+      "A": 0,
+      "triality": 0
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "d": 15,
+      "T": 10,
+      "A": -14,
+      "triality": 2
+    },
+    {
+      "p": 2,
+      "q": 0,
+      "d": 6,
+      "T": 2.5,
+      "A": 7,
+      "triality": 2
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "d": 15,
+      "T": 10,
+      "A": 14,
+      "triality": 1
+    },
+    {
+      "p": 3,
+      "q": 0,
+      "d": 10,
+      "T": 7.5,
+      "A": 27,
+      "triality": 0
+    },
+    {
+      "p": 4,
+      "q": 0,
+      "d": 15,
+      "T": 17.5,
+      "A": 77,
+      "triality": 1
+    }
+  ],
+  "E": {
+    "fundamental": 3,
+    "adjoint": 12,
+    "symmetric": 87,
+    "antisymmetric": 75,
+    "prime": 84,
+    "R650": 150
+  },
+  "rows": [
+    {
+      "name": "E6, global flavor, 27+351prime",
+      "b": 9,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": null
+    },
+    {
+      "name": "E6, global flavor, 27+351prime+351",
+      "b": -16,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": 18351.691745860833
+    },
+    {
+      "name": "E6, global flavor, 27+351prime+real650",
+      "b": -16,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": 18351.691745860833
+    },
+    {
+      "name": "E6, gauged flavor, symmetric sextets",
+      "b": -136,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": 3.1740148448634296
+    },
+    {
+      "name": "E6, gauged flavor, plus antisymmetric triplet",
+      "b": -211,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": 2.105290022277343
+    },
+    {
+      "name": "SU3F, with conjugate decuplet, no scalars",
+      "b": -3,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": 5.490424165217517e+22
+    },
+    {
+      "name": "SU3F, symmetric sextets",
+      "b": -318,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": 1.6387948252749813
+    },
+    {
+      "name": "SU3F, plus antisymmetric triplet",
+      "b": -376.5,
+      "illustrative_one_loop_pole_scale_ratio_alpha_004": 1.5177214737488502
+    }
+  ],
+  "quotient": {
+    "matter": "(27,3)",
+    "allowed_symmetric_scalar": "(27,bar6), (351prime,bar6)",
+    "allowed_antisymmetric_scalar": "(351,3)",
+    "not_allowed": "(1,bar3)",
+    "allowed": "(1,bar10)"
+  },
+  "decuplet_trace": [
+    3,
+    3,
+    0,
+    3,
+    0,
+    -3,
+    3,
+    0,
+    -3,
+    -6
+  ]
+}
