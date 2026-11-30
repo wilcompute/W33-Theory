@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "native_neutral_terms": [
+    [
+      0,
+      12,
+      24,
+      -1
+    ],
+    [
+      4,
+      20,
+      24,
+      -1
+    ]
+  ],
+  "paired_vacua": {
+    "exact_singlet_F_terms": 14,
+    "singlet_hessian_rank": 10,
+    "D_flat_by_conjugate_pairing": true,
+    "f1": "-3",
+    "f3_opposite_sign_case": "1",
+    "f4": "sqrt(2)",
+    "c2": "3*sqrt(2)"
+  },
+  "opposite_sign_cases": [
+    {
+      "sterile_rank": 6,
+      "heavy_rank": 12,
+      "active_rank": 3,
+      "full_nullity": 0,
+      "massless_directions_have_sterile_admixture": 0,
+      "doublet_and_down_color_vectorlike_fractions": [],
+      "family_matrices_commute": false
+    },
+    {
+      "sterile_rank": 6,
+      "heavy_rank": 12,
+      "active_rank": 2,
+      "full_nullity": 1,
+      "massless_directions_have_sterile_admixture": 1,
+      "doublet_and_down_color_vectorlike_fractions": [
+        [
+          "1/4",
+          "3/7"
+        ]
+      ],
+      "family_matrices_commute": false
+    },
+    {
+      "sterile_rank": 6,
+      "heavy_rank": 12,
+      "active_rank": 1,
+      "full_nullity": 2,
+      "massless_directions_have_sterile_admixture": 2,
+      "doublet_and_down_color_vectorlike_fractions": [
+        [
+          "1/4",
+          "3/7"
+        ],
+        [
+          "1/4",
+          "3/7"
+        ]
+      ],
+      "family_matrices_commute": false
+    },
+    {
+      "sterile_rank": 6,
+      "heavy_rank": 12,
+      "active_rank": 0,
+      "full_nullity": 3,
+      "massless_directions_have_sterile_admixture": 3,
+      "doublet_and_down_color_vectorlike_fractions": [
+        [
+          "1/4",
+          "3/7"
+        ],
+        [
+          "1/4",
+          "3/7"
+        ],
+        [
+          "1/4",
+          "3/7"
+        ]
+      ],
+      "family_matrices_commute": true
+    }
+  ],
+  "same_sign_control": {
+    "sterile_rank": 6,
+    "heavy_rank": 12,
+    "active_rank": 3,
+    "full_nullity": 0,
+    "massless_directions_have_sterile_admixture": 0,
+    "doublet_and_down_color_vectorlike_fractions": []
+  },
+  "one_family_canonical_mass_over_u_squared_detuning_slope": "sqrt(5)/60"
+}
