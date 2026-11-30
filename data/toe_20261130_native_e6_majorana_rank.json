@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "neutral_native_terms": [
+    [
+      0,
+      12,
+      24,
+      -1
+    ],
+    [
+      4,
+      20,
+      24,
+      -1
+    ]
+  ],
+  "sterile_bilinears_in_cubic_kernel": 3,
+  "exact_rank_cases": [
+    {
+      "sterile_SS_rank": 0,
+      "heavy_rank": 12,
+      "light_rank": 0,
+      "full_exact_nullity": 3
+    },
+    {
+      "sterile_SS_rank": 1,
+      "heavy_rank": 12,
+      "light_rank": 1,
+      "full_exact_nullity": 2
+    },
+    {
+      "sterile_SS_rank": 2,
+      "heavy_rank": 12,
+      "light_rank": 2,
+      "full_exact_nullity": 1
+    },
+    {
+      "sterile_SS_rank": 3,
+      "heavy_rank": 12,
+      "light_rank": 3,
+      "full_exact_nullity": 0
+    }
+  ],
+  "aligned_family_repair_light_matrix_proportional_to_Y": true,
+  "takagi_numerical_controls": [
+    {
+      "heavy_scale": 1,
+      "mass_smallest": 3.999920003503803e-05,
+      "zero_energy_schur_magnitude": 4e-05,
+      "relative_error": 1.999912404937465e-05
+    },
+    {
+      "heavy_scale": 10,
+      "mass_smallest": 3.999999200000351e-06,
+      "zero_energy_schur_magnitude": 4e-06,
+      "relative_error": 1.9999991218710989e-07
+    },
+    {
+      "heavy_scale": 100,
+      "mass_smallest": 3.9999999919999997e-07,
+      "zero_energy_schur_magnitude": 4e-07,
+      "relative_error": 2.0000000544584395e-09
+    }
+  ]
+}
