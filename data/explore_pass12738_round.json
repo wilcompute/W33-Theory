@@ -1,0 +1,229 @@
+{
+ "flux_action": {
+  "dirac_sea_slope": 0.0,
+  "dirac_sea_note": "sum |lambda| = 3A is flux-independent while all lambda > 0",
+  "dVF_dPhi_at_Q": 885.9021090756869,
+  "dPhi_needed": -5.256666666120235e-07,
+  "kappa_over_c": 1685292534.8784587,
+  "ratios": {
+   "1/alpha": 12298173.727184527,
+   "4 pi/alpha": 978657.5698421478,
+   "1/alpha^2": 89744.10904568527,
+   "(4 pi)^2/alpha": 77879.09491733983,
+   "m_tau/m_e": 484646.39336706046,
+   "(m_tau/m_e)^2": 139.37172434021306
+  },
+  "sign_ok": true,
+  "verdict": "the needed stiffness is a free number; any of several natural sizes can be hit by choosing c, so the toy reproduces the residual only by tuning, not by prediction"
+ },
+ "desi": {
+  "rules": {
+   "NO minimum (m1 = 0)": {
+    "sum": 0.05889,
+    "chi2_LCDM": 11.786017159763315,
+    "chi2_w0wa": 0.5014412328412812,
+    "dchi2_LCDM_vs_NOmin": 0.0,
+    "dchi2_w0wa_vs_NOmin": 0.0
+   },
+   "Alikhanov (m1 = 0)": {
+    "sum": 0.05895,
+    "chi2_LCDM": 11.796582840236688,
+    "chi2_w0wa": 0.5024635388610788,
+    "dchi2_LCDM_vs_NOmin": 0.010565680473373362,
+    "dchi2_w0wa_vs_NOmin": 0.0010223060197975808
+   },
+   "Koide Q = 2/3": {
+    "sum": 0.05932,
+    "chi2_LCDM": 11.861842472057855,
+    "chi2_w0wa": 0.508790763515375,
+    "dchi2_LCDM_vs_NOmin": 0.07582531229454048,
+    "dchi2_w0wa_vs_NOmin": 0.007349530674093829
+   },
+   "flux = Q": {
+    "sum": 0.0705,
+    "chi2_LCDM": 13.918639053254434,
+    "chi2_w0wa": 0.7186462569159546,
+    "dchi2_LCDM_vs_NOmin": 2.1326218934911196,
+    "dchi2_w0wa_vs_NOmin": 0.21720502407467346
+   }
+  },
+  "source": "Kibris & Elbers 2605.21456 (LCDM); w0wa half-Gaussian from Sigma < 0.163 eV (95%)"
+ },
+ "flux_rule_trios": {
+  "rows": {
+   "heavy-light pseudoscalars (K+, D+, B+)": {
+    "roots": 2,
+    "Q": 0.5162920779510252,
+    "m3_pred": 18896.060183621146,
+    "m3_obs": 5279.41,
+    "rel": 2.57919922559929,
+    "pull": 194523.57405173065
+   },
+   "quarkonium vectors (phi, J/psi, Y1S)": {
+    "roots": 2,
+    "Q": 0.4942700584459634,
+    "m3_pred": 28004.326224998484,
+    "m3_obs": 9460.4,
+    "rel": 1.9601630190053785,
+    "pull": 185439.2622499848
+   },
+   "bottomonium radials (Y1S, Y2S, Y3S)": {
+    "roots": 1,
+    "Q": 0.3365419052883858,
+    "m3_pred": 14547.363686418123,
+    "m3_obs": 10355.2,
+    "rel": 0.4048365735493396,
+    "pull": 8384.327372836244
+   },
+   "isoscalar pseudoscalars (pi0, eta, eta')": {
+    "roots": 2,
+    "Q": 0.5226028851442739,
+    "m3_pred": 5703.832569649506,
+    "m3_obs": 957.78,
+    "rel": 4.955263807606659,
+    "pull": 79100.87616082511
+   },
+   "light vectors (rho, omega, phi)": {
+    "roots": 1,
+    "Q": 0.3334327625181923,
+    "m3_pred": 837.4363339981962,
+    "m3_obs": 1019.461,
+    "rel": -0.178549906275771,
+    "pull": -11376.541625112735
+   },
+   "octet baryons by strangeness (p, Lambda, Xi0)": {
+    "roots": 1,
+    "Q": 0.35382803702953125,
+    "m3_pred": 2731.7434261623657,
+    "m3_obs": 1314.86,
+    "rel": 1.077592615306851,
+    "pull": 7084.417130811828
+   },
+   "Lambda baryons by heavy flavour (Lambda, Lambda_c, Lambda_b)": {
+    "roots": 2,
+    "Q": 0.4458620138195597,
+    "m3_pred": 15373.038840452658,
+    "m3_obs": 5619.6,
+    "rel": 1.7356108691815535,
+    "pull": 57373.169649721516
+   },
+   "Xi baryons by heavy flavour (Xi-, Xi_c+, Xi_b-)": {
+    "roots": 2,
+    "Q": 0.4322649491456604,
+    "m3_pred": 15011.991419724245,
+    "m3_obs": 5797.0,
+    "rel": 1.5896138381445999,
+    "pull": 15358.319032873742
+   },
+   "electroweak bosons (W, Z, H)": {
+    "roots": 1,
+    "Q": 0.34582470686195954,
+    "m3_pred": 185708.93685658576,
+    "m3_obs": 125200.0,
+    "rel": 0.4832982177043591,
+    "pull": 550.0812441507796
+   },
+   "heaviest particles (Z, H, t)": {
+    "roots": 1,
+    "Q": 0.38043980319299464,
+    "m3_pred": 462652.0920135403,
+    "m3_obs": 172800.0,
+    "rel": 1.677384791745025,
+    "pull": 1114.8157385136167
+   },
+   "octet pseudoscalars (pi+, K+, eta)": {
+    "roots": 2,
+    "Q": 0.5097972408720144,
+    "m3_pred": 4834.587230687755,
+    "m3_obs": 547.862,
+    "rel": 7.824461690512859,
+    "pull": 252160.307687515
+   },
+   "b with u, s, c (B+, Bs, Bc)": {
+    "roots": 1,
+    "Q": 0.33362561765104193,
+    "m3_pred": 6023.457773131923,
+    "m3_obs": 6274.47,
+    "rel": -0.04000532744089573,
+    "pull": -929.6749143262113
+   },
+   "c with u, d, s (D0, D+, Ds)": {
+    "roots": 1,
+    "Q": 0.33334081011797023,
+    "m3_pred": 1904.8492310563745,
+    "m3_obs": 1968.35,
+    "rel": -0.03226091342679169,
+    "pull": -907.1538420517916
+   }
+  },
+  "leptons": [
+   {
+    "Q": 0.6666665548024,
+    "mtau": 1776.967045565208
+   },
+   {
+    "Q": 0.7122896007561754,
+    "mtau": 1947.0911334933126
+   }
+  ],
+  "hits_1sigma": 0
+ },
+ "rivals": {
+  "predictions": {
+   "Alikhanov": {
+    "m1": 0.0,
+    "sum": 58.95,
+    "m_beta": 8.92,
+    "mbb": [
+     1.41,
+     3.83
+    ]
+   },
+   "Koide Q = 2/3": {
+    "m1": 0.363,
+    "sum": 59.32,
+    "m_beta": 8.85,
+    "mbb": [
+     1.25,
+     3.95
+    ]
+   },
+   "flux = Q": {
+    "m1": 7.88,
+    "sum": 70.5,
+    "m_beta": 11.84,
+    "mbb": [
+     0.71,
+     9.97
+    ]
+   }
+  },
+  "separations": {
+   "Alikhanov vs Koide": {
+    "d_sum": 0.37,
+    "d_mbeta": 0.07,
+    "verdict": "not separable by any planned experiment (m1 = 0 vs 0.36 meV)"
+   },
+   "Koide vs flux = Q": {
+    "d_sum": 11.2,
+    "d_mbeta": 3.0,
+    "verdict": "cosmology: needs sigma(sum) ~ 3.7 meV for 3 sigma (beyond 2030s forecasts of ~12-20 meV) -- but the LCDM likelihood already prefers Koide by the chi2 difference above"
+   },
+   "Alikhanov vs flux = Q": {
+    "d_sum": 11.6,
+    "d_mbeta": 2.9,
+    "verdict": "as above; also a 0vbb signal at 5-10 meV would favour flux = Q (only it reaches above 4 meV)"
+   }
+  },
+  "common_killers": "inverted ordering (JUNO), sum < 58.9 meV at high significance"
+ },
+ "prior_sensitivity": {
+  "p_local": {
+   "ratios 10-1000": 0.000405,
+   "ratios 3-3000": 0.000295,
+   "ratios 30-300": 0.000375,
+   "ratios 100-10000": 0.000165
+  },
+  "tol": 5.1e-06
+ }
+}

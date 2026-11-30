@@ -10,6 +10,19 @@
 - **No mechanism:** it holds only for pole masses (MS-bar masses give Q = 0.6678, a 230× larger deviation). No gauge-invariant function of the ring Hamiltonian can produce Φ = Q at an extremum.
 - **Predictions:** applied to neutrinos, the relation predicts normal ordering with Σmν = 70.5 ± 0.5 meV, against 59.3 meV for Q = 2/3 imposed directly. It is already in mild tension with DESI DR2 in ΛCDM.
 
+## 0. Prior art (referee pass, Pass 12738)
+These are **not new**:
+- **The Z₃ parametrisation and δ ≈ 2/9:** Brannen and Rosen; Żenczykowski 1301.4143, who also proposes δ_L = 3δ_D/2 = 3δ_U = 2/9 for quark pseudo-masses.
+- **The circulant with equal-trace diagonal and off-diagonal parts:** our "equipartition". Strumia 2610.10696 gives exactly this texture K₁, with φ ≈ 2/9. He also writes Koide and Alikhanov as Q_N = (N+1)/2N.
+- **The 9.83×10⁻⁶ residual in m_e/m_μ:** Shulga 2605.10245 states it explicitly, as the finite matching correction needed by a 2/9 benchmark derived from a compact family cycle.
+
+As far as our literature search goes, these are **new**:
+1. The single relation Φ = 3δ = Q, which returns Q = 2/3 to 10⁻⁷ from m_e/m_μ alone.
+2. Its zero-parameter neutrino prediction (normal ordering, Σ = 70.5 meV) and its DESI likelihood.
+3. The no-go result for extremum origins.
+4. The pre-registered blind tests, of both Q and the Φ = Q rule.
+5. The look-elsewhere numbers with their prior sensitivity.
+
 ## 1. Set-up
 - **Eigenvalues:** the circulant H = A·1 + (AB/2)(e^{iδ}C + e^{−iδ}C†), where C is the cyclic shift, has eigenvalues A(1 + B cos(δ + 2πn/3)).
 - **Koide's ratio:** Q ≡ Σm/(Σ√m)² = tr H²/(tr H)² = (1 + B²/2)/3.
@@ -35,6 +48,8 @@
 - **Joint:** with about 9 effective trials, p ≈ 2×10⁻⁷ (z ≈ 5.1). The definition of "simple" and the trial count move z by about ±0.3.
 - **Caveat:** both 2/9 (Brannen) and the form Φ = Q were noticed in the data, so this is not a prediction.
 - **Pre-registered blind test:** 13 trios (heavy-light mesons, quarkonia, isoscalar pseudoscalars, light vectors, octet and heavy baryons, electroweak bosons) gave 0 hits for Q and 0 for δ.
+- **The Φ = Q rule on the same 13 trios:** fit to the two lighter masses, predict the heaviest. It **fails all 13**, by 3% to 780%, i.e. 500 to 2×10⁵σ. The rule is specific to the leptons. For the leptons it has a second root (Q = 0.712, m_τ = 1947 MeV), which the data exclude.
+- **Prior sensitivity:** the probability for Q ranges over 1.6×10⁻⁴ to 4.0×10⁻⁴ across ratio priors (10–1000, 3–3000, 30–300, 100–10⁴). That moves z by about ±0.2.
 - **Lattice quark sectors (FLAG 2024 ratios):**
   - up: Q = 0.8876 ± 0.0005, δ = 0.052;
   - down: Q = 0.7489 ± 0.0006, δ = 0.0996.
@@ -44,7 +59,11 @@
 ## 4. Failure modes
 1. **Not exact.** (B² = 2, δ = 2/9) gives m_e/m_μ low by 9.8×10⁻⁶ (about 500σ). Natural candidates for the residual include (α/π)·m_e/m_μ (ratio 1.14) and (α/π)²π²/6 (ratio 0.90). With 12 candidate forms, two landing within 20% is expected, so the residual cannot be identified from its size.
 2. **Scheme.** One-loop QED gives m̄(μ) = m_pole[1 − (α/π)(1 + (3/2) ln(μ/m))]. Its non-universal ln m term shifts Q by +1.2×10⁻³ at every μ, so the relation holds only for pole masses. Sumino's U(3) family gauge bosons cancel the logarithm if α_F·c = 2α. Lepton data allow such bosons above about 1–2 TeV, and Mu3e phase II probes 30–100 TeV (mixing-dependent).
-3. **No extremum principle.** Every gauge-invariant function of H (tr H², tr H³, tr H⁴, det H) is stationary in Φ only at 0 or π. Φ = Q therefore requires an explicit flux action, for example S = Φ²/2 − QΦ, which treats Q as a background charge, or a tuned Chern–Simons level.
+3. **No extremum principle, and no natural flux stiffness.**
+   - The Dirac-sea energy Σ|λ_n| = 3A does not depend on Φ at all while every eigenvalue is positive.
+   - In a toy V = (κ/2)(Φ − Q)² + V_CW, the Coleman–Weinberg pull reproduces the residual only for κ/c ≈ 1.7×10⁹, which matches no natural size.
+   
+   The no-go itself: Every gauge-invariant function of H (tr H², tr H³, tr H⁴, det H) is stationary in Φ only at 0 or π. Φ = Q therefore requires an explicit flux action, for example S = Φ²/2 − QΦ, which treats Q as a background charge, or a tuned Chern–Simons level.
 4. **No ternary phase.** Φ = 2/3 rad is not a Z₃ flux (2π/3) nor a qutrit Clifford-hierarchy phase (2π/9).
 
 ## 5. Predictions and tests
@@ -53,6 +72,9 @@
   - BESIII's planned 50 keV reaches 0.8σ.
 - **Neutrinos, Φ = Q:** the unique solution is normal ordering with m = (7.88, 11.70, 50.90) meV. That gives Σ = 70.5 ± 0.5 meV, m_β = 11.8 meV and m_ββ = 0.7–10.0 meV.
   - This is disfavoured by DESI DR2 + CMB in ΛCDM (Σ < 64 meV, 95%) and allowed in w₀w_aCDM (Σ < 163 meV).
+  - Using the Kıbrıs–Elbers ΛCDM likelihood (m_ν,eff = −0.075 +0.039/−0.053 eV), Φ = Q is Δχ² = 2.1 worse than the minimal normal-ordering spectrum, while Koide-2/3 is 0.08 worse.
+  - In w₀w_a the penalty is Δχ² = 0.2.
+  - Every normal-ordering spectrum sits at about 3.4σ in this ΛCDM likelihood.
 - **Neutrinos, Q = 2/3 instead:** m₁ = 0.363 meV and Σ = 59.3 meV (normal ordering, one negative root). The 11 meV difference between the two variants is within reach of next-generation cosmology.
 - **Killers:**
   - for both neutrino variants: inverted ordering at JUNO;
@@ -70,6 +92,11 @@
 - Y. Sumino, JHEP 0905 (2009) 075 [0812.2090].
 - Y. Koide, T. Yamashita, PLB 711 (2012) 384.
 - A. Rivero, arXiv:2606.10060.
+- P. Żenczykowski, PRD 87 (2013) 077302 [1301.4143].
+- A. Strumia, arXiv:2610.10696.
+- K. Shulga, arXiv:2605.10245.
+- G. Kıbrıs, W. Elbers, arXiv:2605.21456.
+- W. Elbers et al., arXiv:2503.14744.
 - I. Alikhanov, arXiv:2601.18781.
 - Belle II, PRD 108 (2023) 032006 [2305.19116].
 - BESIII, PRD 90 (2014) 012001.
