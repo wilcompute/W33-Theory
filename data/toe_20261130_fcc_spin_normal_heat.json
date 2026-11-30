@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "scalar_dressing_triangles": [
+    {
+      "time": 0.6,
+      "circumradius": 0.015,
+      "side": 0.025981005667422206,
+      "minimum_eigenvalue": 5.6351321116155025e-05,
+      "minimum_eigenvalue_over_side_squared": 0.08348187349938906,
+      "limiting_squared_side_coefficient": 0.08333333333333337
+    },
+    {
+      "time": 0.6,
+      "circumradius": 0.06,
+      "side": 0.10393862079178304,
+      "minimum_eigenvalue": 0.0009258066314991367,
+      "minimum_eigenvalue_over_side_squared": 0.08569715176534815,
+      "limiting_squared_side_coefficient": 0.08333333333333337
+    },
+    {
+      "time": 0.6,
+      "circumradius": 0.2,
+      "side": 0.34698093779843914,
+      "minimum_eigenvalue": 0.013015733780994476,
+      "minimum_eigenvalue_over_side_squared": 0.1081078982405543,
+      "limiting_squared_side_coefficient": 0.08333333333333337
+    },
+    {
+      "time": 0.75,
+      "circumradius": 0.015,
+      "side": 0.025981005667422206,
+      "minimum_eigenvalue": 1.0185428167085813e-07,
+      "minimum_eigenvalue_over_side_squared": 0.00015089240304217198,
+      "limiting_squared_side_coefficient": 0.0
+    },
+    {
+      "time": 0.75,
+      "circumradius": 0.06,
+      "side": 0.10393862079178304,
+      "minimum_eigenvalue": 2.596537703669888e-05,
+      "minimum_eigenvalue_over_side_squared": 0.0024034812247513532,
+      "limiting_squared_side_coefficient": 0.0
+    },
+    {
+      "time": 0.75,
+      "circumradius": 0.2,
+      "side": 0.34698093779843914,
+      "minimum_eigenvalue": 0.003063497642300531,
+      "minimum_eigenvalue_over_side_squared": 0.025445226288939908,
+      "limiting_squared_side_coefficient": 0.0
+    },
+    {
+      "time": 0.8,
+      "circumradius": 0.015,
+      "side": 0.025981005667422206,
+      "minimum_eigenvalue": -1.3961006822360276e-05,
+      "minimum_eigenvalue_over_side_squared": -0.020682585294957007,
+      "limiting_squared_side_coefficient": -0.02083333333333337
+    },
+    {
+      "time": 0.8,
+      "circumradius": 0.06,
+      "side": 0.10393862079178304,
+      "minimum_eigenvalue": -0.0001991215431726529,
+      "minimum_eigenvalue_over_side_squared": -0.01843165573072812,
+      "limiting_squared_side_coefficient": -0.02083333333333337
+    },
+    {
+      "time": 0.8,
+      "circumradius": 0.2,
+      "side": 0.34698093779843914,
+      "minimum_eigenvalue": 0.0005597977784220328,
+      "minimum_eigenvalue_over_side_squared": 0.004649646518839104,
+      "limiting_squared_side_coefficient": -0.02083333333333337
+    },
+    {
+      "time": 2,
+      "circumradius": 0.015,
+      "side": 0.025981005667422206,
+      "minimum_eigenvalue": -0.00014053565648322838,
+      "minimum_eigenvalue_over_side_squared": -0.20819706910692176,
+      "limiting_squared_side_coefficient": -0.20833333333333337
+    },
+    {
+      "time": 2,
+      "circumradius": 0.06,
+      "side": 0.10393862079178304,
+      "minimum_eigenvalue": -0.0022271851387970533,
+      "minimum_eigenvalue_over_side_squared": -0.20615905779369764,
+      "limiting_squared_side_coefficient": -0.20833333333333337
+    },
+    {
+      "time": 2,
+      "circumradius": 0.2,
+      "side": 0.34698093779843914,
+      "minimum_eigenvalue": -0.022258354180938623,
+      "minimum_eigenvalue_over_side_squared": -0.1848765447483879,
+      "limiting_squared_side_coefficient": -0.20833333333333337
+    }
+  ],
+  "finite_connection_graph": {
+    "one_loop_minimum_energy": -1.100085404860778e-16,
+    "two_loop_minimum_energy": 0.0040499158248553,
+    "lorentz_covariance_residual": 7.771561172376096e-16,
+    "gluing_residual": 6.106226635438361e-16
+  },
+  "continuum_trace": {
+    "branch_thresholds": {
+      "-2": 3,
+      "-1": 6,
+      "0": 7,
+      "1": 6,
+      "2": 3
+    },
+    "rescaled_short_time_coefficients": [
+      5.0,
+      -5.0,
+      -2.4999999999999982,
+      5.833333333333336
+    ],
+    "sample_times": [
+      {
+        "time": 0.05,
+        "trace_density": 9.526161696895304,
+        "transverse_traceless_fraction": 0.5079560151786316
+      },
+      {
+        "time": 0.25,
+        "trace_density": 0.6604071711354262,
+        "transverse_traceless_fraction": 0.7707149786011215
+      },
+      {
+        "time": 0.75,
+        "trace_density": 0.05309974297481148,
+        "transverse_traceless_fraction": 0.9604313802563591
+      },
+      {
+        "time": 1.5,
+        "trace_density": 0.0035417647359382606,
+        "transverse_traceless_fraction": 0.9964988119838163
+      },
+      {
+        "time": 3.0,
+        "trace_density": 2.6658643632727168e-05,
+        "transverse_traceless_fraction": 0.999965323573105
+      }
+    ]
+  },
+  "landau_lift": {
+    "holomorphic_profiles_checked": 3,
+    "plane_landau_eigenvalue": 2,
+    "lifted_radial_operator": "-d\u00b2/dr\u00b2 + 3",
+    "dirichlet_slab": [
+      {
+        "half_width": 0.2,
+        "average_sech_squared": 0.994815771238471,
+        "exact_lift_lowest_dirichlet_level": 64.6850275068085,
+        "compressed_charge_one_shift_from_intrinsic_level": 0.020736915046116078
+      },
+      {
+        "half_width": 0.5,
+        "average_sech_squared": 0.9689405796153675,
+        "exact_lift_lowest_dirichlet_level": 12.869604401089358,
+        "compressed_charge_one_shift_from_intrinsic_level": 0.12423768153852999
+      },
+      {
+        "half_width": 1.0,
+        "average_sech_squared": 0.8913664991236907,
+        "exact_lift_lowest_dirichlet_level": 5.4674011002723395,
+        "compressed_charge_one_shift_from_intrinsic_level": 0.4345340035052372
+      },
+      {
+        "half_width": 2.0,
+        "average_sech_squared": 0.7038204365203686,
+        "exact_lift_lowest_dirichlet_level": 3.616850275068085,
+        "compressed_charge_one_shift_from_intrinsic_level": 1.1847182539185255
+      }
+    ]
+  }
+}
