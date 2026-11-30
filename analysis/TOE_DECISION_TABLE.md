@@ -1,6 +1,6 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12736)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12737)
 
-## Snapshot 2026-11-23 (through Pass 12736)
+## Snapshot 2026-11-23 (through Pass 12737)
 
 | item | status |
 |---|---|
@@ -86,3 +86,5 @@
 | Zero mode (12735) | B² = 2 triangle has a zero mode at δ = π/12; electron = detuning (98% of offset); 2/3 rad is not a Z3 or qutrit phase |
 | Decisive tests (12735) | m_τ at 10 keV (3.9σ if PDG central holds); neutrino Koide: m_ββ 1.3–4.0 meV, JUNO ordering, Σ ≈ 59 meV |
 | One relation (12736) | total flux = Koide ratio (3δ = Q) plus m_e/m_μ gives Q = 2/3 to 1e-7 and m_τ = 1776.967; conditional z ≈ 5.1 (a posteriori); not exact (m_e 1e-5 residual); quarks don't share it |
+| Neutrinos under flux = Q (12737) | zero-parameter NO, Σ = 70.5 ± 0.5 meV (above DESI ΛCDM 64; allowed w₀w_a); Koide-2/3 variant 59.3 meV |
+| No-go (12737) | no invariant of the ring gives Φ = Q at an extremum; needs an explicit flux action |
