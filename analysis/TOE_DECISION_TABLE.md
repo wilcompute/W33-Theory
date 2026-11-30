@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12744)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12745)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -116,3 +116,7 @@
 | B′ ALP detection (12744) | survives ~3e-19–6e-13 and 2e-11–2e-2 eV; edges: dwarf heating, stellar-BH superradiance/LIGO CW, 0.02 eV ceiling |
 | A overclosure (12744) | P(axion ≤ 100%) 0.53–0.77 → A evidence 0.030–0.043; B′ (0.055) now leads |
 | PAM3 FEC (12744) | ternary-native code gains 0.9 dB over binary LDPC on GDDR7's 8-of-9 map; gap to PAM4 1.5 → 0.6 dB |
+| Real DESI DR2 cov + Pantheon+ (12745) | B′ best Δχ² −18.3 (BAO −16.9, SN −1.4); ω_m profiled −18.0; β²f ≥ 0.008 still fails |
+| Anchored B′ growth (12745) | σ8 ×0.99, S8 0.818, fσ8 −3% at z = 0.3, C_L^φφ ×0.96: eases S8, pulled by CMB lensing; net growth −2 to +1 |
+| Dated B′ falsifier (12745) | DESI Y5/Euclid fσ8 2–3% below Planck-ΛCDM at z < 0.7 + lensing amplitude 2.5–3.5% low |
+| Pre-inflation A (12745) | θ_i = 0.992π, H_I < 2e6 GeV; Higgs inflection at μ0 needs ε ~ 5e-32 |
