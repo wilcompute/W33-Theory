@@ -1,0 +1,19 @@
+"use strict";
+function run(D,T,M){
+const A=(x,s)=>{if(!x)throw Error(s)},a=(n,f)=>Array.from({length:n},(_,i)=>f(i)),sum=x=>x.reduce((s,v)=>s+v,0),dot=(x,y)=>sum(x.map((v,i)=>v*y[i])),key=x=>x.join(","),R=D.root_coordinates,C=D.cartan,W=T.weights.map(i=>R[i]),ip=(x,y)=>dot(x,C.map(r=>dot(r,y))),add=(x,y)=>x.map((v,i)=>v+y[i]),neg=x=>x.map(v=>-v),ix=new Map(W.map((r,i)=>[key(r),i])),chain=M.SU5_simple_indices.map(i=>R[i]),fields=M.fields,ep=(x,y)=>{let n=0;for(let i=0;i<8;i++){n+=x[i]*y[i];for(let j=0;j<i;j++)n+=x[i]*y[j]*C[i][j]}return n%2?-1:1},pk=(i,j)=>27*i+j;
+function action(r){return W.map(w=>{let j=ix.get(key(add(r,w)));return j===undefined?null:[j,ep(r,w)]})}
+function act(X,g){let Y=new Int32Array(729);for(let i=0;i<27;i++)for(let j=0;j<27;j++){let c=X[pk(i,j)];if(!c)continue;let p=g[i],q=g[j];if(p)Y[pk(p[0],j)]+=c*p[1];if(q)Y[pk(i,q[0])]+=c*q[1]}return Y}
+let color=[chain[0],chain[1],add(chain[0],chain[1])].flatMap(r=>[r,neg(r)]).map(action),plus=action(chain[3]),minus=action(neg(chain[3])),G=a(27,()=>[]);for(let [i,j,k,s] of T.terms){G[i].push([j,k,s],[k,j,s]);G[j].push([i,k,s],[k,i,s]);G[k].push([i,j,s],[j,i,s])}
+function proj(X){let Y=new Int32Array(729);for(let k=0;k<27;k++){let c=sum(G[k].map(([i,j,s])=>s*X[pk(i,j)]));for(let [i,j,s] of G[k])Y[pk(i,j)]=c*s}return Y}
+function cas(X){let p=act(act(X,plus),minus),q=act(act(X,minus),plus);return Int32Array.from(X,(v,k)=>v*(fields[Math.floor(k/27)].w[3]+fields[k%27].w[3])**2-2*(p[k]+q[k]))}
+const dotv=(x,y)=>x.reduce((s,v,i)=>s+v*y[i],0),mat=(n,k,f)=>a(n,i=>a(k,j=>f(i,j))),mm=(x,y)=>mat(x.length,y[0].length,(i,j)=>sum(x[i].map((v,k)=>v*y[k][j]))),eye=n=>mat(n,n,(i,j)=>+(i===j)),sub=(x,y)=>x.map((r,i)=>r.map((v,j)=>v-y[i][j])),scale=(x,t)=>x.map(r=>r.map(v=>v*t)),trace=x=>sum(x.map((r,i)=>r[i]));
+function sector(sym){
+let groups=new Map(),num=0;for(let i=0;i<27;i++)for(let j=sym?i:i+1;j<27;j++){let x=fields[i],y=fields[j];if(x.Q+y.Q||x.w[0]+y.w[0]||x.w[1]+y.w[1])continue;let k=[x.name+":"+x.Q,y.name+":"+y.Q].sort().join("|");if(!groups.has(k))groups.set(k,[]);groups.get(k).push([i,j]);num++}
+let basis=[],details=[];for(let [k,pairs] of groups){let hits=[];for(let mask=0;mask<2**(pairs.length-1);mask++){let X=new Int32Array(729);pairs.forEach(([i,j],n)=>{let s=n===0?1:(mask>>(n-1)&1)?-1:1;X[pk(i,j)]=s;X[pk(j,i)]=sym?s:-s});if(color.every(g=>act(X,g).every(v=>!v)))hits.push(X)}A(hits.length===1,"color invariant "+k+" "+hits.length);basis.push(hits[0]);details.push({label:k,pairs:pairs.map(([i,j])=>[i,j,hits[0][pk(i,j)]]),norm:dotv(hits[0],hits[0])})}
+let n=basis.length,Cs=mat(n,n,(i,j)=>dotv(basis[i],cas(basis[j]))/details[i].norm),P=mat(n,n,(i,j)=>dotv(basis[i],proj(basis[j]))/(10*details[i].norm));for(let j=0;j<n;j++){let C=cas(basis[j]),Y=proj(basis[j]);A(C.every((v,k)=>v===sum(basis.map((x,i)=>x[k]*Cs[i][j]))),"cas span");A(Y.every((v,k)=>Math.abs(v-10*sum(basis.map((x,i)=>x[k]*P[i][j])))<1e-12),"proj span")}
+let I=eye(n),err=x=>Math.max(...x.flat().map(Math.abs));A(err(mm(mm(Cs,sub(Cs,scale(I,3))),sub(Cs,scale(I,8))))<1e-12,"spin polynomial");A(err(sub(mm(P,P),P))<1e-12&&err(sub(mm(P,Cs),mm(Cs,P)))<1e-12,"projectors");let byspin=[0,3,8].map(l=>{let Q=I;for(let v of [0,3,8])if(v!==l)Q=scale(mm(Q,sub(Cs,scale(I,v))),1/(l-v));let d=Math.round(trace(Q)),p=Math.round(trace(mm(P,Q)));return {j:l===0?0:l===3?.5:1,dimension:d,cubic:p,complement:d-p}});
+return {candidate_pairs:num,neutral_color_dimension:n,byspin,basis:details,Casimir:Cs,cubic_projector:P}
+}
+let S=sector(true),B=sector(false);A(S.neutral_color_dimension===24&&B.neutral_color_dimension===19,"dimensions");return {status:"PASS",symmetric:S,antisymmetric:B}
+}
+console.log(JSON.stringify(run(require("../data/toe_20261129_native_signed_E8_brackets.json"),require("../data/toe_20261129_native_E6_cubic_tensor.json"),require("../data/toe_20261129_native_E6_mass_derivation.json")),null,2));
