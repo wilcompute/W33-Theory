@@ -2,6 +2,8 @@
 
 *Draft note (Claude track, Passes 12744–12746). The analysis code is in `analysis/explore_pass1274{4,5,6}_*.py`, and the numbers are reproducible from the public data listed in §6.*
 
+> **Update (Pass 12747), read first.** In a joint MCMC with the lensing likelihood inside every step (distance priors + DESI DR2 + Pantheon+ + ACT DR6/Planck lensing), B′ improves on ΛCDM by Δχ² = −5.8 with 3 parameters (ΔAIC ≈ 0). A plain w₀w_a fluid improves by −8.8 with 2 parameters (ΔAIC +4.8). The model therefore does **not** explain the DESI signal better than generic dynamical dark energy. Its value is as a definite, falsifiable alternative with a growth-suppression signature. This should be stated up front if the note is circulated.
+
 ## Abstract
 - **The model:** a fraction f of the dark matter has a mass that depends on a thawing quintessence field φ, m ∝ e^{βφ/M_Pl}. The rest is uncoupled. The quintessence potential is V ∝ e^{−λφ/M_Pl}.
 - **The fit:** with early ω_m fixed, CMB-anchored DESI DR2 BAO (full covariance) + Pantheon+ (full STAT+SYS) improve on ΛCDM by Δχ² ≈ −18 at (f, β, λ) ≈ (0.5, 0.10, 0.9). With ω_b, ω_c and h free under the Planck 2018 distance priors (MCMC), the gain is **Δχ² = −8.0** for 3 extra parameters.
