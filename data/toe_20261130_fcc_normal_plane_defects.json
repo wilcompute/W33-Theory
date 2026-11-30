@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "single_plane": [
+    {
+      "coupling": -1.0,
+      "bound_energy": null,
+      "boundary_pole_weight": 0,
+      "heat_at_time_0.7": 0.021080442248063238
+    },
+    {
+      "coupling": 0.0,
+      "bound_energy": null,
+      "boundary_pole_weight": 0.0,
+      "heat_at_time_0.7": 0.04128836030627655
+    },
+    {
+      "coupling": 0.35,
+      "bound_energy": 2.969375,
+      "boundary_pole_weight": 0.175,
+      "heat_at_time_0.7": 0.05403123543732846
+    },
+    {
+      "coupling": 2.0,
+      "bound_energy": 2.0,
+      "boundary_pole_weight": 1.0,
+      "heat_at_time_0.7": 0.258697667341527
+    },
+    {
+      "coupling": 3.0,
+      "bound_energy": 0.75,
+      "boundary_pole_weight": 1.5,
+      "heat_at_time_0.7": 0.8949351551671898
+    }
+  ],
+  "fcc_intersections": {
+    "samples": [
+      {
+        "coupling": 0.05,
+        "single_plane_protected_energy": 2.999375,
+        "perpendicular_trace": 0.03238704767656727,
+        "sixty_degree_trace": 0.031949188677112814,
+        "two_perpendicular_plane_energy_upper_bound": 2.997755647616172,
+        "six_plane_energy_upper_bound": 2.991365809880749,
+        "six_plane_projected_energy_upper_bound": 2.9976861248769278
+      },
+      {
+        "coupling": 0.5,
+        "single_plane_protected_energy": 2.9375,
+        "perpendicular_trace": 0.21281092846339753,
+        "sixty_degree_trace": 0.21783945279668948,
+        "two_perpendicular_plane_energy_upper_bound": 2.831094535768301,
+        "six_plane_energy_upper_bound": 2.3954156301749223,
+        "six_plane_projected_energy_upper_bound": 2.8135622245898597
+      },
+      {
+        "coupling": 1.0,
+        "single_plane_protected_energy": 2.75,
+        "perpendicular_trace": 0.30258596592465553,
+        "sixty_degree_trace": 0.31872500225247347,
+        "two_perpendicular_plane_energy_upper_bound": 2.4474140340753445,
+        "six_plane_energy_upper_bound": 1.1725140250654507,
+        "six_plane_projected_energy_upper_bound": 2.3678795502575323
+      },
+      {
+        "coupling": 1.5,
+        "single_plane_protected_energy": 2.4375,
+        "perpendicular_trace": 0.3484290919626122,
+        "sixty_degree_trace": 0.3744808936967133,
+        "two_perpendicular_plane_energy_upper_bound": 1.9148563620560817,
+        "six_plane_energy_upper_bound": -0.3320290001241979,
+        "six_plane_projected_energy_upper_bound": 1.740277401214336
+      },
+      {
+        "coupling": 2.0,
+        "single_plane_protected_energy": 2.0,
+        "perpendicular_trace": 0.37472851849519967,
+        "sixty_degree_trace": 0.408661234472414,
+        "two_perpendicular_plane_energy_upper_bound": 1.2505429630096008,
+        "six_plane_energy_upper_bound": -2.0187469127697115,
+        "six_plane_projected_energy_upper_bound": 0.9607144685553728
+      },
+      {
+        "coupling": 3.0,
+        "single_plane_protected_energy": 0.75,
+        "perpendicular_trace": 0.4018599196723258,
+        "sixty_degree_trace": 0.4466499424583639,
+        "two_perpendicular_plane_energy_upper_bound": -0.45557975901697745,
+        "six_plane_energy_upper_bound": -5.815379068517344,
+        "six_plane_projected_energy_upper_bound": -1.0064296745557755
+      },
+      {
+        "coupling": 3.4641016151377544,
+        "single_plane_protected_energy": 4.440892098500626e-16,
+        "perpendicular_trace": 0.4088551466109807,
+        "sixty_degree_trace": 0.457116114368075,
+        "two_perpendicular_plane_energy_upper_bound": -1.4163157737324812,
+        "six_plane_energy_upper_bound": -7.7503024540842524,
+        "six_plane_projected_energy_upper_bound": -2.094928095998161
+      }
+    ],
+    "six_plane_trial_zero": 1.3953028335540496,
+    "six_plane_projected_trial_zero": 2.5217168562145584,
+    "analytic_six_plane_upper_bound_at_g_2": -1.7472851849393751,
+    "analytic_orthogonal_pair_upper_bound_at_g_3": -0.4555797590129167,
+    "analytic_six_projected_plane_upper_bound_at_g_3": -0.003487349383072935,
+    "rational_six_projected_plane_upper_bound_at_g_3": "-21/6875",
+    "six_plane_guaranteed_nonnegative_through_g": 0.35355339059327373
+  },
+  "top_weight_spin_tower": [
+    {
+      "spin": 1,
+      "curvature_threshold": 2,
+      "zero_pole_coupling": 2.8284271247461903
+    },
+    {
+      "spin": 2,
+      "curvature_threshold": 3,
+      "zero_pole_coupling": 3.4641016151377544
+    },
+    {
+      "spin": 3,
+      "curvature_threshold": 4,
+      "zero_pole_coupling": 4.0
+    },
+    {
+      "spin": 4,
+      "curvature_threshold": 5,
+      "zero_pole_coupling": 4.47213595499958
+    },
+    {
+      "spin": 5,
+      "curvature_threshold": 6,
+      "zero_pole_coupling": 4.898979485566356
+    }
+  ]
+}
