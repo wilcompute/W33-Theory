@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "spatial_tetrahedra": 6,
+  "incident_four_simplices": 12,
+  "flat_bent_control": {
+    "intrinsic_deficit": -0.03511034567363813,
+    "intrinsic_rotation": 0.035110345673638806,
+    "maximum_intrinsic_transport_difference": 6.240919274213711e-16,
+    "minimum_future_past_transport_difference": 2.220446049250313e-16,
+    "triangle_deficit_boost_rapidities": [
+      7.903559455273677e-17,
+      5.055339045604501e-17,
+      -3.1898679761397893e-16,
+      1.1627376424135299e-16,
+      -9.081783419214368e-17,
+      1.585268812090113e-18
+    ],
+    "ordered_triangle_boost_strip_equals_loop_difference": true,
+    "choices": {
+      "past": {
+        "ambient_polar_rotation": -1.1464098133301249e-15,
+        "extrinsic_polar_rotation": -0.035110345673639964,
+        "ambient_boost_size": 2.5016883602597257e-16,
+        "maximum_step_boost_size": 0.2901288098859858
+      },
+      "future": {
+        "ambient_polar_rotation": -5.555742183968674e-16,
+        "extrinsic_polar_rotation": -0.035110345673639375,
+        "ambient_boost_size": 4.087941980448974e-16,
+        "maximum_step_boost_size": 0.29012880988598583
+      }
+    }
+  },
+  "curved_length_control": {
+    "intrinsic_deficit": -0.26926246228281236,
+    "intrinsic_rotation": 0.2692624622828062,
+    "maximum_intrinsic_transport_difference": 5.551115123125783e-16,
+    "minimum_future_past_transport_difference": 0.05053337435695493,
+    "triangle_deficit_boost_rapidities": [
+      0.0766251658949272,
+      -0.10586873171164365,
+      0.07133259277403445,
+      -0.09477975359014608,
+      0.0713325927740344,
+      -0.1058687317116437
+    ],
+    "ordered_triangle_boost_strip_equals_loop_difference": true,
+    "choices": {
+      "past": {
+        "ambient_polar_rotation": 0.26905459554623856,
+        "extrinsic_polar_rotation": -0.00020786673656752327,
+        "ambient_boost_size": 0.0033642220523742022,
+        "maximum_step_boost_size": 0.021666666948682814
+      },
+      "future": {
+        "ambient_polar_rotation": 0.2786898628311296,
+        "extrinsic_polar_rotation": 0.00942740054832359,
+        "ambient_boost_size": 0.020651038425710557,
+        "maximum_step_boost_size": 0.10481783131178397
+      }
+    }
+  },
+  "curved_future_minus_past_rotation": 0.009635267284891058,
+  "future_only_perturbation": {
+    "exact_second_order_future_minus_past_rotation": "7907*sqrt(3)/2000000",
+    "first_order_boosts_sum_to_zero": true,
+    "finite_controls": [
+      {
+        "scale": 0.2,
+        "future_rotation_over_scale_squared": 0.0068724087595554715
+      },
+      {
+        "scale": 0.1,
+        "future_rotation_over_scale_squared": 0.006860012197385772
+      },
+      {
+        "scale": 0.05,
+        "future_rotation_over_scale_squared": 0.006853831642571262
+      }
+    ],
+    "exact_cubic_squared_rotation_mixed_coefficient": "23721/1000000",
+    "cubic_controls": [
+      {
+        "step": 0.02,
+        "measured_squared_rotation_mixed_coefficient": 0.0237228345903158
+      },
+      {
+        "step": 0.01,
+        "measured_squared_rotation_mixed_coefficient": 0.023721458810508883
+      },
+      {
+        "step": 0.005,
+        "measured_squared_rotation_mixed_coefficient": 0.023721114760226914
+      }
+    ]
+  }
+}
