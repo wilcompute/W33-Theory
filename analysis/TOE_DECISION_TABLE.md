@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12742)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12743)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -105,3 +105,9 @@
 | KSVZ quark window (12742) | 10–85 TeV (M_Q > T_R, decays via mixing); hybrid+axino evidence 0.004 → hybrid retired |
 | Mesogenesis share (12742) | ≥ 20% (dark baryons ≥ 1 GeV); coupled fraction 0.5–0.8 if not the axion |
 | Coded ternary (12742) | smallest near-capacity alphabet = 3 only for SNR 3.5–7.5 dB |
+| Axion fraction (12743) | 2025 string spectrum (2502.02398): A's 230 μeV axion = 36–219% of DM (was 19%); A needs the low half of the range |
+| Merger vs growth (12743) | **excluded**: fβ ≥ 0.15 raises S8 3–10%, every merger point worse than ΛCDM (best +1.5) |
+| B′ vs growth (12743) | fβ = 0.06–0.10: Δχ² −2.8 to −4.1 vs ΛCDM incl. RSD + KiDS; window 0.06 ≲ fβ ≲ 0.12 |
+| Varying α (12743) | d ln α/dφ < 7e-7 (clocks 2014) … 9e-9 (newest); KSVZ threshold leak 3–4e-4 → coupled decay constants must be geometric |
+| B′ boson identity (12743) | geometric ultralight ALP, f ~ 1e14–1e16 GeV, Λ_h 0.5 keV–3 MeV, β 0.12–0.20 |
+| Ternary per joule (12743) | binary wins power-limited (R ≤ 0.5); PAM3 saves 1.4+ dB at R ≈ 0.9–1.2 (bandwidth-limited wires) |

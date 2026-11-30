@@ -1,0 +1,510 @@
+{
+ "budget": {
+  "axion_fraction_range": [
+   0.3553980577422034,
+   2.1929921292459347
+  ],
+  "meso_range": [
+   0.2,
+   0.5
+  ],
+  "axion_needed": [
+   0.5,
+   0.8
+  ],
+  "m100_for_needed": [
+   127.18539450826533,
+   190.06351863440653
+  ]
+ },
+ "growth": {
+  "rows": [
+   {
+    "model": "merger k=3 p=1/2",
+    "beta": 0.41,
+    "f": 0.36,
+    "f_beta": 0.14759999999999998,
+    "lam": 0.9,
+    "chi2_desi": 1.9615103113447188,
+    "sigma8_ratio": 1.0293184121459065,
+    "dchi2_rsd": 0.33196783661201756,
+    "S8": 0.8563929189053942,
+    "dchi2_kids": 5.563959904330236,
+    "dchi2_total_vs_LCDM": 1.5276523399094923,
+    "dphi0": 0.42528017859671247,
+    "dphi_since_z0p16": 0.055714222358338006,
+    "dphi_since_z2": 0.10327693666658,
+    "dphi_total": -1.0326241237962634
+   },
+   {
+    "model": "merger k=3 p=1/2",
+    "beta": 0.41,
+    "f": 0.5,
+    "f_beta": 0.205,
+    "lam": 1.05,
+    "chi2_desi": 1.8927355140715865,
+    "sigma8_ratio": 1.0588362052999856,
+    "dchi2_rsd": 2.1714969282499674,
+    "S8": 0.880951722809588,
+    "dchi2_kids": 15.861834927940373,
+    "dchi2_total_vs_LCDM": 13.596281657884447,
+    "dphi0": 0.48624392710274894,
+    "dphi_since_z0p16": 0.06353775852495747,
+    "dphi_since_z2": 0.0995183370935091,
+    "dphi_total": -1.4702992290531136
+   },
+   {
+    "model": "merger k=3 p=1/2",
+    "beta": 0.41,
+    "f": 0.8,
+    "f_beta": 0.328,
+    "lam": 1.05,
+    "chi2_desi": 17.977805642975596,
+    "sigma8_ratio": 1.189566704665935,
+    "dchi2_rsd": 32.69871157757576,
+    "S8": 0.989719498282058,
+    "dchi2_kids": 118.11680890599249,
+    "dchi2_total_vs_LCDM": 162.46354041416635,
+    "dphi0": 0.41254500636975827,
+    "dphi_since_z0p16": 0.05107918169849146,
+    "dphi_since_z2": -0.05411863246290061,
+    "dphi_total": -2.746110428083826
+   },
+   {
+    "model": "merger k=7",
+    "beta": 0.53,
+    "f": 0.36,
+    "f_beta": 0.1908,
+    "lam": 1.05,
+    "chi2_desi": 1.9038280201487838,
+    "sigma8_ratio": 1.0378018168468193,
+    "dchi2_rsd": 0.3778363033638481,
+    "S8": 0.8634511116165536,
+    "dchi2_kids": 8.041055534686498,
+    "dchi2_total_vs_LCDM": 3.99293414582165,
+    "dphi0": 0.5065861974954389,
+    "dphi_since_z0p16": 0.06696624668331275,
+    "dphi_since_z2": 0.14128643510927574,
+    "dphi_total": -1.2197538788833322
+   },
+   {
+    "model": "merger k=7",
+    "beta": 0.53,
+    "f": 0.5,
+    "f_beta": 0.265,
+    "lam": 1.05,
+    "chi2_desi": 2.1075769748464346,
+    "sigma8_ratio": 1.0794370217798794,
+    "dchi2_rsd": 4.259071533847081,
+    "S8": 0.8980916021208597,
+    "dchi2_kids": 25.840681027387745,
+    "dchi2_total_vs_LCDM": 25.877543823703782,
+    "dphi0": 0.4836145807317919,
+    "dphi_since_z0p16": 0.0630983439075512,
+    "dphi_since_z2": 0.09239129933675683,
+    "dphi_total": -1.7717349745318138
+   },
+   {
+    "model": "merger k=7",
+    "beta": 0.53,
+    "f": 0.8,
+    "f_beta": 0.42400000000000004,
+    "lam": 1.05,
+    "chi2_desi": 16.897755555504737,
+    "sigma8_ratio": 1.2340284309873022,
+    "dchi2_rsd": 46.86579288368712,
+    "S8": 1.0267116545814354,
+    "dchi2_kids": 173.95634642816034,
+    "dchi2_total_vs_LCDM": 231.3901091549747,
+    "dphi0": 0.41943570173933803,
+    "dphi_since_z0p16": 0.05221585199880252,
+    "dphi_since_z2": -0.04647873154393567,
+    "dphi_total": -3.2439335491605354
+   },
+   {
+    "model": "merger LVS-like",
+    "beta": 0.61,
+    "f": 0.36,
+    "f_beta": 0.2196,
+    "lam": 1.05,
+    "chi2_desi": 1.9135814693700988,
+    "sigma8_ratio": 1.0444369466607817,
+    "dchi2_rsd": 0.7026832518217696,
+    "S8": 0.8689715396217703,
+    "dchi2_kids": 10.249715191970033,
+    "dchi2_total_vs_LCDM": 6.536194200784422,
+    "dphi0": 0.5065953081019313,
+    "dphi_since_z0p16": 0.06697343219008411,
+    "dphi_since_z2": 0.14084639816875577,
+    "dphi_total": -1.3395056617610321
+   },
+   {
+    "model": "merger LVS-like",
+    "beta": 0.61,
+    "f": 0.5,
+    "f_beta": 0.305,
+    "lam": 1.05,
+    "chi2_desi": 2.0076738366210876,
+    "sigma8_ratio": 1.0880758105839319,
+    "dchi2_rsd": 5.143050876643532,
+    "S8": 0.9052790744058313,
+    "dchi2_kids": 30.708247170209525,
+    "dchi2_total_vs_LCDM": 31.529186171096665,
+    "dphi0": 0.4870955144059028,
+    "dphi_since_z0p16": 0.0636871113039974,
+    "dphi_since_z2": 0.09868846762805328,
+    "dphi_total": -1.9073797523366185
+   },
+   {
+    "model": "merger LVS-like",
+    "beta": 0.61,
+    "f": 0.8,
+    "f_beta": 0.488,
+    "lam": 1.05,
+    "chi2_desi": 11.736062371216576,
+    "sigma8_ratio": 1.2437790098461652,
+    "dchi2_rsd": 48.22689037407935,
+    "S8": 1.0348241361920094,
+    "dchi2_kids": 187.6314486428247,
+    "dchi2_total_vs_LCDM": 241.26461567574313,
+    "dphi0": 0.43580259490191964,
+    "dphi_since_z0p16": 0.05497995491136276,
+    "dphi_since_z2": -0.015257294661228382,
+    "dphi_total": -3.4240044757503907
+   },
+   {
+    "model": "merger k=3",
+    "beta": 0.82,
+    "f": 0.36,
+    "f_beta": 0.29519999999999996,
+    "lam": 0.9,
+    "chi2_desi": 1.9897574391311523,
+    "sigma8_ratio": 1.0587881730964117,
+    "dchi2_rsd": 2.0392370835200095,
+    "S8": 0.8809117600162145,
+    "dchi2_kids": 15.84125042357446,
+    "dchi2_total_vs_LCDM": 13.540459233848143,
+    "dphi0": 0.42802843650741007,
+    "dphi_since_z0p16": 0.05619108742986745,
+    "dphi_since_z2": 0.10650475379229385,
+    "dphi_total": -1.5805022054458755
+   },
+   {
+    "model": "merger k=3",
+    "beta": 0.82,
+    "f": 0.5,
+    "f_beta": 0.41,
+    "lam": 1.05,
+    "chi2_desi": 1.9014224367771408,
+    "sigma8_ratio": 1.0965287612563186,
+    "dchi2_rsd": 5.55214950477175,
+    "S8": 0.9123119293652571,
+    "dchi2_kids": 35.86176404995621,
+    "dchi2_total_vs_LCDM": 36.985550279127615,
+    "dphi0": 0.5039942534935852,
+    "dphi_since_z0p16": 0.06654523400112744,
+    "dphi_since_z2": 0.13322719058243893,
+    "dphi_total": -2.0787383539280797
+   },
+   {
+    "model": "merger k=3",
+    "beta": 0.82,
+    "f": 0.8,
+    "f_beta": 0.656,
+    "lam": 1.05,
+    "chi2_desi": 2.661076156063972,
+    "sigma8_ratio": 1.2310144246532475,
+    "dchi2_rsd": 38.09607451093528,
+    "S8": 1.024204001311502,
+    "dchi2_kids": 169.833258456027,
+    "dchi2_total_vs_LCDM": 204.26062341064878,
+    "dphi0": 0.48286432538446417,
+    "dphi_since_z0p16": 0.06295802329267186,
+    "dphi_since_z2": 0.0837737588451537,
+    "dphi_total": -3.5202863092811145
+   },
+   {
+    "model": "B' (non-axion)",
+    "beta": 0.12,
+    "f": 0.5,
+    "f_beta": 0.06,
+    "lam": 0.75,
+    "chi2_desi": 2.3818869771450855,
+    "sigma8_ratio": 1.0010339424212336,
+    "dchi2_rsd": -0.22715183092128688,
+    "S8": 0.8328602400944662,
+    "dchi2_kids": 0.11714131340617562,
+    "dchi2_total_vs_LCDM": -4.057909252747505,
+    "dphi0": 0.3766688344311697,
+    "dphi_since_z0p16": 0.0499957290766776,
+    "dphi_since_z2": 0.13007596652180986,
+    "dphi_total": -0.37744451586406647
+   },
+   {
+    "model": "B' (non-axion)",
+    "beta": 0.2,
+    "f": 0.5,
+    "f_beta": 0.1,
+    "lam": 0.9,
+    "chi2_desi": 1.807206732162864,
+    "sigma8_ratio": 1.013070707813591,
+    "dchi2_rsd": -0.20898383749322202,
+    "S8": 0.8428748289009077,
+    "dchi2_kids": 1.906273774433132,
+    "dchi2_total_vs_LCDM": -2.8252890432747066,
+    "dphi0": 0.43745153410619264,
+    "dphi_since_z0p16": 0.05773500639969076,
+    "dphi_since_z2": 0.12828242694969083,
+    "dphi_total": -0.7084864453892354
+   },
+   {
+    "model": "B' (non-axion)",
+    "beta": 0.12,
+    "f": 0.8,
+    "f_beta": 0.096,
+    "lam": 0.9,
+    "chi2_desi": 1.7981348435836857,
+    "sigma8_ratio": 1.013183098767778,
+    "dchi2_rsd": -0.1959878893365367,
+    "S8": 0.8429683381747912,
+    "dchi2_kids": 1.926671641638619,
+    "dchi2_total_vs_LCDM": -2.800967116491712,
+    "dphi0": 0.43587804884547715,
+    "dphi_since_z0p16": 0.05746725593330326,
+    "dphi_since_z2": 0.12528892569994576,
+    "dphi_total": -0.6995593158492974
+   },
+   {
+    "model": "B' (non-axion)",
+    "beta": 0.2,
+    "f": 0.8,
+    "f_beta": 0.16000000000000003,
+    "lam": 1.05,
+    "chi2_desi": 2.038400117594882,
+    "sigma8_ratio": 1.050775904709679,
+    "dchi2_rsd": 1.7356661584891648,
+    "S8": 0.8742455527184528,
+    "dchi2_kids": 12.582169987949138,
+    "dchi2_total_vs_LCDM": 10.026450551655705,
+    "dphi0": 0.48005850764370567,
+    "dphi_since_z0p16": 0.062487634070778286,
+    "dphi_since_z2": 0.08912618880665857,
+    "dphi_total": -1.2896495802458805
+   }
+  ],
+  "chi2_LCDM_cpl": 6.32978571237748,
+  "rsd": [
+   [
+    0.067,
+    0.423,
+    0.055
+   ],
+   [
+    0.38,
+    0.497,
+    0.045
+   ],
+   [
+    0.51,
+    0.458,
+    0.038
+   ],
+   [
+    0.61,
+    0.436,
+    0.034
+   ],
+   [
+    0.7,
+    0.473,
+    0.041
+   ],
+   [
+    0.85,
+    0.315,
+    0.095
+   ],
+   [
+    1.48,
+    0.462,
+    0.045
+   ]
+  ],
+  "kids": "S8 = 0.815 +0.016 -0.021 (KiDS-Legacy)",
+  "note": "CMB-normalised: early amplitude fixed, sigma8_LCDM = 0.811, S8_LCDM = 0.832",
+  "verdict": "growth kills the merger: with the axion at >= 36% of DM (2025 string range) and beta = 0.41-0.82, f beta >= 0.15 raises S8 by 3-10% and every merger point is worse than LCDM overall (best +1.5); the non-axion B' with f beta = 0.06-0.10 beats LCDM by 2.8-4.1 including growth. Rule: f beta <~ 0.12 (S8), >~ 0.06 (DESI)"
+ },
+ "varying_constants": {
+  "field_velocity_today": 0.42528017859671247,
+  "dphi_since_z0p16": 0.055714222358338006,
+  "dphi_since_z2": 0.10327693666658,
+  "bounds_dlnalpha_dphi": {
+   "Yb+ clocks 2014 (2.1e-17/yr)": 7.099895332652327e-07,
+   "Yb+ PTB newest (2.5e-19/yr, unconfirmed)": 8.452256348395629e-09,
+   "Oklo (|da/a| < 1e-8 at z = 0.16)": 1.7948738359270007e-07,
+   "quasars (|da/a| < 1e-6 at z ~ 2)": 9.682703924772741e-06
+  },
+  "ksvz_threshold_leak": {
+   "beta=0.53": 0.0002735765130288701,
+   "beta=0.82": 0.0004232693220446668
+  },
+  "verdict": "the photon (and gluon) coupling of the modulus must be < ~1e-6 (2014 clocks) to ~1e-8 (newest) of gravitational strength; a field-theory KSVZ quark with M_Q = y f_a(phi) leaks d ln alpha/d phi ~ 3-4e-4 through its threshold -- excluded by 3-4 orders; the merger's axion must be geometric (no KSVZ quarks) and the modulus must not sit in any SM gauge kinetic function. It also cannot be the QCD gauge-kinetic modulus (alpha_s would vary O(1) per M_Pl)"
+ },
+ "fa_drift": {
+  "rows": [
+   {
+    "model": "merger k=3 p=1/2",
+    "beta": 0.41,
+    "m_today_over_early": 0.5472646986031198,
+    "m_today_if_early_230": 125.87088067871754,
+    "m_early_if_today_230": 420.27194625757807,
+    "GHz_today": 30.43520581249064
+   },
+   {
+    "model": "merger k=7",
+    "beta": 0.53,
+    "m_today_over_early": 0.39101101951078765,
+    "m_today_if_early_230": 89.93253448748116,
+    "m_early_if_today_230": 588.2187164130664,
+    "GHz_today": 21.7454202402208
+   },
+   {
+    "model": "merger LVS-like",
+    "beta": 0.61,
+    "m_today_over_early": 0.3123903820053721,
+    "m_today_if_early_230": 71.84978786123558,
+    "m_early_if_today_230": 736.2582628937812,
+    "GHz_today": 17.373065711061148
+   },
+   {
+    "model": "merger k=3",
+    "beta": 0.82,
+    "m_today_over_early": 0.18185139249044885,
+    "m_today_if_early_230": 41.825820272803234,
+    "m_early_if_today_230": 1264.768978945707,
+    "GHz_today": 10.113359352178165
+   }
+  ],
+  "verdict": "a coupled QCD axion's mass drifts by factor 2-5 since the QCD epoch (the coupling drives phi in matter domination); if f_a = mu0 at the QCD epoch the haloscope target today is 42-126 ueV (10-30 GHz). Moot once growth excludes the merger: A's uncoupled axion stays at 230 ueV"
+ },
+ "ternary_per_joule": {
+  "rows": [
+   {
+    "R": 0.25,
+    "shannon_dB": -0.8174568967388178,
+    "PAM2_dB": -0.7940590617050797,
+    "PAM3_dB": -0.8052490537331376,
+    "PAM4_dB": -0.8075952803813674
+   },
+   {
+    "R": 0.5,
+    "shannon_dB": 0.0,
+    "PAM2_dB": 0.18706037737181325,
+    "PAM3_dB": 0.08145788434798926,
+    "PAM4_dB": 0.06367793736191808
+   },
+   {
+    "R": 0.75,
+    "shannon_dB": 0.8598639637511761,
+    "PAM2_dB": 1.6263709826340458,
+    "PAM3_dB": 1.0964262088233272,
+    "PAM4_dB": 1.037563505651104
+   },
+   {
+    "R": 0.9,
+    "shannon_dB": 1.3956466040079114,
+    "PAM2_dB": 3.1977450805111873,
+    "PAM3_dB": 1.7712935708434046,
+    "PAM4_dB": 1.6691671245332087
+   },
+   {
+    "R": 1.0,
+    "shannon_dB": 1.7609125905568124,
+    "PAM2_dB": null,
+    "PAM3_dB": 2.25277737901847,
+    "PAM4_dB": 2.108027330085443
+   },
+   {
+    "R": 1.2,
+    "shannon_dB": 2.5103275085892847,
+    "PAM2_dB": null,
+    "PAM3_dB": 3.3375135094829385,
+    "PAM4_dB": 3.025872187245163
+   },
+   {
+    "R": 1.4,
+    "shannon_dB": 3.2840905832248546,
+    "PAM2_dB": null,
+    "PAM3_dB": 4.823451538682227,
+    "PAM4_dB": 4.005539345367335
+   }
+  ],
+  "real_PAM3": [
+   "GDDR7 (3b/2sym)",
+   "100BASE-T1 / 1000BASE-T1 automotive Ethernet",
+   "USB4 v2 (80 Gb/s)"
+  ],
+  "verdict": "per joule, binary is within ~0.2 dB of Shannon for R <= 0.5 and nothing beats it there (deep space: binary + turbo/LDPC wins); ternary pays off only when bandwidth forces R ~ 0.9-1.4 bit/dim, where it saves ~1-3+ dB over binary (which cannot exceed 1) and is within ~0.3 dB of PAM4 -- i.e. bandwidth-limited wires, exactly where PAM3 ships"
+ },
+ "bprime_geometric_alp": {
+  "rows": [
+   {
+    "m_eV": 1e-20,
+    "fraction": 0.5,
+    "f_GeV": 2.2360679774997896e+16,
+    "Lambda_h_eV": 472.8708045015879
+   },
+   {
+    "m_eV": 1e-20,
+    "fraction": 0.8,
+    "f_GeV": 2.82842712474619e+16,
+    "Lambda_h_eV": 531.8295896944988
+   },
+   {
+    "m_eV": 1e-18,
+    "fraction": 0.5,
+    "f_GeV": 7071067811865475.0,
+    "Lambda_h_eV": 2659.147948472494
+   },
+   {
+    "m_eV": 1e-18,
+    "fraction": 0.8,
+    "f_GeV": 8944271909999159.0,
+    "Lambda_h_eV": 2990.6975624424413
+   },
+   {
+    "m_eV": 1e-15,
+    "fraction": 0.5,
+    "f_GeV": 1257433429682935.5,
+    "Lambda_h_eV": 35460.30780581206
+   },
+   {
+    "m_eV": 1e-15,
+    "fraction": 0.8,
+    "f_GeV": 1590541457534101.5,
+    "Lambda_h_eV": 39881.59296635607
+   },
+   {
+    "m_eV": 1e-10,
+    "fraction": 0.5,
+    "f_GeV": 70710678118654.75,
+    "Lambda_h_eV": 2659147.9484724943
+   },
+   {
+    "m_eV": 1e-10,
+    "fraction": 0.8,
+    "f_GeV": 89442719099991.6,
+    "Lambda_h_eV": 2990697.562442441
+   }
+  ],
+  "beta_needed": [
+   0.12,
+   0.2
+  ],
+  "k_if_pure_modulus": [
+   49.99999999999999,
+   138.88888888888889
+  ],
+  "verdict": "B''s coupled boson as an ultralight geometric ALP: f ~ 1e14-1e16 GeV (string-natural) with a phi-independent confining scale Lambda_h ~ 0.5 keV - 3 MeV -- no naturalness problem since only f(phi) moves; needs beta = 0.12-0.20, i.e. f ~ s^-p with p sqrt(2/k) in that range (p ~ 0.1-0.25 for k = 3)"
+ }
+}
