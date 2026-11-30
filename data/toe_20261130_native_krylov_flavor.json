@@ -1,0 +1,317 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "name": "H27 equal-weight qutrit",
+      "b": 0,
+      "C": 0.5
+    },
+    {
+      "name": "W33 collinearity",
+      "n": 40,
+      "k": 12,
+      "lambda": 2,
+      "mu": 4,
+      "checks": 1600,
+      "b": 0.5773502691896258,
+      "C": 3
+    },
+    {
+      "name": "W33 opposition",
+      "n": 40,
+      "k": 27,
+      "lambda": 18,
+      "mu": 18,
+      "checks": 1600,
+      "b": 3.4641016151377544,
+      "C": 5.333333333333333
+    },
+    {
+      "name": "E6 cubic incidence",
+      "n": 27,
+      "k": 10,
+      "lambda": 1,
+      "mu": 5,
+      "checks": 729,
+      "b": 0.31622776601683794,
+      "C": 4
+    },
+    {
+      "name": "Schlafli opposition",
+      "n": 27,
+      "k": 16,
+      "lambda": 10,
+      "mu": 8,
+      "checks": 729,
+      "b": 2.5,
+      "C": 2.5
+    }
+  ],
+  "rows": [
+    {
+      "mu": 1000,
+      "sector": "up",
+      "r1": 0.000007188385269121814,
+      "r2": 0.003588290840415487,
+      "Cobs": 0.5582851454293628,
+      "fits": [
+        {
+          "name": "H27 equal-weight qutrit",
+          "epsilon_calibrated": 0.0035883370441297732,
+          "predicted_first_ratio": 0.000006437915577704839,
+          "predicted_over_observed": 0.8955996843073134,
+          "Ceff": 0.4999999999999999
+        },
+        {
+          "name": "W33 collinearity",
+          "epsilon_calibrated": 0.003584008803795667,
+          "predicted_first_ratio": 0.00003848788846097836,
+          "predicted_over_observed": 5.354177192798171,
+          "Ceff": 2.9891575927359035
+        },
+        {
+          "name": "W33 opposition",
+          "epsilon_calibrated": 0.0034434908683660184,
+          "predicted_first_ratio": 0.00006068654963251251,
+          "predicted_over_observed": 8.442306214887454,
+          "Ceff": 4.713214152937655
+        },
+        {
+          "name": "E6 cubic incidence",
+          "epsilon_calibrated": 0.003587031626898299,
+          "predicted_first_ratio": 0.000051447136545132545,
+          "predicted_over_observed": 7.156980965687404,
+          "Ceff": 3.995636159263974
+        },
+        {
+          "name": "Schlafli opposition",
+          "epsilon_calibrated": 0.003510640182370973,
+          "predicted_first_ratio": 0.0000301436106256769,
+          "predicted_over_observed": 4.193377162902047,
+          "Ceff": 2.341100179230939
+        }
+      ]
+    },
+    {
+      "mu": 1000,
+      "sector": "down",
+      "r1": 0.0009686817188638169,
+      "r2": 0.01937363437727606,
+      "Cobs": 2.5808270676692073,
+      "fits": [
+        {
+          "name": "H27 equal-weight qutrit",
+          "epsilon_calibrated": 0.019380912864083846,
+          "predicted_first_ratio": 0.00018766885449218626,
+          "predicted_over_observed": 0.1937363437727577,
+          "Ceff": 0.5
+        },
+        {
+          "name": "W33 collinearity",
+          "epsilon_calibrated": 0.019249839963533785,
+          "predicted_first_ratio": 0.0011033371086345064,
+          "predicted_over_observed": 1.1390089098910932,
+          "Ceff": 2.939585024963331
+        },
+        {
+          "name": "W33 opposition",
+          "epsilon_calibrated": 0.016051713979201264,
+          "predicted_first_ratio": 0.0011376657653529916,
+          "predicted_over_observed": 1.1744474404734087,
+          "Ceff": 3.0310457439285945
+        },
+        {
+          "name": "E6 cubic incidence",
+          "epsilon_calibrated": 0.019340374723305957,
+          "predicted_first_ratio": 0.0014919543812460783,
+          "predicted_over_observed": 1.5401905003389729,
+          "Ceff": 3.9749653326418017
+        },
+        {
+          "name": "Schlafli opposition",
+          "epsilon_calibrated": 0.017408899847431908,
+          "predicted_first_ratio": 0.0006802162806480087,
+          "predicted_over_observed": 0.7022082355862418,
+          "Ceff": 1.812278021541208
+        }
+      ]
+    },
+    {
+      "mu": 1000,
+      "sector": "lepton",
+      "r1": 0.00027947425634944166,
+      "r2": 0.05887538294297855,
+      "Cobs": 0.08062585243856281,
+      "fits": [
+        {
+          "name": "H27 equal-weight qutrit",
+          "epsilon_calibrated": 0.059081251063863416,
+          "predicted_first_ratio": 0.0017331553583411845,
+          "predicted_over_observed": 6.2014848200333965,
+          "Ceff": 0.4999999999999999
+        },
+        {
+          "name": "W33 collinearity",
+          "epsilon_calibrated": 0.057741676447165574,
+          "predicted_first_ratio": 0.009711138898821024,
+          "predicted_over_observed": 34.74788349263435,
+          "Ceff": 2.8015777270295095
+        },
+        {
+          "name": "W33 opposition",
+          "epsilon_calibrated": 0.038482644757842896,
+          "predicted_first_ratio": 0.005139011270291009,
+          "predicted_over_observed": 18.388138275839715,
+          "Ceff": 1.4825593232477416
+        },
+        {
+          "name": "E6 cubic incidence",
+          "epsilon_calibrated": 0.05863470216309802,
+          "predicted_first_ratio": 0.01355361216363489,
+          "predicted_over_observed": 48.49681806358608,
+          "Ceff": 3.9100972969345196
+        },
+        {
+          "name": "Schlafli opposition",
+          "epsilon_calibrated": 0.045111156025231566,
+          "predicted_first_ratio": 0.0038740027829443566,
+          "predicted_over_observed": 13.861751824828126,
+          "Ceff": 1.117615557168571
+        }
+      ]
+    },
+    {
+      "mu": 20000000000000000,
+      "sector": "up",
+      "r1": 0.000006492301986741712,
+      "r2": 0.003240824369903827,
+      "Cobs": 0.6181412425186965,
+      "fits": [
+        {
+          "name": "H27 equal-weight qutrit",
+          "epsilon_calibrated": 0.0032408584089899306,
+          "predicted_first_ratio": 0.000005251471298281268,
+          "predicted_over_observed": 0.8088766217291782,
+          "Ceff": 0.5
+        },
+        {
+          "name": "W33 collinearity",
+          "epsilon_calibrated": 0.003237330713359207,
+          "predicted_first_ratio": 0.00003140604917524511,
+          "predicted_over_observed": 4.837428887223844,
+          "Ceff": 2.990214302944383
+        },
+        {
+          "name": "W33 opposition",
+          "epsilon_calibrated": 0.003121988742449403,
+          "predicted_first_ratio": 0.000050075411758393086,
+          "predicted_over_observed": 7.7130441345234475,
+          "Ceff": 4.767750684915869
+        },
+        {
+          "name": "E6 cubic incidence",
+          "epsilon_calibrated": 0.0032397949958088796,
+          "predicted_first_ratio": 0.00004197042918257686,
+          "predicted_over_observed": 6.464645247292407,
+          "Ceff": 3.996063845603915
+        },
+        {
+          "name": "Schlafli opposition",
+          "epsilon_calibrated": 0.0031772685764575375,
+          "predicted_first_ratio": 0.000024741905377338607,
+          "predicted_over_observed": 3.810960338546392,
+          "Ceff": 2.35571175885854
+        }
+      ]
+    },
+    {
+      "mu": 20000000000000000,
+      "sector": "down",
+      "r1": 0.0010723081960120812,
+      "r2": 0.021442052413716852,
+      "Cobs": 2.332313461356215,
+      "fits": [
+        {
+          "name": "H27 equal-weight qutrit",
+          "epsilon_calibrated": 0.02145192199356081,
+          "predicted_first_ratio": 0.00022988080585629035,
+          "predicted_over_observed": 0.21437941695420967,
+          "Ceff": 0.5
+        },
+        {
+          "name": "W33 collinearity",
+          "epsilon_calibrated": 0.02129054408305834,
+          "predicted_first_ratio": 0.0013484158228652102,
+          "predicted_over_observed": 1.2574890576048698,
+          "Ceff": 2.932858656559981
+        },
+        {
+          "name": "W33 opposition",
+          "epsilon_calibrated": 0.017481269425769864,
+          "predicted_first_ratio": 0.001327550451872115,
+          "predicted_over_observed": 1.2380306863355897,
+          "Ceff": 2.887475635312571
+        },
+        {
+          "name": "E6 cubic incidence",
+          "epsilon_calibrated": 0.02140183662612522,
+          "predicted_first_ratio": 0.001826202844176875,
+          "predicted_over_observed": 1.7030578064856086,
+          "Ceff": 3.9720646475341743
+        },
+        {
+          "name": "Schlafli opposition",
+          "epsilon_calibrated": 0.019075789180265687,
+          "predicted_first_ratio": 0.0008084360080133591,
+          "predicted_over_observed": 0.7539213176024729,
+          "Ceff": 1.758380837847663
+        }
+      ]
+    },
+    {
+      "mu": 20000000000000000,
+      "sector": "lepton",
+      "r1": 0.0002794660450073913,
+      "r2": 0.058873659098172944,
+      "Cobs": 0.08062820498520334,
+      "fits": [
+        {
+          "name": "H27 equal-weight qutrit",
+          "epsilon_calibrated": 0.05907950903059031,
+          "predicted_first_ratio": 0.0017330538678039405,
+          "predicted_over_observed": 6.201303874887931,
+          "Ceff": 0.5
+        },
+        {
+          "name": "W33 collinearity",
+          "epsilon_calibrated": 0.057740018965299345,
+          "predicted_first_ratio": 0.00971059264946434,
+          "predicted_over_observed": 34.7469498457586,
+          "Ceff": 2.801584194774405
+        },
+        {
+          "name": "W33 opposition",
+          "epsilon_calibrated": 0.03848182601755261,
+          "predicted_first_ratio": 0.005138834757299823,
+          "predicted_over_observed": 18.38804695276634,
+          "Ceff": 1.482595218985189
+        },
+        {
+          "name": "E6 cubic incidence",
+          "epsilon_calibrated": 0.05863298995945508,
+          "predicted_first_ratio": 0.013552830042427468,
+          "predicted_over_observed": 48.495444382407975,
+          "Ceff": 3.9101006305133184
+        },
+        {
+          "name": "Schlafli opposition",
+          "epsilon_calibrated": 0.04511009647183753,
+          "predicted_first_ratio": 0.003873844391352893,
+          "predicted_over_observed": 13.861592349261743,
+          "Ceff": 1.1176353093576026
+        }
+      ]
+    }
+  ],
+  "determinant_checks": 125
+}
