@@ -1,0 +1,276 @@
+{
+  "status": "PASS",
+  "exact_infrared": {
+    "homogeneous_metric_nullity": 10,
+    "constrained_shape_rank": 4,
+    "independent_quadratic_momentum_coefficients": 10,
+    "shape_mixing_order_one_rank": 0,
+    "real_momentum_action_sign_relative_to_fierz_pauli": -1
+  },
+  "null_source_residue": {
+    "conserved_null_source_space_dimension": 6,
+    "einstein_numerator_rank": 2,
+    "trace_coefficient": "-1/2",
+    "positive_eigenvalues_in_fixture_basis": [
+      1,
+      2
+    ]
+  },
+  "local_source_exchange": [
+    {
+      "cartesian_covector": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.24,
+      "ward_residual": 1.0661551461742104e-15,
+      "einstein_exchange_max_error": 0.04603115775034872,
+      "density_or_first_source_exchange": 0.4604208730289484,
+      "density_pressure_or_first_pair_exchange": 0.4752995597959561
+    },
+    {
+      "cartesian_covector": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.12,
+      "ward_residual": 6.401053342423038e-16,
+      "einstein_exchange_max_error": 0.011615130451398947,
+      "density_or_first_source_exchange": 0.4897667789174327,
+      "density_pressure_or_first_pair_exchange": 0.49369448500886487
+    },
+    {
+      "cartesian_covector": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.06,
+      "ward_residual": 5.527062550543086e-16,
+      "einstein_exchange_max_error": 0.0029106566223553454,
+      "density_or_first_source_exchange": 0.4974198465009732,
+      "density_pressure_or_first_pair_exchange": 0.49841529249078875
+    },
+    {
+      "cartesian_covector": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.03,
+      "ward_residual": 8.552367920591899e-16,
+      "einstein_exchange_max_error": 0.0007280964190243822,
+      "density_or_first_source_exchange": 0.49935358488818543,
+      "density_pressure_or_first_pair_exchange": 0.49960329972251966
+    },
+    {
+      "cartesian_covector": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.015,
+      "ward_residual": 5.485707959352426e-16,
+      "einstein_exchange_max_error": 0.00018205115929315082,
+      "density_or_first_source_exchange": 0.49983831000663104,
+      "density_pressure_or_first_pair_exchange": 0.4999007922190356
+    },
+    {
+      "cartesian_covector": [
+        0.3,
+        1.0,
+        0.4,
+        -0.2
+      ],
+      "scale": 0.24,
+      "ward_residual": 4.891934956825407e-15,
+      "einstein_exchange_max_error": 0.0633424050261604,
+      "density_or_first_source_exchange": 0.10595361053509385,
+      "density_pressure_or_first_pair_exchange": 0.5155213789576514
+    },
+    {
+      "cartesian_covector": [
+        0.3,
+        1.0,
+        0.4,
+        -0.2
+      ],
+      "scale": 0.12,
+      "ward_residual": 2.7680481671476407e-15,
+      "einstein_exchange_max_error": 0.016288426369024944,
+      "density_or_first_source_exchange": 0.12843923254193315,
+      "density_pressure_or_first_pair_exchange": 0.5284660089264749
+    },
+    {
+      "cartesian_covector": [
+        0.3,
+        1.0,
+        0.4,
+        -0.2
+      ],
+      "scale": 0.06,
+      "ward_residual": 1.620479371573577e-15,
+      "einstein_exchange_max_error": 0.00410116953769768,
+      "density_or_first_source_exchange": 0.13442429318046772,
+      "density_pressure_or_first_pair_exchange": 0.5317868971239275
+    },
+    {
+      "cartesian_covector": [
+        0.3,
+        1.0,
+        0.4,
+        -0.2
+      ],
+      "scale": 0.03,
+      "ward_residual": 1.6966746638143343e-15,
+      "einstein_exchange_max_error": 0.0010271209517555002,
+      "density_or_first_source_exchange": 0.13594449224881228,
+      "density_pressure_or_first_pair_exchange": 0.5326226626439003
+    },
+    {
+      "cartesian_covector": [
+        0.3,
+        1.0,
+        0.4,
+        -0.2
+      ],
+      "scale": 0.015,
+      "ward_residual": 1.0170380478666286e-15,
+      "einstein_exchange_max_error": 0.0002568947290605419,
+      "density_or_first_source_exchange": 0.13632605781007703,
+      "density_pressure_or_first_pair_exchange": 0.5328319545608731
+    },
+    {
+      "cartesian_covector": [
+        1.3,
+        0.3,
+        0.2,
+        0.2
+      ],
+      "scale": 0.24,
+      "ward_residual": 9.279648179520342e-16,
+      "einstein_exchange_max_error": 0.014337151138808846,
+      "density_or_first_source_exchange": -0.26664449658139516,
+      "density_pressure_or_first_pair_exchange": 0.27891580699334123
+    },
+    {
+      "cartesian_covector": [
+        1.3,
+        0.3,
+        0.2,
+        0.2
+      ],
+      "scale": 0.12,
+      "ward_residual": 1.1738760751438066e-15,
+      "einstein_exchange_max_error": 0.003606668356808118,
+      "density_or_first_source_exchange": -0.2679301546454185,
+      "density_pressure_or_first_pair_exchange": 0.2809232880240552
+    },
+    {
+      "cartesian_covector": [
+        1.3,
+        0.3,
+        0.2,
+        0.2
+      ],
+      "scale": 0.06,
+      "ward_residual": 4.433074602469928e-16,
+      "einstein_exchange_max_error": 0.0009030763308797152,
+      "density_or_first_source_exchange": -0.2682530451513345,
+      "density_pressure_or_first_pair_exchange": 0.2814278586097827
+    },
+    {
+      "cartesian_covector": [
+        1.3,
+        0.3,
+        0.2,
+        0.2
+      ],
+      "scale": 0.03,
+      "ward_residual": 7.614346848256842e-16,
+      "einstein_exchange_max_error": 0.00022585731831648042,
+      "density_or_first_source_exchange": -0.26833386130660514,
+      "density_pressure_or_first_pair_exchange": 0.2815541711157505
+    },
+    {
+      "cartesian_covector": [
+        1.3,
+        0.3,
+        0.2,
+        0.2
+      ],
+      "scale": 0.015,
+      "ward_residual": 9.722611616852374e-16,
+      "einstein_exchange_max_error": 5.646966122454197e-05,
+      "density_or_first_source_exchange": -0.26835407122046495,
+      "density_pressure_or_first_pair_exchange": 0.2815857599005548
+    }
+  ],
+  "finite_pole_residues": [
+    {
+      "momentum_magnitude": 0.36,
+      "frequency_ratios": [
+        1.0263306406777066,
+        0.9811438782634578
+      ],
+      "positive_residue_traces": [
+        1.0413680021749159,
+        1.787750570829808
+      ],
+      "combined_residue_error": 0.16716021385216173
+    },
+    {
+      "momentum_magnitude": 0.18,
+      "frequency_ratios": [
+        1.0069018483477994,
+        0.9953483262156242
+      ],
+      "positive_residue_traces": [
+        1.0467288802621362,
+        1.9087829208522147
+      ],
+      "combined_residue_error": 0.04268032635801977
+    },
+    {
+      "momentum_magnitude": 0.09,
+      "frequency_ratios": [
+        1.001745195201546,
+        0.9988416784813716
+      ],
+      "positive_residue_traces": [
+        1.0482609857607585,
+        1.940495911381404
+      ],
+      "combined_residue_error": 0.010722853664704157
+    }
+  ],
+  "nodal_scalar_ward_test": [
+    {
+      "momentum_scale": 0.4,
+      "scalar_dispersion_residual": 1.5757071573455997e-16,
+      "relative_ward_residual": 5.5879080806234274e-05
+    },
+    {
+      "momentum_scale": 0.2,
+      "scalar_dispersion_residual": 7.784571598445922e-17,
+      "relative_ward_residual": 1.4378196456727361e-05
+    },
+    {
+      "momentum_scale": 0.1,
+      "scalar_dispersion_residual": 1.0860091761063137e-17,
+      "relative_ward_residual": 3.6247181478547165e-06
+    },
+    {
+      "momentum_scale": 0.05,
+      "scalar_dispersion_residual": 6.550388125433256e-19,
+      "relative_ward_residual": 9.081517488214726e-07
+    }
+  ]
+}
