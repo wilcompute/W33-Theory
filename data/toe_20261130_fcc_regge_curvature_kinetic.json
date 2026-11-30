@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "spatial_deficit_laurent_shifts": 13,
+  "exact_nyquist": {
+    "squared_frequencies": [
+      "1/(3*a)",
+      "8/(3+80*a)"
+    ],
+    "at_strength_1_over_20": [
+      "20/3",
+      "8/7"
+    ],
+    "stationary_root_is_gauge_chart_artifact": true
+  },
+  "exact_momentum_line": {
+    "momentum_line": [
+      "1",
+      "z",
+      "1/z"
+    ],
+    "physical_polynomial": "-16*c**3 + 112*c**2 - 176*c + lambda**2*(9*c**5/25 + 48*c**4/25 - 162*c**3/25 + 388*c**2/25 - 427*c/25 + 244/25) + lambda*(24*c**4/5 + 188*c**3/5 - 648*c**2/5 + 796*c/5 - 72) + 80",
+    "positive_polynomial_certificates": {
+      "leading": [
+        3200,
+        9600,
+        42240,
+        70400,
+        84096,
+        40320
+      ],
+      "negative_linear": [
+        0,
+        51200,
+        115200,
+        440320,
+        314880
+      ],
+      "constant": [
+        0,
+        0,
+        204800,
+        307200
+      ],
+      "discriminant": [
+        0,
+        0,
+        0,
+        0,
+        11960320000,
+        24117248000,
+        111031091200,
+        140928614400,
+        49604198400
+      ],
+      "nine_times_leading_minus_negative_linear": [
+        28800,
+        35200,
+        213760,
+        78080,
+        1664,
+        48000
+      ]
+    },
+    "squared_frequency_upper_bound": 9,
+    "sufficient_time_step_along_line": "2/3"
+  },
+  "numerical_brillouin_grids": [
+    {
+      "side": 12,
+      "tested_nonzero_characters": 1727,
+      "twofold_roots_checked_by_nullity": 11,
+      "characters_with_two_oscillatory_modes": 1727,
+      "minimum_on_shell_slope": 0.062028804412602834,
+      "maximum_squared_frequency": 7.637096518947828,
+      "maximum_relative_fit_error": 1.6973234277383973e-13
+    },
+    {
+      "side": 17,
+      "tested_nonzero_characters": 4912,
+      "twofold_roots_checked_by_nullity": 16,
+      "characters_with_two_oscillatory_modes": 4912,
+      "minimum_on_shell_slope": 0.03792160552899748,
+      "maximum_squared_frequency": 7.732746984152612,
+      "maximum_relative_fit_error": 2.8339517460470963e-13
+    }
+  ]
+}
