@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "threshold_and_rank": {
+    "thresholds_replayed": 2,
+    "tree_rank": 1,
+    "rank_on_tree_kernel_with_aligned_soft_weights": 0,
+    "rank_on_tree_kernel_with_nonzero_mismatch": 2,
+    "momentum_slope_rank_on_tree_kernel": 2,
+    "equal_magnitude_opposite_mass_exchange_cancels_on_tree_kernel": true,
+    "arbitrary_N_soft_term_spans_symmetric_tree_kernel_bilinears": true
+  },
+  "paired_vacuum_logarithmic_soft_mismatch": "-2*w_F - 2*w_M + 2*w_Y - 3*w_kappa + 3*w_lambda + 2*w_m",
+  "momentum_and_loop": {
+    "normalized_one_family_K_N_reference_units": "-sqrt(5)*Y/120",
+    "momentum_slope_reference_units": "-sqrt(5)/(24300*Y)",
+    "benchmark_inputs": {
+      "up_vev_GeV": 174,
+      "Y": 0.1,
+      "reference_mass_GeV": 1e+16,
+      "soft_mismatch_GeV": 1000,
+      "scalar_and_gaugino_mass_GeV": 1000,
+      "vertex": 0.46
+    },
+    "benchmark_sneutrino_insertion_GeV2": 5.641599507231969e-12,
+    "benchmark_one_gaugino_mass_eV": 3.77979453132426e-09
+  }
+}
