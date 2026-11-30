@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12745)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12746)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -120,3 +120,6 @@
 | Anchored B′ growth (12745) | σ8 ×0.99, S8 0.818, fσ8 −3% at z = 0.3, C_L^φφ ×0.96: eases S8, pulled by CMB lensing; net growth −2 to +1 |
 | Dated B′ falsifier (12745) | DESI Y5/Euclid fσ8 2–3% below Planck-ΛCDM at z < 0.7 + lensing amplitude 2.5–3.5% low |
 | Pre-inflation A (12745) | θ_i = 0.992π, H_I < 2e6 GeV; Higgs inflection at μ0 needs ε ~ 5e-32 |
+| ACT DR6 + Planck lensing (12746) | B′ C_L^κκ ×0.96–0.99 costs +1.4 to +6.6; anchored nets −9 to −12 |
+| Distance-prior MCMC (12746) | ω's free: Δχ² −8.0 (3 params); fβ 95% [0.011, 0.062], β²f < 0.007; ΔAIC +2, ΔBIC −14, ln B ≈ +2.7 → net with lensing ≈ −5 (hint) |
+| BitNet energy (12746) | ternary ×2.5 vs INT4 per MAC, all from 1.6-bit storage; multiplier-free MAC is 0.4% |

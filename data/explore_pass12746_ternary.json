@@ -1,0 +1,93 @@
+{
+ "rows": [
+  {
+   "scheme": "ternary (sign-select + INT32 accumulate)",
+   "memory": "HBM3",
+   "mac_pJ": 0.024000000000000004,
+   "weight_fetch_pJ": 6.24,
+   "total_pJ": 6.264
+  },
+  {
+   "scheme": "ternary (sign-select + INT32 accumulate)",
+   "memory": "LPDDR5",
+   "mac_pJ": 0.024000000000000004,
+   "weight_fetch_pJ": 8.0,
+   "total_pJ": 8.024
+  },
+  {
+   "scheme": "ternary (sign-select + INT32 accumulate)",
+   "memory": "SRAM-resident",
+   "mac_pJ": 0.024000000000000004,
+   "weight_fetch_pJ": 0.24,
+   "total_pJ": 0.264
+  },
+  {
+   "scheme": "INT4 x INT8",
+   "memory": "HBM3",
+   "mac_pJ": 0.06285714285714286,
+   "weight_fetch_pJ": 15.6,
+   "total_pJ": 15.662857142857142
+  },
+  {
+   "scheme": "INT4 x INT8",
+   "memory": "LPDDR5",
+   "mac_pJ": 0.06285714285714286,
+   "weight_fetch_pJ": 20.0,
+   "total_pJ": 20.062857142857144
+  },
+  {
+   "scheme": "INT4 x INT8",
+   "memory": "SRAM-resident",
+   "mac_pJ": 0.06285714285714286,
+   "weight_fetch_pJ": 0.6,
+   "total_pJ": 0.6628571428571428
+  },
+  {
+   "scheme": "INT8 x INT8",
+   "memory": "HBM3",
+   "mac_pJ": 0.12000000000000002,
+   "weight_fetch_pJ": 31.2,
+   "total_pJ": 31.32
+  },
+  {
+   "scheme": "INT8 x INT8",
+   "memory": "LPDDR5",
+   "mac_pJ": 0.12000000000000002,
+   "weight_fetch_pJ": 40.0,
+   "total_pJ": 40.12
+  },
+  {
+   "scheme": "INT8 x INT8",
+   "memory": "SRAM-resident",
+   "mac_pJ": 0.12000000000000002,
+   "weight_fetch_pJ": 1.2,
+   "total_pJ": 1.32
+  },
+  {
+   "scheme": "FP16 (mult 1.1 + add 0.4, x0.4)",
+   "memory": "HBM3",
+   "mac_pJ": 0.6000000000000001,
+   "weight_fetch_pJ": 62.4,
+   "total_pJ": 63.0
+  },
+  {
+   "scheme": "FP16 (mult 1.1 + add 0.4, x0.4)",
+   "memory": "LPDDR5",
+   "mac_pJ": 0.6000000000000001,
+   "weight_fetch_pJ": 80.0,
+   "total_pJ": 80.6
+  },
+  {
+   "scheme": "FP16 (mult 1.1 + add 0.4, x0.4)",
+   "memory": "SRAM-resident",
+   "mac_pJ": 0.6000000000000001,
+   "weight_fetch_pJ": 2.4,
+   "total_pJ": 3.0
+  }
+ ],
+ "gain_vs_int4_HBM": 2.500456121145776,
+ "gain_vs_int4_SRAM": 2.5108225108225106,
+ "compute_share_ternary_HBM": 0.0038314176245210735,
+ "J_per_token_2B_LPDDR5": 0.016047999999999996,
+ "verdict": "in memory-bound decode, energy per MAC is ~99% weight fetch; ternary's 2.5x gain over INT4 comes from 1.6-bit packing in BINARY memory, not from ternary logic (the multiplier-free MAC is <1% of the total). Even SRAM-resident, fetch still dominates (~90%) and the gain stays 2.5x. A 2B-parameter ternary model needs ~16 mJ/token of weight traffic on LPDDR5 -- same order as the bitnet.cpp CPU measurements' scale"
+}
