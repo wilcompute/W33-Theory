@@ -1,0 +1,187 @@
+{
+ "QG3_immirzi": {
+  "dreyer_ln3": 0.12363732107732497,
+  "j_half_only_bits": 0.12738402314094804,
+  "ABCK": 0.27406685823283045,
+  "DL_Meissner": 0.2375329579659207,
+  "verdict": "ln3 (trit, j = 1) gives gamma = 0.124; full state counting gives 0.274 (ABCK) or 0.237 (DL/Meissner), dominated by j = 1/2 'bits' (j = 1/2 alone: 0.127). The QNM ln 3 does not fix the Immirzi parameter of modern LQG counting; black-hole microstates are bit-like, not trit-like"
+ },
+ "QG2_qnm": {
+  "rows": [
+   {
+    "n": 0,
+    "re": 0.7473433688360837,
+    "im": -0.17792463137787143
+   },
+   {
+    "n": 5,
+    "re": 0.26650468049037573,
+    "im": -2.8958212523240765,
+    "re_over_lnT": 3.0483880619645682
+   },
+   {
+    "n": 10,
+    "re": -0.16519628928331392,
+    "im": -5.6308847452161395,
+    "re_over_lnT": -1.8895818084901714
+   },
+   {
+    "n": 20,
+    "re": 0.17478877657756517,
+    "im": -10.162934198976881,
+    "re_over_lnT": 1.9993045484380663
+   },
+   {
+    "n": 40,
+    "re": 0.1572622475803787,
+    "im": -20.185999809954797,
+    "re_over_lnT": 1.798829038347997
+   },
+   {
+    "n": 80,
+    "re": 0.1392685184216399,
+    "im": -40.202873480084726,
+    "re_over_lnT": 1.5930095043090666
+   },
+   {
+    "n": 160,
+    "re": 0.12491893562014816,
+    "im": -80.21549272930014,
+    "re_over_lnT": 1.4288731866063116
+   },
+   {
+    "n": 320,
+    "re": 0.11423804936337062,
+    "im": -160.224902893321,
+    "re_over_lnT": 1.3067009001892336
+   },
+   {
+    "n": 640,
+    "re": 0.10649499370599529,
+    "im": -320.2318564358402,
+    "re_over_lnT": 1.2181327054932212
+   },
+   {
+    "n": 1280,
+    "re": 0.10094021868672351,
+    "im": -640.2370272400964,
+    "re_over_lnT": 1.154594947640377
+   }
+  ],
+  "T_H_ln3_2M1": 0.08742478814151496,
+  "extrapolated_re": 0.08766570461150826,
+  "slope": 0.47556867308401174,
+  "verdict": "high-overtone gravitational QNMs approach Re(omega) = T_H ln 3 as n^-1/2 (extrapolated within ~0.2%): the 'trit' area quantum 4 ln3 l_P^2 is a robust classical-GR fact, but it does not match LQG state counting (QG3) and is absent for Kerr/RN",
+  "note": "Leaver continued fraction (2M = 1, s = 2, l = 2), n-th inversion, Nollert remainder R_N = -1 + sqrt(-2i w)/sqrt N + (3/4 + 2i w)/N"
+ },
+ "mu0": {
+  "sm_zero": {
+   "171.8/0.1171": 329393006248.5939,
+   "171.8/0.118": 1881012307959.0247,
+   "171.8/0.1189": 21519765552794.547,
+   "172.54/0.1171": 20376048674.561485,
+   "172.54/0.118": 60284560637.094955,
+   "172.54/0.1189": 224842619507.44745,
+   "172.8/0.1171": 9531752980.302296,
+   "172.8/0.118": 24758661240.2967,
+   "172.8/0.1189": 76809068587.32408,
+   "173.06/0.1171": 4816201578.830155,
+   "173.06/0.118": 11272895614.00902,
+   "173.06/0.1189": 30373694820.447414,
+   "173.8/0.1171": 946246515.2035495,
+   "173.8/0.118": 1798665379.86363,
+   "173.8/0.1189": 3710852921.6254
+  },
+  "central": 24758661240.2967,
+  "band_Mt_1sigma": [
+   11272895614.00902,
+   60284560637.094955
+  ],
+  "numerology": {
+   "monomials": 1354,
+   "hits": 10,
+   "fraction": 0.007385524372230428,
+   "examples": [
+    "M_Pl^-3 Lambda^(-4/4) v^8",
+    "M_Pl^-2/3 Lambda^(-4/3/4) v^3",
+    "M_Pl^-1/2 Lambda^(-7/6/4) v^8/3",
+    "M_Pl^1/3 Lambda^(-1/6/4) v^5/6",
+    "M_Pl^3/8 Lambda^(-1/8/4) v^3/4",
+    "M_Pl^1/2 Lambda^(0/4) v^1/2",
+    "M_Pl^5/8 Lambda^(1/8/4) v^1/4",
+    "M_Pl^2/3 Lambda^(1/6/4) v^1/6"
+   ]
+  },
+  "verdict": "mu0 is fixed by SM inputs (M_t, alpha_s) and moves by a factor ~2-3 for 1 sigma in M_t; among simple monomials M_Pl^a Lambda^(b/4) v^c, a fraction lands inside this band by chance, so no 'explanation' of mu0 from those scales is statistically meaningful; the dark dimension does not set it"
+ },
+ "QG1_asymptotic_safety": {
+  "rows": [
+   {
+    "M_VL_GeV": 1740.0,
+    "y_AS": 0.4644203243317845,
+    "beta_lambda_MPl": 0.0009064973101150651,
+    "lambda_min_below_MPl": -0.006150943027120466,
+    "floor_mu0": 0.4134044817536952
+   },
+   {
+    "M_VL_GeV": 3000.0,
+    "y_AS": 0.4424478937769295,
+    "beta_lambda_MPl": 0.00087985817343104,
+    "lambda_min_below_MPl": -0.005780312759841034,
+    "floor_mu0": 0.3868825121057218
+   },
+   {
+    "M_VL_GeV": 4000.0,
+    "y_AS": 0.43106818959437426,
+    "beta_lambda_MPl": 0.000866528098684702,
+    "lambda_min_below_MPl": -0.0055986699521130045,
+    "floor_mu0": 0.37264811950137483
+   }
+  ],
+  "verdict": "the mu0 floor is a tangency (lambda touches 0 with beta_lambda = 0 at mu0: a multiple-point/criticality condition). The Shaposhnikov-Wetterich condition lambda(M_Pl) = 0 instead needs y'_AS = 0.464 (1.74 TeV) to 0.431 (4 TeV), ~0.05-0.06 ABOVE the floor, with lambda dipping to -0.006 in between (metastable) and beta_lambda(M_Pl) ~ +9e-4. A y' measurement at +-0.02 would discriminate asymptotic-safety boundary conditions from mu0 criticality"
+ },
+ "qudits": {
+  "qubit_GKP_gain": 2.27,
+  "qutrit_GKP_gain": 1.82,
+  "ququart_GKP_gain": 1.87,
+  "bits_x_gain": {
+   "qubit": 2.27,
+   "qutrit": 2.8846317513125044,
+   "ququart": 3.74
+  },
+  "verdict": "logical qutrits/ququarts beat break-even (gains 1.82/1.87, slightly below the qubit GKP gain ~2.3); per bosonic mode, larger d stores more information at similar gain, so in oscillator hardware the advantage grows with d -- qutrits are not special, but quantum hardware is where multi-level ('ternary-and-up') encoding genuinely pays"
+ },
+ "kick": {
+  "rows": [
+   {
+    "dphi0": -2.0,
+    "chi2": 147630.06627814643
+   },
+   {
+    "dphi0": -1.0,
+    "chi2": 16332.634425974704
+   },
+   {
+    "dphi0": -0.5,
+    "chi2": 4347.398802081602
+   },
+   {
+    "dphi0": 0.0,
+    "chi2": 1398.9175467267942
+   },
+   {
+    "dphi0": 0.5,
+    "chi2": 3526.22043682713
+   },
+   {
+    "dphi0": 1.0,
+    "chi2": 8948.463866530159
+   },
+   {
+    "dphi0": 2.0,
+    "chi2": 24180.558483867688
+   }
+  ],
+  "verdict": "any initial field velocity at z ~ 2000 is catastrophic (d chi2 > 2000 for |phi'_i| >= 0.5): the kinetic energy acts as early dark energy and breaks the CMB distance fit; a kick cannot boost the crossing amplitude"
+ }
+}

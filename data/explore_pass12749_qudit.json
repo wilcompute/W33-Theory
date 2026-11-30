@@ -1,0 +1,153 @@
+{
+ "hashing_threshold": {
+  "2": 0.18928962491545942,
+  "3": 0.25518814682319313,
+  "4": 0.2896693115241549,
+  "5": 0.31129317314986393,
+  "7": 0.3375036316505343
+ },
+ "gkp_radix": {
+  "rows": [
+   {
+    "squeezing_dB": 4,
+    "best_d": 40,
+    "best_rate": 0.7941934712595451,
+    "rate_d2": 0.4530386993922212,
+    "rate_d3": 0.4070375208488868,
+    "rate_d4": 0.4097219445742186,
+    "gaussian_bound": 0.8860761970659818,
+    "uncoded_max_d": {
+     "0.01": 1,
+     "0.001": 1
+    }
+   },
+   {
+    "squeezing_dB": 6,
+    "best_d": 40,
+    "best_rate": 1.4074362979372843,
+    "rate_d2": 0.8074340283287564,
+    "rate_d3": 1.0073507722457136,
+    "rate_d4": 1.0627896820315015,
+    "gaussian_bound": 1.5504618160434542,
+    "uncoded_max_d": {
+     "0.01": 1,
+     "0.001": 1
+    }
+   },
+   {
+    "squeezing_dB": 8,
+    "best_d": 40,
+    "best_rate": 1.9945258738779263,
+    "rate_d2": 0.9648715488531203,
+    "rate_d3": 1.4010031221353374,
+    "rate_d4": 1.6000737163572518,
+    "gaussian_bound": 2.2148474350209266,
+    "uncoded_max_d": {
+     "0.01": 2,
+     "0.001": 1
+    }
+   },
+   {
+    "squeezing_dB": 10,
+    "best_d": 40,
+    "best_rate": 2.551173363158353,
+    "rate_d2": 0.9977580219220041,
+    "rate_d3": 1.5555590635789007,
+    "rate_d4": 1.897947553425858,
+    "gaussian_bound": 2.879233053998399,
+    "uncoded_max_d": {
+     "0.01": 3,
+     "0.001": 2
+    }
+   },
+   {
+    "squeezing_dB": 12,
+    "best_d": 40,
+    "best_rate": 3.109766560895332,
+    "rate_d2": 0.9999732494507286,
+    "rate_d3": 1.5834053075328618,
+    "rate_d4": 1.988562450204827,
+    "gaussian_bound": 3.5436186729758714,
+    "uncoded_max_d": {
+     "0.01": 6,
+     "0.001": 4
+    }
+   },
+   {
+    "squeezing_dB": 14,
+    "best_d": 40,
+    "best_rate": 3.731599800695646,
+    "rate_d2": 0.999999977918079,
+    "rate_d3": 1.5849484141794656,
+    "rate_d4": 1.9996569192573401,
+    "gaussian_bound": 4.208004291953343,
+    "uncoded_max_d": {
+     "0.01": 10,
+     "0.001": 6
+    }
+   },
+   {
+    "squeezing_dB": 16,
+    "best_d": 40,
+    "best_rate": 4.384717551283077,
+    "rate_d2": 0.9999999999997343,
+    "rate_d3": 1.5849624931123012,
+    "rate_d4": 1.9999987476808947,
+    "gaussian_bound": 4.872389910930817,
+    "uncoded_max_d": {
+     "0.01": 15,
+     "0.001": 10
+    }
+   },
+   {
+    "squeezing_dB": 18,
+    "best_d": 40,
+    "best_rate": 4.92200181119627,
+    "rate_d2": 1.0,
+    "rate_d3": 1.5849625007211086,
+    "rate_d4": 1.9999999998404754,
+    "gaussian_bound": 5.536775529908289,
+    "uncoded_max_d": {
+     "0.01": 25,
+     "0.001": 16
+    }
+   }
+  ],
+  "verdict": "with an outer code (hashing), larger d always approaches the displacement-channel capacity log2(1/(e sigma^2)), so there is no radix optimum; for an UNCODED GKP memory at fixed logical error the largest usable d grows with squeezing, and d = 3 is the maximum only inside a squeezing window -- the quantum version of the classical SNR window"
+ },
+ "holographic_tree": {
+  "rows": [
+   {
+    "interval": 1,
+    "S_bits": 1.5849625007211559,
+    "S_over_log3": 0.9999999999999999
+   },
+   {
+    "interval": 2,
+    "S_bits": 3.1699250014423117,
+    "S_over_log3": 1.9999999999999998
+   },
+   {
+    "interval": 3,
+    "S_bits": 1.584962500721156,
+    "S_over_log3": 1.0
+   },
+   {
+    "interval": 4,
+    "S_bits": 3.1699250014423104,
+    "S_over_log3": 1.999999999999999
+   },
+   {
+    "interval": 5,
+    "S_bits": 4.754887502163468,
+    "S_over_log3": 3.0
+   },
+   {
+    "interval": 6,
+    "S_bits": 3.1699250014423126,
+    "S_over_log3": 2.0000000000000004
+   }
+  ],
+  "note": "integer values = Ryu-Takayanagi-like min-cut counting with trit bonds; perfect tensors make S exactly (number of cut bonds) x log2 3"
+ }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "transport": {
+    "Lorentz_covariance_error": 1.1796119636642288e-16,
+    "finite_sample_minimum_kernel_eigenvalue": 0.03288153893487534,
+    "maximum_charged_projection_gluing_error": 2.616873918104901e-15,
+    "scalar_heat_mass": 1.0,
+    "scalar_heat_gluing_error": 1.3877787807814457e-17
+  },
+  "FCC_geometry": {
+    "embedded_FCC_controls": 20,
+    "maximum_phase_or_modulus_error": 1.0229509155614119e-14,
+    "minimum_phase_only_Gauss_Gram_eigenvalue": -0.0448869391491727,
+    "regular_small_loop_controls": [
+      {
+        "vertices": 3,
+        "attenuation_per_deficit": 1.732057735793453,
+        "small_loop_limit": 1.7320508075688767
+      },
+      {
+        "vertices": 6,
+        "attenuation_per_deficit": 0.5773525786322493,
+        "small_loop_limit": 0.5773502691896257
+      }
+    ]
+  },
+  "refinement_and_rotor": {
+    "smooth_subdivision": [
+      {
+        "subdivisions_per_edge": 1,
+        "fixed_path_damping": 0.619034382659999
+      },
+      {
+        "subdivisions_per_edge": 2,
+        "fixed_path_damping": 0.3135084526277766
+      },
+      {
+        "subdivisions_per_edge": 4,
+        "fixed_path_damping": 0.15726613699649267
+      },
+      {
+        "subdivisions_per_edge": 8,
+        "fixed_path_damping": 0.07869747638049954
+      },
+      {
+        "subdivisions_per_edge": 16,
+        "fixed_path_damping": 0.039356802373339154
+      }
+    ],
+    "compact_heat_poisson_minimum_Gram_eigenvalue": 0.0607060817643912,
+    "rough_path_unit_time_expected_limit": 0.7,
+    "rough_path_controls": [
+      {
+        "steps": 8,
+        "mean_damping": 0.6829219839911095,
+        "standard_deviation": 0.22837049753594627
+      },
+      {
+        "steps": 32,
+        "mean_damping": 0.6948840569745189,
+        "standard_deviation": 0.12093031300526
+      },
+      {
+        "steps": 128,
+        "mean_damping": 0.6998329958660514,
+        "standard_deviation": 0.06113070288847735
+      },
+      {
+        "steps": 512,
+        "mean_damping": 0.7007093614814696,
+        "standard_deviation": 0.030986989595980948
+      }
+    ]
+  },
+  "magnetic_normal_hamiltonian": {
+    "holomorphic_basis": "(1-|z|^2)^m z^n",
+    "lowest_magnetic_eigenvalue": "|m|",
+    "charged_block_energy_with_unit_rotor": "|m|+m^2/2"
+  }
+}

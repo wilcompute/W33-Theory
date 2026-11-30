@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12748)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12749)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -131,3 +131,9 @@
 | y′ floor band (12748) | 1.74 TeV: 0.397 (0.346–0.454); 6 TeV: 0.344 (0.265–0.400); 8 TeV: 0.331 |
 | Collider reach (12748) | HL-LHC pair ~2–2.3 TeV; FCC-hh pair ~8–11 TeV covers the whole floor-relevant range; κ ~ 0.02–0.04, Δκ_t ~ 1e-4–1e-3 (unmeasurable) |
 | Ternary codes (12748) | Golay [11,6,5]₃ dense (1.16 cells/bit) but 3-level cells err 80–2000× more at equal swing |
+| Late-switch coupling (12749) | best χ² 1397.07 (Δ −7.6, 4 params), lensing cost → 0; still behind w₀w_a per parameter; z_t at prior edge |
+| Falsifier curve (12749) | y′_floor = 0.447 − 0.054 ln(M/TeV) (median), lower 2.5% 0.401 − 0.092 ln M; 0.35 at 6.1 TeV |
+| μ0 (12749) | SM-fixed: 2.5e10 GeV (×2–3 per σ(M_t)); no meaningful numerology |
+| Asymptotic safety (12749) | λ(M_Pl)=0 needs y′_AS = 0.464–0.431 (1.74–4 TeV), 0.05–0.06 above the μ0-criticality floor → FCC-era discriminator |
+| Trits in QG (12749) | QNM → T_H ln 3 (+0.28% extrapolated); LQG counting bit-like (γ 0.2375 vs 0.1236); smallest perfect tensor AME(4,3) is ternary; RT min-cut with trits exact |
+| Qudits (12749) | hashing thresholds rise with d; uncoded GKP at 1% error: max d = 3 exactly at ~10 dB (today's frontier) |

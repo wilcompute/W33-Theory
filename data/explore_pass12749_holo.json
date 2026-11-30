@@ -1,0 +1,21 @@
+{
+ "AME43_entropies": {
+  "(0, 1)": 3.169925001442312,
+  "(0, 2)": 3.169925001442312,
+  "(0, 3)": 3.169925001442312,
+  "(1, 2)": 3.169925001442312,
+  "(1, 3)": 3.169925001442312,
+  "(2, 3)": 3.169925001442312
+ },
+ "AME43_unitarity_err": {
+  "(0, 1)": 0.0,
+  "(0, 2)": 0.0,
+  "(0, 3)": 0.0,
+  "(1, 2)": 0.0,
+  "(1, 3)": 0.0,
+  "(2, 3)": 0.0
+ },
+ "qubit_best_min_entropy": 1.784735075086684,
+ "perfect_value_qubits": 2.0,
+ "verdict": "the minimal perfect tensor (4 legs) exists for qutrits but not qubits; qubit holographic codes need 6-leg tensors (5-qubit code). If spacetime is a tensor-network code, the most economical tiling block is ternary -- the one place in quantum gravity where 'ternary' is genuinely special, not just one radix among many"
+}
