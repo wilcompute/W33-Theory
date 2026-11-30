@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12743)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12744)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -111,3 +111,8 @@
 | Varying α (12743) | d ln α/dφ < 7e-7 (clocks 2014) … 9e-9 (newest); KSVZ threshold leak 3–4e-4 → coupled decay constants must be geometric |
 | B′ boson identity (12743) | geometric ultralight ALP, f ~ 1e14–1e16 GeV, Λ_h 0.5 keV–3 MeV, β 0.12–0.20 |
 | Ternary per joule (12743) | binary wins power-limited (R ≤ 0.5); PAM3 saves 1.4+ dB at R ≈ 0.9–1.2 (bandwidth-limited wires) |
+| CMB-anchored BAO (12744, CAMB) | B′ best at fβ ≈ 0.03–0.06 with β²f ≲ 0.005 (Δχ² ≈ −18 to −19 vs ΛCDM, indicative); β²f ≳ 0.01 fails catastrophically; uncoupled thawing worse than ΛCDM |
+| S8 with DES Y6 (12744) | fβ = 0.10 loses its growth advantage (−2.8 → −0.1); fβ ≤ 0.06 untouched |
+| B′ ALP detection (12744) | survives ~3e-19–6e-13 and 2e-11–2e-2 eV; edges: dwarf heating, stellar-BH superradiance/LIGO CW, 0.02 eV ceiling |
+| A overclosure (12744) | P(axion ≤ 100%) 0.53–0.77 → A evidence 0.030–0.043; B′ (0.055) now leads |
+| PAM3 FEC (12744) | ternary-native code gains 0.9 dB over binary LDPC on GDDR7's 8-of-9 map; gap to PAM4 1.5 → 0.6 dB |
