@@ -1,0 +1,207 @@
+{
+  "status": "PASS",
+  "roots": [
+    {
+      "root": 108,
+      "Y": -0.8333333333333334,
+      "m2": 50,
+      "currents": [
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 5,
+          "j": 17,
+          "sign": 1
+        },
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 19,
+          "j": 16,
+          "sign": -1
+        },
+        {
+          "from": "ec",
+          "to": "Q",
+          "i": 22,
+          "j": 10,
+          "sign": -1
+        }
+      ],
+      "baryon_changes": [
+        0.6666666666666666,
+        -0.3333333333333333
+      ]
+    },
+    {
+      "root": 25,
+      "Y": -0.8333333333333334,
+      "m2": 50,
+      "currents": [
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 11,
+          "j": 17,
+          "sign": 1
+        },
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 13,
+          "j": 16,
+          "sign": -1
+        },
+        {
+          "from": "ec",
+          "to": "Q",
+          "i": 22,
+          "j": 25,
+          "sign": -1
+        }
+      ],
+      "baryon_changes": [
+        0.6666666666666666,
+        -0.3333333333333333
+      ]
+    },
+    {
+      "root": 80,
+      "Y": -0.8333333333333334,
+      "m2": 50,
+      "currents": [
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 5,
+          "j": 14,
+          "sign": -1
+        },
+        {
+          "from": "ec",
+          "to": "Q",
+          "i": 22,
+          "j": 13,
+          "sign": -1
+        },
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 25,
+          "j": 16,
+          "sign": -1
+        }
+      ],
+      "baryon_changes": [
+        0.6666666666666666,
+        -0.3333333333333333
+      ]
+    },
+    {
+      "root": 26,
+      "Y": -0.8333333333333334,
+      "m2": 50,
+      "currents": [
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 10,
+          "j": 16,
+          "sign": -1
+        },
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 11,
+          "j": 14,
+          "sign": 1
+        },
+        {
+          "from": "ec",
+          "to": "Q",
+          "i": 22,
+          "j": 19,
+          "sign": -1
+        }
+      ],
+      "baryon_changes": [
+        0.6666666666666666,
+        -0.3333333333333333
+      ]
+    },
+    {
+      "root": 56,
+      "Y": -0.8333333333333334,
+      "m2": 50,
+      "currents": [
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 19,
+          "j": 14,
+          "sign": 1
+        },
+        {
+          "from": "ec",
+          "to": "Q",
+          "i": 22,
+          "j": 11,
+          "sign": -1
+        },
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 25,
+          "j": 17,
+          "sign": 1
+        }
+      ],
+      "baryon_changes": [
+        0.6666666666666666,
+        -0.3333333333333333
+      ]
+    },
+    {
+      "root": 115,
+      "Y": -0.8333333333333334,
+      "m2": 50,
+      "currents": [
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 10,
+          "j": 17,
+          "sign": 1
+        },
+        {
+          "from": "Q",
+          "to": "uc",
+          "i": 13,
+          "j": 14,
+          "sign": -1
+        },
+        {
+          "from": "ec",
+          "to": "Q",
+          "i": 22,
+          "j": 5,
+          "sign": -1
+        }
+      ],
+      "baryon_changes": [
+        0.6666666666666666,
+        -0.3333333333333333
+      ]
+    }
+  ],
+  "broken_real_vectors": 12,
+  "normalized_complex_vertex": "g/sqrt2 (E root norm Tr E†E=6; two real normalized generator coefficients 1/2)",
+  "formal_crossing": {
+    "f": 48653929672254.99,
+    "g": 0.6031556177569006,
+    "MX": 207506785315553.25,
+    "ratio_to_1e15_6": 0.052123347848031,
+    "operator_coefficient_g2_over_2MX2_GeV_minus2": 4.224391439857188e-30
+  },
+  "scope": "One-family unchanged SU5 ten current; no physical proton lifetime, full flavor rotation, hadronic matrix element or competing vector amplitudes computed."
+}
