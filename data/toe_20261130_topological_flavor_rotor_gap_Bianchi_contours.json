@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "topology": {
+    "counts": [
+      1,
+      12,
+      27
+    ],
+    "quotient": [
+      [
+        0,
+        12,
+        0
+      ],
+      [
+        1,
+        2,
+        9
+      ],
+      [
+        0,
+        4,
+        8
+      ]
+    ],
+    "normalized_shell_ground": [
+      0.15811388300841897,
+      0.5477225575051661,
+      0.8215838362577492
+    ],
+    "max_amplitude_ratio": 5.196152422706632,
+    "scope": "rooted collinearity graph constant Laplacian zero mode, not physical family identification"
+  },
+  "flavor": {
+    "rays": 12,
+    "ordered_triples": 1728,
+    "full_rank": 1104,
+    "CP_nonzero": 612,
+    "aligned_CP_nonzero": 18,
+    "max_aligned_J_example": {
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "mass_ratios": [
+        0.008697404239525109,
+        0.090488232713878,
+        1
+      ],
+      "J": 2.7098359740378705e-7,
+      "Vcb": 0.004106641206621988,
+      "Vtb": 0.9999831353557921,
+      "cp_numerator_eisenstein": [
+        511759,
+        -19440
+      ]
+    },
+    "subdominant_norm_bound": 0.012498094802621552,
+    "misaligned_Vtb_bound": 0.5898483639922474,
+    "observed": {
+      "Vcb": 0.04274,
+      "Vtb": 0.99908
+    },
+    "scope": "fixed supplied qutrit ray ansatz, no fit, not general flavor no-go"
+  },
+  "mirror": {
+    "threshold": 98,
+    "rows": [
+      {
+        "g_over_kappa": 100,
+        "gap_lower_over_kappa": 0.24741388535157202,
+        "old_bound": 0
+      },
+      {
+        "g_over_kappa": 150,
+        "gap_lower_over_kappa": 3.9304768128135352,
+        "old_bound": 0
+      },
+      {
+        "g_over_kappa": 248,
+        "gap_lower_over_kappa": 6.287476760228092,
+        "old_bound": 0
+      },
+      {
+        "g_over_kappa": 500,
+        "gap_lower_over_kappa": 7.7769141516318205,
+        "old_bound": 4.536
+      },
+      {
+        "g_over_kappa": 1000,
+        "gap_lower_over_kappa": 8.416063854891691,
+        "old_bound": 6.768
+      },
+      {
+        "g_over_kappa": 2000,
+        "gap_lower_over_kappa": 8.71461966339464,
+        "old_bound": 7.884
+      }
+    ]
+  },
+  "bianchi": {
+    "prime": 1009,
+    "checks": 100,
+    "reordered_failures": 100,
+    "scope": "exact dual tetrahedron link holonomy algebra; not length-derived curved Regge action"
+  },
+  "selector": {
+    "small_cycle_checks": 576,
+    "orbit_count_hist": {
+      "0": 24,
+      "1": 336,
+      "3": 216
+    },
+    "original_local_dimension": 1996024,
+    "unprojected_uniform_minima": 702,
+    "scope": "exact flat-sector gauge fixing; low-temperature theorem conditional on stated standard contour hypotheses"
+  }
+}
