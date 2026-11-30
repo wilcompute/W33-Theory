@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "partial_cancellation": [
+    {
+      "family_matrices_commute": true,
+      "dimension_five_rank": 1,
+      "dimension_seven_rank_on_kernel": 2,
+      "dimension_eight_excess_rank": 0,
+      "dimension_six_transition_rank_out_of_kernel": 0
+    },
+    {
+      "family_matrices_commute": false,
+      "dimension_five_rank": 1,
+      "dimension_seven_rank_on_kernel": 2,
+      "dimension_eight_excess_rank": 1,
+      "dimension_six_transition_rank_out_of_kernel": 1
+    }
+  ],
+  "paired_vacuum_complete_cancellation": {
+    "dimension_five_rank": 0,
+    "dimension_six_canonical_coefficient": "1/540",
+    "dimension_seven_canonical_Y_inverse_coefficient": "1/(4860*sqrt(5))",
+    "dimension_eight_to_dimension_seven_squared_over_six_ratio": "7/4",
+    "one_family_minkowski_slope": "sqrt(5)/(24300*Y)"
+  }
+}
