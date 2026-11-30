@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "time_squared": 25,
+  "edge_directions": 15,
+  "simplex_count_per_cell": 24,
+  "nonzero_laurent_shifts": 29,
+  "exact_vertex_displacement_identity": true,
+  "off_shell": [
+    {
+      "z": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "rank": 11
+    },
+    {
+      "z": [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      "rank": 11
+    },
+    {
+      "z": [
+        4,
+        -2,
+        3,
+        2
+      ],
+      "rank": 11
+    }
+  ],
+  "exact_pole_certificate": {
+    "spatial_character": "(399+40*i)/401 along all three primitive axes",
+    "determinant_up_to_nonzero_constant": "t**7*(t - 1)**2*(193443603*t**2 - 350626381*t + 193443603)**2*(1740992427*t**2 - 9798165529*t + 1740992427)",
+    "stationary_character_true_quotient_nullity": 0,
+    "wave_kernel_dimension": 2,
+    "wave_phase_radians": 0.43640879647810926,
+    "wave_residue_slopes_same_sign": [
+      0.0012424671455301775,
+      0.0012424671455309646
+    ],
+    "growing_mode_kernel_dimension": 1,
+    "growing_multiplier": 5.444239281136624,
+    "reciprocal_decaying_multiplier": 0.18368039102631517,
+    "constrained_determinant_up_to_nonzero_constant": "t**7*(t - 1)**2*(193443603*t**2 - 350626381*t + 193443603)**2/37420427541621609"
+  },
+  "numerical_time_step_controls": [
+    {
+      "time_squared": "1/4",
+      "spatial_phase": 0.02,
+      "wave_to_continuum_phase_ratios": [
+        1.0000309088599237,
+        1.0000309088647579
+      ],
+      "exponential_growth_rate": 0.38415062458844923
+    },
+    {
+      "time_squared": "1/4",
+      "spatial_phase": 0.05,
+      "wave_to_continuum_phase_ratios": [
+        1.0001933784350634,
+        1.0001933784390444
+      ],
+      "exponential_growth_rate": 0.38332116844745484
+    },
+    {
+      "time_squared": "1/2",
+      "spatial_phase": 0.02,
+      "wave_to_continuum_phase_ratios": [
+        1.0000340341765026,
+        1.0000340341602727
+      ],
+      "exponential_growth_rate": 0.3835646930770242
+    },
+    {
+      "time_squared": "1/2",
+      "spatial_phase": 0.05,
+      "wave_to_continuum_phase_ratios": [
+        1.0002129229669128,
+        1.0002129229673935
+      ],
+      "exponential_growth_rate": 0.3827390046896011
+    },
+    {
+      "time_squared": "25",
+      "spatial_phase": 0.02,
+      "wave_to_continuum_phase_ratios": [
+        1.000340573590419,
+        1.0003405735910242
+      ],
+      "exponential_growth_rate": 0.3416564469396095
+    },
+    {
+      "time_squared": "25",
+      "spatial_phase": 0.05,
+      "wave_to_continuum_phase_ratios": [
+        1.0021383608647791,
+        1.0021383608641508
+      ],
+      "exponential_growth_rate": 0.341055575999176
+    }
+  ],
+  "exact_homogeneous_certificate": {
+    "scalar_determinant": "81*t**2*(t - 1)**4*(27*t**2 - 4*t*u - 54*t + 27)/(128*u**5)",
+    "affine_metric_restricted_determinant": "9*t**2*(t - 1)**4/(16*u**4)",
+    "continuous_time_growth_rate_at_fixed_spatial_spacing": "2/sqrt(27)"
+  },
+  "exact_constrained_band_checks": {
+    "constraint_annihilates_all_vertex_displacement_symbols": true,
+    "spatial_character": [
+      "(-3+4*i)/5",
+      "-i",
+      "(3+4*i)/5"
+    ],
+    "band_checks": [
+      {
+        "time_squared": "1/4",
+        "reduced_band_polynomial": "619200*x**2 + 12512400*x - 12417197",
+        "t_plus_inverse_root_intervals": [
+          [
+            -22,
+            -2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "unit_circle_root_count": 2
+      },
+      {
+        "time_squared": "1/64",
+        "reduced_band_polynomial": "158515200*x**2 - 394233600*x + 169490803",
+        "t_plus_inverse_root_intervals": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "unit_circle_root_count": 4
+      }
+    ]
+  }
+}
