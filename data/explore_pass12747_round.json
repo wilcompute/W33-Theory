@@ -1,0 +1,67 @@
+{
+ "yprime_floor_vs_mass": {
+  "rows": [
+   {
+    "M_VL_GeV": 1740.0,
+    "floor": 0.4134044817536952,
+    "mixing_kappa": 0.04132815727330647
+   },
+   {
+    "M_VL_GeV": 2100.0,
+    "floor": 0.404283283089413,
+    "mixing_kappa": 0.033487798544880765
+   },
+   {
+    "M_VL_GeV": 2500.0,
+    "floor": 0.39580098915987,
+    "mixing_kappa": 0.027539558642032263
+   },
+   {
+    "M_VL_GeV": 3000.0,
+    "floor": 0.3868825121057218,
+    "mixing_kappa": 0.022432514322260278
+   },
+   {
+    "M_VL_GeV": 4000.0,
+    "floor": 0.37264811950137483,
+    "mixing_kappa": 0.016205373756193978
+   }
+  ],
+  "limits": "single-T singlet kappa = 0.5: M > 2.1 TeV (ATLAS Run 2, PRD 111 012012); pair ~1.5 TeV",
+  "verdict": "the floor FALLS with M_VL (0.413 at 1.74 TeV -> 0.373 at 4 TeV, ~ -0.048 per e-fold), reaching the 0.35 falsifier near M_VL ~ 6.5 TeV: the falsifier is mass-dependent. The implied mixing (0.02-0.04) is far below kappa = 0.5, so the 2.1 TeV single-production bound does not apply; pair production (~1.5 TeV) binds and 1.74 TeV stays allowed"
+ },
+ "native_ternary_cell": {
+  "cells": [
+   {
+    "levels": 2,
+    "bits_per_cell": 1.0,
+    "bits_per_sense_seq": 1.0,
+    "bits_per_sense_binsearch": 1.0,
+    "margin_rel": 1.0
+   },
+   {
+    "levels": 3,
+    "bits_per_cell": 1.584962500721156,
+    "bits_per_sense_seq": 0.792481250360578,
+    "bits_per_sense_binsearch": 0.792481250360578,
+    "margin_rel": 0.5
+   },
+   {
+    "levels": 4,
+    "bits_per_cell": 2.0,
+    "bits_per_sense_seq": 0.6666666666666666,
+    "bits_per_sense_binsearch": 1.0,
+    "margin_rel": 0.3333333333333333
+   },
+   {
+    "levels": 8,
+    "bits_per_cell": 3.0,
+    "bits_per_sense_seq": 0.42857142857142855,
+    "bits_per_sense_binsearch": 1.0,
+    "margin_rel": 0.14285714285714285
+   }
+  ],
+  "packing_eff_5trits_per_byte": 0.9906015629507225,
+  "verdict": "a native 3-level cell gives 1.585 b/cell (x1.585 density if the cell area is unchanged) but needs 2 sense operations (0.79 b/op vs 1 for binary) at half the noise margin; packed ternary on binary cells loses only 0.9%. Against 4-level MLC (2 b/cell, 1 b/op with binary search, 1/3 margin) ternary wins only where the SNR supports exactly 3 levels -- the same narrow window found in Passes 12741-12742"
+ }
+}

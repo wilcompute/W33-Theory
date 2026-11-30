@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12746)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12747)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -123,3 +123,6 @@
 | ACT DR6 + Planck lensing (12746) | B′ C_L^κκ ×0.96–0.99 costs +1.4 to +6.6; anchored nets −9 to −12 |
 | Distance-prior MCMC (12746) | ω's free: Δχ² −8.0 (3 params); fβ 95% [0.011, 0.062], β²f < 0.007; ΔAIC +2, ΔBIC −14, ln B ≈ +2.7 → net with lensing ≈ −5 (hint) |
 | BitNet energy (12746) | ternary ×2.5 vs INT4 per MAC, all from 1.6-bit storage; multiplier-free MAC is 0.4% |
+| Joint MCMC with lensing (12747) | ΛCDM 1404.7; w₀w_a −8.8 (2 params, w₀ −0.85, w_a −0.54, ΔAIC +4.8); B′ −5.8 (3 params, ΔAIC −0.2, lensing +3.1) → B′ coupled DM "allowed, not favoured" (fβ ≲ 0.06) |
+| y′ floor vs M_VL (12747) | 0.413 (1.74 TeV) → 0.373 (4 TeV); hits the 0.35 falsifier near 6.5 TeV — quote the falsifier as y′_floor(M_VL) |
+| Native ternary cell (12747) | 1.585 b/cell but 0.79 b/sense op and half the margin; packing loses 0.9% |
