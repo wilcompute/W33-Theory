@@ -94,3 +94,8 @@
 - Balanced vertex codes (ternary Golay, qutrit Shor) give a deconfined gauge theory (g_m/J >> 2.34); none of the 16384 SM-labelled sign-bit codes is balanced ((dA, dB) = (3, 7) always). A balanced code that still carries the SM labels would need a different check structure: open problem, candidates welcome.
 - For h << K the deconfined/Higgs crossover is the order-disorder point of the 3-state quantum Potts model on the vertex lattice; g*/J grows 2.36 -> 2.61 from 4 to 12 sites.
 - Holomorphic gauge invariants (with N) are SO(10)-Cartan neutral (spinor-sign sum 0), which fixes their syndrome pattern to (1,3,4) or (2,3,3).
+
+## Claude track note (Pass 12775)
+- No balanced SM-labelled vertex code exists among parity-of-signs checks either (census (1,3)/(3,7), 0 balanced). A balanced SM code would need checks that are not functions of the spinor signs.
+- The baryon-violating O_uddN = d^c d^c u^c N is top class (169/32) under every colour twist, the same class as L Q d^c N.
+- Potts strips 2xL converge to g*/J of about 2.41 with flat steepness, so the 2D question (first-order) lives at width 3 and above.

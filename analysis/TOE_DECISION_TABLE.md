@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12774)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12775)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -257,3 +257,7 @@
 | Crossover = quantum Potts (12774) | h << K: flat manifold = Z3 quantum clock model on vertices with twisted bonds; g*/J = 2.36 (V=4), 2.37 (6), 2.56 (9), 2.61 (12); 2D transition first-order per literature |
 | 12-fold multiplet (12774) | 4th-order tunnelling splits 6+6 by 1.5e-3 K (h/K=0.3), 1.85e-5 (0.1), exactly J-independent; resolving it costs 6.7e5 (2.7e7) two-qutrit gates |
 | Holomorphic = SO(10)-Cartan neutral (12774) | gauge-neutral holomorphic triples + N have spinor-sign sum 0 -> s-patterns (1,3,4) or (2,3,3); mixed sum (2,2,2,2,2); top-class rule holds for all 16384 weight vectors c |
+| Parity-of-signs vertex codes (12775) | all 31 spinor-parity check functions, c = -w5 or 1: (dA, dB) census (1,3) x8400, (3,7) x13440, balanced 0: SM-labelled vertex codes stay Higgs-side |
+| Potts strips (12775) | 2xL: g*/J = 2.390, 2.404, 2.410 (L = 4-6), steepness flat 0.36-0.35: quasi-1D crossover; width-3 tori jump to >= 2.56; first-order test needs width >= 3 |
+| Multiplet transfer (12775) | product-state population transfer resolves the 1.5e-3 K splitting in 3.2e5 two-qutrit gates (dt = 0.2), half the Ramsey cost; dt >= 0.8 kills the resonance |
+| Colour twists (12775) | holomorphic L Q d^c N and d^c d^c u^c N (O_uddN, Delta B = 1) top class 169/32 under every colour twist; mixed invariants 27/8 |

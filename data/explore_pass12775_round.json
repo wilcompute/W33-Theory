@@ -1,0 +1,218 @@
+{
+ "parity_codes": {
+  "c=-w5": {
+   "census": {
+    "dA=1,dB=3": 8400,
+    "dA=3,dB=7": 13440
+   },
+   "balanced": 0,
+   "examples": [],
+   "balanced_details": []
+  },
+  "c=1": {
+   "census": {
+    "dA=1,dB=3": 8400,
+    "dA=3,dB=7": 13440
+   },
+   "balanced": 0,
+   "examples": [],
+   "balanced_details": []
+  }
+ },
+ "twists": {
+  "w1": {
+   "kind": "colour",
+   "classes": [
+    "27/8",
+    "49/12",
+    "169/32"
+   ],
+   "neutral_logicals": {
+    "mixed: e^c u^c ~d^c ~N": {
+     "KJ": "27/8",
+     "count": 1
+    },
+    "mixed: d^c ~e^c ~u^c N": {
+     "KJ": "27/8",
+     "count": 1
+    },
+    "mixed: Q Q ~d^c ~N": {
+     "KJ": "27/8",
+     "count": 2
+    },
+    "mixed: d^c ~Q ~Q N": {
+     "KJ": "27/8",
+     "count": 2
+    },
+    "holomorphic: L Q d^c N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "antiholomorphic: ~L ~Q ~d^c ~N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "holomorphic: d^c d^c u^c N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "antiholomorphic: ~d^c ~d^c ~u^c ~N": {
+     "KJ": "169/32",
+     "count": 2
+    }
+   }
+  },
+  "w2": {
+   "kind": "colour",
+   "classes": [
+    "27/8",
+    "49/12",
+    "169/32"
+   ],
+   "neutral_logicals": {
+    "mixed: e^c u^c ~d^c ~N": {
+     "KJ": "27/8",
+     "count": 1
+    },
+    "mixed: d^c ~e^c ~u^c N": {
+     "KJ": "27/8",
+     "count": 1
+    },
+    "mixed: Q Q ~d^c ~N": {
+     "KJ": "27/8",
+     "count": 2
+    },
+    "mixed: d^c ~Q ~Q N": {
+     "KJ": "27/8",
+     "count": 2
+    },
+    "holomorphic: L Q d^c N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "antiholomorphic: ~L ~Q ~d^c ~N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "holomorphic: d^c d^c u^c N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "antiholomorphic: ~d^c ~d^c ~u^c ~N": {
+     "KJ": "169/32",
+     "count": 2
+    }
+   }
+  },
+  "w3": {
+   "kind": "colour",
+   "classes": [
+    "27/8",
+    "49/12",
+    "169/32"
+   ],
+   "neutral_logicals": {
+    "mixed: e^c u^c ~d^c ~N": {
+     "KJ": "27/8",
+     "count": 1
+    },
+    "mixed: d^c ~e^c ~u^c N": {
+     "KJ": "27/8",
+     "count": 1
+    },
+    "holomorphic: L Q d^c N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "antiholomorphic: ~L ~Q ~d^c ~N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "mixed: Q Q ~d^c ~N": {
+     "KJ": "27/8",
+     "count": 2
+    },
+    "mixed: d^c ~Q ~Q N": {
+     "KJ": "27/8",
+     "count": 2
+    },
+    "holomorphic: d^c d^c u^c N": {
+     "KJ": "169/32",
+     "count": 2
+    },
+    "antiholomorphic: ~d^c ~d^c ~u^c ~N": {
+     "KJ": "169/32",
+     "count": 2
+    }
+   }
+  },
+  "w4": {
+   "kind": "electroweak",
+   "classes": [
+    "27/8",
+    "49/12",
+    "169/32"
+   ],
+   "neutral_logicals": {
+    "holomorphic: L L e^c N": {
+     "KJ": "169/32",
+     "count": 1
+    },
+    "antiholomorphic: ~L ~L ~e^c ~N": {
+     "KJ": "169/32",
+     "count": 1
+    },
+    "mixed: Q u^c ~L ~N": {
+     "KJ": "27/8",
+     "count": 3
+    },
+    "mixed: L ~Q ~u^c N": {
+     "KJ": "27/8",
+     "count": 3
+    },
+    "holomorphic: L Q d^c N": {
+     "KJ": "169/32",
+     "count": 3
+    },
+    "antiholomorphic: ~L ~Q ~d^c ~N": {
+     "KJ": "169/32",
+     "count": 3
+    }
+   }
+  },
+  "w5": {
+   "kind": "electroweak",
+   "classes": [
+    "27/8",
+    "49/12",
+    "169/32"
+   ],
+   "neutral_logicals": {
+    "holomorphic: L L e^c N": {
+     "KJ": "169/32",
+     "count": 1
+    },
+    "antiholomorphic: ~L ~L ~e^c ~N": {
+     "KJ": "169/32",
+     "count": 1
+    },
+    "holomorphic: L Q d^c N": {
+     "KJ": "169/32",
+     "count": 3
+    },
+    "antiholomorphic: ~L ~Q ~d^c ~N": {
+     "KJ": "169/32",
+     "count": 3
+    },
+    "mixed: Q u^c ~L ~N": {
+     "KJ": "27/8",
+     "count": 3
+    },
+    "mixed: L ~Q ~u^c N": {
+     "KJ": "27/8",
+     "count": 3
+    }
+   }
+  }
+ }
+}
