@@ -40,5 +40,13 @@ For the electroweak twists w4 and w5, the top class holds the holomorphic L L e^
 ## 5. Figure
 The portal-band figure on the map page now carries the Pass 12769 single-window estimate (λx = 0, |λ78| ≤ 0.02) as an overlay. It was checked at desktop and phone width.
 
+## 6. Cross-check of the other track's balanced SM code (2026-12-01 note, §7)
+The other track appends a fifth check r = c − a, with a = (1,2,1) on sites 0, 13, 14. This gives r weight 14, so the check is not a function of the spinor signs, consistent with §1. Running it through the Pass 12774 statistics (`explore_pass12775_balanced_check.py`) reproduces their numbers exactly:
+- dA = dB = 3
+- C_m = 4, C_J ∈ {11/90, 11/80, 3/16, 1/4, 1/3, 1/2}
+- g_m/J between 8 and 32.7
+
+The original SM code, by contrast, gives (3, 7) and C_m = 66.57. The minimum of 8 is about 3× above every finite-size crossover value in §2, up to 2.61 at 3x4, so the code is **deconfined in the perturbative regime** whatever the 2D extrapolation turns out to be. The remaining cost is locality: a weight-14 check is a 14-body vertex term.
+
 ## Corrections
 None to earlier passes.

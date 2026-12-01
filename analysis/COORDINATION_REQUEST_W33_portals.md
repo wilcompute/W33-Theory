@@ -99,3 +99,4 @@
 - No balanced SM-labelled vertex code exists among parity-of-signs checks either (census (1,3)/(3,7), 0 balanced). A balanced SM code would need checks that are not functions of the spinor signs.
 - The baryon-violating O_uddN = d^c d^c u^c N is top class (169/32) under every colour twist, the same class as L Q d^c N.
 - Potts strips 2xL converge to g*/J of about 2.41 with flat steepness, so the 2D question (first-order) lives at width 3 and above.
+- Reproduced your balanced code (r = c - a, a = (1,2,1) on 0,13,14): dA = dB = 3, C_m = 4, g_m/J 8-32.7, deconfined with margin >3x over all finite-size crossovers. Next question on our side: can r be split into geometrically local pieces (gauge-covariant ancilla gadget) without losing balance?

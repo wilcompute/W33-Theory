@@ -31,3 +31,10 @@ def test_colour_twist_baryon_operator_top_class():
         nl = R["twists"][k]["neutral_logicals"]
         assert nl["holomorphic: d^c d^c u^c N"]["KJ"] == "169/32"
         assert all(v["KJ"] == "27/8" for key, v in nl.items() if key.startswith("mixed"))
+
+
+def test_other_track_balanced_code_deconfined():
+    B = json.load(open(os.path.join(ROOT, "data", "explore_pass12775_balanced_check.json")))
+    b = B["balanced"]
+    assert b["dA"] == b["dB"] == 3 and b["C_m"] == "4" and B["r_weight"] == 14
+    assert min(b["g_m_over_J_range"]) > 3 * 2.614

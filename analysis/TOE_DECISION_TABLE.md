@@ -261,3 +261,4 @@
 | Potts strips (12775) | 2xL: g*/J = 2.390, 2.404, 2.410 (L = 4-6), steepness flat 0.36-0.35: quasi-1D crossover; width-3 tori jump to >= 2.56; first-order test needs width >= 3 |
 | Multiplet transfer (12775) | product-state population transfer resolves the 1.5e-3 K splitting in 3.2e5 two-qutrit gates (dt = 0.2), half the Ramsey cost; dt >= 0.8 kills the resonance |
 | Colour twists (12775) | holomorphic L Q d^c N and d^c d^c u^c N (O_uddN, Delta B = 1) top class 169/32 under every colour twist; mixed invariants 27/8 |
+| Balanced SM code cross-check (12775) | other track r = c - a (weight 14): dA = dB = 3, C_m = 4, g_m/J 8-32.7 reproduced; > 3x every finite-size g*/J -> deconfined; cost: 14-body check |

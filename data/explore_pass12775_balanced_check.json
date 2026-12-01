@@ -1,0 +1,51 @@
+{
+ "a_support": [
+  0,
+  13,
+  14
+ ],
+ "a_coeffs": [
+  1,
+  2,
+  1
+ ],
+ "r_weight": 14,
+ "balanced": {
+  "code": "balanced r = c - a",
+  "dA": 3,
+  "dB": 3,
+  "n_repsA": 32,
+  "n_repsB_class": 1,
+  "C_J": [
+   "11/90",
+   "11/80",
+   "3/16",
+   "1/4",
+   "1/3",
+   "1/2"
+  ],
+  "C_m": "4",
+  "C_m_float": 4.0,
+  "g_m_over_J_range": [
+   8.0,
+   32.72727272727273
+  ],
+  "deconfined": true
+ },
+ "original": {
+  "code": "original SM",
+  "dA": 3,
+  "dB": 7,
+  "n_repsA": 50,
+  "n_repsB_class": 10,
+  "C_J": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "1"
+  ],
+  "C_m": "751676704299841/11291722444800",
+  "C_m_float": 66.56882579025832,
+  "g_m_over_J": "(66.57/C_J) (g/Delta)^4"
+ }
+}
