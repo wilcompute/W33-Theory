@@ -1,0 +1,11 @@
+const C=require('../data/toe_20261130_signed_e6_cubic.json');
+function run(C){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),dot=(a,b)=>sum(a.map((x,i)=>x*b[i])),ok=(x,m)=>{if(!x)throw Error(m)},W=C.weights;
+let P=[10,11].map(k=>new Set(C.triples.filter(x=>x.t.includes(k)).flatMap(x=>x.t.filter(j=>j!==k)))),p=I(27).map(i=>+P[0].has(i)+ +P[1].has(i)),patterns=[{name:"3+2",a:[2,2,2,-3,-3].map(x=>x/Math.sqrt(30))},{name:"4+1",a:[1,1,1,1,-4].map(x=>x/Math.sqrt(20))},{name:"2+1+2",a:[-.5,-.5,0,.5,.5]}];
+function energy(a,M,k,l,mu=1){let h=W.map(w=>dot(w.slice(0,5),a)/2),m=p.map((v,i)=>M+k*v+l*h[i]**2),v=sum(m.map(x=>x*x*(Math.log(x/(mu*mu))-1.5)))/(32*Math.PI**2);return {v,trace:sum(m.map(x=>x*x)),min:Math.min(...m)}}
+let rows=[];for(let k of [.1,.5,1,4])for(let l of [.1,1,4])for(let r of [.1,.5,1]){let values=patterns.map(a=>({name:a.name,...energy(a.a.map(x=>r*x),1,k,l)})),gap=values[1].v-values[0].v,midGap=values[2].v-values[0].v,trDiff=Math.max(...values.map(v=>v.trace))-Math.min(...values.map(v=>v.trace)),pred=l*l*(2*Math.log(1+k)+Math.log(1+2*k))/(32*Math.PI**2),slope=gap/((13/20-7/30)*r**4);ok(trDiff<1e-10,"scale independence");rows.push({k,l,r,gap,midGap,trDiff,slope,pred,preferred:values.reduce((a,b)=>a.v<b.v?a:b).name})}
+let seed=123456,rnd=()=>((seed=(1664525*seed+1013904223)>>>0)/2**32),random=[];for(let k of [.1,1,4])for(let l of [.1,1,4]){let r=.5,base=energy(patterns[0].a.map(x=>x*r),1,k,l).v,below=0,min=Infinity;for(let n=0;n<1000;n++){let a=I(5).map(()=>rnd()-.5),m=sum(a)/5;a=a.map(x=>x-m);let norm=Math.sqrt(dot(a,a)),v=energy(a.map(x=>r*x/norm),1,k,l).v-base;min=Math.min(min,v);if(v<-1e-10)below++}random.push({k,l,r,min,below})}
+let bounds=[{name:"650 real",N:650,C:18,T:150,b0:9},{name:"78 real",N:78,C:12,T:12,b0:33},{name:"27 complex",N:54,C:26/3,T:6,b0:33}].map(({name,N,C,T,b0})=>{let a=(N+8)/(N*(N+2)),G=12*(78*T*T+2*N*C*(C-3)),b=-12*C;return {name,N,C,T,b0,disc:b*b-4*a*G,AFdisc:(b+2*b0)**2-4*a*G}})
+return {rows,random,bounds,gauge:{b0:33,b1:396},scope:"complex 27 heavy scalar positive mass operator m²I+k(Px+Py)+l A² on fixed two-singlet orbit, finite scalar-only CW angular selection. No full radiative stationarity, mixed quartics, scalar RG fixed point, physical spectrum or ultraviolet completion."}
+}
+console.log(JSON.stringify(run(C),null,2));
