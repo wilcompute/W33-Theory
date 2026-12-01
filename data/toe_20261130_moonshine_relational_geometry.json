@@ -1,0 +1,357 @@
+{
+  "hierarchy": {
+    "grade_max": 12,
+    "weight_enumerators": {
+      "ternary": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        264,
+        0,
+        0,
+        440,
+        0,
+        0,
+        24
+      ],
+      "binary": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        759,
+        0,
+        0,
+        0,
+        2576,
+        0,
+        0,
+        0,
+        759,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hexacode": [
+        1,
+        0,
+        0,
+        0,
+        45,
+        0,
+        18
+      ],
+      "tetracode": [
+        1,
+        0,
+        0,
+        8,
+        0
+      ]
+    },
+    "characters": {
+      "A2_12": [
+        "1",
+        "96",
+        "196884",
+        "21493760",
+        "864299970",
+        "20245856256",
+        "333202640600",
+        "4252023300096",
+        "44656994071935",
+        "401490886656000",
+        "3176440229784420",
+        "22567393309593600",
+        "146211911499519294"
+      ],
+      "A1_24": [
+        "1",
+        "72",
+        "196884",
+        "21493760",
+        "864299970",
+        "20245856256",
+        "333202640600",
+        "4252023300096",
+        "44656994071935",
+        "401490886656000",
+        "3176440229784420",
+        "22567393309593600",
+        "146211911499519294"
+      ],
+      "D4_6": [
+        "1",
+        "168",
+        "196884",
+        "21493760",
+        "864299970",
+        "20245856256",
+        "333202640600",
+        "4252023300096",
+        "44656994071935",
+        "401490886656000",
+        "3176440229784420",
+        "22567393309593600",
+        "146211911499519294"
+      ],
+      "E8_3": [
+        "1",
+        "744",
+        "196884",
+        "21493760",
+        "864299970",
+        "20245856256",
+        "333202640600",
+        "4252023300096",
+        "44656994071935",
+        "401490886656000",
+        "3176440229784420",
+        "22567393309593600",
+        "146211911499519294"
+      ],
+      "Leech": [
+        "1",
+        "24",
+        "196884",
+        "21493760",
+        "864299970",
+        "20245856256",
+        "333202640600",
+        "4252023300096",
+        "44656994071935",
+        "401490886656000",
+        "3176440229784420",
+        "22567393309593600",
+        "146211911499519294"
+      ],
+      "Monster": [
+        "1",
+        "0",
+        "196884",
+        "21493760",
+        "864299970",
+        "20245856256",
+        "333202640600",
+        "4252023300096",
+        "44656994071935",
+        "401490886656000",
+        "3176440229784420",
+        "22567393309593600",
+        "146211911499519294"
+      ]
+    },
+    "monster_grade2": {
+      "untwisted": "98580",
+      "twisted": "98304"
+    },
+    "metaplectic_A2_12": {
+      "parent_rank": "244140625",
+      "algebra_dimension": "2985984",
+      "nonzero_parent_branching": 14305,
+      "multiplicity_histogram": {
+        "1": 4096,
+        "2": 10208,
+        "24": 1
+      }
+    }
+  },
+  "interfaces": {
+    "plane_count": 8,
+    "basis_size": 81,
+    "intersection_pair_counts": {
+      "1": 12,
+      "3": 16,
+      "9": 8
+    },
+    "overlap_squared_numerators_over_81": {
+      "1": {
+        "1": 6561
+      },
+      "3": {
+        "0": 5832,
+        "9": 729
+      },
+      "9": {
+        "0": 6480,
+        "81": 81
+      }
+    },
+    "triangle_phase_census_fixed_first_basis_state": {
+      "1,3,3|81,0,0|6480": 48,
+      "1,1,1|2673,1944,1944|0": 8
+    }
+  },
+  "clocks": [
+    {
+      "total_charge": 1,
+      "dimension": 3,
+      "QFI_diagonal": 0.8888888888888888,
+      "QFI_offdiag": -0.4444444444444444,
+      "QFI_eigenvalues": [
+        0,
+        1.3333333333333333,
+        1.3333333333333333
+      ],
+      "conditional_entropy_bits": 0.5500477595827572,
+      "conditional_purity_free": 0.7777777777777779,
+      "conditional_purity_interacting": 0.7777777777777779
+    },
+    {
+      "total_charge": 2,
+      "dimension": 6,
+      "QFI_diagonal": 2.2222222222222223,
+      "QFI_offdiag": -1.1111111111111112,
+      "QFI_eigenvalues": [
+        0,
+        3.3333333333333335,
+        3.3333333333333335
+      ],
+      "conditional_entropy_bits": 0.7747497161417596,
+      "conditional_purity_free": 0.7222222222222223,
+      "conditional_purity_interacting": 0.5555555555555556
+    },
+    {
+      "total_charge": 3,
+      "dimension": 10,
+      "QFI_diagonal": 4,
+      "QFI_offdiag": -2,
+      "QFI_eigenvalues": [
+        0,
+        6,
+        6
+      ],
+      "conditional_entropy_bits": 0.8959400747547182,
+      "conditional_purity_free": 0.7000000000000002,
+      "conditional_purity_interacting": 0.4200000000000001
+    },
+    {
+      "total_charge": 7,
+      "dimension": 36,
+      "QFI_diagonal": 15.555555555555555,
+      "QFI_offdiag": -7.777777777777778,
+      "QFI_eigenvalues": [
+        0,
+        23.333333333333332,
+        23.333333333333332
+      ],
+      "conditional_entropy_bits": 1.0874149003300637,
+      "conditional_purity_free": 0.6759259259259254,
+      "conditional_purity_interacting": 0.22711662480749045
+    },
+    {
+      "total_charge": 15,
+      "dimension": 136,
+      "QFI_diagonal": 60,
+      "QFI_offdiag": -30,
+      "QFI_eigenvalues": [
+        0,
+        90,
+        90
+      ],
+      "conditional_entropy_bits": 1.1854798548270695,
+      "conditional_purity_free": 0.6691176470588228,
+      "conditional_purity_interacting": 0.11867944380200994
+    },
+    {
+      "total_charge": 31,
+      "dimension": 528,
+      "QFI_diagonal": 234.22222222222223,
+      "QFI_offdiag": -117.11111111111111,
+      "QFI_eigenvalues": [
+        0,
+        351.3333333333333,
+        351.3333333333333
+      ],
+      "conditional_entropy_bits": 1.2339890621194554,
+      "conditional_purity_free": 0.6672979797979732,
+      "conditional_purity_interacting": 0.06080611962223183
+    },
+    {
+      "total_charge": 63,
+      "dimension": 2080,
+      "QFI_diagonal": 924,
+      "QFI_offdiag": -462,
+      "QFI_eigenvalues": [
+        0,
+        1386,
+        1386
+      ],
+      "conditional_entropy_bits": 1.2577644224126288,
+      "conditional_purity_free": 0.6668269230769158,
+      "conditional_purity_interacting": 0.030806290395026466
+    }
+  ],
+  "geometry": {
+    "vertices": 6,
+    "edges": 12,
+    "faces": 8,
+    "Euler": 2,
+    "octahedron_trees": "384",
+    "flipped_trees": "336",
+    "scalar_effective_action_difference": -0.06676569631226131,
+    "octa_degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "flipped_degrees": [
+      3,
+      4,
+      3,
+      4,
+      5,
+      5
+    ],
+    "massive_det_ratios": [
+      {
+        "mass_squared": 0,
+        "ratio": 0.875
+      },
+      {
+        "mass_squared": 1,
+        "ratio": 0.92
+      },
+      {
+        "mass_squared": 2,
+        "ratio": 0.9444444444444444
+      },
+      {
+        "mass_squared": 4,
+        "ratio": 0.96875
+      },
+      {
+        "mass_squared": 8,
+        "ratio": 0.9861111111111112
+      }
+    ],
+    "flag_geometry": {
+      "branch_cut_bonds": [
+        0,
+        2
+      ],
+      "branch_overlap": "1/3",
+      "area_eigenvalues_trits": [
+        0,
+        2
+      ],
+      "second_order_tunneling_coefficient": "-2/3",
+      "local_flags_required": 2
+    }
+  }
+}
