@@ -1,0 +1,60 @@
+{
+ "e6_d_tensor": {
+  "triads": 45,
+  "states_tested": 243,
+  "rank_1_O78_Ix": 3,
+  "rank_with_Id": 3,
+  "Id_equals": {
+   "alpha": 0.3333333732489089,
+   "beta_O78": -0.4999999845087102,
+   "gamma_Ix": 0.9999999807549251
+  },
+  "max_residual": 1.29156065398206e-07,
+  "u1_rescaling_test": [
+   {
+    "u1_scale": 0.5,
+    "rank": 4
+   },
+   {
+    "u1_scale": 2.0,
+    "rank": 4
+   }
+  ],
+  "Id_on_321_classes": {
+   "-0.8333": [
+    0.75
+   ],
+   "1.1667": [
+    0.0
+   ]
+  },
+  "verdict": "I_d is not a new direction: on all multiplicity-one 351' weight states it equals alpha + beta O78 + gamma I_x exactly (three independent portal quartics, as 27 x 27bar = 1 + 78 + 650 requires); the one-sigma band |2 lambda_78 + lambda_x/4| <= 0.04 is the complete constraint on the (lambda_1, lambda_78, lambda_x) space"
+ },
+ "flipped_vs_data": {
+  "R_ratio": [
+   0.99797603626943,
+   0.0018637986593165003
+  ],
+  "epsP_ee_90": [
+   -1.446824683485707e-07,
+   7.078341476842658e-07
+  ],
+  "epsP_ee_mirror_90": [
+   0.0005548477214078713,
+   0.0005557002380239041
+  ],
+  "epsS_beta_90": [
+   -0.000980392156862745,
+   0.0031372549019607846
+  ],
+  "epsS_implied_by_pion": [
+   -1.0127772784399949e-06,
+   4.954839033789861e-06
+  ],
+  "reach_TeV_over_sqrt_c0": {
+   "pion": 292.6560939697158,
+   "beta": 11.630474775025306
+  },
+  "correction": "Pass 12770 used |eps_P| < 2.8e-4, which is the wrong-flavour (incoherent) bound; O_lequ and O_ledq contain the left-handed neutrino and interfere with the SM, so eps_P^ee is confined to a ~1e-6 window (or a fine-tuned mirror shell at 2 m_e/B0). The pion then dominates the beta-decay scalar probe by ~1000 in eps_S even after the 7x suppression of eps_P. O_LNLe is purely leptonic: probed by muon decay, not by pions."
+ }
+}

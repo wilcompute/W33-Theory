@@ -22,7 +22,7 @@
 ## 3. Flipped-code Wilson ratios vs pion decay
 - **Ratios:** third-order virtual coefficients in the flipped embedding (h.c. included) give C_ledq : C_lequ : C_LNLe = **6 : 8 : 8/3**.
 - **Low-energy reading:** in standard SMEFT→LEFT matching, ε_P ∝ C_lequ(1) − C_ledq = 2 and ε_S ∝ C_lequ(1) + C_ledq = 14. The chirally enhanced pseudoscalar is suppressed 7× relative to the scalar.
-- **Implication:** the pion bound (|ε_P| < 2.8×10⁻⁴) and the β-decay scalar bound (|ε_S| of order 10⁻³) bite at comparable scales. The toy lands near the corner where the pion constraint is weakened, but it is not exactly cancelled.
+- **Corrected in Pass 12771** (the 2.8×10⁻⁴ figure is the wrong-flavour bound; with interference ε_P^ee ≲ 7×10⁻⁷ and the pion dominates). **Original implication:** the pion bound (|ε_P| < 2.8×10⁻⁴) and the β-decay scalar bound (|ε_S| of order 10⁻³) bite at comparable scales. The toy lands near the corner where the pion constraint is weakened, but it is not exactly cancelled.
 - **Caveat:** this is a basis-dependent toy, colour-summed and flavour-blind.
 
 ## 4. Equaliser-aware chiplet (1-tap DFE, error propagation as a two-state Markov chain, interleaving, RS(15,15−2t))

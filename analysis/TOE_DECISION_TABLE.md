@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12770)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12771)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -237,3 +237,8 @@
 | Flipped Wilson ratios (12770) | C_ledq : C_lequ : C_LNLe = 6 : 8 : 8/3 -> eps_P : eps_S = 2 : 14; pion and beta-decay scalar bounds bite at comparable scales |
 | Equaliser-aware chiplet (12770) | moderate channel closes only with NRZ + 1-tap DFE + RS t=1 (22.9 fJ/bit at 10 fJ tap, 107 at 83 fJ); harsh: nothing; tap energy, not line code, decides |
 | Wedge bottlenecks (12770) | ~half of essential legs are interior; Spearman with own-tile perfectness -0.27..+0.28 -> set by deeper tiles |
+| Gauss-law Z3 tori (12771) | gauge-invariant sector, resolved by electric centre symmetry: 9 sectors, gap 6K; each sector splits as h^(shortest cut): 2x2 h^4 (exponent 4.2-4.5), 2x3 ratio 6-cut/4-cut = 0.0099 = h^2 at h/K = 0.1 |
+| Deconfinement vs K/J (12771) | 2x2 chi_F peak 0.6 (K/J=3), 0.87 (SM), >2 from K/J ~ 10-16, 4-6 for K/J >= 64; needs syndrome pattern ~(1, 2r/3, 2r/3): unbalanced high-degree checks, not SO(10)-spinor codes |
+| E6 d-tensor portal (12771) | I_d = 1/3 - O78/2 + I_x exactly (rank 3 on 243 states): no new direction; |2 lambda_78 + lambda_x/4| <= 0.04 is complete |
+| 12J Ramsey on qutrits (12771) | SM-code gap: 102 two-qutrit gates (contrast 0.90 at 1e-3, 0.26 at 1.3e-2); Golay plateau: >= 5400 gates, invisible |
+| Flipped vs pion, CORRECTED (12771) | eps_P^ee in [-1.5e-7, 7.1e-7] (interfering; 12770 used the wrong-flavour 2.8e-4 bound) -> eps_S = 7 eps_P <= 5e-6, pion beats beta Fierz ~600x; reach ~290 TeV vs 12 TeV |
