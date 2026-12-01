@@ -1,0 +1,8 @@
+function run(){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),ok=(x,m)=>{if(!x)throw Error(m)};let rows=[];
+for(let L of [8,16,32,64,128,256]){let l=I(L).map(k=>1-Math.cos(2*Math.PI*k/L));for(let d=1;d<=6;d++){let N=L**d,z=1/N,lo=-22,hi=Math.log(25*d*L*L),n=2400,h=(hi-lo)/n,a=0,b=0;for(let j=0;j<=n;j++){let t=Math.exp(lo+j*h),s=sum(l.map(v=>Math.exp(-v*t/d)))/L,p=Math.max(0,s**d-z),w=(j===0||j===n?1:j%2?4:2)*h/3;a+=w*t*p;b+=w*t*t*p}if(d===1)ok(Math.abs(b-((L*L-1)*(L*L+11))/(180*L))<1e-4,"1D inverse square");rows.push({d,L,white_local_variance:a/2,white_phase_diffusion:b,conserved_local_variance:(1-z)/2,conserved_phase_diffusion:a})}}
+let graphs=[],rng=123456;function rnd(){rng=(1664525*rng+1013904223)>>>0;return rng/2**32}
+function graph(n){let m;do{m=I(n);for(let i=n-1;i>0;i--){let j=Math.floor(rnd()*(i+1));[m[i],m[j]]=[m[j],m[i]]}}while(I(n/2).some(i=>Math.abs(m[2*i]-m[2*i+1])===1||Math.abs(m[2*i]-m[2*i+1])===n-1));let A=I(n).map((_,i)=>I(n).map(j=>+(i===j)+1/n));for(let i=0;i<n;i++){let j=(i+1)%n;A[i][j]-=1/3;A[j][i]-=1/3}for(let i=0;i<n;i+=2){let a=m[i],b=m[i+1];A[a][b]-=1/3;A[b][a]-=1/3}let B=A.map((r,i)=>[...r,...I(n).map(j=>+(i===j))]);for(let i=0;i<n;i++){let p=B[i][i];for(let j=i;j<2*n;j++)B[i][j]/=p;for(let k=0;k<n;k++)if(k!==i){let p=B[k][i];for(let j=i;j<2*n;j++)B[k][j]-=p*B[i][j]}}let G=B.map(r=>r.slice(n).map(v=>v-1/n));return {n,degree:3,chi:sum(G.map((r,i)=>r[i]))/n,chi2:sum(G.flat().map(v=>v*v))/n}}
+for(let n of [32,64,128,256])graphs.push(graph(n));return {rows,graphs,thresholds:{white_stationary:"d>2",white_integrated_phase:"d>4",conserved_stationary:"all d",conserved_integrated_phase:"d>2"}}
+}
+console.log(JSON.stringify(run(),null,2));
