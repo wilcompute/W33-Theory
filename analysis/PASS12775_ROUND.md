@@ -32,7 +32,7 @@ Start from the product state |f_a⟩ and Trotter-evolve.
 
 ## 4. Colour-twist rule including baryon number
 For each colour twist w1–w3 (one colour sign dropped from the checks), the gauge-neutral weight-3 logicals are:
-- **Top class 169/32:** the holomorphic L Q d^c N (×2) and d^c d^c u^c N (×2), i.e. O_uddN, the ΔB = 1 operator with s-pattern (2,3,3). Their antiholomorphic conjugates are also top class.
+- **Top class 169/32:** the holomorphic L Q d^c N (×2) and d^c d^c u^c N (×2), i.e. O_uddN, the ΔB = 1 operator; s-pattern (1,3,4) in the twisted code, corrected in Pass 12776. Their antiholomorphic conjugates are also top class.
 - **Lowest class 27/8:** every mixed-chirality invariant (Q Q ~d^c ~N, e^c u^c ~d^c ~N, …).
 
 For the electroweak twists w4 and w5, the top class holds the holomorphic L L e^c N and L Q d^c N. The selection rule "holomorphic ⇒ top class" therefore holds under all five twists, and it puts the baryon-violating operator in the top class too.

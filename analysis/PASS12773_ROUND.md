@@ -59,3 +59,5 @@ With full gauge neutrality (hypercharge, T₃, colour, conjugate fields allowed)
 
 ## Sources
 - Pass 12769 vertex-code construction (perturbative couplings); Pass 12768 RG system; Pass 12772 dynamical-matter model
+
+> Corrected in Pass 12776: the g/Delta >~ 0.3-0.4 threshold for SM-code vertices is perturbative; exact single-vertex couplings give 0.2-0.4.

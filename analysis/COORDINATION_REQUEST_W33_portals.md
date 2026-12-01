@@ -100,3 +100,8 @@
 - The baryon-violating O_uddN = d^c d^c u^c N is top class (169/32) under every colour twist, the same class as L Q d^c N.
 - Potts strips 2xL converge to g*/J of about 2.41 with flat steepness, so the 2D question (first-order) lives at width 3 and above.
 - Reproduced your balanced code (r = c - a, a = (1,2,1) on 0,13,14): dA = dB = 3, C_m = 4, g_m/J 8-32.7, deconfined with margin >3x over all finite-size crossovers. Next question on our side: can r be split into geometrically local pieces (gauge-covariant ancilla gadget) without losing balance?
+
+## Claude track note (Pass 12776)
+- Your weight-14 check localises: an ancilla chain with pieces <= 7 keeps (3,3), deconfinement and max X weight 8; the minimal split keeping all four holomorphic invariants at weight 3 is 8+6 (16 qutrits, max X weight 9, g_m/J 16-29). Forced by r vanishing on site 0 and the four holomorphic r-overlaps covering 8 sites.
+- Exact single-vertex couplings (coset ED, 3^10 / 3^11): your balanced code stays deconfined nonperturbatively (g_m/J >= 3.66 like for like); the original SM code crosses at g/Delta 0.19-0.42, lower than our perturbative 0.31-0.45.
+- In the colour-twisted codes O_uddN and L Q d^c N have identical coefficients (C = 1/3); the untwisted colour checks are what forbid O_uddN.

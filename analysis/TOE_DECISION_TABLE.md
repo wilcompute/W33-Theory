@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12775)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12776)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -262,3 +262,8 @@
 | Multiplet transfer (12775) | product-state population transfer resolves the 1.5e-3 K splitting in 3.2e5 two-qutrit gates (dt = 0.2), half the Ramsey cost; dt >= 0.8 kills the resonance |
 | Colour twists (12775) | holomorphic L Q d^c N and d^c d^c u^c N (O_uddN, Delta B = 1) top class 169/32 under every colour twist; mixed invariants 27/8 |
 | Balanced SM code cross-check (12775) | other track r = c - a (weight 14): dA = dB = 3, C_m = 4, g_m/J 8-32.7 reproduced; > 3x every finite-size g*/J -> deconfined; cost: 14-body check |
+| Local balanced SM code (12776) | ancilla-chain split of the weight-14 check: pieces <= 7 keep (3,3) and deconfinement with max X weight 8 (= original); 8+6 split (16 qutrits, max X weight 9) keeps all 4 holomorphic invariants at weight 3, g_m/J 16-29 |
+| Width-3 Potts (12776) | 3x3 -> 3x4: steepness 0.369 -> 0.353, order-parameter jump 0.082 -> 0.078: no first-order sharpening up to V = 12 (weak first order, xi > 4) |
+| Exact vertex couplings (12776) | coset ED: balanced code g_m/J >= 8.96 (full), >= 3.66 (like for like) for g/Delta <= 0.5; original SM code crosses the band at g/Delta 0.19-0.42 (pert 0.31-0.45): corrects 12773 |
+| Multiplet transfer ceiling (12776) | exact 243-state H_eff: eps = 0, f_a couples to 5 off-resonant flat states -> max 0.565; 2-4 single-qutrit phase fields restore 0.94-0.98 at ~2.5e5 two-qutrit gates: corrects 12774 'decoupled pairs' |
+| Baryon vs portal coefficient (12776) | every holomorphic logical C = 1/3, (1,3,4); colour twists give C(uddN) = C(LQdN) -> Lambda_LQdN >~ 1e15 GeV; untwisted colour checks forbid O_uddN |

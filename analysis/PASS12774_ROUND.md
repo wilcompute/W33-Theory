@@ -48,3 +48,5 @@
 ## Sources
 - Quantum Potts first-order transition: SSE QMC 1702.02675; tensor-network (iPEPS) results; triangular-lattice Potts background cond-mat/9311055
 - Pass 12769 (vertex couplings), 12771 (flat configurations), 12773 (crossover, copy-resolved band)
+
+> Corrected in Pass 12776: the 12-fold multiplet is not 6 decoupled pairs; the exact 243-state flat-manifold H_eff couples each configuration to 5 off-resonant flat states (max transfer 0.565).
