@@ -1,0 +1,69 @@
+{
+  "N": 64,
+  "degree": 6,
+  "initial": {
+    "chi": 1.1851562500000001,
+    "chi2": 1.8530859374999844,
+    "diameter": 6,
+    "meanDistance": 3.0476190476190474,
+    "triangles": 0,
+    "fourCycles": 240
+  },
+  "final": {
+    "chi": 1.1524520559875928,
+    "chi2": 1.6140044578320427,
+    "diameter": 4,
+    "meanDistance": 2.4191468253968256,
+    "triangles": 0,
+    "fourCycles": 75
+  },
+  "accepted": 55,
+  "trace": [
+    {
+      "t": 0,
+      "accepted": 0,
+      "chi": 1.1851562500000001
+    },
+    {
+      "t": 80,
+      "accepted": 33,
+      "chi": 1.1608946389078436
+    },
+    {
+      "t": 120,
+      "accepted": 42,
+      "chi": 1.1564888217456941
+    },
+    {
+      "t": 160,
+      "accepted": 48,
+      "chi": 1.1543073346578243
+    },
+    {
+      "t": 200,
+      "accepted": 53,
+      "chi": 1.1533659524939912
+    }
+  ],
+  "treeControls": [
+    {
+      "degree": 3,
+      "normalizedLaplacianSpectralGap": 0.05719095841793653,
+      "localGreen": 2,
+      "localGreenSquared": 10
+    },
+    {
+      "degree": 4,
+      "normalizedLaplacianSpectralGap": 0.1339745962155614,
+      "localGreen": 1.5,
+      "localGreenSquared": 3.7499999999999996
+    },
+    {
+      "degree": 6,
+      "normalizedLaplacianSpectralGap": 0.2546440075000701,
+      "localGreen": 1.25,
+      "localGreenSquared": 2.03125
+    }
+  ],
+  "scope": "classical finite greedy degree-preserving edge swaps, not quantum geometry dynamics; objective susceptibility only, no manifold or locality constraint. Infinite regular tree analytically has finite both inverse moments despite not being Euclidean."
+}
