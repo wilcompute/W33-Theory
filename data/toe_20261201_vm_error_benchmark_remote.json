@@ -1,0 +1,50 @@
+[
+  {
+    "n": 6,
+    "D": 5,
+    "D8": 16,
+    "full": 729,
+    "singlet_moment_error": 4.163336342344337e-16,
+    "error_moment_error": 2.7755575615628914e-17,
+    "tensor_seconds": 0.007243399973958731,
+    "tableau_seconds": 0.0013877000310458243,
+    "tensor_error_seconds": 0.0024332000175490975,
+    "adjoint_seconds": 0.00026240001898258924,
+    "tensor_vector_bytes": 5832,
+    "tableau_vector_bytes": 40,
+    "adjoint_vector_bytes": 128,
+    "steps": 20
+  },
+  {
+    "n": 9,
+    "D": 42,
+    "D8": 168,
+    "full": 19683,
+    "singlet_moment_error": 5.551115123125783e-16,
+    "error_moment_error": 8.326672684688674e-17,
+    "tensor_seconds": 0.02548339997883886,
+    "tableau_seconds": 0.0005458000232465565,
+    "tensor_error_seconds": 0.02586280001560226,
+    "adjoint_seconds": 0.0006316000362858176,
+    "tensor_vector_bytes": 157464,
+    "tableau_vector_bytes": 336,
+    "adjoint_vector_bytes": 1344,
+    "steps": 20
+  },
+  {
+    "n": 12,
+    "D": 462,
+    "D8": 2112,
+    "full": 531441,
+    "singlet_moment_error": 8.881784197001252e-16,
+    "error_moment_error": 1.942890293094024e-16,
+    "tensor_seconds": 1.3353337000007741,
+    "tableau_seconds": 0.0006354000070132315,
+    "tensor_error_seconds": 1.1479493999504484,
+    "adjoint_seconds": 0.0016004000208340585,
+    "tensor_vector_bytes": 4251528,
+    "tableau_vector_bytes": 3696,
+    "adjoint_vector_bytes": 16896,
+    "steps": 20
+  }
+]
