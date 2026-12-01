@@ -1,0 +1,50 @@
+{
+  "N": 650,
+  "C": 18,
+  "A": 12,
+  "T": 150,
+  "D": 78,
+  "a": 0.0015526191599811233,
+  "G": 25272000,
+  "higgs": {
+    "scalar": 24,
+    "gaugeLinear": -9,
+    "gaugeQuartic": 1.125
+  },
+  "rows": [
+    {
+      "vectorlikePairs": 0,
+      "b0": 9,
+      "yRatio": 0,
+      "b": -216,
+      "c": 25272000,
+      "discriminant": -110295.1656441718,
+      "min": 17759533.13069909,
+      "afDiscriminant": -117747.1656441718,
+      "afMin": 18959441.03343465
+    },
+    {
+      "vectorlikePairs": 1,
+      "b0": 5,
+      "yRatio": 1.9830508474576272,
+      "b": -200.135593220339,
+      "c": 23299812.237862684,
+      "discriminant": -104648.68394421603,
+      "min": 16850346.60165606,
+      "afDiscriminant": -108551.39580862281,
+      "afMin": 17478754.385902107
+    },
+    {
+      "vectorlikePairs": 2,
+      "b0": 1,
+      "yRatio": 1.8425196850393701,
+      "b": -186.51968503937007,
+      "c": 21866861.132122263,
+      "discriminant": -101014.03734233236,
+      "min": 16265102.213404426,
+      "afDiscriminant": -101756.11608248984,
+      "afMin": 16384590.423920665
+    }
+  ],
+  "scope": "one-loop scalar trace inequality at weak coupling, 650 no direct Yukawa to chiral 27x27. Other scalar portals add nonnegative squared Hessian blocks; vectorlike test assumes flavor-universal 650 Yukawa and no other Yukawas of those vectorlike fields. No all-order or strong-coupling no-go."
+}
