@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "low_frequency": 0.03637371131737867,
+  "high_frequency": 0.14042447613731612,
+  "low_pole_residues": [
+    0.4123312804356889,
+    0.41508999326807905
+  ],
+  "high_pole_residues": [
+    0.06282922971261447,
+    0.06594935347786723
+  ],
+  "euclidean_projection": {
+    "nonzero_reflection_eigenvalues_per_channel": [
+      [
+        0.008108661477546577,
+        2.5760740524176633
+      ],
+      [
+        0.008488034703465736,
+        2.6004299221904272
+      ]
+    ],
+    "total_reflection_rank": 4,
+    "one_slice_markov_defect": [
+      0.0004950710663660374,
+      0.0005167399900621317
+    ],
+    "minimum_retained_plus_auxiliary_state_dimension": 4
+  },
+  "inverse_euclidean_memory": {
+    "memory_exponents": [
+      0.11357349107816365,
+      0.11277680028350553
+    ],
+    "checked_delays": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "inverse_temporal_tail": [
+      [
+        -0.005815344075847017,
+        -0.0057958700587546555
+      ],
+      [
+        -0.004136208228747347,
+        -0.004132221700039086
+      ],
+      [
+        -0.002344124596932163,
+        -0.0023512126182002146
+      ],
+      [
+        -0.0007528999829349641,
+        -0.0007612170080924379
+      ]
+    ]
+  },
+  "driven_quantum_optical_balance": {
+    "mean_high_quanta_per_polarization": [
+      1.2395736084084041,
+      1.1047371220770374
+    ],
+    "quadratic_noise_exponent": 2.3443107304854403,
+    "exclusive_vacuum_probability": 0.09591328945835673,
+    "inclusive_nonvacuum_probability": 0.9040867105416435,
+    "inclusive_total_probability": 1.0000000000000002
+  },
+  "joint_length_and_oscillator_gram": [
+    {
+      "spatial_length_perturbation": 0,
+      "minimum_joint_gram_eigenvalue": 2.5387933574281182e-08,
+      "largest_high_mode_overlap_suppression": 0.2811936628349585
+    },
+    {
+      "spatial_length_perturbation": 0.15,
+      "minimum_joint_gram_eigenvalue": 3.706286804234393e-07,
+      "largest_high_mode_overlap_suppression": 0.2811936628349585
+    },
+    {
+      "spatial_length_perturbation": -0.1,
+      "minimum_joint_gram_eigenvalue": 2.8315396011365743e-07,
+      "largest_high_mode_overlap_suppression": 0.2811936628349585
+    }
+  ]
+}
