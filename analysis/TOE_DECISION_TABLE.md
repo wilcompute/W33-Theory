@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12769)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12770)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -231,3 +231,9 @@
 | Flipped SU(5) twist (12769) | logical = e^c; electroweak twist -> SMEFT scalars O_ledq, O_lequ(1,3) (+O_LNLe); colour twist -> B-violating O_duu |
 | Chiplet optimum (12769) | clean D2D @1e-12/1e-15: PAM3+RS(t=1) 7.8 fJ/bit at CV^2=16 fJ; no-jump 4b4s cheapest from CV^2 ~ 64 fJ; moderate/harsh need DFE or stronger FEC |
 | Reconstruction cost (12769) | random tiles widen transition 7 -> 18-24 legs and concentrate essential legs (Gini 0.71 -> 0.81-0.89) |
+| SM-code K/J universality (12770) | integer triorthogonality sums vanish -> same checks give [[15,1,3]]_p for every prime; weight-3 logical K/J census 27/8 : 49/12 : 169/32 = 9 : 12 : 4 for p = 3,5,7 and all twists |
+| Vertex-code torus spectrum (12770) | 2x2 torus: E1-E0 = 12J exactly for both codes; SM (12J = 2.94K) unique Higgs ground state for h/K <= 0.4, no topological window; Golay plateau to h/K ~ 0.2; pure gauge 243-fold manifold split ~ h^4 |
+| E6 index-exchange invariant (12770) | I_x = 0 on the -5/6 copies, 1/4 on the +7/6 copy -> 1-sigma band |2 lambda_78 + lambda_x/4| <= 0.04 (replaces 12769's |lambda_78| <= 0.02) |
+| Flipped Wilson ratios (12770) | C_ledq : C_lequ : C_LNLe = 6 : 8 : 8/3 -> eps_P : eps_S = 2 : 14; pion and beta-decay scalar bounds bite at comparable scales |
+| Equaliser-aware chiplet (12770) | moderate channel closes only with NRZ + 1-tap DFE + RS t=1 (22.9 fJ/bit at 10 fJ tap, 107 at 83 fJ); harsh: nothing; tap energy, not line code, decides |
+| Wedge bottlenecks (12770) | ~half of essential legs are interior; Spearman with own-tile perfectness -0.27..+0.28 -> set by deeper tiles |

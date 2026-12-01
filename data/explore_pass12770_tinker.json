@@ -1,0 +1,209 @@
+{
+ "census": [
+  {
+   "twist": "w1",
+   "p": 3,
+   "integer_tri_max": 0,
+   "weight3_logicals": 50,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 18,
+    "49/12": 24,
+    "169/32": 8
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w1",
+   "p": 5,
+   "integer_tri_max": 0,
+   "weight3_logicals": 100,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 36,
+    "49/12": 48,
+    "169/32": 16
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w1",
+   "p": 7,
+   "integer_tri_max": 0,
+   "weight3_logicals": 150,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 54,
+    "49/12": 72,
+    "169/32": 24
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w2",
+   "p": 3,
+   "integer_tri_max": 0,
+   "weight3_logicals": 50,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 18,
+    "49/12": 24,
+    "169/32": 8
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w2",
+   "p": 5,
+   "integer_tri_max": 0,
+   "weight3_logicals": 100,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 36,
+    "49/12": 48,
+    "169/32": 16
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w2",
+   "p": 7,
+   "integer_tri_max": 0,
+   "weight3_logicals": 150,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 54,
+    "49/12": 72,
+    "169/32": 24
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w3",
+   "p": 3,
+   "integer_tri_max": 0,
+   "weight3_logicals": 50,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 18,
+    "49/12": 24,
+    "169/32": 8
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w3",
+   "p": 5,
+   "integer_tri_max": 0,
+   "weight3_logicals": 100,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 36,
+    "49/12": 48,
+    "169/32": 16
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w3",
+   "p": 7,
+   "integer_tri_max": 0,
+   "weight3_logicals": 150,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 54,
+    "49/12": 72,
+    "169/32": 24
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w4",
+   "p": 3,
+   "integer_tri_max": 0,
+   "weight3_logicals": 50,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 18,
+    "49/12": 24,
+    "169/32": 8
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w4",
+   "p": 5,
+   "integer_tri_max": 0,
+   "weight3_logicals": 100,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 36,
+    "49/12": 48,
+    "169/32": 16
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w4",
+   "p": 7,
+   "integer_tri_max": 0,
+   "weight3_logicals": 150,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 54,
+    "49/12": 72,
+    "169/32": 24
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w5",
+   "p": 3,
+   "integer_tri_max": 0,
+   "weight3_logicals": 50,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 18,
+    "49/12": 24,
+    "169/32": 8
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w5",
+   "p": 5,
+   "integer_tri_max": 0,
+   "weight3_logicals": 100,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 36,
+    "49/12": 48,
+    "169/32": 16
+   },
+   "min_KJ": 3.375
+  },
+  {
+   "twist": "w5",
+   "p": 7,
+   "integer_tri_max": 0,
+   "weight3_logicals": 150,
+   "lower_weight_logical": null,
+   "KJ_census": {
+    "27/8": 54,
+    "49/12": 72,
+    "169/32": 24
+   },
+   "min_KJ": 3.375
+  }
+ ],
+ "hardware": {
+  "qutrits": 12,
+  "plaquettes": 8,
+  "per_trotter_step": {
+   "three_body_diagonal": 8,
+   "single_qutrit_diagonal": 12,
+   "single_qutrit_shift_rotations": 12
+  },
+  "note": "unitary-gauge 2x2 torus: K term = 8 three-qutrit diagonal phase gates (each ~2-3 two-qutrit entanglers), J term = 12 single-qutrit phases, h term = 12 single-qutrit X+X^dag rotations; twisted-boundary gap measurable by preparing the ground state with and without a seam phase"
+ }
+}
