@@ -1,0 +1,676 @@
+{
+  "census": {
+    "1": {
+      "pure": 60,
+      "local_manifold": 60,
+      "homology": {
+        "1,1": 60
+      },
+      "orientable": 60
+    },
+    "2": {
+      "pure": 207,
+      "local_manifold": 207,
+      "homology": {
+        "1,0,1": 195,
+        "1,1,1": 12
+      },
+      "orientable": 195
+    },
+    "3": {
+      "pure": 25,
+      "local_manifold": 25,
+      "homology": {
+        "1,0,0,1": 25
+      },
+      "orientable": 25
+    },
+    "4": {
+      "pure": 1,
+      "local_manifold": 1,
+      "homology": {
+        "1,0,0,0,1": 1
+      },
+      "orientable": 1
+    }
+  },
+  "mixed_vertex_link": {
+    "faces": [
+      2,
+      4,
+      24,
+      16,
+      8,
+      40,
+      32,
+      48
+    ],
+    "connected": false
+  },
+  "tori": [
+    {
+      "d": 1,
+      "nonvertex_cells_per_vertex": 1,
+      "shift_per_vertex": -0.5,
+      "shift_per_vertex_fixed_total_squared_rate": -0.5,
+      "heat": [
+        {
+          "L": 16,
+          "t": 1,
+          "return_probability": 0.30850832255368477,
+          "spectral_dimension": 1.2089013681426588
+        },
+        {
+          "L": 16,
+          "t": 4,
+          "return_probability": 0.14343212678180564,
+          "spectral_dimension": 1.0361825129473425
+        },
+        {
+          "L": 16,
+          "t": 16,
+          "return_probability": 0.07345098908002272,
+          "spectral_dimension": 0.7283428094443994
+        },
+        {
+          "L": 16,
+          "t": 64,
+          "return_probability": 0.06250733493960484,
+          "spectral_dimension": 0.002286688310411198
+        },
+        {
+          "L": 32,
+          "t": 1,
+          "return_probability": 0.308508322553671,
+          "spectral_dimension": 1.2089013681439686
+        },
+        {
+          "L": 32,
+          "t": 4,
+          "return_probability": 0.14343178185685024,
+          "spectral_dimension": 1.036232103528983
+        },
+        {
+          "L": 32,
+          "t": 16,
+          "return_probability": 0.07080422750362525,
+          "spectral_dimension": 1.0080548297685834
+        },
+        {
+          "L": 32,
+          "t": 64,
+          "return_probability": 0.03659610734111428,
+          "spectral_dimension": 0.7200427110995701
+        },
+        {
+          "L": 64,
+          "t": 1,
+          "return_probability": 0.308508322553671,
+          "spectral_dimension": 1.2089013681439682
+        },
+        {
+          "L": 64,
+          "t": 4,
+          "return_probability": 0.14343178185685027,
+          "spectral_dimension": 1.0362321035289828
+        },
+        {
+          "L": 64,
+          "t": 16,
+          "return_probability": 0.07080418931124562,
+          "spectral_dimension": 1.0080694056328314
+        },
+        {
+          "L": 64,
+          "t": 64,
+          "return_probability": 0.035296447192697256,
+          "spectral_dimension": 1.0019597416504382
+        },
+        {
+          "L": 128,
+          "t": 1,
+          "return_probability": 0.30850832255367105,
+          "spectral_dimension": 1.2089013681439682
+        },
+        {
+          "L": 128,
+          "t": 4,
+          "return_probability": 0.1434317818568502,
+          "spectral_dimension": 1.0362321035289834
+        },
+        {
+          "L": 128,
+          "t": 16,
+          "return_probability": 0.07080418931124553,
+          "spectral_dimension": 1.0080694056328334
+        },
+        {
+          "L": 128,
+          "t": 64,
+          "return_probability": 0.0352964369450359,
+          "spectral_dimension": 1.001968573142874
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "nonvertex_cells_per_vertex": 3,
+      "shift_per_vertex": -1.25,
+      "shift_per_vertex_fixed_total_squared_rate": -0.4166666666666667,
+      "heat": [
+        {
+          "L": 16,
+          "t": 1,
+          "return_probability": 0.0951773850848884,
+          "spectral_dimension": 2.4178027362853176
+        },
+        {
+          "L": 16,
+          "t": 4,
+          "return_probability": 0.020572774993151965,
+          "spectral_dimension": 2.072365025894685
+        },
+        {
+          "L": 16,
+          "t": 16,
+          "return_probability": 0.0053950477968336165,
+          "spectral_dimension": 1.4566856188887989
+        },
+        {
+          "L": 16,
+          "t": 64,
+          "return_probability": 0.003907166921251944,
+          "spectral_dimension": 0.004573376620822396
+        },
+        {
+          "L": 32,
+          "t": 1,
+          "return_probability": 0.09517738508487991,
+          "spectral_dimension": 2.4178027362879373
+        },
+        {
+          "L": 32,
+          "t": 4,
+          "return_probability": 0.020572676046631072,
+          "spectral_dimension": 2.072464207057966
+        },
+        {
+          "L": 32,
+          "t": 16,
+          "return_probability": 0.005013238632385122,
+          "spectral_dimension": 2.016109659537167
+        },
+        {
+          "L": 32,
+          "t": 64,
+          "return_probability": 0.0013392750725223584,
+          "spectral_dimension": 1.4400854221991402
+        },
+        {
+          "L": 64,
+          "t": 1,
+          "return_probability": 0.09517738508487991,
+          "spectral_dimension": 2.4178027362879364
+        },
+        {
+          "L": 64,
+          "t": 4,
+          "return_probability": 0.020572676046631082,
+          "spectral_dimension": 2.0724642070579655
+        },
+        {
+          "L": 64,
+          "t": 16,
+          "return_probability": 0.005013233224022708,
+          "spectral_dimension": 2.016138811265663
+        },
+        {
+          "L": 64,
+          "t": 64,
+          "return_probability": 0.001245839184426866,
+          "spectral_dimension": 2.0039194833008764
+        },
+        {
+          "L": 128,
+          "t": 1,
+          "return_probability": 0.09517738508487994,
+          "spectral_dimension": 2.4178027362879364
+        },
+        {
+          "L": 128,
+          "t": 4,
+          "return_probability": 0.020572676046631065,
+          "spectral_dimension": 2.072464207057967
+        },
+        {
+          "L": 128,
+          "t": 16,
+          "return_probability": 0.005013233224022696,
+          "spectral_dimension": 2.016138811265667
+        },
+        {
+          "L": 128,
+          "t": 64,
+          "return_probability": 0.001245838461014895,
+          "spectral_dimension": 2.003937146285748
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "nonvertex_cells_per_vertex": 7,
+      "shift_per_vertex": -2.4166666666666665,
+      "shift_per_vertex_fixed_total_squared_rate": -0.34523809523809523,
+      "heat": [
+        {
+          "L": 16,
+          "t": 1,
+          "return_probability": 0.029363015417585018,
+          "spectral_dimension": 3.626704104427976
+        },
+        {
+          "L": 16,
+          "t": 4,
+          "return_probability": 0.0029507968710713334,
+          "spectral_dimension": 3.1085475388420276
+        },
+        {
+          "L": 16,
+          "t": 16,
+          "return_probability": 0.00039627159681142663,
+          "spectral_dimension": 2.1850284283331987
+        },
+        {
+          "L": 16,
+          "t": 64,
+          "return_probability": 0.0002442265914116399,
+          "spectral_dimension": 0.006860064931233594
+        },
+        {
+          "L": 32,
+          "t": 1,
+          "return_probability": 0.029363015417581087,
+          "spectral_dimension": 3.626704104431906
+        },
+        {
+          "L": 32,
+          "t": 4,
+          "return_probability": 0.002950775582932036,
+          "spectral_dimension": 3.108696310586949
+        },
+        {
+          "L": 32,
+          "t": 16,
+          "return_probability": 0.0003549584886573593,
+          "spectral_dimension": 3.0241644893057504
+        },
+        {
+          "L": 32,
+          "t": 64,
+          "return_probability": 0.000049012254313306834,
+          "spectral_dimension": 2.16012813329871
+        },
+        {
+          "L": 64,
+          "t": 1,
+          "return_probability": 0.029363015417581087,
+          "spectral_dimension": 3.6267041044319046
+        },
+        {
+          "L": 64,
+          "t": 4,
+          "return_probability": 0.002950775582932038,
+          "spectral_dimension": 3.108696310586948
+        },
+        {
+          "L": 64,
+          "t": 16,
+          "return_probability": 0.00035495791425513003,
+          "spectral_dimension": 3.024208216898494
+        },
+        {
+          "L": 64,
+          "t": 64,
+          "return_probability": 0.000043973696983715894,
+          "spectral_dimension": 3.005879224951315
+        },
+        {
+          "L": 128,
+          "t": 1,
+          "return_probability": 0.0293630154175811,
+          "spectral_dimension": 3.6267041044319046
+        },
+        {
+          "L": 128,
+          "t": 4,
+          "return_probability": 0.0029507755829320343,
+          "spectral_dimension": 3.1086963105869505
+        },
+        {
+          "L": 128,
+          "t": 16,
+          "return_probability": 0.0003549579142551288,
+          "spectral_dimension": 3.0242082168985003
+        },
+        {
+          "L": 128,
+          "t": 64,
+          "return_probability": 0.000043973658682912806,
+          "spectral_dimension": 3.0059057194286223
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "nonvertex_cells_per_vertex": 15,
+      "shift_per_vertex": -4.291666666666666,
+      "shift_per_vertex_fixed_total_squared_rate": -0.2861111111111111,
+      "heat": [
+        {
+          "L": 16,
+          "t": 1,
+          "return_probability": 0.009058734631597136,
+          "spectral_dimension": 4.835605472570635
+        },
+        {
+          "L": 16,
+          "t": 4,
+          "return_probability": 0.0004232390709188589,
+          "spectral_dimension": 4.14473005178937
+        },
+        {
+          "L": 16,
+          "t": 16,
+          "return_probability": 0.000029106540730119262,
+          "spectral_dimension": 2.9133712377775978
+        },
+        {
+          "L": 16,
+          "t": 64,
+          "return_probability": 0.000015265953350525392,
+          "spectral_dimension": 0.009146753241644792
+        },
+        {
+          "L": 32,
+          "t": 1,
+          "return_probability": 0.00905873463159552,
+          "spectral_dimension": 4.835605472575875
+        },
+        {
+          "L": 32,
+          "t": 4,
+          "return_probability": 0.0004232349997196279,
+          "spectral_dimension": 4.144928414115932
+        },
+        {
+          "L": 32,
+          "t": 16,
+          "return_probability": 0.000025132561585238652,
+          "spectral_dimension": 4.032219319074334
+        },
+        {
+          "L": 32,
+          "t": 64,
+          "return_probability": 0.0000017936577198797684,
+          "spectral_dimension": 2.8801708443982803
+        },
+        {
+          "L": 64,
+          "t": 1,
+          "return_probability": 0.00905873463159552,
+          "spectral_dimension": 4.835605472575873
+        },
+        {
+          "L": 64,
+          "t": 4,
+          "return_probability": 0.00042323499971962824,
+          "spectral_dimension": 4.144928414115931
+        },
+        {
+          "L": 64,
+          "t": 16,
+          "return_probability": 0.000025132507358445115,
+          "spectral_dimension": 4.032277622531326
+        },
+        {
+          "L": 64,
+          "t": 64,
+          "return_probability": 0.0000015521152734533985,
+          "spectral_dimension": 4.007838966601753
+        },
+        {
+          "L": 128,
+          "t": 1,
+          "return_probability": 0.009058734631595526,
+          "spectral_dimension": 4.835605472575873
+        },
+        {
+          "L": 128,
+          "t": 4,
+          "return_probability": 0.0004232349997196276,
+          "spectral_dimension": 4.144928414115934
+        },
+        {
+          "L": 128,
+          "t": 16,
+          "return_probability": 0.000025132507358444997,
+          "spectral_dimension": 4.032277622531334
+        },
+        {
+          "L": 128,
+          "t": 64,
+          "return_probability": 0.0000015521134709439622,
+          "spectral_dimension": 4.007874292571496
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "nonvertex_cells_per_vertex": 31,
+      "shift_per_vertex": -7.391666666666667,
+      "shift_per_vertex_fixed_total_squared_rate": -0.23844086021505376,
+      "heat": [
+        {
+          "L": 16,
+          "t": 1,
+          "return_probability": 0.0027946950256530043,
+          "spectral_dimension": 6.044506840713295
+        },
+        {
+          "L": 16,
+          "t": 4,
+          "return_probability": 0.0000607060800790474,
+          "spectral_dimension": 5.180912564736713
+        },
+        {
+          "L": 16,
+          "t": 16,
+          "return_probability": 0.0000021379042053252266,
+          "spectral_dimension": 3.6417140472219973
+        },
+        {
+          "L": 16,
+          "t": 64,
+          "return_probability": 9.542340592536733e-7,
+          "spectral_dimension": 0.01143344155205599
+        },
+        {
+          "L": 32,
+          "t": 1,
+          "return_probability": 0.0027946950256523806,
+          "spectral_dimension": 6.044506840719842
+        },
+        {
+          "L": 32,
+          "t": 4,
+          "return_probability": 0.000060705350153969746,
+          "spectral_dimension": 5.181160517644916
+        },
+        {
+          "L": 32,
+          "t": 16,
+          "return_probability": 0.00000177949160823011,
+          "spectral_dimension": 5.040274148842917
+        },
+        {
+          "L": 32,
+          "t": 64,
+          "return_probability": 6.564089044993829e-8,
+          "spectral_dimension": 3.6002135554978505
+        },
+        {
+          "L": 64,
+          "t": 1,
+          "return_probability": 0.0027946950256523806,
+          "spectral_dimension": 6.044506840719841
+        },
+        {
+          "L": 64,
+          "t": 4,
+          "return_probability": 0.0000607053501539698,
+          "spectral_dimension": 5.181160517644914
+        },
+        {
+          "L": 64,
+          "t": 16,
+          "return_probability": 0.0000017794868088736214,
+          "spectral_dimension": 5.040347028164158
+        },
+        {
+          "L": 64,
+          "t": 64,
+          "return_probability": 5.4784154786426746e-8,
+          "spectral_dimension": 5.009798708252192
+        },
+        {
+          "L": 128,
+          "t": 1,
+          "return_probability": 0.0027946950256523832,
+          "spectral_dimension": 6.044506840719841
+        },
+        {
+          "L": 128,
+          "t": 4,
+          "return_probability": 0.000060705350153969685,
+          "spectral_dimension": 5.181160517644917
+        },
+        {
+          "L": 128,
+          "t": 16,
+          "return_probability": 0.000001779486808873611,
+          "spectral_dimension": 5.040347028164168
+        },
+        {
+          "L": 128,
+          "t": 64,
+          "return_probability": 5.4784075258714365e-8,
+          "spectral_dimension": 5.00984286571437
+        }
+      ]
+    },
+    {
+      "d": 6,
+      "nonvertex_cells_per_vertex": 63,
+      "shift_per_vertex": -12.641666666666667,
+      "shift_per_vertex_fixed_total_squared_rate": -0.20066137566137568,
+      "heat": [
+        {
+          "L": 16,
+          "t": 1,
+          "return_probability": 0.0008621866744133353,
+          "spectral_dimension": 7.253408208855952
+        },
+        {
+          "L": 16,
+          "t": 4,
+          "return_probability": 0.000008707202174324372,
+          "spectral_dimension": 6.217095077684055
+        },
+        {
+          "L": 16,
+          "t": 16,
+          "return_probability": 1.5703117843947784e-7,
+          "spectral_dimension": 4.370056856666397
+        },
+        {
+          "L": 16,
+          "t": 64,
+          "return_probability": 5.964662795254808e-8,
+          "spectral_dimension": 0.013720129862467187
+        },
+        {
+          "L": 32,
+          "t": 1,
+          "return_probability": 0.0008621866744131045,
+          "spectral_dimension": 7.253408208863812
+        },
+        {
+          "L": 32,
+          "t": 4,
+          "return_probability": 0.000008707076540827899,
+          "spectral_dimension": 6.217392621173898
+        },
+        {
+          "L": 32,
+          "t": 16,
+          "return_probability": 1.2599552866991668e-7,
+          "spectral_dimension": 6.048328978611501
+        },
+        {
+          "L": 32,
+          "t": 64,
+          "return_probability": 2.4022010728722646e-9,
+          "spectral_dimension": 4.32025626659742
+        },
+        {
+          "L": 64,
+          "t": 1,
+          "return_probability": 0.0008621866744131045,
+          "spectral_dimension": 7.253408208863809
+        },
+        {
+          "L": 64,
+          "t": 4,
+          "return_probability": 0.000008707076540827909,
+          "spectral_dimension": 6.217392621173896
+        },
+        {
+          "L": 64,
+          "t": 16,
+          "return_probability": 1.2599512089235222e-7,
+          "spectral_dimension": 6.048416433796988
+        },
+        {
+          "L": 64,
+          "t": 64,
+          "return_probability": 1.9336860264156643e-9,
+          "spectral_dimension": 6.01175844990263
+        },
+        {
+          "L": 128,
+          "t": 1,
+          "return_probability": 0.0008621866744131055,
+          "spectral_dimension": 7.253408208863809
+        },
+        {
+          "L": 128,
+          "t": 4,
+          "return_probability": 0.000008707076540827888,
+          "spectral_dimension": 6.217392621173901
+        },
+        {
+          "L": 128,
+          "t": 16,
+          "return_probability": 1.2599512089235135e-7,
+          "spectral_dimension": 6.048416433797001
+        },
+        {
+          "L": 128,
+          "t": 64,
+          "return_probability": 1.9336826579613126e-9,
+          "spectral_dimension": 6.011811438857245
+        }
+      ]
+    }
+  ]
+}
