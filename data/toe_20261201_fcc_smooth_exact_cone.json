@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "exact_bond_cutoff": 1.0,
+  "smooth_folding_cutoff": 2.4,
+  "stability_upper_bound": "3*pi^2/128",
+  "collisions": {
+    "physical_charge_balance": 2.482534153247273e-16,
+    "cubic_ward_controls": [
+      {
+        "edge_ward_residual": 2.1594413183432943e-15,
+        "ward_target_norm": 6.565883868027753e-16
+      },
+      {
+        "edge_ward_residual": 2.539998770997169e-14,
+        "ward_target_norm": 40.72838615611634
+      },
+      {
+        "edge_ward_residual": 1.9650218307594063e-14,
+        "ward_target_norm": 7.325023015376147
+      }
+    ],
+    "correction_norms_at_scales_half_quarter_eighth": [
+      0.04659228737939971,
+      0.0029189753081868687,
+      0.00018254445653530433
+    ]
+  },
+  "common_branches": {
+    "photon_symbol_residual": 8.881784197001252e-16,
+    "graviton_pole_residual": 2.6263690483467036e-14
+  },
+  "axis_fourier_decay": [
+    {
+      "mode_band": 16,
+      "smooth_max": 0.0003248091399427131,
+      "sharp_fold_max": 0.005747345324451767
+    },
+    {
+      "mode_band": 32,
+      "smooth_max": 1.61583473746821e-05,
+      "sharp_fold_max": 0.0014367903815923617
+    },
+    {
+      "mode_band": 64,
+      "smooth_max": 1.5904444119647495e-07,
+      "sharp_fold_max": 0.00035919789327099126
+    },
+    {
+      "mode_band": 128,
+      "smooth_max": 3.5771752715641066e-10,
+      "sharp_fold_max": 8.980266161647636e-05
+    },
+    {
+      "mode_band": 256,
+      "smooth_max": 8.301510394091015e-14,
+      "sharp_fold_max": 2.245403472839977e-05
+    }
+  ]
+}

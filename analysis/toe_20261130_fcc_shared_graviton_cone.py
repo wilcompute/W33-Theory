@@ -68,7 +68,7 @@ def edge_map_exact():
     return z,mapping
 
 
-def numerics():
+def numerics(hodge_at=hodge_symbol):
     z,transform = edge_map_exact()
     to_metric = sp.lambdify(z,transform,"numpy")
     eta0 = np.asarray(metric(sp.Rational(TIME_SQUARED)),dtype=float)
@@ -76,7 +76,7 @@ def numerics():
     def assemble(p,order):
         phase = np.exp(1j*p)
         map_edges = to_metric(*phase)
-        hodge = hodge_symbol(p[1:],order)
+        hodge = hodge_at(p[1:],order)
         center = np.exp(-.5j*p[1:])
         spatial = (center[:,None]*hodge*center.conj()[None,:]).real
         inverse = np.zeros((4,4))
