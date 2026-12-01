@@ -1,0 +1,110 @@
+[
+  {
+    "n": 6,
+    "compile_seconds": 0.0008269999525509775,
+    "execute_seconds": 0.006679299985989928,
+    "tensor_seconds": 0.0038911000010557473,
+    "overlap_error": 2.1677797545656835e-16,
+    "rows": [
+      {
+        "site": 0,
+        "norm": 0.33333333333333304,
+        "overlap_error": 2.172217384091364e-16
+      },
+      {
+        "site": 3,
+        "norm": 0.33333333333333304,
+        "overlap_error": 2.1677797545656835e-16
+      },
+      {
+        "site": 5,
+        "norm": 0.33333333333333315,
+        "overlap_error": 1.5265566588595902e-16
+      }
+    ],
+    "compiler_bytes": 2100,
+    "singlet": 5,
+    "adjoint": 16
+  },
+  {
+    "n": 9,
+    "compile_seconds": 0.0068085999810136855,
+    "execute_seconds": 0.003642000025138259,
+    "tensor_seconds": 0.031306899967603385,
+    "overlap_error": 2.830524433501838e-16,
+    "rows": [
+      {
+        "site": 0,
+        "norm": 0.33333333333333315,
+        "overlap_error": 6.455875440461582e-17
+      },
+      {
+        "site": 4,
+        "norm": 0.3333333333333332,
+        "overlap_error": 1.1821920941769322e-16
+      },
+      {
+        "site": 8,
+        "norm": 0.33333333333333337,
+        "overlap_error": 1.1114420827879992e-16
+      }
+    ],
+    "compiler_bytes": 33600,
+    "singlet": 42,
+    "adjoint": 168
+  },
+  {
+    "n": 12,
+    "compile_seconds": 0.08970050001516938,
+    "execute_seconds": 0.00281510001514107,
+    "tensor_seconds": 3.2205134000396356,
+    "overlap_error": 3.0813689532136643e-16,
+    "rows": [
+      {
+        "site": 0,
+        "norm": 0.3333333333333331,
+        "overlap_error": 9.739201700399851e-17
+      },
+      {
+        "site": 6,
+        "norm": 0.33333333333333326,
+        "overlap_error": 3.878959614448864e-17
+      },
+      {
+        "site": 11,
+        "norm": 0.33333333333333337,
+        "overlap_error": 7.850462293418876e-17
+      }
+    ],
+    "compiler_bytes": 566280,
+    "singlet": 462,
+    "adjoint": 2112
+  },
+  {
+    "n": 15,
+    "compile_seconds": 1.5113533000112511,
+    "execute_seconds": 0.01687099999981001,
+    "tensor_seconds": null,
+    "overlap_error": null,
+    "rows": [
+      {
+        "site": 0,
+        "norm": 0.33333333333333326,
+        "overlap_error": null
+      },
+      {
+        "site": 7,
+        "norm": 0.33333333333333337,
+        "overlap_error": null
+      },
+      {
+        "site": 14,
+        "norm": 0.33333333333333354,
+        "overlap_error": null
+      }
+    ],
+    "compiler_bytes": 10090080,
+    "singlet": 6006,
+    "adjoint": 30030
+  }
+]
