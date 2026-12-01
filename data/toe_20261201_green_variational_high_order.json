@@ -1,0 +1,84 @@
+{
+  "rows": [
+    {
+      "p": 0,
+      "dimension": 1,
+      "E2": -0.000021912488148509068,
+      "residual": 0
+    },
+    {
+      "p": 1,
+      "dimension": 9,
+      "E2": -0.00010851316837202362,
+      "residual": 1.734723475976807e-18
+    },
+    {
+      "p": 2,
+      "dimension": 41,
+      "E2": -0.00012985318147820196,
+      "residual": 1.734723475976807e-18
+    },
+    {
+      "p": 3,
+      "dimension": 129,
+      "E2": -0.00013713594372485568,
+      "residual": 3.469446951953614e-18
+    },
+    {
+      "p": 4,
+      "dimension": 321,
+      "E2": -0.0001413698890131822,
+      "residual": 2.168404344971009e-18
+    },
+    {
+      "p": 5,
+      "dimension": 681,
+      "E2": -0.0001437811671386498,
+      "residual": 5.204170427930421e-18
+    },
+    {
+      "p": 6,
+      "dimension": 1289,
+      "E2": -0.00014454742465633893,
+      "residual": 6.938893903907228e-18
+    },
+    {
+      "p": 7,
+      "dimension": 2241,
+      "E2": -0.00014487760990722088,
+      "residual": 1.214306433183765e-17
+    }
+  ],
+  "upper": [
+    {
+      "degree": 0,
+      "E2": -0.0003457610774192057
+    },
+    {
+      "degree": 5,
+      "dimension": 434,
+      "E2": -0.00016726399178531565,
+      "residual": 1.734723475976807e-18
+    },
+    {
+      "degree": 7,
+      "dimension": 1110,
+      "E2": -0.00015471658727790832,
+      "residual": 1.734723475976807e-18
+    },
+    {
+      "degree": 8,
+      "dimension": 1650,
+      "E2": -0.00015024923164337213,
+      "residual": 1.951563910473908e-18
+    },
+    {
+      "degree": 9,
+      "dimension": 2365,
+      "E2": -0.00014907814475112108,
+      "residual": 1.951563910473908e-18
+    }
+  ],
+  "width": 0.0000042005348439002005,
+  "scope": "Mesh-independent polynomial Ritz/flux bounds, independent divergence-free polynomial basis, exact moments in double precision; not interval arithmetic."
+}
