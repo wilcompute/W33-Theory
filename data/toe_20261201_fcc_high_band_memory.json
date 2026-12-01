@@ -1,0 +1,384 @@
+{
+  "status": "PASS",
+  "canonical_tensor_trace_polarizations": 2,
+  "high_threshold_phase": 0.07424621202458749,
+  "smooth_boundary_beta": 0.010606601717798213,
+  "positive_face_positions_in_units_of_edge": [
+    [
+      "1",
+      "1/2",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "1",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "1/2",
+      "1"
+    ],
+    [
+      "1/2",
+      "-1/2",
+      "0"
+    ],
+    [
+      "1/2",
+      "0",
+      "-1/2"
+    ],
+    [
+      "0",
+      "1/2",
+      "-1/2"
+    ]
+  ],
+  "grid_times": [
+    12,
+    48,
+    96
+  ],
+  "full_brillouin_grid_controls": [
+    {
+      "grid_side": 64,
+      "resolved_high_samples": 259679,
+      "rescaled_euclidean_values": [
+        0.01568116889063328,
+        0.0011204381190089807,
+        0.00029170674168960397
+      ]
+    },
+    {
+      "grid_side": 96,
+      "resolved_high_samples": 876911,
+      "rescaled_euclidean_values": [
+        0.01569084724828013,
+        0.0011182928687886212,
+        0.00028307910329505897
+      ]
+    },
+    {
+      "grid_side": 128,
+      "resolved_high_samples": 2075697,
+      "rescaled_euclidean_values": [
+        0.015692789687446487,
+        0.0011222761758306176,
+        0.0002879029475102064
+      ]
+    }
+  ],
+  "chain_times": [
+    12,
+    48,
+    96,
+    192,
+    384
+  ],
+  "positive_chain_controls": [
+    {
+      "order": 2,
+      "gauss_gap_over_threshold": 0.06598124048718534,
+      "gauss_over_grid": [
+        0.998037189104307,
+        0.6113264462353828,
+        0.09624909418266016,
+        0.0008337101330639182,
+        1.9167926291970152e-08
+      ],
+      "radau_over_grid": [
+        1.0368686469418886,
+        4.260831807625955,
+        16.416603160680022,
+        80.17303560115653,
+        585.3341067922383
+      ],
+      "radau_threshold_mass": 0.004726343434599031
+    },
+    {
+      "order": 4,
+      "gauss_gap_over_threshold": 0.02468751835640195,
+      "gauss_over_grid": [
+        0.9999999924110782,
+        0.9969947312415267,
+        0.8963446220998738,
+        0.3998010465792484,
+        0.025503377410043018
+      ],
+      "radau_over_grid": [
+        1.0000004336234936,
+        1.026075227937484,
+        1.6577071740820915,
+        7.149463645539859,
+        52.14547131963598
+      ],
+      "radau_threshold_mass": 0.0004210542139830587
+    },
+    {
+      "order": 8,
+      "gauss_gap_over_threshold": 0.010568676149917846,
+      "gauss_over_grid": [
+        0.9999999999999151,
+        0.9999999996673605,
+        0.9999930243040491,
+        0.9945336365334646,
+        0.7865646206601281
+      ],
+      "radau_over_grid": [
+        0.999999999999916,
+        1.000000005014061,
+        1.0000490574690124,
+        1.0258424110424726,
+        2.3249589685424463
+      ],
+      "radau_threshold_mass": 1.698929830534907e-05
+    },
+    {
+      "order": 16,
+      "gauss_gap_over_threshold": 0.005042268213919285,
+      "gauss_over_grid": [
+        0.9999999999999157,
+        1.0000000000000298,
+        1.000000000000017,
+        0.999999999982642,
+        0.999993124990876
+      ],
+      "radau_over_grid": [
+        0.999999999999916,
+        1.0000000000000293,
+        1.0000000000000164,
+        1.0000000001310811,
+        1.0000357495597176
+      ],
+      "radau_threshold_mass": 1.569128792778316e-07
+    }
+  ],
+  "simplex_source_threshold": {
+    "face_residues": [
+      {
+        "spatial_momentum": [
+          0.84,
+          0.42,
+          0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.16485802206500408,
+          0.17003379173020827
+        ]
+      },
+      {
+        "spatial_momentum": [
+          0.42,
+          0.84,
+          0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.16485801944401748,
+          0.16936239917961507
+        ]
+      },
+      {
+        "spatial_momentum": [
+          0.42,
+          0.42,
+          0.84
+        ],
+        "positive_residue_eigenvalues": [
+          0.16485801943663914,
+          0.16936239918505314
+        ]
+      },
+      {
+        "spatial_momentum": [
+          0.42,
+          -0.42,
+          0.0
+        ],
+        "positive_residue_eigenvalues": [
+          0.1821468387349447,
+          0.18516864381665163
+        ]
+      },
+      {
+        "spatial_momentum": [
+          0.42,
+          0.0,
+          -0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.18214683874498658,
+          0.18516864395706886
+        ]
+      },
+      {
+        "spatial_momentum": [
+          0.0,
+          0.42,
+          -0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.18129421489810732,
+          0.18486217241685304
+        ]
+      },
+      {
+        "spatial_momentum": [
+          -0.84,
+          -0.42,
+          -0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.17018635265326554,
+          0.17275512200932597
+        ]
+      },
+      {
+        "spatial_momentum": [
+          -0.42,
+          -0.84,
+          -0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.17018634886699763,
+          0.1734360448914029
+        ]
+      },
+      {
+        "spatial_momentum": [
+          -0.42,
+          -0.42,
+          -0.84
+        ],
+        "positive_residue_eigenvalues": [
+          0.17018634888200246,
+          0.1734360449029157
+        ]
+      },
+      {
+        "spatial_momentum": [
+          -0.42,
+          0.42,
+          0.0
+        ],
+        "positive_residue_eigenvalues": [
+          0.18030797295210754,
+          0.184693325823494
+        ]
+      },
+      {
+        "spatial_momentum": [
+          -0.42,
+          0.0,
+          0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.18030797296404133,
+          0.1846933258451455
+        ]
+      },
+      {
+        "spatial_momentum": [
+          0.0,
+          -0.42,
+          0.42
+        ],
+        "positive_residue_eigenvalues": [
+          0.18129421488104516,
+          0.1848621724139856
+        ]
+      }
+    ],
+    "prefactor_over_canonical_trace": 1.6736401268034231
+  },
+  "threshold_asymptotic": {
+    "edge_density_controls": [
+      {
+        "threshold_detuning": 0.004,
+        "smooth_density_over_leading": 0.7558210408372281,
+        "sharp_density_over_leading": 1.0001017062372999,
+        "tangent_zero_density_over_leading": 0.3643030503865448
+      },
+      {
+        "threshold_detuning": 0.002,
+        "smooth_density_over_leading": 0.903869135845492,
+        "sharp_density_over_leading": 1.0000501843493745,
+        "tangent_zero_density_over_leading": 0.5544378670518011
+      },
+      {
+        "threshold_detuning": 0.001,
+        "smooth_density_over_leading": 0.936672736060923,
+        "sharp_density_over_leading": 1.0000249250001387,
+        "tangent_zero_density_over_leading": 0.702640862368263
+      },
+      {
+        "threshold_detuning": 0.0005,
+        "smooth_density_over_leading": 0.9615325332119122,
+        "sharp_density_over_leading": 1.0000124207086276,
+        "tangent_zero_density_over_leading": 0.8200652879916998
+      },
+      {
+        "threshold_detuning": 0.00025,
+        "smooth_density_over_leading": 0.9787508226764202,
+        "sharp_density_over_leading": 1.0000061999067262,
+        "tangent_zero_density_over_leading": 0.8993443984032068
+      },
+      {
+        "threshold_detuning": 0.000125,
+        "smooth_density_over_leading": 0.9888185163708983,
+        "sharp_density_over_leading": 1.0000030973415002,
+        "tangent_zero_density_over_leading": 0.9464573869326856
+      },
+      {
+        "threshold_detuning": 6.25e-05,
+        "smooth_density_over_leading": 0.994262088856731,
+        "sharp_density_over_leading": 1.0000015480177886,
+        "tangent_zero_density_over_leading": 0.9723383864945682
+      },
+      {
+        "threshold_detuning": 3.125e-05,
+        "smooth_density_over_leading": 0.9970931569860909,
+        "sharp_density_over_leading": 1.0000007738456544,
+        "tangent_zero_density_over_leading": 0.9859342228569431
+      }
+    ],
+    "smooth_laplace_controls": [
+      {
+        "time": 8000,
+        "smooth_memory_over_leading": 1.1639218969766043
+      },
+      {
+        "time": 24000,
+        "smooth_memory_over_leading": 1.0855587550409322
+      },
+      {
+        "time": 72000,
+        "smooth_memory_over_leading": 1.0464310549593223
+      },
+      {
+        "time": 216000,
+        "smooth_memory_over_leading": 1.0259210782137937
+      }
+    ],
+    "threshold_resolvent_controls": [
+      {
+        "order": 12,
+        "local_inverse_moment_over_leading": 0.9310854594537609
+      },
+      {
+        "order": 24,
+        "local_inverse_moment_over_leading": 0.9615531711516127
+      },
+      {
+        "order": 48,
+        "local_inverse_moment_over_leading": 0.9798904029587039
+      },
+      {
+        "order": 96,
+        "local_inverse_moment_over_leading": 0.9897568198234836
+      }
+    ],
+    "smooth_memory_prefactor": 15.053380960948573,
+    "sharp_memory_prefactor": 4.867887954354507
+  }
+}
