@@ -1,0 +1,48 @@
+{
+  "identity_error": 3.552713678800501e-15,
+  "relaxation_error": 3.1086244689504383e-15,
+  "samples": [
+    {
+      "lambda": 0.1,
+      "coefficient": 0.3484848484848485,
+      "min3plus2": -2.9186868686868688,
+      "stationary2plus1plus2": -2.912878787878788,
+      "max4plus1": -2.7734848484848484
+    },
+    {
+      "lambda": 1,
+      "coefficient": 1.6666666666666667,
+      "min3plus2": -2.611111111111111,
+      "stationary2plus1plus2": -2.5833333333333335,
+      "max4plus1": -1.9166666666666665
+    },
+    {
+      "lambda": 4,
+      "coefficient": 2.488888888888889,
+      "min3plus2": -2.419259259259259,
+      "stationary2plus1plus2": -2.3777777777777778,
+      "max4plus1": -1.3822222222222222
+    }
+  ],
+  "weights_by_projector_overlap": [
+    12,
+    10,
+    5
+  ],
+  "beta0": {
+    "convention": "dg/dlnmu=-b0*g^3/(16pi^2)",
+    "pure": 44,
+    "pair_adjoint": 40,
+    "one_real_End27": 13,
+    "one_real_End27_three_Weyl27": 7,
+    "large_auxiliary_lift": -122
+  },
+  "invariant_degrees": [
+    2,
+    5,
+    6,
+    8,
+    9,
+    12
+  ]
+}
