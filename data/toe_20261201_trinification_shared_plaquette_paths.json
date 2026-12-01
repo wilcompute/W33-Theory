@@ -1,0 +1,111 @@
+{
+  "geometry": "theta graph with three paths of lengths 1,3,3; two adjacent squares share direct link",
+  "states": 387,
+  "sectorCounts": {
+    "vac": 13,
+    "mixed": 296,
+    "det": 78
+  },
+  "matrixCounts": {
+    "fluxSwitches": 360,
+    "loopAssisted": 300,
+    "cubic": 104,
+    "magneticNNZ": [
+      282,
+      282,
+      282,
+      282,
+      282,
+      282
+    ],
+    "hopNNZ": 888
+  },
+  "projectedPlaquetteCommutator": 14.747253353810718,
+  "rows": [
+    {
+      "U": 0.1,
+      "K": 0,
+      "J": 0.3,
+      "g": 0.3,
+      "E": -1.7452110172523974,
+      "res": 9.621142197119889e-11,
+      "electric": 0.03606725255912972,
+      "magnetic": 1.2065207140947913e-9,
+      "hopping": 0.20343079247997017,
+      "cubic": 8.403336589999354,
+      "matter": 0.27773749074516263,
+      "splitMatter": 0.006065519795650958
+    },
+    {
+      "U": 0.1,
+      "K": 0.3,
+      "J": 0.3,
+      "g": 0.3,
+      "E": -2.664565652559314,
+      "res": 9.433724052872576e-11,
+      "electric": 2.3666940081311427,
+      "magnetic": 3.873876926503006,
+      "hopping": 0.1306218437891459,
+      "cubic": 8.403263167018656,
+      "matter": 0.2736978426069358,
+      "splitMatter": 0.0035847386041586546
+    },
+    {
+      "U": 1,
+      "K": 0,
+      "J": 0.3,
+      "g": 0.3,
+      "E": -1.7308116291414548,
+      "res": 7.830893890978068e-11,
+      "electric": 0.007383090683126777,
+      "magnetic": 4.854243616080307e-11,
+      "hopping": 0.09533986079168746,
+      "cubic": 8.41008272425501,
+      "matter": 0.2711440185631429,
+      "splitMatter": 0.0015626572350363763
+    },
+    {
+      "U": 1,
+      "K": 0.3,
+      "J": 0.3,
+      "g": 0.3,
+      "E": -1.9364484241420576,
+      "res": 8.417851643950771e-11,
+      "electric": 0.20815240145514163,
+      "magnetic": 1.356937392568277,
+      "hopping": 0.09182470895825681,
+      "cubic": 8.409652051536625,
+      "matter": 0.2709744734405843,
+      "splitMatter": 0.0014847494853978283
+    },
+    {
+      "U": 4,
+      "K": 0,
+      "J": 0.3,
+      "g": 0.3,
+      "E": -1.722486124489968,
+      "res": 9.475748098194476e-11,
+      "electric": 0.0010679865010196684,
+      "magnetic": 1.0350400528645939e-54,
+      "hopping": 0.03633791040944187,
+      "cubic": 8.402412932643067,
+      "matter": 0.26828906080723525,
+      "splitMatter": 0.0002666086869719554
+    },
+    {
+      "U": 4,
+      "K": 0.3,
+      "J": 0.3,
+      "g": 0.3,
+      "E": -1.7736931225350436,
+      "res": 9.83040899272794e-11,
+      "electric": 0.013982973239544304,
+      "magnetic": 0.34297546753407876,
+      "hopping": 0.03623207182270996,
+      "cubic": 8.402388917270155,
+      "matter": 0.26828464049828404,
+      "splitMatter": 0.00026535765674033223
+    }
+  ],
+  "scope": "selected orthonormal Haar spin networks, at most one loop total, one fundamental string per split color factor, vacuum or three bosonic particles. Path-length electric Casimir; effective hopping along whole Wilson paths, not microscopic nearest-neighbor hopping on subdivided lattice. Exact projected matrix elements via fundamental Haar and 3x3=6+bar3; projected noncommutativity is truncation, not unprojected Wilson multiplication. No determinant split, fermion or protection dynamics."
+}
