@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "p": 0,
+      "dimension": 1,
+      "E2": -0.000021912488148509068,
+      "residual": 0
+    },
+    {
+      "p": 1,
+      "dimension": 9,
+      "E2": -0.00010851316837202362,
+      "residual": 1.734723475976807e-18
+    },
+    {
+      "p": 2,
+      "dimension": 41,
+      "E2": -0.00012985318147820196,
+      "residual": 1.734723475976807e-18
+    },
+    {
+      "p": 3,
+      "dimension": 129,
+      "E2": -0.00013713594372485568,
+      "residual": 3.469446951953614e-18
+    },
+    {
+      "p": 4,
+      "dimension": 321,
+      "E2": -0.0001413698890131822,
+      "residual": 2.168404344971009e-18
+    },
+    {
+      "p": 5,
+      "dimension": 681,
+      "E2": -0.0001437811671386498,
+      "residual": 5.204170427930421e-18
+    }
+  ],
+  "upper": [
+    {
+      "degree": 0,
+      "E2": -0.0003457610774192057
+    },
+    {
+      "degree": 2,
+      "rank": 15,
+      "E2": -0.0003340685501891559
+    },
+    {
+      "degree": 3,
+      "rank": 51,
+      "E2": -0.0002708858506899221
+    },
+    {
+      "degree": 4,
+      "rank": 121,
+      "E2": -0.0002450897884524684
+    },
+    {
+      "degree": 5,
+      "rank": 241,
+      "E2": -0.0001835431698678101
+    }
+  ],
+  "previous": [
+    -0.00010851316837202358,
+    -0.00010828059005908486,
+    -0.00011376598554455366,
+    -0.00009822642024852525
+  ],
+  "scope": "Mesh-independent centered orthant bubble Ritz spaces and polynomial divergence-constrained flux dual bounds for same cross-polytope source. Exact polynomial moments evaluated in double precision, not rigorous interval arithmetic. This brackets continuum classical second-order coefficient, not exact curved Green function."
+}
