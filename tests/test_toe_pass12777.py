@@ -34,3 +34,8 @@ def test_protocol_full_model():
     f2, f4, b4 = P
     assert f2["max_Pb"] > 0.8 and f2["max_Pb"] > f4["max_Pb"] > b4["max_Pb"]
     assert f2["two_qutrit_gates"] < 3e5 and f2["eps_for_half"] < 1e-5
+
+
+def test_width3_potts_complete():
+    P = L("explore_pass12775_potts.json")
+    assert abs(P["3x5"]["gstar_over_J"] - 2.629) < 0.01 and P["3x5"]["steepness"] < 0.345

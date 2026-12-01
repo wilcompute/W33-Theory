@@ -37,7 +37,7 @@ Each untwisted check gives every site a Z_3 charge Q_k(i) = c_i b_k(i), and a mo
 The untwisted code conserves baryon number exactly on everything it allows. The protection comes from the three colour-sign checks: drop one and the 3-field Q-bar Q-bar d^c becomes allowed, along with the dimension-6 proton-decay operators u^c u^c d^c e^c and Q Q u^c e^c. The check charges are not mod-3 linear in (6Y, 2T3, colour Cartans, 3B, L, field count), so this is not an ordinary field symmetry. It acts on gauge-neutral operators exactly as Delta B = 0.
 
 ## 3. Potts
-The 3x5 run (Pass 12775 job, 1.4e7 states) was still running when this round was committed. The width-3 conclusion of Pass 12776 is unchanged.
+Width-3 series, with 3x5 now complete (1.4e7 states, 5.4 h): g*/J = 2.559 (3x3), 2.614 (3x4), 2.629 (3x5); steepness 0.369, 0.353, 0.340. The crossover converges to about 2.63-2.65 J and the steepness keeps falling, so there is still no first-order sharpening at V = 15 (correlation length > 5 sites if the transition is first-order). Deconfinement thresholds should use g*/J ~ 2.65; the local 8+6 code (R = 6.04) is unaffected.
 
 ## 4. Phase-field transfer protocol on the full model (`explore_pass12777_protocol.py`)
 Full 531441-state Trotter evolution from the product state |f_a>, with fields lambda = -0.02 x [link = 0] on links 4, 1, 7 and -0.04 on link 10, over the window t <= 1900:

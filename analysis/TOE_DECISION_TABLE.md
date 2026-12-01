@@ -270,3 +270,4 @@
 | Consistent couplings (12777) | C_J must be the class sum (reps differ by stabilizers): R = C_m/C_J = Golay 16 (= 2^(d-1)), Shor 36 / 0.44 (orientation), balanced 15-qutrit SM 0.98 (NOT deconfined), local 8+6 SM 6.04 (deconfined, exact for g/Delta < 0.23); original SM code never reaches the band (exact max 0.37) |
 | Exact baryon protection (12777) | all 3^15 operators: untwisted code allows 1107 gauge-neutral operators, Delta B = 0 for every one; any colour twist allows 746 with Delta B != 0 (smallest Q-bar Q-bar d^c): colour-sign checks = exact baryon protection |
 | Transfer protocol, full model (12777) | 4 single-qutrit fields: max P_b 0.851 at dt = 0.2 (2.8e5 two-qutrit gates) vs bare 0.50; dt = 0.4 detunes (0.58); needs 2.5e-6 error per gate: not near-term |
+| Potts 3x5 (12777) | g*/J = 2.629, steepness 0.340: width-3 series 2.559/2.614/2.629 converges ~2.65, steepness falls 0.369 -> 0.340: no first-order sharpening to V = 15 |
