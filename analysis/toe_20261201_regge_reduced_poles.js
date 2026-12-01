@@ -18,5 +18,5 @@ function reduced(p,w){
  return {G,Gi,K:inv(G),body:Math.max(...A[14].map(Math.abs),...D[14].map(Math.abs))}
 }
 let rows=[];for(let p of [.1,.25,.5,1,2]){let exact=2*Math.asinh(Math.sin(p/2)),probe=2*Math.acosh(2-Math.cos(p/2));let samples=[.7,.9,.99,1.01,1.1,1.3].map(t=>({omega:exact*t,...reduced(p,exact*t)}));let near=[-1e-4,1e-4].map(d=>({omega:exact+d,...reduced(p,exact+d)}));rows.push({p,exact_candidate:exact,previous_probe:probe,samples,near})}
-return {rows}}
+let checks=[];for(let p of [.12,.37,.83,1.37,2.45])for(let w of [.07,.21,.59,1.12,1.73]){let a=reduced(p,w),v=(Math.cos(p)+Math.cosh(w)-2)/2,err=Math.max(...a.K.flatMap((r,i)=>r.map((x,j)=>Math.abs(x-(i===j?v:0)))));ok(err<1e-8,"inverse response identity "+err);checks.push({p,w,analytic:v,error:err})}return {rows,checks,max_identity_error:Math.max(...checks.map(x=>x.error)),identity:"K_TT=(cos(p)+cosh(omega)-2)/2 I2" }}
 console.log(JSON.stringify(run(),null,2));
