@@ -1,0 +1,95 @@
+{
+ "multi_output": {
+  "rows": {
+   "generation-coupled (8 rows)": {
+    "undetected_w3": 180,
+    "logical_w3": 180,
+    "per_output_w3": [
+     80,
+     80,
+     80
+    ],
+    "eps_out_any": 22.5,
+    "eps_out_per_output": 7.5
+   },
+   "direct sum (12 rows)": {
+    "undetected_w3": 150,
+    "logical_w3": 150,
+    "per_output_w3": [
+     50,
+     50,
+     50
+    ],
+    "eps_out_any": 18.75,
+    "eps_out_per_output": 6.25
+   }
+  },
+  "single_SM_code": 6.25,
+  "verdict": "the direct sum reproduces 3 x 6.25 eps^3 (per output 6.25); the generation-coupled code trades fewer stabilizers for more weight-3 logical patterns -- the per-output error constant above says whether family coupling helps distillation"
+ },
+ "nusmeft_map": {
+  "rows": [
+   {
+    "code_operator": "L L e^c nu^c",
+    "count": 1,
+    "nuSMEFT": "(L N) eps (L e) = O_LNLe"
+   },
+   {
+    "code_operator": "~L ~L ~e^c ~nu^c",
+    "count": 1,
+    "nuSMEFT": "O_LNLe (h.c.)"
+   },
+   {
+    "code_operator": "L Q d^c nu^c",
+    "count": 3,
+    "nuSMEFT": "(L N) eps (Q d) = O_LNQd and (L d) eps (Q N) = O_LdQN (same fields)"
+   },
+   {
+    "code_operator": "~L ~Q ~d^c ~nu^c",
+    "count": 3,
+    "nuSMEFT": "O_LNQd / O_LdQN (h.c.)"
+   },
+   {
+    "code_operator": "Q u^c ~L ~nu^c",
+    "count": 3,
+    "nuSMEFT": "(Q u)(N L) = O_QuNL (conjugate)"
+   },
+   {
+    "code_operator": "L nu^c ~Q ~u^c",
+    "count": 3,
+    "nuSMEFT": "(Q u)(N L) = O_QuNL"
+   }
+  ],
+  "verdict": "every gauge-invariant minimal logical error of the SM code has the field content of a dimension-6 nuSMEFT scalar four-fermion operator with N: O_LNLe, O_LNQd/O_LdQN, O_QuNL -- the code 'knows' exactly the scalar N-operators, and nothing with B violation"
+ },
+ "equaliser_vs_coding": {
+  "encoder_fJ_per_bit": 0.8125,
+  "decoder_fJ_per_bit": 3.1875,
+  "codec_fJ_per_bit": 4.0,
+  "dfe_fJ_per_bit_per_tap": [
+   83.0,
+   250.0
+  ],
+  "ratio": [
+   20.75,
+   62.5
+  ],
+  "rate_cost": 0.36907024642854247,
+  "verdict": "the 4b/4s codec costs ~4 fJ/bit (assumed 0.5 fJ per cell toggle) vs 83-250 fJ/bit for one DFE tap: ~20-60x less energy, paid for with a 37% rate cost vs uncoded PAM3 (1 vs 1.585 b/sym) -- coding wins where the link is energy-limited and short (die-to-die), equalisation where it is bandwidth-limited and lossy"
+ },
+ "flavour_filters": {
+  "summary": {
+   "chains": 144,
+   "noncommuting": 108,
+   "pairs": 20736,
+   "CKM_tests": 8100,
+   "CKM_pass": 0,
+   "sectors": [
+    "up",
+    "down",
+    "lepton"
+   ]
+  },
+  "verdict": "the other track's ordered qutrit flavour filters are 144 non-commuting projector chains tested against mass ratios and CKM (0/8100 CKM tests pass); they carry no Z3 charge vector or stabilizer pattern, so they cannot be mapped onto the family-weighted rows -- the generation-coupled code stands on the Z3 family charge alone"
+ }
+}

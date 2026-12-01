@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12764)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12765)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -206,3 +206,8 @@
 | Generation-coupled code (12764) | universal + Z3-family-weighted rows: triorthogonal [[45,3,3]]₃ with 8 stabilizers (direct sum needs 12; universal-only d = 2) |
 | Link BER (12764) | plain slicer: no-jump cuts PAM3 SER up to ~700× (α 0.3); ideal DFE removes the difference |
 | Essay doc (12764) | https://claude.ai/artifact/6mwPFiU9qR5Z66QQt4jV9x (private until shared) |
+| Multi-output distillation (12765) | generation-coupled [[45,3,3]]: 7.50 ε³ per output (8 checks) vs direct sum 6.25 ε³ (12 checks); coupled errors correlated |
+| νSMEFT map (12765) | SM-code gauge-invariant minimal logical errors = field contents of O_LNLe, O_LNQd/O_LdQN, O_QuNL (scalar N-operators); no B violation |
+| Coding vs DFE energy (12765) | no-jump codec ~4 fJ/bit vs 1-tap DFE 83–250 fJ/bit (~20–60×), at 37% rate cost |
+| Falsifier doc (12765) | https://claude.ai/artifact/P45aDEpjJDgTxdmt9F59LC (private until shared) |
+| Other-track flavour filters (12765) | 144 projector chains, 0/8100 CKM pass; no Z3 stabilizer structure to map |
