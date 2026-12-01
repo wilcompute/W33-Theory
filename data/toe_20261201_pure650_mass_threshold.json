@@ -1,0 +1,79 @@
+{
+  "weightGroups": 343,
+  "dimension": 650,
+  "portalMassCoefficientHistogram": {
+    "0.000000000": 52,
+    "-0.000000000": 23,
+    "0.058984125": 1,
+    "0.166666667": 3,
+    "0.565741454": 24,
+    "1.000000000": 182,
+    "1.255830690": 1,
+    "1.767591879": 24,
+    "1.500000000": 60,
+    "0.109611797": 40,
+    "1.140388203": 40,
+    "0.500000000": 190,
+    "0.666666667": 10
+  },
+  "dynkinIndex": [
+    150,
+    150,
+    149.99999999999966
+  ],
+  "rows": [
+    {
+      "l": 0.1,
+      "logWeightedIndex": [
+        10.024401706910961,
+        10.024401706910961,
+        10.02440170691094
+      ],
+      "deltaAlphaInverse": [
+        -0.1329527569328094,
+        -0.1329527569328094,
+        -0.13295275693280909
+      ]
+    },
+    {
+      "l": 1,
+      "logWeightedIndex": [
+        73.33646032293233,
+        73.3364603229324,
+        73.33646032293265
+      ],
+      "deltaAlphaInverse": [
+        -0.972655014104778,
+        -0.9726550141047788,
+        -0.9726550141047823
+      ]
+    },
+    {
+      "l": 4,
+      "logWeightedIndex": [
+        174.99458411717777,
+        174.9945841171777,
+        174.99458411717742
+      ],
+      "deltaAlphaInverse": [
+        -2.3209377563799434,
+        -2.3209377563799425,
+        -2.320937756379939
+      ]
+    },
+    {
+      "l": 10,
+      "logWeightedIndex": [
+        267.0429351600768,
+        267.042935160077,
+        267.0429351600767
+      ],
+      "deltaAlphaInverse": [
+        -3.541766929041227,
+        -3.5417669290412293,
+        -3.5417669290412253
+      ]
+    }
+  ],
+  "scope": "pure 650 Gaussian heavy block at fixed singlet pair, no light-heavy kinetic mixing or full broken gauge multiplet threshold. Mass-squared convention 1+lambda*z; shift alpha_low^-1-alpha_high^-1 at mu=1 from real scalar alone. Root generator signs removable by diagonal rephasing within each nonzero root weight block."
+}
