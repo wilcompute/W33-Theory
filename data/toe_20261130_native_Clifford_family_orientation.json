@@ -1,0 +1,29 @@
+{
+  "cliff": {
+    "order": 216,
+    "seed_overlap_counts": {
+      "0": 36,
+      "1": 162,
+      "3": 18
+    },
+    "heavy_angle_max": [
+      0.0009856179340220386,
+      0.005391631403344407,
+      0.016536110109420642,
+      0.06300937825824901
+    ],
+    "aligned_CKM_offblock_bound": 0.006377206111066916,
+    "nonaligned_Vtb_bound": 0.5825454959966908,
+    "aligned_PMNS_atmospheric_bound": 0.006354272115318186,
+    "PMNS_unaligned_total_heavy_offblock_lower": 0.5898817023754811,
+    "PMNS_observed_total_heavy_offblock_range": [
+      0.44646949999999996,
+      0.5949102
+    ]
+  },
+  "polar_filter": {
+    "theta": 0.251677666819774,
+    "cos2theta": 0.875968992248062,
+    "scope": "unitary polar factor of two filters with overlap squared1/3, powers dense on this real two-plane; not a selected physical Wilson holonomy"
+  }
+}
