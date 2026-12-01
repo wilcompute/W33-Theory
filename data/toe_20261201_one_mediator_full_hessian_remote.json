@@ -1,0 +1,50 @@
+{
+  "tadpoles": [
+    -0.7583333333333335,
+    -0.7583333333333329,
+    1.5666666666666667,
+    0.20000000000000107,
+    0.19999999999999973
+  ],
+  "stationarity": 4.4637317160255706e-15,
+  "gradient_check": 1.3068288673423467e-08,
+  "gauge_rank": 66,
+  "rows": [
+    {
+      "stiffness": 1,
+      "positive": 120,
+      "negative": 0,
+      "min": 0.3333333337246267,
+      "max": 233.74421333862273,
+      "gauge_null_residual": 4.181130996983029e-10,
+      "symmetry_residual": 8.554266628379992e-09
+    },
+    {
+      "stiffness": 10,
+      "positive": 120,
+      "negative": 0,
+      "min": 0.333333337324579,
+      "max": 2393.734409065152,
+      "gauge_null_residual": 3.99140462062277e-09,
+      "symmetry_residual": 8.547607421860448e-08
+    },
+    {
+      "stiffness": 100,
+      "positive": 120,
+      "negative": 0,
+      "min": 0.33333337332365365,
+      "max": 23993.733439715055,
+      "gauge_null_residual": 3.999204671748327e-08,
+      "symmetry_residual": 8.548022378818132e-07
+    },
+    {
+      "stiffness": 1000,
+      "positive": 120,
+      "negative": 0,
+      "min": 0.3333337332977486,
+      "max": 239993.7333332608,
+      "gauge_null_residual": 3.999984718789013e-07,
+      "symmetry_residual": 8.548755431547761e-06
+    }
+  ]
+}
