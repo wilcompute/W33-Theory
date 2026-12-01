@@ -1,0 +1,1014 @@
+{
+  "controls": [
+    {
+      "kind": "simplex_boundary",
+      "d": 1,
+      "f": [
+        3,
+        3
+      ],
+      "t2": 12,
+      "t4": 36,
+      "t6": 108,
+      "coface": 12
+    },
+    {
+      "kind": "cross_polytope_boundary",
+      "d": 1,
+      "f": [
+        4,
+        4
+      ],
+      "t2": 16,
+      "t4": 48,
+      "t6": 160,
+      "coface": 16
+    },
+    {
+      "kind": "simplex_boundary",
+      "d": 2,
+      "f": [
+        4,
+        6,
+        4
+      ],
+      "t2": 48,
+      "t4": 192,
+      "t6": 768,
+      "coface": 60
+    },
+    {
+      "kind": "cross_polytope_boundary",
+      "d": 2,
+      "f": [
+        6,
+        12,
+        8
+      ],
+      "t2": 96,
+      "t4": 432,
+      "t6": 2112,
+      "coface": 144
+    },
+    {
+      "kind": "simplex_boundary",
+      "d": 3,
+      "f": [
+        5,
+        10,
+        10,
+        5
+      ],
+      "t2": 140,
+      "t4": 700,
+      "t6": 3500,
+      "coface": 210
+    },
+    {
+      "kind": "cross_polytope_boundary",
+      "d": 3,
+      "f": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "t2": 416,
+      "t4": 2464,
+      "t6": 15680,
+      "coface": 800
+    },
+    {
+      "kind": "simplex_boundary",
+      "d": 4,
+      "f": [
+        6,
+        15,
+        20,
+        15,
+        6
+      ],
+      "t2": 360,
+      "t4": 2160,
+      "t6": 12960,
+      "coface": 630
+    },
+    {
+      "kind": "cross_polytope_boundary",
+      "d": 4,
+      "f": [
+        10,
+        40,
+        80,
+        80,
+        32
+      ],
+      "t2": 1600,
+      "t4": 11680,
+      "t6": 90880,
+      "coface": 3680
+    },
+    {
+      "kind": "simplex_boundary",
+      "d": 5,
+      "f": [
+        7,
+        21,
+        35,
+        35,
+        21,
+        7
+      ],
+      "t2": 868,
+      "t4": 6076,
+      "t6": 42532,
+      "coface": 1736
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        12,
+        3
+      ],
+      "t2": 152,
+      "t4": 776,
+      "t6": 4184,
+      "coface": 252
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        15,
+        8,
+        1
+      ],
+      "t2": 116,
+      "t4": 584,
+      "t6": 3152,
+      "coface": 202
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 2,
+      "f": [
+        5,
+        6,
+        2
+      ],
+      "t2": 36,
+      "t4": 124,
+      "t6": 468,
+      "coface": 38
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 2,
+      "f": [
+        5,
+        8,
+        3
+      ],
+      "t2": 50,
+      "t4": 198,
+      "t6": 842,
+      "coface": 65
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        13,
+        11,
+        2
+      ],
+      "t2": 134,
+      "t4": 666,
+      "t6": 3506,
+      "coface": 217
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        11,
+        3
+      ],
+      "t2": 146,
+      "t4": 742,
+      "t6": 3974,
+      "coface": 241
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        13,
+        9,
+        2
+      ],
+      "t2": 122,
+      "t4": 582,
+      "t6": 2954,
+      "coface": 187
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        15,
+        13,
+        3
+      ],
+      "t2": 162,
+      "t4": 850,
+      "t6": 4710,
+      "coface": 281
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 2,
+      "f": [
+        5,
+        7,
+        3
+      ],
+      "t2": 46,
+      "t4": 174,
+      "t6": 718,
+      "coface": 55
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        13,
+        12,
+        3
+      ],
+      "t2": 148,
+      "t4": 740,
+      "t6": 3892,
+      "coface": 236
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        5,
+        9,
+        7,
+        2
+      ],
+      "t2": 94,
+      "t4": 422,
+      "t6": 1966,
+      "coface": 127
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        15,
+        13,
+        3
+      ],
+      "t2": 162,
+      "t4": 834,
+      "t6": 4542,
+      "coface": 273
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        12,
+        9,
+        2
+      ],
+      "t2": 118,
+      "t4": 570,
+      "t6": 2986,
+      "coface": 183
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        15,
+        15,
+        4
+      ],
+      "t2": 182,
+      "t4": 970,
+      "t6": 5414,
+      "coface": 317
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        8,
+        2
+      ],
+      "t2": 108,
+      "t4": 496,
+      "t6": 2424,
+      "coface": 154
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 2,
+      "f": [
+        3,
+        3,
+        1
+      ],
+      "t2": 18,
+      "t4": 54,
+      "t6": 162,
+      "coface": 15
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        8,
+        2
+      ],
+      "t2": 108,
+      "t4": 488,
+      "t6": 2352,
+      "coface": 150
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        13,
+        11,
+        3
+      ],
+      "t2": 142,
+      "t4": 698,
+      "t6": 3634,
+      "coface": 221
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        8,
+        2
+      ],
+      "t2": 108,
+      "t4": 504,
+      "t6": 2544,
+      "coface": 158
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        10,
+        6,
+        1
+      ],
+      "t2": 84,
+      "t4": 368,
+      "t6": 1752,
+      "coface": 116
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        12,
+        9,
+        2
+      ],
+      "t2": 118,
+      "t4": 558,
+      "t6": 2806,
+      "coface": 177
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 2,
+      "f": [
+        6,
+        10,
+        4
+      ],
+      "t2": 64,
+      "t4": 260,
+      "t6": 1156,
+      "coface": 86
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        5,
+        8,
+        5,
+        1
+      ],
+      "t2": 70,
+      "t4": 294,
+      "t6": 1294,
+      "coface": 89
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        12,
+        2
+      ],
+      "t2": 144,
+      "t4": 736,
+      "t6": 3972,
+      "coface": 244
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        10,
+        2
+      ],
+      "t2": 132,
+      "t4": 652,
+      "t6": 3420,
+      "coface": 214
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        15,
+        11,
+        2
+      ],
+      "t2": 142,
+      "t4": 726,
+      "t6": 3946,
+      "coface": 243
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        7,
+        1
+      ],
+      "t2": 94,
+      "t4": 426,
+      "t6": 2074,
+      "coface": 137
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        6,
+        1
+      ],
+      "t2": 88,
+      "t4": 388,
+      "t6": 1828,
+      "coface": 124
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 2,
+      "f": [
+        6,
+        6,
+        2
+      ],
+      "t2": 36,
+      "t4": 108,
+      "t6": 324,
+      "coface": 30
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        14,
+        4
+      ],
+      "t2": 172,
+      "t4": 896,
+      "t6": 4900,
+      "coface": 288
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        13,
+        11,
+        3
+      ],
+      "t2": 142,
+      "t4": 698,
+      "t6": 3634,
+      "coface": 221
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        13,
+        4
+      ],
+      "t2": 166,
+      "t4": 850,
+      "t6": 4594,
+      "coface": 271
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        8,
+        2
+      ],
+      "t2": 108,
+      "t4": 488,
+      "t6": 2352,
+      "coface": 150
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        5,
+        10,
+        6,
+        1
+      ],
+      "t2": 84,
+      "t4": 380,
+      "t6": 1788,
+      "coface": 122
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        12,
+        3
+      ],
+      "t2": 152,
+      "t4": 772,
+      "t6": 4148,
+      "coface": 250
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        12,
+        3
+      ],
+      "t2": 152,
+      "t4": 772,
+      "t6": 4148,
+      "coface": 250
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        8,
+        2
+      ],
+      "t2": 108,
+      "t4": 504,
+      "t6": 2544,
+      "coface": 158
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        10,
+        2
+      ],
+      "t2": 132,
+      "t4": 652,
+      "t6": 3420,
+      "coface": 214
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        4,
+        6,
+        4,
+        1
+      ],
+      "t2": 56,
+      "t4": 224,
+      "t6": 896,
+      "coface": 64
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        13,
+        10,
+        2
+      ],
+      "t2": 128,
+      "t4": 628,
+      "t6": 3272,
+      "coface": 204
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        12,
+        3
+      ],
+      "t2": 152,
+      "t4": 768,
+      "t6": 4100,
+      "coface": 248
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        5,
+        8,
+        5,
+        1
+      ],
+      "t2": 70,
+      "t4": 294,
+      "t6": 1294,
+      "coface": 89
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        12,
+        8,
+        1
+      ],
+      "t2": 104,
+      "t4": 480,
+      "t6": 2372,
+      "coface": 156
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        12,
+        10,
+        3
+      ],
+      "t2": 132,
+      "t4": 632,
+      "t6": 3216,
+      "coface": 196
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        4,
+        6,
+        4,
+        1
+      ],
+      "t2": 56,
+      "t4": 224,
+      "t6": 896,
+      "coface": 64
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        10,
+        2
+      ],
+      "t2": 132,
+      "t4": 652,
+      "t6": 3420,
+      "coface": 214
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        12,
+        3
+      ],
+      "t2": 152,
+      "t4": 780,
+      "t6": 4244,
+      "coface": 254
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        10,
+        2
+      ],
+      "t2": 132,
+      "t4": 664,
+      "t6": 3552,
+      "coface": 220
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        12,
+        10,
+        2
+      ],
+      "t2": 124,
+      "t4": 608,
+      "t6": 3148,
+      "coface": 196
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        13,
+        4
+      ],
+      "t2": 166,
+      "t4": 858,
+      "t6": 4690,
+      "coface": 275
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        9,
+        5,
+        1
+      ],
+      "t2": 74,
+      "t4": 302,
+      "t6": 1310,
+      "coface": 91
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        10,
+        6,
+        1
+      ],
+      "t2": 84,
+      "t4": 360,
+      "t6": 1656,
+      "coface": 112
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        12,
+        10,
+        2
+      ],
+      "t2": 124,
+      "t4": 596,
+      "t6": 3040,
+      "coface": 190
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        9,
+        5,
+        1
+      ],
+      "t2": 74,
+      "t4": 302,
+      "t6": 1310,
+      "coface": 91
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        14,
+        13,
+        4
+      ],
+      "t2": 166,
+      "t4": 850,
+      "t6": 4594,
+      "coface": 271
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        8,
+        2
+      ],
+      "t2": 108,
+      "t4": 488,
+      "t6": 2352,
+      "coface": 150
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        5,
+        8,
+        5,
+        1
+      ],
+      "t2": 70,
+      "t4": 294,
+      "t6": 1294,
+      "coface": 89
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        11,
+        7,
+        1
+      ],
+      "t2": 94,
+      "t4": 434,
+      "t6": 2194,
+      "coface": 141
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        13,
+        11,
+        3
+      ],
+      "t2": 142,
+      "t4": 698,
+      "t6": 3634,
+      "coface": 221
+    },
+    {
+      "kind": "arbitrary_complex",
+      "d": 3,
+      "f": [
+        6,
+        9,
+        5,
+        1
+      ],
+      "t2": 74,
+      "t4": 302,
+      "t6": 1310,
+      "coface": 91
+    }
+  ],
+  "volumes": [
+    {
+      "T": 14,
+      "minTrace4": 2164,
+      "strictCompetitors": 2,
+      "sufficientMass": 24.048561980570344,
+      "ties": 1
+    },
+    {
+      "T": 15,
+      "minTrace4": 2316,
+      "strictCompetitors": 4,
+      "sufficientMass": 30.393255830858266,
+      "ties": 1
+    },
+    {
+      "T": 16,
+      "minTrace4": 2464,
+      "strictCompetitors": 7,
+      "sufficientMass": 18.25285365817265,
+      "ties": 1
+    },
+    {
+      "T": 17,
+      "minTrace4": 2668,
+      "strictCompetitors": 7,
+      "sufficientMass": 27.043175355962425,
+      "ties": 1
+    },
+    {
+      "T": 18,
+      "minTrace4": 2868,
+      "strictCompetitors": 4,
+      "sufficientMass": 34.63740752423599,
+      "ties": 2
+    },
+    {
+      "T": 19,
+      "minTrace4": 3064,
+      "strictCompetitors": 3,
+      "sufficientMass": 36.16282621698697,
+      "ties": 2
+    },
+    {
+      "T": 20,
+      "minTrace4": 3256,
+      "strictCompetitors": 3,
+      "sufficientMass": 26.612966764342527,
+      "ties": 1
+    }
+  ],
+  "scope": "Exact integer trace identity on arbitrary simplicial complexes. For massive graded Hodge-Dirac negative energy (or half spectral trace), E=-N m/2-Tr D²/(4m)+Tr D⁴/(16m³)-R, 0<=R<=Tr D⁶/(32m^5), by Taylor remainder. At fixed f-vector, a strict minimum of sum squared upward coface counts wins for sufficiently large mass; ties not settled. Dimension and continuum physics not derived."
+}

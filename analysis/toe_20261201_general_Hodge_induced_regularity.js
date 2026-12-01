@@ -1,0 +1,13 @@
+const D=require('../data/toe_20261201_dirac_kahler_induced_geometry.json');
+function run(D){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,v)=>s+v,0),ok=(v,m)=>{if(!v)throw Error(m)},comb=(a,k)=>k===0?[[]]:a.length<k?[]:comb(a.slice(1),k-1).map(x=>[a[0],...x]).concat(comb(a.slice(1),k)),key=a=>a.slice().sort((a,b)=>a-b).join(","),dot=(a,b)=>sum(a.map((v,i)=>v*b[i]));
+function calc(facets){let n=1+Math.max(...facets.flat()),d=Math.max(...facets.map(a=>a.length))-1,C=I(d+1).map(k=>comb(I(n),k+1).filter(f=>facets.some(t=>f.every(v=>t.includes(v))))),B=C.slice(1).map((A,k)=>C[k].map(f=>A.map(t=>{for(let j=0;j<t.length;j++)if(key(t.filter((_,i)=>i!==j))===key(f))return (-1)**j;return 0})));
+let t2=0,t4=0,t6=0,coface=0;
+for(let k=0;k<=d;k++){let L=C[k].map((_,i)=>C[k].map((_,j)=>(k?dot(B[k-1].map(r=>r[i]),B[k-1].map(r=>r[j])):0)+(k<d?dot(B[k][i],B[k][j]):0)));
+t2+=sum(L.map((r,i)=>r[i]));t4+=sum(L.flatMap(r=>r.map(v=>v*v)));t6+=sum(L.flatMap((r,i)=>r.map((v,j)=>v? v*dot(L[i],L[j]):0)));if(k<d)coface+=sum(B[k].map(r=>sum(r.map(Math.abs))**2))}
+let f=C.map(a=>a.length),pred=2*coface+2*sum(f.map((v,k)=>k*(k+1)*v));ok(t4===pred,"trace identity");ok(t2===2*sum(f.map((v,k)=>k?(k+1)*v:0)),"trace2");return {d,f,t2,t4,t6,coface}}
+let controls=[];for(let d=1;d<=5;d++){controls.push({kind:"simplex_boundary",...calc(comb(I(d+2),d+1))});if(d<=4){let facets=I(2**(d+1)).map(b=>I(d+1).map(i=>2*i+((b>>i)&1)));controls.push({kind:"cross_polytope_boundary",...calc(facets)})}}
+let seed=12776;for(let k=0;k<60;k++){let facets=[];for(let a of comb(I(6),3).concat(comb(I(6),4))){seed=(Math.imul(seed,1664525)+1013904223)>>>0;if(seed%7===0)facets.push(a)}if(!facets.length)facets=[[0,1]];controls.push({kind:"arbitrary_complex",...calc(facets)})}
+let rows=D.rows.map(s=>({...calc(s.facets),T:s.T,regularity:s.regularity,facets:s.facets}));let volumes=[];for(let T of [...new Set(rows.map(s=>s.T))].sort((a,b)=>a-b)){let a=rows.filter(r=>r.T===T),target=a.slice().sort((a,b)=>a.t4-b.t4||b.t6-a.t6)[0],others=a.filter(r=>r.t4>target.t4);volumes.push({T,minTrace4:target.t4,strictCompetitors:others.length,sufficientMass:Math.sqrt(Math.max(0,...others.map(r=>r.t6/(2*(r.t4-target.t4))))),ties:a.length-others.length})}
+return {controls,volumes,scope:"Exact integer trace identity on arbitrary simplicial complexes. For massive graded Hodge-Dirac negative energy (or half spectral trace), E=-N m/2-Tr D²/(4m)+Tr D⁴/(16m³)-R, 0<=R<=Tr D⁶/(32m^5), by Taylor remainder. At fixed f-vector, a strict minimum of sum squared upward coface counts wins for sufficiently large mass; ties not settled. Dimension and continuum physics not derived."}}
+console.log(JSON.stringify(run(D),null,2));
