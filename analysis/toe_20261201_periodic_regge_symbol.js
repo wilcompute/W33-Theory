@@ -11,6 +11,15 @@ function symbol(k){let re=I(15).map(()=>I(15).map(()=>0)),im=I(15).map(()=>I(15)
 let full=[...re.map((r,i)=>[...r,...im[i].map(x=>-x)]),...re.map((r,i)=>[...im[i],...r])],ev=eig(full).filter((_,i)=>i%2===0);let h1=I(15).map(i=>{let e=bits(i+1),v=(e[0]-e[1])/Math.sqrt(2),t=dot(k,e)/2;return [v*Math.cos(t),v*Math.sin(t)]}),h2=I(15).map(i=>{let e=bits(i+1),v=Math.sqrt(2)*e[0]*e[1],t=dot(k,e)/2;return [v*Math.cos(t),v*Math.sin(t)]});
 function bil(a,b){return sum(a.map((x,i)=>sum(b.map((y,j)=>x[0]*(re[i][j]*y[0]-im[i][j]*y[1])+x[1]*(re[i][j]*y[1]+im[i][j]*y[0])))))}
 return {k,gauge_residual:gres,hermitian_residual:err,eigenvalues:ev,TT_metric_block:[[bil(h1,h1),bil(h1,h2)],[bil(h2,h1),bil(h2,h2)]],body_diagonal_norm:Math.hypot(...re[14],...im[14])}}
-let rows=[];for(let p of [.5,.25,.125,.0625,.03125])for(let a of [[0,0,p,0],[0,0,0,p],[0,0,p,p],[p,2*p,3*p,4*p]])rows.push(symbol(a));return {simplices:local.length,edge_types:15,rows}
+
+function transversePolynomial(){
+ let terms=[new Map,new Map,new Map];for(let {H,edges} of local)for(let i=0;i<10;i++)for(let j=0;j<10;j++){let a=edges[i],b=edges[j],ea=bits(a.dir+1),eb=bits(b.dir+1),v=[(ea[0]-ea[1])/Math.sqrt(2),Math.sqrt(2)*ea[0]*ea[1]],w=[(eb[0]-eb[1])/Math.sqrt(2),Math.sqrt(2)*eb[0]*eb[1]],d=[2*(b.start[2]-a.start[2])+eb[2]-ea[2],2*(b.start[3]-a.start[3])+eb[3]-ea[3]];if(d[0]<0||(d[0]===0&&d[1]<0))d=d.map(x=>-x);let k=d.join(",");for(let [m,x] of [[0,v[0]*w[0]],[1,v[1]*w[1]],[2,v[0]*w[1]]])terms[m].set(k,(terms[m].get(k)||0)+H[i][j]*x)}
+ let polynomials=terms.map(m=>[...m].filter(([k,v])=>Math.abs(v)>1e-10).map(([k,v])=>({phase:k.split(",").map(Number),coefficient:Math.round(v*192)/192})));
+ for(let p of [.03,.15,.4])for(let q of [.04,.17,.5]){let A=symbol([0,0,p,q]).TT_metric_block;let values=polynomials.map(t=>sum(t.map(x=>x.coefficient*Math.cos((x.phase[0]*p+x.phase[1]*q)/2))));ok(Math.max(Math.abs(values[0]-A[0][0]),Math.abs(values[1]-A[1][1]),Math.abs(values[2]-A[0][1]))<1e-10,"polynomial")}
+ return polynomials
+}
+let polynomials=transversePolynomial();
+
+let rows=[];for(let p of [.5,.25,.125,.0625,.03125])for(let a of [[0,0,p,0],[0,0,0,p],[0,0,p,p],[p,2*p,3*p,4*p]])rows.push(symbol(a));return {simplices:local.length,edge_types:15,rows,transverse_polynomials:polynomials}
 }
 console.log(JSON.stringify(run(),null,2));

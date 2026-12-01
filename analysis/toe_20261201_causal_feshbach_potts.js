@@ -12,7 +12,7 @@ let g=lanczos(new Float64Array(N).fill(1),L<=6?60:90),eg=low(g.a,g.b),psi=vec(g,
 let seed=Float64Array.from(psi,(v,i)=>v*(i%3===0?1:-.5)),v0=dot(seed,psi);for(let i=0;i<N;i++)seed[i]-=v0*psi[i];let k=lanczos(seed,L<=6?70:100,true),ex=low(k.a,k.b),res1=residual(vec(k,ex),ex.E);ok(res1<1e-6&&ex.E-eg.E>.1,"charged residual or gap "+res1);
 function gf(zr,zi,depth){let r=0,i=0;for(let j=depth-1;j>=0;j--){let a=zr-k.a[j]-(j<depth-1?k.b[j]**2*r:0),b=zi-(j<depth-1?k.b[j]**2*i:0),den=a*a+b*b;r=a/den;i=-b/den}return [r,i]}
 let z=ex.E,eta=.03,full=gf(z,eta,k.a.length),depths=[1,2,4,8,16,32,64].filter(d=>d<=k.a.length).map(d=>{let a=gf(z,eta,d),e=low(k.a.slice(0,d),k.b.slice(0,d-1));return {depth:d,pole:e.E-eg.E,resolvent_error:Math.hypot(a[0]-full[0],a[1]-full[1])}});
-return {L,N,ground:eg.E,charge_gap:ex.E-eg.E,L_gap:L*(ex.E-eg.E),ground_residual:res0,charged_residual:res1,normalized_pole_weight:ex.x[0]**2,observable_weight:k.norm**2*ex.x[0]**2,depths,full_resolvent:full,chain_diagonal:k.a.map(v=>v-eg.E),chain_offdiagonal:k.b}}
+return {L,N,ground:eg.E,charge_gap:ex.E-eg.E,L_gap:L*(ex.E-eg.E),ground_residual:res0,charged_residual:res1,individual_ritz_weight:ex.x[0]**2,total_pole_weight_estimate:-1e-5*gf(ex.E,1e-5,k.a.length)[1],observable_total_pole_weight_estimate:-1e-5*k.norm**2*gf(ex.E,1e-5,k.a.length)[1],depths,full_resolvent:full,chain_diagonal:k.a.map(v=>v-eg.E),chain_offdiagonal:k.b}}
 let rows=[4,6,8,10].map(chain);return {rows,z_fit:-Math.log(rows[3].charge_gap/rows[1].charge_gap)/Math.log(10/6),cft_Lgap:2*Math.PI*(3*Math.sqrt(3)/2)*(2/15)}
 }
 console.log(JSON.stringify(run(),null,2));
