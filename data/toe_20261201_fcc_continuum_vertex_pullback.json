@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "off_shell_cubic_noether_controls": [
+    {
+      "protected_vertex_weight": 1.0,
+      "off_shell_ward_residual": 1.6187888584063492e-14
+    },
+    {
+      "protected_vertex_weight": 0.49999999999999356,
+      "off_shell_ward_residual": 1.0981738703798995e-14
+    },
+    {
+      "protected_vertex_weight": 0.0,
+      "off_shell_ward_residual": 6.063804883378075e-15
+    }
+  ],
+  "collinear_controls": [
+    {
+      "scale": 1.0,
+      "old_tensor_residue_norm": 0.0005256318787247664,
+      "pulled_back_tensor_residue_norm": 1.1647683649256716e-15
+    },
+    {
+      "scale": 0.5,
+      "old_tensor_residue_norm": 3.31991785442965e-05,
+      "pulled_back_tensor_residue_norm": 6.258340591237655e-16
+    },
+    {
+      "scale": 0.25,
+      "old_tensor_residue_norm": 2.0812019566486087e-06,
+      "pulled_back_tensor_residue_norm": 3.9377446117206466e-16
+    }
+  ],
+  "continuum_matched_hard_exchange": [
+    {
+      "case": "cyclic",
+      "canonical_tree_exchange": [
+        -0.23985055509097447,
+        -7.947547944463506e-15
+      ],
+      "continuum_exchange": -0.2398505550911385,
+      "max_edge_ward_residual": 1.1721944888807728e-15
+    },
+    {
+      "case": "nearby",
+      "canonical_tree_exchange": [
+        -0.1547159691966584,
+        1.1444074693553747e-14
+      ],
+      "continuum_exchange": -0.15471596919672384,
+      "max_edge_ward_residual": 7.054137705156946e-16
+    },
+    {
+      "case": "rotated",
+      "canonical_tree_exchange": [
+        -0.15471596919677533,
+        2.9443493143609153e-15
+      ],
+      "continuum_exchange": -0.15471596919672373,
+      "max_edge_ward_residual": 5.119179447506934e-16
+    }
+  ],
+  "photon_cubic_ward": {
+    "electromagnetic_ward_residual": 1.3279771863217513e-15,
+    "on_shell_gravitational_ward_residual": 8.387781280175711e-17,
+    "off_shell_gravitational_ward_residual": 1.267401698803406e-14,
+    "off_shell_maxwell_action_residual": 1.6654248846680028e-16
+  }
+}

@@ -76,14 +76,14 @@ def fixed_pivots(momentum):
     return {j:qr(GRAVITY(momentum[0]+momentum[j],3)[1].T,pivoting=True)[2][:4] for j in (1,2,3)}
 
 
-def hard_exchange(momentum, gauge_name="orthogonal", require_conserved=True, pivots=None):
+def hard_exchange(momentum, gauge_name="orthogonal", require_conserved=True, pivots=None, source=vertex):
     total = 0j
     ward_max = 0.
     for j in (1,2,3):
         i,k = [r for r in (1,2,3) if r != j]
         p = momentum[0]+momentum[j]
         h,g = GRAVITY(p,3)
-        incoming,outgoing = vertex(momentum[0],momentum[j]),vertex(momentum[i],momentum[k])
+        incoming,outgoing = source(momentum[0],momentum[j]),source(momentum[i],momentum[k])
         residual = max(np.linalg.norm(g.conj().T@incoming),np.linalg.norm(g.T@outgoing))
         ward_max = max(ward_max,float(residual))
         if gauge_name == "orthogonal":
