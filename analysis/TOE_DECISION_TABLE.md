@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12755)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12756)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -163,3 +163,7 @@
 | {5,4} qutrit HaPPY (12755) | 11 tiles, 25 boundary legs; centre recoverable from 12/25; S(L) slope drops to 0.6 beyond L = 7 |
 | Discrete black holes (12755) | S(boundary) = horizon bonds × log 3 exactly (5 and 10) |
 | Window vs limits (12755) | CMS Run 2 singlet T > 1.48 TeV; decisive window 1.48–2.5 TeV open |
+| Page curves (12756) | qutrit HaPPY codes give Page curves just below the random maximum (11 vs 12 trits at N = 25) |
+| Two-ring {5,4} code (12756) | 41 tiles, 126 legs, pure; centre recoverable from 41/85 boundary legs; S(L) still ~linear (no central charge claimed) |
+| HL-LHC statement (12756) | discovery to ~2.0 TeV, exclusion to ~2.25 TeV → no partner by ~2040 shrinks the decisive window to 2.25–2.5 TeV |
+| Coordination / notes (12756) | W33 portal-data request filed; qutrit-holography note drafted |

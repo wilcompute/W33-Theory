@@ -1,0 +1,341 @@
+{
+ "hyperbolic_two_ring": {
+  "tiles": 41,
+  "bonds": 60,
+  "boundary": 85,
+  "pure": true,
+  "rt": [
+   {
+    "L": 1,
+    "S_mean": 1.0,
+    "S_min": 1,
+    "S_max": 1
+   },
+   {
+    "L": 2,
+    "S_mean": 2.0,
+    "S_min": 2,
+    "S_max": 2
+   },
+   {
+    "L": 3,
+    "S_mean": 3.0,
+    "S_min": 3,
+    "S_max": 3
+   },
+   {
+    "L": 4,
+    "S_mean": 3.7777777777777777,
+    "S_min": 2,
+    "S_max": 4
+   },
+   {
+    "L": 5,
+    "S_mean": 4.777777777777778,
+    "S_min": 3,
+    "S_max": 5
+   },
+   {
+    "L": 6,
+    "S_mean": 5.777777777777778,
+    "S_min": 4,
+    "S_max": 6
+   },
+   {
+    "L": 7,
+    "S_mean": 6.555555555555555,
+    "S_min": 5,
+    "S_max": 7
+   },
+   {
+    "L": 8,
+    "S_mean": 7.111111111111111,
+    "S_min": 6,
+    "S_max": 8
+   },
+   {
+    "L": 9,
+    "S_mean": 7.888888888888889,
+    "S_min": 7,
+    "S_max": 9
+   },
+   {
+    "L": 10,
+    "S_mean": 8.444444444444445,
+    "S_min": 8,
+    "S_max": 10
+   },
+   {
+    "L": 12,
+    "S_mean": 9.777777777777779,
+    "S_min": 8,
+    "S_max": 10
+   },
+   {
+    "L": 15,
+    "S_mean": 11.666666666666666,
+    "S_min": 11,
+    "S_max": 13
+   },
+   {
+    "L": 20,
+    "S_mean": 15.11111111111111,
+    "S_min": 14,
+    "S_max": 16
+   },
+   {
+    "L": 25,
+    "S_mean": 18.11111111111111,
+    "S_min": 17,
+    "S_max": 19
+   },
+   {
+    "L": 30,
+    "S_mean": 20.88888888888889,
+    "S_min": 20,
+    "S_max": 22
+   },
+   {
+    "L": 40,
+    "S_mean": 26.22222222222222,
+    "S_min": 26,
+    "S_max": 28
+   },
+   {
+    "L": 42,
+    "S_mean": 27.11111111111111,
+    "S_min": 26,
+    "S_max": 28
+   }
+  ],
+  "fit_log": [
+   9.924103920329344,
+   -12.825676550257237
+  ],
+  "fit_lin": [
+   0.6092055797205711,
+   2.2340944390949384
+  ],
+  "resid_log": 43.7954008034546,
+  "resid_lin": 2.9403810734841906,
+  "c_eff_log3_units": 29.772311760988032,
+  "centre_min_interval": 41,
+  "verdict": "41-tile two-ring {5,4} qutrit code (126 legs) is exact and pure; the centre is recoverable from 41/85 contiguous boundary legs; S(L) is still close to linear (~0.62 per leg; linear fit residual 2.9 vs log 43.8) -- the patch is too small for the CFT log regime, so no central charge is claimed (the log-fit 'c_eff' is not meaningful at this size)"
+ },
+ "page_curves": {
+  "HaPPY_54_one_ring": {
+   "N": 25,
+   "k": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "S": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    9.666666666666666,
+    10.333333333333334,
+    10.833333333333334,
+    11.0,
+    10.166666666666666,
+    9.666666666666666,
+    8.833333333333334,
+    8.0,
+    7.0,
+    6.0,
+    5.0,
+    4.0,
+    3.0,
+    2.0,
+    1.0,
+    0.0
+   ]
+  },
+  "HaPPY_54_two_ring": {
+   "N": 85,
+   "k": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    64,
+    68,
+    72,
+    76,
+    80,
+    84
+   ],
+   "S": [
+    0.0,
+    4.0,
+    7.666666666666667,
+    11.666666666666666,
+    15.666666666666666,
+    19.333333333333332,
+    22.666666666666668,
+    25.333333333333332,
+    27.666666666666668,
+    30.0,
+    32.333333333333336,
+    34.333333333333336,
+    33.333333333333336,
+    31.0,
+    27.0,
+    23.333333333333332,
+    19.333333333333332,
+    16.0,
+    13.0,
+    9.0,
+    5.0,
+    1.0
+   ]
+  },
+  "random_graph": {
+   "N": 25,
+   "k": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "S": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    11.5,
+    11.0,
+    10.0,
+    9.0,
+    8.0,
+    7.0,
+    6.0,
+    5.0,
+    4.0,
+    3.0,
+    2.0,
+    1.0,
+    0.0
+   ]
+  },
+  "verdict": "all three are Page curves: S(R) rises ~1 trit per emitted qutrit, turns over at k = N/2 and returns to 0 (pure total state). The holographic codes sit at or below the random (maximal) curve: the turnover is the Page time, after which the interior is encoded in the radiation (island-like reconstruction)",
+  "note": "two-ring curve sampled every 4 legs (N = 85), so the symmetry flag in the log is a sampling artefact"
+ },
+ "hl_lhc": {
+  "rows": [
+   {
+    "M": 1500.0,
+    "sigma_fb": 4.3,
+    "N_sig": 387.0,
+    "discovery": true,
+    "exclusion": true
+   },
+   {
+    "M": 1750.0,
+    "sigma_fb": 1.2829540931061774,
+    "N_sig": 115.46586837955596,
+    "discovery": true,
+    "exclusion": true
+   },
+   {
+    "M": 2000.0,
+    "sigma_fb": 0.45,
+    "N_sig": 40.5,
+    "discovery": true,
+    "exclusion": true
+   },
+   {
+    "M": 2250.0,
+    "sigma_fb": 0.14838096267584652,
+    "N_sig": 13.354286640826187,
+    "discovery": false,
+    "exclusion": true
+   },
+   {
+    "M": 2500.0,
+    "sigma_fb": 0.055,
+    "N_sig": 4.95,
+    "discovery": false,
+    "exclusion": false
+   }
+  ],
+  "discovery_reach": 2000.0,
+  "exclusion_reach": 2250.0,
+  "statement": "if HL-LHC (3 ab^-1, ~2040) finds no singlet T, the partner is above ~2.25 TeV and the y'-decisive window shrinks to ~2.25-2.5 TeV (FCC-hh); a discovery below ~2.00 TeV would put the partner squarely in the window",
+  "note": "literature-level cross sections and a 3% eff x BR, low-background heuristic; published HL-LHC projections quote ~1.6-1.8 TeV discovery, ~2.0-2.3 TeV exclusion"
+ }
+}
