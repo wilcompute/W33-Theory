@@ -1,0 +1,86 @@
+{
+  "n": 7,
+  "k": 1,
+  "trial": 250,
+  "X": [
+    [
+      0,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "Z": [
+    [
+      2,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      2,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      2,
+      2,
+      0
+    ]
+  ],
+  "LX": [
+    2,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "LZ": [
+    0,
+    2,
+    2,
+    0,
+    1,
+    0,
+    0
+  ],
+  "dx": 3,
+  "dz": 3,
+  "syndromes": 56,
+  "transversalBasisPairs": 6561,
+  "scope": "CSS outer qutrit code with independent commuting X/Z rows and all single-block Pauli errors uniquely located by syndrome; transversal SUM basis permutation verified. Concatenating a six-qutrit singlet encoding of distance >=2 yields distance >=2 min(dx,dz), arbitrary single-pair-block error correctable on each code after ideal block syndrome/recovery and leakage erasure. Does not establish fault tolerance of syndrome extraction, leakage reset, or native encoded SUM physical synthesis."
+}
