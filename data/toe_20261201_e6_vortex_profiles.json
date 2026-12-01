@@ -1,0 +1,537 @@
+{
+  "status": "PASS",
+  "native_charge_gram": [
+    [
+      "1/3",
+      "1/12"
+    ],
+    [
+      "1/12",
+      "1/3"
+    ]
+  ],
+  "native_unmixed_profiles": [
+    {
+      "outer_radius": 28,
+      "solver_tolerance": 2e-07,
+      "maximum_scaled_equation_residual": 1.9240029169267832e-07,
+      "tension_divided_by_2pi_v_squared": 0.9999999991894766,
+      "frame_flux_divided_by_2pi": [
+        0.9999999788369447,
+        2.0933281291949536e-08
+      ],
+      "second_higgs_core_amplitude": 1.0705435634442935,
+      "integrated_higgs_deficits": [
+        3.1999999558289147,
+        -0.7999999290431284
+      ],
+      "profiles": [
+        {
+          "radius": 1e-05,
+          "higgs_amplitudes": [
+            4.815418496100071e-06,
+            1.0705435634442935
+          ],
+          "gauge_profiles": [
+            1.6058068661533343e-11,
+            1.7322746461333732e-12
+          ]
+        },
+        {
+          "radius": 0.1,
+          "higgs_amplitudes": [
+            0.04811556043301657,
+            1.0704509286210437
+          ],
+          "gauge_profiles": [
+            0.0016039179107256271,
+            0.00017291022337787254
+          ]
+        },
+        {
+          "radius": 0.5,
+          "higgs_amplitudes": [
+            0.2360547195080183,
+            1.0682798897693124
+          ],
+          "gauge_profiles": [
+            0.03899437600494705,
+            0.004138332916898633
+          ]
+        },
+        {
+          "radius": 1.0,
+          "higgs_amplitudes": [
+            0.44635510404955814,
+            1.06208805101056
+          ],
+          "gauge_profiles": [
+            0.14351787472531738,
+            0.014511122984797183
+          ]
+        },
+        {
+          "radius": 2.0,
+          "higgs_amplitudes": [
+            0.7410009032708033,
+            1.0439269498860788
+          ],
+          "gauge_profiles": [
+            0.4316869253669791,
+            0.036255826678883954
+          ]
+        },
+        {
+          "radius": 4.0,
+          "higgs_amplitudes": [
+            0.9527290467740548,
+            1.0150487961747037
+          ],
+          "gauge_profiles": [
+            0.8291180785487093,
+            0.03615119099250398
+          ]
+        },
+        {
+          "radius": 8.0,
+          "higgs_amplitudes": [
+            0.9983211474480875,
+            1.0010344930590485
+          ],
+          "gauge_profiles": [
+            0.989160472731827,
+            0.0058170434879135915
+          ]
+        },
+        {
+          "radius": 16.0,
+          "higgs_amplitudes": [
+            0.9999964581031444,
+            1.0000032304857742
+          ],
+          "gauge_profiles": [
+            0.9999576801627452,
+            3.761813093520605e-05
+          ]
+        },
+        {
+          "radius": 28,
+          "higgs_amplitudes": [
+            1.0,
+            1.0
+          ],
+          "gauge_profiles": [
+            0.9999999788530027,
+            2.093501356659567e-08
+          ]
+        }
+      ]
+    },
+    {
+      "outer_radius": 40,
+      "solver_tolerance": 2e-09,
+      "maximum_scaled_equation_residual": 1.9955057595190094e-09,
+      "tension_divided_by_2pi_v_squared": 0.9999999999603714,
+      "frame_flux_divided_by_2pi": [
+        0.9999999999787008,
+        3.504426446583723e-12
+      ],
+      "second_higgs_core_amplitude": 1.070543563423714,
+      "integrated_higgs_deficits": [
+        3.1999999994957116,
+        -0.799999999598703
+      ],
+      "profiles": [
+        {
+          "radius": 1e-05,
+          "higgs_amplitudes": [
+            4.8154185483497226e-06,
+            1.070543563423714
+          ],
+          "gauge_profiles": [
+            1.6058068661716906e-11,
+            1.7322746468676117e-12
+          ]
+        },
+        {
+          "radius": 0.1,
+          "higgs_amplitudes": [
+            0.048115560570764604,
+            1.0704509286004282
+          ],
+          "gauge_profiles": [
+            0.0016039179107231632,
+            0.00017291022344683894
+          ]
+        },
+        {
+          "radius": 0.5,
+          "higgs_amplitudes": [
+            0.2360547199050831,
+            1.068279889748453
+          ],
+          "gauge_profiles": [
+            0.03899437599719887,
+            0.004138332917034342
+          ]
+        },
+        {
+          "radius": 1.0,
+          "higgs_amplitudes": [
+            0.44635510450821375,
+            1.0620880509915138
+          ],
+          "gauge_profiles": [
+            0.14351787467248292,
+            0.014511122980639482
+          ]
+        },
+        {
+          "radius": 2.0,
+          "higgs_amplitudes": [
+            0.7410009035057368,
+            1.0439269498395018
+          ],
+          "gauge_profiles": [
+            0.4316869255975044,
+            0.03625582671984069
+          ]
+        },
+        {
+          "radius": 4.0,
+          "higgs_amplitudes": [
+            0.9527290459520282,
+            1.0150487960997043
+          ],
+          "gauge_profiles": [
+            0.8291180781752645,
+            0.03615119088020658
+          ]
+        },
+        {
+          "radius": 8.0,
+          "higgs_amplitudes": [
+            0.9983211474581506,
+            1.0010344930153106
+          ],
+          "gauge_profiles": [
+            0.9891604714181416,
+            0.005817044318499596
+          ]
+        },
+        {
+          "radius": 16.0,
+          "higgs_amplitudes": [
+            0.999996458310478,
+            1.0000032303399375
+          ],
+          "gauge_profiles": [
+            0.9999576826986796,
+            3.7616526852818886e-05
+          ]
+        },
+        {
+          "radius": 40,
+          "higgs_amplitudes": [
+            1.0,
+            1.0
+          ],
+          "gauge_profiles": [
+            0.9999999999947589,
+            5.236701093451335e-12
+          ]
+        }
+      ]
+    }
+  ],
+  "kinetic_mixing": [
+    {
+      "determinant_hypercharge_kinetic_mixing": "0",
+      "unit_hypercharge_phase_exponent": "-1/5",
+      "holonomy_order_if_finite": 5,
+      "effective_abelian_charge_gram": [
+        [
+          "1/3",
+          "1/12"
+        ],
+        [
+          "1/12",
+          "1/3"
+        ]
+      ],
+      "mixed_profile": null
+    },
+    {
+      "determinant_hypercharge_kinetic_mixing": "1/3",
+      "unit_hypercharge_phase_exponent": "-1/6",
+      "holonomy_order_if_finite": 6,
+      "effective_abelian_charge_gram": [
+        [
+          "23/64",
+          "7/64"
+        ],
+        [
+          "7/64",
+          "23/64"
+        ]
+      ],
+      "mixed_profile": {
+        "outer_radius": 40,
+        "solver_tolerance": 2e-09,
+        "maximum_scaled_equation_residual": 1.9618463949581914e-09,
+        "tension_divided_by_2pi_v_squared": 0.9999999999582831,
+        "frame_flux_divided_by_2pi": [
+          0.9999999999779026,
+          2.890313940256071e-12
+        ],
+        "second_higgs_core_amplitude": 1.0865177854337373,
+        "integrated_higgs_deficits": [
+          3.0666666662024022,
+          -0.9333333329372746
+        ],
+        "profiles": [
+          {
+            "radius": 1e-05,
+            "higgs_amplitudes": [
+              4.942018940632363e-06,
+              1.0865177854337373
+            ],
+            "gauge_profiles": [
+              1.6981526338713414e-11,
+              2.2250151129154993e-12
+            ]
+          },
+          {
+            "radius": 0.1,
+            "higgs_amplitudes": [
+              0.04937827188494401,
+              1.0863970334155133
+            ],
+            "gauge_profiles": [
+              0.001696032583313883,
+              0.00022207025547747245
+            ]
+          },
+          {
+            "radius": 0.5,
+            "higgs_amplitudes": [
+              0.24198977427279325,
+              1.0835715808585293
+            ],
+            "gauge_profiles": [
+              0.04116424266350444,
+              0.005301523486369797
+            ]
+          },
+          {
+            "radius": 1.0,
+            "higgs_amplitudes": [
+              0.4562169220467395,
+              1.0755615014754045
+            ],
+            "gauge_profiles": [
+              0.15077901040988664,
+              0.018454323205308883
+            ]
+          },
+          {
+            "radius": 2.0,
+            "higgs_amplitudes": [
+              0.7513244668657785,
+              1.052486861913041
+            ],
+            "gauge_profiles": [
+              0.44724590903396433,
+              0.045052910072965906
+            ]
+          },
+          {
+            "radius": 4.0,
+            "higgs_amplitudes": [
+              0.9561138130852481,
+              1.0172363610703141
+            ],
+            "gauge_profiles": [
+              0.8398789509282892,
+              0.04267618325483656
+            ]
+          },
+          {
+            "radius": 8.0,
+            "higgs_amplitudes": [
+              0.998459011601346,
+              1.00110888590976
+            ],
+            "gauge_profiles": [
+              0.9900865618114725,
+              0.006352762282864547
+            ]
+          },
+          {
+            "radius": 16.0,
+            "higgs_amplitudes": [
+              0.9999966264687139,
+              1.0000032390306979
+            ],
+            "gauge_profiles": [
+              0.9999598992547019,
+              3.795080146346094e-05
+            ]
+          },
+          {
+            "radius": 40,
+            "higgs_amplitudes": [
+              1.0,
+              1.0
+            ],
+            "gauge_profiles": [
+              0.9999999999948841,
+              5.1153290531715704e-12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "determinant_hypercharge_kinetic_mixing": "sqrt(2)/10",
+      "unit_hypercharge_phase_exponent": "-1/5 + sqrt(2)/100",
+      "holonomy_order_if_finite": null,
+      "effective_abelian_charge_gram": [
+        [
+          "397/1176",
+          "103/1176"
+        ],
+        [
+          "103/1176",
+          "397/1176"
+        ]
+      ],
+      "mixed_profile": {
+        "outer_radius": 40,
+        "solver_tolerance": 2e-09,
+        "maximum_scaled_equation_residual": 1.9976363694645733e-09,
+        "tension_divided_by_2pi_v_squared": 0.9999999999599234,
+        "frame_flux_divided_by_2pi": [
+          0.9999999999785676,
+          3.4010765199675163e-12
+        ],
+        "second_higgs_core_amplitude": 1.0732946828583223,
+        "integrated_higgs_deficits": [
+          3.1759999994902604,
+          -0.823999999598435
+        ],
+        "profiles": [
+          {
+            "radius": 1e-05,
+            "higgs_amplitudes": [
+              4.8371708892963e-06,
+              1.0732946828583223
+            ],
+            "gauge_profiles": [
+              1.6213774147366054e-11,
+              1.814255694216717e-12
+            ]
+          },
+          {
+            "radius": 0.1,
+            "higgs_amplitudes": [
+              0.048332533677469564,
+              1.0731974157830153
+            ],
+            "gauge_profiles": [
+              0.001619450555743452,
+              0.00018109005383651501
+            ]
+          },
+          {
+            "radius": 0.5,
+            "higgs_amplitudes": [
+              0.23707625473247376,
+              1.0709184297684158
+            ],
+            "gauge_profiles": [
+              0.03936085432655946,
+              0.004332266695645603
+            ]
+          },
+          {
+            "radius": 1.0,
+            "higgs_amplitudes": [
+              0.4480607638514471,
+              1.064425275842827
+            ],
+            "gauge_profiles": [
+              0.14474998030745906,
+              0.015172422817204743
+            ]
+          },
+          {
+            "radius": 2.0,
+            "higgs_amplitudes": [
+              0.7428140166557726,
+              1.0454383781038452
+            ],
+            "gauge_profiles": [
+              0.4343665284010901,
+              0.03775960692835496
+            ]
+          },
+          {
+            "radius": 4.0,
+            "higgs_amplitudes": [
+              0.9533447897988371,
+              1.0154533348531465
+            ],
+            "gauge_profiles": [
+              0.8310370594136706,
+              0.03732081897909675
+            ]
+          },
+          {
+            "radius": 8.0,
+            "higgs_amplitudes": [
+              0.9983478558400674,
+              1.001049870793587
+            ],
+            "gauge_profiles": [
+              0.9893368857323556,
+              0.005923755390283464
+            ]
+          },
+          {
+            "radius": 16.0,
+            "higgs_amplitudes": [
+              0.9999964930669535,
+              1.00000323660177
+            ],
+            "gauge_profiles": [
+              0.9999581404599296,
+              3.7737950163349816e-05
+            ]
+          },
+          {
+            "radius": 40,
+            "higgs_amplitudes": [
+              1.0,
+              1.0
+            ],
+            "gauge_profiles": [
+              0.9999999999947814,
+              5.215332214184233e-12
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "cubic_fermion_mass": {
+    "mass_squared_nonzero_multiplicity": 10,
+    "mass_squared_value": "abs(a)^2+abs(b)^2",
+    "gapless_full_mass_kernel_dimension": 17,
+    "winding_higgs_can_vanish_with_heavy_gap_if_nonwinding_yukawa_nonzero": true,
+    "mixed_charge_trace_for_complete_27": "0",
+    "heavy_color_triplet_mixed_trace": "-9/5",
+    "heavy_weak_doublet_mixed_trace": "9/5",
+    "doublet_triplet_mixed_threshold_factor": "(9/5) log(M_doublet/M_triplet)"
+  }
+}
