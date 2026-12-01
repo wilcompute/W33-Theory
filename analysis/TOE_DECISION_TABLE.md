@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12752)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12753)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -151,3 +151,7 @@
 | Other-track scalars (12752) | W33 constituent scalars at 1e5–1e13 GeV with portal 0.1 shift the floor by −0.01 to −0.05 |
 | FLM in qutrit code (12752) | S(A) = 2 log₂3 + S_bulk(wedge) exactly |
 | Floor to 30 TeV (12752) | median 0.450 − 0.057 ln M; 95% band 0.09–0.37 at 30 TeV |
+| AS no-go robustness (12753) | no hypercharge rescues it (smaller Y → y′ flows to 0; larger → y′ > y_t); two-loop condition = one-loop lock (y′_low 0.8309) |
+| Other-track portal (12753) | only gauge-induced (κ_p ~ 0.02) → floor shift ~ −0.001 (negligible) |
+| JLMS in qutrit code (12753) | δ⟨K_A⟩ = δ⟨K_bulk⟩ exactly: the entanglement first law holds with 1/4G = ln 3 per bond |
+| FCC-hh y′ (12753, published σ) | ±0.017 reachable to ~2 TeV (tZ(νν) alone) or ~3 TeV (all channels) with ≤ 8% syst |
