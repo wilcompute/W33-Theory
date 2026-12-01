@@ -1,0 +1,255 @@
+{
+ "scalar_vs_vector": {
+  "distinct_contents": [
+   "L L e^c nu^c",
+   "L L e^c ~nu^c",
+   "L Q d^c nu^c",
+   "L Q d^c ~nu^c",
+   "L ~Q nu^c u^c",
+   "L ~Q nu^c ~u^c",
+   "L ~Q ~nu^c u^c",
+   "L ~Q ~nu^c ~u^c",
+   "Q Q e^c nu^c",
+   "Q Q e^c ~nu^c",
+   "Q Q nu^c u^c",
+   "Q Q ~nu^c u^c",
+   "d^c ~e^c nu^c u^c",
+   "d^c ~e^c ~nu^c u^c",
+   "~L Q nu^c u^c",
+   "~L Q nu^c ~u^c",
+   "~L Q ~nu^c u^c",
+   "~L Q ~nu^c ~u^c",
+   "~L ~L ~e^c nu^c",
+   "~L ~L ~e^c ~nu^c",
+   "~L ~Q ~d^c nu^c",
+   "~L ~Q ~d^c ~nu^c",
+   "~Q Q d^c nu^c",
+   "~Q Q d^c ~nu^c",
+   "~Q Q ~d^c nu^c",
+   "~Q Q ~d^c ~nu^c",
+   "~Q ~Q nu^c ~u^c",
+   "~Q ~Q ~e^c nu^c",
+   "~Q ~Q ~e^c ~nu^c",
+   "~Q ~Q ~nu^c ~u^c",
+   "~d^c e^c nu^c ~u^c",
+   "~d^c e^c ~nu^c ~u^c"
+  ],
+  "targets": {
+   "O_duNe (vector)": {
+    "direct": 0,
+    "conjugate": 0
+   }
+  },
+  "verdict": "O_duNe (the only single-N vector four-fermion operator) never appears as a weight-3 logical error in any convention, and two-N operators are excluded because the logical qudit occurs once: the code's minimal logical errors select exactly the scalar single-N class"
+ },
+ "link_fec": {
+  "rows": [
+   {
+    "alpha": 0.3,
+    "sigma": 0.04,
+    "dfe": false,
+    "nrz": {
+     "ser": 0.0,
+     "block_fail_t2": 0.0,
+     "goodput_t2": 0.9375,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 0.875
+    },
+    "pam3": {
+     "ser": 0.20228125,
+     "block_fail_t2": 1.0,
+     "goodput_t2": 0.0,
+     "block_fail_t4": 0.995,
+     "goodput_t4": 0.006934210940655064
+    },
+    "nojump": {
+     "ser": 0.0038828125,
+     "block_fail_t2": 0.0015,
+     "goodput_t2": 1.1902930998833126,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 1.1126091402681604
+    }
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.04,
+    "dfe": true,
+    "nrz": {
+     "ser": 0.0,
+     "block_fail_t2": 0.0,
+     "goodput_t2": 0.9375,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 0.875
+    },
+    "pam3": {
+     "ser": 7.8125e-06,
+     "block_fail_t2": 0.0,
+     "goodput_t2": 1.485902344426084,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 1.3868421881310116
+    },
+    "nojump": {
+     "ser": 7.8125e-06,
+     "block_fail_t2": 0.0,
+     "goodput_t2": 1.1920812217158863,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 1.1126091402681604
+    }
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.06,
+    "dfe": false,
+    "nrz": {
+     "ser": 0.00028125,
+     "block_fail_t2": 0.0,
+     "goodput_t2": 0.9375,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 0.875
+    },
+    "pam3": {
+     "ser": 0.1980234375,
+     "block_fail_t2": 0.9995,
+     "goodput_t2": 0.0007429511722129601,
+     "block_fail_t4": 0.996,
+     "goodput_t4": 0.005547368752524051
+    },
+    "nojump": {
+     "ser": 0.02796875,
+     "block_fail_t2": 0.269,
+     "goodput_t2": 0.8714113730743128,
+     "block_fail_t4": 0.037,
+     "goodput_t4": 1.0714426020782384
+    }
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.06,
+    "dfe": true,
+    "nrz": {
+     "ser": 0.0,
+     "block_fail_t2": 0.0,
+     "goodput_t2": 0.9375,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 0.875
+    },
+    "pam3": {
+     "ser": 0.00278125,
+     "block_fail_t2": 0.008,
+     "goodput_t2": 1.4740151256706753,
+     "block_fail_t4": 0.0005,
+     "goodput_t4": 1.3861487670369461
+    },
+    "nojump": {
+     "ser": 0.0038046875,
+     "block_fail_t2": 0.0165,
+     "goodput_t2": 1.1724118815575741,
+     "block_fail_t4": 0.001,
+     "goodput_t4": 1.1114965311278922
+    }
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.08,
+    "dfe": false,
+    "nrz": {
+     "ser": 0.0031875,
+     "block_fail_t2": 0.0005,
+     "goodput_t2": 0.9370312500000001,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 0.875
+    },
+    "pam3": {
+     "ser": 0.209578125,
+     "block_fail_t2": 1.0,
+     "goodput_t2": 0.0,
+     "block_fail_t4": 0.9965,
+     "goodput_t4": 0.004853947658458467
+    },
+    "nojump": {
+     "ser": 0.063265625,
+     "block_fail_t2": 0.7745,
+     "goodput_t2": 0.2688143154969324,
+     "block_fail_t4": 0.375,
+     "goodput_t4": 0.6953807126676003
+    }
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.08,
+    "dfe": true,
+    "nrz": {
+     "ser": 1.5625e-05,
+     "block_fail_t2": 0.0,
+     "goodput_t2": 0.9375,
+     "block_fail_t4": 0.0,
+     "goodput_t4": 0.875
+    },
+    "pam3": {
+     "ser": 0.0249921875,
+     "block_fail_t2": 0.236,
+     "goodput_t2": 1.135229391141528,
+     "block_fail_t4": 0.0565,
+     "goodput_t4": 1.3084856045016093
+    },
+    "nojump": {
+     "ser": 0.029015625,
+     "block_fail_t2": 0.287,
+     "goodput_t2": 0.849953911083427,
+     "block_fail_t4": 0.081,
+     "goodput_t4": 1.0224877999064395
+    }
+   }
+  ],
+  "fec": "blocks of 64 symbols, t-symbol-error correction with 2t parity symbols (RS-like), failures from simulated bursty error positions",
+  "verdict": "with FEC the comparison becomes goodput: on a slicer receiver no-jump PAM3 keeps a working link where plain PAM3 collapses; with a real DFE (error propagation included) plain PAM3's higher raw rate wins when noise is low"
+ },
+ "coupled_code_structure": {
+  "rank": 11,
+  "tensor_span_equal": true,
+  "C32_min_distance": 2,
+  "weight_enumerator_coupled": {
+   "0": 1,
+   "14": 60,
+   "15": 54,
+   "16": 60,
+   "18": 270,
+   "19": 420,
+   "20": 468,
+   "21": 392,
+   "22": 858,
+   "23": 1116,
+   "24": 1784,
+   "25": 4632,
+   "26": 9420,
+   "27": 15314,
+   "28": 20190,
+   "29": 22104,
+   "30": 24364,
+   "31": 23964,
+   "32": 16662,
+   "33": 12922,
+   "34": 8628,
+   "35": 5664,
+   "36": 3548,
+   "37": 2484,
+   "38": 1152,
+   "39": 264,
+   "41": 216,
+   "42": 72,
+   "45": 64
+  },
+  "single_enumerator": {
+   "0": 1,
+   "7": 20,
+   "8": 20,
+   "9": 50,
+   "10": 52,
+   "11": 70,
+   "12": 20,
+   "15": 10
+  },
+  "direct_sum_enumerator_nonzero_terms": 37,
+  "verdict": "the generation-coupled code's classical span equals (SM [15,4] sign-bit code) tensor ([3,2,2] ternary MDS family code) plus the three generation logicals: family coupling = tensoring with the [3,2,2] code, which explains the 8 checks and the correlated (two-output) logical errors"
+ }
+}
