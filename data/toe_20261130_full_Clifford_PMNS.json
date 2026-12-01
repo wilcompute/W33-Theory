@@ -1,0 +1,112 @@
+{
+  "fullPMNS": {
+    "counts": 256608,
+    "passAll": 0,
+    "pass13": 0,
+    "range": [
+      [
+        2.21649568177686e-7,
+        0.9999997783504323
+      ],
+      [
+        8.142806045402431e-8,
+        0.9999970969733513
+      ],
+      [
+        1.0481460728636582e-7,
+        0.9438340358123529
+      ]
+    ],
+    "best": {
+      "score": 155.49962352366305,
+      "angles": [
+        0.2694332697931919,
+        0.00242382963300756,
+        0.0013188788501725121
+      ],
+      "clifford": 4,
+      "neutrino_path": 75,
+      "lepton_path": [
+        50,
+        50
+      ],
+      "masses": [
+        0.001211483041620768,
+        0.008738860976130398,
+        0.050144468200990375
+      ],
+      "orientation": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -0.5,
+            0.8660254037844386
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -0.5,
+            0.8660254037844386
+          ]
+        ]
+      ]
+    },
+    "scope": "finite group exhaustive in nine charged and132 normal-ordering neutrino candidates; not a general PMNS no-go"
+  },
+  "cliff": {
+    "order": 216,
+    "seed_overlap_counts": {
+      "0": 36,
+      "1": 162,
+      "3": 18
+    },
+    "heavy_angle_max": [
+      0.0009856179340220386,
+      0.005391631403344407,
+      0.016536110109420642,
+      0.06300937825824901
+    ],
+    "aligned_CKM_offblock_bound": 0.006377206111066916,
+    "nonaligned_Vtb_bound": 0.5825454959966908,
+    "aligned_PMNS_atmospheric_bound": 0.006354272115318186,
+    "PMNS_unaligned_total_heavy_offblock_lower": 0.5898817023754811,
+    "PMNS_observed_total_heavy_offblock_range": [
+      0.44646949999999996,
+      0.5949102
+    ]
+  },
+  "polar_filter": {
+    "theta": 0.251677666819774,
+    "cos2theta": 0.875968992248062,
+    "scope": "unitary polar factor of two filters with overlap squared1/3, powers dense on this real two-plane; not a selected physical Wilson holonomy"
+  }
+}
