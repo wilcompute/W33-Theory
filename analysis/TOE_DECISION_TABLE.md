@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12765)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12766)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -211,3 +211,7 @@
 | Coding vs DFE energy (12765) | no-jump codec ~4 fJ/bit vs 1-tap DFE 83–250 fJ/bit (~20–60×), at 37% rate cost |
 | Falsifier doc (12765) | https://claude.ai/artifact/P45aDEpjJDgTxdmt9F59LC (private until shared) |
 | Other-track flavour filters (12765) | 144 projector chains, 0/8100 CKM pass; no Z3 stabilizer structure to map |
+| Scalar vs vector (12766) | 32 distinct weight-3 logical contents over all conventions; O_duNe (only single-N vector operator) never appears; two-N operators impossible -> code selects scalar single-N class |
+| Link with DFE + FEC (12766) | goodput (t=4, 64-symbol blocks, α=0.3): slicer no-jump 1.11/1.07/0.70 vs NRZ 0.875, PAM3 ≈0; real DFE PAM3 1.39/1.39/1.31 beats no-jump 1.11 |
+| Coupled code structure (12766) | [[45,3,3]] span = S15 ⊗ C[3,2,2] + 3 generation logicals (rank 11); min nonzero weight 14 |
+| SM-code doc (12766) | https://claude.ai/artifact/2kHsV4PQLwWtSMzH7pryAj (private until shared) |

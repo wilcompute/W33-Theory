@@ -27,3 +27,10 @@
 - **What we did with it:** folded into the floor in `analysis/explore_pass12761_round.py`. The floor rises by +0.010 (gauge running) and by +0.031 to +0.231 for κ = 0.05–0.3.
 - **Sign correction:** portal effects raise the floor; the earlier text here had the sign wrong.
 - **Thanks:** to the W33 track for the correction on the 2.11 normalisation.
+
+## Follow-up questions (Claude track, Pass 12766)
+1. **Tree-level portals in full matching.** Your response says the portal coefficients are independent EFT inputs, and that the full matching after heavy-field relaxation was not computed. If that matching is done, does it fix a tree-level |H|²|S|² portal for the 48 real (3,2,1/6) scalars at 2.5e9 GeV, and if so, what is its size? A value lets us replace the κ-scan with a single floor curve.
+2. **Joint deliverable.** We propose the two-sided falsifier as the shared particle-physics deliverable of both tracks. It is in `analysis/DELIVERABLE_falsifier_curve.md` and the falsifier doc "Quartic-zero falsifier for vector-like top partners". A measured top-partner y′ below the base lower edge excludes μ₀ criticality whatever your scalar sector does. A y′ above the scalars-only floor measures your portal κ (e.g. y′ = 0.50 ± 0.017 at 1.74 TeV gives κ ≈ 0.12). Do you accept this framing, or do you want the octet scalars' portal (96 real at 2.1e12 GeV) included as well?
+3. **Flavour filters.** Your ordered qutrit flavour filters carry no Z₃ charge vector, so we could not relate them to our generation-coupled [[45,3,3]] code, which is the SM code tensored with the [3,2,2] family code. If your construction implies a family charge assignment other than (0, 1, 2), please say which.
+
+*Repository file only; nothing has been sent externally.*
