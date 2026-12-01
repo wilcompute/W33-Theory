@@ -1,0 +1,73 @@
+{
+  "b0": 3,
+  "matterPartition": [
+    2,
+    1
+  ],
+  "rows": [
+    {
+      "matterCopies": 1,
+      "ySquaredOverG2": "521/270",
+      "kappaSquaredOverG2": "41/54",
+      "linearEigenvalues": [
+        21.74207270597519,
+        48.51718655328408
+      ],
+      "gamma": {
+        "M": 1.9629629629629655,
+        "H": -6.925925925925924,
+        "Hbar": -16.574074074074073,
+        "S": 20.5
+      },
+      "equationResiduals": [
+        0,
+        0
+      ]
+    },
+    {
+      "matterCopies": 2,
+      "ySquaredOverG2": "1042/645",
+      "kappaSquaredOverG2": "23/43",
+      "linearEigenvalues": [
+        15.25146179822952,
+        48.72528238781698
+      ],
+      "gamma": {
+        "M": -1.1782945736434094,
+        "H": -0.6434108527131777,
+        "Hbar": -16.7984496124031,
+        "S": 14.441860465116278
+      },
+      "equationResiduals": [
+        -7.105427357601002e-15,
+        -3.552713678800501e-15
+      ]
+    },
+    {
+      "matterCopies": 3,
+      "ySquaredOverG2": "521/375",
+      "kappaSquaredOverG2": "28/75",
+      "linearEigenvalues": [
+        10.62194822679777,
+        48.83138510653556
+      ],
+      "gamma": {
+        "M": -3.4399999999999995,
+        "H": 3.8800000000000026,
+        "Hbar": -16.959999999999997,
+        "S": 10.08
+      },
+      "equationResiduals": [
+        0,
+        0
+      ]
+    }
+  ],
+  "adjoint": {
+    "etaSquaredOverG2": "45/41",
+    "linearEigenvalue": 45,
+    "gammaA": -22.902439024390244,
+    "gammaT": 42.80487804878049
+  },
+  "scope": "N=1 E6, three chiral27 matter, two vectorlike 27 pairs, one adjoint78 and three singlet drivers; W= sum y_i d(M_i,M_i,H_group)/2 + kappa_a S_a(H_a Hbar_a-v_a²)+eta T(A²-w²)/2. Phase symmetries distinguish matter copies/groups, dimensionful terms soft in UV. One-loop complete AF ratios in restricted SUSY superpotential; positive Jacobian gives formal nonresonant reduction around Gaussian point, not all-order convergence, no isolated SM vacuum. Uses existing F/D-flat branch, does not claim new vacuum."
+}
