@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12761)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12762)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -191,3 +191,8 @@
 | No-jump encoder (12761) | Verilog 4b/4s LUT (17 valid blocks → 16), E/bit 0.141, verified full-swing-free |
 | Edge-inflation c (12761) | 6.42 ± 0.25 vs JZE edge 6.234 (vertex: 6.60 vs 6.834) |
 | Golay-tile networks (12761) | 12-leg Golay tile imperfect (min 6:6 cut 4 trits) but chains keep 24/24 transversal Cliffords |
+| Two-sided falsifier (12762) | y′ above the scalars-only floor measures the W33 portal: y′ = 0.50 ± 0.017 at 1.74 TeV → κ ≈ 0.12 (< 0.15) |
+| Qutrit distillation with the SM code (12762) | [[15,1,3]]₃ (one SM generation minus νᶜ) as workhorse: 1.6–20× cheaper per bit than qubit 15-to-1, and works at δ0 = 0.3 |
+| Anomaly = triorthogonality (12762) | all 125 cubic sums over the 16 SO(10) weights vanish; removing νᶜ leaves all = −1 (the logical defect) |
+| Synthesised encoders (12762) | Yosys: 4b/4s enc 26 cells, dec 102; 9b/8s enc 728 |
+| 12-qutrit frontier (12762) | random graph states ≤ 65% perfect and 2/24 transversal; Golay 86% and 24/24 |

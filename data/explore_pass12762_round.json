@@ -1,0 +1,1346 @@
+{
+ "two_sided": {
+  "rows": {
+   "1740.0": {
+    "fit": [
+     -20.738904950963565,
+     4.233175708476878,
+     0.43106537094466607
+    ],
+    "table": [
+     {
+      "y_meas": 0.4,
+      "kappa_central": 0.0,
+      "kappa_max_1sigma": 0.0,
+      "floor_scalars_only": 0.42332593376679667
+     },
+     {
+      "y_meas": 0.43,
+      "kappa_central": 0.016140299161483334,
+      "kappa_max_1sigma": 0.05421936440610047,
+      "floor_scalars_only": 0.42332593376679667
+     },
+     {
+      "y_meas": 0.46,
+      "kappa_central": 0.07250996202100023,
+      "kappa_max_1sigma": 0.09642843582509991,
+      "floor_scalars_only": 0.42332593376679667
+     },
+     {
+      "y_meas": 0.5,
+      "kappa_central": 0.12432592007956467,
+      "kappa_max_1sigma": 0.14453657213701704,
+      "floor_scalars_only": 0.42332593376679667
+     },
+     {
+      "y_meas": 0.55,
+      "kappa_central": 0.18376901436618934,
+      "kappa_max_1sigma": 0.20413200669978343,
+      "floor_scalars_only": 0.42332593376679667
+     },
+     {
+      "y_meas": 0.6,
+      "kappa_central": 0.24486625346397906,
+      "kappa_max_1sigma": 0.2658505624031102,
+      "floor_scalars_only": 0.42332593376679667
+     },
+     {
+      "y_meas": 0.65,
+      "kappa_central": NaN,
+      "kappa_max_1sigma": NaN,
+      "floor_scalars_only": 0.42332593376679667
+     }
+    ]
+   },
+   "4000.0": {
+    "fit": [
+     -26.32974514634642,
+     4.999983942281916,
+     0.39719001438977114
+    ],
+    "table": [
+     {
+      "y_meas": 0.4,
+      "kappa_central": 0.026092109695593082,
+      "kappa_max_1sigma": 0.05450922593896084,
+      "floor_scalars_only": 0.38576169613715716
+     },
+     {
+      "y_meas": 0.43,
+      "kappa_central": 0.06933616105498241,
+      "kappa_max_1sigma": 0.08872523005285685,
+      "floor_scalars_only": 0.38576169613715716
+     },
+     {
+      "y_meas": 0.46,
+      "kappa_central": 0.10335395997206243,
+      "kappa_max_1sigma": 0.12166114959381057,
+      "floor_scalars_only": 0.38576169613715716
+     },
+     {
+      "y_meas": 0.5,
+      "kappa_central": 0.14642970025852858,
+      "kappa_max_1sigma": 0.16473688988027674,
+      "floor_scalars_only": 0.38576169613715716
+     },
+     {
+      "y_meas": 0.55,
+      "kappa_central": 0.2002995078163069,
+      "kappa_max_1sigma": 0.22028359552076585,
+      "floor_scalars_only": 0.38576169613715716
+     },
+     {
+      "y_meas": 0.6,
+      "kappa_central": 0.2590762363588331,
+      "kappa_max_1sigma": 0.27906032406329206,
+      "floor_scalars_only": 0.38576169613715716
+     },
+     {
+      "y_meas": 0.65,
+      "kappa_central": NaN,
+      "kappa_max_1sigma": NaN,
+      "floor_scalars_only": 0.38576169613715716
+     }
+    ]
+   }
+  },
+  "verdict": "y' below the base edge excludes criticality; y' above the scalars-only floor measures the W33 portal: e.g. y' = 0.50 +- 0.017 at 1.74 TeV gives kappa ~ 0.12 (< 0.14) -- the FCC-hh y' measurement doubles as a probe of the intermediate-scale sector"
+ },
+ "distillation_pipelines": {
+  "rows": [
+   {
+    "delta0": 0.3,
+    "target": 1e-10,
+    "qutrit": {
+     "seq": [
+      "[[17,1,2]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 154827.10880120992,
+     "delta_out": 1.1756295024004788e-12
+    },
+    "qubit": null,
+    "qutrit_cost_per_bit": 97685.0296021286,
+    "qubit_cost_per_bit": null
+   },
+   {
+    "delta0": 0.3,
+    "target": 1e-15,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 2179393.4118549717,
+     "delta_out": 2.562202608607775e-25
+    },
+    "qubit": null,
+    "qutrit_cost_per_bit": 1375044.1482769153,
+    "qubit_cost_per_bit": null
+   },
+   {
+    "delta0": 0.2,
+    "target": 1e-10,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 31158.937821526393,
+     "delta_out": 7.950459504698152e-14
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 392272.46986278606,
+     "delta_out": 1.1581152213528327e-19
+    },
+    "qutrit_cost_per_bit": 19659.100961284013,
+    "qubit_cost_per_bit": 392272.46986278606
+   },
+   {
+    "delta0": 0.2,
+    "target": 1e-15,
+    "qutrit": {
+     "seq": [
+      "[[17,1,2]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 42166.42817585089,
+     "delta_out": 7.954773405834812e-16
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 392272.46986278606,
+     "delta_out": 1.1581152213528327e-19
+    },
+    "qutrit_cost_per_bit": 26604.05413797816,
+    "qubit_cost_per_bit": 392272.46986278606
+   },
+   {
+    "delta0": 0.1,
+    "target": 1e-10,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 9432.827773277597,
+     "delta_out": 5.923553932233268e-22
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 7629.820259545574,
+     "delta_out": 1.7624008325037767e-15
+    },
+    "qutrit_cost_per_bit": 5951.451702476034,
+    "qubit_cost_per_bit": 7629.820259545574
+   },
+   {
+    "delta0": 0.1,
+    "target": 1e-15,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 9432.827773277597,
+     "delta_out": 5.923553932233268e-22
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 114447.30389318513,
+     "delta_out": 4.789852291028107e-44
+    },
+    "qutrit_cost_per_bit": 5951.451702476034,
+    "qubit_cost_per_bit": 114447.30389318513
+   },
+   {
+    "delta0": 0.03,
+    "target": 1e-10,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 303.9462881882092,
+     "delta_out": 1.1756295024004788e-12
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 4234.084797187411,
+     "delta_out": 1.3439359355879747e-29
+    },
+    "qutrit_cost_per_bit": 191.76875670554605,
+    "qubit_cost_per_bit": 4234.084797187411
+   },
+   {
+    "delta0": 0.03,
+    "target": 1e-15,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 4559.194322876738,
+     "delta_out": 4.517063796782268e-36
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 4234.084797187411,
+     "delta_out": 1.3439359355879747e-29
+    },
+    "qutrit_cost_per_bit": 2876.5313506170082,
+    "qubit_cost_per_bit": 4234.084797187411
+   },
+   {
+    "delta0": 0.01,
+    "target": 1e-10,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 248.67036950720274,
+     "delta_out": 5.972816656e-17
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 242.53985010445064,
+     "delta_out": 5.8618164062500015e-15
+    },
+    "qutrit_cost_per_bit": 156.8935349537027,
+    "qubit_cost_per_bit": 242.53985010445064
+   },
+   {
+    "delta0": 0.01,
+    "target": 1e-15,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 248.67036950720274,
+     "delta_out": 5.972816656e-17
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 3638.097751566919,
+     "delta_out": 1.7624008325037733e-42
+    },
+    "qutrit_cost_per_bit": 156.8935349537027,
+    "qubit_cost_per_bit": 3638.097751566919
+   },
+   {
+    "delta0": 0.001,
+    "target": 1e-10,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 227.2612939118017,
+     "delta_out": 5.972816655999999e-26
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 226.69385885180415,
+     "delta_out": 5.861816406250001e-24
+    },
+    "qutrit_cost_per_bit": 143.38591216410362,
+    "qubit_cost_per_bit": 226.69385885180415
+   },
+   {
+    "delta0": 0.001,
+    "target": 1e-15,
+    "qutrit": {
+     "seq": [
+      "SM [[15,1,3]]_3",
+      "SM [[15,1,3]]_3"
+     ],
+     "cost": 227.2612939118017,
+     "delta_out": 5.972816655999999e-26
+    },
+    "qubit": {
+     "seq": [
+      "[[15,1,3]]_2",
+      "[[15,1,3]]_2"
+     ],
+     "cost": 226.69385885180415,
+     "delta_out": 5.861816406250001e-24
+    },
+    "qutrit_cost_per_bit": 143.38591216410362,
+    "qubit_cost_per_bit": 226.69385885180415
+   }
+  ],
+  "note": "SM-code coefficients from the paper's supplement summary (2.78 delta^3, delta* = 0.345) -- flagged; [[17,1,2]] verbatim",
+  "verdict": "with the [[17,1,2]] first stage and the Standard-Model [[15,1,3]]_3 code as the workhorse, qutrit T-state distillation works where qubit 15-to-1 cannot (delta0 0.3) and is competitive or cheaper per encoded bit at moderate noise"
+ },
+ "anomaly_code": {
+  "n_weights": 16,
+  "max_abs_cubic_sum_16": 0,
+  "cubic_sums_15": [
+   -1
+  ],
+  "pair_sums_15": [
+   -1,
+   15
+  ],
+  "code_rank": 5,
+  "weight_distribution": {
+   "0": 1,
+   "7": 20,
+   "8": 20,
+   "9": 50,
+   "10": 52,
+   "11": 70,
+   "12": 20,
+   "15": 10
+  },
+  "verdict": "all cubic sums over the 16 spinor weights vanish (SO(10) cubic anomaly freedom); removing nu^c leaves every cubic sum equal to -1, the uniform 'defect' that becomes the logical qudit of the triorthogonal [[15,1,3]]_p code (Prakash-Ramya)"
+ },
+ "synthesis": {
+  "rows": {
+   "nojump_pam3_enc": {
+    "cells": 26
+   },
+   "nojump_pam3_dec": {
+    "cells": 102
+   },
+   "nojump_pam3_enc9": {
+    "cells": 728
+   }
+  },
+  "tool": "Yosys 0.68 (yowasp-yosys), synth -flatten -noabc (internal $_MUX_/$_NOT_/... gates; ABC unavailable in the WASM build)",
+  "code_9b8s": {
+   "valid": 577,
+   "used": 512,
+   "rate": 1.125,
+   "energy_per_bit": 0.1238064236111111
+  }
+ },
+ "frontier12": {
+  "points": [
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5303030303030303,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5562770562770563,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5952380952380952,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6212121212121212,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5887445887445888,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5108225108225108,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5043290043290043,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6082251082251082,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5303030303030303,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5432900432900433,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5844155844155844,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4458874458874459,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.525974025974026,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5324675324675324,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6277056277056277,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5562770562770563,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6168831168831169,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6341991341991342,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5887445887445888,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5844155844155844,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5909090909090909,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6212121212121212,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6038961038961039,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5844155844155844,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4393939393939394,
+    "min_cut": 3,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5887445887445888,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5367965367965368,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5324675324675324,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5454545454545454,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5692640692640693,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.564935064935065,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.525974025974026,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6298701298701299,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.2857142857142857,
+    "min_cut": 3,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5367965367965368,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5324675324675324,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5303030303030303,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5627705627705628,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5432900432900433,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5324675324675324,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5584415584415584,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5627705627705628,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5238095238095238,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.551948051948052,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5497835497835498,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4329004329004329,
+    "min_cut": 3,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6471861471861472,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4393939393939394,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5562770562770563,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5584415584415584,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6103896103896104,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6406926406926406,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5324675324675324,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5562770562770563,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.48484848484848486,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5822510822510822,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6168831168831169,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5974025974025974,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.44805194805194803,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5692640692640693,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6082251082251082,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6536796536796536,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6168831168831169,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5627705627705628,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5432900432900433,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5064935064935064,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6017316017316018,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5887445887445888,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4588744588744589,
+    "min_cut": 3,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6082251082251082,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6536796536796536,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6363636363636364,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.43506493506493504,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5627705627705628,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5844155844155844,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5562770562770563,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5952380952380952,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5952380952380952,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6212121212121212,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5173160173160173,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5909090909090909,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5692640692640693,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6103896103896104,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5497835497835498,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5562770562770563,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5627705627705628,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.512987012987013,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5562770562770563,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.48484848484848486,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5692640692640693,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5627705627705628,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5238095238095238,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5952380952380952,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6428571428571429,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6017316017316018,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.43506493506493504,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4329004329004329,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5173160173160173,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.47835497835497837,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5627705627705628,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6103896103896104,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5497835497835498,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5714285714285714,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5692640692640693,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4653679653679654,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5173160173160173,
+    "min_cut": 3,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5303030303030303,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5909090909090909,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4805194805194805,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6406926406926406,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5497835497835498,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5887445887445888,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4653679653679654,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5043290043290043,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6212121212121212,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6277056277056277,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6017316017316018,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6082251082251082,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5952380952380952,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6277056277056277,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6233766233766234,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.48484848484848486,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.577922077922078,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5497835497835498,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5497835497835498,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5367965367965368,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4393939393939394,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4069264069264069,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5757575757575758,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5043290043290043,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6212121212121212,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.49134199134199136,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6341991341991342,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5432900432900433,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.6298701298701299,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5909090909090909,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5844155844155844,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.487012987012987,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.4653679653679654,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "random graph",
+    "perfect_frac": 0.5887445887445888,
+    "min_cut": 4,
+    "transversal": 2
+   },
+   {
+    "kind": "Golay self-dual",
+    "perfect_frac": 0.8571428571428571,
+    "min_cut": 4,
+    "transversal": 24
+   }
+  ],
+  "best_random_perfect_frac": 0.6536796536796536,
+  "random_transversal_hist": {
+   "2": 150
+  },
+  "golay": {
+   "perfect_frac": 0.8571428571428571,
+   "min_cut": 4,
+   "transversal": 24
+  },
+  "verdict": "random 12-qutrit graph states reach high cut-perfectness but only the trivial transversal symmetry (+-I); the Golay state is the opposite corner (24/24 transversal, 86% perfect): an explicit perfectness-vs-transversality frontier"
+ }
+}

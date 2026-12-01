@@ -20,6 +20,7 @@
   | rise | +0.031 | +0.066 | +0.150 | +0.231 |
 - **Every effect raises the floor.** A measured **y′ below the base 2.5% edge therefore excludes μ₀ criticality whatever the portal sector**. *(Correction: Passes 12752–12757 had this sign wrong.)*
 - **What a high y′ doesn't do:** a y′ above the floor does not confirm the model, because an unknown portal can raise the floor substantially.
+- **Two-sided use (Pass 12762):** a measured y′ above the scalars-only floor measures the portal. At 1.74 TeV, y′ = 0.46, 0.50, 0.55 and 0.60 (± 0.017) imply κ ≈ 0.07, 0.12, 0.18 and 0.25 (1σ upper bounds 0.10, 0.15, 0.20, 0.27).
 
 ## Experimental status and reach
 - **Excluded:** M_VL < 1.48 TeV (CMS Run 2, singlet T).
