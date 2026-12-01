@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "hidden": [
+    {
+      "Nc": 2,
+      "Nf": 1,
+      "b": 6.666666666666667,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 1.2991663861795233,
+      "UVcoupling_if_direct_PeV": 0.750074062782861,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 2,
+      "Nf": 2,
+      "b": 6,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 1.3694416132857306,
+      "UVcoupling_if_direct_PeV": 0.790647484069992,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 2,
+      "Nf": 3,
+      "b": 5.333333333333333,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 1.4525121767900786,
+      "UVcoupling_if_direct_PeV": 0.8386082962709612,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 3,
+      "Nf": 1,
+      "b": 10.333333333333334,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 1.0435155528398012,
+      "UVcoupling_if_direct_PeV": 0.6024739853356205,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 3,
+      "Nf": 2,
+      "b": 9.666666666666666,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 1.0788989595012777,
+      "UVcoupling_if_direct_PeV": 0.6229026046964697,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 3,
+      "Nf": 3,
+      "b": 9,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 1.1181443950279482,
+      "UVcoupling_if_direct_PeV": 0.6455609674622572,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 4,
+      "Nf": 1,
+      "b": 14,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 0.8965099789577577,
+      "UVcoupling_if_direct_PeV": 0.5176002776824471,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 4,
+      "Nf": 2,
+      "b": 13.333333333333334,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 0.9186493615571618,
+      "UVcoupling_if_direct_PeV": 0.5303824561859052,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    },
+    {
+      "Nc": 4,
+      "Nf": 3,
+      "b": 12.666666666666666,
+      "condensateScale": 8965115148446.09,
+      "UVcoupling": 0.9425143581144958,
+      "UVcoupling_if_direct_PeV": 0.5441609183724915,
+      "PeV_condensate_GUT_suppressed_mass": 3.7411304189463575e-12,
+      "mediator_over_Lambda_for_PeV_condensate": 1
+    }
+  ],
+  "sterile": {
+    "M": 7205557.963466142,
+    "y": 0.00015427109416971474,
+    "log": 21.050998262340105,
+    "phases": [
+      {
+        "phi": 0,
+        "bareCP": 0,
+        "alignedCP": 0,
+        "fractionalRGSplitting": 3.1726494345811594e-9,
+        "widthOverM": 4.734774109941898e-10,
+        "splitToWidth": 6.700740860940655,
+        "mnu_eV": 0.049999999999999996,
+        "extra": [
+          {
+            "independentSplittingInWidths": 0,
+            "normalizedCP": null,
+            "fractionalMassSplit": 3.172649434581159e-9
+          },
+          {
+            "independentSplittingInWidths": 0.1,
+            "normalizedCP": 0,
+            "fractionalMassSplit": 3.1444689380723803e-9
+          },
+          {
+            "independentSplittingInWidths": 1,
+            "normalizedCP": 0,
+            "fractionalMassSplit": 2.9132922759545957e-9
+          },
+          {
+            "independentSplittingInWidths": 10,
+            "normalizedCP": 0,
+            "fractionalMassSplit": 3.802322477590799e-9
+          }
+        ]
+      },
+      {
+        "phi": 0.5235987755982988,
+        "bareCP": 0.8660254037844386,
+        "alignedCP": 0,
+        "fractionalRGSplitting": 2.9077812375054017e-9,
+        "widthOverM": 4.5371331307035396e-10,
+        "splitToWidth": 6.408851478983412,
+        "mnu_eV": 0.04582575694955839,
+        "extra": [
+          {
+            "independentSplittingInWidths": 0,
+            "normalizedCP": 1.3902446057686574e-15,
+            "fractionalMassSplit": 2.9077812375054017e-9
+          },
+          {
+            "independentSplittingInWidths": 0.1,
+            "normalizedCP": 0.054565107827513476,
+            "fractionalMassSplit": 2.8782830799891914e-9
+          },
+          {
+            "independentSplittingInWidths": 1,
+            "normalizedCP": 0.5480691545656382,
+            "fractionalMassSplit": 2.633188096630432e-9
+          },
+          {
+            "independentSplittingInWidths": 10,
+            "normalizedCP": 0.7332947997239178,
+            "fractionalMassSplit": 3.43031913046307e-9
+          }
+        ]
+      },
+      {
+        "phi": 0.7853981633974483,
+        "bareCP": 0.9999999999999999,
+        "alignedCP": -2.4576284706175883e-16,
+        "fractionalRGSplitting": 2.6162337463668533e-9,
+        "widthOverM": 4.319584431843978e-10,
+        "splitToWidth": 6.0566792654403905,
+        "mnu_eV": 0.0412310562561766,
+        "extra": [
+          {
+            "independentSplittingInWidths": 0,
+            "normalizedCP": 2.4576284706175883e-16,
+            "fractionalMassSplit": 2.6162337463668533e-9
+          },
+          {
+            "independentSplittingInWidths": 0.1,
+            "normalizedCP": 0.03341138895504212,
+            "fractionalMassSplit": 2.5849739981925037e-9
+          },
+          {
+            "independentSplittingInWidths": 1,
+            "normalizedCP": 0.35976670344744516,
+            "fractionalMassSplit": 2.3209316792247856e-9
+          },
+          {
+            "independentSplittingInWidths": 10,
+            "normalizedCP": 0.9380918176862945,
+            "fractionalMassSplit": 3.0096604713952626e-9
+          }
+        ]
+      },
+      {
+        "phi": 1.0471975511965976,
+        "bareCP": 0.8660254037844387,
+        "alignedCP": 2.0066452434498967e-16,
+        "fractionalRGSplitting": 2.2878300430908403e-9,
+        "widthOverM": 4.0745341380844373e-10,
+        "splitToWidth": 5.6149487660604525,
+        "mnu_eV": 0.0360555127546399,
+        "extra": [
+          {
+            "independentSplittingInWidths": 0,
+            "normalizedCP": -4.0132904868997935e-16,
+            "fractionalMassSplit": 2.2878300430908403e-9
+          },
+          {
+            "independentSplittingInWidths": 0.1,
+            "normalizedCP": 0.020870756000770017,
+            "fractionalMassSplit": 2.254041185906055e-9
+          },
+          {
+            "independentSplittingInWidths": 1,
+            "normalizedCP": 0.23641618544199489,
+            "fractionalMassSplit": 1.961870632577022e-9
+          },
+          {
+            "independentSplittingInWidths": 10,
+            "normalizedCP": 0.9977805247808945,
+            "fractionalMassSplit": 2.514659546187965e-9
+          }
+        ]
+      },
+      {
+        "phi": 1.5707963267948966,
+        "bareCP": 1.2246467991473532e-16,
+        "alignedCP": 0,
+        "fractionalRGSplitting": 1.903589660748695e-9,
+        "widthOverM": 3.7878192879535177e-10,
+        "splitToWidth": 5.02555564570549,
+        "mnu_eV": 0.029999999999999992,
+        "extra": [
+          {
+            "independentSplittingInWidths": 0,
+            "normalizedCP": 6.123233995736762e-17,
+            "fractionalMassSplit": 1.903589660748695e-9
+          },
+          {
+            "independentSplittingInWidths": 0.1,
+            "normalizedCP": 6.123233995736762e-17,
+            "fractionalMassSplit": 1.86571146786916e-9
+          },
+          {
+            "independentSplittingInWidths": 1,
+            "normalizedCP": 6.123233995736762e-17,
+            "fractionalMassSplit": 1.5248077319533432e-9
+          },
+          {
+            "independentSplittingInWidths": 10,
+            "normalizedCP": 2.461876567359926e-16,
+            "fractionalMassSplit": 1.884229627204823e-9
+          }
+        ]
+      }
+    ]
+  },
+  "scope": "one-loop running leading log, illustrative condensate NDA coefficient1; no physical resonance transport or density-matrix calculation"
+}
