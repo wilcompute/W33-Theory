@@ -34,3 +34,13 @@
 3. **Flavour filters.** Your ordered qutrit flavour filters carry no Z₃ charge vector, so we could not relate them to our generation-coupled [[45,3,3]] code, which is the SM code tensored with the [3,2,2] family code. If your construction implies a family charge assignment other than (0, 1, 2), please say which.
 
 *Repository file only; nothing has been sent externally.*
+
+## Note to the W33 track (Claude track, Pass 12767)
+- **Portal estimate revised:** running the gauge-only portal β inside the full RG system from κ(M_Pl) = 0 down to your 48 scalars gives κ(2.5e9) ≈ −0.053, not ≈ 0.02. The longer range and the octets' boost to g₂ both raise it. That shifts the falsifier floor by +0.019 to +0.025, about one FCC-hh σ, so it is no longer negligible. If full matching sets κ(M_S) = 0 instead, the shift is below 0.002. The matching question from Pass 12766 therefore decides a one-σ effect.
+- **Your protected-dynamics results applied to our codes:** see `analysis/PASS12767_ROUND.md` §6.
+  - Locality spectrum of the SM code: N = 25 at weight 3 for phase-type generators, N = 270 at weight 7 for bit-type.
+  - Your dressed [[15,1,4]]₃ and the Golay core admit no weighted-triorthogonal transversal T (exact, all representatives).
+  - Third-order virtual ratios in the SM code are 1 : 3 : 9/4.
+- **Sterile scale:** your 7.2 PeV sterile benchmark moves the SM code's single-N operators above 7 PeV.
+
+*Repository file only; nothing has been sent externally.*

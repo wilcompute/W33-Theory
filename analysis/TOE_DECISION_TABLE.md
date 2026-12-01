@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12766)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12767)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -215,3 +215,9 @@
 | Link with DFE + FEC (12766) | goodput (t=4, 64-symbol blocks, α=0.3): slicer no-jump 1.11/1.07/0.70 vs NRZ 0.875, PAM3 ≈0; real DFE PAM3 1.39/1.39/1.31 beats no-jump 1.11 |
 | Coupled code structure (12766) | [[45,3,3]] span = S15 ⊗ C[3,2,2] + 3 generation logicals (rank 11); min nonzero weight 14 |
 | SM-code doc (12766) | https://claude.ai/artifact/2kHsV4PQLwWtSMzH7pryAj (private until shared) |
+| Twisted-charge rule (12767) | SM-code logical errors <=> gauge-neutral AND w5-twisted charges vanish (exact, 100/100 patterns); O_duNe and O_uddN excluded |
+| Regenerated portal (12767) | kappa(M_Pl)=0 -> kappa(M_S) ~ -0.053, floor +0.019 (1.74 TeV) / +0.025 (4 TeV) ~ 1 FCC sigma; kappa(M_S)=0 -> < 0.002 |
+| Family ladder (12767) | S15 x [3,1,3]: d=2; x [3,2,2]: d=3, 7.50 eps^3, 8 checks; x I3: 6.25 eps^3, 12 checks |
+| RS chiplet (12767) | RS(15,13)/GF(16) 187+596 cells, verified exactly by linearity in Yosys eval; t=1 best at sigma 0.04, t=2-3 above |
+| Random tensors (12767) | Gaussian tree networks: info per dimension peaks at d=5, not 3 -> d=3 optimum needs min-cut-saturating tensors |
+| Cross-track (12767) | SM code locality N_Z=25 (w3), N_X=270 (w7); dressed [[15,1,4]] and Golay admit no transversal T; virtual ratios 1:3:9/4 |

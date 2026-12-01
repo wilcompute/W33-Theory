@@ -1,0 +1,848 @@
+{
+ "operator_selection": {
+  "rule": "c_j = -w5(j); code membership <=> sum n w5 = 0 and sum n w5 w_a = 0 (a=1..4) over the four fields (integer, exact)",
+  "rule_matches_syndrome": true,
+  "n_neutral_patterns": 100,
+  "contents": {
+   "e^c nu^c u^c ~d^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      2,
+      2,
+      2
+     ],
+     [
+      -2,
+      2,
+      -2,
+      2,
+      2
+     ],
+     [
+      2,
+      -2,
+      -2,
+      2,
+      2
+     ]
+    ]
+   },
+   "e^c u^c ~d^c ~nu^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -4,
+      -4,
+      0,
+      0,
+      0
+     ],
+     [
+      -4,
+      0,
+      -4,
+      0,
+      0
+     ],
+     [
+      0,
+      -4,
+      -4,
+      0,
+      0
+     ]
+    ]
+   },
+   "d^c nu^c ~e^c ~u^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      0,
+      4,
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      4,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "d^c ~e^c ~nu^c ~u^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      2,
+      2,
+      -2,
+      -2
+     ],
+     [
+      2,
+      -2,
+      2,
+      -2,
+      -2
+     ],
+     [
+      2,
+      2,
+      -2,
+      -2,
+      -2
+     ]
+    ]
+   },
+   "L L e^c nu^c": {
+    "neutral_realisations": 1,
+    "code_realisations": 1,
+    "chirality": "4+0",
+    "twisted_examples": []
+   },
+   "L L e^c ~nu^c": {
+    "neutral_realisations": 1,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      -2,
+      -2,
+      -2
+     ]
+    ]
+   },
+   "nu^c ~L ~L ~e^c": {
+    "neutral_realisations": 1,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    ]
+   },
+   "~L ~L ~e^c ~nu^c": {
+    "neutral_realisations": 1,
+    "code_realisations": 1,
+    "chirality": "4+0",
+    "twisted_examples": []
+   },
+   "Q Q nu^c ~d^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      2,
+      2,
+      -2,
+      2
+     ],
+     [
+      2,
+      -2,
+      2,
+      -2,
+      2
+     ],
+     [
+      2,
+      2,
+      -2,
+      -2,
+      2
+     ]
+    ]
+   },
+   "Q Q ~d^c ~nu^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -4,
+      0,
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -4,
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      0,
+      -4,
+      -4,
+      0
+     ]
+    ]
+   },
+   "d^c nu^c ~Q ~Q": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      0,
+      0,
+      4,
+      4,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      4,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      4,
+      0
+     ]
+    ]
+   },
+   "d^c ~Q ~Q ~nu^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      2,
+      2,
+      -2
+     ],
+     [
+      -2,
+      2,
+      -2,
+      2,
+      -2
+     ],
+     [
+      2,
+      -2,
+      -2,
+      2,
+      -2
+     ]
+    ]
+   },
+   "Q nu^c u^c ~L": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      2,
+      2,
+      2
+     ],
+     [
+      -2,
+      2,
+      -2,
+      2,
+      2
+     ],
+     [
+      2,
+      -2,
+      -2,
+      2,
+      2
+     ]
+    ]
+   },
+   "Q u^c ~L ~nu^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 3,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -4,
+      -4,
+      0,
+      0,
+      0
+     ],
+     [
+      -4,
+      0,
+      -4,
+      0,
+      0
+     ],
+     [
+      0,
+      -4,
+      -4,
+      0,
+      0
+     ]
+    ]
+   },
+   "L nu^c ~Q ~u^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 3,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      0,
+      4,
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      4,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "L ~Q ~nu^c ~u^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      -2,
+      -2,
+      -2
+     ],
+     [
+      -2,
+      2,
+      2,
+      -2,
+      -2
+     ],
+     [
+      2,
+      -2,
+      2,
+      -2,
+      -2
+     ]
+    ]
+   },
+   "L Q d^c nu^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 3,
+    "chirality": "4+0",
+    "twisted_examples": [
+     [
+      0,
+      4,
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      4,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "L Q d^c ~nu^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      -2,
+      -2,
+      -2
+     ],
+     [
+      -2,
+      2,
+      2,
+      -2,
+      -2
+     ],
+     [
+      2,
+      -2,
+      2,
+      -2,
+      -2
+     ]
+    ]
+   },
+   "nu^c ~L ~Q ~d^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      2,
+      2,
+      2
+     ],
+     [
+      -2,
+      2,
+      -2,
+      2,
+      2
+     ],
+     [
+      2,
+      -2,
+      -2,
+      2,
+      2
+     ]
+    ]
+   },
+   "~L ~Q ~d^c ~nu^c": {
+    "neutral_realisations": 6,
+    "code_realisations": 3,
+    "chirality": "4+0",
+    "twisted_examples": [
+     [
+      -4,
+      -4,
+      0,
+      0,
+      0
+     ],
+     [
+      -4,
+      0,
+      -4,
+      0,
+      0
+     ],
+     [
+      0,
+      -4,
+      -4,
+      0,
+      0
+     ]
+    ]
+   },
+   "d^c d^c nu^c u^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "4+0",
+    "twisted_examples": [
+     [
+      0,
+      0,
+      4,
+      4,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      4,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      4,
+      0
+     ]
+    ]
+   },
+   "d^c d^c u^c ~nu^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      -2,
+      2,
+      2,
+      -2
+     ],
+     [
+      -2,
+      2,
+      -2,
+      2,
+      -2
+     ],
+     [
+      2,
+      -2,
+      -2,
+      2,
+      -2
+     ]
+    ]
+   },
+   "nu^c ~d^c ~d^c ~u^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "2+2",
+    "twisted_examples": [
+     [
+      -2,
+      2,
+      2,
+      -2,
+      2
+     ],
+     [
+      2,
+      -2,
+      2,
+      -2,
+      2
+     ],
+     [
+      2,
+      2,
+      -2,
+      -2,
+      2
+     ]
+    ]
+   },
+   "~d^c ~d^c ~nu^c ~u^c": {
+    "neutral_realisations": 3,
+    "code_realisations": 0,
+    "chirality": "4+0",
+    "twisted_examples": [
+     [
+      -4,
+      0,
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -4,
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      0,
+      -4,
+      -4,
+      0
+     ]
+    ]
+   }
+  },
+  "O_duNe_contents": [
+   "e^c u^c ~d^c ~nu^c",
+   "d^c nu^c ~e^c ~u^c"
+  ],
+  "verdict": "the SM code's checks are SO(10) weight charges twisted by w5 (the SU(2)_R-type direction); a gauge-neutral operator is a logical error iff its w5-twisted charges also vanish. O_duNe, the W_R-exchange operator (two right-handed currents), is gauge neutral but carries twisted colour/(B-L) charge 4, so no realisation passes; the scalar operators pass"
+ },
+ "radiative_portal": {
+  "beta": "16pi^2 dkappa/dt = 9/4 g2^4 + 1/12 g1^4 - 1/2 g2^2 g1^2 (gauge part only; kappa-proportional terms dropped, ~15% effect)",
+  "rows": [
+   {
+    "M_VL": 1740.0,
+    "kappa_M1_if_zero_at_MPL": -0.05347570795944905,
+    "kappa_1e12_if_zero_at_MPL": -0.042196620363635286,
+    "kappa_1e12_if_zero_at_M1": 0.011279133918578722,
+    "floor_zero_at_MPL": 0.44248408490876434,
+    "floor_zero_at_M1": 0.42370169878574776,
+    "floor_constant_kappa0_12761": 0.42332593376679667,
+    "floor_no_scalars": 0.4134044817536952,
+    "portal_shift_zero_at_MPL": 0.019158151141967672,
+    "portal_shift_zero_at_M1": 0.0003757650189510908
+   },
+   {
+    "M_VL": 4000.0,
+    "kappa_M1_if_zero_at_MPL": -0.05232416711563043,
+    "kappa_1e12_if_zero_at_MPL": -0.041243819392848616,
+    "kappa_1e12_if_zero_at_M1": 0.011080379507851812,
+    "floor_zero_at_MPL": 0.4102265453232312,
+    "floor_zero_at_M1": 0.3869691428159927,
+    "floor_constant_kappa0_12761": 0.38576169613715716,
+    "floor_no_scalars": 0.37264811950137483,
+    "portal_shift_zero_at_MPL": 0.024464849186074056,
+    "portal_shift_zero_at_M1": 0.0012074466788355442
+   }
+  ],
+  "verdict": "the portal cannot vanish over the whole range: gauge loops regenerate it. With kappa(M_Pl) = 0 the 48 scalars carry kappa ~ -0.05 at their threshold, raising the floor by +0.019 (1.74 TeV) to +0.025 (4 TeV), about one FCC-hh standard deviation (0.017); only a portal that vanishes at the scalar threshold itself (matching) keeps the shift below 0.002"
+ },
+ "family_codes": {
+  "rows": [
+   {
+    "code": "[3,1,3] repetition (universal rows only)",
+    "checks": 4,
+    "rank": 4,
+    "counts": {
+     "1": {
+      "logical": 0,
+      "per_output": [
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "logical": 90,
+      "per_output": [
+       60,
+       60,
+       60
+      ]
+     },
+     "3": {
+      "logical": 1380,
+      "per_output": [
+       780,
+       780,
+       780
+      ]
+     }
+    },
+    "distance": 2,
+    "eps_out_per_output_leading": "7.500 eps^2"
+   },
+   {
+    "code": "[3,2,2] (generation-coupled)",
+    "checks": 8,
+    "rank": 8,
+    "counts": {
+     "1": {
+      "logical": 0,
+      "per_output": [
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "logical": 0,
+      "per_output": [
+       0,
+       0,
+       0
+      ]
+     },
+     "3": {
+      "logical": 180,
+      "per_output": [
+       80,
+       80,
+       80
+      ]
+     }
+    },
+    "distance": 3,
+    "eps_out_per_output_leading": "7.500 eps^3"
+   },
+   {
+    "code": "[3,3,1] identity (direct sum)",
+    "checks": 12,
+    "rank": 12,
+    "counts": {
+     "1": {
+      "logical": 0,
+      "per_output": [
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "logical": 0,
+      "per_output": [
+       0,
+       0,
+       0
+      ]
+     },
+     "3": {
+      "logical": 150,
+      "per_output": [
+       50,
+       50,
+       50
+      ]
+     }
+    },
+    "distance": 3,
+    "eps_out_per_output_leading": "6.250 eps^3"
+   }
+  ],
+  "verdict": "checks-vs-error ladder: [3,1,3] (4 checks) drops to distance 2 (90 weight-2 logical patterns, 7.5 eps^2 per output) and cannot distil; [3,2,2] (8 checks) is the cheapest family code that keeps distance 3 (7.50 eps^3); identity (12 checks) gives 6.25 eps^3"
+ },
+ "chiplet": {
+  "rs": "RS(15,13) over GF(16), nibble-aligned with the 4b/4s no-jump codec (one PAM3 symbol error corrupts at most one nibble)",
+  "python_single_error_corrected": "3000/3000",
+  "yosys_cells": {
+   "rs1513_enc": 187,
+   "rs1513_dec": 596
+  },
+  "formal_single_error_proof": true,
+  "link": [
+   {
+    "sigma": 0.04,
+    "nibble_error_rate": 0.014266666666666667,
+    "frame_fail_uncoded_52b": 0.17483333333333334,
+    "frame_fail_rs": 0.015333333333333332,
+    "goodput_uncoded": 0.8251666666666666,
+    "goodput_rs": 0.8533777777777778
+   },
+   {
+    "sigma": 0.06,
+    "nibble_error_rate": 0.10523333333333333,
+    "frame_fail_uncoded_52b": 0.7616666666666667,
+    "frame_fail_rs": 0.4806666666666667,
+    "goodput_uncoded": 0.23833333333333329,
+    "goodput_rs": 0.45008888888888887
+   },
+   {
+    "sigma": 0.08,
+    "nibble_error_rate": 0.2298111111111111,
+    "frame_fail_uncoded_52b": 0.9643333333333334,
+    "frame_fail_rs": 0.896,
+    "goodput_uncoded": 0.035666666666666624,
+    "goodput_rs": 0.09013333333333332
+   },
+   {
+    "sigma": 0.1,
+    "nibble_error_rate": 0.33345555555555556,
+    "frame_fail_uncoded_52b": 0.9935,
+    "frame_fail_rs": 0.9806666666666667,
+    "goodput_uncoded": 0.00649999999999995,
+    "goodput_rs": 0.016755555555555537
+   }
+  ],
+  "energy_fJ_per_bit": 28.46875,
+  "energy_note": "(RS cells + 26 + 102 codec cells) x 0.5 fJ x activity 0.25 per 4-bit nibble; assumption flagged",
+  "verdict": "a nibble-aligned RS(15,13) turns the no-jump link's residual errors into a 13/15-rate, single-nibble-correcting frame for a few hundred extra cells, still far below one DFE tap in energy"
+ },
+ "random_tensor": {
+  "rows": [
+   {
+    "d": 2,
+    "samples": 30,
+    "r": 0.4280684135030799,
+    "r_sem": 0.008072477102930811,
+    "info_per_dim": 0.14835720695321433,
+    "ideal": 0.34657359027997264
+   },
+   {
+    "d": 3,
+    "samples": 30,
+    "r": 0.6731367072234483,
+    "r_sem": 0.005044332933795033,
+    "info_per_dim": 0.24650541950308932,
+    "ideal": 0.3662040962227033
+   },
+   {
+    "d": 4,
+    "samples": 30,
+    "r": 0.7494565161153729,
+    "r_sem": 0.0044636956206518365,
+    "info_per_dim": 0.25974183554882496,
+    "ideal": 0.34657359027997264
+   },
+   {
+    "d": 5,
+    "samples": 10,
+    "r": 0.8131934512988682,
+    "r_sem": 0.006623359477382402,
+    "info_per_dim": 0.2617568741327063,
+    "ideal": 0.32188758248682003
+   },
+   {
+    "d": 6,
+    "samples": 10,
+    "r": 0.8408952532223745,
+    "r_sem": 0.006335848758730451,
+    "info_per_dim": 0.25111367209835206,
+    "ideal": 0.2986265782046758
+   },
+   {
+    "d": 7,
+    "samples": 4,
+    "r": 0.8582397181166311,
+    "r_sem": 0.009687499131520205,
+    "info_per_dim": 0.23857962540078909,
+    "ideal": 0.277987164150759
+   }
+  ],
+  "argmax_d": 5,
+  "verdict": "random Gaussian tree networks fall short of min-cut at small d (r < 1, approaching 1 as d grows), which pushes the information-per-dimension optimum; observed argmax d = 5"
+ }
+}

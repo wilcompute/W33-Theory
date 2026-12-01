@@ -1,0 +1,447 @@
+{
+ "locality_spectrum": {
+  "classes": {
+   "X^0 Z^1": {
+    "distance": 3,
+    "N_min": 25,
+    "hs_norm_min": "1/25",
+    "histogram": [
+     0,
+     0,
+     0,
+     25,
+     55,
+     477,
+     1225,
+     3435,
+     6705,
+     22050,
+     53850,
+     261855,
+     684635,
+     1398635,
+     1580355,
+     769667
+    ]
+   },
+   "X^0 Z^2": {
+    "distance": 3,
+    "N_min": 25,
+    "hs_norm_min": "1/25",
+    "histogram": [
+     0,
+     0,
+     0,
+     25,
+     55,
+     477,
+     1225,
+     3435,
+     6705,
+     22050,
+     53850,
+     261855,
+     684635,
+     1398635,
+     1580355,
+     769667
+    ]
+   },
+   "X^1 Z^0": {
+    "distance": 7,
+    "N_min": 270,
+    "hs_norm_min": "1/270",
+    "histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     270,
+     0,
+     17145,
+     57213,
+     283500,
+     757080,
+     1391040,
+     1393200,
+     883521
+    ]
+   },
+   "X^1 Z^1": {
+    "distance": 7,
+    "N_min": 270,
+    "hs_norm_min": "1/270",
+    "histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     270,
+     0,
+     17145,
+     57213,
+     283500,
+     757080,
+     1391040,
+     1393200,
+     883521
+    ]
+   },
+   "X^1 Z^2": {
+    "distance": 7,
+    "N_min": 270,
+    "hs_norm_min": "1/270",
+    "histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     270,
+     0,
+     17145,
+     57213,
+     283500,
+     757080,
+     1391040,
+     1393200,
+     883521
+    ]
+   },
+   "X^2 Z^0": {
+    "distance": 7,
+    "N_min": 270,
+    "hs_norm_min": "1/270",
+    "histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     270,
+     0,
+     17145,
+     57213,
+     283500,
+     757080,
+     1391040,
+     1393200,
+     883521
+    ]
+   },
+   "X^2 Z^1": {
+    "distance": 7,
+    "N_min": 270,
+    "hs_norm_min": "1/270",
+    "histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     270,
+     0,
+     17145,
+     57213,
+     283500,
+     757080,
+     1391040,
+     1393200,
+     883521
+    ]
+   },
+   "X^2 Z^2": {
+    "distance": 7,
+    "N_min": 270,
+    "hs_norm_min": "1/270",
+    "histogram": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     270,
+     0,
+     17145,
+     57213,
+     283500,
+     757080,
+     1391040,
+     1393200,
+     883521
+    ]
+   }
+  },
+  "minimal_Z_decomposition": {
+   "Z^1": {
+    "Q Q e^c nu^c": 3,
+    "L L e^c nu^c": 1,
+    "L Q d^c nu^c": 3,
+    "Q Q nu^c u^c": 3,
+    "L nu^c ~Q ~u^c": 3,
+    "Q nu^c ~L ~u^c": 3,
+    "e^c nu^c ~d^c ~u^c": 3,
+    "Q nu^c ~Q ~d^c": 6
+   },
+   "Z^2": {
+    "~Q ~Q ~e^c ~nu^c": 3,
+    "~L ~L ~e^c ~nu^c": 1,
+    "~L ~Q ~d^c ~nu^c": 3,
+    "Q u^c ~L ~nu^c": 3,
+    "L u^c ~Q ~nu^c": 3,
+    "d^c u^c ~e^c ~nu^c": 3,
+    "~Q ~Q ~nu^c ~u^c": 3,
+    "Q d^c ~Q ~nu^c": 6
+   }
+  },
+  "verdict": "the SM code is strongly asymmetric: phase-type (Z) logical generators need weight 3, bit-type (X) need much more; the optimal weight-3 Z generator is the equal-weight sum of its minimum representatives, whose field contents are exactly the code's four-fermion logical errors (gauge-neutral ones = the nuSMEFT scalar N-operators)"
+ },
+ "transversal_T_test": {
+  "dressed": {
+   "G = X checks": {
+    "representatives_tested": 6561,
+    "passing_c_independent_triples": 6561,
+    "max_solution_space_dim": 0,
+    "nowhere_zero_weight_found": false,
+    "example": null
+   },
+   "X checks = c.G": {
+    "representatives_tested": 6561,
+    "passing_c_independent_triples": 0,
+    "max_solution_space_dim": 0,
+    "nowhere_zero_weight_found": false,
+    "example": null
+   }
+  },
+  "golay": {
+   "G = X checks": {
+    "representatives_tested": 243,
+    "passing_c_independent_triples": 243,
+    "max_solution_space_dim": 0,
+    "nowhere_zero_weight_found": false,
+    "example": null
+   },
+   "X checks = c.G": {
+    "representatives_tested": 243,
+    "passing_c_independent_triples": 0,
+    "max_solution_space_dim": 0,
+    "nowhere_zero_weight_found": false,
+    "example": null
+   }
+  },
+  "dressed_parameters": [
+   15,
+   1,
+   4
+  ],
+  "verdict": "exact linear-algebra test of weighted triorthogonality over all X-logical representatives"
+ },
+ "virtual_third_order": {
+  "energy_model": "H0 = Delta * #violated X checks (4 sign-bit rows, c-weighted); V = g sum (Z_j + Z_j^dag)",
+  "rows": [
+   {
+    "content": "Q Q e^c nu^c",
+    "operator": "gauge-charged",
+    "coefficient": "12",
+    "value": 12.0,
+    "share": 0.10650887573964497
+   },
+   {
+    "content": "Q Q nu^c u^c",
+    "operator": "gauge-charged",
+    "coefficient": "12",
+    "value": 12.0,
+    "share": 0.10650887573964497
+   },
+   {
+    "content": "Q nu^c ~Q ~d^c",
+    "operator": "gauge-charged",
+    "coefficient": "12",
+    "value": 12.0,
+    "share": 0.10650887573964497
+   },
+   {
+    "content": "~Q ~Q ~e^c ~nu^c",
+    "operator": "gauge-charged",
+    "coefficient": "12",
+    "value": 12.0,
+    "share": 0.10650887573964497
+   },
+   {
+    "content": "~Q ~Q ~nu^c ~u^c",
+    "operator": "gauge-charged",
+    "coefficient": "12",
+    "value": 12.0,
+    "share": 0.10650887573964497
+   },
+   {
+    "content": "Q d^c ~Q ~nu^c",
+    "operator": "gauge-charged",
+    "coefficient": "12",
+    "value": 12.0,
+    "share": 0.10650887573964497
+   },
+   {
+    "content": "Q nu^c ~L ~u^c",
+    "operator": "gauge-charged",
+    "coefficient": "6",
+    "value": 6.0,
+    "share": 0.05325443786982249
+   },
+   {
+    "content": "e^c nu^c ~d^c ~u^c",
+    "operator": "gauge-charged",
+    "coefficient": "6",
+    "value": 6.0,
+    "share": 0.05325443786982249
+   },
+   {
+    "content": "L u^c ~Q ~nu^c",
+    "operator": "gauge-charged",
+    "coefficient": "6",
+    "value": 6.0,
+    "share": 0.05325443786982249
+   },
+   {
+    "content": "d^c u^c ~e^c ~nu^c",
+    "operator": "gauge-charged",
+    "coefficient": "6",
+    "value": 6.0,
+    "share": 0.05325443786982249
+   },
+   {
+    "content": "L Q d^c nu^c",
+    "operator": "O_LNQd/O_LdQN",
+    "coefficient": "4",
+    "value": 4.0,
+    "share": 0.03550295857988166
+   },
+   {
+    "content": "~L ~Q ~d^c ~nu^c",
+    "operator": "O_LNQd/O_LdQN (h.c.)",
+    "coefficient": "4",
+    "value": 4.0,
+    "share": 0.03550295857988166
+   },
+   {
+    "content": "L nu^c ~Q ~u^c",
+    "operator": "O_QuNL",
+    "coefficient": "3",
+    "value": 3.0,
+    "share": 0.026627218934911243
+   },
+   {
+    "content": "Q u^c ~L ~nu^c",
+    "operator": "O_QuNL (h.c.)",
+    "coefficient": "3",
+    "value": 3.0,
+    "share": 0.026627218934911243
+   },
+   {
+    "content": "L L e^c nu^c",
+    "operator": "O_LNLe",
+    "coefficient": "4/3",
+    "value": 1.3333333333333333,
+    "share": 0.011834319526627219
+   },
+   {
+    "content": "~L ~L ~e^c ~nu^c",
+    "operator": "O_LNLe (h.c.)",
+    "coefficient": "4/3",
+    "value": 1.3333333333333333,
+    "share": 0.011834319526627219
+   }
+  ],
+  "total": "338/3",
+  "gauge_neutral_share": 0.14792899408284024,
+  "ratio_LNLe_LNQd_QuNL": [
+   "1",
+   "3",
+   "9/4"
+  ],
+  "verdict": "in this toy the induced logical phase generator at order g^3/Delta^2 decomposes into field monomials with fixed rational weights; the gauge-neutral part carries fixed ratios O_LNLe : O_LNQd : O_QuNL (summed over colour realisations)"
+ },
+ "rs_strength": {
+  "rows": [
+   {
+    "sigma": 0.04,
+    "nibble_error": 0.014191666666666667,
+    "RS(15,13)": {
+     "frame_fail": 0.018375,
+     "goodput": 0.8507416666666666
+    },
+    "RS(15,11)": {
+     "frame_fail": 0.001125,
+     "goodput": 0.7325083333333332
+    },
+    "RS(15,9)": {
+     "frame_fail": 0.0,
+     "goodput": 0.6
+    }
+   },
+   {
+    "sigma": 0.05,
+    "nibble_error": 0.052316666666666664,
+    "RS(15,13)": {
+     "frame_fail": 0.184125,
+     "goodput": 0.7070916666666667
+    },
+    "RS(15,11)": {
+     "frame_fail": 0.0355,
+     "goodput": 0.7072999999999999
+    },
+    "RS(15,9)": {
+     "frame_fail": 0.006625,
+     "goodput": 0.596025
+    }
+   },
+   {
+    "sigma": 0.06,
+    "nibble_error": 0.10695833333333334,
+    "RS(15,13)": {
+     "frame_fail": 0.4895,
+     "goodput": 0.4424333333333333
+    },
+    "RS(15,11)": {
+     "frame_fail": 0.213875,
+     "goodput": 0.5764916666666666
+    },
+    "RS(15,9)": {
+     "frame_fail": 0.068375,
+     "goodput": 0.558975
+    }
+   },
+   {
+    "sigma": 0.08,
+    "nibble_error": 0.22575,
+    "RS(15,13)": {
+     "frame_fail": 0.88475,
+     "goodput": 0.09988333333333331
+    },
+    "RS(15,11)": {
+     "frame_fail": 0.699125,
+     "goodput": 0.22064166666666665
+    },
+    "RS(15,9)": {
+     "frame_fail": 0.448875,
+     "goodput": 0.330675
+    }
+   }
+  ],
+  "verdict": "choose t by the noise margin: t=1 suffices at sigma <= 0.04, t=2-3 extends the working range"
+ }
+}
