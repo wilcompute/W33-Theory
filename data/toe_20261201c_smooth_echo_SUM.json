@@ -1,0 +1,74 @@
+{
+  "reachable": 91,
+  "rows": [
+    {
+      "g": 0.1,
+      "theta": 3.141592653589793,
+      "ramp": 5.0,
+      "total_time": 640.8185307179585,
+      "error": 0.00656528595577391,
+      "leakage": 1.7458989361578958e-05
+    },
+    {
+      "g": 0.1,
+      "theta": 3.141592653589793,
+      "ramp": 15.0,
+      "total_time": 665.8185307179585,
+      "error": 0.008272321622771745,
+      "leakage": 2.0520767754884106e-06
+    },
+    {
+      "g": 0.1,
+      "theta": 3.141592653589793,
+      "ramp": 30.0,
+      "total_time": 703.3185307179585,
+      "error": 0.008578559322756146,
+      "leakage": 1.2492749981546927e-07
+    },
+    {
+      "g": 0.05,
+      "theta": 3.141592653589793,
+      "ramp": 5.0,
+      "total_time": 2525.774122871834,
+      "error": 0.0016386398503753321,
+      "leakage": 3.138095128336006e-06
+    },
+    {
+      "g": 0.05,
+      "theta": 3.141592653589793,
+      "ramp": 15.0,
+      "total_time": 2550.774122871834,
+      "error": 0.0020765202235417906,
+      "leakage": 5.701470203026677e-07
+    },
+    {
+      "g": 0.05,
+      "theta": 3.141592653589793,
+      "ramp": 30.0,
+      "total_time": 2588.274122871834,
+      "error": 0.002169950796304868,
+      "leakage": 6.484590997578452e-09
+    }
+  ],
+  "primitive": [
+    {
+      "g": 0.05,
+      "theta": 2.0943951023931953,
+      "ramp": 30.0,
+      "total_time": 1750.5160819145558,
+      "error": 0.001410514880550638,
+      "leakage": 3.5626485401519146e-09
+    },
+    {
+      "g": 0.05,
+      "theta": 4.1887902047863905,
+      "ramp": 30.0,
+      "total_time": 3426.0321638291116,
+      "error": 0.0029293856697316257,
+      "leakage": 8.797015696619995e-09
+    }
+  ],
+  "SUM_error": 0.002984299374101954,
+  "SUM_projection_loss": 1.974973829621788e-08,
+  "scope": "Actual smooth ramp evolution with exact reachable sector reduction, leading local corrections and ideal intervening single-block gates. Composed projected primitives assume leakage removed between primitives; not complete coherent physical SUM nor circuit fault tolerance."
+}
