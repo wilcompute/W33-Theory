@@ -1,0 +1,12 @@
+function verify(){
+const mod=x=>(x%3+3)%3,sum=a=>a.reduce((s,v)=>s+v,0),gcd=(a,b)=>b?gcd(b,a%b):a,add=(a,b)=>{let x=a[0]*b[1]+a[1]*b[0],y=a[1]*b[1],g=gcd(x,y);return [x/g,y/g]},div=(a,b)=>{let y=a[1]*BigInt(b),g=gcd(a[0],y);return [a[0]/g,y/g]},st=x=>x.map(String);
+const C=[[1,2,2,2,1,0,1,0,0,0,0],[1,0,1,1,0,1,1,1,0,0,0],[1,0,2,0,2,0,2,1,1,0,0],[1,0,2,1,1,2,1,2,1,1,0],[1,0,2,1,2,1,0,1,2,1,1]],S=[0,2,3,4,5],a=[1,2,1,2,2],s=S.map(i=>C.filter(c=>c[i]).length),sy=e=>C.filter(c=>mod(sum(e.map((x,i)=>x*a[i]*c[S[i]])))!==0).length;
+let paths=[];for(const L of [5,6]){let t=[0n,1n],n=0;function rec(e,k,f){if(k===L){if(e.every(x=>x===1)){t=add(t,f);n++}return}for(let i=0;i<5;i++)for(let d of [1,2]){let x=e.slice();x[i]=mod(x[i]+d);let w=sy(x);if(k+1===L){if(x.every(v=>v===1))rec(x,k+1,f)}else if(w)rec(x,k+1,div(f,w))}}rec(Array(5).fill(0),0,[1n,1n]);paths.push({order:L,coefficient:st(t),count:n})}
+let K=s.reduce((r,v)=>add(r,[3n,BigInt(2*v*v)]),[0n,1n]),J=293/6400;
+const cycle=[];for(let L=3;L<=10;L++){let full=(1<<L)-1,dp=Array(full+1);dp[0]=[1n,1n];for(let b=1;b<=full;b++){let c=[0n,1n];for(let i=0;i<L;i++)if(b&(1<<i))c=add(c,dp[b^(1<<i)]);if(b!==full){let n=0;for(let i=0;i<L;i++)if(((b>>i)&1)!==((b>>((i+1)%L))&1))n++;c=div(c,n)}dp[b]=c}cycle.push([L,st(dp[full])])}
+let checks=0;for(let j=0;j<27;j++){let f=[j%3,Math.floor(j/3)%3,Math.floor(j/9)],q=f.map((v,i)=>mod(f[(i+2)%3]-v));for(let k=0;k<3;k++)for(const v of a){let ff=f.slice(),qq=q.slice(),d=mod(2*v);ff[k]=mod(ff[k]-d);qq[k]=mod(qq[k]+d);qq[(k+1)%3]=mod(qq[(k+1)%3]-d);if(!qq.every((x,i)=>mod(x+ff[i]-ff[(i+2)%3])===0))throw Error("Gauss");checks++}}
+const es=[];for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)if((i>>1)!==(j>>1))es.push([i,j]);const flip=es.filter(([i,j])=>i!==0||j!==2).concat([[4,5]]);function tri(e){let h=new Set(e.map(x=>x.join(","))),r=[];for(let a=0;a<6;a++)for(let b=a+1;b<6;b++)for(let c=b+1;c<6;c++)if([[a,b],[a,c],[b,c]].every(x=>h.has(x.join(","))))r.push([a,b,c]);return r}
+if(paths[0].coefficient.join()!=="293,400"||paths[1].coefficient.join()!=="37381,9000"||st(K).join()!=="569,1200"||checks!==405)throw Error("certificate");
+return {paths,syndrome_weights:s,K:st(K),J:[293,6400],K_over_J_coefficient:Number(K[0])/Number(K[1])/J,cycle,physical_triangle_dimension:27,gauge_updates_checked:checks,octa_triangles:tri(es),flipped_triangles:tri(flip),triangle_spectrum:"E=-2K cos(2pi sum p/3)-2J sum cos(2pi p_i/3); flat gap 6J; flux gap 3K+3J"}
+}
+console.log(JSON.stringify(verify(),null,2));
