@@ -1,0 +1,63 @@
+{
+  "full_total_singlet": 462,
+  "block_code_dimension": 25,
+  "second_order_error": 2.220446049250313e-16,
+  "internal_swap_eigenvalues": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "rows": [
+    {
+      "h": 0.1,
+      "energy_error_over_h2": 0.05146115816712648,
+      "leakage": 0.018263494663035854,
+      "gate_error": 0.3178684636404992,
+      "time": 628.3185307179585
+    },
+    {
+      "h": 0.05,
+      "energy_error_over_h2": 0.025845014513542482,
+      "leakage": 0.004478062712433931,
+      "gate_error": 0.1610916731358669,
+      "time": 2513.274122871834
+    },
+    {
+      "h": 0.025,
+      "energy_error_over_h2": 0.012945048949331016,
+      "leakage": 0.0010836663071993196,
+      "gate_error": 0.08103427914408082,
+      "time": 10053.096491487337
+    },
+    {
+      "h": 0.01,
+      "energy_error_over_h2": 0.005182553801516207,
+      "leakage": 0.0001491529983289714,
+      "gate_error": 0.03253527241314907,
+      "time": 62831.85307179586
+    }
+  ],
+  "scope": "Two physical cross-block exchanges plus collective Casimir penalty produce nontrivial second-order entangler. On separate singlet blocks projection of first-order cross exchange is scalar. Exact full global singlet numerical dynamics, not native spatial routing, fault tolerance, SUM pulse sequence or energy benchmark."
+}
