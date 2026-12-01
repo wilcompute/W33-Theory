@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "kind": "X",
+      "weight": 4,
+      "total": 1152,
+      "rejected": 612,
+      "accepted": 540,
+      "nontrivialData": 360,
+      "wrongReadout": 360
+    },
+    {
+      "kind": "X",
+      "weight": 3,
+      "total": 800,
+      "rejected": 396,
+      "accepted": 404,
+      "nontrivialData": 270,
+      "wrongReadout": 270
+    },
+    {
+      "kind": "X",
+      "weight": 4,
+      "total": 1152,
+      "rejected": 612,
+      "accepted": 540,
+      "nontrivialData": 360,
+      "wrongReadout": 360
+    },
+    {
+      "kind": "Z",
+      "weight": 4,
+      "total": 1152,
+      "rejected": 612,
+      "accepted": 540,
+      "nontrivialData": 360,
+      "wrongReadout": 360
+    },
+    {
+      "kind": "Z",
+      "weight": 5,
+      "total": 1504,
+      "rejected": 828,
+      "accepted": 676,
+      "nontrivialData": 450,
+      "wrongReadout": 450
+    },
+    {
+      "kind": "Z",
+      "weight": 4,
+      "total": 1152,
+      "rejected": 612,
+      "accepted": 540,
+      "nontrivialData": 360,
+      "wrongReadout": 360
+    }
+  ],
+  "acceptedFaults": 3240,
+  "repeatCount": 6480,
+  "maxRounds": 4,
+  "idealSingleErrorRecovery": 56,
+  "scope": "Abstract seven-block qutrit Clifford circuit Pauli fault audit, one fault and no input error OR one input error and fault-free correction. Verified cat preparation, adjacent parity verification, controlled Pauli transversal one cat per data block, individual X readouts, two consecutive equal full syndromes. All nonidentity Pauli faults after each one-/two-qutrit location enumerated, rejected cat discarded. No leakage, coherent multi-location errors, physical exchange control synthesis, correlated faults or threshold theorem. Idle data single-site faults are trivially one error and fit same repeated-syndrome argument."
+}
