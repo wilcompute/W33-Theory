@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "Ward": {
+    "sites": 27,
+    "edge_variables": 189,
+    "gauge_coordinates": 78,
+    "left_inverse_residual": 2.4424906541753444e-15,
+    "checks": 16,
+    "energyErr": 1.4210854715202004e-14,
+    "closureErr": 1.8238602468242006e-15,
+    "physErr": 2.7257317694529284e-15,
+    "wardErr": 2.9482587573549657e-10,
+    "baseComm": 0.00005993947330740723
+  },
+  "TT": {
+    "controls": 124,
+    "maxcone": 1.3322676295501878e-15,
+    "maxscreen": 1.4432899320127035e-15,
+    "thetaMin": 0.12734526996607162,
+    "thetaMax": 0.2495042340330797,
+    "transfer": "two independent Mehler kernels, eigenvalue ratios exp[-theta(n_plus+n_cross)]"
+  },
+  "compact": {
+    "quadrature": 256,
+    "projected_rotation_overlap": 0.9999999999999991,
+    "projected_boost_overlap": 0.762675347917086,
+    "covariance_residual": 1.1102230246251565e-16,
+    "quotient_tangent_spin": 1
+  }
+}
