@@ -1,0 +1,68 @@
+{
+  "census": {
+    "8": {
+      "n": 15,
+      "edgeCount": 14,
+      "triOrder": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "magneticVirtual": 4.166666666666667,
+      "electricVirtual": 7
+    },
+    "9": {
+      "n": 10,
+      "edgeCount": 15,
+      "triOrder": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "magneticVirtual": 4.25,
+      "electricVirtual": 7.5
+    }
+  },
+  "controls": [
+    {
+      "q": 2,
+      "oldEdges": 9,
+      "newEdges": 10,
+      "states": 512,
+      "flat": 16,
+      "covarianceChecks": 2560
+    },
+    {
+      "q": 3,
+      "oldEdges": 9,
+      "newEdges": 10,
+      "states": 19683,
+      "flat": 81,
+      "covarianceChecks": 98415
+    }
+  ],
+  "formula": "On Z_q edge toric code with H0=J sum (1-P_flat)+J sum(1-P_Gauss), unit X perturbation creates one violation per incident triangle; Z creates two vertex violations. For q>2 choose V=-h(X+X†) giving -2h²/(J n) per edge, q2 V=-hX gives -h²/(J n). At fixed incidence total, sum reciprocal favors nonuniformity. Local 2-3 edge extension e34=e30+e04 is gauge-equivariant on all edge labels, and maps flat sectors bijectively. This derives a protected isometry but not a microscopic geometry flip amplitude or regularity."
+}
