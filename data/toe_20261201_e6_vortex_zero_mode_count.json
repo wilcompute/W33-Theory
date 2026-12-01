@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "coupled_native_blocks": 5,
+  "unpaired_native_lines": 12,
+  "mixed_flux_bounds": {
+    "common_field_c_ranges": [
+      [
+        "1/5",
+        "3/5"
+      ],
+      [
+        "1/5",
+        "3/5"
+      ],
+      [
+        "1/5",
+        "3/5"
+      ],
+      [
+        "1/10",
+        "7/10"
+      ],
+      [
+        "1/10",
+        "7/10"
+      ]
+    ],
+    "unpaired_flux_absolute_upper_bounds": {
+      "10": "1",
+      "11": "0",
+      "12": "3/5",
+      "13": "3/5",
+      "14": "3/5",
+      "15": "3/10",
+      "16": "3/10",
+      "17": "3/10",
+      "19": "3/10",
+      "20": "3/10",
+      "21": "3/10",
+      "23": "4/5"
+    }
+  },
+  "radial_identity_signs": [
+    {
+      "chirality": -1,
+      "region": "m<=-1",
+      "boundary_m": -1,
+      "sign_of_radial_identity_derivative": 1,
+      "minimum_absolute_coefficients": [
+        "9/10",
+        "3/10",
+        "8/5"
+      ]
+    },
+    {
+      "chirality": -1,
+      "region": "m>=1",
+      "boundary_m": 1,
+      "sign_of_radial_identity_derivative": -1,
+      "minimum_absolute_coefficients": [
+        "1",
+        "6/5",
+        "1/10"
+      ]
+    },
+    {
+      "chirality": 1,
+      "region": "m>=0",
+      "boundary_m": 0,
+      "sign_of_radial_identity_derivative": 1,
+      "minimum_absolute_coefficients": [
+        "1",
+        "6/5",
+        "1/10"
+      ]
+    },
+    {
+      "chirality": 1,
+      "region": "m<=-2",
+      "boundary_m": -2,
+      "sign_of_radial_identity_derivative": -1,
+      "minimum_absolute_coefficients": [
+        "9/10",
+        "3/10",
+        "8/5"
+      ]
+    }
+  ],
+  "exceptional_angular_sectors": [
+    {
+      "chirality": -1,
+      "m": 0,
+      "obstruction": "only square-integrable infinity branch is singular at the origin"
+    },
+    {
+      "chirality": 1,
+      "m": -1,
+      "obstruction": "only regular origin branch is positive and grows exponentially"
+    }
+  ],
+  "normalizable_zero_modes_for_two_nonzero_yukawas": 0
+}
