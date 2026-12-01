@@ -43,6 +43,7 @@
 | 49/12 (12) | u^c d^c e^c ×3, QQd^c ×6, LQu^c ×3 | charged |
 | **169/32 (4)** | **L L e^c ×1, L Q d^c ×3** | **neutral** |
 
+- **Corrected in Pass 12773:** with conjugate fields allowed, 7 logicals are gauge-neutral. The 169/32 class holds the 4 *holomorphic* ones (no conjugates). The mixed-chirality O_QuNL (L N Q̄ ū, ×3) sits in the lowest class, 27/8. The statement below holds for unconjugated triples only.
 - **The match:** the highest-K/J class is exactly the hypercharge-neutral triples. These are the only logicals that form gauge-invariant operators with N (O_LNLe, O_LNQd), with the same field content as the lepton-number-violating R-parity couplings λ, λ′. The same holds for p = 5.
 - **Shared site:** all four pass through the charged-lepton component e_L (T₃ = −½, Q = −1).
 - **Why it is the most unbalanced:** e^c sits in 1 check and L in 3–4.

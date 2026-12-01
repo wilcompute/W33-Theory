@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12772)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12773)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -248,3 +248,8 @@
 | Muon decay on O_LNLe (12772) | g^S_LR = -3/2 kappa, |g^S_LR| < 0.050 (TWIST final) -> Lambda/sqrt(C) > 0.95 TeV, irrelevant next to the pion (290 TeV) |
 | Full portal band (12772) | lambda_1 profiled: Delta = 2 lambda_78 + lambda_x/4 in [-0.056, 0.060] (1 sigma), [-0.088, 0.094] (2 sigma) |
 | J-amplified Ramsey (12772) | Z = Delta/12J flat under J -> A J at h/K = 0.1 (102 gates instead of 5414) but the +7 % deconfined-edge dressing at h/K = 0.3 is erased for A >= 4: cheap only where there is nothing to see |
+| Matter charge gap derived (12773) | conjugate logical of the SM code has weight 7 (hopping: 3) -> g_m = 66.6 g^7/Delta^6, g_m/J = (66.6/C_J)(g/Delta)^4; crossover needs g/Delta >= 0.31-0.43 (non-perturbative) -> SM-code vertices on the Higgs side, derived |
+| Universal crossover (12773) | 2x2 torus with matter: g* = 2.34 J (2.31-2.36 over J = 0.05-0.245, h/K = 0.1, 0.3) |
+| Chirality selection rule (12773) | all twists, standard and flipped: K/J 169/32 = the 4 holomorphic invariants (LLe^cN, LQd^cN); the mixed-chirality O_QuNL (x3) sits in 27/8; 49/12 holds none (corrects 12772) |
+| Copy-resolved portal band (12773) | Delta = 2 lambda_78 + lambda_x/4 in [-0.055, 0.056] (1 sigma), [-0.080, 0.083] (2 sigma); per-copy average was within ~10 % |
+| Differential Ramsey (12773) | phase differences among the 12 flat configurations vanish by symmetry; the 12772 "+7 %" was a multiplet beat; next: Ramsey between different symmetry components of the multiplet |

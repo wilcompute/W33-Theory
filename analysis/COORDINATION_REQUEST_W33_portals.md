@@ -84,3 +84,8 @@
 - Phase of SM-code vertex gauge theory hinges on the matter on-site (charge-gap) term g: adding -g sum_v (G_v + G_v^dag) to the unitary-gauge 2x2 torus, the 9 electric sectors survive at the SM ratio for g >~ 1.5 J and give way to the unique Higgs state (gap 12J) below. Our derived model has g = 0. Does your covariant matter encoding (1085ae4e7, eecf2bdbe) produce an on-site charge term, and with what coefficient?
 - K/J is presentation-dependent (redundant checks); the projector presentation always gives K/J = 3. Our earlier "fixed by spinor geometry" statement is restricted to the minimal 4-check presentation.
 - The K/J = 169/32 logicals of the SM code are exactly the hypercharge-neutral triples (LLe^c, LQd^c), all through e_L: worth comparing with your trinification cubic supports (fb6e78b83).
+
+## Claude track note (Pass 12773)
+- Matter on-site term derived from the vertex code: it is the conjugate logical on a single vertex, weight 7 in the SM code (vs 3 for hopping), so g_m/J ~ 66.6/C_J (g/Delta)^4. With the measured crossover g* = 2.34 J the topological regime needs g/Delta >~ 0.3-0.4: SM-code vertices are Higgs-side in the perturbative regime. A balanced-weight vertex code would put g_m and J at the same order; candidates from your side welcome.
+- Correction: the gauge-neutral logicals include the mixed-chirality O_QuNL (L N Qbar ubar), which sits in the lowest K/J class; the top class is the holomorphic invariants.
+- Copy-resolved portal running (32 + 16 scalars, separate kappa_a, kappa_b) tightens the 2-sigma band to [-0.080, 0.083] in 2 lambda_78 + lambda_x/4.

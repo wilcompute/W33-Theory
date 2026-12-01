@@ -1,0 +1,263 @@
+{
+ "matter_onsite": {
+  "conjugate_logical_min_weight": 7,
+  "n_min_weight_reps": 20,
+  "weight_spectrum": {
+   "7": 20,
+   "9": 50,
+   "10": 22,
+   "11": 60,
+   "15": 10
+  },
+  "C_m": "751676704299841/11291722444800",
+  "C_m_float": 66.56882579025832,
+  "C_m_dag": "751676704299841/11291722444800",
+  "C_J_values": [
+   "1",
+   "1/2",
+   "1/3",
+   "1/4"
+  ],
+  "ratio": "g_m / J = (C_m / C_J) (g/Delta)^4",
+  "gstar_over_J_used": 2.3361923984267152,
+  "g_over_Delta_at_crossover": {
+   "1/4": 0.3060514417131429,
+   "1/3": 0.3288736768561887,
+   "1/2": 0.36395855204211014,
+   "1": 0.43282209965456553
+  },
+  "verdict": "the conjugate logical has weight 7, so the matter charge gap is generated only at order g^7/Delta^6 while hopping is g^3/Delta^2: g_m / J ~ (g/Delta)^4 << 1.5 throughout the perturbative regime. SM-code vertices therefore sit on the Higgs side (deconfined needs g_m >~ g* = 2.34 J, Pass 12773 phase scan) -- the Pass 12770 verdict is derived, not an artefact of g = 0"
+ },
+ "selection_rule": {
+  "standard w1": {
+   "logical": "nu^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "standard w2": {
+   "logical": "nu^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "standard w3": {
+   "logical": "nu^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "standard w4": {
+   "logical": "nu^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "standard w5": {
+   "logical": "nu^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "flipped w1": {
+   "logical": "e^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "flipped w2": {
+   "logical": "e^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "flipped w3": {
+   "logical": "e^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "flipped w4": {
+   "logical": "e^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  },
+  "flipped w5": {
+   "logical": "e^c",
+   "classes": {
+    "27/8": {
+     "charged": 6,
+     "neutral": 3
+    },
+    "49/12": {
+     "charged": 12,
+     "neutral": 0
+    },
+    "169/32": {
+     "charged": 0,
+     "neutral": 4
+    }
+   },
+   "neutral_classes": [
+    "27/8",
+    "169/32"
+   ],
+   "top": "169/32",
+   "neutral_equals_top_class": false
+  }
+ }
+}
