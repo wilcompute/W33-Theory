@@ -1,0 +1,81 @@
+{
+  "dim": 10240,
+  "reduced": 768,
+  "interior_gap": 1.6515353956594367,
+  "elimination_norm": 9.848764377720792,
+  "rows": [
+    {
+      "a": 0,
+      "index": -2,
+      "schur_gap": 3.8315016412615504,
+      "perturbation_row_bound": 0.0,
+      "commutator": 0.0,
+      "full_gap_lower_bound": 0.014032250597968459,
+      "certified_from_zero": true
+    },
+    {
+      "a": 0.01,
+      "index": -2,
+      "schur_gap": 3.8153860842307137,
+      "perturbation_row_bound": 0.5024916458750723,
+      "commutator": 0.031622012394234074,
+      "full_gap_lower_bound": 0.014032250597968459,
+      "certified_from_zero": true
+    },
+    {
+      "a": 0.03,
+      "index": -2,
+      "schur_gap": 3.722872779917417,
+      "perturbation_row_bound": 1.5222733226754037,
+      "commutator": 0.09484769828854503,
+      "full_gap_lower_bound": 0.014032250597968459,
+      "certified_from_zero": true
+    },
+    {
+      "a": 0.06,
+      "index": -2,
+      "schur_gap": 3.499403879245181,
+      "perturbation_row_bound": 3.0881733272120266,
+      "commutator": 0.18957166375419504,
+      "full_gap_lower_bound": 0.014032250597968459,
+      "certified_from_zero": true
+    },
+    {
+      "a": 0.1,
+      "index": -2,
+      "schur_gap": 3.138691974768563,
+      "perturbation_row_bound": 5.241462568440121,
+      "commutator": 0.31546451362686334,
+      "full_gap_lower_bound": 0.014032250597968459,
+      "certified_from_zero": false
+    },
+    {
+      "a": 0.2,
+      "index": -2,
+      "schur_gap": 2.120639067353992,
+      "perturbation_row_bound": 10.930137647690984,
+      "commutator": 0.6263726235722844,
+      "full_gap_lower_bound": 0.014032250597968459,
+      "certified_from_zero": false
+    },
+    {
+      "a": 0.4,
+      "index": -1,
+      "schur_gap": 0.11100780196182655,
+      "perturbation_row_bound": 23.417867415288278,
+      "commutator": 1.2169822697230805,
+      "full_gap_lower_bound": 0.0009431764523799624,
+      "certified_from_zero": false
+    },
+    {
+      "a": 0.8,
+      "index": 0,
+      "schur_gap": 1.1445116372012336,
+      "perturbation_row_bound": 51.032469077617876,
+      "commutator": 2.169256239383058,
+      "full_gap_lower_bound": 0.009724329340871493,
+      "certified_from_zero": false
+    }
+  ],
+  "gauge_spectrum_error": 7.105427357601002e-13
+}

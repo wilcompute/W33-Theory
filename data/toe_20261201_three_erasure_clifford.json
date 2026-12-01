@@ -1,0 +1,19 @@
+{
+  "inner_kl": 1.1102230246251565e-15,
+  "outer_choi": 2.220446049250313e-16,
+  "three_erasure_patterns": 816,
+  "pattern_counts": {
+    "[0, 0, 3]": 60,
+    "[0, 1, 2]": 540,
+    "[1, 1, 1]": 216
+  },
+  "gate_errors": {
+    "X": 0.0,
+    "Z": 4.0029660424867215e-16,
+    "Fourier inverse": 4.742874840267547e-16,
+    "quadratic phase squared": 1.3975597306338632e-15,
+    "SUM": 0.0
+  },
+  "exchange_lie_rank": 25,
+  "scope": "Composable exact Choi recovery for all known three-erasure patterns; logical Clifford gates transversal across inner blocks, not physical transversal on 18 sites. Exchange Lie controllability, no pulse compilation or circuit-level fault tolerance."
+}
