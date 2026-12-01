@@ -1,0 +1,129 @@
+{
+ "mixing_partner": {
+  "ratio_start": 0.3191489361702128,
+  "ratio_end": 0.31914893617021267,
+  "lambda_mix": -0.08799408735251286,
+  "lambda_equiv_single": -0.08799408735250425,
+  "verdict": "y'/y_t is exactly RG-invariant (one loop) and lambda depends only on |Y|^2 = y_top^2: AS fixes |Y| but not the ratio (no lock), and the mixing partner leaves the quartic zero where the SM puts it (only O(y'^2 v^2/M^2) threshold effects). The programme needs the 'second-top' structure (own doublet + singlet), which is exactly the AS-excluded case: the no-go has no gap"
+ },
+ "hyperbolic_54": {
+  "tiles": 11,
+  "legs": 36,
+  "boundary": 25,
+  "pure": true,
+  "rt": [
+   {
+    "L": 1,
+    "S_min": 1,
+    "S_max": 1,
+    "S_mean": 1.0
+   },
+   {
+    "L": 2,
+    "S_min": 2,
+    "S_max": 2,
+    "S_mean": 2.0
+   },
+   {
+    "L": 3,
+    "S_min": 3,
+    "S_max": 3,
+    "S_mean": 3.0
+   },
+   {
+    "L": 4,
+    "S_min": 4,
+    "S_max": 4,
+    "S_mean": 4.0
+   },
+   {
+    "L": 5,
+    "S_min": 5,
+    "S_max": 5,
+    "S_mean": 5.0
+   },
+   {
+    "L": 6,
+    "S_min": 6,
+    "S_max": 6,
+    "S_mean": 6.0
+   },
+   {
+    "L": 7,
+    "S_min": 7,
+    "S_max": 7,
+    "S_mean": 7.0
+   },
+   {
+    "L": 8,
+    "S_min": 6,
+    "S_max": 8,
+    "S_mean": 7.6
+   },
+   {
+    "L": 9,
+    "S_min": 7,
+    "S_max": 9,
+    "S_mean": 8.2
+   },
+   {
+    "L": 10,
+    "S_min": 8,
+    "S_max": 10,
+    "S_mean": 8.8
+   },
+   {
+    "L": 11,
+    "S_min": 9,
+    "S_max": 11,
+    "S_mean": 9.4
+   },
+   {
+    "L": 12,
+    "S_min": 10,
+    "S_max": 10,
+    "S_mean": 10.0
+   }
+  ],
+  "centre_min_interval": 12
+ },
+ "black_holes": {
+  "rows": [
+   {
+    "case": "no hole (bulk fixed)",
+    "horizon_legs": 0,
+    "boundary_legs": 25,
+    "S_boundary": 0,
+    "S_horizon": 0
+   },
+   {
+    "case": "central tile removed",
+    "horizon_legs": 5,
+    "boundary_legs": 25,
+    "S_boundary": 5,
+    "S_horizon": 5
+   },
+   {
+    "case": "centre + edge ring removed",
+    "horizon_legs": 10,
+    "boundary_legs": 15,
+    "S_boundary": 10,
+    "S_horizon": 10
+   }
+  ],
+  "verdict": "with the bulk in a pure state, S(boundary) equals the number of horizon legs (in log 3): a discrete Bekenstein-Hawking law S = (horizon area in bonds) x log 3, i.e. 1/4G = ln 3 per bond"
+ },
+ "window_vs_limits": {
+  "cms_run2_singlet_excl_TeV": 1.48,
+  "run3_pair_limit": "not found (Dec 2026 search)",
+  "decisive_window_TeV": [
+   1.48,
+   2.5
+  ],
+  "floor_at_edges": {
+   "1.48": 0.42811041783187703,
+   "2.5": 0.3984379445759228
+  },
+  "verdict": "the y'-decisive window 1.5-2.5 TeV is open; HL-LHC (~2-2.3 TeV pair reach) covers most of it for discovery, FCC-hh for y'"
+ }
+}

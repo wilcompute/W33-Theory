@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12754)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12755)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -159,3 +159,7 @@
 | Non-universal f_y (12754) | interacting fixed point needs larger partner charges → y′/y_t = 1.07–2.11; no 0 < y′ < y_t |
 | Qutrit stabilizer holography (12754) | 6- and 26-tile codes exact; RT integer entropies; centre recoverable from 38/80 boundary legs |
 | Portal rescue (12754) | nκ² 2.2–3.8 restores λ(M_Pl)=0 but λ dips to −0.05…−0.16 → unstable: fails |
+| Mixing partner (12755) | y′/y_t RG-invariant and λ depends only on |Y|²: no AS lock, but no effect on μ0 → the AS no-go has no gap |
+| {5,4} qutrit HaPPY (12755) | 11 tiles, 25 boundary legs; centre recoverable from 12/25; S(L) slope drops to 0.6 beyond L = 7 |
+| Discrete black holes (12755) | S(boundary) = horizon bonds × log 3 exactly (5 and 10) |
+| Window vs limits (12755) | CMS Run 2 singlet T > 1.48 TeV; decisive window 1.48–2.5 TeV open |
