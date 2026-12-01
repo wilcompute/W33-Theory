@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12760)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12761)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -186,3 +186,8 @@
 | Hardware crossover (12760) | qutrit per-bit 2Q error ×5.7 (SC) / ×23 (ions) worse; break-even 0.48% / 0.16% |
 | c validation (12760) | combined 6.60±0.18 vs analytic HaPPY 9/ln(2+√3) = 6.834 (pull −1.3), below bound 7.59 |
 | Transversal Cliffords (12760) | full SL(2,3) transversal on qutrit Golay [[11,1,5]]; only ±I on the [[5,1,3]] tile code |
+| W33 benchmark in the floor (12761) | 48 (3,2,1/6) at 2.5e9 + 96 (8,2,−½) at 2.1e12 GeV: floor +0.010 (gauge) and +0.03…+0.23 for portal 0.05–0.3; **portal effects raise the floor** (sign corrected) → the base 2.5% edge is a portal-proof exclusion line |
+| Golay distillation (12761) | strange-state threshold 0.387 but success 1/1728: ~1e6× more raw states per bit than 15-to-1 at ε0 = 1e-3 |
+| No-jump encoder (12761) | Verilog 4b/4s LUT (17 valid blocks → 16), E/bit 0.141, verified full-swing-free |
+| Edge-inflation c (12761) | 6.42 ± 0.25 vs JZE edge 6.234 (vertex: 6.60 vs 6.834) |
+| Golay-tile networks (12761) | 12-leg Golay tile imperfect (min 6:6 cut 4 trits) but chains keep 24/24 transversal Cliffords |

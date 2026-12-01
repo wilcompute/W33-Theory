@@ -1,0 +1,310 @@
+{
+ "msd": {
+  "rows": {
+   "0.01->1e-10": {
+    "qubit_15to1": {
+     "rounds": 2,
+     "eps_out": 1.5006250000000004e-12,
+     "raw_per_output": 264.84492593905924
+    },
+    "qutrit_golay": {
+     "rounds": 2,
+     "eps_out": 8.716873380582233e-17,
+     "raw_per_output": 361304064.0
+    },
+    "qubit_raw_per_bit": 264.84492593905924,
+    "qutrit_raw_per_bit": 227957484.0638861
+   },
+   "0.01->1e-15": {
+    "qubit_15to1": {
+     "rounds": 3,
+     "eps_out": 1.182727177819825e-34,
+     "raw_per_output": 3972.6738891753107
+    },
+    "qutrit_golay": {
+     "rounds": 2,
+     "eps_out": 8.716873380582233e-17,
+     "raw_per_output": 361304064.0
+    },
+    "qubit_raw_per_bit": 3972.6738891753107,
+    "qutrit_raw_per_bit": 227957484.0638861
+   },
+   "0.001->1e-10": {
+    "qubit_15to1": {
+     "rounds": 2,
+     "eps_out": 1.5006250000000003e-21,
+     "raw_per_output": 228.42651586300713
+    },
+    "qutrit_golay": {
+     "rounds": 2,
+     "eps_out": 8.716873380582227e-26,
+     "raw_per_output": 361304064.0
+    },
+    "qubit_raw_per_bit": 228.42651586300713,
+    "qutrit_raw_per_bit": 227957484.0638861
+   },
+   "0.001->1e-15": {
+    "qubit_15to1": {
+     "rounds": 2,
+     "eps_out": 1.5006250000000003e-21,
+     "raw_per_output": 228.42651586300713
+    },
+    "qutrit_golay": {
+     "rounds": 2,
+     "eps_out": 8.716873380582227e-26,
+     "raw_per_output": 361304064.0
+    },
+    "qubit_raw_per_bit": 228.42651586300713,
+    "qutrit_raw_per_bit": 227957484.0638861
+   }
+  },
+  "thresholds": {
+   "qubit_15to1": 0.141,
+   "qutrit_golay": 0.387,
+   "qubit_5qubit": 0.345
+  },
+  "verdict": "the Golay strange-state routine tolerates far noisier inputs (threshold 0.387 vs 0.141) but its 1/1728 post-selection makes it ~1e3-1e5x costlier per bit at moderate input noise; it is the right tool only when inputs are too noisy for 15-to-1, e.g. as a first stage followed by cheaper rounds"
+ },
+ "encoder": {
+  "valid_blocks": 17,
+  "lut": [
+   [
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    2,
+    1
+   ],
+   [
+    1,
+    2,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    2,
+    1
+   ],
+   [
+    2,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    1
+   ],
+   [
+    0,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    2,
+    1
+   ],
+   [
+    2,
+    1,
+    0,
+    1
+   ]
+  ],
+  "energy_per_bit": 0.140625,
+  "stream_symbols": 80000,
+  "no_full_swing": true,
+  "verilog": "analysis/hw/nojump_pam3_4b4s.v",
+  "gate_estimate": "16-entry 4-in/8-out LUT ~ 40-60 2-input gates; decoder 16-way compare ~ 80 gates; 1 cycle"
+ },
+ "edge_inflation": {
+  "layer_sizes": [
+   1,
+   5,
+   15,
+   40,
+   105
+  ],
+  "tiles": 166,
+  "boundary": 380,
+  "S_mean": [
+   2.5,
+   4.0,
+   5.0,
+   5.4,
+   6.0,
+   6.9,
+   7.2,
+   7.8,
+   9.3,
+   9.8,
+   10.3
+  ],
+  "c": 6.416875922256006,
+  "c_err": 0.25186920694072495,
+  "JZE_edge_dimer": 6.234260763705082,
+  "JZE_vertex": 6.833931457501863
+ },
+ "golay_tiles": {
+  "extended_selfdual": true,
+  "tile_6cut_entropies": {
+   "min": 4,
+   "max": 6,
+   "maximal_fraction": 0.8571428571428571
+  },
+  "chains": {
+   "2": {
+    "legs": 22,
+    "transversal": 24
+   },
+   "3": {
+    "legs": 32,
+    "transversal": 24
+   }
+  },
+  "verdict": "the 12-leg Golay tile is not perfect (some 6|6 cuts below 6 trits), so it is not a HaPPY tile; but chains of Golay tiles keep a transversal Clifford group (bipartite M / PMP pattern) -- the trade-off between holographic perfectness and transversal gates is explicit"
+ },
+ "w33_floor": {
+  "benchmark": "88e2d23 elementary E6 mass band: 48 real (3,2,1/6) at 2.5e9 GeV, 96 real (8,2,-1/2) at 2.147e12 GeV (other track, a1f3f0678)",
+  "delta_b": {
+   "below": {
+    "Y": 0.2222222222222222,
+    "two": 2.0,
+    "three": 1.3333333333333333
+   },
+   "above": {
+    "Y": 4.0,
+    "two": 4.0,
+    "three": 6.0
+   }
+  },
+  "rows": [
+   {
+    "M_VL": 1740.0,
+    "kappa": 0.0,
+    "floor": 0.42332593376679667,
+    "floor_no_scalars": 0.4134044817536952,
+    "shift": 0.009921452013101462
+   },
+   {
+    "M_VL": 1740.0,
+    "kappa": 0.05,
+    "floor": 0.44400109649590547,
+    "floor_no_scalars": 0.4134044817536952,
+    "shift": 0.03059661474221026
+   },
+   {
+    "M_VL": 1740.0,
+    "kappa": 0.1,
+    "floor": 0.47953848098631174,
+    "floor_no_scalars": 0.4134044817536952,
+    "shift": 0.06613399923261654
+   },
+   {
+    "M_VL": 1740.0,
+    "kappa": 0.2,
+    "floor": 0.5636525409962237,
+    "floor_no_scalars": 0.4134044817536952,
+    "shift": 0.15024805924252854
+   },
+   {
+    "M_VL": 1740.0,
+    "kappa": 0.3,
+    "floor": 0.6446654542606617,
+    "floor_no_scalars": 0.4134044817536952,
+    "shift": 0.23126097250696648
+   },
+   {
+    "M_VL": 4000.0,
+    "kappa": 0.0,
+    "floor": 0.38576169613715716,
+    "floor_no_scalars": 0.37264811950137483,
+    "shift": 0.013113576635782331
+   },
+   {
+    "M_VL": 4000.0,
+    "kappa": 0.05,
+    "floor": 0.41304638876829325,
+    "floor_no_scalars": 0.37264811950137483,
+    "shift": 0.04039826926691842
+   },
+   {
+    "M_VL": 4000.0,
+    "kappa": 0.1,
+    "floor": 0.4568855230811983,
+    "floor_no_scalars": 0.37264811950137483,
+    "shift": 0.08423740357982346
+   },
+   {
+    "M_VL": 4000.0,
+    "kappa": 0.2,
+    "floor": 0.5497452156459421,
+    "floor_no_scalars": 0.37264811950137483,
+    "shift": 0.1770970961445673
+   },
+   {
+    "M_VL": 4000.0,
+    "kappa": 0.3,
+    "floor": 0.6348128967500782,
+    "floor_no_scalars": 0.37264811950137483,
+    "shift": 0.2621647772487034
+   }
+  ],
+  "sign_correction": "portal and W33 gauge effects RAISE the floor (delta beta_lambda > 0 needs larger y'); Passes 12752-12757 had the sign wrong (called them floor-lowering and drew a 'lower edge - 0.05' robust line). Correct statement: the base lower 2.5% edge is itself the portal-proof exclusion line; above it, an unknown portal can raise the floor by up to ~0.23 (kappa = 0.3), so a y' above the floor is not confirming"
+ },
+ "deliverable_figure": "analysis/figures/pass12761_falsifier_curve.png"
+}

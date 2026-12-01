@@ -24,7 +24,7 @@
 5. **Black-hole "trits" are Schwarzschild-only.** Highly damped QNMs → T_H ln 3, verified to 0.28% up to n = 1280. But Reissner–Nordström → ln 5 as Q → 0, Kerr → mΩ_H, and LQG state counting is bit-like (γ = 0.2375).
 
 ## Open
-- the W33 track's tree-level Higgs-portal couplings to sub-μ₀ scalars (they could shift the floor by 0.01–0.05);
+- the W33 benchmark scalars raise the floor by +0.01 (gauge running) plus +0.03 to +0.23 for portal κ = 0.05–0.3 (Pass 12761). Portal effects only raise the floor, so the base 2.5% edge stays a portal-proof exclusion line;
 - a Run 3 vector-like-quark pair limit;
 - the realistic FCC-hh single-production systematics (~8% needed).
 

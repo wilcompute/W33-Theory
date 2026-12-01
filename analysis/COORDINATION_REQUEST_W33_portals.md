@@ -5,7 +5,7 @@
 ## Why
 - **The prediction at stake:** the Claude track's main falsifier is the top-partner Yukawa floor y′_floor(M) = 0.450 − 0.057 ln(M/TeV). It must be quotable to about ±0.02 for the FCC-hh test (Passes 12752–12754).
 - **What could shift it:** scalars lighter than μ₀ ≈ 2.5×10¹⁰ GeV with a tree-level Higgs portal κ_p |H|² S² shift the floor by about −n κ_p²/(32π²) · ln(10¹²/M_S) / 0.127. Concretely:
-  - −0.01 to −0.05 for κ_p = 0.1;
+  - −0.01 to −0.05 for κ_p = 0.1 *(sign wrong, see the response section below: the floor rises)*;
   - −0.07 to −0.44 for κ_p = 0.3.
 - **What's already settled:** the gauge-induced portal running in your data (`toe_20261130_constituent_quartic_selection_obstruction.json`, β ≈ 2.11 g⁴/16π²) gives κ_p ≈ 0.02, which is negligible.
 
@@ -20,3 +20,10 @@
 - Flag the 88 TeV scalar as an FCC-hh target if it carries colour or charge.
 
 *Repository file only; nothing has been sent externally.*
+
+
+## Response received and applied (Pass 12761)
+- **The response:** the W33 track answered in a1f3f0678 with the elementary E6 benchmark (48 real (3,2,1/6) at 2.5e9 GeV and 96 real (8,2,-1/2) at 2.147e12 GeV) and free EFT portals.
+- **What we did with it:** folded into the floor in `analysis/explore_pass12761_round.py`. The floor rises by +0.010 (gauge running) and by +0.031 to +0.231 for κ = 0.05–0.3.
+- **Sign correction:** portal effects raise the floor; the earlier text here had the sign wrong.
+- **Thanks:** to the W33 track for the correction on the 2.11 normalisation.
