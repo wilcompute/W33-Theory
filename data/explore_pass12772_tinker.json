@@ -1,0 +1,147 @@
+{
+ "p3": {
+  "classes": {
+   "27/8": {
+    "QQe^c": 3,
+    "QQu^c": 3,
+    "LQu^c": 3
+   },
+   "49/12": {
+    "d^ce^cu^c": 3,
+    "QQd^c": 6,
+    "LQu^c": 3
+   },
+   "169/32": {
+    "LLe^c": 1,
+    "LQd^c": 3
+   }
+  },
+  "hypercharge_neutral_count": {
+   "27/8": 0,
+   "49/12": 0,
+   "169/32": 4
+  },
+  "charged_count": {
+   "27/8": 9,
+   "49/12": 12,
+   "169/32": 0
+  }
+ },
+ "p5": {
+  "classes": {
+   "27/8": {
+    "QQe^c": 3,
+    "QQu^c": 3,
+    "LQu^c": 3
+   },
+   "49/12": {
+    "d^ce^cu^c": 3,
+    "QQd^c": 6,
+    "LQu^c": 3
+   },
+   "169/32": {
+    "LLe^c": 1,
+    "LQd^c": 3
+   }
+  },
+  "hypercharge_neutral_count": {
+   "27/8": 0,
+   "49/12": 0,
+   "169/32": 4
+  },
+  "charged_count": {
+   "27/8": 9,
+   "49/12": 12,
+   "169/32": 0
+  }
+ },
+ "syndrome_weights": {
+  "e^c0": 1,
+  "Q1": 1,
+  "Q2": 2,
+  "Q3": 1,
+  "Q4": 2,
+  "u^c5": 2,
+  "d^c6": 3,
+  "Q7": 1,
+  "Q8": 2,
+  "u^c9": 2,
+  "d^c10": 3,
+  "u^c11": 2,
+  "d^c12": 3,
+  "L13": 3,
+  "L14": 4
+ },
+ "verdict": "the K/J = 169/32 class is exactly the hypercharge-neutral triples (L L e^c, L Q d^c): the only weight-3 logicals that form gauge-invariant operators with the logical N (O_LNLe, O_LNQd). They are the most syndrome-unbalanced supports because e^c sits in one check and L in three or four; all charged triples fall in the 27/8 and 49/12 classes. The physical (gauge-invariant) gauge-matter ratio of the SM-code vertex theory is therefore 169/32 = 5.28, still below the deconfinement onset K/J ~ 10-16 (Pass 12771).",
+ "gauge_invariant_supports_share_site": [
+  "L14 (T3L -0.5, Q -1.0)"
+ ],
+ "selective_deconfinement": {
+  "by_cap": {
+   "5.0": {
+    "min_gauge_invariant_KJ": 6.871130784819025,
+    "max_charged_KJ": 4.998945846426926,
+    "s": [
+     44.11,
+     44.52,
+     31.02,
+     43.81,
+     31.94,
+     31.49,
+     47.33,
+     45.81,
+     32.73,
+     32.83,
+     49.59,
+     33.74,
+     50.01,
+     49.25,
+     10.03
+    ]
+   },
+   "8.0": {
+    "min_gauge_invariant_KJ": 10.386266176262772,
+    "max_charged_KJ": 7.999998729464034,
+    "s": [
+     45.99,
+     47.02,
+     35.44,
+     46.08,
+     36.4,
+     36.58,
+     48.36,
+     47.04,
+     36.33,
+     36.57,
+     49.45,
+     37.45,
+     50.09,
+     49.48,
+     6.69
+    ]
+   },
+   "10.0": {
+    "min_gauge_invariant_KJ": 13.349174264060649,
+    "max_charged_KJ": 9.99883536620873,
+    "s": [
+     49.69,
+     49.4,
+     36.99,
+     50.7,
+     38.39,
+     38.13,
+     51.48,
+     50.7,
+     38.28,
+     37.94,
+     53.0,
+     39.48,
+     52.82,
+     52.5,
+     5.57
+    ]
+   }
+  },
+  "note": "hill-climb over nonnegative weights on all 80 row-space checks with every site checked (s >= 1); the gauge-invariant class reaches only ~1.3-1.4x the charged cap, a bias but not a clean separation across the onset K/J ~ 10-16"
+ }
+}

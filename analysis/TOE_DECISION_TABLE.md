@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12771)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12772)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -242,3 +242,9 @@
 | E6 d-tensor portal (12771) | I_d = 1/3 - O78/2 + I_x exactly (rank 3 on 243 states): no new direction; |2 lambda_78 + lambda_x/4| <= 0.04 is complete |
 | 12J Ramsey on qutrits (12771) | SM-code gap: 102 two-qutrit gates (contrast 0.90 at 1e-3, 0.26 at 1.3e-2); Golay plateau: >= 5400 gates, invisible |
 | Flipped vs pion, CORRECTED (12771) | eps_P^ee in [-1.5e-7, 7.1e-7] (interfering; 12770 used the wrong-flavour 2.8e-4 bound) -> eps_S = 7 eps_P <= 5e-6, pion beats beta Fierz ~600x; reach ~290 TeV vs 12 TeV |
+| Dynamical matter at SM K/J (12772) | with matter charge gap g: 9 sectors split ~7 J^2/g; at J = 12/49 topological for g = 3, 1 (spread/gap 0.03, 0.27), Higgs for g <= 0.3 (E1-E0 -> 12J); predicted crossover g* ~ 1.5 J ~ 0.37 confirmed; phase set by g/J, and the vertex-code model has g = 0 |
+| K/J vs presentation (12772) | all 25 SM-code logicals can be raised to K/J >= 16 by redundant check weight 8-19; full-row-space (projector) presentation gives K/J = 3 for every code (s_i = p^k - p^(k-1)) |
+| Gauge-invariant logical class (12772) | K/J = 169/32 class = exactly the hypercharge-neutral triples L L e^c, L Q d^c (with N: O_LNLe, O_LNQd; RPV lambda, lambda' content), all through e_L; weighting biases them only ~1.35x over charged |
+| Muon decay on O_LNLe (12772) | g^S_LR = -3/2 kappa, |g^S_LR| < 0.050 (TWIST final) -> Lambda/sqrt(C) > 0.95 TeV, irrelevant next to the pion (290 TeV) |
+| Full portal band (12772) | lambda_1 profiled: Delta = 2 lambda_78 + lambda_x/4 in [-0.056, 0.060] (1 sigma), [-0.088, 0.094] (2 sigma) |
+| J-amplified Ramsey (12772) | Z = Delta/12J flat under J -> A J at h/K = 0.1 (102 gates instead of 5414) but the +7 % deconfined-edge dressing at h/K = 0.3 is erased for A >= 4: cheap only where there is nothing to see |

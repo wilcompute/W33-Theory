@@ -1,0 +1,337 @@
+{
+ "presentation": {
+  "rowspace_size": 80,
+  "supports": 25,
+  "unbalanceable": 25,
+  "min_extra_weight_for_KJ16": 8,
+  "max_extra_weight_for_KJ16": 19,
+  "full_rowspace_s": [
+   54
+  ],
+  "full_rowspace_KJ": "3 (all s equal)",
+  "examples": [
+   {
+    "support": [
+     0,
+     1,
+     2
+    ],
+    "s0": [
+     1,
+     1,
+     2
+    ],
+    "KJ0": "27/8",
+    "unbalance": {
+     "w": 10,
+     "light_leg": 0,
+     "rows_available": 18,
+     "s": [
+      1,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "support": [
+     0,
+     3,
+     4
+    ],
+    "s0": [
+     1,
+     1,
+     2
+    ],
+    "KJ0": "27/8",
+    "unbalance": {
+     "w": 10,
+     "light_leg": 0,
+     "rows_available": 18,
+     "s": [
+      1,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "support": [
+     0,
+     5,
+     6
+    ],
+    "s0": [
+     1,
+     2,
+     3
+    ],
+    "KJ0": "49/12",
+    "unbalance": {
+     "w": 9,
+     "light_leg": 0,
+     "rows_available": 18,
+     "s": [
+      1,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "support": [
+     0,
+     7,
+     8
+    ],
+    "s0": [
+     1,
+     1,
+     2
+    ],
+    "KJ0": "27/8",
+    "unbalance": {
+     "w": 10,
+     "light_leg": 0,
+     "rows_available": 18,
+     "s": [
+      1,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "support": [
+     0,
+     9,
+     10
+    ],
+    "s0": [
+     1,
+     2,
+     3
+    ],
+    "KJ0": "49/12",
+    "unbalance": {
+     "w": 9,
+     "light_leg": 0,
+     "rows_available": 18,
+     "s": [
+      1,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "best_single_row": {
+   "row": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "w": 24,
+   "frac_KJ_ge_16": 0.72,
+   "min_KJ": 3.375,
+   "max_KJ": 40.60721371882086
+  }
+ },
+ "muon_decay": {
+  "gS_LR": -1.5,
+  "gT_LR": 0.125,
+  "limits": {
+   "gS_LR": 0.05,
+   "gT_LR": 0.015
+  },
+  "reach_TeV_over_sqrt_C": {
+   "scalar": 0.9536059595031902,
+   "tensor": 0.5025944703900618
+  },
+  "flipped_ratio_C_LNLe_over_C_ledq": 0.4444444444444444,
+  "implied_gS_LR_at_pion_limit": 2.359447158947553e-07,
+  "note": "requires m_N < m_mu - m_e; for a heavy (seesaw) N the operator does not enter muon decay at tree level"
+ },
+ "portal_fit": {
+  "profile": [
+   {
+    "Delta": -0.12,
+    "min_shift": 0.060256529672217535,
+    "kappa_a": 0.08000399685432473,
+    "kappa_b": -0.039996003145675266
+   },
+   {
+    "Delta": -0.11,
+    "min_shift": 0.05192729212278426,
+    "kappa_a": 0.07000560067164145,
+    "kappa_b": -0.03999439932835855
+   },
+   {
+    "Delta": -0.1,
+    "min_shift": 0.044480582946766635,
+    "kappa_a": 0.060005066784060423,
+    "kappa_b": -0.03999493321593958
+   },
+   {
+    "Delta": -0.09,
+    "min_shift": 0.03574132860949407,
+    "kappa_a": 0.050003588735812614,
+    "kappa_b": -0.03999641126418738
+   },
+   {
+    "Delta": -0.08,
+    "min_shift": 0.028619826213757023,
+    "kappa_a": 0.04012816770266193,
+    "kappa_b": -0.039871832297338074
+   },
+   {
+    "Delta": -0.07,
+    "min_shift": 0.023360487066552343,
+    "kappa_a": 0.03608754663895485,
+    "kappa_b": -0.033912453361045154
+   },
+   {
+    "Delta": -0.06,
+    "min_shift": 0.018912234056465627,
+    "kappa_a": 0.03500421153358674,
+    "kappa_b": -0.02499578846641326
+   },
+   {
+    "Delta": -0.05,
+    "min_shift": 0.013858576097261347,
+    "kappa_a": 0.037811658056014864,
+    "kappa_b": -0.012188341943985138
+   },
+   {
+    "Delta": -0.04,
+    "min_shift": 0.009085779708387904,
+    "kappa_a": 0.03460489869503039,
+    "kappa_b": -0.005395101304969611
+   },
+   {
+    "Delta": -0.03,
+    "min_shift": 0.005269914406717444,
+    "kappa_a": 0.03162712357296491,
+    "kappa_b": 0.0016271235729649128
+   },
+   {
+    "Delta": -0.02,
+    "min_shift": 0.002424794589770654,
+    "kappa_a": 0.02853498762873895,
+    "kappa_b": 0.00853498762873895
+   },
+   {
+    "Delta": -0.01,
+    "min_shift": 0.0006805244817911213,
+    "kappa_a": 0.02519759349558621,
+    "kappa_b": 0.015197593495586212
+   },
+   {
+    "Delta": -0.0,
+    "min_shift": 9.49975548943996e-05,
+    "kappa_a": 0.021842544985043864,
+    "kappa_b": 0.021842544985043864
+   },
+   {
+    "Delta": 0.01,
+    "min_shift": 0.0006769007298596913,
+    "kappa_a": 0.01855437605372464,
+    "kappa_b": 0.028554376053724642
+   },
+   {
+    "Delta": 0.02,
+    "min_shift": 0.0023984226935922846,
+    "kappa_a": 0.01540702473210974,
+    "kappa_b": 0.03540702473210974
+   },
+   {
+    "Delta": 0.03,
+    "min_shift": 0.005163037919634002,
+    "kappa_a": 0.012576859703686114,
+    "kappa_b": 0.04257685970368611
+   },
+   {
+    "Delta": 0.04,
+    "min_shift": 0.00888064429760036,
+    "kappa_a": 0.009857352443799644,
+    "kappa_b": 0.049857352443799643
+   },
+   {
+    "Delta": 0.05,
+    "min_shift": 0.013249569070651446,
+    "kappa_a": 0.010329157658739185,
+    "kappa_b": 0.06032915765873919
+   },
+   {
+    "Delta": 0.06,
+    "min_shift": 0.01696068548413033,
+    "kappa_a": 0.010783158939562571,
+    "kappa_b": 0.07078315893956257
+   },
+   {
+    "Delta": 0.07,
+    "min_shift": 0.021127397486234534,
+    "kappa_a": 0.009224407315814295,
+    "kappa_b": 0.0792244073158143
+   },
+   {
+    "Delta": 0.08,
+    "min_shift": 0.025585138538201786,
+    "kappa_a": 0.009208221506096655,
+    "kappa_b": 0.08920822150609665
+   },
+   {
+    "Delta": 0.09,
+    "min_shift": 0.031299545971975894,
+    "kappa_a": -3.5894774324743723e-06,
+    "kappa_b": 0.08999641052256752
+   },
+   {
+    "Delta": 0.1,
+    "min_shift": 0.03978678805014322,
+    "kappa_a": -0.010005067525680275,
+    "kappa_b": 0.08999493247431974
+   },
+   {
+    "Delta": 0.11,
+    "min_shift": 0.05020861120376915,
+    "kappa_a": -0.020005600671641453,
+    "kappa_b": 0.08999439932835855
+   },
+   {
+    "Delta": 0.12,
+    "min_shift": 0.059194256096008646,
+    "kappa_a": -0.030003997595944586,
+    "kappa_b": 0.0899960024040554
+   }
+  ],
+  "sigma": 0.017,
+  "band_1sigma": [
+   -0.05610399136013841,
+   0.060102785945038345
+  ],
+  "band_2sigma": [
+   -0.0878336085253987,
+   0.09357391174885284
+  ],
+  "single_kappa_min": {
+   "kappa": 0.02,
+   "shift": 0.00018463717328204288
+  },
+  "region": "FCC-hh at the base band: 2 lambda_78 + lambda_x/4 in band_1sigma (1 sigma) / band_2sigma (2 sigma); lambda_1 free",
+  "caveat": "per-copy additivity of the floor shift is an approximation (the shift enters through sum_copies kappa_c^2 in beta_lambda_H); copy-resolved running would sharpen it"
+ }
+}
