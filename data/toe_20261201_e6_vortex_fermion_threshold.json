@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "native_blocks": {
+    "triplet_blocks": [
+      [
+        1,
+        0,
+        26
+      ],
+      [
+        3,
+        2,
+        25
+      ],
+      [
+        5,
+        4,
+        24
+      ],
+      [
+        7,
+        6,
+        22
+      ],
+      [
+        9,
+        8,
+        18
+      ]
+    ],
+    "unpaired_weight_ids": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      23
+    ],
+    "unpaired_fluxes": [
+      "1",
+      "0",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5"
+    ],
+    "coupled_left_weyl_fluxes_in_each_block": [
+      "-2/5",
+      "-3/5",
+      "2/5"
+    ]
+  },
+  "winding_descendant": {
+    "angular_sector": 0,
+    "chirality_sign": -1,
+    "regular_origin_dimension": 2,
+    "mixed_normalizable_infinity_dimension": 1,
+    "allowed_nonintegrable_tail": "r^(-3/5)",
+    "norm_squared_growth_from_tail": "R^(4/5)",
+    "outer_boundary_controls": [
+      {
+        "winding_yukawa": 1,
+        "nonwinding_yukawa": 0,
+        "rescaled_light_tail_at_20_40_60": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_scaled_residual": 1.961822077207382e-08
+      },
+      {
+        "winding_yukawa": 1,
+        "nonwinding_yukawa": 0.1,
+        "rescaled_light_tail_at_20_40_60": [
+          0.16339321337560694,
+          0.16339318565777108,
+          0.163393185517156
+        ],
+        "max_scaled_residual": 1.977238431090963e-08
+      },
+      {
+        "winding_yukawa": 1,
+        "nonwinding_yukawa": 0.5,
+        "rescaled_light_tail_at_20_40_60": [
+          0.9297303851073684,
+          0.9297302907921866,
+          0.9297302899920995
+        ],
+        "max_scaled_residual": 1.9509685144826173e-08
+      },
+      {
+        "winding_yukawa": 1,
+        "nonwinding_yukawa": 0.5,
+        "rescaled_light_tail_at_20_40_60": [
+          0.9297303902319226,
+          0.9297302932219058,
+          0.9297302921058661
+        ],
+        "max_scaled_residual": 1.972101389480355e-08
+      },
+      {
+        "winding_yukawa": 1,
+        "nonwinding_yukawa": 1,
+        "rescaled_light_tail_at_20_40_60": [
+          2.4483489393871003,
+          2.4483489545105375,
+          2.4483489524037263
+        ],
+        "max_scaled_residual": 1.986084975507446e-08
+      }
+    ]
+  }
+}

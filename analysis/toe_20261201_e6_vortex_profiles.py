@@ -26,9 +26,8 @@ def native_metric(weights, roots, ids, witness):
     return gram, canonical, determinant, y
 
 
-def vortex(gram, outer, tol):
+def vortex_profile(gram, outer, tol):
     c = np.asarray(gram,dtype=float)
-    c_inverse = np.linalg.inv(c)
     n = np.array([1.,0.])
     inner = 1e-5
     mesh = np.geomspace(inner,outer,430)
@@ -45,6 +44,14 @@ def vortex(gram, outer, tol):
 
     result = solve_bvp(rhs,boundary,mesh,start,tol=tol,max_nodes=12000)
     assert result.success, result.message
+    return inner,result
+
+
+def vortex(gram, outer, tol):
+    c = np.asarray(gram,dtype=float)
+    c_inverse = np.linalg.inv(c)
+    n = np.array([1.,0.])
+    inner,result = vortex_profile(gram,outer,tol)
 
     def densities(r):
         logs = result.sol(r)[:2]
