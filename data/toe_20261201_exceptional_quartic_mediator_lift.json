@@ -1,0 +1,49 @@
+{
+  "original_dimension": 186,
+  "original_rank": 120,
+  "mediators": [
+    {
+      "name": "U",
+      "type": "Hermitian End(27)",
+      "real": 729
+    },
+    {
+      "name": "V",
+      "type": "Hermitian End(27)",
+      "real": 729
+    },
+    {
+      "name": "W",
+      "type": "complex End(27)",
+      "real": 1458
+    },
+    {
+      "name": "B",
+      "type": "complex End(27)",
+      "real": 1458
+    }
+  ],
+  "potential_residuals": [
+    "U-H_x^dagger H_x",
+    "V-H_y^dagger H_y",
+    "W-UV",
+    "B-AW",
+    "AB-B-6W"
+  ],
+  "proof": "Linearized first four residuals solve uniquely for dU,dV,dW,dB in terms of original variables. Substitution in last residual gives derivative of original residual. Thus kernel is isomorphic to original kernel; positive sum of squares has same zero set after projection. Gauge covariance by conjugation. All residuals at most quadratic in fields; arbitrary positive scales supply dimensions. No quantum matching or minimal completion.",
+  "auxiliary_dimension": 4374,
+  "total_dimension": 4560,
+  "rank": 4494,
+  "nullity": 66,
+  "control": {
+    "chain_rule_fd": [
+      0,
+      -5.551115123125783e-11,
+      -1.3877787807814457e-11,
+      1.3877787807814457e-11,
+      -0.38286147371890955
+    ],
+    "expected_final": -0.3828614737199999,
+    "error": 1.0903500324843662e-12
+  }
+}
