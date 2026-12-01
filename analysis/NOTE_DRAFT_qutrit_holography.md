@@ -35,7 +35,8 @@
   - The {5,4} patch peaks at 11 trits (N = 25), against 12 for a random GF(3) graph state. The holographic code sits just below the random maximum because of the minimal-cut constraint.
 
 ## 4. What did not work (honest limits)
-- **No log law yet:** a two-ring {5,4} patch (41 tiles, 126 legs) is too small to show the CFT log law. S(L) is still close to linear, at about 0.62 per leg, and no central charge is claimed.
+- **Log law: superseded in Pass 12757.** The two-ring patch (126 legs) was still linear. The three-ring {5,4} code (201 tiles, 355 boundary qutrits) shows S = 2.40 ln L + 0.35 (residual 1.4, against 26.3 for linear), giving **c_eff ≈ 7.2 in log-3 units**. This is finite-size and measured over about two decades.
+- **Islands (Pass 12757):** with a 5-leg hole, the hole becomes decodable from the radiation after 53–66 of 95 emissions, just after the Page peak at 44–54.
 - **Quasinormal-mode trits are not universal:** asymptotic quasinormal frequencies give T_H ln 3 only for Schwarzschild, verified to 0.28%. Reissner–Nordström gives ln 5 as Q → 0, and Kerr gives mΩ_H. LQG state counting is bit-like (γ = 0.2375), so the "black holes are trits" idea is not supported, even though the qutrit area quantum 4 ln 3 l_P² coincides with Hod's.
 
 ## 5. Related oscillator result
