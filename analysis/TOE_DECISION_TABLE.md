@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12762)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12763)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -196,3 +196,8 @@
 | Anomaly = triorthogonality (12762) | all 125 cubic sums over the 16 SO(10) weights vanish; removing νᶜ leaves all = −1 (the logical defect) |
 | Synthesised encoders (12762) | Yosys: 4b/4s enc 26 cells, dec 102; 9b/8s enc 728 |
 | 12-qutrit frontier (12762) | random graph states ≤ 65% perfect and 2/24 transversal; Golay 86% and 24/24 |
+| SM code rebuilt (12763) | sign-bit rows + weighted triorthogonality over GF(3): Z-distance 3, 50 weight-3 logical patterns on 25 supports → exactly 6.25 ε³, threshold 0.2298 (reproduces Prakash–Ramya) |
+| Four-fermion operators (12763) | 7 of 25 minimal supports are gauge-neutral, B- and L-conserving (L L e^c νᶜ, L Q d^c νᶜ, Q u^c L̄ ν̄ᶜ); 18 not neutral in this convention |
+| Three generations (12763) | Z3 family cubic sums ≡ 0 mod 3; flavour-universal 45-qudit code has d = 2 (direct sum keeps 3) |
+| No-jump eye (12763) | 1-tap ISI: eye ×1.14 / ×1.5 / ×4 at α = 0.1 / 0.2 / 0.3; opens a closed eye at α = 0.4 |
+| Essay (12763) | ESSAY_where_ternary_matters.md |

@@ -1,0 +1,531 @@
+{
+ "sm_code": {
+  "construction": "sign bits s1..s4 + 1",
+  "coefficients": [
+   1,
+   1,
+   2,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   2,
+   1,
+   1,
+   2
+  ],
+  "dual0_dim": 11,
+  "dual_dim": 10,
+  "Z_distance": 3,
+  "logical_weight_counts": [
+   0,
+   0,
+   0,
+   50,
+   110,
+   954,
+   2450,
+   6870,
+   13410,
+   21420,
+   25080,
+   23130,
+   14950,
+   7630,
+   1710,
+   334
+  ],
+  "trivial_weight_counts": [
+   1,
+   0,
+   0,
+   0,
+   150,
+   242,
+   1590,
+   3150,
+   6870,
+   10430,
+   12852,
+   11400,
+   7710,
+   3450,
+   1090,
+   114
+  ],
+  "leading_coeff": 6.25,
+  "threshold": 0.2297517759249336,
+  "n_min_supports": 25,
+  "eps_out_samples": {
+   "0.01": 6.516016633325169e-06,
+   "0.05": 0.0009758559483272559,
+   "0.1": 0.010091427485492377,
+   "0.2": 0.13715377107520996
+  }
+ },
+ "four_fermion": {
+  "field_counts": {
+   "e^c": 1,
+   "Q": 6,
+   "u^c": 3,
+   "d^c": 3,
+   "L": 2
+  },
+  "operators": [
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "e^c",
+     "nu^c"
+    ],
+    "dB": 0.666667,
+    "dL": -2,
+    "Y": 1.333333,
+    "Q": 1.333333,
+    "BL": 2.666667
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "e^c",
+     "nu^c"
+    ],
+    "dB": 0.666667,
+    "dL": -2,
+    "Y": 1.333333,
+    "Q": 1.333333,
+    "BL": 2.666667
+   },
+   {
+    "fields": [
+     "d^c",
+     "e^c",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": -0.666667,
+    "dL": -2,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "e^c",
+     "nu^c"
+    ],
+    "dB": 0.666667,
+    "dL": -2,
+    "Y": 1.333333,
+    "Q": 1.333333,
+    "BL": 2.666667
+   },
+   {
+    "fields": [
+     "d^c",
+     "e^c",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": -0.666667,
+    "dL": -2,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "d^c",
+     "e^c",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": -0.666667,
+    "dL": -2,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "L",
+     "L",
+     "e^c",
+     "nu^c"
+    ],
+    "dB": 0,
+    "dL": 0,
+    "Y": 0.0,
+    "Q": 0.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": -0.333333,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": -0.333333,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": 0.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": 0.0,
+    "Q": 0.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": -2.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": -0.333333,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": 0.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": 0.0,
+    "Q": 0.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "Q",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "BL": 1.333333
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": -2.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": 0.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "nu^c",
+     "u^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": -2.0,
+    "BL": 0.0
+   },
+   {
+    "fields": [
+     "L",
+     "Q",
+     "d^c",
+     "nu^c"
+    ],
+    "dB": 0.0,
+    "dL": 0,
+    "Y": 0.0,
+    "Q": 0.0,
+    "BL": 0.0
+   }
+  ],
+  "classes": [
+   {
+    "fields": "Q Q e^c nu^c",
+    "dB": 0.666667,
+    "dL": -2,
+    "Y": 1.333333,
+    "Q": 1.333333,
+    "count": 3
+   },
+   {
+    "fields": "d^c e^c nu^c u^c",
+    "dB": -0.666667,
+    "dL": -2,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "count": 3
+   },
+   {
+    "fields": "L L e^c nu^c",
+    "dB": 0,
+    "dL": 0,
+    "Y": 0.0,
+    "Q": 0.0,
+    "count": 1
+   },
+   {
+    "fields": "Q Q nu^c u^c",
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": -0.333333,
+    "Q": 0.666667,
+    "count": 3
+   },
+   {
+    "fields": "Q Q d^c nu^c",
+    "dB": 0.333333,
+    "dL": -1,
+    "Y": 0.666667,
+    "Q": 0.666667,
+    "count": 6
+   },
+   {
+    "fields": "L Q nu^c u^c",
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": 0.0,
+    "count": 3
+   },
+   {
+    "fields": "L Q d^c nu^c",
+    "dB": 0.0,
+    "dL": 0,
+    "Y": 0.0,
+    "Q": 0.0,
+    "count": 3
+   },
+   {
+    "fields": "L Q nu^c u^c",
+    "dB": 0.0,
+    "dL": 0,
+    "Y": -1.0,
+    "Q": -2.0,
+    "count": 3
+   }
+  ]
+ },
+ "three_generations": {
+  "family_anomaly_sums_mod3": {
+   "q1q1f": 0,
+   "q1q2f": 0,
+   "q1q3f": 0,
+   "q1q4f": 0,
+   "q1q5f": 0,
+   "q1ff": 0,
+   "q2q2f": 0,
+   "q2q3f": 0,
+   "q2q4f": 0,
+   "q2q5f": 0,
+   "q2ff": 0,
+   "q3q3f": 0,
+   "q3q4f": 0,
+   "q3q5f": 0,
+   "q3ff": 0,
+   "q4q4f": 0,
+   "q4q5f": 0,
+   "q4ff": 0,
+   "q5q5f": 0,
+   "q5ff": 0,
+   "fff": 0
+  },
+  "nonzero": {},
+  "k": 3,
+  "rows": 7,
+  "min_logical_weight_le2": 2,
+  "verdict": "three SO(10) generations with a Z3 family charge: the mixed cubic Z3 sums mod 3 listed; removing the three nu^c gives a 45-qudit code with three logical qudits and no logical error of weight <= 2 (distance >= 3) -- it is the direct sum of three SM codes unless family-dependent charges couple the blocks"
+ },
+ "eye": {
+  "rows": [
+   {
+    "alpha": 0.1,
+    "unconstrained": 0.35,
+    "no_jump": 0.4,
+    "gain": 1.142857142857143
+   },
+   {
+    "alpha": 0.2,
+    "unconstrained": 0.19999999999999996,
+    "no_jump": 0.29999999999999993,
+    "gain": 1.5
+   },
+   {
+    "alpha": 0.3,
+    "unconstrained": 0.04999999999999999,
+    "no_jump": 0.19999999999999998,
+    "gain": 4.000000000000001
+   },
+   {
+    "alpha": 0.4,
+    "unconstrained": -0.10000000000000003,
+    "no_jump": 0.09999999999999998,
+    "gain": null
+   }
+  ],
+  "verdict": "forbidding full-swing transitions removes the worst ISI patterns: the vertical eye opening grows with channel memory -- a second, signal-integrity benefit of the no-jump code on top of the energy saving"
+ }
+}
