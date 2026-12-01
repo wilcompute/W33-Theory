@@ -2,6 +2,11 @@
 
 *Draft note (Claude track, Passes 12747–12751). Code: `analysis/explore_pass1274{7,9}_*.py`, `analysis/explore_pass12750_asfloor.py`, `analysis/explore_pass12750_ascombine.py`. Not submitted.*
 
+> **Update (Pass 12752), read first.**
+> - **What the fixed point requires:** suppose gravity's Yukawa anomalous dimension f_y is *universal*, as in the standard asymptotic-safety picture. Then the joint interacting fixed point of y_t and y′ requires y′(M_Pl) = y_t(M_Pl), because their beta functions differ only by the exchange 9/2 ↔ 3 and share the gauge terms.
+> - **Why that fails:** it needs a low-energy y′ of 0.59–0.85, which drives λ(M_Pl) to between −0.08 and −0.20, so no λ* boundary condition can be met. The Gaussian alternative, y′ → 0, removes the partner Yukawa.
+> - **Conclusion: asymptotic safety with a universal Yukawa term is incompatible with this top-partner completion.** The λ-only comparison below applies only if f_y is non-universal or absent.
+
 ## Summary
 - **Setting:** the SM plus one vector-like top partner T of mass M_VL with Yukawa y′. Two-loop SM running up to M_VL, matching at M_VL, then one-loop running with the vector-like quark (cross-checked at two loops with PyR@TE, a shift of 0.002 in y′).
 - **Criticality at μ₀:** require the Higgs quartic to *touch* zero, λ = β_λ = 0 (a multiple-point-type tangency), somewhere in 10¹¹–10¹³ GeV. This fixes a floor y′_floor(M_VL) = 0.447 − 0.054 ln(M_VL/TeV) (median; 95% band in §3).
