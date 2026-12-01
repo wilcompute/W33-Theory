@@ -1,0 +1,17 @@
+function run(){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),ok=(x,m)=>{if(!x)throw Error(m)},dot=(a,b)=>sum(a.map((x,i)=>x*b[i])),mul=(A,B)=>{let Bt=B[0].map((_,j)=>B.map(r=>r[j]));return A.map(r=>Bt.map(c=>dot(r,c)))},err=(A,B)=>Math.max(...A.flatMap((r,i)=>r.map((x,j)=>Math.abs(x-B[i][j]))));
+let N=61,h=.15,x=I(N).map(i=>(i-(N-1)/2)*h);
+function eig(A){let n=A.length,V=I(n).map(i=>I(n).map(j=>+(i===j)));for(let t=0;t<100*n*n;t++){let p=0,q=1,m=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.abs(A[i][j])>m){p=i;q=j;m=Math.abs(A[i][j])}if(m<1e-12)return {e:A.map((r,i)=>r[i]),V};let a=A[p][p],b=A[q][q],d=A[p][q],th=.5*Math.atan2(2*d,b-a),c=Math.cos(th),s=Math.sin(th);A[p][p]=c*c*a+s*s*b-2*c*s*d;A[q][q]=s*s*a+c*c*b+2*c*s*d;A[p][q]=A[q][p]=0;for(let j=0;j<n;j++){if(j!==p&&j!==q){let u=A[j][p],v=A[j][q];A[j][p]=A[p][j]=c*u-s*v;A[j][q]=A[q][j]=s*u+c*v}let u=V[j][p],v=V[j][q];V[j][p]=c*u-s*v;V[j][q]=s*u+c*v}}throw Error("eig")}
+function kinetic(){return I(N).map(i=>I(N).map(j=>i===j?1/h**2:Math.abs(i-j)===1?-.5/h**2:0))}
+let kt=eig(kinetic()),exp=(r,t)=>r.V.map(a=>r.V.map(b=>sum(r.e.map((v,i)=>a[i]*b[i]*Math.exp(-t*v)))));
+let rows=[];for(let g of [0,.1,1]){let v=x.map(z=>.5*z*z+g*z**4),H=kinetic();for(let i=0;i<N;i++)H[i][i]+=v[i];let E=eig(H.map(r=>r.slice())),Hrec=E.V.map(a=>E.V.map(b=>sum(E.e.map((v,i)=>a[i]*b[i]*v))));ok(err(H,Hrec)<1e-9,"eig reconstruction");let K=exp(E,1),split=[],primitive=t=>exp(kt,t).map((r,i)=>r.map((a,j)=>a*Math.exp(-t*(v[i]+v[j])/2)));for(let a of [.1,.25,.5,.8]){let exact=err(K,mul(exp(E,a),exp(E,1-a))),approx=err(K,mul(primitive(a),primitive(1-a)));ok(exact<1e-10,"semigroup");split.push({a,exact,approx})}
+let approx=[];for(let n of [1,2,4,8,16,32]){let P=primitive(1/n),A=P;for(let j=1;j<n;j++)A=mul(A,P);approx.push({n,error:err(K,A)})}
+let center=(N-1)/2;let interaction=[];for(let z of [0,.6,1.2,1.8]){let i=center+Math.round(z/h);interaction.push({z,diagonalEffectiveAction:-Math.log(K[i][i]/h),relativeToOrigin:-Math.log(K[i][i]/K[center][center])})}rows.push({g,ground:Math.min(...E.e),split,approx,interaction})}
+function bridge(a,b,L,t){let den=Math.sinh(L);return {mu:(a*Math.sinh(L-t)+b*Math.sinh(t))/den,var:Math.sinh(t)*Math.sinh(L-t)/den}}
+function quartic(a,b,L){let n=600,s=0;for(let i=0;i<=n;i++){let {mu,var:v}=bridge(a,b,L,L*i/n);s+=(i===0||i===n?1:i%2?4:2)*(mu**4+6*mu*mu*v+3*v*v)}return s*L/(3*n)}
+// Compose first-order interaction by Gaussian bridge marginal; 5-point Gauss-Hermite exact polynomial degree <=4.
+let q=[[-2.8569700138728056,.0112574113277207],[-1.355626179974266,.2220759220056126],[0,.5333333333333333],[1.355626179974266,.2220759220056126],[2.8569700138728056,.0112574113277207]],tests=[];
+for(let a of [-1,0,.7])for(let b of [-.8,.3,1.1])for(let t of [.2,.5,.8]){let {mu,var:v}=bridge(a,b,1,t),direct=quartic(a,b,1),compose=sum(q.map(([z,w])=>w*(quartic(a,mu+Math.sqrt(v)*z,t)+quartic(mu+Math.sqrt(v)*z,b,1-t))));ok(Math.abs(direct-compose)<1e-9,"first order composition");tests.push({a,b,t,direct,compose,error:Math.abs(direct-compose)})}
+return {N,h,rows,firstOrder:{maxError:Math.max(...tests.map(t=>t.error)),tests},scope:"finite position-grid quantum anharmonic oscillator, exact spectral transfer matrix at fixed regulator. Continuum harmonic bridge first-order quartic composition; not curved four-dimensional interacting Ward identities."}
+}
+console.log(JSON.stringify(run(),null,2));
