@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12759)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12760)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -181,3 +181,8 @@
 | No-jump PAM3 (12759) | forbidding ±1 jumps: 1.27 b/sym, energy/bit 0.115 vs NRZ 0.50 and iid PAM3 0.21 |
 | Hardware radix (12759) | error per bit: qubit 0.003, qutrit 0.017 (ε ~ d^5.4); qutrit wins only below 0.48% two-qutrit error |
 | Paper draft (12759) | PAPER_DRAFT_holographic_radix_economy.md with 3 figures |
+| No-jump PAM3 code (12760) | 14 bits / 12 symbols (91.8% of capacity), energy/bit 0.117 vs GDDR7-style 0.232; simple 4b/4s code 0.141 |
+| Golay with noisy syndromes (12760) | qutrit [[11,1,5]] pseudo-threshold 0.041 vs qubit [[23,1,7]] 0.014 (10 vs 22 syndrome digits) |
+| Hardware crossover (12760) | qutrit per-bit 2Q error ×5.7 (SC) / ×23 (ions) worse; break-even 0.48% / 0.16% |
+| c validation (12760) | combined 6.60±0.18 vs analytic HaPPY 9/ln(2+√3) = 6.834 (pull −1.3), below bound 7.59 |
+| Transversal Cliffords (12760) | full SL(2,3) transversal on qutrit Golay [[11,1,5]]; only ±I on the [[5,1,3]] tile code |

@@ -38,6 +38,7 @@
 | 5 | 6.44 ± 0.28 | 10.36 | 2.07 |
 
 - **Size dependence:** the log law appears only at three rings. The two-ring patch (85 legs) is still linear.
+- **Validation (Pass 12760):** the combined c = 6.60 ± 0.18 per ln χ agrees with the analytic HaPPY/HyPeC value 9 ln χ / ln(2+√3) = 6.834 (Jahn–Zimborás–Eisert 1911.03485, vertex inflation; pull −1.3). It lies below their general bound 10/ln(2+√3) = 7.59.
 
 ### 3.2 Exact holographic relations (qutrits)
 - **RT:** integer interval entropies, from trees to {5,4} patches.
@@ -54,7 +55,7 @@
 ### 3.4 Perfect Golay codes as qudit memories (Fig. 3, `figures/pass12759_golay_fair.png`)
 - **Code:** [[11,1,5]]₃ (from ternary Golay, C⊥ ⊂ C).
 - **Decoding:** separate X/Z lookup decoding under depolarizing noise.
-- **Pseudo-thresholds:** 0.136 for [[11,1,5]]₃, against 0.102 for [[23,1,7]]₂. The ternary code uses 33 physical levels against 46 and stores 1.585 bits against 1. At low p the distance-7 binary code wins (p⁴ against p³ scaling).
+- **Pseudo-thresholds:** 0.136 for [[11,1,5]]₃, against 0.102 for [[23,1,7]]₂. The ternary code uses 33 physical levels against 46 and stores 1.585 bits against 1. At low p the distance-7 binary code wins (p⁴ against p³ scaling). With noisy syndromes (3 rounds, majority vote) the qutrit advantage grows to 0.041 against 0.014, because the ternary code needs 10 syndrome digits against 22. The full single-qutrit symplectic Clifford group SL(2,3) is transversal on [[11,1,5]]₃.
 
 ### 3.5 Symmetry
 - **Tetracode:** the monomial automorphism group has order 48 = |GL(2,3)|.

@@ -1,0 +1,497 @@
+{
+ "no_jump_code": {
+  "capacity": 1.271553303163612,
+  "codes": [
+   {
+    "n": 2,
+    "N": 3,
+    "k": 1,
+    "rate": 0.5,
+    "efficiency": 0.39321985067869747,
+    "energy_per_bit": 0.25
+   },
+   {
+    "n": 3,
+    "N": 7,
+    "k": 2,
+    "rate": 0.6666666666666666,
+    "efficiency": 0.5242931342382633,
+    "energy_per_bit": 0.1875
+   },
+   {
+    "n": 4,
+    "N": 17,
+    "k": 4,
+    "rate": 1.0,
+    "efficiency": 0.7864397013573949,
+    "energy_per_bit": 0.140625
+   },
+   {
+    "n": 5,
+    "N": 41,
+    "k": 5,
+    "rate": 1.0,
+    "efficiency": 0.7864397013573949,
+    "energy_per_bit": 0.13125
+   },
+   {
+    "n": 6,
+    "N": 99,
+    "k": 6,
+    "rate": 1.0,
+    "efficiency": 0.7864397013573949,
+    "energy_per_bit": 0.125
+   },
+   {
+    "n": 7,
+    "N": 239,
+    "k": 7,
+    "rate": 1.0,
+    "efficiency": 0.7864397013573949,
+    "energy_per_bit": 0.11830357142857142
+   },
+   {
+    "n": 8,
+    "N": 577,
+    "k": 9,
+    "rate": 1.125,
+    "efficiency": 0.8847446640270693,
+    "energy_per_bit": 0.1238064236111111
+   },
+   {
+    "n": 9,
+    "N": 1393,
+    "k": 10,
+    "rate": 1.1111111111111112,
+    "efficiency": 0.8738218903971054,
+    "energy_per_bit": 0.118212890625
+   },
+   {
+    "n": 10,
+    "N": 3363,
+    "k": 11,
+    "rate": 1.1,
+    "efficiency": 0.8650836714931345,
+    "energy_per_bit": 0.11365855823863637
+   },
+   {
+    "n": 11,
+    "N": 8119,
+    "k": 12,
+    "rate": 1.0909090909090908,
+    "efficiency": 0.8579342196626125,
+    "energy_per_bit": 0.10930379231770833
+   },
+   {
+    "n": 12,
+    "N": 19601,
+    "k": 14,
+    "rate": 1.1666666666666667,
+    "efficiency": 0.9175129849169608,
+    "energy_per_bit": 0.11723981584821429
+   }
+  ],
+  "gddr7_like": {
+   "bits_per_symbol": 1.5,
+   "energy_per_symbol": 0.3481416666666667,
+   "energy_per_bit": 0.23209444444444446
+  },
+  "best_small": {
+   "n": 7,
+   "N": 239,
+   "k": 7,
+   "rate": 1.0,
+   "efficiency": 0.7864397013573949,
+   "energy_per_bit": 0.11830357142857142
+  },
+  "verdict": "a block code ending at the middle level reaches ~90-95% of the no-jump capacity by n ~ 8-12 and, choosing the lowest-energy codewords, ~half the transition energy per bit of GDDR7-style 3b/2sym PAM3 at ~80% of its rate"
+ },
+ "golay_noisy_syndrome": {
+  "qutrit": {
+   "mc": [
+    {
+     "p": 0.005,
+     "P_L": 0.0
+    },
+    {
+     "p": 0.01,
+     "P_L": 0.001
+    },
+    {
+     "p": 0.02,
+     "P_L": 0.009666666666666667
+    },
+    {
+     "p": 0.04,
+     "P_L": 0.039
+    },
+    {
+     "p": 0.06,
+     "P_L": 0.08433333333333333
+    },
+    {
+     "p": 0.08,
+     "P_L": 0.17066666666666666
+    },
+    {
+     "p": 0.11,
+     "P_L": 0.2833333333333333
+    }
+   ],
+   "pseudo_threshold": 0.040789473684210494
+  },
+  "qubit": {
+   "mc": [
+    {
+     "p": 0.005,
+     "P_L": 0.0026666666666666666
+    },
+    {
+     "p": 0.01,
+     "P_L": 0.005666666666666667
+    },
+    {
+     "p": 0.02,
+     "P_L": 0.02666666666666667
+    },
+    {
+     "p": 0.04,
+     "P_L": 0.11433333333333333
+    },
+    {
+     "p": 0.06,
+     "P_L": 0.22666666666666666
+    },
+    {
+     "p": 0.08,
+     "P_L": 0.37766666666666665
+    },
+    {
+     "p": 0.11,
+     "P_L": 0.6083333333333333
+    }
+   ],
+   "pseudo_threshold": 0.013939393939393582
+  },
+  "model": "data error p once; syndrome digits wrong with prob p in each of 3 rounds; digit-wise majority; CSS lookup"
+ },
+ "hardware_crossover": {
+  "rows": {
+   "superconducting": {
+    "qubit_eps_per_bit": 0.003,
+    "qutrit_eps_per_bit": 0.017035103346429353,
+    "ratio": 5.678367782143118,
+    "qutrit_breakeven": 0.004754887502163468
+   },
+   "trapped ion": {
+    "qubit_eps_per_bit": 0.001,
+    "qutrit_eps_per_bit": 0.023344400882143925,
+    "ratio": 23.344400882143926,
+    "qutrit_breakeven": 0.001584962500721156
+   }
+  },
+  "sources": "SC: qubit CZ ~99.7%, qutrit CZ-dagger 97.3% (Goss 2022). Ions: qubit MS ~99.9%; qutrit Bell-pair 96.3% (Yb+ qutrit Toffoli work), Yb+ qudit gates 92.7% incl. SPAM (2402.03121); Innsbruck native qudit gate (Hrmo 2023, fidelity not retrieved)",
+  "verdict": "on both platforms qutrit two-qudit gates are 6-23x worse per bit; break-even needs ~0.5% (SC) or ~0.16% (ions) two-qutrit error -- no platform is near the radix-economy regime yet"
+ },
+ "c_validation": {
+  "analytic_HyPeC": 6.833931457501863,
+  "bound": 7.59325717500207,
+  "per_d": {
+   "2": {
+    "c": 6.607268176959193,
+    "err": 0.31319775752513257,
+    "pull": -0.7237065882391599
+   },
+   "3": {
+    "c": 6.810583524982848,
+    "err": 0.3255197369585835,
+    "pull": -0.0717250902730538
+   },
+   "5": {
+    "c": 6.438650597770231,
+    "err": 0.2809392876345693,
+    "pull": -1.4069974443937232
+   }
+  },
+  "combined": 6.600530443818026,
+  "combined_err": 0.17594940639175824,
+  "pull_combined": -1.3265234505205459,
+  "note": "analytic value 9 ln chi / ln(2+sqrt3) per ln chi (vertex inflation, JZE 1911.03485 Eq. 179 as summarised; edge inflation gives 6 ln2/ln((3+sqrt5)/2) for dimers); our c is in log-d units, i.e. per ln chi"
+ },
+ "transversal": {
+  "SL23_size": 24,
+  "code_513": {
+   "stabilizers": 4,
+   "transversal_count": 2,
+   "maps": [
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   ]
+  },
+  "golay_11": {
+   "stabilizers": 10,
+   "transversal_count": 24,
+   "maps": [
+    [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   ]
+  },
+  "verdict": "number of SL(2,3) single-qutrit Cliffords that act transversally (same on every qutrit) as code automorphisms; for the self-dual CSS Golay code the Fourier/phase structure gives a larger transversal group"
+ }
+}
