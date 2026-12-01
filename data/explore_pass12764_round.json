@@ -1,0 +1,270 @@
+{
+ "conventions": {
+  "rows": {
+   "coeffs#0, 1=psi": {
+    "3": {
+     "patterns": 50,
+     "neutral": 14,
+     "neutral_dB_dL": {
+      "dB=0.0,dL=0.0": 14
+     }
+    },
+    "4": {
+     "patterns": 110,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    },
+    "5": {
+     "patterns": 954,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    }
+   },
+   "coeffs#0, 1=psi-dagger": {
+    "3": {
+     "patterns": 50,
+     "neutral": 14,
+     "neutral_dB_dL": {
+      "dB=0.0,dL=0.0": 14
+     }
+    },
+    "4": {
+     "patterns": 110,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    },
+    "5": {
+     "patterns": 954,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    }
+   },
+   "coeffs#1, 1=psi": {
+    "3": {
+     "patterns": 50,
+     "neutral": 14,
+     "neutral_dB_dL": {
+      "dB=0.0,dL=2.0": 7,
+      "dB=0.0,dL=-2.0": 7
+     }
+    },
+    "4": {
+     "patterns": 110,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    },
+    "5": {
+     "patterns": 954,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    }
+   },
+   "coeffs#1, 1=psi-dagger": {
+    "3": {
+     "patterns": 50,
+     "neutral": 14,
+     "neutral_dB_dL": {
+      "dB=0.0,dL=-2.0": 7,
+      "dB=0.0,dL=2.0": 7
+     }
+    },
+    "4": {
+     "patterns": 110,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    },
+    "5": {
+     "patterns": 954,
+     "neutral": 0,
+     "neutral_dB_dL": {}
+    }
+   }
+  },
+  "neutral_weight3_values": [
+   14
+  ],
+  "baryon_violating_neutral": {
+   "coeffs#0, 1=psi": {
+    "3": {},
+    "4": {},
+    "5": {}
+   },
+   "coeffs#0, 1=psi-dagger": {
+    "3": {},
+    "4": {},
+    "5": {}
+   },
+   "coeffs#1, 1=psi": {
+    "3": {},
+    "4": {},
+    "5": {}
+   },
+   "coeffs#1, 1=psi-dagger": {
+    "3": {},
+    "4": {},
+    "5": {}
+   }
+  },
+  "verdict": "the count of gauge-neutral minimal logical errors is convention-independent across both coefficient patterns and both readings if neutral3 has one value; baryon-number-violating neutral operators first appear at the weight shown (if any)"
+ },
+ "generation_coupling": {
+  "rows": {
+   "universal rows only (4)": {
+    "stabilizer_rows": 4,
+    "rank": 4,
+    "triortho_violations": 0,
+    "checks": 81,
+    "min_logical_weight_found": 2
+   },
+   "universal + family-weighted rows (8)": {
+    "stabilizer_rows": 8,
+    "rank": 8,
+    "triortho_violations": 0,
+    "checks": 283,
+    "min_logical_weight_found": 3
+   },
+   "block-diagonal direct sum (12)": {
+    "stabilizer_rows": 12,
+    "rank": 12,
+    "triortho_violations": 0,
+    "checks": 677,
+    "min_logical_weight_found": 3
+   }
+  },
+  "verdict": "family-weighted rows couple the generations; the code is a valid triorthogonal 3-generation code only if violations = 0, and its distance is reported by the low-weight search"
+ },
+ "link_ber": {
+  "rows": [
+   {
+    "alpha": 0.2,
+    "sigma": 0.03,
+    "nrz_ser_plain": 0.0,
+    "nrz_ser_dfe": 0.0,
+    "nrz_bits_plain": 1.0,
+    "nrz_bits_dfe": 1.0,
+    "pam3_ser_plain": 0.010565,
+    "pam3_ser_dfe": 0.0,
+    "pam3_bits_plain": 1.568217371901037,
+    "pam3_bits_dfe": 1.584962500721156,
+    "nojump_ser_plain": 0.0,
+    "nojump_ser_dfe": 0.0,
+    "nojump_bits_plain": 1.271553303163612,
+    "nojump_bits_dfe": 1.271553303163612
+   },
+   {
+    "alpha": 0.2,
+    "sigma": 0.05,
+    "nrz_ser_plain": 0.0,
+    "nrz_ser_dfe": 0.0,
+    "nrz_bits_plain": 1.0,
+    "nrz_bits_dfe": 1.0,
+    "pam3_ser_plain": 0.03602,
+    "pam3_ser_dfe": 5e-05,
+    "pam3_bits_plain": 1.5278721514451798,
+    "pam3_bits_dfe": 1.58488325259612,
+    "nojump_ser_plain": 0.00078,
+    "nojump_ser_dfe": 7e-05,
+    "nojump_bits_plain": 1.2705614915871444,
+    "nojump_bits_dfe": 1.2714642944323904
+   },
+   {
+    "alpha": 0.2,
+    "sigma": 0.07,
+    "nrz_ser_plain": 5e-06,
+    "nrz_ser_dfe": 0.0,
+    "nrz_bits_plain": 0.999995,
+    "nrz_bits_dfe": 1.0,
+    "pam3_ser_plain": 0.05997,
+    "pam3_ser_dfe": 0.002985,
+    "pam3_bits_plain": 1.4899122995529084,
+    "pam3_bits_dfe": 1.5802313876565035,
+    "nojump_ser_plain": 0.009525,
+    "nojump_ser_dfe": 0.0033,
+    "nojump_bits_plain": 1.2594417579509785,
+    "nojump_bits_dfe": 1.267357177263172
+   },
+   {
+    "alpha": 0.2,
+    "sigma": 0.09,
+    "nrz_ser_plain": 0.00028,
+    "nrz_ser_dfe": 1e-05,
+    "nrz_bits_plain": 0.99972,
+    "nrz_bits_dfe": 0.99999,
+    "pam3_ser_plain": 0.087435,
+    "pam3_ser_dfe": 0.01884,
+    "pam3_bits_plain": 1.4463813044706018,
+    "pam3_bits_dfe": 1.5551018072075695,
+    "nojump_ser_plain": 0.029875,
+    "nojump_ser_dfe": 0.021,
+    "nojump_bits_plain": 1.233565648231599,
+    "nojump_bits_dfe": 1.244850683797176
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.03,
+    "nrz_ser_plain": 0.0,
+    "nrz_ser_dfe": 0.0,
+    "nrz_bits_plain": 1.0,
+    "nrz_bits_dfe": 1.0,
+    "pam3_ser_plain": 0.21274,
+    "pam3_ser_dfe": 0.0,
+    "pam3_bits_plain": 1.2477775783177372,
+    "pam3_bits_dfe": 1.584962500721156,
+    "nojump_ser_plain": 0.00031,
+    "nojump_ser_dfe": 0.0,
+    "nojump_bits_plain": 1.2711591216396312,
+    "nojump_bits_dfe": 1.271553303163612
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.05,
+    "nrz_ser_plain": 2.5e-05,
+    "nrz_ser_dfe": 0.0,
+    "nrz_bits_plain": 0.999975,
+    "nrz_bits_dfe": 1.0,
+    "pam3_ser_plain": 0.197955,
+    "pam3_ser_dfe": 0.000395,
+    "pam3_bits_plain": 1.2712112488908995,
+    "pam3_bits_dfe": 1.584336440533371,
+    "nojump_ser_plain": 0.01324,
+    "nojump_ser_dfe": 0.000455,
+    "nojump_bits_plain": 1.2547179374297257,
+    "nojump_bits_dfe": 1.2709747464106724
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.07,
+    "nrz_ser_plain": 0.00117,
+    "nrz_ser_dfe": 0.0,
+    "nrz_bits_plain": 0.99883,
+    "nrz_bits_dfe": 1.0,
+    "pam3_ser_plain": 0.201895,
+    "pam3_ser_dfe": 0.01035,
+    "pam3_bits_plain": 1.2649664966380583,
+    "pam3_bits_dfe": 1.5685581388386922,
+    "nojump_ser_plain": 0.04506,
+    "nojump_ser_dfe": 0.01225,
+    "nojump_bits_plain": 1.2142571113230596,
+    "nojump_bits_dfe": 1.2559767751998576
+   },
+   {
+    "alpha": 0.3,
+    "sigma": 0.09,
+    "nrz_ser_plain": 0.006545,
+    "nrz_ser_dfe": 3e-05,
+    "nrz_bits_plain": 0.993455,
+    "nrz_bits_dfe": 0.99997,
+    "pam3_ser_plain": 0.21689,
+    "pam3_ser_dfe": 0.04441,
+    "pam3_bits_plain": 1.2411999839397445,
+    "pam3_bits_dfe": 1.5145743160641296,
+    "nojump_ser_plain": 0.078815,
+    "nojump_ser_dfe": 0.04866,
+    "nojump_bits_plain": 1.1713358295747718,
+    "nojump_bits_dfe": 1.2096795194316705
+   }
+  ],
+  "note": "symbol error rates by Monte Carlo (2e5 symbols); 'bits' = rate x (1 - SER), a crude goodput proxy; swing fixed to [0, 1]",
+  "verdict": "without equalisation the no-jump code's wider eye cuts the PAM3 symbol error rate by orders of magnitude at the same noise; with an ideal DFE the ISI is removed and the advantage shrinks to the error-propagation regime"
+ }
+}

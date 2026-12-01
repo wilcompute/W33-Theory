@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12763)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12764)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -201,3 +201,8 @@
 | Three generations (12763) | Z3 family cubic sums ≡ 0 mod 3; flavour-universal 45-qudit code has d = 2 (direct sum keeps 3) |
 | No-jump eye (12763) | 1-tap ISI: eye ×1.14 / ×1.5 / ×4 at α = 0.1 / 0.2 / 0.3; opens a closed eye at α = 0.4 |
 | Essay (12763) | ESSAY_where_ternary_matters.md |
+| Operator reading robustness (12764) | 14/50 neutral in all 4 conventions; B/L reading flips (L-conserving vs ΔL = ±2) with the logical sign |
+| No proton-decay logical errors (12764) | zero gauge-neutral logical errors at weight 4 (110) and 5 (954) |
+| Generation-coupled code (12764) | universal + Z3-family-weighted rows: triorthogonal [[45,3,3]]₃ with 8 stabilizers (direct sum needs 12; universal-only d = 2) |
+| Link BER (12764) | plain slicer: no-jump cuts PAM3 SER up to ~700× (α 0.3); ideal DFE removes the difference |
+| Essay doc (12764) | https://claude.ai/artifact/6mwPFiU9qR5Z66QQt4jV9x (private until shared) |
