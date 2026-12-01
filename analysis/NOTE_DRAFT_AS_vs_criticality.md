@@ -6,6 +6,15 @@
 > - **What the fixed point requires:** suppose gravity's Yukawa anomalous dimension f_y is *universal*, as in the standard asymptotic-safety picture. Then the joint interacting fixed point of y_t and y′ requires y′(M_Pl) = y_t(M_Pl), because their beta functions differ only by the exchange 9/2 ↔ 3 and share the gauge terms.
 > - **Why that fails:** it needs a low-energy y′ of 0.59–0.85, which drives λ(M_Pl) to between −0.08 and −0.20, so no λ* boundary condition can be met. The Gaussian alternative, y′ → 0, removes the partner Yukawa.
 > - **Conclusion: asymptotic safety with a universal Yukawa term is incompatible with this top-partner completion.** The λ-only comparison below applies only if f_y is non-universal or absent.
+>
+> **Robustness (Passes 12753–12754).**
+> - **Partner hypercharge:** giving the partner smaller gauge charges removes the interacting fixed point (y′ → 0). Larger charges give y′/y_t = 1.07–2.11 at the fixed point, which is worse.
+> - **Loop order:** the two-loop condition reproduces the one-loop lock to 10⁻⁷.
+> - **Portal-scalar rescue fails.** A Higgs-portal sector can restore λ(M_Pl) = 0 only with nκ² ≈ 2–4, and λ still dips to −0.05 … −0.16 at 10⁹–10¹¹ GeV, so the vacuum is unstable.
+>
+> **Measuring y′ (published cross-sections; Han et al., arXiv:2302.14642).** The partner width is Γ/M ≈ 0.3%, so y′ must come from single production. With 30 ab⁻¹ at 100 TeV and ≤ 8% systematics:
+> - y′ can be measured to ±0.017 only for M_VL ≲ 2.5 TeV, combining all channels;
+> - for 3–10 TeV, only the existence of the partner can be tested.
 
 ## Summary
 - **Setting:** the SM plus one vector-like top partner T of mass M_VL with Yukawa y′. Two-loop SM running up to M_VL, matching at M_VL, then one-loop running with the vector-like quark (cross-checked at two loops with PyR@TE, a shift of 0.002 in y′).

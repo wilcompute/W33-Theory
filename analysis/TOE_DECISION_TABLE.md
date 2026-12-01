@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12753)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12754)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -155,3 +155,7 @@
 | Other-track portal (12753) | only gauge-induced (κ_p ~ 0.02) → floor shift ~ −0.001 (negligible) |
 | JLMS in qutrit code (12753) | δ⟨K_A⟩ = δ⟨K_bulk⟩ exactly: the entanglement first law holds with 1/4G = ln 3 per bond |
 | FCC-hh y′ (12753, published σ) | ±0.017 reachable to ~2 TeV (tZ(νν) alone) or ~3 TeV (all channels) with ≤ 8% syst |
+| Decisive window (12754) | y′ measurable (±0.017) for M_VL ≲ 2.5 TeV; 3–10 TeV existence only; >10 TeV beyond FCC-hh |
+| Non-universal f_y (12754) | interacting fixed point needs larger partner charges → y′/y_t = 1.07–2.11; no 0 < y′ < y_t |
+| Qutrit stabilizer holography (12754) | 6- and 26-tile codes exact; RT integer entropies; centre recoverable from 38/80 boundary legs |
+| Portal rescue (12754) | nκ² 2.2–3.8 restores λ(M_Pl)=0 but λ dips to −0.05…−0.16 → unstable: fails |
