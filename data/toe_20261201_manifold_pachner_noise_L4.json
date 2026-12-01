@@ -1,0 +1,123 @@
+{
+  "initial": {
+    "chi": 1.0472656250000005,
+    "variance": 0,
+    "edges": 448,
+    "tetra": 384,
+    "diameter": 3,
+    "meanDistance": 1.873015873015873,
+    "minDegree": 14,
+    "maxDegree": 14,
+    "edgeOrderVariance": 0.9795918367346914
+  },
+  "disordered": {
+    "chi": 1.0466797424359282,
+    "variance": 2.625,
+    "edges": 448,
+    "tetra": 384,
+    "diameter": 3,
+    "meanDistance": 1.8422619047619047,
+    "minDegree": 11,
+    "maxDegree": 17,
+    "edgeOrderVariance": 0.6536989795918347
+  },
+  "rows": [
+    {
+      "label": "regular",
+      "penalty": 0,
+      "accepted": 42,
+      "final": {
+        "chi": 1.045775674119038,
+        "variance": 5.15625,
+        "edges": 448,
+        "tetra": 384,
+        "diameter": 3,
+        "meanDistance": 1.8368055555555556,
+        "minDegree": 8,
+        "maxDegree": 20,
+        "edgeOrderVariance": 0.7117346938775487
+      }
+    },
+    {
+      "label": "regular",
+      "penalty": 0.001,
+      "accepted": 0,
+      "final": {
+        "chi": 1.0472656250000005,
+        "variance": 0,
+        "edges": 448,
+        "tetra": 384,
+        "diameter": 3,
+        "meanDistance": 1.873015873015873,
+        "minDegree": 14,
+        "maxDegree": 14,
+        "edgeOrderVariance": 0.9795918367346914
+      }
+    },
+    {
+      "label": "regular",
+      "penalty": 0.01,
+      "accepted": 0,
+      "final": {
+        "chi": 1.0472656250000005,
+        "variance": 0,
+        "edges": 448,
+        "tetra": 384,
+        "diameter": 3,
+        "meanDistance": 1.873015873015873,
+        "minDegree": 14,
+        "maxDegree": 14,
+        "edgeOrderVariance": 0.9795918367346914
+      }
+    },
+    {
+      "label": "disordered",
+      "penalty": 0,
+      "accepted": 27,
+      "final": {
+        "chi": 1.044821010068739,
+        "variance": 6.78125,
+        "edges": 448,
+        "tetra": 384,
+        "diameter": 3,
+        "meanDistance": 1.8402777777777777,
+        "minDegree": 6,
+        "maxDegree": 20,
+        "edgeOrderVariance": 0.7608418367346912
+      }
+    },
+    {
+      "label": "disordered",
+      "penalty": 0.001,
+      "accepted": 14,
+      "final": {
+        "chi": 1.0470104708642545,
+        "variance": 1.125,
+        "edges": 448,
+        "tetra": 384,
+        "diameter": 3,
+        "meanDistance": 1.8432539682539681,
+        "minDegree": 11,
+        "maxDegree": 16,
+        "edgeOrderVariance": 0.6045918367346916
+      }
+    },
+    {
+      "label": "disordered",
+      "penalty": 0.01,
+      "accepted": 14,
+      "final": {
+        "chi": 1.0470104708642545,
+        "variance": 1.125,
+        "edges": 448,
+        "tetra": 384,
+        "diameter": 3,
+        "meanDistance": 1.8432539682539681,
+        "minDegree": 11,
+        "maxDegree": 16,
+        "edgeOrderVariance": 0.6045918367346916
+      }
+    }
+  ],
+  "scope": "64-vertex periodic 3-torus; legal paired Pachner moves keep PL type and total volume in tetra counts; fixed-size classical optimization, no metric embedding or quantum dynamics."
+}
