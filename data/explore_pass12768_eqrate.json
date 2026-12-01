@@ -1,0 +1,395 @@
+{
+ "rows": [
+  {
+   "channel": "clean D2D",
+   "receiver": "slicer",
+   "scheme": "NRZ",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.1,
+    "sigma": 0.03,
+    "jitter": 0.03,
+    "xt": 0.05
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.5000729171730359
+  },
+  {
+   "channel": "clean D2D",
+   "receiver": "slicer",
+   "scheme": "PAM3 3b2s",
+   "baud": 0.6666666666666666,
+   "scaled": {
+    "alpha": 0.06666666666666667,
+    "sigma": 0.02449489742783178,
+    "jitter": 0.019999999999999997,
+    "xt": 0.03333333333333333
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.2263756219682844
+  },
+  {
+   "channel": "clean D2D",
+   "receiver": "slicer",
+   "scheme": "no-jump 4b4s",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.1,
+    "sigma": 0.03,
+    "jitter": 0.03,
+    "xt": 0.05
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.14053048979506802
+  },
+  {
+   "channel": "clean D2D",
+   "receiver": "slicer",
+   "scheme": "no-jump 9b8s",
+   "baud": 0.8888888888888888,
+   "scaled": {
+    "alpha": 0.08888888888888889,
+    "sigma": 0.028284271247461898,
+    "jitter": 0.026666666666666665,
+    "xt": 0.044444444444444446
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.1237926337966182
+  },
+  {
+   "channel": "clean D2D",
+   "receiver": "DFE",
+   "scheme": "NRZ",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.1,
+    "sigma": 0.03,
+    "jitter": 0.03,
+    "xt": 0.05
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.5001979180410975
+  },
+  {
+   "channel": "clean D2D",
+   "receiver": "DFE",
+   "scheme": "PAM3 3b2s",
+   "baud": 0.6666666666666666,
+   "scaled": {
+    "alpha": 0.06666666666666667,
+    "sigma": 0.02449489742783178,
+    "jitter": 0.019999999999999997,
+    "xt": 0.03333333333333333
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.22678534845849088
+  },
+  {
+   "channel": "clean D2D",
+   "receiver": "DFE",
+   "scheme": "no-jump 4b4s",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.1,
+    "sigma": 0.03,
+    "jitter": 0.03,
+    "xt": 0.05
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.14044541975985944
+  },
+  {
+   "channel": "clean D2D",
+   "receiver": "DFE",
+   "scheme": "no-jump 9b8s",
+   "baud": 0.8888888888888888,
+   "scaled": {
+    "alpha": 0.08888888888888889,
+    "sigma": 0.028284271247461898,
+    "jitter": 0.026666666666666665,
+    "xt": 0.044444444444444446
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.12323012940205263
+  },
+  {
+   "channel": "moderate",
+   "receiver": "slicer",
+   "scheme": "NRZ",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.25,
+    "sigma": 0.04,
+    "jitter": 0.06,
+    "xt": 0.1
+   },
+   "best_t": 0,
+   "delivered_fraction": 0.9945833333333334,
+   "symbol_error": 9.027777777777777e-05,
+   "switching_energy_per_bit": 0.49749651039243326
+  },
+  {
+   "channel": "moderate",
+   "receiver": "slicer",
+   "scheme": "PAM3 3b2s",
+   "baud": 0.6666666666666666,
+   "scaled": {
+    "alpha": 0.16666666666666666,
+    "sigma": 0.032659863237109045,
+    "jitter": 0.039999999999999994,
+    "xt": 0.06666666666666667
+   },
+   "best_t": 1,
+   "delivered_fraction": 0.7453333333333333,
+   "symbol_error": 0.012010416666666668,
+   "switching_energy_per_bit": 0.2258565193387431
+  },
+  {
+   "channel": "moderate",
+   "receiver": "slicer",
+   "scheme": "no-jump 4b4s",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.25,
+    "sigma": 0.04,
+    "jitter": 0.06,
+    "xt": 0.1
+   },
+   "best_t": 1,
+   "delivered_fraction": 0.832,
+   "symbol_error": 0.006430555555555556,
+   "switching_energy_per_bit": 0.14078222765435872
+  },
+  {
+   "channel": "moderate",
+   "receiver": "slicer",
+   "scheme": "no-jump 9b8s",
+   "baud": 0.8888888888888888,
+   "scaled": {
+    "alpha": 0.2222222222222222,
+    "sigma": 0.03771236166328253,
+    "jitter": 0.05333333333333333,
+    "xt": 0.08888888888888889
+   },
+   "best_t": 0,
+   "delivered_fraction": 0.9299999999999999,
+   "symbol_error": 0.0012734375,
+   "switching_energy_per_bit": 0.12384992591087952
+  },
+  {
+   "channel": "moderate",
+   "receiver": "DFE",
+   "scheme": "NRZ",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.25,
+    "sigma": 0.04,
+    "jitter": 0.06,
+    "xt": 0.1
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.5001909735484275
+  },
+  {
+   "channel": "moderate",
+   "receiver": "DFE",
+   "scheme": "PAM3 3b2s",
+   "baud": 0.6666666666666666,
+   "scaled": {
+    "alpha": 0.16666666666666666,
+    "sigma": 0.032659863237109045,
+    "jitter": 0.039999999999999994,
+    "xt": 0.06666666666666667
+   },
+   "best_t": 0,
+   "delivered_fraction": 1.0,
+   "symbol_error": 0.0,
+   "switching_energy_per_bit": 0.22557700253822088
+  },
+  {
+   "channel": "moderate",
+   "receiver": "DFE",
+   "scheme": "no-jump 4b4s",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.25,
+    "sigma": 0.04,
+    "jitter": 0.06,
+    "xt": 0.1
+   },
+   "best_t": 0,
+   "delivered_fraction": 0.98,
+   "symbol_error": 0.0004027777777777778,
+   "switching_energy_per_bit": 0.14061035146077402
+  },
+  {
+   "channel": "moderate",
+   "receiver": "DFE",
+   "scheme": "no-jump 9b8s",
+   "baud": 0.8888888888888888,
+   "scaled": {
+    "alpha": 0.2222222222222222,
+    "sigma": 0.03771236166328253,
+    "jitter": 0.05333333333333333,
+    "xt": 0.08888888888888889
+   },
+   "best_t": 0,
+   "delivered_fraction": 0.9945833333333334,
+   "symbol_error": 0.0001015625,
+   "switching_energy_per_bit": 0.1238377730381574
+  },
+  {
+   "channel": "harsh",
+   "receiver": "slicer",
+   "scheme": "NRZ",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.35,
+    "sigma": 0.05,
+    "jitter": 0.1,
+    "xt": 0.15
+   },
+   "best_t": 3,
+   "delivered_fraction": 0.32849999999999996,
+   "symbol_error": 0.06509027777777777,
+   "switching_energy_per_bit": 0.49781595705525733
+  },
+  {
+   "channel": "harsh",
+   "receiver": "slicer",
+   "scheme": "PAM3 3b2s",
+   "baud": 0.6666666666666666,
+   "scaled": {
+    "alpha": 0.2333333333333333,
+    "sigma": 0.040824829046386304,
+    "jitter": 0.06666666666666667,
+    "xt": 0.09999999999999999
+   },
+   "best_t": 3,
+   "delivered_fraction": 0.23174999999999998,
+   "symbol_error": 0.10770833333333334,
+   "switching_energy_per_bit": 0.22617075872318115
+  },
+  {
+   "channel": "harsh",
+   "receiver": "slicer",
+   "scheme": "no-jump 4b4s",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.35,
+    "sigma": 0.05,
+    "jitter": 0.1,
+    "xt": 0.15
+   },
+   "best_t": 3,
+   "delivered_fraction": 0.18999999999999997,
+   "symbol_error": 0.10010416666666666,
+   "switching_energy_per_bit": 0.14046104486836714
+  },
+  {
+   "channel": "harsh",
+   "receiver": "slicer",
+   "scheme": "no-jump 9b8s",
+   "baud": 0.8888888888888888,
+   "scaled": {
+    "alpha": 0.31111111111111106,
+    "sigma": 0.04714045207910317,
+    "jitter": 0.08888888888888889,
+    "xt": 0.13333333333333333
+   },
+   "best_t": 3,
+   "delivered_fraction": 0.21974999999999997,
+   "symbol_error": 0.053609375,
+   "switching_energy_per_bit": 0.1236398548252547
+  },
+  {
+   "channel": "harsh",
+   "receiver": "DFE",
+   "scheme": "NRZ",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.35,
+    "sigma": 0.05,
+    "jitter": 0.1,
+    "xt": 0.15
+   },
+   "best_t": 0,
+   "delivered_fraction": 0.9395833333333333,
+   "symbol_error": 0.0017847222222222223,
+   "switching_energy_per_bit": 0.49972569253953153
+  },
+  {
+   "channel": "harsh",
+   "receiver": "DFE",
+   "scheme": "PAM3 3b2s",
+   "baud": 0.6666666666666666,
+   "scaled": {
+    "alpha": 0.2333333333333333,
+    "sigma": 0.040824829046386304,
+    "jitter": 0.06666666666666667,
+    "xt": 0.09999999999999999
+   },
+   "best_t": 0,
+   "delivered_fraction": 0.85875,
+   "symbol_error": 0.004625,
+   "switching_energy_per_bit": 0.22609263290937057
+  },
+  {
+   "channel": "harsh",
+   "receiver": "DFE",
+   "scheme": "no-jump 4b4s",
+   "baud": 1.0,
+   "scaled": {
+    "alpha": 0.35,
+    "sigma": 0.05,
+    "jitter": 0.1,
+    "xt": 0.15
+   },
+   "best_t": 2,
+   "delivered_fraction": 0.6337222222222222,
+   "symbol_error": 0.04564583333333333,
+   "switching_energy_per_bit": 0.1410513267453246
+  },
+  {
+   "channel": "harsh",
+   "receiver": "DFE",
+   "scheme": "no-jump 9b8s",
+   "baud": 0.8888888888888888,
+   "scaled": {
+    "alpha": 0.31111111111111106,
+    "sigma": 0.04714045207910317,
+    "jitter": 0.08888888888888889,
+    "xt": 0.13333333333333333
+   },
+   "best_t": 2,
+   "delivered_fraction": 0.6425833333333333,
+   "symbol_error": 0.0136484375,
+   "switching_energy_per_bit": 0.12372839718365854
+  }
+ ],
+ "switching_energy_per_bit": {
+  "NRZ": 0.5000729171730359,
+  "PAM3 3b2s": 0.2263756219682844,
+  "no-jump 4b4s": 0.14053048979506802,
+  "no-jump 9b8s": 0.1237926337966182
+ },
+ "model": "equal bit rate: baud ~ 1/rate; alpha, jitter(UI), crosstalk ~ baud; sigma ~ sqrt(baud); reference = rate-1 scheme at preset values"
+}

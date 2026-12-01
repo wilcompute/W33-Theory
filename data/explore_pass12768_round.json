@@ -1,0 +1,1250 @@
+{
+ "twist_origin": {
+  "kscan": {
+   "w1": {
+    "triorthogonality_violations": 0,
+    "allowed_contents": {
+     "e^c u^c ~d^c ~nu^c": 1,
+     "d^c nu^c ~e^c ~u^c": 1,
+     "Q Q ~d^c ~nu^c": 2,
+     "d^c nu^c ~Q ~Q": 2,
+     "L Q d^c nu^c": 2,
+     "~L ~Q ~d^c ~nu^c": 2,
+     "d^c d^c nu^c u^c": 2,
+     "~d^c ~d^c ~nu^c ~u^c": 2
+    }
+   },
+   "w2": {
+    "triorthogonality_violations": 0,
+    "allowed_contents": {
+     "e^c u^c ~d^c ~nu^c": 1,
+     "d^c nu^c ~e^c ~u^c": 1,
+     "Q Q ~d^c ~nu^c": 2,
+     "d^c nu^c ~Q ~Q": 2,
+     "L Q d^c nu^c": 2,
+     "~L ~Q ~d^c ~nu^c": 2,
+     "d^c d^c nu^c u^c": 2,
+     "~d^c ~d^c ~nu^c ~u^c": 2
+    }
+   },
+   "w3": {
+    "triorthogonality_violations": 0,
+    "allowed_contents": {
+     "e^c u^c ~d^c ~nu^c": 1,
+     "d^c nu^c ~e^c ~u^c": 1,
+     "L Q d^c nu^c": 2,
+     "~L ~Q ~d^c ~nu^c": 2,
+     "Q Q ~d^c ~nu^c": 2,
+     "d^c nu^c ~Q ~Q": 2,
+     "d^c d^c nu^c u^c": 2,
+     "~d^c ~d^c ~nu^c ~u^c": 2
+    }
+   },
+   "w4": {
+    "triorthogonality_violations": 0,
+    "allowed_contents": {
+     "L L e^c nu^c": 1,
+     "~L ~L ~e^c ~nu^c": 1,
+     "Q u^c ~L ~nu^c": 3,
+     "L nu^c ~Q ~u^c": 3,
+     "L Q d^c nu^c": 3,
+     "~L ~Q ~d^c ~nu^c": 3
+    }
+   },
+   "w5": {
+    "triorthogonality_violations": 0,
+    "allowed_contents": {
+     "L L e^c nu^c": 1,
+     "~L ~L ~e^c ~nu^c": 1,
+     "L Q d^c nu^c": 3,
+     "~L ~Q ~d^c ~nu^c": 3,
+     "Q u^c ~L ~nu^c": 3,
+     "L nu^c ~Q ~u^c": 3
+    }
+   }
+  },
+  "D_parity_map": {
+   "e^c[0]": "L[13]",
+   "Q[1]": "d^c[12]",
+   "Q[2]": "u^c[11]",
+   "Q[3]": "d^c[10]",
+   "Q[4]": "u^c[9]",
+   "u^c[5]": "Q[8]",
+   "d^c[6]": "Q[7]",
+   "Q[7]": "d^c[6]",
+   "Q[8]": "u^c[5]",
+   "u^c[9]": "Q[4]",
+   "d^c[10]": "Q[3]",
+   "u^c[11]": "Q[2]",
+   "d^c[12]": "Q[1]",
+   "L[13]": "e^c[0]",
+   "L[14]": "nu^c[15]",
+   "nu^c[15]": "L[14]"
+  },
+  "rule_D_parity_invariant": true,
+  "code_operator_images": {
+   "L L e^c nu^c": "~L ~L ~e^c ~nu^c",
+   "~L ~L ~e^c ~nu^c": "L L e^c nu^c",
+   "L Q d^c nu^c": "~L ~Q ~d^c ~nu^c",
+   "~L ~Q ~d^c ~nu^c": "L Q d^c nu^c",
+   "Q u^c ~L ~nu^c": "L nu^c ~Q ~u^c",
+   "L nu^c ~Q ~u^c": "Q u^c ~L ~nu^c"
+  }
+ },
+ "holography_tiles": {
+  "patch_tiles": 21,
+  "boundary": 55,
+  "perfect": {
+   "thresholds": [
+    35,
+    34,
+    33,
+    32,
+    31,
+    30,
+    29,
+    28,
+    27,
+    26,
+    36,
+    35,
+    34,
+    33,
+    32,
+    31,
+    30,
+    29,
+    28,
+    27,
+    26,
+    33,
+    32,
+    31,
+    33,
+    32,
+    31,
+    30,
+    29,
+    28,
+    27,
+    26,
+    33,
+    32,
+    31,
+    33,
+    32,
+    31,
+    30,
+    29,
+    28,
+    27,
+    26,
+    33,
+    32,
+    31,
+    33,
+    32,
+    31,
+    30,
+    29,
+    28,
+    27,
+    26,
+    36
+   ],
+   "reps_exponent": [
+    28,
+    26,
+    24,
+    24,
+    24,
+    22,
+    21,
+    21,
+    19,
+    17,
+    28,
+    28,
+    26,
+    24,
+    24,
+    24,
+    22,
+    21,
+    21,
+    19,
+    17,
+    25,
+    25,
+    23,
+    24,
+    24,
+    24,
+    22,
+    21,
+    21,
+    19,
+    17,
+    25,
+    25,
+    23,
+    24,
+    24,
+    24,
+    22,
+    21,
+    21,
+    19,
+    17,
+    25,
+    25,
+    23,
+    24,
+    24,
+    24,
+    22,
+    21,
+    21,
+    19,
+    17,
+    28
+   ],
+   "r1_thresholds": [
+    24,
+    23,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    25,
+    24,
+    23,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    25,
+    24,
+    23,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    22,
+    21,
+    20,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    22,
+    21,
+    20,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    25
+   ]
+  },
+  "random": [
+   {
+    "tile_perfect_fraction": 0.5714285714285714,
+    "recoverable_starts": 55,
+    "threshold_mean": 33.92727272727273,
+    "threshold_min": 16,
+    "threshold_max": 47
+   },
+   {
+    "tile_perfect_fraction": 0.5714285714285714,
+    "recoverable_starts": 55,
+    "threshold_mean": 33.90909090909091,
+    "threshold_min": 25,
+    "threshold_max": 47
+   },
+   {
+    "tile_perfect_fraction": 0.5761904761904761,
+    "recoverable_starts": 55,
+    "threshold_mean": 35.30909090909091,
+    "threshold_min": 22,
+    "threshold_max": 51
+   },
+   {
+    "tile_perfect_fraction": 0.6047619047619047,
+    "recoverable_starts": 55,
+    "threshold_mean": 32.527272727272724,
+    "threshold_min": 24,
+    "threshold_max": 43
+   },
+   {
+    "tile_perfect_fraction": 0.5476190476190476,
+    "recoverable_starts": 55,
+    "threshold_mean": 32.2,
+    "threshold_min": 21,
+    "threshold_max": 42
+   },
+   {
+    "tile_perfect_fraction": 0.557142857142857,
+    "recoverable_starts": 55,
+    "threshold_mean": 30.836363636363636,
+    "threshold_min": 22,
+    "threshold_max": 40
+   },
+   {
+    "tile_perfect_fraction": 0.5666666666666665,
+    "recoverable_starts": 55,
+    "threshold_mean": 31.963636363636365,
+    "threshold_min": 19,
+    "threshold_max": 45
+   },
+   {
+    "tile_perfect_fraction": 0.5476190476190474,
+    "recoverable_starts": 55,
+    "threshold_mean": 41.41818181818182,
+    "threshold_min": 29,
+    "threshold_max": 54
+   },
+   {
+    "tile_perfect_fraction": 0.5142857142857142,
+    "recoverable_starts": 55,
+    "threshold_mean": 31.563636363636363,
+    "threshold_min": 23,
+    "threshold_max": 39
+   },
+   {
+    "tile_perfect_fraction": 0.5523809523809524,
+    "recoverable_starts": 55,
+    "threshold_mean": 33.8,
+    "threshold_min": 22,
+    "threshold_max": 42
+   },
+   {
+    "tile_perfect_fraction": 0.5095238095238095,
+    "recoverable_starts": 55,
+    "threshold_mean": 32.50909090909091,
+    "threshold_min": 27,
+    "threshold_max": 41
+   },
+   {
+    "tile_perfect_fraction": 0.5904761904761904,
+    "recoverable_starts": 55,
+    "threshold_mean": 30.490909090909092,
+    "threshold_min": 22,
+    "threshold_max": 38
+   }
+  ],
+  "verdict": "perfect tiles give a sharp reconstruction threshold near half the boundary; random stabilizer tiles raise and spread the threshold and some lose central recovery entirely -- the HaPPY reconstruction pattern, like the d = 3 radix optimum, relies on tile perfectness"
+ },
+ "portal_bc": {
+  "beta": "16pi^2 b_kappa = 9/4 g2^4 + 1/12 g1^4 - 1/2 g2^2 g1^2 + kappa(6 yt^2 - 9 g2^2 - 5/3 g1^2 - 8 g3^2) + 4 kappa^2 (lambda_H, lambda_S terms dropped)",
+  "rows": [
+   {
+    "boundary": "M_GUT",
+    "kappa_boundary": -0.2,
+    "kappa_M_S": -0.4927780645661517,
+    "floor": 0.7463243438371242,
+    "shift": 0.32299841007032754
+   },
+   {
+    "boundary": "M_GUT",
+    "kappa_boundary": -0.1,
+    "kappa_M_S": -0.2573315817624225,
+    "floor": 0.5923318796038396,
+    "shift": 0.16900594583704293
+   },
+   {
+    "boundary": "M_GUT",
+    "kappa_boundary": -0.05,
+    "kappa_M_S": -0.14975880746780112,
+    "floor": 0.5082805849368784,
+    "shift": 0.08495465117008177
+   },
+   {
+    "boundary": "M_GUT",
+    "kappa_boundary": 0.0,
+    "kappa_M_S": -0.0481957171542056,
+    "floor": 0.43566861283540537,
+    "shift": 0.012342679068608697
+   },
+   {
+    "boundary": "M_GUT",
+    "kappa_boundary": 0.05,
+    "kappa_M_S": 0.047847088475391625,
+    "floor": 0.4423956878584851,
+    "shift": 0.01906975409168843
+   },
+   {
+    "boundary": "M_GUT",
+    "kappa_boundary": 0.1,
+    "kappa_M_S": 0.13880810026638535,
+    "floor": 0.5064244546266087,
+    "shift": 0.08309852085981201
+   },
+   {
+    "boundary": "M_GUT",
+    "kappa_boundary": 0.2,
+    "kappa_M_S": 0.30701974538906585,
+    "floor": 0.6395742485089592,
+    "shift": 0.2162483147421625
+   },
+   {
+    "boundary": "M_Pl",
+    "kappa_boundary": -0.2,
+    "kappa_M_S": -0.7863527489734072,
+    "floor": 0.8851569268465621,
+    "shift": 0.46183099307976544
+   },
+   {
+    "boundary": "M_Pl",
+    "kappa_boundary": -0.1,
+    "kappa_M_S": -0.4053813960323077,
+    "floor": 0.6946372657009526,
+    "shift": 0.27131133193415596
+   },
+   {
+    "boundary": "M_Pl",
+    "kappa_boundary": -0.05,
+    "kappa_M_S": -0.2430086722936333,
+    "floor": 0.5814245052759828,
+    "shift": 0.1580985715091861
+   },
+   {
+    "boundary": "M_Pl",
+    "kappa_boundary": 0.0,
+    "kappa_M_S": -0.09601403872069679,
+    "floor": 0.46907864648831155,
+    "shift": 0.04575271272151488
+   },
+   {
+    "boundary": "M_Pl",
+    "kappa_boundary": 0.05,
+    "kappa_M_S": 0.03769250445133675,
+    "floor": 0.43615834687189015,
+    "shift": 0.012832413105093476
+   },
+   {
+    "boundary": "M_Pl",
+    "kappa_boundary": 0.1,
+    "kappa_M_S": 0.159833783295971,
+    "floor": 0.5233218898108256,
+    "shift": 0.09999595604402894
+   },
+   {
+    "boundary": "M_Pl",
+    "kappa_boundary": 0.2,
+    "kappa_M_S": 0.37494874844664877,
+    "floor": 0.6876454327881677,
+    "shift": 0.26431949902137103
+   }
+  ],
+  "kappa_boundary_for_zero_at_MS": {
+   "M_GUT": 0.024746471405722774,
+   "M_Pl": 0.03543182680344054
+  },
+  "floor_reference": 0.42332593376679667,
+  "tree_matching": "integrating out a heavy real scalar Phi with couplings A_H Phi |H|^2 + A_S Phi |S|^2 shifts kappa by -A_H A_S / M_Phi^2: zero only if one trilinear vanishes (a symmetry such as Phi -> -Phi with no Phi vev), so generic matching does not set kappa(M_S) = 0",
+  "verdict": "the floor shift is set by kappa along 1e9-1e13 GeV; only a narrow, tuned UV value (the one listed) puts kappa(M_S) near zero, and any |kappa_UV| >~ 0.1 gives shifts of several FCC-hh sigma"
+ },
+ "link_budget": {
+  "channels": {
+   "clean D2D": {
+    "alpha": 0.1,
+    "sigma": 0.03,
+    "jitter": 0.03,
+    "xt": 0.05
+   },
+   "moderate": {
+    "alpha": 0.25,
+    "sigma": 0.04,
+    "jitter": 0.06,
+    "xt": 0.1
+   },
+   "harsh": {
+    "alpha": 0.35,
+    "sigma": 0.05,
+    "jitter": 0.1,
+    "xt": 0.15
+   }
+  },
+  "rows": [
+   {
+    "channel": "clean D2D",
+    "receiver": "slicer",
+    "scheme": "NRZ",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.0,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.0
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.8666666666666667
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.49982985992958284
+   },
+   {
+    "channel": "clean D2D",
+    "receiver": "slicer",
+    "scheme": "PAM3 3b2s",
+    "raw_rate": 1.5,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.5,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.5
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 1.3
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 1.1
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.9
+     }
+    },
+    "switching_energy_per_bit": 0.227728066611805
+   },
+   {
+    "channel": "clean D2D",
+    "receiver": "slicer",
+    "scheme": "no-jump 4b4s",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.0,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.0
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.8666666666666667
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.14048014222320987
+   },
+   {
+    "channel": "clean D2D",
+    "receiver": "slicer",
+    "scheme": "no-jump 9b8s",
+    "raw_rate": 1.125,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.125,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.125
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.975
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.825
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.675
+     }
+    },
+    "switching_energy_per_bit": 0.12336033875264651
+   },
+   {
+    "channel": "clean D2D",
+    "receiver": "DFE",
+    "scheme": "NRZ",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.0,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.0
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.8666666666666667
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.499843748914923
+   },
+   {
+    "channel": "clean D2D",
+    "receiver": "DFE",
+    "scheme": "PAM3 3b2s",
+    "raw_rate": 1.5,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.5,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.5
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 1.3
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 1.1
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.9
+     }
+    },
+    "switching_energy_per_bit": 0.22647284520324865
+   },
+   {
+    "channel": "clean D2D",
+    "receiver": "DFE",
+    "scheme": "no-jump 4b4s",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.0,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.0
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.8666666666666667
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.14064160167778944
+   },
+   {
+    "channel": "clean D2D",
+    "receiver": "DFE",
+    "scheme": "no-jump 9b8s",
+    "raw_rate": 1.125,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.125,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.125
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.975
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.825
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.675
+     }
+    },
+    "switching_energy_per_bit": 0.12344714498637575
+   },
+   {
+    "channel": "moderate",
+    "receiver": "slicer",
+    "scheme": "NRZ",
+    "raw_rate": 1.0,
+    "symbol_error": 6.944444444444444e-05,
+    "nibble_error": 0.0002777777777777778,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 0.9958333333333333,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.004166666666666667,
+      "goodput": 0.9958333333333333
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.8666666666666667
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.5024271001881957
+   },
+   {
+    "channel": "moderate",
+    "receiver": "slicer",
+    "scheme": "PAM3 3b2s",
+    "raw_rate": 1.5,
+    "symbol_error": 0.12905208333333335,
+    "nibble_error": 0.3184444444444444,
+    "nibble_erasure": 0.0105,
+    "best_t": 3,
+    "best_goodput": 0.23925000000000005,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.9895833333333334,
+      "goodput": 0.015624999999999944
+     },
+     "1": {
+      "frame_fail": 0.9583333333333334,
+      "goodput": 0.05416666666666662
+     },
+     "2": {
+      "frame_fail": 0.88125,
+      "goodput": 0.13062500000000005
+     },
+     "3": {
+      "frame_fail": 0.7341666666666666,
+      "goodput": 0.23925000000000005
+     }
+    },
+    "switching_energy_per_bit": 0.22597804838244842
+   },
+   {
+    "channel": "moderate",
+    "receiver": "slicer",
+    "scheme": "no-jump 4b4s",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0065763888888888886,
+    "nibble_error": 0.01538888888888889,
+    "nibble_erasure": 0.0105,
+    "best_t": 1,
+    "best_goodput": 0.8265833333333333,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.3204166666666667,
+      "goodput": 0.6795833333333333
+     },
+     "1": {
+      "frame_fail": 0.04625,
+      "goodput": 0.8265833333333333
+     },
+     "2": {
+      "frame_fail": 0.005,
+      "goodput": 0.7296666666666666
+     },
+     "3": {
+      "frame_fail": 0.0008333333333333334,
+      "goodput": 0.5994999999999999
+     }
+    },
+    "switching_energy_per_bit": 0.14027875193577732
+   },
+   {
+    "channel": "moderate",
+    "receiver": "slicer",
+    "scheme": "no-jump 9b8s",
+    "raw_rate": 1.125,
+    "symbol_error": 0.00628125,
+    "nibble_error": 0.029166666666666667,
+    "nibble_erasure": 0.021583333333333333,
+    "best_t": 0,
+    "best_goodput": 0.78609375,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.30125,
+      "goodput": 0.78609375
+     },
+     "1": {
+      "frame_fail": 0.22791666666666666,
+      "goodput": 0.75278125
+     },
+     "2": {
+      "frame_fail": 0.08583333333333333,
+      "goodput": 0.7541875
+     },
+     "3": {
+      "frame_fail": 0.020416666666666666,
+      "goodput": 0.6612187500000001
+     }
+    },
+    "switching_energy_per_bit": 0.1241554838536065
+   },
+   {
+    "channel": "moderate",
+    "receiver": "DFE",
+    "scheme": "NRZ",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0,
+    "nibble_error": 0.0,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 1.0,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.0,
+      "goodput": 1.0
+     },
+     "1": {
+      "frame_fail": 0.0,
+      "goodput": 0.8666666666666667
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.4989826318238321
+   },
+   {
+    "channel": "moderate",
+    "receiver": "DFE",
+    "scheme": "PAM3 3b2s",
+    "raw_rate": 1.5,
+    "symbol_error": 0.0050625,
+    "nibble_error": 0.012222222222222223,
+    "nibble_erasure": 0.0010277777777777778,
+    "best_t": 0,
+    "best_goodput": 1.303125,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.13125,
+      "goodput": 1.303125
+     },
+     "1": {
+      "frame_fail": 0.05375,
+      "goodput": 1.2301250000000001
+     },
+     "2": {
+      "frame_fail": 0.007083333333333333,
+      "goodput": 1.0922083333333334
+     },
+     "3": {
+      "frame_fail": 0.00125,
+      "goodput": 0.8988750000000001
+     }
+    },
+    "switching_energy_per_bit": 0.22711000461810368
+   },
+   {
+    "channel": "moderate",
+    "receiver": "DFE",
+    "scheme": "no-jump 4b4s",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0002986111111111111,
+    "nibble_error": 0.00038888888888888887,
+    "nibble_erasure": 0.0007222222222222222,
+    "best_t": 0,
+    "best_goodput": 0.9841666666666666,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.015833333333333335,
+      "goodput": 0.9841666666666666
+     },
+     "1": {
+      "frame_fail": 0.0008333333333333334,
+      "goodput": 0.8659444444444444
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.14047840610004236
+   },
+   {
+    "channel": "moderate",
+    "receiver": "DFE",
+    "scheme": "no-jump 9b8s",
+    "raw_rate": 1.125,
+    "symbol_error": 0.00040625,
+    "nibble_error": 0.0008888888888888889,
+    "nibble_erasure": 0.0025833333333333333,
+    "best_t": 0,
+    "best_goodput": 1.10203125,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.020416666666666666,
+      "goodput": 1.10203125
+     },
+     "1": {
+      "frame_fail": 0.017083333333333332,
+      "goodput": 0.9583437499999999
+     },
+     "2": {
+      "frame_fail": 0.0016666666666666668,
+      "goodput": 0.8236249999999999
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.675
+     }
+    },
+    "switching_energy_per_bit": 0.12348013135519288
+   },
+   {
+    "channel": "harsh",
+    "receiver": "slicer",
+    "scheme": "NRZ",
+    "raw_rate": 1.0,
+    "symbol_error": 0.06435416666666667,
+    "nibble_error": 0.22433333333333333,
+    "nibble_erasure": 0.0,
+    "best_t": 3,
+    "best_goodput": 0.32825,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.9775,
+      "goodput": 0.022499999999999964
+     },
+     "1": {
+      "frame_fail": 0.88,
+      "goodput": 0.104
+     },
+     "2": {
+      "frame_fail": 0.6779166666666666,
+      "goodput": 0.23619444444444446
+     },
+     "3": {
+      "frame_fail": 0.4529166666666667,
+      "goodput": 0.32825
+     }
+    },
+    "switching_energy_per_bit": 0.4975937332898145
+   },
+   {
+    "channel": "harsh",
+    "receiver": "slicer",
+    "scheme": "PAM3 3b2s",
+    "raw_rate": 1.5,
+    "symbol_error": 0.30113541666666666,
+    "nibble_error": 0.5855833333333333,
+    "nibble_erasure": 0.04175,
+    "best_t": 3,
+    "best_goodput": 0.003375000000000028,
+    "per_t": {
+     "0": {
+      "frame_fail": 1.0,
+      "goodput": 0.0
+     },
+     "1": {
+      "frame_fail": 1.0,
+      "goodput": 0.0
+     },
+     "2": {
+      "frame_fail": 0.9991666666666666,
+      "goodput": 0.0009166666666666879
+     },
+     "3": {
+      "frame_fail": 0.99625,
+      "goodput": 0.003375000000000028
+     }
+    },
+    "switching_energy_per_bit": 0.22646590068646547
+   },
+   {
+    "channel": "harsh",
+    "receiver": "slicer",
+    "scheme": "no-jump 4b4s",
+    "raw_rate": 1.0,
+    "symbol_error": 0.09956944444444445,
+    "nibble_error": 0.21241666666666667,
+    "nibble_erasure": 0.118,
+    "best_t": 3,
+    "best_goodput": 0.18774999999999997,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.9975,
+      "goodput": 0.0024999999999999467
+     },
+     "1": {
+      "frame_fail": 0.9708333333333333,
+      "goodput": 0.025277777777777784
+     },
+     "2": {
+      "frame_fail": 0.8775,
+      "goodput": 0.08983333333333336
+     },
+     "3": {
+      "frame_fail": 0.6870833333333334,
+      "goodput": 0.18774999999999997
+     }
+    },
+    "switching_energy_per_bit": 0.14083431134938437
+   },
+   {
+    "channel": "harsh",
+    "receiver": "slicer",
+    "scheme": "no-jump 9b8s",
+    "raw_rate": 1.125,
+    "symbol_error": 0.097421875,
+    "nibble_error": 0.31466666666666665,
+    "nibble_erasure": 0.20980555555555555,
+    "best_t": 3,
+    "best_goodput": 0.0680625,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.9970833333333333,
+      "goodput": 0.0032812500000000133
+     },
+     "1": {
+      "frame_fail": 0.9904166666666666,
+      "goodput": 0.009343750000000053
+     },
+     "2": {
+      "frame_fail": 0.9658333333333333,
+      "goodput": 0.028187500000000008
+     },
+     "3": {
+      "frame_fail": 0.8991666666666667,
+      "goodput": 0.0680625
+     }
+    },
+    "switching_energy_per_bit": 0.1239905520095209
+   },
+   {
+    "channel": "harsh",
+    "receiver": "DFE",
+    "scheme": "NRZ",
+    "raw_rate": 1.0,
+    "symbol_error": 0.0014305555555555556,
+    "nibble_error": 0.004138888888888889,
+    "nibble_erasure": 0.0,
+    "best_t": 0,
+    "best_goodput": 0.9458333333333333,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.05416666666666667,
+      "goodput": 0.9458333333333333
+     },
+     "1": {
+      "frame_fail": 0.007916666666666667,
+      "goodput": 0.8598055555555556
+     },
+     "2": {
+      "frame_fail": 0.0,
+      "goodput": 0.7333333333333333
+     },
+     "3": {
+      "frame_fail": 0.0,
+      "goodput": 0.6
+     }
+    },
+    "switching_energy_per_bit": 0.5000104167390051
+   },
+   {
+    "channel": "harsh",
+    "receiver": "DFE",
+    "scheme": "PAM3 3b2s",
+    "raw_rate": 1.5,
+    "symbol_error": 0.1464375,
+    "nibble_error": 0.26908333333333334,
+    "nibble_erasure": 0.021388888888888888,
+    "best_t": 3,
+    "best_goodput": 0.34125,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.97375,
+      "goodput": 0.03937499999999999
+     },
+     "1": {
+      "frame_fail": 0.9083333333333333,
+      "goodput": 0.11916666666666668
+     },
+     "2": {
+      "frame_fail": 0.7708333333333334,
+      "goodput": 0.2520833333333333
+     },
+     "3": {
+      "frame_fail": 0.6208333333333333,
+      "goodput": 0.34125
+     }
+    },
+    "switching_energy_per_bit": 0.2247019934235426
+   },
+   {
+    "channel": "harsh",
+    "receiver": "DFE",
+    "scheme": "no-jump 4b4s",
+    "raw_rate": 1.0,
+    "symbol_error": 0.04567361111111111,
+    "nibble_error": 0.03197222222222222,
+    "nibble_erasure": 0.08980555555555556,
+    "best_t": 2,
+    "best_goodput": 0.6245555555555555,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.7870833333333334,
+      "goodput": 0.21291666666666664
+     },
+     "1": {
+      "frame_fail": 0.40166666666666667,
+      "goodput": 0.5185555555555557
+     },
+     "2": {
+      "frame_fail": 0.14833333333333334,
+      "goodput": 0.6245555555555555
+     },
+     "3": {
+      "frame_fail": 0.030833333333333334,
+      "goodput": 0.5814999999999999
+     }
+    },
+    "switching_energy_per_bit": 0.14052528142556545
+   },
+   {
+    "channel": "harsh",
+    "receiver": "DFE",
+    "scheme": "no-jump 9b8s",
+    "raw_rate": 1.125,
+    "symbol_error": 0.04284375,
+    "nibble_error": 0.04688888888888889,
+    "nibble_erasure": 0.18536111111111112,
+    "best_t": 3,
+    "best_goodput": 0.5177812500000001,
+    "per_t": {
+     "0": {
+      "frame_fail": 0.7754166666666666,
+      "goodput": 0.25265625
+     },
+     "1": {
+      "frame_fail": 0.69625,
+      "goodput": 0.29615624999999995
+     },
+     "2": {
+      "frame_fail": 0.4270833333333333,
+      "goodput": 0.47265625000000006
+     },
+     "3": {
+      "frame_fail": 0.23291666666666666,
+      "goodput": 0.5177812500000001
+     }
+    },
+    "switching_energy_per_bit": 0.12404610799910763
+   }
+  ],
+  "model": "y = (1-a) x_k + a x_{k-1} + tau (x_{k+1}-x_{k-1})/2 + xt (b_k - b_{k-1}) + noise; tau ~ N(0, jitter) UI; aggressor b = independent stream of the same scheme; RS(15,15-2t) over GF(16): 2 errors + erasures <= 2t"
+ },
+ "clock_gate": {
+  "cases": {
+   "bare qutrit (W33 reference)": {
+    "var_delta": 1.3333333333333333,
+    "infidelity": {
+     "33": 0.010884055303144402,
+     "129": 0.0007704196167153121,
+     "513": 4.967921841991796e-05,
+     "2049": 3.1293029192358546e-06
+    },
+    "asymptotic": "(pi^2/(N+1)^2) * 1.333"
+   },
+   "SM code, Q = sum n_j": {
+    "var_delta": 19.999999999999996,
+    "infidelity": {
+     "33": 0.12588901072329262,
+     "129": 0.010987758525243252,
+     "513": 0.0007367584957661544,
+     "2049": 4.681007646112345e-05
+    },
+    "asymptotic": "(pi^2/(N+1)^2) * 20.000"
+   },
+   "SM code, Q = sum n_j on a weight-3 Z-logical support": {
+    "var_delta": 4.0,
+    "infidelity": {
+     "33": 0.03088208933250669,
+     "129": 0.0022836191174390175,
+     "513": 0.00014861129498544567,
+     "2049": 9.381274951314467e-06
+    },
+    "asymptotic": "(pi^2/(N+1)^2) * 4.000"
+   }
+  },
+  "faist_bound_n15": 0.03333333333333333,
+  "faist_formula": "eps_worst >= dT_L/(2 n max_i dT_i) = 2/(2*15*2) = 1/30 for a U(1)-covariant 15-qutrit code",
+  "verdict": "logical basis states of the SM code are not physical-charge eigenstates under the transversal charge sum n_j (their charges spread), so a charge-conserving clock gate on it needs a clock larger than for a bare qutrit by sqrt(Var ratio) = sqrt(15) ~ 3.9; restricting the charge to a weight-3 logical support cuts this to sqrt(3) ~ 1.7"
+ }
+}

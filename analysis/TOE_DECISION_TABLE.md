@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12767)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12768)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -221,3 +221,8 @@
 | RS chiplet (12767) | RS(15,13)/GF(16) 187+596 cells, verified exactly by linearity in Yosys eval; t=1 best at sigma 0.04, t=2-3 above |
 | Random tensors (12767) | Gaussian tree networks: info per dimension peaks at d=5, not 3 -> d=3 optimum needs min-cut-saturating tensors |
 | Cross-track (12767) | SM code locality N_Z=25 (w3), N_X=270 (w7); dressed [[15,1,4]] and Golay admit no transversal T; virtual ratios 1:3:9/4 |
+| Twist origin (12768) | twist along w4/w5 (electroweak SO(4)) -> exactly the scalar N-operators; along colour w1-3 -> O_duNe and B-violating O_uddN; rule D-parity invariant |
+| Reconstruction vs tiles (12768) | 55-leg {5,4} patch: perfect tiles threshold 26-36 (mean 30.5); random stabilizer tiles still recover from all starts, mean ~33 |
+| Portal UV boundary (12768) | full beta: kappa(M_Pl)=0 -> floor +0.046 (2.7 sigma); kappa(M_GUT)=0 -> +0.012; zero at M_S needs kappa(M_GUT)=+0.025; base lower edge stays portal-proof |
+| Link budget (12768) | jitter+crosstalk, real decoders: equal bit rate -> clean links all deliver, no-jump 9b8s lowest switching energy (0.124 vs NRZ 0.500); impaired -> NRZ / PAM3+DFE |
+| Clock gate (12768) | SM code charge spread: clock sqrt(15) larger than bare qutrit (sqrt(3) with weight-3 support charge); Faist bound 1/30 |
