@@ -1,0 +1,10 @@
+function run(){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),dot=(a,b)=>sum(a.map((x,i)=>x*b[i])),ok=(v,m)=>{if(!v)throw Error(m)};
+function block(J,h,U){let d0=-2*J,d1=J-h,disc=Math.hypot(d0-d1,2*Math.sqrt(2)*h),E=(d0+d1-disc)/2,ratio=(d0-E)/(2*h),a=1/Math.sqrt(1+2*ratio**2),b=ratio*a,r=a*a-b*b,t=2*a*b+b*b;return {E,a,b,r,t,J:J*r,h:h*t,U:U*(1+r)}}
+let flows=[];for(const k of [.25,.5,.9,1,1.1,2,4]){let J=k,h=1,U=.01,rows=[];for(let i=0;i<7;i++){let p=block(J,h,U);rows.push({step:i,J,h,U,J_over_h:J/h,U_over_h:U/h,r:p.r,t:p.t});J=p.J;h=p.h;U=p.U;if(!Number.isFinite(J/h)||J<=0||h<=0)break}flows.push({initial:k,rows})}
+let eps=1e-5,deriv=(Math.log(block(Math.exp(eps),1,0).J/block(Math.exp(eps),1,0).h)-Math.log(block(Math.exp(-eps),1,0).J/block(Math.exp(-eps),1,0).h))/(2*eps),p=block(1,1,0),z=-Math.log2(p.t),nu=Math.log(2)/Math.log(deriv);ok(Math.abs(p.r-p.t)<1e-12&&deriv>1,"fixed");
+function ground(L,J,h,U){let N=3**L,sp=I(N).map(i=>I(L).map(j=>Math.floor(i/3**j)%3)),d=sp.map(x=>-J*sum(x.map((v,i)=>v===x[(i+1)%L]?2:-1))-U*sum(x.map(v=>v===0?2:-1))),adj=I(2*L).map(j=>Int32Array.from(sp.map((x,i)=>i+(((x[Math.floor(j/2)]+j%2+1)%3)-x[Math.floor(j/2)])*3**Math.floor(j/2)))),shift=Math.max(...d)+2*L*h+1,x=Float64Array.from(I(N).map(()=>1/Math.sqrt(N))),y=new Float64Array(N),E=0,res=1,it=0;for(;it<40000;it++){for(let i=0;i<N;i++){let v=d[i]*x[i];for(let a of adj)v-=h*x[a[i]];y[i]=v}E=dot(x,y);res=Math.sqrt(sum(y.map((v,i)=>(v-E*x[i])**2)));if(res<1e-10)break;for(let i=0;i<N;i++)y[i]=shift*x[i]-y[i];let q=Math.sqrt(dot(y,y));for(let i=0;i<N;i++)y[i]/=q;[x,y]=[y,x]}ok(res<1e-8,"ground");return {E,res}}
+let benchmark=[];for(let L of [4,6,8])for(let k of [.5,1,2]){let a=ground(L,k,1,.02),p=block(k,1,.02),b=ground(L/2,p.J,p.h,p.U),est=b.E+L/2*p.E;ok(est>=a.E-1e-8,"variational");benchmark.push({L,J_over_h:k,exact:a.E,projected:est,error_per_site:(est-a.E)/L,res:a.res})}
+return {flows,fixed:{r:p.r,t:p.t,linear_eigenvalue:deriv,z,nu,field_ratio_growth:(1+p.r)/p.t},benchmark}
+}
+console.log(JSON.stringify(run(),null,2));
