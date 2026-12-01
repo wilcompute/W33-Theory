@@ -1,0 +1,150 @@
+{
+ "three_ring": {
+  "rings": [
+   1,
+   10,
+   40,
+   150
+  ],
+  "tiles": 201,
+  "boundary": 355,
+  "rt": [
+   {
+    "L": 1,
+    "S_mean": 1.0
+   },
+   {
+    "L": 2,
+    "S_mean": 2.0
+   },
+   {
+    "L": 3,
+    "S_mean": 3.0
+   },
+   {
+    "L": 4,
+    "S_mean": 3.5714285714285716
+   },
+   {
+    "L": 6,
+    "S_mean": 4.571428571428571
+   },
+   {
+    "L": 8,
+    "S_mean": 5.285714285714286
+   },
+   {
+    "L": 11,
+    "S_mean": 5.714285714285714
+   },
+   {
+    "L": 16,
+    "S_mean": 6.857142857142857
+   },
+   {
+    "L": 22,
+    "S_mean": 8.428571428571429
+   },
+   {
+    "L": 32,
+    "S_mean": 8.571428571428571
+   },
+   {
+    "L": 45,
+    "S_mean": 9.857142857142858
+   },
+   {
+    "L": 64,
+    "S_mean": 10.714285714285714
+   },
+   {
+    "L": 90,
+    "S_mean": 11.285714285714286
+   },
+   {
+    "L": 128,
+    "S_mean": 11.857142857142858
+   },
+   {
+    "L": 177,
+    "S_mean": 12.142857142857142
+   }
+  ],
+  "log_fit": [
+   2.3969390588228374,
+   0.35250670650429067
+  ],
+  "lin_fit": [
+   0.04640252973425262,
+   5.906368118949042
+  ],
+  "resid_log": 1.357476444378265,
+  "resid_lin": 26.327208270197925,
+  "late_slope": 0.00985221674876846,
+  "c_eff_if_log": 7.190817176468512
+ },
+ "islands": {
+  "horizon_legs": 5,
+  "S_horizon": 5,
+  "boundary": 95,
+  "decoding_k": [
+   63,
+   65,
+   53,
+   60,
+   66
+  ],
+  "page_k": [
+   46,
+   54,
+   50,
+   44,
+   46
+  ],
+  "verdict": "the hole (horizon) becomes decodable from the radiation only after about half the boundary has been emitted: the decoding point tracks the Page time, the tensor-network version of the island rule"
+ },
+ "portal_bracket": {
+  "rows": [
+   {
+    "M": 1500.0,
+    "median": 0.42735067488107786,
+    "lower_2p5": 0.36435917519729194,
+    "lower_worst_portal": 0.31435917519729195,
+    "median_worst_portal": 0.3773506748810779
+   },
+   {
+    "M": 2000.0,
+    "median": 0.41106786958030705,
+    "lower_2p5": 0.33694307369263726,
+    "lower_worst_portal": 0.2869430736926373,
+    "median_worst_portal": 0.36106786958030707
+   },
+   {
+    "M": 2500.0,
+    "median": 0.3984379445759228,
+    "lower_2p5": 0.315677493252393,
+    "lower_worst_portal": 0.26567749325239304,
+    "median_worst_portal": 0.3484379445759228
+   },
+   {
+    "M": 4000.0,
+    "median": 0.3718357391606142,
+    "lower_2p5": 0.2708861473852745,
+    "lower_worst_portal": 0.2208861473852745,
+    "median_worst_portal": 0.3218357391606142
+   }
+  ],
+  "verdict": "until the W33 portal data arrive, quote the falsifier as 'y' below (lower edge - 0.05)' for a robust exclusion; e.g. 1.5 TeV: 0.364 -> 0.314; 2.5 TeV: 0.316 -> 0.266"
+ },
+ "hl_lhc_published": {
+  "source": "CMS-PAS-FTR-22-002 (14 TeV, single-lepton, B(bW):B(tZ):B(tH) equal): 5 sigma discovery up to 1.44 TeV",
+  "discovery_TeV": 1.44,
+  "exclusion_TeV_assumed": [
+   1.8,
+   2.0
+  ],
+  "current_excl_TeV": 1.48,
+  "correction": "Pass 12756's heuristic (discovery 2.0, exclusion 2.25 TeV) was optimistic; published single-channel discovery reach is below today's exclusion, so HL-LHC mainly extends exclusion (~1.8-2.0 TeV) and discovery in the window falls to FCC-hh",
+  "statement": "if HL-LHC excludes up to ~1.8-2.0 TeV, the y'-decisive window becomes ~1.9-2.5 TeV, for FCC-hh"
+ }
+}

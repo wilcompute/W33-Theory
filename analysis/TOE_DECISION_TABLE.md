@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12756)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12757)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -167,3 +167,7 @@
 | Two-ring {5,4} code (12756) | 41 tiles, 126 legs, pure; centre recoverable from 41/85 boundary legs; S(L) still ~linear (no central charge claimed) |
 | HL-LHC statement (12756) | discovery to ~2.0 TeV, exclusion to ~2.25 TeV → no partner by ~2040 shrinks the decisive window to 2.25–2.5 TeV |
 | Coordination / notes (12756) | W33 portal-data request filed; qutrit-holography note drafted |
+| Three-ring {5,4} code (12757) | 201 tiles, 355 boundary qutrits: log law (S = 2.40 ln L + 0.35, residual 1.4 vs linear 26.3) → c_eff ≈ 7.2 (log-3 units, finite-size) |
+| Islands (12757) | hole decodable from radiation after 53–66 of 95 emissions, just after the Page peak (44–54) |
+| Portal-robust falsifier (12757) | robust exclusion if y′ < lower edge − 0.05 (e.g. 0.314 at 1.5 TeV) |
+| HL-LHC published (12757) | CMS FTR-22-002 discovery 1.44 TeV (< current 1.48): HL-LHC mostly extends exclusion (~1.8–2.0) → window ~1.9–2.5 TeV for FCC-hh |
