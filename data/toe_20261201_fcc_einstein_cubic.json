@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "continuum_noether_controls": {
+    "quadratic_residual": 5.551115123125783e-15,
+    "cubic_ward_residual": 2.0872192862952943e-14,
+    "minimum_nonzero_cubic_test": 0.011098977757771245
+  },
+  "fcc_edge_noether_controls": [
+    {
+      "cutoff_weight": 1.0,
+      "absolute_noether_residual": 1.2004919957254774e-12,
+      "absolute_linear_cubic_variation": 2.5078186783872445
+    },
+    {
+      "cutoff_weight": 0.5000000000000009,
+      "absolute_noether_residual": 1.8296812282231915e-12,
+      "absolute_linear_cubic_variation": 20.313489455109693
+    },
+    {
+      "cutoff_weight": 0.0,
+      "absolute_noether_residual": 0.0,
+      "absolute_linear_cubic_variation": 0.0
+    }
+  ],
+  "cutoff_jacobi": {
+    "three_input_phases": [
+      "7/10",
+      "3/5",
+      "-13/20"
+    ],
+    "ordinary_jacobi_terms": [
+      "39/200",
+      "-15/16",
+      "297/400"
+    ],
+    "filtered_jacobi_terms": [
+      "0",
+      "-15/16",
+      "297/400"
+    ],
+    "filtered_jacobi_coefficient_without_common_i_squared": "-39/200"
+  },
+  "cutoff_quartic": {
+    "quartet_input_weight": 1,
+    "pair_channel_weights": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "uncut_continuum_noether_residual": 3.241851231905457e-14,
+    "naive_filtered_quartic_noether_residual": 0.5194437292131915
+  },
+  "high_channel_completion": {
+    "discarded_channel_fourier_covector": [
+      0.0,
+      1.2999999999999998,
+      0.0,
+      0.0
+    ],
+    "discarded_channel_reduced_rank": 6,
+    "naive_ward_norm": 0.5194437292131915,
+    "after_induced_exchange_contact_only": 0.403705229459022,
+    "after_contact_and_induced_transformation": 5.034862009577138e-14
+  }
+}
