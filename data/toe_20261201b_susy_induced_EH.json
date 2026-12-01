@@ -1,0 +1,469 @@
+{
+  "Nch": 270,
+  "Nv": 78,
+  "a0": 0,
+  "xiCritical": 0.17777777777777778,
+  "xiConformal": 0.16666666666666666,
+  "conformalKappa": 3,
+  "minimalKappa": 48,
+  "rows": [
+    {
+      "r": 1,
+      "R": 4,
+      "xi": 0,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -1.923514784830875,
+          "curvatureSlope": -192.35147848308748,
+          "expected": -192,
+          "error": -0.351478483087476
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.3841401179486253,
+          "curvatureSlope": -192.07005897431264,
+          "expected": -192,
+          "error": -0.0700589743126443
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.09600875184217703,
+          "curvatureSlope": -192.01750368435404,
+          "expected": -192,
+          "error": -0.017503684354039706
+        },
+        {
+          "t": 0.0001,
+          "weighted": -0.019200350014432665,
+          "curvatureSlope": -192.00350014432664,
+          "expected": -192,
+          "error": -0.0035001443266367005
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "R": 4,
+      "xi": 0.16666666666666666,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -0.11749740564774912,
+          "curvatureSlope": -11.749740564774912,
+          "expected": -12.000000000000014,
+          "error": 0.25025943522510197
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.02389997920876905,
+          "curvatureSlope": -11.949989604384525,
+          "expected": -12.000000000000014,
+          "error": 0.050010395615489145
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.005993749675217552,
+          "curvatureSlope": -11.987499350435103,
+          "expected": -12.000000000000014,
+          "error": 0.01250064956491137
+        },
+        {
+          "t": 0.0001,
+          "weighted": -0.0011997499970743059,
+          "curvatureSlope": -11.997499970743059,
+          "expected": -12.000000000000014,
+          "error": 0.0025000292569554716
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "R": 4,
+      "xi": 0.17777777777777778,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": 0.0024761989230959445,
+          "curvatureSlope": 0.24761989230959444,
+          "expected": 1.4210854715202004e-14,
+          "error": 0.24761989230958023
+        },
+        {
+          "t": 0.002,
+          "weighted": 0.00009895629048859702,
+          "curvatureSlope": 0.04947814524429851,
+          "expected": 1.4210854715202004e-14,
+          "error": 0.0494781452442843
+        },
+        {
+          "t": 0.0005,
+          "weighted": 0.000006183691928163172,
+          "curvatureSlope": 0.012367383856326342,
+          "expected": 1.4210854715202004e-14,
+          "error": 0.012367383856312131
+        },
+        {
+          "t": 0.0001,
+          "weighted": 2.473365238308906e-7,
+          "curvatureSlope": 0.002473365238308906,
+          "expected": 1.4210854715202004e-14,
+          "error": 0.002473365238294695
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "R": 4,
+      "xi": 0.25,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": 0.7810062613932464,
+          "curvatureSlope": 78.10062613932463,
+          "expected": 78,
+          "error": 0.10062613932463194
+        },
+        {
+          "t": 0.002,
+          "weighted": 0.15604005012512956,
+          "curvatureSlope": 78.02002506256478,
+          "expected": 78,
+          "error": 0.02002506256478398
+        },
+        {
+          "t": 0.0005,
+          "weighted": 0.03900250078311889,
+          "curvatureSlope": 78.00500156623778,
+          "expected": 78,
+          "error": 0.005001566237780253
+        },
+        {
+          "t": 0.0001,
+          "weighted": 0.007800100006582438,
+          "curvatureSlope": 78.00100006582437,
+          "expected": 78,
+          "error": 0.0010000658243711769
+        }
+      ]
+    },
+    {
+      "r": 1.5,
+      "R": 5.388888888888889,
+      "xi": 0,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -2.599691991437827,
+          "curvatureSlope": -259.9691991437827,
+          "expected": -258.6666666666667,
+          "error": -1.3025324771160172
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.5178520639803639,
+          "curvatureSlope": -258.9260319901819,
+          "expected": -258.6666666666667,
+          "error": -0.259365323515226
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.12936572740879237,
+          "curvatureSlope": -258.73145481758473,
+          "expected": -258.6666666666667,
+          "error": -0.0647881509180479
+        },
+        {
+          "t": 0.0001,
+          "weighted": -0.02586796214660346,
+          "curvatureSlope": -258.6796214660346,
+          "expected": -258.6666666666667,
+          "error": -0.012954799367889791
+        }
+      ]
+    },
+    {
+      "r": 1.5,
+      "R": 5.388888888888889,
+      "xi": 0.16666666666666666,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -0.16375495258854245,
+          "curvatureSlope": -16.375495258854244,
+          "expected": -16.166666666666686,
+          "error": -0.20882859218755812
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.03241608757720725,
+          "curvatureSlope": -16.208043788603625,
+          "expected": -16.166666666666686,
+          "error": -0.04137712193693943
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.008088496444741964,
+          "curvatureSlope": -16.176992889483927,
+          "expected": -16.166666666666686,
+          "error": -0.01032622281724116
+        },
+        {
+          "t": 0.0001,
+          "weighted": -0.0016168730951884387,
+          "curvatureSlope": -16.16873095188439,
+          "expected": -16.166666666666686,
+          "error": -0.0020642852177026327
+        }
+      ]
+    },
+    {
+      "r": 1.5,
+      "R": 5.388888888888889,
+      "xi": 0.17777777777777778,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -0.0021357266130507925,
+          "curvatureSlope": -0.21357266130507924,
+          "expected": 1.914517926909159e-14,
+          "error": -0.2135726613050984
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.00008468260804354215,
+          "curvatureSlope": -0.042341304021771074,
+          "expected": 1.914517926909159e-14,
+          "error": -0.04234130402179022
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.000005283992584794761,
+          "curvatureSlope": -0.010567985169589521,
+          "expected": 1.914517926909159e-14,
+          "error": -0.010567985169608666
+        },
+        {
+          "t": 0.0001,
+          "weighted": -2.112675869464874e-7,
+          "curvatureSlope": -0.002112675869464874,
+          "expected": 1.914517926909159e-14,
+          "error": -0.002112675869484019
+        }
+      ]
+    },
+    {
+      "r": 1.5,
+      "R": 5.388888888888889,
+      "xi": 0.25,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": 1.0460337167063518,
+          "curvatureSlope": 104.60337167063518,
+          "expected": 105.08333333333334,
+          "error": -0.4799616626981589
+        },
+        {
+          "t": 0.002,
+          "weighted": 0.2099751012843226,
+          "curvatureSlope": 104.9875506421613,
+          "expected": 105.08333333333334,
+          "error": -0.09578269117204741
+        },
+        {
+          "t": 0.0005,
+          "weighted": 0.05252969867167204,
+          "curvatureSlope": 105.05939734334407,
+          "expected": 105.08333333333334,
+          "error": -0.023935989989269046
+        },
+        {
+          "t": 0.0001,
+          "weighted": 0.010507854664822517,
+          "curvatureSlope": 105.07854664822517,
+          "expected": 105.08333333333334,
+          "error": -0.004786685108172151
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "R": 8.5,
+      "xi": 0,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -4.124663384933046,
+          "curvatureSlope": -412.46633849330465,
+          "expected": -408,
+          "error": -4.466338493304647
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.8177742802052677,
+          "curvatureSlope": -408.8871401026338,
+          "expected": -408,
+          "error": -0.8871401026337935
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.20411075039435833,
+          "curvatureSlope": -408.22150078871664,
+          "expected": -408,
+          "error": -0.22150078871663936
+        },
+        {
+          "t": 0.0001,
+          "weighted": -0.04080442850203692,
+          "curvatureSlope": -408.0442850203692,
+          "expected": -408,
+          "error": -0.044285020369216
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "R": 8.5,
+      "xi": 0.16666666666666666,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -0.2723717793744847,
+          "curvatureSlope": -27.237177937448468,
+          "expected": -25.50000000000003,
+          "error": -1.7371779374484397
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.05168895792818839,
+          "curvatureSlope": -25.844478964094193,
+          "expected": -25.50000000000003,
+          "error": -0.344478964094165
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.012792991483121414,
+          "curvatureSlope": -25.585982966242828,
+          "expected": -25.50000000000003,
+          "error": -0.08598296624279911
+        },
+        {
+          "t": 0.0001,
+          "weighted": -0.0025517189308020467,
+          "curvatureSlope": -25.517189308020466,
+          "expected": -25.50000000000003,
+          "error": -0.01718930802043772
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "R": 8.5,
+      "xi": 0.17777777777777778,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": -0.01748756247184174,
+          "curvatureSlope": -1.748756247184174,
+          "expected": 3.019806626980426e-14,
+          "error": -1.7487562471842042
+        },
+        {
+          "t": 0.002,
+          "weighted": -0.0006937378127777485,
+          "curvatureSlope": -0.34686890638887424,
+          "expected": 3.019806626980426e-14,
+          "error": -0.34686890638890444
+        },
+        {
+          "t": 0.0005,
+          "weighted": -0.00004329195089475252,
+          "curvatureSlope": -0.08658390178950504,
+          "expected": 3.019806626980426e-14,
+          "error": -0.08658390178953523
+        },
+        {
+          "t": 0.0001,
+          "weighted": -0.00000173096790343523,
+          "curvatureSlope": -0.0173096790343523,
+          "expected": 3.019806626980426e-14,
+          "error": -0.0173096790343825
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "R": 8.5,
+      "xi": 0.25,
+      "results": [
+        {
+          "t": 0.01,
+          "weighted": 1.6334051096398405,
+          "curvatureSlope": 163.34051096398406,
+          "expected": 165.75,
+          "error": -2.409489036015941
+        },
+        {
+          "t": 0.002,
+          "weighted": 0.3305405058924775,
+          "curvatureSlope": 165.27025294623877,
+          "expected": 165.75,
+          "error": -0.47974705376122984
+        },
+        {
+          "t": 0.0005,
+          "weighted": 0.08281508119006108,
+          "curvatureSlope": 165.63016238012216,
+          "expected": 165.75,
+          "error": -0.11983761987784192
+        },
+        {
+          "t": 0.0001,
+          "weighted": 0.016572603775573968,
+          "curvatureSlope": 165.72603775573967,
+          "expected": 165.75,
+          "error": -0.023962244260332
+        }
+      ]
+    }
+  ],
+  "pert": [
+    {
+      "eps": 0.1,
+      "TT_R_perVolume": -0.04000000000000001,
+      "conformal_R_perVolume": 0.11823617405659534,
+      "TT_action_perVolumeOverEps2": 4,
+      "conformal_action_perVolumeOverEps2": -11.823617405659531
+    },
+    {
+      "eps": 0.05,
+      "TT_R_perVolume": -0.010000000000000002,
+      "conformal_R_perVolume": 0.029888074840746993,
+      "TT_action_perVolumeOverEps2": 4,
+      "conformal_action_perVolumeOverEps2": -11.955229936298796
+    },
+    {
+      "eps": 0.02,
+      "TT_R_perVolume": -0.0016,
+      "conformal_R_perVolume": 0.004797122365836753,
+      "TT_action_perVolumeOverEps2": 4,
+      "conformal_action_perVolumeOverEps2": -11.992805914591882
+    },
+    {
+      "eps": 0.01,
+      "TT_R_perVolume": -0.0004,
+      "conformal_R_perVolume": 0.0011998200369915423,
+      "TT_action_perVolumeOverEps2": 4,
+      "conformal_action_perVolumeOverEps2": -11.998200369915422
+    },
+    {
+      "eps": 0.005,
+      "TT_R_perVolume": -0.0001,
+      "conformal_R_perVolume": 0.00029998875057808894,
+      "TT_action_perVolumeOverEps2": 4,
+      "conformal_action_perVolumeOverEps2": -11.999550023123557
+    }
+  ],
+  "scope": "Free massless curved-background one-loop determinant calculation with common proper-time cutoff, Feynman gauge vector + complex scalar ghost, complex chiral scalar curvature xi and Weyl spinor. Does not derive curved-space supersymmetry, scalar improvement choice, cutoff, counterterms, or dynamical gravity. TT/conformal test applies solely to leading Euclidean EH term; no native Lorentzian graviton. Equality conformal kappa=3 and one-loop E6 b0=3 is numerical field-content coincidence, not identity generally."
+}
