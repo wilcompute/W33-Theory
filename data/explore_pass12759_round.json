@@ -1,0 +1,145 @@
+{
+ "golay_duel": {
+  "qutrit": {
+   "code": "[[11,1,5]]_3",
+   "stabilizers": 10,
+   "table": 51129,
+   "mc": [
+    {
+     "p": 0.02,
+     "P_L": 0.0012
+    },
+    {
+     "p": 0.05,
+     "P_L": 0.0072
+    },
+    {
+     "p": 0.08,
+     "P_L": 0.028
+    },
+    {
+     "p": 0.11,
+     "P_L": 0.06
+    },
+    {
+     "p": 0.14,
+     "P_L": 0.1056
+    },
+    {
+     "p": 0.17,
+     "P_L": 0.1904
+    },
+    {
+     "p": 0.2,
+     "P_L": 0.2576
+    },
+    {
+     "p": 0.25,
+     "P_L": 0.3764
+    }
+   ],
+   "pseudo_threshold": 0.15883211678832085,
+   "physical_levels": 33,
+   "encoded_bits": 1.584962500721156
+  },
+  "qubit": {
+   "code": "[[23,1,7]]_2",
+   "stabilizers": 22,
+   "table": 50164,
+   "mc": [
+    {
+     "p": 0.02,
+     "P_L": 0.002
+    },
+    {
+     "p": 0.05,
+     "P_L": 0.0284
+    },
+    {
+     "p": 0.08,
+     "P_L": 0.1068
+    },
+    {
+     "p": 0.11,
+     "P_L": 0.2512
+    },
+    {
+     "p": 0.14,
+     "P_L": 0.4152
+    },
+    {
+     "p": 0.17,
+     "P_L": 0.5484
+    },
+    {
+     "p": 0.2,
+     "P_L": 0.7088
+    },
+    {
+     "p": 0.25,
+     "P_L": 0.8632
+    }
+   ],
+   "pseudo_threshold": 0.06338842975206584,
+   "physical_levels": 46,
+   "encoded_bits": 1.0
+  }
+ },
+ "tetracode_symmetry": {
+  "code_size": 9,
+  "monomial_automorphisms": 48,
+  "GL23": 48,
+  "SL23": 24,
+  "hesse": 216,
+  "verdict": "the tetracode (= the AME(4,3) tile's code) has a monomial automorphism group of order 48 = |GL(2,3)|; its index-2 subgroup SL(2,3) (order 24) is the symplectic part of the Hesse group 216 = 9 x 24 (the single-qutrit Clifford group mod phases, which is the symmetry of the qutrit SIC): the holographic tile and the SIC share the SL(2,3) core"
+ },
+ "bus_energy": {
+  "rows": {
+   "NRZ (0, 1)": {
+    "bits_per_symbol": 1.0,
+    "energy_per_symbol": 0.5,
+    "energy_per_bit": 0.5
+   },
+   "PAM3 iid (0, 1/2, 1)": {
+    "bits_per_symbol": 1.584962500721156,
+    "energy_per_symbol": 0.33333333333333337,
+    "energy_per_bit": 0.21030991785715253
+   },
+   "PAM3 no full swing": {
+    "bits_per_symbol": 1.2715533031636117,
+    "energy_per_symbol": 0.14644660940672627,
+    "energy_per_bit": 0.11517142776662889
+   },
+   "PAM3 BitNet weights iid (P0 = 0.4)": {
+    "bits_per_symbol": 1.570950594454669,
+    "energy_per_symbol": 0.30000000000000004,
+    "energy_per_bit": 0.1909671768539229
+   }
+  },
+  "verdict": "at fixed swing, PAM3 halves-and-more the transition energy per bit vs NRZ (0.21 vs 0.50); forbidding full-swing transitions keeps 80% of the PAM3 capacity (log2(1+sqrt2) = 1.27 b/sym) and cuts energy per bit further -- the opposite of the DNA no-repeat rule (which forbids staying), a 'no-jump' constrained code is the energy-optimal one"
+ },
+ "hardware_radix": {
+  "rows": {
+   "2": {
+    "eps": 0.003,
+    "eps_per_bit": 0.003
+   },
+   "3": {
+    "eps": 0.027,
+    "eps_per_bit": 0.017035103346429353
+   },
+   "4": {
+    "eps": 0.06,
+    "eps_per_bit": 0.03
+   }
+  },
+  "implied_exponent": 5.41902258270291,
+  "qutrit_breakeven_eps": 0.004754887502163468,
+  "sources": "qubit CZ ~99.7% (state of the art 2024-26); qutrit CZ-dagger 97.3(1)% (Goss et al., Nat. Commun. 2022); ququart ~94% assumed",
+  "verdict": "per encoded bit, today's qutrit two-qudit gates are ~6x worse than qubit gates (eps grows ~d^5.4, far faster than the ~d cost assumed by radix economy); the qutrit wins per bit only below ~0.48% two-qutrit error -- the radix-economy optimum is a statement about ideal resources, which current hardware does not yet realise"
+ },
+ "figures": [
+  "analysis/figures/pass12759_radix_economy.png",
+  "analysis/figures/pass12759_page_golay.png"
+ ]
+}

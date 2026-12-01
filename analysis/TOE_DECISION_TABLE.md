@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12758)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12759)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -176,3 +176,8 @@
 | Ternary Golay [[11,1,5]]₃ (12758) | perfect [11,6,5]₃ → CSS [[11,1,5]]₃; beats [[5,1,3]]₃ at all p ≤ 0.15 (pseudo-threshold > 0.15 vs 0.142) |
 | DNA trit (12758) | no-repeat constraint capacity = log₂3 exactly (Goldman rotating code is capacity-achieving) |
 | Qutrit SIC/MUB (12758) | Hesse SIC verified (overlaps 1/4); 4 MUBs {I, F, DF, D²F} |
+| Golay duel (12759) | fair CSS decoding: qutrit [[11,1,5]]₃ pseudo-threshold 0.136 vs qubit [[23,1,7]]₂ 0.102 (33 vs 46 levels); qubit better below p ≈ 0.06 |
+| Tile ↔ SIC symmetry (12759) | tetracode monomial automorphisms = 48 = GL(2,3); SL(2,3) core shared with the Hesse group 216 |
+| No-jump PAM3 (12759) | forbidding ±1 jumps: 1.27 b/sym, energy/bit 0.115 vs NRZ 0.50 and iid PAM3 0.21 |
+| Hardware radix (12759) | error per bit: qubit 0.003, qutrit 0.017 (ε ~ d^5.4); qutrit wins only below 0.48% two-qutrit error |
+| Paper draft (12759) | PAPER_DRAFT_holographic_radix_economy.md with 3 figures |
