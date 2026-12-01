@@ -1,0 +1,217 @@
+{
+  "pachner": {
+    "before_counts": [
+      5,
+      9,
+      7,
+      2
+    ],
+    "after_counts": [
+      5,
+      10,
+      9,
+      3
+    ],
+    "flat_counts": [
+      81,
+      81
+    ],
+    "flat_1_4": [
+      27,
+      81
+    ],
+    "cocycle_checks": 81,
+    "flat_regge_angles": [
+      1.892546881191539,
+      1.892546881191539,
+      2.498091544796509
+    ],
+    "flat_regge_deficit": 0,
+    "equilateral_deficit": 2.590307055157262,
+    "FEM_2_3": {
+      "volumes": [
+        0.3333333333333333,
+        0.33333333333333337
+      ],
+      "difference": [
+        [
+          0.40740740740740744,
+          0.40740740740740744,
+          0.4074074074074074,
+          -0.6111111111111112,
+          -0.6111111111111112
+        ],
+        [
+          0.40740740740740744,
+          0.40740740740740733,
+          0.40740740740740733,
+          -0.6111111111111109,
+          -0.6111111111111109
+        ],
+        [
+          0.4074074074074074,
+          0.40740740740740733,
+          0.40740740740740744,
+          -0.611111111111111,
+          -0.611111111111111
+        ],
+        [
+          -0.6111111111111112,
+          -0.6111111111111109,
+          -0.611111111111111,
+          0.9166666666666666,
+          0.9166666666666665
+        ],
+        [
+          -0.6111111111111112,
+          -0.6111111111111109,
+          -0.611111111111111,
+          0.9166666666666665,
+          0.9166666666666666
+        ]
+      ],
+      "rank_one_coefficient": 0.9166666666666666,
+      "rank_one_trace": 3.0555555555555554
+    },
+    "FEM_1_4": {
+      "interior_stiffness": 4,
+      "schur_residual": 2.7755575615628914e-17
+    }
+  },
+  "exceptional": {
+    "branching": {
+      "0,0,0": 72,
+      "4,-2,-2": 27,
+      "-4,2,2": 27,
+      "-2,4,-2": 27,
+      "2,-4,2": 27,
+      "-2,-2,4": 27,
+      "2,2,-4": 27,
+      "-6,6,0": 1,
+      "6,-6,0": 1,
+      "-6,0,6": 1,
+      "6,0,-6": 1,
+      "0,-6,6": 1,
+      "0,6,-6": 1
+    },
+    "charge_counts": {
+      "2": 10,
+      "-4": 1,
+      "-1": 16
+    },
+    "cubic_weight_triples": {
+      "-4,2,2": 5,
+      "-1,-1,2": 40
+    },
+    "cubic_total": 45,
+    "weight_graph_degree": 16,
+    "fingerprints": [
+      {
+        "name": "A5^4 D4",
+        "roots": 144,
+        "ordered_brackets": 1152,
+        "component_root_sizes": [
+          30,
+          30,
+          30,
+          30,
+          24
+        ],
+        "component_brackets": [
+          240,
+          240,
+          240,
+          240,
+          192
+        ],
+        "root_triple_connected_pair_fraction": 0.1958041958041958
+      },
+      {
+        "name": "D4^6",
+        "roots": 144,
+        "ordered_brackets": 1152,
+        "component_root_sizes": [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "component_brackets": [
+          192,
+          192,
+          192,
+          192,
+          192,
+          192
+        ],
+        "root_triple_connected_pair_fraction": 0.16083916083916083
+      },
+      {
+        "name": "A11 D7 E6",
+        "roots": 288,
+        "ordered_brackets": 5760,
+        "component_root_sizes": [
+          132,
+          84,
+          72
+        ],
+        "component_brackets": [
+          2640,
+          1680,
+          1440
+        ],
+        "root_triple_connected_pair_fraction": 0.3554006968641115
+      },
+      {
+        "name": "E6^4",
+        "roots": 288,
+        "ordered_brackets": 5760,
+        "component_root_sizes": [
+          72,
+          72,
+          72,
+          72
+        ],
+        "component_brackets": [
+          1440,
+          1440,
+          1440,
+          1440
+        ],
+        "root_triple_connected_pair_fraction": 0.24738675958188153
+      },
+      {
+        "name": "D16 E8",
+        "roots": 720,
+        "ordered_brackets": 40320,
+        "component_root_sizes": [
+          480,
+          240
+        ],
+        "component_brackets": [
+          26880,
+          13440
+        ],
+        "root_triple_connected_pair_fraction": 0.5549374130737135
+      },
+      {
+        "name": "E8^3",
+        "roots": 720,
+        "ordered_brackets": 40320,
+        "component_root_sizes": [
+          240,
+          240,
+          240
+        ],
+        "component_brackets": [
+          13440,
+          13440,
+          13440
+        ],
+        "root_triple_connected_pair_fraction": 0.33240611961057026
+      }
+    ]
+  }
+}
