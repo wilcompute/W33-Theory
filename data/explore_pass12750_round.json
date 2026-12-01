@@ -1,0 +1,214 @@
+{
+ "ame63": {
+  "graph": [
+   [
+    0,
+    2,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    2,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2
+   ],
+   [
+    2,
+    0,
+    1,
+    0,
+    1,
+    2
+   ],
+   [
+    2,
+    2,
+    2,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    2,
+    2,
+    2,
+    0,
+    0
+   ]
+  ],
+  "tries": 61,
+  "cut_entropies": [
+   4.754887502163469,
+   4.75488750216347,
+   4.75488750216347,
+   4.75488750216347,
+   4.754887502163469,
+   4.754887502163469,
+   4.75488750216347,
+   4.75488750216347,
+   4.75488750216347,
+   4.754887502163468
+  ],
+  "erasure_threshold_tree": 0.23240812075600148,
+  "verdict": "a 6-leg qutrit perfect tensor exists (graph state over GF(3)), i.e. a qutrit HaPPY tile with one bulk leg ([[5,1,3]]_3). Greedy holographic reconstruction depends only on perfectness, so the erasure threshold of the tree (~23%) is the same for qubit and qutrit tiles while each qutrit leg carries log2 3 = 1.585 bits: qutrit holographic codes store 58% more per leg at the same erasure tolerance"
+ },
+ "rn_qnm": {
+  "rows": [
+   {
+    "Q": 0.01,
+    "sign": 1,
+    "n_found": 201,
+    "mean": 1.6094379118282531,
+    "min": 1.6094379118278332,
+    "max": 1.6094379118286481
+   },
+   {
+    "Q": 0.01,
+    "sign": -1,
+    "n_found": 201,
+    "mean": 1.6094379130354521,
+    "min": 1.6094379130350327,
+    "max": 1.6094379130358472
+   },
+   {
+    "Q": 0.1,
+    "sign": 1,
+    "n_found": 201,
+    "mean": 1.609202501401692,
+    "min": 1.6091596864240603,
+    "max": 1.6092428105020418
+   },
+   {
+    "Q": 0.1,
+    "sign": -1,
+    "n_found": 201,
+    "mean": 1.6092146896792543,
+    "min": 1.6091718739024683,
+    "max": 1.6092549995319751
+   },
+   {
+    "Q": 0.3,
+    "sign": 1,
+    "n_found": 197,
+    "mean": 0.663161022268902,
+    "min": 0.2974099771257077,
+    "max": 0.9751629182514565
+   },
+   {
+    "Q": 0.3,
+    "sign": -1,
+    "n_found": 201,
+    "mean": -6.609167693564602,
+    "min": -729.6467510786433,
+    "max": 0.9749560378987759
+   },
+   {
+    "Q": 0.5,
+    "sign": 1,
+    "n_found": 195,
+    "mean": 1.1386604824192244,
+    "min": 0.0028293997394125366,
+    "max": 1.6044561850857606
+   },
+   {
+    "Q": 0.5,
+    "sign": -1,
+    "n_found": 201,
+    "mean": -7.5021296298392,
+    "min": -78.65814089111781,
+    "max": 1.6144115529500638
+   },
+   {
+    "Q": 0.7,
+    "sign": 1,
+    "n_found": 201,
+    "mean": 1.1213057377709335,
+    "min": 0.002764967100840017,
+    "max": 1.58320637146557
+   },
+   {
+    "Q": 0.7,
+    "sign": -1,
+    "n_found": 201,
+    "mean": -0.6935174781881281,
+    "min": -14.579731628966224,
+    "max": 1.636950553735589
+   },
+   {
+    "Q": 0.9,
+    "sign": 1,
+    "n_found": 201,
+    "mean": 1.087145178098729,
+    "min": 0.20270291191468207,
+    "max": 1.4788125354566093
+   },
+   {
+    "Q": 0.9,
+    "sign": -1,
+    "n_found": 201,
+    "mean": 0.5296799627265129,
+    "min": -2.822569257781229,
+    "max": 1.783482406241626
+   }
+  ],
+  "ln3": 1.0986122886681098,
+  "ln5": 1.6094379124341003,
+  "verdict": "for any non-zero charge the asymptotic Re(w)/T_H is not ln 3; it wanders with n (non-periodic) and tends to ln 5 as Q -> 0, a discontinuity with Schwarzschild's ln 3; Kerr tends to multiples of the horizon angular velocity (Berti-Kokkotas). The 'trit' is special to Schwarzschild, so it cannot be a universal quantum of horizon area"
+ },
+ "qudit_roadmap": {
+  "rows": [
+   {
+    "d": 2,
+    "S_dB_1e2": 7.001251990467689,
+    "S_dB_1e3": 8.872106674920751,
+    "year_at_1e2_if_0p5dB_per_yr": 2023.0
+   },
+   {
+    "d": 3,
+    "S_dB_1e2": 8.762164581024612,
+    "S_dB_1e3": 10.633019265477337,
+    "year_at_1e2_if_0p5dB_per_yr": 2023.0
+   },
+   {
+    "d": 4,
+    "S_dB_1e2": 10.011551947107602,
+    "S_dB_1e3": 11.882406631560194,
+    "year_at_1e2_if_0p5dB_per_yr": 2023.0
+   },
+   {
+    "d": 6,
+    "S_dB_1e2": 11.772464537664415,
+    "S_dB_1e3": 13.643319222116977,
+    "year_at_1e2_if_0p5dB_per_yr": 2025.7449290753289
+   },
+   {
+    "d": 8,
+    "S_dB_1e2": 13.021851903747416,
+    "S_dB_1e3": 14.89270658819986,
+    "year_at_1e2_if_0p5dB_per_yr": 2028.2437038074947
+   },
+   {
+    "d": 16,
+    "S_dB_1e2": 16.032151860387234,
+    "S_dB_1e3": 17.90300654483992,
+    "year_at_1e2_if_0p5dB_per_yr": 2034.2643037207745
+   }
+  ],
+  "record": "effective GKP squeezing 10.4(1) dB (trapped ion, Matsos et al. 2023); cQED ~8-9.5 dB",
+  "trend_assumption": "+0.5 dB/yr (speculative)"
+ }
+}

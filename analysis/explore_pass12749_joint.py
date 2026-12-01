@@ -25,9 +25,9 @@ lens_chi2 = lambda A: ((A - A0) / sigA) ** 2
 print(f"lensing amplitude likelihood: A0 = {A0:.4f} +- {sigA:.4f} (relative to CAMB reference)", flush=True)
 
 
-def solve(wb, wc, v0, model, f=0.0, beta=0.0, lam=0.0, w0=-1.0, wa=0.0, zt=None, dphi0=0.0):
+def solve(wb, wc, v0, model, f=0.0, beta=0.0, lam=0.0, w0=-1.0, wa=0.0, zt=None, dphi0=0.0, width=0.15):
     lnat = -math.log(1 + zt) if zt is not None else None
-    Sf = (lambda N: 1.0 / (1.0 + math.exp(-(N - lnat) / 0.15))) if zt is not None else (lambda N: 1.0)
+    Sf = (lambda N: 1.0 / (1.0 + math.exp(max(-60.0, min(60.0, -(N - lnat) / width))))) if zt is not None else (lambda N: 1.0)
     wm_b = wb + omnu; wr = og + onu_r
     def dens(N, chi):
         a = math.exp(N)
@@ -112,7 +112,8 @@ bounds = {"LCDM": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5)],
           "w0wa": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (-1.5, -0.3), (-3.0, 1.5)],
           "Bprime": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (0.0, 0.3), (0.0, 2.0)],
           "Bsigned": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (-0.3, 0.3), (0.0, 2.0)],
-          "Blate": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (0.0, 1.0), (0.0, 2.0), (0.3, 4.0)]}
+          "Blate": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (0.0, 1.0), (0.0, 2.0), (0.3, 4.0)],
+          "Blate2": [(0.020, 0.025), (0.10, 0.14), (0.2, 0.5), (0.2, 1.0), (0.0, 1.0), (0.0, 2.0), (0.1, 20.0), (0.05, 1.0)]}
 
 
 def chi2_tot(th):
@@ -129,6 +130,8 @@ def chi2_tot(th):
         kw = dict(f=th[3], beta=th[4], lam=th[5])
     elif MODEL == "Blate":
         kw = dict(f=th[3], beta=th[4], lam=th[5], zt=th[6])
+    elif MODEL == "Blate2":
+        kw = dict(f=th[3], beta=th[4], lam=th[5], zt=th[6], width=th[7])
     try:
         E, cum, rho, dm = solve(wb, wc, v0, "w0wa" if MODEL == "w0wa" else "B", **kw)
     except Exception:
@@ -148,7 +151,8 @@ def lnp(th):
 
 start = {"LCDM": [0.02240, 0.1190, 0.33], "w0wa": [0.02240, 0.1195, 0.30, -0.8, -0.7], "Bprime": [0.02240, 0.1200, 0.27, 0.7, 0.06, 0.7],
          "Bsigned": [0.02240, 0.1195, 0.30, 0.7, -0.05, 0.7],
-         "Blate": [0.02240, 0.1195, 0.30, 0.8, 0.3, 0.8, 1.0]}[MODEL]
+         "Blate": [0.02240, 0.1195, 0.30, 0.8, 0.3, 0.8, 1.0],
+         "Blate2": [0.0225, 0.1191, 0.2923, 0.84, 0.37, 1.31, 4.0, 0.15]}[MODEL]
 t0 = time.time(); c0, i0 = chi2_tot(start); print(f"{MODEL} start chi2 {c0:.2f} {i0} ({(time.time()-t0)*1e3:.1f} ms)", flush=True)
 from scipy.optimize import minimize
 best = start
@@ -157,7 +161,7 @@ for _ in range(2):
     best = r.x
 nd = len(best); nw = 32
 rng = np.random.default_rng(12747)
-scale = np.array([2e-4, 1e-3, 5e-3, 0.05, 0.1, 0.1, 0.3][:nd]) if MODEL != "w0wa" else np.array([2e-4, 1e-3, 5e-3, 0.03, 0.1])
+scale = np.array([2e-4, 1e-3, 5e-3, 0.05, 0.1, 0.1, 0.5, 0.05][:nd]) if MODEL != "w0wa" else np.array([2e-4, 1e-3, 5e-3, 0.03, 0.1])
 p0 = []
 while len(p0) < nw:
     q = best + scale * rng.normal(size=nd) * 0.3
@@ -183,7 +187,7 @@ out = dict(model=MODEL, nsteps=NSTEP, walkers=nw, tau=tau.tolist(), burn=burn, n
            acceptance=float(np.mean(S.acceptance_fraction)), best=list(map(float, bp)), chi2_best=cb, parts=info,
            mean=ch.mean(0).tolist(), std=ch.std(0).tolist(), q025=np.percentile(ch, 2.5, axis=0).tolist(), q975=np.percentile(ch, 97.5, axis=0).tolist(),
            logdet_cov=float(np.linalg.slogdet(2 * math.pi * np.cov(ch.T))[1]), runtime_s=time.time() - t0, lens=dict(A0=A0, sigA=sigA, pcorr=pcorr))
-if MODEL in ("Bprime", "Bsigned", "Blate"):
+if MODEL in ("Bprime", "Bsigned", "Blate", "Blate2"):
     out["P_beta_neg"] = float(np.mean(ch[:, 4] < 0))
     fb = ch[:, 3] * ch[:, 4]; b2f = ch[:, 4] ** 2 * ch[:, 3]
     out["f_beta"] = [float(np.percentile(fb, q)) for q in (2.5, 50, 97.5)]; out["beta2_f_95"] = float(np.percentile(b2f, 95))

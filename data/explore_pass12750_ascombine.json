@@ -1,0 +1,61 @@
+{
+ "rows": [
+  {
+   "M_VL_GeV": 1740.0,
+   "scenario": "today",
+   "n": 40,
+   "floor_mean": 0.4171019470942353,
+   "floor_std": 0.025337925246519448,
+   "AS_mean": 0.4672866149160872,
+   "AS_std": 0.017540743915182355,
+   "diff_mean": 0.0501846678218519,
+   "diff_std": 0.007893450957975763,
+   "sigma_y_for_3sigma": 0.014748791936049471,
+   "sigma_pred": 0.025337925246519448,
+   "sigma_y_for_3sigma_abs": null
+  },
+  {
+   "M_VL_GeV": 1740.0,
+   "scenario": "fcc",
+   "n": 40,
+   "floor_mean": 0.4125827222502327,
+   "floor_std": 0.005485463990136393,
+   "AS_mean": 0.4638727507628085,
+   "AS_std": 0.0037704527288293906,
+   "diff_mean": 0.05129002851257576,
+   "diff_std": 0.001720354705407849,
+   "sigma_y_for_3sigma": 0.017009900522307143,
+   "sigma_pred": 0.005485463990136393,
+   "sigma_y_for_3sigma_abs": 0.016192776812644603
+  },
+  {
+   "M_VL_GeV": 4000.0,
+   "scenario": "today",
+   "n": 40,
+   "floor_mean": 0.37089002773608337,
+   "floor_std": 0.04068187187794008,
+   "AS_mean": 0.43178891536971753,
+   "AS_std": 0.022783222263879955,
+   "diff_mean": 0.06089888763363403,
+   "diff_std": 0.01833893032955515,
+   "sigma_y_for_3sigma": 0.008703940514524847,
+   "sigma_pred": 0.04068187187794008,
+   "sigma_y_for_3sigma_abs": null
+  },
+  {
+   "M_VL_GeV": 4000.0,
+   "scenario": "fcc",
+   "n": 40,
+   "floor_mean": 0.37222641425179337,
+   "floor_std": 0.007632846088798965,
+   "AS_mean": 0.4308381728942862,
+   "AS_std": 0.004742078797256493,
+   "diff_mean": 0.058611758642492864,
+   "diff_std": 0.0028997905523059516,
+   "sigma_y_for_3sigma": 0.019320855697465746,
+   "sigma_pred": 0.007632846088798965,
+   "sigma_y_for_3sigma_abs": 0.017984546441716116
+  }
+ ],
+ "verdict": "today the absolute floor is uncertain by 0.025-0.041, so AS vs criticality cannot be separated at 3 sigma at any y' precision; with FCC-ee inputs (M_t +-0.04, alpha_s +-0.0002) a y' measurement at +-0.016-0.018 separates them"
+}

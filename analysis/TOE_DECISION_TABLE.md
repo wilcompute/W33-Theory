@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12749)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12750)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -137,3 +137,8 @@
 | Asymptotic safety (12749) | λ(M_Pl)=0 needs y′_AS = 0.464–0.431 (1.74–4 TeV), 0.05–0.06 above the μ0-criticality floor → FCC-era discriminator |
 | Trits in QG (12749) | QNM → T_H ln 3 (+0.28% extrapolated); LQG counting bit-like (γ 0.2375 vs 0.1236); smallest perfect tensor AME(4,3) is ternary; RT min-cut with trits exact |
 | Qudits (12749) | hashing thresholds rise with d; uncoded GKP at 1% error: max d = 3 exactly at ~10 dB (today's frontier) |
+| Qutrit HaPPY tile (12750) | AME(6,3) graph state found; tree erasure threshold 0.232 (d-independent) → 58% more info per leg |
+| AS vs criticality (12750) | gap Δy′ ≈ 0.05–0.06; impossible today; FCC-ee inputs + y′ at ±0.016–0.018 → 3σ |
+| Flexible late coupling (12750) | χ² 1396.16 (Δ −8.5, 5 params, ΔAIC −1.5) ≈ w₀w_a fit but Occam-disfavoured → B′ cosmology closed |
+| RN black holes (12750) | asymptotic Re ω/T_H → ln 5 as Q→0, wanders at larger Q: the ln 3 trit is Schwarzschild-only |
+| Qudit roadmap (12750) | d=4 at 10.0 dB (now), d=6 at 11.8 dB (~2026), d=8 at 13.0 dB (~2028) for 1% uncoded error |
