@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12750)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12751)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -142,3 +142,7 @@
 | Flexible late coupling (12750) | χ² 1396.16 (Δ −8.5, 5 params, ΔAIC −1.5) ≈ w₀w_a fit but Occam-disfavoured → B′ cosmology closed |
 | RN black holes (12750) | asymptotic Re ω/T_H → ln 5 as Q→0, wanders at larger Q: the ln 3 trit is Schwarzschild-only |
 | Qudit roadmap (12750) | d=4 at 10.0 dB (now), d=6 at 11.8 dB (~2026), d=8 at 13.0 dB (~2028) for 1% uncoded error |
+| Qutrit HaPPY (12751) | [[5,1,3]]₃ verified (distance 3); two-layer patch recovers the centre from 9/20 legs, same as qubits |
+| Multiple-point principle (12751) | tangency at μ0 leaves M_VL free; tangency at M_Pl never happens (β_λ(M_Pl) +7–9e-4 for 1.7–1000 TeV) |
+| Kerr QNMs (12751) | overtones → mΩ_H (a = 0.3/0.5/0.7), not T_H ln 3: trit is Schwarzschild-only |
+| Outside note (12751) | NOTE_DRAFT_AS_vs_criticality.md written for collider and asymptotic-safety theorists (not sent) |

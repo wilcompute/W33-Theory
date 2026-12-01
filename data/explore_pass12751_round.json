@@ -1,0 +1,194 @@
+{
+ "happy_qutrit": {
+  "isometry_err": 2.220446049250313e-16,
+  "max_dep_2_erasures": 5.551115123125783e-17,
+  "min_dep_3_erasures": 0.06415002990995841,
+  "distance": 3,
+  "greedy_min_region": 9,
+  "greedy_curve": [
+   {
+    "erasure": 0.05,
+    "P_centre_recovered": 1.0
+   },
+   {
+    "erasure": 0.1,
+    "P_centre_recovered": 0.99885
+   },
+   {
+    "erasure": 0.15,
+    "P_centre_recovered": 0.9894
+   },
+   {
+    "erasure": 0.2,
+    "P_centre_recovered": 0.9551
+   },
+   {
+    "erasure": 0.25,
+    "P_centre_recovered": 0.8872
+   },
+   {
+    "erasure": 0.3,
+    "P_centre_recovered": 0.7692
+   },
+   {
+    "erasure": 0.35,
+    "P_centre_recovered": 0.61605
+   },
+   {
+    "erasure": 0.4,
+    "P_centre_recovered": 0.4508
+   }
+  ],
+  "verdict": "the qutrit tile is a genuine [[5,1,3]]_3 code (corrects any 2 erasures / 1 arbitrary error); the two-layer qutrit HaPPY patch recovers the centre from 9 of 20 boundary legs, exactly as the qubit patch -- reconstruction combinatorics are d-independent; qutrits buy 58% more bulk information per leg, not better reconstruction"
+ },
+ "multiple_point": {
+  "rows": [
+   {
+    "M_VL_GeV": 1740.0,
+    "y_AS": 0.4644192798481875,
+    "beta_lambda_MPl": 0.0009064964509820024
+   },
+   {
+    "M_VL_GeV": 10000.0,
+    "y_AS": 0.3953420936899983,
+    "beta_lambda_MPl": 0.0008272919342165132
+   },
+   {
+    "M_VL_GeV": 100000.0,
+    "y_AS": 0.3004591556778101,
+    "beta_lambda_MPl": 0.0007488570119390564
+   },
+   {
+    "M_VL_GeV": 1000000.0,
+    "y_AS": 0.12825586638006772,
+    "beta_lambda_MPl": 0.0007019037837675359
+   }
+  ],
+  "verdict": "tangency at mu0 (our floor) holds for every M_VL, so it does not fix the partner mass; tangency at M_Pl (Froggatt-Nielsen) would need beta_lambda(M_Pl) = 0 along y'_AS(M), but it stays positive (~+9e-4, slowly decreasing) over 1.7 TeV - 1000 TeV: the multiple-point principle does not predict M_VL in this completion"
+ },
+ "kerr": {
+  "rows": [
+   {
+    "a": 0.3,
+    "mOmegaH": 0.15353599527684783,
+    "TH_ln3": 0.042681948610931414,
+    "modes": [
+     {
+      "n": 0,
+      "re": 0.41952668176385155,
+      "im": -0.08772927189430998
+     },
+     {
+      "n": 3,
+      "re": 0.31988611040671966,
+      "im": -0.6692429338209832
+     },
+     {
+      "n": 7,
+      "re": 0.20975294650063966,
+      "im": -1.548918770439271
+     },
+     {
+      "n": 11,
+      "re": 0.19285057761543786,
+      "im": -2.7256390854934094
+     },
+     {
+      "n": 15,
+      "re": 0.1835761700014004,
+      "im": -3.6902781167296763
+     },
+     {
+      "n": 19,
+      "re": 0.17571567792919432,
+      "im": -4.659290542181409
+     }
+    ]
+   },
+   {
+    "a": 0.5,
+    "mOmegaH": 0.2679491924311227,
+    "TH_ln3": 0.040573985379553104,
+    "modes": [
+     {
+      "n": 0,
+      "re": 0.4641230259759386,
+      "im": -0.08563883498806572
+     },
+     {
+      "n": 3,
+      "re": 0.38230890045095445,
+      "im": -0.6355364866733134
+     },
+     {
+      "n": 7,
+      "re": 0.30435388271138214,
+      "im": -1.4465669725769548
+     },
+     {
+      "n": 11,
+      "re": 0.289123781889957,
+      "im": -2.569888531166125
+     },
+     {
+      "n": 15,
+      "re": 0.2789100554010556,
+      "im": -3.488308906553681
+     },
+     {
+      "n": 19,
+      "re": 0.2706285524445029,
+      "im": -4.4135659347322305
+     }
+    ]
+   },
+   {
+    "a": 0.7,
+    "mOmegaH": 0.4083673673510214,
+    "TH_ln3": 0.03642274446355601,
+    "modes": [
+     {
+      "n": 0,
+      "re": 0.5326002435510183,
+      "im": -0.08079287315500745
+     },
+     {
+      "n": 3,
+      "re": 0.47133629884085176,
+      "im": -0.5843007159749227
+     },
+     {
+      "n": 7,
+      "re": 0.4255373235033569,
+      "im": -1.28711943847148
+     },
+     {
+      "n": 11,
+      "re": 0.4176688301905875,
+      "im": -2.2988545020178
+     },
+     {
+      "n": 15,
+      "re": 0.40977643131980324,
+      "im": -3.127054142162091
+     },
+     {
+      "n": 19,
+      "re": 0.40692167628159875,
+      "im": -3.9633359039909246
+     }
+    ]
+   }
+  ],
+  "verdict": "for m = 2 the overtone sequence drifts toward m Omega_H, not T_H ln 3 (low-n evidence, n <= 19, consistent with the Berti-Kokkotas asymptotics): the ln 3 trit is absent for rotating holes"
+ },
+ "tn_area_quantum": {
+  "area_per_bond_lP2": {
+   "2": 2.772588722239781,
+   "3": 4.394449154672439,
+   "4": 5.545177444479562
+  },
+  "hod_quantum": 4.394449154672439,
+  "verdict": "a horizon tiled by qutrit bonds has area per bond 4 ln3 l_P^2, numerically identical to the Hod/Dreyer QNM quantum -- but QNMs give ln3 only for Schwarzschild (Passes 12749-12750) and LQG counting is bit-like; holographic dark energy depends only on the total entropy, so the bond dimension has no DESI-observable consequence"
+ }
+}
