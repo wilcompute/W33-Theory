@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "ratio": 0,
+      "zero": 45,
+      "CW": 1.426559085293954,
+      "log": 0.9773272505500505
+    },
+    {
+      "ratio": 0.01,
+      "zero": 12,
+      "CW": 1.426577867394116,
+      "log": 0.9773272505500498
+    },
+    {
+      "ratio": 0.1,
+      "zero": 12,
+      "CW": 1.4284240055074156,
+      "log": 0.9773272505500503
+    },
+    {
+      "ratio": 1,
+      "zero": 12,
+      "CW": 1.5535432083104577,
+      "log": 0.9773272505500449
+    }
+  ],
+  "portal": [
+    {
+      "k": 0,
+      "deltaLambda": 0,
+      "floorShift": 0
+    },
+    {
+      "k": 0.02,
+      "deltaLambda": 0.00036422971897024666,
+      "floorShift": -0.0028679505430728083
+    },
+    {
+      "k": 0.1,
+      "deltaLambda": 0.009105742974256169,
+      "floorShift": -0.07169876357682023
+    },
+    {
+      "k": 0.3,
+      "deltaLambda": 0.0819516867683055,
+      "floorShift": -0.6452888721913819
+    }
+  ],
+  "scope": "illustrative independent low EFT portal, not native prediction"
+}
