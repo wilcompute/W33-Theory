@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "full": {
+    "eigenvalues": [
+      -3.162277660168379,
+      -3.162277660168379,
+      -3.162277660168379,
+      -2.2360679774997894,
+      -2.236067977499789,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2.23606797749979,
+      2.23606797749979,
+      3.1622776601683804,
+      3.1622776601683804,
+      3.1622776601683804
+    ],
+    "trace_quadratic": 93.49823569417434,
+    "log_mu_coefficient": 92.00000000000004,
+    "finite_difference": [
+      93.49742430231345,
+      93.49797961476725,
+      93.49818355985917
+    ],
+    "delta_mH2_over_y4f2": -0.2960422471563756
+  },
+  "neutral": {
+    "eigenvalues": [
+      -2.2360679774997894,
+      0,
+      1,
+      1,
+      2.23606797749979
+    ],
+    "trace_quadratic": 18.28313737302301,
+    "log_mu_coefficient": 29.99999999999999,
+    "finite_difference": [
+      18.283706899406837,
+      18.283279754811588,
+      18.283160160392775
+    ],
+    "delta_mH2_over_y4f2": -0.057889659979067296
+  },
+  "scales": [
+    {
+      "f": 1000000,
+      "y": 3.3029462280354076e-9,
+      "heavy_sterile": 0.0033029462280354076,
+      "fermion_threshold_abs_over_EW_mu2": 4.502721459693527e-27,
+      "neutral_threshold_abs_over_EW_mu2": 8.804858657366606e-28
+    },
+    {
+      "f": 10000000,
+      "y": 3.3029462280354074e-8,
+      "heavy_sterile": 0.3302946228035407,
+      "fermion_threshold_abs_over_EW_mu2": 4.5027214596935264e-21,
+      "neutral_threshold_abs_over_EW_mu2": 8.804858657366605e-22
+    },
+    {
+      "f": 10000000000,
+      "y": 0.00003302946228035408,
+      "heavy_sterile": 330294.6228035408,
+      "fermion_threshold_abs_over_EW_mu2": 0.004502721459693528,
+      "neutral_threshold_abs_over_EW_mu2": 0.0008804858657366608
+    },
+    {
+      "f": 48653929672254.99,
+      "y": 0.1607013134900746,
+      "heavy_sterile": 7818750404785.092,
+      "fermion_threshold_abs_over_EW_mu2": 59728639213361950000,
+      "neutral_threshold_abs_over_EW_mu2": 11679652645142557000
+    },
+    {
+      "f": 10000000000000000,
+      "y": 33.029462280354075,
+      "heavy_sterile": 330294622803540740,
+      "fermion_threshold_abs_over_EW_mu2": 4.5027214596935277e+33,
+      "neutral_threshold_abs_over_EW_mu2": 8.804858657366607e+32
+    }
+  ],
+  "neutral_equal_y_abs_threshold_target": {
+    "f": 32300774451.803978,
+    "y": 0.00010668772113820842,
+    "sterile": 3446096.0172622297,
+    "sign": -1
+  },
+  "single_sterile_neutrino_option_magnitude_estimate": {
+    "M": 7205557.963466136,
+    "Y": 0.0001090861368284737,
+    "assumed_coefficient": "Y²M²/(8π²)"
+  },
+  "diagonal_SM_embedding_indices": [
+    1,
+    1,
+    1
+  ],
+  "adjoint_stationary_ratios": [
+    {
+      "multiplicities": [
+        1,
+        4
+      ],
+      "ratio": 0.65
+    },
+    {
+      "multiplicities": [
+        2,
+        3
+      ],
+      "ratio": 0.23333333333333334
+    },
+    {
+      "multiplicities": [
+        3,
+        1,
+        1
+      ],
+      "ratio": 0.5
+    },
+    {
+      "multiplicities": [
+        2,
+        2,
+        1
+      ],
+      "ratio": 0.25
+    }
+  ]
+}
