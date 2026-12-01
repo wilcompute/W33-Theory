@@ -1,0 +1,174 @@
+{
+  "tetracode": {
+    "n": 3,
+    "d": 2,
+    "identity": [
+      1,
+      0,
+      0,
+      8
+    ],
+    "logical_each": [
+      0,
+      0,
+      3,
+      6
+    ],
+    "minimum_representatives": 3,
+    "minimum_concatenated_representatives": [
+      "3",
+      "27",
+      "2187"
+    ]
+  },
+  "ame63": {
+    "n": 5,
+    "d": 3,
+    "identity": [
+      1,
+      0,
+      0,
+      0,
+      40,
+      40
+    ],
+    "logical_each": [
+      0,
+      0,
+      0,
+      10,
+      25,
+      46
+    ],
+    "minimum_representatives": 10,
+    "minimum_concatenated_representatives": [
+      "10",
+      "10000",
+      "10000000000000"
+    ]
+  },
+  "golay": {
+    "n": 11,
+    "d": 5,
+    "identity": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      528,
+      0,
+      7920,
+      11000,
+      23760,
+      15840
+    ],
+    "logical_each": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      66,
+      0,
+      1980,
+      4125,
+      14850,
+      21780,
+      16248
+    ],
+    "minimum_representatives": 66,
+    "minimum_concatenated_representatives": [
+      "66",
+      "82653950016",
+      "254602111920194024074608072436520292411608321458245206016"
+    ]
+  },
+  "witt": {
+    "blocks": 66,
+    "four_subsets": 330,
+    "multiplicity": 1,
+    "all_logical_supports_identical": true
+  },
+  "transversal_paths": {
+    "tetracode": [
+      {
+        "histogram": {
+          "0": 1,
+          "3": 2
+        },
+        "midpoint_survival": [
+          1,
+          9
+        ],
+        "endpoint_survival": 1
+      },
+      {
+        "histogram": {
+          "2": 3
+        },
+        "midpoint_survival": [
+          9,
+          9
+        ],
+        "endpoint_survival": 1
+      },
+      {
+        "histogram": {
+          "1": 2,
+          "4": 1
+        },
+        "midpoint_survival": [
+          1,
+          9
+        ],
+        "endpoint_survival": 1
+      }
+    ],
+    "golay": [
+      {
+        "histogram": {
+          "0": 1,
+          "6": 11,
+          "9": 110,
+          "12": 66,
+          "15": 55
+        },
+        "midpoint_survival": [
+          7569,
+          59049
+        ],
+        "endpoint_survival": 1
+      },
+      {
+        "histogram": {
+          "5": 11,
+          "8": 55,
+          "11": 111,
+          "14": 55,
+          "17": 11
+        },
+        "midpoint_survival": [
+          529,
+          59049
+        ],
+        "endpoint_survival": 1
+      },
+      {
+        "histogram": {
+          "7": 55,
+          "10": 66,
+          "13": 110,
+          "16": 11,
+          "22": 1
+        },
+        "midpoint_survival": [
+          7569,
+          59049
+        ],
+        "endpoint_survival": 1
+      }
+    ]
+  }
+}
