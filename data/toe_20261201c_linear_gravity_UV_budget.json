@@ -1,0 +1,378 @@
+{
+  "linearizedGravity": {
+    "rows": [
+      {
+        "N": 4,
+        "rankHist": {
+          "4": 4,
+          "6": 8
+        },
+        "worstWard": 1.5700924586837754e-16,
+        "disp": [
+          {
+            "n": [
+              1,
+              0,
+              0
+            ],
+            "w": 5.65685424949238,
+            "continuum": 6.283185307179586,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              1,
+              0
+            ],
+            "w": 8,
+            "continuum": 8.885765876316732,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              2,
+              1
+            ],
+            "w": 11.313708498984761,
+            "continuum": 15.390597961942367,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              2,
+              1,
+              0
+            ],
+            "w": 9.797958971132712,
+            "continuum": 14.049629462081453,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          }
+        ]
+      },
+      {
+        "N": 8,
+        "rankHist": {
+          "4": 4,
+          "6": 8
+        },
+        "worstWard": 1.8088788219093887e-16,
+        "disp": [
+          {
+            "n": [
+              1,
+              0,
+              0
+            ],
+            "w": 6.1229349178414365,
+            "continuum": 6.283185307179586,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              1,
+              0
+            ],
+            "w": 8.659137602339152,
+            "continuum": 8.885765876316732,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              2,
+              1
+            ],
+            "w": 14.247128272611425,
+            "continuum": 15.390597961942367,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              4,
+              1,
+              0
+            ],
+            "w": 17.13155953228199,
+            "continuum": 25.90623668683038,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          }
+        ]
+      },
+      {
+        "N": 16,
+        "rankHist": {
+          "4": 4,
+          "6": 8
+        },
+        "worstWard": 1.6519925379053563e-16,
+        "disp": [
+          {
+            "n": [
+              1,
+              0,
+              0
+            ],
+            "w": 6.242890304516104,
+            "continuum": 6.283185307179586,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              1,
+              0
+            ],
+            "w": 8.828780137054176,
+            "continuum": 8.885765876316732,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              2,
+              1
+            ],
+            "w": 15.09664488358026,
+            "continuum": 15.390597961942367,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              8,
+              1,
+              0
+            ],
+            "w": 32.603277125991816,
+            "continuum": 50.65665942680422,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          }
+        ]
+      },
+      {
+        "N": 32,
+        "rankHist": {
+          "4": 4,
+          "6": 8
+        },
+        "worstWard": 2.531122330739259e-16,
+        "disp": [
+          {
+            "n": [
+              1,
+              0,
+              0
+            ],
+            "w": 6.273096981091879,
+            "continuum": 6.283185307179586,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              1,
+              0
+            ],
+            "w": 8.871498828741855,
+            "continuum": 8.885765876316732,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              1,
+              2,
+              1
+            ],
+            "w": 15.316599129220977,
+            "continuum": 15.390597961942367,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          },
+          {
+            "n": [
+              16,
+              1,
+              0
+            ],
+            "w": 64.3067006285829,
+            "continuum": 100.72712308171945,
+            "physicalPhaseSpace": 4,
+            "helicityCount": 2
+          }
+        ]
+      }
+    ],
+    "scope": "Supplied staggered deck translation derivative q=2N sin(pi n/N), continuum Fierz-Pauli tensor formula evaluated exactly at discrete symbols. First-class linearized Hamiltonian/momentum constraints, two physical polarizations, no nonlinear closure, metric derivation or native spectral Hessian."
+  },
+  "curvatureSquared": {
+    "a": 20.25,
+    "c": 21,
+    "heat": [
+      {
+        "r": 1,
+        "R": 4,
+        "W2": 5.333333333333333,
+        "E4": 8,
+        "expected": 25,
+        "samples": [
+          {
+            "t": 0.01,
+            "coefficient": 25.02594352250878,
+            "error": 0.025943522508779182
+          },
+          {
+            "t": 0.003,
+            "coefficient": 25.007794910896866,
+            "error": 0.007794910896866014
+          },
+          {
+            "t": 0.001,
+            "coefficient": 25.002598937368116,
+            "error": 0.0025989373681163386
+          },
+          {
+            "t": 0.0003,
+            "coefficient": 25.000782098624818,
+            "error": 0.0007820986248177064
+          },
+          {
+            "t": 0.0001,
+            "coefficient": 25.000292569400845,
+            "error": 0.00029256940084465555
+          }
+        ]
+      },
+      {
+        "r": 1.25,
+        "R": 4.404999999999999,
+        "W2": 6.468008333333331,
+        "E4": 8,
+        "expected": 13.08591250000002,
+        "samples": [
+          {
+            "t": 0.01,
+            "coefficient": 13.055407445553834,
+            "error": -0.03050505444618601
+          },
+          {
+            "t": 0.003,
+            "coefficient": 13.076846883107605,
+            "error": -0.009065616892415918
+          },
+          {
+            "t": 0.001,
+            "coefficient": 13.082898871039431,
+            "error": -0.0030136289605895428
+          },
+          {
+            "t": 0.0003,
+            "coefficient": 13.085028909145013,
+            "error": -0.0008835908550075544
+          },
+          {
+            "t": 0.0001,
+            "coefficient": 13.08561095594244,
+            "error": -0.0003015440575797612
+          }
+        ]
+      },
+      {
+        "r": 1.5,
+        "R": 5.388888888888889,
+        "W2": 9.680041152263376,
+        "E4": 8,
+        "expected": -20.640432098765444,
+        "samples": [
+          {
+            "t": 0.01,
+            "coefficient": -20.882859218757652,
+            "error": -0.24242711999220745
+          },
+          {
+            "t": 0.003,
+            "coefficient": -20.71269174442706,
+            "error": -0.07225964566161736
+          },
+          {
+            "t": 0.001,
+            "coefficient": -20.664474362348113,
+            "error": -0.024042263582668255
+          },
+          {
+            "t": 0.0003,
+            "coefficient": -20.647626019176883,
+            "error": -0.007193920411438626
+          },
+          {
+            "t": 0.0001,
+            "coefficient": -20.64285217720941,
+            "error": -0.002420078443964968
+          }
+        ]
+      },
+      {
+        "r": 2,
+        "R": 8.5,
+        "W2": 24.083333333333332,
+        "E4": 8,
+        "expected": -171.875,
+        "samples": [
+          {
+            "t": 0.01,
+            "coefficient": -173.71779374484697,
+            "error": -1.842793744846972
+          },
+          {
+            "t": 0.003,
+            "coefficient": -172.42247766396008,
+            "error": -0.5474776639600805
+          },
+          {
+            "t": 0.001,
+            "coefficient": -172.05699036852013,
+            "error": -0.1819903685201325
+          },
+          {
+            "t": 0.0003,
+            "coefficient": -171.92953889815496,
+            "error": -0.05453889815495927
+          },
+          {
+            "t": 0.0001,
+            "coefficient": -171.89308020469292,
+            "error": -0.018080204692921598
+          }
+        ]
+      }
+    ],
+    "scope": "Independent free conformal multiplet heat trace on S2 products, expected weighted proper-time a4=-(c C²-a E4)/2. Curvature-squared term regulator dependent; not claim interacting SCFT central charges or physical ghost spectrum."
+  },
+  "UV": {
+    "T": {
+      "matter": 9,
+      "Higgs": 12,
+      "adjoint": 12
+    },
+    "b0": 3,
+    "extra27": 0,
+    "extra27pair": -3,
+    "extra78": -9,
+    "scope": "Strict one-loop AF margin 3, minimum nontrivial E6 Dynkin index 3. Extra singlets can generate meson squares but pure adjoint renormalizable singlet couplings only to Tr A²; tree eliminating singlets yields function thereof. Heavy center-charged fields alone with zero heavy VEV and no other charged backgrounds have no linear source from neutral A, hence cannot generate pure adjoint primitive invariants at tree level. Wilsonian superpotential perturbative nonrenormalization blocks loop generation. This is an obstruction to additional weakly coupled elementary mediator completion, not all UV completions."
+  }
+}
