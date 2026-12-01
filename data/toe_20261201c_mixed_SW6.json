@@ -1,0 +1,280 @@
+{
+  "rows": [
+    {
+      "gPower": 0,
+      "hPower": 2,
+      "scalar": "-31/30",
+      "gm": "0",
+      "J": "0",
+      "otherNorm": 6.725745185112399e-17,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 2,
+      "hPower": 0,
+      "scalar": "-10",
+      "gm": "0",
+      "J": "0",
+      "otherNorm": 0.0,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 0,
+      "hPower": 3,
+      "scalar": "-361/1800",
+      "gm": "0",
+      "J": "1/6",
+      "otherNorm": 1.734723475976807e-16,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 3,
+      "hPower": 0,
+      "scalar": "-9",
+      "gm": "4",
+      "J": "0",
+      "otherNorm": 0.0,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 0,
+      "hPower": 4,
+      "scalar": "-2141/108000",
+      "gm": "0",
+      "J": "787/6000",
+      "otherNorm": 1.388754219929333e-16,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 2,
+      "hPower": 2,
+      "scalar": "993/770",
+      "gm": "0",
+      "J": "0",
+      "otherNorm": 1.0890000479907118e-15,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 4,
+      "hPower": 0,
+      "scalar": "-13/2",
+      "gm": "61/4",
+      "J": "0",
+      "otherNorm": 0.0,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 0,
+      "hPower": 5,
+      "scalar": "18221/6480000",
+      "gm": "0",
+      "J": "12091/540000",
+      "otherNorm": 1.498303070619016e-16,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 2,
+      "hPower": 3,
+      "scalar": "3240683/7114800",
+      "gm": "0",
+      "J": "-9/4",
+      "otherNorm": 2.7862306620001846e-15,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 3,
+      "hPower": 2,
+      "scalar": "587617/355740",
+      "gm": "-361/300",
+      "J": "0",
+      "otherNorm": 1.696126301163317e-15,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 5,
+      "hPower": 0,
+      "scalar": "-47/4",
+      "gm": "57/4",
+      "J": "0",
+      "otherNorm": 0.0,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 0,
+      "hPower": 6,
+      "scalar": "193181/8528977",
+      "gm": "0",
+      "J": "-323361/7690676",
+      "otherNorm": 4.235887837390338e-17,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 2,
+      "hPower": 4,
+      "scalar": "1865704/9953569",
+      "gm": "0",
+      "J": "-18743841/9993434",
+      "otherNorm": 1.7859993626667316e-15,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 3,
+      "hPower": 3,
+      "scalar": "4522604/8845045",
+      "gm": "-4591/9000",
+      "J": "-17/4",
+      "otherNorm": 4.078004001338523,
+      "otherPaulis": [
+        [
+          0,
+          1,
+          1,
+          2,
+          "3657/9800",
+          "-6441652/9966387"
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          "3657/9800",
+          "6441652/9966387"
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          "3657/9800",
+          "6441652/9966387"
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          "3657/9800",
+          "-6441652/9966387"
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          "3657/9800",
+          "6441652/9966387"
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          "3657/9800",
+          "-6441652/9966387"
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          "3657/9800",
+          "-6441652/9966387"
+        ],
+        [
+          2,
+          2,
+          0,
+          1,
+          "3657/9800",
+          "6441652/9966387"
+        ]
+      ]
+    },
+    {
+      "gPower": 4,
+      "hPower": 2,
+      "scalar": "36050525/9121718",
+      "gm": "-32787241/5785553",
+      "J": "0",
+      "otherNorm": 9.088942326164497e-15,
+      "otherPaulis": []
+    },
+    {
+      "gPower": 6,
+      "hPower": 0,
+      "scalar": "857/8",
+      "gm": "-1549/16",
+      "J": "0",
+      "otherNorm": 0.0,
+      "otherPaulis": []
+    }
+  ],
+  "compare": [
+    {
+      "h": 0.02,
+      "scale": 1.0,
+      "gm": 3.4475157992556806e-05,
+      "J": 1.3467969200359085e-06,
+      "gmRelativeError": 2.5263532053889778e-05,
+      "JRelativeError": 6.680381173926053e-06
+    },
+    {
+      "h": 0.02,
+      "scale": 1.6,
+      "gm": 0.00014741870002322463,
+      "J": 1.3345355465716148e-06,
+      "gmRelativeError": 0.00016314830679900642,
+      "JRelativeError": 5.677392198827396e-05
+    },
+    {
+      "h": 0.04,
+      "scale": 1.0,
+      "gm": 0.0002959541328569693,
+      "J": 1.074908340377203e-05,
+      "gmRelativeError": 0.0003986438703416316,
+      "JRelativeError": 0.00012742077918403101
+    },
+    {
+      "h": 0.04,
+      "scale": 1.6,
+      "gm": 0.0013124110630757066,
+      "J": 1.0323779502048143e-05,
+      "gmRelativeError": 0.002553655226604811,
+      "JRelativeError": 0.001161103670505889
+    },
+    {
+      "h": 0.08,
+      "scale": 1.0,
+      "gm": 0.002688393185512699,
+      "J": 8.17896745287696e-05,
+      "gmRelativeError": 0.006164297563278342,
+      "JRelativeError": 0.0029378818196521403
+    },
+    {
+      "h": 0.08,
+      "scale": 1.6,
+      "gm": 0.012519654519703901,
+      "J": 6.607179281850618e-05,
+      "gmRelativeError": 0.03768746898596072,
+      "JRelativeError": 0.033000857074457164
+    },
+    {
+      "h": 0.12,
+      "scale": 1.0,
+      "gm": 0.01009135722073058,
+      "J": 0.0002413521347893096,
+      "gmRelativeError": 0.0295076280716241,
+      "JRelativeError": 0.022034419835346333
+    },
+    {
+      "h": 0.12,
+      "scale": 1.6,
+      "gm": 0.0476639567546062,
+      "J": 0.0001059856544332605,
+      "gmRelativeError": 0.15911177241754182,
+      "JRelativeError": 0.31802935485256306
+    }
+  ],
+  "scope": "Canonical Hermitian Bloch effective Hamiltonian series through total degree6 on actual 6561-state restricted microscopic orbit. Numeric coefficient extraction and rational reconstruction, not symbolic rational proof; convergence not guaranteed at strong coupling. No all-channel full microscopic lattice."
+}

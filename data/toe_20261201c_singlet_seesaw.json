@@ -1,0 +1,162 @@
+{
+  "neutrinos": [
+    {
+      "family": 0,
+      "neutrino_index": 22,
+      "dirac_abs": [
+        0.0,
+        0.8955065007125937
+      ],
+      "seesaw_coeff": 0.4009659464092573,
+      "rows": [
+        {
+          "vev": 0.1,
+          "light_mass": 0.004001652851321318,
+          "seesaw": 0.004009659464092574,
+          "relative_error": 0.0019968311132047955
+        },
+        {
+          "vev": 0.01,
+          "light_mass": 4.009579080470604e-05,
+          "seesaw": 4.009659464092573e-05,
+          "relative_error": 2.0047493481325546e-05
+        },
+        {
+          "vev": 0.001,
+          "light_mass": 4.009658660223151e-07,
+          "seesaw": 4.0096594640925734e-07,
+          "relative_error": 2.0048321552397344e-07
+        },
+        {
+          "vev": 0.0001,
+          "light_mass": 4.0096594560562e-09,
+          "seesaw": 4.009659464092573e-09,
+          "relative_error": 2.0042532849416263e-09
+        }
+      ]
+    },
+    {
+      "family": 1,
+      "neutrino_index": 22,
+      "dirac_abs": [
+        0.0,
+        0.8955065007125937
+      ],
+      "seesaw_coeff": 0.4009659464092573,
+      "rows": [
+        {
+          "vev": 0.1,
+          "light_mass": 0.004001652851321318,
+          "seesaw": 0.004009659464092574,
+          "relative_error": 0.0019968311132047955
+        },
+        {
+          "vev": 0.01,
+          "light_mass": 4.009579080470604e-05,
+          "seesaw": 4.009659464092573e-05,
+          "relative_error": 2.0047493481325546e-05
+        },
+        {
+          "vev": 0.001,
+          "light_mass": 4.009658660223151e-07,
+          "seesaw": 4.0096594640925734e-07,
+          "relative_error": 2.0048321552397344e-07
+        },
+        {
+          "vev": 0.0001,
+          "light_mass": 4.0096594560562e-09,
+          "seesaw": 4.009659464092573e-09,
+          "relative_error": 2.0042532849416263e-09
+        }
+      ]
+    },
+    {
+      "family": 2,
+      "neutrino_index": 6,
+      "dirac_abs": [
+        0.15799233386205944,
+        0.0
+      ],
+      "seesaw_coeff": 0.024961577559180458,
+      "rows": [
+        {
+          "vev": 0.1,
+          "light_mass": 0.0002495534986431201,
+          "seesaw": 0.0002496157755918046,
+          "relative_error": 0.0002494912372300039
+        },
+        {
+          "vev": 0.01,
+          "light_mass": 2.496151525145814e-06,
+          "seesaw": 2.4961577559180457e-06,
+          "relative_error": 2.49614521240096e-06
+        },
+        {
+          "vev": 0.001,
+          "light_mass": 2.496157693611991e-08,
+          "seesaw": 2.4961577559180456e-08,
+          "relative_error": 2.4960783968680042e-08
+        },
+        {
+          "vev": 0.0001,
+          "light_mass": 2.4961577552761773e-10,
+          "seesaw": 2.4961577559180457e-10,
+          "relative_error": 2.5714255133785405e-10
+        }
+      ]
+    }
+  ],
+  "positive": 376,
+  "zero": 164,
+  "negative": 0,
+  "massless_chiral_after_gauge": 49,
+  "portal_sensitivity": [
+    8.935321233161728,
+    8.935321233161726,
+    8.935321233161725,
+    8.935321233161723
+  ],
+  "tuning": [
+    {
+      "detuning": 0.01,
+      "light_masses": [
+        0.0034471848476371526,
+        0.003447184847637215,
+        0.08933976750142893,
+        0.08933976750142951
+      ],
+      "next_mass": 0.08933976750142972
+    },
+    {
+      "detuning": 0.001,
+      "light_masses": [
+        0.0010528151523627927,
+        0.0010528151523629503,
+        0.008935187906164453,
+        0.008935187906165234
+      ],
+      "next_mass": 0.008935187906165466
+    },
+    {
+      "detuning": 0.0001,
+      "light_masses": [
+        0.0008935307911597223,
+        0.000893530791160021,
+        0.0008935307911606481,
+        0.0008935307911611135
+      ],
+      "next_mass": 0.001502815152362768
+    },
+    {
+      "detuning": 1e-05,
+      "light_masses": [
+        8.935319901236477e-05,
+        8.935319901302009e-05,
+        8.935319901340387e-05,
+        8.935319901422e-05
+      ],
+      "next_mass": 0.001547815152362746
+    }
+  ],
+  "scope": "Tree singlet mediation of two SM-neutral matter components per family; effective Majorana masses supplied. Actual signed cubic neutral Higgs Dirac coupling gives finite seesaw coefficient. No naturalness, physical neutrino prediction, flavor mixing, or complete UV completion. Real Hessian before EW breaking; 45 matter plus four Higgs massless modulo gauge."
+}
