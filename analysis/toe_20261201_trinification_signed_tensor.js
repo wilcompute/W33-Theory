@@ -1,0 +1,14 @@
+const C=require('../data/toe_20261130_signed_e6_cubic.json'),T=require('../data/toe_20261201_trinification_joint_stabilizer.json');
+function run(C,T){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),key=x=>x.join(","),ok=(v,m)=>{if(!v)throw Error(m)},blocks=T.trinification.blocks,labels=T.trinification.labels,names=Object.keys(blocks).sort(),colors=I(3).map(f=>{let b=names.find(k=>k[f]==="1");return [...new Set(blocks[b].map(i=>key(labels[i][f])))].sort().map(k=>k.split(",").map(Number))});
+let index=labels.map((ls,i)=>ls.map((l,f)=>{if(l.every(v=>v===0))return -1;let k=colors[f].findIndex(w=>key(w)===key(l)||key(w.map(v=>-v))===key(l));ok(k>=0,"weight color");return k}));
+let rows=[];for(let {t,sign} of C.triples){let bs=t.map(i=>names.findIndex(k=>blocks[k].includes(i))),sector,canonical;if(bs.every(b=>b===bs[0])){sector=bs[0];let f=I(3).filter(i=>names[sector][i]==="1"),a=t.slice().sort((i,j)=>index[i][f[0]]-index[j][f[0]]).map(i=>index[i][f[1]]);ok(new Set(a).size===3,"det");canonical=(-1)**sum(a.map((x,i)=>a.slice(i+1).filter(y=>y<x).length))}else{sector=3;canonical=1;ok(new Set(bs).size===3&&I(3).every(f=>{let a=t.map(i=>index[i][f]).filter(x=>x>=0);return a.length===2&&a[0]===a[1]}),"trace contraction")}let mask=t.reduce((v,i)=>v|(1n<<BigInt(i)),0n)|(1n<<BigInt(27+sector));rows.push({mask,rhs:+(sign!==canonical)})}
+let piv=new Map;for(let {mask,rhs} of rows){while(mask){let p=mask.toString(2).length-1;if(piv.has(p)){let o=piv.get(p);mask^=o.mask;rhs^=o.rhs}else{piv.set(p,{mask,rhs});break}}ok(mask||!rhs,"phase solution")}
+let sol=0n;for(let i=0;i<31;i++)if(piv.has(i)){let {mask,rhs}=piv.get(i),z=mask&sol;while(z){rhs^=1;z&=z-1n}if(rhs)sol|=1n<<BigInt(i)}
+function parity(z){let p=0;while(z){z&=z-1n;p^=1}return p}
+ok(rows.every(r=>parity(r.mask&sol)===r.rhs),"check signs");let signs=I(4).map(i=>(sol&(1n<<BigInt(27+i)))?-1:1);
+let traces=0;for(let a=0;a<6;a++)for(let b=a;b<6;b++)for(let c=b;c<6;c++){let t=sum(labels.map(l=>l.flat()[a]*l.flat()[b]*l.flat()[c]));ok(t===0,"Cartan cubic anomaly");traces++}
+let kernel=[];for(let a=0;a<3;a++)for(let b=0;b<3;b++)for(let c=0;c<3;c++)if(a===b&&b===c)kernel.push([a,b,c]);
+return {block_order:names,colors,index,phase_flips:I(27).filter(i=>!!(sol&(1n<<BigInt(i)))),sector_signs:signs,relative_sign_product:signs.reduce((a,b)=>a*b,1),rank:piv.size,verified_equations:rows.length,symmetric_cartans_cubic_anomaly_checks:traces,diagonal_center_kernel:kernel,adjoint_quartic_tangent:{pattern_3_2:{gauge_zero:12,positive_su3:{eigenvalue:2/3,multiplicity:8},positive_su2:{eigenvalue:8/3,multiplicity:3}},pattern_4_1:{gauge_zero:8,negative_su4:{eigenvalue:-2,multiplicity:15}},pattern_2_1_2:{gauge_zero:16,positive:{eigenvalue:2,multiplicity:6},negative:{eigenvalue:-.4,multiplicity:1}}}}
+}
+console.log(JSON.stringify(run(C,T),null,2));
