@@ -1,0 +1,13 @@
+function run(){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),dot=(a,b)=>sum(a.map((v,i)=>v*b[i])),ok=(v,m)=>{if(!v)throw Error(m)},mul=(a,b)=>a.map(r=>b[0].map((_,j)=>sum(r.map((x,i)=>x*b[i][j])))),T=a=>a[0].map((_,j)=>a.map(r=>r[j]));
+function invert(A){let n=A.length,a=A.map((r,i)=>[...r,...I(n).map(j=>+(i===j))]),det=1;for(let i=0;i<n;i++){let p=i;for(let j=i+1;j<n;j++)if(Math.abs(a[j][i])>Math.abs(a[p][i]))p=j;ok(Math.abs(a[p][i])>1e-12,"inverse");if(p!==i){[a[p],a[i]]=[a[i],a[p]];det*=-1}let d=a[i][i];det*=d;a[i]=a[i].map(v=>v/d);for(let j=0;j<n;j++)if(j!==i){let d=a[j][i];a[j]=a[j].map((v,k)=>v-d*a[i][k])}}return {det,inv:a.map(r=>r.slice(n))}}
+let g=[.4,-.7,.9,1.3],F=I(4).map(i=>I(4).map(j=>i===j?0:(i<j?1:-1)*(.1*(i+j+1))));let h=[[.3,.4,0,.2],[.4,-.2,.1,0],[0,.1,.5,-.3],[.2,0,-.3,-.1]],Id=I(4).map(i=>I(4).map(j=>+(i===j)));
+function actionMetric(t){let M=Id.map((r,i)=>r.map((v,j)=>v+t*h[i][j])),{det,inv:B}=invert(M),vol=Math.sqrt(det);let s=vol*dot(g,B.map(r=>dot(r,g)))/2,f=vol*sum(mul(mul(B,F),B).flatMap((r,i)=>r.map((v,j)=>v*F[i][j])))/4;return [s,f]}
+let tr=sum(h.map((r,i)=>r[i])),scalar=.5*(tr/2*dot(g,g)-dot(g,h.map(r=>dot(r,g)))),maxwell=.25*(tr/2*sum(F.flat().map(x=>x*x))-2*sum(mul(h,mul(F,T(F))).map((r,i)=>r[i])));
+let steps=[1e-3,1e-4,1e-5,1e-6].map(t=>({t,derivatives:actionMetric(t).map((v,i)=>(v-actionMetric(-t)[i])/(2*t)),errors:actionMetric(t).map((v,i)=>Math.abs((v-actionMetric(-t)[i])/(2*t)-[scalar,maxwell][i]))}));ok(steps.at(-1).errors.every(x=>x<1e-8),"stress");
+let boundary=I(8).map(i=>I(4).map(j=>j===Math.floor(i/2)?(i%2?1:-1):0)),simp=I(16).map(s=>I(4).map(i=>2*i+((s>>i)&1)));
+function scalarEnergy(c,values,affine=false){let a=0,b=0,k=0;for(let s of simp){let E=s.map(i=>boundary[i].map((v,j)=>v-c[j])),{det,inv:B}=invert(E),vol=Math.abs(det)/24,v=s.map(i=>values[i]),u=B.map(r=>dot(r,v)),w=B.map(r=>sum(r));a+=vol*dot(w,w);b+=vol*dot(u,w);k+=vol*dot(u,u)}return {min:(k-b*b/a)/2,interior:b/a,stiffness:a}}
+let affine=boundary.map(x=>.2+dot(x,g)),non=boundary.map((x,i)=>[1,0,.2,.9,-.1,.7,1.1,-.8][i]);let points=[[0,0,0,0],[.1,.03,-.05,.04],[.2,-.1,.12,.05],[-.12,.15,-.06,.02]].map(c=>({c,affine:scalarEnergy(c,affine),nonaffine:scalarEnergy(c,non),expected_affine:.2+dot(c,g)}));ok(points.every(x=>Math.abs(x.affine.min-points[0].affine.min)<1e-12&&Math.abs(x.affine.interior-x.expected_affine)<1e-12),"affine Ward");ok(Math.abs(points[1].nonaffine.min-points[0].nonaffine.min)>1e-5,"mesh dependence");
+return {scalar,maxwell,steps,crosspolytope:points,scope:"same supplied metric; affine stress Ward passes; relaxed nonaffine scalar energy depends on interior vertex displacement, obstruction to exact finite-mesh diffeomorphism"}
+}
+console.log(JSON.stringify(run(),null,2));
