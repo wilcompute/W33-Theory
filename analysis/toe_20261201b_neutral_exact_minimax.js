@@ -1,0 +1,9 @@
+const D=require('../data/toe_20261201b_neutral_locality_bound.json'),O=require('../data/toe_20261201_balanced_SM_check_extension.json');
+function run(D,O){
+const I=n=>Array.from({length:n},(_,i)=>i),mod=x=>(x%3+3)%3,add=(a,b,k)=>a.map((v,i)=>mod(v+k*b[i])),wt=a=>a.filter(Boolean).length;
+let X=[I(15).map(()=>0)];for(let a of O.X)X=X.flatMap(x=>I(3).map(k=>add(x,a,k)));X=X.filter(a=>wt(a)>0&&wt(a)<=8&&a.find(Boolean)===1);
+const S=O.best.remaining.map(a=>I(15).filter(i=>a[i])),amp=s=>(1/(s[0]*s[1])+1/(s[0]*s[2])+1/(s[1]*s[2]))/2;
+function extend(piv,a){let v=a.slice();for(let [i,b] of piv)if(v[i])v=add(v,b,-v[i]);let i=v.findIndex(Boolean);if(i<0)return null;return [...piv,[i,v.map(x=>mod(x*v[i]))]]}
+let n=0,min=Infinity,best=null,ties=0,hist={};function visit(a,piv,start){if(a.length===5){n++;let rates=S.map(s=>amp(s.map(i=>a.filter(x=>X[x][i]).length))),v=Math.max(...rates);let key=v.toFixed(12);hist[key]=(hist[key]||0)+1;if(v<min-1e-12){min=v;best=a.slice();ties=1}else if(Math.abs(v-min)<1e-12)ties++;return}for(let j=start;j<=X.length-(5-a.length);j++){let p=extend(piv,X[j]);if(p)visit([...a,j],p,j+1)}}
+visit([],[],0);return {candidates:X.length,independentBases:n,optimalBases:ties,minimaxCJ:min,maxMinRatio:4/min,bestX:best.map(i=>X[i]),histogram:hist,scope:"Exhaustive enumeration of normalized independent five-row X bases with check weight <=8, fixed balanced CSS code and equal penalty weights. On-site amplitude upper bound 4: positive syndrome counts s_i>=1, s=(1,1,1) would imply all three support columns proportional to the same Z row (each row commutes with the weight-three logical), then distance>=3 forces logical dual row proportional on those columns and contradicts unit logical pairing. Hence at least one s_i>=2. Existing all-weight4 Z basis attains (1,1,2), so global optimum of worst isolated ratio within this code/presentation family."}}
+console.log(JSON.stringify(run(D,O),null,2));
