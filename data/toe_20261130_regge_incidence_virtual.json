@@ -1,0 +1,101 @@
+{
+  "regge": [
+    {
+      "delta_cross_length_squared": -0.1,
+      "S_A": 50.710876456439834,
+      "S_B": 50.65276570236896,
+      "difference": -0.05811075407087429,
+      "ratio_to_delta2": -5.811075407087428,
+      "deficit_A": -0.1350345739976495,
+      "deficit_B": -0.6183866418860013
+    },
+    {
+      "delta_cross_length_squared": -0.03,
+      "S_A": 51.50943654195717,
+      "S_B": 51.504701421919066,
+      "difference": -0.004735120038105833,
+      "ratio_to_delta2": -5.26124448678426,
+      "deficit_A": -0.03941626660514874,
+      "deficit_B": -0.16335352580466278
+    },
+    {
+      "delta_cross_length_squared": -0.01,
+      "S_A": 51.7356905685804,
+      "S_B": 51.73517789534799,
+      "difference": -0.000512673232414329,
+      "ratio_to_delta2": -5.1267323241432905,
+      "deficit_A": -0.013039340037063418,
+      "deficit_B": -0.052756922870926815
+    },
+    {
+      "delta_cross_length_squared": -0.003,
+      "S_A": 51.814680285485665,
+      "S_B": 51.81463455136601,
+      "difference": -0.00004573411965225205,
+      "ratio_to_delta2": -5.081568850250227,
+      "deficit_A": -0.0039015051589608163,
+      "deficit_B": -0.01565902929083851
+    },
+    {
+      "delta_cross_length_squared": 0,
+      "S_A": 51.84850145909712,
+      "S_B": 51.84850145909713,
+      "difference": 7.105427357601002e-15,
+      "ratio_to_delta2": null,
+      "deficit_A": -8.881784197001252e-16,
+      "deficit_B": -8.881784197001252e-16
+    },
+    {
+      "delta_cross_length_squared": 0.003,
+      "S_A": 51.882303710586825,
+      "S_B": 51.882258318194324,
+      "difference": -0.00004539239250078708,
+      "ratio_to_delta2": -5.04359916675412,
+      "deficit_A": 0.0038927366279093434,
+      "deficit_B": 0.01551872707209867
+    },
+    {
+      "delta_cross_length_squared": 0.01,
+      "S_A": 51.961102105474865,
+      "S_B": 51.96060209195106,
+      "difference": -0.0005000135238049097,
+      "ratio_to_delta2": -5.000135238049097,
+      "deficit_A": 0.012941909235854254,
+      "deficit_B": 0.051197323093452596
+    },
+    {
+      "delta_cross_length_squared": 0.03,
+      "S_A": 52.185674310282494,
+      "S_B": 52.18128175318069,
+      "difference": -0.004392557101802197,
+      "ratio_to_delta2": -4.880619002002441,
+      "deficit_A": 0.03853917738176271,
+      "deficit_B": 0.14926243820487883
+    },
+    {
+      "delta_cross_length_squared": 0.1,
+      "S_A": 52.9651202517146,
+      "S_B": 52.92003210754976,
+      "difference": -0.04508814416484341,
+      "ratio_to_delta2": -4.5088144164843404,
+      "deficit_A": 0.12526220750812023,
+      "deficit_B": 0.45429072491391764
+    }
+  ],
+  "incidence_micro": {
+    "ground_states": 195,
+    "minimum_bit_distance": 4,
+    "second_order_diagonal_magnitudes": {
+      "other:5/1": 180,
+      "oct:5/1": 15
+    },
+    "fourth_order_flip_magnitudes": {
+      "other-other:5/16": 360,
+      "oct-other:5/16": 180
+    }
+  },
+  "maxwell": {
+    "dispersion": "omega=2 sqrt(UK) sqrt(sum_i 4 sin²(k_i a/2)); c=2a sqrt(UK)",
+    "scope": "noncompact harmonic approximation, not a demonstrated Coulomb phase"
+  }
+}
