@@ -1,0 +1,68 @@
+{
+  "names": [
+    "M_A",
+    "M_B",
+    "H_A",
+    "Hbar_A",
+    "H_B",
+    "Hbar_B",
+    "A",
+    "S_A",
+    "S_B",
+    "T"
+  ],
+  "R": [
+    0.6661693972416464,
+    0.6753708476137494,
+    0.6676612055167073,
+    0.6226465477166153,
+    0.6492583047725011,
+    0.6231413979138263,
+    0.607395725495827,
+    0.7096922467666774,
+    0.7276002973136726,
+    0.785208549008346
+  ],
+  "perturbativeR": [
+    0.6661482122500324,
+    0.6757484554342957,
+    0.6677035754999336,
+    0.6211804027848561,
+    0.6485030891314078,
+    0.6216997689618222,
+    0.6060311422936137,
+    0.7111160217152095,
+    0.7297971419067699,
+    0.7879377154127726
+  ],
+  "maximumDifference": 0.002729166404426553,
+  "stationaryResidual": [
+    -1.509903313490213e-14,
+    -1.7541523789077473e-14,
+    -1.2545520178264269e-14,
+    -7.593925488436071e-14
+  ],
+  "HessianNegativePivots": [
+    991.4521205894401,
+    1027.66809884421,
+    345.64796561696124,
+    1937.8848062848228
+  ],
+  "gaugeAnomaly": 1.7763568394002505e-15,
+  "centralUV": {
+    "a": 20.25,
+    "c": 21,
+    "tr": -12,
+    "tr3": 68
+  },
+  "centralIR": {
+    "a": 20.130104418962258,
+    "c": 21.31756508594889,
+    "tr": -18.99937067178611,
+    "tr3": 65.24058104349265
+  },
+  "deltaA": 0.119895581037742,
+  "minChargedCompositeR": 1.214791450991654,
+  "minSingletR": 0.7096922467666774,
+  "scope": "Conditional a-maximization of candidate N=1 superconformal fixed point with all five types of superpotential couplings nonzero, imposed flavor symmetry and no accidental symmetries. Independent exact anomaly constraints and local strict maximum; elementary charged fields need not obey gauge-invariant unitarity bound, all gauge-invariant composites degree>=2 meet sufficient R bound; not proof of fixed point existence."
+}
