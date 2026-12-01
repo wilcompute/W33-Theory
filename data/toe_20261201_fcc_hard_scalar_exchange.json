@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "cyclic_continuum_control": {
+    "s": "-1/2 + sqrt(385)/2",
+    "t": "-6",
+    "u": "13/2 - sqrt(385)/2",
+    "nonzero_tree_exchange_factor": 24.144796785889163
+  },
+  "cyclic_lattice_exchange": {
+    "four_point_exchange_real_imag": [
+      -0.1089404040058218,
+      0.0034002160973479745
+    ],
+    "gauge_slice_residual": 1.3511981884951315e-13,
+    "source_ward_residual": 1.9735485952898395e-14,
+    "nearby_elastic_exchange_difference": 6.4580626937621e-05
+  },
+  "four_scalar_hard_controls": [
+    {
+      "scale": 0.18,
+      "actual_exchange_real_imag": [
+        -0.11995957776543249,
+        0.0018042504656000657
+      ],
+      "ratio_to_continuum": -0.15321300076199343,
+      "gauge_slice_residual": 2.7281639772943566e-14,
+      "edge_source_ward_residual": 1.7064072515259394e-15,
+      "reality_residual": 1.5265566588595902e-16
+    },
+    {
+      "scale": 0.09,
+      "actual_exchange_real_imag": [
+        -0.04549148130868553,
+        2.2889660816236695e-05
+      ],
+      "ratio_to_continuum": -0.232407832379693,
+      "gauge_slice_residual": 3.5738042092250524e-14,
+      "edge_source_ward_residual": 1.2994428275637367e-16,
+      "reality_residual": 0.0
+    },
+    {
+      "scale": 0.045,
+      "actual_exchange_real_imag": [
+        -0.012019791277516007,
+        3.9979847278940033e-07
+      ],
+      "ratio_to_continuum": -0.24562784557472603,
+      "gauge_slice_residual": 3.041755087946852e-14,
+      "edge_source_ward_residual": 2.6017521296008958e-17,
+      "reality_residual": 0.0
+    },
+    {
+      "scale": 0.0225,
+      "actual_exchange_real_imag": [
+        -0.003044996218625358,
+        9.941884236545386e-09
+      ],
+      "ratio_to_continuum": -0.24890144718676066,
+      "gauge_slice_residual": 1.563144303803759e-14,
+      "edge_source_ward_residual": 5.967674787639718e-18,
+      "reality_residual": 0.0
+    }
+  ],
+  "external_soft_controls": [
+    {
+      "soft_scale": 0.004,
+      "ward_norm_over_hard_for_orthogonal_gauge": 0.061867538657952637,
+      "ward_norm_over_hard_for_pivot_gauge": 0.010930290788557957,
+      "scaled_physical_external_pole_norm_over_hard": 0.06974595794798426,
+      "maximum_exact_vertex_leg_contraction_error": 4.0431985931967655e-13
+    },
+    {
+      "soft_scale": 0.002,
+      "ward_norm_over_hard_for_orthogonal_gauge": 0.030652862624721156,
+      "ward_norm_over_hard_for_pivot_gauge": 0.005516119141763736,
+      "scaled_physical_external_pole_norm_over_hard": 0.07096732565350088,
+      "maximum_exact_vertex_leg_contraction_error": 5.852180545809377e-13
+    },
+    {
+      "soft_scale": 0.001,
+      "ward_norm_over_hard_for_orthogonal_gauge": 0.015254579445151904,
+      "ward_norm_over_hard_for_pivot_gauge": 0.002770980032123531,
+      "scaled_physical_external_pole_norm_over_hard": 0.07578275494225487,
+      "maximum_exact_vertex_leg_contraction_error": 2.4905130039587133e-12
+    },
+    {
+      "soft_scale": 0.0005,
+      "ward_norm_over_hard_for_orthogonal_gauge": 0.0076091220220106896,
+      "ward_norm_over_hard_for_pivot_gauge": 0.0013887408860879802,
+      "scaled_physical_external_pole_norm_over_hard": 0.07903522840908324,
+      "maximum_exact_vertex_leg_contraction_error": 6.580619751372492e-12
+    },
+    {
+      "soft_scale": 0.00025,
+      "ward_norm_over_hard_for_orthogonal_gauge": 0.0037999906099799416,
+      "ward_norm_over_hard_for_pivot_gauge": 0.0006951846139364463,
+      "scaled_physical_external_pole_norm_over_hard": 0.08084094606145703,
+      "maximum_exact_vertex_leg_contraction_error": 7.245921433313427e-12
+    }
+  ],
+  "hard_rotation_derivative_controls": {
+    "rotations": [
+      {
+        "cartesian_rotation_axis": 0,
+        "derivative_real_imag": [
+          -0.0022532059752583544,
+          0.0006931396480946983
+        ]
+      },
+      {
+        "cartesian_rotation_axis": 1,
+        "derivative_real_imag": [
+          0.018645179760357067,
+          0.013292163715802885
+        ]
+      },
+      {
+        "cartesian_rotation_axis": 2,
+        "derivative_real_imag": [
+          0.016687864094672156,
+          0.005066652993573895
+        ]
+      }
+    ],
+    "antisymmetric_spatial_20": [
+      0.018645527824169228,
+      0.013292435207608162
+    ],
+    "difference_from_rotation_derivative": 4.414252118632523e-07
+  },
+  "collinear_tensor_source_controls": [
+    {
+      "scale": 1.0,
+      "collinear_tensor_source_norm": 0.0005256318787247664,
+      "ward_residual": 1.528073038531788e-16
+    },
+    {
+      "scale": 0.5,
+      "collinear_tensor_source_norm": 3.31991785442965e-05,
+      "ward_residual": 6.939034165117046e-17
+    },
+    {
+      "scale": 0.25,
+      "collinear_tensor_source_norm": 2.0812019566486087e-06,
+      "ward_residual": 3.121347700054546e-17
+    }
+  ]
+}

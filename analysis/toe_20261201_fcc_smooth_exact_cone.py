@@ -108,8 +108,12 @@ def ward_vertex(p,q):
     z = p+q
     assert min(abs(np.expm1(1j*z))) > 1e-8
     kp,kp1,_,ap,_ = scalar_and_multiplier(p)
+    cache = {}
 
     def target(total, defect=True):
+        key = (tuple(total),defect)
+        if key in cache:
+            return cache[key]
         k,k1,k2,a,a1 = scalar_and_multiplier(total-p)
         base = kp*k1+k*kp1
         factor = (ap+a)/2
@@ -120,6 +124,7 @@ def ward_vertex(p,q):
             phase = np.exp(1j*EDGE_ARRAY@total)
             rhs -= ((phase-1)*u0)@EDGE_ARRAY
             jet -= EDGE_ARRAY.T@((phase-1)[:,None]*j0+(1j*phase*u0)[:,None]*EDGE_ARRAY)
+        cache[key] = (rhs,jet)
         return rhs,jet
 
     def first(i,total):
