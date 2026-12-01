@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "c": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "N": 41,
+      "interior": 9,
+      "E": 1.1379999999999995,
+      "solutionError": 3.3306690738754696e-16,
+      "first": 0.025139934563892928,
+      "second": -0.00010851316837202358,
+      "forceNorm": 0.01959096457590926
+    },
+    {
+      "c": [
+        0.1,
+        0.03,
+        -0.05,
+        0.04
+      ],
+      "N": 41,
+      "interior": 9,
+      "E": 1.1380000000000003,
+      "solutionError": 3.608224830031759e-16,
+      "first": 0.025139934563892886,
+      "second": -0.00010828059005908486,
+      "forceNorm": 0.019736801081983814
+    },
+    {
+      "c": [
+        0.2,
+        -0.1,
+        0.12,
+        0.05
+      ],
+      "N": 41,
+      "interior": 9,
+      "E": 1.138,
+      "solutionError": 4.440892098500626e-16,
+      "first": 0.0251399345638929,
+      "second": -0.00011376598554455366,
+      "forceNorm": 0.02139444804129421
+    },
+    {
+      "c": [
+        -0.12,
+        0.15,
+        -0.06,
+        0.02
+      ],
+      "N": 41,
+      "interior": 9,
+      "E": 1.138,
+      "solutionError": 1.6653345369377348e-16,
+      "first": 0.02513993456389294,
+      "second": -0.00009822642024852525,
+      "forceNorm": 0.01855592399651545
+    }
+  ],
+  "firstError": 4.163336342344337e-17,
+  "secondDefects": [
+    0,
+    2.3257831293872278e-7,
+    -0.000005252817172530079,
+    0.000010286748123498334
+  ],
+  "scope": "classical on-shell weak phi^4 interaction on 4D flat cross-polytope P2 FEM. Exact polynomial integration. First derivative in coupling independent of interior vertex for harmonic quadratic boundary; second-order response involves finite mesh inverse and breaks displacement invariance. Not nonlinear quantum gravity."
+}
