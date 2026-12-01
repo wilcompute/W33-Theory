@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12773)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12774)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -253,3 +253,7 @@
 | Chirality selection rule (12773) | all twists, standard and flipped: K/J 169/32 = the 4 holomorphic invariants (LLe^cN, LQd^cN); the mixed-chirality O_QuNL (x3) sits in 27/8; 49/12 holds none (corrects 12772) |
 | Copy-resolved portal band (12773) | Delta = 2 lambda_78 + lambda_x/4 in [-0.055, 0.056] (1 sigma), [-0.080, 0.083] (2 sigma); per-copy average was within ~10 % |
 | Differential Ramsey (12773) | phase differences among the 12 flat configurations vanish by symmetry; the 12772 "+7 %" was a multiplet beat; next: Ramsey between different symmetry components of the multiplet |
+| Balanced vertex codes (12774) | equal logical weights -> g_m/J pure number: ternary Golay [[11,1,5]] 292-1703, qutrit Shor [[9,1,3]] 12-108 (deconfined); all 16384 SM-labelled sign-bit codes have (dA, dB) = (3, 7): no balanced SM code |
+| Crossover = quantum Potts (12774) | h << K: flat manifold = Z3 quantum clock model on vertices with twisted bonds; g*/J = 2.36 (V=4), 2.37 (6), 2.56 (9), 2.61 (12); 2D transition first-order per literature |
+| 12-fold multiplet (12774) | 4th-order tunnelling splits 6+6 by 1.5e-3 K (h/K=0.3), 1.85e-5 (0.1), exactly J-independent; resolving it costs 6.7e5 (2.7e7) two-qutrit gates |
+| Holomorphic = SO(10)-Cartan neutral (12774) | gauge-neutral holomorphic triples + N have spinor-sign sum 0 -> s-patterns (1,3,4) or (2,3,3); mixed sum (2,2,2,2,2); top-class rule holds for all 16384 weight vectors c |

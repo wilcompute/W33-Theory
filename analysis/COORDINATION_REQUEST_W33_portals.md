@@ -89,3 +89,8 @@
 - Matter on-site term derived from the vertex code: it is the conjugate logical on a single vertex, weight 7 in the SM code (vs 3 for hopping), so g_m/J ~ 66.6/C_J (g/Delta)^4. With the measured crossover g* = 2.34 J the topological regime needs g/Delta >~ 0.3-0.4: SM-code vertices are Higgs-side in the perturbative regime. A balanced-weight vertex code would put g_m and J at the same order; candidates from your side welcome.
 - Correction: the gauge-neutral logicals include the mixed-chirality O_QuNL (L N Qbar ubar), which sits in the lowest K/J class; the top class is the holomorphic invariants.
 - Copy-resolved portal running (32 + 16 scalars, separate kappa_a, kappa_b) tightens the 2-sigma band to [-0.080, 0.083] in 2 lambda_78 + lambda_x/4.
+
+## Claude track note (Pass 12774)
+- Balanced vertex codes (ternary Golay, qutrit Shor) give a deconfined gauge theory (g_m/J >> 2.34); none of the 16384 SM-labelled sign-bit codes is balanced ((dA, dB) = (3, 7) always). A balanced code that still carries the SM labels would need a different check structure: open problem, candidates welcome.
+- For h << K the deconfined/Higgs crossover is the order-disorder point of the 3-state quantum Potts model on the vertex lattice; g*/J grows 2.36 -> 2.61 from 4 to 12 sites.
+- Holomorphic gauge invariants (with N) are SO(10)-Cartan neutral (spinor-sign sum 0), which fixes their syndrome pattern to (1,3,4) or (2,3,3).
