@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "edge_coordinates": 15,
+  "gauge_invariant_shape_coordinates": 5,
+  "body_diagonal_compatibility_reused": true,
+  "constant_edge_map_determinant_in_ordered_basis": "1/64",
+  "physical_tensor_branches": 2,
+  "canonical_rank": {
+    "tensor_entries": [
+      "-p^2/2",
+      "-2p^2"
+    ],
+    "vector_block": [
+      "2omega^2",
+      "2omega^2"
+    ],
+    "scalar_block_determinant": "-omega^4",
+    "reduced_nonzero_null_frequency_rank": 4,
+    "static_spatial_gauge_determinant": "-16q^12"
+  },
+  "nearest_time_controls": [
+    {
+      "spatial_character": [
+        0.17,
+        0.8,
+        -1.21
+      ],
+      "max_temporal_coefficient_outside_nearest_steps": 3.1392464858303466e-13
+    },
+    {
+      "spatial_character": [
+        0,
+        3.141592653589793,
+        3.141592653589793
+      ],
+      "max_temporal_coefficient_outside_nearest_steps": 6.333524444403651e-14
+    },
+    {
+      "spatial_character": [
+        0,
+        0,
+        0
+      ],
+      "max_temporal_coefficient_outside_nearest_steps": 5.250970108951385e-13
+    }
+  ],
+  "controls": [
+    {
+      "order": 1,
+      "tested_nonzero_spatial_controls": 127,
+      "max_edge_ward_residual": 1.0791459681282853e-12,
+      "max_scalar_shell_residual": 6.938893903907228e-18,
+      "minimum_normalized_pole_slope": 0.008608743678034547,
+      "max_primitive_periodicity_residual": 9.216536349095498e-14
+    },
+    {
+      "order": 3,
+      "tested_nonzero_spatial_controls": 127,
+      "max_edge_ward_residual": 1.0967157341133656e-12,
+      "max_scalar_shell_residual": 1.3877787807814457e-17,
+      "minimum_normalized_pole_slope": 0.009307311711203477,
+      "max_primitive_periodicity_residual": 1.8198773652309366e-13
+    }
+  ],
+  "external_stress_poles": [
+    {
+      "spatial_character": [
+        0,
+        0.3,
+        -0.2
+      ],
+      "source_ward_residual": 3.283169515971497e-16,
+      "positive_source_pole_weights": [
+        0.1655256783185485,
+        0.1667394338781276
+      ]
+    },
+    {
+      "spatial_character": [
+        0.9,
+        -0.73,
+        0.6
+      ],
+      "source_ward_residual": 8.268649316235926e-16,
+      "positive_source_pole_weights": [
+        0.02734006798368829,
+        0.029005454963366505
+      ]
+    },
+    {
+      "spatial_character": [
+        3.141592653589793,
+        0,
+        3.141592653589793
+      ],
+      "source_ward_residual": 5.032052208782277e-16,
+      "positive_source_pole_weights": [
+        0.0004875215791584569,
+        0.0005809686769450363
+      ]
+    }
+  ]
+}
