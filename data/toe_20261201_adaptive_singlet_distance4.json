@@ -1,0 +1,44 @@
+{
+  "physical_qutrits": 18,
+  "logical_qutrits": 1,
+  "inner_singlet": 5,
+  "inner_adjoint": 16,
+  "recovery_checks": 144,
+  "recovery_error": 3.886841796957246e-16,
+  "single_block_swap_KL": 2.7755575615628914e-17,
+  "weight4_witness": 0.8888888888888891,
+  "witness": {
+    "blocks": [
+      0,
+      1
+    ],
+    "sites": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "logical_matrix": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.3333333333333334,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.3333333333333334
+      ]
+    ]
+  },
+  "scope": "Exact one-unknown-site correction by block color flag and outer qutrit erasure decoder; all weight <=3 compressed operator products scalar by singlet selection plus outer single-block erasure. Weight4 product of two swaps not scalar, hence distance4. Does not implement physical color measurement hardware."
+}
