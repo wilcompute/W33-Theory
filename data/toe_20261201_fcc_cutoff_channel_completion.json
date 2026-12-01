@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "quartic_completions": [
+    {
+      "channels": [
+        {
+          "intermediate_covector": [
+            0.53,
+            0.13,
+            0.15000000000000002,
+            0.0
+          ],
+          "retained_weight": 0.0,
+          "continuum_shell_detuning": -17.957800000000002
+        },
+        {
+          "intermediate_covector": [
+            0.010000000000000009,
+            1.29,
+            0.14,
+            -0.06
+          ],
+          "retained_weight": 0.0,
+          "continuum_shell_detuning": 1.2116749999999998
+        },
+        {
+          "intermediate_covector": [
+            0.0,
+            -0.12,
+            -0.19,
+            0.02
+          ],
+          "retained_weight": 1.0,
+          "continuum_shell_detuning": 0.029875000000000006
+        }
+      ],
+      "naive": 5.998068577452271,
+      "after_contact": 1.4704736216101235,
+      "after_contact_and_transformation": 2.815525591012102e-12
+    },
+    {
+      "channels": [
+        {
+          "intermediate_covector": [
+            0.07,
+            0.9,
+            0.0,
+            0.0
+          ],
+          "retained_weight": 0.01562499999999948,
+          "continuum_shell_detuning": 0.2939
+        },
+        {
+          "intermediate_covector": [
+            -0.04,
+            0.04999999999999999,
+            0.0,
+            0.0
+          ],
+          "retained_weight": 1.0,
+          "continuum_shell_detuning": -0.100525
+        },
+        {
+          "intermediate_covector": [
+            0.05,
+            -0.04999999999999999,
+            0.0,
+            0.0
+          ],
+          "retained_weight": 1.0,
+          "continuum_shell_detuning": -0.15812500000000004
+        }
+      ],
+      "naive": 0.5134162125514096,
+      "after_contact": 0.3149478188196234,
+      "after_contact_and_transformation": 1.9600987509444767e-13
+    }
+  ],
+  "on_shell_cutoff_escape": {
+    "incoming_spatial": [
+      [
+        0.75,
+        0.08,
+        -0.08
+      ],
+      [
+        0.75,
+        -0.08,
+        0.08
+      ]
+    ],
+    "outgoing_lattice_spatial_x": [
+      1.529590491361264,
+      -0.029590491361263904
+    ],
+    "lattice_energy_defect": 0.0,
+    "continuum_high_recoil_x": 1.5112927601564767,
+    "continuum_scalar_gravitational_exchange_factor": 0.1152000000000003
+  },
+  "discarded_physical_tensor_pole": {
+    "high_covector": [
+      0.14042447613731612,
+      1.3,
+      0.0,
+      0.0
+    ],
+    "filter_weight": 0,
+    "near_pole_response": [
+      {
+        "time_phase_displacement": -0.0002,
+        "rescaled_residue_weights": [
+          0.0628771321821238,
+          0.06598469629362505
+        ]
+      },
+      {
+        "time_phase_displacement": 0.0002,
+        "rescaled_residue_weights": [
+          0.06278139509595021,
+          0.06591407606600279
+        ]
+      },
+      {
+        "time_phase_displacement": -0.0001,
+        "rescaled_residue_weights": [
+          0.06285317245089711,
+          0.06596701669820948
+        ]
+      },
+      {
+        "time_phase_displacement": 0.0001,
+        "rescaled_residue_weights": [
+          0.06280530392676209,
+          0.06593170660142895
+        ]
+      },
+      {
+        "time_phase_displacement": -5e-05,
+        "rescaled_residue_weights": [
+          0.06284119895712031,
+          0.06595818303898149
+        ]
+      },
+      {
+        "time_phase_displacement": 5e-05,
+        "rescaled_residue_weights": [
+          0.06281726469425807,
+          0.0659405279941719
+        ]
+      }
+    ],
+    "retarded_oscillator_tail_rms_steps_1001_through_2000": 5.038812458498482
+  }
+}
