@@ -1,0 +1,77 @@
+{
+  "fourth_order": {
+    "diagonal": {
+      "other": {
+        "count": 180,
+        "min": -1.3208333333333444,
+        "max": -1.3208333333333417,
+        "relative": -1.3208333333333417
+      },
+      "oct": {
+        "count": 15,
+        "min": -1.3208333333333435,
+        "max": -1.3208333333333417,
+        "relative": -1.3208333333333426
+      }
+    },
+    "difference": -8.881784197001252e-16,
+    "flip": 0.3125,
+    "oct_probability_without_supplied_regularizer": 0.2499999999999999
+  },
+  "dimension": {
+    "complexes": 7580,
+    "census": {
+      "1": {
+        "connected": 728,
+        "closed": 12
+      },
+      "2": {
+        "connected": 958,
+        "closed": 10
+      },
+      "3": {
+        "connected": 26,
+        "closed": 1
+      },
+      "4": {
+        "connected": 1,
+        "closed": 0
+      },
+      "1,2": {
+        "connected": 3985,
+        "closed": 0
+      },
+      "1,3": {
+        "connected": 85,
+        "closed": 0
+      },
+      "2,3": {
+        "connected": 395,
+        "closed": 0
+      },
+      "1,2,3": {
+        "connected": 170,
+        "closed": 0
+      }
+    },
+    "closed_types": {
+      "1;chi=0;facets=5": 12,
+      "2;chi=2;facets=6": 10,
+      "3;chi=0;facets=5": 1
+    },
+    "transition_minimum": {
+      "1|2": {
+        "min": 10,
+        "count": 60
+      },
+      "1|3": {
+        "min": 20,
+        "count": 12
+      },
+      "2|3": {
+        "min": 10,
+        "count": 10
+      }
+    }
+  }
+}
