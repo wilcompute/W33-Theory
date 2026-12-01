@@ -40,7 +40,17 @@ The untwisted code conserves baryon number exactly on everything it allows. The 
 The 3x5 run (Pass 12775 job, 1.4e7 states) was still running when this round was committed. The width-3 conclusion of Pass 12776 is unchanged.
 
 ## 4. Phase-field transfer protocol on the full model (`explore_pass12777_protocol.py`)
-See the addendum below. The run uses the full 531441-state Trotter evolution from the product state |f_a> with the Pass 12776 fields.
+Full 531441-state Trotter evolution from the product state |f_a>, with fields lambda = -0.02 x [link = 0] on links 4, 1, 7 and -0.04 on link 10, over the window t <= 1900:
+
+| run | dt | max P_b | t at max | two-qutrit gates | error per gate for 50 % success |
+|---|---|---|---|---|---|
+| with fields | 0.2 | **0.851** | 1740 | 2.78e5 | 2.5e-6 |
+| with fields | 0.4 | 0.582 | 1890 (edge of window) | 1.51e5 | 4.6e-6 |
+| bare | 0.4 | 0.503 | 1900 (edge of window) | 1.52e5 | 4.6e-6 |
+
+- The fields lift transfer from about 0.5 to 0.85 on the full model. The H_eff prediction was 0.98; the gap is dressing outside the flat manifold plus Trotter error.
+- At dt = 0.4 the Trotter error detunes the resonance again, so dt = 0.2 is required.
+- The error budget, 2.5e-6 per two-qutrit gate, is about 3 orders of magnitude beyond current qutrit hardware (1e-3 to 1e-2). The multiplet splitting is a classical-simulation result, not a near-term experiment, unless an algorithmic shortcut cuts the gate count by about 10^3.
 
 ## Corrections
 - **Pass 12769 onward (couplings):** C_J must be the class sum, not the per-representative value. Consequences:

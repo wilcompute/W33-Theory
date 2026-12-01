@@ -27,3 +27,10 @@ def test_exact_baryon_protection():
         assert B[k]["allowed"] == 1107 and B[k]["allowed_dBnz"] == 0
     for k in ("w1", "w2", "w3"):
         assert B[k]["allowed_dBnz"] == 746 and B[k]["smallest_dB_violating"][0] == 3
+
+
+def test_protocol_full_model():
+    P = L("explore_pass12777_protocol.json")["runs"]
+    f2, f4, b4 = P
+    assert f2["max_Pb"] > 0.8 and f2["max_Pb"] > f4["max_Pb"] > b4["max_Pb"]
+    assert f2["two_qutrit_gates"] < 3e5 and f2["eps_for_half"] < 1e-5

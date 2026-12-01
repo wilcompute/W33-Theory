@@ -269,3 +269,4 @@
 | Baryon vs portal coefficient (12776) | every holomorphic logical C = 1/3, (1,3,4); colour twists give C(uddN) = C(LQdN) -> Lambda_LQdN >~ 1e15 GeV; untwisted colour checks forbid O_uddN |
 | Consistent couplings (12777) | C_J must be the class sum (reps differ by stabilizers): R = C_m/C_J = Golay 16 (= 2^(d-1)), Shor 36 / 0.44 (orientation), balanced 15-qutrit SM 0.98 (NOT deconfined), local 8+6 SM 6.04 (deconfined, exact for g/Delta < 0.23); original SM code never reaches the band (exact max 0.37) |
 | Exact baryon protection (12777) | all 3^15 operators: untwisted code allows 1107 gauge-neutral operators, Delta B = 0 for every one; any colour twist allows 746 with Delta B != 0 (smallest Q-bar Q-bar d^c): colour-sign checks = exact baryon protection |
+| Transfer protocol, full model (12777) | 4 single-qutrit fields: max P_b 0.851 at dt = 0.2 (2.8e5 two-qutrit gates) vs bare 0.50; dt = 0.4 detunes (0.58); needs 2.5e-6 error per gate: not near-term |
