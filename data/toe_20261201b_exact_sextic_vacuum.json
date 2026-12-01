@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "name": "baseline",
+      "rank": 36,
+      "physical_massless": 168,
+      "higgs_driver_massless": 117,
+      "orbit_residual": 5.112540503977436e-17
+    },
+    {
+      "name": "Higgs cubics",
+      "rank": 76,
+      "physical_massless": 128,
+      "higgs_driver_massless": 77,
+      "orbit_residual": 5.112540503977436e-17
+    },
+    {
+      "name": "offdiagonal meson squares",
+      "rank": 78,
+      "physical_massless": 126,
+      "higgs_driver_massless": 75,
+      "orbit_residual": 5.112540503977436e-17
+    },
+    {
+      "name": "quadratic adjoint portals",
+      "rank": 142,
+      "physical_massless": 62,
+      "higgs_driver_massless": 11,
+      "orbit_residual": 7.549516567451063e-15
+    },
+    {
+      "name": "exact sextic trace",
+      "rank": 153,
+      "physical_massless": 51,
+      "higgs_driver_massless": 0,
+      "orbit_residual": 7.549516567451063e-15
+    }
+  ],
+  "coefficients": {
+    "2": -4245,
+    "5": -18,
+    "6": 5
+  },
+  "gradient_residual": 5.4569682106375694e-12,
+  "positive": 372,
+  "zero": 168,
+  "negative": 0,
+  "min_positive": 0.07289999999997418,
+  "max_positive": 1332.2500000000018,
+  "scope": "Exact integer critical trace polynomial in supplied dimensionless adjoint VEV, coefficient scale 1/10000 arbitrary. Full scalar Hessian confirms Higgs/adjoint/driver isolated modulo gauge; 51 massless complex matter components remain. No light electroweak Higgs pair, no UV generation of irrelevant operators."
+}

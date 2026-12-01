@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "name": "baseline",
+      "rank": 36,
+      "physical_massless": 168,
+      "higgs_driver_massless": 117,
+      "orbit_residual": 5.112540503977436e-17
+    },
+    {
+      "name": "Higgs cubics",
+      "rank": 76,
+      "physical_massless": 128,
+      "higgs_driver_massless": 77,
+      "orbit_residual": 5.112540503977436e-17
+    },
+    {
+      "name": "offdiagonal meson squares",
+      "rank": 78,
+      "physical_massless": 126,
+      "higgs_driver_massless": 75,
+      "orbit_residual": 5.112540503977436e-17
+    },
+    {
+      "name": "quadratic adjoint portals",
+      "rank": 142,
+      "physical_massless": 62,
+      "higgs_driver_massless": 11,
+      "orbit_residual": 7.549516567451063e-15
+    },
+    {
+      "name": "adjoint Hermite trace invariant",
+      "rank": 153,
+      "physical_massless": 51,
+      "higgs_driver_massless": 0,
+      "orbit_residual": 7.549516567451063e-15
+    }
+  ],
+  "adjoint_eigenvalues": [
+    -4.0,
+    -3.0,
+    -2.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    6.0
+  ],
+  "polynomial_degree": 16,
+  "pprime_coeff": [
+    0.0,
+    1.0,
+    -4.20373522297808,
+    1.8731955152431352,
+    4.091632161228689,
+    -2.0705808194934354,
+    -1.582375034089424,
+    0.7200739582993121,
+    0.3082794525301118,
+    -0.11540534460415537,
+    -0.031539847271213006,
+    0.009256880360919227,
+    0.0015825363399389247,
+    -0.0003603384897840595,
+    -2.9539587182609673e-05,
+    5.642511169705651e-06
+  ],
+  "remaining_higgs_null_by_field": {
+    "3": -3.1346453210900407e-15,
+    "4": -1.4415552085366746e-15,
+    "5": 6.591949208718465e-17,
+    "6": -1.0998146837692231e-15,
+    "7": -2.1094237467877773e-15,
+    "8": 1.2563492294602806e-30,
+    "9": 8.545263664519038e-31,
+    "10": 1.9541360780200143e-33
+  },
+  "scope": "Supplied effective polynomial superpotential deformations, not renormalizable completion. F-flat at aligned branch and exact gauge tangent null. Matter rank unchanged; not all massless matter identified with realistic spectrum."
+}

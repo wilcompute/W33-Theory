@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "g": 0.1,
+      "t": 628.3185307179585,
+      "dressed_direct_error": 0.3219332994787676,
+      "dressed_echo_error": 0.00914474864130328,
+      "abrupt_echo_error": 0.02555601415878157,
+      "abrupt_echo_leakage": 0.04661959278796735,
+      "dressing_max": 0.006073785497367068
+    },
+    {
+      "g": 0.05,
+      "t": 2513.274122871834,
+      "dressed_direct_error": 0.16221064802814109,
+      "dressed_echo_error": 0.0022783036417643007,
+      "abrupt_echo_error": 0.006054585619498622,
+      "abrupt_echo_leakage": 0.011334619055115952,
+      "dressing_max": 0.0014538221909349072
+    },
+    {
+      "g": 0.025,
+      "t": 10053.096491487337,
+      "dressed_direct_error": 0.08131372301455665,
+      "dressed_echo_error": 0.0005690688649478889,
+      "abrupt_echo_error": 0.0014011320200652412,
+      "abrupt_echo_leakage": 0.002800263139928443,
+      "dressing_max": 0.00035533517488542003
+    },
+    {
+      "g": 0.01,
+      "t": 62831.85307179586,
+      "dressed_direct_error": 0.032561507252951295,
+      "dressed_echo_error": 9.102818239247106e-05,
+      "abrupt_echo_error": 0.0002239939997700324,
+      "abrupt_echo_leakage": 0.0004479197915481781,
+      "dressing_max": 5.6074410916793355e-05
+    }
+  ],
+  "combined_swap_commutator": 2.220446049250313e-16,
+  "scope": "Canonical polar dressed low-band echo cancels odd perturbative corrections numerically. Dressed gates assume exact isometries, not implemented adiabatic ramps. Abrupt sign reversal fully evolved. No circuit-level fault tolerance."
+}

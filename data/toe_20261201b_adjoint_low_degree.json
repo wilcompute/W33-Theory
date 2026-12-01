@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "degree": 2,
+      "gradient_rank": 1,
+      "kernel_dim": 0,
+      "best": null
+    },
+    {
+      "degree": 3,
+      "gradient_rank": 1,
+      "kernel_dim": 1,
+      "best": {
+        "rank": 142,
+        "coeff": [
+          -3.3364464747030216e-17,
+          -1.0
+        ],
+        "orbit_residual": 7.549516567451063e-15,
+        "gradient_residual": 8.049116928532385e-17
+      }
+    },
+    {
+      "degree": 4,
+      "gradient_rank": 1,
+      "kernel_dim": 2,
+      "best": {
+        "rank": 142,
+        "coeff": [
+          0.833333333333333,
+          0.1995773725215625,
+          -1.0
+        ],
+        "orbit_residual": 7.549516567451063e-15,
+        "gradient_residual": 2.220446049250313e-16
+      }
+    },
+    {
+      "degree": 5,
+      "gradient_rank": 2,
+      "kernel_dim": 2,
+      "best": {
+        "rank": 142,
+        "coeff": [
+          -0.8333333333333333,
+          -0.11554094737720765,
+          1.0,
+          1.4508682976804429e-16
+        ],
+        "orbit_residual": 7.549516567451063e-15,
+        "gradient_residual": 4.30344789789883e-17
+      }
+    },
+    {
+      "degree": 6,
+      "gradient_rank": 2,
+      "kernel_dim": 3,
+      "best": {
+        "rank": 153,
+        "coeff": [
+          -0.4994132932944707,
+          -0.12329083512427932,
+          0.9999999999999999,
+          0.30583771865043574,
+          -0.5097295310840586
+        ],
+        "orbit_residual": 7.549516567451063e-15,
+        "gradient_residual": 3.3306690738754696e-16
+      }
+    }
+  ],
+  "scope": "Trace-polynomial ansatz only. Lowest successful degree within numerical search, not proof of minimum over all E6 invariant polynomials. Effective theory deformations and coefficients supplied."
+}
