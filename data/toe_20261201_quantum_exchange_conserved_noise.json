@@ -1,0 +1,66 @@
+{
+  "sites": 8,
+  "fixed_particles": 4,
+  "sector": 70,
+  "closure": 1.1102230246251565e-16,
+  "corr": [
+    {
+      "t": 0.1,
+      "exact": 0.2290008253755448,
+      "num": 0.22900082537554484
+    },
+    {
+      "t": 1,
+      "exact": 0.11688666278879142,
+      "num": 0.11688666278879141
+    },
+    {
+      "t": 4,
+      "exact": 0.03842384473855979,
+      "num": 0.038423844738559816
+    },
+    {
+      "t": 10,
+      "exact": 0.013829958982425363,
+      "num": 0.01382995898242537
+    },
+    {
+      "t": 30,
+      "exact": 0.0007588942761203328,
+      "num": 0.0007588942761203294
+    }
+  ],
+  "phase_rate": 1.1951352895829623,
+  "configuration_rate": 1.195135289582961,
+  "dephasing": [
+    {
+      "eps": 0.02,
+      "t": 50,
+      "coherence": 0.9893045054842781,
+      "rate": 1.0753102448958725,
+      "asymptotic_variance_rate": 1.1951352895829623
+    },
+    {
+      "eps": 0.05,
+      "t": 50,
+      "coherence": 0.9348231119638434,
+      "rate": 1.0783672425057607,
+      "asymptotic_variance_rate": 1.1951352895829623
+    },
+    {
+      "eps": 0.1,
+      "t": 50,
+      "coherence": 0.7615475971366359,
+      "rate": 1.0896104166116793,
+      "asymptotic_variance_rate": 1.1951352895829623
+    },
+    {
+      "eps": 0.2,
+      "t": 50,
+      "coherence": 0.3196178302957501,
+      "rate": 1.1406292772352058,
+      "asymptotic_variance_rate": 1.1951352895829623
+    }
+  ],
+  "scope": "logical block SWAP Lindblad random-unitary channel with exact local conserved density diffusion, uniform fixed-charge stationary state; not microscopic Hamiltonian derivation or arbitrary quantum noise"
+}
