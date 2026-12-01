@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12768)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12769)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -226,3 +226,8 @@
 | Portal UV boundary (12768) | full beta: kappa(M_Pl)=0 -> floor +0.046 (2.7 sigma); kappa(M_GUT)=0 -> +0.012; zero at M_S needs kappa(M_GUT)=+0.025; base lower edge stays portal-proof |
 | Link budget (12768) | jitter+crosstalk, real decoders: equal bit rate -> clean links all deliver, no-jump 9b8s lowest switching energy (0.124 vs NRZ 0.500); impaired -> NRZ / PAM3+DFE |
 | Clock gate (12768) | SM code charge spread: clock sqrt(15) larger than bare qutrit (sqrt(3) with weight-3 support charge); Faist bound 1/30 |
+| SM-code vertex gauge theory (12769) | K/J = 3.375-5.281 pure number (vs Golay 10.36 (D/g)^2); octahedron: SM -> smooth Higgs/confinement crossover, Golay -> sharp deconfinement peak |
+| E6 portal Clebsch (12769) | 78-channel overlaps -5/6 (2 copies), +7/6 (1 copy); 1-sigma window kappa(M_GUT) in [0, 0.04] -> |lambda_78| <= 0.02 |
+| Flipped SU(5) twist (12769) | logical = e^c; electroweak twist -> SMEFT scalars O_ledq, O_lequ(1,3) (+O_LNLe); colour twist -> B-violating O_duu |
+| Chiplet optimum (12769) | clean D2D @1e-12/1e-15: PAM3+RS(t=1) 7.8 fJ/bit at CV^2=16 fJ; no-jump 4b4s cheapest from CV^2 ~ 64 fJ; moderate/harsh need DFE or stronger FEC |
+| Reconstruction cost (12769) | random tiles widen transition 7 -> 18-24 legs and concentrate essential legs (Gini 0.71 -> 0.81-0.89) |
