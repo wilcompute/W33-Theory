@@ -75,3 +75,5 @@ For comparison, Ramsey costs 6.7e5 and the Pass 12775 bare transfer 3.2e5.
 - Pass 12773: the "g/Delta >~ 0.3-0.4" threshold is perturbative; the nonperturbative threshold is 0.2-0.4 (section 3).
 - Pass 12774: the 12-fold multiplet is not 6 decoupled pairs (section 4).
 - Pass 12775: O_uddN has s-pattern (1,3,4) in the twisted code, not (2,3,3) (section 5).
+
+> Corrected in Pass 12777: class-sum C_J -- the balanced 15-qutrit code is not deconfined (R = 0.98), the original code never reaches the band (section 3 crossover withdrawn), gadget deconfinement holds for pieces <= 5 and for the 8+6 split (R = 6.04).

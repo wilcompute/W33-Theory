@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12776)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12777)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -267,3 +267,5 @@
 | Exact vertex couplings (12776) | coset ED: balanced code g_m/J >= 8.96 (full), >= 3.66 (like for like) for g/Delta <= 0.5; original SM code crosses the band at g/Delta 0.19-0.42 (pert 0.31-0.45): corrects 12773 |
 | Multiplet transfer ceiling (12776) | exact 243-state H_eff: eps = 0, f_a couples to 5 off-resonant flat states -> max 0.565; 2-4 single-qutrit phase fields restore 0.94-0.98 at ~2.5e5 two-qutrit gates: corrects 12774 'decoupled pairs' |
 | Baryon vs portal coefficient (12776) | every holomorphic logical C = 1/3, (1,3,4); colour twists give C(uddN) = C(LQdN) -> Lambda_LQdN >~ 1e15 GeV; untwisted colour checks forbid O_uddN |
+| Consistent couplings (12777) | C_J must be the class sum (reps differ by stabilizers): R = C_m/C_J = Golay 16 (= 2^(d-1)), Shor 36 / 0.44 (orientation), balanced 15-qutrit SM 0.98 (NOT deconfined), local 8+6 SM 6.04 (deconfined, exact for g/Delta < 0.23); original SM code never reaches the band (exact max 0.37) |
+| Exact baryon protection (12777) | all 3^15 operators: untwisted code allows 1107 gauge-neutral operators, Delta B = 0 for every one; any colour twist allows 746 with Delta B != 0 (smallest Q-bar Q-bar d^c): colour-sign checks = exact baryon protection |

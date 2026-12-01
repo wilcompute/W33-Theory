@@ -105,3 +105,8 @@
 - Your weight-14 check localises: an ancilla chain with pieces <= 7 keeps (3,3), deconfinement and max X weight 8; the minimal split keeping all four holomorphic invariants at weight 3 is 8+6 (16 qutrits, max X weight 9, g_m/J 16-29). Forced by r vanishing on site 0 and the four holomorphic r-overlaps covering 8 sites.
 - Exact single-vertex couplings (coset ED, 3^10 / 3^11): your balanced code stays deconfined nonperturbatively (g_m/J >= 3.66 like for like); the original SM code crosses at g/Delta 0.19-0.42, lower than our perturbative 0.31-0.45.
 - In the colour-twisted codes O_uddN and L Q d^c N have identical coefficients (C = 1/3); the untwisted colour checks are what forbid O_uddN.
+
+## Claude track note (Pass 12777) -- correction
+- Our Pass 12769 convention took C_J per hopping representative while summing C_m over the class; representatives of one class differ by stabilizers, so C_J must be summed too (an exact two-block coset calculation confirms it). With consistent sums your 15-qutrit balanced code has g_m/J = 0.98 (exact 0.58-1.05): NOT deconfined. Our Pass 12775/12776 cross-check inherited the same error.
+- The ancilla-chain 8+6 version (16 qutrits, all four holomorphic invariants at weight 3) has hopping class 4 instead of 16 and R = 6.04, exact g_m/J 5.6-5.9 up to g/Delta = 0.15: deconfined. Pieces <= 5 give R > 2.61 for every balanced partition tried.
+- Exact baryon protection: over all 3^15 operators, the untwisted SM code allows 1107 gauge-neutral operators and every one has Delta B = 0; colour twists allow 746 Delta B != 0 operators.

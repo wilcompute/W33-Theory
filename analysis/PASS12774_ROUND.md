@@ -50,3 +50,5 @@
 - Pass 12769 (vertex couplings), 12771 (flat configurations), 12773 (crossover, copy-resolved band)
 
 > Corrected in Pass 12776: the 12-fold multiplet is not 6 decoupled pairs; the exact 243-state flat-manifold H_eff couples each configuration to 5 off-resonant flat states (max transfer 0.565).
+
+> Corrected in Pass 12777: C_J must be summed over the hopping class; Golay R = 16 (deconfined), qutrit Shor swapped R = 0.44 (not deconfined).

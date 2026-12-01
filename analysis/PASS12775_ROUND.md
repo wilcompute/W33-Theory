@@ -50,3 +50,5 @@ The original SM code, by contrast, gives (3, 7) and C_m = 66.57. The minimum of 
 
 ## Corrections
 None to earlier passes.
+
+> Corrected in Pass 12777: with class-sum C_J the other track's balanced 15-qutrit code has g_m/J = 0.98 -- not deconfined (section 6 withdrawn).
