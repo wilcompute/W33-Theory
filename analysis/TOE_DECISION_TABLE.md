@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12757)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12758)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -171,3 +171,8 @@
 | Islands (12757) | hole decodable from radiation after 53–66 of 95 emissions, just after the Page peak (44–54) |
 | Portal-robust falsifier (12757) | robust exclusion if y′ < lower edge − 0.05 (e.g. 0.314 at 1.5 TeV) |
 | HL-LHC published (12757) | CMS FTR-22-002 discovery 1.44 TeV (< current 1.48): HL-LHC mostly extends exclusion (~1.8–2.0) → window ~1.9–2.5 TeV for FCC-hh |
+| Holographic radix economy (12758) | c_eff (log-d units) = 6.61±0.31, 6.81±0.33, 6.44±0.28 for d = 2, 3, 5 (radix-agnostic); c ln d / d peaks at d = 3 |
+| Islands, big hole (12758) | decoding at 0.59 (5-leg hole) and 0.72–0.79 (25-leg hole) of the boundary vs Page peak 0.47–0.54 |
+| Ternary Golay [[11,1,5]]₃ (12758) | perfect [11,6,5]₃ → CSS [[11,1,5]]₃; beats [[5,1,3]]₃ at all p ≤ 0.15 (pseudo-threshold > 0.15 vs 0.142) |
+| DNA trit (12758) | no-repeat constraint capacity = log₂3 exactly (Goldman rotating code is capacity-achieving) |
+| Qutrit SIC/MUB (12758) | Hesse SIC verified (overlaps 1/4); 4 MUBs {I, F, DF, D²F} |

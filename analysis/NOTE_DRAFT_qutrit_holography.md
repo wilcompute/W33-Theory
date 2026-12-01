@@ -39,6 +39,15 @@
 - **Islands (Pass 12757):** with a 5-leg hole, the hole becomes decodable from the radiation after 53–66 of 95 emissions, just after the Page peak at 44–54.
 - **Quasinormal-mode trits are not universal:** asymptotic quasinormal frequencies give T_H ln 3 only for Schwarzschild, verified to 0.28%. Reissner–Nordström gives ln 5 as Q → 0, and Kerr gives mΩ_H. LQG state counting is bit-like (γ = 0.2375), so the "black holes are trits" idea is not supported, even though the qutrit area quantum 4 ln 3 l_P² coincides with Hod's.
 
+## 4b. Radix economy and prior art (Pass 12758)
+- **Radix economy.** The same three-ring geometry built from AME(6,d) tiles gives c_eff = 6.61 ± 0.31, **6.81 ± 0.33** and 6.44 ± 0.28 in log-d units for d = 2, 3, 5. That is radix-agnostic in bond units, so c ∝ ln d in nats.
+  - The holographic information per unit local dimension, c ln d/d, is maximal at d = 3: 2.29, 2.49 and 2.07.
+  - Only d ≥ 3 also admits the 4-leg perfect tensor.
+- **Prior art.** Qudit holographic codes are established: Kohler & Cubitt 1810.08992, and HaPPY's own three-qutrit perfect tensor. This note's distinctive content is:
+  - the radix-economy result;
+  - the discrete black-hole entropy and island-timing demonstrations;
+  - a reusable prime-d stabilizer engine (`analysis/qudit_stab.py`).
+
 ## 5. Related oscillator result
 - **Uncoded single-mode GKP memory at 1% logical error:** the largest usable dimension is 2 at 8 dB, 3 at about 10 dB (today's frontier), 4 at 10.0 dB and 6 at 11.8 dB.
 - **Depolarizing hashing thresholds** rise with d: 0.189, 0.255, 0.290, 0.311 and 0.338 for d = 2, 3, 4, 5, 7.
