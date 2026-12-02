@@ -1,0 +1,50 @@
+{
+  "rings": [
+    {
+      "n": 5,
+      "k": 1,
+      "dimension": 14,
+      "local_generators": 5
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "dimension": 18,
+      "local_generators": 6
+    },
+    {
+      "n": 7,
+      "k": 1,
+      "dimension": 27,
+      "local_generators": 7
+    },
+    {
+      "n": 8,
+      "k": 2,
+      "dimension": 33,
+      "local_generators": 8
+    },
+    {
+      "n": 9,
+      "k": 1,
+      "dimension": 44,
+      "local_generators": 9
+    },
+    {
+      "n": 10,
+      "k": 2,
+      "dimension": 52,
+      "local_generators": 10
+    }
+  ],
+  "W33": {
+    "points": 40,
+    "lines": 40,
+    "incidence_rank": 25,
+    "skew_rank": 50,
+    "kernel": 30,
+    "local_generators": 80,
+    "closure_dimension": 2775
+  },
+  "scope": "Exact connected skew adjacency Lie closure S D for symmetric S. Native W33 incidence skew block, not a continuum diffeomorphism or gravity constraint algebra."
+}
