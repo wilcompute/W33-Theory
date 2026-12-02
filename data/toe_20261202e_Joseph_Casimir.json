@@ -1,0 +1,78 @@
+{
+  "dimensions": [
+    78,
+    8,
+    162
+  ],
+  "omega_times3": [
+    [
+      -72,
+      0,
+      -108
+    ],
+    [
+      0,
+      -18,
+      -162
+    ],
+    [
+      -52,
+      -8,
+      -120
+    ]
+  ],
+  "eigenvectors": [
+    {
+      "omega": -60,
+      "v": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "omega": -12,
+      "v": [
+        -3,
+        9,
+        1
+      ]
+    },
+    {
+      "omega": 2,
+      "v": [
+        -72,
+        -351,
+        52
+      ]
+    }
+  ],
+  "chargedCasimirs": [
+    17.333333333333332,
+    2.6666666666666665
+  ],
+  "Joseph_relation": "-3 C6+9 C3+Cm=0",
+  "Casimir_relation": "C8=4 C6-8 C3",
+  "Joseph_C8": -240,
+  "reduced_C3": 30,
+  "dominant_integral_candidates": [
+    {
+      "a": 3,
+      "b": 3,
+      "dimension": 64,
+      "cubicNumerator": 0
+    }
+  ],
+  "nilcone_Hilbert": [
+    1,
+    8,
+    35,
+    111,
+    286,
+    637,
+    1274,
+    2346,
+    4047
+  ],
+  "scope": "Necessary quadratic relation in nonzero ordinary quantum Hamiltonian reduction; no flatness, generation, cubic central character or nonvanishing proof."
+}

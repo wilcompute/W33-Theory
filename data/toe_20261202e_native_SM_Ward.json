@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "rep": "bar5",
+      "dimension": 3,
+      "gap": 1.4497011773434805,
+      "curvature": 9.68675638039285e-7,
+      "moment_derivative": 9.686756375726444e-7,
+      "residual": 4.666406150377611e-16,
+      "gauge_kernel_residual": 4.620782372656675e-15,
+      "projector_moment": -0.42451946172095334
+    },
+    {
+      "rep": "bar5",
+      "dimension": 2,
+      "gap": 1.4659482885086283,
+      "curvature": -7.744114605982757e-7,
+      "moment_derivative": -7.744114609666876e-7,
+      "residual": 3.684118982105744e-16,
+      "gauge_kernel_residual": 2.997802937944442e-15,
+      "projector_moment": 0.4245195137989519
+    },
+    {
+      "rep": "10",
+      "dimension": 3,
+      "gap": 1.4427183559180778,
+      "curvature": -0.0000015784411625638546,
+      "moment_derivative": -0.0000015784411618467633,
+      "residual": 7.170913168819126e-16,
+      "gauge_kernel_residual": 3.636621042344268e-15,
+      "projector_moment": 0.8490393268336113
+    },
+    {
+      "rep": "10",
+      "dimension": 6,
+      "gap": 1.418341563240434,
+      "curvature": 0.0000026598932328283226,
+      "moment_derivative": 0.0000026598932333071063,
+      "residual": 4.787836793695988e-16,
+      "gauge_kernel_residual": 7.228521120383917e-15,
+      "projector_moment": -0.424519810456069
+    },
+    {
+      "rep": "10",
+      "dimension": 1,
+      "gap": 1.4832562907758955,
+      "curvature": -0.0000015646195875613925,
+      "moment_derivative": -0.0000015646195875116276,
+      "residual": 4.9764879717084654e-17,
+      "gauge_kernel_residual": 1.784146017590271e-15,
+      "projector_moment": -0.42451957894266995
+    }
+  ],
+  "total_curvature": -2.889033398559152e-7,
+  "total_moment_derivative": -2.889033394453278e-7,
+  "max_residual": 7.170913168819126e-16,
+  "noncommuting_link_norm": 0.010672872793703709,
+  "scope": "Actual native one-cell 5bar+10 noncommuting SM quotient gauge links, one local gauge tangent and one independent tangent, exact Ward curvature identity numerically checked. Not four-dimensional refinement or local current."
+}

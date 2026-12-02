@@ -1,0 +1,46 @@
+{
+  "total": 20736,
+  "bad": 0,
+  "reject": 11016,
+  "defer": 1536,
+  "max_raw_weight": 5,
+  "locations_per_round": 162,
+  "by_kind": {
+    "cat_init": {
+      "total": 576,
+      "reject": 324,
+      "bad": 0
+    },
+    "cat_prep": {
+      "total": 4320,
+      "reject": 3564,
+      "bad": 0
+    },
+    "verify_init": {
+      "total": 432,
+      "reject": 324,
+      "bad": 0
+    },
+    "verify_SUM": {
+      "total": 8640,
+      "reject": 6480,
+      "bad": 0
+    },
+    "verify_read": {
+      "total": 432,
+      "reject": 324,
+      "bad": 0
+    },
+    "extract": {
+      "total": 5760,
+      "reject": 0,
+      "bad": 0
+    },
+    "cat_read": {
+      "total": 576,
+      "reject": 0,
+      "bad": 0
+    }
+  },
+  "scope": "Exact single Pauli fault on clean data across three CSS syndrome rounds, ternary GHZ cat prep, adjacent difference verification and one restart after rejection. Controlled-Z via local Fourier assumed ideal. Final perfect decoder checks correctability modulo stabilizer. No two simultaneous faults, leakage, idle errors, hardware cat preparation or logical gate synthesis."
+}

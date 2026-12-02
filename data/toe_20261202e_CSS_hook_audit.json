@@ -1,0 +1,68 @@
+{
+  "gates_per_round": 24,
+  "rounds": 3,
+  "bare": {
+    "cat": false,
+    "total": 5760,
+    "hook": 2808,
+    "bad": 1728,
+    "ambig": 1328,
+    "examples": [
+      {
+        "ri": 0,
+        "gate": 1,
+        "dx": 0,
+        "dz": 0,
+        "ax": 0,
+        "az": 1,
+        "weight": 2,
+        "syndromes": [
+          "000222",
+          "000222",
+          "000222"
+        ],
+        "majority": "000222"
+      },
+      {
+        "ri": 0,
+        "gate": 1,
+        "dx": 0,
+        "dz": 0,
+        "ax": 0,
+        "az": 2,
+        "weight": 2,
+        "syndromes": [
+          "000111",
+          "000111",
+          "000111"
+        ],
+        "majority": "000111"
+      },
+      {
+        "ri": 0,
+        "gate": 1,
+        "dx": 0,
+        "dz": 0,
+        "ax": 1,
+        "az": 1,
+        "weight": 2,
+        "syndromes": [
+          "100222",
+          "000222",
+          "000222"
+        ],
+        "majority": "000222"
+      }
+    ]
+  },
+  "cat": {
+    "cat": true,
+    "total": 5760,
+    "hook": 0,
+    "bad": 0,
+    "ambig": 1248,
+    "examples": []
+  },
+  "measurement_faults_corrected": 36,
+  "scope": "Exact Pauli propagation of single post-SUM faults in three extraction rounds, clean input, ideal cat preparation/measurement and final ideal decoder. Cat propagation uses each ancilla leg once; not physical cat verification, leakage or full fault-tolerance threshold."
+}
