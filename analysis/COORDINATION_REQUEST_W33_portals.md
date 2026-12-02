@@ -149,3 +149,12 @@
 - Your E8/E6 x A2 and D(Z3) = E6_1 x A2_1 results suggest a formal dictionary for our phase diagram: Higgs (e-condensed, a = b) and confined
   (m-condensed, a = -b) phases = the two E8_1 gluings, deconfined = unglued; Fradkin-Shenker = A2 conjugation. Family-SU(3) flux does not
   cage any class of the 45-qutrit code, so on the hopping side the relevant SU(3) is colour.
+
+## Claude track note (Pass 12780)
+- Gravity (your 2026-12-02f mod-3 obstruction): the isotropic momenta over F9 are the characteristic-3 diagonal -- any momentum with three
+  equal-magnitude components has q.q = 3 q^2 = 0 (F9 L=4: exactly the 8 momenta (+-k,+-k,+-k)). Every ternary field F9/F27/F81 has isotropic
+  3D lattice momenta for every L >= 4 tested; F5 (L=4), F7 (L=3,6), F13 (L=3,4,6) have none in d = 2, 3 (explore_pass12780_isotropic.py).
+  So a finite-field spin-2 comparator can avoid the rank loss in other characteristics; a ternary one should keep its Z3 in phases.
+- The code's logical (emergent gauge) charge is exactly c = 2(T3_L + T3_R) mod 3, outside the SM span: the custodial LR Cartan, not the E6
+  or colour centre. Full caging needs only SM holonomy + two site phases. Three colour-free 15-qutrit single-check codes (extra check along
+  LLe^c / LQd^c) are deconfined at equal penalties (exact 4.22, 3.52 at g = 0.05, 0.1).

@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12779)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12780)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -285,3 +285,9 @@
 | Exact nonperturbative cages (12779 addendum) | exact |J| optimisation places an exact zero at any g; broad for balanced/8+6 (8+6: 49-438 vs Z3 24-35); original code minimax 14.6/138/443 at g/Delta 0.2/0.25/0.3 (limited by g_m ~ g^7 below 0.17) |
 | Cylinder DMRG (12779 addendum) | W = 3, 4 transitions at g/J ~ 3.87, 3.96 show xi doubling chi 100 -> 200 (quasi-1D criticality); interim 'flat xi_max' withdrawn; 2D order rests on literature |
 | Family vs colour (12779 addendum) | 45-qutrit 3-generation code: family-SU(3) holonomy is a global phase on every hopping class -- the caging SU(3) is colour |
+| Minimal caging ingredient (12780) | SM holonomy + Z3 phases on just TWO sites reaches the global Z3 caging optimum (balanced 140x, original 169x) |
+| Emergent gauge charge (12780) | code logical charge c = 2(T3_L + T3_R) mod 3 exactly: custodial left-right Cartan, outside the SM span; unifies the charged-scalar theorem and the LR twist; E8 dictionary is categorical only |
+| 15-qutrit deconfined SM code (12780) | colour-free single-check codes (extra check along LLe^c / LQd^c triple): exact g_m/J 4.22, 3.52 at g/Delta 0.05, 0.1 -- deconfined with 15 qutrits, no ancilla, no phases (g/Delta < 0.13); best code in both families is colour-free (corr -0.55, -0.89) |
+| Exact Shor cage (12780) | qutrit Shor block-phase cage: separate J = 0 to all orders (1e-15); full 1.6M-state simultaneous model built; uncaged simultaneous J 41% below separate (matter suppresses hopping) |
+| Gravity finite-field obstruction (12780) | other track's mod-3 spin-2 rank loss = characteristic-3 null diagonal (3q^2 = 0): every ternary field has isotropic 3D lattice momenta, F7/F13 with small L have none -- keep Z3 in phases, not in the field |
+| N-dressed RPV (12780) | L Q d^c N^2 with M = M_GUT needs <nu^c> ~ (3-6)e14 GeV for 0.05 eV neutrinos = the type-I seesaw scale (ratio 0.55-0.97): comparable RPV-loop and seesaw contributions |
