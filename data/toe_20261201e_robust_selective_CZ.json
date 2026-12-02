@@ -1,0 +1,175 @@
+{
+  "rows": [
+    {
+      "fractional_phase_error": 0.0,
+      "bare": {
+        "error": 6.553027055805202e-16,
+        "infidelity": 3.3306690738754696e-16
+      },
+      "robust": {
+        "error": 6.050801678909859e-16,
+        "infidelity": 3.3306690738754696e-16
+      }
+    },
+    {
+      "fractional_phase_error": 1e-05,
+      "bare": {
+        "error": 1.3962634016075793e-05,
+        "infidelity": 8.772993442818233e-11
+      },
+      "robust": {
+        "error": 3.6145857983901534e-10,
+        "infidelity": 6.661338147750939e-16
+      }
+    },
+    {
+      "fractional_phase_error": 3e-05,
+      "bare": {
+        "error": 4.188790204756668e-05,
+        "infidelity": 7.895685216752213e-10
+      },
+      "robust": {
+        "error": 3.253157609937607e-09,
+        "infidelity": 0.0
+      }
+    },
+    {
+      "fractional_phase_error": 0.0001,
+      "bare": {
+        "error": 0.0001396263401594506,
+        "infidelity": 8.772981896498777e-09
+      },
+      "robust": {
+        "error": 3.6147456169544284e-08,
+        "infidelity": 1.1102230246251565e-15
+      }
+    },
+    {
+      "fractional_phase_error": 0.0003,
+      "bare": {
+        "error": 0.0004188790204788246,
+        "infidelity": 7.89568329606638e-08
+      },
+      "robust": {
+        "error": 3.2535955489087227e-07,
+        "infidelity": 6.361577931102147e-14
+      }
+    },
+    {
+      "fractional_phase_error": 0.001,
+      "bare": {
+        "error": 0.001396263401595373,
+        "infidelity": 8.772978485893645e-07
+      },
+      "robust": {
+        "error": 3.6163656266135393e-06,
+        "infidelity": 7.839839888390543e-12
+      }
+    },
+    {
+      "fractional_phase_error": 0.003,
+      "bare": {
+        "error": 0.00418879020479017,
+        "infidelity": 7.89565754522048e-06
+      },
+      "robust": {
+        "error": 3.2579482637373935e-05,
+        "infidelity": 6.349548664630333e-10
+      }
+    },
+    {
+      "fractional_phase_error": 0.01,
+      "bare": {
+        "error": 0.01396263401761306,
+        "infidelity": 8.772661006228866e-05
+      },
+      "robust": {
+        "error": 0.0003632207592699625,
+        "infidelity": 7.837908211349998e-08
+      }
+    },
+    {
+      "fractional_phase_error": 0.03,
+      "bare": {
+        "error": 0.04188790245091587,
+        "infidelity": 0.0007893086286916429
+      },
+      "robust": {
+        "error": 0.003298513329852153,
+        "infidelity": 6.341292215661376e-06
+      }
+    }
+  ],
+  "tight_frame_residual": 3.2152579806878895e-15,
+  "bare_pulses": 3,
+  "robust_pulses": 12,
+  "census": [
+    {
+      "p": 3,
+      "minimum_selective_phases": 3,
+      "max_zero_entries": 6,
+      "normalized_column_vectors": 6,
+      "example": {
+        "row": [
+          0,
+          1,
+          0
+        ],
+        "col": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "p": 5,
+      "minimum_selective_phases": 13,
+      "max_zero_entries": 12,
+      "normalized_column_vectors": 300,
+      "example": {
+        "row": [
+          0,
+          3,
+          2,
+          1,
+          0
+        ],
+        "col": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "p": 7,
+      "minimum_selective_phases": 30,
+      "max_zero_entries": 19,
+      "normalized_column_vectors": 14406,
+      "example": {
+        "row": [
+          0,
+          3,
+          0,
+          6,
+          1,
+          5,
+          0
+        ],
+        "col": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          5
+        ]
+      }
+    }
+  ],
+  "scope": "Exact logical selective-phase model, common multiplicative error in conditional angles; ideal local basis changes and local phase corrections. Not a simulation of exchange amplitude/phase noise or a fault-tolerance theorem. Twelve pulses versus three; frame correction removes first-order common error up to global phase."
+}
