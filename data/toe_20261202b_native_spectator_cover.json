@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "axis": 0,
+      "complete": true,
+      "lower": 0.17325917976461097,
+      "levels": [
+        {
+          "depth": 0,
+          "boxes": 512,
+          "accepted": 0,
+          "maxrho": 4.708264811139681,
+          "accepted_lower": 1000000000
+        },
+        {
+          "depth": 1,
+          "boxes": 4096,
+          "accepted": 17,
+          "maxrho": 2.677020375490115,
+          "accepted_lower": 0.28994185541231254
+        },
+        {
+          "depth": 2,
+          "boxes": 32632,
+          "accepted": 31269,
+          "maxrho": 1.4034173259601466,
+          "accepted_lower": 0.17325917976461097
+        },
+        {
+          "depth": 3,
+          "boxes": 10904,
+          "accepted": 10904,
+          "maxrho": 0.7140951984962138,
+          "accepted_lower": 0.17325917976461097
+        }
+      ],
+      "hop_norm": 50.000000000000014
+    },
+    {
+      "axis": 1,
+      "complete": true,
+      "lower": 0.17263476716698206,
+      "levels": [
+        {
+          "depth": 0,
+          "boxes": 512,
+          "accepted": 0,
+          "maxrho": 4.776628144502547,
+          "accepted_lower": 1000000000
+        },
+        {
+          "depth": 1,
+          "boxes": 4096,
+          "accepted": 16,
+          "maxrho": 2.741190866599552,
+          "accepted_lower": 0.29070434163485404
+        },
+        {
+          "depth": 2,
+          "boxes": 32640,
+          "accepted": 31162,
+          "maxrho": 1.4419493583454461,
+          "accepted_lower": 0.17263476716698206
+        },
+        {
+          "depth": 3,
+          "boxes": 11824,
+          "accepted": 11824,
+          "maxrho": 0.7345005634549922,
+          "accepted_lower": 0.17263476716698206
+        }
+      ],
+      "hop_norm": 50.000000000000014
+    },
+    {
+      "axis": 2,
+      "complete": true,
+      "lower": 0.17263476716698203,
+      "levels": [
+        {
+          "depth": 0,
+          "boxes": 512,
+          "accepted": 0,
+          "maxrho": 4.7766281445025465,
+          "accepted_lower": 1000000000
+        },
+        {
+          "depth": 1,
+          "boxes": 4096,
+          "accepted": 16,
+          "maxrho": 2.7411908665995495,
+          "accepted_lower": 0.2907043416348549
+        },
+        {
+          "depth": 2,
+          "boxes": 32640,
+          "accepted": 31162,
+          "maxrho": 1.4419493583454457,
+          "accepted_lower": 0.17263476716698203
+        },
+        {
+          "depth": 3,
+          "boxes": 11824,
+          "accepted": 11824,
+          "maxrho": 0.7345005634549906,
+          "accepted_lower": 0.17263476716698203
+        }
+      ],
+      "hop_norm": 50.00000000000001
+    }
+  ],
+  "scope": "Continuous mass and two-momentum spectator seam cover, analytic norm inequalities with numerical inverses and no outward rounding."
+}

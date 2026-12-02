@@ -1,0 +1,52 @@
+{
+  "gaps": [
+    2,
+    3.333333333
+  ],
+  "tau": [
+    0.13,
+    0.31
+  ],
+  "coeff": [
+    4.726772049272271,
+    -0.37030662119717683
+  ],
+  "commutator_error": 1.0482443473567705e-12,
+  "condition": 56.933847214388514,
+  "rows": [
+    {
+      "steps": 16,
+      "infidelity": 0.0005304110362724934,
+      "worst_leakage": 0.0010701329544939105,
+      "flat": 19.923505543188156,
+      "ideal_duration": 59.84701108637631,
+      "positive_drift_ramp_duration": 4845.486315913944,
+      "exchange_area": 5.909455339447741,
+      "serial_duration_lower": 4905.031511465147,
+      "pulse_count_ramps": 1792
+    },
+    {
+      "steps": 64,
+      "infidelity": 0.0005071231495112904,
+      "worst_leakage": 0.0011087822040986356,
+      "flat": 19.800928038225923,
+      "ideal_duration": 59.601856076451845,
+      "positive_drift_ramp_duration": 19321.945263655554,
+      "exchange_area": 5.905179025873074,
+      "serial_duration_lower": 19381.231049818252,
+      "pulse_count_ramps": 7168
+    },
+    {
+      "steps": 256,
+      "infidelity": 0.0005098941148878877,
+      "worst_leakage": 0.0011177662520677823,
+      "flat": 19.793427584889777,
+      "ideal_duration": 59.586855169779554,
+      "positive_drift_ramp_duration": 77227.78105461755,
+      "exchange_area": 5.9049119921140605,
+      "serial_duration_lower": 77287.05094976103,
+      "pulse_count_ramps": 28672
+    }
+  ],
+  "scope": "Signed isolated exchange and positive-period isolated Casimir controls assumed; holds simultaneous. First commutator only; not exact AGP or actual hardware energy."
+}

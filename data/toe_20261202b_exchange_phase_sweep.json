@@ -1,0 +1,139 @@
+{
+  "gaps": [
+    2,
+    3.333333333
+  ],
+  "tau": [
+    3.3195415557157295,
+    4.243187961826944
+  ],
+  "coeff": [
+    -0.2986596310844939,
+    1.3687609580902529
+  ],
+  "condition": 1.8630130494299135,
+  "commutator_residual": 5.792745458896072e-10,
+  "rows": [
+    {
+      "steps": 4,
+      "flat": 24.038305897062244,
+      "nominal": {
+        "infidelity": 0.20265629302157384,
+        "leakage": 0.36897161695677505
+      },
+      "positive_drift_time": 170.79644737231015,
+      "exchange_area": 3.9744682324657825,
+      "serial_duration": 232.12128660798726,
+      "pulses": 160,
+      "drift_error": {
+        "infidelity": 0.2054681807475276,
+        "leakage": 0.410543353845093
+      },
+      "exchange_error": {
+        "infidelity": 0.20226569437037767,
+        "leakage": 0.37022771235979557
+      }
+    },
+    {
+      "steps": 8,
+      "flat": 21.05834901490281,
+      "nominal": {
+        "infidelity": 0.08054019796623868,
+        "leakage": 0.11260559653041569
+      },
+      "positive_drift_time": 321.59289474461997,
+      "exchange_area": 3.956269764313949,
+      "serial_duration": 376.8971586554721,
+      "pulses": 320,
+      "drift_error": {
+        "infidelity": 0.08896021894974526,
+        "leakage": 0.10537064076042917
+      },
+      "exchange_error": {
+        "infidelity": 0.0804943854513207,
+        "leakage": 0.1120871385187955
+      }
+    },
+    {
+      "steps": 16,
+      "flat": 20.6214883957388,
+      "nominal": {
+        "infidelity": 0.018700439599465657,
+        "leakage": 0.032645296771175794
+      },
+      "positive_drift_time": 623.1857894892393,
+      "exchange_area": 3.951777684811119,
+      "serial_duration": 677.6013585634206,
+      "pulses": 640,
+      "drift_error": {
+        "infidelity": 0.02695743032135267,
+        "leakage": 0.04296198262103616
+      },
+      "exchange_error": {
+        "infidelity": 0.01877207648861945,
+        "leakage": 0.032705413450155596
+      }
+    },
+    {
+      "steps": 32,
+      "flat": 20.14808002696854,
+      "nominal": {
+        "infidelity": 0.002379385166621839,
+        "leakage": 0.003977969907756007
+      },
+      "positive_drift_time": 1226.3715789784796,
+      "exchange_area": 3.950658361725074,
+      "serial_duration": 1279.836600238167,
+      "pulses": 1280,
+      "drift_error": {
+        "infidelity": 0.006409223063815861,
+        "leakage": 0.010754249118906717
+      },
+      "exchange_error": {
+        "infidelity": 0.002394880919292852,
+        "leakage": 0.003959563450141701
+      }
+    },
+    {
+      "steps": 64,
+      "flat": 19.956719326141616,
+      "nominal": {
+        "infidelity": 0.000770914167610548,
+        "leakage": 0.0014598875015661148
+      },
+      "positive_drift_time": 2432.7431579569516,
+      "exchange_area": 3.9503787632403253,
+      "serial_duration": 2485.824525820036,
+      "pulses": 2560,
+      "drift_error": {
+        "infidelity": 0.005116548950498512,
+        "leakage": 0.0071650258474610425
+      },
+      "exchange_error": {
+        "infidelity": 0.0007772947287520982,
+        "leakage": 0.001455424073451894
+      }
+    },
+    {
+      "steps": 128,
+      "flat": 19.872366175720035,
+      "nominal": {
+        "infidelity": 0.0005174293492640203,
+        "leakage": 0.000944527222891621
+      },
+      "positive_drift_time": 4845.486315913894,
+      "exchange_area": 3.950308878155367,
+      "serial_duration": 4898.398744525852,
+      "pulses": 5120,
+      "drift_error": {
+        "infidelity": 0.010486082207552871,
+        "leakage": 0.015835116546927826
+      },
+      "exchange_error": {
+        "infidelity": 0.0005230066917227827,
+        "leakage": 0.0009531401749980284
+      }
+    }
+  ],
+  "scope": "First-order phase-sorted positive-time drift schedule, signed independent exchange amplitude, ideal simultaneous holds and locals. Serial duration includes drift and exchange at max .3, excludes switching. Static calibration offsets only, no physical energy."
+}

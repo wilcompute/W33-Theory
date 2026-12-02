@@ -1,0 +1,354 @@
+{
+  "flip": {
+    "prime": 101,
+    "quadratic": [
+      [
+        26,
+        9,
+        3,
+        -1,
+        2,
+        0,
+        7,
+        -3,
+        1
+      ],
+      [
+        9,
+        10,
+        4,
+        10,
+        -9,
+        -4,
+        0,
+        5,
+        -5
+      ],
+      [
+        3,
+        4,
+        28,
+        0,
+        3,
+        -5,
+        -3,
+        1,
+        -2
+      ],
+      [
+        -1,
+        10,
+        0,
+        26,
+        0,
+        4,
+        5,
+        2,
+        -6
+      ],
+      [
+        2,
+        -9,
+        3,
+        0,
+        14,
+        -1,
+        7,
+        9,
+        5
+      ],
+      [
+        0,
+        -4,
+        -5,
+        4,
+        -1,
+        24,
+        4,
+        0,
+        2
+      ],
+      [
+        7,
+        0,
+        -3,
+        5,
+        7,
+        4,
+        12,
+        4,
+        -1
+      ],
+      [
+        -3,
+        5,
+        1,
+        2,
+        9,
+        0,
+        4,
+        22,
+        -6
+      ],
+      [
+        1,
+        -5,
+        -2,
+        -6,
+        5,
+        2,
+        -1,
+        -6,
+        10
+      ]
+    ],
+    "traceless_quadratic": [
+      [
+        34,
+        14,
+        5,
+        5,
+        6,
+        -2,
+        8,
+        3
+      ],
+      [
+        14,
+        10,
+        4,
+        10,
+        -4,
+        -4,
+        0,
+        5
+      ],
+      [
+        5,
+        4,
+        28,
+        0,
+        5,
+        -5,
+        -3,
+        1
+      ],
+      [
+        5,
+        10,
+        0,
+        26,
+        6,
+        4,
+        5,
+        2
+      ],
+      [
+        6,
+        -4,
+        5,
+        6,
+        14,
+        -3,
+        8,
+        15
+      ],
+      [
+        -2,
+        -4,
+        -5,
+        4,
+        -3,
+        24,
+        4,
+        0
+      ],
+      [
+        8,
+        0,
+        -3,
+        5,
+        8,
+        4,
+        12,
+        4
+      ],
+      [
+        3,
+        5,
+        1,
+        2,
+        15,
+        0,
+        4,
+        22
+      ]
+    ],
+    "determinant": -6579841092,
+    "charts": [
+      [
+        0,
+        0,
+        true
+      ],
+      [
+        0,
+        1,
+        true
+      ],
+      [
+        0,
+        2,
+        true
+      ],
+      [
+        1,
+        0,
+        true
+      ],
+      [
+        1,
+        1,
+        true
+      ],
+      [
+        1,
+        2,
+        true
+      ],
+      [
+        2,
+        0,
+        true
+      ],
+      [
+        2,
+        1,
+        true
+      ],
+      [
+        2,
+        2,
+        true
+      ]
+    ],
+    "scope": "Empty projective singular locus mod101 implies empty characteristic0 by properness over local DVR. Anisotropic quadratic for neutral A2 minimal orbit only; explicit flavor breaking, no full exceptional chiral vacuum."
+  },
+  "gravity": {
+    "BKM_eigenvalues": [
+      12.559166580950903,
+      19.767613112357836,
+      40.07543439898641,
+      53.77802621451723,
+      72.38137296004108,
+      99.41466468563353
+    ],
+    "DeWitt_eigenvalues": [
+      -0.5000000000000002,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "jacobi": [
+      {
+        "N": 8,
+        "jacobiator": -0.6714977347256208,
+        "scaled_N2": 42.97585502243973
+      },
+      {
+        "N": 16,
+        "jacobiator": 0.2671384082087015,
+        "scaled_N2": 68.38743250142758
+      },
+      {
+        "N": 32,
+        "jacobiator": 0.17966163109998057,
+        "scaled_N2": 183.9735102463801
+      },
+      {
+        "N": 64,
+        "jacobiator": 0.05441168148007547,
+        "scaled_N2": 222.87024734238912
+      },
+      {
+        "N": 128,
+        "jacobiator": 0.014240734155757107,
+        "scaled_N2": 233.32018840792443
+      }
+    ],
+    "scope": "No negative pullback Hessian at stationary reference state. Naive finite-difference vector-field bracket fails Jacobi, not a no-go for all discrete constraint algebras."
+  },
+  "topology": {
+    "rows": [
+      {
+        "m": -1,
+        "theta": 0,
+        "min_overlap": 0.9999999999999993,
+        "Chern_full": -1,
+        "Chern_coarse": -1
+      },
+      {
+        "m": -1,
+        "theta": 0.3,
+        "min_overlap": 0.9126678074548387,
+        "Chern_full": -1,
+        "Chern_coarse": -1
+      },
+      {
+        "m": -1,
+        "theta": 1.2,
+        "min_overlap": 0.1313031422293772,
+        "Chern_full": -1,
+        "Chern_coarse": -1
+      },
+      {
+        "m": -1,
+        "theta": 1.55,
+        "min_overlap": 0.0004324248633602655,
+        "Chern_full": -1,
+        "Chern_coarse": -1
+      },
+      {
+        "m": -1,
+        "one_orbital_min": 0,
+        "zero_samples": 1
+      },
+      {
+        "m": 3,
+        "theta": 0,
+        "min_overlap": 0.999999999999999,
+        "Chern_full": 1.5902773407317583e-16,
+        "Chern_coarse": 2.8713340874323413e-17
+      },
+      {
+        "m": 3,
+        "theta": 0.3,
+        "min_overlap": 0.912667807454838,
+        "Chern_full": -8.834874115176436e-18,
+        "Chern_coarse": -6.957463365701443e-17
+      },
+      {
+        "m": 3,
+        "theta": 1.2,
+        "min_overlap": 0.13130314222937714,
+        "Chern_full": -6.184411880623505e-17,
+        "Chern_coarse": 4.417437057588218e-18
+      },
+      {
+        "m": 3,
+        "theta": 1.55,
+        "min_overlap": 0.00043242486336026543,
+        "Chern_full": 3.202641866751458e-17,
+        "Chern_coarse": 8.834874115176436e-17
+      },
+      {
+        "m": 3,
+        "one_orbital_min": 0,
+        "zero_samples": 1
+      }
+    ],
+    "scope": "FHS discrete Chern for QWZ comparator. Global smooth injective compression preserves bundle; pointwise parameter-dependent reset/recovery can erase topology. Not a native interacting RG."
+  }
+}
