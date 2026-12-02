@@ -1,0 +1,77 @@
+{
+  "root_count": 240,
+  "E6_roots": 72,
+  "centralizer_SM_E8": {
+    "roots": 20,
+    "cartan": 5,
+    "dim": 25
+  },
+  "centralizer_SU5_E8": {
+    "roots": 20,
+    "cartan": 4,
+    "dim": 24
+  },
+  "centralizer_SM_E6": {
+    "roots": 2,
+    "cartan": 3,
+    "dim": 5
+  },
+  "centralizer_SU5_E6": {
+    "roots": 2,
+    "cartan": 2,
+    "dim": 4
+  },
+  "centralizer_A4_simple_roots_doubled": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      -2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      -2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      2,
+      0
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      1
+    ]
+  ],
+  "extra_center": [
+    -2,
+    -2,
+    -2,
+    3,
+    3,
+    0,
+    0,
+    0
+  ],
+  "scope": "Regular standard SU5 and SM embedding. Every nilpotent E8 element fixed by SM is fixed by SU5; any number of minimal orbit moment map VEVs cannot have exactly SM stabilizer. No assertion about other fields, nonstandard embedding or quantum order parameters."
+}

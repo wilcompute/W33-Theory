@@ -1,0 +1,223 @@
+{
+  "blocks": [
+    {
+      "lowest": -8,
+      "highest": -5,
+      "dimension": 4,
+      "raising_norm_squared": [
+        21,
+        24,
+        15,
+        0
+      ],
+      "positiveStar": true
+    },
+    {
+      "lowest": -4,
+      "highest": -1,
+      "dimension": 4,
+      "raising_norm_squared": [
+        -15,
+        -24,
+        -21,
+        0
+      ],
+      "positiveStar": false
+    },
+    {
+      "lowest": 0,
+      "highest": null,
+      "dimension": "infinite",
+      "raising_norm_squared": [
+        45,
+        120,
+        231,
+        384,
+        585,
+        840,
+        1155,
+        1536,
+        1989,
+        2520
+      ],
+      "positiveStar": true
+    }
+  ],
+  "finiteGram": [
+    1,
+    21,
+    504,
+    7560
+  ],
+  "finiteMatrices": {
+    "E": [
+      [
+        -8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -5
+      ]
+    ],
+    "X": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "Y": [
+      [
+        0,
+        21,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        24,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "genericMomentRank": 26,
+  "redundantKoszulRank": 52,
+  "rawKoszulRanks": [
+    [
+      0,
+      "1"
+    ],
+    [
+      1,
+      "52"
+    ],
+    [
+      2,
+      "1326"
+    ],
+    [
+      3,
+      "22100"
+    ],
+    [
+      26,
+      "495918532948104"
+    ],
+    [
+      52,
+      "1"
+    ]
+  ],
+  "F4InvariantExteriorDegrees": [
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      15,
+      1
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      23,
+      1
+    ],
+    [
+      26,
+      2
+    ],
+    [
+      29,
+      1
+    ],
+    [
+      34,
+      1
+    ],
+    [
+      37,
+      1
+    ],
+    [
+      38,
+      1
+    ],
+    [
+      41,
+      1
+    ],
+    [
+      49,
+      1
+    ],
+    [
+      52,
+      1
+    ]
+  ],
+  "scope": "Positive-star simple weight ladders of radial GWA only; does not extend to full residual sl3. Generic invertible Jordan chart classical Koszul homology ranks, not full derived quantum BRST."
+}

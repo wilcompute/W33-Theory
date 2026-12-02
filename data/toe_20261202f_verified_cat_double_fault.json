@@ -1,0 +1,185 @@
+{
+  "single": {
+    "nfault": 1,
+    "N": 3000,
+    "failures": 0,
+    "rejections": 1519,
+    "defers": 125,
+    "byPair": {
+      "cat_read": {
+        "n": 419,
+        "bad": 0
+      },
+      "verify_SUM": {
+        "n": 724,
+        "bad": 0
+      },
+      "cat_prep": {
+        "n": 336,
+        "bad": 0
+      },
+      "cat_init": {
+        "n": 427,
+        "bad": 0
+      },
+      "verify_init": {
+        "n": 304,
+        "bad": 0
+      },
+      "verify_read": {
+        "n": 340,
+        "bad": 0
+      },
+      "extract": {
+        "n": 450,
+        "bad": 0
+      }
+    }
+  },
+  "pair": {
+    "nfault": 2,
+    "N": 30000,
+    "failures": 327,
+    "rejections": 22855,
+    "defers": 3958,
+    "byPair": {
+      "verify_SUM+verify_SUM": {
+        "n": 1509,
+        "bad": 18
+      },
+      "cat_read+verify_read": {
+        "n": 1024,
+        "bad": 0
+      },
+      "cat_init+verify_SUM": {
+        "n": 2048,
+        "bad": 1
+      },
+      "cat_prep+extract": {
+        "n": 956,
+        "bad": 0
+      },
+      "extract+verify_read": {
+        "n": 957,
+        "bad": 0
+      },
+      "cat_init+cat_read": {
+        "n": 1307,
+        "bad": 0
+      },
+      "cat_prep+verify_init": {
+        "n": 773,
+        "bad": 0
+      },
+      "cat_read+extract": {
+        "n": 1353,
+        "bad": 4
+      },
+      "cat_init+verify_read": {
+        "n": 938,
+        "bad": 0
+      },
+      "cat_init+extract": {
+        "n": 1314,
+        "bad": 3
+      },
+      "cat_init+cat_init": {
+        "n": 639,
+        "bad": 0
+      },
+      "extract+extract": {
+        "n": 618,
+        "bad": 195
+      },
+      "cat_prep+cat_read": {
+        "n": 1051,
+        "bad": 0
+      },
+      "cat_read+verify_SUM": {
+        "n": 2019,
+        "bad": 1
+      },
+      "cat_read+verify_init": {
+        "n": 916,
+        "bad": 0
+      },
+      "cat_init+cat_prep": {
+        "n": 1011,
+        "bad": 0
+      },
+      "verify_SUM+verify_read": {
+        "n": 1516,
+        "bad": 0
+      },
+      "extract+verify_init": {
+        "n": 983,
+        "bad": 0
+      },
+      "cat_init+verify_init": {
+        "n": 1013,
+        "bad": 0
+      },
+      "verify_SUM+verify_init": {
+        "n": 1479,
+        "bad": 0
+      },
+      "cat_prep+verify_SUM": {
+        "n": 1372,
+        "bad": 0
+      },
+      "cat_prep+cat_prep": {
+        "n": 375,
+        "bad": 0
+      },
+      "cat_prep+verify_read": {
+        "n": 719,
+        "bad": 0
+      },
+      "verify_init+verify_read": {
+        "n": 755,
+        "bad": 0
+      },
+      "extract+verify_SUM": {
+        "n": 1966,
+        "bad": 105
+      },
+      "verify_init+verify_init": {
+        "n": 380,
+        "bad": 0
+      },
+      "cat_read+cat_read": {
+        "n": 662,
+        "bad": 0
+      },
+      "verify_read+verify_read": {
+        "n": 347,
+        "bad": 0
+      }
+    }
+  },
+  "location_count": 486,
+  "decoder_size": 729,
+  "schedule": [
+    {
+      "weights": [
+        4,
+        5,
+        4
+      ],
+      "maxDataDegree": 3,
+      "serialEntanglers": 43,
+      "parallelDepth": 8
+    },
+    {
+      "weights": [
+        4,
+        3,
+        4
+      ],
+      "maxDataDegree": 2,
+      "serialEntanglers": 35,
+      "parallelDepth": 6
+    }
+  ],
+  "scope": "Seeded uniform distinct first-attempt circuit location samples, uniform nonidentity Pauli per location; ideal restart, clean input, perfect final full syndrome minimum-weight decoder. Two-fault Monte Carlo not exhaustive or physical error rate. Parallel depth assumes independent ancilla legs, balanced fanout, all-to-all hardware, sequential X and Z phases."
+}
