@@ -1,0 +1,64 @@
+[
+  {
+    "t": 1,
+    "epsilon": 0.03125,
+    "faceTorsionChecks": 20,
+    "maxTorsion": 4.30465891542336e-16,
+    "maxAll14LengthError": 6.661338147750939e-16,
+    "sharedHolonomyFrobenius": 2,
+    "uniformChartShiftRawEdgeStrain": -2
+  },
+  {
+    "t": 0.5,
+    "epsilon": 0.03125,
+    "faceTorsionChecks": 20,
+    "maxTorsion": 3.3306690738754696e-16,
+    "maxAll14LengthError": 8.881784197001252e-16,
+    "sharedHolonomyFrobenius": 1.2649110640673518,
+    "uniformChartShiftRawEdgeStrain": -1.6
+  },
+  {
+    "t": 0.1,
+    "epsilon": 0.03125,
+    "faceTorsionChecks": 20,
+    "maxTorsion": 6.661338147750939e-16,
+    "maxAll14LengthError": 3.3306690738754696e-16,
+    "sharedHolonomyFrobenius": 0.28143901789211667,
+    "uniformChartShiftRawEdgeStrain": -0.39603960396039606
+  },
+  {
+    "t": 0.01,
+    "epsilon": 0.03125,
+    "faceTorsionChecks": 20,
+    "maxTorsion": 2.415216066021831e-16,
+    "maxAll14LengthError": 6.661338147750939e-16,
+    "sharedHolonomyFrobenius": 0.02828285713995671,
+    "uniformChartShiftRawEdgeStrain": -0.039996000399960006
+  }
+]
+[
+  {
+    "t": 1,
+    "delta": 0.0001,
+    "estimate": -1.9999999950059968,
+    "exact": -2
+  },
+  {
+    "t": 0.5,
+    "delta": 0.0001,
+    "estimate": -0.6399999984062886,
+    "exact": -0.64
+  },
+  {
+    "t": 0.1,
+    "delta": 0.0001,
+    "estimate": -0.00784236837743991,
+    "exact": -0.007842368395255369
+  },
+  {
+    "t": 0.01,
+    "delta": 0.0001,
+    "estimate": -0.00000799840040200775,
+    "exact": -0.000007998400239968006
+  }
+]
