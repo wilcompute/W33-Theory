@@ -1,0 +1,3 @@
+"use strict";
+const calc=function calc(data){const fact=n=>{let a=1;for(let j=2;j<=n;j++)a*=j;return a};return data.rows.map(x=>{let p=x.noise_mean.twirl_error,e=x.noise_mean.average_leakage,good=Math.exp(3*Math.log1p(-p)),er=-Math.expm1(3*Math.log1p(-e)),u=Math.max(0,1-er-good),fail=0;for(let i=0;i<=7;i++)for(let j=0;j<=7-i;j++)if(2*i+j>=3)fail+=fact(7)/fact(i)/fact(j)/fact(7-i-j)*u**i*er**j*good**(7-i-j);return {switch_time:x.switch_time,estimated_primitive_bad:p,estimated_primitive_erasure:e,pair_good:good,pair_unknown:u,pair_erasure:er,conditional_ideal_CSS_tail:fail}})};
+console.log(JSON.stringify(calc(require("../data/toe_20261202b_exchange_finite_switch.json")),null,2));
