@@ -1,0 +1,87 @@
+{
+  "d": 0.4206644928875338,
+  "exactHolonomy": [
+    "979711921/1073283121",
+    "-438293520/1073283121"
+  ],
+  "b": [
+    0.1689856445622797,
+    0.2201110581227258
+  ],
+  "rigidNorm": 0.41756967125545646,
+  "reference": {
+    "bulk": 0.2103322464437669,
+    "boundary": 20.5053624523943,
+    "total": 20.715694698838067,
+    "hingeArea": 0.5,
+    "hingeError": 0,
+    "maxNewFlatDeficit": 0,
+    "maxSharedLengthMismatch": 0
+  },
+  "refinements": [
+    {
+      "bulk": 0.2103322464437669,
+      "boundary": 20.505362452394298,
+      "total": 20.715694698838064,
+      "hingeArea": 0.5,
+      "hingeError": 0,
+      "maxNewFlatDeficit": 0,
+      "maxSharedLengthMismatch": 2.220446049250313e-16
+    },
+    {
+      "bulk": 0.21033224644376694,
+      "boundary": 20.505362452394298,
+      "total": 20.715694698838064,
+      "hingeArea": 0.5,
+      "hingeError": 0,
+      "maxNewFlatDeficit": 0,
+      "maxSharedLengthMismatch": 2.220446049250313e-16
+    },
+    {
+      "bulk": 0.21033224644376688,
+      "boundary": 20.505362452394298,
+      "total": 20.715694698838064,
+      "hingeArea": 0.5,
+      "hingeError": 0,
+      "maxNewFlatDeficit": 0,
+      "maxSharedLengthMismatch": 2.220446049250313e-16
+    }
+  ],
+  "externalMoved": {
+    "bulk": 0.2103322464437669,
+    "boundary": 20.88277919706731,
+    "total": 21.093111443511077,
+    "hingeArea": 0.5,
+    "hingeError": 0,
+    "maxNewFlatDeficit": 0,
+    "maxSharedLengthMismatch": 4.440892098500626e-16
+  }
+}
+{
+  "reggeOffShellInternalDerivative": 1.297048853069896,
+  "centralDifference": [
+    {
+      "u2": 0.001,
+      "dSdU": 1.2967293348662423
+    },
+    {
+      "u2": 0.0001,
+      "dSdU": 1.297045658059659
+    },
+    {
+      "u2": 0.00001,
+      "dSdU": 1.297048820880775
+    }
+  ]
+}
+{
+  "mixedWardSlope": [
+    -1.787838410649556,
+    -0.3272014659216893
+  ],
+  "mixedExact": [
+    -1.7878240947720188,
+    -0.32718349446808187
+  ],
+  "step": 0.0001
+}
