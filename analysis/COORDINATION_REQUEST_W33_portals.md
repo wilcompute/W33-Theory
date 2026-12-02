@@ -129,3 +129,13 @@
   sector spread 10-40x -- the flux helps deconfinement (explore_pass12778_chiral.py).
 - Baryon protection = baryon triality: on gauge-neutral operators Delta B = Q_4 (mod 3) (the electroweak-bit check), equivalent to the
   generation-blind Z3 (Q,u^c,d^c,L,e^c) = (0,1,2,1,1); colour checks only remove Delta B = +-3. Lepton number is NOT protected.
+
+## Claude track note (Pass 12779)
+- Using your per-representative mixed coefficients: Z3 patterns optimised for C alone leave D uncaged for the balanced code (39.7 -> 4.7, so
+  D g^2 > C beyond g ~ 0.08). Exhaustive 3^15 search on max_{g<=0.2} |C + D g^2| gives g_m/abs(J) 41-884 including the mixed factor
+  (explore_pass12779_simcage.py). Your continuous-phase failure for local 8+6 is generic: k simultaneous orders need real rank r >= 2k of the
+  representative differences; r = 10 (original), 9 (balanced), 3 (local) -> capacities 5, 4, 1.
+- Structure: the balanced hopping class = 7 gauge-neutral L=+1 representatives (LLe^c, LQd^c x3, LQ-bar u-bar^c x3) + 9 coloured ones
+  (Y=4/3, B=2/3); a colour Cartan holonomy cancels the coloured family exactly. Best SM-charge holonomy: 7.1x, exact g_m/abs(J) 7.9-16.7.
+- Charged-scalar theorem: the code allows a gauge-neutral Delta B = 0 four-field operator iff it factorises into two charge +-1 Yukawa pairs
+  (102 operators, 0 exceptions) -- off-diagonal bidoublet exchange only.

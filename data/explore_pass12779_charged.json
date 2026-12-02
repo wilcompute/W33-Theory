@@ -1,0 +1,132 @@
+{
+ "rows": [
+  {
+   "type": "L L d^c ~u^c",
+   "allowed": false,
+   "channel": "no Yukawa factorisation",
+   "count": 3
+  },
+  {
+   "type": "L Q e^c u^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 3
+  },
+  {
+   "type": "L Q e^c u^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 3
+  },
+  {
+   "type": "L Q ~L ~Q",
+   "allowed": false,
+   "channel": "no Yukawa factorisation",
+   "count": 6
+  },
+  {
+   "type": "L e^c ~Q ~d^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 3
+  },
+  {
+   "type": "L e^c ~Q ~d^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 3
+  },
+  {
+   "type": "Q Q d^c u^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 6
+  },
+  {
+   "type": "Q Q d^c u^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 9
+  },
+  {
+   "type": "Q Q ~Q ~Q",
+   "allowed": false,
+   "channel": "no Yukawa factorisation",
+   "count": 6
+  },
+  {
+   "type": "Q d^c ~L ~e^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 3
+  },
+  {
+   "type": "Q d^c ~L ~e^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 3
+  },
+  {
+   "type": "Q d^c ~Q ~d^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 6
+  },
+  {
+   "type": "Q d^c ~Q ~d^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 6
+  },
+  {
+   "type": "Q u^c ~Q ~u^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 6
+  },
+  {
+   "type": "Q u^c ~Q ~u^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 6
+  },
+  {
+   "type": "d^c u^c ~d^c ~u^c",
+   "allowed": false,
+   "channel": "no Yukawa factorisation",
+   "count": 6
+  },
+  {
+   "type": "u^c ~L ~L ~d^c",
+   "allowed": false,
+   "channel": "no Yukawa factorisation",
+   "count": 3
+  },
+  {
+   "type": "~L ~Q ~e^c ~u^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 3
+  },
+  {
+   "type": "~L ~Q ~e^c ~u^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 3
+  },
+  {
+   "type": "~Q ~Q ~d^c ~u^c",
+   "allowed": false,
+   "channel": "neutral-only",
+   "count": 6
+  },
+  {
+   "type": "~Q ~Q ~d^c ~u^c",
+   "allowed": true,
+   "channel": "charged",
+   "count": 9
+  }
+ ],
+ "total": 102,
+ "violations": 0
+}

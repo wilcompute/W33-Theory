@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12778)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12779)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -276,3 +276,8 @@
 | Baryon triality (12778) | Delta B = Q_4 (mod 3) on all gauge-neutral operators = generation-blind Z3 (0,1,2,1,1): baryon triality; colour checks only remove Delta B = +-3; lepton number NOT protected; Z3-SU(2)^2 anomaly cancels only for N_gen = 0 mod 3 (matches Garcia-Etxebarria-Montero) |
 | 8+6 end to end (12778) | exact couplings -> 3x4 torus: topological degeneracy for g/Delta <= 0.20, lost by 0.25 (edge 0.227); other track's mixed term only raises g_m/J |
 | Potts order (12778) | 3D 3-state Potts class: weakly first order with xi ~ 10 (literature) >> our L <= 5, W = 3; finite-size softening is expected |
+| Simultaneous caging (12779) | exhaustive 3^15 Z3 search on |C + D g^2| (D = other track's mixed term): balanced 15-qutrit g_m/abs(J) 41-884 incl. mixed term (C-only pattern collapses to 2.3-7.6 at g >= 0.2); caging capacity floor(r/2): original 5, balanced 4, local 1 -- large hopping classes are a resource |
+| Hopping = RPV operators (12779) | balanced-code hopping class = 7 gauge-neutral L=+1 operators (LLe^c, LQd^c, LQ-bar u-bar^c: the triality-allowed set) + 9 coloured Y=4/3, B=2/3 partners; colour flux cancels the coloured family exactly (1+omega+omega^2 = 0): SM colour holonomy alone gives 4x, best SM holonomy 7.1x -> exact g_m/abs(J) 7.9-16.7 (deconfined) |
+| Charged-scalar theorem (12779) | all 102 gauge-neutral Delta B = 0 four-field operators: code-allowed iff factorisable into two charge +-1 Yukawa pairs (charged-scalar / off-diagonal bidoublet exchange); vector currents and neutral-scalar components forbidden; weight-3 RPV-type operators only with nu^c (munuSSM-like) |
+| Protocol via h (12779) | t_ab ~ h^4.5 to h = 0.4 then multiplet breakdown (241 partners at h = 0.5): best gain 2.7x -- no microscopic tuning reaches 10^3 |
+| Potts order (12779) | Q = 3 is 0.4-0.8 above Q_c(3D) = 2.2-2.62: walking / complex-CFT pseudocriticality; fuzzy-sphere study (PRB 112, 024436) concludes discontinuous |

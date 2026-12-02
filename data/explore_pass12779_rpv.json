@@ -1,0 +1,96 @@
+{
+ "weight 3 holomorphic": [
+  {
+   "content": "~L ~Q ~d^c",
+   "dL15": -1,
+   "nN": 1,
+   "count": 3
+  },
+  {
+   "content": "L Q d^c",
+   "dL15": 1,
+   "nN": 2,
+   "count": 3
+  },
+  {
+   "content": "~L^2 ~e^c",
+   "dL15": -1,
+   "nN": 1,
+   "count": 1
+  },
+  {
+   "content": "L^2 e^c",
+   "dL15": 1,
+   "nN": 2,
+   "count": 1
+  }
+ ],
+ "weight 3 mixed": [
+  {
+   "content": "L ~Q ~u^c",
+   "dL15": 1,
+   "nN": 2,
+   "count": 3
+  },
+  {
+   "content": "Q u^c ~L",
+   "dL15": -1,
+   "nN": 1,
+   "count": 3
+  }
+ ],
+ "weight 4 holomorphic": [
+  {
+   "content": "~Q^2 ~d^c ~u^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 9
+  },
+  {
+   "content": "Q^2 d^c u^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 9
+  },
+  {
+   "content": "~L ~Q ~e^c ~u^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 3
+  },
+  {
+   "content": "L Q e^c u^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 3
+  }
+ ],
+ "weight 4 mixed": [
+  {
+   "content": "Q d^c ~Q ~d^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 6
+  },
+  {
+   "content": "Q u^c ~Q ~u^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 6
+  },
+  {
+   "content": "Q d^c ~L ~e^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 3
+  },
+  {
+   "content": "L e^c ~Q ~d^c",
+   "dL15": 0,
+   "nN": 0,
+   "count": 3
+  }
+ ],
+ "all_weight3_holomorphic_need_N": true,
+ "QQQL_allowed": false
+}

@@ -1,0 +1,72 @@
+{
+ "centre only (3B)": {
+  "C": 2.699308682072339,
+  "suppression": 1.5158202149468036,
+  "leading_R": 1.4818609025956535,
+  "holonomy": {
+   "3B": 1
+  }
+ },
+ "colour Cartans only": {
+  "C": 1.0291666666666663,
+  "suppression": 3.975708502024292,
+  "leading_R": 3.8866396761133615,
+  "holonomy": {
+   "colour0": 1,
+   "colour1": 2
+  }
+ },
+ "colour + centre": {
+  "C": 1.0291666666666663,
+  "suppression": 3.975708502024292,
+  "leading_R": 3.8866396761133615,
+  "holonomy": {
+   "colour0": 1,
+   "3B": 1
+  }
+ },
+ "electroweak only (6Y, 2T3)": {
+  "C": 2.699308682072339,
+  "suppression": 1.5158202149468036,
+  "leading_R": 1.4818609025956535,
+  "holonomy": {
+   "6Y": 1
+  }
+ },
+ "lepton only": {
+  "C": 2.6993086820723398,
+  "suppression": 1.5158202149468032,
+  "leading_R": 1.481860902595653,
+  "holonomy": {
+   "L": 1
+  }
+ },
+ "B + L only": {
+  "C": 2.699308682072339,
+  "suppression": 1.5158202149468036,
+  "leading_R": 1.4818609025956535,
+  "holonomy": {
+   "3B": 1
+  }
+ },
+ "colour + centre + L": {
+  "C": 1.0291666666666663,
+  "suppression": 3.975708502024292,
+  "leading_R": 3.8866396761133615,
+  "holonomy": {
+   "colour0": 1,
+   "3B": 1
+  }
+ },
+ "all": {
+  "C": 0.5748339132112658,
+  "suppression": 7.1179980384401516,
+  "leading_R": 6.958531687273469,
+  "holonomy": {
+   "colour0": 2,
+   "3B": 1,
+   "L": 2,
+   "1": 2
+  }
+ }
+}
