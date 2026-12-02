@@ -1,0 +1,469 @@
+{
+  "invariant_dimension": 32,
+  "invariance_residual": 6.487558476519958e-15,
+  "rows": [
+    {
+      "g": 0.05,
+      "ramp": 10,
+      "flat": 830.3646984238059,
+      "time": 1700.7293968476117,
+      "nominal": {
+        "infidelity": 0.0000027446112265128164,
+        "leakage": 0.000005975117064571656,
+        "phase_error": 4.440892098500626e-16
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.000004339428301469717,
+            0.000004273152027556293
+          ],
+          "quadratic_coefficient": 1.5616789380001883
+        },
+        "differential": {
+          "values": [
+            0.000002829374191160028,
+            0.000002677075485846281
+          ],
+          "quadratic_coefficient": 0.008613611990337944
+        }
+      },
+      "phase_fit": 1.9661625170569865e-12
+    },
+    {
+      "g": 0.05,
+      "ramp": 20,
+      "flat": 822.8971176513103,
+      "time": 1725.7942353026206,
+      "nominal": {
+        "infidelity": 4.624126326291389e-8,
+        "leakage": 6.926120010852799e-8,
+        "phase_error": 4.04121180963557e-14
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.0000016091200826240382,
+            0.000001609875405983452
+          ],
+          "quadratic_coefficient": 1.5632564810408311
+        },
+        "differential": {
+          "values": [
+            5.338160569134942e-8,
+            5.6599340436669365e-8
+          ],
+          "quadratic_coefficient": 0.008749209801095503
+        }
+      },
+      "phase_fit": 1.94761254393744e-12
+    },
+    {
+      "g": 0.05,
+      "ramp": 30,
+      "flat": 815.4071367521749,
+      "time": 1750.8142735043498,
+      "nominal": {
+        "infidelity": 2.1793030713368466e-9,
+        "leakage": 2.9305063931062132e-9,
+        "phase_error": 1.3322676295501878e-15
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.0000015636690265941056,
+            0.000001567219179654522
+          ],
+          "quadratic_coefficient": 1.563264800052977
+        },
+        "differential": {
+          "values": [
+            1.0680681006292048e-8,
+            1.107312408432648e-8
+          ],
+          "quadratic_coefficient": 0.008697599473972417
+        }
+      },
+      "phase_fit": 1.930465005552318e-12
+    },
+    {
+      "g": 0.1,
+      "ramp": 10,
+      "flat": 202.05487464872382,
+      "time": 444.10974929744765,
+      "nominal": {
+        "infidelity": 0.000008891037597269502,
+        "leakage": 0.000018631959237458414,
+        "phase_error": 4.440892098500626e-16
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.00001042447997467999,
+            0.000010504668311539511
+          ],
+          "quadratic_coefficient": 1.5735365458402484
+        },
+        "differential": {
+          "values": [
+            0.00000900645728107996,
+            0.000008847426552271997
+          ],
+          "quadratic_coefficient": 0.03590431940647676
+        }
+      },
+      "phase_fit": 2.1434356483584823e-13
+    },
+    {
+      "g": 0.1,
+      "ramp": 20,
+      "flat": 194.58670269076225,
+      "time": 469.1734053815245,
+      "nominal": {
+        "infidelity": 2.737122876128595e-7,
+        "leakage": 5.317767656763285e-7,
+        "phase_error": 2.0161650127192843e-13
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.00000184430201499719,
+            0.0000018502780841922473
+          ],
+          "quadratic_coefficient": 1.5735777619818592
+        },
+        "differential": {
+          "values": [
+            3.16800308652887e-7,
+            2.986688513173519e-7
+          ],
+          "quadratic_coefficient": 0.034022292372259955
+        }
+      },
+      "phase_fit": 2.062618477081753e-13
+    },
+    {
+      "g": 0.1,
+      "ramp": 30,
+      "flat": 187.09545727593442,
+      "time": 494.19091455186884,
+      "nominal": {
+        "infidelity": 1.0004491768356161e-7,
+        "leakage": 1.9568860952393444e-7,
+        "phase_error": 7.682743330406083e-14
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.0000016724874116746946,
+            0.0000016744128970014316
+          ],
+          "quadratic_coefficient": 1.5734052366545015
+        },
+        "differential": {
+          "values": [
+            1.3748269955815573e-7,
+            1.293206388641721e-7
+          ],
+          "quadratic_coefficient": 0.03335675152760231
+        }
+      },
+      "phase_fit": 1.9786167864865176e-13
+    },
+    {
+      "g": 0.15,
+      "ramp": 10,
+      "flat": 85.71618253131648,
+      "time": 211.43236506263295,
+      "nominal": {
+        "infidelity": 0.000021696646314905976,
+        "leakage": 0.000039341250365402314,
+        "phase_error": 0
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.000023439639423972203,
+            0.000023133831280941486
+          ],
+          "quadratic_coefficient": 1.590089037550868
+        },
+        "differential": {
+          "values": [
+            0.000021688431442457023,
+            0.00002185949579969204
+          ],
+          "quadratic_coefficient": 0.07731730616855614
+        }
+      },
+      "phase_fit": 7.36457261205193e-14
+    },
+    {
+      "g": 0.15,
+      "ramp": 20,
+      "flat": 78.24397001983851,
+      "time": 236.48794003967703,
+      "nominal": {
+        "infidelity": 6.814071552563306e-7,
+        "leakage": 7.865110307805048e-7,
+        "phase_error": 4.440892098500626e-16
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.000002263516661105136,
+            0.00000227762399274134
+          ],
+          "quadratic_coefficient": 1.5891631716669075
+        },
+        "differential": {
+          "values": [
+            7.341729220122772e-7,
+            7.739940542927926e-7
+          ],
+          "quadratic_coefficient": 0.07267633289620434
+        }
+      },
+      "phase_fit": 6.76690724166272e-14
+    },
+    {
+      "g": 0.15,
+      "ramp": 30,
+      "flat": 70.7499520079185,
+      "time": 261.499904015837,
+      "nominal": {
+        "infidelity": 8.262584194618228e-8,
+        "leakage": 1.2638401867687953e-7,
+        "phase_error": 3.552713678800501e-14
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.0000016693784352650454,
+            0.000001672764506466251
+          ],
+          "quadratic_coefficient": 1.588445628919466
+        },
+        "differential": {
+          "values": [
+            1.521616869171183e-7,
+            1.5383377971467382e-7
+          ],
+          "quadratic_coefficient": 0.07037189136971378
+        }
+      },
+      "phase_fit": 6.012267719033813e-14
+    },
+    {
+      "g": 0.2,
+      "ramp": 10,
+      "flat": 45.00992853677126,
+      "time": 130.01985707354254,
+      "nominal": {
+        "infidelity": 0.00005146941358447066,
+        "leakage": 0.00007375816117319444,
+        "phase_error": 4.440892098500626e-16
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.00005280990460920787,
+            0.000053349435320426686
+          ],
+          "quadratic_coefficient": 1.6102563803466197
+        },
+        "differential": {
+          "values": [
+            0.00005169038195096398,
+            0.000051507399284500544
+          ],
+          "quadratic_coefficient": 0.12947703326160465
+        }
+      },
+      "phase_fit": 1.4095616267742668e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 20,
+      "flat": 37.534662699185226,
+      "time": 155.06932539837044,
+      "nominal": {
+        "infidelity": 0.0000027109534880276343,
+        "leakage": 0.000004251149725909009,
+        "phase_error": 8.819611707622244e-13
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.00000430369267456765,
+            0.0000043332709792620605
+          ],
+          "quadratic_coefficient": 1.6075283388872208
+        },
+        "differential": {
+          "values": [
+            0.0000028189857573801547,
+            0.0000028432260339439352
+          ],
+          "quadratic_coefficient": 0.12015240763441071
+        }
+      },
+      "phase_fit": 8.818190622262545e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 30,
+      "flat": 30.035800299167636,
+      "time": 180.07160059833527,
+      "nominal": {
+        "infidelity": 3.771989658396535e-7,
+        "leakage": 0.0000010338060887349343,
+        "phase_error": 3.9879211044535623e-13
+      },
+      "noises": {
+        "common": {
+          "values": [
+            0.0000019798633273948596,
+            0.000001985513473634626
+          ],
+          "quadratic_coefficient": 1.6054894346750892
+        },
+        "differential": {
+          "values": [
+            4.878258302865035e-7,
+            4.947547030953459e-7
+          ],
+          "quadratic_coefficient": 0.11409130085127117
+        }
+      },
+      "phase_fit": 3.9882771511775504e-13
+    }
+  ],
+  "fastest_low_leakage": {
+    "g": 0.2,
+    "ramp": 20,
+    "flat": 37.534662699185226,
+    "time": 155.06932539837044,
+    "nominal": {
+      "infidelity": 0.0000027109534880276343,
+      "leakage": 0.000004251149725909009,
+      "phase_error": 8.819611707622244e-13
+    },
+    "noises": {
+      "common": {
+        "values": [
+          0.00000430369267456765,
+          0.0000043332709792620605
+        ],
+        "quadratic_coefficient": 1.6075283388872208
+      },
+      "differential": {
+        "values": [
+          0.0000028189857573801547,
+          0.0000028432260339439352
+        ],
+        "quadratic_coefficient": 0.12015240763441071
+      }
+    },
+    "phase_fit": 8.818190622262545e-13
+  },
+  "scores": [
+    {
+      "sigma_common": 0,
+      "sigma_differential": 0,
+      "time_penalty": 0,
+      "g": 0.05,
+      "ramp": 30,
+      "objective": 2.1793030713368466e-9
+    },
+    {
+      "sigma_common": 0,
+      "sigma_differential": 0,
+      "time_penalty": 1e-8,
+      "g": 0.2,
+      "ramp": 30,
+      "objective": 0.000002177914971823006
+    },
+    {
+      "sigma_common": 0,
+      "sigma_differential": 0,
+      "time_penalty": 0.000001,
+      "g": 0.2,
+      "ramp": 20,
+      "objective": 0.00015778027888639808
+    },
+    {
+      "sigma_common": 0.001,
+      "sigma_differential": 0.001,
+      "time_penalty": 0,
+      "g": 0.05,
+      "ramp": 30,
+      "objective": 0.0000015741417025982862
+    },
+    {
+      "sigma_common": 0.001,
+      "sigma_differential": 0.001,
+      "time_penalty": 1e-8,
+      "g": 0.2,
+      "ramp": 30,
+      "objective": 0.0000038974957073493665
+    },
+    {
+      "sigma_common": 0.001,
+      "sigma_differential": 0.001,
+      "time_penalty": 0.000001,
+      "g": 0.2,
+      "ramp": 20,
+      "objective": 0.0001595079596329197
+    },
+    {
+      "sigma_common": 0.003,
+      "sigma_differential": 0.0003,
+      "time_penalty": 0,
+      "g": 0.05,
+      "ramp": 30,
+      "objective": 0.000014072345287500787
+    },
+    {
+      "sigma_common": 0.003,
+      "sigma_differential": 0.0003,
+      "time_penalty": 1e-8,
+      "g": 0.2,
+      "ramp": 30,
+      "objective": 0.000016637588100975423
+    },
+    {
+      "sigma_common": 0.003,
+      "sigma_differential": 0.0003,
+      "time_penalty": 0.000001,
+      "g": 0.2,
+      "ramp": 20,
+      "objective": 0.00017225884765307016
+    },
+    {
+      "sigma_common": 0.0003,
+      "sigma_differential": 0.003,
+      "time_penalty": 0,
+      "g": 0.05,
+      "ramp": 30,
+      "objective": 2.211515303418565e-7
+    },
+    {
+      "sigma_common": 0.0003,
+      "sigma_differential": 0.003,
+      "time_penalty": 1e-8,
+      "g": 0.2,
+      "ramp": 30,
+      "objective": 0.0000033492307286052048
+    },
+    {
+      "sigma_common": 0.0003,
+      "sigma_differential": 0.003,
+      "time_penalty": 0.000001,
+      "g": 0.2,
+      "ramp": 20,
+      "objective": 0.00015900632810560763
+    }
+  ],
+  "scope": "Physical entangling primitive in 32D invariant space of 462D; smooth ramps and calibrated hold, ideal local diagonal corrections. Small static fractional common/differential amplitude curvature, not independent pulse jitter, CSS recovery or hardware energy."
+}

@@ -1,0 +1,159 @@
+{
+  "period": 4,
+  "dimension": 384,
+  "rows": [
+    {
+      "eta": 0,
+      "zero_modes": 12,
+      "min_positive": 4,
+      "max": 16,
+      "zero_wavevectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "eta": 0.1,
+      "zero_modes": 3,
+      "min_positive": 0.40000000000000036,
+      "max": 17.6,
+      "zero_wavevectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "eta": 1,
+      "zero_modes": 3,
+      "min_positive": 4,
+      "max": 32,
+      "zero_wavevectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "uniform_metric_shear_hessian": 16,
+  "uniform_rotation_hessian": 0,
+  "scope": "Constructed orthogonality-complement frame stiffness, not information-derived gravity; metric Gram change is symmetric part, gapped at zero momentum. Rotations and subsystem flat bands are not helicity two."
+}
