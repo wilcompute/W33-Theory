@@ -1,0 +1,147 @@
+{
+  "cases": 144,
+  "component_lookups": 2448,
+  "source_weight_count": 17,
+  "topology_profiles": {
+    "0,0,1": 12,
+    "0,0,-1": 12,
+    "0,-1,1": 12,
+    "0,1,-1": 12,
+    "-1,0,1": 24,
+    "1,0,-1": 24,
+    "-1,-1,1": 24,
+    "1,1,-1": 24
+  },
+  "min_cached_schur_gap": 4.5751233386422,
+  "min_cached_interior_gap": 1.6515353956594367,
+  "max_cached_plaquette_error": 5.978733960281817e-16,
+  "samples": [
+    {
+      "first": [
+        0,
+        0
+      ],
+      "second": [
+        0,
+        0
+      ],
+      "n3": 0,
+      "n2": 0,
+      "k": 1,
+      "index": {
+        "Q": 3,
+        "uc": 2,
+        "dc": 1,
+        "L": 1,
+        "ec": 1,
+        "nc": 0
+      }
+    },
+    {
+      "first": [
+        0,
+        0
+      ],
+      "second": [
+        0,
+        1
+      ],
+      "n3": 0,
+      "n2": -1,
+      "k": 1,
+      "index": {
+        "Q": 0,
+        "uc": 2,
+        "dc": 1,
+        "L": 0,
+        "ec": 1,
+        "nc": 0
+      }
+    },
+    {
+      "first": [
+        0,
+        0
+      ],
+      "second": [
+        1,
+        0
+      ],
+      "n3": -1,
+      "n2": 0,
+      "k": 1,
+      "index": {
+        "Q": 1,
+        "uc": 1,
+        "dc": 0,
+        "L": 1,
+        "ec": 1,
+        "nc": 0
+      }
+    },
+    {
+      "first": [
+        0,
+        0
+      ],
+      "second": [
+        1,
+        1
+      ],
+      "n3": -1,
+      "n2": -1,
+      "k": 1,
+      "index": {
+        "Q": -2,
+        "uc": 1,
+        "dc": 0,
+        "L": 0,
+        "ec": 1,
+        "nc": 0
+      }
+    },
+    {
+      "first": [
+        0,
+        0
+      ],
+      "second": [
+        2,
+        0
+      ],
+      "n3": -1,
+      "n2": 0,
+      "k": 1,
+      "index": {
+        "Q": 1,
+        "uc": 1,
+        "dc": 0,
+        "L": 1,
+        "ec": 1,
+        "nc": 0
+      }
+    },
+    {
+      "first": [
+        0,
+        0
+      ],
+      "second": [
+        2,
+        1
+      ],
+      "n3": -1,
+      "n2": -1,
+      "k": 1,
+      "index": {
+        "Q": -2,
+        "uc": 1,
+        "dc": 0,
+        "L": 0,
+        "ec": 1,
+        "nc": 0
+      }
+    }
+  ],
+  "scope": "Direct sum assembly using previously measured native U(1) blocks on a commuting split H=S(U3xU2) torus background, no new eigensolves, offdiagonal non-Abelian background or determinant-line measure. Native index convention is negative of ch2. Two neutral singlets in source weight census contribute zero on flat torus."
+}
