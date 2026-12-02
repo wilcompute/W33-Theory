@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "L": 2,
+      "p": 3,
+      "n": 48,
+      "tested_period_bound": 12,
+      "logical_Weyl_label_period": 12,
+      "affine_source_residual": 0,
+      "kinetic": {
+        "controlled_phase_gates": 24,
+        "greedy_two_qudit_depth": 3,
+        "max_degree": 2,
+        "single_qudit_phases": 48
+      },
+      "stiffness": {
+        "controlled_phase_gates": 252,
+        "greedy_two_qudit_depth": 16,
+        "max_degree": 13,
+        "single_qudit_phases": 24
+      }
+    },
+    {
+      "L": 4,
+      "p": 3,
+      "n": 384,
+      "tested_period_bound": 12,
+      "logical_Weyl_label_period": 12,
+      "affine_source_residual": 0,
+      "kinetic": {
+        "controlled_phase_gates": 192,
+        "greedy_two_qudit_depth": 3,
+        "max_degree": 2,
+        "single_qudit_phases": 384
+      },
+      "stiffness": {
+        "controlled_phase_gates": 2304,
+        "greedy_two_qudit_depth": 17,
+        "max_degree": 14,
+        "single_qudit_phases": 192
+      }
+    },
+    {
+      "L": 4,
+      "p": 5,
+      "n": 384,
+      "tested_period_bound": 60,
+      "logical_Weyl_label_period": 60,
+      "affine_source_residual": 0,
+      "kinetic": {
+        "controlled_phase_gates": 192,
+        "greedy_two_qudit_depth": 3,
+        "max_degree": 2,
+        "single_qudit_phases": 384
+      },
+      "stiffness": {
+        "controlled_phase_gates": 2304,
+        "greedy_two_qudit_depth": 17,
+        "max_degree": 14,
+        "single_qudit_phases": 192
+      }
+    },
+    {
+      "L": 5,
+      "p": 3,
+      "n": 750,
+      "tested_period_bound": 120,
+      "logical_Weyl_label_period": 120,
+      "affine_source_residual": 0,
+      "kinetic": {
+        "controlled_phase_gates": 375,
+        "greedy_two_qudit_depth": 3,
+        "max_degree": 2,
+        "single_qudit_phases": 750
+      },
+      "stiffness": {
+        "controlled_phase_gates": 4500,
+        "greedy_two_qudit_depth": 17,
+        "max_degree": 14,
+        "single_qudit_phases": 375
+      }
+    }
+  ],
+  "scope": "Exact modular label evolution, logical recurrence tested over divisors of supplied bound, not physical energy spectrum; greedy edge coloring of commuting quadratic phase gates, ignores geometry routing. Affine source updates algebraic only."
+}

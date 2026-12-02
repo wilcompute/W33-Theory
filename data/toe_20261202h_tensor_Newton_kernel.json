@@ -1,0 +1,171 @@
+{
+  "rows": [
+    {
+      "L": 32,
+      "laplace_residual": 1.249000902703301e-16,
+      "green_zero": 0.2456765511865084,
+      "mean": 5.421010862427522e-20,
+      "distances": [
+        {
+          "d": 2,
+          "attraction_force_proxy": 0.01531830558816584,
+          "continuum": 0.013262911924324612,
+          "ratio": 1.1549730312294066,
+          "green": 0.03585529031826292
+        },
+        {
+          "d": 3,
+          "attraction_force_proxy": 0.007219403916694067,
+          "continuum": 0.006631455962162306,
+          "ratio": 1.0886604627832062,
+          "green": 0.02053698473009708
+        },
+        {
+          "d": 4,
+          "attraction_force_proxy": 0.00413931904342117,
+          "continuum": 0.0039788735772973835,
+          "ratio": 1.0403243438141023,
+          "green": 0.013317580813403014
+        },
+        {
+          "d": 6,
+          "attraction_force_proxy": 0.0018599812927252955,
+          "continuum": 0.0018947017034749445,
+          "ratio": 0.9816749989267595,
+          "green": 0.006502794800146915
+        },
+        {
+          "d": 8,
+          "attraction_force_proxy": 0.0010125093806832761,
+          "continuum": 0.0011052426603603844,
+          "ratio": 0.9160969052290554,
+          "green": 0.003289580185062098
+        },
+        {
+          "d": 12,
+          "attraction_force_proxy": 0.0003219336405853798,
+          "continuum": 0.0005101119970894082,
+          "ratio": 0.6311038407688223,
+          "green": 0.00048165445679352464
+        }
+      ]
+    },
+    {
+      "L": 64,
+      "laplace_residual": 2.220446049250313e-16,
+      "green_zero": 0.24920328389380492,
+      "mean": 0,
+      "distances": [
+        {
+          "d": 2,
+          "attraction_force_proxy": 0.015340991598144702,
+          "continuum": 0.013262911924324612,
+          "ratio": 1.1566835160843392,
+          "green": 0.03936413448058524
+        },
+        {
+          "d": 3,
+          "attraction_force_proxy": 0.007251773584251647,
+          "continuum": 0.006631455962162306,
+          "ratio": 1.0935416936535118,
+          "green": 0.024023142882440538
+        },
+        {
+          "d": 4,
+          "attraction_force_proxy": 0.004181986644294325,
+          "continuum": 0.0039788735772973835,
+          "ratio": 1.0510478815300546,
+          "green": 0.01677136929818889
+        },
+        {
+          "d": 6,
+          "attraction_force_proxy": 0.0019258333860402953,
+          "continuum": 0.0018947017034749445,
+          "ratio": 1.0164309149605208,
+          "green": 0.00986015170997867
+        },
+        {
+          "d": 8,
+          "attraction_force_proxy": 0.0011063645850165772,
+          "continuum": 0.0011052426603603844,
+          "ratio": 1.0010150935142397,
+          "green": 0.006501945489828759
+        },
+        {
+          "d": 12,
+          "attraction_force_proxy": 0.0004949308136811591,
+          "continuum": 0.0005101119970894082,
+          "ratio": 0.9702395091766716,
+          "green": 0.0032118299308758202
+        },
+        {
+          "d": 16,
+          "attraction_force_proxy": 0.0002681451054860162,
+          "continuum": 0.0002925642336248076,
+          "ratio": 0.9165341305181305,
+          "green": 0.0016288490233682118
+        }
+      ]
+    },
+    {
+      "L": 128,
+      "laplace_residual": 1.1102230246251565e-16,
+      "green_zero": 0.2509670853309922,
+      "mean": 1.3552527156068805e-20,
+      "distances": [
+        {
+          "d": 2,
+          "attraction_force_proxy": 0.015343786577595768,
+          "continuum": 0.013262911924324612,
+          "ratio": 1.1568942525701889,
+          "green": 0.041125707992574645
+        },
+        {
+          "d": 3,
+          "attraction_force_proxy": 0.007255705372549038,
+          "continuum": 0.006631455962162306,
+          "ratio": 1.0941345933605784,
+          "green": 0.025781921414978877
+        },
+        {
+          "d": 4,
+          "attraction_force_proxy": 0.004187074091595204,
+          "continuum": 0.0039788735772973835,
+          "ratio": 1.052326496495332,
+          "green": 0.01852621604242984
+        },
+        {
+          "d": 6,
+          "attraction_force_proxy": 0.001933310487432862,
+          "continuum": 0.0018947017034749445,
+          "ratio": 1.0203772361037664,
+          "green": 0.01160364361465447
+        },
+        {
+          "d": 8,
+          "attraction_force_proxy": 0.001116372614608327,
+          "continuum": 0.0011052426603603844,
+          "ratio": 1.0100701453600365,
+          "green": 0.008229238182939864
+        },
+        {
+          "d": 12,
+          "attraction_force_proxy": 0.0005106078742254565,
+          "continuum": 0.0005101119970894082,
+          "ratio": 1.0009720946358402,
+          "green": 0.004890879470880742
+        },
+        {
+          "d": 16,
+          "attraction_force_proxy": 0.0002906341621783338,
+          "continuum": 0.0002925642336248076,
+          "ratio": 0.9934029138744658,
+          "green": 0.0032353973439767183
+        }
+      ]
+    }
+  ],
+  "source_residual": 4.440892098500626e-16,
+  "scalar_energy_residual": 1.1102230246251565e-16,
+  "scope": "Periodic neutralized source Poisson kernel and constrained quadratic Fierz-Pauli scalar energy. Supplied source, no equivalence principle or G_N derivation. Zero Fourier source must vanish; not homogeneous cosmology."
+}

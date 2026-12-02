@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "L": 3,
+      "n": 27,
+      "tests": 60,
+      "max_abs_bracket": 922
+    },
+    {
+      "L": 4,
+      "n": 64,
+      "tests": 60,
+      "max_abs_bracket": 1871
+    },
+    {
+      "L": 5,
+      "n": 125,
+      "tests": 60,
+      "max_abs_bracket": 2127
+    }
+  ],
+  "edge_generator_a": [
+    [
+      -1,
+      1,
+      0
+    ],
+    [
+      -1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "edge_generator_b": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      0,
+      -1,
+      1
+    ]
+  ],
+  "commutator": [
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      1,
+      0
+    ]
+  ],
+  "scope": "Exact integer Poisson normal-normal matter bracket for nearest-neighbor scalar Hamiltonian with any onsite potential (tested quadratic+quartic). Local edge momentum generators do not close at nearest-neighbor range; not full gravitational constraint closure."
+}

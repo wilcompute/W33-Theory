@@ -1,0 +1,64 @@
+{
+  "shape": [
+    180,
+    126
+  ],
+  "rank": 125,
+  "kernel_dimension": 1,
+  "rank_one_contractions": [
+    "0"
+  ],
+  "bases": [
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "-q2**2/2",
+        "q1*q2",
+        "-q1**2/2"
+      ],
+      [
+        "0",
+        "q2**2",
+        "-q1*q2",
+        "0",
+        "-q0*q2",
+        "q0*q1"
+      ],
+      [
+        "0",
+        "-q1*q2",
+        "q1**2",
+        "q0*q2",
+        "-q0*q1",
+        "0"
+      ],
+      [
+        "-q2**2/2",
+        "0",
+        "q0*q2",
+        "0",
+        "0",
+        "-q0**2/2"
+      ],
+      [
+        "q1*q2",
+        "-q0*q2",
+        "-q0*q1",
+        "0",
+        "q0**2",
+        "0"
+      ],
+      [
+        "-q1**2/2",
+        "q0*q1",
+        "0",
+        "-q0**2/2",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "scope": "Exact homogeneous real symmetric quadratic stiffness satisfying displacement Ward identity; no rotational invariance assumed. Unique nonzero solution is indefinite."
+}
