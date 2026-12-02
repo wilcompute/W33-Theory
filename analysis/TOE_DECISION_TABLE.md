@@ -1,4 +1,4 @@
-# Decision table: which measurement decides which completion (Claude track, as of Pass 12777)
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12778)
 
 ## Snapshot 2026-11-23 (through Pass 12740)
 
@@ -271,3 +271,8 @@
 | Exact baryon protection (12777) | all 3^15 operators: untwisted code allows 1107 gauge-neutral operators, Delta B = 0 for every one; any colour twist allows 746 with Delta B != 0 (smallest Q-bar Q-bar d^c): colour-sign checks = exact baryon protection |
 | Transfer protocol, full model (12777) | 4 single-qutrit fields: max P_b 0.851 at dt = 0.2 (2.8e5 two-qutrit gates) vs bare 0.50; dt = 0.4 detunes (0.58); needs 2.5e-6 error per gate: not near-term |
 | Potts 3x5 (12777) | g*/J = 2.629, steepness 0.340: width-3 series 2.559/2.614/2.629 converges ~2.65, steepness falls 0.369 -> 0.340: no first-order sharpening to V = 15 |
+| Phase-interference caging (other track 2026-12-01e; confirmed and extended 12778) | Z3 link-drive phases make the hopping-class representatives interfere (matter class untouched): exact g_m/abs(J) balanced 15-qutrit 55-131 (was 0.58-1.05), local 8+6 50-775, ORIGINAL SM code 6.6-16.8 for g/Delta 0.2-0.3; robust to 0.3 rad noise (original code: ~0.05 rad); residual J phase (chiral clock flux) helps deconfinement; Z3 phases = X-stabilizer sector choice, 3-sublattice realisation on the triangular lattice |
+| Local-code frontier (12778) | exhaustive 8177 bipartitions: best R x hopping class size ~ 29-33; 8+6 (R = 6.04) is optimal among splits keeping all 4 holomorphic invariants; other track's 19-site split R = 1.39 (not deconfined) |
+| Baryon triality (12778) | Delta B = Q_4 (mod 3) on all gauge-neutral operators = generation-blind Z3 (0,1,2,1,1): baryon triality; colour checks only remove Delta B = +-3; lepton number NOT protected; Z3-SU(2)^2 anomaly cancels only for N_gen = 0 mod 3 (matches Garcia-Etxebarria-Montero) |
+| 8+6 end to end (12778) | exact couplings -> 3x4 torus: topological degeneracy for g/Delta <= 0.20, lost by 0.25 (edge 0.227); other track's mixed term only raises g_m/J |
+| Potts order (12778) | 3D 3-state Potts class: weakly first order with xi ~ 10 (literature) >> our L <= 5, W = 3; finite-size softening is expected |

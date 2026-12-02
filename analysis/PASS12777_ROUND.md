@@ -59,3 +59,5 @@ Full 531441-state Trotter evolution from the product state |f_a>, with fields la
   - The Pass 12776 gadget table's "deconfined: all" holds only for pieces of 5 or fewer sites.
   - The Pass 12776 crossover for the original code (g/Delta 0.19-0.42) is withdrawn: with class-sum J the original code never reaches the band (exact max 0.37 at g/Delta <= 0.5). Pass 12773's qualitative conclusion (SM code Higgs-side) stands.
 - The 8+6 local code survives every correction (R = 6.04; exact deconfined for g/Delta below about 0.23).
+
+> Corrected in Pass 12778: dropping one colour check admits only Delta B = +-3 operators; baryon number mod 3 is carried by the electroweak-bit check Q_4 (baryon triality). Delta B = 1 operators appear only under colour twists, which move c.

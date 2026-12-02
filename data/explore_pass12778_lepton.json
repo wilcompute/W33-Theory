@@ -1,0 +1,76 @@
+{
+ "untwisted": {
+  "neutral": 18327,
+  "allowed": 1107,
+  "histogram": {
+   "dB=0 dL15=-1 dLmod3=1 d(B-L)mod3=2": 357,
+   "dB=0 dL15=0 dLmod3=0 d(B-L)mod3=0": 393,
+   "dB=0 dL15=1 dLmod3=2 d(B-L)mod3=1": 357
+  },
+  "dB_mod3_as_check_combination": [
+   [
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "dL_mod3_as_check_combination": [],
+  "dBL_mod3_as_check_combination": [],
+  "neutral_with_absdB_ge3": 134,
+  "allowed_with_absdB_ge3": 0
+ },
+ "w1": {
+  "neutral": 18327,
+  "allowed": 1107,
+  "histogram": {
+   "dB=0 dL15=-1 dLmod3=1 d(B-L)mod3=2": 114,
+   "dB=-1 dL15=-1 dLmod3=2 d(B-L)mod3=0": 96,
+   "dB=0 dL15=0 dLmod3=0 d(B-L)mod3=0": 133,
+   "dB=-2 dL15=-1 dLmod3=0 d(B-L)mod3=1": 60,
+   "dB=-1 dL15=0 dLmod3=1 d(B-L)mod3=1": 112,
+   "dB=0 dL15=1 dLmod3=2 d(B-L)mod3=1": 114,
+   "dB=1 dL15=0 dLmod3=2 d(B-L)mod3=2": 112,
+   "dB=1 dL15=1 dLmod3=1 d(B-L)mod3=0": 96,
+   "dB=1 dL15=2 dLmod3=0 d(B-L)mod3=1": 48,
+   "dB=2 dL15=1 dLmod3=0 d(B-L)mod3=2": 60,
+   "dB=2 dL15=2 dLmod3=2 d(B-L)mod3=0": 30,
+   "dB=2 dL15=3 dLmod3=1 d(B-L)mod3=1": 10,
+   "dB=3 dL15=2 dLmod3=1 d(B-L)mod3=2": 12,
+   "dB=3 dL15=3 dLmod3=0 d(B-L)mod3=0": 4,
+   "dB=4 dL15=3 dLmod3=2 d(B-L)mod3=2": 1,
+   "dB=-1 dL15=-2 dLmod3=0 d(B-L)mod3=2": 48,
+   "dB=-2 dL15=-2 dLmod3=1 d(B-L)mod3=0": 30,
+   "dB=-3 dL15=-2 dLmod3=2 d(B-L)mod3=1": 12,
+   "dB=-2 dL15=-3 dLmod3=2 d(B-L)mod3=2": 10,
+   "dB=-3 dL15=-3 dLmod3=0 d(B-L)mod3=0": 4,
+   "dB=-4 dL15=-3 dLmod3=1 d(B-L)mod3=1": 1
+  },
+  "dB_mod3_as_check_combination": [],
+  "dL_mod3_as_check_combination": [],
+  "dBL_mod3_as_check_combination": [],
+  "neutral_with_absdB_ge3": 134,
+  "allowed_with_absdB_ge3": 34
+ },
+ "w4": {
+  "neutral": 18327,
+  "allowed": 1107,
+  "histogram": {
+   "dB=0 dL15=-1 dLmod3=1 d(B-L)mod3=2": 357,
+   "dB=0 dL15=0 dLmod3=0 d(B-L)mod3=0": 393,
+   "dB=0 dL15=1 dLmod3=2 d(B-L)mod3=1": 357
+  },
+  "dB_mod3_as_check_combination": [
+   [
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "dL_mod3_as_check_combination": [],
+  "dBL_mod3_as_check_combination": [],
+  "neutral_with_absdB_ge3": 134,
+  "allowed_with_absdB_ge3": 0
+ }
+}
