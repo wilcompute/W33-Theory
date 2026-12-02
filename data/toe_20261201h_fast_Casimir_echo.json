@@ -1,0 +1,95 @@
+{
+  "invariant_dimension": 32,
+  "invariance_residual": 6.487558476519958e-15,
+  "rows": [
+    {
+      "subdivisions": 0,
+      "leakage": 0.012825486025769382,
+      "conditional_phase": 2.099731387910879,
+      "phase_error": 0.005336285517683947,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 0
+    },
+    {
+      "subdivisions": 64,
+      "leakage": 0.0012599753474340503,
+      "conditional_phase": 1.9954154368656218,
+      "phase_error": 0.09897966552757342,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 256
+    },
+    {
+      "subdivisions": 128,
+      "leakage": 0.05596140111244241,
+      "conditional_phase": 2.026721593979512,
+      "phase_error": 0.06767350841368325,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 512
+    },
+    {
+      "subdivisions": 256,
+      "leakage": 0.9457284773998123,
+      "conditional_phase": 2.512275131296556,
+      "phase_error": 0.41788002890336085,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 1024
+    },
+    {
+      "subdivisions": 512,
+      "leakage": 0.002801836625144428,
+      "conditional_phase": -0.6400602610860563,
+      "phase_error": 2.7344553634792517,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 2048
+    },
+    {
+      "subdivisions": 1024,
+      "leakage": 0.00007684159964411062,
+      "conditional_phase": -0.1254551488752011,
+      "phase_error": 2.2198502512683964,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 4096
+    },
+    {
+      "subdivisions": 2048,
+      "leakage": 0.000003952381493585429,
+      "conditional_phase": -0.02971321908955077,
+      "phase_error": 2.124108321482746,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 8192
+    },
+    {
+      "subdivisions": 4096,
+      "leakage": 2.355245805689872e-7,
+      "conditional_phase": -0.007332546699007271,
+      "phase_error": 2.1017276490922026,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 16384
+    },
+    {
+      "subdivisions": 8192,
+      "leakage": 1.4584518861790387e-8,
+      "conditional_phase": -0.001827253904079859,
+      "phase_error": 2.0962223562972753,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 32768
+    },
+    {
+      "subdivisions": 16384,
+      "leakage": 9.868151353267844e-10,
+      "conditional_phase": -0.00045644736020789895,
+      "phase_error": 2.094851549753403,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 65536
+    },
+    {
+      "subdivisions": 32768,
+      "leakage": 3.135164967887463e-10,
+      "conditional_phase": -0.00011408898232933452,
+      "phase_error": 2.0945091913755247,
+      "drive_time": 1675.5160819145558,
+      "ideal_kicks": 131072
+    }
+  ],
+  "scope": "Actual invariant compression of 462D rectangular exchange model; repeated instantaneous Casimir echo kills desired phase in fast limit. Not calibrated smooth schedule."
+}
