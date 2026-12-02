@@ -1,0 +1,16 @@
+{
+  "patch": [
+    0,
+    7,
+    18,
+    19
+  ],
+  "all_patch_paulis": 6561,
+  "distinct_patch_syndromes": 729,
+  "zero_syndrome_patch_paulis": 9,
+  "gate_faults": 320,
+  "gate_fault_syndromes": 153,
+  "max_propagated_weight": 4,
+  "correctable": true,
+  "scope": "Exact KL erasure condition for four-edge support of the two ideal ternary toric-code refinement moves. Arbitrary channel confined to this known patch (with local leakage replacement) correctable by ideal erasure recovery on output code; not physical recovery circuit or chiral E8 phase."
+}
