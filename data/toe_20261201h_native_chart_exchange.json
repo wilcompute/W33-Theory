@@ -1,0 +1,180 @@
+{
+  "exchange": {
+    "levels": [
+      0,
+      2,
+      4,
+      5.333333333333
+    ],
+    "counts": [
+      25,
+      256,
+      100,
+      81
+    ],
+    "code_leakage_cancellation": 8.325997234815066e-16,
+    "raw_coupling": 6.798692684790379,
+    "rows": [
+      {
+        "subdivisions": 0,
+        "leakage": 0.012825486025748066,
+        "conditional_phase": 2.0997313879120076,
+        "phase_error": 0.005336285518812378,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 0
+      },
+      {
+        "subdivisions": 1,
+        "leakage": 0.008641209153453011,
+        "conditional_phase": 2.069872275335818,
+        "phase_error": 0.02452282705737741,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 4
+      },
+      {
+        "subdivisions": 2,
+        "leakage": 0.0828413639583131,
+        "conditional_phase": 2.014873760015552,
+        "phase_error": 0.0795213423776433,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 8
+      },
+      {
+        "subdivisions": 4,
+        "leakage": 0.05972801510935131,
+        "conditional_phase": 2.3559861373345754,
+        "phase_error": 0.26159103494138014,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 16
+      },
+      {
+        "subdivisions": 8,
+        "leakage": 0.017405131672936426,
+        "conditional_phase": 2.075365683570611,
+        "phase_error": 0.019029418822584354,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 32
+      },
+      {
+        "subdivisions": 16,
+        "leakage": 0.18970816390240197,
+        "conditional_phase": -2.8763807316943537,
+        "phase_error": 1.3124094730920375,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 64
+      },
+      {
+        "subdivisions": 32,
+        "leakage": 0.005255469430570477,
+        "conditional_phase": 1.873168402772146,
+        "phase_error": 0.22122669962104924,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 128
+      },
+      {
+        "subdivisions": 64,
+        "leakage": 0.0012599753472745112,
+        "conditional_phase": 1.9954154368667325,
+        "phase_error": 0.09897966552646277,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 256
+      },
+      {
+        "subdivisions": 128,
+        "leakage": 0.05596140111206493,
+        "conditional_phase": 2.0267215939806644,
+        "phase_error": 0.06767350841253084,
+        "drive_time": 1675.5160819145558,
+        "ideal_kicks": 512
+      }
+    ],
+    "scope": "Actual 462D exchange with rectangular drives and ideal +/- Casimir drift kicks; not calibrated smooth pulses, CSS recovery or energy. Fast toggling may erase virtual entangler."
+  },
+  "native": [
+    {
+      "color": 1,
+      "axis": 0,
+      "k": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "omega": 0,
+      "endpoint_gaps": [
+        1.3430785886679644,
+        0.9999999999999999
+      ],
+      "anticommutator_residual": 0,
+      "conditional_path_gap": 0.7071067811865475,
+      "sample_min": 0.7071067811865474
+    },
+    {
+      "color": 1,
+      "axis": 0,
+      "k": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "omega": 0.84445875,
+      "endpoint_gaps": [
+        1.4563724772098752,
+        0.9999999999999999
+      ],
+      "anticommutator_residual": 0,
+      "conditional_path_gap": 0.7071067811865475,
+      "sample_min": 0.7071067811865474
+    },
+    {
+      "color": 1,
+      "axis": 1,
+      "k": [
+        0.7,
+        -1.2,
+        2.1
+      ],
+      "omega": -1.1,
+      "endpoint_gaps": [
+        1.823010897614627,
+        0.9999999999999999
+      ],
+      "anticommutator_residual": 0,
+      "conditional_path_gap": 0.7071067811865475,
+      "sample_min": 0.7071067811865474
+    },
+    {
+      "color": 2,
+      "axis": 0,
+      "k": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "omega": 0.84445875,
+      "endpoint_gaps": [
+        1.4559771331663844,
+        0.9999999999999999
+      ],
+      "anticommutator_residual": 0,
+      "conditional_path_gap": 0.7071067811865475,
+      "sample_min": 0.7071067811865474
+    },
+    {
+      "color": 2,
+      "axis": 2,
+      "k": [
+        0.3,
+        -0.7,
+        2
+      ],
+      "omega": -0.5,
+      "endpoint_gaps": [
+        1.3575849623579752,
+        0.9999999999999999
+      ],
+      "anticommutator_residual": 0,
+      "conditional_path_gap": 0.7071067811865475,
+      "sample_min": 0.7071067811865474
+    }
+  ]
+}
