@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "t": 0,
+      "index": -2,
+      "schur_gap": 3.3131658676680384,
+      "perturbation_norm": 0.3071799127705861
+    },
+    {
+      "t": 0.37,
+      "index": -2,
+      "schur_gap": 3.947051717341997,
+      "perturbation_norm": 0.35461136957346634
+    },
+    {
+      "t": 1,
+      "index": -2,
+      "schur_gap": 3.8273797244556187,
+      "perturbation_norm": 0.4404295220961555
+    }
+  ],
+  "delta": 0.006143598255411721,
+  "perturbation_bound": 0.6143598255411722,
+  "reference_schur_gap_lower": 0.9299078295939247,
+  "covered_schur_gap_lower": 0.3155480040527525,
+  "interior_gap": 1.6515353956594367,
+  "coupling": 9.848764377720792,
+  "locality": {
+    "full_gap_lower": 0.0026810498159435497,
+    "upper": 241.50000000000003,
+    "legendre_rate": 0.9999777969353856,
+    "graph_decay_length": 90076.6552538885,
+    "degree_for_1e_6": 2272089
+  },
+  "scope": "Actual 2^4 split SU2 two-plane flux with independent noncommuting perturbations of marked chord links only; uniform t gap via numerical reference bounds and analytic perturbation, not arbitrary admissible plaquettes. Full 20480 dimensional kernel via 1536 Schur. Legendre locality bound conservative."
+}
