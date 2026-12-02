@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "mass": 1.5,
+      "omega": 0,
+      "complete": true,
+      "max_relative_bound": 0.9499906539377747,
+      "reduced_inverse_upper": 87.4662734190483,
+      "full_gap_lower": 0.000559287950811908,
+      "levels": [
+        {
+          "depth": 0,
+          "boxes": 512,
+          "accepted": 0,
+          "max_accepted": null,
+          "largest_rho": 4.881491843945852
+        },
+        {
+          "depth": 1,
+          "boxes": 4096,
+          "accepted": 0,
+          "max_accepted": null,
+          "largest_rho": 2.6409629714685328
+        },
+        {
+          "depth": 2,
+          "boxes": 32768,
+          "accepted": 24072,
+          "max_accepted": 0.9499906539377747,
+          "largest_rho": 1.3514531755842676
+        },
+        {
+          "depth": 3,
+          "boxes": 69568,
+          "accepted": 69568,
+          "max_accepted": 0.6797643967858483,
+          "largest_rho": 0.6797643967858483
+        }
+      ]
+    }
+  ],
+  "pi_seam": {
+    "analytic_gap_lower": 0.5,
+    "reason": "Positive Hermitian part in gamma5-adapted offdiagonal basis r L(k)+0.5 I; anti-Hermitian kinetic. Linear homotopy to identity via accretivity."
+  },
+  "scope": "Conditional analytic Neumann boxes with numerical inverse/norm evaluation; no outward rounding, no certified winding integral."
+}
