@@ -32,3 +32,35 @@ def test_sm_holonomy_deconfines():
     assert abs(H["best_leading_CJ"] - 0.57483) < 1e-4 and min(H["ratio"]) > 7.5
     S = L("explore_pass12779_subholonomy.json")
     assert abs(S["colour Cartans only"]["C"] - (0.25 + 3 * 0.1375 + 3 * 0.12222)) < 2e-3
+
+
+def test_exact_cages_and_minimax():
+    E = L("explore_pass12779_exactopt.json")
+    for name in ("original", "balanced15", "local_8p6"):
+        assert max(E[name]["target_0.2"]["ratio"]) > 1e9                    # exact zero at the target
+    assert min(E["local_8p6"]["target_0.2"]["ratio"]) > 40
+    M = L("explore_pass12779_window_minimax.json")
+    assert M["ratio"][3] > 10 and M["ratio"][4] > 100 and M["ratio"][5] > 300
+
+
+def test_universal_colour_filtering():
+    F = L("explore_pass12779_families.json")
+    for name in ("original", "balanced15", "local_8p6"):
+        assert {"L L e^c", "L Q d^c"} <= set(F[name]["families"]["neutral"]["content"])
+        assert F[name]["families"]["other"]["n"] == 0
+    assert F["local_8p6"]["families"]["coloured"]["n"] == 0
+    assert abs(F["original"]["colour_holonomy"]["C"] - F["original"]["families"]["neutral"]["amp"]) < 1e-9
+    assert max(F["original"]["all_SM_holonomy"]["exact_ratio"]) < 2.65
+
+
+def test_family_flux_does_not_cage():
+    F = L("explore_pass12779_family.json")
+    for cls in ("(1, 0, 0)", "(1, 1, 1)"):
+        v = F[cls]["family_holonomy"]; assert max(v) - min(v) < 1e-9
+    assert F["(1, 1, 1)"]["best_Z3_first12"] < 0.01
+
+
+def test_cylinders_quasi_1d():
+    D = L("explore_pass12779_dmrg_merged.json")
+    for W in ("W3", "W4"):
+        fe = D[W + "_finite_entanglement"]; assert fe["xi200"] > 1.5 * fe["xi100"]

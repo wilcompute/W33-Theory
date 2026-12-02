@@ -139,3 +139,13 @@
   (Y=4/3, B=2/3); a colour Cartan holonomy cancels the coloured family exactly. Best SM-charge holonomy: 7.1x, exact g_m/abs(J) 7.9-16.7.
 - Charged-scalar theorem: the code allows a gauge-neutral Delta B = 0 four-field operator iff it factorises into two charge +-1 Yukawa pairs
   (102 operators, 0 exceptions) -- off-diagonal bidoublet exchange only.
+
+## Claude track note (Pass 12779 addendum)
+- Universal colour filtering: in the original (25 reps), balanced (16) and local 8+6 (4) codes the hopping class = the same gauge-neutral
+  set (LLe^c, LQd^c, LQ-bar u-bar^c) + coloured partners (S-tilde_1 quantum numbers); a colour Cartan holonomy cancels the coloured family
+  exactly. The 8+6 split has no coloured representatives at all -- the ancilla chain is colour filtering. explore_pass12779_families.py.
+- Exact cages: optimising the exact two-block |J| over continuous phases gives exact zeros at any g; broad for balanced/8+6; for the original
+  code a minimax window objective gives 14.6/138/443 at g = 0.2/0.25/0.3 (sum-of-logs objectives are gamed by single zeros).
+- Your E8/E6 x A2 and D(Z3) = E6_1 x A2_1 results suggest a formal dictionary for our phase diagram: Higgs (e-condensed, a = b) and confined
+  (m-condensed, a = -b) phases = the two E8_1 gluings, deconfined = unglued; Fradkin-Shenker = A2 conjugation. Family-SU(3) flux does not
+  cage any class of the 45-qutrit code, so on the hopping side the relevant SU(3) is colour.
