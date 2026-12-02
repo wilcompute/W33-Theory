@@ -1,0 +1,245 @@
+{
+  "groups": [
+    {
+      "A2_weight": "0,-1",
+      "root_count": 27,
+      "orthogonal_zero_sum_triples": 45,
+      "centralizer_roots": {
+        "24": 45
+      },
+      "example": [
+        [
+          -2,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "A2_weight": "0,1",
+      "root_count": 27,
+      "orthogonal_zero_sum_triples": 45,
+      "centralizer_roots": {
+        "24": 45
+      },
+      "example": [
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -2,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "A2_weight": "-1,1",
+      "root_count": 27,
+      "orthogonal_zero_sum_triples": 45,
+      "centralizer_roots": {
+        "24": 45
+      },
+      "example": [
+        [
+          -2,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "A2_weight": "1,-1",
+      "root_count": 27,
+      "orthogonal_zero_sum_triples": 45,
+      "centralizer_roots": {
+        "24": 45
+      },
+      "example": [
+        [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "A2_weight": "-1,0",
+      "root_count": 27,
+      "orthogonal_zero_sum_triples": 45,
+      "centralizer_roots": {
+        "24": 45
+      },
+      "example": [
+        [
+          -2,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "A2_weight": "1,0",
+      "root_count": 27,
+      "orthogonal_zero_sum_triples": 45,
+      "centralizer_roots": {
+        "24": 45
+      },
+      "example": [
+        [
+          2,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "scope": "Exact root triples at fixed A2 weight with zero total E6 projection. Three commuting sl2 triples, sum of their raising elements has rank(ad_X²)>=3, hence not on E8 minimal orbit. Root supports of Jordan-diagonal-type charged directions, not constructed F4 embedding or full D-flat quotient."
+}

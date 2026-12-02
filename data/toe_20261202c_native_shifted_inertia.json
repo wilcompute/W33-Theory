@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "lambda_abs": 0.01,
+      "passed": true,
+      "signed": [
+        {
+          "energy": -0.01,
+          "passed": true,
+          "interior_gap": 1.6415353956594754,
+          "boxes": 16,
+          "count": 16,
+          "sample_gap_min": 3.5066280212566934,
+          "covered_shifted_schur_lower": 0.43725876063966695
+        },
+        {
+          "energy": 0.01,
+          "passed": true,
+          "interior_gap": 1.6415353956594736,
+          "boxes": 16,
+          "count": 16,
+          "sample_gap_min": 3.2617377929140585,
+          "covered_shifted_schur_lower": 0.1923685322970321
+        }
+      ]
+    },
+    {
+      "lambda_abs": 0.025,
+      "passed": true,
+      "signed": [
+        {
+          "energy": -0.025,
+          "passed": true,
+          "interior_gap": 1.6265353956594453,
+          "boxes": 16,
+          "count": 16,
+          "sample_gap_min": 3.6897982691319995,
+          "covered_shifted_schur_lower": 0.6204290085149731
+        },
+        {
+          "energy": 0.025,
+          "passed": true,
+          "interior_gap": 1.6265353956594837,
+          "boxes": 17,
+          "count": 18,
+          "sample_gap_min": 3.0444745649678704,
+          "covered_shifted_schur_lower": 0.13490514919023178
+        }
+      ]
+    },
+    {
+      "lambda_abs": 0.05,
+      "passed": true,
+      "signed": [
+        {
+          "energy": -0.05,
+          "passed": true,
+          "interior_gap": 1.6015353956594498,
+          "boxes": 16,
+          "count": 16,
+          "sample_gap_min": 3.994121214704923,
+          "covered_shifted_schur_lower": 0.9247519540878966
+        },
+        {
+          "energy": 0.05,
+          "passed": true,
+          "interior_gap": 1.601535395659468,
+          "boxes": 19,
+          "count": 22,
+          "sample_gap_min": 2.7364187259842625,
+          "covered_shifted_schur_lower": 0.05360725153549084
+        }
+      ]
+    }
+  ],
+  "scope": "Shifted full-kernel inertia certificate via Schur at +/- lambda, q=p=1 and charge-conjugate q=p=-1; same index at both shifted energies implies no full eigenvalues in [-lambda,lambda]. Covers boundary nonabelian perturbation norm <=.615 via Weyl on Schur. Numerical bounds not interval rounded."
+}
