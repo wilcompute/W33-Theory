@@ -1,0 +1,473 @@
+{
+  "rows": [
+    {
+      "N": 8,
+      "continuum": false,
+      "name": "TTdiag",
+      "EH_expected": 1.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -1733.6331062527684,
+          "bulk": -2250.7883870857986,
+          "subtracted_ratio": 6.205863369996363
+        },
+        {
+          "t": 0.016,
+          "raw": 318.2578114837307,
+          "bulk": 134.40581062765682,
+          "subtracted_ratio": 4.4124480205457735
+        },
+        {
+          "t": 0.032,
+          "raw": 99.87889499593271,
+          "bulk": 54.274570349956036,
+          "subtracted_ratio": 2.1890075830068807
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "continuum": false,
+      "name": "TToff",
+      "EH_expected": 1.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -2232.075101522437,
+          "bulk": -2760.739455588705,
+          "subtracted_ratio": 6.343972248795217
+        },
+        {
+          "t": 0.016,
+          "raw": -285.30931432858563,
+          "bulk": -513.6956881934626,
+          "subtracted_ratio": 5.481272972757048
+        },
+        {
+          "t": 0.032,
+          "raw": -5.782153953530653,
+          "bulk": -71.7493075497777,
+          "subtracted_ratio": 3.1664233726198585
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "continuum": false,
+      "name": "transverse_trace",
+      "EH_expected": -3.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -1258.2928313336993,
+          "bulk": -1663.6272972786523,
+          "subtracted_ratio": 4.864013591339438
+        },
+        {
+          "t": 0.016,
+          "raw": 851.6648377200872,
+          "bulk": 827.9975979167046,
+          "subtracted_ratio": 0.568013755281182
+        },
+        {
+          "t": 0.032,
+          "raw": 91.76714468391461,
+          "bulk": 118.80251102131834,
+          "subtracted_ratio": -1.297697584195379
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "continuum": false,
+      "name": "longitudinal",
+      "EH_expected": 0.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -1042.9394762691961,
+          "bulk": -935.1102731706719,
+          "subtracted_ratio": -1.2939504371822905
+        },
+        {
+          "t": 0.016,
+          "raw": 110.67748066146643,
+          "bulk": 136.8016699777416,
+          "subtracted_ratio": -0.626980543590604
+        },
+        {
+          "t": 0.032,
+          "raw": 18.52295379843349,
+          "bulk": 31.291802452354034,
+          "subtracted_ratio": -0.612904735388186
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "continuum": false,
+      "name": "shift_shear",
+      "EH_expected": 0.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -2373.953229192518,
+          "bulk": -2760.739455588705,
+          "subtracted_ratio": 4.641434716754245
+        },
+        {
+          "t": 0.016,
+          "raw": -373.6276430937132,
+          "bulk": -513.6956881934625,
+          "subtracted_ratio": 3.361633082393984
+        },
+        {
+          "t": 0.032,
+          "raw": -40.858359994529756,
+          "bulk": -71.74930754977771,
+          "subtracted_ratio": 1.482765482651902
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "continuum": false,
+      "name": "trace_plus_long",
+      "EH_expected": -3.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -1616.9027483916134,
+          "bulk": -1457.0340482159615,
+          "subtracted_ratio": -1.918424402107822
+        },
+        {
+          "t": 0.016,
+          "raw": 1318.1804099763406,
+          "bulk": 1382.3918558779255,
+          "subtracted_ratio": -1.5410747016380393
+        },
+        {
+          "t": 0.032,
+          "raw": 135.787385817111,
+          "bulk": 175.02141713792838,
+          "subtracted_ratio": -1.8832335033992351
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": false,
+      "name": "TTdiag",
+      "EH_expected": 1.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": 1022.3397930199009,
+          "bulk": 707.8490803243508,
+          "subtracted_ratio": 3.7738885523466013
+        },
+        {
+          "t": 0.016,
+          "raw": 186.4535332140531,
+          "bulk": 98.19193275571885,
+          "subtracted_ratio": 2.118278411000022
+        },
+        {
+          "t": 0.032,
+          "raw": 62.937101420567906,
+          "bulk": 27.33200288745724,
+          "subtracted_ratio": 1.7090447295893119
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": false,
+      "name": "TToff",
+      "EH_expected": 1.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -1466.1842390514325,
+          "bulk": -1877.9159200004801,
+          "subtracted_ratio": 4.940780171388571
+        },
+        {
+          "t": 0.016,
+          "raw": -114.17899767013401,
+          "bulk": -231.11785247075508,
+          "subtracted_ratio": 2.806532515214906
+        },
+        {
+          "t": 0.032,
+          "raw": 14.028807292483451,
+          "bulk": -32.04768621253615,
+          "subtracted_ratio": 2.211671688240941
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": false,
+      "name": "transverse_trace",
+      "EH_expected": -3.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": 3190.5031015308737,
+          "bulk": 3231.111952779596,
+          "subtracted_ratio": -0.4873062149846665
+        },
+        {
+          "t": 0.016,
+          "raw": 237.8734001944661,
+          "bulk": 308.27135053482874,
+          "subtracted_ratio": -1.6895508081687038
+        },
+        {
+          "t": 0.032,
+          "raw": 15.138762971107717,
+          "bulk": 47.70385692520478,
+          "subtracted_ratio": -1.563124509796659
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": false,
+      "name": "longitudinal",
+      "EH_expected": 0.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": 559.6368814979455,
+          "bulk": 594.9621326391833,
+          "subtracted_ratio": -0.4239030136948536
+        },
+        {
+          "t": 0.016,
+          "raw": 62.171448865636634,
+          "bulk": 66.98301653355398,
+          "subtracted_ratio": -0.11547762403001628
+        },
+        {
+          "t": 0.032,
+          "raw": 4.360555051458627,
+          "bulk": 14.411096176397402,
+          "subtracted_ratio": -0.4824259739970612
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": false,
+      "name": "shift_shear",
+      "EH_expected": 0.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -1621.983528618779,
+          "bulk": -1877.9159200004792,
+          "subtracted_ratio": 3.0711886965804025
+        },
+        {
+          "t": 0.016,
+          "raw": -184.73500626353845,
+          "bulk": -231.11785247075522,
+          "subtracted_ratio": 1.1131883089732026
+        },
+        {
+          "t": 0.032,
+          "raw": -18.571573675580197,
+          "bulk": -32.04768621253617,
+          "subtracted_ratio": 0.6468534017738868
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": false,
+      "name": "trace_plus_long",
+      "EH_expected": -3.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": 5082.437897724691,
+          "bulk": 5272.299640280829,
+          "subtracted_ratio": -2.2783409106736654
+        },
+        {
+          "t": 0.016,
+          "raw": 390.13989907914333,
+          "bulk": 482.5766680025504,
+          "subtracted_ratio": -2.2184824541617694
+        },
+        {
+          "t": 0.032,
+          "raw": 26.514519812095784,
+          "bulk": 66.58552149761485,
+          "subtracted_ratio": -1.9234080809049152
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": true,
+      "name": "TTdiag",
+      "EH_expected": 1.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": 115.26149570718178,
+          "bulk": -2.635855174120593,
+          "subtracted_ratio": 1.4147682105756285
+        },
+        {
+          "t": 0.016,
+          "raw": 57.65497377193398,
+          "bulk": 0.11842720508086302,
+          "subtracted_ratio": 1.3808771176044747
+        },
+        {
+          "t": 0.032,
+          "raw": 47.459252594422516,
+          "bulk": 17.073094830483875,
+          "subtracted_ratio": 1.458535572669055
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": true,
+      "name": "TToff",
+      "EH_expected": 1.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": 117.51295250782732,
+          "bulk": -0.26337711182173784,
+          "subtracted_ratio": 1.4133159554357888
+        },
+        {
+          "t": 0.016,
+          "raw": 57.54095974065508,
+          "bulk": -0.008102662852898845,
+          "subtracted_ratio": 1.3811774976841917
+        },
+        {
+          "t": 0.032,
+          "raw": 31.56146750171653,
+          "bulk": -2.4767742081504647,
+          "subtracted_ratio": 1.6338356020736158
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": true,
+      "name": "transverse_trace",
+      "EH_expected": -3.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -191.04054371865618,
+          "bulk": -4.54638126278148,
+          "subtracted_ratio": -2.2379299494704963
+        },
+        {
+          "t": 0.016,
+          "raw": -89.70550995760614,
+          "bulk": 0.15940981620196215,
+          "subtracted_ratio": -2.1567580745713943
+        },
+        {
+          "t": 0.032,
+          "raw": -15.736294294951147,
+          "bulk": 20.03690027738719,
+          "subtracted_ratio": -1.7171133394722404
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": true,
+      "name": "longitudinal",
+      "EH_expected": 0.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -8.480413351653908,
+          "bulk": -1.3837718650156035,
+          "subtracted_ratio": -0.08515969783965967
+        },
+        {
+          "t": 0.016,
+          "raw": -0.002122855730192441,
+          "bulk": 0.05718793682736134,
+          "subtracted_ratio": -0.0014234590213812908
+        },
+        {
+          "t": 0.032,
+          "raw": -2.0830448477227037e-10,
+          "bulk": 7.9173538632043305,
+          "subtracted_ratio": -0.3800329854438065
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": true,
+      "name": "shift_shear",
+      "EH_expected": 0.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -2.1145757846547895,
+          "bulk": -0.2633771118218249,
+          "subtracted_ratio": -0.022214384073995577
+        },
+        {
+          "t": 0.016,
+          "raw": -0.0002687239619092452,
+          "bulk": -0.008102662852902398,
+          "subtracted_ratio": 0.00018801453338383568
+        },
+        {
+          "t": 0.032,
+          "raw": -1.3027801060161437e-11,
+          "bulk": -2.4767742081504878,
+          "subtracted_ratio": 0.11888516199059808
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "continuum": true,
+      "name": "trace_plus_long",
+      "EH_expected": -3.0,
+      "values": [
+        {
+          "t": 0.008,
+          "raw": -202.69282074728744,
+          "bulk": -6.3252187955287695,
+          "subtracted_ratio": -2.3564112234211043
+        },
+        {
+          "t": 0.016,
+          "raw": -89.70803589927885,
+          "bulk": 0.20444375875009513,
+          "subtracted_ratio": -2.1578995117926953
+        },
+        {
+          "t": 0.032,
+          "raw": -15.736294295178823,
+          "bulk": 24.239092828365848,
+          "subtracted_ratio": -1.9188185819301442
+        }
+      ]
+    }
+  ],
+  "scope": "Metric-weighted cubical de Rham heat trace with actual full symmetric tensor form masses, bulk-subtracted Hessian in six channels including longitudinal gauge and shift shear. Euclidean supplied metric, finite Fourier cutoff and finite heat time; not native W33 nonlinear Lorentzian constraint derivation."
+}

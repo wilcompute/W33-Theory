@@ -1,0 +1,67 @@
+{
+  "adj_eigenvalues": [
+    -4.0,
+    -3.571428571428571,
+    -2.428571428571429,
+    -2.0,
+    -0.5714285714285714,
+    0.5714285714285714,
+    1.0,
+    1.4285714285714286,
+    2.571428571428571,
+    3.0,
+    6.0
+  ],
+  "neutral_eigenvalues": [
+    0.5714285714285714,
+    -0.5714285714285714
+  ],
+  "fields": 215,
+  "broken": 66,
+  "one_pair_gauge_b0": 9,
+  "extra_vectorlike_pair_b0": 3,
+  "rows": [
+    {
+      "portal": 0,
+      "rank": 67,
+      "physical_null": 82,
+      "higgs_null": 31
+    },
+    {
+      "portal": 0.01,
+      "rank": 97,
+      "physical_null": 52,
+      "higgs_null": 1
+    },
+    {
+      "portal": 0.1,
+      "rank": 97,
+      "physical_null": 52,
+      "higgs_null": 1
+    },
+    {
+      "portal": 1.0,
+      "rank": 97,
+      "physical_null": 52,
+      "higgs_null": 1
+    }
+  ],
+  "candidates": [
+    {
+      "portal": -0.016035712973642823,
+      "physical_null": 56,
+      "higgs_null": 5
+    },
+    {
+      "portal": 0.016035712973642837,
+      "physical_null": 56,
+      "higgs_null": 5
+    },
+    {
+      "portal": 1.8311874007767523e-19,
+      "physical_null": 82,
+      "higgs_null": 31
+    }
+  ],
+  "scope": "One Higgs pair with supplied split Cartan VEV and higher degree F-flat portal/trace EFT. Gauge stabilizer Lie dimension12 and mass rank verified. No renormalizable UV completion; neutral split roots and Hermite coefficients supplied. Higgs pencil not full Casimir audit."
+}

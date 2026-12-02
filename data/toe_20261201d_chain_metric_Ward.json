@@ -1,0 +1,199 @@
+{
+  "rows": [
+    {
+      "N": 4,
+      "k": [
+        0,
+        0,
+        0
+      ],
+      "axis": 0,
+      "commutator": 0.0,
+      "isometry_residual": 1.1102230246251565e-15,
+      "spectral_residual": 8.881784197001252e-15,
+      "metric_tangent_offsite_fraction": 1.0,
+      "condition": 1.1734608382772103
+    },
+    {
+      "N": 4,
+      "k": [
+        0,
+        0,
+        0
+      ],
+      "axis": 2,
+      "commutator": 0.0,
+      "isometry_residual": 8.43769498715119e-15,
+      "spectral_residual": 2.842170943040401e-14,
+      "metric_tangent_offsite_fraction": 0.5773502691896258,
+      "condition": 1.471399387330885
+    },
+    {
+      "N": 4,
+      "k": [
+        0,
+        0,
+        0
+      ],
+      "axis": 3,
+      "commutator": 0.0,
+      "isometry_residual": 3.552713678800501e-15,
+      "spectral_residual": 6.217248937900877e-15,
+      "metric_tangent_offsite_fraction": 1.0,
+      "condition": 1.1734608382772114
+    },
+    {
+      "N": 4,
+      "k": [
+        1,
+        0,
+        1
+      ],
+      "axis": 0,
+      "commutator": 2.2532364878345016e-15,
+      "isometry_residual": 9.111948763821684e-15,
+      "spectral_residual": 3.019806626980426e-14,
+      "metric_tangent_offsite_fraction": 0.4472135954999579,
+      "condition": 1.4713550757897444
+    },
+    {
+      "N": 4,
+      "k": [
+        1,
+        0,
+        1
+      ],
+      "axis": 2,
+      "commutator": 0.0,
+      "isometry_residual": 8.79251776862914e-15,
+      "spectral_residual": 4.440892098500626e-14,
+      "metric_tangent_offsite_fraction": 0.5773502691896258,
+      "condition": 1.471399387330885
+    },
+    {
+      "N": 4,
+      "k": [
+        1,
+        0,
+        1
+      ],
+      "axis": 3,
+      "commutator": 2.2532364878345016e-15,
+      "isometry_residual": 6.936895214610187e-15,
+      "spectral_residual": 1.7763568394002505e-14,
+      "metric_tangent_offsite_fraction": 0.4472135954999579,
+      "condition": 1.471355075789745
+    },
+    {
+      "N": 8,
+      "k": [
+        0,
+        0,
+        0
+      ],
+      "axis": 0,
+      "commutator": 0.0,
+      "isometry_residual": 4.440892098500626e-15,
+      "spectral_residual": 4.263256414560601e-14,
+      "metric_tangent_offsite_fraction": 1.0,
+      "condition": 1.253768309367903
+    },
+    {
+      "N": 8,
+      "k": [
+        0,
+        0,
+        0
+      ],
+      "axis": 2,
+      "commutator": 0.0,
+      "isometry_residual": 1.509903313490213e-14,
+      "spectral_residual": 1.5276668818842154e-13,
+      "metric_tangent_offsite_fraction": 0.5773502691896258,
+      "condition": 2.620750709831778
+    },
+    {
+      "N": 8,
+      "k": [
+        0,
+        0,
+        0
+      ],
+      "axis": 3,
+      "commutator": 0.0,
+      "isometry_residual": 6.217248937900877e-15,
+      "spectral_residual": 3.552713678800501e-14,
+      "metric_tangent_offsite_fraction": 1.0,
+      "condition": 1.253768309367903
+    },
+    {
+      "N": 8,
+      "k": [
+        1,
+        0,
+        1
+      ],
+      "axis": 0,
+      "commutator": 7.105427357601002e-15,
+      "isometry_residual": 8.02209829793866e-15,
+      "spectral_residual": 4.263256414560601e-14,
+      "metric_tangent_offsite_fraction": 0.6785983445458471,
+      "condition": 1.3523866702218053
+    },
+    {
+      "N": 8,
+      "k": [
+        1,
+        0,
+        1
+      ],
+      "axis": 2,
+      "commutator": 0.0,
+      "isometry_residual": 1.421248299031492e-14,
+      "spectral_residual": 1.474376176702208e-13,
+      "metric_tangent_offsite_fraction": 0.5773502691896258,
+      "condition": 2.620750709831778
+    },
+    {
+      "N": 8,
+      "k": [
+        1,
+        0,
+        1
+      ],
+      "axis": 3,
+      "commutator": 7.105427357601002e-15,
+      "isometry_residual": 7.119291619286993e-15,
+      "spectral_residual": 5.861977570020827e-14,
+      "metric_tangent_offsite_fraction": 0.6785983445458471,
+      "condition": 1.3523866702218057
+    }
+  ],
+  "brackets": [
+    {
+      "N": 4,
+      "second_neighbor": 16.0,
+      "nearest_fit_residual": 25.298221281347036,
+      "low_mode_relative_error": 1.1854470610572836
+    },
+    {
+      "N": 8,
+      "second_neighbor": 45.25483399593905,
+      "nearest_fit_residual": 71.55417527999327,
+      "low_mode_relative_error": 0.7330279151598112
+    },
+    {
+      "N": 16,
+      "second_neighbor": 97.96695868546314,
+      "nearest_fit_residual": 154.8993624428391,
+      "low_mode_relative_error": 0.38601628364302387
+    },
+    {
+      "N": 32,
+      "second_neighbor": 199.7724897445158,
+      "nearest_fit_residual": 317.21862849073597,
+      "low_mode_relative_error": 0.1955098819952403
+    }
+  ],
+  "scope": "Exact discrete Cartan homotopy L=d i+i d, F=exp(eps L) commutes with d; pullback positive cochain masses F\u2020F gives exact isospectral gauge orbit. This is a chain automorphism, not yet a physical metric chart or full GR gauge group. Nearest-neighbor vector-field generator closure fails at finite mesh; low-mode convergence tested. Cubical Fourier blocks, no native metric derivation."
+}
