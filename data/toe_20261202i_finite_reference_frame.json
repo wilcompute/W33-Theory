@@ -1,0 +1,36 @@
+{
+  "group": "S3",
+  "one_site_dimension": 18,
+  "two_site_dimension": 324,
+  "one_site_checks": 216,
+  "two_site_checks": 11664,
+  "physical_dimension": 9,
+  "penalty": 4,
+  "spectrum": [
+    {
+      "energy": -1,
+      "multiplicity": 3
+    },
+    {
+      "energy": 1,
+      "multiplicity": 6
+    },
+    {
+      "energy": 3,
+      "multiplicity": 30
+    },
+    {
+      "energy": 5,
+      "multiplicity": 60
+    },
+    {
+      "energy": 7,
+      "multiplicity": 75
+    },
+    {
+      "energy": 9,
+      "multiplicity": 150
+    }
+  ],
+  "scope": "Exact finite nonabelian reference-frame encoding. Dressed swap is gauge invariant, gauge violation gap 2 between physical band and first unphysical band. No spontaneous reference frames, gravitational constraint or propagating graviton."
+}
