@@ -1,0 +1,181 @@
+{
+  "chords": [
+    59,
+    93,
+    139
+  ],
+  "sites": [
+    14,
+    23,
+    34,
+    64,
+    68,
+    77
+  ],
+  "reduced_dimension": 12,
+  "results": [
+    {
+      "rows": [
+        {
+          "mass": 0.025,
+          "omega": 0,
+          "mesh": 16,
+          "winding": -0.5331458222137645,
+          "imaginary": -5.0568281526179134e-14,
+          "min_reduced_singular": 0.5518695765418176
+        },
+        {
+          "mass": 0.025,
+          "omega": 0,
+          "mesh": 32,
+          "winding": -0.6298264071606532,
+          "imaginary": 1.7540868596318847e-13,
+          "min_reduced_singular": 0.551863479805694
+        },
+        {
+          "mass": 0.025,
+          "omega": 0,
+          "mesh": 64,
+          "winding": -0.7690149613754191,
+          "imaginary": 9.898971655281954e-15,
+          "min_reduced_singular": 0.5517214022229032
+        }
+      ],
+      "weak": [
+        1.380449080496318e-19,
+        0,
+        4.313903376550994e-20
+      ],
+      "determinant_lemma_error": 5.620757237357357e-10
+    },
+    {
+      "rows": [
+        {
+          "mass": 0.1,
+          "omega": 0,
+          "mesh": 16,
+          "winding": -0.7480072812050672,
+          "imaginary": 1.2732455010911362e-15,
+          "min_reduced_singular": 0.5421077307230323
+        },
+        {
+          "mass": 0.1,
+          "omega": 0,
+          "mesh": 32,
+          "winding": -0.9263127379582305,
+          "imaginary": 4.2834639902072866e-17,
+          "min_reduced_singular": 0.5418085578921974
+        },
+        {
+          "mass": 0.1,
+          "omega": 0,
+          "mesh": 64,
+          "winding": -0.9962322853837097,
+          "imaginary": 1.363087279830888e-16,
+          "min_reduced_singular": 0.5417148504546944
+        }
+      ],
+      "weak": [
+        0,
+        -2.760898160992636e-19,
+        -9.490587428412187e-20
+      ],
+      "determinant_lemma_error": 6.241221665940664e-12
+    },
+    {
+      "rows": [
+        {
+          "mass": 0.5,
+          "omega": 0,
+          "mesh": 16,
+          "winding": -0.9997544260843452,
+          "imaginary": 6.046930217647412e-17,
+          "min_reduced_singular": 0.47937782673265933
+        },
+        {
+          "mass": 0.5,
+          "omega": 0,
+          "mesh": 32,
+          "winding": -0.9999999905866721,
+          "imaginary": -4.300228494859275e-18,
+          "min_reduced_singular": 0.4790693257050122
+        },
+        {
+          "mass": 0.5,
+          "omega": 0,
+          "mesh": 64,
+          "winding": -1,
+          "imaginary": 5.850279917047101e-18,
+          "min_reduced_singular": 0.4788828115037376
+        }
+      ],
+      "weak": [
+        2.868745745406411e-19,
+        -1.1043592643970545e-18,
+        -3.451122701240795e-20
+      ],
+      "determinant_lemma_error": 5.509385704997658e-13
+    },
+    {
+      "rows": [
+        {
+          "mass": 1.5,
+          "omega": 0,
+          "mesh": 16,
+          "winding": -0.9999953422269982,
+          "imaginary": -2.6397442245670796e-18,
+          "min_reduced_singular": 0.27056633798788143
+        },
+        {
+          "mass": 1.5,
+          "omega": 0,
+          "mesh": 32,
+          "winding": -0.9999999999972939,
+          "imaginary": -1.346482437127966e-17,
+          "min_reduced_singular": 0.2648631646024539
+        },
+        {
+          "mass": 1.5,
+          "omega": 0,
+          "mesh": 64,
+          "winding": -1.0000000000000004,
+          "imaginary": 9.37215641020691e-18,
+          "min_reduced_singular": 0.2636787959645204
+        }
+      ],
+      "weak": [
+        0,
+        0,
+        -4.141347241488954e-19
+      ],
+      "determinant_lemma_error": 2.012568252199307e-14
+    },
+    {
+      "rows": [
+        {
+          "mass": 1.5,
+          "omega": 3.141592653589793,
+          "mesh": 16,
+          "winding": -0.002010827514043511,
+          "imaginary": -1.5564379001504887e-17,
+          "min_reduced_singular": 0.6112422582098778
+        },
+        {
+          "mass": 1.5,
+          "omega": 3.141592653589793,
+          "mesh": 32,
+          "winding": -0.0000024572642817324096,
+          "imaginary": -3.0655094220778986e-18,
+          "min_reduced_singular": 0.6109033676414848
+        }
+      ],
+      "weak": [
+        5.14497198016687e-22,
+        9.404309360881166e-19,
+        -5.1766840518611925e-20
+      ],
+      "determinant_lemma_error": 6.9956851775766705e-12
+    }
+  ],
+  "scope": "Numerical GL winding quadrature; exact stabilization to selected endpoints, no interval-certified gap. Original coarse c0 discards selected deck axis. Fine folding preserves total strong winding, if primitive seam gapped."
+}

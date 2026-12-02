@@ -1,0 +1,487 @@
+{
+  "invariant_dimension": 32,
+  "invariance_residual": 6.487558476519958e-15,
+  "rows": [
+    {
+      "g": 0.2,
+      "ramp": 2,
+      "order": 0,
+      "flat": 50.5687935037108,
+      "duration": 109.1375870074216,
+      "peak_CD_norm": 0,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 0.03165374616373051,
+        "worst_leakage": 0.05451237752931694,
+        "twirl_error": 0.03166756986683028,
+        "average_leakage": 0.03152933283583359
+      },
+      "noisy": [
+        {
+          "infidelity": 0.03173530983120987,
+          "worst_leakage": 0.05479876584928048,
+          "twirl_error": 0.03174948480687623,
+          "average_leakage": 0.031607735050211416
+        },
+        {
+          "infidelity": 0.031571611430490476,
+          "worst_leakage": 0.054216693218229785,
+          "twirl_error": 0.031585466207289414,
+          "average_leakage": 0.03144691843930125
+        }
+      ],
+      "local_phase_fit": 1.9080054847130927e-12
+    },
+    {
+      "g": 0.2,
+      "ramp": 2,
+      "order": 1,
+      "flat": 51.07334776238467,
+      "duration": 110.14669552476934,
+      "peak_CD_norm": 0.222505802604224,
+      "offblock_AGP_relative_residual": 0.23191572405089825,
+      "nominal": {
+        "infidelity": 0.0003791836441729979,
+        "worst_leakage": 0.0007243312968634507,
+        "twirl_error": 0.0003791860547208703,
+        "average_leakage": 0.00037916194924159097
+      },
+      "noisy": [
+        {
+          "infidelity": 0.00037105711695972765,
+          "worst_leakage": 0.0007047124726309786,
+          "twirl_error": 0.00037123825386042864,
+          "average_leakage": 0.00036942688485430697
+        },
+        {
+          "infidelity": 0.000390704184645041,
+          "worst_leakage": 0.0007442705636270618,
+          "twirl_error": 0.00039088596488279226,
+          "average_leakage": 0.00038906816250894316
+        }
+      ],
+      "local_phase_fit": 1.5969606238540013e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 2,
+      "order": 2,
+      "flat": 51.07773034998159,
+      "duration": 110.15546069996319,
+      "peak_CD_norm": 0.16716150484961334,
+      "offblock_AGP_relative_residual": 0.17396516136258422,
+      "nominal": {
+        "infidelity": 0.0002572859590237453,
+        "worst_leakage": 0.0005079649064707062,
+        "twirl_error": 0.000257287226547831,
+        "average_leakage": 0.0002572745513076402
+      },
+      "noisy": [
+        {
+          "infidelity": 0.00025236185513022313,
+          "worst_leakage": 0.0004946543923781498,
+          "twirl_error": 0.00025254195138102453,
+          "average_leakage": 0.0002507409888699019
+        },
+        {
+          "infidelity": 0.00026556847955971907,
+          "worst_leakage": 0.00052152375211716,
+          "twirl_error": 0.0002657490806060592,
+          "average_leakage": 0.0002639430701414369
+        }
+      ],
+      "local_phase_fit": 1.598763512569821e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 2,
+      "order": -1,
+      "flat": 51.08526334554896,
+      "duration": 110.17052669109792,
+      "peak_CD_norm": 0.12839483027169094,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 0,
+        "worst_leakage": 5.884921117474474e-15,
+        "twirl_error": 0,
+        "average_leakage": 4.440892098500626e-16
+      },
+      "noisy": [
+        {
+          "infidelity": 0.000001621791185679733,
+          "worst_leakage": 1.4880226828495324e-8,
+          "twirl_error": 0.0000018005531643439099,
+          "average_leakage": 1.2933381920987586e-8
+        },
+        {
+          "infidelity": 0.0000016253110989294939,
+          "worst_leakage": 1.4738971931826939e-8,
+          "twirl_error": 0.00000180444156283599,
+          "average_leakage": 1.3136925436363356e-8
+        }
+      ],
+      "local_phase_fit": 1.6018283265505447e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 5,
+      "order": 0,
+      "flat": 48.683592741094486,
+      "duration": 117.36718548218897,
+      "peak_CD_norm": 0,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 0.00023468762218581407,
+        "worst_leakage": 0.00046531472239541224,
+        "twirl_error": 0.0002346886895360223,
+        "average_leakage": 0.00023467801603471727
+      },
+      "noisy": [
+        {
+          "infidelity": 0.00023352185536795744,
+          "worst_leakage": 0.0004593370290947587,
+          "twirl_error": 0.00023370199487404708,
+          "average_leakage": 0.0002319005998125956
+        },
+        {
+          "infidelity": 0.0002390682616311146,
+          "worst_leakage": 0.0004712675120360918,
+          "twirl_error": 0.00023924882821169113,
+          "average_leakage": 0.0002374431624070361
+        }
+      ],
+      "local_phase_fit": 3.7990055569194005e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 5,
+      "order": 1,
+      "flat": 48.827532845484704,
+      "duration": 117.65506569096941,
+      "peak_CD_norm": 0.0890023210416896,
+      "offblock_AGP_relative_residual": 0.23191572405089825,
+      "nominal": {
+        "infidelity": 0.00007216278029109624,
+        "worst_leakage": 0.00014585922357660116,
+        "twirl_error": 0.00007216288925870895,
+        "average_leakage": 0.00007216179958347002
+      },
+      "noisy": [
+        {
+          "infidelity": 0.00007320362492058141,
+          "worst_leakage": 0.0001446422023583218,
+          "twirl_error": 0.000073382536217248,
+          "average_leakage": 0.00007159342325258056
+        },
+        {
+          "infidelity": 0.00007433966708925155,
+          "worst_leakage": 0.0001470677483514048,
+          "twirl_error": 0.00007451894715893026,
+          "average_leakage": 0.00007272614646069986
+        }
+      ],
+      "local_phase_fit": 1.5302828202027728e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 5,
+      "order": 2,
+      "flat": 48.82931575443692,
+      "duration": 117.65863150887384,
+      "peak_CD_norm": 0.06686460193984534,
+      "offblock_AGP_relative_residual": 0.17396516136258422,
+      "nominal": {
+        "infidelity": 0.00004634861470387275,
+        "worst_leakage": 0.00009534574874992669,
+        "twirl_error": 0.00004634866286112871,
+        "average_leakage": 0.00004634818129090057
+      },
+      "noisy": [
+        {
+          "infidelity": 0.00004753443513305644,
+          "worst_leakage": 0.00009443141267090907,
+          "twirl_error": 0.000047713286366324326,
+          "average_leakage": 0.000045924774035976945
+        },
+        {
+          "infidelity": 0.00004838266647988476,
+          "worst_leakage": 0.00009625611651251037,
+          "twirl_error": 0.000048561884625430984,
+          "average_leakage": 0.00004676970317107898
+        }
+      ],
+      "local_phase_fit": 1.5317166963435167e-13
+    },
+    {
+      "g": 0.2,
+      "ramp": 5,
+      "order": -1,
+      "flat": 48.832295157492,
+      "duration": 117.664590314984,
+      "peak_CD_norm": 0.05135793210867642,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 0,
+        "worst_leakage": 5.731707100936262e-15,
+        "twirl_error": 0,
+        "average_leakage": 0
+      },
+      "noisy": [
+        {
+          "infidelity": 0.0000016088381703527332,
+          "worst_leakage": 1.0827699905611847e-9,
+          "twirl_error": 0.0000017875396632893725,
+          "average_leakage": 5.247353662696241e-10
+        },
+        {
+          "infidelity": 0.0000016121279293734858,
+          "worst_leakage": 1.0951229505441165e-9,
+          "twirl_error": 0.0000017911943365200855,
+          "average_leakage": 5.302661643113993e-10
+        }
+      ],
+      "local_phase_fit": 1.524445183473385e-13
+    },
+    {
+      "g": 0.3,
+      "ramp": 2,
+      "order": 0,
+      "flat": 21.984251443878087,
+      "duration": 51.96850288775617,
+      "peak_CD_norm": 0,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 0.06335131297492558,
+        "worst_leakage": 0.12557026177267824,
+        "twirl_error": 0.06343793661176678,
+        "average_leakage": 0.06257170024335679
+      },
+      "noisy": [
+        {
+          "infidelity": 0.063076413776191,
+          "worst_leakage": 0.12488277318699129,
+          "twirl_error": 0.0631620831880455,
+          "average_leakage": 0.062305389069502004
+        },
+        {
+          "infidelity": 0.06362657743669475,
+          "worst_leakage": 0.1262472757926885,
+          "twirl_error": 0.06371464147362083,
+          "average_leakage": 0.06283400110436077
+        }
+      ],
+      "local_phase_fit": 5.285122955211739e-14
+    },
+    {
+      "g": 0.3,
+      "ramp": 2,
+      "order": 1,
+      "flat": 22.011102849469914,
+      "duration": 52.02220569893983,
+      "peak_CD_norm": 0.33644320044154996,
+      "offblock_AGP_relative_residual": 0.33949240106367407,
+      "nominal": {
+        "infidelity": 0.002036108848476048,
+        "worst_leakage": 0.003876603374193568,
+        "twirl_error": 0.00203617681678947,
+        "average_leakage": 0.002035497133656028
+      },
+      "noisy": [
+        {
+          "infidelity": 0.0020286951474132175,
+          "worst_leakage": 0.0038593522368383397,
+          "twirl_error": 0.0020289472950636434,
+          "average_leakage": 0.0020264258185598294
+        },
+        {
+          "infidelity": 0.0020470402881910266,
+          "worst_leakage": 0.0038943406914165282,
+          "twirl_error": 0.0020472939998397166,
+          "average_leakage": 0.0020447568833554808
+        }
+      ],
+      "local_phase_fit": 5.1232311804643904e-14
+    },
+    {
+      "g": 0.3,
+      "ramp": 2,
+      "order": 2,
+      "flat": 22.032959961702886,
+      "duration": 52.06591992340577,
+      "peak_CD_norm": 0.2555871312291871,
+      "offblock_AGP_relative_residual": 0.2571641285389087,
+      "nominal": {
+        "infidelity": 0.0012919226756638036,
+        "worst_leakage": 0.0024982702790908398,
+        "twirl_error": 0.0012919518362377591,
+        "average_leakage": 0.0012916602304982039
+      },
+      "noisy": [
+        {
+          "infidelity": 0.0012848838534316176,
+          "worst_leakage": 0.0024821537467921363,
+          "twirl_error": 0.0012850975610663173,
+          "average_leakage": 0.0012829604847208742
+        },
+        {
+          "infidelity": 0.001302498168497479,
+          "worst_leakage": 0.0025148639796863897,
+          "twirl_error": 0.001302712957455876,
+          "average_leakage": 0.0013005650678782343
+        }
+      ],
+      "local_phase_fit": 5.0737586996791184e-14
+    },
+    {
+      "g": 0.3,
+      "ramp": 2,
+      "order": -1,
+      "flat": 22.065452535514716,
+      "duration": 52.13090507102943,
+      "peak_CD_norm": 0.20212252822227067,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 1.5543122344752192e-15,
+        "worst_leakage": 7.327835776969449e-15,
+        "twirl_error": 1.7763568394002505e-15,
+        "average_leakage": 1.3322676295501878e-15
+      },
+      "noisy": [
+        {
+          "infidelity": 0.0000017191639913871626,
+          "worst_leakage": 1.309294950400402e-7,
+          "twirl_error": 0.0000019024629926978065,
+          "average_leakage": 6.947298070159036e-8
+        },
+        {
+          "infidelity": 0.0000017228175668293488,
+          "worst_leakage": 1.315731165403615e-7,
+          "twirl_error": 0.0000019064976418681212,
+          "average_leakage": 6.969689536617807e-8
+        }
+      ],
+      "local_phase_fit": 5.102800490722269e-14
+    },
+    {
+      "g": 0.3,
+      "ramp": 5,
+      "order": 0,
+      "flat": 19.634858760097252,
+      "duration": 59.269717520194504,
+      "peak_CD_norm": 0,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 0.0006281351336560048,
+        "worst_leakage": 0.0009125218588085864,
+        "twirl_error": 0.0006281369464004039,
+        "average_leakage": 0.0006281188189577458
+      },
+      "noisy": [
+        {
+          "infidelity": 0.0006241441429459815,
+          "worst_leakage": 0.0009006985272207776,
+          "twirl_error": 0.0006243291224719005,
+          "average_leakage": 0.0006224793272137097
+        },
+        {
+          "infidelity": 0.0006355655837558816,
+          "worst_leakage": 0.0009246727058443662,
+          "twirl_error": 0.0006357510671596289,
+          "average_leakage": 0.0006338962331242648
+        }
+      ],
+      "local_phase_fit": 4.5509699364447456e-14
+    },
+    {
+      "g": 0.3,
+      "ramp": 5,
+      "order": 1,
+      "flat": 19.79292824216112,
+      "duration": 59.58585648432224,
+      "peak_CD_norm": 0.13457728017662,
+      "offblock_AGP_relative_residual": 0.33949240106367407,
+      "nominal": {
+        "infidelity": 0.0005100963223187982,
+        "worst_leakage": 0.001118388578156666,
+        "twirl_error": 0.0005101037286030508,
+        "average_leakage": 0.0005100296657628567
+      },
+      "noisy": [
+        {
+          "infidelity": 0.0005088660559556812,
+          "worst_leakage": 0.0011117799271540168,
+          "twirl_error": 0.0005090569929444566,
+          "average_leakage": 0.0005071476230603666
+        },
+        {
+          "infidelity": 0.0005146545069248942,
+          "worst_leakage": 0.001125041423708175,
+          "twirl_error": 0.0005148459934837257,
+          "average_leakage": 0.0005129311278947446
+        }
+      ],
+      "local_phase_fit": 4.5972350088941977e-14
+    },
+    {
+      "g": 0.3,
+      "ramp": 5,
+      "order": 2,
+      "flat": 19.797583263144027,
+      "duration": 59.595166526288054,
+      "peak_CD_norm": 0.10223485249167481,
+      "offblock_AGP_relative_residual": 0.2571641285389087,
+      "nominal": {
+        "infidelity": 0.0003290404957355664,
+        "worst_leakage": 0.0007215694797876243,
+        "twirl_error": 0.00032904357893348557,
+        "average_leakage": 0.0003290127469557369
+      },
+      "noisy": [
+        {
+          "infidelity": 0.00032849060522155415,
+          "worst_leakage": 0.00071659373249078,
+          "twirl_error": 0.0003286772691200035,
+          "average_leakage": 0.0003268106301348439
+        },
+        {
+          "infidelity": 0.00033291751566855154,
+          "worst_leakage": 0.0007265877274942875,
+          "twirl_error": 0.0003331046353788336,
+          "average_leakage": 0.00033123343827567986
+        }
+      ],
+      "local_phase_fit": 4.5120570447111454e-14
+    },
+    {
+      "g": 0.3,
+      "ramp": 5,
+      "order": -1,
+      "flat": 19.806008367937494,
+      "duration": 59.61201673587499,
+      "peak_CD_norm": 0.08084901128890824,
+      "offblock_AGP_relative_residual": 0,
+      "nominal": {
+        "infidelity": 3.3306690738754696e-16,
+        "worst_leakage": 5.704095755982426e-15,
+        "twirl_error": 4.440892098500626e-16,
+        "average_leakage": 2.220446049250313e-16
+      },
+      "noisy": [
+        {
+          "infidelity": 0.0000016496049917158473,
+          "worst_leakage": 3.307417127828626e-9,
+          "twirl_error": 0.000001832689321523695,
+          "average_leakage": 1.846023556240084e-9
+        },
+        {
+          "infidelity": 0.000001652971156840266,
+          "worst_leakage": 3.3970233415978188e-9,
+          "twirl_error": 0.0000018364253393521324,
+          "average_leakage": 1.8835160098262804e-9
+        }
+      ],
+      "local_phase_fit": 4.55601580889454e-14
+    }
+  ],
+  "scope": "Exact low-band projector CD vs 1/2 nested commutator controls. Assumes direct availability of auxiliary Hamiltonians, ideal local phase corrections; no compilation or physical energy/CSS implementation."
+}
