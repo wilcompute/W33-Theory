@@ -1,0 +1,347 @@
+{
+  "smCentralizerRoots": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  ],
+  "su5CentralizerRoots": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  ],
+  "centralizerSMdim": 5,
+  "centralizerSU5dim": 4,
+  "minimalNilpotentRank27": 6,
+  "hyperchargeRank": 25,
+  "splitAdjointRank": 27,
+  "traceY2": 180,
+  "traceY_A_times7": 1260,
+  "budget": [
+    {
+      "pairs": 1,
+      "MNsectors": 0,
+      "b0": 21,
+      "rankBound": 0,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 1,
+      "b0": 18,
+      "rankBound": 6,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 2,
+      "b0": 15,
+      "rankBound": 12,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 3,
+      "b0": 12,
+      "rankBound": 18,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 4,
+      "b0": 9,
+      "rankBound": 24,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 5,
+      "b0": 6,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": true
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 6,
+      "b0": 3,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": true
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 7,
+      "b0": 0,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": false
+    },
+    {
+      "pairs": 1,
+      "MNsectors": 8,
+      "b0": -3,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": false
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 0,
+      "b0": 15,
+      "rankBound": 0,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 1,
+      "b0": 12,
+      "rankBound": 6,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 2,
+      "b0": 9,
+      "rankBound": 12,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 3,
+      "b0": 6,
+      "rankBound": 18,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 4,
+      "b0": 3,
+      "rankBound": 24,
+      "enoughRank": false,
+      "strictAF": true
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 5,
+      "b0": 0,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": false
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 6,
+      "b0": -3,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": false
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 7,
+      "b0": -6,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": false
+    },
+    {
+      "pairs": 2,
+      "MNsectors": 8,
+      "b0": -9,
+      "rankBound": 27,
+      "enoughRank": true,
+      "strictAF": false
+    }
+  ],
+  "sqcd": [
+    {
+      "Nc": 2,
+      "bE6": 3,
+      "bHidden": -21
+    },
+    {
+      "Nc": 3,
+      "bE6": -3,
+      "bHidden": -18
+    },
+    {
+      "Nc": 4,
+      "bE6": -9,
+      "bHidden": -15
+    },
+    {
+      "Nc": 5,
+      "bE6": -15,
+      "bHidden": -12
+    },
+    {
+      "Nc": 6,
+      "bE6": -21,
+      "bHidden": -9
+    },
+    {
+      "Nc": 7,
+      "bE6": -27,
+      "bHidden": -6
+    },
+    {
+      "Nc": 8,
+      "bE6": -33,
+      "bHidden": -3
+    },
+    {
+      "Nc": 9,
+      "bE6": -39,
+      "bHidden": 0
+    },
+    {
+      "Nc": 10,
+      "bE6": -45,
+      "bHidden": 3
+    },
+    {
+      "Nc": 11,
+      "bE6": -51,
+      "bHidden": 6
+    },
+    {
+      "Nc": 12,
+      "bE6": -57,
+      "bHidden": 9
+    },
+    {
+      "Nc": 13,
+      "bE6": -63,
+      "bHidden": 12
+    },
+    {
+      "Nc": 14,
+      "bE6": -69,
+      "bHidden": 15
+    },
+    {
+      "Nc": 15,
+      "bE6": -75,
+      "bHidden": 18
+    },
+    {
+      "Nc": 16,
+      "bE6": -81,
+      "bHidden": 21
+    },
+    {
+      "Nc": 17,
+      "bE6": -87,
+      "bHidden": 24
+    },
+    {
+      "Nc": 18,
+      "bE6": -93,
+      "bHidden": 27
+    },
+    {
+      "Nc": 19,
+      "bE6": -99,
+      "bHidden": 30
+    },
+    {
+      "Nc": 20,
+      "bE6": -105,
+      "bHidden": 33
+    },
+    {
+      "Nc": 21,
+      "bE6": -111,
+      "bHidden": 36
+    },
+    {
+      "Nc": 22,
+      "bE6": -117,
+      "bHidden": 39
+    },
+    {
+      "Nc": 23,
+      "bE6": -123,
+      "bHidden": 42
+    },
+    {
+      "Nc": 24,
+      "bE6": -129,
+      "bHidden": 45
+    },
+    {
+      "Nc": 25,
+      "bE6": -135,
+      "bHidden": 48
+    },
+    {
+      "Nc": 26,
+      "bE6": -141,
+      "bHidden": 51
+    },
+    {
+      "Nc": 27,
+      "bE6": -147,
+      "bHidden": 54
+    },
+    {
+      "Nc": 28,
+      "bE6": -153,
+      "bHidden": 57
+    },
+    {
+      "Nc": 29,
+      "bE6": -159,
+      "bHidden": 60
+    },
+    {
+      "Nc": 30,
+      "bE6": -165,
+      "bHidden": 63
+    }
+  ],
+  "scope": "Ordinary vectorlike hidden SU(Nc) SQCD with 27 flavors gauging E6 and replacing elementary adjoint, keeping two Higgs pairs: bE6=15-6Nc, bhidden=3Nc-27 (no simultaneous AF). Non-Lagrangian MN E6 rank-one sector k=6 costs k/2=3 in weak N=1 gauging; its Higgs-branch moment map lies in minimal nilpotent orbit. If unbroken SM includes Y, every individual moment map commutes with Y; trace(Y μ)=0 since each Y-eigenspace restriction is nilpotent. Thus no sum of such maps can equal either nonzero-hypercharge semisimple VEV. Stronger native root result: SM centralizer derived sl2 equals SU5 centralizer derived sl2, so each nilpotent moment map preserving SM is SU5 invariant. Does not exclude deformations changing chiral ring, nonminimal sectors, elementary adjoint retained, or other composite operators."
+}
