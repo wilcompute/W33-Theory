@@ -1,0 +1,81 @@
+{
+  "start": {
+    "t": 0,
+    "moment": -4.74425624896746e-8,
+    "curvature": 9.158849736038799e-7,
+    "ward_error": 0,
+    "gap": 0.9461233653420054,
+    "action": 0.675425525966884,
+    "max_link_dev": 0.03999733338666618
+  },
+  "end": {
+    "t": 0.2,
+    "moment": -1.8384201938559386e-9,
+    "curvature": 2.4242500919117278e-8,
+    "ward_error": 0,
+    "gap": 0.9790186109802148,
+    "action": 0.03369421527106109,
+    "max_link_dev": 0.03672576960234983
+  },
+  "quadrature": [
+    {
+      "t": 0.0067530485796848064,
+      "moment": -4.1666645744786734e-8,
+      "curvature": 7.97524610748532e-7,
+      "ward_error": 0,
+      "gap": 0.9480678219674622,
+      "action": 0.5934854588580132,
+      "max_link_dev": 0.039527083520150136
+    },
+    {
+      "t": 0.033879061353373555,
+      "moment": -2.50378068278323e-8,
+      "curvature": 4.6043513907253943e-7,
+      "ward_error": 0,
+      "gap": 0.9550180824994989,
+      "action": 0.3608781030665096,
+      "max_link_dev": 0.03801604412851261
+    },
+    {
+      "t": 0.07613808139168032,
+      "moment": -1.1837650637502861e-8,
+      "curvature": 2.0170859611360952e-7,
+      "ward_error": 0,
+      "gap": 0.9634883071399682,
+      "action": 0.17805311362838694,
+      "max_link_dev": 0.036696429903696495
+    },
+    {
+      "t": 0.1238619186083197,
+      "moment": -5.4525980397457374e-9,
+      "curvature": 8.425712003937906e-8,
+      "ward_error": 0,
+      "gap": 0.970709236158564,
+      "action": 0.08794335151786914,
+      "max_link_dev": 0.036779812923521574
+    },
+    {
+      "t": 0.16612093864662647,
+      "moment": -2.919450736715845e-9,
+      "curvature": 4.126369488212779e-8,
+      "ward_error": 0,
+      "gap": 0.9757123721981981,
+      "action": 0.050520680971818166,
+      "max_link_dev": 0.03677438101620288
+    },
+    {
+      "t": 0.1932469514203152,
+      "moment": -2.010856703371644e-9,
+      "curvature": 2.687835015119383e-8,
+      "ward_error": 0,
+      "gap": 0.9784024623636198,
+      "action": 0.036437742182859445,
+      "max_link_dev": 0.036737662678355196
+    }
+  ],
+  "integral": 4.5604142272397545e-8,
+  "moment_change": 4.560414229581866e-8,
+  "residual": 2.3421116118626546e-17,
+  "flow_gauge_covariance": 4.777045462952186e-16,
+  "scope": "Finite-time Wilson flow transgression on inhomogeneous 2^4 nonabelian SM links. Analytic relative connection identity; numerical vertical Ward test only. No absolute local current, full refinement, or all-path gap certificate."
+}

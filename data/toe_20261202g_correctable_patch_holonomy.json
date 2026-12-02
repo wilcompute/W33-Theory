@@ -1,0 +1,108 @@
+{
+  "a": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "b": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "c": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "d": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "phase": 2,
+  "single_projection": 0,
+  "curvature_norm": 4.242640687119286,
+  "curvature_real": [
+    [
+      0,
+      1.4181849812078784e-15,
+      7.211110073938364e-16
+    ],
+    [
+      7.211110073938364e-16,
+      0,
+      1.4181849812078784e-15
+    ],
+    [
+      1.4181849812078784e-15,
+      7.211110073938364e-16,
+      0
+    ]
+  ],
+  "curvature_imag": [
+    [
+      0,
+      1.7320508075688776,
+      1.7320508075688776
+    ],
+    [
+      1.7320508075688776,
+      0,
+      1.7320508075688776
+    ],
+    [
+      1.7320508075688776,
+      1.7320508075688776,
+      0
+    ]
+  ],
+  "rows": [
+    {
+      "h": 0.1,
+      "curvature_error": 0.3014213016531001,
+      "opposite_error": 8.786702675224698,
+      "holonomy_distance": 0.04543866515362879
+    },
+    {
+      "h": 0.05,
+      "curvature_error": 0.16749863930969003,
+      "opposite_error": 8.652780013528822,
+      "holonomy_distance": 0.011025320394722501
+    },
+    {
+      "h": 0.02,
+      "curvature_error": 0.07092100357472372,
+      "opposite_error": 8.556202377813108,
+      "holonomy_distance": 0.0017254245692619155
+    },
+    {
+      "h": 0.01,
+      "curvature_error": 0.036104072861680325,
+      "opposite_error": 8.521385447100247,
+      "holonomy_distance": 0.00042787447436625175
+    },
+    {
+      "h": 0.005,
+      "curvature_error": 0.018211941219003883,
+      "opposite_error": 8.503493315457575,
+      "holonomy_distance": 0.000106521315682947
+    }
+  ],
+  "scope": "Exact CSS Pauli support and syndrome test plus finite 2187D code-frame Berry holonomy. Local pair controls individually correctable but overlapping union logical; geometric code deformation supplied, no dynamical adiabatic protection or graviton."
+}

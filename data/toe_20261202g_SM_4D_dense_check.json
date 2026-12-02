@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "dense_error": 6.01872495561344e-17,
+      "L": 2,
+      "volume": 16,
+      "min_gap": 0.9978753519917208,
+      "distances": [
+        {
+          "distance": 0,
+          "count": 1,
+          "rms": 1.8050735438604887e-7,
+          "maximum": 1.8050735438604887e-7
+        },
+        {
+          "distance": 1,
+          "count": 4,
+          "rms": 9.931097907800996e-8,
+          "maximum": 1.4903579414813786e-7
+        },
+        {
+          "distance": 2,
+          "count": 6,
+          "rms": 7.379799511881289e-8,
+          "maximum": 1.5458313791744158e-7
+        },
+        {
+          "distance": 3,
+          "count": 4,
+          "rms": 7.027921870205679e-8,
+          "maximum": 1.0054134683688339e-7
+        },
+        {
+          "distance": 4,
+          "count": 1,
+          "rms": 1.1271216552742762e-7,
+          "maximum": 1.1271216552742762e-7
+        }
+      ],
+      "curvature": [
+        -1.8050735438604887e-7,
+        -2.4615089687046163e-8,
+        -1.3667184788490378e-8,
+        -9.055087003853183e-8,
+        -1.2824320544972954e-7,
+        -1.1516384420775672e-8,
+        -1.0611160352147088e-8,
+        -1.0054134683688339e-7,
+        -1.4903579414813786e-7,
+        -1.2740753811960223e-8,
+        -1.318739043014606e-8,
+        -9.114415430232476e-8,
+        -1.5458313791744158e-7,
+        -2.0706042452109917e-8,
+        -3.0201239116914793e-8,
+        -1.1271216552742762e-7
+      ]
+    }
+  ],
+  "noncommuting_norm": 0.001837656976496452,
+  "analytic_gap_lower": 0.36,
+  "scope": "Independent dense real-space replay of 4D hypercubic Wilson comparator, full 5bar+10 SM quotient noncommuting constant links and local independently varying link derivatives; exact Fourier block expression, not native refinement or complete gauge current."
+}

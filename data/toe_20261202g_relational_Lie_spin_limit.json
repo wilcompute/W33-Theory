@@ -1,0 +1,189 @@
+{
+  "rows": [
+    {
+      "L": 8,
+      "d": 1,
+      "n": 8,
+      "history": [
+        {
+          "depth": 0,
+          "dimension": 16,
+          "maxRange": 1
+        },
+        {
+          "depth": 1,
+          "dimension": 32,
+          "maxRange": 2
+        },
+        {
+          "depth": 2,
+          "dimension": 56,
+          "maxRange": 4
+        }
+      ],
+      "fullDimension": 56
+    },
+    {
+      "L": 12,
+      "d": 1,
+      "n": 12,
+      "history": [
+        {
+          "depth": 0,
+          "dimension": 24,
+          "maxRange": 1
+        },
+        {
+          "depth": 1,
+          "dimension": 48,
+          "maxRange": 2
+        },
+        {
+          "depth": 2,
+          "dimension": 96,
+          "maxRange": 4
+        },
+        {
+          "depth": 3,
+          "dimension": 132,
+          "maxRange": 6
+        }
+      ],
+      "fullDimension": 132
+    },
+    {
+      "L": 4,
+      "d": 2,
+      "n": 16,
+      "history": [
+        {
+          "depth": 0,
+          "dimension": 64,
+          "maxRange": 1
+        },
+        {
+          "depth": 1,
+          "dimension": 160,
+          "maxRange": 2
+        },
+        {
+          "depth": 2,
+          "dimension": 240,
+          "maxRange": 4
+        }
+      ],
+      "fullDimension": 240
+    },
+    {
+      "L": 3,
+      "d": 3,
+      "n": 27,
+      "history": [
+        {
+          "depth": 0,
+          "dimension": 162,
+          "maxRange": 1
+        },
+        {
+          "depth": 1,
+          "dimension": 486,
+          "maxRange": 2
+        },
+        {
+          "depth": 2,
+          "dimension": 702,
+          "maxRange": 3
+        }
+      ],
+      "fullDimension": 702
+    }
+  ],
+  "commutatorChecks": 60,
+  "spin": [
+    {
+      "N": 10,
+      "nmax": 1,
+      "commutatorError": 0.1,
+      "raisingRelativeError": 0.025320565519103666,
+      "singleOscillatorGapAtNmax": 0.85
+    },
+    {
+      "N": 10,
+      "nmax": 4,
+      "commutatorError": 0.4,
+      "raisingRelativeError": 0.10557280900008414,
+      "singleOscillatorGapAtNmax": 0.55
+    },
+    {
+      "N": 10,
+      "nmax": 8,
+      "commutatorError": 0.8,
+      "raisingRelativeError": 0.2254033307585166,
+      "singleOscillatorGapAtNmax": 0.15000000000000002
+    },
+    {
+      "N": 100,
+      "nmax": 1,
+      "commutatorError": 0.01,
+      "raisingRelativeError": 0.0025031328369998773,
+      "singleOscillatorGapAtNmax": 0.985
+    },
+    {
+      "N": 100,
+      "nmax": 4,
+      "commutatorError": 0.04,
+      "raisingRelativeError": 0.01005050633883342,
+      "singleOscillatorGapAtNmax": 0.955
+    },
+    {
+      "N": 100,
+      "nmax": 8,
+      "commutatorError": 0.08,
+      "raisingRelativeError": 0.020204102886728803,
+      "singleOscillatorGapAtNmax": 0.915
+    },
+    {
+      "N": 1000,
+      "nmax": 1,
+      "commutatorError": 0.001,
+      "raisingRelativeError": 0.00025003125781486446,
+      "singleOscillatorGapAtNmax": 0.9985
+    },
+    {
+      "N": 1000,
+      "nmax": 4,
+      "commutatorError": 0.004,
+      "raisingRelativeError": 0.0010005005006258338,
+      "singleOscillatorGapAtNmax": 0.9955
+    },
+    {
+      "N": 1000,
+      "nmax": 8,
+      "commutatorError": 0.008,
+      "raisingRelativeError": 0.0020020040100280356,
+      "singleOscillatorGapAtNmax": 0.9915
+    },
+    {
+      "N": 10000,
+      "nmax": 1,
+      "commutatorError": 0.0001,
+      "raisingRelativeError": 0.000025000312507850175,
+      "singleOscillatorGapAtNmax": 0.99985
+    },
+    {
+      "N": 10000,
+      "nmax": 4,
+      "commutatorError": 0.0004,
+      "raisingRelativeError": 0.00010000500050000305,
+      "singleOscillatorGapAtNmax": 0.99955
+    },
+    {
+      "N": 10000,
+      "nmax": 8,
+      "commutatorError": 0.0008,
+      "raisingRelativeError": 0.00020002000400098918,
+      "singleOscillatorGapAtNmax": 0.99915
+    }
+  ],
+  "scope": "Exact relational matrix Lie closure and spin-one collective commutator bound. Discrete transformations do not obey ordinary pointwise Leibniz; no nonlinear Einstein closure. Spin limit assumes low occupation, no dynamical protection of that regime."
+}

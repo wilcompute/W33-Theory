@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "logical": "X",
+      "phase": 0,
+      "norm": 4.242640687119286,
+      "loop_error": 0.0182119412049817,
+      "supportA": [
+        0,
+        1
+      ],
+      "supportB": [
+        1,
+        3
+      ]
+    },
+    {
+      "logical": "X",
+      "phase": 1,
+      "norm": 4.242640687119285,
+      "loop_error": 0.018211941215121402,
+      "supportA": [
+        0,
+        1
+      ],
+      "supportB": [
+        1,
+        3
+      ]
+    },
+    {
+      "logical": "Z",
+      "phase": 0,
+      "norm": 4.242640687119286,
+      "loop_error": 0.018529721403551986,
+      "supportA": [
+        1,
+        2
+      ],
+      "supportB": [
+        2,
+        4
+      ]
+    },
+    {
+      "logical": "Z",
+      "phase": 1,
+      "norm": 4.242640687119286,
+      "loop_error": 0.018529721403552888,
+      "supportA": [
+        1,
+        2
+      ],
+      "supportB": [
+        2,
+        4
+      ]
+    }
+  ],
+  "lie_rank_history": [
+    4,
+    8,
+    8
+  ],
+  "scope": "Supplied two-parameter deformations of seven-qutrit CSS projector; numerical Lie closure su3 from four exact Pauli-derived curvatures. Not fault-tolerant physical gates or emergence of gravity."
+}

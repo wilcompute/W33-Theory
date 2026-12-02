@@ -1,0 +1,510 @@
+{
+  "rows": [
+    {
+      "L": 2,
+      "p": 3,
+      "n": 48,
+      "rankX": 21,
+      "rankZ": 7,
+      "k": 20,
+      "expected_semisimple": 20,
+      "logical_X_weight_le2": 2,
+      "logical_Z_weight_le2": 2,
+      "witnessX": [
+        2,
+        1,
+        8,
+        1
+      ],
+      "witnessZ": [
+        5,
+        1,
+        11,
+        1
+      ]
+    },
+    {
+      "L": 2,
+      "p": 5,
+      "n": 48,
+      "rankX": 21,
+      "rankZ": 7,
+      "k": 20,
+      "expected_semisimple": 20,
+      "logical_X_weight_le2": 2,
+      "logical_Z_weight_le2": 2,
+      "witnessX": [
+        2,
+        1,
+        8,
+        1
+      ],
+      "witnessZ": [
+        5,
+        1,
+        11,
+        1
+      ]
+    },
+    {
+      "L": 3,
+      "p": 3,
+      "n": 162,
+      "rankX": 75,
+      "rankZ": 23,
+      "k": 64,
+      "expected_semisimple": 58,
+      "logical_X_weight_le2": null,
+      "logical_Z_weight_le2": null,
+      "witnessX": [],
+      "witnessZ": []
+    },
+    {
+      "L": 3,
+      "p": 5,
+      "n": 162,
+      "rankX": 78,
+      "rankZ": 26,
+      "k": 58,
+      "expected_semisimple": 58,
+      "logical_X_weight_le2": null,
+      "logical_Z_weight_le2": null,
+      "witnessX": [],
+      "witnessZ": []
+    },
+    {
+      "L": 4,
+      "p": 3,
+      "n": 384,
+      "rankX": 189,
+      "rankZ": 63,
+      "k": 132,
+      "expected_semisimple": 132,
+      "logical_X_weight_le2": null,
+      "logical_Z_weight_le2": null,
+      "witnessX": [],
+      "witnessZ": []
+    },
+    {
+      "L": 4,
+      "p": 5,
+      "n": 384,
+      "rankX": 189,
+      "rankZ": 63,
+      "k": 132,
+      "expected_semisimple": 132,
+      "logical_X_weight_le2": null,
+      "logical_Z_weight_le2": null,
+      "witnessX": [],
+      "witnessZ": []
+    },
+    {
+      "L": 5,
+      "p": 3,
+      "n": 750,
+      "rankX": 372,
+      "rankZ": 124,
+      "k": 254,
+      "expected_semisimple": 254,
+      "logical_X_weight_le2": null,
+      "logical_Z_weight_le2": null,
+      "witnessX": [],
+      "witnessZ": []
+    },
+    {
+      "L": 5,
+      "p": 5,
+      "n": 750,
+      "rankX": 369,
+      "rankZ": 121,
+      "k": 260,
+      "expected_semisimple": 254,
+      "logical_X_weight_le2": null,
+      "logical_Z_weight_le2": null,
+      "witnessX": [],
+      "witnessZ": []
+    }
+  ],
+  "G": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        [
+          -2,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -2,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          -2
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  ],
+  "C": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        [
+          0,
+          0,
+          -2,
+          0,
+          -2,
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        [
+          0,
+          -2,
+          0,
+          4,
+          -2,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1,
+          2,
+          -1
+        ]
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    ],
+    [
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        [
+          4,
+          -2,
+          -2,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        [
+          -1,
+          0,
+          2,
+          0,
+          0,
+          -1
+        ]
+      ]
+    ],
+    [
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        [
+          -1,
+          2,
+          0,
+          -1,
+          0,
+          0
+        ]
+      ]
+    ]
+  ],
+  "scope": "Exact commuting CSS displacement and scalar-curvature checks on staggered cubic lattice. Integer stencil via FFT reconstruction, checked integer C G=0. No Hamiltonian or continuum graviton spectrum; null constant modes retained."
+}
