@@ -1,0 +1,67 @@
+{
+  "Jordan_conormal": [
+    {
+      "Jordan_rank": 1,
+      "tangent_rank": 17,
+      "conormal_dimension": 10,
+      "cocharacter_exponents": [
+        4,
+        -2,
+        -2
+      ],
+      "conormal_dual_weights": [
+        2
+      ]
+    },
+    {
+      "Jordan_rank": 2,
+      "tangent_rank": 26,
+      "conormal_dimension": 1,
+      "cocharacter_exponents": [
+        2,
+        2,
+        -4
+      ],
+      "conormal_dual_weights": [
+        4
+      ]
+    },
+    {
+      "Jordan_rank": 3,
+      "tangent_rank": 26,
+      "conormal_dimension": 1,
+      "cocharacter_exponents": [
+        0,
+        0,
+        0
+      ],
+      "conormal_dual_weights": [
+        0
+      ]
+    }
+  ],
+  "Z3_Hilbert_0_to_18": [
+    1,
+    0,
+    1,
+    2,
+    1,
+    2,
+    3,
+    2,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7
+  ],
+  "relation": "xy=z^3",
+  "local_quotient": "C* x C^3 x A2",
+  "scope": "Diagonal Jordan rank tangent/conormal and contracting cocharacter checks, finite invariant monomial Hilbert series. Relies on known complex Albert orbit classification and E8 contact big-cell chart. Reduced quotient only; global zero-neutral-projection fiber not classified."
+}

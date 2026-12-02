@@ -1,0 +1,96 @@
+{
+  "group_order": 25920,
+  "symmetric_power_invariants": {
+    "U24": [
+      1,
+      0,
+      1,
+      2,
+      6
+    ],
+    "V50": [
+      1,
+      2,
+      6,
+      18,
+      70
+    ],
+    "K30": [
+      1,
+      0,
+      2,
+      2,
+      9
+    ]
+  },
+  "U24_two_copy_bidegrees": [
+    [
+      1,
+      0,
+      1,
+      2,
+      6
+    ],
+    [
+      0,
+      1,
+      2,
+      8,
+      0
+    ],
+    [
+      1,
+      2,
+      12,
+      0,
+      0
+    ],
+    [
+      2,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "quadratic_sectors": [
+    {
+      "dim": 1,
+      "sigma": 4,
+      "Q": [
+        [
+          2,
+          0.5
+        ],
+        [
+          0.5,
+          3
+        ]
+      ],
+      "frequency": 9.591663046625438
+    },
+    {
+      "dim": 24,
+      "sigma": 2.449489742783178,
+      "Q": [
+        [
+          1.2,
+          -0.3
+        ],
+        [
+          -0.3,
+          2.1
+        ]
+      ],
+      "frequency": 3.818376618407356
+    }
+  ],
+  "scope": "Exact character symmetric powers up to degree4 and example invariant quadratic Hamiltonian. Schur lemma forces 2 frequencies with multiplicities1,24; no spatial momentum dispersion or GR."
+}
