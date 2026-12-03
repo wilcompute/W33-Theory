@@ -1,0 +1,179 @@
+{
+  "status": "PASS",
+  "clock_collar": {
+    "clock_power": 2.0,
+    "clock_cap_above_vacuum": 0.3,
+    "clock_damping": 0.7,
+    "sharp_cap_leading_coefficient": 1.6449340668482264,
+    "soft_damping_subleading_coefficient": 3.6275987284684357,
+    "controls": [
+      {
+        "collar_beta": 0.01,
+        "excluded_low_modes_for_lower_bound": 19,
+        "clock_damping_loss_over_asymptotic": 0.6367826076692176,
+        "beta_log_sharp_cap_lower": 1.1148025957862815,
+        "beta_log_sharp_cap_upper": 1.6127146639195726
+      },
+      {
+        "collar_beta": 0.001,
+        "excluded_low_modes_for_lower_bound": 58,
+        "clock_damping_loss_over_asymptotic": 0.7955429127322095,
+        "beta_log_sharp_cap_lower": 1.418821827392318,
+        "beta_log_sharp_cap_upper": 1.640561209008864
+      },
+      {
+        "collar_beta": 0.0001,
+        "excluded_low_modes_for_lower_bound": 183,
+        "clock_damping_loss_over_asymptotic": 0.8885011962446979,
+        "beta_log_sharp_cap_lower": 1.553065028146365,
+        "beta_log_sharp_cap_upper": 1.6443816555596404
+      },
+      {
+        "collar_beta": 1e-05,
+        "excluded_low_modes_for_lower_bound": 578,
+        "clock_damping_loss_over_asymptotic": 0.9405456503544143,
+        "beta_log_sharp_cap_lower": 1.6093266339683396,
+        "beta_log_sharp_cap_upper": 1.6448673128314029
+      },
+      {
+        "collar_beta": 2e-06,
+        "excluded_low_modes_for_lower_bound": 1291,
+        "clock_damping_loss_over_asymptotic": 0.9620830942648873,
+        "beta_log_sharp_cap_lower": 1.6269564226318731,
+        "beta_log_sharp_cap_upper": 1.6449191066076159
+      }
+    ]
+  },
+  "finite_level_string_residue": {
+    "spins": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "forward_zeta_indices": [
+      3,
+      5,
+      9
+    ],
+    "controls": [
+      {
+        "mass_levels": 1,
+        "crossed_pole_angular_coordinate": 3,
+        "legendre_coefficients": [
+          0.9241962407465938,
+          0.07275564852859348,
+          0.002939516909331875,
+          0.000104924705363426,
+          3.548790097079858e-06
+        ],
+        "forward_zeta_tail": [
+          0.2020569031595943,
+          0.03692775514336993,
+          0.0020083928260822143
+        ]
+      },
+      {
+        "mass_levels": 2,
+        "crossed_pole_angular_coordinate": 5,
+        "legendre_coefficients": [
+          0.9731162594595946,
+          0.026508000024985597,
+          0.00037109510206856497,
+          4.590971152466694e-06,
+          5.382307194192166e-08
+        ],
+        "forward_zeta_tail": [
+          0.07705690315959429,
+          0.005677755143369927,
+          5.526782608221442e-05
+        ]
+      },
+      {
+        "mass_levels": 4,
+        "crossed_pole_angular_coordinate": 9,
+        "legendre_coefficients": [
+          0.9917491169520434,
+          0.008215755986232172,
+          3.499485094074187e-05,
+          1.3173916406903178e-07,
+          4.699872928039239e-10
+        ],
+        "forward_zeta_tail": [
+          0.024394866122557247,
+          0.0005859663059213666,
+          6.478653912985577e-07
+        ]
+      },
+      {
+        "mass_levels": 16,
+        "crossed_pole_angular_coordinate": 33,
+        "legendre_coefficients": [
+          0.9993877050951683,
+          0.0006121020492842676,
+          1.9280185849808396e-07,
+          5.367475550402775e-11,
+          1.416106056202641e-14
+        ],
+        "forward_zeta_tail": [
+          0.001834864436979481,
+          3.362627917076576e-06,
+          2.250517834764025e-11
+        ]
+      },
+      {
+        "mass_levels": 64,
+        "crossed_pole_angular_coordinate": 129,
+        "legendre_coefficients": [
+          0.9999599378234955,
+          4.006135107406095e-05,
+          8.254154461250213e-10,
+          1.503115521595389e-14,
+          2.59405661050469e-19
+        ],
+        "forward_zeta_tail": [
+          0.00012017786381601767,
+          1.444156216877697e-08,
+          4.1698386463404463e-16
+        ]
+      },
+      {
+        "mass_levels": 256,
+        "crossed_pole_angular_coordinate": 513,
+        "legendre_coefficients": [
+          0.9999974667716437,
+          2.5332250560506797e-06,
+          3.3002974381924957e-12,
+          3.8001894007156664e-18,
+          4.1469113915940594e-24
+        ],
+        "forward_zeta_tail": [
+          7.599650416227163e-06,
+          5.775439384413624e-11,
+          6.671004827733073e-21
+        ]
+      }
+    ]
+  },
+  "fcc_forward_measure_surrogate": {
+    "controls": [
+      {
+        "edge_detuning": 0.001,
+        "cumulative_measure_over_leading": 0.6938781046393749
+      },
+      {
+        "edge_detuning": 0.00025,
+        "cumulative_measure_over_leading": 0.8963885943729794
+      },
+      {
+        "edge_detuning": 6.25e-05,
+        "cumulative_measure_over_leading": 0.9715252101978304
+      },
+      {
+        "edge_detuning": 1.5625e-05,
+        "cumulative_measure_over_leading": 0.9926980971462752
+      }
+    ]
+  }
+}
