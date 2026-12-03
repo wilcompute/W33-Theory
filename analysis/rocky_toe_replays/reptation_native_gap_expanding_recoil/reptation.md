@@ -1,0 +1,39 @@
+# Non-branching photon-window measurement with lifted reptation
+
+## Method
+
+Conventional cubic hard spin-1 links, with H = .02 sum E_l² − A and exact integer Gauss law plus zero winding. A is adjacency under oriented allowed elementary plaquette shifts. Adaptive time does **not** change the Hamiltonian. The goal is to reproduce the previous Euclidean window without population cloning or a genealogical weighting estimator.
+
+Take any positive trial amplitude g and reversible continuous-time reference jump rates r(x,y)=A(x,y)g(y)/g(x) with stationary weight proportional to g². The path weight relative to the corresponding stationary Markov reference over [0,T] is proportional to exp(integral [r(x)−.02 N_E(x)] dt). Its endpoint weight in the quantum representation is g(x0)g(xT). If the desired g additionally includes exp(nu D), while using a reference g0 that does not, multiply the relative path weight by exp(nu(D_left+D_right)); this is exact and does not change in-segment jump rates. A constant in the integrated potential is immaterial. For L2 the cached actual flippability-dependent reference is used; L4/L6 reference runs use the simpler alpha-only proposal.
+
+Discretize only the *recording* of a continuous-time path into beads of spacing dt. A trajectory shift proposes an exact reference segment at one end and discards the opposite segment. Reverse proposals use reversed reference segments. Reversibility ensures that their forward/reverse proposal ratio cancels the complete reference path measure except for the change of the integrated weight and, when applicable, the endpoint term. The Metropolis acceptance is exp(min(0, delta log weight)). Keep the current direction after acceptance; flip on rejection. The forward/reverse accepted edge fluxes are equal with opposite direction labels, and rejection swaps those labels, giving the desired stationary lifted measure. Optional independent refresh of the direction at 1/64 of updates also preserves it. Paths are never copied into a walker population. This is a continuous-time instance of the reptation/bounce construction; see [Baroni and Moroni](https://arxiv.org/abs/cond-mat/9808213) and [the directed-update lattice formulation](https://arxiv.org/abs/1003.3696), primary method background.
+
+At the path center we estimate the transverse electric correlation at symmetric pairs of beads separated by j*s/q, j=2,3,4, with s=.3, q=2sin(pi/L). Compute F=[C(2s/q)−2C(3s/q)+C(4s/q)]/q on the same trajectory so the three lag estimates are covariant. For normalized first moment M, count xy and xz jumps in a common central interval and divide by twice the duration times L³; each appropriate jump changes the transverse Fourier probe by squared magnitude q²/L³. The resulting ground-state marked-jump intensity is A(x,y)*psi_0(x)*psi_0(y). Absolute positivity implies F ≤ max(b_s)*M in the exact ground-state limit, a useful sampling failure detector. At axial q the symmetry-projected y/z matrices are scalar; diagonal differences and off-diagonal components are exported as diagnostics. See the prior photon_filter and flippability packets for the full inequality. Positive broad-window weight at two finite q is not a pole, isotropic continuum dispersion, or a derivation of Maxwell.
+
+## Results without branching
+
+- **L2 calibration, four independent 120,000-draw chains:** S=.550161, M=.420609, F=.014429 and lower-bound statistic for [.3,4] .34849. Exact finite-projection reference at the paired path length T=3.6: S=.55045725, M=.41973034, F=.014653399. Finite projection change from T=3.0 is very small (F≈1e−8); precision is limited by trajectory sampling, not regression to a finite boundary. Between-seed nominal 95% half-widths for S, M, F and broad band are .00473,.00231,.000867,.0543 respectively; pooled within-chain block estimates are also reported.
+- **L4, no population branching:** four 40,000-draw chains give broad-band statistic .3370; four 100,000-draw chains with longer T (4.243→5.515) give .3558. The larger of the nominal independent-seed and pooled-block half-widths is .1516 and .1418, respectively. The short and long narrow-window statistics are .2568±.4482 and .3097±.4211. The broad-window tendency persists across methods and projection lengths, but the narrow [.6,3.25] window is not reliably positive under those diagnostics. Hot/cold worlds were paired across seeds.
+- **L6 plain trajectories:** pooled signal and cap conflict, clear run-to-run anisotropy, and large drift. At T=6 four chains have .747–.749 proposal acceptance, yet max signed bead displacement per run is only 43–92, while each path has 120 beads. The signed displacement is not an ESS, but this makes clear that locally accepted proposals need not refresh a whole projection horizon. Report no reliable spectral claim at L6. Shorter/tempered guide pilots are recorded separately.
+
+## Replica-exchange extension
+
+An extra independent remedy is to run a ladder of path actions exp(lambda * integrated potential) from the exactly reversible Markov reference lambda=0 to lambda=1, which is the unchanged physical target. Swap two neighboring complete trajectories with acceptance exp(min(0, (lambda_high−lambda_low)*(weight_low−weight_high))). All proposal and swaps leave the joint product measure invariant, so physical measurements only use the physical rung; there is no extrapolation in lambda and no descendant weighting. Tracer round trips and neighboring acceptance are reported; a swap can improve mixing but fast swap round trips alone do not prove path refresh. The optional hot-rung refresh uses a reversible winding-preserving current worm at the left endpoint, Metropolized by g0², followed by an exact re-sample of the whole reference trajectory conditional on the updated endpoint. It preserves the hot action exactly and replaces a complete path without copying another ladder state.
+
+Results: at L6, T=5.4, nine equally spaced rungs and four independent runs (30,000 draws each), min neighbor acceptance is .119–.128, but tracer round trips per physical run are 1,0,0,1. The broad-band statistic is .389±1.509. With eight rungs and hot reference redraw enabled, the four shorter pilots each make 176 exact hot path replacements yet zero tracer round trips, and broad statistic −.055±1.461. The unequal schedules do not establish that either update is intrinsically worse; both are unresolved. A smooth-looking local swap rate is not evidence the physical rung has escaped its initial path-action basin.
+
+## Reproduction
+
+Copy spin1_qlm.cpp from sibling directory spin1_spectra_live_regge_native_winding, or use that directory as a compiler include path. The included path_guide.hpp reuses the exact continuous-time local proposal from the previous flippability packet.
+
+    g++ -O3 -std=c++17 reptation.cpp -o rept
+    g++ -O3 -std=c++17 reptation_tempering.cpp -o reptemp
+    ./rept 4 120000 40000 8 16 .02 .22701767 0 4 8 117
+    REPTATE_REFRESH=1 ./rept 4 180000 100000 8 20 .02 .22701767 0 4 11 301
+    ./reptemp 6 80000 30000 8 15 .02 .22701767 4 7 9 1021
+    REPTEMP_REFRESH=1 ./reptemp 6 45000 15000 6 15 .02 .22701767 4 7 8 1121
+    OPENBLAS_NUM_THREADS=1 python exact_reptation.py /path/to/spin1_exact_executable
+    OPENBLAS_NUM_THREADS=1 python summarize_reptation.py rept_L*.txt
+
+Arguments and every run's seed, couplings, time step and total projection are in the C++ usage or output headers. The finite-time ED first moment uses six-point Gaussian quadrature integrated over the central interval (no fitted decay); the correlation is obtained directly from sparse exponential matrix products. The block and seed diagnostics are not certified error enclosures. The unweighted block mean yields identical observables to the full sample mean, since every block holds the same number of equally weighted measurements.
+
