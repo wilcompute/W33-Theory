@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "d": 3,
+      "m": 0.7,
+      "ground": 2.9932035891671265,
+      "ground_exact": 2.9874543888268046,
+      "gap": 0.7558408353801465,
+      "gap_exact": 0.7,
+      "max_low_gap_error": 0.5765635377031022,
+      "zero_momentum_residue": 0.654473702527872,
+      "residue_exact": 0.7142857142857143,
+      "zero_momentum_total_weight": 0.6549530763615539,
+      "retained_spectral_weight": 0.6549028883942616
+    },
+    {
+      "d": 9,
+      "m": 0.7,
+      "ground": 2.9874544133454517,
+      "ground_exact": 2.9874543888268046,
+      "gap": 0.70000084238157,
+      "gap_exact": 0.7,
+      "max_low_gap_error": 0.0009140051058862397,
+      "zero_momentum_residue": 0.7142848336039249,
+      "residue_exact": 0.7142857142857143,
+      "zero_momentum_total_weight": 0.7142848337660466,
+      "retained_spectral_weight": 0.7142848336121767
+    },
+    {
+      "d": 3,
+      "m": 0.25,
+      "ground": 2.621482611770609,
+      "ground_exact": 2.568922880171826,
+      "gap": 0.48106227476386687,
+      "gap_exact": 0.25,
+      "max_low_gap_error": 1.2987304177838754,
+      "zero_momentum_residue": 0.994771181792129,
+      "residue_exact": 2,
+      "zero_momentum_total_weight": 0.9985748487304792,
+      "retained_spectral_weight": 0.9983501025332489
+    },
+    {
+      "d": 9,
+      "m": 0.25,
+      "ground": 2.5692647622241833,
+      "ground_exact": 2.568922880171826,
+      "gap": 0.2539481233213028,
+      "gap_exact": 0.25,
+      "max_low_gap_error": 0.301639068242592,
+      "zero_momentum_residue": 1.9675543306942056,
+      "residue_exact": 2,
+      "zero_momentum_total_weight": 1.9678377256307804,
+      "retained_spectral_weight": 1.967828544038131
+    }
+  ],
+  "scope": "Four periodic oscillator chain, projected exact quadratic Fock matrices encoded in compact logical Weyl pairs, two qutrits per d9 oscillator. Exact CSS preservation by operator expansion, simulated logical chain only. Supplied scalar dispersion; not native spin2 dynamics, physical microscopic gates or continuum proof."
+}
