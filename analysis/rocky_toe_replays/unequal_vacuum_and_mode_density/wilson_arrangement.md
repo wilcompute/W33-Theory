@@ -1,0 +1,24 @@
+# Arrangement-sensitive Wilson screen on the native 4×4 cover
+
+Use the native W33 80-site cell, 4×4 transverse deck, unit transverse flux, spatial Wilson r=2 and m=1.5. The stripe and checkerboard profiles put x-link phases (a/2)(−1)^y and (a/2)(−1)^(x+y), respectively. Their eight plaquettes at π/8+a and eight at π/8−a agree at every fixed amplitude. Charge q=6 retains two anticommuting magnetic translations and hence two unitarily equivalent half sectors. Work in one of the 96×96 crossing Schur blocks after eliminating the exact internal cell block.
+
+## Screen and path certificate
+In this half sector D(a,θ)=d+exp(iθ)Dp+exp(−iθ)Dm+sin(3a)F+[1−cos(3a)]G. The norm derivatives are ≤126 in a and ≤42 in angle θ, from disjoint 42-norm deck chords. A rectangle centred at (a0,θ0) is certified if σ_min(D(a0,θ0)) exceeds 126 times its amplitude half-width plus 42 times its angle half-width. Adaptive subdivision uses actual phases, not plaquette histogram or maximal plaquette alone. The cover provides numerical singular values with analytic between-grid bounds, not fully interval-rounded linear algebra.
+
+- Checker whole physical homotopy 0≤a≤.1275 and every spatial/temporal toron: positive lower full gap .0001372869558; 966 accepted rectangles. Its entire family stays at Chern 0.
+- Stripe same range, excluding exactly the two 5e−5 amplitude brackets below: lower full gap 5.46555955e−6 on covered complement; 2559 rectangles. At final amplitude family Chern is +144.
+- Checker convex operator homotopy (not itself a compact-link path) independently gives positive lower full gap .0001366593442, 984 rectangles.
+- The lower four multiplets need no adaptive reduction for these paths. In charge order (1,−4,2,−3), uniform Schur lower margins are (11.2826,9.4930,14.3903,12.0853), sufficient to cover entire amplitude for |q|≤3 by ≤21|q|a. For q=−4 use overlapping uniform and separately certified a=.13 anchors (Schur lower bounds ≥7.70 at .13) split at a=.065; each displacement costs at most 5.46.
+
+Charge time angle differs from nearest sine-zero by δ and define v=1−cosδ. Given a crossing full lower gap g capped by 2−m and 1, full time-dependent toron slice stays gapped with gap²≥2v−v²+[g−v]_+²≥g². The θ_time=π crossing is always topologically trivial because the real Wilson graph Laplacian part has positive scalar 2−m. Fixed endpoint Chern numbers and matched histograms were already verified independently.
+
+## Complete stripe root localization on the tested amplitude path
+Brackets [.120939374456998,.120989374456998] and [.126731291899016,.126781291899016], root centres (a,charge-z angle)=(.120964374456998,.00820957902275) and (.126756291899016,.00476884202265). In each bracket adaptive covering excludes all angular points outside the corresponding ±1e−4 box (full lower gaps 4.34552354e−6 and 4.28809658e−6). At each box centre, rotate by SVD and eliminate the high block complementary to the one near-null singular vector. Its Schur scalar complex zero is the only possible root. At centre the scalar's off-diagonal couplings vanish, and the real two-coordinate Jacobian determinants are −409.64617 and −408.32020. On the whole normalized box the Newton map contraction bounds are .478231 and .479838; normalized center displacements are <3.48e−10. This proves exactly one simple negative vortex per half sector in each whole box. Magnetic duplication doubles each winding decrement to −2. Together with the rectangular complement cover this accounts for all stripe closings across 0≤a≤.1275 in this family.
+
+For the contraction estimate let ρ=126r_a+42r_θ and b=σ_next−ρ for half widths r_a,r_θ. The high inverse is bounded by 1/b. Differentiating the Schur scalar, the unnormalized Jacobian-column variation bounds are M_ii r_i+2 L_iρ/b+L_i(ρ/b)^2, with (L_a,L_θ)=(126,42) and (M_aa,M_θθ)=(378,42). Scaling columns by the box radii and multiplying the Frobenius bound by √2 times the central inverse Jacobian norm gives the displayed contraction bounds.
+
+## A smaller exact arrangement-sensitive model
+At uniform a=θ=0 the q6 half sector has exactly eight low singular values between 5.67427 and 6.46203 before σ9=30.72851. In the fixed left/right singular frames the exact high block cannot be singular anywhere on |θ|≤.3, 0≤a≤.1275: perturbation ≤84 sin(.15)+84 sin(3·.1275/2)<28.53, hence high gap >2.20 in both profiles. The corresponding literal 8×8 Schur complement (not a truncation) controls all the low-angle roots and carries the arrangement dependence. This makes the native finite-family test small but not an all-field local admissibility theorem.
+
+Portable standalone wilson_arrangement.py, OPENBLAS_NUM_THREADS=2 python wilson_arrangement.py. Primary setting: Hernández–Jansen–Lüscher locality/admissibility https://arxiv.org/abs/hep-lat/9808010; Tisseur–Meerbergen polynomial pencils https://doi.org/10.1137/S0036144500381988.
+
