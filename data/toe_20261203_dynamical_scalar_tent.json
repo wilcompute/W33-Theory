@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "coarse_cells": 8,
+  "stellar_cells": 40,
+  "controls": [
+    {
+      "coupling": 0.005,
+      "squared_length_shifts": [
+        0.0021658107487790503,
+        -0.0013437342003934886
+      ],
+      "coarse_gravity_residual": 2.300666505185043e-15,
+      "coarse_scalar_residual": 0,
+      "interior_scalar_value": 3.221294308860882,
+      "max_angle_change": 0.007844574484825222,
+      "stellar_lift_joint_gravity_residual": 0.19949453629300032
+    },
+    {
+      "coupling": 0.02,
+      "squared_length_shifts": [
+        0.00851611002495535,
+        -0.005309253031214039
+      ],
+      "coarse_gravity_residual": 5.340702831632746e-15,
+      "coarse_scalar_residual": 0,
+      "interior_scalar_value": 3.1711850887815567,
+      "max_angle_change": 0.03119133239135651,
+      "stellar_lift_joint_gravity_residual": 0.7864798648907502
+    },
+    {
+      "coupling": 0.05,
+      "squared_length_shifts": [
+        0.02058711109244473,
+        -0.012957772002155228
+      ],
+      "coarse_gravity_residual": 4.3227693999815856e-16,
+      "coarse_scalar_residual": 0,
+      "interior_scalar_value": 3.0753972647606833,
+      "max_angle_change": 0.07706923239198726,
+      "stellar_lift_joint_gravity_residual": 1.9116088242564115
+    }
+  ],
+  "stellar_stationarity_search": {
+    "coupling": 0.005,
+    "initial_norm": 0.1994945362932924,
+    "narrow_search_norm": 0.0007597666764704046,
+    "best_norm": 0.00041279930866548053,
+    "squared_length_shifts": [
+      0.0022103278321826732,
+      -0.0013828432749723538
+    ],
+    "insertion_barycentric_pair": [
+      0.28955069130301553,
+      0.3814898104814667
+    ],
+    "stellar_shape_shift": -0.0002940284250109155,
+    "converged_to_stationarity": false
+  }
+}

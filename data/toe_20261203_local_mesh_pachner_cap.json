@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "local_mesh_ward": [
+    {
+      "mass": 0.0,
+      "all_order_ward_residual": 7.000683940753575e-16,
+      "quartic_fixed_generator_residual": 0.7036853536130683,
+      "quartic_field_dependent_residual": 2.0201923388150228e-11,
+      "gaussian_measure_ratio": 1.0000000000000002,
+      "field_dependent_commutator_norm": 0.31627596617638265,
+      "commutator_free_form_defect": 1.946574568056878e-10
+    },
+    {
+      "mass": 0.4,
+      "all_order_ward_residual": 5.188534427358831e-16,
+      "quartic_fixed_generator_residual": 0.7054413913909232,
+      "quartic_field_dependent_residual": 2.61049185375017e-11,
+      "gaussian_measure_ratio": 1.0,
+      "field_dependent_commutator_norm": 0.31615032160817796,
+      "commutator_free_form_defect": 2.2629286127005407e-10
+    },
+    {
+      "mass": 1.17,
+      "all_order_ward_residual": 8.801461082576892e-16,
+      "quartic_fixed_generator_residual": 0.7138292356849277,
+      "quartic_field_dependent_residual": 2.964323260819402e-11,
+      "gaussian_measure_ratio": 0.9999999999999999,
+      "field_dependent_commutator_norm": 0.3195550824583067,
+      "commutator_free_form_defect": 2.9506352455283686e-10
+    }
+  ],
+  "scalar_pachner_cycle": {
+    "sampled_regular_triangulations": 7,
+    "cycle_moves": 7,
+    "correction_ranks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cycle_sum_exactly_zero": true
+  },
+  "null_cap": {
+    "tied_cap_inverse_entry": "-(a + 1)/(a*r - b*c + r)",
+    "packet_scaling": [
+      {
+        "width": 0.05,
+        "cap_smearing": -0.14842499045294993,
+        "finite_rank_control": -0.05529819719268615,
+        "ratio_to_inverse_width_contact": 0.0027649098596343076
+      },
+      {
+        "width": 0.0125,
+        "cap_smearing": -0.07422279500473944,
+        "finite_rank_control": -0.013824667794965651,
+        "ratio_to_inverse_width_contact": 0.00017280834743707064
+      },
+      {
+        "width": 0.003125,
+        "cap_smearing": -0.03711171938985619,
+        "finite_rank_control": -0.0034561687995066765,
+        "ratio_to_inverse_width_contact": 1.0800527498458364e-05
+      },
+      {
+        "width": 0.00078125,
+        "cap_smearing": -0.01855586975394997,
+        "finite_rank_control": -0.000864042228794147,
+        "ratio_to_inverse_width_contact": 6.750329912454274e-07
+      }
+    ]
+  },
+  "perfect_time_link_spatial_range": {
+    "time_link_length": 2.0,
+    "mass": 0.4,
+    "spatial_coupling": 1.0,
+    "first_pole_strip_width": 1.4816353051705913,
+    "coefficients": [
+      {
+        "distance": 4,
+        "coefficient": -0.001538882023226718,
+        "ratio_to_leading_pole": 0.9755837049220974
+      },
+      {
+        "distance": 6,
+        "coefficient": -8.119000541728838e-05,
+        "ratio_to_leading_pole": 0.9965379823596944
+      },
+      {
+        "distance": 8,
+        "coefficient": -4.20600990573045e-06,
+        "ratio_to_leading_pole": 0.99952497773175
+      },
+      {
+        "distance": 10,
+        "coefficient": -2.173284072047338e-07,
+        "ratio_to_leading_pole": 0.999935372665691
+      }
+    ]
+  }
+}
