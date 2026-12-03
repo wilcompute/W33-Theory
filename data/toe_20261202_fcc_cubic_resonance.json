@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "bond_monotonicity": {
+    "interval_count": 1960,
+    "interior_derivative_lower_bound": 0.8928969085246905,
+    "transition_endpoint_strip_width_in_normalized_coordinate": 0.01
+  },
+  "cubic": {
+    "on_shell_cases": [
+      {
+        "max_bond_angle": 0.75,
+        "filter_weight": 1.0,
+        "sources": {
+          "bare_length": {
+            "source_ward_norm": 0.0020481849310961795,
+            "orthogonal_slice_pole_weight": 7.498310366624802e-06
+          },
+          "ward_lift": {
+            "source_ward_norm": 4.799007774824437e-16,
+            "orthogonal_slice_pole_weight": 1.0409250523975825e-06
+          },
+          "patched": {
+            "source_ward_norm": 5.760484654067072e-16,
+            "orthogonal_slice_pole_weight": 1.409029473021935e-30
+          },
+          "deformed": {
+            "source_ward_norm": 5.760484654067072e-16,
+            "orthogonal_slice_pole_weight": 1.409029473021935e-30
+          }
+        }
+      },
+      {
+        "max_bond_angle": 0.9,
+        "filter_weight": 0.5000000000000009,
+        "sources": {
+          "bare_length": {
+            "source_ward_norm": 0.005020799783705596,
+            "orthogonal_slice_pole_weight": 2.432668267266876e-05
+          },
+          "ward_lift": {
+            "source_ward_norm": 6.734696416395832e-16,
+            "orthogonal_slice_pole_weight": 3.5691304758880365e-06
+          },
+          "patched": {
+            "source_ward_norm": 4.735654354512693e-16,
+            "orthogonal_slice_pole_weight": 8.922826189766701e-07
+          },
+          "deformed": {
+            "source_ward_norm": 6.5114359096651466e-15,
+            "orthogonal_slice_pole_weight": 2.0068979349606536e-34
+          }
+        }
+      },
+      {
+        "max_bond_angle": 0.98,
+        "filter_weight": 0.0,
+        "sources": {
+          "bare_length": {
+            "source_ward_norm": 0.007616147777306392,
+            "orthogonal_slice_pole_weight": 4.1591272510178826e-05
+          },
+          "ward_lift": {
+            "source_ward_norm": 4.746842909760713e-16,
+            "orthogonal_slice_pole_weight": 6.316387504111096e-06
+          },
+          "patched": {
+            "source_ward_norm": 9.756686920763379e-16,
+            "orthogonal_slice_pole_weight": 6.316387504089238e-06
+          },
+          "deformed": {
+            "source_ward_norm": 4.170733235966009e-14,
+            "orthogonal_slice_pole_weight": 5.748864832732903e-35
+          }
+        }
+      }
+    ],
+    "off_shell_deformation_norm": 8.180199641584277,
+    "off_shell_divergence_change": 6.0578304121554465e-15
+  },
+  "axial_escape": {
+    "incoming_spatial": [
+      [
+        0.75,
+        0.08,
+        -0.08
+      ],
+      [
+        0.75,
+        -0.08,
+        0.08
+      ]
+    ],
+    "outgoing_lattice_spatial_x": [
+      1.529590491361264,
+      -0.029590491361263904
+    ],
+    "lattice_energy_defect": 0.0,
+    "continuum_high_recoil_x": 1.5112927601564767,
+    "continuum_scalar_gravitational_exchange_factor": 0.1152000000000003
+  },
+  "elastic_exchange": {
+    "all_incoming_covectors": [
+      [
+        0.08241235875158531,
+        0.75,
+        0.08,
+        -0.08
+      ],
+      [
+        0.0823023199855265,
+        0.752,
+        -0.076,
+        0.086
+      ],
+      [
+        -0.16145056291641252,
+        -1.5334467122342343,
+        -0.013,
+        -0.005
+      ],
+      [
+        -0.0032641158206992765,
+        0.03144671223423434,
+        0.008999999999999996,
+        -0.0009999999999999913
+      ]
+    ],
+    "four_momentum_residual": 2.168404344971009e-17,
+    "models": {
+      "patched": {
+        "exchange_real_imag": [
+          -0.07500331981534433,
+          0.017457243006702913
+        ],
+        "gauge_slice_difference": 2.7179568590553677e-15,
+        "max_ward_residual": 5.705594144628972e-15
+      },
+      "deformed": {
+        "exchange_real_imag": [
+          -0.018908133208378676,
+          0.018301290072146554
+        ],
+        "gauge_slice_difference": 2.6838588566893354e-15,
+        "max_ward_residual": 5.705594144628972e-15
+      }
+    }
+  },
+  "two_scalar_cut": {
+    "longitudinal_fraction_interval": [
+      0.35,
+      0.65
+    ],
+    "pole_weighted_two_scalar_density_right_limit_and_controls": [
+      {
+        "phase_detuning": 0.0,
+        "patched": 9.913277715076172e-08,
+        "deformed": 7.564039917334494e-36
+      },
+      {
+        "phase_detuning": 1e-07,
+        "patched": 9.913143346880076e-08,
+        "deformed": 5.677202044271436e-36
+      },
+      {
+        "phase_detuning": 1e-06,
+        "patched": 9.91193525836532e-08,
+        "deformed": 1.6303659663855929e-25
+      }
+    ]
+  }
+}
