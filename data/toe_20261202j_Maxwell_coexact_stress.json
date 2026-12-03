@@ -1,0 +1,46 @@
+{
+  "rawJets": {
+    "constants": [
+      16,
+      16,
+      16
+    ],
+    "antisym": [
+      12,
+      12,
+      12
+    ]
+  },
+  "coexactJets": {
+    "constants": [
+      0,
+      0,
+      0
+    ],
+    "antisym": [
+      0,
+      0,
+      0
+    ]
+  },
+  "rawTerms": [
+    48,
+    48,
+    48
+  ],
+  "coexactTerms": [
+    394,
+    394,
+    394
+  ],
+  "stressReconstructed": true,
+  "stressTerms": [
+    119,
+    172,
+    183,
+    185,
+    194,
+    205
+  ],
+  "scope": "Exact Maxwell energy-current identity and momentum source jets for raw E,B and coexact E=adj P, exact B=curl A. If stress reconstructed, local in potentials, not necessarily gauge invariant/local in E,B. Harmonic modes not included; no interacting Yang-Mills source."
+}

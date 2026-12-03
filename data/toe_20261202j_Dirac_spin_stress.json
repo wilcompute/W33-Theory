@@ -1,0 +1,52 @@
+{
+  "before": {
+    "constants": [
+      0,
+      0,
+      0
+    ],
+    "antisym": [
+      8,
+      8,
+      8
+    ]
+  },
+  "after": {
+    "constants": [
+      0,
+      0,
+      0
+    ],
+    "antisym": [
+      0,
+      0,
+      0
+    ]
+  },
+  "rawCurrentTerms": [
+    4,
+    4,
+    4
+  ],
+  "improvedCurrentTerms": [
+    20,
+    20,
+    20
+  ],
+  "dotCurrentTerms": [
+    56,
+    56,
+    56
+  ],
+  "stressTerms": [
+    8,
+    16,
+    16,
+    8,
+    16,
+    8
+  ],
+  "maxExponent": 3,
+  "exactStressIdentity": true,
+  "scope": "Free naive Dirac c=2 m=1, exact Gaussian integer Laurent-Clifford algebra. Spin divergence improvement preserves energy continuity and permits explicit symmetric staggered momentum stress via source module. Physical current j is 1/16 stored; stress f is 1/32 stored. No chiral/doubling repair, interacting gauge stress or universal gravitational coupling."
+}
