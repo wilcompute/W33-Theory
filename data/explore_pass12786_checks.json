@@ -1,0 +1,89 @@
+{
+ "proton_thresholds": {
+  "v_R": 27500000000.0,
+  "central_tau": 4.8774439722379373e+33,
+  "scan": {
+   "0.5": {
+    "median_tau": 5.0004025526665126e+33,
+    "frac_above_superK": 0.337,
+    "frac_above_hyperK_reach": 0.21285
+   },
+   "1.0": {
+    "median_tau": 4.624348590812552e+33,
+    "frac_above_superK": 0.41245,
+    "frac_above_hyperK_reach": 0.3461
+   },
+   "1.5": {
+    "median_tau": 5.414190749609013e+33,
+    "frac_above_superK": 0.4511,
+    "frac_above_hyperK_reach": 0.4045
+   }
+  }
+ },
+ "gw": [
+  {
+   "scale_over_T": 0.5,
+   "beta_over_H": 1.0,
+   "alpha": 0.001788020887805961,
+   "Omega_h2": 9.011045807010683e-17
+  },
+  {
+   "scale_over_T": 0.5,
+   "beta_over_H": 10.0,
+   "alpha": 0.001788020887805961,
+   "Omega_h2": 9.011045807010683e-18
+  },
+  {
+   "scale_over_T": 1.0,
+   "beta_over_H": 1.0,
+   "alpha": 0.028608334204895378,
+   "Omega_h2": 5.073070673098757e-12
+  },
+  {
+   "scale_over_T": 1.0,
+   "beta_over_H": 10.0,
+   "alpha": 0.028608334204895378,
+   "Omega_h2": 5.073070673098757e-13
+  },
+  {
+   "scale_over_T": 2.0,
+   "beta_over_H": 1.0,
+   "alpha": 0.45773334727832604,
+   "Omega_h2": 6.386964518395527e-08
+  },
+  {
+   "scale_over_T": 2.0,
+   "beta_over_H": 10.0,
+   "alpha": 0.45773334727832604,
+   "Omega_h2": 6.386964518395527e-09
+  }
+ ],
+ "lrsm_positivity": {
+  "benchmark": {
+   "l1": 0.13,
+   "l2": 0.0,
+   "l3": 0.5,
+   "l4": 0.0,
+   "r1": 0.1,
+   "r2": 0.05,
+   "r3": 0.5,
+   "r4": 0.0,
+   "a1": 0.1,
+   "a3": 1.0
+  },
+  "min_V4_over_norm4": 0.08076923076923073,
+  "note": "beta_i = 0, alpha_2 = 0; random-start minimisation, not a proof"
+ },
+ "smf_validation": {
+  "0.5": {
+   "ground_energy": -5.2210406910524186e-15,
+   "overlap_with_sqrt_pi": 1.0000000000000064,
+   "dim": 146327
+  },
+  "1.0": {
+   "ground_energy": -6.21031004399697e-15,
+   "overlap_with_sqrt_pi": 0.999999999999999,
+   "dim": 146327
+  }
+ }
+}
