@@ -53,3 +53,8 @@ Added to the standalone note (https://claude.ai/artifact/LA9zsDAGRTEP4k16fvbsWh)
 
 ## Pending
 L = 8 forward walking (U/J = 0.5) is still running and will be added as an addendum.
+
+> **Corrected in Pass 12792.**
+> - **Bare coupling.** The spin-1 flips of Passes 12789-12791 carry amplitude sqrt(2)^4 = 4, so with normalised links (U_l = S^+/sqrt(S(S+1))) the ring exchange is J_n = 4J. The weak-coupling bare coupling is therefore g^2_bare = sqrt(U/(2 J_n)) = sqrt(U/8J) = 0.18-0.31, not sqrt(U/J) = 0.5-0.87. The renormalised g^2 ~ 1.2-1.4 is 4-7x the bare value, so the effect is stronger than stated.
+> - **"Floor" framing.** The floor holds along the U axis (no Rokhsar-Kivelson potential) only. Adding V sum_p (U_p U_p^dag + U_p^dag U_p) reaches an exact frustration-free RK point at V = J_n, where alpha -> 0 (as in quantum spin ice, Pace et al., PRL 127, 117205 (2021): alpha ~ 0.08 at the ring-only point, about 0.078 sqrt(1 - V/J), deconfined for alpha < alpha_c ~ 0.2).
+> - **Agreement with quantum spin ice.** Our ring-only alpha ~ 0.09 agrees with their ~0.08.
