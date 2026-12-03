@@ -1,0 +1,118 @@
+{
+  "rows": [
+    {
+      "I": 0.125,
+      "rotorEnergyCost": 64,
+      "coupling": 0.003472222222222222,
+      "levelGap": 64.00000037676023,
+      "maxTransition": 1.17737568540484e-8,
+      "groundMinusWeight": 2.9434392221759343e-9
+    },
+    {
+      "I": 0.25,
+      "rotorEnergyCost": 32,
+      "coupling": 0.003472222222222222,
+      "levelGap": 32.00000075352044,
+      "maxTransition": 4.709502575273746e-8,
+      "groundMinusWeight": 1.1773756576805707e-8
+    },
+    {
+      "I": 0.5,
+      "rotorEnergyCost": 16,
+      "coupling": 0.003472222222222222,
+      "levelGap": 16.000001507040825,
+      "maxTransition": 1.8838007639565616e-7,
+      "groundMinusWeight": 4.7095021316855077e-8
+    },
+    {
+      "I": 1,
+      "rotorEnergyCost": 8,
+      "coupling": 0.003472222222222222,
+      "levelGap": 8.000003014081223,
+      "maxTransition": 7.535198797382271e-7,
+      "groundMinusWeight": 1.883800054215832e-7
+    },
+    {
+      "I": 2,
+      "rotorEnergyCost": 4,
+      "coupling": 0.003472222222222222,
+      "levelGap": 4.000006028159038,
+      "maxTransition": 0.0000030140727054618007,
+      "groundMinusWeight": 7.535187441559481e-7
+    },
+    {
+      "I": 4,
+      "rotorEnergyCost": 2,
+      "coupling": 0.003472222222222222,
+      "levelGap": 2.0000120562908217,
+      "maxTransition": 0.000012056181807221653,
+      "groundMinusWeight": 0.0000030140545363301606
+    },
+    {
+      "I": 16,
+      "rotorEnergyCost": 0.5,
+      "coupling": 0.003472222222222222,
+      "levelGap": 0.5000482229831859,
+      "maxTransition": 0.00019286403085824494,
+      "groundMinusWeight": 0.00004821833272217173
+    },
+    {
+      "I": 64,
+      "rotorEnergyCost": 0.125,
+      "coupling": 0.003472222222222222,
+      "levelGap": 0.1251927526202774,
+      "maxTransition": 0.003076923076923077,
+      "groundMinusWeight": 0.0007698233972937901
+    }
+  ],
+  "hardShiftChecks": 96,
+  "closure": [
+    {
+      "N": 4,
+      "sizes": [
+        3,
+        5,
+        6
+      ],
+      "final": 6,
+      "maxRange": 3
+    },
+    {
+      "N": 8,
+      "sizes": [
+        7,
+        13,
+        22,
+        28
+      ],
+      "final": 28,
+      "maxRange": 7
+    },
+    {
+      "N": 16,
+      "sizes": [
+        15,
+        29,
+        54,
+        92,
+        120
+      ],
+      "final": 120,
+      "maxRange": 15
+    },
+    {
+      "N": 32,
+      "sizes": [
+        31,
+        61,
+        118,
+        220,
+        376,
+        496
+      ],
+      "final": 496,
+      "maxRange": 31
+    }
+  ],
+  "scope": "Two-state resonant scalar comparator with supplied dynamical rotor, exactly charge-preserving hard shift; finite I breaks bare energy resonance, no gravitational local Ward algebra. Exact so(N) edge generator Lie closure on a path, not a general no-go for discrete diffeomorphisms."
+}
