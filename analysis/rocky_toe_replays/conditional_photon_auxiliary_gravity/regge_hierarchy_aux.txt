@@ -1,0 +1,141 @@
+{
+  "test": [
+    {
+      "N": 3,
+      "expectedTwice": 196,
+      "computedTwice": [
+        -196,
+        196
+      ],
+      "maxSolveResidual": 3.552713678800501e-15,
+      "walkGap": 0.19806226419516174,
+      "bridgeGap": 0.9999999999999998,
+      "maxWalkPort": 2,
+      "maxBridgePort": 1.7320508075688772
+    },
+    {
+      "N": 8,
+      "expectedTwice": 25,
+      "computedTwice": [
+        -25,
+        25
+      ],
+      "maxSolveResidual": 7.105427357601002e-15,
+      "walkGap": 0.034053800632196436,
+      "bridgeGap": 0.15224093497742647,
+      "maxWalkPort": 7,
+      "maxBridgePort": 2.8284271247461903
+    },
+    {
+      "N": 24,
+      "expectedTwice": 1764,
+      "computedTwice": [
+        -1764,
+        1764.0000000000218
+      ],
+      "maxSolveResidual": 7.105427357601002e-14,
+      "walkGap": 0.0041092144993273155,
+      "bridgeGap": 0.017110277252379177,
+      "maxWalkPort": 23,
+      "maxBridgePort": 4.898979485566356
+    },
+    {
+      "N": 96,
+      "expectedTwice": 29584,
+      "computedTwice": [
+        -29583.99999999255,
+        29584.000000000466
+      ],
+      "maxSolveResidual": 9.094947017729282e-13,
+      "walkGap": 0.0002649570855522074,
+      "bridgeGap": 0.001070825047268711,
+      "maxWalkPort": 95,
+      "maxBridgePort": 9.797958971132712
+    },
+    {
+      "N": 768,
+      "expectedTwice": 2340900,
+      "computedTwice": [
+        -2340899.999891281,
+        2340900.00000003
+      ],
+      "maxSolveResidual": 1.1641532182693481e-10,
+      "walkGap": 0.000004177840534206353,
+      "bridgeGap": 0.0000167331112987017,
+      "maxWalkPort": 767,
+      "maxBridgePort": 27.712812921102035
+    }
+  ],
+  "witness": [
+    {
+      "n": 3,
+      "a": 0,
+      "b": 1,
+      "rawReggeCross": -590.3429326573448,
+      "mediatedCross": 590.3429326573446,
+      "residualCross": -2.2737367544323206e-13,
+      "maxRes": 3.552713678800501e-15,
+      "logDetDeviation": 2.220446049250313e-16,
+      "walkGap": 0.19806226419516174,
+      "bridgeGap": 0.9999999999999998,
+      "maxWalkPort": 2,
+      "maxBridgePort": 1.7320508075688772
+    },
+    {
+      "n": 8,
+      "a": 2,
+      "b": 5,
+      "rawReggeCross": -1574.2478204195859,
+      "mediatedCross": 1574.247820419587,
+      "residualCross": 1.1368683772161603e-12,
+      "maxRes": 2.842170943040401e-14,
+      "logDetDeviation": 1.1102230246251565e-16,
+      "walkGap": 0.034053800632196436,
+      "bridgeGap": 0.15224093497742647,
+      "maxWalkPort": 7,
+      "maxBridgePort": 2.8284271247461903
+    },
+    {
+      "n": 24,
+      "a": 6,
+      "b": 17,
+      "rawReggeCross": -4722.7434612587585,
+      "mediatedCross": 4722.743461257656,
+      "residualCross": -1.102307578548789e-9,
+      "maxRes": 2.2737367544323206e-13,
+      "logDetDeviation": 1.0325074129013956e-14,
+      "walkGap": 0.0041092144993273155,
+      "bridgeGap": 0.017110277252379177,
+      "maxWalkPort": 23,
+      "maxBridgePort": 4.898979485566356
+    },
+    {
+      "n": 96,
+      "a": 24,
+      "b": 71,
+      "rawReggeCross": -18890.973845035034,
+      "mediatedCross": 18890.973845000728,
+      "residualCross": -3.430614015087485e-8,
+      "maxRes": 3.637978807091713e-12,
+      "logDetDeviation": 4.2299497238218464e-14,
+      "walkGap": 0.0002649570855522074,
+      "bridgeGap": 0.001070825047268711,
+      "maxWalkPort": 95,
+      "maxBridgePort": 9.797958971132712
+    },
+    {
+      "n": 768,
+      "a": 192,
+      "b": 575,
+      "rawReggeCross": -151127.79076028027,
+      "mediatedCross": 151127.79008457065,
+      "residualCross": -0.0006757096271030605,
+      "maxRes": 4.656612873077393e-10,
+      "logDetDeviation": 7.98139332403025e-13,
+      "walkGap": 0.000004177840534206353,
+      "bridgeGap": 0.0000167331112987017,
+      "maxWalkPort": 767,
+      "maxBridgePort": 27.712812921102035
+    }
+  ]
+}
