@@ -1,0 +1,27 @@
+L2 anchor16: 31787 cycles (25391 productive);  11.323 CPU-s; 5655.88 tours/s; max-per-seed length share 0.004
+ w1 logR=-0.998359 SE=0.0144 seedSE=0.008503 Var*CPU=0.002347 factor=0.891 bootstrap=[0.754,1.03]
+ w2 logR=-3.102812 SE=0.01779 seedSE=0.01799 Var*CPU=0.003584 factor=0.89 bootstrap=[0.798,0.984]
+L2 anchor64: 31787 cycles (25391 productive);  11.699 CPU-s; 5474.01 tours/s; max-per-seed length share 0.004
+ w1 logR=-0.998359 SE=0.0144 seedSE=0.008503 Var*CPU=0.002425 factor=0.862 bootstrap=[0.734,0.989]
+ w2 logR=-3.102812 SE=0.01779 seedSE=0.01799 Var*CPU=0.003703 factor=0.862 bootstrap=[0.782,0.929]
+L2 single  :  4482 cycles ( 3719 productive);   4.222 CPU-s; 2144.04 tours/s; max-per-seed length share 0.014
+ w1 logR=-0.956842 SE=0.02225 seedSE=0.02247 Var*CPU=0.0020902 factor=1
+ w2 logR=-3.131947 SE=0.02749 seedSE=0.03414 Var*CPU=0.0031915 factor=1
+L4 anchor16:  6190 cycles ( 4991 productive);  21.706 CPU-s;  529.38 tours/s; max-per-seed length share 0.012
+ w1 logR=-0.645288 SE=0.03191 seedSE=0.02471 Var*CPU=0.022109 factor=1.97 bootstrap=[1.68,2.21]
+ w2 logR=-2.170467 SE=0.04096 seedSE=0.04172 Var*CPU=0.036416 factor=1.99 bootstrap=[1.75,2.13]
+L4 anchor64: 15900 cycles (12482 productive);  49.683 CPU-s;  576.44 tours/s; max-per-seed length share 0.008
+ w1 logR=-0.663202 SE=0.0275 seedSE=0.01943 Var*CPU=0.037582 factor=1.16 bootstrap=[0.987,1.3]
+ w2 logR=-2.193226 SE=0.03233 seedSE=0.03179 Var*CPU=0.051925 factor=1.39 bootstrap=[1.21,1.51]
+L4 single  :   526 cycles (  445 productive);   5.863 CPU-s;  169.02 tours/s; max-per-seed length share 0.087
+ w1 logR=-0.428894 SE=0.08627 seedSE=0.101 Var*CPU=0.043632 factor=1
+ w2 logR=-2.234264 SE=0.1111 seedSE=0.09581 Var*CPU=0.072372 factor=1
+L5 anchor16:   674 cycles (  593 productive);  26.756 CPU-s;   58.38 tours/s; max-per-seed length share 0.093
+ w1 logR=-0.843377 SE=0.0922 seedSE=0.08478 Var*CPU=0.22746 factor=5.63 bootstrap=[1.24,13.5]
+ w2 logR=-2.603771 SE=0.1155 seedSE=0.107 Var*CPU=0.35698 factor=3.65 bootstrap=[1.04,8.31]
+L5 anchor64:  1807 cycles ( 1584 productive);  65.360 CPU-s;   61.81 tours/s; max-per-seed length share 0.059
+ w1 logR=-0.842383 SE=0.06918 seedSE=0.0857 Var*CPU=0.31283 factor=4.09 bootstrap=[1.05,7.73]
+ w2 logR=-2.631983 SE=0.09263 seedSE=0.08841 Var*CPU=0.56082 factor=2.32 bootstrap=[0.699,3.87]
+L5 single  :    33 cycles (   32 productive);   8.313 CPU-s;   11.43 tours/s; max-per-seed length share 0.553
+ w1 logR=-1.436637 SE=0.3924 seedSE=nan Var*CPU=1.2801 factor=1
+ w2 logR=-3.242538 SE=0.396 seedSE=nan Var*CPU=1.3037 factor=1
