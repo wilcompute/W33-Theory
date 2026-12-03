@@ -1,0 +1,7 @@
+cells hinges edges 32 80 40 deficit 1.0107210205683144 stationary Lambda 23.487034081937075
+rank certificate of A+B over F101 40 Hessian min |eigenvalue| 0.563921606160103
+spectrum (value:multiplicity) {np.float64(-0.875310079951): 1, np.float64(0.56392160616): 5, np.float64(1.186698553742): 10, np.float64(1.329731605954): 5, np.float64(1.394290869603): 15, np.float64(1.523409396901): 4}
+exact joint coefficients (A eigenvalue, B eigenvalue, multiplicity): [(-3/2, 0, 1), (1/5, 3, 5), (4/3, 5, 4), (14/5, -3, 10), (11/3, -5, 15), (29/6, -10, 5)]
+gradient check 8.881784197001252e-16 FD step 0.0001 Hessian err 1.1583620684874063e-07
+gradient check 8.881784197001252e-16 FD step 1e-05 Hessian err 1.178201536333745e-09
+gradient check 8.881784197001252e-16 FD step 1e-06 Hessian err 6.179429190567021e-10
