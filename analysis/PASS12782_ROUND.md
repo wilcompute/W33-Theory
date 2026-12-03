@@ -49,3 +49,5 @@ In the three-generation code every code-allowed contact operator (four-fermion a
 - Phases of theories with Z_N 1-form symmetry, arXiv:2401.04800
 - Hermele, Fisher, Balents, pyrochlore photons, cond-mat/0305401
 - Quantum link models, hep-lat/9609042; Banerjee et al., arXiv:1303.6858; 3+1D U(1) quantum link Coulomb phase, arXiv:2201.07171
+
+> Corrected in Pass 12783: the v_R ~ 4e14 GeV conjecture is withdrawn. Minimal left-right one-loop SO(10) unification gives v_R ~ 6e9-1e10 GeV, coinciding with the SM quartic zero (~2.5e10 GeV), where left-right scalars can stabilise the vacuum.
