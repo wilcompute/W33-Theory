@@ -1,0 +1,50 @@
+{
+  "tetrahedron": {
+    "V": 4,
+    "E": 6,
+    "F": 4,
+    "physical_flat_dimension": 27,
+    "defect_free_states": 0,
+    "minimum_zero_edges": 1
+  },
+  "triangular_bipyramid": {
+    "V": 5,
+    "E": 9,
+    "F": 6,
+    "physical_flat_dimension": 81,
+    "defect_free_states": 0,
+    "minimum_zero_edges": 1
+  },
+  "octahedron": {
+    "V": 6,
+    "E": 12,
+    "F": 8,
+    "physical_flat_dimension": 243,
+    "defect_free_states": 2,
+    "minimum_zero_edges": 0,
+    "local_distinguishability": true
+  },
+  "pentagonal_bipyramid": {
+    "V": 7,
+    "E": 15,
+    "F": 10,
+    "physical_flat_dimension": 729,
+    "defect_free_states": 0
+  },
+  "torus_4x6": {
+    "V": 24,
+    "E": 72,
+    "F": 48,
+    "physical_flat_dimension": 847288609443,
+    "defect_free_states": 2,
+    "local_distinguishability": true
+  },
+  "torus_5x5": {
+    "V": 25,
+    "E": 75,
+    "F": 50,
+    "physical_flat_dimension": 2541865828329,
+    "defect_free_states": 2,
+    "local_distinguishability": true
+  }
+}
