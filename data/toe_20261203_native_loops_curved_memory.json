@@ -1,0 +1,1194 @@
+{
+  "native": {
+    "SA": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    ],
+    "SB": [
+      [
+        0,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "syndrome_classes": [
+      {
+        "syndrome": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "sites": [
+          0
+        ]
+      },
+      {
+        "syndrome": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sites": [
+          1
+        ]
+      },
+      {
+        "syndrome": [
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        "sites": [
+          2
+        ]
+      },
+      {
+        "syndrome": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sites": [
+          3
+        ]
+      },
+      {
+        "syndrome": [
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "sites": [
+          4
+        ]
+      },
+      {
+        "syndrome": [
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "sites": [
+          5
+        ]
+      },
+      {
+        "syndrome": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sites": [
+          6
+        ]
+      },
+      {
+        "syndrome": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sites": [
+          7
+        ]
+      },
+      {
+        "syndrome": [
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "sites": [
+          8
+        ]
+      },
+      {
+        "syndrome": [
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "sites": [
+          9
+        ]
+      },
+      {
+        "syndrome": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sites": [
+          10
+        ]
+      },
+      {
+        "syndrome": [
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "sites": [
+          11
+        ]
+      },
+      {
+        "syndrome": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "sites": [
+          12
+        ]
+      },
+      {
+        "syndrome": [
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "sites": [
+          13
+        ]
+      },
+      {
+        "syndrome": [
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sites": [
+          14
+        ]
+      }
+    ],
+    "ordered_history_coefficient": "5/2",
+    "unphased": "30019/7200",
+    "rows": [
+      {
+        "pattern": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cyclic": [
+          4.169305555555555,
+          0.0
+        ],
+        "axis_uniform": 4.169305555555555
+      },
+      {
+        "pattern": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "cyclic": [
+          2.47046875,
+          0.05114962541101909
+        ],
+        "axis_uniform": 4.169305555555555
+      }
+    ],
+    "native_open_hopping_control": {
+      "unphased": 4.091666666666666,
+      "best": 0.5748339132112658
+    },
+    "scope": "exact fourth-order coefficient for one positive hop per edge around cyclic square in native balanced CSS shift model; external common U1 probe and prescribed site phases; not all matter loops or continuum photon"
+  },
+  "bundle": {
+    "Kahler": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "slope_weights": [
+      12,
+      8,
+      8,
+      8
+    ],
+    "candidates": 18,
+    "bundle": [
+      [
+        -2,
+        -1,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        2,
+        1,
+        -2,
+        -2
+      ]
+    ],
+    "indices": [
+      0,
+      0,
+      6
+    ],
+    "c2": [
+      4,
+      20,
+      22,
+      10
+    ],
+    "anomaly_remainder": [
+      20,
+      4,
+      2,
+      14
+    ],
+    "ambient_Koszul_cohomology": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0
+      ]
+    ],
+    "upstairs_h": [
+      0,
+      0,
+      6,
+      0
+    ],
+    "quotient_h": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "invariant_monomials": 41,
+    "fixed_ambient_points": 16,
+    "scope": "generic smooth invariant tetraquadric and natural Z2 lift of ambient line bundles; numerical effective anomaly class, torsion and full heterotic solution unverified"
+  },
+  "gravity": {
+    "rows": [
+      [
+        {
+          "F": 8,
+          "bare": 150.13362344536407,
+          "counterterm": -123.14746346514941,
+          "renormalized": 26.98615998021465,
+          "target": 26.986159980214648
+        },
+        {
+          "F": 48,
+          "bare": 7.753561850654647,
+          "counterterm": 19.232598129560103,
+          "renormalized": 26.98615998021475,
+          "target": 26.986159980214644
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "bare": 243.4734669306551,
+          "counterterm": -215.34688399976625,
+          "renormalized": 28.126582930888844,
+          "target": 28.126582930888702
+        },
+        {
+          "F": 48,
+          "bare": 12.609577857907853,
+          "counterterm": 15.517005072980762,
+          "renormalized": 28.126582930888617,
+          "target": 28.126582930888695
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "bare": 203.38615078368605,
+          "counterterm": -176.4267159093108,
+          "renormalized": 26.959434874375262,
+          "target": 26.9594348743753
+        },
+        {
+          "F": 48,
+          "bare": 10.422270433467558,
+          "counterterm": 16.537164440907464,
+          "renormalized": 26.95943487437502,
+          "target": 26.959434874375308
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "bare": 110.09395593344198,
+          "counterterm": -82.79789083541709,
+          "renormalized": 27.296065098024883,
+          "target": 27.296065098024926
+        },
+        {
+          "F": 48,
+          "bare": 5.699235307680562,
+          "counterterm": 21.5968297903443,
+          "renormalized": 27.29606509802486,
+          "target": 27.296065098024915
+        }
+      ]
+    ],
+    "scope": "explicit configuration-diagonal fourth-order counterterm, target prescribed sum deficits squared; local motifs apart from overall amplitude normalization; offdiagonal dynamics/constraints not fixed"
+  },
+  "ribbon": {
+    "scan": [
+      {
+        "length": 2,
+        "dimension": 9,
+        "h": 0.05,
+        "splitting": 0.016958554092402083,
+        "leading": 0.015000000000000003,
+        "ratio": 1.1305702728268052,
+        "gap_above_triplet": 0.9264395591132573
+      },
+      {
+        "length": 2,
+        "dimension": 9,
+        "h": 0.1,
+        "splitting": 0.07200711397660839,
+        "leading": 0.06000000000000001,
+        "ratio": 1.2001185662768064,
+        "gap_above_triplet": 0.907788783136663
+      },
+      {
+        "length": 2,
+        "dimension": 9,
+        "h": 0.2,
+        "splitting": 0.27698746567220495,
+        "leading": 0.24000000000000005,
+        "ratio": 1.1541144403008536,
+        "gap_above_triplet": 0.8633249580710801
+      },
+      {
+        "length": 3,
+        "dimension": 27,
+        "h": 0.05,
+        "splitting": 0.0017930397476668032,
+        "leading": 0.0015000000000000005,
+        "ratio": 1.1953598317778684,
+        "gap_above_triplet": 0.9003853908656874
+      },
+      {
+        "length": 3,
+        "dimension": 27,
+        "h": 0.1,
+        "splitting": 0.016470285833107265,
+        "leading": 0.012000000000000004,
+        "ratio": 1.372523819425605,
+        "gap_above_triplet": 0.8164272665695081
+      },
+      {
+        "length": 3,
+        "dimension": 27,
+        "h": 0.2,
+        "splitting": 0.13889476348445307,
+        "leading": 0.09600000000000003,
+        "ratio": 1.4468204529630524,
+        "gap_above_triplet": 0.7459152282781857
+      },
+      {
+        "length": 4,
+        "dimension": 81,
+        "h": 0.05,
+        "splitting": 0.00018722538556465926,
+        "leading": 0.00015000000000000001,
+        "ratio": 1.2481692370977282,
+        "gap_above_triplet": 0.8961147366447256
+      },
+      {
+        "length": 4,
+        "dimension": 81,
+        "h": 0.1,
+        "splitting": 0.0036395632420949814,
+        "leading": 0.0024000000000000002,
+        "ratio": 1.516484684206242,
+        "gap_above_triplet": 0.7896504677318849
+      },
+      {
+        "length": 4,
+        "dimension": 81,
+        "h": 0.2,
+        "splitting": 0.0704360997291057,
+        "leading": 0.038400000000000004,
+        "ratio": 1.8342734304454607,
+        "gap_above_triplet": 0.6520816026338391
+      },
+      {
+        "length": 5,
+        "dimension": 243,
+        "h": 0.05,
+        "splitting": 1.951864031053338e-05,
+        "leading": 1.5000000000000004e-05,
+        "ratio": 1.3012426873688918,
+        "gap_above_triplet": 0.8950064360969726
+      },
+      {
+        "length": 5,
+        "dimension": 243,
+        "h": 0.1,
+        "splitting": 0.0007954329857546433,
+        "leading": 0.0004800000000000001,
+        "ratio": 1.6571520536555064,
+        "gap_above_triplet": 0.7814873825549666
+      },
+      {
+        "length": 5,
+        "dimension": 243,
+        "h": 0.2,
+        "splitting": 0.03529584838163452,
+        "leading": 0.015360000000000004,
+        "ratio": 2.29790679567933,
+        "gap_above_triplet": 0.583725132274493
+      },
+      {
+        "length": 6,
+        "dimension": 729,
+        "h": 0.05,
+        "splitting": 2.0344791010554197e-06,
+        "leading": 1.5000000000000005e-06,
+        "ratio": 1.3563194007036128,
+        "gap_above_triplet": 0.8945102770408301
+      },
+      {
+        "length": 6,
+        "dimension": 729,
+        "h": 0.1,
+        "splitting": 0.00017334748795588828,
+        "leading": 9.600000000000003e-05,
+        "ratio": 1.8057029995405023,
+        "gap_above_triplet": 0.7785428178113464
+      },
+      {
+        "length": 6,
+        "dimension": 729,
+        "h": 0.2,
+        "splitting": 0.01741952821568893,
+        "leading": 0.006144000000000002,
+        "ratio": 2.8352096705222856,
+        "gap_above_triplet": 0.546582527783457
+      },
+      {
+        "length": 7,
+        "dimension": 2187,
+        "h": 0.05,
+        "splitting": 2.120545600642343e-07,
+        "leading": 1.5000000000000005e-07,
+        "ratio": 1.4136970670948947,
+        "gap_above_triplet": 0.8942119340480932
+      },
+      {
+        "length": 7,
+        "dimension": 2187,
+        "h": 0.1,
+        "splitting": 3.775123397575797e-05,
+        "leading": 1.9200000000000006e-05,
+        "ratio": 1.9662101029040604,
+        "gap_above_triplet": 0.7771848833732365
+      },
+      {
+        "length": 7,
+        "dimension": 2187,
+        "h": 0.2,
+        "splitting": 0.008497842707034575,
+        "leading": 0.0024576000000000008,
+        "ratio": 3.457781049411854,
+        "gap_above_triplet": 0.5264796008264083
+      },
+      {
+        "length": 8,
+        "dimension": 6561,
+        "h": 0.05,
+        "splitting": 2.2102476255475567e-08,
+        "leading": 1.500000000000001e-08,
+        "ratio": 1.4734984170317036,
+        "gap_above_triplet": 0.8940086016944147
+      },
+      {
+        "length": 8,
+        "dimension": 6561,
+        "h": 0.1,
+        "splitting": 8.220038457157353e-06,
+        "leading": 3.840000000000002e-06,
+        "ratio": 2.140635014884726,
+        "gap_above_triplet": 0.7764031635369276
+      },
+      {
+        "length": 8,
+        "dimension": 6561,
+        "h": 0.2,
+        "splitting": 0.004115632994056262,
+        "leading": 0.0009830400000000006,
+        "ratio": 4.1866383809979855,
+        "gap_above_triplet": 0.5155591923724524
+      }
+    ],
+    "scope": "exact invariant error subspace for perturbation restricted to one rough-boundary radial string; two decoupled copies yield nine-state band, not generic exceptional microscopic interface"
+  },
+  "adaptive": {
+    "scan": [
+      {
+        "states": 49,
+        "energy": -6.615639256875359,
+        "external_residual": 6.5677397783903935,
+        "external_states": 1116,
+        "S": 0.07931471578222067,
+        "centroid": 7.2707418964072525
+      },
+      {
+        "states": 1165,
+        "energy": -11.055392897994299,
+        "external_residual": 6.20091437712649,
+        "external_states": 15936,
+        "S": 0.1817897136425914,
+        "centroid": 5.38917904544277
+      },
+      {
+        "states": 7165,
+        "energy": -13.39240826166348,
+        "external_residual": 6.240736465092936,
+        "external_states": 127114,
+        "S": 0.26445379942308356,
+        "centroid": 4.550400447075017
+      },
+      {
+        "states": 23165,
+        "energy": -15.637687306759663,
+        "external_residual": 6.018560661307124,
+        "external_states": 334160,
+        "S": 0.3280682492884775,
+        "centroid": 4.2959890332247666
+      }
+    ],
+    "scope": "adaptive zero-winding selected basis, exact external residual for effective Hamiltonian through penalty order2; no ground-state error bound or full spectrum convergence"
+  },
+  "extra": {
+    "loop_fourier": [
+      {
+        "h": 0.05,
+        "coefficient": 2.494523209266122,
+        "imaginary": -3.5575383784680614e-20
+      },
+      {
+        "h": 0.025,
+        "coefficient": 2.498642096585482,
+        "imaginary": -6.776263578034403e-21
+      },
+      {
+        "h": 0.0125,
+        "coefficient": 2.499661225110808,
+        "imaginary": -1.0270274485458392e-20
+      }
+    ],
+    "singlet_Koszul_rank": 72,
+    "source": 120,
+    "target": 72,
+    "invariant_polynomial_coefficients": [
+      77,
+      84,
+      13,
+      60,
+      9,
+      29,
+      45,
+      5,
+      59,
+      98,
+      95,
+      60,
+      42,
+      80,
+      93,
+      92,
+      1,
+      69,
+      72,
+      19,
+      51,
+      99,
+      69,
+      29,
+      33,
+      63,
+      15,
+      59,
+      58,
+      60,
+      78,
+      54,
+      73,
+      100,
+      13,
+      51,
+      13,
+      78,
+      15,
+      50,
+      23
+    ],
+    "invariant_monomials": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "upstairs_singlets_h1": {
+      "L1/L3": 48,
+      "L2/L1": 18
+    },
+    "downstairs_singlets_h1": {
+      "L1/L3": 24,
+      "L2/L1": 9
+    },
+    "scope": "generic rank certificate modulo 101 implies nonzero characteristic-zero minor; exact index/cohomology, not masses or full anomaly cancellation"
+  }
+}
