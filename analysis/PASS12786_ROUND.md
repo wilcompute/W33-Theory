@@ -44,3 +44,5 @@ On the L = 2 spin-1 zero-flux sector (146,327 states), H_SMF has ground energy -
 ## 6. Still open
 - **Beyond the RK point (linear photon):** needs quantum Monte Carlo; the other track's flippability-biased L = 4 projection is the closest existing tool.
 - **The code sector above v_R:** which phase it is in between v_R and M_U (Coulomb or deconfined), and whether that matters for unification.
+
+> Corrected in Pass 12787: Delta_R^0 has Z3 charge c = 2X mod 3 = 1, so its condensation is charge condensation: the low-energy code sector is in the Higgs phase (gapped, trivial, no light anyons), not the deconfined Z3 phase. The no-double-counting conclusion is unchanged.
