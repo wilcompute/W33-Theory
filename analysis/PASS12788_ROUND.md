@@ -32,3 +32,5 @@ Delta_R carries B-L = 2, so the Z2 matter parity (-1)^{3(B-L)} survives the brea
 
 ## Corrections
 - **Passes 12783-12784:** QCD confinement cannot be the colour filter in the physically relevant regime (above v_R); the QCD-locked statements are conditional on an un-Higgsed code sector at Lambda_QCD, which the left-right completion excludes.
+
+> Revised in Pass 12790: given the Super-K bound and the strong tau_p-v_R anticorrelation across thresholds, v_R is most likely below mu_0 (median 4-8e9 GeV, P(v_R > mu_0) ~ 0.05); the positive-portal requirement, valid only for v_R > mu_0, is therefore disfavoured as a prediction.

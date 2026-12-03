@@ -47,3 +47,5 @@ The ranges overlap, so the sign of lambda_SM(v_R), and with it the Pass 12788 po
 | light code remnants | none (Delta_R Higgses the code sector: no light anyons, no extra photon) | absence |
 | flavour | no new flavour-changing contact operators (code-level MFV) | flavour factories: null result |
 | baryon triality, N_c, N_gen | code selection: triality-protected contact operators; 3 colours, 3 generations minimal | structural |
+
+> Revised in Pass 12790: the predictions-table entry 'positive portal if v_R > mu_0' is disfavoured (P ~ 0.05 given Super-K); v_R is a factor of a few below the quartic zero in the minimal picture.
