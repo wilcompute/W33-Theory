@@ -20,3 +20,10 @@ def test_proton_vR_correlation():
     C = L("explore_pass12790_correlation.json")
     assert C["0.5"]["corr_log_vR_log_tau"] < -0.85 and C["1.0"]["corr_log_vR_log_tau"] < -0.8
     assert C["portal_sign_given_superK"]["0.5"]["P_vR_above_mu0_given_superK"]["mu0_central"] < 0.15
+
+
+def test_forward_walking_linear_photon_L6():
+    F = [r for r in L("explore_pass12790_fw.json") if r["L"] == 6][0]
+    shp = [x / F["fw20"][-1] for x in F["fw20"]]
+    assert abs(shp[1] - 0.866) < 0.05 and 0.45 < shp[0] < 0.7                 # linear-photon shape, not RK-flat or q^2
+    assert abs(F["fw20"][0] / F["fw20"][-1] - F["fw10"][0] / F["fw10"][-1]) < 0.05

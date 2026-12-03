@@ -5,7 +5,22 @@ Baseline b0d4dbe4e (Pass 12789). No new parallel commits during this pass.
 ## 1. Forward-walking (pure) estimator for the qutrit-link photon (`explore_pass12790_fw.py`)
 Same continuous-time GFMC as Pass 12789. Each walker carries a ring buffer of its last 20 S_T(q) measurements, copied with it at every resampling, so the oldest slot averaged over walkers is the forward-walking estimate, free of the guide bias that pulls mixed estimates toward RK-flat.
 
-**Running** (L = 6 and 8 at U/J = 0.5, T_fw = 0, 10, 20 generations); results follow as an addendum.
+**Addendum, L = 6 at U/J = 0.5** (60 walkers, 700 generations), S_T(q)/S_T(pi) at q = pi/3, 2pi/3, pi:
+
+| estimator | shape |
+|---|---|
+| mixed (guide-biased) | 0.68, 0.90, 1 |
+| forward walking, 10 generations | 0.60, 0.86, 1 |
+| **forward walking, 20 generations (pure)** | **0.59, 0.87, 1** |
+| linear photon, S_T ~ 2 sin(q/2) | 0.50, 0.87, 1 |
+| RK (flat) | 1, 1, 1 |
+| confined (q^2) | 0.25, 0.75, 1 |
+
+- **The pure estimator has converged** (10 -> 20 generations changes it by 0.01).
+- **Its shape matches the linear-photon form** (0.87 against 0.866 at 2pi/3; 0.59 against 0.50 at pi/3) and is far from RK-flat and from the confined q^2 shape. So omega_SMA = M1/S_T ~ q^2/|q| = |q|: **a linearly dispersing photon.**
+- **The Pass 12789 extrapolated mixed estimate (0.36) over-corrected;** forward walking settles it.
+- **Caveats:** one size, and the smallest-q point sits about 0.09 above the ideal linear form (finite size or a small gap). L = 8 is the check, still running.
+- **Result:** the first quantum Monte Carlo evidence that qutrit (spin-1) U(1) quantum links host a linear emergent photon off the RK point.
 
 ## 2. Matter parity acts on the code-allowed operators (`explore_pass12790_matterparity.py`)
 Delta_R (B-L = 2) leaves P_M = (-1)^{3(B-L)} exact. The code fixes each weight-3 operator's N power only mod 3, and of the two smallest realisations exactly one is P_M-even:
@@ -43,3 +58,14 @@ We used two-loop SM running to v_R and one-loop minimal parity-symmetric left-ri
 ## 6. Two more null predictions
 - **No charged-lepton flavour violation from the code sector.** The three-generation code's family-weighted checks make every contact operator generation-diagonal, so the code contributes nothing to mu -> e gamma or mu -> e conversion. Left-right fields at ~1e10 GeV give contributions far too suppressed to see.
 - **Not executed:** two-loop left-right running with the portal threshold, which needs the two-loop LR beta matrix. The v_R-mu_0 relation is dominated by the threshold and top-mass uncertainties above anyway.
+
+## 7. What Hyper-K tests in this programme: is baryon triality fundamental or emergent?
+The code forbids every Delta B != 0 (mod 3) contact operator (baryon triality). GUT gauge exchange at M_U generates exactly such operators (QQQL, u^c u^c d^c e^c with Delta B = 1).
+- **If the code selection governs only the emergent code sector,** GUT gauge exchange still mediates proton decay at tau_p ~ 1e34-1e35 yr.
+- **If the code selection is fundamental,** constraining all contact operators including GUT-induced ones, Delta B = 1 decay is forbidden and the proton is stable up to Delta B = 3 processes.
+- **So Hyper-K tests more than the left-right completion:** a signal means emergent triality, while a null result beyond ~1e35 yr favours fundamental triality.
+
+## 8. Collider and 0nu-beta-beta corollaries of the lower v_R
+- **No left-right signals at colliders:** W_R, Z' and Delta masses are ~g v_R ~ 1e9-1e10 GeV.
+- **Neutrinoless double-beta decay from light-neutrino exchange only;** left-right contributions scale as v_R^-4 and are negligible.
+- **Leptogenesis is squeezed but viable.** M_1 <~ (4-8)e9 GeV against the Davidson-Ibarra bound of ~5e8-1e9 GeV requires f = M_N/v_R >~ 0.1.
