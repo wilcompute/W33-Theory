@@ -1,0 +1,97 @@
+{
+  "n": 5746,
+  "coarse": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "normalization": 611.8508729380018,
+  "edgeHessian": [
+    198.86060637795916,
+    399.39230248788203,
+    198.86060637795916
+  ],
+  "rowBounds": [
+    {
+      "G": -43009.2420563494,
+      "U": 43009.2420563494,
+      "asym": 1.1368683772161603e-13,
+      "nnz": 288754
+    },
+    {
+      "G": -43147.74431921566,
+      "U": 43147.74431921566,
+      "asym": 1.1368683772161603e-13,
+      "nnz": 441502
+    },
+    {
+      "G": -43209.81578606412,
+      "U": 43209.81578606412,
+      "asym": 1.1368683772161603e-13,
+      "nnz": 517446
+    }
+  ],
+  "curvature": [
+    -252.06640896009566,
+    -273.841429787334,
+    -220.8011573415618
+  ],
+  "lambda": 43310
+}
+{"lambda":43310,"row":[{"variance":0.000023228749822876073,"error":7.94841175804355e-18,"retainedEffectiveStiffness":43050.099881620954,"stiffnessError":1.4730879737107403e-8,"iterations":8,"residual":2.3905479756374163e-15},{"variance":0.000023243632901336507,"error":7.984402582157822e-18,"retainedEffectiveStiffness":43022.53456870333,"stiffnessError":1.4778637984843381e-8,"iterations":10,"residual":1.2955146766242835e-15},{"variance":0.000023210998860538935,"error":2.2045670094976116e-17,"retainedEffectiveStiffness":43083.02309643821,"stiffnessError":4.09200017451193e-8,"iterations":9,"residual":2.20862812915487e-15}],"scaledDirectDifferences":[27.917025208937414,-33.29647588475769]}
+{"lambda":86620,"row":[{"variance":0.000011578896707581525,"error":1.5259882504379673e-20,"retainedEffectiveStiffness":86364.01422816295,"stiffnessError":1.1381954110234155e-10,"iterations":7,"residual":6.654950421470506e-16},{"variance":0.000011582200244607414,"error":6.62331776305898e-20,"retainedEffectiveStiffness":86339.38102266817,"stiffnessError":4.937344752308262e-10,"iterations":8,"residual":2.8793056325078056e-15},{"variance":0.000011574593838341378,"error":7.603155600889827e-21,"retainedEffectiveStiffness":86396.12015476981,"stiffnessError":5.675215511009407e-11,"iterations":8,"residual":3.300543852418457e-16}],"scaledDirectDifferences":[24.786518911546878,-32.28453289883086]}
+{"lambda":173240,"row":[{"variance":0.000005780815526712133,"error":7.811839172181884e-21,"retainedEffectiveStiffness":172985.97323840825,"stiffnessError":2.337626232384528e-10,"iterations":6,"residual":1.0173417363271468e-15},{"variance":0.000005781590774792072,"error":9.641820368945234e-21,"retainedEffectiveStiffness":172962.77771163487,"stiffnessError":2.884458790270169e-10,"iterations":7,"residual":1.254326160665018e-15},{"variance":0.000005779756760500821,"error":2.0143239425211603e-21,"retainedEffectiveStiffness":173017.66171788675,"stiffnessError":6.029901134579359e-11,"iterations":7,"residual":2.6192291331256804e-16}],"scaledDirectDifferences":[23.266821039335635,-31.775794869486425]}
+{
+  "label": "projected one-loop log-determinant leading coefficient",
+  "coarseEdge": "0,1",
+  "traces": [
+    {
+      "dx": -0.01,
+      "trace": [
+        101991.80259988579,
+        229078.71627214068
+      ]
+    },
+    {
+      "dx": -0.005,
+      "trace": [
+        102129.9492293919,
+        229389.34189907066
+      ]
+    },
+    {
+      "dx": 0,
+      "trace": [
+        102269.57491902096,
+        229703.27978227392
+      ]
+    },
+    {
+      "dx": 0.005,
+      "trace": [
+        102410.70348508788,
+        230020.5833183665
+      ]
+    },
+    {
+      "dx": 0.01,
+      "trace": [
+        102553.35929194352,
+        230341.3071329582
+      ]
+    }
+  ],
+  "derivatives": [
+    [
+      28077.834602886287,
+      63129.54304087616
+    ],
+    [
+      28075.425569598156,
+      63124.14192958386
+    ]
+  ]
+}

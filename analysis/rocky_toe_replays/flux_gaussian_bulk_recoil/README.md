@@ -1,0 +1,13 @@
+# Distinguishing genuine dynamics from matching signatures
+
+Follow-up to the [previous five tests](../rectangular_winding_recoil_photon_window/README.md), checked against the two parallel updates through f81034357079e03485a41aaebf28048ba7034d4b.
+
+1. [Quantum photon filter with better guiding](flippability_filter.md). Actual flippability-biased rates improve the exact L=2 calibration window's ancestry by about 3.8×. Broad-window candidate signal at L=4 survives a larger finite-projection check, but it depends on settings; the narrow window and next cube do not resolve a line. No thermodynamic photon claim.
+2. [Independent winding energies](winding_stiffness.md). Conventional spin-1 on L=2 is now diagonalized in complete W=0,1,2 sectors. Near-four energy ratio at weak electric coupling does not pass the three-observable Maxwell identity on this smallest box. Bonuses: across L=4 to 12 a nearly Gaussian flux histogram coexists with exactly zero RK flux energy, and fixed-volume strong-coupling winding strings have analytic Catalan hopping and a short-range repulsion.
+3. [Gaussian coarse graining on the same curved Regge mesh](regge_hierarchy_gaussian.md). Integrating out fine variables retains hierarchy-dependent effective curvature stiffness. At fixed background the exact coarse quadratic response agrees, but the leading one-loop normalization difference depends on coarse metric.
+4. [Locality obstruction for the unmodified native bulk](zero_chern_bulk.md). Periodic lifting sweeps the transverse Wilson angles and necessarily encounters the charge-six wall, with an O(1/L) upper bound on minimum gap and no uniformly exponentially local occupied projector. This does not invalidate the previous fixed-family construction.
+5. [Compensated recoil with healthy extra species](compensating_recoil.md). Local binding and neutral electric compensation cannot stiffen the common Jeans-unstable displacement. An aligned unscreened comparison can balance the longitudinal force but preserves physical poles; screening restores an infrared instability.
+
+The [parallel six-front response report](../../TOE_20261203_SIGN_CONDENSATION_GEOMETRY_RESPONSE.md) independently calibrates the Maxwell identity in quadratic toy models and also corrects the SMA inference. The conventional W-sector diagonalizations here supply the distinct microscopic finite-box datum.
+
+The geometry, symmetry, and counting tests are useful filters. They do not replace deriving and checking a microscopic evolution law in a bulk limit. The measured and mathematical exclusions here apply only to the specified controls.
