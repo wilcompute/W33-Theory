@@ -1,0 +1,39 @@
+{
+  "parameters": [
+    -0.078125,
+    1,
+    0.25,
+    2
+  ],
+  "train_baseline": {
+    "max_condition": 77959.99087343637,
+    "p95_condition": 9706.55112926893,
+    "median_condition": 23.761306157349946,
+    "min_singular": 0.005378314064837205,
+    "max_singular": 419.293315409183
+  },
+  "train_optimized": {
+    "max_condition": 5934.596062703983,
+    "p95_condition": 1402.4767085455405,
+    "median_condition": 26.34491680288755,
+    "min_singular": 0.010514403233697818,
+    "max_singular": 62.3987360323851
+  },
+  "test_baseline": {
+    "max_condition": 78106.50177154821,
+    "p95_condition": 6488.290297633432,
+    "median_condition": 23.12789130661325,
+    "min_singular": 0.005407996556411745,
+    "max_singular": 422.3996926139005
+  },
+  "test_optimized": {
+    "max_condition": 5824.629528289489,
+    "p95_condition": 1203.9797461051814,
+    "median_condition": 25.564008272313522,
+    "min_singular": 0.01055587164304745,
+    "max_singular": 61.484041668927865
+  },
+  "training": 400,
+  "holdout": 1500,
+  "scope": "Two exact constraint-compatible Laurent shears plus dyadic detail rescalings; grid search for real TT conditioning. No uniform bound or optimality; conditioning depends on chosen physical coordinates."
+}

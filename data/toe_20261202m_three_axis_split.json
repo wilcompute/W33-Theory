@@ -1,0 +1,106 @@
+{
+  "rows": [
+    {
+      "p": 3,
+      "n": 2,
+      "trials": 3,
+      "physicalDetailPairs": 112,
+      "coarseCells": 8,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "trials": 3,
+      "physicalDetailPairs": 378,
+      "coarseCells": 27,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "trials": 3,
+      "physicalDetailPairs": 896,
+      "coarseCells": 64,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "trials": 3,
+      "physicalDetailPairs": 112,
+      "coarseCells": 8,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "trials": 3,
+      "physicalDetailPairs": 378,
+      "coarseCells": 27,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 5,
+      "n": 4,
+      "trials": 3,
+      "physicalDetailPairs": 896,
+      "coarseCells": 64,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 7,
+      "n": 2,
+      "trials": 3,
+      "physicalDetailPairs": 112,
+      "coarseCells": 8,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 7,
+      "n": 3,
+      "trials": 3,
+      "physicalDetailPairs": 378,
+      "coarseCells": 27,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    },
+    {
+      "p": 7,
+      "n": 4,
+      "trials": 3,
+      "physicalDetailPairs": 896,
+      "coarseCells": 64,
+      "detailPairsPerCell": 14,
+      "removedConstraintPairsPerCell": 28,
+      "metricCoordinatesPerFineBlock": 48,
+      "allAxesExact": true
+    }
+  ],
+  "axisChecks": 81,
+  "roundTrips": 27,
+  "scope": "Three-axis local canonical refinement with physically anisotropic intermediate derivatives. Exact finite-field round trips and per-axis constraint block tests. No Hamiltonian factorization."
+}

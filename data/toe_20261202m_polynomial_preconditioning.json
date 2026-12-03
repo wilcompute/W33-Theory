@@ -1,0 +1,214 @@
+{
+  "best": {
+    "degree": 3,
+    "exponents": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ]
+    ],
+    "a_numerators": [
+      -177,
+      195,
+      134,
+      32,
+      272,
+      303,
+      84,
+      173,
+      112,
+      21,
+      -108,
+      3,
+      -2,
+      19,
+      1,
+      9,
+      -6,
+      -1,
+      -3,
+      1
+    ],
+    "b_numerators": [
+      1288,
+      8389,
+      -2199,
+      -12828,
+      -3646,
+      -2759,
+      -6304,
+      -375,
+      8631,
+      16820,
+      -2051,
+      900,
+      3519,
+      1310,
+      -434,
+      -5397,
+      -1570,
+      -5521,
+      -7054,
+      3884
+    ],
+    "denominator": 4096,
+    "s1": 0.125,
+    "s2": 4,
+    "train": {
+      "max_condition": 2821.3589465842883,
+      "p95_condition": 461.4624313022536,
+      "median_condition": 34.596987228440184,
+      "min_singular": 0.016205190138898363,
+      "max_singular": 45.988820246990045
+    },
+    "holdout": {
+      "max_condition": 2763.9033413731354,
+      "p95_condition": 499.75237821139086,
+      "median_condition": 36.31390460544941,
+      "min_singular": 0.015712559337271028,
+      "max_singular": 46.16367788230927
+    }
+  },
+  "degree_results": [
+    {
+      "d": 1,
+      "best_training_so_far": 4998.215781331438
+    },
+    {
+      "d": 2,
+      "best_training_so_far": 4546.491303593631
+    },
+    {
+      "d": 3,
+      "best_training_so_far": 2821.3589465842883
+    },
+    {
+      "d": 4,
+      "best_training_so_far": 2821.3589465842883
+    },
+    {
+      "d": 5,
+      "best_training_so_far": 2821.3589465842883
+    }
+  ],
+  "train_baseline": {
+    "max_condition": 77959.99087343637,
+    "p95_condition": 7192.630253085686,
+    "median_condition": 20.866682675021302,
+    "min_singular": 0.005378314064837205,
+    "max_singular": 419.293315409183
+  },
+  "test_baseline": {
+    "max_condition": 78106.50177154821,
+    "p95_condition": 6586.203074307245,
+    "median_condition": 22.780119978682702,
+    "min_singular": 0.005407996556411745,
+    "max_singular": 422.3996926139005
+  },
+  "test_constant": {
+    "max_condition": 5824.629528289489,
+    "p95_condition": 1262.0099645654336,
+    "median_condition": 24.80351407948025,
+    "min_singular": 0.01055587164304745,
+    "max_singular": 61.484041668927865
+  },
+  "training": 1000,
+  "holdout": 2500,
+  "scope": "Fit local dyadic cosine polynomial coefficients in exact constraint-preserving elementary shears; independently chosen holdout. Least squares minimizes row norms, not globally optimal condition. No continuum proof."
+}
