@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "loops": [
+    {
+      "periodic_side": 3,
+      "scalar_modes": 80,
+      "bubble": -0.5432886811955743,
+      "seagull_along_vertex_displacement": 2.9993270040304516,
+      "effective_action_second_derivative": 2.4560383228348774,
+      "lumped_volume_measure_contribution": 0.8748000000000028,
+      "lumped_volume_measure_total": 3.33083832283488,
+      "finite_difference_discrepancy": 3.0652662363905847e-07
+    },
+    {
+      "periodic_side": 4,
+      "scalar_modes": 255,
+      "bubble": -1.826949531081806,
+      "seagull_along_vertex_displacement": 6.368513617277777,
+      "effective_action_second_derivative": 4.541564086195971,
+      "lumped_volume_measure_contribution": 3.686400000000013,
+      "lumped_volume_measure_total": 8.227964086195986,
+      "finite_difference_discrepancy": 1.328429375391238e-07
+    },
+    {
+      "periodic_side": 5,
+      "scalar_modes": 624,
+      "bubble": -3.779514915334765,
+      "seagull_along_vertex_displacement": 10.771675586207516,
+      "effective_action_second_derivative": 6.992160670872751,
+      "lumped_volume_measure_contribution": 8.140576474687254,
+      "lumped_volume_measure_total": 15.132737145560005,
+      "finite_difference_discrepancy": 1.556056874463252e-06
+    }
+  ],
+  "stellar_gaussian_gluing": [
+    {
+      "center_coefficient": 1.6557569983830156,
+      "coarse_schur_error": 8.886119947416683e-17,
+      "log_local_measure_needed": -0.6668093806602675
+    },
+    {
+      "center_coefficient": 2.3334630549845787,
+      "coarse_schur_error": 5.70088307295761e-17,
+      "log_local_measure_needed": -0.49526180628704763
+    },
+    {
+      "center_coefficient": 2.2068517197578004,
+      "coarse_schur_error": 2.048590178498694e-16,
+      "log_local_measure_needed": -0.5231550638636181
+    },
+    {
+      "center_coefficient": 2.7581252091225332,
+      "coarse_schur_error": 1.2470719426290902e-16,
+      "log_local_measure_needed": -0.4116629447735657
+    },
+    {
+      "center_coefficient": 1.9501014895039392,
+      "coarse_schur_error": 8.398641807648575e-17,
+      "log_local_measure_needed": -0.5849978246442874
+    },
+    {
+      "center_coefficient": 1.658892610438648,
+      "coarse_schur_error": 7.310578359934718e-17,
+      "log_local_measure_needed": -0.6658633943989656
+    }
+  ]
+}

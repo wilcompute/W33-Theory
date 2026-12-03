@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "coarse": {
+    "simplices": 8,
+    "lapse_shift_nulls": 4,
+    "interior_shape_rank": 2,
+    "full_gauge_residual": 4.660748379088346e-17,
+    "interior_nonzero_hessian": [
+      -12.303220326706205,
+      6.4859038931397714
+    ]
+  },
+  "stellar": {
+    "simplices": 40,
+    "lapse_shift_nulls": 36,
+    "interior_shape_rank": 10,
+    "full_gauge_residual": 1.344403980840778e-13,
+    "interior_nonzero_hessian": [
+      -84.10223464665724,
+      -73.9328858036516,
+      -73.85147782367922,
+      -73.67064792639381,
+      -66.61904108491059,
+      -62.080904886149305,
+      -61.97832603579329,
+      -61.805221090911985,
+      -10.257936576830783,
+      6.450539511225372
+    ]
+  },
+  "boundary_schur_relative_difference": 1.293880209523453e-13
+}
