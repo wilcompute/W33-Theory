@@ -1,0 +1,188 @@
+{
+  "status": "PASS",
+  "null_packet_control": [
+    {
+      "width": 0.08,
+      "scaled_bracket_over_contact": 1.0443802111834188
+    },
+    {
+      "width": 0.02,
+      "scaled_bracket_over_contact": 1.0029198248632887
+    },
+    {
+      "width": 0.005,
+      "scaled_bracket_over_contact": 1.0001830703216017
+    },
+    {
+      "width": 0.00125,
+      "scaled_bracket_over_contact": 1.000011444168317
+    }
+  ],
+  "canonical_pair_cut": [
+    {
+      "order": 12,
+      "detuning": 0.0,
+      "positive_cut_traces": [
+        4.339904849691488e-09,
+        2.2243957949010757e-37
+      ],
+      "forward_cut_times_detuning_squared": [
+        1.6208153691172538e-14,
+        2.2802697237278025e-71
+      ],
+      "patched_normalized_cut_eigenvalues": [
+        1.591211701865248e-09,
+        2.7486931480552373e-09
+      ]
+    },
+    {
+      "order": 24,
+      "detuning": 0.0,
+      "positive_cut_traces": [
+        4.339904849670949e-09,
+        1.2304168328553477e-37
+      ],
+      "forward_cut_times_detuning_squared": [
+        1.6208153690983944e-14,
+        9.961378248054712e-72
+      ],
+      "patched_normalized_cut_eigenvalues": [
+        1.5912117018645365e-09,
+        2.7486931480354073e-09
+      ]
+    },
+    {
+      "order": 16,
+      "detuning": 1e-07,
+      "positive_cut_traces": [
+        4.339813326814071e-09,
+        2.189249687909833e-37
+      ],
+      "forward_cut_times_detuning_squared": [
+        1.6264419156851137e-14,
+        1.9541920824243116e-71
+      ],
+      "patched_normalized_cut_eigenvalues": [
+        1.5911865442298365e-09,
+        2.7486267828132334e-09
+      ]
+    },
+    {
+      "order": 16,
+      "detuning": 1e-06,
+      "positive_cut_traces": [
+        4.338989999855572e-09,
+        2.4137191830061804e-27
+      ],
+      "forward_cut_times_detuning_squared": [
+        1.6777020342648972e-14,
+        4.42871203224873e-61
+      ],
+      "patched_normalized_cut_eigenvalues": [
+        1.5909598329723647e-09,
+        2.748030167112215e-09
+      ]
+    }
+  ],
+  "finite_alias_spin": [
+    {
+      "coarse_momentum": [
+        0.31,
+        0.52,
+        -0.73
+      ],
+      "high_squared_frequencies": [
+        7.9188890090236805,
+        8.177018744782401,
+        8.349991165900214,
+        15.650008834099786,
+        15.822981255217599,
+        16.08111099097632,
+        23.554101080293705
+      ],
+      "first_residue_largest_crossed_pole_weight": 78591272.88686511
+    },
+    {
+      "coarse_momentum": [
+        1.2,
+        -1.4,
+        0.61
+      ],
+      "high_squared_frequencies": [
+        7.942638479228331,
+        8.42658590022985,
+        9.454676601494242,
+        14.54532339850576,
+        15.573414099770147,
+        16.057361520771668,
+        22.176099019047577
+      ],
+      "first_residue_largest_crossed_pole_weight": 23910277.970107164
+    }
+  ],
+  "threshold_edge_pole_comparator": {
+    "matched_flat_window": 0.001,
+    "controls": [
+      {
+        "input_cut_eigenvalue": 1.5912117018645365e-09,
+        "coupling": 1.0,
+        "binding_below_edge": 1.7434984873537626e-08,
+        "bound_state_residue": 0.9163686618387809
+      },
+      {
+        "input_cut_eigenvalue": 1.5912117018645365e-09,
+        "coupling": 0.25,
+        "binding_below_edge": 1.344521545279405e-09,
+        "bound_state_residue": 0.9311270663081529
+      },
+      {
+        "input_cut_eigenvalue": 1.5912117018645365e-09,
+        "coupling": 0.0625,
+        "binding_below_edge": 1.0017397156382312e-10,
+        "bound_state_residue": 0.9415763603366972
+      },
+      {
+        "input_cut_eigenvalue": 2.7486931480354073e-09,
+        "coupling": 1.0,
+        "binding_below_edge": 2.874344077319184e-08,
+        "bound_state_residue": 0.9127203940585416
+      },
+      {
+        "input_cut_eigenvalue": 2.7486931480354073e-09,
+        "coupling": 0.25,
+        "binding_below_edge": 2.235231749859166e-09,
+        "bound_state_residue": 0.9286285102769547
+      },
+      {
+        "input_cut_eigenvalue": 2.7486931480354073e-09,
+        "coupling": 0.0625,
+        "binding_below_edge": 1.675216124344045e-10,
+        "bound_state_residue": 0.9397668600877177
+      }
+    ]
+  },
+  "six_leg_factorization": {
+    "patched": {
+      "central_exchange": [
+        -51.4819819840212,
+        -0.00016912316195671906
+      ],
+      "outer_tensor_weights": [
+        1.2700201500857002e-05,
+        2.7205755287835687e-05
+      ],
+      "exchange_seed_double_residue_squared": 4.332006586155383e-11
+    },
+    "deformed": {
+      "central_exchange": [
+        -51.4819819840212,
+        -0.00016912316195671906
+      ],
+      "outer_tensor_weights": [
+        1.7336206306787205e-36,
+        3.7275099856159063e-36
+      ],
+      "exchange_seed_double_residue_squared": 8.10196926895698e-73
+    }
+  }
+}

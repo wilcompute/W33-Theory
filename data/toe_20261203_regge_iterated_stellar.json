@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "coarse_stiffness_eigenvalues": [
+    -0.4345667639887597,
+    -0.43456675595009586,
+    -0.4345667536860708,
+    0.1279215153429595,
+    0.12826188603703723,
+    24.294724742745576
+  ],
+  "controls": [
+    {
+      "stage": 1,
+      "cells": 40,
+      "stationarity_defect": 2.5940226477021494e-13,
+      "detail_nulls": 32,
+      "detail_shape_rank": 8,
+      "coarse_static_schur_relative_difference": 3.789663119832845e-09,
+      "example_inertia_difference": 0.1810193362115137,
+      "example_positive_poles": [
+        0.12388782292055757,
+        0.12428189735865773,
+        20.975689601437228
+      ],
+      "example_coarse_residue_traces": [
+        0.9684222116939707,
+        0.9689473776852052,
+        0.8521556054053341
+      ]
+    },
+    {
+      "stage": 2,
+      "cells": 72,
+      "stationarity_defect": 4.262985252607356e-12,
+      "detail_nulls": 64,
+      "detail_shape_rank": 16,
+      "coarse_static_schur_relative_difference": 1.3598176412774002e-08,
+      "example_inertia_difference": 0.18562395742102988,
+      "example_positive_poles": [
+        0.12378842366189224,
+        0.12418384046392858,
+        20.89481254089031
+      ],
+      "example_coarse_residue_traces": [
+        0.967642422297667,
+        0.9681812428312533,
+        0.8482782463789809
+      ]
+    }
+  ]
+}
