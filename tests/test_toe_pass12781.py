@@ -25,3 +25,21 @@ def test_rpv_flavour_diagonal():
     assert sorted(R["LQd"]) == ["(0, 0, 0)", "(1, 1, 1)", "(2, 2, 2)"] and sorted(R["LLe"]) == ["(0, 0, 0)", "(1, 1, 1)", "(2, 2, 2)"]
     assert R["lambda_prime_i_kk_allowed"] == [[0, 0], [1, 1], [2, 2]]
     assert R["LQd"]["(2, 2, 2)"] == [[0, 0, 1], [0, 0, 2]]
+
+
+def test_three_generation_code_flavour_diagonal_four_field():
+    F = L("explore_pass12781_flavour4.json")
+    assert not F["b_to_c_tau_nu_pattern_allowed"]
+    for k, v in F.items():
+        if isinstance(v, dict): assert v["allowed_offdiagonal"] == [] and len(v["allowed"]) == 3
+
+
+def test_bw_simultaneous_cage():
+    B = L("explore_pass12781_bw.json")
+    get = lambda lab, cage, g, h: next(r for r in B if r["label"] == lab and r["cage"] == cage and r["g"] == g and r["h"] == h)
+    for g in (0.1, 0.15, 0.2):
+        u, c = get("shor", "none", g, g), get("shor", "z3", g, g)
+        assert 12 < u["J"] / c["J"] < 17 and abs(u["bw_consistency"]) < 1e-9 and abs(c["bw_consistency"]) < 1e-9
+    lc, ex = get("lead", "lead", 0.1, 0.1), get("shor", "z3", 0.1, 0.1)
+    assert abs(lc["J"] / ex["J"] - 1) < 0.05                                 # leading-order cage ~ exact cage in the full model
+    assert get("lead", "none", 0.0, 0.1)["J"] / get("lead", "lead", 0.0, 0.1)["J"] > 20

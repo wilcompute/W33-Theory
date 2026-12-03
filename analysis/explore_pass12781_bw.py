@@ -44,7 +44,7 @@ def code_labels():
     return lab
 
 
-def heff(H, P, E, tol=1e-11, maxit=400):
+def heff(H, P, E, tol=1e-10, maxit=600):
     DIM = H.shape[0]; isP = np.zeros(DIM, bool); isP[P] = True
     Bm = H[:, P].toarray(); Bm[isP] = 0                                     # H_QP
     def A(Y):
@@ -63,12 +63,15 @@ def solve(g, h, theta, wA=None):
     if wA is not None: set_weights(wA)
     t0 = time.time(); H = G["build_csr"](g, h, theta)
     P = np.where(G["diag"] == 0)[0]; lab = code_labels(); assert len(P) == 27 and set(P) == set(lab)
-    E = 0.0
-    for _ in range(4):                                                    # self-consistent E = lowest eigenvalue of H_eff(E)
-        He, it = heff(H, P, E); He = (He + He.conj().T) / 2
-        Enew = float(np.linalg.eigvalsh(He)[0])
-        if abs(Enew - E) < 1e-10: break
-        E = Enew
+    # E must be the true ground energy (BW is exact there and H_QQ - E is positive definite only below the Q spectrum): get it from a
+    # single-vector LOBPCG started on the uniform code-space state, then ONE BW evaluation at that E (consistency: lambda_min(H_eff) - E)
+    from scipy.sparse.linalg import lobpcg
+    x0 = np.zeros((H.shape[0], 1), complex); x0[P, 0] = 1 / np.sqrt(27)
+    d = G["diag"]; Minv = sps.diags(1.0 / (d + 0.5))
+    ev, _ = lobpcg(H, x0 + 1e-4 * np.random.default_rng(0).normal(size=x0.shape), M=Minv, largest=False, tol=1e-10, maxiter=400)
+    E = float(ev[0])
+    He, it = heff(H, P, E); He = (He + He.conj().T) / 2
+    consistency = float(np.linalg.eigvalsh(He)[0] - E)
     L = [lab[p] for p in P]
     gmA, gmB, J = [], [], []
     for i, (a, b, m) in enumerate(L):
@@ -77,7 +80,7 @@ def solve(g, h, theta, wA=None):
             if (b2 - b) % 3 in (1, 2) and a2 == a and m2 == m: gmB.append(abs(He[j, i]))
             if (m2 - m) % 3 in (1, 2) and a2 == a and b2 == b: J.append(abs(He[j, i]))
     rms = lambda v: float(np.sqrt(np.mean(np.square(v))))
-    return dict(g=g, h=h, E=E, g_m_A=rms(gmA), g_m_B=rms(gmB), J=rms(J), J_spread=float(np.std(J)), cg_iters=int(it), seconds=time.time() - t0)
+    return dict(g=g, h=h, E=E, bw_consistency=consistency, g_m_A=rms(gmA), g_m_B=rms(gmB), J=rms(J), J_spread=float(np.std(J)), cg_iters=int(it), seconds=time.time() - t0)
 
 
 if __name__ == "__main__":

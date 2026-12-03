@@ -1,0 +1,99 @@
+{
+ "(Q d^c)(L e^c)^dag": {
+  "neutral_patterns": 81,
+  "allowed": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "allowed_offdiagonal": []
+ },
+ "(L e^c)(Q u^c)": {
+  "neutral_patterns": 81,
+  "allowed": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "allowed_offdiagonal": []
+ },
+ "(Q d^c)(Q d^c)^dag": {
+  "neutral_patterns": 81,
+  "allowed": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "allowed_offdiagonal": []
+ },
+ "(Q u^c)(Q d^c)": {
+  "neutral_patterns": 81,
+  "allowed": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "allowed_offdiagonal": []
+ },
+ "b_to_c_tau_nu_pattern_allowed": false
+}

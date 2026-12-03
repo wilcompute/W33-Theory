@@ -18,7 +18,24 @@ The qutrit Shor block-phase cage is exact to all orders by symmetry. Weighting b
 (b) simultaneous caged J;
 (c) simultaneous uncaged J.
 
-RESULTS_12781_LEADING
+**Solver.** LOBPCG for the 27 clustered levels stalled at g = 0.2 (hours on one core). It was replaced by an exact Brillouin-Wigner effective Hamiltonian on the 27 code states (`explore_pass12781_bw.py`). E is taken from a single-vector LOBPCG ground state, and (H_QQ - E)^-1 H_QP comes from block CG (25-52 iterations, about 7 min per point). g_m and J are read directly as matrix elements, with no spectral fit. Self-consistency lambda_min(H_eff(E)) - E is about 1e-11 at every point, and the 54 link-shift elements agree to 1e-18. (Starting the self-consistency at E = 0 fails: with 54 drive terms ||V|| ~ 5 exceeds the gap, the dressed ground energy is about -1.6, and H_QQ - 0 is indefinite.) Absolute BW elements omit the Loewdin S^-1/2 normalisation; caged and uncaged are computed identically, so ratios are robust.
+
+**Exact Shor cage, simultaneous matter + hopping:**
+
+| g = h | abs(J) uncaged | abs(J) Z3-caged | suppression | g_m/abs(J) uncaged -> caged |
+|---|---|---|---|---|
+| 0.10 | 2.64e-3 | 1.87e-4 | 14.1x | 56 -> 791 |
+| 0.15 | 5.93e-3 | 4.30e-4 | 13.8x | 54 -> 741 |
+| 0.20 | 9.90e-3 | 6.76e-4 | 14.7x | 51 -> 743 |
+
+**Leading-order-only cage** (w0 = 1.3, continuous phases):
+- hopping only (g = 0, h = 0.1): uncaged 3.16e-3, caged 1.21e-4 (26x; pure higher-order residual);
+- simultaneous g = h = 0.1: uncaged 2.35e-3, caged 1.86e-4 (12.6x; g_m/J 63 -> 794).
+
+Conclusions:
+1. **Matter-hopping mixing leaves a floor of about 7% of the uncaged J, constant over g = 0.1-0.2.** In this strongly dressed regime it scales like J itself, so caging gives a steady ~14x.
+2. **A leading-order-only cage performs as well as an exact one in the full model** (caged J 1.86e-4 against 1.87e-4). The mixing floor dominates the higher-order pure-hopping residual, so exactness beyond leading order does not matter. This is good news for the SM codes, whose cages are leading-order.
+3. **The earlier spectral fit at g = 0.1** (7.7x, uncertain by about +-50%) is superseded by the BW value of 14.1x.
 
 ## 3. Finite-field spin-2: F7 against the mod-3 repair
 At fixed L, F5, F7 and F13 reach full stiffness rank with no extra terms (Pass 12780 addendum). The other track's higher-derivative repair over F3 reaches 113 of 126 at L = 4 and full rank at L = 5 with chosen weights. The trade-off is precise: ternary arithmetic costs counterterms and is not always repairable at fixed L, while other characteristics cost nothing. Carrying the Z3 as complex phases avoids the issue.
@@ -48,3 +65,8 @@ We checked all gauge-neutral L_i Q_j d^c_k and L_i L_j e^c_k monomials in the [[
 - **LLe vanishes identically.** The superpotential coupling lambda_ijk L_i L_j e^c_k is antisymmetric in i, j, so the allowed i = j entries are zero.
 - **The RPV neutrino mass is diagonal and b-dominated.** m_nu^{ij} ~ sum_k lambda'_ikk lambda'_jkk m_{d_k}^2 = diag(lambda'_111^2 m_d^2, lambda'_222^2 m_s^2, lambda'_333^2 m_b^2). With a common nu^c VEV the nu_tau entry dominates by (m_b/m_s)^2 ~ 2000.
 - **Prediction, combined with the Pass 12780 coincidence:** a nu_tau-only RPV contribution of seesaw size, carrying no mixing. All lepton mixing comes from the seesaw, and the tau diagonal entry has an extra non-aligned piece. RPV alone gives m2/m3 ~ 5e-4 against ~0.17 observed, consistent with (not evidence for) the two-contribution picture.
+
+## 8. Correction: the three-generation code forbids every flavour-changing four-field operator (`explore_pass12781_flavour4.py`)
+In the [[45,3,3]] code, for each Yukawa-pair type, (Q d^c)(L e^c)^dag, (L e^c)(Q u^c), (Q d^c)(Q d^c)^dag and (Q u^c)(Q d^c), only 3 of the 81 gauge-neutral generation patterns are allowed, all fully diagonal (i, i, i, i).
+
+**The b -> c tau nu structure (Q_2 d^c_3)(L_3 e^c_3)^dag is forbidden.** The R(D) / R(D*) hook of Passes 12779-12780 is therefore **withdrawn** for the realistic three-generation code: the single-generation statement was flavour-blind. What survives is stronger. The code allows no generation-changing four-fermion or RPV operator at all, so flavour mixing (CKM, PMNS) must come from outside the code-allowed set, consistent with section 7 (diagonal RPV, all mixing from the seesaw).
