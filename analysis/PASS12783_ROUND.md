@@ -46,3 +46,5 @@ Code-allowed contact operators are generation-diagonal (Pass 12781), so the lead
 
 ## Corrections
 - **Pass 12782:** "v_R ~ 4e14 GeV" is withdrawn. Minimal left-right one-loop unification gives v_R ~ 6e9-1e10 GeV, coinciding with the quartic zero.
+
+> Corrected in Pass 12784: one-loop LR beta coefficients are b_2L = b_2R = -7/3 (bidoublet + Delta_L) and b_{B-L} = 7 (GUT-normalised), not -3 and 11/2. The parity-symmetric v_R is ~1.3e10 GeV (no Delta_L: ~6e9); across variants v_R = 5.6e9-4.1e10 GeV, bracketing the quartic zero.
