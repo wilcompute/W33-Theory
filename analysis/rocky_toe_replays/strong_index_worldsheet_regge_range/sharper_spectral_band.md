@@ -1,0 +1,19 @@
+# Extracting narrow spectral weight by a polynomial certificate
+
+A mean and variance ignore the asymmetric position of the frequency window. With the [previous positive Euclidean filter](../reptation_native_gap_expanding_recoil/moment_concentration.md), use z=exp(−hω/q), dM=K_s dS/q, and matrix moments M_j=∫z^j dM. For any polynomial p(z)=Σ_j c_j z^j obeying p≤1 on the target interval I and p≤0 off it in [0,1],
+
+    M(I) ⪰ Σ_j c_j M_j.
+
+The smallest generalized eigenvalue of the right-hand side against M_0 is a lower bound on the fraction of filtered weight for **each polarization combination**, not only the average probe. Negative bounds are vacuous. This is a special constructive version of the moment-inequality problem studied by [Bertsimas and Popescu](https://epubs.siam.org/doi/10.1137/S1052623401399903).
+
+To certify p below the indicator everywhere, divide [0,1] at the two rational endpoints and subdivide each interval 12 ways. In each subinterval the polynomial lies in the convex hull of its local Bernstein coefficients, so bound every coefficient by 0 on outside pieces and 1 on inside pieces. The linear program proposes coefficients that maximize the trace bound. Rounding the proposals to rational numbers and subtracting the exact worst violation from the constant gives a true rational certificate, including between samples. This need not solve the unrestricted optimal moment problem. Certifying the polynomial does not certify the input data; the ED benchmark uses numerical sparse matrix products.
+
+At L=2, μ=.02, s=.3, h=.5 and q=2, in the *same* z window [.385,.573] (speed roughly 1.11 to 1.91), conventional spin-1's filtered weight lower bound increases from .83297 (Chebyshev) to .98054 (degree 4) and .98478 (degree 8). In the near-RK model's own window z∈[.560,.832], its lower bound rises from .03309 to .78118 with degree 4. These are exact-matrix finite-volume comparisons using floating-point moment evaluation; no L→∞ extrapolation.
+
+Higher degrees can amplify noisy moments and are not automatically better data analysis: the unregularized degree-eight conventional certificate has coefficient ℓ₁ norm above three million. To make this visible, suppose all input moment errors satisfy −ε M_0_est ⪯ M_j−M_j_est ⪯ ε M_0_est and M_0_est is positive. Penalize εΣ|c_j| in the trace optimization, subtract it from the worst-polarization bound afterward, and normalize by 1+ε for positive remaining bounds. At *hypothetical* ε=10⁻⁴, the conventional result is still .90792 and near-RK .78248. No existing QMC run has been shown to meet these errors. For actual measurements the optimizer should get covariance and projection error budgets, with a held-out evaluation if the same noisy data selected p.
+
+Reproduce with `g++ -O3 -std=c++17 ../spin1_spectra_live_regge_native_winding/spin1_exact.cpp -o /tmp/rocky-exact` then `OPENBLAS_NUM_THREADS=2 python sharper_spectral_band.py /tmp/rocky-exact`. Compare the [parallel coarse-moment feasibility controls](../../2026-12-03_local_gravity_scaling_and_gluing.md), whose tested data admit zero weight in their chosen interval. Richer and better-converged data, not the optimization alone, make these certificates stronger.
+
+### The L6 and L8 data do not force a narrow line
+
+As a separate sensitivity check, `python finite_window_countermodels.py` supplies explicit positive atomic scalar spectra consistent with the reported L6 **marginal** intervals for G₀,G₁,G₂, static S/q and first moment. In the subwindow 1≤ω/q≤1.7 one fixture has zero filtered weight, while another has all its filtered weight (two lines near 1.414). Both obey the same recorded interval tests. These are constructive countermodels, not an optimal continuous spectral reconstruction, a joint confidence result, or a comparison of wavevectors. The common broad finite-speed evidence and the absence of narrow-band evidence are compatible.
