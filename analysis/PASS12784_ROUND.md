@@ -53,3 +53,5 @@ The qutrit link is the more economical route and now has a measured window; Z9 h
 
 ## Corrections
 - **Pass 12783 beta coefficients** (b_2L = -3, b_{B-L} = 11/2) are replaced by -7/3 and 7. The parity-symmetric v_R moves from 6e9 to 1.3e10 GeV; the conclusion that v_R coincides with the quartic zero is unchanged and now robust across variants.
+
+> Corrected in Pass 12788: the 'emergent sector locked to QCD' statement presumes an un-Higgsed code sector at Lambda_QCD, which the left-right completion (Delta_R condensation at v_R) excludes.
