@@ -1,0 +1,228 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "side": 4,
+      "seed": 3901,
+      "accept": 0.8540833333,
+      "bead_range_over_full_path": 3.6923076925486944,
+      "static_electric_weight_over_momentum": 0.2486373427063769,
+      "first_moment_over_momentum_squared": 0.3747827064925,
+      "positive_filter_estimate": 0.007589428642174999,
+      "filter_upper_budget_slack": 0.006328645807063933,
+      "filter_upper_budget_slack_block_se": 0.004261302506175772,
+      "windows": [
+        {
+          "speed_window": [
+            0.3,
+            4.0
+          ],
+          "normalized_lower_estimator": -0.008510918320103533,
+          "paired_block_standard_error": 0.2581833493544534
+        },
+        {
+          "speed_window": [
+            0.6,
+            3.25
+          ],
+          "normalized_lower_estimator": -0.7587896651375398,
+          "paired_block_standard_error": 0.763357262236634
+        },
+        {
+          "speed_window": [
+            0.9,
+            2.2
+          ],
+          "normalized_lower_estimator": -6.788821859202062,
+          "paired_block_standard_error": 4.823585935772499
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "seed": 4973,
+      "accept": 0.8537083333,
+      "bead_range_over_full_path": 3.7403846156287557,
+      "static_electric_weight_over_momentum": 0.2482506436959201,
+      "first_moment_over_momentum_squared": 0.38517217363749995,
+      "positive_filter_estimate": 0.020487682415172497,
+      "filter_upper_budget_slack": -0.006183780726023484,
+      "filter_upper_budget_slack_block_se": 0.0038253805104837557,
+      "windows": [
+        {
+          "speed_window": [
+            0.3,
+            4.0
+          ],
+          "normalized_lower_estimator": 0.7596920633235793,
+          "paired_block_standard_error": 0.23354945297202573
+        },
+        {
+          "speed_window": [
+            0.6,
+            3.25
+          ],
+          "normalized_lower_estimator": 1.4927966476465182,
+          "paired_block_standard_error": 0.687030175208275
+        },
+        {
+          "speed_window": [
+            0.9,
+            2.2
+          ],
+          "normalized_lower_estimator": 7.384799138501128,
+          "paired_block_standard_error": 4.331899728933861
+        }
+      ]
+    },
+    {
+      "side": 6,
+      "seed": 3901,
+      "accept": 0.6369270833,
+      "bead_range_over_full_path": 0.46153846153846156,
+      "static_electric_weight_over_momentum": 0.45947781637,
+      "first_moment_over_momentum_squared": 0.35882587448500003,
+      "positive_filter_estimate": 0.006241801704049999,
+      "filter_upper_budget_slack": 0.007083693706703263,
+      "filter_upper_budget_slack_block_se": 0.01758525025957957,
+      "windows": [
+        {
+          "speed_window": [
+            0.3,
+            4.0
+          ],
+          "normalized_lower_estimator": -0.07019712991096903,
+          "paired_block_standard_error": 1.0643182322945768
+        },
+        {
+          "speed_window": [
+            0.6,
+            3.25
+          ],
+          "normalized_lower_estimator": -0.9099889272606717,
+          "paired_block_standard_error": 3.149098807098748
+        },
+        {
+          "speed_window": [
+            0.9,
+            2.2
+          ],
+          "normalized_lower_estimator": -7.659442508093912,
+          "paired_block_standard_error": 19.904598753699545
+        }
+      ]
+    },
+    {
+      "side": 6,
+      "seed": 4973,
+      "accept": 0.6485416667,
+      "bead_range_over_full_path": 0.875,
+      "static_electric_weight_over_momentum": 0.40433140432,
+      "first_moment_over_momentum_squared": 0.389035333075,
+      "positive_filter_estimate": 0.0033847415137649994,
+      "filter_upper_budget_slack": 0.011062623947134866,
+      "filter_upper_budget_slack_block_se": 0.004915040483876693,
+      "windows": [
+        {
+          "speed_window": [
+            0.3,
+            4.0
+          ],
+          "normalized_lower_estimator": -0.28097107301951596,
+          "paired_block_standard_error": 0.29821817479886203
+        },
+        {
+          "speed_window": [
+            0.6,
+            3.25
+          ],
+          "normalized_lower_estimator": -1.5924762329866804,
+          "paired_block_standard_error": 0.8809053622532446
+        },
+        {
+          "speed_window": [
+            0.9,
+            2.2
+          ],
+          "normalized_lower_estimator": -12.133116456143737,
+          "paired_block_standard_error": 5.56403039572405
+        }
+      ]
+    },
+    {
+      "side": 8,
+      "seed": 3901,
+      "accept": 0.3939791667,
+      "bead_range_over_full_path": 0.7596153843530162,
+      "static_electric_weight_over_momentum": 0.43242673406658133,
+      "first_moment_over_momentum_squared": 0.38807047193250005,
+      "positive_filter_estimate": 0.0619876430953875,
+      "filter_upper_budget_slack": -0.04757610908823899,
+      "filter_upper_budget_slack_block_se": 0.014889734456252319,
+      "windows": [
+        {
+          "speed_window": [
+            0.3,
+            4.0
+          ],
+          "normalized_lower_estimator": 3.2695114409557093,
+          "paired_block_standard_error": 0.9025623007963067
+        },
+        {
+          "speed_window": [
+            0.6,
+            3.25
+          ],
+          "normalized_lower_estimator": 8.90979288399855,
+          "paired_block_standard_error": 2.667780836823669
+        },
+        {
+          "speed_window": [
+            0.9,
+            2.2
+          ],
+          "normalized_lower_estimator": 54.24104987268794,
+          "paired_block_standard_error": 16.85495092739383
+        }
+      ]
+    },
+    {
+      "side": 8,
+      "seed": 4973,
+      "accept": 0.3994479167,
+      "bead_range_over_full_path": 0.46153846137904786,
+      "static_electric_weight_over_momentum": 0.4088838110109001,
+      "first_moment_over_momentum_squared": 0.37589428943750003,
+      "positive_filter_estimate": -0.021346349364675,
+      "filter_upper_budget_slack": 0.03530570398484232,
+      "filter_upper_budget_slack_block_se": 0.013985305736616143,
+      "windows": [
+        {
+          "speed_window": [
+            0.3,
+            4.0
+          ],
+          "normalized_lower_estimator": -1.7623911620577133,
+          "paired_block_standard_error": 0.8481041827289009
+        },
+        {
+          "speed_window": [
+            0.6,
+            3.25
+          ],
+          "normalized_lower_estimator": -5.947981594640957,
+          "paired_block_standard_error": 2.5061004206299295
+        },
+        {
+          "speed_window": [
+            0.9,
+            2.2
+          ],
+          "normalized_lower_estimator": -39.58780568229677,
+          "paired_block_standard_error": 15.83151687022766
+        }
+      ]
+    }
+  ],
+  "scope": "Finite-projection correlated block statistics. The error estimates do not bound projection or mixing bias."
+}

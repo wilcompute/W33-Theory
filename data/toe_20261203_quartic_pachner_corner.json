@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "quartic_consistency": [
+    {
+      "period": 7,
+      "nonzero_obstruction_entries": 10,
+      "first_coefficient": "1/2",
+      "original_generator_ward_rank": 6,
+      "rank_with_commutator": 7,
+      "pure_gauge_corrected_residual_zero": true
+    },
+    {
+      "period": 9,
+      "nonzero_obstruction_entries": 10,
+      "first_coefficient": "1/2",
+      "original_generator_ward_rank": 8,
+      "rank_with_commutator": 9,
+      "pure_gauge_corrected_residual_zero": true
+    },
+    {
+      "period": 13,
+      "nonzero_obstruction_entries": 10,
+      "first_coefficient": "1/2",
+      "original_generator_ward_rank": 12,
+      "rank_with_commutator": 13,
+      "pure_gauge_corrected_residual_zero": true
+    }
+  ],
+  "scalar_pachner": [
+    {
+      "extra_vertex": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "affine_circuit": [
+        "1",
+        "-1",
+        "-1",
+        "-1",
+        "1",
+        "1"
+      ],
+      "rank": 1,
+      "difference_coefficient": "1/12",
+      "anisotropic_coefficient_per_volume_density": "5/12"
+    },
+    {
+      "extra_vertex": [
+        2,
+        1,
+        1,
+        -1
+      ],
+      "affine_circuit": [
+        "2",
+        "-2",
+        "-1",
+        "-1",
+        "1",
+        "1"
+      ],
+      "rank": 1,
+      "difference_coefficient": "1/48",
+      "anisotropic_coefficient_per_volume_density": "1/6"
+    },
+    {
+      "extra_vertex": [
+        1,
+        2,
+        3,
+        -2
+      ],
+      "affine_circuit": [
+        "3",
+        "-1",
+        "-2",
+        "-3",
+        "2",
+        "1"
+      ],
+      "rank": 0,
+      "difference_coefficient": "0",
+      "anisotropic_coefficient_per_volume_density": "7/72"
+    },
+    {
+      "extra_vertex": [
+        1,
+        2,
+        3,
+        -4
+      ],
+      "affine_circuit": [
+        "1",
+        "-1",
+        "-2",
+        "-3",
+        "4",
+        "1"
+      ],
+      "rank": 1,
+      "difference_coefficient": "29/288",
+      "anisotropic_coefficient_per_volume_density": "125/288"
+    }
+  ],
+  "stellar_composition": {
+    "two_elimination_pivot_products": [
+      "80/9",
+      "80/9"
+    ],
+    "coarse_stiffness_identical": true
+  },
+  "corner_inverse": {
+    "radiative_dimension": 6,
+    "area_and_embedding_pairs": 3,
+    "radiative_schur_correction_without_momentum_coupling": 0,
+    "mixed_shear_boost_nonzero_entries": 18,
+    "example_momentum_coupling_correction_rank": 4
+  }
+}

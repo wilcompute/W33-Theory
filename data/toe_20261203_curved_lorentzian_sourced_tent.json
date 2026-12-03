@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "coarse": {
+    "cells": 8,
+    "bare_gradient_norm": 0.17536612108930413,
+    "sourced_gradient_norm": 0.0,
+    "interior_shape_rank": 6,
+    "nulls": 0,
+    "smallest_absolute_nonzero_mode": 0.023242101226042578
+  },
+  "stellar": {
+    "cells": 40,
+    "bare_gradient_norm": 0.1753661210893584,
+    "sourced_gradient_norm": 1.7484560900363355e-12,
+    "interior_shape_rank": 14,
+    "nulls": 32,
+    "smallest_absolute_nonzero_mode": 0.022875832476795598
+  },
+  "max_source_tension": 0.06419096099441157,
+  "boundary_schur_relative_difference": 2.7235517027872014e-13
+}
