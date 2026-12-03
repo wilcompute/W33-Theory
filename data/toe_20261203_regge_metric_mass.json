@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "coarse_squared_poles": [
+    -0.01694841896624431,
+    -0.016948418652730796,
+    -0.01694841856443191,
+    0.09090025372368042,
+    0.1972890987986164,
+    0.9295825850378301
+  ],
+  "refinements": [
+    {
+      "stage": 1,
+      "metric_pullback_relative_error": 6.767610109288064e-13,
+      "normalized_gauge_overlap": 4.6249754619017754e-09,
+      "normalized_shape_overlap": 2.325477645180324,
+      "lowest_positive_squared_poles": [
+        0.06192885524753354,
+        0.10051271919188029,
+        0.150939269104668
+      ],
+      "coarse_metric_residue_traces": [
+        0.4417952237060827,
+        0.20640645847010042,
+        4.152502454664533e-26
+      ]
+    },
+    {
+      "stage": 2,
+      "metric_pullback_relative_error": 6.971262107833428e-12,
+      "normalized_gauge_overlap": 7.513322898976154e-07,
+      "normalized_shape_overlap": 10.780788837872699,
+      "lowest_positive_squared_poles": [
+        0.02156017373096618,
+        0.02430131910983691,
+        0.025850509097528486
+      ],
+      "coarse_metric_residue_traces": [
+        0.04220378892256715,
+        0.00788055734746149,
+        1.5448778256975443e-28
+      ]
+    }
+  ]
+}

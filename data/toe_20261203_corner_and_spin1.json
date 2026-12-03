@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "corner_comparator": [
+    {
+      "packet_width": 0.1,
+      "corner_commutator_norm": 0.39111410540612523,
+      "scaled_shear_contact_ratio": 0.9990708437443437
+    },
+    {
+      "packet_width": 0.025,
+      "corner_commutator_norm": 0.1262917807079093,
+      "scaled_shear_contact_ratio": 0.9999416130911699
+    },
+    {
+      "packet_width": 0.00625,
+      "corner_commutator_norm": 0.03212345620105713,
+      "scaled_shear_contact_ratio": 0.9999963495809566
+    },
+    {
+      "packet_width": 0.0015625,
+      "corner_commutator_norm": 0.008039584626743002,
+      "scaled_shear_contact_ratio": 0.9999997718439746
+    }
+  ],
+  "spin1_sum_rule": {
+    "parallel_samples": [
+      {
+        "length": 2,
+        "reported_RK_structure_factor": 0.9365,
+        "bound_for_fraction_at_speed_at_least_one": 1.0
+      },
+      {
+        "length": 4,
+        "reported_RK_structure_factor": 0.882611607,
+        "bound_for_fraction_at_speed_at_least_one": 1.0
+      },
+      {
+        "length": 6,
+        "reported_RK_structure_factor": 0.65860119,
+        "bound_for_fraction_at_speed_at_least_one": 1.0
+      },
+      {
+        "length": 8,
+        "reported_RK_structure_factor": 0.785860898,
+        "bound_for_fraction_at_speed_at_least_one": 0.9739215511015024
+      },
+      {
+        "length": 10,
+        "reported_RK_structure_factor": 1.03250021,
+        "bound_for_fraction_at_speed_at_least_one": 0.5985800126373774
+      }
+    ],
+    "size_scaling_bounds": [
+      {
+        "length": 16,
+        "upper_fraction_at_speed_one_if_S_at_least_half": 0.780361288064513
+      },
+      {
+        "length": 32,
+        "upper_fraction_at_speed_one_if_S_at_least_half": 0.3920685613182424
+      },
+      {
+        "length": 64,
+        "upper_fraction_at_speed_one_if_S_at_least_half": 0.19627069730967206
+      },
+      {
+        "length": 128,
+        "upper_fraction_at_speed_one_if_S_at_least_half": 0.09816491409164915
+      },
+      {
+        "length": 256,
+        "upper_fraction_at_speed_one_if_S_at_least_half": 0.0490861531428797
+      }
+    ]
+  }
+}

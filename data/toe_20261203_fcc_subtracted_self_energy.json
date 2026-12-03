@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "threshold_phase": 0.08764942598214778,
+  "exact_ellipsoid_window": 0.0003694608330853319,
+  "subtraction_below_threshold": 0.03,
+  "coupling": 0.12,
+  "constant_cut_eigenvalues": [
+    8.38395277505471e-10,
+    1.3356274503619572e-07
+  ],
+  "controls": [
+    {
+      "whole_zone_points": 256,
+      "binding_phases": [
+        6.358357950180987e-07,
+        8.946742762940344e-07
+      ],
+      "projected_pole_residues": [
+        0.9989618189642464,
+        0.9985359841043078
+      ]
+    },
+    {
+      "whole_zone_points": 512,
+      "binding_phases": [
+        6.293022938622418e-07,
+        8.767118910394891e-07
+      ],
+      "projected_pole_residues": [
+        0.9992794308813566,
+        0.998270933589251
+      ]
+    },
+    {
+      "whole_zone_points": 1024,
+      "binding_phases": [
+        6.235881010318322e-07,
+        8.718437781442782e-07
+      ],
+      "projected_pole_residues": [
+        0.9991764013683083,
+        0.998331557087552
+      ]
+    }
+  ]
+}
