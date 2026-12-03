@@ -18,10 +18,33 @@ The qutrit Shor block-phase cage is exact to all orders by symmetry. Weighting b
 (b) simultaneous caged J;
 (c) simultaneous uncaged J.
 
-RESULTS_12781
+RESULTS_12781_LEADING
 
 ## 3. Finite-field spin-2: F7 against the mod-3 repair
 At fixed L, F5, F7 and F13 reach full stiffness rank with no extra terms (Pass 12780 addendum). The other track's higher-derivative repair over F3 reaches 113 of 126 at L = 4 and full rank at L = 5 with chosen weights. The trade-off is precise: ternary arithmetic costs counterterms and is not always repairable at fixed L, while other characteristics cost nothing. Carrying the Z3 as complex phases avoids the issue.
 
 ## 4. Shareable summary
 A doc written for the other track and outside readers, "Colour filtering and caging in SM vertex codes", collects Passes 12777-12781: https://claude.ai/artifact/FcDngoGyHPPiYto94tqApj (private until shared by its owner).
+
+## 5. Curvature defects cost caging: a 1/4 bound (`explore_pass12781_curvedcage.py`)
+In the static realisation a link is caged iff its endpoints sit in different sectors. On a non-Eulerian triangulation the best achievable is a max-3-cut, and the cost is the minimum number of monochromatic (uncaged) links. Brute force over all 3^N labellings (octahedron, icosahedron, 60 random sphere triangulations up to N = 12):
+
+- **The guess min = n_odd/2 is false.** The icosahedron has 12 odd vertices but needs only 3 uncaged links.
+- **Proven lower bound: min uncaged >= ceil(n_odd/4).** An odd vertex has an odd neighbour cycle, which cannot be properly 2-coloured, so some monochromatic edge touches it. Each monochromatic edge xy touches at most four odd vertices: x, y and the apexes of its two triangles. The bound holds on all 62 cases and is tight on 36, including the icosahedron.
+- **No geometry-independent upper bound.** One triangulation with 4 odd vertices needs 3 uncaged links. The cost depends on where the non-Z3 curvature defects sit: clustered defects share links, isolated ones do not.
+- **Physical reading:** Z3-curved (Eulerian) geometries cage completely; each uncaged link absorbs at most four deficit-pi/3 defects.
+
+## 6. Z3 curvature beyond 2D: only prisms, never equilateral simplices
+A regular d-simplex has dihedral angle arccos(1/d). Niven's theorem allows a rational multiple of pi to have rational cosine only for cosine 0, +-1/2, +-1, so arccos(1/d)/pi is irrational for every d >= 3.
+
+- **d = 2 is the only dimension where equilateral geometry has finite-order holonomy.** Every equilateral deficit in d >= 3 gives infinite-order holonomy, a general version of the other track's curved-hinge observation.
+- **Layered prism complexes** (2D triangulation x interval) carry Z3-quantised curvature on vertical edges exactly when each spatial slice is Eulerian. Z3 curvature in 3D is therefore foliated (CDT-like), and the 2D Brownian-map result applies slice by slice.
+
+## 7. RPV flavour structure in the three-generation code (`explore_pass12781_rpvflavour.py`)
+We checked all gauge-neutral L_i Q_j d^c_k and L_i L_j e^c_k monomials in the [[45,3,3]] code against all 8 c-weighted check rows:
+
+- **Only flavour-diagonal couplings are allowed:** (i,j,k) in {(0,0,0), (1,1,1), (2,2,2)} for both LQd and LLe.
+- **Each is dressed by its own generation's right-handed neutrino:** N-power vectors (1,0,0)/(2,0,0), (0,1,0)/(0,2,0), (0,0,1)/(0,0,2).
+- **LLe vanishes identically.** The superpotential coupling lambda_ijk L_i L_j e^c_k is antisymmetric in i, j, so the allowed i = j entries are zero.
+- **The RPV neutrino mass is diagonal and b-dominated.** m_nu^{ij} ~ sum_k lambda'_ikk lambda'_jkk m_{d_k}^2 = diag(lambda'_111^2 m_d^2, lambda'_222^2 m_s^2, lambda'_333^2 m_b^2). With a common nu^c VEV the nu_tau entry dominates by (m_b/m_s)^2 ~ 2000.
+- **Prediction, combined with the Pass 12780 coincidence:** a nu_tau-only RPV contribution of seesaw size, carrying no mixing. All lepton mixing comes from the seesaw, and the tau diagonal entry has an extra non-aligned piece. RPV alone gives m2/m3 ~ 5e-4 against ~0.17 observed, consistent with (not evidence for) the two-contribution picture.
