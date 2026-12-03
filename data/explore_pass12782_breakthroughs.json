@@ -1,0 +1,77 @@
+{
+ "U1_X_anomalies": {
+  "with_nuc": {
+   "X3": "0",
+   "Xgrav": "0",
+   "SU3sqX": "0",
+   "X2Y": "0",
+   "XY2": "0"
+  },
+  "without_nuc": {
+   "X3": "1/8",
+   "Xgrav": "1/2",
+   "SU3sqX": "0",
+   "X2Y": "0",
+   "XY2": "0"
+  },
+  "two_X_values_on_code_sites": [
+   -1,
+   1
+  ]
+ },
+ "colour_filtering": {
+  "2": {
+   "filtering_possible": false,
+   "example": null
+  },
+  "3": {
+   "filtering_possible": true,
+   "example": [
+    0,
+    1,
+    2
+   ]
+  },
+  "4": {
+   "filtering_possible": false,
+   "example": null
+  },
+  "5": {
+   "filtering_possible": false,
+   "example": null
+  },
+  "6": {
+   "filtering_possible": true,
+   "example": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  "7": {
+   "filtering_possible": false,
+   "example": null
+  },
+  "8": {
+   "filtering_possible": false,
+   "example": null
+  },
+  "9": {
+   "filtering_possible": true,
+   "example": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ]
+  }
+ }
+}

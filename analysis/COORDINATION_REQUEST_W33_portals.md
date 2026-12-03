@@ -158,3 +158,12 @@
 - The code's logical (emergent gauge) charge is exactly c = 2(T3_L + T3_R) mod 3, outside the SM span: the custodial LR Cartan, not the E6
   or colour centre. Full caging needs only SM holonomy + two site phases. Three colour-free 15-qutrit single-check codes (extra check along
   LLe^c / LQd^c) are deconfined at equal penalties (exact 4.22, 3.52 at g = 0.05, 0.1).
+
+## Claude track note (Pass 12782)
+- Quantum ice (your 12-03 replay): at the RK point the U(1) liquid is Gaussian QED with a softened photon (Hermele-Fisher-Balents,
+  cond-mat/0305401), so mean frequency ~ (2 sin(q/2))^2 is the expected RK behaviour; a linear photon needs the Coulomb phase away from RK.
+- 4D Z_N gauge theory has a Coulomb (photon) phase only for N >= 5 (PRD 20, 1915; arXiv:2401.04800): Z3 alone never gives light. Ternary
+  routes: Z9 (two qutrits per link) or spin-1 (qutrit) U(1) quantum links. The code's integer-lifted charge 2(T3_L+T3_R) = +-1 on all 15
+  sites is exactly what a spin-1 link carries; U(1)_{T3L+T3R} is anomaly-free iff nu^c is present (X^3 = 1/8, X-grav = 1/2 without it).
+- Colour-filtering lemma: an order-3 colour holonomy cancels fundamental and Lambda^2 partners iff 3 | N_c (checked SU(2..9)).
+- Suggested joint target: a spin-1 U(1) quantum link model in 3+1D with vertex-code matter, measured off the RK point.
