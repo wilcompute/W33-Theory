@@ -44,3 +44,19 @@ def test_nu_dressed_seesaw_coincidence():
     N = L("explore_pass12780_nudressed.json")
     r = [x for x in N["rows"] if x["M"] == "M_GUT" and x["n_N"] == 2]
     assert all(0.4 < x["v_N_over_MR"] < 1.2 for x in r)
+
+
+def test_colour_free_15_caged():
+    C = L("explore_pass12780_cf15_cage.json")
+    assert C["n_reps"] == 7 and C["capacity"] == 3 and min(C["best"]["ratio"]) > 50 and max(C["ratio_nophase"][3:]) < 1
+
+
+def test_spin2_rank_outside_char3():
+    S = L("explore_pass12780_staggered.json")
+    get = lambda f, Lv: next(r for r in S if r["field"] == f and r["L"] == Lv)
+    assert get("F9", 4)["isotropic"] == 21 and get("F9", 2)["isotropic"] == 1
+    for f, Lv in (("F7", 3), ("F13", 3), ("F13", 6)):
+        r = get(f, Lv); assert r["isotropic"] == 0 and set(r["rank_histogram"]) == {"2"}
+    C = L("explore_pass12780_spin2_field.json")
+    assert all(set(r["rank_histogram"]) == {"2"} for r in C if r["field"] in ("F7", "F13"))
+    assert all("1" in r["rank_histogram"] for r in C if r["field"] in ("F9", "F27"))

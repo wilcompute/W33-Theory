@@ -159,9 +159,14 @@ def fit(levels):
 if __name__ == "__main__":
     zero = np.zeros(n)
     cage = np.zeros(n); cage[3] = 2 * np.pi / 3; cage[6] = 4 * np.pi / 3     # block j gets omega^j (one site per block)
-    out = dict(dimension=DIM, rows=[])
-    for g in (0.1, 0.15, 0.2, 0.25):
+    import sys
+    path = os.path.join(ROOT, "data", "explore_pass12780_simultaneous.json")
+    out = json.load(open(path)) if os.path.exists(path) else dict(dimension=DIM, rows=[])
+    done = {(r["g"], r["phases"]) for r in out["rows"]}
+    glist = [float(x) for x in sys.argv[1].split(",")] if len(sys.argv) > 1 else [0.1, 0.15, 0.2, 0.25]
+    for g in glist:
         for lab, th in (("no phase", zero), ("Z3 caged", cage)):
+            if (g, lab) in done: continue
             t0 = time.time()
             lev, herm = low_levels_lobpcg(g, g, th); f = fit(lev)
             row = dict(g=g, phases=lab, levels=lev.tolist(), hermiticity=float(herm), **f, seconds=time.time() - t0)

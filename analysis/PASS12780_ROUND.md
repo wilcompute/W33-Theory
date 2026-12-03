@@ -67,3 +67,39 @@ The colour cancellation 1 + omega + omega^2 = 0 (complex amplitudes) and the cha
 - Henneaux-Teitelboim, gr-qc/0408101 (dual prepotentials), as used by the other track.
 - Dorsner-Fajfer-Kosnik, arXiv:1204.0674 (S-tilde_1).
 - Dreiner-Luhn-Murayama-Thormeier, hep-ph/0610026 (baryon triality, neutrino masses).
+
+## 7. Addendum: the leanest deconfined SM code (`explore_pass12780_cf15_cage.py`)
+The colour-free 15-qutrit code (extra check along e^c L L) has 7 gauge-neutral hopping representatives, relative rank 6 (caging capacity 3). Z3 link phases cancel the leading class sum from 0.946 to 0.081.
+
+Exact two-block g_m/|J| at g/Delta = 0.05 ... 0.3:
+
+| phases | 0.05 | 0.1 | 0.15 | 0.2 | 0.25 | 0.3 |
+|---|---|---|---|---|---|---|
+| none | 4.22 | 3.52 | 2.20 | 0.95 | 0.73 | 0.75 |
+| **Z3** | **62** | **81** | **117** | **225** | **484** | **382** |
+
+**15 qutrits, no ancilla, Z3 link phases: deconfined across the whole range by 60-480x.** As with all two-block numbers, the mixed matter-hopping term is excluded; section 3 quantifies that effect on Shor.
+
+## 8. Addendum: finite-field spin-2 stiffness keeps both polarisations outside characteristic 3 (`explore_pass12780_spin2_field.py`, `_staggered.py`)
+We evaluated the other track's positive stiffness K h = PhP - P tr(Ph)/2 (P = (q.q)I - qq^T, 6-dim symmetric h, 4 gauge directions) over finite fields, with both derivative conventions. The other track pointed out (2026-12-02i) that our first census used the centered q = w^k - w^-k, while their comparator is staggered, q = u^k - u^-k with u a primitive 2L-th root (analogue of 2 sin(k/2)).
+
+| field | L | derivative | isotropic / nonzero | stiffness rank |
+|---|---|---|---|---|
+| F7 | 3 | staggered | 0/26 | **2 everywhere** |
+| F7 | 3, 6 | centered | 0/26, 0/208 | **2 everywhere** |
+| F13 | 2, 3, 6 | staggered | 0 | **2 everywhere** |
+| F13 | 3, 4, 6, 12 | centered | 0 | **2 everywhere** |
+| F5 | 2 | staggered | 0/7 | 2 everywhere |
+| F9 | 2 | staggered | 1/7 (the (1,1,1) diagonal) | rank 1 there |
+| F9 | 4 | staggered | **21/63 = their count** | rank 1 on 21 |
+| F27 | 13 | both | 96/2196 | rank 1 on 96 |
+| F81 | 2-10 | staggered | always > 0 | rank 1 there |
+| F11 | 5 | both | 24/124 | rank 1 on 24 |
+
+- **The staggered census reproduces their 21 exactly.**
+- **The characteristic-3 diagonal argument (3 q^2 = 0) is convention independent,** and it already bites at L = 2 in F9 through the (1,1,1) momentum.
+- **Fields of characteristic 5, 7 or 13 with small L keep both graviton polarisations on every lattice momentum.** A finite-field spin-2 comparator without rank loss therefore exists.
+
+This complements their higher-derivative repair, which restores full rank mod 3 at fixed L, and their "complex cyclic qutrit register, not characteristic-three classical phase space" conclusion.
+
+**Remark (curvature quantum).** The other track showed a rational spin-holonomy trace that is not an algebraic integer has infinite order. For a normal-plane rotation with rational cos(delta), as in any rational-length Regge cell, finite order forces cos(delta) to be in {0, +-1/2, +-1} (Niven), i.e. delta in {0, pi/3, pi/2, 2pi/3, pi} mod 2pi. Z3 holonomy realises exactly delta = 2pi/3: a finite (e.g. ternary) holonomy group can encode only these quantised deficits.
