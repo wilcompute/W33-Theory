@@ -1,0 +1,28 @@
+# Many-slice flux updates: choose the lengths as well as the move
+
+This extends the hard spin-1 compact $U(1)$ control, not a W33-derived model. We use $H=.02\sum E_l^2-A$, $\Lambda=3L^3$, $T=1-H/\Lambda$, a guide $g=\exp(-\alpha E^2)$, and positive sector-specific length umbrellas $\lambda_w^{-n}$. A state is a sector tag (w) and a legal length-(n) wait/plaquette word from a fixed canonical source in that sector. The weight $\pi(x)$ is the guided transfer word weight divided by $\lambda_w^n$ with guides normalized at the sources. At fixed (n), restricting the allowed set of lengths does **not** change the conditional word/tag distribution. In particular
+$$
+ \log R_w(n)=\log\frac{\Pr(w\mid n)}{\Pr(0\mid n)}+n\log(\lambda_w/\lambda_0).
+$$
+
+## Exact path balance
+
+At a prefix state (x_i), let $a_i(j)>0$ be the guided transfer weight including the umbrella, and $Z_i=\sum_j a_i(j)$. Append a suffix of (k) legal steps sequentially with probability $\prod_i a_i(j_i)/Z_i$. Its reverse deletes the suffix deterministically. For a symmetric length proposal, the Hastings ratio is **exactly** $\prod_i Z_i$ (the reverse uses its reciprocal). Computed in logs. The unconditional all-integer-length chain mixes (k=1,4,16,64) with fixed weights. Boundary-infeasible operations are rejections. The anchor chain instead moves deterministically to the next/previous anchor in its direction: an adjacent-anchor pair is its own inverse, so no extra proposal-ratio term appears even with unequal gaps. Anchors include endpoints and three interior windows. The implementation uses the same random-number schedule for controls; the nominal length draw is ignored by the anchor chain. The optional fixed-depth refresh removes a suffix and independently regrows it from its retained prefix; its MH ratio is product new (Z_i) divided by product old (Z_i).
+
+Keep direction on successful append/delete and flip it on rejection; the two directed kernels pair with opposite direction by the previous MH identity. Hence accepted-flux plus rejected-flux preserves $\pi(x)/2$ at each direction. Tag updates and fixed-depth refresh separately preserve $\pi$ in each direction. Irreducibility in the target support still follows by pruning to root, changing tag, and regenerating any legal word through the anchor prefixes; ascending versus descending is reachable via boundary flips. Inert tag proposals provide self-loops. These are sampling moves, not dynamical tunneling between superselected winding sectors.
+
+A Fenwick tree updates exactly the entries whose four-link plaquettes intersect a changed link; the wait term is computed separately from $E^2$. Pivots invalidate the cache before replay. Global-scan and Fenwick arithmetic generated identical non-timing results in seeded L2 50,000-step comparisons for all four move types tested (single, blocks, anchor16, refresh). This is a numerical check, not a guarantee of identical trajectories under rounding.
+
+## Test design and interpretation
+
+Maximum depths 32, 242, 474 correspond to small-gap physical transfer times about .73, .72, .72 for L=2,4,5, using the stated λ estimates. This is not proof of isolation of a ground energy. Benchmarks accumulate CPU user+system time rather than counting each 64-slice move as equivalent to a 1-slice move. Eight independent seeds per method; separate quarter-block counts stored, as are attempted and accepted actual jump lengths. CPU timing varies by platform. Runs have unequal iteration counts; raw seed SD should therefore be interpreted together with CPU consumption. Continuous runs did **not** retune the guide or umbrellas for L5; this is deliberately a stress check, not an optimized scaling study. Anchors 16 and 64 coincide at L2 (all (k=8)); their estimates are exactly the same and are not independent validation. Tours need not be independent histories; they are a mixing diagnostic, not ESS.
+
+At L2 exact deterministic transfer log ratios for (w=1,2) are (-.430953655,-1.143450823) at n=8, (-.644854951,-1.868300938) at n=16, and (-.976802132,-3.111111242) at n=32. Compare the anchor output in the summary. These are finite projected ratios from fixed guide/source choices, not gap measurements. Neither matching small-volume transfer ratios nor improving the sampler shows a nonzero photon stiffness in the thermodynamic limit.
+
+Reproduce with `python flux_block_benchmark.py --run` (Node and Python stdlib, replaces the JSONL with fresh runs); omit `--run` to summarize the committed records.
+
+## Observed result
+
+Relative to the one-slice lifted baseline, the stride-16 restricted anchor chain gives **2.21×, 3.03×, 5.19×** round trips per CPU-second at (L=2,4,5), respectively. At L5 the eight single-slice runs completed only 47 trips total; anchors completed 1016 in 4.16× the CPU time. Unrestricted blocks returned only 18% and 30% of the baseline tours/CPU at L4 and L5; fixed-depth independent refresh also underperformed on this metric. Increasing the maximum anchor stride from 16 to 64 did not meaningfully improve L5 tours/CPU. At L5 stride-16 the final projected pair was (-.89655,-2.61085) with independent-seed SD (.271,.418), versus baseline SD (1.265,1.520); some of this improvement can reflect more CPU time, and neither number is a precision ground-state result.
+
+For a sharper future check, use a designated atom ((w=0,n=0,d=+)) to form independent regenerative cycles after the first hit. Endpoint rewards for (w=0,1,2) then give regenerative asymptotic variances for the sector-ratio estimates, which permit a better CPU-normalized efficiency target than counting depth excursions. A separate physics check is to increase matched projection time and change the guide and source before fitting the sector energy slope.
