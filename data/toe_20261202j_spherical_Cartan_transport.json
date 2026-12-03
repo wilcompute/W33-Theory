@@ -1,0 +1,118 @@
+{
+  "linkChecks": 25,
+  "triangleChecks": 10,
+  "tetrahedralBianchiChecks": 120,
+  "triangles": [
+    {
+      "vertices": [
+        0,
+        1,
+        2
+      ],
+      "cos": "15/17",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        0,
+        1,
+        3
+      ],
+      "cos": "15/17",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        0,
+        1,
+        4
+      ],
+      "cos": "15/17",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        0,
+        2,
+        3
+      ],
+      "cos": "15/17",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        0,
+        2,
+        4
+      ],
+      "cos": "15/17",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        0,
+        3,
+        4
+      ],
+      "cos": "1/1",
+      "nontrivial": false
+    },
+    {
+      "vertices": [
+        1,
+        2,
+        3
+      ],
+      "cos": "3537/4913",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        1,
+        2,
+        4
+      ],
+      "cos": "3537/4913",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        1,
+        3,
+        4
+      ],
+      "cos": "161/289",
+      "nontrivial": true
+    },
+    {
+      "vertices": [
+        2,
+        3,
+        4
+      ],
+      "cos": "161/289",
+      "nontrivial": true
+    }
+  ],
+  "triangle012Area": 0.48995732625372845,
+  "sharedFace": [
+    0,
+    1,
+    2
+  ],
+  "tetrahedra": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2,
+      4
+    ]
+  ],
+  "scope": "Exact rational SO4 geodesic transport in supplied unit S3. Holonomies fix base point and rotate tangent space; curved Cartan coset closure, not affine triangle torsion or dynamical Einstein action Ward. Shared face links identical by construction."
+}
