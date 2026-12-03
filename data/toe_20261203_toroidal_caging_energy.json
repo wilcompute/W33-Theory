@@ -1,0 +1,87 @@
+{
+  "base": "8cf6bf91fc9b224190625347e656050ff9c317df",
+  "widths": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "lengths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "minimum_defects": [
+    [
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0
+    ],
+    [
+      3,
+      6,
+      5,
+      6,
+      8,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      3,
+      5,
+      7,
+      6,
+      7,
+      10,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      0,
+      6,
+      6,
+      0,
+      6,
+      6,
+      0,
+      6,
+      6,
+      0
+    ]
+  ],
+  "checks": {
+    "bounds": 40,
+    "tight": 36,
+    "single_twist_tight": 20,
+    "brute_assignments": 551124,
+    "brute_flux": {
+      "3x3": {
+        "0,0": 6
+      },
+      "3x4": {
+        "0,1": 3,
+        "0,2": 3
+      }
+    }
+  },
+  "note": "Only nonzero zero-energy counts shown; all other sectors zero."
+}
