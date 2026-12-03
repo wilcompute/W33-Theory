@@ -1,0 +1,16 @@
+{
+  "det_R": "1/16",
+  "det_T2": "z/2",
+  "det_completion": "-1",
+  "det_fine_metric_from_new": "-8*z",
+  "local_inverse": true,
+  "coarse_G_exact": true,
+  "coarse_C_exact": true,
+  "physical_detail_pairs": 2,
+  "displacement_detail_pairs": 3,
+  "scalar_detail_pairs": 1,
+  "finite_field_inverse_cases": 25,
+  "rank_one_determinant": "1+sigma/4-(x+1)^2*sigma^2/(128*x)",
+  "completion_pairing": "E(w)-det*beta=1",
+  "scope": "Exact local canonical block splitting into original anisotropic coarse G,C and two free physical detail pairs, plus three trivial displacement and one trivial scalar constraint pairs. Local inverse explicit over Z[1/2] Laurent ring. Hamiltonian does not automatically decouple; no interacting continuum or TOE proof."
+}

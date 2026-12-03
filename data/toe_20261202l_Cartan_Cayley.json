@@ -1,0 +1,52 @@
+{
+  "SO5InvolutionFixedDirections": 0,
+  "centralizerSignMatrices": 16,
+  "skewDirectionsChecked": 10,
+  "noncommutingCayleyComposition": true,
+  "exactEquivariance": true,
+  "barrier": [
+    {
+      "theta": 0.1,
+      "skewAmplitude": 0.09983341664682815,
+      "cayleyAmplitude": 0.05004170837553879,
+      "barrierSquared": 0.000006255212894710284
+    },
+    {
+      "theta": 0.2,
+      "skewAmplitude": 0.19866933079506122,
+      "cayleyAmplitude": 0.10033467208545055,
+      "barrierSquared": 0.00010033450419516876
+    },
+    {
+      "theta": 0.4,
+      "skewAmplitude": 0.3894183423086505,
+      "cayleyAmplitude": 0.2027100355086725,
+      "barrierSquared": 0.0016216363434879584
+    },
+    {
+      "theta": 1,
+      "skewAmplitude": 0.8414709848078965,
+      "cayleyAmplitude": 0.5463024898437905,
+      "barrierSquared": 0.06820897540905589
+    },
+    {
+      "theta": 2,
+      "skewAmplitude": 0.9092974268256817,
+      "cayleyAmplitude": 1.5574077246549023,
+      "barrierSquared": 1.5159838041597677
+    },
+    {
+      "theta": 3,
+      "skewAmplitude": 0.1411200080598672,
+      "cayleyAmplitude": 14.101419947171719,
+      "barrierSquared": 28.064219382333395
+    },
+    {
+      "theta": 3.13,
+      "skewAmplitude": 0.011592393936158275,
+      "cayleyAmplitude": 172.5211217767391,
+      "barrierSquared": 106.11210383281359
+    }
+  ],
+  "scope": "No globally faithful conjugation-equivariant map SO5->so5 at involutions, algebraic centralizer proof. Cayley is faithful only on admissible chart H+I invertible. Barrier squared is quartic near identity and excludes singular chart boundary, not a proof of nonlinear displacement symmetry or unique gravity dynamics."
+}

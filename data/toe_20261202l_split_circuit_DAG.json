@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "p": 3,
+      "F": {
+        "liveNodes": 152,
+        "SUMlayers": 642,
+        "edges": 315,
+        "maxGateCoordinateRadius": 2
+      },
+      "B": {
+        "liveNodes": 157,
+        "SUMlayers": 672,
+        "edges": 330,
+        "maxGateCoordinateRadius": 2
+      },
+      "SUMlayers": 1314,
+      "swapLayers": 1,
+      "workspaceAncillasPerCoarseCell": 169
+    },
+    {
+      "p": 5,
+      "F": {
+        "liveNodes": 152,
+        "SUMlayers": 642,
+        "edges": 315,
+        "maxGateCoordinateRadius": 2
+      },
+      "B": {
+        "liveNodes": 157,
+        "SUMlayers": 672,
+        "edges": 330,
+        "maxGateCoordinateRadius": 2
+      },
+      "SUMlayers": 1314,
+      "swapLayers": 1,
+      "workspaceAncillasPerCoarseCell": 169
+    },
+    {
+      "p": 7,
+      "F": {
+        "liveNodes": 152,
+        "SUMlayers": 642,
+        "edges": 315,
+        "maxGateCoordinateRadius": 2
+      },
+      "B": {
+        "liveNodes": 157,
+        "SUMlayers": 672,
+        "edges": 330,
+        "maxGateCoordinateRadius": 2
+      },
+      "SUMlayers": 1314,
+      "swapLayers": 1,
+      "workspaceAncillasPerCoarseCell": 169
+    }
+  ],
+  "scope": "Conservative factorized reversible linear DAG compilation of actual local canonical map and inverse. Every live sum node computed into scratch by translated SUM, outputs copied, scratch uncomputed. Forward-copy swap inverse-subtract. Uses many workspace qudits, no gate packing or routing optimization."
+}

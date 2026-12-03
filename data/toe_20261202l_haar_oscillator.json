@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "m": 0.25,
+      "mode": "site",
+      "d": 3,
+      "ground_error": 0.05623401539554962,
+      "gap": 0.4483846639749114,
+      "gap_exact": 0.25,
+      "zero_residue": 1.0824323704938845,
+      "zero_exact": 2,
+      "zero_total": 1.0849822963174784,
+      "k1_weight": 0.550893466091682,
+      "k1_exact_weight": 0.6209927591512906,
+      "k1_mean": 0.8915793651934887,
+      "k1_exact": 0.8051623672445857,
+      "k1_variance": 0.012556394795454007
+    },
+    {
+      "m": 0.25,
+      "mode": "haar",
+      "d": 3,
+      "ground_error": 0.0015774544557940473,
+      "gap": 0.25000000000000444,
+      "gap_exact": 0.25,
+      "zero_residue": 2.0000000000000195,
+      "zero_exact": 2,
+      "zero_total": 2.000000000000016,
+      "k1_weight": 0.6063930599406149,
+      "k1_exact_weight": 0.6209927591512906,
+      "k1_mean": 0.8216613588835633,
+      "k1_exact": 0.8051623672445857,
+      "k1_variance": 0.0008884223882221765
+    },
+    {
+      "m": 0.05,
+      "mode": "site",
+      "d": 3,
+      "ground_error": 0.12257839806553861,
+      "gap": 0.39871419934168184,
+      "gap_exact": 0.05,
+      "zero_residue": 1.2058001942897763,
+      "zero_exact": 10,
+      "zero_total": 1.2097972080030277,
+      "k1_weight": 0.5623499223875978,
+      "k1_exact_weight": 0.6518919021026144,
+      "k1_mean": 0.8699391689222091,
+      "k1_exact": 0.766998329611548,
+      "k1_variance": 0.016179202962495975
+    },
+    {
+      "m": 0.05,
+      "mode": "haar",
+      "d": 3,
+      "ground_error": 0.0020064445785408225,
+      "gap": 0.049999999999998046,
+      "gap_exact": 0.05,
+      "zero_residue": 9.999999999995111,
+      "zero_exact": 10,
+      "zero_total": 9.99999999999519,
+      "k1_weight": 0.633145570265425,
+      "k1_exact_weight": 0.6518919021026144,
+      "k1_mean": 0.7864275815750835,
+      "k1_exact": 0.766998329611548,
+      "k1_variance": 0.0010864137286781261
+    }
+  ],
+  "scope": "Eight-site scalar harmonic chain encoded in supplied finite logical registers; global uniform Haar coordinate explicitly separated, local detail couplings retained. No native tensor derivation or causal finite-register theorem."
+}

@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "p": 3,
+      "L": 2,
+      "sitesCoarse": 8,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 20,
+      "fineLogicalPairs": 36
+    },
+    {
+      "p": 3,
+      "L": 3,
+      "sitesCoarse": 27,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": true,
+      "coarseLogicalPairs": 64,
+      "fineLogicalPairs": 118
+    },
+    {
+      "p": 3,
+      "L": 4,
+      "sitesCoarse": 64,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 132,
+      "fineLogicalPairs": 260
+    },
+    {
+      "p": 3,
+      "L": 5,
+      "sitesCoarse": 125,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 254,
+      "fineLogicalPairs": 504
+    },
+    {
+      "p": 5,
+      "L": 2,
+      "sitesCoarse": 8,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 20,
+      "fineLogicalPairs": 36
+    },
+    {
+      "p": 5,
+      "L": 3,
+      "sitesCoarse": 27,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 58,
+      "fineLogicalPairs": 112
+    },
+    {
+      "p": 5,
+      "L": 4,
+      "sitesCoarse": 64,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 132,
+      "fineLogicalPairs": 260
+    },
+    {
+      "p": 5,
+      "L": 5,
+      "sitesCoarse": 125,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": true,
+      "coarseLogicalPairs": 260,
+      "fineLogicalPairs": 510
+    },
+    {
+      "p": 7,
+      "L": 2,
+      "sitesCoarse": 8,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 20,
+      "fineLogicalPairs": 36
+    },
+    {
+      "p": 7,
+      "L": 3,
+      "sitesCoarse": 27,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 58,
+      "fineLogicalPairs": 112
+    },
+    {
+      "p": 7,
+      "L": 4,
+      "sitesCoarse": 64,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 132,
+      "fineLogicalPairs": 260
+    },
+    {
+      "p": 7,
+      "L": 5,
+      "sitesCoarse": 125,
+      "randomTrials": 6,
+      "exactRoundTrip": true,
+      "exactScalarBlock": true,
+      "exactGaugeBlock": true,
+      "homogeneousNonsemisimple": false,
+      "coarseLogicalPairs": 254,
+      "fineLogicalPairs": 504
+    }
+  ],
+  "cases": 72,
+  "scope": "Independent real-space exact modular replay of full local canonical tensor split, including periods divisible by p. Coarse and fine logical counts from prior rank theorem, not dense rank in this script."
+}

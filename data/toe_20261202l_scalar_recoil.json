@@ -1,0 +1,87 @@
+{
+  "N": 4,
+  "m": 1,
+  "c": 2,
+  "omega2": 9,
+  "vertex": [
+    1,
+    288
+  ],
+  "commutatorMagnitude": [
+    1,
+    18
+  ],
+  "quarticMonomials": 1024,
+  "nonzeroCurrentTransfer": 416,
+  "umklappMonomials": 378,
+  "normalNonzeroCurrentTransfer": 192,
+  "maxRotorTransfer": 4,
+  "example": {
+    "jInitial": 2,
+    "jFinal": -2,
+    "rotorInitial": 0,
+    "rotorFinal": 4
+  },
+  "flowTails": [
+    {
+      "t": 0.1,
+      "coefficients": [
+        0.9975015620660407,
+        0.04993752603624186,
+        0.0012489586588000155,
+        0.000020820315754596955,
+        2.6028648539251154e-7,
+        2.603081718899988e-9,
+        2.1693676450488404e-11,
+        1.5497602144345665e-13,
+        9.77928649269457e-16
+      ]
+    },
+    {
+      "t": 0.5,
+      "coefficients": [
+        0.9384698072408152,
+        0.24226845767487373,
+        0.030604023458682784,
+        0.0025637299945875584,
+        0.0001607364763643962,
+        0.000008053627241354287,
+        3.3606846282257423e-7,
+        1.2015867261578293e-8,
+        3.758222619557458e-10
+      ]
+    },
+    {
+      "t": 1,
+      "coefficients": [
+        0.7651976865579679,
+        0.4400505857449335,
+        0.11490348493190057,
+        0.01956335398266838,
+        0.002476638964109704,
+        0.000249757730211174,
+        0.000020938338002227683,
+        0.0000015023258174334038,
+        9.422344170569247e-8
+      ]
+    },
+    {
+      "t": 2,
+      "coefficients": [
+        0.22389077914123484,
+        0.5767248077568726,
+        0.35283402861563684,
+        0.12894324947440206,
+        0.03399571980756829,
+        0.007039629755871879,
+        0.0012024289717900176,
+        0.00017494407486819447,
+        0.000022179552287939142
+      ]
+    }
+  ],
+  "hardRotorTransitions": 365274,
+  "cyclicRotorTransitions": 396738,
+  "integerBreakingCyclicTransitions": 31464,
+  "scope": "Exact first-order obstruction to analytic deformation of harmonic integrated energy current into conserved charge with onsite quartic, including nonlocal corrections, due degenerate pair. Supplied global rotor repair conserves extended charge for N4 but is not local or gravitational gauge algebra; energy resonance need not persist with rotor kinetic term."
+}

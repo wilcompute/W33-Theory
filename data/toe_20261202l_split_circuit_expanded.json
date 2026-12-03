@@ -1,0 +1,177 @@
+{
+  "rows": [
+    {
+      "p": 3,
+      "L": 19,
+      "forward": {
+        "nonzeroLaurentTerms": 25933,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          2606,
+          1,
+          2194,
+          2193,
+          2234,
+          2233,
+          2497,
+          2496,
+          2452,
+          2413,
+          2329,
+          2285
+        ]
+      },
+      "inverse": {
+        "nonzeroLaurentTerms": 18432,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          1,
+          5,
+          5,
+          2730,
+          2838,
+          2742,
+          6,
+          6,
+          6,
+          5051,
+          5034,
+          8
+        ]
+      },
+      "ancillaSUMlayersUpperBound": 44365,
+      "swapLayer": 1,
+      "ancillaQuditsPerCoarseCell": 12
+    },
+    {
+      "p": 3,
+      "L": 21,
+      "forward": {
+        "nonzeroLaurentTerms": 25933,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          2606,
+          1,
+          2194,
+          2193,
+          2234,
+          2233,
+          2497,
+          2496,
+          2452,
+          2413,
+          2329,
+          2285
+        ]
+      },
+      "inverse": {
+        "nonzeroLaurentTerms": 18432,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          1,
+          5,
+          5,
+          2730,
+          2838,
+          2742,
+          6,
+          6,
+          6,
+          5051,
+          5034,
+          8
+        ]
+      },
+      "ancillaSUMlayersUpperBound": 44365,
+      "swapLayer": 1,
+      "ancillaQuditsPerCoarseCell": 12
+    },
+    {
+      "p": 5,
+      "L": 19,
+      "forward": {
+        "nonzeroLaurentTerms": 29695,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          2751,
+          1,
+          2368,
+          2367,
+          2466,
+          2465,
+          3084,
+          2569,
+          3343,
+          2713,
+          3118,
+          2450
+        ]
+      },
+      "inverse": {
+        "nonzeroLaurentTerms": 21562,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          1,
+          5,
+          5,
+          3202,
+          3301,
+          3298,
+          6,
+          6,
+          6,
+          5455,
+          6269,
+          8
+        ]
+      },
+      "ancillaSUMlayersUpperBound": 51257,
+      "swapLayer": 1,
+      "ancillaQuditsPerCoarseCell": 12
+    },
+    {
+      "p": 5,
+      "L": 21,
+      "forward": {
+        "nonzeroLaurentTerms": 29695,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          2751,
+          1,
+          2368,
+          2367,
+          2466,
+          2465,
+          3084,
+          2569,
+          3343,
+          2713,
+          3118,
+          2450
+        ]
+      },
+      "inverse": {
+        "nonzeroLaurentTerms": 21562,
+        "maxCoordinateRadius": 8,
+        "perInput": [
+          1,
+          5,
+          5,
+          3202,
+          3301,
+          3298,
+          6,
+          6,
+          6,
+          5455,
+          6269,
+          8
+        ]
+      },
+      "ancillaSUMlayersUpperBound": 51257,
+      "swapLayer": 1,
+      "ancillaQuditsPerCoarseCell": 12
+    }
+  ],
+  "scope": "Finite-support impulse counts mod p for explicit canonical maps, checked two large periods. One controlled SUM layer per nonzero coefficient-translation between disjoint data and ancilla registers; swap then inverse subtract. Parallel layers independent of lattice volume, no optimized layout/gate error/physical hardware claim."
+}
