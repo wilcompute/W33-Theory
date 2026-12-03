@@ -1,0 +1,1603 @@
+{
+  "periodic": {
+    "rows": [
+      {
+        "cap": 4,
+        "W": 0,
+        "states": 73,
+        "energy": -7.111492416195677,
+        "cutoff_probability": 0.5439894942162979,
+        "corrected_energy": -7.124122180924344,
+        "S": 0.10125355629347232,
+        "m1": 0.6228460065838782,
+        "centroid": 6.151349437827422,
+        "relative_width": 0.18912859136238694
+      },
+      {
+        "cap": 4,
+        "W": 1,
+        "states": 20,
+        "energy": -3.5034707164881054,
+        "cutoff_probability": 0.4791847276439092,
+        "corrected_energy": -3.5156476277695092
+      },
+      {
+        "cap": 8,
+        "W": 0,
+        "states": 4403,
+        "energy": -12.286305686445095,
+        "cutoff_probability": 0.34091721047657864,
+        "corrected_energy": -12.297083540330933,
+        "S": 0.28956475233921525,
+        "m1": 1.0985299254102086,
+        "centroid": 3.7937280574927095,
+        "relative_width": 0.2911357262564615
+      },
+      {
+        "cap": 8,
+        "W": 1,
+        "states": 2576,
+        "energy": -10.904257556169767,
+        "cutoff_probability": 0.3183835864646633,
+        "corrected_energy": -10.914828554356083
+      },
+      {
+        "cap": 8,
+        "W": 2,
+        "states": 718,
+        "energy": -8.1653360866455,
+        "cutoff_probability": 0.4679051952152126,
+        "corrected_energy": -8.175528833535521
+      },
+      {
+        "cap": 12,
+        "W": 0,
+        "states": 61995,
+        "energy": -17.188959062894416,
+        "cutoff_probability": 0.19421928800087268,
+        "corrected_energy": -17.197997967636525,
+        "S": 0.4845326025296675,
+        "m1": 1.5505047033189634,
+        "centroid": 3.2000007744040864,
+        "relative_width": 0.2646930021827503
+      },
+      {
+        "cap": 12,
+        "W": 1,
+        "states": 44108,
+        "energy": -16.326347361147658,
+        "cutoff_probability": 0.1836903627530539,
+        "corrected_energy": -16.33532462577542
+      },
+      {
+        "cap": 12,
+        "W": 2,
+        "states": 18998,
+        "energy": -14.088108308328422,
+        "cutoff_probability": 0.25555580180473664,
+        "corrected_energy": -14.096828214699508
+      }
+    ],
+    "winding": [
+      {
+        "cap": 8,
+        "delta1": 1.3820481302753276,
+        "delta2": 4.120969599799595,
+        "ratio": 2.981784432484727
+      },
+      {
+        "cap": 12,
+        "delta1": 0.8626117017467578,
+        "delta2": 3.100850754565993,
+        "ratio": 3.5947237306042585
+      }
+    ],
+    "scope": "reachable capped component only, not full sector or thermodynamic convergence"
+  },
+  "penalty": {
+    "scan": [
+      {
+        "lambda_penalty": 4,
+        "exact_energy": 0.3242043381140795,
+        "order1_error": 0.00013026404000543446,
+        "order2_error": 1.6632169601571434e-06,
+        "exact_overlap": 0.9998125409786505,
+        "overlap_error": 5.442213218409542e-06
+      },
+      {
+        "lambda_penalty": 16,
+        "exact_energy": 0.33102658349464054,
+        "order1_error": 8.064976122046374e-06,
+        "order2_error": 2.7424681692256314e-08,
+        "exact_overlap": 0.9999880277516644,
+        "overlap_error": 8.407882490235608e-08
+      },
+      {
+        "lambda_penalty": 64,
+        "exact_energy": 0.33275513241076804,
+        "order1_error": 5.027811384450409e-07,
+        "order2_error": 4.341734194390767e-10,
+        "exact_overlap": 0.9999992477891584,
+        "overlap_error": 1.3096058681938416e-09
+      },
+      {
+        "lambda_penalty": 256,
+        "exact_energy": 0.3331886888108988,
+        "order1_error": 3.140349141839138e-08,
+        "order2_error": 6.80611123016206e-12,
+        "exact_overlap": 0.999999952925418,
+        "overlap_error": 2.0445978243799345e-11
+      },
+      {
+        "lambda_penalty": 1024,
+        "exact_energy": 0.3332971663142511,
+        "order1_error": 1.9623992431050397e-09,
+        "order2_error": 1.0641487691032125e-13,
+        "exact_overlap": 0.9999999970568803,
+        "overlap_error": 3.1952218648712005e-13
+      }
+    ],
+    "diagonal_order2": "N0/(486 lambda^2)",
+    "hop_factor": "1 - n_changed_zero_endpoints/(324 lambda^2)",
+    "scope": "fixed finite graph SW expansion; leading energy/hop corrections; exact local check, not complete bulk spectral test"
+  },
+  "geometry": {
+    "weighted": [
+      [
+        {
+          "F": 8,
+          "area": 13.688183565202147,
+          "raw_S": 14.624302025906236,
+          "raw_C4": 142.77224998848348,
+          "normalized_C4": 125.07921580632085,
+          "normalized_C4_over_area2": 0.6675649224768725
+        },
+        {
+          "F": 48,
+          "area": 13.688183565202147,
+          "raw_S": 13.972853321458977,
+          "raw_C4": 6.682870027620311,
+          "normalized_C4": 6.41334282747685,
+          "normalized_C4_over_area2": 0.03422888990663015
+        },
+        {
+          "F": 288,
+          "area": 13.688183565202168,
+          "raw_S": 14.187144370369701,
+          "raw_C4": 1.1503369038857727,
+          "normalized_C4": 1.0708452572439509,
+          "normalized_C4_over_area2": 0.0057152479452997765
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "area": 14.154308592084488,
+          "raw_S": 15.152663532039563,
+          "raw_C4": 153.71396171057182,
+          "normalized_C4": 134.12590833073975,
+          "normalized_C4_over_area2": 0.6694765299426516
+        },
+        {
+          "F": 48,
+          "area": 14.154308592084478,
+          "raw_S": 14.453168300746562,
+          "raw_C4": 7.262399722544018,
+          "normalized_C4": 6.9651640336808205,
+          "normalized_C4_over_area2": 0.034765944221988226
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "area": 17.755923147114398,
+          "raw_S": 19.02174884376368,
+          "raw_C4": 242.23470605762054,
+          "normalized_C4": 211.06780493054796,
+          "normalized_C4_over_area2": 0.6694767210299574
+        },
+        {
+          "F": 48,
+          "area": 17.7559231471144,
+          "raw_S": 18.132827252658448,
+          "raw_C4": 11.4337939852673,
+          "normalized_C4": 10.963414340602853,
+          "normalized_C4_over_area2": 0.034774373507389045
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "area": 12.571340716014621,
+          "raw_S": 13.497552152397587,
+          "raw_C4": 121.57821326625935,
+          "normalized_C4": 105.4651372969172,
+          "normalized_C4_over_area2": 0.6673378045608311
+        },
+        {
+          "F": 48,
+          "area": 12.571340716014618,
+          "raw_S": 12.843079181764905,
+          "raw_C4": 5.644541564644953,
+          "normalized_C4": 5.408210029936878,
+          "normalized_C4_over_area2": 0.034220815527136676
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "area": 19.556154105481575,
+          "raw_S": 20.985709055713162,
+          "raw_C4": 294.4703100571111,
+          "normalized_C4": 255.71789475544745,
+          "normalized_C4_over_area2": 0.6686428709663358
+        },
+        {
+          "F": 48,
+          "area": 19.55615410548159,
+          "raw_S": 19.976579471760086,
+          "raw_C4": 13.794527604482369,
+          "normalized_C4": 13.220000748035876,
+          "normalized_C4_over_area2": 0.03456722988744024
+        }
+      ],
+      [
+        {
+          "F": 8,
+          "area": 16.026652493077606,
+          "raw_S": 17.208520923240094,
+          "raw_C4": 197.94490449554343,
+          "normalized_C4": 171.68916109079146,
+          "normalized_C4_over_area2": 0.6684320082943285
+        },
+        {
+          "F": 48,
+          "area": 16.026652493077606,
+          "raw_S": 16.372564428712195,
+          "raw_C4": 9.25105655544013,
+          "normalized_C4": 8.8642819240968,
+          "normalized_C4_over_area2": 0.034511029880784555
+        }
+      ]
+    ],
+    "uniform_area_normalized_barycentric": [
+      {
+        "F": 24,
+        "C4_over_E2": "1/12",
+        "relative_J_for_matching": "1"
+      },
+      {
+        "F": 144,
+        "C4_over_E2": "1/72",
+        "relative_J_for_matching": "1/6"
+      },
+      {
+        "F": 864,
+        "C4_over_E2": "1/432",
+        "relative_J_for_matching": "1/36"
+      },
+      {
+        "F": 5184,
+        "C4_over_E2": "1/2592",
+        "relative_J_for_matching": "1/216"
+      }
+    ],
+    "scope": "symmetric area-only local flip amplitude, embedding chord metric may change on flip; not continuum gravity"
+  },
+  "exceptional": {
+    "triality": [
+      {
+        "parity": null,
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "diagonal_weights": {
+          "(-2, 0)": 1,
+          "(2, 0)": 1,
+          "(0, 0)": 4,
+          "(0, -2)": 1,
+          "(0, 2)": 1
+        }
+      },
+      {
+        "parity": 0,
+        "pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "diagonal_weights": {
+          "(-1, -1)": 2,
+          "(-1, 1)": 2,
+          "(1, -1)": 2,
+          "(1, 1)": 2
+        }
+      },
+      {
+        "parity": 1,
+        "pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "diagonal_weights": {
+          "(-1, -1)": 2,
+          "(-1, 1)": 2,
+          "(1, -1)": 2,
+          "(1, 1)": 2
+        }
+      }
+    ],
+    "E8_center_parities": {
+      "(0, 0, 0, 0)": 32,
+      "(1, 1, 0, 0)": 32,
+      "(0, 0, 1, 1)": 32,
+      "(1, 1, 1, 1)": 16,
+      "(0, 1, 0, 1)": 32,
+      "(0, 1, 1, 0)": 32,
+      "(1, 0, 0, 1)": 32,
+      "(1, 0, 1, 0)": 32
+    },
+    "flux": [
+      [
+        -3,
+        -3,
+        3
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        4,
+        2,
+        -3
+      ]
+    ],
+    "slope_weights": [
+      1,
+      1,
+      2
+    ],
+    "indices": [
+      27,
+      0,
+      -24
+    ],
+    "c2": {
+      "(0, 1)": -16,
+      "(0, 2)": 21,
+      "(1, 2)": 15
+    },
+    "c2_Kahler_pairing": 56,
+    "bounded_index3_candidates": 6,
+    "scope": "index comparator on flat product torus; Bianchi obstruction; not consistent compactification"
+  },
+  "interface": {
+    "annulus": [
+      {
+        "i": 0,
+        "j": 0,
+        "dimension": 9,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "dimension": 1,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            2
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 0,
+        "j": 3,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 1,
+        "j": 0,
+        "dimension": 1,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "i": 1,
+        "j": 1,
+        "dimension": 9,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            2,
+            0
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 1,
+        "j": 3,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            1,
+            1
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            2
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 2,
+        "j": 1,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 2,
+        "j": 2,
+        "dimension": 9,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            1
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 2,
+        "j": 3,
+        "dimension": 1,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "i": 3,
+        "j": 0,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 3,
+        "j": 1,
+        "dimension": 3,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            1,
+            1
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "i": 3,
+        "j": 2,
+        "dimension": 1,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "i": 3,
+        "j": 3,
+        "dimension": 9,
+        "intersection": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            2
+          ]
+        ],
+        "quotient_representatives": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "dimension_matrix": [
+      [
+        9,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        9,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        9,
+        1
+      ],
+      [
+        3,
+        3,
+        1,
+        9
+      ]
+    ],
+    "cylinder": [
+      {
+        "L": 3,
+        "H": 2,
+        "rough": [
+          false,
+          false
+        ],
+        "links": 15,
+        "k": 1,
+        "dimension": 3,
+        "logical_witness": {
+          "Z_weight": 3,
+          "X_weight": 3,
+          "intersection": 1
+        }
+      },
+      {
+        "L": 3,
+        "H": 2,
+        "rough": [
+          false,
+          true
+        ],
+        "links": 12,
+        "k": 0,
+        "dimension": 1,
+        "logical_witness": null
+      },
+      {
+        "L": 3,
+        "H": 2,
+        "rough": [
+          true,
+          false
+        ],
+        "links": 12,
+        "k": 0,
+        "dimension": 1,
+        "logical_witness": null
+      },
+      {
+        "L": 3,
+        "H": 2,
+        "rough": [
+          true,
+          true
+        ],
+        "links": 9,
+        "k": 1,
+        "dimension": 3,
+        "logical_witness": {
+          "Z_weight": 2,
+          "X_weight": 3,
+          "intersection": 1
+        }
+      },
+      {
+        "L": 4,
+        "H": 3,
+        "rough": [
+          false,
+          false
+        ],
+        "links": 28,
+        "k": 1,
+        "dimension": 3,
+        "logical_witness": {
+          "Z_weight": 4,
+          "X_weight": 4,
+          "intersection": 1
+        }
+      },
+      {
+        "L": 4,
+        "H": 3,
+        "rough": [
+          false,
+          true
+        ],
+        "links": 24,
+        "k": 0,
+        "dimension": 1,
+        "logical_witness": null
+      },
+      {
+        "L": 4,
+        "H": 3,
+        "rough": [
+          true,
+          false
+        ],
+        "links": 24,
+        "k": 0,
+        "dimension": 1,
+        "logical_witness": null
+      },
+      {
+        "L": 4,
+        "H": 3,
+        "rough": [
+          true,
+          true
+        ],
+        "links": 20,
+        "k": 1,
+        "dimension": 3,
+        "logical_witness": {
+          "Z_weight": 3,
+          "X_weight": 4,
+          "intersection": 1
+        }
+      },
+      {
+        "L": 5,
+        "H": 4,
+        "rough": [
+          false,
+          false
+        ],
+        "links": 45,
+        "k": 1,
+        "dimension": 3,
+        "logical_witness": {
+          "Z_weight": 5,
+          "X_weight": 5,
+          "intersection": 1
+        }
+      },
+      {
+        "L": 5,
+        "H": 4,
+        "rough": [
+          false,
+          true
+        ],
+        "links": 40,
+        "k": 0,
+        "dimension": 1,
+        "logical_witness": null
+      },
+      {
+        "L": 5,
+        "H": 4,
+        "rough": [
+          true,
+          false
+        ],
+        "links": 40,
+        "k": 0,
+        "dimension": 1,
+        "logical_witness": null
+      },
+      {
+        "L": 5,
+        "H": 4,
+        "rough": [
+          true,
+          true
+        ],
+        "links": 35,
+        "k": 1,
+        "dimension": 3,
+        "logical_witness": {
+          "Z_weight": 4,
+          "X_weight": 5,
+          "intersection": 1
+        }
+      }
+    ],
+    "scope": "topological annulus algebra and relative CSS cylinder control, not physical microscopic exceptional interface splitting"
+  },
+  "global_group": {
+    "kernel": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        0,
+        4
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "monopole_fundamental_pairings": [
+      "0",
+      "0",
+      "-1",
+      "1",
+      "0"
+    ],
+    "family_pairings": [
+      "0",
+      "-1",
+      "1",
+      "0",
+      "-1",
+      "1",
+      "0",
+      "0",
+      "-1",
+      "1",
+      "0",
+      "0",
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    "SU5_pi2": "Z",
+    "Spin10_combined_H_pi1_vacuum": "Z2",
+    "Spin10_combined_H_pi2_vacuum": "Z",
+    "scope": "specified SU5/Spin10 embedding and central parity stabilizer, not code-derived or cosmological monopole/string dynamics"
+  },
+  "matter_loop": {
+    "scan": [
+      {
+        "t": 0.1,
+        "E0": -0.019992316441014287,
+        "E90": -0.019803884593486927,
+        "E180": -0.019615242270663195,
+        "normalized_flux_difference": 0.9426854258777309
+      },
+      {
+        "t": 0.05,
+        "E0": -0.004999876246782806,
+        "E90": -0.004987562035885371,
+        "E180": -0.004975246918103899,
+        "normalized_flux_difference": 0.9851731471562789
+      },
+      {
+        "t": 0.025,
+        "E0": -0.0012499980517547383,
+        "E90": -0.0012492197247360112,
+        "E180": -0.001248441394085534,
+        "normalized_flux_difference": 0.996260908290719
+      },
+      {
+        "t": 0.0125,
+        "E0": -0.0003124999695014925,
+        "E90": -0.0003124511871266413,
+        "E180": -0.00031240240473751426,
+        "normalized_flux_difference": 0.9990631831369166
+      }
+    ],
+    "scope": "single-particle static flux comparator, not relativistic dynamical matter vacuum or code-specific backreaction"
+  }
+}
