@@ -1,0 +1,78 @@
+[
+  {
+    "m": 2,
+    "cells": 128,
+    "interior": 70,
+    "coarseEdges": 20,
+    "action": 98.6623453383113,
+    "geomAreaError": 0,
+    "flatHingeDefect": 1.8207657603852567e-14,
+    "curvedMax": 3.029117904869967,
+    "bareGmax": 3.4702905220031814,
+    "modifiedGmax": 4.7520862181656824e-14,
+    "probe": [
+      {
+        "bareDerivative": 2.3135270630803006,
+        "modifiedDerivative": -5.897504706808831e-8,
+        "predictBare": 2.313527014668771,
+        "modifiedDirectionalHessian": 22.09560534538468
+      },
+      {
+        "bareDerivative": 7.105427357601001e-10,
+        "modifiedDerivative": 7.105427357601001e-10,
+        "predictBare": 8.258978184765713e-16,
+        "modifiedDirectionalHessian": 0
+      },
+      {
+        "bareDerivative": 0.7629151014043599,
+        "modifiedDerivative": -6.394884621840901e-9,
+        "predictBare": 0.7629150991618555,
+        "modifiedDirectionalHessian": -3.315676622150931
+      },
+      {
+        "bareDerivative": 12.779883243752009,
+        "modifiedDerivative": -1.3216094885137863e-7,
+        "predictBare": 12.779883158404484,
+        "modifiedDirectionalHessian": -149.46351711841996
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "cells": 648,
+    "interior": 344,
+    "coarseEdges": 20,
+    "action": 98.66234533831143,
+    "geomAreaError": 6.106226635438361e-16,
+    "flatHingeDefect": 3.863576125695545e-14,
+    "curvedMax": 3.029117904869967,
+    "bareGmax": 3.470290522003186,
+    "modifiedGmax": 8.415490526658687e-14,
+    "probe": [
+      {
+        "bareDerivative": 2.3135272599006385,
+        "modifiedDerivative": -2.970068635477219e-7,
+        "predictBare": 2.3135270146687734,
+        "modifiedDirectionalHessian": 49.71496991856838
+      },
+      {
+        "bareDerivative": -2.9132252166164104e-8,
+        "modifiedDerivative": -2.9132252166164104e-8,
+        "predictBare": 1.9188731184368285e-15,
+        "modifiedDirectionalHessian": -53.81849632613011
+      },
+      {
+        "bareDerivative": 1.2280446021861735,
+        "modifiedDerivative": -4.1211478674085804e-8,
+        "predictBare": 1.2280446182586235,
+        "modifiedDirectionalHessian": -27.35276893872651
+      },
+      {
+        "bareDerivative": 22.13540710798156,
+        "modifiedDerivative": -3.5527136788005004e-7,
+        "predictBare": 22.135406945150397,
+        "modifiedDirectionalHessian": -273.53479481462267
+      }
+    ]
+  }
+]
