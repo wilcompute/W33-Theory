@@ -91,3 +91,8 @@ This checks exactly against direct Monte Carlo on a Haar ensemble deformed by ex
 > **Resolved in Pass 12795.**
 > - **Coulomb tension:** at L = 8 (two seeds, r = 2 and 4) the static coefficient is U_eff = 8.0 +- 1.7, consistent with the dynamic g^2 c = 9.6. The photon speed c = 5.5 is now measured directly from imaginary-time correlators, and it saturates the f-sum rule. The L = 6 excess was finite size.
 > - **RK map:** at V/J = 0.5 the local guide is not energy-optimal, and the Jastrow guide gives a flat g^2 ~ 1.45. The decrease toward the RK point is roughly sqrt(1 - V/J).
+
+> **Corrected in Pass 12796 (gauge-invariant SU(3) loop rule).** For closed loops in a general colour holonomy the amplitude is |sum_v amp_v prod U_kk| (diagonal product in the code frame).
+> - Delta(27) shift elements give exactly 0.25.
+> - Annealed full-SU(3) confinement gives 0.51, not the neutral core.
+> - The thermometer dip and the disclination degree rules hold only for holonomies diagonal in the colour frame (Polyakov-locked frame, defect lines along the quantisation axis).

@@ -73,3 +73,8 @@ On the maximal torus the balanced code's class sum is exactly
 > - **Withdrawn:** "floor overstated", since its U = 0 point was guide-biased (E0 -2.811 against -3.018).
 > - **Withdrawn:** "g^2 weakens toward small q", also a guide artefact; g^2 is flat in q.
 > - **Revised values:** S = 1: g^2 = 1.78 (not 1.41); S = 2: 1.02 (not 0.77); the scaling is g^2(S) = 0.16 + 1.67/S.
+
+> **Corrected in Pass 12796 (gauge-invariant SU(3) loop rule).** For closed loops in a general colour holonomy the amplitude is |sum_v amp_v prod U_kk| (diagonal product in the code frame).
+> - Delta(27) shift elements give exactly 0.25.
+> - Annealed full-SU(3) confinement gives 0.51, not the neutral core.
+> - The thermometer dip and the disclination degree rules hold only for holonomies diagonal in the colour frame (Polyakov-locked frame, defect lines along the quantisation axis).

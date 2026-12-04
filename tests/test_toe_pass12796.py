@@ -39,3 +39,11 @@ def test_alpha_1_over_137_at_spin32():
     assert abs(4 * np.pi / r["g2"] - 137.0) < 5 and max(r["g2_by_q"]) - min(r["g2_by_q"]) < 0.005 and abs(r["shape"][0] - 0.5) < 0.03
     r8 = L("explore_pass12793_jastrow_S32_U0.0512_b0.1_Kl0.0_L6_V0.0.json"); r40 = L("explore_pass12793_jastrow_S40_U0.0648_b0.11_Kl0.0_L6_V0.0.json")
     assert r["g2"] < r8["g2"] < r40["g2"] < 0.112
+
+
+def test_dynamical_charges_screen_with_qed_sign():
+    g = lambda k, kc: L(f"explore_pass12796_matter_S1_U0.5_M4.0_k{k}_Kc{kc}_L6_nw200.json")
+    c0, c2, c1 = g("0.0", "1.0"), g("2.0", "1.0"), g("1.0", "1.0")
+    assert max(c0["g2_by_q"]) - min(c0["g2_by_q"]) < 0.15
+    assert c2["g2_by_q"][0] < c0["g2_by_q"][0] - 0.25 and c2["g2_by_q"][2] - c2["g2_by_q"][0] > 0.3
+    assert c2["shape"][0] > c0["shape"][0] and abs(c1["E0_per_plaq"] - (c0["E0_per_plaq"] - 0.25)) < 0.03

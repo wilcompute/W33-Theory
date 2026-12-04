@@ -62,3 +62,8 @@ L = 8 forward walking (U/J = 0.5) is still running and will be added as an adden
 > **Corrected again in Pass 12793 (photon-Jastrow guide).**
 > - **The local-guide couplings here were biased low.** Spin-1 links have g^2 ~ 1.8 and alpha ~ 1/7, flat in q (a free photon).
 > - **The "floor" itself is correct:** g^2 is insensitive to U at S = 1.
+
+> **Corrected in Pass 12796 (gauge-invariant SU(3) loop rule).** For closed loops in a general colour holonomy the amplitude is |sum_v amp_v prod U_kk| (diagonal product in the code frame).
+> - Delta(27) shift elements give exactly 0.25.
+> - Annealed full-SU(3) confinement gives 0.51, not the neutral core.
+> - The thermometer dip and the disclination degree rules hold only for holonomies diagonal in the colour frame (Polyakov-locked frame, defect lines along the quantisation axis).
