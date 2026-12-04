@@ -11,7 +11,7 @@ Let a<b bracket the mean speed m. For every t>0, the exponential exp(−ktv) is 
 | pi/3 | 5.282911 | 1.622 marginal SE | 1.467 marginal SE | t=.40, separation .172 SE |
 | 2pi/3 | 5.712354 | 1.215 marginal SE | 1.283 marginal SE | t=.23, separation .092 SE |
 
-The same edge frequencies work at both momenta with different positive weights. Both witnesses match the reported initial moments algebraically. They do not establish a simultaneous confidence result, since only marginal errors are archived. Neither the good exponential fit nor equality between the initial derivative and the f-sum centroid distinguishes these spectra.
+The same edge speeds work at both momenta with different positive weights. Both witnesses match the reported initial moments algebraically. They do not establish a simultaneous confidence result, since only marginal errors are archived. Neither the good exponential fit nor equality between the initial derivative and the f-sum centroid distinguishes these spectra.
 
 ## Experimental design consequence
 
