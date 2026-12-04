@@ -68,3 +68,8 @@ On the maximal torus the balanced code's class sum is exactly
 **Corrections:**
 - Pass 12783/12788 "centre-symmetric holonomy = filtering holonomy": centre symmetry is sufficient. The exact condition is tr(U^2) = 0.
 - The Pass 12791 Delta(27) statement stands; its clock elements all have tr(U^2) = 0.
+
+> **Corrected in Pass 12793 (photon-Jastrow guide, lower energies at every S).**
+> - **Withdrawn:** "floor overstated", since its U = 0 point was guide-biased (E0 -2.811 against -3.018).
+> - **Withdrawn:** "g^2 weakens toward small q", also a guide artefact; g^2 is flat in q.
+> - **Revised values:** S = 1: g^2 = 1.78 (not 1.41); S = 2: 1.02 (not 0.77); the scaling is g^2(S) = 0.16 + 1.67/S.
