@@ -182,5 +182,5 @@ if __name__ == "__main__":
     ST, STerr, g2, g2err = stats(A[:, TF]); _, _, g2m, _ = stats(A[:, 0])
     res = dict(S=S, L=L, U=U, J=J, M=M, kappa=kappa, Kc=Kc, b=bJ, nw=nw, ngen=ngen, E0_per_plaq=E0 / (3 * L ** 3), e2_per_link=e2 / (3 * L ** 3),
                n2_per_site=n2 / L ** 3, shape=(ST / ST[-1]).tolist(), g2_by_q=g2.tolist(), g2_err=g2err.tolist(), g2_mixed=g2m.tolist(), seconds=time.time() - t0)
-    json.dump(res, open(os.path.join(ROOT, "data", f"explore_pass12796_matter_S{S}_U{U}_M{M}_k{kappa}_L{L}.json"), "w"), indent=1)
+    json.dump(res, open(os.path.join(ROOT, "data", f"explore_pass12796_matter_S{S}_U{U}_M{M}_k{kappa}_Kc{Kc}_L{L}_nw{nw}.json"), "w"), indent=1)
     print(json.dumps({kk: (np.round(v, 4).tolist() if isinstance(v, list) else (round(v, 4) if isinstance(v, float) else v)) for kk, v in res.items()}), flush=True)

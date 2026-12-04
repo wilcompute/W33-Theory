@@ -3,7 +3,7 @@ Each walker carries a buffer of its complex transverse amplitudes O_mu(q) = sum_
 along its ancestral path (copied at resampling).  C(n) = < Re O*(slot TF) O(slot TF + n) > estimates <0|O^dag e^{-tau (H - E0)} O|0>, tau = n Tgen,
 with TF generations of forward walking on the later end.  For a single photon mode C(tau) ~ S_T e^{-omega tau}: omega(q) and c = omega/|k|,
 compared with the single-mode bound c_SMA = M1/(S_T |k|), M1 = (J/2)(2 - 2 cos q) K_p.
-usage: py -3 analysis/explore_pass12795_omega.py S U b [L] [nw] [ngen] [NL] [Tgen] [TF]"""
+usage: py -3 analysis/explore_pass12795_omega.py S U b [L] [nw] [ngen] [NL] [Tgen] [TF] [V]"""
 import json, os, sys, time
 import numpy as np
 from numba import njit
@@ -160,19 +160,19 @@ def run(L, U, J, V, Kr, Kl, S, Tgen, nw, ngen, seed, nq, TF, NL):
 if __name__ == "__main__":
     S = int(sys.argv[1]); U = float(sys.argv[2]); bJ = float(sys.argv[3]); L = int(sys.argv[4]) if len(sys.argv) > 4 else 6
     nw = int(sys.argv[5]) if len(sys.argv) > 5 else 200; ngen = int(sys.argv[6]) if len(sys.argv) > 6 else 800; NL = int(sys.argv[7]) if len(sys.argv) > 7 else 16
-    J = 4.0; Tgen = float(sys.argv[8]) if len(sys.argv) > 8 else 0.01; TF = int(sys.argv[9]) if len(sys.argv) > 9 else 100; Kr = kernel(L, bJ)
-    t0 = time.time(); C, E0, e2 = run(L, U, J, 0.0, Kr, 0.0, S, Tgen, nw, ngen, 311 + 7 * S + L + int(100 * bJ), 2, TF, NL)
-    nplaq = 3 * L ** 3; Kp = (0.5 * U * e2 / nplaq - E0 / nplaq) / J
-    res = dict(S=S, U=U, b=bJ, L=L, nw=nw, ngen=ngen, Tgen=Tgen, NL=NL, TF=TF, E0_per_plaq=E0 / nplaq, Kp=Kp, q=[]); tau = Tgen * np.arange(NL + 1)
+    J = 4.0; Tgen = float(sys.argv[8]) if len(sys.argv) > 8 else 0.01; TF = int(sys.argv[9]) if len(sys.argv) > 9 else 100; V = float(sys.argv[10]) if len(sys.argv) > 10 else 0.0; Kr = kernel(L, bJ)
+    t0 = time.time(); C, E0, e2 = run(L, U, J, V, Kr, 0.0, S, Tgen, nw, ngen, 311 + 7 * S + L + int(100 * bJ), 2, TF, NL)
+    nplaq = 3 * L ** 3; Kp = None if V != 0 else (0.5 * U * e2 / nplaq - E0 / nplaq) / J
+    res = dict(S=S, U=U, V=V, b=bJ, L=L, nw=nw, ngen=ngen, Tgen=Tgen, NL=NL, TF=TF, E0_per_plaq=E0 / nplaq, Kp=Kp, q=[]); tau = Tgen * np.arange(NL + 1)
     for qi in range(2):
         q = 2 * np.pi * (qi + 1) / L; k = 2 * np.sin(q / 2); Cm = C[:, :, qi].mean(0); Ce = C[:, :, qi].std(0, ddof=1) / np.sqrt(C.shape[0])
-        ST = Cm[0]; M1 = 0.5 * J * (2 - 2 * np.cos(q)) * Kp; om_sma = M1 / ST
+        ST = Cm[0]; om_sma = (0.5 * J * (2 - 2 * np.cos(q)) * Kp / ST) if Kp is not None else float('nan')
         sel = (Cm > 3 * Ce) & (np.arange(NL + 1) >= 1) & (np.arange(NL + 1) <= NL)
         fit = np.polyfit(tau[sel], np.log(Cm[sel]), 1, w=(Cm[sel] / Ce[sel])) if sel.sum() >= 2 else [np.nan]; om = -fit[0]
         loglag = [float(np.log(Cm[n] / Cm[n + 1]) / Tgen) if Cm[n + 1] > 2 * Ce[n + 1] else None for n in range(NL)]
         res["q"].append(dict(q=q, k=k, S_T=float(ST), C=Cm.tolist(), C_err=Ce.tolist(), omega_fit=float(om), omega_SMA=float(om_sma), c=float(om / k), c_SMA=float(om_sma / k),
                              g2=float(k / (2 * ST)), local_omega=loglag, n_fit_points=int(sel.sum())))
     res["seconds"] = time.time() - t0
-    json.dump(res, open(os.path.join(ROOT, "data", f"explore_pass12795_omega_S{S}_U{U}_b{bJ}_L{L}.json"), "w"), indent=1)
+    json.dump(res, open(os.path.join(ROOT, "data", (f"explore_pass12795_omega_S{S}_U{U}_b{bJ}_L{L}.json" if V == 0 else f"explore_pass12796_omega_S{S}_U{U}_V{V}_b{bJ}_L{L}.json")), "w"), indent=1)
     for d in res["q"]: print(f"q={d['q']:.3f}: S_T={d['S_T']:.4f} g2={d['g2']:.3f} omega_fit={d['omega_fit']:.3f} omega_SMA={d['omega_SMA']:.3f} c={d['c']:.3f} c_SMA={d['c_SMA']:.3f} npts={d['n_fit_points']}", flush=True)
     print("local omega q1:", [None if x is None else round(x, 2) for x in res["q"][0]["local_omega"]], flush=True)
