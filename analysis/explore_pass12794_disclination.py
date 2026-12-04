@@ -28,3 +28,11 @@ for name, d0 in (("triangular (d0 = 6)", 6), ("square (d0 = 4)", 4), ("honeycomb
     print(name, [(r["degree"], r["effect"]) for r in rows])
 rules = {"triangular": "filter iff degree != 0 mod 3, else nothing", "square": "cage (C_J = 1/120) iff degree odd, else nothing"}
 json.dump(dict(table=out, rules=rules), open(os.path.join(ROOT, "data", "explore_pass12794_disclination.json"), "w"), indent=1)
+# (Pass 12795) winding number around a defect: a path winding n times picks up U^n, so the logical loop amplitude is |A0 + A1 tr(U^{2n})|
+wind = {}
+for name, th in (("90 deg (square, odd degree)", 90), ("60 deg (triangular, degree 5/7)", 60), ("120 deg (triangular, degree 4/8)", 120), ("45 deg (octagonal)", 45)):
+    wind[name] = [dict(n=n, C_J=float(CJ(np.radians(n * th)))) for n in range(1, 7)]
+    print(name, [(w["n"], round(w["C_J"], 4)) for w in wind[name]])
+d = json.load(open(os.path.join(ROOT, "data", "explore_pass12794_disclination.json"))); d["winding"] = wind
+d["winding_rules"] = {"90": "odd windings cage (1/120), even windings free (4.09)", "60/120": "windings n != 0 mod 3 filter, n = 0 mod 3 free"}
+json.dump(d, open(os.path.join(ROOT, "data", "explore_pass12794_disclination.json"), "w"), indent=1)
