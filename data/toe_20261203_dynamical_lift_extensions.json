@@ -1,0 +1,593 @@
+{
+  "gauge": {
+    "native_inverse_cost": "57/10",
+    "native_loop": "30019/7200",
+    "induced_U_coefficient_spin1": "57/10",
+    "bare_g2_times_h": 0.8267811525345439,
+    "quantum_lift": [
+      {
+        "h": 0.1,
+        "loop": 2.6233117235755916,
+        "induced_electric": 2.059138117268911,
+        "low": [
+          -0.0400719325071147,
+          -0.02010158208535804,
+          -0.020095375426998508
+        ]
+      },
+      {
+        "h": 0.05,
+        "loop": 2.529805207489355,
+        "induced_electric": 2.0143158132289987,
+        "low": [
+          -0.010004253583553148,
+          -0.005006275225119521,
+          -0.005006177726273246
+        ]
+      },
+      {
+        "h": 0.025,
+        "loop": 2.5073900021421256,
+        "induced_electric": 2.003550908749066,
+        "low": [
+          -0.00250026179293103,
+          -0.0012503910210840692,
+          -0.0012503894958083024
+        ]
+      },
+      {
+        "h": 0.0125,
+        "loop": 2.501843708487537,
+        "induced_electric": 2.0008859930666074,
+        "low": [
+          -0.0006250162976164691,
+          -0.00031252442025911695,
+          -0.0003125243964196036
+        ]
+      }
+    ],
+    "mixed_pair": [
+      {
+        "v": 1,
+        "w": 2,
+        "target": "3/4",
+        "numerical": 0.7499947501634351
+      },
+      {
+        "v": 2,
+        "w": 3,
+        "target": "1/7",
+        "numerical": 0.14285680126101766
+      },
+      {
+        "v": 2,
+        "w": 7,
+        "target": "3/77",
+        "numerical": 0.038960996193310206
+      },
+      {
+        "v": 2,
+        "w": 8,
+        "target": "1/32",
+        "numerical": 0.031249968475355105
+      },
+      {
+        "v": 3,
+        "w": 1,
+        "target": "2/7",
+        "numerical": 0.285711317068325
+      },
+      {
+        "v": 3,
+        "w": 7,
+        "target": "2/91",
+        "numerical": 0.02197800725975865
+      },
+      {
+        "v": 4,
+        "w": 1,
+        "target": "1/6",
+        "numerical": 0.1666650371651652
+      },
+      {
+        "v": 5,
+        "w": 1,
+        "target": "6/55",
+        "numerical": 0.1090898826348502
+      }
+    ],
+    "mixed_one_endpoint_sum": "1405711/480480",
+    "scope": "one-species four-block Z3 Gauss lift with noncyclic spin1 ladders; full 15-channel second/fourth selected paths only, no full simultaneous model or physical U1"
+  },
+  "bundle": {
+    "wall_slopes": [
+      0,
+      0,
+      0
+    ],
+    "nearby_moduli": [
+      100,
+      200,
+      201,
+      200
+    ],
+    "slopes": [
+      -200,
+      -300,
+      500
+    ],
+    "D_flat_norms": [
+      500,
+      300
+    ],
+    "arrows": {
+      "3_to_1": 24,
+      "1_to_2": 9
+    },
+    "quiver_moduli_dimension": 31,
+    "torus_charge_matrix": [
+      [
+        2,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "residual_center_order": 3,
+    "ext2_L3_L2": 0,
+    "iterated_extension_cohomology": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "fiber_curve_count_per_direction": 48,
+    "numerical_fivebrane_pairs": [
+      10,
+      2,
+      1,
+      7
+    ],
+    "scope": "equivariant iterated extension and local quiver D/F comparator, no proof of full slope stability, full F terms, integral torsion or physical compactification"
+  },
+  "gravity": {
+    "rows": [
+      [
+        {
+          "F": 48,
+          "E": 72,
+          "blocked": 144,
+          "area": 16.103480717543082,
+          "curvature2": 26.905425113207222,
+          "scan": [
+            {
+              "h": 0.1,
+              "coefficient": -26.892173550062484,
+              "target": -26.905425113207226,
+              "error": 1.3251563144738888e-06
+            },
+            {
+              "h": 0.05,
+              "coefficient": -26.904596059789124,
+              "target": -26.905425113207226,
+              "error": 5.181583863123366e-09
+            },
+            {
+              "h": 0.025,
+              "coefficient": -26.905373294118895,
+              "target": -26.905425113207226,
+              "error": 2.0241831378981228e-11
+            }
+          ]
+        },
+        {
+          "F": 288,
+          "E": 432,
+          "blocked": 864,
+          "area": 16.10348071754306,
+          "curvature2": 26.905425113207226,
+          "scan": [
+            {
+              "h": 0.1,
+              "coefficient": -26.89222735016955,
+              "target": -26.905425113207226,
+              "error": 1.3197763037674226e-06
+            },
+            {
+              "h": 0.05,
+              "coefficient": -26.9045994223275,
+              "target": -26.905425113207226,
+              "error": 5.1605679982666235e-09
+            },
+            {
+              "h": 0.025,
+              "coefficient": -26.905373504277662,
+              "target": -26.905425113207226,
+              "error": 2.015973810955661e-11
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "F": 48,
+          "E": 72,
+          "blocked": 144,
+          "area": 13.317633329811262,
+          "curvature2": 28.094220082186595,
+          "scan": [
+            {
+              "h": 0.1,
+              "coefficient": -28.077810418539027,
+              "target": -28.094220082186595,
+              "error": 1.6409663647566804e-06
+            },
+            {
+              "h": 0.05,
+              "coefficient": -28.093193192630565,
+              "target": -28.094220082186595,
+              "error": 6.418059725170344e-09
+            },
+            {
+              "h": 0.025,
+              "coefficient": -28.09415589655852,
+              "target": -28.094220082186595,
+              "error": 2.5072510967012198e-11
+            }
+          ]
+        },
+        {
+          "F": 288,
+          "E": 432,
+          "blocked": 864,
+          "area": 13.31763332981128,
+          "curvature2": 28.09422008218661,
+          "scan": [
+            {
+              "h": 0.1,
+              "coefficient": -28.077835584510673,
+              "target": -28.094220082186613,
+              "error": 1.638449767593815e-06
+            },
+            {
+              "h": 0.05,
+              "coefficient": -28.09319476551394,
+              "target": -28.094220082186613,
+              "error": 6.408229204197353e-09
+            },
+            {
+              "h": 0.025,
+              "coefficient": -28.094155994863776,
+              "target": -28.094220082186613,
+              "error": 2.503411048270887e-11
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "F": 48,
+          "E": 72,
+          "blocked": 144,
+          "area": 12.746631261989997,
+          "curvature2": 28.154812492634633,
+          "scan": [
+            {
+              "h": 0.1,
+              "coefficient": -28.137945472261976,
+              "target": -28.154812492634633,
+              "error": 1.6867020372658692e-06
+            },
+            {
+              "h": 0.05,
+              "coefficient": -28.153756917941173,
+              "target": -28.154812492634633,
+              "error": 6.597341834131427e-09
+            },
+            {
+              "h": 0.025,
+              "coefficient": -28.154746513792297,
+              "target": -28.154812492634633,
+              "error": 2.577298528809663e-11
+            }
+          ]
+        },
+        {
+          "F": 288,
+          "E": 432,
+          "blocked": 864,
+          "area": 12.74663126198997,
+          "curvature2": 28.154812492634647,
+          "scan": [
+            {
+              "h": 0.1,
+              "coefficient": -28.137966591946675,
+              "target": -28.154812492634647,
+              "error": 1.6845900687972697e-06
+            },
+            {
+              "h": 0.05,
+              "coefficient": -28.153758237929267,
+              "target": -28.154812492634647,
+              "error": 6.589091908621976e-09
+            },
+            {
+              "h": 0.025,
+              "coefficient": -28.1547465962916,
+              "target": -28.154812492634647,
+              "error": 2.5740759003128693e-11
+            }
+          ]
+        }
+      ]
+    ],
+    "scope": "conditional auxiliary excitations with prescribed motif couplings, fixed gap; diagonal fourth-order matching only; no emergent coefficient selection or constraints"
+  },
+  "memory": {
+    "single": [
+      {
+        "L": 2,
+        "H": 2,
+        "n": 6,
+        "dimension": 729,
+        "h": 0.02,
+        "width": 0.006650560579454589,
+        "gap": 0.9143496261170221
+      },
+      {
+        "L": 2,
+        "H": 2,
+        "n": 6,
+        "dimension": 729,
+        "h": 0.06,
+        "width": 0.07691066133249926,
+        "gap": 0.7471828200451783
+      },
+      {
+        "L": 2,
+        "H": 2,
+        "n": 6,
+        "dimension": 729,
+        "h": 0.12,
+        "width": 0.373443934129702,
+        "gap": 0.563944829893394
+      },
+      {
+        "L": 3,
+        "H": 2,
+        "n": 9,
+        "dimension": 19683,
+        "h": 0.02,
+        "width": 0.008370648996756887,
+        "gap": 0.9120899499876933
+      },
+      {
+        "L": 3,
+        "H": 2,
+        "n": 9,
+        "dimension": 19683,
+        "h": 0.06,
+        "width": 0.10371078477654015,
+        "gap": 0.715226768237907
+      },
+      {
+        "L": 3,
+        "H": 2,
+        "n": 9,
+        "dimension": 19683,
+        "h": 0.12,
+        "width": 0.53890527110778,
+        "gap": 0.5475785278597582
+      }
+    ],
+    "two_copy": [
+      {
+        "eta": 0,
+        "width": 0.5397159898946031,
+        "gap": 1.4937881775940758
+      },
+      {
+        "eta": 0.01,
+        "width": 0.554693035872666,
+        "gap": 1.4839947480376867
+      },
+      {
+        "eta": 0.03,
+        "width": 0.584623807408846,
+        "gap": 1.4566839079786067
+      }
+    ],
+    "two_copy_dimension": 729,
+    "scope": "full perturbed CSS cylinders, two-copy shortest radial distance1 comparator; not microscopic exceptional lattice or size scaling theorem"
+  },
+  "photon": {
+    "states": 85,
+    "ground": -4.490145070547556,
+    "spectral_gap": 2.0010384537626873,
+    "lowest_visible_pole": 2.0010384537626873,
+    "S": 1.3058299959431137,
+    "lags": [
+      0,
+      4,
+      12,
+      24
+    ],
+    "dt": 0.025,
+    "exact": [
+      1.3058299959431137,
+      1.0629668580965943,
+      0.7046061059708588,
+      0.380455220888478
+    ],
+    "mc_mean": [
+      1.2986527876420455,
+      1.0626070889559658,
+      0.7120999422940341,
+      0.3962102716619318
+    ],
+    "mc_seed_se": [
+      0.02388640612062902,
+      0.025439683992981722,
+      0.024298602376015763,
+      0.02005228460670191
+    ],
+    "runs": [
+      [
+        1.2692316228693181,
+        1.0391668146306818,
+        0.6872758345170454,
+        0.3937433416193182
+      ],
+      [
+        1.3625954367897728,
+        1.1293257279829545,
+        0.766845703125,
+        0.4342329545454545
+      ],
+      [
+        1.3068536931818182,
+        1.0712069424715909,
+        0.7360240589488637,
+        0.4154541015625
+      ],
+      [
+        1.2559303977272727,
+        1.0107288707386364,
+        0.6582541725852272,
+        0.34141068892045456
+      ]
+    ],
+    "weighted_RK_gap": 0.3776403464427391,
+    "squared_RK_uniform_residual": 0.9359349470980876,
+    "scope": "full 2D L2 fixed winding and spin2, discrete projector calibration with finite population/time and ED reference shift; not 3D Maxwell"
+  },
+  "extras": {
+    "stability": {
+      "normalized_slopes": [
+        "-2/25",
+        "-3/25",
+        "1/5"
+      ],
+      "effective_divisor_gap": 1,
+      "rank1_survivor": "L2",
+      "rank2_survivor": "L3*",
+      "fiber_even_monomials": 14,
+      "fiber_odd_monomials": 13,
+      "odd_base_locus": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "cover_H2": "Z^4",
+      "quotient_H2": "Z^4",
+      "cover_curve_remainder": [
+        20,
+        4,
+        2,
+        14
+      ],
+      "quotient_curve_pairs": [
+        10,
+        2,
+        1,
+        7
+      ],
+      "scope": "generic smooth invariant cover; stable nonzero iterated extension, integral topological Bianchi class with effective fivebrane curves; no full sourced heterotic solution"
+    },
+    "two_copy_certified": {
+      "dimension": 531441,
+      "uncoupled_gap": 0.9076990655375633,
+      "leakage_norm": 1.7612350394614598,
+      "scan": [
+        {
+          "eta": 0.005,
+          "projected_width": 0.01330680149296973,
+          "individual_energy_error_bound": 8.937283061106755e-05,
+          "width_lower": 0.013217428662358663,
+          "width_upper": 0.013396174323580796,
+          "gap_lower": 0.8676990655375633,
+          "connected_logical_norm": 1.8762513006412596e-07
+        },
+        {
+          "eta": 0.01,
+          "projected_width": 0.013312482192667731,
+          "individual_energy_error_bound": 0.00037476771369944657,
+          "width_lower": 0.012937714478968285,
+          "width_upper": 0.013687249906367178,
+          "gap_lower": 0.8276990655375633,
+          "connected_logical_norm": 3.752502601282519e-07
+        },
+        {
+          "eta": 0.03,
+          "projected_width": 0.013335208636173724,
+          "individual_energy_error_bound": 0.004181156035550975,
+          "width_lower": 0.009154052600622749,
+          "width_upper": 0.0175163646717247,
+          "gap_lower": 0.6676990655375633,
+          "connected_logical_norm": 1.1257507803847557e-06
+        }
+      ]
+    },
+    "coulomb_fit": {
+      "zero_intercept": {
+        "coefficients": [
+          12.3117004300679
+        ],
+        "chi2": 2.5591192778077207
+      },
+      "free_intercept": {
+        "coefficients": [
+          23.779032172875464,
+          -2.3143582372581055
+        ],
+        "chi2": 0.09882514982403592
+      },
+      "fixed_dynamic_U_with_contact": {
+        "coefficients": [
+          0.5230518926652562
+        ],
+        "chi2": 3.8284295840246
+      },
+      "scope": "rounded parallel data, diagonal errors only; shared baseline covariance unavailable, offset sensitivity not a resolution"
+    }
+  }
+}
