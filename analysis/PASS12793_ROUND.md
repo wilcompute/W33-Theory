@@ -87,3 +87,5 @@ S = 1, U = 0, V/J = 0.9, local guide Kg = 0 (exact at the RK point itself). At q
 
 ## 5. Status of the alpha programme
 Emergent photons from small-spin links are strongly coupled: alpha ~ 1/7 (S = 1), 1/12 (S = 2), 1/22 (S = 4), and spin-1/2 ice ~1/12. The coupling falls roughly as 1/S toward a bare value set by U/J. A QED-like alpha needs many electric states per link (or fine-tuning near the RK point, where alpha -> 0 at the cost of a slow photon).
+
+> **Addendum (Pass 12794).** The RK drop is confirmed. At L = 8, V/J = 0.9, the local uniform guide is energy-optimal (E0 -0.2550 against -0.2503 and -0.1842 for the Jastrow guides), and it gives g^2 = 0.74, 0.91, 1.13, 1.19, consistent with L = 10.

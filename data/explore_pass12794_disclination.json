@@ -1,0 +1,161 @@
+{
+ "table": {
+  "triangular (d0 = 6)": [
+   {
+    "degree": 3,
+    "frank_deg": 180.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   },
+   {
+    "degree": 4,
+    "frank_deg": 120.0,
+    "trU2": -8.881784197001252e-16,
+    "C_J": 1.0291666666666657,
+    "effect": "filter"
+   },
+   {
+    "degree": 5,
+    "frank_deg": 60.0,
+    "trU2": 4.440892098500626e-16,
+    "C_J": 1.029166666666667,
+    "effect": "filter"
+   },
+   {
+    "degree": 6,
+    "frank_deg": 0.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   },
+   {
+    "degree": 7,
+    "frank_deg": -60.0,
+    "trU2": 4.440892098500626e-16,
+    "C_J": 1.029166666666667,
+    "effect": "filter"
+   },
+   {
+    "degree": 8,
+    "frank_deg": -120.0,
+    "trU2": -8.881784197001252e-16,
+    "C_J": 1.0291666666666657,
+    "effect": "filter"
+   },
+   {
+    "degree": 9,
+    "frank_deg": -180.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   }
+  ],
+  "square (d0 = 4)": [
+   {
+    "degree": 3,
+    "frank_deg": 90.0,
+    "trU2": -1.0,
+    "C_J": 0.008333333333333304,
+    "effect": "cage"
+   },
+   {
+    "degree": 4,
+    "frank_deg": 0.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   },
+   {
+    "degree": 5,
+    "frank_deg": -90.0,
+    "trU2": -1.0,
+    "C_J": 0.008333333333333304,
+    "effect": "cage"
+   },
+   {
+    "degree": 6,
+    "frank_deg": -180.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   },
+   {
+    "degree": 7,
+    "frank_deg": -270.0,
+    "trU2": -1.0,
+    "C_J": 0.008333333333333304,
+    "effect": "cage"
+   },
+   {
+    "degree": 8,
+    "frank_deg": -360.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   },
+   {
+    "degree": 9,
+    "frank_deg": -450.0,
+    "trU2": -1.0,
+    "C_J": 0.008333333333333304,
+    "effect": "cage"
+   }
+  ],
+  "honeycomb faces (6-rings, d0 = 6)": [
+   {
+    "degree": 3,
+    "frank_deg": 180.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   },
+   {
+    "degree": 4,
+    "frank_deg": 120.0,
+    "trU2": -8.881784197001252e-16,
+    "C_J": 1.0291666666666657,
+    "effect": "filter"
+   },
+   {
+    "degree": 5,
+    "frank_deg": 60.0,
+    "trU2": 4.440892098500626e-16,
+    "C_J": 1.029166666666667,
+    "effect": "filter"
+   },
+   {
+    "degree": 6,
+    "frank_deg": 0.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   },
+   {
+    "degree": 7,
+    "frank_deg": -60.0,
+    "trU2": 4.440892098500626e-16,
+    "C_J": 1.029166666666667,
+    "effect": "filter"
+   },
+   {
+    "degree": 8,
+    "frank_deg": -120.0,
+    "trU2": -8.881784197001252e-16,
+    "C_J": 1.0291666666666657,
+    "effect": "filter"
+   },
+   {
+    "degree": 9,
+    "frank_deg": -180.0,
+    "trU2": 3.0,
+    "C_J": 4.091666666666667,
+    "effect": "none"
+   }
+  ]
+ },
+ "rules": {
+  "triangular": "filter iff degree != 0 mod 3, else nothing",
+  "square": "cage (C_J = 1/120) iff degree odd, else nothing"
+ }
+}
