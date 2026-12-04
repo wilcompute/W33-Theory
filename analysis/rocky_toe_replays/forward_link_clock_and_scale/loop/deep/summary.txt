@@ -1,0 +1,45 @@
+files ['L6_s38123.txt', 'L6_s41413.txt', 'L6_s44371.txt', 'L6_s45703.txt'] centering [-0.44 -0.46 -0.39]
+qtime 0.9 spectrum of Gram -0.000148711235 -2.00222011e-05 5.7302498e-05 0.0002955816 0.240052426
+contrast diag and SE 0.000106373393 1.38657791e-06 0.00020245126 5.92214555e-05 3.88697632e-05 8.89097243e-05
+E–contrast and SE 6.11601756e-05 -0.000756712335 -0.000401324548 7.66087591e-05 0.000144257634 0.000118801232
+qtime 1.35 spectrum of Gram -0.000204461123 -6.68644013e-07 0.000103757873 0.000423810545 0.127044687
+contrast diag and SE 9.80319178e-06 -1.04779421e-05 -1.73080662e-06 4.37884254e-05 4.12494637e-05 9.28500391e-05
+E–contrast and SE 6.82700402e-05 -0.000390194682 -0.00018185356 6.69391124e-05 7.64873904e-05 0.000100000696
+qtime 1.8 spectrum of Gram -8.89971937e-05 5.23904696e-06 1.94597448e-05 0.000480496907 0.0671488319
+contrast diag and SE -4.25589112e-05 2.01793874e-05 -6.54635752e-07 4.43758547e-05 3.7949439e-05 7.69513644e-05
+E–contrast and SE 4.94136971e-05 -0.000198795763 -2.85991985e-05 9.20694029e-05 8.54422224e-05 8.11077285e-05
+qtime 2.25 spectrum of Gram -0.000737288608 -5.31476771e-05 -2.4527927e-05 0.000252575419 0.0352893561
+contrast diag and SE -5.28665752e-05 -2.86815197e-05 1.20219262e-05 4.92477243e-05 4.10796257e-05 0.000107731744
+E–contrast and SE 6.73226974e-06 -0.000101250888 -0.000138609816 0.000123170074 0.000113589151 0.000138229419
+local E effective speed 0 1.4177927488073763
+ dimension 2 undefined (indefinite denominator)
+ dimension 3 undefined (indefinite denominator)
+ dimension 5 undefined (indefinite denominator)
+local E effective speed 1 1.4020713357228047
+ dimension 2 speed -0.6495627767998328
+ dimension 3 undefined (indefinite denominator)
+ dimension 5 undefined (indefinite denominator)
+local E effective speed 2 1.415668375461636
+ dimension 2 speed 1.399897694028231
+ dimension 3 undefined (indefinite denominator)
+ dimension 5 undefined (indefinite denominator)
+band audit near first-lag lower -1.2069517649677676e-05
+ scalar positivity bound unavailable (no positive first-lag floor)
+ grid min/max with witness (fraction, G0, speed probabilities) [(0.0, np.float64(4.7195129810285206e-05), [(0.025, 1.0)]), (1.0, np.float64(0.00013003763409896033), [(1.15, 1.0)])]
+band audit far first-lag lower -7.635294849721824e-05
+ scalar positivity bound unavailable (no positive first-lag floor)
+ grid min/max with witness (fraction, G0, speed probabilities) [(0.0, np.float64(5.531340801169922e-05), [(0.025, 1.0)]), (1.0, np.float64(7.912610432072822e-05), [(1.15, 1.0)])]
+band audit normal-gradient first-lag lower 2.463181141523443e-05
+ scalar positivity bound from next lag (conditional 2-SE) 1
+ grid min/max with witness (fraction, G0, speed probabilities) [(0.0, np.float64(2.463181141523443e-05), [(0.025, 1.0)]), (1.0, np.float64(2.463181141523443e-05), [(1.15, 1.0)])]
+heldout E subtraction coefficients 0.0014 -0.009 -0.0028
+qtime 0.9 heldout G_E residuals -5.05565528e-05 -3.85333666e-05 -0.000177891092 SE 7.66111157e-05 0.000144916776 0.00011780343
+qtime 0.9 heldout autocorr residuals 0.000106358548 -5.7706334e-06 0.000200829456 SE 5.90654643e-05 3.85453867e-05 8.89323756e-05
+qtime 1.35 heldout G_E residuals 9.24512063e-06 -1.074877e-05 -6.38037208e-05 SE 6.7012071e-05 8.28642595e-05 9.83971114e-05
+qtime 1.35 heldout autocorr residuals 9.69467055e-06 -1.40864332e-05 -2.41864701e-06 SE 4.37990806e-05 4.13522559e-05 9.27349123e-05
+qtime 1.8 heldout G_E residuals 1.80067969e-05 3.10573804e-06 3.42146018e-05 SE 9.14775722e-05 8.83783835e-05 8.0519519e-05
+qtime 1.8 heldout autocorr residuals -4.26532999e-05 1.84181772e-05 -6.38912623e-07 SE 4.44279687e-05 3.74346023e-05 7.72529506e-05
+qtime 2.25 heldout G_E residuals -9.87726397e-06 5.52468613e-06 -0.000105390749 SE 0.000123217412 0.000117205646 0.000136686346
+qtime 2.25 heldout autocorr residuals -5.28621722e-05 -2.95430555e-05 1.13387246e-05 SE 4.92550859e-05 4.13584021e-05 0.000107694454
+E-B endpoint sequence 0.113163134 0.0595871524 0.0313585503 0.0170093627
+EE secant sequence and SE 0.0836377919 0.043838126 0.0234878833 0.00144652308 0.00100510411 0.00089720461

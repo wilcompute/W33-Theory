@@ -1,0 +1,85 @@
+m=4 simplices=2048 free_vertices=77 nnz=1297 support=(np.float64(0.25), np.float64(0.5), np.float64(0.5), np.float64(1.0)) graph_d=0
+ geodesic_lb=0 asymptotic_lb=0.058412132 port_norms=(435.91358,636.0908) rho_fixed=3603.5251 rho_unit=226.15782 fixed_laplace=+1.33176251e-07
+ t=0.005 fixed=+2.54097150e-04 unit=+2.58130740e-04 logtail_fixed=-5.29832 logtail_unit=-5.29832
+ t=0.010 fixed=+4.82745547e-04 unit=+5.14637141e-04 logtail_fixed=-4.60517 logtail_unit=-4.60517
+ t=0.020 fixed=+7.72976495e-04 unit=+1.01632465e-03 logtail_fixed=-3.91202 logtail_unit=-3.91202
+ t=0.030 fixed=+7.34042956e-04 unit=+1.49235251e-03 logtail_fixed=-3.50656 logtail_unit=-3.50656
+ t=0.040 fixed=+3.26482109e-04 unit=+1.93048594e-03 logtail_fixed=-3.21888 logtail_unit=-3.21888
+ t=0.100 fixed=-1.49355022e-03 unit=+3.19273903e-03 logtail_fixed=-2.30259 logtail_unit=-2.30259
+ t=0.200 fixed=-2.54373194e-03 unit=-1.51933084e-03 logtail_fixed=-1.60944 logtail_unit=-1.60944
+ t=0.300 fixed=+4.08625126e-03 unit=-8.60497996e-03 logtail_fixed=-1.20397 logtail_unit=-1.20397
+ t=0.500 fixed=+9.74437259e-04 unit=+7.58271631e-03 logtail_fixed=-0.69315 logtail_unit=-0.69315
+ t=0.700 fixed=-2.64290485e-03 unit=+8.04385045e-03 logtail_fixed=-0.35667 logtail_unit=-0.35667
+ t=1.000 fixed=-4.74551430e-04 unit=-8.97388196e-03 logtail_fixed=0.00000 logtail_unit=0.00000
+ t=1.350 fixed=-3.50383088e-03 unit=-3.43177088e-04 logtail_fixed=0.30010 logtail_unit=0.30010
+ t=1.700 fixed=-2.28545742e-03 unit=+2.38552425e-03 logtail_fixed=0.53063 logtail_unit=0.53063
+ t=2.000 fixed=-2.01719078e-03 unit=+3.38974552e-03 logtail_fixed=0.69315 logtail_unit=0.69315
+ t=2.400 fixed=+1.69837598e-03 unit=-2.55100483e-03 logtail_fixed=0.87547 logtail_unit=0.87547
+m=6 simplices=10368 free_vertices=371 nnz=8211 support=(np.float64(0.16666666666666666), np.float64(0.3333333333333333), np.float64(0.5), np.float64(1.0)) graph_d=1
+ geodesic_lb=0.030422986 asymptotic_lb=0.058412132 port_norms=(2278.8545,447.13472) rho_fixed=8106.6815 rho_unit=226.15782 fixed_laplace=-1.23741207e-07
+ t=0.005 fixed=+1.74346140e-06 unit=+4.90180772e-08 logtail_fixed=-6.98654 logtail_unit=-10.55351
+ t=0.010 fixed=+1.34330860e-05 unit=+3.91736578e-07 logtail_fixed=-4.94385 logtail_unit=-8.47513
+ t=0.020 fixed=+9.19990599e-05 unit=+3.12085814e-06 logtail_fixed=-3.91202 logtail_unit=-6.39992
+ t=0.030 fixed=+2.34656668e-04 unit=+1.04598498e-05 logtail_fixed=-3.50656 logtail_unit=-5.19052
+ t=0.040 fixed=+3.53260530e-04 unit=+2.45526641e-05 logtail_fixed=-3.21888 logtail_unit=-4.33719
+ t=0.100 fixed=-1.17963806e-03 unit=+3.40316616e-04 logtail_fixed=-2.30259 logtail_unit=-2.30259
+ t=0.200 fixed=-2.33875051e-03 unit=+1.69128690e-03 logtail_fixed=-1.60944 logtail_unit=-1.60944
+ t=0.300 fixed=-5.43956284e-04 unit=+1.85916839e-03 logtail_fixed=-1.20397 logtail_unit=-1.20397
+ t=0.500 fixed=-1.86433470e-04 unit=-6.85125107e-03 logtail_fixed=-0.69315 logtail_unit=-0.69315
+ t=0.700 fixed=-9.76317539e-04 unit=+1.31188175e-03 logtail_fixed=-0.35667 logtail_unit=-0.35667
+ t=1.000 fixed=-5.28661144e-04 unit=+2.60384759e-03 logtail_fixed=0.00000 logtail_unit=0.00000
+ t=1.350 fixed=+7.84414553e-04 unit=+3.04376273e-04 logtail_fixed=0.30010 logtail_unit=0.30010
+ t=1.700 fixed=+3.06646892e-04 unit=-1.62319496e-03 logtail_fixed=0.53063 logtail_unit=0.53063
+ t=2.000 fixed=+6.41414361e-04 unit=+4.08787294e-06 logtail_fixed=0.69315 logtail_unit=0.69315
+ t=2.400 fixed=+6.39261067e-04 unit=+2.15485157e-03 logtail_fixed=0.87547 logtail_unit=0.87547
+m=8 simplices=32768 free_vertices=1177 nnz=29205 support=(np.float64(0.125), np.float64(0.375), np.float64(0.5), np.float64(1.0)) graph_d=1
+ geodesic_lb=0.022817239 asymptotic_lb=0.058412132 port_norms=(2003.6669,897.05096) rho_fixed=14411.1 rho_unit=226.15782 fixed_laplace=+4.01714492e-08
+ t=0.005 fixed=+2.87902335e-08 unit=+3.88075121e-10 logtail_fixed=-6.42090 logtail_unit=-10.55351
+ t=0.010 fixed=+3.22299169e-07 unit=+3.12836757e-09 logtail_fixed=-4.60517 logtail_unit=-8.47513
+ t=0.020 fixed=+5.02681135e-06 unit=+2.57853831e-08 logtail_fixed=-3.91202 logtail_unit=-6.39992
+ t=0.030 fixed=+2.56740656e-05 unit=+9.12669028e-08 logtail_fixed=-3.50656 logtail_unit=-5.19052
+ t=0.040 fixed=+7.09224173e-05 unit=+2.30287031e-07 logtail_fixed=-3.21888 logtail_unit=-4.33719
+ t=0.100 fixed=-5.54553140e-04 unit=+6.04240122e-06 logtail_fixed=-2.30259 logtail_unit=-2.30259
+ t=0.200 fixed=-8.74554674e-04 unit=+9.96357366e-05 logtail_fixed=-1.60944 logtail_unit=-1.60944
+ t=0.300 fixed=-3.96015201e-04 unit=+4.57191250e-04 logtail_fixed=-1.20397 logtail_unit=-1.20397
+ t=0.500 fixed=-4.85180919e-05 unit=+9.33973864e-04 logtail_fixed=-0.69315 logtail_unit=-0.69315
+ t=0.700 fixed=+5.10022524e-04 unit=-2.84466648e-03 logtail_fixed=-0.35667 logtail_unit=-0.35667
+ t=1.000 fixed=+7.20906510e-05 unit=+1.79884813e-03 logtail_fixed=0.00000 logtail_unit=0.00000
+ t=1.350 fixed=-7.08543167e-06 unit=-2.79873888e-04 logtail_fixed=0.30010 logtail_unit=0.30010
+ t=1.700 fixed=+1.37853554e-04 unit=-1.29874490e-03 logtail_fixed=0.53063 logtail_unit=0.53063
+ t=2.000 fixed=+9.54643375e-06 unit=+4.57426256e-03 logtail_fixed=0.69315 logtail_unit=0.69315
+ t=2.400 fixed=-2.35739412e-04 unit=-3.12467917e-03 logtail_fixed=0.87547 logtail_unit=0.87547
+m=12 simplices=165888 free_vertices=6117 nnz=166937 support=(np.float64(0.08333333333333333), np.float64(0.3333333333333333), np.float64(0.5833333333333334), np.float64(0.9166666666666666)) graph_d=3
+ geodesic_lb=0.045634478 asymptotic_lb=0.058412132 port_norms=(4348.9913,896.44954) rho_fixed=32423.726 rho_unit=226.15782 fixed_laplace=+1.32258674e-08
+ t=0.005 fixed=+5.06629627e-11 unit=+1.71964475e-17 logtail_fixed=-14.17275 logtail_unit=-29.04101
+ t=0.010 fixed=+6.22562155e-09 unit=+2.20051643e-15 logtail_fixed=-9.40554 logtail_unit=-24.18957
+ t=0.020 fixed=+6.74777353e-07 unit=+2.81344325e-13 logtail_fixed=-4.89666 logtail_unit=-19.33990
+ t=0.030 fixed=+8.63091419e-06 unit=+4.79787987e-12 logtail_fixed=-3.50656 logtail_unit=-16.50557
+ t=0.040 fixed=+4.17757986e-05 unit=+3.58477089e-11 logtail_fixed=-3.21888 logtail_unit=-14.49729
+ t=0.100 fixed=-4.65831801e-04 unit=+2.11879137e-08 logtail_fixed=-2.30259 logtail_unit=-8.14942
+ t=0.200 fixed=-6.08774485e-04 unit=+2.41426593e-06 logtail_fixed=-1.60944 logtail_unit=-3.53577
+ t=0.300 fixed=+7.24628808e-04 unit=+3.37833782e-05 logtail_fixed=-1.20397 logtail_unit=-1.20397
+ t=0.500 fixed=+2.62056057e-04 unit=+5.99267684e-04 logtail_fixed=-0.69315 logtail_unit=-0.69315
+ t=0.700 fixed=-7.13009179e-05 unit=+1.61722238e-03 logtail_fixed=-0.35667 logtail_unit=-0.35667
+ t=1.000 fixed=-1.53553359e-04 unit=-4.41326346e-03 logtail_fixed=0.00000 logtail_unit=0.00000
+ t=1.350 fixed=-1.28805201e-04 unit=+3.76866673e-03 logtail_fixed=0.30010 logtail_unit=0.30010
+ t=1.700 fixed=+8.92943522e-05 unit=-1.08506968e-03 logtail_fixed=0.53063 logtail_unit=0.53063
+ t=2.000 fixed=+1.09441953e-04 unit=-1.42781612e-03 logtail_fixed=0.69315 logtail_unit=0.69315
+ t=2.400 fixed=-1.55760924e-04 unit=-8.52479697e-03 logtail_fixed=0.87547 logtail_unit=0.87547
+m=16 simplices=524288 free_vertices=19761 nnz=561181 support=(np.float64(0.0625), np.float64(0.3125), np.float64(0.5625), np.float64(0.9375)) graph_d=4
+ geodesic_lb=0.045634478 asymptotic_lb=0.058412132 port_norms=(5023.8309,1103.6351) rho_fixed=57641.402 rho_unit=226.15782 fixed_laplace=+2.99359224e-09
+ t=0.005 fixed=+2.54305225e-14 unit=+5.49076405e-24 logtail_fixed=-17.36389 logtail_unit=-39.48764
+ t=0.010 fixed=+1.56625067e-11 unit=+2.81390108e-21 logtail_fixed=-11.24461 logtail_unit=-33.24978
+ t=0.020 fixed=+1.20227483e-08 unit=+1.44609739e-18 logtail_fixed=-5.49203 logtail_unit=-27.01331
+ t=0.030 fixed=+5.73536717e-07 unit=+5.59367395e-17 logtail_fixed=-3.50656 logtail_unit=-23.36722
+ t=0.040 fixed=+7.33086871e-06 unit=+7.51371461e-16 logtail_fixed=-3.21888 logtail_unit=-20.78241
+ t=0.100 fixed=-4.02051789e-04 unit=+3.15094665e-12 logtail_fixed=-2.30259 logtail_unit=-12.58787
+ t=0.200 fixed=-7.01760902e-04 unit=+2.07654404e-09 logtail_fixed=-1.60944 logtail_unit=-6.53710
+ t=0.300 fixed=-1.63890320e-04 unit=+1.02658069e-07 logtail_fixed=-1.20397 logtail_unit=-3.20576
+ t=0.500 fixed=-3.10198531e-05 unit=+1.32284820e-05 logtail_fixed=-0.69315 logtail_unit=-0.69315
+ t=0.700 fixed=+4.18338460e-06 unit=+2.35513763e-04 logtail_fixed=-0.35667 logtail_unit=-0.35667
+ t=1.000 fixed=-7.16408805e-05 unit=+1.76697376e-03 logtail_fixed=0.00000 logtail_unit=0.00000
+ t=1.350 fixed=+7.11021733e-05 unit=-4.06255303e-03 logtail_fixed=0.30010 logtail_unit=0.30010
+ t=1.700 fixed=+2.23277508e-05 unit=+2.23751539e-04 logtail_fixed=0.53063 logtail_unit=0.53063
+ t=2.000 fixed=+1.49582605e-05 unit=+8.48207816e-03 logtail_fixed=0.69315 logtail_unit=0.69315
+ t=2.400 fixed=-2.07239367e-05 unit=-6.71952125e-03 logtail_fixed=0.87547 logtail_unit=0.87547

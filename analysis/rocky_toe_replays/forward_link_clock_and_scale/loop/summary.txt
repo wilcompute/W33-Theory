@@ -1,0 +1,36 @@
+files ['L6_s24123.txt', 'L6_s27493.txt', 'L6_s29171.txt', 'L6_s31679.txt'] centering [-0.44 -0.46 -0.39]
+qtime 0.9 spectrum of Gram -7.03235499e-05 5.10323264e-05 0.00013267404 0.000277451886 0.239700874
+contrast diag and SE 0.00012282062 0.000116272869 5.18778304e-05 5.72773347e-05 3.27349161e-05 5.77856929e-05
+E–contrast and SE 0.000115089009 -0.000741934886 -0.000230300667 9.59803185e-05 8.98904802e-05 0.000153173908
+qtime 1.35 spectrum of Gram -8.05383036e-05 -2.40080445e-05 -1.86547408e-05 0.000523664734 0.128359347
+contrast diag and SE -4.51665717e-05 -1.62052843e-05 -4.61376252e-05 2.93636929e-05 4.35506972e-05 8.17097437e-05
+E–contrast and SE 1.41339871e-05 -0.00047498271 -0.000139386296 0.000119877718 7.83195723e-05 0.000111400798
+qtime 1.8 spectrum of Gram -5.98222502e-05 -1.0107475e-05 6.52145946e-05 0.00120743276 0.0686783248
+contrast diag and SE -5.10989181e-05 2.83796674e-05 5.20356191e-05 4.26822193e-05 4.28177845e-05 7.39740231e-05
+E–contrast and SE 3.48117905e-05 -0.000209571884 -0.000138943797 0.000154521228 7.87439192e-05 0.000120745204
+qtime 2.25 spectrum of Gram -0.000224917238 -5.19483315e-05 -6.76429974e-07 0.0010193089 0.0369065719
+contrast diag and SE -4.76833681e-05 -1.46081606e-05 -0.000179866066 3.94410163e-05 4.73158428e-05 8.61521278e-05
+E–contrast and SE -1.60012471e-05 -4.87725724e-05 -0.000159658784 0.000135647174 0.000130454648 0.000179447708
+local E effective speed 0 1.3814279440800834
+ dimension 2 speed -3.4857500398439396
+ dimension 3 speed -4.552318795001168
+ dimension 5 undefined (indefinite denominator)
+local E effective speed 1 1.3675035307310057
+ dimension 2 speed -1.8483284782939249
+ dimension 3 undefined (indefinite denominator)
+ dimension 5 undefined (indefinite denominator)
+local E effective speed 2 1.3135307665236202
+ dimension 2 speed 0.38974971367822414
+ dimension 3 undefined (indefinite denominator)
+ dimension 5 undefined (indefinite denominator)
+band audit near first-lag lower 8.2659509067699e-06
+ scalar positivity bound from next lag (conditional 2-SE) 1
+ grid min/max with witness (fraction, G0, speed probabilities) [(0.0, np.float64(8.2659509067699e-06), [(0.025, 1.0)]), (1.0, np.float64(8.2659509067699e-06), [(1.15, 1.0)])]
+band audit far first-lag lower 5.0803037229174924e-05
+ scalar positivity bound from next lag (conditional 2-SE) 1
+ grid min/max with witness (fraction, G0, speed probabilities) [(0.0, np.float64(5.0803037229174924e-05), [(0.025, 1.0)]), (1.0, np.float64(5.0803037229174924e-05), [(1.15, 1.0)])]
+band audit normal-gradient first-lag lower -6.36935553714054e-05
+ scalar positivity bound unavailable (no positive first-lag floor)
+ grid min/max with witness (fraction, G0, speed probabilities) [None, None]
+E-B endpoint sequence 0.113664845 0.0605928396 0.031870014 0.0170128596
+EE secant sequence and SE 0.0844350243 0.0450161323 0.0236250251 0.000697761516 0.000813071535 0.000717200229
