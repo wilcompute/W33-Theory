@@ -98,8 +98,42 @@ meeting U in dimension three.
 
 Therefore there are no exterior sites. A logical cycle supported in
 these two balls is excluded by the packet's erasure theorem. Polarity
-gives the other sector. The resulting global certified range is
-[45, 512] using that theorem, or [41, 512] from this directory alone.
+gives the other sector. This gives [45, 512] using that theorem before the refinement below,
+or [41, 512] independently of that theorem.
+
+### Rank-eight refinement: lower endpoint 46
+
+For δ≤14, the same expectation is at most 24·23/44 < 13, so e≤12.
+The previous argument handles e≤10. If e is 11 or 12, each exterior W
+must meet both centers in dimension two: if one center contributes no
+contaminated row, at most 3+11<15 rows are covered. Each exterior needs
+at least nine distinct neighboring exterior sites because the centers
+cover at most six checks.
+
+Suppose some exterior A,B were not neighbors. Their exterior common
+neighbor count t would satisfy t≥20−e by inclusion-exclusion. Nonzero t
+forces dim(A∩B)=2. The nine ambient common neighbors form a 3×3 rook
+graph: they are specified by one hyperplane from each A and B through
+A∩B, and adjacency means the choices agree in one coordinate. Thus
+any of the t common sites has at most four neighbors among the other
+common sites, two more at A and B, and e−2−t elsewhere. Its degree
+would be at most e+4−t≤8, contradicting the minimum of nine.
+
+The exteriors therefore form a clique in a 5-space M (a star shares
+only one exterior row per site). The two centers must each intersect
+M in dimension three, since dimension two allows only seven exterior
+sites. Up to GL(5,2), the two resulting 3-spaces A and B meet in
+dimension d=1,2,3. Exterior hyperplanes of M are exactly the candidates
+whose normals restrict nontrivially to each of A and B. A lower check
+in M is uncontaminated iff its two-dimensional annihilator restricts
+injectively to each. In those rows the outside support alone must
+cancel, since no check sees either ball. The finite certificate
+`python exterior_search.py` gives candidate count and exact rank
+(25,24), (26,25), (28,27) for d=1,2,3. Each uncontaminated row meets
+three candidate hyperplanes, so the all-ones vector spans the sole
+kernel. A nonzero exterior support would have to use all candidates,
+contrary to e≤12. This sharpens the global bracket to [46,512] using
+the packet's two-ball theorem. No claim of exact global optimum.
 
 ## Suspension control: 480 sites with no internal conjugate pair
 
