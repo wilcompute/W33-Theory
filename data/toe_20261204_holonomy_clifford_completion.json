@@ -1,0 +1,182 @@
+{
+  "symplectic_group_order": 51840,
+  "projective_Clifford_order": 4199040,
+  "maximum_generator_word_length": 13,
+  "word_length_histogram": {
+    "0": 1,
+    "1": 4,
+    "2": 15,
+    "3": 54,
+    "4": 182,
+    "5": 561,
+    "6": 1496,
+    "7": 3252,
+    "8": 6220,
+    "9": 10654,
+    "10": 14529,
+    "11": 11787,
+    "12": 2995,
+    "13": 90
+  },
+  "generators": [
+    [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  ],
+  "logical_reservoir_swaps": [
+    [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  ],
+  "scope": "Sp4(3) from GL2 logical permutation/SUM and one supplied reservoir Fourier and phase gate; logical Pauli translations additionally required for Clifford. Not intrinsic geometry-only Clifford or non-Clifford."
+}

@@ -1,0 +1,281 @@
+{
+  "partition_count": 15,
+  "partitions": [
+    {
+      "lengths": [
+        42
+      ],
+      "count": 4480
+    },
+    {
+      "lengths": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "count": 16
+    },
+    {
+      "lengths": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "count": 224
+    },
+    {
+      "lengths": [
+        6,
+        6,
+        30
+      ],
+      "count": 2352
+    },
+    {
+      "lengths": [
+        6,
+        14,
+        22
+      ],
+      "count": 2688
+    },
+    {
+      "lengths": [
+        6,
+        12,
+        24
+      ],
+      "count": 336
+    },
+    {
+      "lengths": [
+        14,
+        14,
+        14
+      ],
+      "count": 688
+    },
+    {
+      "lengths": [
+        6,
+        6,
+        6,
+        10,
+        14
+      ],
+      "count": 672
+    },
+    {
+      "lengths": [
+        6,
+        18,
+        18
+      ],
+      "count": 784
+    },
+    {
+      "lengths": [
+        6,
+        10,
+        26
+      ],
+      "count": 1680
+    },
+    {
+      "lengths": [
+        6,
+        8,
+        28
+      ],
+      "count": 1008
+    },
+    {
+      "lengths": [
+        6,
+        8,
+        8,
+        8,
+        12
+      ],
+      "count": 112
+    },
+    {
+      "lengths": [
+        8,
+        16,
+        18
+      ],
+      "count": 672
+    },
+    {
+      "lengths": [
+        8,
+        8,
+        26
+      ],
+      "count": 336
+    },
+    {
+      "lengths": [
+        10,
+        16,
+        16
+      ],
+      "count": 336
+    }
+  ],
+  "trace2": 84,
+  "trace4": 252,
+  "trace6": "840+12*N6",
+  "induced_hex_coefficient": -0.375,
+  "flux_penalty_coefficient": 0.5625,
+  "results": [
+    {
+      "h": 0.01,
+      "geometry_gap": 1.1262102361797588e-12,
+      "ratio_gap_h6": 1.1262102361797586,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 5.622169396701793e-13,
+      "flux_ratio_h6": 0.5622169396701792
+    },
+    {
+      "h": 0.03,
+      "geometry_gap": 8.164526832388219e-10,
+      "ratio_gap_h6": 1.1199625284483157,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 4.0822367708415186e-10,
+      "flux_ratio_h6": 0.5599776091689327
+    },
+    {
+      "h": 0.05,
+      "geometry_gap": 1.7360541448852018e-8,
+      "ratio_gap_h6": 1.1110746527265287,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 8.680271168515219e-9,
+      "flux_ratio_h6": 0.5555373547849738
+    },
+    {
+      "h": 0.1,
+      "geometry_gap": 0.0000010708861033492667,
+      "ratio_gap_h6": 1.0708861033492663,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 5.354430525628118e-7,
+      "flux_ratio_h6": 0.5354430525628116
+    },
+    {
+      "h": 0.2,
+      "geometry_gap": 0.00005957602131800854,
+      "ratio_gap_h6": 0.9308753330938832,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 0.000029788010658116093,
+      "flux_ratio_h6": 0.4654376665330638
+    },
+    {
+      "h": 0.5,
+      "geometry_gap": 0.006784078637483759,
+      "ratio_gap_h6": 0.4341810327989606,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 0.0033920393187401032,
+      "flux_ratio_h6": 0.2170905163993666
+    },
+    {
+      "h": 1,
+      "geometry_gap": 0.09494409469710519,
+      "ratio_gap_h6": 0.09494409469710519,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 0.04747204734854904,
+      "flux_ratio_h6": 0.04747204734854904
+    },
+    {
+      "h": 2,
+      "geometry_gap": 0.5298684512515379,
+      "ratio_gap_h6": 0.00827919455080528,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 0.26493422562577074,
+      "flux_ratio_h6": 0.004139597275402668
+    },
+    {
+      "h": 5,
+      "geometry_gap": 2.1373034373831956,
+      "ratio_gap_h6": 0.0001367874199925245,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 1.0686517186915907,
+      "flux_ratio_h6": 0.00006839370999626181
+    },
+    {
+      "h": 10,
+      "geometry_gap": 4.673483668783035,
+      "ratio_gap_h6": 0.000004673483668783035,
+      "closest": [
+        6,
+        6,
+        6,
+        6,
+        18
+      ],
+      "hex_flux_gap": 2.3367418343915176,
+      "flux_ratio_h6": 0.0000023367418343915176
+    }
+  ],
+  "scope": "Free fermions on oriented darts, staggered mass and local routing; static classical orientation and background U(1)/Z3 phases; negative band filled. No dynamical gauge transport yet."
+}

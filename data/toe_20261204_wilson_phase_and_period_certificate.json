@@ -1,0 +1,94 @@
+{
+  "shortest_period_norm_squared": 2.375,
+  "shortest_periods": [
+    {
+      "p": [
+        -3,
+        -2,
+        -2
+      ],
+      "norm8": 19
+    },
+    {
+      "p": [
+        -2,
+        1,
+        0
+      ],
+      "norm8": 19
+    },
+    {
+      "p": [
+        -1,
+        -1,
+        -3
+      ],
+      "norm8": 19
+    },
+    {
+      "p": [
+        0,
+        -2,
+        1
+      ],
+      "norm8": 19
+    },
+    {
+      "p": [
+        0,
+        2,
+        -1
+      ],
+      "norm8": 19
+    },
+    {
+      "p": [
+        1,
+        1,
+        3
+      ],
+      "norm8": 19
+    },
+    {
+      "p": [
+        2,
+        -1,
+        0
+      ],
+      "norm8": 19
+    },
+    {
+      "p": [
+        3,
+        2,
+        2
+      ],
+      "norm8": 19
+    }
+  ],
+  "period_proof": "S^-1 >= I/8, so any shorter vector lies in integer ball norm²<=19, covered by cube [-4,4]^3.",
+  "pauli_orbit": 80,
+  "phase_resource": {
+    "h": 1,
+    "Delta": 1,
+    "energies": [
+      -5.06449510224598,
+      -5.0170230548974315,
+      -5.017023054897431
+    ],
+    "delta": 0.04747204734854815,
+    "time": 14.706163727718032,
+    "phase_exponents_mod9": [
+      0,
+      8,
+      8
+    ],
+    "X_conjugation_exponents": [
+      -1,
+      0,
+      1
+    ],
+    "continuous_controllability": "Clifford conjugates and Pauli shifts of the rank-one qutrit projector span all Hermitian Pauli combinations on two qutrits (80 traceless directions); tunable dwell time yields full su9 Lie closure. Supplied flux interface and coherent preparation required."
+  },
+  "scope": "Exact finite Clifford/phase controllability, not topologically protected non-Clifford gate. Phase comes from supplied dart-loop flux auxiliary with controllable dwell."
+}

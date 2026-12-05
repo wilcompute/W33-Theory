@@ -1,0 +1,222 @@
+{
+  "S": [
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      2,
+      4
+    ]
+  ],
+  "M": [
+    [
+      1.5,
+      -0.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      1.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      -0.5,
+      1.5
+    ]
+  ],
+  "period_basis": [
+    [
+      -2,
+      -4,
+      15
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "period_gram": [
+    [
+      2.375,
+      3.625,
+      -13.125
+    ],
+    [
+      3.625,
+      7.375,
+      -24.375
+    ],
+    [
+      -13.125,
+      -24.375,
+      84.375
+    ]
+  ],
+  "stiffness": [
+    {
+      "h": 0.05,
+      "K": 5.786847122936931e-9,
+      "weak_ratio": 0.3703582158679634,
+      "metric_speed": 0.00003066533315451262,
+      "nominal_ratio_U_to_K": 14988.24113390138,
+      "harmonic_electric_unit_w3_m1": 3.65625,
+      "harmonic_magnetic_unit_w3_m1": 0.000002570125132483633
+    },
+    {
+      "h": 0.1,
+      "K": 3.5696170394919086e-7,
+      "weak_ratio": 0.35696170394919075,
+      "metric_speed": 0.00024084492291045605,
+      "nominal_ratio_U_to_K": 1908.362452556819,
+      "harmonic_electric_unit_w3_m1": 3.65625,
+      "harmonic_magnetic_unit_w3_m1": 0.00015853818619427807
+    },
+    {
+      "h": 0.2,
+      "K": 0.000019857676681913055,
+      "weak_ratio": 0.3102761981548914,
+      "metric_speed": 0.0017963497601555414,
+      "nominal_ratio_U_to_K": 255.862982792092,
+      "harmonic_electric_unit_w3_m1": 3.65625,
+      "harmonic_magnetic_unit_w3_m1": 0.008819433592884836
+    },
+    {
+      "h": 0.5,
+      "K": 0.00225021520796128,
+      "weak_ratio": 0.14401377330952192,
+      "metric_speed": 0.01912223761210251,
+      "nominal_ratio_U_to_K": 24.035859039862657,
+      "harmonic_electric_unit_w3_m1": 3.65625,
+      "harmonic_magnetic_unit_w3_m1": 0.9993930263951785
+    },
+    {
+      "h": 1,
+      "K": 0.03004854446703564,
+      "weak_ratio": 0.03004854446703564,
+      "metric_speed": 0.06987766793399228,
+      "nominal_ratio_U_to_K": 6.577486360956133,
+      "harmonic_electric_unit_w3_m1": 3.65625,
+      "harmonic_magnetic_unit_w3_m1": 13.345526102318292
+    },
+    {
+      "h": 2,
+      "K": 0.14754593072725533,
+      "weak_ratio": 0.0023054051676133645,
+      "metric_speed": 0.15484254500355835,
+      "nominal_ratio_U_to_K": 2.9683018175701883,
+      "harmonic_electric_unit_w3_m1": 3.65625,
+      "harmonic_magnetic_unit_w3_m1": 65.52989852708451
+    },
+    {
+      "h": 5,
+      "K": 0.5173538727174237,
+      "weak_ratio": 0.00003311064785391512,
+      "metric_speed": 0.2899482786922201,
+      "nominal_ratio_U_to_K": 1.5851772248634093,
+      "harmonic_electric_unit_w3_m1": 3.65625,
+      "harmonic_magnetic_unit_w3_m1": 229.7735126591629
+    }
+  ],
+  "winding": [
+    {
+      "m": 1,
+      "witness": [
+        -2,
+        -2,
+        -1
+      ],
+      "minimum_quadratic_norm": 2.375,
+      "energy_electric": 0.10291666666666667,
+      "energy_magnetic": 0.028131062965197615,
+      "photon_frequency_asymptotic": 0.09477446413483724
+    },
+    {
+      "m": 2,
+      "witness": [
+        -2,
+        -2,
+        -1
+      ],
+      "minimum_quadratic_norm": 2.375,
+      "energy_electric": 0.051458333333333335,
+      "energy_magnetic": 0.014065531482598807,
+      "photon_frequency_asymptotic": 0.04738723206741862
+    },
+    {
+      "m": 4,
+      "witness": [
+        -2,
+        -2,
+        -1
+      ],
+      "minimum_quadratic_norm": 2.375,
+      "energy_electric": 0.025729166666666668,
+      "energy_magnetic": 0.007032765741299404,
+      "photon_frequency_asymptotic": 0.02369361603370931
+    },
+    {
+      "m": 8,
+      "witness": [
+        -2,
+        -2,
+        -1
+      ],
+      "minimum_quadratic_norm": 2.375,
+      "energy_electric": 0.012864583333333334,
+      "energy_magnetic": 0.003516382870649702,
+      "photon_frequency_asymptotic": 0.011846808016854655
+    },
+    {
+      "m": 16,
+      "witness": [
+        -2,
+        -2,
+        -1
+      ],
+      "minimum_quadratic_norm": 2.375,
+      "energy_electric": 0.006432291666666667,
+      "energy_magnetic": 0.001758191435324851,
+      "photon_frequency_asymptotic": 0.005923404008427328
+    },
+    {
+      "m": 32,
+      "witness": [
+        -2,
+        -2,
+        -1
+      ],
+      "minimum_quadratic_norm": 2.375,
+      "energy_electric": 0.0032161458333333334,
+      "energy_magnetic": 0.0008790957176624255,
+      "photon_frequency_asymptotic": 0.002961702004213664
+    },
+    {
+      "m": 64,
+      "witness": [
+        -2,
+        -2,
+        -1
+      ],
+      "minimum_quadratic_norm": 2.375,
+      "energy_electric": 0.0016080729166666667,
+      "energy_magnetic": 0.00043954785883121273,
+      "photon_frequency_asymptotic": 0.001480851002106832
+    }
+  ],
+  "scope": "Static triangle-dart mediator with separate supplied electric kinetic U. Quadratic weak-field Maxwell theory; winding costs from compact harmonic rotor and uniform background magnetic sector. No compact Coulomb-phase proof, finite-size min norm witness search not proof unless bounded analytically."
+}
