@@ -1,0 +1,50 @@
+{
+  "groupOrder": 27,
+  "representationTests": 2187,
+  "encodingInvarianceTests": 2187,
+  "conditionalRecoveryTests": 81,
+  "relationalObservableTests": 324,
+  "single": {
+    "dim": 0,
+    "orbits": [
+      {
+        "size": 3,
+        "consistent": false
+      }
+    ]
+  },
+  "dual": {
+    "dim": 1,
+    "orbits": [
+      {
+        "size": 3,
+        "consistent": true
+      },
+      {
+        "size": 3,
+        "consistent": false
+      },
+      {
+        "size": 3,
+        "consistent": false
+      }
+    ]
+  },
+  "regular": {
+    "dim": 3,
+    "orbits": [
+      {
+        "size": 27,
+        "consistent": true
+      },
+      {
+        "size": 27,
+        "consistent": true
+      },
+      {
+        "size": 27,
+        "consistent": true
+      }
+    ]
+  }
+}

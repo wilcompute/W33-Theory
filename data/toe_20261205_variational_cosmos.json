@@ -1,0 +1,207 @@
+{
+  "pastCone": [
+    {
+      "p": 0,
+      "VOverT4": 1.0471975511965976,
+      "numeric": 1.0471975511835088,
+      "rmsLambdaTimesT2": 0.9772050238058398,
+      "rmsLambdaOverH2": null
+    },
+    {
+      "p": 0.5,
+      "VOverT4": 0.23935944027350806,
+      "numeric": 0.23935944027353712,
+      "rmsLambdaTimesT2": 2.0439709528665646,
+      "rmsLambdaOverH2": 8.175883811466258
+    },
+    {
+      "p": 0.6666666666666666,
+      "VOverT4": 0.17135959928671599,
+      "numeric": 0.17135959928672065,
+      "rmsLambdaTimesT2": 2.415715473043717,
+      "rmsLambdaOverH2": 5.435359814348364
+    },
+    {
+      "p": 1,
+      "VOverT4": 0.09817477042468103,
+      "numeric": 0.09817477042468059,
+      "rmsLambdaTimesT2": 3.1915382432114616,
+      "rmsLambdaOverH2": 3.1915382432114616
+    },
+    {
+      "p": 2,
+      "VOverT4": 0.029919930034188507,
+      "numeric": 0.029919930034188583,
+      "rmsLambdaTimesT2": 5.781222885281108,
+      "rmsLambdaOverH2": 1.445305721320277
+    },
+    {
+      "p": 3,
+      "VOverT4": 0.01308996938995747,
+      "numeric": 0.01308996938995775,
+      "rmsLambdaTimesT2": 8.740387444736633,
+      "rmsLambdaOverH2": 0.9711541605262927
+    }
+  ],
+  "conservedCosmology": [
+    {
+      "amp": 0,
+      "h": 0.05,
+      "steps": 40,
+      "trials": 256,
+      "clipped": 0,
+      "upper": 0,
+      "lower": 0,
+      "accelerationFraction": 0,
+      "meanVacuumFraction": 0,
+      "meanRawFraction": 0,
+      "meanAbsoluteTransfers": 0,
+      "minimumMatter": 0.002879899158088243,
+      "maxLedgerResidual": 0,
+      "endDensityMedian": 0.0024787521766663594,
+      "endDensityP10": 0.0024787521766663594,
+      "endDensityP90": 0.0024787521766663594
+    },
+    {
+      "amp": 2,
+      "h": 0.05,
+      "steps": 40,
+      "trials": 256,
+      "clipped": 2289,
+      "upper": 1473,
+      "lower": 816,
+      "accelerationFraction": 0.3115234375,
+      "meanVacuumFraction": -0.4034248390401669,
+      "meanRawFraction": 13735176498.431913,
+      "meanAbsoluteTransfers": 0.7672421691968511,
+      "minimumMatter": 0,
+      "maxLedgerResidual": 1.1102230246251565e-16,
+      "endDensityMedian": 0.0005236365831324202,
+      "endDensityP10": 4.1573754731324e-14,
+      "endDensityP90": 0.014349149838006597
+    },
+    {
+      "amp": 10,
+      "h": 0.05,
+      "steps": 40,
+      "trials": 256,
+      "clipped": 5773,
+      "upper": 4267,
+      "lower": 1506,
+      "accelerationFraction": 0.56650390625,
+      "meanVacuumFraction": -0.4918455590808069,
+      "meanRawFraction": -204323008536002,
+      "meanAbsoluteTransfers": 2.7484255463124283,
+      "minimumMatter": 0,
+      "maxLedgerResidual": 2.220446049250313e-16,
+      "endDensityMedian": 3.987847946616352e-7,
+      "endDensityP10": 7.997173376656537e-18,
+      "endDensityP90": 0.07497433657425585
+    },
+    {
+      "amp": 30,
+      "h": 0.05,
+      "steps": 40,
+      "trials": 256,
+      "clipped": 7810,
+      "upper": 5781,
+      "lower": 2029,
+      "accelerationFraction": 0.6421875,
+      "meanVacuumFraction": -0.6576646747967809,
+      "meanRawFraction": -131508578853314410000,
+      "meanAbsoluteTransfers": 4.918580210681485,
+      "minimumMatter": 0,
+      "maxLedgerResidual": 4.440892098500626e-16,
+      "endDensityMedian": 1.0927724363427118e-9,
+      "endDensityP10": 1.3302621497375755e-20,
+      "endDensityP90": 0.15590821202000743
+    }
+  ],
+  "weylA2": {
+    "generators": [
+      [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    ],
+    "positiveIntegralForms": [
+      [
+        2,
+        -1,
+        2
+      ],
+      [
+        4,
+        -2,
+        4
+      ],
+      [
+        6,
+        -3,
+        6
+      ],
+      [
+        8,
+        -4,
+        8
+      ],
+      [
+        10,
+        -5,
+        10
+      ],
+      [
+        12,
+        -6,
+        12
+      ],
+      [
+        14,
+        -7,
+        14
+      ],
+      [
+        16,
+        -8,
+        16
+      ],
+      [
+        18,
+        -9,
+        18
+      ],
+      [
+        20,
+        -10,
+        20
+      ]
+    ],
+    "detOneForm": [
+      [
+        1.1547005383792517,
+        -0.5773502691896258
+      ],
+      [
+        -0.5773502691896258,
+        1.1547005383792517
+      ]
+    ],
+    "normalizedPrimitiveElectricResponse": 1.1547005383792517
+  }
+}

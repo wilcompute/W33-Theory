@@ -1,0 +1,98 @@
+{
+  "referenceDimension": 9,
+  "combinedDimension": 27,
+  "protectedDimension": 3,
+  "referenceRepresentationTests": 6561,
+  "invarianceTests": 729,
+  "conditionalRecoveryTests": 27,
+  "erasures": [
+    {
+      "knownLabels": "none",
+      "averagedFrames": 9,
+      "survivingPauliLabels": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "knownLabels": "a",
+      "averagedFrames": 3,
+      "survivingPauliLabels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "knownLabels": "b",
+      "averagedFrames": 3,
+      "survivingPauliLabels": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "knownLabels": "both",
+      "averagedFrames": 1,
+      "survivingPauliLabels": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  ]
+}

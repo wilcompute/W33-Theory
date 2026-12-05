@@ -1,0 +1,457 @@
+{
+  "gauge": {
+    "couplings": [
+      {
+        "t": 0.25,
+        "c": 0,
+        "K": [
+          [
+            0.25,
+            0
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "visible": 4,
+        "mixed": 0,
+        "magnetic": 4,
+        "diagonalCharge": 4.25,
+        "det": 1
+      },
+      {
+        "t": 0.25,
+        "c": 0.5,
+        "K": [
+          [
+            0.25,
+            0.5
+          ],
+          [
+            0.5,
+            5
+          ]
+        ],
+        "visible": 5,
+        "mixed": -0.5,
+        "magnetic": 5,
+        "diagonalCharge": 4.25,
+        "det": 1
+      },
+      {
+        "t": 0.25,
+        "c": 1,
+        "K": [
+          [
+            0.25,
+            1
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        "visible": 8,
+        "mixed": -1,
+        "magnetic": 8,
+        "diagonalCharge": 6.25,
+        "det": 1
+      },
+      {
+        "t": 0.5,
+        "c": 0,
+        "K": [
+          [
+            0.5,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "visible": 2,
+        "mixed": 0,
+        "magnetic": 2,
+        "diagonalCharge": 2.5,
+        "det": 1
+      },
+      {
+        "t": 0.5,
+        "c": 0.5,
+        "K": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ],
+        "visible": 2.5,
+        "mixed": -0.5,
+        "magnetic": 2.5,
+        "diagonalCharge": 2,
+        "det": 1
+      },
+      {
+        "t": 0.5,
+        "c": 1,
+        "K": [
+          [
+            0.5,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "visible": 4,
+        "mixed": -1,
+        "magnetic": 4,
+        "diagonalCharge": 2.5,
+        "det": 1
+      },
+      {
+        "t": 1,
+        "c": 0,
+        "K": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "visible": 1,
+        "mixed": 0,
+        "magnetic": 1,
+        "diagonalCharge": 2,
+        "det": 1
+      },
+      {
+        "t": 1,
+        "c": 0.5,
+        "K": [
+          [
+            1,
+            0.5
+          ],
+          [
+            0.5,
+            1.25
+          ]
+        ],
+        "visible": 1.25,
+        "mixed": -0.5,
+        "magnetic": 1.25,
+        "diagonalCharge": 1.25,
+        "det": 1
+      },
+      {
+        "t": 1,
+        "c": 1,
+        "K": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "visible": 2,
+        "mixed": -1,
+        "magnetic": 2,
+        "diagonalCharge": 1,
+        "det": 1
+      },
+      {
+        "t": 2,
+        "c": 0,
+        "K": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        "visible": 0.5,
+        "mixed": 0,
+        "magnetic": 0.5,
+        "diagonalCharge": 2.5,
+        "det": 1
+      },
+      {
+        "t": 2,
+        "c": 0.5,
+        "K": [
+          [
+            2,
+            0.5
+          ],
+          [
+            0.5,
+            0.625
+          ]
+        ],
+        "visible": 0.625,
+        "mixed": -0.5,
+        "magnetic": 0.625,
+        "diagonalCharge": 1.625,
+        "det": 1
+      },
+      {
+        "t": 2,
+        "c": 1,
+        "K": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "visible": 1,
+        "mixed": -1,
+        "magnetic": 1,
+        "diagonalCharge": 1,
+        "det": 1
+      },
+      {
+        "t": 4,
+        "c": 0,
+        "K": [
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0.25
+          ]
+        ],
+        "visible": 0.25,
+        "mixed": 0,
+        "magnetic": 0.25,
+        "diagonalCharge": 4.25,
+        "det": 1
+      },
+      {
+        "t": 4,
+        "c": 0.5,
+        "K": [
+          [
+            4,
+            0.5
+          ],
+          [
+            0.5,
+            0.3125
+          ]
+        ],
+        "visible": 0.3125,
+        "mixed": -0.5,
+        "magnetic": 0.3125,
+        "diagonalCharge": 3.3125,
+        "det": 1
+      },
+      {
+        "t": 4,
+        "c": 1,
+        "K": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            0.5
+          ]
+        ],
+        "visible": 0.5,
+        "mixed": -1,
+        "magnetic": 0.5,
+        "diagonalCharge": 2.5,
+        "det": 1
+      }
+    ],
+    "DSZtests": 3125
+  },
+  "interference": [
+    {
+      "realComponents": 1,
+      "trials": 1000,
+      "maxThirdOrder": 0,
+      "maxPairInterference": 72
+    },
+    {
+      "realComponents": 2,
+      "trials": 1000,
+      "maxThirdOrder": 0,
+      "maxPairInterference": 132
+    },
+    {
+      "realComponents": 4,
+      "trials": 1000,
+      "maxThirdOrder": 0,
+      "maxPairInterference": 172
+    },
+    {
+      "realComponents": 8,
+      "trials": 1000,
+      "maxThirdOrder": 0,
+      "maxPairInterference": 274
+    }
+  ],
+  "localTomography": {
+    "local": [
+      {
+        "i": 0,
+        "j": 0,
+        "expectations": [
+          1,
+          1
+        ]
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "expectations": [
+          0,
+          0
+        ]
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "expectations": [
+          0,
+          0
+        ]
+      },
+      {
+        "i": 1,
+        "j": 0,
+        "expectations": [
+          0,
+          0
+        ]
+      },
+      {
+        "i": 1,
+        "j": 1,
+        "expectations": [
+          0,
+          0
+        ]
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "expectations": [
+          0,
+          0
+        ]
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "expectations": [
+          0,
+          0
+        ]
+      },
+      {
+        "i": 2,
+        "j": 1,
+        "expectations": [
+          0,
+          0
+        ]
+      },
+      {
+        "i": 2,
+        "j": 2,
+        "expectations": [
+          0,
+          0
+        ]
+      }
+    ],
+    "global": [
+      1,
+      -1
+    ],
+    "dimensions": [
+      {
+        "n": 1,
+        "real": 3,
+        "local": 3,
+        "hidden": 0,
+        "complex": 4
+      },
+      {
+        "n": 2,
+        "real": 10,
+        "local": 9,
+        "hidden": 1,
+        "complex": 16
+      },
+      {
+        "n": 3,
+        "real": 36,
+        "local": 27,
+        "hidden": 9,
+        "complex": 64
+      },
+      {
+        "n": 4,
+        "real": 136,
+        "local": 81,
+        "hidden": 55,
+        "complex": 256
+      },
+      {
+        "n": 5,
+        "real": 528,
+        "local": 243,
+        "hidden": 285,
+        "complex": 1024
+      },
+      {
+        "n": 6,
+        "real": 2080,
+        "local": 729,
+        "hidden": 1351,
+        "complex": 4096
+      },
+      {
+        "n": 7,
+        "real": 8256,
+        "local": 2187,
+        "hidden": 6069,
+        "complex": 16384
+      },
+      {
+        "n": 8,
+        "real": 32896,
+        "local": 6561,
+        "hidden": 26335,
+        "complex": 65536
+      }
+    ],
+    "realificationTests": 1000
+  }
+}
