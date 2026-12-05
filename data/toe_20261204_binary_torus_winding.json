@@ -1,0 +1,1491 @@
+{
+  "ladder": [
+    {
+      "dimension": 2,
+      "vertices": 7,
+      "fvector": [
+        7,
+        21,
+        14
+      ],
+      "zero_winding_triangles": 14,
+      "nonzero_winding_triangles": 21,
+      "unoriented_winding_classes": 3,
+      "wind_hist": {
+        "0,1": 7,
+        "1,2": 7,
+        "1,3": 7
+      },
+      "rank_mod3": 2,
+      "blocked_ridges": 21,
+      "opposition_edges": 21,
+      "multiplicity": 1,
+      "cocycle_distance_bounds": [
+        {
+          "character": [
+            1,
+            0
+          ],
+          "bad_triangles": 14,
+          "max_bad_per_edge": 3,
+          "lower": 5,
+          "tree_gauge_upper": 6,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1
+          ],
+          "bad_triangles": 14,
+          "max_bad_per_edge": 3,
+          "lower": 5,
+          "tree_gauge_upper": 6,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1
+          ],
+          "bad_triangles": 14,
+          "max_bad_per_edge": 3,
+          "lower": 5,
+          "tree_gauge_upper": 6,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2
+          ],
+          "bad_triangles": 21,
+          "max_bad_per_edge": 3,
+          "lower": 7,
+          "tree_gauge_upper": 9,
+          "bad_per_edge_at_vertex0": {
+            "3": 6
+          }
+        }
+      ],
+      "global_dX_lower": 5,
+      "global_dX_upper": 6
+    },
+    {
+      "dimension": 3,
+      "vertices": 15,
+      "fvector": [
+        15,
+        105,
+        180,
+        90
+      ],
+      "zero_winding_triangles": 180,
+      "nonzero_winding_triangles": 275,
+      "unoriented_winding_classes": 7,
+      "wind_hist": {
+        "0,1,0": 45,
+        "0,1,-1": 45,
+        "1,2,2": 45,
+        "0,2,-1": 45,
+        "1,3,2": 45,
+        "1,1,3": 45,
+        "1,0,3": 5
+      },
+      "rank_mod3": 3,
+      "blocked_ridges": 180,
+      "opposition_edges": 90,
+      "multiplicity": 2,
+      "cocycle_distance_bounds": [
+        {
+          "character": [
+            1,
+            0,
+            0
+          ],
+          "bad_triangles": 140,
+          "max_bad_per_edge": 7,
+          "lower": 20,
+          "tree_gauge_upper": 28,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            0
+          ],
+          "bad_triangles": 225,
+          "max_bad_per_edge": 8,
+          "lower": 29,
+          "tree_gauge_upper": 45,
+          "bad_per_edge_at_vertex0": {
+            "5": 6,
+            "7": 4,
+            "8": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            0
+          ],
+          "bad_triangles": 230,
+          "max_bad_per_edge": 9,
+          "lower": 26,
+          "tree_gauge_upper": 46,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 8,
+            "9": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            0
+          ],
+          "bad_triangles": 230,
+          "max_bad_per_edge": 9,
+          "lower": 26,
+          "tree_gauge_upper": 46,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 8,
+            "9": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            0,
+            1
+          ],
+          "bad_triangles": 180,
+          "max_bad_per_edge": 9,
+          "lower": 20,
+          "tree_gauge_upper": 36,
+          "bad_per_edge_at_vertex0": {
+            "3": 4,
+            "4": 2,
+            "5": 2,
+            "6": 4,
+            "9": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            1
+          ],
+          "bad_triangles": 140,
+          "max_bad_per_edge": 7,
+          "lower": 20,
+          "tree_gauge_upper": 28,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            1
+          ],
+          "bad_triangles": 225,
+          "max_bad_per_edge": 8,
+          "lower": 29,
+          "tree_gauge_upper": 45,
+          "bad_per_edge_at_vertex0": {
+            "5": 6,
+            "7": 4,
+            "8": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            1
+          ],
+          "bad_triangles": 185,
+          "max_bad_per_edge": 9,
+          "lower": 21,
+          "tree_gauge_upper": 37,
+          "bad_per_edge_at_vertex0": {
+            "4": 4,
+            "5": 8,
+            "9": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            1
+          ],
+          "bad_triangles": 140,
+          "max_bad_per_edge": 7,
+          "lower": 20,
+          "tree_gauge_upper": 28,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            2
+          ],
+          "bad_triangles": 230,
+          "max_bad_per_edge": 9,
+          "lower": 26,
+          "tree_gauge_upper": 46,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 8,
+            "9": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            2
+          ],
+          "bad_triangles": 180,
+          "max_bad_per_edge": 9,
+          "lower": 20,
+          "tree_gauge_upper": 36,
+          "bad_per_edge_at_vertex0": {
+            "3": 4,
+            "4": 2,
+            "5": 2,
+            "6": 4,
+            "9": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            2
+          ],
+          "bad_triangles": 230,
+          "max_bad_per_edge": 9,
+          "lower": 26,
+          "tree_gauge_upper": 46,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 8,
+            "9": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            2
+          ],
+          "bad_triangles": 140,
+          "max_bad_per_edge": 7,
+          "lower": 20,
+          "tree_gauge_upper": 28,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2
+          }
+        }
+      ],
+      "global_dX_lower": 20,
+      "global_dX_upper": 28
+    },
+    {
+      "dimension": 4,
+      "vertices": 31,
+      "fvector": [
+        31,
+        465,
+        1550,
+        1860,
+        744
+      ],
+      "zero_winding_triangles": 1550,
+      "nonzero_winding_triangles": 2945,
+      "unoriented_winding_classes": 15,
+      "wind_hist": {
+        "0,1,0,0": 279,
+        "0,1,-1,0": 279,
+        "0,1,1,-1": 279,
+        "1,2,2,2": 279,
+        "0,2,-1,0": 279,
+        "0,2,1,-1": 279,
+        "1,3,2,2": 279,
+        "0,0,2,-1": 279,
+        "1,1,3,2": 279,
+        "0,1,-2,1": 31,
+        "1,0,3,2": 31,
+        "1,1,1,3": 279,
+        "1,0,1,3": 31,
+        "1,2,0,3": 31,
+        "1,3,0,3": 31
+      },
+      "rank_mod3": 4,
+      "blocked_ridges": 1860,
+      "opposition_edges": 310,
+      "multiplicity": 6,
+      "cocycle_distance_bounds": [
+        {
+          "character": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "bad_triangles": 1240,
+          "max_bad_per_edge": 15,
+          "lower": 83,
+          "tree_gauge_upper": 120,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "bad_triangles": 2294,
+          "max_bad_per_edge": 21,
+          "lower": 110,
+          "tree_gauge_upper": 222,
+          "bad_per_edge_at_vertex0": {
+            "7": 2,
+            "11": 2,
+            "13": 8,
+            "14": 4,
+            "15": 2,
+            "16": 2,
+            "17": 4,
+            "18": 2,
+            "20": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "bad_triangles": 2356,
+          "max_bad_per_edge": 21,
+          "lower": 113,
+          "tree_gauge_upper": 228,
+          "bad_per_edge_at_vertex0": {
+            "7": 4,
+            "11": 2,
+            "14": 4,
+            "15": 6,
+            "16": 2,
+            "17": 4,
+            "19": 4,
+            "21": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "bad_triangles": 2108,
+          "max_bad_per_edge": 21,
+          "lower": 101,
+          "tree_gauge_upper": 204,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "9": 2,
+            "12": 2,
+            "15": 18,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "bad_triangles": 2294,
+          "max_bad_per_edge": 21,
+          "lower": 110,
+          "tree_gauge_upper": 222,
+          "bad_per_edge_at_vertex0": {
+            "7": 2,
+            "11": 2,
+            "13": 8,
+            "14": 4,
+            "15": 2,
+            "16": 2,
+            "17": 4,
+            "18": 2,
+            "20": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "bad_triangles": 2108,
+          "max_bad_per_edge": 21,
+          "lower": 101,
+          "tree_gauge_upper": 204,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "9": 2,
+            "12": 2,
+            "15": 18,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "bad_triangles": 2325,
+          "max_bad_per_edge": 20,
+          "lower": 117,
+          "tree_gauge_upper": 225,
+          "bad_per_edge_at_vertex0": {
+            "11": 6,
+            "12": 2,
+            "13": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "19": 4,
+            "20": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "bad_triangles": 1798,
+          "max_bad_per_edge": 21,
+          "lower": 86,
+          "tree_gauge_upper": 174,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "8": 2,
+            "9": 4,
+            "10": 6,
+            "11": 4,
+            "12": 2,
+            "13": 4,
+            "15": 2,
+            "17": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "bad_triangles": 1798,
+          "max_bad_per_edge": 21,
+          "lower": 86,
+          "tree_gauge_upper": 174,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "8": 2,
+            "9": 4,
+            "10": 6,
+            "11": 4,
+            "12": 2,
+            "13": 4,
+            "15": 2,
+            "17": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "bad_triangles": 2356,
+          "max_bad_per_edge": 21,
+          "lower": 113,
+          "tree_gauge_upper": 228,
+          "bad_per_edge_at_vertex0": {
+            "7": 4,
+            "11": 2,
+            "14": 4,
+            "15": 6,
+            "16": 2,
+            "17": 4,
+            "19": 4,
+            "21": 4
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "bad_triangles": 1736,
+          "max_bad_per_edge": 21,
+          "lower": 83,
+          "tree_gauge_upper": 168,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 4,
+            "13": 2,
+            "14": 2,
+            "15": 2,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "bad_triangles": 2294,
+          "max_bad_per_edge": 21,
+          "lower": 110,
+          "tree_gauge_upper": 222,
+          "bad_per_edge_at_vertex0": {
+            "7": 2,
+            "11": 2,
+            "13": 8,
+            "14": 4,
+            "15": 2,
+            "16": 2,
+            "17": 4,
+            "18": 2,
+            "20": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "bad_triangles": 1798,
+          "max_bad_per_edge": 21,
+          "lower": 86,
+          "tree_gauge_upper": 174,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "8": 2,
+            "9": 4,
+            "10": 6,
+            "11": 4,
+            "12": 2,
+            "13": 4,
+            "15": 2,
+            "17": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "bad_triangles": 1736,
+          "max_bad_per_edge": 21,
+          "lower": 83,
+          "tree_gauge_upper": 168,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 4,
+            "13": 2,
+            "14": 2,
+            "15": 2,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "bad_triangles": 1240,
+          "max_bad_per_edge": 15,
+          "lower": 83,
+          "tree_gauge_upper": 120,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "bad_triangles": 2325,
+          "max_bad_per_edge": 20,
+          "lower": 117,
+          "tree_gauge_upper": 225,
+          "bad_per_edge_at_vertex0": {
+            "11": 6,
+            "12": 2,
+            "13": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "19": 4,
+            "20": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "bad_triangles": 2325,
+          "max_bad_per_edge": 20,
+          "lower": 117,
+          "tree_gauge_upper": 225,
+          "bad_per_edge_at_vertex0": {
+            "11": 6,
+            "12": 2,
+            "13": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "19": 4,
+            "20": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "bad_triangles": 2046,
+          "max_bad_per_edge": 18,
+          "lower": 114,
+          "tree_gauge_upper": 198,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "15": 8,
+            "16": 2,
+            "17": 2,
+            "18": 4
+          }
+        },
+        {
+          "character": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "bad_triangles": 2046,
+          "max_bad_per_edge": 18,
+          "lower": 114,
+          "tree_gauge_upper": 198,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "15": 8,
+            "16": 2,
+            "17": 2,
+            "18": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "bad_triangles": 1798,
+          "max_bad_per_edge": 21,
+          "lower": 86,
+          "tree_gauge_upper": 174,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "8": 2,
+            "9": 4,
+            "10": 6,
+            "11": 4,
+            "12": 2,
+            "13": 4,
+            "15": 2,
+            "17": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "bad_triangles": 2046,
+          "max_bad_per_edge": 18,
+          "lower": 114,
+          "tree_gauge_upper": 198,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "15": 8,
+            "16": 2,
+            "17": 2,
+            "18": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "bad_triangles": 2294,
+          "max_bad_per_edge": 21,
+          "lower": 110,
+          "tree_gauge_upper": 222,
+          "bad_per_edge_at_vertex0": {
+            "7": 2,
+            "11": 2,
+            "13": 8,
+            "14": 4,
+            "15": 2,
+            "16": 2,
+            "17": 4,
+            "18": 2,
+            "20": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "bad_triangles": 2356,
+          "max_bad_per_edge": 21,
+          "lower": 113,
+          "tree_gauge_upper": 228,
+          "bad_per_edge_at_vertex0": {
+            "7": 4,
+            "11": 2,
+            "14": 4,
+            "15": 6,
+            "16": 2,
+            "17": 4,
+            "19": 4,
+            "21": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "bad_triangles": 1736,
+          "max_bad_per_edge": 21,
+          "lower": 83,
+          "tree_gauge_upper": 168,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 4,
+            "13": 2,
+            "14": 2,
+            "15": 2,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "bad_triangles": 1240,
+          "max_bad_per_edge": 15,
+          "lower": 83,
+          "tree_gauge_upper": 120,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "bad_triangles": 1736,
+          "max_bad_per_edge": 21,
+          "lower": 83,
+          "tree_gauge_upper": 168,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 4,
+            "13": 2,
+            "14": 2,
+            "15": 2,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "bad_triangles": 2046,
+          "max_bad_per_edge": 18,
+          "lower": 114,
+          "tree_gauge_upper": 198,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "15": 8,
+            "16": 2,
+            "17": 2,
+            "18": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "bad_triangles": 2108,
+          "max_bad_per_edge": 21,
+          "lower": 101,
+          "tree_gauge_upper": 204,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "9": 2,
+            "12": 2,
+            "15": 18,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "bad_triangles": 2294,
+          "max_bad_per_edge": 21,
+          "lower": 110,
+          "tree_gauge_upper": 222,
+          "bad_per_edge_at_vertex0": {
+            "7": 2,
+            "11": 2,
+            "13": 8,
+            "14": 4,
+            "15": 2,
+            "16": 2,
+            "17": 4,
+            "18": 2,
+            "20": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "bad_triangles": 2325,
+          "max_bad_per_edge": 20,
+          "lower": 117,
+          "tree_gauge_upper": 225,
+          "bad_per_edge_at_vertex0": {
+            "11": 6,
+            "12": 2,
+            "13": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "19": 4,
+            "20": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "bad_triangles": 2108,
+          "max_bad_per_edge": 21,
+          "lower": 101,
+          "tree_gauge_upper": 204,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "9": 2,
+            "12": 2,
+            "15": 18,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "bad_triangles": 1736,
+          "max_bad_per_edge": 21,
+          "lower": 83,
+          "tree_gauge_upper": 168,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 4,
+            "13": 2,
+            "14": 2,
+            "15": 2,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "bad_triangles": 2356,
+          "max_bad_per_edge": 21,
+          "lower": 113,
+          "tree_gauge_upper": 228,
+          "bad_per_edge_at_vertex0": {
+            "7": 4,
+            "11": 2,
+            "14": 4,
+            "15": 6,
+            "16": 2,
+            "17": 4,
+            "19": 4,
+            "21": 4
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "bad_triangles": 1798,
+          "max_bad_per_edge": 21,
+          "lower": 86,
+          "tree_gauge_upper": 174,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "8": 2,
+            "9": 4,
+            "10": 6,
+            "11": 4,
+            "12": 2,
+            "13": 4,
+            "15": 2,
+            "17": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "bad_triangles": 1240,
+          "max_bad_per_edge": 15,
+          "lower": 83,
+          "tree_gauge_upper": 120,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "bad_triangles": 2108,
+          "max_bad_per_edge": 21,
+          "lower": 101,
+          "tree_gauge_upper": 204,
+          "bad_per_edge_at_vertex0": {
+            "3": 2,
+            "6": 2,
+            "9": 2,
+            "12": 2,
+            "15": 18,
+            "18": 2,
+            "21": 2
+          }
+        },
+        {
+          "character": [
+            1,
+            0,
+            2,
+            2
+          ],
+          "bad_triangles": 1240,
+          "max_bad_per_edge": 15,
+          "lower": 83,
+          "tree_gauge_upper": 120,
+          "bad_per_edge_at_vertex0": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 2
+          }
+        },
+        {
+          "character": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "bad_triangles": 2356,
+          "max_bad_per_edge": 21,
+          "lower": 113,
+          "tree_gauge_upper": 228,
+          "bad_per_edge_at_vertex0": {
+            "7": 4,
+            "11": 2,
+            "14": 4,
+            "15": 6,
+            "16": 2,
+            "17": 4,
+            "19": 4,
+            "21": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "bad_triangles": 2046,
+          "max_bad_per_edge": 18,
+          "lower": 114,
+          "tree_gauge_upper": 198,
+          "bad_per_edge_at_vertex0": {
+            "5": 2,
+            "9": 4,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "15": 8,
+            "16": 2,
+            "17": 2,
+            "18": 4
+          }
+        },
+        {
+          "character": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "bad_triangles": 2325,
+          "max_bad_per_edge": 20,
+          "lower": 117,
+          "tree_gauge_upper": 225,
+          "bad_per_edge_at_vertex0": {
+            "11": 6,
+            "12": 2,
+            "13": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "19": 4,
+            "20": 2
+          }
+        }
+      ],
+      "global_dX_lower": 83,
+      "global_dX_upper": 120
+    },
+    {
+      "dimension": 5,
+      "vertices": 63,
+      "fvector": [
+        63,
+        1953,
+        11340,
+        24570,
+        22680,
+        7560
+      ],
+      "zero_winding_triangles": 11340,
+      "nonzero_winding_triangles": 28371,
+      "unoriented_winding_classes": 31,
+      "wind_hist": {
+        "0,1,0,0,0": 1701,
+        "0,1,-1,0,0": 1701,
+        "0,1,1,-1,0": 1701,
+        "0,1,1,1,-1": 1701,
+        "1,2,2,2,2": 1701,
+        "0,2,-1,0,0": 1701,
+        "0,2,1,-1,0": 1701,
+        "0,2,1,1,-1": 1701,
+        "1,3,2,2,2": 1701,
+        "0,0,2,-1,0": 1701,
+        "0,0,2,1,-1": 1701,
+        "1,1,3,2,2": 1701,
+        "0,1,-2,1,0": 189,
+        "0,1,-2,-1,1": 189,
+        "1,0,3,2,2": 189,
+        "0,0,0,2,-1": 1701,
+        "1,1,1,3,2": 1701,
+        "0,1,0,-2,1": 189,
+        "0,1,-1,2,-1": 189,
+        "1,0,1,3,2": 189,
+        "1,2,0,3,2": 189,
+        "0,2,-1,2,-1": 189,
+        "1,3,0,3,2": 189,
+        "1,1,1,1,3": 1701,
+        "1,0,1,1,3": 189,
+        "1,2,0,1,3": 189,
+        "1,2,2,0,3": 189,
+        "1,3,0,1,3": 189,
+        "1,3,2,0,3": 189,
+        "1,1,3,0,3": 189,
+        "1,0,3,0,3": 21
+      },
+      "rank_mod3": 5,
+      "blocked_ridges": 22680,
+      "opposition_edges": 945,
+      "multiplicity": 24
+    },
+    {
+      "dimension": 6,
+      "vertices": 127,
+      "fvector": [
+        127,
+        8001,
+        76454,
+        266700,
+        426720,
+        320040,
+        91440
+      ],
+      "zero_winding_triangles": 76454,
+      "nonzero_winding_triangles": 256921,
+      "unoriented_winding_classes": 63,
+      "wind_hist": {
+        "0,1,0,0,0,0": 10287,
+        "0,1,-1,0,0,0": 10287,
+        "0,1,1,-1,0,0": 10287,
+        "0,1,1,1,-1,0": 10287,
+        "0,1,1,1,1,-1": 10287,
+        "1,2,2,2,2,2": 10287,
+        "0,2,-1,0,0,0": 10287,
+        "0,2,1,-1,0,0": 10287,
+        "0,2,1,1,-1,0": 10287,
+        "0,2,1,1,1,-1": 10287,
+        "1,3,2,2,2,2": 10287,
+        "0,0,2,-1,0,0": 10287,
+        "0,0,2,1,-1,0": 10287,
+        "0,0,2,1,1,-1": 10287,
+        "1,1,3,2,2,2": 10287,
+        "0,1,-2,1,0,0": 1143,
+        "0,1,-2,-1,1,0": 1143,
+        "0,1,-2,-1,-1,1": 1143,
+        "1,0,3,2,2,2": 1143,
+        "0,0,0,2,-1,0": 10287,
+        "0,0,0,2,1,-1": 10287,
+        "1,1,1,3,2,2": 10287,
+        "0,1,0,-2,1,0": 1143,
+        "0,1,-1,2,-1,0": 1143,
+        "0,1,0,-2,-1,1": 1143,
+        "0,1,-1,2,1,-1": 1143,
+        "1,0,1,3,2,2": 1143,
+        "1,2,0,3,2,2": 1143,
+        "0,2,-1,2,-1,0": 1143,
+        "0,2,-1,2,1,-1": 1143,
+        "1,3,0,3,2,2": 1143,
+        "0,0,0,0,2,-1": 10287,
+        "1,1,1,1,3,2": 10287,
+        "0,1,0,0,-2,1": 1143,
+        "0,1,-1,0,2,-1": 1143,
+        "0,1,1,-1,2,-1": 1143,
+        "1,0,1,1,3,2": 1143,
+        "1,2,0,1,3,2": 1143,
+        "1,2,2,0,3,2": 1143,
+        "0,2,-1,0,2,-1": 1143,
+        "0,2,1,-1,2,-1": 1143,
+        "1,3,0,1,3,2": 1143,
+        "1,3,2,0,3,2": 1143,
+        "0,0,2,-1,2,-1": 1143,
+        "1,1,3,0,3,2": 1143,
+        "0,1,-2,1,-2,1": 127,
+        "1,0,3,0,3,2": 127,
+        "1,1,1,1,1,3": 10287,
+        "1,0,1,1,1,3": 1143,
+        "1,2,0,1,1,3": 1143,
+        "1,2,2,0,1,3": 1143,
+        "1,2,2,2,0,3": 1143,
+        "1,3,0,1,1,3": 1143,
+        "1,3,2,0,1,3": 1143,
+        "1,3,2,2,0,3": 1143,
+        "1,1,3,0,1,3": 1143,
+        "1,1,3,2,0,3": 1143,
+        "1,0,3,0,1,3": 127,
+        "1,0,3,2,0,3": 127,
+        "1,1,1,3,0,3": 1143,
+        "1,0,1,3,0,3": 127,
+        "1,2,0,3,0,3": 127,
+        "1,3,0,3,0,3": 127
+      },
+      "rank_mod3": 6,
+      "blocked_ridges": 320040,
+      "opposition_edges": 2667,
+      "multiplicity": 120
+    }
+  ],
+  "scope": "Exact triangle winding enumeration using integral period lattice basis; dZ=3 on edge CSS codes; dX bounds only, not exact dX for higher dimensions. No higher Pachner coherence proof."
+}

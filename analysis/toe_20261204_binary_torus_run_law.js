@@ -1,0 +1,4 @@
+// Node.js: node ... < data/toe_20261204_binary_torus_winding.json
+const fs=require('fs');
+function verify(D){let res=[];for(let x of D.ladder){let d=x.dimension,n=x.vertices,dict={},seen=new Set();for(let m=1;m<(1<<d);m++){let z=Array(d).fill(0);for(let i=0;i<d;i++)if(m>>i&1){z[i]+=2;if(i+1<d)z[i+1]--;else z=z.map(x=>x+1)}let w=[z.reduce((s,x,i)=>s+x*2**i,0)/n,...z.slice(1)],sg=w.find(y=>y!==0)>0?1:-1;let key=w.map(x=>sg*x).join(",");let runs=0;for(let i=0;i<=d;i++)if((m>>i&1)!==(m>>((i+1)%(d+1))&1))runs++;runs/=2;let c=x.wind_hist[key];(dict[runs]??={})[c]=((dict[runs]??{})[c]||0)+1;if(c!==n*3**(d-2*runs))throw Error(JSON.stringify({d,runs,key,c,w}));seen.add(key)}if(seen.size!==x.unoriented_winding_classes)throw Error("size");res.push({d,dict})}return res}
+console.log(JSON.stringify(verify(JSON.parse(fs.readFileSync(0,'utf8'))),null,2));

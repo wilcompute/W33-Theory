@@ -1,0 +1,99 @@
+{
+  "vertices": 16,
+  "degree": 7,
+  "edges": 56,
+  "partition": [
+    [
+      0,
+      3060,
+      5993,
+      7335,
+      9658,
+      11859,
+      12957,
+      14670
+    ],
+    [
+      1713,
+      3426,
+      4524,
+      6725,
+      9048,
+      10390,
+      13323,
+      16383
+    ]
+  ],
+  "missing_matching": [
+    [
+      0,
+      16383
+    ],
+    [
+      3060,
+      13323
+    ],
+    [
+      5993,
+      10390
+    ],
+    [
+      7335,
+      9048
+    ],
+    [
+      9658,
+      6725
+    ],
+    [
+      11859,
+      4524
+    ],
+    [
+      12957,
+      3426
+    ],
+    [
+      14670,
+      1713
+    ]
+  ],
+  "adjacency_spectrum": [
+    [
+      7,
+      1
+    ],
+    [
+      -7,
+      1
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      -1,
+      7
+    ]
+  ],
+  "laplacian_spectrum": [
+    [
+      0,
+      1
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      7
+    ]
+  ],
+  "antipodal_quotient": "K8",
+  "scope": "Distance-six effective transition graph; not Q4. Uncontrolled kinetic amplitude at leading order -180 t^6/kappa^5 for equal genus penalty, no encoded-data transport."
+}

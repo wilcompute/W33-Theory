@@ -1,0 +1,67 @@
+{
+  "linear": false,
+  "weights": {
+    "0": 1,
+    "6": 7,
+    "8": 7,
+    "14": 1
+  },
+  "pair_distances": {
+    "6": 56,
+    "8": 56,
+    "14": 8
+  },
+  "quotient_distances": {
+    "6": 28
+  },
+  "pathStats": {
+    "6:24:180.000000000": 56,
+    "8:0:2142.500000000": 56,
+    "14:1344:71267888.332722485": 4,
+    "14:1344:71267888.332722470": 3,
+    "14:1344:71267888.332722500": 1
+  },
+  "examples": [
+    {
+      "a": 0,
+      "b": 1713,
+      "k": 6,
+      "paths": [
+        720,
+        24,
+        180
+      ]
+    },
+    {
+      "a": 0,
+      "b": 3060,
+      "k": 8,
+      "paths": [
+        40320,
+        0,
+        2142.5000000000005
+      ]
+    },
+    {
+      "a": 0,
+      "b": 3426,
+      "k": 6,
+      "paths": [
+        720,
+        24,
+        180
+      ]
+    },
+    {
+      "a": 0,
+      "b": 4524,
+      "k": 6,
+      "paths": [
+        720,
+        24,
+        180
+      ]
+    }
+  ],
+  "scope": "Genus-only orientation energy with unit gap, shortest monotone paths. Weighted sums are selected irreducible paths, not full high-order effective Hamiltonian when other flat states intervene."
+}
