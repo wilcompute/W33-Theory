@@ -1,0 +1,192 @@
+{
+  "snapshot": "204d535d4ed43708d1215ae1f962368ea322f5f0",
+  "geometry_field": 2,
+  "coefficient_field": 3,
+  "code": [
+    35,
+    7,
+    6
+  ],
+  "distance_audit": {
+    "radius3_vectors": 54811,
+    "collision_pairs": 5600,
+    "collision_difference_weights": [
+      6
+    ],
+    "duality": true
+  },
+  "rows": {
+    "2": {
+      "counts": [
+        1,
+        3,
+        1
+      ],
+      "ranks": [
+        1,
+        1
+      ],
+      "homology": [
+        0,
+        1,
+        0
+      ]
+    },
+    "3": {
+      "counts": [
+        1,
+        7,
+        7,
+        1
+      ],
+      "ranks": [
+        1,
+        6,
+        1
+      ],
+      "homology": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "4": {
+      "counts": [
+        1,
+        15,
+        35,
+        15,
+        1
+      ],
+      "ranks": [
+        1,
+        14,
+        14,
+        1
+      ],
+      "homology": [
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    "5": {
+      "counts": [
+        1,
+        31,
+        155,
+        155,
+        31,
+        1
+      ],
+      "ranks": [
+        1,
+        30,
+        125,
+        30,
+        1
+      ],
+      "homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "6": {
+      "counts": [
+        1,
+        63,
+        651,
+        1395,
+        651,
+        63,
+        1
+      ],
+      "ranks": [
+        1,
+        62,
+        589,
+        589,
+        62,
+        1
+      ],
+      "homology": [
+        0,
+        0,
+        0,
+        217,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "support": {
+    "infinity": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "radial": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "faces": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "secants": [
+      [
+        8,
+        1,
+        7
+      ],
+      [
+        8,
+        1,
+        7
+      ]
+    ]
+  },
+  "restricted_minimum_signed_logicals": [
+    56,
+    56
+  ],
+  "erasure": {
+    "faces": 14,
+    "secants": 21,
+    "local_stabilizers": 2,
+    "logical_qutrits": 7,
+    "mixed_gauge_qutrits": 12
+  },
+  "scope": "Finite exact construction, not a physical TOE or standalone 21-qutrit subspace code."
+}
