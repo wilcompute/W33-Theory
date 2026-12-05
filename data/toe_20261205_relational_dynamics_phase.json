@@ -1,0 +1,301 @@
+{
+  "results": [
+    {
+      "n": 2,
+      "phaseDimension": 4,
+      "alignedDimension": 2,
+      "alignmentTests": 4,
+      "integerBasisNorm": 2,
+      "fullRealDimension": 8,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 2
+      }
+    },
+    {
+      "n": 3,
+      "phaseDimension": 8,
+      "alignedDimension": 2,
+      "alignmentTests": 6,
+      "integerBasisNorm": 4,
+      "fullRealDimension": 16,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 4,
+        "2": 2
+      }
+    },
+    {
+      "n": 4,
+      "phaseDimension": 16,
+      "alignedDimension": 2,
+      "alignmentTests": 8,
+      "integerBasisNorm": 8,
+      "fullRealDimension": 32,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 6,
+        "2": 6,
+        "3": 2
+      }
+    },
+    {
+      "n": 5,
+      "phaseDimension": 32,
+      "alignedDimension": 2,
+      "alignmentTests": 10,
+      "integerBasisNorm": 16,
+      "fullRealDimension": 64,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 8,
+        "2": 12,
+        "3": 8,
+        "4": 2
+      }
+    },
+    {
+      "n": 6,
+      "phaseDimension": 64,
+      "alignedDimension": 2,
+      "alignmentTests": 12,
+      "integerBasisNorm": 32,
+      "fullRealDimension": 128,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 10,
+        "2": 20,
+        "3": 20,
+        "4": 10,
+        "5": 2
+      }
+    },
+    {
+      "n": 7,
+      "phaseDimension": 128,
+      "alignedDimension": 2,
+      "alignmentTests": 14,
+      "integerBasisNorm": 64,
+      "fullRealDimension": 256,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 12,
+        "2": 30,
+        "3": 40,
+        "4": 30,
+        "5": 12,
+        "6": 2
+      }
+    },
+    {
+      "n": 8,
+      "phaseDimension": 256,
+      "alignedDimension": 2,
+      "alignmentTests": 16,
+      "integerBasisNorm": 128,
+      "fullRealDimension": 512,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 14,
+        "2": 42,
+        "3": 70,
+        "4": 70,
+        "5": 42,
+        "6": 14,
+        "7": 2
+      }
+    },
+    {
+      "n": 9,
+      "phaseDimension": 512,
+      "alignedDimension": 2,
+      "alignmentTests": 18,
+      "integerBasisNorm": 256,
+      "fullRealDimension": 1024,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 16,
+        "2": 56,
+        "3": 112,
+        "4": 140,
+        "5": 112,
+        "6": 56,
+        "7": 16,
+        "8": 2
+      }
+    },
+    {
+      "n": 10,
+      "phaseDimension": 1024,
+      "alignedDimension": 2,
+      "alignmentTests": 20,
+      "integerBasisNorm": 512,
+      "fullRealDimension": 2048,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 18,
+        "2": 72,
+        "3": 168,
+        "4": 252,
+        "5": 252,
+        "6": 168,
+        "7": 72,
+        "8": 18,
+        "9": 2
+      }
+    },
+    {
+      "n": 11,
+      "phaseDimension": 2048,
+      "alignedDimension": 2,
+      "alignmentTests": 22,
+      "integerBasisNorm": 1024,
+      "fullRealDimension": 4096,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 20,
+        "2": 90,
+        "3": 240,
+        "4": 420,
+        "5": 504,
+        "6": 420,
+        "7": 240,
+        "8": 90,
+        "9": 20,
+        "10": 2
+      }
+    },
+    {
+      "n": 12,
+      "phaseDimension": 4096,
+      "alignedDimension": 2,
+      "alignmentTests": 24,
+      "integerBasisNorm": 2048,
+      "fullRealDimension": 8192,
+      "gap": 1,
+      "chainEnergyMultiplicity": {
+        "0": 2,
+        "1": 22,
+        "2": 110,
+        "3": 330,
+        "4": 660,
+        "5": 924,
+        "6": 924,
+        "7": 660,
+        "8": 330,
+        "9": 110,
+        "10": 22,
+        "11": 2
+      }
+    }
+  ],
+  "thermal": [
+    {
+      "n": 8,
+      "betaGap": 1,
+      "perfect": 0.11160026967138793,
+      "endCorrelation": 0.004500540265838596
+    },
+    {
+      "n": 8,
+      "betaGap": 2,
+      "perfect": 0.41127381190056195,
+      "endCorrelation": 0.14861588088584152
+    },
+    {
+      "n": 8,
+      "betaGap": 4,
+      "perfect": 0.8806900813888038,
+      "endCorrelation": 0.773795522426877
+    },
+    {
+      "n": 8,
+      "betaGap": 6,
+      "perfect": 0.9828195012756938,
+      "endCorrelation": 0.9658926285208588
+    },
+    {
+      "n": 32,
+      "betaGap": 1,
+      "perfect": 0.00006060626344420385,
+      "endCorrelation": 4.0486933639168664e-11
+    },
+    {
+      "n": 32,
+      "betaGap": 2,
+      "perfect": 0.01955022776310067,
+      "endCorrelation": 0.00021549226630789424
+    },
+    {
+      "n": 32,
+      "betaGap": 4,
+      "perfect": 0.5696986367344187,
+      "endCorrelation": 0.32119829117395415
+    },
+    {
+      "n": 32,
+      "betaGap": 6,
+      "perfect": 0.9261248379056085,
+      "endCorrelation": 0.8575438624479927
+    },
+    {
+      "n": 128,
+      "betaGap": 1,
+      "perfect": 5.271407259546388e-18,
+      "endCorrelation": 2.6516476984310947e-43
+    },
+    {
+      "n": 128,
+      "betaGap": 2,
+      "perfect": 9.982397994740435e-8,
+      "endCorrelation": 9.525714545526598e-16
+    },
+    {
+      "n": 128,
+      "betaGap": 4,
+      "perfect": 0.09975472603257346,
+      "endCorrelation": 0.009535891063358082
+    },
+    {
+      "n": 128,
+      "betaGap": 6,
+      "perfect": 0.7302181071902057,
+      "endCorrelation": 0.5328025667202763
+    },
+    {
+      "n": 512,
+      "betaGap": 1,
+      "perfect": 3.0169131949011135e-70,
+      "endCorrelation": 4.878873633250278e-172
+    },
+    {
+      "n": 512,
+      "betaGap": 2,
+      "perfect": 6.785269780909125e-29,
+      "endCorrelation": 3.63714872973989e-61
+    },
+    {
+      "n": 512,
+      "betaGap": 4,
+      "perfect": 0.00009377491522702072,
+      "endCorrelation": 7.408213691092224e-9
+    },
+    {
+      "n": 512,
+      "betaGap": 6,
+      "perfect": 0.28221809924687286,
+      "endCorrelation": 0.0793973796693903
+    }
+  ],
+  "compositionTests": 2401
+}

@@ -1,0 +1,120 @@
+{
+  "regions": [
+    {
+      "name": "matrix chart",
+      "size": 81,
+      "stabilizerX": 0,
+      "stabilizerZ": 0,
+      "logicalX": 48,
+      "logicalZ": 48,
+      "mixedEntropy": 81,
+      "pureZEntropy": 33,
+      "contactCut": 1296,
+      "crossChecks": 72
+    },
+    {
+      "name": "complement",
+      "size": 49,
+      "stabilizerX": 6,
+      "stabilizerZ": 6,
+      "logicalX": 4,
+      "logicalZ": 4,
+      "mixedEntropy": 37,
+      "pureZEntropy": 33,
+      "contactCut": 1296,
+      "crossChecks": 72
+    },
+    {
+      "name": "point star",
+      "size": 13,
+      "stabilizerX": 1,
+      "stabilizerZ": 0,
+      "logicalX": 0,
+      "logicalZ": 0,
+      "mixedEntropy": 12,
+      "pureZEntropy": 12,
+      "contactCut": 468,
+      "crossChecks": 52
+    },
+    {
+      "name": "plane",
+      "size": 13,
+      "stabilizerX": 0,
+      "stabilizerZ": 1,
+      "logicalX": 0,
+      "logicalZ": 0,
+      "mixedEntropy": 12,
+      "pureZEntropy": 12,
+      "contactCut": 468,
+      "crossChecks": 52
+    },
+    {
+      "name": "contact ball",
+      "size": 49,
+      "stabilizerX": 6,
+      "stabilizerZ": 6,
+      "logicalX": 4,
+      "logicalZ": 4,
+      "mixedEntropy": 37,
+      "pureZEntropy": 33,
+      "contactCut": 1296,
+      "crossChecks": 72
+    },
+    {
+      "name": "single line",
+      "size": 1,
+      "stabilizerX": 0,
+      "stabilizerZ": 0,
+      "logicalX": 0,
+      "logicalZ": 0,
+      "mixedEntropy": 1,
+      "pureZEntropy": 1,
+      "contactCut": 48,
+      "crossChecks": 8
+    }
+  ],
+  "characterTests": 384,
+  "pairTests": 2304,
+  "scaling": [
+    {
+      "m": 1,
+      "N": 4,
+      "K": 2,
+      "chart": 3,
+      "localLogical": 2,
+      "entangledPairs": 1,
+      "complementMixedEntropy": 1,
+      "logicalFraction": 1
+    },
+    {
+      "m": 2,
+      "N": 130,
+      "K": 52,
+      "chart": 81,
+      "localLogical": 48,
+      "entangledPairs": 33,
+      "complementMixedEntropy": 37,
+      "logicalFraction": 0.9230769230769231
+    },
+    {
+      "m": 3,
+      "N": 33880,
+      "K": 12584,
+      "chart": 19683,
+      "localLogical": 11232,
+      "entangledPairs": 8451,
+      "complementMixedEntropy": 9803,
+      "logicalFraction": 0.8925619834710744
+    },
+    {
+      "m": 4,
+      "N": 75913222,
+      "K": 27508624,
+      "chart": 43046721,
+      "localLogical": 24261120,
+      "entangledPairs": 18785601,
+      "complementMixedEntropy": 22033105,
+      "logicalFraction": 0.8819459671992318
+    }
+  ]
+}
