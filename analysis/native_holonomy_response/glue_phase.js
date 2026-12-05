@@ -1,0 +1,19 @@
+function gluePhase(){
+ const m=x=>(x%3+3)%3,ok=(x,s)=>{if(!x)throw Error(s)},v=i=>Array.from({length:4},(_,j)=>Math.floor(i/3**j)%3),idx=a=>a.reduce((s,x,i)=>s+m(x)*3**i,0),dot=(a,b)=>m(a.reduce((s,x,i)=>s+x*b[i],0)),can=i=>{let a=v(i),k=a.find(Boolean);return idx(a.map(x=>k*x))};
+ let pts=[...new Set(Array.from({length:80},(_,i)=>can(i+1)))],iso=pts.filter(i=>dot(v(i),v(i))===0),planes=new Map();for(let i of iso)for(let j of iso)if(i<j&&dot(v(i),v(j))===0){let p=[...new Set(Array.from({length:9},(_,k)=>idx(v(i).map((x,l)=>x*(k%3)+v(j)[l]*Math.floor(k/3)))))].sort((a,b)=>a-b);planes.set(p.join(","),p)}
+ let pl=[...planes.values()],ix=new Map(pl.map((p,i)=>[p.join(","),i])),A=pl.map((p,i)=>pl.map((q,j)=>+(i!==j&&p.filter(x=>q.includes(x)).length===3))),perms=[];function perm(a,i){if(i===4){perms.push(a.slice());return}for(let j=i;j<4;j++){[a[i],a[j]]=[a[j],a[i]];perm(a,i+1);[a[i],a[j]]=[a[j],a[i]]}}perm([0,1,2,3],0);
+ let actions=new Map();for(let p of perms)for(let s=0;s<16;s++){let f=pl.map(q=>ix.get(q.map(x=>idx(p.map((j,i)=>v(x)[j]*((s>>i)&1?-1:1)))).sort((a,b)=>a-b).join(",")));ok(new Set(f).size===8&&A.every((r,i)=>r.every((x,j)=>x===A[f[i]][f[j]])),"automorphism");actions.set(f.join(","),f)}
+ let hist={},fixed={},cost={};for(let f of actions.values()){let seen=new Set(),cy=[];for(let i=0;i<8;i++)if(!seen.has(i)){let j=i,n=0;while(!seen.has(j)){seen.add(j);j=f[j];n++}cy.push(n)}let k=cy.sort((a,b)=>a-b).join(","),z=f.filter((x,i)=>x===i).length,d=Math.min(...f.map((x,i)=>x===i?0:A[i][x]?1:2));hist[k]=(hist[k]||0)+1;fixed[z]=(fixed[z]||0)+1;cost[d]=(cost[d]||0)+1}
+ // Verify exact closed-ring frustration via metric triangle inequality and one jump.
+ let cycles=[];for(let [key,f] of actions){let dp=Array.from({length:8},(_,i)=>Array.from({length:8},(_,j)=>i===j?0:1e6)),dist=(i,j)=>i===j?0:A[i][j]?1:2;for(let n=0;n<4;n++)dp=dp.map(r=>r.map((_,j)=>Math.min(...r.map((x,i)=>x+dist(i,j)))));let e=Math.min(...f.map((j,i)=>dp[i][j]));ok(e===Math.min(...f.map((j,i)=>dist(i,j))),"twist");}
+ // Three-block real phase repetition code: sparse exact unnormalized encoded v,u.
+ const N=3,tern=a=>a.reduce((s,x,i)=>s+x*3**i,0),digits=i=>Array.from({length:9},(_,j)=>Math.floor(i/3**j)%3),phaseBasis=[new Map(),new Map()];
+ for(let b=0;b<8;b++){let bits=Array.from({length:3},(_,i)=>(b>>i)&1),wt=bits.reduce((s,x)=>s+x,0),sign=wt%2===0?(-1)**(wt/2):(-1)**((wt-1)/2);for(let a=0;a<27;a++){let d=[];for(let i=0;i<3;i++){let x=Math.floor(a/3**i)%3,j=bits[i];d.push(x,m(x+j),m(x+2*j))}phaseBasis[wt%2].set(tern(d),sign)}}
+ const norm=phaseBasis[0].size;ok(norm===108&&phaseBasis[1].size===108,"norm");
+ let erasure=0;for(let k=0;k<9;k++)for(let i=0;i<2;i++)for(let j=0;j<2;j++){let M=Array.from({length:3},()=>Array(3).fill(0));for(let [x,s] of phaseBasis[i]){let q=digits(x)[k];for(let t=0;t<3;t++){let y=x+(t-q)*3**k;M[q][t]+=s*(phaseBasis[j].get(y)||0)}}ok(M.every((r,a)=>r.every((x,b)=>x===(i===j&&a===b?norm/3:0))),"erasure");erasure++}
+ // pair logical J maps (j=0 ->1, j=1 ->-0), leaves j=2 fixed; preserves a.
+ let logical=0;for(let k=0;k<3;k++)for(let i=0;i<2;i++)for(let [x,s] of phaseBasis[i]){let d=digits(x),a=m(2*d[3*k+1]-d[3*k+2]),j=m(d[3*k+2]-d[3*k+1]),t=1-j;d[3*k+1]=m(a+t);d[3*k+2]=m(a+2*t);ok(phaseBasis[1-i].get(tern(d))===s*(j?-1:1)*(i?-1:1),"logical J");logical++}
+ let probability=[];for(let n of [3,5,9,21])for(let p of [.01,.05,.1,.2]){let choose=1,fail=0;for(let k=0;k<=n;k++){if(k>n/2)fail+=choose*p**k*(1-p)**(n-k);choose*= (n-k)/(k+1)}probability.push({n,p,reflectionMajorityFailure:fail,undetectedJParity:(1-(1-2*p)**n)/2})}
+ return {glue:{signedPermutations:384,imageOrder:actions.size,kernel:384/actions.size,cycleTypes:hist,fixedPointHistogram:fixed,minimumTwistCost:cost},phase:{physicalQutrits:9,basisSupport:norm,erasureMatrixTests:erasure,pairLogicalTests:logical,probability}};
+}
+console.log(JSON.stringify(gluePhase(),null,2));

@@ -1,0 +1,131 @@
+{
+  "glue": {
+    "signedPermutations": 384,
+    "imageOrder": 192,
+    "kernel": 2,
+    "cycleTypes": {
+      "1,1,1,1,1,1,1,1": 1,
+      "2,2,2,2": 25,
+      "1,1,1,1,2,2": 18,
+      "4,4": 60,
+      "1,1,3,3": 32,
+      "2,6": 32,
+      "1,1,2,4": 24
+    },
+    "fixedPointHistogram": {
+      "0": 117,
+      "2": 56,
+      "4": 18,
+      "8": 1
+    },
+    "minimumTwistCost": {
+      "0": 75,
+      "1": 96,
+      "2": 21
+    }
+  },
+  "phase": {
+    "physicalQutrits": 9,
+    "basisSupport": 108,
+    "erasureMatrixTests": 36,
+    "pairLogicalTests": 648,
+    "probability": [
+      {
+        "n": 3,
+        "p": 0.01,
+        "reflectionMajorityFailure": 0.00029800000000000003,
+        "undetectedJParity": 0.02940400000000004
+      },
+      {
+        "n": 3,
+        "p": 0.05,
+        "reflectionMajorityFailure": 0.007250000000000001,
+        "undetectedJParity": 0.13549999999999995
+      },
+      {
+        "n": 3,
+        "p": 0.1,
+        "reflectionMajorityFailure": 0.028000000000000008,
+        "undetectedJParity": 0.24399999999999994
+      },
+      {
+        "n": 3,
+        "p": 0.2,
+        "reflectionMajorityFailure": 0.10400000000000004,
+        "undetectedJParity": 0.392
+      },
+      {
+        "n": 5,
+        "p": 0.01,
+        "reflectionMajorityFailure": 0.000009850600000000002,
+        "undetectedJParity": 0.04803960160000004
+      },
+      {
+        "n": 5,
+        "p": 0.05,
+        "reflectionMajorityFailure": 0.0011581250000000003,
+        "undetectedJParity": 0.20475499999999996
+      },
+      {
+        "n": 5,
+        "p": 0.1,
+        "reflectionMajorityFailure": 0.008560000000000002,
+        "undetectedJParity": 0.33615999999999996
+      },
+      {
+        "n": 5,
+        "p": 0.2,
+        "reflectionMajorityFailure": 0.05792000000000003,
+        "undetectedJParity": 0.46112000000000003
+      },
+      {
+        "n": 9,
+        "p": 0.01,
+        "reflectionMajorityFailure": 1.2185368570000003e-8,
+        "undetectedJParity": 0.08312611893492511
+      },
+      {
+        "n": 9,
+        "p": 0.05,
+        "reflectionMajorityFailure": 0.00003322220703125001,
+        "undetectedJParity": 0.3062897554999999
+      },
+      {
+        "n": 9,
+        "p": 0.1,
+        "reflectionMajorityFailure": 0.0008909200000000002,
+        "undetectedJParity": 0.43289113599999995
+      },
+      {
+        "n": 9,
+        "p": 0.2,
+        "reflectionMajorityFailure": 0.01958144000000001,
+        "undetectedJParity": 0.494961152
+      },
+      {
+        "n": 21,
+        "p": 0.01,
+        "reflectionMajorityFailure": 3.2169401503950556e-17,
+        "undetectedJParity": 0.17287209384000385
+      },
+      {
+        "n": 21,
+        "p": 0.05,
+        "reflectionMajorityFailure": 1.0780979585250562e-9,
+        "undetectedJParity": 0.4452905054342438
+      },
+      {
+        "n": 21,
+        "p": 0.1,
+        "reflectionMajorityFailure": 0.000001353064971963377,
+        "undetectedJParity": 0.4953883139815726
+      },
+      {
+        "n": 21,
+        "p": 0.2,
+        "reflectionMajorityFailure": 0.0009696964382629571,
+        "undetectedJParity": 0.49998903152467983
+      }
+    ]
+  }
+}

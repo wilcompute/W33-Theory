@@ -1,0 +1,134 @@
+{
+  "star": {
+    "size": 13,
+    "entropy": 12,
+    "endpointPairs": 78,
+    "CMI": 1,
+    "unconditionalMI": 0
+  },
+  "chart": {
+    "size": 81,
+    "endpointPairs": 3240,
+    "CMI": {
+      "0": 3240
+    }
+  },
+  "boundarySubmodularity": {
+    "counts": {
+      "0": 979,
+      "-1": 1
+    },
+    "witness": {
+      "region": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        11,
+        12,
+        13,
+        14,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        32,
+        34,
+        35,
+        36,
+        39,
+        40,
+        41,
+        44,
+        45,
+        46,
+        50,
+        52,
+        56,
+        58,
+        61,
+        62,
+        63,
+        68,
+        70,
+        71,
+        73,
+        74,
+        76,
+        79,
+        84,
+        85,
+        87,
+        88,
+        89,
+        91,
+        93,
+        94,
+        96,
+        98,
+        103,
+        106,
+        107,
+        108,
+        109,
+        111,
+        112,
+        116,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        127,
+        129
+      ],
+      "added": [
+        59,
+        67
+      ],
+      "ranks": [
+        38,
+        37,
+        38,
+        38
+      ],
+      "def": -1
+    }
+  },
+  "thermal": [
+    {
+      "betaDelta": 0.25,
+      "starCMI": 0.011183607349147695,
+      "recoveryFidelitySquared": 0.9961190207375631
+    },
+    {
+      "betaDelta": 0.5,
+      "starCMI": 0.04371346061927106,
+      "recoveryFidelitySquared": 0.9847718145701074
+    },
+    {
+      "betaDelta": 1,
+      "starCMI": 0.16005846201687857,
+      "recoveryFidelitySquared": 0.9434094419850199
+    },
+    {
+      "betaDelta": 2,
+      "starCMI": 0.47294943697557656,
+      "recoveryFidelitySquared": 0.8240211178313706
+    },
+    {
+      "betaDelta": 4,
+      "starCMI": 0.9119324002829889,
+      "recoveryFidelitySquared": 0.6048186567813068
+    },
+    {
+      "betaDelta": 8,
+      "starCMI": 0.9999155611017573,
+      "recoveryFidelitySquared": 0.5020948945241922
+    }
+  ]
+}
