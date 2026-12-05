@@ -1,0 +1,273 @@
+{
+  "hopping": {
+    "modes": 32,
+    "groundHoppingNormSquared": 16,
+    "secondOrderCoefficient": -8,
+    "finiteTwoSiteGap": 0.5294117647058824,
+    "strictGapIfAbsHoppingBelow": 0.008272058823529412,
+    "numberDistribution": [
+      {
+        "N": 0,
+        "p": [
+          "5",
+          "7429"
+        ],
+        "value": 0.0006730380939561179
+      },
+      {
+        "N": 2,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 4,
+        "p": [
+          "96",
+          "7429"
+        ],
+        "value": 0.012922331403957463
+      },
+      {
+        "N": 6,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 8,
+        "p": [
+          "616",
+          "7429"
+        ],
+        "value": 0.08291829317539373
+      },
+      {
+        "N": 10,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 12,
+        "p": [
+          "1760",
+          "7429"
+        ],
+        "value": 0.2369094090725535
+      },
+      {
+        "N": 14,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 16,
+        "p": [
+          "2475",
+          "7429"
+        ],
+        "value": 0.3331538565082784
+      },
+      {
+        "N": 18,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 20,
+        "p": [
+          "1760",
+          "7429"
+        ],
+        "value": 0.2369094090725535
+      },
+      {
+        "N": 22,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 24,
+        "p": [
+          "616",
+          "7429"
+        ],
+        "value": 0.08291829317539373
+      },
+      {
+        "N": 26,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 28,
+        "p": [
+          "96",
+          "7429"
+        ],
+        "value": 0.012922331403957463
+      },
+      {
+        "N": 30,
+        "p": [
+          "0",
+          "1"
+        ],
+        "value": 0
+      },
+      {
+        "N": 32,
+        "p": [
+          "5",
+          "7429"
+        ],
+        "value": 0.0006730380939561179
+      }
+    ],
+    "mean": 16,
+    "variance": 22.260869565217394
+  },
+  "clocks": [
+    {
+      "L": 16,
+      "permutationOrder": 48,
+      "stationaryDimension": 1,
+      "sectorMinima": [
+        -2,
+        -1.9828897227476208,
+        -1.9828897227476208
+      ],
+      "sectorSplit": 0.017110277252379236,
+      "scaledSplit": 4.380230976609084
+    },
+    {
+      "L": 32,
+      "permutationOrder": 96,
+      "stationaryDimension": 1,
+      "sectorMinima": [
+        -2,
+        -1.995717846477207,
+        -1.995717846477207
+      ],
+      "sectorSplit": 0.004282153522793042,
+      "scaledSplit": 4.384925207340075
+    },
+    {
+      "L": 64,
+      "permutationOrder": 192,
+      "stationaryDimension": 1,
+      "sectorMinima": [
+        -2,
+        -1.9989291749527314,
+        -1.9989291749527314
+      ],
+      "sectorSplit": 0.001070825047268631,
+      "scaledSplit": 4.386099393612312
+    },
+    {
+      "L": 80,
+      "permutationOrder": 240,
+      "stationaryDimension": 1,
+      "sectorMinima": [
+        -2,
+        -1.9993146499511145,
+        -1.9993146499511145
+      ],
+      "sectorSplit": 0.0006853500488854802,
+      "scaledSplit": 4.3862403128670735
+    },
+    {
+      "L": 128,
+      "permutationOrder": 384,
+      "stationaryDimension": 1,
+      "sectorMinima": [
+        -2,
+        -1.9997322758191236,
+        -1.9997322758191236
+      ],
+      "sectorSplit": 0.00026772418087639416,
+      "scaledSplit": 4.386392979478842
+    }
+  ],
+  "rotors": [
+    {
+      "g": 0.4,
+      "M": 20,
+      "ground": 0.4949484297691478,
+      "gap": 0.9795773320456771,
+      "electricVariance": 3.061522778585867,
+      "wilsonExpectation": 0.9599957428028357,
+      "boundaryProbability": 1.1723313920712057e-25,
+      "cutoffGapDifference": 1.127764548414234e-12
+    },
+    {
+      "g": 0.6,
+      "M": 20,
+      "ground": 0.4884778364119025,
+      "gap": 0.9526869768233266,
+      "electricVariance": 1.3240616350419665,
+      "wilsonExpectation": 0.9099471728424353,
+      "boundaryProbability": 7.90704480181684e-42,
+      "cutoffGapDifference": 6.661338147750939e-16
+    },
+    {
+      "g": 1,
+      "M": 20,
+      "ground": 0.46493514771218464,
+      "gap": 0.8784249806868976,
+      "electricVariance": 0.4181689097807713,
+      "wilsonExpectation": 0.744149307178201,
+      "boundaryProbability": 1.3944913849553269e-52,
+      "cutoffGapDifference": 0
+    },
+    {
+      "g": 1.5,
+      "M": 20,
+      "ground": 0.3619157814322529,
+      "gap": 1.192936147592463,
+      "electricVariance": 0.06511118832280315,
+      "wilsonExpectation": 0.3505021872195263,
+      "boundaryProbability": 2.0188228998151372e-79,
+      "cutoffGapDifference": 4.440892098500626e-16
+    },
+    {
+      "g": 2,
+      "M": 20,
+      "ground": 0.2344803022621913,
+      "gap": 2.012916237053867,
+      "electricVariance": 0.00765602919284615,
+      "wilsonExpectation": 0.12332702449400382,
+      "boundaryProbability": 1.284947226615427e-118,
+      "cutoffGapDifference": 0
+    },
+    {
+      "g": 3,
+      "M": 20,
+      "ground": 0.10973973467493874,
+      "gap": 4.501142755170552,
+      "electricVariance": 0.0003045878874877579,
+      "wilsonExpectation": 0.024678197368805842,
+      "boundaryProbability": 0,
+      "cutoffGapDifference": 0
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "lattice": {
+    "vertices": 27,
+    "links": 81,
+    "plaquettes": 81,
+    "runs": [
+      {
+        "h": 0.1,
+        "steps": 100,
+        "maxRelativeEnergyDrift": 0.015271623532769297,
+        "maxGaussResidual": 3.091228560309268e-15,
+        "maxUnitResidual": 1.9984014443252818e-15,
+        "reversalResidual": 1.0477764259548052e-14
+      },
+      {
+        "h": 0.05,
+        "steps": 200,
+        "maxRelativeEnergyDrift": 0.00381929373603497,
+        "maxGaussResidual": 4.4695580418425775e-15,
+        "maxUnitResidual": 2.4424906541753444e-15,
+        "reversalResidual": 1.387549821763604e-14
+      },
+      {
+        "h": 0.025,
+        "steps": 400,
+        "maxRelativeEnergyDrift": 0.0009549048110237354,
+        "maxGaussResidual": 6.663014836096105e-15,
+        "maxUnitResidual": 3.885780586188048e-15,
+        "reversalResidual": 1.9474581269742047e-14
+      }
+    ],
+    "covarianceResidual": 3.421937179708943e-16
+  },
+  "cube": {
+    "closure": 2.400759522553772e-16,
+    "shuffledResidual": 0.07241655638753648,
+    "faceQuaternions": [
+      [
+        0.871749197140243,
+        0.46995578568539087,
+        -0.09277913211992733,
+        0.10289280552712109
+      ],
+      [
+        0.5426558673243203,
+        -0.04803654210839413,
+        0.7381174001457013,
+        -0.39799472846120565
+      ],
+      [
+        0.8474635043247021,
+        0.022012264767513126,
+        -0.4854470722633686,
+        0.21368717572288815
+      ],
+      [
+        0.7259435964709932,
+        -0.6862581750353793,
+        -0.024457344985433088,
+        -0.038176566321951766
+      ],
+      [
+        0.8691479980913002,
+        0.38250016933177045,
+        0.09719570939963451,
+        -0.2980408897271549
+      ],
+      [
+        0.9588433605478877,
+        0.04657178569496993,
+        -0.22680479138425974,
+        0.16434739217753933
+      ]
+    ]
+  },
+  "maxwell": [
+    {
+      "h": 0.2,
+      "unstableModes": 0,
+      "minInvariantEigenvalue": 0.6535898384862245,
+      "maxEnergyIdentityResidual": 2.220446049250313e-16
+    },
+    {
+      "h": 0.4,
+      "unstableModes": 0,
+      "minInvariantEigenvalue": 0.3071796769724491,
+      "maxEnergyIdentityResidual": 2.220446049250313e-16
+    },
+    {
+      "h": 0.55,
+      "unstableModes": 0,
+      "minInvariantEigenvalue": 0.047372055837117455,
+      "maxEnergyIdentityResidual": 2.220446049250313e-16
+    },
+    {
+      "h": 0.6,
+      "unstableModes": 57,
+      "minInvariantEigenvalue": -0.03923048454132627,
+      "maxEnergyIdentityResidual": 2.220446049250313e-16
+    }
+  ]
+}
