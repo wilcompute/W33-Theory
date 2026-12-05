@@ -1,0 +1,92 @@
+{
+  "tomography": {
+    "ray_ranks": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "survivor_dimension": 1,
+    "full_rank_with_section": 20,
+    "determinant": "-86973087744/9765625",
+    "independent_equations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      19,
+      22,
+      25,
+      28
+    ]
+  },
+  "linear_lattice": {
+    "sites": 81,
+    "differential_bianchi_tests": 82944,
+    "scalar_mod_constant": true,
+    "anchored_curvature_exact": true,
+    "scale": 240000,
+    "scalar_range": [
+      -224,
+      232
+    ]
+  },
+  "cartan": {
+    "cube_product_identity": true,
+    "naive_product_identity": false,
+    "leading_rotation_axis": [
+      0,
+      0,
+      1
+    ],
+    "leading_translation": [
+      0,
+      0,
+      2
+    ],
+    "rational_square_h_1_2": [
+      [
+        "4785/4913",
+        "-64/289",
+        "-240/4913",
+        "49/289"
+      ],
+      [
+        "18240/83521",
+        "4785/4913",
+        "-5104/83521",
+        "-769/4913"
+      ],
+      [
+        "5104/83521",
+        "240/4913",
+        "83265/83521",
+        "2056/4913"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ]
+  }
+}
