@@ -1,0 +1,500 @@
+{
+  "interacting": {
+    "M": 5.0,
+    "eta": 0.01,
+    "guaranteed_many_body_gap": 2.6470588235294117,
+    "dispersion_test_volume": 512
+  },
+  "gaussian_insertion": [
+    {
+      "corner": [
+        0,
+        0,
+        1
+      ],
+      "raw_green_zero_shift": 0.02,
+      "zero_energy_pocket": [
+        {
+          "ray": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.0022500570666042934,
+          "near_B1_residue": 0.35207952260258113,
+          "far_BN_residue": 3.4528964793070877e-07,
+          "regulator_derivative": 444.42540829187084,
+          "zero_matrix_residual": 8.950415333945907e-16
+        },
+        {
+          "ray": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "radius": 0.0022500570666042934,
+          "near_B1_residue": 0.35207952260258113,
+          "far_BN_residue": 3.4528964793070877e-07,
+          "regulator_derivative": 444.42540829187084,
+          "zero_matrix_residual": 8.950415333945907e-16
+        },
+        {
+          "ray": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius": 0.002250026057014382,
+          "near_B1_residue": 0.3520770747413128,
+          "far_BN_residue": 3.453306025189109e-07,
+          "regulator_derivative": 444.4437836847448,
+          "zero_matrix_residual": 6.175709522748201e-14
+        },
+        {
+          "ray": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "radius": 0.002250045464155721,
+          "near_B1_residue": 0.3520787066353529,
+          "far_BN_residue": 3.4530329917093925e-07,
+          "regulator_derivative": 444.4322834449288,
+          "zero_matrix_residual": 1.430058966456615e-14
+        },
+        {
+          "ray": [
+            -0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "radius": 0.0022500361823888123,
+          "near_B1_residue": 0.3520779489642303,
+          "far_BN_residue": 3.4531597557027693e-07,
+          "regulator_derivative": 444.43778351527243,
+          "zero_matrix_residual": 7.530328280270574e-14
+        }
+      ]
+    },
+    {
+      "corner": [
+        0,
+        1,
+        0
+      ],
+      "raw_green_zero_shift": 0.02,
+      "zero_energy_pocket": [
+        {
+          "ray": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.0022500570666042934,
+          "near_B1_residue": 0.35207952260258113,
+          "far_BN_residue": 3.4528964793070877e-07,
+          "regulator_derivative": 444.42540829187084,
+          "zero_matrix_residual": 8.950415333945907e-16
+        },
+        {
+          "ray": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "radius": 0.002250026057014382,
+          "near_B1_residue": 0.3520770747413128,
+          "far_BN_residue": 3.453306025189109e-07,
+          "regulator_derivative": 444.4437836847448,
+          "zero_matrix_residual": 6.175709522748201e-14
+        },
+        {
+          "ray": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius": 0.0022500570666042934,
+          "near_B1_residue": 0.35207952260258113,
+          "far_BN_residue": 3.4528964793070877e-07,
+          "regulator_derivative": 444.42540829187084,
+          "zero_matrix_residual": 8.950415333945907e-16
+        },
+        {
+          "ray": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "radius": 0.002250045464155721,
+          "near_B1_residue": 0.3520787066353529,
+          "far_BN_residue": 3.4530329917093925e-07,
+          "regulator_derivative": 444.43228344615005,
+          "zero_matrix_residual": 1.4024731640231097e-14
+        },
+        {
+          "ray": [
+            -0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "radius": 0.002250047257243164,
+          "near_B1_residue": 0.35207882320119516,
+          "far_BN_residue": 3.4530134897737964e-07,
+          "regulator_derivative": 444.4312209362367,
+          "zero_matrix_residual": 2.6678057865668195e-14
+        }
+      ]
+    },
+    {
+      "corner": [
+        0,
+        1,
+        1
+      ],
+      "raw_green_zero_shift": 0.04,
+      "zero_energy_pocket": [
+        {
+          "ray": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.03252205254941148,
+          "near_B1_residue": 0.69028866930058,
+          "far_BN_residue": 1.0006281016679601e-22,
+          "regulator_derivative": 30.710593453553425,
+          "zero_matrix_residual": 2.5562647707456978e-15
+        },
+        {
+          "ray": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "radius": 0.03249442820359764,
+          "near_B1_residue": 0.6902653627404595,
+          "far_BN_residue": 1.015269133388014e-22,
+          "regulator_derivative": 30.788998315822713,
+          "zero_matrix_residual": 2.3057347434449646e-16
+        },
+        {
+          "ray": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius": 0.03249442820359764,
+          "near_B1_residue": 0.6902653627404595,
+          "far_BN_residue": 1.015269133388014e-22,
+          "regulator_derivative": 30.788998315822713,
+          "zero_matrix_residual": 2.3057347434449646e-16
+        },
+        {
+          "ray": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "radius": 0.032499809169509605,
+          "near_B1_residue": 0.6902731316213493,
+          "far_BN_residue": 1.010369878358726e-22,
+          "regulator_derivative": 30.773711331255615,
+          "zero_matrix_residual": 8.903732228355496e-16
+        },
+        {
+          "ray": [
+            -0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "radius": 0.0324935391268807,
+          "near_B1_residue": 0.6902670286798643,
+          "far_BN_residue": 1.0142169533936979e-22,
+          "regulator_derivative": 30.791525715501145,
+          "zero_matrix_residual": 1.2048126125861195e-14
+        }
+      ]
+    },
+    {
+      "corner": [
+        1,
+        0,
+        0
+      ],
+      "raw_green_zero_shift": 0.02,
+      "zero_energy_pocket": [
+        {
+          "ray": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.002250026057014382,
+          "near_B1_residue": 0.3520770747413128,
+          "far_BN_residue": 3.453306025189109e-07,
+          "regulator_derivative": 444.4437836847448,
+          "zero_matrix_residual": 6.175709522748201e-14
+        },
+        {
+          "ray": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "radius": 0.0022500570666042934,
+          "near_B1_residue": 0.35207952260258113,
+          "far_BN_residue": 3.4528964793070877e-07,
+          "regulator_derivative": 444.42540829187084,
+          "zero_matrix_residual": 8.950415333945907e-16
+        },
+        {
+          "ray": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius": 0.0022500570666042934,
+          "near_B1_residue": 0.35207952260258113,
+          "far_BN_residue": 3.4528964793070877e-07,
+          "regulator_derivative": 444.42540829187084,
+          "zero_matrix_residual": 8.950415333945907e-16
+        },
+        {
+          "ray": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "radius": 0.002250045464155721,
+          "near_B1_residue": 0.3520787066353529,
+          "far_BN_residue": 3.4530329917093925e-07,
+          "regulator_derivative": 444.43228344615005,
+          "zero_matrix_residual": 1.4024731640231097e-14
+        },
+        {
+          "ray": [
+            -0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "radius": 0.0022500539022730017,
+          "near_B1_residue": 0.35207934775073485,
+          "far_BN_residue": 3.452925731820336e-07,
+          "regulator_derivative": 444.4272833305507,
+          "zero_matrix_residual": 2.6813775352914448e-14
+        }
+      ]
+    },
+    {
+      "corner": [
+        1,
+        0,
+        1
+      ],
+      "raw_green_zero_shift": 0.04,
+      "zero_energy_pocket": [
+        {
+          "ray": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.03249442820359764,
+          "near_B1_residue": 0.6902653627404595,
+          "far_BN_residue": 1.015269133388014e-22,
+          "regulator_derivative": 30.788998315822713,
+          "zero_matrix_residual": 2.3057347434449646e-16
+        },
+        {
+          "ray": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "radius": 0.03252205254941148,
+          "near_B1_residue": 0.69028866930058,
+          "far_BN_residue": 1.0006281016679601e-22,
+          "regulator_derivative": 30.710593453553425,
+          "zero_matrix_residual": 2.5562647707456978e-15
+        },
+        {
+          "ray": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius": 0.03249442820359764,
+          "near_B1_residue": 0.6902653627404595,
+          "far_BN_residue": 1.015269133388014e-22,
+          "regulator_derivative": 30.788998315822713,
+          "zero_matrix_residual": 2.3057347434449646e-16
+        },
+        {
+          "ray": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "radius": 0.032499809169509605,
+          "near_B1_residue": 0.6902731316213493,
+          "far_BN_residue": 1.010369878358726e-22,
+          "regulator_derivative": 30.773711331255615,
+          "zero_matrix_residual": 8.903732228355496e-16
+        },
+        {
+          "ray": [
+            -0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "radius": 0.032499448896265146,
+          "near_B1_residue": 0.6902720219397147,
+          "far_BN_residue": 1.0110685127755383e-22,
+          "regulator_derivative": 30.77473432672173,
+          "zero_matrix_residual": 7.276042308263139e-15
+        }
+      ]
+    },
+    {
+      "corner": [
+        1,
+        1,
+        0
+      ],
+      "raw_green_zero_shift": 0.04,
+      "zero_energy_pocket": [
+        {
+          "ray": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.03249442820359764,
+          "near_B1_residue": 0.6902653627404595,
+          "far_BN_residue": 1.015269133388014e-22,
+          "regulator_derivative": 30.788998315822713,
+          "zero_matrix_residual": 2.3057347434449646e-16
+        },
+        {
+          "ray": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "radius": 0.03249442820359764,
+          "near_B1_residue": 0.6902653627404595,
+          "far_BN_residue": 1.015269133388014e-22,
+          "regulator_derivative": 30.788998315822713,
+          "zero_matrix_residual": 2.3057347434449646e-16
+        },
+        {
+          "ray": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius": 0.032522052549411457,
+          "near_B1_residue": 0.6902886693005803,
+          "far_BN_residue": 1.0006281016679568e-22,
+          "regulator_derivative": 30.710593453664448,
+          "zero_matrix_residual": 2.835226575071861e-16
+        },
+        {
+          "ray": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "radius": 0.032499809169509605,
+          "near_B1_residue": 0.6902731316213493,
+          "far_BN_residue": 1.010369878358726e-22,
+          "regulator_derivative": 30.773711331255615,
+          "zero_matrix_residual": 8.903732228355496e-16
+        },
+        {
+          "ray": [
+            -0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "radius": 0.032509309058734365,
+          "near_B1_residue": 0.6902803442236387,
+          "far_BN_residue": 1.0058383587270552e-22,
+          "regulator_derivative": 30.746739508591414,
+          "zero_matrix_residual": 2.1673377626564294e-15
+        }
+      ]
+    },
+    {
+      "corner": [
+        1,
+        1,
+        1
+      ],
+      "raw_green_zero_shift": 0.06,
+      "zero_energy_pocket": [
+        {
+          "ray": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.11464318749208678,
+          "near_B1_residue": 0.6550171125682062,
+          "far_BN_residue": 1.274144427629086e-32,
+          "regulator_derivative": 8.741430833236752,
+          "zero_matrix_residual": 2.001918902641507e-15
+        },
+        {
+          "ray": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "radius": 0.11464318749208678,
+          "near_B1_residue": 0.6550171125682062,
+          "far_BN_residue": 1.274144427629086e-32,
+          "regulator_derivative": 8.741430833236752,
+          "zero_matrix_residual": 2.001918902641507e-15
+        },
+        {
+          "ray": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "radius": 0.11464318749208678,
+          "near_B1_residue": 0.6550171125682062,
+          "far_BN_residue": 1.274144427629086e-32,
+          "regulator_derivative": 8.741430833236752,
+          "zero_matrix_residual": 2.001918902641507e-15
+        },
+        {
+          "ray": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "radius": 0.11447638107934557,
+          "near_B1_residue": 0.6550165336140836,
+          "far_BN_residue": 1.2739693048617444e-32,
+          "regulator_derivative": 8.77966116541451,
+          "zero_matrix_residual": 5.7240647711361515e-16
+        },
+        {
+          "ray": [
+            -0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "radius": 0.11451794268242284,
+          "near_B1_residue": 0.6550166778049521,
+          "far_BN_residue": 1.2740129175421938e-32,
+          "regulator_derivative": 8.77012582561898,
+          "zero_matrix_residual": 3.8861838576833345e-15
+        }
+      ]
+    }
+  ]
+}

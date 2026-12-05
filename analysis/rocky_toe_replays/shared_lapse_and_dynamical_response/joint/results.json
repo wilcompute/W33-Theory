@@ -1,0 +1,389 @@
+[
+  {
+    "L": 8,
+    "stretch": 1.0,
+    "predicted_RMS": 0.0035314337324575205,
+    "relative_bracket_error": 0.7432078650646694,
+    "reversibility_inf": 5.551115123125783e-17,
+    "mixed_geometry_RMS": 0.0,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.7433564401197666,
+        "vs_scalar_algebra": 0.0006322109426775518
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.743244943204333,
+        "vs_scalar_algebra": 0.0001581863441088334
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.7432171304897511,
+        "vs_scalar_algebra": 3.9554950692476804e-05
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.743356378683676,
+        "vs_scalar_algebra": 0.0006318157573308987
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.7432449278690079,
+        "vs_scalar_algebra": 0.00015808700778326327
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.7432171266543522,
+        "vs_scalar_algebra": 3.9530081503441795e-05
+      }
+    ],
+    "mass_change_bracket_inf": 4.163336342344337e-17
+  },
+  {
+    "L": 8,
+    "stretch": 2.0,
+    "predicted_RMS": 0.0072463021563309,
+    "relative_bracket_error": 0.8351790982800541,
+    "reversibility_inf": 2.220446049250313e-16,
+    "mixed_geometry_RMS": 0.0,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.8351817475377182,
+        "vs_scalar_algebra": 0.0008229614429739259
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.8351787752799295,
+        "vs_scalar_algebra": 0.0002063919047093915
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.8351789551674659,
+        "vs_scalar_algebra": 5.1639384530570097e-05
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.9960634121480451,
+        "vs_scalar_algebra": 0.36862184204802895
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.9960992819651061,
+        "vs_scalar_algebra": 0.36871128974249684
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.9961082829331374,
+        "vs_scalar_algebra": 0.3687336907721578
+      }
+    ],
+    "mass_change_bracket_inf": 5.551115123125783e-17
+  },
+  {
+    "L": 8,
+    "stretch": 0.0,
+    "predicted_RMS": 0.0052329932584277115,
+    "relative_bracket_error": 0.7875332970876635,
+    "reversibility_inf": 1.3877787807814457e-17,
+    "mixed_geometry_RMS": 1.9968162038430412e-05,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.7876955720826038,
+        "vs_scalar_algebra": 0.0005790140726070104
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.7875736432482672,
+        "vs_scalar_algebra": 0.00014489445828995596
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.7875433687212927,
+        "vs_scalar_algebra": 3.6231283777168586e-05
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.924356906589931,
+        "vs_scalar_algebra": 0.2780853662895827
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.9243547435928042,
+        "vs_scalar_algebra": 0.27818589047530673
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.9243542456852305,
+        "vs_scalar_algebra": 0.2782110998289709
+      }
+    ],
+    "mass_change_bracket_inf": 5.551115123125783e-17
+  },
+  {
+    "L": 16,
+    "stretch": 1.0,
+    "predicted_RMS": 0.005067837083179107,
+    "relative_bracket_error": 0.3325163819498607,
+    "reversibility_inf": 5.551115123125783e-17,
+    "mixed_geometry_RMS": 0.0,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.3331155329955878,
+        "vs_scalar_algebra": 0.0010188567594434476
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.3326660416194737,
+        "vs_scalar_algebra": 0.0002550076749680173
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.33255378879069897,
+        "vs_scalar_algebra": 6.377030415280293e-05
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.333115311696448,
+        "vs_scalar_algebra": 0.00101862759863517
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.3326659860726678,
+        "vs_scalar_algebra": 0.00025495015656326267
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.3325537748905003,
+        "vs_scalar_algebra": 6.375590815918541e-05
+      }
+    ],
+    "mass_change_bracket_inf": 2.220446049250313e-16
+  },
+  {
+    "L": 16,
+    "stretch": 2.0,
+    "predicted_RMS": 0.010554703091684122,
+    "relative_bracket_error": 0.3341404680948764,
+    "reversibility_inf": 2.220446049250313e-16,
+    "mixed_geometry_RMS": 0.0,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.33573155933351456,
+        "vs_scalar_algebra": 0.002264727382588341
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.3345383203350611,
+        "vs_scalar_algebra": 0.0005676353493448689
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.33423993600902485,
+        "vs_scalar_algebra": 0.00014200061378989408
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.8684296397024953,
+        "vs_scalar_algebra": 0.6372898050209858
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.8683753225328843,
+        "vs_scalar_algebra": 0.6372995133073261
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.8683617561343248,
+        "vs_scalar_algebra": 0.6373019721033171
+      }
+    ],
+    "mass_change_bracket_inf": 3.3306690738754696e-16
+  },
+  {
+    "L": 16,
+    "stretch": 0.0,
+    "predicted_RMS": 0.007770734788057965,
+    "relative_bracket_error": 0.3413382836921223,
+    "reversibility_inf": 1.1102230246251565e-16,
+    "mixed_geometry_RMS": 7.335344645796907e-06,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.3423079258156324,
+        "vs_scalar_algebra": 0.0013276575501969094
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.34158047873917047,
+        "vs_scalar_algebra": 0.00033215594036698474
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.34139881499903973,
+        "vs_scalar_algebra": 8.304934508090166e-05
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.7150846223781235,
+        "vs_scalar_algebra": 0.47103987685871895
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.7149368802994684,
+        "vs_scalar_algebra": 0.4710001253588939
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.7148999680247023,
+        "vs_scalar_algebra": 0.47099025739392975
+      }
+    ],
+    "mass_change_bracket_inf": 1.6653345369377348e-16
+  },
+  {
+    "L": 32,
+    "stretch": 1.0,
+    "predicted_RMS": 0.005687918310144694,
+    "relative_bracket_error": 0.09888862869673903,
+    "reversibility_inf": 5.551115123125783e-17,
+    "mixed_geometry_RMS": 0.0,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.10014504774540656,
+        "vs_scalar_algebra": 0.0015348277411644422
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.09920233166106594,
+        "vs_scalar_algebra": 0.000384160972207513
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.09896702864469369,
+        "vs_scalar_algebra": 9.606866808488834e-05
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.10014469925487406,
+        "vs_scalar_algebra": 0.001534570528028682
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.09920224384175544,
+        "vs_scalar_algebra": 0.0003840964166840769
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.09896700664609707,
+        "vs_scalar_algebra": 9.605251366555313e-05
+      }
+    ],
+    "mass_change_bracket_inf": 7.494005416219807e-16
+  },
+  {
+    "L": 32,
+    "stretch": 2.0,
+    "predicted_RMS": 0.011937558187202466,
+    "relative_bracket_error": 0.09768081324058266,
+    "reversibility_inf": 2.220446049250313e-16,
+    "mixed_geometry_RMS": 0.0,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.10091647547466634,
+        "vs_scalar_algebra": 0.0037729376020091175
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.09848830313988463,
+        "vs_scalar_algebra": 0.0009459539090053041
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.0978825879443923,
+        "vs_scalar_algebra": 0.00023665879849742757
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.8219329123728182,
+        "vs_scalar_algebra": 0.7564626819044097
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.821841965573718,
+        "vs_scalar_algebra": 0.7564092803944235
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.8218192606652349,
+        "vs_scalar_algebra": 0.756395980043471
+      }
+    ],
+    "mass_change_bracket_inf": 8.881784197001252e-16
+  },
+  {
+    "L": 32,
+    "stretch": 0.0,
+    "predicted_RMS": 0.008826894105704673,
+    "relative_bracket_error": 0.10203821455705461,
+    "reversibility_inf": 2.220446049250313e-16,
+    "mixed_geometry_RMS": 2.145432498063415e-06,
+    "metric": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.10411796837087875,
+        "vs_scalar_algebra": 0.002307198224829688
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.1025577145202008,
+        "vs_scalar_algebra": 0.0005774230811045257
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.10216805527734595,
+        "vs_scalar_algebra": 0.0001443880377002785
+      }
+    ],
+    "blind": [
+      {
+        "step": 0.004,
+        "vs_geometry": 0.6348269269680317,
+        "vs_scalar_algebra": 0.566634719828277
+      },
+      {
+        "step": 0.002,
+        "vs_geometry": 0.6346077658591487,
+        "vs_scalar_algebra": 0.5664845809394675
+      },
+      {
+        "step": 0.001,
+        "vs_geometry": 0.6345530384992584,
+        "vs_scalar_algebra": 0.5664471537181026
+      }
+    ],
+    "mass_change_bracket_inf": 6.661338147750939e-16
+  }
+]

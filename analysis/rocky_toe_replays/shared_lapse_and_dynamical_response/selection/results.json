@@ -1,0 +1,72 @@
+[
+  {
+    "Legendre_lapse_condition": true,
+    "calibration": "X=0 and X=1/2",
+    "sound_speed_squared_second_derivative": "0",
+    "held_out": [
+      {
+        "X": "51/100",
+        "pressure": "51/100",
+        "density": "51/100",
+        "speed_squared": "1",
+        "speed_squared_decimal": 1.0
+      },
+      {
+        "X": "11/20",
+        "pressure": "11/20",
+        "density": "11/20",
+        "speed_squared": "1",
+        "speed_squared_decimal": 1.0
+      },
+      {
+        "X": "3/5",
+        "pressure": "3/5",
+        "density": "3/5",
+        "speed_squared": "1",
+        "speed_squared_decimal": 1.0
+      },
+      {
+        "X": "3/4",
+        "pressure": "3/4",
+        "density": "3/4",
+        "speed_squared": "1",
+        "speed_squared_decimal": 1.0
+      }
+    ]
+  },
+  {
+    "Legendre_lapse_condition": true,
+    "calibration": "X=0 and X=1/2",
+    "sound_speed_squared_second_derivative": "-3*beta/2",
+    "held_out": [
+      {
+        "X": "51/100",
+        "pressure": "5100000006765201/10000000000000000",
+        "density": "1020000561511683/2000000000000000",
+        "speed_squared": "6250001724463/6250546522120",
+        "speed_squared_decimal": 0.9999128399964592
+      },
+      {
+        "X": "11/20",
+        "pressure": "14080014641/25600000000",
+        "density": "2816278179/5120000000",
+        "speed_squared": "80003993/80306130",
+        "speed_squared_decimal": 0.9962376844706624
+      },
+      {
+        "X": "3/5",
+        "pressure": "3750081/6250000",
+        "density": "750891/1250000",
+        "speed_squared": "312689/321275",
+        "speed_squared_decimal": 0.9732752314994942
+      },
+      {
+        "X": "3/4",
+        "pressure": "49233/65536",
+        "density": "51663/65536",
+        "speed_squared": "1051/1780",
+        "speed_squared_decimal": 0.5904494382022472
+      }
+    ]
+  }
+]

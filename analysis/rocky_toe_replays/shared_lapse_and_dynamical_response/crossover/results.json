@@ -1,0 +1,253 @@
+{
+  "simultaneous": [
+    {
+      "delta_over_g": 0.08,
+      "cutoff": 11719,
+      "electric_ratio": 0.998868629059438,
+      "neutral_gap": 1.41341310915067,
+      "normalized_combined_ratio": 1.0000003208630739,
+      "coherence_residual_estimate": 2.519820791358217e-11
+    },
+    {
+      "delta_over_g": 0.12,
+      "cutoff": 3473,
+      "electric_ratio": 0.9974544145528135,
+      "neutral_gap": 1.4124112636624477,
+      "normalized_combined_ratio": 1.0000016298440944,
+      "coherence_residual_estimate": 2.9048013426404754e-12
+    },
+    {
+      "delta_over_g": 0.18,
+      "cutoff": 1029,
+      "electric_ratio": 0.9942724232272326,
+      "neutral_gap": 1.41015187594987,
+      "normalized_combined_ratio": 1.0000083142942537,
+      "coherence_residual_estimate": 6.906796957262034e-13
+    },
+    {
+      "delta_over_g": 0.25,
+      "cutoff": 384,
+      "electric_ratio": 0.9889513708271758,
+      "neutral_gap": 1.4063572653283274,
+      "normalized_combined_ratio": 1.0000313391825593,
+      "coherence_residual_estimate": 5.707217313583449e-13
+    },
+    {
+      "delta_over_g": 0.35,
+      "cutoff": 140,
+      "electric_ratio": 0.9783441987464296,
+      "neutral_gap": 1.398730358911577,
+      "normalized_combined_ratio": 1.00012358147156,
+      "coherence_residual_estimate": 3.63904217538368e-14
+    },
+    {
+      "delta_over_g": 0.5,
+      "cutoff": 48,
+      "electric_ratio": 0.9558000451914586,
+      "neutral_gap": 1.3822294222600422,
+      "normalized_combined_ratio": 1.000545345666416,
+      "coherence_residual_estimate": 2.366311893772933e-14
+    },
+    {
+      "delta_over_g": 0.75,
+      "cutoff": 30,
+      "electric_ratio": 0.900490580837788,
+      "neutral_gap": 1.3398440892909984,
+      "normalized_combined_ratio": 1.0032303005903813,
+      "coherence_residual_estimate": 1.1124762072803689e-14
+    },
+    {
+      "delta_over_g": 1.0,
+      "cutoff": 30,
+      "electric_ratio": 0.8225383940908522,
+      "neutral_gap": 1.2771709331712375,
+      "normalized_combined_ratio": 1.0085283773197875,
+      "coherence_residual_estimate": 9.803620433036474e-14
+    },
+    {
+      "delta_over_g": 1.25,
+      "cutoff": 30,
+      "electric_ratio": 0.7133088792763995,
+      "neutral_gap": 1.2437722317338227,
+      "normalized_combined_ratio": 0.9222016876051622,
+      "coherence_residual_estimate": 1.0829647222047711e-14
+    },
+    {
+      "delta_over_g": 1.5,
+      "cutoff": 30,
+      "electric_ratio": 0.5509985733190034,
+      "neutral_gap": 1.3551193156975678,
+      "normalized_combined_ratio": 0.6001024483023705,
+      "coherence_residual_estimate": 6.798300482583395e-14
+    },
+    {
+      "delta_over_g": 2.0,
+      "cutoff": 30,
+      "electric_ratio": 0.23740484928153957,
+      "neutral_gap": 2.050477380346336,
+      "normalized_combined_ratio": 0.11293007480654496,
+      "coherence_residual_estimate": 2.4239557679986034e-14
+    },
+    {
+      "delta_over_g": 3.0,
+      "cutoff": 30,
+      "electric_ratio": 0.04927769570424021,
+      "neutral_gap": 4.5045666714234684,
+      "normalized_combined_ratio": 0.004857069843864508,
+      "coherence_residual_estimate": 1.2857361076474806e-13
+    },
+    {
+      "delta_over_g": 4.0,
+      "cutoff": 30,
+      "electric_ratio": 0.015621663264817202,
+      "neutral_gap": 8.00081369848756,
+      "normalized_combined_ratio": 0.00048807768495766606,
+      "coherence_residual_estimate": 1.4407467864329298e-13
+    },
+    {
+      "delta_over_g": 8.0,
+      "cutoff": 30,
+      "electric_ratio": 0.0009765616850938204,
+      "neutral_gap": 32.000012715650115,
+      "normalized_combined_ratio": 1.9073455253774199e-06,
+      "coherence_residual_estimate": 2.3876809290879015e-13
+    }
+  ],
+  "numerical_thresholds": {
+    "0.99": 0.23784066842234797,
+    "0.95": 0.5317846608248292,
+    "0.9": 0.7518435049962786,
+    "0.5": 1.5688130482057523,
+    "0.1": 2.5093268743876513
+  },
+  "false_positive": {
+    "delta_over_g": 1.0903264379094593,
+    "cutoff": 30,
+    "electric_ratio": 0.7878890572355257,
+    "neutral_gap": 1.2553000097471427,
+    "normalized_combined_ratio": 0.9999999999999205,
+    "coherence_residual_estimate": 8.507296882046514e-14
+  },
+  "finite": [
+    {
+      "delta_over_g": 0.5,
+      "K": 18,
+      "g": 0.6981317007977318,
+      "electric_ratio": 0.8633476053566765,
+      "lower_hellmann_feynman": 0.8633404012958399,
+      "upper_hellmann_feynman": 0.8633547032872223
+    },
+    {
+      "delta_over_g": 0.5,
+      "K": 36,
+      "g": 0.3490658503988659,
+      "electric_ratio": 0.9524212165365282,
+      "lower_hellmann_feynman": 0.9523886952018413,
+      "upper_hellmann_feynman": 0.9524536558187015
+    },
+    {
+      "delta_over_g": 0.5,
+      "K": 72,
+      "g": 0.17453292519943295,
+      "electric_ratio": 0.955637888650159,
+      "lower_hellmann_feynman": 0.9556273603074237,
+      "upper_hellmann_feynman": 0.955648411980549
+    },
+    {
+      "delta_over_g": 0.5,
+      "K": 144,
+      "g": 0.08726646259971647,
+      "electric_ratio": 0.955759504679444,
+      "lower_hellmann_feynman": 0.9557568738490981,
+      "upper_hellmann_feynman": 0.9557621352013094
+    },
+    {
+      "delta_over_g": 0.5,
+      "K": 288,
+      "g": 0.04363323129985824,
+      "electric_ratio": 0.9557899099197276,
+      "lower_hellmann_feynman": 0.9557892523409758,
+      "upper_hellmann_feynman": 0.9557905675811467
+    },
+    {
+      "delta_over_g": 1.0,
+      "K": 18,
+      "g": 0.3490658503988659,
+      "electric_ratio": 0.8086327473306716,
+      "lower_hellmann_feynman": 0.8080827262624204,
+      "upper_hellmann_feynman": 0.8091771711178345
+    },
+    {
+      "delta_over_g": 1.0,
+      "K": 36,
+      "g": 0.17453292519943295,
+      "electric_ratio": 0.8218444788022412,
+      "lower_hellmann_feynman": 0.8216721058563281,
+      "upper_hellmann_feynman": 0.8220165096810426
+    },
+    {
+      "delta_over_g": 1.0,
+      "K": 72,
+      "g": 0.08726646259971647,
+      "electric_ratio": 0.8223649179458942,
+      "lower_hellmann_feynman": 0.8223219119396262,
+      "upper_hellmann_feynman": 0.8224079026206307
+    },
+    {
+      "delta_over_g": 1.0,
+      "K": 144,
+      "g": 0.04363323129985824,
+      "electric_ratio": 0.8224950249685015,
+      "lower_hellmann_feynman": 0.822484278880091,
+      "upper_hellmann_feynman": 0.8225057696705311
+    },
+    {
+      "delta_over_g": 1.0,
+      "K": 288,
+      "g": 0.02181661564992912,
+      "electric_ratio": 0.8225275513803902,
+      "lower_hellmann_feynman": 0.8225248656207914,
+      "upper_hellmann_feynman": 0.8225302378887206
+    },
+    {
+      "delta_over_g": 2.0,
+      "K": 18,
+      "g": 0.17453292519943295,
+      "electric_ratio": 0.23517653373785352,
+      "lower_hellmann_feynman": 0.23354897565332244,
+      "upper_hellmann_feynman": 0.23680170219312463
+    },
+    {
+      "delta_over_g": 2.0,
+      "K": 36,
+      "g": 0.08726646259971647,
+      "electric_ratio": 0.2368468232400934,
+      "lower_hellmann_feynman": 0.23643927014899668,
+      "upper_hellmann_feynman": 0.23725422574518823
+    },
+    {
+      "delta_over_g": 2.0,
+      "K": 72,
+      "g": 0.04363323129985824,
+      "electric_ratio": 0.23726526683597496,
+      "lower_hellmann_feynman": 0.23716333805952283,
+      "upper_hellmann_feynman": 0.23736718622770153
+    },
+    {
+      "delta_over_g": 2.0,
+      "K": 144,
+      "g": 0.02181661564992912,
+      "electric_ratio": 0.23736994791372049,
+      "lower_hellmann_feynman": 0.23734446420458344,
+      "upper_hellmann_feynman": 0.2373954330699136
+    },
+    {
+      "delta_over_g": 2.0,
+      "K": 288,
+      "g": 0.01090830782496456,
+      "electric_ratio": 0.2373961103641057,
+      "lower_hellmann_feynman": 0.23738975255792824,
+      "upper_hellmann_feynman": 0.23740249520062176
+    }
+  ]
+}
