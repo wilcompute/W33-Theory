@@ -1,0 +1,21 @@
+function deepExtras(){
+ const m=x=>(x%3+3)%3,ok=(x,s)=>{if(!x)throw Error(s)},v=i=>Array.from({length:4},(_,j)=>Math.floor(i/3**j)%3),idx=a=>a.reduce((s,x,i)=>s+m(x)*3**i,0),dot=(a,b)=>m(a.reduce((s,x,i)=>s+x*b[i],0)),can=i=>{let a=v(i),k=a.find(Boolean);return idx(a.map(x=>k*x))};
+ const pts=[...new Set(Array.from({length:80},(_,i)=>can(i+1)))].sort((a,b)=>a-b),iso=pts.filter(i=>dot(v(i),v(i))===0),planes=new Map();
+ for(let i of iso)for(let j of iso)if(i<j&&dot(v(i),v(j))===0){let p=[...new Set(Array.from({length:9},(_,k)=>idx(v(i).map((x,l)=>x*(k%3)+v(j)[l]*Math.floor(k/3)))))].sort((a,b)=>a-b);planes.set(p.join(","),p)}
+ let pl=[...planes.values()],adj=pl.map((p,i)=>pl.map((q,j)=>+(i!==j&&p.filter(x=>q.includes(x)).length===3))),color=adj[0].map((x,i)=>x?1:0),inc=iso.map(i=>pl.flatMap((p,j)=>p.includes(i)?[j]:[]));ok(iso.length===16&&pl.length===8&&inc.every(a=>a.length===2)&&adj.every((r,i)=>r.every((x,j)=>x===+(color[i]!==color[j]))),"glue grid");
+ let zero=Array(4).fill(0),tetracode=pl.find(p=>p.includes(idx([0,1,1,1]))&&p.includes(idx([1,0,1,2])));ok(tetracode,"repo glue");
+ let masses=[];for(let r of [.1,.5,1,2,10])masses.push({glueWeight:r,E6TracePerRank:24+36*r,A2TracePerRank:6+54*r,ratio:(24+36*r)/(6+54*r)});
+ // Phase graphs: Singer quotient and symplectic generalized quadrangle.
+ const sp=(a,b)=>m(a[0]*b[2]-a[2]*b[0]+a[1]*b[3]-a[3]*b[1]),S=[0,1,4,13],diff=new Set(S.flatMap(a=>S.filter(b=>b!==a).map(b=>(a-b+40)%40)));
+ let graphs=[["W33",pts.map((a,i)=>pts.flatMap((b,j)=>i!==j&&sp(v(a),v(b))===0?[j]:[]))],["Singer40",pts.map((_,i)=>[...diff].map(d=>(i+d)%40))]];
+ let cuts=[];for(let [name,G] of graphs){let masks=G.map(a=>a.reduce((s,j)=>s|(1n<<BigInt(j)),0n)),tri=0;for(let i=0;i<40;i++)for(let j of G[i])for(let k of G[j])if(G[i].includes(k))tri++;let hist=Array.from({length:5},()=>({}));function visit(start,selected,cut,depth){hist[depth][cut]=(hist[depth][cut]||0)+1;if(depth===4)return;for(let i=start;i<40;i++){let a=masks[i]&selected,n=0;while(a){a&=a-1n;n++}visit(i+1,selected|(1n<<BigInt(i)),cut+12-2*n,depth+1)}}visit(0,0n,0,0);cuts.push({name,triangles:tri/6,hist})}
+ // exact finite Ising 4x4 square / triangular lattice (periodic)
+ let thermal=[];for(let kind of ["square","triangular"]){let ed=[];for(let x=0;x<4;x++)for(let y=0;y<4;y++){let i=x+4*y;for(let [dx,dy] of kind==="square"?[[1,0],[0,1]]:[[1,0],[0,1],[1,1]])ed.push([i,(x+dx)%4+4*((y+dy)%4)])}let counts=new Map();for(let s=0;s<65536;s++){let k=0,n=0;for(let [a,b] of ed)k+=((s>>a)^(s>>b))&1;for(let i=0;i<16;i++)n+=(s>>i)&1;let key=32*k+n;counts.set(key,(counts.get(key)||0)+1)}for(let b of [.4,.6,.9,1.2,2]){let Z=0,M=0,P=0;for(let [key,n] of counts){let k=Math.floor(key/32),p=n*Math.exp(-b*k);Z+=p;M+=p*Math.abs(1-2*(key%32)/16);P+=k===0?p:0}thermal.push({kind,betaDelta:b,meanAbsMagnetization:M/Z,perfect:P/Z})}}
+ const critical=Math.log(1+Math.sqrt(2)),mag=[.6,.9,1.2,2,4].map(b=>({betaDelta:b,squareThermoM:b<=critical?0:(1-1/Math.sinh(b)**4)**.125}));
+ // canonical scalar with exact LCDM H, f fraction of fiducial matter, and perturbations.
+ function background(N,e){let a=Math.exp(N),z=a*a/(1+a*a),f=1-e*z,df=-2*e*z*(1-z),Om=.3/(.3+.7*a**3),phi=Math.sqrt(3*Om*(1-f)),q=df/f,beta=e?q/phi:0;return {a,f,Om,matter:Om*f,phiPrime:phi,beta,massSlope:q,wScalar:-.7/(.7+.3*a**-3*(1-f)),H2:.3*a**-3+.7,V:2.1+1.5*.3*a**-3*(1-f)}}
+ function evolve(e,h){let N=-Math.log(100),g=[.01,.01],hist=[];while(N<-1e-12){let step=Math.min(h,-N),F=(n,[d,p])=>{let b=background(n,e);return [p,-(2-1.5*b.Om+b.massSlope)*p+1.5*b.matter*(1+2*b.beta*b.beta)*d]},add=(a,b,k)=>a.map((x,i)=>x+k*b[i]),a=F(N,g),b=F(N+step/2,add(g,a,step/2)),c=F(N+step/2,add(g,b,step/2)),d=F(N+step,add(g,c,step));g=g.map((x,i)=>x+step*(a[i]+2*b[i]+2*c[i]+d[i])/6);N+=step}return g}
+ let baseline=evolve(0,.0025)[0],cosmo=[];for(let e of [0,.05,.2,.5,.9]){let b=background(0,e),g=evolve(e,.005),fine=evolve(e,.0025);cosmo.push({epsilon:e,...b,growthRatio:g[0]/baseline,growthRate:g[1]/g[0],stepHalvingError:Math.hypot(g[0]-fine[0],g[1]-fine[1]),forceRatio:1+2*b.beta*b.beta})}
+ return {glue:{isotropicLines:iso.length,completions:pl,adjacency:adj,incidence:inc,repoTetracode:tetracode,masses},phase:{cuts,thermal,critical,mag},cosmo};
+}
+console.log(JSON.stringify(deepExtras(),null,2));

@@ -1,0 +1,389 @@
+{
+  "logicalTests": 81,
+  "swapTests": 81,
+  "rings": [
+    {
+      "L": 3,
+      "flux": 0,
+      "minDefects": 0,
+      "groundDegeneracy": 3,
+      "hist": [
+        3,
+        0,
+        18,
+        6
+      ]
+    },
+    {
+      "L": 3,
+      "flux": 1,
+      "minDefects": 1,
+      "groundDegeneracy": 9,
+      "hist": [
+        0,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "L": 3,
+      "flux": 2,
+      "minDefects": 1,
+      "groundDegeneracy": 9,
+      "hist": [
+        0,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "L": 4,
+      "flux": 0,
+      "minDefects": 0,
+      "groundDegeneracy": 3,
+      "hist": [
+        3,
+        0,
+        36,
+        24,
+        18
+      ]
+    },
+    {
+      "L": 4,
+      "flux": 1,
+      "minDefects": 1,
+      "groundDegeneracy": 12,
+      "hist": [
+        0,
+        12,
+        18,
+        36,
+        15
+      ]
+    },
+    {
+      "L": 4,
+      "flux": 2,
+      "minDefects": 1,
+      "groundDegeneracy": 12,
+      "hist": [
+        0,
+        12,
+        18,
+        36,
+        15
+      ]
+    },
+    {
+      "L": 5,
+      "flux": 0,
+      "minDefects": 0,
+      "groundDegeneracy": 3,
+      "hist": [
+        3,
+        0,
+        60,
+        60,
+        90,
+        30
+      ]
+    },
+    {
+      "L": 5,
+      "flux": 1,
+      "minDefects": 1,
+      "groundDegeneracy": 15,
+      "hist": [
+        0,
+        15,
+        30,
+        90,
+        75,
+        33
+      ]
+    },
+    {
+      "L": 5,
+      "flux": 2,
+      "minDefects": 1,
+      "groundDegeneracy": 15,
+      "hist": [
+        0,
+        15,
+        30,
+        90,
+        75,
+        33
+      ]
+    },
+    {
+      "L": 6,
+      "flux": 0,
+      "minDefects": 0,
+      "groundDegeneracy": 3,
+      "hist": [
+        3,
+        0,
+        90,
+        120,
+        270,
+        180,
+        66
+      ]
+    },
+    {
+      "L": 6,
+      "flux": 1,
+      "minDefects": 1,
+      "groundDegeneracy": 18,
+      "hist": [
+        0,
+        18,
+        45,
+        180,
+        225,
+        198,
+        63
+      ]
+    },
+    {
+      "L": 6,
+      "flux": 2,
+      "minDefects": 1,
+      "groundDegeneracy": 18,
+      "hist": [
+        0,
+        18,
+        45,
+        180,
+        225,
+        198,
+        63
+      ]
+    },
+    {
+      "L": 7,
+      "flux": 0,
+      "minDefects": 0,
+      "groundDegeneracy": 3,
+      "hist": [
+        3,
+        0,
+        126,
+        210,
+        630,
+        630,
+        462,
+        126
+      ]
+    },
+    {
+      "L": 7,
+      "flux": 1,
+      "minDefects": 1,
+      "groundDegeneracy": 21,
+      "hist": [
+        0,
+        21,
+        63,
+        315,
+        525,
+        693,
+        441,
+        129
+      ]
+    },
+    {
+      "L": 7,
+      "flux": 2,
+      "minDefects": 1,
+      "groundDegeneracy": 21,
+      "hist": [
+        0,
+        21,
+        63,
+        315,
+        525,
+        693,
+        441,
+        129
+      ]
+    },
+    {
+      "L": 8,
+      "flux": 0,
+      "minDefects": 0,
+      "groundDegeneracy": 3,
+      "hist": [
+        3,
+        0,
+        168,
+        336,
+        1260,
+        1680,
+        1848,
+        1008,
+        258
+      ]
+    },
+    {
+      "L": 8,
+      "flux": 1,
+      "minDefects": 1,
+      "groundDegeneracy": 24,
+      "hist": [
+        0,
+        24,
+        84,
+        504,
+        1050,
+        1848,
+        1764,
+        1032,
+        255
+      ]
+    },
+    {
+      "L": 8,
+      "flux": 2,
+      "minDefects": 1,
+      "groundDegeneracy": 24,
+      "hist": [
+        0,
+        24,
+        84,
+        504,
+        1050,
+        1848,
+        1764,
+        1032,
+        255
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "theta": 0.2,
+      "maxNorm": 8.881784197001252e-16,
+      "samples": [
+        {
+          "t": 4,
+          "variance": 1.2939424048851667,
+          "return": 0.20896272951438938,
+          "support": 16
+        },
+        {
+          "t": 8,
+          "variance": 5.107473219746638,
+          "return": 0.10045608190038463,
+          "support": 25
+        },
+        {
+          "t": 16,
+          "variance": 20.417858403573565,
+          "return": 0.05822474710875391,
+          "support": 36
+        },
+        {
+          "t": 24,
+          "variance": 45.933232665066086,
+          "return": 0.04300730482066387,
+          "support": 45
+        }
+      ]
+    },
+    {
+      "theta": 0.5,
+      "maxNorm": 3.9968028886505635e-15,
+      "samples": [
+        {
+          "t": 4,
+          "variance": 7.8816522224022965,
+          "return": 0.14554766248829126,
+          "support": 16
+        },
+        {
+          "t": 8,
+          "variance": 31.430271360028158,
+          "return": 0.027822533398231777,
+          "support": 32
+        },
+        {
+          "t": 16,
+          "variance": 125.40108664862868,
+          "return": 0.02783237535242669,
+          "support": 56
+        },
+        {
+          "t": 24,
+          "variance": 282.131576066014,
+          "return": 0.0029548860703643588,
+          "support": 76
+        }
+      ]
+    },
+    {
+      "theta": 1,
+      "maxNorm": 1.9984014443252818e-15,
+      "samples": [
+        {
+          "t": 4,
+          "variance": 29.92514261676825,
+          "return": 0.022626537852029772,
+          "support": 16
+        },
+        {
+          "t": 8,
+          "variance": 117.87553370206601,
+          "return": 0.01899565229931273,
+          "support": 32
+        },
+        {
+          "t": 16,
+          "variance": 470.97026535197307,
+          "return": 0.012167551992037772,
+          "support": 64
+        },
+        {
+          "t": 24,
+          "variance": 1059.4283454965846,
+          "return": 0.008469847723909912,
+          "support": 96
+        }
+      ]
+    },
+    {
+      "theta": 1.5707963267948966,
+      "maxNorm": 0,
+      "samples": [
+        {
+          "t": 4,
+          "variance": 64,
+          "return": 2.2492794056899424e-64,
+          "support": 1
+        },
+        {
+          "t": 8,
+          "variance": 256,
+          "return": 8.99711762275977e-64,
+          "support": 1
+        },
+        {
+          "t": 16,
+          "variance": 1024,
+          "return": 3.598847049103908e-63,
+          "support": 1
+        },
+        {
+          "t": 24,
+          "variance": 2304,
+          "return": 8.097405860483784e-63,
+          "support": 1
+        }
+      ]
+    }
+  ]
+}

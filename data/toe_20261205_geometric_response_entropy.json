@@ -1,0 +1,77 @@
+{
+  "base": {
+    "n": 81,
+    "cross": 72,
+    "cut": 1296,
+    "bell": 33,
+    "classical": 0,
+    "mixed": 81,
+    "pureZ": 33
+  },
+  "deformations": {
+    "remove": {
+      "{\"n\":-1,\"cross\":0,\"cut\":16,\"bell\":-1,\"classical\":2,\"mixed\":-1,\"pureZ\":0}": 81
+    },
+    "add": {
+      "{\"n\":1,\"cross\":2,\"cut\":-6,\"bell\":1,\"classical\":0,\"mixed\":1,\"pureZ\":1}": 48,
+      "{\"n\":1,\"cross\":8,\"cut\":48,\"bell\":1,\"classical\":0,\"mixed\":1,\"pureZ\":1}": 1
+    },
+    "swap": {
+      "{\"n\":0,\"cross\":2,\"cut\":12,\"bell\":0,\"classical\":2,\"mixed\":0,\"pureZ\":1}": 192,
+      "{\"n\":0,\"cross\":8,\"cut\":64,\"bell\":0,\"classical\":2,\"mixed\":0,\"pureZ\":1}": 12,
+      "{\"n\":0,\"cross\":2,\"cut\":10,\"bell\":0,\"classical\":2,\"mixed\":0,\"pureZ\":1}": 384
+    }
+  },
+  "swapSamples": 588,
+  "starInfo": {
+    "n": 13,
+    "cross": 52,
+    "cut": 468,
+    "bell": 12,
+    "classical": 0,
+    "mixed": 12,
+    "pureZ": 12
+  },
+  "thermal": [
+    {
+      "betaDelta": 0.25,
+      "localCheckMean": 0.1243530017715962,
+      "entropyBits": 12.988816392650852,
+      "flippedRelativeEntropyNats": 0.031088250442899038,
+      "localModularEnergyDifference": 0.031088250442899038,
+      "physicalSingleZEnergyZeroTemperature": 4
+    },
+    {
+      "betaDelta": 0.5,
+      "localCheckMean": 0.24491866240370913,
+      "entropyBits": 12.956286539380729,
+      "flippedRelativeEntropyNats": 0.1224593312018546,
+      "localModularEnergyDifference": 0.1224593312018546,
+      "physicalSingleZEnergyZeroTemperature": 4
+    },
+    {
+      "betaDelta": 1,
+      "localCheckMean": 0.462117157260076,
+      "entropyBits": 12.83994153798312,
+      "flippedRelativeEntropyNats": 0.4621171572601538,
+      "localModularEnergyDifference": 0.4621171572601538,
+      "physicalSingleZEnergyZeroTemperature": 4
+    },
+    {
+      "betaDelta": 2,
+      "localCheckMean": 0.7616043991451442,
+      "entropyBits": 12.527050563024424,
+      "flippedRelativeEntropyNats": 1.5232459500980755,
+      "localModularEnergyDifference": 1.5232459500980755,
+      "physicalSingleZEnergyZeroTemperature": 4
+    },
+    {
+      "betaDelta": 4,
+      "localCheckMean": 0.977779216777617,
+      "entropyBits": 12.08806759971701,
+      "flippedRelativeEntropyNats": 4.388959383548872,
+      "localModularEnergyDifference": 4.388959383548872,
+      "physicalSingleZEnergyZeroTemperature": 4
+    }
+  ]
+}
