@@ -1,0 +1,122 @@
+{
+  "meshes": [
+    {
+      "L": 6,
+      "vertices": 49,
+      "triangles": 72,
+      "interior_continuum_error": 0.0729918103282205,
+      "patch_area_ratio": 11.463390273314998,
+      "metric_blind_error": 0.6425258270144851,
+      "overlap_omitting_error": 0.02582842402613339,
+      "reversibility_error": 6.938893903907228e-18,
+      "trace": [
+        {
+          "step": 0.0064,
+          "one_loop_error": 0.0155289065231764,
+          "paired_loop_error": 0.0004945477879227944,
+          "paired_normal_error": 5.064271794854658e-05
+        },
+        {
+          "step": 0.0032,
+          "one_loop_error": 0.007633982503864711,
+          "paired_loop_error": 0.00012340846793190696,
+          "paired_normal_error": 1.2664544301170012e-05
+        },
+        {
+          "step": 0.0016,
+          "one_loop_error": 0.0037851565299527046,
+          "paired_loop_error": 3.082987218205879e-05,
+          "paired_normal_error": 3.167140390368268e-06
+        },
+        {
+          "step": 0.0008,
+          "one_loop_error": 0.0018847146573968132,
+          "paired_loop_error": 7.705074478225882e-06,
+          "paired_normal_error": 7.918852114024294e-07
+        }
+      ]
+    },
+    {
+      "L": 12,
+      "vertices": 169,
+      "triangles": 288,
+      "interior_continuum_error": 0.022974171964054574,
+      "patch_area_ratio": 23.141122398924047,
+      "metric_blind_error": 0.641645129407372,
+      "overlap_omitting_error": 0.013243265204655463,
+      "reversibility_error": 1.1102230246251565e-16,
+      "trace": [
+        {
+          "step": 0.0064,
+          "one_loop_error": 0.01744022929343958,
+          "paired_loop_error": 0.0005930903234071527,
+          "paired_normal_error": 6.442746868812535e-05
+        },
+        {
+          "step": 0.0032,
+          "one_loop_error": 0.008579087793347484,
+          "paired_loop_error": 0.00014824694184822906,
+          "paired_normal_error": 1.609668180652113e-05
+        },
+        {
+          "step": 0.0016,
+          "one_loop_error": 0.004255119494726234,
+          "paired_loop_error": 3.7066272346120144e-05,
+          "paired_normal_error": 4.0235260491752745e-06
+        },
+        {
+          "step": 0.0008,
+          "one_loop_error": 0.0021190548134712994,
+          "paired_loop_error": 9.267614601848884e-06,
+          "paired_normal_error": 1.005837321179509e-06
+        }
+      ]
+    },
+    {
+      "L": 24,
+      "vertices": 625,
+      "triangles": 1152,
+      "interior_continuum_error": 0.00865389825053739,
+      "patch_area_ratio": 25.751069387432725,
+      "metric_blind_error": 0.6534743800678229,
+      "overlap_omitting_error": 0.0044850878811969475,
+      "reversibility_error": 2.220446049250313e-16,
+      "trace": [
+        {
+          "step": 0.0064,
+          "one_loop_error": 0.01990385689881058,
+          "paired_loop_error": 0.0006532931858816982,
+          "paired_normal_error": 6.706035193620834e-05
+        },
+        {
+          "step": 0.0032,
+          "one_loop_error": 0.009781920677682354,
+          "paired_loop_error": 0.00016346370289033185,
+          "paired_normal_error": 1.674586768757487e-05
+        },
+        {
+          "step": 0.0016,
+          "one_loop_error": 0.0048495103273010765,
+          "paired_loop_error": 4.089219199643335e-05,
+          "paired_normal_error": 4.185048240250636e-06
+        },
+        {
+          "step": 0.0008,
+          "one_loop_error": 0.0024145204127926645,
+          "paired_loop_error": 1.022688134644234e-05,
+          "paired_normal_error": 1.0461450001691963e-06
+        }
+      ]
+    }
+  ],
+  "same_normals_anisotropic_flat_case": {
+    "normal_difference": 0.0,
+    "wrong_metric_blind_inf": 1.339898313653292,
+    "finite_loop_inf": 4.082568165753031e-07
+  },
+  "inverse_metric_loop_control": {
+    "finite_metric_error": 1.2636620320138903e-05,
+    "ignoring_normal_overlap_error": 0.050886231800188586,
+    "local_min_det_overlap_matrix": 1.0058864416135356
+  }
+}

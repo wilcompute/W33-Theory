@@ -1,0 +1,167 @@
+{
+  "link_basis_cases": 75,
+  "plaquette_tests": 5,
+  "constant_coin": {
+    "3": {
+      "states_after_ticks": [
+        1,
+        243,
+        486,
+        486
+      ],
+      "outcomes": [
+        [
+          [
+            1,
+            4,
+            "L"
+          ],
+          0.5
+        ],
+        [
+          [
+            4,
+            1,
+            "R"
+          ],
+          0.5
+        ]
+      ],
+      "reflection_probability": 0.5,
+      "central_flux_distribution_conditioned_on_plus_direction": {
+        "L": [
+          0.148902248932,
+          0.719759645146,
+          0.131338105922
+        ],
+        "R": [
+          0.148902248932,
+          0.131338105922,
+          0.719759645146
+        ]
+      },
+      "expected_nonzero_electric_links": 4.613975624019
+    },
+    "4": {
+      "states_after_ticks": [
+        1,
+        243,
+        243,
+        486
+      ],
+      "outcomes": [
+        [
+          [
+            2,
+            4,
+            "L"
+          ],
+          0.5
+        ],
+        [
+          [
+            4,
+            2,
+            "R"
+          ],
+          0.5
+        ]
+      ],
+      "reflection_probability": 0.5,
+      "central_flux_distribution_conditioned_on_plus_direction": {
+        "L": [
+          0.089186745236,
+          0.836926286502,
+          0.073886968262
+        ],
+        "R": [
+          0.089186745236,
+          0.073886968262,
+          0.836926286502
+        ]
+      },
+      "expected_nonzero_electric_links": 3.316625805774
+    }
+  },
+  "sourced_odd": {
+    "states_after_ticks": [
+      1,
+      243,
+      486,
+      486
+    ],
+    "outcomes": [
+      [
+        [
+          1,
+          4,
+          "L"
+        ],
+        0.292660553708
+      ],
+      [
+        [
+          4,
+          1,
+          "R"
+        ],
+        0.707339446292
+      ]
+    ],
+    "reflection_probability": 0.292660553708,
+    "central_flux_distribution_conditioned_on_plus_direction": {
+      "L": [
+        0.171074297399,
+        0.649061752316,
+        0.179863950285
+      ],
+      "R": [
+        0.135810504748,
+        0.115779846393,
+        0.74840964886
+      ]
+    },
+    "expected_nonzero_electric_links": 4.618494897727
+  },
+  "zero_plaquette_control": {
+    "states_after_ticks": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "outcomes": [
+      [
+        [
+          1,
+          4,
+          "L"
+        ],
+        0.25
+      ],
+      [
+        [
+          4,
+          1,
+          "R"
+        ],
+        0.75
+      ]
+    ],
+    "reflection_probability": 0.25,
+    "central_flux_distribution_conditioned_on_plus_direction": {
+      "L": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "R": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "expected_nonzero_electric_links": 3.0
+  },
+  "sourced_closed_form": 0.292660553708
+}

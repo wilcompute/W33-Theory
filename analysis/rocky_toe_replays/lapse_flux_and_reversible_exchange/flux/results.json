@@ -1,0 +1,260 @@
+{
+  "cut": [
+    {
+      "L": 3,
+      "order_link_shifts": 9,
+      "power_g": 34,
+      "total_prefix_weight": "15507/204800",
+      "coefficient_without_g_over_delta": "46521/409600",
+      "min_boundary": 4,
+      "max_boundary": 12
+    },
+    {
+      "L": 4,
+      "order_link_shifts": 16,
+      "power_g": 62,
+      "total_prefix_weight": "5634403158554699/485432135516160000",
+      "coefficient_without_g_over_delta": "5634403158554699/242716067758080000",
+      "min_boundary": 4,
+      "max_boundary": 32
+    }
+  ],
+  "clocks": [
+    {
+      "L": 3,
+      "K": 9,
+      "rows": [
+        {
+          "m": 0,
+          "accepted": 143,
+          "trials": 400
+        },
+        {
+          "m": 1,
+          "accepted": 56,
+          "trials": 400
+        },
+        {
+          "m": -1,
+          "accepted": 59,
+          "trials": 400
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "K": 18,
+      "rows": [
+        {
+          "m": 0,
+          "accepted": 228,
+          "trials": 400
+        },
+        {
+          "m": 1,
+          "accepted": 97,
+          "trials": 400
+        },
+        {
+          "m": -1,
+          "accepted": 100,
+          "trials": 400
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "K": 36,
+      "rows": [
+        {
+          "m": 0,
+          "accepted": 331,
+          "trials": 400
+        },
+        {
+          "m": 1,
+          "accepted": 273,
+          "trials": 400
+        },
+        {
+          "m": -1,
+          "accepted": 264,
+          "trials": 400
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "K": 72,
+      "rows": [
+        {
+          "m": 0,
+          "accepted": 396,
+          "trials": 400
+        },
+        {
+          "m": 1,
+          "accepted": 354,
+          "trials": 400
+        },
+        {
+          "m": -1,
+          "accepted": 363,
+          "trials": 400
+        }
+      ]
+    }
+  ],
+  "wall": [
+    {
+      "L": 3,
+      "g": 0.025,
+      "electric_gap": 0.00010416666666666669,
+      "magnetic_gap": 10527.578027828646,
+      "photon_gap": 1.7320508075688772,
+      "free_determinant": 1.4621636149762012,
+      "wall_relative_magnetic": 2.2946036702642986e-17,
+      "wall_relative_photon": 1.4674582208848422e-59
+    },
+    {
+      "L": 3,
+      "g": 0.05,
+      "electric_gap": 0.00041666666666666675,
+      "magnetic_gap": 2631.8945069571614,
+      "photon_gap": 1.7320508075688772,
+      "free_determinant": 1.4621636149762012,
+      "wall_relative_magnetic": 4.746916245028029e-06,
+      "wall_relative_photon": 3.3654272000682145e-14
+    },
+    {
+      "L": 3,
+      "g": 0.1,
+      "electric_gap": 0.001666666666666667,
+      "magnetic_gap": 657.9736267392904,
+      "photon_gap": 1.7320508075688772,
+      "free_determinant": 1.4621636149762012,
+      "wall_relative_magnetic": null,
+      "wall_relative_photon": 0.0075075104969332136
+    },
+    {
+      "L": 4,
+      "g": 0.025,
+      "electric_gap": 7.812500000000002e-05,
+      "magnetic_gap": 7895.683520871485,
+      "photon_gap": 1.414213562373095,
+      "free_determinant": 1.2337005501361697,
+      "wall_relative_magnetic": 7.239247028828657e-51,
+      "wall_relative_photon": 6.42129611063188e-59
+    },
+    {
+      "L": 4,
+      "g": 0.05,
+      "electric_gap": 0.00031250000000000006,
+      "magnetic_gap": 1973.9208802178712,
+      "photon_gap": 1.414213562373095,
+      "free_determinant": 1.2337005501361697,
+      "wall_relative_magnetic": 1.7163821976527535e-14,
+      "wall_relative_photon": 6.73502680608231e-14
+    },
+    {
+      "L": 4,
+      "g": 0.1,
+      "electric_gap": 0.0012500000000000002,
+      "magnetic_gap": 493.4802200544678,
+      "photon_gap": 1.414213562373095,
+      "free_determinant": 1.2337005501361697,
+      "wall_relative_magnetic": 0.0003099205929170056,
+      "wall_relative_photon": 0.012432156162944036
+    },
+    {
+      "L": 6,
+      "g": 0.025,
+      "electric_gap": 5.2083333333333343e-05,
+      "magnetic_gap": 5263.789013914323,
+      "photon_gap": 0.9999999999999999,
+      "free_determinant": 1.0966227112321512,
+      "wall_relative_magnetic": 1.1189319266822783e-86,
+      "wall_relative_photon": 1.6666400780553228e-58
+    },
+    {
+      "L": 6,
+      "g": 0.05,
+      "electric_gap": 0.00020833333333333337,
+      "magnetic_gap": 1315.9472534785807,
+      "photon_gap": 0.9999999999999999,
+      "free_determinant": 1.0966227112321512,
+      "wall_relative_magnetic": 4.1952441515475753e-23,
+      "wall_relative_photon": 1.3523073382565445e-13
+    },
+    {
+      "L": 6,
+      "g": 0.1,
+      "electric_gap": 0.0008333333333333335,
+      "magnetic_gap": 328.9868133696452,
+      "photon_gap": 0.9999999999999999,
+      "free_determinant": 1.0966227112321512,
+      "wall_relative_magnetic": 2.6480264778702134e-06,
+      "wall_relative_photon": 0.02373830353516006
+    },
+    {
+      "L": 8,
+      "g": 0.025,
+      "electric_gap": 3.906250000000001e-05,
+      "magnetic_gap": 3947.8417604357423,
+      "photon_gap": 0.7653668647301796,
+      "free_determinant": 1.053029287545515,
+      "wall_relative_magnetic": 2.1101631268260022e-101,
+      "wall_relative_photon": 2.7092612480153314e-58
+    },
+    {
+      "L": 8,
+      "g": 0.05,
+      "electric_gap": 0.00015625000000000003,
+      "magnetic_gap": 986.9604401089356,
+      "photon_gap": 0.7653668647301796,
+      "free_determinant": 1.053029287545515,
+      "wall_relative_magnetic": 1.827290696393882e-26,
+      "wall_relative_photon": 2.1159700317019147e-13
+    },
+    {
+      "L": 8,
+      "g": 0.1,
+      "electric_gap": 0.0006250000000000001,
+      "magnetic_gap": 246.7401100272339,
+      "photon_gap": 0.7653668647301796,
+      "free_determinant": 1.053029287545515,
+      "wall_relative_magnetic": 7.947458139908457e-07,
+      "wall_relative_photon": 0.03735849901188586
+    },
+    {
+      "L": 12,
+      "g": 0.025,
+      "electric_gap": 2.6041666666666672e-05,
+      "magnetic_gap": 2631.8945069571614,
+      "photon_gap": 0.5176380902050415,
+      "free_determinant": 1.0231629187630802,
+      "wall_relative_magnetic": 2.3483965082265906e-112,
+      "wall_relative_photon": 5.08195637639348e-58
+    },
+    {
+      "L": 12,
+      "g": 0.05,
+      "electric_gap": 0.00010416666666666669,
+      "magnetic_gap": 657.9736267392904,
+      "photon_gap": 0.5176380902050415,
+      "free_determinant": 1.0231629187630802,
+      "wall_relative_magnetic": 1.0358393546021735e-28,
+      "wall_relative_photon": 3.9281972683032005e-13
+    },
+    {
+      "L": 12,
+      "g": 0.1,
+      "electric_gap": 0.00041666666666666675,
+      "magnetic_gap": 164.4934066848226,
+      "photon_gap": 0.5176380902050415,
+      "free_determinant": 1.0231629187630802,
+      "wall_relative_magnetic": 6.762704701945472e-07,
+      "wall_relative_photon": 0.07155809006708991
+    }
+  ]
+}

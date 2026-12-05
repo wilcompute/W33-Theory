@@ -1,0 +1,50 @@
+[
+  {
+    "K": 8,
+    "protected_modes_each_sign": 4,
+    "hard_defect": "289/8",
+    "optimal_defect": "289/32",
+    "suppression": 4.0,
+    "interior_exact": true
+  },
+  {
+    "K": 32,
+    "protected_modes_each_sign": 4,
+    "hard_defect": "4225/8",
+    "optimal_defect": "32",
+    "suppression": 16.50390625,
+    "interior_exact": true
+  },
+  {
+    "K": 32,
+    "protected_modes_each_sign": 16,
+    "hard_defect": "4225/8",
+    "optimal_defect": "4225/128",
+    "suppression": 16.0,
+    "interior_exact": true
+  },
+  {
+    "K": 64,
+    "protected_modes_each_sign": 32,
+    "hard_defect": "16641/8",
+    "optimal_defect": "16641/256",
+    "suppression": 32.0,
+    "interior_exact": true
+  },
+  {
+    "K": 128,
+    "protected_modes_each_sign": 64,
+    "hard_defect": "66049/8",
+    "optimal_defect": "66049/512",
+    "suppression": 64.0,
+    "interior_exact": true
+  },
+  {
+    "K": 256,
+    "protected_modes_each_sign": 128,
+    "hard_defect": "263169/8",
+    "optimal_defect": "263169/1024",
+    "suppression": 128.0,
+    "interior_exact": true
+  }
+]
