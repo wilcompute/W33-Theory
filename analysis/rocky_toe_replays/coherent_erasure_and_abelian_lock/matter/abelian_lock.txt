@@ -1,0 +1,17 @@
+finite lock return difference spin 1 3*M/(2*(M + d)*(4*M + d))
+finite lock return difference spin 3/2 16*M*(4*M + 19*d)/(225*d*(M + d)*(4*M + d))
+square path denominators {(2, 2, 2): 16, (2, 4, 2): 8} prefactor -5/32
+sector 0.5 1 dimension 1296 band 2
+h 0.06 scaled ring [-0.49138855] error 0.0024386056660630206
+h 0.03 scaled ring [-0.49321619] error 0.0006109693402229222
+h 0.015 scaled ring [-0.49367433] error 0.00015283425135503848
+sector 1.0 1 dimension 10000 band 3
+h 0.06 scaled ring [-0.15539881 -0.15539881] error 0.0008511937232091038
+h 0.03 scaled ring [-0.15603665 -0.15603665] error 0.0002133539069784085
+h 0.015 scaled ring [-0.15619665 -0.15619664] error 5.3357254478886285e-05
+sector 1.0 4 dimension 10000 band 3
+h 0.06 scaled ring [-0.15548589 -0.15548589] error 0.0007641132962536434
+h 0.03 scaled ring [-0.15605858 -0.15605858] error 0.00019142181004189185
+h 0.015 scaled ring [-0.15620215 -0.15620214] error 4.785580211541518e-05
+strict num 0.5 dimension 82 4th diag [0.01234648 0.01234647] exact [0.012345679012345678, 0.012345679012345678]
+strict num 1.0 dimension 152 4th diag [-0.03121221  0.12499562 -0.03121221] exact [-0.03125, 0.125, -0.03125]

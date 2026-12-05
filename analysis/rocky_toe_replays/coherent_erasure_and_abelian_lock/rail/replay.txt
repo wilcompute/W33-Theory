@@ -1,0 +1,46 @@
+decode gauge decode-only flag 258
+decode gauge decode-only silent-harmful 24
+decode gauge decode-only silent-harmless 12
+decode gauge prep+decode flag 258
+decode gauge prep+decode silent-harmful 24
+decode gauge prep+decode silent-harmless 12
+decode unrestricted-only decode-only flag 516
+decode unrestricted-only decode-only silent-harmful 78
+decode unrestricted-only prep+decode flag 516
+decode unrestricted-only prep+decode silent-harmful 78
+prep gauge decode-only flag 96
+prep gauge decode-only silent-harmful 12
+prep gauge decode-only silent-harmless 12
+prep gauge prep+decode flag 96
+prep gauge prep+decode silent-harmful 12
+prep gauge prep+decode silent-harmless 12
+prep unrestricted-only decode-only flag 168
+prep unrestricted-only decode-only silent-harmful 48
+prep unrestricted-only prep+decode flag 168
+prep unrestricted-only prep+decode silent-harmful 48
+witness ('decode', 'gauge', 'decode-only') (7, [1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 0])
+witness ('decode', 'gauge', 'prep+decode') (7, [1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 0])
+witness ('decode', 'unrestricted-only', 'decode-only') (6, [0, 0, 0], [1, 0, 0], [0, 0, 0], [1, 0, 0])
+witness ('decode', 'unrestricted-only', 'prep+decode') (6, [0, 0, 0], [1, 0, 0], [0, 0, 0], [1, 0, 0])
+witness ('prep', 'gauge', 'decode-only') (0, [1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 1])
+witness ('prep', 'gauge', 'prep+decode') (0, [1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 1])
+witness ('prep', 'unrestricted-only', 'decode-only') (0, [0, 0, 0], [1, 0, 0], [0, 0, 0], [1, 0, 0])
+witness ('prep', 'unrestricted-only', 'prep+decode') (0, [0, 0, 0], [1, 0, 0], [0, 0, 0], [1, 0, 0])
+retained-rail X boundary: 243 cases of correlated one-index shifts corrected
+protected-transfer all prep accepted-clean-or-correctable 12
+protected-transfer all prep flag 36
+protected-transfer all read flag 6
+protected-transfer all swap accepted-clean-or-correctable 24
+protected-transfer all swap flag 162
+protected-transfer all swap silent-harmful 54
+protected-transfer all tap accepted-clean-or-correctable 78
+protected-transfer all tap flag 162
+protected-transfer gauge prep accepted-clean-or-correctable 12
+protected-transfer gauge prep flag 18
+protected-transfer gauge read flag 6
+protected-transfer gauge swap accepted-clean-or-correctable 24
+protected-transfer gauge swap flag 54
+protected-transfer gauge tap accepted-clean-or-correctable 24
+protected-transfer gauge tap flag 54
+unrestricted transfer witness (2, (2, 2, 0, 2), [0, 0, 2], [0, 0, 2])
+independent coherent three-rail preparation vector replay passed
