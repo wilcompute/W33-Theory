@@ -1,0 +1,86 @@
+{
+  "integer_enumeration_cases": 70,
+  "rows": [
+    {
+      "L": 3,
+      "K": 9,
+      "clock_ratio": "1",
+      "single_normalized_min": "1",
+      "second_vs_four_times_first": null,
+      "flux_minimizers_lower_bound": 1,
+      "normalized_quantum_error_bound_at_eta_10": "3/5000"
+    },
+    {
+      "L": 4,
+      "K": 8,
+      "clock_ratio": "1/2",
+      "single_normalized_min": "2",
+      "second_vs_four_times_first": "1/2",
+      "flux_minimizers_lower_bound": 12870,
+      "normalized_quantum_error_bound_at_eta_10": "3/1250"
+    },
+    {
+      "L": 4,
+      "K": 16,
+      "clock_ratio": "1",
+      "single_normalized_min": "1",
+      "second_vs_four_times_first": "1",
+      "flux_minimizers_lower_bound": 1,
+      "normalized_quantum_error_bound_at_eta_10": "3/5000"
+    },
+    {
+      "L": 4,
+      "K": 24,
+      "clock_ratio": "3/2",
+      "single_normalized_min": "10/9",
+      "second_vs_four_times_first": "9/10",
+      "flux_minimizers_lower_bound": 12870,
+      "normalized_quantum_error_bound_at_eta_10": "1/3750"
+    },
+    {
+      "L": 4,
+      "K": 31,
+      "clock_ratio": "31/16",
+      "single_normalized_min": "976/961",
+      "second_vs_four_times_first": "121/122",
+      "flux_minimizers_lower_bound": 16,
+      "normalized_quantum_error_bound_at_eta_10": "96/600625"
+    },
+    {
+      "L": 6,
+      "K": 18,
+      "clock_ratio": "1/2",
+      "single_normalized_min": "2",
+      "second_vs_four_times_first": "1/2",
+      "flux_minimizers_lower_bound": 9075135300,
+      "normalized_quantum_error_bound_at_eta_10": "3/1250"
+    },
+    {
+      "L": 6,
+      "K": 36,
+      "clock_ratio": "1",
+      "single_normalized_min": "1",
+      "second_vs_four_times_first": "1",
+      "flux_minimizers_lower_bound": 1,
+      "normalized_quantum_error_bound_at_eta_10": "3/5000"
+    },
+    {
+      "L": 6,
+      "K": 54,
+      "clock_ratio": "3/2",
+      "single_normalized_min": "10/9",
+      "second_vs_four_times_first": "9/10",
+      "flux_minimizers_lower_bound": 9075135300,
+      "normalized_quantum_error_bound_at_eta_10": "1/3750"
+    },
+    {
+      "L": 8,
+      "K": 128,
+      "clock_ratio": "2",
+      "single_normalized_min": "1",
+      "second_vs_four_times_first": "1",
+      "flux_minimizers_lower_bound": 1,
+      "normalized_quantum_error_bound_at_eta_10": "3/20000"
+    }
+  ]
+}
