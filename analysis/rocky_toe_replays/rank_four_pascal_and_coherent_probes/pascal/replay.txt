@@ -1,0 +1,17 @@
+D: (0, 1, 2, 4, 5, 8, 10) (distinct undirected primal differences, distinct dual sums) census: [((4, 5), 8), ((4, 6), 44), ((4, 7), 32), ((5, 4), 4), ((5, 5), 32), ((5, 6), 100), ((5, 7), 64), ((6, 5), 16), ((6, 6), 16), ((6, 7), 36), ((7, 6), 4), ((7, 7), 4)]
+V,E,F=15,105,30; genus 31; CSS ranks 14,29; k=62
+witness (4, 5) (0, 5, 1, 2, 4, 8, 10) dZ / dX upper witness (None, (2, [20, 47]))
+witness (4, 6) (0, 1, 2, 4, 5, 8, 10) dZ / dX upper witness (None, (2, [16, 83]))
+witness (4, 7) (0, 1, 2, 8, 4, 10, 5) dZ / dX upper witness (None, (4, [85, 65, 86, 0]))
+witness (5, 4) (0, 5, 1, 4, 2, 8, 10) dZ / dX upper witness (None, (2, [0, 31]))
+witness (5, 5) (0, 1, 2, 10, 8, 4, 5) dZ / dX upper witness (None, (2, [16, 55]))
+witness (5, 6) (0, 1, 2, 4, 10, 8, 5) dZ / dX upper witness (None, (2, [16, 70]))
+witness (5, 7) (0, 1, 2, 4, 8, 5, 10) dZ / dX upper witness (None, (4, [0, 81, 50, 68]))
+witness (6, 5) (0, 1, 4, 8, 2, 10, 5) dZ / dX upper witness (None, (2, [16, 95]))
+witness (6, 6) (0, 1, 2, 10, 4, 8, 5) dZ / dX upper witness (None, (2, [32, 64]))
+witness (6, 7) (0, 1, 2, 4, 10, 5, 8) dZ / dX upper witness (None, (4, [70, 50, 71, 0]))
+witness (7, 6) (0, 1, 10, 2, 4, 8, 5) dZ / dX upper witness ((3, (0, 1, 2)), (2, [40, 64]))
+witness (7, 7) (0, 1, 8, 4, 10, 5, 2) dZ / dX upper witness ((3, (0, 1, 2)), (4, [70, 50, 71, 0]))
+simple on both sides 4
+same K15 skeleton, alternative 3-torus V/E/F/T=15/105/180/90, face rank 88, k=3
+q=3 rank-four simple primal and dual witness: [6, 15, 25, 18, 1, 9, 27, 3, 2, 5, 20, 14, 35] V/E/F=40/520/80; genus 201

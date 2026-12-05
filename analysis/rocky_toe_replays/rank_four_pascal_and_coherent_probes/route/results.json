@@ -1,0 +1,55 @@
+{
+  "directed_counts": {
+    "genus_2_changed_True": 2688,
+    "genus_3_changed_True": 99456
+  },
+  "states_times_roots": 229376,
+  "max_read_ticks": 30,
+  "max_two_first_returns_ticks": 36,
+  "witnesses": {
+    "2": {
+      "return_perm": {
+        "0": 4,
+        "4": 0,
+        "11": 11
+      },
+      "pick": [
+        0,
+        1
+      ]
+    },
+    "5": {
+      "return_perm": {
+        "0": 11,
+        "4": 4,
+        "11": 0
+      },
+      "pick": [
+        11,
+        1
+      ]
+    },
+    "21": {
+      "return_perm": {
+        "0": 0,
+        "4": 11,
+        "11": 4
+      },
+      "pick": [
+        4,
+        1
+      ]
+    },
+    "130": {
+      "return_perm": {
+        "0": 0,
+        "4": 11,
+        "11": 4
+      },
+      "pick": [
+        11,
+        1
+      ]
+    }
+  }
+}
