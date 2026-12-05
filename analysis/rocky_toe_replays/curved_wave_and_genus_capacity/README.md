@@ -1,0 +1,11 @@
+# Curved tides, compact real time, and the protection cost of genus change
+
+Base snapshot [5494515](https://github.com/wilcompute/W33-Theory/commit/5494515621a927e2074d1cd6ae64fab9cd4aab4c): reviewed the new Heawood stabilizer and Tian–Yau Wilson-spectrum work. The two independent extensions of that commit are below.
+
+- [Genus and code protection](extra/README.md): all 47,264 single genus increases create two independent weight-one logical shifts. Monotone relaxations alone cannot later protect them. Only 15,904 of 114,576 pairs compose to independently release four logical digits.
+- [Tian–Yau connected group and mass gate](higgs/README.md): in the stipulated embedding/VEV ansatz, identify the familiar Standard Model global Z6 quotient. Two aligned matter VEV pairs require two null directions on each side of the frozen vectorlike mass matrix; pair counts do not establish the physical vacuum.
+- [Compact clock](clock/README.md): simulate the full cosine clock on an open cube with prepared magnetic defects, contrasting exact revival and off-resonant finite transfer. The same off-resonant probe can even reverse sign on defect-prepared versus flat packets, resolved in two angle grids on this finite cube. No bulk Coulomb-phase claim.
+- [Real-time photon pulse](photon/README.md): exact finite-volume Hamiltonians driven in real time. An independently dressed magnetic channel can be dark at a strong electric resonance. Six-box filtering and two amplitude halvings separate linear leakage from nonlinear drive. This is not the L6 pole test.
+- [Curved staggered tides](gravity/README.md): supplied de Sitter background, local gauge-invariant electric Weyl and exact linearized Bianchi identities with staggered spatial differences. A propagator tail in the metric need not be a late physical curvature tail.
+- [Chiral detour](chiral/README.md): two explicit rectangular phase detours retain the charge-six crossing. A separate finite Laurent cap reduction is uniformly gapped on the rectangular side and isolates the remaining two-dimensional projector match.
+- [Winding variance](flux/README.md): compare proposed endpoint biases by the late-gap variance per CPU rather than label motion, with fresh holdout and exact transfer calibration. The apparent gain for one source disappeared under whole-seed jackknife.

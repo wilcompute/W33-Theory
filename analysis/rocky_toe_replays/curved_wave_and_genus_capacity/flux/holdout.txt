@@ -1,0 +1,14 @@
+holdout straight 0 nseed 8 cycles 6147 productive 367 CPU 44.558244 last gaps [0.13885821 1.13969166] SE [0.282175   0.20792481] varCPU [3.54784915 1.92637434] sum 5.474223486526974
+ last minus preceding [ 0.02342808 -0.17384764] SE [0.28049478 0.2622717 ]
+ seed jackknife SE [0.25411993 0.26112935]
+holdout straight 2 nseed 8 cycles 1499 productive 161 CPU 44.779824999999995 last gaps [0.19062437 0.68434433] SE [0.24094376 0.40684832] varCPU [2.59964322 7.41220547] sum 10.011848683040295
+ last minus preceding [-0.55221769 -0.50737462] SE [0.39059324 0.57706571]
+ seed jackknife SE [0.21929158 0.3705118 ]
+straight variance precision per CPU ratios [1.36474464 0.25989219] joint score ratio 0.5467744928866242
+holdout bend 0 nseed 8 cycles 5798 productive 336 CPU 43.150572 last gaps [0.34472424 1.10406552] SE [0.36016061 0.34106422] varCPU [5.59730504 5.01948186] sum 10.616786907266842
+ last minus preceding [ 0.59144593 -0.13286403] SE [0.40391364 0.37777003]
+ seed jackknife SE [0.27068854 0.25841897]
+holdout bend 2 nseed 8 cycles 1603 productive 155 CPU 41.880382 last gaps [-0.16678543  0.83030728] SE [0.2429243  0.22519452] varCPU [2.47145417 2.12386191] sum 4.595316080919471
+ last minus preceding [0.63396213 0.51632142] SE [0.38674438 0.38885071]
+ seed jackknife SE [0.32400987 0.24656861]
+bend variance precision per CPU ratios [2.26478205 2.36337487] joint score ratio 2.3103496517572615
