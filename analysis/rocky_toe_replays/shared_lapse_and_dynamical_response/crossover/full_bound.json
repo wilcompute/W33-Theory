@@ -1,0 +1,66 @@
+{
+  "phase_checks": [
+    {
+      "L": 3,
+      "K": 9,
+      "admitted_moves": 171,
+      "max_phase_error": 3.5305266746017077e-15
+    },
+    {
+      "L": 3,
+      "K": 18,
+      "admitted_moves": 304,
+      "max_phase_error": 3.996826981959555e-15
+    },
+    {
+      "L": 3,
+      "K": 36,
+      "admitted_moves": 441,
+      "max_phase_error": 5.541818979246434e-15
+    },
+    {
+      "L": 4,
+      "K": 9,
+      "admitted_moves": 188,
+      "max_phase_error": 2.6389700034112254e-15
+    },
+    {
+      "L": 4,
+      "K": 18,
+      "admitted_moves": 318,
+      "max_phase_error": 5.332033180602346e-15
+    },
+    {
+      "L": 4,
+      "K": 36,
+      "admitted_moves": 465,
+      "max_phase_error": 5.568024606717949e-15
+    }
+  ],
+  "coarse_bound": [
+    {
+      "delta_over_g": 0.5,
+      "stiffness_upper": 0.9961164901835046
+    },
+    {
+      "delta_over_g": 1,
+      "stiffness_upper": 0.9428090415820634
+    },
+    {
+      "delta_over_g": 1.09,
+      "stiffness_upper": 0.9219634136822179
+    },
+    {
+      "delta_over_g": 1.5,
+      "stiffness_upper": 0.7825855808712295
+    },
+    {
+      "delta_over_g": 2,
+      "stiffness_upper": 0.5773502691896257
+    },
+    {
+      "delta_over_g": 4,
+      "stiffness_upper": 0.17407765595569785
+    }
+  ]
+}
