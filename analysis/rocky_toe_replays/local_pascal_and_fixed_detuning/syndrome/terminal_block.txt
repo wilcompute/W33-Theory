@@ -1,0 +1,41 @@
+   if(process.env.OUTGOING){
+    const terminal=zCheck.map((row,j)=>({row,type:'Z',j})).concat(xCheck.map((row,j)=>({row,type:'X',j:j+zCheck.length})));
+    const combos=terminal.length, nround=+(process.env.ROUND||3);
+    const out={rounds:nround,checks:combos,terminalEvents:0,offlineRejects:0,acceptedTerminal:0,legacyOverlaps:0,nontrivialResidual:0,conflicts:0,lateInvisible:0};
+    const syn=(px,pz)=>zCheck.map(x=>dot(x,px)).join('')+xCheck.map(x=>dot(x,pz)).join('');
+    const quotient=(px,pz)=>rrX(px).join('')+rrZ(pz).join('');
+    const singles=new Set([zeroQuot]);
+    for(const i of r(N))for(const x of r(3))for(const z of r(3))if(x||z)
+     singles.add(quotient(unit(N,i).map(k=>k*x),unit(N,i).map(k=>k*z)));
+    const zeroflags='0'.repeat(slots.length);
+    const minus=(a,b)=>[...a].map((x,i)=>m(+x-(+b[i]))).join('');
+    for(const rep of r(nround))for(const o of terminal){
+     const row=sparse(o.row), n=row.length;
+     const c=n===1?{acceptedPrep:Array.from({length:8},(_,i)=>[-1,0,0,Math.floor((i+1)/3)]),acceptedVerify:[],prepCases:8,verifyCases:0,prepReject:0,verifyReject:0}:(catCache.get(n)??catFaults(n));
+     catCache.set(n,c);
+     out.offlineRejects+=c.prepReject+c.verifyReject;
+     out.terminalEvents+=c.prepCases+c.verifyCases;
+     function recordF([i,x,z,y],kind){
+      out.acceptedTerminal++;
+      const px=zero(N),pz=zero(N);
+      if(i>=0){const [edge,k]=row[i];if(o.type==='Z'){px[edge]=x;pz[edge]=m(z*k)}else{px[edge]=m(z*k);pz[edge]=x}}
+      const q=quotient(px,pz),s=syn(px,pz);
+      if(!singles.has(q))throw Error('terminal cat multi-site error');
+      const read=Array.from({length:nround*combos},(_,k)=>k<rep*combos+o.j?'0':k===rep*combos+o.j?String(y):s[k%combos]).join('');
+      if(!/[12]/.test(read)&&q!==zeroQuot){out.lateInvisible++;out.lateWitness??={kind,rep,check:o.j,register:i<0?-1:row[i][0],x,z,y,s}}
+      const first=read.slice(0,combos);
+      const legacy=read===first.repeat(nround)?all.get(first+'|'+zeroflags):null;
+      if(legacy){
+       out.legacyOverlaps++;
+       const residual=minus(q,legacy.q);
+       if(residual!==zeroQuot)out.nontrivialResidual++;
+       if(!singles.has(residual))out.conflicts++;
+      }
+     }
+     c.acceptedPrep.forEach(f=>recordF(f,'prep'));c.acceptedVerify.forEach(f=>recordF(f,'verify'));
+     for(const [i,[edge,k]] of row.entries())for(const x of r(3))for(const z of r(3))for(const a of r(3))for(const b of r(3))if(x||z||a||b){out.terminalEvents++;recordF([i,x,m(z*k),a],'contact')}
+     for(const i of r(n))for(const a of [1,2]){out.terminalEvents++;recordF([-1,0,0,a],'measurement')}
+    }
+    if(out.terminalEvents!==out.offlineRejects+out.acceptedTerminal||(nround>1&&out.conflicts))throw Error(JSON.stringify(out));
+    totals[1].terminal=out;
+   }

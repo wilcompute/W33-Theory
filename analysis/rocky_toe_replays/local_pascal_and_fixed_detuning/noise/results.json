@@ -1,0 +1,106 @@
+{
+  "1/Csaszar/uniform8": {
+    "edges": 21,
+    "checks": 21,
+    "locations": 42,
+    "tie_syndromes_without_lower_weight": 966,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      1134
+    ],
+    "coefficient": "567/32",
+    "coefficient_at_fixed_expected_location_faults": "9/896"
+  },
+  "1/Csaszar/paired_only": {
+    "edges": 21,
+    "checks": 21,
+    "locations": 42,
+    "tie_syndromes_without_lower_weight": 0,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      0
+    ],
+    "coefficient": "0",
+    "coefficient_at_fixed_expected_location_faults": "0"
+  },
+  "1/square/uniform8": {
+    "edges": 52,
+    "checks": 52,
+    "locations": 104,
+    "tie_syndromes_without_lower_weight": 104,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      208
+    ],
+    "coefficient": "13/4",
+    "coefficient_at_fixed_expected_location_faults": "1/3328"
+  },
+  "1/square/paired_only": {
+    "edges": 52,
+    "checks": 52,
+    "locations": 104,
+    "tie_syndromes_without_lower_weight": 0,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      0
+    ],
+    "coefficient": "0",
+    "coefficient_at_fixed_expected_location_faults": "0"
+  },
+  "2/Csaszar/uniform8": {
+    "edges": 21,
+    "checks": 21,
+    "locations": 84,
+    "tie_syndromes_without_lower_weight": 1932,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      2268
+    ],
+    "coefficient": "567/16",
+    "coefficient_at_fixed_expected_location_faults": "9/1792"
+  },
+  "2/Csaszar/paired_only": {
+    "edges": 21,
+    "checks": 21,
+    "locations": 84,
+    "tie_syndromes_without_lower_weight": 0,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      0
+    ],
+    "coefficient": "0",
+    "coefficient_at_fixed_expected_location_faults": "0"
+  },
+  "2/square/uniform8": {
+    "edges": 52,
+    "checks": 52,
+    "locations": 208,
+    "tie_syndromes_without_lower_weight": 208,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      416
+    ],
+    "coefficient": "13/2",
+    "coefficient_at_fixed_expected_location_faults": "1/6656"
+  },
+  "2/square/paired_only": {
+    "edges": 52,
+    "checks": 52,
+    "locations": 208,
+    "tie_syndromes_without_lower_weight": 0,
+    "fail_mass_by_data_event_count_chosen_tie_rule": [
+      0,
+      0,
+      0
+    ],
+    "coefficient": "0",
+    "coefficient_at_fixed_expected_location_faults": "0"
+  }
+}

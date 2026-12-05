@@ -1,0 +1,9 @@
+ground cost degeneracies [(0, 4), (1, 40), (2, 72), (3, 120), (4, 84), (5, 40)]
+four-cycle of good configurations: [(0, 1, 8, 4, 10, 5, 2), (0, 2, 1, 8, 5, 10, 4), (0, 4, 2, 1, 10, 5, 8), (0, 1, 10, 5, 2, 4, 8)]
+pairwise no-go: same pair counts in good (0, 1, 8, 4, 10, 5, 2) and 8 bad orders incl. (0, 1, 2, 4, 10, 5, 8)
+smallest unweighted three-motif blacklist 7 classes; 3 optimal sets
+one set: ((0, 5, 1), (0, 5, 10), (1, 2, 5), (1, 2, 10), (1, 4, 10), (1, 5, 10), (5, 1, 10))
+short paths from ground orbit 0 (length, inverse denominator sum):
+1 (4, Fraction(1, 2))
+2 (5, Fraction(19, 8))
+3 (4, Fraction(1, 2))

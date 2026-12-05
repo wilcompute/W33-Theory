@@ -1,0 +1,29 @@
+{
+  "first_return_lengths": {
+    "6": 172032,
+    "8": 129024,
+    "10": 75264,
+    "12": 26880,
+    "14": 90048,
+    "16": 48384,
+    "18": 57792,
+    "20": 9408,
+    "22": 34944,
+    "24": 10752,
+    "26": 21504,
+    "28": 4032,
+    "30": 8064
+  },
+  "configuration_inlet_cases": 688128,
+  "active_clock_transitions": 181,
+  "padded_clock_transitions": 241,
+  "padded_min_advance_probability": 0.9,
+  "exact_padded_error_at_window_edge": 8.197724034965386e-12,
+  "chernoff_bound": 9.453401542510115e-11,
+  "local_term_norm_bound_for_J_one": 121.0,
+  "dimension_single_register": 315084,
+  "eigensolver_transfer_vector_error": {
+    "181": 1.4253545336772708e-14,
+    "241": 2.2460271267960567e-14
+  }
+}
