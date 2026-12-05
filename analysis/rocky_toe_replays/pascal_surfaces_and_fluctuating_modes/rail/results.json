@@ -1,0 +1,87 @@
+{
+  "fanout": {
+    "1": {
+      "fault_input_pairs": 24,
+      "wrong": 18,
+      "silent_wrong": 6
+    },
+    "2": {
+      "fault_input_pairs": 24,
+      "wrong": 12,
+      "silent_wrong": 0
+    }
+  },
+  "three_round_nondemolition": {
+    "clean_recovery_basis_cases_including_incoming_one_rail_X": 21,
+    "fault_patterns_per_coordinate": 120,
+    "basis_fault_cases": 360,
+    "worst_residual_rail_weight": 1,
+    "wrong_decoded_labels": 0,
+    "total_parity_gates_24_coordinates": 288,
+    "out_of_scope_incoming_X_plus_recovery_X_counterexample": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "one_shot_control": {
+      "cases": 120,
+      "logical_failures": 18,
+      "first": [
+        [
+          0,
+          1,
+          "gate_a",
+          1,
+          0
+        ],
+        0,
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ]
+      ]
+    }
+  },
+  "known_preparation": {
+    "basis_fault_cases": 18,
+    "undetected_logical_errors": 0,
+    "known_zero_prep_faults_3_aux_coordinates": 18,
+    "hypothetical_known_prep_faults_all_24_coordinates": 144
+  },
+  "destructive_measurement": {
+    "basis_fault_cases": 18,
+    "wrong_labels": 0,
+    "readout_faults_24_coordinates": 144,
+    "earlier_transport_faults_prior_replay": 11592
+  },
+  "last_gate_bare_output": {
+    "output_shifts": [
+      1,
+      2
+    ],
+    "other_outputs_unchanged": true
+  }
+}

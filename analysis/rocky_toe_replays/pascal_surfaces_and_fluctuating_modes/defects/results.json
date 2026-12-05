@@ -1,0 +1,127 @@
+{
+  "g": 0.37,
+  "lattices": [
+    {
+      "L": 3,
+      "omega_min": 1.7320508075688772,
+      "B_variance": 0.7874837254174247,
+      "physical_defect_density": 0.09697642685072522,
+      "detuning_slope_over_omega": 0.22069570865654287,
+      "ratio_X_to_B_one_photon_residue": 0.35578229232588493,
+      "delta_total_defect_occupation_at_omega_min": 0.19112809020277535
+    },
+    {
+      "L": 4,
+      "omega_min": 1.414213562373095,
+      "B_variance": 0.7934335972773076,
+      "physical_defect_density": 0.09763244794515336,
+      "detuning_slope_over_omega": 0.220336471505234,
+      "ratio_X_to_B_one_photon_residue": 0.3546249866718539,
+      "delta_total_defect_occupation_at_omega_min": 0.15580141314406745
+    },
+    {
+      "L": 6,
+      "omega_min": 0.9999999999999999,
+      "B_variance": 0.7954185754891877,
+      "physical_defect_density": 0.09785107007823485,
+      "detuning_slope_over_omega": 0.22021675402515858,
+      "ratio_X_to_B_one_photon_residue": 0.3542397279282483,
+      "delta_total_defect_occupation_at_omega_min": 0.11010837701257928
+    },
+    {
+      "L": 8,
+      "omega_min": 0.7653668647301796,
+      "B_variance": 0.7957282047245533,
+      "physical_defect_density": 0.09788516140572473,
+      "detuning_slope_over_omega": 0.22019808561422513,
+      "ratio_X_to_B_one_photon_residue": 0.35417967062213024,
+      "delta_total_defect_occupation_at_omega_min": 0.08426615920307358
+    },
+    {
+      "L": 12,
+      "omega_min": 0.5176380902050415,
+      "B_variance": 0.795840248783157,
+      "physical_defect_density": 0.09789749716011215,
+      "detuning_slope_over_omega": 0.22019133055512258,
+      "ratio_X_to_B_one_photon_residue": 0.3541579404794395,
+      "delta_total_defect_occupation_at_omega_min": 0.056989709914130326
+    },
+    {
+      "L": 16,
+      "omega_min": 0.3901806440322565,
+      "B_variance": 0.7958588527704425,
+      "physical_defect_density": 0.09789954537325263,
+      "detuning_slope_over_omega": 0.22019020895360686,
+      "ratio_X_to_B_one_photon_residue": 0.3541543324984152,
+      "delta_total_defect_occupation_at_omega_min": 0.04295697876955773
+    },
+    {
+      "L": 24,
+      "omega_min": 0.26105238444010315,
+      "B_variance": 0.7958657277408498,
+      "physical_defect_density": 0.09790030227312552,
+      "detuning_slope_over_omega": 0.22018979447523646,
+      "ratio_X_to_B_one_photon_residue": 0.35415299920414073,
+      "delta_total_defect_occupation_at_omega_min": 0.028740535438568363
+    },
+    {
+      "L": 32,
+      "omega_min": 0.1960342806591212,
+      "B_variance": 0.7958668811554085,
+      "physical_defect_density": 0.09790042925816278,
+      "detuning_slope_over_omega": 0.22018972493823005,
+      "ratio_X_to_B_one_photon_residue": 0.354152775517702,
+      "delta_total_defect_occupation_at_omega_min": 0.021582367168397846
+    },
+    {
+      "L": 48,
+      "omega_min": 0.13080625846028612,
+      "B_variance": 0.7958673090470335,
+      "physical_defect_density": 0.09790047636682964,
+      "detuning_slope_over_omega": 0.2201896991415241,
+      "ratio_X_to_B_one_photon_residue": 0.35415269253495174,
+      "delta_total_defect_occupation_at_omega_min": 0.01440109534809942
+    },
+    {
+      "L": 64,
+      "omega_min": 0.09813534865483593,
+      "B_variance": 0.7958673809958539,
+      "physical_defect_density": 0.09790048428802406,
+      "detuning_slope_over_omega": 0.220189694803878,
+      "ratio_X_to_B_one_photon_residue": 0.3541526785816286,
+      "delta_total_defect_occupation_at_omega_min": 0.010804196234890243
+    }
+  ],
+  "independent_oscillator_spin_ED": {
+    "fixed_h_moment_checks": [
+      {
+        "h": 0.05,
+        "m1": 0.5000000000000013,
+        "m3": 0.3316391759388209,
+        "m3_upper": 0.33369000000000004,
+        "fraction_below_twice_bound": 0.9999670757044739
+      },
+      {
+        "h": 0.3,
+        "m1": 0.5000000000000029,
+        "m3": 0.39234457953198976,
+        "m3_upper": 0.40214000000000005,
+        "fraction_below_twice_bound": 0.9990960052630208
+      },
+      {
+        "h": 1.0,
+        "m1": 0.4999999999999962,
+        "m3": 0.5745820330685699,
+        "m3_upper": 0.5938000000000001,
+        "fraction_below_twice_bound": 0.9949231342579243
+      }
+    ],
+    "levels": 32,
+    "bare_occupation": 0.07864188632039744,
+    "one_photon_defect_X_amplitude": 0.4930069994332871,
+    "numerical_slope": 0.2884196293168051,
+    "analytic_slope": 0.28841962881368793,
+    "gap_h_0": 0.8000000000000023,
+    "gap_h_005": 0.8140949038329673
+  }
+}

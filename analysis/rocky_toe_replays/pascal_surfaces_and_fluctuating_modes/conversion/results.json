@@ -1,0 +1,44 @@
+{
+  "census": {
+    "flat masks": 16,
+    "flat up-flips": 224,
+    "tested unoriented single-link shifts": 4704,
+    "resonant face-flat conversions": 672
+  },
+  "witness": {
+    "flat_mask": 0,
+    "nonflat_mask": 1,
+    "vertex": 0,
+    "edge": 0,
+    "endpoints": [
+      0,
+      7
+    ]
+  },
+  "witness_results": [
+    {
+      "epsilon": 0.1,
+      "Franck_Condon_overlap": 0.9961595707053664,
+      "quartic_detuning_slope": 4.221016609900637e-12,
+      "off_channel_energy_gap": 7.775464823112088e-07
+    },
+    {
+      "epsilon": 0.3,
+      "Franck_Condon_overlap": 0.9566378425979082,
+      "quartic_detuning_slope": 8.559420290016349e-06,
+      "off_channel_energy_gap": 0.0009182579727280427
+    },
+    {
+      "epsilon": 0.45,
+      "Franck_Condon_overlap": 0.8269403088629824,
+      "quartic_detuning_slope": 0.0322587236180875,
+      "off_channel_energy_gap": 0.03214756471037106
+    },
+    {
+      "epsilon": 0.49,
+      "Franck_Condon_overlap": 0.6460738538484233,
+      "quartic_detuning_slope": 2.222979013338422,
+      "off_channel_energy_gap": 0.12838006488984632
+    }
+  ]
+}
