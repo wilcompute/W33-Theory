@@ -1,0 +1,12 @@
+straight
+  cost, total/productive cycles, max duration 81.3915 411 223 150790
+  cost, total/productive cycles, max duration 81.2878 11509 690 100281
+  relative inverse variance per CPU: [2.90963058 1.30609188]
+  strong minus zero late gaps ±SE: [ 0.48305769 -0.27610928] [0.34251792 0.35099499]
+bend
+  cost, total/productive cycles, max duration 78.2329 325 169 202305
+  cost, total/productive cycles, max duration 78.0069 10674 607 86442
+  relative inverse variance per CPU: [0.94746269 1.67282761]
+  strong minus zero late gaps ±SE: [-0.74798627 -0.48852027] [0.36802831 0.31488585]
+baseline paired source sensitivity: bent minus straight [ 0.48230367 -0.09709037] leave-one seed ranges [ 0.19759336 -0.23946111] [0.93654649 0.11418439] paired jackknife SE [0.56175378 0.39020174]
+strong paired source sensitivity: bent minus straight [-0.7487403  -0.30950136] leave-one seed ranges [-0.9297884  -0.43706852] [-0.53151183 -0.19604342] paired jackknife SE [0.32071664 0.25522803]

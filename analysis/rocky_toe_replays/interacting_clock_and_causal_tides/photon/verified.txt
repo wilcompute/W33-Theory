@@ -1,0 +1,40 @@
+fixed model targets: single=0 wider gap=1
+training robust nominal SE 0.05527341735115673 max diag SE 0.09706156745989279
+top coefficients (index, a*SE) [(8, -0.05696873805423259), (5, 0.04277463387362319), (9, 0.022289747591496097), (31, -0.01952886117875646), (12, 0.01924217595058553), (24, 0.01652682998139526), (38, 0.015313947820135152), (0, -0.01435435981612798)]
+archival comparator, descriptive only 0.44684663746126096
+tail 44 shape (12, 12, 60) chain values [0.57081, -0.0086, 0.2589, 0.24164, 0.06552, 0.75196, 0.26449, 0.61166, -0.05893, 0.50062, 0.26135, 0.11223]
+contrast 0.29763714215946274 chain sd 0.2588549328035612 SE 0.07472498256759928 95% approximate t CI (np.float64(0.1331685644400703), np.float64(0.4621057198788552)) hot/cold 0.22702308220017398 0.3682512021187514
+fixed model target 0.0 two-sided t P 0.0021473811305888703 signs 10 2
+fixed model target 1.0 two-sided t P 1.368044254254374e-06 signs 0 12
+plug-in 80% power chain counts for contrast separations 1, .25, .10 [3, 11, 55]
+late-half minus early-half contrast -0.310372612217734 paired t CI (np.float64(-0.5880402238572606), np.float64(-0.0327050005782073))
+hot minus cold contrast -0.14122811991857742 Welch t TtestResult(statistic=np.float64(-0.9399704353788041), pvalue=np.float64(0.3716125379054742), df=np.float64(9.061403899041673))
+electric all-measures gap screen 1.1 1.7 estimate -0.003476816376069549 SE 0.0025492423914873536 one-sided 95% upper (unadjusted) 0.0011013293339993788 p 0.09993395599416109 electric band fraction lower bounds (unadjusted, four-screen adjusted) 0.0 0.0
+electric all-measures gap screen 1.15 1.65 estimate -0.001216152995124763 SE 0.002554532150210547 one-sided 95% upper (unadjusted) 0.0033714925123297552 p 0.3216675338302951 electric band fraction lower bounds (unadjusted, four-screen adjusted) 0.0 0.0
+four-entry family screen 95% approximate Bonferroni 2.980872430052668 earliest EE BB BG latest BG centers [ 8.22059411e-02  1.58358405e-01 -5.15587390e-05 -3.13254831e-04] SE [7.42858619e-04 1.19070417e-03 7.73615860e-05 1.77799215e-04] late BG lower -0.0008432516080832113 single line feasible upper 2.877503937331095e-05 reject False
+tail 56 shape (12, 12, 60) chain values [0.09704, 0.4936, 0.75585, 0.46489, 0.1066, 0.38735, 0.76689, 0.1286, 0.53267, 0.2363, 0.12897, 0.55719]
+contrast 0.3879962420924332 chain sd 0.2461961558892157 SE 0.07107070843804487 95% approximate t CI (np.float64(0.23157066750309685), np.float64(0.5444218166817696)) hot/cold 0.3980054432661335 0.3779870409187329
+fixed model target 0.0 two-sided t P 0.00019803267864554992 signs 12 0
+fixed model target 1.0 two-sided t P 3.2221796285034468e-06 signs 0 12
+plug-in 80% power chain counts for contrast separations 1, .25, .10 [3, 10, 50]
+late-half minus early-half contrast -0.1471955056516107 paired t CI (np.float64(-0.44014415893597836), np.float64(0.14575314763275696))
+hot minus cold contrast 0.0200184023474006 Welch t TtestResult(statistic=np.float64(0.1344015654485552), pvalue=np.float64(0.896669170828999), df=np.float64(7.397481957522876))
+electric all-measures gap screen 1.1 1.7 estimate -0.007028016404803082 SE 0.0020169631844022175 one-sided 95% upper (unadjusted) -0.003405782842050176 p 0.0025541040318531284 electric band fraction lower bounds (unadjusted, four-screen adjusted) 0.46727980776887557 0.24590017432826633
+electric all-measures gap screen 1.15 1.65 estimate -0.0048168333331648746 SE 0.002025772398868062 one-sided 95% upper (unadjusted) -0.00117877943588805 p 0.018322429827979585 electric band fraction lower bounds (unadjusted, four-screen adjusted) 0.2328829231871852 0.0
+four-entry family screen 95% approximate Bonferroni 2.980872430052668 earliest EE BB BG latest BG centers [ 8.04066572e-02  1.56640806e-01 -2.94649950e-04  1.20413549e-04] SE [0.00060856 0.0010161  0.00010994 0.00015455] late BG lower -0.00034028180815018756 single line feasible upper 5.223050320359277e-06 reject False
+tail difference 56-44 0.09035909993297048 Welch t TtestResult(statistic=np.float64(0.8762052110917541), pvalue=np.float64(0.3904091123579738), df=np.float64(21.944924119458666))
+verified 0 target-gap 0.4229351575711115
+verified 0 wider-gap 1.2628303528858584
+verified 0 pole-plus-gap 0.31565295417223754
+verified 0 inside 0.46407551618434484
+verified 0 single 0.6491008214387722
+verified 1 target-gap 1.1021131514916591
+verified 1 wider-gap 2.0490012859559292
+verified 1 pole-plus-gap 0.5461393523477522
+verified 1 inside 0.7437406267756107
+verified 1 single 0.7588763362998783
+verified 2 target-gap 0.9963407176872339
+verified 2 wider-gap 1.8249989962255653
+verified 2 pole-plus-gap 0.5031217973904041
+verified 2 inside 0.7035039155281863
+verified 2 single 0.7289802709212487
