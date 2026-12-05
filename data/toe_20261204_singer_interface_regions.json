@@ -1,0 +1,5821 @@
+{
+  "forms": 234,
+  "histogram": {
+    "13,5,5,0,0,0,0": 80,
+    "10,5,5,0,0,0,0": 80,
+    "16,3,3,0,0,0,0": 20,
+    "16,5,5,0,0,0,0": 40,
+    "4,3,3,0,0,0,0": 10,
+    "10,2,2,1,1,1,1": 4
+  },
+  "unionHistogram": {
+    "13,28,28,23": 80,
+    "10,31,31,28": 80,
+    "16,25,25,18": 20,
+    "16,25,25,20": 40,
+    "4,36,36,32": 10,
+    "10,33,33,24": 4
+  },
+  "orbitPairs": [
+    {
+      "i": 0,
+      "j": 1,
+      "sizes": [
+        40,
+        40
+      ],
+      "local": [
+        [
+          5,
+          5,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "shared": [
+        0,
+        0
+      ],
+      "union": [
+        41,
+        41,
+        40
+      ]
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "sizes": [
+        40,
+        40
+      ],
+      "local": [
+        [
+          5,
+          5,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "shared": [
+        0,
+        0
+      ],
+      "union": [
+        41,
+        41,
+        40
+      ]
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "sizes": [
+        40,
+        10
+      ],
+      "local": [
+        [
+          5,
+          5,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "shared": [
+        0,
+        0
+      ],
+      "union": [
+        15,
+        15,
+        14
+      ]
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "sizes": [
+        40,
+        40
+      ],
+      "local": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "shared": [
+        1,
+        1
+      ],
+      "union": [
+        37,
+        37,
+        36
+      ]
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "sizes": [
+        40,
+        10
+      ],
+      "local": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "shared": [
+        0,
+        0
+      ],
+      "union": [
+        11,
+        11,
+        10
+      ]
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "sizes": [
+        40,
+        10
+      ],
+      "local": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "shared": [
+        0,
+        0
+      ],
+      "union": [
+        11,
+        11,
+        10
+      ]
+    }
+  ],
+  "records": [
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        2,
+        1,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        0,
+        2,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 2,
+      "crossXZ": 2,
+      "sharedZ": 1,
+      "sharedX": 1,
+      "intersection": [
+        1,
+        1
+      ],
+      "union": [
+        33,
+        33,
+        24
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        2,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        2,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 2,
+      "crossXZ": 2,
+      "sharedZ": 1,
+      "sharedX": 1,
+      "intersection": [
+        1,
+        1
+      ],
+      "union": [
+        33,
+        33,
+        24
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        2,
+        2,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        1,
+        0,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 2,
+      "crossXZ": 2,
+      "sharedZ": 1,
+      "sharedX": 1,
+      "intersection": [
+        1,
+        1
+      ],
+      "union": [
+        33,
+        33,
+        24
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 2,
+      "crossXZ": 2,
+      "sharedZ": 1,
+      "sharedX": 1,
+      "intersection": [
+        1,
+        1
+      ],
+      "union": [
+        33,
+        33,
+        24
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        0,
+        2,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        0,
+        2,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        18
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "overlap": 4,
+      "crossZX": 3,
+      "crossXZ": 3,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        36,
+        36,
+        32
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        0,
+        2,
+        2,
+        2
+      ],
+      "overlap": 16,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        0,
+        2,
+        2,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    },
+    {
+      "form": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overlap": 10,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        31,
+        31,
+        28
+      ]
+    },
+    {
+      "form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overlap": 13,
+      "crossZX": 5,
+      "crossXZ": 5,
+      "sharedZ": 0,
+      "sharedX": 0,
+      "intersection": [
+        0,
+        0
+      ],
+      "union": [
+        28,
+        28,
+        23
+      ]
+    }
+  ],
+  "gauge": {
+    "rankE": 38,
+    "rankCombined": 40,
+    "weight2Collisions": 0,
+    "radius2Collisions": 0,
+    "minimumCollisionWeight": null,
+    "oddWitnessWeight": 13
+  }
+}

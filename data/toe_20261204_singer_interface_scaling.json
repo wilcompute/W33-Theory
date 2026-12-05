@@ -1,0 +1,159 @@
+{
+  "orbits": [
+    {
+      "q": 2,
+      "n": 4,
+      "N": 15,
+      "poly": 3,
+      "sharedChecks": 3,
+      "otherOrbitsPerSharedCheck": 2,
+      "privateChecksPerCoordinate": 0,
+      "witnessContainingOrbits": 3,
+      "traceDualMultiplier": 0,
+      "ambientCoordinates": "35",
+      "orbitFraction": 0.42857142857142855
+    },
+    {
+      "q": 2,
+      "n": 6,
+      "N": 63,
+      "poly": 3,
+      "sharedChecks": 3,
+      "otherOrbitsPerSharedCheck": 2,
+      "privateChecksPerCoordinate": 4,
+      "witnessContainingOrbits": 1,
+      "traceDualMultiplier": 0,
+      "ambientCoordinates": "1395",
+      "orbitFraction": 0.04516129032258064
+    },
+    {
+      "q": 2,
+      "n": 8,
+      "N": 255,
+      "poly": 29,
+      "sharedChecks": 3,
+      "otherOrbitsPerSharedCheck": 2,
+      "privateChecksPerCoordinate": 12,
+      "witnessContainingOrbits": 1,
+      "traceDualMultiplier": 253,
+      "ambientCoordinates": "200787",
+      "orbitFraction": 0.00127000254000508
+    },
+    {
+      "q": 3,
+      "n": 4,
+      "N": 40,
+      "poly": 5,
+      "sharedChecks": 4,
+      "otherOrbitsPerSharedCheck": 3,
+      "privateChecksPerCoordinate": 0,
+      "witnessContainingOrbits": 4,
+      "traceDualMultiplier": 1,
+      "ambientCoordinates": "130",
+      "orbitFraction": 0.3076923076923077
+    },
+    {
+      "q": 3,
+      "n": 6,
+      "N": 364,
+      "poly": 5,
+      "sharedChecks": 4,
+      "otherOrbitsPerSharedCheck": 3,
+      "privateChecksPerCoordinate": 9,
+      "witnessContainingOrbits": 1,
+      "traceDualMultiplier": 0,
+      "ambientCoordinates": "33880",
+      "orbitFraction": 0.010743801652892562
+    },
+    {
+      "q": 3,
+      "n": 8,
+      "N": 3280,
+      "poly": 29,
+      "sharedChecks": 4,
+      "otherOrbitsPerSharedCheck": 3,
+      "privateChecksPerCoordinate": 36,
+      "witnessContainingOrbits": 1,
+      "traceDualMultiplier": 3273,
+      "ambientCoordinates": "75913222",
+      "orbitFraction": 0.000043207229433628835
+    },
+    {
+      "q": 5,
+      "n": 4,
+      "N": 156,
+      "poly": 37,
+      "sharedChecks": 6,
+      "otherOrbitsPerSharedCheck": 5,
+      "privateChecksPerCoordinate": 0,
+      "witnessContainingOrbits": 6,
+      "traceDualMultiplier": 123,
+      "ambientCoordinates": "806",
+      "orbitFraction": 0.1935483870967742
+    },
+    {
+      "q": 5,
+      "n": 6,
+      "N": 3906,
+      "poly": 7,
+      "sharedChecks": 6,
+      "otherOrbitsPerSharedCheck": 5,
+      "privateChecksPerCoordinate": 25,
+      "witnessContainingOrbits": 1,
+      "traceDualMultiplier": 1,
+      "ambientCoordinates": "2558556",
+      "orbitFraction": 0.0015266423717127942
+    }
+  ],
+  "domainWall": [
+    {
+      "L": 4,
+      "residual": 0.05423261445466404,
+      "mirrorMixing": 0.047058823529411764,
+      "oppositeWallProbability": 0.011764705882352941
+    },
+    {
+      "L": 8,
+      "residual": 0.003382937543396614,
+      "mirrorMixing": 0.0029297322041657134,
+      "oppositeWallProbability": 0.000045777065690089265
+    },
+    {
+      "L": 12,
+      "residual": 0.00021143198964697463,
+      "mirrorMixing": 0.00018310547966393707,
+      "oppositeWallProbability": 1.7881394498431355e-7
+    },
+    {
+      "L": 16,
+      "residual": 0.000013214498960651507,
+      "mirrorMixing": 0.000011444091799539532,
+      "oppositeWallProbability": 6.984919311242391e-10
+    },
+    {
+      "L": 24,
+      "residual": 5.161913655903579e-8,
+      "mirrorMixing": 4.470348358154312e-8,
+      "oppositeWallProbability": 1.065814103640154e-14
+    },
+    {
+      "L": 32,
+      "residual": 2.016372521837332e-10,
+      "mirrorMixing": 1.7462298274040225e-10,
+      "oppositeWallProbability": 1.6263032587282567e-19
+    }
+  ],
+  "cat": {
+    "locations": 100,
+    "pauliFaults": 888,
+    "reject": 448,
+    "accept": 440,
+    "maxDataWeightModuloMeasuredX": 1,
+    "histogram": {
+      "0,1": 130,
+      "0,0": 102,
+      "1,0": 104,
+      "1,1": 104
+    }
+  }
+}
