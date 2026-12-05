@@ -1,0 +1,114 @@
+{
+  "Clifford_relations": 49,
+  "Lie_bracket_checks": 441,
+  "g2_spinor_invariant_dimension": 1,
+  "so7_spinor_invariant_dimension": 0,
+  "E8_branch_spin7_spin9": [
+    [
+      21,
+      1
+    ],
+    [
+      1,
+      36
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      16
+    ]
+  ],
+  "so7_centralizer_dimension": 36,
+  "g2_centralizer_dimension": 52,
+  "E8_branch_g2_f4": [
+    [
+      14,
+      1
+    ],
+    [
+      1,
+      52
+    ],
+    [
+      7,
+      26
+    ]
+  ],
+  "ring_coefficients": [
+    {
+      "n": 3,
+      "coefficient": [
+        "3",
+        "2"
+      ]
+    },
+    {
+      "n": 4,
+      "coefficient": [
+        "5",
+        "2"
+      ]
+    },
+    {
+      "n": 5,
+      "coefficient": [
+        "35",
+        "8"
+      ]
+    },
+    {
+      "n": 6,
+      "coefficient": [
+        "63",
+        "8"
+      ]
+    },
+    {
+      "n": 7,
+      "coefficient": [
+        "231",
+        "16"
+      ]
+    },
+    {
+      "n": 8,
+      "coefficient": [
+        "429",
+        "16"
+      ]
+    },
+    {
+      "n": 9,
+      "coefficient": [
+        "6435",
+        "128"
+      ]
+    },
+    {
+      "n": 10,
+      "coefficient": [
+        "12155",
+        "128"
+      ]
+    },
+    {
+      "n": 11,
+      "coefficient": [
+        "46189",
+        "256"
+      ]
+    },
+    {
+      "n": 12,
+      "coefficient": [
+        "88179",
+        "256"
+      ]
+    }
+  ],
+  "hexagon_degree3_coefficient": "-63/512",
+  "scope": "Exact small real matrix embedding via Spin7 Clifford generators, standard E8=D8+half-spin branching; ring coefficient from all distinct-edge irreducible virtual histories. Lower-order and folded repeated-edge contributions not claimed."
+}

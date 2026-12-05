@@ -1,0 +1,369 @@
+{
+  "transvection_generator": 4,
+  "transvection_matrix": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "conjugacy_orbit": 1040,
+  "elementary": [
+    {
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "conjugating_generators": [
+        0,
+        82
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        2
+      ],
+      "conjugating_generators": [
+        82
+      ]
+    },
+    {
+      "target": [
+        0,
+        2,
+        1
+      ],
+      "conjugating_generators": [
+        12,
+        118
+      ]
+    },
+    {
+      "target": [
+        0,
+        2,
+        2
+      ],
+      "conjugating_generators": [
+        13,
+        188
+      ]
+    },
+    {
+      "target": [
+        0,
+        3,
+        1
+      ],
+      "conjugating_generators": [
+        13,
+        177
+      ]
+    },
+    {
+      "target": [
+        0,
+        3,
+        2
+      ],
+      "conjugating_generators": [
+        11,
+        458
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "conjugating_generators": [
+        90
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        2
+      ],
+      "conjugating_generators": [
+        435
+      ]
+    },
+    {
+      "target": [
+        1,
+        2,
+        1
+      ],
+      "conjugating_generators": [
+        13,
+        282
+      ]
+    },
+    {
+      "target": [
+        1,
+        2,
+        2
+      ],
+      "conjugating_generators": [
+        10,
+        106
+      ]
+    },
+    {
+      "target": [
+        1,
+        3,
+        1
+      ],
+      "conjugating_generators": [
+        2,
+        11
+      ]
+    },
+    {
+      "target": [
+        1,
+        3,
+        2
+      ],
+      "conjugating_generators": [
+        2,
+        10
+      ]
+    },
+    {
+      "target": [
+        2,
+        0,
+        1
+      ],
+      "conjugating_generators": [
+        3,
+        48
+      ]
+    },
+    {
+      "target": [
+        2,
+        0,
+        2
+      ],
+      "conjugating_generators": [
+        1,
+        17
+      ]
+    },
+    {
+      "target": [
+        2,
+        1,
+        1
+      ],
+      "conjugating_generators": [
+        9,
+        26
+      ]
+    },
+    {
+      "target": [
+        2,
+        1,
+        2
+      ],
+      "conjugating_generators": [
+        9,
+        257
+      ]
+    },
+    {
+      "target": [
+        2,
+        3,
+        1
+      ],
+      "conjugating_generators": [
+        2
+      ]
+    },
+    {
+      "target": [
+        2,
+        3,
+        2
+      ],
+      "conjugating_generators": [
+        3
+      ]
+    },
+    {
+      "target": [
+        3,
+        0,
+        1
+      ],
+      "conjugating_generators": [
+        9,
+        453
+      ]
+    },
+    {
+      "target": [
+        3,
+        0,
+        2
+      ],
+      "conjugating_generators": [
+        11,
+        434
+      ]
+    },
+    {
+      "target": [
+        3,
+        1,
+        1
+      ],
+      "conjugating_generators": [
+        9,
+        79
+      ]
+    },
+    {
+      "target": [
+        3,
+        1,
+        2
+      ],
+      "conjugating_generators": [
+        1,
+        10
+      ]
+    },
+    {
+      "target": [
+        3,
+        2,
+        1
+      ],
+      "conjugating_generators": [
+        1
+      ]
+    },
+    {
+      "target": [
+        3,
+        2,
+        2
+      ],
+      "conjugating_generators": [
+        46
+      ]
+    }
+  ],
+  "determinant_two_generator": 0,
+  "determinant_two_matrix": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      2,
+      0
+    ]
+  ],
+  "group_order": 24261120,
+  "shortest_direct_fundamental_SUM": {
+    "M": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ]
+    ],
+    "path": [
+      2,
+      13,
+      4,
+      11,
+      7,
+      8,
+      6,
+      13,
+      9,
+      12,
+      8,
+      4,
+      7,
+      11,
+      12,
+      6,
+      9,
+      2
+    ],
+    "a": 2516,
+    "b": 3028,
+    "v": 9
+  },
+  "scope": "All elementary transvections certified, determinant-two element yields GL(4,3); linear reversible Cliffords only."
+}

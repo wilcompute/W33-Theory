@@ -1,0 +1,180 @@
+{
+  "component_vertices": 912,
+  "undirected_edges": 1568,
+  "edge_types": {
+    "up": 112,
+    "same_transvection": 1344,
+    "down": 112
+  },
+  "cycle_rank": 657,
+  "fundamental_edge_cycles": {
+    "identity": 1071,
+    "nonidentity": 497
+  },
+  "distinct_nonidentity_generators": 466,
+  "ordered_pair_orbit": 6240,
+  "clean_pair_orbit": 48,
+  "witness": {
+    "generator_ids": [
+      165
+    ],
+    "loop": [
+      2,
+      13,
+      4,
+      11,
+      7,
+      8,
+      6,
+      13,
+      9,
+      12,
+      8,
+      4,
+      7,
+      11,
+      12,
+      6,
+      9,
+      2
+    ],
+    "steps": 18,
+    "columns": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ]
+    ],
+    "genus_path": [
+      {
+        "mask": 0,
+        "g": 1
+      },
+      {
+        "mask": 4,
+        "g": 2
+      },
+      {
+        "mask": 8196,
+        "g": 2
+      },
+      {
+        "mask": 8212,
+        "g": 2
+      },
+      {
+        "mask": 10260,
+        "g": 2
+      },
+      {
+        "mask": 10388,
+        "g": 2
+      },
+      {
+        "mask": 10644,
+        "g": 2
+      },
+      {
+        "mask": 10708,
+        "g": 2
+      },
+      {
+        "mask": 2516,
+        "g": 2
+      },
+      {
+        "mask": 3028,
+        "g": 2
+      },
+      {
+        "mask": 7124,
+        "g": 2
+      },
+      {
+        "mask": 6868,
+        "g": 2
+      },
+      {
+        "mask": 6852,
+        "g": 2
+      },
+      {
+        "mask": 6724,
+        "g": 2
+      },
+      {
+        "mask": 4676,
+        "g": 2
+      },
+      {
+        "mask": 580,
+        "g": 2
+      },
+      {
+        "mask": 516,
+        "g": 2
+      },
+      {
+        "mask": 4,
+        "g": 2
+      },
+      {
+        "mask": 0,
+        "g": 1
+      }
+    ]
+  },
+  "root_basis": [
+    [
+      2,
+      2,
+      0,
+      2,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "chords": [
+    8,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+  ],
+  "scope": "Explicit local rank-one transport choice, two clean reservoir qutrits for flat charts; no fault-tolerance or canonical connection. Orbit of ordered independent pair, not full GL4 order."
+}
