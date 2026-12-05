@@ -1,0 +1,36 @@
+# Staggered no-doubler linearized Einstein and physical tidal response
+
+This replaces the collocated centered derivative in the [previous conserved-source control](https://github.com/wilcompute/W33-Theory/blob/764496c8f5db7a1936fd02294b61116cd78e25da/analysis/rocky_toe_replays/interacting_clock_and_causal_tides/gravity/README.md). It preserves its local Riemann readout and exact gauge and conservation relations while removing the spatial corner poles. It is flat, free, continuous-time lattice linearized Einstein, not curved Regge gravity or an interacting UV completion. For context, the causal tidal versus TT-only distinction is in [Chu and Liu](https://arxiv.org/abs/1902.03294); see [Virieux](https://doi.org/10.1190/1.1442147) for staggered elastic-wave discretization (not a gravitational formulation).
+
+## Actual offset lattice and no doublers
+
+Label each offset grid by b in (Z2)^3, at physical positions h(n+b/2). Write e_i for the three spatial parity bits and e_0=0. Put the gauge vector xi_mu on e_mu and h_mu_nu on e_mu XOR e_nu. A spatial D_i flips bit i by evaluating the centered difference across a half-step either side of the output position. In integer labels it is forward difference on input bit 0 and backward on input bit 1. Across staggerings D_i is negative adjoint to itself and commutes with all other derivatives and continuous time. Applying it twice gives the site-centered nearest-neighbor Laplacian component. All traces, contractions, linearized Einstein/Bianchi/gauge identities and the local Riemann formula land on their proper offset. `complexes.py` verifies these identities on direct integer-valued fields and temporal jets without choosing Fourier phases, on an even 6^3 lattice including the corner modes.
+
+In physical-position Fourier convention the derivative is i p_i with p_i=2 sin(theta_i/2)/h. The jump in sign at Brillouin reindexing is the offset-field rephasing, not a violation of periodicity: p_i² is periodic and the correctly staggered real-space operator is local. At theta != 0 the harmonic constraints and residual gauge eliminate the same components as in continuum with k replaced by p, leaving two positive-energy TT modes with omega²=sum p_i². The homogeneous mode has a separate constraint structure. In the first Brillouin zone, omega >= (2/pi)|k_phys|, uniformly in h, so no ultraviolet sequence can carry an extra low-energy pole. The group-speed norm satisfies |grad omega|²=sum p_i² cos²(theta_i/2)/sum p_i²<=1. No zero beyond theta=0 or propagation faster than one in group speed is introduced.
+
+There is a finite-order family that strictly improves the leading dispersion while preserving these results. Let a_j=binom(2j,j)/(4^j(2j+1)), take r terms of arcsin z, and use
+`p_i=(2/h) sum_{j=0}^{r-1} a_j sin(theta_i/2)^(2j+1)`.
+This replaces D_i by an odd local polynomial in the offset derivative, preserving all exact identities. Positive coefficients imply the same lower bound and no doublers. The real derivative with respect to k_phys is cos(theta_i/2) times the truncated derivative of arcsin. It lies in [0,1], since the full derivative is 1/sqrt(1-z²) and each omitted term is positive. The endpoints have real derivative zero for every finite r. The sixth-order member is D_i −h²D_i³/24+3h⁴D_i⁵/640. The integer checker tests 1920h times this member exactly. The smooth-source continuum limit follows by termwise Fourier convergence with uniformly summable tails; the one-derivative low-momentum error is O(h^(2r)|k_phys|^(2r+1)).
+
+## Bound up to the actual speed-one front
+
+Use the same compact, exactly conserved superpotential source as before, with diagonal F and the E_11 readout. The algebraic full and TT kernels have a common polynomial propagated coefficient W(p)=−(p_y²−p_z²)(s+p_x²)/4, s=sum p_i², and their only difference is during the source, from g and g'' contact terms. The full contact term is local and gives exactly zero at a separated probe once the stencil fits in the separation. The following bound covers the actual Euclidean speed-one prefront, not just a more conservative graph cone.
+
+On the infinite lattice the propagator symbol sin(t sqrt(s))/sqrt(s) is entire in s, so the periodic Fourier integral of W times the propagator can be shifted without crossing a pole. For a separation vector v, shift physical momentum by i(a/h) v/|v|. The imaginary part of sqrt(sum p_i²) has norm at most ||Im p||: write its square as (|s|−Re s)/2 and use |s|<=sum |p_i|². In the strip, each real derivative of the dimensionless stencil changes by O(a²); the first Taylor change is purely imaginary and the sine polynomial has uniformly bounded higher derivatives for each fixed r. Along the shift, integration of this real derivative gives ||Im p|| <= (a/h)(1+C_r a²). The retarded sine kernel is an integral of cos and is bounded by t exp(t||Im p||); W costs at most O(h^-4) on the shifted contour. The spatial phase contributes exp(−a|v|/h). Thus each kernel is bounded by a polynomial in 1/h times exp(−a(|v|−t(1+C_r a²))/h). Periodizing adds the translates v+ell on the torus; their exponential bounds are summable and yield the same estimate using the least torus distance. Convolution with the normalized, compact profile and a bounded-duration g changes the prefactor only. Given any fixed t<d, where d is the nearest physical source–probe separation, choose a>0 small enough that t(1+C_r a²)<d. This proves exponential suppression as h shrinks up to every fixed time strictly before the speed-one front. It neither makes finite-h signals identically zero nor bounds a nonlocal TT-only projector term.
+
+## Fixed-source comparisons
+
+The pulse ends at .205 and the compact source–probe separation is .2713641845. Independently computed radial continuum values are exactly zero before arrival, −7037.341862 at .320 and +25112.058189 at .385. In dimensionless unit-source response coefficients:
+
+| Stencil/grid | full E11 at .100 | TT-only E11 at .100 | common full/TT at .320 | common full/TT at .385 |
+|---|---:|---:|---:|---:|
+| old centered N99 | −7.30e−11 | −1614.05 | −3573.09 | +13500.26 |
+| staggered order 2 N45 | −4.38e−10 | −1615.02 | −3301.02 | +11990.48 |
+| staggered order 2 N99 | −4.05e−11 | −1615.39 | −5235.27 | +22809.61 |
+| staggered order 6 N45 | −2.91e−6 | −1615.53 | −6645.69 | +25468.69 |
+| staggered order 6 N63 | +2.77e−9 | −1615.45 | −6753.02 | +25114.43 |
+| staggered order 6 N81 | −6.04e−11 | −1615.46 | −6928.12 | +25104.14 |
+
+Sixth order N81 differs from the radial reference by 1.55% at .320 and 0.0315% at .385; the latter near-agreement is not a universal error estimate. At fixed N the longer stencil can increase finite-grid prefront leakage; the analytic result is an asymptotic assertion for each fixed order. Some tiny entries in the table are roundoff-scale and are not interval certificates. Readout agreement after pulse switch-off is exact algebra, not a numerical threshold.
+
+Replay: `python complexes.py`, `python complexes.py 3`, `OPENBLAS_NUM_THREADS=1 python staggered_tidal.py 1 3`, and `python radial_reference.py`. The radial reference evaluates the continuum Kirchhoff formula by independent spherical means. This packet does not restore curved diffeomorphism invariance or demonstrate a native universal matter coupling.
