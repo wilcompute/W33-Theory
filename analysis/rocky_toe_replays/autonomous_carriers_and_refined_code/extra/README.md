@@ -39,7 +39,7 @@ A five-state repair uses two neutral excited states with opposite charge-conjuga
 The equality of the three assigned onsite gaps and the relative neutral matrix-element factor are model inputs. U(1) Gauss symmetry alone does not select them, and the constructed charge conjugation only equates the two charged channels. No realistic matter spectrum, native geometry selection, continuum photon pole, or gauge coupling prediction is inferred.
 
 Replay with SymPy and NumPy:
-\`\`\`sh
+```sh
 OPENBLAS_NUM_THREADS=1 python shared_vertex.py
 python graph_check.py
-\`\`\`
+```
