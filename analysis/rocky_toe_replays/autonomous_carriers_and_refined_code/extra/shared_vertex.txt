@@ -1,0 +1,15 @@
+symbolic H2 = -4; upward ring coefficient = -5/2
+symbolic H4 diagonal = -22*m**4*u**2 - 4*m**2*u**2 + 8*m**2*u + 2
+S 1 exact finite spin agreement
+S 2 exact finite spin agreement
+S 3 exact finite spin agreement
+S 5 exact finite spin agreement
+S 10 exact finite spin agreement
+S 20 exact finite spin agreement
+S 40 exact finite spin agreement
+ED spin 1 physical dim 152 h 0.04 max H4 eigenvalue error 0.03632107595222189
+ED spin 1 physical dim 152 h 0.02 max H4 eigenvalue error 0.009095115206144921
+ED spin 1 physical dim 152 h 0.01 max H4 eigenvalue error 0.0022746039767773674
+ED spin 2 physical dim 292 h 0.04 max H4 eigenvalue error 0.031642225783826916
+ED spin 2 physical dim 292 h 0.02 max H4 eigenvalue error 0.007916968185454731
+ED spin 2 physical dim 292 h 0.01 max H4 eigenvalue error 0.0019797041884932476

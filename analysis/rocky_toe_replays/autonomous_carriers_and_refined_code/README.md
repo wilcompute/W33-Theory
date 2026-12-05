@@ -1,0 +1,10 @@
+# Autonomous carriers, genus-diamond coherence, and exact torus refinement
+
+Base [62b67a4](https://github.com/wilcompute/W33-Theory/commit/62b67a4fd3b949fb2879ca9368aaa4e621eb7151). No claims of native route selection, noise threshold, or a physical theory of gravity follow from these finite controls.
+
+- [Autonomous carrier](autonomous/README.md): an engineered static marked path gives exact coherent Wilson readout and gauge covariance. An unmarked reciprocal ring cannot distinguish signed flux at the return port; even complex hopping on a one-band translation-invariant hexagon cannot give exact signed return at range below the entire loop.
+- [Coherent flip diamonds](diamond/README.md): all genuinely independent two-flip diamonds admit identical coherent writes in appropriately chosen face labels. Equal-relaxation paths can instead conditionally translate old logicals, so identifying the final code alone does not determine the logical operation.
+- [Refined torus](refinement/README.md): the binary-power Freudenthal family has exact asymmetric distances dZ=3m, dX=28m² using no new microscopic encoding; the membrane proof uses coarse-path restriction and averaging, matched by explicit sheets.
+- [Asymmetric code redesign](encoding/README.md): separately use series edge subdivision to improve string distance while retaining exact membrane class weights. A 994-qutrit code is balanced at (28,28), 14 sites above the series-architecture lower bound.
+- [Faults](fault/README.md): exhaust all 541,184 gate-location Pauli faults across the 224 schedules. Ideal transcript checks are insufficient on arbitrary input. For known old-code births, one added 12-hop data guard with known-zero output checks flags every harmful fault in this model.
+- [Extra gauge dynamics](extra/README.md): shared vertex matter gives second-order Casimir cancellation at a chosen ratio while allowing plaquette dynamics. On odd cycles one neutral port violates charge conjugation; two ports of opposite parity repair it in this model. The ratio is not derived.
