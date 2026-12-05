@@ -1,0 +1,11 @@
+# Repeated noisy syndrome with no perfect final round
+
+Repeat the previous joint Pauli model for one to three noisy rounds, but remove the perfect terminal check record. Each edge and syndrome digit location has independent fault probability p. Data faults apply one of eight nonidentity joint Paulis uniformly (or one of four with both exponents nonzero in the paired-only comparator); each check-digit shift is ±1 uniformly.
+
+The decoder chooses the highest low-p posterior mass **outgoing Pauli coset modulo stabilizers** for each record. Strict failure means a wrong coset. A strict failure with zero true residual syndrome is an undetectable logical error, while a nonzero residual syndrome needs further recovery and does not by itself establish a logical failure. This classification uses the true residual for scoring only, not as decoder input. The replay checks the range over all leading MAP tie choices.
+
+With two rounds and uniform-eight noise, the strict p² coefficients are 1029/8 (Császár) and 1885/8 (square), inverting the old same-location ranking. At fixed total expected faults the coefficients are 7/384 and 145/26624, so the larger code again wins. If one counts only silent logical residuals, the two-round coefficients are 567/16 and 39/8, respectively. In the paired comparator there are no silent logical failures through p² for either code, but the incomplete-recovery coefficients are 21 and 52. For all tested depths the nonzero-residual-syndrome contribution is (71/16)n p² for uniform-eight, and n p² for paired-only, with n the number of data edges. No claim for arbitrary repetition depth or a circuit-level threshold.
+
+Replay from this directory: `python -B noisy_boundary.py | cmp - results.json`. The geometry and CSS helpers are retained from the prior release.
+
+Finite-rate control: `python -B finite_risk.py` gives certified strict-risk intervals at per-location p=10^-6 and matched expected faults 10^-4. The Bayes risk restricted to weight at most two is exactly C p²(1−p)^(M−2) for p less than 1/(1+8·binom(M,2)); a single weight-one term then beats all weight-two mass. Full Bayes risk is bounded between that truncated optimum and the optimum plus binom(M,3)p³, by the probability of at least three faults. Rational arithmetic confirms both strict inequalities, rather than just an asymptotic ranking.

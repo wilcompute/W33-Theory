@@ -1,0 +1,13 @@
+const fs=require('node:fs'),path=require('node:path');
+const [basefile,cert,termfile]=process.argv.slice(2);
+const base=fs.readFileSync(basefile,'utf8'),term=fs.readFileSync(termfile,'utf8');
+const block=fs.readFileSync(path.join(__dirname,'entry_block.txt'),'utf8');
+const code=base.replace('const results=[];','let priorResiduals=new Set();const results=[];').replace('   totals[1].cat=',()=>block.replace('// REACH_CODE',term.replace('if(legacy){','if(!legacy){if(q!==zeroQuot)currentReach.add(q)}else{').replace('if(residual!==zeroQuot)out.nontrivialResidual++;','if(residual!==zeroQuot){out.nontrivialResidual++;currentReach.add(residual);}').replace('totals[1].terminal=out;','totals[1].terminal=out;composition.outputDistinct=currentReach.size;priorResiduals=currentReach;'))+'\n   totals[1].cat=');
+process.argv=[process.argv[0],basefile,cert,'--extract'];
+process.env.ALL_EXTRACT='1';process.env.OUTGOING='1';process.env.ROUND='2';
+const print=console.log;
+console.log=(s)=>{const out=JSON.parse(s).results.map((x,i)=>({stage:i+1,...x.faults[1].composition}));
+ const sums={};for(const v of out)for(const k in v)if(typeof v[k]==='number'&&k!=='stage'&&k!=='rawMaxWeight')sums[k]=(sums[k]||0)+v[k];
+ const rawMaxWeight=Math.max(...out.map(v=>v.rawMaxWeight));
+ if(sums.cases!==5568||sums.oldCorrect!==1878||sums.oldMiss!==3676||sums.oldWrong!==14||sums.residualSafe!==4268||sums.augmentedConflicts!==14||sums.sourceDuplicateConflicts!==0||sums.reachCases!==5244||sums.reachOldCorrect!==1712||sums.reachOldMiss!==3518||sums.reachOldWrong!==14||sums.reachResidualSafe!==3996)throw Error(JSON.stringify(sums));
+ print(JSON.stringify({sums,rawMaxWeight,out},null,2));};eval(code);

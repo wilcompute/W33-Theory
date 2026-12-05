@@ -1,0 +1,1463 @@
+{
+  "sums": {
+    "cases": 5568,
+    "oldCorrect": 1878,
+    "oldMiss": 3676,
+    "oldWrong": 14,
+    "residualSafe": 4268,
+    "augmentedConflicts": 14,
+    "sourceDuplicateConflicts": 0,
+    "reachCases": 5244,
+    "reachOldCorrect": 1712,
+    "reachOldMiss": 3518,
+    "reachOldWrong": 14,
+    "reachResidualSafe": 3996,
+    "priorDistinct": 4830,
+    "outputDistinct": 5040
+  },
+  "rawMaxWeight": 22,
+  "out": [
+    {
+      "stage": 1,
+      "cases": 232,
+      "oldCorrect": 74,
+      "oldMiss": 158,
+      "oldWrong": 0,
+      "rawMaxWeight": 18,
+      "residualSafe": 180,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 0,
+      "reachOldCorrect": 0,
+      "reachOldMiss": 0,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 0,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "00000112102000000100000000000|",
+        "found": false,
+        "reach": false,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            2
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            2
+          ]
+        ]
+      },
+      "priorDistinct": 0,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 2,
+      "cases": 232,
+      "oldCorrect": 112,
+      "oldMiss": 120,
+      "oldWrong": 0,
+      "rawMaxWeight": 22,
+      "residualSafe": 164,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 108,
+      "reachOldMiss": 120,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 160,
+      "harmfulWitness": {
+        "i": 1,
+        "x": 1,
+        "z": 1,
+        "key": "00000220002000000000000100000|02",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 3,
+      "cases": 232,
+      "oldCorrect": 70,
+      "oldMiss": 162,
+      "oldWrong": 0,
+      "rawMaxWeight": 20,
+      "residualSafe": 160,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 66,
+      "reachOldMiss": 162,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 156,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "00000100002000000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 4,
+      "cases": 232,
+      "oldCorrect": 114,
+      "oldMiss": 118,
+      "oldWrong": 0,
+      "rawMaxWeight": 20,
+      "residualSafe": 160,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 110,
+      "reachOldMiss": 118,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 156,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "20010120002000000100000000000|0",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 5,
+      "cases": 232,
+      "oldCorrect": 74,
+      "oldMiss": 158,
+      "oldWrong": 0,
+      "rawMaxWeight": 22,
+      "residualSafe": 152,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 70,
+      "reachOldMiss": 158,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 148,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 0,
+        "z": 1,
+        "key": "00000000002000000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [],
+        "rawZ": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 6,
+      "cases": 232,
+      "oldCorrect": 132,
+      "oldMiss": 94,
+      "oldWrong": 6,
+      "rawMaxWeight": 13,
+      "residualSafe": 194,
+      "augmentedConflicts": 6,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 128,
+      "reachOldMiss": 94,
+      "reachOldWrong": 6,
+      "reachResidualSafe": 190,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "00000200002000000100000000000|02",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "augmentWitness": {
+        "key": "00000000000000200000010000000|00",
+        "left": {
+          "kind": "verify",
+          "slot": 0,
+          "reg": 12,
+          "x": 0,
+          "z": 2,
+          "y": 0
+        },
+        "right": {
+          "i": 12,
+          "x": 0,
+          "z": 1,
+          "q": "0000000000000000000000000000000000001200020212012000000000",
+          "reach": true
+        }
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 7,
+      "cases": 232,
+      "oldCorrect": 56,
+      "oldMiss": 176,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 188,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 52,
+      "reachOldMiss": 176,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 184,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "12000210002000000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 8,
+      "cases": 232,
+      "oldCorrect": 56,
+      "oldMiss": 176,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 188,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 52,
+      "reachOldMiss": 176,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 184,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "10200010002000000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 9,
+      "cases": 232,
+      "oldCorrect": 56,
+      "oldMiss": 176,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 194,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 52,
+      "reachOldMiss": 176,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 190,
+      "harmfulWitness": {
+        "i": 1,
+        "x": 0,
+        "z": 1,
+        "key": "00000000002000000000000100000|",
+        "found": false,
+        "reach": true,
+        "rawX": [],
+        "rawZ": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 10,
+      "cases": 232,
+      "oldCorrect": 90,
+      "oldMiss": 142,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 194,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 86,
+      "reachOldMiss": 142,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 190,
+      "harmfulWitness": {
+        "i": 1,
+        "x": 1,
+        "z": 1,
+        "key": "21000010002000000000000100000|0",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            1,
+            1
+          ],
+          [
+            15,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 11,
+      "cases": 232,
+      "oldCorrect": 56,
+      "oldMiss": 176,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 194,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 52,
+      "reachOldMiss": 176,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 190,
+      "harmfulWitness": {
+        "i": 9,
+        "x": 1,
+        "z": 1,
+        "key": "00201000000002000000100000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            9,
+            1
+          ],
+          [
+            19,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 12,
+      "cases": 232,
+      "oldCorrect": 70,
+      "oldMiss": 162,
+      "oldWrong": 0,
+      "rawMaxWeight": 20,
+      "residualSafe": 160,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 66,
+      "reachOldMiss": 162,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 156,
+      "harmfulWitness": {
+        "i": 3,
+        "x": 1,
+        "z": 1,
+        "key": "00021020000200000010000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            3,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 13,
+      "cases": 232,
+      "oldCorrect": 80,
+      "oldMiss": 144,
+      "oldWrong": 8,
+      "rawMaxWeight": 13,
+      "residualSafe": 188,
+      "augmentedConflicts": 8,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 76,
+      "reachOldMiss": 144,
+      "reachOldWrong": 8,
+      "reachResidualSafe": 184,
+      "harmfulWitness": {
+        "i": 3,
+        "x": 0,
+        "z": 1,
+        "key": "00000000000200000010000000000|0",
+        "found": true,
+        "reach": true,
+        "rawX": [],
+        "rawZ": [
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            1
+          ]
+        ],
+        "old": {
+          "kind": "verify",
+          "slot": 0,
+          "reg": 3,
+          "x": 0,
+          "z": 1,
+          "y": 0
+        }
+      },
+      "augmentWitness": {
+        "key": "00000000000200000010000000000|0",
+        "left": {
+          "kind": "verify",
+          "slot": 0,
+          "reg": 3,
+          "x": 0,
+          "z": 1,
+          "y": 0
+        },
+        "right": {
+          "i": 3,
+          "x": 0,
+          "z": 1,
+          "q": "0000000000000000000000000000000000102100010212021000000000",
+          "reach": true
+        }
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 14,
+      "cases": 232,
+      "oldCorrect": 56,
+      "oldMiss": 176,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 194,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 52,
+      "reachOldMiss": 176,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 190,
+      "harmfulWitness": {
+        "i": 4,
+        "x": 0,
+        "z": 1,
+        "key": "00000000000200000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [],
+        "rawZ": [
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 15,
+      "cases": 232,
+      "oldCorrect": 70,
+      "oldMiss": 162,
+      "oldWrong": 0,
+      "rawMaxWeight": 20,
+      "residualSafe": 166,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 66,
+      "reachOldMiss": 162,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 162,
+      "harmfulWitness": {
+        "i": 3,
+        "x": 1,
+        "z": 1,
+        "key": "00000120000200000010000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            3,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 16,
+      "cases": 232,
+      "oldCorrect": 58,
+      "oldMiss": 174,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 188,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 54,
+      "reachOldMiss": 174,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 184,
+      "harmfulWitness": {
+        "i": 9,
+        "x": 1,
+        "z": 1,
+        "key": "00021200000002000000100000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            9,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            1
+          ]
+        ],
+        "rawZ": [
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 17,
+      "cases": 232,
+      "oldCorrect": 68,
+      "oldMiss": 164,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 200,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 64,
+      "reachOldMiss": 164,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 196,
+      "harmfulWitness": {
+        "i": 1,
+        "x": 1,
+        "z": 1,
+        "key": "01002200002000000000000100000|2",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            1,
+            1
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 18,
+      "cases": 232,
+      "oldCorrect": 56,
+      "oldMiss": 176,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 194,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 52,
+      "reachOldMiss": 176,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 190,
+      "harmfulWitness": {
+        "i": 1,
+        "x": 0,
+        "z": 1,
+        "key": "00000000002000000000000100000|",
+        "found": false,
+        "reach": true,
+        "rawX": [],
+        "rawZ": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 19,
+      "cases": 232,
+      "oldCorrect": 92,
+      "oldMiss": 140,
+      "oldWrong": 0,
+      "rawMaxWeight": 13,
+      "residualSafe": 194,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 88,
+      "reachOldMiss": 140,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 190,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "10020020002000000100000000000|2",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            12,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 20,
+      "cases": 232,
+      "oldCorrect": 74,
+      "oldMiss": 158,
+      "oldWrong": 0,
+      "rawMaxWeight": 22,
+      "residualSafe": 152,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 70,
+      "reachOldMiss": 158,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 148,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 0,
+        "z": 1,
+        "key": "00000000002000000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [],
+        "rawZ": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 21,
+      "cases": 232,
+      "oldCorrect": 114,
+      "oldMiss": 118,
+      "oldWrong": 0,
+      "rawMaxWeight": 20,
+      "residualSafe": 160,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 110,
+      "reachOldMiss": 118,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 156,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "00000120002000000100000000000|0",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 22,
+      "cases": 232,
+      "oldCorrect": 70,
+      "oldMiss": 162,
+      "oldWrong": 0,
+      "rawMaxWeight": 20,
+      "residualSafe": 160,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 66,
+      "reachOldMiss": 162,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 156,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "20010120002000000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            0,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 23,
+      "cases": 232,
+      "oldCorrect": 106,
+      "oldMiss": 126,
+      "oldWrong": 0,
+      "rawMaxWeight": 22,
+      "residualSafe": 164,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 102,
+      "reachOldMiss": 126,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 160,
+      "harmfulWitness": {
+        "i": 1,
+        "x": 1,
+        "z": 1,
+        "key": "10200210002000000000000100000|21",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    },
+    {
+      "stage": 24,
+      "cases": 232,
+      "oldCorrect": 74,
+      "oldMiss": 158,
+      "oldWrong": 0,
+      "rawMaxWeight": 14,
+      "residualSafe": 180,
+      "augmentedConflicts": 0,
+      "sourceDuplicateConflicts": 0,
+      "reachCases": 228,
+      "reachOldCorrect": 70,
+      "reachOldMiss": 158,
+      "reachOldWrong": 0,
+      "reachResidualSafe": 176,
+      "harmfulWitness": {
+        "i": 0,
+        "x": 1,
+        "z": 1,
+        "key": "00000001202000000100000000000|",
+        "found": false,
+        "reach": true,
+        "rawX": [
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            2
+          ]
+        ],
+        "rawZ": [
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            1
+          ]
+        ]
+      },
+      "priorDistinct": 210,
+      "outputDistinct": 210
+    }
+  ]
+}

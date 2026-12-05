@@ -1,0 +1,43 @@
+   {
+    const inputZ=fs(masks[t-1]).concat(stages[t-1].guards.map(g=>{const x=zero(21);for(const [e,k] of g.edges)x[e]=k;return x;})).map(x=>x.concat(...zero(N-21))).concat([unit(N,21),unit(N,22),bellZ]);
+    const inputRRZ=rr(inputZ,N);
+    const evolve=(q,z)=>gates.reduce((x,g)=>act(x,g,z),q);
+    if(xCheck.some(q=>rrX(evolve(q,false)).some(Boolean))||inputZ.some(q=>rrZ(evolve(q,true)).some(Boolean)))throw Error('stage does not transport full stabilizer basis at '+t);
+    const composition={cases:0,oldCorrect:0,oldMiss:0,oldWrong:0,rawMaxWeight:0,residualSafe:0,augmentedConflicts:0,sourceDuplicateConflicts:0,reachCases:0,reachOldCorrect:0,reachOldMiss:0,reachOldWrong:0,reachResidualSafe:0};
+    const augmentation=new Map(all), inputRecords=new Map();
+    const outputQ=(x,z)=>rrX(x).join('')+rrZ(z).join('');
+    const outSingletons=new Set([zeroQuot]);
+    const currentReach=new Set();
+    for(const i of r(N))for(const x of r(3))for(const z of r(3))if(x||z)
+     outSingletons.add(outputQ(unit(N,i).map(q=>q*x),unit(N,i).map(q=>q*z)));
+    for(const i of r(N))for(const x of r(3))for(const z of r(3))if(x||z){
+      const px=unit(N,i).map(q=>q*x),pz=unit(N,i).map(q=>q*z);
+      const inQ=rrX(px).join('')+inputRRZ(pz).join('');
+      const reach=priorResiduals.has(inQ);
+      const X=evolve(px,false),Z=evolve(pz,true);
+      const s=zCheck.map(c=>dot(c,X)).join('')+xCheck.map(c=>dot(c,Z)).join('');
+      const rec=slots.map(b=>sample(s,b.coeff)).join('');
+      for(const b of slots){
+       const partial=gates.slice(0,b.p).reduce((q,g)=>act(q,g,b.type==='X'),b.type==='X'?pz:px);
+       const independent=m(b.row.reduce((sum,[j,k])=>sum+k*partial[j],0));
+       if(independent!==sample(s,b.coeff))throw Error('pre-input timing propagation');
+      }
+      const key=s+'|'+rec,q=outputQ(X,Z);
+      const old=all.get(key);
+      const residual=old?q.split('').map((a,j)=>m(+a-(+old.q[j]))).join(''):q;
+      const cls=residual===zeroQuot?'OldCorrect':old?'OldWrong':'OldMiss';
+      const k=cls[0].toLowerCase()+cls.slice(1);composition.cases++;composition[k]++;
+      if(reach){composition.reachCases++;composition['reach'+cls]++;}
+      if(outSingletons.has(residual)){composition.residualSafe++;if(reach)composition.reachResidualSafe++;}
+      else composition.harmfulWitness??={i,x,z,key,found:!!old,reach,rawX:sparse(X),rawZ:sparse(Z),old:old?.w};
+      composition.rawMaxWeight=Math.max(composition.rawMaxWeight,X.filter((x,j)=>x||Z[j]).length);
+      if(inputRecords.has(key)&&inputRecords.get(key).q!==q){composition.sourceDuplicateConflicts++;composition.inputWitness??={key,left:inputRecords.get(key),right:{i,x,z,q,reach}}}
+      if(!inputRecords.has(key))inputRecords.set(key,{i,x,z,q,reach});
+      if(augmentation.has(key)&&augmentation.get(key).q!==q){composition.augmentedConflicts++;composition.augmentWitness??={key,left:augmentation.get(key).w,right:{i,x,z,q,reach}}}
+      if(!augmentation.has(key))augmentation.set(key,{q,w:{kind:'input',i,x,z}});
+    }
+    composition.priorDistinct=priorResiduals.size;
+    composition.outputDistinct=0;
+    totals[1].composition=composition;
+    // REACH_CODE
+   }
