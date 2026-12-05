@@ -1,0 +1,121 @@
+{
+  "erasure": {
+    "2": [
+      3,
+      1,
+      2,
+      1,
+      [
+        1,
+        1
+      ],
+      0,
+      -2
+    ],
+    "4": [
+      35,
+      7,
+      14,
+      21,
+      [
+        0,
+        0
+      ],
+      12,
+      2
+    ],
+    "6": [
+      1395,
+      217,
+      310,
+      1085,
+      [
+        0,
+        0
+      ],
+      250,
+      618
+    ]
+  },
+  "distance": [
+    [
+      54811,
+      {
+        "6": 5600
+      },
+      560
+    ],
+    [
+      11523,
+      {
+        "6": 560
+      },
+      56
+    ],
+    [
+      11523,
+      {
+        "6": 560
+      },
+      56
+    ]
+  ],
+  "character_ranks": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "onsite_phase_single_overlap": true,
+  "virtual": {
+    "energy_hist": {
+      "0": 3,
+      "4": 18,
+      "6": 6
+    },
+    "h": [
+      0.1,
+      0.05,
+      0.02,
+      0.01,
+      0.005
+    ],
+    "gap_over_h_cubed": [
+      1.2605800553393187,
+      1.1917912468889615,
+      1.1514431022144282,
+      1.138173760473134,
+      1.131574748218446
+    ],
+    "limit": 1.125
+  },
+  "hecke": {
+    "flags": 21,
+    "nilpotent_ranks": [
+      7,
+      7
+    ],
+    "unitarized_braid_residual": 2
+  },
+  "q_lucas_entries": 5151,
+  "rate_limit": 0.12112420800258046,
+  "real_incidence_spectrum": [
+    [
+      0,
+      20
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      42,
+      1
+    ]
+  ],
+  "scope": "Component tests; consolidated script not independently replayed. n=2 erasure fails, so retained stabilizer formula in that row is not applicable."
+}
