@@ -1,0 +1,45 @@
+{
+  "all_rotation_systems": 16384,
+  "genus_changing": 47264,
+  "literal_three_face_merges": 47264,
+  "transition_subspace_census": {
+    "1->2:nested": 224,
+    "2->3:nested": 11200,
+    "2->2:changed rank+1": 1344,
+    "3->3:changed rank+1": 49728,
+    "3->4:nested": 35840,
+    "3->3:same": 2912,
+    "4->4:same": 13440
+  },
+  "representative_masks": {
+    "1->2:nested": {
+      "before": 0,
+      "after": 1
+    },
+    "2->3:nested": {
+      "before": 1,
+      "after": 3
+    },
+    "2->2:changed rank+1": {
+      "before": 1,
+      "after": 129
+    },
+    "3->3:changed rank+1": {
+      "before": 3,
+      "after": 7
+    },
+    "3->4:nested": {
+      "before": 3,
+      "after": 35
+    },
+    "3->3:same": {
+      "before": 3,
+      "after": 131
+    },
+    "4->4:same": {
+      "before": 13,
+      "after": 15
+    }
+  },
+  "scope": "Face-chain spans over F3 on oriented Heawood edges; genus-increasing ground spaces contain old CSS code and release two stabilizer constraints. Does not give physical time dynamics or a reversible isometry between unequal ground spaces."
+}
