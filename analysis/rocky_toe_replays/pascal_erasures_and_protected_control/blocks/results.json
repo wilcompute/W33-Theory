@@ -1,0 +1,368 @@
+{
+  "digital": {
+    "layers": [
+      [
+        [
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    ],
+    "sum_gates": 14,
+    "sum_depth": 6,
+    "verified_basis_inputs": 6561
+  },
+  "virtual_equality_gap": 6,
+  "coefficient_equality_only": "1/12",
+  "same_penalty_blocks": [
+    {
+      "plus": [
+        17,
+        21,
+        22,
+        26
+      ],
+      "minus": [
+        27,
+        23,
+        20,
+        16
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    },
+    {
+      "plus": [
+        54,
+        56,
+        100,
+        102
+      ],
+      "minus": [
+        94,
+        92,
+        64,
+        62
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    },
+    {
+      "plus": [
+        75,
+        77,
+        133,
+        135
+      ],
+      "minus": [
+        127,
+        125,
+        85,
+        83
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    },
+    {
+      "plus": [
+        91,
+        119,
+        140,
+        152
+      ],
+      "minus": [
+        153,
+        141,
+        118,
+        90
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    },
+    {
+      "plus": [
+        156,
+        160,
+        163,
+        167
+      ],
+      "minus": [
+        166,
+        162,
+        161,
+        157
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    },
+    {
+      "plus": [
+        202,
+        204,
+        232,
+        234
+      ],
+      "minus": [
+        242,
+        240,
+        196,
+        194
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    },
+    {
+      "plus": [
+        223,
+        225,
+        265,
+        267
+      ],
+      "minus": [
+        275,
+        273,
+        217,
+        215
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    },
+    {
+      "plus": [
+        230,
+        258,
+        281,
+        293
+      ],
+      "minus": [
+        292,
+        280,
+        259,
+        231
+      ],
+      "non_equality_costs": [
+        0,
+        6,
+        6,
+        10,
+        6,
+        10,
+        10,
+        12,
+        6,
+        10,
+        10,
+        12,
+        10,
+        12,
+        12,
+        12
+      ],
+      "same_penalty_coefficients": {
+        "1/162": 24
+      },
+      "selected_coefficient_equal_penalty": "1/162"
+    }
+  ],
+  "isolated_equality_only": [
+    {
+      "t_over_W": 0.1,
+      "gap_over_W": 2.773602e-05,
+      "splitting_over_fourth_order": 1.1094408,
+      "max_band_leakage": 0.00230548
+    },
+    {
+      "t_over_W": 0.25,
+      "gap_over_W": 0.001258586751,
+      "splitting_over_fourth_order": 1.28879283,
+      "max_band_leakage": 0.01547518
+    },
+    {
+      "t_over_W": 0.5,
+      "gap_over_W": 0.025287237412,
+      "splitting_over_fourth_order": 1.61838319,
+      "max_band_leakage": 0.07361422
+    },
+    {
+      "t_over_W": 0.75,
+      "gap_over_W": 0.151840326834,
+      "splitting_over_fourth_order": 1.91956166,
+      "max_band_leakage": 0.20496015
+    },
+    {
+      "t_over_W": 1,
+      "gap_over_W": 0.503752065237,
+      "splitting_over_fourth_order": 2.01500826,
+      "max_band_leakage": 0.41121209
+    }
+  ],
+  "multiscale_coefficient_prefactor": "19801/85594564303257600"
+}
