@@ -1,0 +1,77 @@
+{
+  "source_mask": 2,
+  "target_mask": 130,
+  "flip_vertex": 7,
+  "shift_link": 0,
+  "shift_link_ends": [
+    0,
+    7
+  ],
+  "read_walk": [
+    [
+      4,
+      -1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      7,
+      -1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      18,
+      -1
+    ],
+    [
+      19,
+      1
+    ],
+    [
+      5,
+      -1
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "read_functional": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    0
+  ],
+  "read_hops": 8,
+  "history_hops": 17,
+  "full_basis_carrier_checks": 19683,
+  "source_code_words": 81,
+  "moved_code_words": 54,
+  "J_zero_amplitude_ratio_to_leading": {
+    "1/8": 1.2710035391763392,
+    "1/32": 1.0147771020088563,
+    "1/128": 1.0009160267444122
+  }
+}
