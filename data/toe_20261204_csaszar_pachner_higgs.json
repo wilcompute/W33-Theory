@@ -1,0 +1,240 @@
+{
+  "orbits": {
+    "C6": {
+      "triangulations": {
+        "2": 2,
+        "3": 6,
+        "6": 6
+      },
+      "faces": {
+        "2": 2,
+        "6": 12
+      }
+    },
+    "C3": {
+      "triangulations": {
+        "1": 2,
+        "3": 12
+      },
+      "faces": {
+        "1": 2,
+        "3": 12
+      }
+    }
+  },
+  "p23": {
+    "old_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "new_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "cycle_columns": [
+      [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "verified_configurations": 59049,
+    "ancillas": 1
+  },
+  "p14": {
+    "old_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "new_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "cycle_columns": [
+      [
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "verified_configurations": 19683,
+    "ancillas": 3
+  },
+  "trinification": {
+    "stabilizer_real_rank": 12,
+    "unbroken_LR_dimension": 4,
+    "pure_matter_F_flat": true,
+    "vectorlike_D_flat": "choose conjugate equal-norm pairs",
+    "scope": "conditional matter-only vacuum; neutral-moduli F terms, actual Wilson spectrum and masses not solved"
+  }
+}
