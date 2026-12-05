@@ -1,0 +1,9 @@
+# Two-port activation fails at the higher binary Pascal ranks
+
+Rebuild the m=4 Singer orbit of span(1,g,g²,g³) in GF(256) and all 127 dihedral separations of two orbit centers. In contrast to the m=3 control, every two-port neighborhood is a correctable erasure, even with the complete propagation orbit retained. Adjacent cases have a 29-dimensional kernel per Pauli sector, and nonadjacent cases have 30, but those kernels contain only supported stabilizers. One port and up to twelve consecutive ports are also correctable; twelve ports plus the orbit cover 4,938 sites and have kernel rank 169 per sector.
+
+The sparse lower normalizer calculation needs only rows touching the selected region. Each 3-subspace lying in a center has its full 31-coordinate coface star in the corresponding port, so its incidence stabilizer is supported. The replay independently computes star-span and restricted-kernel ranks and checks equality. The trace polarity swaps lower and upper sectors; combined with Singer multiplication it preserves the two-center region. For consecutive multi-port tests its reflection likewise preserves the center interval. No dense ambient 200,787-coordinate matrix is constructed.
+
+Extra m=5 check: all three adjacent offsets and representatives of every other possible center intersection dimension were directly verified in the respective region with the orbit retained. GL(10,2) transitivity on center pairs with a given intersection dimension, together with monotonicity under deleting sites, implies that **two balls alone** are correctable for every rank-ten pair. It does not imply the same for every rank-ten pair with the full Singer orbit retained.
+
+Replay: `python -B verify_ports.py 8 | cmp - rank8.json`; similarly 6 for the previous rank control, and 10 for `rank10_sample.json`.

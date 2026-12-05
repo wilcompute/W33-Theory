@@ -1,0 +1,81 @@
+{
+  "tagged_coefficient": "19801/199065600",
+  "binary_subset_energies": [
+    [
+      0,
+      2
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      16,
+      64
+    ],
+    [
+      20,
+      88
+    ],
+    [
+      24,
+      32
+    ],
+    [
+      28,
+      16
+    ],
+    [
+      32,
+      34
+    ],
+    [
+      40,
+      2
+    ]
+  ],
+  "effective_dimension_per_logical_sector": 2187,
+  "active_charge_gap": 8,
+  "numerical": [
+    {
+      "h": 0.25,
+      "gap": 6.3752e-09,
+      "leading_ratio": 1.400098,
+      "eigenvector_leakage": [
+        0.0072383215,
+        0.0072383186
+      ]
+    },
+    {
+      "h": 0.5,
+      "gap": 2.3381442e-06,
+      "leading_ratio": 2.005853,
+      "eigenvector_leakage": [
+        0.030183188,
+        0.0301820819
+      ]
+    },
+    {
+      "h": 0.75,
+      "gap": 8.87009413e-05,
+      "leading_ratio": 2.969108,
+      "eigenvector_leakage": [
+        0.0709246832,
+        0.0708813827
+      ]
+    },
+    {
+      "h": 1,
+      "gap": 0.001376833256,
+      "leading_ratio": 4.613911,
+      "eigenvector_leakage": [
+        0.1326255376,
+        0.1319280535
+      ]
+    }
+  ]
+}

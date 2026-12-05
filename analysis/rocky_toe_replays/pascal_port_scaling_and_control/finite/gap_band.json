@@ -1,0 +1,119 @@
+{
+  "Z": {
+    "row_sizes": [
+      [
+        0,
+        483
+      ],
+      [
+        2,
+        128
+      ],
+      [
+        4,
+        32
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "signed_row_sizes": [
+      [
+        0,
+        0,
+        483
+      ],
+      [
+        1,
+        1,
+        128
+      ],
+      [
+        2,
+        2,
+        32
+      ],
+      [
+        4,
+        4,
+        8
+      ]
+    ],
+    "low_nonuniform_patterns": {
+      "4": 128,
+      "6": 256
+    },
+    "uniform_excitation_min": 8,
+    "accessible_gap": 7,
+    "max_expected_prefix_energy": 90.44921463610865,
+    "tagged_order64_coefficient_lower_log10": -21.09822240247314,
+    "tagged_order64_coefficient_upper_log10": 35.86224037643851
+  },
+  "X": {
+    "row_sizes": [
+      [
+        0,
+        483
+      ],
+      [
+        2,
+        128
+      ],
+      [
+        4,
+        32
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "signed_row_sizes": [
+      [
+        0,
+        0,
+        483
+      ],
+      [
+        1,
+        1,
+        128
+      ],
+      [
+        2,
+        2,
+        32
+      ],
+      [
+        4,
+        4,
+        8
+      ]
+    ],
+    "low_nonuniform_patterns": {
+      "4": 128,
+      "6": 256
+    },
+    "uniform_excitation_min": 8,
+    "accessible_gap": 7,
+    "max_expected_prefix_energy": 90.44921463610865,
+    "tagged_order64_coefficient_lower_log10": -21.09822240247314,
+    "tagged_order64_coefficient_upper_log10": 35.86224037643851
+  },
+  "1/4": {
+    "per_site_h_over_delta": 0.013671875,
+    "bandwidth_upper_over_delta": 4.2856564873729235e-40,
+    "eigenvector_leakage_upper": 0.0008673026886383347
+  },
+  "1/2": {
+    "per_site_h_over_delta": 0.02734375,
+    "bandwidth_upper_over_delta": 1.1858461261560205e-20,
+    "eigenvector_leakage_upper": 0.007751937984496124
+  },
+  "3/4": {
+    "per_site_h_over_delta": 0.041015625,
+    "bandwidth_upper_over_delta": 4.414676802007215e-09,
+    "eigenvector_leakage_upper": 0.06569343065693431
+  }
+}
