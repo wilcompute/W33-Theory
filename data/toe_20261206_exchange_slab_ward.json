@@ -1,0 +1,257 @@
+{
+  "rows": [
+    {
+      "N": 40,
+      "L": 4,
+      "k": 9,
+      "wallMixing": 0.0473937938715371,
+      "maxSvdResidual": 4.213000162292041e-15,
+      "profiles": [
+        {
+          "kind": "uniform",
+          "full": 1.6075144663537635,
+          "tangent": 1.6075144663537624,
+          "normal": 0,
+          "cross": 0,
+          "wardResidual": 3.699657936430437e-15,
+          "sumResidual": 1.0658141036401502e-15,
+          "lowestBandFraction": 0.2912298776872725,
+          "threshold": 1.5860509458338694
+        },
+        {
+          "kind": "left",
+          "full": 0.5747803470307584,
+          "tangent": 0.3719332362847218,
+          "normal": 0.16057357028032995,
+          "cross": 0.04227354046570979,
+          "wardResidual": 9.526873464195473e-16,
+          "sumResidual": 3.1252778143198155e-15,
+          "lowestBandFraction": 0.06028682236560502,
+          "threshold": 1.5860509458338694
+        },
+        {
+          "kind": "decay",
+          "full": 0.58741353474663,
+          "tangent": 0.5199893055567811,
+          "normal": 0.052299872902517565,
+          "cross": 0.015124356287330044,
+          "wardResidual": 1.656563255118106e-15,
+          "sumResidual": 1.2878587085651815e-15,
+          "lowestBandFraction": 0.18881879768073737,
+          "threshold": 1.5860509458338694
+        }
+      ]
+    },
+    {
+      "N": 40,
+      "L": 8,
+      "k": 9,
+      "wallMixing": 0.0029299446037959254,
+      "maxSvdResidual": 3.646924839192235e-13,
+      "profiles": [
+        {
+          "kind": "uniform",
+          "full": 3.292734423147188,
+          "tangent": 3.292734423147188,
+          "normal": 0,
+          "cross": 0,
+          "wardResidual": 1.462737386821272e-13,
+          "sumResidual": 0,
+          "lowestBandFraction": 0.14918811397672938,
+          "threshold": 1.4491660857538256
+        },
+        {
+          "kind": "left",
+          "full": 0.5788456062785391,
+          "tangent": 0.3746490548295513,
+          "normal": 0.1607537353453966,
+          "cross": 0.04344281610358537,
+          "wardResidual": 2.0784098921826473e-14,
+          "sumResidual": 5.823119764158946e-15,
+          "lowestBandFraction": 0.006811526094782192,
+          "threshold": 1.4491660857538256
+        },
+        {
+          "kind": "decay",
+          "full": 0.596110898635328,
+          "tangent": 0.5268730821568788,
+          "normal": 0.053158037005288684,
+          "cross": 0.016079779473157984,
+          "wardResidual": 4.085184315937847e-14,
+          "sumResidual": 2.4868995751603505e-15,
+          "lowestBandFraction": 0.03736661896327813,
+          "threshold": 1.4491660857538256
+        }
+      ]
+    },
+    {
+      "N": 40,
+      "L": 12,
+      "k": 9,
+      "wallMixing": 0.00018310556424707173,
+      "maxSvdResidual": 3.2243611541470083e-12,
+      "profiles": [
+        {
+          "kind": "uniform",
+          "full": 4.967161370068466,
+          "tangent": 4.967161370068458,
+          "normal": 0,
+          "cross": 0,
+          "wardResidual": 1.3147365464345926e-12,
+          "sumResidual": 8.526512829121202e-15,
+          "lowestBandFraction": 0.09989478831250578,
+          "threshold": 1.4210206104702208
+        },
+        {
+          "kind": "left",
+          "full": 0.5791285864311402,
+          "tangent": 0.37484223873061295,
+          "normal": 0.16076561672515324,
+          "cross": 0.0435207309753564,
+          "wardResidual": 7.962331381100095e-14,
+          "sumResidual": 1.75470749042006e-14,
+          "lowestBandFraction": 0.002050892263546019,
+          "threshold": 1.4210206104702208
+        },
+        {
+          "kind": "decay",
+          "full": 0.5964754630225627,
+          "tangent": 0.527198739083728,
+          "normal": 0.05316425833695563,
+          "cross": 0.016112465601869647,
+          "wardResidual": 1.4004734077565936e-13,
+          "sumResidual": 9.364731212713195e-15,
+          "lowestBandFraction": 0.010120696013727561,
+          "threshold": 1.4210206104702208
+        }
+      ]
+    },
+    {
+      "N": 364,
+      "L": 4,
+      "k": 361,
+      "wallMixing": 0.0473937938715371,
+      "maxSvdResidual": 3.285246487294447e-14,
+      "profiles": [
+        {
+          "kind": "uniform",
+          "full": 0.1311246635823227,
+          "tangent": 0.13112466358232278,
+          "normal": 0,
+          "cross": 0,
+          "wardResidual": 2.7997999264519827e-14,
+          "sumResidual": 9.76020241428709e-17,
+          "lowestBandFraction": 0.32144202198390454,
+          "threshold": 0.47944411775929635
+        },
+        {
+          "kind": "left",
+          "full": 0.2104220111661791,
+          "tangent": 0.030380075565442467,
+          "normal": 0.17635174059123584,
+          "cross": 0.0036901950094997368,
+          "wardResidual": 8.104501398007226e-15,
+          "sumResidual": 1.0431216330269328e-15,
+          "lowestBandFraction": 0.07902817420036669,
+          "threshold": 0.47944411775929635
+        },
+        {
+          "kind": "decay",
+          "full": 0.1018309256467246,
+          "tangent": 0.04246215779909317,
+          "normal": 0.0579999764463843,
+          "cross": 0.001368791401246695,
+          "wardResidual": 1.3752672749015686e-14,
+          "sumResidual": 4.18468678512559e-16,
+          "lowestBandFraction": 0.2330106829403615,
+          "threshold": 0.47944411775929635
+        }
+      ]
+    },
+    {
+      "N": 364,
+      "L": 8,
+      "k": 361,
+      "wallMixing": 0.0029299446037959254,
+      "maxSvdResidual": 3.646924839192235e-13,
+      "profiles": [
+        {
+          "kind": "uniform",
+          "full": 0.26529241842295437,
+          "tangent": 0.26529241842295426,
+          "normal": 0,
+          "cross": 0,
+          "wardResidual": 1.4114471887397964e-13,
+          "sumResidual": 7.808161931429673e-17,
+          "lowestBandFraction": 0.17212321009631928,
+          "threshold": 0.4270928136457813
+        },
+        {
+          "kind": "left",
+          "full": 0.21057309879108138,
+          "tangent": 0.030433925662085953,
+          "normal": 0.1764914017307765,
+          "cross": 0.0036477713982206524,
+          "wardResidual": 2.003830500395168e-14,
+          "sumResidual": 1.7147455616600632e-15,
+          "lowestBandFraction": 0.007968868577882543,
+          "threshold": 0.4270928136457813
+        },
+        {
+          "kind": "decay",
+          "full": 0.10314859829237466,
+          "tangent": 0.042716262101861094,
+          "normal": 0.05907337242574427,
+          "cross": 0.0013589637647668353,
+          "wardResidual": 3.9365161862562274e-14,
+          "sumResidual": 2.4516408439387387e-15,
+          "lowestBandFraction": 0.05609237878908264,
+          "threshold": 0.4270928136457813
+        }
+      ]
+    },
+    {
+      "N": 364,
+      "L": 12,
+      "k": 361,
+      "wallMixing": 0.00018310556424707173,
+      "maxSvdResidual": 3.2243611541470083e-12,
+      "profiles": [
+        {
+          "kind": "uniform",
+          "full": 0.3993573429826452,
+          "tangent": 0.3993573429826461,
+          "normal": 0,
+          "cross": 0,
+          "wardResidual": 1.244471535662977e-12,
+          "sumResidual": 8.58897812457264e-16,
+          "lowestBandFraction": 0.11712588676450549,
+          "threshold": 0.42423430950710916
+        },
+        {
+          "kind": "left",
+          "full": 0.21058077007684364,
+          "tangent": 0.03043792864196762,
+          "normal": 0.1764989633497769,
+          "cross": 0.0036438780850998396,
+          "wardResidual": 1.0119634289785699e-13,
+          "sumResidual": 7.490955352965342e-16,
+          "lowestBandFraction": 0.0035207081875363844,
+          "threshold": 0.42423430950710916
+        },
+        {
+          "kind": "decay",
+          "full": 0.10315847280497353,
+          "tangent": 0.042723105443696154,
+          "normal": 0.059082598722146565,
+          "cross": 0.0013527686391277608,
+          "wardResidual": 1.4115377162641634e-13,
+          "sumResidual": 3.0471656943729745e-15,
+          "lowestBandFraction": 0.019454187477759254,
+          "threshold": 0.42423430950710916
+        }
+      ]
+    }
+  ],
+  "model": "Continuous-time open Wilson SSH slab, m(p)=.5+sum(1-cos p), two spin helicities. Free filled negative band, exact one-body continuity Ward identity; not dynamical chiral anomaly or dressed photon pole."
+}

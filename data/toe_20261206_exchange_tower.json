@@ -1,0 +1,161 @@
+{
+  "rows": [
+    {
+      "m": 2,
+      "vertices": 80,
+      "orthogonalDegree": 24,
+      "nonorthogonalDegree": 54,
+      "criticalWeight": 0.6666666666666667,
+      "criticalEnergy": 54.00000000000001,
+      "criticalMultiplicity": 45,
+      "magneticGround": 45,
+      "normalizedMagneticGround": 0.8333333333333334,
+      "checks": 25,
+      "sectors": [
+        {
+          "mult": 1,
+          "a": 0,
+          "b": 81
+        },
+        {
+          "mult": 24,
+          "a": 20,
+          "b": 51
+        },
+        {
+          "mult": 15,
+          "a": 32,
+          "b": 57
+        },
+        {
+          "mult": 20,
+          "a": 24,
+          "b": 45
+        },
+        {
+          "mult": 20,
+          "a": 24,
+          "b": 63
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "vertices": 728,
+      "orthogonalDegree": 240,
+      "nonorthogonalDegree": 486,
+      "criticalWeight": 0.8888888888888888,
+      "criticalEnergy": 648,
+      "criticalMultiplicity": 378,
+      "magneticGround": 459,
+      "normalizedMagneticGround": 0.9444444444444444,
+      "checks": 25,
+      "sectors": [
+        {
+          "mult": 1,
+          "a": 0,
+          "b": 729
+        },
+        {
+          "mult": 195,
+          "a": 224,
+          "b": 477
+        },
+        {
+          "mult": 168,
+          "a": 260,
+          "b": 495
+        },
+        {
+          "mult": 182,
+          "a": 240,
+          "b": 459
+        },
+        {
+          "mult": 182,
+          "a": 240,
+          "b": 513
+        }
+      ]
+    },
+    {
+      "m": 4,
+      "vertices": 6560,
+      "orthogonalDegree": 2184,
+      "nonorthogonalDegree": 4374,
+      "criticalWeight": 0.962962962962963,
+      "criticalEnergy": 6318,
+      "criticalMultiplicity": 3321,
+      "magneticGround": 4293,
+      "normalizedMagneticGround": 0.9814814814814815,
+      "checks": 25,
+      "sectors": [
+        {
+          "mult": 1,
+          "a": 0,
+          "b": 6561
+        },
+        {
+          "mult": 1680,
+          "a": 2132,
+          "b": 4347
+        },
+        {
+          "mult": 1599,
+          "a": 2240,
+          "b": 4401
+        },
+        {
+          "mult": 1640,
+          "a": 2184,
+          "b": 4293
+        },
+        {
+          "mult": 1640,
+          "a": 2184,
+          "b": 4455
+        }
+      ]
+    },
+    {
+      "m": 5,
+      "vertices": 59048,
+      "orthogonalDegree": 19680,
+      "nonorthogonalDegree": 39366,
+      "criticalWeight": 0.9876543209876543,
+      "criticalEnergy": 58320,
+      "criticalMultiplicity": 29646,
+      "magneticGround": 39123,
+      "normalizedMagneticGround": 0.9938271604938271,
+      "checks": 25,
+      "sectors": [
+        {
+          "mult": 1,
+          "a": 0,
+          "b": 59049
+        },
+        {
+          "mult": 14883,
+          "a": 19520,
+          "b": 39285
+        },
+        {
+          "mult": 14640,
+          "a": 19844,
+          "b": 39447
+        },
+        {
+          "mult": 14762,
+          "a": 19680,
+          "b": 39123
+        },
+        {
+          "mult": 14762,
+          "a": 19680,
+          "b": 39609
+        }
+      ]
+    }
+  ],
+  "formula": "For V=F3^(2m), r=3^m and N=r², critical w=1-3/r, E=N-3r, multiplicity (N+r)/2. Unnormalized ground gap above crossing grows with r at fixed w>1; no cosmological energy or continuum dynamics implied."
+}

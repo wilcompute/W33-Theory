@@ -1,0 +1,8 @@
+function reversible(data){
+ const S=data.stages,D=data.maxReversible,ok=(x,s)=>{if(!x)throw Error(s)},slots=S.map(s=>{let n=0;return s.weights.map(w=>Array.from({length:w},()=>n++))}),perms=[];
+ for(let t=1;t<S.length;t++){let stage=[];for(let b=0;b<2;b++){let P=Array(D).fill(-1),used=new Set(),cursor=S[t].weights.map(()=>0);for(let c=0;c<slots[t-1].length;c++){let d=S[t].transitions[c][b];for(let a of slots[t-1][c]){let z=slots[t][d][cursor[d]++];ok(z!==undefined&&!used.has(z),"partial injection");P[a]=z;used.add(z)}}let unused=Array.from({length:D},(_,i)=>i).filter(i=>!used.has(i));for(let i=0;i<D;i++)if(P[i]<0)P[i]=unused.shift();ok(new Set(P).size===D,"permutation");stage.push(P)}perms.push(stage)}
+ const labels=Array(D);slots[9].forEach((a,c)=>a.forEach(i=>labels[i]=S[9].classes[c].output));const color=(i,j)=>Math.floor(i/3)===Math.floor(j/3)?Math.floor(i/3):i%3,out=m=>{let a=Array.from({length:9},(_,i)=>i).filter(i=>m>>i&1);return a.length===0?"none":a.length===1?"one":a.length===2?"flag"+color(...a):"overflow"};
+ let counts=Array(D).fill(0);for(let m=0;m<512;m++){let x=0;for(let t=0;t<9;t++)x=perms[t][m>>t&1][x];ok(labels[x]===out(m),"output");counts[x]++;for(let t=8;t>=0;t--)x=perms[t][m>>t&1].indexOf(x);ok(x===0,"reverse")}
+ return {memoryDimension:D,bitsIfBinary:Math.ceil(Math.log2(D)),permutations:perms,finalLabels:labels,finalReachCounts:counts,forwardAndReverseTests:512,notes:"Time-indexed controlled permutations. Reversal requires retained input bits in reverse order; no erasure-free compression of whole record into 37 states."}
+}
+const fs=require('fs'),path=require('path');console.log(JSON.stringify(reversible(JSON.parse(fs.readFileSync(path.join(__dirname,'../../data/toe_20261206_exchange_predictive.json'),'utf8'))),null,2));

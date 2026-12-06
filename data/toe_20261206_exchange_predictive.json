@@ -1,0 +1,665 @@
+{
+  "stages": [
+    {
+      "t": 0,
+      "predictiveClasses": 1,
+      "reversibleStates": 1,
+      "firstEventClasses": 0,
+      "weights": [
+        1
+      ],
+      "transitions": null,
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        }
+      ]
+    },
+    {
+      "t": 1,
+      "predictiveClasses": 2,
+      "reversibleStates": 2,
+      "firstEventClasses": 1,
+      "weights": [
+        1,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 1
+        }
+      ]
+    },
+    {
+      "t": 2,
+      "predictiveClasses": 4,
+      "reversibleStates": 4,
+      "firstEventClasses": 2,
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 1
+        },
+        {
+          "representative": 2,
+          "members": 1
+        },
+        {
+          "representative": 3,
+          "members": 1
+        }
+      ]
+    },
+    {
+      "t": 3,
+      "predictiveClasses": 6,
+      "reversibleStates": 7,
+      "firstEventClasses": 3,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 1
+        },
+        {
+          "representative": 2,
+          "members": 1
+        },
+        {
+          "representative": 3,
+          "members": 3
+        },
+        {
+          "representative": 4,
+          "members": 1
+        },
+        {
+          "representative": 7,
+          "members": 1
+        }
+      ]
+    },
+    {
+      "t": 4,
+      "predictiveClasses": 9,
+      "reversibleStates": 12,
+      "firstEventClasses": 4,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 1
+        },
+        {
+          "representative": 2,
+          "members": 1
+        },
+        {
+          "representative": 3,
+          "members": 4
+        },
+        {
+          "representative": 4,
+          "members": 1
+        },
+        {
+          "representative": 7,
+          "members": 5
+        },
+        {
+          "representative": 8,
+          "members": 1
+        },
+        {
+          "representative": 10,
+          "members": 1
+        },
+        {
+          "representative": 12,
+          "members": 1
+        }
+      ]
+    },
+    {
+      "t": 5,
+      "predictiveClasses": 9,
+      "reversibleStates": 17,
+      "firstEventClasses": 4,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        7,
+        1,
+        2,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 1
+        },
+        {
+          "representative": 2,
+          "members": 2
+        },
+        {
+          "representative": 3,
+          "members": 5
+        },
+        {
+          "representative": 4,
+          "members": 1
+        },
+        {
+          "representative": 7,
+          "members": 16
+        },
+        {
+          "representative": 8,
+          "members": 1
+        },
+        {
+          "representative": 10,
+          "members": 3
+        },
+        {
+          "representative": 12,
+          "members": 2
+        }
+      ]
+    },
+    {
+      "t": 6,
+      "predictiveClasses": 8,
+      "reversibleStates": 22,
+      "firstEventClasses": 3,
+      "weights": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        12,
+        2,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 2
+        },
+        {
+          "representative": 2,
+          "members": 2
+        },
+        {
+          "representative": 3,
+          "members": 6
+        },
+        {
+          "representative": 4,
+          "members": 2
+        },
+        {
+          "representative": 7,
+          "members": 42
+        },
+        {
+          "representative": 10,
+          "members": 6
+        },
+        {
+          "representative": 12,
+          "members": 3
+        }
+      ]
+    },
+    {
+      "t": 7,
+      "predictiveClasses": 8,
+      "reversibleStates": 27,
+      "firstEventClasses": 3,
+      "weights": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        17,
+        2,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 2
+        },
+        {
+          "representative": 2,
+          "members": 2
+        },
+        {
+          "representative": 3,
+          "members": 8
+        },
+        {
+          "representative": 4,
+          "members": 3
+        },
+        {
+          "representative": 7,
+          "members": 99
+        },
+        {
+          "representative": 10,
+          "members": 8
+        },
+        {
+          "representative": 12,
+          "members": 5
+        }
+      ]
+    },
+    {
+      "t": 8,
+      "predictiveClasses": 8,
+      "reversibleStates": 32,
+      "firstEventClasses": 3,
+      "weights": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        22,
+        2,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1
+        },
+        {
+          "representative": 1,
+          "members": 2
+        },
+        {
+          "representative": 2,
+          "members": 2
+        },
+        {
+          "representative": 3,
+          "members": 10
+        },
+        {
+          "representative": 4,
+          "members": 4
+        },
+        {
+          "representative": 7,
+          "members": 219
+        },
+        {
+          "representative": 10,
+          "members": 10
+        },
+        {
+          "representative": 12,
+          "members": 8
+        }
+      ]
+    },
+    {
+      "t": 9,
+      "predictiveClasses": 6,
+      "reversibleStates": 37,
+      "firstEventClasses": 1,
+      "weights": [
+        1,
+        4,
+        2,
+        27,
+        2,
+        1
+      ],
+      "transitions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "classes": [
+        {
+          "representative": 0,
+          "members": 1,
+          "output": "none"
+        },
+        {
+          "representative": 1,
+          "members": 9,
+          "output": "one"
+        },
+        {
+          "representative": 3,
+          "members": 12,
+          "output": "flag0"
+        },
+        {
+          "representative": 7,
+          "members": 466,
+          "output": "overflow"
+        },
+        {
+          "representative": 10,
+          "members": 12,
+          "output": "flag1"
+        },
+        {
+          "representative": 12,
+          "members": 12,
+          "output": "flag2"
+        }
+      ]
+    }
+  ],
+  "finalOutputCounts": {
+    "none": 1,
+    "one": 9,
+    "flag0": 12,
+    "overflow": 466,
+    "flag1": 12,
+    "flag2": 12
+  },
+  "maxPredictive": 9,
+  "maxReversible": 37,
+  "notes": "All 512 input strings, with none/one/overflow explicitly distinguished. Time-indexed deterministic machine. Reversible update for each known input bit, external bit retained; recurrence gives exact minimal reachable states per residual class. Does not include input/clock storage or coherent quantum implementation."
+}

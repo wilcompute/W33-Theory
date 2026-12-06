@@ -1,0 +1,128 @@
+{
+  "sectors": [
+    {
+      "name": "constant",
+      "mult": 1,
+      "orth": 0,
+      "nonorth": 81,
+      "parity": 1
+    },
+    {
+      "name": "even positive",
+      "mult": 24,
+      "orth": 20,
+      "nonorth": 51,
+      "parity": 1
+    },
+    {
+      "name": "even negative",
+      "mult": 15,
+      "orth": 32,
+      "nonorth": 57,
+      "parity": 1
+    },
+    {
+      "name": "odd positive",
+      "mult": 20,
+      "orth": 24,
+      "nonorth": 45,
+      "parity": -1
+    },
+    {
+      "name": "odd negative",
+      "mult": 20,
+      "orth": 24,
+      "nonorth": 63,
+      "parity": -1
+    }
+  ],
+  "rows": [
+    {
+      "w": 0,
+      "ground": 0,
+      "degeneracy": 1,
+      "sectors": [
+        "constant"
+      ],
+      "projectiveEvenGround": 0
+    },
+    {
+      "w": 0.1,
+      "ground": 8.1,
+      "degeneracy": 1,
+      "sectors": [
+        "constant"
+      ],
+      "projectiveEvenGround": 8.1
+    },
+    {
+      "w": 0.25,
+      "ground": 20.25,
+      "degeneracy": 1,
+      "sectors": [
+        "constant"
+      ],
+      "projectiveEvenGround": 20.25
+    },
+    {
+      "w": 0.5,
+      "ground": 40.5,
+      "degeneracy": 1,
+      "sectors": [
+        "constant"
+      ],
+      "projectiveEvenGround": 40.5
+    },
+    {
+      "w": 0.6666666666666666,
+      "ground": 54,
+      "degeneracy": 45,
+      "sectors": [
+        "constant",
+        "even positive",
+        "odd positive"
+      ],
+      "projectiveEvenGround": 54
+    },
+    {
+      "w": 0.75,
+      "ground": 57.75,
+      "degeneracy": 20,
+      "sectors": [
+        "odd positive"
+      ],
+      "projectiveEvenGround": 58.25
+    },
+    {
+      "w": 1,
+      "ground": 69,
+      "degeneracy": 20,
+      "sectors": [
+        "odd positive"
+      ],
+      "projectiveEvenGround": 71
+    },
+    {
+      "w": 2,
+      "ground": 114,
+      "degeneracy": 20,
+      "sectors": [
+        "odd positive"
+      ],
+      "projectiveEvenGround": 122
+    },
+    {
+      "w": 4,
+      "ground": 204,
+      "degeneracy": 20,
+      "sectors": [
+        "odd positive"
+      ],
+      "projectiveEvenGround": 224
+    }
+  ],
+  "criticalWeight": 0.6666666666666666,
+  "criticalEnergy": 54,
+  "criticalMultiplicity": 45,
+  "notes": "Orthogonal independent vector contacts plus nonorthogonal magnetic contact. Additional antipodal stiffness a adds 2a to odd sectors, so triple crossing depends on supplied contact choices. Even projection corresponds to 40 projective sites with real signed adjacency, not unitary edge transport on that base."
+}

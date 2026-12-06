@@ -1,0 +1,9 @@
+function junctionChain(data){
+ const O=data.orbits,typ=x=>x===0?0:[1,2,4,7].includes(x)?1:2,T=O.map(o=>typ((o[0]>>3)^(o[0]&7))),p=[0,0,0],r=[0,0,0];for(let [i,o] of O.entries()){r[T[i]]++;p[T[i]]+=o.filter(x=>(x&7)===0).length/8}
+ const v=p.map(Math.sqrt),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),norm=a=>Math.sqrt(dot(a,a)),rows=[];
+ for(let N=2;N<=6;N++){let D=3**N,pow=Array.from({length:N},(_,i)=>3**i),digits=Array.from({length:D},(_,x)=>pow.map(k=>Math.floor(x/k)%3)),bonds=digits.map(a=>a.slice(1).reduce((s,x,i)=>s+(x===a[i]),0));for(let h of [.1,.5,1,2]){function H(x){let y=Float64Array.from(x,(z,i)=>-bonds[i]*z);for(let i=0;i<D;i++)for(let j=0;j<N;j++){let a=digits[i][j],base=i-a*pow[j],s=0;for(let b=0;b<3;b++)s+=v[b]*x[base+b*pow[j]];y[i]-=h*v[a]*s}return y}
+ let x=Float64Array.from({length:D},()=>1/Math.sqrt(D)),E=0,res=0,it=0,shift=N*(1+h);for(;it<10000;it++){let y=H(x);E=dot(x,y);res=norm(y.map((z,i)=>z-E*x[i]));if(res<1e-10)break;y=y.map((z,i)=>shift*x[i]-z);let q=norm(y);x=y.map(z=>z/q)}
+ let pop=[0,0,0],eq=0;for(let i=0;i<D;i++){let w=x[i]**2;eq+=w*bonds[i]/(N-1);for(let a of digits[i])pop[a]+=w/N}rows.push({N,h,ground:E,residual:res,iterations:it,typeOccupation:pop,neighborEquality:eq,darkSectorGapLowerBound:h*Math.min(...p)})}}
+ return {ranks:r,vacuumProbabilities:p,darkDimensions:r.map(x=>x-1),rows,model:"Open ferromagnetic equality coupling -J sum D_t D_t and native rank-one vacuum mixer -h P_vac. Exact 3^N active invariant sector; positive ground state in active sector; dark sector gap >= h min p_t per dark site. This is a supplied Hamiltonian, biased Potts-like, not S3-symmetric critical Potts model."};
+}
+const fs=require('fs'),path=require('path');console.log(JSON.stringify(junctionChain(JSON.parse(fs.readFileSync(path.join(__dirname,'../../data/toe_20261206_autonomous_junction_exact.json'),'utf8'))),null,2));

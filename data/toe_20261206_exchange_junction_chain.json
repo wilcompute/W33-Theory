@@ -1,0 +1,300 @@
+{
+  "ranks": [
+    4,
+    12,
+    8
+  ],
+  "vacuumProbabilities": [
+    0.125,
+    0.5,
+    0.375
+  ],
+  "darkDimensions": [
+    3,
+    11,
+    7
+  ],
+  "rows": [
+    {
+      "N": 2,
+      "h": 0.1,
+      "ground": -1.1055732837496144,
+      "residual": 9.982403119955017e-11,
+      "iterations": 2384,
+      "typeOccupation": [
+        0.001022681845939956,
+        0.9751814246807948,
+        0.023795893473265117
+      ],
+      "neighborEquality": 0.9938861124377034,
+      "darkSectorGapLowerBound": 0.0125
+    },
+    {
+      "N": 2,
+      "h": 0.5,
+      "ground": -1.6605584250794734,
+      "residual": 9.957990237737036e-11,
+      "iterations": 419,
+      "typeOccupation": [
+        0.026409303665639712,
+        0.7374205253364934,
+        0.2361701709978669
+      ],
+      "neighborEquality": 0.849589505988512,
+      "darkSectorGapLowerBound": 0.0625
+    },
+    {
+      "N": 2,
+      "h": 1,
+      "ground": -2.545890890099584,
+      "residual": 9.058525046955459e-11,
+      "iterations": 209,
+      "typeOccupation": [
+        0.060704593832336645,
+        0.6168775617460113,
+        0.32241784442165206
+      ],
+      "neighborEquality": 0.6794587132153725,
+      "darkSectorGapLowerBound": 0.125
+    },
+    {
+      "N": 2,
+      "h": 2,
+      "ground": -4.4763193251358855,
+      "residual": 9.150752077823536e-11,
+      "iterations": 133,
+      "typeOccupation": [
+        0.09022149864313585,
+        0.5537988832448132,
+        0.3559796181120508
+      ],
+      "neighborEquality": 0.5474968890155049,
+      "darkSectorGapLowerBound": 0.25
+    },
+    {
+      "N": 3,
+      "h": 0.1,
+      "ground": -2.1562528494627635,
+      "residual": 9.974567085055456e-11,
+      "iterations": 2841,
+      "typeOccupation": [
+        0.0004686764952294545,
+        0.9980396676085727,
+        0.0014916558961976605
+      ],
+      "neighborEquality": 0.9968694522936433,
+      "darkSectorGapLowerBound": 0.0125
+    },
+    {
+      "N": 3,
+      "h": 0.5,
+      "ground": -2.9112142233217884,
+      "residual": 9.860332277923695e-11,
+      "iterations": 787,
+      "typeOccupation": [
+        0.01227585517442168,
+        0.91445918009615,
+        0.07326496472942791
+      ],
+      "neighborEquality": 0.9150708023358228,
+      "darkSectorGapLowerBound": 0.0625
+    },
+    {
+      "N": 3,
+      "h": 1,
+      "ground": -4.137872919880582,
+      "residual": 9.780554725607999e-11,
+      "iterations": 417,
+      "typeOccupation": [
+        0.04257604681666437,
+        0.7152346390553989,
+        0.24218931412793668
+      ],
+      "neighborEquality": 0.7328886847526979,
+      "darkSectorGapLowerBound": 0.125
+    },
+    {
+      "N": 3,
+      "h": 2,
+      "ground": -6.970973344378676,
+      "residual": 9.94666802426635e-11,
+      "iterations": 238,
+      "typeOccupation": [
+        0.078952046472254,
+        0.5850640757925828,
+        0.33598387773516336
+      ],
+      "neighborEquality": 0.5682630690850609,
+      "darkSectorGapLowerBound": 0.25
+    },
+    {
+      "N": 4,
+      "h": 0.1,
+      "ground": -3.2075004716435913,
+      "residual": 9.95151922388854e-11,
+      "iterations": 3019,
+      "typeOccupation": [
+        0.00039024525871766746,
+        0.9984324660998621,
+        0.0011772886414204986
+      ],
+      "neighborEquality": 0.9974995552845459,
+      "darkSectorGapLowerBound": 0.0125
+    },
+    {
+      "N": 4,
+      "h": 0.5,
+      "ground": -4.188105278476042,
+      "residual": 9.894501539314158e-11,
+      "iterations": 898,
+      "typeOccupation": [
+        0.00960222955518573,
+        0.9542578888819219,
+        0.03613988156289323
+      ],
+      "neighborEquality": 0.9366696218410948,
+      "darkSectorGapLowerBound": 0.0625
+    },
+    {
+      "N": 4,
+      "h": 1,
+      "ground": -5.749943474733689,
+      "residual": 9.930898365680336e-11,
+      "iterations": 603,
+      "typeOccupation": [
+        0.035259449993376185,
+        0.7837091211641435,
+        0.18103142884248116
+      ],
+      "neighborEquality": 0.7690456720144015,
+      "darkSectorGapLowerBound": 0.125
+    },
+    {
+      "N": 4,
+      "h": 2,
+      "ground": -9.470064855554012,
+      "residual": 9.886028580978451e-11,
+      "iterations": 348,
+      "typeOccupation": [
+        0.07360902262878156,
+        0.6049492130751358,
+        0.32144176429608223
+      ],
+      "neighborEquality": 0.5800208633321926,
+      "darkSectorGapLowerBound": 0.25
+    },
+    {
+      "N": 5,
+      "h": 0.1,
+      "ground": -4.258750844432998,
+      "residual": 9.996303214951751e-11,
+      "iterations": 3133,
+      "typeOccupation": [
+        0.0003434783691301529,
+        0.9986209063466418,
+        0.001035615284226382
+      ],
+      "neighborEquality": 0.9978118984037369,
+      "darkSectorGapLowerBound": 0.0125
+    },
+    {
+      "N": 5,
+      "h": 0.5,
+      "ground": -5.4690328685889655,
+      "residual": 9.776041145351404e-11,
+      "iterations": 933,
+      "typeOccupation": [
+        0.008423699123037476,
+        0.9628629856626796,
+        0.028713315214283355
+      ],
+      "neighborEquality": 0.9451456619949966,
+      "darkSectorGapLowerBound": 0.0625
+    },
+    {
+      "N": 5,
+      "h": 1,
+      "ground": -7.371729178242789,
+      "residual": 9.800100998431181e-11,
+      "iterations": 738,
+      "typeOccupation": [
+        0.03126127142688875,
+        0.8230732815221153,
+        0.14566544705099593
+      ],
+      "neighborEquality": 0.7925738231681447,
+      "darkSectorGapLowerBound": 0.125
+    },
+    {
+      "N": 5,
+      "h": 2,
+      "ground": -11.970678555604865,
+      "residual": 9.679394421433099e-11,
+      "iterations": 459,
+      "typeOccupation": [
+        0.07041310032671436,
+        0.6182255825526591,
+        0.3113613171206261
+      ],
+      "neighborEquality": 0.5875232830600184,
+      "darkSectorGapLowerBound": 0.25
+    },
+    {
+      "N": 6,
+      "h": 0.1,
+      "ground": -5.3100012320717465,
+      "residual": 9.96948608569054e-11,
+      "iterations": 3216,
+      "typeOccupation": [
+        0.0003123011827246663,
+        0.9987463092042379,
+        0.0009413896130386915
+      ],
+      "neighborEquality": 0.9979992867390683,
+      "darkSectorGapLowerBound": 0.0125
+    },
+    {
+      "N": 6,
+      "h": 0.5,
+      "ground": -6.750452080350919,
+      "residual": 9.993107237864731e-11,
+      "iterations": 950,
+      "typeOccupation": [
+        0.007681866595180418,
+        0.9665986238261294,
+        0.02571950957869141
+      ],
+      "neighborEquality": 0.9498114456371354,
+      "darkSectorGapLowerBound": 0.0625
+    },
+    {
+      "N": 6,
+      "h": 1,
+      "ground": -8.99768105595441,
+      "residual": 9.843955034617154e-11,
+      "iterations": 834,
+      "typeOccupation": [
+        0.02875837712440529,
+        0.8448010715279085,
+        0.1264405513476847
+      ],
+      "neighborEquality": 0.8076256762644606,
+      "darkSectorGapLowerBound": 0.125
+    },
+    {
+      "N": 6,
+      "h": 2,
+      "ground": -14.471897984203753,
+      "residual": 9.800008369797147e-11,
+      "iterations": 569,
+      "typeOccupation": [
+        0.06826644882918817,
+        0.6274787641450745,
+        0.30425478702573766
+      ],
+      "neighborEquality": 0.5926458478488709,
+      "darkSectorGapLowerBound": 0.25
+    }
+  ],
+  "model": "Open ferromagnetic equality coupling -J sum D_t D_t and native rank-one vacuum mixer -h P_vac. Exact 3^N active invariant sector; positive ground state in active sector; dark sector gap >= h min p_t per dark site. This is a supplied Hamiltonian, biased Potts-like, not S3-symmetric critical Potts model."
+}

@@ -1,0 +1,72 @@
+{
+  "vectors": 80,
+  "orthogonalIndependentDegree": 24,
+  "nonorthogonalDegree": 54,
+  "exactMatrixChecks": 6400,
+  "triangleCounts": {
+    "orth": [
+      2240,
+      0,
+      0
+    ],
+    "nonorth": [
+      6480,
+      9720,
+      9720
+    ],
+    "mixed": [
+      17280,
+      18360,
+      18360
+    ]
+  },
+  "nontrivialTriangle": {
+    "vectors": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "phase": 2
+  },
+  "nonorthogonalConnectionSpectrum": [
+    {
+      "energy": 45,
+      "mult": 20
+    },
+    {
+      "energy": 51,
+      "mult": 24
+    },
+    {
+      "energy": 57,
+      "mult": 15
+    },
+    {
+      "energy": 63,
+      "mult": 20
+    },
+    {
+      "energy": 81,
+      "mult": 1
+    }
+  ],
+  "groundEnergy": 45,
+  "groundMultiplicity": 20,
+  "normalizedGround": 0.8333333333333334,
+  "notes": "Weyl displacement edge labels are gauge equivalent to scalar symplectic phase (possibly complex conjugate by convention). Orthogonal edges trivialize exactly. Nonorthogonal edges require adding complementary contact relation and choosing nonzero-vector lift."
+}
