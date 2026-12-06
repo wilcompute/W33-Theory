@@ -1,0 +1,75 @@
+{
+  "logicalPhysicalDimension": 81,
+  "physicalQutrits": 72,
+  "macroGates": 41,
+  "SUMLayers": 22,
+  "singleLayers": 19,
+  "physicalLocations": 369,
+  "phaseChecks": 243,
+  "FourierChecks": 59049,
+  "encodedStepResidual": 3.2398021848425308e-16,
+  "GaussLeakage": 0,
+  "maxNormErr": 1.7319479184152442e-14,
+  "rounds": [
+    {
+      "t": 1,
+      "electric": 2.6666666666666585,
+      "chargedVertices": 2.6666666666666607,
+      "vacuum": 0.012345679012345628
+    },
+    {
+      "t": 2,
+      "electric": 2.666666666666655,
+      "chargedVertices": 2.6666666666666554,
+      "vacuum": 0.03703703703703687
+    },
+    {
+      "t": 3,
+      "electric": 2.6666666666666456,
+      "chargedVertices": 2.620314667860775e-30,
+      "vacuum": 0.33333333333333204
+    },
+    {
+      "t": 4,
+      "electric": 2.6666666666666425,
+      "chargedVertices": 2.6666666666666443,
+      "vacuum": 0.03703703703703665
+    },
+    {
+      "t": 5,
+      "electric": 2.6666666666666377,
+      "chargedVertices": 2.666666666666635,
+      "vacuum": 0.012345679012345553
+    },
+    {
+      "t": 6,
+      "electric": 1.854757460079801e-29,
+      "chargedVertices": 5.130999179231368e-30,
+      "vacuum": 0.9999999999999869
+    },
+    {
+      "t": 7,
+      "electric": 2.6666666666666274,
+      "chargedVertices": 2.6666666666666266,
+      "vacuum": 0.012345679012345461
+    },
+    {
+      "t": 8,
+      "electric": 2.66666666666662,
+      "chargedVertices": 2.666666666666619,
+      "vacuum": 0.037037037037036466
+    }
+  ],
+  "faultCount": 17208,
+  "spread": {
+    "1": 1620,
+    "2": 1998,
+    "3": 2448,
+    "4": 2754,
+    "5": 3492,
+    "6": 4680,
+    "7": 216
+  },
+  "maxBlocks": 7,
+  "singleErrorSyndromes": 72
+}

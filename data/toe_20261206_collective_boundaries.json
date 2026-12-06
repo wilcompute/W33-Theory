@@ -1,0 +1,264 @@
+{
+  "results": [
+    {
+      "i": 0,
+      "j": 0,
+      "rows": [
+        {
+          "representative": 0,
+          "doubleCosetSize": 24,
+          "intersectionOrder": 24,
+          "intersectionClassSizes": [
+            1,
+            6,
+            8,
+            3,
+            6
+          ],
+          "dimensions": [
+            1,
+            1,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "representative": 1,
+          "doubleCosetSize": 96,
+          "intersectionOrder": 6,
+          "intersectionClassSizes": [
+            1,
+            3,
+            2
+          ],
+          "dimensions": [
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "representative": 3,
+          "doubleCosetSize": 72,
+          "intersectionOrder": 8,
+          "intersectionClassSizes": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ],
+          "dimensions": [
+            3,
+            3,
+            3,
+            3,
+            6
+          ]
+        }
+      ],
+      "rank": 13,
+      "squaredDimension": 192
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "rows": [
+        {
+          "representative": 0,
+          "doubleCosetSize": 192,
+          "intersectionOrder": 3,
+          "intersectionClassSizes": [
+            1,
+            1,
+            1
+          ],
+          "dimensions": [
+            8,
+            8,
+            8
+          ]
+        }
+      ],
+      "rank": 3,
+      "squaredDimension": 192
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "rows": [
+        {
+          "representative": 0,
+          "doubleCosetSize": 192,
+          "intersectionOrder": 3,
+          "intersectionClassSizes": [
+            1,
+            1,
+            1
+          ],
+          "dimensions": [
+            8,
+            8,
+            8
+          ]
+        }
+      ],
+      "rank": 3,
+      "squaredDimension": 192
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "rows": [
+        {
+          "representative": 0,
+          "doubleCosetSize": 24,
+          "intersectionOrder": 24,
+          "intersectionClassSizes": [
+            1,
+            6,
+            8,
+            3,
+            6
+          ],
+          "dimensions": [
+            1,
+            1,
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "representative": 1,
+          "doubleCosetSize": 96,
+          "intersectionOrder": 6,
+          "intersectionClassSizes": [
+            1,
+            3,
+            2
+          ],
+          "dimensions": [
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "representative": 3,
+          "doubleCosetSize": 72,
+          "intersectionOrder": 8,
+          "intersectionClassSizes": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ],
+          "dimensions": [
+            3,
+            3,
+            3,
+            3,
+            6
+          ]
+        }
+      ],
+      "rank": 13,
+      "squaredDimension": 192
+    }
+  ],
+  "overlap": [
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "composition": [
+    {
+      "intersectionOrder": 24,
+      "character": [
+        {
+          "classSize": 1,
+          "trace": 8,
+          "order": 1
+        },
+        {
+          "classSize": 6,
+          "trace": 0,
+          "order": 2
+        },
+        {
+          "classSize": 8,
+          "trace": 2,
+          "order": 3
+        },
+        {
+          "classSize": 3,
+          "trace": 0,
+          "order": 2
+        },
+        {
+          "classSize": 6,
+          "trace": 0,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "intersectionOrder": 6,
+      "character": [
+        {
+          "classSize": 1,
+          "trace": 8,
+          "order": 1
+        },
+        {
+          "classSize": 3,
+          "trace": 0,
+          "order": 2
+        },
+        {
+          "classSize": 2,
+          "trace": 2,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "intersectionOrder": 8,
+      "character": [
+        {
+          "classSize": 1,
+          "trace": 8,
+          "order": 1
+        },
+        {
+          "classSize": 2,
+          "trace": 0,
+          "order": 2
+        },
+        {
+          "classSize": 1,
+          "trace": 0,
+          "order": 2
+        },
+        {
+          "classSize": 2,
+          "trace": 0,
+          "order": 2
+        },
+        {
+          "classSize": 2,
+          "trace": 0,
+          "order": 4
+        }
+      ]
+    }
+  ]
+}

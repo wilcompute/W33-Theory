@@ -1,0 +1,14 @@
+function quantumWilson(){
+ const N=40,axes=[1,4,13],q=3,mod=(x,n)=>(x%n+n)%n,ok=(x,s)=>{if(!x)throw Error(s)},pow=Array.from({length:120},(_,i)=>3n**BigInt(i)),NN=BigInt(N),zero=()=>Array(8).fill(0),key=(x,e)=>e*NN+BigInt(x),unkey=k=>[Number(k%NN),k/NN],digit=(e,i)=>Number(e/pow[i]%3n),shift=(e,i,d)=>e+BigInt(mod(digit(e,i)+d,q)-digit(e,i))*pow[i];
+ const put=(M,k,v)=>{let a=M.get(k);if(!a){M.set(k,v.slice());return}for(let i=0;i<8;i++)a[i]+=v[i]},mag2=v=>v.reduce((s,x)=>s+x*x,0),scale=(v,s)=>v.map(x=>x*s),add=(v,w,s=1)=>v.map((x,i)=>x+s*w[i]),phase=(v,p)=>v.map((x,i)=>i%2?Math.sin(p)*v[i-1]+Math.cos(p)*x:Math.cos(p)*x-Math.sin(p)*v[i+1]);
+ function C(v,j){let w=zero();for(let a=0;a<4;a++){let t=a>>1,s=a&1,b=2*(1-t)+(j===2?s:1-s),sign=t?1:-1,re=j===1?sign*(s?-1:1):0,im=j===1?0:j===0?-sign:-sign*(s?-1:1);w[2*b]=re*v[2*a]-im*v[2*a+1];w[2*b+1]=re*v[2*a+1]+im*v[2*a]}return w}
+ function R(M,sgn){let c=Math.cos(.05),s=Math.sin(.05)*sgn, W=new Map();for(let [k,v] of M){let w=zero();for(let i=0;i<4;i++){let j=i^2;w[2*i]=c*v[2*i]-s*v[2*j+1];w[2*i+1]=c*v[2*i+1]+s*v[2*j]}W.set(k,w)}return W}
+ function S(M,j,dir){let W=new Map();for(let [k,v] of M){let [x,e]=unkey(k),y=mod(x+dir*axes[j],N),edge=3*(dir===1?x:y)+j,u=C(v,j),p=scale(add(v,u),.5),r=scale(add(v,u,-1),.5);put(W,key(x,e),r);put(W,key(y,shift(e,edge,-dir)),p)}return W}
+ function check(M){let norm=0,energy=0,charge=Array(N).fill(0),bad=0;for(let [k,v] of M){let [x,e]=unkey(k),w=mag2(v);if(w<1e-28)continue;let div=Array(N).fill(0),E=0;for(let i=0;i<120;i++){let a=digit(e,i),j=i%3,u=Math.floor(i/3),y=mod(u+axes[j],N);div[u]+=a;div[y]-=a;E+=+(a!==0)}if(div.some((a,i)=>mod(a-(+(i===x)-+(i===0)),3)!==0))bad++;norm+=w;energy+=w*E;charge[x]+=w}ok(bad===0&&Math.abs(norm-1)<1e-10,"Gauss");return {support:M.size,norm,energy,atOrigin:charge[0],chargePurity:charge.reduce((s,x)=>s+x*x,0),bad}}
+ let results=[];for(let coupling of [0,2]){let M=new Map([[0n,[1,0,0,0,0,0,0,0]]]),rows=[];for(let t=1;t<=3;t++){for(let j=2;j>=0;j--){M=S(M,j,-1);M=R(M,1);M=S(M,j,1);M=R(M,-1);check(M)}
+ // apply a genuine unitary magnetic plaquette on the 1,4 directions, and electric phase on all quantum link registers
+ let W=new Map();const edges=[[0,1],[3*axes[0]+1,1],[3*axes[1],-1],[1,-1]],kernel=Array.from({length:3},(_,k)=>{let a=[0,0];for(let l=0;l<3;l++){let p=.2*Math.cos(2*Math.PI*l/3)+2*Math.PI*l*k/3;a[0]+=Math.cos(p)/3;a[1]+=Math.sin(p)/3}return a});for(let [k,v] of M){let [x,e]=unkey(k);for(let a=0;a<3;a++){let f=e;for(let [i,d] of edges)f=shift(f,i,a*d);let [re,im]=kernel[a],w=v.map((z,i)=>i%2?re*z+im*v[i-1]:re*z-im*v[i+1]);put(W,key(x,f),w)}}M=W;for(let [k,v] of M){let [,e]=unkey(k),n=0;for(let i=0;i<120;i++)n+=+(digit(e,i)!==0);M.set(k,phase(v,-.1*coupling*n))}let row=check(M);rows.push({t,...row});}
+ results.push({coupling,rows})}
+ return {N,axes,quantumLinks:120,linkDimension:3,spinorChannels:4,results};
+}
+console.log(JSON.stringify(quantumWilson(),null,2));
