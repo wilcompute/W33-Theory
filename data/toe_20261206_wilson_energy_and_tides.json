@@ -1,0 +1,94 @@
+{
+  "energy_conservation": {
+    "integrated_regional_energy_current": -0.20224596716787768,
+    "direct_regional_energy_change": -0.20224596716787824,
+    "electric_energy_commutator_frobenius_norm": 8.100691131008524,
+    "energy_density_choices": [
+      {
+        "local_divergence_strength": 0.0,
+        "finite_momentum_energy_f_sum": 0.17724268485077527
+      },
+      {
+        "local_divergence_strength": 0.5,
+        "finite_momentum_energy_f_sum": 0.39408171521138996
+      }
+    ],
+    "static_hamiltonian_energy_drift_under_gate_splitting": [
+      {
+        "steps": 3,
+        "method": "ordered",
+        "expectation_change": -0.12417395276517684
+      },
+      {
+        "steps": 3,
+        "method": "symmetric",
+        "expectation_change": 0.04382004870371281
+      },
+      {
+        "steps": 6,
+        "method": "ordered",
+        "expectation_change": -0.07161797612790277
+      },
+      {
+        "steps": 6,
+        "method": "symmetric",
+        "expectation_change": 0.010549220281514504
+      },
+      {
+        "steps": 12,
+        "method": "ordered",
+        "expectation_change": -0.037847503541901695
+      },
+      {
+        "steps": 12,
+        "method": "symmetric",
+        "expectation_change": 0.0026127356144014513
+      }
+    ]
+  },
+  "stress_response": {
+    "choices": [
+      {
+        "extra_electric_area_coupling": 0.0,
+        "energy_gap": 0.7694922851710131,
+        "pressures_x_y": [
+          -0.2589343464961522,
+          -0.2774945550535075
+        ],
+        "active_tidal_source": 0.23306338362135337,
+        "fcc_tidal_inferred_source_after_extrapolation": 0.23306338651392233
+      },
+      {
+        "extra_electric_area_coupling": 1.0,
+        "energy_gap": 0.7694922851710131,
+        "pressures_x_y": [
+          -0.44940984875466783,
+          -0.46797005731202224
+        ],
+        "active_tidal_source": -0.14788762089567697,
+        "fcc_tidal_inferred_source_after_extrapolation": -0.14788761534988001
+      }
+    ],
+    "active_tidal_change_from_electric_metric_term": -0.3809510045170317,
+    "localized_conserved_stress_control": [
+      {
+        "axial_wave_number": 0.12,
+        "localized_stress_tidal_source": 0.028502625534622624,
+        "expected_source": 0.028593384707629826,
+        "potential_coefficient_after_inverse_laplacian": 1.9793489954599046
+      },
+      {
+        "axial_wave_number": 0.06,
+        "localized_stress_tidal_source": 0.007181338907292889,
+        "expected_source": 0.007187051657004748,
+        "potential_coefficient_after_inverse_laplacian": 1.9948163631369136
+      },
+      {
+        "axial_wave_number": 0.03,
+        "localized_stress_tidal_source": 0.0017988325027351241,
+        "expected_source": 0.0017991901822226655,
+        "potential_coefficient_after_inverse_laplacian": 1.9987027808168047
+      }
+    ]
+  }
+}
