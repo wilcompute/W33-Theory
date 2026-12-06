@@ -1,0 +1,237 @@
+{
+  "fcc_soft_normal_deformation": {
+    "inverse_axial_metric": 0.75,
+    "fixtures": [
+      {
+        "hard_character": 0.1,
+        "canonical_shift_charge": 0.07500000000000001,
+        "soft_lapse_bracket_charge": 0.07499999947381421,
+        "relative_mismatch": -7.015810710164771e-09,
+        "soft_limit_by_lapse_prescription": {
+          "positive_sandwich": 0.0749999994756175,
+          "arithmetic": 0.07499999947561821,
+          "lapse_second_derivative": 0.0749999994756175
+        }
+      },
+      {
+        "hard_character": 0.2,
+        "canonical_shift_charge": 0.15000000000000002,
+        "soft_lapse_bracket_charge": 0.14999993303541384,
+        "relative_mismatch": -4.464305745447797e-07,
+        "soft_limit_by_lapse_prescription": {
+          "positive_sandwich": 0.14999993303591666,
+          "arithmetic": 0.14999993303591724,
+          "lapse_second_derivative": 0.1499999330359236
+        }
+      },
+      {
+        "hard_character": 0.4,
+        "canonical_shift_charge": 0.30000000000000004,
+        "soft_lapse_bracket_charge": 0.29999162399519597,
+        "relative_mismatch": -2.7920016013593948e-05,
+        "soft_limit_by_lapse_prescription": {
+          "positive_sandwich": 0.299991623992991,
+          "arithmetic": 0.29999162399300716,
+          "lapse_second_derivative": 0.299991623992991
+        }
+      },
+      {
+        "hard_character": 0.8,
+        "canonical_shift_charge": 0.6000000000000001,
+        "soft_lapse_bracket_charge": 0.5990224614353039,
+        "relative_mismatch": -0.0016292309411602977,
+        "soft_limit_by_lapse_prescription": {
+          "positive_sandwich": 0.5990224614367176,
+          "arithmetic": 0.5990224614367823,
+          "lapse_second_derivative": 0.5990224614366527
+        }
+      },
+      {
+        "hard_character": 1.4,
+        "canonical_shift_charge": 1.0499999999999998,
+        "soft_lapse_bracket_charge": 1.0119120685318248,
+        "relative_mismatch": -0.036274220445880974,
+        "soft_limit_by_lapse_prescription": {
+          "positive_sandwich": 1.0119120685341265,
+          "arithmetic": 1.0119120685337564,
+          "lapse_second_derivative": 1.0119120685342746
+        }
+      },
+      {
+        "hard_character": 2.4,
+        "canonical_shift_charge": 1.7999999999999998,
+        "soft_lapse_bracket_charge": 1.0071708621604134,
+        "relative_mismatch": -0.4404606321331036,
+        "soft_limit_by_lapse_prescription": {
+          "positive_sandwich": 1.0071708621555153,
+          "arithmetic": 1.0071708621557374,
+          "lapse_second_derivative": 1.0071708621557374
+        }
+      }
+    ]
+  },
+  "protected_band_canonical_pullback": [
+    {
+      "incoming": 0.21,
+      "lapse_transfers": [
+        0.06,
+        0.11
+      ],
+      "lapse_bracket_residual": 1.214306433183765e-17,
+      "shift_bracket_residual": 5.204170427930421e-18
+    },
+    {
+      "incoming": 0.21,
+      "lapse_transfers": [
+        -0.12,
+        0.08
+      ],
+      "lapse_bracket_residual": 6.938893903907228e-18,
+      "shift_bracket_residual": 0.0
+    },
+    {
+      "incoming": 0.21,
+      "lapse_transfers": [
+        0.18,
+        -0.05
+      ],
+      "lapse_bracket_residual": 0.0,
+      "shift_bracket_residual": 6.938893903907228e-18
+    },
+    {
+      "incoming": 0.21,
+      "lapse_transfers": [
+        -0.03,
+        -0.13
+      ],
+      "lapse_bracket_residual": 0.0,
+      "shift_bracket_residual": 3.469446951953614e-18
+    },
+    {
+      "incoming": 0.47,
+      "lapse_transfers": [
+        0.06,
+        0.11
+      ],
+      "lapse_bracket_residual": 0.0,
+      "shift_bracket_residual": 3.469446951953614e-17
+    },
+    {
+      "incoming": 0.47,
+      "lapse_transfers": [
+        -0.12,
+        0.08
+      ],
+      "lapse_bracket_residual": 1.3877787807814457e-17,
+      "shift_bracket_residual": 4.163336342344337e-17
+    },
+    {
+      "incoming": 0.47,
+      "lapse_transfers": [
+        0.18,
+        -0.05
+      ],
+      "lapse_bracket_residual": 4.163336342344337e-17,
+      "shift_bracket_residual": 2.7755575615628914e-17
+    },
+    {
+      "incoming": 0.47,
+      "lapse_transfers": [
+        -0.03,
+        -0.13
+      ],
+      "lapse_bracket_residual": 1.3877787807814457e-17,
+      "shift_bracket_residual": 2.7755575615628914e-17
+    },
+    {
+      "incoming": 0.68,
+      "lapse_transfers": [
+        0.06,
+        0.11
+      ],
+      "lapse_bracket_residual": 3.469446951953614e-18,
+      "shift_bracket_residual": 3.469446951953614e-17
+    },
+    {
+      "incoming": 0.68,
+      "lapse_transfers": [
+        -0.12,
+        0.08
+      ],
+      "lapse_bracket_residual": 6.938893903907228e-17,
+      "shift_bracket_residual": 2.7755575615628914e-17
+    },
+    {
+      "incoming": 0.68,
+      "lapse_transfers": [
+        0.18,
+        -0.05
+      ],
+      "lapse_bracket_residual": 1.3877787807814457e-16,
+      "shift_bracket_residual": 5.551115123125783e-17
+    },
+    {
+      "incoming": 0.68,
+      "lapse_transfers": [
+        -0.03,
+        -0.13
+      ],
+      "lapse_bracket_residual": 0.0,
+      "shift_bracket_residual": 4.163336342344337e-17
+    }
+  ],
+  "nearest_link_odd_ring_closure": [
+    {
+      "sites": 5,
+      "nearest_bond_shift_count": 5,
+      "generated_lie_dimension": 14,
+      "predicted_dimension": 14,
+      "first_next_nearest_commutator_entry": "1/4",
+      "maximum_shortest_pair_distance_generated": 2,
+      "orbit_dimensions_for_constant_and_two_nonconstant_fields": [
+        0,
+        5,
+        5
+      ]
+    },
+    {
+      "sites": 7,
+      "nearest_bond_shift_count": 7,
+      "generated_lie_dimension": 27,
+      "predicted_dimension": 27,
+      "first_next_nearest_commutator_entry": "1/4",
+      "maximum_shortest_pair_distance_generated": 3,
+      "orbit_dimensions_for_constant_and_two_nonconstant_fields": [
+        0,
+        7,
+        7
+      ]
+    },
+    {
+      "sites": 9,
+      "nearest_bond_shift_count": 9,
+      "generated_lie_dimension": 44,
+      "predicted_dimension": 44,
+      "first_next_nearest_commutator_entry": "1/4",
+      "maximum_shortest_pair_distance_generated": 4,
+      "orbit_dimensions_for_constant_and_two_nonconstant_fields": [
+        0,
+        9,
+        9
+      ]
+    },
+    {
+      "sites": 11,
+      "nearest_bond_shift_count": 11,
+      "generated_lie_dimension": 65,
+      "predicted_dimension": 65,
+      "first_next_nearest_commutator_entry": "1/4",
+      "maximum_shortest_pair_distance_generated": 5,
+      "orbit_dimensions_for_constant_and_two_nonconstant_fields": [
+        0,
+        11,
+        11
+      ]
+    }
+  ]
+}

@@ -14,6 +14,11 @@ def lapse_factor(symbol):
     return np.sqrt(1 - x*x) * np.divide(np.arcsin(x), x, out=np.ones_like(x), where=x != 0)
 
 
+def proper_generator_factor(symbol):
+    """theta/sin(theta) on the stable branch, including its removable zero."""
+    return lapse_factor(symbol)/(1-symbol/4)
+
+
 def coefficients(last):
     terms = [Fraction(1), Fraction(-1, 12)]
     for order in range(2, last+1):
@@ -40,7 +45,7 @@ def transfer_map_checks(symbol):
         def proper(lapse):
             return np.cos(lapse*angle)*eye + np.sin(lapse*angle)*complex_structure
 
-        analytic = np.diag([s*(1-s/4), 1.])*angle/np.sin(angle)
+        analytic = np.diag([s*(1-s/4), 1.])*proper_generator_factor(s)
         np.testing.assert_allclose(angle*complex_structure,
                                   np.array([[0., 1.], [-1., 0.]])@analytic, atol=1e-14)
         np.testing.assert_allclose(proper(1), step, atol=1e-14)
@@ -153,15 +158,15 @@ def one_particle_conservation():
 
 
 def exponential_generator_tail():
-    # The lapse-generator factor 1/F(s) has nonnegative Taylor coefficients.
+    # The lapse-generator factor theta/sin(theta) has nonnegative Taylor coefficients.
     # A power of S has no support outside 3 times that power in FCC bond hops.
     s_bound = 3*np.pi**2/128
     k = np.arange(512)*2*np.pi/512
     s = transfer_symbol(np.c_[k, np.zeros((len(k), 2))], 3)
-    axial = np.fft.ifft(1/lapse_factor(s)).real
+    axial = np.fft.ifft(proper_generator_factor(s)).real
     records = []
     for separation in [1, 3, 6, 9, 15, 24]:
-        bound = s_bound**((separation+2)//3) / lapse_factor(1.)
+        bound = s_bound**((separation+2)//3) * proper_generator_factor(1.)
         assert abs(axial[separation]) < bound
         records.append({"projected_axial_separation":separation,
                         "coefficient":float(axial[separation]),
