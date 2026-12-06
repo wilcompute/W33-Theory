@@ -1,0 +1,50 @@
+{
+  "cases": 90010,
+  "maxRatio": 0.9999999879353876,
+  "rows": [
+    {
+      "g": 0.01,
+      "nominalStep": 3.1414355857371046,
+      "maxTransientLeak": 0.00009999000099990004,
+      "endpointLeak": 1.49960982167969e-36,
+      "onePercentTimingLeak": 9.865371321509853e-8,
+      "onePercentDetuneError": 0.03141187840821994
+    },
+    {
+      "g": 0.05,
+      "nominalStep": 3.13767301057426,
+      "maxTransientLeak": 0.0024937655860349127,
+      "endpointLeak": 3.740049333321341e-35,
+      "onePercentTimingLeak": 0.000002460438368738723,
+      "onePercentDetuneError": 0.03134589325046081
+    },
+    {
+      "g": 0.1,
+      "nominalStep": 3.1260015268123316,
+      "maxTransientLeak": 0.009900990099009905,
+      "endpointLeak": 1.48491067590283e-34,
+      "onePercentTimingLeak": 0.0000097686711471703,
+      "onePercentDetuneError": 0.031141699147785966
+    },
+    {
+      "g": 0.2,
+      "nominalStep": 3.08058504700271,
+      "maxTransientLeak": 0.03846153846153846,
+      "endpointLeak": 5.7683068563917595e-34,
+      "onePercentTimingLeak": 0.00003794753022554615,
+      "onePercentDetuneError": 0.030354199482904697
+    },
+    {
+      "g": 0.5,
+      "nominalStep": 2.8099258924162904,
+      "maxTransientLeak": 0.19999999999999998,
+      "endpointLeak": 2.999519565323715e-33,
+      "onePercentTimingLeak": 0.0001973271571728456,
+      "onePercentDetuneError": 0.025893221421669752
+    }
+  ],
+  "oneReflection": [
+    0.96875,
+    -0.24803918541230538
+  ]
+}
