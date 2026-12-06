@@ -1,0 +1,221 @@
+{
+  "rows": [
+    {
+      "w": 8,
+      "gates": 30,
+      "prepareGates": 8,
+      "verifyGates": 14,
+      "couplings": 8,
+      "accepted": 222,
+      "rejected": 216,
+      "acceptedOutcomeFlips": 126,
+      "maxResidualDataWeight": 1,
+      "stats": {
+        "prepare": {
+          "faults": 108,
+          "accepted": 28,
+          "rejected": 80,
+          "flips": 18,
+          "maxDataWeight": 0
+        },
+        "verify": {
+          "faults": 210,
+          "accepted": 74,
+          "rejected": 136,
+          "flips": 44,
+          "maxDataWeight": 1
+        },
+        "couple": {
+          "faults": 120,
+          "accepted": 120,
+          "rejected": 0,
+          "flips": 64,
+          "maxDataWeight": 1
+        }
+      },
+      "verificationReadoutFaults": 7,
+      "catReadoutFaults": 8
+    },
+    {
+      "w": 13,
+      "gates": 50,
+      "prepareGates": 13,
+      "verifyGates": 24,
+      "couplings": 13,
+      "accepted": 362,
+      "rejected": 376,
+      "acceptedOutcomeFlips": 206,
+      "maxResidualDataWeight": 1,
+      "stats": {
+        "prepare": {
+          "faults": 183,
+          "accepted": 43,
+          "rejected": 140,
+          "flips": 28,
+          "maxDataWeight": 0
+        },
+        "verify": {
+          "faults": 360,
+          "accepted": 124,
+          "rejected": 236,
+          "flips": 74,
+          "maxDataWeight": 1
+        },
+        "couple": {
+          "faults": 195,
+          "accepted": 195,
+          "rejected": 0,
+          "flips": 104,
+          "maxDataWeight": 1
+        }
+      },
+      "verificationReadoutFaults": 12,
+      "catReadoutFaults": 13
+    },
+    {
+      "w": 12,
+      "gates": 46,
+      "prepareGates": 12,
+      "verifyGates": 22,
+      "couplings": 12,
+      "accepted": 334,
+      "rejected": 344,
+      "acceptedOutcomeFlips": 190,
+      "maxResidualDataWeight": 1,
+      "stats": {
+        "prepare": {
+          "faults": 168,
+          "accepted": 40,
+          "rejected": 128,
+          "flips": 26,
+          "maxDataWeight": 0
+        },
+        "verify": {
+          "faults": 330,
+          "accepted": 114,
+          "rejected": 216,
+          "flips": 68,
+          "maxDataWeight": 1
+        },
+        "couple": {
+          "faults": 180,
+          "accepted": 180,
+          "rejected": 0,
+          "flips": 96,
+          "maxDataWeight": 1
+        }
+      },
+      "verificationReadoutFaults": 11,
+      "catReadoutFaults": 12
+    },
+    {
+      "w": 14,
+      "gates": 54,
+      "prepareGates": 14,
+      "verifyGates": 26,
+      "couplings": 14,
+      "accepted": 390,
+      "rejected": 408,
+      "acceptedOutcomeFlips": 222,
+      "maxResidualDataWeight": 1,
+      "stats": {
+        "prepare": {
+          "faults": 198,
+          "accepted": 46,
+          "rejected": 152,
+          "flips": 30,
+          "maxDataWeight": 0
+        },
+        "verify": {
+          "faults": 390,
+          "accepted": 134,
+          "rejected": 256,
+          "flips": 80,
+          "maxDataWeight": 1
+        },
+        "couple": {
+          "faults": 210,
+          "accepted": 210,
+          "rejected": 0,
+          "flips": 112,
+          "maxDataWeight": 1
+        }
+      },
+      "verificationReadoutFaults": 13,
+      "catReadoutFaults": 14
+    },
+    {
+      "w": 16,
+      "gates": 62,
+      "prepareGates": 16,
+      "verifyGates": 30,
+      "couplings": 16,
+      "accepted": 446,
+      "rejected": 472,
+      "acceptedOutcomeFlips": 254,
+      "maxResidualDataWeight": 1,
+      "stats": {
+        "prepare": {
+          "faults": 228,
+          "accepted": 52,
+          "rejected": 176,
+          "flips": 34,
+          "maxDataWeight": 0
+        },
+        "verify": {
+          "faults": 450,
+          "accepted": 154,
+          "rejected": 296,
+          "flips": 92,
+          "maxDataWeight": 1
+        },
+        "couple": {
+          "faults": 240,
+          "accepted": 240,
+          "rejected": 0,
+          "flips": 128,
+          "maxDataWeight": 1
+        }
+      },
+      "verificationReadoutFaults": 15,
+      "catReadoutFaults": 16
+    },
+    {
+      "w": 20,
+      "gates": 78,
+      "prepareGates": 20,
+      "verifyGates": 38,
+      "couplings": 20,
+      "accepted": 558,
+      "rejected": 600,
+      "acceptedOutcomeFlips": 318,
+      "maxResidualDataWeight": 1,
+      "stats": {
+        "prepare": {
+          "faults": 288,
+          "accepted": 64,
+          "rejected": 224,
+          "flips": 42,
+          "maxDataWeight": 0
+        },
+        "verify": {
+          "faults": 570,
+          "accepted": 194,
+          "rejected": 376,
+          "flips": 116,
+          "maxDataWeight": 1
+        },
+        "couple": {
+          "faults": 300,
+          "accepted": 300,
+          "rejected": 0,
+          "flips": 160,
+          "maxDataWeight": 1
+        }
+      },
+      "verificationReadoutFaults": 19,
+      "catReadoutFaults": 20
+    }
+  ],
+  "note": "Ideal postselected cat checks measured in Z, cat readout X. Every single Pauli after a listed H/CNOT gate enumerated, including during verification/data coupling. Accepted data error weight <=1 modulo measured P. A single readout bit flip either rejects or flips reported outcome, no data spread. Does not correct outcome errors, multiple faults, idles, preparation/reset errors or complete resource circuit."
+}

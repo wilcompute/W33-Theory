@@ -1,0 +1,9 @@
+function cats(){
+ const rows=[];for(let w of [8,13,12,14,16,20]){let ops=[{t:"H",a:0}],anc=2*w-1;for(let i=1;i<w;i++)ops.push({t:"C",a:0,b:i});for(let i=0;i<w-1;i++)ops.push({t:"C",a:i,b:w+i},{t:"C",a:i+1,b:w+i});let split=ops.length;for(let i=0;i<w;i++)ops.push({t:"C",a:i,b:anc+i});let n=anc+w,stats={},bad=0,accepted=0,rej=0,measureFlip=0,worst=0;
+ for(let k=0;k<ops.length;k++){let o=ops[k],loc=o.t==="H"?[o.a]:[o.a,o.b];for(let f=1;f<4**loc.length;f++){let x=Array(n).fill(0),z=x.slice();loc.forEach((a,i)=>{let p=Math.floor(f/4**i)%4;x[a]=p&1;z[a]=p>>1});for(let j=k+1;j<ops.length;j++){let {t,a,b}=ops[j];if(t==="H")[x[a],z[a]]=[z[a],x[a]];else{x[b]^=x[a];z[a]^=z[b]}}
+ let reject=x.slice(w,anc).some(Boolean),phase=z.slice(0,w).reduce((s,x)=>s^x,0),a=x.slice(anc),b=z.slice(anc),wt=Math.min(a.reduce((s,v,i)=>s+ +(v||b[i]),0),a.reduce((s,v,i)=>s+ +(!v||b[i]),0)),stage=k< w?"prepare":k<split?"verify":"couple";let S=stats[stage]??={faults:0,accepted:0,rejected:0,flips:0,maxDataWeight:0};S.faults++;if(reject){rej++;S.rejected++;continue}accepted++;S.accepted++;S.flips+=phase;measureFlip+=phase;worst=Math.max(worst,wt);S.maxDataWeight=Math.max(S.maxDataWeight,wt);if(wt>1)bad++}}
+ if(bad)throw Error("cat");
+ rows.push({w,gates:ops.length,prepareGates:w,verifyGates:2*(w-1),couplings:w,accepted,rejected:rej,acceptedOutcomeFlips:measureFlip,maxResidualDataWeight:worst,stats,verificationReadoutFaults:w-1,catReadoutFaults:w})}
+ return {rows,note:"Ideal postselected cat checks measured in Z, cat readout X. Every single Pauli after a listed H/CNOT gate enumerated, including during verification/data coupling. Accepted data error weight <=1 modulo measured P. A single readout bit flip either rejects or flips reported outcome, no data spread. Does not correct outcome errors, multiple faults, idles, preparation/reset errors or complete resource circuit."};
+}
+console.log(JSON.stringify(cats(),null,2));

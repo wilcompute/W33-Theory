@@ -1,0 +1,9 @@
+function outer(data){
+ const pop=x=>{let n=0;while(x){x&=x-1n;n++}return n},mask=a=>a.reduce((s,i)=>s|(1n<<BigInt(i)),0n),support=x=>Array.from({length:130},(_,i)=>i).filter(i=>x>>BigInt(i)&1n),Z=data.dualSupports.map(mask),X=data.outerXSupports.map(mask),LX=mask(data.outerLogicalX),ok=(x,s)=>{if(!x)throw Error(s)},C=[];
+ for(let e=1;e<32768;e++){let sy=0,w=0,z=0n;for(let j=0;j<15;j++)if(e>>j&1){sy^=j+1;w++;z^=Z[j]}if(!sy&&w%2===0)C.push({e,z,w:pop(z)})}
+ C.sort((a,b)=>a.w-b.w||a.e-b.e);let B=new Map(),checks=[];for(let {e,z,w} of C){let x=e;while(x){let k=31-Math.clz32(x);if(B.has(k))x^=B.get(k);else{B.set(k,x);checks.push({e,support:support(z),w});break}}}ok(checks.length===10,"rank");ok(checks.every(c=>X.every(x=>pop(x&mask(c.support))%2===0)&&pop(LX&mask(c.support))%2===0),"commute");
+ let logical=[];for(let e=1;e<32768;e++){let sy=0,w=0,z=0n;for(let j=0;j<15;j++)if(e>>j&1){sy^=j+1;w++;z^=Z[j]}if(!sy&&w%2===1)logical.push({e,w:pop(z),support:support(z)})}logical.sort((a,b)=>a.w-b.w);ok(pop(LX&mask(logical[0].support))%2===1&&X.every(x=>pop(x&mask(logical[0].support))%2===0),"logical");
+ let phases=[];for(let a=0;a<16;a++){let w=0;for(let j=1;j<=15;j++)w+=pop(BigInt(a&j))%2;phases.push([a,w,w%8,(15-w)%8])}ok(phases.every(a=>a[2]===0&&a[3]===7),"transversal T");
+ return {outerZChecks:checks,outerZTotal:checks.reduce((s,x)=>s+x.w,0),outerLogicalZ:logical[0],phaseWeights:phases,totalInnerOuterCheckSupport:1014+data.optimizedWeights.slice(0,4).reduce((s,x)=>s+x,0)+checks.reduce((s,x)=>s+x.w,0),note:"Greedy minimum-weight basis in the supplied 15-coordinate dual span, not minimum over alternate inner stabilizer representatives. Outer transversal T^15 is logical T dagger. Other 37 inner logicals are spectators, not fixed by these outer checks."};
+}
+const fs=require('fs'),path=require('path');console.log(JSON.stringify(outer(JSON.parse(fs.readFileSync(path.join(__dirname,'../../data/toe_20261206_feedback_distill.json'),'utf8'))),null,2));

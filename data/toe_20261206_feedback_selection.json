@@ -1,0 +1,290 @@
+{
+  "rows": [
+    {
+      "m": 2,
+      "N": 81,
+      "wc": 0.6666666666666667,
+      "slopeJump": 36,
+      "constrained": [
+        {
+          "t": 0,
+          "b": 81,
+          "a": 0,
+          "dual": 0.6666666666666667
+        },
+        {
+          "t": 0.25,
+          "b": 72,
+          "a": 6,
+          "dual": 0.6666666666666667
+        },
+        {
+          "t": 0.5,
+          "b": 63,
+          "a": 12,
+          "dual": 0.6666666666666667
+        },
+        {
+          "t": 0.75,
+          "b": 54,
+          "a": 18,
+          "dual": 0.6666666666666667
+        },
+        {
+          "t": 1,
+          "b": 45,
+          "a": 24,
+          "dual": 0.6666666666666667
+        }
+      ],
+      "thermal": [
+        {
+          "beta": 0.1,
+          "meanSlope": 51.00846027287738,
+          "curvature": -4.80360325761827
+        },
+        {
+          "beta": 1,
+          "meanSlope": 49.00003853064178,
+          "curvature": -32.000449042458996
+        },
+        {
+          "beta": 10,
+          "meanSlope": 48.99999999999987,
+          "curvature": -319.99999999999494
+        }
+      ],
+      "degreeNormalizedSlopeJump": 0.4444444444444444,
+      "normalizedNonconstantBandWidth": 0.2222222222222222
+    },
+    {
+      "m": 3,
+      "N": 729,
+      "wc": 0.8888888888888888,
+      "slopeJump": 270,
+      "constrained": [
+        {
+          "t": 0,
+          "b": 729,
+          "a": 0,
+          "dual": 0.8888888888888888
+        },
+        {
+          "t": 0.25,
+          "b": 661.5,
+          "a": 60,
+          "dual": 0.8888888888888888
+        },
+        {
+          "t": 0.5,
+          "b": 594,
+          "a": 120,
+          "dual": 0.8888888888888888
+        },
+        {
+          "t": 0.75,
+          "b": 526.5,
+          "a": 180,
+          "dual": 0.8888888888888888
+        },
+        {
+          "t": 1,
+          "b": 459,
+          "a": 240,
+          "dual": 0.8888888888888888
+        }
+      ],
+      "thermal": [
+        {
+          "beta": 0.1,
+          "meanSlope": 469.23657820372006,
+          "curvature": -26.755625635766137
+        },
+        {
+          "beta": 1,
+          "meanSlope": 469,
+          "curvature": -260
+        },
+        {
+          "beta": 10,
+          "meanSlope": 469,
+          "curvature": -2600
+        }
+      ],
+      "degreeNormalizedSlopeJump": 0.37037037037037035,
+      "normalizedNonconstantBandWidth": 0.07407407407407407
+    },
+    {
+      "m": 4,
+      "N": 6561,
+      "wc": 0.962962962962963,
+      "slopeJump": 2268,
+      "constrained": [
+        {
+          "t": 0,
+          "b": 6561,
+          "a": 0,
+          "dual": 0.962962962962963
+        },
+        {
+          "t": 0.25,
+          "b": 5994,
+          "a": 546,
+          "dual": 0.962962962962963
+        },
+        {
+          "t": 0.5,
+          "b": 5427,
+          "a": 1092,
+          "dual": 0.962962962962963
+        },
+        {
+          "t": 0.75,
+          "b": 4860,
+          "a": 1638,
+          "dual": 0.962962962962963
+        },
+        {
+          "t": 1,
+          "b": 4293,
+          "a": 2184,
+          "dual": 0.962962962962963
+        }
+      ],
+      "thermal": [
+        {
+          "beta": 0.1,
+          "meanSlope": 4321.000015443965,
+          "curvature": -224.00015283393122
+        },
+        {
+          "beta": 1,
+          "meanSlope": 4321,
+          "curvature": -2240
+        },
+        {
+          "beta": 10,
+          "meanSlope": 4321,
+          "curvature": -22400
+        }
+      ],
+      "degreeNormalizedSlopeJump": 0.345679012345679,
+      "normalizedNonconstantBandWidth": 0.024691358024691357
+    },
+    {
+      "m": 5,
+      "N": 59049,
+      "wc": 0.9876543209876543,
+      "slopeJump": 19926,
+      "constrained": [
+        {
+          "t": 0,
+          "b": 59049,
+          "a": 0,
+          "dual": 0.9876543209876543
+        },
+        {
+          "t": 0.25,
+          "b": 54067.5,
+          "a": 4920,
+          "dual": 0.9876543209876543
+        },
+        {
+          "t": 0.5,
+          "b": 49086,
+          "a": 9840,
+          "dual": 0.9876543209876543
+        },
+        {
+          "t": 0.75,
+          "b": 44104.5,
+          "a": 14760,
+          "dual": 0.9876543209876543
+        },
+        {
+          "t": 1,
+          "b": 39123,
+          "a": 19680,
+          "dual": 0.9876543209876543
+        }
+      ],
+      "thermal": [
+        {
+          "beta": 0.1,
+          "meanSlope": 39205,
+          "curvature": -1984.4
+        },
+        {
+          "beta": 1,
+          "meanSlope": 39205,
+          "curvature": -19844
+        },
+        {
+          "beta": 10,
+          "meanSlope": 39205,
+          "curvature": -198440
+        }
+      ],
+      "degreeNormalizedSlopeJump": 0.3374485596707819,
+      "normalizedNonconstantBandWidth": 0.00823045267489712
+    },
+    {
+      "m": 6,
+      "N": 531441,
+      "wc": 0.9958847736625515,
+      "slopeJump": 177876,
+      "constrained": [
+        {
+          "t": 0,
+          "b": 531441,
+          "a": 0,
+          "dual": 0.9958847736625515
+        },
+        {
+          "t": 0.25,
+          "b": 486972,
+          "a": 44286,
+          "dual": 0.9958847736625515
+        },
+        {
+          "t": 0.5,
+          "b": 442503,
+          "a": 88572,
+          "dual": 0.9958847736625515
+        },
+        {
+          "t": 0.75,
+          "b": 398034,
+          "a": 132858,
+          "dual": 0.9958847736625515
+        },
+        {
+          "t": 1,
+          "b": 353565,
+          "a": 177144,
+          "dual": 0.9958847736625515
+        }
+      ],
+      "thermal": [
+        {
+          "beta": 0.1,
+          "meanSlope": 353809,
+          "curvature": -17763.2
+        },
+        {
+          "beta": 1,
+          "meanSlope": 353809,
+          "curvature": -177632
+        },
+        {
+          "beta": 10,
+          "meanSlope": 353809,
+          "curvature": -1776320
+        }
+      ],
+      "degreeNormalizedSlopeJump": 0.3347050754458162,
+      "normalizedNonconstantBandWidth": 0.0027434842249657062
+    }
+  ],
+  "proof": "E0(w) is minimum of affine functions, downward cusp. Adding differentiable potential cannot produce local minimum exactly at cusp. F_beta''=-beta Var(L_n). Constrained expectation b selects wc as dual multiplier on entire coexistence interval; constraint externally supplied, not autonomous selection."
+}
