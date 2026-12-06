@@ -1,0 +1,12 @@
+function torsor(){
+ const ok=(x,s)=>{if(!x)throw Error(s)},ps=[];function perm(a,i){if(i===4){ps.push(a.slice());return}for(let j=i;j<4;j++){[a[i],a[j]]=[a[j],a[i]];perm(a,i+1);[a[i],a[j]]=[a[j],a[i]]}}perm([0,1,2,3],0);
+ const ix=new Map(ps.map((p,i)=>[p.join(),i])),id=ix.get("0,1,2,3"),mul=ps.map(p=>ps.map(q=>ix.get(p.map((_,i)=>p[q[i]]).join()))),gen=["1,0,2,3","0,2,1,3","0,1,3,2"].map(s=>ix.get(s)),pop=x=>{let n=0;while(x){x&=x-1;n++}return n},raw=(p,x)=>ps[p].reduce((s,j,i)=>s|((x>>i&1)<<j),0);
+ function cocycles(dual){let V=Array.from({length:16},(_,i)=>i).filter(x=>dual?pop(x)%2===0:x<8),canon=x=>dual?x:Math.min(x,x^15),act=(p,x)=>canon(raw(p,x)),Z=[];for(let a of V)for(let b of V)for(let c of V){let val=[a,b,c],z=Array(24).fill(-1),Q=[id];z[id]=0;let good=true;for(let p of Q)for(let j=0;j<3;j++){let r=mul[p][gen[j]],v=z[p]^act(p,val[j]);if(z[r]<0){z[r]=v;Q.push(r)}else if(z[r]!==v)good=false}if(good)Z.push(z)}
+ const B=[...new Map(V.map(x=>{let z=ps.map((_,p)=>x^act(p,x));return [z.join(),z]})).values()],un=new Set(Z.map(z=>z.join())),reps=[];while(un.size){let z=un.values().next().value.split(",").map(Number);for(let b of B)un.delete(z.map((v,i)=>v^b[i]).join());reps.push(z)}
+ let orbits=reps.map(z=>{let un=new Set(V),r=[];while(un.size){let x=un.values().next().value,O=new Set(ps.map((_,p)=>act(p,x)^z[p]));for(let y of O)un.delete(y);r.push(O.size)}return {generators:gen.map(p=>z[p]),orbitSizes:r.sort((a,b)=>a-b),oddSignGenerators:gen.map(p=>pop(z[p])%2)}});
+ return {V,act,Z,B,reps,summary:{cocycles:Z.length,coboundaries:B.length,H1:reps.length,orbits}}}
+ const a=cocycles(false),b=cocycles(true),mod=x=>(x%3+3)%3,encode=v=>v.reduce((s,x,i)=>s+mod(x)*3**i,0),digit=(x,i)=>Math.floor(x/3**i)%3,T=[...new Set(Array.from({length:9},(_,i)=>encode([Math.floor(i/3),i%3,i%3+Math.floor(i/3),i%3+2*Math.floor(i/3)])))].sort((a,b)=>a-b),key=T.join();
+ const z=ps.map((p,j)=>{let xs=a.V.filter(s=>T.map(x=>encode(Array.from({length:4},(_,i)=>0).map((_,i)=>digit(x,p.indexOf(i))*(s>>i&1?-1:1)))).sort((a,b)=>a-b).join()===key);ok(xs.length===1,"complement");return xs[0]});
+ ok(a.Z.some(x=>x.join()===z.join()),"cocycle");let cls=a.reps.findIndex(x=>a.B.some(b=>x.every((y,i)=>(y^b[i])===z[i])));ok(cls>=0,"class");return {quotient:a.summary,evenSign:b.summary,tetracode:{cocycle:z,generators:gen.map(p=>z[p]),cohomologyClass:cls,nontrivial:!a.B.some(b=>b.join()===z.join())}};
+}
+console.log(JSON.stringify(torsor(),null,2));

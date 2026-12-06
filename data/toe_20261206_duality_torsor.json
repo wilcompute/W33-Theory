@@ -1,0 +1,147 @@
+{
+  "quotient": {
+    "cocycles": 16,
+    "coboundaries": 8,
+    "H1": 2,
+    "orbits": [
+      {
+        "generators": [
+          0,
+          0,
+          0
+        ],
+        "orbitSizes": [
+          1,
+          3,
+          4
+        ],
+        "oddSignGenerators": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "generators": [
+          4,
+          1,
+          1
+        ],
+        "orbitSizes": [
+          8
+        ],
+        "oddSignGenerators": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "evenSign": {
+    "cocycles": 16,
+    "coboundaries": 4,
+    "H1": 4,
+    "orbits": [
+      {
+        "generators": [
+          0,
+          0,
+          0
+        ],
+        "orbitSizes": [
+          1,
+          1,
+          6
+        ],
+        "oddSignGenerators": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "generators": [
+          0,
+          0,
+          12
+        ],
+        "orbitSizes": [
+          4,
+          4
+        ],
+        "oddSignGenerators": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "generators": [
+          12,
+          9,
+          3
+        ],
+        "orbitSizes": [
+          2,
+          6
+        ],
+        "oddSignGenerators": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "generators": [
+          12,
+          9,
+          15
+        ],
+        "orbitSizes": [
+          8
+        ],
+        "oddSignGenerators": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "tetracode": {
+    "cocycle": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      7,
+      5,
+      5,
+      7,
+      5,
+      7,
+      2,
+      6,
+      6,
+      2,
+      6,
+      2,
+      4,
+      3,
+      3,
+      4,
+      3,
+      4
+    ],
+    "generators": [
+      7,
+      1,
+      1
+    ],
+    "cohomologyClass": 1,
+    "nontrivial": true
+  }
+}

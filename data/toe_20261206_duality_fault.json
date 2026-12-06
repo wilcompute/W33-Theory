@@ -1,0 +1,179 @@
+{
+  "sumTests": 59049,
+  "gateFaults": 720,
+  "uniqueSingleErrorSyndromes": 73,
+  "logicalX": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    2,
+    1
+  ],
+  "logicalZ": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    2,
+    1
+  ],
+  "rates": [
+    {
+      "p": 0.001,
+      "MLfailure": 0.0000052779583473716585,
+      "weightOneDecoderFailure": 0.00003471420355671828,
+      "noisy": [
+        {
+          "q": 0.001,
+          "q3": 0.0000024985000000032898,
+          "singleRoundFailure": 0.007977291812224285,
+          "threeRoundFailure": 0.000025265678063268737
+        },
+        {
+          "q": 0.01,
+          "q3": 0.00024849999999998484,
+          "singleRoundFailure": 0.07726017578014244,
+          "threeRoundFailure": 0.0019915392709649593
+        },
+        {
+          "q": 0.05,
+          "q3": 0.006062500000000082,
+          "singleRoundFailure": 0.33658307021634093,
+          "threeRoundFailure": 0.047488301817526946
+        }
+      ]
+    },
+    {
+      "p": 0.01,
+      "MLfailure": 0.0005514887313247119,
+      "weightOneDecoderFailure": 0.0033298990828714015,
+      "noisy": [
+        {
+          "q": 0.001,
+          "q3": 0.0000024985000000032898,
+          "singleRoundFailure": 0.00851914816236976,
+          "threeRoundFailure": 0.0005714655334752017
+        },
+        {
+          "q": 0.01,
+          "q3": 0.00024849999999998484,
+          "singleRoundFailure": 0.07776418887294656,
+          "threeRoundFailure": 0.0025366651208892366
+        },
+        {
+          "q": 0.05,
+          "q3": 0.006062500000000082,
+          "singleRoundFailure": 0.3369454376029243,
+          "threeRoundFailure": 0.04800857671445036
+        }
+      ]
+    },
+    {
+      "p": 0.05,
+      "MLfailure": 0.015698083297003396,
+      "weightOneDecoderFailure": 0.06915118404115439,
+      "noisy": [
+        {
+          "q": 0.001,
+          "q3": 0.0000024985000000032898,
+          "singleRoundFailure": 0.02354499322902104,
+          "threeRoundFailure": 0.015717757351669137
+        },
+        {
+          "q": 0.01,
+          "q3": 0.00024849999999998484,
+          "singleRoundFailure": 0.09174062864707733,
+          "threeRoundFailure": 0.017653174432975427
+        },
+        {
+          "q": 0.05,
+          "q3": 0.006062500000000082,
+          "singleRoundFailure": 0.3469939979022474,
+          "threeRoundFailure": 0.06243596137302165
+        }
+      ]
+    },
+    {
+      "p": 0.1,
+      "MLfailure": 0.0669964065746661,
+      "weightOneDecoderFailure": 0.21921295785850736,
+      "noisy": [
+        {
+          "q": 0.001,
+          "q3": 0.0000024985000000032898,
+          "singleRoundFailure": 0.07443436340439613,
+          "threeRoundFailure": 0.06701505528741258
+        },
+        {
+          "q": 0.01,
+          "q3": 0.00024849999999998484,
+          "singleRoundFailure": 0.13907588428458895,
+          "threeRoundFailure": 0.06884960529792572
+        },
+        {
+          "q": 0.05,
+          "q3": 0.006062500000000082,
+          "singleRoundFailure": 0.38102635365552007,
+          "threeRoundFailure": 0.11129847228643897
+        }
+      ]
+    },
+    {
+      "p": 0.2,
+      "MLfailure": 0.2562943148971272,
+      "weightOneDecoderFailure": 0.5520315409716805,
+      "noisy": [
+        {
+          "q": 0.001,
+          "q3": 0.0000024985000000032898,
+          "singleRoundFailure": 0.2622231782142679,
+          "threeRoundFailure": 0.25630917995636937
+        },
+        {
+          "q": 0.01,
+          "q3": 0.00024849999999998484,
+          "singleRoundFailure": 0.3137495248554427,
+          "threeRoundFailure": 0.2577715165240294
+        },
+        {
+          "q": 0.05,
+          "q3": 0.006062500000000082,
+          "singleRoundFailure": 0.5066104536369246,
+          "threeRoundFailure": 0.29160789607068494
+        }
+      ]
+    },
+    {
+      "p": 0.3,
+      "MLfailure": 0.4856663209143546,
+      "weightOneDecoderFailure": 0.7919253325967792,
+      "noisy": [
+        {
+          "q": 0.001,
+          "q3": 0.0000024985000000032898,
+          "singleRoundFailure": 0.4897666177707368,
+          "threeRoundFailure": 0.4856766013260322
+        },
+        {
+          "q": 0.01,
+          "q3": 0.00024849999999998484,
+          "singleRoundFailure": 0.5254013264581282,
+          "threeRoundFailure": 0.4866879273948951
+        },
+        {
+          "q": 0.05,
+          "q3": 0.006062500000000082,
+          "singleRoundFailure": 0.658780528794511,
+          "threeRoundFailure": 0.5100885681695617
+        }
+      ]
+    }
+  ]
+}
