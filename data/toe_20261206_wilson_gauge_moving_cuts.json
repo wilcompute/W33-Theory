@@ -1,0 +1,68 @@
+{
+  "matter_orbitals": 8,
+  "integer_link_fields": 4,
+  "physical_sector_dimension": 152,
+  "full_space_gauss_transition_checks": {
+    "hop0": 4320,
+    "hop1": 4320,
+    "hop2": 4320,
+    "hop3": 4320,
+    "plaquette": 1120
+  },
+  "cut_replays": [
+    {
+      "events": 23,
+      "integrated_charge_flux": -0.0010984646396642395,
+      "path_difference": 1.3562336874149431e-15,
+      "full_sector_transport_max_difference": 6.955527313080394e-16,
+      "ledger_max_defect": 7.719519468096792e-17
+    },
+    {
+      "events": 39,
+      "integrated_charge_flux": 0.009843818110013863,
+      "path_difference": 2.1162315562006556e-15,
+      "full_sector_transport_max_difference": 8.899114524108741e-16,
+      "ledger_max_defect": 2.641116492174689e-16
+    }
+  ],
+  "integrated_current_operator_max_defect": 4.100887855244681e-15,
+  "circulating_boundary_flux_operator_norm": 0.18246233005949827,
+  "causal_connected_control_commutator_norm": 0.6378127171180586,
+  "same_initial_state_ablations": [
+    {
+      "removed_gates": "none",
+      "region_charge": 0.009843818110014002
+    },
+    {
+      "removed_gates": "electric",
+      "region_charge": 0.020954517686177003
+    },
+    {
+      "removed_gates": "plaquette",
+      "region_charge": 0.008912327345664616
+    }
+  ],
+  "comparison_with_continuous_time": {
+    "static_hamiltonian_exact_region_charge": 0.00518035315280971,
+    "replays": [
+      {
+        "steps": 3,
+        "ordered_state_error": 0.22957725311301383,
+        "symmetric_state_error": 0.030102536930089224,
+        "symmetric_charge_error": 6.915696381408834e-06
+      },
+      {
+        "steps": 6,
+        "ordered_state_error": 0.11535788461587948,
+        "symmetric_state_error": 0.007417328758741169,
+        "symmetric_charge_error": 7.082736758081895e-06
+      },
+      {
+        "steps": 12,
+        "ordered_state_error": 0.05784887629713335,
+        "symmetric_state_error": 0.0018477183508064368,
+        "symmetric_charge_error": 2.0595439129775933e-06
+      }
+    ]
+  }
+}
