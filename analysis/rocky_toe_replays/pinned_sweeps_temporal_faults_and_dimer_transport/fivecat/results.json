@@ -1,0 +1,466 @@
+{
+  "resource": {
+    "resourceRails": 40,
+    "checks": 40,
+    "locations": 1096,
+    "nTot": 8820,
+    "nAccepted": 1435,
+    "nRejected": 7385,
+    "prepOK": 83,
+    "clean": 919,
+    "atMostOne": 516,
+    "countBy": {
+      "resourcePrep": {
+        "checked": 726,
+        "rejected": 643,
+        "clean": 83,
+        "oneRail": 0
+      },
+      "resourceVerification": {
+        "checked": 8094,
+        "rejected": 6742,
+        "clean": 836,
+        "oneRail": 516
+      }
+    }
+  },
+  "online": {
+    "locations": 2292,
+    "faults": 19358,
+    "incomingOnly": {
+      "counts": {
+        "pairs": 390,
+        "rejected": 0,
+        "accepted": 390,
+        "atMostWeightOneRightFrame": 390,
+        "atMostWeightOneWrongFrame": 0,
+        "aboveWeightOneRightFrame": 0,
+        "aboveWeightOneWrongFrame": 0
+      },
+      "witness": {
+        "atMostWeightOneRightFrame": [
+          {
+            "x": "1",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": -1,
+            "e": [
+              "10000000000",
+              "0"
+            ],
+            "site": 0,
+            "gate": null
+          },
+          {
+            "x": "0",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": -1,
+            "e": [
+              "0",
+              "0"
+            ],
+            "gate": null
+          }
+        ]
+      }
+    },
+    "oneFault": {
+      "counts": {
+        "pairs": 19358,
+        "rejected": 10045,
+        "accepted": 9313,
+        "atMostWeightOneRightFrame": 9313,
+        "atMostWeightOneWrongFrame": 0,
+        "aboveWeightOneRightFrame": 0,
+        "aboveWeightOneWrongFrame": 0
+      },
+      "witness": {
+        "atMostWeightOneRightFrame": [
+          {
+            "x": "0",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": 0,
+            "e": [
+              "1",
+              "0"
+            ],
+            "gate": {
+              "k": "C",
+              "d": [
+                0,
+                40
+              ]
+            }
+          },
+          {
+            "x": "0",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": -1,
+            "e": [
+              "0",
+              "0"
+            ],
+            "gate": null
+          }
+        ]
+      }
+    },
+    "incomingPlusFault": {
+      "counts": {
+        "pairs": 7549620,
+        "rejected": 3917550,
+        "accepted": 3632070,
+        "atMostWeightOneRightFrame": 1676902,
+        "atMostWeightOneWrongFrame": 35648,
+        "aboveWeightOneRightFrame": 1816672,
+        "aboveWeightOneWrongFrame": 102848
+      },
+      "witness": {
+        "atMostWeightOneRightFrame": [
+          {
+            "x": "1",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": -1,
+            "e": [
+              "10000000000",
+              "0"
+            ],
+            "site": 0,
+            "gate": null
+          },
+          {
+            "x": "0",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": 0,
+            "e": [
+              "1",
+              "0"
+            ],
+            "gate": {
+              "k": "C",
+              "d": [
+                0,
+                40
+              ]
+            }
+          }
+        ],
+        "aboveWeightOneRightFrame": [
+          {
+            "x": "1",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": -1,
+            "e": [
+              "10000000000",
+              "0"
+            ],
+            "site": 0,
+            "gate": null
+          },
+          {
+            "x": "2",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": 1,
+            "e": [
+              "20000000000",
+              "0"
+            ],
+            "gate": {
+              "k": "C",
+              "d": [
+                1,
+                41
+              ]
+            }
+          }
+        ],
+        "aboveWeightOneWrongFrame": [
+          {
+            "x": "0",
+            "z": "1",
+            "flags": "0",
+            "h": 31,
+            "m": 15,
+            "end": 7,
+            "f": -1,
+            "e": [
+              "0",
+              "10000000000"
+            ],
+            "site": 0,
+            "gate": null
+          },
+          {
+            "x": "0",
+            "z": "100",
+            "flags": "0",
+            "h": 0,
+            "m": 14,
+            "end": 3,
+            "f": 254,
+            "e": [
+              "0",
+              "1000000000000"
+            ],
+            "gate": {
+              "k": "C",
+              "d": [
+                172,
+                48
+              ]
+            }
+          }
+        ],
+        "atMostWeightOneWrongFrame": [
+          {
+            "x": "0",
+            "z": "1",
+            "flags": "0",
+            "h": 31,
+            "m": 15,
+            "end": 7,
+            "f": -1,
+            "e": [
+              "0",
+              "10000000000"
+            ],
+            "site": 0,
+            "gate": null
+          },
+          {
+            "x": "0",
+            "z": "1",
+            "flags": "0",
+            "h": 24,
+            "m": 12,
+            "end": 7,
+            "f": 664,
+            "e": [
+              "0",
+              "10000000000"
+            ],
+            "gate": {
+              "k": "C",
+              "d": [
+                16,
+                40
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "pairs": {
+      "pairs": 187235128,
+      "accepted": 43370211,
+      "wrong": 1190400,
+      "wrongWithWeightAtMostOne": 428160,
+      "aboveWeightOneRightFrame": 11277424,
+      "signatureClasses": 3345,
+      "rejected": 143864917
+    },
+    "witness": [
+      {
+        "x": "0",
+        "z": "1",
+        "flags": "0",
+        "h": 30,
+        "m": 15,
+        "end": 7,
+        "f": 0,
+        "e": [
+          "0",
+          "10000000000"
+        ],
+        "gate": {
+          "k": "C",
+          "d": [
+            0,
+            40
+          ]
+        }
+      },
+      {
+        "x": "0",
+        "z": "1",
+        "flags": "0",
+        "h": 16,
+        "m": 8,
+        "end": 7,
+        "f": 996,
+        "e": [
+          "0",
+          "10000000000"
+        ],
+        "gate": {
+          "k": "C",
+          "d": [
+            24,
+            40
+          ]
+        }
+      }
+    ],
+    "ambiguity": {
+      "target": [
+        {
+          "x": "0",
+          "z": "1",
+          "flags": "0",
+          "h": 31,
+          "m": 15,
+          "end": 7,
+          "f": 0,
+          "e": [
+            "0",
+            "10000000001"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              0,
+              40
+            ]
+          }
+        },
+        {
+          "x": "0",
+          "z": "1",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 7,
+          "f": 1328,
+          "e": [
+            "0",
+            "10000000000"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              32,
+              40
+            ]
+          }
+        }
+      ],
+      "spectator": [
+        {
+          "x": "0",
+          "z": "100",
+          "flags": "0",
+          "h": 0,
+          "m": 15,
+          "end": 3,
+          "f": 254,
+          "e": [
+            "0",
+            "10000000000000000000000000000001000000000000"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              172,
+              48
+            ]
+          }
+        },
+        {
+          "x": "0",
+          "z": "100",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 3,
+          "f": 1250,
+          "e": [
+            "0",
+            "1000000000000"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              409,
+              48
+            ]
+          }
+        }
+      ]
+    },
+    "readoutPairs": 780,
+    "resourceRail": {
+      "counts": {
+        "pairs": 120,
+        "rejected": 0,
+        "accepted": 120,
+        "atMostWeightOneRightFrame": 120,
+        "atMostWeightOneWrongFrame": 0,
+        "aboveWeightOneRightFrame": 0,
+        "aboveWeightOneWrongFrame": 0
+      },
+      "witness": {
+        "atMostWeightOneRightFrame": [
+          {
+            "x": "1",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": -1,
+            "e": [
+              "1",
+              "0"
+            ],
+            "gate": null
+          },
+          {
+            "x": "0",
+            "z": "0",
+            "flags": "0",
+            "h": 0,
+            "m": 0,
+            "end": 0,
+            "f": -1,
+            "e": [
+              "0",
+              "0"
+            ],
+            "gate": null
+          }
+        ]
+      }
+    }
+  }
+}

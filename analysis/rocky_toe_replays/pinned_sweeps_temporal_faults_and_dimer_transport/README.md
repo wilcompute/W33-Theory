@@ -1,0 +1,12 @@
+# Pinned Wilson sweeps, temporal fault records, and weak-mode transport
+
+Continues [matched-holonomy and noisy-gate tests](https://github.com/wilcompute/W33-Theory/commit/9d46d3193ea28129f521367be92f339c6293c2c7) and [Gaussian Pascal and equal-arm controls](https://github.com/wilcompute/W33-Theory/commit/008a1cba14c2ecc1b09fbdc70782f5b9ff82d235). Reviewed current master and the parallel Native Locality report (db48265c), whose collective tunneling and graded current responses are distinct from the unequal-arm one-particle chain and strongly pinned Wilson comparison here.
+
+- [Pinned Wilson](slow/): stronger static pin and a Schur bound prevent the earlier holonomy preparation confound; an exact finite-volume crossing in the static matter branch means the slower sweep is not automatically an adiabatic one. Observed transverse change below 0.006%; a fixed edge pin loses asymptotically to the competing bulk holonomy. Finite Z3 cylinder only.
+- [Five protected parities](fivecat/): fixes the earlier two-readout fault ambiguity but not transient data faults on the full checked schedule. Two physical histories give identical full readout but require opposite logical frames. Exact fault replay, not a stochastic hardware rate.
+- [Unequal-length mobility](mobility/): real local endpoint bonds connect the unequal arms while preserving the hard internal gap. Critical zero-energy transmission has an exact binary-prefix dependence, not a conducting thermodynamic limit.
+- [Robust glue pulse](glue/): three phased swaps upgrade wrong-glue and wrong-stage leakage from quadratic to quartic in detuning. Relative group-ancilla phases are not fixed; full unpostselected error is not quartic.
+- [Repeated gauge decoding](history/): circuit propagation across two cycles, comparing inherited errors with new faults, rather than treating each cycle as a fresh clean block. One fault-free cycle clears every inherited one-share residual, while the tested paired-fault family still produces uncorrectable-by-this-decoder outputs.
+- [Extra: constructive q-Pascal](pascal_construct/): a finite-field multiplication matrix constructs a single-intersection quadric logical partner deterministically in every rank, replacing the previous averaging existence proof. Exact distances are still open.
+
+Each front includes derivation, scope, replay and reference outputs. Run the Node replay scripts individually (including fivecat/resource.js), and `python pascal_construct/replay.py`. These are focused replays, not full CI or hardware tests.

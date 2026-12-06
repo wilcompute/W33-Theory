@@ -1,0 +1,78 @@
+{
+  "stats": {
+    "firstResidualWeight": 45792,
+    "firstBlindWeight": 3168,
+    "inheritedLabels": 72,
+    "blindLabels": 72,
+    "macroMass": 29520
+  },
+  "lateByMode": {
+    "all_first_agreement_residual": {
+      "macroFaultTotal": 1351779840,
+      "macroDangerousBlockMultiplicity": 2632341024,
+      "extractionFaultTotal": 11986513920,
+      "extractionLeavesWeight2": 983681712,
+      "extractionLeavesWeight3": 2668752,
+      "extractionExactlyClear": 5543577792,
+      "unseenLogicalAfterNextCleanBlock": 0,
+      "extractionOutsideSingleCoset": 956150064,
+      "macroOutsideSingleCosetMultiplicity": 2427432192,
+      "examples": {
+        "macro": {
+          "source": 0,
+          "firstLabel": "010000000",
+          "block": 0,
+          "secondCol": 0,
+          "secondPauli": 1,
+          "output": "111000000"
+        },
+        "extract": {
+          "source": 0,
+          "firstLabel": "010000000",
+          "block": 0,
+          "label": "010000000",
+          "second": "002000000",
+          "reports": [
+            "00000002",
+            "00000002"
+          ],
+          "output": "012000000"
+        }
+      }
+    },
+    "first_all_zero_record": {
+      "macroFaultTotal": 93519360,
+      "macroDangerousBlockMultiplicity": 208741536,
+      "extractionFaultTotal": 829255680,
+      "extractionLeavesWeight2": 78186096,
+      "extractionLeavesWeight3": 208656,
+      "extractionExactlyClear": 339969600,
+      "unseenLogicalAfterNextCleanBlock": 0,
+      "extractionOutsideSingleCoset": 75993840,
+      "macroOutsideSingleCosetMultiplicity": 192595968,
+      "examples": {
+        "macro": {
+          "source": 0,
+          "firstLabel": "300000000",
+          "block": 0,
+          "secondCol": 1,
+          "secondPauli": 1,
+          "output": "510000000"
+        },
+        "extract": {
+          "source": 0,
+          "firstLabel": "300000000",
+          "block": 0,
+          "label": "500000000",
+          "second": "010000000",
+          "reports": [
+            "20000001",
+            "20000001"
+          ],
+          "output": "510000000"
+        }
+      }
+    }
+  }
+}
+
