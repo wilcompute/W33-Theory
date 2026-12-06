@@ -1,6 +1,6 @@
 # Wilson energy current, strain response, and FCC tides
 
-The preceding reciprocal Wilson plaquette checks integer Gauss constraints and charge transport at moving circuit cuts. Here I derive the energy current of its continuous Hamiltonian, check its dependence on the local energy assignment, then use gauge-invariant strain derivatives to supply pressure to the previously normalized FCC tidal probe. The same microscopic state and gauge dynamics are used throughout. [Wilson gauge cuts](2026-12-06_wilson_gauge_moving_cuts.md) · [FCC probe normalization](2026-12-06_fcc_gravity_probe_normalization.md)
+The preceding reciprocal Wilson plaquette checks integer Gauss constraints and charge transport at moving circuit cuts. Here I derive the energy current of its continuous Hamiltonian, check its dependence on the local energy assignment, then use gauge-invariant strain derivatives to supply pressure to the previously normalized FCC tidal probe. The flat gauge Hamiltonian is shared by the two tests. The energy-current replay uses the prepared neutral state, and the stress comparison uses the first isolated excitation relative to the ground state. [Wilson gauge cuts](2026-12-06_wilson_gauge_moving_cuts.md) · [FCC probe normalization](2026-12-06_fcc_gravity_probe_normalization.md)
 
 ## Energy continuity on the Gauss sector
 
