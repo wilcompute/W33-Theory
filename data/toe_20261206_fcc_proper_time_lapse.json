@@ -1,0 +1,162 @@
+{
+  "global_stability_bound": 0.23131885315053183,
+  "stencil_order": 3,
+  "sampled_momenta": 9261,
+  "max_sampled_symbol": 0.09360932696211498,
+  "series_coefficients": [
+    "1",
+    "-1/12",
+    "-1/120",
+    "-1/840",
+    "-1/5040",
+    "-1/27720",
+    "-1/144144",
+    "-1/720720"
+  ],
+  "improvements": [
+    {
+      "improvement_order": 0,
+      "maximum_sampled_charge_error": 0.007937296366345992,
+      "analytic_uniform_charge_error_bound": 0.02087171451422075
+    },
+    {
+      "improvement_order": 1,
+      "maximum_sampled_charge_error": 7.460203860687464e-05,
+      "analytic_uniform_charge_error_bound": 0.00048280210647148533
+    },
+    {
+      "improvement_order": 2,
+      "maximum_sampled_charge_error": 9.998861940641035e-07,
+      "analytic_uniform_charge_error_bound": 1.5954461366806423e-05
+    },
+    {
+      "improvement_order": 3,
+      "maximum_sampled_charge_error": 1.5622201088305587e-08,
+      "analytic_uniform_charge_error_bound": 6.150946176673546e-07
+    },
+    {
+      "improvement_order": 4,
+      "maximum_sampled_charge_error": 2.661528775149691e-10,
+      "analytic_uniform_charge_error_bound": 2.586963300688679e-08
+    }
+  ],
+  "packets": [
+    {
+      "center": [
+        0.38,
+        0.18,
+        -0.21
+      ],
+      "width": 0.19,
+      "inertial_phase_per_tick": 0.06147930374260508,
+      "bare_lapse_charge_over_inertial": 1.0004314782113573,
+      "order_three_lapse_charge_over_inertial": 1.000000000000609,
+      "exact_lapse_charge_over_inertial": 1.0000000000000002
+    },
+    {
+      "center": [
+        1.2,
+        -1.6,
+        0.7
+      ],
+      "width": 0.42,
+      "inertial_phase_per_tick": 0.2404937547400663,
+      "bare_lapse_charge_over_inertial": 1.0050597892857756,
+      "order_three_lapse_charge_over_inertial": 1.0000000032337708,
+      "exact_lapse_charge_over_inertial": 1.0
+    },
+    {
+      "center": [
+        2.8,
+        -2.7,
+        2.6
+      ],
+      "width": 0.38,
+      "inertial_phase_per_tick": 0.26951469501481234,
+      "bare_lapse_charge_over_inertial": 1.0061070544489992,
+      "order_three_lapse_charge_over_inertial": 1.000000005598802,
+      "exact_lapse_charge_over_inertial": 0.9999999999999998
+    }
+  ],
+  "maximum_nonadditivity_of_individual_bare_eigenphases": 0.0008599233558198582,
+  "unequal_lapse_transfer_checks": [
+    {
+      "symbol": 0.03148006184167469,
+      "bare_transfer_partition_defect": 0.0037185316923808455,
+      "bare_order_commutator": 4.4688158482411544e-05,
+      "proper_transfer_partition_defect": 2.7194799110210365e-16
+    },
+    {
+      "symbol": 0.06989223390870043,
+      "bare_transfer_partition_defect": 0.008262920033817891,
+      "bare_order_commutator": 0.00022028206966228265,
+      "proper_transfer_partition_defect": 2.486410087150353e-16
+    },
+    {
+      "symbol": 0.08403196965271716,
+      "bare_transfer_partition_defect": 0.00993930290255842,
+      "bare_order_commutator": 0.0003184273710581665,
+      "proper_transfer_partition_defect": 1.3877787807814457e-17
+    },
+    {
+      "symbol": 0.09360932696211498,
+      "bare_transfer_partition_defect": 0.011076239744277943,
+      "bare_order_commutator": 0.00039514778361877327,
+      "proper_transfer_partition_defect": 1.1102230246251565e-16
+    }
+  ],
+  "one_particle_conserved_energy_current": [
+    {
+      "scale": 0.6,
+      "finite_transfer_continuity_error": 2.8449465006019636e-16,
+      "relative_forward_energy_flux_vs_momentum_mismatch": 0.0009784761878395272
+    },
+    {
+      "scale": 0.3,
+      "finite_transfer_continuity_error": 2.914335439641036e-16,
+      "relative_forward_energy_flux_vs_momentum_mismatch": 1.6802862386092716e-05
+    },
+    {
+      "scale": 0.15,
+      "finite_transfer_continuity_error": 6.071532165918825e-17,
+      "relative_forward_energy_flux_vs_momentum_mismatch": 2.688176936664171e-07
+    },
+    {
+      "scale": 0.075,
+      "finite_transfer_continuity_error": 3.185385982762412e-16,
+      "relative_forward_energy_flux_vs_momentum_mismatch": 4.225144326034801e-09
+    }
+  ],
+  "proper_generator_factor_axial_range": [
+    {
+      "projected_axial_separation": 1,
+      "coefficient": -0.001476831663391842,
+      "analytic_bound": 0.2550655355954369
+    },
+    {
+      "projected_axial_separation": 3,
+      "coefficient": -1.178326393216166e-05,
+      "analytic_bound": 0.2550655355954369
+    },
+    {
+      "projected_axial_separation": 6,
+      "coefficient": 3.555682301244535e-10,
+      "analytic_bound": 0.059001467172162606
+    },
+    {
+      "projected_axial_separation": 9,
+      "coefficient": -1.394728822122505e-14,
+      "analytic_bound": 0.013648151720463408
+    },
+    {
+      "projected_axial_separation": 15,
+      "coefficient": 3.510638899622009e-18,
+      "analytic_bound": 0.0007302909228796675
+    },
+    {
+      "projected_axial_separation": 24,
+      "coefficient": 1.1080993809670979e-17,
+      "analytic_bound": 9.039179152684928e-06
+    }
+  ]
+}
