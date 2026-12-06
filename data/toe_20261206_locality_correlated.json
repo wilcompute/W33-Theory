@@ -1,0 +1,201 @@
+{
+  "counts": [
+    [
+      338,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      398
+    ],
+    [
+      0,
+      0,
+      1103
+    ],
+    [
+      0,
+      167,
+      1075
+    ],
+    [
+      306,
+      0,
+      1486
+    ],
+    [
+      0,
+      69,
+      1354
+    ],
+    [
+      69,
+      0,
+      1366
+    ],
+    [
+      0,
+      63,
+      768
+    ],
+    [
+      70,
+      0,
+      596
+    ],
+    [
+      0,
+      20,
+      343
+    ],
+    [
+      31,
+      0,
+      340
+    ],
+    [
+      0,
+      21,
+      262
+    ],
+    [
+      12,
+      0,
+      176
+    ],
+    [
+      0,
+      0,
+      74
+    ],
+    [
+      0,
+      0,
+      21
+    ],
+    [
+      0,
+      2,
+      0
+    ]
+  ],
+  "accepted": 1168,
+  "bad": 342,
+  "zero": 338,
+  "minimumMalignantRawWeight": 3,
+  "examples": [
+    {
+      "quadric": 14,
+      "mask": 11647,
+      "w": 11,
+      "physicalSupport": [
+        0,
+        4,
+        19,
+        25,
+        46,
+        49,
+        87,
+        122
+      ]
+    },
+    {
+      "quadric": 23,
+      "mask": 15419,
+      "w": 9,
+      "physicalSupport": [
+        0,
+        10,
+        19,
+        25,
+        40,
+        49,
+        90,
+        128
+      ]
+    },
+    {
+      "quadric": 39,
+      "mask": 29301,
+      "w": 9,
+      "physicalSupport": [
+        0,
+        10,
+        19,
+        28,
+        37,
+        49,
+        98,
+        120
+      ]
+    },
+    {
+      "quadric": 41,
+      "mask": 25087,
+      "w": 11,
+      "physicalSupport": [
+        1,
+        4,
+        13,
+        17,
+        62,
+        74,
+        78,
+        103
+      ]
+    },
+    {
+      "quadric": 72,
+      "mask": 28400,
+      "w": 9,
+      "physicalSupport": [
+        0,
+        4,
+        24,
+        26,
+        44,
+        58,
+        95,
+        105
+      ]
+    }
+  ],
+  "badByWeight": [
+    0,
+    0,
+    0,
+    167,
+    0,
+    69,
+    0,
+    63,
+    0,
+    20,
+    0,
+    21,
+    0,
+    0,
+    0,
+    2
+  ],
+  "mixture": [
+    {
+      "p": 0.001,
+      "accept": 0.9991109211775878,
+      "out": 0.00003250753423889312
+    },
+    {
+      "p": 0.01,
+      "accept": 0.9911092117758784,
+      "out": 0.00032769983461698407
+    },
+    {
+      "p": 0.05,
+      "accept": 0.9555460588793921,
+      "out": 0.0016994802174539604
+    }
+  ],
+  "note": "Uniform random undetected native weight-eight logical Z quadric burst with probability p, else no error. Outer syndrome only; spectator Z errors ignored. This is a counterexample noise model, not an observed physical distribution."
+}

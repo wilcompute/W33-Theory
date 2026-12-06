@@ -1,0 +1,293 @@
+{
+  "chargeSearch": [
+    {
+      "M": 1,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 2,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 3,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 4,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 5,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 6,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 7,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 8,
+      "solutions": 0,
+      "sets": []
+    },
+    {
+      "M": 9,
+      "solutions": 1,
+      "sets": [
+        [
+          -8,
+          -7,
+          1,
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "M": 10,
+      "solutions": 2,
+      "sets": [
+        [
+          -10,
+          -4,
+          -2,
+          7,
+          9
+        ],
+        [
+          -8,
+          -7,
+          1,
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "M": 11,
+      "solutions": 2,
+      "sets": [
+        [
+          -10,
+          -4,
+          -2,
+          7,
+          9
+        ],
+        [
+          -8,
+          -7,
+          1,
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "M": 12,
+      "solutions": 2,
+      "sets": [
+        [
+          -10,
+          -4,
+          -2,
+          7,
+          9
+        ],
+        [
+          -8,
+          -7,
+          1,
+          5,
+          9
+        ]
+      ]
+    }
+  ],
+  "chosen": [
+    -9,
+    -5,
+    -1,
+    7,
+    8
+  ],
+  "moments": [
+    0,
+    220,
+    0,
+    13684
+  ],
+  "gaugeModes": [
+    {
+      "L": 4,
+      "eps": 1,
+      "zero": -3.3823380802867354e-17,
+      "zeroBoundaryRatio": 0.9999999999999998,
+      "firstMassSquared": 0.5857864376269046,
+      "firstLeftWeight": 0.4267766952966369,
+      "firstRightWeight": 0.42677669529663664,
+      "bound": 1.3333333333333333
+    },
+    {
+      "L": 4,
+      "eps": 0.1,
+      "zero": 9.637860776895878e-17,
+      "zeroBoundaryRatio": 0.999999999999998,
+      "firstMassSquared": 0.12543479880753203,
+      "firstLeftWeight": 0.7440829979720857,
+      "firstRightWeight": 0.11773149743451465,
+      "bound": 0.13333333333333333
+    },
+    {
+      "L": 4,
+      "eps": 0.01,
+      "zero": -9.193653291126034e-18,
+      "zeroBoundaryRatio": 0.9999999999999906,
+      "firstMassSquared": 0.013258750128409564,
+      "firstLeftWeight": 0.7499473763887201,
+      "firstRightWeight": 0.08634337537354454,
+      "bound": 0.013333333333333334
+    },
+    {
+      "L": 4,
+      "eps": 0.001,
+      "zero": -5.7225621877059995e-18,
+      "zeroBoundaryRatio": 0.9999999999999841,
+      "firstMassSquared": 0.0013325920824132096,
+      "firstLeftWeight": 0.7499994807079907,
+      "firstRightWeight": 0.08363009893837407,
+      "bound": 0.0013333333333333333
+    },
+    {
+      "L": 8,
+      "eps": 1,
+      "zero": -5.8877866200713644e-18,
+      "zeroBoundaryRatio": 1.000000000000002,
+      "firstMassSquared": 0.15224093497742655,
+      "firstLeftWeight": 0.24048494156391073,
+      "firstRightWeight": 0.2404849415639108,
+      "bound": 1.1428571428571428
+    },
+    {
+      "L": 8,
+      "eps": 0.1,
+      "zero": 4.0388688529430914e-17,
+      "zeroBoundaryRatio": 0.9999999999999779,
+      "firstMassSquared": 0.08790546299685482,
+      "firstLeftWeight": 0.7571881278368241,
+      "firstRightWeight": 0.0856871977265414,
+      "bound": 0.1142857142857143
+    },
+    {
+      "L": 8,
+      "eps": 0.01,
+      "zero": -2.4009169841629726e-17,
+      "zeroBoundaryRatio": 1.000000000004254,
+      "firstMassSquared": 0.011210509810780561,
+      "firstLeftWeight": 0.8742023024060029,
+      "firstRightWeight": 0.021423906771779733,
+      "bound": 0.011428571428571429
+    },
+    {
+      "L": 8,
+      "eps": 0.001,
+      "zero": 4.1928232021595435e-17,
+      "zeroBoundaryRatio": 0.9999999999997984,
+      "firstMassSquared": 0.0011407289266843858,
+      "firstLeftWeight": 0.8749925176326508,
+      "firstRightWeight": 0.018186567383379187,
+      "bound": 0.001142857142857143
+    },
+    {
+      "L": 16,
+      "eps": 1,
+      "zero": -6.424473593863402e-17,
+      "zeroBoundaryRatio": 1.000000000000015,
+      "firstMassSquared": 0.038429439193539104,
+      "firstLeftWeight": 0.12379908002520516,
+      "firstRightWeight": 0.12379908002520505,
+      "bound": 1.0666666666666667
+    },
+    {
+      "L": 16,
+      "eps": 0.1,
+      "zero": 7.205212281421773e-18,
+      "zeroBoundaryRatio": 0.9999999999992392,
+      "firstMassSquared": 0.03624863317542676,
+      "firstLeftWeight": 0.2384080180094596,
+      "firstRightWeight": 0.11104599881895423,
+      "bound": 0.10666666666666667
+    },
+    {
+      "L": 16,
+      "eps": 0.01,
+      "zero": -4.395899189808079e-17,
+      "zeroBoundaryRatio": 1.000000000005791,
+      "firstMassSquared": 0.01011264558105372,
+      "firstLeftWeight": 0.9265722734291811,
+      "firstRightWeight": 0.00938212000962216,
+      "bound": 0.010666666666666666
+    },
+    {
+      "L": 16,
+      "eps": 0.001,
+      "zero": -2.119178802234658e-17,
+      "zeroBoundaryRatio": 0.9999999999999649,
+      "firstMassSquared": 0.0010617907538842235,
+      "firstLeftWeight": 0.937422595632199,
+      "firstRightWeight": 0.00451301407415407,
+      "bound": 0.0010666666666666667
+    },
+    {
+      "L": 32,
+      "eps": 1,
+      "zero": -6.908389207873215e-17,
+      "zeroBoundaryRatio": 0.9999999999989374,
+      "firstMassSquared": 0.009630546655606165,
+      "firstLeftWeight": 0.06234952270849279,
+      "firstRightWeight": 0.062349522708504766,
+      "bound": 1.032258064516129
+    },
+    {
+      "L": 32,
+      "eps": 0.1,
+      "zero": -7.16707040456853e-18,
+      "zeroBoundaryRatio": 1.0000000000015763,
+      "firstMassSquared": 0.00957420257502688,
+      "firstLeftWeight": 0.07389811753080074,
+      "firstRightWeight": 0.061772488427653385,
+      "bound": 0.1032258064516129
+    },
+    {
+      "L": 32,
+      "eps": 0.01,
+      "zero": -1.5817247879206346e-17,
+      "zeroBoundaryRatio": 1.0000000000001878,
+      "firstMassSquared": 0.007877659508820566,
+      "firstLeftWeight": 0.5748582184384992,
+      "firstRightWeight": 0.03138315348538134,
+      "bound": 0.01032258064516129
+    },
+    {
+      "L": 32,
+      "eps": 0.001,
+      "zero": -5.260577440525386e-17,
+      "zeroBoundaryRatio": 1.0000000000002274,
+      "firstMassSquared": 0.0010214469032853808,
+      "firstLeftWeight": 0.9679614981951091,
+      "firstRightWeight": 0.0014127491870085395,
+      "bound": 0.001032258064516129
+    }
+  ],
+  "note": "Anomaly arithmetic only. Positive weighted open normal Maxwell stiffness, uniform kinetic weights; zero mode constant. Weak boundary link gives variational upper bound on first massive squared eigenfrequency; approximate localization introduces extra light mode, not chiral decoupling."
+}

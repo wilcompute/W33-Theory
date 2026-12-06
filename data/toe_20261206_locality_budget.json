@@ -1,0 +1,195 @@
+{
+  "rows": [
+    {
+      "m": 2,
+      "r": 9,
+      "k": 6,
+      "charges": [
+        81,
+        51,
+        45
+      ],
+      "commutingCosts": [
+        0,
+        20,
+        24
+      ],
+      "degeneracies": [
+        1,
+        24,
+        20
+      ],
+      "first": {
+        "n": 6,
+        "b": 306,
+        "counts": [
+          [
+            0,
+            6,
+            0
+          ],
+          [
+            1,
+            0,
+            5
+          ]
+        ]
+      },
+      "critical": 0.6666666666666667,
+      "energyResidual": 7.105427357601002e-15
+    },
+    {
+      "m": 3,
+      "r": 27,
+      "k": 15,
+      "charges": [
+        729,
+        477,
+        459
+      ],
+      "commutingCosts": [
+        0,
+        224,
+        240
+      ],
+      "degeneracies": [
+        1,
+        195,
+        182
+      ],
+      "first": {
+        "n": 15,
+        "b": 7155,
+        "counts": [
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            1,
+            0,
+            14
+          ]
+        ]
+      },
+      "critical": 0.8888888888888888,
+      "energyResidual": 0
+    },
+    {
+      "m": 4,
+      "r": 81,
+      "k": 42,
+      "charges": [
+        6561,
+        4347,
+        4293
+      ],
+      "commutingCosts": [
+        0,
+        2132,
+        2184
+      ],
+      "degeneracies": [
+        1,
+        1680,
+        1640
+      ],
+      "first": {
+        "n": 42,
+        "b": 182574,
+        "counts": [
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            1,
+            0,
+            41
+          ]
+        ]
+      },
+      "critical": 0.962962962962963,
+      "energyResidual": 0
+    },
+    {
+      "m": 5,
+      "r": 243,
+      "k": 123,
+      "charges": [
+        59049,
+        39285,
+        39123
+      ],
+      "commutingCosts": [
+        0,
+        19520,
+        19680
+      ],
+      "degeneracies": [
+        1,
+        14883,
+        14762
+      ],
+      "first": {
+        "n": 123,
+        "b": 4832055,
+        "counts": [
+          [
+            0,
+            123,
+            0
+          ],
+          [
+            1,
+            0,
+            122
+          ]
+        ]
+      },
+      "critical": 0.9876543209876543,
+      "energyResidual": 0
+    },
+    {
+      "m": 6,
+      "r": 729,
+      "k": 366,
+      "charges": [
+        531441,
+        354051,
+        353565
+      ],
+      "commutingCosts": [
+        0,
+        176660,
+        177144
+      ],
+      "degeneracies": [
+        1,
+        133224,
+        132860
+      ],
+      "first": {
+        "n": 366,
+        "b": 129582666,
+        "counts": [
+          [
+            0,
+            366,
+            0
+          ],
+          [
+            1,
+            0,
+            365
+          ]
+        ]
+      },
+      "critical": 0.9958847736625515,
+      "energyResidual": 0
+    }
+  ],
+  "note": "Exact budget conservation on the critical A/B/C manifold. With fixed site number, integer rescaled charge q=(k,1,0), count-changing local resonance A+(k-1)C <-> kB is minimal k sites. For smaller support every budget-preserving term preserves all three counts on the projected manifold; virtual excursions outside it not excluded. Charge conservation supplied, not derived from fundamental symmetry."
+}

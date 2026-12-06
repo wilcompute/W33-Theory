@@ -1,0 +1,8 @@
+function hierarchy(){
+ const p=[1/8,1/2,3/8],rows=[],binom=(n,k)=>{let a=1;for(let i=1;i<=k;i++)a=a*(n-i+1)/i;return a};
+ for(let s=1;s<=8;s++){let n=3*s,edges=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.min(j-i,n-j+i)<=2)edges.push([i,j]);let ground=0;if(n<=12){for(let x=0;x<3**n;x++){let a=Array.from({length:n},(_,i)=>Math.floor(x/3**i)%3);if(edges.every(([i,j])=>a[i]!==a[j]))ground++}if(ground!==6)throw Error("color")}
+ let a=Array.from({length:n},(_,i)=>i%3),sites=a.flatMap((v,i)=>v<2?[i]:[]),N=1<<sites.length,ed=edges.filter(([i,j])=>a[i]<2&&a[j]<2).map(([i,j])=>[sites.indexOf(i),sites.indexOf(j)]),dp=new Float64Array(N);dp[0]=1;for(let mask=1;mask<N;mask++){let b=0;for(let j=0;j<sites.length;j++)if(mask>>j&1)b+=dp[mask^(1<<j)];let energy=ed.reduce((s,[i,j])=>s+((mask>>i&1)^(mask>>j&1)),0);dp[mask]=b/(mask===N-1?1:energy)}
+ let c=dp[N-1],expected=s===1?2:binom(4*s-2,2*s-1)/2**(2*s-1);if(Math.abs(c/expected-1)>1e-10)throw Error("paths");let weights=[[0,1],[0,2],[1,2]].map(([i,j])=>c*(p[i]*p[j])**s),sum=weights.reduce((a,b)=>a+b),rad=Math.sqrt(weights.reduce((a,b)=>a+b*b,0)-weights[0]*weights[1]-weights[0]*weights[2]-weights[1]*weights[2]);rows.push({s,n,edges:edges.length,groundEnumerated:n<=12?ground:null,order:2*s,coefficient:c,weights,gapCoefficient:sum-rad,exampleGapAtPointOne:(sum-rad)*.1**(2*s)})}
+ return {rows,note:"C_(3s)^2 proper 3-colorings forced periodic, six states. Site dihedral symmetry transitive, identical diagonal shifts. Minimum off-diagonal transposition order 2s; DP sums all virtual paths with positive denominators. For s>=2 degree4, n6 K6 minus matching. At fixed n small h, leading gap; no uniform thermodynamic convergence or particle mass claim."}
+}
+console.log(JSON.stringify(hierarchy(),null,2));

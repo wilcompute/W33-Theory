@@ -1,0 +1,6 @@
+function correlated(data,dist){
+ const Q=data.quadricSupports.map(a=>a.reduce((s,i)=>s|(1n<<BigInt(i)),0n)),pop=x=>{let n=0;while(x){x&=x-1n;n++}return n},counts=Array.from({length:16},()=>[0,0,0]),bad=[],all=[];
+ for(let i=0;i<Q.length;i++){let m=0,sy=0,w=0;for(let j=0;j<15;j++)if(pop(Q[i]&Q[dist.axes[j]])%2){m|=1<<j;sy^=j+1;w++}let t=sy?2:w%2?1:0;counts[w][t]++;if(t===1)bad.push({quadric:i,mask:m,w,physicalSupport:data.quadricSupports[i]});all.push({i,m,sy,w,t})}
+ const b=bad.length,zero=counts[0][0],accepted=counts.reduce((s,x)=>s+x[0]+x[1],0),min=Math.min(...bad.map(x=>x.w));return {counts,accepted,bad:b,zero,minimumMalignantRawWeight:min,examples:bad.slice(0,5),badByWeight:counts.map(x=>x[1]),mixture:[.001,.01,.05].map(p=>({p,accept:1-p+p*accepted/Q.length,out:p*b/Q.length/(1-p+p*accepted/Q.length)})),note:"Uniform random undetected native weight-eight logical Z quadric burst with probability p, else no error. Outer syndrome only; spectator Z errors ignored. This is a counterexample noise model, not an observed physical distribution."}
+}
+const fs=require('fs'),path=require('path');const read=n=>JSON.parse(fs.readFileSync(path.join(__dirname,'../../data',n),'utf8'));console.log(JSON.stringify(correlated(read('toe_20261206_collective_quadric.json'),read('toe_20261206_feedback_distill.json')),null,2));

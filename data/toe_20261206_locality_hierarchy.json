@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "s": 1,
+      "n": 3,
+      "edges": 3,
+      "groundEnumerated": 6,
+      "order": 2,
+      "coefficient": 2,
+      "weights": [
+        0.125,
+        0.09375,
+        0.375
+      ],
+      "gapCoefficient": 0.3267498829588272,
+      "exampleGapAtPointOne": 0.0032674988295882724
+    },
+    {
+      "s": 2,
+      "n": 6,
+      "edges": 12,
+      "groundEnumerated": 6,
+      "order": 4,
+      "coefficient": 2.5,
+      "weights": [
+        0.009765625,
+        0.0054931640625,
+        0.087890625
+      ],
+      "gapCoefficient": 0.022802942091388223,
+      "exampleGapAtPointOne": 0.000002280294209138823
+    },
+    {
+      "s": 3,
+      "n": 9,
+      "edges": 18,
+      "groundEnumerated": 6,
+      "order": 6,
+      "coefficient": 7.875,
+      "weights": [
+        0.001922607421875,
+        0.0008111000061035156,
+        0.051910400390625
+      ],
+      "gapCoefficient": 0.004091395752832579,
+      "exampleGapAtPointOne": 4.09139575283258e-9
+    },
+    {
+      "s": 4,
+      "n": 12,
+      "edges": 24,
+      "groundEnumerated": 6,
+      "order": 8,
+      "coefficient": 26.8125,
+      "weights": [
+        0.00040912628173828125,
+        0.00012945011258125305,
+        0.03313922882080078
+      ],
+      "gapCoefficient": 0.0008069722370623728,
+      "exampleGapAtPointOne": 8.069722370623731e-12
+    },
+    {
+      "s": 5,
+      "n": 15,
+      "edges": 30,
+      "groundEnumerated": null,
+      "order": 10,
+      "coefficient": 94.9609375,
+      "weights": [
+        0.00009056180715560913,
+        0.00002149074134649709,
+        0.02200651913881302
+      ],
+      "gapCoefficient": 0.00016799731883253635,
+      "exampleGapAtPointOne": 1.6799731883253644e-14
+    },
+    {
+      "s": 6,
+      "n": 18,
+      "edges": 36,
+      "groundEnumerated": null,
+      "order": 12,
+      "coefficient": 344.44921875,
+      "weights": [
+        0.00002053077332675457,
+        0.0000036540365613291215,
+        0.014966933755204082
+      ],
+      "gapCoefficient": 0.000036270072725871905,
+      "exampleGapAtPointOne": 3.6270072725871925e-17
+    },
+    {
+      "s": 7,
+      "n": 21,
+      "edges": 42,
+      "groundEnumerated": null,
+      "order": 14,
+      "coefficient": 1269.6044921875,
+      "weights": [
+        0.000004729645297629759,
+        6.313314371286793e-7,
+        0.010343734265916282
+      ],
+      "gapCoefficient": 0.000008040856018562414,
+      "exampleGapAtPointOne": 8.040856018562421e-20
+    },
+    {
+      "s": 8,
+      "n": 24,
+      "edges": 48,
+      "groundEnumerated": null,
+      "order": 16,
+      "coefficient": 4733.81103515625,
+      "weights": [
+        0.0000011021762702512206,
+        1.1034207930173123e-7,
+        0.007231378509118258
+      ],
+      "gapCoefficient": 0.000001818726506176184,
+      "exampleGapAtPointOne": 1.8187265061761855e-22
+    }
+  ],
+  "note": "C_(3s)^2 proper 3-colorings forced periodic, six states. Site dihedral symmetry transitive, identical diagonal shifts. Minimum off-diagonal transposition order 2s; DP sums all virtual paths with positive denominators. For s>=2 degree4, n6 K6 minus matching. At fixed n small h, leading gap; no uniform thermodynamic convergence or particle mass claim."
+}

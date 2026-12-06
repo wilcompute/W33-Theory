@@ -1,0 +1,122 @@
+{
+  "malignant": 342,
+  "candidates": 9785,
+  "nativeWeightEight": 214,
+  "chosen": [
+    {
+      "quadric": 3600,
+      "support": [
+        37,
+        38,
+        51,
+        60,
+        84,
+        101,
+        120,
+        128
+      ],
+      "weight": 8,
+      "newlyCovered": 146,
+      "remaining": 196
+    },
+    {
+      "quadric": 6944,
+      "support": [
+        5,
+        11,
+        17,
+        24,
+        81,
+        83,
+        113,
+        115
+      ],
+      "weight": 8,
+      "newlyCovered": 89,
+      "remaining": 107
+    },
+    {
+      "quadric": 6717,
+      "support": [
+        8,
+        12,
+        33,
+        35,
+        54,
+        56,
+        108,
+        110
+      ],
+      "weight": 8,
+      "newlyCovered": 56,
+      "remaining": 51
+    },
+    {
+      "quadric": 6694,
+      "support": [
+        27,
+        35,
+        39,
+        47,
+        82,
+        91,
+        106,
+        115
+      ],
+      "weight": 8,
+      "newlyCovered": 25,
+      "remaining": 26
+    },
+    {
+      "quadric": 2422,
+      "support": [
+        17,
+        18,
+        68,
+        69,
+        81,
+        83,
+        89,
+        93
+      ],
+      "weight": 8,
+      "newlyCovered": 15,
+      "remaining": 11
+    },
+    {
+      "quadric": 6450,
+      "support": [
+        26,
+        30,
+        38,
+        42,
+        83,
+        100,
+        107,
+        124
+      ],
+      "weight": 8,
+      "newlyCovered": 6,
+      "remaining": 5
+    },
+    {
+      "quadric": 9565,
+      "support": [
+        18,
+        24,
+        29,
+        35,
+        95,
+        96,
+        118,
+        120
+      ],
+      "weight": 8,
+      "newlyCovered": 3,
+      "remaining": 2
+    }
+  ],
+  "remaining": 2,
+  "totalWeight": 56,
+  "note": "X spectator checks projected into annihilator of all 15 chosen dual Z axes, hence commute with raw T and selected outer operation, can be fixed + in initial spectator state. Greedy ratio cover of malignant single quadric bursts. No protection against arbitrary logical errors in selected 15-dimensional subspace or noisy check circuit."
+}
