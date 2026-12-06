@@ -1,0 +1,18 @@
+# Reciprocal matter on the curved projective embedding
+
+**Result.** The exact three-bracket algebra of a finite curved Möbius embedding survives coupling to a genuinely reciprocal canonical scalar, provided the scalar is still a continuum field. This is not full ADM or a finite matter mesh. The construction follows the [prior curved projective element](https://github.com/wilcompute/W33-Theory/blob/e21b80ede0613582dc7330f118031f238369b5f8/analysis/rocky_toe_replays/infrared_weyl_and_curved_closure/allbrackets/README.md). For broader parametrized field theory context see [Matter relative to quantum hypersurfaces](https://doi.org/10.1103/PhysRevD.109.105011).
+
+Use null embedding coordinates Y±, independent Möbius functions on an interval, with q=−Y+'Y−'>0. Quadratic shifts v and quadratic densitized lapses u generate δ_vY±=vY±' and δ_uY±=±uY±'. The Hamiltonians H_e and D_e are their canonical cotangent lifts. Add canonical scalar fields φ,π with support strictly inside the interval (or restrict to variations whose surface terms vanish). Use an arbitrary smooth potential with V(0)=V'(0)=0:
+    H_m[u]=∫ u h,    h=(π²+φ'²)/2+q V(φ),
+    D_m[v]=∫ v π φ'.
+The common configuration obeys δ_v q=vq'+2v'q and δ_u q=u q ℓ, where ℓ=(ln|Y+'/Y−'|)'. The lapse derivatives cancel exactly in δ_u q. The total H=H_e+H_m and D=D_e+D_m therefore obey all three brackets, with [f,g]=fg'−gf':
+    {D[v],D[w]}=D[[v,w]],
+    {D[v],H[u]}=H[[v,u]],
+    {H[u],H[z]}=D[[u,z]].
+Indeed the scalar-scalar normal bracket is the shift: the two potential derivatives cancel, leaving (u z'−z u')πφ'. The geometry–scalar cross normal terms are proportional to u z q ℓ V and cancel antisymmetrically. For the mixed relation the full shift gives δ_vφ=vφ', δ_vπ=(vπ)' and the q variation above, hence δ_v h=v h'+2v'h; integration by parts gives the mixed bracket with the stated sign. The shift–shift relation follows from the cotangent lifts separately. Labels are fixed densitized functions rather than independent physical lapses N=u√q; this is the densitized algebra on the curved restricted geometry.
+
+This is reciprocal: the metric-dependent qV term contributes −∫uV δq to the geometric momentum equation, for arbitrary allowed embedding variations. Its contribution is not dispensable. If one artificially freezes q in the mixed transformation, the resulting bracket loses the metric term −∫uV(vq'+2v'q). A concrete sign-definite witness is Y+=x/(1+x/4), Y−=−x, u=1, v=x. Then q=(1+x/4)^−2 and vq'+2v'q=2/(1+x/4)^3>0 on [−1,1]. Any compactly supported nonzero φ and V=φ²/2 give a strictly nonzero missing term. In contrast the normal cross cancellation by itself would not reveal that omission.
+
+**Why this is not automatically a finite matter regulator.** A nontrivial finite-dimensional vector space of smooth scalar profiles cannot be invariant under all the undeformed shift operators ∂, x∂, x²∂ (on an open interval). If invariant, [x∂,∂]=−∂ implies on the finite space that ∂ is similar to exp(−t)∂ for all t, so its spectrum is zero. It is nilpotent, so all its profiles are polynomials. But x²∂ raises the degree of every nonconstant polynomial, a contradiction to finite maximum degree. Thus constants are the only such linear ansatz (and compact support leaves only zero). This result does not exclude nonlinear manifolds of matter profiles, different density representations with modified actions, nonlocal finite operations, or approximate regulators.
+
+Run `python3 replay.py`; the replay uses exact rational arithmetic for an independently sampled potential, shift density, normal cross terms, and the sign-definite omission witness. It does not evolve a physical spacetime or demonstrate an arbitrary spatial lattice algebra.

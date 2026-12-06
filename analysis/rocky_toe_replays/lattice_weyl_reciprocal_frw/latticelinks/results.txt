@@ -1,0 +1,16 @@
+# Measured finite runs
+# Nx Ny Nz Nw ticks magnetic-f ramp-direction trivial | Q at increasing-mass half | total excited particles
+6 1 4 16 192  1  1 0    +0.876074299837164    1.0061660345842256
+6 1 4 20 512  1  1 0    +0.8339041388685331   0.9999892733628712
+6 2 4 16 512  1  1 0    +1.506977065876356    1.9997023901212287
+6 1 4 20 512 -1  1 0    -0.8339041386765089   0.9999892733628712
+6 1 4 20 512  1 -1 0    -0.8339041386764237   0.9999892733628712
+6 1 8 20 512  1  1 0    +0.9960506192505534   0.9999766199398437
+# In all cases the measured final-minus-initial half-slab population and the integrated cut current agree to <2e-9.
+# Example at Nz=8: opposite half −0.9960506188665477 and current +0.9960506190588774.
+# The gap scale at p_z=0 in this example: paired wall splitting .0004271624328, next |K| .4807361369672.
+6 1 4 20 512  1  1 1    +8.889600167094613e-11  -1.2846612662542611e-10  (roundoff)
+6 1 4 20 512  0  1 0    +9.619327556720236e-11   1.988883958203587
+6 2 8 20 512  1  1 0    +1.9921012385011352   1.9999532398796873
+# The Ny=2,Nz=8 replay explicitly includes the second y block: opposite half −1.99210123773301, accumulated current +1.9921012381179537.
+
