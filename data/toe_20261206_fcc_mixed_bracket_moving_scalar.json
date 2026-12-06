@@ -1,0 +1,209 @@
+{
+  "fcc_mixed_metric_momentum_response": {
+    "hard_fixture": {
+      "hard_character": 1.4,
+      "canonical_shift_charge": 1.0499999999999998,
+      "soft_lapse_bracket_charge": 1.0119120685318248,
+      "relative_mismatch": -0.036274220445880974,
+      "soft_limit_by_lapse_prescription": {
+        "positive_sandwich": 1.0119120685341265,
+        "arithmetic": 1.0119120685337564,
+        "lapse_second_derivative": 1.0119120685342746
+      }
+    },
+    "linearized_curvature_symbol_test": [
+      {
+        "soft_magnitude": 0.08,
+        "missing_shift_coefficient": 0.0030470345174540016,
+        "minimum_momentum_vertex_norm": 0.33665293278143815,
+        "fraction_supplied_with_screening": 0.8
+      },
+      {
+        "soft_magnitude": 0.04,
+        "missing_shift_coefficient": 0.0015235172587270008,
+        "minimum_momentum_vertex_norm": 0.6733058655628763,
+        "fraction_supplied_with_screening": 0.5
+      },
+      {
+        "soft_magnitude": 0.02,
+        "missing_shift_coefficient": 0.0007617586293635004,
+        "minimum_momentum_vertex_norm": 1.3466117311257526,
+        "fraction_supplied_with_screening": 0.2
+      },
+      {
+        "soft_magnitude": 0.01,
+        "missing_shift_coefficient": 0.0003808793146817502,
+        "minimum_momentum_vertex_norm": 2.693223462251505,
+        "fraction_supplied_with_screening": 0.058823529411764705
+      },
+      {
+        "soft_magnitude": 0.005,
+        "missing_shift_coefficient": 0.0001904396573408751,
+        "minimum_momentum_vertex_norm": 5.38644692450301,
+        "fraction_supplied_with_screening": 0.015384615384615384
+      }
+    ]
+  },
+  "parametrized_moving_slice_replay": [
+    {
+      "retained_canonical_pairs": 9,
+      "sampling_sites_per_slice": 72,
+      "largest_sampling_condition_number": 4.886618008424415,
+      "max_symplectic_defect": 7.750818884463626e-16,
+      "path_composition_defect": 1.1852569620257154e-14
+    },
+    {
+      "retained_canonical_pairs": 17,
+      "sampling_sites_per_slice": 136,
+      "largest_sampling_condition_number": 9.887031150169847,
+      "max_symplectic_defect": 3.576988667351132e-15,
+      "path_composition_defect": 3.081814906177658e-14
+    },
+    {
+      "retained_canonical_pairs": 33,
+      "sampling_sites_per_slice": 264,
+      "largest_sampling_condition_number": 19.892196715818155,
+      "max_symplectic_defect": 1.0772757474531206e-14,
+      "path_composition_defect": 1.3465345419693645e-13
+    },
+    {
+      "retained_canonical_pairs": 65,
+      "sampling_sites_per_slice": 520,
+      "largest_sampling_condition_number": 39.94590389454493,
+      "max_symplectic_defect": 4.84223466554306e-14,
+      "path_composition_defect": 3.57724787428865e-13
+    }
+  ],
+  "embedding_bracket": {
+    "embedded_normal_commutator_max_error": 2.0355050978082545e-11
+  },
+  "spacelike_field_brackets_at_finite_cutoff": {
+    "fixed_spacelike_separation": [
+      {
+        "nonzero_mode_cutoff": 4,
+        "spacelike_bracket": -0.0016434139405946818,
+        "analytic_fixed_separation_bound": 0.10138438574788011
+      },
+      {
+        "nonzero_mode_cutoff": 8,
+        "spacelike_bracket": -0.019374822401229952,
+        "analytic_fixed_separation_bound": 0.05632465874882228
+      },
+      {
+        "nonzero_mode_cutoff": 16,
+        "spacelike_bracket": 0.009051579704083788,
+        "analytic_fixed_separation_bound": 0.02981893698467062
+      },
+      {
+        "nonzero_mode_cutoff": 32,
+        "spacelike_bracket": 0.0072611679431937096,
+        "analytic_fixed_separation_bound": 0.015361270567860623
+      },
+      {
+        "nonzero_mode_cutoff": 64,
+        "spacelike_bracket": 0.002425899904255298,
+        "analytic_fixed_separation_bound": 0.007798798903683086
+      },
+      {
+        "nonzero_mode_cutoff": 128,
+        "spacelike_bracket": 0.0014403248211813935,
+        "analytic_fixed_separation_bound": 0.003929627354568996
+      },
+      {
+        "nonzero_mode_cutoff": 256,
+        "spacelike_bracket": 0.00045671470109213963,
+        "analytic_fixed_separation_bound": 0.0019724588666902745
+      }
+    ],
+    "near_light_front": [
+      {
+        "scaled_distance_outside_front": 0.5,
+        "analytic_limit": 0.17151951694316425,
+        "samples": [
+          {
+            "cutoff": 32,
+            "bracket": 0.18015886713394175
+          },
+          {
+            "cutoff": 128,
+            "bracket": 0.17390221835356445
+          },
+          {
+            "cutoff": 512,
+            "bracket": 0.17199542935474182
+          },
+          {
+            "cutoff": 2048,
+            "bracket": 0.17133984084480836
+          }
+        ]
+      },
+      {
+        "scaled_distance_outside_front": 1.0,
+        "analytic_limit": 0.09942620277550535,
+        "samples": [
+          {
+            "cutoff": 32,
+            "bracket": 0.10715621598515652
+          },
+          {
+            "cutoff": 128,
+            "bracket": 0.10135553188058852
+          },
+          {
+            "cutoff": 512,
+            "bracket": 0.09958641807507802
+          },
+          {
+            "cutoff": 2048,
+            "bracket": 0.09927880730870542
+          }
+        ]
+      },
+      {
+        "scaled_distance_outside_front": 2.0,
+        "analytic_limit": -0.005509410962023231,
+        "samples": [
+          {
+            "cutoff": 32,
+            "bracket": -0.004476275503927728
+          },
+          {
+            "cutoff": 128,
+            "bracket": -0.005656540067751667
+          },
+          {
+            "cutoff": 512,
+            "bracket": -0.006008046584686504
+          },
+          {
+            "cutoff": 2048,
+            "bracket": -0.005500882139114267
+          }
+        ]
+      },
+      {
+        "scaled_distance_outside_front": 5.0,
+        "analytic_limit": 0.003320780914479904,
+        "samples": [
+          {
+            "cutoff": 32,
+            "bracket": 0.002247782632879343
+          },
+          {
+            "cutoff": 128,
+            "bracket": 0.003202108112339591
+          },
+          {
+            "cutoff": 512,
+            "bracket": 0.0037411167750212235
+          },
+          {
+            "cutoff": 2048,
+            "bracket": 0.0033377409269796793
+          }
+        ]
+      }
+    ]
+  }
+}
