@@ -1,0 +1,97 @@
+{
+  "gaussian_markov": {
+    "separator_size": 12,
+    "remote_size": 27,
+    "runs": [
+      {
+        "coupling": 0.01,
+        "classical_conditional_cross_covariance": 6.727297563409699e-19,
+        "ground_state_measured_conditional_cross_covariance": 0.0001064973587045289,
+        "ground_state_quantum_conditional_mutual_information_nats": 0.00014210358280259544
+      },
+      {
+        "coupling": 0.04,
+        "classical_conditional_cross_covariance": 2.0341435826643242e-18,
+        "ground_state_measured_conditional_cross_covariance": 0.0010407691291071891,
+        "ground_state_quantum_conditional_mutual_information_nats": 0.0015430726450529689
+      },
+      {
+        "coupling": 0.09,
+        "classical_conditional_cross_covariance": 3.878959614448864e-18,
+        "ground_state_measured_conditional_cross_covariance": 0.0028514742804379156,
+        "ground_state_quantum_conditional_mutual_information_nats": 0.005016874303056584
+      },
+      {
+        "coupling": 0.21,
+        "classical_conditional_cross_covariance": 1.3211260394454924e-17,
+        "ground_state_measured_conditional_cross_covariance": 0.0058178094144621904,
+        "ground_state_quantum_conditional_mutual_information_nats": 0.013977169811589807
+      },
+      {
+        "coupling": 0.5,
+        "classical_conditional_cross_covariance": 3.122502256758253e-17,
+        "ground_state_measured_conditional_cross_covariance": 0.008575375413151192,
+        "ground_state_quantum_conditional_mutual_information_nats": 0.03230712393398116
+      }
+    ]
+  },
+  "stabilizer_moments": {
+    "ordered_plane_intersections_dimensions_0_1_2": [
+      1080,
+      480,
+      40
+    ],
+    "moments": [
+      {
+        "order": 1,
+        "frame_potential": "1/9",
+        "haar_potential": "1/9",
+        "excess": "0"
+      },
+      {
+        "order": 2,
+        "frame_potential": "1/45",
+        "haar_potential": "1/45",
+        "excess": "0"
+      },
+      {
+        "order": 3,
+        "frame_potential": "1/135",
+        "haar_potential": "1/165",
+        "excess": "2/1485"
+      },
+      {
+        "order": 4,
+        "frame_potential": "1/243",
+        "haar_potential": "1/495",
+        "excess": "28/13365"
+      }
+    ]
+  },
+  "causal_checkerboard": {
+    "continuum_bessel": 0.620085989561509,
+    "runs": [
+      {
+        "segments": 12,
+        "retarded_transfer": 0.5920618731799328,
+        "absolute_continuum_error": 0.028024116381576203
+      },
+      {
+        "segments": 24,
+        "retarded_transfer": 0.6060113146900874,
+        "absolute_continuum_error": 0.014074674871421555
+      },
+      {
+        "segments": 48,
+        "retarded_transfer": 0.6130328392255873,
+        "absolute_continuum_error": 0.007053150335921687
+      },
+      {
+        "segments": 96,
+        "retarded_transfer": 0.6165554420279695,
+        "absolute_continuum_error": 0.00353054753353943
+      }
+    ],
+    "dispersion": "cos(omega*h)=((1-alpha)/(1+alpha))*cos(k*h)"
+  }
+}

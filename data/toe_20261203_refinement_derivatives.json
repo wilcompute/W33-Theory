@@ -1,0 +1,676 @@
+{
+  "matter_source": {
+    "flat": [
+      {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weak_force_before": 1.9229626863835638e-16,
+        "linearized_residual_after": 3.1734009654497323e-10
+      },
+      {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "weak_force_before": 1.4752290795525882e-16,
+        "linearized_residual_after": 8.213876318832308e-11
+      },
+      {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "weak_force_before": 5.187026250472392e-16,
+        "linearized_residual_after": 1.7493066247279055e-10
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weak_force_before": 0.3364815623729218,
+        "linearized_residual_after": 3.5388600798441315e-10
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "weak_force_before": 0.06813751638051709,
+        "linearized_residual_after": 6.474339146229581e-11
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "weak_force_before": 0.0841203905932304,
+        "linearized_residual_after": 3.8380647398142345e-10
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weak_force_before": 0.4420261972543931,
+        "linearized_residual_after": 1.0160122437981135e-09
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "weak_force_before": 0.08951030494401496,
+        "linearized_residual_after": 1.2528861398253165e-10
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "weak_force_before": 0.11050654931359867,
+        "linearized_residual_after": 1.9901323026652076e-10
+      }
+    ],
+    "curved_weak_matter_source": [
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "curvature_parameter": 0.001,
+        "max_angle_change": 0.0037637405879352723,
+        "weak_force_before": 0.3378328398514327,
+        "weak_force_after_fixed_flat_counterterm": 0.0013623718628662776
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "curvature_parameter": 0.003,
+        "max_angle_change": 0.011334087451520019,
+        "weak_force_before": 0.34057108360138055,
+        "weak_force_after_fixed_flat_counterterm": 0.004123248800597521
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "curvature_parameter": 0.006,
+        "max_angle_change": 0.022798438394718897,
+        "weak_force_before": 0.3447701728807794,
+        "weak_force_after_fixed_flat_counterterm": 0.00835743456348576
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "curvature_parameter": 0.001,
+        "max_angle_change": 0.0037637405879352723,
+        "weak_force_before": 0.06848509966218774,
+        "weak_force_after_fixed_flat_counterterm": 0.00036317212407743586
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "curvature_parameter": 0.003,
+        "max_angle_change": 0.011334087451520019,
+        "weak_force_before": 0.06919189031664649,
+        "weak_force_after_fixed_flat_counterterm": 0.0011015140406654689
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "curvature_parameter": 0.006,
+        "max_angle_change": 0.022798438394718897,
+        "weak_force_before": 0.07028210432874547,
+        "weak_force_after_fixed_flat_counterterm": 0.002240006249086226
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "curvature_parameter": 0.001,
+        "max_angle_change": 0.0037637405879352723,
+        "weak_force_before": 0.08465020715202165,
+        "weak_force_after_fixed_flat_counterterm": 0.000565954869656975
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "curvature_parameter": 0.003,
+        "max_angle_change": 0.011334087451520019,
+        "weak_force_before": 0.08572956648452404,
+        "weak_force_after_fixed_flat_counterterm": 0.0017181877444477772
+      },
+      {
+        "center": [
+          0.02,
+          0.04,
+          -0.03,
+          0.05
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "curvature_parameter": 0.006,
+        "max_angle_change": 0.022798438394718897,
+        "weak_force_before": 0.08739961320357102,
+        "weak_force_after_fixed_flat_counterterm": 0.003499043556863286
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "curvature_parameter": 0.001,
+        "max_angle_change": 0.0037428531239064684,
+        "weak_force_before": 0.4438560032777788,
+        "weak_force_after_fixed_flat_counterterm": 0.0018362183899750056
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "curvature_parameter": 0.003,
+        "max_angle_change": 0.011270774990158624,
+        "weak_force_before": 0.4475645089514712,
+        "weak_force_after_fixed_flat_counterterm": 0.005557771102194411
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "curvature_parameter": 0.006,
+        "max_angle_change": 0.02266982610010817,
+        "weak_force_before": 0.45325292485877167,
+        "weak_force_after_fixed_flat_counterterm": 0.011266323318325932
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "curvature_parameter": 0.001,
+        "max_angle_change": 0.0037428531239064684,
+        "weak_force_before": 0.09002489855873749,
+        "weak_force_after_fixed_flat_counterterm": 0.0005233514335479828
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "curvature_parameter": 0.003,
+        "max_angle_change": 0.011270774990158624,
+        "weak_force_before": 0.09107130297773332,
+        "weak_force_after_fixed_flat_counterterm": 0.0015874681398371985
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          1,
+          0.25,
+          0.3,
+          -0.4,
+          0.8,
+          0
+        ],
+        "curvature_parameter": 0.006,
+        "max_angle_change": 0.02266982610010817,
+        "weak_force_before": 0.09268535054926885,
+        "weak_force_after_fixed_flat_counterterm": 0.00322858268555406
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "curvature_parameter": 0.001,
+        "max_angle_change": 0.0037428531239064684,
+        "weak_force_before": 0.11130793698358549,
+        "weak_force_after_fixed_flat_counterterm": 0.000824292476940496
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "curvature_parameter": 0.003,
+        "max_angle_change": 0.011270774990158624,
+        "weak_force_before": 0.1129413513502285,
+        "weak_force_after_fixed_flat_counterterm": 0.0025036596215579333
+      },
+      {
+        "center": [
+          -0.03,
+          0.05,
+          0.02,
+          -0.02
+        ],
+        "boundary_scalar": [
+          0,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "curvature_parameter": 0.006,
+        "max_angle_change": 0.02266982610010817,
+        "weak_force_before": 0.11547074415175475,
+        "weak_force_after_fixed_flat_counterterm": 0.005102331614177611
+      }
+    ]
+  },
+  "fcc_ward_measure": [
+    {
+      "auxiliaries": 4,
+      "max_ward_residual_on_grid": 0.030248159158345122,
+      "max_middle_log_normalization_error": 0.00013472353204359996,
+      "max_length_derivative_error_on_grid": 0.01635025529278834
+    },
+    {
+      "auxiliaries": 8,
+      "max_ward_residual_on_grid": 0.004170744696009734,
+      "max_middle_log_normalization_error": 1.865502302529878e-05,
+      "max_length_derivative_error_on_grid": 0.0021533390674275538
+    },
+    {
+      "auxiliaries": 16,
+      "max_ward_residual_on_grid": 0.0005474132725633078,
+      "max_middle_log_normalization_error": 2.449616263514942e-06,
+      "max_length_derivative_error_on_grid": 0.000272878708860988
+    },
+    {
+      "auxiliaries": 32,
+      "max_ward_residual_on_grid": 7.011752997391441e-05,
+      "max_middle_log_normalization_error": 3.1365936291069793e-07,
+      "max_length_derivative_error_on_grid": 3.422832402824594e-05
+    },
+    {
+      "auxiliaries": null,
+      "max_ward_residual_on_grid": 7.710795902861127e-15,
+      "max_middle_log_normalization_error": 0.0,
+      "max_length_derivative_error_on_grid": 0.0
+    }
+  ],
+  "nonlinear_cap": {
+    "single_constraint": [
+      {
+        "beta": -0.7,
+        "bare_shear_bracket": -0.5492183409379909,
+        "relational_shear_bracket": -0.49999999999999994
+      },
+      {
+        "beta": 0.0,
+        "bare_shear_bracket": -0.5492183409379909,
+        "relational_shear_bracket": -0.5000000000000001
+      },
+      {
+        "beta": 0.4,
+        "bare_shear_bracket": -0.5492183409379909,
+        "relational_shear_bracket": -0.5000000000000001
+      },
+      {
+        "beta": 0.9,
+        "bare_shear_bracket": -0.5492183409379909,
+        "relational_shear_bracket": -0.5000000000000001
+      }
+    ],
+    "example_two_cap_constraint_bracket": "-z2*(q + z2)/2"
+  },
+  "geometric_cycle": {
+    "moves": [
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "rational_heights": [
+      [
+        99993,
+        1208
+      ],
+      [
+        -1208,
+        99993
+      ],
+      [
+        -76432,
+        64484
+      ],
+      [
+        -68102,
+        -73227
+      ],
+      [
+        -45399,
+        -89101
+      ],
+      [
+        -21578,
+        -97644
+      ],
+      [
+        -15643,
+        -98769
+      ]
+    ],
+    "boundary_jump_ranks": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "nonaffine_boundary_energies": [
+      "1026025/586884",
+      "1026025/586884",
+      "5153077592509667674974041947025/4563237343322672535614448724836",
+      "48703047940165086805505552191649/33561515275939782353550982065516",
+      "9185972632653010098318827/5940621681887923848700128",
+      "15767/10080",
+      "15767/10080"
+    ],
+    "interior_pivots": [
+      "1",
+      "85519/5184",
+      "380269778610222711301204060403/24329292129282296553368811840",
+      "4218390557559047555750500511/255240923118858156217069332",
+      "20627158617666402252431/1158885186909699981732",
+      "3800611969119/147432418298",
+      "1"
+    ]
+  }
+}

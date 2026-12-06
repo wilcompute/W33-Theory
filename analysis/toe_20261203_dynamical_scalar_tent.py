@@ -24,7 +24,7 @@ def gravity_gradient(cells, flat, target):
     return labels,live,deficits@areas,float(max(abs(deficits)))
 
 
-def scalar_gradient(cells, edges, labels):
+def scalar_gradient(cells, edges, labels, boundary_values=(1,1,0,0,0,0)):
     count = max(max(c) for c in cells)+1
     all_cells = []
     stiffness = np.zeros((count,count))
@@ -39,7 +39,7 @@ def scalar_gradient(cells, edges, labels):
     boundary = [1,2,3,4,5,6]
     internal = sorted(set(range(count))-set(boundary))
     scalar = np.zeros(count)
-    scalar[boundary] = [1,1,0,0,0,0]
+    scalar[boundary] = boundary_values
     scalar[internal] = -np.linalg.solve(stiffness[np.ix_(internal,internal)],
                                        stiffness[np.ix_(internal,boundary)]@scalar[boundary])
     gradient = np.zeros(len(labels))

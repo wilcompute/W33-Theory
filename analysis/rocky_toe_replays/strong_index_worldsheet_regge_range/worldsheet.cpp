@@ -131,6 +131,7 @@ struct HT:Ice{
    return z;
  }
 };
+#ifndef WORLDSHEET_LIBRARY
 int main(int argc,char**argv){
  if(argc!=9){cerr<<"L warm draws stride blocks tail_scaled alpha seed\n";return 1;}
  int l=atoi(argv[1]),warm=atoi(argv[2]),draws=atoi(argv[3]),stride=atoi(argv[4]),blk=atoi(argv[5]);
@@ -146,4 +147,5 @@ int main(int argc,char**argv){
  cout<<setprecision(10)<<"L "<<l<<" seed "<<seed<<" q "<<q<<" T "<<T<<" centers "<<(getenv("WORLD_CENTERS")?7:1)<<" alpha "<<alpha<<" attempts "<<g.att<<" changed "<<double(g.acc)/g.att<<" center_changed "<<double(g.center)/g.att<<" initial_changed "<<double(g.changedStart)/g.att<<" both_ends_changed "<<double(g.span)/g.att<<" draws "<<draws<<" warm "<<warm<<" stride "<<stride<<" blocks "<<blk<<"\n";
  for(int j=0;j<blk;++j){cout<<"B "<<j;for(double s:z[j])cout<<" "<<s;cout<<"\n";}
 }
+#endif
 

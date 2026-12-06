@@ -1,0 +1,602 @@
+{
+  "continuum_constitutive": {
+    "directions": 140,
+    "matched_max_split_relative": 7.389896955612607e-16,
+    "detuned_min_split_relative": 0.004901056722109724,
+    "detuned_max_split_relative": 0.2106918939280531,
+    "electric_tensor": [
+      [
+        1.4,
+        0.22,
+        -0.12
+      ],
+      [
+        0.22,
+        2.1,
+        0.31
+      ],
+      [
+        -0.12,
+        0.31,
+        3.7
+      ]
+    ],
+    "magnetic_proportionality": 0.74,
+    "alpha_in_volume_preserving_optical_coordinates": 0.09250693164419883
+  },
+  "singer": [
+    {
+      "sites": 40,
+      "axes": [
+        1,
+        4,
+        13
+      ],
+      "cubic_cover_systole_squared": 10,
+      "shortest_relation": [
+        -1,
+        0,
+        -3
+      ],
+      "anisotropic_weighted_foster_residual": 0.0,
+      "fixed_speed_variants": [
+        {
+          "electric_energy_scale": 0.25,
+          "magnetic_energy_scale": 4.0,
+          "spectral_electric_scale": 0.24999999999999992,
+          "static_electric_scale": 0.24999999999999992,
+          "photon_gap": 1.5123108254564956,
+          "dimensionless_alpha": 0.019894367886486918
+        },
+        {
+          "electric_energy_scale": 1.0,
+          "magnetic_energy_scale": 1.0,
+          "spectral_electric_scale": 0.9999999999999997,
+          "static_electric_scale": 0.9999999999999997,
+          "photon_gap": 1.5123108254564956,
+          "dimensionless_alpha": 0.07957747154594767
+        },
+        {
+          "electric_energy_scale": 4.0,
+          "magnetic_energy_scale": 0.25,
+          "spectral_electric_scale": 3.9999999999999987,
+          "static_electric_scale": 3.9999999999999987,
+          "photon_gap": 1.5123108254564956,
+          "dimensionless_alpha": 0.3183098861837907
+        }
+      ]
+    },
+    {
+      "sites": 364,
+      "axes": [
+        1,
+        6,
+        237
+      ],
+      "cubic_cover_systole_squared": 19,
+      "shortest_relation": [
+        -1,
+        3,
+        3
+      ],
+      "anisotropic_weighted_foster_residual": -5.551115123125783e-17,
+      "fixed_speed_variants": [
+        {
+          "electric_energy_scale": 0.25,
+          "magnetic_energy_scale": 4.0,
+          "spectral_electric_scale": 0.25000000000000006,
+          "static_electric_scale": 0.2500000000000013,
+          "photon_gap": 0.42888203705730993,
+          "dimensionless_alpha": 0.019894367886486918
+        },
+        {
+          "electric_energy_scale": 1.0,
+          "magnetic_energy_scale": 1.0,
+          "spectral_electric_scale": 1.0000000000000002,
+          "static_electric_scale": 1.000000000000005,
+          "photon_gap": 0.42888203705730993,
+          "dimensionless_alpha": 0.07957747154594767
+        },
+        {
+          "electric_energy_scale": 4.0,
+          "magnetic_energy_scale": 0.25,
+          "spectral_electric_scale": 4.000000000000001,
+          "static_electric_scale": 4.00000000000002,
+          "photon_gap": 0.42888203705730993,
+          "dimensionless_alpha": 0.3183098861837907
+        }
+      ]
+    },
+    {
+      "sites": 3280,
+      "axes": [
+        1,
+        1096,
+        2647
+      ],
+      "cubic_cover_systole_squared": 73,
+      "shortest_relation": [
+        -8,
+        3,
+        0
+      ],
+      "anisotropic_weighted_foster_residual": -1.1102230246251565e-16,
+      "fixed_speed_variants": [
+        {
+          "electric_energy_scale": 0.25,
+          "magnetic_energy_scale": 4.0,
+          "spectral_electric_scale": 0.25000000000000006,
+          "static_electric_scale": 0.250000000000001,
+          "photon_gap": 0.30999679734784863,
+          "dimensionless_alpha": 0.019894367886486918
+        },
+        {
+          "electric_energy_scale": 1.0,
+          "magnetic_energy_scale": 1.0,
+          "spectral_electric_scale": 1.0000000000000002,
+          "static_electric_scale": 1.000000000000004,
+          "photon_gap": 0.30999679734784863,
+          "dimensionless_alpha": 0.07957747154594767
+        },
+        {
+          "electric_energy_scale": 4.0,
+          "magnetic_energy_scale": 0.25,
+          "spectral_electric_scale": 4.000000000000001,
+          "static_electric_scale": 4.000000000000016,
+          "photon_gap": 0.30999679734784863,
+          "dimensionless_alpha": 0.3183098861837907
+        }
+      ]
+    }
+  ],
+  "polarizable_vacuum": {
+    "static_coulomb_screening": 0.7029876977152899,
+    "expected_low_speed": 1.425354147711083,
+    "rows": [
+      {
+        "momentum": 0.0001,
+        "low_phase_speed": 1.4253541466359732,
+        "heavy_frequency": 2.3853720901745405,
+        "heavy_bare_electric_weight": 0.3542424306838857,
+        "heavy_displacement_weight": 9.13843296872779e-18,
+        "naive_charge_from_equal_time_bare_electric": 0.00014112631688321272
+      },
+      {
+        "momentum": 0.001,
+        "low_phase_speed": 1.4253540402000813,
+        "heavy_frequency": 2.3853722682981497,
+        "heavy_bare_electric_weight": 0.35424270757376597,
+        "heavy_displacement_weight": 9.138437382098597e-14,
+        "naive_charge_from_equal_time_bare_electric": 0.001409468258518414
+      },
+      {
+        "momentum": 0.01,
+        "low_phase_speed": 1.425343396351292,
+        "heavy_frequency": 2.3853900812278583,
+        "heavy_bare_electric_weight": 0.35427039760966894,
+        "heavy_displacement_weight": 9.138878721092731e-10,
+        "naive_charge_from_equal_time_bare_electric": 0.013916713005716385
+      },
+      {
+        "momentum": 0.03,
+        "low_phase_speed": 1.4252573665916903,
+        "heavy_frequency": 2.385534065423313,
+        "heavy_bare_electric_weight": 0.35449423161220883,
+        "heavy_displacement_weight": 7.405380640574421e-08,
+        "naive_charge_from_equal_time_bare_electric": 0.040593287083107554
+      },
+      {
+        "momentum": 0.1,
+        "low_phase_speed": 1.4242764148970146,
+        "heavy_frequency": 2.3871770707133733,
+        "heavy_bare_electric_weight": 0.357049887280167,
+        "heavy_displacement_weight": 9.18303095945717e-06,
+        "naive_charge_from_equal_time_bare_electric": 0.12286195114882094
+      },
+      {
+        "momentum": 0.3,
+        "low_phase_speed": 1.4154653573998224,
+        "heavy_frequency": 2.402036886473663,
+        "heavy_bare_electric_weight": 0.380276261174403,
+        "heavy_displacement_weight": 0.0007727895319337879,
+        "naive_charge_from_equal_time_bare_electric": 0.2855132649096269
+      },
+      {
+        "momentum": 1.0,
+        "low_phase_speed": 1.293783951906441,
+        "heavy_frequency": 2.627950358319074,
+        "heavy_bare_electric_weight": 0.7298153559845921,
+        "heavy_displacement_weight": 0.1278027073163396,
+        "naive_charge_from_equal_time_bare_electric": 0.4914454022838992
+      }
+    ]
+  },
+  "gradient_cosmology": [
+    {
+      "gradient_fraction": 0.05,
+      "redshift": 0.5,
+      "expansion_over_hubble": 1.0307764064044151,
+      "flat_gradient_distance": 0.4929209199128948,
+      "open_vacuum_distance": 0.49391957220587857,
+      "relative_distance_difference": 0.0020259888607694343,
+      "open_inferred_curvature": 0.049999999999999344
+    },
+    {
+      "gradient_fraction": 0.05,
+      "redshift": 1.0,
+      "expansion_over_hubble": 1.0723805294763609,
+      "flat_gradient_distance": 0.9688452655607765,
+      "open_vacuum_distance": 0.97644154791962,
+      "relative_distance_difference": 0.007840552695942193,
+      "open_inferred_curvature": 0.04999999999999983
+    },
+    {
+      "gradient_fraction": 0.05,
+      "redshift": 2.0,
+      "expansion_over_hubble": 1.1832159566199232,
+      "flat_gradient_distance": 1.8584505860624518,
+      "open_vacuum_distance": 1.9124042561895545,
+      "relative_distance_difference": 0.02903153332767139,
+      "open_inferred_curvature": 0.050000000000000024
+    },
+    {
+      "gradient_fraction": 0.2,
+      "redshift": 0.5,
+      "expansion_over_hubble": 1.118033988749895,
+      "flat_gradient_distance": 0.4739018617343483,
+      "open_vacuum_distance": 0.47745751406263137,
+      "relative_distance_difference": 0.007502929647227763,
+      "open_inferred_curvature": 0.20000000000000032
+    },
+    {
+      "gradient_fraction": 0.2,
+      "redshift": 1.0,
+      "expansion_over_hubble": 1.2649110640673518,
+      "flat_gradient_distance": 0.8947889017385144,
+      "open_vacuum_distance": 0.9188611699158103,
+      "relative_distance_difference": 0.026902734410904294,
+      "open_inferred_curvature": 0.20000000000000012
+    },
+    {
+      "gradient_fraction": 0.2,
+      "redshift": 2.0,
+      "expansion_over_hubble": 1.61245154965971,
+      "flat_gradient_distance": 1.5955494184603185,
+      "open_vacuum_distance": 1.734435562925363,
+      "relative_distance_difference": 0.08704596852855073,
+      "open_inferred_curvature": 0.19999999999999998
+    }
+  ],
+  "new_parallel_wilson_charge_response": [
+    {
+      "sites": 40,
+      "mass": 1,
+      "response": [
+        {
+          "momentum_index": 31,
+          "lambda": 2.2870840327929014,
+          "density_kernel": 0.013190851338764603,
+          "density_kernel_over_lambda": 0.005767541178911747,
+          "normalized_static_screening": 0.9994811905968117,
+          "finite_mode_inverse_alpha_from_static_and_pole": [
+            139.58989770969478,
+            139.6479992138134
+          ]
+        },
+        {
+          "momentum_index": 9,
+          "lambda": 2.2870840327929076,
+          "density_kernel": 0.013190851338764603,
+          "density_kernel_over_lambda": 0.005767541178911731,
+          "normalized_static_screening": 0.9994811905968117,
+          "finite_mode_inverse_alpha_from_static_and_pole": [
+            139.58989770969458,
+            139.6479992138132
+          ]
+        },
+        {
+          "momentum_index": 37,
+          "lambda": 2.860644259182883,
+          "density_kernel": 0.015242224976580062,
+          "density_kernel_over_lambda": 0.005328249022104505,
+          "normalized_static_screening": 0.9995206874387123
+        },
+        {
+          "momentum_index": 3,
+          "lambda": 2.8606442591828833,
+          "density_kernel": 0.01524222497658006,
+          "density_kernel_over_lambda": 0.005328249022104503,
+          "normalized_static_screening": 0.9995206874387123
+        }
+      ]
+    },
+    {
+      "sites": 40,
+      "mass": 0.2,
+      "response": [
+        {
+          "momentum_index": 31,
+          "lambda": 2.2870840327929014,
+          "density_kernel": 0.03259021538557572,
+          "density_kernel_over_lambda": 0.014249679906067016,
+          "normalized_static_screening": 0.998719171434191
+        },
+        {
+          "momentum_index": 9,
+          "lambda": 2.2870840327929076,
+          "density_kernel": 0.032590215385575716,
+          "density_kernel_over_lambda": 0.014249679906066974,
+          "normalized_static_screening": 0.998719171434191
+        },
+        {
+          "momentum_index": 37,
+          "lambda": 2.860644259182883,
+          "density_kernel": 0.03504289532913139,
+          "density_kernel_over_lambda": 0.012250001102598154,
+          "normalized_static_screening": 0.9988987140686149
+        },
+        {
+          "momentum_index": 3,
+          "lambda": 2.8606442591828833,
+          "density_kernel": 0.03504289532913139,
+          "density_kernel_over_lambda": 0.012250001102598152,
+          "normalized_static_screening": 0.9988987140686149
+        }
+      ]
+    },
+    {
+      "sites": 40,
+      "mass": 0.05,
+      "response": [
+        {
+          "momentum_index": 31,
+          "lambda": 2.2870840327929014,
+          "density_kernel": 0.04021937273963078,
+          "density_kernel_over_lambda": 0.01758543724802118,
+          "normalized_static_screening": 0.9984198115950413
+        },
+        {
+          "momentum_index": 9,
+          "lambda": 2.2870840327929076,
+          "density_kernel": 0.04021937273963079,
+          "density_kernel_over_lambda": 0.017585437248021137,
+          "normalized_static_screening": 0.9984198115950413
+        },
+        {
+          "momentum_index": 37,
+          "lambda": 2.860644259182883,
+          "density_kernel": 0.042338611315227946,
+          "density_kernel_over_lambda": 0.01480037623668788,
+          "normalized_static_screening": 0.9986697380926032
+        },
+        {
+          "momentum_index": 3,
+          "lambda": 2.8606442591828833,
+          "density_kernel": 0.042338611315227946,
+          "density_kernel_over_lambda": 0.014800376236687878,
+          "normalized_static_screening": 0.9986697380926032
+        }
+      ]
+    },
+    {
+      "sites": 364,
+      "mass": 1,
+      "response": [
+        {
+          "momentum_index": 361,
+          "lambda": 0.18393980171031693,
+          "density_kernel": 0.0014632881674188267,
+          "density_kernel_over_lambda": 0.00795525576200919,
+          "normalized_static_screening": 0.9992845392320249,
+          "finite_mode_inverse_alpha_from_static_and_pole": [
+            139.52923975073946,
+            139.61097095356772
+          ]
+        },
+        {
+          "momentum_index": 3,
+          "lambda": 0.18393980171042862,
+          "density_kernel": 0.0014632881674188267,
+          "density_kernel_over_lambda": 0.00795525576200436,
+          "normalized_static_screening": 0.9992845392320253,
+          "finite_mode_inverse_alpha_from_static_and_pole": [
+            139.52923975069703,
+            139.61097095352525
+          ]
+        },
+        {
+          "momentum_index": 358,
+          "lambda": 0.719271906278065,
+          "density_kernel": 0.0053150336407780325,
+          "density_kernel_over_lambda": 0.007389463698479669,
+          "normalized_static_screening": 0.9993353902669914
+        },
+        {
+          "momentum_index": 6,
+          "lambda": 0.71927190627814,
+          "density_kernel": 0.005315033640778032,
+          "density_kernel_over_lambda": 0.007389463698478898,
+          "normalized_static_screening": 0.9993353902669916
+        }
+      ]
+    },
+    {
+      "sites": 364,
+      "mass": 0.2,
+      "response": [
+        {
+          "momentum_index": 361,
+          "lambda": 0.18393980171031693,
+          "density_kernel": 0.009297885121466969,
+          "density_kernel_over_lambda": 0.050548522043695684,
+          "normalized_static_screening": 0.9954712360253715
+        },
+        {
+          "momentum_index": 3,
+          "lambda": 0.18393980171042862,
+          "density_kernel": 0.009297885121466969,
+          "density_kernel_over_lambda": 0.050548522043664994,
+          "normalized_static_screening": 0.9954712360253744
+        },
+        {
+          "momentum_index": 358,
+          "lambda": 0.719271906278065,
+          "density_kernel": 0.0210677496227683,
+          "density_kernel_over_lambda": 0.029290383009375687,
+          "normalized_static_screening": 0.9973707964632302
+        },
+        {
+          "momentum_index": 6,
+          "lambda": 0.71927190627814,
+          "density_kernel": 0.0210677496227683,
+          "density_kernel_over_lambda": 0.029290383009372638,
+          "normalized_static_screening": 0.9973707964632307
+        }
+      ]
+    },
+    {
+      "sites": 364,
+      "mass": 0.05,
+      "response": [
+        {
+          "momentum_index": 361,
+          "lambda": 0.18393980171031693,
+          "density_kernel": 0.018414577351318625,
+          "density_kernel_over_lambda": 0.10011197783239632,
+          "normalized_static_screening": 0.9910703785806273
+        },
+        {
+          "momentum_index": 3,
+          "lambda": 0.18393980171042862,
+          "density_kernel": 0.018414577351318625,
+          "density_kernel_over_lambda": 0.10011197783233554,
+          "normalized_static_screening": 0.9910703785806325
+        },
+        {
+          "momentum_index": 358,
+          "lambda": 0.719271906278065,
+          "density_kernel": 0.02952765678809858,
+          "density_kernel_over_lambda": 0.041052148054679355,
+          "normalized_static_screening": 0.9963189071841341
+        },
+        {
+          "momentum_index": 6,
+          "lambda": 0.71927190627814,
+          "density_kernel": 0.02952765678809858,
+          "density_kernel_over_lambda": 0.04105214805467508,
+          "normalized_static_screening": 0.9963189071841345
+        }
+      ]
+    },
+    {
+      "sites": 3280,
+      "mass": 1,
+      "response": [
+        {
+          "momentum_index": 3223,
+          "lambda": 0.09609801436590264,
+          "density_kernel": 0.0007356361367152707,
+          "density_kernel_over_lambda": 0.007655060737407787,
+          "normalized_static_screening": 0.9993115188664737,
+          "finite_mode_inverse_alpha_from_static_and_pole": [
+            139.72209196113607,
+            139.74064092244728
+          ]
+        },
+        {
+          "momentum_index": 57,
+          "lambda": 0.0960980143659156,
+          "density_kernel": 0.0007356361367152707,
+          "density_kernel_over_lambda": 0.007655060737406755,
+          "normalized_static_screening": 0.9993115188664737,
+          "finite_mode_inverse_alpha_from_static_and_pole": [
+            139.72209196112667,
+            139.74064092243788
+          ]
+        },
+        {
+          "momentum_index": 21,
+          "lambda": 0.12193900831608226,
+          "density_kernel": 0.0009305262693714496,
+          "density_kernel_over_lambda": 0.007631079522636437,
+          "normalized_static_screening": 0.9993136742095644
+        },
+        {
+          "momentum_index": 3259,
+          "lambda": 0.12193900831618078,
+          "density_kernel": 0.0009305262693714496,
+          "density_kernel_over_lambda": 0.007631079522630272,
+          "normalized_static_screening": 0.9993136742095649
+        }
+      ]
+    },
+    {
+      "sites": 3280,
+      "mass": 0.2,
+      "response": [
+        {
+          "momentum_index": 3223,
+          "lambda": 0.09609801436590264,
+          "density_kernel": 0.003145567525188971,
+          "density_kernel_over_lambda": 0.032732908644833324,
+          "normalized_static_screening": 0.9970626914207698
+        },
+        {
+          "momentum_index": 57,
+          "lambda": 0.0960980143659156,
+          "density_kernel": 0.003145567525188971,
+          "density_kernel_over_lambda": 0.032732908644828904,
+          "normalized_static_screening": 0.9970626914207702
+        },
+        {
+          "momentum_index": 21,
+          "lambda": 0.12193900831608226,
+          "density_kernel": 0.0038383743666564403,
+          "density_kernel_over_lambda": 0.03147782173778927,
+          "normalized_static_screening": 0.9971749992818104
+        },
+        {
+          "momentum_index": 3259,
+          "lambda": 0.12193900831618078,
+          "density_kernel": 0.0038383743666564403,
+          "density_kernel_over_lambda": 0.03147782173776383,
+          "normalized_static_screening": 0.9971749992818126
+        }
+      ]
+    },
+    {
+      "sites": 3280,
+      "mass": 0.05,
+      "response": [
+        {
+          "momentum_index": 3223,
+          "lambda": 0.09609801436590264,
+          "density_kernel": 0.005450559246813253,
+          "density_kernel_over_lambda": 0.05671874994273776,
+          "normalized_static_screening": 0.9949212379980343
+        },
+        {
+          "momentum_index": 57,
+          "lambda": 0.0960980143659156,
+          "density_kernel": 0.005450559246813252,
+          "density_kernel_over_lambda": 0.0567187499427301,
+          "normalized_static_screening": 0.994921237998035
+        },
+        {
+          "momentum_index": 21,
+          "lambda": 0.12193900831608226,
+          "density_kernel": 0.006189910236568662,
+          "density_kernel_over_lambda": 0.05076234686543936,
+          "normalized_static_screening": 0.9954521660672327
+        },
+        {
+          "momentum_index": 3259,
+          "lambda": 0.12193900831618078,
+          "density_kernel": 0.006189910236568662,
+          "density_kernel_over_lambda": 0.05076234686539834,
+          "normalized_static_screening": 0.9954521660672365
+        }
+      ]
+    }
+  ]
+}
