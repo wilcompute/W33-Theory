@@ -1,0 +1,143 @@
+{
+  "rows": [
+    {
+      "N": 40,
+      "lambdaMin": 2.2870840327929014,
+      "tests": [
+        {
+          "K": 0,
+          "transverseGap": 1.5123108254564936,
+          "longitudinalGap": 0,
+          "uniformModeGap": 0,
+          "transverseMax": 3.2704307859860218,
+          "longitudinalMax": 0
+        },
+        {
+          "K": 0.001,
+          "transverseGap": 1.5126414091888736,
+          "longitudinalGap": 0.05099959630188292,
+          "uniformModeGap": 0.03162277660168379,
+          "transverseMax": 3.2705836674705555,
+          "longitudinalMax": 0.09212492750687842
+        },
+        {
+          "K": 0.01,
+          "transverseGap": 1.515613417990518,
+          "longitudinalGap": 0.16127488406305027,
+          "uniformModeGap": 0.1,
+          "transverseMax": 3.271959279380651,
+          "longitudinalMax": 0.2913246001996331
+        },
+        {
+          "K": 0.1,
+          "transverseGap": 1.545019104345607,
+          "longitudinalGap": 0.5099959630188292,
+          "uniformModeGap": 0.31622776601683794,
+          "transverseMax": 3.285683722747086,
+          "longitudinalMax": 0.9212492750687842
+        },
+        {
+          "K": 1,
+          "transverseGap": 1.813031724155124,
+          "longitudinalGap": 1.6127488406305028,
+          "uniformModeGap": 1,
+          "transverseMax": 3.419900221632957,
+          "longitudinalMax": 2.9132460019963307
+        }
+      ]
+    },
+    {
+      "N": 364,
+      "lambdaMin": 0.18393980171031699,
+      "tests": [
+        {
+          "K": 0,
+          "transverseGap": 0.42888203705718075,
+          "longitudinalGap": 0,
+          "uniformModeGap": 0,
+          "transverseMax": 3.3772493552319416,
+          "longitudinalMax": 0
+        },
+        {
+          "K": 0.001,
+          "transverseGap": 0.4300462785681525,
+          "longitudinalGap": 0.033596991847444045,
+          "uniformModeGap": 0.03162277660168379,
+          "transverseMax": 3.37739740146382,
+          "longitudinalMax": 0.09478433016691205
+        },
+        {
+          "K": 0.01,
+          "transverseGap": 0.44038596902071825,
+          "longitudinalGap": 0.10624301676803148,
+          "uniformModeGap": 0.1,
+          "transverseMax": 3.378729525637494,
+          "longitudinalMax": 0.2997343698208498
+        },
+        {
+          "K": 0.1,
+          "transverseGap": 0.5328600207468346,
+          "longitudinalGap": 0.33596991847444047,
+          "uniformModeGap": 0.31622776601683794,
+          "transverseMax": 3.3920219939461718,
+          "longitudinalMax": 0.9478433016691207
+        },
+        {
+          "K": 1,
+          "transverseGap": 1.088089978682975,
+          "longitudinalGap": 1.0624301676803147,
+          "uniformModeGap": 1,
+          "transverseMax": 3.522188695600303,
+          "longitudinalMax": 2.997343698208498
+        }
+      ]
+    },
+    {
+      "N": 3280,
+      "lambdaMin": 0.09609801436590266,
+      "tests": [
+        {
+          "K": 0,
+          "transverseGap": 0.3099967973478156,
+          "longitudinalGap": 0,
+          "uniformModeGap": 0,
+          "transverseMax": 3.441104656099498,
+          "longitudinalMax": 0
+        },
+        {
+          "K": 0.001,
+          "transverseGap": 0.31160554289983783,
+          "longitudinalGap": 0.032669077275860305,
+          "uniformModeGap": 0.03162277660168379,
+          "transverseMax": 3.4412499552095377,
+          "longitudinalMax": 0.09637863289111727
+        },
+        {
+          "K": 0.01,
+          "transverseGap": 0.325726901507847,
+          "longitudinalGap": 0.1033086932477675,
+          "uniformModeGap": 0.1,
+          "transverseMax": 3.442557371232852,
+          "longitudinalMax": 0.30477599770914954
+        },
+        {
+          "K": 0.1,
+          "transverseGap": 0.44282955453075024,
+          "longitudinalGap": 0.32669077275860303,
+          "uniformModeGap": 0.31622776601683794,
+          "transverseMax": 3.4556043254732804,
+          "longitudinalMax": 0.9637863289111728
+        },
+        {
+          "K": 1,
+          "transverseGap": 1.0469469969229115,
+          "longitudinalGap": 1.0330869324776748,
+          "uniformModeGap": 1,
+          "transverseMax": 3.5834621881958855,
+          "longitudinalMax": 3.0477599770914954
+        }
+      ]
+    }
+  ],
+  "model": "Quadratic noncompact charged phase field, unitary gauge; gauge constraint eliminates charge, transverse and longitudinal normal modes. K is supplied phase stiffness, not fermionic matter."
+}

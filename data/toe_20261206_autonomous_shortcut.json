@@ -1,0 +1,331 @@
+{
+  "syndromeVertices": 8,
+  "physicalMasks": 16,
+  "runs": [
+    {
+      "theta": 0.1,
+      "init": 0,
+      "error": 1.1102230246251565e-16,
+      "trace": [
+        {
+          "name": "split",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "phase",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "route1",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "route2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "rotate",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute1",
+          "leakage": 0.49999999999999983,
+          "norm": 1
+        },
+        {
+          "name": "unphase",
+          "leakage": 0.49999999999999983,
+          "norm": 1
+        },
+        {
+          "name": "recombine",
+          "leakage": 1.1275702593849246e-16,
+          "norm": 0.9999999999999999
+        }
+      ],
+      "contactPulseArea": 7.953981633974482,
+      "phasePulseArea": 3.141592653589793
+    },
+    {
+      "theta": 0.1,
+      "init": 15,
+      "error": 1.1102230246251565e-16,
+      "trace": [
+        {
+          "name": "split",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "phase",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "route1",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "route2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "rotate",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute1",
+          "leakage": 0.49999999999999994,
+          "norm": 1
+        },
+        {
+          "name": "unphase",
+          "leakage": 0.49999999999999994,
+          "norm": 1
+        },
+        {
+          "name": "recombine",
+          "leakage": 1.1102230246251565e-16,
+          "norm": 0.9999999999999999
+        }
+      ],
+      "contactPulseArea": 7.953981633974482,
+      "phasePulseArea": 3.141592653589793
+    },
+    {
+      "theta": 0.7853981633974483,
+      "init": 0,
+      "error": 1.1102230246251565e-16,
+      "trace": [
+        {
+          "name": "split",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "phase",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "route1",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "route2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "rotate",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute1",
+          "leakage": 0.5,
+          "norm": 1
+        },
+        {
+          "name": "unphase",
+          "leakage": 0.5,
+          "norm": 1
+        },
+        {
+          "name": "recombine",
+          "leakage": 0,
+          "norm": 1
+        }
+      ],
+      "contactPulseArea": 8.63937979737193,
+      "phasePulseArea": 3.141592653589793
+    },
+    {
+      "theta": 0.7853981633974483,
+      "init": 15,
+      "error": 1.1102230246251565e-16,
+      "trace": [
+        {
+          "name": "split",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "phase",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "route1",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "route2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "rotate",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute1",
+          "leakage": 0.5,
+          "norm": 1
+        },
+        {
+          "name": "unphase",
+          "leakage": 0.5,
+          "norm": 1
+        },
+        {
+          "name": "recombine",
+          "leakage": 0,
+          "norm": 1
+        }
+      ],
+      "contactPulseArea": 8.63937979737193,
+      "phasePulseArea": 3.141592653589793
+    },
+    {
+      "theta": 1.5707963267948966,
+      "init": 0,
+      "error": 2.220446049250313e-16,
+      "trace": [
+        {
+          "name": "split",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "phase",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "route1",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "route2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "rotate",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute1",
+          "leakage": 0.5000000000000001,
+          "norm": 1
+        },
+        {
+          "name": "unphase",
+          "leakage": 0.5000000000000001,
+          "norm": 1
+        },
+        {
+          "name": "recombine",
+          "leakage": 0,
+          "norm": 1
+        }
+      ],
+      "contactPulseArea": 9.42477796076938,
+      "phasePulseArea": 3.141592653589793
+    },
+    {
+      "theta": 1.5707963267948966,
+      "init": 15,
+      "error": 2.220446049250313e-16,
+      "trace": [
+        {
+          "name": "split",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "phase",
+          "leakage": 0.4999999999999999,
+          "norm": 1
+        },
+        {
+          "name": "route1",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "route2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "rotate",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute2",
+          "leakage": 1,
+          "norm": 1
+        },
+        {
+          "name": "unroute1",
+          "leakage": 0.5000000000000001,
+          "norm": 1
+        },
+        {
+          "name": "unphase",
+          "leakage": 0.5000000000000001,
+          "norm": 1
+        },
+        {
+          "name": "recombine",
+          "leakage": -3.749399456654644e-33,
+          "norm": 1
+        }
+      ],
+      "contactPulseArea": 9.42477796076938,
+      "phasePulseArea": 3.141592653589793
+    }
+  ],
+  "remark": "All contact hops conditioned on specific pair of syndrome sectors; projectors commute with corresponding contact. Interaction-picture exact, assumes supplied selective controls and compensated stabilizer phases."
+}
