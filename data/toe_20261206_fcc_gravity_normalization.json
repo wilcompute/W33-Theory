@@ -1,0 +1,285 @@
+{
+  "calibrations_in_order": [
+    "Newton exchange",
+    "density-null",
+    "opposite null",
+    "tensor pole",
+    "lapse tidal response"
+  ],
+  "normalized_FCC_responses": [
+    {
+      "character_direction": [
+        1,
+        0,
+        0
+      ],
+      "controls": [
+        {
+          "scale": 0.24,
+          "multipliers_of_input_g": [
+            0.990441364755673,
+            0.9875193835630866,
+            1.0356387778455864,
+            0.9801391696607081,
+            0.9952092065268201
+          ],
+          "same_beam_normalized_exchange": -0.203459595953387,
+          "apparent_extra_trace_exchange": -0.022598706544956715,
+          "static_imaginary_max": 6.340169345540134e-14
+        },
+        {
+          "scale": 0.12,
+          "multipliers_of_input_g": [
+            0.9976025903221871,
+            0.9968627617612789,
+            1.0089121464866075,
+            0.9949927968090373,
+            0.9988005758519908
+          ],
+          "same_beam_normalized_exchange": -0.05098630582126516,
+          "apparent_extra_trace_exchange": -0.00565477808221021,
+          "static_imaginary_max": 6.421253123709766e-13
+        },
+        {
+          "scale": 0.06,
+          "multipliers_of_input_g": [
+            0.9994001619766081,
+            0.9992146163936491,
+            1.002228179544354,
+            0.9987455544379614,
+            0.9997000360005203
+          ],
+          "same_beam_normalized_exchange": -0.012754177879867133,
+          "apparent_extra_trace_exchange": -0.0014140087838729332,
+          "static_imaginary_max": 1.4495034171782548e-12
+        },
+        {
+          "scale": 0.03,
+          "multipliers_of_input_g": [
+            0.9998500101239048,
+            0.9998035868696517,
+            1.0005570536597863,
+            0.9996862262115938,
+            0.999925002249279
+          ],
+          "same_beam_normalized_exchange": -0.003189019778366337,
+          "apparent_extra_trace_exchange": -0.0003535217679407343,
+          "static_imaginary_max": 1.1153322055338617e-11
+        },
+        {
+          "scale": 0.015,
+          "multipliers_of_input_g": [
+            0.9999625006004075,
+            0.9999508925083022,
+            1.000139263970461,
+            0.9999215489001048,
+            0.9999812501082255
+          ],
+          "same_beam_normalized_exchange": -0.0007972846248242709,
+          "apparent_extra_trace_exchange": -8.838168502672827e-05,
+          "static_imaginary_max": 1.4177519865428968e-11
+        }
+      ],
+      "two_point_quadratic_extrapolation": [
+        0.9999999974259084,
+        0.9999999943878524,
+        1.0000000007406857,
+        0.999999989796275,
+        0.9999999993945409
+      ]
+    },
+    {
+      "character_direction": [
+        1,
+        0.4,
+        -0.2
+      ],
+      "controls": [
+        {
+          "scale": 0.24,
+          "multipliers_of_input_g": [
+            0.9874008891512244,
+            0.9874605672243112,
+            1.0599473187369293,
+            0.9773415185470451,
+            0.9936804763864018
+          ],
+          "same_beam_normalized_exchange": -0.28634807739518525,
+          "apparent_extra_trace_exchange": -0.03627321479285245,
+          "static_imaginary_max": 2.1109452015758294e-13
+        },
+        {
+          "scale": 0.12,
+          "multipliers_of_input_g": [
+            0.9968365675831719,
+            0.9968502276006712,
+            1.0150294783187088,
+            0.9942767198851331,
+            0.9984170308959172
+          ],
+          "same_beam_normalized_exchange": -0.07182001658830758,
+          "apparent_extra_trace_exchange": -0.009096455367768486,
+          "static_imaginary_max": 2.997733168825984e-13
+        },
+        {
+          "scale": 0.06,
+          "multipliers_of_input_g": [
+            0.9992082856695571,
+            0.999211620565526,
+            1.0037600360600902,
+            0.9985654768386542,
+            0.9996040644560491
+          ],
+          "same_beam_normalized_exchange": -0.017969593257356354,
+          "apparent_extra_trace_exchange": -0.0022758751952665635,
+          "static_imaginary_max": 2.996018505748313e-12
+        },
+        {
+          "scale": 0.03,
+          "multipliers_of_input_g": [
+            0.9998020178587996,
+            0.9998028465600836,
+            1.0009401756905414,
+            0.9996411363280329,
+            0.9999010040302888
+          ],
+          "same_beam_normalized_exchange": -0.004493310577992198,
+          "apparent_extra_trace_exchange": -0.0005690789158708798,
+          "static_imaginary_max": 1.0741195405696998e-11
+        },
+        {
+          "scale": 0.015,
+          "multipliers_of_input_g": [
+            0.9999505011617449,
+            0.999950707974036,
+            1.0002350543358793,
+            0.9999102709557739,
+            0.9999752502974227
+          ],
+          "same_beam_normalized_exchange": -0.001123384687472259,
+          "apparent_extra_trace_exchange": -0.0001422765870672249,
+          "static_imaginary_max": 3.5176525189045627e-11
+        }
+      ],
+      "two_point_quadratic_extrapolation": [
+        0.99999999559606,
+        0.9999999951120201,
+        1.0000000138843255,
+        0.9999999824983542,
+        0.999999999053134
+      ]
+    },
+    {
+      "character_direction": [
+        0.3,
+        -0.8,
+        1.2
+      ],
+      "controls": [
+        {
+          "scale": 0.24,
+          "multipliers_of_input_g": [
+            0.9873069448077638,
+            0.9702228848498118,
+            1.058061238903566,
+            0.9496849041261589,
+            0.993633204360222
+          ],
+          "same_beam_normalized_exchange": -0.42672391637664414,
+          "apparent_extra_trace_exchange": -0.03537714704790107,
+          "static_imaginary_max": 6.910676971742049e-13
+        },
+        {
+          "scale": 0.12,
+          "multipliers_of_input_g": [
+            0.9968126968374509,
+            0.9924228505651921,
+            1.0143457859584555,
+            0.9870864730767595,
+            0.9984050765283548
+          ],
+          "same_beam_normalized_exchange": -0.1072357239157081,
+          "apparent_extra_trace_exchange": -0.008766544560502298,
+          "static_imaginary_max": 2.5342852228851343e-13
+        },
+        {
+          "scale": 0.06,
+          "multipliers_of_input_g": [
+            0.9992022937562778,
+            0.9980972351672713,
+            1.003575352038655,
+            0.9967501053488539,
+            0.9996010673063302
+          ],
+          "same_beam_normalized_exchange": -0.02684375987173914,
+          "apparent_extra_trace_exchange": -0.002186529141188609,
+          "static_imaginary_max": 9.178473793930837e-12
+        },
+        {
+          "scale": 0.03,
+          "multipliers_of_input_g": [
+            0.9998005183411305,
+            0.9995237761295166,
+            1.000893136718434,
+            0.9991861770780004,
+            0.9999002541851824
+          ],
+          "same_beam_normalized_exchange": -0.006713120169696787,
+          "apparent_extra_trace_exchange": -0.000546309188651728,
+          "static_imaginary_max": 2.44864589552259e-11
+        },
+        {
+          "scale": 0.015,
+          "multipliers_of_input_g": [
+            0.9999501262253856,
+            0.9998809107683833,
+            1.000223240246897,
+            0.9997964528895887,
+            0.9999750628405969
+          ],
+          "same_beam_normalized_exchange": -0.0016784162424496225,
+          "apparent_extra_trace_exchange": -0.00013655701075565574,
+          "static_imaginary_max": 2.5061880011374906e-10
+        }
+      ],
+      "two_point_quadratic_extrapolation": [
+        0.9999999955201373,
+        0.9999999556480055,
+        0.9999999414230513,
+        0.9999998781601181,
+        0.9999999990590683
+      ]
+    }
+  ],
+  "positive_scalar_discriminator": {
+    "predicted_optical_to_Newton_coupling_ratio_GR": 1.0,
+    "ratio_Fierz_Pauli_after_matching_Newton": 0.7499999999999999,
+    "trace_residual_example": [
+      [
+        0.5299999999999999,
+        -0.10999999999999997,
+        0.33499999999999996
+      ],
+      [
+        -0.10999999999999997,
+        0.33999999999999997,
+        -0.08499999999999999
+      ],
+      [
+        0.33499999999999996,
+        -0.08499999999999999,
+        0.21250000000000002
+      ]
+    ],
+    "trace_residual_eigenvalues": [
+      9.71445146547012e-17,
+      0.2974743603228575,
+      0.7850256396771422
+    ],
+    "smallest_Loewner_increment_eigenvalues": [
+      -1.9293492287646833e-17,
+      -2.880237609095123e-17,
+      3.2228255748141004e-17
+    ]
+  }
+}
