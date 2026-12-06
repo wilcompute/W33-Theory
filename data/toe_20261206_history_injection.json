@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "theta": 0.1,
+      "branches": [
+        {
+          "m": 0,
+          "probability": 0.5,
+          "correctionAngle": 0,
+          "residual": 0
+        },
+        {
+          "m": 1,
+          "probability": 0.5,
+          "correctionAngle": 0.2,
+          "residual": 1.3877787807814457e-17
+        }
+      ]
+    },
+    {
+      "theta": 0.39269908169872414,
+      "branches": [
+        {
+          "m": 0,
+          "probability": 0.5,
+          "correctionAngle": 0,
+          "residual": 5.551115123125783e-17
+        },
+        {
+          "m": 1,
+          "probability": 0.5,
+          "correctionAngle": 0.7853981633974483,
+          "residual": 1.6653345369377348e-16
+        }
+      ]
+    },
+    {
+      "theta": 0.7853981633974483,
+      "branches": [
+        {
+          "m": 0,
+          "probability": 0.5,
+          "correctionAngle": 0,
+          "residual": 0
+        },
+        {
+          "m": 1,
+          "probability": 0.5,
+          "correctionAngle": 1.5707963267948966,
+          "residual": 1.5700924586837752e-16
+        }
+      ]
+    }
+  ],
+  "logicalAncilla": "Target logical qubit in exp(-i theta Z)|+>, all other 51 in |+>. Transversal CNOT followed by destructive CSS logical Z readout. For theta=pi/4, correction is a Pauli Z up to phase; arbitrary theta requires extra resource/recursive correction.",
+  "distance": "Two-block unitary stage exactly d=8; measurement and ancilla preparation have separate requirements."
+}

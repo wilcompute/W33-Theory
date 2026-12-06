@@ -1,0 +1,8 @@
+function holonomy(){
+ const I=[[1,0],[0,1]],X=[[0,1],[1,0]],Z=[[1,0],[0,-1]],rows=[];
+ function eig(A){A=A.map(r=>r.slice());let n=A.length;for(let k=0;k<100*n*n;k++){let p=0,q=1,b=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.abs(A[i][j])>b){p=i;q=j;b=Math.abs(A[i][j])}if(b<1e-13)break;let t=.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(t),s=Math.sin(t),a=A[p][p],d=A[q][q],e=A[p][q];for(let i=0;i<n;i++)if(i!==p&&i!==q){let x=A[i][p],y=A[i][q];A[i][p]=A[p][i]=c*x-s*y;A[i][q]=A[q][i]=s*x+c*y}A[p][p]=c*c*a+s*s*d-2*c*s*e;A[q][q]=s*s*a+c*c*d+2*c*s*e;A[p][q]=A[q][p]=0}return A.map((r,i)=>r[i]).sort((a,b)=>a-b)}
+ for(let [label,U,V] of [["trivial",I,I],["commuting",X,X],["incompatible",X,Z]]){let L=Array.from({length:10},()=>Array(10).fill(0));for(let [a,b,W] of [[0,1,I],[1,2,I],[2,0,U],[0,3,I],[3,4,I],[4,0,V]])for(let i=0;i<2;i++){L[2*a+i][2*a+i]++;L[2*b+i][2*b+i]++;for(let j=0;j<2;j++){L[2*b+i][2*a+j]-=W[i][j];L[2*a+j][2*b+i]-=W[i][j]}}let e=eig(L),residual=label==="incompatible"?Math.abs(((2-e[0])**3+2*(2-e[0])**2-5*(2-e[0])-2)**2-8):0;rows.push({label,spectrum:e,ground:e[0],zeroModes:e.filter(x=>Math.abs(x)<1e-10).length,residual})}
+ let fisher=[];for(let m of [0,1,2,4,8,12,16,24]){let N=3**m,output=4*(1.5**(2*m));fisher.push({m,N,input:4*N,output,fraction:output/(4*N)})}
+ return {rows,fisher,note:"Connection Laplacian for two triangular history loops sharing a root. X and Z holonomies have no common +1 eigenvector. Fisher information uses independent Bernoulli erasures and only final binary success/failure observation."};
+}
+console.log(JSON.stringify(holonomy(),null,2));

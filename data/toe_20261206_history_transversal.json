@@ -1,0 +1,33 @@
+{
+  "n": 130,
+  "logicalQubitsPerBlock": 52,
+  "quadricWitness": 0,
+  "partner": 3,
+  "endpoint": [
+    {
+      "name": "X control",
+      "pass": true
+    },
+    {
+      "name": "Z target",
+      "pass": true
+    },
+    {
+      "name": "Z control",
+      "pass": true
+    },
+    {
+      "name": "X target",
+      "pass": true
+    }
+  ],
+  "unitaryResidual": 4.440892098500626e-16,
+  "minimumMovingDistance": 8,
+  "columns": 130,
+  "physicalQubits": 260,
+  "parallelPairGates": 130,
+  "idealGateTimeInInverseCoupling": 3.141592653589793,
+  "correctableArbitraryPhysicalWeight": 3,
+  "correctableFlaggedColumnErasures": 7,
+  "note": "Distance proof conditional on prior [[130,52,8]] code certificate. P(t)=U(t)P0U(t)^dagger, all errors on fewer than eight columns compress to scalar. Upper bound from unchanged weight-eight X target or Z control. Endpoint transversal CNOT acts on all 52 matched logical pairs simultaneously."
+}
