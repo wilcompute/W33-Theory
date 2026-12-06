@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "L": 4,
+      "sites": 160,
+      "links": 600,
+      "plaquettes": 840,
+      "distinctSingleLinkFluxSyndromes": 1200,
+      "wallResidualBound": 0.05423261445466404,
+      "electricLeakageQuadraticCoefficient": 133.33333333333334,
+      "electricLeakageAmplitudeSlope": 11.547005383792516
+    },
+    {
+      "L": 8,
+      "sites": 320,
+      "links": 1240,
+      "plaquettes": 1800,
+      "distinctSingleLinkFluxSyndromes": 2480,
+      "wallResidualBound": 0.0033829375433966137,
+      "electricLeakageQuadraticCoefficient": 275.55555555555554,
+      "electricLeakageAmplitudeSlope": 16.59986613065164
+    },
+    {
+      "L": 16,
+      "sites": 640,
+      "links": 2520,
+      "plaquettes": 3720,
+      "distinctSingleLinkFluxSyndromes": 5040,
+      "wallResidualBound": 0.000013214498960651509,
+      "electricLeakageQuadraticCoefficient": 560,
+      "electricLeakageAmplitudeSlope": 23.664319132398465
+    },
+    {
+      "L": 32,
+      "sites": 1280,
+      "links": 5080,
+      "plaquettes": 7560,
+      "distinctSingleLinkFluxSyndromes": 10160,
+      "wallResidualBound": 2.0163725218373318e-10,
+      "electricLeakageQuadraticCoefficient": 1128.888888888889,
+      "electricLeakageAmplitudeSlope": 33.59894178227774
+    }
+  ],
+  "derivation": "P H_E P=(2/3)E P; P H_E (1-P) H_E P=(2/9)E P for Z3 centered electric squared on all links, since each nonidentity single link angle shift has a distinct nonzero magnetic syndrome."
+}

@@ -1,0 +1,69 @@
+{
+  "faultPatternsPerColumn": 1912,
+  "uniquePatterns": 1056,
+  "weightTwoErrors": 2304,
+  "weightTwoFailure": 336,
+  "weightTwoHistogram": {
+    "0": 1968,
+    "1": 42,
+    "2": 42,
+    "3": 42,
+    "4": 42,
+    "5": 42,
+    "6": 42,
+    "7": 42,
+    "8": 42
+  },
+  "distinctColumnPairs": 131606784,
+  "perBlock": [
+    {
+      "block": 0,
+      "fail": 3327156,
+      "rate": 0.025281037184222966
+    },
+    {
+      "block": 1,
+      "fail": 1857492,
+      "rate": 0.014113953274627545
+    },
+    {
+      "block": 2,
+      "fail": 3327156,
+      "rate": 0.025281037184222966
+    },
+    {
+      "block": 3,
+      "fail": 5286708,
+      "rate": 0.04017048239701686
+    },
+    {
+      "block": 4,
+      "fail": 19230204,
+      "rate": 0.14611863777478218
+    },
+    {
+      "block": 5,
+      "fail": 19561584,
+      "rate": 0.1486365930801865
+    },
+    {
+      "block": 6,
+      "fail": 21763812,
+      "rate": 0.16536998579039816
+    },
+    {
+      "block": 7,
+      "fail": 24088512,
+      "rate": 0.18303396882640943
+    }
+  ],
+  "unionBound": 0.7480056955118666,
+  "lowerBound": 0.18303396882640943,
+  "sample": {
+    "samples": 100000,
+    "logicalFail": 42197,
+    "gaussFail": 41142,
+    "undetectedLogical": 1055,
+    "phaseOnly": 627
+  }
+}

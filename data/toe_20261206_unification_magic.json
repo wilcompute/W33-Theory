@@ -1,0 +1,291 @@
+{
+  "corrections": [
+    {
+      "m": 0,
+      "globalPhaseExponent": 0,
+      "Zpower": 0,
+      "Ppower": 0
+    },
+    {
+      "m": 1,
+      "globalPhaseExponent": 8,
+      "Zpower": 2,
+      "Ppower": 2
+    },
+    {
+      "m": 2,
+      "globalPhaseExponent": 1,
+      "Zpower": 2,
+      "Ppower": 1
+    }
+  ],
+  "resourceFaultCases": 27,
+  "noise": [
+    {
+      "a": 0,
+      "z": 0,
+      "m": 0,
+      "residualZ": 0,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 0,
+      "m": 1,
+      "residualZ": 0,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 0,
+      "m": 2,
+      "residualZ": 0,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 1,
+      "m": 0,
+      "residualZ": 1,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 1,
+      "m": 1,
+      "residualZ": 1,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 1,
+      "m": 2,
+      "residualZ": 1,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 2,
+      "m": 0,
+      "residualZ": 2,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 2,
+      "m": 1,
+      "residualZ": 2,
+      "residualP": 0
+    },
+    {
+      "a": 0,
+      "z": 2,
+      "m": 2,
+      "residualZ": 2,
+      "residualP": 0
+    },
+    {
+      "a": 1,
+      "z": 0,
+      "m": 0,
+      "residualZ": 1,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 0,
+      "m": 1,
+      "residualZ": 2,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 0,
+      "m": 2,
+      "residualZ": 0,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 1,
+      "m": 0,
+      "residualZ": 2,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 1,
+      "m": 1,
+      "residualZ": 0,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 1,
+      "m": 2,
+      "residualZ": 1,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 2,
+      "m": 0,
+      "residualZ": 0,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 2,
+      "m": 1,
+      "residualZ": 1,
+      "residualP": 2
+    },
+    {
+      "a": 1,
+      "z": 2,
+      "m": 2,
+      "residualZ": 2,
+      "residualP": 2
+    },
+    {
+      "a": 2,
+      "z": 0,
+      "m": 0,
+      "residualZ": 1,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 0,
+      "m": 1,
+      "residualZ": 0,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 0,
+      "m": 2,
+      "residualZ": 2,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 1,
+      "m": 0,
+      "residualZ": 2,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 1,
+      "m": 1,
+      "residualZ": 1,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 1,
+      "m": 2,
+      "residualZ": 0,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 2,
+      "m": 0,
+      "residualZ": 0,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 2,
+      "m": 1,
+      "residualZ": 2,
+      "residualP": 1
+    },
+    {
+      "a": 2,
+      "z": 2,
+      "m": 2,
+      "residualZ": 1,
+      "residualP": 1
+    }
+  ],
+  "kernel": [
+    [
+      0.8440296287459854,
+      0
+    ],
+    [
+      -0.2931284138572723,
+      8.326672684688674e-17
+    ],
+    [
+      0.4490987851112871,
+      -1.1102230246251565e-16
+    ]
+  ],
+  "nonCliffordGaugeRows": [
+    {
+      "t": 1,
+      "returnProbability": 0.17617446790079536,
+      "electric": 1.831384337079197
+    },
+    {
+      "t": 2,
+      "returnProbability": 0.015440705381678186,
+      "electric": 3.347595060550213
+    },
+    {
+      "t": 3,
+      "returnProbability": 1.2175349638539949e-31,
+      "electric": 4.000000000000018
+    },
+    {
+      "t": 4,
+      "returnProbability": 0.06764408597678633,
+      "electric": 2.8210206023706217
+    },
+    {
+      "t": 5,
+      "returnProbability": 0.06764408597678641,
+      "electric": 2.821020602370627
+    },
+    {
+      "t": 6,
+      "returnProbability": 4.7383028856766796e-31,
+      "electric": 4.0000000000000355
+    },
+    {
+      "t": 7,
+      "returnProbability": 0.015440705381678159,
+      "electric": 3.347595060550238
+    },
+    {
+      "t": 8,
+      "returnProbability": 0.1761744679007986,
+      "electric": 1.8313843370792098
+    },
+    {
+      "t": 9,
+      "returnProbability": 1.0000000000000133,
+      "electric": 2.0616308861230392e-29
+    },
+    {
+      "t": 10,
+      "returnProbability": 0.17617446790079633,
+      "electric": 1.8313843370792244
+    },
+    {
+      "t": 11,
+      "returnProbability": 0.015440705381678507,
+      "electric": 3.34759506055026
+    },
+    {
+      "t": 12,
+      "returnProbability": 2.5397016210821643e-30,
+      "electric": 4.000000000000069
+    }
+  ],
+  "normError": 1.7319479184152442e-14
+}

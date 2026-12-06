@@ -1,0 +1,97 @@
+{
+  "physicalDimension": 48,
+  "hoppingTests": 192,
+  "negativeFermionSigns": 72,
+  "rows": [
+    {
+      "g": 0,
+      "normErr": 9.992007221626409e-15,
+      "out": [
+        {
+          "t": 1,
+          "electric": 0.27795845676963116,
+          "doubleOccupancy": 0.011064877154840712,
+          "returnProbability": 0.7810257571157437
+        },
+        {
+          "t": 5,
+          "electric": 2.4446491211407686,
+          "doubleOccupancy": 0.23782432053475375,
+          "returnProbability": 0.00005421386136167325
+        },
+        {
+          "t": 10,
+          "electric": 2.6430720312189617,
+          "doubleOccupancy": 0.1850561423056905,
+          "returnProbability": 0.0386272175160803
+        },
+        {
+          "t": 20,
+          "electric": 2.2616299699949547,
+          "doubleOccupancy": 0.08370075220671229,
+          "returnProbability": 0.000442568660673843
+        }
+      ]
+    },
+    {
+      "g": 1,
+      "normErr": 1.1546319456101628e-14,
+      "out": [
+        {
+          "t": 1,
+          "electric": 0.27795845676963116,
+          "doubleOccupancy": 0.011064877154840714,
+          "returnProbability": 0.7810257571157437
+        },
+        {
+          "t": 5,
+          "electric": 2.2854516682453743,
+          "doubleOccupancy": 0.20955769021914716,
+          "returnProbability": 0.00018384858844414876
+        },
+        {
+          "t": 10,
+          "electric": 2.409048379763321,
+          "doubleOccupancy": 0.20127017891928944,
+          "returnProbability": 0.05974488516788974
+        },
+        {
+          "t": 20,
+          "electric": 1.5188636443326298,
+          "doubleOccupancy": 0.20873471434858934,
+          "returnProbability": 0.21173120269755433
+        }
+      ]
+    },
+    {
+      "g": 4,
+      "normErr": 1.3100631690576847e-14,
+      "out": [
+        {
+          "t": 1,
+          "electric": 0.27795845676963116,
+          "doubleOccupancy": 0.01106487715484071,
+          "returnProbability": 0.7810257571157437
+        },
+        {
+          "t": 5,
+          "electric": 1.4817695407613307,
+          "doubleOccupancy": 0.1097249762117592,
+          "returnProbability": 0.07022030290611453
+        },
+        {
+          "t": 10,
+          "electric": 1.1374090485594668,
+          "doubleOccupancy": 0.06017923747710319,
+          "returnProbability": 0.24339891374516132
+        },
+        {
+          "t": 20,
+          "electric": 0.8402167851006124,
+          "doubleOccupancy": 0.06583557059867154,
+          "returnProbability": 0.13831710888069867
+        }
+      ]
+    }
+  ]
+}
