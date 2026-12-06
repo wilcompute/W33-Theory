@@ -1,0 +1,278 @@
+{
+  "hist": {
+    "0": {
+      "correctable": 1,
+      "uncorrectable": 0
+    },
+    "1": {
+      "correctable": 9,
+      "uncorrectable": 0
+    },
+    "2": {
+      "correctable": 36,
+      "uncorrectable": 0
+    },
+    "3": {
+      "correctable": 84,
+      "uncorrectable": 0
+    },
+    "4": {
+      "correctable": 99,
+      "uncorrectable": 27
+    },
+    "5": {
+      "correctable": 27,
+      "uncorrectable": 99
+    },
+    "6": {
+      "correctable": 0,
+      "uncorrectable": 84
+    },
+    "7": {
+      "correctable": 0,
+      "uncorrectable": 36
+    },
+    "8": {
+      "correctable": 0,
+      "uncorrectable": 9
+    },
+    "9": {
+      "correctable": 0,
+      "uncorrectable": 1
+    }
+  },
+  "failExamples": [
+    [
+      0,
+      1,
+      3,
+      4
+    ],
+    [
+      0,
+      2,
+      3,
+      4
+    ],
+    [
+      1,
+      2,
+      3,
+      4
+    ]
+  ],
+  "KLmatrixTests": 4608,
+  "logicalChecks": 243,
+  "rates": [
+    {
+      "p": 0.01,
+      "levels": [
+        {
+          "l": 1,
+          "physical": 3,
+          "failure": 0.000298,
+          "distance": 2
+        },
+        {
+          "l": 2,
+          "physical": 9,
+          "failure": 2.6635907281599997e-7,
+          "distance": 4
+        },
+        {
+          "l": 3,
+          "physical": 27,
+          "failure": 2.1284142921936033e-13,
+          "distance": 8
+        },
+        {
+          "l": 4,
+          "physical": 81,
+          "failure": 1.3590442197640064e-25,
+          "distance": 16
+        },
+        {
+          "l": 5,
+          "physical": 243,
+          "failure": 5.541003573821871e-50,
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "p": 0.1,
+      "levels": [
+        {
+          "l": 1,
+          "physical": 3,
+          "failure": 0.028000000000000004,
+          "distance": 2
+        },
+        {
+          "l": 2,
+          "physical": 9,
+          "failure": 0.002308096000000001,
+          "distance": 4
+        },
+        {
+          "l": 3,
+          "physical": 27,
+          "failure": 0.000015957329563022722,
+          "distance": 8
+        },
+        {
+          "l": 4,
+          "physical": 81,
+          "failure": 7.639009737159099e-10,
+          "distance": 16
+        },
+        {
+          "l": 5,
+          "physical": 243,
+          "failure": 1.750634092040805e-18,
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "p": 0.2,
+      "levels": [
+        {
+          "l": 1,
+          "physical": 3,
+          "failure": 0.10400000000000002,
+          "distance": 2
+        },
+        {
+          "l": 2,
+          "physical": 9,
+          "failure": 0.03019827200000001,
+          "distance": 4
+        },
+        {
+          "l": 3,
+          "physical": 27,
+          "failure": 0.0026807291348476233,
+          "distance": 8
+        },
+        {
+          "l": 4,
+          "physical": 81,
+          "failure": 0.000021520396989084378,
+          "distance": 16
+        },
+        {
+          "l": 5,
+          "physical": 243,
+          "failure": 1.3893625263286409e-9,
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "p": 0.4,
+      "levels": [
+        {
+          "l": 1,
+          "physical": 3,
+          "failure": 0.3520000000000001,
+          "distance": 2
+        },
+        {
+          "l": 2,
+          "physical": 9,
+          "failure": 0.2844835840000001,
+          "distance": 4
+        },
+        {
+          "l": 3,
+          "physical": 27,
+          "failure": 0.19674569827731714,
+          "distance": 8
+        },
+        {
+          "l": 4,
+          "physical": 81,
+          "failure": 0.10089500213892119,
+          "distance": 16
+        },
+        {
+          "l": 5,
+          "physical": 243,
+          "failure": 0.028485222190361224,
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "p": 0.49,
+      "levels": [
+        {
+          "l": 1,
+          "physical": 3,
+          "failure": 0.48500199999999993,
+          "distance": 2
+        },
+        {
+          "l": 2,
+          "physical": 9,
+          "failure": 0.4775097473003599,
+          "distance": 4
+        },
+        {
+          "l": 3,
+          "physical": 27,
+          "failure": 0.4662873726059395,
+          "distance": 8
+        },
+        {
+          "l": 4,
+          "physical": 81,
+          "failure": 0.4495076904919852,
+          "distance": 16
+        },
+        {
+          "l": 5,
+          "physical": 243,
+          "failure": 0.4245189933298343,
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "p": 0.51,
+      "levels": [
+        {
+          "l": 1,
+          "physical": 3,
+          "failure": 0.5149980000000001,
+          "distance": 2
+        },
+        {
+          "l": 2,
+          "physical": 9,
+          "failure": 0.5224902526996401,
+          "distance": 4
+        },
+        {
+          "l": 3,
+          "physical": 27,
+          "failure": 0.5337126273940604,
+          "distance": 8
+        },
+        {
+          "l": 4,
+          "physical": 81,
+          "failure": 0.5504923095080146,
+          "distance": 16
+        },
+        {
+          "l": 5,
+          "physical": 243,
+          "failure": 0.5754810066701656,
+          "distance": 32
+        }
+      ]
+    }
+  ]
+}
