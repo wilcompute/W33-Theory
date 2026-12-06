@@ -1,0 +1,28 @@
+{
+  "samples": 30000,
+  "patterns": 1912,
+  "unique": 1056,
+  "results": {
+    "baselineFull": 17268,
+    "baselinePhysical": 17268,
+    "jointFull": 29954,
+    "jointGaussFull": 29984,
+    "jointGaussPhysical": 29984,
+    "ambiguousFull": 67,
+    "ambiguousPhysical": 22,
+    "knownColumnFull": 30000,
+    "avgCandidates": 32270
+  },
+  "rates": {
+    "baselineFull": 0.5756,
+    "baselinePhysical": 0.5756,
+    "jointFull": 0.9984666666666666,
+    "jointGaussFull": 0.9994666666666666,
+    "jointGaussPhysical": 0.9994666666666666,
+    "ambiguousFull": 0.0022333333333333333,
+    "ambiguousPhysical": 0.0007333333333333333,
+    "knownColumnFull": 1,
+    "avgCandidates": 1.0756666666666668
+  },
+  "assumption": "Uniform distinct-column two-fault ensemble; exact posterior per sampled syndrome; ideal syndrome and optional Gauss measurement, known code circuit; no real hardware threshold."
+}
