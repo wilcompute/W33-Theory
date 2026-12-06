@@ -1,0 +1,71 @@
+{
+  "monitorSchedule": {
+    "support": 40,
+    "terminalSupports": [
+      40,
+      40,
+      40
+    ],
+    "locations": 1628,
+    "monTrials": 13826,
+    "monRej": 7175,
+    "monAcc": 6651,
+    "monMaxData": 1,
+    "monMaxParity": 1,
+    "noFeedWitness": 160,
+    "classCount": {
+      "resourceError": {
+        "checked": 72,
+        "rejected": 0
+      },
+      "C": {
+        "checked": 12135,
+        "rejected": 6200
+      },
+      "X": {
+        "checked": 224,
+        "rejected": 0
+      },
+      "R": {
+        "checked": 1185,
+        "rejected": 780
+      },
+      "H": {
+        "checked": 15,
+        "rejected": 0
+      },
+      "B": {
+        "checked": 195,
+        "rejected": 195
+      }
+    }
+  },
+  "blockSize": 8,
+  "resourceRails": 24,
+  "checkedStabilizers": 24,
+  "offlineLocations": 630,
+  "nTot": 5046,
+  "nAccepted": 831,
+  "nRejected": 4215,
+  "prepOK": 51,
+  "clean": 531,
+  "atMostOne": 300,
+  "countBy": {
+    "resourcePrep": {
+      "checked": 432,
+      "rejected": 381,
+      "clean": 51,
+      "oneRail": 0
+    },
+    "resourceVerification": {
+      "checked": 4614,
+      "rejected": 3834,
+      "clean": 480,
+      "oneRail": 300
+    }
+  },
+  "paths": 456,
+  "maxData": 1,
+  "maxRead": 1,
+  "allOnlineFaultCount": 384
+}
