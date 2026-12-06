@@ -1,0 +1,437 @@
+{
+  "incomingOnly": {
+    "counts": {
+      "pairs": 390,
+      "rejected": 0,
+      "accepted": 390,
+      "atMostWeightOneRightFrame": 390,
+      "atMostWeightOneWrongFrame": 0,
+      "aboveWeightOneRightFrame": 0,
+      "aboveWeightOneWrongFrame": 0
+    },
+    "witness": {
+      "atMostWeightOneRightFrame": [
+        {
+          "x": "1",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": -1,
+          "e": [
+            "1000000",
+            "0"
+          ],
+          "site": 0,
+          "gate": null
+        },
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": -1,
+          "e": [
+            "0",
+            "0"
+          ],
+          "gate": null
+        }
+      ]
+    }
+  },
+  "oneFault": {
+    "counts": {
+      "pairs": 13754,
+      "rejected": 7175,
+      "accepted": 6579,
+      "atMostWeightOneRightFrame": 6579,
+      "atMostWeightOneWrongFrame": 0,
+      "aboveWeightOneRightFrame": 0,
+      "aboveWeightOneWrongFrame": 0
+    },
+    "witness": {
+      "atMostWeightOneRightFrame": [
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": 0,
+          "e": [
+            "1",
+            "0"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              0,
+              24
+            ]
+          }
+        },
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": -1,
+          "e": [
+            "0",
+            "0"
+          ],
+          "gate": null
+        }
+      ]
+    }
+  },
+  "incomingPlusFault": {
+    "counts": {
+      "pairs": 5364060,
+      "rejected": 2798250,
+      "accepted": 2565810,
+      "atMostWeightOneRightFrame": 1168082,
+      "atMostWeightOneWrongFrame": 47872,
+      "aboveWeightOneRightFrame": 1273568,
+      "aboveWeightOneWrongFrame": 76288
+    },
+    "witness": {
+      "atMostWeightOneRightFrame": [
+        {
+          "x": "1",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": -1,
+          "e": [
+            "1000000",
+            "0"
+          ],
+          "site": 0,
+          "gate": null
+        },
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": 0,
+          "e": [
+            "1",
+            "0"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              0,
+              24
+            ]
+          }
+        }
+      ],
+      "aboveWeightOneRightFrame": [
+        {
+          "x": "1",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": -1,
+          "e": [
+            "1000000",
+            "0"
+          ],
+          "site": 0,
+          "gate": null
+        },
+        {
+          "x": "2",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": 1,
+          "e": [
+            "2000000",
+            "0"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              1,
+              25
+            ]
+          }
+        }
+      ],
+      "atMostWeightOneWrongFrame": [
+        {
+          "x": "0",
+          "z": "1",
+          "flags": "0",
+          "h": 7,
+          "m": 3,
+          "end": 7,
+          "f": -1,
+          "e": [
+            "0",
+            "1000000"
+          ],
+          "site": 0,
+          "gate": null
+        },
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 1,
+          "end": 0,
+          "f": 16,
+          "e": [
+            "400000000000000000000000000000000000000",
+            "0"
+          ],
+          "gate": {
+            "k": "R",
+            "d": [
+              154
+            ]
+          }
+        }
+      ],
+      "aboveWeightOneWrongFrame": [
+        {
+          "x": "0",
+          "z": "1",
+          "flags": "0",
+          "h": 7,
+          "m": 3,
+          "end": 7,
+          "f": -1,
+          "e": [
+            "0",
+            "1000000"
+          ],
+          "site": 0,
+          "gate": null
+        },
+        {
+          "x": "2",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 1,
+          "end": 0,
+          "f": 101,
+          "e": [
+            "800000000000000000000000000000000000000",
+            "800000000000000000000000000000000000000"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              155,
+              195
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "pairs": {
+    "counts": {
+      "pairs": 94493236,
+      "rejected": 72848080,
+      "accepted": 21645156,
+      "atMostWeightOneRightFrame": 15385076,
+      "atMostWeightOneWrongFrame": 295968,
+      "aboveWeightOneRightFrame": 5621424,
+      "aboveWeightOneWrongFrame": 342688
+    },
+    "witness": {
+      "atMostWeightOneRightFrame": [
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": 0,
+          "e": [
+            "1",
+            "0"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              0,
+              24
+            ]
+          }
+        },
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": 1,
+          "e": [
+            "2",
+            "0"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              1,
+              25
+            ]
+          }
+        }
+      ],
+      "atMostWeightOneWrongFrame": [
+        {
+          "x": "0",
+          "z": "0",
+          "flags": "0",
+          "h": 1,
+          "m": 0,
+          "end": 0,
+          "f": 0,
+          "e": [
+            "0",
+            "1"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              0,
+              24
+            ]
+          }
+        },
+        {
+          "x": "0",
+          "z": "1",
+          "flags": "0",
+          "h": 6,
+          "m": 2,
+          "end": 7,
+          "f": 252,
+          "e": [
+            "0",
+            "1000000"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              154,
+              24
+            ]
+          }
+        }
+      ],
+      "aboveWeightOneRightFrame": [
+        {
+          "x": "1",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": 0,
+          "e": [
+            "1000000",
+            "0"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              0,
+              24
+            ]
+          }
+        },
+        {
+          "x": "2",
+          "z": "0",
+          "flags": "0",
+          "h": 0,
+          "m": 0,
+          "end": 0,
+          "f": 1,
+          "e": [
+            "2000000",
+            "0"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              1,
+              25
+            ]
+          }
+        }
+      ],
+      "aboveWeightOneWrongFrame": [
+        {
+          "x": "1",
+          "z": "0",
+          "flags": "0",
+          "h": 1,
+          "m": 0,
+          "end": 0,
+          "f": 0,
+          "e": [
+            "1000000",
+            "1"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              0,
+              24
+            ]
+          }
+        },
+        {
+          "x": "0",
+          "z": "2",
+          "flags": "0",
+          "h": 6,
+          "m": 2,
+          "end": 7,
+          "f": 253,
+          "e": [
+            "0",
+            "2000000"
+          ],
+          "gate": {
+            "k": "C",
+            "d": [
+              155,
+              25
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
+

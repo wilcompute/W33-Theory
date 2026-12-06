@@ -1,0 +1,65 @@
+{
+  "schedule": {
+    "macroLocations": 369,
+    "extractLocations": 3272,
+    "macroTrials": 17208,
+    "extractionTrials": 136768,
+    "macroAnyExactFailure": 0,
+    "extractionAgreementResidual": 40608,
+    "extractionFlags": 71424,
+    "verifiedSingleIncoming": 72,
+    "extractionSilent": 3168,
+    "macroActiveHistogram": {
+      "1": 1620,
+      "2": 1998,
+      "3": 2448,
+      "4": 2754,
+      "5": 3492,
+      "6": 4680,
+      "7": 216
+    },
+    "macroGateWeight": 29520,
+    "extractionGateWeight": 261760
+  },
+  "posterior": {
+    "records": 14209,
+    "mixedOriginRecords": 576,
+    "ambiguousRecords": 609,
+    "weightedAgreementLoss": 45792,
+    "weightedBayesLoss": 17664,
+    "weightedNoInformation": 3168,
+    "weightedSafeBayesLoss": 23040,
+    "bayesMaxResidualsPerBlock": 2,
+    "unsafeBayesRecords": 192,
+    "unsafeAfterSingleDecoder": 0
+  },
+  "bayesCoefficient": 220.8,
+  "agreementCoefficient": 572.4,
+  "safeBayesCoefficient": 288,
+  "weightTwoWitness": {
+    "block": 0,
+    "records": "00000000/20020000",
+    "actual": "006000000",
+    "correction": "030000000"
+  },
+  "unsafeWitness": null,
+  "silentCoefficient": 39.6,
+  "blind": {
+    "block": 7,
+    "location": 402,
+    "op": {
+      "type": "cz",
+      "targets": [
+        15,
+        8
+      ],
+      "k": 2,
+      "num": 15,
+      "conditional": true,
+      "first": false,
+      "w": 6
+    },
+    "pauli": 27,
+    "postLabel": "000000003"
+  }
+}
