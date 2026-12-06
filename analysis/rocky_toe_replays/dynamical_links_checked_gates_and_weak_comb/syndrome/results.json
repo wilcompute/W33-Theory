@@ -1,0 +1,104 @@
+{
+  "weightedFirstOrder": {
+    "denominator": 80,
+    "omitted": 2208,
+    "noInformation": 396,
+    "ambiguous": 77,
+    "reportRows": 661
+  },
+  "supportSizes": [
+    3,
+    3,
+    3,
+    6
+  ],
+  "incomingCorrected": 72,
+  "counts": {
+    "locations": 409,
+    "events": 17096,
+    "flagged": 8928,
+    "preOne": 5472,
+    "postOne": 5076,
+    "allZeroButDataError": 396
+  },
+  "perType": {
+    "prep": {
+      "events": 832,
+      "flagged": 528,
+      "residual": 0
+    },
+    "sum": {
+      "events": 12960,
+      "flagged": 8136,
+      "residual": 2898
+    },
+    "mz": {
+      "events": 352,
+      "flagged": 264,
+      "residual": 0
+    },
+    "mx": {
+      "events": 480,
+      "flagged": 0,
+      "residual": 0
+    },
+    "cz": {
+      "events": 2400,
+      "flagged": 0,
+      "residual": 2106
+    },
+    "idle": {
+      "events": 72,
+      "flagged": 0,
+      "residual": 72
+    }
+  },
+  "explicitBlindWitness": {
+    "location": 402,
+    "op": {
+      "type": "cz",
+      "targets": [
+        15,
+        8
+      ],
+      "k": 2,
+      "num": 15,
+      "conditional": true,
+      "first": false,
+      "w": 6
+    },
+    "pauliBase9": 27,
+    "pre": 1,
+    "post": 1,
+    "reports": [
+      "00000000",
+      "00000000"
+    ],
+    "flag": false,
+    "label": "000000003"
+  },
+  "blind": {
+    "at": 402,
+    "pauliBase9": 74,
+    "op": {
+      "type": "cz",
+      "targets": [
+        15,
+        8
+      ],
+      "k": 2,
+      "num": 15,
+      "conditional": true,
+      "first": false,
+      "w": 6
+    },
+    "pre": 1,
+    "post": 1,
+    "reports": [
+      "00000000",
+      "00000000"
+    ],
+    "flag": false,
+    "label": "000000008"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "a": 0.07692307692307693,
+  "A": 0.5049000324999311,
+  "B": 0.35355339059327373,
+  "scaledAtEtaOverX3": 0.14042929460957812,
+  "results": [
+    {
+      "n": 256,
+      "X": 0.001,
+      "base": {
+        "leaf": 0.2977149825777106,
+        "acoustic": 0.010004595405169155,
+        "normalizedTotal": 0.5235092490378067,
+        "normalizedAcoustic": 0.3163730854878964
+      },
+      "relative": {
+        "leaf": 0.29735581897554875,
+        "acoustic": 0.010009889861955031,
+        "normalizedTotal": 0.5229072276397281,
+        "normalizedAcoustic": 0.31654051091206337
+      },
+      "floor": {
+        "leaf": 0.022977072676931724,
+        "acoustic": 0.01175794648129458,
+        "normalizedTotal": 0.05909310000369417,
+        "normalizedAcoustic": 0.3718189148725326
+      },
+      "scaledFloor": {
+        "leaf": 0.08274613795093086,
+        "acoustic": 0.010869995287369401,
+        "normalizedTotal": 0.1592648473349085,
+        "normalizedAcoustic": 0.3437394326338382
+      }
+    },
+    {
+      "n": 256,
+      "X": 0.00001,
+      "base": {
+        "leaf": 0.20922853546485676,
+        "acoustic": 0.0022233205053033113,
+        "normalizedTotal": 0.5126569932412163,
+        "normalizedAcoustic": 0.7030756765314934
+      },
+      "relative": {
+        "leaf": 0.20920094178134702,
+        "acoustic": 0.0022233774049732033,
+        "normalizedTotal": 0.5125902313547239,
+        "normalizedAcoustic": 0.7030936697869904
+      },
+      "floor": {
+        "leaf": 0.0002437537523574622,
+        "acoustic": 0.002345955997033985,
+        "normalizedTotal": 0.006278652922667359,
+        "normalizedAcoustic": 0.7418564241158608
+      },
+      "scaledFloor": {
+        "leaf": 0.058165551466347234,
+        "acoustic": 0.002214899704928758,
+        "normalizedTotal": 0.14639011043905284,
+        "normalizedAcoustic": 0.7004127856409746
+      }
+    },
+    {
+      "n": 256,
+      "X": 1e-7,
+      "base": {
+        "leaf": 0.14710806427814452,
+        "acoustic": 0.0019309709514461616,
+        "normalizedTotal": 0.5149458578007455,
+        "normalizedAcoustic": 6.106266302192277
+      },
+      "relative": {
+        "leaf": 0.14710609856407883,
+        "acoustic": 0.0019309736157909878,
+        "normalizedTotal": 0.5149390752533354,
+        "normalizedAcoustic": 6.1062747275903995
+      },
+      "floor": {
+        "leaf": 0.0000024390253882576683,
+        "acoustic": 0.001957383092571217,
+        "normalizedTotal": 0.0067713956958649546,
+        "normalizedAcoustic": 6.189788826029254
+      },
+      "scaledFloor": {
+        "leaf": 0.04088811139048851,
+        "acoustic": 0.0018930397026110373,
+        "normalizedTotal": 0.14781346721282015,
+        "normalizedAcoustic": 5.986317161378675
+      }
+    },
+    {
+      "n": 256,
+      "X": 1e-9,
+      "base": {
+        "leaf": 0.10351759973729695,
+        "acoustic": 0.0019359781508120535,
+        "normalizedTotal": 0.5192410406145938,
+        "normalizedAcoustic": 61.221004568870455
+      },
+      "relative": {
+        "leaf": 0.10351746146842104,
+        "acoustic": 0.0019359783129749971,
+        "normalizedTotal": 0.5192403605933485,
+        "normalizedAcoustic": 61.221009696913
+      },
+      "floor": {
+        "leaf": 2.439040276442285e-8,
+        "acoustic": 0.0019531676768071975,
+        "normalizedTotal": 0.009617288496122514,
+        "normalizedAcoustic": 61.76458510930374
+      },
+      "scaledFloor": {
+        "leaf": 0.02876417347372997,
+        "acoustic": 0.001908679610439147,
+        "normalizedTotal": 0.15102952856603283,
+        "normalizedAcoustic": 60.357748925105994
+      }
+    },
+    {
+      "n": 65536,
+      "X": 0.001,
+      "base": {
+        "leaf": 0.2967432147991167,
+        "acoustic": 0.009073310478307431,
+        "normalizedTotal": 0.5202716724778652,
+        "normalizedAcoustic": 0.28692327029323267
+      },
+      "relative": {
+        "leaf": 0.29638382594521245,
+        "acoustic": 0.009078342485274248,
+        "normalizedTotal": 0.5196688213754178,
+        "normalizedAcoustic": 0.2870823963254024
+      },
+      "floor": {
+        "leaf": 0.022917241374592272,
+        "acoustic": 0.01080834105331248,
+        "normalizedTotal": 0.05737579144599422,
+        "normalizedAcoustic": 0.3417897545637083
+      },
+      "scaledFloor": {
+        "leaf": 0.08250392807145962,
+        "acoustic": 0.00996971271608187,
+        "normalizedTotal": 0.15732117716335586,
+        "normalizedAcoustic": 0.31526999800362315
+      }
+    },
+    {
+      "n": 65536,
+      "X": 0.00001,
+      "base": {
+        "leaf": 0.2082557974721504,
+        "acoustic": 0.0009784334753746176,
+        "normalizedTotal": 0.5072804456057063,
+        "normalizedAcoustic": 0.3094078321138061
+      },
+      "relative": {
+        "leaf": 0.20822820153214167,
+        "acoustic": 0.0009784710009944249,
+        "normalizedTotal": 0.5072136312767693,
+        "normalizedAcoustic": 0.3094196987567262
+      },
+      "floor": {
+        "leaf": 0.00024311534971458495,
+        "acoustic": 0.0011214373557277095,
+        "normalizedTotal": 0.0033083062046517734,
+        "normalizedAcoustic": 0.35462962972960355
+      },
+      "scaledFloor": {
+        "leaf": 0.05792237432539198,
+        "acoustic": 0.0010374799764419043,
+        "normalizedTotal": 0.14294592728750438,
+        "normalizedAcoustic": 0.32807997523742505
+      }
+    },
+    {
+      "n": 65536,
+      "X": 1e-7,
+      "base": {
+        "leaf": 0.1461353165735127,
+        "acoustic": 0.00010571610628977519,
+        "normalizedTotal": 0.5052784587806848,
+        "normalizedAcoustic": 0.334303681240142
+      },
+      "relative": {
+        "leaf": 0.1461333508368816,
+        "acoustic": 0.00010571636888967357,
+        "normalizedTotal": 0.5052716678570222,
+        "normalizedAcoustic": 0.33430451165393416
+      },
+      "floor": {
+        "leaf": 0.000002432637085568749,
+        "acoustic": 0.00011561767589281252,
+        "normalizedTotal": 0.0004078764975004997,
+        "normalizedAcoustic": 0.3656151935964292
+      },
+      "scaledFloor": {
+        "leaf": 0.04064492453790653,
+        "acoustic": 0.0001096292340160964,
+        "normalizedTotal": 0.14081135602522074,
+        "normalizedAcoustic": 0.346678077630473
+      }
+    },
+    {
+      "n": 65536,
+      "X": 1e-9,
+      "base": {
+        "leaf": 0.10254485193554376,
+        "acoustic": 0.000014361368265773528,
+        "normalizedTotal": 0.5049895291081345,
+        "normalizedAcoustic": 0.4541463403630672
+      },
+      "relative": {
+        "leaf": 0.10254471366644183,
+        "acoustic": 0.00001436137034868227,
+        "normalizedTotal": 0.5049888482975611,
+        "normalizedAcoustic": 0.45414640623042507
+      },
+      "floor": {
+        "leaf": 2.4326519309623198e-8,
+        "acoustic": 0.000015058864961402796,
+        "normalizedTotal": 0.00007426786456258694,
+        "normalizedAcoustic": 0.4762031225493642
+      },
+      "scaledFloor": {
+        "leaf": 0.028520986524027563,
+        "acoustic": 0.000014566344313941639,
+        "normalizedTotal": 0.14050571315457616,
+        "normalizedAcoustic": 0.4606282521429834
+      }
+    },
+    {
+      "n": 262144,
+      "X": 0.001,
+      "base": {
+        "leaf": 0.2967403566344581,
+        "acoustic": 0.00907057158861938,
+        "normalizedTotal": 0.5202621504652034,
+        "normalizedAcoustic": 0.28683665899649075
+      },
+      "relative": {
+        "leaf": 0.2963809671214663,
+        "acoustic": 0.009075602826264031,
+        "normalizedTotal": 0.5196592969326679,
+        "normalizedAcoustic": 0.28699576070055755
+      },
+      "floor": {
+        "leaf": 0.0229170653767402,
+        "acoustic": 0.01080554794468656,
+        "normalizedTotal": 0.0573707402408912,
+        "normalizedAcoustic": 0.3417014287136066
+      },
+      "scaledFloor": {
+        "leaf": 0.08250321566546572,
+        "acoustic": 0.009967064326376559,
+        "normalizedTotal": 0.1573154595952889,
+        "normalizedAcoustic": 0.3151862485676179
+      }
+    },
+    {
+      "n": 262144,
+      "X": 0.00001,
+      "base": {
+        "leaf": 0.20825293647781618,
+        "acoustic": 0.0009756321682182351,
+        "normalizedTotal": 0.507266717570813,
+        "normalizedAcoustic": 0.3085219810098163
+      },
+      "relative": {
+        "leaf": 0.20822534053120043,
+        "acoustic": 0.0009756696348500762,
+        "normalizedTotal": 0.5071999030828435,
+        "normalizedAcoustic": 0.3085338289991036
+      },
+      "floor": {
+        "leaf": 0.00024311347182487807,
+        "acoustic": 0.0011185770455990453,
+        "normalizedTotal": 0.003301366938515485,
+        "normalizedAcoustic": 0.35372512024750075
+      },
+      "scaledFloor": {
+        "leaf": 0.057921659098266354,
+        "acoustic": 0.0010347553294245003,
+        "normalizedTotal": 0.14293758744330107,
+        "normalizedAcoustic": 0.32721836619792694
+      }
+    },
+    {
+      "n": 262144,
+      "X": 1e-7,
+      "base": {
+        "leaf": 0.1461324555508514,
+        "acoustic": 0.0001028929272310406,
+        "normalizedTotal": 0.5052588192538578,
+        "normalizedAcoustic": 0.32537600517205034
+      },
+      "relative": {
+        "leaf": 0.14613048981415358,
+        "acoustic": 0.0001028931859516545,
+        "normalizedTotal": 0.5052520283165615,
+        "normalizedAcoustic": 0.32537682331846796
+      },
+      "floor": {
+        "leaf": 0.000002432618294094406,
+        "acoustic": 0.00011275666005166045,
+        "normalizedTotal": 0.00039799131587123124,
+        "normalizedAcoustic": 0.3565678671165662
+      },
+      "scaledFloor": {
+        "leaf": 0.0406442092824556,
+        "acoustic": 0.00010686155676628472,
+        "normalizedTotal": 0.14079932211903984,
+        "normalizedAcoustic": 0.3379259136928373
+      }
+    },
+    {
+      "n": 262144,
+      "X": 1e-9,
+      "base": {
+        "leaf": 0.1025419909125993,
+        "acoustic": 0.000011443814756105777,
+        "normalizedTotal": 0.5049610760758961,
+        "normalizedAcoustic": 0.36188519750338544
+      },
+      "relative": {
+        "leaf": 0.10254185264349741,
+        "acoustic": 0.000011443816603581337,
+        "normalizedTotal": 0.5049603952641635,
+        "normalizedAcoustic": 0.3618852559256924
+      },
+      "floor": {
+        "leaf": 2.432633139361939e-8,
+        "acoustic": 0.000012134013984744094,
+        "normalizedTotal": 0.00005986624071301032,
+        "normalizedAcoustic": 0.38371121352126947
+      },
+      "scaledFloor": {
+        "leaf": 0.02852027126829339,
+        "acoustic": 0.000011703034891658301,
+        "normalizedTotal": 0.14048809271975587,
+        "normalizedAcoustic": 0.3700824579406211
+      }
+    }
+  ]
+}
