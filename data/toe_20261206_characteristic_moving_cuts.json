@@ -1,0 +1,123 @@
+{
+  "causal_square_cut": [
+    {
+      "coupling": "3/5",
+      "sites": 12,
+      "canonical_pairs": 12,
+      "moving_cut_rank": 24,
+      "legal_local_moves": 18,
+      "commuted_schedules_agree": true,
+      "zero_brackets_on_or_outside_light_front": 2394,
+      "nonzero_interior_brackets": 672,
+      "each_checkerboard_is_lagrangian": true,
+      "conserved_quadratic_energy_minimum_eigenvalue": "2/5"
+    },
+    {
+      "coupling": "9/10",
+      "sites": 12,
+      "canonical_pairs": 12,
+      "moving_cut_rank": 24,
+      "legal_local_moves": 18,
+      "commuted_schedules_agree": true,
+      "zero_brackets_on_or_outside_light_front": 2394,
+      "nonzero_interior_brackets": 672,
+      "each_checkerboard_is_lagrangian": true,
+      "conserved_quadratic_energy_minimum_eigenvalue": "1/10"
+    }
+  ],
+  "isolated_checkerboard_cut": [
+    {
+      "vertices": 10,
+      "slice_null_modes": 0,
+      "exact_spacelike_brackets_from_vertex_zero": [
+        {
+          "distance": 3,
+          "bracket": "1/2"
+        },
+        {
+          "distance": 5,
+          "bracket": "-1/2"
+        },
+        {
+          "distance": 3,
+          "bracket": "1/2"
+        }
+      ]
+    },
+    {
+      "vertices": 12,
+      "slice_null_modes": 2
+    },
+    {
+      "vertices": 14,
+      "slice_null_modes": 0,
+      "exact_spacelike_brackets_from_vertex_zero": [
+        {
+          "distance": 3,
+          "bracket": "1/2"
+        },
+        {
+          "distance": 5,
+          "bracket": "-1/2"
+        },
+        {
+          "distance": 7,
+          "bracket": "1/2"
+        },
+        {
+          "distance": 5,
+          "bracket": "-1/2"
+        },
+        {
+          "distance": 3,
+          "bracket": "1/2"
+        }
+      ]
+    },
+    {
+      "vertices": 16,
+      "slice_null_modes": 2
+    },
+    {
+      "vertices": 18,
+      "slice_null_modes": 0,
+      "exact_spacelike_brackets_from_vertex_zero": [
+        {
+          "distance": 3,
+          "bracket": "1/2"
+        },
+        {
+          "distance": 5,
+          "bracket": "-1/2"
+        },
+        {
+          "distance": 7,
+          "bracket": "1/2"
+        },
+        {
+          "distance": 9,
+          "bracket": "-1/2"
+        },
+        {
+          "distance": 7,
+          "bracket": "1/2"
+        },
+        {
+          "distance": 5,
+          "bracket": "-1/2"
+        },
+        {
+          "distance": 3,
+          "bracket": "1/2"
+        }
+      ]
+    }
+  ],
+  "nonlinear_moving_cut": {
+    "quadratic_link_coupling": 0.6,
+    "onsite_quartic_coupling": 0.12,
+    "moving_cut_tangent_symplectic_defect": 1.1102230246251565e-16,
+    "maximum_on_or_outside_light_front_bracket": 1.7334110682244039e-16,
+    "independent_schedules_match": true
+  }
+}
