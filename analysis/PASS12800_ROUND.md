@@ -48,3 +48,8 @@ In the Brower-Chandrasekharan-Wiese construction the SU(2) link is an SO(5) irre
   - ln(M_p/H0) = 138.7, against 1/alpha = 137.04 and the d = 45 pure-ring-exchange 1/alpha = 138.2-138.5;
   - ln(M_p^4/rho_Lambda) = 277.3, against 4 pi x 22 = 276.5;
   - ln(M_p/m_H) = 37.5, against 12 pi = 37.7 (12 = W33 vertex degree).
+
+## 5. Lattice addenda (L = 8)
+- **Finite size removes the 0.987 offset.** Pure ring exchange at L = 8 gives g^2 S/2 = 0.990 at S = 4 (L = 6: 0.974) and **0.999 at S = 8** (1/alpha = 50.37 against 2 pi S = 50.27, with exactly linear shape). The law alpha = 1/(2 pi S) holds to 0.1% at L = 8.
+- **Consequence for the 137 numerology:** with the law exact, d = 45 gives 1/alpha = 138.2 (0.9% high) and d = 44 gives 135.1 (1.4% low). 137.036 needs d = 44.6, so no integer link dimension gives 137, and the L = 6 "bracketing" was a finite-size artefact. The d = 44/45 L = 8 runs are in progress.
+- **theta = pi hypothesis disfavoured.** Spin 1 at U = 10 is Coulomb at L = 8 (linear shape 0.35, 0.75, 0.94; alpha ~ 0.27-0.30). The L = 6 run that looked confined was a finite-size or guide artefact. Integer and half-integer links are both photon-like at alpha ~ 0.3, so the Witten-effect idea has no support.
