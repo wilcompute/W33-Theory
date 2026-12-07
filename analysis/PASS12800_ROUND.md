@@ -53,3 +53,12 @@ In the Brower-Chandrasekharan-Wiese construction the SU(2) link is an SO(5) irre
 - **Finite size removes the 0.987 offset.** Pure ring exchange at L = 8 gives g^2 S/2 = 0.990 at S = 4 (L = 6: 0.974) and **0.999 at S = 8** (1/alpha = 50.37 against 2 pi S = 50.27, with exactly linear shape). The law alpha = 1/(2 pi S) holds to 0.1% at L = 8.
 - **Consequence for the 137 numerology:** with the law exact, d = 45 gives 1/alpha = 138.2 (0.9% high) and d = 44 gives 135.1 (1.4% low). 137.036 needs d = 44.6, so no integer link dimension gives 137, and the L = 6 "bracketing" was a finite-size artefact. The d = 44/45 L = 8 runs are in progress.
 - **theta = pi hypothesis disfavoured.** Spin 1 at U = 10 is Coulomb at L = 8 (linear shape 0.35, 0.75, 0.94; alpha ~ 0.27-0.30). The L = 6 run that looked confined was a finite-size or guide artefact. Integer and half-integer links are both photon-like at alpha ~ 0.3, so the Witten-effect idea has no support.
+- **d = 44 and 45 at L = 8:**
+
+  | d (S) | g^2 (S_T, 4 momenta) | 1/alpha | law |
+  |---|---|---|---|
+  | 45 (22) | 0.0919 +- 0.002 | 136.8 +- 3 | 138.2 |
+  | 44 (21.5) | 0.0926 +- 0.002 | 135.7 +- 3 | 135.1 |
+
+  Both agree with the law within errors. 137.036 falls between two integers: the law holds and the 137 numerology does not.
+- **Spin 1/2 at L = 12:** Coulomb-like shape (0.22, 0.47, 0.75, 0.81, 1.07; linear is 0.26, 0.50, 0.71, 0.87, 0.97). But the smallest-q coupling drifts up with size: g^2(q_min) = 3.75 (L = 8), 3.82 (L = 10), 4.44 +- 0.41 (L = 12). The status is "Coulomb-like through L = 12 with possible slow infrared growth", not a settled Coulomb phase.
