@@ -88,3 +88,9 @@ A linear S_T (shape S_T(q1)/S_T(pi) = k1/k_pi) means Coulomb. A quadratic one ((
 - **What is established:** links of 44-45 states with no electric term give 1/alpha = 136.5 +- 1.5. The law gives 135.1 and 138.2.
 - **What is not:** the two estimators order d = 44 and d = 45 oppositely, so the ~1.5% scatter exceeds the 2% separation the law predicts. The data do not select an integer d, and any such selection remains numerology.
 - **Next:** L = 8 runs and a combined estimator are needed before the 0.987 offset and d can be pinned.
+
+## Addendum: spin-1/2 at L = 10 (V = 0)
+- **Shape:** 0.28, 0.53, 0.75, 0.92, 1. Linear is 0.31, 0.59, 0.81, 0.95; quadratic (confined) is 0.10, 0.35, 0.66, 0.91. This is photon-like.
+- **Coupling:** g^2 = 3.82 at the smallest q (q = 0.63), so alpha = 0.30. It falls to 3.37 at q = pi.
+- **Mild infrared rise:** about 13%, as at L = 8. It could be the start of slow infrared growth.
+- **Status:** the spin-1/2 3+1D QLM remains Coulomb at alpha ~ 0.30 through L = 10. L >= 12 is needed to exclude a long confinement length.
