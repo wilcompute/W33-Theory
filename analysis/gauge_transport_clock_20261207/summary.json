@@ -1,0 +1,137 @@
+{
+  "status": "CONDITIONAL_MODEL_VERIFIED_SERVER",
+  "rank_columns": [
+    "m",
+    "k",
+    "flux_cutoff",
+    "hops",
+    "electric_energy"
+  ],
+  "rank_rows": [
+    [
+      2,
+      6,
+      3,
+      9,
+      19
+    ],
+    [
+      3,
+      15,
+      7,
+      56,
+      280
+    ],
+    [
+      4,
+      42,
+      21,
+      441,
+      6181
+    ],
+    [
+      5,
+      123,
+      61,
+      3782,
+      155062
+    ],
+    [
+      6,
+      366,
+      183,
+      33489,
+      4085719
+    ]
+  ],
+  "shortest_path_columns": [
+    "k",
+    "order",
+    "histories",
+    "coefficient"
+  ],
+  "shortest_path_rows": [
+    [
+      3,
+      2,
+      2,
+      "1/2"
+    ],
+    [
+      4,
+      4,
+      8,
+      "163/17280"
+    ],
+    [
+      5,
+      6,
+      80,
+      "2687/34369920"
+    ],
+    [
+      6,
+      9,
+      2688,
+      "101835921468133/26902027925368415820000"
+    ],
+    [
+      7,
+      12,
+      236544,
+      "846480408266141548786129/7171802825057837356914216851558400000"
+    ],
+    [
+      8,
+      16,
+      98402304,
+      "91733177839198857910804658674599932073516561893347330975259750171/10841104850557008630589369333913605416451224083843561482271825168510725631508480000000"
+    ]
+  ],
+  "torus_side16_columns": [
+    "d",
+    "k",
+    "hops",
+    "real_energy",
+    "integer_witness"
+  ],
+  "torus_side16": [
+    [
+      1,
+      16,
+      64,
+      340,
+      344
+    ],
+    [
+      2,
+      256,
+      2048,
+      32107.691677853192,
+      32184
+    ],
+    [
+      3,
+      4096,
+      49152,
+      4003552.399385213,
+      4005326
+    ]
+  ],
+  "clock_random_pairs": 120,
+  "pell_pairs": 12,
+  "torus_cases": 18,
+  "bfs_k": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "limitations": [
+    "fixed background and unit transfer rule supplied",
+    "matter ladder dimension grows",
+    "resonance counterterm tuned",
+    "path coefficient not full spectral gap",
+    "not full CI or physical TOE"
+  ]
+}
