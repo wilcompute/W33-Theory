@@ -142,7 +142,7 @@ def run(L, U, J, V, Kr, Kl, S, Tgen, nw, ngen, seed, nq, TF):
 if __name__ == "__main__":
     S = int(sys.argv[1]); U = float(sys.argv[2]); bJ = float(sys.argv[3]); Kl = float(sys.argv[4]) if len(sys.argv) > 4 else 0.0
     L = int(sys.argv[5]) if len(sys.argv) > 5 else 6; nw = int(sys.argv[6]) if len(sys.argv) > 6 else 200; ngen = int(sys.argv[7]) if len(sys.argv) > 7 else 600
-    V = float(sys.argv[8]) if len(sys.argv) > 8 else 0.0; J = 4.0; nq = L // 2; TF = 20
+    V = float(sys.argv[8]) if len(sys.argv) > 8 else 0.0; J = 4.0; nq = L // 2; TF = int(sys.argv[9]) if len(sys.argv) > 9 else 20
     Kr = kernel(L, bJ)
     t0 = time.time(); A, E0 = run(L, U, J, V, Kr, Kl, S, 0.05, nw, ngen, 211 + 7 * S + int(100 * U) + int(100 * bJ) + L, nq, TF)
     qs = 2 * np.pi * np.arange(1, nq + 1) / L; k = 2 * np.sin(qs / 2)
@@ -154,5 +154,5 @@ if __name__ == "__main__":
     res = dict(S=S, L=L, U=U, J=J, V=V, b=bJ, Kl=Kl, nw=nw, ngen=ngen, E0_per_plaq=E0 / (3 * L ** 3), e2_per_link=e2 / (3 * L ** 3), Syy=Syy.tolist(), Szz=Szz.tolist(),
                shape=(ST / ST[-1]).tolist(), g2_by_q=g2.tolist(), g2_err=g2err.tolist(), g2_fw10=g2_fw10.tolist(), g2_mixed=g2_mixed.tolist(), g2=float(g2[0]),
                inv_alpha=float(4 * np.pi / g2[0]), g2_bare=float(np.sqrt(U / (2 * J))), seconds=time.time() - t0)
-    path = os.path.join(ROOT, "data", f"explore_pass12793_jastrow_S{S}_U{U}_b{bJ}_Kl{Kl}_L{L}_V{V}.json"); json.dump(res, open(path, "w"), indent=1)
+    path = os.path.join(ROOT, "data", f"explore_pass12793_jastrow_S{S}_U{U}_b{bJ}_Kl{Kl}_L{L}_V{V}" + (f"_TF{TF}" if TF != 20 else "") + ".json"); json.dump(res, open(path, "w"), indent=1)
     print(json.dumps({kk: (np.round(v, 4).tolist() if isinstance(v, list) else (round(v, 4) if isinstance(v, float) else v)) for kk, v in res.items()}), flush=True)

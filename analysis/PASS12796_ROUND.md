@@ -92,3 +92,7 @@ L = 6, 1500 generations, photon-Jastrow guide (`explore_pass12793_jastrow.py`):
 - **Colour sector:**
   - the gauge-invariant SU(3) loop rule corrects four earlier claims (Delta(27) shifts, annealed confinement, the thermometer dip, disclination axes);
   - on real lattice-QCD Polyakov loops, a code sector reads the lower deconfinement transition T1 if its frame is locked to the Polyakov line, and the upper transition T2 if its frame is generic.
+
+> **Corrected in Pass 12797.**
+> - **Section 2 (1/137):** at bare 0.07 the photon relaxation time (~1/(2 omega) ~ 0.9) is comparable to the forward-walking span used (TF = 20 x 0.05 = 1 time unit), so the "pure" g^2 stayed near the guide parameter b. With TF = 200 (10 time units), guides b = 0.07 and b = 0.11 agree on g^2 = 0.105 +- 0.004, suggesting 1/alpha ~ 120. **Superseded (Pass 12798):** that long-walk value was small-q noise. A local <e^2> estimator, stable across guides and walk lengths, gives g^2 = 0.0936 +- 0.002 (1/alpha = 134 +- 4), matching the truncation law (g^2)^2 = (g^2_bare)^2 + 4/S^2 (0.0938). The original section-2 numbers were close.
+> - **Section 5 (screening):** a contact-dipole offset S_T = |k|/(2g^2) + s0 fits the kappa = 2 data (chi^2 1.4/1, g^2 = 2.25 +- 0.26, s0 = 0.10 +- 0.03) much better than a uniform rescaling (chi^2 9.8/2). The "QED-sign screening" is not established; see Pass 12797.
