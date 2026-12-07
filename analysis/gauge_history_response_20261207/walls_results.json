@@ -1,0 +1,209 @@
+{
+  "census": [
+    {
+      "n": 2,
+      "states": 6,
+      "checks": 18
+    },
+    {
+      "n": 3,
+      "states": 18,
+      "checks": 90
+    },
+    {
+      "n": 4,
+      "states": 54,
+      "checks": 378
+    },
+    {
+      "n": 5,
+      "states": 162,
+      "checks": 1458
+    },
+    {
+      "n": 6,
+      "states": 486,
+      "checks": 5346
+    },
+    {
+      "n": 7,
+      "states": 1458,
+      "checks": 18954
+    },
+    {
+      "n": 8,
+      "states": 4374,
+      "checks": 65610
+    }
+  ],
+  "coeffs": [
+    {
+      "J": 0.25,
+      "b": 1,
+      "n": 2,
+      "leading_gap_coefficient": 4.683281572999746,
+      "pred": 4.683281572999746,
+      "relative_error": 0
+    },
+    {
+      "J": 0.25,
+      "b": 1,
+      "n": 3,
+      "leading_gap_coefficient": 10.96656314599949,
+      "pred": 10.966563145999489,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.25,
+      "b": 1,
+      "n": 4,
+      "leading_gap_coefficient": 25.67975155039877,
+      "pred": 25.679751550398766,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.25,
+      "b": 1,
+      "n": 5,
+      "leading_gap_coefficient": 60.13275361759712,
+      "pred": 60.13275361759711,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.25,
+      "b": 1,
+      "n": 6,
+      "leading_gap_coefficient": 140.8093084755132,
+      "pred": 140.80930847551318,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.25,
+      "b": 1,
+      "n": 7,
+      "leading_gap_coefficient": 329.724819845104,
+      "pred": 329.7248198451039,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.25,
+      "b": 1,
+      "n": 8,
+      "leading_gap_coefficient": 772.0970864706185,
+      "pred": 772.0970864706183,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.1,
+      "b": 0.8,
+      "n": 2,
+      "leading_gap_coefficient": 3.978525781658747,
+      "pred": 3.9785257816587465,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.1,
+      "b": 0.8,
+      "n": 3,
+      "leading_gap_coefficient": 7.914333697661671,
+      "pred": 7.91433369766167,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.1,
+      "b": 0.8,
+      "n": 4,
+      "leading_gap_coefficient": 15.743690330398778,
+      "pred": 15.743690330398776,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.1,
+      "b": 0.8,
+      "n": 5,
+      "leading_gap_coefficient": 31.31833893897152,
+      "pred": 31.31833893897152,
+      "relative_error": 0
+    },
+    {
+      "J": 0.1,
+      "b": 0.8,
+      "n": 6,
+      "leading_gap_coefficient": 62.30040945371262,
+      "pred": 62.30040945371261,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.1,
+      "b": 0.8,
+      "n": 7,
+      "leading_gap_coefficient": 123.93189260974601,
+      "pred": 123.93189260974596,
+      "relative_error": 4.440892098500626e-16
+    },
+    {
+      "J": 0.1,
+      "b": 0.8,
+      "n": 8,
+      "leading_gap_coefficient": 246.5331149588188,
+      "pred": 246.5331149588187,
+      "relative_error": 4.440892098500626e-16
+    },
+    {
+      "J": 0.75,
+      "b": 1.2,
+      "n": 2,
+      "leading_gap_coefficient": 8.461445118603331,
+      "pred": 8.461445118603331,
+      "relative_error": 0
+    },
+    {
+      "J": 0.75,
+      "b": 1.2,
+      "n": 3,
+      "leading_gap_coefficient": 35.79802674756807,
+      "pred": 35.798026747568066,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "J": 0.75,
+      "b": 1.2,
+      "n": 4,
+      "leading_gap_coefficient": 151.45151933942066,
+      "pred": 151.45151933942066,
+      "relative_error": 0
+    },
+    {
+      "J": 0.75,
+      "b": 1.2,
+      "n": 5,
+      "leading_gap_coefficient": 640.7493595097994,
+      "pred": 640.7493595097994,
+      "relative_error": 0
+    },
+    {
+      "J": 0.75,
+      "b": 1.2,
+      "n": 6,
+      "leading_gap_coefficient": 2710.832770136202,
+      "pred": 2710.832770136202,
+      "relative_error": 0
+    },
+    {
+      "J": 0.75,
+      "b": 1.2,
+      "n": 7,
+      "leading_gap_coefficient": 11468.781355109455,
+      "pred": 11468.781355109455,
+      "relative_error": 0
+    },
+    {
+      "J": 0.75,
+      "b": 1.2,
+      "n": 8,
+      "leading_gap_coefficient": 48521.23200675989,
+      "pred": 48521.2320067599,
+      "relative_error": 1.1102230246251565e-16
+    }
+  ]
+}
