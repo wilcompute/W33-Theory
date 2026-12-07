@@ -76,3 +76,15 @@ A linear S_T (shape S_T(q1)/S_T(pi) = k1/k_pi) means Coulomb. A quadratic one ((
 ## 7. Non-abelian and gravity outlook
 - **SU(N) rishon links:** quantum links with many rishon flavours recover Yang-Mills (Baer et al.), but no induced-coupling formula was found. The curvature picture predicts g^2_YM ∝ sqrt(curvature of the link coadjoint orbit), i.e. ∝ 1/(rishon number). That is the obvious non-abelian test.
 - **Gravity:** LQG fixes its Barbero-Immirzi parameter by counting spin-j edge states, a dimensionless coupling fixed by representation size. The proposal is that the gravitational kinetic term on finite edge-length Hilbert spaces is induced by the same curvature mechanism, so g_G = G hbar/(c^3 a^2) at the lattice scale would be set by j. This is untested.
+
+## Addendum: d = 44 against d = 45 at pure ring exchange (L = 6)
+
+| d (S) | guide b | 1/alpha (S_T) | 1/alpha (<e^2>) |
+|---|---|---|---|
+| 44 (21.5, half-integer) | 0.093 | 137.2 +- 1.2 | 135.7 |
+| 45 (22) | 0.09 | 135.0 +- 1.9 | 138.4 |
+| 45 (22) | 0.10 | 134.9 +- 3 | 138.6 |
+
+- **What is established:** links of 44-45 states with no electric term give 1/alpha = 136.5 +- 1.5. The law gives 135.1 and 138.2.
+- **What is not:** the two estimators order d = 44 and d = 45 oppositely, so the ~1.5% scatter exceeds the 2% separation the law predicts. The data do not select an integer d, and any such selection remains numerology.
+- **Next:** L = 8 runs and a combined estimator are needed before the 0.987 offset and d can be pinned.

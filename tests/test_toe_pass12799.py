@@ -42,3 +42,8 @@ def test_spin1_coulomb_to_confined_and_spin_half_coulomb():
 def test_d45_pure_ring_exchange_brackets_137():
     d = L("explore_pass12799_curvature.json")["d45"]
     assert 132 < d["inv_alpha_ST"] < 140 and 132 < d["inv_alpha_e2"] < 141 and abs(d["law"] - 138.23) < 0.01
+
+
+def test_d44_and_d45_both_near_137():
+    r44 = L("explore_pass12798_halfspin_S2_43_U0.0_b0.093_L6_V0.0_TF120.json")
+    g = np.mean(r44["g2_by_q"]); assert abs(4 * np.pi / g - 137) < 4 and abs(4 * np.pi / (0.7954 / r44["e2_per_link"]) - 137) < 4
