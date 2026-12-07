@@ -1,0 +1,258 @@
+{
+  "channel": [
+    {
+      "fast_weight": 0.125,
+      "slow_weight": 0.875,
+      "input_mass": 0,
+      "gap": 0.0,
+      "expected_limiting_speed": 0.2,
+      "measured_coefficients": [
+        0.19999999761171833,
+        0.19999999777838492,
+        0.19999999783394046
+      ],
+      "fast_mass_derivative": 0.1249999125318979,
+      "minimum_heavy_grid": 1.2500000000000002,
+      "minimum_other_corner": 0.08529237317825626,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.125,
+      "slow_weight": 0.875,
+      "input_mass": 1e-05,
+      "gap": 1.0000000000001405e-05,
+      "expected_limiting_speed": 0.2,
+      "measured_coefficients": [
+        0.20001338457421775,
+        0.2000133847408921,
+        0.2000133847964501
+      ],
+      "fast_mass_derivative": 0.125000000000197,
+      "minimum_heavy_grid": 1.2499999999999998,
+      "minimum_other_corner": 0.08530201136723879,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.125,
+      "slow_weight": 0.875,
+      "input_mass": 0.004,
+      "gap": 0.003999999999999861,
+      "expected_limiting_speed": 0.2,
+      "measured_coefficients": [
+        0.20527124231551094,
+        0.20527124248469367,
+        0.2052712425424634
+      ],
+      "fast_mass_derivative": 0.12499999999058403,
+      "minimum_heavy_grid": 1.2500000000000002,
+      "minimum_other_corner": 0.08914742396358032,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.25,
+      "slow_weight": 0.75,
+      "input_mass": 0,
+      "gap": 0.0,
+      "expected_limiting_speed": 0.4,
+      "measured_coefficients": [
+        0.39999999551703674,
+        0.39999999585037,
+        0.3999999959614812
+      ],
+      "fast_mass_derivative": 0.2499998500160583,
+      "minimum_heavy_grid": 1.25,
+      "minimum_other_corner": 0.17690374967949665,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.25,
+      "slow_weight": 0.75,
+      "input_mass": 1e-05,
+      "gap": 9.9999999999708e-06,
+      "expected_limiting_speed": 0.4,
+      "measured_coefficients": [
+        0.4000117827663085,
+        0.40001178309964813,
+        0.40001178321090003
+      ],
+      "fast_mass_derivative": 0.250000000009542,
+      "minimum_heavy_grid": 1.25,
+      "minimum_other_corner": 0.17691299583613496,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.25,
+      "slow_weight": 0.75,
+      "input_mass": 0.004,
+      "gap": 0.0040000000000000755,
+      "expected_limiting_speed": 0.4,
+      "measured_coefficients": [
+        0.4046754220826664,
+        0.4046754224196582,
+        0.40467542258585165
+      ],
+      "fast_mass_derivative": 0.24999999999808162,
+      "minimum_heavy_grid": 1.2499999999999998,
+      "minimum_other_corner": 0.18060172714714895,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.5,
+      "slow_weight": 0.5,
+      "input_mass": 0,
+      "gap": 1.5700924586837752e-16,
+      "expected_limiting_speed": 0.8,
+      "measured_coefficients": [
+        0.7999999928228732,
+        0.79999999348954,
+        0.7999999937117621
+      ],
+      "fast_mass_derivative": 0.49999980000769995,
+      "minimum_heavy_grid": 1.2500000000000002,
+      "minimum_other_corner": 0.38658378104382735,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.5,
+      "slow_weight": 0.5,
+      "input_mass": 1e-05,
+      "gap": 1.000000000004402e-05,
+      "expected_limiting_speed": 0.8,
+      "measured_coefficients": [
+        0.8000085802255211,
+        0.8000085808921911,
+        0.8000085811145125
+      ],
+      "fast_mass_derivative": 0.5000000000207772,
+      "minimum_heavy_grid": 1.2500000000000004,
+      "minimum_other_corner": 0.386592111115262,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    },
+    {
+      "fast_weight": 0.5,
+      "slow_weight": 0.5,
+      "input_mass": 0.004,
+      "gap": 0.003999999999999985,
+      "expected_limiting_speed": 0.8,
+      "measured_coefficients": [
+        0.8034195186831297,
+        0.803419519351757,
+        0.8034195196125871
+      ],
+      "fast_mass_derivative": 0.5000000000208831,
+      "minimum_heavy_grid": 1.2500000000000002,
+      "minimum_other_corner": 0.38991462502075097,
+      "independent_mass_change_at_small_k": 0.0,
+      "independent_unlifted_corners": 7
+    }
+  ],
+  "pascal": {
+    "zero_configurations": 240,
+    "unoriented_color_pairs": 120,
+    "stabilizer_size": 21,
+    "barriers": [
+      {
+        "width": 12,
+        "orbit_size": 7,
+        "minimax_shortest": 6,
+        "histories_at_minimax": 209088
+      },
+      {
+        "width": 16,
+        "orbit_size": 21,
+        "minimax_shortest": 5,
+        "histories_at_minimax": 663552
+      },
+      {
+        "width": 16,
+        "orbit_size": 7,
+        "minimax_shortest": 5,
+        "histories_at_minimax": 663552
+      },
+      {
+        "width": 12,
+        "orbit_size": 7,
+        "minimax_shortest": 6,
+        "histories_at_minimax": 209088
+      }
+    ],
+    "width12_line_graph_spectrum": {
+      "14": 1,
+      "8": 14,
+      "4": 14,
+      "-2": 91
+    },
+    "projection_eigenvalues": {
+      "8": 1,
+      "2": 14,
+      "-2": 14,
+      "-8": 1
+    },
+    "route": {
+      "1": {
+        "components": {
+          "1": 240
+        },
+        "degree": {
+          "0": 240
+        }
+      },
+      "7": {
+        "components": {
+          "1": 240
+        },
+        "degree": {
+          "0": 240
+        }
+      },
+      "8": {
+        "components": {
+          "1": 240
+        },
+        "degree": {
+          "0": 240
+        }
+      },
+      "10": {
+        "components": {
+          "1": 240
+        },
+        "degree": {
+          "0": 240
+        }
+      },
+      "12": {
+        "components": {
+          "120": 2
+        },
+        "degree": {
+          "14": 240
+        }
+      },
+      "14": {
+        "components": {
+          "120": 2
+        },
+        "degree": {
+          "14": 240
+        }
+      },
+      "16": {
+        "components": {
+          "240": 1
+        },
+        "degree": {
+          "42": 240
+        }
+      }
+    }
+  }
+}
