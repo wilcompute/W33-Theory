@@ -1,0 +1,117 @@
+{
+  "within_gap_coefficient": "657472069/96446700",
+  "between_gap_coefficient": "84793392739087802123/992537812035000000",
+  "between_to_within_coefficient": 12.53213361494265,
+  "leading_ratios_at_h": {
+    "0.01": 1.253213361494265e-07,
+    "0.05": 7.832583509339158e-05,
+    "0.1": 0.0012532133614942653
+  },
+  "zero_configurations": 240,
+  "unoriented_color_pairs": 120,
+  "stabilizer_size": 21,
+  "barriers": [
+    {
+      "width": 12,
+      "orbit_size": 7,
+      "minimax_shortest": 6,
+      "histories_at_minimax": 209088,
+      "coefficient": 1.1361578796025853,
+      "ratio": "657472069/578680200"
+    },
+    {
+      "width": 16,
+      "orbit_size": 21,
+      "minimax_shortest": 5,
+      "histories_at_minimax": 663552,
+      "coefficient": 1.5191615770707123,
+      "ratio": "94992994393504505159/62529882158205000000"
+    },
+    {
+      "width": 16,
+      "orbit_size": 7,
+      "minimax_shortest": 5,
+      "histories_at_minimax": 663552,
+      "coefficient": 1.5447219922948017,
+      "ratio": "64394189430254396051/41686588105470000000"
+    },
+    {
+      "width": 12,
+      "orbit_size": 7,
+      "minimax_shortest": 6,
+      "histories_at_minimax": 209088,
+      "coefficient": 1.1361578796025853,
+      "ratio": "657472069/578680200"
+    }
+  ],
+  "width12_line_graph_spectrum": {
+    "14": 1,
+    "8": 14,
+    "4": 14,
+    "-2": 91
+  },
+  "projection_eigenvalues": {
+    "8": 1,
+    "2": 14,
+    "-2": 14,
+    "-8": 1
+  },
+  "route": {
+    "1": {
+      "components": {
+        "1": 240
+      },
+      "degree": {
+        "0": 240
+      }
+    },
+    "7": {
+      "components": {
+        "1": 240
+      },
+      "degree": {
+        "0": 240
+      }
+    },
+    "8": {
+      "components": {
+        "1": 240
+      },
+      "degree": {
+        "0": 240
+      }
+    },
+    "10": {
+      "components": {
+        "1": 240
+      },
+      "degree": {
+        "0": 240
+      }
+    },
+    "12": {
+      "components": {
+        "120": 2
+      },
+      "degree": {
+        "14": 240
+      }
+    },
+    "14": {
+      "components": {
+        "120": 2
+      },
+      "degree": {
+        "14": 240
+      }
+    },
+    "16": {
+      "components": {
+        "240": 1
+      },
+      "degree": {
+        "42": 240
+      }
+    }
+  }
+}

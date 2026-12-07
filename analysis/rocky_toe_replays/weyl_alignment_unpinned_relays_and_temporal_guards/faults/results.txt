@@ -1,0 +1,8 @@
+schedule_independent_carrier_quadric [(1, 7), (1, 3689), (16, 2542), (23, 3831), (29, 10), (29, 2460)]
+physical_witness {'quadric': 7, 'carrier': 1, 'inject_check': 1, 'erase_check': 28, 'inherited_syndrome': [1, 2, 10, 21, 28]}
+terminal_separator_point_indices [0, 1, 4, 8, 10, 11, 12, 13, 14, 15, 19, 20, 24, 25, 26, 27, 29, 30, 31, 33, 34, 35, 37, 38, 39]
+{'gaps': [], 'terminal_rounds': 0, 'classes': [(790, 6, 1011, 287309835, (335554055, 218113542)), (5920, 8, 1305, 287309835, (335554055, 218113542)), (22359, 72, 26016, 185614360, (518146121, 304758857))]}
+{'gaps': [13, 24], 'terminal_rounds': 0, 'classes': [(462, 0, 0, None, None), (749, 0, 228, None, (335554055, 218113542)), (2015, 14, 3322, 53157897, (15752262, 532700230))]}
+{'gaps': [13, 24, 29], 'terminal_rounds': 0, 'classes': [(462, 0, 0, None, None), (52, 0, 0, None, None), (1986, 14, 3304, 53157897, (15752262, 532700230))]}
+{'gaps': [13, 24], 'terminal_rounds': 2, 'classes': [(462, 0, 0, None, None), (29, 0, 0, None, None), (0, 0, 0, None, None)]}
+reuse_readout_only_single_burst_witness {'quadric': 3186, 'faults': (('recycle-root', 2), ('fresh-rail', 12))}
