@@ -1,0 +1,5 @@
+# Frozen output and parallel reconciliation
+
+results.json.gz is the exact gzip-compressed server output of verify.py. Uncompressed SHA256: 1a4e30b8fe5db004c060aeaf72211b9cda9d37df776a9fb2c8695c06fbb35802.
+
+Incoming 4054ee7a independently derived the open-line relay and irrational two-clock uniqueness; it is now preserved in the ancestry. Our distinct results are the closed-cycle minimization and staircase-tableau count, general integer rounding theorem, dimensional torus scaling, and bounded noncommuting Hamiltonian stability bound. The parallel line relay has endpoint-complement symmetry and therefore equal diagonal shifts in its supplied comparator; the present cycle counterterm does not enforce this symmetry. Do not conflate these models or claim a full cycle gap. Both clock uniqueness proofs are instances of dense-subgroup identifiability, not independent physical derivations of time. The parallel Ising velocity bound and pair-burst repair are complementary; not independently replayed here.
