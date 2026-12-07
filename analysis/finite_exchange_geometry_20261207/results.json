@@ -1,0 +1,1099 @@
+{
+  "dimensions": [
+    {
+      "family": "MGG",
+      "side": 4,
+      "vertices": 16,
+      "degree": 8,
+      "mean_hops": 1.6875,
+      "max_hops": 3,
+      "normalized_electric_energy": 0.24441964285714285,
+      "residual": 7.911556306605241e-17
+    },
+    {
+      "family": "2-torus",
+      "side": 4,
+      "vertices": 16,
+      "degree": 4,
+      "mean_hops": 2,
+      "max_hops": 4,
+      "normalized_electric_energy": 0.2682291666666667,
+      "residual": 1.3073877870179422e-16
+    },
+    {
+      "family": "MGG",
+      "side": 8,
+      "vertices": 64,
+      "degree": 8,
+      "mean_hops": 2.625,
+      "max_hops": 4,
+      "normalized_electric_energy": 0.2905037993226799,
+      "residual": 4.729213817570992e-16
+    },
+    {
+      "family": "2-torus",
+      "side": 8,
+      "vertices": 64,
+      "degree": 4,
+      "mean_hops": 4,
+      "max_hops": 8,
+      "normalized_electric_energy": 0.3792946866246501,
+      "residual": 2.1458045577019697e-16
+    },
+    {
+      "family": "MGG",
+      "side": 16,
+      "vertices": 256,
+      "degree": 8,
+      "mean_hops": 3.6484375,
+      "max_hops": 6,
+      "normalized_electric_energy": 0.30725901238988246,
+      "residual": 4.675662342579016e-13
+    },
+    {
+      "family": "2-torus",
+      "side": 16,
+      "vertices": 256,
+      "degree": 4,
+      "mean_hops": 8,
+      "max_hops": 16,
+      "normalized_electric_energy": 0.48992449459614906,
+      "residual": 7.44436229544861e-14
+    },
+    {
+      "family": "MGG",
+      "side": 24,
+      "vertices": 576,
+      "degree": 8,
+      "mean_hops": 4.241319444444445,
+      "max_hops": 7,
+      "normalized_electric_energy": 0.31135508755308716,
+      "residual": 5.918057311476839e-13
+    },
+    {
+      "family": "2-torus",
+      "side": 24,
+      "vertices": 576,
+      "degree": 4,
+      "mean_hops": 12,
+      "max_hops": 24,
+      "normalized_electric_energy": 0.5545182117123619,
+      "residual": 2.659443393605916e-13
+    },
+    {
+      "family": "MGG",
+      "side": 32,
+      "vertices": 1024,
+      "degree": 8,
+      "mean_hops": 4.677734375,
+      "max_hops": 8,
+      "normalized_electric_energy": 0.3129887083919697,
+      "residual": 4.3572299877414277e-13
+    },
+    {
+      "family": "2-torus",
+      "side": 32,
+      "vertices": 1024,
+      "degree": 4,
+      "mean_hops": 16,
+      "max_hops": 32,
+      "normalized_electric_energy": 0.6003261936789452,
+      "residual": 5.592087368626068e-13
+    },
+    {
+      "family": "3-torus",
+      "side": 4,
+      "vertices": 64,
+      "degree": 6,
+      "mean_hops": 3,
+      "max_hops": 6,
+      "normalized_electric_energy": 0.19752604166666693,
+      "residual": 5.318561465113243e-17
+    },
+    {
+      "family": "3-torus",
+      "side": 6,
+      "vertices": 216,
+      "degree": 6,
+      "mean_hops": 4.5,
+      "max_hops": 9,
+      "normalized_electric_energy": 0.2153651261290148,
+      "residual": 3.6592284305183524e-16
+    },
+    {
+      "family": "3-torus",
+      "side": 8,
+      "vertices": 512,
+      "degree": 6,
+      "mean_hops": 6,
+      "max_hops": 12,
+      "normalized_electric_energy": 0.2246056253902775,
+      "residual": 4.313664267803482e-16
+    },
+    {
+      "family": "3-torus",
+      "side": 10,
+      "vertices": 1000,
+      "degree": 6,
+      "mean_hops": 7.5,
+      "max_hops": 15,
+      "normalized_electric_energy": 0.23019975126275552,
+      "residual": 4.888308755826125e-13
+    },
+    {
+      "family": "4-torus",
+      "side": 3,
+      "vertices": 81,
+      "degree": 8,
+      "mean_hops": 2.6666666666666665,
+      "max_hops": 4,
+      "normalized_electric_energy": 0.14266117969821682,
+      "residual": 5.812126222352033e-16
+    },
+    {
+      "family": "4-torus",
+      "side": 4,
+      "vertices": 256,
+      "degree": 8,
+      "mean_hops": 4,
+      "max_hops": 8,
+      "normalized_electric_energy": 0.14707263764880976,
+      "residual": 1.6195585455797617e-16
+    },
+    {
+      "family": "4-torus",
+      "side": 5,
+      "vertices": 625,
+      "degree": 8,
+      "mean_hops": 4.8,
+      "max_hops": 8,
+      "normalized_electric_energy": 0.14963547049442014,
+      "residual": 8.201507091871687e-15
+    }
+  ],
+  "capacity": [
+    {
+      "k": 2,
+      "paths": "2",
+      "amplitude_coefficient": "2",
+      "gap_coefficient": "4",
+      "barrier": 1
+    },
+    {
+      "k": 3,
+      "paths": "6",
+      "amplitude_coefficient": "4",
+      "gap_coefficient": "8",
+      "barrier": 1
+    },
+    {
+      "k": 4,
+      "paths": "24",
+      "amplitude_coefficient": "8",
+      "gap_coefficient": "16",
+      "barrier": 1
+    },
+    {
+      "k": 5,
+      "paths": "120",
+      "amplitude_coefficient": "16",
+      "gap_coefficient": "32",
+      "barrier": 1
+    },
+    {
+      "k": 6,
+      "paths": "720",
+      "amplitude_coefficient": "32",
+      "gap_coefficient": "64",
+      "barrier": 1
+    },
+    {
+      "k": 7,
+      "paths": "5040",
+      "amplitude_coefficient": "64",
+      "gap_coefficient": "128",
+      "barrier": 1
+    },
+    {
+      "k": 8,
+      "paths": "40320",
+      "amplitude_coefficient": "128",
+      "gap_coefficient": "256",
+      "barrier": 1
+    },
+    {
+      "k": 9,
+      "paths": "362880",
+      "amplitude_coefficient": "256",
+      "gap_coefficient": "512",
+      "barrier": 1
+    },
+    {
+      "k": 10,
+      "paths": "3628800",
+      "amplitude_coefficient": "512",
+      "gap_coefficient": "1024",
+      "barrier": 1
+    },
+    {
+      "k": 11,
+      "paths": "39916800",
+      "amplitude_coefficient": "1024",
+      "gap_coefficient": "2048",
+      "barrier": 1
+    },
+    {
+      "k": 12,
+      "paths": "479001600",
+      "amplitude_coefficient": "2048",
+      "gap_coefficient": "4096",
+      "barrier": 1
+    },
+    {
+      "k": 13,
+      "paths": "6227020800",
+      "amplitude_coefficient": "4096",
+      "gap_coefficient": "8192",
+      "barrier": 1
+    },
+    {
+      "k": 14,
+      "paths": "87178291200",
+      "amplitude_coefficient": "8192",
+      "gap_coefficient": "16384",
+      "barrier": 1
+    }
+  ],
+  "gapChecks": [
+    {
+      "k": 2,
+      "r": 0.35,
+      "gap": 0.22065556157337016,
+      "lo": 0.2149875,
+      "hi": 0.23124529730967425
+    },
+    {
+      "k": 2,
+      "r": 0.6,
+      "gap": 0.562049935181331,
+      "lo": 0.4608,
+      "hi": 0.6173949065130319
+    },
+    {
+      "k": 2,
+      "r": 0.85,
+      "gap": 0.9723082923316021,
+      "lo": 0.40098750000000005,
+      "hi": 1.1010023141624188
+    },
+    {
+      "k": 3,
+      "r": 0.35,
+      "gap": 0.07559723266332127,
+      "lo": 0.07524562499999998,
+      "hi": 0.0804002192265322
+    },
+    {
+      "k": 3,
+      "r": 0.6,
+      "gap": 0.3025463618544819,
+      "lo": 0.27647999999999995,
+      "hi": 0.35395570368600954
+    },
+    {
+      "k": 3,
+      "r": 0.85,
+      "gap": 0.6488350255614809,
+      "lo": 0.34083937500000006,
+      "hi": 0.8198348267194958
+    },
+    {
+      "k": 4,
+      "r": 0.35,
+      "gap": 0.026356099305954298,
+      "lo": 0.026335968749999997,
+      "hi": 0.028117366382557102
+    },
+    {
+      "k": 4,
+      "r": 0.6,
+      "gap": 0.1727472700337148,
+      "lo": 0.165888,
+      "hi": 0.20912367444839317
+    },
+    {
+      "k": 4,
+      "r": 0.85,
+      "gap": 0.4686591631342401,
+      "lo": 0.28971346875000004,
+      "hi": 0.644789364415252
+    },
+    {
+      "k": 5,
+      "r": 0.35,
+      "gap": 0.009218673866169477,
+      "lo": 0.009217589062499998,
+      "hi": 0.009840105850339684
+    },
+    {
+      "k": 5,
+      "r": 0.6,
+      "gap": 0.1013270736768321,
+      "lo": 0.09953279999999998,
+      "hi": 0.12479386244602164
+    },
+    {
+      "k": 5,
+      "r": 0.85,
+      "gap": 0.3548189816573404,
+      "lo": 0.24625644843750005,
+      "hi": 0.5216321905743516
+    },
+    {
+      "k": 6,
+      "r": 0.35,
+      "gap": 0.0032262122373932826,
+      "lo": 0.003226156171874999,
+      "hi": 0.00344399536360967
+    },
+    {
+      "k": 6,
+      "r": 0.6,
+      "gap": 0.06018150896968791,
+      "lo": 0.05971967999999999,
+      "hi": 0.07473098085076064
+    },
+    {
+      "k": 6,
+      "r": 0.85,
+      "gap": 0.27698263830618347,
+      "lo": 0.20931798117187503,
+      "hi": 0.42903487244234745
+    },
+    {
+      "k": 7,
+      "r": 0.35,
+      "gap": 0.0011291574740095775,
+      "lo": 0.0011291546601562496,
+      "hi": 0.00120539659009791
+    },
+    {
+      "k": 7,
+      "r": 0.6,
+      "gap": 0.03594849750902893,
+      "lo": 0.03583180799999999,
+      "hi": 0.04480731988167739
+    },
+    {
+      "k": 7,
+      "r": 0.85,
+      "gap": 0.22084221273042465,
+      "lo": 0.17792028399609375,
+      "hi": 0.3565676971894464
+    },
+    {
+      "k": 8,
+      "r": 0.35,
+      "gap": 0.00039520426921055486,
+      "lo": 0.00039520413105468736,
+      "hi": 0.00042188872990974005
+    },
+    {
+      "k": 8,
+      "r": 0.6,
+      "gap": 0.021528057438911122,
+      "lo": 0.02149908479999999,
+      "hi": 0.026877647507308925
+    },
+    {
+      "k": 8,
+      "r": 0.85,
+      "gap": 0.17877844086925185,
+      "lo": 0.1512322413966797,
+      "hi": 0.2983776502610388
+    },
+    {
+      "k": 9,
+      "r": 0.35,
+      "gap": 0.00013832145237559294,
+      "lo": 0.00013832144586914055,
+      "hi": 0.00014766105218313338
+    },
+    {
+      "k": 9,
+      "r": 0.6,
+      "gap": 0.012906535428684923,
+      "lo": 0.012899450879999996,
+      "hi": 0.016125132454667918
+    },
+    {
+      "k": 9,
+      "r": 0.85,
+      "gap": 0.14636283842880898,
+      "lo": 0.12854740518717775,
+      "hi": 0.2508448007165992
+    },
+    {
+      "k": 10,
+      "r": 0.35,
+      "gap": 0.0000484125058566379,
+      "lo": 0.00004841250605419919,
+      "hi": 0.000051681368123240484
+    },
+    {
+      "k": 10,
+      "r": 0.6,
+      "gap": 0.007741380679667983,
+      "lo": 0.007739670527999997,
+      "hi": 0.009674765023985609
+    },
+    {
+      "k": 10,
+      "r": 0.85,
+      "gap": 0.12084490246154599,
+      "lo": 0.10926529440910107,
+      "hi": 0.21156056745242863
+    }
+  ],
+  "repChecks": [
+    {
+      "a": [
+        2,
+        1
+      ],
+      "b": [],
+      "dimension": 2,
+      "checks": 6,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "a": [
+        3,
+        2,
+        1
+      ],
+      "b": [],
+      "dimension": 16,
+      "checks": 240,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "a": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "b": [],
+      "dimension": 768,
+      "checks": 34560,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "a": [
+        1
+      ],
+      "b": [
+        2,
+        1
+      ],
+      "dimension": 8,
+      "checks": 48,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "a": [
+        2,
+        1
+      ],
+      "b": [
+        2,
+        1
+      ],
+      "dimension": 80,
+      "checks": 1200,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "a": [
+        2,
+        1
+      ],
+      "b": [
+        3,
+        2,
+        1
+      ],
+      "dimension": 2688,
+      "checks": 96768,
+      "residual": 1.1102230246251565e-16
+    }
+  ],
+  "decompositions": [
+    {
+      "a": [
+        1
+      ],
+      "b": [
+        2,
+        1
+      ],
+      "dimension": 8,
+      "irreps": [
+        {
+          "shape": [
+            3,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 3
+        },
+        {
+          "shape": [
+            2,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 2
+        },
+        {
+          "shape": [
+            2,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 3
+        }
+      ]
+    },
+    {
+      "a": [
+        2,
+        1
+      ],
+      "b": [
+        2,
+        1
+      ],
+      "dimension": 80,
+      "irreps": [
+        {
+          "shape": [
+            4,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 9
+        },
+        {
+          "shape": [
+            4,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 10
+        },
+        {
+          "shape": [
+            3,
+            3
+          ],
+          "multiplicity": 1,
+          "dimension": 5
+        },
+        {
+          "shape": [
+            3,
+            2,
+            1
+          ],
+          "multiplicity": 2,
+          "dimension": 16
+        },
+        {
+          "shape": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 10
+        },
+        {
+          "shape": [
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 5
+        },
+        {
+          "shape": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 9
+        }
+      ]
+    },
+    {
+      "a": [
+        2,
+        1
+      ],
+      "b": [
+        3,
+        2,
+        1
+      ],
+      "dimension": 2688,
+      "irreps": [
+        {
+          "shape": [
+            5,
+            3,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 162
+        },
+        {
+          "shape": [
+            5,
+            2,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 120
+        },
+        {
+          "shape": [
+            5,
+            2,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 189
+        },
+        {
+          "shape": [
+            4,
+            4,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 84
+        },
+        {
+          "shape": [
+            4,
+            3,
+            2
+          ],
+          "multiplicity": 2,
+          "dimension": 168
+        },
+        {
+          "shape": [
+            4,
+            3,
+            1,
+            1
+          ],
+          "multiplicity": 2,
+          "dimension": 216
+        },
+        {
+          "shape": [
+            4,
+            2,
+            2,
+            1
+          ],
+          "multiplicity": 2,
+          "dimension": 216
+        },
+        {
+          "shape": [
+            4,
+            2,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 189
+        },
+        {
+          "shape": [
+            3,
+            3,
+            3
+          ],
+          "multiplicity": 1,
+          "dimension": 42
+        },
+        {
+          "shape": [
+            3,
+            3,
+            2,
+            1
+          ],
+          "multiplicity": 2,
+          "dimension": 168
+        },
+        {
+          "shape": [
+            3,
+            3,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 120
+        },
+        {
+          "shape": [
+            3,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 84
+        },
+        {
+          "shape": [
+            3,
+            2,
+            2,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 162
+        }
+      ]
+    }
+  ],
+  "naive_braid_fails": true,
+  "braid": [
+    {
+      "theta": 1.5707963267948966,
+      "d": 2,
+      "braid_residual": 3.3306690738754696e-16,
+      "unitarity_residual": 3.3306690738754696e-16
+    },
+    {
+      "theta": 1.2566370614359172,
+      "d": 1.6180339887498947,
+      "braid_residual": 2.220446049250313e-16,
+      "unitarity_residual": 1.3877787807814457e-16
+    },
+    {
+      "theta": 1.2217304763960306,
+      "d": 1.5320888862379558,
+      "braid_residual": 2.482534153247273e-16,
+      "unitarity_residual": 2.220446049250313e-16
+    }
+  ],
+  "clock": {
+    "energies": [
+      -2.414213562373095,
+      0.41421356237309515,
+      -0.41421356237309515,
+      2.414213562373095
+    ],
+    "stationarity_residual": 3.1401849173675503e-16,
+    "qfi": 12,
+    "clockChecks": [
+      {
+        "t": 0,
+        "condition_probability": 0.25,
+        "overlap_squared": 1
+      },
+      {
+        "t": 0.2,
+        "condition_probability": 0.25,
+        "overlap_squared": 0.8857154560196215
+      },
+      {
+        "t": 1,
+        "condition_probability": 0.25,
+        "overlap_squared": 0.007099197876043814
+      },
+      {
+        "t": 3.141592653589793,
+        "condition_probability": 0.25,
+        "overlap_squared": 0.07089190716559124
+      },
+      {
+        "t": 2.221441469079183,
+        "condition_probability": 0.25,
+        "overlap_squared": 0.36687232897929223
+      },
+      {
+        "t": 17.4,
+        "condition_probability": 0.25,
+        "overlap_squared": 0.010947354351607198
+      },
+      {
+        "t": 219.9114857512855,
+        "condition_probability": 0.25,
+        "overlap_squared": 0.999748258349856
+      }
+    ],
+    "clockAlias": [
+      {
+        "p": 1,
+        "q": 1,
+        "trace_distance": 0.9639025328498774,
+        "copies_for_equal_prior_error_at_most_0_05": 1
+      },
+      {
+        "p": 3,
+        "q": 2,
+        "trace_distance": 0.5132883971570616,
+        "copies_for_equal_prior_error_at_most_0_05": 6
+      },
+      {
+        "p": 7,
+        "q": 5,
+        "trace_distance": 0.22141584737648265,
+        "copies_for_equal_prior_error_at_most_0_05": 34
+      },
+      {
+        "p": 17,
+        "q": 12,
+        "trace_distance": 0.09234808680334707,
+        "copies_for_equal_prior_error_at_most_0_05": 194
+      },
+      {
+        "p": 41,
+        "q": 29,
+        "trace_distance": 0.03829704174885069,
+        "copies_for_equal_prior_error_at_most_0_05": 1132
+      },
+      {
+        "p": 99,
+        "q": 70,
+        "trace_distance": 0.015866368524169526,
+        "copies_for_equal_prior_error_at_most_0_05": 6597
+      },
+      {
+        "p": 239,
+        "q": 169,
+        "trace_distance": 0.006572293487310173,
+        "copies_for_equal_prior_error_at_most_0_05": 38447
+      },
+      {
+        "p": 577,
+        "q": 408,
+        "trace_distance": 0.002722349334619095,
+        "copies_for_equal_prior_error_at_most_0_05": 224084
+      }
+    ]
+  },
+  "curvature": {
+    "energy": 0.34752754010695186,
+    "field": [
+      0.3417647058823529,
+      -0.05823529411764706,
+      -0.083048128342246,
+      -0.33304812834224595,
+      0.325187165775401
+    ],
+    "gradient_residual": 6.6637121168278135e-12,
+    "hessian_residual": 7.21627618771592e-12,
+    "hessian_eigenvalues": [
+      -0.15221078755935358,
+      -0.11054220940373204,
+      -9.148585394458117e-18,
+      -1.0701572727150248e-18,
+      6.811420273104898e-20
+    ],
+    "scale_null_residual": 1.6457031883953286e-17
+  },
+  "graphQuantum": {
+    "physical_basis": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        -1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        2,
+        -1,
+        -1,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        0,
+        -1
+      ]
+    ],
+    "dimension": 10,
+    "geometry_directed_moves": 6,
+    "matter_directed_moves": 16,
+    "blocked_flux_states": 4,
+    "commutator_max": 1,
+    "static_bias": [
+      {
+        "h": 0.01,
+        "path": -0.00009999500049993751,
+        "triangle": -0.0001999700096627184,
+        "bias": -0.00009997500916278089,
+        "bias_over_h2": -0.9997500916278088
+      },
+      {
+        "h": 0.02,
+        "path": -0.00039992003198400887,
+        "triangle": -0.0007995206176573226,
+        "bias": -0.00039960058567331373,
+        "bias_over_h2": -0.9990014641832843
+      },
+      {
+        "h": 0.05,
+        "path": -0.002496882788171069,
+        "triangle": -0.004981399516217319,
+        "bias": -0.00248451672804625,
+        "bias_over_h2": -0.9938066912184998
+      },
+      {
+        "h": 0.1,
+        "path": -0.0099504938362078,
+        "triangle": -0.01970928897539762,
+        "bias": -0.009758795139189818,
+        "bias_over_h2": -0.9758795139189816
+      },
+      {
+        "h": 0.2,
+        "path": -0.03923048454132638,
+        "triangle": -0.07573309851573225,
+        "bias": -0.036502613974405865,
+        "bias_over_h2": -0.9125653493601464
+      }
+    ],
+    "spectrum": [
+      -0.18677084835885002,
+      0.07124795659966493,
+      0.8643612909714521,
+      0.997266345504022,
+      1.1346488434083866,
+      1.8907575090759132,
+      2.000773645991397,
+      2.148605994496869,
+      3.039235206834408,
+      3.0398740554767425
+    ],
+    "trajectories": [
+      {
+        "t": 0,
+        "norm": 1,
+        "triangle_probability": 0,
+        "electric_energy": 0,
+        "energy": 0
+      },
+      {
+        "t": 1,
+        "norm": 0.9999999999999998,
+        "triangle_probability": 0.01675180680929455,
+        "electric_energy": 0.03668147485346821,
+        "energy": -3.469446951953614e-18
+      },
+      {
+        "t": 2,
+        "norm": 0.9999999999999991,
+        "triangle_probability": 0.06536987969155864,
+        "electric_energy": 0.11196761997211566,
+        "energy": 6.245004513516506e-17
+      },
+      {
+        "t": 3,
+        "norm": 0.9999999999999982,
+        "triangle_probability": 0.14174232402984113,
+        "electric_energy": 0.15422621909687867,
+        "energy": 1.734723475976807e-16
+      },
+      {
+        "t": 4,
+        "norm": 0.9999999999999991,
+        "triangle_probability": 0.24061345186268507,
+        "electric_energy": 0.12371783835283143,
+        "energy": 1.5785983631388945e-16
+      },
+      {
+        "t": 5,
+        "norm": 0.9999999999999987,
+        "triangle_probability": 0.35596339916737246,
+        "electric_energy": 0.05308538884884264,
+        "energy": 1.3530843112619095e-16
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "cases": [
+    {
+      "vertices": 3,
+      "edges": 2,
+      "C": 1,
+      "flows": 9,
+      "checked": 9,
+      "allowed": 9
+    },
+    {
+      "vertices": 3,
+      "edges": 2,
+      "C": 2,
+      "flows": 25,
+      "checked": 25,
+      "allowed": 25
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "C": 1,
+      "flows": 27,
+      "checked": 19,
+      "allowed": 19
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "C": 2,
+      "flows": 125,
+      "checked": 61,
+      "allowed": 61
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "C": 1,
+      "flows": 81,
+      "checked": 85,
+      "allowed": 65
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "C": 2,
+      "flows": 625,
+      "checked": 489,
+      "allowed": 369
+    },
+    {
+      "vertices": 4,
+      "edges": 5,
+      "C": 1,
+      "flows": 243,
+      "checked": 135,
+      "allowed": 115
+    },
+    {
+      "vertices": 4,
+      "edges": 5,
+      "C": 2,
+      "flows": 3125,
+      "checked": 813,
+      "allowed": 693
+    },
+    {
+      "vertices": 4,
+      "edges": 6,
+      "C": 1,
+      "flows": 729,
+      "checked": 231,
+      "allowed": 201
+    },
+    {
+      "vertices": 4,
+      "edges": 6,
+      "C": 2,
+      "flows": 15625,
+      "checked": 1469,
+      "allowed": 1289
+    }
+  ],
+  "total_demands": 3336,
+  "total_flows": 20614,
+  "scope": "All integer balanced demands inside vertex degree bounds; symmetric integral capacity; every cut condition iff legal flux."
+}
