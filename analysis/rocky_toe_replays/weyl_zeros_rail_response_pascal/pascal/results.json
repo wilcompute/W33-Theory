@@ -1,0 +1,142 @@
+{
+  "geometry": [
+    {
+      "degree": 3,
+      "n": 7,
+      "layers": 1,
+      "verticesByTorusCount": {
+        "7": 1
+      },
+      "shortTriangles": 0,
+      "homology": {
+        "b1": 2,
+        "b2": 1,
+        "extraCycles": 0
+      },
+      "fourierResidual": 0
+    },
+    {
+      "degree": 4,
+      "n": 15,
+      "layers": 2,
+      "verticesByTorusCount": {
+        "15": 2
+      },
+      "shortTriangles": 5,
+      "homology": null,
+      "fourierResidual": 3.552713678800501e-15
+    },
+    {
+      "degree": 5,
+      "n": 31,
+      "layers": 5,
+      "verticesByTorusCount": {
+        "31": 5
+      },
+      "shortTriangles": 0,
+      "homology": {
+        "b1": 130,
+        "b2": 5,
+        "extraCycles": 120
+      },
+      "fourierResidual": 7.105427357601002e-15,
+      "directions": [
+        {
+          "a": 1,
+          "b": 18,
+          "components": 1
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "components": 1
+        },
+        {
+          "a": 4,
+          "b": 10,
+          "components": 1
+        },
+        {
+          "a": 7,
+          "b": 22,
+          "components": 1
+        },
+        {
+          "a": 8,
+          "b": 20,
+          "components": 1
+        }
+      ]
+    },
+    {
+      "degree": 7,
+      "n": 127,
+      "layers": 21,
+      "verticesByTorusCount": {
+        "127": 21
+      },
+      "shortTriangles": 0,
+      "homology": {
+        "b1": 2562,
+        "b2": 21,
+        "extraCycles": 2520
+      },
+      "fourierResidual": 5.684341886080802e-14
+    },
+    {
+      "degree": 9,
+      "n": 511,
+      "layers": 85,
+      "verticesByTorusCount": {
+        "7": 73,
+        "73": 21,
+        "511": 81
+      },
+      "shortTriangles": 0,
+      "homology": {
+        "b1": 43100,
+        "b2": 175,
+        "extraCycles": 42750
+      },
+      "fourierResidual": 2.0463630789890885e-12
+    }
+  ],
+  "weights": [
+    {
+      "frequency": 0.01,
+      "pole": 0.7500159989760655,
+      "zero": 0.0018859238400940116
+    },
+    {
+      "frequency": 0.001,
+      "pole": 0.7500001599998976,
+      "zero": 0.000018905537404616334
+    },
+    {
+      "frequency": 0.0001,
+      "pole": 0.7500000016,
+      "zero": 1.890600155177726e-7
+    }
+  ],
+  "code": {
+    "edgeCount": 465,
+    "vertexRank": 30,
+    "faceRank": 305,
+    "logical": 130,
+    "dualGirth": 6,
+    "triangle": [
+      0,
+      1,
+      2
+    ],
+    "splitStar": [
+      1,
+      13,
+      14,
+      17,
+      18,
+      30
+    ],
+    "pairing": 1
+  }
+}

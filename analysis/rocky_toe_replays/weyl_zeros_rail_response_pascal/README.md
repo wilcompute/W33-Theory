@@ -1,0 +1,18 @@
+# Weyl poles, moving rails, gauge response, and shorter fault guards
+
+2026-12-07 research continuation. This additive packet starts from master `b8e662e` and extends `ed64189`. The two incoming parallel reports `403ba54` and `b8e662e` were read: their vectorlike open-chain mass bounds are distinct from our slow/fast Weyl problem, and their strict finite-coupling static magnetic phase ordering is extended here by an explicit Hessian. Their coherent history and causal-set results do not fix the continuum gravity matching. No exhaustive weekly history audit is claimed.
+
+## Five fronts carried out
+
+1. [Weyl pole versus zero](weyl/README.md). Two finite-range matched controls give finite residue or a projected zero with the same sphere Chern. In the supplied actual fast-only Hubbard model, derive the exact 3:1 residue ratio if a pole exists, control the second-order infrared tail and replay the second-order spin-trace frequency derivative on three grids. No finite-U all-order pole claimed.
+2. [Bare rail dynamics](rail/README.md). Exact wall variables prove a hard gap over an exponentially split doublet for sufficiently weak, nonzero bare local perturbations. Resolvent and Markov path formulas give a strictly enhanced leading tunnelling amplitude at intermediate magnetic mobility, returning to baseline as mobility vanishes or goes to infinity at fixed size. These statements have different coupling domains.
+3. [Gravity matching](gravity/README.md). One specified heavy spin-two mediator fixes both elastic and inelastic curvature responses, including two amplitude ratios, without independently fitting the four directions. It is a comparator to match or reject, not a native mediator derivation.
+4. [Half-filled reciprocal Wilson disk](band_pump/README.md). Replace the one-particle initial condition by a bare filled band or exact half-filled reciprocal ground state; audit Gauss, return fidelity, cut charge, hold, and the magnetic spectrum. The driven bond integral has an exact absorbed-work identity, so its value alone cannot diagnose Hall transport.
+5. [Fewer temporal phase guards](guard_publish/README.md). Shorten the added guard support from 988 to 429 without inheriting a phase alias on the tested fresh-cat model. Reused-root reset still gives exact collisions; no mixed-Pauli, noisy preparation or threshold claim.
+
+## Two independent additions
+
+- [Magnetic Hessian](response/README.md). A positive many-body ground vector supplies weighted conductances on a configuration graph. Static magnetic response is the minimized quadratic energy of those conductances with the inserted phase; on a single cycle the curvature is twice its series conductance. This gives more than a nonnegative energy ordering while still not being a propagating photon.
+- [Gaussian Pascal tori](pascal/README.md). Pair completion by field addition and reciprocal addition builds triangulated torus layers. Five tori partition the 465 edges of the 31-point row; gluing them at shared vertices creates 120 extra logical cycles in an exact ternary CSS code. The layer Laplacians commute and the uniform total one-particle spectrum is flat, which is a concrete constraint on proposed emergent propagation.
+
+Each subdirectory records assumptions, replay commands and scope. The scoped calculations were run in a cloud shell with Python/NumPy/SciPy or Node. No full CI or physical hardware replay. No experimentally tested Theory of Everything is claimed. The methodological result is that matching a projected topology, a current signal, or a spectrum does not establish that the associated physical operator has been identified.
