@@ -36,9 +36,9 @@ In the Brower-Chandrasekharan-Wiese construction the SU(2) link is an SO(5) irre
 | 1.0 | 1.0 | -0.946 | -0.081 | 1.2 | 12.0 |
 | any | small | -> -1 | -> 0 | | 17.5 (Lambda limit) |
 
-- **The thawing line.** Hilltop thawing always gives wa ~ -1.4 (1 + w0) with w >= -1. It cannot reach DESI's central point, which implies phantom crossing. The best chi^2 is ~8.8, against 17.5 for Lambda in the same metric.
+- **The thawing line.** Hilltop thawing always gives wa ~ -(1.5-2)(1 + w0) with w >= -1. (Runs whose field overshoots into oscillation, m/H0 >> 1, are excluded.) It cannot reach DESI's central point, which implies phantom crossing. The best chi^2 is ~8.8, against 17.5 for Lambda in the same metric.
 - **Coupling to dark matter does not help.** An interaction with dark matter (coupled quintessence, |beta| <= 0.1 as the CMB allows) does not move the fit toward the central point (best chi^2 unchanged). Larger couplings destabilise the matter era.
-- **Falsifiable prediction:** wa ~ -1.4 (1 + w0) and no phantom crossing. Confirmation of DESI's central (w0, wa) would exclude the model.
+- **Falsifiable prediction:** wa ~ -(1.5-2)(1 + w0) and no phantom crossing. Confirmation of DESI's central (w0, wa) would exclude the model.
 
 ## 4. Hierarchies as link phase-space areas (hypothesis and numerology, flagged)
 - **The scale.** The fitted dark-energy scale has ln(M_p^4/Lambda^4) = 277.3. The known e^{-2/alpha} relation gives 274.1, a factor ~25 in rho.
