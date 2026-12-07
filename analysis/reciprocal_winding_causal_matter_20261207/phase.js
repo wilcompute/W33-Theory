@@ -1,0 +1,9 @@
+// node phase.js > phase_results.json
+function phaseVerify(){
+const assert=(x,m)=>{if(!x)throw Error(m||"assert")},range=n=>Array.from({length:n},(_,i)=>i),mat=n=>range(n).map(()=>Array(n).fill(0));
+function eig(A){let n=A.length;A=A.map(r=>r.slice());for(let it=0;it<100*n*n;it++){let p=0,q=1,best=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.abs(A[i][j])>best){best=Math.abs(A[i][j]);p=i;q=j}if(best<1e-13)break;let th=.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(th),s=Math.sin(th),a=A[p][p],b=A[q][q],v=A[p][q];for(let i=0;i<n;i++)if(i!==p&&i!==q){let x=A[i][p],y=A[i][q];A[i][p]=A[p][i]=c*x-s*y;A[i][q]=A[q][i]=s*x+c*y}A[p][p]=c*c*a-2*s*c*v+s*s*b;A[q][q]=s*s*a+2*s*c*v+c*c*b;A[p][q]=A[q][p]=0}return A.map((r,i)=>r[i]).sort((a,b)=>a-b)}
+function ground(l,C,h,g,theta){let M=C*l,N=2*M+1,R=mat(N),I=mat(N);for(let i=0;i<N;i++){let z=Math.abs(i-M),a=Math.floor(z/l),b=z%l;R[i][i]=l*a*a+b*(2*a+1);if(i+1<N)R[i][i+1]=R[i+1][i]=-h;if(i+l<N){R[i][i+l]=R[i+l][i]=-g*Math.cos(theta);I[i][i+l]=g*Math.sin(theta);I[i+l][i]=-g*Math.sin(theta)}}let A=range(2*N).map(i=>range(2*N).map(j=>i<N?(j<N?R[i][j]:-I[i][j-N]):(j<N?I[i-N][j]:R[i-N][j-N])));let e=eig(A);assert(Math.abs(e[0]-e[1])<1e-10);return e[0]}
+let rows=[];for(let l of [3,4,5,6])for(let C of [1,2]){let h=.3,g=.2,base=ground(l,C,h,g,0),curves=[];for(let theta of [0,Math.PI/6,Math.PI/3,Math.PI/2,2*Math.PI/3,Math.PI]){let e=ground(l,C,h,g,theta);assert(e>=base-1e-11);if(theta>0)assert(e-base>1e-9);assert(Math.abs(e-ground(l,C,h,g,-theta))<1e-10);curves.push({theta,energy:e,excess:e-base})}let step=1e-5,slope=(ground(l,C,h,step,0)-ground(l,C,h,-step,0))/(2*step),slope90=(ground(l,C,h,step,Math.PI/2)-ground(l,C,h,-step,Math.PI/2))/(2*step);assert(Math.abs(slope90)<1e-9&&slope<0);rows.push({l,C,h,g,slope,slope90,curves})}
+return {rows};
+}
+console.log(JSON.stringify(phaseVerify(),null,2));
