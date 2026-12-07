@@ -1,0 +1,29 @@
+{
+ "cubic": {
+  "name": "simple cubic",
+  "z_p": 4,
+  "c_geom": 0.9999974537067633,
+  "isotropy_T": 2.360658409715391e-06,
+  "kappa": 0.9999949074200103,
+  "A_G": 0.0795778768026507,
+  "A_G_times_4pi": 1.0000050926059243,
+  "alpha_times_S": 0.1591561588635523,
+  "alpha_S_half_large_S_law": 0.3183123177271046,
+  "alpha_S_half_with_cubic_small_S_factor_0p90": 0.28648108595439414
+ },
+ "diamond": {
+  "name": "diamond (hexagon rings; pyrochlore QSI)",
+  "z_p": 6,
+  "c_geom": 2.309385752071479,
+  "isotropy_T": 1.5737725234108676e-06,
+  "kappa": 0.6666633744778494,
+  "A_G": 0.18377720601782452,
+  "A_G_times_4pi": 2.309412481291422,
+  "alpha_times_S": 0.19492645639396797,
+  "rings_per_cell": 4,
+  "rings_through_A0": 12,
+  "alpha_S_half_large_S_law": 0.38985291278793593,
+  "alpha_S_half_with_cubic_small_S_factor_0p90": 0.35086762150914236
+ },
+ "pace_qsi_alpha": 0.08
+}
