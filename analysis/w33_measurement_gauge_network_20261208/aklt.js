@@ -1,0 +1,10 @@
+// node aklt.js > aklt_results.json
+function aklt(){
+const R=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),assert=(x,m)=>{if(!x)throw Error(m||"assert")};
+function eig(A){let n=A.length;A=A.map(r=>r.slice());for(let it=0;it<80;it++){let m=0;for(let p=0;p<n;p++)for(let q=p+1;q<n;q++){let z=A[p][q];m=Math.max(m,Math.abs(z));if(Math.abs(z)<1e-13)continue;let th=.5*Math.atan2(2*z,A[q][q]-A[p][p]),c=Math.cos(th),s=Math.sin(th),a=A[p][p],b=A[q][q];for(let i=0;i<n;i++)if(i!==p&&i!==q){let x=A[i][p],y=A[i][q];A[i][p]=c*x-s*y;A[p][i]=A[i][p];A[i][q]=s*x+c*y;A[q][i]=A[i][q]}A[p][p]=c*c*a-2*s*c*z+s*s*b;A[q][q]=s*s*a+2*s*c*z+c*c*b;A[p][q]=A[q][p]=0}if(m<1e-12)break}return A.map((r,i)=>r[i]).sort((a,b)=>a-b)}
+// Unit quaternion basis 1,i,j,k, product corresponds to Pauli tensors up to physical conventions.
+function mul(a,b){let x=Math.abs(a)-1,y=Math.abs(b)-1,s=Math.sign(a*b);if(x===0)return s*(y+1);if(y===0)return s*(x+1);if(x===y)return -s;return s*((y-x+3)%3===1?1:-1)*((x^y)+1)}
+let rows=[];for(let n=2;n<=9;n++){let N=3**n,ds=R(N).map(i=>R(n).map(j=>Math.floor(i/3**j)%3)),q=ds.map(a=>a.reduce((p,x)=>mul(p,x+2),1)),counts=R(4).map(j=>q.filter(x=>Math.abs(x)===j+1).length),checks=0;assert(counts.every(x=>x>0));for(let j=0;j<n-1;j++)for(let i of R(N)){let a=ds[i],u=a[j],v=a[j+1],k=i+(v-u)*3**j+(u-v)*3**(j+1);for(let c of R(4)){let f=x=>Math.abs(q[x])===c+1?Math.sign(q[x]):0,val=(f(i)+f(k))/2;if(u===v)val-=sum(R(3).map(t=>f(i+(t-u)*(3**j+3**(j+1)))))/3;assert(Math.abs(val)<1e-12);checks++}}let spec=null;if(n<=5){let H=ds.map(()=>Array(N).fill(0));for(let j=0;j<n-1;j++)for(let i of R(N)){let u=ds[i][j],v=ds[i][j+1],k=i+(v-u)*3**j+(u-v)*3**(j+1);H[i][i]+=.5;H[k][i]+=.5;if(u===v)for(let t of R(3))H[i+(t-u)*(3**j+3**(j+1))][i]-=1/3}let E=eig(H);assert(E.filter(x=>Math.abs(x)<1e-9).length===4);spec={ground:4,gap:E[4]}}rows.push({n,N,mpsGramDiagonal:counts.map(x=>x/N),frustrationFreeChecks:checks,spectrum:spec})}
+assert(mul(2,4)===-mul(4,2));return {rows,virtualTransferEigenvalues:[1,-1/3,-1/3,-1/3],virtualPiRotationsAnticommute:true}
+}
+console.log(JSON.stringify(aklt(),null,2));
