@@ -1,0 +1,1047 @@
+{
+  "sectors": [
+    {
+      "N": 1,
+      "g": 0.1,
+      "sectors": 128,
+      "defectiveSectors": 127,
+      "strict": 127,
+      "ground": -0.08729833462074166,
+      "minDefectMagneticElectricCost": 0.042349360342423835,
+      "maximumDefectEnergyGain": -0.042349360342423835
+    },
+    {
+      "N": 1,
+      "g": 0.6,
+      "sectors": 128,
+      "defectiveSectors": 127,
+      "strict": 127,
+      "ground": -1.2000000000000008,
+      "minDefectMagneticElectricCost": 0.5282202112918661,
+      "maximumDefectEnergyGain": -0.5282202112918661
+    },
+    {
+      "N": 1,
+      "g": 1.2,
+      "sectors": 128,
+      "defectiveSectors": 127,
+      "strict": 127,
+      "ground": -2.6546573405388285,
+      "minDefectMagneticElectricCost": 1.1458565914753223,
+      "maximumDefectEnergyGain": -1.1458565914753223
+    },
+    {
+      "N": 2,
+      "g": 0.1,
+      "sectors": 2187,
+      "defectiveSectors": 2186,
+      "strict": 2186,
+      "ground": -0.08950549421330449,
+      "minDefectMagneticElectricCost": 0.0286484614332201,
+      "maximumDefectEnergyGain": -0.0286484614332201
+    },
+    {
+      "N": 2,
+      "g": 0.6,
+      "sectors": 2187,
+      "defectiveSectors": 2186,
+      "strict": 2186,
+      "ground": -1.320167493905143,
+      "minDefectMagneticElectricCost": 0.3366716167407908,
+      "maximumDefectEnergyGain": -0.3366716167407908
+    },
+    {
+      "N": 2,
+      "g": 1.2,
+      "sectors": 2187,
+      "defectiveSectors": 2186,
+      "strict": 2186,
+      "ground": -2.96966420899808,
+      "minDefectMagneticElectricCost": 0.706794633093017,
+      "maximumDefectEnergyGain": -0.706794633093017
+    },
+    {
+      "N": 3,
+      "g": 0.1,
+      "sectors": 16384,
+      "defectiveSectors": 16383,
+      "strict": 16383,
+      "ground": -0.09033992416343738,
+      "minDefectMagneticElectricCost": 0.02149483595240946,
+      "maximumDefectEnergyGain": -0.02149483595240946
+    },
+    {
+      "N": 3,
+      "g": 0.6,
+      "sectors": 16384,
+      "defectiveSectors": 16383,
+      "strict": 16383,
+      "ground": -1.3798791016979142,
+      "minDefectMagneticElectricCost": 0.25083284627620683,
+      "maximumDefectEnergyGain": -0.25083284627620683
+    },
+    {
+      "N": 3,
+      "g": 1.2,
+      "sectors": 16384,
+      "defectiveSectors": 16383,
+      "strict": 16383,
+      "ground": -3.1444958224788566,
+      "minDefectMagneticElectricCost": 0.5298704334396627,
+      "maximumDefectEnergyGain": -0.5298704334396627
+    }
+  ],
+  "stabilizerSinglets": {
+    "maxEntangled": 216,
+    "swapSymmetric": 36,
+    "originSwapSymmetric": 12,
+    "maps": [
+      {
+        "M": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "swapInvariant": true,
+        "fixedChars": 3
+      },
+      {
+        "M": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      },
+      {
+        "M": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "swapInvariant": false,
+        "fixedChars": 0
+      }
+    ]
+  },
+  "closure": [
+    {
+      "n": 3,
+      "path": 3,
+      "pathWithPotential": 8,
+      "cycle": 8
+    },
+    {
+      "n": 4,
+      "path": 6,
+      "pathWithPotential": 15,
+      "cycle": 6
+    },
+    {
+      "n": 5,
+      "path": 10,
+      "pathWithPotential": 24,
+      "cycle": 24
+    },
+    {
+      "n": 6,
+      "path": 15,
+      "pathWithPotential": 35,
+      "cycle": 15
+    },
+    {
+      "n": 7,
+      "path": 21,
+      "pathWithPotential": 48,
+      "cycle": 48
+    },
+    {
+      "n": 8,
+      "path": 28,
+      "pathWithPotential": 63,
+      "cycle": 28
+    }
+  ],
+  "coarse": [
+    {
+      "r": 2,
+      "S": 1,
+      "N": 2,
+      "m": -2,
+      "constant": 0.6666666666666667,
+      "electricCoefficient": 0.3333333333333333,
+      "exactProjectedEnergy": 2
+    },
+    {
+      "r": 2,
+      "S": 1,
+      "N": 2,
+      "m": -1,
+      "constant": 0.6666666666666667,
+      "electricCoefficient": 0.3333333333333333,
+      "exactProjectedEnergy": 1
+    },
+    {
+      "r": 2,
+      "S": 1,
+      "N": 2,
+      "m": 0,
+      "constant": 0.6666666666666667,
+      "electricCoefficient": 0.3333333333333333,
+      "exactProjectedEnergy": 0.6666666666666666
+    },
+    {
+      "r": 2,
+      "S": 1,
+      "N": 2,
+      "m": 1,
+      "constant": 0.6666666666666667,
+      "electricCoefficient": 0.3333333333333333,
+      "exactProjectedEnergy": 1
+    },
+    {
+      "r": 2,
+      "S": 1,
+      "N": 2,
+      "m": 2,
+      "constant": 0.6666666666666667,
+      "electricCoefficient": 0.3333333333333333,
+      "exactProjectedEnergy": 2
+    },
+    {
+      "r": 2,
+      "S": 2,
+      "N": 4,
+      "m": -4,
+      "constant": 1.1428571428571428,
+      "electricCoefficient": 0.42857142857142855,
+      "exactProjectedEnergy": 8
+    },
+    {
+      "r": 2,
+      "S": 2,
+      "N": 4,
+      "m": -1,
+      "constant": 1.1428571428571428,
+      "electricCoefficient": 0.42857142857142855,
+      "exactProjectedEnergy": 1.5714285714285712
+    },
+    {
+      "r": 2,
+      "S": 2,
+      "N": 4,
+      "m": 0,
+      "constant": 1.1428571428571428,
+      "electricCoefficient": 0.42857142857142855,
+      "exactProjectedEnergy": 1.1428571428571428
+    },
+    {
+      "r": 2,
+      "S": 2,
+      "N": 4,
+      "m": 1,
+      "constant": 1.1428571428571428,
+      "electricCoefficient": 0.42857142857142855,
+      "exactProjectedEnergy": 1.5714285714285714
+    },
+    {
+      "r": 2,
+      "S": 2,
+      "N": 4,
+      "m": 4,
+      "constant": 1.1428571428571428,
+      "electricCoefficient": 0.42857142857142855,
+      "exactProjectedEnergy": 8
+    },
+    {
+      "r": 2,
+      "S": 4,
+      "N": 8,
+      "m": -8,
+      "constant": 2.1333333333333333,
+      "electricCoefficient": 0.4666666666666667,
+      "exactProjectedEnergy": 32
+    },
+    {
+      "r": 2,
+      "S": 4,
+      "N": 8,
+      "m": -1,
+      "constant": 2.1333333333333333,
+      "electricCoefficient": 0.4666666666666667,
+      "exactProjectedEnergy": 2.6
+    },
+    {
+      "r": 2,
+      "S": 4,
+      "N": 8,
+      "m": 0,
+      "constant": 2.1333333333333333,
+      "electricCoefficient": 0.4666666666666667,
+      "exactProjectedEnergy": 2.1333333333333337
+    },
+    {
+      "r": 2,
+      "S": 4,
+      "N": 8,
+      "m": 1,
+      "constant": 2.1333333333333333,
+      "electricCoefficient": 0.4666666666666667,
+      "exactProjectedEnergy": 2.6
+    },
+    {
+      "r": 2,
+      "S": 4,
+      "N": 8,
+      "m": 8,
+      "constant": 2.1333333333333333,
+      "electricCoefficient": 0.4666666666666667,
+      "exactProjectedEnergy": 32
+    },
+    {
+      "r": 3,
+      "S": 1,
+      "N": 3,
+      "m": -3,
+      "constant": 1.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 3
+    },
+    {
+      "r": 3,
+      "S": 1,
+      "N": 3,
+      "m": -1,
+      "constant": 1.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 1.4
+    },
+    {
+      "r": 3,
+      "S": 1,
+      "N": 3,
+      "m": 0,
+      "constant": 1.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 1.2000000000000002
+    },
+    {
+      "r": 3,
+      "S": 1,
+      "N": 3,
+      "m": 1,
+      "constant": 1.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 1.4
+    },
+    {
+      "r": 3,
+      "S": 1,
+      "N": 3,
+      "m": 3,
+      "constant": 1.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 3
+    },
+    {
+      "r": 3,
+      "S": 2,
+      "N": 6,
+      "m": -6,
+      "constant": 2.1818181818181817,
+      "electricCoefficient": 0.2727272727272727,
+      "exactProjectedEnergy": 12
+    },
+    {
+      "r": 3,
+      "S": 2,
+      "N": 6,
+      "m": -1,
+      "constant": 2.1818181818181817,
+      "electricCoefficient": 0.2727272727272727,
+      "exactProjectedEnergy": 2.4545454545454546
+    },
+    {
+      "r": 3,
+      "S": 2,
+      "N": 6,
+      "m": 0,
+      "constant": 2.1818181818181817,
+      "electricCoefficient": 0.2727272727272727,
+      "exactProjectedEnergy": 2.1818181818181817
+    },
+    {
+      "r": 3,
+      "S": 2,
+      "N": 6,
+      "m": 1,
+      "constant": 2.1818181818181817,
+      "electricCoefficient": 0.2727272727272727,
+      "exactProjectedEnergy": 2.454545454545454
+    },
+    {
+      "r": 3,
+      "S": 2,
+      "N": 6,
+      "m": 6,
+      "constant": 2.1818181818181817,
+      "electricCoefficient": 0.2727272727272727,
+      "exactProjectedEnergy": 12
+    },
+    {
+      "r": 3,
+      "S": 4,
+      "N": 12,
+      "m": -12,
+      "constant": 4.173913043478261,
+      "electricCoefficient": 0.30434782608695654,
+      "exactProjectedEnergy": 48
+    },
+    {
+      "r": 3,
+      "S": 4,
+      "N": 12,
+      "m": -1,
+      "constant": 4.173913043478261,
+      "electricCoefficient": 0.30434782608695654,
+      "exactProjectedEnergy": 4.478260869565217
+    },
+    {
+      "r": 3,
+      "S": 4,
+      "N": 12,
+      "m": 0,
+      "constant": 4.173913043478261,
+      "electricCoefficient": 0.30434782608695654,
+      "exactProjectedEnergy": 4.173913043478261
+    },
+    {
+      "r": 3,
+      "S": 4,
+      "N": 12,
+      "m": 1,
+      "constant": 4.173913043478261,
+      "electricCoefficient": 0.30434782608695654,
+      "exactProjectedEnergy": 4.478260869565217
+    },
+    {
+      "r": 3,
+      "S": 4,
+      "N": 12,
+      "m": 12,
+      "constant": 4.173913043478261,
+      "electricCoefficient": 0.30434782608695654,
+      "exactProjectedEnergy": 48
+    },
+    {
+      "r": 4,
+      "S": 1,
+      "N": 4,
+      "m": -4,
+      "constant": 1.7142857142857144,
+      "electricCoefficient": 0.14285714285714285,
+      "exactProjectedEnergy": 4
+    },
+    {
+      "r": 4,
+      "S": 1,
+      "N": 4,
+      "m": -1,
+      "constant": 1.7142857142857144,
+      "electricCoefficient": 0.14285714285714285,
+      "exactProjectedEnergy": 1.8571428571428572
+    },
+    {
+      "r": 4,
+      "S": 1,
+      "N": 4,
+      "m": 0,
+      "constant": 1.7142857142857144,
+      "electricCoefficient": 0.14285714285714285,
+      "exactProjectedEnergy": 1.7142857142857142
+    },
+    {
+      "r": 4,
+      "S": 1,
+      "N": 4,
+      "m": 1,
+      "constant": 1.7142857142857144,
+      "electricCoefficient": 0.14285714285714285,
+      "exactProjectedEnergy": 1.8571428571428572
+    },
+    {
+      "r": 4,
+      "S": 1,
+      "N": 4,
+      "m": 4,
+      "constant": 1.7142857142857144,
+      "electricCoefficient": 0.14285714285714285,
+      "exactProjectedEnergy": 4
+    },
+    {
+      "r": 4,
+      "S": 2,
+      "N": 8,
+      "m": -8,
+      "constant": 3.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 16
+    },
+    {
+      "r": 4,
+      "S": 2,
+      "N": 8,
+      "m": -1,
+      "constant": 3.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 3.400000000000001
+    },
+    {
+      "r": 4,
+      "S": 2,
+      "N": 8,
+      "m": 0,
+      "constant": 3.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 3.2
+    },
+    {
+      "r": 4,
+      "S": 2,
+      "N": 8,
+      "m": 1,
+      "constant": 3.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 3.4000000000000012
+    },
+    {
+      "r": 4,
+      "S": 2,
+      "N": 8,
+      "m": 8,
+      "constant": 3.2,
+      "electricCoefficient": 0.2,
+      "exactProjectedEnergy": 16
+    },
+    {
+      "r": 4,
+      "S": 4,
+      "N": 16,
+      "m": -16,
+      "constant": 6.193548387096774,
+      "electricCoefficient": 0.22580645161290322,
+      "exactProjectedEnergy": 64
+    },
+    {
+      "r": 4,
+      "S": 4,
+      "N": 16,
+      "m": -1,
+      "constant": 6.193548387096774,
+      "electricCoefficient": 0.22580645161290322,
+      "exactProjectedEnergy": 6.419354838709677
+    },
+    {
+      "r": 4,
+      "S": 4,
+      "N": 16,
+      "m": 0,
+      "constant": 6.193548387096774,
+      "electricCoefficient": 0.22580645161290322,
+      "exactProjectedEnergy": 6.1935483870967705
+    },
+    {
+      "r": 4,
+      "S": 4,
+      "N": 16,
+      "m": 1,
+      "constant": 6.193548387096774,
+      "electricCoefficient": 0.22580645161290322,
+      "exactProjectedEnergy": 6.419354838709677
+    },
+    {
+      "r": 4,
+      "S": 4,
+      "N": 16,
+      "m": 16,
+      "constant": 6.193548387096774,
+      "electricCoefficient": 0.22580645161290322,
+      "exactProjectedEnergy": 64
+    },
+    {
+      "r": 8,
+      "S": 1,
+      "N": 8,
+      "m": -8,
+      "constant": 3.7333333333333334,
+      "electricCoefficient": 0.06666666666666667,
+      "exactProjectedEnergy": 8
+    },
+    {
+      "r": 8,
+      "S": 1,
+      "N": 8,
+      "m": -1,
+      "constant": 3.7333333333333334,
+      "electricCoefficient": 0.06666666666666667,
+      "exactProjectedEnergy": 3.8
+    },
+    {
+      "r": 8,
+      "S": 1,
+      "N": 8,
+      "m": 0,
+      "constant": 3.7333333333333334,
+      "electricCoefficient": 0.06666666666666667,
+      "exactProjectedEnergy": 3.7333333333333334
+    },
+    {
+      "r": 8,
+      "S": 1,
+      "N": 8,
+      "m": 1,
+      "constant": 3.7333333333333334,
+      "electricCoefficient": 0.06666666666666667,
+      "exactProjectedEnergy": 3.8
+    },
+    {
+      "r": 8,
+      "S": 1,
+      "N": 8,
+      "m": 8,
+      "constant": 3.7333333333333334,
+      "electricCoefficient": 0.06666666666666667,
+      "exactProjectedEnergy": 8
+    },
+    {
+      "r": 8,
+      "S": 2,
+      "N": 16,
+      "m": -16,
+      "constant": 7.225806451612903,
+      "electricCoefficient": 0.0967741935483871,
+      "exactProjectedEnergy": 32
+    },
+    {
+      "r": 8,
+      "S": 2,
+      "N": 16,
+      "m": -1,
+      "constant": 7.225806451612903,
+      "electricCoefficient": 0.0967741935483871,
+      "exactProjectedEnergy": 7.322580645161291
+    },
+    {
+      "r": 8,
+      "S": 2,
+      "N": 16,
+      "m": 0,
+      "constant": 7.225806451612903,
+      "electricCoefficient": 0.0967741935483871,
+      "exactProjectedEnergy": 7.2258064516129
+    },
+    {
+      "r": 8,
+      "S": 2,
+      "N": 16,
+      "m": 1,
+      "constant": 7.225806451612903,
+      "electricCoefficient": 0.0967741935483871,
+      "exactProjectedEnergy": 7.32258064516129
+    },
+    {
+      "r": 8,
+      "S": 2,
+      "N": 16,
+      "m": 16,
+      "constant": 7.225806451612903,
+      "electricCoefficient": 0.0967741935483871,
+      "exactProjectedEnergy": 32
+    },
+    {
+      "r": 8,
+      "S": 4,
+      "N": 32,
+      "m": -32,
+      "constant": 14.222222222222221,
+      "electricCoefficient": 0.1111111111111111,
+      "exactProjectedEnergy": 128
+    },
+    {
+      "r": 8,
+      "S": 4,
+      "N": 32,
+      "m": -1,
+      "constant": 14.222222222222221,
+      "electricCoefficient": 0.1111111111111111,
+      "exactProjectedEnergy": 14.33333333333334
+    },
+    {
+      "r": 8,
+      "S": 4,
+      "N": 32,
+      "m": 0,
+      "constant": 14.222222222222221,
+      "electricCoefficient": 0.1111111111111111,
+      "exactProjectedEnergy": 14.222222222222229
+    },
+    {
+      "r": 8,
+      "S": 4,
+      "N": 32,
+      "m": 1,
+      "constant": 14.222222222222221,
+      "electricCoefficient": 0.1111111111111111,
+      "exactProjectedEnergy": 14.33333333333334
+    },
+    {
+      "r": 8,
+      "S": 4,
+      "N": 32,
+      "m": 32,
+      "constant": 14.222222222222221,
+      "electricCoefficient": 0.1111111111111111,
+      "exactProjectedEnergy": 128
+    }
+  ],
+  "modes": [
+    {
+      "L": 3,
+      "nonzeroMomenta": 26,
+      "transverseModes": 52,
+      "lowestDimensionlessFrequency": 1.7320508075688772,
+      "maxResidual": 1.7763568394002505e-15
+    },
+    {
+      "L": 4,
+      "nonzeroMomenta": 63,
+      "transverseModes": 126,
+      "lowestDimensionlessFrequency": 1.414213562373095,
+      "maxResidual": 1.7763568394002505e-15
+    },
+    {
+      "L": 6,
+      "nonzeroMomenta": 215,
+      "transverseModes": 430,
+      "lowestDimensionlessFrequency": 0.9999999999999999,
+      "maxResidual": 1.7763568394002505e-15
+    },
+    {
+      "L": 8,
+      "nonzeroMomenta": 511,
+      "transverseModes": 1022,
+      "lowestDimensionlessFrequency": 0.7653668647301796,
+      "maxResidual": 2.220446049250313e-15
+    }
+  ]
+}
