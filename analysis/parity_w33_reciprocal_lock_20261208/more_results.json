@@ -1,0 +1,44 @@
+{
+  "frame": {
+    "pairCounts": {
+      "0": 540,
+      "1": 240
+    },
+    "gramEigenvalues": {
+      "0": 15,
+      "8": 1,
+      "4/3": 24
+    },
+    "polynomialResidual": 2.3092638912203256e-14,
+    "tightFrameWeight": 8,
+    "operatorFrameTracelessEigenvalue": 1.3333333333333333,
+    "tomographyFormula": "rho=(3/4) sum_i Tr(rho P_i) P_i - I_even (for trace-one rho)"
+  },
+  "locks": [
+    {
+      "n": 4,
+      "doubled_graph_gap": 1.1715728752538097,
+      "spin1_lock_gap": 0.5857864376269049
+    },
+    {
+      "n": 8,
+      "doubled_graph_gap": 0.30448186995485305,
+      "spin1_lock_gap": 0.15224093497742652
+    },
+    {
+      "n": 16,
+      "doubled_graph_gap": 0.07685887838707828,
+      "spin1_lock_gap": 0.03842943919353914
+    },
+    {
+      "n": 32,
+      "doubled_graph_gap": 0.019261093311212285,
+      "spin1_lock_gap": 0.009630546655606143
+    },
+    {
+      "n": 64,
+      "doubled_graph_gap": 0.00481817517931038,
+      "spin1_lock_gap": 0.00240908758965519
+    }
+  ]
+}
