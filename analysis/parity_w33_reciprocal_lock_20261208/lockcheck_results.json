@@ -1,0 +1,113 @@
+{
+  "smallGraphs": [
+    {
+      "n": 2,
+      "kind": "path",
+      "dimension": 9,
+      "groundMultiplicity": 5,
+      "graphGap": 2,
+      "exactNumericalManyBodyGap": 1.9999999999999996
+    },
+    {
+      "n": 3,
+      "kind": "path",
+      "dimension": 27,
+      "groundMultiplicity": 7,
+      "graphGap": 0.9999999999999998,
+      "exactNumericalManyBodyGap": 0.9999999999999998
+    },
+    {
+      "n": 3,
+      "kind": "complete",
+      "dimension": 27,
+      "groundMultiplicity": 7,
+      "graphGap": 3,
+      "exactNumericalManyBodyGap": 2.9999999999999996
+    },
+    {
+      "n": 3,
+      "kind": "star",
+      "dimension": 27,
+      "groundMultiplicity": 7,
+      "graphGap": 0.9999999999999998,
+      "exactNumericalManyBodyGap": 0.9999999999999991
+    },
+    {
+      "n": 4,
+      "kind": "path",
+      "dimension": 81,
+      "groundMultiplicity": 9,
+      "graphGap": 0.5857864376269051,
+      "exactNumericalManyBodyGap": 0.5857864376269049
+    },
+    {
+      "n": 4,
+      "kind": "complete",
+      "dimension": 81,
+      "groundMultiplicity": 9,
+      "graphGap": 3.999999999999999,
+      "exactNumericalManyBodyGap": 3.999999999999995
+    },
+    {
+      "n": 4,
+      "kind": "star",
+      "dimension": 81,
+      "groundMultiplicity": 9,
+      "graphGap": 1.0000000000000002,
+      "exactNumericalManyBodyGap": 0.9999999999999993
+    },
+    {
+      "n": 4,
+      "kind": "cycle",
+      "dimension": 81,
+      "groundMultiplicity": 9,
+      "graphGap": 1.9999999999999996,
+      "exactNumericalManyBodyGap": 1.9999999999999973
+    },
+    {
+      "n": 5,
+      "kind": "path",
+      "dimension": 243,
+      "groundMultiplicity": 11,
+      "graphGap": 0.38196601125010515,
+      "exactNumericalManyBodyGap": 0.3819660112501043
+    },
+    {
+      "n": 5,
+      "kind": "complete",
+      "dimension": 243,
+      "groundMultiplicity": 11,
+      "graphGap": 4.999999999999999,
+      "exactNumericalManyBodyGap": 4.999999999999983
+    },
+    {
+      "n": 5,
+      "kind": "star",
+      "dimension": 243,
+      "groundMultiplicity": 11,
+      "graphGap": 0.9999999999999998,
+      "exactNumericalManyBodyGap": 0.9999999999999983
+    },
+    {
+      "n": 5,
+      "kind": "cycle",
+      "dimension": 243,
+      "groundMultiplicity": 11,
+      "graphGap": 1.3819660112501049,
+      "exactNumericalManyBodyGap": 1.3819660112501018
+    }
+  ],
+  "w33": {
+    "vertices": 40,
+    "edges": 240,
+    "laplacianSpectrum": {
+      "0": 1,
+      "10": 24,
+      "16": 15
+    },
+    "collectiveSpin": 40,
+    "collectiveDimension": 81,
+    "lockingGapOverJ": 10,
+    "rotorWindowM2ErrorBound": 0.003658536585365854
+  }
+}
