@@ -1,0 +1,286 @@
+{
+  "contact": [
+    {
+      "N": 2,
+      "matchedLeakageSquared": 0.07422648986434988,
+      "scaled": 0.14845297972869975,
+      "independentDickeCheck": 0.07422648986434988
+    },
+    {
+      "N": 3,
+      "matchedLeakageSquared": 0.12860000000000027,
+      "scaled": 0.3858000000000008,
+      "independentDickeCheck": 0.12859999999999872
+    },
+    {
+      "N": 4,
+      "matchedLeakageSquared": 0.14849212827988323,
+      "scaled": 0.5939685131195329,
+      "independentDickeCheck": 0.148492128279883
+    },
+    {
+      "N": 8,
+      "matchedLeakageSquared": 0.13851845378884953,
+      "scaled": 1.1081476303107962,
+      "independentDickeCheck": null
+    },
+    {
+      "N": 16,
+      "matchedLeakageSquared": 0.09435971468218063,
+      "scaled": 1.50975543491489,
+      "independentDickeCheck": null
+    },
+    {
+      "N": 40,
+      "matchedLeakageSquared": 0.045489246263116456,
+      "scaled": 1.8195698505246582,
+      "independentDickeCheck": null
+    },
+    {
+      "N": 80,
+      "matchedLeakageSquared": 0.02421283094536819,
+      "scaled": 1.9370264756294553,
+      "independentDickeCheck": null
+    },
+    {
+      "N": 160,
+      "matchedLeakageSquared": 0.012492018822719553,
+      "scaled": 1.9987230116351284,
+      "independentDickeCheck": null
+    }
+  ],
+  "edges": [
+    {
+      "n": 2,
+      "leftCoefficient": 1.3164965809277263,
+      "rightCoefficient": -0.31649658092772615,
+      "tripletCoefficient": 0.5,
+      "singletTripletCoefficient": 0.8164965809277261,
+      "endpointSymmetryResidual": 0
+    },
+    {
+      "n": 3,
+      "leftCoefficient": 1.3314991141340817,
+      "rightCoefficient": 0.09707231443734654,
+      "tripletCoefficient": 0.7142857142857142,
+      "singletTripletCoefficient": 0.6172133998483676,
+      "endpointSymmetryResidual": 3.1401849173675503e-16
+    },
+    {
+      "n": 4,
+      "leftCoefficient": 1.3331300510639732,
+      "rightCoefficient": -0.033130051063973154,
+      "tripletCoefficient": 0.65,
+      "singletTripletCoefficient": 0.6831300510639732,
+      "endpointSymmetryResidual": 0
+    },
+    {
+      "n": 5,
+      "leftCoefficient": 1.3333107524482704,
+      "rightCoefficient": 0.010951542633697797,
+      "tripletCoefficient": 0.672131147540984,
+      "singletTripletCoefficient": 0.6611796049072862,
+      "endpointSymmetryResidual": 3.1401849173675503e-16
+    },
+    {
+      "n": 6,
+      "leftCoefficient": 1.333330824422005,
+      "rightCoefficient": -0.0036604947516780673,
+      "tripletCoefficient": 0.6648351648351635,
+      "singletTripletCoefficient": 0.6684956595868415,
+      "endpointSymmetryResidual": 3.1401849173675503e-16
+    },
+    {
+      "n": 7,
+      "leftCoefficient": 1.3333330545663309,
+      "rightCoefficient": 0.001219047810262941,
+      "tripletCoefficient": 0.6672760511882969,
+      "singletTripletCoefficient": 0.666057003378034,
+      "endpointSymmetryResidual": 0
+    },
+    {
+      "n": 8,
+      "leftCoefficient": 1.3333333023592333,
+      "rightCoefficient": -0.000406473090939774,
+      "tripletCoefficient": 0.6664634146341468,
+      "singletTripletCoefficient": 0.6668698877250866,
+      "endpointSymmetryResidual": 0
+    },
+    {
+      "n": 9,
+      "leftCoefficient": 1.3333333298917922,
+      "rightCoefficient": 0.000135477261269501,
+      "tripletCoefficient": 0.6667344035765308,
+      "singletTripletCoefficient": 0.6665989263152613,
+      "endpointSymmetryResidual": 3.1401849173675503e-16
+    },
+    {
+      "n": 10,
+      "leftCoefficient": 1.3333333329508263,
+      "rightCoefficient": -0.000045160616519712704,
+      "tripletCoefficient": 0.6666440861671533,
+      "singletTripletCoefficient": 0.666689246783673,
+      "endpointSymmetryResidual": 3.1401849173675503e-16
+    }
+  ],
+  "mixed": [
+    {
+      "r": 2,
+      "a": 2,
+      "rows": [
+        {
+          "eps": 0,
+          "lowWidth": 3.9478234217542555e-16,
+          "hardGap": 0.9999999999999988,
+          "ground": -3.0260902390584734e-16,
+          "groundMultiplicity": 20
+        },
+        {
+          "eps": 0.005,
+          "lowWidth": 0.01008513306395568,
+          "hardGap": 0.9981661880195812,
+          "ground": -0.005676552926384296,
+          "groundMultiplicity": 5
+        },
+        {
+          "eps": 0.02,
+          "lowWidth": 0.040424086139997276,
+          "hardGap": 0.9926925526782512,
+          "ground": -0.02285596727835737,
+          "groundMultiplicity": 5
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "a": 3,
+      "rows": [
+        {
+          "eps": 0,
+          "lowWidth": 4.270076785650841e-16,
+          "hardGap": 0.49999999999999994,
+          "ground": -3.546648040186241e-16,
+          "groundMultiplicity": 20
+        },
+        {
+          "eps": 0.005,
+          "lowWidth": 0.008928519479472177,
+          "hardGap": 0.49911101295551363,
+          "ground": -0.005372076470775955,
+          "groundMultiplicity": 3
+        },
+        {
+          "eps": 0.02,
+          "lowWidth": 0.03570438973664448,
+          "hardGap": 0.4964896862270295,
+          "ground": -0.021665179044364297,
+          "groundMultiplicity": 3
+        }
+      ]
+    },
+    {
+      "r": 3,
+      "a": 3,
+      "rows": [
+        {
+          "eps": 0,
+          "lowWidth": 8.735456636656605e-16,
+          "hardGap": 0.4999999999999987,
+          "ground": -3.89313683516635e-16,
+          "groundMultiplicity": 28
+        },
+        {
+          "eps": 0.005,
+          "lowWidth": 0.008341866632182143,
+          "hardGap": 0.4992088887755142,
+          "ground": -0.004784561471847611,
+          "groundMultiplicity": 5
+        },
+        {
+          "eps": 0.02,
+          "lowWidth": 0.03345819718096405,
+          "hardGap": 0.49686514331717413,
+          "ground": -0.019404410375836456,
+          "groundMultiplicity": 5
+        }
+      ]
+    }
+  ],
+  "lapse": [
+    {
+      "n": 16,
+      "direct": 4.336808689942018e-17,
+      "edge": -6.938893903907228e-17,
+      "continuum": -2.2854981795994433e-16,
+      "error": 1.5916087892087205e-16
+    },
+    {
+      "n": 32,
+      "direct": -2.1380466841414147e-16,
+      "edge": -8.153200337090993e-17,
+      "continuum": -3.7730235602495554e-17,
+      "error": 4.380176776841438e-17
+    },
+    {
+      "n": 64,
+      "direct": -1.496198998029996e-16,
+      "edge": -9.020562075079397e-17,
+      "continuum": 9.107298248878237e-18,
+      "error": 9.93129189996722e-17
+    },
+    {
+      "n": 128,
+      "direct": 1.0408340855860843e-17,
+      "edge": -1.491862189340054e-16,
+      "continuum": -3.642919299551295e-17,
+      "error": 1.1275702593849246e-16
+    },
+    {
+      "n": 256,
+      "direct": -1.3097162243624894e-16,
+      "edge": 3.9811903773667723e-16,
+      "continuum": 5.551115123125783e-17,
+      "error": 3.426078865054194e-16
+    }
+  ],
+  "gauss": [
+    {
+      "u": 0,
+      "v": 1,
+      "z": 0,
+      "raising": 0
+    },
+    {
+      "u": 2,
+      "v": 3,
+      "z": 0,
+      "raising": 0
+    }
+  ],
+  "gaugePair": [
+    {
+      "E": 0,
+      "ground": -0.3,
+      "fluxProbability": 0.4999999999999999,
+      "gap": 0.6
+    },
+    {
+      "E": 0.2,
+      "ground": -0.21622776601683796,
+      "fluxProbability": 0.34188611699158106,
+      "gap": 0.632455532033676
+    },
+    {
+      "E": 1,
+      "ground": -0.08309518948453003,
+      "fluxProbability": 0.07125353714372791,
+      "gap": 1.16619037896906
+    },
+    {
+      "E": 3,
+      "ground": -0.029705854077835454,
+      "fluxProbability": 0.00970966215453992,
+      "gap": 3.059411708155671
+    }
+  ]
+}

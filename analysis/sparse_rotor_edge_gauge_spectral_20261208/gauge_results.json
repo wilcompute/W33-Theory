@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "site": 0,
+      "zResidual": 0,
+      "raisingResidual": 0
+    },
+    {
+      "site": 1,
+      "zResidual": 0,
+      "raisingResidual": 0
+    }
+  ],
+  "strings": [
+    {
+      "flux": [
+        0,
+        0
+      ],
+      "matter": [
+        0,
+        0,
+        0
+      ],
+      "localSpinHalfCounts": [
+        0,
+        0,
+        0
+      ],
+      "gaugeInvariantDimension": 1
+    },
+    {
+      "flux": [
+        0,
+        1
+      ],
+      "matter": [
+        0,
+        1,
+        1
+      ],
+      "localSpinHalfCounts": [
+        0,
+        2,
+        2
+      ],
+      "gaugeInvariantDimension": 1
+    },
+    {
+      "flux": [
+        1,
+        0
+      ],
+      "matter": [
+        1,
+        1,
+        0
+      ],
+      "localSpinHalfCounts": [
+        2,
+        2,
+        0
+      ],
+      "gaugeInvariantDimension": 1
+    },
+    {
+      "flux": [
+        1,
+        1
+      ],
+      "matter": [
+        1,
+        0,
+        1
+      ],
+      "localSpinHalfCounts": [
+        2,
+        2,
+        2
+      ],
+      "gaugeInvariantDimension": 1
+    }
+  ],
+  "deform": [
+    {
+      "n": 5,
+      "secondNeighborCoefficient": 1,
+      "outsideNearestNeighborNorm": 1.4142135623730951
+    },
+    {
+      "n": 8,
+      "secondNeighborCoefficient": 1,
+      "outsideNearestNeighborNorm": 1.4142135623730951
+    },
+    {
+      "n": 16,
+      "secondNeighborCoefficient": 1,
+      "outsideNearestNeighborNorm": 1.4142135623730951
+    }
+  ]
+}
