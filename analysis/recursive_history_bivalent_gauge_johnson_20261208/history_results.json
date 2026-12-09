@@ -1,0 +1,157 @@
+{
+  "out": [
+    {
+      "t": 0,
+      "meanLength": 0,
+      "meanLengthPerStep": null,
+      "historyEntropyBits": 0,
+      "historyBitsPerStep": null,
+      "returnToZero": 1,
+      "pathsToZero": "1",
+      "maxBoundaryDimension": "1"
+    },
+    {
+      "t": 1,
+      "meanLength": 1,
+      "meanLengthPerStep": 1,
+      "historyEntropyBits": 0,
+      "historyBitsPerStep": 0,
+      "returnToZero": 0,
+      "pathsToZero": "0",
+      "maxBoundaryDimension": "3"
+    },
+    {
+      "t": 2,
+      "meanLength": 1.7777777777777777,
+      "meanLengthPerStep": 0.8888888888888888,
+      "historyEntropyBits": 0.5032583347756456,
+      "historyBitsPerStep": 0.2516291673878228,
+      "returnToZero": 0.1111111111111111,
+      "pathsToZero": "1",
+      "maxBoundaryDimension": "8"
+    },
+    {
+      "t": 4,
+      "meanLength": 3.308641975308642,
+      "meanLengthPerStep": 0.8271604938271605,
+      "historyEntropyBits": 1.5253464937012131,
+      "historyBitsPerStep": 0.3813366234253033,
+      "returnToZero": 0.024691358024691357,
+      "pathsToZero": "2",
+      "maxBoundaryDimension": "55"
+    },
+    {
+      "t": 8,
+      "meanLength": 6.303002591068434,
+      "meanLengthPerStep": 0.7878753238835543,
+      "historyEntropyBits": 3.7012185816384395,
+      "historyBitsPerStep": 0.46265232270480494,
+      "returnToZero": 0.002133821063862216,
+      "pathsToZero": "14",
+      "maxBoundaryDimension": "2584"
+    },
+    {
+      "t": 10,
+      "meanLength": 7.794678995410591,
+      "meanLengthPerStep": 0.7794678995410591,
+      "historyEntropyBits": 4.799543182474045,
+      "historyBitsPerStep": 0.4799543182474045,
+      "returnToZero": 0.0007112736879540721,
+      "pathsToZero": "42",
+      "maxBoundaryDimension": "17711"
+    },
+    {
+      "t": 20,
+      "meanLength": 15.248756592105678,
+      "meanLengthPerStep": 0.762437829605284,
+      "historyEntropyBits": 10.2990799311154,
+      "historyBitsPerStep": 0.51495399655577,
+      "returnToZero": 0.000004817045755734985,
+      "pathsToZero": "16796",
+      "maxBoundaryDimension": "267914296"
+    },
+    {
+      "t": 40,
+      "meanLength": 30.155880485999916,
+      "meanLengthPerStep": 0.7538970121499979,
+      "historyEntropyBits": 21.300027897583362,
+      "historyBitsPerStep": 0.5325006974395841,
+      "returnToZero": 5.399161904977421e-10,
+      "pathsToZero": "6564120420",
+      "maxBoundaryDimension": "61305790721611591"
+    },
+    {
+      "t": 60,
+      "meanLength": 45.06300033649559,
+      "meanLengthPerStep": 0.7510500056082599,
+      "historyEntropyBits": 32.300983088360155,
+      "historyBitsPerStep": 0.538349718139336,
+      "returnToZero": 8.999486348837791e-14,
+      "pathsToZero": "3814986502092304",
+      "maxBoundaryDimension": "14028366653498915298923761"
+    },
+    {
+      "t": 80,
+      "meanLength": 59.970120186494256,
+      "meanLengthPerStep": 0.7496265023311782,
+      "historyEntropyBits": 43.301938280015136,
+      "historyBitsPerStep": 0.5412742285001892,
+      "returnToZero": 1.7739989232483534e-17,
+      "pathsToZero": "2622127042276492108820",
+      "maxBoundaryDimension": "3210056809456107725247980776292056"
+    },
+    {
+      "t": 100,
+      "meanLength": 74.87724003649286,
+      "meanLengthPerStep": 0.7487724003649286,
+      "historyEntropyBits": 54.30289347167029,
+      "historyBitsPerStep": 0.5430289347167029,
+      "returnToZero": 3.8384709813232764e-21,
+      "pathsToZero": "1978261657756160653623774456",
+      "maxBoundaryDimension": "734544867157818093234908902110449296423351"
+    }
+  ],
+  "asymptotic": {
+    "down": 0.12732200375003502,
+    "drift": 0.74535599249993,
+    "historyBitsPerStep": 0.5500477595827573,
+    "everReturnFromZero": 0.12732200375003502
+  },
+  "first": [
+    {
+      "firstReturnAt": 2,
+      "probability": 0.1111111111111111,
+      "cumulative": 0.1111111111111111
+    },
+    {
+      "firstReturnAt": 4,
+      "probability": 0.012345679012345678,
+      "cumulative": 0.12345679012345678
+    },
+    {
+      "firstReturnAt": 6,
+      "probability": 0.0027434842249657062,
+      "cumulative": 0.1262002743484225
+    },
+    {
+      "firstReturnAt": 10,
+      "probability": 0.00023709122931802403,
+      "cumulative": 0.12719944452911988
+    },
+    {
+      "firstReturnAt": 20,
+      "probability": 0.000001394407981923285,
+      "cumulative": 0.12732112426357042
+    },
+    {
+      "firstReturnAt": 40,
+      "probability": 1.4536205128785364e-10,
+      "cumulative": 0.12732200364748197
+    },
+    {
+      "firstReturnAt": 80,
+      "probability": 4.603414927416613e-18,
+      "cumulative": 0.12732200375003502
+    }
+  ]
+}

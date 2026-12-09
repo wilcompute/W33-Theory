@@ -1,0 +1,35 @@
+{
+  "refinement": {
+    "strongIntertwiningResidual": 1.1102230246251565e-16,
+    "gaussSingletRank": 5,
+    "unconstrainedDimension": 25
+  },
+  "physicalEncoding": {
+    "qutrits": 4,
+    "dimension": 81,
+    "logicalDimension": 5,
+    "isometryResidual": 6.661338147750939e-16,
+    "diagonalZResidual": 2.220446049250313e-16,
+    "diagonalRaisingResidual": 1.1102230246251565e-16
+  },
+  "transport": {
+    "matrixDimension": 125,
+    "gaugeChecks": [
+      {
+        "vertex": 0,
+        "z": 0,
+        "raising": 0
+      },
+      {
+        "vertex": 1,
+        "z": 0,
+        "raising": 0
+      },
+      {
+        "vertex": 2,
+        "z": 0,
+        "raising": 0
+      }
+    ]
+  }
+}

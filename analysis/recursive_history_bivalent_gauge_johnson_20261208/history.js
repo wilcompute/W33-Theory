@@ -1,0 +1,6 @@
+function history(){
+const R=n=>Array.from({length:n},(_,i)=>i),assert=(x,m)=>{if(!x)throw Error(m||"assert")};let d=[1n,3n];for(let n=2;n<=101;n++)d.push(3n*d[n-1]-d[n-2]);let p=[1n],out=[];for(let t=0;t<=100;t++){let norm=3n**BigInt(t),total=p.reduce((s,x,l)=>s+x*d[l],0n);assert(total===norm);let probs=p.map((x,l)=>Number(x*d[l])/Number(norm)),mean=probs.reduce((s,x,l)=>s+l*x,0),history=t*Math.log2(3)-probs.reduce((s,x,l)=>s+x*Math.log2(Number(d[l])),0);if([0,1,2,4,8,10,20,40,60,80,100].includes(t))out.push({t,meanLength:mean,meanLengthPerStep:t?mean/t:null,historyEntropyBits:history,historyBitsPerStep:t?history/t:null,returnToZero:probs[0],pathsToZero:p[0].toString(),maxBoundaryDimension:d[t].toString()});let q=Array(p.length+1).fill(0n);p.forEach((x,l)=>{q[l+1]+=x;if(l)q[l-1]+=x});p=q}
+let r=(3-Math.sqrt(5))/2,down=r/3,H=-down*Math.log2(down)-(1-down)*Math.log2(1-down),first=[];let cat=1n,acc=0;for(let n=1;n<=40;n++){let a=Number(cat)/3**(2*n);acc+=a;if([1,2,3,5,10,20,40].includes(n))first.push({firstReturnAt:2*n,probability:a,cumulative:acc});cat=cat*BigInt(4*n-2)/BigInt(n+1)}
+assert(Math.abs(acc-down)<1e-12);return {out,asymptotic:{down,drift:1-2*down,historyBitsPerStep:H,everReturnFromZero:acc},first}
+}
+console.log(JSON.stringify(history(),null,2));

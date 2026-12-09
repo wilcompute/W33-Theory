@@ -1,0 +1,152 @@
+{
+  "branchGramResidual": 2.220446049250313e-16,
+  "nativeFlagResidual": 4.440892098500626e-16,
+  "returnErasureTests": 24,
+  "maxErasureResidual": 2.220446049250313e-16,
+  "loops": [
+    {
+      "depth": 1,
+      "historyEdges": 3,
+      "terminalPermutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perfectTransferResidual": 1.0605752387249068e-16,
+      "maxCoupling": 2
+    },
+    {
+      "depth": 2,
+      "historyEdges": 5,
+      "terminalPermutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "perfectTransferResidual": 1.3691967456605067e-16,
+      "maxCoupling": 3
+    },
+    {
+      "depth": 3,
+      "historyEdges": 7,
+      "terminalPermutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perfectTransferResidual": 1.6200554372175822e-16,
+      "maxCoupling": 4
+    },
+    {
+      "depth": 4,
+      "historyEdges": 9,
+      "terminalPermutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "perfectTransferResidual": 1.8369701987210297e-16,
+      "maxCoupling": 5
+    },
+    {
+      "depth": 5,
+      "historyEdges": 11,
+      "terminalPermutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perfectTransferResidual": 2.0308469667407506e-16,
+      "maxCoupling": 6
+    },
+    {
+      "depth": 6,
+      "historyEdges": 13,
+      "terminalPermutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "perfectTransferResidual": 2.2077634143293155e-16,
+      "maxCoupling": 7
+    },
+    {
+      "depth": 7,
+      "historyEdges": 15,
+      "terminalPermutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perfectTransferResidual": 2.371518329041959e-16,
+      "maxCoupling": 8
+    },
+    {
+      "depth": 8,
+      "historyEdges": 17,
+      "terminalPermutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "perfectTransferResidual": 2.5246740534795566e-16,
+      "maxCoupling": 9
+    },
+    {
+      "depth": 9,
+      "historyEdges": 19,
+      "terminalPermutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perfectTransferResidual": 2.669055819506933e-16,
+      "maxCoupling": 10
+    },
+    {
+      "depth": 10,
+      "historyEdges": 21,
+      "terminalPermutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "perfectTransferResidual": 2.8060183283390636e-16,
+      "maxCoupling": 11
+    },
+    {
+      "depth": 11,
+      "historyEdges": 23,
+      "terminalPermutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perfectTransferResidual": 2.9365998621374477e-16,
+      "maxCoupling": 12
+    },
+    {
+      "depth": 12,
+      "historyEdges": 25,
+      "terminalPermutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "perfectTransferResidual": 3.061616997868383e-16,
+      "maxCoupling": 13
+    }
+  ]
+}
