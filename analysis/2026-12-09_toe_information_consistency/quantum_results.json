@@ -1,0 +1,140 @@
+{
+  "realTomography": {
+    "localChecks": 9,
+    "orthogonalStates": [
+      [
+        [
+          0.25,
+          0,
+          0,
+          -0.25
+        ],
+        [
+          0,
+          0.25,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0.25,
+          0.25,
+          0
+        ],
+        [
+          -0.25,
+          0,
+          0,
+          0.25
+        ]
+      ],
+      [
+        [
+          0.25,
+          0,
+          0,
+          0.25
+        ],
+        [
+          0,
+          0.25,
+          -0.25,
+          0
+        ],
+        [
+          0,
+          -0.25,
+          0.25,
+          0
+        ],
+        [
+          0.25,
+          0,
+          0,
+          0.25
+        ]
+      ]
+    ],
+    "globalWitness": [
+      -1,
+      1
+    ],
+    "rows": [
+      {
+        "n": 2,
+        "real": 10,
+        "local": 9,
+        "hidden": 1,
+        "complex": 16
+      },
+      {
+        "n": 3,
+        "real": 36,
+        "local": 27,
+        "hidden": 9,
+        "complex": 64
+      },
+      {
+        "n": 4,
+        "real": 136,
+        "local": 81,
+        "hidden": 55,
+        "complex": 256
+      },
+      {
+        "n": 5,
+        "real": 528,
+        "local": 243,
+        "hidden": 285,
+        "complex": 1024
+      },
+      {
+        "n": 6,
+        "real": 2080,
+        "local": 729,
+        "hidden": 1351,
+        "complex": 4096
+      },
+      {
+        "n": 7,
+        "real": 8256,
+        "local": 2187,
+        "hidden": 6069,
+        "complex": 16384
+      },
+      {
+        "n": 8,
+        "real": 32896,
+        "local": 6561,
+        "hidden": 26335,
+        "complex": 65536
+      }
+    ]
+  },
+  "refinement": {
+    "testedRationalSplits": 2016,
+    "example": [
+      {
+        "r": 1,
+        "coarse": 0.41421356237309503,
+        "fine": 0.3333333333333333
+      },
+      {
+        "r": 2,
+        "coarse": 0.3333333333333333,
+        "fine": 0.3333333333333333
+      },
+      {
+        "r": 3,
+        "coarse": 0.26120387496374137,
+        "fine": 0.3333333333333333
+      },
+      {
+        "r": 4,
+        "coarse": 0.19999999999999998,
+        "fine": 0.3333333333333333
+      }
+    ],
+    "assumptions": "Hilbert norm, equal-amplitude permutation symmetry, probability additivity, fine-graining invariance and continuity; not independent reconstruction of Hilbert space"
+  }
+}
