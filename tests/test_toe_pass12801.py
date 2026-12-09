@@ -64,3 +64,18 @@ def test_so5_vector_ferromagnet_and_w33_27_subgraph():
     w = o["w33"]
     assert w["n_points"] == 40 and w["valency"] == 12 and w["spectrum"] == {"-4.0": 15, "2.0": 24, "12.0": 1}
     assert w["n_noncollinear"] == 27 and w["subgraph27_valency"] == [8] and abs(w["subgraph27_laplacian_gap"] - 6) < 1e-9
+
+
+def test_rigorous_gap_bound_and_thresholds():
+    o = L("explore_pass12803_gap_thresholds.json")
+    assert all(c["bound_holds"] for c in o["small_graph_checks"])
+    assert 0.17 < o["w33_27"]["gap_lower_bound"] < 0.19 and o["w33_27"]["conjectured_exact"] == 6.0
+    t = o["thresholds"]; assert abs(t["delta2"] - 0.913) < 0.01 and abs(t["delta3"] - 0.275) < 0.01
+    e6 = t["E6_27_exotics_closure"]; assert 1e14 < e6["MD_GeV"] < 1e16 and 1e11 < e6["MH_GeV"] < 1e13
+
+
+def test_su3_link_family():
+    o = L("explore_pass12803_su3_link.json")
+    m = o["multiplets"]["2"]; assert abs(m["top_C2"] - 12.0) < 1e-8 and m["dim"] == 175 and m["min_flux_casimir"] < 1e-10
+    for f in o["ferromagnet"]: assert abs(f["ratio"] - 0.5) < 1e-8
+    assert {f["ground_deg"] for f in o["ferromagnet"]} == {175, 980} and 25 < o["n_required_for_SM_alpha3_at_mu_star"] < 27

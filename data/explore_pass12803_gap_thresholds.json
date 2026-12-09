@@ -1,0 +1,131 @@
+{
+ "small_graph_checks": [
+  {
+   "n": 2,
+   "graph": "path",
+   "exact_gap": 2.0000000000000013,
+   "lower_bound": 0.7142857142857143,
+   "bound_holds": true
+  },
+  {
+   "n": 2,
+   "graph": "cycle",
+   "exact_gap": 2.0000000000000013,
+   "lower_bound": 0.7142857142857143,
+   "bound_holds": true
+  },
+  {
+   "n": 2,
+   "graph": "complete",
+   "exact_gap": 2.0000000000000013,
+   "lower_bound": 0.7142857142857143,
+   "bound_holds": true
+  },
+  {
+   "n": 3,
+   "graph": "path",
+   "exact_gap": 0.9999999999999978,
+   "lower_bound": 0.28925619834710736,
+   "bound_holds": true
+  },
+  {
+   "n": 3,
+   "graph": "cycle",
+   "exact_gap": 3.0000000000000044,
+   "lower_bound": 0.7954545454545454,
+   "bound_holds": true
+  },
+  {
+   "n": 3,
+   "graph": "complete",
+   "exact_gap": 3.0000000000000044,
+   "lower_bound": 0.7954545454545454,
+   "bound_holds": true
+  },
+  {
+   "n": 4,
+   "graph": "path",
+   "exact_gap": 0.5857864376268975,
+   "lower_bound": 0.13010073583440387,
+   "bound_holds": true
+  },
+  {
+   "n": 4,
+   "graph": "cycle",
+   "exact_gap": 1.9999999999999716,
+   "lower_bound": 0.4195804195804196,
+   "bound_holds": true
+  },
+  {
+   "n": 4,
+   "graph": "complete",
+   "exact_gap": 3.999999999999983,
+   "lower_bound": 0.8144796380090494,
+   "bound_holds": true
+  },
+  {
+   "n": 5,
+   "graph": "path",
+   "exact_gap": 0.3819660112500918,
+   "lower_bound": 0.06758829520644583,
+   "bound_holds": true
+  },
+  {
+   "n": 5,
+   "graph": "cycle",
+   "exact_gap": 1.3819660112500785,
+   "lower_bound": 0.23615278096503037,
+   "bound_holds": true
+  }
+ ],
+ "w33_27": {
+  "a": 6.0,
+  "b": 16.923076923076923,
+  "beta": 540.0,
+  "gap_lower_bound": 0.18031692064841237,
+  "conjectured_exact": 6.0
+ },
+ "thresholds": {
+  "link_value": 44.70564719608245,
+  "inv_a2_SM": 45.61847967397622,
+  "inv_a3_SM": 44.98044400758537,
+  "delta2": 0.9128324778937653,
+  "delta3": 0.2747968115029167,
+  "relative": {
+   "delta2": 0.020418728620346573,
+   "delta3": 0.006146803116340906
+  },
+  "illustrative_multiplets": {
+   "real SU(2) triplet scalar": {
+    "b2": 0.3333333333333333,
+    "b3": 0.0,
+    "ln_mu_over_M_for_d2": 17.206486839055323,
+    "ln_mu_over_M_for_d3": null
+   },
+   "colour-octet real scalar": {
+    "b2": 0.0,
+    "b3": 0.5,
+    "ln_mu_over_M_for_d2": null,
+    "ln_mu_over_M_for_d3": 3.453198576989849
+   },
+   "vectorlike quark doublet (Dirac)": {
+    "b2": 2.0,
+    "b3": 1.3333333333333333,
+    "ln_mu_over_M_for_d2": 2.8677478065092203,
+    "ln_mu_over_M_for_d3": 1.2949494663711933
+   },
+   "vectorlike lepton doublet (Dirac)": {
+    "b2": 0.6666666666666666,
+    "b3": 0.0,
+    "ln_mu_over_M_for_d2": 8.603243419527661,
+    "ln_mu_over_M_for_d3": null
+   }
+  },
+  "E6_27_exotics_closure": {
+   "ln_mu_over_MD": 2.5898989327423867,
+   "MD_GeV": 774191403513962.2,
+   "ln_mu_over_MH": 8.603243419527661,
+   "MH_GeV": 1893590282783.7234
+  }
+ }
+}

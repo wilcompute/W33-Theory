@@ -240,6 +240,20 @@ Each point of $\Wtt$ is collinear with 12 others and non-collinear with 27. The 
 Place a carrier in the 5-dimensional vector representation of $SO(5)\cong Sp(4)/\mathbb Z_2$ on each vertex of a connected graph $G$ with $n$ vertices, and impose $H=-J\sum_{\langle ij\rangle}\mathbf L_i\cdot\mathbf L_j$. The ground multiplet is the rank-$n$ symmetric (harmonic) irrep, of dimension $(n+1)(n+2)(2n+3)/6$ and Casimir $n(n+3)$, and the gap is exactly $J\lambda_2(L_G)$.
 \end{proposition}
 \noindent This was verified by exact diagonalisation for $n=2$--$5$ on paths, cycles and complete graphs. Ground degeneracies are $14,30,55,91$, and the gap equals $J\lambda_2$ to machine precision in every case.
+\begin{proposition}[Ground space and a rigorous gap, all $n$]
+For $SO(m)$ vector carriers $\mathbf L_i\cdot\mathbf L_j=P_{ij}-K_{ij}$ (swap minus trace contraction), whose edge eigenvalues are $1,-1,1-m$.
+\begin{enumerate}
+\item \textbf{Ground space.} $H\ge-J|E|$, with equality exactly on the rank-$n$ harmonic irrep (every edge symmetric-traceless; connectivity).
+\item \textbf{Decomposition.} $H+J|E|=A+B$, with $A=J\sum_e(1-P_e)$ the interchange process, whose gap is $J\lambda_2$ on the non-symmetric sector by Caputo--Liggett--Richthammer, and $B=J\sum_eK_e\ge0$.
+\item \textbf{Symmetric sector.} On the symmetric sector $P_{\rm sym}BP_{\rm sym}=J|E|\,P_{\rm sym}K_{12}P_{\rm sym}\ge b\equiv J|E|(2n+m-4)/\binom n2$, since $\sum_{i<j}K_{ij}=j(2n-2j+m-2)$ on the trace-$j$ component.
+\item \textbf{Gap.} Writing $a=J\lambda_2$ and $\beta=Jm|E|$,
+\[
+\Delta\;\ge\;\frac{a\,b\,\beta}{(a+\beta)(b+\beta)} .
+\]
+\end{enumerate}
+\end{proposition}
+\noindent The bound holds on every graph tested, where the exact gap is $J\lambda_2$. For the 27-point $\Wtt$ subgraph below ($\lambda_2=6$, $|E|=108$) it gives a proven gap $\Delta\ge0.18J$; the exact value is expected to be $6J$.
+
 It is the $SO(5)$ analogue of the spin-one rotor: $n$ vector carriers of $SO(3)$ give spin $n$, and $n$ vector carriers of $SO(5)$ give exactly the rank-$n$ $SU(2)$ quantum link of Sec.~\ref{sec:law}, with the same graph-gap protection.
 
 \paragraph{The 27-point subgraph.} Fix a point $p$ of $\Wtt$. Its 27 non-collinear points induce a connected 8-regular graph with spectrum $8^{(1)},2^{(12)},(-1)^{(8)},(-4)^{(6)}$ and Laplacian gap $\lambda_2=6$. The remaining 13 points, $p$ and its 12 neighbours, form $p^\perp$, a projective plane $PG(2,3)$. $\Wtt$ thus splits as $40=13+27$. The $\Wtt$ duality with the parabolic quadric $Q(4,3)$ supplies the 5-dimensional orthogonal space on which $SO(5)$ vector carriers live natively.
@@ -258,6 +272,13 @@ The $SU(2)$ link of the $\Wtt$ construction is the rank-27 $SO(5)$-vector rotor 
 \]
 \end{conjecture}
 
+\paragraph{The $SU(3)$ link.} The Brower--Chandrasekharan--Wiese $SU(3)$ link is the $\mathbf{20}=\Lambda^3(\mathbb C^6)$ of $SU(6)\supset SU(3)_L\times SU(3)_R\times U(1)$: three rishons in six modes. A ferromagnet of $n$ such carriers has ground multiplet $n\omega_3$, with Casimir $C_2=\tfrac34n^2+\tfrac92n$ and gap exactly $J\lambda_2/2$ (verified for $n=2,3$; dimensions 175 and 980).
+The $n=2$ multiplet contains an exact zero-flux state, $C_2^L=C_2^R=Q=0$. The same harmonic derivation as for $SU(2)$ gives
+\begin{equation}
+g_3^2=4\sqrt{\frac{3}{\tfrac34n^2+\tfrac92n}}\;\simeq\;\frac8n ,
+\end{equation}
+the same large-$n$ form as the $SU(2)$ link, $8/\sqrt{n(n+3)}$. The measured $\alpha_3(\mu_*)$ corresponds to $n_3=25.8$; $n=26$ gives $\alpha_3^{-1}=45.31$, within $0.7\%$. Identifying $n_3$ within $\Wtt$ is the remaining step for the colour link.
+
 \paragraph{Why the $SU(2)$ and $SU(3)$ couplings agree.} The 27 points non-collinear with $p$ are the complement of the plane $p^\perp$ in $PG(3,3)$, i.e.\ the affine space $AG(3,3)\cong\mathrm{GF}(3)^3$: the configuration space of three qutrits. The automorphism group of $\Wtt$ is the index-two subgroup of $W(E_6)$. In the trinification chain $E_6\supset SU(3)_C\times SU(3)_L\times SU(3)_R$, with $SU(2)_L\subset SU(3)_L$, a cyclic $\mathbb Z_3$ permutes the three factors and enforces $\alpha_C=\alpha_L$ where they emerge. This is the structure the data display at $\mu_*$.
 
 \noindent Together with the $U(1)$ link, the conjecture fixes all three couplings at $\mu_*$. The only low-energy input is $\alpha_Y(M_Z)$, which sets $\mu_*$. Running back down at two loops gives
@@ -274,7 +295,7 @@ $\alpha_{\rm em}^{-1}(M_Z)$ & 127.05 & 127.95 & $-0.7\%$\\
 \end{tabular}
 \end{center}
 
-\noindent The three Standard-Model couplings at $M_Z$ thus follow at the percent level from integers fixed by the geometry: 40 points, 27 non-collinear points, qutrit carriers and the doublet hypercharge. Threshold corrections at $\mu_*$ and an explicit construction of the $SU(3)$ link are the remaining steps to a precision test.
+\noindent The three Standard-Model couplings at $M_Z$ thus follow at the percent level from integers fixed by the geometry: 40 points, 27 non-collinear points, qutrit carriers and the doublet hypercharge. \paragraph{Thresholds.} The residuals correspond to shifts $\delta(\alpha_2^{-1})=0.91$ ($2.0\%$) and $\delta(\alpha_3^{-1})=0.28$ ($0.6\%$) at $\mu_*$. The exotic states of the $E_6$ $\mathbf{27}$ produce exactly these one-loop shifts: a vectorlike colour-triplet pair $D+\bar D$ at $7.7\times10^{14}$\,GeV ($\mu_*/13$), and a lepton-doublet-like pair $H+\bar H$ at $1.9\times10^{12}$\,GeV. These two masses absorb the two residuals exactly. That shows the residuals have the size and pattern of the $\mathbf{27}$'s own thresholds; it is not an independent test.
 
 %======================================================================
 \section{One derivative for spin $\tfrac12$, $1$ and $2$}\label{sec:cone}
