@@ -1,0 +1,96 @@
+{
+  "rho": [
+    [
+      0.49999999999999994,
+      0
+    ],
+    [
+      0,
+      0.49999999999999994
+    ]
+  ],
+  "POVM": [
+    [
+      [
+        0.6666666666666666,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0.16666666666666666,
+        0.28867513459481287
+      ],
+      [
+        0.28867513459481287,
+        0.49999999999999994
+      ]
+    ],
+    [
+      [
+        0.16666666666666666,
+        -0.28867513459481287
+      ],
+      [
+        -0.28867513459481287,
+        0.49999999999999994
+      ]
+    ]
+  ],
+  "rows": [
+    {
+      "exponent": 0.5,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.6211767541127976,
+      "difference": 0.1211767541127976
+    },
+    {
+      "exponent": 1,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.5773502691896257,
+      "difference": 0.07735026918962573
+    },
+    {
+      "exponent": 1.5,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.5366159166877071,
+      "difference": 0.03661591668770714
+    },
+    {
+      "exponent": 2,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.49999999999999994,
+      "difference": -5.551115123125783e-17
+    },
+    {
+      "exponent": 2.5,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.4680618603540401,
+      "difference": -0.03193813964595987
+    },
+    {
+      "exponent": 3,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.4409269851976059,
+      "difference": -0.059073014802394075
+    },
+    {
+      "exponent": 4,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.39999999999999997,
+      "difference": -0.10000000000000003
+    },
+    {
+      "exponent": 6,
+      "orthogonal": 0.5,
+      "nonorthogonal": 0.35714285714285715,
+      "difference": -0.14285714285714285
+    }
+  ],
+  "diagonalEnsembleChecks": 780,
+  "proof": "if p_Z for pure state depends only on squared modulus x, diagonal mixture of eigenstates gives x by affine mixing and certainty on eigenstates, symmetric pure-state decomposition of same density matrix gives f(x). preparation equivalence forces f(x)=x. Entangled steering realizes both ensembles under ordinary quantum measurement; alternative Bob rule alone enables signaling. Does not establish all assumptions independently."
+}
