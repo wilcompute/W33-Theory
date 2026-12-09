@@ -1,0 +1,34 @@
+{
+  "anchorPairs": 270,
+  "anchorRankHistogram": {
+    "42": 270
+  },
+  "sample": {
+    "i": 0,
+    "j": 1,
+    "k": 2,
+    "rank": 42,
+    "nullity": 66,
+    "chain": [
+      {
+        "stages": 1,
+        "realVariables": 162,
+        "HessianRank": 96,
+        "nullity": 66
+      },
+      {
+        "stages": 4,
+        "realVariables": 324,
+        "HessianRank": 258,
+        "nullity": 66
+      },
+      {
+        "stages": 12,
+        "realVariables": 756,
+        "HessianRank": 690,
+        "nullity": 66
+      }
+    ]
+  },
+  "proof": "chain Jacobian triangular in Y1..Ym with identity diagonal; rank adds 54m independent of g; zero modes all lifted anchor tangents, not necessarily symmetry orbits"
+}
