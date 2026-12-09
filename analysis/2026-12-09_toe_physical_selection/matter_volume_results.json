@@ -1,0 +1,530 @@
+{
+  "matter": {
+    "fields": [
+      [
+        "Q",
+        1,
+        1,
+        1,
+        6
+      ],
+      [
+        "u^c",
+        -1,
+        0,
+        -4,
+        3
+      ],
+      [
+        "d^c",
+        -1,
+        0,
+        2,
+        3
+      ],
+      [
+        "L",
+        0,
+        1,
+        -3,
+        2
+      ],
+      [
+        "e^c",
+        0,
+        0,
+        6,
+        1
+      ],
+      [
+        "nu^c",
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        "H",
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "kernel": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        0,
+        4
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "quotient": [
+      {
+        "quotient": 1,
+        "allowedProbeResidues": 36,
+        "examples": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "minimalPureAbelianCharge": 1
+      },
+      {
+        "quotient": 2,
+        "allowedProbeResidues": 18,
+        "examples": [
+          0,
+          2,
+          4
+        ],
+        "minimalPureAbelianCharge": 2
+      },
+      {
+        "quotient": 3,
+        "allowedProbeResidues": 12,
+        "examples": [
+          0,
+          3
+        ],
+        "minimalPureAbelianCharge": 3
+      },
+      {
+        "quotient": 6,
+        "allowedProbeResidues": 6,
+        "examples": [
+          0
+        ],
+        "minimalPureAbelianCharge": 6
+      }
+    ],
+    "spinor": {
+      "weights": [
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "linear": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cubic": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancyMultiplicities": {
+        "0": 1,
+        "2": 10,
+        "4": 5
+      },
+      "hyperchargeHistogram": {
+        "0": 1,
+        "3": 2,
+        "4": 3,
+        "-2": 3,
+        "-6": 1,
+        "-1": 6
+      },
+      "conjugateToConvention": true
+    },
+    "scope": "global group kernel on supplied SM matter, allowed Wilson representations differ; no inference of actual global gauge group or monopole dynamics. Spin10 spinor weight traces verify perturbative Cartan anomaly cancellation, not full cobordism or interacting mass generation."
+  },
+  "volume": {
+    "rows": [
+      {
+        "gamma": -2,
+        "k": 0.25,
+        "reflection": [
+          -0.9692307692307692,
+          0.24615384615384617
+        ],
+        "phase": 2.89288266449627,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": -4
+      },
+      {
+        "gamma": -2,
+        "k": 1,
+        "reflection": [
+          -0.6,
+          0.8
+        ],
+        "phase": 2.214297435588181,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": -4
+      },
+      {
+        "gamma": -2,
+        "k": 3,
+        "reflection": [
+          0.38461538461538464,
+          0.9230769230769231
+        ],
+        "phase": 1.176005207095135,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": -4
+      },
+      {
+        "gamma": -0.5,
+        "k": 0.25,
+        "reflection": [
+          -0.6,
+          0.8
+        ],
+        "phase": 2.214297435588181,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": -0.25
+      },
+      {
+        "gamma": -0.5,
+        "k": 1,
+        "reflection": [
+          0.6,
+          0.8
+        ],
+        "phase": 0.9272952180016123,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": -0.25
+      },
+      {
+        "gamma": -0.5,
+        "k": 3,
+        "reflection": [
+          0.9459459459459459,
+          0.32432432432432434
+        ],
+        "phase": 0.3302973548292537,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": -0.25
+      },
+      {
+        "gamma": 0,
+        "k": 0.25,
+        "reflection": [
+          1,
+          0
+        ],
+        "phase": 0,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 0,
+        "k": 1,
+        "reflection": [
+          1,
+          0
+        ],
+        "phase": 0,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 0,
+        "k": 3,
+        "reflection": [
+          1,
+          0
+        ],
+        "phase": 0,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 0.5,
+        "k": 0.25,
+        "reflection": [
+          -0.6,
+          -0.8
+        ],
+        "phase": -2.214297435588181,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 0.5,
+        "k": 1,
+        "reflection": [
+          0.6,
+          -0.8
+        ],
+        "phase": -0.9272952180016123,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 0.5,
+        "k": 3,
+        "reflection": [
+          0.9459459459459459,
+          -0.32432432432432434
+        ],
+        "phase": -0.3302973548292537,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 2,
+        "k": 0.25,
+        "reflection": [
+          -0.9692307692307692,
+          -0.24615384615384617
+        ],
+        "phase": -2.89288266449627,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 2,
+        "k": 1,
+        "reflection": [
+          -0.6,
+          -0.8
+        ],
+        "phase": -2.214297435588181,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      },
+      {
+        "gamma": 2,
+        "k": 3,
+        "reflection": [
+          0.38461538461538464,
+          -0.9230769230769231
+        ],
+        "phase": -1.176005207095135,
+        "boundaryResidual": 0,
+        "boundStateLaplacian": null
+      }
+    ],
+    "frw": [
+      {
+        "lambda": 0,
+        "volume": 0.1,
+        "cosmicH": 3.1622776601683795,
+        "volumeTimeDerivative": 9.48683298050514
+      },
+      {
+        "lambda": 0,
+        "volume": 1,
+        "cosmicH": 1,
+        "volumeTimeDerivative": 3
+      },
+      {
+        "lambda": 0,
+        "volume": 10,
+        "cosmicH": 0.31622776601683794,
+        "volumeTimeDerivative": 0.9486832980505138
+      },
+      {
+        "lambda": 0.2,
+        "volume": 0.1,
+        "cosmicH": 3.1937438845342623,
+        "volumeTimeDerivative": 9.581231653602789
+      },
+      {
+        "lambda": 0.2,
+        "volume": 1,
+        "cosmicH": 1.0954451150103321,
+        "volumeTimeDerivative": 3.2863353450309964
+      },
+      {
+        "lambda": 0.2,
+        "volume": 10,
+        "cosmicH": 0.5477225575051662,
+        "volumeTimeDerivative": 1.6431676725154987
+      },
+      {
+        "lambda": 1,
+        "volume": 0.1,
+        "cosmicH": 3.3166247903554,
+        "volumeTimeDerivative": 9.9498743710662
+      },
+      {
+        "lambda": 1,
+        "volume": 1,
+        "cosmicH": 1.4142135623730951,
+        "volumeTimeDerivative": 4.242640687119286
+      },
+      {
+        "lambda": 1,
+        "volume": 10,
+        "cosmicH": 1.0488088481701516,
+        "volumeTimeDerivative": 3.146426544510455
+      }
+    ],
+    "scope": "flat FLRW classical volume clock with unit comoving volume and 8piG/3=1. Gravitational minisuperspace kinetic term in four-volume lapse is negative free-particle, proportional to +d²/dx² on x>0. Robin family shown for positive Laplacian -d²/dx² (reverse sign for gravitational kinetic operator). Self-adjoint boundary conditions unitary but different reflection phases; no choice derived. Vacuum plus bare cosmological density shift leaves total exactly invariant, does not fix its value."
+  }
+}
