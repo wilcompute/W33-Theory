@@ -1,0 +1,111 @@
+{
+  "projectors": [
+    {
+      "n": 2,
+      "dimension": 8,
+      "returnDimension": 1,
+      "contractionSquared": 1,
+      "returnProbabilityForMaxMixed": 0.1111111111111111,
+      "trace": 8,
+      "projectorResidual": 1.1102230246251565e-16,
+      "orthogonalityResidual": 1.1102230246251565e-16,
+      "singletAnnihilationResidual": 3.3306690738754696e-16
+    },
+    {
+      "n": 3,
+      "dimension": 21,
+      "returnDimension": 3,
+      "contractionSquared": 0.8888888888888888,
+      "returnProbabilityForMaxMixed": 0.125,
+      "trace": 21,
+      "projectorResidual": 2.220446049250313e-16,
+      "orthogonalityResidual": 9.71445146547012e-17,
+      "singletAnnihilationResidual": 4.440892098500626e-16
+    },
+    {
+      "n": 4,
+      "dimension": 55,
+      "returnDimension": 8,
+      "contractionSquared": 0.875,
+      "returnProbabilityForMaxMixed": 0.12698412698412698,
+      "trace": 55.00000000000001,
+      "projectorResidual": 2.220446049250313e-16,
+      "orthogonalityResidual": 6.852157730108388e-17,
+      "singletAnnihilationResidual": 4.996003610813204e-16
+    },
+    {
+      "n": 5,
+      "dimension": 144,
+      "returnDimension": 21,
+      "contractionSquared": 0.873015873015873,
+      "returnProbabilityForMaxMixed": 0.12727272727272726,
+      "trace": 144,
+      "projectorResidual": 3.885780586188048e-16,
+      "orthogonalityResidual": 9.421716878899034e-17,
+      "singletAnnihilationResidual": 5.551115123125783e-16
+    }
+  ],
+  "rank": [
+    {
+      "n": 1,
+      "D": 3,
+      "rankUnrankTests": 3
+    },
+    {
+      "n": 2,
+      "D": 8,
+      "rankUnrankTests": 8
+    },
+    {
+      "n": 3,
+      "D": 21,
+      "rankUnrankTests": 21
+    },
+    {
+      "n": 4,
+      "D": 55,
+      "rankUnrankTests": 55
+    },
+    {
+      "n": 5,
+      "D": 144,
+      "rankUnrankTests": 144
+    },
+    {
+      "n": 6,
+      "D": 377,
+      "rankUnrankTests": 377
+    },
+    {
+      "n": 7,
+      "D": 987,
+      "rankUnrankTests": 987
+    },
+    {
+      "n": 8,
+      "D": 2584,
+      "rankUnrankTests": 2584
+    },
+    {
+      "n": 9,
+      "D": 6765,
+      "rankUnrankTests": 6765
+    },
+    {
+      "n": 10,
+      "D": 17711,
+      "rankUnrankTests": 17711
+    },
+    {
+      "n": 11,
+      "D": 46368,
+      "rankUnrankTests": 46368
+    },
+    {
+      "n": 12,
+      "D": 121393,
+      "rankUnrankTests": 121393
+    }
+  ],
+  "asymptoticReturnProbability": 0.12732200375003502
+}

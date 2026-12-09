@@ -1,0 +1,69 @@
+{
+  "leakage": [
+    {
+      "degree": 1,
+      "mean": 0.1111111111111111,
+      "second": 0.037037037037037035,
+      "detectLower": 0.3333333333333333
+    },
+    {
+      "degree": 2,
+      "mean": 0.2222222222222222,
+      "second": 0.09876543209876543,
+      "detectLower": 0.5
+    },
+    {
+      "degree": 3,
+      "mean": 0.3333333333333333,
+      "second": 0.18518518518518517,
+      "detectLower": 0.6
+    },
+    {
+      "degree": 4,
+      "mean": 0.4444444444444444,
+      "second": 0.2962962962962963,
+      "detectLower": 0.6666666666666666
+    },
+    {
+      "degree": 5,
+      "mean": 0.5555555555555556,
+      "second": 0.4320987654320988,
+      "detectLower": 0.7142857142857143
+    },
+    {
+      "degree": 6,
+      "mean": 0.6666666666666667,
+      "second": 0.592592592592593,
+      "detectLower": 0.7499999999999997
+    },
+    {
+      "degree": 7,
+      "mean": 0.7777777777777779,
+      "second": 0.7777777777777788,
+      "detectLower": 0.7777777777777771
+    }
+  ],
+  "W33LeakageDetectionLower": 0.8571428571428571,
+  "teleportation": {
+    "branches": 128,
+    "maxError": 3.3306690738754696e-16
+  },
+  "traces": [
+    {
+      "n": 2,
+      "returnPartialTraceResidual": 1.1102230246251565e-16
+    },
+    {
+      "n": 3,
+      "returnPartialTraceResidual": 1.1102230246251565e-16
+    },
+    {
+      "n": 4,
+      "returnPartialTraceResidual": 1.1102230246251565e-16
+    },
+    {
+      "n": 5,
+      "returnPartialTraceResidual": 1.1102230246251565e-16
+    }
+  ]
+}

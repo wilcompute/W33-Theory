@@ -1,0 +1,10 @@
+// node recurse.js > recurse_results.json
+function recurse(){
+const R=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),dot=(a,b)=>sum(a.map((x,i)=>x*b[i])),assert=(x,m)=>{if(!x)throw Error(m||"assert")},I=n=>R(n).map(i=>R(n).map(j=>+(i===j))),maxabs=A=>Math.max(...A.flat().map(Math.abs));
+let P=I(3),d=[1,3],out=[];
+for(let n=2;n<=5;n++){d.push(3*d[n-1]-d[n-2]);let D=3**n,A=R(D).map(i=>R(D).map(j=>i%3===j%3?P[Math.floor(i/3)][Math.floor(j/3)]:0));let c=R(D/9).map(k=>R(D).map(i=>sum(R(3).map(t=>A[i][9*k+4*t]))/Math.sqrt(3)));let B=R(D).map(i=>R(D).map(j=>sum(c.map(v=>v[i]*v[j])))),coef=3*d[n-2]/d[n-1],G=A.map((r,i)=>r.map((x,j)=>x-coef*B[i][j])),Q=B.map(r=>r.map(x=>coef*x)),trace=sum(G.map((r,i)=>r[i]));let residual=0,ann=0,orth=0;for(let i of R(D))for(let j of R(D)){residual=Math.max(residual,Math.abs(dot(G[i],G[j])-G[i][j]));orth=Math.max(orth,Math.abs(dot(G[i],Q[j])))}for(let k=0;k<n-1;k++)for(let i=0;i<3**(n-2);i++){let base=i%3**k+Math.floor(i/3**k)*3**(k+2);for(let j=0;j<D;j++)ann=Math.max(ann,Math.abs(sum(R(3).map(t=>G[base+t*4*3**k][j]))))}
+assert(Math.abs(trace-d[n])<1e-8&&residual<1e-10&&ann<1e-10&&orth<1e-10);out.push({n,dimension:d[n],returnDimension:d[n-2],contractionSquared:1/coef,returnProbabilityForMaxMixed:d[n-2]/(3*d[n-1]),trace,projectorResidual:residual,orthogonalityResidual:orth,singletAnnihilationResidual:ann});P=G}
+let rank=[];for(let n=1;n<=12;n++){let memo=new Map();function cnt(k,prev){let key=k+":"+prev;if(!memo.has(key))memo.set(key,k===0?1:R(3).filter(t=>!(prev===0&&t===1)).reduce((s,t)=>s+cnt(k-1,t),0));return memo.get(key)}function unrank(r){let a=[],prev=2;for(let k=n;k>0;k--){for(let t of R(3)){if(prev===0&&t===1)continue;let c=cnt(k-1,t);if(r<c){a.push(t);prev=t;break}r-=c}}return a}function idx(a){let r=0,prev=2;for(let i=0;i<a.length;i++){for(let t=0;t<a[i];t++)if(!(prev===0&&t===1))r+=cnt(n-i-1,t);prev=a[i]}return r}let D=cnt(n,2);for(let k=0;k<D;k++)assert(idx(unrank(k))===k);rank.push({n,D,rankUnrankTests:D})}
+return {projectors:out,rank,asymptoticReturnProbability:(3-Math.sqrt(5))/6}
+}
+console.log(JSON.stringify(recurse(),null,2));

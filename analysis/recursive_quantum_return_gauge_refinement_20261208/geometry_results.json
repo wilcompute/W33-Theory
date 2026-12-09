@@ -1,0 +1,37 @@
+{
+  "SU2": {
+    "dimension": 5,
+    "subdivisionIsometryError": 2.220446049250313e-16,
+    "transporterError": 1.1102230246251565e-16,
+    "associativityError": 0,
+    "insertedGaussError": 0
+  },
+  "heat": [
+    {
+      "t": 0.01,
+      "associativity": 1.1102230246251565e-16,
+      "normalization": 3.3306690738754696e-16
+    },
+    {
+      "t": 0.1,
+      "associativity": 1.1102230246251565e-16,
+      "normalization": 2.220446049250313e-16
+    },
+    {
+      "t": 1,
+      "associativity": 5.551115123125783e-17,
+      "normalization": 4.440892098500626e-16
+    },
+    {
+      "t": 5,
+      "associativity": 5.551115123125783e-17,
+      "normalization": 2.220446049250313e-16
+    }
+  ],
+  "physicalCell": {
+    "cgResidual": 2.220446049250313e-16,
+    "diagonalSpinResidual": 2.220446049250313e-16,
+    "tripletIndependentGaugeCommFrobenius": 0.7071067811865474,
+    "recouplingOverlap": 0.4999999999999998
+  }
+}
