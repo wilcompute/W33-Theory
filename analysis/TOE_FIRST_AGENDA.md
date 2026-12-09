@@ -39,3 +39,13 @@ The species bound Λ_sp = M_Pl/√N with N = link Hilbert dimensions (81, 7714, 
 1. Build an explicit heterotic Z3 orbifold with two Wilson lines and a non-standard hypercharge embedding with k_Y = 4/3. Check its massless spectrum (lattice search over E8×E8 shift vectors).
 2. String threshold Δ needed for the 0.98 dex gap: compute it from the Dixon–Kaplunovsky–Louis formula for the Z3 orbifold moduli.
 3. Δ(54) flavour: fit charged-lepton and quark masses using fixed-point instanton suppression e^{−cA}. Test whether the Koide phase 2/9 arises from triangle areas.
+
+## Pass 12812 lattice checkpoint
+
+Pass 12812 starts attack 1 by constructing the 240 E8 roots exactly and
+enumerating order-three shifts.  Shift
+`(0,0,0,0,0,1,1,2)/3` leaves 78 roots split into components of 72 and 6,
+giving an exact E6×A2 root commutant.  There are 1,120 such shifts.
+The Wilson pair search already yields explicit phase constraints leaving
+24 residual roots, but these candidates remain phase-only certificates:
+massless spectra, hypercharge, chirality and kY are still open.

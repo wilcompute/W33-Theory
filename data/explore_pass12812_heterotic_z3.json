@@ -1,0 +1,302 @@
+{
+  "n_e8_roots": 240,
+  "candidate_v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2
+  ],
+  "candidate_v_fixed_roots": 78,
+  "candidate_v_component_sizes": [
+    6,
+    72
+  ],
+  "candidate_v_is_e6_a2": true,
+  "n_e6_a2_shift_candidates": 1120,
+  "wilson_residual_histogram": {
+    "10": 240,
+    "12": 960,
+    "14": 840,
+    "16": 480,
+    "18": 360,
+    "20": 156,
+    "22": 288,
+    "24": 2300,
+    "26": 138,
+    "30": 366,
+    "36": 108,
+    "40": 2,
+    "42": 316,
+    "46": 1,
+    "72": 4,
+    "78": 1
+  },
+  "pair_candidates": [
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    },
+    {
+      "w1": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "w2": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "residual_roots": 24,
+      "component_sizes": [
+        24
+      ]
+    }
+  ],
+  "claim": "exact_e6_a2_breaking_certificate",
+  "scope": "No Standard-Model spectrum, Wilson massless spectrum, chirality, or k_Y normalization is claimed."
+}
