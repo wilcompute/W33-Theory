@@ -106,3 +106,8 @@ def test_unified_hamiltonian_graphs():
 def test_e6_threshold_spectrum():
     o = L("explore_pass12804_e6_thresholds.json")
     assert 0.8 < o["MV_over_mu"] < 1.0 and 10 < o["mu_over_MH"] < 200
+
+
+def test_proton_lifetime_estimate():
+    o = L("explore_pass12804_proton_decay.json")
+    assert o["tau_years"] > o["superK_bound"] and 1e35 < o["tau_years"] < 1e37
