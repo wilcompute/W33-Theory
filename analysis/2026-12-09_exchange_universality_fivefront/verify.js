@@ -38,7 +38,7 @@ assert(triangles===12,"triangle count");
 const triTraceCoefficient=6*prod;
 // Two exact controls: all scalar corners, perturbative effective determinant hops.
 let C3=c.reduce((a,x)=>a*x.amplitude,1),W2=w.reduce((a,x)=>a*x.amplitude,1);
-const result={color:c,weak:w,physical_dimension:n,edges,triangles,triangle_trace_cos_coefficient:triTraceCoefficient,determinant_effective:{color_third_order_numerator:C3,weak_second_order_numerator:W2,color_magnitude_at_Delta1:C3/16,weak_magnitude_at_Delta1:W2/4},charge: y};
+const result={color:c,weak:w,uniform_flux_dimension:n,edges,triangles,triangle_trace_cos_coefficient:triTraceCoefficient,determinant_effective:{color_third_order_numerator:C3,weak_second_order_numerator:W2,color_magnitude_at_Delta1:C3/16,weak_magnitude_at_Delta1:W2/4},charge: y};
  // Direct characteristic trace and twist gauge check (complex pair).
  const cm=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],ca=(a,b)=>[a[0]+b[0],a[1]+b[1]],phase=p=>[Math.cos(p),Math.sin(p)];
  const mat=(pC,pW,pQ)=>{let M=Array.from({length:n},()=>Array.from({length:n},()=>[0,0]));for(let [a,b,v,t] of edges){let p={C:pC,W:pW,Q:pQ}[t],z=phase(p).map(x=>x*v);M[b][a]=z;M[a][b]=[z[0],-z[1]];}return M};
