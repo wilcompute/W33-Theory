@@ -1,0 +1,399 @@
+{
+  "CAR": 3200,
+  "adjoint": 10240,
+  "invariant": 46080,
+  "covariance": 14400,
+  "quadraticMonomialCounts": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "quarticRawProducts": 80,
+  "quarticSurviving": 0,
+  "cubicRawProducts": 320,
+  "cubicSurviving": 0,
+  "hyperchargeChecks": 40,
+  "cubicMonomials": 45,
+  "cubicCoefficientHistogram": {
+    "1": 5,
+    "2": 20,
+    "-2": 20
+  },
+  "stabilizer": {
+    "columns": 729,
+    "rows": 2475,
+    "rank": 651,
+    "dimension": 78,
+    "maxSupport": 5,
+    "maxBits": 3
+  },
+  "cubic": [
+    {
+      "variables": [
+        0,
+        1,
+        6
+      ],
+      "coefficient": 1
+    },
+    {
+      "variables": [
+        0,
+        2,
+        7
+      ],
+      "coefficient": 1
+    },
+    {
+      "variables": [
+        0,
+        3,
+        8
+      ],
+      "coefficient": 1
+    },
+    {
+      "variables": [
+        0,
+        4,
+        9
+      ],
+      "coefficient": 1
+    },
+    {
+      "variables": [
+        0,
+        5,
+        10
+      ],
+      "coefficient": 1
+    },
+    {
+      "variables": [
+        1,
+        11,
+        26
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        1,
+        14,
+        23
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        1,
+        16,
+        21
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        1,
+        17,
+        20
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        2,
+        11,
+        25
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        2,
+        13,
+        23
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        2,
+        15,
+        21
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        2,
+        17,
+        19
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        3,
+        11,
+        24
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        3,
+        12,
+        23
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        3,
+        15,
+        20
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        3,
+        16,
+        19
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        4,
+        11,
+        22
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        4,
+        12,
+        21
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        4,
+        13,
+        20
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        4,
+        14,
+        19
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        5,
+        11,
+        18
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        5,
+        12,
+        17
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        5,
+        13,
+        16
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        5,
+        14,
+        15
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        6,
+        12,
+        25
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        6,
+        13,
+        24
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        6,
+        15,
+        22
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        6,
+        18,
+        19
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        7,
+        12,
+        26
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        7,
+        14,
+        24
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        7,
+        16,
+        22
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        7,
+        18,
+        20
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        8,
+        13,
+        26
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        8,
+        14,
+        25
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        8,
+        17,
+        22
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        8,
+        18,
+        21
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        9,
+        15,
+        26
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        9,
+        16,
+        25
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        9,
+        17,
+        24
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        9,
+        18,
+        23
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        10,
+        19,
+        26
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        10,
+        20,
+        25
+      ],
+      "coefficient": 2
+    },
+    {
+      "variables": [
+        10,
+        21,
+        24
+      ],
+      "coefficient": -2
+    },
+    {
+      "variables": [
+        10,
+        22,
+        23
+      ],
+      "coefficient": 2
+    }
+  ]
+}
