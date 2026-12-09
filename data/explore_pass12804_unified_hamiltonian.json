@@ -1,0 +1,41 @@
+{
+ "n_edges": 240,
+ "edge_classes": {
+  "perp-perp": 24,
+  "perp-affine": 108,
+  "affine-affine": 108
+ },
+ "n_perp": 13,
+ "n_affine": 27,
+ "n_plane_lines": 13,
+ "points_per_plane_line": [
+  4
+ ],
+ "isotropic_plane_lines": 4,
+ "incidence_edges": 52,
+ "graphs": {
+  "W33": {
+   "lambda2": 9.999999999999982,
+   "components": 1
+  },
+  "affine27": {
+   "lambda2": 5.999999999999992,
+   "components": 1
+  },
+  "incidence26": {
+   "lambda2": 2.26794919243112,
+   "components": 1
+  }
+ },
+ "ground_space_dimension": {
+  "spin40": 81,
+  "so5_rank27": 7714,
+  "su6_26omega3": "dim of SU(6) irrep 26 omega_3"
+ },
+ "gap_bound": {
+  "U1": 10.0,
+  "SU2_proven": 0.18,
+  "SU2_conjectured": 6.0,
+  "SU3": 1.1339745962155614
+ }
+}

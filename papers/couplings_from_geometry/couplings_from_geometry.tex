@@ -252,7 +252,13 @@ For $SO(m)$ vector carriers $\mathbf L_i\cdot\mathbf L_j=P_{ij}-K_{ij}$ (swap mi
 \]
 \end{enumerate}
 \end{proposition}
-\noindent The bound holds on every graph tested, where the exact gap is $J\lambda_2$. For the 27-point $\Wtt$ subgraph below ($\lambda_2=6$, $|E|=108$) it gives a proven gap $\Delta\ge0.18J$; the exact value is expected to be $6J$.
+\begin{proposition}[Exact gap: complete graph, and reduction for general graphs]
+\begin{enumerate}
+\item \textbf{Complete graph $K_n$.} $H+J|E|=J\big[\binom n2-\tfrac12(C_2^{\rm tot}-n(m-1))\big]$ depends only on the total $SO(m)$ Casimir. The lowest excitations are the $(n-1,1)$ sector at $Jn$ and the $(n-2)$ sector at $J(2n+m-4)$, so the gap is exactly $Jn=J\lambda_2(K_n)$, for all $n$ and $m$.
+\item \textbf{General graphs.} The totally traceless subspace $\mathcal T$ and its complement are invariant. On $\mathcal T$ the Hamiltonian is the interchange process, whose gap above the harmonic ground space is exactly $J\lambda_2$. Hence the gap equals $J\lambda_2$ if and only if $H+J|E|\ge J\lambda_2$ on $\mathcal T^\perp$, the trace-carrying Brauer sectors.
+\end{enumerate}
+\end{proposition}
+\noindent Exact diagonalisation on 16 graphs ($n=2$--$5$: paths, cycles, stars, complete and paw graphs) puts the trace-carrying sectors at $1.90$--$2.50\,J\lambda_2$. So the gap is exactly $J\lambda_2$ on every graph tested, and the general theorem reduces to a trace-sector bound that holds with a factor-of-two margin. The rigorous bound of the previous proposition holds on every graph tested. For the 27-point $\Wtt$ subgraph below ($\lambda_2=6$, $|E|=108$) it gives a proven gap $\Delta\ge0.18J$; the exact value is expected to be $6J$.
 
 It is the $SO(5)$ analogue of the spin-one rotor: $n$ vector carriers of $SO(3)$ give spin $n$, and $n$ vector carriers of $SO(5)$ give exactly the rank-$n$ $SU(2)$ quantum link of Sec.~\ref{sec:law}, with the same graph-gap protection.
 
@@ -295,9 +301,24 @@ $\alpha_{\rm em}^{-1}(M_Z)$ & 127.03 & 127.95 & $-0.7\%$\\
 
 \noindent The three Standard-Model gauge couplings thus follow at the few-percent level from integers fixed by one point of $\Wtt$: 40 points, 27 affine points, the 13-point plane and its 26-vertex incidence graph, together with qutrit carriers and the doublet hypercharge.
 
+\paragraph{One Hamiltonian.} Relative to $p$, the 240 edges of $\Wtt$ split as $240=24+108+108$: inside $p^\perp$, between $p^\perp$ and $AG(3,3)$, and inside $AG(3,3)$. The plane $p^\perp$ has 13 lines of 4 points; 4 of them are the $\Wtt$ lines through $p$. On the points of $\Wtt$ together with the 13 lines of $p^\perp$, take
+\begin{equation}
+H=J_1\!\!\sum_{xy\in E(\Wtt)}\!\!(1-\mathbf S_x\cdot\mathbf S_y)\;-\;J_2\!\!\sum_{xy\in E(AG(3,3))}\!\!\mathbf L_x\cdot\mathbf L_y\;-\;J_3\!\!\!\!\sum_{x\in l\subset p^\perp}\!\!\!\mathbf T_x\cdot\mathbf T_l ,
+\end{equation}
+with a qutrit on every point, an $SO(5)$ vector on every affine point, and a $\mathbf{20}$ of $SU(6)$ on every point and line of $p^\perp$.
+\begin{itemize}
+\item \textbf{Ground space.} The three terms act on different tensor factors and commute, and each graph is connected (Laplacian gaps $10$, $6$ and $4-\sqrt3$). So the ground space is exactly (spin $40$) $\otimes$ (rank-27 $SO(5)$ harmonic irrep, dimension 7714) $\otimes$ ($26\omega_3$ of $SU(6)$), all three gauge links at once.
+\item \textbf{Covariance.} The stabiliser of $p$ (order 648 in $PSp(4,3)$) acts on all three graphs by automorphisms, and the 40 choices of $p$ are equivalent under $PSp(4,3)$.
+\end{itemize}
+
 \paragraph{Why the $SU(2)$ and $SU(3)$ couplings nearly agree.} Both non-abelian links have $g^2\simeq8/n$ at large $n$, and the geometry assigns them neighbouring ranks, $27$ and $26$. The automorphism group of $\Wtt$ is the index-two subgroup of $W(E_6)$. In the trinification chain $E_6\supset SU(3)_C\times SU(3)_L\times SU(3)_R$, with $SU(2)_L\subset SU(3)_L$, a cyclic $\mathbb Z_3$ permutes the three factors and relates $\alpha_C$ to $\alpha_L$.
 
-\paragraph{Thresholds.} The residuals correspond to shifts $\delta(\alpha_2^{-1})=+0.91$ and $\delta(\alpha_3^{-1})=-0.33$ at $\mu_*$. The first is the one-loop shift of a lepton-doublet-like pair $H+\bar H$ of the $E_6$ $\mathbf{27}$ at $1.9\times10^{12}$\,GeV. The second has the sign of heavy vector-boson thresholds, as produced by the colour-charged gauge bosons of the breaking of $E_6$ to the Standard Model. Both corrections are at the percent level, the natural size of thresholds.
+\paragraph{Thresholds.} The residuals are $\alpha_2^{-1}$: $45.62\to44.71$ and $\alpha_3^{-1}$: $44.98\to45.31$ at $\mu_*$. An $E_6$-type spectrum closes both at one loop:
+\begin{itemize}
+\item \textbf{Heavy vectors.} The $E_6/SU(3)^3$ coset vectors $(\mathbf3,\mathbf3,\mathbf3)\oplus$c.c.\ ($\Delta b_2=\Delta b_3=-31.5$) at $M_V=0.94\,\mu_*=9.7\times10^{15}$\,GeV.
+\item \textbf{Doublet matter.} Three generations of the $\mathbf{27}$'s lepton-doublet-like pairs $H+\bar H$ ($\Delta b_2=2$) at $M_H=\mu_*/49=2.1\times10^{14}$\,GeV.
+\end{itemize}
+$E_6$ thus breaks at the link scale itself, and the doublet exotics lie less than two decades below it. Two masses absorb two residuals, so this is a consistency statement; hypercharge thresholds, which shift $\mu_*$ slightly, are not included.
 
 %======================================================================
 \section{One derivative for spin $\tfrac12$, $1$ and $2$}\label{sec:cone}

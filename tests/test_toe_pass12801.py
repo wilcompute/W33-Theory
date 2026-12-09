@@ -87,3 +87,22 @@ def test_colour_plane_link_and_predictions():
     assert g["spectrum"] == {"-4.0": 1, "-1.732051": 12, "1.732051": 12, "4.0": 1}
     p = o["prediction"]
     assert abs(p["sin2thetaW"] / 0.23122 - 1) < 0.03 and abs(p["alpha_s"] / 0.118 - 1) < 0.05 and abs(p["inv_alpha_em"] / 127.951 - 1) < 0.01
+
+
+def test_gap_reduction_trace_sector_margin():
+    o = L("explore_pass12804_gap_brauer.json")
+    for r in o["rows"]: assert abs(r["gap"] - r["lambda2"]) < 1e-8 and r["margin"] > 1.5
+    for c in o["complete_graph_all_n"]: assert c["trace_sector_gap"] >= c["gap_formula"]
+
+
+def test_unified_hamiltonian_graphs():
+    o = L("explore_pass12804_unified_hamiltonian.json")
+    assert o["n_edges"] == 240 and o["edge_classes"] == {"perp-perp": 24, "perp-affine": 108, "affine-affine": 108}
+    assert o["n_plane_lines"] == 13 and o["points_per_plane_line"] == [4] and o["isotropic_plane_lines"] == 4 and o["incidence_edges"] == 52
+    g = o["graphs"]; assert all(v["components"] == 1 for v in g.values())
+    assert abs(g["W33"]["lambda2"] - 10) < 1e-9 and abs(g["affine27"]["lambda2"] - 6) < 1e-9 and abs(g["incidence26"]["lambda2"] - (4 - 3 ** 0.5)) < 1e-9
+
+
+def test_e6_threshold_spectrum():
+    o = L("explore_pass12804_e6_thresholds.json")
+    assert 0.8 < o["MV_over_mu"] < 1.0 and 10 < o["mu_over_MH"] < 200
