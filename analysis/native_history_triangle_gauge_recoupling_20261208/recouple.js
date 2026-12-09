@@ -1,0 +1,13 @@
+function recouple(){
+const R=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),dot=(a,b)=>sum(a.map((x,i)=>x*b[i])),assert=(x,m)=>{if(!x)throw Error(m||"assert")},eps=(a,b)=>a===b?0:a===0?1/Math.sqrt(2):-1/Math.sqrt(2);
+let A=R(16).map(i=>eps(i&1,i>>1&1)*eps(i>>2&1,i>>3&1)),B=R(16).map(i=>eps(i&1,i>>2&1)*eps(i>>1&1,i>>3&1)),C=R(16).map(i=>eps(i&1,i>>3&1)*eps(i>>1&1,i>>2&1)),orth=(a,b)=>{let q=dot(a,b),v=b.map((x,i)=>x-q*a[i]),n=Math.sqrt(dot(v,v));return v.map(x=>x/n)},bases=[[A,orth(A,B)],[B,orth(B,A)],[C,orth(C,A)]],F=(a,b)=>a.map(x=>b.map(y=>dot(x,y))),mul=(a,b)=>a.map(r=>b[0].map((_,j)=>sum(r.map((x,k)=>x*b[k][j])))),f=F(bases[0],bases[1]),g=F(bases[1],bases[2]),h=F(bases[2],bases[0]),loop=mul(mul(f,g),h),err=Math.max(...loop.flatMap((r,i)=>r.map((v,j)=>Math.abs(v-+(i===j)))));assert(err<1e-12);
+let cut=F(bases[0].slice(0,1),bases[1].slice(0,1))[0][0];assert(Math.abs(cut-.5)<1e-12);
+// five binary-tree bases for four spin halves with total spin 0 or 1. CG via explicit spin recursion highest weights via numerical eigenspaces? Use invariant pair of 6 spin halves, pair projectors in invariant sector. 
+// exact spin network counting for occupied half links, q charges; Catalan multiplicity per vertex.
+let graphs=[{name:"path4",n:4,e:[[0,1],[1,2],[2,3]]},{name:"square",n:4,e:[[0,1],[1,2],[2,3],[3,0]]},{name:"K4",n:4,e:R(4).flatMap(i=>R(4).filter(j=>j>i).map(j=>[i,j]))},{name:"cube",n:8,e:R(8).flatMap(i=>R(3).filter(j=>!(i>>j&1)).map(j=>[i,i^(1<<j)]))},{name:"octahedron",n:6,e:R(6).flatMap(i=>R(6).filter(j=>j>i&&Math.floor(i/2)!==Math.floor(j/2)).map(j=>[i,j]))}];
+let cat=[1,1,2,5,14,42,132],counts=[];for(let {name,n,e} of graphs){let sectors=[];for(let charges of [[],[0],[0,n-1],R(n)]){let count=0,patterns=0,distribution=Array(e.length+1).fill(0);for(let mask=0;mask<2**e.length;mask++){let d=R(n).map(i=>+charges.includes(i)),k=0;for(let i=0;i<e.length;i++)if(mask>>i&1){d[e[i][0]]++;d[e[i][1]]++;k++}if(d.some(x=>x%2))continue;let m=d.reduce((p,x)=>p*cat[x/2],1);count+=m;patterns++;distribution[k]+=m}sectors.push({charges,dimension:count,patterns,distribution})}assert(sectors[1].dimension===0);counts.push({name,edges:e.length,sectors})}
+// bivalent defect exact invariant dimensions for external matter j=0,1/2,1; Clebsch condition.
+let defect=[];for(let q of [0,1,2]){let sectors=[];for(let j of [0,1])for(let k of [0,1])if(q>=Math.abs(j-k)&&q<=j+k&&(j+k+q)%2===0)sectors.push({twiceLeft:j,twiceRight:k,dimension:(j+1)*(k+1)});defect.push({twiceCharge:q,sectors,total:sum(sectors.map(x=>x.dimension))})}
+return {F:f,cycleError:err,truncatedOverlap:cut,truncatedProbability:cut*cut,counts,defect}
+}
+console.log(JSON.stringify(recouple(),null,2));

@@ -1,0 +1,456 @@
+{
+  "F": [
+    [
+      0.4999999999999998,
+      0.8660254037844387
+    ],
+    [
+      0.8660254037844387,
+      -0.49999999999999956
+    ]
+  ],
+  "cycleError": 9.992007221626409e-16,
+  "truncatedOverlap": 0.4999999999999998,
+  "truncatedProbability": 0.24999999999999978,
+  "counts": [
+    {
+      "name": "path4",
+      "edges": 3,
+      "sectors": [
+        {
+          "charges": [],
+          "dimension": 1,
+          "patterns": 1,
+          "distribution": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0
+          ],
+          "dimension": 0,
+          "patterns": 0,
+          "distribution": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            3
+          ],
+          "dimension": 1,
+          "patterns": 1,
+          "distribution": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "charges": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "dimension": 1,
+          "patterns": 1,
+          "distribution": [
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "square",
+      "edges": 4,
+      "sectors": [
+        {
+          "charges": [],
+          "dimension": 2,
+          "patterns": 2,
+          "distribution": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "charges": [
+            0
+          ],
+          "dimension": 0,
+          "patterns": 0,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            3
+          ],
+          "dimension": 2,
+          "patterns": 2,
+          "distribution": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "dimension": 2,
+          "patterns": 2,
+          "distribution": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K4",
+      "edges": 6,
+      "sectors": [
+        {
+          "charges": [],
+          "dimension": 8,
+          "patterns": 8,
+          "distribution": [
+            1,
+            0,
+            0,
+            4,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0
+          ],
+          "dimension": 0,
+          "patterns": 0,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            3
+          ],
+          "dimension": 13,
+          "patterns": 8,
+          "distribution": [
+            0,
+            1,
+            2,
+            2,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "dimension": 27,
+          "patterns": 8,
+          "distribution": [
+            0,
+            0,
+            3,
+            8,
+            0,
+            0,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cube",
+      "edges": 12,
+      "sectors": [
+        {
+          "charges": [],
+          "dimension": 32,
+          "patterns": 32,
+          "distribution": [
+            1,
+            0,
+            0,
+            0,
+            6,
+            0,
+            16,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0
+          ],
+          "dimension": 0,
+          "patterns": 0,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            7
+          ],
+          "dimension": 50,
+          "patterns": 32,
+          "distribution": [
+            0,
+            0,
+            0,
+            6,
+            0,
+            6,
+            0,
+            30,
+            0,
+            8,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "dimension": 425,
+          "patterns": 32,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            64,
+            0,
+            96,
+            0,
+            0,
+            0,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "name": "octahedron",
+      "edges": 12,
+      "sectors": [
+        {
+          "charges": [],
+          "dimension": 328,
+          "patterns": 128,
+          "distribution": [
+            1,
+            0,
+            0,
+            8,
+            15,
+            24,
+            44,
+            48,
+            60,
+            64,
+            0,
+            0,
+            64
+          ]
+        },
+        {
+          "charges": [
+            0
+          ],
+          "dimension": 0,
+          "patterns": 0,
+          "distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            5
+          ],
+          "dimension": 587,
+          "patterns": 128,
+          "distribution": [
+            0,
+            1,
+            2,
+            5,
+            20,
+            43,
+            68,
+            112,
+            128,
+            80,
+            64,
+            64,
+            0
+          ]
+        },
+        {
+          "charges": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dimension": 1944,
+          "patterns": 128,
+          "distribution": [
+            0,
+            0,
+            0,
+            8,
+            48,
+            96,
+            128,
+            384,
+            768,
+            512,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "defect": [
+    {
+      "twiceCharge": 0,
+      "sectors": [
+        {
+          "twiceLeft": 0,
+          "twiceRight": 0,
+          "dimension": 1
+        },
+        {
+          "twiceLeft": 1,
+          "twiceRight": 1,
+          "dimension": 4
+        }
+      ],
+      "total": 5
+    },
+    {
+      "twiceCharge": 1,
+      "sectors": [
+        {
+          "twiceLeft": 0,
+          "twiceRight": 1,
+          "dimension": 2
+        },
+        {
+          "twiceLeft": 1,
+          "twiceRight": 0,
+          "dimension": 2
+        }
+      ],
+      "total": 4
+    },
+    {
+      "twiceCharge": 2,
+      "sectors": [
+        {
+          "twiceLeft": 1,
+          "twiceRight": 1,
+          "dimension": 4
+        }
+      ],
+      "total": 4
+    }
+  ]
+}

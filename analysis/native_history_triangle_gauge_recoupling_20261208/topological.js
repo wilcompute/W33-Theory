@@ -1,0 +1,12 @@
+function topological(){
+const R=n=>Array.from({length:n},(_,i)=>i),pop=x=>{let n=0;while(x){x&=x-1n;n++}return n},assert=(x,m)=>{if(!x)throw Error(m||"assert")},out=[];
+for(let L of [2,3,4,5]){let n=2*L*L,vid=(x,y,s)=>2*((x+L)%L+L*((y+L)%L))+s,edges=[],edge=new Map();function e(a,b){let k=Math.min(a,b)+","+Math.max(a,b);return edge.get(k)}for(let y=0;y<L;y++)for(let x=0;x<L;x++){let a=vid(x,y,0);for(let b of [vid(x,y,1),vid(x-1,y,1),vid(x,y-1,1)]){edge.set(Math.min(a,b)+","+Math.max(a,b),edges.length);edges.push([a,b])}}let faces=[];for(let y=0;y<L;y++)for(let x=0;x<L;x++){let v=[vid(x,y,0),vid(x,y,1),vid(x+1,y,0),vid(x+1,y-1,1),vid(x+1,y-1,0),vid(x,y-1,1)],f=0n;for(let i=0;i<6;i++){let j=e(v[i],v[(i+1)%6]);assert(j!==undefined);f^=1n<<BigInt(j)}assert(pop(f)===6);faces.push(f)}
+let stars=R(n).map(v=>edges.reduce((s,[a,b],i)=>a===v||b===v?s^1n<<BigInt(i):s,0n)),rank=rows=>{let B=new Map();for(let x of rows)while(x){let a=x&-x,b=B.get(a);if(b===undefined){B.set(a,x);break}x^=b}return B.size};assert(stars.every(a=>pop(a)===3)&&stars.every(a=>faces.every(b=>pop(a&b)%2===0)));let rs=rank(stars),rf=rank(faces);assert(rs===n-1&&rf===L*L-1&&edges.length-rs-rf===2);
+// Noncontractible primal cycles: alternating A(x,y)-B(x,y)-A(x+1,y); similarly y.
+let cycles=[0n,0n],duals=[0n,0n];for(let x=0;x<L;x++){let a=vid(x,0,0),b=vid(x,0,1),c=vid(x+1,0,0);cycles[0]^=(1n<<BigInt(e(a,b)))^(1n<<BigInt(e(b,c)));let a2=vid(0,x,0),b2=vid(0,x,1),c2=vid(0,x+1,0);cycles[1]^=(1n<<BigInt(e(a2,b2)))^(1n<<BigInt(e(b2,c2)));duals[0]^=1n<<BigInt(e(vid(0,x,0),vid(-1,x,1)));duals[1]^=1n<<BigInt(e(vid(x,0,0),vid(x,-1,1)))}
+let pairing=cycles.map(a=>duals.map(b=>pop(a&b)%2));assert(pairing[0][0]===1&&pairing[1][1]===1&&pairing[0][1]===0&&pairing[1][0]===0&&duals.every(a=>faces.every(b=>pop(a&b)%2===0)));
+let checks=0;if(L===2){let phys=[];for(let mask=0n;mask<1n<<BigInt(edges.length);mask++)if(stars.every(s=>pop(s&mask)%2===0))phys.push(mask);assert(BigInt(phys.length)===1n<<BigInt(edges.length-rs));for(let c of phys)for(let f of faces){assert(stars.every(s=>pop(s&(c^f))%2===0));for(let g of faces){assert(((c^f)^g)===((c^g)^f));checks++}}}
+out.push({L,vertices:n,edges:edges.length,faces:faces.length,starRank:rs,plaquetteRank:rf,physicalDimension:(1n<<BigInt(edges.length-rs)).toString(),groundDimension:4,logicalIntersection:pairing,explicitChecks:checks})}
+return out
+}
+console.log(JSON.stringify(topological(),null,2));

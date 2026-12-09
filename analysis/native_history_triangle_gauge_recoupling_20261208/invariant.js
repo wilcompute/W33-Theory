@@ -1,0 +1,17 @@
+function invariant(){
+const R=n=>Array.from({length:n},(_,i)=>i),mod=x=>(x%3+3)%3,assert=(x,m)=>{if(!x)throw Error(m||"assert")},N=40;
+let pts=[...new Set(R(81).slice(1).map(i=>{let v=R(4).map(j=>Math.floor(i/3**j)%3),a=v.find(x=>x);return v.map(x=>mod(x*a)).join("")}))].map(x=>x.split("").map(Number)),index=new Map(pts.map((x,i)=>[x.join(""),i])),canon=v=>{v=v.map(mod);let a=v.find(x=>x);return index.get(v.map(x=>mod(x*a)).join(""))},G=[([a,b,c,d])=>[a+c,b,c,d],([a,b,c,d])=>[a,b+d,c,d],([a,b,c,d])=>[a+d,b+c,c,d],([a,b,c,d])=>[a+b,b,c,d-c]].map(f=>pts.map(x=>canon(f(x)))),adj=pts.map((a,i)=>pts.map((b,j)=>i!==j&&mod(a[0]*b[2]+a[1]*b[3]-a[2]*b[0]-a[3]*b[1])===0));for(let g of G)assert(R(N).every(i=>R(N).every(j=>adj[i][j]===adj[g[i]][g[j]])));
+let group=[R(N)],seen=new Set([group[0].join(",")]);for(let i=0;i<group.length;i++)for(let g of G){let h=group[i].map(j=>g[j]),s=h.join(",");if(!seen.has(s)){seen.add(s);group.push(h)}}assert(group.length===81);
+function combos(k,fn,a=[],lo=0){if(!k){fn(a);return}for(let i=lo;i<=N-k;i++)combos(k-1,fn,a.concat(i),i+1)}
+let enc=a=>a.reduce((s,x)=>s*N+x,0),dec=(x,k)=>R(k).map(i=>Math.floor(x/N**(k-1-i))%N),sort=a=>a.sort((x,y)=>x-y);
+function orbits(k,ns,enumerate,allowed=()=>true){let map=new Map(),reps=[];function visit(a){let code=enc(a);if(map.has(code))return;let id=reps.length,queue=[a];map.set(code,id);for(let i=0;i<queue.length;i++)for(let g of G){let b=queue[i].map(j=>g[j]);b=sort(b.slice(0,ns)).concat(sort(b.slice(ns)));let s=enc(b);if(!map.has(s)){assert(allowed(b));map.set(s,id);queue.push(b)}}assert(81%queue.length===0);reps.push(a)}enumerate(visit);return {map,reps}}
+let indCounts=[];for(let k=1;k<=5;k++){let p=orbits(k,k,fn=>combos(k,a=>{if(a.every((x,i)=>a.slice(i+1).every(y=>!adj[x][y])))fn(a)}));indCounts.push({k,sets:p.map.size,orbits:p.reps.length})}
+let aa=orbits(3,2,fn=>combos(2,a=>{for(let k of R(N))if(!a.includes(k))fn(a.concat(k))})),trip=orbits(4,1,fn=>combos(3,a=>{for(let i of R(N))if(!a.includes(i))fn([i,...a])})),bb=trip.reps.filter(([i,...a])=>a.every((x,j)=>a.slice(j+1).every(y=>!adj[x][y]))),bm=new Map(bb.map((a,i)=>[trip.map.get(enc(a)),i+aa.reps.length]));
+const bit=i=>1n<<BigInt(i),a=(i,j,k)=>bit(aa.map.get(enc([Math.min(i,j),Math.max(i,j),k]))),pairs=a=>a.flatMap((x,i)=>a.slice(i+1).filter(y=>adj[x][y]).map(y=>[x,y,a.find(z=>z!==x&&z!==y)])),b=(i,t)=>{let p=pairs(t);return p.length?a(i,p[0][0],p[0][2])^a(i,p[0][1],p[0][2]):bit(bm.get(trip.map.get(enc([i,...t]))))};
+let B=new Map(),rows=0,ops=0;function row(r){rows++;while(r){let v=r&-r,old=B.get(v);if(old===undefined){B.set(v,r);return}r^=old;ops++}}
+for(let [i,...t] of trip.reps){let p=pairs(t);if(p.length>1){let z=b(i,t);for(let [x,y,k] of p.slice(1))row(z^a(i,x,k)^a(i,y,k))}}
+let z5=orbits(5,5,fn=>combos(5,fn)),free=0;for(let t of z5.reps){let qs=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)if(adj[t[i]][t[j]]){let rest=t.filter((_,k)=>k!==i&&k!==j);qs.push(b(t[i],rest)^b(t[j],rest))}if(!qs.length){free++;continue}for(let q of qs.slice(1))row(q^qs[0])}
+let lower=1+indCounts[0].orbits-1+indCounts.slice(1).reduce((s,x)=>s+x.orbits,0),upper=aa.reps.length+bb.length+free-B.size;assert(lower<=upper);
+return {groupOrder:group.length,indCounts,variables:{yyz:aa.reps.length,yzzz:bb.length,zzzzzFree:free},triplesOrbits:trip.reps.length,fiveSetOrbits:z5.reps.length,rows,rankMod2:B.size,operations:ops,weight5InvariantLower:lower,weight5InvariantUpper:upper,exact:lower===upper}
+}
+console.log(JSON.stringify(invariant(),null,2));
