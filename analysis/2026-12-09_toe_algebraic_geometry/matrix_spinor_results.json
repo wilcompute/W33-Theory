@@ -1,0 +1,472 @@
+{
+  "matrix": {
+    "rows": [
+      {
+        "N": 9,
+        "low": [
+          {
+            "m": 1,
+            "n": 0,
+            "eig": 0.9600384846869406,
+            "target": 1,
+            "error": -0.03996151531305936
+          },
+          {
+            "m": 1,
+            "n": 1,
+            "eig": 1.9200769693738813,
+            "target": 2,
+            "error": -0.07992303062611872
+          },
+          {
+            "m": 2,
+            "n": 3,
+            "eig": 9.546203168395488,
+            "target": 13,
+            "error": -3.453796831604512
+          },
+          {
+            "m": 4,
+            "n": 4,
+            "eig": 15.919088131467252,
+            "target": 32,
+            "error": -16.08091186853275
+          }
+        ],
+        "bracket": [
+          {
+            "det": 1,
+            "coefficient": 0.9798155360510165,
+            "target": 1
+          },
+          {
+            "det": 2,
+            "coefficient": 1.8414508579170585,
+            "target": 2
+          },
+          {
+            "det": 6,
+            "coefficient": 2.4809800293980646,
+            "target": 6
+          },
+          {
+            "det": 12,
+            "coefficient": -2.4809800293980633,
+            "target": 12
+          }
+        ],
+        "sawtoothRelativeHS": 3,
+        "principalShiftLog": [
+          {
+            "r": 1,
+            "mag": 1.0206002693428742
+          },
+          {
+            "r": 2,
+            "mag": 0.5430500606088078
+          },
+          {
+            "r": 3,
+            "mag": 0.4030665253853819
+          },
+          {
+            "r": 4,
+            "mag": 0.3544507537955365
+          }
+        ]
+      },
+      {
+        "N": 17,
+        "low": [
+          {
+            "m": 1,
+            "n": 0,
+            "eig": 0.9886680817717044,
+            "target": 1,
+            "error": -0.011331918228295601
+          },
+          {
+            "m": 1,
+            "n": 1,
+            "eig": 1.9773361635434088,
+            "target": 2,
+            "error": -0.022663836456591202
+          },
+          {
+            "m": 2,
+            "n": 3,
+            "eig": 11.93604264816352,
+            "target": 13,
+            "error": -1.0639573518364802
+          },
+          {
+            "m": 4,
+            "n": 4,
+            "eig": 26.580036387897223,
+            "target": 32,
+            "error": -5.4199636121027766
+          }
+        ],
+        "bracket": [
+          {
+            "det": 1,
+            "coefficient": 0.9943178977428216,
+            "target": 1
+          },
+          {
+            "det": 2,
+            "coefficient": 1.9547754920308844,
+            "target": 2
+          },
+          {
+            "det": 6,
+            "coefficient": 4.843968531581335,
+            "target": 6
+          },
+          {
+            "det": 12,
+            "coefficient": 4.318285137400714,
+            "target": 12
+          }
+        ],
+        "sawtoothRelativeHS": 4.123105625617661,
+        "principalShiftLog": [
+          {
+            "r": 1,
+            "mag": 1.0057145730455797
+          },
+          {
+            "r": 2,
+            "mag": 0.5115676987340705
+          },
+          {
+            "r": 3,
+            "mag": 0.3510415603183356
+          },
+          {
+            "r": 4,
+            "mag": 0.2743072032616183
+          }
+        ]
+      },
+      {
+        "N": 33,
+        "low": [
+          {
+            "m": 1,
+            "n": 0,
+            "eig": 0.9969826490077078,
+            "target": 1,
+            "error": -0.003017350992292167
+          },
+          {
+            "m": 1,
+            "n": 1,
+            "eig": 1.9939652980154157,
+            "target": 2,
+            "error": -0.006034701984584334
+          },
+          {
+            "m": 2,
+            "n": 3,
+            "eig": 12.709841929664853,
+            "target": 13,
+            "error": -0.2901580703351474
+          },
+          {
+            "m": 4,
+            "n": 4,
+            "eig": 30.482846148359492,
+            "target": 32,
+            "error": -1.5171538516405079
+          }
+        ],
+        "bracket": [
+          {
+            "det": 1,
+            "coefficient": 0.9984901847327834,
+            "target": 1
+          },
+          {
+            "det": 2,
+            "coefficient": 1.9879378877325966,
+            "target": 2
+          },
+          {
+            "det": 6,
+            "coefficient": 5.679013463329893,
+            "target": 6
+          },
+          {
+            "det": 12,
+            "coefficient": 9.554980278044228,
+            "target": 12
+          }
+        ],
+        "sawtoothRelativeHS": 5.744562646538029,
+        "principalShiftLog": [
+          {
+            "r": 1,
+            "mag": 1.0015120982562495
+          },
+          {
+            "r": 2,
+            "mag": 0.503033825237156
+          },
+          {
+            "r": 3,
+            "mag": 0.33790832855391706
+          },
+          {
+            "r": 4,
+            "mag": 0.2561458009321088
+          }
+        ]
+      },
+      {
+        "N": 65,
+        "low": [
+          {
+            "m": 1,
+            "n": 0,
+            "eig": 0.9992215754745712,
+            "target": 1,
+            "error": -0.0007784245254287558
+          },
+          {
+            "m": 1,
+            "n": 1,
+            "eig": 1.9984431509491425,
+            "target": 2,
+            "error": -0.0015568490508575117
+          },
+          {
+            "m": 2,
+            "n": 3,
+            "eig": 12.924661349475759,
+            "target": 13,
+            "error": -0.07533865052424105
+          },
+          {
+            "m": 4,
+            "n": 4,
+            "eig": 31.603303990478782,
+            "target": 32,
+            "error": -0.396696009521218
+          }
+        ],
+        "bracket": [
+          {
+            "det": 1,
+            "coefficient": 0.9996107119646984,
+            "target": 1
+          },
+          {
+            "det": 2,
+            "coefficient": 1.996886786794294,
+            "target": 2
+          },
+          {
+            "det": 6,
+            "coefficient": 5.916256862479183,
+            "target": 6
+          },
+          {
+            "det": 12,
+            "coefficient": 11.338456924818317,
+            "target": 12
+          }
+        ],
+        "sawtoothRelativeHS": 8.06225774829855,
+        "principalShiftLog": [
+          {
+            "r": 1,
+            "mag": 1.0003894396394937
+          },
+          {
+            "r": 2,
+            "mag": 0.5007795167022722
+          },
+          {
+            "r": 3,
+            "mag": 0.3345042050917318
+          },
+          {
+            "r": 4,
+            "mag": 0.25156415170323176
+          }
+        ]
+      },
+      {
+        "N": 129,
+        "low": [
+          {
+            "m": 1,
+            "n": 0,
+            "eig": 0.999802319092212,
+            "target": 1,
+            "error": -0.0001976809077880448
+          },
+          {
+            "m": 1,
+            "n": 1,
+            "eig": 1.999604638184424,
+            "target": 2,
+            "error": -0.0003953618155760896
+          },
+          {
+            "m": 2,
+            "n": 3,
+            "eig": 12.980835828458957,
+            "target": 13,
+            "error": -0.019164171541042663
+          },
+          {
+            "m": 4,
+            "n": 4,
+            "eig": 31.89890735458919,
+            "target": 32,
+            "error": -0.10109264541080876
+          }
+        ],
+        "bracket": [
+          {
+            "det": 1,
+            "coefficient": 0.9999011546609055,
+            "target": 1
+          },
+          {
+            "det": 2,
+            "coefficient": 1.9992093076333373,
+            "target": 2
+          },
+          {
+            "det": 6,
+            "coefficient": 5.978671555764378,
+            "target": 6
+          },
+          {
+            "det": 12,
+            "coefficient": 11.829918107189577,
+            "target": 12
+          }
+        ],
+        "sawtoothRelativeHS": 11.357816691600547,
+        "principalShiftLog": [
+          {
+            "r": 1,
+            "mag": 1.0000988551104613
+          },
+          {
+            "r": 2,
+            "mag": 0.500197751271876
+          },
+          {
+            "r": 3,
+            "mag": 0.3336300629199029
+          },
+          {
+            "r": 4,
+            "mag": 0.25039583125974046
+          }
+        ]
+      }
+    ],
+    "proof": "Clock U and shift V satisfy UV=omega VU. For ANY P, Tr(U†[P,U])=0; hence normalized HS distance ||[P,U]-U||_2 >=1, equality P=0. Exact inner derivations cannot converge to ordinary outer torus derivative on U in this norm. Positive Laplacian (N/2pi)^2 sum_W (2I-Ad_W-Ad_W†) has displayed sine eigenvalues on Weyl modes for W=U,V. Weyl commutator coefficient after centered phase and rescaling tends to symplectic determinant for fixed labels. Principal log of shift is long range; no continuous periodic scalar logarithm of e^ik due winding. These are distinct notions of differential calculus."
+  },
+  "matter": {
+    "rows": [
+      {
+        "k": 0,
+        "zeroWeight": 1,
+        "equations": 0,
+        "ranks": [
+          0,
+          0
+        ],
+        "invariants": 1
+      },
+      {
+        "k": 2,
+        "zeroWeight": 0,
+        "equations": 0,
+        "ranks": [
+          0,
+          0
+        ],
+        "invariants": 0
+      },
+      {
+        "k": 4,
+        "zeroWeight": 40,
+        "equations": 80,
+        "ranks": [
+          40,
+          40
+        ],
+        "invariants": 0
+      },
+      {
+        "k": 6,
+        "zeroWeight": 0,
+        "equations": 0,
+        "ranks": [
+          0,
+          0
+        ],
+        "invariants": 0
+      },
+      {
+        "k": 8,
+        "zeroWeight": 140,
+        "equations": 360,
+        "ranks": [
+          140,
+          140
+        ],
+        "invariants": 0
+      },
+      {
+        "k": 10,
+        "zeroWeight": 0,
+        "equations": 0,
+        "ranks": [
+          0,
+          0
+        ],
+        "invariants": 0
+      },
+      {
+        "k": 12,
+        "zeroWeight": 40,
+        "equations": 80,
+        "ranks": [
+          40,
+          40
+        ],
+        "invariants": 0
+      },
+      {
+        "k": 14,
+        "zeroWeight": 0,
+        "equations": 0,
+        "ranks": [
+          0,
+          0
+        ],
+        "invariants": 0
+      },
+      {
+        "k": 16,
+        "zeroWeight": 1,
+        "equations": 0,
+        "ranks": [
+          0,
+          0
+        ],
+        "invariants": 1
+      }
+    ],
+    "proof": "Highest weight zero annihilated by all simple raising operators is invariant in finite-dimensional semisimple representation. Full column rank modulo prime certifies no complex invariant; top exterior determinant invariant since connected semisimple representation traceless. Only degrees 0,16 in pure exterior of one chiral 16 (odd degrees excluded by center). Onsite Fock H=U N(16-N)-g(|0><full|+h.c.), eigenvalues ±g at endpoints, others U k(16-k). Unique invariant ground for U,g>0, gap min(2g,15U+g). This is pure creation/annihilation invariant restriction, NOT exclusion of mixed quartic interactions or proof of mirror gapping in 3+1D."
+  }
+}
