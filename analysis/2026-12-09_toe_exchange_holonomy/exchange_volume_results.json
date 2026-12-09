@@ -1,0 +1,573 @@
+{
+  "exchange": {
+    "nonlinearHamiltonian": "h=z²/4 with Bloch Poisson bracket {r_i,r_j}=2 eps_ijk r_k gives angular speed z",
+    "rows": [
+      {
+        "z": 0.2,
+        "t": 0.2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.03918138556435563,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.019590692782177815,
+        "initialOverlap": 0,
+        "finalOverlap": 0.0015351809747427003
+      },
+      {
+        "z": 0.2,
+        "t": 1,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.19465539519524025,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.09732769759762012,
+        "initialOverlap": 0,
+        "finalOverlap": 0.03789072287861517
+      },
+      {
+        "z": 0.2,
+        "t": 2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.3815504940546672,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.1907752470273336,
+        "initialOverlap": 0,
+        "finalOverlap": 0.14558077951336068
+      },
+      {
+        "z": 0.5,
+        "t": 0.2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.08645827496274945,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.043229137481374726,
+        "initialOverlap": 0,
+        "finalOverlap": 0.007475033309534362
+      },
+      {
+        "z": 0.5,
+        "t": 1,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.41519469565427686,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.20759734782713843,
+        "initialOverlap": 0,
+        "finalOverlap": 0.17238663529944753
+      },
+      {
+        "z": 0.5,
+        "t": 2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.7287352493911478,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.3643676246955739,
+        "initialOverlap": 0,
+        "finalOverlap": 0.5310550637051783
+      },
+      {
+        "z": 0.7071067811865475,
+        "t": 0.2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.09966699984131393,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.049833499920656964,
+        "initialOverlap": 0,
+        "finalOverlap": 0.009933510857368544
+      },
+      {
+        "z": 0.7071067811865475,
+        "t": 1,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.4593626849327842,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.2296813424663921,
+        "initialOverlap": 0,
+        "finalOverlap": 0.21101407630865643
+      },
+      {
+        "z": 0.7071067811865475,
+        "t": 2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.6984559986366083,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.34922799931830417,
+        "initialOverlap": 0,
+        "finalOverlap": 0.4878407820314619
+      },
+      {
+        "z": 0.9,
+        "t": 0.2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.07803718184683624,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.03901859092341812,
+        "initialOverlap": 0,
+        "finalOverlap": 0.006089801750596202
+      },
+      {
+        "z": 0.9,
+        "t": 1,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.34144428388222176,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.17072214194111088,
+        "initialOverlap": 0,
+        "finalOverlap": 0.11658419899584327
+      },
+      {
+        "z": 0.9,
+        "t": 2,
+        "initialMean": [
+          0,
+          0,
+          0
+        ],
+        "finalMean": [
+          0,
+          0.4244903409404552,
+          0
+        ],
+        "traceDistanceFromPolarEnsemble": 0.2122451704702276,
+        "initialOverlap": 0,
+        "finalOverlap": 0.1801920495517439
+      }
+    ],
+    "loops": [
+      {
+        "orientation": -1,
+        "theta": 0.2,
+        "edgeOverlaps": [
+          0.9900332889206209,
+          0.9802652485007215,
+          0.9900332889206209
+        ],
+        "bargmannPhase": -0.010066706360144633
+      },
+      {
+        "orientation": -1,
+        "theta": 0.5,
+        "edgeOverlaps": [
+          0.9387912809451863,
+          0.8850755764670348,
+          0.9387912809451863
+        ],
+        "bargmannPhase": -0.06510734453095611
+      },
+      {
+        "orientation": -1,
+        "theta": 1,
+        "edgeOverlaps": [
+          0.7701511529340699,
+          0.6459632908632145,
+          0.7701511529340699
+        ],
+        "bargmannPhase": -0.290030874178775
+      },
+      {
+        "orientation": -1,
+        "theta": 1.5707963267948966,
+        "edgeOverlaps": [
+          0.5000000000000001,
+          0.5,
+          0.5000000000000001
+        ],
+        "bargmannPhase": -0.7853981633974481
+      },
+      {
+        "orientation": 1,
+        "theta": 0.2,
+        "edgeOverlaps": [
+          0.9900332889206209,
+          0.9802652485007215,
+          0.9900332889206209
+        ],
+        "bargmannPhase": 0.010066706360144633
+      },
+      {
+        "orientation": 1,
+        "theta": 0.5,
+        "edgeOverlaps": [
+          0.9387912809451863,
+          0.8850755764670348,
+          0.9387912809451863
+        ],
+        "bargmannPhase": 0.06510734453095611
+      },
+      {
+        "orientation": 1,
+        "theta": 1,
+        "edgeOverlaps": [
+          0.7701511529340699,
+          0.6459632908632145,
+          0.7701511529340699
+        ],
+        "bargmannPhase": 0.290030874178775
+      },
+      {
+        "orientation": 1,
+        "theta": 1.5707963267948966,
+        "edgeOverlaps": [
+          0.5000000000000001,
+          0.5,
+          0.5000000000000001
+        ],
+        "bargmannPhase": 0.7853981633974481
+      }
+    ],
+    "scope": "given qubit sphere and usual affine mixtures; nonlinear Hamiltonian is symplectic but not Killing, violates ensemble equivalence; no derivation of particular linear H. Bargmann loop |0>, (a,b), (a,±ib) has phase and identical edge probabilities under conjugation."
+  },
+  "volume": {
+    "rows": [
+      {
+        "N": 3,
+        "shift": 0,
+        "C": 0,
+        "holonomy": [
+          1,
+          0
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 0
+      },
+      {
+        "N": 3,
+        "shift": 1,
+        "C": 2.0943951023931953,
+        "holonomy": [
+          1,
+          -2.4492935982947064e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 2.4492935982947064e-16
+      },
+      {
+        "N": 3,
+        "shift": 2,
+        "C": 4.1887902047863905,
+        "holonomy": [
+          1,
+          -4.898587196589413e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 4.898587196589413e-16
+      },
+      {
+        "N": 3,
+        "shift": 0.25,
+        "C": 0.5235987755982988,
+        "holonomy": [
+          6.123233995736766e-17,
+          1
+        ],
+        "periodicGaugeEquivalence": false,
+        "interiorResidual": 0,
+        "boundaryDefect": 1.414213562373095
+      },
+      {
+        "N": 5,
+        "shift": 0,
+        "C": 0,
+        "holonomy": [
+          1,
+          0
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 0
+      },
+      {
+        "N": 5,
+        "shift": 1,
+        "C": 1.2566370614359172,
+        "holonomy": [
+          1,
+          -2.4492935982947064e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 2.4492935982947064e-16
+      },
+      {
+        "N": 5,
+        "shift": 2,
+        "C": 2.5132741228718345,
+        "holonomy": [
+          1,
+          -4.898587196589413e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 4.898587196589413e-16
+      },
+      {
+        "N": 5,
+        "shift": 0.25,
+        "C": 0.3141592653589793,
+        "holonomy": [
+          6.123233995736766e-17,
+          1
+        ],
+        "periodicGaugeEquivalence": false,
+        "interiorResidual": 0,
+        "boundaryDefect": 1.414213562373095
+      },
+      {
+        "N": 8,
+        "shift": 0,
+        "C": 0,
+        "holonomy": [
+          1,
+          0
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 0
+      },
+      {
+        "N": 8,
+        "shift": 1,
+        "C": 0.7853981633974483,
+        "holonomy": [
+          1,
+          -2.4492935982947064e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 2.4492935982947064e-16
+      },
+      {
+        "N": 8,
+        "shift": 2,
+        "C": 1.5707963267948966,
+        "holonomy": [
+          1,
+          -4.898587196589413e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 4.898587196589413e-16
+      },
+      {
+        "N": 8,
+        "shift": 0.25,
+        "C": 0.19634954084936207,
+        "holonomy": [
+          6.123233995736766e-17,
+          1
+        ],
+        "periodicGaugeEquivalence": false,
+        "interiorResidual": 0,
+        "boundaryDefect": 1.414213562373095
+      },
+      {
+        "N": 16,
+        "shift": 0,
+        "C": 0,
+        "holonomy": [
+          1,
+          0
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 0
+      },
+      {
+        "N": 16,
+        "shift": 1,
+        "C": 0.39269908169872414,
+        "holonomy": [
+          1,
+          -2.4492935982947064e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 9.420554752102651e-16,
+        "boundaryDefect": 2.4492935982947064e-16
+      },
+      {
+        "N": 16,
+        "shift": 2,
+        "C": 0.7853981633974483,
+        "holonomy": [
+          1,
+          -4.898587196589413e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 1.7763568394002505e-15,
+        "boundaryDefect": 4.898587196589413e-16
+      },
+      {
+        "N": 16,
+        "shift": 0.25,
+        "C": 0.09817477042468103,
+        "holonomy": [
+          6.123233995736766e-17,
+          1
+        ],
+        "periodicGaugeEquivalence": false,
+        "interiorResidual": 2.220446049250313e-16,
+        "boundaryDefect": 1.414213562373095
+      },
+      {
+        "N": 32,
+        "shift": 0,
+        "C": 0,
+        "holonomy": [
+          1,
+          0
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 0,
+        "boundaryDefect": 0
+      },
+      {
+        "N": 32,
+        "shift": 1,
+        "C": 0.19634954084936207,
+        "holonomy": [
+          1,
+          -2.4492935982947064e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 8.968100940422726e-16,
+        "boundaryDefect": 2.4492935982947064e-16
+      },
+      {
+        "N": 32,
+        "shift": 2,
+        "C": 0.39269908169872414,
+        "holonomy": [
+          1,
+          -4.898587196589413e-16
+        ],
+        "periodicGaugeEquivalence": true,
+        "interiorResidual": 1.7422013638940487e-15,
+        "boundaryDefect": 4.898587196589413e-16
+      },
+      {
+        "N": 32,
+        "shift": 0.25,
+        "C": 0.04908738521234052,
+        "holonomy": [
+          6.123233995736766e-17,
+          1
+        ],
+        "periodicGaugeEquivalence": false,
+        "interiorResidual": 2.482534153247273e-16,
+        "boundaryDefect": 1.414213562373095
+      }
+    ],
+    "uncertainty": [
+      {
+        "N": 5,
+        "volumeVariance": 0.38512278177078657,
+        "conjugateVariance": 0.6418776188098186,
+        "productStd": 0.49719381946324104,
+        "entropySum": 2.7587247761658897,
+        "entropicLower": 2.321928094887362
+      },
+      {
+        "N": 9,
+        "volumeVariance": 1.2647437863807056,
+        "conjugateVariance": 0.19695873516665485,
+        "productStd": 0.49910152922569745,
+        "entropySum": 3.6108359620201007,
+        "entropicLower": 3.169925001442312
+      },
+      {
+        "N": 17,
+        "volumeVariance": 4.511338635359585,
+        "conjugateVariance": 0.055253095362419645,
+        "productStd": 0.4992648834353276,
+        "entropySum": 4.528717069525755,
+        "entropicLower": 4.087462841250339
+      },
+      {
+        "N": 33,
+        "volumeVariance": 16.997977766853456,
+        "conjugateVariance": 0.014670056664000177,
+        "productStd": 0.4993608885497095,
+        "entropySum": 5.485780063790943,
+        "entropicLower": 5.044394119358453
+      }
+    ],
+    "scope": "finite cyclic volume-register comparator, C is dimensionless per unit volume step. exact Weyl relation but no exact CCR in finite dimension by trace. Fixed boundary twist distinguishes generic shift, shifting twist compensates; not physical gravity or prediction of Lambda."
+  }
+}
