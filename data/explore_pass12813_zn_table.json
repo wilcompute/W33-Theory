@@ -1,0 +1,626 @@
+{
+ "Z3": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "1/3",
+    "max_norm": "4/3",
+    "kY_bound_ec": "3/2",
+    "kY_bound_float": 1.5,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "1/3",
+    "max_norm": "4/3",
+    "kY_bound_ec": "3/2",
+    "kY_bound_float": 1.5,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": false,
+  "N2_sectors": [],
+  "allowing_and_N2": []
+ },
+ "Z4": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "5/16",
+    "max_norm": "11/8",
+    "kY_bound_ec": "16/11",
+    "kY_bound_float": 1.4545454545454546,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 3,
+    "delta_c": "5/16",
+    "max_norm": "11/8",
+    "kY_bound_ec": "16/11",
+    "kY_bound_float": 1.4545454545454546,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": true,
+  "N2_sectors": [
+   2
+  ],
+  "allowing_and_N2": [
+   2
+  ]
+ },
+ "Z6-I": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": false,
+    "allows_4_3": true
+   },
+   {
+    "k": 2,
+    "delta_c": "1/3",
+    "max_norm": "4/3",
+    "kY_bound_ec": "3/2",
+    "kY_bound_float": 1.5,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 3,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 4,
+    "delta_c": "1/3",
+    "max_norm": "4/3",
+    "kY_bound_ec": "3/2",
+    "kY_bound_float": 1.5,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 5,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": false,
+    "allows_4_3": true
+   }
+  ],
+  "any_twisted_sector_allows_4_3": true,
+  "N2_sectors": [
+   3
+  ],
+  "allowing_and_N2": [
+   3
+  ]
+ },
+ "Z6-II": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "11/36",
+    "max_norm": "25/18",
+    "kY_bound_ec": "36/25",
+    "kY_bound_float": 1.44,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "2/9",
+    "max_norm": "14/9",
+    "kY_bound_ec": "9/7",
+    "kY_bound_float": 1.2857142857142858,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 3,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 4,
+    "delta_c": "2/9",
+    "max_norm": "14/9",
+    "kY_bound_ec": "9/7",
+    "kY_bound_float": 1.2857142857142858,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 5,
+    "delta_c": "11/36",
+    "max_norm": "25/18",
+    "kY_bound_ec": "36/25",
+    "kY_bound_float": 1.44,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": true,
+  "N2_sectors": [
+   2,
+   3,
+   4
+  ],
+  "allowing_and_N2": [
+   2,
+   3,
+   4
+  ]
+ },
+ "Z7": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "2/7",
+    "max_norm": "10/7",
+    "kY_bound_ec": "7/5",
+    "kY_bound_float": 1.4,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "2/7",
+    "max_norm": "10/7",
+    "kY_bound_ec": "7/5",
+    "kY_bound_float": 1.4,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 3,
+    "delta_c": "2/7",
+    "max_norm": "10/7",
+    "kY_bound_ec": "7/5",
+    "kY_bound_float": 1.4,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 4,
+    "delta_c": "2/7",
+    "max_norm": "10/7",
+    "kY_bound_ec": "7/5",
+    "kY_bound_float": 1.4,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 5,
+    "delta_c": "2/7",
+    "max_norm": "10/7",
+    "kY_bound_ec": "7/5",
+    "kY_bound_float": 1.4,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 6,
+    "delta_c": "2/7",
+    "max_norm": "10/7",
+    "kY_bound_ec": "7/5",
+    "kY_bound_float": 1.4,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": false,
+  "N2_sectors": [],
+  "allowing_and_N2": []
+ },
+ "Z8-I": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "17/64",
+    "max_norm": "47/32",
+    "kY_bound_ec": "64/47",
+    "kY_bound_float": 1.3617021276595744,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "5/16",
+    "max_norm": "11/8",
+    "kY_bound_ec": "16/11",
+    "kY_bound_float": 1.4545454545454546,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 3,
+    "delta_c": "17/64",
+    "max_norm": "47/32",
+    "kY_bound_ec": "64/47",
+    "kY_bound_float": 1.3617021276595744,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 4,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 5,
+    "delta_c": "17/64",
+    "max_norm": "47/32",
+    "kY_bound_ec": "64/47",
+    "kY_bound_float": 1.3617021276595744,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 6,
+    "delta_c": "5/16",
+    "max_norm": "11/8",
+    "kY_bound_ec": "16/11",
+    "kY_bound_float": 1.4545454545454546,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 7,
+    "delta_c": "17/64",
+    "max_norm": "47/32",
+    "kY_bound_ec": "64/47",
+    "kY_bound_float": 1.3617021276595744,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": true,
+  "N2_sectors": [
+   4
+  ],
+  "allowing_and_N2": [
+   4
+  ]
+ },
+ "Z8-II": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "19/64",
+    "max_norm": "45/32",
+    "kY_bound_ec": "64/45",
+    "kY_bound_float": 1.4222222222222223,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "3/16",
+    "max_norm": "13/8",
+    "kY_bound_ec": "16/13",
+    "kY_bound_float": 1.2307692307692308,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 3,
+    "delta_c": "19/64",
+    "max_norm": "45/32",
+    "kY_bound_ec": "64/45",
+    "kY_bound_float": 1.4222222222222223,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 4,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 5,
+    "delta_c": "19/64",
+    "max_norm": "45/32",
+    "kY_bound_ec": "64/45",
+    "kY_bound_float": 1.4222222222222223,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 6,
+    "delta_c": "3/16",
+    "max_norm": "13/8",
+    "kY_bound_ec": "16/13",
+    "kY_bound_float": 1.2307692307692308,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 7,
+    "delta_c": "19/64",
+    "max_norm": "45/32",
+    "kY_bound_ec": "64/45",
+    "kY_bound_float": 1.4222222222222223,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": true,
+  "N2_sectors": [
+   2,
+   4,
+   6
+  ],
+  "allowing_and_N2": [
+   2,
+   4,
+   6
+  ]
+ },
+ "Z12-I": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "13/48",
+    "max_norm": "35/24",
+    "kY_bound_ec": "48/35",
+    "kY_bound_float": 1.3714285714285714,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": false,
+    "allows_4_3": true
+   },
+   {
+    "k": 3,
+    "delta_c": "3/16",
+    "max_norm": "13/8",
+    "kY_bound_ec": "16/13",
+    "kY_bound_float": 1.2307692307692308,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 4,
+    "delta_c": "1/3",
+    "max_norm": "4/3",
+    "kY_bound_ec": "3/2",
+    "kY_bound_float": 1.5,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 5,
+    "delta_c": "13/48",
+    "max_norm": "35/24",
+    "kY_bound_ec": "48/35",
+    "kY_bound_float": 1.3714285714285714,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 6,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 7,
+    "delta_c": "13/48",
+    "max_norm": "35/24",
+    "kY_bound_ec": "48/35",
+    "kY_bound_float": 1.3714285714285714,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 8,
+    "delta_c": "1/3",
+    "max_norm": "4/3",
+    "kY_bound_ec": "3/2",
+    "kY_bound_float": 1.5,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 9,
+    "delta_c": "3/16",
+    "max_norm": "13/8",
+    "kY_bound_ec": "16/13",
+    "kY_bound_float": 1.2307692307692308,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 10,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": false,
+    "allows_4_3": true
+   },
+   {
+    "k": 11,
+    "delta_c": "13/48",
+    "max_norm": "35/24",
+    "kY_bound_ec": "48/35",
+    "kY_bound_float": 1.3714285714285714,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": true,
+  "N2_sectors": [
+   3,
+   6,
+   9
+  ],
+  "allowing_and_N2": [
+   3,
+   6,
+   9
+  ]
+ },
+ "Z12-II": {
+  "sectors": [
+   {
+    "k": 1,
+    "delta_c": "41/144",
+    "max_norm": "103/72",
+    "kY_bound_ec": "144/103",
+    "kY_bound_float": 1.3980582524271845,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 2,
+    "delta_c": "5/36",
+    "max_norm": "31/18",
+    "kY_bound_ec": "36/31",
+    "kY_bound_float": 1.1612903225806452,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 3,
+    "delta_c": "5/16",
+    "max_norm": "11/8",
+    "kY_bound_ec": "16/11",
+    "kY_bound_float": 1.4545454545454546,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 4,
+    "delta_c": "2/9",
+    "max_norm": "14/9",
+    "kY_bound_ec": "9/7",
+    "kY_bound_float": 1.2857142857142858,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 5,
+    "delta_c": "41/144",
+    "max_norm": "103/72",
+    "kY_bound_ec": "144/103",
+    "kY_bound_float": 1.3980582524271845,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 6,
+    "delta_c": "1/4",
+    "max_norm": "3/2",
+    "kY_bound_ec": "4/3",
+    "kY_bound_float": 1.3333333333333333,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 7,
+    "delta_c": "41/144",
+    "max_norm": "103/72",
+    "kY_bound_ec": "144/103",
+    "kY_bound_float": 1.3980582524271845,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 8,
+    "delta_c": "2/9",
+    "max_norm": "14/9",
+    "kY_bound_ec": "9/7",
+    "kY_bound_float": 1.2857142857142858,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 9,
+    "delta_c": "5/16",
+    "max_norm": "11/8",
+    "kY_bound_ec": "16/11",
+    "kY_bound_float": 1.4545454545454546,
+    "N2_sector": false,
+    "allows_4_3": false
+   },
+   {
+    "k": 10,
+    "delta_c": "5/36",
+    "max_norm": "31/18",
+    "kY_bound_ec": "36/31",
+    "kY_bound_float": 1.1612903225806452,
+    "N2_sector": true,
+    "allows_4_3": true
+   },
+   {
+    "k": 11,
+    "delta_c": "41/144",
+    "max_norm": "103/72",
+    "kY_bound_ec": "144/103",
+    "kY_bound_float": 1.3980582524271845,
+    "N2_sector": false,
+    "allows_4_3": false
+   }
+  ],
+  "any_twisted_sector_allows_4_3": true,
+  "N2_sectors": [
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "allowing_and_N2": [
+   2,
+   4,
+   6,
+   8,
+   10
+  ]
+ }
+}

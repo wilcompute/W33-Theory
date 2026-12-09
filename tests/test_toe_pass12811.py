@@ -18,3 +18,15 @@ def test_e6_geometry_is_q43_with_conic_parallel_classes():
     assert d["is_Q43_not_W33"] and d["sum_zero"] == 36 and d["each_direction_full_parallel_class"]
     assert d["line_through_p_to_direction_bijective"] and d["directions_form_nondegenerate_conic"]
     assert d["plane_at_infinity_incidence_spectrum"] == {"-4.0": 1, "-1.732051": 12, "1.732051": 12, "4.0": 1}
+
+def test_z3_three_generation_model_on_affine_line():
+    d = load("explore_pass12813_three_gen.json")
+    assert d["generations"] == 3 and d["modular"]
+    assert set(d["sector_breakdown"]) == {"untwisted", "(0, 0, 0)", "(0, 0, 1)", "(0, 0, 2)"}
+
+def test_kY_four_thirds_nogo_and_zn_table():
+    d = load("explore_pass12813_kY_nogo.json")
+    assert abs(d["kY_lower_bound_if_ec_in_sector"]["twisted_N0"] - 1.5) < 1e-6
+    t = load("explore_pass12813_zn_table.json")
+    assert not t["Z3"]["any_twisted_sector_allows_4_3"] and not t["Z7"]["any_twisted_sector_allows_4_3"]
+    assert t["Z6-II"]["allowing_and_N2"] == [2, 3, 4]

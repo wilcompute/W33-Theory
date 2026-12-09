@@ -71,3 +71,20 @@ The E6 trinification graph is **Q(4,3)**, the point–line dual of W(3,3). Both 
 This version fits the orbifold reading *better* than W(3,3) did, where only 3 of the 9 lines per direction occur. A two-Wilson-line configuration (kernel direction d) partitions the 27 fixed points into 9 triples, and these are exactly the lines meeting a line through the vacuum. The paper has been corrected accordingly.
 
 Spin-1/2 GFMC at L = 14 is still photon-like: g² = 4.5 ± 0.4 at the smallest q, about 3.6 at intermediate q; the law gives 4.0.
+
+## Pass 12813 (string realisation: all four attacks)
+
+1. **Explicit three-generation Z3 model** (`explore_pass12813_z3orbifold.py`, `explore_pass12813_three_gen.py`). An exact massless-spectrum engine for E8×E8 on T⁶/Z3 with Wilson lines.
+   - Check against the standard embedding: E6×SU(3)×E8 with 36 net generations.
+   - One Wilson line breaking E6 → SU(3)³: 12 net generations.
+   - Two Wilson lines: a modular-invariant model with SU(3)_C×SU(3)_L×SU(3)_R and **exactly 3 net 27s**. They sit one per fixed point (0,0,0), (0,0,1), (0,0,2): an affine line along the direction no Wilson line distinguishes, with nothing from the untwisted sector.
+2. **k_Y = 4/3 no-go in Z3** (`explore_pass12813_kY_nogo.py`).
+   - Any state forces k_Y ≥ 2y²/|w|². For e^c this gives k_Y ≥ 1 (untwisted), 3/2 (twisted) or 3 (twisted with oscillator).
+   - So k_Y = 4/3 requires untwisted e^c. Untwisted couplings are ε^{ijk}, which gives lepton masses (0, m, m), so this is excluded at the renormalisable level.
+3. **Z_N table** (`explore_pass12813_zn_table.py`).
+   - Only Z3 and Z7 admit no e^c sector at k_Y = 4/3, and they are exactly the orbifolds without N=2 sectors.
+   - Apart from Z6-I, every admitting sector is an N=2 sector, which also carries the moduli thresholds. Z6-II (the Mini-Landscape orbifold) is the target.
+4. **Light-state thresholds** (`explore_pass12813_thresholds.py`; one loop). Z3 has no moduli thresholds. Two vector-like (3,2)_{1/6} plus three (3,1)_{-1/3} (the 27's D quarks) at 10^14.8 GeV move α₂ = α₃ onto the Kaplunovsky scale with required k_Y = 1.325.
+5. **Instanton flavour** (`explore_pass12813_instanton_koide.py`). The Koide circulant comes out at T = 0.262 + 1.330i, so the phase 2/9 is a Kähler-modulus value. The quark B-field ratios are 1 : 0.54 : 0.42, not a halving.
+
+Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assumes SUSY is broken near M_s.
