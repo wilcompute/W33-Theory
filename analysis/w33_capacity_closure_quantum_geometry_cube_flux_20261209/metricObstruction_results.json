@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "a": 0,
+      "nonScalarMax": 0,
+      "pred": 0,
+      "res": 0,
+      "nonScalarFrobenius": 0
+    },
+    {
+      "a": 0.1,
+      "nonScalarMax": 0.020000000000000004,
+      "pred": 0.020000000000000004,
+      "res": 4.440892098500626e-16,
+      "nonScalarFrobenius": 0.08000000000000002
+    },
+    {
+      "a": 0.25,
+      "nonScalarMax": 0.125,
+      "pred": 0.125,
+      "res": 0,
+      "nonScalarFrobenius": 0.5
+    },
+    {
+      "a": 0.5,
+      "nonScalarMax": 0.5,
+      "pred": 0.5,
+      "res": 0,
+      "nonScalarFrobenius": 2
+    }
+  ],
+  "weights": [
+    {
+      "w": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        6,
+        6
+      ],
+      "nilpotence": 0,
+      "offDiagonal": 0,
+      "diag": [
+        98,
+        98,
+        98,
+        98,
+        98,
+        98,
+        98,
+        98
+      ],
+      "spread": 0
+    },
+    {
+      "w": [
+        1,
+        2,
+        3,
+        7,
+        4,
+        11,
+        13,
+        31
+      ],
+      "nilpotence": 3.552713678800501e-15,
+      "offDiagonal": 40.6168831168831,
+      "diag": [
+        184,
+        325.25,
+        210.44444444444446,
+        230.9546485260771,
+        193.8125,
+        311.5810950413223,
+        216.93639053254438,
+        213.9651896554994
+      ],
+      "spread": 141.25
+    }
+  ],
+  "scope": "noncommuting exchange coefficient obstruction for faithful Clifford square; weighted cochain factorization condition, no claim universal quantum metric"
+}

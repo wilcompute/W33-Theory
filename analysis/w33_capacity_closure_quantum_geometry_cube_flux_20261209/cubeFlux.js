@@ -1,0 +1,10 @@
+function cubeFlux(){
+const R=n=>Array.from({length:n},(_,i)=>i),pc=x=>{let c=0;while(x){x&=x-1;c++}return c},E=[];for(let v of R(8))for(let d of R(3))if(!(v>>d&1))E.push([v,v|1<<d,d]);
+let tree=E.map(([a,b],i)=>pc(b)===1||a===(b&(b-1))?i:-1).filter(i=>i>=0),ch=R(12).filter(i=>!tree.includes(i));if(tree.length!==7)throw Error("tree");
+let faces=[];for(let v of R(8))for(let a=0;a<3;a++)for(let b=a+1;b<3;b++)if(!(v>>a&1)&&!(v>>b&1)){let vs=[v,v|1<<a,v|1<<b,v|1<<a|1<<b];faces.push(E.map(([x,y],i)=>vs.includes(x)&&vs.includes(y)?i:-1).filter(i=>i>=0))}
+let basis=R(256).filter(x=>pc(x)===4),idx=new Map(basis.map((s,i)=>[s,i])),N=basis.length;
+function eigen(A){A=A.map(r=>r.slice());for(let sw=0;sw<50;sw++){let mx=0;for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){let z=A[i][j];mx=Math.max(mx,Math.abs(z));if(Math.abs(z)<1e-11)continue;let t=.5*Math.atan2(2*z,A[j][j]-A[i][i]),c=Math.cos(t),s=Math.sin(t),a=A[i][i],b=A[j][j];for(let k=0;k<N;k++)if(k!==i&&k!==j){let x=A[k][i],y=A[k][j];A[k][i]=A[i][k]=c*x-s*y;A[k][j]=A[j][k]=s*x+c*y}A[i][i]=c*c*a-2*c*s*z+s*s*b;A[j][j]=s*s*a+2*c*s*z+c*c*b;A[i][j]=A[j][i]=0}if(mx<1e-10)break}return {values:A.map((r,i)=>r[i]).sort((a,b)=>a-b),off:Math.max(...A.flatMap((r,i)=>r.map((x,j)=>i===j?0:Math.abs(x))))}}
+let out=[];for(let V of [-4,-2,-1,0,1,2,4]){let rows=[];for(let z of R(32)){let sg=R(12).map(i=>ch.includes(i)?(-1)**(z>>ch.indexOf(i)&1):1),flux=faces.map(f=>f.reduce((p,i)=>p*sg[i],1)),A=R(N).map(()=>R(N).map(()=>0));for(let [i,s] of basis.entries()){for(let [k,[a,b]] of E.entries()){let x=s>>a&1,y=s>>b&1;A[i][i]+=V*x*y;if(x!==y){let mask=((1<<b)-1)^((1<<(a+1))-1),j=idx.get(s^(1<<a)^(1<<b));A[j][i]-=sg[k]*(-1)**pc(s&mask)}}}let eig=eigen(A);rows.push({z,flux,E:eig.values[0],gap:eig.values[1]-eig.values[0],off:eig.off})}rows.sort((a,b)=>a.E-b.E);out.push({V,best:rows[0],runner:rows[1],pi:rows.find(x=>x.flux.every(y=>y===-1)),all:rows})}
+return {edges:E,tree,ch,faces,N,out,scope:"half-filled spinless fermion cube, supplied static gauge sectors and nearest-neighbor interaction; no microscopic multiple-deficit identification"}
+}
+console.log(JSON.stringify(cubeFlux(),null,2));

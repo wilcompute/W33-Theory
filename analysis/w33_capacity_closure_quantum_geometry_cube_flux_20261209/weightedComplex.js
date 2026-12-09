@@ -1,0 +1,11 @@
+function weightedComplex(){
+const R=n=>Array.from({length:n},(_,i)=>i),pc=x=>{let n=0;while(x){x&=x-1;n++}return n},L=3,N=4*L*L*2,I=n=>R(n).map(i=>R(n).map(j=>+(i===j))),M=(a,b)=>a.map(r=>b[0].map((_,j)=>r.reduce((s,x,k)=>s+x*b[k][j],0))),tr=a=>a[0].map((_,j)=>a.map(r=>r[j])),add=(a,b,k=1)=>a.map((r,i)=>r.map((x,j)=>x+k*b[i][j])),err=a=>Math.max(...a.flat().map(Math.abs)),id=(r,b,z)=>2*(4*r+b)+z,shift=(r,i)=>i===0?(r%L+1)%L+L*Math.floor(r/L):r%L+L*((Math.floor(r/L)+1)%L),d=I(N).map(r=>r.map(()=>0));
+for(let r of R(L*L))for(let b of R(4))for(let i of R(2))if(!(b>>i&1))for(let z of R(2)){let w=(-1)**pc(b&((1<<i)-1));d[id(shift(r,i),b|1<<i,z)][id(r,b,z)]+=w;d[id(r,b|1<<i,z)][id(r,b,z)]-=w}
+let W=I(N),Wi=I(N);for(let r of R(L*L))for(let b of R(4)){let a=id(r,b,0),c=a+1,t=(r+2*b)%3-1; if((r+b)%2){W[a][c]=t;Wi[a][c]=-t}else{W[c][a]=t;Wi[c][a]=-t}W[a][a]*=2;W[a][c]*=2;Wi[a][a]/=2;Wi[c][a]/=2}
+let werr=err(add(M(W,Wi),I(N),-1)),dw=M(W,M(d,Wi)),D=add(dw,tr(dw)),H=M(D,D),G=I(N).map(r=>r.map(()=>0));for(let r of R(L*L))for(let b of R(4)){let a=id(r,b,0);G[a][a+1]=G[a+1][a]=1}
+let grades=R(N).map(i=>pc(Math.floor(i/2)%4)),off=err(H.map((r,i)=>r.map((x,j)=>grades[i]===grades[j]?0:x))),comm=err(add(M(H,dw),M(dw,H),-1)),broken=err(add(M(G,dw),M(dw,G),-1)),naive=d.map((r,i)=>r.map((x,j)=>x*(1+(Math.floor(i/8)%3))));let rank=a=>{a=a.map(r=>r.slice());let k=0;for(let j=0;j<a[0].length;j++){let p=a.findIndex((r,i)=>i>=k&&Math.abs(r[j])>1e-9);if(p<0)continue;[a[k],a[p]]=[a[p],a[k]];let t=a[k][j];for(let l=j;l<a[k].length;l++)a[k][l]/=t;for(let i=k+1;i<a.length;i++){let v=a[i][j];for(let l=j;l<a[i].length;l++)a[i][l]-=v*a[k][l]}k++}return k};
+let harmonic=R(3).map(g=>{let idx=R(N).filter(i=>grades[i]===g);return idx.length-rank(idx.map(i=>idx.map(j=>H[i][j])))});
+if(werr||err(M(dw,dw))||off||comm||harmonic.join(",")!=="2,4,2")throw Error("identity");
+return {N,werr,nilpotent:err(M(dw,dw)),gradeLeak:off,intertwiner:comm,geometryKineticBreak:broken,naiveNilpotence:err(M(naive,naive)),harmonic,scope:"invertible local block weights on supplied cochain complex and auxiliary two-state register; exact nilpotence and topology, geometry kinetic term breaks pairing unless compatible"}
+}
+console.log(JSON.stringify(weightedComplex(),null,2));

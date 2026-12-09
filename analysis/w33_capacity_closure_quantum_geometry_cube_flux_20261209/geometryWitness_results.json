@@ -1,0 +1,51 @@
+{
+  "out": [
+    {
+      "name": "points",
+      "err": 0,
+      "hist": {
+        "1": 2880,
+        "4": 360
+      },
+      "pairhist": {
+        "4": 540
+      },
+      "witness": {
+        "1": [
+          0,
+          4,
+          8
+        ],
+        "4": [
+          0,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "lines",
+      "err": 0,
+      "hist": {
+        "0": 1080,
+        "2": 2160
+      },
+      "pairhist": {
+        "2": 540
+      },
+      "witness": {
+        "0": [
+          0,
+          13,
+          17
+        ],
+        "2": [
+          0,
+          13,
+          18
+        ]
+      }
+    }
+  ],
+  "scope": "cospectral W33 point and line graph, distinct triple-neighborhood observables; one-body amplitudes depend only on pair relation for each graph, not enough to reconstruct geometry"
+}
