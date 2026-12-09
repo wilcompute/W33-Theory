@@ -1,0 +1,732 @@
+{
+  "rg": {
+    "scheme": {
+      "charts": [
+        {
+          "a": 0,
+          "fixedPoint": 1,
+          "slope": -0.9999999999732445
+        },
+        {
+          "a": 0.5,
+          "fixedPoint": 0.6666666666666666,
+          "slope": -1.0000000000158575
+        },
+        {
+          "a": 1,
+          "fixedPoint": 0.5,
+          "slope": -0.9999999999970001
+        },
+        {
+          "a": 3,
+          "fixedPoint": 0.25,
+          "slope": -0.9999999999923087
+        },
+        {
+          "a": 9,
+          "fixedPoint": 0.1,
+          "slope": -1.0000000000039624
+        }
+      ],
+      "trajectories": [
+        {
+          "g": 0.01,
+          "t": 0,
+          "value": 0.01,
+          "sensitivity": 1
+        },
+        {
+          "g": 0.01,
+          "t": 1,
+          "value": 0.026723630989395224,
+          "sensitivity": 2.627220054155339
+        },
+        {
+          "g": 0.01,
+          "t": 3,
+          "value": 0.16866478870682006,
+          "sensitivity": 14.163331086596342
+        },
+        {
+          "g": 0.01,
+          "t": 8,
+          "value": 0.9678567044042413,
+          "sensitivity": 3.1424347620204354
+        },
+        {
+          "g": 0.1,
+          "t": 0,
+          "value": 0.1,
+          "sensitivity": 1
+        },
+        {
+          "g": 0.1,
+          "t": 1,
+          "value": 0.23196931668407392,
+          "sensitivity": 1.9795505866799745
+        },
+        {
+          "g": 0.1,
+          "t": 3,
+          "value": 0.6905678577030155,
+          "sensitivity": 2.3742654623387014
+        },
+        {
+          "g": 0.1,
+          "t": 8,
+          "value": 0.9969899242601383,
+          "sensitivity": 0.03334461315446651
+        },
+        {
+          "g": 0.5,
+          "t": 0,
+          "value": 0.5,
+          "sensitivity": 1
+        },
+        {
+          "g": 0.5,
+          "t": 1,
+          "value": 0.7310585786300049,
+          "sensitivity": 0.7864477329659275
+        },
+        {
+          "g": 0.5,
+          "t": 3,
+          "value": 0.9525741268224334,
+          "sensitivity": 0.18070663892364858
+        },
+        {
+          "g": 0.5,
+          "t": 8,
+          "value": 0.9996646498695336,
+          "sensitivity": 0.0013409506830258972
+        },
+        {
+          "g": 0.9,
+          "t": 0,
+          "value": 0.9,
+          "sensitivity": 1
+        },
+        {
+          "g": 0.9,
+          "t": 1,
+          "value": 0.9607296994499495,
+          "sensitivity": 0.41920160049732513
+        },
+        {
+          "g": 0.9,
+          "t": 3,
+          "value": 0.9944985370383037,
+          "sensitivity": 0.06079107629974871
+        },
+        {
+          "g": 0.9,
+          "t": 8,
+          "value": 0.9999627277639488,
+          "sensitivity": 0.0004141205203506618
+        }
+      ],
+      "scope": "illustrative beta; smooth invertible reparameterization changes fixed point coordinates but not slope"
+    },
+    "abelian": {
+      "qed": [
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.002,
+          "logScaleRatio": 0,
+          "alphaIR": 0.002,
+          "sensitivity": 1
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.002,
+          "logScaleRatio": 2,
+          "alphaIR": 0.0018081493910444503,
+          "sensitivity": 0.817351055083604
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.002,
+          "logScaleRatio": 5,
+          "alphaIR": 0.0015807049811368224,
+          "sensitivity": 0.6246570593476904
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.002,
+          "logScaleRatio": 10,
+          "alphaIR": 0.0013067484277957907,
+          "sensitivity": 0.4268978633866926
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.004,
+          "logScaleRatio": 0,
+          "alphaIR": 0.004,
+          "sensitivity": 1
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.004,
+          "logScaleRatio": 2,
+          "alphaIR": 0.0032997675729479776,
+          "sensitivity": 0.6805291272174366
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.004,
+          "logScaleRatio": 5,
+          "alphaIR": 0.0026134968555915814,
+          "sensitivity": 0.4268978633866926
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.004,
+          "logScaleRatio": 10,
+          "alphaIR": 0.0019407744026323133,
+          "sensitivity": 0.23541283011955078
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.007,
+          "logScaleRatio": 0,
+          "alphaIR": 0.007,
+          "sensitivity": 1
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.007,
+          "logScaleRatio": 2,
+          "alphaIR": 0.005104416178415991,
+          "sensitivity": 0.5317360106627532
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.007,
+          "logScaleRatio": 5,
+          "alphaIR": 0.0036299450737604963,
+          "sensitivity": 0.26890818854118564
+        },
+        {
+          "charges": [
+            -10,
+            -4,
+            -2,
+            7,
+            9
+          ],
+          "sumQ2": 250,
+          "alphaUV": 0.007,
+          "logScaleRatio": 10,
+          "alphaIR": 0.002450287457208076,
+          "sensitivity": 0.1225287474071677
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.002,
+          "logScaleRatio": 0,
+          "alphaIR": 0.002,
+          "sensitivity": 1
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.002,
+          "logScaleRatio": 2,
+          "alphaIR": 0.0018292054417183585,
+          "sensitivity": 0.8364981370030138
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.002,
+          "logScaleRatio": 5,
+          "alphaIR": 0.0016214981469023439,
+          "sensitivity": 0.6573140601019338
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.002,
+          "logScaleRatio": 10,
+          "alphaIR": 0.001363461747814555,
+          "sensitivity": 0.46475698443838026
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.004,
+          "logScaleRatio": 0,
+          "alphaIR": 0.004,
+          "sensitivity": 1
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.004,
+          "logScaleRatio": 2,
+          "alphaIR": 0.003370573110642625,
+          "sensitivity": 0.7100476933866937
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.004,
+          "logScaleRatio": 5,
+          "alphaIR": 0.00272692349562911,
+          "sensitivity": 0.46475698443838026
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.004,
+          "logScaleRatio": 10,
+          "alphaIR": 0.002068563574504367,
+          "sensitivity": 0.2674347038603927
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.007,
+          "logScaleRatio": 0,
+          "alphaIR": 0.007,
+          "sensitivity": 1
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.007,
+          "logScaleRatio": 2,
+          "alphaIR": 0.005275859030233154,
+          "sensitivity": 0.5680548674876064
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.007,
+          "logScaleRatio": 5,
+          "alphaIR": 0.0038525139348680707,
+          "sensitivity": 0.30289517588474824
+        },
+        {
+          "charges": [
+            -8,
+            -7,
+            1,
+            5,
+            9
+          ],
+          "sumQ2": 220,
+          "alphaUV": 0.007,
+          "logScaleRatio": 10,
+          "alphaIR": 0.002657564383038735,
+          "sensitivity": 0.14413568265298066
+        }
+      ],
+      "formula": "one-loop massless Weyl QED beta(alpha)=(sum q_i^2)/(3pi)*alpha^2; alphaIR^-1=alphaUV^-1+b log(UV/IR)",
+      "scope": "massless illustrative spectrum; no empirical alpha or threshold matching, input coupling free"
+    }
+  },
+  "universe": {
+    "periodicRecords": {
+      "n": 8,
+      "period": 16,
+      "permutationChecks": 512,
+      "stationaryHistorySupport": 32,
+      "rows": [
+        {
+          "t": 0,
+          "k": 0,
+          "branchStrings": [
+            0,
+            1
+          ],
+          "systemEntropy": 0,
+          "environmentEntropy": 0,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 0,
+          "redundancy": 0
+        },
+        {
+          "t": 1,
+          "k": 1,
+          "branchStrings": [
+            0,
+            3
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 1
+        },
+        {
+          "t": 2,
+          "k": 2,
+          "branchStrings": [
+            0,
+            7
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 2
+        },
+        {
+          "t": 3,
+          "k": 3,
+          "branchStrings": [
+            0,
+            15
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 3
+        },
+        {
+          "t": 4,
+          "k": 4,
+          "branchStrings": [
+            0,
+            31
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 4
+        },
+        {
+          "t": 5,
+          "k": 5,
+          "branchStrings": [
+            0,
+            63
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 5
+        },
+        {
+          "t": 6,
+          "k": 6,
+          "branchStrings": [
+            0,
+            127
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 6
+        },
+        {
+          "t": 7,
+          "k": 7,
+          "branchStrings": [
+            0,
+            255
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 7
+        },
+        {
+          "t": 8,
+          "k": 8,
+          "branchStrings": [
+            0,
+            511
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 8
+        },
+        {
+          "t": 9,
+          "k": 7,
+          "branchStrings": [
+            0,
+            255
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 7
+        },
+        {
+          "t": 10,
+          "k": 6,
+          "branchStrings": [
+            0,
+            127
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 6
+        },
+        {
+          "t": 11,
+          "k": 5,
+          "branchStrings": [
+            0,
+            63
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 5
+        },
+        {
+          "t": 12,
+          "k": 4,
+          "branchStrings": [
+            0,
+            31
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 4
+        },
+        {
+          "t": 13,
+          "k": 3,
+          "branchStrings": [
+            0,
+            15
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 3
+        },
+        {
+          "t": 14,
+          "k": 2,
+          "branchStrings": [
+            0,
+            7
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 2
+        },
+        {
+          "t": 15,
+          "k": 1,
+          "branchStrings": [
+            0,
+            3
+          ],
+          "systemEntropy": 1,
+          "environmentEntropy": 1,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 1,
+          "redundancy": 1
+        },
+        {
+          "t": 16,
+          "k": 0,
+          "branchStrings": [
+            0,
+            1
+          ],
+          "systemEntropy": 0,
+          "environmentEntropy": 0,
+          "totalPureEntropy": 0,
+          "recordMutualInformation": 0,
+          "redundancy": 0
+        }
+      ]
+    },
+    "vacuumShift": {
+      "maxProbabilityResidual": 2.220446049250313e-16,
+      "exampleUnits": "8piG/3=1, spatially flat FRW, fixed bare Lambda=0, rho=1",
+      "shiftRows": [
+        {
+          "C": 0,
+          "HubbleSquared": 1,
+          "Hubble": 1
+        },
+        {
+          "C": 1,
+          "HubbleSquared": 2,
+          "Hubble": 1.4142135623730951
+        },
+        {
+          "C": 3,
+          "HubbleSquared": 4,
+          "Hubble": 2
+        },
+        {
+          "C": 8,
+          "HubbleSquared": 9,
+          "Hubble": 3
+        }
+      ],
+      "scope": "ordinary isolated quantum channels insensitive to identity energy shift; gravitating vacuum shifts stress tensor, can be compensated by bare Lambda but needs physical selection"
+    }
+  }
+}
