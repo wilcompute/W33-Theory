@@ -1,0 +1,32 @@
+{
+  "quotient": "Z7 shifts 0,1,3",
+  "vertices": 14,
+  "edges": 21,
+  "faces": 7,
+  "admissible": 8125,
+  "groundBasis": 4,
+  "groundResidual": 2.949029909160572e-17,
+  "probeCommutator": 3.3306690738754696e-16,
+  "probeIdempotence": 4.440892098500626e-16,
+  "regionStats": {
+    "1": {
+      "count": 21,
+      "fail": 0,
+      "max": 2.1316282072803006e-14,
+      "minFail": null
+    },
+    "2": {
+      "count": 210,
+      "fail": 42,
+      "max": 0.04204920608170201,
+      "minFail": 0.006329300621136897
+    },
+    "3": {
+      "count": 1330,
+      "fail": 987,
+      "max": 0.04204920608170201,
+      "minFail": 0.0002795926282778256
+    }
+  },
+  "scope": "four projected independent vectors; completeness from known doubled Fibonacci torus GSD, not exhaustive matrix rank"
+}
