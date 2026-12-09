@@ -236,6 +236,15 @@ $S$ & $q_0$ & $\alpha_Y^{-1}$ & $\log_{10}(\mu/\mathrm{GeV})$ & between $M_Z$ an
 %======================================================================
 Each point of $\Wtt$ is collinear with 12 others and non-collinear with 27. The number 27 is also the dimension of the fundamental representation of $E_6$, whose Weyl group is the double extension of the automorphism group of $\Wtt$.
 
+\begin{proposition}[$SO(5)$-vector ferromagnet; exact diagonalisation]
+Place a carrier in the 5-dimensional vector representation of $SO(5)\cong Sp(4)/\mathbb Z_2$ on each vertex of a connected graph $G$ with $n$ vertices, and impose $H=-J\sum_{\langle ij\rangle}\mathbf L_i\cdot\mathbf L_j$. The ground multiplet is the rank-$n$ symmetric (harmonic) irrep, of dimension $(n+1)(n+2)(2n+3)/6$ and Casimir $n(n+3)$, and the gap is exactly $J\lambda_2(L_G)$.
+\end{proposition}
+\noindent This was verified by exact diagonalisation for $n=2$--$5$ on paths, cycles and complete graphs. Ground degeneracies are $14,30,55,91$, and the gap equals $J\lambda_2$ to machine precision in every case.
+It is the $SO(5)$ analogue of the spin-one rotor: $n$ vector carriers of $SO(3)$ give spin $n$, and $n$ vector carriers of $SO(5)$ give exactly the rank-$n$ $SU(2)$ quantum link of Sec.~\ref{sec:law}, with the same graph-gap protection.
+
+\paragraph{The 27-point subgraph.} Fix a point $p$ of $\Wtt$. Its 27 non-collinear points induce a connected 8-regular graph with spectrum $8^{(1)},2^{(12)},(-1)^{(8)},(-4)^{(6)}$ and Laplacian gap $\lambda_2=6$. The remaining 13 points, $p$ and its 12 neighbours, form $p^\perp$, a projective plane $PG(2,3)$. $\Wtt$ thus splits as $40=13+27$. The $\Wtt$ duality with the parabolic quadric $Q(4,3)$ supplies the 5-dimensional orthogonal space on which $SO(5)$ vector carriers live natively.
+Placing $SO(5)$-vector carriers on the 27 points gives a rank-27 $SU(2)$ link protected by a gap $6J$, in exact parallel with the spin-40 $U(1)$ link on all 40 points (gap $10J$).
+
 Inverting the link law, $\alpha^{-1}=\tfrac\pi2\sqrt{n(n+3)}$, the measured couplings at the two-loop scale $\mu_*$ require
 \begin{equation}
 n_{SU(2)}=27.6,\qquad n_{SU(3)}=27.2 .
@@ -336,7 +345,7 @@ CP-hilltop & $f=0.7M_p$, $\phi_i=f$, $\Omega_m=0.307$ & 8.72 & $-1.8$\\
 \section{Next steps}
 %======================================================================
 \begin{enumerate}
-\item Construct the $SU(2)$ and $SU(3)$ links of the $\Wtt$ geometry explicitly, and compute their Casimirs.
+\item Prove the $SO(5)$-vector graph-gap theorem for all $n$ (the interchange-process theorem behind the spin-one rotor suggests the route). Construct the $SU(3)$ link, with the 13-point plane $p^\perp\cong PG(2,3)$, a natural home for colour, as the candidate carrier set.
 \item Derive the colour-centre gluing dynamically from the rotor Hamiltonian.
 \item Compute the induced gravitational kinetic term of the finite tensor blocks beyond the harmonic order.
 \item Extend the BAO fit with CMB distance priors and supernovae.

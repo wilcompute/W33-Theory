@@ -1,0 +1,134 @@
+{
+ "so5_ferromagnet": [
+  {
+   "n": 2,
+   "graph": "path",
+   "ground_degeneracy": 14,
+   "harmonic_dim": 14,
+   "ground_is_harmonic": true,
+   "gap": 2.0000000000000013,
+   "laplacian_gap": 2.0,
+   "gap_over_lambda2": 1.0000000000000007
+  },
+  {
+   "n": 2,
+   "graph": "cycle",
+   "ground_degeneracy": 14,
+   "harmonic_dim": 14,
+   "ground_is_harmonic": true,
+   "gap": 2.0000000000000013,
+   "laplacian_gap": 2.0,
+   "gap_over_lambda2": 1.0000000000000007
+  },
+  {
+   "n": 2,
+   "graph": "complete",
+   "ground_degeneracy": 14,
+   "harmonic_dim": 14,
+   "ground_is_harmonic": true,
+   "gap": 2.0000000000000013,
+   "laplacian_gap": 2.0,
+   "gap_over_lambda2": 1.0000000000000007
+  },
+  {
+   "n": 3,
+   "graph": "path",
+   "ground_degeneracy": 30,
+   "harmonic_dim": 30,
+   "ground_is_harmonic": true,
+   "gap": 0.9999999999999978,
+   "laplacian_gap": 0.9999999999999998,
+   "gap_over_lambda2": 0.999999999999998
+  },
+  {
+   "n": 3,
+   "graph": "cycle",
+   "ground_degeneracy": 30,
+   "harmonic_dim": 30,
+   "ground_is_harmonic": true,
+   "gap": 3.0000000000000044,
+   "laplacian_gap": 3.0,
+   "gap_over_lambda2": 1.0000000000000016
+  },
+  {
+   "n": 3,
+   "graph": "complete",
+   "ground_degeneracy": 30,
+   "harmonic_dim": 30,
+   "ground_is_harmonic": true,
+   "gap": 3.0000000000000044,
+   "laplacian_gap": 3.0,
+   "gap_over_lambda2": 1.0000000000000016
+  },
+  {
+   "n": 4,
+   "graph": "path",
+   "ground_degeneracy": 55,
+   "harmonic_dim": 55,
+   "ground_is_harmonic": true,
+   "gap": 0.5857864376268975,
+   "laplacian_gap": 0.585786437626905,
+   "gap_over_lambda2": 0.9999999999999873
+  },
+  {
+   "n": 4,
+   "graph": "cycle",
+   "ground_degeneracy": 55,
+   "harmonic_dim": 55,
+   "ground_is_harmonic": true,
+   "gap": 1.9999999999999716,
+   "laplacian_gap": 2.0,
+   "gap_over_lambda2": 0.9999999999999858
+  },
+  {
+   "n": 4,
+   "graph": "complete",
+   "ground_degeneracy": 55,
+   "harmonic_dim": 55,
+   "ground_is_harmonic": true,
+   "gap": 3.999999999999983,
+   "laplacian_gap": 3.9999999999999982,
+   "gap_over_lambda2": 0.9999999999999962
+  },
+  {
+   "n": 5,
+   "graph": "path",
+   "ground_degeneracy": 91,
+   "harmonic_dim": 91,
+   "ground_is_harmonic": true,
+   "gap": 0.3819660112500918,
+   "laplacian_gap": 0.3819660112501052,
+   "gap_over_lambda2": 0.9999999999999648
+  },
+  {
+   "n": 5,
+   "graph": "cycle",
+   "ground_degeneracy": 91,
+   "harmonic_dim": 91,
+   "ground_is_harmonic": true,
+   "gap": 1.3819660112500785,
+   "laplacian_gap": 1.381966011250105,
+   "gap_over_lambda2": 0.9999999999999807
+  }
+ ],
+ "w33": {
+  "n_points": 40,
+  "valency": 12,
+  "spectrum": {
+   "-4.0": 15,
+   "2.0": 24,
+   "12.0": 1
+  },
+  "n_noncollinear": 27,
+  "subgraph27_valency": [
+   8
+  ],
+  "subgraph27_spectrum": {
+   "-4.0": 6,
+   "-1.0": 8,
+   "2.0": 12,
+   "8.0": 1
+  },
+  "subgraph27_laplacian_gap": 5.999999999999992
+ }
+}

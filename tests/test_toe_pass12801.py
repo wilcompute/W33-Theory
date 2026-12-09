@@ -55,3 +55,12 @@ def test_two_loop_mu_star_and_rank27_consequence():
     n = o["link_label_required"]["2loop"]; assert 26.5 < n["inv_a3"] < 28 and 26.5 < n["inv_a2"] < 28.5
     p = o["prediction_if_rank27"]["2loop"]
     assert abs(p["sin2thetaW_MZ"] / 0.23122 - 1) < 0.03 and abs(p["alpha_s_MZ"] / 0.118 - 1) < 0.05 and abs(p["inv_alpha_em_MZ"] / 127.951 - 1) < 0.01
+
+
+def test_so5_vector_ferromagnet_and_w33_27_subgraph():
+    o = L("explore_pass12802_so5_rotor.json")
+    for r in o["so5_ferromagnet"]:
+        assert r["ground_is_harmonic"] and abs(r["gap"] - r["laplacian_gap"]) < 1e-8
+    w = o["w33"]
+    assert w["n_points"] == 40 and w["valency"] == 12 and w["spectrum"] == {"-4.0": 15, "2.0": 24, "12.0": 1}
+    assert w["n_noncollinear"] == 27 and w["subgraph27_valency"] == [8] and abs(w["subgraph27_laplacian_gap"] - 6) < 1e-9
