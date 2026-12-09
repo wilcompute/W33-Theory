@@ -1,0 +1,12 @@
+function cubic(){
+const ck=(x,m)=>{if(!x)throw Error(m)},r=[0,1,2,3],eta=[-1,1,1,1],sum=f=>r.reduce((s,i)=>s+f(i),0),rows=[],witness=[];
+for(let seed=1;seed<=8;seed++){let J=seed%2?[1,2,2,1]:[2,1,2,1],det=J.reduce((a,b)=>a*b,1),G=J.map((x,i)=>det*eta[i]/(x*x)),h=G.map((x,i)=>x-eta[i]),C=r.map(a=>r.map(b=>r.map(c=>((seed*(a+1)+3*(Math.min(b,c)+1)+5*(Math.max(b,c)+1)+a*(b+c))%11-5)))),dG=r.map(s=>r.map(i=>r.map(j=>(i===j?G[i]*sum(a=>C[a][a][s]):0)-G[j]*C[i][j][s]-G[i]*C[j][i][s])));
+let max=0,count=0;for(let a of r)for(let b of r)for(let c=b;c<4;c++){let v=(i,j,k)=>Number(i===a&&((j===b&&k===c)||(j===c&&k===b))),l=0,q0=0,qh=0;for(let i of r)for(let j of r)for(let k of r){l+=-dG[k][i][j]*v(k,i,j)+dG[j][i][j]*v(k,i,k);if(i===j)for(let e of r){let q=v(k,k,e)*C[e][i][j]+C[k][k][e]*v(e,i,j)-v(k,j,e)*C[e][i][k]-C[k][j][e]*v(e,i,k);q0+=eta[i]*q;qh+=h[i]*q;}}
+ck(l+q0+qh===0,"cubic");witness.push([q0,qh]);max=Math.max(max,Math.abs(qh));count+=Number(qh!==0);}
+rows.push({seed,G,connectionVariations:40,cubicWitnesses:count,maxMissingCubicResidual:max});}
+let rank2=witness.some(a=>witness.some(b=>a[0]*b[1]-a[1]*b[0]!==0));ck(rank2,"independent coefficients");
+let matter=[];for(let p of [[2,1,0,3],[1,-2,3,1],[3,0,2,1]]){let count=0,max=0;for(let a of r)for(let b of r){let M=(i,j)=>Number(i===a&&j===b); // M^i_j=partial_j xi^i
+let div=sum(i=>M(i,i)),L=sum(i=>eta[i]*p[i]*p[i])/2,variationG=sum(i=>sum(j=>((i===j?div*eta[i]:0)-eta[j]*M(i,j)-eta[i]*M(j,i))*p[i]*p[j]))/2,variationPhi=sum(i=>eta[i]*p[i]*sum(j=>M(j,i)*p[j]));ck(variationG+variationPhi-div*L===0,"matter");count+=Number(variationG!==0);max=Math.max(max,Math.abs(variationG));}matter.push({gradient:p,wardTests:16,nonzeroCouplingWitnesses:count,maxWrongCoefficientResidual:max});}
+return {rows,coefficientRank:2,matter,proof:"Palatini G=eta+h. Connection EL after integration by parts equals L+Q_eta+Q_h. For nontrivial diagonal flat pullback jets, 320 exact rows verify and span two independent coefficients, forcing quadratic and cubic GammaGamma weights to 1 given derivative term, G and Levi-Civita interpretation. Scalar density L=1/2 G^{ij}p_i p_j transforms as density; affine diffeo at point with xi=0, delta p_i=M^j_i p_j, delta G=tr(M)G-MG-GM^T. At flat metric Ward condition fixes relative h p p coefficient to same universal 1 for arbitrary normalized scalar kinetic sectors. This is restricted ansatz and imposed geometric transformations, not derivation of nonlinear diffeo symmetry or full universal matter/gravity."};
+}
+console.log(JSON.stringify(cubic(),null,2));

@@ -1,0 +1,137 @@
+{
+  "rows": [
+    {
+      "seed": 1,
+      "G": [
+        -4,
+        1,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 31,
+      "maxMissingCubicResidual": 51
+    },
+    {
+      "seed": 2,
+      "G": [
+        -1,
+        4,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 28,
+      "maxMissingCubicResidual": 30
+    },
+    {
+      "seed": 3,
+      "G": [
+        -4,
+        1,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 28,
+      "maxMissingCubicResidual": 45
+    },
+    {
+      "seed": 4,
+      "G": [
+        -1,
+        4,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 31,
+      "maxMissingCubicResidual": 45
+    },
+    {
+      "seed": 5,
+      "G": [
+        -4,
+        1,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 29,
+      "maxMissingCubicResidual": 42
+    },
+    {
+      "seed": 6,
+      "G": [
+        -1,
+        4,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 29,
+      "maxMissingCubicResidual": 36
+    },
+    {
+      "seed": 7,
+      "G": [
+        -4,
+        1,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 29,
+      "maxMissingCubicResidual": 39
+    },
+    {
+      "seed": 8,
+      "G": [
+        -1,
+        4,
+        1,
+        4
+      ],
+      "connectionVariations": 40,
+      "cubicWitnesses": 32,
+      "maxMissingCubicResidual": 33
+    }
+  ],
+  "coefficientRank": 2,
+  "matter": [
+    {
+      "gradient": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "wardTests": 16,
+      "nonzeroCouplingWitnesses": 10,
+      "maxWrongCoefficientResidual": 7
+    },
+    {
+      "gradient": [
+        1,
+        -2,
+        3,
+        1
+      ],
+      "wardTests": 16,
+      "nonzeroCouplingWitnesses": 16,
+      "maxWrongCoefficientResidual": 7.5
+    },
+    {
+      "gradient": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "wardTests": 16,
+      "nonzeroCouplingWitnesses": 10,
+      "maxWrongCoefficientResidual": 7
+    }
+  ],
+  "proof": "Palatini G=eta+h. Connection EL after integration by parts equals L+Q_eta+Q_h. For nontrivial diagonal flat pullback jets, 320 exact rows verify and span two independent coefficients, forcing quadratic and cubic GammaGamma weights to 1 given derivative term, G and Levi-Civita interpretation. Scalar density L=1/2 G^{ij}p_i p_j transforms as density; affine diffeo at point with xi=0, delta p_i=M^j_i p_j, delta G=tr(M)G-MG-GM^T. At flat metric Ward condition fixes relative h p p coefficient to same universal 1 for arbitrary normalized scalar kinetic sectors. This is restricted ansatz and imposed geometric transformations, not derivation of nonlinear diffeo symmetry or full universal matter/gravity."
+}
