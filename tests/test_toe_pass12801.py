@@ -164,3 +164,10 @@ def test_650_has_two_singlets_per_trinification():
 def test_koide_z3_circulant():
     o = L("explore_pass12808_koide.json")
     assert abs(o["Q_minus_2over3"]) < 1e-5 and abs(o["ratio_b_over_a"] - o["one_over_sqrt2"]) < 1e-5 and abs(o["phase_mod_2pi_over_3"] - 2 / 9) < 1e-4
+
+
+def test_lines_are_z3xz3_wilson_groups_and_quark_circulants():
+    w = L("explore_pass12809_wilson_group.json"); assert w["lines_are_2dim_subspaces"] and w["n_vectors"] == 80
+    q = L("explore_pass12809_quark_circulants.json")["sectors"]
+    assert abs(q["leptons_pole"]["r2"] - 0.5) < 1e-4 and q["down_MZ"]["r2"] > q["leptons_MZ"]["r2"] and q["up_MZ"]["r2"] > q["down_MZ"]["r2"]
+    assert abs(q["down_MZ"]["phase"] / q["leptons_pole"]["phase"] - 0.5) < 0.1 and abs(q["up_MZ"]["phase"] / q["down_MZ"]["phase"] - 0.5) < 0.1
