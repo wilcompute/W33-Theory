@@ -1,0 +1,44 @@
+{
+  "pairs": 270,
+  "rootStabilizerOrbitQuarticHistogram": {
+    "24,50,8": 270
+  },
+  "examples": [
+    {
+      "i": 0,
+      "j": 1,
+      "quartic": [
+        11,
+        14,
+        16,
+        17,
+        20,
+        21,
+        23,
+        26
+      ],
+      "energies": [
+        {
+          "t": 0.01,
+          "V": 9.998000299960006e-9
+        },
+        {
+          "t": 0.1,
+          "V": 0.00009802960494069211
+        },
+        {
+          "t": 0.2,
+          "V": 0.0014792899408284025
+        },
+        {
+          "t": 0.5,
+          "V": 0.04
+        }
+      ]
+    }
+  ],
+  "anchorHessianNullity": 66,
+  "compactOrbitDimension": 50,
+  "additionalQuadraticNullity": 16,
+  "scope": "Each identified coordinate direction in Y is quartic-lifted with X fixed and exact rank-one normalization; does not establish combined global moduli classification or full Hessian gap."
+}
