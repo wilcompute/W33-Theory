@@ -138,7 +138,7 @@ $S$ & $\eta$ & $c=4J\eta/S$ & $c$ measured (fit; $f$-sum)\\
 \begin{itemize}
 \item \textbf{Accuracy.} On $8^3$ lattices the law holds to $0.1\%$: at $S=8$, $1/\alpha=50.37$ against $2\pi S=50.27$. From $S=\tfrac32$ upwards it holds to about $1\%$.
 \item \textbf{Bare coupling present.} The refined form brings every run from $S=3$ to $40$ with a bare coupling within about $1\%$.
-\item \textbf{Smallest links.} The spin-$\tfrac12$ cubic quantum link model has a photon-like (linear) transverse structure factor through $L=12$, with $\alpha\simeq0.30$, at $0.9$ of the large-$S$ value.
+\item \textbf{Smallest links.} The spin-$\tfrac12$ cubic quantum link model has a photon-like (linear) transverse structure factor through $L=12$, with $\alpha\simeq0.30$, at $0.9$ of the large-$S$ value. Spin $\tfrac32$ on $10^3$ lattices gives $g^2=1.36$, against $4/3$.
 \end{itemize}
 
 \subsection{Phase-space curvature}
@@ -201,13 +201,23 @@ The root system of $E_6$ (72 roots) contains exactly 120 subsystems of type $A_2
 \end{itemize}
 The assignment $40/27/26$ is thus the orbit structure of the trinification vacuum, written in the language of links. The subgroup selected by $p$ is $[SU(3)_C\times SU(3)_L\times SU(3)_R]/\mathbb Z_3$ inside $E_6$, with the $\mathbb Z_3$ acting diagonally. That diagonal quotient ties colour triality to the electroweak factors, which is the colour-centre gluing that makes $\hat Y=Y+t/3$ the half-integral link charge (Sec.~\ref{sec:w33}). The breaking scale is the scale at which the $E_6$ coset vectors sit, $M_V\simeq0.94\,\mu_*$ (Sec.~\ref{sec:nonabelian}).
 
+\paragraph{The vacuum is a $\mathbb Z_3$ Wilson line.} $SU(3)^3$ has maximal rank, so it is the centraliser of a torus element. Among the $3^6=729$ elements $t=\exp(2\pi i\lambda/3)$ of order dividing 3 in the $E_6$ torus, exactly 80 have centraliser root system $A_2^3$. They realise all 40 trinifications, two each ($t$ and $t^{-1}$).
+The points of $\Wtt$ are therefore the 40 classes $\{t,t^{-1}\}$ of $\mathbb Z_3$ holonomies that break $E_6\to SU(3)^3$, the mechanism of the Tian--Yau compactification. There the same free $\mathbb Z_3$ quotient takes the Euler number from $-18$ to $-6$ and leaves three net generations of $\mathbf{27}$s.
+The $\mathbf{650}$ of $E_6$ contains exactly two $SU(3)^3$ singlets in its zero-weight space for each trinification, which is consistent with this.
+
 \paragraph{The vacuum is selected dynamically.} $W(E_6)$ permutes the 40 points, and $\mathbb R^{40}=\mathbf1\oplus\mathbf{24}\oplus\mathbf{15}$ (the adjacency eigenspaces). For an order parameter $\phi$ in the $\mathbf{15}$ or the $\mathbf{24}$, the invariant Landau potential
 \[
 V(\phi)=\mu\,|\phi|^2-\lambda\sum_x\phi_x^4+\dots\qquad(\lambda>0)
 \]
 is minimised exactly along the 40 point directions, the projections of single points $\delta_p$. All 60 random restarts in each irrep converge to them, with overlap $>0.99999$. The trinification vacuum is therefore a spontaneous breaking of $W(E_6)$ with 40 degenerate minima, one per point of $\Wtt$.
 
-\paragraph{Family symmetry.} The Weyl group of the vacuum (order 216) induces the full $S_3$ on the three heavy trinifications of each line through $p$. Each line through the vacuum therefore carries a geometric $S_3\supset\mathbb Z_3$ permuting three objects, each attached to a nonet of the affine 27. These triples are the natural carriers of a three-family structure, with the $S_3$ acting as the family symmetry. With three families permuted by this $S_3$, the most general invariant Yukawa matrix at leading order is $Y=a\,\mathbb 1+b\,D$, with $D$ the democratic matrix (all entries 1). Its eigenvalues are $a+3b,\;a,\;a$. A dominant democratic part therefore makes one family heavy in each charge sector and leaves two light, the observed hierarchy $m_t\gg m_c,m_u$ and $m_b\gg m_s,m_d$. The light masses and the mixing angles arise from small $S_3$ breaking. This is the $S_3$ structure underlying the democratic texture and the Koide relation for the charged leptons.
+\paragraph{Family symmetry.} The Weyl group of the vacuum (order 216) induces the full $S_3$ on the three heavy trinifications of each line through $p$. Each line through the vacuum therefore carries a geometric $S_3\supset\mathbb Z_3$ permuting three objects, each attached to a nonet of the affine 27. These triples are the natural carriers of a three-family structure, with the $S_3$ acting as the family symmetry. With three families permuted by this $S_3$, the most general invariant Yukawa matrix at leading order is $Y=a\,\mathbb 1+b\,D$, with $D$ the democratic matrix (all entries 1). Its eigenvalues are $a+3b,\;a,\;a$. A dominant democratic part therefore makes one family heavy in each charge sector and leaves two light, the observed hierarchy $m_t\gg m_c,m_u$ and $m_b\gg m_s,m_d$. The light masses and the mixing angles arise from small $S_3$ breaking. Keeping only the 3-cycle $\mathbb Z_3$ of this $S_3$, the most general invariant mass-root matrix is a circulant, $\sqrt M=a\,\mathbb 1+b\,C+\bar b\,C^2$, with eigenvalues $\sqrt{m_k}=a+2|b|\cos(\varphi+2\pi k/3)$. Koide's ratio is then $Q=\tfrac13+\tfrac23|b|^2/a^2$. For the charged leptons:
+\begin{itemize}
+\item $Q=0.6666645$, equal to $\tfrac23$ within $2\times10^{-6}$;
+\item $|b|/a=0.707104$, against $1/\sqrt2=0.707107$ (equal weight in the $\mathbb Z_3$ singlet and doublet);
+\item $\varphi=0.222225$, against $2/9=0.222222$.
+\end{itemize}
+The charged-lepton spectrum is thus a $\mathbb Z_3$ circulant of exactly the type the family symmetry supplies.
 
 %======================================================================
 \section{The $W(3,3)$ link and the scale of unification}\label{sec:w33}

@@ -149,3 +149,18 @@ def test_r_equals_one_landau_vacuum_and_family_s3():
     for irrep in o["landau"].values():
         assert abs(irrep["F_max"] - irrep["F_at_point_direction"]) < 1e-6 and irrep["max_overlap_with_point_directions"] > 0.9999
     assert o["weyl_group_order"] == 216 and all(l["induced_group_order"] == 6 and l["contains_3cycle"] for l in o["lines_through_p_actions"])
+
+
+def test_z3_wilson_lines_are_the_w33_points():
+    o = L("explore_pass12808_z3_wilson.json")
+    assert o["centraliser_size_histogram"]["18"] == 80 and o["trinifications_realised"] == 40 and o["elements_per_trinification"] == [2]
+
+
+def test_650_has_two_singlets_per_trinification():
+    o = L("explore_pass12808_higgs650.json")
+    assert o["dim_650_zero_weight"] == 20 and o["trinification_invariant_dims"] == [2] and o["n_triads"] == 45
+
+
+def test_koide_z3_circulant():
+    o = L("explore_pass12808_koide.json")
+    assert abs(o["Q_minus_2over3"]) < 1e-5 and abs(o["ratio_b_over_a"] - o["one_over_sqrt2"]) < 1e-5 and abs(o["phase_mod_2pi_over_3"] - 2 / 9) < 1e-4
