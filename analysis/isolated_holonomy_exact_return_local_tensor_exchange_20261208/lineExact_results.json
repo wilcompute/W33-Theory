@@ -1,0 +1,54 @@
+{
+  "groupOrder": 648,
+  "independentCounts": [
+    1,
+    40,
+    540,
+    3240,
+    9450,
+    13824,
+    10080,
+    2880
+  ],
+  "independentOrbits": [
+    1,
+    2,
+    3,
+    9,
+    22,
+    24,
+    21,
+    8
+  ],
+  "out": [
+    {
+      "k": 6,
+      "variables": 1254,
+      "variableOrbitCounts": [
+        21,
+        555,
+        647,
+        31
+      ],
+      "lower": 81,
+      "upper": 81,
+      "rank": 1173,
+      "rows": 19161,
+      "ops": 327956,
+      "samples": 7089,
+      "counts": [
+        {
+          "yn": 1,
+          "orbits": 194,
+          "rank": 642
+        },
+        {
+          "yn": 0,
+          "orbits": 3908,
+          "rank": 1173
+        }
+      ],
+      "exact": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+function isolated(){
+const R=n=>Array.from({length:n},(_,i)=>i),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),assert=(x,m)=>{if(!x)throw Error(m||"assert")};
+function eig(A){let n=A.length;A=A.map(r=>r.slice());for(let sw=0;sw<40;sw++){let max=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let z=A[i][j];max=Math.max(max,Math.abs(z));if(Math.abs(z)<1e-11)continue;let t=.5*Math.atan2(2*z,A[j][j]-A[i][i]),c=Math.cos(t),s=Math.sin(t),x=A[i][i],y=A[j][j];for(let k=0;k<n;k++)if(k!==i&&k!==j){let a=A[k][i],b=A[k][j];A[k][i]=A[i][k]=c*a-s*b;A[k][j]=A[j][k]=s*a+c*b}A[i][i]=c*c*x-2*c*s*z+s*s*y;A[j][j]=s*s*x+2*c*s*z+c*c*y;A[i][j]=A[j][i]=0}if(max<1e-9)break}return A.map((r,i)=>r[i]).sort((a,b)=>a-b)}
+let out=[];for(let n of [3,5,7,9,11,15]){let N=n*n,idx=(a,b)=>((a%n+n)%n)+n*((b%n+n)%n),A=R(N).map(()=>Array(N).fill(0));for(let a of R(n))for(let b of R(n)){let i=idx(a,b);for(let j of [idx(a+2*b,b),idx(a+2*b+1,b),idx(a,b+2*a),idx(a,b+2*a+1)]){if(i===j)continue;A[i][i]++;A[j][j]++;A[i][j]--;A[j][i]--}}let base=eig(A),gap=base[1],u=0,v=idx(1,1);A[u][u]++;A[v][v]++;A[u][v]++;A[v][u]++;let e=eig(A),m=e[0],lower=4/N*gap/(gap+2-4/N)*Math.max(0,1-4/(N*gap));assert(m>0&&m<=4/N+1e-8&&e[1]>=gap-1e-8&&m>=lower-1e-8);out.push({n,N,gap,m,upper:4/N,lower,internalGap:e[1]-m,Nm:N*m,lambda2:e[1]})}
+return out}
+console.log(JSON.stringify(isolated(),null,2));

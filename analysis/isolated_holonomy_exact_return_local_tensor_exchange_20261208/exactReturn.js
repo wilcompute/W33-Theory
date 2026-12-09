@@ -1,0 +1,3 @@
+function exactReturn(){
+let out=[];for(let [a,b,c] of [[2,2,3],[3,3,4],[4,4,5],[5,5,6]]){let x=(c*c-2*b*b+a*a)/2,y=(b*b-a*a-x)/2,u=y/Math.sqrt(x),J2=a*a-u*u;if(J2<=0)continue;let J=Math.sqrt(J2),D=2*u,g=2*Math.sqrt(x),T=Math.PI,rows=[];for(let n=0;n<3;n++){let d=D+n*g,w=Math.hypot(J,d/2),amp=Math.cos(w*T),leak=(J/w*Math.sin(w*T))**2;rows.push({n,d,w,amp,leak,correctedPhase:Math.cos(w*T)})}out.push({a,b,c,J,D,g,T,rows,conditionalSign:Math.round(rows[0].amp*rows[2].amp),maxLeak:Math.max(...rows.map(r=>r.leak))})}if(!out.length||out.some(r=>r.conditionalSign!==-1||r.maxLeak>1e-25))throw Error("return");return out}
+console.log(JSON.stringify(exactReturn(),null,2));

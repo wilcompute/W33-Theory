@@ -1,0 +1,118 @@
+[
+  {
+    "L": 2,
+    "flux": 0,
+    "total": 880,
+    "components": [
+      864,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "largest": 864,
+    "results": [
+      {
+        "V": 0.5,
+        "energy": -4.255811262628756,
+        "err": 2.3652289426325506e-13
+      },
+      {
+        "V": 1,
+        "energy": 0,
+        "err": 0
+      }
+    ],
+    "cycleGCD": 4,
+    "nonzeroCycleChecks": 1280,
+    "maxCycle": 8,
+    "expectedArea": 4
+  },
+  {
+    "L": 2,
+    "flux": 1,
+    "total": 464,
+    "components": [
+      464
+    ],
+    "largest": 464,
+    "results": [
+      {
+        "V": 0.5,
+        "energy": -3.524353503556788,
+        "err": 8.846095042349517e-14
+      },
+      {
+        "V": 1,
+        "energy": 0,
+        "err": 0
+      }
+    ],
+    "cycleGCD": 4,
+    "nonzeroCycleChecks": 466,
+    "maxCycle": 8,
+    "expectedArea": 4
+  },
+  {
+    "L": 3,
+    "flux": 0,
+    "total": 34080,
+    "components": [
+      34080
+    ],
+    "largest": 34080,
+    "results": [
+      {
+        "V": 0.5,
+        "energy": -5.894663196096223,
+        "err": 1.3734163851897372e-12
+      },
+      {
+        "V": 1,
+        "energy": 0,
+        "err": 0
+      }
+    ],
+    "cycleGCD": 6,
+    "nonzeroCycleChecks": 48848,
+    "maxCycle": 12,
+    "expectedArea": 6
+  },
+  {
+    "L": 3,
+    "flux": 1,
+    "total": 13824,
+    "components": [
+      13824
+    ],
+    "largest": 13824,
+    "results": [
+      {
+        "V": 0.5,
+        "energy": -4.916075926963889,
+        "err": 1.5638190930573869e-12
+      },
+      {
+        "V": 1,
+        "energy": 0,
+        "err": 0
+      }
+    ],
+    "cycleGCD": 6,
+    "nonzeroCycleChecks": 12392,
+    "maxCycle": 6,
+    "expectedArea": 6
+  }
+]

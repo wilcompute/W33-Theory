@@ -1,0 +1,6 @@
+function tensorSymbol(){
+const R=n=>Array.from({length:n},(_,i)=>i),pairs=[[0,0],[1,1],[2,2],[0,1],[0,2],[1,2]],assert=(x,m)=>{if(!x)throw Error(m||"assert")},out=[];
+for(let p of [3,5,7,11]){let mod=x=>(x%p+p)%p,dot=(a,b)=>mod(a.reduce((s,x,i)=>s+x*b[i],0)),rank=cols=>{let piv=new Map();for(let v of cols){let a=v.slice().map(mod);for(let i=0;i<a.length;i++)if(a[i]){let b=piv.get(i);if(!b){let z=R(p).find(x=>mod(x*a[i])===1);piv.set(i,a.map(x=>mod(x*z)));break}let z=a[i];a=a.map((x,j)=>mod(x-z*b[j]))}}return piv.size},counts={};for(let q of R(p**3).slice(1).map(n=>[n%p,Math.floor(n/p)%p,Math.floor(n/p**2)])){let q2=dot(q,q),P=R(3).map(i=>R(3).map(j=>mod((i===j?q2:0)-q[i]*q[j]))),c=pairs.map(([i,j])=>mod(i===j?q[i]**2-q2:2*q[i]*q[j])),G=R(3).map(a=>pairs.map(([i,j])=>mod(q[i]*+(j===a)+q[j]*+(i===a)))),T=pairs.map(([a,b])=>pairs.map(([i,j])=>mod(2*(P[i][a]*P[b][j]+(a===b?0:P[i][b]*P[a][j]))-P[i][j]*P[a][b]*(a===b?1:2))));assert(G.every(v=>dot(c,v)===0)&&T.every(v=>dot(c,v)===0));let r=rank(G.concat(T))-rank(G),key=q2===0?"null":"nonnull";counts[key]??={n:0,ranks:{}};counts[key].n++;counts[key].ranks[r]=(counts[key].ranks[r]||0)+1;assert(r===(q2===0?0:2))}
+out.push({p,counts})}
+return out}
+console.log(JSON.stringify(tensorSymbol(),null,2));
