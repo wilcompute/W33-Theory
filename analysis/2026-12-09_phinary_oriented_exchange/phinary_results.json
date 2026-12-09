@@ -1,0 +1,367 @@
+{
+  "carry": [
+    {
+      "L": 3,
+      "words": 8,
+      "components": 7,
+      "maxFiber": 2,
+      "edges": 1,
+      "singletons": 6,
+      "minGap": 0.6180339887498949
+    },
+    {
+      "L": 4,
+      "words": 16,
+      "components": 12,
+      "maxFiber": 2,
+      "edges": 4,
+      "singletons": 8,
+      "minGap": 0.6180339887498949
+    },
+    {
+      "L": 5,
+      "words": 32,
+      "components": 20,
+      "maxFiber": 3,
+      "edges": 12,
+      "singletons": 10,
+      "minGap": 0.6180339887498949
+    },
+    {
+      "L": 6,
+      "words": 64,
+      "components": 33,
+      "maxFiber": 4,
+      "edges": 32,
+      "singletons": 12,
+      "minGap": 0.6180339887498931
+    },
+    {
+      "L": 7,
+      "words": 128,
+      "components": 54,
+      "maxFiber": 5,
+      "edges": 80,
+      "singletons": 14,
+      "minGap": 0.6180339887498931
+    },
+    {
+      "L": 8,
+      "words": 256,
+      "components": 88,
+      "maxFiber": 6,
+      "edges": 192,
+      "singletons": 16,
+      "minGap": 0.618033988749886
+    },
+    {
+      "L": 9,
+      "words": 512,
+      "components": 143,
+      "maxFiber": 8,
+      "edges": 448,
+      "singletons": 18,
+      "minGap": 0.618033988749886
+    },
+    {
+      "L": 10,
+      "words": 1024,
+      "components": 232,
+      "maxFiber": 10,
+      "edges": 1024,
+      "singletons": 20,
+      "minGap": 0.6180339887498576
+    },
+    {
+      "L": 11,
+      "words": 2048,
+      "components": 376,
+      "maxFiber": 13,
+      "edges": 2304,
+      "singletons": 22,
+      "minGap": 0.6180339887498576
+    },
+    {
+      "L": 12,
+      "words": 4096,
+      "components": 609,
+      "maxFiber": 16,
+      "edges": 5120,
+      "singletons": 24,
+      "minGap": 0.6180339887498576
+    },
+    {
+      "L": 13,
+      "words": 8192,
+      "components": 986,
+      "maxFiber": 21,
+      "edges": 11264,
+      "singletons": 26,
+      "minGap": 0.6180339887498576
+    },
+    {
+      "L": 14,
+      "words": 16384,
+      "components": 1596,
+      "maxFiber": 26,
+      "edges": 24576,
+      "singletons": 28,
+      "minGap": 0.6180339887496302
+    },
+    {
+      "L": 15,
+      "words": 32768,
+      "components": 2583,
+      "maxFiber": 34,
+      "edges": 53248,
+      "singletons": 30,
+      "minGap": 0.6180339887496302
+    },
+    {
+      "L": 16,
+      "words": 65536,
+      "components": 4180,
+      "maxFiber": 42,
+      "edges": 114688,
+      "singletons": 32,
+      "minGap": 0.6180339887496302
+    },
+    {
+      "L": 17,
+      "words": 131072,
+      "components": 6764,
+      "maxFiber": 55,
+      "edges": 245760,
+      "singletons": 34,
+      "minGap": 0.6180339887487207
+    },
+    {
+      "L": 18,
+      "words": 262144,
+      "components": 10945,
+      "maxFiber": 68,
+      "edges": 524288,
+      "singletons": 36,
+      "minGap": 0.6180339887487207
+    }
+  ],
+  "orient": [
+    {
+      "p": 2,
+      "pairs": 16,
+      "viol": 0
+    },
+    {
+      "p": 3,
+      "pairs": 81,
+      "viol": 48
+    },
+    {
+      "p": 5,
+      "pairs": 625,
+      "viol": 480
+    },
+    {
+      "p": 7,
+      "pairs": 2401,
+      "viol": 2016
+    },
+    {
+      "p": 11,
+      "pairs": 14641,
+      "viol": 13200
+    },
+    {
+      "p": 13,
+      "pairs": 28561,
+      "viol": 26208
+    }
+  ],
+  "tl": [
+    {
+      "L": 4,
+      "dimension": 8,
+      "cycleDimension": 7,
+      "idempotence": 5.551115123125783e-17,
+      "TL": 2.7755575615628914e-17,
+      "commute": 0,
+      "flipFailure": 0.38196601125010515
+    },
+    {
+      "L": 5,
+      "dimension": 13,
+      "cycleDimension": 11,
+      "idempotence": 5.551115123125783e-17,
+      "TL": 2.7755575615628914e-17,
+      "commute": 0,
+      "flipFailure": 0.38196601125010515
+    },
+    {
+      "L": 6,
+      "dimension": 21,
+      "cycleDimension": 18,
+      "idempotence": 5.551115123125783e-17,
+      "TL": 2.7755575615628914e-17,
+      "commute": 0,
+      "flipFailure": 0.38196601125010515
+    },
+    {
+      "L": 7,
+      "dimension": 34,
+      "cycleDimension": 29,
+      "idempotence": 5.551115123125783e-17,
+      "TL": 2.7755575615628914e-17,
+      "commute": 0,
+      "flipFailure": 0.38196601125010515
+    },
+    {
+      "L": 8,
+      "dimension": 55,
+      "cycleDimension": 47,
+      "idempotence": 5.551115123125783e-17,
+      "TL": 2.7755575615628914e-17,
+      "commute": 0,
+      "flipFailure": 0.38196601125010515
+    },
+    {
+      "L": 9,
+      "dimension": 89,
+      "cycleDimension": 76,
+      "idempotence": 5.551115123125783e-17,
+      "TL": 2.7755575615628914e-17,
+      "commute": 0,
+      "flipFailure": 0.38196601125010515
+    },
+    {
+      "L": 10,
+      "dimension": 144,
+      "cycleDimension": 123,
+      "idempotence": 5.551115123125783e-17,
+      "TL": 2.7755575615628914e-17,
+      "commute": 0,
+      "flipFailure": 0.38196601125010515
+    }
+  ],
+  "metric": [
+    {
+      "L": 2,
+      "d": 2.618033988749895,
+      "pair": [
+        1,
+        1
+      ]
+    },
+    {
+      "L": 3,
+      "d": 5.23606797749979,
+      "pair": [
+        2,
+        2
+      ]
+    },
+    {
+      "L": 4,
+      "d": 9.47213595499958,
+      "pair": [
+        3,
+        4
+      ]
+    },
+    {
+      "L": 5,
+      "d": 16.326237921249266,
+      "pair": [
+        5,
+        7
+      ]
+    },
+    {
+      "L": 6,
+      "d": 27.41640786499874,
+      "pair": [
+        8,
+        12
+      ]
+    },
+    {
+      "L": 7,
+      "d": 45.3606797749979,
+      "pair": [
+        13,
+        20
+      ]
+    },
+    {
+      "L": 8,
+      "d": 74.39512162874652,
+      "pair": [
+        21,
+        33
+      ]
+    },
+    {
+      "L": 9,
+      "d": 121.37383539249433,
+      "pair": [
+        34,
+        54
+      ]
+    },
+    {
+      "L": 10,
+      "d": 197.38699100999077,
+      "pair": [
+        55,
+        88
+      ]
+    },
+    {
+      "L": 11,
+      "d": 320.378860391235,
+      "pair": [
+        89,
+        143
+      ]
+    },
+    {
+      "L": 12,
+      "d": 519.3838853899756,
+      "pair": [
+        144,
+        232
+      ]
+    },
+    {
+      "L": 13,
+      "d": 841.3807797699604,
+      "pair": [
+        233,
+        376
+      ]
+    },
+    {
+      "L": 14,
+      "d": 1362.382699148686,
+      "pair": [
+        377,
+        609
+      ]
+    },
+    {
+      "L": 15,
+      "d": 2205.3815129073964,
+      "pair": [
+        610,
+        986
+      ]
+    },
+    {
+      "L": 16,
+      "d": 3569.3822460448323,
+      "pair": [
+        987,
+        1596
+      ]
+    }
+  ]
+}
