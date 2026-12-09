@@ -1,0 +1,16 @@
+function gauge(){
+const ck=(x,m)=>{if(!x)throw Error(m)},ip=(a,b)=>(3*a.slice(0,5).reduce((s,x,i)=>s+x*b[i],0)+a[5]*b[5])/12,pop=x=>{let n=0;for(;x;x&=x-1)n++;return n},key=x=>x.join(","),W=[[0,0,0,0,0,4]];
+for(let i=0;i<5;i++)for(let s of [-1,1]){let a=Array(6).fill(0);a[i]=2*s;a[5]=-2;W.push(a)}for(let s=0;s<32;s++)if(!(pop(s)%2))W.push([...Array.from({length:5},(_,i)=>s>>i&1?1:-1),1]);
+let rm=new Map();for(let a of W)for(let b of W){let r=a.map((x,i)=>x-b[i]);if(ip(r,r)===2)rm.set(key(r),r);}let R=[...rm.values()],P=R.filter(r=>r.find(x=>x)>0),triples=[];for(let i=0;i<27;i++)for(let j=i+1;j<27;j++)for(let k=j+1;k<27;k++)if(W[i].every((x,l)=>x+W[j][l]+W[k][l]===0))triples.push([i,j,k]);
+let hist={},residuals={};for(let t of triples){let counts={};for(let r of P){let a=t.map(i=>Math.abs(ip(r,W[i])));ck(a.every(x=>x===0||x===1),"minuscule");let k=a.join("");counts[k]=(counts[k]||0)+2;}ck(counts["000"]===24&&counts["110"]===16&&counts["101"]===16&&counts["011"]===16,"gauge pattern");let fixed=R.filter(r=>t.every(i=>!ip(r,W[i]))),pos=fixed.filter(r=>r.find(x=>x)>0),ps=new Set(pos.map(key)),simple=pos.filter(r=>!pos.some(s=>ps.has(key(r.map((x,i)=>x-s[i])))));ck(simple.length===4&&simple.map(a=>simple.filter(b=>ip(a,b)===-1).length).sort().join()==="1,1,1,3","D4");
+let wh={};for(let w of W){let z=simple.map(s=>ip(s,w));wh[z.join(",")]=(wh[z.join(",")]||0)+1;}let top=Object.entries(wh).filter(([k])=>k.split(",").every(x=>+x>=0));ck(top.length===4&&top.find(([k])=>k==="0,0,0,0")[1]===3,"highest");}
+let rows=[];for(let g of [.25,.5,.8])for(let m of [0,1,4,12]){let a=1,b=0,c=0;for(let j=0;j<=m;j++)if(j%2)c+=g**(2*j);else b+=g**(2*j);let tr=8*(a+b+c)/3,det=16*(a*b+a*c+b*c)/3,disc=Math.sqrt(Math.max(0,tr*tr-4*det));let cart=[(tr-disc)/2,(tr+disc)/2];rows.push({g,m,VEVSquared:[a,b,c],massSquaredPerGaugeCouplingSquared:{unbroken:28,rootBlocks:[[a+b,16],[a+c,16],[b+c,16]],cartan:cart}});}
+return {cubicTriples:triples.length,rootCount:R.length,residual:"D4 compact Lie algebra; global group not checked",matterRestriction:"8v+8s+8c+3 singlets, self-conjugate D4 representations",massFormula:"canonical scalar kinetic term, invariant algebra norm -Tr27(TU)/6; m^2=2 gGauge^2 sum ||T v||^2",rows};
+}
+function modular(){
+const ck=(x,m)=>{if(!x)throw Error(m)},p=Array(5).fill(0);p[0]=1;for(let n=1;n<=4;n++)for(let j=n;j<=4;j++)p[j]+=0; // eta^-8 by eight independent colored partitions
+let a=[1,0,0,0,0];for(let k=1;k<=4;k++)for(let c=0;c<8;c++)for(let j=k;j<=4;j++)a[j]+=a[j-k];let E4=[1,240,2160,6720,17520],chi=a.map((_,i)=>a.slice(0,i+1).reduce((s,x,j)=>s+x*E4[i-j],0));ck(chi[1]===248,"c8");
+let d16roots=2*16*15,e8roots=2*240;ck(d16roots===e8roots,"root count");
+return {holomorphicC8Character:chi,centralCharge:8,weightOne:chi[1],conditionalUniqueness:"strongly rational holomorphic unitary c=8 VOA is E8 level1; assumes holomorphic and minimal positive c, neither inferred from quantum transport",c16Counterexample:{D16plusRootCount:d16roots,E8SquaredRootCount:e8roots,weightOneBoth:496,rootComponents:[480,[240,240]],sameThetaSeries:"weight8 modular forms space dimension1",differentLieAlgebras:true}};
+}
+console.log(JSON.stringify({gauge:gauge(),modular:modular()},null,2));
