@@ -1,0 +1,33 @@
+{
+  "nx": 2,
+  "ny": 3,
+  "vertices": 12,
+  "edges": 18,
+  "faces": 6,
+  "admissible": 2250,
+  "groundBasis": 4,
+  "groundResidual": 5.724587470723463e-16,
+  "probeCommutator": 3.3306690738754696e-16,
+  "probeIdempotence": 4.440892098500626e-16,
+  "regionStats": {
+    "1": {
+      "count": 18,
+      "fail": 0,
+      "max": 4.564127938436191e-14,
+      "minFail": null
+    },
+    "2": {
+      "count": 153,
+      "fail": 39,
+      "max": 0.16003644841385778,
+      "minFail": 0.007954127523273045
+    },
+    "3": {
+      "count": 816,
+      "fail": 726,
+      "max": 0.1158034619600316,
+      "minFail": 0.0027964929394817266
+    }
+  },
+  "scope": "four projected independent vectors; completeness from known doubled Fibonacci torus GSD, not exhaustive matrix rank"
+}
