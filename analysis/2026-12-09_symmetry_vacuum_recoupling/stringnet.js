@@ -1,0 +1,15 @@
+function stringnet(){
+ const ck=(x,m)=>{if(!x)throw Error(m)},phi=(1+Math.sqrt(5))/2,allowed=(a,b,c)=>a+b+c!==1,F=(a,b,c,d,e,f)=>{if(!allowed(a,b,e)||!allowed(e,c,d)||!allowed(b,c,f)||!allowed(a,f,d))return 0;if(a&&b&&c&&d)return [[1/phi,1/Math.sqrt(phi)],[1/Math.sqrt(phi),-1/phi]][e][f];return 1;};
+ const states=Array.from({length:8},(_,i)=>Array.from({length:3},(_,j)=>i>>j&1)).filter(x=>allowed(...x)),I=states.map((_,i)=>states.map((_,j)=>Number(i===j))),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,i)=>s+x*B[i][j],0))),sub=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j])),norm=A=>Math.max(...A.flat().map(Math.abs)),add=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),scale=(A,s)=>A.map(r=>r.map(x=>x*s)),trace=A=>A.reduce((s,r,i)=>s+r[i],0);
+ let loops=[],projectors=[];for(let c=0;c<3;c++){let a=(c+1)%3,b=(c+2)%3;let B=states.map(y=>states.map(x=>x[c]!==y[c]?0:F(1,x[a],x[c],y[b],y[a],x[b])*F(1,x[b],x[c],y[a],y[b],x[a])));ck(norm(sub(mm(B,B),add(I,B)))<1e-12,"fusion");let P=scale(add(I,scale(B,phi)),1/(1+phi*phi));ck(norm(sub(mm(P,P),P))<1e-12,"projector");loops.push(B);projectors.push(P);}
+ let comm=0;for(let a of projectors)for(let b of projectors)comm=Math.max(comm,norm(sub(mm(a,b),mm(b,a))));ck(comm<1e-12,"commutation");
+ let hist={};for(let m=0;m<8;m++){let P=I;for(let i=0;i<3;i++)P=mm(P,m>>i&1?sub(I,projectors[i]):projectors[i]);let r=Math.round(trace(P));ck(Math.abs(trace(P)-r)<1e-12,"rank");if(r)hist[m.toString(2).padStart(3,"0")]={rank:r,energy:m.toString(2).replace(/0/g,"").length};}
+ let ground=projectors.reduce(mm,I);ck(Math.abs(trace(ground)-1)<1e-12,"sphere vacuum");let prob=ground.map((r,i)=>r[i]);
+ const labels=[0,1],trees=[[[[0,1],2],3],[[0,[1,2]],3],[0,[[1,2],3]],[0,[1,[2,3]]],[[0,1],[2,3]]];
+ const basis=(tree,leaves)=>{if(typeof tree==="number")return [{out:leaves[tree],map:{[String(tree)]:leaves[tree]}}];let l=basis(tree[0],leaves),r=basis(tree[1],leaves),key=JSON.stringify(tree);return l.flatMap(a=>r.flatMap(b=>labels.filter(c=>allowed(a.out,b.out,c)).map(c=>({out:c,map:{...a.map,...b.map,[key]:c}}))));};
+ const moves=[{from:0,to:1,A:0,B:1,C:2},{from:1,to:2,A:0,B:[1,2],C:3},{from:2,to:3,A:1,B:2,C:3},{from:0,to:4,A:[0,1],B:2,C:3},{from:4,to:3,A:0,B:1,C:[2,3]}];
+ let pentagon=0,checks=0;for(let mask=0;mask<16;mask++)for(let out of labels){let leaves=Array.from({length:4},(_,i)=>mask>>i&1),bs=trees.map(t=>basis(t,leaves).filter(x=>x.out===out));if(!bs[0].length)continue;let matrices=moves.map(({from,to,A,B,C})=>{let k=JSON.stringify,aa=k(A),bb=k(B),cc=k(C),ab=k([A,B]),bc=k([B,C]),d=k([[A,B],C]),dy=k([A,[B,C]]);return bs[to].map(y=>bs[from].map(x=>{for(let z in x.map)if(z in y.map&&x.map[z]!==y.map[z])return 0;if(x.map[d]!==y.map[dy])return 0;return F(x.map[aa],x.map[bb],x.map[cc],x.map[d],x.map[ab],y.map[bc]);}));});let [a,b,c,d,e]=matrices;pentagon=Math.max(pentagon,norm(sub(mm(c,mm(b,a)),mm(e,d))));checks++;}
+ ck(pentagon<1e-12,"pentagon");
+ return {states,loopOperators:loops,projectors,commutatorResidual:comm,jointSyndromes:hist,groundProbabilities:prob,pentagonChecks:checks,pentagonResidual:pentagon};
+}
+console.log(JSON.stringify(stringnet(),null,2));
