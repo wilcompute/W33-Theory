@@ -1,0 +1,229 @@
+{
+  "L": 5,
+  "neighbors": [
+    {
+      "x": 1,
+      "y": 0,
+      "v": 2,
+      "f": 1,
+      "X": "17",
+      "Z": "32"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "v": 10,
+      "f": 5,
+      "X": "131073",
+      "Z": "16"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "v": 8,
+      "f": 4,
+      "X": "4098",
+      "Z": "4"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "v": 40,
+      "f": 20,
+      "X": "1152921504606846980",
+      "Z": "18446744073709551616"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "v": 42,
+      "f": 21,
+      "X": "18446744073709551620",
+      "Z": "9223372036854775808"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "v": 18,
+      "f": 9,
+      "X": "536870914",
+      "Z": "1"
+    }
+  ],
+  "pairs": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "triple": [
+    3,
+    4,
+    5
+  ],
+  "steps": [
+    {
+      "charges": [
+        42,
+        0
+      ],
+      "flux": [
+        21,
+        0
+      ]
+    },
+    {
+      "charges": [
+        42,
+        18
+      ],
+      "flux": [
+        21,
+        9
+      ]
+    },
+    {
+      "charges": [
+        18,
+        0
+      ],
+      "flux": [
+        9,
+        0
+      ]
+    },
+    {
+      "charges": [
+        18,
+        40
+      ],
+      "flux": [
+        9,
+        20
+      ]
+    },
+    {
+      "charges": [
+        40,
+        0
+      ],
+      "flux": [
+        20,
+        0
+      ]
+    },
+    {
+      "charges": [
+        40,
+        42
+      ],
+      "flux": [
+        20,
+        21
+      ]
+    }
+  ],
+  "exchangePhase": -1,
+  "local": [
+    {
+      "mask": 0,
+      "charge": 0,
+      "halfFactors": 0,
+      "selectedNorm": 1,
+      "gaussResidual": 0
+    },
+    {
+      "mask": 1,
+      "charge": 1,
+      "halfFactors": 2,
+      "selectedNorm": 0.9999999999999998,
+      "gaussResidual": 0
+    },
+    {
+      "mask": 2,
+      "charge": 1,
+      "halfFactors": 2,
+      "selectedNorm": 0.9999999999999998,
+      "gaussResidual": 0
+    },
+    {
+      "mask": 3,
+      "charge": 0,
+      "halfFactors": 2,
+      "selectedNorm": 0.9999999999999998,
+      "gaussResidual": 0
+    },
+    {
+      "mask": 4,
+      "charge": 1,
+      "halfFactors": 2,
+      "selectedNorm": 0.9999999999999998,
+      "gaussResidual": 0
+    },
+    {
+      "mask": 5,
+      "charge": 0,
+      "halfFactors": 2,
+      "selectedNorm": 0.9999999999999998,
+      "gaussResidual": 0
+    },
+    {
+      "mask": 6,
+      "charge": 0,
+      "halfFactors": 2,
+      "selectedNorm": 0.9999999999999998,
+      "gaussResidual": 0
+    },
+    {
+      "mask": 7,
+      "charge": 1,
+      "halfFactors": 4,
+      "selectedNorm": 0.9999999999999996,
+      "gaussResidual": 0
+    }
+  ]
+}
