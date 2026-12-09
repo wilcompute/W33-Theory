@@ -171,3 +171,10 @@ def test_lines_are_z3xz3_wilson_groups_and_quark_circulants():
     q = L("explore_pass12809_quark_circulants.json")["sectors"]
     assert abs(q["leptons_pole"]["r2"] - 0.5) < 1e-4 and q["down_MZ"]["r2"] > q["leptons_MZ"]["r2"] and q["up_MZ"]["r2"] > q["down_MZ"]["r2"]
     assert abs(q["down_MZ"]["phase"] / q["leptons_pole"]["phase"] - 0.5) < 0.1 and abs(q["up_MZ"]["phase"] / q["down_MZ"]["phase"] - 0.5) < 0.1
+
+
+def test_phase_ratios_and_seesaw():
+    o = L("explore_pass12810_phases_seesaw.json")
+    lo, mid, hi = o["ratio_down_over_lepton"]; assert lo < 0.5 < hi
+    lo, mid, hi = o["ratio_up_over_down"]; assert lo < 0.5 < hi
+    assert 0.2 < o["seesaw"]["M_H"]["y_for_atm"] < 0.6 and o["seesaw"]["M_V"]["y_for_atm"] > 1
