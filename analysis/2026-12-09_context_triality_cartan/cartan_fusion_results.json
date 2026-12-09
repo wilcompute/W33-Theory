@@ -1,0 +1,243 @@
+{
+  "gravity": {
+    "testedMomenta": 2400,
+    "nullMomenta": 84,
+    "nonNullMomenta": 2316,
+    "examples": [
+      {
+        "k": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "norm": -1,
+        "gaugeRank": 4,
+        "curvatureRank": 6,
+        "einsteinRank": 6,
+        "vacuumPhysicalDimension": 0
+      },
+      {
+        "k": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "norm": 1,
+        "gaugeRank": 4,
+        "curvatureRank": 6,
+        "einsteinRank": 6,
+        "vacuumPhysicalDimension": 0
+      },
+      {
+        "k": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "norm": 0,
+        "gaugeRank": 4,
+        "curvatureRank": 6,
+        "einsteinRank": 4,
+        "vacuumPhysicalDimension": 2
+      },
+      {
+        "k": [
+          3,
+          2,
+          2,
+          1
+        ],
+        "norm": 0,
+        "gaugeRank": 4,
+        "curvatureRank": 6,
+        "einsteinRank": 4,
+        "vacuumPhysicalDimension": 2
+      }
+    ],
+    "zeroModes": [
+      {
+        "n": 8,
+        "centeredZeroModes": 16,
+        "halfEdgeZeroModes": 1
+      },
+      {
+        "n": 16,
+        "centeredZeroModes": 16,
+        "halfEdgeZeroModes": 1
+      },
+      {
+        "n": 32,
+        "centeredZeroModes": 16,
+        "halfEdgeZeroModes": 1
+      }
+    ],
+    "disp": [
+      {
+        "ka": 0.1,
+        "omegaA": 0.09997221527860589,
+        "phaseVelocity": 0.9997221527860589
+      },
+      {
+        "ka": 0.5,
+        "omegaA": 0.4965061437171728,
+        "phaseVelocity": 0.9930122874343456
+      },
+      {
+        "ka": 1,
+        "omegaA": 0.9715374650828247,
+        "phaseVelocity": 0.9715374650828247
+      },
+      {
+        "ka": 2,
+        "omegaA": 1.7573563438578084,
+        "phaseVelocity": 0.8786781719289042
+      },
+      {
+        "ka": 3.141592653589793,
+        "omegaA": 2.1320842528896033,
+        "phaseVelocity": 0.6786634958715421
+      }
+    ]
+  },
+  "fusion": {
+    "P": [
+      [
+        0.38196601125010515,
+        0.4858682717566457
+      ],
+      [
+        0.4858682717566457,
+        0.6180339887498949
+      ]
+    ],
+    "twirl": [
+      [
+        0.05572809000084117,
+        -0.22939588048981913
+      ],
+      [
+        -0.22939588048981913,
+        -0.05572809000084117
+      ]
+    ],
+    "twirledNeighbor": [
+      [
+        0.38196601125010515,
+        0
+      ],
+      [
+        0,
+        0.6180339887498949
+      ]
+    ],
+    "neighborDistortionFrobenius": 0.687121499445025,
+    "occupationCommutatorFrobenius": 1.37424299889005,
+    "rows": [
+      {
+        "n": 3,
+        "D": 5,
+        "allowedFlipFraction": 0.6666666666666666,
+        "leakageFlipFraction": 0.3333333333333333,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 4,
+        "D": 8,
+        "allowedFlipFraction": 0.625,
+        "leakageFlipFraction": 0.375,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 5,
+        "D": 13,
+        "allowedFlipFraction": 0.6153846153846154,
+        "leakageFlipFraction": 0.38461538461538464,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 6,
+        "D": 21,
+        "allowedFlipFraction": 0.6031746031746031,
+        "leakageFlipFraction": 0.3968253968253968,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 7,
+        "D": 34,
+        "allowedFlipFraction": 0.5966386554621849,
+        "leakageFlipFraction": 0.40336134453781514,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 8,
+        "D": 55,
+        "allowedFlipFraction": 0.5909090909090909,
+        "leakageFlipFraction": 0.4090909090909091,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 9,
+        "D": 89,
+        "allowedFlipFraction": 0.5867665418227216,
+        "leakageFlipFraction": 0.4132334581772784,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 10,
+        "D": 144,
+        "allowedFlipFraction": 0.5833333333333334,
+        "leakageFlipFraction": 0.4166666666666667,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 11,
+        "D": 233,
+        "allowedFlipFraction": 0.5805696449473273,
+        "leakageFlipFraction": 0.4194303550526727,
+        "occupationSplitting": 2
+      },
+      {
+        "n": 12,
+        "D": 377,
+        "allowedFlipFraction": 0.5782493368700266,
+        "leakageFlipFraction": 0.4217506631299735,
+        "occupationSplitting": 2
+      }
+    ],
+    "penalties": [
+      {
+        "Delta": 1,
+        "leakage": 0.27639320225002106,
+        "internalSplitting": 2
+      },
+      {
+        "Delta": 2,
+        "leakage": 0.14644660940672627,
+        "internalSplitting": 2
+      },
+      {
+        "Delta": 5,
+        "leakage": 0.03576165455737029,
+        "internalSplitting": 2
+      },
+      {
+        "Delta": 10,
+        "leakage": 0.009709662154539889,
+        "internalSplitting": 2
+      },
+      {
+        "Delta": 20,
+        "leakage": 0.0024814048950054235,
+        "internalSplitting": 2
+      },
+      {
+        "Delta": 100,
+        "leakage": 0.00009997000999645289,
+        "internalSplitting": 2
+      }
+    ]
+  }
+}
