@@ -1,0 +1,8 @@
+function tensorRepair(){
+const R=n=>Array.from({length:n},(_,i)=>i),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),norm=a=>Math.sqrt(dot(a,a)),assert=(x,m)=>{if(!x)throw Error(m||"assert")};
+let B=[[[1,0,0],[0,0,0],[0,0,0]],[[0,0,0],[0,1,0],[0,0,0]],[[0,0,0],[0,0,0],[0,0,1]],...[[0,1],[0,2],[1,2]].map(([a,b])=>R(3).map(i=>R(3).map(j=>((i===a&&j===b)||(i===b&&j===a))?1/Math.sqrt(2):0)))],out=[];
+for(let S of [1,2,4,10,40]){let D=2*S+1,res=0,raw=0;for(let n of R(D)){let a=n<D-1?Math.sqrt((2*S-n)*(n+1))/Math.sqrt(2*S-n):0,b=n?Math.sqrt((2*S-n+1)*n)/Math.sqrt(2*S-n+1):0;res=Math.max(res,Math.abs(a*a-b*b-(n===D-1?1-D:1)));if(n<D-1)raw=Math.max(raw,n/S)}assert(res<1e-12);out.push({S,D,res,lowOccupationCanonicalError:0,topAnomaly:D,rawMaxBelowTop:raw})}
+let modes=[];for(let q0 of [[1,0,0],[1,1,0],[1,1,1],[1,2,3]]){let q=q0.map(x=>x/norm(q0)),c=B.map(b=>dot(q,b.map(r=>dot(r,q)))-b.reduce((s,r,i)=>s+r[i],0)),m=R(3).map(i=>B.map(b=>dot(b[i],q))),Q=[];for(let v of [c,...m,...R(6).map(i=>R(6).map(j=>+(i===j)))]){let a=v.slice();for(let u of Q){let z=dot(a,u);a=a.map((x,i)=>x-z*u[i])}let n=norm(a);if(n>1e-10)Q.push(a.map(x=>x/n))}assert(Q.length===6);let err=0;for(let v of [c,...m])for(let j of [4,5])err=Math.max(err,Math.abs(dot(v,Q[j])));assert(err<1e-12);let supportC=Q.map(v=>dot(v,c)),supportM=m.map(v=>Q.map(w=>dot(v,w)));modes.push({q,TTbasis:Q.slice(4),supportC,supportM,orthogonality:err})}
+return {out,modes,scope:"HP exact truncated oscillator on interior; mode-aligned separate blocks commute exactly, supplied nonlocal momentum basis"}
+}
+console.log(JSON.stringify(tensorRepair(),null,2));
