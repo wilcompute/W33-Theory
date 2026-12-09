@@ -1,0 +1,242 @@
+{
+  "potential": "||grad N||^2 - t Re N on unit sphere in C^27",
+  "testedTriple": [
+    0,
+    1,
+    2
+  ],
+  "rows": [
+    {
+      "t": 0.5,
+      "rankOne": {
+        "energy": 0,
+        "cubic": 0,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 0,
+          "zero": 33,
+          "positive": 20
+        },
+        "min": 0
+      },
+      "equal": {
+        "energy": 0.23710828846839588,
+        "cubic": 0.19245008972987535,
+        "gradientResidual": 1.1102230246251565e-16,
+        "hessian": {
+          "negative": 26,
+          "zero": 26,
+          "positive": 1
+        },
+        "min": -0.7559830641437082
+      },
+      "unequal": {
+        "energy": 0.2197265625,
+        "cubic": 0.1171875,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 9,
+          "zero": 42,
+          "positive": 2
+        },
+        "min": -1.6250000000000004
+      }
+    },
+    {
+      "t": 1,
+      "rankOne": {
+        "energy": 0,
+        "cubic": 0,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 0,
+          "zero": 33,
+          "positive": 20
+        },
+        "min": 0
+      },
+      "equal": {
+        "energy": 0.1408832436034582,
+        "cubic": 0.19245008972987535,
+        "gradientResidual": 1.1102230246251565e-16,
+        "hessian": {
+          "negative": 26,
+          "zero": 26,
+          "positive": 1
+        },
+        "min": -0.17863279495408224
+      },
+      "unequal": {
+        "energy": 0.14062499999999997,
+        "cubic": 0.18749999999999997,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 9,
+          "zero": 42,
+          "positive": 2
+        },
+        "min": -0.4999999999999998
+      }
+    },
+    {
+      "t": 1.5,
+      "rankOne": {
+        "energy": 0,
+        "cubic": 0,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 0,
+          "zero": 33,
+          "positive": 20
+        },
+        "min": 0
+      },
+      "equal": {
+        "energy": 0.044658198738520505,
+        "cubic": 0.19245008972987535,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 0,
+          "zero": 26,
+          "positive": 27
+        },
+        "min": -4.440892098500626e-16
+      },
+      "unequal": {
+        "energy": 0.0478515625,
+        "cubic": 0.1640625,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 1,
+          "zero": 42,
+          "positive": 10
+        },
+        "min": -0.30078125
+      }
+    },
+    {
+      "t": 1.7320508075688772,
+      "rankOne": {
+        "energy": 0,
+        "cubic": 0,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 0,
+          "zero": 33,
+          "positive": 20
+        },
+        "min": 0
+      },
+      "equal": {
+        "energy": 5.551115123125783e-17,
+        "cubic": 0.19245008972987535,
+        "gradientResidual": 5.551115123125783e-17,
+        "hessian": {
+          "negative": 0,
+          "zero": 26,
+          "positive": 27
+        },
+        "min": 0
+      },
+      "unequal": {
+        "energy": 0.015625,
+        "cubic": 0.10825317547305487,
+        "gradientResidual": 8.326672684688674e-17,
+        "hessian": {
+          "negative": 1,
+          "zero": 42,
+          "positive": 10
+        },
+        "min": -0.3124999999999998
+      }
+    },
+    {
+      "t": 1.9,
+      "rankOne": {
+        "energy": 0,
+        "cubic": 0,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 0,
+          "zero": 33,
+          "positive": 20
+        },
+        "min": 0
+      },
+      "equal": {
+        "energy": -0.03232183715342962,
+        "cubic": 0.19245008972987535,
+        "gradientResidual": 5.551115123125783e-17,
+        "hessian": {
+          "negative": 0,
+          "zero": 26,
+          "positive": 27
+        },
+        "min": 0
+      },
+      "unequal": {
+        "energy": 0.0023765624999999846,
+        "cubic": 0.04631250000000001,
+        "gradientResidual": 2.7755575615628914e-17,
+        "hessian": {
+          "negative": 1,
+          "zero": 42,
+          "positive": 10
+        },
+        "min": -0.16648125000000025
+      }
+    },
+    {
+      "t": 2.1,
+      "rankOne": {
+        "energy": 0,
+        "cubic": 0,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 10,
+          "zero": 33,
+          "positive": 10
+        },
+        "min": -0.10000000000000009
+      },
+      "equal": {
+        "energy": -0.07081185509940469,
+        "cubic": 0.19245008972987535,
+        "gradientResidual": 1.249000902703301e-16,
+        "hessian": {
+          "negative": 0,
+          "zero": 26,
+          "positive": 27
+        },
+        "min": 0
+      },
+      "unequal": null
+    },
+    {
+      "t": 3,
+      "rankOne": {
+        "energy": 0,
+        "cubic": 0,
+        "gradientResidual": 0,
+        "hessian": {
+          "negative": 10,
+          "zero": 33,
+          "positive": 10
+        },
+        "min": -1
+      },
+      "equal": {
+        "energy": -0.24401693585629253,
+        "cubic": 0.19245008972987535,
+        "gradientResidual": 1.6653345369377348e-16,
+        "hessian": {
+          "negative": 0,
+          "zero": 26,
+          "positive": 27
+        },
+        "min": -4.440892098500626e-16
+      },
+      "unequal": null
+    }
+  ]
+}
