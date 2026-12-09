@@ -1,0 +1,58 @@
+{
+  "contexts": 40,
+  "fineOutcomes": 360,
+  "coarseOutcomes": 200,
+  "fineRank": 81,
+  "coarseRank": 41,
+  "oddNullDirections": 40,
+  "weightedGramChecks": 6561,
+  "parityOperatorAlgebraDimension": 41,
+  "hiddenCrossBlockDimension": 40,
+  "capacityBits": {
+    "classical": 3.169925001442312,
+    "quantum": 2.321928094887362,
+    "entanglementAssisted": 5.357552004618084
+  },
+  "optimalEAParityProbability": 0.6097560975609756,
+  "transposeCPThreshold": 0.1,
+  "universalTransposeFidelity": 0.2,
+  "transposeChoiMultiplicities": [
+    45,
+    36
+  ],
+  "rows": [
+    {
+      "transposeWeight": 0,
+      "symmetricEigenvalue": 0.012345679012345678,
+      "antisymmetricEigenvalue": 0.012345679012345678,
+      "pureStateFidelity": 0.1111111111111111
+    },
+    {
+      "transposeWeight": 0.05,
+      "symmetricEigenvalue": 0.01728395061728395,
+      "antisymmetricEigenvalue": 0.006172839506172838,
+      "pureStateFidelity": 0.15555555555555556
+    },
+    {
+      "transposeWeight": 0.1,
+      "symmetricEigenvalue": 0.022222222222222223,
+      "antisymmetricEigenvalue": 0,
+      "pureStateFidelity": 0.2
+    },
+    {
+      "transposeWeight": 0.15,
+      "symmetricEigenvalue": 0.027160493827160494,
+      "antisymmetricEigenvalue": -0.006172839506172839,
+      "pureStateFidelity": 0.24444444444444444
+    },
+    {
+      "transposeWeight": 1,
+      "symmetricEigenvalue": 0.1111111111111111,
+      "antisymmetricEigenvalue": -0.1111111111111111,
+      "pureStateFidelity": 1
+    }
+  ],
+  "ChoiIdentityParityOverlap": 0.1111111111111111,
+  "equalPriorMaxEntangledDiscrimination": 0.9969039949999532,
+  "balancedParityDiscrimination": 1
+}
