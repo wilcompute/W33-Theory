@@ -1,0 +1,126 @@
+{
+  "classCount": 10,
+  "weights": [
+    5,
+    0,
+    1,
+    -5,
+    -5,
+    1,
+    0,
+    5,
+    3,
+    -6
+  ],
+  "roots": [
+    -727,
+    -331,
+    -151,
+    -71,
+    -1,
+    53,
+    329,
+    5969
+  ],
+  "knownLambdas": [
+    5969,
+    -1087,
+    -727,
+    -1,
+    -71,
+    329,
+    -331
+  ],
+  "remaining": [
+    {
+      "root": -727,
+      "commutant": 9,
+      "residualDim": 45,
+      "residualFixed": 12,
+      "orbitInvariantCounts": [
+        9,
+        3
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -331,
+      "commutant": 4,
+      "residualDim": 40,
+      "residualFixed": 22,
+      "orbitInvariantCounts": [
+        16,
+        6
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -151,
+      "commutant": 1,
+      "residualDim": 64,
+      "residualFixed": 18,
+      "orbitInvariantCounts": [
+        16,
+        2
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -71,
+      "commutant": 4,
+      "residualDim": 162,
+      "residualFixed": 62,
+      "orbitInvariantCounts": [
+        54,
+        8
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -1,
+      "commutant": 4,
+      "residualDim": 48,
+      "residualFixed": 30,
+      "orbitInvariantCounts": [
+        24,
+        6
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 53,
+      "commutant": 8,
+      "residualDim": 120,
+      "residualFixed": 40,
+      "orbitInvariantCounts": [
+        36,
+        4
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 329,
+      "commutant": 1,
+      "residualDim": 60,
+      "residualFixed": 29,
+      "orbitInvariantCounts": [
+        24,
+        5
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 5969,
+      "commutant": 1,
+      "residualDim": 1,
+      "residualFixed": 2,
+      "orbitInvariantCounts": [
+        1,
+        1
+      ],
+      "skewWitness": null
+    }
+  ],
+  "exactPolynomial": true,
+  "scope": "exact integral spectral projectors; complex conjugate or same-root irreps may remain grouped"
+}

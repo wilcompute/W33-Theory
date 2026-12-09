@@ -1,0 +1,33 @@
+{
+  "out": [
+    {
+      "n": 2,
+      "codeDim": 4,
+      "firstOrderResidual": 1.1102230246251563e-16,
+      "secondOrderResidual": 2.220446049250313e-16,
+      "resolventResidual": 3.1401849173675503e-16
+    },
+    {
+      "n": 3,
+      "codeDim": 8,
+      "firstOrderResidual": 1.2464282925513083e-16,
+      "secondOrderResidual": 8.881784197001252e-16,
+      "resolventResidual": 5.328058500079354e-16
+    },
+    {
+      "n": 4,
+      "codeDim": 16,
+      "firstOrderResidual": 4.949744318120489e-16,
+      "secondOrderResidual": 2.220446049250313e-15,
+      "resolventResidual": 1.114724181185034e-15
+    },
+    {
+      "n": 5,
+      "codeDim": 32,
+      "firstOrderResidual": 7.850462293418874e-16,
+      "secondOrderResidual": 4.440892098500626e-15,
+      "resolventResidual": 2.0865197433255566e-15
+    }
+  ],
+  "scope": "finite chain second-order effective Hamiltonian, not uniform control of higher orders or thermodynamic order proof"
+}

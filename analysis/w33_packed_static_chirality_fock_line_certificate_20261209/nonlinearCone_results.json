@@ -1,0 +1,160 @@
+{
+  "g": 0.1,
+  "eta": 0.04,
+  "omega": [
+    1.7320508075688772,
+    3.4641016151377544,
+    5.196152422706632
+  ],
+  "results": [
+    {
+      "step": 0.01,
+      "E0": 0.26766343919999963,
+      "drift": 0.00041027378006072685,
+      "maxMatter": 0.635254429338049,
+      "rows": [
+        {
+          "t": 0,
+          "matterFraction": 0,
+          "tensorFraction": 0.9975213678715981,
+          "energy": 0.26766343919999963
+        },
+        {
+          "t": 10,
+          "matterFraction": 0.012986263758606984,
+          "tensorFraction": 0.9859373710678435,
+          "energy": 0.2676574699114338
+        },
+        {
+          "t": 20,
+          "matterFraction": 0.051652681210484545,
+          "tensorFraction": 0.9475938732937285,
+          "energy": 0.2676529627346985
+        },
+        {
+          "t": 30,
+          "matterFraction": 0.10815048931833812,
+          "tensorFraction": 0.8902349848924056,
+          "energy": 0.2676501585964098
+        },
+        {
+          "t": 40,
+          "matterFraction": 0.18467026830220237,
+          "tensorFraction": 0.8174275836682595,
+          "energy": 0.2676385078645212
+        },
+        {
+          "t": 50,
+          "matterFraction": 0.2624110939323622,
+          "tensorFraction": 0.7359968810491038,
+          "energy": 0.26762374285677215
+        },
+        {
+          "t": 60,
+          "matterFraction": 0.35116152124463884,
+          "tensorFraction": 0.65171097133139,
+          "energy": 0.2676430392023289
+        },
+        {
+          "t": 70,
+          "matterFraction": 0.42883070943832247,
+          "tensorFraction": 0.5702952202725775,
+          "energy": 0.2675835338695797
+        },
+        {
+          "t": 80,
+          "matterFraction": 0.5087075517057048,
+          "tensorFraction": 0.4928238470010683,
+          "energy": 0.267658418876869
+        },
+        {
+          "t": 90,
+          "matterFraction": 0.5737633385517702,
+          "tensorFraction": 0.4259576126670409,
+          "energy": 0.2675586689059287
+        },
+        {
+          "t": 100,
+          "matterFraction": 0.635254429338049,
+          "tensorFraction": 0.3647675911797296,
+          "energy": 0.2676547282073217
+        }
+      ]
+    },
+    {
+      "step": 0.005,
+      "E0": 0.26766343919999963,
+      "drift": 0.00010273762263025638,
+      "maxMatter": 0.6340402127994023,
+      "rows": [
+        {
+          "t": 0,
+          "matterFraction": 0,
+          "tensorFraction": 0.9975213678715981,
+          "energy": 0.26766343919999963
+        },
+        {
+          "t": 10,
+          "matterFraction": 0.01297834943379111,
+          "tensorFraction": 0.985961691757619,
+          "energy": 0.26766195203044574
+        },
+        {
+          "t": 20,
+          "matterFraction": 0.05162547725804388,
+          "tensorFraction": 0.9476276959001163,
+          "energy": 0.2676608316120182
+        },
+        {
+          "t": 30,
+          "matterFraction": 0.1080778993092746,
+          "tensorFraction": 0.8903354321433254,
+          "energy": 0.2676601916425148
+        },
+        {
+          "t": 40,
+          "matterFraction": 0.18452900415115753,
+          "tensorFraction": 0.8175988573057844,
+          "energy": 0.2676571641105836
+        },
+        {
+          "t": 50,
+          "matterFraction": 0.2622086881295146,
+          "tensorFraction": 0.7362755750166113,
+          "energy": 0.26765375034326544
+        },
+        {
+          "t": 60,
+          "matterFraction": 0.35076745905276097,
+          "tensorFraction": 0.6521536824985311,
+          "energy": 0.26765817205577824
+        },
+        {
+          "t": 70,
+          "matterFraction": 0.42842603488873754,
+          "tensorFraction": 0.5708768656611762,
+          "energy": 0.2676437502984046
+        },
+        {
+          "t": 80,
+          "matterFraction": 0.507930665282504,
+          "tensorFraction": 0.4936369162977014,
+          "energy": 0.26766211205578544
+        },
+        {
+          "t": 90,
+          "matterFraction": 0.5730337685729235,
+          "tensorFraction": 0.42695302179249073,
+          "energy": 0.2676371680364898
+        },
+        {
+          "t": 100,
+          "matterFraction": 0.6340402127994023,
+          "tensorFraction": 0.3660069167535137,
+          "energy": 0.2676617214115873
+        }
+      ]
+    }
+  ],
+  "scope": "three-mode Galerkin truncation of gauge-invariant real continuum potential; positive completion, not full PDE or RG calculation"
+}

@@ -1,0 +1,10 @@
+function chainPerturbation(){
+const R=n=>Array.from({length:n},(_,i)=>i),add=(m,k,v)=>{if(Math.abs(v)>1e-17)m.set(k,(m.get(k)||0)+v)},dot=(a,b)=>{let z=0;for(let [k,v] of a)z+=v*(b.get(k)||0);return z},combine=(a,b,x=1,y=1)=>{let m=new Map;for(let [k,v] of a)add(m,k,x*v);for(let [k,v] of b)add(m,k,y*v);return m},u=[[1,-1,0],[1,1,-2]],out=[];
+for(let n of [2,3,4,5]){let pow=R(3*n).map(i=>3**i),h=[],v=[],w=[];for(let b of R(n))for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)h.push([3*b+i,3*b+j,1,0]);for(let b of R(n-1))for(let i of R(3)){v.push([3*b+i,3*b+3+i,1,-6]);w.push([3*b+i,3*b+3+i,0,3])}
+function app(m,terms){let z=new Map;for(let [s,x] of m)if(Math.abs(x)>1e-16)for(let [i,j,S,P] of terms){let a=Math.floor(s/pow[i])%3,b=Math.floor(s/pow[j])%3;if(S)add(z,s+(b-a)*pow[i]+(a-b)*pow[j],S*x);if(P&&a+b===2)for(let c of R(3))add(z,s+(c-a)*pow[i]+(2-c-b)*pow[j],P*x*(a===1?-1:1)*(c===1?-1:1)/3)}return z}
+let B=R(2**n).map(k=>{let m=new Map([[0,1]]);for(let b of R(n)){let z=new Map;for(let [s,x] of m)for(let i of R(3))add(z,s+pow[3*b+i],x*u[k>>b&1][i]);m=z}return m}),err=0,first=0,resolvent=0;
+for(let k of R(B.length)){let x=B[k],vx=app(x,v),q=combine(vx,x,1,-(n-1)),hq=app(q,h),g=combine(q,hq,9,-1),check=combine(app(g,h),q,1,-18);resolvent=Math.max(resolvent,Math.sqrt(dot(check,check)));let y=combine(app(g,v),app(x,w),-1,30);for(let j of R(B.length)){first=Math.max(first,Math.abs(dot(B[j],q)));let expected=j===k?-11*(n-1)*dot(B[j],B[j]):0;for(let b of R(n-1))if(j===(k^(3<<b)))expected+=11*Math.sqrt(dot(B[j],B[j])*dot(B[k],B[k]))*((k>>b&1)===(k>>(b+1)&1)?1:-1);err=Math.max(err,Math.abs(dot(B[j],y)-expected))}}if(Math.max(err,first,resolvent)!==0)throw Error("perturbation");out.push({n,codeDim:B.length,firstOrderResidual:first,secondOrderResidual:err,resolventResidual:resolvent})}
+return {out,scope:"exact integer unnormalized basis certificate, second-order matrix scaled by 18; finite chains, no uniform higher-order bound"}}
+
+
+console.log(JSON.stringify(chainPerturbation(),null,2));

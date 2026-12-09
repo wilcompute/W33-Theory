@@ -1,0 +1,115 @@
+{
+  "count": 16751783016,
+  "samples": 8000,
+  "moments": [
+    {
+      "mean": 10.4595,
+      "se": 0.10886701278192126
+    },
+    {
+      "mean": 11.042625,
+      "se": 0.12577761407419505
+    },
+    {
+      "mean": 17.81025,
+      "se": 0.18111729569960372
+    },
+    {
+      "mean": 58.0940625,
+      "se": 0.1806409602473277
+    },
+    {
+      "mean": 21.775625,
+      "se": 0.029770827082733535
+    },
+    {
+      "mean": 304.107375,
+      "se": 3.3497720270983162
+    }
+  ],
+  "detail": [
+    {
+      "beta": 0,
+      "E": -10.8878125,
+      "ese": 0.01488541354136721,
+      "groundResidualSquared": 1.7723827148438012,
+      "structureFactor": 10.4595,
+      "excitationRelativeTrial": 1.436912600387208,
+      "deltaSE": 0.015618228014736125,
+      "excitationResidualSquared": 2.2672632802423465
+    },
+    {
+      "beta": 0.05,
+      "E": -11.157350084439615,
+      "ese": 0.008953217255401961,
+      "groundResidualSquared": 0.6410068997761011,
+      "structureFactor": 9.70182335899519,
+      "excitationRelativeTrial": 1.4327308827767151,
+      "deltaSE": 0.010340332645731155,
+      "excitationResidualSquared": 1.2387761148845868
+    },
+    {
+      "beta": 0.1,
+      "E": -11.259567787840423,
+      "ese": 0.008189876483633025,
+      "groundResidualSquared": 0.4650746086475962,
+      "structureFactor": 9.01500881044945,
+      "excitationRelativeTrial": 1.4178033361860098,
+      "deltaSE": 0.009433348109230503,
+      "excitationResidualSquared": 1.0580831533237358
+    },
+    {
+      "beta": 0.15,
+      "E": -11.195754317443082,
+      "ese": 0.018007010792234036,
+      "groundResidualSquared": 1.308642012439138,
+      "structureFactor": 8.387086803676437,
+      "excitationRelativeTrial": 1.39156972571692,
+      "deltaSE": 0.015836999536654857,
+      "excitationResidualSquared": 1.799914588314337
+    },
+    {
+      "beta": 0.2,
+      "E": -10.974730768783408,
+      "ese": 0.03539667015976476,
+      "groundResidualSquared": 3.1254393532299987,
+      "structureFactor": 7.808016720896601,
+      "excitationRelativeTrial": 1.3533426968069993,
+      "deltaSE": 0.028428067780389244,
+      "excitationResidualSquared": 3.4396727057140595
+    }
+  ],
+  "zeroWeightUpperEstimate": 0.7200198987162754,
+  "exactM0": 10.367924525473683,
+  "exactM1": 10.882585246351306,
+  "positiveSupportMean": 3.2618330736514087,
+  "filteredVariance": 6.435296559830883,
+  "variational": [
+    {
+      "beta": 0,
+      "energy": -10.8878125,
+      "effectiveSampleSize": 8000
+    },
+    {
+      "beta": 0.05,
+      "energy": -11.157350084439615,
+      "effectiveSampleSize": 7471.869557032417
+    },
+    {
+      "beta": 0.1,
+      "energy": -11.259567787840423,
+      "effectiveSampleSize": 6152.824564535373
+    },
+    {
+      "beta": 0.15,
+      "energy": -11.195754317443082,
+      "effectiveSampleSize": 4551.177247443169
+    },
+    {
+      "beta": 0.2,
+      "energy": -10.974730768783408,
+      "effectiveSampleSize": 3100.04761123011
+    }
+  ],
+  "scope": "conditional exact-uniform transfer sampler (finite PRNG resolution), estimated moments, H O annihilates all zero modes; no pole identification"
+}
