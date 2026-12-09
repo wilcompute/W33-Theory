@@ -1,0 +1,21 @@
+function fourD(){
+const ck=(x,m)=>{if(!x)throw Error(m)},mod=x=>(x%3+3)%3,key=a=>a.join(","),subsets=(a,k)=>k===0?[[]]:a.flatMap((x,i)=>subsets(a.slice(i+1),k-1).map(b=>[x,...b]));
+function rank(A){if(!A.length||!A[0].length)return 0;A=A.map(r=>r.map(mod));let n=0;for(let j=0;j<A[0].length;j++){let i=n;while(i<A.length&&!A[i][j])i++;if(i===A.length)continue;[A[i],A[n]]=[A[n],A[i]];let u=A[n][j];for(let k=j;k<A[n].length;k++)A[n][k]=mod(A[n][k]*u);for(let i=n+1;i<A.length;i++){let u=A[i][j];for(let k=j;k<A[i].length;k++)A[i][k]=mod(A[i][k]-u*A[n][k]);}n++;}return n;}
+const facets=subsets([0,1,2,3,4,5],5);
+function complex(fs){return Array.from({length:5},(_,k)=>[...new Map(fs.flatMap(f=>subsets(f,k+1).map(s=>[key(s),s]))).values()]);}
+function matrix(low,high){let ix=new Map(low.map((s,i)=>[key(s),i]));return high.map(s=>{let r=Array(low.length).fill(0);for(let j=0;j<s.length;j++){let k=ix.get(key(s.filter((_,i)=>i!==j)));if(k!==undefined)r[k]=j%2?-1:1;}return r;});}
+let rows=[];for(let k=1;k<=3;k++){let A=complex(facets.slice(0,k)),B=complex(facets.slice(k)),C=A.map((a,i)=>a.filter(s=>B[i].some(t=>key(s)===key(t))));let sides=[];for(let X of [A,B]){let R=X.map((a,i)=>a.filter(s=>!C[i].some(t=>key(s)===key(t)))),d=R.slice(0,4).map((a,i)=>matrix(a,R[i+1])),rs=d.map(rank),h=R.map((a,i)=>a.length-(rs[i]||0)-(rs[i-1]||0));ck(h.join(",")==="0,0,0,0,1","relative homology");let ker=R[2].length-rs[2],factor=3**(R[0].length-R[1].length),count=3**ker;ck(Math.abs(factor*count-1)<1e-12,"normalized");
+let closedBoundary=C[2].length-rank(matrix(C[2],C[3])),fullClosed=X[2].length-rank(matrix(X[2],X[3]));ck(fullClosed-ker===closedBoundary,"surjective");
+let weights={},states=new Set();for(let j=0;j<3**R[1].length;j++){let a=Array.from({length:R[1].length},(_,i)=>Math.floor(j/3**i)%3),b=d[1].map(r=>mod(r.reduce((s,x,i)=>s+x*a[i],0)));states.add(key(b));}
+ck(states.size===count,"enumeration");for(let x of states){let w=x?x.split(",").filter(v=>v!=="0").length:0;weights[w]=(weights[w]||0)+1;}let deformed=Object.entries(weights).reduce((s,[w,n])=>s+n*.5**Number(w),0)*factor;sides.push({facets:X[4].length,relativeCells:R.map(x=>x.length),relativeRanks:rs,relativeBetti:h,flatExtensions:count,boundaryClosedDimension:closedBoundary,normalizedAmplitude:factor*count,deformedAmplitudeAtHalf:deformed,weightHistogram:weights});}rows.push({move:k+"-"+(6-k),sides});}
+return rows;
+}
+function simplicity(){
+const ck=(x,m)=>{if(!x)throw Error(m)},pairs=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)pairs.push([i,j]);const eps=a=>new Set(a).size!==4?0:(a.reduce((s,x,i)=>s+a.slice(i+1).filter(y=>y<x).length,0)%2?-1:1),J=pairs.map(a=>pairs.map(b=>eps([...a,...b]))),S=[[1,0,0,0,0,1],[0,1,0,0,-1,0],[0,0,1,1,0,0]],mm=(A,B)=>A.map(r=>B[0].map((_,i)=>r.reduce((s,x,j)=>s+x*B[j][i],0))),tr=A=>A[0].map((_,i)=>A.map(r=>r[i])),add=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j]));
+function rank(A){let p=101,A2=A.map(r=>r.map(x=>(x%p+p)%p)),n=0;for(let j=0;j<A2[0].length;j++){let i=n;while(i<A2.length&&!A2[i][j])i++;if(i===A2.length)continue;[A2[i],A2[n]]=[A2[n],A2[i]];let z=1;while(z*A2[n][j]%p!==1)z++;for(let l=j;l<A2[n].length;l++)A2[n][l]=A2[n][l]*z%p;for(let i=n+1;i<A2.length;i++){let z=A2[i][j];for(let l=j;l<A2[n].length;l++)A2[i][l]=(A2[i][l]-z*A2[n][l]+p*p)%p;}n++;}return n;}
+const Q=B=>mm(mm(B,J),tr(B)),c=A=>[A[0][1],A[0][2],A[1][2],A[0][0]-A[1][1],A[1][1]-A[2][2]],dQ=B=>add(mm(mm(B,J),tr(S)),mm(mm(S,J),tr(B)));
+ck(c(Q(S)).every(x=>!x),"simple");let L=[];for(let i=0;i<18;i++){let B=Array.from({length:3},(_,j)=>Array.from({length:6},(_,k)=>Number(6*j+k===i)));L.push(c(dQ(B)));}
+let coframe=[];for(let a=0;a<4;a++)for(let b=0;b<4;b++){let M=pairs.map(([i,j])=>pairs.map(([k,l])=>Number(i===a&&k===b&&j===l)+Number(j===a&&l===b&&i===k)-Number(i===a&&l===b&&j===k)-Number(j===a&&k===b&&i===l)));let D=mm(S,M);ck(c(dQ(D)).every(x=>!x),"tangent");coframe.push(D.flat());}ck(rank(L)===5&&rank(coframe)===13,"dimensions");
+return {BFields:18,simplicityConstraintRank:rank(L),simpleTangent:18-rank(L),coframeVariables:16,coframeImageRank:rank(coframe),coframeKernel:16-rank(coframe),volumeMatrix:Q(S),scope:"Euclidean selfdual linearization at nondegenerate frame; no Lorentz reality conditions or propagating action derived"};
+}
+console.log(JSON.stringify({fourD:fourD(),simplicity:simplicity()},null,2));

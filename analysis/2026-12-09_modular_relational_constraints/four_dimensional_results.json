@@ -1,0 +1,230 @@
+{
+  "fourD": [
+    {
+      "move": "1-5",
+      "sides": [
+        {
+          "facets": 1,
+          "relativeCells": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "relativeRanks": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relativeBetti": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "flatExtensions": 1,
+          "boundaryClosedDimension": 6,
+          "normalizedAmplitude": 1,
+          "deformedAmplitudeAtHalf": 1,
+          "weightHistogram": {
+            "0": 1
+          }
+        },
+        {
+          "facets": 5,
+          "relativeCells": [
+            1,
+            5,
+            10,
+            10,
+            5
+          ],
+          "relativeRanks": [
+            1,
+            4,
+            6,
+            4
+          ],
+          "relativeBetti": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "flatExtensions": 81,
+          "boundaryClosedDimension": 6,
+          "normalizedAmplitude": 1,
+          "deformedAmplitudeAtHalf": 0.027295524691358024,
+          "weightHistogram": {
+            "0": 1,
+            "4": 10,
+            "6": 20,
+            "7": 20,
+            "8": 30
+          }
+        }
+      ]
+    },
+    {
+      "move": "2-4",
+      "sides": [
+        {
+          "facets": 2,
+          "relativeCells": [
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "relativeRanks": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "relativeBetti": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "flatExtensions": 1,
+          "boundaryClosedDimension": 9,
+          "normalizedAmplitude": 1,
+          "deformedAmplitudeAtHalf": 1,
+          "weightHistogram": {
+            "0": 1
+          }
+        },
+        {
+          "facets": 4,
+          "relativeCells": [
+            0,
+            1,
+            4,
+            6,
+            4
+          ],
+          "relativeRanks": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "relativeBetti": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "flatExtensions": 3,
+          "boundaryClosedDimension": 9,
+          "normalizedAmplitude": 1,
+          "deformedAmplitudeAtHalf": 0.375,
+          "weightHistogram": {
+            "0": 1,
+            "4": 2
+          }
+        }
+      ]
+    },
+    {
+      "move": "3-3",
+      "sides": [
+        {
+          "facets": 3,
+          "relativeCells": [
+            0,
+            0,
+            1,
+            3,
+            3
+          ],
+          "relativeRanks": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "relativeBetti": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "flatExtensions": 1,
+          "boundaryClosedDimension": 10,
+          "normalizedAmplitude": 1,
+          "deformedAmplitudeAtHalf": 1,
+          "weightHistogram": {
+            "0": 1
+          }
+        },
+        {
+          "facets": 3,
+          "relativeCells": [
+            0,
+            0,
+            1,
+            3,
+            3
+          ],
+          "relativeRanks": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "relativeBetti": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "flatExtensions": 1,
+          "boundaryClosedDimension": 10,
+          "normalizedAmplitude": 1,
+          "deformedAmplitudeAtHalf": 1,
+          "weightHistogram": {
+            "0": 1
+          }
+        }
+      ]
+    }
+  ],
+  "simplicity": {
+    "BFields": 18,
+    "simplicityConstraintRank": 5,
+    "simpleTangent": 13,
+    "coframeVariables": 16,
+    "coframeImageRank": 13,
+    "coframeKernel": 3,
+    "volumeMatrix": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "scope": "Euclidean selfdual linearization at nondegenerate frame; no Lorentz reality conditions or propagating action derived"
+  }
+}
