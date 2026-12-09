@@ -1,0 +1,193 @@
+{
+ "running_inverse_couplings": {
+  "GUT_1e16": {
+   "a1": 37.92425297761559,
+   "a2": 45.87806310281722,
+   "a3": 44.49119632794032,
+   "aY": 63.20708829602598,
+   "a_em": 109.08515139884321
+  },
+  "Mpl_reduced": {
+   "a1": 34.33849537810653,
+   "a2": 48.64755067967381,
+   "a3": 50.613221497833834,
+   "aY": 57.23082563017755,
+   "a_em": 105.87837630985136
+  },
+  "Mpl": {
+   "a1": 33.286407200481484,
+   "a2": 49.460139109546816,
+   "a3": 52.40946960597416,
+   "aY": 55.47734533413581,
+   "a_em": 104.93748444368262
+  },
+  "MZ": {
+   "a1": 59.019701868,
+   "a2": 29.584830219999997,
+   "a3": 8.474576271186441,
+   "aY": 98.36616978,
+   "a_em": 127.95099999999998
+  }
+ },
+ "link": {
+  "S40": {
+   "inv_alpha_link": 251.32741228718345,
+   "q0_for_Y_at_Mpl": 0.4771941113496973,
+   "q0_for_Y_at_GUT": 0.501490791060973,
+   "inv_aY_q0_half": 62.83185307179586,
+   "inv_aY_q0_third": 27.925268031909273,
+   "inv_aY_q0_sixth": 6.981317007977318
+  },
+  "S20": {
+   "inv_alpha_link": 125.66370614359172,
+   "q0_for_Y_at_Mpl": 0.6748543841553188,
+   "q0_for_Y_at_GUT": 0.7092150781236402,
+   "inv_aY_q0_half": 31.41592653589793,
+   "inv_aY_q0_third": 13.962634015954636,
+   "inv_aY_q0_sixth": 3.490658503988659
+  }
+ },
+ "su2_rank_n_required": {
+  "GUT_1e16": 27.745375042411816,
+  "Mpl_reduced": 29.50629684624699,
+  "Mpl": 30.023010941237168
+ },
+ "su2_n40_inv_alpha": 65.14545181720996,
+ "matching_scale": {
+  "S40_q0_1.0000": {
+   "target_inv_aY": 251.32741228718345,
+   "log10_mu_GeV": -59.122025872371104,
+   "physical_window": false,
+   "inv_a2_there": -41.299648015036226,
+   "inv_a3_there": -148.21742824836733
+  },
+  "S40_q0_0.5000": {
+   "target_inv_aY": 62.83185307179586,
+   "log10_mu_GeV": 16.14984255621506,
+   "physical_window": true,
+   "inv_a2_there": 46.05195259697265,
+   "inv_a3_there": 44.875583630810205
+  },
+  "S40_q0_0.3333": {
+   "target_inv_aY": 27.92526803190927,
+   "log10_mu_GeV": 30.08907745039769,
+   "physical_window": false,
+   "inv_a2_there": 62.22817493252985,
+   "inv_a3_there": 80.63354879362088
+  },
+  "S40_q0_0.1667": {
+   "target_inv_aY": 6.981317007977317,
+   "log10_mu_GeV": 38.45261838690726,
+   "physical_window": false,
+   "inv_a2_there": 71.93390833386418,
+   "inv_a3_there": 102.08832789130726
+  },
+  "S20_q0_1.0000": {
+   "target_inv_aY": 125.66370614359172,
+   "log10_mu_GeV": -8.940780253313662,
+   "physical_window": false,
+   "inv_a2_there": 16.934752392969692,
+   "inv_a3_there": -19.488753662248982
+  },
+  "S20_q0_0.5000": {
+   "target_inv_aY": 31.41592653589793,
+   "log10_mu_GeV": 28.695153960979418,
+   "physical_window": false,
+   "inv_a2_there": 60.610552698974125,
+   "inv_a3_there": 77.05775227733979
+  },
+  "S20_q0_0.3333": {
+   "target_inv_aY": 13.962634015954634,
+   "log10_mu_GeV": 35.66477140807073,
+   "physical_window": false,
+   "inv_a2_there": 68.69866386675272,
+   "inv_a3_there": 94.93673485874511
+  },
+  "S20_q0_0.1667": {
+   "target_inv_aY": 3.4906585039886586,
+   "log10_mu_GeV": 39.846541876325524,
+   "physical_window": false,
+   "inv_a2_there": 73.5515305674199,
+   "inv_a3_there": 105.66412440758833
+  }
+ },
+ "triality_compensation": {
+  "Q_L": {
+   "Y": "1/6",
+   "triality": 1,
+   "doublet": 1,
+   "six_Y_mod6": 1,
+   "rhs_mod6": 1,
+   "Yhat": "1/2",
+   "Yhat_half_integral": true,
+   "Ytilde": "0",
+   "Ytilde_integral": true
+  },
+  "u^c": {
+   "Y": "-2/3",
+   "triality": -1,
+   "doublet": 0,
+   "six_Y_mod6": 2,
+   "rhs_mod6": 2,
+   "Yhat": "-1",
+   "Yhat_half_integral": true,
+   "Ytilde": "-1",
+   "Ytilde_integral": true
+  },
+  "d^c": {
+   "Y": "1/3",
+   "triality": -1,
+   "doublet": 0,
+   "six_Y_mod6": 2,
+   "rhs_mod6": 2,
+   "Yhat": "0",
+   "Yhat_half_integral": true,
+   "Ytilde": "0",
+   "Ytilde_integral": true
+  },
+  "L": {
+   "Y": "-1/2",
+   "triality": 0,
+   "doublet": 1,
+   "six_Y_mod6": 3,
+   "rhs_mod6": 3,
+   "Yhat": "-1/2",
+   "Yhat_half_integral": true,
+   "Ytilde": "-1",
+   "Ytilde_integral": true
+  },
+  "e^c": {
+   "Y": "1",
+   "triality": 0,
+   "doublet": 0,
+   "six_Y_mod6": 0,
+   "rhs_mod6": 0,
+   "Yhat": "1",
+   "Yhat_half_integral": true,
+   "Ytilde": "1",
+   "Ytilde_integral": true
+  },
+  "H": {
+   "Y": "1/2",
+   "triality": 0,
+   "doublet": 1,
+   "six_Y_mod6": 3,
+   "rhs_mod6": 3,
+   "Yhat": "1/2",
+   "Yhat_half_integral": true,
+   "Ytilde": "0",
+   "Ytilde_integral": true
+  },
+  "nu^c": {
+   "Y": "0",
+   "triality": 0,
+   "doublet": 0,
+   "six_Y_mod6": 0,
+   "rhs_mod6": 0,
+   "Yhat": "0",
+   "Yhat_half_integral": true,
+   "Ytilde": "0",
+   "Ytilde_integral": true
+  }
+ }
+}
