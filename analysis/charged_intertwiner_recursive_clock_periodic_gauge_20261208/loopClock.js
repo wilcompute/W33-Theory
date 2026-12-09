@@ -1,0 +1,8 @@
+function loopClock(){
+const R=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),assert=(x,m)=>{if(!x)throw Error(m||"assert")},bin=(n,k)=>{let v=1;for(let j=1;j<=k;j++)v=v*(n-j+1)/j;return v};
+let positiveSwap=[];for(let d of [2,3,4,5]){let n=2*d,vs=R(d).map(a=>R(n).map(i=>i===2*a?1/Math.sqrt(2):i===2*a+1?-1/Math.sqrt(2):0)),swap=(v,i,j)=>v.map((_,k)=>v[k===i?j:k===j?i:k]),err=0;for(let a=0;a<d;a++)for(let b=a+1;b<d;b++)for(let k of R(d)){let v=vs[k],x=swap(v,2*a,2*b),y=swap(v,2*a+1,2*b+1);err=Math.max(err,...x.map((z,i)=>Math.abs(z+y[i]-(k===a?v[i]+vs[b][i]:k===b?v[i]+vs[a][i]:2*v[i]))))}assert(err<1e-12);positiveSwap.push({d,residual:err})}
+let pst=[];for(let T of [3,7,13,20]){let err=0;for(let t of [.1,.25,.5,.9,1.3]){let a=R(T+1).map(j=>Math.sqrt(bin(T,j))*Math.sin(t)**j*Math.cos(t)**(T-j)),w=R(T).map(j=>Math.sqrt((j+1)*(T-j)));for(let j=0;j<=T;j++){let deriv=a[j]*(j/Math.tan(t)-(T-j)*Math.tan(t)),pred=(j?w[j-1]*a[j-1]:0)-(j<T?w[j]*a[j+1]:0);err=Math.max(err,Math.abs(deriv-pred))}}assert(err<1e-12);pst.push({T,schrodingerResidual:err})}
+let loops=[];for(let M of [4,7,14,21]){let sectors=[];for(let theta of [0,Math.PI/3,Math.PI]){let e=[],err=0;for(let k of R(M)){let q=(2*Math.PI*k-theta)/M,lambda=2*Math.cos(q),z=R(M).map(j=>[Math.cos(q*j),Math.sin(q*j)]);e.push(lambda);for(let j of R(M)){let l=z[(j+M-1)%M],r=z[(j+1)%M],rot=(a,t)=>[a[0]*Math.cos(t)-a[1]*Math.sin(t),a[0]*Math.sin(t)+a[1]*Math.cos(t)];if(j===0)l=rot(l,theta);if(j===M-1)r=rot(r,-theta);err=Math.max(err,Math.hypot(l[0]+r[0]-lambda*z[j][0],l[1]+r[1]-lambda*z[j][1]))}}assert(err<1e-12);sectors.push({theta,spectrum:e.sort((a,b)=>a-b),residual:err})}loops.push({M,sectors})}
+return {positiveSwap,pst,loops}
+}
+console.log(JSON.stringify(loopClock(),null,2));
