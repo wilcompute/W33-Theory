@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "a": [
+        1,
+        3,
+        7,
+        15
+      ],
+      "b": [
+        2,
+        5,
+        11,
+        23
+      ],
+      "moments": [
+        "679",
+        "500732",
+        "433170800",
+        "386553240512",
+        "347255512467200",
+        "312404211324910592",
+        "281139149017816985600",
+        "253020404654784996687872",
+        "227717417622424402681856000"
+      ],
+      "rank": 4,
+      "annihilatorAscending": [
+        "25401600",
+        "-7213824",
+        "220384",
+        "-1136",
+        "1"
+      ],
+      "recoveredRoots": [
+        4,
+        36,
+        196,
+        900
+      ]
+    },
+    {
+      "a": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "b": [
+        2,
+        5,
+        11,
+        23
+      ],
+      "moments": [
+        "679",
+        "23516",
+        "842864",
+        "30328256",
+        "1091757824",
+        "39303044096",
+        "1414908637184",
+        "50936707137536",
+        "1833721441746944"
+      ],
+      "rank": 2,
+      "annihilatorAscending": [
+        "144",
+        "-40",
+        "1"
+      ],
+      "recoveredRoots": [
+        4,
+        36
+      ]
+    },
+    {
+      "a": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "b": [
+        2,
+        5,
+        11,
+        23
+      ],
+      "moments": [
+        "679",
+        "38628",
+        "2330064",
+        "144422208",
+        "9080020224",
+        "575352050688",
+        "36616413302784",
+        "2336055379181568",
+        "149241724353183744"
+      ],
+      "rank": 4,
+      "annihilatorAscending": [
+        "147456",
+        "-52480",
+        "4368",
+        "-120",
+        "1"
+      ],
+      "recoveredRoots": [
+        4,
+        16,
+        36,
+        64
+      ]
+    },
+    {
+      "a": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "b": [
+        2,
+        5,
+        11,
+        23
+      ],
+      "moments": [
+        "679",
+        "10864",
+        "173824",
+        "2781184",
+        "44498944",
+        "711983104",
+        "11391729664",
+        "182267674624",
+        "2916282793984"
+      ],
+      "rank": 1,
+      "annihilatorAscending": [
+        "-16",
+        "1"
+      ],
+      "recoveredRoots": [
+        16
+      ]
+    }
+  ],
+  "proof": "With normalized trace, moments mu_k=<HX,(ad_HZ²)^k HX>=sum b_i²(4a_i²)^k. Positive finite atomic measure Hankel rank equals distinct frequencies (Vandermonde factorization). Monic recurrence polynomial determined by exact linear system; roots give unknown frequencies, filters recover local factors when all distinct. Degenerate frequencies give only collective observable without other information. Root check here restricted to integer test frequencies, exact rational recurrence itself general."
+}
