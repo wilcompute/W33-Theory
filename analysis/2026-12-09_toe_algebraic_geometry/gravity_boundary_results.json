@@ -1,0 +1,326 @@
+{
+  "gravity": {
+    "rows": [
+      {
+        "seed": 1,
+        "ricciLinearMax": 79,
+        "ricciQuadraticMax": 79,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 35,
+        "maxWrongCoefficientResidual": 20
+      },
+      {
+        "seed": 2,
+        "ricciLinearMax": 142,
+        "ricciQuadraticMax": 142,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 36,
+        "maxWrongCoefficientResidual": 18
+      },
+      {
+        "seed": 3,
+        "ricciLinearMax": 100,
+        "ricciQuadraticMax": 100,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 35,
+        "maxWrongCoefficientResidual": 18
+      },
+      {
+        "seed": 4,
+        "ricciLinearMax": 173,
+        "ricciQuadraticMax": 173,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 39,
+        "maxWrongCoefficientResidual": 28
+      },
+      {
+        "seed": 5,
+        "ricciLinearMax": 93,
+        "ricciQuadraticMax": 93,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 40,
+        "maxWrongCoefficientResidual": 20
+      },
+      {
+        "seed": 6,
+        "ricciLinearMax": 104,
+        "ricciQuadraticMax": 104,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 36,
+        "maxWrongCoefficientResidual": 16
+      },
+      {
+        "seed": 7,
+        "ricciLinearMax": 117,
+        "ricciQuadraticMax": 117,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 38,
+        "maxWrongCoefficientResidual": 21
+      },
+      {
+        "seed": 8,
+        "ricciLinearMax": 46,
+        "ricciQuadraticMax": 46,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 36,
+        "maxWrongCoefficientResidual": 21
+      },
+      {
+        "seed": 9,
+        "ricciLinearMax": 57,
+        "ricciQuadraticMax": 57,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 38,
+        "maxWrongCoefficientResidual": 17
+      },
+      {
+        "seed": 10,
+        "ricciLinearMax": 68,
+        "ricciQuadraticMax": 68,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 39,
+        "maxWrongCoefficientResidual": 18
+      },
+      {
+        "seed": 11,
+        "ricciLinearMax": 158,
+        "ricciQuadraticMax": 158,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 37,
+        "maxWrongCoefficientResidual": 21
+      },
+      {
+        "seed": 12,
+        "ricciLinearMax": 79,
+        "ricciQuadraticMax": 79,
+        "ricciFullMax": 0,
+        "connectionVariations": 40,
+        "nonzeroCoefficientWitnesses": 35,
+        "maxWrongCoefficientResidual": 20
+      }
+    ],
+    "proof": "Flat metric pullback y=x+1/2 C xx at origin J=I; Gamma=C, partial_s Gamma^a_bc=-C^a_se C^e_bc. Linear derivative and quadratic Ricci pieces cancel exactly. Densitized inverse metric derivative from Jacobian determinant and inverse. Palatini action after integration by parts, connection EL tested on 40 symmetric components per jet. Relative coefficient of GammaGamma forced to one if requiring Levi-Civita for these jets. Does not prove full nonlinear action uniqueness outside ansatz."
+  },
+  "boundary": {
+    "rows": [
+      {
+        "gamma": -2,
+        "dilation": 0.25,
+        "transformedGamma": -0.5,
+        "phaseAtScaledMomentum": 2.214297435588181,
+        "phaseAtFixedMomentum": 0.9272952180016122,
+        "fixedDomain": false
+      },
+      {
+        "gamma": -2,
+        "dilation": 1,
+        "transformedGamma": -2,
+        "phaseAtScaledMomentum": 2.214297435588181,
+        "phaseAtFixedMomentum": 2.214297435588181,
+        "fixedDomain": true
+      },
+      {
+        "gamma": -2,
+        "dilation": 4,
+        "transformedGamma": -8,
+        "phaseAtScaledMomentum": 2.214297435588181,
+        "phaseAtFixedMomentum": 2.89288266449627,
+        "fixedDomain": false
+      },
+      {
+        "gamma": -0.5,
+        "dilation": 0.25,
+        "transformedGamma": -0.125,
+        "phaseAtScaledMomentum": 0.9272952180016122,
+        "phaseAtFixedMomentum": 0.24870998909352288,
+        "fixedDomain": false
+      },
+      {
+        "gamma": -0.5,
+        "dilation": 1,
+        "transformedGamma": -0.5,
+        "phaseAtScaledMomentum": 0.9272952180016122,
+        "phaseAtFixedMomentum": 0.9272952180016122,
+        "fixedDomain": true
+      },
+      {
+        "gamma": -0.5,
+        "dilation": 4,
+        "transformedGamma": -2,
+        "phaseAtScaledMomentum": 0.9272952180016122,
+        "phaseAtFixedMomentum": 2.214297435588181,
+        "fixedDomain": false
+      },
+      {
+        "gamma": 0,
+        "dilation": 0.25,
+        "transformedGamma": 0,
+        "phaseAtScaledMomentum": 0,
+        "phaseAtFixedMomentum": 0,
+        "fixedDomain": true
+      },
+      {
+        "gamma": 0,
+        "dilation": 1,
+        "transformedGamma": 0,
+        "phaseAtScaledMomentum": 0,
+        "phaseAtFixedMomentum": 0,
+        "fixedDomain": true
+      },
+      {
+        "gamma": 0,
+        "dilation": 4,
+        "transformedGamma": 0,
+        "phaseAtScaledMomentum": 0,
+        "phaseAtFixedMomentum": 0,
+        "fixedDomain": true
+      },
+      {
+        "gamma": 0.5,
+        "dilation": 0.25,
+        "transformedGamma": 0.125,
+        "phaseAtScaledMomentum": -0.9272952180016122,
+        "phaseAtFixedMomentum": -0.24870998909352288,
+        "fixedDomain": false
+      },
+      {
+        "gamma": 0.5,
+        "dilation": 1,
+        "transformedGamma": 0.5,
+        "phaseAtScaledMomentum": -0.9272952180016122,
+        "phaseAtFixedMomentum": -0.9272952180016122,
+        "fixedDomain": true
+      },
+      {
+        "gamma": 0.5,
+        "dilation": 4,
+        "transformedGamma": 2,
+        "phaseAtScaledMomentum": -0.9272952180016122,
+        "phaseAtFixedMomentum": -2.214297435588181,
+        "fixedDomain": false
+      },
+      {
+        "gamma": 2,
+        "dilation": 0.25,
+        "transformedGamma": 0.5,
+        "phaseAtScaledMomentum": -2.214297435588181,
+        "phaseAtFixedMomentum": -0.9272952180016122,
+        "fixedDomain": false
+      },
+      {
+        "gamma": 2,
+        "dilation": 1,
+        "transformedGamma": 2,
+        "phaseAtScaledMomentum": -2.214297435588181,
+        "phaseAtFixedMomentum": -2.214297435588181,
+        "fixedDomain": true
+      },
+      {
+        "gamma": 2,
+        "dilation": 4,
+        "transformedGamma": 8,
+        "phaseAtScaledMomentum": -2.214297435588181,
+        "phaseAtFixedMomentum": -2.89288266449627,
+        "fixedDomain": false
+      }
+    ],
+    "orders": [
+      {
+        "a": -0.5,
+        "g": 2,
+        "powers": [
+          -1,
+          2
+        ],
+        "integrableNearZero": [
+          false,
+          true
+        ],
+        "uniqueSelfAdjoint": true,
+        "criticalLog": false
+      },
+      {
+        "a": 0,
+        "g": 0.75,
+        "powers": [
+          -0.5,
+          1.5
+        ],
+        "integrableNearZero": [
+          false,
+          true
+        ],
+        "uniqueSelfAdjoint": true,
+        "criticalLog": false
+      },
+      {
+        "a": 0.5,
+        "g": 0,
+        "powers": [
+          0,
+          1
+        ],
+        "integrableNearZero": [
+          true,
+          true
+        ],
+        "uniqueSelfAdjoint": false,
+        "criticalLog": false
+      },
+      {
+        "a": 1,
+        "g": -0.25,
+        "powers": [
+          0.5,
+          0.5
+        ],
+        "integrableNearZero": [
+          true,
+          true
+        ],
+        "uniqueSelfAdjoint": false,
+        "criticalLog": true
+      },
+      {
+        "a": 1.5,
+        "g": 0,
+        "powers": [
+          0,
+          1
+        ],
+        "integrableNearZero": [
+          true,
+          true
+        ],
+        "uniqueSelfAdjoint": false,
+        "criticalLog": false
+      },
+      {
+        "a": 2,
+        "g": 0.75,
+        "powers": [
+          -0.5,
+          1.5
+        ],
+        "integrableNearZero": [
+          false,
+          true
+        ],
+        "uniqueSelfAdjoint": true,
+        "criticalLog": false
+      }
+    ],
+    "proof": "Unitary dilation U_s psi(x)=sqrt(s)psi(sx) maps Robin gamma to s gamma; only Neumann and Dirichlet domains invariant for all s. Affine D=-i(x partial+1/2) self-adjoint on half-line via log coordinate. Positive ordering x^-a D x^(2a-2) D x^-a = -partial²+g/x², g=(a-.5)(a-1.5). Same classical symbol p². g>=3/4 limit-point at zero; -1/4<=g<3/4 limit-circle (critical log solution). Two distinct orderings a=0,1 give g=3/4,-1/4. Unique domain conditional on ordering; gravity sign reversed doesn't alter deficiency classification. No physical selection or Lambda prediction."
+  }
+}
