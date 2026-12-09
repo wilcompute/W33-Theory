@@ -1,0 +1,395 @@
+{
+  "scope": "Exact integer charge/anomaly and Fock operator tests; conditional one-loop kinetic comparator, no physical coupling derived.",
+  "fields": [
+    "Q",
+    "uc",
+    "dc",
+    "L",
+    "ec",
+    "nc",
+    "H"
+  ],
+  "y6": [
+    1,
+    -4,
+    2,
+    -3,
+    6,
+    0,
+    3
+  ],
+  "twice_Y_plus_B": [
+    1,
+    -2,
+    0,
+    -1,
+    2,
+    0,
+    1
+  ],
+  "anomaly_Y6": {
+    "SU3": 0,
+    "SU2": 0,
+    "gravity": 0,
+    "cubic": 0
+  },
+  "anomaly_twice_Y_plus_B": {
+    "SU3": 0,
+    "SU2": 2,
+    "gravity": 0,
+    "cubic": -12
+  },
+  "yukawa_Y_plus_B": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "repair_integer_cases": 102,
+  "repair_examples": [
+    {
+      "n": -3,
+      "charge2": [
+        -3,
+        2,
+        4,
+        9,
+        -8,
+        -10,
+        1
+      ],
+      "BminusL_coefficient": -5
+    },
+    {
+      "n": -1,
+      "charge2": [
+        -1,
+        0,
+        2,
+        3,
+        -2,
+        -4,
+        1
+      ],
+      "BminusL_coefficient": -2
+    },
+    {
+      "n": 1,
+      "charge2": [
+        1,
+        -2,
+        0,
+        -3,
+        4,
+        2,
+        1
+      ],
+      "BminusL_coefficient": 1
+    },
+    {
+      "n": 3,
+      "charge2": [
+        3,
+        -4,
+        -2,
+        -9,
+        10,
+        8,
+        1
+      ],
+      "BminusL_coefficient": 4
+    }
+  ],
+  "cocharacters": {
+    "cover": {
+      "p": 6,
+      "color_times3": [
+        0,
+        0,
+        0
+      ],
+      "weak_times2": [
+        0,
+        0
+      ],
+      "charge_eigenvalues": {
+        "Q": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "uc": [
+          -4,
+          -4,
+          -4
+        ],
+        "dc": [
+          2,
+          2,
+          2
+        ],
+        "L": [
+          -3,
+          -3
+        ],
+        "ec": [
+          6
+        ],
+        "nc": [
+          0
+        ],
+        "H": [
+          3,
+          3
+        ]
+      },
+      "kinetic_weights": [
+        36,
+        0,
+        0
+      ]
+    },
+    "Z2": {
+      "p": 3,
+      "color_times3": [
+        0,
+        0,
+        0
+      ],
+      "weak_times2": [
+        1,
+        -1
+      ],
+      "charge_eigenvalues": {
+        "Q": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "uc": [
+          -2,
+          -2,
+          -2
+        ],
+        "dc": [
+          1,
+          1,
+          1
+        ],
+        "L": [
+          -1,
+          -2
+        ],
+        "ec": [
+          3
+        ],
+        "nc": [
+          0
+        ],
+        "H": [
+          2,
+          1
+        ]
+      },
+      "kinetic_weights": [
+        9,
+        1,
+        0
+      ]
+    },
+    "Z3": {
+      "p": 2,
+      "color_times3": [
+        -1,
+        -1,
+        2
+      ],
+      "weak_times2": [
+        0,
+        0
+      ],
+      "charge_eigenvalues": {
+        "Q": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "uc": [
+          -1,
+          -1,
+          -2
+        ],
+        "dc": [
+          1,
+          1,
+          0
+        ],
+        "L": [
+          -1,
+          -1
+        ],
+        "ec": [
+          2
+        ],
+        "nc": [
+          0
+        ],
+        "H": [
+          1,
+          1
+        ]
+      },
+      "kinetic_weights": [
+        4,
+        0,
+        1.3333333333333333
+      ]
+    },
+    "Z6": {
+      "p": 1,
+      "color_times3": [
+        1,
+        1,
+        -2
+      ],
+      "weak_times2": [
+        1,
+        -1
+      ],
+      "charge_eigenvalues": {
+        "Q": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          -1
+        ],
+        "uc": [
+          -1,
+          -1,
+          0
+        ],
+        "dc": [
+          0,
+          0,
+          1
+        ],
+        "L": [
+          0,
+          -1
+        ],
+        "ec": [
+          1
+        ],
+        "nc": [
+          0
+        ],
+        "H": [
+          1,
+          0
+        ]
+      },
+      "kinetic_weights": [
+        1,
+        1,
+        1.3333333333333333
+      ]
+    }
+  },
+  "running": {
+    "cover": {
+      "weights": [
+        36,
+        0,
+        0
+      ],
+      "at_MZ": 3541.1821120799996,
+      "at_Mpl": 1997.1844320288885,
+      "at_1p4e16": 2262.281578617758,
+      "formal_match_log10_GeV": 38.45261838690724,
+      "inside": false
+    },
+    "Z2": {
+      "weights": [
+        9,
+        1,
+        0
+      ],
+      "at_MZ": 914.8803582399999,
+      "at_Mpl": 548.7562471167689,
+      "at_1p4e16": 611.6180366195495,
+      "formal_match_log10_GeV": 33.000025464820894,
+      "inside": false
+    },
+    "Z3": {
+      "weights": [
+        4,
+        0,
+        1.3333333333333333
+      ],
+      "at_MZ": 404.76411414824855,
+      "at_Mpl": 291.7886741445087,
+      "at_1p4e16": 311.1860263339382,
+      "formal_match_log10_GeV": 25.22053665558237,
+      "inside": false
+    },
+    "Z6": {
+      "weights": [
+        1,
+        1,
+        1.3333333333333333
+      ],
+      "at_MZ": 139.25043502824857,
+      "at_Mpl": 174.81677725164815,
+      "at_1p4e16": 168.71020341423517,
+      "formal_match_log10_GeV": 55.929998461559286,
+      "inside": false
+    },
+    "pure_half": {
+      "weights": [
+        4,
+        0,
+        0
+      ],
+      "at_MZ": 393.46467911999997,
+      "at_Mpl": 221.90938133654322,
+      "at_1p4e16": 251.36461984641755,
+      "formal_match_log10_GeV": 16.149842556215056,
+      "inside": true
+    }
+  },
+  "spin40_inverse_link_target": 251.32741228718345,
+  "rishon": {
+    "dimension": 20,
+    "left_number_grade_dims": [
+      1,
+      9,
+      9,
+      1
+    ],
+    "covariance_checks": 162,
+    "determinant_amplitude": 6,
+    "determinant_rank": 1,
+    "fundamental_projected_to_singlets_zero": true,
+    "fundamental_from_right_total_norm_squared": 9,
+    "collective_copies": 80,
+    "collective_spin": 40,
+    "singlet_collective_dim": 81,
+    "collective_checks": 162
+  },
+  "minimal_color_resolved_dimension": {
+    "one_endpoint_81": 189,
+    "two_endpoints_81": 513,
+    "two_endpoints_241": 1521
+  }
+}
