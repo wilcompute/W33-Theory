@@ -1,0 +1,183 @@
+{
+  "subspaces5": 374,
+  "hist": {
+    "0": {
+      "groups": 1,
+      "minLargest": 59049,
+      "maxLargest": 59049,
+      "minAlgebra": 3486784401,
+      "maxAlgebra": 3486784401
+    },
+    "1": {
+      "groups": 31,
+      "minLargest": 29525,
+      "maxLargest": 32805,
+      "minAlgebra": 1743392201,
+      "maxAlgebra": 1764915561
+    },
+    "2": {
+      "groups": 155,
+      "minLargest": 14805,
+      "maxLargest": 18225,
+      "minAlgebra": 871699401,
+      "maxAlgebra": 893352321
+    },
+    "3": {
+      "groups": 155,
+      "minLargest": 7605,
+      "maxLargest": 10125,
+      "minAlgebra": 435984201,
+      "maxAlgebra": 452190681
+    },
+    "4": {
+      "groups": 31,
+      "minLargest": 4149,
+      "maxLargest": 5625,
+      "minAlgebra": 218256201,
+      "maxAlgebra": 228886641
+    },
+    "5": {
+      "groups": 1,
+      "minLargest": 3125,
+      "maxLargest": 3125,
+      "minAlgebra": 115856201,
+      "maxAlgebra": 115856201
+    }
+  },
+  "rows": [
+    {
+      "n": 1,
+      "shared": {
+        "rank": 1,
+        "largest": 5,
+        "algebra": 41,
+        "quantum": 2.321928094887362,
+        "entanglementAssisted": 5.357552004618084,
+        "classical": 3.169925001442312
+      },
+      "independent": {
+        "rank": 1,
+        "largest": 5,
+        "algebra": 41,
+        "quantum": 2.321928094887362,
+        "entanglementAssisted": 5.357552004618084,
+        "classical": 3.169925001442312
+      },
+      "sharedQuantumPerCarrier": 2.321928094887362,
+      "independentQuantumPerCarrier": 2.321928094887362
+    },
+    {
+      "n": 2,
+      "shared": {
+        "rank": 1,
+        "largest": 41,
+        "algebra": 3281,
+        "quantum": 5.357552004618084,
+        "entanglementAssisted": 11.67991987851842,
+        "classical": 6.339850002884624
+      },
+      "independent": {
+        "rank": 2,
+        "largest": 25,
+        "algebra": 1681,
+        "quantum": 4.643856189774724,
+        "entanglementAssisted": 10.715104009236168,
+        "classical": 6.339850002884624
+      },
+      "sharedQuantumPerCarrier": 2.678776002309042,
+      "independentQuantumPerCarrier": 2.321928094887362
+    },
+    {
+      "n": 3,
+      "shared": {
+        "rank": 1,
+        "largest": 365,
+        "algebra": 265721,
+        "quantum": 8.51175265376738,
+        "entanglementAssisted": 18.019552723336563,
+        "classical": 9.509775004326936
+      },
+      "independent": {
+        "rank": 3,
+        "largest": 125,
+        "algebra": 68921,
+        "quantum": 6.965784284662087,
+        "entanglementAssisted": 16.07265601385425,
+        "classical": 9.509775004326936
+      },
+      "sharedQuantumPerCarrier": 2.8372508845891264,
+      "independentQuantumPerCarrier": 2.321928094887362
+    },
+    {
+      "n": 4,
+      "shared": {
+        "rank": 1,
+        "largest": 3281,
+        "algebra": 21523361,
+        "quantum": 11.67991987851842,
+        "entanglementAssisted": 24.359400045053132,
+        "classical": 12.679700005769249
+      },
+      "independent": {
+        "rank": 4,
+        "largest": 625,
+        "algebra": 2825761,
+        "quantum": 9.287712379549449,
+        "entanglementAssisted": 21.430208018472335,
+        "classical": 12.679700005769249
+      },
+      "sharedQuantumPerCarrier": 2.919979969629605,
+      "independentQuantumPerCarrier": 2.321928094887362
+    },
+    {
+      "n": 5,
+      "shared": {
+        "rank": 1,
+        "largest": 29525,
+        "algebra": 1743392201,
+        "quantum": 14.849649439171882,
+        "entanglementAssisted": 30.699250014836885,
+        "classical": 15.84962500721156
+      },
+      "independent": {
+        "rank": 5,
+        "largest": 3125,
+        "algebra": 115856201,
+        "quantum": 11.609640474436812,
+        "entanglementAssisted": 26.787760023090417,
+        "classical": 15.84962500721156
+      },
+      "sharedQuantumPerCarrier": 2.9699298878343763,
+      "independentQuantumPerCarrier": 2.3219280948873626
+    },
+    {
+      "n": 6,
+      "shared": {
+        "rank": 1,
+        "largest": 265721,
+        "algebra": 141214768241,
+        "quantum": 18.019552723336563,
+        "entanglementAssisted": 37.039100017312855,
+        "classical": 19.019550008653873
+      },
+      "independent": {
+        "rank": 6,
+        "largest": 15625,
+        "algebra": 4750104241,
+        "quantum": 13.931568569324174,
+        "entanglementAssisted": 32.1453120277085,
+        "classical": 19.019550008653873
+      },
+      "sharedQuantumPerCarrier": 3.0032587872227605,
+      "independentQuantumPerCarrier": 2.321928094887362
+    }
+  ],
+  "referenceEncoding": {
+    "logicalDimension": 9,
+    "physicalDimension": 18,
+    "totalParitySector": 1,
+    "operatorChecks": 81,
+    "individualTwirlPreservesCrossSector": false
+  },
+  "scope": "Encoded joint parity action, not physical implementation of a nonlinear complex conjugation on unknown inputs"
+}
