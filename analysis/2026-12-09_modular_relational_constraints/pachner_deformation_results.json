@@ -1,0 +1,96 @@
+{
+  "internalTriangles": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "boundaryTriangles": 18,
+  "witnesses": [
+    {
+      "edge": [
+        0,
+        1
+      ],
+      "internalA": 1,
+      "internalB": 0,
+      "boundaryNonzero": 3,
+      "weights": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "edge": [
+        0,
+        2
+      ],
+      "internalA": 2,
+      "internalB": 0,
+      "boundaryNonzero": 3,
+      "weights": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "internalA": 1,
+      "internalB": 0,
+      "boundaryNonzero": 3,
+      "weights": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "edge": [
+        3,
+        4
+      ],
+      "internalA": 0,
+      "internalB": 1,
+      "boundaryNonzero": 3,
+      "weights": [
+        1,
+        0.5
+      ]
+    },
+    {
+      "edge": [
+        3,
+        5
+      ],
+      "internalA": 0,
+      "internalB": 2,
+      "boundaryNonzero": 3,
+      "weights": [
+        1,
+        0.5
+      ]
+    },
+    {
+      "edge": [
+        4,
+        5
+      ],
+      "internalA": 0,
+      "internalB": 1,
+      "boundaryNonzero": 3,
+      "weights": [
+        1,
+        0.5
+      ]
+    }
+  ],
+  "scope": "all B=dA exact flat; fixed boundary identifies unique internal extension, unequal gauge-dependent face penalty breaks 3-3"
+}
