@@ -1,0 +1,6 @@
+function discrete(){
+const ck=(x,m)=>{if(!x)throw Error(m)},rows=[];
+for(let n of [8,16,32,64,128]){const h=2*Math.PI/n,arr=f=>Array.from({length:n},(_,i)=>f(i*h)),D=a=>a.map((x,i)=>(a[(i+1)%n]-a[(i+n-1)%n])/(2*h)),prod=(a,b)=>a.map((x,i)=>x*b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),f=arr(x=>Math.sin(x)),g=arr(x=>Math.cos(2*x)),v=arr(x=>Math.sin(3*x)),u=arr(x=>Math.cos(x)),Df=D(f),Dg=D(g),Dv=D(v),Du=D(u),def=sub(D(prod(f,g)),prod(Df,g).map((x,i)=>x+f[i]*Dg[i])),L=(a,b)=>prod(a,D(b)),br=sub(prod(u,Dv),prod(v,Du)),comm=sub(sub(L(u,L(v,f)),L(v,L(u,f))),L(br,f));let row={n,leibnizDefect:Math.max(...def.map(Math.abs)),vectorFieldClosureDefect:Math.max(...comm.map(Math.abs))};ck(row.leibnizDefect>0&&row.vectorFieldClosureDefect>0,"failure");rows.push(row);}
+return {rows,proof:"For A=R^N with pointwise product, each idempotent e_i gives D(e_i)=D(e_i^2)=2e_i D(e_i); componentwise forces D(e_i)=0. Thus every exact derivation is zero. Finite differences fail Leibniz; naive vector-field commutator fails closure in same ansatz. Noncommutative algebras, discrete gauge transformations or continuum limits may evade; not a no-go for all lattice gravity."};
+}
+console.log(JSON.stringify(discrete(),null,2));

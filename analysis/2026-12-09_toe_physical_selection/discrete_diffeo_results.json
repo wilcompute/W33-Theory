@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "n": 8,
+      "leibnizDefect": 0.9003163161571063,
+      "vectorFieldClosureDefect": 0.40528473456935143
+    },
+    {
+      "n": 16,
+      "leibnizDefect": 0.2854230822418439,
+      "vectorFieldClosureDefect": 0.2178495438257087
+    },
+    {
+      "n": 32,
+      "leibnizDefect": 0.07563229559973561,
+      "vectorFieldClosureDefect": 0.06547621434749153
+    },
+    {
+      "n": 64,
+      "leibnizDefect": 0.01918386830916652,
+      "vectorFieldClosureDefect": 0.018415389758934753
+    },
+    {
+      "n": 128,
+      "leibnizDefect": 0.004813339769965008,
+      "vectorFieldClosureDefect": 0.004650011997315462
+    }
+  ],
+  "proof": "For A=R^N with pointwise product, each idempotent e_i gives D(e_i)=D(e_i^2)=2e_i D(e_i); componentwise forces D(e_i)=0. Thus every exact derivation is zero. Finite differences fail Leibniz; naive vector-field commutator fails closure in same ansatz. Noncommutative algebras, discrete gauge transformations or continuum limits may evade; not a no-go for all lattice gravity."
+}
