@@ -1,0 +1,60 @@
+{
+  "selectedA": 0.38196601125010515,
+  "loopWeight": 1.6180339887498947,
+  "rows": [
+    {
+      "a": 0.1,
+      "requiredKappaOuter1010": 0.1,
+      "requiredKappaOuter0000": 0.81,
+      "residual": 0.6390000000000001
+    },
+    {
+      "a": 0.25,
+      "requiredKappaOuter1010": 0.25,
+      "requiredKappaOuter0000": 0.5625,
+      "residual": 0.234375
+    },
+    {
+      "a": 0.38196601125010515,
+      "requiredKappaOuter1010": 0.38196601125010515,
+      "requiredKappaOuter0000": 0.3819660112501052,
+      "residual": 5.551115123125783e-17
+    },
+    {
+      "a": 0.5,
+      "requiredKappaOuter1010": 0.5,
+      "requiredKappaOuter0000": 0.25,
+      "residual": 0.125
+    },
+    {
+      "a": 0.75,
+      "requiredKappaOuter1010": 0.75,
+      "requiredKappaOuter0000": 0.0625,
+      "residual": 0.515625
+    },
+    {
+      "a": 0.9,
+      "requiredKappaOuter1010": 0.9,
+      "requiredKappaOuter0000": 0.009999999999999995,
+      "residual": 0.801
+    }
+  ],
+  "braid": [
+    {
+      "sign": -1,
+      "r": [
+        -0.30901699437494734,
+        -0.9510565162951536
+      ],
+      "residual": 1.2412670766236366e-16
+    },
+    {
+      "sign": 1,
+      "r": [
+        -0.30901699437494734,
+        0.9510565162951536
+      ],
+      "residual": 1.2412670766236366e-16
+    }
+  ]
+}
