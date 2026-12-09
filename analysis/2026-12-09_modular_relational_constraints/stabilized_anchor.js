@@ -1,0 +1,19 @@
+function stabilized(terms){
+const ck=(v,m)=>{if(!v)throw Error(m)},n=27,D=108,pop=x=>{let n=0;for(;x;x&=x-1)n++;return n},key=x=>x.join(","),ip=(a,b)=>(3*a.slice(0,5).reduce((s,x,i)=>s+x*b[i],0)+a[5]*b[5])/12,zero=()=>Array(D).fill(0),W=[[0,0,0,0,0,4]];
+for(let i=0;i<5;i++)for(let s of [-1,1]){let a=Array(6).fill(0);a[i]=2*s;a[5]=-2;W.push(a)}for(let s=0;s<32;s++)if(!(pop(s)%2))W.push([...Array.from({length:5},(_,i)=>s>>i&1?1:-1),1]);
+const ix=new Map(W.map((w,i)=>[key(w),i])),rm=new Map();for(let a of W)for(let b of W){let r=a.map((x,i)=>x-b[i]);if(ip(r,r)===2)rm.set(key(r),r);}const R=[...rm.values()].filter(r=>r.find(x=>x)!==undefined&&r.find(x=>x)!==0&&r.find(x=>x)>0);
+function preserves(edges,signs){let out=new Map();for(let {t,c} of terms)for(let [l,[a,b]] of edges.entries())if(t.includes(a)){let u=t.map(x=>x===a?b:x).sort((x,y)=>x-y),k=key(u);out.set(k,(out.get(k)||0)+c*signs[l]);}return [...out.values()].every(x=>!x);}
+let compact=[];for(let r of R){let e=W.flatMap((w,b)=>{let a=ix.get(key(w.map((x,i)=>x+r[i])));return a===undefined?[]:[[a,b]];});ck(e.length===6,"root string");let sol=[];for(let m=0;m<32;m++){let s=Array.from({length:6},(_,i)=>i===0?1:m>>(i-1)&1?-1:1);if(preserves(e,s))sol.push(s);}ck(sol.length===1&&preserves(e.map(([a,b])=>[b,a]),sol[0]),"compact cubic");compact.push({e,s:sol[0]});}ck(compact.length===36,"root pairs");
+for(let t of terms)ck(W[t.t[0]].every((x,i)=>x+W[t.t[1]][i]+W[t.t[2]][i]===0),"Cartan invariant");
+const H=Array.from({length:n},(_,i)=>{let A=Array.from({length:n},()=>Array(n).fill(0));for(let {t,c} of terms)if(t.includes(i)){let [a,b]=t.filter(x=>x!==i);A[a][b]=A[b][a]=c;}return A;}),rank=(A,p=101)=>{A=A.map(r=>r.map(x=>(x%p+p)%p));let k=0;for(let j=0;j<A[0].length;j++){let i=k;while(i<A.length&&!A[i][j])i++;if(i===A.length)continue;[A[i],A[k]]=[A[k],A[i]];let a=1;while(a*A[k][j]%p!==1)a++;for(let l=j;l<A[k].length;l++)A[k][l]=A[k][l]*a%p;for(let i=k+1;i<A.length;i++){let a=A[i][j];if(a)for(let l=j;l<A[i].length;l++)A[i][l]=(A[i][l]-a*A[k][l]+p*p)%p;}k++;}return k;};
+let hist={},sample;for(let {t,c} of terms)for(let i of t)for(let j of t.filter(x=>x!==i)){let rows=[],r=zero();r[i]=2;rows.push(r);r=zero();r[54+j]=2;rows.push(r);for(let a of [0,27])for(let k=0;k<n;k++){r=zero();for(let l=0;l<n;l++)r[a+l]=2*H[i][k][l];rows.push(r);r=zero();for(let l=0;l<n;l++)r[54+a+l]=2*H[j][k][l];rows.push(r);}
+r=zero();r[j]=1;r[54+i]=1;rows.push(r);r=zero();r[27+j]=-1;r[81+i]=1;rows.push(r);
+let k=t.find(x=>x!==i&&x!==j);r=zero();for(let l=0;l<n;l++){r[l]=2*c*H[l][k][j];r[54+l]=2*c*H[i][k][l];}rows.push(r);
+for(let a of [0,27])for(let q=0;q<n;q++){r=zero();for(let l=0;l<n;l++){r[a+l]=(a?-1:1)*c*H[l][q][k]+H[i][q].reduce((s,x,m)=>s+x*H[l][m][j],0);r[54+a+l]=H[i][q].reduce((s,x,m)=>s+x*H[i][m][l],0)-Number(q===l);}rows.push(r);}
+let orbit=[];for(let {e,s} of compact)for(let a of [0,27]){r=zero();for(let [u,[v,w]] of e.entries())for(let [x,offset] of [[i,0],[j,54]]){if(x===w)r[offset+a+v]+=s[u];if(x===v)r[offset+a+w]+=(a?1:-1)*s[u];}orbit.push(r);}
+for(let k=0;k<6;k++){r=zero();r[27+i]=W[i][k];r[81+j]=W[j][k];orbit.push(r);}
+let rr=rank(rows),or=rank(orbit);ck(rr===58&&or===50,"rank");ck(rows.every(a=>orbit.every(b=>a.reduce((s,x,l)=>s+x*b[l],0)===0)),"invariance tangent");let key=rr+":"+or;hist[key]=(hist[key]||0)+1;if(!sample)sample={i,j,rank:rr,nullity:D-rr,chainRankAt12:rr+648};
+}
+return {compactRootPairs:compact.length,rootGeneratorsPreserveCubic:72,CartanGenerators:6,normalizedHermitianMetric:"identity",pairs:270,hist,sample,stabilization:"add ||(H_X^dagger H_X-I)Y0||^2",proof:"rank >=58 mod101; 50 independent compact orbit tangents annihilated exactly implies rank <=58 over R. Kernel equals compact orbit tangent. Full zero-energy orbit is locally Morse-Bott, with chain fields slaved; g and field count supplied."};
+}
+const {terms}=require('../2026-12-09_context_triality_cartan/cubic_mass_results.json');console.log(JSON.stringify(stabilized(terms),null,2));

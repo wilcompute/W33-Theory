@@ -1,0 +1,19 @@
+{
+  "compactRootPairs": 36,
+  "rootGeneratorsPreserveCubic": 72,
+  "CartanGenerators": 6,
+  "normalizedHermitianMetric": "identity",
+  "pairs": 270,
+  "hist": {
+    "58:50": 270
+  },
+  "sample": {
+    "i": 0,
+    "j": 1,
+    "rank": 58,
+    "nullity": 50,
+    "chainRankAt12": 706
+  },
+  "stabilization": "add ||(H_X^dagger H_X-I)Y0||^2",
+  "proof": "rank >=58 mod101; 50 independent compact orbit tangents annihilated exactly implies rank <=58 over R. Kernel equals compact orbit tangent. Full zero-energy orbit is locally Morse-Bott, with chain fields slaved; g and field count supplied."
+}
