@@ -1,0 +1,86 @@
+{
+  "neutral": 32,
+  "charged": 1424,
+  "total": 1456,
+  "edgeCount": 12,
+  "nonzero": 536,
+  "normResidual": 1.7763568394002505e-15,
+  "globalGramResidual": 1.4210854715202004e-14,
+  "vacuumImage": [
+    {
+      "position": "0,1",
+      "linkMask": 1,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "0,3",
+      "linkMask": 2,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "0,5",
+      "linkMask": 4,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "2,3",
+      "linkMask": 8,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "1,2",
+      "linkMask": 16,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "2,7",
+      "linkMask": 32,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "4,5",
+      "linkMask": 64,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "4,7",
+      "linkMask": 128,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "1,4",
+      "linkMask": 256,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "6,7",
+      "linkMask": 512,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "5,6",
+      "linkMask": 1024,
+      "w": 0.9999999999999996
+    },
+    {
+      "position": "3,6",
+      "linkMask": 2048,
+      "w": 0.9999999999999996
+    }
+  ],
+  "pairRabi": {
+    "matrix": [
+      [
+        0,
+        3.4641016151377544
+      ],
+      [
+        3.4641016151377544,
+        2
+      ]
+    ],
+    "gap": 7.211102550927978,
+    "maxPairProbability": 0.9230769230769231
+  },
+  "scope": "supplied normalized gauge-equivariant pair creation map and adjoint, hard-core zero/two charges; exactly tested physical invariant channels; not native Wilson or derived relativistic field theory"
+}

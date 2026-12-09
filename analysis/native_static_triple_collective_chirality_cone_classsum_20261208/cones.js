@@ -1,0 +1,7 @@
+function cones(){
+const R=n=>Array.from({length:n},(_,i)=>i),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],unit=a=>a.map(x=>x/Math.sqrt(dot(a,a))),out=[];
+for(let a of [0,.25,1,2,5]){let b=(4+a)/3,c=3+a,err=0;for(let q0 of [[0,0,1],[1,2,3],[2,-1,4]]){let q=unit(q0),u=unit(cross(q,[1,0,0])),v=cross(q,u),outer=(x,y)=>x.map(z=>y.map(t=>z*t)),h1=outer(u,u).map((r,i)=>r.map((x,j)=>(x-v[i]*v[j])/Math.sqrt(2))),h2=outer(u,v).map((r,i)=>r.map((x,j)=>(x+v[i]*u[j])/Math.sqrt(2))),xs=[h1,h2].map(h=>R(3).map(i=>R(3).map(j=>cross(q,h.map(r=>r[j]))[i]))).concat([u,v,q].map(f=>outer(f,q).map(r=>r.map(x=>-x))));
+let split=x=>{let t=x.reduce((s,r,i)=>s+r[i],0)/3;return [x.map((r,i)=>r.map((z,j)=>(z+x[j][i])/2-(i===j?t:0))).flat(),x.map((r,i)=>r.map((z,j)=>(z-x[j][i])/2)).flat(),R(3).map(()=>t)]};
+let ss=xs.map(split);for(let i of R(5))for(let j of R(5)){let pot=[a,b,c].reduce((s,w,k)=>s+w*dot(ss[i][k],ss[j][k]),0)+(i===j&&i<2?1:0),kin=[1,1,1.5,1.5,1][i];err=Math.max(err,Math.abs(kin*pot-(i===j?1+a:0)))}}if(err>1e-12)throw Error("cone");out.push({a,b,c,cSquared:1+a,err})}
+return {out,classification:"R decomposes under SO(3) as 1+3+5; one invariant quadratic coefficient per inequivalent real irrep. This is only the R-only parity-even quadratic family, not all local invariant operators. Equal speeds leave a free parameter, do not couple helicities, and are imposed rather than selected."}}
+console.log(JSON.stringify(cones(),null,2));

@@ -1,0 +1,72 @@
+{
+  "count": 16751783016,
+  "samples": 6000,
+  "moments": [
+    {
+      "mean": 10.3525,
+      "se": 0.12324530630381422
+    },
+    {
+      "mean": 10.86975,
+      "se": 0.14194588673872757
+    },
+    {
+      "mean": 17.7445,
+      "se": 0.20917854232392352
+    },
+    {
+      "mean": 58.1315,
+      "se": 0.21146381672198755
+    },
+    {
+      "mean": 21.75733333333333,
+      "se": 0.03441647873127996
+    },
+    {
+      "mean": 307.1295,
+      "se": 3.9008630767753125
+    }
+  ],
+  "exactM0": 10.367924525473683,
+  "exactM1": 10.882585246351306,
+  "positiveSupportMean": 3.276029192144045,
+  "filteredVariance": 6.576066331363435,
+  "variational": [
+    {
+      "beta": 0,
+      "energy": -10.878666666666666,
+      "effectiveSampleSize": 6000
+    },
+    {
+      "beta": 0.025,
+      "energy": -11.039418311087017,
+      "effectiveSampleSize": 5895.541195494116
+    },
+    {
+      "beta": 0.05,
+      "energy": -11.158510472437547,
+      "effectiveSampleSize": 5597.763946370677
+    },
+    {
+      "beta": 0.075,
+      "energy": -11.234451395344593,
+      "effectiveSampleSize": 5143.704147902445
+    },
+    {
+      "beta": 0.1,
+      "energy": -11.266215038083619,
+      "effectiveSampleSize": 4582.836722457408
+    },
+    {
+      "beta": 0.15,
+      "energy": -11.195789578257143,
+      "effectiveSampleSize": 3350.151341976195
+    },
+    {
+      "beta": 0.2,
+      "energy": -10.950321572823166,
+      "effectiveSampleSize": 2243.372461813524
+    }
+  ],
+  "scope": "conditional exact-uniform transfer sampler (finite PRNG resolution), estimated moments, H O annihilates all zero modes; no pole identification"
+}
