@@ -1,0 +1,347 @@
+{
+  "volume": {
+    "rows": [
+      {
+        "n": 0,
+        "g": -0.25,
+        "x": 0.4,
+        "y": 0.7,
+        "t": 0.3,
+        "s": 0.6,
+        "value": 0.24689681075088776,
+        "target": 0.24689681075061953,
+        "compositionError": 2.682298827494378e-13,
+        "radialMass": 1.0000000000005063,
+        "scaledError": 0
+      },
+      {
+        "n": 0,
+        "g": -0.25,
+        "x": 1,
+        "y": 2,
+        "t": 0.5,
+        "s": 1,
+        "value": 0.22827524740721053,
+        "target": 0.2282752474071919,
+        "compositionError": 1.8623991238087e-14,
+        "radialMass": 1.0000000000000688,
+        "scaledError": 0
+      },
+      {
+        "n": 0,
+        "g": -0.25,
+        "x": 2,
+        "y": 0.8,
+        "t": 0.7,
+        "s": 0.4,
+        "value": 0.227660382907499,
+        "target": 0.22766038290747975,
+        "compositionError": 1.9234613901630837e-14,
+        "radialMass": 0.9999999999999819,
+        "scaledError": 0
+      },
+      {
+        "n": 0,
+        "g": -0.25,
+        "x": 0.1,
+        "y": 1.2,
+        "t": 1,
+        "s": 0.8,
+        "value": 0.07869491453867634,
+        "target": 0.07869491453866219,
+        "compositionError": 1.4155343563970746e-14,
+        "radialMass": 1.0000000000000548,
+        "scaledError": 0
+      },
+      {
+        "n": 1,
+        "g": 0.75,
+        "x": 0.4,
+        "y": 0.7,
+        "t": 0.3,
+        "s": 0.6,
+        "value": 0.019145235150156596,
+        "target": 0.019145235150181357,
+        "compositionError": 2.4761442896092944e-14,
+        "radialMass": 0.9999999999994125,
+        "scaledError": 0
+      },
+      {
+        "n": 1,
+        "g": 0.75,
+        "x": 1,
+        "y": 2,
+        "t": 0.5,
+        "s": 1,
+        "value": 0.07215534975323534,
+        "target": 0.07215534975325476,
+        "compositionError": 1.9415025143132425e-14,
+        "radialMass": 0.999999999999846,
+        "scaledError": 0
+      },
+      {
+        "n": 1,
+        "g": 0.75,
+        "x": 2,
+        "y": 0.8,
+        "t": 0.7,
+        "s": 0.4,
+        "value": 0.07775447962411387,
+        "target": 0.07775447962414558,
+        "compositionError": 3.1710745140856034e-14,
+        "radialMass": 0.9999999999999688,
+        "scaledError": 0
+      },
+      {
+        "n": 1,
+        "g": 0.75,
+        "x": 0.1,
+        "y": 1.2,
+        "t": 1,
+        "s": 0.8,
+        "value": 0.00131139977855102,
+        "target": 0.00131139977855134,
+        "compositionError": 3.198396408832238e-16,
+        "radialMass": 0.9999999999999322,
+        "scaledError": 0
+      }
+    ],
+    "free": [
+      {
+        "sign": -1,
+        "domain": "Dirichlet",
+        "composed": 0.11795775821500243,
+        "target": 0.11795775821500229,
+        "mass": 0.5661519342336974
+      },
+      {
+        "sign": 1,
+        "domain": "Neumann",
+        "composed": 0.3801897449818888,
+        "target": 0.38018974498188834,
+        "mass": 0.9999999999999987
+      }
+    ],
+    "proof": "K_n(t,x,y)=sqrt(xy)/(2t) exp[-(x²+y²)/(4t)] I_n(xy/(2t)), Friedrichs heat kernel of -d²+ (n²-1/4)/x²; n=0,1 equivalent by unitary radial transform to Euclidean Laplacian in dimensions2,4. Exact semigroup and scaling follow radial heat equation, weighted conservation via h=x^(n+1/2), transform K*h(y)/h(x). Both have same classical p² and positive composition but inequivalent quantum ordering. n=0 chooses log-free Friedrichs extension, n=1 essentially self-adjoint. Free Dirichlet and Neumann both positive composition, only Neumann conserves mass w.r.t. Lebesgue dx. No physical volume measure, dimension or Lambda selected. Positive kinetic Euclidean comparator, not heat kernel of negative gravitational kinetic operator."
+  },
+  "walks": {
+    "rows": [
+      {
+        "theta": 0,
+        "speed": 1,
+        "exactCausalRadiusPerStep": 1,
+        "piGap": 0,
+        "zeroAt0": true,
+        "unitarityResidual": 2.220446049250313e-16,
+        "dispersionResidual": 0,
+        "cubic": 0,
+        "observedCubic": 0
+      },
+      {
+        "theta": 0.2,
+        "speed": 0.9800665778412416,
+        "exactCausalRadiusPerStep": 1,
+        "piGap": 0.4,
+        "zeroAt0": true,
+        "unitarityResidual": 3.3306690738754696e-16,
+        "dispersionResidual": 1.1102230246251565e-16,
+        "cubic": -0.00161178086387045,
+        "observedCubic": -0.0016117810211491168
+      },
+      {
+        "theta": 0.5,
+        "speed": 0.8775825618903728,
+        "exactCausalRadiusPerStep": 1,
+        "piGap": 1,
+        "zeroAt0": true,
+        "unitarityResidual": 6.661338147750939e-16,
+        "dispersionResidual": 2.220446049250313e-16,
+        "cubic": -0.008404639168986145,
+        "observedCubic": -0.008404639939736669
+      },
+      {
+        "theta": 0.8,
+        "speed": 0.6967067093471654,
+        "exactCausalRadiusPerStep": 1,
+        "piGap": 1.6,
+        "zeroAt0": true,
+        "unitarityResidual": 4.440892098500626e-16,
+        "dispersionResidual": 2.220446049250313e-16,
+        "cubic": -0.014938546092587615,
+        "observedCubic": -0.014938546710405174
+      },
+      {
+        "theta": 1.1,
+        "speed": 0.4535961214255773,
+        "exactCausalRadiusPerStep": 1,
+        "piGap": 2.2,
+        "zeroAt0": true,
+        "unitarityResidual": 6.661338147750939e-16,
+        "dispersionResidual": 1.1102230246251565e-16,
+        "cubic": -0.015011207201400438,
+        "observedCubic": -0.015011207392130048
+      }
+    ],
+    "mass": [
+      {
+        "theta": 0.2,
+        "a": 0.1,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.7963786668044568,
+        "target": 0.7941410098532292,
+        "error": 0.0022376569512275735
+      },
+      {
+        "theta": 0.2,
+        "a": 0.05,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.7953009593635877,
+        "target": 0.7941410098532292,
+        "error": 0.0011599495103584712
+      },
+      {
+        "theta": 0.2,
+        "a": 0.025,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.7947313242691056,
+        "target": 0.7941410098532292,
+        "error": 0.0005903144158764251
+      },
+      {
+        "theta": 0.2,
+        "a": 0.0125,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.7944387598120407,
+        "target": 0.7941410098532292,
+        "error": 0.00029774995881148847
+      },
+      {
+        "theta": 0.8,
+        "a": 0.1,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.6383298951934039,
+        "target": 0.6307504395846143,
+        "error": 0.007579455608789587
+      },
+      {
+        "theta": 0.8,
+        "a": 0.05,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.6345863296179882,
+        "target": 0.6307504395846143,
+        "error": 0.003835890033373923
+      },
+      {
+        "theta": 0.8,
+        "a": 0.025,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.6326800288859314,
+        "target": 0.6307504395846143,
+        "error": 0.0019295893013171472
+      },
+      {
+        "theta": 0.8,
+        "a": 0.0125,
+        "p": 0.7,
+        "m": 0.4,
+        "E": 0.631718158300813,
+        "target": 0.6307504395846143,
+        "error": 0.0009677187161987177
+      }
+    ],
+    "permutations": [
+      {
+        "n": 3,
+        "P": [
+          2,
+          5,
+          4,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "n": 5,
+        "P": [
+          2,
+          9,
+          4,
+          1,
+          6,
+          3,
+          8,
+          5,
+          0,
+          7
+        ]
+      },
+      {
+        "n": 8,
+        "P": [
+          2,
+          15,
+          4,
+          1,
+          6,
+          3,
+          8,
+          5,
+          10,
+          7,
+          12,
+          9,
+          14,
+          11,
+          0,
+          13
+        ]
+      },
+      {
+        "n": 16,
+        "P": [
+          2,
+          31,
+          4,
+          1,
+          6,
+          3,
+          8,
+          5,
+          10,
+          7,
+          12,
+          9,
+          14,
+          11,
+          16,
+          13,
+          18,
+          15,
+          20,
+          17,
+          22,
+          19,
+          24,
+          21,
+          26,
+          23,
+          28,
+          25,
+          30,
+          27,
+          0,
+          29
+        ]
+      }
+    ],
+    "proof": "U(k)=S+ R(-theta) S- R(theta), opposite partial shifts. cos omega=sin²theta+cos²theta cos k. For 0<theta<pi/2 unique zero-quasienergy node k0, gap from pi=2theta, slope cos theta, microscopic support radius1. At theta0 extra pi cone, not a zero-energy cone. theta2=-theta+a m, k=a p gives E²=m²+cos²theta p² in a->0 with dt=a. Different theta species same microscopic causal bound but different IR speeds. Two-layer swaps onsite A_i<->B_i then B_i<->A_(i+1) implement opposite shifts, balance winding. No proof 3+1D chiral spectrum, universal speed, interacting Lorentz symmetry or dimension selection."
+  }
+}
