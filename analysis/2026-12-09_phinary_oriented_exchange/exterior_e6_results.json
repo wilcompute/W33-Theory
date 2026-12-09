@@ -1,0 +1,119 @@
+{
+  "generators": 78,
+  "exactCubicInvarianceChecks": 78,
+  "cartanDimension": 6,
+  "roots": 72,
+  "rootReflectionChecks": 5184,
+  "simple": [
+    [
+      0,
+      2,
+      -2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      -2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      -2,
+      0
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      3
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -3
+    ]
+  ],
+  "cartan": [
+    [
+      2,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      2,
+      -1,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      2,
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      2,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      0,
+      2
+    ]
+  ],
+  "degrees": [
+    1,
+    3,
+    2,
+    2,
+    1,
+    1
+  ],
+  "cartanDeterminant": 3,
+  "traceGramRankMod1009": 78,
+  "nonzeroGeneratorEntries": 549,
+  "scope": "Explicit 45+1+16+16 basis of exact infinitesimal cubic stabilizer. Nondegenerate trace pairing and centerless root decomposition imply semisimple complex Lie algebra of E6 type. Not a derivation of physical gauge dynamics."
+}
