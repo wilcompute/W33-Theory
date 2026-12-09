@@ -1,0 +1,543 @@
+{
+  "geometry": {
+    "rows": [
+      {
+        "d": 1,
+        "n": 8,
+        "vertices": 8,
+        "oppositeResistance": 1.9999999999999998,
+        "averageResistance": 1.3125,
+        "nearestResistance": 0.875,
+        "diagonalResistance": 0.875,
+        "graphDistance": 4
+      },
+      {
+        "d": 1,
+        "n": 16,
+        "vertices": 16,
+        "oppositeResistance": 3.9999999999999947,
+        "averageResistance": 2.656249999999997,
+        "nearestResistance": 0.9375,
+        "diagonalResistance": 0.9375,
+        "graphDistance": 8
+      },
+      {
+        "d": 1,
+        "n": 32,
+        "vertices": 32,
+        "oppositeResistance": 7.999999999999973,
+        "averageResistance": 5.328124999999985,
+        "nearestResistance": 0.96875,
+        "diagonalResistance": 0.96875,
+        "graphDistance": 16
+      },
+      {
+        "d": 1,
+        "n": 64,
+        "vertices": 64,
+        "oppositeResistance": 16.000000000000114,
+        "averageResistance": 10.664062500000046,
+        "nearestResistance": 0.984375,
+        "diagonalResistance": 0.984375,
+        "graphDistance": 32
+      },
+      {
+        "d": 2,
+        "n": 8,
+        "vertices": 64,
+        "oppositeResistance": 0.8119747899159664,
+        "averageResistance": 0.7585893732492999,
+        "nearestResistance": 0.4921875,
+        "diagonalResistance": 0.6214110644257703,
+        "graphDistance": 4
+      },
+      {
+        "d": 2,
+        "n": 16,
+        "vertices": 256,
+        "oppositeResistance": 1.0346869399976197,
+        "averageResistance": 0.979848989192297,
+        "nearestResistance": 0.49804687499999994,
+        "diagonalResistance": 0.6327371445120206,
+        "graphDistance": 8
+      },
+      {
+        "d": 2,
+        "n": 32,
+        "vertices": 1024,
+        "oppositeResistance": 1.2557367723894572,
+        "averageResistance": 1.200652387357888,
+        "nearestResistance": 0.4995117187499997,
+        "diagonalResistance": 0.6356446548767746,
+        "graphDistance": 16
+      },
+      {
+        "d": 2,
+        "n": 64,
+        "vertices": 4096,
+        "oppositeResistance": 1.476471197376986,
+        "averageResistance": 1.4213306037730231,
+        "nearestResistance": 0.4998779296874995,
+        "diagonalResistance": 0.6363757215804766,
+        "graphDistance": 32
+      },
+      {
+        "d": 3,
+        "n": 8,
+        "vertices": 512,
+        "oppositeResistance": 0.4496837041268127,
+        "averageResistance": 0.44921125078055457,
+        "nearestResistance": 0.3326822916666671,
+        "diagonalResistance": 0.4165104751578043,
+        "graphDistance": 4
+      },
+      {
+        "d": 3,
+        "n": 16,
+        "vertices": 4096,
+        "oppositeResistance": 0.4780692824431518,
+        "averageResistance": 0.47726063721003326,
+        "nearestResistance": 0.33325195312499956,
+        "diagonalResistance": 0.4180655686603269,
+        "graphDistance": 8
+      },
+      {
+        "d": 3,
+        "n": 32,
+        "vertices": 32768,
+        "oppositeResistance": 0.4918128094411454,
+        "averageResistance": 0.4913531023730117,
+        "nearestResistance": 0.33332316080729263,
+        "diagonalResistance": 0.41827492719219567,
+        "graphDistance": 16
+      },
+      {
+        "d": 3,
+        "n": 64,
+        "vertices": 262144,
+        "oppositeResistance": 0.49864297545275305,
+        "averageResistance": 0.4984065677874927,
+        "nearestResistance": 0.3333320617675802,
+        "diagonalResistance": 0.4183015003800318,
+        "graphDistance": 32
+      },
+      {
+        "d": 4,
+        "n": 8,
+        "vertices": 4096,
+        "oppositeResistance": 0.3043012509472509,
+        "averageResistance": 0.305555413671967,
+        "nearestResistance": 0.24993896484375053,
+        "diagonalResistance": 0.298483898372366,
+        "graphDistance": 4
+      },
+      {
+        "d": 4,
+        "n": 16,
+        "vertices": 65536,
+        "oppositeResistance": 0.30857323354468674,
+        "averageResistance": 0.3087738797183704,
+        "nearestResistance": 0.2499961853027562,
+        "diagonalResistance": 0.29867024753914023,
+        "graphDistance": 8
+      },
+      {
+        "d": 4,
+        "n": 32,
+        "vertices": 1048576,
+        "oppositeResistance": 0.3095477011375591,
+        "averageResistance": 0.30959271506689967,
+        "nearestResistance": 0.24999976158149334,
+        "diagonalResistance": 0.2986839779394438,
+        "graphDistance": 16
+      }
+    ],
+    "heat": [
+      {
+        "n": 64,
+        "t": 1,
+        "dimensionPerAxis": 1.1513305028382468,
+        "dimension3": 3.4539915085147403
+      },
+      {
+        "n": 64,
+        "t": 4,
+        "dimensionPerAxis": 1.0250718318411114,
+        "dimension3": 3.0752154955233344
+      },
+      {
+        "n": 64,
+        "t": 16,
+        "dimensionPerAxis": 1.0057729073753452,
+        "dimension3": 3.017318722126036
+      },
+      {
+        "n": 64,
+        "t": 64,
+        "dimensionPerAxis": 0.9994324813895225,
+        "dimension3": 2.9982974441685672
+      },
+      {
+        "n": 64,
+        "t": 256,
+        "dimensionPerAxis": 0.41177837777927084,
+        "dimension3": 1.2353351333378124
+      },
+      {
+        "n": 256,
+        "t": 1,
+        "dimensionPerAxis": 1.1513305028382463,
+        "dimension3": 3.453991508514739
+      },
+      {
+        "n": 256,
+        "t": 4,
+        "dimensionPerAxis": 1.0250718318411123,
+        "dimension3": 3.075215495523337
+      },
+      {
+        "n": 256,
+        "t": 16,
+        "dimensionPerAxis": 1.0057729073758488,
+        "dimension3": 3.0173187221275466
+      },
+      {
+        "n": 256,
+        "t": 64,
+        "dimensionPerAxis": 1.0014172164614719,
+        "dimension3": 3.0042516493844156
+      },
+      {
+        "n": 256,
+        "t": 256,
+        "dimensionPerAxis": 1.000352737645472,
+        "dimension3": 3.0010582129364156
+      },
+      {
+        "n": 1024,
+        "t": 1,
+        "dimensionPerAxis": 1.1513305028382443,
+        "dimension3": 3.453991508514733
+      },
+      {
+        "n": 1024,
+        "t": 4,
+        "dimensionPerAxis": 1.0250718318411178,
+        "dimension3": 3.0752154955233535
+      },
+      {
+        "n": 1024,
+        "t": 16,
+        "dimensionPerAxis": 1.0057729073758477,
+        "dimension3": 3.017318722127543
+      },
+      {
+        "n": 1024,
+        "t": 64,
+        "dimensionPerAxis": 1.001417216461483,
+        "dimension3": 3.004251649384449
+      },
+      {
+        "n": 1024,
+        "t": 256,
+        "dimensionPerAxis": 1.0003527376456078,
+        "dimension3": 3.0010582129368233
+      }
+    ],
+    "fit": [
+      {
+        "d": 1,
+        "incrementPerDoubling": [
+          1.999999999999995,
+          3.9999999999999787,
+          8.00000000000014
+        ],
+        "lastRatio": 2.000000000000021
+      },
+      {
+        "d": 2,
+        "incrementPerDoubling": [
+          0.22271215008165335,
+          0.2210498323918375,
+          0.2207344249875287
+        ],
+        "lastRatio": 1.175780808399445
+      },
+      {
+        "d": 3,
+        "incrementPerDoubling": [
+          0.02838557831633909,
+          0.013743526997993638,
+          0.00683016601160763
+        ],
+        "lastRatio": 1.013887735090448
+      }
+    ],
+    "scope": "unit weight independent pair probes, periodic hypercubic graph, all sums floating. Effective resistance is variance bound, not physical distance; resistance bounded in d>=3 at large separation. Heat spectral dimension uses diffusive generator, not causal propagation."
+  },
+  "extra": {
+    "rows": [
+      {
+        "n": 4,
+        "e": 0,
+        "weights": [
+          1,
+          0
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 4,
+        "stable": true
+      },
+      {
+        "n": 4,
+        "e": 0.1,
+        "weights": [
+          0.6,
+          0.1
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 2.4,
+        "stable": true
+      },
+      {
+        "n": 4,
+        "e": 0.25,
+        "weights": [
+          0,
+          0.25
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 2,
+        "highestMomentumValue": 0,
+        "stable": true
+      },
+      {
+        "n": 4,
+        "e": 0.5,
+        "weights": [
+          -1,
+          0.5
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": -4,
+        "zeroModes": 3,
+        "highestMomentumValue": -4,
+        "stable": false
+      },
+      {
+        "n": 8,
+        "e": 0,
+        "weights": [
+          1,
+          0
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 4,
+        "stable": true
+      },
+      {
+        "n": 8,
+        "e": 0.1,
+        "weights": [
+          0.6,
+          0.1
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 2.4,
+        "stable": true
+      },
+      {
+        "n": 8,
+        "e": 0.25,
+        "weights": [
+          0,
+          0.25
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 2,
+        "highestMomentumValue": 0,
+        "stable": true
+      },
+      {
+        "n": 8,
+        "e": 0.5,
+        "weights": [
+          -1,
+          0.5
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": -4,
+        "zeroModes": 3,
+        "highestMomentumValue": -4,
+        "stable": false
+      },
+      {
+        "n": 16,
+        "e": 0,
+        "weights": [
+          1,
+          0
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 4,
+        "stable": true
+      },
+      {
+        "n": 16,
+        "e": 0.1,
+        "weights": [
+          0.6,
+          0.1
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 2.4,
+        "stable": true
+      },
+      {
+        "n": 16,
+        "e": 0.25,
+        "weights": [
+          0,
+          0.25
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 2,
+        "highestMomentumValue": 0,
+        "stable": true
+      },
+      {
+        "n": 16,
+        "e": 0.5,
+        "weights": [
+          -1,
+          0.5
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": -4,
+        "zeroModes": 3,
+        "highestMomentumValue": -4,
+        "stable": false
+      },
+      {
+        "n": 32,
+        "e": 0,
+        "weights": [
+          1,
+          0
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 4,
+        "stable": true
+      },
+      {
+        "n": 32,
+        "e": 0.1,
+        "weights": [
+          0.6,
+          0.1
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 2.4,
+        "stable": true
+      },
+      {
+        "n": 32,
+        "e": 0.25,
+        "weights": [
+          0,
+          0.25
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 2,
+        "highestMomentumValue": 0,
+        "stable": true
+      },
+      {
+        "n": 32,
+        "e": 0.5,
+        "weights": [
+          -1,
+          0.5
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": -4,
+        "zeroModes": 3,
+        "highestMomentumValue": -4,
+        "stable": false
+      },
+      {
+        "n": 64,
+        "e": 0,
+        "weights": [
+          1,
+          0
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 4,
+        "stable": true
+      },
+      {
+        "n": 64,
+        "e": 0.1,
+        "weights": [
+          0.6,
+          0.1
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 1,
+        "highestMomentumValue": 2.4,
+        "stable": true
+      },
+      {
+        "n": 64,
+        "e": 0.25,
+        "weights": [
+          0,
+          0.25
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": 0,
+        "zeroModes": 2,
+        "highestMomentumValue": 0,
+        "stable": true
+      },
+      {
+        "n": 64,
+        "e": 0.5,
+        "weights": [
+          -1,
+          0.5
+        ],
+        "infraredCoefficient": 1,
+        "minEigenvalue": -4,
+        "zeroModes": 3,
+        "highestMomentumValue": -4,
+        "stable": false
+      }
+    ],
+    "scope": "translation invariant stencil L=(1-4e)L1+e L2; same leading k² coefficient for all e, positive graph weights only 0<=e<=1/4. At endpoint e=1/4 lattice splits even/odd, extra gapless mode; e>1/4 unstable. Matching infrared metric doesn't select microscopic stencil or eliminate doubling."
+  }
+}
