@@ -1,0 +1,257 @@
+{
+  "causal": {
+    "SL2CChecks": 9604,
+    "maxDetResidual": 0,
+    "cone": "positive Hermitian 2x2 iff t>=0 and determinant>=0",
+    "wedgeGram": [
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "reality": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "UrbantkeDensity": [
+      [
+        [
+          0,
+          -12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    ],
+    "scope": "complex two-level local algebra and determinant causal interpretation supplied; spin factors in other dimensions are alternatives; no spacetime dynamics, universality of cone, or 3+1D selection derived"
+  },
+  "topology": {
+    "tree": {
+      "vertices": 5,
+      "edges": 4,
+      "cutRank": 4,
+      "cycleRank": 0,
+      "cycleWeights": {
+        "0": 1
+      },
+      "largest": 625,
+      "operatorDimension": 2825761,
+      "quantumPerLink": 2.321928094887362,
+      "EAperLink": 5.357552004618084
+    },
+    "cycle5": {
+      "vertices": 5,
+      "edges": 5,
+      "cutRank": 4,
+      "cycleRank": 1,
+      "cycleWeights": {
+        "0": 1,
+        "5": 1
+      },
+      "largest": 4149,
+      "operatorDimension": 218256201,
+      "quantumPerLink": 2.4037095883743302,
+      "EAperLink": 5.540289480551649
+    },
+    "triangleTail": {
+      "vertices": 5,
+      "edges": 5,
+      "cutRank": 4,
+      "cycleRank": 1,
+      "cycleWeights": {
+        "0": 1,
+        "3": 1
+      },
+      "largest": 4725,
+      "operatorDimension": 223440201,
+      "quantumPerLink": 2.4412197227991594,
+      "EAperLink": 5.5470627071269005
+    },
+    "figureEight": {
+      "vertices": 5,
+      "edges": 6,
+      "cutRank": 4,
+      "cycleRank": 2,
+      "cycleWeights": {
+        "0": 1,
+        "3": 2,
+        "6": 1
+      },
+      "largest": 35721,
+      "operatorDimension": 17667992241,
+      "quantumPerLink": 2.5207474747403578,
+      "EAperLink": 5.673403175466112
+    },
+    "theta": {
+      "vertices": 5,
+      "edges": 6,
+      "cutRank": 4,
+      "cycleRank": 2,
+      "cycleWeights": {
+        "0": 1,
+        "4": 3
+      },
+      "largest": 34825,
+      "operatorDimension": 17660184241,
+      "quantumPerLink": 2.5146392887293296,
+      "EAperLink": 5.673296890491112
+    },
+    "K4": {
+      "vertices": 4,
+      "edges": 6,
+      "cutRank": 3,
+      "cycleRank": 3,
+      "cycleWeights": {
+        "0": 1,
+        "3": 4,
+        "4": 3
+      },
+      "largest": 66825,
+      "operatorDimension": 35303960241,
+      "quantumPerLink": 2.671350052002967,
+      "EAperLink": 5.839851829425167
+    }
+  }
+}

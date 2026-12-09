@@ -1,0 +1,21 @@
+function causal(){
+const ck=(x,m)=>{if(!x)throw Error(m)},add=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],conj=a=>[a[0],-a[1]],scale=(a,s)=>a.map(x=>x*s),mm=(A,B)=>A.map(r=>B[0].map((_,i)=>r.reduce((s,x,j)=>add(s,mul(x,B[j][i])),[0,0]))),dag=A=>A[0].map((_,i)=>A.map(r=>conj(r[i]))),det=A=>add(mul(A[0][0],A[1][1]),scale(mul(A[0][1],A[1][0]),-1)),H=([t,x,y,z])=>[[[t+z,0],[x,-y]],[[x,y],[t-z,0]]],coord=A=>[(A[0][0][0]+A[1][1][0])/2,A[0][1][0],-A[0][1][1],(A[0][0][0]-A[1][1][0])/2],metric=([t,x,y,z])=>t*t-x*x-y*y-z*z;
+const G=[[[[1,0],[1,1]],[[0,0],[1,0]]],[[[2,0],[0,0]],[[0,0],[.5,0]]],[[[0,0],[1,0]],[[-1,0],[0,0]]],[[[1,0],[0,0]],[[1,-1],[1,0]]]];
+let max=0,checks=0;for(let A of G){ck(det(A).join()==="1,0","SL2C");for(let t=-3;t<=3;t++)for(let x=-3;x<=3;x++)for(let y=-3;y<=3;y++)for(let z=-3;z<=3;z++){let v=[t,x,y,z],w=coord(mm(mm(A,H(v)),dag(A)));max=Math.max(max,Math.abs(metric(w)-metric(v)));ck(Math.abs(metric(v)-det(H(v))[0])<1e-12,"det");if(t>=0&&metric(v)>=0)ck(w[0]>=0&&metric(w)>=-1e-12,"future");checks++;}}
+const pairs=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)pairs.push([i,j]);const eps=a=>new Set(a).size!==4?0:(a.reduce((s,x,i)=>s+a.slice(i+1).filter(y=>y<x).length,0)%2?-1:1),J=pairs.map(a=>pairs.map(b=>eps([...a,...b]))),B=[[[0,1],[0,0],[0,0],[0,0],[0,0],[1,0]],[[0,0],[0,1],[0,0],[0,0],[-1,0],[0,0]],[[0,0],[0,0],[0,1],[1,0],[0,0],[0,0]]],wedge=(a,b)=>a.reduce((s,x,i)=>b.reduce((s,y,j)=>add(s,scale(mul(x,y),J[i][j])),s),[0,0]);
+let Q=B.map(a=>B.map(b=>wedge(a,b))),reality=B.map(a=>B.map(b=>wedge(a,b.map(conj))));ck(Q.every((r,i)=>r.every((x,j)=>x[0]===0&&x[1]===2*Number(i===j)))&&reality.flat().every(x=>x.every(y=>!y)),"Lorentz simplicity");
+// Urbantke density directly from antisymmetric components; conventional normalization g~=1/12 eps_ijk eps^abcd B_i(mu,a) B_j(b,c) B_k(d,nu).
+const full=B.map(r=>Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===j?[0,0]:scale(r[pairs.findIndex(([a,b])=>a===Math.min(i,j)&&b===Math.max(i,j))],i<j?1:-1))));
+function urb(B){let out=[];for(let mu=0;mu<4;mu++){let row=[];for(let nu=0;nu<4;nu++){let s=[0,0];for(let i=0;i<3;i++)for(let j=0;j<3;j++)for(let k=0;k<3;k++){let e=eps([i,j,k,3]);if(!e)continue;for(let a=0;a<4;a++)for(let b=0;b<4;b++)for(let c=0;c<4;c++)for(let d=0;d<4;d++){let f=eps([a,b,c,d]);if(f)s=add(s,scale(mul(mul(B[i][mu][a],B[j][b][c]),B[k][d][nu]),e*f));}}row.push(s);}out.push(row);}return out;}
+let U=urb(full),u=U[0][0];ck(U.every((r,i)=>r.every((x,j)=>x.every((v,k)=>v===(i===j?(i===0?u[k]:-u[k]):0))))&&u.some(Boolean),"Urbantke");
+return {SL2CChecks:checks,maxDetResidual:max,cone:"positive Hermitian 2x2 iff t>=0 and determinant>=0",wedgeGram:Q,reality,UrbantkeDensity:U,scope:"complex two-level local algebra and determinant causal interpretation supplied; spin factors in other dimensions are alternatives; no spacetime dynamics, universality of cone, or 3+1D selection derived"};
+}
+function topology(){
+const ck=(x,m)=>{if(!x)throw Error(m)},pop=x=>{let n=0;for(;x;x&=x-1)n++;return n};
+function calc(n,E){let m=E.length,cut=new Set();for(let s=0;s<2**n;s++)cut.add(E.reduce((z,[a,b],i)=>z|(((s>>a^s>>b)&1)<<i),0));let H=[...cut],cyc=[];for(let s=0;s<2**m;s++)if(H.every(g=>!(pop(s&g)%2)))cyc.push(s);
+let d=cyc.reduce((z,s)=>z+5**(m-pop(s))*4**pop(s),0),d2=H.reduce((z,s)=>z+9**(m-pop(s)),0)/H.length;ck(d===d2,"dual");let A=H.reduce((z,s)=>z+81**(m-pop(s)),0)/H.length,A2=cyc.reduce((z,s)=>z+41**(m-pop(s))*40**pop(s),0);ck(A===A2,"algebra dual");let w={};for(let s of cyc)w[pop(s)]=(w[pop(s)]||0)+1;
+return {vertices:n,edges:m,cutRank:Math.log2(H.length),cycleRank:Math.log2(cyc.length),cycleWeights:w,largest:d,operatorDimension:A,quantumPerLink:Math.log2(d)/m,EAperLink:Math.log2(A)/m};}
+let data={tree:calc(5,[[0,1],[1,2],[2,3],[3,4]]),cycle5:calc(5,[[0,1],[1,2],[2,3],[3,4],[4,0]]),triangleTail:calc(5,[[0,1],[1,2],[2,0],[2,3],[3,4]]),figureEight:calc(5,[[0,1],[1,2],[2,0],[0,3],[3,4],[4,0]]),theta:calc(5,[[0,2],[2,1],[0,3],[3,1],[0,4],[4,1]]),K4:calc(4,[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]])};ck(data.cycle5.cycleRank===data.triangleTail.cycleRank&&data.cycle5.largest!==data.triangleTail.largest,"topology not Betti only");
+return data;
+}
+console.log(JSON.stringify({causal:causal(),topology:topology()},null,2));
