@@ -1,0 +1,28 @@
+{
+ "points": 40,
+ "lines": 40,
+ "anticlique_triple_common_neighbours": {
+  "0": 1080,
+  "2": 2160
+ },
+ "is_Q43_not_W33": true,
+ "lines_missing_p": 36,
+ "sum_zero": 36,
+ "directions": {
+  "(1, 1, 1)": 9,
+  "(1, 2, 2)": 9,
+  "(1, 2, 1)": 9,
+  "(1, 1, 2)": 9
+ },
+ "each_direction_full_parallel_class": true,
+ "each_collinear_point_has_one_direction": true,
+ "lines_through_p": 4,
+ "line_through_p_to_direction_bijective": true,
+ "directions_form_nondegenerate_conic": true,
+ "plane_at_infinity_incidence_spectrum": {
+  "-4.0": 1,
+  "-1.732051": 12,
+  "1.732051": 12,
+  "4.0": 1
+ }
+}

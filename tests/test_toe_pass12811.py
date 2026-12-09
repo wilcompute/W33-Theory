@@ -12,3 +12,9 @@ def test_orbifold_dictionary():
     d = load("explore_pass12811_orbifold.json")
     assert (d["perp"], d["affine"], d["lines_not_through_p"], d["directions_used"]) == (13, 27, 36, 12)
     assert d["lines_per_direction"] == [3] and d["agree_all_2925"] and d["AGL13_is_S3"]
+
+def test_e6_geometry_is_q43_with_conic_parallel_classes():
+    d = load("explore_pass12812_q43.json")
+    assert d["is_Q43_not_W33"] and d["sum_zero"] == 36 and d["each_direction_full_parallel_class"]
+    assert d["line_through_p_to_direction_bijective"] and d["directions_form_nondegenerate_conic"]
+    assert d["plane_at_infinity_incidence_spectrum"] == {"-4.0": 1, "-1.732051": 12, "1.732051": 12, "4.0": 1}

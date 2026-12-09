@@ -59,3 +59,15 @@ rank-two subspaces give residual histograms from 0 to 42 roots.  Exactly
 20,160 pairs fix no residual roots and 725 leave 24 roots.  These counts
 remain root-phase evidence only; massless spectra and chiral indices are
 not inferred.
+
+## Correction absorbed (Pass 12812-Q43, after parallel commit 5fa0024c8)
+
+The E6 trinification graph is **Q(4,3)**, the point–line dual of W(3,3). Both are SRG(40,12,2,4), but their non-collinear triples have different common-neighbour counts: 0/2 for Q(4,3), 1/4 for W(3,3). Trinifications are therefore W(3,3) *lines*. Verified directly on E6 roots (`explore_pass12812_q43.py`):
+
+- The 27 trinifications opposite the vacuum p form AG(3,3) in su(2)³ coordinates.
+- The 36 lines missing p are the **full parallel classes** of the 4 directions (1,±1,±1). These are the null points of the conic x²+y²+z² = 0, and each line through p is one of these directions.
+- The colour plane is p^⊥/p ≅ PG(2,3), the plane at infinity of AG(3,3). Its incidence spectrum is unchanged (±4, ±√3).
+
+This version fits the orbifold reading *better* than W(3,3) did, where only 3 of the 9 lines per direction occur. A two-Wilson-line configuration (kernel direction d) partitions the 27 fixed points into 9 triples, and these are exactly the lines meeting a line through the vacuum. The paper has been corrected accordingly.
+
+Spin-1/2 GFMC at L = 14 is still photon-like: g² = 4.5 ± 0.4 at the smallest q, about 3.6 at intermediate q; the law gives 4.0.
