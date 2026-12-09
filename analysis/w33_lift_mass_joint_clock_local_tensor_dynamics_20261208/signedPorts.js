@@ -1,0 +1,7 @@
+function signedPorts(signings){
+const R=n=>Array.from({length:n},(_,i)=>i),mod=x=>(x%3+3)%3,assert=(x,m)=>{if(!x)throw Error(m||"assert")},dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),pts=[...new Set(R(81).slice(1).map(i=>{let v=R(4).map(j=>Math.floor(i/3**j)%3),a=v.find(x=>x);return v.map(x=>mod(x*a)).join("")}))].map(s=>s.split("").map(Number));
+let edges=[];for(let i of R(40))for(let j=i+1;j<40;j++){let a=pts[i],b=pts[j];if(!mod(a[0]*b[2]+a[1]*b[3]-a[2]*b[0]-a[3]*b[1]))edges.push([i,j])}
+let N=40,out=[];for(let k=0;k<=signings.length;k++){let app=x=>{let y=new Float64Array(N);for(let [i,[a,b]] of edges.entries()){let s=i===0?-1:1;y[a]+=x[a]-s*x[b];y[b]+=x[b]-s*x[a]}return y},v=new Float64Array(N).fill(1/Math.sqrt(N));for(let i=0;i<350;i++){let w=app(v);v=v.map((x,j)=>x-w[j]/24);let n=Math.sqrt(dot(v,v));v=v.map(x=>x/n)}let w=app(v),m=dot(w,v),res=Math.sqrt(dot(w.map((x,i)=>x-m*v[i]),w.map((x,i)=>x-m*v[i]))),gamma=k===0?8:3;assert(m>0&&m<=4/N+1e-12&&res<1e-10);let ports=[1,2,4,8].map(n=>({n,t:dot(v.slice(0,n),v.slice(0,n)),bound:(Math.sqrt(n/N)+Math.sqrt(4/(N*gamma)))**2}));for(let p of ports)assert(p.t<=p.bound+1e-12);out.push({N,m,Nm:N*m,res,gapLower:gamma-4/N,ports,allPorts:dot(v,v)});if(k<signings.length){let s=signings[k];edges=edges.flatMap(([a,b],i)=>[[2*a,2*b+s[i]],[2*a+1,2*b+1-s[i]]]);N*=2}}
+return out}
+const signings=require('./lifts_results.json').out.map(x=>x.signs);
+console.log(JSON.stringify(signedPorts(signings),null,2));

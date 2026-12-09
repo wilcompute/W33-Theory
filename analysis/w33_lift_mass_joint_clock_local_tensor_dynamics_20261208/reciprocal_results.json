@@ -1,0 +1,54 @@
+{
+  "out": [
+    {
+      "p": 3,
+      "L": 5,
+      "V": 125,
+      "steps": 12,
+      "tensorMomentumChanges": 6039,
+      "matterMomentumChanges": 2998,
+      "constraintViolations": 0,
+      "scope": "local symplectic interaction and matter drift; tensor coordinate held fixed in this test; reciprocal momentum response, not physical stress-energy"
+    },
+    {
+      "p": 5,
+      "L": 5,
+      "V": 125,
+      "steps": 12,
+      "tensorMomentumChanges": 7292,
+      "matterMomentumChanges": 3618,
+      "constraintViolations": 0,
+      "scope": "local symplectic interaction and matter drift; tensor coordinate held fixed in this test; reciprocal momentum response, not physical stress-energy"
+    },
+    {
+      "p": 7,
+      "L": 5,
+      "V": 125,
+      "steps": 12,
+      "tensorMomentumChanges": 7744,
+      "matterMomentumChanges": 3872,
+      "constraintViolations": 0,
+      "scope": "local symplectic interaction and matter drift; tensor coordinate held fixed in this test; reciprocal momentum response, not physical stress-energy"
+    }
+  ],
+  "response": [
+    {
+      "L": 2,
+      "U": 2.9258310364,
+      "B": 0.2879919053875,
+      "v": 0.9179409866732828,
+      "predictedOmega": 1.8358819733465657,
+      "actualOmega": 1.79195875,
+      "ratio": 0.9760751377352982
+    },
+    {
+      "L": 3,
+      "U": 2.6095660509333336,
+      "B": 0.206108620375,
+      "v": 0.7333853410965523,
+      "predictedOmega": 1.27026067230546,
+      "actualOmega": 1.70609793,
+      "ratio": 1.3431085187448315
+    }
+  ]
+}

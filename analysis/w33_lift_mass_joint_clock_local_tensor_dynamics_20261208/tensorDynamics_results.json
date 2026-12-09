@@ -1,0 +1,70 @@
+{
+  "out": [
+    {
+      "p": 3,
+      "check": 26,
+      "nulls": 8,
+      "exactWard": true,
+      "physicalKV": "q² I mod gauge"
+    },
+    {
+      "p": 5,
+      "check": 124,
+      "nulls": 24,
+      "exactWard": true,
+      "physicalKV": "q² I mod gauge"
+    },
+    {
+      "p": 7,
+      "check": 342,
+      "nulls": 48,
+      "exactWard": true,
+      "physicalKV": "q² I mod gauge"
+    },
+    {
+      "p": 11,
+      "check": 1330,
+      "nulls": 120,
+      "exactWard": true,
+      "physicalKV": "q² I mod gauge"
+    }
+  ],
+  "dispersion": [
+    {
+      "L": 9,
+      "k": 0.6981317007977318,
+      "q": 0.6427876096865393,
+      "w": 0.6455867647646318,
+      "wOverK": 0.9247349232629622
+    },
+    {
+      "L": 17,
+      "k": 0.36959913571644626,
+      "q": 0.3612416661871529,
+      "w": 0.3617345233290079,
+      "wOverK": 0.9787212370716364
+    },
+    {
+      "L": 33,
+      "k": 0.19039955476301776,
+      "q": 0.1892512443604102,
+      "w": 0.18932192213024215,
+      "wOverK": 0.9943401515086687
+    },
+    {
+      "L": 65,
+      "k": 0.0966643893412244,
+      "q": 0.0965139209145151,
+      "w": 0.09652328817176248,
+      "wOverK": 0.9985402983412657
+    },
+    {
+      "L": 129,
+      "k": 0.04870686284635338,
+      "q": 0.04868760677402503,
+      "w": 0.04868880907446276,
+      "wOverK": 0.999629338232118
+    }
+  ],
+  "scope": "centered derivatives, odd period coprime to p, finite-field symplectic Clifford update not continuous quantum energy; real comparator has linear TT dispersion"
+}

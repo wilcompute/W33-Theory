@@ -1,0 +1,10 @@
+function reciprocal(){
+const R=n=>Array.from({length:n},(_,i)=>i),pairs=[[0,0],[1,1],[2,2],[0,1],[0,2],[1,2]],assert=(x,m)=>{if(!x)throw Error(m||"assert")},out=[];
+for(let p of [3,5,7]){let mod=x=>(x%p+p)%p,half=(p+1)/2,L=5,V=L**3,idx=(x,y,z)=>((x+L)%L)+L*((y+L)%L)+L*L*((z+L)%L),sh=(i,d,k)=>{let a=[i%L,Math.floor(i/L)%L,Math.floor(i/L**2)];a[d]+=k;return idx(...a)},D=(a,d)=>a.map((x,i)=>mod(half*(a[sh(i,d,1)]-a[sh(i,d,-1)]))),add=(a,b,k=1)=>a.map((x,i)=>mod(x+k*b[i])),zero=()=>R(V).map(()=>0),G=f=>pairs.map(([i,j])=>add(D(f[j],i),D(f[i],j))),Gt=h=>R(3).map(a=>pairs.reduce((s,[i,j],b)=>{if(j===a)s=add(s,D(h[b],i),-1);if(i===a)s=add(s,D(h[b],j),-1);return s},zero())),C=h=>pairs.reduce((s,[i,j],a)=>{let v=D(D(h[a],i),j);if(i===j)for(let d of [0,1,2])v=add(v,D(D(h[a],d),d),-1);return add(s,v,i===j?1:2)},zero());
+let seed=42,rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%p},rand=n=>R(n).map(()=>R(V).map(()=>rng())),phi=rand(3),h=G(rand(3)),pi=rand(6),mom=Gt(pi).map(a=>a.map(x=>mod(-x))),initial=h.map(a=>a.slice()),deltaH=0,deltaM=0;
+for(let step=0;step<12;step++){let g=G(phi),q=h.map((a,i)=>add(a,g[i],-1)),dq=Gt(q);let next=pi.map((a,i)=>add(a,q[i],-1)),mnext=mom.map((a,i)=>add(a,dq[i]));deltaH+=next.flat().filter((x,i)=>x!==pi.flat()[i]).length;deltaM+=mnext.flat().filter((x,i)=>x!==mom.flat()[i]).length;pi=next;mom=mnext;assert(Gt(pi).every((a,i)=>add(a,mom[i]).every(x=>!x)));assert(C(h).every(x=>!x));phi=phi.map((a,i)=>add(a,mom[i]));assert(C(h).every(x=>!x))}out.push({p,L,V,steps:12,tensorMomentumChanges:deltaH,matterMomentumChanges:deltaM,constraintViolations:0,scope:"local symplectic interaction and matter drift; tensor coordinate held fixed in this test; reciprocal momentum response, not physical stress-energy"})
+}
+let response=[];for(let [L,E,K,omega] of [[2,.7314577591,2.3039352431,1.79195875],[3,.9785872691,2.4733034445,1.70609793]]){let U=8*E/L,B=K/(4*L),v=Math.sqrt(U*B),q=2*Math.sin(Math.PI/L);response.push({L,U,B,v,predictedOmega:v*q,actualOmega:omega,ratio:omega/(v*q)})}
+return {out,response}
+}
+console.log(JSON.stringify(reciprocal(),null,2));
