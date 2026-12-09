@@ -1,0 +1,483 @@
+{
+  "operational": {
+    "classicalQuotient": {
+      "permutations": 24,
+      "hist": {
+        "2": 8,
+        "4": 16
+      },
+      "examples": {
+        "2": {
+          "P": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "00000",
+            "00000",
+            "11111",
+            "11111"
+          ]
+        },
+        "4": {
+          "P": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "words": [
+            "00000",
+            "01010",
+            "10101",
+            "11111"
+          ]
+        }
+      }
+    },
+    "reversibleRecord": [
+      {
+        "overlap": 0,
+        "visibility": 0,
+        "recordDistinguishability": 1,
+        "success": 1
+      },
+      {
+        "overlap": 0.05,
+        "visibility": 0.05,
+        "recordDistinguishability": 0.998749217771909,
+        "success": 0.9993746088859545
+      },
+      {
+        "overlap": 0.1,
+        "visibility": 0.1,
+        "recordDistinguishability": 0.99498743710662,
+        "success": 0.9974937185533099
+      },
+      {
+        "overlap": 0.15,
+        "visibility": 0.15,
+        "recordDistinguishability": 0.9886859966642595,
+        "success": 0.9943429983321297
+      },
+      {
+        "overlap": 0.2,
+        "visibility": 0.2,
+        "recordDistinguishability": 0.9797958971132712,
+        "success": 0.9898979485566356
+      },
+      {
+        "overlap": 0.25,
+        "visibility": 0.25,
+        "recordDistinguishability": 0.9682458365518543,
+        "success": 0.9841229182759271
+      },
+      {
+        "overlap": 0.3,
+        "visibility": 0.3,
+        "recordDistinguishability": 0.9539392014169457,
+        "success": 0.9769696007084728
+      },
+      {
+        "overlap": 0.35,
+        "visibility": 0.35,
+        "recordDistinguishability": 0.9367496997597597,
+        "success": 0.9683748498798799
+      },
+      {
+        "overlap": 0.4,
+        "visibility": 0.4,
+        "recordDistinguishability": 0.916515138991168,
+        "success": 0.9582575694955839
+      },
+      {
+        "overlap": 0.45,
+        "visibility": 0.45,
+        "recordDistinguishability": 0.8930285549745876,
+        "success": 0.9465142774872938
+      },
+      {
+        "overlap": 0.5,
+        "visibility": 0.5,
+        "recordDistinguishability": 0.8660254037844386,
+        "success": 0.9330127018922193
+      },
+      {
+        "overlap": 0.55,
+        "visibility": 0.55,
+        "recordDistinguishability": 0.8351646544245033,
+        "success": 0.9175823272122516
+      },
+      {
+        "overlap": 0.6,
+        "visibility": 0.6,
+        "recordDistinguishability": 0.8,
+        "success": 0.9
+      },
+      {
+        "overlap": 0.65,
+        "visibility": 0.65,
+        "recordDistinguishability": 0.7599342076785331,
+        "success": 0.8799671038392666
+      },
+      {
+        "overlap": 0.7,
+        "visibility": 0.7,
+        "recordDistinguishability": 0.714142842854285,
+        "success": 0.8570714214271424
+      },
+      {
+        "overlap": 0.75,
+        "visibility": 0.75,
+        "recordDistinguishability": 0.6614378277661477,
+        "success": 0.8307189138830738
+      },
+      {
+        "overlap": 0.8,
+        "visibility": 0.8,
+        "recordDistinguishability": 0.5999999999999999,
+        "success": 0.7999999999999999
+      },
+      {
+        "overlap": 0.85,
+        "visibility": 0.85,
+        "recordDistinguishability": 0.526782687642637,
+        "success": 0.7633913438213185
+      },
+      {
+        "overlap": 0.9,
+        "visibility": 0.9,
+        "recordDistinguishability": 0.4358898943540673,
+        "success": 0.7179449471770336
+      },
+      {
+        "overlap": 0.95,
+        "visibility": 0.95,
+        "recordDistinguishability": 0.31224989991991997,
+        "success": 0.65612494995996
+      },
+      {
+        "overlap": 1,
+        "visibility": 1,
+        "recordDistinguishability": 0,
+        "success": 0.5
+      }
+    ],
+    "quantumMemory": [
+      {
+        "phase": 1,
+        "systemIntermediate": [
+          1,
+          0
+        ],
+        "finalXPlus": 0.9999999999999998
+      },
+      {
+        "phase": -1,
+        "systemIntermediate": [
+          1,
+          0
+        ],
+        "finalXPlus": 0
+      }
+    ],
+    "scope": "instantaneous indistinguishability need not define a dynamical quotient; use all allowed future experiments. Qubit dilation assumes Hilbert mechanics; no derivation of full reconstruction axioms."
+  },
+  "vacuum": {
+    "volumeInterference": [
+      {
+        "shift": -10,
+        "volumeDifference": 0,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 0
+      },
+      {
+        "shift": -10,
+        "volumeDifference": 0.1,
+        "plusProbability": 0.7701511529340699,
+        "traceDistance": 0.479425538604203,
+        "QFI": 0.010000000000000002
+      },
+      {
+        "shift": -10,
+        "volumeDifference": 1,
+        "plusProbability": 0.08046423546177378,
+        "traceDistance": 0.9589242746631385,
+        "QFI": 1
+      },
+      {
+        "shift": -10,
+        "volumeDifference": 3,
+        "plusProbability": 0.577125724943792,
+        "traceDistance": 0.6502878401571168,
+        "QFI": 9
+      },
+      {
+        "shift": -1,
+        "volumeDifference": 0,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 0
+      },
+      {
+        "shift": -1,
+        "volumeDifference": 0.1,
+        "plusProbability": 0.9975020826390129,
+        "traceDistance": 0.04997916927067833,
+        "QFI": 0.010000000000000002
+      },
+      {
+        "shift": -1,
+        "volumeDifference": 1,
+        "plusProbability": 0.7701511529340699,
+        "traceDistance": 0.479425538604203,
+        "QFI": 1
+      },
+      {
+        "shift": -1,
+        "volumeDifference": 3,
+        "plusProbability": 0.005003751699777292,
+        "traceDistance": 0.9974949866040544,
+        "QFI": 9
+      },
+      {
+        "shift": 0,
+        "volumeDifference": 0,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 0
+      },
+      {
+        "shift": 0,
+        "volumeDifference": 0.1,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 0.010000000000000002
+      },
+      {
+        "shift": 0,
+        "volumeDifference": 1,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 1
+      },
+      {
+        "shift": 0,
+        "volumeDifference": 3,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 9
+      },
+      {
+        "shift": 0.7,
+        "volumeDifference": 0,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 0
+      },
+      {
+        "shift": 0.7,
+        "volumeDifference": 0.1,
+        "plusProbability": 0.9987755001266398,
+        "traceDistance": 0.03499285460433619,
+        "QFI": 0.010000000000000002
+      },
+      {
+        "shift": 0.7,
+        "volumeDifference": 1,
+        "plusProbability": 0.8824210936422443,
+        "traceDistance": 0.34289780745545134,
+        "QFI": 1
+      },
+      {
+        "shift": 0.7,
+        "volumeDifference": 3,
+        "plusProbability": 0.24757694770007144,
+        "traceDistance": 0.8674232255940169,
+        "QFI": 9
+      },
+      {
+        "shift": 2,
+        "volumeDifference": 0,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 0
+      },
+      {
+        "shift": 2,
+        "volumeDifference": 0.1,
+        "plusProbability": 0.9900332889206208,
+        "traceDistance": 0.09983341664682815,
+        "QFI": 0.010000000000000002
+      },
+      {
+        "shift": 2,
+        "volumeDifference": 1,
+        "plusProbability": 0.2919265817264288,
+        "traceDistance": 0.8414709848078965,
+        "QFI": 1
+      },
+      {
+        "shift": 2,
+        "volumeDifference": 3,
+        "plusProbability": 0.9800851433251829,
+        "traceDistance": 0.1411200080598672,
+        "QFI": 9
+      },
+      {
+        "shift": 10,
+        "volumeDifference": 0,
+        "plusProbability": 1,
+        "traceDistance": 0,
+        "QFI": 0
+      },
+      {
+        "shift": 10,
+        "volumeDifference": 0.1,
+        "plusProbability": 0.7701511529340699,
+        "traceDistance": 0.479425538604203,
+        "QFI": 0.010000000000000002
+      },
+      {
+        "shift": 10,
+        "volumeDifference": 1,
+        "plusProbability": 0.08046423546177378,
+        "traceDistance": 0.9589242746631385,
+        "QFI": 1
+      },
+      {
+        "shift": 10,
+        "volumeDifference": 3,
+        "plusProbability": 0.577125724943792,
+        "traceDistance": 0.6502878401571168,
+        "QFI": 9
+      }
+    ],
+    "phaseTransition": [
+      {
+        "power": 0,
+        "transitionFraction": 0.1,
+        "earlyVolumeFraction": 0.1,
+        "lateVolumeFraction": 0.9,
+        "residualEarly": -2.7,
+        "residualLate": 0.2999999999999998
+      },
+      {
+        "power": 0,
+        "transitionFraction": 0.5,
+        "earlyVolumeFraction": 0.5,
+        "lateVolumeFraction": 0.5,
+        "residualEarly": -1.5,
+        "residualLate": 1.5
+      },
+      {
+        "power": 0,
+        "transitionFraction": 0.9,
+        "earlyVolumeFraction": 0.9,
+        "lateVolumeFraction": 0.09999999999999998,
+        "residualEarly": -0.29999999999999993,
+        "residualLate": 2.7
+      },
+      {
+        "power": 0.5,
+        "transitionFraction": 0.1,
+        "earlyVolumeFraction": 0.00316227766016838,
+        "lateVolumeFraction": 0.9968377223398316,
+        "residualEarly": -2.9905131670194947,
+        "residualLate": 0.009486832980505344
+      },
+      {
+        "power": 0.5,
+        "transitionFraction": 0.5,
+        "earlyVolumeFraction": 0.1767766952966369,
+        "lateVolumeFraction": 0.8232233047033631,
+        "residualEarly": -2.4696699141100895,
+        "residualLate": 0.5303300858899105
+      },
+      {
+        "power": 0.5,
+        "transitionFraction": 0.9,
+        "earlyVolumeFraction": 0.7684334714209162,
+        "lateVolumeFraction": 0.23156652857908377,
+        "residualEarly": -0.6946995857372513,
+        "residualLate": 2.3053004142627485
+      },
+      {
+        "power": 0.6666666666666666,
+        "transitionFraction": 0.1,
+        "earlyVolumeFraction": 0.0010000000000000002,
+        "lateVolumeFraction": 0.999,
+        "residualEarly": -2.997,
+        "residualLate": 0.0030000000000001137
+      },
+      {
+        "power": 0.6666666666666666,
+        "transitionFraction": 0.5,
+        "earlyVolumeFraction": 0.125,
+        "lateVolumeFraction": 0.875,
+        "residualEarly": -2.625,
+        "residualLate": 0.375
+      },
+      {
+        "power": 0.6666666666666666,
+        "transitionFraction": 0.9,
+        "earlyVolumeFraction": 0.7290000000000001,
+        "lateVolumeFraction": 0.2709999999999999,
+        "residualEarly": -0.8129999999999997,
+        "residualLate": 2.1870000000000003
+      },
+      {
+        "power": 1,
+        "transitionFraction": 0.1,
+        "earlyVolumeFraction": 0.00010000000000000002,
+        "lateVolumeFraction": 0.9999,
+        "residualEarly": -2.9997,
+        "residualLate": 0.000300000000000189
+      },
+      {
+        "power": 1,
+        "transitionFraction": 0.5,
+        "earlyVolumeFraction": 0.0625,
+        "lateVolumeFraction": 0.9375,
+        "residualEarly": -2.8125,
+        "residualLate": 0.1875
+      },
+      {
+        "power": 1,
+        "transitionFraction": 0.9,
+        "earlyVolumeFraction": 0.6561,
+        "lateVolumeFraction": 0.3439,
+        "residualEarly": -1.0316999999999998,
+        "residualLate": 1.9683000000000002
+      },
+      {
+        "power": 2,
+        "transitionFraction": 0.1,
+        "earlyVolumeFraction": 1.0000000000000004e-7,
+        "lateVolumeFraction": 0.9999999,
+        "residualEarly": -2.9999997,
+        "residualLate": 2.9999999995311555e-7
+      },
+      {
+        "power": 2,
+        "transitionFraction": 0.5,
+        "earlyVolumeFraction": 0.0078125,
+        "lateVolumeFraction": 0.9921875,
+        "residualEarly": -2.9765625,
+        "residualLate": 0.0234375
+      },
+      {
+        "power": 2,
+        "transitionFraction": 0.9,
+        "earlyVolumeFraction": 0.4782969000000001,
+        "lateVolumeFraction": 0.5217030999999999,
+        "residualEarly": -1.5651092999999996,
+        "residualLate": 1.4348907000000004
+      }
+    ],
+    "scope": "two coherent histories with fixed four-volumes V1,V2, additive action -C V; phase accessible only with joint interference and fixed other action terms. Fixed total volume removes this phase. Prescribed FLRW power-law background and global weighted vacuum subtraction, not self-consistent sequestering dynamics."
+  }
+}
