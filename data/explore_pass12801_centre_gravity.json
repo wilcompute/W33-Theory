@@ -1,0 +1,48 @@
+{
+ "clock_identity": true,
+ "collective_clock_identity": true,
+ "blocks": [
+  {
+   "S": 2,
+   "spectrum_matches": true,
+   "gap": 0.75,
+   "gap_pred": 0.75,
+   "h_max": 1.4142135623730945,
+   "sqrtS": 1.4142135623730951
+  },
+  {
+   "S": 4,
+   "spectrum_matches": true,
+   "gap": 0.875,
+   "gap_pred": 0.875,
+   "h_max": 1.9999999999999993,
+   "sqrtS": 2.0
+  },
+  {
+   "S": 10,
+   "spectrum_matches": true,
+   "gap": 0.95,
+   "gap_pred": 0.95,
+   "h_max": 3.162277660168378,
+   "sqrtS": 3.1622776601683795
+  },
+  {
+   "S": 40,
+   "spectrum_matches": true,
+   "gap": 0.9875,
+   "gap_pred": 0.9875,
+   "h_max": 6.324555320336762,
+   "sqrtS": 6.324555320336759
+  },
+  {
+   "S": 100,
+   "spectrum_matches": true,
+   "gap": 0.9950000000000001,
+   "gap_pred": 0.995,
+   "h_max": 10.0,
+   "sqrtS": 10.0
+  }
+ ],
+ "a_over_lp_S40": 63.413236761696176,
+ "lattice_energy_GeV_S40": 1.9254655058666346e+17
+}

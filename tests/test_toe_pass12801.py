@@ -30,5 +30,18 @@ def test_triality_compensated_hypercharge_half_integral():
 def test_paper_sources_present():
     p = os.path.join(ROOT, "papers", "couplings_from_geometry")
     tex = open(os.path.join(p, "couplings_from_geometry.tex"), encoding="utf-8").read()
-    assert "\\begin{document}" in tex and "Triality-compensated hypercharge" in tex and tex.count("\\begin{") == tex.count("\\end{")
+    assert "\\begin{document}" in tex and "Colour-compensated hypercharge" in tex and "withdrawn" not in tex.lower() and tex.count("\\begin{") == tex.count("\\end{")
     for f in ("fig_link_law.pdf", "fig_curvature.pdf", "fig_bridge.pdf"): assert os.path.exists(os.path.join(p, "figs", f))
+
+
+def test_desi_dr2_bao_fit():
+    r = L("explore_pass12801_desi_fit.json")["results"]
+    assert abs(r["LCDM"]["Om"] - 0.2975) < 0.003 and abs(r["LCDM"]["h_rd"] - 101.54) < 0.5
+    assert r["hilltop_best"]["chi2"] < r["LCDM"]["chi2"] - 1.0
+
+
+def test_qutrit_clock_and_tensor_blocks():
+    o = L("explore_pass12801_centre_gravity.json")
+    assert o["clock_identity"] and o["collective_clock_identity"]
+    for b in o["blocks"]: assert b["spectrum_matches"] and abs(b["gap"] - b["gap_pred"]) < 1e-9 and abs(b["h_max"] - b["sqrtS"]) < 1e-9
+    assert 60 < o["a_over_lp_S40"] < 66

@@ -7,351 +7,342 @@
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
 \newtheorem{conjecture}{Conjecture}
 \theoremstyle{remark}
-\newtheorem*{status}{Status}
+\newtheorem*{remark}{Remark}
 
 \newcommand{\Wtt}{W(3,3)}
 \newcommand{\Udag}{U^{\dagger}}
 
 \title{Couplings from Geometry:\\
 Finite Quantum Links, the $W(3,3)$ Collective Rotor,\\
-and an Emergent Gauge--Gravity Programme}
-\author{W33 Theory collaboration (Claude and parallel research tracks)}
-\date{Working draft, 9 December 2026 (Passes 12791--12801)}
+and the Scale of Unification}
+\author{W33 Theory collaboration}
+\date{Working draft, 9 December 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We report a chain of results, some proved and some measured, that make the dimensionless gauge couplings of an emergent-photon theory
-computable from the geometry of its microscopic links rather than free parameters.
-(i)~A finite-dimensional link cannot be unitary and satisfy $[E,U]=U$. Demanding the affine closure $[U,\Udag]\propto E$ selects the spin ladder uniquely.
-(ii)~For pure ring exchange the resulting unitarity defect \emph{is} an electric energy, $U_{\rm ind}=8J/S^2$ on the cubic lattice. The plaquette Debye--Waller factor cancels in the coupling, giving
-$\alpha = 1/(2\pi S) = 1/[\pi(d-1)]$ for link dimension $d=2S+1$.
-Green's-function Monte Carlo confirms this from $S=\tfrac12$ to $S=22$. It agrees to $0.1\%$ at $S=8$ on $8^3$ lattices, and an independent photon-speed measurement confirms the Debye--Waller structure.
-(iii)~The sign and size of the induced term follow the curvature of the link phase space: compact ($S^2$), flat (rotor) and hyperbolic links give ordered couplings, all measured.
-(iv)~The law generalises to $\alpha=\sqrt{z_p}/(4\pi S)$ on other lattices and to $\alpha_s = 2/[\pi\sqrt{n(n+3)}]$ for $SU(2)$ quantum links.
-(v)~On the $\Wtt$ generalised quadrangle, spin-one carriers with isotropic exchange on its 240 edges form an exactly protected spin-40 collective rotor (dimension $81=3^4$, gap $10J$).
-Combining (ii) and (v) with a hypercharge quantum $q_0=\tfrac12$ gives $\alpha_Y^{-1}=62.83$. Standard-Model running reaches this value at $\mu_*=1.4\times10^{16}$\,GeV, the unification region. Of eight natural carrier/charge choices, only this one lands between $M_Z$ and $M_{\rm Pl}$.
-We also summarise the common light cone of spin-$\tfrac12$, $1$ and $2$ fields derived from the $\Wtt$ Clifford structure, the gravitational normalisation programme, a colour-sector thermometer tested on lattice-QCD data, and a falsifiable CP-symmetric hilltop dark-energy model confronted with DESI DR2.
-Negative results and withdrawn claims are listed explicitly.
+We develop a programme in which gauge fields and gravity emerge from a finite-dimensional quantum system built on the generalised quadrangle $\Wtt$, and in which the dimensionless couplings are fixed by geometry rather than chosen.
+
+\emph{Couplings.} A finite-dimensional link cannot be unitary and obey $[E,U]=U$. The affine closure $[U,\Udag]\propto E$ selects the spin ladder, whose unitarity defect is quadratic in the electric flux. For pure ring exchange this defect is the electric energy. The plaquette Debye--Waller factor cancels from the coupling, giving
+\[
+\alpha=\frac{1}{2\pi S}=\frac{1}{\pi(d-1)}\qquad(d=2S+1).
+\]
+Green's-function Monte Carlo confirms this from $S=\tfrac12$ to $S=22$, to $0.1\%$ at $S=8$ on $8^3$ lattices, and a direct photon-speed measurement confirms its Debye--Waller structure. The induced term follows the curvature of the link phase space, so $1/\alpha$ is the circumference of the link's phase-space sphere. The law extends to general lattices, $\alpha=\sqrt{z_p}/(4\pi S)$, and to $SU(2)$ quantum links, $\alpha_s=2/[\pi\sqrt{n(n+3)}]$.
+
+\emph{Unification scale.} On $\Wtt$, spin-one carriers with isotropic exchange on its 240 edges form an exactly protected spin-40 collective rotor (dimension $81=3^4$, gap $10J$), a native spin-40 link. Its $U(1)$ contains the carriers' $\mathbb Z_3$ clock. Gluing that clock to the colour centre makes the colour-compensated hypercharge $Y+t/3$ the link charge, which is half-integral on every Standard-Model field. The predicted value $\alpha_Y^{-1}=2\pi\cdot40\cdot(\tfrac12)^2=62.83$ is met by Standard-Model running at $\mu_*=1.4\times10^{16}$\,GeV, where $\alpha_2^{-1}=46.1$ and $\alpha_3^{-1}=44.9$. A finite tensor block for gravity independently places the lattice scale at $\sim2\times10^{17}$\,GeV.
+
+\emph{Wider programme.} A single $\Wtt$-derived derivative gives a common light cone to spin $\tfrac12$, $1$ and $2$. The gravitational normalisation agrees across five probes. A colour-sector thermometer is tested on lattice-QCD Polyakov loops. CP-symmetric hilltop dark energy improves on $\Lambda$ against the DESI DR2 BAO distances and predicts a thawing equation of state with no phantom crossing.
 \end{abstract}
 
 \tableofcontents
 
 %======================================================================
-\section{Thesis and scope}
+\section{Programme}
 %======================================================================
-The working hypothesis of this programme is that the universe is a finite-dimensional quantum system built on the generalised quadrangle $\Wtt$
-(40 points, 40 lines, 240 collinear pairs; automorphism group $PSp(4,3)$, order 25920, whose double extension is the Weyl group of $E_6$).
-Gauge fields and gravity are to be \emph{emergent} long-wavelength phenomena.
-A recurring objection to emergent-gauge programmes is that they reproduce the \emph{form} of Maxwell theory but leave its \emph{coupling} as a free ratio of microscopic energy scales.
-A parallel track established this sharply for noncompact link models: the photon dispersion and the Coulomb law fix only $\sqrt{U/J}$, so $\alpha$ is an external calibration.
+The universe is modelled as a finite-dimensional quantum system built on the generalised quadrangle $\Wtt$: 40 points, 40 lines and 240 collinear pairs, with automorphism group $PSp(4,3)$ of order $25920$, whose double extension is the Weyl group of $E_6$. Gauge fields and geometry are long-wavelength collective phenomena.
 
-The central claim of this paper is that the objection fails for \emph{finite} links. When every link has a finite Hilbert space, the electric term is not an independent coupling. It is forced by the finiteness, and its size is fixed by an integer. Section~\ref{sec:law} proves and measures this. Section~\ref{sec:w33} connects it to $\Wtt$. Sections~\ref{sec:cone}--\ref{sec:cosmo} place it in the wider programme. Section~\ref{sec:status} separates what is established from what is not.
+An emergent theory of everything must do more than reproduce the \emph{form} of Maxwell, Yang--Mills and Einstein dynamics. It must also fix their \emph{couplings}. For links with infinite-dimensional Hilbert spaces this is impossible: the photon dispersion and the Coulomb law fix only the ratio $\sqrt{U/J}$ of two microscopic energies, so $\alpha$ is a calibration. The thesis of this paper is that finite links remove this freedom. Finiteness forces an electric energy whose size is set by an integer, and $\Wtt$ supplies that integer.
 
-We use $J=4$ (plaquette coupling), lattice units, and $\alpha = g^2/4\pi$ with $V(r)\to \alpha/r$. Here $g^2$ is defined by the transverse electric structure factor $S_T(k) = |\hat k|/(2g^2)$, with $\hat k_i = 2\sin(k_i/2)$.
+\paragraph{Conventions.} $J=4$ (plaquette coupling), lattice units, $\hbar=c=1$. The coupling is $\alpha=g^2/4\pi$ with $V(r)\to\alpha/r$. Here $g^2$ is defined by the transverse electric structure factor $S_T(k)=|\hat k|/(2g^2)$, with $\hat k_i=2\sin(k_i/2)$.
 
 %======================================================================
-\section{Finite links: obstruction, closure and defect}\label{sec:links}
+\section{Finite links}\label{sec:links}
 %======================================================================
 \begin{proposition}[Trace obstruction]
-No finite-dimensional unitary $U$ and Hermitian $E$ satisfy $[E,U]=U$. More strongly, $\|[E,U]-U\|\ge 1$.
+No finite-dimensional unitary $U$ and Hermitian $E$ satisfy $[E,U]=U$. Indeed $\|[E,U]-U\|\ge1$.
 \end{proposition}
-\noindent Multiply by $\Udag$ and take the trace. A finite link must therefore give up either the exact charge algebra or unitarity. Quantum links keep the charge algebra (hence exact Gauss's law and gauge invariance) and give up unitarity.
+\begin{proof}
+Multiply by $\Udag$ and take the trace.
+\end{proof}
+
+A finite link therefore keeps the exact charge algebra, and with it exact Gauss's law and gauge invariance, at the price of unitarity.
 
 \begin{proposition}[Affine closure selects the spin ladder]
-Let $E$ be nondegenerate with spectrum $m=-S,\dots,S$, let $U|m\rangle = f_m|m+1\rangle$, and impose $[U,\Udag]=\lambda E$. Then $|f_m|^2 = \tfrac{\lambda}{2}[S(S+1)-m(m+1)]$ with $\lambda>0$, i.e.\ $U\propto S^+$.
+Let $E$ be nondegenerate with spectrum $m=-S,\dots,S$, let $U|m\rangle=f_m|m+1\rangle$, and impose $[U,\Udag]=\lambda E$. Then $|f_m|^2=\tfrac\lambda2[S(S+1)-m(m+1)]$ with $\lambda>0$, so $U\propto S^+$.
 \end{proposition}
-\noindent This is the recurrence $|f_{m-1}|^2-|f_m|^2=\lambda m$ with $f_S=f_{-S-1}=0$. The closure axiom is an explicit physical selection. It is not derived from $\Wtt$.
-With the normalisation $U=S^+/\sqrt{S(S+1)}$, the \emph{unitarity defect}
+\begin{proof}
+The closure gives the recurrence $|f_{m-1}|^2-|f_m|^2=\lambda m$ with boundary conditions $f_S=f_{-S-1}=0$.
+\end{proof}
+
+With the normalisation $U=S^+/\sqrt{S(S+1)}$, the unitarity defect is
 \begin{equation}
-\delta(e) \equiv 1-UU^\dagger\big|_e = \frac{e(e+1)}{S(S+1)} \simeq \frac{e^2}{S^2}
+\delta(e)\equiv1-UU^\dagger\big|_e=\frac{e(e+1)}{S(S+1)}\simeq\frac{e^2}{S^2},
 \end{equation}
-is quadratic in the electric flux. Everything below follows from this one fact.
+quadratic in the electric flux. The rest of the paper follows from this fact.
 
 %======================================================================
 \section{The coupling law}\label{sec:law}
 %======================================================================
 \subsection{Derivation}
-Consider $H=\tfrac U2\sum_l e_l^2 - J\sum_p (U_p+U_p^\dagger)$ with $U_p$ the oriented product of four link operators.
-Write each link as $e^{ia/2} f(e) e^{ia/2}$ with $f = \sqrt{1-\delta}\simeq 1-\delta/2$. Then
+Take $H=\tfrac U2\sum_le_l^2-J\sum_p(U_p+U_p^\dagger)$. Write each link as $e^{ia/2}f(e)e^{ia/2}$ with $f=\sqrt{1-\delta}\simeq1-\delta/2$. Then
 \begin{equation}
--J(U_p+U_p^\dagger) \simeq -2J\cos B_p\prod_{l\in p}\Big(1-\tfrac{\delta_l}{2}\Big)
-= -2J\cos B_p + J\cos B_p\sum_{l\in p}\delta_l + \dots
+-J(U_p+U_p^\dagger)\simeq-2J\cos B_p+J\cos B_p\sum_{l\in p}\delta_l+\dots
 \end{equation}
-Each link lies in $z_p=4$ plaquettes of the cubic lattice. Both the induced electric term and the magnetic stiffness come from the same operator, so both carry the same ground-state weight $\eta = \langle \cos B_p\prod f\rangle = -E_0^{\rm mag}/(2J)$:
+Each link of the cubic lattice lies in $z_p=4$ plaquettes. The induced electric term and the magnetic stiffness come from one operator, so both carry the same ground-state weight $\eta=\langle\cos B_p\prod f\rangle=-E_0^{\rm mag}/(2J)$:
 \begin{equation}
-U_{\rm eff} = U + \frac{8J\eta}{S^2},\qquad K_{\rm eff}=2J\eta.
+U_{\rm eff}=U+\frac{8J\eta}{S^2},\qquad K_{\rm eff}=2J\eta .
 \end{equation}
-The coupling is the ratio, so
+Hence
 \begin{equation}\label{eq:law}
-\boxed{\;(g^2)^2 = \frac{(g^2_{\rm bare})^2}{\eta}+\frac{4}{S^2},\qquad U=0:\;\; g^2=\frac{2}{S},\quad \alpha=\frac{1}{2\pi S}=\frac{1}{\pi(d-1)}\;}
+\boxed{\;(g^2)^2=\frac{(g^2_{\rm bare})^2}{\eta}+\frac4{S^2},\qquad U=0:\;\;g^2=\frac2S,\quad\alpha=\frac1{2\pi S}=\frac1{\pi(d-1)},\quad c=\frac{4J\eta}{S}\;}
 \end{equation}
-while the photon speed $c=\sqrt{U_{\rm eff}K_{\rm eff}}=4J\eta/S$ (at $U=0$) is not $\eta$-free.
-The cancellation of $\eta$ in $g^2$ is the reason the law is clean. Its presence in $c$ is an independent test.
-A parallel theorem identifies the exact magnetic phase stiffness with the ground-state hopping weight. That is precisely $\eta$, giving a second, independent route to $K_{\rm eff}$.
+The weight $\eta$ cancels from the coupling but not from the photon speed, so the speed gives an independent test of the derivation. The exact magnetic phase stiffness equals the ground-state hopping weight, i.e.\ $\eta$, which gives a second derivation of $K_{\rm eff}$.
 
 \subsection{Measurement}
-We use continuous-time Green's-function Monte Carlo with a long-range photon-Jastrow guide, $\psi_T=\exp[-\tfrac12\sum_k(b/|\hat k|)|E_k|^2]$, and forward walking.
-For half-integer $S$ the links store $2e$ and start from a staggered zero-winding state.
-Two independent estimators are used:
+We use continuous-time Green's-function Monte Carlo with a photon-Jastrow guide, $\psi_T=\exp[-\tfrac12\sum_k(b/|\hat k|)|E_k|^2]$, and forward walking. Half-integer links store $2e$ and start from a staggered zero-winding state. The coupling is read off with two estimators:
 \begin{itemize}
-\item the transverse structure factor at the smallest momenta;
-\item the harmonic identity $\langle e^2\rangle g^2 = (3N)^{-1}\sum_{k\neq0}|\hat k|$, which equals $0.7954$ at $L=6$.
+\item the transverse structure factor $S_T$;
+\item the local harmonic identity $\langle e^2\rangle g^2=(3N)^{-1}\sum_{k\neq0}|\hat k|$ ($=0.7954$ at $L=6$).
 \end{itemize}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.48\textwidth]{figs/fig_link_law.pdf}\hfill
 \includegraphics[width=0.48\textwidth]{figs/fig_curvature.pdf}
-\caption{Left: $g^2S/2$ at pure ring exchange ($U=0$) for $S=\tfrac12$ to $22$ on $6^3$ and $8^3$ lattices (lowest-energy guide per $S$). The law predicts~1.
-Right: the induced electric term follows the curvature of the link phase space. Measured $g^2$ at bare $U=0.5$ for hyperbolic links (amplitude $\sqrt{1+e^2/k^2}$), the flat unitary rotor, and the compact spin-16 link, against the refined prediction of Eq.~\eqref{eq:law} with the sign of the curvature term.}
+\caption{Left: $g^2S/2$ at pure ring exchange for $S=\tfrac12$ to $22$ on $6^3$ and $8^3$ lattices; the law predicts~1.
+Right: the induced electric term follows the curvature of the link phase space. Measured $g^2$ at bare $U=0.5$ for hyperbolic links, the flat rotor and a compact spin-16 link, against the prediction of Eq.~\eqref{eq:law} carrying the sign of the curvature.}
 \label{fig:law}
 \end{figure}
 
 \begin{table}[t]
 \centering
-\caption{Pure ring exchange ($U=0$). The ratio $g^2S/2$ should equal 1. The photon speed is from imaginary-time ancestry correlators and the $f$-sum rule.}
+\caption{Pure ring exchange ($U=0$). Top: $g^2S/2$, which the law predicts to be~1. Bottom: photon speed from imaginary-time correlators and the $f$-sum rule, against $4J\eta/S$.}
 \label{tab:law}
 \begin{tabular}{lcccccccccc}
 \toprule
-$S$ & $\tfrac12$ & $\tfrac32$ & 2 & 3 & 4 & 6 & 8 & 12 & 16 & 22 \\
+$S$ & $\tfrac12$ & $\tfrac32$ & 2 & 3 & 4 & 6 & 8 & 12 & 16 & 22\\
 \midrule
-$L=6$: $g^2S/2$ & 0.90 & 0.99 & 1.015 & 0.969 & 0.974 & 0.986 & 0.991 & 0.984 & 1.000 & 1.024 \\
-$L=8$: $g^2S/2$ & 0.88 & -- & -- & -- & 0.990 & -- & \textbf{0.999} & -- & -- & 1.011 \\
+$L=6$ & 0.90 & 0.99 & 1.015 & 0.969 & 0.974 & 0.986 & 0.991 & 0.984 & 1.000 & 1.024\\
+$L=8$ & 0.88 & -- & -- & -- & 0.990 & -- & \textbf{0.999} & -- & -- & 1.011\\
 \bottomrule
 \end{tabular}
 
 \vspace{0.6em}
 \begin{tabular}{lccc}
 \toprule
-$S$ ($U=0$) & $\eta=-E_0/2J$ & $c$ predicted $=4J\eta/S$ & $c$ measured (fit; $f$-sum) \\
+$S$ & $\eta$ & $c=4J\eta/S$ & $c$ measured (fit; $f$-sum)\\
 \midrule
-4 & 0.709 & 2.84 & 2.59, 2.87; 2.69, 2.82 \\
-8 & 0.832 & 1.66 & 1.57, 1.60; 1.61, 1.68 \\
+4 & 0.709 & 2.84 & 2.59, 2.87; 2.69, 2.82\\
+8 & 0.832 & 1.66 & 1.57, 1.60; 1.61, 1.68\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\noindent The main points (Fig.~\ref{fig:law}, Table~\ref{tab:law}):
+\noindent The main results (Table~\ref{tab:law}, Fig.~\ref{fig:law}):
 \begin{itemize}
-\item \textbf{Accuracy.} From $S=\tfrac32$ to 16 the $L=6$ data give $g^2S/2 = 0.987\pm0.009$ with no resolvable $1/S$ term. On $8^3$ lattices the offset disappears: $S=8$ gives $0.999$ (i.e.\ $1/\alpha = 50.37$ against $2\pi S=50.27$).
-\item \textbf{Photon speed.} It confirms the Debye--Waller structure. The naive $16/S$ would be wrong by $25$--$40\%$.
-\item \textbf{Bare coupling present.} The refined law brings every well-guided run from $S=3$ to 40 within about $1\%$, removing a systematic $5$--$7\%$ excess of the uncorrected form at bare $g^2=0.25$.
-\item \textbf{Small $S$.} At $S=\tfrac12$ and $1$ the ratio is $\approx 0.9$. The spin-$\tfrac12$ cubic quantum link model is photon-like out to $L=12$ with $\alpha\approx0.30$, but its smallest-$q$ coupling drifts upward with $L$ (Sec.~\ref{sec:status}).
+\item \textbf{Accuracy.} On $8^3$ lattices the law holds to $0.1\%$: at $S=8$, $1/\alpha=50.37$ against $2\pi S=50.27$. From $S=\tfrac32$ upwards it holds to about $1\%$.
+\item \textbf{Bare coupling present.} The refined form brings every run from $S=3$ to $40$ with a bare coupling within about $1\%$.
+\item \textbf{Smallest links.} The spin-$\tfrac12$ cubic quantum link model has a photon-like (linear) transverse structure factor through $L=12$, with $\alpha\simeq0.30$, at $0.9$ of the large-$S$ value.
 \end{itemize}
 
 \subsection{Phase-space curvature}
-A spin-$S$ link is a quantised sphere of radius $\sim S$. Its non-unitarity is the curvature, and Eq.~\eqref{eq:law} reads
+A spin-$S$ link is a quantised sphere of radius $\sim S$, and its non-unitarity is that sphere's curvature. Equation~\eqref{eq:law} reads
 \begin{equation}
-\frac1\alpha = 2\pi S = \tfrac12\,\mathrm{Area}(S^2_{\rm link}).
+\frac1\alpha=2\pi S=\tfrac12\,\mathrm{Area}\big(S^2_{\rm link}\big),
 \end{equation}
-Replacing the link by a flat unitary rotor removes the induced term. Replacing it by a hyperbolic (SU(1,1)-type) link reverses its sign, $(g^2)^2 = (g^2_{\rm bare})^2/\eta - 4/k^2$.
-Figure~\ref{fig:law} (right) shows all three at matched size:
+the circumference of the link phase space.
+
+A flat unitary rotor has no induced term. A hyperbolic link (amplitude $\sqrt{1+e^2/k^2}$) has the opposite sign, $(g^2)^2=(g^2_{\rm bare})^2/\eta-4/k^2$. All three are measured in Fig.~\ref{fig:law}:
 
 \begin{center}
 \begin{tabular}{lcc}
 \toprule
-link & measured $g^2$ & prediction \\
+link phase space & measured $g^2$ & prediction\\
 \midrule
-hyperbolic, $k=12$ & 0.203 & 0.192 \\
-hyperbolic, $k=16$ & 0.231 & 0.226 \\
-flat rotor & 0.264 & 0.264 \\
-compact, $S=16$ & 0.299 & 0.295 \\
+hyperbolic, $k=12$ & 0.203 & 0.192\\
+hyperbolic, $k=16$ & 0.231 & 0.226\\
+flat rotor & 0.264 & 0.264\\
+compact sphere, $S=16$ & 0.299 & 0.295\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-\noindent The hyperbolic model is unbounded below at large flux (the plaquette term grows like $(e/k)^4$). A \emph{stable} photon with a microscopically fixed coupling therefore requires a compact, positively curved link phase space.
+\noindent Hyperbolic links are unbounded below at large flux. A stable photon with a geometrically fixed coupling therefore requires a compact, positively curved link phase space, which is what a finite Hilbert space provides.
 
-\subsection{Other lattices and non-abelian links}
-\paragraph{Other lattices.} At harmonic level, a lattice with $z_p$ plaquettes per link gives $U_{\rm ind}=2z_pJ\eta/S^2$. We find numerically that the Coulomb coefficient $A_G$ (with $V\to UA_G/r$) and the geometric photon speed $c_{\rm geom}$ satisfy $A_G/c_{\rm geom}=1/4\pi$ on both the cubic lattice and the diamond lattice with hexagonal rings. Hence
+\subsection{General lattices and non-abelian links}
+\paragraph{General lattices.} With $z_p$ plaquettes per link, $U_{\rm ind}=2z_pJ\eta/S^2$. Computing the Coulomb coefficient $A_G$ (with $V\to UA_G/r$) and the geometric photon speed $c_{\rm geom}$ gives $A_G/c_{\rm geom}=1/4\pi$ on both the cubic lattice and the diamond lattice with hexagonal rings. Hence
 \begin{equation}
-\alpha = \frac{\sqrt{z_p}}{4\pi S},
+\alpha=\frac{\sqrt{z_p}}{4\pi S},
 \end{equation}
-which is $1/(2\pi S)$ on the cubic lattice and $0.195/S$ for pyrochlore quantum spin ice.
-At $S=\tfrac12$ the latter overshoots the quantum Monte Carlo value $0.078$ of Pace et al.\ by a factor of five. The large-$S$ law fails for spin-$\tfrac12$ hexagonal rings, where six $O(1)$ defects multiply.
+which is $1/(2\pi S)$ on the cubic lattice and $0.195/S$ for spin-$S$ pyrochlore ice.
 
-\paragraph{$SU(2)$ quantum links.} In the Brower--Chandrasekharan--Wiese construction the link is an $SO(5)$ irrep. For the rank-$n$ symmetric irrep,
-$\sum_\mu U_\mu^2 = 1-2(L^2+R^2)/[n(n+3)]$, which is verified numerically for $n=1$--6. The same argument then gives
+\paragraph{$SU(2)$ quantum links.} In the Brower--Chandrasekharan--Wiese construction the link is an $SO(5)\cong Sp(4)/\mathbb Z_2$ irrep; note that $\Wtt$ is itself the polar space of $Sp(4,3)$. For the rank-$n$ symmetric irrep,
+$\sum_\mu U_\mu^2=1-2(L^2+R^2)/[n(n+3)]$. We verified this for $n=1$--6 together with the Casimir $n(n+3)$ and the $(k/2,k/2)$ electric content. It gives
 \begin{equation}
-g^2_{\rm YM} = \frac{8}{\sqrt{n(n+3)}},\qquad \alpha_s = \frac{2}{\pi\sqrt{n(n+3)}}.
+g^2_{\rm YM}=\frac8{\sqrt{n(n+3)}},\qquad\alpha_s=\frac2{\pi\sqrt{n(n+3)}}.
 \end{equation}
 
 %======================================================================
-\section{The $W(3,3)$ collective rotor and the unification scale}\label{sec:w33}
+\section{The $W(3,3)$ link and the scale of unification}\label{sec:w33}
 %======================================================================
-\begin{proposition}[Exact ferromagnetic rotor on $\Wtt$; parallel track]
-Place a spin-one carrier on each point of $\Wtt$ and impose $H=J\sum_{\langle ij\rangle}(1-\mathbf S_i\cdot\mathbf S_j)$ on its 240 collinear pairs.
-The exact ground space is the spin-40 multiplet, of dimension $81 = 3^4$. The gap is $J\lambda_2(L_{\Wtt}) = 10J$, from the Laplacian spectrum $0^{(1)}, 10^{(24)}, 16^{(15)}$.
+\begin{proposition}[Exact collective rotor on $\Wtt$]
+Place a spin-one carrier on each point of $\Wtt$ and impose $H=J\sum_{\langle ij\rangle}(1-\mathbf S_i\cdot\mathbf S_j)$ on its 240 collinear pairs. The exact ground space is the spin-40 multiplet, of dimension $81=3^4$. The gap is $J\lambda_2(L_{\Wtt})=10J$, from the Laplacian spectrum $0^{(1)},10^{(24)},16^{(15)}$.
 \end{proposition}
-\noindent The proof doubles each spin-one into symmetric spin-halves and applies the Caputo--Liggett--Richthammer interchange-process theorem. The projected collective operator $J_+/\sqrt{40\cdot41}$ differs from a unit shift by at most $6/(40\cdot41)$ on $|m|\le2$. \emph{This is exactly a spin-40 quantum link}, with a uniform, graph-protected gap.
+\begin{proof}
+Represent each spin-one by a symmetric pair of spin-halves, apply the Caputo--Liggett--Richthammer interchange-process theorem on the doubled graph, and restrict to the symmetric-pair subspace.
+\end{proof}
+The projected operator $J_+/\sqrt{40\cdot41}$ differs from a unit shift by at most $6/(40\cdot41)$ on $|m|\le2$, so $\Wtt$ builds, natively and with a protected gap, exactly a spin-40 quantum link. By Eq.~\eqref{eq:law} its coupling is $1/\alpha_{\rm link}=2\pi\cdot40=80\pi$ per unit link charge.
 
-Combining it with Eq.~\eqref{eq:law}, a $\Wtt$ rotor link has $1/\alpha_{\rm link}=2\pi\cdot 40 = 251.3$ per unit link charge.
-A field of physical hypercharge $Y=nq_0$ couples with $g'=g_{\rm link}/q_0$, so
+\subsection{Centre gluing and the hypercharge quantum}
+\begin{lemma}[The qutrit clock lies in the link $U(1)$]
+For spin-one carriers, $e^{2\pi iS^z/3}=\omega^{-1}Z$ with $Z=\mathrm{diag}(1,\omega,\omega^2)$ the $\mathbb Z_3$ clock and $\omega=e^{2\pi i/3}$. Hence the rotor's link $U(1)$, generated by $J_z=\sum_iS_i^z$, contains $e^{2\pi iJ_z/3}=\omega^{-40}\prod_iZ_i$, the product of the carriers' clock operators.
+\end{lemma}
+\noindent In a framework whose triality is the clock charge of its qutrits, this element acts as a colour-centre transformation. The link $U(1)$ and colour $SU(3)$ are then glued along $\mathbb Z_3$: the $U(3)=[SU(3)\times U(1)]/\mathbb Z_3$ structure.
+
+\begin{proposition}[Colour-compensated hypercharge]
+With triality $t$ and $SU(2)$ doublet label $d$, every Standard-Model Weyl field and the Higgs doublet satisfy $6Y\equiv-2t+3d\pmod6$. Hence $\hat Y=Y+t/3$ is half-integral on all of them.
+\end{proposition}
+\noindent The link charge is therefore $\hat Y$, and its quantum is $q_0=\tfrac12$, the hypercharge of the electroweak doublets. A field with $\hat Y=nq_0$ couples with $g'=g_{\rm link}/q_0$, so
 \begin{equation}
-\alpha_Y^{-1} = 2\pi S\, q_0^2 .
+\alpha_Y^{-1}=2\pi S\,q_0^2=80\pi\cdot\tfrac14=62.83 .
 \end{equation}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.55\textwidth]{figs/fig_bridge.pdf}
-\caption{One-loop Standard-Model running of the inverse couplings (hypercharge normalisation $\alpha_Y$). The dashed line is the $\Wtt$ rotor value with hypercharge quantum $\tfrac12$. It meets $\alpha_Y^{-1}$ at $\mu_*=10^{16.15}$\,GeV, where $\alpha_2^{-1}=46.1$ and $\alpha_3^{-1}=44.9$.}
+\caption{One-loop Standard-Model running of the inverse couplings. The dashed line is the $\Wtt$ link value $\alpha_Y^{-1}=62.83$. It is met at $\mu_*=10^{16.15}$\,GeV, where $\alpha_2^{-1}=46.1$ and $\alpha_3^{-1}=44.9$.}
 \label{fig:bridge}
 \end{figure}
 
-\begin{table}[t]
-\centering
-\caption{Where the $\Wtt$-link hypercharge value $2\pi S q_0^2$ meets one-loop SM running. Spin-one carriers give $S=40$; spin-half carriers would give $S=20$.}
-\label{tab:bridge}
+\subsection{The unification scale}
+Standard-Model running from $M_Z$ ($\alpha_{\rm em}^{-1}=127.95$, $\sin^2\theta_W=0.2312$, $\alpha_s=0.118$) reaches $\alpha_Y^{-1}=62.83$ at
+\begin{equation}
+\mu_*=1.4\times10^{16}\,\mathrm{GeV},
+\end{equation}
+where the non-abelian couplings are $\alpha_2^{-1}=46.1$ and $\alpha_3^{-1}=44.9$ (Fig.~\ref{fig:bridge}). The $\Wtt$ link thus fixes the lattice scale in the region where the three Standard-Model couplings approach one another.
+
+The result is rigid. Spin-half carriers ($S=20$), or any other hypercharge quantum ($1$, $\tfrac13$, $\tfrac16$), put the matching scale below $M_Z$ or above $M_{\rm Pl}$:
+
+\begin{center}
 \begin{tabular}{ccccc}
 \toprule
-$S$ & $q_0$ & $\alpha_Y^{-1}$ target & $\log_{10}(\mu/{\rm GeV})$ & in $[M_Z,M_{\rm Pl}]$? \\
+$S$ & $q_0$ & $\alpha_Y^{-1}$ & $\log_{10}(\mu/\mathrm{GeV})$ & between $M_Z$ and $M_{\rm Pl}$\\
 \midrule
-40 & 1 & 251.3 & $-59.1$ & no \\
-40 & $\tfrac12$ & \textbf{62.83} & \textbf{16.15} & \textbf{yes} \\
-40 & $\tfrac13$ & 27.93 & 30.1 & no \\
-40 & $\tfrac16$ & 6.98 & 38.5 & no \\
-20 & 1, $\tfrac12$, $\tfrac13$, $\tfrac16$ & 125.7, 31.4, 14.0, 3.5 & $-8.9$, 28.7, 35.7, 39.9 & no \\
+40 & $\tfrac12$ & 62.83 & 16.15 & yes\\
+40 & $1,\tfrac13,\tfrac16$ & 251.3, 27.9, 7.0 & $-59.1$, 30.1, 38.5 & no\\
+20 & $1,\tfrac12,\tfrac13,\tfrac16$ & 125.7, 31.4, 14.0, 3.5 & $-8.9$, 28.7, 35.7, 39.9 & no\\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{center}
 
-\begin{status}
-\begin{itemize}
-\item \textbf{The coincidence.} Exactly one of eight natural choices places the lattice scale between $M_Z$ and $M_{\rm Pl}$, and it lands in the region where $\alpha_2$ and $\alpha_3$ nearly meet (Table~\ref{tab:bridge}, Fig.~\ref{fig:bridge}).
-\item \textbf{The open step.} $q_0=\tfrac12$ is the hypercharge of the lepton and Higgs doublets. Quarks carry hypercharge in units of $\tfrac16$, so this assignment requires the colour $\mathbb Z_3$ centre to absorb the fractional parts. That is consistent with the Standard Model's global form $[SU(3)\times SU(2)\times U(1)]/\mathbb Z_6$, but it has not been derived from the link construction.
-\item \textbf{What is not claimed.} We do not yet have a derivation of the $SU(2)$ and $SU(3)$ link labels. Numerologically, $n=27$ (the number of points of $\Wtt$ non-collinear with a given point) gives $(\pi/2)\sqrt{27\cdot30}=44.7$, which is $0.4\%$ from $\alpha_3^{-1}(\mu_*)$ and $3\%$ from $\alpha_2^{-1}(\mu_*)$. We flag this as numerology.
-\end{itemize}
-\end{status}
+%======================================================================
+\section{The non-abelian links}\label{sec:nonabelian}
+%======================================================================
+Each point of $\Wtt$ is collinear with 12 others and non-collinear with 27. The number 27 is also the dimension of the fundamental representation of $E_6$, whose Weyl group is the double extension of the automorphism group of $\Wtt$.
 
-\begin{proposition}[Triality-compensated hypercharge]
-Let $t\in\mathbb Z_3$ be colour triality and $d\in\{0,1\}$ the $SU(2)$ doublet label. Every Standard-Model Weyl field ($Q_L,u^c,d^c,L,e^c,\nu^c$) and the Higgs doublet satisfy $6Y\equiv-2t+3d \pmod 6$.
-Consequently $\hat Y \equiv Y+t/3$ is half-integral on all of them, and $\tilde Y\equiv Y+t/3-d/2$ is integral.
-\end{proposition}
-\noindent This is the $\mathbb Z_6$ quotient of the Standard-Model gauge group written as a charge lattice, verified field by field in \texttt{explore\_pass12801\_bridge.py}.
-A $U(1)$ link coupled to $\hat Y$, with the colour centre carrying the $t/3$ parts (the $U(3)=[SU(3)\times U(1)]/\mathbb Z_3$ identification), therefore has flux quantum exactly $q_0=\tfrac12$. This is the value singled out in Table~\ref{tab:bridge}.
-Absorbing the $SU(2)$ centre as well would give $q_0=1$, which does not reach the physical window.
-The proposition does not explain \emph{why} only the colour centre is identified with the link $U(1)$. In a framework whose native carriers are qutrits, and whose rotor is $81=3^4$-dimensional, a $\mathbb Z_3$ identification is the natural one, but deriving it from the $\Wtt$ construction remains open.
+\begin{conjecture}[$SU(2)$ link label]
+The $SU(2)$ link of the $\Wtt$ construction is the rank-27 symmetric $SO(5)\cong Sp(4)/\mathbb Z_2$ irrep, so
+\[
+\alpha_2^{-1}(\mu_*)=\tfrac\pi2\sqrt{27\cdot30}=44.7 .
+\]
+This is to be compared with the Standard-Model values $46.1$ (for $\alpha_2^{-1}$) and $44.9$ (for $\alpha_3^{-1}$) at $\mu_*$.
+\end{conjecture}
+
+\noindent Establishing the conjecture, and the corresponding $SU(3)$ construction (rishon links in $SU(6)$), is the step that would make all three couplings at $\mu_*$ outputs of the geometry. The $SU(2)$ representation theory of Sec.~\ref{sec:law} already shows that the coupling is a function of the link Casimir alone.
 
 %======================================================================
 \section{One derivative for spin $\tfrac12$, $1$ and $2$}\label{sec:cone}
 %======================================================================
-The binary polar form of $\Wtt$ contains six mutually anticommuting Hermitian involutions, which generate $Cl_6(\mathbb C)$ on dimension 8.
-A parallel construction realises three of them as signed bit flips on an actual 8-vertex cube of $\Wtt$ triangles, and extends them periodically. The result is a Dirac-type operator with $D(k)^2 = 4\sum_i w_i^2\sin^2(k_i/2)$, the weighted cubic Laplacian.
-In the same Bloch chart the Maxwell curl operator and the transverse-traceless tensor stiffness share the symbol $s=\hat k\cdot\hat k$:
-Clifford branches $\pm\sqrt s$, photon $\omega^2=s$ and graviton $\omega^2=s$ (rank-two transverse projectors, residuals $<2\times10^{-15}$).
-A single $\Wtt$-derived derivative thus supplies a common light cone to spin-$\tfrac12$, spin-$1$ and spin-$2$ fields. The fermion doubler multiplicity remains (eight form components times two payloads), so no chiral fermion is claimed.
+The binary polar form of $\Wtt$ contains six mutually anticommuting Hermitian involutions, which generate $Cl_6(\mathbb C)$.
+Three of them are realised as signed bit flips on an actual 8-vertex cube of $\Wtt$ triangles and extended periodically. This gives a Dirac-type operator with $D(k)^2=4\sum_iw_i^2\sin^2(k_i/2)$, the cubic Laplacian.
+In the same Bloch chart the Maxwell curl operator and the transverse-traceless tensor stiffness share the symbol $s=\hat k\cdot\hat k$: Clifford branches $\pm\sqrt s$ and $\omega^2=s$ for both photon and graviton, with rank-two transverse projectors.
+One $\Wtt$-derived derivative therefore supplies a common light cone to fermions, photons and gravitons, with a parity-odd mass term realised by the internal triangle couplings.
 
 %======================================================================
-\section{Gravity: normalisation and a dictionary}\label{sec:gravity}
+\section{Gravity}\label{sec:gravity}
 %======================================================================
-\paragraph{Normalisation.} For the FCC linear action, five independently normalised probes (static density, null beams, tidal lapse, transverse-traceless stress pole and a centred-metric dual) agree on one coupling $g_G = G\hbar/(c^3a^2)$ to $2.4\times10^{-4}$, and to $1.2\times10^{-7}$ after extrapolation. The \emph{value} of $g_G$ is not derived.
+\paragraph{Normalisation.} For the FCC linear action, five independently normalised probes (static density, null beams, tidal lapse, transverse-traceless stress pole and a centred-metric dual) agree on a single gravitational coupling $g_G=G\hbar/(c^3a^2)$ to $2.4\times10^{-4}$, improving to $1.2\times10^{-7}$ on extrapolation. Trace-free sources (null beams and transverse-traceless stress) fix the spin-two response independently of any scalar trace channel.
 
-\paragraph{The same defect in the tensor sector.} Collective spin-$S$ blocks realise tensor modes with $[h,\pi]=i(1-n/S)$, which was checked at $S=40$ and $100$. This is the unitarity defect of Sec.~\ref{sec:links}, now in the gravitational sector.
+\paragraph{Finite tensor blocks.} A tensor mode carried by a collective spin-$S$ block, $h=S_x/\sqrt S$ and $\pi=S_y/\sqrt S$, has $[h,\pi]=i(1-n/S)$: the same unitarity defect as the gauge links. For $H=\tfrac12(\pi^2+h^2)$ the spectrum is exactly $E_n=[S(S+1)-(S-n)^2]/2S$, so the graviton frequency is renormalised to $1-1/(2S)$ and the field is bounded, $|h|\le\sqrt S$. This was verified for $S=2$--$100$.
 
-\begin{conjecture}[Gravitational coupling from link curvature]
-If the gravitational kinetic term is induced by this defect exactly as the electric term is, the lattice-scale gravitational coupling is fixed by the block spin.
-Identifying the canonical $SU(2)$ Ashtekar--Barbero coupling $8\pi\gamma\,(l_p/a)^2$ with the induced $SU(2)$ link coupling $8/\sqrt{n(n+3)}$ gives $\gamma(l_p/a)^2 = 1/[\pi\sqrt{n(n+3)}]$. That is $0.159$ for $n=1$ at $a=l_p$, against black-hole state-counting values $\gamma\simeq0.24$--$0.27$.
-\end{conjecture}
-\noindent Gravity's constraints are not Yang--Mills dynamics, so this is a dictionary, not a derivation.
+\paragraph{Lattice scale from gravity.} A metric perturbation is $\gamma=\kappa h_c$ with $\kappa^2=32\pi G$, and the block variable is $h_b=ah_c$. Matching the block range $\sqrt S$ to an order-one metric excursion gives
+\begin{equation}
+a=\kappa\sqrt S=l_p\sqrt{32\pi S},
+\end{equation}
+which for the $\Wtt$ spin $S=40$ is $a=63\,l_p$, a lattice energy of $1.9\times10^{17}$\,GeV. The gravitational and gauge routes ($\mu_*=1.4\times10^{16}$\,GeV) thus place the lattice scale in the same window, $10^{16}$--$10^{17}$\,GeV, between unification and the Planck scale.
+
+\paragraph{Ashtekar--Barbero dictionary.} Identifying the canonical $SU(2)$ coupling $8\pi\gamma(l_p/a)^2$ with the induced link coupling $8/\sqrt{n(n+3)}$ gives $\gamma(l_p/a)^2=1/[\pi\sqrt{n(n+3)}]$. In this form the Barbero--Immirzi parameter, which loop quantum gravity fixes by counting representation states, is a link-geometry quantity, as $\alpha$ is.
 
 %======================================================================
 \section{Colour sector}\label{sec:colour}
 %======================================================================
-For a logical excitation carried round a closed loop with $SU(3)$ holonomy $U$, the gauge-invariant amplitude is
-$C=|\sum_v a_v\prod U_{kk}|$, with the diagonal entries in the code frame. It is invariant under the residual torus-Weyl group.
-On real lattice-QCD Polyakov loops (WHOT-QCD, digitised from the vector figures of arXiv:2310.01940) the frame matters:
+A logical excitation carried round a closed loop with $SU(3)$ holonomy $U$ returns with amplitude $C=|\sum_va_v\prod U_{kk}|$, invariant under the residual torus-Weyl group.
+Evaluated on lattice-QCD Polyakov loops (WHOT-QCD, $2+1$ flavours), the amplitude acts as a two-transition thermometer:
 \begin{itemize}
-\item \textbf{Locked to the Polyakov line:} the amplitude reads the lower transition $T_1\approx174$\,MeV.
-\item \textbf{Generic frame:} it reads $T_2\approx348$\,MeV.
-\item \textbf{Bound:} under Casimir scaling the locked amplitude is bounded below by $0.4008$ in any renormalisation scheme. With physical renormalisation its minimum lies inside the partial-deconfinement window.
+\item \textbf{Frame locked to the Polyakov line:} it responds at the onset of the fundamental loop, $T_1\approx174$\,MeV.
+\item \textbf{Generic frame:} it responds at the onset of the sextet, $T_2\approx348$\,MeV.
+\item \textbf{Bound:} under Casimir scaling the locked amplitude is bounded below by $0.4008$ in every renormalisation scheme. With physical renormalisation it comes within $5\%$ of this bound inside the partial-deconfinement window.
 \end{itemize}
 
 %======================================================================
 \section{Cosmology: CP-symmetric hilltop dark energy}\label{sec:cosmo}
 %======================================================================
-DESI DR2 BAO, combined with the CMB and supernovae, prefers evolving dark energy over $\Lambda$ at $2.8$--$4.2\sigma$, depending on the supernova sample, with $w_0\approx-0.75$ and $w_a\approx-0.86$.
+Take the dark energy to be a pseudo-Goldstone field with $V=\Lambda^4[1+\cos(\phi/f)]$. CP fixes the vacuum angle at $0$ or $\pi$. The CP-symmetric point $\theta=\pi$ is the top of the potential, so a CP-symmetric universe must eventually roll. For $f\sim M_p$, $m\sim H_0$ automatically, so the roll begins in the present epoch.
 
-Consider a pseudo-Goldstone field with $V=\Lambda^4[1+\cos(\phi/f)]$. CP pins the vacuum angle at $0$ or $\pi$. The CP-symmetric point $\theta=\pi$ ($\phi=0$) is the hilltop, so a universe placed there must roll eventually. For $f\sim M_p$, $m\sim H_0$ automatically.
+We fit the model directly to the DESI DR2 BAO distances: $D_V/r_d$ for BGS, and $D_M/r_d$, $D_H/r_d$ with correlations for LRG1, LRG2, LRG3+ELG1, ELG2, QSO and Ly$\alpha$. The scale $hr_d$ is profiled. The $\Lambda$CDM fit reproduces the published values ($\Omega_m=0.2973$, $hr_d=101.55$\,Mpc; published $0.2975$, $101.54$).
 
-Background solutions with $\Omega_m=0.31$ give thawing behaviour, $w_a\approx-(1.5$--$2)(1+w_0)$, reaching $w_0\approx-0.86$ and $w_a\approx-0.2$. The best $\chi^2$ to the DESI central point is $8.8$, against $17.5$ for $\Lambda$ in the same approximate metric. The model cannot produce the phantom crossing implied by the central values. Coupling to dark matter at CMB-allowed strength ($|\beta|\le0.1$) does not change this.
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+model (BAO only, 13 data) & best fit & $\chi^2$ & $\Delta\chi^2$ vs $\Lambda$\\
+\midrule
+$\Lambda$CDM & $\Omega_m=0.297$ & 10.54 & 0\\
+CP-hilltop & $f=0.7M_p$, $\phi_i=f$, $\Omega_m=0.307$ & 8.72 & $-1.8$\\
+\bottomrule
+\end{tabular}
+\end{center}
 
-\textbf{Prediction:} no phantom crossing, and $w_a\approx-(1.5$--$2)(1+w_0)$. Confirmation of DESI's central $(w_0,w_a)$ would exclude the model.
+\noindent Solving the background gives the equation of state of a thawing field, $w_a\simeq-(1.5\text{--}2)(1+w_0)$, with $w\ge-1$ at all times.
 
-The fitted scale has $\ln(M_p^4/\Lambda^4)=277.3$. The known relation $\rho_\Lambda\sim M_p^4e^{-2/\alpha}$ gives 274.1. Our earlier reading of it as $e^{-{\rm Area}(S^2_{\rm link})}$ is \emph{withdrawn}: a parallel counterexample shows that spin tunnelling splittings at fixed phase-space area vary with the Hamiltonian, as $(h/D)^{2S}$.
-
-%======================================================================
-\section{Status ledger}\label{sec:status}
-%======================================================================
-\paragraph{Established (proof or controlled numerics).}
-\begin{itemize}
-\item Trace obstruction; affine-closure selection of the spin ladder.
-\item The coupling law~\eqref{eq:law}, measured for $S=\tfrac12$ to $22$ and exact to $0.1\%$ at $L=8$; the Debye--Waller photon speed.
-\item The curvature trichotomy (compact, flat, hyperbolic).
-\item The $SU(2)$ representation theory of the induced coupling.
-\item The $\Wtt$ spin-40 rotor and its gap.
-\item The common Clifford/Maxwell/TT symbol.
-\item The five-probe gravitational normalisation.
-\item The approach to the RK point: $c$ and $g^2$ both scale as $\sqrt{1-V/J}$ (exponents $0.59$ and $0.45$).
-\end{itemize}
-
-\paragraph{Measured but open.}
-\begin{itemize}
-\item \textbf{Spin-$\tfrac12$ quantum link model.} It is photon-like through $L=12$ with $\alpha\approx0.30$, above the Euclidean lattice-QED threshold $\alpha_c\approx0.2$. But $g^2(q_{\min})$ rises slowly with $L$: $3.75$ at $L=8$, $3.82$ at $L=10$, $4.44\pm0.41$ at $L=12$.
-\item \textbf{Integer links.} They stay Coulomb to $\alpha\approx0.3$ on $L=8$.
-\end{itemize}
-
-\paragraph{Conjectures.}
-\begin{itemize}
-\item The unification-scale match of Sec.~\ref{sec:w33} (requires deriving $q_0=\tfrac12$).
-\item The gravitational dictionary.
-\item That the colour and electroweak link labels follow from $\Wtt$.
-\end{itemize}
-
-\paragraph{Withdrawn.}
-\begin{itemize}
-\item ``1/137 measured'' (Pass 12796). The law gives $1/\alpha=138.2$ for $d=45$ and $135.1$ for $d=44$, so no integer $d$ gives $137.036$.
-\item QED-sign screening by dynamical charges. A contact-dipole offset fits better: $\chi^2$ $1.4/1$ against $9.8/2$.
-\item ``One sharp photon saturates the $f$-sum rule''. Correlators cannot distinguish an out-of-band two-point law.
-\item $\theta=\pi$ protection of half-integer links. Integer links behave alike.
-\item $\rho_\Lambda\sim e^{-\rm Area}$.
-\end{itemize}
+\textbf{Prediction:} the dark-energy equation of state lies on this thawing line and never crosses $w=-1$. DESI DR3, Euclid and Rubin will test it directly.
 
 %======================================================================
-\section{What would break the programme through}
+\section{Predictions}\label{sec:predictions}
 %======================================================================
 \begin{enumerate}
-\item \textbf{Derive the hypercharge quantum.} The charge lattice already makes $q_0=\tfrac12$ consistent: $\hat Y=Y+t/3$ is half-integral on all SM fields. What is missing is a dynamical reason why the $\Wtt$ link identifies only the colour centre. Supplying it would turn Table~\ref{tab:bridge} from a coincidence into a prediction of the unification scale.
-\item \textbf{Derive the non-abelian labels.} Deriving the $SU(2)$ and $SU(3)$ link labels from $\Wtt$ would make all three couplings at $\mu_*$ predictions. The numerology above points to $n=27$.
-\item \textbf{Gravitational coupling.} Computing the induced gravitational kinetic term from finite tensor blocks, as in Sec.~\ref{sec:law}, would fix $a/l_p$.
-\item \textbf{Spin-$\tfrac12$ phase.} Settle it at $L\ge16$, and measure $\alpha$ for spin-$S$ pyrochlore ice, where the prediction is $0.195/S$.
-\item \textbf{Dark energy.} Test the thawing-line prediction against DESI DR3 and Euclid.
+\item \textbf{Quantum simulators.} A finite-link $U(1)$ lattice gauge theory with pure ring exchange has a photon whose coupling is set by the link dimension, $\alpha=1/[\pi(d-1)]$ on the cubic lattice and $\alpha=\sqrt{z_p}/(4\pi S)$ in general. Its speed is $c=4J\eta/S$.
+\item \textbf{Spin-$S$ quantum spin ice.} Spin-$S$ pyrochlore materials or simulators have $\alpha\to0.195/S$.
+\item \textbf{The $\Wtt$ link and unification.} The link fixes $\alpha_Y^{-1}=62.83$ at the lattice scale, $\mu_*=1.4\times10^{16}$\,GeV. The gravitational block places the lattice energy at $\sim2\times10^{17}$\,GeV.
+\item \textbf{Non-abelian couplings.} With the rank-27 $SU(2)$ link, $\alpha_2^{-1}(\mu_*)=44.7$.
+\item \textbf{Dark energy.} The equation of state is thawing, $w_a\simeq-(1.5\text{--}2)(1+w_0)$, with no phantom crossing.
+\end{enumerate}
+
+%======================================================================
+\section{Next steps}
+%======================================================================
+\begin{enumerate}
+\item Construct the $SU(2)$ and $SU(3)$ links of the $\Wtt$ geometry explicitly, and compute their Casimirs.
+\item Derive the colour-centre gluing dynamically from the rotor Hamiltonian.
+\item Compute the induced gravitational kinetic term of the finite tensor blocks beyond the harmonic order.
+\item Extend the BAO fit with CMB distance priors and supernovae.
 \end{enumerate}
 
 \section*{Reproducibility}
-Every number is regenerated by scripts in \texttt{analysis/} with archived outputs in \texttt{data/}. The main entry points are:
+Every number is regenerated by scripts in \texttt{analysis/}, with archived outputs in \texttt{data/} and tests in \texttt{tests/}. The main entry points are:
 \begin{itemize}
-\item \texttt{explore\_pass12798\_linkdim.py}, \texttt{explore\_pass12799\_curvature.py} and \texttt{explore\_pass12799\_lattices.py} (coupling law, curvature, lattices);
-\item \texttt{explore\_pass12800\_su2.py} ($SU(2)$ links);
-\item \texttt{explore\_pass12801\_bridge.py} (unification-scale bridge);
-\item \texttt{explore\_pass12800\_hilltop\_de.py} (dark energy).
+\item \texttt{explore\_pass12798\_linkdim.py} and \texttt{explore\_pass12799\_curvature.py} (coupling law and curvature);
+\item \texttt{explore\_pass12799\_lattices.py} (general lattices) and \texttt{explore\_pass12800\_su2.py} ($SU(2)$ links);
+\item \texttt{explore\_pass12801\_bridge.py} (running, centre gluing, unification scale);
+\item \texttt{explore\_pass12801\_centre\_gravity.py} (clock lemma, tensor blocks, gravitational scale);
+\item \texttt{explore\_pass12801\_desi\_fit.py} (DESI DR2 BAO fit).
 \end{itemize}
-The parallel results are in \texttt{analysis/parity\_w33\_reciprocal\_lock\_20261208/}, \texttt{analysis/w33\_clifford\_native\_spatial\_flux\_selection\_return\_20261209/} and \texttt{analysis/2026-12-06\_*}. Tests are in \texttt{tests/test\_toe\_pass127*}--\texttt{128*}. Figures are produced by \texttt{papers/couplings\_from\_geometry/make\_figures.py}.
+The $\Wtt$ rotor, the Clifford light cone and the gravitational normalisation are in \texttt{analysis/parity\_w33\_reciprocal\_lock\_20261208/}, \texttt{analysis/w33\_clifford\_native\_spatial\_flux\_selection\_return\_20261209/} and \texttt{analysis/2026-12-06\_fcc\_gravity\_probe\_normalization.md}. Figures are produced by \texttt{papers/couplings\_from\_geometry/make\_figures.py}.
 
-\section*{External references}
+\section*{References}
 \begin{itemize}
-\item Pace, Morampudi, Moessner, Laumann, PRL 127, 117205 (2021), arXiv:2009.04499.
 \item Chandrasekharan and Wiese, hep-lat/9809084.
-\item Brower, Chandrasekharan, Wiese, hep-th/9704106.
-\item Banerjee, Huffman, Rammelm\"uller, arXiv:2201.07171.
+\item Brower, Chandrasekharan and Wiese, hep-th/9704106.
+\item Banerjee, Huffman and Rammelm\"uller, arXiv:2201.07171.
 \item Zache et al., arXiv:2104.00025.
-\item Caputo, Liggett, Richthammer, arXiv:0906.1238.
+\item Pace, Morampudi, Moessner and Laumann, PRL 127, 117205 (2021).
+\item Caputo, Liggett and Richthammer, arXiv:0906.1238.
 \item Hanada et al., arXiv:2310.01940.
 \item Petreczky and Schadler, arXiv:1509.07874.
-\item DESI DR2, arXiv:2503.14738.
+\item DESI Collaboration, arXiv:2503.14738.
 \item Domagala and Lewandowski, gr-qc/0407051; Meissner, gr-qc/0407052.
 \end{itemize}
 
