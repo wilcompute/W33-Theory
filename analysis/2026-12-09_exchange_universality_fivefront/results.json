@@ -1,0 +1,429 @@
+{
+  "color": [
+    {
+      "k": 0,
+      "amplitude": 9,
+      "terms": 81,
+      "numerator": 81
+    },
+    {
+      "k": 1,
+      "amplitude": 16,
+      "terms": 1296,
+      "numerator": 1296
+    },
+    {
+      "k": 2,
+      "amplitude": 9,
+      "terms": 81,
+      "numerator": 81
+    }
+  ],
+  "weak": [
+    {
+      "k": 0,
+      "amplitude": 4,
+      "terms": 16,
+      "numerator": 16
+    },
+    {
+      "k": 1,
+      "amplitude": 4,
+      "terms": 16,
+      "numerator": 16
+    }
+  ],
+  "physical_dimension": 12,
+  "edges": [
+    [
+      0,
+      3,
+      9,
+      "C"
+    ],
+    [
+      0,
+      1,
+      4,
+      "W"
+    ],
+    [
+      0,
+      4,
+      36,
+      "Q"
+    ],
+    [
+      1,
+      4,
+      9,
+      "C"
+    ],
+    [
+      1,
+      2,
+      4,
+      "W"
+    ],
+    [
+      1,
+      5,
+      36,
+      "Q"
+    ],
+    [
+      2,
+      5,
+      9,
+      "C"
+    ],
+    [
+      3,
+      6,
+      16,
+      "C"
+    ],
+    [
+      3,
+      4,
+      4,
+      "W"
+    ],
+    [
+      3,
+      7,
+      64,
+      "Q"
+    ],
+    [
+      4,
+      7,
+      16,
+      "C"
+    ],
+    [
+      4,
+      5,
+      4,
+      "W"
+    ],
+    [
+      4,
+      8,
+      64,
+      "Q"
+    ],
+    [
+      5,
+      8,
+      16,
+      "C"
+    ],
+    [
+      6,
+      9,
+      9,
+      "C"
+    ],
+    [
+      6,
+      7,
+      4,
+      "W"
+    ],
+    [
+      6,
+      10,
+      36,
+      "Q"
+    ],
+    [
+      7,
+      10,
+      9,
+      "C"
+    ],
+    [
+      7,
+      8,
+      4,
+      "W"
+    ],
+    [
+      7,
+      11,
+      36,
+      "Q"
+    ],
+    [
+      8,
+      11,
+      9,
+      "C"
+    ],
+    [
+      9,
+      10,
+      4,
+      "W"
+    ],
+    [
+      10,
+      11,
+      4,
+      "W"
+    ]
+  ],
+  "triangles": 12,
+  "triangle_trace_cos_coefficient": 160512,
+  "determinant_effective": {
+    "color_third_order_numerator": 1296,
+    "weak_second_order_numerator": 16,
+    "color_magnitude_at_Delta1": 81,
+    "weak_magnitude_at_Delta1": 4
+  },
+  "charge": [
+    0,
+    3,
+    6,
+    -2,
+    1,
+    4,
+    -4,
+    -1,
+    2,
+    -6,
+    -3,
+    0
+  ],
+  "twist_tests": [
+    {
+      "phase": 0,
+      "trace3": 160512,
+      "gauge_residual": 0
+    },
+    {
+      "phase": 0.2,
+      "trace3": 157312.4465424534,
+      "gauge_residual": 0
+    },
+    {
+      "phase": 0.7,
+      "trace3": 122766.34916540781,
+      "gauge_residual": 0
+    },
+    {
+      "phase": 1.3,
+      "trace3": 42936.77198018976,
+      "gauge_residual": 0
+    },
+    {
+      "phase": 3.141592653589793,
+      "trace3": -160512,
+      "gauge_residual": 0
+    }
+  ],
+  "spinor": {
+    "matter": {
+      "nu^c": {
+        "y6": 0,
+        "k": 0,
+        "l": 0,
+        "dim": 1
+      },
+      "u^c": {
+        "y6": -4,
+        "k": 2,
+        "l": 0,
+        "dim": 3
+      },
+      "Q": {
+        "y6": 1,
+        "k": 1,
+        "l": 1,
+        "dim": 6
+      },
+      "L": {
+        "y6": -3,
+        "k": 3,
+        "l": 1,
+        "dim": 2
+      },
+      "e^c": {
+        "y6": 6,
+        "k": 0,
+        "l": 2,
+        "dim": 1
+      },
+      "d^c": {
+        "y6": 2,
+        "k": 2,
+        "l": 2,
+        "dim": 3
+      }
+    },
+    "even": 16,
+    "odd": 16,
+    "linkParity": [
+      60,
+      60
+    ],
+    "transfers": 16,
+    "weak_doublets": 4,
+    "mirror_by_complement": true
+  },
+  "category": {
+    "fusion_growth_ratio": 1.6180339887496482,
+    "braidResidual": 1.5700924586837752e-16,
+    "gauss_sum": [
+      -0.5877852522924729,
+      0.8090169943749476
+    ],
+    "mirror_gauss_sum": [
+      -0.5877852522924729,
+      -0.8090169943749476
+    ],
+    "central_charge_mod8": [
+      2.8,
+      -2.8
+    ],
+    "CY_CP2_normalized": [
+      [
+        -0.5877852522924729,
+        0.8090169943749476
+      ],
+      [
+        -0.5877852522924729,
+        -0.8090169943749476
+      ]
+    ],
+    "CY_signature_zero_phase": 1
+  },
+  "information": {
+    "erasureChecks": 243,
+    "ground_single_site_entropy": "ln3",
+    "ground_CMI_all_three": "ln3",
+    "rows": [
+      {
+        "E": 1,
+        "linear_susceptibility": 2,
+        "quartic": 0,
+        "tests": [
+          {
+            "f": 0.1,
+            "E0": -0.009999019894197755,
+            "quartic": 0.009801058022465557
+          },
+          {
+            "f": 0.05,
+            "E0": -0.0024999844530258913,
+            "quartic": 0.002487515857463318
+          },
+          {
+            "f": 0.025,
+            "E0": -0.000624999756164455,
+            "quartic": 0.0006242189953820086
+          }
+        ]
+      },
+      {
+        "E": 2,
+        "linear_susceptibility": 2,
+        "quartic": 0.5,
+        "tests": [
+          {
+            "f": 0.1,
+            "E0": -0.009950493836207795,
+            "quartic": 0.49506163792206725
+          },
+          {
+            "f": 0.05,
+            "E0": -0.002496882788171068,
+            "quartic": 0.49875389262918335
+          },
+          {
+            "f": 0.025,
+            "E0": -0.0006248048094750283,
+            "quartic": 0.49968774392783455
+          }
+        ]
+      },
+      {
+        "E": 4,
+        "linear_susceptibility": 2,
+        "quartic": 0.75,
+        "tests": [
+          {
+            "f": 0.1,
+            "E0": -0.00992622420478291,
+            "quartic": 0.737757952170917
+          },
+          {
+            "f": 0.05,
+            "E0": -0.002495331928708597,
+            "quartic": 0.7468914066245668
+          },
+          {
+            "f": 0.025,
+            "E0": -0.0006247073360234506,
+            "quartic": 0.7492197799668919
+          }
+        ]
+      },
+      {
+        "E": 8,
+        "linear_susceptibility": 2,
+        "quartic": 0.875,
+        "tests": [
+          {
+            "f": 0.1,
+            "E0": -0.009914088128078747,
+            "quartic": 0.8591187192125495
+          },
+          {
+            "f": 0.05,
+            "E0": -0.0024945564938007245,
+            "quartic": 0.870960991884162
+          },
+          {
+            "f": 0.025,
+            "E0": -0.0006246585992771842,
+            "quartic": 0.8739858504086538
+          }
+        ]
+      }
+    ]
+  },
+  "RG": {
+    "Z_N": [
+      {
+        "N": 5,
+        "ratio": 2.618033988749895
+      },
+      {
+        "N": 9,
+        "ratio": 3.5320888862379554
+      },
+      {
+        "N": 17,
+        "ratio": 3.8649444588087123
+      },
+      {
+        "N": 65,
+        "ratio": 3.990663269435298
+      }
+    ],
+    "U1_ratio": 4,
+    "SU2_j1_to_jhalf_ratio": 2.6666666666666665,
+    "scale_parameter_survives_after_area_rescaling": true
+  },
+  "clock": {
+    "spin40_clock_counts": [
+      27,
+      27,
+      27
+    ],
+    "minimum_dimension_if_color_resolved_multiplicity_one_per_grade": 189,
+    "scalar_center_trivial": true
+  }
+}
