@@ -1,0 +1,10 @@
+function matter(){
+const ck=(x,m)=>{if(!x)throw Error(m)},gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),rows=[];
+for(let n=2;n<=6;n++){let sets=[],count=0;function rec(a,start,sum,cube){if(a.length===n-1){let x=-sum;if(x<start||x>12||!x||a.includes(-x)||cube+x**3!==0)return;let b=[...a,x];if(b.reduce((g,q)=>gcd(g,q),0)!==1)return;let rev=b.map(x=>-x).reverse();if(b.join(",")>rev.join(","))return;sets.push(b);return;}for(let x=start;x<=12;x++){if(!x||a.includes(-x))continue;rec([...a,x],x,sum+x,cube+x**3);}}rec([],-12,0,0);rows.push({fields:n,primitiveChiralSolutionsUpToSign:sets.length,examples:sets.slice(0,10)});}
+ck(rows[0].primitiveChiralSolutionsUpToSign===0&&rows[1].primitiveChiralSolutionsUpToSign===0&&rows[2].primitiveChiralSolutionsUpToSign===0&&rows[3].primitiveChiralSolutionsUpToSign>0,"minimal");
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],unit=a=>a.map(x=>x/Math.hypot(...a)),d=(x,y,z,m)=>[Math.sin(x),Math.sin(y),Math.cos(z)-m+2-Math.cos(x)-Math.cos(y)],angle=(a,b,c)=>2*Math.atan2(dot(a,cross(b,c)),1+dot(a,b)+dot(b,c)+dot(c,a));
+function chern(z,m){let N=41,v=Array.from({length:N},(_,i)=>Array.from({length:N},(_,j)=>unit(d(2*Math.PI*i/N,2*Math.PI*j/N,z,m))));let sum=0;for(let i=0;i<N;i++)for(let j=0;j<N;j++){let a=v[i][j],b=v[(i+1)%N][j],c=v[(i+1)%N][(j+1)%N],e=v[i][(j+1)%N];sum+=angle(a,b,c)+angle(a,c,e);}return sum/(4*Math.PI);}
+let slices=[];for(let m of [-.5,0,.5]){let k=Math.acos(m),r=[];for(let z of [-Math.PI,-(Math.PI+k)/2,-k/2,0,k/2,(Math.PI+k)/2,Math.PI]){let c=chern(z,m);ck(Math.abs(c-(Math.cos(z)<m?-1:0))<1e-9,"Chern");r.push({z,degree:c});}slices.push({m,nodes:[-k,k],chirality:[1,-1],slices:r});}
+return {chargeSearch:{absoluteBound:12,rows},weyl:{model:"sin kx, sin ky, cos kz - m +2 - cos kx -cos ky",slices,scope:"map degree, not lower-band Berry sign convention; node charge cancellation, no isolated chirality in this periodic free two-band model"}};
+}
+console.log(JSON.stringify(matter(),null,2));
