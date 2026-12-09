@@ -1,0 +1,193 @@
+{
+  "twistExponents": [
+    0,
+    2,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "subgroups": [
+    {
+      "H": [
+        [
+          0,
+          0
+        ]
+      ],
+      "orth": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "lagrangian": false
+    },
+    {
+      "H": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "orth": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "lagrangian": true
+    },
+    {
+      "H": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "orth": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "lagrangian": true
+    }
+  ],
+  "LagrangianCount": 2,
+  "modularSChecks": 18,
+  "E6CentralCharge": 6,
+  "A2CentralCharge": 2,
+  "E8CentralCharge": 8,
+  "weightOneStates": 248,
+  "alternatives": "E6 plus its reverse, or extra holomorphic sectors; modular cancellation alone does not imply rank eight",
+  "E6Copies": [
+    {
+      "copies": 1,
+      "zeroTwist": 1,
+      "gauss": [
+        1,
+        0,
+        2
+      ],
+      "phase": "0,-1"
+    },
+    {
+      "copies": 2,
+      "zeroTwist": 1,
+      "gauss": [
+        1,
+        4,
+        4
+      ],
+      "phase": "-1,0"
+    },
+    {
+      "copies": 3,
+      "zeroTwist": 9,
+      "gauss": [
+        9,
+        12,
+        6
+      ],
+      "phase": "0,1"
+    },
+    {
+      "copies": 4,
+      "zeroTwist": 33,
+      "gauss": [
+        33,
+        24,
+        24
+      ],
+      "phase": "1,0"
+    },
+    {
+      "copies": 5,
+      "zeroTwist": 81,
+      "gauss": [
+        81,
+        72,
+        90
+      ],
+      "phase": "0,-1"
+    },
+    {
+      "copies": 6,
+      "zeroTwist": 225,
+      "gauss": [
+        225,
+        252,
+        252
+      ],
+      "phase": "-1,0"
+    }
+  ]
+}
