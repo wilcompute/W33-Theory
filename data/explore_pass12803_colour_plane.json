@@ -1,0 +1,29 @@
+{
+ "log10_mu_star": 16.013627159856824,
+ "inv_alpha2_link": 44.70564719608245,
+ "inv_alpha3_link": 45.308693596555905,
+ "prediction": {
+  "sin2thetaW": 0.22568777684718866,
+  "alpha_s": 0.11346433581448334,
+  "inv_alpha_em": 127.03222920537821
+ },
+ "measured": {
+  "sin2thetaW": 0.23122,
+  "alpha_s": 0.118,
+  "inv_alpha_em": 127.951
+ },
+ "incidence_graph": {
+  "n_vertices": 26,
+  "degree": [
+   4
+  ],
+  "spectrum": {
+   "-4.0": 1,
+   "-1.732051": 12,
+   "1.732051": 12,
+   "4.0": 1
+  },
+  "laplacian_gap": 2.26794919243112,
+  "gap_pred": 2.267949192431123
+ }
+}

@@ -79,3 +79,11 @@ def test_su3_link_family():
     m = o["multiplets"]["2"]; assert abs(m["top_C2"] - 12.0) < 1e-8 and m["dim"] == 175 and m["min_flux_casimir"] < 1e-10
     for f in o["ferromagnet"]: assert abs(f["ratio"] - 0.5) < 1e-8
     assert {f["ground_deg"] for f in o["ferromagnet"]} == {175, 980} and 25 < o["n_required_for_SM_alpha3_at_mu_star"] < 27
+
+
+def test_colour_plane_link_and_predictions():
+    o = L("explore_pass12803_colour_plane.json")
+    g = o["incidence_graph"]; assert g["n_vertices"] == 26 and g["degree"] == [4] and abs(g["laplacian_gap"] - (4 - 3 ** 0.5)) < 1e-9
+    assert g["spectrum"] == {"-4.0": 1, "-1.732051": 12, "1.732051": 12, "4.0": 1}
+    p = o["prediction"]
+    assert abs(p["sin2thetaW"] / 0.23122 - 1) < 0.03 and abs(p["alpha_s"] / 0.118 - 1) < 0.05 and abs(p["inv_alpha_em"] / 127.951 - 1) < 0.01
