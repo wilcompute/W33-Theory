@@ -1,0 +1,22 @@
+function cubeTransfer(){
+const R=n=>Array.from({length:n},(_,i)=>i),pc=x=>{let n=0;while(x){x&=x-1;n++}return n},assert=(x,m)=>{if(!x)throw Error(m||"assert")};
+let masks=R(512).filter(x=>pc(x)===4),index=new Int16Array(512).fill(-1);masks.forEach((x,i)=>index[x]=i);let N=masks.length,mat=new Uint32Array(N*N*16),markedF2=new Float64Array(N*N*16),markedFlip=new Float64Array(N*N*16),choices=new Map(),valid=0,trans=0,sh=(i,d)=>d===0?(i%3+1)%3+3*Math.floor(i/3):(i+3)%9,back=(i,d)=>d===0?(i%3+2)%3+3*Math.floor(i/3):(i+6)%9;
+for(let h=0;h<2**18;h++){let plus=0,minus=0,ok=true;for(let i of R(9)){let d=0;for(let j=0;j<2;j++)d+=(h>>(2*back(i,j)+j)&1)-(h>>(2*i+j)&1);if(Math.abs(d)>1){ok=false;break}if(d===1)plus|=1<<i;if(d===-1)minus|=1<<i}if(!ok)continue;valid++;let wx=0,wy=0;for(let i of [0,3,6])wx+=h>>(2*i)&1;for(let i of [0,1,2])wy+=h>>(2*i+1)&1;let fx=0,flips=0;for(let i of R(9)){fx+=h>>(2*i)&1;let a=h>>(2*i)&1,b=h>>(2*sh(i,0)+1)&1,c=h>>(2*sh(i,1))&1,d=h>>(2*i+1)&1;flips+=+(a===b&&c===d&&a!==c)}let free=511^(plus|minus);for(let s=free;;s=(s-1)&free){let a=minus|s,b=plus|s,ia=index[a],ib=index[b];if(ia>=0&&ib>=0){let k=(ia*N+ib)*16+wx*4+wy;mat[k]++;if(!choices.has(k))choices.set(k,[]);choices.get(k).push(h);markedF2[k]+=fx*fx;markedFlip[k]+=flips;trans++}if(!s)break}}
+let list=R(N*N).map(i=>R(16).filter(j=>mat[16*i+j]).map(j=>[j>>2,j&3,mat[16*i+j]])),prefix=new Float64Array(N*N),count=0,f2=0,flip=0,nonzero=list.filter(a=>a.length).length;
+for(let a=0;a<N;a++)for(let b=0;b<N;b++){let ab=list[a*N+b];if(!ab.length)continue;for(let c=0;c<N;c++){let bc=list[b*N+c];if(!bc.length)continue;let ca=(c*N+a)*16;for(let [x,y,m] of ab)for(let [u,v,n] of bc){let i=4-x-u,j=4-y-v;if(i>=0&&i<4&&j>=0&&j<4){let k=(a*N+b)*16+4*x+y,z=n*mat[ca+4*i+j];count+=m*z;f2+=markedF2[k]*z;flip+=markedFlip[k]*z}}}prefix[a*N+b]=count}
+assert(Number.isSafeInteger(count));
+let seed=921381,rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return (seed+.5)/4294967296},find=(a,x)=>{let l=0,h=a.length-1;while(l<h){let m=(l+h)>>1;if(a[m]>x)h=m;else l=m+1}return l},pick=k=>choices.get(k)[Math.floor(rng()*mat[k])],samples=5000,acc=Array.from({length:5},()=>[0,0]),phase=[[1,0],[-.5,Math.sqrt(3)/2],[-.5,-Math.sqrt(3)/2]],norm=a=>a[0]**2+a[1]**2;
+let idx=(x,y,z)=>((x+3)%3)+3*((y+3)%3)+9*((z+3)%3),shift=(v,d)=>idx(v%3+(d===0?1:0),Math.floor(v/3)%3+(d===1?1:0),Math.floor(v/9)+(d===2?1:0)),faces=[];
+for(let v of R(27))for(let a=0;a<3;a++)for(let b=a+1;b<3;b++)faces.push({a,b,z:Math.floor(v/9),es:[3*v+a,3*shift(v,a)+b,3*shift(v,b)+a,3*v+b]});
+let flippable=(bits,f)=>{let [a,b,c,d]=f.es.map(i=>bits[i]);return a===b&&c===d&&a!==c};
+let obs=bits=>{let out=[0,0];for(let v of R(27)){let z=Math.floor(v/9);for(let j of [0,1])out[j]+=phase[z][j]*bits[3*v]}return out};
+let ho=bits=>{let out=[0,0];for(let f of faces)if(f.a===0&&f.b===2&&flippable(bits,f)){let sign=2*bits[f.es[0]]-1;for(let j of [0,1])out[j]+=sign*(phase[f.z][j]-phase[(f.z+1)%3][j])}return out};
+for(let it=0;it<samples;it++){let ab=find(prefix,rng()*count),a=Math.floor(ab/N),b=ab%N,weight=prefix[ab]-(ab?prefix[ab-1]:0),target=rng()*weight,sel=null;
+outer:for(let c=0;c<N;c++)for(let [x,y,m] of list[ab])for(let [u,v,n] of list[b*N+c]){let i=4-x-u,j=4-y-v;if(i<0||i>=4||j<0||j>=4)continue;let ca=(c*N+a)*16+4*i+j,w=m*n*mat[ca];if(target<w){sel={c,ks:[ab*16+4*x+y,(b*N+c)*16+4*u+v,ca]};break outer}target-=w}assert(sel);
+let hs=sel.ks.map(pick),zs=[masks[b],masks[sel.c],masks[a]],bits=new Uint8Array(81);for(let v of R(27)){let z=Math.floor(v/9),i=v%9;bits[3*v]=hs[z]>>(2*i)&1;bits[3*v+1]=hs[z]>>(2*i+1)&1;bits[3*v+2]=zs[z]>>i&1}
+for(let v of R(27)){let sum=0;for(let d of R(3)){let w=v;w=shift(shift(w,d),d);sum+=bits[3*v+d]-bits[3*w+d]}assert(sum===0)}
+let O=obs(bits),H=ho(bits),m3=0,nflip=0;for(let f of faces)if(flippable(bits,f)){nflip++;for(let i of f.es)bits[i]^=1;let q=ho(bits);m3+=norm(q.map((x,j)=>x-H[j]))/2;for(let i of f.es)bits[i]^=1}
+let vals=[norm(O),O[0]*H[0]+O[1]*H[1],norm(H),m3,nflip];vals.forEach((x,i)=>{acc[i][0]+=x;acc[i][1]+=x*x})}
+let moments=acc.map(([a,b])=>({mean:a/samples,se:Math.sqrt(Math.max(0,b/samples-(a/samples)**2)/(samples-1))}));return {count,samples,moments,exactM0:4.5*f2/count-72,exactM1:4.5*flip/count,positiveSupportMean:moments[3].mean/moments[2].mean,scope:"conditional exact-uniform transfer sampler (finite PRNG resolution), estimated moments, H O annihilates all zero modes; no pole identification"}}
+
+console.log(JSON.stringify(cubeTransfer(),null,2));
