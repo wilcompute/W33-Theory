@@ -1,0 +1,7 @@
+function clockSymmetry(){
+const R=n=>Array.from({length:n},(_,i)=>i),mul=(a,b)=>[a[0]*b[0]-a[1]*b[1]-a[2]*b[2]-a[3]*b[3],a[0]*b[1]+a[1]*b[0]+a[2]*b[3]-a[3]*b[2],a[0]*b[2]-a[1]*b[3]+a[2]*b[0]+a[3]*b[1],a[0]*b[3]+a[1]*b[2]-a[2]*b[1]+a[3]*b[0]],U=(a,t)=>[Math.cos(t),...R(3).map(i=>i===a?Math.sin(t):0)],norm=a=>Math.hypot(...a),angle=a=>Math.atan2(norm(a.slice(1)),a[0]),seq=[0,1,2,2,1,0],rows=[];
+for(let h of [.2,.1,.05,.025,.0125]){let out=[];for(let q0 of [[1,0,0],[1,1,1],[1,-1,1],[1,2,3]]){let q=q0.map(x=>x*h/norm(q0)),p=seq.reduce((a,i)=>mul(U(i,q[i]),a),[1,0,0,0]),e=angle(p),c=e/(6*h);out.push({q0,c,error:Math.abs(c-1/3)})}rows.push({h,maxError:Math.max(...out.map(x=>x.error)),out})}
+let anisotropic=[];for(let speeds of [[.2,1.1,2.7],[1,1,1],[0,0,3]]){let sum=R(3).map(i=>R(3).reduce((s,j)=>s+speeds[(i+j)%3],0));anisotropic.push({speeds,sum,limitingSpeed:sum[0]/3})}
+let staticBands=[];for(let phase of [.01,.1,.5]){let phi=Math.PI/2,L=3,values=R(L).map(j=>[-1,1].map(s=>2*Math.cos((phi+2*Math.PI*j+s*phase)/L))),c=R(L).map(j=>Math.abs(values[j][1]-values[j][0])/(2*phase)),pred=R(L).map(j=>2*Math.abs(Math.sin((phi+2*Math.PI*j)/L))/L);staticBands.push({phase,values,c,pred})}
+return {rows,anisotropic,staticBands,scope:"palindromic cycle cancels second order BCH; cyclic axis-permutation average assumes same Pauli frame, and static ring holonomy band selection not universal between bands"}}
+console.log(JSON.stringify(clockSymmetry(),null,2));

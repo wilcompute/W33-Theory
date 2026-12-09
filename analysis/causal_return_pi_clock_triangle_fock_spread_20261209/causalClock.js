@@ -1,0 +1,8 @@
+function causalClock(){
+const R=n=>Array.from({length:n},(_,i)=>i),add=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],sc=(a,s)=>a.map(x=>x*s),M=(a,b)=>a.map(r=>b[0].map((_,j)=>r.reduce((z,x,k)=>add(z,mul(x,b[k][j])),[0,0]))),I=[[[1,0],[0,0]],[[0,0],[1,0]]],dag=a=>a[0].map((_,j)=>a.map(r=>[r[j][0],-r[j][1]])),err=(a,b)=>Math.max(...a.flat().map((x,i)=>Math.hypot(...add(x,sc(b.flat()[i],-1))))),P=[[[[0,0],[1,0]],[[1,0],[0,0]]],[[[0,0],[0,-1]],[[0,1],[0,0]]],[[[1,0],[0,0]],[[0,0],[-1,0]]]],rot=(axis,t)=>I.map((r,i)=>r.map((x,j)=>add(sc(x,Math.cos(t)),mul([0,-Math.sin(t)],P[axis][i][j])))),tr=a=>add(a[0][0],a[1][1]),rows=[];
+for(let q of [[.1,.2,.3],[.7,-.4,.2],[1.2,.5,-.7],[.001,.002,-.003]]){let U=q.map((x,i)=>rot(i,x)),F=R(3).map(i=>R(3).reduce((a,j)=>M(U[(i+j)%3],a),I)),trace=F.map(tr),res=0;for(let i of R(3))res=Math.max(res,err(F[(i+1)%3],M(U[i],M(F[i],dag(U[i])))));if(res>1e-12)throw Error("cyclic conjugation");
+let angle=Math.acos(Math.max(-1,Math.min(1,trace[0][0]/2))),norm=Math.hypot(...q);rows.push({q,trace,angle,velocity:angle/(3*norm),res})}
+let convergence=[];for(let h of [.1,.05,.025,.0125]){let vals=[];for(let q of [[1,0,0],[0,1,0],[0,0,1],[1,1,1].map(x=>x/Math.sqrt(3)),[1,-1,1].map(x=>x/Math.sqrt(3))]){let F=q.reduce((a,x,i)=>M(rot(i,h*x),a),I);vals.push(Math.acos(tr(F)[0]/2)/(3*h))}convergence.push({h,vals,maxError:Math.max(...vals.map(x=>Math.abs(x-1/3)))})}
+return {rows,convergence,scope:"exact cyclic clock monodromy equivalence, identical 2-component lane spectra; Floquet shifts and tick supplied, not spin-2/Maxwell or emergent Lorentz invariance"}
+}
+console.log(JSON.stringify(causalClock(),null,2));

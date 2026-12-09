@@ -1,0 +1,53 @@
+{
+  "out": [
+    {
+      "L": 2,
+      "V": 8,
+      "E": 12,
+      "dimension": "12643",
+      "entropyPerVertex": 1.1806073726639872,
+      "transfer": 4
+    },
+    {
+      "L": 3,
+      "V": 18,
+      "E": 27,
+      "dimension": "1692076496",
+      "entropyPerVertex": 1.180512350417243,
+      "transfer": 8
+    },
+    {
+      "L": 4,
+      "V": 32,
+      "E": 48,
+      "dimension": "25472399318033263",
+      "entropyPerVertex": 1.180511621287318,
+      "transfer": 16
+    },
+    {
+      "L": 5,
+      "V": 50,
+      "E": 75,
+      "dimension": "43100668566806612621672801",
+      "entropyPerVertex": 1.1805116148167472,
+      "transfer": 32
+    },
+    {
+      "L": 6,
+      "V": 72,
+      "E": 108,
+      "dimension": "8197038369087887089129565788114016320",
+      "entropyPerVertex": 1.1805116147543773,
+      "transfer": 64
+    },
+    {
+      "L": 7,
+      "V": 98,
+      "E": 147,
+      "dimension": "175222007141565395926665645453549779716581235291280",
+      "entropyPerVertex": 1.1805116147537411,
+      "transfer": 128
+    }
+  ],
+  "scope": "exact dimension via vertex subset expansion and binary row transfer; no dynamics beyond L2"
+}
