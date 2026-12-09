@@ -1,0 +1,112 @@
+{
+  "fusion": {
+    "results": [
+      {
+        "n": 2,
+        "pathDimension": 2,
+        "sectorDims": [
+          1,
+          1
+        ],
+        "algebraDimension": 2,
+        "rankMod101": 2
+      },
+      {
+        "n": 3,
+        "pathDimension": 3,
+        "sectorDims": [
+          1,
+          2
+        ],
+        "algebraDimension": 5,
+        "rankMod101": 5
+      },
+      {
+        "n": 4,
+        "pathDimension": 5,
+        "sectorDims": [
+          2,
+          3
+        ],
+        "algebraDimension": 13,
+        "rankMod101": 13
+      },
+      {
+        "n": 5,
+        "pathDimension": 8,
+        "sectorDims": [
+          3,
+          5
+        ],
+        "algebraDimension": 34,
+        "rankMod101": 34
+      },
+      {
+        "n": 6,
+        "pathDimension": 13,
+        "sectorDims": [
+          5,
+          8
+        ],
+        "algebraDimension": 89,
+        "rankMod101": 89
+      },
+      {
+        "n": 7,
+        "pathDimension": 21,
+        "sectorDims": [
+          8,
+          13
+        ],
+        "algebraDimension": 233,
+        "rankMod101": 233
+      },
+      {
+        "n": 8,
+        "pathDimension": 34,
+        "sectorDims": [
+          13,
+          21
+        ],
+        "algebraDimension": 610,
+        "rankMod101": 610
+      }
+    ],
+    "localCounterexample": {
+      "physicalBlockAlgebraDimension": 4,
+      "fusionTwoAnyonAlgebraDimension": 2,
+      "commutatorOffDiagonal": 0.4858682717566457
+    }
+  },
+  "holonomy": {
+    "mirror": {
+      "single": [
+        1.910672978251212,
+        1.529684374568977,
+        0.9071922428511546
+      ],
+      "pairs": [
+        1.4613632998710249,
+        0.8666738522474062,
+        0.6938588993097979
+      ],
+      "tripleA": 0.32353377954215806,
+      "tripleB": 1.0022036700882015,
+      "difference": -0.6786698905460435,
+      "expected": -0.6786698905460434
+    },
+    "cube": {
+      "group": "Q8",
+      "vertices": 8,
+      "edges": 12,
+      "faces": 6,
+      "independentBasedLoops": 5,
+      "assignments": 32768,
+      "gaugeOrbits": 8960,
+      "faceTraceSignatures": 505,
+      "basedFaceOrbits": 8960,
+      "largestTraceAmbiguity": 1488,
+      "flatAssignments": 1
+    }
+  }
+}
