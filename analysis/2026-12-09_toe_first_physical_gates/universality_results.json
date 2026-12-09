@@ -1,0 +1,91 @@
+{
+  "walk": {
+    "unitarityMax": 6.661338147750939e-16,
+    "dispersionChecks": 505,
+    "rows": [
+      {
+        "theta": 0.15,
+        "IRspeed": 0.29887626494719843,
+        "numericalSpeed": 0.29887632370118666,
+        "causalRange": 2,
+        "secondGaplessPoint": 3.141592653589793
+      },
+      {
+        "theta": 0.3,
+        "IRspeed": 0.5910404133226791,
+        "numericalSpeed": 0.5910404285834715,
+        "causalRange": 2,
+        "secondGaplessPoint": 3.141592653589793
+      },
+      {
+        "theta": 0.6,
+        "IRspeed": 1.1292849467900707,
+        "numericalSpeed": 1.129284931791057,
+        "causalRange": 2,
+        "secondGaplessPoint": 3.141592653589793
+      },
+      {
+        "theta": 1,
+        "IRspeed": 1.682941969615793,
+        "numericalSpeed": 1.6829419629763185,
+        "causalRange": 2,
+        "secondGaplessPoint": 3.141592653589793
+      },
+      {
+        "theta": 1.4,
+        "IRspeed": 1.9708994599769203,
+        "numericalSpeed": 1.9708994564402842,
+        "causalRange": 2,
+        "secondGaplessPoint": 3.141592653589793
+      }
+    ]
+  },
+  "softGraviton": {
+    "rows": [
+      {
+        "species": 2,
+        "connectedRank": 1,
+        "independentSpin2Couplings": 1,
+        "disconnectedRank": 0
+      },
+      {
+        "species": 3,
+        "connectedRank": 2,
+        "independentSpin2Couplings": 1,
+        "disconnectedRank": 1
+      },
+      {
+        "species": 4,
+        "connectedRank": 3,
+        "independentSpin2Couplings": 1,
+        "disconnectedRank": 2
+      },
+      {
+        "species": 5,
+        "connectedRank": 4,
+        "independentSpin2Couplings": 1,
+        "disconnectedRank": 3
+      },
+      {
+        "species": 6,
+        "connectedRank": 5,
+        "independentSpin2Couplings": 1,
+        "disconnectedRank": 4
+      },
+      {
+        "species": 7,
+        "connectedRank": 6,
+        "independentSpin2Couplings": 1,
+        "disconnectedRank": 5
+      },
+      {
+        "species": 8,
+        "connectedRank": 7,
+        "independentSpin2Couplings": 1,
+        "disconnectedRank": 6
+      }
+    ],
+    "kinematics": "equal mass elastic on-shell exchange p=(5,3,0,0) -> p'=(5,0,3,0) and back for other particle, signature +---, m=4; Ward identity (g_a-g_b)q=0",
+    "scope": "conditional on Lorentz invariant scattering, one massless spin2, gauge decoupling and generic momentum exchange; no microscopic graviton or G value derived"
+  }
+}
