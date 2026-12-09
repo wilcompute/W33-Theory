@@ -201,6 +201,14 @@ The root system of $E_6$ (72 roots) contains exactly 120 subsystems of type $A_2
 \end{itemize}
 The assignment $40/27/26$ is thus the orbit structure of the trinification vacuum, written in the language of links. The subgroup selected by $p$ is $[SU(3)_C\times SU(3)_L\times SU(3)_R]/\mathbb Z_3$ inside $E_6$, with the $\mathbb Z_3$ acting diagonally. That diagonal quotient ties colour triality to the electroweak factors, which is the colour-centre gluing that makes $\hat Y=Y+t/3$ the half-integral link charge (Sec.~\ref{sec:w33}). The breaking scale is the scale at which the $E_6$ coset vectors sit, $M_V\simeq0.94\,\mu_*$ (Sec.~\ref{sec:nonabelian}).
 
+\paragraph{The vacuum is selected dynamically.} $W(E_6)$ permutes the 40 points, and $\mathbb R^{40}=\mathbf1\oplus\mathbf{24}\oplus\mathbf{15}$ (the adjacency eigenspaces). For an order parameter $\phi$ in the $\mathbf{15}$ or the $\mathbf{24}$, the invariant Landau potential
+\[
+V(\phi)=\mu\,|\phi|^2-\lambda\sum_x\phi_x^4+\dots\qquad(\lambda>0)
+\]
+is minimised exactly along the 40 point directions, the projections of single points $\delta_p$. All 60 random restarts in each irrep converge to them, with overlap $>0.99999$. The trinification vacuum is therefore a spontaneous breaking of $W(E_6)$ with 40 degenerate minima, one per point of $\Wtt$.
+
+\paragraph{Family symmetry.} The Weyl group of the vacuum (order 216) induces the full $S_3$ on the three heavy trinifications of each line through $p$. Each line through the vacuum therefore carries a geometric $S_3\supset\mathbb Z_3$ permuting three objects, each attached to a nonet of the affine 27. These triples are the natural carriers of a three-family structure, with the $S_3$ acting as the family symmetry.
+
 %======================================================================
 \section{The $W(3,3)$ link and the scale of unification}\label{sec:w33}
 %======================================================================
@@ -357,19 +365,12 @@ verified from the roots: $32+6$ generators for the first two terms and $20+20$ r
 
 \paragraph{Why the $SU(2)$ and $SU(3)$ couplings nearly agree.} Both non-abelian links have $g^2\simeq8/n$ at large $n$, and the geometry assigns them neighbouring ranks, $27$ and $26$. The automorphism group of $\Wtt$ is the index-two subgroup of $W(E_6)$. In the trinification chain $E_6\supset SU(3)_C\times SU(3)_L\times SU(3)_R$, with $SU(2)_L\subset SU(3)_L$, a cyclic $\mathbb Z_3$ permutes the three factors and relates $\alpha_C$ to $\alpha_L$.
 
-\paragraph{Thresholds.} Solving self-consistently for $\mu_*$ and the two heavy masses, with hypercharge included, reproduces the three link values exactly. The heavy states are the $E_6/SU(3)^3$ coset vectors $(\mathbf3,\mathbf3,\mathbf3)\oplus$c.c.\ ($\Delta b_2=\Delta b_3=-31.5$, $\Delta b_1=r\,\Delta b_2$) and three generations of the $\mathbf{27}$'s doublet pairs $H+\bar H$.
-\begin{center}
-\begin{tabular}{cccc}
-\toprule
-$r$ & $\mu_*$ & $M_V/\mu_*$ & $\mu_*/M_H$\\
-\midrule
-0.5 & $10^{15.72}$\,GeV & 0.80 & 189\\
-1.0 & $10^{15.89}$\,GeV & 0.88 & 88\\
-1.5 & $10^{15.96}$\,GeV & 0.91 & 63\\
-\bottomrule
-\end{tabular}
-\end{center}
-$E_6$ breaks at the link scale, within $20\%$, and the doublet exotics lie one to two decades below it. Three heavy parameters absorb three conditions, so this is a consistency statement.
+\paragraph{Thresholds.} The heavy vectors' share of hypercharge running is fixed by the embedding. For any generator $X$ of $\mathfrak{su}(3)_L\oplus\mathfrak{su}(3)_R$, $\mathrm{Tr}_{27}X^2=6(\mathrm{Tr}_3X_L^2+\mathrm{Tr}_3X_R^2)$ and $\mathrm{Tr}_{78}=4\,\mathrm{Tr}_{27}$. The $SU(3)^3$ adjoints carry $\tfrac14$ of $\mathrm{Tr}_{78}$, so the 54 coset roots carry exactly $\tfrac34$ (verified numerically from the roots). Hypercharge and $T_3^L$ both lie in this algebra, so with GUT normalisation the coset contributions are equal: $\Delta b_1=\Delta b_2=\Delta b_3=-31.5$.
+Solving self-consistently for $\mu_*$, the coset-vector mass and three generations of the $\mathbf{27}$'s doublet pairs $H+\bar H$ reproduces the three link values exactly, with
+\[
+\mu_*=10^{15.89}\,\mathrm{GeV},\qquad M_V=0.88\,\mu_*=6.7\times10^{15}\,\mathrm{GeV},\qquad M_H=\mu_*/88=8.8\times10^{13}\,\mathrm{GeV}.
+\]
+$E_6$ breaks at the link scale, and three heavy parameters absorb three conditions.
 
 %======================================================================
 \section{One derivative for spin $\tfrac12$, $1$ and $2$}\label{sec:cone}

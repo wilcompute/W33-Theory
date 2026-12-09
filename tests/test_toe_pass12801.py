@@ -141,3 +141,11 @@ def test_selfconsistent_thresholds():
     rows = {r["r"]: r for r in L("explore_pass12806_selfconsistent_thresholds.json")["rows"]}
     for r in (0.5, 1.0, 1.5):
         assert rows[r]["residual"] < 1e-8 and 15.5 < rows[r]["log10_mu_star"] < 16.1 and 0.75 < rows[r]["MV_over_mu"] < 1 and 30 < rows[r]["mu_over_MH"] < 300
+
+
+def test_r_equals_one_landau_vacuum_and_family_s3():
+    o = L("explore_pass12807_vacuum_family.json")
+    assert abs(o["trace_ratio_coset_over_78"]["min"] - 0.75) < 1e-9 and abs(o["trace_ratio_coset_over_78"]["max"] - 0.75) < 1e-9
+    for irrep in o["landau"].values():
+        assert abs(irrep["F_max"] - irrep["F_at_point_direction"]) < 1e-6 and irrep["max_overlap_with_point_directions"] > 0.9999
+    assert o["weyl_group_order"] == 216 and all(l["induced_group_order"] == 6 and l["contains_3cycle"] for l in o["lines_through_p_actions"])

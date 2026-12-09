@@ -1,0 +1,62 @@
+{
+ "trace_ratio_coset_over_78": {
+  "min": 0.7499999999999998,
+  "max": 0.7500000000000004
+ },
+ "r_value": 1.0,
+ "landau": {
+  "-4": {
+   "dim": 15,
+   "F_max": 0.1620370358631125,
+   "F_at_point_direction": 0.1620370370370371,
+   "n_restarts_at_max": 60,
+   "max_overlap_with_point_directions": 0.9999999047730155
+  },
+  "2": {
+   "dim": 24,
+   "F_max": 0.36481481432563645,
+   "F_at_point_direction": 0.3648148148148136,
+   "n_restarts_at_max": 60,
+   "max_overlap_with_point_directions": 0.9999999710163743
+  }
+ },
+ "weyl_group_order": 216,
+ "lines_through_p_actions": [
+  {
+   "points": [
+    1,
+    16,
+    22
+   ],
+   "induced_group_order": 6,
+   "contains_3cycle": true
+  },
+  {
+   "points": [
+    13,
+    34,
+    38
+   ],
+   "induced_group_order": 6,
+   "contains_3cycle": true
+  },
+  {
+   "points": [
+    3,
+    20,
+    39
+   ],
+   "induced_group_order": 6,
+   "contains_3cycle": true
+  },
+  {
+   "points": [
+    14,
+    18,
+    37
+   ],
+   "induced_group_order": 6,
+   "contains_3cycle": true
+  }
+ ]
+}
