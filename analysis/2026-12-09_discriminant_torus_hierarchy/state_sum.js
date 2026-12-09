@@ -1,0 +1,10 @@
+function stateSum(){
+ const ck=(x,m)=>{if(!x)throw Error(m)},phi=(1+Math.sqrt(5))/2,D=1+phi*phi,d=x=>x?phi:1,ok=(a,b,c)=>a+b+c!==1,F=(a,b,c,z,e,f)=>!ok(a,b,e)||!ok(e,c,z)||!ok(b,c,f)||!ok(a,f,z)?0:a&&b&&c&&z?[[1/phi,1/Math.sqrt(phi)],[1/Math.sqrt(phi),-1/phi]][e][f]:1,edges=(n)=>{let E=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)E.push([i,j]);return E;},key=(a,b)=>Math.min(a,b)+","+Math.max(a,b);
+ function tet(t,L){let [i,j,k,l]=t,a=L[key(i,j)],b=L[key(j,k)],c=L[key(k,l)],z=L[key(i,l)],e=L[key(i,k)],f=L[key(j,l)];return F(a,b,c,z,e,f)/Math.sqrt(d(e)*d(f));}
+ const perms=a=>a.length===1?[a]:a.flatMap((x,i)=>perms(a.filter((_,j)=>i!==j)).map(p=>[x,...p]));let sym=0,nonzero=0;for(let m=0;m<64;m++){let L=Object.fromEntries(edges(4).map(([i,j],k)=>[key(i,j),m>>k&1])),v=tet([0,1,2,3],L);if(v)nonzero++;for(let p of perms([0,1,2,3]))sym=Math.max(sym,Math.abs(v-tet(p,L)));}ck(sym<1e-12,"tet symmetry");
+ const E=edges(5),boundary=E.filter(([i,j])=>i!==3||j!==4),A=[[0,1,2,3],[0,1,2,4]],B=[[0,1,3,4],[0,2,3,4],[1,2,3,4]],prod=(T,L)=>T.reduce((s,t)=>s*tet(t,L),1);let max23=0,nonzero23=0,cancel=0;
+ for(let m=0;m<512;m++){let L=Object.fromEntries(boundary.map(([i,j],k)=>[key(i,j),m>>k&1])),a=prod(A,L),b=0,ts=[];for(let x=0;x<2;x++){L["3,4"]=x;let t=d(x)*prod(B,L);b+=t;ts.push(t);}max23=Math.max(max23,Math.abs(a-b));if(Math.abs(a)>1e-12)nonzero23++;if(ts[0]*ts[1]<0)cancel++;}ck(max23<1e-12,"2-3");
+ let max14=0,nonzero14=0;for(let m=0;m<64;m++){let L=Object.fromEntries(edges(4).map(([i,j],k)=>[key(i,j),m>>k&1])),a=tet([0,1,2,3],L),b=0;for(let x=0;x<16;x++){let w=1;for(let i=0;i<4;i++){let k=x>>i&1;L[key(i,4)]=k;w*=d(k);}b+=w*prod([[0,1,2,4],[0,1,3,4],[0,2,3,4],[1,2,3,4]],L);}b/=D;max14=Math.max(max14,Math.abs(a-b));if(Math.abs(a)>1e-12)nonzero14++;}ck(max14<1e-12,"1-4");
+ return {tetrahedralLabelings:64,nonzeroTetrahedra:nonzero,tetrahedralPermutationChecks:64*24,symmetryResidual:sym,pachner23:{boundaryLabelings:512,nonzero:nonzero23,cancellationCases:cancel,maxResidual:max23},pachner14:{boundaryLabelings:64,nonzero:nonzero14,maxResidual:max14},vertexNormalization:1/D};
+}
+console.log(JSON.stringify(stateSum(),null,2));
