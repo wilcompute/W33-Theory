@@ -1,0 +1,475 @@
+{
+  "exchange": {
+    "rows": [
+      {
+        "rates": [
+          0,
+          0,
+          0
+        ],
+        "t": 0.1,
+        "eigenvalues": [
+          1,
+          1,
+          1
+        ],
+        "choiEigenvalues": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "inverseChoiEigenvalues": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "minInverseChoi": 0
+      },
+      {
+        "rates": [
+          0,
+          0,
+          0
+        ],
+        "t": 1,
+        "eigenvalues": [
+          1,
+          1,
+          1
+        ],
+        "choiEigenvalues": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "inverseChoiEigenvalues": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "minInverseChoi": 0
+      },
+      {
+        "rates": [
+          0,
+          0,
+          0
+        ],
+        "t": 3,
+        "eigenvalues": [
+          1,
+          1,
+          1
+        ],
+        "choiEigenvalues": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "inverseChoiEigenvalues": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "minInverseChoi": 0
+      },
+      {
+        "rates": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "t": 0.1,
+        "eigenvalues": [
+          0.9048374180359595,
+          0.9231163463866358,
+          0.9417645335842487
+        ],
+        "choiEigenvalues": [
+          0.942429574501711,
+          0.00998913451626876,
+          0.019128598691606907,
+          0.02845269229041336
+        ],
+        "inverseChoiEigenvalues": [
+          1.0625736330739914,
+          -0.00998817403616764,
+          -0.02093009923651218,
+          -0.03165535980131168
+        ],
+        "minInverseChoi": -0.03165535980131168
+      },
+      {
+        "rates": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "t": 1,
+        "eigenvalues": [
+          0.36787944117144233,
+          0.44932896411722156,
+          0.5488116360940264
+        ],
+        "choiEigenvalues": [
+          0.5915050103456726,
+          0.0924347102400486,
+          0.1331594717129382,
+          0.18290080770134062
+        ],
+        "inverseChoiEigenvalues": [
+          1.9414853893355055,
+          -0.08234447510598297,
+          -0.3287149250892716,
+          -0.530425989140251
+        ],
+        "minInverseChoi": -0.530425989140251
+      },
+      {
+        "rates": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "t": 3,
+        "eigenvalues": [
+          0.049787068367863944,
+          0.09071795328941247,
+          0.1652988882215865
+        ],
+        "choiEigenvalues": [
+          0.3264509774697157,
+          0.19844255671421623,
+          0.21890799917499054,
+          0.25619846664107754
+        ],
+        "inverseChoiEigenvalues": [
+          9.539590192060556,
+          1.0031782695332785,
+          -3.528002001739752,
+          -6.014766459854082
+        ],
+        "minInverseChoi": -6.014766459854082
+      },
+      {
+        "rates": [
+          0,
+          0,
+          0.4
+        ],
+        "t": 0.1,
+        "eigenvalues": [
+          0.9231163463866358,
+          0.9231163463866358,
+          1
+        ],
+        "choiEigenvalues": [
+          0.9615581731933178,
+          -2.7755575615628914e-17,
+          0,
+          0.03844182680668212
+        ],
+        "inverseChoiEigenvalues": [
+          1.0416435338374792,
+          -5.551115123125783e-17,
+          0,
+          -0.04164353383747932
+        ],
+        "minInverseChoi": -0.04164353383747932
+      },
+      {
+        "rates": [
+          0,
+          0,
+          0.4
+        ],
+        "t": 1,
+        "eigenvalues": [
+          0.44932896411722156,
+          0.44932896411722156,
+          1
+        ],
+        "choiEigenvalues": [
+          0.7246644820586108,
+          0,
+          0,
+          0.2753355179413892
+        ],
+        "inverseChoiEigenvalues": [
+          1.612770464246234,
+          0,
+          0,
+          -0.6127704642462339
+        ],
+        "minInverseChoi": -0.6127704642462339
+      },
+      {
+        "rates": [
+          0,
+          0,
+          0.4
+        ],
+        "t": 3,
+        "eigenvalues": [
+          0.09071795328941247,
+          0.09071795328941247,
+          1
+        ],
+        "choiEigenvalues": [
+          0.5453589766447062,
+          0,
+          0,
+          0.45464102335529377
+        ],
+        "inverseChoiEigenvalues": [
+          6.011588190320803,
+          0,
+          0,
+          -5.011588190320803
+        ],
+        "minInverseChoi": -5.011588190320803
+      },
+      {
+        "rates": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "t": 0.1,
+        "eigenvalues": [
+          0.8521437889662113,
+          0.8521437889662113,
+          0.8521437889662113
+        ],
+        "choiEigenvalues": [
+          0.8891078417246585,
+          0.03696405275844716,
+          0.03696405275844716,
+          0.03696405275844716
+        ],
+        "inverseChoiEigenvalues": [
+          1.1301331532438579,
+          -0.043377717747952516,
+          -0.04337771774795257,
+          -0.04337771774795257
+        ],
+        "minInverseChoi": -0.04337771774795257
+      },
+      {
+        "rates": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "t": 1,
+        "eigenvalues": [
+          0.20189651799465538,
+          0.20189651799465538,
+          0.20189651799465538
+        ],
+        "choiEigenvalues": [
+          0.4014223884959916,
+          0.19952587050133616,
+          0.19952587050133616,
+          0.19952587050133616
+        ],
+        "inverseChoiEigenvalues": [
+          3.964774318296337,
+          -0.988258106098779,
+          -0.988258106098779,
+          -0.988258106098779
+        ],
+        "minInverseChoi": -0.988258106098779
+      },
+      {
+        "rates": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "t": 3,
+        "eigenvalues": [
+          0.008229747049020023,
+          0.008229747049020023,
+          0.008229747049020023
+        ],
+        "choiEigenvalues": [
+          0.256172310286765,
+          0.247942563237745,
+          0.247942563237745,
+          0.247942563237745
+        ],
+        "inverseChoiEigenvalues": [
+          91.38281313905122,
+          -30.127604379683742,
+          -30.127604379683742,
+          -30.127604379683742
+        ],
+        "minInverseChoi": -30.127604379683742
+      }
+    ],
+    "dt": [
+      {
+        "n": 1,
+        "coherence": 0.6699461865679734,
+        "target": 0.7046880897187134,
+        "error": 0.034741903150739994,
+        "fixedAngleCoherence": 0.9210609940028851
+      },
+      {
+        "n": 2,
+        "coherence": 0.6889746834167912,
+        "target": 0.7046880897187134,
+        "error": 0.015713406301922195,
+        "fixedAngleCoherence": 0.8483533546735827
+      },
+      {
+        "n": 4,
+        "coherence": 0.6971800665082291,
+        "target": 0.7046880897187134,
+        "error": 0.0075080232104843825,
+        "fixedAngleCoherence": 0.7197034143859217
+      },
+      {
+        "n": 8,
+        "coherence": 0.7010146314718031,
+        "target": 0.7046880897187134,
+        "error": 0.003673458246910344,
+        "fixedAngleCoherence": 0.5179730046787537
+      },
+      {
+        "n": 16,
+        "coherence": 0.702870750148189,
+        "target": 0.7046880897187134,
+        "error": 0.0018173395705244344,
+        "fixedAngleCoherence": 0.2682960335759362
+      },
+      {
+        "n": 32,
+        "coherence": 0.7037841780982257,
+        "target": 0.7046880897187134,
+        "error": 0.0009039116204877518,
+        "fixedAngleCoherence": 0.07198276163257988
+      },
+      {
+        "n": 64,
+        "coherence": 0.7042373125557905,
+        "target": 0.7046880897187134,
+        "error": 0.0004507771629229662,
+        "fixedAngleCoherence": 0.005181517972252815
+      },
+      {
+        "n": 128,
+        "coherence": 0.704462994453117,
+        "target": 0.7046880897187134,
+        "error": 0.00022509526559644222,
+        "fixedAngleCoherence": 0.000026848128496778923
+      },
+      {
+        "n": 256,
+        "coherence": 0.7045756152476075,
+        "target": 0.7046880897187134,
+        "error": 0.0001124744711059611,
+        "fixedAngleCoherence": 7.208220037795525e-10
+      }
+    ],
+    "proof": "A CPTP map on fixed finite matrix algebra with CPTP inverse maps pure states bijectively and is unitary conjugation; alternatively trace-distance isometry and Wigner plus complete positivity exclude transpose. Continuous reversible group gives commutator generator. Reduced channels permit dissipators; fresh-ancilla controlled rotation with overlap cos(sqrt(gamma dt)) yields dephasing exp(-gamma t/2), gamma free. No unique microscopic generator."
+  },
+  "gravity": {
+    "coeff": [
+      1,
+      -2,
+      2,
+      -1
+    ],
+    "wardRows": 240,
+    "wardRank": 3,
+    "rows": [
+      {
+        "k": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "kSquared": -1,
+        "operatorRank": 6,
+        "gaugeRank": 4,
+        "solutionDimension": 4,
+        "quotientDimension": 0
+      },
+      {
+        "k": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "kSquared": 0,
+        "operatorRank": 4,
+        "gaugeRank": 4,
+        "solutionDimension": 6,
+        "quotientDimension": 2
+      },
+      {
+        "k": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "kSquared": -2,
+        "operatorRank": 6,
+        "gaugeRank": 4,
+        "solutionDimension": 4,
+        "quotientDimension": 0
+      },
+      {
+        "k": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "kSquared": 28,
+        "operatorRank": 6,
+        "gaugeRank": 4,
+        "solutionDimension": 4,
+        "quotientDimension": 0
+      },
+      {
+        "k": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "kSquared": 1,
+        "operatorRank": 6,
+        "gaugeRank": 4,
+        "solutionDimension": 4,
+        "quotientDimension": 0
+      },
+      {
+        "k": [
+          5,
+          3,
+          4,
+          0
+        ],
+        "kSquared": 0,
+        "operatorRank": 4,
+        "gaugeRank": 4,
+        "solutionDimension": 6,
+        "quotientDimension": 2
+      }
+    ],
+    "scope": "flat Lorentz metric, symmetric tensor, parity-even local two-derivative quadratic action supplied. Four independent terms up to integration by parts, gauge symmetry imposed. Exact modular lower rank, upper from exhibited kernels (null rank4 also direct algebra). No microscopic emergence or nonlinear dynamics."
+  }
+}
