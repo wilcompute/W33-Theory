@@ -1,0 +1,7 @@
+function chargeTransfer(){
+const R=n=>Array.from({length:n},(_,i)=>i),out=[];
+for(let L of [2,3,4]){let n=2**L,M=2*L*L,zero=()=>Array(M+1).fill(0n),T=R(n).map(a=>R(n).map(b=>{let p=zero();for(let h of R(n))for(let g of R(n)){let Q=0,W=1n;for(let x of R(L)){let d=(h>>x&1)+(g>>x&1)+(a>>x&1),e=(h>>x&1)+(g>>((x+1)%L)&1)+(b>>x&1);Q+=(d&1)+(e&1);if(d===3)W*=2n;if(e===3)W*=2n}p[Q]+=W}return p})),B=R(n).map(i=>R(n).map(j=>{let p=zero();p[0]=BigInt(i===j);return p}));for(let l=0;l<L;l++){let C=R(n).map(()=>R(n).map(zero));for(let i of R(n))for(let j of R(n))for(let k of R(n))for(let a=0;a<=2*L*l;a++)if(B[i][k][a])for(let b=0;b<=2*L;b++)if(T[k][j][b])C[i][j][a+b]+=B[i][k][a]*T[k][j][b];B=C}let P=R(M+1).map(i=>B.reduce((s,r,j)=>s+r[j][i],0n)),D=P.reduce((s,x)=>s+x,0n),mean=P.reduce((s,x,i)=>s+BigInt(i)*x,0n),second=P.reduce((s,x,i)=>s+BigInt(i*i)*x,0n);if(L===2&&P.filter((x,i)=>i%2===0).join(",")!=="32,1424,6098,4664,425")throw Error("check");
+out.push({L,dimension:D.toString(),counts:P.map(String),mean:Number(mean)/Number(D),variance:Number(second)/Number(D)-(Number(mean)/Number(D))**2,chargeDensity:Number(mean)/Number(D)/M})}
+let conditional=R(4).map(k=>2**k/(1+2**k)),influence=Math.max(...conditional.slice(1).map((x,i)=>x-conditional[i]));return {out,conditional,influence,dualityDobrushin:3*influence,scope:"exact charge fugacity transfer for uniform counting, classical dual model uniqueness via Dobrushin, not quantum vacuum density or dynamics"}
+}
+console.log(JSON.stringify(chargeTransfer(),null,2));

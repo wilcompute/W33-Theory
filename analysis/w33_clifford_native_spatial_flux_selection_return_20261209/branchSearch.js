@@ -1,0 +1,8 @@
+function branch(){
+const R=n=>Array.from({length:n},(_,i)=>i),mod=x=>(x%3+3)%3,pts=[...new Set(R(81).slice(1).map(i=>{let v=R(4).map(j=>Math.floor(i/3**j)%3),a=v.find(x=>x);return v.map(x=>mod(x*a)).join("")}))],v=pts.map(s=>s.split("").map(Number)),adj=(a,b)=>a!==b&&mod(v[a][0]*v[b][2]+v[a][1]*v[b][3]-v[a][2]*v[b][0]-v[a][3]*v[b][1])===0,tri=[];
+for(let a of R(40))for(let b=a+1;b<40;b++)if(adj(a,b))for(let c=b+1;c<40;c++)if(adj(a,c)&&adj(b,c))tri.push([a,b,c]);
+const perm=(a,b)=>a.every(i=>!b.includes(i)&&b.filter(j=>adj(i,j)).length===1)&&b.every(j=>a.filter(i=>adj(i,j)).length===1)?a.map(i=>b.findIndex(j=>adj(i,j))):null,disjoint=(a,b)=>a.every(i=>!b.includes(i)),P=tri.map(a=>tri.map(b=>perm(a,b))),inv=p=>R(3).map(i=>p.indexOf(i)),compose=(a,b)=>b.map(x=>a[x]),par=p=>p.reduce((s,x,i)=>s+ p.slice(i+1).filter(y=>y<x).length,0)%2;
+let found=null,loopCounts={};outer:for(let a of R(tri.length))for(let b=a+1;b<tri.length;b++)if(disjoint(tri[a],tri[b])){let c=R(tri.length).filter(i=>P[a][i]&&P[b][i]);for(let s of c){let loop=t=>compose(inv(P[a][s]),compose(P[b][s],compose(inv(P[b][t]),P[a][t])));for(let t of c)if(disjoint(tri[s],tri[t])){let l=loop(t),k=l.join("");loopCounts[k]=(loopCounts[k]||0)+1;if(par(l))for(let u of c)if(disjoint(tri[s],tri[u])&&disjoint(tri[t],tri[u])&&loop(u).join("")===k){found={a,b,s,t,u,loop:l};break outer}}}}
+return {found:found&&Object.fromEntries(Object.entries(found).map(([k,x])=>[k,k==="loop"?x:tri[x].map(i=>pts[i])])),loopCounts,scope:"search for native K3,2 conditional interferometer using matching holonomies; if none, only abstract block construction"}
+}
+console.log(JSON.stringify(branch(),null,2));

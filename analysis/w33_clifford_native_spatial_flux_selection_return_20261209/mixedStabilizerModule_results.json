@@ -1,0 +1,138 @@
+{
+  "classCount": 10,
+  "weights": [
+    5,
+    0,
+    1,
+    -5,
+    -5,
+    1,
+    0,
+    5,
+    3,
+    -6
+  ],
+  "roots": [
+    -1087,
+    -727,
+    -331,
+    -163,
+    -151,
+    -71,
+    329,
+    2669,
+    5969
+  ],
+  "knownLambdas": [
+    5969,
+    -1087,
+    -727,
+    -1,
+    -71,
+    329,
+    -331
+  ],
+  "remaining": [
+    {
+      "root": -1087,
+      "commutant": 1,
+      "residualDim": 15,
+      "residualFixed": 11,
+      "orbitInvariantCounts": [
+        9,
+        2
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -727,
+      "commutant": 1,
+      "residualDim": 15,
+      "residualFixed": 4,
+      "orbitInvariantCounts": [
+        3,
+        1
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -331,
+      "commutant": 9,
+      "residualDim": 60,
+      "residualFixed": 33,
+      "orbitInvariantCounts": [
+        24,
+        9
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -163,
+      "commutant": 4,
+      "residualDim": 60,
+      "residualFixed": 30,
+      "orbitInvariantCounts": [
+        24,
+        6
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -151,
+      "commutant": 4,
+      "residualDim": 128,
+      "residualFixed": 36,
+      "orbitInvariantCounts": [
+        32,
+        4
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -71,
+      "commutant": 1,
+      "residualDim": 81,
+      "residualFixed": 31,
+      "orbitInvariantCounts": [
+        27,
+        4
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 329,
+      "commutant": 1,
+      "residualDim": 60,
+      "residualFixed": 29,
+      "orbitInvariantCounts": [
+        24,
+        5
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 2669,
+      "commutant": 4,
+      "residualDim": 12,
+      "residualFixed": 0,
+      "orbitInvariantCounts": [
+        0,
+        0
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 5969,
+      "commutant": 1,
+      "residualDim": 1,
+      "residualFixed": 2,
+      "orbitInvariantCounts": [
+        1,
+        1
+      ],
+      "skewWitness": null
+    }
+  ],
+  "exactPolynomial": true,
+  "scope": "exact integral spectral projectors; complex conjugate or same-root irreps may remain grouped"
+}

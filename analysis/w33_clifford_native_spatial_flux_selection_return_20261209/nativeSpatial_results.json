@@ -1,0 +1,117 @@
+{
+  "tests": [
+    {
+      "L": 2,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "encodedStates": 128,
+      "physicalCarriers": 192,
+      "nonzeroSquareEntries": 1024,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    },
+    {
+      "L": 2,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "encodedStates": 128,
+      "physicalCarriers": 192,
+      "nonzeroSquareEntries": 1024,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    },
+    {
+      "L": 3,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "encodedStates": 432,
+      "physicalCarriers": 648,
+      "nonzeroSquareEntries": 4104,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    },
+    {
+      "L": 3,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "encodedStates": 432,
+      "physicalCarriers": 648,
+      "nonzeroSquareEntries": 4104,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    },
+    {
+      "L": 4,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "encodedStates": 1024,
+      "physicalCarriers": 1536,
+      "nonzeroSquareEntries": 9728,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    },
+    {
+      "L": 4,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "encodedStates": 1024,
+      "physicalCarriers": 1536,
+      "nonzeroSquareEntries": 9728,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    },
+    {
+      "L": 5,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "encodedStates": 2000,
+      "physicalCarriers": 3000,
+      "nonzeroSquareEntries": 19000,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    },
+    {
+      "L": 5,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "encodedStates": 2000,
+      "physicalCarriers": 3000,
+      "nonzeroSquareEntries": 19000,
+      "squareError": 0,
+      "massError": 0,
+      "codeError": 0
+    }
+  ],
+  "scope": "exact local real signed exchange periodic comparator built from W33 matching cube; intercell matching edges are added, unit cell and translations supplied; one total deficit, no independent many-body field theory"
+}

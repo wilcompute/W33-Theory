@@ -1,0 +1,90 @@
+{
+  "classCount": 10,
+  "weights": [
+    5,
+    0,
+    1,
+    -5,
+    -5,
+    1,
+    0,
+    5,
+    3,
+    -6
+  ],
+  "roots": [
+    -727,
+    -331,
+    -1,
+    329,
+    5969
+  ],
+  "knownLambdas": [
+    5969,
+    -1087,
+    -727,
+    -1,
+    -71,
+    329,
+    -331
+  ],
+  "remaining": [
+    {
+      "root": -727,
+      "commutant": 1,
+      "residualDim": 15,
+      "residualFixed": 4,
+      "orbitInvariantCounts": [
+        3,
+        1
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -331,
+      "commutant": 1,
+      "residualDim": 20,
+      "residualFixed": 11,
+      "orbitInvariantCounts": [
+        8,
+        3
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": -1,
+      "commutant": 1,
+      "residualDim": 24,
+      "residualFixed": 15,
+      "orbitInvariantCounts": [
+        12,
+        3
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 329,
+      "commutant": 1,
+      "residualDim": 60,
+      "residualFixed": 29,
+      "orbitInvariantCounts": [
+        24,
+        5
+      ],
+      "skewWitness": null
+    },
+    {
+      "root": 5969,
+      "commutant": 1,
+      "residualDim": 1,
+      "residualFixed": 2,
+      "orbitInvariantCounts": [
+        1,
+        1
+      ],
+      "skewWitness": null
+    }
+  ],
+  "exactPolynomial": true,
+  "scope": "exact integral spectral projectors; complex conjugate or same-root irreps may remain grouped"
+}
