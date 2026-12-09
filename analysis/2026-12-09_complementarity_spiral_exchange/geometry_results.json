@@ -1,0 +1,600 @@
+{
+  "k": 3.2642513026364965,
+  "spiral": [
+    {
+      "epsilon": -0.5,
+      "curvatureOnCurve": 5.827668283382033,
+      "geodesicResidual": 0
+    },
+    {
+      "epsilon": -0.1,
+      "curvatureOnCurve": 1.1655336566764065,
+      "geodesicResidual": 0
+    },
+    {
+      "epsilon": 0,
+      "curvatureOnCurve": 0,
+      "geodesicResidual": 0
+    },
+    {
+      "epsilon": 0.1,
+      "curvatureOnCurve": -1.1655336566764065,
+      "geodesicResidual": 0
+    },
+    {
+      "epsilon": 0.5,
+      "curvatureOnCurve": -5.827668283382033,
+      "geodesicResidual": 0
+    }
+  ],
+  "frames": [
+    {
+      "radialFrameRate": -2,
+      "angularFrameRate": -6.528502605272993,
+      "relativeLogRadial": 3,
+      "relativeAngular": 9.79275390790949
+    },
+    {
+      "radialFrameRate": -2,
+      "angularFrameRate": 0,
+      "relativeLogRadial": 3,
+      "relativeAngular": 3.2642513026364965
+    },
+    {
+      "radialFrameRate": -2,
+      "angularFrameRate": 3.2642513026364965,
+      "relativeLogRadial": 3,
+      "relativeAngular": 0
+    },
+    {
+      "radialFrameRate": -2,
+      "angularFrameRate": 6.528502605272993,
+      "relativeLogRadial": 3,
+      "relativeAngular": -3.2642513026364965
+    },
+    {
+      "radialFrameRate": 0,
+      "angularFrameRate": -6.528502605272993,
+      "relativeLogRadial": 1,
+      "relativeAngular": 9.79275390790949
+    },
+    {
+      "radialFrameRate": 0,
+      "angularFrameRate": 0,
+      "relativeLogRadial": 1,
+      "relativeAngular": 3.2642513026364965
+    },
+    {
+      "radialFrameRate": 0,
+      "angularFrameRate": 3.2642513026364965,
+      "relativeLogRadial": 1,
+      "relativeAngular": 0
+    },
+    {
+      "radialFrameRate": 0,
+      "angularFrameRate": 6.528502605272993,
+      "relativeLogRadial": 1,
+      "relativeAngular": -3.2642513026364965
+    },
+    {
+      "radialFrameRate": 1,
+      "angularFrameRate": -6.528502605272993,
+      "relativeLogRadial": 0,
+      "relativeAngular": 9.79275390790949
+    },
+    {
+      "radialFrameRate": 1,
+      "angularFrameRate": 0,
+      "relativeLogRadial": 0,
+      "relativeAngular": 3.2642513026364965
+    },
+    {
+      "radialFrameRate": 1,
+      "angularFrameRate": 3.2642513026364965,
+      "relativeLogRadial": 0,
+      "relativeAngular": 0
+    },
+    {
+      "radialFrameRate": 1,
+      "angularFrameRate": 6.528502605272993,
+      "relativeLogRadial": 0,
+      "relativeAngular": -3.2642513026364965
+    },
+    {
+      "radialFrameRate": 2,
+      "angularFrameRate": -6.528502605272993,
+      "relativeLogRadial": -1,
+      "relativeAngular": 9.79275390790949
+    },
+    {
+      "radialFrameRate": 2,
+      "angularFrameRate": 0,
+      "relativeLogRadial": -1,
+      "relativeAngular": 3.2642513026364965
+    },
+    {
+      "radialFrameRate": 2,
+      "angularFrameRate": 3.2642513026364965,
+      "relativeLogRadial": -1,
+      "relativeAngular": 0
+    },
+    {
+      "radialFrameRate": 2,
+      "angularFrameRate": 6.528502605272993,
+      "relativeLogRadial": -1,
+      "relativeAngular": -3.2642513026364965
+    }
+  ],
+  "chern": [
+    {
+      "m": -3,
+      "orientation": -1,
+      "mapDegree": -5.204293033471119e-17
+    },
+    {
+      "m": -3,
+      "orientation": 1,
+      "mapDegree": 5.204293033471119e-17
+    },
+    {
+      "m": -1,
+      "orientation": -1,
+      "mapDegree": -0.9999999999999974
+    },
+    {
+      "m": -1,
+      "orientation": 1,
+      "mapDegree": 0.9999999999999974
+    },
+    {
+      "m": 1,
+      "orientation": -1,
+      "mapDegree": 1.000000000000008
+    },
+    {
+      "m": 1,
+      "orientation": 1,
+      "mapDegree": -1.000000000000008
+    },
+    {
+      "m": 3,
+      "orientation": -1,
+      "mapDegree": -1.0512982528654773e-17
+    },
+    {
+      "m": 3,
+      "orientation": 1,
+      "mapDegree": 1.0512982528654773e-17
+    }
+  ],
+  "order": [
+    {
+      "n": 3,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 6,
+      "gapInJ": 4
+    },
+    {
+      "n": 4,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 12,
+      "gapInJ": 4
+    },
+    {
+      "n": 5,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 20,
+      "gapInJ": 4
+    },
+    {
+      "n": 6,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 30,
+      "gapInJ": 4
+    },
+    {
+      "n": 7,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 42,
+      "gapInJ": 4
+    },
+    {
+      "n": 8,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 56,
+      "gapInJ": 4
+    },
+    {
+      "n": 9,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 72,
+      "gapInJ": 4
+    },
+    {
+      "n": 10,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 90,
+      "gapInJ": 4
+    },
+    {
+      "n": 11,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 110,
+      "gapInJ": 4
+    },
+    {
+      "n": 12,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 132,
+      "gapInJ": 4
+    },
+    {
+      "n": 13,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 156,
+      "gapInJ": 4
+    },
+    {
+      "n": 14,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 182,
+      "gapInJ": 4
+    },
+    {
+      "n": 15,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 210,
+      "gapInJ": 4
+    },
+    {
+      "n": 16,
+      "groundDegeneracy": 2,
+      "firstExcitedDegeneracy": 240,
+      "gapInJ": 4
+    }
+  ],
+  "blocking": [
+    {
+      "n": 1,
+      "det": "-1",
+      "maxEntry": "1",
+      "markovInverseAmplification": 2.618033988749895
+    },
+    {
+      "n": 2,
+      "det": "1",
+      "maxEntry": "2",
+      "markovInverseAmplification": 6.854101966249686
+    },
+    {
+      "n": 3,
+      "det": "-1",
+      "maxEntry": "3",
+      "markovInverseAmplification": 17.944271909999163
+    },
+    {
+      "n": 4,
+      "det": "1",
+      "maxEntry": "5",
+      "markovInverseAmplification": 46.978713763747805
+    },
+    {
+      "n": 5,
+      "det": "-1",
+      "maxEntry": "8",
+      "markovInverseAmplification": 122.99186938124426
+    },
+    {
+      "n": 6,
+      "det": "1",
+      "maxEntry": "13",
+      "markovInverseAmplification": 321.996894379985
+    },
+    {
+      "n": 7,
+      "det": "-1",
+      "maxEntry": "21",
+      "markovInverseAmplification": 842.9988137587108
+    },
+    {
+      "n": 8,
+      "det": "1",
+      "maxEntry": "34",
+      "markovInverseAmplification": 2206.9995468961474
+    },
+    {
+      "n": 9,
+      "det": "-1",
+      "maxEntry": "55",
+      "markovInverseAmplification": 5777.999826929732
+    },
+    {
+      "n": 10,
+      "det": "1",
+      "maxEntry": "89",
+      "markovInverseAmplification": 15126.999933893048
+    },
+    {
+      "n": 11,
+      "det": "-1",
+      "maxEntry": "144",
+      "markovInverseAmplification": 39602.999974749415
+    },
+    {
+      "n": 12,
+      "det": "1",
+      "maxEntry": "233",
+      "markovInverseAmplification": 103681.99999035521
+    },
+    {
+      "n": 13,
+      "det": "-1",
+      "maxEntry": "377",
+      "markovInverseAmplification": 271442.9999963162
+    },
+    {
+      "n": 14,
+      "det": "1",
+      "maxEntry": "610",
+      "markovInverseAmplification": 710646.9999985935
+    },
+    {
+      "n": 15,
+      "det": "-1",
+      "maxEntry": "987",
+      "markovInverseAmplification": 1860497.9999994645
+    },
+    {
+      "n": 16,
+      "det": "1",
+      "maxEntry": "1597",
+      "markovInverseAmplification": 4870846.9999998
+    },
+    {
+      "n": 17,
+      "det": "-1",
+      "maxEntry": "2584",
+      "markovInverseAmplification": 12752042.999999937
+    },
+    {
+      "n": 18,
+      "det": "1",
+      "maxEntry": "4181",
+      "markovInverseAmplification": 33385282.00000001
+    },
+    {
+      "n": 19,
+      "det": "-1",
+      "maxEntry": "6765",
+      "markovInverseAmplification": 87403803.0000001
+    },
+    {
+      "n": 20,
+      "det": "1",
+      "maxEntry": "10946",
+      "markovInverseAmplification": 228826127.0000003
+    },
+    {
+      "n": 21,
+      "det": "-1",
+      "maxEntry": "17711",
+      "markovInverseAmplification": 599074578.0000008
+    },
+    {
+      "n": 22,
+      "det": "1",
+      "maxEntry": "28657",
+      "markovInverseAmplification": 1568397607.0000024
+    },
+    {
+      "n": 23,
+      "det": "-1",
+      "maxEntry": "46368",
+      "markovInverseAmplification": 4106118243.000006
+    },
+    {
+      "n": 24,
+      "det": "1",
+      "maxEntry": "75025",
+      "markovInverseAmplification": 10749957122.000017
+    },
+    {
+      "n": 25,
+      "det": "-1",
+      "maxEntry": "121393",
+      "markovInverseAmplification": 28143753123.000046
+    },
+    {
+      "n": 26,
+      "det": "1",
+      "maxEntry": "196418",
+      "markovInverseAmplification": 73681302247.00012
+    },
+    {
+      "n": 27,
+      "det": "-1",
+      "maxEntry": "317811",
+      "markovInverseAmplification": 192900153618.00034
+    },
+    {
+      "n": 28,
+      "det": "1",
+      "maxEntry": "514229",
+      "markovInverseAmplification": 505019158607.001
+    },
+    {
+      "n": 29,
+      "det": "-1",
+      "maxEntry": "832040",
+      "markovInverseAmplification": 1322157322203.0027
+    },
+    {
+      "n": 30,
+      "det": "1",
+      "maxEntry": "1346269",
+      "markovInverseAmplification": 3461452808002.007
+    },
+    {
+      "n": 31,
+      "det": "-1",
+      "maxEntry": "2178309",
+      "markovInverseAmplification": 9062201101803.02
+    },
+    {
+      "n": 32,
+      "det": "1",
+      "maxEntry": "3524578",
+      "markovInverseAmplification": 23725150497407.05
+    },
+    {
+      "n": 33,
+      "det": "-1",
+      "maxEntry": "5702887",
+      "markovInverseAmplification": 62113250390418.14
+    },
+    {
+      "n": 34,
+      "det": "1",
+      "maxEntry": "9227465",
+      "markovInverseAmplification": 162614600673847.38
+    },
+    {
+      "n": 35,
+      "det": "-1",
+      "maxEntry": "14930352",
+      "markovInverseAmplification": 425730551631124
+    },
+    {
+      "n": 36,
+      "det": "1",
+      "maxEntry": "24157817",
+      "markovInverseAmplification": 1114577054219524.8
+    },
+    {
+      "n": 37,
+      "det": "-1",
+      "maxEntry": "39088169",
+      "markovInverseAmplification": 2918000611027450
+    },
+    {
+      "n": 38,
+      "det": "1",
+      "maxEntry": "63245986",
+      "markovInverseAmplification": 7639424778862826
+    },
+    {
+      "n": 39,
+      "det": "-1",
+      "maxEntry": "102334155",
+      "markovInverseAmplification": 20000273725561030
+    },
+    {
+      "n": 40,
+      "det": "1",
+      "maxEntry": "165580141",
+      "markovInverseAmplification": 52361396397820264
+    },
+    {
+      "n": 41,
+      "det": "-1",
+      "maxEntry": "267914296",
+      "markovInverseAmplification": 137083915467899780
+    },
+    {
+      "n": 42,
+      "det": "1",
+      "maxEntry": "433494437",
+      "markovInverseAmplification": 358890350005879100
+    },
+    {
+      "n": 43,
+      "det": "-1",
+      "maxEntry": "701408733",
+      "markovInverseAmplification": 939587134549737600
+    },
+    {
+      "n": 44,
+      "det": "1",
+      "maxEntry": "1134903170",
+      "markovInverseAmplification": 2459871053643333600
+    },
+    {
+      "n": 45,
+      "det": "-1",
+      "maxEntry": "1836311903",
+      "markovInverseAmplification": 6440026026380264000
+    },
+    {
+      "n": 46,
+      "det": "1",
+      "maxEntry": "2971215073",
+      "markovInverseAmplification": 16860207025497459000
+    },
+    {
+      "n": 47,
+      "det": "-1",
+      "maxEntry": "4807526976",
+      "markovInverseAmplification": 44140595050112115000
+    },
+    {
+      "n": 48,
+      "det": "1",
+      "maxEntry": "7778742049",
+      "markovInverseAmplification": 115561578124838900000
+    },
+    {
+      "n": 49,
+      "det": "-1",
+      "maxEntry": "12586269025",
+      "markovInverseAmplification": 302544139324404600000
+    },
+    {
+      "n": 50,
+      "det": "1",
+      "maxEntry": "20365011074",
+      "markovInverseAmplification": 792070839848374900000
+    }
+  ],
+  "stochasticRoots": {
+    "R": [
+      [
+        0.6180339887498948,
+        0.3819660112501051
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "S": [
+      [
+        0.8291796067500631,
+        0.1708203932499369
+      ],
+      [
+        0.4472135954999579,
+        0.552786404500042
+      ]
+    ],
+    "R2": [
+      [
+        0.7639320225002102,
+        0.23606797749978964
+      ],
+      [
+        0.6180339887498948,
+        0.3819660112501051
+      ]
+    ],
+    "S2": [
+      [
+        0.7639320225002103,
+        0.23606797749978967
+      ],
+      [
+        0.6180339887498948,
+        0.3819660112501051
+      ]
+    ]
+  }
+}
