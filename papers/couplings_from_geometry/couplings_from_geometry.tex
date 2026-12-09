@@ -306,7 +306,7 @@ With respect to any point $p$, the three Standard-Model links are collective rot
 \begin{itemize}
 \item \textbf{Hypercharge:} spin-one carriers on all 40 points (spin 40, $\alpha_Y^{-1}=62.83$);
 \item \textbf{$SU(2)$:} $SO(5)$-vector carriers on the 27 points of $AG(3,3)$ (rank 27, $\alpha_2^{-1}=44.71$);
-\item \textbf{$SU(3)$:} $\Lambda^3(\mathbb C^6)$ carriers on the 26-vertex incidence graph of $p^\perp\cong PG(2,3)$ (rank 26, $\alpha_3^{-1}=45.31$).
+\item \textbf{$SU(3)$:} 26 $\Lambda^3(\mathbb C^6)$ carriers on the plane $p^\perp\cong PG(2,3)$: either on its 26-vertex point--line incidence graph, or two per point coupled along its edges. Both give rank 26 and $\alpha_3^{-1}=45.31$.
 \end{itemize}
 \end{conjecture}
 
@@ -326,15 +326,22 @@ $\alpha_{\rm em}^{-1}(M_Z)$ & 127.03 & 127.95 & $-0.7\%$\\
 
 \noindent The three Standard-Model gauge couplings thus follow at the few-percent level from integers fixed by one point of $\Wtt$: 40 points, 27 affine points, the 13-point plane and its 26-vertex incidence graph, together with qutrit carriers and the doublet hypercharge.
 
-\paragraph{One Hamiltonian.} Relative to $p$, the 240 edges of $\Wtt$ split as $240=24+108+108$: inside $p^\perp$, between $p^\perp$ and $AG(3,3)$, and inside $AG(3,3)$. The plane $p^\perp$ has 13 lines of 4 points; 4 of them are the $\Wtt$ lines through $p$. On the points of $\Wtt$ together with the 13 lines of $p^\perp$, take
+\paragraph{One Hamiltonian, from the vacuum.} Relative to $p$, the 240 edges of $\Wtt$ split as $240=24+108+108$: inside $p^\perp$, between $p^\perp$ and $AG(3,3)$, and inside $AG(3,3)$.
+Let each point carry three species of carriers: qutrits ($\mathbf3$ of $SO(3)$), $SO(5)$ vectors ($\mathbf5$) and $SU(6)$ $\mathbf{20}$s, with occupation numbers $n_{3,5,20}(x)$. Take a universal exchange along the edges of $\Wtt$ for each species, plus the most general one-body term compatible with the vacuum. By the orbit theorem of Sec.~\ref{sec:e6}, that one-body term is a species energy $\varepsilon_s(\mathcal O_x)$ depending only on the orbit $\mathcal O_x\in\{\{p\},12,27\}$ of the point:
 \begin{equation}
-H=J_1\!\!\sum_{xy\in E(\Wtt)}\!\!(1-\mathbf S_x\cdot\mathbf S_y)\;-\;J_2\!\!\sum_{xy\in E(AG(3,3))}\!\!\mathbf L_x\cdot\mathbf L_y\;-\;J_3\!\!\!\!\sum_{x\in l\subset p^\perp}\!\!\!\mathbf T_x\cdot\mathbf T_l ,
+H=\sum_{xy\in E(\Wtt)}\Big[J_1(1-\mathbf S_x\cdot\mathbf S_y)-J_2\,\mathbf L_x\cdot\mathbf L_y-J_3\,\mathbf T_x\cdot\mathbf T_y\Big]-J_3\sum_x\mathbf T_x^{(1)}\cdot\mathbf T_x^{(2)}+\sum_{x,s}\varepsilon_s(\mathcal O_x)\,n_s(x) .
 \end{equation}
-with a qutrit on every point, an $SO(5)$ vector on every affine point, and a $\mathbf{20}$ of $SU(6)$ on every point and line of $p^\perp$.
 \begin{itemize}
-\item \textbf{Ground space.} The three terms act on different tensor factors and commute, and each graph is connected (Laplacian gaps $10$, $6$ and $4-\sqrt3$). So the ground space is exactly (spin $40$) $\otimes$ (rank-27 $SO(5)$ harmonic irrep, dimension 7714) $\otimes$ ($26\omega_3$ of $SU(6)$), all three gauge links at once.
-\item \textbf{Covariance.} The stabiliser of $p$ (order 648 in $PSp(4,3)$) acts on all three graphs by automorphisms, and the 40 choices of $p$ are equivalent under $PSp(4,3)$.
+\item \textbf{Occupations lock.} Occupation numbers are conserved. When the orbit energies favour one qutrit on every point, one $SO(5)$ vector on each affine point and two $\mathbf{20}$s on each point of $p^\perp$, by more than the exchange energy, the ground state lies in that sector.
+\item \textbf{The links emerge.} Inside that sector the exchange is exactly the three link ferromagnets: spin $40$ on $\Wtt$ (gap $10J_1$); the rank-27 $SO(5)$ link on $AG(3,3)$ (Laplacian gap $6$); and the $n=26$ colour link on the 13 points of $p^\perp$, two carriers per point, coupled along the 24 edges of $p^\perp$ (Laplacian gap $2$, link gap $J_3$).
 \end{itemize}
+The ground space is (spin $40$) $\otimes$ (rank-27 $SO(5)$ irrep) $\otimes$ ($26\omega_3$ of $SU(6)$). Everything lives on the points of $\Wtt$, and the only input beyond universal couplings is the vacuum $p$, through three orbit-dependent energies per species. All 40 choices of $p$ are equivalent under $W(E_6)$.
+
+\paragraph{Lines through the vacuum.} By the quadrangle axiom, every affine point is collinear with exactly one point of each line through $p$, never $p$ itself. Each of the 4 lines through $p$ therefore splits the 27 $\mathfrak{su}(2)^3$ embeddings into three nonets, $27=9+9+9$. In the coordinates $(c_C,c_L,c_R)\in\mathrm{GF}(3)^3$ (which $\mathfrak{su}(2)$ in each factor), the nonets are the level sets of
+\[
+c_C\pm c_L\pm c_R \pmod 3 ,
+\]
+with normals $(1,1,1),(1,2,2),(1,2,1),(1,1,2)$, all four signed diagonals. The $(1,1,1)$ line is the grading by the diagonal $\mathbb Z_3$ of $[SU(3)^3]/\mathbb Z_3$. The other three are its conjugated versions, the patterns of the $(\mathbf3,\bar{\mathbf3},\mathbf1)$-type pieces of the $E_6$ $\mathbf{27}$.
 
 \paragraph{Why the $SU(2)$ and $SU(3)$ couplings nearly agree.} Both non-abelian links have $g^2\simeq8/n$ at large $n$, and the geometry assigns them neighbouring ranks, $27$ and $26$. The automorphism group of $\Wtt$ is the index-two subgroup of $W(E_6)$. In the trinification chain $E_6\supset SU(3)_C\times SU(3)_L\times SU(3)_R$, with $SU(2)_L\subset SU(3)_L$, a cyclic $\mathbb Z_3$ permutes the three factors and relates $\alpha_C$ to $\alpha_L$.
 

@@ -120,3 +120,11 @@ def test_w33_is_the_trinification_geometry_of_e6():
     assert o["n_lines_4cliques"] == 40 and o["max_clique"] == 4 and o["every_line_partitions_72_roots"]
     assert o["nonneighbour_shared_root_pattern"] == [[2, 2, 2]] and o["coordinates_cover_3cubed"] and o["neighbours_lie_in_coset_54"]
     assert [list(x) for x in o["vacuum_weyl_orbits"]] == [[1, "p"], [12, "collinear"], [27, "non-collinear"]]
+
+
+def test_lines_through_vacuum_and_colour_block():
+    o = L("explore_pass12805_e6_trinification.json")
+    normals = sorted(tuple(s["affine_plane_normal"]) for s in o["lines_through_p_split_affine"])
+    assert all(s["class_sizes"] == [9, 9, 9] for s in o["lines_through_p_split_affine"])
+    assert normals == sorted([(1, 1, 1), (1, 2, 2), (1, 2, 1), (1, 1, 2)])
+    assert o["perp13_edges"] == 24 and abs(o["perp13_gap"][0] - 1) < 1e-9 and o["perp13_gap"][1] == 1 and abs(o["doubled26_gap"][0] - 2) < 1e-9

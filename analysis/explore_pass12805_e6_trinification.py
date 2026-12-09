@@ -133,3 +133,35 @@ orbit_types = sorted((len(v), "p" if v == [p] else "collinear" if set(v) <= nb_s
 out["vacuum_weyl_orbits"] = orbit_types
 json.dump(out, open(os.path.join(ROOT, "data", "explore_pass12805_e6_trinification.json"), "w"), indent=1, default=list)
 print("orbits of W(A2^3) of the vacuum on the 40 trinifications:", orbit_types)
+# ---- (a) lines through p split the affine 27 into three nonets; relation to the GF(3)^3 (A1-choice) coordinates
+coord_of = {b: c for b, c in zip(nonnb, coords)}
+line_splits = []
+for L in lines_thru_p:
+    others = [y for y in L if y != p]
+    classes = [[x for x in nonnb if Gdis.has_edge(x, y)] for y in others]
+    sizes_ = [len(c) for c in classes]
+    # is each class a coordinate hyperplane {coord_k = const} for a common k?
+    fixed = []
+    for cl in classes:
+        cs = [coord_of[x] for x in cl]
+        fixed.append([k for k in range(3) if len({c[k] for c in cs}) == 1])
+    common = set(fixed[0]).intersection(*map(set, fixed[1:])) if fixed else set()
+    # otherwise test affine planes a.c = const (mod 3) for a in GF(3)^3
+    normal = None
+    for a in itertools.product(range(3), repeat=3):
+        if not any(a): continue
+        vals = [{sum(ai * ci for ai, ci in zip(a, coord_of[x])) % 3 for x in cl} for cl in classes]
+        if all(len(v) == 1 for v in vals) and len({next(iter(v)) for v in vals}) == 3: normal = a; break
+    line_splits.append(dict(class_sizes=sizes_, coordinate_fixed=sorted(common), affine_plane_normal=normal))
+# ---- (b) the colour block: 13 plane points (p + 12 collinear), two Lambda^3 carriers per point, coupled along W33 edges inside p^perp + on-site
+perp13 = [p] + nb
+E13 = [(perp13.index(a), perp13.index(b)) for a, b in itertools.combinations(perp13, 2) if Gdis.has_edge(a, b)]
+def lap_gap(nv, E):
+    Lm = np.zeros((nv, nv))
+    for i, j in E: Lm[i, i] += 1; Lm[j, j] += 1; Lm[i, j] -= 1; Lm[j, i] -= 1
+    ev = np.sort(np.linalg.eigvalsh(Lm)); return float(ev[1]), int(np.sum(ev < 1e-9))
+E26 = [(2 * i + a, 2 * j + b) for i, j in E13 for a in (0, 1) for b in (0, 1)] + [(2 * i, 2 * i + 1) for i in range(13)]
+out.update(dict(lines_through_p_split_affine=line_splits, perp13_edges=len(E13), perp13_gap=lap_gap(13, E13), doubled26_gap=lap_gap(26, E26)))
+json.dump(out, open(os.path.join(ROOT, "data", "explore_pass12805_e6_trinification.json"), "w"), indent=1, default=list)
+for s_ in line_splits: print("line through p: nonets", s_["class_sizes"], " fixed coordinate", s_["coordinate_fixed"], " affine-plane normal", s_["affine_plane_normal"])
+print("p^perp induced graph: edges", len(E13), " Laplacian gap/components", lap_gap(13, E13), " doubled 26-carrier graph", lap_gap(26, E26))
