@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "d": 2,
+      "carriersPerLogical": 4,
+      "pairTests": 16,
+      "weight2Dimension": 36,
+      "maxX": 0,
+      "maxZ": 0,
+      "maxEnt": 5.551115123125783e-17
+    },
+    {
+      "d": 3,
+      "carriersPerLogical": 6,
+      "pairTests": 81,
+      "weight2Dimension": 78,
+      "maxX": 0,
+      "maxZ": 0,
+      "maxEnt": 5.551115123125783e-17
+    },
+    {
+      "d": 4,
+      "carriersPerLogical": 8,
+      "pairTests": 256,
+      "weight2Dimension": 136,
+      "maxX": 0,
+      "maxZ": 0,
+      "maxEnt": 5.551115123125783e-17
+    },
+    {
+      "d": 5,
+      "carriersPerLogical": 10,
+      "pairTests": 625,
+      "weight2Dimension": 210,
+      "maxX": 0,
+      "maxZ": 0,
+      "maxEnt": 5.551115123125783e-17
+    }
+  ],
+  "imbalance": {
+    "tests": 40,
+    "error": 6.01732205729455e-17,
+    "examples": [
+      {
+        "couplings": [
+          1.0673176787846317,
+          1.0727437941460545,
+          1.0112896006447893,
+          0.9394558003753657
+        ],
+        "mean": 1.0227017184877103,
+        "instantLeakNorm": 0.032339039435488166,
+        "calibratedCZErrorBound": 0.29802264006629153
+      },
+      {
+        "couplings": [
+          1.0727437941460545,
+          0.9394558003753657,
+          0.9776467601440859,
+          1.0791486597298705
+        ],
+        "mean": 1.0172487535988441,
+        "instantLeakNorm": 0.04445885272884177,
+        "calibratedCZErrorBound": 0.41190988327828376
+      },
+      {
+        "couplings": [
+          1.0112896006447893,
+          0.9776467601440859,
+          1.0329694788193404,
+          0.9570741665599652
+        ],
+        "mean": 0.9947450015420453,
+        "instantLeakNorm": 0.01766310023285171,
+        "calibratedCZErrorBound": 0.1673502229570188
+      }
+    ]
+  }
+}

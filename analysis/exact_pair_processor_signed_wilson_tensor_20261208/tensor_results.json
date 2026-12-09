@@ -1,0 +1,106 @@
+{
+  "out": [
+    {
+      "L": 3,
+      "count": 26,
+      "errors": {
+        "projector": 2.7476618026966064e-16,
+        "trace": 5.551115123125783e-17,
+        "transverse": 1.1102230246251565e-16,
+        "rank": 8.881784197001252e-16,
+        "scalarWard": 4.440892098500626e-16,
+        "momentumWard": 1.7763568394002505e-15,
+        "constraintBracket": 3.552713678800501e-15,
+        "TTDispersion": 9.019494489765868e-16
+      },
+      "minOmega": 1.7320508075688772
+    },
+    {
+      "L": 5,
+      "count": 124,
+      "errors": {
+        "projector": 4.3340322436331457e-16,
+        "trace": 1.3877787807814457e-16,
+        "transverse": 3.608224830031759e-16,
+        "rank": 8.881784197001252e-16,
+        "scalarWard": 4.440892098500626e-16,
+        "momentumWard": 3.552713678800501e-15,
+        "constraintBracket": 7.105427357601002e-15,
+        "TTDispersion": 1.744852445362456e-15
+      },
+      "minOmega": 1.1755705045849463
+    },
+    {
+      "L": 7,
+      "count": 342,
+      "errors": {
+        "projector": 3.4506610788621483e-16,
+        "trace": 1.1102230246251565e-16,
+        "transverse": 2.220446049250313e-16,
+        "rank": 8.881784197001252e-16,
+        "scalarWard": 5.551115123125783e-16,
+        "momentumWard": 2.6645352591003757e-15,
+        "constraintBracket": 7.105427357601002e-15,
+        "TTDispersion": 1.5582722720639762e-15
+      },
+      "minOmega": 0.8677674782351162
+    },
+    {
+      "L": 9,
+      "count": 728,
+      "errors": {
+        "projector": 4.4343821139132427e-16,
+        "trace": 2.220446049250313e-16,
+        "transverse": 3.3306690738754696e-16,
+        "rank": 8.881784197001252e-16,
+        "scalarWard": 5.551115123125783e-16,
+        "momentumWard": 3.552713678800501e-15,
+        "constraintBracket": 7.105427357601002e-15,
+        "TTDispersion": 2.9955454923751383e-15
+      },
+      "minOmega": 0.6840402866513374
+    }
+  ],
+  "tetrahedralMeasurementGram": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0.8888888888888891,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0.8888888888888891,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0.8888888888888891
+    ]
+  ],
+  "shapeDimensions": [
+    2,
+    3
+  ],
+  "interpretation": "supplied linearized ADM Fourier comparator, not derived from intertwiner Hamiltonian"
+}

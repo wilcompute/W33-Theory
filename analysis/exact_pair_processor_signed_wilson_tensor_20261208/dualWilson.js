@@ -1,0 +1,19 @@
+function dualWilson(){
+const R=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),assert=(x,m)=>{if(!x)throw Error(m||"assert")},pc=x=>{let k=0;while(x){x&=x-1;k++}return k},dot=(a,b)=>{let s=0;for(let i=0;i<a.length;i++)s+=a[i]*b[i];return s};
+function tridiag(a,b){let n=a.length,lo=Math.min(...a.map((v,i)=>v-(b[i-1]||0)-(b[i]||0)))-1,hi=Math.max(...a.map((v,i)=>v+(b[i-1]||0)+(b[i]||0)))+1;for(let it=0;it<70;it++){let x=(lo+hi)/2,p=a[0]-x,k=+(p<0);for(let i=1;i<n;i++){if(Math.abs(p)<1e-15)p=-1e-15;p=a[i]-x-b[i-1]**2/p;k+=+(p<0)}if(k)hi=x;else lo=x}return (lo+hi)/2}
+let out=[];for(let L of [3,4]){let F=L*L,V=2*F,vid=(x,y,s)=>2*((x+L)%L+L*((y+L)%L))+s,edges=[],em=new Map(),edge=(a,b)=>em.get(Math.min(a,b)+","+Math.max(a,b));for(let y=0;y<L;y++)for(let x=0;x<L;x++){let a=vid(x,y,0);for(let b of [vid(x,y,1),vid(x-1,y,1),vid(x,y-1,1)]){em.set(Math.min(a,b)+","+Math.max(a,b),edges.length);edges.push([a,b])}}
+let faces=[],ext=[],inc=R(V).map(v=>edges.map((a,i)=>a.includes(v)?i:-1).filter(i=>i>=0));for(let y=0;y<L;y++)for(let x=0;x<L;x++){let v=[vid(x,y,0),vid(x,y,1),vid(x+1,y,0),vid(x+1,y-1,1),vid(x+1,y-1,0),vid(x,y-1,1)],es=v.map((a,i)=>edge(a,v[(i+1)%6]));faces.push(es);ext.push(v.map((a,i)=>inc[a].find(e=>e!==es[i]&&e!==es[(i+5)%6])))}
+let hx=new Set(),hy=new Set();for(let i=0;i<L;i++){hx.add(edge(vid(i,0,0),vid(i,0,1)));hx.add(edge(vid(i,0,1),vid(i+1,0,0)));hy.add(edge(vid(0,i,0),vid(0,i,1)));hy.add(edge(vid(0,i,1),vid(0,i+1,0)))}
+let emask=edges.map((_,j)=>faces.reduce((s,f,i)=>f.includes(j)?s^(i===F-1?0:1<<i):s,0)),D=1<<(F-1),flip=R(F).map(p=>p===F-1?D-1:1<<p),results=[];
+for(let sec=0;sec<4;sec++){let offset=edges.map((_,j)=>((sec&1)?+hx.has(j):0)^((sec&2)?+hy.has(j):0)),occ=(c,j)=>(pc(c&emask[j])&1)^offset[j],num=new Uint8Array(D),amp=new Float64Array(D*F);
+for(let c=0;c<D;c++){num[c]=sum(edges.map((_,j)=>occ(c,j)));for(let p=0;p<F;p++){let n=sum(ext[p].map(j=>occ(c,j)));assert(n%2===0);amp[c*F+p]=2**(-n/2)}}
+for(let c=0;c<D;c++)for(let p=0;p<F;p++)assert(amp[c*F+p]===amp[(c^flip[p])*F+p]);
+for(let [t,mu] of [[.5,0],[1,0],[1,.25],[1,1]]){let app=v=>{let w=new Float64Array(D);for(let c=0;c<D;c++){let z=mu*num[c]*v[c];for(let p=0;p<F;p++)z-=(1-t+t*amp[c*F+p])*v[c^flip[p]];w[c]=z}return w},v=new Float64Array(D).fill(1/Math.sqrt(D)),prev=new Float64Array(D),aa=[],bb=[],last=0,Q=[];
+for(let i=0;i<55;i++){Q.push(v);let w=app(v),a=dot(v,w);aa.push(a);for(let j=0;j<D;j++)w[j]-=a*v[j]+(bb[i-1]||0)*prev[j];for(let pass=0;pass<2;pass++)for(let q of Q){let z=dot(w,q);for(let j=0;j<D;j++)w[j]-=z*q[j]}last=Math.sqrt(dot(w,w));if(last<1e-11||i===54)break;bb.push(last);prev=v;v=w.map(x=>x/last)}
+let E=tridiag(aa,bb),x=[1];for(let i=0;i<aa.length-1;i++)x.push(((E-aa[i])*x[i]-(bb[i-1]||0)*(x[i-1]||0))/bb[i]);let norm=Math.sqrt(dot(x,x));x=x.map(z=>z/norm);let psi=new Float64Array(D);for(let i=0;i<Q.length;i++)for(let c=0;c<D;c++)psi[c]+=x[i]*Q[i][c];let w=app(psi),ray=dot(psi,w),res=Math.sqrt(sum(Array.from(w,(z,c)=>(z-ray*psi[c])**2))); // forward recurrence can be unstable; refine Ritz vector via inverse iteration tridiagonal
+if(res>1e-7){let y=new Float64Array(aa.length).fill(1);for(let it=0;it<5;it++){let d=aa.map(z=>z-E+1e-9),rhs=Array.from(y);for(let i=1;i<d.length;i++){let q=bb[i-1]/d[i-1];d[i]-=q*bb[i-1];rhs[i]-=q*rhs[i-1]}y[d.length-1]=rhs.at(-1)/d.at(-1);for(let i=d.length-2;i>=0;i--)y[i]=(rhs[i]-bb[i]*y[i+1])/d[i];let n=Math.sqrt(dot(y,y));y=y.map(z=>z/n)}psi.fill(0);for(let i=0;i<Q.length;i++)for(let c=0;c<D;c++)psi[c]+=y[i]*Q[i][c];w=app(psi);ray=dot(psi,w);res=Math.sqrt(sum(Array.from(w,(z,c)=>(z-ray*psi[c])**2)))}
+let density=sum(Array.from(psi,(z,c)=>z*z*num[c]))/edges.length;results.push({sec,t,mu,E:ray,residual:res,density,krylov:aa.length})}
+}out.push({L,dimensionPerSector:D,results})}
+return out
+}
+console.log(JSON.stringify(dualWilson(),null,2));
