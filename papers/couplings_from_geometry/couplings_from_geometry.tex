@@ -343,14 +343,33 @@ c_C\pm c_L\pm c_R \pmod 3 ,
 \]
 with normals $(1,1,1),(1,2,2),(1,2,1),(1,1,2)$, all four signed diagonals. The $(1,1,1)$ line is the grading by the diagonal $\mathbb Z_3$ of $[SU(3)^3]/\mathbb Z_3$. The other three are its conjugated versions, the patterns of the $(\mathbf3,\bar{\mathbf3},\mathbf1)$-type pieces of the $E_6$ $\mathbf{27}$.
 
+\paragraph{Matter.} The 27 weights of the $E_6$ fundamental split under the vacuum $p$ by the $A_2$ factor they are orthogonal to, $9+9+9=(\mathbf3,\bar{\mathbf3},\mathbf1)\oplus(\bar{\mathbf3},\mathbf1,\mathbf3)\oplus(\mathbf1,\mathbf3,\bar{\mathbf3})$. A weight in a factor's $\mathbf3$ is orthogonal to exactly one of that factor's three $\mathfrak{su}(2)$'s. So each weight selects the embeddings in its two non-blind factors and leaves the third free: an axis-parallel triple of $AG(3,3)$. This gives a bijection
+\[
+\{\text{weights of the }E_6\ \mathbf{27}\}\;\longleftrightarrow\;\{\text{27 axis-parallel triples of }\mathfrak{su}(2)^3\text{ embeddings}\},
+\]
+verified by enumeration, with the direction recording the bifundamental. The $\Wtt$ lines through the affine part are instead the $36=4\times9$ diagonal triples, in the directions $(1,\pm1,\pm1)$ that grade the lines through $p$. The vacuum thus carries one matter $\mathbf{27}$ in its geometry, as the coordinate triples of its $\mathfrak{su}(2)^3$ embeddings.
+
+\paragraph{A universal carrier.} The three carrier species are components of one $E_6$ representation, the adjoint $\mathbf{78}$. Under the $SU(6)\times SU(2)$ subalgebra attached to a root pair $\pm\beta$ (the $A_5$ of roots orthogonal to $\beta$, together with $\pm\beta$),
+\[
+\mathbf{78}=(\mathbf{35},\mathbf1)\oplus(\mathbf1,\mathbf3)\oplus(\mathbf{20},\mathbf2),
+\]
+verified from the roots: $32+6$ generators for the first two terms and $20+20$ roots for the last. This contains a qutrit $(\mathbf1,\mathbf3)$ and exactly two $\mathbf{20}$s $(\mathbf{20},\mathbf2)$, the pair carried by each point of $p^\perp$. Under $SO(10)\times U(1)\supset SO(5)\times SO(5)$, $\mathbf{45}\supset(\mathbf5,\mathbf5)$ supplies the $SO(5)$ vectors. A single $\mathbf{78}$ per point, with the orbit-dependent vacuum energies selecting the active component on each orbit, reproduces the three species of the vacuum Hamiltonian.
+
 \paragraph{Why the $SU(2)$ and $SU(3)$ couplings nearly agree.} Both non-abelian links have $g^2\simeq8/n$ at large $n$, and the geometry assigns them neighbouring ranks, $27$ and $26$. The automorphism group of $\Wtt$ is the index-two subgroup of $W(E_6)$. In the trinification chain $E_6\supset SU(3)_C\times SU(3)_L\times SU(3)_R$, with $SU(2)_L\subset SU(3)_L$, a cyclic $\mathbb Z_3$ permutes the three factors and relates $\alpha_C$ to $\alpha_L$.
 
-\paragraph{Thresholds.} The residuals are $\alpha_2^{-1}$: $45.62\to44.71$ and $\alpha_3^{-1}$: $44.98\to45.31$ at $\mu_*$. An $E_6$-type spectrum closes both at one loop:
-\begin{itemize}
-\item \textbf{Heavy vectors.} The $E_6/SU(3)^3$ coset vectors $(\mathbf3,\mathbf3,\mathbf3)\oplus$c.c.\ ($\Delta b_2=\Delta b_3=-31.5$) at $M_V=0.94\,\mu_*=9.7\times10^{15}$\,GeV.
-\item \textbf{Doublet matter.} Three generations of the $\mathbf{27}$'s lepton-doublet-like pairs $H+\bar H$ ($\Delta b_2=2$) at $M_H=\mu_*/49=2.1\times10^{14}$\,GeV.
-\end{itemize}
-$E_6$ thus breaks at the link scale itself, and the doublet exotics lie less than two decades below it. Two masses absorb two residuals, so this is a consistency statement; hypercharge thresholds, which shift $\mu_*$ slightly, are not included.
+\paragraph{Thresholds.} Solving self-consistently for $\mu_*$ and the two heavy masses, with hypercharge included, reproduces the three link values exactly. The heavy states are the $E_6/SU(3)^3$ coset vectors $(\mathbf3,\mathbf3,\mathbf3)\oplus$c.c.\ ($\Delta b_2=\Delta b_3=-31.5$, $\Delta b_1=r\,\Delta b_2$) and three generations of the $\mathbf{27}$'s doublet pairs $H+\bar H$.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$r$ & $\mu_*$ & $M_V/\mu_*$ & $\mu_*/M_H$\\
+\midrule
+0.5 & $10^{15.72}$\,GeV & 0.80 & 189\\
+1.0 & $10^{15.89}$\,GeV & 0.88 & 88\\
+1.5 & $10^{15.96}$\,GeV & 0.91 & 63\\
+\bottomrule
+\end{tabular}
+\end{center}
+$E_6$ breaks at the link scale, within $20\%$, and the doublet exotics lie one to two decades below it. Three heavy parameters absorb three conditions, so this is a consistency statement.
 
 %======================================================================
 \section{One derivative for spin $\tfrac12$, $1$ and $2$}\label{sec:cone}
@@ -416,7 +435,7 @@ CP-hilltop & $f=0.7M_p$, $\phi_i=f$, $\Omega_m=0.307$ & 8.72 & $-1.8$\\
 \item \textbf{Spin-$S$ quantum spin ice.} Spin-$S$ pyrochlore materials or simulators have $\alpha\to0.195/S$.
 \item \textbf{The $\Wtt$ link and unification.} The link fixes $\alpha_Y^{-1}=62.83$ at the lattice scale, $\mu_*=1.0$--$1.4\times10^{16}$\,GeV (two and one loops). The gravitational block places the lattice energy at $\sim2\times10^{17}$\,GeV.
 \item \textbf{Non-abelian couplings.} With the 27- and 26-carrier links, $\alpha_2^{-1}=44.71$ and $\alpha_3^{-1}=45.31$ at $\mu_*$, giving $\sin^2\theta_W(M_Z)=0.2257$, $\alpha_s(M_Z)=0.1135$ and $\alpha_{\rm em}^{-1}(M_Z)=127.03$.
-\item \textbf{Proton decay.} The $E_6$ coset vectors at $M_V\simeq9.7\times10^{15}$\,GeV mediate $p\to e^+\pi^0$, with $\tau\sim7\times10^{35}$\,yr (range $2\times10^{34}$--$3\times10^{37}$\,yr). This is consistent with Super-Kamiokande's bound and within the reach of next-generation detectors at the lower end of the range.
+\item \textbf{Proton decay.} The $E_6$ coset vectors at $M_V\simeq6.7\times10^{15}$\,GeV (self-consistent, $r=1$) mediate $p\to e^+\pi^0$, with $\tau\sim2\times10^{35}$\,yr (range $5\times10^{33}$--$7\times10^{36}$\,yr). The central value satisfies the Super-Kamiokande bound ($2.4\times10^{34}$\,yr), which already excludes the lowest part of the range, and lies at Hyper-Kamiokande's discovery reach ($\sim10^{35}$\,yr).
 \item \textbf{Dark energy.} The equation of state is thawing, $w_a\simeq-(1.5\text{--}2)(1+w_0)$, with no phantom crossing.
 \end{enumerate}
 

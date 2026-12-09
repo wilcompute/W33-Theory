@@ -9,7 +9,8 @@ import json, os
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 th = json.load(open(os.path.join(ROOT, "data", "explore_pass12804_e6_thresholds.json")))
-MV = th["MV_GeV"]; inv_aG = 0.5 * (th["links"]["inv_a2"] + th["links"]["inv_a3"])
+sc = [r for r in json.load(open(os.path.join(ROOT, "data", "explore_pass12806_selfconsistent_thresholds.json")))["rows"] if r["r"] == 1.0][0]
+MV = sc["MV_over_mu"] * 10 ** sc["log10_mu_star"]; inv_aG = 0.5 * (th["links"]["inv_a2"] + th["links"]["inv_a3"])   # self-consistent (r = 1) heavy-vector mass
 mp, fpi, aH, DF, AR, Vud = 0.938272, 0.130, 0.0112, 1.267, 2.5, 0.974
 g2 = 4 * np.pi / inv_aG
 def tau_years(M, AR=AR, aH=aH):

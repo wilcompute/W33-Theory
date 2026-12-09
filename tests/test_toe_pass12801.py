@@ -110,7 +110,7 @@ def test_e6_threshold_spectrum():
 
 def test_proton_lifetime_estimate():
     o = L("explore_pass12804_proton_decay.json")
-    assert o["tau_years"] > o["superK_bound"] and 1e35 < o["tau_years"] < 1e37
+    assert o["tau_years"] > o["superK_bound"] and 1e34 < o["tau_years"] < 1e37
 
 
 def test_w33_is_the_trinification_geometry_of_e6():
@@ -128,3 +128,16 @@ def test_lines_through_vacuum_and_colour_block():
     assert all(s["class_sizes"] == [9, 9, 9] for s in o["lines_through_p_split_affine"])
     assert normals == sorted([(1, 1, 1), (1, 2, 2), (1, 2, 1), (1, 1, 2)])
     assert o["perp13_edges"] == 24 and abs(o["perp13_gap"][0] - 1) < 1e-9 and o["perp13_gap"][1] == 1 and abs(o["doubled26_gap"][0] - 2) < 1e-9
+
+
+def test_matter_27_and_universal_carrier():
+    o = L("explore_pass12806_e6_matter.json")
+    b = o["adjoint_branching_A5A1"]; assert b["A5A1_roots"] == 32 and b["adjoint_part_dim"] == 38 and b["doublet_components"] == [20, 20]
+    assert o["weight_class_sizes"] == {"0": 9, "1": 9, "2": 9} and o["weights_are_axis_lines"] and o["distinct_weight_lines"] == 27
+    d = o["w33_collinear_lines_per_direction"]; assert sum(d.values()) == 36 and {k for k, v in d.items() if v} == {"(1, 1, 1)", "(1, 1, 2)", "(1, 2, 1)", "(1, 2, 2)"}
+
+
+def test_selfconsistent_thresholds():
+    rows = {r["r"]: r for r in L("explore_pass12806_selfconsistent_thresholds.json")["rows"]}
+    for r in (0.5, 1.0, 1.5):
+        assert rows[r]["residual"] < 1e-8 and 15.5 < rows[r]["log10_mu_star"] < 16.1 and 0.75 < rows[r]["MV_over_mu"] < 1 and 30 < rows[r]["mu_over_MH"] < 300

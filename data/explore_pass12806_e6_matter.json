@@ -1,0 +1,50 @@
+{
+ "adjoint_branching_A5A1": {
+  "n_perp_roots": 30,
+  "A5A1_roots": 32,
+  "adjoint_part_dim": 38,
+  "rest": 40,
+  "doublet_components": [
+   20,
+   20
+  ],
+  "n_A5A1_subsystems": 36
+ },
+ "weight_class_sizes": {
+  "0": 9,
+  "1": 9,
+  "2": 9
+ },
+ "weight_x_affine_relation_values": {
+  "10": 729
+ },
+ "relation_structure": {
+  "10": {
+   "row_sums": [
+    27
+   ],
+   "col_sums": [
+    27
+   ],
+   "is_bijection": false
+  }
+ },
+ "grading_match": null,
+ "weights_are_axis_lines": true,
+ "distinct_weight_lines": 27,
+ "w33_collinear_lines_per_direction": {
+  "(0, 0, 1)": 0,
+  "(0, 1, 0)": 0,
+  "(0, 1, 1)": 0,
+  "(0, 1, 2)": 0,
+  "(1, 0, 0)": 0,
+  "(1, 0, 1)": 0,
+  "(1, 0, 2)": 0,
+  "(1, 1, 0)": 0,
+  "(1, 1, 1)": 9,
+  "(1, 1, 2)": 9,
+  "(1, 2, 0)": 0,
+  "(1, 2, 1)": 9,
+  "(1, 2, 2)": 9
+ }
+}
