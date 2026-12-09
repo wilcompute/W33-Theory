@@ -1,0 +1,1633 @@
+{
+  "mirror": {
+    "rows": [
+      {
+        "p": 2,
+        "q": 1,
+        "charges": [
+          3,
+          4,
+          5,
+          0
+        ],
+        "nullBasis": [
+          [
+            2,
+            1,
+            2,
+            -1
+          ],
+          [
+            -1,
+            2,
+            1,
+            2
+          ]
+        ],
+        "minors": [
+          5,
+          4,
+          3,
+          -3,
+          4,
+          5
+        ],
+        "minNormSquared": 10,
+        "freeDimension": 5,
+        "minimumConditionInfimum": 6.25,
+        "chosenCondition": 25,
+        "tunedDimension": 1,
+        "velocityResidual": 8.881784197001252e-16,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 3,
+        "q": 2,
+        "charges": [
+          5,
+          12,
+          13,
+          0
+        ],
+        "nullBasis": [
+          [
+            3,
+            2,
+            3,
+            -2
+          ],
+          [
+            -2,
+            3,
+            2,
+            3
+          ]
+        ],
+        "minors": [
+          13,
+          12,
+          5,
+          -5,
+          12,
+          13
+        ],
+        "minNormSquared": 26,
+        "freeDimension": 13,
+        "minimumConditionInfimum": 42.25,
+        "chosenCondition": 169,
+        "tunedDimension": 1,
+        "velocityResidual": 7.105427357601002e-15,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 4,
+        "q": 1,
+        "charges": [
+          15,
+          8,
+          17,
+          0
+        ],
+        "nullBasis": [
+          [
+            4,
+            1,
+            4,
+            -1
+          ],
+          [
+            -1,
+            4,
+            1,
+            4
+          ]
+        ],
+        "minors": [
+          17,
+          8,
+          15,
+          -15,
+          8,
+          17
+        ],
+        "minNormSquared": 34,
+        "freeDimension": 17,
+        "minimumConditionInfimum": 72.25,
+        "chosenCondition": 289,
+        "tunedDimension": 1,
+        "velocityResidual": 7.105427357601002e-15,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 4,
+        "q": 3,
+        "charges": [
+          7,
+          24,
+          25,
+          0
+        ],
+        "nullBasis": [
+          [
+            4,
+            3,
+            4,
+            -3
+          ],
+          [
+            -3,
+            4,
+            3,
+            4
+          ]
+        ],
+        "minors": [
+          25,
+          24,
+          7,
+          -7,
+          24,
+          25
+        ],
+        "minNormSquared": 50,
+        "freeDimension": 25,
+        "minimumConditionInfimum": 156.25,
+        "chosenCondition": 625,
+        "tunedDimension": 1,
+        "velocityResidual": 2.842170943040401e-14,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 5,
+        "q": 2,
+        "charges": [
+          21,
+          20,
+          29,
+          0
+        ],
+        "nullBasis": [
+          [
+            5,
+            2,
+            5,
+            -2
+          ],
+          [
+            -2,
+            5,
+            2,
+            5
+          ]
+        ],
+        "minors": [
+          29,
+          20,
+          21,
+          -21,
+          20,
+          29
+        ],
+        "minNormSquared": 58,
+        "freeDimension": 29,
+        "minimumConditionInfimum": 210.25,
+        "chosenCondition": 841,
+        "tunedDimension": 1,
+        "velocityResidual": 0,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 5,
+        "q": 4,
+        "charges": [
+          9,
+          40,
+          41,
+          0
+        ],
+        "nullBasis": [
+          [
+            5,
+            4,
+            5,
+            -4
+          ],
+          [
+            -4,
+            5,
+            4,
+            5
+          ]
+        ],
+        "minors": [
+          41,
+          40,
+          9,
+          -9,
+          40,
+          41
+        ],
+        "minNormSquared": 82,
+        "freeDimension": 41,
+        "minimumConditionInfimum": 420.25,
+        "chosenCondition": 1681,
+        "tunedDimension": 1,
+        "velocityResidual": 5.684341886080802e-14,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 6,
+        "q": 1,
+        "charges": [
+          35,
+          12,
+          37,
+          0
+        ],
+        "nullBasis": [
+          [
+            6,
+            1,
+            6,
+            -1
+          ],
+          [
+            -1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "minors": [
+          37,
+          12,
+          35,
+          -35,
+          12,
+          37
+        ],
+        "minNormSquared": 74,
+        "freeDimension": 37,
+        "minimumConditionInfimum": 342.25,
+        "chosenCondition": 1369,
+        "tunedDimension": 1,
+        "velocityResidual": 7.105427357601002e-15,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 6,
+        "q": 5,
+        "charges": [
+          11,
+          60,
+          61,
+          0
+        ],
+        "nullBasis": [
+          [
+            6,
+            5,
+            6,
+            -5
+          ],
+          [
+            -5,
+            6,
+            5,
+            6
+          ]
+        ],
+        "minors": [
+          61,
+          60,
+          11,
+          -11,
+          60,
+          61
+        ],
+        "minNormSquared": 122,
+        "freeDimension": 61,
+        "minimumConditionInfimum": 930.25,
+        "chosenCondition": 3721,
+        "tunedDimension": 1,
+        "velocityResidual": 1.1368683772161603e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 7,
+        "q": 2,
+        "charges": [
+          45,
+          28,
+          53,
+          0
+        ],
+        "nullBasis": [
+          [
+            7,
+            2,
+            7,
+            -2
+          ],
+          [
+            -2,
+            7,
+            2,
+            7
+          ]
+        ],
+        "minors": [
+          53,
+          28,
+          45,
+          -45,
+          28,
+          53
+        ],
+        "minNormSquared": 106,
+        "freeDimension": 53,
+        "minimumConditionInfimum": 702.25,
+        "chosenCondition": 2809,
+        "tunedDimension": 1,
+        "velocityResidual": 1.1368683772161603e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 7,
+        "q": 4,
+        "charges": [
+          33,
+          56,
+          65,
+          0
+        ],
+        "nullBasis": [
+          [
+            7,
+            4,
+            7,
+            -4
+          ],
+          [
+            -4,
+            7,
+            4,
+            7
+          ]
+        ],
+        "minors": [
+          65,
+          56,
+          33,
+          -33,
+          56,
+          65
+        ],
+        "minNormSquared": 130,
+        "freeDimension": 65,
+        "minimumConditionInfimum": 1056.25,
+        "chosenCondition": 4225,
+        "tunedDimension": 1,
+        "velocityResidual": 2.2737367544323206e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 7,
+        "q": 6,
+        "charges": [
+          13,
+          84,
+          85,
+          0
+        ],
+        "nullBasis": [
+          [
+            7,
+            6,
+            7,
+            -6
+          ],
+          [
+            -6,
+            7,
+            6,
+            7
+          ]
+        ],
+        "minors": [
+          85,
+          84,
+          13,
+          -13,
+          84,
+          85
+        ],
+        "minNormSquared": 170,
+        "freeDimension": 85,
+        "minimumConditionInfimum": 1806.25,
+        "chosenCondition": 7225,
+        "tunedDimension": 1,
+        "velocityResidual": 5.684341886080802e-14,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 8,
+        "q": 1,
+        "charges": [
+          63,
+          16,
+          65,
+          0
+        ],
+        "nullBasis": [
+          [
+            8,
+            1,
+            8,
+            -1
+          ],
+          [
+            -1,
+            8,
+            1,
+            8
+          ]
+        ],
+        "minors": [
+          65,
+          16,
+          63,
+          -63,
+          16,
+          65
+        ],
+        "minNormSquared": 130,
+        "freeDimension": 65,
+        "minimumConditionInfimum": 1056.25,
+        "chosenCondition": 4225,
+        "tunedDimension": 1,
+        "velocityResidual": 2.2737367544323206e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 8,
+        "q": 3,
+        "charges": [
+          55,
+          48,
+          73,
+          0
+        ],
+        "nullBasis": [
+          [
+            8,
+            3,
+            8,
+            -3
+          ],
+          [
+            -3,
+            8,
+            3,
+            8
+          ]
+        ],
+        "minors": [
+          73,
+          48,
+          55,
+          -55,
+          48,
+          73
+        ],
+        "minNormSquared": 146,
+        "freeDimension": 73,
+        "minimumConditionInfimum": 1332.25,
+        "chosenCondition": 5329,
+        "tunedDimension": 1,
+        "velocityResidual": 1.1368683772161603e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 8,
+        "q": 5,
+        "charges": [
+          39,
+          80,
+          89,
+          0
+        ],
+        "nullBasis": [
+          [
+            8,
+            5,
+            8,
+            -5
+          ],
+          [
+            -5,
+            8,
+            5,
+            8
+          ]
+        ],
+        "minors": [
+          89,
+          80,
+          39,
+          -39,
+          80,
+          89
+        ],
+        "minNormSquared": 178,
+        "freeDimension": 89,
+        "minimumConditionInfimum": 1980.25,
+        "chosenCondition": 7921,
+        "tunedDimension": 1,
+        "velocityResidual": 2.2737367544323206e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 8,
+        "q": 7,
+        "charges": [
+          15,
+          112,
+          113,
+          0
+        ],
+        "nullBasis": [
+          [
+            8,
+            7,
+            8,
+            -7
+          ],
+          [
+            -7,
+            8,
+            7,
+            8
+          ]
+        ],
+        "minors": [
+          113,
+          112,
+          15,
+          -15,
+          112,
+          113
+        ],
+        "minNormSquared": 226,
+        "freeDimension": 113,
+        "minimumConditionInfimum": 3192.25,
+        "chosenCondition": 12769,
+        "tunedDimension": 1,
+        "velocityResidual": 4.547473508864641e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 9,
+        "q": 2,
+        "charges": [
+          77,
+          36,
+          85,
+          0
+        ],
+        "nullBasis": [
+          [
+            9,
+            2,
+            9,
+            -2
+          ],
+          [
+            -2,
+            9,
+            2,
+            9
+          ]
+        ],
+        "minors": [
+          85,
+          36,
+          77,
+          -77,
+          36,
+          85
+        ],
+        "minNormSquared": 170,
+        "freeDimension": 85,
+        "minimumConditionInfimum": 1806.25,
+        "chosenCondition": 7225,
+        "tunedDimension": 1,
+        "velocityResidual": 0,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 9,
+        "q": 4,
+        "charges": [
+          65,
+          72,
+          97,
+          0
+        ],
+        "nullBasis": [
+          [
+            9,
+            4,
+            9,
+            -4
+          ],
+          [
+            -4,
+            9,
+            4,
+            9
+          ]
+        ],
+        "minors": [
+          97,
+          72,
+          65,
+          -65,
+          72,
+          97
+        ],
+        "minNormSquared": 194,
+        "freeDimension": 97,
+        "minimumConditionInfimum": 2352.25,
+        "chosenCondition": 9409,
+        "tunedDimension": 1,
+        "velocityResidual": 4.547473508864641e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 9,
+        "q": 8,
+        "charges": [
+          17,
+          144,
+          145,
+          0
+        ],
+        "nullBasis": [
+          [
+            9,
+            8,
+            9,
+            -8
+          ],
+          [
+            -8,
+            9,
+            8,
+            9
+          ]
+        ],
+        "minors": [
+          145,
+          144,
+          17,
+          -17,
+          144,
+          145
+        ],
+        "minNormSquared": 290,
+        "freeDimension": 145,
+        "minimumConditionInfimum": 5256.25,
+        "chosenCondition": 21025,
+        "tunedDimension": 1,
+        "velocityResidual": 5.684341886080802e-14,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 10,
+        "q": 1,
+        "charges": [
+          99,
+          20,
+          101,
+          0
+        ],
+        "nullBasis": [
+          [
+            10,
+            1,
+            10,
+            -1
+          ],
+          [
+            -1,
+            10,
+            1,
+            10
+          ]
+        ],
+        "minors": [
+          101,
+          20,
+          99,
+          -99,
+          20,
+          101
+        ],
+        "minNormSquared": 202,
+        "freeDimension": 101,
+        "minimumConditionInfimum": 2550.25,
+        "chosenCondition": 10201,
+        "tunedDimension": 1,
+        "velocityResidual": 1.4210854715202004e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 10,
+        "q": 3,
+        "charges": [
+          91,
+          60,
+          109,
+          0
+        ],
+        "nullBasis": [
+          [
+            10,
+            3,
+            10,
+            -3
+          ],
+          [
+            -3,
+            10,
+            3,
+            10
+          ]
+        ],
+        "minors": [
+          109,
+          60,
+          91,
+          -91,
+          60,
+          109
+        ],
+        "minNormSquared": 218,
+        "freeDimension": 109,
+        "minimumConditionInfimum": 2970.25,
+        "chosenCondition": 11881,
+        "tunedDimension": 1,
+        "velocityResidual": 4.547473508864641e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 10,
+        "q": 7,
+        "charges": [
+          51,
+          140,
+          149,
+          0
+        ],
+        "nullBasis": [
+          [
+            10,
+            7,
+            10,
+            -7
+          ],
+          [
+            -7,
+            10,
+            7,
+            10
+          ]
+        ],
+        "minors": [
+          149,
+          140,
+          51,
+          -51,
+          140,
+          149
+        ],
+        "minNormSquared": 298,
+        "freeDimension": 149,
+        "minimumConditionInfimum": 5550.25,
+        "chosenCondition": 22201,
+        "tunedDimension": 1,
+        "velocityResidual": 1.8189894035458565e-12,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 10,
+        "q": 9,
+        "charges": [
+          19,
+          180,
+          181,
+          0
+        ],
+        "nullBasis": [
+          [
+            10,
+            9,
+            10,
+            -9
+          ],
+          [
+            -9,
+            10,
+            9,
+            10
+          ]
+        ],
+        "minors": [
+          181,
+          180,
+          19,
+          -19,
+          180,
+          181
+        ],
+        "minNormSquared": 362,
+        "freeDimension": 181,
+        "minimumConditionInfimum": 8190.25,
+        "chosenCondition": 32761,
+        "tunedDimension": 1,
+        "velocityResidual": 9.094947017729282e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 11,
+        "q": 2,
+        "charges": [
+          117,
+          44,
+          125,
+          0
+        ],
+        "nullBasis": [
+          [
+            11,
+            2,
+            11,
+            -2
+          ],
+          [
+            -2,
+            11,
+            2,
+            11
+          ]
+        ],
+        "minors": [
+          125,
+          44,
+          117,
+          -117,
+          44,
+          125
+        ],
+        "minNormSquared": 250,
+        "freeDimension": 125,
+        "minimumConditionInfimum": 3906.25,
+        "chosenCondition": 15625,
+        "tunedDimension": 1,
+        "velocityResidual": 6.252776074688882e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 11,
+        "q": 4,
+        "charges": [
+          105,
+          88,
+          137,
+          0
+        ],
+        "nullBasis": [
+          [
+            11,
+            4,
+            11,
+            -4
+          ],
+          [
+            -4,
+            11,
+            4,
+            11
+          ]
+        ],
+        "minors": [
+          137,
+          88,
+          105,
+          -105,
+          88,
+          137
+        ],
+        "minNormSquared": 274,
+        "freeDimension": 137,
+        "minimumConditionInfimum": 4692.25,
+        "chosenCondition": 18769,
+        "tunedDimension": 1,
+        "velocityResidual": 0,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 11,
+        "q": 6,
+        "charges": [
+          85,
+          132,
+          157,
+          0
+        ],
+        "nullBasis": [
+          [
+            11,
+            6,
+            11,
+            -6
+          ],
+          [
+            -6,
+            11,
+            6,
+            11
+          ]
+        ],
+        "minors": [
+          157,
+          132,
+          85,
+          -85,
+          132,
+          157
+        ],
+        "minNormSquared": 314,
+        "freeDimension": 157,
+        "minimumConditionInfimum": 6162.25,
+        "chosenCondition": 24649,
+        "tunedDimension": 1,
+        "velocityResidual": 2.2737367544323206e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 11,
+        "q": 8,
+        "charges": [
+          57,
+          176,
+          185,
+          0
+        ],
+        "nullBasis": [
+          [
+            11,
+            8,
+            11,
+            -8
+          ],
+          [
+            -8,
+            11,
+            8,
+            11
+          ]
+        ],
+        "minors": [
+          185,
+          176,
+          57,
+          -57,
+          176,
+          185
+        ],
+        "minNormSquared": 370,
+        "freeDimension": 185,
+        "minimumConditionInfimum": 8556.25,
+        "chosenCondition": 34225,
+        "tunedDimension": 1,
+        "velocityResidual": 9.094947017729282e-13,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 11,
+        "q": 10,
+        "charges": [
+          21,
+          220,
+          221,
+          0
+        ],
+        "nullBasis": [
+          [
+            11,
+            10,
+            11,
+            -10
+          ],
+          [
+            -10,
+            11,
+            10,
+            11
+          ]
+        ],
+        "minors": [
+          221,
+          220,
+          21,
+          -21,
+          220,
+          221
+        ],
+        "minNormSquared": 442,
+        "freeDimension": 221,
+        "minimumConditionInfimum": 12210.25,
+        "chosenCondition": 48841,
+        "tunedDimension": 1,
+        "velocityResidual": 3.637978807091713e-12,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 12,
+        "q": 1,
+        "charges": [
+          143,
+          24,
+          145,
+          0
+        ],
+        "nullBasis": [
+          [
+            12,
+            1,
+            12,
+            -1
+          ],
+          [
+            -1,
+            12,
+            1,
+            12
+          ]
+        ],
+        "minors": [
+          145,
+          24,
+          143,
+          -143,
+          24,
+          145
+        ],
+        "minNormSquared": 290,
+        "freeDimension": 145,
+        "minimumConditionInfimum": 5256.25,
+        "chosenCondition": 21025,
+        "tunedDimension": 1,
+        "velocityResidual": 1.2789769243681803e-12,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 12,
+        "q": 5,
+        "charges": [
+          119,
+          120,
+          169,
+          0
+        ],
+        "nullBasis": [
+          [
+            12,
+            5,
+            12,
+            -5
+          ],
+          [
+            -5,
+            12,
+            5,
+            12
+          ]
+        ],
+        "minors": [
+          169,
+          120,
+          119,
+          -119,
+          120,
+          169
+        ],
+        "minNormSquared": 338,
+        "freeDimension": 169,
+        "minimumConditionInfimum": 7140.25,
+        "chosenCondition": 28561,
+        "tunedDimension": 1,
+        "velocityResidual": 1.8189894035458565e-12,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 12,
+        "q": 7,
+        "charges": [
+          95,
+          168,
+          193,
+          0
+        ],
+        "nullBasis": [
+          [
+            12,
+            7,
+            12,
+            -7
+          ],
+          [
+            -7,
+            12,
+            7,
+            12
+          ]
+        ],
+        "minors": [
+          193,
+          168,
+          95,
+          -95,
+          168,
+          193
+        ],
+        "minNormSquared": 386,
+        "freeDimension": 193,
+        "minimumConditionInfimum": 9312.25,
+        "chosenCondition": 37249,
+        "tunedDimension": 1,
+        "velocityResidual": 1.8189894035458565e-12,
+        "boundedPlaneVectors": 4
+      },
+      {
+        "p": 12,
+        "q": 11,
+        "charges": [
+          23,
+          264,
+          265,
+          0
+        ],
+        "nullBasis": [
+          [
+            12,
+            11,
+            12,
+            -11
+          ],
+          [
+            -11,
+            12,
+            11,
+            12
+          ]
+        ],
+        "minors": [
+          265,
+          264,
+          23,
+          -23,
+          264,
+          265
+        ],
+        "minNormSquared": 530,
+        "freeDimension": 265,
+        "minimumConditionInfimum": 17556.25,
+        "chosenCondition": 70225,
+        "tunedDimension": 1,
+        "velocityResidual": 4.519051799434237e-12,
+        "boundedPlaneVectors": 4
+      }
+    ],
+    "proof": "K=diag(1,1,-1,-1). Null neutral vector satisfies cz=ax+by and cw=±(-bx+ay). Both rational planes have primitive orthogonal basis (p,q,p,-q),(-q,p,q,p) or reflect fourth coordinate. gcd minors=1 proves saturation; shortest nonzero squared norm 2c. With V=lambda P+lambda^-1(I-P), V K V=K, scaling dimension c/lambda. Relevance requires lambda>c/2; any positive V satisfying VKV=K must have condition number>c²/4 for relevance, relative to fixed free metric I. This is continuum null-vector criterion, not a microscopic mirror gap or 3+1D construction."
+  },
+  "gauge": {
+    "rows": [
+      {
+        "beta": 1,
+        "a": 1,
+        "stringTensions": [
+          0.8065623459980098,
+          2.2328718444429456,
+          4.0450006617466014
+        ],
+        "ratios": [
+          1,
+          2.768380963383648,
+          5.015112200336442
+        ],
+        "gEffSquared": 1.6131246919960196,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      },
+      {
+        "beta": 2,
+        "a": 0.7071067811865475,
+        "stringTensions": [
+          0.7197181358735929,
+          2.393164748336771,
+          4.74335649847532
+        ],
+        "ratios": [
+          1,
+          3.325141647892408,
+          6.590575201662579
+        ],
+        "gEffSquared": 1.4394362717471858,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      },
+      {
+        "beta": 4,
+        "a": 0.5,
+        "stringTensions": [
+          0.5869407856695487,
+          2.260854847046263,
+          4.879271826166853
+        ],
+        "ratios": [
+          1,
+          3.8519300451530363,
+          8.313056351333394
+        ],
+        "gEffSquared": 1.1738815713390973,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      },
+      {
+        "beta": 8,
+        "a": 0.35355339059327373,
+        "stringTensions": [
+          0.5356553333494446,
+          2.1305890224716832,
+          4.7516301444275015
+        ],
+        "ratios": [
+          1,
+          3.977537214367199,
+          8.870685772352216
+        ],
+        "gEffSquared": 1.0713106666988892,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      },
+      {
+        "beta": 16,
+        "a": 0.25,
+        "stringTensions": [
+          0.5166069575584322,
+          2.0640443239972384,
+          4.635268565861965
+        ],
+        "ratios": [
+          1,
+          3.99538622892778,
+          8.972524465735018
+        ],
+        "gEffSquared": 1.0332139151168644,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      },
+      {
+        "beta": 32,
+        "a": 0.17677669529663687,
+        "stringTensions": [
+          0.5080464312167033,
+          2.0316479929696554,
+          4.569196807766543
+        ],
+        "ratios": [
+          1,
+          3.998941569383983,
+          8.993659884243113
+        ],
+        "gEffSquared": 1.0160928624334067,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      },
+      {
+        "beta": 64,
+        "a": 0.125,
+        "stringTensions": [
+          0.5039634269318362,
+          2.0157256947635975,
+          4.534903062714611
+        ],
+        "ratios": [
+          1,
+          3.9997459875917456,
+          8.998476517082622
+        ],
+        "gEffSquared": 1.0079268538636723,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      },
+      {
+        "beta": 128,
+        "a": 0.08838834764831843,
+        "stringTensions": [
+          0.5019672634384398,
+          2.0078378073960677,
+          4.517517910465278
+        ],
+        "ratios": [
+          1,
+          3.999937752200258,
+          8.999626548394021
+        ],
+        "gEffSquared": 1.0039345268768796,
+        "target": [
+          0.5,
+          2,
+          4.5
+        ]
+      }
+    ],
+    "torus": [
+      {
+        "beta": 1,
+        "plaquettes": 4,
+        "area": 1,
+        "loop": 0.5051965397675837,
+        "open": 0.44638996589653457,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 1,
+        "plaquettes": 4,
+        "area": 2,
+        "loop": 0.3733678375069382,
+        "open": 0.19926400165310929,
+        "complementResidual": 0
+      },
+      {
+        "beta": 1,
+        "plaquettes": 4,
+        "area": 3,
+        "loop": 0.5051965397675836,
+        "open": 0.08894945090233847,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 1,
+        "plaquettes": 16,
+        "area": 1,
+        "loop": 0.44639391202998885,
+        "open": 0.44638996589653457,
+        "complementResidual": 0
+      },
+      {
+        "beta": 1,
+        "plaquettes": 16,
+        "area": 8,
+        "loop": 0.0031531398616035547,
+        "open": 0.0015765777407004639,
+        "complementResidual": 0
+      },
+      {
+        "beta": 1,
+        "plaquettes": 16,
+        "area": 15,
+        "loop": 0.44639391202998885,
+        "open": 0.000005568219633880161,
+        "complementResidual": 0
+      },
+      {
+        "beta": 1,
+        "plaquettes": 64,
+        "area": 1,
+        "loop": 0.44638996589653457,
+        "open": 0.44638996589653457,
+        "complementResidual": 0
+      },
+      {
+        "beta": 1,
+        "plaquettes": 64,
+        "area": 32,
+        "loop": 1.2356388596081204e-11,
+        "open": 6.178194298040602e-12,
+        "complementResidual": 0
+      },
+      {
+        "beta": 1,
+        "plaquettes": 64,
+        "area": 63,
+        "loop": 0.44638996589653457,
+        "open": 8.55083843734708e-23,
+        "complementResidual": 0
+      },
+      {
+        "beta": 4,
+        "plaquettes": 4,
+        "area": 1,
+        "loop": 0.9007803766369813,
+        "open": 0.8635226110245506,
+        "complementResidual": 0
+      },
+      {
+        "beta": 4,
+        "plaquettes": 4,
+        "area": 2,
+        "loop": 0.8697586154315756,
+        "open": 0.7456712997506574,
+        "complementResidual": 0
+      },
+      {
+        "beta": 4,
+        "plaquettes": 4,
+        "area": 3,
+        "loop": 0.9007803766369813,
+        "open": 0.643904027726758,
+        "complementResidual": 0
+      },
+      {
+        "beta": 4,
+        "plaquettes": 16,
+        "area": 1,
+        "loop": 0.870697751884913,
+        "open": 0.8635226110245506,
+        "complementResidual": 2.220446049250313e-16
+      },
+      {
+        "beta": 4,
+        "plaquettes": 16,
+        "area": 8,
+        "loop": 0.5246356753023497,
+        "open": 0.30916456490611616,
+        "complementResidual": 0
+      },
+      {
+        "beta": 4,
+        "plaquettes": 16,
+        "area": 15,
+        "loop": 0.8706977518849128,
+        "open": 0.11068931719133711,
+        "complementResidual": 2.220446049250313e-16
+      },
+      {
+        "beta": 4,
+        "plaquettes": 64,
+        "area": 1,
+        "loop": 0.8635300425123311,
+        "open": 0.8635226110245506,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 4,
+        "plaquettes": 64,
+        "area": 32,
+        "loop": 0.01826906636441217,
+        "open": 0.009136057928929343,
+        "complementResidual": 0
+      },
+      {
+        "beta": 4,
+        "plaquettes": 64,
+        "area": 63,
+        "loop": 0.8635300425123312,
+        "open": 0.00009665937337960413,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 16,
+        "plaquettes": 4,
+        "area": 1,
+        "loop": 0.9762750875475188,
+        "open": 0.9682277554281598,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 16,
+        "plaquettes": 4,
+        "area": 2,
+        "loop": 0.9684904608483935,
+        "open": 0.9374649863814524,
+        "complementResidual": 0
+      },
+      {
+        "beta": 16,
+        "plaquettes": 4,
+        "area": 3,
+        "loop": 0.9762750875475187,
+        "open": 0.9076796195566039,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 16,
+        "plaquettes": 16,
+        "area": 1,
+        "loop": 0.9702468861999397,
+        "open": 0.9682277554281598,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 16,
+        "plaquettes": 16,
+        "area": 8,
+        "loop": 0.8790605585074822,
+        "open": 0.7723608014232282,
+        "complementResidual": 0
+      },
+      {
+        "beta": 16,
+        "plaquettes": 16,
+        "area": 15,
+        "loop": 0.9702468861999398,
+        "open": 0.6161166153632261,
+        "complementResidual": 1.1102230246251565e-16
+      },
+      {
+        "beta": 16,
+        "plaquettes": 64,
+        "area": 1,
+        "loop": 0.9686528071350408,
+        "open": 0.9682277554281598,
+        "complementResidual": 2.220446049250313e-16
+      },
+      {
+        "beta": 16,
+        "plaquettes": 64,
+        "area": 32,
+        "loop": 0.5768047275480785,
+        "open": 0.35586141233519586,
+        "complementResidual": 0
+      },
+      {
+        "beta": 16,
+        "plaquettes": 64,
+        "area": 63,
+        "loop": 0.9686528071350405,
+        "open": 0.13079292974120538,
+        "complementResidual": 2.220446049250313e-16
+      }
+    ],
+    "blocking": [
+      {
+        "beta": 1,
+        "coarseBetaMatchingCharge1": 0.07947496689777253,
+        "charge1": 0.03970614235481034,
+        "exactBlockedCharge2": 0.00013216130448112174,
+        "refitCharge2": 0.000788703545261936,
+        "error": 0.0006565422407808143
+      },
+      {
+        "beta": 4,
+        "coarseBetaMatchingCharge1": 1.3471894926771877,
+        "charge1": 0.5560256872718348,
+        "exactBlockedCharge2": 0.10426131916799546,
+        "refitCharge2": 0.17453975065248067,
+        "error": 0.07027843148448522
+      },
+      {
+        "beta": 16,
+        "coarseBetaMatchingCharge1": 4.449914288406205,
+        "charge1": 0.8788406006911766,
+        "exactBlockedCharge2": 0.5968967784249222,
+        "refitCharge2": 0.605007852406998,
+        "error": 0.008111073982075778
+      },
+      {
+        "beta": 64,
+        "coarseBetaMatchingCharge1": 16.38813219320935,
+        "charge1": 0.9689931713920399,
+        "exactBlockedCharge2": 0.8816299613860388,
+        "refitCharge2": 0.8817445258595664,
+        "error": 0.0001145644735276452
+      }
+    ],
+    "scope": "exact character expansion formulas for 2D pure compact U1; evaluated finite series numerically, torus sum truncated |n|<=40. a²=1/beta fixes supplied physical g²=1. Not 4D QED or a predicted coupling. Heat kernel action closes exactly under blocking, Wilson one-parameter family generally does not."
+  }
+}
