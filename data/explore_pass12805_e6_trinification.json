@@ -1,0 +1,90 @@
+{
+ "n_roots": 72,
+ "n_A2": 120,
+ "n_A2cubed": 40,
+ "A2_in_how_many_triples": [
+  1
+ ],
+ "overlap_histogram": {
+  "0": 240,
+  "6": 540
+ },
+ "srg_by_relation": {
+  "share_an_A2": [
+   40,
+   0,
+   [],
+   [
+    0
+   ]
+  ],
+  "root_overlap_6": [
+   40,
+   27,
+   [
+    18
+   ],
+   [
+    18
+   ]
+  ],
+  "root_overlap_0": [
+   40,
+   12,
+   [
+    2
+   ],
+   [
+    4
+   ]
+  ]
+ },
+ "w33_target": [
+  40,
+  12,
+  [
+   2
+  ],
+  [
+   4
+  ]
+ ],
+ "disjointness_graph_srg": [
+  40,
+  12,
+  [
+   2
+  ],
+  [
+   4
+  ]
+ ],
+ "n_lines_4cliques": 40,
+ "max_clique": 4,
+ "every_line_partitions_72_roots": true,
+ "nonneighbour_shared_root_pattern": [
+  [
+   2,
+   2,
+   2
+  ]
+ ],
+ "nonneighbour_coordinates_distinct": 27,
+ "coordinates_cover_3cubed": true,
+ "neighbours_lie_in_coset_54": true,
+ "lines_through_p": 4,
+ "vacuum_weyl_orbits": [
+  [
+   1,
+   "p"
+  ],
+  [
+   12,
+   "collinear"
+  ],
+  [
+   27,
+   "non-collinear"
+  ]
+ ]
+}

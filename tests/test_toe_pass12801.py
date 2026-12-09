@@ -111,3 +111,12 @@ def test_e6_threshold_spectrum():
 def test_proton_lifetime_estimate():
     o = L("explore_pass12804_proton_decay.json")
     assert o["tau_years"] > o["superK_bound"] and 1e35 < o["tau_years"] < 1e37
+
+
+def test_w33_is_the_trinification_geometry_of_e6():
+    o = L("explore_pass12805_e6_trinification.json")
+    assert o["n_roots"] == 72 and o["n_A2"] == 120 and o["n_A2cubed"] == 40 and o["A2_in_how_many_triples"] == [1]
+    assert o["srg_by_relation"]["root_overlap_0"] == [40, 12, [2], [4]] and o["overlap_histogram"] == {"0": 240, "6": 540}
+    assert o["n_lines_4cliques"] == 40 and o["max_clique"] == 4 and o["every_line_partitions_72_roots"]
+    assert o["nonneighbour_shared_root_pattern"] == [[2, 2, 2]] and o["coordinates_cover_3cubed"] and o["neighbours_lie_in_coset_54"]
+    assert [list(x) for x in o["vacuum_weyl_orbits"]] == [[1, "p"], [12, "collinear"], [27, "non-collinear"]]
