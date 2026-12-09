@@ -1,0 +1,41 @@
+{
+  "steane": {
+    "n": 7,
+    "wordsPerLogicalState": 8,
+    "weights": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "errorBasis": 64,
+    "KLchecks": 4096,
+    "xDistance": 3,
+    "zDistance": 3
+  },
+  "reedMuller": {
+    "n": 15,
+    "wordsPerLogicalState": 16,
+    "weights": [
+      [
+        0,
+        8
+      ],
+      [
+        7,
+        15
+      ]
+    ],
+    "errorBasis": 136,
+    "KLchecks": 18496,
+    "xDistance": 7,
+    "zDistance": 3
+  },
+  "transversalPhysicalGate": "T dagger on each of 15 active qubits",
+  "logicalGate": "T",
+  "minimumPathQutrits": 29
+}
