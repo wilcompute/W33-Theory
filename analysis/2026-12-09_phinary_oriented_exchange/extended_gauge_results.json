@@ -1,0 +1,209 @@
+{
+  "ladder": [
+    {
+      "n": 1,
+      "edges": 4,
+      "dimension": "26",
+      "neutral": "16",
+      "neutralFraction": 0.6153846153846154,
+      "ratio": null
+    },
+    {
+      "n": 2,
+      "edges": 7,
+      "dimension": "362",
+      "neutral": "128",
+      "neutralFraction": 0.35359116022099446,
+      "ratio": 13.923076923076923
+    },
+    {
+      "n": 3,
+      "edges": 10,
+      "dimension": "5094",
+      "neutral": "1024",
+      "neutralFraction": 0.2010208087946604,
+      "ratio": 14.07182320441989
+    },
+    {
+      "n": 4,
+      "edges": 13,
+      "dimension": "71814",
+      "neutral": "8192",
+      "neutralFraction": 0.11407246497897346,
+      "ratio": 14.097762073027091
+    },
+    {
+      "n": 5,
+      "edges": 16,
+      "dimension": "1012774",
+      "neutral": "65536",
+      "neutralFraction": 0.06470940209760519,
+      "ratio": 14.102737627760604
+    },
+    {
+      "n": 6,
+      "edges": 19,
+      "dimension": "14283904",
+      "neutral": "524288",
+      "neutralFraction": 0.03670481123367953,
+      "ratio": 14.103742789605578
+    },
+    {
+      "n": 7,
+      "edges": 22,
+      "dimension": "201459482",
+      "neutral": "4194304",
+      "neutralFraction": 0.020819590909103996,
+      "ratio": 14.103950992669791
+    },
+    {
+      "n": 8,
+      "edges": 25,
+      "dimension": "2841383454",
+      "neutral": "33554432",
+      "neutralFraction": 0.011809188215255933,
+      "ratio": 14.103994638485172
+    },
+    {
+      "n": 9,
+      "edges": 28,
+      "dimension": "40074883158",
+      "neutral": "268435456",
+      "neutralFraction": 0.00669834656639325,
+      "ratio": 14.104003844178083
+    },
+    {
+      "n": 10,
+      "edges": 31,
+      "dimension": "565216384196",
+      "neutral": "2147483648",
+      "neutralFraction": 0.003799400916260979,
+      "ratio": 14.104005792545099
+    },
+    {
+      "n": 11,
+      "edges": 34,
+      "dimension": "7971815390324",
+      "neutral": "17179869184",
+      "neutralFraction": 0.0021550761454978643,
+      "ratio": 14.104006205806686
+    },
+    {
+      "n": 12,
+      "edges": 37,
+      "dimension": "112434534436480",
+      "neutral": "137438953472",
+      "neutralFraction": 0.001222390915396606,
+      "ratio": 14.10400629359159
+    },
+    {
+      "n": 20,
+      "edges": 61,
+      "dimension": "176051478329330334218574",
+      "neutral": "2305843009213693952",
+      "neutralFraction": 0.000013097549825172574,
+      "ratio": 14.10400631730614
+    },
+    {
+      "n": 30,
+      "edges": 91,
+      "dimension": "54835854373300613804850545436468436",
+      "neutral": "2475880078570760549798248448",
+      "neutralFraction": 4.5150752310996325e-8,
+      "ratio": 14.10400631730624
+    },
+    {
+      "n": 50,
+      "edges": 151,
+      "dimension": "5320035015124619932372794160413042462601832324746809660972",
+      "neutral": "2854495385411919762116571938898990272765493248",
+      "neutralFraction": 5.365557514747023e-13,
+      "ratio": 14.10400631730624
+    }
+  ],
+  "direct": 362,
+  "flowZeroCountHistogram": {
+    "0": 54,
+    "1": 10,
+    "3": 20,
+    "7": 1
+  },
+  "faces": [
+    {
+      "name": "tetrahedron dual K4",
+      "faces": 4,
+      "edges": 6,
+      "configurations": 64,
+      "best": 2,
+      "ways": 24,
+      "hist": {
+        "0": 24,
+        "1": 16,
+        "2": 24
+      }
+    },
+    {
+      "name": "cube dual octahedron",
+      "faces": 6,
+      "edges": 12,
+      "configurations": 4096,
+      "best": 4,
+      "ways": 6,
+      "hist": {
+        "0": 1894,
+        "1": 1416,
+        "2": 708,
+        "3": 72,
+        "4": 6
+      }
+    },
+    {
+      "name": "octahedron dual cube",
+      "faces": 8,
+      "edges": 12,
+      "configurations": 4096,
+      "best": 8,
+      "ways": 2,
+      "hist": {
+        "0": 450,
+        "1": 960,
+        "2": 1432,
+        "3": 768,
+        "4": 396,
+        "5": 64,
+        "6": 24,
+        "8": 2
+      }
+    }
+  ],
+  "alignCoefficients": [
+    {
+      "L": 3,
+      "color": 9,
+      "weak": 2.6666666666666665,
+      "combined": 36,
+      "unitPenaltyTotal": 47.666666666666664
+    },
+    {
+      "L": 4,
+      "color": 20.25,
+      "weak": 4,
+      "combined": 162,
+      "unitPenaltyTotal": 186.25
+    },
+    {
+      "L": 5,
+      "color": 48.6,
+      "weak": 6.4,
+      "combined": 777.6,
+      "unitPenaltyTotal": 832.6
+    },
+    {
+      "L": 6,
+      "color": 121.5,
+      "weak": 10.666666666666666,
+      "combined": 3888,
+      "unitPenaltyTotal": 4020.1666666666665
+    }
+  ]
+}
