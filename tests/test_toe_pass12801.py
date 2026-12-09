@@ -45,3 +45,13 @@ def test_qutrit_clock_and_tensor_blocks():
     assert o["clock_identity"] and o["collective_clock_identity"]
     for b in o["blocks"]: assert b["spectrum_matches"] and abs(b["gap"] - b["gap_pred"]) < 1e-9 and abs(b["h_max"] - b["sqrtS"]) < 1e-9
     assert 60 < o["a_over_lp_S40"] < 66
+
+
+def test_two_loop_mu_star_and_rank27_consequence():
+    o = L("explore_pass12802_twoloop.json")
+    m1, m2 = o["mu_star"]["1loop"], o["mu_star"]["2loop"]
+    assert abs(m1["log10_mu_star"] - 16.15) < 0.02 and abs(m2["log10_mu_star"] - m1["log10_mu_star"]) < 0.3
+    assert abs(m2["inv_a2"] - m2["inv_a3"]) / m2["inv_a3"] < 0.02
+    n = o["link_label_required"]["2loop"]; assert 26.5 < n["inv_a3"] < 28 and 26.5 < n["inv_a2"] < 28.5
+    p = o["prediction_if_rank27"]["2loop"]
+    assert abs(p["sin2thetaW_MZ"] / 0.23122 - 1) < 0.03 and abs(p["alpha_s_MZ"] / 0.118 - 1) < 0.05 and abs(p["inv_alpha_em_MZ"] / 127.951 - 1) < 0.01
