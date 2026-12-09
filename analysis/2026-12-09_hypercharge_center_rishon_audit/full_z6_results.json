@@ -1,0 +1,105 @@
+{
+  "dimension": 120,
+  "color_dimension": 20,
+  "weak_dimension": 6,
+  "center_checks": 240,
+  "covariance_checks": 194,
+  "operator_matrix_entry_checks": 274,
+  "hypercharge_y6_histogram": {
+    "0": 2,
+    "1": 36,
+    "2": 9,
+    "3": 4,
+    "4": 9,
+    "6": 1,
+    "-3": 4,
+    "-6": 1,
+    "-1": 36,
+    "-4": 9,
+    "-2": 9
+  },
+  "determinant_amplitudes": [
+    6,
+    2
+  ],
+  "transport_operators": {
+    "Q": {
+      "y6": 1,
+      "rank": 12,
+      "nonzero_entries": 12
+    },
+    "uc": {
+      "y6": -4,
+      "rank": 6,
+      "nonzero_entries": 6
+    },
+    "dc": {
+      "y6": 2,
+      "rank": 36,
+      "nonzero_entries": 36
+    },
+    "L": {
+      "y6": -3,
+      "rank": 40,
+      "nonzero_entries": 40
+    },
+    "ec": {
+      "y6": 6,
+      "rank": 20,
+      "nonzero_entries": 20
+    },
+    "nc": {
+      "y6": 0,
+      "rank": 120,
+      "nonzero_entries": 120
+    },
+    "H": {
+      "y6": 3,
+      "rank": 40,
+      "nonzero_entries": 40
+    }
+  },
+  "singlet_y6": [
+    -6,
+    0,
+    0,
+    6
+  ],
+  "singlet_spin_raising": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "locking_spectrum": {
+    "ground_triplet": 3,
+    "determinant_antisymmetric_at_lambda": 1,
+    "nonsinglets_at_Delta": 116
+  },
+  "collective_40_blocks": {
+    "spin": 40,
+    "dimension": 81,
+    "scalar_Y_step": 1
+  },
+  "scope": "Exact finite endpoint-covariant transport representation, not chiral matter dynamics or induced physical coupling."
+}
