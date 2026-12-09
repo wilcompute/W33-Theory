@@ -1,0 +1,56 @@
+{
+  "size": 270,
+  "moments": [
+    2160,
+    77760,
+    3499200
+  ],
+  "lam": [
+    270,
+    -18,
+    54,
+    0,
+    -10
+  ],
+  "lo": 18,
+  "hi": 54,
+  "dlo": 60,
+  "dhi": 20,
+  "contributions": [
+    {
+      "representative": [
+        0,
+        4,
+        5,
+        9,
+        24,
+        27
+      ],
+      "stabilizer": 3,
+      "m": [
+        24,
+        8
+      ]
+    },
+    {
+      "representative": [
+        0,
+        4,
+        5,
+        9,
+        24,
+        35
+      ],
+      "stabilizer": 18,
+      "m": [
+        5,
+        3
+      ]
+    }
+  ],
+  "sums": [
+    29,
+    11
+  ],
+  "certifiedDimensions": 5058
+}

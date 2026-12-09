@@ -1,0 +1,791 @@
+{
+  "out": [
+    {
+      "n": 2,
+      "logicalGates": 3,
+      "clockSites": 8,
+      "physicalRegisters": 10,
+      "steps": 5,
+      "localTerms": 8,
+      "unaryJointCarriers": 24,
+      "historyResidual": 2.220446049250313e-16,
+      "normalizedCompletionTime": 4.71238898038469,
+      "output": [
+        [
+          0,
+          0.4999999999999999
+        ],
+        [
+          1,
+          0.4999999999999999
+        ],
+        [
+          2,
+          0.4999999999999999
+        ],
+        [
+          3,
+          -0.4999999999999999
+        ]
+      ],
+      "clockGraph": [
+        {
+          "a": 0,
+          "b": 1,
+          "tag": "H0",
+          "step": 0
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "tag": "select0",
+          "step": 1
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "tag": "select1",
+          "step": 1
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "tag": "I",
+          "step": 2
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "tag": "X1",
+          "step": 2
+        },
+        {
+          "a": 4,
+          "b": 6,
+          "tag": "merge0",
+          "step": 3
+        },
+        {
+          "a": 5,
+          "b": 6,
+          "tag": "merge1",
+          "step": 3
+        },
+        {
+          "a": 6,
+          "b": 7,
+          "tag": "H1",
+          "step": 4
+        }
+      ],
+      "ops": [
+        {
+          "type": "H",
+          "bit": 0
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 1
+        },
+        {
+          "type": "H",
+          "bit": 1
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "logicalGates": 4,
+      "clockSites": 13,
+      "physicalRegisters": 16,
+      "steps": 8,
+      "localTerms": 14,
+      "unaryJointCarriers": 72,
+      "historyResidual": 2.220446049250313e-16,
+      "normalizedCompletionTime": 7.024814731040727,
+      "output": [
+        [
+          0,
+          0.4999999999999999
+        ],
+        [
+          3,
+          0.4999999999999999
+        ],
+        [
+          4,
+          0.4999999999999999
+        ],
+        [
+          7,
+          -0.4999999999999999
+        ]
+      ],
+      "clockGraph": [
+        {
+          "a": 0,
+          "b": 1,
+          "tag": "H0",
+          "step": 0
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "tag": "select0",
+          "step": 1
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "tag": "select1",
+          "step": 1
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "tag": "I",
+          "step": 2
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "tag": "X1",
+          "step": 2
+        },
+        {
+          "a": 4,
+          "b": 6,
+          "tag": "merge0",
+          "step": 3
+        },
+        {
+          "a": 5,
+          "b": 6,
+          "tag": "merge1",
+          "step": 3
+        },
+        {
+          "a": 6,
+          "b": 7,
+          "tag": "select0",
+          "step": 4
+        },
+        {
+          "a": 6,
+          "b": 8,
+          "tag": "select1",
+          "step": 4
+        },
+        {
+          "a": 7,
+          "b": 9,
+          "tag": "I",
+          "step": 5
+        },
+        {
+          "a": 8,
+          "b": 10,
+          "tag": "X2",
+          "step": 5
+        },
+        {
+          "a": 9,
+          "b": 11,
+          "tag": "merge0",
+          "step": 6
+        },
+        {
+          "a": 10,
+          "b": 11,
+          "tag": "merge1",
+          "step": 6
+        },
+        {
+          "a": 11,
+          "b": 12,
+          "tag": "H2",
+          "step": 7
+        }
+      ],
+      "ops": [
+        {
+          "type": "H",
+          "bit": 0
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 1
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 2
+        },
+        {
+          "type": "H",
+          "bit": 2
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "logicalGates": 6,
+      "clockSites": 23,
+      "physicalRegisters": 28,
+      "steps": 14,
+      "localTerms": 26,
+      "unaryJointCarriers": 480,
+      "historyResidual": 2.220446049250313e-16,
+      "normalizedCompletionTime": 11.754763358538996,
+      "output": [
+        [
+          0,
+          0.4999999999999999
+        ],
+        [
+          15,
+          0.4999999999999999
+        ],
+        [
+          16,
+          0.4999999999999999
+        ],
+        [
+          31,
+          -0.4999999999999999
+        ]
+      ],
+      "clockGraph": [
+        {
+          "a": 0,
+          "b": 1,
+          "tag": "H0",
+          "step": 0
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "tag": "select0",
+          "step": 1
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "tag": "select1",
+          "step": 1
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "tag": "I",
+          "step": 2
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "tag": "X1",
+          "step": 2
+        },
+        {
+          "a": 4,
+          "b": 6,
+          "tag": "merge0",
+          "step": 3
+        },
+        {
+          "a": 5,
+          "b": 6,
+          "tag": "merge1",
+          "step": 3
+        },
+        {
+          "a": 6,
+          "b": 7,
+          "tag": "select0",
+          "step": 4
+        },
+        {
+          "a": 6,
+          "b": 8,
+          "tag": "select1",
+          "step": 4
+        },
+        {
+          "a": 7,
+          "b": 9,
+          "tag": "I",
+          "step": 5
+        },
+        {
+          "a": 8,
+          "b": 10,
+          "tag": "X2",
+          "step": 5
+        },
+        {
+          "a": 9,
+          "b": 11,
+          "tag": "merge0",
+          "step": 6
+        },
+        {
+          "a": 10,
+          "b": 11,
+          "tag": "merge1",
+          "step": 6
+        },
+        {
+          "a": 11,
+          "b": 12,
+          "tag": "select0",
+          "step": 7
+        },
+        {
+          "a": 11,
+          "b": 13,
+          "tag": "select1",
+          "step": 7
+        },
+        {
+          "a": 12,
+          "b": 14,
+          "tag": "I",
+          "step": 8
+        },
+        {
+          "a": 13,
+          "b": 15,
+          "tag": "X3",
+          "step": 8
+        },
+        {
+          "a": 14,
+          "b": 16,
+          "tag": "merge0",
+          "step": 9
+        },
+        {
+          "a": 15,
+          "b": 16,
+          "tag": "merge1",
+          "step": 9
+        },
+        {
+          "a": 16,
+          "b": 17,
+          "tag": "select0",
+          "step": 10
+        },
+        {
+          "a": 16,
+          "b": 18,
+          "tag": "select1",
+          "step": 10
+        },
+        {
+          "a": 17,
+          "b": 19,
+          "tag": "I",
+          "step": 11
+        },
+        {
+          "a": 18,
+          "b": 20,
+          "tag": "X4",
+          "step": 11
+        },
+        {
+          "a": 19,
+          "b": 21,
+          "tag": "merge0",
+          "step": 12
+        },
+        {
+          "a": 20,
+          "b": 21,
+          "tag": "merge1",
+          "step": 12
+        },
+        {
+          "a": 21,
+          "b": 22,
+          "tag": "H4",
+          "step": 13
+        }
+      ],
+      "ops": [
+        {
+          "type": "H",
+          "bit": 0
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 1
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 2
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 3
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 4
+        },
+        {
+          "type": "H",
+          "bit": 4
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "logicalGates": 9,
+      "clockSites": 38,
+      "physicalRegisters": 46,
+      "steps": 23,
+      "localTerms": 44,
+      "unaryJointCarriers": 6144,
+      "historyResidual": 2.220446049250313e-16,
+      "normalizedCompletionTime": 18.84955592153876,
+      "output": [
+        [
+          0,
+          0.4999999999999999
+        ],
+        [
+          127,
+          0.4999999999999999
+        ],
+        [
+          128,
+          0.4999999999999999
+        ],
+        [
+          255,
+          -0.4999999999999999
+        ]
+      ],
+      "clockGraph": [
+        {
+          "a": 0,
+          "b": 1,
+          "tag": "H0",
+          "step": 0
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "tag": "select0",
+          "step": 1
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "tag": "select1",
+          "step": 1
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "tag": "I",
+          "step": 2
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "tag": "X1",
+          "step": 2
+        },
+        {
+          "a": 4,
+          "b": 6,
+          "tag": "merge0",
+          "step": 3
+        },
+        {
+          "a": 5,
+          "b": 6,
+          "tag": "merge1",
+          "step": 3
+        },
+        {
+          "a": 6,
+          "b": 7,
+          "tag": "select0",
+          "step": 4
+        },
+        {
+          "a": 6,
+          "b": 8,
+          "tag": "select1",
+          "step": 4
+        },
+        {
+          "a": 7,
+          "b": 9,
+          "tag": "I",
+          "step": 5
+        },
+        {
+          "a": 8,
+          "b": 10,
+          "tag": "X2",
+          "step": 5
+        },
+        {
+          "a": 9,
+          "b": 11,
+          "tag": "merge0",
+          "step": 6
+        },
+        {
+          "a": 10,
+          "b": 11,
+          "tag": "merge1",
+          "step": 6
+        },
+        {
+          "a": 11,
+          "b": 12,
+          "tag": "select0",
+          "step": 7
+        },
+        {
+          "a": 11,
+          "b": 13,
+          "tag": "select1",
+          "step": 7
+        },
+        {
+          "a": 12,
+          "b": 14,
+          "tag": "I",
+          "step": 8
+        },
+        {
+          "a": 13,
+          "b": 15,
+          "tag": "X3",
+          "step": 8
+        },
+        {
+          "a": 14,
+          "b": 16,
+          "tag": "merge0",
+          "step": 9
+        },
+        {
+          "a": 15,
+          "b": 16,
+          "tag": "merge1",
+          "step": 9
+        },
+        {
+          "a": 16,
+          "b": 17,
+          "tag": "select0",
+          "step": 10
+        },
+        {
+          "a": 16,
+          "b": 18,
+          "tag": "select1",
+          "step": 10
+        },
+        {
+          "a": 17,
+          "b": 19,
+          "tag": "I",
+          "step": 11
+        },
+        {
+          "a": 18,
+          "b": 20,
+          "tag": "X4",
+          "step": 11
+        },
+        {
+          "a": 19,
+          "b": 21,
+          "tag": "merge0",
+          "step": 12
+        },
+        {
+          "a": 20,
+          "b": 21,
+          "tag": "merge1",
+          "step": 12
+        },
+        {
+          "a": 21,
+          "b": 22,
+          "tag": "select0",
+          "step": 13
+        },
+        {
+          "a": 21,
+          "b": 23,
+          "tag": "select1",
+          "step": 13
+        },
+        {
+          "a": 22,
+          "b": 24,
+          "tag": "I",
+          "step": 14
+        },
+        {
+          "a": 23,
+          "b": 25,
+          "tag": "X5",
+          "step": 14
+        },
+        {
+          "a": 24,
+          "b": 26,
+          "tag": "merge0",
+          "step": 15
+        },
+        {
+          "a": 25,
+          "b": 26,
+          "tag": "merge1",
+          "step": 15
+        },
+        {
+          "a": 26,
+          "b": 27,
+          "tag": "select0",
+          "step": 16
+        },
+        {
+          "a": 26,
+          "b": 28,
+          "tag": "select1",
+          "step": 16
+        },
+        {
+          "a": 27,
+          "b": 29,
+          "tag": "I",
+          "step": 17
+        },
+        {
+          "a": 28,
+          "b": 30,
+          "tag": "X6",
+          "step": 17
+        },
+        {
+          "a": 29,
+          "b": 31,
+          "tag": "merge0",
+          "step": 18
+        },
+        {
+          "a": 30,
+          "b": 31,
+          "tag": "merge1",
+          "step": 18
+        },
+        {
+          "a": 31,
+          "b": 32,
+          "tag": "select0",
+          "step": 19
+        },
+        {
+          "a": 31,
+          "b": 33,
+          "tag": "select1",
+          "step": 19
+        },
+        {
+          "a": 32,
+          "b": 34,
+          "tag": "I",
+          "step": 20
+        },
+        {
+          "a": 33,
+          "b": 35,
+          "tag": "X7",
+          "step": 20
+        },
+        {
+          "a": 34,
+          "b": 36,
+          "tag": "merge0",
+          "step": 21
+        },
+        {
+          "a": 35,
+          "b": 36,
+          "tag": "merge1",
+          "step": 21
+        },
+        {
+          "a": 36,
+          "b": 37,
+          "tag": "H7",
+          "step": 22
+        }
+      ],
+      "ops": [
+        {
+          "type": "H",
+          "bit": 0
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 1
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 2
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 3
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 4
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 5
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 6
+        },
+        {
+          "type": "CNOT",
+          "c": 0,
+          "t": 7
+        },
+        {
+          "type": "H",
+          "bit": 7
+        }
+      ]
+    }
+  ],
+  "scope": "standard three-local railroad-switch history, one excitation clock, independent tensor payload, supplied controlled hopping; not native two-body implementation"
+}
