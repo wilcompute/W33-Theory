@@ -49,3 +49,13 @@ giving an exact E6×A2 root commutant.  There are 1,120 such shifts.
 The Wilson pair search already yields explicit phase constraints leaving
 24 residual roots, but these candidates remain phase-only certificates:
 massless spectra, hypercharge, chirality and kY are still open.
+
+## Pass 12813 exhaustive pair checkpoint
+
+Pass 12813 enumerates all 896,260 unique rank-two Z3 subspaces of the
+F3^8 Wilson vector space for the same E6×A2 base shift.  Individual
+Wilson vectors give residual histograms from 10 to 78 roots, while
+rank-two subspaces give residual histograms from 0 to 42 roots.  Exactly
+20,160 pairs fix no residual roots and 725 leave 24 roots.  These counts
+remain root-phase evidence only; massless spectra and chiral indices are
+not inferred.

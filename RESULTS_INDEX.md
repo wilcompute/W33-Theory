@@ -22,9 +22,9 @@ When two files state the same result in different language, consult the
 human-curated [RESULTS VOCABULARY](RESULTS_VOCABULARY.md) for semantic
 aliases, current status, supersessions, and primary artifacts.
 
-Indexed **16039** files; **21069** distinctive results
+Indexed **16040** files; **21071** distinctive results
 (a token in >25 files identifies a topic and is dropped unless explicitly pinned).
-**9700** appear in exactly one file — the sharpest signal.
+**9701** appear in exactly one file — the sharpest signal.
 
 ## Index
 
@@ -9549,6 +9549,7 @@ Indexed **16039** files; **21069** distinctive results
 | `894455` | `analysis/2026-11-19_TOE_dependency_first_unlocks_and_no_go_checks.md` · `analysis/2026-11-19_causal_topology_gauge_positive_transfer_decoherence_flavor.md` |
 | `895447` | `analysis/PASS11361_11368_PHYSICAL_FRONTIER.md` |
 | `895711` | `analysis/w33_20260923_cubic_jacobi_levi.g` |
+| `896260` | `analysis/TOE_FIRST_AGENDA.md` |
 | `897156` | `analysis/PASS20261109_POST_PR324_FULLBYTE_CHANGE_AUDIT.md` |
 | `897372` | `analysis/2026-11-30_native_scalar_coefficient_response.md` · `analysis/2026-11-30_parent_EW_unification.md` |
 | `900000` | `analysis/w33_pass11358_three_qutrit_mechanism.py` · `analysis/w33_pass854_cost_aware_adaptive_audit.py` |
@@ -11855,6 +11856,7 @@ Indexed **16039** files; **21069** distinctive results
 | `12810` | `analysis/explore_pass12810_phases_seesaw.py` |
 | `12811` | `analysis/TOE_FIRST_AGENDA.md` · `analysis/explore_pass12811_kacmoody.py` · `analysis/explore_pass12811_orbifold.py` |
 | `12812` | `analysis/TOE_FIRST_AGENDA.md` · `analysis/bt1835_raw_artifact_importer.py` · `analysis/explore_pass12812_heterotic_z3.py` |
+| `12813` | `analysis/TOE_FIRST_AGENDA.md` · `analysis/explore_pass12813_exact_wilson_pairs.py` |
 | `12822` | `analysis/2026-10-14_toe72_five_fronts.md` · `analysis/w33_20261014_toe72_gauge_gram_bound.py` · `analysis/w33_20261014_toe74_unconditional_gauge_bound.py` |
 | `12850` | `analysis/2026-11-27_all_order_exchange_connected_five_fronts.md` |
 | `12870` | `analysis/BT3829_BT3836_adaptive_virtual_autonomous_thermo_substrate.md` · `analysis/w33_pass3829_3836_adaptive_virtual_autonomous_thermo_substrate.py` |
@@ -20927,7 +20929,7 @@ Indexed **16039** files; **21069** distinctive results
 | `722` | `analysis/2026-08-28_FIVE_FRONT_CLOSURE_TRADE_S5_Q5_TENSOR.md` · `analysis/BT3506_BT3512_seven_graph_csp_scheme_symmetry.md` · `analysis/BT721_725_five_frontier_release.md` · `analysis/BT801_805_five_frontier_release.md` · *(+11)* |
 | `723` | `analysis/BT2808_pg32_tetrahedral_support_lift.md` · `analysis/BT2809_BT2815_seven_frontiers.md` · `analysis/BT721_725_five_frontier_release.md` · `analysis/PASS11770_11777_VERIFICATION_RECEIPT.md` · *(+5)* |
 | `724` | `analysis/2026-11-28_relativistic_fcc_entropy_mirror_link_twists.md` · `analysis/BT1500_BT1504_manuscript_hook.md` · `analysis/BT721_725_five_frontier_release.md` · `analysis/BT732_selector_sibling_exports_certificate.md` · *(+8)* |
-| `725` | `analysis/2026-10-15_toe92_witting_five.md` · `analysis/2026-11-16_R4_twistedK_E6_spinor_qutrit_fivefront_followup.md` · `analysis/BT721_725_five_frontier_release.md` · `analysis/PASS11187_TORUS_CLASS_BNB.md` · *(+13)* |
+| `725` | `analysis/2026-10-15_toe92_witting_five.md` · `analysis/2026-11-16_R4_twistedK_E6_spinor_qutrit_fivefront_followup.md` · `analysis/BT721_725_five_frontier_release.md` · `analysis/PASS11187_TORUS_CLASS_BNB.md` · *(+14)* |
 | `726` | `analysis/2026-10-22_allfive_deeper_frontiers.md` · `analysis/2026-11-14_e6_paired_wilson_sections.md` · `analysis/2026-11-17_TOE_E6_split_27_modular_BF_Cfield_qutrit.md` · `analysis/BT3376_BT3389_cohomology_tau_frontier.md` · *(+21)* |
 | `727` | `analysis/BT3751_BT3758_monster_lattice_multiport_cover.md` · `analysis/BT727_visual_atlas_manifest.md` · `analysis/PASS425_429_FIVE_FRONTIERS_RELEASE.md` · `analysis/PASS437_FULL_SMITH_WELD.md` · *(+15)* |
 | `730` | `analysis/2026-10-13_toe63_recovery_sync_manifest.md` · `analysis/BT1826_1830_outer_xor_enumerator_decoder_composition.md` · `analysis/BT2200_BT2206_all_q_spreads_nonregular_controller_rtl.md` · `analysis/BT2300_BT2305_five_frontiers.md` · *(+18)* |
