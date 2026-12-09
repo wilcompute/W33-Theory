@@ -1,0 +1,59 @@
+{
+  "matter": {
+    "testedChargePairs": 625,
+    "anomalyFreeWithoutNu": 9,
+    "anomalyFreeWithNu": 625,
+    "withoutNu": "h=3q; SM normalization free",
+    "withNu": "two directions Y and B-L",
+    "multiplicities": [
+      6,
+      3,
+      3,
+      2,
+      1,
+      1
+    ],
+    "scope": "given one SM chiral representation pattern and Yukawa relations; not derivation of gauge group, generations or couplings"
+  },
+  "clock": {
+    "rows": [
+      {
+        "dimension": 2,
+        "stationaryUnitaryPairs": 3,
+        "residual": 2.220446049250313e-16,
+        "conditionalComputationalStates": 2,
+        "conditionalFourierStates": 2
+      },
+      {
+        "dimension": 3,
+        "stationaryUnitaryPairs": 3,
+        "residual": 2.482534153247273e-16,
+        "conditionalComputationalStates": 3,
+        "conditionalFourierStates": 3
+      },
+      {
+        "dimension": 5,
+        "stationaryUnitaryPairs": 3,
+        "residual": 2.220446049250313e-16,
+        "conditionalComputationalStates": 5,
+        "conditionalFourierStates": 5
+      },
+      {
+        "dimension": 8,
+        "stationaryUnitaryPairs": 3,
+        "residual": 6.951372692114539e-16,
+        "conditionalComputationalStates": 8,
+        "conditionalFourierStates": 8
+      },
+      {
+        "dimension": 13,
+        "stationaryUnitaryPairs": 3,
+        "residual": 1.8277664288951833e-15,
+        "conditionalComputationalStates": 13,
+        "conditionalFourierStates": 13
+      }
+    ],
+    "identity": "(U tensor conjugate U)|Phi_d>=|Phi_d> for any unitary U; state alone does not select generator, clock observable or tick scale",
+    "scope": "stationary entangled history counterexample, not derivation of time"
+  }
+}
