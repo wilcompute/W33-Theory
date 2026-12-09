@@ -1,0 +1,196 @@
+{
+  "locality": {
+    "hist": {
+      "0": 144,
+      "1": 144,
+      "9": 144,
+      "10": 288
+    },
+    "joint": {
+      "0": 72,
+      "10": 72,
+      "13": 72,
+      "14": 72,
+      "26": 72,
+      "29": 72,
+      "30": 72,
+      "35": 72,
+      "38": 72,
+      "39": 72
+    },
+    "minJoint": 0,
+    "jointMinimizers": 72,
+    "filters": [
+      {
+        "site": 0,
+        "roots": [
+          4,
+          36,
+          196,
+          900
+        ],
+        "polynomialNumerators": [
+          -5505024,
+          0,
+          0,
+          0
+        ],
+        "denominator": -5505024,
+        "recoveredCoefficient": 2
+      },
+      {
+        "site": 1,
+        "roots": [
+          4,
+          36,
+          196,
+          900
+        ],
+        "polynomialNumerators": [
+          0,
+          4423680,
+          0,
+          0
+        ],
+        "denominator": 4423680,
+        "recoveredCoefficient": 5
+      },
+      {
+        "site": 2,
+        "roots": [
+          4,
+          36,
+          196,
+          900
+        ],
+        "polynomialNumerators": [
+          0,
+          0,
+          -21626880,
+          0
+        ],
+        "denominator": -21626880,
+        "recoveredCoefficient": 11
+      },
+      {
+        "site": 3,
+        "roots": [
+          4,
+          36,
+          196,
+          900
+        ],
+        "polynomialNumerators": [
+          0,
+          0,
+          0,
+          544997376
+        ],
+        "denominator": 544997376,
+        "recoveredCoefficient": 23
+      }
+    ],
+    "proof": "For two qubits enumerate Sp(4,2), ignoring Clifford signs. Cost sum c²(weight-1) on nonidentity Pauli terms. One Z control has 144 zero cost Clifford images; both X and Z controls 72 exactly local Cliffords and swaps. More generally for H_Z=sum a_i Z_i and H_X=sum b_i X_i, distinct nonzero |a_i| and nonzero b_i, polynomial filter in ad_HZ² isolates b_i X_i, then commutators recover Y_i,Z_i and each M2 factor. This is a constructive sufficient condition given these two physically distinguished controls and access to their algebra, not derivation of controls or uniqueness for arbitrary factorizations."
+  },
+  "hodge": {
+    "rows": [
+      {
+        "n": 3,
+        "vertices": 9,
+        "edges": 18,
+        "faces": 9,
+        "boundaryChecks": 81,
+        "graphDiracNull": 11,
+        "fullDiracNull": 4,
+        "betti": [
+          1,
+          2,
+          1
+        ],
+        "lowestNonzeroFrequency": 1.7320508075688772,
+        "scaledFrequency": 0.826993343132688
+      },
+      {
+        "n": 4,
+        "vertices": 16,
+        "edges": 32,
+        "faces": 16,
+        "boundaryChecks": 256,
+        "graphDiracNull": 18,
+        "fullDiracNull": 4,
+        "betti": [
+          1,
+          2,
+          1
+        ],
+        "lowestNonzeroFrequency": 1.414213562373095,
+        "scaledFrequency": 0.9003163161571061
+      },
+      {
+        "n": 5,
+        "vertices": 25,
+        "edges": 50,
+        "faces": 25,
+        "boundaryChecks": 625,
+        "graphDiracNull": 27,
+        "fullDiracNull": 4,
+        "betti": [
+          1,
+          2,
+          1
+        ],
+        "lowestNonzeroFrequency": 1.1755705045849463,
+        "scaledFrequency": 0.9354892837886392
+      },
+      {
+        "n": 8,
+        "vertices": 64,
+        "edges": 128,
+        "faces": 64,
+        "boundaryChecks": 4096,
+        "graphDiracNull": 66,
+        "fullDiracNull": 4,
+        "betti": [
+          1,
+          2,
+          1
+        ],
+        "lowestNonzeroFrequency": 0.7653668647301796,
+        "scaledFrequency": 0.9744953584044327
+      },
+      {
+        "n": 12,
+        "vertices": 144,
+        "edges": 288,
+        "faces": 144,
+        "boundaryChecks": 20736,
+        "graphDiracNull": 146,
+        "fullDiracNull": 4,
+        "betti": [
+          1,
+          2,
+          1
+        ],
+        "lowestNonzeroFrequency": 0.5176380902050415,
+        "scaledFrequency": 0.9886159294653691
+      }
+    ],
+    "spectralAction": {
+      "hist": {
+        "72": 70,
+        "74": 1080,
+        "76": 1530,
+        "78": 1080,
+        "80": 810,
+        "82": 360,
+        "84": 15
+      },
+      "minTraceL2": 72,
+      "minimizerTriangleCounts": {
+        "0": 10,
+        "2": 60
+      }
+    },
+    "proof": "D=d+d† on vertex-edge-face cochains, d1 d0=0, D²=Hodge Laplacian. Graph-only D has N+2 zeros on square torus; filling faces reduces to Betti sum4. Same D yields unitary first-order dynamics and second-order wave operator, but Hilbert space of cochains and cell structure supplied. Fixed6 vertices9 edges, minimize Tr L²=sum degree²+2m gives 70 labeled cubic minimizers, K3,3 and prism with different triangles. Spectral action regularity not unique dimension or geometry."
+  }
+}
