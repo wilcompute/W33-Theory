@@ -1,0 +1,138 @@
+[
+  {
+    "L": 2,
+    "vertices": 8,
+    "linkCount": 24,
+    "k": 2,
+    "replicas": [
+      {
+        "rep": 0,
+        "flips": 23997,
+        "samples": 400,
+        "variance": 0.4263875000000004,
+        "numerator": 0.716875,
+        "firstMoment": 1.6812758347747045
+      },
+      {
+        "rep": 1,
+        "flips": 24270,
+        "samples": 400,
+        "variance": 0.4362218749999998,
+        "numerator": 0.626875,
+        "firstMoment": 1.4370553975542841
+      },
+      {
+        "rep": 2,
+        "flips": 23410,
+        "samples": 400,
+        "variance": 0.4457468750000004,
+        "numerator": 0.6975,
+        "firstMoment": 1.5647894334648995
+      }
+    ],
+    "meanFirstMoment": 1.561040221931296,
+    "meanVariance": 0.43611875000000017
+  },
+  {
+    "L": 4,
+    "vertices": 64,
+    "linkCount": 192,
+    "k": 1.414213562373095,
+    "replicas": [
+      {
+        "rep": 0,
+        "flips": 153231,
+        "samples": 400,
+        "variance": 0.36595585937499997,
+        "numerator": 0.2647265625,
+        "firstMoment": 0.7233838609719624
+      },
+      {
+        "rep": 1,
+        "flips": 152802,
+        "samples": 400,
+        "variance": 0.39013085937499964,
+        "numerator": 0.2658984375,
+        "firstMoment": 0.6815621761528339
+      },
+      {
+        "rep": 2,
+        "flips": 152936,
+        "samples": 400,
+        "variance": 0.372934375,
+        "numerator": 0.26914062499999997,
+        "firstMoment": 0.7216836072030098
+      }
+    ],
+    "meanFirstMoment": 0.7088765481092687,
+    "meanVariance": 0.3763403645833332
+  },
+  {
+    "L": 6,
+    "vertices": 216,
+    "linkCount": 648,
+    "k": 0.9999999999999999,
+    "replicas": [
+      {
+        "rep": 0,
+        "flips": 508583,
+        "samples": 400,
+        "variance": 0.38115141782407447,
+        "numerator": 0.130179398148148,
+        "firstMoment": 0.3415424738318409
+      },
+      {
+        "rep": 1,
+        "flips": 509565,
+        "samples": 400,
+        "variance": 0.4108353298611111,
+        "numerator": 0.13166087962962952,
+        "firstMoment": 0.32047117192705754
+      },
+      {
+        "rep": 2,
+        "flips": 509019,
+        "samples": 400,
+        "variance": 0.3933415219907404,
+        "numerator": 0.13071759259259258,
+        "firstMoment": 0.33232594395582216
+      }
+    ],
+    "meanFirstMoment": 0.33144652990490686,
+    "meanVariance": 0.3951094232253087
+  },
+  {
+    "L": 8,
+    "vertices": 512,
+    "linkCount": 1536,
+    "k": 0.7653668647301796,
+    "replicas": [
+      {
+        "rep": 0,
+        "flips": 1200916,
+        "samples": 400,
+        "variance": 0.373281699144237,
+        "numerator": 0.07640680228675543,
+        "firstMoment": 0.2046893872962994
+      },
+      {
+        "rep": 1,
+        "flips": 1200410,
+        "samples": 400,
+        "variance": 0.3571454882604538,
+        "numerator": 0.07658986054851384,
+        "firstMoment": 0.21445002965474821
+      },
+      {
+        "rep": 2,
+        "flips": 1199494,
+        "samples": 400,
+        "variance": 0.39594851603652836,
+        "numerator": 0.07603782547789867,
+        "firstMoment": 0.19203967788297954
+      }
+    ],
+    "meanFirstMoment": 0.20372636494467575,
+    "meanVariance": 0.3754585678137397
+  }
+]
