@@ -1,0 +1,188 @@
+{
+  "gapLower": 4.7678,
+  "rows": [
+    {
+      "z": 2,
+      "J": 0,
+      "uniformGapLower": 4.7678,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 2,
+      "J": 0.001,
+      "uniformGapLower": 4.5118,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 2,
+      "J": 0.002,
+      "uniformGapLower": 4.255800000000001,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 2,
+      "J": 0.005,
+      "uniformGapLower": 3.4878,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 2,
+      "J": 0.01,
+      "uniformGapLower": 2.2078,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": false,
+      "interactionDegree": 4
+    },
+    {
+      "z": 4,
+      "J": 0,
+      "uniformGapLower": 4.7678,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 4,
+      "J": 0.001,
+      "uniformGapLower": 4.255800000000001,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 4,
+      "J": 0.002,
+      "uniformGapLower": 3.7438000000000002,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 4,
+      "J": 0.005,
+      "uniformGapLower": 2.2078,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": false,
+      "interactionDegree": 4
+    },
+    {
+      "z": 4,
+      "J": 0.01,
+      "uniformGapLower": -0.35219999999999985,
+      "uniqueProductGround": false,
+      "exactFirstLocalGapRetained": false,
+      "interactionDegree": 4
+    },
+    {
+      "z": 6,
+      "J": 0,
+      "uniformGapLower": 4.7678,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 6,
+      "J": 0.001,
+      "uniformGapLower": 3.9998000000000005,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 6,
+      "J": 0.002,
+      "uniformGapLower": 3.2318000000000002,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 6,
+      "J": 0.005,
+      "uniformGapLower": 0.9278000000000004,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": false,
+      "interactionDegree": 4
+    },
+    {
+      "z": 6,
+      "J": 0.01,
+      "uniformGapLower": -2.9121999999999995,
+      "uniqueProductGround": false,
+      "exactFirstLocalGapRetained": false,
+      "interactionDegree": 4
+    },
+    {
+      "z": 8,
+      "J": 0,
+      "uniformGapLower": 4.7678,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 8,
+      "J": 0.001,
+      "uniformGapLower": 3.7438000000000002,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 8,
+      "J": 0.002,
+      "uniformGapLower": 2.7198,
+      "uniqueProductGround": true,
+      "exactFirstLocalGapRetained": true,
+      "interactionDegree": 4
+    },
+    {
+      "z": 8,
+      "J": 0.005,
+      "uniformGapLower": -0.35219999999999985,
+      "uniqueProductGround": false,
+      "exactFirstLocalGapRetained": false,
+      "interactionDegree": 4
+    },
+    {
+      "z": 8,
+      "J": 0.01,
+      "uniformGapLower": -5.4722,
+      "uniqueProductGround": false,
+      "exactFirstLocalGapRetained": false,
+      "interactionDegree": 4
+    }
+  ],
+  "tests": [
+    {
+      "n": 3,
+      "configs": 63,
+      "minimumComparatorEnergy": 4.7678
+    },
+    {
+      "n": 4,
+      "configs": 255,
+      "minimumComparatorEnergy": 4.7678
+    },
+    {
+      "n": 5,
+      "configs": 1023,
+      "minimumComparatorEnergy": 4.7678
+    },
+    {
+      "n": 6,
+      "configs": 4095,
+      "minimumComparatorEnergy": 4.7678
+    }
+  ],
+  "proof": "At each blocked lattice site put one full two-carrier quartic H_i. Shift h_i=H_i-E0, let P_i be its unique ground projector and D_i=N_A-N_B. [D_i,h_i]=0, D_i P_i=0, ||D_i||<=16. Add J sum_edges D_i D_j, a genuine quartic density-density interaction between blocks (no cutoff/penalty). Since ±D_iD_j <= (D_i²+D_j²)/2 <=128[(I-P_i)+(I-P_j)], H-E0|V| >= (gapLower-128 z |J|) sum_i(I-P_i) on any graph of max degree z. Product ground remains exact; uniform gap if coefficient positive. If 2*(gapLower-128 z |J|)>gapUpper=4.7680, sectors with >=2 excited blocks lie above first local gap; exactly one excited block has zero interaction since all other D vanish. Hence exact first gap equals local gap and multiplicity 10|V|, for finite graph under sufficient inequality. Comparator enumerates coarse labels only, not microscopic spectrum. This extended density-coupled dimer model has separately conserved imbalances and no excitation hopping; not a chiral boundary regulator or generic interacting continuum."
+}
