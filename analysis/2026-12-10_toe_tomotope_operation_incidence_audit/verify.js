@@ -9,7 +9,7 @@ let out=[];
 for(let m of [1,2,3,9,15]){
 let valid=s=>{let c=0;for(let i=0;i<4;i++)if(s>>i&1){c|=1<<i;if(i===3||!(s>>(i+1)&1)){if(!(c&m))return false;c=0}}return true};
 let F=I(4).map(d=>I(15).filter(s=>pop(s)===d&&valid(s)).flatMap(s=>{let extra=0;for(let j=0;j<4;j++)if(!(m>>j&1)&&!(s>>j&1)&&I(4).every(i=>!(s>>i&1)||Math.abs(i-j)>1))extra|=1<<j;return P[s|extra].B.map((b,i)=>({s,mask:s|extra,b,i}))}));
-let maps=F.map(a=>{let map=I(N).map(()=>[]);a.forEach((f,i)=>f.b.forEach(x=>map[x].push(i)));return map}),inc=F.map((a,d)=>F.map((b,e)=>a.map(f=>new Set(f.b.flatMap(x=>maps[e][x])))));
+let maps=F.map(a=>{let map=I(N).map(()=>[]);a.forEach((f,i)=>f.b.forEach(x=>map[x].push(i)));return map}),inc=F.map((a,d)=>F.map((b,e)=>a.map(f=>new Set(f.b.flatMap(x=>maps[e][x]).filter(j=>d<e?(f.s & F[e][j].s)===f.s:d>e?(f.s & F[e][j].s)===F[e][j].s:true)))));
 let trans=0,transWitness=null;for(let a=0;a<4;a++)for(let b=a+1;b<4;b++)for(let c=b+1;c<4;c++)for(let x=0;x<F[a].length;x++)for(let y of inc[a][b][x])for(let z of inc[b][c][y])if(!inc[a][c][x].has(z)){trans++;transWitness??=[a,b,c,x,y,z]}
 let diamond=0,diamWitness=null;for(let d=0;d<4;d++){let lows=d===0?[-1]:I(F[d-1].length),highs=d===3?[-1]:I(F[d+1].length);for(let x of lows)for(let z of highs){if(x!==-1&&z!==-1&&!inc[d-1][d+1][x].has(z))continue;let n=I(F[d].length).filter(y=>(x===-1||inc[d-1][d][x].has(y))&&(z===-1||inc[d+1][d][z].has(y))).length;if(n!==2){diamond++;diamWitness??=[d,x,z,n]}}}
 let flags=[];for(let i=0;i<F[0].length;i++)for(let j of inc[0][1][i])for(let k of inc[1][2][j])if(inc[0][2][i].has(k))for(let l of inc[2][3][k])if(inc[0][3][i].has(l)&&inc[1][3][j].has(l))flags.push([i,j,k,l]);
