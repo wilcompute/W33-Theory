@@ -329,3 +329,10 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Steinberg selection** (`explore_pass12831_steinberg_selection.py`): St is irreducible (Σtr²/|G| = 1). By Schur, any Sp(4,3)-symmetric dynamics leaves all 81 flat continuations degenerate.
   - Invariants: point stabiliser 0, line stabiliser 0, Borel (flag) 1, unipotent radical 1.
   - So a flag choice (point + one of the 4 lines through it), not the trinification point alone, selects a unique flat continuation.
+
+## Pass 12832
+
+- **Line choice = A4 → Z3** (`explore_pass12832_lines_through_vacuum.py`): the vacuum-point stabiliser acts on the 4 lines through p as A4 = PSL(2,3) (order 12, all even; orders 1, 2³, 3⁸). The permutation character is 1 + 3 (an A4 triplet); the flag stabiliser leaves Z3.
+  - This is the tetrahedral lepton-flavour group, and Z3 is the charged-lepton residual symmetry in tribimaximal models. Structural only; not shown to act on lepton flavour.
+- **Flag mechanism** (`explore_pass12832_flag_potential.py`): for an A4-triplet order parameter V = −|φ|² + ½|φ|⁴ + cφ₁φ₂φ₃ + λ₂Σφ⁴, any c ≠ 0 (λ₂ = 0) puts the minimum on a line (Z3). λ₂ < 0 with small |c| gives the axis (Z2) phase. Both tribimaximal residual symmetries appear as phases of one potential.
+- **G gap:** M̄a = 12.8 needs 3.9×10⁴ scalar-equivalents, 12× the light spectrum. Naive fermions with 16 doublers give only M̄a = 6.2, so the remainder must be massive states below the cutoff (the first massive string level).

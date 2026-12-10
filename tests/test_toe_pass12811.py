@@ -237,3 +237,11 @@ def test_pass12831_gauge_G_steinberg_selection():
     assert s["point_stabiliser"]["invariants"] == 0 and s["line_stabiliser"]["invariants"] == 0
     assert s["Borel_flag_stabiliser"]["invariants"] == 1 and s["unipotent_radical"]["order"] == 81
     assert s["DeWitt_eigenvalues"] == [-0.5, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+def test_pass12832_A4_flag_and_G_gap():
+    a = load("explore_pass12832_lines_through_vacuum.json")
+    assert a["induced_group_order"] == 12 and a["all_even"] and a["identification"] == "A4 = PSL(2,3)"
+    assert a["flag_residual_order"] == 3 and a["permutation_character_inner_product_with_itself"] == 2.0
+    f = load("explore_pass12832_flag_potential.json")
+    assert f["cubic_selects_line_for_all_c_nonzero"]
+    assert 11 < f["G_gap"]["ratio_needed"] < 13 and f["G_gap"]["Mbar_a_naive"] < 12.8
