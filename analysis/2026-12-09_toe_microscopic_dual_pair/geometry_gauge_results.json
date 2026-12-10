@@ -1,0 +1,261 @@
+{
+  "geometry": {
+    "out": [
+      {
+        "d": 3,
+        "gens": [],
+        "codeSize": 1,
+        "distance": null,
+        "vertices": 8,
+        "diameter": 3,
+        "squareCorners": 24,
+        "adjacencySpectrum": {
+          "1": 3,
+          "3": 1,
+          "-1": 3,
+          "-3": 1
+        }
+      },
+      {
+        "d": 4,
+        "gens": [],
+        "codeSize": 1,
+        "distance": null,
+        "vertices": 16,
+        "diameter": 4,
+        "squareCorners": 96,
+        "adjacencySpectrum": {
+          "0": 6,
+          "2": 4,
+          "4": 1,
+          "-2": 4,
+          "-4": 1
+        }
+      },
+      {
+        "d": 5,
+        "gens": [],
+        "codeSize": 1,
+        "distance": null,
+        "vertices": 32,
+        "diameter": 5,
+        "squareCorners": 320,
+        "adjacencySpectrum": {
+          "1": 10,
+          "3": 5,
+          "5": 1,
+          "-1": 10,
+          "-3": 5,
+          "-5": 1
+        }
+      },
+      {
+        "d": 5,
+        "gens": [
+          31
+        ],
+        "codeSize": 2,
+        "distance": 5,
+        "vertices": 16,
+        "diameter": 2,
+        "squareCorners": 160,
+        "adjacencySpectrum": {
+          "1": 10,
+          "5": 1,
+          "-3": 5
+        }
+      },
+      {
+        "d": 6,
+        "gens": [
+          63
+        ],
+        "codeSize": 2,
+        "distance": 6,
+        "vertices": 32,
+        "diameter": 3,
+        "squareCorners": 480,
+        "adjacencySpectrum": {
+          "2": 15,
+          "6": 1,
+          "-2": 15,
+          "-6": 1
+        }
+      },
+      {
+        "d": 6,
+        "gens": [
+          31
+        ],
+        "codeSize": 2,
+        "distance": 5,
+        "vertices": 32,
+        "diameter": 3,
+        "squareCorners": 480,
+        "adjacencySpectrum": {
+          "0": 10,
+          "2": 10,
+          "4": 1,
+          "6": 1,
+          "-2": 5,
+          "-4": 5
+        }
+      },
+      {
+        "d": 10,
+        "gens": [
+          31,
+          992
+        ],
+        "codeSize": 4,
+        "distance": 5,
+        "vertices": 256,
+        "diameter": 4,
+        "squareCorners": 11520,
+        "adjacencySpectrum": {
+          "2": 110,
+          "6": 20,
+          "10": 1,
+          "-2": 100,
+          "-6": 25
+        }
+      }
+    ],
+    "proof": "Connected orbit of d commuting involutions is transitive F2^d-set, stabilizer C a binary linear subspace, so colored graph Cay(F2^d/C, images of basis). Min code distance>=5 rules out coincident neighbors, triangles and extra squares; local commuting pair square relation exact. Spectrum by characters of dual code. Global topology and d are not forced; folded cubes are counterexamples with identical local square incidence and distinct sizes. Finite graph representation only, not macroscopic spacetime or Lorentz geometry."
+  },
+  "gauge": {
+    "rows": [
+      {
+        "m": 0,
+        "norm": "1",
+        "support": 1,
+        "up": 24,
+        "down": 0,
+        "individual": [
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        "w": 1
+      },
+      {
+        "m": 1,
+        "norm": "6",
+        "support": 6,
+        "up": 60,
+        "down": 6,
+        "individual": [
+          "24",
+          "12",
+          "12",
+          "12"
+        ],
+        "w": 4
+      },
+      {
+        "m": 2,
+        "norm": "144",
+        "support": 21,
+        "up": 120,
+        "down": 24,
+        "individual": [
+          "60",
+          "20",
+          "20",
+          "20"
+        ],
+        "w": 10
+      },
+      {
+        "m": 3,
+        "norm": "8640",
+        "support": 54,
+        "up": 210,
+        "down": 60,
+        "individual": [
+          "120",
+          "30",
+          "30",
+          "30"
+        ],
+        "w": 20
+      },
+      {
+        "m": 4,
+        "norm": "1036800",
+        "support": 120,
+        "up": 336,
+        "down": 120,
+        "individual": [
+          "210",
+          "42",
+          "42",
+          "42"
+        ],
+        "w": 35
+      },
+      {
+        "m": 5,
+        "norm": "217728000",
+        "support": 222,
+        "up": 504,
+        "down": 210,
+        "individual": [
+          "336",
+          "56",
+          "56",
+          "56"
+        ],
+        "w": 56
+      },
+      {
+        "m": 6,
+        "norm": "73156608000",
+        "support": 406,
+        "up": 720,
+        "down": 336,
+        "individual": [
+          "504",
+          "72",
+          "72",
+          "72"
+        ],
+        "w": 84
+      }
+    ],
+    "limit": [
+      {
+        "a": 0.1,
+        "v": -5.057405617557776,
+        "target": -3.6787944117144233,
+        "error": 1.3786112058433524
+      },
+      {
+        "a": 0.05,
+        "v": -4.3558623479740985,
+        "target": -3.6787944117144233,
+        "error": 0.6770679362596752
+      },
+      {
+        "a": 0.025,
+        "v": -4.013776444684652,
+        "target": -3.6787944117144233,
+        "error": 0.33498203297022844
+      },
+      {
+        "a": 0.0125,
+        "v": -3.8453341647369825,
+        "target": -3.6787944117144233,
+        "error": 0.1665397530225592
+      },
+      {
+        "a": 0.00625,
+        "v": -3.761818470345429,
+        "target": -3.6787944117144233,
+        "error": 0.08302405863100581
+      }
+    ],
+    "proof": "SU3 bosonic 3x4 matrix modes, B_i† determinant of 3 columns omitting i. Exact Bargmann norm of (B0†)^m vacuum m!(m+1)!(m+2)!/2, verified m0..6. U4 flavor invariance makes total addition/removal strengths scalar on Sym^m(bar4) irrep. Individual up strengths on highest state (m+1)(m+2)(m+3), three others (m+2)(m+3); removal strength m(m+1)(m+2) via adjoint and only occupied flavor. Total up=(m+4)(m+2)(m+3), exact shell detailed balance with w=C(m+3,3). Natural transition strengths, not normalized previous shell rates. If classical Markov rates proportional to squared amplitudes (requires dephasing/reservoir assumption), scale by a for r=am -> L=r³∂r²+6r²∂r, reversible measure r³dr; unlike previous constant diffusion. s=2/sqrt(r) transforms to ∂s²-9/s ∂s, measure s^-9 ds, inverse-square coefficient99/4. Local limit only, no explosion/boundary extension or gravitational dynamics."
+  }
+}
