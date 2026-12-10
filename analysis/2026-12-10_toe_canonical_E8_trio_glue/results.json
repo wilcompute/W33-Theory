@@ -1,0 +1,116 @@
+{
+  "data": [
+    {
+      "block": [
+        1,
+        3,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "Sdim": 3,
+      "Sweights": {
+        "0": 1,
+        "4": 6,
+        "8": 1
+      },
+      "Gdim": 7,
+      "Gweights": {
+        "0": 1,
+        "2": 28,
+        "4": 70,
+        "6": 28,
+        "8": 1
+      },
+      "Sshortened": 2
+    },
+    {
+      "block": [
+        4,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        22
+      ],
+      "Sdim": 3,
+      "Sweights": {
+        "0": 1,
+        "4": 6,
+        "8": 1
+      },
+      "Gdim": 7,
+      "Gweights": {
+        "0": 1,
+        "2": 28,
+        "4": 70,
+        "6": 28,
+        "8": 1
+      },
+      "Sshortened": 2
+    },
+    {
+      "block": [
+        0,
+        2,
+        5,
+        7,
+        8,
+        18,
+        21,
+        23
+      ],
+      "Sdim": 3,
+      "Sweights": {
+        "0": 1,
+        "4": 6,
+        "8": 1
+      },
+      "Gdim": 7,
+      "Gweights": {
+        "0": 1,
+        "2": 28,
+        "4": 70,
+        "6": 28,
+        "8": 1
+      },
+      "Sshortened": 2
+    }
+  ],
+  "glue": {
+    "SquotientSize": 8,
+    "projections": [
+      4,
+      4,
+      4
+    ],
+    "pairProjections": [
+      8,
+      8,
+      8
+    ],
+    "nonzeroProfiles": {
+      "0,4,4": 3,
+      "4,4,4": 4
+    }
+  },
+  "canonicalTriad": [
+    15946,
+    6012944,
+    10748325
+  ],
+  "indices": {
+    "E8cubedInLeech": 4096,
+    "E8cubedInTomotopeLeech": 64,
+    "TomotopeLeechInLeech": 64
+  },
+  "quotientElementaryProof": {
+    "evenWordsHaveEvenBlockIntersection": true,
+    "oddGlueTwiceInBlockLattice": true
+  }
+}
