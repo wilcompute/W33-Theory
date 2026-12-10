@@ -1,0 +1,209 @@
+{
+ "target": 5.6576e-17,
+ "results": [
+  {
+   "model": "starobinsky",
+   "alpha": 1.0,
+   "r": 0.0034982997662906094,
+   "ns": 0.9649772452875272,
+   "V0": 1.1156282127012151e-10,
+   "eps_anomaly": 0.041885224254105145,
+   "inv_alpha_hidden_at_mphi": 34.19808568141234,
+   "m_GeV": 29698065620236.523,
+   "H_end_GeV": 7174365503124.309,
+   "H_end_over_m": 0.2415768621049727,
+   "rho_end_quarter_GeV": 5500745417402594.0,
+   "modes": {
+    "vector": {
+     "rho_a4": 369454.2610546545,
+     "beta2_max": 9.953869962608941e-06,
+     "k_peak_over_aend_m": 2.0602712304672495,
+     "born_rho_a4": 369454.2610546545,
+     "analytic_rho_a4": 434840.9794154497
+    },
+    "scalar_xi0": {
+     "rho_a4": 450659060.3820019,
+     "beta2_max": 0.03132463342332703,
+     "k_peak_over_aend_m": 2.0602712304672495,
+     "born_rho_a4_k_gt_3": 192951266.3603419,
+     "ode_rho_a4_k_gt_3": 203615516.3889488,
+     "analytic_rho_a4": 495722659.4296005
+    },
+    "scalar_xi0.166667": {
+     "rho_a4": -32199732.766814668,
+     "beta2_max": 1.9598045408741882e-10,
+     "k_peak_over_aend_m": 9.815004426559272
+    }
+   },
+   "per_dof_ratio_scalar_over_gluon": 2439.5932481359823,
+   "solutions": {
+    "gluons_only": {
+     "T_rh_GeV": 28852545386808.594,
+     "inflaton_fraction": 0.4601023332288609
+    },
+    "gluons+scalars_xi0": {
+     "T_rh_GeV": 73260937055.91394,
+     "inflaton_fraction": 0.9999999911615426
+    },
+    "xi_tolerance_at_gluon_Trh": {
+     "max_abs_1m6xi": 0.005886089186521293
+    }
+   },
+   "T_rh_thermal_only_GeV": 35433000000000.0,
+   "instant_reheat_T_GeV": 2259617617009629.5
+  },
+  {
+   "model": "tmodel",
+   "alpha": 0.1,
+   "r": 0.000392630571559253,
+   "ns": 0.9637739421633282,
+   "V0": 1.223975622970332e-11,
+   "eps_anomaly": 0.043051557989213514,
+   "inv_alpha_hidden_at_mphi": 33.27160629554781,
+   "m_GeV": 15553369195052.754,
+   "H_end_GeV": 3437475849597.925,
+   "H_end_over_m": 0.2210116539052724,
+   "rho_end_quarter_GeV": 3807585149389616.0,
+   "modes": {
+    "vector": {
+     "rho_a4": 3687349.5075961733,
+     "beta2_max": 6.91317130729896e-06,
+     "k_peak_over_aend_m": 1.6301571863487108,
+     "born_rho_a4": 3687349.5075961733,
+     "analytic_rho_a4": 4101256.419983186
+    },
+    "scalar_xi0": {
+     "rho_a4": 4162490051.3895445,
+     "beta2_max": 0.01857123085339718,
+     "k_peak_over_aend_m": 1.6301571863487108,
+     "born_rho_a4_k_gt_3": 1756731855.6088526,
+     "ode_rho_a4_k_gt_3": 1818722631.6619291,
+     "analytic_rho_a4": 4425569582.198929
+    },
+    "scalar_xi0.166667": {
+     "rho_a4": -382341065.9522942,
+     "beta2_max": 1.8449120009478293e-10,
+     "k_peak_over_aend_m": 9.078042146778674
+    }
+   },
+   "per_dof_ratio_scalar_over_gluon": 2257.713863475405,
+   "solutions": {
+    "gluons_only": {
+     "T_rh_GeV": 32401971302026.613,
+     "inflaton_fraction": 0.23533123410360735
+    },
+    "gluons+scalars_xi0": {
+     "T_rh_GeV": 144169405623.7309,
+     "inflaton_fraction": 0.9999999326436423
+    },
+    "xi_tolerance_at_gluon_Trh": {
+     "max_abs_1m6xi": 0.008555364777673116
+    }
+   },
+   "T_rh_thermal_only_GeV": 35433000000000.0,
+   "instant_reheat_T_GeV": 1564094650627842.8
+  },
+  {
+   "model": "tmodel",
+   "alpha": 1.0,
+   "r": 0.003807384046099995,
+   "ns": 0.9638961008487578,
+   "V0": 1.2157391094486352e-10,
+   "eps_anomaly": 0.04305781522548835,
+   "inv_alpha_hidden_at_mphi": 33.26677120810215,
+   "m_GeV": 15500956874000.13,
+   "H_end_GeV": 6255820974577.868,
+   "H_end_over_m": 0.40357643888880196,
+   "rho_end_quarter_GeV": 5136555114319639.0,
+   "modes": {
+    "vector": {
+     "rho_a4": 117306.01803448077,
+     "beta2_max": 5.546633227904163e-05,
+     "k_peak_over_aend_m": 15.677627099388873,
+     "born_rho_a4": 117306.01803448077,
+     "analytic_rho_a4": 145090.44709686554
+    },
+    "scalar_xi0": {
+     "rho_a4": 160830370.68044558,
+     "beta2_max": 0.38062965865676823,
+     "k_peak_over_aend_m": 2.0602712304672495,
+     "born_rho_a4_k_gt_3": 60710970.70575201,
+     "ode_rho_a4_k_gt_3": 71364395.5169566,
+     "analytic_rho_a4": 156518196.54996
+    },
+    "scalar_xi0.166667": {
+     "rho_a4": -1227896.1162198163,
+     "beta2_max": 2.2614776717944096e-10,
+     "k_peak_over_aend_m": 14.50046819995413
+    }
+   },
+   "per_dof_ratio_scalar_over_gluon": 2742.0651280341185,
+   "solutions": {
+    "gluons_only": {
+     "T_rh_GeV": 31658463680279.473,
+     "inflaton_fraction": 0.28677171349350417
+    },
+    "gluons+scalars_xi0": {
+     "T_rh_GeV": 104978951064.17343,
+     "inflaton_fraction": 0.999999973994462
+    },
+    "xi_tolerance_at_gluon_Trh": {
+     "max_abs_1m6xi": 0.00703243503622621
+    }
+   },
+   "T_rh_thermal_only_GeV": 35433000000000.0,
+   "instant_reheat_T_GeV": 2110014106513246.0
+  },
+  {
+   "model": "tmodel",
+   "alpha": 10.0,
+   "r": 0.030684420997630864,
+   "ns": 0.963953815200949,
+   "V0": 1.2118543191977739e-09,
+   "eps_anomaly": 0.04306078218983258,
+   "inv_alpha_hidden_at_mphi": 33.26447906850313,
+   "m_GeV": 15476171841369.688,
+   "H_end_GeV": 7569682389428.949,
+   "H_end_over_m": 0.48911852795497324,
+   "rho_end_quarter_GeV": 5650262506902536.0,
+   "modes": {
+    "vector": {
+     "rho_a4": 1153.679004617427,
+     "beta2_max": 0.00010556627946889385,
+     "k_peak_over_aend_m": 16.95034864241626,
+     "born_rho_a4": 1153.679004617427,
+     "analytic_rho_a4": 1532.5139486829828
+    },
+    "scalar_xi0": {
+     "rho_a4": 1787352.3087082142,
+     "beta2_max": 1.2337495497928224,
+     "k_peak_over_aend_m": 0.4,
+     "born_rho_a4_k_gt_3": 621694.6454518953,
+     "ode_rho_a4_k_gt_3": 732071.1712142437,
+     "analytic_rho_a4": 1652991.43356837
+    },
+    "scalar_xi0.166667": {
+     "rho_a4": -5286.88809936786,
+     "beta2_max": 2.4711288570955503e-10,
+     "k_peak_over_aend_m": 16.95034864241626
+    }
+   },
+   "per_dof_ratio_scalar_over_gluon": 3098.526195856222,
+   "solutions": {
+    "gluons_only": {
+     "T_rh_GeV": 31474280521353.566,
+     "inflaton_fraction": 0.29914772770465126
+    },
+    "gluons+scalars_xi0": {
+     "T_rh_GeV": 92257868889.0007,
+     "inflaton_fraction": 0.9999999823489985
+    },
+    "xi_tolerance_at_gluon_Trh": {
+     "max_abs_1m6xi": 0.0064772748703104555
+    }
+   },
+   "T_rh_thermal_only_GeV": 35433000000000.0,
+   "instant_reheat_T_GeV": 2321036829105724.5
+  }
+ ]
+}

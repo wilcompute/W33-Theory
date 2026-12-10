@@ -143,3 +143,24 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Literature leads:**
   - Non-SUSY heterotic SO(16)×SO(16) model building (arXiv:1502.03604) is the natural home for non-SUSY SM running.
   - Abel–Dienes–Mavroudi (PRD 91, 126014): tachyon-free non-SUSY models with suppressed one-loop Λ.
+
+## Pass 12818
+
+- **Inflaton channel into the hidden sector** (`explore_pass12818_inflaton_channel.py`).
+  - Mechanism: an oscillating inflaton acts on other fields only as an oscillating conformally flat metric. It therefore produces gauge bosons only through the trace anomaly (∝ (b g²/8π²)²: SO(8) with b = 9 yes, SU(3) with b = 0 no), and scalars ∝ (1−6ξ)².
+  - Checks: exact Bogoliubov modes on Starobinsky and T-model (α = 0.1, 1, 10) backgrounds. The ξ = 0 ODE matches the analytic rate to 3–10%. The Born anomaly channel matches the oscillation-era rate to 15–25%.
+  - Result: the gluon channel gives 24–46% of the glueball DM, so **T_rh ≈ (2.9–3.2)×10¹³ GeV**, almost independent of r (4×10⁻⁴ to 3×10⁻²).
+  - Minimally coupled hidden scalars are produced about 2.4×10³ times more efficiently per degree of freedom. The 144 SO(8)-octet scalars must therefore be heavier than m_φ ≈ (1.5–3)×10¹³ GeV, or have |1−6ξ| ≲ 10⁻²; otherwise T_rh ≈ 10¹¹ GeV.
+  - The heavy-gravitino corner (soft masses ≳ m_φ) is self-consistent with this. The DM fixes T_rh, not r.
+- **Correction to pass 12817** (prompted by the parallel agent's caution). The hidden quarks are **not** massless to all orders.
+  - Exact integer programming over all linear selection rules (gauge, Z3 space group, R mod 9) gives: 486/729 pairs forbidden at all orders, and the other 243 all first allowed at **seventh order** (3·3̄·S⁷).
+  - These 243 pairs have a perfect matching, so the mass matrix has full rank at order 7 (`explore_pass12818_hidden_allorders.py`).
+  - Consequence: M_h ~ M_s ε⁷. The hidden SU(3) does confine, and Λ₃ = 2.3 meV needs ε ≈ 0.008. The dark-energy route is live as a mechanism, but ε is a flat direction and not predicted.
+  - The earlier bounded search missed order 7 because of a rounding/tolerance bug, now fixed. It serves as a cross-check.
+- **Orbifolder** (`orbifolder_runs/`, `explore_pass12818_orbifolder_kY.py`): built without sudo (prebuilt binary + GSL 1.16 in user space).
+  - The Orbifolder fixes |t_Y|² = 5/6 through SU(5), so it only ever reports k_Y = 5/3. Our own exact rational hypercharge search runs on its spectra; on BHLR it gives a minimum of 5/3.
+  - Theorem (simple): a family in a complete local 16, 27 or 10+5̄ has Y = Y_GUT + Y_⊥ with Y_⊥ orthogonal to its weights, so k_Y ≥ 5/3. Local-GUT constructions therefore cannot reach 4/3.
+  - Random-shift scan of 6020 Z6-II models with 2 Wilson lines: only 2 admit a 3-family rational hypercharge, with minimal k_Y 7/3 and 13/3. 4/3 needs a targeted construction.
+- **Parallel sparks**:
+  - The unique two-copy Spin(10) quartic (Λ²S⊗Λ²S) equals Σᵢ(aΓᵢb)² by uniqueness. That is 10-exchange, i.e. what integrating out a heavy 10 gives from the E6 cubic 27_a27_b27_c ⊃ 16_a16_b10_c, which survives in our explicit model. Their symmetric-mass-generation gap is therefore E6-native.
+  - Their E7/(Spin12·SU2) Kostant multiplet and the 56 = (12,2)+(32,1) branching put the mirror pair 16⊕16̄ = 32 inside E7 ⊂ E8. This is the same E8 our heterotic models live in.

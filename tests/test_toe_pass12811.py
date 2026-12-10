@@ -73,3 +73,27 @@ def test_reheating_calibrated_rtt():
 def test_hidden_quarks_protected_all_orders():
     d = load("explore_pass12817_higher_order.json")
     assert d["lowest_order"] is None and d["pairs_outside_singlet_span_all_orders"] == 486 and d["pairs_total"] == 729
+
+def test_inflaton_channel_hidden_sector():
+    d = load("explore_pass12818_inflaton_channel.json")
+    assert len(d["results"]) == 4
+    for o in d["results"]:
+        v, s = o["modes"]["vector"], o["modes"]["scalar_xi0"]
+        # Born anomaly channel agrees with the oscillation-era rate; exact ODE agrees with analytic scalar rate
+        assert 0.6 < v["born_rho_a4"] / v["analytic_rho_a4"] < 1.1
+        assert 0.8 < s["rho_a4"] / s["analytic_rho_a4"] < 1.2
+        assert 0.75 < s["born_rho_a4_k_gt_3"] / s["ode_rho_a4_k_gt_3"] < 1.25
+        sol = o["solutions"]
+        assert 2.5e13 < sol["gluons_only"]["T_rh_GeV"] < 3.5e13
+        assert 5e10 < sol["gluons+scalars_xi0"]["T_rh_GeV"] < 3e11
+
+def test_hidden_quarks_massive_at_seventh_order():
+    d = load("explore_pass12818_hidden_allorders.json")
+    assert d["pairs_forbidden_all_orders"] == 486 and d["pairs_allowed"] == 243
+    assert d["lowest_order"] == 7 and d["full_rank_order"] == 7 and d["max_matching_all_orders"] == 27
+
+def test_orbifolder_z6ii_scan():
+    d = load("explore_pass12818_orbifolder_kY.json")
+    ks = [k for m in d["models"] for k in m["kY"]]
+    assert d["models_with_3_families"] >= 2 and "4/3" not in ks
+    assert min(eval(k) for k in ks) >= 5 / 3
