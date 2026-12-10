@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "k": 1,
+      "d": 10,
+      "C": 4.5,
+      "T": 1,
+      "symTraceUnscaled": 1800,
+      "discriminantNumerator": 11664,
+      "discriminantDenominator": 12,
+      "excludedNoYukawa": false
+    },
+    {
+      "k": 2,
+      "d": 45,
+      "C": 8,
+      "T": 8,
+      "symTraceUnscaled": 34560,
+      "discriminantNumerator": 26112,
+      "discriminantDenominator": 47,
+      "excludedNoYukawa": false
+    },
+    {
+      "k": 3,
+      "d": 120,
+      "C": 10.5,
+      "T": 28,
+      "symTraceUnscaled": 171360,
+      "discriminantNumerator": -966168,
+      "discriminantDenominator": 122,
+      "excludedNoYukawa": true
+    },
+    {
+      "k": 4,
+      "d": 210,
+      "C": 12,
+      "T": 56,
+      "symTraceUnscaled": 403200,
+      "discriminantNumerator": -5147136,
+      "discriminantDenominator": 212,
+      "excludedNoYukawa": true
+    },
+    {
+      "k": 5,
+      "d": 252,
+      "C": 12.5,
+      "T": 70,
+      "symTraceUnscaled": 529200,
+      "discriminantNumerator": -8481000,
+      "discriminantDenominator": 254,
+      "excludedNoYukawa": true
+    }
+  ],
+  "proof": "Independent explicit exterior-power vector generators J_ij on Λ^k R10, signed sparse permutations, normalized generators J_ij/√2. Casimir and Dynkin trace exact; summed Frobenius norm of anticommutators unscaled =16 d C(C−CA/4), checked all 45² generator pairs per k. Integer discriminant numerator for angular quartic beta bound. Λ^4 is real210, Λ^3 real120; Λ^5 real252 complexifies to 126+bar126, and Yukawa exclusion does not apply to 120/126 if allowed interactions are present. 54 and770 not independently constructed here. This confirms group-theory inputs, not full multiloop beta."
+}
