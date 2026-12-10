@@ -1,0 +1,280 @@
+{
+  "spectra": {
+    "out": [
+      {
+        "label": "1",
+        "L": 9,
+        "a": 4,
+        "b": 13,
+        "j1": 4,
+        "j2": 8,
+        "m2MinusM1": 0,
+        "squaredEdges": [
+          480,
+          924,
+          1260,
+          1440,
+          1440,
+          1260,
+          924,
+          480
+        ],
+        "characteristicPolynomialAscending": [
+          "0",
+          "2811303936000",
+          "0",
+          "-15736135680",
+          "0",
+          "20022336",
+          "0",
+          "-8208",
+          "0",
+          "1"
+        ],
+        "spectralRadiusInterval": [
+          67.18865725142437,
+          67.18865780495078
+        ],
+        "below67_15": false
+      },
+      {
+        "label": "10",
+        "L": 8,
+        "a": 5,
+        "b": 13,
+        "j1": 3.5,
+        "j2": 8.5,
+        "m2MinusM1": 0,
+        "squaredEdges": [
+          504,
+          924,
+          1200,
+          1296,
+          1200,
+          924,
+          504
+        ],
+        "characteristicPolynomialAscending": [
+          "365783040000",
+          "0",
+          "-5821611264",
+          "0",
+          "11817360",
+          "0",
+          "-6552",
+          "0",
+          "1"
+        ],
+        "spectralRadiusInterval": [
+          62.42078517349849,
+          62.42078517349853
+        ],
+        "below67_15": true
+      },
+      {
+        "label": "126",
+        "L": 7,
+        "a": 4,
+        "b": 13,
+        "j1": 3,
+        "j2": 8,
+        "m2MinusM1": -1,
+        "squaredEdges": [
+          360,
+          660,
+          840,
+          864,
+          720,
+          420
+        ],
+        "characteristicPolynomialAscending": [
+          "0",
+          "-714873600",
+          "0",
+          "3666960",
+          "0",
+          "-3864",
+          "0",
+          "1"
+        ],
+        "spectralRadiusInterval": [
+          50.22736333917422,
+          50.22736334717528
+        ],
+        "below67_15": true
+      },
+      {
+        "label": "16",
+        "L": 8,
+        "a": 4,
+        "b": 13,
+        "j1": 3.5,
+        "j2": 8,
+        "m2MinusM1": -0.5,
+        "squaredEdges": [
+          420,
+          792,
+          1050,
+          1152,
+          1080,
+          840,
+          462
+        ],
+        "characteristicPolynomialAscending": [
+          "220041360000",
+          "0",
+          "-3996993168",
+          "0",
+          "9224172",
+          "0",
+          "-5796",
+          "0",
+          "1"
+        ],
+        "spectralRadiusInterval": [
+          58.79355424911765,
+          58.79355425974091
+        ],
+        "below67_15": true
+      }
+    ],
+    "proof": "Each certified polynomial ladder is product of spin-j1 and spin-j2 lowering factors with fixed magnetic offset m2-m1. Exact principal minors at threshold 67.15 separate three additional ladders from vacuum ladder. Approximate spectral radius interval from positive test-vector ratios, no full complement excluded. Each formula is representation on its invariant sector, not independent microscopic spins."
+  },
+  "gravity": {
+    "out": [
+      {
+        "n": 2,
+        "lorentz": false,
+        "N": 2,
+        "rank": 0,
+        "q": 0,
+        "positiveWitness": null,
+        "negativeWitness": null
+      },
+      {
+        "n": 2,
+        "lorentz": true,
+        "N": 2,
+        "rank": 0,
+        "q": 0,
+        "positiveWitness": null,
+        "negativeWitness": null
+      },
+      {
+        "n": 3,
+        "lorentz": false,
+        "N": 9,
+        "rank": 9,
+        "q": 72,
+        "positiveWitness": {
+          "i": 0,
+          "j": 8,
+          "sign": 1,
+          "q": 2
+        },
+        "negativeWitness": {
+          "i": 0,
+          "j": 8,
+          "sign": -1,
+          "q": -2
+        }
+      },
+      {
+        "n": 3,
+        "lorentz": true,
+        "N": 9,
+        "rank": 9,
+        "q": -72,
+        "positiveWitness": {
+          "i": 0,
+          "j": 8,
+          "sign": -1,
+          "q": 2
+        },
+        "negativeWitness": {
+          "i": 0,
+          "j": 8,
+          "sign": 1,
+          "q": -2
+        }
+      },
+      {
+        "n": 4,
+        "lorentz": false,
+        "N": 24,
+        "rank": 24,
+        "q": -14,
+        "positiveWitness": {
+          "i": 0,
+          "j": 15,
+          "sign": 1,
+          "q": 2
+        },
+        "negativeWitness": {
+          "i": 0,
+          "j": 15,
+          "sign": -1,
+          "q": -2
+        }
+      },
+      {
+        "n": 4,
+        "lorentz": true,
+        "N": 24,
+        "rank": 24,
+        "q": 126,
+        "positiveWitness": {
+          "i": 0,
+          "j": 15,
+          "sign": -1,
+          "q": 2
+        },
+        "negativeWitness": {
+          "i": 0,
+          "j": 15,
+          "sign": 1,
+          "q": -2
+        }
+      },
+      {
+        "n": 5,
+        "lorentz": false,
+        "N": 50,
+        "rank": 50,
+        "q": -268,
+        "positiveWitness": {
+          "i": 0,
+          "j": 24,
+          "sign": 1,
+          "q": 2
+        },
+        "negativeWitness": {
+          "i": 0,
+          "j": 24,
+          "sign": -1,
+          "q": -2
+        }
+      },
+      {
+        "n": 5,
+        "lorentz": true,
+        "N": 50,
+        "rank": 50,
+        "q": 324,
+        "positiveWitness": {
+          "i": 0,
+          "j": 24,
+          "sign": -1,
+          "q": 2
+        },
+        "negativeWitness": {
+          "i": 0,
+          "j": 24,
+          "sign": 1,
+          "q": -2
+        }
+      }
+    ],
+    "proof": "Constant invertible tetrad e=I, metric-compatible independent spin connection Ω_mu; Einstein-Cartan curvature contraction Q=sum_mu,nu eta_nu [Ω_mu,Ω_nu]^mu_nu, derivative term total divergence on constant tetrad. Exact integer Hessian rank N=n²(n-1)/2 for n=3,4,5 in both signatures, rank0 in n2. Nondegenerate stationary Ω=0 at constant tetrad, but indefinite quadratic form (not minimum). Adding supplied linear spin-current source J gives unique algebraic response Ω=-H^-1 J and contact action -1/2 J^T H^-1 J. This is restricted first-order action benchmark, no derivation of action, Newton constant or dynamical spacetime."
+  }
+}
