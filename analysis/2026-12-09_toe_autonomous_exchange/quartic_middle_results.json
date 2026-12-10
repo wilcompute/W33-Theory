@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "k": 1,
+      "support": 240,
+      "normSquared": 480,
+      "ratio": 480
+    },
+    {
+      "k": 2,
+      "support": 13280,
+      "normSquared": 443520,
+      "ratio": 924
+    },
+    {
+      "k": 3,
+      "support": 161360,
+      "normSquared": 558835200,
+      "ratio": 1260
+    },
+    {
+      "k": 4,
+      "support": 397610,
+      "normSquared": 804722688000,
+      "ratio": 1440
+    }
+  ],
+  "starPlusDefectSquared": 0,
+  "starMinusDefectSquared": 3218890752000,
+  "downDefectSquared": 0,
+  "formulaMatches": true,
+  "proof": "Exact integer sparse exterior multiplication, middle degree (8,8), Hodge star sign per site from parity of odd indexed occupied orbitals (8*7/2 even). Complement duality and lowering closure checked without assuming conjectured formula. If middle is self-dual and down closure holds, Hodge star exchanges Q creation and annihilation on equal even occupations; normalized ladder continues by reflection, subject to verifying lower-level closure and orientation. No full-space spectrum claimed."
+}
