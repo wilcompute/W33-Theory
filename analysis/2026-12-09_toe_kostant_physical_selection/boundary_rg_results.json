@@ -1,0 +1,402 @@
+{
+  "boundary": {
+    "checks": 7920,
+    "maxResidual": 1.4210854715202004e-14,
+    "rows": [
+      {
+        "m": 0,
+        "u": 8,
+        "d": 0,
+        "w": 1,
+        "coherentSquared": 2,
+        "commutator": 2
+      },
+      {
+        "m": 1,
+        "u": 15,
+        "d": 2,
+        "w": 4,
+        "coherentSquared": 6,
+        "commutator": 4
+      },
+      {
+        "m": 2,
+        "u": 24,
+        "d": 6,
+        "w": 10,
+        "coherentSquared": 12,
+        "commutator": 6
+      },
+      {
+        "m": 3,
+        "u": 35,
+        "d": 12,
+        "w": 20,
+        "coherentSquared": 20,
+        "commutator": 8
+      },
+      {
+        "m": 4,
+        "u": 48,
+        "d": 20,
+        "w": 35,
+        "coherentSquared": 30,
+        "commutator": 10
+      },
+      {
+        "m": 5,
+        "u": 63,
+        "d": 30,
+        "w": 56,
+        "coherentSquared": 42,
+        "commutator": 12
+      },
+      {
+        "m": 6,
+        "u": 80,
+        "d": 42,
+        "w": 84,
+        "coherentSquared": 56,
+        "commutator": 14
+      },
+      {
+        "m": 7,
+        "u": 99,
+        "d": 56,
+        "w": 120,
+        "coherentSquared": 72,
+        "commutator": 16
+      },
+      {
+        "m": 8,
+        "u": 120,
+        "d": 72,
+        "w": 165,
+        "coherentSquared": 90,
+        "commutator": 18
+      },
+      {
+        "m": 9,
+        "u": 143,
+        "d": 90,
+        "w": 220,
+        "coherentSquared": 110,
+        "commutator": 20
+      },
+      {
+        "m": 10,
+        "u": 168,
+        "d": 110,
+        "w": 286,
+        "coherentSquared": 132,
+        "commutator": 22
+      }
+    ],
+    "hitting": [
+      {
+        "n": 1,
+        "mean": 0.125
+      },
+      {
+        "n": 2,
+        "mean": 0.20833333333333331
+      },
+      {
+        "n": 10,
+        "mean": 0.5049693362193363
+      },
+      {
+        "n": 100,
+        "mean": 1.0493196269346574
+      },
+      {
+        "n": 1000,
+        "mean": 1.6216174653873359
+      },
+      {
+        "n": 100000,
+        "mean": 2.772539032440843
+      }
+    ],
+    "general": [
+      {
+        "p": 0,
+        "partialHitting": 0.12499750004999681,
+        "partialCarleman": 1.681187874284042,
+        "nonexplosion": false,
+        "carlemanSufficient": false
+      },
+      {
+        "p": 0.5,
+        "partialHitting": 0.36764454793381296,
+        "partialCarleman": 3.575583701554143,
+        "nonexplosion": false,
+        "carlemanSufficient": false
+      },
+      {
+        "p": 1,
+        "partialHitting": 2.772539032440843,
+        "partialCarleman": 11.531964005335665,
+        "nonexplosion": true,
+        "carlemanSufficient": true
+      },
+      {
+        "p": 1.5,
+        "partialHitting": 157.6916386452029,
+        "partialCarleman": 67.58478773429097,
+        "nonexplosion": true,
+        "carlemanSufficient": true
+      },
+      {
+        "p": 2,
+        "partialHitting": 25002.77253903221,
+        "partialCarleman": 631.8771249166246,
+        "nonexplosion": true,
+        "carlemanSufficient": true
+      }
+    ],
+    "proof": "SU3 four-flavor singlet space Sym^m(bar4), identify canonical baryon bosons b_i. By U4 covariance and highest weight determinant norms, B_i†=b_i†√((N+2)(N+3)) with phases chosen coherently; irreducible multiplicity1 and unique fundamental tensor map, reduced matrix element from previous norm. Dress B_i† by (N+3)^(-1/2) on input, giving K_i+=b_i†√(N+2), K_i−=adjoint. [K_i−,K_j+]=(N+2)δij+b_j†b_i, [K_i+,K_j+]=0, number-preserving Eij=b_i†b_j; full commutators close su(4,1) noncompact (compact u4, eight coset generators). Single flavor SU(1,1), Bargmann index1, a_m²=(m+1)(m+2), Carleman Σ1/a_m diverges, unique self-adjoint coherent dynamics. Full linear combinations rotate to one flavor by U4, remaining fixed spectator occupations give positive discrete-series ladder and same criterion. Dressed rates up=(m+4)(m+2), down=m(m+1), detailed balance unchanged; expected first passage sum1/[4(m+2)] diverges. Standard birth-death nonexplosion criterion (or bounded-generator Lyapunov log(m+1)) gives conservative minimal process. More generally multiply all edge squared strengths by (m+3)^(-p): first passage sum diverges iff p>=1; Carleman sufficient p>=1, for p<1 zero-energy parity solutions squared O(k^(-(3-p)/2)) give limit-circle. Thus shared threshold at p=1 for this family. Dressing supplied; if require affine commutator then any sqrt(N+kappa), kappa>0 works, so kappa=2 not uniquely derived. No actual gravitational dynamics."
+  },
+  "rg": {
+    "CA": 8,
+    "CR": 5.625,
+    "T": 2,
+    "rows": [
+      {
+        "nWeyl": 1,
+        "b0": 28,
+        "b1": 649.5,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 2,
+        "b0": 26.666666666666664,
+        "b1": 573.6666666666667,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 3,
+        "b0": 25.333333333333332,
+        "b1": 497.83333333333337,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 4,
+        "b0": 24,
+        "b1": 422,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 5,
+        "b0": 22.666666666666664,
+        "b1": 346.16666666666663,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 6,
+        "b0": 21.333333333333332,
+        "b1": 270.3333333333333,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 7,
+        "b0": 20,
+        "b1": 194.5,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 8,
+        "b0": 18.666666666666664,
+        "b1": 118.66666666666663,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 9,
+        "b0": 17.333333333333332,
+        "b1": 42.83333333333326,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      },
+      {
+        "nWeyl": 10,
+        "b0": 15.999999999999998,
+        "b1": -33.000000000000114,
+        "aStar": 0.48484848484848314,
+        "alphaStar": 6.092785752416547,
+        "singletExponent": 27.47474747474738,
+        "nonsingletExponent": 14.545454545454493,
+        "decadesFor1e15": 1.0312500000000038
+      },
+      {
+        "nWeyl": 11,
+        "b0": 14.666666666666666,
+        "b1": -108.83333333333337,
+        "aStar": 0.13476263399693716,
+        "alphaStar": 1.6934772037727517,
+        "singletExponent": 7.995916283818271,
+        "nonsingletExponent": 4.042879019908115,
+        "decadesFor1e15": 3.710227272727274
+      },
+      {
+        "nWeyl": 12,
+        "b0": 13.333333333333332,
+        "b1": -184.66666666666674,
+        "aStar": 0.0722021660649819,
+        "alphaStar": 0.9073191779320697,
+        "singletExponent": 4.476534296028878,
+        "nonsingletExponent": 2.1660649819494573,
+        "decadesFor1e15": 6.925000000000003
+      },
+      {
+        "nWeyl": 13,
+        "b0": 12,
+        "b1": -260.5000000000001,
+        "aStar": 0.046065259117082515,
+        "alphaStar": 0.5788731185117467,
+        "singletExponent": 2.978886756238002,
+        "nonsingletExponent": 1.3819577735124755,
+        "decadesFor1e15": 10.854166666666671
+      },
+      {
+        "nWeyl": 14,
+        "b0": 10.666666666666664,
+        "b1": -336.33333333333337,
+        "aStar": 0.03171456888007928,
+        "alphaStar": 0.39853702642169814,
+        "singletExponent": 2.1354476379253384,
+        "nonsingletExponent": 0.9514370664023784,
+        "decadesFor1e15": 15.765625000000004
+      },
+      {
+        "nWeyl": 15,
+        "b0": 9.333333333333332,
+        "b1": -412.16666666666686,
+        "aStar": 0.02264456126162554,
+        "alphaStar": 0.28455994921314726,
+        "singletExponent": 1.585119288313788,
+        "nonsingletExponent": 0.6793368378487662,
+        "decadesFor1e15": 22.08035714285716
+      },
+      {
+        "nWeyl": 16,
+        "b0": 8,
+        "b1": -488.0000000000001,
+        "aStar": 0.016393442622950817,
+        "alphaStar": 0.2060060756452323,
+        "singletExponent": 1.1912568306010924,
+        "nonsingletExponent": 0.4918032786885245,
+        "decadesFor1e15": 30.500000000000004
+      },
+      {
+        "nWeyl": 17,
+        "b0": 6.666666666666664,
+        "b1": -563.8333333333334,
+        "aStar": 0.011823825007389885,
+        "alphaStar": 0.14858256712218937,
+        "singletExponent": 0.8907281505567048,
+        "nonsingletExponent": 0.3547147502216966,
+        "decadesFor1e15": 42.287500000000016
+      },
+      {
+        "nWeyl": 18,
+        "b0": 5.333333333333332,
+        "b1": -639.6666666666669,
+        "aStar": 0.008337675872850439,
+        "alphaStar": 0.10477432508063922,
+        "singletExponent": 0.6503387180823342,
+        "nonsingletExponent": 0.25013027618551315,
+        "decadesFor1e15": 59.968750000000036
+      },
+      {
+        "nWeyl": 19,
+        "b0": 4,
+        "b1": -715.5000000000001,
+        "aStar": 0.005590496156533891,
+        "alphaStar": 0.07025224662115538,
+        "singletExponent": 0.4509666899604005,
+        "nonsingletExponent": 0.16771488469601672,
+        "decadesFor1e15": 89.43750000000003
+      },
+      {
+        "nWeyl": 20,
+        "b0": 2.6666666666666643,
+        "b1": -791.3333333333336,
+        "aStar": 0.0033698399326031973,
+        "alphaStar": 0.04234665750415891,
+        "singletExponent": 0.2808199943835998,
+        "nonsingletExponent": 0.10109519797809592,
+        "decadesFor1e15": 148.37500000000017
+      },
+      {
+        "nWeyl": 21,
+        "b0": 1.3333333333333321,
+        "b1": -867.1666666666669,
+        "aStar": 0.0015375744762636922,
+        "alphaStar": 0.019321730715908758,
+        "singletExponent": 0.13223140495867752,
+        "nonsingletExponent": 0.04612723428791077,
+        "decadesFor1e15": 325.1875000000004
+      },
+      {
+        "nWeyl": 22,
+        "b0": 0,
+        "b1": -943.0000000000001,
+        "aStar": null,
+        "alphaStar": null,
+        "singletExponent": null,
+        "nonsingletExponent": null,
+        "decadesFor1e15": null
+      }
+    ],
+    "integrals": {
+      "100": {
+        "gq": 1.3333250000000003,
+        "qg": 0.33332500000000004
+      },
+      "1000": {
+        "gq": 1.3333332500000001,
+        "qg": 0.3333332500000003
+      },
+      "10000": {
+        "gq": 1.3333333325000056,
+        "qg": 0.3333333325000004
+      }
+    },
+    "proof": "Hypothetical massless chiral Spin10 Yang-Mills with n Weyl 16s, no scalars/Yukawa. Physics Casimir convention CA8, CR45/8, Dynkin T2 from dimR CR/dimG. DGLAP spin-two first moments per Weyl species: gauge-from-fermion A=(4/3)CR, fermion-from-gauge T/3 (half Dirac). Derive by integrating z P_gq, z P_qg; momentum conservation fixes diagonal. In fermion-singlet/gluon basis M=[[-A,B],[A,-B]], B=nT/3. For sources of traceless kinetic/stress tensors, IR beta =4a M^T δ, a=g²/(16π²), one common metric zero mode; singlet relative decay exponent4a(A+B), flavor nonsinglet4aA at fixed a. General two-loop gauge beta da/dlnμ=-2a²(b0+b1a), b0=11CA/3−2nT/3, b1=34CA²/3−(10CA/3+2CR)nT. Spin10 chiral16 perturbative gauge anomaly absent (no cubic invariant), ordinary π4 global anomaly absent; no claim all possible global backgrounds tested. For n=21 near AF edge perturbative fixed point a*=-b0/b1, decay exponents positive; three-family n=3 has b1>0 and no two-loop weak IR zero. This is linearized spin-two gauge-invariant source sector, not full velocity beta functions far from Lorentz, no lattice regulator, no scalar/gauge birefringence constraints or actual TOE flavor selection. Two-loop fixed point and one-loop exponents approximate. Decades required at fixed point for 10^-15 suppression =15/exponent."
+  }
+}
