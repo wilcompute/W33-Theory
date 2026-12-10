@@ -1,0 +1,177 @@
+{
+  "gauge": {
+    "cliffordMask": 10,
+    "validMasks": [
+      10,
+      21
+    ],
+    "vertexChecks": 10,
+    "traceChecks": 100,
+    "configs": [
+      {
+        "label": "real10",
+        "b0": 25.166666666666664,
+        "b1": 486.1666666666667,
+        "gaugeOnlyAStar": null,
+        "alphaStar": null,
+        "gaugeOnlyFermionNonsingletExponent": null
+      },
+      {
+        "label": "complex10+complex126",
+        "b0": 13.333333333333334,
+        "b1": -1462.1666666666667,
+        "gaugeOnlyAStar": 0.009118887495725522,
+        "alphaStar": 0.11459131986193251,
+        "gaugeOnlyFermionNonsingletExponent": 0.27356662487176564
+      },
+      {
+        "label": "complex10+complex126+real45",
+        "b0": 12,
+        "b1": -1611.5,
+        "gaugeOnlyAStar": 0.007446478436239528,
+        "alphaStar": 0.09357520780161965,
+        "gaugeOnlyFermionNonsingletExponent": 0.22339435308718586
+      },
+      {
+        "label": "complex10+complex126+real210",
+        "b0": 4,
+        "b1": -2955.5,
+        "gaugeOnlyAStar": 0.0013534088986635088,
+        "alphaStar": 0.017007437813377328,
+        "gaugeOnlyFermionNonsingletExponent": 0.040602266959905264
+      },
+      {
+        "label": "complex10+complex126+real45+real210",
+        "b0": 2.666666666666666,
+        "b1": -3104.8333333333335,
+        "gaugeOnlyAStar": 0.0008588759461055341,
+        "alphaStar": 0.010792953450520516,
+        "gaugeOnlyFermionNonsingletExponent": 0.025766278383166023
+      },
+      {
+        "label": "real10+complex126+real45+real210",
+        "b0": 2.8333333333333304,
+        "b1": -3093.166666666667,
+        "gaugeOnlyAStar": 0.0009159976291826057,
+        "alphaStar": 0.011510765690182967,
+        "gaugeOnlyFermionNonsingletExponent": 0.027479928875478173
+      }
+    ],
+    "yuk": [
+      {
+        "nf": 1,
+        "b0": 27.833333333333332,
+        "b1": 637.8333333333334,
+        "betaYukawaCoefficient": 10,
+        "ySquaredOverGSquared": 3.375,
+        "b1eff": 705.3333333333334,
+        "aStar": null,
+        "quarticRatioRoots": [
+          2.7437460888595444,
+          -7.243746088859544
+        ]
+      },
+      {
+        "nf": 2,
+        "b0": 26.499999999999996,
+        "b1": 562.0000000000001,
+        "betaYukawaCoefficient": 26,
+        "ySquaredOverGSquared": 1.2980769230769231,
+        "b1eff": 613.923076923077,
+        "aStar": null,
+        "quarticRatioRoots": [
+          1.2782430910427935,
+          -4.393627706427409
+        ]
+      },
+      {
+        "nf": 3,
+        "b0": 25.166666666666664,
+        "b1": 486.1666666666667,
+        "betaYukawaCoefficient": 42,
+        "ySquaredOverGSquared": 0.8035714285714286,
+        "b1eff": 534.3809523809524,
+        "aStar": null,
+        "quarticRatioRoots": [
+          0.8452064334133284,
+          -3.630920719127614
+        ]
+      },
+      {
+        "nf": 12,
+        "b0": 13.166666666666666,
+        "b1": -196.3333333333334,
+        "betaYukawaCoefficient": 186,
+        "ySquaredOverGSquared": 0.1814516129032258,
+        "b1eff": -152.78494623655922,
+        "aStar": 0.08617777464986975,
+        "quarticRatioRoots": [
+          0.13086158087809213,
+          -2.5018293228135766
+        ]
+      },
+      {
+        "nf": 20,
+        "b0": 2.499999999999998,
+        "b1": -803.0000000000002,
+        "betaYukawaCoefficient": 314,
+        "ySquaredOverGSquared": 0.10748407643312102,
+        "b1eff": -760.0063694267518,
+        "aStar": 0.003289446115939353,
+        "quarticRatioRoots": [
+          0.015304992431603794,
+          -2.3369610433870185
+        ]
+      },
+      {
+        "nf": 21,
+        "b0": 1.1666666666666654,
+        "b1": -878.8333333333335,
+        "betaYukawaCoefficient": 330,
+        "ySquaredOverGSquared": 0.10227272727272728,
+        "b1eff": -835.878787878788,
+        "aStar": 0.001395736658932713,
+        "quarticRatioRoots": [
+          0.006665327566560069,
+          -2.324847145748379
+        ]
+      }
+    ],
+    "proof": "Real vector scalar phi in10, n Weyl16s, flavor-symmetric Yukawa Y^a=y Γ_a⊗I_n in L=-1/2 Y ψψ phi+h.c. Construct Cartesian symmetric chiral gamma matrices from microscopic pair matrices, check Γ_a Γ_b†+Γ_b Γ_a†=2δabI, tr Γ_a†Γ_b=16δab, sum_b Γ_b Γ_a† Γ_b=−8 Γ_a. General one-loop real-scalar Weyl beta terms yield (10−16+16n)y³−6CR g²y; gauge two-loop Yukawa Y4=20n y², so b1eff=b1+20n y²/g². For n=3 with only real10, b0,b1eff positive, no joint nonzero perturbative fixed point at these orders. Scalar quartic V=λ(phi²)^2/4: one-loop Landau background masses radial3λr²,9 tangential λr²,9 gauge g²r²/2,16n Weyl y²r²; scalar anomalous dimension 16n y²−3C10 g². Gives betaλ*16π²=36λ²+(64n y²−54g²)λ+13.5g⁴−64n y⁴. At gauge/Yukawa fixed point formal roots λ/g²; no claim higher-order stability or phenomenological model. Other scalar contents gauge-only beta using real scalar multiplicity r, b0 decrease rT/6, b1 decrease r(2C+CA/3)T, C=45T/d. Complex 10 and126 plus real 210/45 examples from GUT literature. Their scalar and Yukawa RG not solved; gauge-only zeros are necessary candidate checks only, not full conformal fixed points. Fermion nonsinglet leading gauge exponent 30a (when no Yukawa), ignores scalar metric modes. No actual three-family unification or Lorentz restoration proof."
+  },
+  "metric": {
+    "gaugeBilinearDimension": 21,
+    "ricciRank": 10,
+    "axialIndependentRank": 1,
+    "weylKernel": 10,
+    "tracelessMetricRank": 9,
+    "lorentzViolatingChannels": 19,
+    "estimates": [
+      {
+        "decades": 10,
+        "requiredSpin2Dimension": 5.5
+      },
+      {
+        "decades": 16,
+        "requiredSpin2Dimension": 4.9375
+      },
+      {
+        "decades": 30,
+        "requiredSpin2Dimension": 4.5
+      },
+      {
+        "decades": 60,
+        "requiredSpin2Dimension": 4.25
+      },
+      {
+        "decades": 100,
+        "requiredSpin2Dimension": 4.15
+      },
+      {
+        "decades": 325,
+        "requiredSpin2Dimension": 4.046153846153846
+      }
+    ],
+    "proof": "Symmetric gauge kinetic bilinear on Λ² R4 has21 components. Ricci contraction rank10 and independent epsilon contraction rank1; remaining Weyl-type kernel10. Kulkarni-Nomizu metric perturbations traceless rank9. Euclidean algebraic calculation carries to complex/Lorentz signature. Remove scalar gauge normalization and pseudoscalar topological theta ->19 Lorentz-violating coefficients, nine relative metric and ten birefringent Weyl-type. In Lorentzian CFT, traceless spin2 (1,1) unitarity Δ>=4 with equality conserved, so unique stress implies strict irrelevance of all other such primaries, not quantitative rate. Weyl-type (2,0)+(0,2) unitarity only Δ>=3 (one chiral spin zero), so no automatic irrelevance. Required anomalous Δ−4>=15/D to suppress 15 decades over D energy decades at fixed point. These are necessary local conditions, not all Lorentz-violating operators or full fixed-point proof."
+  }
+}
