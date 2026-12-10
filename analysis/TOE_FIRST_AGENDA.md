@@ -103,3 +103,14 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - SU(3) has b = 0. SO(8) has b = 9 and confines at 10^3.1 GeV.
   - Condensation gives m₃/₂ ~ 10⁻²⁷ GeV, so SUSY breaking is not internal to the model.
   - It predicts a TeV-scale dark confining SO(8) (glueball DM candidate).
+
+## Pass 12815
+
+- **E8 roots cannot carry a generation at k_Y = 4/3.** All orthogonal A2×A1 in E8 are conjugate, with commutant SU(6), so Y = diag(y), k_Y = 2Σy².
+  - Over 637,800 assignments the minimum is k_Y = 23/21.
+  - The exact rational test finds 0 of 42,075 solution spaces with k_Y = 4/3. The control at 5/3 finds 700. The generation must use twisted states.
+- **Hidden sector resolved:** 18 SU(3) triplets and 9 SO(8) eights, with no bifundamentals.
+  - Hidden SU(3): b = 0 above M_h, then confines at Λ₃ = 4.7×10⁻¹⁵ M_h. Λ₃ = 2.3 meV (the dark-energy scale) needs M_h ≈ 0.5 TeV; M_h is free.
+  - Its θ-potential gives a CP hilltop at θ = π. This is a mechanism, not a prediction, and the CC problem is untouched.
+- **Proton safety:** D masses from ⟨N⟩ (trinification breaking, M_V = g⟨N⟩) stay within the gauge-boson rate for λ ≲ 1. The D channel contributes at the same order, so τ_p ~ 10³⁵ yr.
+- **SO(8) glueball DM:** m₀ ≈ 6.7 TeV and stable. Ω h² = 0.12 needs T_h/T ≈ 1×10⁻⁴ (asymmetric reheating).

@@ -40,3 +40,16 @@ def test_explicit_model_couplings_and_moduli_target():
 def test_hidden_sector_beta_functions():
     d = load("explore_pass12814_hidden.json")
     assert sorted(h["b"] for h in d["hidden_factors"]) == [0.0, 9.0]
+
+def test_hidden_reps_and_dark_energy_chain():
+    d = load("explore_pass12815_hidden_reps.json")
+    assert d["states_charged_under_both"] == 0 and d["only_SU3"] == 54 and d["only_SO8"] == 72
+    assert 4e-15 < d["suppression"] < 5.5e-15
+
+def test_e8_hypercharge_minimum():
+    d = load("explore_pass12815_e8_hypercharge.json")
+    assert abs(d["kY_min"] - 23 / 21) < 1e-6 and d["contains_5_3"]
+
+def test_e8_roots_exclude_rational_kY_four_thirds():
+    assert load("explore_pass12815_e8_exact.json")["rational_kY_4_3_solutions"] == 0
+    assert load("explore_pass12815_e8_exact_control.json")["rational_kY_4_3_solutions"] > 0
