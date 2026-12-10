@@ -1,0 +1,454 @@
+{
+  "verify": {
+    "fcc": [
+      {
+        "k": 2,
+        "vertices": 32,
+        "edges": 192,
+        "gap": 7.999999999999999,
+        "scaledGap": 31.999999999999996,
+        "lowModesBelow100": 32,
+        "recordCrossing": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            32
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 3,
+        "vertices": 108,
+        "edges": 648,
+        "gap": 4,
+        "scaledGap": 36,
+        "lowModesBelow100": 27,
+        "recordCrossing": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            36
+          ],
+          [
+            3,
+            108
+          ],
+          [
+            5,
+            36
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 4,
+        "vertices": 256,
+        "edges": 1536,
+        "gap": 2.3431457505076203,
+        "scaledGap": 37.490332008121925,
+        "lowModesBelow100": 27,
+        "recordCrossing": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            64
+          ],
+          [
+            4,
+            256
+          ],
+          [
+            7,
+            64
+          ],
+          [
+            8,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 8,
+        "vertices": 2048,
+        "edges": 12288,
+        "gap": 0.6089637399097061,
+        "scaledGap": 38.97367935422119,
+        "lowModesBelow100": 19,
+        "recordCrossing": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            256
+          ],
+          [
+            8,
+            2048
+          ],
+          [
+            15,
+            256
+          ],
+          [
+            16,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 16,
+        "vertices": 16384,
+        "edges": 98304,
+        "gap": 0.15371775677415656,
+        "scaledGap": 39.35174573418408,
+        "lowModesBelow100": 19,
+        "recordCrossing": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1024
+          ],
+          [
+            16,
+            16384
+          ],
+          [
+            31,
+            1024
+          ],
+          [
+            32,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 32,
+        "vertices": 131072,
+        "edges": 786432,
+        "gap": 0.03852218662242457,
+        "scaledGap": 39.44671910136276,
+        "lowModesBelow100": 19,
+        "recordCrossing": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            4096
+          ],
+          [
+            32,
+            131072
+          ],
+          [
+            63,
+            4096
+          ],
+          [
+            64,
+            0
+          ]
+        ]
+      }
+    ],
+    "closedWalks": [
+      "1",
+      "0",
+      "12",
+      "48",
+      "540",
+      "4320",
+      "42240",
+      "403200",
+      "4038300",
+      "40958400",
+      "423550512"
+    ],
+    "chargedS3": {
+      "dimension": 3,
+      "gram": [
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          2,
+          4
+        ]
+      ],
+      "gramEigenvalues": [
+        8,
+        2,
+        2
+      ],
+      "invarianceChecks": 288,
+      "rankOneCommutatorFrobeniusSquared": 0.375,
+      "generatedAlgebraDimension": 9
+    },
+    "gauge": {
+      "states": 8,
+      "physicalDimension": 2,
+      "physicalGram": [
+        [
+          160,
+          48
+        ],
+        [
+          48,
+          40
+        ]
+      ]
+    }
+  },
+  "faults": {
+    "checks": 69,
+    "weights": {
+      "4": 3,
+      "6": 4,
+      "8": 5,
+      "10": 4,
+      "12": 7,
+      "14": 5,
+      "16": 7,
+      "17": 1,
+      "18": 4,
+      "20": 2,
+      "22": 4,
+      "24": 3,
+      "26": 5,
+      "28": 4,
+      "30": 3,
+      "32": 2,
+      "34": 4,
+      "36": 2,
+      "40": 1
+    },
+    "distinctWeights": [
+      {
+        "w": 4,
+        "tested": 223,
+        "accepted": 120,
+        "rejected": 103,
+        "max": 1
+      },
+      {
+        "w": 6,
+        "tested": 359,
+        "accepted": 182,
+        "rejected": 177,
+        "max": 1
+      },
+      {
+        "w": 8,
+        "tested": 495,
+        "accepted": 244,
+        "rejected": 251,
+        "max": 1
+      },
+      {
+        "w": 10,
+        "tested": 631,
+        "accepted": 306,
+        "rejected": 325,
+        "max": 1
+      },
+      {
+        "w": 12,
+        "tested": 767,
+        "accepted": 368,
+        "rejected": 399,
+        "max": 1
+      },
+      {
+        "w": 14,
+        "tested": 903,
+        "accepted": 430,
+        "rejected": 473,
+        "max": 1
+      },
+      {
+        "w": 16,
+        "tested": 1039,
+        "accepted": 492,
+        "rejected": 547,
+        "max": 1
+      },
+      {
+        "w": 17,
+        "tested": 1107,
+        "accepted": 523,
+        "rejected": 584,
+        "max": 1
+      },
+      {
+        "w": 18,
+        "tested": 1175,
+        "accepted": 554,
+        "rejected": 621,
+        "max": 1
+      },
+      {
+        "w": 20,
+        "tested": 1311,
+        "accepted": 616,
+        "rejected": 695,
+        "max": 1
+      },
+      {
+        "w": 22,
+        "tested": 1447,
+        "accepted": 678,
+        "rejected": 769,
+        "max": 1
+      },
+      {
+        "w": 24,
+        "tested": 1583,
+        "accepted": 740,
+        "rejected": 843,
+        "max": 1
+      },
+      {
+        "w": 26,
+        "tested": 1719,
+        "accepted": 802,
+        "rejected": 917,
+        "max": 1
+      },
+      {
+        "w": 28,
+        "tested": 1855,
+        "accepted": 864,
+        "rejected": 991,
+        "max": 1
+      },
+      {
+        "w": 30,
+        "tested": 1991,
+        "accepted": 926,
+        "rejected": 1065,
+        "max": 1
+      },
+      {
+        "w": 32,
+        "tested": 2127,
+        "accepted": 988,
+        "rejected": 1139,
+        "max": 1
+      },
+      {
+        "w": 34,
+        "tested": 2263,
+        "accepted": 1050,
+        "rejected": 1213,
+        "max": 1
+      },
+      {
+        "w": 36,
+        "tested": 2399,
+        "accepted": 1112,
+        "rejected": 1287,
+        "max": 1
+      },
+      {
+        "w": 40,
+        "tested": 2671,
+        "accepted": 1236,
+        "rejected": 1435,
+        "max": 1
+      }
+    ],
+    "totalFaultLocationsPauliCases": 85990,
+    "threeRoundFaultCases": 257970,
+    "logicalResourceZFault": [
+      {
+        "j": 0,
+        "branches": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "j": 1,
+        "branches": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "j": 2,
+        "branches": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "chirality": {
+      "halfSpinDimensions": [
+        16,
+        16
+      ],
+      "volumeEigenvalues": [
+        "i",
+        "-i"
+      ],
+      "ordinaryPermutationObstruction": true
+    }
+  }
+}
