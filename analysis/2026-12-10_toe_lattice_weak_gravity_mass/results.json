@@ -1,0 +1,454 @@
+{
+  "golay": {
+    "original": [
+      5,
+      4,
+      4,
+      6,
+      4,
+      6,
+      4,
+      5,
+      5,
+      6,
+      5,
+      4
+    ],
+    "totalWeight": 58,
+    "css": {
+      "rows": [
+        {
+          "m": 2,
+          "x": 1440,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 4,
+          "x": 2692,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 10,
+          "x": 616,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 16,
+          "x": 1601,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 34,
+          "x": 2594,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 64,
+          "x": 0,
+          "z": 89,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 384,
+          "x": 0,
+          "z": 404,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 576,
+          "x": 0,
+          "z": 582,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 1152,
+          "x": 0,
+          "z": 1157,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 2048,
+          "x": 0,
+          "z": 2070,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 1,
+          "x": 2896,
+          "z": 0,
+          "w": 5,
+          "css": true
+        },
+        {
+          "m": 128,
+          "x": 0,
+          "z": 174,
+          "w": 5,
+          "css": true
+        }
+      ],
+      "totalWeight": 50,
+      "ancillas": 40,
+      "carriers": 156
+    },
+    "general": {
+      "rows": [
+        {
+          "m": 2,
+          "x": 1440,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 4,
+          "x": 2692,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 10,
+          "x": 616,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 16,
+          "x": 1601,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 34,
+          "x": 2594,
+          "z": 0,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 64,
+          "x": 0,
+          "z": 89,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 384,
+          "x": 0,
+          "z": 404,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 576,
+          "x": 0,
+          "z": 582,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 1152,
+          "x": 0,
+          "z": 1157,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 2048,
+          "x": 0,
+          "z": 2070,
+          "w": 4,
+          "css": true
+        },
+        {
+          "m": 1,
+          "x": 2896,
+          "z": 0,
+          "w": 5,
+          "css": true
+        },
+        {
+          "m": 128,
+          "x": 0,
+          "z": 174,
+          "w": 5,
+          "css": true
+        }
+      ],
+      "totalWeight": 50,
+      "ancillas": 40,
+      "carriers": 156
+    },
+    "hist": {
+      "4": 20,
+      "5": 40,
+      "6": 132,
+      "7": 424,
+      "8": 845,
+      "9": 1080,
+      "10": 900,
+      "11": 504,
+      "12": 150
+    }
+  },
+  "graph": {
+    "productComparators": [
+      {
+        "extendedAxes": 0,
+        "trace": 2.3803007918319206,
+        "squaresPerVertex": 15,
+        "vertices": 64
+      },
+      {
+        "extendedAxes": 1,
+        "trace": 2.3846364838360543,
+        "squaresPerVertex": 14,
+        "vertices": 512
+      },
+      {
+        "extendedAxes": 2,
+        "trace": 2.38647585058414,
+        "squaresPerVertex": 13,
+        "vertices": 4096
+      },
+      {
+        "extendedAxes": 3,
+        "trace": 2.3876006434662953,
+        "squaresPerVertex": 12,
+        "vertices": 32768
+      }
+    ],
+    "squareRewardUpper": [
+      {
+        "competitor": 0,
+        "maxSquareRewardPerSquare": 0.33092660742498836
+      },
+      {
+        "competitor": 1,
+        "maxSquareRewardPerSquare": 0.20156285485638747
+      },
+      {
+        "competitor": 2,
+        "maxSquareRewardPerSquare": 0.15297183197313302
+      }
+    ],
+    "localCirculants": [
+      {
+        "r": 1,
+        "B": 5,
+        "N": 126,
+        "ballSize": 7,
+        "edges": 6,
+        "diameterUpper": 15,
+        "groupRank": 1
+      },
+      {
+        "r": 2,
+        "B": 7,
+        "N": 344,
+        "ballSize": 25,
+        "edges": 36,
+        "diameterUpper": 21,
+        "groupRank": 1
+      },
+      {
+        "r": 3,
+        "B": 9,
+        "N": 730,
+        "ballSize": 63,
+        "edges": 114,
+        "diameterUpper": 27,
+        "groupRank": 1
+      },
+      {
+        "r": 4,
+        "B": 11,
+        "N": 1332,
+        "ballSize": 129,
+        "edges": 264,
+        "diameterUpper": 33,
+        "groupRank": 1
+      },
+      {
+        "r": 5,
+        "B": 13,
+        "N": 2198,
+        "ballSize": 231,
+        "edges": 510,
+        "diameterUpper": 39,
+        "groupRank": 1
+      }
+    ]
+  },
+  "gravity": {
+    "integerMomenta": 342,
+    "checks": 21546
+  },
+  "uv": {
+    "twoLoopGaugeOnly": [
+      {
+        "N": 6,
+        "bE": 26,
+        "bF": 3,
+        "bEE": 84,
+        "bFF": -336.5,
+        "bEF": 105,
+        "bFE": 234,
+        "gaugeOnlyFixedPoint": [
+          -0.15962601256718903,
+          0.11991823756529639
+        ],
+        "physical": false,
+        "withThreeVectorlikePairsAnd27Higgs": 13
+      },
+      {
+        "N": 7,
+        "bE": 22,
+        "bF": 6.5,
+        "bEE": -260,
+        "bFF": -324.14285714285717,
+        "bEF": 144,
+        "bFE": 234,
+        "gaugeOnlyFixedPoint": [
+          0.1224792977620118,
+          -0.06836539873696576
+        ],
+        "physical": false,
+        "withThreeVectorlikePairsAnd27Higgs": 9
+      },
+      {
+        "N": 8,
+        "bE": 18,
+        "bF": 10,
+        "bEE": -604,
+        "bFF": -291.62500000000006,
+        "bEF": 189,
+        "bFE": 234,
+        "gaugeOnlyFixedPoint": [
+          0.02546516520045029,
+          0.013857355655703838
+        ],
+        "physical": true,
+        "withThreeVectorlikePairsAnd27Higgs": 5
+      },
+      {
+        "N": 9,
+        "bE": 14,
+        "bF": 13.5,
+        "bEE": -948,
+        "bFF": -239,
+        "bEF": 240,
+        "bFE": 234,
+        "gaugeOnlyFixedPoint": [
+          0.000622021923338732,
+          0.05587634673614534
+        ],
+        "physical": true,
+        "withThreeVectorlikePairsAnd27Higgs": 1
+      },
+      {
+        "N": 10,
+        "bE": 10,
+        "bF": 17,
+        "bEE": -1292,
+        "bFF": -166.2999999999998,
+        "bEF": 297,
+        "bFE": 234,
+        "gaugeOnlyFixedPoint": [
+          -0.02329363463253024,
+          0.1350012658088521
+        ],
+        "physical": false,
+        "withThreeVectorlikePairsAnd27Higgs": -3
+      },
+      {
+        "N": 11,
+        "bE": 6,
+        "bF": 20.5,
+        "bEE": -1636,
+        "bFF": -73.54545454545433,
+        "bEF": 360,
+        "bFE": 234,
+        "gaugeOnlyFixedPoint": [
+          -0.19231311919855867,
+          0.8906229528023388
+        ],
+        "physical": false,
+        "withThreeVectorlikePairsAnd27Higgs": -7
+      },
+      {
+        "N": 12,
+        "bE": 2,
+        "bF": 24,
+        "bEE": -1980,
+        "bFF": 39.25,
+        "bEF": 429,
+        "bFE": 234,
+        "gaugeOnlyFixedPoint": [
+          0.05825065552692012,
+          -0.2641871746930113
+        ],
+        "physical": false,
+        "withThreeVectorlikePairsAnd27Higgs": -11
+      }
+    ],
+    "mixing": [
+      {
+        "mixingOverM": 0.1,
+        "lightCubicYukawaFactor": 0.009900990099009905,
+        "lightSterileYukawaFactor": 0.09950371902099893,
+        "heavyMassOverM": 1.004987562112089
+      },
+      {
+        "mixingOverM": 0.25,
+        "lightCubicYukawaFactor": 0.058823529411764705,
+        "lightSterileYukawaFactor": 0.24253562503633297,
+        "heavyMassOverM": 1.0307764064044151
+      },
+      {
+        "mixingOverM": 0.5,
+        "lightCubicYukawaFactor": 0.19999999999999998,
+        "lightSterileYukawaFactor": 0.4472135954999579,
+        "heavyMassOverM": 1.118033988749895
+      },
+      {
+        "mixingOverM": 1,
+        "lightCubicYukawaFactor": 0.4999999999999999,
+        "lightSterileYukawaFactor": 0.7071067811865475,
+        "heavyMassOverM": 1.4142135623730951
+      },
+      {
+        "mixingOverM": 2,
+        "lightCubicYukawaFactor": 0.7999999999999999,
+        "lightSterileYukawaFactor": 0.8944271909999159,
+        "heavyMassOverM": 2.23606797749979
+      },
+      {
+        "mixingOverM": 4,
+        "lightCubicYukawaFactor": 0.9411764705882353,
+        "lightSterileYukawaFactor": 0.9701425001453319,
+        "heavyMassOverM": 4.123105625617661
+      }
+    ],
+    "extendedSU6bE": 13,
+    "extendedSU6bF": 3
+  }
+}
