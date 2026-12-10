@@ -337,3 +337,14 @@ def test_pass12840_seesaw_ergodicity_wilson():
     w = d["wilson_line_residual"]
     assert w["residual_order"] == 9 and w["independent_couplings_Delta54"] == 2 and w["independent_couplings_with_WL"] == 9
     assert 0.3 < w["fixed_point_higgs_pattern"]["0.01"]["median_m1_m2"] < 1
+
+def test_pass12841_twoflavon_instantons_tilings():
+    d = load("explore_pass12841_twoflavon_instanton_connectivity.json")
+    assert d["two_flavon_seesaw"]["0.071"]["chi2"] < 0.1 and d["two_flavon_seesaw"]["0.071"]["sum_m_eV"] <= 0.0711
+    t = d["two_torus_instantons"]
+    assert len(t["patterns"]) == 27 and len(t["three_level_patterns"]) == 10
+    c = d["octagon_connectivity"]; assert c["connected"] == c["total"] == 12
+    j = load("explore_pass12841b_joint_areas.json")
+    assert j["rms_log10_err"] < 0.2 and j["look_elsewhere"]["p_value"] > 0.05
+    a = load("explore_pass12841c_apartment_tilings.json")
+    assert a["total_tilings"] == 150984 and a["total_tilings"] * 10 == 1620 * a["tilings_containing_fixed_apartment"]
