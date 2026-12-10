@@ -1,0 +1,72 @@
+{
+  "ambient_dimension": 24,
+  "ambient_signature_negative_positive": [
+    1,
+    23
+  ],
+  "tangent_rank": 4,
+  "second_fundamental_rank": 10,
+  "combined_rank": 14,
+  "normal_dimension": 20,
+  "metric_invisible_normal_dimension": 10,
+  "residual_metric": "Matrix([[-5/4, -1/16, -1/16, -1/16], [-1/16, 3/4, -1/16, -1/16], [-1/16, -1/16, 3/4, -1/16], [-1/16, -1/16, -1/16, 3/4]])",
+  "LDL_pivots": [
+    "-5/4",
+    "241/320",
+    "1443/1928",
+    "2639/3552"
+  ],
+  "metric_response_determinant": "1/1024",
+  "gauss_component_checks": 256,
+  "inverse_basis_checks": 10,
+  "einstein_symbol": {
+    "timelike": {
+      "einstein_rank": 6,
+      "gauge_rank": 4,
+      "physical_symbol_kernel": 0
+    },
+    "spacelike": {
+      "einstein_rank": 6,
+      "gauge_rank": 4,
+      "physical_symbol_kernel": 0
+    },
+    "null": {
+      "einstein_rank": 4,
+      "gauge_rank": 4,
+      "physical_symbol_kernel": 2
+    }
+  },
+  "TT_radial_plus": [
+    "0",
+    "2",
+    "-2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "TT_radial_cross": [
+    "0",
+    "-2",
+    "-2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "2",
+    "0",
+    "0"
+  ],
+  "lorentz_invariant_symmetric_form_dimension": 1,
+  "mean_curvature_squared": "1",
+  "frequency_scaled_mean_curvature_squared": {
+    "1": "1",
+    "2": "4",
+    "4": "16",
+    "1/2": "1/4"
+  },
+  "scope": "supplied flat Lorentzian carrier and induced Einstein-Hilbert action; no microscopic selection or quantum gravity"
+}
