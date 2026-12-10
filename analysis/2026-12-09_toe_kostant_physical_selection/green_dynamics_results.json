@@ -1,0 +1,98 @@
+{
+  "singleFermionGap": 8.395103273758323,
+  "groundEnergy": -67.18865752818759,
+  "oddGroundEnergy": -58.79355425442927,
+  "particleAdditionWeight": 0.5,
+  "samples": [
+    {
+      "omega": 0,
+      "imagG": 0,
+      "minusGOverIomega": 0.014186522988185771
+    },
+    {
+      "omega": 0.001,
+      "imagG": -0.000014186522786898147,
+      "minusGOverIomega": 0.014186522786898147
+    },
+    {
+      "omega": 0.01,
+      "imagG": -0.00014186502859464453,
+      "minusGOverIomega": 0.014186502859464451
+    },
+    {
+      "omega": 0.1,
+      "imagG": -0.0014184510398764052,
+      "minusGOverIomega": 0.01418451039876405
+    },
+    {
+      "omega": 1,
+      "imagG": -0.013988051570793759,
+      "minusGOverIomega": 0.013988051570793759
+    },
+    {
+      "omega": 5,
+      "imagG": -0.05235983424718321,
+      "minusGOverIomega": 0.010471966849436642
+    },
+    {
+      "omega": 10,
+      "imagG": -0.058650146983838566,
+      "minusGOverIomega": 0.005865014698383857
+    },
+    {
+      "omega": 100,
+      "imagG": -0.009929898864425756,
+      "minusGOverIomega": 0.00009929898864425756
+    },
+    {
+      "omega": 1000,
+      "imagG": -0.0009999293995843223,
+      "minusGOverIomega": 9.999293995843223e-7
+    }
+  ],
+  "boson": [
+    {
+      "t": 0,
+      "p0": 1,
+      "mean": 0,
+      "normalization": 1,
+      "meanNumerical": 0
+    },
+    {
+      "t": 0.25,
+      "p0": 0.8836279159764776,
+      "mean": 0.12762596520638078,
+      "normalization": 1,
+      "meanNumerical": 0.12762596520638075
+    },
+    {
+      "t": 0.5,
+      "p0": 0.6185000366872466,
+      "mean": 0.5430806348152438,
+      "normalization": 0.9999999999999998,
+      "meanNumerical": 0.5430806348152433
+    },
+    {
+      "t": 1,
+      "p0": 0.17637844761413474,
+      "mean": 2.762195691083631,
+      "normalization": 1,
+      "meanNumerical": 2.762195691083631
+    },
+    {
+      "t": 2,
+      "p0": 0.004991539052432516,
+      "mean": 26.30823283601649,
+      "normalization": 0.9999999999999986,
+      "meanNumerical": 26.30823283601647
+    },
+    {
+      "t": 3,
+      "p0": 0.00009733868934984752,
+      "mean": 200.71563612245592,
+      "normalization": 0.999999999999996,
+      "meanNumerical": 200.71563612245532
+    }
+  ],
+  "proof": "Local single-fermion Lehmann representation: addition state u in exact closed odd ladder, removal state reflected d, with identical positive excitation spectrum D=|Eg|I−J_16. G(iω)=u^T(iω−D)^−1u+u^T(iω+D)^−1u=−2iω u^T(D²+ω²)^−1u. Hence exact zero at ω=0 despite gapped poles, low-frequency slope computed numerically. This is local Green function, not lattice momentum topology or interacting mirror regulator. For dressed single baryon H=K++K−, SU(1,1) kappa=1 disentangling gives vacuum probability P_n=(n+1)sech^4(t)tanh^(2n)(t), mean2sinh²(t); exact normalization and finite occupation at all finite t. Numerically check six times. Time dimensionless."
+}
