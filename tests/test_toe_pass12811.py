@@ -348,3 +348,14 @@ def test_pass12841_twoflavon_instantons_tilings():
     assert j["rms_log10_err"] < 0.2 and j["look_elsewhere"]["p_value"] > 0.05
     a = load("explore_pass12841c_apartment_tilings.json")
     assert a["total_tilings"] == 150984 and a["total_tilings"] * 10 == 1620 * a["tilings_containing_fixed_apartment"]
+
+def test_pass12842_tiling_orbits_and_hard_flips():
+    d = load("explore_pass12842_tiling_orbits_hard_flips.json")
+    o = d["tiling_orbits"]; assert d["group_order_on_points"] == 25920
+    assert o["n_orbits"] == 14 and o["total"] == 150984
+    top = max(o["orbits"], key=lambda r: r["stabiliser_order"])
+    assert top["stabiliser_order"] == 80 and top["apartment_orbit_sizes"] == [10] and top["element_orders"] == {"1": 1, "2": 15, "5": 64}
+    assert all(r["size"] * r["stabiliser_order"] == 25920 for r in o["orbits"])
+    h = d["hard_flip_pairs"]; assert h["connected"] == h["total"] == 16
+    m = load("explore_pass12842b_similitude_merge.json")
+    assert m["n_orbits_PGSp"] == 8 and sum(m["orbit_sizes_PGSp"]) == 150984 and m["orbit_sizes_PGSp"][0] == 648
