@@ -1,0 +1,31 @@
+{
+  "cube": {
+    "total": 19355,
+    "connected": 19320,
+    "triangleFree": 3360,
+    "hist": {
+      "4": 2520,
+      "6": 840
+    },
+    "max": 6,
+    "maximizers": 840,
+    "cubeDistanceDistribution": true,
+    "proof": "Permutation-invariant graph energy with hard degree3, connectedness, no triangles, maximize squares. Exact enumeration of all labeled cubic graphs on eight vertices. Cube itself has six squares and 8!/48=840 labeled copies; since all840 maximizers have six squares, they are precisely cube copies. Degree3 imposed, not spatial dimension derived."
+  },
+  "topology": {
+    "min": -9,
+    "groundCount": 10,
+    "gap": 8,
+    "oneFlipLocalMinima": 115,
+    "greedyTrace": [
+      455,
+      343,
+      229,
+      113,
+      76,
+      38
+    ],
+    "greedyFinal": 38,
+    "proof": "All 2^15 graphs; permutation invariant E=20 sum(deg-3)^2+20(components-1)+triangles-squares. Single-edge flips create/delete edges. Greedy local minima may block global selection. Finite model, degree target and loop weights chosen."
+  }
+}
