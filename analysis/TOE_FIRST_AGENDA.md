@@ -348,3 +348,14 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Improved stencil** (`explore_pass12833_improved_stencil_cone.py`): leapfrog time with improved space gives c_g² = 0.30. Improved in both directions gives 1, but **its transfer matrix has extra eigenvalues ≈ −0.27 ± 0.02i** (`explore_pass12833_reflection_positivity.py`): not positive, with ghost-like states.
   - The nearest-neighbour symmetric action (single positive eigenvalue) remains the consistent microscopic choice.
 - Parallel 64b716b2f: skew (shear, FCC, BCC) locally cubic tori beat the rectangular cube in fermion Casimir energy. Paper corrected: Casimir selects extension in all directions; the preferred global identification is skew/FCC-like (Epstein ζ, Sarnak–Strömbergsson local optimality), not rectangular. Also: exact cat spectator algebra (multiplicity divisible by 4096); global-width spectral crowding theorem for two-site Golay encodings.
+
+## Pass 12834
+
+- **Vacuum stabiliser = Δ(27) ⋊ SL(2,3)** (`explore_pass12834_vacuum_stabiliser_flavour.py`):
+  - Unipotent radical Q: order 27, non-abelian, exponent 3, centre 3, 11 classes, i.e. 3^{1+2} = Δ(27).
+  - Levi on p⊥/p: order 24, det 1, element orders 1, 2, 3⁸, 4⁶, 6⁸, i.e. SL(2,3) (image on lines = A4).
+  - P/±1 = 3^{1+2} ⋊ SL(2,3), order 648: the structure of Σ(216×3).
+  - Q is regular on the 27 opposite points, so functions on family positions contain each Δ(27) triplet 3 times. The family cycle is the triplet shift matrix (resolves pass 12833's negative result).
+- **Global Casimir optimum is FCC** (`explore_pass12834_epstein_optimum.py`): exact Ewald Σ′|v|⁻⁴; all 40 random starts converge to FCC (15.9621, kissing number 12), vs BCC 15.9719 and SC 16.5323. (A naive truncated sum gave a spurious non-FCC optimum.) This is the lattice of the gravity normalisation.
+- **Tower closes G** (`explore_pass12834_tower_cutoff.py`): level degeneracies 1.89e7, 6.21e9, 8.41e11, 6.56e13 (right 256, 2304, 15360, 84224). With proper-time weights and ν = 1/3, the cutoff converges to Λ/M_s = 1.07, 0.94, 0.92, 0.91.
+  - **Λ ≈ 0.91 M_s ≈ 2.5×10¹⁷ GeV reproduces the observed G**, within 30% of the spin-40 link scale 1.9×10¹⁷ GeV. A consistency check at the tens-of-percent level.

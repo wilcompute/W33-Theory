@@ -258,3 +258,15 @@ def test_pass12833_families_tower_stencil_positivity():
     r = load("explore_pass12833_reflection_positivity.json")["transfer_eigenvalues"]["0.01"]
     assert len(r["nearest_neighbour"]) == 1 and r["nearest_neighbour"][0]["root"][0] > 0
     assert any(p["root"][0] < 0 and abs(p["root"][1]) > 0 for p in r["improved"])
+
+def test_pass12834_flavour_fcc_tower():
+    v = load("explore_pass12834_vacuum_stabiliser_flavour.json")
+    assert v["P_mod_pm1_order"] == 648 and v["Q_order"] == 27 and not v["Q_abelian"]
+    assert v["Q_centre_order"] == 3 and v["Q_conjugacy_classes"] == 11 and v["Q_regular_on_27_opposite"]
+    assert v["levi_on_pperp_mod_p"]["order"] == 24 and v["levi_on_pperp_mod_p"]["element_orders"] == {"1": 1, "3": 8, "6": 8, "4": 6, "2": 1}
+    e = load("explore_pass12834_epstein_optimum.json")
+    assert e["optimum_is_FCC"] and e["Z_FCC"] < e["Z_BCC"] < e["Z_SC"]
+    t = load("explore_pass12834_tower_cutoff.json")
+    assert t["level_degeneracies_10D"]["1"] == 18883584 and t["right_moving_degeneracies"] == [16, 256, 2304, 15360, 84224]
+    c = t["Lambda_over_Ms_vs_levels_nu_1_3"]
+    assert 0.88 < c["4"] < 0.95 and abs(c["4"] - c["3"]) < 0.01
