@@ -1,0 +1,88 @@
+{
+  "shapes": [
+    {
+      "kind": "SC",
+      "estimate": 16.532322752428083,
+      "lower": 16.526749127926102,
+      "upper": 16.53789637693015
+    },
+    {
+      "kind": "shear",
+      "estimate": 16.349227252763296,
+      "lower": 16.343974012168214,
+      "upper": 16.35448049335845
+    },
+    {
+      "kind": "FCC",
+      "estimate": 15.962137939576456,
+      "lower": 15.95756759687297,
+      "upper": 15.966708282280022
+    },
+    {
+      "kind": "BCC",
+      "estimate": 15.971886703826726,
+      "lower": 15.967316361123242,
+      "upper": 15.976457046530292
+    }
+  ],
+  "lattice": [
+    {
+      "L": 8,
+      "energyDensityDifference": -0.00023101490613173636,
+      "scaled": -0.9462370555155921
+    },
+    {
+      "L": 12,
+      "energyDensityDifference": -0.000036614796134264625,
+      "scaled": -0.7592444126401112
+    },
+    {
+      "L": 16,
+      "energyDensityDifference": -0.000010696356893034474,
+      "scaled": -0.7009964453419073
+    },
+    {
+      "L": 24,
+      "energyDensityDifference": -0.0000019933618354129358,
+      "scaled": -0.6613496163059621
+    },
+    {
+      "L": 32,
+      "energyDensityDifference": -6.178301983361e-7,
+      "scaled": -0.6478419180504744
+    },
+    {
+      "L": 48,
+      "energyDensityDifference": -1.2024454609404111e-7,
+      "scaled": -0.6383080723983453
+    },
+    {
+      "L": 64,
+      "energyDensityDifference": -3.784856443176093e-8,
+      "scaled": -0.6349935407615703
+    }
+  ],
+  "continuumScaled": -0.6307493933511321,
+  "crowd": [
+    {
+      "infidelity": 0.01,
+      "upperGapOverWidth": 0.010002442002442003,
+      "upper2048thEnergyOverWidth": 0.019990239141044412
+    },
+    {
+      "infidelity": 0.001,
+      "upperGapOverWidth": 0.0010002442002442003,
+      "upper2048thEnergyOverWidth": 0.0019990239141044414
+    },
+    {
+      "infidelity": 0.0001,
+      "upperGapOverWidth": 0.00010002442002442003,
+      "upper2048thEnergyOverWidth": 0.00019990239141044413
+    },
+    {
+      "infidelity": 0.000001,
+      "upperGapOverWidth": 0.0000010002442002442002,
+      "upper2048thEnergyOverWidth": 0.0000019990239141044413
+    }
+  ]
+}
