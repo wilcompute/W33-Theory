@@ -1,0 +1,302 @@
+{
+  "exchange": {
+    "weights": 140673,
+    "dominant": 234,
+    "ground": -136,
+    "first": -127,
+    "other_irrep_lower": -121.5,
+    "top_bounds": [
+      {
+        "x": [
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "c": 1,
+        "b": 544,
+        "d": 0,
+        "E": -136
+      },
+      {
+        "x": [
+          15,
+          1,
+          1,
+          1,
+          1
+        ],
+        "c": 2,
+        "b": 531,
+        "d": 45,
+        "E": -121.5
+      },
+      {
+        "x": [
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        "c": 32,
+        "b": 448,
+        "d": 0,
+        "E": -112
+      },
+      {
+        "x": [
+          14,
+          2,
+          0,
+          0,
+          0
+        ],
+        "c": 16,
+        "b": 480,
+        "d": 36,
+        "E": -111
+      },
+      {
+        "x": [
+          14,
+          2,
+          2,
+          0,
+          0
+        ],
+        "c": 8,
+        "b": 504,
+        "d": 64,
+        "E": -110
+      }
+    ],
+    "vector_matrix_element_squared": 13.6,
+    "bond_ground_second_order": -102.75555555555556,
+    "first_order_band_min_slope": -81.6,
+    "linear_band_zero_estimate": 0.11029411764705883
+  },
+  "golay": {
+    "sixsets": {
+      "total": 134596,
+      "contained": 21252,
+      "not_contained": 113344
+    },
+    "codes": [
+      {
+        "mask": 1,
+        "t": 1,
+        "n": 23,
+        "k": 1,
+        "d": 7,
+        "minimum_representatives": 253,
+        "minimum_logical_labels": 1
+      },
+      {
+        "mask": 3,
+        "t": 2,
+        "n": 22,
+        "k": 2,
+        "d": 6,
+        "minimum_representatives": 77,
+        "minimum_logical_labels": 1
+      },
+      {
+        "mask": 7,
+        "t": 3,
+        "n": 21,
+        "k": 3,
+        "d": 5,
+        "minimum_representatives": 21,
+        "minimum_logical_labels": 1
+      },
+      {
+        "mask": 15,
+        "t": 4,
+        "n": 20,
+        "k": 4,
+        "d": 4,
+        "minimum_representatives": 5,
+        "minimum_logical_labels": 1
+      },
+      {
+        "mask": 31,
+        "t": 5,
+        "n": 19,
+        "k": 5,
+        "d": 3,
+        "minimum_representatives": 1,
+        "minimum_logical_labels": 1
+      },
+      {
+        "mask": 739,
+        "t": 6,
+        "n": 18,
+        "k": 6,
+        "d": 2,
+        "minimum_representatives": 1,
+        "minimum_logical_labels": 1
+      },
+      {
+        "mask": 63,
+        "t": 6,
+        "n": 18,
+        "k": 6,
+        "d": 3,
+        "minimum_representatives": 6,
+        "minimum_logical_labels": 6
+      }
+    ],
+    "tetrad": {
+      "erased": 15,
+      "complement_blocks": [
+        8544,
+        265344,
+        1212432,
+        10490368,
+        4800512
+      ],
+      "same_label": 15,
+      "octad_intersection_counts": [
+        130,
+        320,
+        240,
+        64,
+        5
+      ]
+    }
+  },
+  "curvature": {
+    "modes": 342,
+    "checks": 18468,
+    "curvature_only_H_exponent": 3,
+    "ADM_exponent": 1,
+    "physical_modes": 2,
+    "bracket_polynomial_degree": 3
+  },
+  "anomaly": {
+    "U1": {
+      "linear": 0,
+      "cubic": 0
+    },
+    "actualZ9": {
+      "n": 9,
+      "linear": 0,
+      "cubic": 0,
+      "linear_residue": 0,
+      "cubic_residue": 0
+    },
+    "actualZ9light": {
+      "n": 9,
+      "linear": 48,
+      "cubic": 48,
+      "linear_residue": 6,
+      "cubic_residue": 42
+    },
+    "pullbackZ9": {
+      "n": 9,
+      "linear": 144,
+      "cubic": 1296,
+      "linear_residue": 0,
+      "cubic_residue": 0
+    },
+    "residualZ4": {
+      "n": 4,
+      "linear": 48,
+      "cubic": 48,
+      "linear_residue": 0,
+      "cubic_residue": 0
+    },
+    "cyclic_extensions": [
+      {
+        "m": 1,
+        "pass": false
+      },
+      {
+        "m": 2,
+        "pass": false
+      },
+      {
+        "m": 3,
+        "pass": true
+      },
+      {
+        "m": 4,
+        "pass": false
+      },
+      {
+        "m": 5,
+        "pass": false
+      },
+      {
+        "m": 6,
+        "pass": true
+      },
+      {
+        "m": 7,
+        "pass": false
+      },
+      {
+        "m": 8,
+        "pass": false
+      },
+      {
+        "m": 9,
+        "pass": true
+      },
+      {
+        "m": 10,
+        "pass": false
+      },
+      {
+        "m": 11,
+        "pass": false
+      },
+      {
+        "m": 12,
+        "pass": true
+      },
+      {
+        "m": 13,
+        "pass": false
+      },
+      {
+        "m": 14,
+        "pass": false
+      },
+      {
+        "m": 15,
+        "pass": true
+      },
+      {
+        "m": 16,
+        "pass": false
+      },
+      {
+        "m": 17,
+        "pass": false
+      },
+      {
+        "m": 18,
+        "pass": true
+      }
+    ],
+    "mass": {
+      "ten_charge": -2,
+      "scalar_charge": 4,
+      "singlet_charge": 4,
+      "singlet_operator_conjugate_scalar_count": 2,
+      "unbroken_U1_subgroup_order": 4,
+      "center_broken": true
+    }
+  },
+  "metric_quotient": {
+    "phase_channels": 10,
+    "exact_finite_jet_tests": 20,
+    "distinct_phase_jets": 5,
+    "component_checks": 200,
+    "amplitude_squared_positive": true,
+    "radial_derivative_omitted": true
+  }
+}
