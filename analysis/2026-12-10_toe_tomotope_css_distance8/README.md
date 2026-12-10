@@ -1,0 +1,2 @@
+# Exact tomotope topological CSS distance
+Prior 749070f7 found explicit nontrivial eight-triangle Z cycle [2,5,36,39,170,172,196,199], using triangle ordering from verifier. Here same exhaustive inclusion-minimal-cycle search capped at six triangles. If completes without witness, dZ=8 since all binary triangle cycles have even weight; prior dX=9 hence [[384,4,8]] CSS. Verify search completion and results. This code is distinct from subsystem [[192,6,8]], coincidence of distance not equivalence.
