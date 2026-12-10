@@ -1,0 +1,66 @@
+{
+  "ground": 67.18865752818759,
+  "vector": 62.42078517349851,
+  "denominatorOffset": 129.6094427016861,
+  "oddEdges": [
+    20.493901531919196,
+    28.142494558940577,
+    32.4037034920393,
+    33.94112549695428,
+    32.863353450309965,
+    28.982753492378876,
+    21.494185260204677
+  ],
+  "up": [
+    0.05343616205515549,
+    0.15329028433451725,
+    0.2803361896276416,
+    0.37345117172572345,
+    0.3773063357073261,
+    0.2892740337430746,
+    0.16185217454511291,
+    0.057938281535930405
+  ],
+  "down": [
+    0.05793828153593042,
+    0.1618521745451129,
+    0.2892740337430746,
+    0.3773063357073261,
+    0.37345117172572345,
+    0.2803361896276417,
+    0.15329028433451722,
+    0.053436162055155494
+  ],
+  "C": [
+    0.22953215984437345,
+    0.6991142032052605,
+    1.350073854744178,
+    1.8923366625051123,
+    2.0071261295179252,
+    1.6136468959046084,
+    0.9466051060110008,
+    0.3555896929985109
+  ],
+  "B": [
+    0.35558969299851084,
+    0.9466051060110009,
+    1.6136468959046077,
+    2.007126129517926,
+    1.8923366625051115,
+    1.3500738547441784,
+    0.6991142032052605,
+    0.2295321598443735
+  ],
+  "creationChannel": {
+    "value": 0.5637985994962154,
+    "residual": 2.886579864025407e-15,
+    "minPivot": 102.82548126536685
+  },
+  "annihilationChannel": {
+    "value": 0.5637985994962157,
+    "residual": 1.9984014443252818e-15,
+    "minPivot": 102.55764068026093
+  },
+  "secondOrderHopping": 0.2818992997481078,
+  "proof": "Projected offdiagonal Schrieffer-Wolff element between |v,g> and |g,v> for two-site microscopic T=sum_i(a_x†a_y+b_x†b_y+h.c.). Local even/even g, odd/odd v imply one A and one B hop. The odd states reached from g by any one creator are exactly closed 16 ladder from Q†^k f†vac (commutes with Q†), and annihilator ladder reverse by particle-hole, since commutes with Q. g amplitudes per mode sqrt(1-k/8)g_k or sqrt((k+1)/8)g_(k+1) from Spin10 invariance. On scalar→vector transition, pair coefficient tensor has Frobenius norm a_k/sqrt8 or b_k/sqrt8: vector pair matrices norm sqrt8, contraction with P of strength a_k,b_k, covariance fixes pair tensor proportional to normalized vector seed. Relative phases fixed by positive Q ladder and Q†=1/2ΣP². Project v after first hop onto odd ladders reachable from g on other side; amplitudes C_k=a_k v_k/sqrt(1-k/8) and B_k=b_k v_k/sqrt((k+1)/8) times pair tensor normalized to squared sum1/8. Four intermediate channels (A± then B opposite and B± then A opposite); fermion grading signs multiply positively for each offdiagonal contraction (e.g. A†_x A_y vs B_y† B_x, opposite spatial hop signs cancel local pair reordering). Resolvent on two odd ladders D I−J⊗I−I⊗J, D=|Eg|+|Ev|; two creation and two annihilation channels each contribute 1/8 times swap bilinear. H_eff offdiag=−t²(C_channel+B_channel)/4. This is projected offdiagonal coefficient, not full second-order energy shift; isolated one-vector multiplet assumption uses prior exact gap, finite volume. Intermediate odd spectrum only relevant for cross overlap; diagonal self energy may involve other blocks. No relativistic cone or chiral topology."
+}
