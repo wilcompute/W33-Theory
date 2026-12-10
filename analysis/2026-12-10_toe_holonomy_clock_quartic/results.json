@@ -1,0 +1,656 @@
+{
+  "geometry": {
+    "signedK66": {
+      "examined": 376992,
+      "minimumGramSquare": 24,
+      "minimumSignedSquares": -33,
+      "rows": [
+        0,
+        6,
+        10,
+        28,
+        44,
+        50
+      ],
+      "allPositiveSignedSquares": 225
+    },
+    "twist": [
+      {
+        "W": 4,
+        "untwistedThinMinusCube": -586.5946776406034,
+        "twistedThinMinusCube": 586.5946776406034,
+        "oneTwistedShortAxis": 0
+      },
+      {
+        "W": 6,
+        "untwistedThinMinusCube": -2812.8735593883043,
+        "twistedThinMinusCube": 2812.8735593883043,
+        "oneTwistedShortAxis": 0
+      },
+      {
+        "W": 8,
+        "untwistedThinMinusCube": -16401.781388196177,
+        "twistedThinMinusCube": 16401.781388196177,
+        "oneTwistedShortAxis": 0
+      },
+      {
+        "W": 10,
+        "untwistedThinMinusCube": -106116.15072949177,
+        "twistedThinMinusCube": 106116.15072949177,
+        "oneTwistedShortAxis": 0
+      },
+      {
+        "W": 12,
+        "untwistedThinMinusCube": -732442.0176142718,
+        "twistedThinMinusCube": 732442.0176142718,
+        "oneTwistedShortAxis": 0
+      }
+    ]
+  },
+  "networks": [
+    {
+      "n": 3,
+      "boundary": 12,
+      "internal_rank": 6,
+      "dimension": 12,
+      "tests": 4096,
+      "fail": 72,
+      "maxDef": 4,
+      "example": {
+        "m": 819,
+        "leaf": [
+          2,
+          2,
+          2
+        ],
+        "entropy": 8,
+        "mincut": 6
+      },
+      "hist": {
+        "0": 4024,
+        "4": 72
+      },
+      "balanced": 216,
+      "balancedFail": 72
+    },
+    {
+      "n": 4,
+      "boundary": 16,
+      "internal_rank": 8,
+      "dimension": 16,
+      "tests": 65536,
+      "fail": 432,
+      "maxDef": 4,
+      "example": {
+        "m": 13109,
+        "leaf": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "entropy": 12,
+        "mincut": 8
+      },
+      "hist": {
+        "0": 65104,
+        "4": 432
+      },
+      "balanced": 1296,
+      "balancedFail": 432
+    },
+    {
+      "n": 5,
+      "boundary": 20,
+      "internal_rank": 10,
+      "dimension": 20,
+      "tests": 7776,
+      "fail": 2592,
+      "maxDef": 4,
+      "example": {
+        "m": 209721,
+        "leaf": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "entropy": 16,
+        "mincut": 10
+      },
+      "hist": {
+        "0": 5184,
+        "4": 2592
+      },
+      "balanced": 7776,
+      "balancedFail": 2592
+    }
+  ],
+  "transfer": [
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "mask": 3,
+      "f": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "exponent": 2
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "mask": 5,
+      "f": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "exponent": 0
+    },
+    {
+      "pair": [
+        2,
+        5
+      ],
+      "mask": 9,
+      "f": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "exponent": 1
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "mask": 6,
+      "f": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "exponent": 1
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "mask": 10,
+      "f": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "exponent": 0
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "mask": 12,
+      "f": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "exponent": 2
+    }
+  ],
+  "clocks": {
+    "stabilizers": [
+      [
+        2896,
+        0
+      ],
+      [
+        1440,
+        0
+      ],
+      [
+        2692,
+        0
+      ],
+      [
+        1992,
+        0
+      ],
+      [
+        1601,
+        0
+      ],
+      [
+        3970,
+        0
+      ],
+      [
+        0,
+        89
+      ],
+      [
+        0,
+        174
+      ],
+      [
+        0,
+        314
+      ],
+      [
+        0,
+        543
+      ],
+      [
+        0,
+        1067
+      ],
+      [
+        0,
+        2070
+      ]
+    ],
+    "edgeMasks": [
+      [
+        [
+          16,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          768,
+          0
+        ],
+        [
+          2048,
+          0
+        ]
+      ],
+      [
+        [
+          32,
+          0
+        ],
+        [
+          128,
+          0
+        ],
+        [
+          256,
+          0
+        ],
+        [
+          1024,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          0
+        ],
+        [
+          128,
+          0
+        ],
+        [
+          512,
+          0
+        ],
+        [
+          2048,
+          0
+        ]
+      ],
+      [
+        [
+          8,
+          0
+        ],
+        [
+          192,
+          0
+        ],
+        [
+          768,
+          0
+        ],
+        [
+          1024,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          512,
+          0
+        ],
+        [
+          1024,
+          0
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          128,
+          0
+        ],
+        [
+          768,
+          0
+        ],
+        [
+          3072,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          48
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          512
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          1024
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          2048
+        ]
+      ]
+    ],
+    "second": {
+      "0,0": 24
+    },
+    "fourth": {
+      "2896,0": 2,
+      "0,0": 522,
+      "1440,0": 2,
+      "2692,0": 2,
+      "1992,0": 2,
+      "1601,0": 2,
+      "3970,0": 2,
+      "0,89": 2,
+      "0,174": 2,
+      "0,314": 2,
+      "0,543": 2,
+      "0,1067": 2,
+      "0,2070": 2
+    },
+    "example": {
+      "g": 0.000001,
+      "Delta": 1,
+      "normBound": 0.000024,
+      "remainder": 1.9110756258150199e-28,
+      "leading": 1.9999999999999995e-24,
+      "gapLower": 3.9993297963945584e-24
+    }
+  },
+  "gravity": [
+    {
+      "prime": 3,
+      "modes": 26,
+      "isotropic": 8,
+      "checks": 936,
+      "physicalCanonicalPairs": 2
+    },
+    {
+      "prime": 5,
+      "modes": 124,
+      "isotropic": 24,
+      "checks": 4464,
+      "physicalCanonicalPairs": 2
+    },
+    {
+      "prime": 7,
+      "modes": 342,
+      "isotropic": 48,
+      "checks": 12312,
+      "physicalCanonicalPairs": 2
+    },
+    {
+      "prime": 11,
+      "modes": 1330,
+      "isotropic": 120,
+      "checks": 47880,
+      "physicalCanonicalPairs": 2
+    }
+  ],
+  "scalar": [
+    {
+      "v": 1,
+      "w": 1,
+      "quadraticNorms": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "v": 1,
+      "w": 2,
+      "quadraticNorms": [
+        4,
+        8,
+        8,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "v": 1,
+      "w": 4,
+      "quadraticNorms": [
+        16,
+        32,
+        32,
+        16,
+        32,
+        16
+      ]
+    },
+    {
+      "v": 2,
+      "w": 1,
+      "quadraticNorms": [
+        4,
+        8,
+        8,
+        4,
+        8,
+        4
+      ]
+    },
+    {
+      "v": 2,
+      "w": 2,
+      "quadraticNorms": [
+        16,
+        32,
+        32,
+        16,
+        32,
+        16
+      ]
+    },
+    {
+      "v": 2,
+      "w": 4,
+      "quadraticNorms": [
+        64,
+        128,
+        128,
+        64,
+        128,
+        64
+      ]
+    },
+    {
+      "v": 3,
+      "w": 1,
+      "quadraticNorms": [
+        9,
+        18,
+        18,
+        9,
+        18,
+        9
+      ]
+    },
+    {
+      "v": 3,
+      "w": 2,
+      "quadraticNorms": [
+        36,
+        72,
+        72,
+        36,
+        72,
+        36
+      ]
+    },
+    {
+      "v": 3,
+      "w": 4,
+      "quadraticNorms": [
+        144,
+        288,
+        288,
+        144,
+        288,
+        144
+      ]
+    }
+  ],
+  "beta": {
+    "E6": 23,
+    "SU3": -39
+  }
+}
