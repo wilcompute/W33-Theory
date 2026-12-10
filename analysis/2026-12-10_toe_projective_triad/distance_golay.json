@@ -1,0 +1,99 @@
+[
+  {
+    "p": 11,
+    "incidenceRowWeight": 6,
+    "transferIncidenceOverlap": 0,
+    "complementOfIncidence": true,
+    "duality": true,
+    "subdegrees": [
+      10
+    ],
+    "distanceCensus": [
+      {
+        "inputWeight": 1,
+        "minTotal": 6,
+        "checked": 1
+      },
+      {
+        "inputWeight": 2,
+        "minTotal": 8,
+        "checked": 1
+      }
+    ],
+    "exactDistance": 6,
+    "witness": [
+      0
+    ],
+    "golay": {
+      "glue": "4196351",
+      "weightEnumerator": {
+        "0": 1,
+        "8": 759,
+        "12": 2576,
+        "16": 759,
+        "24": 1
+      },
+      "basis": [
+        "16416769",
+        "16072706",
+        "13574148",
+        "13422600",
+        "14790672",
+        "12830752",
+        "13791296",
+        "13936768",
+        "15231232",
+        "15079936",
+        "14228480",
+        "4196351"
+      ]
+    }
+  },
+  {
+    "p": 19,
+    "incidenceRowWeight": 10,
+    "transferIncidenceOverlap": 0,
+    "complementOfIncidence": false,
+    "duality": true,
+    "subdegrees": [
+      6,
+      30,
+      20
+    ],
+    "distanceCensus": [
+      {
+        "inputWeight": 1,
+        "minTotal": 18,
+        "checked": 1
+      },
+      {
+        "inputWeight": 2,
+        "minTotal": 24,
+        "checked": 3
+      },
+      {
+        "inputWeight": 3,
+        "minTotal": 18,
+        "checked": 165
+      },
+      {
+        "inputWeight": 4,
+        "minTotal": 24,
+        "checked": 4455
+      },
+      {
+        "inputWeight": 5,
+        "minTotal": 10,
+        "checked": 78705
+      }
+    ],
+    "exactDistance": 10,
+    "witness": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ]
+  }
+]
