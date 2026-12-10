@@ -1,0 +1,2 @@
+# Seeded full symplectic K4 search
+Reuses preceding exact stabilizer verifier with the previously successful restricted Clifford configuration [5,5,1,0,7,7] as seed. Explicit F,Q binary maps; transpose orientation accounted for. Assert prior 54 failures reproduced independently. Coordinate search over 720 maps on each edge, then 3000 two-edge random mutations. Only strict improvements accepted, so not global optimization. Results report exact final histogram and explicit matrices. No universal no-go or arbitrary graph theorem. Run node verify.js.
