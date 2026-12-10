@@ -1,0 +1,746 @@
+{
+  "measure": {
+    "rows": [
+      {
+        "d": 1,
+        "x": 0,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 1,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 2,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 3,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 4,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 5,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 6,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 7,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 1,
+        "x": 8,
+        "count": 1,
+        "checks": 1
+      },
+      {
+        "d": 2,
+        "x": 0,
+        "count": 1,
+        "checks": 2
+      },
+      {
+        "d": 2,
+        "x": 1,
+        "count": 2,
+        "checks": 4
+      },
+      {
+        "d": 2,
+        "x": 2,
+        "count": 3,
+        "checks": 6
+      },
+      {
+        "d": 2,
+        "x": 3,
+        "count": 4,
+        "checks": 8
+      },
+      {
+        "d": 2,
+        "x": 4,
+        "count": 5,
+        "checks": 10
+      },
+      {
+        "d": 2,
+        "x": 5,
+        "count": 6,
+        "checks": 12
+      },
+      {
+        "d": 2,
+        "x": 6,
+        "count": 7,
+        "checks": 14
+      },
+      {
+        "d": 2,
+        "x": 7,
+        "count": 8,
+        "checks": 16
+      },
+      {
+        "d": 2,
+        "x": 8,
+        "count": 9,
+        "checks": 18
+      },
+      {
+        "d": 3,
+        "x": 0,
+        "count": 1,
+        "checks": 3
+      },
+      {
+        "d": 3,
+        "x": 1,
+        "count": 3,
+        "checks": 9
+      },
+      {
+        "d": 3,
+        "x": 2,
+        "count": 6,
+        "checks": 18
+      },
+      {
+        "d": 3,
+        "x": 3,
+        "count": 10,
+        "checks": 30
+      },
+      {
+        "d": 3,
+        "x": 4,
+        "count": 15,
+        "checks": 45
+      },
+      {
+        "d": 3,
+        "x": 5,
+        "count": 21,
+        "checks": 63
+      },
+      {
+        "d": 3,
+        "x": 6,
+        "count": 28,
+        "checks": 84
+      },
+      {
+        "d": 3,
+        "x": 7,
+        "count": 36,
+        "checks": 108
+      },
+      {
+        "d": 3,
+        "x": 8,
+        "count": 45,
+        "checks": 135
+      },
+      {
+        "d": 4,
+        "x": 0,
+        "count": 1,
+        "checks": 4
+      },
+      {
+        "d": 4,
+        "x": 1,
+        "count": 4,
+        "checks": 16
+      },
+      {
+        "d": 4,
+        "x": 2,
+        "count": 10,
+        "checks": 40
+      },
+      {
+        "d": 4,
+        "x": 3,
+        "count": 20,
+        "checks": 80
+      },
+      {
+        "d": 4,
+        "x": 4,
+        "count": 35,
+        "checks": 140
+      },
+      {
+        "d": 4,
+        "x": 5,
+        "count": 56,
+        "checks": 224
+      },
+      {
+        "d": 4,
+        "x": 6,
+        "count": 84,
+        "checks": 336
+      },
+      {
+        "d": 4,
+        "x": 7,
+        "count": 120,
+        "checks": 480
+      },
+      {
+        "d": 4,
+        "x": 8,
+        "count": 165,
+        "checks": 660
+      },
+      {
+        "d": 5,
+        "x": 0,
+        "count": 1,
+        "checks": 5
+      },
+      {
+        "d": 5,
+        "x": 1,
+        "count": 5,
+        "checks": 25
+      },
+      {
+        "d": 5,
+        "x": 2,
+        "count": 15,
+        "checks": 75
+      },
+      {
+        "d": 5,
+        "x": 3,
+        "count": 35,
+        "checks": 175
+      },
+      {
+        "d": 5,
+        "x": 4,
+        "count": 70,
+        "checks": 350
+      },
+      {
+        "d": 5,
+        "x": 5,
+        "count": 126,
+        "checks": 630
+      },
+      {
+        "d": 5,
+        "x": 6,
+        "count": 210,
+        "checks": 1050
+      },
+      {
+        "d": 5,
+        "x": 7,
+        "count": 330,
+        "checks": 1650
+      },
+      {
+        "d": 5,
+        "x": 8,
+        "count": 495,
+        "checks": 2475
+      }
+    ],
+    "diff": [
+      {
+        "d": 1,
+        "a": 0.1,
+        "L": 0.7296463309943767,
+        "target": 0.7357588823428847,
+        "error": 0.006112551348507966,
+        "scaledShellMeasure": 1,
+        "inverseSquare": 0
+      },
+      {
+        "d": 1,
+        "a": 0.05,
+        "L": 0.7342272260386195,
+        "target": 0.7357588823428847,
+        "error": 0.0015316563042652165,
+        "scaledShellMeasure": 1,
+        "inverseSquare": 0
+      },
+      {
+        "d": 1,
+        "a": 0.025,
+        "L": 0.7353757480325739,
+        "target": 0.7357588823428847,
+        "error": 0.00038313431031078427,
+        "scaledShellMeasure": 1,
+        "inverseSquare": 0
+      },
+      {
+        "d": 1,
+        "a": 0.0125,
+        "L": 0.735663084995508,
+        "target": 0.7357588823428847,
+        "error": 0.00009579734737663603,
+        "scaledShellMeasure": 1,
+        "inverseSquare": 0
+      },
+      {
+        "d": 1,
+        "a": 0.00625,
+        "L": 0.7357349321424066,
+        "target": 0.7357588823428847,
+        "error": 0.00002395020047807339,
+        "scaledShellMeasure": 1,
+        "inverseSquare": 0
+      },
+      {
+        "d": 2,
+        "a": 0.1,
+        "L": 0.029840648708023824,
+        "target": 0,
+        "error": 0.029840648708023824,
+        "scaledShellMeasure": 1.1,
+        "inverseSquare": -0.25
+      },
+      {
+        "d": 2,
+        "a": 0.05,
+        "L": 0.0166069614314146,
+        "target": 0,
+        "error": 0.0166069614314146,
+        "scaledShellMeasure": 1.05,
+        "inverseSquare": -0.25
+      },
+      {
+        "d": 2,
+        "a": 0.025,
+        "L": 0.008743761182938846,
+        "target": 0,
+        "error": 0.008743761182938846,
+        "scaledShellMeasure": 1.0250000000000001,
+        "inverseSquare": -0.25
+      },
+      {
+        "d": 2,
+        "a": 0.0125,
+        "L": 0.004484363760592912,
+        "target": 0,
+        "error": 0.004484363760592912,
+        "scaledShellMeasure": 1.0125,
+        "inverseSquare": -0.25
+      },
+      {
+        "d": 2,
+        "a": 0.00625,
+        "L": 0.0022706103787850647,
+        "target": 0,
+        "error": 0.0022706103787850647,
+        "scaledShellMeasure": 1.00625,
+        "inverseSquare": -0.25
+      },
+      {
+        "d": 3,
+        "a": 0.1,
+        "L": -0.5533307531972689,
+        "target": -0.7357588823428847,
+        "error": 0.1824281291456158,
+        "scaledShellMeasure": 1.3200000000000003,
+        "inverseSquare": 0
+      },
+      {
+        "d": 3,
+        "a": 0.05,
+        "L": -0.6357750973024072,
+        "target": -0.7357588823428847,
+        "error": 0.09998378504047745,
+        "scaledShellMeasure": 1.1550000000000002,
+        "inverseSquare": 0
+      },
+      {
+        "d": 3,
+        "a": 0.025,
+        "L": -0.6832867024833821,
+        "target": -0.7357588823428847,
+        "error": 0.05247217985950259,
+        "scaledShellMeasure": 1.0762500000000002,
+        "inverseSquare": 0
+      },
+      {
+        "d": 3,
+        "a": 0.0125,
+        "L": -0.7088607301271254,
+        "target": -0.7357588823428847,
+        "error": 0.026898152215759308,
+        "scaledShellMeasure": 1.0378125000000002,
+        "inverseSquare": 0
+      },
+      {
+        "d": 3,
+        "a": 0.00625,
+        "L": -0.7221385963013248,
+        "target": -0.7357588823428847,
+        "error": 0.013620286041559848,
+        "scaledShellMeasure": 1.0188281250000002,
+        "inverseSquare": 0
+      },
+      {
+        "d": 4,
+        "a": 0.1,
+        "L": -1.0467834778863634,
+        "target": -1.4715177646857693,
+        "error": 0.42473428679940595,
+        "scaledShellMeasure": 1.7160000000000006,
+        "inverseSquare": 0.75
+      },
+      {
+        "d": 4,
+        "a": 0.05,
+        "L": -1.2314282813637247,
+        "target": -1.4715177646857693,
+        "error": 0.2400894833220446,
+        "scaledShellMeasure": 1.3282500000000002,
+        "inverseSquare": 0.75
+      },
+      {
+        "d": 4,
+        "a": 0.025,
+        "L": -1.343129702723361,
+        "target": -1.4715177646857693,
+        "error": 0.12838806196240826,
+        "scaledShellMeasure": 1.1569687500000003,
+        "inverseSquare": 0.75
+      },
+      {
+        "d": 4,
+        "a": 0.0125,
+        "L": -1.4050167856079152,
+        "target": -1.4715177646857693,
+        "error": 0.06650097907785413,
+        "scaledShellMeasure": 1.0767304687500003,
+        "inverseSquare": 0.75
+      },
+      {
+        "d": 4,
+        "a": 0.00625,
+        "L": -1.4376593464577423,
+        "target": -1.4715177646857693,
+        "error": 0.03385841822802704,
+        "scaledShellMeasure": 1.0379311523437502,
+        "inverseSquare": 0.75
+      },
+      {
+        "d": 5,
+        "a": 0.1,
+        "L": -1.4697429561913018,
+        "target": -2.207276647028654,
+        "error": 0.7375336908373522,
+        "scaledShellMeasure": 2.4024000000000005,
+        "inverseSquare": 2
+      },
+      {
+        "d": 5,
+        "a": 0.05,
+        "L": -1.7774437000865946,
+        "target": -2.207276647028654,
+        "error": 0.4298329469420594,
+        "scaledShellMeasure": 1.5939000000000003,
+        "inverseSquare": 2
+      },
+      {
+        "d": 5,
+        "a": 0.025,
+        "L": -1.9729798393160687,
+        "target": -2.207276647028654,
+        "error": 0.23429680771258532,
+        "scaledShellMeasure": 1.2726656250000001,
+        "inverseSquare": 2
+      },
+      {
+        "d": 5,
+        "a": 0.0125,
+        "L": -2.0845976969105946,
+        "target": -2.207276647028654,
+        "error": 0.1226789501180594,
+        "scaledShellMeasure": 1.1305669921875003,
+        "inverseSquare": 2
+      },
+      {
+        "d": 5,
+        "a": 0.00625,
+        "L": -2.1444542338073798,
+        "target": -2.207276647028654,
+        "error": 0.06282241322127424,
+        "scaledShellMeasure": 1.063879431152344,
+        "inverseSquare": 2
+      },
+      {
+        "d": 6,
+        "a": 0.1,
+        "L": -1.8363078373889157,
+        "target": -2.9430355293715387,
+        "error": 1.106727691982623,
+        "scaledShellMeasure": 3.603600000000001,
+        "inverseSquare": 3.75
+      },
+      {
+        "d": 6,
+        "a": 0.05,
+        "L": -2.2797778853116397,
+        "target": -2.9430355293715387,
+        "error": 0.663257644059899,
+        "scaledShellMeasure": 1.9923750000000005,
+        "inverseSquare": 3.75
+      },
+      {
+        "d": 6,
+        "a": 0.025,
+        "L": -2.5748366365046564,
+        "target": -2.9430355293715387,
+        "error": 0.36819889286688223,
+        "scaledShellMeasure": 1.4317488281250004,
+        "inverseSquare": 3.75
+      },
+      {
+        "d": 6,
+        "a": 0.0125,
+        "L": -2.748188469123791,
+        "target": -2.9430355293715387,
+        "error": 0.1948470602477479,
+        "scaledShellMeasure": 1.201227429199219,
+        "inverseSquare": 3.75
+      },
+      {
+        "d": 6,
+        "a": 0.00625,
+        "L": -2.8426819104012675,
+        "target": -2.9430355293715387,
+        "error": 0.10035361897027117,
+        "scaledShellMeasure": 1.0971256633758548,
+        "inverseSquare": 3.75
+      }
+    ],
+    "proof": "Uniform microstates are weak compositions n_1+...+n_d=x, count binomial(x+d-1,d-1). Micro upward rate a^-2(n_i+1)/(x+d); backward rate a^-2(n_i+1)/(x+d) on reverse edge. Total upward a^-2, downward a^-2 x/(x+d-1) for x>0. Exact lumpability and counting measure detailed balance, boundary x=0 no downward. For x=r/a, rescaled shell measure tends r^(d-1)/(d-1)!; generator tends f''+(d-1)/r f'. Conjugating to Lebesgue measure gives -d²+(d-1)(d-3)/(4r²). Thus same microscopic rules on different supplied number of composition channels produce different quantum kinetic orderings. Counting measure locally finite infinite, not normalized stationary probability. Markov comparator, not derivation of cosmological Hilbert measure or Lorentz dynamics."
+  },
+  "metric": {
+    "rows": [
+      {
+        "a": 0.1,
+        "b": -0.4,
+        "t": 0,
+        "norm": 1,
+        "normDerivative": 0,
+        "uncorrectedNormDerivative": 0.2
+      },
+      {
+        "a": 0.1,
+        "b": -0.4,
+        "t": 0.5,
+        "norm": 1,
+        "normDerivative": -1.3877787807814457e-16,
+        "uncorrectedNormDerivative": -0.02984884706593019
+      },
+      {
+        "a": 0.1,
+        "b": -0.4,
+        "t": 1,
+        "norm": 0.9999999999999998,
+        "normDerivative": -2.220446049250313e-16,
+        "uncorrectedNormDerivative": -0.508073418273571
+      },
+      {
+        "a": 0.1,
+        "b": -0.4,
+        "t": 2,
+        "norm": 1,
+        "normDerivative": -1.1102230246251565e-16,
+        "uncorrectedNormDerivative": -0.6268218104318061
+      },
+      {
+        "a": 0.1,
+        "b": 0.2,
+        "t": 0,
+        "norm": 1,
+        "normDerivative": 0,
+        "uncorrectedNormDerivative": 0.2
+      },
+      {
+        "a": 0.1,
+        "b": 0.2,
+        "t": 0.5,
+        "norm": 1,
+        "normDerivative": -1.249000902703301e-16,
+        "uncorrectedNormDerivative": 0.24596976941318605
+      },
+      {
+        "a": 0.1,
+        "b": 0.2,
+        "t": 1,
+        "norm": 1,
+        "normDerivative": 1.1102230246251565e-16,
+        "uncorrectedNormDerivative": 0.34161468365471426
+      },
+      {
+        "a": 0.1,
+        "b": 0.2,
+        "t": 2,
+        "norm": 1,
+        "normDerivative": -1.6653345369377348e-16,
+        "uncorrectedNormDerivative": 0.36536436208636125
+      },
+      {
+        "a": 0.5,
+        "b": -0.4,
+        "t": 0,
+        "norm": 1,
+        "normDerivative": 0,
+        "uncorrectedNormDerivative": 1
+      },
+      {
+        "a": 0.5,
+        "b": -0.4,
+        "t": 0.5,
+        "norm": 1.0000000000000002,
+        "normDerivative": -2.498001805406602e-16,
+        "uncorrectedNormDerivative": 0.586272075281326
+      },
+      {
+        "a": 0.5,
+        "b": -0.4,
+        "t": 1,
+        "norm": 0.9999999999999998,
+        "normDerivative": -3.3306690738754696e-16,
+        "uncorrectedNormDerivative": -0.27453215289242794
+      },
+      {
+        "a": 0.5,
+        "b": -0.4,
+        "t": 2,
+        "norm": 1,
+        "normDerivative": 1.1102230246251565e-16,
+        "uncorrectedNormDerivative": -0.48827925877725076
+      },
+      {
+        "a": 0.5,
+        "b": 0.2,
+        "t": 0,
+        "norm": 1,
+        "normDerivative": 0,
+        "uncorrectedNormDerivative": 1
+      },
+      {
+        "a": 0.5,
+        "b": 0.2,
+        "t": 0.5,
+        "norm": 1.0000000000000002,
+        "normDerivative": -2.3592239273284576e-16,
+        "uncorrectedNormDerivative": 0.8620906917604422
+      },
+      {
+        "a": 0.5,
+        "b": 0.2,
+        "t": 1,
+        "norm": 1,
+        "normDerivative": 0,
+        "uncorrectedNormDerivative": 0.5751559490358573
+      },
+      {
+        "a": 0.5,
+        "b": 0.2,
+        "t": 2,
+        "norm": 1,
+        "normDerivative": 5.551115123125783e-17,
+        "uncorrectedNormDerivative": 0.5039069137409165
+      },
+      {
+        "a": 1,
+        "b": -0.4,
+        "t": 0,
+        "norm": 1,
+        "normDerivative": 0,
+        "uncorrectedNormDerivative": 2
+      },
+      {
+        "a": 1,
+        "b": -0.4,
+        "t": 0.5,
+        "norm": 1,
+        "normDerivative": -2.7755575615628914e-17,
+        "uncorrectedNormDerivative": 1.3564232282153954
+      },
+      {
+        "a": 1,
+        "b": -0.4,
+        "t": 1,
+        "norm": 0.9999999999999999,
+        "normDerivative": -4.440892098500626e-16,
+        "uncorrectedNormDerivative": 0.017394428834001108
+      },
+      {
+        "a": 1,
+        "b": -0.4,
+        "t": 2,
+        "norm": 1,
+        "normDerivative": -1.1102230246251565e-16,
+        "uncorrectedNormDerivative": -0.31510106920905673
+      },
+      {
+        "a": 1,
+        "b": 0.2,
+        "t": 0,
+        "norm": 1,
+        "normDerivative": 0,
+        "uncorrectedNormDerivative": 2
+      },
+      {
+        "a": 1,
+        "b": 0.2,
+        "t": 0.5,
+        "norm": 0.9999999999999999,
+        "normDerivative": -1.3877787807814457e-17,
+        "uncorrectedNormDerivative": 1.6322418446945115
+      },
+      {
+        "a": 1,
+        "b": 0.2,
+        "t": 1,
+        "norm": 1,
+        "normDerivative": -1.1102230246251565e-16,
+        "uncorrectedNormDerivative": 0.8670825307622864
+      },
+      {
+        "a": 1,
+        "b": 0.2,
+        "t": 2,
+        "norm": 1,
+        "normDerivative": -1.6653345369377348e-16,
+        "uncorrectedNormDerivative": 0.6770851033091105
+      }
+    ],
+    "proof": "For time-dependent positive metric G(t) and G-Hermitian H, equation dot psi=-iH psi-1/2 G^-1 dot G psi preserves psi†G psi. General compatible connection C satisfies C†G+GC=dot G, so arbitrary G-skew piece remains. Example real rotation (Hermitian imaginary antisymmetric generator) in rescaled frame G^1/2, G diagonal. Dynamical Hodge weights require Hilbert-space transport; norm conservation doesn't select their dynamics or gravitational field equation."
+  }
+}
