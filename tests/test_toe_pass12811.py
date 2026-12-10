@@ -423,3 +423,14 @@ def test_pass12846e_yukawas():
     y = load("explore_pass12846e_yukawa_higher_order.json")
     assert y["M4987"]["order4_up_allowed"] == 0 and len(y["M4987"]["order4_down_allowed"]) == 5
     assert len(y["M2317"]["allowed"]) == 4
+
+def test_pass12847_witting_q63_liquid_hemi():
+    w = load("explore_pass12847_witting_flavour.json")
+    assert w["reflection_group_order"] == 155520 and w["projective_image_on_rays"] == 25920 and w["with_conjugation"] == 51840
+    assert not w["conjugation_in_unitary_image"] and w["orbit_equals_disjoint_bases"] and w["bases_disjoint_from_L"] == 27
+    q = load("explore_pass12847b_q63_sibling.json")
+    assert q["point_stabiliser_order"] == 243 * 51840 and q["opposite_points"] == 243 and q["two_point_stabiliser_order"] == 51840
+    assert q["suborbits_on_opposite_points"] == [1, 72, 80, 90] and q["two_point_stabiliser_derived_order"] == 25920
+    c = load("explore_pass12847c_liquid_sectors_hemi.json")
+    assert c["apartment_span_rank_F2"] == 81 and c["cycle_number_parity_flips"]["changed"] > 1000
+    for v in c["A5_hemi"].values(): assert v["petersen_5cycles"] == 12 and v["A5_orbits_on_5cycles"] == [6, 6]
