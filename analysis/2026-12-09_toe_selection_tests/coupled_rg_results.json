@@ -1,0 +1,210 @@
+{
+  "vectorCount": 10,
+  "fiveForms": 252,
+  "selfDualCount": 126,
+  "complements": 126,
+  "traceChecks": 18496,
+  "rows": [
+    {
+      "n": 3,
+      "label": "10+126",
+      "b0": 13.333333333333334,
+      "b1": -1462.1666666666667,
+      "yukawaRatio": 0.2109375,
+      "b1eff": -1290.0416666666667,
+      "a": 0.010335583475985918,
+      "alpha": 0.12988077247488566,
+      "scalar210Obstruction": false
+    },
+    {
+      "n": 3,
+      "label": "10+126+45",
+      "b0": 12,
+      "b1": -1611.5,
+      "yukawaRatio": 0.2109375,
+      "b1eff": -1439.375,
+      "a": 0.008336951801997394,
+      "alpha": 0.10476522613794881,
+      "scalar210Obstruction": false
+    },
+    {
+      "n": 3,
+      "label": "10+126+210",
+      "b0": 4,
+      "b1": -2955.5,
+      "yukawaRatio": 0.2109375,
+      "b1eff": -2783.375,
+      "a": 0.0014371042349665423,
+      "alpha": 0.018059184428054677,
+      "scalar210Obstruction": true
+    },
+    {
+      "n": 3,
+      "label": "10+126+45+210",
+      "b0": 2.666666666666666,
+      "b1": -3104.8333333333335,
+      "yukawaRatio": 0.2109375,
+      "b1eff": -2932.7083333333335,
+      "a": 0.0009092846487177664,
+      "alpha": 0.011426407889734843,
+      "scalar210Obstruction": true
+    },
+    {
+      "n": 20,
+      "label": "10+126",
+      "b0": -9.333333333333336,
+      "b1": -2751.333333333334,
+      "yukawaRatio": 0.11402027027027027,
+      "b1eff": -2131.0630630630635,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": false
+    },
+    {
+      "n": 20,
+      "label": "10+126+45",
+      "b0": -10.66666666666667,
+      "b1": -2900.6666666666674,
+      "yukawaRatio": 0.11402027027027027,
+      "b1eff": -2280.396396396397,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": false
+    },
+    {
+      "n": 20,
+      "label": "10+126+210",
+      "b0": -18.66666666666667,
+      "b1": -4244.666666666668,
+      "yukawaRatio": 0.11402027027027027,
+      "b1eff": -3624.3963963963974,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": true
+    },
+    {
+      "n": 20,
+      "label": "10+126+45+210",
+      "b0": -20.000000000000004,
+      "b1": -4394.000000000001,
+      "yukawaRatio": 0.11402027027027027,
+      "b1eff": -3773.7297297297305,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": true
+    },
+    {
+      "n": 21,
+      "label": "10+126",
+      "b0": -10.666666666666668,
+      "b1": -2827.166666666667,
+      "yukawaRatio": 0.11101973684210527,
+      "b1eff": -2193.0219298245615,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": false
+    },
+    {
+      "n": 21,
+      "label": "10+126+45",
+      "b0": -12.000000000000002,
+      "b1": -2976.5000000000005,
+      "yukawaRatio": 0.11101973684210527,
+      "b1eff": -2342.355263157895,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": false
+    },
+    {
+      "n": 21,
+      "label": "10+126+210",
+      "b0": -20,
+      "b1": -4320.5,
+      "yukawaRatio": 0.11101973684210527,
+      "b1eff": -3686.3552631578946,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": true
+    },
+    {
+      "n": 21,
+      "label": "10+126+45+210",
+      "b0": -21.333333333333336,
+      "b1": -4469.833333333334,
+      "yukawaRatio": 0.11101973684210527,
+      "b1eff": -3835.6885964912285,
+      "a": null,
+      "alpha": null,
+      "scalar210Obstruction": true
+    }
+  ],
+  "quartic": [
+    {
+      "d": 10,
+      "T": 1,
+      "C": 4.5,
+      "A": 36,
+      "B": 54,
+      "D": 13.5,
+      "discriminant": 972,
+      "strictPositiveAllLambda": false,
+      "minimumBetaOverG4": -6.75
+    },
+    {
+      "d": 45,
+      "T": 8,
+      "C": 8,
+      "A": 106,
+      "B": 96,
+      "D": 20.425531914893618,
+      "discriminant": 555.5744680851058,
+      "strictPositiveAllLambda": false,
+      "minimumBetaOverG4": -1.3103171417101542
+    },
+    {
+      "d": 54,
+      "T": 12,
+      "C": 10,
+      "A": 124,
+      "B": 120,
+      "D": 30,
+      "discriminant": -480,
+      "strictPositiveAllLambda": true,
+      "minimumBetaOverG4": 0.9677419354838719
+    },
+    {
+      "d": 120,
+      "T": 28,
+      "C": 10.5,
+      "A": 256,
+      "B": 126,
+      "D": 23.237704918032787,
+      "discriminant": -7919.4098360655735,
+      "strictPositiveAllLambda": true,
+      "minimumBetaOverG4": 7.733798668032787
+    },
+    {
+      "d": 210,
+      "T": 56,
+      "C": 12,
+      "A": 436,
+      "B": 144,
+      "D": 25.81132075471698,
+      "discriminant": -24278.943396226416,
+      "strictPositiveAllLambda": true,
+      "minimumBetaOverG4": 13.921412497836247
+    },
+    {
+      "d": 770,
+      "T": 308,
+      "C": 18,
+      "A": 1556,
+      "B": 216,
+      "D": 47.56476683937824,
+      "discriminant": -249387.10880829016,
+      "strictPositiveAllLambda": true,
+      "minimumBetaOverG4": 40.068622880509345
+    }
+  ],
+  "proof": "Build alternating products Γ_i Γ_j† Γ_k Γ_l† Γ_m of exact chiral Clifford matrices. 252 symmetric unitary five-form matrices; complementary forms differ by ±i, choose 126 with index0. All 136 complex matrices mutually Frobenius orthogonal (trace16), forming Sym² C16. For complex 10 and126 with holomorphic Yukawa and flavor matrices y_R I_n, canonical real components Γ/√2,iΓ/√2. General one-loop Weyl Yukawa formula: vertex term cancels per complex pair; wavefunction sum=(10y10²+126y126²)I; scalar trace gives8n y_R²; gauge −6CR g². Both nonzero nullclines force equal y²/g²=(6CR)/(136+8n). Gauge two-loop Yukawa contribution Y4=2n(10y10²+126y126²) in prior convention, so b1eff=b1+272n ratio. Leading gauge/Yukawa fixed points only, not full CFT. Crucial scalar obstruction: for real irreducible scalar R dimension d with NO Yukawa, define λbar by angular average V_R=λbar/4 at unit field. Tensor quartic coupling λ_abcd, trace S=2d(d+2)λbar. Scalar one-loop contraction S²/d+2||λ||² >= S²/d+6S²/[d(d+2)] by orthogonal O(d) projection; mixed couplings add nonnegative squares. Gauge-linear contribution -12 C_R g² λbar. Gauge source from averaged mass matrix trace: M_ab/g²=φ^T sym(T_a†T_b)φ, average tr M²/g⁴=[T_R C_R+2 C_R(C_R-C_A/4)]/(d+2), using ∑Ta Tb Ta=(C_R-C_A/2)Tb. betaλbar*16π² >= 2(d+8)λbar²−12 C_R g²λbar+6 average g⁴. For 210, d210,T56,C12, discriminant strictly negative, hence betaλbar>0 for every real λbar when g!=0, even allowing arbitrary mixed quartics. 210 absent from 16⊗16, so no Yukawa to these fermions. Thus all tested three-family models with real210 cannot have a simultaneous one-loop scalar/two-loop gauge fixed point, regardless of gauge/Yukawa candidate zero. Higher loops or extra matter may evade; no claim nonperturbative no-go. Real45 bound inconclusive. Full 10/126 quartic tensor remains unsolved."
+}
