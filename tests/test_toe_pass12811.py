@@ -168,3 +168,15 @@ def test_pass12824_su6_f3code_spin_brane():
     assert all(v["fermion_P_minus_A_per_site"] > 0 and abs(v["R_sector"]) < 1e-12 for k, v in sp.items() if k.startswith("W="))
     b = load("explore_pass12824_brane_kY.json")
     assert not b["has_4_3"] and "7/6" in b["kY_values"]
+
+def test_pass12825_embedding_integer_code_lifshitz():
+    e = load("explore_pass12825_su6_embedding.json")
+    assert not e["any_fits"] and e["minimal_rank"] == 19
+    g = load("explore_pass12825_integer_graviton_code.json")
+    for L in ("L=4", "L=5"):
+        assert g[L]["CG_zero_over_Z"] and g[L]["RG_zero_over_Z"]
+        for k, v in g[L].items():
+            if k.startswith("N="):
+                assert v["logical"] == v["two_L3_plus_4"] and v["logical"] - v["Z_logicals_from_local_Riemann"] == 6
+    z = load("explore_pass12825_lifshitz.json")
+    assert abs(z["small_k_exponent_z"] - 3) < 0.01

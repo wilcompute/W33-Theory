@@ -1,0 +1,124 @@
+{
+ "cheapest_factor_per_index": {
+  "1": [
+   "SU(6)",
+   5
+  ],
+  "2": [
+   "SU(12)",
+   11
+  ],
+  "3": [
+   "SU(18)",
+   17
+  ],
+  "4": [
+   "SU(15)",
+   14
+  ],
+  "5": [
+   "SU(21)",
+   20
+  ]
+ },
+ "realisations": [
+  {
+   "partition": [
+    4,
+    1
+   ],
+   "factors": [
+    "SU(15)",
+    "SU(6)"
+   ],
+   "rank": 19,
+   "fits_18": false
+  },
+  {
+   "partition": [
+    5
+   ],
+   "factors": [
+    "SU(21)"
+   ],
+   "rank": 20,
+   "fits_18": false
+  },
+  {
+   "partition": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "factors": [
+    "SU(6)",
+    "SU(6)",
+    "SU(6)",
+    "SU(6)",
+    "SU(6)"
+   ],
+   "rank": 25,
+   "fits_18": false
+  },
+  {
+   "partition": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "factors": [
+    "SU(12)",
+    "SU(6)",
+    "SU(6)",
+    "SU(6)"
+   ],
+   "rank": 26,
+   "fits_18": false
+  },
+  {
+   "partition": [
+    3,
+    1,
+    1
+   ],
+   "factors": [
+    "SU(18)",
+    "SU(6)",
+    "SU(6)"
+   ],
+   "rank": 27,
+   "fits_18": false
+  },
+  {
+   "partition": [
+    2,
+    2,
+    1
+   ],
+   "factors": [
+    "SU(12)",
+    "SU(12)",
+    "SU(6)"
+   ],
+   "rank": 27,
+   "fits_18": false
+  },
+  {
+   "partition": [
+    3,
+    2
+   ],
+   "factors": [
+    "SU(18)",
+    "SU(12)"
+   ],
+   "rank": 28,
+   "fits_18": false
+  }
+ ],
+ "any_fits": false,
+ "minimal_rank": 19
+}

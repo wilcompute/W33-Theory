@@ -257,3 +257,12 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **F3 graviton code** (`explore_pass12824_f3_graviton_code.py`): CSS code with X = gauge shifts and Z = Hamiltonian constraints over F3, with exact commutation. k = 2L³ + 4 (L = 5: [[750, 254]]₃; L = 7: [[2058, 690]]₃). The linearised Riemann R₁₂₁₂ is a 10-qutrit local nontrivial logical.
 - **Spin structure** (`explore_pass12824_spin_structure.py`): periodic fermions cost energy; NS < R = 0. So extended-space selection needs the Ramond structure as a topological superselection sector (inherited from the SUSY phase), not an energy choice.
 - Parallel d05796247: heat-trace proof that the periodic spin structure maximises the fermion-sea energy on every geometry (agrees with pass 12824; Ramond must be superselected); AF field-theory family embedding E6×SU5_F with (27,5)+3(1,15̄); native SWAP-I Golay clock encoding; Harper/Hermite continuum; single-clock scalability obstruction.
+
+## Pass 12825
+
+- **No Narain realisation of SU(6)₅** (`explore_pass12825_su6_embedding.py`): over all products of level-one simply-laced factors embedding SU(6) with total index 5, the cheapest is SU(15)₁×SU(6)₁ (antisymmetric 15, index 4, plus fundamental, index 1), with rank **19, one more than the 18 available**. The 4/3 hypercolor route needs a non-lattice CFT.
+- **Integer graviton code** (`explore_pass12825_integer_graviton_code.py`): forward/backward-difference stencils give C·G = 0 over Z, so the code works for every Z_N link (spin S) and U(1), with no doublers. k = 2L³ + 4 for N = 3, 5, 7, 11.
+  - The forward-difference Riemann operators generate all Z-logicals except **6 = the constant h_ij (flat-T³ metric moduli)**.
+- **Lifshitz theorem** (`explore_pass12825_lifshitz.py`): in finite clock systems an operator commutes with a Weyl stabiliser iff every Weyl component does. So exact-constraint Hamiltonians use Riemann (2 derivatives) and symmetric-curl momenta (1 derivative; no constant u in ker C). Harmonic ω ∝ k³ (fit 2.999): the Xu–Hořava Gaussian Lifshitz point (fcc!).
+  - **Correction:** the earlier claim that tensor links are the "natural z = 1 carrier" is removed. z = 1 comes from the matter-induced Sakharov √g R (Λ²Σ/2π, Σ = 170.5), dominant below the cutoff, Hořava-style.
+- **Spin structure:** the lattice translation quotient gives Ramond by default; NS needs a (−1)^F seam holonomy, i.e. a dynamical Z₂ coupled to fermion parity. Added to the paper.
