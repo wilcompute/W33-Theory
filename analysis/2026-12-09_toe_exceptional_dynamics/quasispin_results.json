@@ -1,0 +1,179 @@
+{
+  "rootChecks": 60,
+  "cartanChecks": 6,
+  "pairs": [
+    {
+      "i": 0,
+      "j": 31,
+      "v": 1
+    },
+    {
+      "i": 1,
+      "j": 30,
+      "v": -1
+    },
+    {
+      "i": 2,
+      "j": 29,
+      "v": 1
+    },
+    {
+      "i": 3,
+      "j": 28,
+      "v": -1
+    },
+    {
+      "i": 4,
+      "j": 27,
+      "v": -1
+    },
+    {
+      "i": 5,
+      "j": 26,
+      "v": 1
+    },
+    {
+      "i": 6,
+      "j": 25,
+      "v": -1
+    },
+    {
+      "i": 7,
+      "j": 24,
+      "v": 1
+    },
+    {
+      "i": 8,
+      "j": 23,
+      "v": 1
+    },
+    {
+      "i": 9,
+      "j": 22,
+      "v": -1
+    },
+    {
+      "i": 10,
+      "j": 21,
+      "v": 1
+    },
+    {
+      "i": 11,
+      "j": 20,
+      "v": -1
+    },
+    {
+      "i": 12,
+      "j": 19,
+      "v": -1
+    },
+    {
+      "i": 13,
+      "j": 18,
+      "v": 1
+    },
+    {
+      "i": 14,
+      "j": 17,
+      "v": -1
+    },
+    {
+      "i": 15,
+      "j": 16,
+      "v": 1
+    }
+  ],
+  "qs": [
+    {
+      "n": 0,
+      "degree": 0,
+      "squaredCoefficient": 0
+    },
+    {
+      "n": 1,
+      "degree": 2,
+      "squaredCoefficient": 16
+    },
+    {
+      "n": 2,
+      "degree": 4,
+      "squaredCoefficient": 30
+    },
+    {
+      "n": 3,
+      "degree": 6,
+      "squaredCoefficient": 42
+    },
+    {
+      "n": 4,
+      "degree": 8,
+      "squaredCoefficient": 52
+    },
+    {
+      "n": 5,
+      "degree": 10,
+      "squaredCoefficient": 60
+    },
+    {
+      "n": 6,
+      "degree": 12,
+      "squaredCoefficient": 66
+    },
+    {
+      "n": 7,
+      "degree": 14,
+      "squaredCoefficient": 70
+    },
+    {
+      "n": 8,
+      "degree": 16,
+      "squaredCoefficient": 72
+    },
+    {
+      "n": 9,
+      "degree": 18,
+      "squaredCoefficient": 72
+    },
+    {
+      "n": 10,
+      "degree": 20,
+      "squaredCoefficient": 70
+    },
+    {
+      "n": 11,
+      "degree": 22,
+      "squaredCoefficient": 66
+    },
+    {
+      "n": 12,
+      "degree": 24,
+      "squaredCoefficient": 60
+    },
+    {
+      "n": 13,
+      "degree": 26,
+      "squaredCoefficient": 52
+    },
+    {
+      "n": 14,
+      "degree": 28,
+      "squaredCoefficient": 42
+    },
+    {
+      "n": 15,
+      "degree": 30,
+      "squaredCoefficient": 30
+    },
+    {
+      "n": 16,
+      "degree": 32,
+      "squaredCoefficient": 16
+    }
+  ],
+  "dimensions": {
+    "symmetric32": 528,
+    "antisymmetric32": 496,
+    "quadraticCAR": 2016
+  },
+  "proof": "Chevalley pairing on even exterior of C6 is reverse(wedge)∧complement, sign (-1)^{k(k-1)/2} times shuffle. Exact skew-orthogonal J, 60 root and six Cartan invariance checks A^T J+JA=0. In particle-hole Fock, L+=1/2 ΣJ_ab f_a† f_b†, L-=adjoint, L0=(N'-16)/2 generate commuting compact quasispin SU2 by CAR; in Darboux coordinates 16 independent pair quasispins. Q in enveloping D6 commutes. Powers L+^n of new Fock vacuum yield17 independent Spin12 singlets, exhaust exact character census, spin8 ladder coefficient squared n(17-n); physical original vacuum fills hole subspace isotropic for J, killed by both L± and L0, so harmonic rank8 module quasispin singlet. Central -1 in Spin12 acts as -I on one-particle half-spinor, hence (-1)^N' on Fock; particle-hole swaps16 modes so parity equals original. Any operator transforming as either half-spinor under Spin12 conjugation is parity odd. Thus physical parity-even operator algebra cannot contain spinorial E7 complement in this embedding, even allowing higher-order even interactions. This excludes an internal parity-preserving E7 extension on this carrier alone; adding degrees or changing embedding may evade. Quadratic CAR algebra so64 has dimension2016 and is parity even. Commuting SU2 alone is not evidence for E7, no physical gauge claim."
+}
