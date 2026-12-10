@@ -1,0 +1,549 @@
+{
+  "purity": {
+    "vectors": [
+      [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        -1,
+        0
+      ]
+    ],
+    "numerator": [
+      [
+        12,
+        6,
+        6,
+        -6,
+        6,
+        6
+      ],
+      [
+        10,
+        -4,
+        -10,
+        -2,
+        2,
+        -10
+      ],
+      [
+        6,
+        -6,
+        12,
+        6,
+        -6,
+        -6
+      ],
+      [
+        -2,
+        -10,
+        2,
+        4,
+        14,
+        2
+      ],
+      [
+        2,
+        10,
+        -2,
+        14,
+        4,
+        -2
+      ],
+      [
+        6,
+        -6,
+        -6,
+        6,
+        -6,
+        12
+      ]
+    ],
+    "denominator": 18,
+    "mask": [
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        14
+      ]
+    ],
+    "scoreHistogram": {
+      "1": 376,
+      "3": 306,
+      "5": 36,
+      "7": 2
+    },
+    "cliffordMinimum": 1,
+    "unitaryNumerator": 102384,
+    "unitaryDenominator": 104976,
+    "unitaryValue": 0.9753086419753086,
+    "labels": [
+      5,
+      6,
+      12,
+      14,
+      1,
+      3,
+      9,
+      11,
+      4,
+      10,
+      8,
+      7,
+      2,
+      13,
+      15
+    ],
+    "commChecks": 225
+  },
+  "geometry": {
+    "tree": 2.392284213255502,
+    "normal": 0.9999999999999992,
+    "tori": [
+      {
+        "L": 4,
+        "tracePerSite": 2.3803007918319214,
+        "fourthMoment": 96,
+        "treeAdvantage": 0.011983421423580332,
+        "fermionDominantEnergyDifference": 0.4074363284017313
+      },
+      {
+        "L": 8,
+        "tracePerSite": 2.3871846141736524,
+        "fourthMoment": 90,
+        "treeAdvantage": 0.005099599081849426,
+        "fermionDominantEnergyDifference": 0.1733863687828805
+      },
+      {
+        "L": 16,
+        "tracePerSite": 2.38757655831131,
+        "fourthMoment": 89.99999999999943,
+        "treeAdvantage": 0.004707654944191564,
+        "fermionDominantEnergyDifference": 0.16006026810251317
+      },
+      {
+        "L": 32,
+        "tracePerSite": 2.3876006434662953,
+        "fourthMoment": 89.99999999999936,
+        "treeAdvantage": 0.0046835697892064765,
+        "fermionDominantEnergyDifference": 0.1592413728330202
+      },
+      {
+        "L": 64,
+        "tracePerSite": 2.3876021429873697,
+        "fourthMoment": 89.99999999999592,
+        "treeAdvantage": 0.004682070268132055,
+        "fermionDominantEnergyDifference": 0.15919038911648986
+      }
+    ],
+    "rigorousTraceGapLower": 0.0017719109829160723,
+    "energyDensityLower": 0.06024497341914646
+  },
+  "uv": {
+    "scan": [
+      {
+        "N": 5,
+        "conjugate27": 2,
+        "antifundamental": 27,
+        "neutralPartners": 135,
+        "fundamentalScalars": 5,
+        "bE": 30,
+        "bF": -0.5,
+        "bothAF": false,
+        "compensatorMassRank": 135,
+        "light27": 3
+      },
+      {
+        "N": 6,
+        "conjugate27": 3,
+        "antifundamental": 27,
+        "neutralPartners": 162,
+        "fundamentalScalars": 6,
+        "bE": 26,
+        "bF": 3,
+        "bothAF": true,
+        "compensatorMassRank": 162,
+        "light27": 3
+      },
+      {
+        "N": 7,
+        "conjugate27": 4,
+        "antifundamental": 27,
+        "neutralPartners": 189,
+        "fundamentalScalars": 7,
+        "bE": 22,
+        "bF": 6.5,
+        "bothAF": true,
+        "compensatorMassRank": 189,
+        "light27": 3
+      },
+      {
+        "N": 8,
+        "conjugate27": 5,
+        "antifundamental": 27,
+        "neutralPartners": 216,
+        "fundamentalScalars": 8,
+        "bE": 18,
+        "bF": 10,
+        "bothAF": true,
+        "compensatorMassRank": 216,
+        "light27": 3
+      },
+      {
+        "N": 9,
+        "conjugate27": 6,
+        "antifundamental": 27,
+        "neutralPartners": 243,
+        "fundamentalScalars": 9,
+        "bE": 14,
+        "bF": 13.5,
+        "bothAF": true,
+        "compensatorMassRank": 243,
+        "light27": 3
+      },
+      {
+        "N": 10,
+        "conjugate27": 7,
+        "antifundamental": 27,
+        "neutralPartners": 270,
+        "fundamentalScalars": 10,
+        "bE": 10,
+        "bF": 17,
+        "bothAF": true,
+        "compensatorMassRank": 270,
+        "light27": 3
+      },
+      {
+        "N": 11,
+        "conjugate27": 8,
+        "antifundamental": 27,
+        "neutralPartners": 297,
+        "fundamentalScalars": 11,
+        "bE": 6,
+        "bF": 20.5,
+        "bothAF": true,
+        "compensatorMassRank": 297,
+        "light27": 3
+      },
+      {
+        "N": 12,
+        "conjugate27": 9,
+        "antifundamental": 27,
+        "neutralPartners": 324,
+        "fundamentalScalars": 12,
+        "bE": 2,
+        "bF": 24,
+        "bothAF": true,
+        "compensatorMassRank": 324,
+        "light27": 3
+      },
+      {
+        "N": 13,
+        "conjugate27": 10,
+        "antifundamental": 27,
+        "neutralPartners": 351,
+        "fundamentalScalars": 13,
+        "bE": -2,
+        "bF": 27.5,
+        "bothAF": false,
+        "compensatorMassRank": 351,
+        "light27": 3
+      }
+    ],
+    "massChecks": 26244
+  },
+  "gravity": {
+    "rows": [
+      {
+        "tau": 0,
+        "rel": 0.05379248403348333,
+        "lif": 0.05379248403348333
+      },
+      {
+        "tau": 0.05,
+        "rel": 0.04799004662078412,
+        "lif": 0.029257527429859667
+      },
+      {
+        "tau": 0.1,
+        "rel": 0.04285797210679988,
+        "lif": 0.01888536872089652
+      },
+      {
+        "tau": 0.25,
+        "rel": 0.030714632046479173,
+        "lif": 0.007862823229112052
+      },
+      {
+        "tau": 0.5,
+        "rel": 0.017984805169584648,
+        "lif": 0.003258672156244302
+      },
+      {
+        "tau": 0.8,
+        "rel": 0.009767818742375452,
+        "lif": 0.00163967204546381
+      },
+      {
+        "tau": 1,
+        "rel": 0.006623235003535342,
+        "lif": 0.0011585074121031908
+      },
+      {
+        "tau": 2,
+        "rel": 0.0011604798097655138,
+        "lif": 0.0003665607275464352
+      }
+    ]
+  },
+  "quantum": [
+    {
+      "kappa": 1,
+      "h": 0.05,
+      "defectDensityUpper": 0.009900990099009903,
+      "independentComparatorGroundPerLink": -0.002493781056044475
+    },
+    {
+      "kappa": 1,
+      "h": 0.1,
+      "defectDensityUpper": 0.03846153846153847,
+      "independentComparatorGroundPerLink": -0.009901951359278516
+    },
+    {
+      "kappa": 1,
+      "h": 0.25,
+      "defectDensityUpper": 0.2,
+      "independentComparatorGroundPerLink": -0.05901699437494745
+    },
+    {
+      "kappa": 1,
+      "h": 0.5,
+      "defectDensityUpper": 0.5,
+      "independentComparatorGroundPerLink": -0.20710678118654757
+    },
+    {
+      "kappa": 1,
+      "h": 1,
+      "defectDensityUpper": 0.8,
+      "independentComparatorGroundPerLink": -0.6180339887498949
+    },
+    {
+      "kappa": 2,
+      "h": 0.05,
+      "defectDensityUpper": 0.0024937655860349135,
+      "independentComparatorGroundPerLink": -0.00124921972503933
+    },
+    {
+      "kappa": 2,
+      "h": 0.1,
+      "defectDensityUpper": 0.009900990099009903,
+      "independentComparatorGroundPerLink": -0.00498756211208895
+    },
+    {
+      "kappa": 2,
+      "h": 0.25,
+      "defectDensityUpper": 0.058823529411764705,
+      "independentComparatorGroundPerLink": -0.030776406404415146
+    },
+    {
+      "kappa": 2,
+      "h": 0.5,
+      "defectDensityUpper": 0.2,
+      "independentComparatorGroundPerLink": -0.1180339887498949
+    },
+    {
+      "kappa": 2,
+      "h": 1,
+      "defectDensityUpper": 0.5,
+      "independentComparatorGroundPerLink": -0.41421356237309515
+    },
+    {
+      "kappa": 4,
+      "h": 0.05,
+      "defectDensityUpper": 0.0006246096189881325,
+      "independentComparatorGroundPerLink": -0.0006249023742559423
+    },
+    {
+      "kappa": 4,
+      "h": 0.1,
+      "defectDensityUpper": 0.0024937655860349135,
+      "independentComparatorGroundPerLink": -0.00249843945007866
+    },
+    {
+      "kappa": 4,
+      "h": 0.25,
+      "defectDensityUpper": 0.015384615384615385,
+      "independentComparatorGroundPerLink": -0.015564437074637283
+    },
+    {
+      "kappa": 4,
+      "h": 0.5,
+      "defectDensityUpper": 0.058823529411764705,
+      "independentComparatorGroundPerLink": -0.06155281280883029
+    },
+    {
+      "kappa": 4,
+      "h": 1,
+      "defectDensityUpper": 0.2,
+      "independentComparatorGroundPerLink": -0.2360679774997898
+    },
+    {
+      "kappa": 8,
+      "h": 0.05,
+      "defectDensityUpper": 0.00015622558975160133,
+      "independentComparatorGroundPerLink": -0.0003124877939226778
+    },
+    {
+      "kappa": 8,
+      "h": 0.1,
+      "defectDensityUpper": 0.0006246096189881325,
+      "independentComparatorGroundPerLink": -0.0012498047485118846
+    },
+    {
+      "kappa": 8,
+      "h": 0.25,
+      "defectDensityUpper": 0.0038910505836575876,
+      "independentComparatorGroundPerLink": -0.007804885470349632
+    },
+    {
+      "kappa": 8,
+      "h": 0.5,
+      "defectDensityUpper": 0.015384615384615385,
+      "independentComparatorGroundPerLink": -0.031128874149274566
+    },
+    {
+      "kappa": 8,
+      "h": 1,
+      "defectDensityUpper": 0.058823529411764705,
+      "independentComparatorGroundPerLink": -0.12310562561766059
+    }
+  ]
+}
