@@ -1,0 +1,146 @@
+{
+  "base": {
+    "f": [
+      40,
+      228,
+      384,
+      192
+    ],
+    "betti": {
+      "2": [
+        1,
+        0,
+        4,
+        1
+      ],
+      "3": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "5": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "7": [
+        1,
+        0,
+        3,
+        0
+      ]
+    }
+  },
+  "orientationCover": {
+    "f": [
+      72,
+      456,
+      768,
+      384
+    ],
+    "betti": {
+      "2": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "3": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "5": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "7": [
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "chi": 0,
+    "vertexPreimagesByOriginalRank": {
+      "0": [
+        4,
+        0
+      ],
+      "1": [
+        0,
+        12
+      ],
+      "2": [
+        0,
+        16
+      ],
+      "3": [
+        4,
+        4
+      ]
+    },
+    "branch": [
+      {
+        "d": 0,
+        "i": 0,
+        "flags": 48,
+        "preimages": 1
+      },
+      {
+        "d": 0,
+        "i": 1,
+        "flags": 48,
+        "preimages": 1
+      },
+      {
+        "d": 0,
+        "i": 2,
+        "flags": 48,
+        "preimages": 1
+      },
+      {
+        "d": 0,
+        "i": 3,
+        "flags": 48,
+        "preimages": 1
+      },
+      {
+        "d": 3,
+        "i": 0,
+        "flags": 24,
+        "preimages": 1
+      },
+      {
+        "d": 3,
+        "i": 3,
+        "flags": 24,
+        "preimages": 1
+      },
+      {
+        "d": 3,
+        "i": 6,
+        "flags": 24,
+        "preimages": 1
+      },
+      {
+        "d": 3,
+        "i": 7,
+        "flags": 24,
+        "preimages": 1
+      }
+    ],
+    "integralH1": {
+      "generators": 385,
+      "unitEliminations": 382,
+      "residualRelations": [],
+      "freeRank": 3
+    }
+  },
+  "coverIsOrdinarySimplicialComplex": false
+}
