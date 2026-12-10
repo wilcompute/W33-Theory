@@ -132,3 +132,8 @@ def test_full_10_exchange_is_so11_casimir_difference():
     c = load("explore_pass12821_so11_casimir.json")
     assert c["total_states"] == 2 ** 32 and c["C11_max"] == 136.0 and c["top_dominant"][0]["weight_multiplicity"] == 1
     assert c["exact_gap_rigorous"] == 9.0 and c["first_excitation_is_vector_of_ground_irrep"]
+
+def test_smg_lattice_susceptibility():
+    d = load("explore_pass12822_smg_lattice.json")
+    assert d["sum_X2_ground"] == 272.0 and abs(d["chi_per_component"] - 2 * 27.2 / 9) < 1e-12
+    assert 0.027 < d["J_c_mean_field"]["z=6"] < 0.028

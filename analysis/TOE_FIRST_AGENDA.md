@@ -210,3 +210,14 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - The 32 states form the so(11) Dirac spinor. The max C11 is 136, from the unique weight (8,0,0,0,0) with multiplicity 1, so the ground state is a unique singlet at −136.
   - First excitation: the 10 at −127. Everything else is ≥ −126.5 (branching bound). **Exact gap 9** on all 2³² states, versus 4.77 for the pair-only quartic.
   - The mirror gap is a Casimir difference along Spin10 ⊂ Spin11 ⊂ Spin12 ⊂ E7.
+
+## Pass 12822
+
+- **Correction (parallel a6262e7e0):** my phase trichotomy missed positive-semidefinite kinetic matrices. The sharp statement is: vacuum-like stress forces C K = 0, rank C ≤ n−4, saturated by the projector Π.
+  - Only the 4 condensate phases must be redundant. The other n−4 may be healthy massless gravitational spectators.
+  - The distance bound is the sharp 1/2, replacing my random-sample 0.63. The paper is corrected.
+- **SMG lattice phase** (`explore_pass12822_smg_lattice.py`): a hopping 10 adds −J X(x)·X(y), so each site is an so(11)/so(10) rotor.
+  - Exact susceptibility χ = 2·27.2/9 = 6.04 per component.
+  - Mean-field symmetric phase for zJχ < 1: on a cubic lattice κ/M₁₀² < 0.028, i.e. the mediator must be localised within a lattice cell.
+- **Family-centre anomaly** (parallel 093d35e62, arithmetic rechecked): complete (27,3) passes the Z3 Dai–Freed conditions, (16,3) alone fails (48 ≡ 3 mod 9), and (10+1,3) supplies 33 ≡ 6. So the exotic D quarks and singlets are required by the centre symmetry. Added to the paper.
+- **Targeted Z6-II:** 48 seed shifts with exactly 3 net quark doublets, each with 100 random Wilson-line variants (4800 models). The k_Y scan is pending.
