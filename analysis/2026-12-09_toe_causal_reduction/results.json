@@ -1,0 +1,1238 @@
+{
+  "mediator": [
+    {
+      "D": 2,
+      "J": -0.6180339887498948,
+      "scaled_J": -1.2360679774997896,
+      "leakage_bound": 0.8,
+      "entangling_time": 1.270800923078815,
+      "signaling_Y_contrast": 1.9034507717981384
+    },
+    {
+      "D": 4,
+      "J": -0.4142135623730951,
+      "scaled_J": -1.6568542494923804,
+      "leakage_bound": 0.5,
+      "entangling_time": 1.8961188979370396,
+      "signaling_Y_contrast": 1.6291223970297604
+    },
+    {
+      "D": 8,
+      "J": -0.2360679774997897,
+      "scaled_J": -1.8885438199983176,
+      "leakage_bound": 0.2,
+      "entangling_time": 3.327000009555078,
+      "signaling_Y_contrast": 1.885197411662678
+    },
+    {
+      "D": 16,
+      "J": -0.12310562561766053,
+      "scaled_J": -1.9696900098825685,
+      "leakage_bound": 0.058823529411764705,
+      "entangling_time": 6.379872239443592,
+      "signaling_Y_contrast": 1.9694317972327144
+    },
+    {
+      "D": 32,
+      "J": -0.06225774829854965,
+      "scaled_J": -1.9922479455535889,
+      "leakage_bound": 0.015384615384615385,
+      "entangling_time": 12.615267735530114,
+      "signaling_Y_contrast": 1.9922308612478314
+    },
+    {
+      "D": 64,
+      "J": -0.031219541881397365,
+      "scaled_J": -1.9980506804094313,
+      "leakage_bound": 0.0038910505836575876,
+      "entangling_time": 25.157260999574103,
+      "signaling_Y_contrast": 1.9980495969972383
+    },
+    {
+      "D": 128,
+      "J": -0.015621187164243433,
+      "scaled_J": -1.9995119570231594,
+      "leakage_bound": 0.000975609756097561,
+      "entangling_time": 50.27775130914557,
+      "signaling_Y_contrast": 1.9995118890619157
+    }
+  ],
+  "KL": {
+    "individual_compressed": [
+      0,
+      0
+    ],
+    "individual_norm": [
+      1,
+      1
+    ],
+    "cross_product": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "second_order_coefficient": -2,
+    "independent_mediator_cross": 0
+  },
+  "embedding": {
+    "phase_functions": 10,
+    "points": 625,
+    "component_checks": 12500,
+    "nonzero_second_order_points": 625,
+    "formal_all_orders_proof_in_report": true,
+    "quadratic_metric_plus_phase_configuration_count": 20,
+    "quadratic_first_class_constraint_count": 18,
+    "quadratic_physical_configuration_count": 2
+  },
+  "modular": [
+    {
+      "N": 4,
+      "m": 1,
+      "defect_rank": 1,
+      "exact_bulk": 3,
+      "relative_operator_defect": 1.875,
+      "universal_lower_bound": 1,
+      "normalized_defect_rank": 0.25
+    },
+    {
+      "N": 4,
+      "m": 2,
+      "defect_rank": 2,
+      "exact_bulk": 2,
+      "relative_operator_defect": 3.75,
+      "universal_lower_bound": 3,
+      "normalized_defect_rank": 0.5
+    },
+    {
+      "N": 4,
+      "m": 3,
+      "defect_rank": 3,
+      "exact_bulk": 1,
+      "relative_operator_defect": 7.5,
+      "universal_lower_bound": 7,
+      "normalized_defect_rank": 0.75
+    },
+    {
+      "N": 8,
+      "m": 1,
+      "defect_rank": 1,
+      "exact_bulk": 7,
+      "relative_operator_defect": 1.9921875,
+      "universal_lower_bound": 1,
+      "normalized_defect_rank": 0.125
+    },
+    {
+      "N": 8,
+      "m": 2,
+      "defect_rank": 2,
+      "exact_bulk": 6,
+      "relative_operator_defect": 3.984375,
+      "universal_lower_bound": 3,
+      "normalized_defect_rank": 0.25
+    },
+    {
+      "N": 8,
+      "m": 3,
+      "defect_rank": 3,
+      "exact_bulk": 5,
+      "relative_operator_defect": 7.96875,
+      "universal_lower_bound": 7,
+      "normalized_defect_rank": 0.375
+    },
+    {
+      "N": 12,
+      "m": 1,
+      "defect_rank": 1,
+      "exact_bulk": 11,
+      "relative_operator_defect": 1.99951171875,
+      "universal_lower_bound": 1,
+      "normalized_defect_rank": 0.08333333333333333
+    },
+    {
+      "N": 12,
+      "m": 2,
+      "defect_rank": 2,
+      "exact_bulk": 10,
+      "relative_operator_defect": 3.9990234375,
+      "universal_lower_bound": 3,
+      "normalized_defect_rank": 0.16666666666666666
+    },
+    {
+      "N": 12,
+      "m": 3,
+      "defect_rank": 3,
+      "exact_bulk": 9,
+      "relative_operator_defect": 7.998046875,
+      "universal_lower_bound": 7,
+      "normalized_defect_rank": 0.25
+    },
+    {
+      "N": 20,
+      "m": 1,
+      "defect_rank": 1,
+      "exact_bulk": 19,
+      "relative_operator_defect": 1.9999980926513672,
+      "universal_lower_bound": 1,
+      "normalized_defect_rank": 0.05
+    },
+    {
+      "N": 20,
+      "m": 2,
+      "defect_rank": 2,
+      "exact_bulk": 18,
+      "relative_operator_defect": 3.9999961853027344,
+      "universal_lower_bound": 3,
+      "normalized_defect_rank": 0.1
+    },
+    {
+      "N": 20,
+      "m": 3,
+      "defect_rank": 3,
+      "exact_bulk": 17,
+      "relative_operator_defect": 7.999992370605469,
+      "universal_lower_bound": 7,
+      "normalized_defect_rank": 0.15
+    },
+    {
+      "N": 32,
+      "m": 1,
+      "defect_rank": 1,
+      "exact_bulk": 31,
+      "relative_operator_defect": 1.9999999995343387,
+      "universal_lower_bound": 1,
+      "normalized_defect_rank": 0.03125
+    },
+    {
+      "N": 32,
+      "m": 2,
+      "defect_rank": 2,
+      "exact_bulk": 30,
+      "relative_operator_defect": 3.9999999990686774,
+      "universal_lower_bound": 3,
+      "normalized_defect_rank": 0.0625
+    },
+    {
+      "N": 32,
+      "m": 3,
+      "defect_rank": 3,
+      "exact_bulk": 29,
+      "relative_operator_defect": 7.999999998137355,
+      "universal_lower_bound": 7,
+      "normalized_defect_rank": 0.09375
+    }
+  ],
+  "anomaly": [
+    {
+      "vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cartan": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 0,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 0,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "cartan": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spin_charge": true,
+      "positive": {
+        "irreps": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "index": 8,
+        "new_anomaly": 0
+      },
+      "negative": {
+        "irreps": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "index": 8,
+        "new_anomaly": 0
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "cartan": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 4,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 4,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "cartan": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "spin_charge": true,
+      "positive": {
+        "irreps": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "index": 40,
+        "new_anomaly": 0
+      },
+      "negative": {
+        "irreps": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "index": 40,
+        "new_anomaly": 0
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "cartan": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 16,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 16,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "cartan": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "index": 12,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "index": 12,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        1,
+        7
+      ],
+      "cartan": [
+        6,
+        4,
+        2,
+        0,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          7,
+          7,
+          1,
+          1
+        ],
+        "index": 112,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          7,
+          7,
+          1,
+          1
+        ],
+        "index": 112,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "cartan": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 8,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "index": 8,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        3,
+        5
+      ],
+      "cartan": [
+        2,
+        4,
+        2,
+        0,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          5,
+          5,
+          3,
+          3
+        ],
+        "index": 48,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          5,
+          5,
+          3,
+          3
+        ],
+        "index": 48,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "cartan": [
+        3,
+        1,
+        3,
+        1,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          5,
+          4,
+          4,
+          1,
+          1,
+          1
+        ],
+        "index": 40,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          5,
+          4,
+          4,
+          1,
+          1,
+          1
+        ],
+        "index": 40,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        2,
+        2,
+        5
+      ],
+      "cartan": [
+        1,
+        1,
+        4,
+        2,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          5,
+          4,
+          4,
+          3
+        ],
+        "index": 44,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          5,
+          4,
+          4,
+          3
+        ],
+        "index": 44,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "cartan": [
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "spin_charge": true,
+      "positive": {
+        "irreps": [
+          4,
+          4,
+          2,
+          2,
+          2,
+          2
+        ],
+        "index": 24,
+        "new_anomaly": 0
+      },
+      "negative": {
+        "irreps": [
+          4,
+          4,
+          2,
+          2,
+          2,
+          2
+        ],
+        "index": 24,
+        "new_anomaly": 0
+      }
+    },
+    {
+      "vector": [
+        1,
+        9
+      ],
+      "cartan": [
+        8,
+        6,
+        4,
+        2,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          11,
+          5
+        ],
+        "index": 240,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          11,
+          5
+        ],
+        "index": 240,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "cartan": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ],
+        "index": 20,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ],
+        "index": 20,
+        "new_anomaly": null
+      }
+    },
+    {
+      "vector": [
+        3,
+        7
+      ],
+      "cartan": [
+        2,
+        6,
+        4,
+        2,
+        0
+      ],
+      "spin_charge": true,
+      "positive": {
+        "irreps": [
+          8,
+          6,
+          2
+        ],
+        "index": 120,
+        "new_anomaly": 0
+      },
+      "negative": {
+        "irreps": [
+          8,
+          6,
+          2
+        ],
+        "index": 120,
+        "new_anomaly": 0
+      }
+    },
+    {
+      "vector": [
+        5,
+        5
+      ],
+      "cartan": [
+        4,
+        2,
+        4,
+        2,
+        0
+      ],
+      "spin_charge": false,
+      "positive": {
+        "irreps": [
+          7,
+          5,
+          3,
+          1
+        ],
+        "index": 80,
+        "new_anomaly": null
+      },
+      "negative": {
+        "irreps": [
+          7,
+          5,
+          3,
+          1
+        ],
+        "index": 80,
+        "new_anomaly": null
+      }
+    }
+  ],
+  "heat": [
+    {
+      "xi": 0,
+      "expected_sphere_a1": 2,
+      "rows": [
+        {
+          "t": 0.02,
+          "a1": 2.039140308526277
+        },
+        {
+          "t": 0.01,
+          "a1": 2.019451267697736
+        },
+        {
+          "t": 0.005,
+          "a1": 2.009696090937574
+        },
+        {
+          "t": 0.002,
+          "a1": 2.003871368865595
+        },
+        {
+          "t": 0.001,
+          "a1": 2.0019345084105744
+        }
+      ],
+      "balanced_32_scalars_16_Weyl_curvature_weight": 8
+    },
+    {
+      "xi": 0.16666666666666666,
+      "expected_sphere_a1": 0,
+      "rows": [
+        {
+          "t": 0.02,
+          "a1": -0.001343569001971412
+        },
+        {
+          "t": 0.01,
+          "a1": -0.0006692159194798819
+        },
+        {
+          "t": 0.005,
+          "a1": -0.0003339694474080446
+        },
+        {
+          "t": 0.002,
+          "a1": -0.00013343499649653978
+        },
+        {
+          "t": 0.001,
+          "a1": -0.00006669207364140561
+        }
+      ],
+      "balanced_32_scalars_16_Weyl_curvature_weight": 2.666666666666667
+    },
+    {
+      "xi": 0.25,
+      "expected_sphere_a1": -1,
+      "rows": [
+        {
+          "t": 0.02,
+          "a1": -0.9913832992154592
+        },
+        {
+          "t": 0.01,
+          "a1": -0.9956791821930433
+        },
+        {
+          "t": 0.005,
+          "a1": -0.9978364652312832
+        },
+        {
+          "t": 0.002,
+          "a1": -0.9991338347269951
+        },
+        {
+          "t": 0.001,
+          "a1": -0.9995667920383866
+        }
+      ],
+      "balanced_32_scalars_16_Weyl_curvature_weight": 0
+    },
+    {
+      "xi": 0.3333333333333333,
+      "expected_sphere_a1": -2,
+      "rows": [
+        {
+          "t": 0.02,
+          "a1": -1.9618189292917143
+        },
+        {
+          "t": 0.01,
+          "a1": -1.9807886338808922
+        },
+        {
+          "t": 0.005,
+          "a1": -1.9903638965621973
+        },
+        {
+          "t": 0.002,
+          "a1": -1.9961382303269048
+        },
+        {
+          "t": 0.001,
+          "a1": -1.9980678914895966
+        }
+      ],
+      "balanced_32_scalars_16_Weyl_curvature_weight": -2.666666666666666
+    }
+  ],
+  "code": {
+    "parameters": [
+      4,
+      2,
+      2
+    ],
+    "detected_single_Paulis": 12,
+    "logical_masks": [
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ]
+  },
+  "causal": [
+    {
+      "length": 11,
+      "t": 0,
+      "reachable_sites": [
+        0
+      ],
+      "auxiliary_shortcut_site": 5,
+      "outside_cone": true
+    },
+    {
+      "length": 11,
+      "t": 1,
+      "reachable_sites": [
+        1,
+        10
+      ],
+      "auxiliary_shortcut_site": 5,
+      "outside_cone": true
+    },
+    {
+      "length": 11,
+      "t": 2,
+      "reachable_sites": [
+        2,
+        9
+      ],
+      "auxiliary_shortcut_site": 5,
+      "outside_cone": true
+    },
+    {
+      "length": 21,
+      "t": 0,
+      "reachable_sites": [
+        0
+      ],
+      "auxiliary_shortcut_site": 10,
+      "outside_cone": true
+    },
+    {
+      "length": 21,
+      "t": 1,
+      "reachable_sites": [
+        1,
+        20
+      ],
+      "auxiliary_shortcut_site": 10,
+      "outside_cone": true
+    },
+    {
+      "length": 21,
+      "t": 2,
+      "reachable_sites": [
+        2,
+        19
+      ],
+      "auxiliary_shortcut_site": 10,
+      "outside_cone": true
+    },
+    {
+      "length": 21,
+      "t": 3,
+      "reachable_sites": [
+        3,
+        18
+      ],
+      "auxiliary_shortcut_site": 10,
+      "outside_cone": true
+    },
+    {
+      "length": 21,
+      "t": 4,
+      "reachable_sites": [
+        4,
+        17
+      ],
+      "auxiliary_shortcut_site": 10,
+      "outside_cone": true
+    },
+    {
+      "length": 21,
+      "t": 5,
+      "reachable_sites": [
+        5,
+        16
+      ],
+      "auxiliary_shortcut_site": 10,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 0,
+      "reachable_sites": [
+        0
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 1,
+      "reachable_sites": [
+        1,
+        40
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 2,
+      "reachable_sites": [
+        2,
+        39
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 3,
+      "reachable_sites": [
+        3,
+        38
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 4,
+      "reachable_sites": [
+        4,
+        37
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 5,
+      "reachable_sites": [
+        5,
+        36
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 6,
+      "reachable_sites": [
+        6,
+        35
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 7,
+      "reachable_sites": [
+        7,
+        34
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 8,
+      "reachable_sites": [
+        8,
+        33
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 9,
+      "reachable_sites": [
+        9,
+        32
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    },
+    {
+      "length": 41,
+      "t": 10,
+      "reachable_sites": [
+        10,
+        31
+      ],
+      "auxiliary_shortcut_site": 20,
+      "outside_cone": true
+    }
+  ]
+}
