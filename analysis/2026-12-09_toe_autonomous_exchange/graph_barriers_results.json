@@ -1,0 +1,51 @@
+{
+  "trap": 15804,
+  "trapEnergy": 38,
+  "trapToGround": {
+    "energy": 40,
+    "relative": 2
+  },
+  "allGroundMixing": {
+    "energy": 38,
+    "relative": 47
+  },
+  "gibbs": [
+    {
+      "beta": 0,
+      "groundProbability": 0.00030517578125,
+      "partitionShifted": 32768,
+      "detailedBalanceResidual": 0
+    },
+    {
+      "beta": 0.05,
+      "groundProbability": 0.029160506961384173,
+      "partitionShifted": 342.9295661163405,
+      "detailedBalanceResidual": 4.163336342344337e-17
+    },
+    {
+      "beta": 0.1,
+      "groundProbability": 0.17315462838344756,
+      "partitionShifted": 57.75184927690869,
+      "detailedBalanceResidual": 6.938893903907228e-18
+    },
+    {
+      "beta": 0.2,
+      "groundProbability": 0.4486506718143687,
+      "partitionShifted": 22.289056114770617,
+      "detailedBalanceResidual": 1.3552527156068805e-19
+    },
+    {
+      "beta": 0.5,
+      "groundProbability": 0.9009870642216256,
+      "partitionShifted": 11.098938483250178,
+      "detailedBalanceResidual": 1.2924697071141057e-26
+    },
+    {
+      "beta": 1,
+      "groundProbability": 0.9979912673609641,
+      "partitionShifted": 10.02012775767415,
+      "detailedBalanceResidual": 1.504632769052528e-36
+    }
+  ],
+  "proof": "Exact graph energies over all 32768 six-vertex graphs. Threshold connectivity under single-edge flips yields minimax barrier by binary search over integer energy levels; reversible Metropolis kernel with uniform flip proposals and rejection has detailed balance and unique finite-temperature Gibbs distribution, irreducible at finite beta. This is thermal stochastic topology evolution, not unitary quantum gravity or continuum dimension selection."
+}

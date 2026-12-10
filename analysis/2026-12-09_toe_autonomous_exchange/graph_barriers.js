@@ -1,0 +1,12 @@
+function graphBarriers(){
+const ck=(v,m)=>{if(!v)throw Error(m)},E=[];for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)E.push([i,j]);let energy=[];
+for(let m=0;m<32768;m++){let A=Array.from({length:6},()=>Array(6).fill(0)),d=Array(6).fill(0);for(let k=0;k<E.length;k++)if(m>>k&1){let [i,j]=E[k];A[i][j]=A[j][i]=1;d[i]++;d[j]++;}let seen=new Set(),components=0;for(let root=0;root<6;root++)if(!seen.has(root)){components++;let C=new Set([root]);for(let i of C)for(let j=0;j<6;j++)if(A[i][j])C.add(j);for(let i of C)seen.add(i);}let t=0,s=0;for(let i=0;i<6;i++)for(let j=i+1;j<6;j++){let c=A[i].reduce((s,x,k)=>s+x*A[j][k],0);t+=c*A[i][j];s+=c*(c-1)/2;}energy[m]=20*d.reduce((s,x)=>s+(x-3)**2,0)+20*(components-1)+t/3-s/2;}
+const ground=energy.map((e,i)=>e===-9?i:-1).filter(i=>i>=0),levels=[...new Set(energy)].sort((a,b)=>a-b);
+let trap=32767;for(;;){let next=trap;for(let k=0;k<15;k++)if(energy[trap^(1<<k)]<energy[next])next=trap^(1<<k);if(next===trap)break;trap=next;}
+function reach(start,threshold){let seen=new Set([start]);for(let m of seen)for(let k=0;k<15;k++){let q=m^(1<<k);if(energy[q]<=threshold&&!seen.has(q))seen.add(q);}return seen;}
+function barrier(start,predicate){let lo=0,hi=levels.length-1;while(lo<hi){let mid=(lo+hi)>>1;if(levels[mid]>=energy[start]&&predicate(reach(start,levels[mid])))hi=mid;else lo=mid+1;}return {energy:levels[lo],relative:levels[lo]-energy[start]};}
+let b1=barrier(trap,S=>ground.some(g=>S.has(g))),b2=barrier(ground[0],S=>ground.every(g=>S.has(g)));
+let gibbs=[];for(let beta of [0,.05,.1,.2,.5,1]){let weights=energy.map(e=>Math.exp(-beta*(e+9))),Z=weights.reduce((a,b)=>a+b,0),max=0;for(let m=0;m<32768;m++)for(let k=0;k<15;k++){let q=m^(1<<k),a=weights[m]*Math.min(1,Math.exp(-beta*(energy[q]-energy[m]))),b=weights[q]*Math.min(1,Math.exp(-beta*(energy[m]-energy[q])));max=Math.max(max,Math.abs(a-b));}ck(max<1e-12,"balance");gibbs.push({beta,groundProbability:ground.length/Z,partitionShifted:Z,detailedBalanceResidual:max});}
+return {trap,trapEnergy:energy[trap],trapToGround:b1,allGroundMixing:b2,gibbs,proof:"Exact graph energies over all 32768 six-vertex graphs. Threshold connectivity under single-edge flips yields minimax barrier by binary search over integer energy levels; reversible Metropolis kernel with uniform flip proposals and rejection has detailed balance and unique finite-temperature Gibbs distribution, irreducible at finite beta. This is thermal stochastic topology evolution, not unitary quantum gravity or continuum dimension selection."};
+}
+console.log(JSON.stringify(graphBarriers(),null,2));
