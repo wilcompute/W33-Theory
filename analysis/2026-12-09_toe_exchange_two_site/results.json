@@ -1,0 +1,169 @@
+{
+  "harmonic_dimensions": [
+    1,
+    10,
+    54,
+    210,
+    660,
+    1782,
+    4290,
+    9438,
+    19305
+  ],
+  "raising_norms": [
+    136,
+    113.4,
+    95,
+    78.57142857142857,
+    63,
+    47.66666666666667,
+    32.199999999999996,
+    16.363636363636367,
+    -1.7763568394002505e-15
+  ],
+  "lowering_norms": [
+    0,
+    13.6,
+    21,
+    24.428571428571427,
+    25,
+    23.333333333333332,
+    19.800000000000004,
+    14.636363636363633,
+    8.000000000000002
+  ],
+  "bond_offdiag_squared": [
+    1849.6,
+    2381.4,
+    2320.714285714286,
+    1964.2857142857142,
+    1470,
+    943.8000000000003,
+    471.29090909090894,
+    130.90909090909096
+  ],
+  "second_order": -102.75555555555555,
+  "fourth_order": 246.73067764060352,
+  "points": [
+    {
+      "t": 0,
+      "singlet_energy": 0,
+      "singlet_gap": 18,
+      "perturbation4": 0,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 9
+    },
+    {
+      "t": 0.001,
+      "singlet_energy": -0.00010275530882630452,
+      "singlet_gap": 18.000097265230306,
+      "perturbation4": -0.0001027553088248779,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 8.864
+    },
+    {
+      "t": 0.005,
+      "singlet_energy": -0.0025687347045020518,
+      "singlet_gap": 18.00243137504323,
+      "perturbation4": -0.0025687346822153632,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 8.32
+    },
+    {
+      "t": 0.01,
+      "singlet_energy": -0.010273089674312225,
+      "singlet_gap": 18.009722305846914,
+      "perturbation4": -0.01027308824877915,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 7.64
+    },
+    {
+      "t": 0.02,
+      "singlet_energy": -0.041062836339961134,
+      "singlet_gap": 18.038838241271367,
+      "perturbation4": -0.04106274531379973,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 6.279999999999999
+    },
+    {
+      "t": 0.03,
+      "singlet_energy": -0.09228118107535413,
+      "singlet_gap": 18.087195869837913,
+      "perturbation4": -0.0922801481511111,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 4.92
+    },
+    {
+      "t": 0.04,
+      "singlet_energy": -0.16378303147711074,
+      "singlet_gap": 18.15454528705251,
+      "perturbation4": -0.16377725835412893,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 3.5599999999999996
+    },
+    {
+      "t": 0.05,
+      "singlet_energy": -0.2553686972038621,
+      "singlet_gap": 18.24054345584242,
+      "perturbation4": -0.25534682215363513,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 2.1999999999999993
+    },
+    {
+      "t": 0.06,
+      "singlet_energy": -0.3667871591137767,
+      "singlet_gap": 18.34476069001336,
+      "perturbation4": -0.3667223704177778,
+      "full_ground_guaranteed": true,
+      "full_gap_lower": 0.8399999999999999
+    },
+    {
+      "t": 0.08,
+      "singlet_energy": -0.6478861563321254,
+      "singlet_gap": 18.60574867366855,
+      "perturbation4": -0.6475294669993964,
+      "full_ground_guaranteed": false,
+      "full_gap_lower": null
+    },
+    {
+      "t": 0.1,
+      "singlet_energy": -1.0042089919836832,
+      "singlet_gap": 18.93266239109422,
+      "perturbation4": -1.0028824877914952,
+      "full_ground_guaranteed": false,
+      "full_gap_lower": null
+    },
+    {
+      "t": 0.2,
+      "singlet_energy": -3.7859879532791965,
+      "singlet_gap": 21.347814932505976,
+      "perturbation4": -3.7154531379972564,
+      "full_ground_guaranteed": false,
+      "full_gap_lower": null
+    },
+    {
+      "t": 0.5,
+      "singlet_energy": -18.542114592369234,
+      "singlet_gap": 31.519611849513975,
+      "perturbation4": -10.268221536351167,
+      "full_ground_guaranteed": false,
+      "full_gap_lower": null
+    },
+    {
+      "t": 1,
+      "singlet_energy": -51.89053909369242,
+      "singlet_gap": 48.12544384711372,
+      "perturbation4": 143.97512208504799,
+      "full_ground_guaranteed": false,
+      "full_gap_lower": null
+    }
+  ],
+  "normalization": {
+    "J2": 136,
+    "X2": 272,
+    "t_over_parallel_J": 2
+  },
+  "cubic_RPA_t": 0.05514705882352942,
+  "parallel_J": 0.02757352941176471,
+  "first_order_band_t": 0.11029411764705883
+}
