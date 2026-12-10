@@ -1,0 +1,74 @@
+[
+  {
+    "c": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "localOrders": [
+      7200,
+      7200
+    ],
+    "middle": 24,
+    "intersection": 96,
+    "fail": [
+      [
+        15,
+        30,
+        96,
+        24
+      ]
+    ],
+    "cosetPermutationImage": 24,
+    "cosetKernel": 4,
+    "middleNormal": false,
+    "extraWitness": [
+      1,
+      567,
+      16,
+      354,
+      256
+    ],
+    "kernelOrders": {
+      "1": 1,
+      "2": 3
+    }
+  },
+  {
+    "c": [
+      2,
+      1,
+      1,
+      3
+    ],
+    "localOrders": [
+      7200,
+      7200
+    ],
+    "middle": 24,
+    "intersection": 96,
+    "fail": [
+      [
+        15,
+        30,
+        96,
+        24
+      ]
+    ],
+    "cosetPermutationImage": 24,
+    "cosetKernel": 4,
+    "middleNormal": false,
+    "extraWitness": [
+      1,
+      823,
+      16,
+      610,
+      256
+    ],
+    "kernelOrders": {
+      "1": 1,
+      "2": 3
+    }
+  }
+]
