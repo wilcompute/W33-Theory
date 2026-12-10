@@ -310,3 +310,4 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Bruhat–Tits realisation** (`explore_pass12829_c3tilde_residues.py`): the Sp6(Q3) building has C̃3 type and 3D Euclidean apartments. Edges of types {0,1} and {2,3} carry C2 residues, the order-3 generalized quadrangles W(3,3) and Q(4,3); edge {0,3} carries PG(2,3).
   - So 3D space is an apartment whose thick edge structure is W(3,3).
   - Caveat (parallel): local balls can't certify macroscopic dimension (Z²×C_M ≅ Z³ locally); the global Casimir term must do that.
+- Parallel e613b357d: over F_p, isotropic momenta (≈1/p of all; every 3-nonzero-component k over F3) keep 2 canonical pairs but have a nilpotent constraint-preserving flow. Paper caveat: oscillator gravitons need large-N links. Also: pure Golay marginal incompatible with a unique two-site ground state; gap–fidelity bound Δ/Λ ≤ 4√ε/(1−4ε).
