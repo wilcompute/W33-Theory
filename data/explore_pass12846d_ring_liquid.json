@@ -1,0 +1,35 @@
+{
+ "tiling_to_tiling_flips_from_orbit_reps": 0,
+ "degree_mean": 123.75506666666666,
+ "degree_std": 6.886942306197206,
+ "degree_autocorrelation": {
+  "1": 0.7218055508466649,
+  "2": 0.5267162610079066,
+  "5": 0.22206222291365477,
+  "10": 0.06154544441920514,
+  "20": 0.013967580846767236,
+  "50": 0.002338337766692581,
+  "100": -0.001189424732680733,
+  "200": 0.009760615732114144,
+  "400": -0.01546410895716697
+ },
+ "integrated_autocorrelation_hops": 3.2366707751276356,
+ "gap_estimate_over_t": 38.23529647119778,
+ "flippability_p": 0.07636790123456791,
+ "connected_correlation": {
+  "share_edge": -0.001531062310327949,
+  "share_vertex_only": 0.0030085066293418007,
+  "disjoint": -4.570939081606201e-06,
+  "n": [
+   15890,
+   7978,
+   36092
+  ]
+ },
+ "variational": {
+  "tiling_superposition_energy_over_t": 0.0,
+  "uniform_superposition_energy_over_t": -123.75506666666666,
+  "perron_energy_over_t": -124.73,
+  "note": "<A> on the uniform-over-ground-states trial equals the mean degree"
+ }
+}

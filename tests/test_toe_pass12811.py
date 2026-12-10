@@ -400,3 +400,26 @@ def test_pass12845_fcc27_in_e6_and_perron_liquid():
     assert d["E7_at_2"]["image_order"] == 1451520
     m = load("explore_pass12845b_flip_perron_dmc.json")["perron_mc"]
     assert m["distinct_final_states"] > 100 and m["mean_pairwise_hamming"] > 60 and abs(m["degree_mean"] - 124) < 5
+
+def test_pass12846_e6_isomorphism_spreads_family_liquid():
+    a = load("explore_pass12846_e6_iso_and_A5.json")
+    assert a["H_action_faithful"] and a["conjugated_to_signed_permutations"] and a["translation_Z3_subgroups"] == 13
+    assert a["Z3_types_by_support"] == {"1": 3, "2": 6, "3": 4}
+    b = load("explore_pass12846b_A5_orbit_geometry.json")
+    for v in b["spreads"].values():
+        assert v["A5_suborbits_on_spread"] == [1, 3, 6] and v["orbital_graph_is_petersen"] and v["spread_stabiliser_order"] == 1440
+    c = b["spread_root_correspondence"]
+    assert c["root_section_sizes"] == [10] and c["root_section_is_ovoid"] and c["spread_orbit_size_under_W(E6)"] == 36 == c["spread_orbit_meets_sections"]
+    f = {(e["diagram"], e["p"]): e for e in load("explore_pass12846c_radical_family.json")}
+    assert f[("E6=T233", 3)]["singular_points"] == 40 and f[("E7=T234", 2)]["group_order"] == 1451520
+    assert f[("E8=T235", 2)]["group_order"] == 348364800 and f[("E8=T235", 2)]["singular_points"] == 135
+    assert f[("T334", 3)]["group_order"] == 4585351680 and f[("T334", 3)]["singular_points"] == 364
+    assert f[("T245", 2)]["group_order"] == 47377612800 and f[("E10=T237", 2)]["singular_points"] == 527
+    d = load("explore_pass12846d_ring_liquid.json")
+    assert d["tiling_to_tiling_flips_from_orbit_reps"] == 0 and d["integrated_autocorrelation_hops"] < 10
+    assert abs(d["connected_correlation"]["disjoint"]) < 1e-3
+
+def test_pass12846e_yukawas():
+    y = load("explore_pass12846e_yukawa_higher_order.json")
+    assert y["M4987"]["order4_up_allowed"] == 0 and len(y["M4987"]["order4_down_allowed"]) == 5
+    assert len(y["M2317"]["allowed"]) == 4

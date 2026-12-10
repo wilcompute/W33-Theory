@@ -1,0 +1,80 @@
+{
+ "H_action_faithful": true,
+ "conjugated_to_signed_permutations": true,
+ "conjugator": [
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ]
+ ],
+ "isomorphism": "Stab_W(E6)(line) = T x| H with T = Z3^3 regular on the 27 opposite lines and H acting on T as B3 on F3^3 -> isomorphic to affine B3 mod 3 = (D3/3D3) x| B3",
+ "translation_Z3_subgroups": 13,
+ "Z3_types_by_support": {
+  "1": 3,
+  "2": 6,
+  "3": 4
+ },
+ "involutions": 891,
+ "order3": 800,
+ "A5_classes_by_orbit_invariants": [
+  {
+   "on_W33_lines_40": [
+    10,
+    30
+   ],
+   "on_W33_points_40": [
+    20,
+    20
+   ],
+   "on_root_points_36": [
+    1,
+    5,
+    10,
+    10,
+    10
+   ],
+   "on_other_45": [
+    5,
+    5,
+    15,
+    20
+   ],
+   "count": 3785
+  },
+  {
+   "on_W33_lines_40": [
+    5,
+    5,
+    10,
+    20
+   ],
+   "on_W33_points_40": [
+    20,
+    20
+   ],
+   "on_root_points_36": [
+    1,
+    10,
+    10,
+    15
+   ],
+   "on_other_45": [
+    5,
+    10,
+    30
+   ],
+   "count": 216
+  }
+ ]
+}

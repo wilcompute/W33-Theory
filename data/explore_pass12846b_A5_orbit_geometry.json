@@ -1,0 +1,116 @@
+{
+ "A5_line_orbit_geometry": {
+  "(10, 30)": {
+   "10_0": {
+    "size": 10,
+    "concurrency_degrees": [
+     0
+    ],
+    "edges": 0,
+    "is_petersen": false,
+    "complement_is_petersen": false
+   },
+   "30_1": {
+    "size": 30,
+    "concurrency_degrees": [
+     8
+    ],
+    "edges": 120
+   }
+  },
+  "(5, 5, 10, 20)": {
+   "10_0": {
+    "size": 10,
+    "concurrency_degrees": [
+     0
+    ],
+    "edges": 0,
+    "is_petersen": false,
+    "complement_is_petersen": false
+   },
+   "5_1": {
+    "size": 5,
+    "concurrency_degrees": [
+     0
+    ],
+    "edges": 0,
+    "pairwise_disjoint": true
+   },
+   "20_2": {
+    "size": 20,
+    "concurrency_degrees": [
+     6
+    ],
+    "edges": 60
+   },
+   "5_3": {
+    "size": 5,
+    "concurrency_degrees": [
+     0
+    ],
+    "edges": 0,
+    "pairwise_disjoint": true
+   }
+  }
+ },
+ "spreads": {
+  "(10, 30)": {
+   "A5_suborbits_on_spread": [
+    1,
+    3,
+    6
+   ],
+   "orbital_graph_is_petersen": true,
+   "spread_stabiliser_order": 1440,
+   "spread_stabiliser_element_orders": {
+    "1": 1,
+    "2": 151,
+    "3": 80,
+    "4": 360,
+    "5": 144,
+    "6": 560,
+    "10": 144
+   }
+  },
+  "(5, 5, 10, 20)": {
+   "A5_suborbits_on_spread": [
+    1,
+    3,
+    6
+   ],
+   "orbital_graph_is_petersen": true,
+   "spread_stabiliser_order": 1440,
+   "spread_stabiliser_element_orders": {
+    "1": 1,
+    "2": 151,
+    "3": 80,
+    "4": 360,
+    "5": 144,
+    "6": 560,
+    "10": 144
+   }
+  }
+ },
+ "spread_root_correspondence": {
+  "(10, 30)": {
+   "root_points_with_perp_section_equal_spread": 1,
+   "other_points_with_perp_section_equal_spread": 0,
+   "spread_spans_dim": 4
+  },
+  "(5, 5, 10, 20)": {
+   "root_points_with_perp_section_equal_spread": 1,
+   "other_points_with_perp_section_equal_spread": 0,
+   "spread_spans_dim": 4
+  },
+  "root_section_sizes": [
+   10
+  ],
+  "other_section_sizes": [
+   16
+  ],
+  "root_section_is_ovoid": true,
+  "spread_orbit_size_under_W(E6)": 36,
+  "elliptic_section_ovoids": 36,
+  "spread_orbit_meets_sections": 36
+ }
+}
