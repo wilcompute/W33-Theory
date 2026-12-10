@@ -103,3 +103,9 @@ def test_exceptional_chains_share_one_e8():
     assert d["e6_roots"] == 72 and d["e7_roots"] == 126 and d["e6_inside_e7"]
     assert d["spin12_roots"] == 60 and d["so10_roots"] == 40 - 10 and d["so10_inside_spin12"]
     assert d["evi_tangent_roots"] == 64 and sorted(d["evi_tangent_by_E6_U1_charge"].values()) == [32, 32]
+
+def test_free_embedding_field_space_reading():
+    d = load("explore_pass12820_field_space_embedding.json")
+    assert d["field_space_metric_equals_eta"] and d["normal_dim"] == 20 and d["phase_normal_dim"] == 10
+    assert d["phase_normals_max_first_order_delta_g"] == 0
+    assert d["physical_modes_mod_4_gauge"] == {"timelike": 0, "spacelike": 0, "null": 2}

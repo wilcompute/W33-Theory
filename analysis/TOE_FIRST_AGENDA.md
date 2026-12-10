@@ -181,3 +181,14 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - "Full rank" now reads "full structural rank" (generic coefficients) in the paper.
 - **Honest status:** this is not yet a complete TOE.
   - Open: decoupling the mirror family in the interacting 3+1D theory (correlated dynamics, not self-energy insertion); a dynamical selection of the Lorentzian solder field; k_Y = 4/3 in an explicit string model; fixing ε.
+
+## Pass 12820 — free embedding as ten complex fields; birefringence protected by cubic symmetry
+
+- `explore_pass12820_field_space_embedding.py` (exact sympy):
+  - The parallel's 24-D free embedding equals ten complex fields φ_k = ρ_k e^{iθ_k} on spacetime, in the crystal condensate θ_k = ω k·x. The metric is g = M + Σ(dρ² + ρ² dθ²).
+  - The 20 normals split into 10 amplitude + 10 phase. Phase normals give δg = 0 exactly at first order: the invisible sector is the phase sector, with zero quadratic Einstein–Hilbert kinetic matrix (strongly coupled).
+  - The amplitude-sector symbol has rank 6/6/4, so 0/0/2 physical modes: gravitons on the intrinsic cone.
+  - So causal shortcuts are paths in field space. Only fields propagating in the ambient are constrained by the parallel's theorem.
+  - The free scale ω has a natural candidate in the link lattice: ω ~ 2π/a, a = l_p√(32πS).
+- Birefringence (parallel's open gate): the cubic point symmetry of our light-cone lattice forbids all 10 birefringent components at dimension 4. Spin 2 → E⊕T₂ and spin 1 → T₁ have no invariant; only the isotropic trace remains, and the common-cone condition removes it.
+- Paper: "What spacetime must add" extended; Euler characteristic 63 noted as a consequence of equal rank, not an independent check; birefringence paragraph added to the light-cone section.
