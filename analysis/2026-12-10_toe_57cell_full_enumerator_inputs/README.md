@@ -1,0 +1,2 @@
+# Triple-orbit enumeration through input weight9
+Enumerate all 3-subsets of57 vertices into orbits under actual PSL2(19) generators. For input weight w, count supports containing a representative triple; multiply by its orbit size and divide by binom(w,3). Compute exact half-weight table for w8,9, extending previous w<=7. Duality gives full coefficients through weight18 and shadow coefficients through18. These suffice with Gleason theorem and shadow zeros to solve complete enumerator. All counts exact integers within JS safe integer range.
