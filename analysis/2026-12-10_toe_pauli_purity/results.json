@@ -1,0 +1,838 @@
+{
+  "baseline": {
+    "hist": {
+      "0": 2020,
+      "4": 27
+    },
+    "excess": 405,
+    "fail": 27,
+    "worst": 4,
+    "deficits": [
+      221,
+      235,
+      246,
+      350,
+      365,
+      371,
+      411,
+      430,
+      437,
+      599,
+      679,
+      753,
+      783,
+      857,
+      937,
+      1127,
+      1167,
+      1260,
+      1303,
+      1396,
+      1436,
+      1613,
+      1685,
+      1752,
+      1829,
+      1896,
+      1968
+    ]
+  },
+  "endpointCount": 90,
+  "best": {
+    "cfg": [
+      164,
+      164,
+      160,
+      2,
+      50,
+      50
+    ],
+    "hist": {
+      "0": 1912,
+      "1": 108,
+      "3": 27
+    },
+    "excess": 297,
+    "fail": 135,
+    "worst": 3,
+    "deficits": [
+      221,
+      235,
+      246,
+      350,
+      365,
+      371,
+      411,
+      430,
+      437,
+      599,
+      603,
+      606,
+      619,
+      621,
+      629,
+      630,
+      667,
+      669,
+      679,
+      685,
+      686,
+      691,
+      694,
+      715,
+      717,
+      723,
+      726,
+      741,
+      742,
+      753,
+      783,
+      797,
+      798,
+      811,
+      814,
+      819,
+      821,
+      843,
+      846,
+      853,
+      854,
+      857,
+      867,
+      869,
+      909,
+      910,
+      915,
+      917,
+      931,
+      934,
+      937,
+      1117,
+      1118,
+      1127,
+      1131,
+      1134,
+      1139,
+      1141,
+      1167,
+      1179,
+      1182,
+      1195,
+      1197,
+      1205,
+      1206,
+      1227,
+      1230,
+      1237,
+      1238,
+      1251,
+      1253,
+      1260,
+      1303,
+      1307,
+      1309,
+      1325,
+      1326,
+      1331,
+      1334,
+      1357,
+      1358,
+      1363,
+      1365,
+      1379,
+      1382,
+      1396,
+      1419,
+      1421,
+      1427,
+      1430,
+      1436,
+      1445,
+      1446,
+      1613,
+      1626,
+      1628,
+      1641,
+      1642,
+      1649,
+      1652,
+      1685,
+      1689,
+      1690,
+      1705,
+      1708,
+      1714,
+      1716,
+      1737,
+      1738,
+      1746,
+      1748,
+      1752,
+      1761,
+      1764,
+      1817,
+      1820,
+      1829,
+      1834,
+      1836,
+      1841,
+      1842,
+      1866,
+      1868,
+      1873,
+      1876,
+      1889,
+      1890,
+      1896,
+      1929,
+      1932,
+      1937,
+      1938,
+      1954,
+      1956,
+      1968
+    ]
+  },
+  "endpointHistogram": {
+    "297": 3,
+    "315": 6,
+    "369": 6,
+    "405": 9,
+    "414": 24,
+    "429": 36,
+    "702": 6
+  },
+  "endpoints": [
+    {
+      "edge": 0,
+      "Pauli": 1,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 2,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 3,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 4,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 5,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 6,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 7,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 8,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 9,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 10,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 11,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 12,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 13,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 14,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 0,
+      "Pauli": 15,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 1,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 2,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 3,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 4,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 5,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 6,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 7,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 8,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 9,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 10,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 11,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 12,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 13,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 14,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 1,
+      "Pauli": 15,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 1,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 2,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 3,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 4,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 5,
+      "excess": 702,
+      "fail": 324,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 6,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 7,
+      "excess": 702,
+      "fail": 324,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 8,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 9,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 10,
+      "excess": 702,
+      "fail": 324,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 11,
+      "excess": 702,
+      "fail": 324,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 12,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 13,
+      "excess": 702,
+      "fail": 324,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 14,
+      "excess": 702,
+      "fail": 324,
+      "worst": 4
+    },
+    {
+      "edge": 2,
+      "Pauli": 15,
+      "excess": 405,
+      "fail": 27,
+      "worst": 4
+    },
+    {
+      "edge": 3,
+      "Pauli": 1,
+      "excess": 297,
+      "fail": 135,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 2,
+      "excess": 315,
+      "fail": 153,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 3,
+      "excess": 315,
+      "fail": 153,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 4,
+      "excess": 315,
+      "fail": 153,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 5,
+      "excess": 369,
+      "fail": 207,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 6,
+      "excess": 315,
+      "fail": 153,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 7,
+      "excess": 369,
+      "fail": 207,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 8,
+      "excess": 297,
+      "fail": 135,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 9,
+      "excess": 297,
+      "fail": 135,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 10,
+      "excess": 369,
+      "fail": 207,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 11,
+      "excess": 369,
+      "fail": 207,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 12,
+      "excess": 315,
+      "fail": 153,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 13,
+      "excess": 369,
+      "fail": 207,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 14,
+      "excess": 369,
+      "fail": 207,
+      "worst": 3
+    },
+    {
+      "edge": 3,
+      "Pauli": 15,
+      "excess": 315,
+      "fail": 153,
+      "worst": 3
+    },
+    {
+      "edge": 4,
+      "Pauli": 1,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 2,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 3,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 4,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 5,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 6,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 7,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 8,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 9,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 10,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 11,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 12,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 13,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 14,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 4,
+      "Pauli": 15,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 1,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 2,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 3,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 4,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 5,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 6,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 7,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 8,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 9,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 10,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 11,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 12,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 13,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 14,
+      "excess": 414,
+      "fail": 180,
+      "worst": 4
+    },
+    {
+      "edge": 5,
+      "Pauli": 15,
+      "excess": 429,
+      "fail": 195,
+      "worst": 4
+    }
+  ],
+  "proof": "purity affine in sin^2(2 theta) for single Pauli rotation; positive sum of products of squared Pauli transfer entries for all bonds"
+}
