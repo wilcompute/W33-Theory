@@ -88,3 +88,18 @@ Spin-1/2 GFMC at L = 14 is still photon-like: g² = 4.5 ± 0.4 at the smallest q
 5. **Instanton flavour** (`explore_pass12813_instanton_koide.py`). The Koide circulant comes out at T = 0.262 + 1.330i, so the phase 2/9 is a Kähler-modulus value. The quark B-field ratios are 1 : 0.54 : 0.42, not a halving.
 
 Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assumes SUSY is broken near M_s.
+
+## Pass 12814
+
+- **Couplings of the explicit 3-generation model** (`explore_pass12814_couplings.py`).
+  - All four E6 components of 27³ survive the space-group rule and 16D charge conservation.
+  - The space-group rule gives the texture: O(1) at one fixed point, instanton-suppressed across the three points, zero otherwise.
+  - With the Higgs at one point, each sector has one heavy family and two light ones.
+- **Proton decay decides the threshold mechanism** (`explore_pass12814_dkl_twoloop.py`).
+  - QQD and QLD^c are allowed at O(1), so light D quarks are excluded: λλ ≲ 10⁻⁸ at 10^12 GeV.
+  - The one-loop light-state fix does not survive two loops: 2Q′+3D closes the gap only at 10^11.4 GeV, with k_Y ≈ 1.44.
+  - Moduli thresholds are needed: (b′₂−b′₃)ImT = −16.7 and (b′_Y−4/3 b′₂)ImT = −45.0, so the **ratio 2.69** is the target for Z6-II.
+- **Hidden sector** (`explore_pass12814_hidden.py`).
+  - SU(3) has b = 0. SO(8) has b = 9 and confines at 10^3.1 GeV.
+  - Condensation gives m₃/₂ ~ 10⁻²⁷ GeV, so SUSY breaking is not internal to the model.
+  - It predicts a TeV-scale dark confining SO(8) (glueball DM candidate).

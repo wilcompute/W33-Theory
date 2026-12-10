@@ -30,3 +30,13 @@ def test_kY_four_thirds_nogo_and_zn_table():
     t = load("explore_pass12813_zn_table.json")
     assert not t["Z3"]["any_twisted_sector_allows_4_3"] and not t["Z7"]["any_twisted_sector_allows_4_3"]
     assert t["Z6-II"]["allowing_and_N2"] == [2, 3, 4]
+
+def test_explicit_model_couplings_and_moduli_target():
+    d = load("explore_pass12814_couplings.json")
+    assert len(d["allowed_invariants"]) == 4 and d["momentum_ok_but_spacegroup_forbidden"]
+    t = load("explore_pass12814_dkl_twoloop.json")
+    assert 2.5 < t["i_moduli"]["ratio"] < 2.9
+
+def test_hidden_sector_beta_functions():
+    d = load("explore_pass12814_hidden.json")
+    assert sorted(h["b"] for h in d["hidden_factors"]) == [0.0, 9.0]
