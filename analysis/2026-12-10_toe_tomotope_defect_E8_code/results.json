@@ -1,0 +1,197 @@
+{
+  "singularLinkLoops": [
+    {
+      "rank": 0,
+      "face": 0,
+      "oddCycleLength": 13,
+      "logical": 8,
+      "path": [
+        3,
+        62,
+        89,
+        94,
+        174,
+        205,
+        210,
+        266,
+        50,
+        36,
+        35,
+        14,
+        1
+      ]
+    },
+    {
+      "rank": 0,
+      "face": 1,
+      "oddCycleLength": 13,
+      "logical": 13,
+      "path": [
+        6,
+        64,
+        91,
+        99,
+        178,
+        198,
+        200,
+        238,
+        40,
+        39,
+        51,
+        8,
+        4
+      ]
+    },
+    {
+      "rank": 0,
+      "face": 2,
+      "oddCycleLength": 13,
+      "logical": 3,
+      "path": [
+        12,
+        68,
+        103,
+        104,
+        350,
+        150,
+        149,
+        157,
+        28,
+        27,
+        43,
+        16,
+        10
+      ]
+    },
+    {
+      "rank": 0,
+      "face": 3,
+      "oddCycleLength": 13,
+      "logical": 6,
+      "path": [
+        78,
+        316,
+        344,
+        340,
+        228,
+        227,
+        251,
+        257,
+        359,
+        113,
+        105,
+        83,
+        76
+      ]
+    },
+    {
+      "rank": 3,
+      "face": 0,
+      "oddCycleLength": 9,
+      "logical": 1,
+      "path": [
+        2,
+        19,
+        29,
+        32,
+        55,
+        11,
+        7,
+        4,
+        0
+      ]
+    },
+    {
+      "rank": 3,
+      "face": 3,
+      "oddCycleLength": 9,
+      "logical": 4,
+      "path": [
+        170,
+        181,
+        180,
+        184,
+        193,
+        179,
+        177,
+        171,
+        168
+      ]
+    },
+    {
+      "rank": 3,
+      "face": 6,
+      "oddCycleLength": 9,
+      "logical": 10,
+      "path": [
+        314,
+        343,
+        332,
+        331,
+        330,
+        319,
+        317,
+        315,
+        312
+      ]
+    },
+    {
+      "rank": 3,
+      "face": 7,
+      "oddCycleLength": 9,
+      "logical": 15,
+      "path": [
+        350,
+        361,
+        363,
+        365,
+        371,
+        358,
+        357,
+        351,
+        348
+      ]
+    }
+  ],
+  "logicalToDefectCode": [
+    0,
+    150,
+    204,
+    90,
+    170,
+    60,
+    102,
+    240,
+    195,
+    85,
+    15,
+    153,
+    105,
+    255,
+    165,
+    51
+  ],
+  "codeGeneratorRows": [
+    150,
+    204,
+    170,
+    195
+  ],
+  "weightEnumerator": {
+    "0": 1,
+    "4": 14,
+    "8": 1
+  },
+  "torsionLogicalLabel": 13,
+  "torsionSyndrome": 255,
+  "minimumZLogicalLower": 8,
+  "minimumTorsionZLower": 16,
+  "minimumTorsionZUpper": 16,
+  "minimumConjugateX": 9,
+  "eightTriangleWitness": {
+    "logical": 15,
+    "defects": 51
+  },
+  "selfDual": true,
+  "integralTorsionRepresentativeWeight": 384
+}
