@@ -17,9 +17,10 @@ for(let m of masks)if(pop(m)===2){let bits=R(4).filter(i=>m>>i&1);for(let f of c
 for(let m of masks)if(pop(m)===3){let bits=R(4).filter(i=>m>>i&1);for(let f of comp[m].reps)tri.push(bits.map((i,j)=>{let b=m^(1<<i);return [offset[b]+comp[b].a[f],j%2?-1:1]}))}
 let adj=R(counts[0]).map(()=>[]);for(let [i,[a,b]] of edges.entries()){adj[a].push([b,i]);adj[b].push([a,i])}let seen=new Set([0]),tree=new Set();for(let a of seen)for(let [b,i] of adj[a])if(!seen.has(b)){seen.add(b);tree.add(i)}ck(seen.size===counts[0],"connected");
 let rel=tri.map(t=>t.filter(([i])=>!tree.has(i))),piv=new Map(),nonunits=0,max=0;for(let rr of rel){let r=new Map(rr);while(r.size){let i=-1;for(let j of r.keys())if(j>i)i=j;let x=r.get(i),b=piv.get(i);max=Math.max(max,Math.abs(x));if(!b){if(Math.abs(x)!==1){nonunits++;break}for(let [j,y] of r)r.set(j,x*y);piv.set(i,r);break}for(let [j,y] of b){let z=(r.get(j)||0)-x*y;ck(Number.isSafeInteger(z),"safe");if(z)r.set(j,z);else r.delete(j)}}}
+let residual=0;for(let rr of rel){let r=new Map(rr);for(let i of [...piv.keys()].sort((a,b)=>b-a)){let x=r.get(i);if(x)for(let [j,y] of piv.get(i)){let z=(r.get(j)||0)-x*y;ck(Number.isSafeInteger(z),"safe residual");if(z)r.set(j,z);else r.delete(j)}}if(r.size)residual++}ck(residual===0,"all integral relations accounted for");
 let chi=counts[0]-counts[1]+counts[2]-counts[3];ck(chi===0,"orientable closed Euler");let freeRank=edges.length-tree.size-piv.size;
 let p=101,md=x=>(x%p+p)%p,mp=new Map();for(let rr of rel){let r=new Map(rr.map(([i,x])=>[i,md(x)]));while(r.size){let i=-1;for(let j of r.keys())if(j>i)i=j;let x=r.get(i),b=mp.get(i);if(!b){let z=R(p).find(y=>md(x*y)===1);for(let [j,y] of r)r.set(j,md(z*y));mp.set(i,r);break}for(let [j,y] of b){let z=md((r.get(j)||0)-x*y);if(z)r.set(j,z);else r.delete(j)}}}
-return {label,op,simplices:counts,chi,unimodularPivots:piv.size,H1GeneratorUpperBound:freeRank,H1Mod101:edges.length-tree.size-mp.size,nonunitRows:nonunits,maxCoeff:max}
+return {label,op,simplices:counts,chi,unimodularPivots:piv.size,H1FreeRank:freeRank,residual,H1Mod101:edges.length-tree.size-mp.size,nonunitRows:nonunits,maxCoeff:max}
 })
 }
 console.log(JSON.stringify(posets(input,data.filter(x=>x.op==="base")),null,2));
