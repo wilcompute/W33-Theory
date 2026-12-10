@@ -1,0 +1,288 @@
+{
+  "controls": {
+    "rows": [
+      {
+        "n": 2,
+        "path": 15,
+        "star": 15,
+        "full": 15,
+        "reverseFilter": [
+          {
+            "site": 0,
+            "a": 1,
+            "b": 1,
+            "reverseSquaredFrequency": 4
+          },
+          {
+            "site": 1,
+            "a": 1,
+            "b": 2,
+            "reverseSquaredFrequency": 16
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "path": 63,
+        "star": 63,
+        "full": 63,
+        "reverseFilter": [
+          {
+            "site": 0,
+            "a": 1,
+            "b": 1,
+            "reverseSquaredFrequency": 4
+          },
+          {
+            "site": 1,
+            "a": 1,
+            "b": 2,
+            "reverseSquaredFrequency": 16
+          },
+          {
+            "site": 2,
+            "a": 1,
+            "b": 3,
+            "reverseSquaredFrequency": 36
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "path": 255,
+        "star": 255,
+        "full": 255,
+        "reverseFilter": [
+          {
+            "site": 0,
+            "a": 1,
+            "b": 1,
+            "reverseSquaredFrequency": 4
+          },
+          {
+            "site": 1,
+            "a": 1,
+            "b": 2,
+            "reverseSquaredFrequency": 16
+          },
+          {
+            "site": 2,
+            "a": 1,
+            "b": 3,
+            "reverseSquaredFrequency": 36
+          },
+          {
+            "site": 3,
+            "a": 1,
+            "b": 4,
+            "reverseSquaredFrequency": 64
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "path": 1023,
+        "star": 1023,
+        "full": 1023,
+        "reverseFilter": [
+          {
+            "site": 0,
+            "a": 1,
+            "b": 1,
+            "reverseSquaredFrequency": 4
+          },
+          {
+            "site": 1,
+            "a": 1,
+            "b": 2,
+            "reverseSquaredFrequency": 16
+          },
+          {
+            "site": 2,
+            "a": 1,
+            "b": 3,
+            "reverseSquaredFrequency": 36
+          },
+          {
+            "site": 3,
+            "a": 1,
+            "b": 4,
+            "reverseSquaredFrequency": 64
+          },
+          {
+            "site": 4,
+            "a": 1,
+            "b": 5,
+            "reverseSquaredFrequency": 100
+          }
+        ]
+      }
+    ],
+    "proof": "If HZ=sum a_i Zi has degenerate frequencies but HX=sum b_i Xi has distinct nonzero |b_i| and all a_i nonzero, swap roles of controls and polynomial filter recovers Zi. If both degenerate, third control may split. For individually addressable Heisenberg Pauli edge components and X,Z at one vertex, commutator closure reaches all nonidentity Pauli strings on connected graphs. This is controllability, not unique subsystem factorization; individual edge components and seed supplied."
+  },
+  "geometry": {
+    "rows": [
+      {
+        "n": 4,
+        "name": "path",
+        "edges": 3,
+        "budget": 4,
+        "weight": 1.3333333333333333,
+        "tau": 2.3703703703703702,
+        "max": 4.74074074074074,
+        "relative": 0.5000000000000001
+      },
+      {
+        "n": 4,
+        "name": "cycle",
+        "edges": 4,
+        "budget": 4,
+        "weight": 1,
+        "tau": 4,
+        "max": 4.74074074074074,
+        "relative": 0.8437500000000002
+      },
+      {
+        "n": 4,
+        "name": "star",
+        "edges": 3,
+        "budget": 4,
+        "weight": 1.3333333333333333,
+        "tau": 2.3703703703703702,
+        "max": 4.74074074074074,
+        "relative": 0.5000000000000001
+      },
+      {
+        "n": 4,
+        "name": "complete",
+        "edges": 6,
+        "budget": 4,
+        "weight": 0.6666666666666666,
+        "tau": 4.7407407407407405,
+        "max": 4.74074074074074,
+        "relative": 1.0000000000000002
+      },
+      {
+        "n": 6,
+        "name": "path",
+        "edges": 5,
+        "budget": 6,
+        "weight": 1.2,
+        "tau": 2.4883200000000003,
+        "max": 13.271039999999998,
+        "relative": 0.18750000000000006
+      },
+      {
+        "n": 6,
+        "name": "cycle",
+        "edges": 6,
+        "budget": 6,
+        "weight": 1,
+        "tau": 6,
+        "max": 13.271039999999998,
+        "relative": 0.4521122685185186
+      },
+      {
+        "n": 6,
+        "name": "star",
+        "edges": 5,
+        "budget": 6,
+        "weight": 1.2,
+        "tau": 2.48832,
+        "max": 13.271039999999998,
+        "relative": 0.18750000000000003
+      },
+      {
+        "n": 6,
+        "name": "complete",
+        "edges": 15,
+        "budget": 6,
+        "weight": 0.4,
+        "tau": 13.271039999999987,
+        "max": 13.271039999999998,
+        "relative": 0.9999999999999992
+      },
+      {
+        "n": 8,
+        "name": "path",
+        "edges": 7,
+        "budget": 8,
+        "weight": 1.1428571428571428,
+        "tau": 2.5464996970407157,
+        "max": 40.743995152651394,
+        "relative": 0.06250000000000008
+      },
+      {
+        "n": 8,
+        "name": "cycle",
+        "edges": 8,
+        "budget": 8,
+        "weight": 1,
+        "tau": 7.999999999999998,
+        "max": 40.743995152651394,
+        "relative": 0.1963479518890381
+      },
+      {
+        "n": 8,
+        "name": "star",
+        "edges": 7,
+        "budget": 8,
+        "weight": 1.1428571428571428,
+        "tau": 2.546499697040712,
+        "max": 40.743995152651394,
+        "relative": 0.0625
+      },
+      {
+        "n": 8,
+        "name": "complete",
+        "edges": 28,
+        "budget": 8,
+        "weight": 0.2857142857142857,
+        "tau": 40.743995152651316,
+        "max": 40.743995152651394,
+        "relative": 0.9999999999999981
+      },
+      {
+        "n": 12,
+        "name": "path",
+        "edges": 11,
+        "budget": 12,
+        "weight": 1.0909090909090908,
+        "tau": 2.604199011897526,
+        "max": 444.44996469717825,
+        "relative": 0.005859374999999994
+      },
+      {
+        "n": 12,
+        "name": "cycle",
+        "edges": 12,
+        "budget": 12,
+        "weight": 1,
+        "tau": 11.999999999999996,
+        "max": 444.44996469717825,
+        "relative": 0.026999664648811667
+      },
+      {
+        "n": 12,
+        "name": "star",
+        "edges": 11,
+        "budget": 12,
+        "weight": 1.0909090909090908,
+        "tau": 2.604199011897529,
+        "max": 444.44996469717825,
+        "relative": 0.005859375000000001
+      },
+      {
+        "n": 12,
+        "name": "complete",
+        "edges": 66,
+        "budget": 12,
+        "weight": 0.18181818181818182,
+        "tau": 444.44996469718086,
+        "max": 444.44996469717825,
+        "relative": 1.0000000000000058
+      }
+    ],
+    "proof": "For connected weighted graph L with fixed sum weights W, nonzero eigenvalues sum 2W; matrix-tree tau=prod lambda/n <=(2W/(n-1))^(n-1)/n. Equality iff L=(2W/(n-1))(I-J/n), uniform complete graph. A logdet information-volume maximizing action therefore selects dense complete geometry, not finite-dimensional local geometry. For fixed tree topology tau=prod weights, equal weights maximize regardless tree shape. A spectral determinant is not a spacetime action."
+  }
+}

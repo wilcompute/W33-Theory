@@ -1,0 +1,15 @@
+function controls(){
+const ck=(x,m)=>{if(!x)throw Error(m)},pop=x=>{let n=0;for(;x;x&=x-1)n++;return n},rows=[];
+for(let n of [2,3,4,5]){let m=(1<<n)-1,P=(x,z)=>x|(z<<n),sp=(a,b)=>(pop((a&m)&(b>>n))+pop((a>>n)&(b&m)))%2;
+function closure(G){let S=new Set(G),A=[...S];for(let i=0;i<A.length;i++)for(let j=0;j<i;j++)if(sp(A[i],A[j])){let p=A[i]^A[j];if(!S.has(p)){S.add(p);A.push(p);}}return S.size;}
+let E=Array.from({length:n-1},(_,i)=>[i,i+1]);let star=Array.from({length:n-1},(_,i)=>[0,i+1]);let gens=(edges,seed)=>[...seed.flatMap(i=>[P(1<<i,0),P(0,1<<i)]),...edges.flatMap(([i,j])=>[P((1<<i)|(1<<j),0),P(0,(1<<i)|(1<<j)),P((1<<i)|(1<<j),(1<<i)|(1<<j))])];
+let path=closure(gens(E,[0])),st=closure(gens(star,[0]));ck(path===4**n-1&&st===path,"closure");
+let degenerate=[];for(let i=0;i<n;i++){let z=1,b=i+1;degenerate.push({site:i,a:z,b,reverseSquaredFrequency:4*b*b});}rows.push({n,path,star:st,full:4**n-1,reverseFilter:degenerate});}
+return {rows,proof:"If HZ=sum a_i Zi has degenerate frequencies but HX=sum b_i Xi has distinct nonzero |b_i| and all a_i nonzero, swap roles of controls and polynomial filter recovers Zi. If both degenerate, third control may split. For individually addressable Heisenberg Pauli edge components and X,Z at one vertex, commutator closure reaches all nonidentity Pauli strings on connected graphs. This is controllability, not unique subsystem factorization; individual edge components and seed supplied."};
+}
+function geometry(){
+const ck=(x,m)=>{if(!x)throw Error(m)},det=A=>{A=A.map(r=>[...r]);let d=1;for(let i=0;i<A.length;i++){let p=i;for(let j=i+1;j<A.length;j++)if(Math.abs(A[j][i])>Math.abs(A[p][i]))p=j;if(Math.abs(A[p][i])<1e-13)return 0;if(p!==i){[A[p],A[i]]=[A[i],A[p]];d=-d;}let a=A[i][i];d*=a;for(let j=i+1;j<A.length;j++){let f=A[j][i]/a;for(let k=i+1;k<A.length;k++)A[j][k]-=f*A[i][k];}}return d;},rows=[];
+for(let n of [4,6,8,12]){let cases=[["path",Array.from({length:n-1},(_,i)=>[i,i+1])],["cycle",Array.from({length:n},(_,i)=>[i,(i+1)%n])],["star",Array.from({length:n-1},(_,i)=>[0,i+1])],["complete",Array.from({length:n},(_,i)=>Array.from({length:n-i-1},(_,j)=>[i,i+j+1])).flat()]];for(let [name,E] of cases){let w=n/E.length,L=Array.from({length:n},()=>Array(n).fill(0));for(let [i,j] of E){L[i][i]+=w;L[j][j]+=w;L[i][j]-=w;L[j][i]-=w;}let tau=det(L.slice(1).map(r=>r.slice(1))),max=(2*n/(n-1))**(n-1)/n;ck(tau<=max*(1+1e-10),"AMGM");if(name==="complete")ck(Math.abs(tau/max-1)<1e-10,"equality");rows.push({n,name,edges:E.length,budget:n,weight:w,tau,max,relative:tau/max});}}
+return {rows,proof:"For connected weighted graph L with fixed sum weights W, nonzero eigenvalues sum 2W; matrix-tree tau=prod lambda/n <=(2W/(n-1))^(n-1)/n. Equality iff L=(2W/(n-1))(I-J/n), uniform complete graph. A logdet information-volume maximizing action therefore selects dense complete geometry, not finite-dimensional local geometry. For fixed tree topology tau=prod weights, equal weights maximize regardless tree shape. A spectral determinant is not a spacetime action."};
+}
+console.log(JSON.stringify({controls:controls(),geometry:geometry()},null,2));
