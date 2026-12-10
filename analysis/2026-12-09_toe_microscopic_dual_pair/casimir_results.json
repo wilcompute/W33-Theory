@@ -1,0 +1,234 @@
+{
+  "tested": 8151,
+  "fixedPoints": [
+    {
+      "doubled": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "casimir": 144,
+      "occupation": 16,
+      "ties": 0
+    },
+    {
+      "doubled": [
+        8,
+        8,
+        4,
+        4,
+        4,
+        4
+      ],
+      "casimir": 144,
+      "occupation": 16,
+      "ties": 0
+    },
+    {
+      "doubled": [
+        8,
+        8,
+        8,
+        0,
+        0,
+        0
+      ],
+      "casimir": 144,
+      "occupation": 16,
+      "ties": 0
+    },
+    {
+      "doubled": [
+        10,
+        6,
+        6,
+        2,
+        2,
+        2
+      ],
+      "casimir": 144,
+      "occupation": 16,
+      "ties": 0
+    },
+    {
+      "doubled": [
+        12,
+        4,
+        4,
+        4,
+        0,
+        0
+      ],
+      "casimir": 144,
+      "occupation": 16,
+      "ties": 0
+    },
+    {
+      "doubled": [
+        14,
+        2,
+        2,
+        2,
+        2,
+        -2
+      ],
+      "casimir": 144,
+      "occupation": 16,
+      "ties": 0
+    },
+    {
+      "doubled": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "casimir": 144,
+      "occupation": 16,
+      "ties": 0
+    },
+    {
+      "doubled": [
+        7,
+        7,
+        5,
+        5,
+        5,
+        5
+      ],
+      "casimir": 142.5,
+      "occupation": 15,
+      "ties": 2
+    },
+    {
+      "doubled": [
+        9,
+        7,
+        5,
+        3,
+        3,
+        3
+      ],
+      "casimir": 142.5,
+      "occupation": 15,
+      "ties": 2
+    },
+    {
+      "doubled": [
+        9,
+        7,
+        7,
+        1,
+        1,
+        1
+      ],
+      "casimir": 142.5,
+      "occupation": 15,
+      "ties": 2
+    },
+    {
+      "doubled": [
+        11,
+        5,
+        5,
+        3,
+        1,
+        1
+      ],
+      "casimir": 142.5,
+      "occupation": 15,
+      "ties": 2
+    },
+    {
+      "doubled": [
+        13,
+        3,
+        3,
+        3,
+        1,
+        -1
+      ],
+      "casimir": 142.5,
+      "occupation": 15,
+      "ties": 2
+    },
+    {
+      "doubled": [
+        15,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "casimir": 142.5,
+      "occupation": 15,
+      "ties": 2
+    }
+  ],
+  "best": 144,
+  "top": [
+    [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      8,
+      8,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      8,
+      8,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      6,
+      6,
+      2,
+      2,
+      2
+    ],
+    [
+      12,
+      4,
+      4,
+      4,
+      0,
+      0
+    ],
+    [
+      14,
+      2,
+      2,
+      2,
+      2,
+      -2
+    ],
+    [
+      16,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "proof": "Maximize C(λ)=||λ||²+2ρ·λ over all exterior-spinor weights (all subsets of 32 chiral weights). Weyl-invariant set implies maximum is dominant (dot ρ largest on dominant orbit). Strict convexity: at global maximizer λ, λ uniquely maximizes linear functional (λ+ρ)·μ over distinct possible μ; flipping any occupied weight with nonpositive dot or absent with nonnegative dot increases C (ties impossible at max). Therefore subset is exactly weights with positive dot. Enumerate all dominant doubled λ coordinates between -16 and16 with same parity (sum of ±1 weights); test fixed point. Maximum of fixed points is exact max. This bounds Casimir of all irreps but doesn't alone certify ground energy."
+}
