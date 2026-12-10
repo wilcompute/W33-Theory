@@ -1,0 +1,123 @@
+{
+  "dimension": 63206,
+  "rows": [
+    {
+      "l": 0,
+      "L": 9,
+      "dim": 1,
+      "total": 9,
+      "squaredCoefficients": [
+        480,
+        924,
+        1260,
+        1440,
+        1440,
+        1260,
+        924,
+        480,
+        0
+      ]
+    },
+    {
+      "l": 1,
+      "L": 8,
+      "dim": 10,
+      "total": 80,
+      "squaredCoefficients": [
+        504,
+        924,
+        1200,
+        1296,
+        1200,
+        924,
+        504,
+        0
+      ]
+    },
+    {
+      "l": 2,
+      "L": 7,
+      "dim": 54,
+      "total": 378,
+      "squaredCoefficients": [
+        504,
+        880,
+        1080,
+        1080,
+        880,
+        504,
+        0
+      ]
+    },
+    {
+      "l": 3,
+      "L": 6,
+      "dim": 210,
+      "total": 1260,
+      "squaredCoefficients": [
+        480,
+        792,
+        900,
+        792,
+        480,
+        0
+      ]
+    },
+    {
+      "l": 4,
+      "L": 5,
+      "dim": 660,
+      "total": 3300,
+      "squaredCoefficients": [
+        432,
+        660,
+        660,
+        432,
+        0
+      ]
+    },
+    {
+      "l": 5,
+      "L": 4,
+      "dim": 1782,
+      "total": 7128,
+      "squaredCoefficients": [
+        360,
+        484,
+        360,
+        0
+      ]
+    },
+    {
+      "l": 6,
+      "L": 3,
+      "dim": 4290,
+      "total": 12870,
+      "squaredCoefficients": [
+        264,
+        264,
+        0
+      ]
+    },
+    {
+      "l": 7,
+      "L": 2,
+      "dim": 9438,
+      "total": 18876,
+      "squaredCoefficients": [
+        144,
+        0
+      ]
+    },
+    {
+      "l": 8,
+      "L": 1,
+      "dim": 19305,
+      "total": 19305,
+      "squaredCoefficients": [
+        0
+      ]
+    }
+  ],
+  "proof": "Particle-hole vacuum is determinant of all sixteen hole weights, weight +8e6 (or opposite orientation), killed by D5 roots and all e6-raising roots; Weyl permute to highest 8e1. Generates irreducible traceless symmetric rank8 vector of so12. In harmonic homogeneous degree8 model with lightcone variables x,y and ten z_i, P_i=z_i ∂y-x ∂zi; adjoint K_i=y ∂zi-z_i ∂x in Bargmann inner product. Q=1/2 sum P_i², overall sign fixed by vacuum norm480. For angular traceless symmetric l seed y^(8-l) z1...zl harmonic, exact sparse polynomial lowering identities yield f_l(k)=k(9-l-k)(k+l+4)(13-k) for every l0..8,k up to terminal. D5 equivariance extends to each harmonic irrep. Sum (9-l)dim H_l(R10) equals dim H8(R12), so complete spectrum within this so12 irrep. All nonzero l ladders have smaller offdiag than l0 termwise after embedding? compare f_l/f0: (9-l-k)(k+l+4)=(9-k)(k+4)+l(5-2k)-l²; at k1 and l1 f504>480. Separate spectral comparisons needed. This irrep is not entire Fock space."
+}
