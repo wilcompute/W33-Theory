@@ -1,0 +1,49 @@
+{
+ "c_SU6_5": "175/11",
+ "c_budget": 18,
+ "diagonal_rank_needed": 25,
+ "diagonal_rank_available": 18,
+ "free_fermion_level5_minimal_c": [
+  {
+   "c": "21",
+   "content": {
+    "6": 1,
+    "15": 1
+   }
+  },
+  {
+   "c": "30",
+   "content": {
+    "6": 5
+   }
+  }
+ ],
+ "free_fermion_fits": false,
+ "SM_level2": {
+  "c_SU3_2": "16/5",
+  "c_SU2_2": "3/2",
+  "diagonal_rank": 6,
+  "total_c_with_U1": "57/10",
+  "fits_rank_22": true
+ },
+ "conclusion": "SU(6)_5 fits by central charge but not by diagonal embedding (rank 25>18) or free fermions (min c=21>18): it needs a non-free coset/parafermion sector. SM at level two fits easily.",
+ "integer_charge_levels_ratio_5_3": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "integer_charge_levels_ratio_4_3": [
+  12,
+  24,
+  36
+ ],
+ "SM_level12": {
+  "c_SU3_12": "32/5",
+  "c_SU2_12": "18/7",
+  "diagonal_rank": 36,
+  "rank_budget": 22
+ }
+}

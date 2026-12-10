@@ -246,3 +246,13 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Shape selection** (`explore_pass12823_casimir_shape.py`): bosons and antiperiodic fermions favour the thin torus; periodic fermions favour the cube with exactly the opposite sign. The gapless contribution scales as W⁻⁴, so it beats the gapped exchange bias, which falls as (ct)^W.
   - Cube wins if N_f^P > N_b + 0.56 N_f^A. SM-like light content (96 F vs 28 B) selects extended space for the periodic spin structure; SUSY is neutral.
 - Parallel f4d508f13: a gauged family SU(3) needs an anti-decuplet compensator (T = 15/2) and loses asymptotic freedom. Paper notes this does not arise in the orbifold, where family SU(3) is the twist-broken holonomy and families are fixed points. Also noted: thermal entropy comparator; multi-cycle Golay networks; exact bouquet clock gap.
+
+## Pass 12824
+
+- **SU(6)₅ realisability** (`explore_pass12824_su6_level5.py`): c = 175/11 fits the 18-unit budget, but diagonal embedding needs rank 25 > 18 and free fermions need c ≥ 21 (6 ⊕ 15). It needs a non-free coset or parafermion sector.
+  - Integer charges (DFM Eq. 6.32, p = 1: 4k₃ + 3k₂ + 3k_Y ≡ 0 mod 12) with k₂ = k₃ = k, k_Y = rk: r = 5/3 is fine at any level; **r = 4/3 needs k ≡ 0 mod 12** (rank 36 > 22).
+  - DFM's level-two lists don't contain 8/3.
+- **Brane quivers** (`explore_pass12824_brane_kY.py`): in 4-stack U(3)×U(2)/Sp(1)×U(1)², equal couplings, 184 embeddings give k_Y ∈ {2/3, 13/18, 8/9, 7/6 (Madrid), ...} but never 4/3. sin²θ_W = 3/7 there needs tuned abelian-stack couplings.
+  - Conclusion: the 4/3 ratio is not generic in standard string constructions. It needs exotic worldsheet sectors, or it is native to the link geometry.
+- **F3 graviton code** (`explore_pass12824_f3_graviton_code.py`): CSS code with X = gauge shifts and Z = Hamiltonian constraints over F3, with exact commutation. k = 2L³ + 4 (L = 5: [[750, 254]]₃; L = 7: [[2058, 690]]₃). The linearised Riemann R₁₂₁₂ is a 10-qutrit local nontrivial logical.
+- **Spin structure** (`explore_pass12824_spin_structure.py`): periodic fermions cost energy; NS < R = 0. So extended-space selection needs the Ramond structure as a topological superselection sector (inherited from the SUSY phase), not an energy choice.

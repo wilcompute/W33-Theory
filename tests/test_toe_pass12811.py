@@ -155,3 +155,16 @@ def test_pass12823_kY_conformal_casimir():
     r = s["rows"][-1]
     assert r["boson_per_dof"] < 0 < r["fermion_periodic_per_dof"] and r["fermion_antiperiodic_per_dof"] < 0
     assert s["SM_like_light_content_periodic_spin_structure"]["favours"].startswith("cube")
+
+def test_pass12824_su6_f3code_spin_brane():
+    s = load("explore_pass12824_su6_level5.json")
+    assert s["c_SU6_5"] == "175/11" and not s["free_fermion_fits"] and s["integer_charge_levels_ratio_4_3"] == [12, 24, 36]
+    g = load("explore_pass12824_f3_graviton_code.json")
+    for L in (5, 7):
+        r = g[f"L={L}"]
+        assert r["CSS_violations"] == 0 and r["logical_qutrits"] == 2 * L ** 3 + 4
+    assert g["Riemann_1212_L5"]["nontrivial_logical"] and g["Riemann_1212_L5"]["support_qutrits"] == 10
+    sp = load("explore_pass12824_spin_structure.json")
+    assert all(v["fermion_P_minus_A_per_site"] > 0 and abs(v["R_sector"]) < 1e-12 for k, v in sp.items() if k.startswith("W="))
+    b = load("explore_pass12824_brane_kY.json")
+    assert not b["has_4_3"] and "7/6" in b["kY_values"]
