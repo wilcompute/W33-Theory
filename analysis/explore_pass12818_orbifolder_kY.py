@@ -201,7 +201,7 @@ def is_three_families(net, i3, i2, nfac):
     return all(v == 0 for v in got.values())
 
 
-def search_model(md, max_leaves=200000):
+def search_model(md, max_leaves=int(os.environ.get('MAX_LEAVES', '200000'))):
     gens = md["gens"]; n = len(gens)
     if n == 0:
         return []
@@ -239,17 +239,21 @@ def search_model(md, max_leaves=200000):
                 c3, c2, hid = cls(r)
                 if c2 == 2 and abs(c3) == 3:
                     continue
+                broad = os.environ.get("BROAD") == "1"
+                sixths = [F(k, 6) for k in (0, 6, -6, 3, -3, 2, -2, 4, -4, 1, -1)]   # 0, +-1, +-1/2, +-1/3, +-2/3, +-1/6
                 if abs(c3) == 3 and c2 == 1:
                     vals = [F(1, 3), F(-2, 3), F(-1, 3), F(2, 3)] if not hid else [F(0), F(1, 3), F(-1, 3)]
+                    if broad:
+                        vals = vals + [v for v in (F(1, 6), F(-1, 6), F(0)) if v not in vals]
                     if c3 == 3:
                         vals = [-v for v in vals]
                     pri = 0
                 elif c3 == 1 and c2 == 2:
-                    vals = [F(-1, 2), F(1, 2), F(0)]; pri = 1
+                    vals = [F(-1, 2), F(1, 2), F(0)] + ([F(1, 6), F(-1, 6), F(1, 3), F(-1, 3)] if broad else []); pri = 1
                 elif c3 == 1 and c2 == 1 and not hid:
-                    vals = [F(0), F(1), F(-1)]; pri = 2
+                    vals = sixths if broad else [F(0), F(1), F(-1)]; pri = 2
                 else:
-                    vals = [F(0), F(1, 2), F(-1, 2)]; pri = 3
+                    vals = sixths[:1] + sixths[3:] if broad else [F(0), F(1, 2), F(-1, 2)]; pri = 3
                 key = q
                 if key not in seen or pri < seen[key][0]:
                     seen[key] = (pri, vals, m)
@@ -300,5 +304,5 @@ if __name__ == "__main__":
                 print(md["label"], md["gauge"][:80], "kY:", ks, flush=True)
                 allres.append(dict(file=os.path.basename(path), label=md["label"], gauge=md["gauge"], kY=ks, solutions=sols))
     print("histogram of k_Y over models:", dict(hist))
-    out = os.path.join(ROOT, "data", "explore_pass12818_orbifolder_kY.json")
+    out = os.environ.get("KY_OUT", os.path.join(ROOT, "data", "explore_pass12818_orbifolder_kY.json"))
     json.dump(dict(models_with_3_families=len(allres), kY_histogram=dict(hist), models=allres), open(out, "w"), indent=1)

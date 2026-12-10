@@ -221,3 +221,15 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - Mean-field symmetric phase for zJχ < 1: on a cubic lattice κ/M₁₀² < 0.028, i.e. the mediator must be localised within a lattice cell.
 - **Family-centre anomaly** (parallel 093d35e62, arithmetic rechecked): complete (27,3) passes the Z3 Dai–Freed conditions, (16,3) alone fails (48 ≡ 3 mod 9), and (10+1,3) supplies 33 ≡ 6. So the exotic D quarks and singlets are required by the centre symmetry. Added to the paper.
 - **Targeted Z6-II:** 48 seed shifts with exactly 3 net quark doublets, each with 100 random Wilson-line variants (4800 models). The k_Y scan is pending.
+- **Targeted Z6-II scan:** fixing each seed's shift and randomising the Wilson lines gives 13/4800 three-family models, 15× the random rate. Minimal k_Y: 5/3 (three models), 19/9, 7/3, 17/6; none below 5/3.
+  - This is consistent with Dienes–Faraggi–March-Russell: k_Y < 5/3 needs fractionally charged states bound by a hidden confining group (quirks if Λ ≪ M).
+  - A broadened fractional-charge search timed out (leaf cap); it needs a smarter algorithm.
+- **Audit fixes (parallel d593db5cc, 9da32ec82):**
+  - My D5 ρ had a factor-2 error. The bound outside the top so(11) irrep is −121.5 (not −126.5); gap 9 unchanged. Paper fixed.
+  - Exact two-site result: unique gapped ground state for |t| < 9/136. Their Bogoliubov softening agrees with my RPA J = 0.0276.
+  - Centre: making the exotics heavy needs centre-breaking vevs ((27,6̄) scalar for the 10; dim-5 operators for singlets). Added to paper.
+- **Gravity: exact constraints.** Parallel finite-penalty and curvature-only obstruction (z = 3 in the IR) versus Gu–Wen / Pretko (exact constraints plus gauge potentials give z = 1 helicity ±2). Quantum links impose Gauss laws exactly, so finite-S tensor links are the natural z = 1 carrier. New paper paragraph.
+- **Parallel 91cc17ab8 / f0b84eeca noted:**
+  - Exchange-energy geometry selection favours clustering and compact directions to all orders (thin torus wins at first winding order). An extra selection mechanism is needed.
+  - Golay-sextet AME(6,4) perfect tensor, exact min-cut law on a 2-tensor network, 4-local parent Hamiltonian (3-local impossible).
+  - Degree-6 locking lifts the 6 vacuum moduli (Hessian rank 769, 41 Goldstones); gauge-mass ratio 8/3; no global Lorentzian congruence frame.

@@ -33,7 +33,7 @@ json.dump(res, open(os.path.join(ROOT, "data", "explore_pass12821_so11_casimir.j
 
 # ---- rigorous lower bound for every state outside the ground so(11) irrep (8,0,0,0,0):
 #      E = -(C11 - C10) >= -C11(lam) + min_{mu interlacing lam} C10(mu)   (B5 -> D5 branching)
-rho10 = (4, 3, 2, 1, 0)
+rho10 = (8, 6, 4, 2, 0)            # doubled rho of D5 (factor-2 fix after parallel audit d593db5cc)
 def C10(mu2):
     return sum(x * x for x in mu2) / 4 + sum(r * x for r, x in zip(rho10, mu2)) / 2
 def min_C10(lam2):

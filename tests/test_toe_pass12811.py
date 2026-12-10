@@ -137,3 +137,11 @@ def test_smg_lattice_susceptibility():
     d = load("explore_pass12822_smg_lattice.json")
     assert d["sum_X2_ground"] == 272.0 and abs(d["chi_per_component"] - 2 * 27.2 / 9) < 1e-12
     assert 0.027 < d["J_c_mean_field"]["z=6"] < 0.028
+
+def test_so11_bound_after_rho_fix_and_targeted_scan():
+    c = load("explore_pass12821_so11_casimir.json")
+    assert c["lowest_bound_outside_ground_irrep"]["E"] == -121.5
+    t = load("explore_pass12822_targeted_kY.json")
+    from fractions import Fraction as F
+    mins = [min(F(k) for k in m["kY"]) for m in t["models"]]
+    assert t["models_with_3_families"] == 13 and min(mins) == F(5, 3)
