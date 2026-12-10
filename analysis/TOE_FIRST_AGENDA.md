@@ -233,3 +233,4 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - Exchange-energy geometry selection favours clustering and compact directions to all orders (thin torus wins at first winding order). An extra selection mechanism is needed.
   - Golay-sextet AME(6,4) perfect tensor, exact min-cut law on a 2-tensor network, 4-local parent Hamiltonian (3-local impossible).
   - Degree-6 locking lifts the 6 vacuum moduli (Hessian rank 769, 41 Goldstones); gauge-mass ratio 8/3; no global Lorentzian congruence frame.
+- Parallel 9fce9fc63: SO10 sign holonomies along short axes reverse the compactification bias (sector not selected); looped Golay rings lose 4 bits in exactly 1/3 of balanced cuts (monodromy); 2-body clock gadget gives the AME parent as unique ground state; exact constraint-preserving symplectic/Clifford tensor dynamics (ω = (2/τ)asin(τ√q/2)), added to the paper's exact-constraint paragraph.
