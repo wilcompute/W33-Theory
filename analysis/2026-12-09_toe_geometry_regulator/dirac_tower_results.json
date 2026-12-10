@@ -1,0 +1,148 @@
+{
+  "contactPositiveRoots": {
+    "0": 30,
+    "1": 32,
+    "2": 1
+  },
+  "rows": [
+    {
+      "m": 0,
+      "twistSU2HighestWeight": 16,
+      "twistRank": 17,
+      "E7HighestWeight": "m theta",
+      "casimir": 0,
+      "kernelDimension": "1"
+    },
+    {
+      "m": 1,
+      "twistSU2HighestWeight": 18,
+      "twistRank": 19,
+      "E7HighestWeight": "m theta",
+      "casimir": 36,
+      "kernelDimension": "133"
+    },
+    {
+      "m": 2,
+      "twistSU2HighestWeight": 20,
+      "twistRank": 21,
+      "E7HighestWeight": "m theta",
+      "casimir": 76,
+      "kernelDimension": "7371"
+    },
+    {
+      "m": 3,
+      "twistSU2HighestWeight": 22,
+      "twistRank": 23,
+      "E7HighestWeight": "m theta",
+      "casimir": 120,
+      "kernelDimension": "238602"
+    },
+    {
+      "m": 4,
+      "twistSU2HighestWeight": 24,
+      "twistRank": 25,
+      "E7HighestWeight": "m theta",
+      "casimir": 168,
+      "kernelDimension": "5248750"
+    },
+    {
+      "m": 5,
+      "twistSU2HighestWeight": 26,
+      "twistRank": 27,
+      "E7HighestWeight": "m theta",
+      "casimir": 220,
+      "kernelDimension": "85709988"
+    },
+    {
+      "m": 6,
+      "twistSU2HighestWeight": 28,
+      "twistRank": 29,
+      "E7HighestWeight": "m theta",
+      "casimir": 276,
+      "kernelDimension": "1101296924"
+    },
+    {
+      "m": 7,
+      "twistSU2HighestWeight": 30,
+      "twistRank": 31,
+      "E7HighestWeight": "m theta",
+      "casimir": 336,
+      "kernelDimension": "11604306012"
+    },
+    {
+      "m": 8,
+      "twistSU2HighestWeight": 32,
+      "twistRank": 33,
+      "E7HighestWeight": "m theta",
+      "casimir": 400,
+      "kernelDimension": "103402141164"
+    },
+    {
+      "m": 9,
+      "twistSU2HighestWeight": 34,
+      "twistRank": 35,
+      "E7HighestWeight": "m theta",
+      "casimir": 468,
+      "kernelDimension": "797856027500"
+    },
+    {
+      "m": 10,
+      "twistSU2HighestWeight": 36,
+      "twistRank": 37,
+      "E7HighestWeight": "m theta",
+      "casimir": 540,
+      "kernelDimension": "5431803835220"
+    },
+    {
+      "m": 11,
+      "twistSU2HighestWeight": 38,
+      "twistRank": 39,
+      "E7HighestWeight": "m theta",
+      "casimir": 616,
+      "kernelDimension": "33125614508610"
+    },
+    {
+      "m": 12,
+      "twistSU2HighestWeight": 40,
+      "twistRank": 41,
+      "E7HighestWeight": "m theta",
+      "casimir": 696,
+      "kernelDimension": "183226228734150"
+    }
+  ],
+  "below": [
+    {
+      "r": 0,
+      "shift": 144
+    },
+    {
+      "r": 2,
+      "shift": 140
+    },
+    {
+      "r": 4,
+      "shift": 132
+    },
+    {
+      "r": 6,
+      "shift": 120
+    },
+    {
+      "r": 8,
+      "shift": 104
+    },
+    {
+      "r": 10,
+      "shift": 84
+    },
+    {
+      "r": 12,
+      "shift": 60
+    },
+    {
+      "r": 14,
+      "shift": 32
+    }
+  ],
+  "proof": "Twist by pure SU2 highest weight r even, trivial D6 rep, homogeneous bundle (r=16 case is actual isotropy spin component, and adding even SU2 weights descends K). C_K=r(r+2)/2. For r<16 shift144−C_K>0 -> no kernel. For r=16+2m, ν+ρ_K=ρ_G+mθ is G-dominant regular, θ=e7+e8 highest root in previous chamber. Equal-rank homogeneous harmonic-spinor theorem (Landweber/Bott/Kostant) gives kernel single E7 irrep V_(mθ), positive chirality since same chamber and chosen r16 positive orientation; no opposite kernel. C_G=2m(m+17) equals C_K−144. Weyl dimension product exact 13 checks, first dimensions1,133,7371. Root count 30 orthogonal,32 pairing1,1 pairing2 among positives. This is known highest-root representation tower/quantization of adjoint variety, not observed particles or derived 4D chiral regulator. Twist choices are new geometric inputs."
+}

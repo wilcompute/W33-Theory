@@ -1,0 +1,11 @@
+function tower(){
+const ck=(x,m)=>{if(!x)throw Error(m)},R=[],dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),rho=[10,8,6,4,2,0,17,17],theta=[0,0,0,0,0,0,2,2],rhoK=[10,8,6,4,2,0,1,1];
+for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)for(let a of [-2,2])for(let b of [-2,2])R.push(Array.from({length:8},(_,k)=>k===i?a:k===j?b:0));
+R.push(theta,theta.map(x=>-x));for(let s=0;s<64;s++)if(s.toString(2).replace(/0/g,"").length%2===0)for(let z of [-1,1])R.push([...Array.from({length:6},(_,i)=>s>>i&1?-1:1),z,z]);
+let pos=R.filter(r=>dot(r,rho)>0),hist={};for(let r of pos){let k=dot(r,theta)/4;hist[k]=(hist[k]||0)+1;}ck(hist[0]===30&&hist[1]===32&&hist[2]===1,"contact grade");
+let rows=[];for(let m=0;m<=12;m++){let r=16+2*m,mu=[...rhoK.slice(0,6),r+1,r+1],lambda=mu.map((x,i)=>x-rho[i]);ck(lambda.every((x,i)=>x===m*theta[i]),"highest");let num=1n,den=1n;for(let a of pos){num*=BigInt(dot(a,mu));den*=BigInt(dot(a,rho));}ck(num%den===0n,"Weyl dimension");let cas=dot(lambda,lambda.map((x,i)=>x+2*rho[i]))/4;ck(cas===r*(r+2)/2-144&&cas===2*m*(m+17),"Casimir");rows.push({m,twistSU2HighestWeight:r,twistRank:r+1,E7HighestWeight:"m theta",casimir:cas,kernelDimension:(num/den).toString()});}
+ck(rows[0].kernelDimension==="1"&&rows[1].kernelDimension==="133"&&rows[2].kernelDimension==="7371","known reps");
+let below=[];for(let r=0;r<16;r+=2){let shift=144-r*(r+2)/2;ck(shift>0,"no kernel");below.push({r,shift});}
+return {contactPositiveRoots:hist,rows,below,proof:"Twist by pure SU2 highest weight r even, trivial D6 rep, homogeneous bundle (r=16 case is actual isotropy spin component, and adding even SU2 weights descends K). C_K=r(r+2)/2. For r<16 shift144−C_K>0 -> no kernel. For r=16+2m, ν+ρ_K=ρ_G+mθ is G-dominant regular, θ=e7+e8 highest root in previous chamber. Equal-rank homogeneous harmonic-spinor theorem (Landweber/Bott/Kostant) gives kernel single E7 irrep V_(mθ), positive chirality since same chamber and chosen r16 positive orientation; no opposite kernel. C_G=2m(m+17) equals C_K−144. Weyl dimension product exact 13 checks, first dimensions1,133,7371. Root count 30 orthogonal,32 pairing1,1 pairing2 among positives. This is known highest-root representation tower/quantization of adjoint variety, not observed particles or derived 4D chiral regulator. Twist choices are new geometric inputs."};
+}
+console.log(JSON.stringify(tower(),null,2));
