@@ -1,0 +1,134 @@
+{
+  "pairMatrixScale": 4,
+  "orthogonalityChecks": 14400,
+  "schmidtRank": 120,
+  "entropyBits": 6.906890595608519,
+  "vacuumAmplitude": 21.908902300206645,
+  "quarticSquaredNorm": 443520,
+  "quarticSquaredSupport": 13280,
+  "projectedLocalDimension": 137,
+  "projectedTwoSiteDimension": 18769,
+  "rows": [
+    {
+      "g": 0.25,
+      "penalty": 100,
+      "projectedGap": 5.477225575051661,
+      "normBound": 80,
+      "fullGapLower": -314.52277442494835,
+      "leakageAmplitudeFromNormalizedQuartic": 7.599342076785331
+    },
+    {
+      "g": 0.25,
+      "penalty": 1000,
+      "projectedGap": 5.477225575051661,
+      "normBound": 80,
+      "fullGapLower": -1.4792961640787734,
+      "leakageAmplitudeFromNormalizedQuartic": 7.599342076785331
+    },
+    {
+      "g": 0.25,
+      "penalty": 5000,
+      "projectedGap": 5.477225575051661,
+      "normBound": 80,
+      "fullGapLower": 4.17641256692158,
+      "leakageAmplitudeFromNormalizedQuartic": 7.599342076785331
+    },
+    {
+      "g": 0.25,
+      "penalty": 10000,
+      "projectedGap": 5.477225575051661,
+      "normBound": 80,
+      "fullGapLower": 4.83206428472908,
+      "leakageAmplitudeFromNormalizedQuartic": 7.599342076785331
+    },
+    {
+      "g": 0.25,
+      "penalty": 50000,
+      "projectedGap": 5.477225575051661,
+      "normBound": 80,
+      "fullGapLower": 5.3490204468465326,
+      "leakageAmplitudeFromNormalizedQuartic": 7.599342076785331
+    },
+    {
+      "g": 0.5,
+      "penalty": 100,
+      "projectedGap": 10.954451150103322,
+      "normBound": 160,
+      "fullGapLower": null,
+      "leakageAmplitudeFromNormalizedQuartic": 15.198684153570662
+    },
+    {
+      "g": 0.5,
+      "penalty": 1000,
+      "projectedGap": 10.954451150103322,
+      "normBound": 160,
+      "fullGapLower": -19.52173932608715,
+      "leakageAmplitudeFromNormalizedQuartic": 15.198684153570662
+    },
+    {
+      "g": 0.5,
+      "penalty": 5000,
+      "projectedGap": 10.954451150103322,
+      "normBound": 160,
+      "fullGapLower": 5.665194951756215,
+      "leakageAmplitudeFromNormalizedQuartic": 15.198684153570662
+    },
+    {
+      "g": 0.5,
+      "penalty": 10000,
+      "projectedGap": 10.954451150103322,
+      "normBound": 160,
+      "fullGapLower": 8.35282513384316,
+      "leakageAmplitudeFromNormalizedQuartic": 15.198684153570662
+    },
+    {
+      "g": 0.5,
+      "penalty": 50000,
+      "projectedGap": 10.954451150103322,
+      "normBound": 160,
+      "fullGapLower": 10.440807490392247,
+      "leakageAmplitudeFromNormalizedQuartic": 15.198684153570662
+    },
+    {
+      "g": 1,
+      "penalty": 100,
+      "projectedGap": 21.908902300206645,
+      "normBound": 320,
+      "fullGapLower": null,
+      "leakageAmplitudeFromNormalizedQuartic": 30.397368307141324
+    },
+    {
+      "g": 1,
+      "penalty": 1000,
+      "projectedGap": 21.908902300206645,
+      "normBound": 320,
+      "fullGapLower": -128.679332993911,
+      "leakageAmplitudeFromNormalizedQuartic": 30.397368307141324
+    },
+    {
+      "g": 1,
+      "penalty": 5000,
+      "projectedGap": 21.908902300206645,
+      "normBound": 320,
+      "fullGapLower": 0.028560419864763986,
+      "leakageAmplitudeFromNormalizedQuartic": 30.397368307141324
+    },
+    {
+      "g": 1,
+      "penalty": 10000,
+      "projectedGap": 21.908902300206645,
+      "normBound": 320,
+      "fullGapLower": 11.33038990351243,
+      "leakageAmplitudeFromNormalizedQuartic": 30.397368307141324
+    },
+    {
+      "g": 1,
+      "penalty": 50000,
+      "projectedGap": 21.908902300206645,
+      "normBound": 320,
+      "fullGapLower": 19.84771067379763,
+      "leakageAmplitudeFromNormalizedQuartic": 30.397368307141324
+    }
+  ],
+  "proof": "Q=sum c AB pure creation, A and B pair monomials in ascending orbital order. K K^T=scale I; Q vacuum maximally entangled in the two 120-dimensional pair sectors. Q² vacuum computed with exact wedge signs and not zero. On local occupation <=2 each (dimension1+16+120), P(Q+Q†)P connects only vacuum and Q vacuum, giving eigenvalues ±||Q vacuum|| and all other zero. On full 32-mode space H=penalty (I-P)-g(Q+Q†), global penalty may be replaced by sum of local projectors onto occupation>2, which is >=penalty on complement. ||g(Q+Q†)||<=|g|sum|c|=B by triangle and each monomial+h.c. norm1. For penalty>B, completing square gives H>=diag(A-B²/(penalty-B) I,0); minmax E1>=-B²/(penalty-B), E0<=-|g|amp. Positive bound implies unique full ground and gap. Diagonal Spin10 invariant; local gauge link required; no thermodynamic or chiral regulator proof."
+}
