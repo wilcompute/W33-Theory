@@ -114,3 +114,19 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - Its θ-potential gives a CP hilltop at θ = π. This is a mechanism, not a prediction, and the CC problem is untouched.
 - **Proton safety:** D masses from ⟨N⟩ (trinification breaking, M_V = g⟨N⟩) stay within the gauge-boson rate for λ ≲ 1. The D channel contributes at the same order, so τ_p ~ 10³⁵ yr.
 - **SO(8) glueball DM:** m₀ ≈ 6.7 TeV and stable. Ω h² = 0.12 needs T_h/T ≈ 1×10⁻⁴ (asymmetric reheating).
+
+## Pass 12816
+
+- **General Z_N engine** (`explore_pass12816_zn_engine.py`). Multiplicities use D = (1/N) Σ_l χ̃(k,l) Δ^l, with χ̃ counting θ^k-fixed points also fixed by θ^l.
+  - Benchmarks are exact: Z3 standard embedding gives 36; Z6-II (G2×SU3×SO4) gives 24 = χ/2, split 2+12+3+4+3.
+  - Two bugs were fixed first: the fixed-torus counting, and a spinor cutoff that dropped the θ³ right mover (½,−½,−3/2,3/2).
+- **Z6-II SO(10) shift** (`explore_pass12816_z6_so10.py`): SO(10)×SU(2)²×SO(14)×U(1)ⁿ with 16 net 16s, 12 of them local at θ fixed points. These have k_Y = 5/3, so 4/3 needs non-16 θ²/θ³ states. The next step is Wilson lines plus a hypercharge search.
+- **Hidden-quark mass** (`explore_pass12816_hidden_mass.py`).
+  - No anomalous U(1) (Tr Q_A = 0), so there is no FI term.
+  - The space-group rule forbids cubic 3·3̄·S terms.
+  - M_h ~ M_s ε^n with n ≥ 2: natural hierarchy, not predicted.
+- **Gravitational reheating** (`explore_pass12816_grav_reheat.py`). The hidden sector couples only gravitationally. Freeze-in with T_rh ≈ 10¹³ GeV gives T_h/T ≈ 9×10⁻⁵, exactly what SO(8) glueball DM needs.
+- **From parallel commits**:
+  - The minimal unimodular completion of the intrinsic W33 E6 forces an A2 complement, i.e. E8 ⊃ E6×SU(3), the standard-embedding decomposition.
+  - E6 antipodal root pairs correspond to the 36 symplectic spreads (complete two-qutrit MUB sets).
+  - An equal-amplitude cubic gives no hierarchy, while the source chain gives g^j hierarchies.

@@ -53,3 +53,15 @@ def test_e8_hypercharge_minimum():
 def test_e8_roots_exclude_rational_kY_four_thirds():
     assert load("explore_pass12815_e8_exact.json")["rational_kY_4_3_solutions"] == 0
     assert load("explore_pass12815_e8_exact_control.json")["rational_kY_4_3_solutions"] > 0
+
+def test_zn_engine_benchmarks():
+    d = load("explore_pass12816_zn_engine.json")
+    assert d["Z3_standard"]["net27"] == 36 and d["Z6II_standard"]["net27"] == 24
+    s = load("explore_pass12816_z6_so10.json")
+    assert abs(s["net16"]) == 16 and s["modular_6_V2_minus_v2"] == 2.0
+
+def test_hidden_mass_and_reheating():
+    d = load("explore_pass12816_hidden_mass.json")
+    assert not d["anomalous"] and d["cubic_mass_terms_N0"] == 0
+    r = load("explore_pass12816_grav_reheat.json")
+    assert all(5e12 < row["T_rh_GeV"] < 2e13 for row in r["rows"])
