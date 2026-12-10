@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "k": 1,
+      "support": 240,
+      "normSquared": 480
+    },
+    {
+      "k": 2,
+      "support": 13280,
+      "normSquared": 443520
+    },
+    {
+      "k": 3,
+      "support": 161360,
+      "normSquared": 558835200
+    }
+  ],
+  "thirdDownRatio": 1260,
+  "thirdDownDefectSquared": 0,
+  "maxQ": 72,
+  "maxLeak": 46.73328578219169,
+  "bounds": [
+    {
+      "M": 150,
+      "lower": -342.0910976997934
+    },
+    {
+      "M": 200,
+      "lower": -17.091097699793362
+    },
+    {
+      "M": 250,
+      "lower": 1.305128715300981
+    },
+    {
+      "M": 300,
+      "lower": 7.908902300206641
+    },
+    {
+      "M": 500,
+      "lower": 15.774070839532486
+    },
+    {
+      "M": 1000,
+      "lower": 19.357500431047765
+    }
+  ],
+  "proof": "Q block from (a,b) to (a+2,b+2) satisfies norm <=2 sqrt(min[binom(a+2,2)binom(16-b,2),binom(b+2,2)binom(16-a,2)]) by operator row-column Cauchy Schwarz and K/2 orthogonal. Blocks have disjoint input/output occupations. Q+Q† norm <=2 maxQ. P to complement only Q, leakage <=maxLeak excluding vacuum. Replace projector penalty by M sum binom(N_i,3), degree six, zero on P and >=M on complement. Same Schur minmax gap bound sqrt480 - maxLeak²/(M-2maxQ), g=1. Ladder norms computed exactly through third creation; residual tests whether Q†Q³ proportional to Q². No claim unpenalized full gap."
+}
