@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "v": 0.5,
+      "u": 0.3,
+      "r": 1,
+      "commonSpeed": 0.58309518948453,
+      "zoneEdgeGapFromZero": 2,
+      "checks": 513,
+      "squareResidual": 4.440892098500626e-16,
+      "ptResidual": 0,
+      "zeroNode": "k=0 only"
+    },
+    {
+      "v": 0.7,
+      "u": 0.5,
+      "r": 0.8,
+      "commonSpeed": 0.8602325267042626,
+      "zoneEdgeGapFromZero": 1.6,
+      "checks": 513,
+      "squareResidual": 8.881784197001252e-16,
+      "ptResidual": 0,
+      "zeroNode": "k=0 only"
+    },
+    {
+      "v": 1,
+      "u": 0,
+      "r": 1,
+      "commonSpeed": 1,
+      "zoneEdgeGapFromZero": 2,
+      "checks": 513,
+      "squareResidual": 0,
+      "ptResidual": 0,
+      "zeroNode": "k=0 only"
+    }
+  ],
+  "split": [
+    {
+      "delta": 0,
+      "slopes": [
+        0.58309518948453,
+        0.58309518948453
+      ]
+    },
+    {
+      "delta": 0.1,
+      "slopes": [
+        0.48309518948453,
+        0.68309518948453
+      ]
+    },
+    {
+      "delta": 0.2,
+      "slopes": [
+        0.38309518948453,
+        0.7830951894845299
+      ]
+    },
+    {
+      "delta": 0.4,
+      "slopes": [
+        0.18309518948452996,
+        0.98309518948453
+      ]
+    }
+  ],
+  "proof": "Time independent local 1D tight binding Bloch H=sin k(v sigma_z⊗I+u sigma_y⊗tau_x)+r(1-cos k)sigma_x⊗I. Three anticommuting Hermitian gamma matrices, H²=E² I, trace zero, energies ±E each double for k!=0. Antiunitary T=(I⊗i tau_y)K at fixed k, T²=-I, PT symmetry (spatial inversion combined with conjugation), enforces Kramers degeneracy. Nonzero u mixes flavors without imposed swap schedule; identical velocities sqrt(v²+u²). Breaking term delta sin k sigma_z⊗tau_z commutes with the derivative gammas, splits slopes c±delta (positive for tested range). Symmetry is supplied, no spontaneous alignment, actual many-body RG or 3+1D chirality. Interactions preserving PT may retain Kramers degeneracies in odd parity sectors if symmetry unbroken, but this calculation is free one-particle and no claim of general gaplessness."
+}
