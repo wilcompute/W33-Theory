@@ -226,3 +226,14 @@ def test_pass12830_lattice_fermion_and_courant():
     c = load("explore_pass12830_courant_transfer.json")
     assert abs(c["dt_max_over_a"] - 1 / np.sqrt(3)) < 1e-9 and c["unstable_fraction_at_dt_a"] > 0.7
     assert abs(c["small_k_speed_transfer"] - 1) < 1e-4
+
+def test_pass12831_gauge_G_steinberg_selection():
+    g = load("explore_pass12831_lattice_gauge_G.json")
+    assert abs(g["scalar_B"] - g["scalar_B_pass12830"]) < 1e-12
+    assert g["gauge_c_g_squared"] == 1.0 and 13 < g["vector_over_scalar"] < 16
+    assert 3.3 < g["explicit_model_all_lattice"]["Mbar_times_a"] < 4.1
+    s = load("explore_pass12831_steinberg_selection.json")
+    assert abs(s["irreducibility_sum_tr2_over_G"] - 1) < 1e-12
+    assert s["point_stabiliser"]["invariants"] == 0 and s["line_stabiliser"]["invariants"] == 0
+    assert s["Borel_flag_stabiliser"]["invariants"] == 1 and s["unipotent_radical"]["order"] == 81
+    assert s["DeWitt_eigenvalues"] == [-0.5, 1.0, 1.0, 1.0, 1.0, 1.0]

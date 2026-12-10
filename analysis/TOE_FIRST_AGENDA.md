@@ -319,3 +319,13 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - Explicit model with lattice fermion weights: M̄a = 3.0 vs link 12.8 (factor 4–6). Non-universal Λ² coefficient.
 - **Courant** (`explore_pass12830_courant_transfer.py`): explicit leapfrog / kick-drift-kick is stable only for dt < a/√3, and unstable on 79% of the zone at dt = a. Equal spacing must use the transfer matrix of the symmetric action, cosh(Ea) = 1 + q/2 (real everywhere, speed 1). Paper corrected: matter and the bare TT graviton then share the dispersion at all k.
 - **Steinberg = flat continuations:** at a C2 edge of the Sp6(Q3) building, flat continuations are apartments of the W33 residue through a chamber; by Solomon–Tits these 81 apartments are a basis of the Steinberg module. Paper.
+
+## Pass 12831
+
+- **Gauge bosons on the symmetric lattice** (`explore_pass12831_lattice_gauge_G.py`): gauge fixing and ghosts are BRST-exact, so the Maxwell T_xy = ΣF_xλF_yλ correlator is the physical response.
+  - With point-split field strengths (forward differences carry half-link phases; scalar check reproduced exactly): c_g² = 1, **+14.4 scalar-equivalents per vector** (attractive; covariant proper-time value −4, so the sign is regulator-dependent).
+  - All-lattice explicit model: M̄a = 3.7 vs link 12.8 (factor 3.5).
+- **Reduced transfer matrix:** the DeWitt form has eigenvalues 1 (×5) and −½ (the conformal mode), so the Euclidean action is unbounded off-shell; constraints must be solved before forming T.
+- **Steinberg selection** (`explore_pass12831_steinberg_selection.py`): St is irreducible (Σtr²/|G| = 1). By Schur, any Sp(4,3)-symmetric dynamics leaves all 81 flat continuations degenerate.
+  - Invariants: point stabiliser 0, line stabiliser 0, Borel (flag) 1, unipotent radical 1.
+  - So a flag choice (point + one of the 4 lines through it), not the trinification point alone, selects a unique flat continuation.
