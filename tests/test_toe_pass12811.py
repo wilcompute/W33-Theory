@@ -123,3 +123,12 @@ def test_sakharov_induced_planck():
     d = load("explore_pass12821_sakharov.json")
     assert d["N_vector_multiplets"] == 64 and d["N_chiral_multiplets"] == 405
     assert 18.3 < d["rows"]["xi=0.0000"]["log10_Lambda"] < 18.45
+
+def test_full_10_exchange_is_so11_casimir_difference():
+    d = load("explore_pass12821_full_10_exchange.json")
+    assert d["H0_validation"]["matches_parallel_E0"]
+    low = d["full_10_exchange"]["lowest_by_l"]
+    assert all(abs(low[str(l)] - (-136 + l * (l + 8))) < 1e-9 for l in range(9))
+    c = load("explore_pass12821_so11_casimir.json")
+    assert c["total_states"] == 2 ** 32 and c["C11_max"] == 136.0 and c["top_dominant"][0]["weight_multiplicity"] == 1
+    assert c["exact_gap_rigorous"] == 9.0 and c["first_excitation_is_vector_of_ground_irrep"]

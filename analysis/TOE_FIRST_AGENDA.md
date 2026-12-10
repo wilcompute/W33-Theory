@@ -205,3 +205,8 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - GWTC-3 (m_g < 2.42e-23 eV) gives a phase scale below 2.4e-7 GeV, i.e. 10⁻⁹⁶ of the link-scale value. **The phases must be an exact redundancy**, as compact link phases are in lattice gauge theory.
 - **Sakharov** (`explore_pass12821_sakharov.py`): the explicit model has N_χ = 405 and N_V = 64, so Σ = 170.5 ≈ 16π² and the induced M_P needs Λ = 0.96 M̄_P (ξ = 0). At the string scale the light spectrum gives about 1/70 of M_P²; the tree term supplies the rest. Regulator-dependent, but the sign (attractive) is robust.
 - Parallel 857125aa3 / 203d7f241 read: QEC leakage is no causal proof; formal phase redundancy; modular dilation needs an unbounded limit; Spin10 anomaly restrictions don't select 3 families; induced G is not fixed by the flat spectrum; [[4,2,2]] encoded causal net; D4 root design; canonical-gradient vacuum-stress obstruction.
+- **Full 10-exchange is exactly solvable** (`explore_pass12821_full_10_exchange.py`, `explore_pass12821_so11_casimir.py`).
+  - Integrating out a real 10 gives −½Σ(P_i+K_i)² = −(Q+Q†) − ½(C12−C10−D²). Since P_i+K_i and so(10) close into so(11), this is **H = −(C_so11 − C_so10)**.
+  - The 32 states form the so(11) Dirac spinor. The max C11 is 136, from the unique weight (8,0,0,0,0) with multiplicity 1, so the ground state is a unique singlet at −136.
+  - First excitation: the 10 at −127. Everything else is ≥ −126.5 (branching bound). **Exact gap 9** on all 2³² states, versus 4.77 for the pair-only quartic.
+  - The mirror gap is a Casimir difference along Spin10 ⊂ Spin11 ⊂ Spin12 ⊂ E7.
