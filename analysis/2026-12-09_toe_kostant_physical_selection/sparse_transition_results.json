@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "k": 0,
+      "scalarSupport": 1,
+      "vectorSupport": 8,
+      "a": 2.82842712474619,
+      "b": 1.5491933384829668,
+      "pa": 2.8284271247461903,
+      "pb": 1.5491933384829668
+    },
+    {
+      "k": 1,
+      "scalarSupport": 240,
+      "vectorSupport": 1280,
+      "a": 2.8982753492378874,
+      "b": 2.0976176963403033,
+      "pa": 2.898275349237888,
+      "pb": 2.0976176963403033
+    },
+    {
+      "k": 2,
+      "scalarSupport": 13280,
+      "vectorSupport": 41808,
+      "a": 2.898275349237888,
+      "b": 2.4494897427831783,
+      "pa": 2.898275349237888,
+      "pb": 2.449489742783178
+    },
+    {
+      "k": 3,
+      "scalarSupport": 161360,
+      "vectorSupport": 254352,
+      "a": 2.82842712474619,
+      "b": 2.6832815729997472,
+      "pa": 2.8284271247461903,
+      "pb": 2.6832815729997477
+    },
+    {
+      "k": 4,
+      "scalarSupport": 397610,
+      "vectorSupport": 254352,
+      "a": 2.6832815729997472,
+      "b": 2.82842712474619,
+      "pa": 2.6832815729997477,
+      "pb": 2.8284271247461903
+    },
+    {
+      "k": 5,
+      "scalarSupport": 161360,
+      "vectorSupport": 41808,
+      "a": 2.4494897427831783,
+      "b": 2.8982753492378874,
+      "pa": 2.449489742783178,
+      "pb": 2.898275349237888
+    },
+    {
+      "k": 6,
+      "scalarSupport": 13280,
+      "vectorSupport": 1280,
+      "a": 2.097617696340303,
+      "b": 2.8982753492378874,
+      "pa": 2.0976176963403033,
+      "pb": 2.898275349237888
+    },
+    {
+      "k": 7,
+      "scalarSupport": 240,
+      "vectorSupport": 8,
+      "a": 1.5491933384829668,
+      "b": 2.8284271247461903,
+      "pa": 1.5491933384829668,
+      "pb": 2.8284271247461903
+    }
+  ],
+  "proof": "Direct sparse Fock coefficient calculation for one vector root seed and its opposite from prior microscopic Gram matrix. At all eight transitions independently checks scalar→vector and vector→scalar pair strengths including global CAR ordering. Opposite root phase can give b negative; squared contractions in hopping unchanged. This crosschecks reduced matrix elements, not full two-site perturbation."
+}
