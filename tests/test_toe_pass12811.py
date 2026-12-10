@@ -207,3 +207,11 @@ def test_pass12828_induced_graviton_rotor_c2():
     r = load("explore_pass12828_rotor_and_c2.json")
     assert r["magnon_gap_over_J"] == 10.0 and r["W33_apartments_ordinary_quadrangles"] == 1620
     assert 1620 * 8 // 160 == 81 and r["edge_link_is_C2_apartment_only_for_d"] == [3]
+
+def test_pass12829_anisotropic_cone_newton_buildings():
+    a = load("explore_pass12829_anisotropic_cone.json")
+    cs = [a["rows"][t]["c_g_squared"] for t in ("0.25", "0.5", "0.75", "1.0", "1.5")]
+    assert all(x < y for x, y in zip(cs, cs[1:])) and abs(a["rows"]["1.0"]["c_g_squared"] - 1) < 1e-12
+    assert 2.5 < a["explicit_model"]["Mbar_times_a"] < 3.5
+    r = load("explore_pass12829_c3tilde_residues.json")
+    assert sorted(map(tuple, r["C2_edges"])) == [(0, 1), (2, 3)]

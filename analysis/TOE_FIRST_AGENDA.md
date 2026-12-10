@@ -301,3 +301,12 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Rotor ≠ Steinberg** (`explore_pass12828_rotor_and_c2.py`): the rotor is the fully symmetric S = 40 ferromagnetic multiplet (Laplacian 0, 10²⁴, 16¹⁵, gap 10J), with trivial automorphism action; Steinberg is irreducible and nontrivial. The 81 = 81 match is numerical (q = 3 only).
   - Apartments: 1620, and 1620·8/160 = 81 apartments per chamber (the Steinberg dimension).
 - **C2 residue principle:** the Z^d edge link is the (d−1)-cross-polytope boundary, a C2 apartment (square) only for d = 3. "Edge residues of space have W33's Coxeter type C2" gives 4 squares per edge and d = 3 together. A principle to derive, but it ties the dimension to the internal building type.
+
+## Pass 12829
+
+- **Equal spacing is required** (`explore_pass12829_anisotropic_cone.py`): the induced graviton speed c_g² is 0.44, 0.54, 0.73, **1**, 1.73 at τ/a = 0.25, 0.5, 0.75, 1, 1.5, while the matter speed stays 1.
+  - With parallel c499e08ee (discrete-time Clifford normalizer steps evade the continuous-time centralizer z = 3; kick-drift-kick cos(ω dt) = 1 − dt²q/2): for dt = a the bare graviton, induced graviton and matter share one cone.
+- **Induced Newton constant** in the spacetime-symmetric scheme: 1/G = 16πB = 0.211/a² per real scalar. With 6Σ = 1023 scalar-equivalents, M̄a = 2.9 (1/a ≈ 8×10¹⁷ GeV) vs the spin-40 link M̄a = 12.8: within a factor of 4 in a. Caveat: continuum heat-kernel weights for fermions and vectors.
+- **Bruhat–Tits realisation** (`explore_pass12829_c3tilde_residues.py`): the Sp6(Q3) building has C̃3 type and 3D Euclidean apartments. Edges of types {0,1} and {2,3} carry C2 residues, the order-3 generalized quadrangles W(3,3) and Q(4,3); edge {0,3} carries PG(2,3).
+  - So 3D space is an apartment whose thick edge structure is W(3,3).
+  - Caveat (parallel): local balls can't certify macroscopic dimension (Z²×C_M ≅ Z³ locally); the global Casimir term must do that.

@@ -1,0 +1,82 @@
+{
+ "apartment_dimension": 3,
+ "edge_residues": [
+  {
+   "edge_vertex_types": [
+    0,
+    1
+   ],
+   "residue_types": [
+    2,
+    3
+   ],
+   "residue": "C2 (generalized quadrangle of order 3: W(3,3) or Q(4,3))"
+  },
+  {
+   "edge_vertex_types": [
+    0,
+    2
+   ],
+   "residue_types": [
+    1,
+    3
+   ],
+   "residue": "A1xA1 (digon)"
+  },
+  {
+   "edge_vertex_types": [
+    0,
+    3
+   ],
+   "residue_types": [
+    1,
+    2
+   ],
+   "residue": "A2 (projective plane PG(2,3))"
+  },
+  {
+   "edge_vertex_types": [
+    1,
+    2
+   ],
+   "residue_types": [
+    0,
+    3
+   ],
+   "residue": "A1xA1 (digon)"
+  },
+  {
+   "edge_vertex_types": [
+    1,
+    3
+   ],
+   "residue_types": [
+    0,
+    2
+   ],
+   "residue": "A1xA1 (digon)"
+  },
+  {
+   "edge_vertex_types": [
+    2,
+    3
+   ],
+   "residue_types": [
+    0,
+    1
+   ],
+   "residue": "C2 (generalized quadrangle of order 3: W(3,3) or Q(4,3))"
+  }
+ ],
+ "C2_edges": [
+  [
+   0,
+   1
+  ],
+  [
+   2,
+   3
+  ]
+ ],
+ "note": "codimension-2 faces are edges only in dimension 3; for C-tilde_n the C2 residues sit on (n-2)-faces"
+}
