@@ -245,3 +245,16 @@ def test_pass12832_A4_flag_and_G_gap():
     f = load("explore_pass12832_flag_potential.json")
     assert f["cubic_selects_line_for_all_c_nonzero"]
     assert 11 < f["G_gap"]["ratio_needed"] < 13 and f["G_gap"]["Mbar_a_naive"] < 12.8
+
+def test_pass12833_families_tower_stencil_positivity():
+    a = load("explore_pass12833_A4_families.json")
+    assert a["each_class_partitions_27_into_9_triples"] and a["point_stabiliser_on_4_classes_order"] == 12
+    assert a["kernel_fixing_every_family_triple_order"] == 2 and not a["simultaneous_cyclic_Z3_present"]
+    h = load("explore_pass12833_heterotic_tower.json")
+    assert h["first_massive_10D_degeneracy"] == 18883584 and h["massless_10D_degeneracy"] == 8064
+    s = load("explore_pass12833_improved_stencil_cone.json")
+    assert abs(s["leapfrog_time_improved_space"]["c_g_squared"] - 0.30) < 0.02
+    assert abs(s["improved_both_symmetric"]["c_g_squared"] - 1) < 1e-9
+    r = load("explore_pass12833_reflection_positivity.json")["transfer_eigenvalues"]["0.01"]
+    assert len(r["nearest_neighbour"]) == 1 and r["nearest_neighbour"][0]["root"][0] > 0
+    assert any(p["root"][0] < 0 and abs(p["root"][1]) > 0 for p in r["improved"])

@@ -337,3 +337,13 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Flag mechanism** (`explore_pass12832_flag_potential.py`): for an A4-triplet order parameter V = −|φ|² + ½|φ|⁴ + cφ₁φ₂φ₃ + λ₂Σφ⁴, any c ≠ 0 (λ₂ = 0) puts the minimum on a line (Z3). λ₂ < 0 with small |c| gives the axis (Z2) phase. Both tribimaximal residual symmetries appear as phases of one potential.
 - **G gap:** M̄a = 12.8 needs 3.9×10⁴ scalar-equivalents, 12× the light spectrum. Naive fermions with 16 doublers give only M̄a = 6.2, so the remainder must be massive states below the cutoff (the first massive string level).
 - Parallel edc149526: the improved stencil (2+cos)/3 makes equal-spacing kick-drift-kick stable (a²q ≤ 8/3, group velocity ≤ 1), but it is not the symmetric regulator; the continuum rectangular Casimir minimum is uniquely the cube (Faulhuber convexity). Both added to the paper. Also: finite-field TT step orders; cat gadgets; E6 → Spin10 → SU5 → SM chain with seesaw.
+
+## Pass 12833
+
+- **A4 and families** (`explore_pass12833_A4_families.py`): the 36 lines missing p fall into 4 classes of 9, keyed by the line through p they meet. Each class partitions the 27 opposite points (the family affine space) into 9 triples, and A4 (order 12) permutes the 4 partitions. So the flag selects a family partition.
+  - **But** the subgroup fixing every triple is only ±1 (trivial on points). No W33 symmetry cycles all families at once; the regular action on the 27 is Heisenberg (order 27), not AG(3,3) translations.
+  - The cyclic family Z3 must come from the orbifold space-group translation (Wilson-line direction). Paper updated.
+- **Heterotic tower** (`explore_pass12833_heterotic_tower.py`): Z_L = θ_E8²/η²⁴ = q⁻¹ + 504 + 73764q + ... The first massive level has 73764 × 256 = **18,883,584** states (massless check 504 × 16 = 8064), ≈ 525× the induced-G shortfall.
+  - So G is dominated by the tower near the cutoff. The light spectrum can't fix it; the heterotic tree-level M_P–M_s relation controls.
+- **Improved stencil** (`explore_pass12833_improved_stencil_cone.py`): leapfrog time with improved space gives c_g² = 0.30. Improved in both directions gives 1, but **its transfer matrix has extra eigenvalues ≈ −0.27 ± 0.02i** (`explore_pass12833_reflection_positivity.py`): not positive, with ghost-like states.
+  - The nearest-neighbour symmetric action (single positive eigenvalue) remains the consistent microscopic choice.
