@@ -1,0 +1,150 @@
+{
+  "simple": [
+    [
+      2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      -2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      -2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      -2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ]
+  ],
+  "cartan": [
+    [
+      2,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      2,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      2,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      2,
+      -1,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      0,
+      2,
+      -1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      2
+    ]
+  ],
+  "dimension": 133,
+  "JacobiTriples": 383306,
+  "nonzeroNestedTerms": 118740,
+  "channels": {
+    "00→0": 747,
+    "01→1": 1250,
+    "11→0": 544
+  },
+  "evenDimension": 69,
+  "cosetDimension": 64,
+  "proof": "Explicit integral lattice cocycle bracket for simply-laced E7; all basis Jacobi triples checked. Z2 symmetric-pair grading is internal, not physical fermion parity. Compact real form has conjugation H→−H, e_alpha→e_-alpha in this normalization [e_alpha,e_-alpha]=−H_alpha. For physical parity-even realization, take compact adjoint matrices acting on bosonic coordinates (or bosonic Schwinger bilinears on 133 oscillator modes); generators close exactly, and commute with microscopic fermion parity on tensor product. More closely related geometric realization: sections of homogeneous spinor bundle over E7/K (use covering group for spin lift) carry induced E7 action by left translation; local fiber is precisely isotropy spin module, and action preserves fiber chirality. This is a supplied bosonic base/rotor, not E7 symmetry of original local H. A full E7-invariant induced Hamiltonian would require new dynamics. No claim physical exceptional gauge symmetry."
+}
