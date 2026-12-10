@@ -1,0 +1,55 @@
+{
+  "flagPeriods": [
+    3,
+    12,
+    4
+  ],
+  "partitionPeriods": [
+    3,
+    12,
+    4
+  ],
+  "partitions": 144,
+  "quotientOrder": 18432,
+  "kernelOrder": 1,
+  "stabilizerOrder": 128,
+  "stabilizerOrderCensus": {
+    "1": 1,
+    "2": 55,
+    "4": 72
+  },
+  "compatibility": {
+    "degree": 48,
+    "commonNeighbors": {
+      "0,12": 16,
+      "0,20": 16,
+      "0,18": 32,
+      "1,8": 48,
+      "0,40": 4,
+      "0,16": 16,
+      "0,32": 10,
+      "0,48": 1
+    },
+    "neighborOrbitSizes": [
+      16,
+      16,
+      16
+    ],
+    "spectrum": {
+      "0": 90,
+      "4": 18,
+      "12": 4,
+      "48": 1,
+      "-24": 4,
+      "-10.246211": 9,
+      "-4": 9,
+      "6.246211": 9
+    }
+  },
+  "signCharacters": [
+    0,
+    4,
+    8,
+    12
+  ]
+}
