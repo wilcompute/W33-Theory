@@ -1,0 +1,107 @@
+{
+  "rows": [
+    {
+      "M": 0.02,
+      "lower": 4.000923869549311,
+      "upper": 4.00346580983868,
+      "ratioLower": 2.0002309540523844,
+      "ratioUpper": 2.00086626485597,
+      "width": 0.002541940289368938,
+      "widthOverM2": 6.354850723422345,
+      "normalizedWidth": 0.8122205205087805
+    },
+    {
+      "M": 0.03,
+      "lower": 4.001911685421867,
+      "upper": 4.007093614723326,
+      "ratioLower": 2.000477864266902,
+      "ratioUpper": 2.0017726181370663,
+      "width": 0.0051819293014592205,
+      "widthOverM2": 5.757699223843579,
+      "normalizedWidth": 0.8209901835991523
+    },
+    {
+      "M": 0.05,
+      "lower": 4.004729186583232,
+      "upper": 4.0172818822917105,
+      "ratioLower": 2.0011819473958963,
+      "ratioUpper": 2.0043158140102846,
+      "width": 0.012552695708478723,
+      "widthOverM2": 5.021078283391488,
+      "normalizedWidth": 0.8380385536646646
+    },
+    {
+      "M": 0.1,
+      "lower": 4.015815634183539,
+      "upper": 4.056588951414673,
+      "ratioLower": 2.003950007905272,
+      "ratioUpper": 2.0140975526062963,
+      "width": 0.04077331723113353,
+      "widthOverM2": 4.077331723113352,
+      "normalizedWidth": 0.8853813341186033
+    },
+    {
+      "M": 0.2,
+      "lower": 4.051399390491193,
+      "upper": 4.1820608810615205,
+      "ratioLower": 2.0128088310843615,
+      "ratioUpper": 2.04500877285686,
+      "width": 0.1306614905703274,
+      "widthOverM2": 3.2665372642581842,
+      "normalizedWidth": 1.014806858662196
+    },
+    {
+      "M": 0.5,
+      "lower": 4.235243416196326,
+      "upper": 0,
+      "ratioLower": 2.057970703434897,
+      "ratioUpper": 0,
+      "width": -4.235243416196326,
+      "widthOverM2": -16.940973664785304,
+      "normalizedWidth": -12.220329347008143
+    },
+    {
+      "M": 1,
+      "lower": 4.753629397547716,
+      "upper": 0,
+      "ratioLower": 2.1802819536811553,
+      "ratioUpper": 0,
+      "width": -4.753629397547716,
+      "widthOverM2": -4.753629397547716,
+      "normalizedWidth": null
+    }
+  ],
+  "gaugeRG": {
+    "b": 3,
+    "C": 12,
+    "invariantCoefficient": 8,
+    "asymptoticRatio": 2.8284271247461903,
+    "gauginoGrowthForRatio2": 1.4142135623730951,
+    "gaugeMediation": [
+      {
+        "messengerIndex": 0,
+        "ratioSquared": null
+      },
+      {
+        "messengerIndex": 1,
+        "ratioSquared": 24
+      },
+      {
+        "messengerIndex": 2,
+        "ratioSquared": 12
+      },
+      {
+        "messengerIndex": 3,
+        "ratioSquared": 8
+      },
+      {
+        "messengerIndex": 4,
+        "ratioSquared": 6
+      },
+      {
+        "messengerIndex": 8,
+        "ratioSquared": 3
+      }
+    ]
+  }
+}
