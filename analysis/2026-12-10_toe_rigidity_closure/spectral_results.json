@@ -1,0 +1,1430 @@
+{
+  "theta_complex": [
+    {
+      "name": "Perkel",
+      "skewNullity": 0,
+      "n": 57,
+      "d": 6,
+      "s": -3,
+      "rankQ": 37,
+      "variables": 228,
+      "realSymmetricOptimalLinearDimensionMod101": 1,
+      "localNullities": [
+        1
+      ],
+      "theta": 3
+    },
+    {
+      "name": "W33 support",
+      "skewNullity": 0,
+      "n": 40,
+      "d": 12,
+      "s": -4,
+      "rankQ": 25,
+      "variables": 280,
+      "realSymmetricOptimalLinearDimensionMod101": 40,
+      "localNullities": [
+        4
+      ],
+      "theta": 4
+    },
+    {
+      "name": "W33 complement support",
+      "skewNullity": 15,
+      "n": 40,
+      "d": 27,
+      "s": -3,
+      "rankQ": 16,
+      "variables": 580,
+      "realSymmetricOptimalLinearDimensionMod101": 16,
+      "localNullities": [
+        7
+      ],
+      "theta": 10
+    },
+    {
+      "name": "FCC27",
+      "skewNullity": 0,
+      "n": 27,
+      "d": 12,
+      "s": -3,
+      "rankQ": 15,
+      "variables": 189,
+      "realSymmetricOptimalLinearDimensionMod101": 1,
+      "localNullities": [
+        1
+      ],
+      "theta": 5
+    },
+    {
+      "name": "Reye nonorthogonality",
+      "skewNullity": 27,
+      "n": 12,
+      "d": 8,
+      "s": -4,
+      "rankQ": 10,
+      "variables": 60,
+      "realSymmetricOptimalLinearDimensionMod101": 37,
+      "localNullities": [
+        7
+      ],
+      "theta": 3
+    },
+    {
+      "name": "600 antipodal",
+      "skewNullity": 0,
+      "n": 60,
+      "d": 12,
+      "s": -3,
+      "rankQ": 44,
+      "variables": 420,
+      "realSymmetricOptimalLinearDimensionMod101": 1,
+      "localNullities": [
+        1
+      ],
+      "theta": 5
+    }
+  ],
+  "theta_cliques": [
+    {
+      "name": "Perkel",
+      "clique": [
+        0,
+        8
+      ],
+      "cliqueNumber": 2,
+      "cliqueSearchNodes": 184,
+      "n": 57,
+      "d": 6,
+      "s": -3,
+      "rankQ": 37,
+      "variables": 228,
+      "realSymmetricOptimalLinearDimensionMod101": 1,
+      "localNullities": [
+        1
+      ],
+      "theta": 3
+    },
+    {
+      "name": "W33 support",
+      "clique": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cliqueNumber": 4,
+      "cliqueSearchNodes": 176,
+      "n": 40,
+      "d": 12,
+      "s": -4,
+      "rankQ": 25,
+      "variables": 280,
+      "realSymmetricOptimalLinearDimensionMod101": 40,
+      "localNullities": [
+        4
+      ],
+      "theta": 4
+    },
+    {
+      "name": "W33 complement support",
+      "clique": [
+        0,
+        4,
+        5,
+        11,
+        23,
+        25,
+        26
+      ],
+      "cliqueNumber": 7,
+      "cliqueSearchNodes": 6612,
+      "n": 40,
+      "d": 27,
+      "s": -3,
+      "rankQ": 16,
+      "variables": 580,
+      "realSymmetricOptimalLinearDimensionMod101": 16,
+      "localNullities": [
+        7
+      ],
+      "theta": 10
+    },
+    {
+      "name": "FCC27",
+      "clique": [
+        0,
+        4,
+        10,
+        12
+      ],
+      "cliqueNumber": 4,
+      "cliqueSearchNodes": 181,
+      "n": 27,
+      "d": 12,
+      "s": -3,
+      "rankQ": 15,
+      "variables": 189,
+      "realSymmetricOptimalLinearDimensionMod101": 1,
+      "localNullities": [
+        1
+      ],
+      "theta": 5
+    },
+    {
+      "name": "Reye nonorthogonality",
+      "clique": [
+        0,
+        2,
+        4
+      ],
+      "cliqueNumber": 3,
+      "cliqueSearchNodes": 74,
+      "n": 12,
+      "d": 8,
+      "s": -4,
+      "rankQ": 10,
+      "variables": 60,
+      "realSymmetricOptimalLinearDimensionMod101": 37,
+      "localNullities": [
+        7
+      ],
+      "theta": 3
+    },
+    {
+      "name": "600 antipodal",
+      "clique": [
+        0,
+        3,
+        4,
+        13
+      ],
+      "cliqueNumber": 4,
+      "cliqueSearchNodes": 372,
+      "n": 60,
+      "d": 12,
+      "s": -3,
+      "rankQ": 44,
+      "variables": 420,
+      "realSymmetricOptimalLinearDimensionMod101": 1,
+      "localNullities": [
+        1
+      ],
+      "theta": 5
+    }
+  ],
+  "witting_optimal": {
+    "field": 103,
+    "omega": 46,
+    "projectorSpan": 16,
+    "symmetricSpan": 16,
+    "antisymmetricSpan": 15,
+    "combinedSpan": 31,
+    "zeroChecks": 480,
+    "rays": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "graphMap": [
+      0,
+      1,
+      2,
+      3,
+      13,
+      20,
+      18,
+      21,
+      16,
+      14,
+      17,
+      15,
+      19,
+      4,
+      9,
+      11,
+      12,
+      5,
+      7,
+      8,
+      10,
+      6,
+      31,
+      36,
+      38,
+      37,
+      33,
+      35,
+      34,
+      39,
+      32,
+      22,
+      26,
+      30,
+      28,
+      23,
+      27,
+      25,
+      29,
+      24
+    ],
+    "isoCalls": 40,
+    "frameNumerator": [
+      [
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          30,
+          0
+        ]
+      ]
+    ],
+    "minimumUnitRayDimension": 4,
+    "witness": 10,
+    "orthogonalityChecks": 780
+  },
+  "w33_operator": [
+    {
+      "index": 0,
+      "projectedPlusIncludingUniformRank": 15,
+      "purePlusRank": 14,
+      "minusRank": 16,
+      "rank": 20,
+      "commutatorRank": 20,
+      "commutatorSquaredNorm": 7241400,
+      "rowSpaceUnionRank": 20,
+      "columnSpaceUnionRank": 30,
+      "edgeOverlapHistogram": {
+        "1:-21": 110,
+        "1:-3": 100,
+        "0:24": 270,
+        "0:-21": 120,
+        "0:-3": 150,
+        "1:-57": 20,
+        "1:24": 10
+      }
+    },
+    {
+      "index": 1,
+      "projectedPlusIncludingUniformRank": 20,
+      "purePlusRank": 19,
+      "minusRank": 11,
+      "rank": 20,
+      "commutatorRank": 20,
+      "commutatorSquaredNorm": 4451760,
+      "rowSpaceUnionRank": 20,
+      "columnSpaceUnionRank": 30,
+      "edgeOverlapHistogram": {
+        "1:-3": 40,
+        "1:24": 130,
+        "1:-21": 50,
+        "0:-21": 180,
+        "0:-3": 210,
+        "0:24": 150,
+        "1:-57": 20
+      }
+    }
+  ],
+  "fcc_tower": {
+    "out": [
+      {
+        "m": 3,
+        "vertices": 27,
+        "leastEigenvalue": -3.0000000000000004,
+        "leastMultiplicity": 12,
+        "theta": 5,
+        "clique": 4,
+        "contextualGap": 1,
+        "scaledGap": 81,
+        "rankOfCanonicalGram": 15
+      },
+      {
+        "m": 5,
+        "vertices": 125,
+        "leastEigenvalue": -3.8541019662496847,
+        "leastMultiplicity": 12,
+        "theta": 4.113565781363292,
+        "clique": 4,
+        "contextualGap": 0.11356578136329176,
+        "scaledGap": 70.97861335205735,
+        "rankOfCanonicalGram": 113
+      },
+      {
+        "m": 7,
+        "vertices": 343,
+        "leastEigenvalue": -3.960771339501886,
+        "leastMultiplicity": 12,
+        "theta": 4.029712894637624,
+        "clique": 4,
+        "contextualGap": 0.029712894637624387,
+        "scaledGap": 71.34066002493616,
+        "rankOfCanonicalGram": 331
+      },
+      {
+        "m": 9,
+        "vertices": 729,
+        "leastEigenvalue": -3.985452080049311,
+        "leastMultiplicity": 12,
+        "theta": 4.01095076768594,
+        "clique": 4,
+        "contextualGap": 0.010950767685939944,
+        "scaledGap": 71.84798678745197,
+        "rankOfCanonicalGram": 717
+      },
+      {
+        "m": 11,
+        "vertices": 1331,
+        "leastEigenvalue": -3.993436723253617,
+        "leastMultiplicity": 12,
+        "theta": 4.0049305476970485,
+        "clique": 4,
+        "contextualGap": 0.004930547697048482,
+        "scaledGap": 72.18814883248682,
+        "rankOfCanonicalGram": 1319
+      },
+      {
+        "m": 15,
+        "vertices": 3375,
+        "leastEigenvalue": -3.998089890585243,
+        "leastMultiplicity": 12,
+        "theta": 4.001433266485019,
+        "clique": 4,
+        "contextualGap": 0.0014332664850194021,
+        "scaledGap": 72.55911580410724,
+        "rankOfCanonicalGram": 3363
+      },
+      {
+        "m": 21,
+        "vertices": 9261,
+        "leastEigenvalue": -3.999500998228747,
+        "leastMultiplicity": 12,
+        "theta": 4.000374298022283,
+        "clique": 4,
+        "contextualGap": 0.00037429802228317044,
+        "scaledGap": 72.79385367165327,
+        "rankOfCanonicalGram": 9249
+      },
+      {
+        "m": 31,
+        "vertices": 29791,
+        "leastEigenvalue": -3.9998947046301723,
+        "leastMultiplicity": 12,
+        "theta": 4.000078973606259,
+        "clique": 4,
+        "contextualGap": 0.00007897360625896965,
+        "scaledGap": 72.93378382588992,
+        "rankOfCanonicalGram": 29779
+      }
+    ],
+    "asymptotic": 73.05681827550181
+  },
+  "control": {
+    "selected": [
+      0,
+      8,
+      16,
+      15,
+      17,
+      7,
+      25,
+      23,
+      1,
+      12,
+      6,
+      13,
+      22,
+      21,
+      11,
+      5,
+      18,
+      19,
+      9,
+      26,
+      4,
+      27,
+      3,
+      24,
+      14,
+      28,
+      20,
+      2,
+      29,
+      30,
+      10,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "omitted": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "rank": 37,
+    "diameter": 6,
+    "edges": 58,
+    "LieDimension": 1369,
+    "minimumIndividualProjectorCount": 37
+  },
+  "inventory": {
+    "total": 16,
+    "originalPresentations": 4,
+    "operationTypes": 4,
+    "operationApplications": 12,
+    "byFamily": {
+      "tomotope": 6,
+      "eleven": 5,
+      "fiftySeven": 5
+    },
+    "sourceLabels": [
+      "11 base",
+      "57 base",
+      "tomotope partial a printed",
+      "tomotope partial b",
+      "11 rect",
+      "11 trunc",
+      "11 exp",
+      "11 omni",
+      "57 rect",
+      "57 trunc",
+      "57 exp",
+      "57 omni",
+      "tomo rect",
+      "tomo trunc",
+      "tomo exp",
+      "tomo omni"
+    ],
+    "partialA": {
+      "matrix": [
+        [
+          8,
+          6,
+          12,
+          4,
+          3
+        ],
+        [
+          2,
+          24,
+          4,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          32,
+          1,
+          1
+        ],
+        [
+          4,
+          6,
+          4,
+          8,
+          0
+        ],
+        [
+          3,
+          6,
+          4,
+          0,
+          8
+        ]
+      ],
+      "printedF": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "status": "source table transcribed; no certified connected reconstruction"
+    },
+    "partialB": {
+      "matrix": [
+        [
+          4,
+          6,
+          12,
+          4,
+          3
+        ],
+        [
+          2,
+          12,
+          4,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          16,
+          1,
+          1
+        ],
+        [
+          4,
+          6,
+          4,
+          4,
+          0
+        ],
+        [
+          3,
+          6,
+          4,
+          0,
+          4
+        ]
+      ],
+      "printedF": [
+        4,
+        12,
+        16,
+        8
+      ]
+    },
+    "offDiagonalSame": true,
+    "diagonalScale": 2
+  },
+  "cover_fault": [
+    {
+      "r": 2,
+      "coarseEdges": 192,
+      "fineEdges": 1536,
+      "degree": 8,
+      "checks": {
+        "trianglePush": 2048,
+        "starLocal": 256,
+        "logicalPairings": 9,
+        "pairChecks": 18336,
+        "liftChecks": 1536,
+        "uniqueFineZ": 1536
+      },
+      "oneFaultCorrectableWithIdealSyndromes": true,
+      "logicalCNOTs": 0,
+      "physicalCNOTs": 1536,
+      "depth": 8
+    },
+    {
+      "r": 3,
+      "coarseEdges": 192,
+      "fineEdges": 5184,
+      "degree": 27,
+      "checks": {
+        "trianglePush": 6912,
+        "starLocal": 864,
+        "logicalPairings": 9,
+        "pairChecks": 18336,
+        "liftChecks": 5184,
+        "uniqueFineZ": 5184
+      },
+      "oneFaultCorrectableWithIdealSyndromes": true,
+      "logicalCNOTs": 3,
+      "physicalCNOTs": 5184,
+      "depth": 27
+    }
+  ]
+}
