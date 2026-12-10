@@ -1,0 +1,126 @@
+{
+  "out": [
+    {
+      "irrepEigenvalue": 504,
+      "seed": [
+        [
+          8388609,
+          1
+        ],
+        [
+          4194306,
+          -1
+        ],
+        [
+          2097156,
+          1
+        ],
+        [
+          1048584,
+          -1
+        ],
+        [
+          524304,
+          -1
+        ],
+        [
+          262176,
+          1
+        ],
+        [
+          131136,
+          -1
+        ],
+        [
+          65664,
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "k": 1,
+          "support": 1280,
+          "norm": "4032",
+          "squaredCoefficient": 504,
+          "closure": true
+        },
+        {
+          "k": 2,
+          "support": 41808,
+          "norm": "3725568",
+          "squaredCoefficient": 924,
+          "closure": true
+        },
+        {
+          "k": 3,
+          "support": 254352,
+          "norm": "4470681600",
+          "squaredCoefficient": 1200,
+          "closure": true
+        }
+      ]
+    },
+    {
+      "irrepEigenvalue": 364,
+      "seed": [
+        [
+          131073,
+          -1
+        ],
+        [
+          65538,
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "k": 1,
+          "support": 362,
+          "norm": "728",
+          "squaredCoefficient": 364,
+          "closure": true
+        },
+        {
+          "k": 2,
+          "support": 14154,
+          "norm": "487872",
+          "squaredCoefficient": 670.1538461538462,
+          "closure": false
+        }
+      ]
+    },
+    {
+      "irrepEigenvalue": 360,
+      "seed": [
+        [
+          65537,
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "k": 1,
+          "support": 180,
+          "norm": "360",
+          "squaredCoefficient": 360,
+          "closure": true
+        },
+        {
+          "k": 2,
+          "support": 7100,
+          "norm": "237600",
+          "squaredCoefficient": 660,
+          "closure": true
+        },
+        {
+          "k": 3,
+          "support": 56340,
+          "norm": "199584000",
+          "squaredCoefficient": 840,
+          "closure": true
+        }
+      ]
+    }
+  ],
+  "proof": "Polynomial spectral projectors in exact Gram Q Q† on (1,1) isolate eigenchannels 504,364,360 with multiplicities10,120,126. Integer seeds primitive by gcd. Up to three successive creation levels, exact lowering closure checked by BigInt cross multiplication. Failure means a one-dimensional-per-occupation ladder does not close for that seed. No full ground claim."
+}
