@@ -192,3 +192,16 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - The free scale ω has a natural candidate in the link lattice: ω ~ 2π/a, a = l_p√(32πS).
 - Birefringence (parallel's open gate): the cubic point symmetry of our light-cone lattice forbids all 10 birefringent components at dimension 4. Spin 2 → E⊕T₂ and spin 1 → T₁ have no invariant; only the isotropic trace remains, and the common-cone condition removes it.
 - Paper: "What spacetime must add" extended; Euler characteristic 63 noted as a consequence of equal rank, not an independent check; birefringence paragraph added to the light-cone section.
+
+## Pass 12821 — phase sector must be gauge; D4 isotropy; Sakharov check
+
+- Accepted the parallel critique: in a metric-only action the phases are a formal redundancy, not "strongly coupled". The paper is corrected.
+- **Trichotomy** (`explore_pass12821_phase_sector.py`): for any phase Lagrangian P(X^{rs}), the vacuum-like stress condition Σ P_rs k_r k_sᵀ ∝ η has three cases:
+  - impossible for healthy positive P_rs (relative residual ≥ 0.63; generalises the parallel canonical result);
+  - possible for indefinite P_rs, but only with ghosts;
+  - satisfied at stationary P_rs = 0 (multi-field ghost condensate).
+- In the stationary case the phases are Stückelberg fields of a Lorentz-violating graviton mass (Dubovsky).
+  - The TT mass² is anisotropic and polarisation-dependent for the 10-channel set (birefringent gravitational waves), but exactly isotropic (36) for the 12 D4 roots.
+  - GWTC-3 (m_g < 2.42e-23 eV) gives a phase scale below 2.4e-7 GeV, i.e. 10⁻⁹⁶ of the link-scale value. **The phases must be an exact redundancy**, as compact link phases are in lattice gauge theory.
+- **Sakharov** (`explore_pass12821_sakharov.py`): the explicit model has N_χ = 405 and N_V = 64, so Σ = 170.5 ≈ 16π² and the induced M_P needs Λ = 0.96 M̄_P (ξ = 0). At the string scale the light spectrum gives about 1/70 of M_P²; the tree term supplies the rest. Regulator-dependent, but the sign (attractive) is robust.
+- Parallel 857125aa3 / 203d7f241 read: QEC leakage is no causal proof; formal phase redundancy; modular dilation needs an unbounded limit; Spin10 anomaly restrictions don't select 3 families; induced G is not fixed by the flat spectrum; [[4,2,2]] encoded causal net; D4 root design; canonical-gradient vacuum-stress obstruction.

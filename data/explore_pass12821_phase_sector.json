@@ -1,0 +1,54 @@
+{
+ "ten_channel": {
+  "n_fields": 10,
+  "healthy_min_relative_residual_from_eta": 0.6624019737904632,
+  "A_min_eig_for_P_identity": 2.9999999999999996,
+  "indefinite_solution_residual": 3.2523543945397956e-15,
+  "indefinite_solution_has_negative_eigs": true,
+  "indefinite_solution_eigs_min_max": [
+   -0.2731550605746004,
+   0.33471221388186423
+  ],
+  "TT_mass2_over_Homega4": {
+   "z": [
+    16.55709342560554,
+    15.442906574394463
+   ],
+   "diag": [
+    8.999999999999993,
+    9.000000000000002
+   ],
+   "oblique": [
+    12.50537654410818,
+    12.275423455891818
+   ]
+  }
+ },
+ "D4_roots": {
+  "n_fields": 12,
+  "healthy_min_relative_residual_from_eta": 0.6267292691691532,
+  "A_min_eig_for_P_identity": 6.0,
+  "indefinite_solution_residual": 1.2042835941460268e-15,
+  "indefinite_solution_has_negative_eigs": true,
+  "indefinite_solution_eigs_min_max": [
+   -0.1666666666666668,
+   0.16773759309680633
+  ],
+  "TT_mass2_over_Homega4": {
+   "z": [
+    36.00000000000003,
+    36.00000000000002
+   ],
+   "diag": [
+    36.0,
+    36.000000000000014
+   ],
+   "oblique": [
+    36.000000000000014,
+    36.000000000000014
+   ]
+  }
+ },
+ "phase_scale_bound_GeV": 2.42748841397853e-07,
+ "suppression_of_H_omega4_relative_to_link_scale": 2.6644910098909617e-96
+}

@@ -109,3 +109,17 @@ def test_free_embedding_field_space_reading():
     assert d["field_space_metric_equals_eta"] and d["normal_dim"] == 20 and d["phase_normal_dim"] == 10
     assert d["phase_normals_max_first_order_delta_g"] == 0
     assert d["physical_modes_mod_4_gauge"] == {"timelike": 0, "spacelike": 0, "null": 2}
+
+def test_phase_sector_trichotomy_and_gw_bound():
+    d = load("explore_pass12821_phase_sector.json")
+    for k in ("ten_channel", "D4_roots"):
+        assert d[k]["healthy_min_relative_residual_from_eta"] > 0.5
+        assert d[k]["indefinite_solution_has_negative_eigs"]
+    iso = [x for v in d["D4_roots"]["TT_mass2_over_Homega4"].values() for x in v]
+    assert max(iso) - min(iso) < 1e-9
+    assert d["suppression_of_H_omega4_relative_to_link_scale"] < 1e-90
+
+def test_sakharov_induced_planck():
+    d = load("explore_pass12821_sakharov.json")
+    assert d["N_vector_multiplets"] == 64 and d["N_chiral_multiplets"] == 405
+    assert 18.3 < d["rows"]["xi=0.0000"]["log10_Lambda"] < 18.45
