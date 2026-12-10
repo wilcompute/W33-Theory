@@ -392,3 +392,12 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Flag Froggatt–Nielsen** (`explore_pass12837_flag_hierarchy.py`): the 144 order-3 SL(2,3)-type flag elements have eigenvectors spread over the fixed points with weights (0.712, 0.202, 0.086), not mutually unbiased (an earlier note was corrected). FN in that basis gives m1/m3 → 0.35, m2/m3 → 0.53: no hierarchy. The family hierarchy remains an input.
 - **Weyl ghost** (`explore_pass12837_weyl_ghost.py`): a ghost below the cutoff requires c ≥ 4π²e (M̄/Λ)², i.e. 1.8×10⁴ (link) or 1.5×10³ (lattice), vs c = 24.9. Safe by factors of 700 / 60.
 - Parallel 19fff5493 … 108082330 (tomotope / Golay combinatorics): no bearing on the paper.
+
+## Pass 12838
+
+- **CP-conserving Δ(54) neutrino texture** (`explore_pass12838_neutrino_fit.py`, `explore_pass12838_mass_profile.py`): with no singlet in 3⊗3, m_ν = a diag(φ) + b E(φ) (flavon triplet), real couplings, charged leptons in the clock basis. 3 parameters vs (θ12, θ13, θ23, r): χ² ≈ 3–4 for 1 dof.
+  - **Quasi-degenerate spectrum forced:** ρ = m_min/m_max ≤ 0.6 costs Δχ² > 190.
+  - Best fit (SK θ23, normal ordering): m = (0.047, 0.047, 0.069) eV, **Σm_ν = 0.163 eV, m_ββ = 0.044 eV**.
+  - Status: excluded in ΛCDM (DESI DR2 + CMB < 0.064 eV); at the edge of evolving-DE (< 0.163); excluded with SN (< 0.129). m_ββ is inside the KamLAND-Zen band (28–122 meV). Next-generation 0νββ and cosmology decide.
+- **No instanton hierarchy:** the three fixed points are Δ(54)-equivalent, so all distinct-point instantons are equal and only the (a, b) couplings exist. The hierarchy needs Δ(54) breaking (Wilson lines or higher-order singlets).
+- **Anomaly inflation** (`explore_pass12838_anomaly_inflation.py`): Starobinsky anomaly-driven H² = 8π²M̄²/a gives H = 4.8×10¹⁸ GeV (super-Planckian) vs the r-bound H < 4.7×10¹³, so excluded. The Weyl correction to tensors is ~5×10⁻¹¹: a/c has no observable inflationary effect.

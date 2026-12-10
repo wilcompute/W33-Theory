@@ -303,3 +303,13 @@ def test_pass12837_cp_flag_ghost():
     assert f["flag_order3_elements"] == 144 and f["eps=0.01"]["min_m1_over_m3"] > 0.3 and not f["all_mutually_unbiased"]
     g = load("explore_pass12837_weyl_ghost.json")
     assert g["link_scale_Mbar_a_12.8"]["safety_factor"] > 500 and g["lattice_light_Mbar_a_3.7"]["safety_factor"] > 50
+
+def test_pass12838_neutrino_texture_and_anomaly_inflation():
+    f = load("explore_pass12838_neutrino_fit.json")
+    sk = f["SK_normal"]
+    assert sk["chi2"] < 5 and 0.15 < sk["sum_m_eV"] < 0.18 and 0.03 < sk["m_bb_eV"] < 0.06
+    p = load("explore_pass12838_mass_profile.json")
+    lo = [r for r in p["profile"] if r["rho"] <= 0.6]
+    assert all(r["chi2"] > 150 for r in lo)
+    a = load("explore_pass12838_anomaly_inflation.json")
+    assert a["H_anomaly_driven_GeV"] > 1e18 and a["H_max_from_r_bound_GeV"] < 1e14 and a["weyl_correction_tensor_fraction"] < 1e-9
