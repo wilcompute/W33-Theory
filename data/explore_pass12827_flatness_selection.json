@@ -1,0 +1,41 @@
+{
+ "T": {
+  "cubic": 2.387602243456978,
+  "tree": 2.3922842132539626,
+  "k66": 2.329916586914128
+ },
+ "KM_normalisation": 0.9999999999992092,
+ "energy_no_term": {
+  "cubic": -81.17847627753724,
+  "tree": -81.33766325063473,
+  "k66": -79.21716395508035
+ },
+ "squares_per_site": {
+  "cubic": 3.0,
+  "tree": 0.0,
+  "k66": 18.75
+ },
+ "linear_window": {
+  "K_min_beat_tree": 0.053062324365826065,
+  "K_max_beat_k66": 0.12452776650520016,
+  "window_exists": true
+ },
+ "regge": {
+  "deficit_per_site": {
+   "cubic": 0.0,
+   "tree": 48.0,
+   "k66": 1323.0
+  },
+  "lambda_c_vs_tree": 0.003316395272864129,
+  "lambda_c_vs_k66": null,
+  "statement": "cubic is the unique zero-deficit candidate; any lambda above lambda_c selects it"
+ },
+ "hypercubic_squares_per_edge": {
+  "1": 0,
+  "2": 2,
+  "3": 4,
+  "4": 6,
+  "5": 8,
+  "6": 10
+ }
+}

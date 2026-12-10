@@ -276,3 +276,14 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Crossover** (`explore_pass12826_crossover_and_complement.py`): ω² ≈ k²(1 + ηk²/M̄²)², so k* = M̄/√η. With M̄a = 12.8, z = 3 lies above the link cutoff unless η = Ja > 164. The graviton is relativistic across the whole lattice band.
 - **SU(6)₅ complement:** c_X = 23/11. No product of ≤ 4 unitary minimal models or Z_k parafermions (p, k < 200) gives it; the controls c = 1 and 8/5 are recovered.
 - Parallel 390f5f163 / 00e448872: Higgs selection at J > N_f/2 holds for arbitrary non-flat signs (nuclear-norm bound); fermion-dominated vacuum energy favours tree-like high-girth graphs over cubic, so the Casimir mechanism selects isotropy among tori but not dimension (paper caveat added); E6×SU(N)_F with all compensators massive, AF for N = 6..12; the Clifford-normalizer z = 1 circuit doesn't contradict the centralizer z = 3 theorem (local positive z = 1 Hamiltonian still open).
+
+## Pass 12827
+
+- **The 81 is the Steinberg module** (`explore_pass12827_steinberg.py`): the clique complex is homotopy equivalent to the Tits building of Sp(4,3), so H₁ = Steinberg (Solomon–Tits).
+  - Verified on all 51,840 elements: trace = 1 − L(g) (Lefschetz: fixed points + lines − flags) is 0 on every 3-singular element and ±|C(g)|₃ otherwise. Zero mismatches over 14 classes.
+  - 2·#points + 1 = q⁴ only at q = 3, so the spin-40 rotor dimension equals Steinberg only for W(3,3).
+- **3D selection** (`explore_pass12827_flatness_selection.py`): fermion traces Tr√(6−A)/N are 2.3876 for Z³, 2.3923 for the tree and 2.3299 for K66.
+  - A linear square reward (= cubical Regge EH action, deficit (4−n_e)π/2) lets cubic beat both for 0.053 < K < 0.125, among these candidates.
+  - Curvature-squared λΣ(n_e−4)² selects flat cubic for λ > 0.0033.
+  - The target 4 encodes 3D, so this is not an explanation of dimension (stated honestly in the paper).
+- **Coset search** (`explore_pass12827_coset_search.py`): 1309 current-free unitary cosets (Virasoro, W_N minimal, SU(N)_k parafermions, N ≤ 12) give no sum of ≤ 4 pieces with c = 23/11. Controls pass.

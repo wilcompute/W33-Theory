@@ -187,3 +187,13 @@ def test_pass12826_w33_cohomology_crossover_complement():
     assert all(w[f"betti_F{p}"] == [1, 81, 0, 0] for p in (2, 3, 5, 7))
     c = load("explore_pass12826_crossover_and_complement.json")
     assert c["n_found"] == 0 and 160 < c["crossover"]["eta_max_for_z3_above_cutoff"] < 170
+
+def test_pass12827_steinberg_flatness_cosets():
+    s = load("explore_pass12827_steinberg.json")
+    assert s["group_order"] == 51840 and s["identity_trace"] == 81 and s["mismatches"] == 0
+    assert s["rotor_coincidence"]["3"]["two_points_plus_1"] == s["rotor_coincidence"]["3"]["q4"]
+    assert all(v["two_points_plus_1"] != v["q4"] for q, v in s["rotor_coincidence"].items() if q != "3")
+    f = load("explore_pass12827_flatness_selection.json")
+    assert f["linear_window"]["window_exists"] and f["regge"]["lambda_c_vs_tree"] < 0.01
+    c = load("explore_pass12827_coset_search.json")
+    assert c["n_solutions"] == 0 and c["control_c1"]
