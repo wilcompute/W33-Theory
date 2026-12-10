@@ -1,0 +1,639 @@
+{
+  "metric": {
+    "F": [
+      [
+        0,
+        -0.5
+      ],
+      [
+        0.5,
+        0
+      ]
+    ],
+    "rows": [
+      {
+        "h": 0.2,
+        "holonomy": [
+          [
+            0.9997828682661085,
+            0.020837857893548292
+          ],
+          [
+            -0.020837857893548292,
+            0.9997828682661082
+          ]
+        ],
+        "flatHolonomy": [
+          [
+            1.0000000000000002,
+            1.3877787807814457e-17
+          ],
+          [
+            1.3877787807814457e-17,
+            1.0000000000000002
+          ]
+        ],
+        "curvatureError": 0.03060130797131002,
+        "metricResidual": 1.3197768908811126e-15,
+        "angle": -0.02083936621128891
+      },
+      {
+        "h": 0.1,
+        "holonomy": [
+          [
+            0.999987245792697,
+            0.005050569466515033
+          ],
+          [
+            -0.005050569466515047,
+            0.9999872457926973
+          ]
+        ],
+        "flatHolonomy": [
+          [
+            1.0000000000000004,
+            6.938893903907228e-18
+          ],
+          [
+            1.3877787807814457e-17,
+            1.0000000000000002
+          ]
+        ],
+        "curvatureError": 0.00737555523000081,
+        "metricResidual": 3.3306690738754696e-16,
+        "angle": -0.005050590938627916
+      },
+      {
+        "h": 0.05,
+        "holonomy": [
+          [
+            0.9999992148275115,
+            0.001253133816006398
+          ],
+          [
+            -0.0012531338160064118,
+            0.999999214827512
+          ]
+        ],
+        "flatHolonomy": [
+          [
+            1.0000000000000002,
+            -3.469446951953614e-18
+          ],
+          [
+            0,
+            1.0000000000000002
+          ]
+        ],
+        "curvatureError": 0.0018275490558275565,
+        "metricResidual": 7.021666937153402e-16,
+        "angle": -0.0012531341439819136
+      },
+      {
+        "h": 0.025,
+        "holonomy": [
+          [
+            0.9999999511107762,
+            0.00031269544993408997
+          ],
+          [
+            -0.00031269544993408997,
+            0.9999999511107762
+          ]
+        ],
+        "flatHolonomy": [
+          [
+            1.0000000000000004,
+            -3.469446951953614e-18
+          ],
+          [
+            3.469446951953614e-18,
+            1
+          ]
+        ],
+        "curvatureError": 0.0004558783441232062,
+        "metricResidual": 4.002966042486721e-16,
+        "angle": -0.00031269545502990274
+      },
+      {
+        "h": 0.0125,
+        "holonomy": [
+          [
+            0.9999999969472881,
+            0.00007813720917742868
+          ],
+          [
+            -0.00007813720917742868,
+            0.9999999969472881
+          ]
+        ],
+        "flatHolonomy": [
+          [
+            1.0000000000000002,
+            8.673617379884035e-19
+          ],
+          [
+            0,
+            1.0000000000000002
+          ]
+        ],
+        "curvatureError": 0.000113906718575428,
+        "metricResidual": 9.93062147110383e-16,
+        "angle": -0.0000781372092569388
+      }
+    ],
+    "proof": "On positive metric parameter space C=1/2 G^-1 dG, curvature F=dC+C wedge C=-1/4 (G^-1 dG) wedge (G^-1 dG). Along affine segment exact transporter (G0^-1 G1)^-1/2 follows commuting coefficients. Alternative metric-compatible C=S^-1 dS, S=sqrt(G), is flat. Both preserve metric, distinct holonomy on same G. State-space curvature not spacetime curvature, no Einstein action selection."
+  },
+  "count": {
+    "rows": [
+      {
+        "p": 1,
+        "q": 1,
+        "m": 0,
+        "w": 1,
+        "tests": 1
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "m": 1,
+        "w": 1,
+        "tests": 1
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "m": 2,
+        "w": 1,
+        "tests": 1
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "m": 3,
+        "w": 1,
+        "tests": 1
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "m": 4,
+        "w": 1,
+        "tests": 1
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "m": 5,
+        "w": 1,
+        "tests": 1
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "m": 0,
+        "w": 1,
+        "tests": 3
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "m": 1,
+        "w": 3,
+        "tests": 9
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "m": 2,
+        "w": 6,
+        "tests": 18
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "m": 3,
+        "w": 10,
+        "tests": 30
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "m": 4,
+        "w": 15,
+        "tests": 45
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "m": 5,
+        "w": 21,
+        "tests": 63
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "m": 0,
+        "w": 1,
+        "tests": 4
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "m": 1,
+        "w": 4,
+        "tests": 16
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "m": 2,
+        "w": 9,
+        "tests": 36
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "m": 3,
+        "w": 16,
+        "tests": 64
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "m": 4,
+        "w": 25,
+        "tests": 100
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "m": 5,
+        "w": 36,
+        "tests": 144
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "m": 0,
+        "w": 1,
+        "tests": 6
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "m": 1,
+        "w": 6,
+        "tests": 36
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "m": 2,
+        "w": 18,
+        "tests": 108
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "m": 3,
+        "w": 40,
+        "tests": 240
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "m": 4,
+        "w": 75,
+        "tests": 450
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "m": 5,
+        "w": 126,
+        "tests": 756
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "m": 0,
+        "w": 1,
+        "tests": 9
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "m": 1,
+        "w": 9,
+        "tests": 81
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "m": 2,
+        "w": 36,
+        "tests": 324
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "m": 3,
+        "w": 100,
+        "tests": 900
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "m": 4,
+        "w": 225,
+        "tests": 2025
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "m": 5,
+        "w": 441,
+        "tests": 3969
+      }
+    ],
+    "limit": [
+      {
+        "p": 1,
+        "q": 1,
+        "a": 0.1,
+        "alpha": 0,
+        "effectiveRadialDimension": 1,
+        "inverseSquare": 0,
+        "error": 0.006112551348507966,
+        "v": 0.7296463309943767,
+        "target": 0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "a": 0.05,
+        "alpha": 0,
+        "effectiveRadialDimension": 1,
+        "inverseSquare": 0,
+        "error": 0.0015316563042652165,
+        "v": 0.7342272260386195,
+        "target": 0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "a": 0.025,
+        "alpha": 0,
+        "effectiveRadialDimension": 1,
+        "inverseSquare": 0,
+        "error": 0.00038313431031078427,
+        "v": 0.7353757480325739,
+        "target": 0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "a": 0.0125,
+        "alpha": 0,
+        "effectiveRadialDimension": 1,
+        "inverseSquare": 0,
+        "error": 0.00009579734737663603,
+        "v": 0.735663084995508,
+        "target": 0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "a": 0.00625,
+        "alpha": 0,
+        "effectiveRadialDimension": 1,
+        "inverseSquare": 0,
+        "error": 0.00002395020047807339,
+        "v": 0.7357349321424066,
+        "target": 0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "a": 0.1,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.1824281291456158,
+        "v": -0.5533307531972689,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "a": 0.05,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.09998378504047745,
+        "v": -0.6357750973024072,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "a": 0.025,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.05247217985950259,
+        "v": -0.6832867024833821,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "a": 0.0125,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.026898152215759308,
+        "v": -0.7088607301271254,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "a": 0.00625,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.013620286041559848,
+        "v": -0.7221385963013248,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "a": 0.1,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.12941254715422534,
+        "v": -0.6063463351886593,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "a": 0.05,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.06891797271981992,
+        "v": -0.6668409096230647,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "a": 0.025,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.03559338806276535,
+        "v": -0.7001654942801193,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "a": 0.0125,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.018091422661592138,
+        "v": -0.7176674596812925,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "a": 0.00625,
+        "alpha": 2,
+        "effectiveRadialDimension": 3,
+        "inverseSquare": 0,
+        "error": 0.009120849975230105,
+        "v": -0.7266380323676546,
+        "target": -0.7357588823428847
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "a": 0.1,
+        "alpha": 3,
+        "effectiveRadialDimension": 4,
+        "inverseSquare": 0.75,
+        "error": 0.3350156095832064,
+        "v": -1.136502155102563,
+        "target": -1.4715177646857693
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "a": 0.05,
+        "alpha": 3,
+        "effectiveRadialDimension": 4,
+        "inverseSquare": 0.75,
+        "error": 0.1833606086495403,
+        "v": -1.288157156036229,
+        "target": -1.4715177646857693
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "a": 0.025,
+        "alpha": 3,
+        "effectiveRadialDimension": 4,
+        "inverseSquare": 0.75,
+        "error": 0.09620059853607188,
+        "v": -1.3753171661496975,
+        "target": -1.4715177646857693
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "a": 0.0125,
+        "alpha": 3,
+        "effectiveRadialDimension": 4,
+        "inverseSquare": 0.75,
+        "error": 0.0493119406709257,
+        "v": -1.4222058240148436,
+        "target": -1.4715177646857693
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "a": 0.00625,
+        "alpha": 3,
+        "effectiveRadialDimension": 4,
+        "inverseSquare": 0.75,
+        "error": 0.024969961704356836,
+        "v": -1.4465478029814125,
+        "target": -1.4715177646857693
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "a": 0.1,
+        "alpha": 4,
+        "effectiveRadialDimension": 5,
+        "inverseSquare": 2,
+        "error": 0.5847983236716796,
+        "v": -1.6224783233569744,
+        "target": -2.207276647028654
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "a": 0.05,
+        "alpha": 4,
+        "effectiveRadialDimension": 5,
+        "inverseSquare": 2,
+        "error": 0.32604489214349464,
+        "v": -1.8812317548851594,
+        "target": -2.207276647028654
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "a": 0.025,
+        "alpha": 4,
+        "effectiveRadialDimension": 5,
+        "inverseSquare": 2,
+        "error": 0.17288284881579097,
+        "v": -2.034393798212863,
+        "target": -2.207276647028654
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "a": 0.0125,
+        "alpha": 4,
+        "effectiveRadialDimension": 5,
+        "inverseSquare": 2,
+        "error": 0.08912438995262084,
+        "v": -2.118152257076033,
+        "target": -2.207276647028654
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "a": 0.00625,
+        "alpha": 4,
+        "effectiveRadialDimension": 5,
+        "inverseSquare": 2,
+        "error": 0.045262960906399474,
+        "v": -2.1620136861222545,
+        "target": -2.207276647028654
+      }
+    ],
+    "proof": "Constraint sum left=sum right=m; paired addition rates (n_i+1)(n_j+1)/[(m+p)(m+q)] and reverse same. Total upward1, downward m²/[(m+p-1)(m+q-1)]; multiply by a^-2. Uniform microscopic counting yields shell weight binom(m+p-1,p-1)binom(m+q-1,q-1), exponent p+q-2, radial dimension p+q-1. Constraint removes one growth exponent, e.g. 2+2 gives d_eff3 instead of4. This counts classical basis configurations (also dimension of paired boson Fock sector); quantum amplitude measure and cosmological interpretation not derived."
+  }
+}
