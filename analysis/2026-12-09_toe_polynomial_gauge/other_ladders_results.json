@@ -1,0 +1,184 @@
+{
+  "out": [
+    {
+      "label": "10",
+      "rows": [
+        {
+          "k": 1,
+          "support": 1280,
+          "ratio": 504,
+          "predicted": 504,
+          "closure": true
+        },
+        {
+          "k": 2,
+          "support": 41808,
+          "ratio": 924,
+          "predicted": 924,
+          "closure": true
+        },
+        {
+          "k": 3,
+          "support": 254352,
+          "ratio": 1200,
+          "predicted": 1200,
+          "closure": true
+        },
+        {
+          "k": 4,
+          "support": 254352,
+          "ratio": 1296,
+          "predicted": 1296,
+          "closure": true
+        },
+        {
+          "k": 5,
+          "support": 41808,
+          "ratio": 1200,
+          "predicted": 1200,
+          "closure": true
+        },
+        {
+          "k": 6,
+          "support": 1280,
+          "ratio": 924,
+          "predicted": 924,
+          "closure": true
+        },
+        {
+          "k": 7,
+          "support": 8,
+          "ratio": 504,
+          "predicted": 504,
+          "closure": true
+        },
+        {
+          "k": 8,
+          "support": 0,
+          "ratio": 0,
+          "predicted": 0,
+          "closure": true
+        }
+      ],
+      "complete": true
+    },
+    {
+      "label": "126",
+      "rows": [
+        {
+          "k": 1,
+          "support": 180,
+          "ratio": 360,
+          "predicted": 360,
+          "closure": true
+        },
+        {
+          "k": 2,
+          "support": 7100,
+          "ratio": 660,
+          "predicted": 660,
+          "closure": true
+        },
+        {
+          "k": 3,
+          "support": 56340,
+          "ratio": 840,
+          "predicted": 840,
+          "closure": true
+        },
+        {
+          "k": 4,
+          "support": 79420,
+          "ratio": 864,
+          "predicted": 864,
+          "closure": true
+        },
+        {
+          "k": 5,
+          "support": 16000,
+          "ratio": 720,
+          "predicted": 720,
+          "closure": true
+        },
+        {
+          "k": 6,
+          "support": 460,
+          "ratio": 420,
+          "predicted": 420,
+          "closure": true
+        },
+        {
+          "k": 7,
+          "support": 0,
+          "ratio": 0,
+          "predicted": 0,
+          "closure": true
+        }
+      ],
+      "complete": true
+    },
+    {
+      "label": "16",
+      "rows": [
+        {
+          "k": 1,
+          "support": 210,
+          "ratio": 420,
+          "predicted": 420,
+          "closure": true
+        },
+        {
+          "k": 2,
+          "support": 9960,
+          "ratio": 792,
+          "predicted": 792,
+          "closure": true
+        },
+        {
+          "k": 3,
+          "support": 100850,
+          "ratio": 1050,
+          "predicted": 1050,
+          "closure": true
+        },
+        {
+          "k": 4,
+          "support": 198805,
+          "ratio": 1152,
+          "predicted": 1152,
+          "closure": true
+        },
+        {
+          "k": 5,
+          "support": 60510,
+          "ratio": 1080,
+          "predicted": 1080,
+          "closure": true
+        },
+        {
+          "k": 6,
+          "support": 3320,
+          "ratio": 840,
+          "predicted": 840,
+          "closure": true
+        },
+        {
+          "k": 7,
+          "support": 30,
+          "ratio": 462,
+          "predicted": 462,
+          "closure": true
+        },
+        {
+          "k": 8,
+          "support": 0,
+          "ratio": 0,
+          "predicted": 0,
+          "closure": true
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "proof": "Direct sparse integer creation and exact BigInt lowering cross-multiplication on representative seeds of irreducible initial channels. By Spin10 invariance and irreducibility, any scalar closure relation on a nonzero vector extends to the whole irrep. Candidate polynomial checked at every level reached, including terminal zero. Only completed ladders are identified, not the complementary sectors."
+}
