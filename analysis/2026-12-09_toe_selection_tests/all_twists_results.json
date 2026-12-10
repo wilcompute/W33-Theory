@@ -1,0 +1,969 @@
+{
+  "fundamentals": [
+    {
+      "l": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dim": 12,
+      "C": 11
+    },
+    {
+      "l": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dim": 66,
+      "C": 20
+    },
+    {
+      "l": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "dim": 220,
+      "C": 27
+    },
+    {
+      "l": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "dim": 495,
+      "C": 32
+    },
+    {
+      "l": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "dim": 32,
+      "C": 16.5
+    },
+    {
+      "l": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "dim": 32,
+      "C": 16.5
+    }
+  ],
+  "pairDims": [
+    {
+      "i": 0,
+      "j": 0,
+      "dim": 77
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "dim": 352
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "dim": 352
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "dim": 462
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "dim": 792
+    },
+    {
+      "i": 2,
+      "j": 2,
+      "dim": 462
+    }
+  ],
+  "rows": [
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 0,
+      "rank": 1,
+      "casimir": 0,
+      "energy": 0,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 1,
+      "rank": 2,
+      "casimir": 1.5,
+      "energy": 48,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 2,
+      "rank": 3,
+      "casimir": 4,
+      "energy": 192,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 3,
+      "rank": 4,
+      "casimir": 7.5,
+      "energy": 480,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 4,
+      "rank": 5,
+      "casimir": 12,
+      "energy": 960,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 5,
+      "rank": 6,
+      "casimir": 17.5,
+      "energy": 1680,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 6,
+      "rank": 7,
+      "casimir": 24,
+      "energy": 2688,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 7,
+      "rank": 8,
+      "casimir": 31.5,
+      "energy": 4032,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 8,
+      "rank": 9,
+      "casimir": 40,
+      "energy": 5760,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 9,
+      "rank": 10,
+      "casimir": 49.5,
+      "energy": 7920,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 10,
+      "rank": 11,
+      "casimir": 60,
+      "energy": 10560,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 11,
+      "rank": 12,
+      "casimir": 71.5,
+      "energy": 13728,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 12,
+      "rank": 13,
+      "casimir": 84,
+      "energy": 17472,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 13,
+      "rank": 14,
+      "casimir": 97.5,
+      "energy": 21840,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 14,
+      "rank": 15,
+      "casimir": 112,
+      "energy": 26880,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 15,
+      "rank": 16,
+      "casimir": 127.5,
+      "energy": 32640,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 16,
+      "rank": 17,
+      "casimir": 144,
+      "energy": 39168,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 17,
+      "rank": 18,
+      "casimir": 161.5,
+      "energy": 46512,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 18,
+      "rank": 19,
+      "casimir": 180,
+      "energy": 54720,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 19,
+      "rank": 20,
+      "casimir": 199.5,
+      "energy": 63840,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 20,
+      "rank": 21,
+      "casimir": 220,
+      "energy": 73920,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 21,
+      "rank": 22,
+      "casimir": 241.5,
+      "energy": 85008,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 22,
+      "rank": 23,
+      "casimir": 264,
+      "energy": 97152,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 23,
+      "rank": 24,
+      "casimir": 287.5,
+      "energy": 110400,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 24,
+      "rank": 25,
+      "casimir": 312,
+      "energy": 124800,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 25,
+      "rank": 26,
+      "casimir": 337.5,
+      "energy": 140400,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 26,
+      "rank": 27,
+      "casimir": 364,
+      "energy": 157248,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 27,
+      "rank": 28,
+      "casimir": 391.5,
+      "energy": 175392,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 28,
+      "rank": 29,
+      "casimir": 420,
+      "energy": 194880,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 29,
+      "rank": 30,
+      "casimir": 449.5,
+      "energy": 215760,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 30,
+      "rank": 31,
+      "casimir": 480,
+      "energy": 238080,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 31,
+      "rank": 32,
+      "casimir": 511.5,
+      "energy": 261888,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 32,
+      "rank": 33,
+      "casimir": 544,
+      "energy": 287232,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 33,
+      "rank": 34,
+      "casimir": 577.5,
+      "energy": 314160,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 0,
+      "rank": 12,
+      "casimir": 11,
+      "energy": 1056,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 1,
+      "rank": 24,
+      "casimir": 12.5,
+      "energy": 2688,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "r": 0,
+      "rank": 32,
+      "casimir": 16.5,
+      "energy": 4224,
+      "necessaryForKernel": false
+    },
+    {
+      "lambda2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "r": 0,
+      "rank": 32,
+      "casimir": 16.5,
+      "energy": 4224,
+      "necessaryForKernel": false
+    }
+  ],
+  "candidates": [
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 16,
+      "rank": 17,
+      "casimir": 144,
+      "energy": 39168,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 17,
+      "rank": 18,
+      "casimir": 161.5,
+      "energy": 46512,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 18,
+      "rank": 19,
+      "casimir": 180,
+      "energy": 54720,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 19,
+      "rank": 20,
+      "casimir": 199.5,
+      "energy": 63840,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 20,
+      "rank": 21,
+      "casimir": 220,
+      "energy": 73920,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 21,
+      "rank": 22,
+      "casimir": 241.5,
+      "energy": 85008,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 22,
+      "rank": 23,
+      "casimir": 264,
+      "energy": 97152,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 23,
+      "rank": 24,
+      "casimir": 287.5,
+      "energy": 110400,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 24,
+      "rank": 25,
+      "casimir": 312,
+      "energy": 124800,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 25,
+      "rank": 26,
+      "casimir": 337.5,
+      "energy": 140400,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 26,
+      "rank": 27,
+      "casimir": 364,
+      "energy": 157248,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 27,
+      "rank": 28,
+      "casimir": 391.5,
+      "energy": 175392,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 28,
+      "rank": 29,
+      "casimir": 420,
+      "energy": 194880,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 29,
+      "rank": 30,
+      "casimir": 449.5,
+      "energy": 215760,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 30,
+      "rank": 31,
+      "casimir": 480,
+      "energy": 238080,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 31,
+      "rank": 32,
+      "casimir": 511.5,
+      "energy": 261888,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 32,
+      "rank": 33,
+      "casimir": 544,
+      "energy": 287232,
+      "necessaryForKernel": true
+    },
+    {
+      "lambda2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 33,
+      "rank": 34,
+      "casimir": 577.5,
+      "energy": 314160,
+      "necessaryForKernel": true
+    }
+  ],
+  "highRankEnergyLower": 40320,
+  "winner": {
+    "lambda2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "r": 16,
+    "rank": 17,
+    "casimir": 144,
+    "energy": 39168,
+    "necessaryForKernel": true
+  },
+  "proof": "For arbitrary irreducible canonical K twist (allow all product-cover irreps, superset of descending ones), Dirac square C_G+144-C_K. A kernel requires C_K>=144. Energy density E=rank(8 C_D6+16 C_A1)>=1152 rank. Rank>=35 costs>=40320>39168. Rank<=34 D6 irreps can only be trivial, vector12, two halfspin32: all other fundamental dims exceed34; Weyl dimension strictly increasing in each Dynkin coordinate, all pair sums of three small weights have dim>34. Enumerate SU2 r with product dimension<=34, exact Casimir and energy. Only pure SU2 r>=16 meet necessary condition; r16 rank17 unique lowest energy. Prior canonical Dirac theorem proves this twist descends and has kernel. Hence rank17 minimizes unnormalized canonical Yang Mills energy among ALL irreducible homogeneous twists admitting Dirac kernel (in fixed compact basic metric); extends to reducible twists by additivity, but adding trivial flat summands leaves total energy unchanged. No claim minimization over arbitrary connections, variable base geometry, different energy weights or absence of a physical chirality requirement."
+}
