@@ -1,0 +1,20 @@
+"use strict";
+const B=[393,1554,2324,1121,588,2210,368,3077,1176,771,2600,198];
+function verify(B){
+const ck=(x,m)=>{if(!x)throw Error(m)},I=n=>Array.from({length:n},(_,i)=>i),pop=x=>{let n=0;while(x){x&=x-1;n++}return n},par=x=>pop(x)%2,pc=x=>{let n=0;while(x){x&=x-1n;n++}return n},D=64,q=8/3,W=Math.sqrt(q*(1-q/4)),theta=2*Math.asin(Math.sqrt(q)/2);
+let cells=[];for(let i=0;i<12;i++)for(let j=0;j<12;j++)if(B[i]>>j&1)cells.push([i,j]);let mask=(f)=>cells.reduce((s,x,i)=>f(x)?s|1n<<BigInt(i):s,0n),X=I(12).map(j=>mask(x=>x[1]===j)),Z=I(12).map(i=>mask(x=>x[0]===i)),BT=I(12).map(i=>B.reduce((s,x,j)=>s|((x>>i&1)<<j),0));
+function reps(M){let reps=new Map();for(let a=0;a<4096;a++){let l=M.reduce((s,x,i)=>s|(par(x&a)<<i),0);if(!reps.has(l)||pop(a)<pop(reps.get(l)))reps.set(l,a)}return reps}
+let xs=reps(B),zs=reps(BT),piv=[],span=new Set([0]);for(let j=0;j<12;j++)if(!span.has(BT[j])){piv.push(j);for(let a of [...span])span.add(a^BT[j])}ck(piv.length===6,"logical columns");
+let xm=I(64).map(a=>piv.reduce((s,j,i)=>s|((a>>i&1)<<j),0)),xrep=xm.map(a=>xs.get(B.reduce((s,x,i)=>s|par(x&a)<<i,0))),zrep=I(64).map(a=>{let best=null;for(let z of zs.values()){let v=piv.reduce((s,j,i)=>s|par(BT[j]&z)<<i,0);if(v===a&&(best===null||pop(z)<pop(best)))best=z}ck(best!==null,"dual");return best});
+let lift=(a,L)=>L.reduce((s,x,i)=>a>>i&1?s^x:s,0n),xl=xrep.map(x=>lift(x,X)),zl=zrep.map(x=>lift(x,Z));
+for(let a=0;a<64;a++)for(let b=0;b<64;b++)ck(pc(xl[a]&zl[b])%2===par(a&b),"canonical logical pairing");
+let gx=[],gz=[];for(let i=0;i<12;i++){let l=cells.map(([r,c],k)=>r===i?k:-1).filter(k=>k>=0);for(let j=1;j<4;j++)gx.push(1n<<BigInt(l[j-1])|1n<<BigInt(l[j]))}for(let i=0;i<12;i++){let l=cells.map(([r,c],k)=>c===i?k:-1).filter(k=>k>=0);for(let j=1;j<4;j++)gz.push(1n<<BigInt(l[j-1])|1n<<BigInt(l[j]))}ck(xl.every(x=>gz.every(z=>!(pc(x&z)%2)))&&zl.every(z=>gx.every(x=>!(pc(x&z)%2))),"gauge commutation");
+function coeffs(gray,sg){let enc=I(D).map(n=>gray?n^(n>>1):n),inv=I(D).map(j=>enc.indexOf(j)),out=[];for(let a=0;a<D;a++)for(let b=0;b<D;b++){let k=pop(a&b)%4;if(k%2)continue;let c=0;for(let j=0;j<D;j++){let n=inv[j],m=inv[j^a],h=n===m?n+.5:Math.abs(n-m)===2?sg*Math.sqrt(Math.max(n,m)*(Math.max(n,m)-1))/2:0;c+=(par(b&j)?-1:1)*h*(k===2?-1:1)}c/=D;if(Math.abs(c)>1e-12)out.push({a,b,c,k,weight:pc(xl[a]|zl[b])})}return {enc,inv,out}}
+function rotate(v,P,t){let [r,i]=v,ar=new Float64Array(D),ai=new Float64Array(D),c=Math.cos(t*P.c),s=Math.sin(t*P.c);for(let j=0;j<D;j++){let z=j^P.a,phase=(par(P.b&z)?-1:1)*(P.k===2?-1:1);ar[j]=c*r[j]+s*phase*i[z];ai[j]=c*i[j]-s*phase*r[z]}return [ar,ai]}
+function simulate(gray){let A=coeffs(gray,1),C=coeffs(gray,-1);let stat=o=>({terms:o.length,flipMasks:[...new Set(o.map(x=>x.a))],maxBareWeight:Math.max(...o.map(x=>x.weight)),sumBareWeight:o.reduce((s,x)=>s+x.weight,0)});let data=[];
+function shear(v,L,t,m){for(let k=0;k<m;k++){for(let P of L)v=rotate(v,P,t/(2*m));for(let j=L.length-1;j>=0;j--)v=rotate(v,L[j],t/(2*m))}return v}
+for(let m of [1,4,16,64]){let vec=n=>[Float64Array.from({length:D},(_,i)=>+(i===A.enc[n])),new Float64Array(D)],u=vec(0),v=vec(1),rows=[];for(let n=1;n<=20;n++){for(let [L,t] of [[A.out,q/(4*W)],[C.out,W/2],[A.out,q/(4*W)]]){u=shear(u,L,t,m);v=shear(v,L,t,m)}if([1,5,20].includes(n)){let im=0,norm=0;for(let j=0;j<D;j++){let k=A.inv[j],rr=0,ii=0;if(k){let l=A.enc[k-1];rr+=Math.sqrt(k/2)*v[0][l];ii+=Math.sqrt(k/2)*v[1][l]}if(k+1<D){let l=A.enc[k+1];rr+=Math.sqrt((k+1)/2)*v[0][l];ii+=Math.sqrt((k+1)/2)*v[1][l]}im+=u[0][j]*ii-u[1][j]*rr;norm+=u[0][j]**2+u[1][j]**2}let actual=Math.SQRT2*im;rows.push({n,actual,error:Math.abs(actual+Math.sin(n*theta)),normError:Math.abs(norm-1)})}}data.push({m,rows,rotationsPerStep:2*m*(2*A.out.length+C.out.length)})}
+return {gray,position:stat(A.out),momentum:stat(C.out),data,positionCoefficients:A.out,momentumCoefficients:C.out}}
+return {pivots:piv,xRepresentatives:xrep,zRepresentatives:zrep,logicalPairChecks:4096,simulations:[simulate(false),simulate(true)]};
+}
+console.log(JSON.stringify(verify(B),null,2));
