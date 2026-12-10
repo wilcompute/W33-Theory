@@ -1,0 +1,212 @@
+{
+  "rootChecks": 30,
+  "spinorCasimir": 16.5,
+  "spin10Casimir": 11.25,
+  "quarticSigns": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "complement": [
+    {
+      "Ceff": 135,
+      "residue": 0,
+      "doubledM": [
+        -12,
+        -8,
+        -4,
+        0,
+        4,
+        8,
+        12
+      ],
+      "squaredEdgesNumerator": [
+        200976,
+        282384,
+        326160,
+        326160,
+        282384,
+        200976
+      ],
+      "denominator": 256,
+      "minors": [
+        "1",
+        "21392",
+        "377227264",
+        "5653342220288",
+        "71721719005904896",
+        "796713373546663903232",
+        "8942066127004854957113344",
+        "127240571804122127396186882048"
+      ]
+    },
+    {
+      "Ceff": 135,
+      "residue": 1,
+      "doubledM": [
+        -15,
+        -11,
+        -7,
+        -3,
+        1,
+        5,
+        9,
+        13
+      ],
+      "squaredEdgesNumerator": [
+        122385,
+        224289,
+        297201,
+        330369,
+        319185,
+        265185,
+        176049
+      ],
+      "denominator": 256,
+      "minors": [
+        "1",
+        "21392",
+        "408663664",
+        "6822936985088",
+        "97374168143216896",
+        "1181393457389080850432",
+        "12840219296950143572537344",
+        "149362841601268109174994894848",
+        "2290966800730817061150840041046016"
+      ]
+    },
+    {
+      "Ceff": 135,
+      "residue": 2,
+      "doubledM": [
+        -14,
+        -10,
+        -6,
+        -2,
+        2,
+        6,
+        10,
+        14
+      ],
+      "squaredEdgesNumerator": [
+        149760,
+        245760,
+        309504,
+        331776,
+        309504,
+        245760,
+        149760
+      ],
+      "denominator": 256,
+      "minors": [
+        "1",
+        "21392",
+        "397713664",
+        "6404971532288",
+        "87777563073642496",
+        "1027731295232806879232",
+        "11118225115002345927737344",
+        "136810974413564336630134734848",
+        "2260634207365867758736664392892416"
+      ]
+    },
+    {
+      "Ceff": 135,
+      "residue": 3,
+      "doubledM": [
+        -13,
+        -9,
+        -5,
+        -1,
+        3,
+        7,
+        11,
+        15
+      ],
+      "squaredEdgesNumerator": [
+        176049,
+        265185,
+        319185,
+        330369,
+        297201,
+        224289,
+        122385
+      ],
+      "denominator": 256,
+      "minors": [
+        "1",
+        "21392",
+        "387198064",
+        "6013805977088",
+        "79212211838730496",
+        "899797608916288581632",
+        "9831691021664228481593344",
+        "129593651972950995803980955648",
+        "2290966800730817061150840041046016"
+      ]
+    },
+    {
+      "Ceff": 144,
+      "residue": 0,
+      "doubledM": [
+        -12,
+        -8,
+        -4,
+        0,
+        4,
+        8,
+        12
+      ],
+      "squaredEdgesNumerator": [
+        236544,
+        322560,
+        368640,
+        368640,
+        322560,
+        236544
+      ],
+      "denominator": 256,
+      "minors": [
+        "1",
+        "21392",
+        "363000064",
+        "5005215961088",
+        "53545042402410496",
+        "407386422314173202432",
+        "1806214795216181310521344",
+        "92621347311036196242587648"
+      ]
+    }
+  ],
+  "threshold": 66.85,
+  "vacuumRadiusLower": 67.1886,
+  "certifiedGapLower": 0.3386,
+  "thresholdInertia": 1,
+  "vacuumMinorsAtThreshold": [
+    "1",
+    "21392",
+    "408465664",
+    "6713837785088",
+    "90920544066666496",
+    "954976614236193554432",
+    "7022079985846277682233344",
+    "27001432382012935011301326848",
+    "-86797713752788057464723665321984",
+    "-3183951097040341906960851465800777728"
+  ],
+  "vacuumMinorsAt67_1886": [
+    "1",
+    "10750176",
+    "103278284030976",
+    "855970767136581451776",
+    "5870492067870104788927512576",
+    "31554316576484632981143147434213376",
+    "122804637166963722903669692510078213554176",
+    "302355427669913085389926876711235913216977534976",
+    "345504052604608885592178177265693149907333914638155776",
+    "-1114120995088061991641832062266778111996676655937092583424"
+  ],
+  "proof": "Use preceding exact Casimir maximum C12<=144 on entire exterior spinor Fock space. D is half total original occupation minus8, P roots raise D by1. With normalized root generators, C12=C10+D²+sum_i(P_i K_i+K_i P_i), sum_i(K_i P_i-P_i K_i)=-10D; verified normalization in faithful spinor rep, identity in enveloping algebra by root Casimir definition. K_i=P_i†; Q†=(1/2)sum P_i² up to overall sign, verified canonical opposite-root signs. In joint Casimir/charge blocks, set Ceff=C12-C10. Positivity of sums requires Ceff>=m²+10|m|. Factor Q† through column (P_i) and row (P_i), restrict both endpoints to same C12,C10, bound norm² <= (Ceff-m²-10m)(Ceff-(m+2)²+10(m+2))/16. Nontrivial Spin10 irreps have C10>=9 (fundamental weights, positive pair inner products), Ceff<=135. All four half-integer charge residues modulo2 covered, use monotone bound at135. Spin10 singlets have original occupation multiple4 by Z4 center, hence even m; orthogonal complement of vacuum ladder has no m=±8 (unique vacuum/full in ladder). Use Ceff<=144, seven remaining grades. Operator norm bounded by scalar nonnegative tridiagonal majorant. Integer leading minors of 16 den (threshold I - majorant) strictly positive at threshold1337/20 for all five complementary cases. On vacuum ladder exact minors show one eigenvalue of Q+Q† above threshold and radius>67.1886. By sign symmetry (phase by alternating grade), H=-(Q+Q†) has unique global ground in vacuum ladder and full finite gap >67.1886-66.85=.3386. Proof conditional on exact previous vacuum ladder and Casimir census; no extra penalty. Full finite model only, not thermodynamic gap or physical chiral regulator."
+}
