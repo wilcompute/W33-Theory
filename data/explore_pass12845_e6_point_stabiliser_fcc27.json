@@ -1,0 +1,121 @@
+{
+ "W_E6_order": 51840,
+ "isotropic_point_stabiliser_order": 1296,
+ "opposite_points": 27,
+ "stabiliser_element_orders_on_27": {
+  "1": 1,
+  "2": 135,
+  "3": 98,
+  "4": 216,
+  "6": 594,
+  "9": 144,
+  "12": 108
+ },
+ "faithful_on_27": true,
+ "translation_subgroup": {
+  "size": 27,
+  "closed": true,
+  "abelian": true,
+  "regular": true
+ },
+ "vertex_stabiliser_on_27": {
+  "order": 48,
+  "element_orders": {
+   "1": 1,
+   "2": 19,
+   "3": 8,
+   "4": 12,
+   "6": 8
+  }
+ },
+ "B3_element_orders": {
+  "1": 1,
+  "2": 19,
+  "3": 8,
+  "4": 12,
+  "6": 8
+ },
+ "subdegrees": [
+  1,
+  6,
+  8,
+  12
+ ],
+ "orbital12_spectrum": [
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  12.0
+ ],
+ "fcc_torus_spectrum": [
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -3.0,
+  -0.0,
+  -0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  12.0
+ ],
+ "spectra_equal": true,
+ "E7_at_2": {
+  "det": 2,
+  "radical": 1,
+  "image_order": 1451520,
+  "Sp62": 1451520
+ },
+ "graph_isomorphic": true,
+ "affine_B3_mod3_order": 1296,
+ "affine_B3_mod3_element_orders": {
+  "1": 1,
+  "2": 135,
+  "3": 98,
+  "4": 216,
+  "6": 594,
+  "9": 144,
+  "12": 108
+ },
+ "element_orders_match_stabiliser": true
+}

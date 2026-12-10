@@ -390,3 +390,13 @@ def test_pass12844_radical_reductions():
     assert m["Q1=hc/2Z3"]["monodromy_order"] == 2304 * 16 and m["hc/2D3 (FCC period)"]["monodromy_order"] == 2304 * 64
     assert m["Q2=hc/4Z3"]["monodromy_order"] == 36864 * 64 and m["hc/4D3 (FCC period)"]["monodromy_order"] == 2304 * 64 ** 2
     assert not m["tomotope"]["C_connected_rank4_test"] and m["hc/2D3 (FCC period)"]["C_connected_rank4_test"]
+
+def test_pass12845_fcc27_in_e6_and_perron_liquid():
+    d = load("explore_pass12845_e6_point_stabiliser_fcc27.json")
+    assert d["isotropic_point_stabiliser_order"] == 1296 and d["opposite_points"] == 27 and d["faithful_on_27"]
+    t = d["translation_subgroup"]; assert t["size"] == 27 and t["closed"] and t["abelian"] and t["regular"]
+    assert d["vertex_stabiliser_on_27"]["element_orders"] == d["B3_element_orders"] and d["subdegrees"] == [1, 6, 8, 12]
+    assert d["graph_isomorphic"] and d["affine_B3_mod3_order"] == 1296 and d["element_orders_match_stabiliser"]
+    assert d["E7_at_2"]["image_order"] == 1451520
+    m = load("explore_pass12845b_flip_perron_dmc.json")["perron_mc"]
+    assert m["distinct_final_states"] > 100 and m["mean_pairwise_hamming"] > 60 and abs(m["degree_mean"] - 124) < 5

@@ -1,0 +1,28 @@
+{
+ "cpsat_degrees": {
+  "mean": 122.53333333333333,
+  "max": 138
+ },
+ "random_walk_degree": {
+  "mean": 123.78425,
+  "p95": 136.0,
+  "max": 160
+ },
+ "perron_mc": {
+  "tau": 0.02,
+  "walkers": 120,
+  "lambda_max_estimate": 124.7283884492991,
+  "degree_mean": 124.72973333333333,
+  "degree_p95": 137.0,
+  "degree_max": 159,
+  "distinct_final_states": 119,
+  "mean_pairwise_hamming": 79.74481792717087,
+  "top_cycle_structures": {
+   "(80,)": 50,
+   "(8, 72)": 9,
+   "(8, 10, 62)": 4,
+   "(20, 60)": 4,
+   "(14, 66)": 4
+  }
+ }
+}
