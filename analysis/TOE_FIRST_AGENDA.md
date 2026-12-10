@@ -234,3 +234,14 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - Golay-sextet AME(6,4) perfect tensor, exact min-cut law on a 2-tensor network, 4-local parent Hamiltonian (3-local impossible).
   - Degree-6 locking lifts the 6 vacuum moduli (Hessian rank 769, 41 Goldstones); gauge-mass ratio 8/3; no global Lorentzian congruence frame.
 - Parallel 9fce9fc63: SO10 sign holonomies along short axes reverse the compactification bias (sector not selected); looped Golay rings lose 4 bits in exactly 1/3 of balanced cuts (monodromy); 2-body clock gadget gives the AME parent as unique ground state; exact constraint-preserving symplectic/Clifford tensor dynamics (ω = (2/τ)asin(τ√q/2)), added to the paper's exact-constraint paragraph.
+
+## Pass 12823
+
+- **Randomised-basis k_Y search** (`explore_pass12823_kY_random_basis.py`): only SM-type states are constrained; every other state may carry any (fractional) charge. Validated on BHLR (5/3).
+  - On all 10,820 Z6-II models it finds 15 three-family models, among them new minima the strict search missed (W2605 at 5/3, W1954 at 47/24). The union still has **min k_Y = 5/3**.
+  - **DFM Table 6.27, verified verbatim:** at level one the only charge-integral route to k_Y = 4/3 is hypercolor SU(6)₅ (current J_A^(1,5)). Lattice E8×E8 orbifolds give only level-one groups, which explains all our no-gos.
+  - c(SU(6)₅) = 175/11 ≈ 15.9 fits in the 18 units left after the level-one SM. The E8 commutant of SU(3)×SU(2) is SU(6), but at level 1.
+  - **Route:** a higher-level hidden sector (free-fermionic, asymmetric orbifold, diagonal embedding) with SU(6)₅. Paper and next steps updated.
+- **Conformal mode** (`explore_pass12823_conformal_mode.py`): with only the momentum constraint exact, the scalar mode has zero kinetic term and potential −qφ². A penalty gives qφ²(2λq−1) < 0 for q < 1/(2λ): an infrared instability at any finite λ. So the Hamiltonian constraint must also be exact, which over F_p (p = 3, W33's field) is a CSS pair of commuting stabiliser types. TT: ω = |p|.
+- **Shape selection** (`explore_pass12823_casimir_shape.py`): bosons and antiperiodic fermions favour the thin torus; periodic fermions favour the cube with exactly the opposite sign. The gapless contribution scales as W⁻⁴, so it beats the gapped exchange bias, which falls as (ct)^W.
+  - Cube wins if N_f^P > N_b + 0.56 N_f^A. SM-like light content (96 F vs 28 B) selects extended space for the periodic spin structure; SUSY is neutral.

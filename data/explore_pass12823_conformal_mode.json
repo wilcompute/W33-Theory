@@ -1,0 +1,8 @@
+{
+ "kinetic_scalar": "0",
+ "potential_scalar": "phi**2*(-p1**2 - p2**2 - p3**2)",
+ "C_dot_h_scalar": "2*phi*(p1**2 + p2**2 + p3**2)",
+ "scalar_energy_with_penalty": "phi**2*(p1**2 + p2**2 + p3**2)*(2*lambda*p1**2 + 2*lambda*p2**2 + 2*lambda*p3**2 - 1)",
+ "TT_kinetic": "1",
+ "TT_potential": "k**2"
+}

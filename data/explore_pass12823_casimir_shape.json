@@ -1,0 +1,63 @@
+{
+ "rows": [
+  {
+   "W": 2,
+   "N": 64,
+   "boson_per_dof": -0.02921668147623757,
+   "fermion_periodic_per_dof": 0.02921668147623757,
+   "fermion_antiperiodic_per_dof": -0.021061863359272737,
+   "ratio_fP_needed_per_boson": -1.0
+  },
+  {
+   "W": 3,
+   "N": 216,
+   "boson_per_dof": -0.004711947315834821,
+   "fermion_periodic_per_dof": 0.004711947315834821,
+   "fermion_antiperiodic_per_dof": -0.0031856706923652687,
+   "ratio_fP_needed_per_boson": -1.0
+  },
+  {
+   "W": 4,
+   "N": 512,
+   "boson_per_dof": -0.0012740651688023519,
+   "fermion_periodic_per_dof": 0.0012740651688023519,
+   "fermion_antiperiodic_per_dof": -0.0007987315552906438,
+   "ratio_fP_needed_per_boson": -1.0
+  },
+  {
+   "W": 5,
+   "N": 1000,
+   "boson_per_dof": -0.0004775243726546705,
+   "fermion_periodic_per_dof": 0.0004775243726546705,
+   "fermion_antiperiodic_per_dof": -0.00028374837895717066,
+   "ratio_fP_needed_per_boson": -1.0
+  },
+  {
+   "W": 6,
+   "N": 1728,
+   "boson_per_dof": -0.00021973499716586452,
+   "fermion_periodic_per_dof": 0.00021973499716586452,
+   "fermion_antiperiodic_per_dof": -0.0001264424866391778,
+   "ratio_fP_needed_per_boson": -1.0
+  },
+  {
+   "W": 8,
+   "N": 4096,
+   "boson_per_dof": -6.66963392177422e-05,
+   "fermion_periodic_per_dof": 6.66963392177422e-05,
+   "fermion_antiperiodic_per_dof": -3.720866247469701e-05,
+   "ratio_fP_needed_per_boson": -1.0
+  }
+ ],
+ "summary": "sign(boson)<0 favours thin; periodic fermions >0 favour cube; antiperiodic fermions <0 favour thin",
+ "antiperiodic_over_periodic_magnitude_W8": 0.5578816305528048,
+ "SM_like_light_content_periodic_spin_structure": {
+  "Delta_per_site": 0.00453535106680647,
+  "favours": "cube (extended)"
+ },
+ "SM_like_light_content_antiperiodic_spin_structure": {
+  "Delta_per_site": -0.0054395290956676945,
+  "favours": "thin (compact)"
+ },
+ "susy_periodic": "N_b = N_f with common spectrum: Delta = 0 exactly (Ramond spin structure)"
+}

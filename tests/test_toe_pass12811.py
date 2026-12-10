@@ -145,3 +145,13 @@ def test_so11_bound_after_rho_fix_and_targeted_scan():
     from fractions import Fraction as F
     mins = [min(F(k) for k in m["kY"]) for m in t["models"]]
     assert t["models_with_3_families"] == 13 and min(mins) == F(5, 3)
+
+def test_pass12823_kY_conformal_casimir():
+    k = load("explore_pass12823_kY_random_basis.json")
+    assert k["models_with_3_families"] >= 13 and k["below_5_3"] == [] and k["global_min"] == "5/3"
+    c = load("explore_pass12823_conformal_mode.json")
+    assert c["kinetic_scalar"] == "0" and c["TT_kinetic"] == "1" and c["TT_potential"] == "k**2"
+    s = load("explore_pass12823_casimir_shape.json")
+    r = s["rows"][-1]
+    assert r["boson_per_dof"] < 0 < r["fermion_periodic_per_dof"] and r["fermion_antiperiodic_per_dof"] < 0
+    assert s["SM_like_light_content_periodic_spin_structure"]["favours"].startswith("cube")
