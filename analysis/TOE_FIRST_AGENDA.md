@@ -130,3 +130,16 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - The minimal unimodular completion of the intrinsic W33 E6 forces an A2 complement, i.e. E8 ⊃ E6×SU(3), the standard-embedding decomposition.
   - E6 antipodal root pairs correspond to the 36 symplectic spreads (complete two-qutrit MUB sets).
   - An equal-amplitude cubic gives no hierarchy, while the source chain gives g^j hierarchies.
+
+## Pass 12817
+
+- **Reheating recalibrated** against Redi–Tesi–Tillmann (arXiv:2011.10565, eq. 11, c_D = 560): **T_rh ≈ 3.5×10¹³ GeV** for SO(8) glueball DM.
+  - The gravitino is consistent only for high-scale breaking (m₃/₂ ≳ T_rh) or an ultralight gravitino (m₃/₂ ≲ 16 eV).
+- **Hidden quarks are massless to all orders in the explicit Z3 model** (`explore_pass12817_higher_order.py`).
+  - The singlet charges span rank 4. 486 of 729 pairs have charge outside the span, along a hidden U(1).
+  - The rest have no operator with ≤ 4 singlets under the R-charge and space-group rules.
+  - So the hidden SU(3) is IR-free and does not confine. The dark-energy route is not realised in this model; the sector is cold dark radiation instead.
+- **Z6-II Wilson lines:** the simplified local-shift extension **fails** its own validation (non-integer θ³ multiplicities, SU(5) anomaly ≠ 0). A full space-group treatment is needed; the Orbifolder (arXiv:1110.5229) is the tool.
+- **Literature leads:**
+  - Non-SUSY heterotic SO(16)×SO(16) model building (arXiv:1502.03604) is the natural home for non-SUSY SM running.
+  - Abel–Dienes–Mavroudi (PRD 91, 126014): tachyon-free non-SUSY models with suppressed one-loop Λ.

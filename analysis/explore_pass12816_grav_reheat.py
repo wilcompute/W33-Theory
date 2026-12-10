@@ -18,3 +18,14 @@ for c in (1e-3, 3e-3, 1e-2):
     out["rows"].append(dict(c=c, T_rh_GeV=float(x * Mp), xi=float((4.2 * Yh_needed * gstar / gh) ** 0.25)))
     print(out["rows"][-1])
 json.dump(out, open(os.path.join(ROOT, "data", "explore_pass12816_grav_reheat.json"), "w"), indent=1)
+
+# ---- calibrated against Redi, Tesi, Tillmann, arXiv:2011.10565, eq. (11): rho_D/rho_SM = 0.0035 (c_D/g*) (T_R/M_P)^3,
+#      c_D = 16 per gauge boson + 4 per Weyl fermion (gaugino); reduced M_P.
+cD = 16 * 28 + 4 * 28
+gh_s = 2 * 28 + 7 / 8 * 2 * 28
+xi_needed = (need * gstar / gh_s) ** (1 / 3)
+r_needed = gh_s / gstar * xi_needed ** 4
+x = (r_needed / (0.0035 * cD / gstar)) ** (1 / 3)
+out["calibrated_RTT"] = dict(c_D=cD, xi=float(xi_needed), r=float(r_needed), T_rh_GeV=float(x * Mp))
+print("calibrated (Redi-Tesi-Tillmann):", out["calibrated_RTT"])
+json.dump(out, open(os.path.join(ROOT, "data", "explore_pass12816_grav_reheat.json"), "w"), indent=1)

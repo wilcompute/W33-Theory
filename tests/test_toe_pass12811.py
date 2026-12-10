@@ -65,3 +65,11 @@ def test_hidden_mass_and_reheating():
     assert not d["anomalous"] and d["cubic_mass_terms_N0"] == 0
     r = load("explore_pass12816_grav_reheat.json")
     assert all(5e12 < row["T_rh_GeV"] < 2e13 for row in r["rows"])
+
+def test_reheating_calibrated_rtt():
+    r = load("explore_pass12816_grav_reheat.json")["calibrated_RTT"]
+    assert 2e13 < r["T_rh_GeV"] < 5e13 and r["c_D"] == 560
+
+def test_hidden_quarks_protected_all_orders():
+    d = load("explore_pass12817_higher_order.json")
+    assert d["lowest_order"] is None and d["pairs_outside_singlet_span_all_orders"] == 486 and d["pairs_total"] == 729
