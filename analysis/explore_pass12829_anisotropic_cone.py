@@ -18,7 +18,7 @@ def chiE(w, kz, tau, n=36, nt=None):
     D1 = (s(Q0) / tau) ** 2 + s(QX) ** 2 + s(QY) ** 2 + s(QZ) ** 2
     D2 = (s(Q0 + w * tau) / tau) ** 2 + s(QX) ** 2 + s(QY) ** 2 + s(QZ + kz) ** 2
     V2 = (2 * s(QX) * s(QY)) ** 2
-    return float(np.mean(V2 / (D1 * D2)))
+    return 0.5 * float(np.mean(V2 / (D1 * D2)))      # two Wick contractions (normalisation fix, pass 12830)
 res = dict(rows={})
 e = 0.08
 for tau in (0.25, 0.5, 0.75, 1.0, 1.5):

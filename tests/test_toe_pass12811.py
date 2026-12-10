@@ -1,4 +1,5 @@
 import json, os
+import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def load(n): return json.load(open(os.path.join(ROOT, "data", n)))
 
@@ -212,6 +213,16 @@ def test_pass12829_anisotropic_cone_newton_buildings():
     a = load("explore_pass12829_anisotropic_cone.json")
     cs = [a["rows"][t]["c_g_squared"] for t in ("0.25", "0.5", "0.75", "1.0", "1.5")]
     assert all(x < y for x, y in zip(cs, cs[1:])) and abs(a["rows"]["1.0"]["c_g_squared"] - 1) < 1e-12
-    assert 2.5 < a["explicit_model"]["Mbar_times_a"] < 3.5
+    assert 1.9 < a["explicit_model"]["Mbar_times_a"] < 2.3
     r = load("explore_pass12829_c3tilde_residues.json")
     assert sorted(map(tuple, r["C2_edges"])) == [(0, 1), (2, 3)]
+
+def test_pass12830_lattice_fermion_and_courant():
+    f = load("explore_pass12830_lattice_fermion_G.json")
+    assert abs(f["wilson_dirac"]["c_g_squared"] - 1) < 1e-9
+    assert 6 < f["dirac_over_scalar"] < 7.5 and 2.5 < f["explicit_model"]["Mbar_times_a"] < 3.5
+    r = f["wilson_r_dependence_n20"]
+    assert r["0.5"]["dirac_over_scalar"] > r["1.0"]["dirac_over_scalar"] > r["1.5"]["dirac_over_scalar"]
+    c = load("explore_pass12830_courant_transfer.json")
+    assert abs(c["dt_max_over_a"] - 1 / np.sqrt(3)) < 1e-9 and c["unstable_fraction_at_dt_a"] > 0.7
+    assert abs(c["small_k_speed_transfer"] - 1) < 1e-4

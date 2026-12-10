@@ -1,0 +1,34 @@
+{
+ "n": 24,
+ "scalar": {
+  "B_tau": 0.0020857777349089315,
+  "B_z": 0.002085777734910859,
+  "inv_G_per_real_scalar": 0.10484262414427382
+ },
+ "wilson_dirac": {
+  "B_tau": 0.013906355479048461,
+  "B_z": 0.013906355479036897,
+  "c_g_squared": 0.9999999999991684,
+  "inv_G_per_dirac": 0.6990096673784078
+ },
+ "dirac_over_scalar": 6.667227886403351,
+ "continuum_dirac_over_scalar": 2.0,
+ "explicit_model": {
+  "weyl_scalar_equivalents_lattice": 3.3336139432016756,
+  "scalar_equivalents_total": 2117.464939361586,
+  "Mbar_times_a": 2.9720569392172718,
+  "continuum_weights_Mbar_a": 2.065793127500336,
+  "link_Mbar_a": 12.8
+ },
+ "wilson_r_dependence_n20": {
+  "0.5": {
+   "dirac_over_scalar": 16.509286875180358
+  },
+  "1.0": {
+   "dirac_over_scalar": 6.725769958360362
+  },
+  "1.5": {
+   "dirac_over_scalar": 1.9545903157584499
+  }
+ }
+}

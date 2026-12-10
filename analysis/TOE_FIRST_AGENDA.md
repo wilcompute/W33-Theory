@@ -311,3 +311,11 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - So 3D space is an apartment whose thick edge structure is W(3,3).
   - Caveat (parallel): local balls can't certify macroscopic dimension (Z²×C_M ≅ Z³ locally); the global Casimir term must do that.
 - Parallel e613b357d: over F_p, isotropic momenta (≈1/p of all; every 3-nonzero-component k over F3) keep 2 canonical pairs but have a nilpotent constraint-preserving flow. Paper caveat: oscillator gravitons need large-N links. Also: pure Golay marginal incompatible with a unique two-site ground state; gap–fidelity bound Δ/Λ ≤ 4√ε/(1−4ε).
+
+## Pass 12830
+
+- **Normalisation fix:** the real-scalar TT response has two Wick contractions (factor ½), so per scalar 1/G = 0.105/a². Pass-12829 numbers corrected: continuum weights give M̄a = 2.07 (not 2.9).
+- **Wilson fermions** (`explore_pass12830_lattice_fermion_G.py`): metric coupled through the vierbein and the Wilson Laplacian. c_g² = 1 exactly (symmetry). 6.7 real-scalar equivalents per Dirac at r = 1 (continuum 2); strongly r-dependent (16.5, 6.7, 1.95 at r = 0.5, 1, 1.5).
+  - Explicit model with lattice fermion weights: M̄a = 3.0 vs link 12.8 (factor 4–6). Non-universal Λ² coefficient.
+- **Courant** (`explore_pass12830_courant_transfer.py`): explicit leapfrog / kick-drift-kick is stable only for dt < a/√3, and unstable on 79% of the zone at dt = a. Equal spacing must use the transfer matrix of the symmetric action, cosh(Ea) = 1 + q/2 (real everywhere, speed 1). Paper corrected: matter and the bare TT graviton then share the dispersion at all k.
+- **Steinberg = flat continuations:** at a C2 edge of the Sp6(Q3) building, flat continuations are apartments of the W33 residue through a chamber; by Solomon–Tits these 81 apartments are a basis of the Steinberg module. Paper.
