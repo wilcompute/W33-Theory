@@ -359,3 +359,17 @@ def test_pass12842_tiling_orbits_and_hard_flips():
     h = d["hard_flip_pairs"]; assert h["connected"] == h["total"] == 16
     m = load("explore_pass12842b_similitude_merge.json")
     assert m["n_orbits_PGSp"] == 8 and sum(m["orbit_sizes_PGSp"]) == 150984 and m["orbit_sizes_PGSp"][0] == 648
+
+def test_pass12843_flippability_cycles_tomotope_orbifold():
+    d = load("explore_pass12843_flippability_cycle_orbits.json")
+    fl = [t["flippable"] for t in d["tiling_orbit_flippability"]]
+    top = [t for t in d["tiling_orbit_flippability"] if t["stabiliser"] == 80]
+    assert all(t["flippable"] == min(fl) == 80 for t in top) and d["max_flippable"]["check"] >= 198
+    c = d["cycle_orbits"]
+    assert c["8"]["n_cycles"] == 1620 and c["10"]["n_cycles"] == 5184 and c["12"]["n_cycles"] == 43200 and c["12"]["n_orbits"] == 5
+    assert c["10"]["connected"] == c["10"]["completions"] and c["12"]["connected"] == c["12"]["completions"] == 20
+    t = load("explore_pass12843c_tomotope_cover_lattices.json")
+    assert set(t["B3_invariant_types"]) == {"cubic", "FCC (D3)", "BCC (D3*)"}
+    o = load("explore_pass12843b_family_localisation.json")
+    assert o["M2317"]["net"] == 3 and o["M4987"]["net"] == 3
+    assert sorted({q["k"] for q in o["M4987"]["doublets"] if q["rep"] == "(3,2)"}) == [0, 4, 5]
