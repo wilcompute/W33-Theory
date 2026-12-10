@@ -1,0 +1,5 @@
+function birefringence(){
+ const rows=[];for(let n of [3,12,18,20,21]){const CA=8,T=2,CR=45/8,b0=(11*CA-2*n*T)/3,b1=34*CA*CA/3-(10*CA/3+2*CR)*n*T,c=(14*CA+4*n*T)/3,a=b0>0&&b1<0?-b0/b1:null;rows.push({n,b0,b1,weylCoefficient:c,oneLoopInvariantExponent:-c/(2*b0),aStar:a,weylExponent:a===null?null:c*a,relativeFlavorExponent:a===null?null:30*a,weylDecades15:a===null?null:15/(c*a)});}
+ return {rows,proof:"Colladay–McDonald arXiv:0712.2055 eq59 (PDF page5 screenshot verified) gives selfdual/tracefree kF beta coefficient (14 CA+8 nDirac T)/3 times a. Parity-even Weyl contribution of a Weyl fermion half Dirac, so c=(14 CA+4 nWeyl T)/3, scalar-free chiral Spin10 comparator. With beta_a=-2b0 a², kF/kF0=(a/a0)^(-c/(2b0)). At formal weak two-loop IR fixed point suppression exponent c a*. This treats Weyl-type 10-component source at linear order in Lorentz violation, not additional scalar matter or full coupled 10+126 model. Positive coefficient -> infrared suppression, not sufficiently fast by itself. No full Lorentz invariant regulator established."};
+}
+console.log(JSON.stringify(birefringence(),null,2));

@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "n": 3,
+      "b0": 25.333333333333332,
+      "b1": 497.83333333333337,
+      "weylCoefficient": 45.333333333333336,
+      "oneLoopInvariantExponent": -0.8947368421052633,
+      "aStar": null,
+      "weylExponent": null,
+      "relativeFlavorExponent": null,
+      "weylDecades15": null
+    },
+    {
+      "n": 12,
+      "b0": 13.333333333333334,
+      "b1": -184.66666666666674,
+      "weylCoefficient": 69.33333333333333,
+      "oneLoopInvariantExponent": -2.5999999999999996,
+      "aStar": 0.07220216606498192,
+      "weylExponent": 5.00601684717208,
+      "relativeFlavorExponent": 2.1660649819494577,
+      "weylDecades15": 2.996394230769232
+    },
+    {
+      "n": 18,
+      "b0": 5.333333333333333,
+      "b1": -639.6666666666669,
+      "weylCoefficient": 85.33333333333333,
+      "oneLoopInvariantExponent": -8,
+      "aStar": 0.00833767587285044,
+      "weylExponent": 0.7114816744832375,
+      "relativeFlavorExponent": 0.2501302761855132,
+      "weylDecades15": 21.082763671875007
+    },
+    {
+      "n": 20,
+      "b0": 2.6666666666666665,
+      "b1": -791.3333333333336,
+      "weylCoefficient": 90.66666666666667,
+      "oneLoopInvariantExponent": -17.000000000000004,
+      "aStar": 0.0033698399326032,
+      "weylExponent": 0.3055321538893568,
+      "relativeFlavorExponent": 0.10109519797809599,
+      "weylDecades15": 49.09466911764708
+    },
+    {
+      "n": 21,
+      "b0": 1.3333333333333333,
+      "b1": -867.1666666666669,
+      "weylCoefficient": 93.33333333333333,
+      "oneLoopInvariantExponent": -35,
+      "aStar": 0.0015375744762636935,
+      "weylExponent": 0.14350695111794473,
+      "relativeFlavorExponent": 0.0461272342879108,
+      "weylDecades15": 104.5245535714286
+    }
+  ],
+  "proof": "Colladay–McDonald arXiv:0712.2055 eq59 (PDF page5 screenshot verified) gives selfdual/tracefree kF beta coefficient (14 CA+8 nDirac T)/3 times a. Parity-even Weyl contribution of a Weyl fermion half Dirac, so c=(14 CA+4 nWeyl T)/3, scalar-free chiral Spin10 comparator. With beta_a=-2b0 a², kF/kF0=(a/a0)^(-c/(2b0)). At formal weak two-loop IR fixed point suppression exponent c a*. This treats Weyl-type 10-component source at linear order in Lorentz violation, not additional scalar matter or full coupled 10+126 model. Positive coefficient -> infrared suppression, not sufficiently fast by itself. No full Lorentz invariant regulator established."
+}
