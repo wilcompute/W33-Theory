@@ -1,0 +1,450 @@
+{
+  "nets": [
+    {
+      "name": "triple",
+      "unmodified": {
+        "N": 6,
+        "k": 6,
+        "tests": 64,
+        "hist": {
+          "0": 46,
+          "4": 18
+        },
+        "example": {
+          "m": 9,
+          "entropy": 0,
+          "cut": 2
+        }
+      },
+      "treeComplement": {
+        "N": 6,
+        "k": 10,
+        "tests": 64,
+        "hist": {
+          "0": 64
+        },
+        "example": null
+      }
+    },
+    {
+      "name": "doubletriangle",
+      "unmodified": {
+        "N": 10,
+        "k": 10,
+        "tests": 1024,
+        "hist": {
+          "0": 958,
+          "4": 66
+        },
+        "example": {
+          "m": 27,
+          "entropy": 4,
+          "cut": 4
+        }
+      },
+      "treeComplement": {
+        "N": 10,
+        "k": 14,
+        "tests": 1024,
+        "hist": {
+          "0": 988,
+          "2": 36
+        },
+        "example": {
+          "m": 206,
+          "entropy": 8,
+          "cut": 5
+        }
+      }
+    },
+    {
+      "name": "squareDiagonal",
+      "unmodified": {
+        "N": 14,
+        "k": 14,
+        "tests": 16384,
+        "hist": {
+          "0": 15808,
+          "4": 576
+        },
+        "example": {
+          "m": 414,
+          "entropy": 8,
+          "cut": 6
+        }
+      },
+      "treeComplement": {
+        "N": 14,
+        "k": 18,
+        "tests": 16384,
+        "hist": {
+          "0": 15808,
+          "2": 576
+        },
+        "example": {
+          "m": 3230,
+          "entropy": 12,
+          "cut": 7
+        }
+      }
+    },
+    {
+      "name": "K4",
+      "unmodified": {
+        "N": 12,
+        "k": 12,
+        "tests": 4096,
+        "hist": {
+          "0": 3844,
+          "4": 252
+        },
+        "example": {
+          "m": 221,
+          "entropy": 8,
+          "cut": 6
+        }
+      },
+      "treeComplement": {
+        "N": 12,
+        "k": 18,
+        "tests": 4096,
+        "hist": {
+          "0": 3880,
+          "2": 216
+        },
+        "example": {
+          "m": 605,
+          "entropy": 10,
+          "cut": 6
+        }
+      }
+    }
+  ],
+  "clock": [
+    {
+      "Delta": 0,
+      "E": -5.0990195135927845,
+      "E1": -5.083820667437546,
+      "gap": 0.015198846155238144,
+      "rootProbability": 0.46153846153846156
+    },
+    {
+      "Delta": 0.25,
+      "E": -4.966146117481333,
+      "E1": -4.951579675011777,
+      "gap": 0.014566442469556407,
+      "rootProbability": 0.4754783054844671
+    },
+    {
+      "Delta": 1,
+      "E": -4.588429789141854,
+      "E1": -4.575690531309597,
+      "gap": 0.012739257832256712,
+      "rootProbability": 0.5172194952245307
+    },
+    {
+      "Delta": 2,
+      "E": -4.133010004344291,
+      "E1": -4.122495697346645,
+      "gap": 0.010514306997645662,
+      "rootProbability": 0.5715640738159641
+    },
+    {
+      "Delta": 4,
+      "E": -3.377322355173189,
+      "E1": -3.370376087040462,
+      "gap": 0.006946268132726807,
+      "rootProbability": 0.6699145605041101
+    },
+    {
+      "Delta": 8,
+      "E": -2.360477150562751,
+      "E1": -2.3575105952066497,
+      "gap": 0.0029665553561013525,
+      "rootProbability": 0.8087433305440088
+    },
+    {
+      "Delta": 16,
+      "E": -1.3893446330835055,
+      "E1": -1.388636141715923,
+      "gap": 0.0007084913675825533,
+      "rootProbability": 0.925103420715071
+    }
+  ],
+  "reps": [
+    {
+      "p": 0,
+      "q": 1,
+      "d": 3,
+      "T2": 1,
+      "A": -1
+    },
+    {
+      "p": 0,
+      "q": 2,
+      "d": 6,
+      "T2": 5,
+      "A": -7
+    },
+    {
+      "p": 0,
+      "q": 3,
+      "d": 10,
+      "T2": 15,
+      "A": -27
+    },
+    {
+      "p": 1,
+      "q": 0,
+      "d": 3,
+      "T2": 1,
+      "A": 1
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "d": 8,
+      "T2": 6,
+      "A": 0
+    },
+    {
+      "p": 2,
+      "q": 0,
+      "d": 6,
+      "T2": 5,
+      "A": 7
+    },
+    {
+      "p": 3,
+      "q": 0,
+      "d": 10,
+      "T2": 15,
+      "A": 27
+    }
+  ],
+  "anomaly": {
+    "minT": 7.5,
+    "b0Upper": -3,
+    "b1ForDecuplet": -234
+  },
+  "thermal": [
+    {
+      "d": 16,
+      "T": 1,
+      "deltaF": 12.227411277761622,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 16,
+      "T": 3,
+      "deltaF": 6.684276134796278,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 16,
+      "T": 5,
+      "deltaF": 1.3195900312117317,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 16,
+      "T": 6,
+      "deltaF": -1.057842059957924,
+      "nontrivialPerSector": true
+    },
+    {
+      "d": 16,
+      "T": 10,
+      "deltaF": -7.14799730155757,
+      "nontrivialPerSector": true
+    },
+    {
+      "d": 16,
+      "T": 30,
+      "deltaF": -11.939752321217085,
+      "nontrivialPerSector": true
+    },
+    {
+      "d": 16,
+      "T": 100,
+      "deltaF": -12.83694605560687,
+      "nontrivialPerSector": true
+    },
+    {
+      "d": 64,
+      "T": 1,
+      "deltaF": 12.227411277765833,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 64,
+      "T": 3,
+      "deltaF": 6.6903936007312375,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 64,
+      "T": 5,
+      "deltaF": 1.8255395131286338,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 64,
+      "T": 6,
+      "deltaF": 0.36728005985954937,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 64,
+      "T": 10,
+      "deltaF": 0.08075606009071734,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 64,
+      "T": 30,
+      "deltaF": 5.0736013843068,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 64,
+      "T": 100,
+      "deltaF": 7.160263112216975,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 256,
+      "T": 1,
+      "deltaF": 12.227411277782677,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 256,
+      "T": 3,
+      "deltaF": 6.714722976535695,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 256,
+      "T": 5,
+      "deltaF": 3.403804651035463,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 256,
+      "T": 6,
+      "deltaF": 3.78654486590305,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 256,
+      "T": 10,
+      "deltaF": 7.867043783358556,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 256,
+      "T": 30,
+      "deltaF": 12.140440709829189,
+      "nontrivialPerSector": false
+    },
+    {
+      "d": 256,
+      "T": 100,
+      "deltaF": 12.973516352617734,
+      "nontrivialPerSector": false
+    }
+  ],
+  "gauss": [
+    {
+      "p": 31,
+      "energy": 0.48754356577195357,
+      "residual": 0.02327754078155255,
+      "shear": [
+        {
+          "k": 2,
+          "shiftOverlap": 0.7761928696966179
+        },
+        {
+          "k": 16,
+          "shiftOverlap": 0.000008422079577639895
+        }
+      ]
+    },
+    {
+      "p": 61,
+      "energy": 0.4936172146911864,
+      "residual": 0.012071005672565124,
+      "shear": [
+        {
+          "k": 2,
+          "shiftOverlap": 0.8791903979702629
+        },
+        {
+          "k": 31,
+          "shiftOverlap": 6.645629439715747e-11
+        }
+      ]
+    },
+    {
+      "p": 127,
+      "energy": 0.49692059018914453,
+      "residual": 0.005861426823043817,
+      "shear": [
+        {
+          "k": 2,
+          "shiftOverlap": 0.9400310474413016
+        },
+        {
+          "k": 64,
+          "shiftOverlap": 8.176778132974854e-18
+        }
+      ]
+    },
+    {
+      "p": 251,
+      "energy": 0.4984387204323577,
+      "residual": 0.0029805731809931695,
+      "shear": [
+        {
+          "k": 2,
+          "shiftOverlap": 0.969193725960124
+        },
+        {
+          "k": 126,
+          "shiftOverlap": 4.828961691932425e-17
+        }
+      ]
+    },
+    {
+      "p": 509,
+      "energy": 0.4992292820609631,
+      "residual": 0.0014736068958711552,
+      "shear": [
+        {
+          "k": 2,
+          "shiftOverlap": 0.9846882165675539
+        },
+        {
+          "k": 255,
+          "shiftOverlap": 1.9944901605727836e-17
+        }
+      ]
+    },
+    {
+      "p": 1021,
+      "energy": 0.49961557515032323,
+      "residual": 0.0007355687722473993,
+      "shear": [
+        {
+          "k": 2,
+          "shiftOverlap": 0.9923370707143977
+        },
+        {
+          "k": 511,
+          "shiftOverlap": 8.017523119310041e-18
+        }
+      ]
+    }
+  ]
+}
