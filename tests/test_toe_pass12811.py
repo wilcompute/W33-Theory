@@ -270,3 +270,14 @@ def test_pass12834_flavour_fcc_tower():
     assert t["level_degeneracies_10D"]["1"] == 18883584 and t["right_moving_degeneracies"] == [16, 256, 2304, 15360, 84224]
     c = t["Lambda_over_Ms_vs_levels_nu_1_3"]
     assert 0.88 < c["4"] < 0.95 and abs(c["4"] - c["3"]) < 0.01
+
+def test_pass12835_flavour_falsification_delta54_scheme():
+    m = load("explore_pass12835_qutrit_clifford_mixing.json")
+    assert m["group_order"] == 648 and m["centre_order"] == 3 and m["involutions"] == 9 and m["commuting_involution_pairs"] == 0
+    mz = m["majorana_Z3xZ2"]
+    assert abs(mz["s12sq_pred"] - 0.339) < 0.002 and mz["pull_combined"] > 4
+    assert all(b["chi2"] > 1000 for b in m["dirac_best"])
+    d = load("explore_pass12835_orbifold_delta54.json")
+    assert d["Delta54_order"] == 54 and d["Delta54_inside_clifford"] and d["index"] == 12.0
+    w = load("explore_pass12835_lattice_massive_weight.json")
+    assert w["large_mu_power"] < -4

@@ -360,3 +360,13 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Tower closes G** (`explore_pass12834_tower_cutoff.py`): level degeneracies 1.89e7, 6.21e9, 8.41e11, 6.56e13 (right 256, 2304, 15360, 84224). With proper-time weights and ν = 1/3, the cutoff converges to Λ/M_s = 1.07, 0.94, 0.92, 0.91.
   - **Λ ≈ 0.91 M_s ≈ 2.5×10¹⁷ GeV reproduces the observed G**, within 30% of the spin-40 link scale 1.9×10¹⁷ GeV. A consistency check at the tens-of-percent level.
 - Parallel e7073a60a: in the E6×SU(N)_F family alternative the scalar quartics have no stable one-loop fixed flow for N = 6–12 (even with the symmetric compensator Yukawa), so complete AF fails. Paper qualified.
+
+## Pass 12835
+
+- **Vacuum stabiliser = qutrit Clifford group** (`explore_pass12835_qutrit_clifford_mixing.py`): ⟨X, Z, F, S⟩ in SU(3) has order 648 and centre Z3, with 9 involutions and no commuting pair (so no Klein group).
+- **Lepton-mixing test (falsification):**
+  - Majorana neutrinos, Z3 (flag) × Z2: the only column with θ13 ≠ 0 is (0.647, 0.276, 0.078), giving sin²θ12 = 0.339. This is 2.8σ from NuFIT 6.0 (0.307 ± 0.012), 3.4σ from JUNO (0.3092 ± 0.0087) and **4.4σ combined**.
+  - Dirac neutrinos, Z3 × Z3: all 4 patterns excluded (χ² ≥ 2670).
+  - So the full Clifford group with the flag residual is not the lepton flavour symmetry.
+- **Orbifold Δ(54) inside** (`explore_pass12835_orbifold_delta54.py`): the families at the 3 fixed points of the Wilson-line-free torus carry Δ(54) = ⟨X, Z, P⟩ (Kobayashi et al.), which is ⊂ Clifford(648) with index 12 = |A4|. The viable flavour group is at most Δ(54), with the A4 extension broken (loopholes: generalized CP, further breaking).
+- **Scheme caveat** (`explore_pass12835_lattice_massive_weight.py`): the lattice massive weight decays as a power, ≈ μ^(−5.3), vs the exponential proper-time weight, so the string tower can't be summed in the lattice scheme. The 0.91 M_s closure is proper-time specific; induced G is not scheme-independent. Paper updated.
