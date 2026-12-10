@@ -313,3 +313,16 @@ def test_pass12838_neutrino_texture_and_anomaly_inflation():
     assert all(r["chi2"] > 150 for r in lo)
     a = load("explore_pass12838_anomaly_inflation.json")
     assert a["H_anomaly_driven_GeV"] > 1e18 and a["H_max_from_r_bound_GeV"] < 1e14 and a["weyl_correction_tensor_fraction"] < 1e-9
+
+def test_pass12839_mutau_texture_z3fn_and_apartment_tilings():
+    d = load("explore_pass12839_mutau_texture_z3fn_tiling.json")
+    no, io = d["mu_tau_texture"]["normal"], d["mu_tau_texture"]["inverted"]
+    assert abs(no["s23"] - 0.5) < 1e-9 and abs(io["s23"] - 0.5) < 1e-9
+    assert no["sum_m"] > 0.163 and io["sum_m"] > 0.163  # quasi-degenerate, above every DESI bound
+    for eps in ("0.2", "0.05", "0.01"):
+        assert d["z3_fixed_point_FN"][eps]["median_m1_m3"] > 0.3  # no hierarchy
+    assert d["apartments"] == 1620 and d["apartment_tilings_found"] >= 2000
+    til = d["example_tiling"]
+    assert len(til) == 10
+    assert sorted(p for a in til for p in a["points"]) == list(range(40))
+    assert sorted(l for a in til for l in a["lines"]) == list(range(40))
