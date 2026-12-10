@@ -1,0 +1,15 @@
+# Causal obstruction for free single-time embeddings
+
+Follow-up to the free embedding comparator. Existing brane-shortcut literature: Ishihara, https://arxiv.org/abs/gr-qc/0007070 ; Caldwell and Langlois, https://doi.org/10.1016/S0370-2693(01)00631-1 . Targeted repository searches for bulk shortcut, brane causality and null extrinsic curvature returned no matching theorem in the visible excerpts; not exhaustive.
+
+## Exact chord comparison
+For separation d in the 24-dimensional construction, ambient squared interval equals intrinsic eta(d,d) minus a^2 sum_r [(k_r.d)^2-4 sin^2((k_r.d)/2)]. Every summand is nonnegative and at least one is positive when d!=0. Thus every distinct intrinsically null pair is ambient timelike. By continuity, there are intrinsically spacelike pairs that are ambient timelike. If bulk propagation is permitted, these are causal shortcuts; no claim that the mathematical carrier actually has propagating bulk fields.
+
+Explicit d=(1,0,0,101/100) has intrinsic squared interval 201/10000>0 and ambient squared interval <= -40451823345583/480000000000000<0 by rational cosine Taylor bound. For null directions (1,0,0,+/-1), ambient chord leading coefficients are respectively -11/96 and -1/32 times affine parameter to fourth power. Extrinsic effects can be anisotropic even with intrinsically Minkowski metric.
+
+## General conditional rank obstruction
+Let a smooth Lorentzian submanifold of a flat single-time ambient space have positive-definite normal metric. For any intrinsic affine null geodesic Y(s), ambient velocity v satisfies v.v=0, acceleration A=B(v,v), v.A=0 and v.Y'''=-A.A. Expanding chord from Y(0) gives squared ambient interval = -s^4 A.A/12+O(s^5). Consequently any nonzero B(v,v) produces a locally timelike ambient chord, and arbitrarily nearby intrinsically spacelike endpoint pairs also admit ambient timelike chords in a convex normal neighborhood. For the latter statement use openness of ambient timelike relation and the local intrinsic cone. This argument concerns local causal structure and assumes physical access to bulk causal paths if interpreted as signaling.
+
+Absence of these local bulk shortcuts for every null direction forces B(v,v)=0 for all null v. Every normal component is a symmetric form vanishing on the Lorentz null cone, therefore a multiple of eta. Nine explicit null ray evaluations give rank 9 on ten symmetric coordinates, with kernel spanned by eta. Hence B has rank at most one. If the induced metric is flat as well, Gauss equation and positive normal norm force B=0. Therefore rank-ten free embedding and full ambient causal access cannot simultaneously preserve intrinsic local causal order under these assumptions. Confinement, a distinct propagation law, or an unphysical auxiliary ambient carrier is necessary. This is not a new general discovery of brane shortcuts or an exclusion of all embedding gravity.
+
+Run python causal_shortcut.py (SymPy); exact rational bounds and null-cone rank executed in server Python. No experimental prediction or microscopic model derived.
