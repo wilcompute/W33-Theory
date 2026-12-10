@@ -1,0 +1,8 @@
+{
+  "initialCrossGenerators": 64,
+  "orderedNonzeroCrossCommutators": 4032,
+  "physicalBilinearDimension": 2016,
+  "generatedDimension": 2080,
+  "algebra": "so(65)",
+  "proof": "Take 64 physical Majoranas gamma_i from 32 complex modes plus ancillary Majorana eta (with a partner spectator in physical CAR representation). Parity-even cross generators gamma_i eta realize rotations in i,64 plane. Commutator [gamma_i eta,gamma_j eta]=-2 gamma_i gamma_j for i!=j. All cross generators together generate all bivectors on65 real Majoranas: so65, dimension2080. In actual D6×quasispin SU2 the real physical Majorana space has irreducible complexification S32⊗C2, so a nonzero cross generator and its orbit under existing compact product span all64. Thus this simple ancillary parity repair does not select E7, it overgenerates. This assumes ordinary CAR, entire orbit, and unprojected commutators; no obstruction to different constrained constructions."
+}
