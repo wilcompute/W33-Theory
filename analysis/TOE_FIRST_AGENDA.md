@@ -287,3 +287,7 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - Curvature-squared λΣ(n_e−4)² selects flat cubic for λ > 0.0033.
   - The target 4 encodes 3D, so this is not an explanation of dimension (stated honestly in the paper).
 - **Coset search** (`explore_pass12827_coset_search.py`): 1309 current-free unitary cosets (Virasoro, W_N minimal, SU(N)_k parafermions, N ≤ 12) give no sum of ≤ 4 pieces with c = 23/11. Controls pass.
+- **Credit:** b₁ = 81 and the Steinberg identification were already in the repo (`analysis/CANON_240_81_3.md`, the [[240,81,3]] code with k = 240 − 39 − 120; "W33 Levi homology/Steinberg space" in the 2026-07/09 notes). Pass 12826/12827 re-derive them independently (full-group Lefschetz check) and connect them to the Z₂ Higgs / spin-structure mechanism.
+- **Parallel 6e294fadf:**
+  - The W33 flat line signs factorise into 40 independent 8-state lines (8⁴⁰/2³⁹ = 2⁸¹ classes); quantum flips keep local flatness, but Wilson loops decay.
+  - A symplectic Ky Fan theorem: positive local matter in a direct sum cannot remove the O(k³) slow graviton modes. Paper corrected: the induced Einstein term needs matter inside the constraint algebra (open step).
