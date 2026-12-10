@@ -1,0 +1,101 @@
+{
+  "low": [
+    {
+      "k": 1,
+      "ratio": 480
+    },
+    {
+      "k": 2,
+      "ratio": 924
+    }
+  ],
+  "dualIntertwiningChecks": 174880,
+  "weights": [
+    480,
+    924,
+    1260,
+    1440,
+    1440,
+    1260,
+    924,
+    480
+  ],
+  "spectra": [
+    {
+      "M": 0,
+      "eigenvalues": [
+        -67.18865752818763,
+        -49.126358441950096,
+        -32.088694263866834,
+        -15.830379219495699,
+        2.589596381974326e-15,
+        15.830379219495688,
+        32.08869426386687,
+        49.126358441950096,
+        67.18865752818759
+      ],
+      "sectorGap": 18.062299086237537
+    },
+    {
+      "M": 0.1,
+      "eigenvalues": [
+        -57.723637408183805,
+        -34.179440374027294,
+        -12.385638267105865,
+        8.400953630379874,
+        28.805900706300516,
+        49.09731089623214,
+        69.52036065864665,
+        92.59437514119072,
+        124.6698150165672
+      ],
+      "sectorGap": 23.54419703415651
+    },
+    {
+      "M": 1,
+      "eigenvalues": [
+        -41.085402891136475,
+        -8.363256680231476,
+        22.11772597971066,
+        55.549657490286215,
+        120.55059075339261,
+        244.93125680410594,
+        443.09021260838944,
+        729.9843063948217,
+        1121.2249095406617
+      ],
+      "sectorGap": 32.722146210904995
+    },
+    {
+      "M": 10,
+      "eigenvalues": [
+        -26.805033751431402,
+        15.615280373278784,
+        87.25527635266495,
+        401.9346674967857,
+        1120.8748278669132,
+        2400.4949821762343,
+        4400.309165266434,
+        7280.198384819906,
+        11200.12244939921
+      ],
+      "sectorGap": 42.42031412471019
+    },
+    {
+      "M": 250,
+      "eigenvalues": [
+        -22.138578883625716,
+        21.676601062407933,
+        2000.3044780124924,
+        10000.07749982089,
+        28000.034999989006,
+        60000.01979999886,
+        110000.01236666659,
+        182000.00793537422,
+        280000.00489795924
+      ],
+      "sectorGap": 43.81517994603365
+    }
+  ],
+  "proof": "Using previous middle verifier: Q^4 vacuum is Hodge self-dual and Q Q^4=1440 Q^3; Q Q^3=1260 Q^2. Here first two down identities tested exactly. On each even degree pair, Hodge star intertwines exterior multiplication by degree2 pair with its adjoint, by complement sign identity; checked on first three ladder levels. Hence normalized ladder reflects around k4; nine-dimensional invariant sector, coefficients squared k(9-k)(k+4)(13-k) for k1..8. Occupation penalty diagonal 2M binom(2k,3) preserves sector. For M>144+2184/sqrt480 full ground unique by prior bound and vacuum-connected sector includes projected trial giving E<=-sqrt480; minmax uniqueness below -2184/(M-144) certifies sector ground is full ground. At M=0 only sector spectrum, not global ground or gap."
+}
