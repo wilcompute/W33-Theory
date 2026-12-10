@@ -1,0 +1,826 @@
+{
+  "shortRestrictedDirections": 24,
+  "longRestrictedDirections": 24,
+  "cases": [
+    {
+      "u": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        -1,
+        1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        1,
+        0,
+        -1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        0,
+        1,
+        -1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        0,
+        -1,
+        1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        -1,
+        1,
+        0,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        -1,
+        0,
+        1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        -1,
+        0,
+        1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        0,
+        0,
+        0,
+        -2
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        0,
+        0,
+        -2,
+        0
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "m": 4,
+      "rootNormSquared": 1,
+      "rootSubsystem": [
+        2,
+        12
+      ],
+      "tangentRankOneDimension": 5
+    },
+    {
+      "u": [
+        0,
+        -2,
+        0,
+        0
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    },
+    {
+      "u": [
+        -2,
+        0,
+        0,
+        0
+      ],
+      "m": 1,
+      "rootNormSquared": 2,
+      "rootSubsystem": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tangentRankOneDimension": 2
+    }
+  ],
+  "algebras": [
+    {
+      "signature": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "translationTraceForm": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "brackets": 30
+    },
+    {
+      "signature": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "translationTraceForm": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "brackets": 30
+    },
+    {
+      "signature": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "translationTraceForm": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "brackets": 30
+    }
+  ],
+  "actionChecks": 120,
+  "proof": "Rank-one restricted-root construction: a_alpha plus p_alpha is Lie triple system since no double roots; short root multiplicity4 yields compact rank-one dimension5 constant curvature1 (basic metric), local S5=SO6/SO5; long multiplicity1 yields S2 curvature2. Verify centralizer ordinary roots split A3+A1 (short), A1^4 (long) by exact root closure and connected components. Any 4D tangent hyperplane in constant-curvature S5 gives locally totally geodesic S4, transvection so5; no unique choice. Noncompact dual H5 still Riemannian. Independent real form continuation of complex so5 yields so(1,4) or so(2,3) Cartan model with Lorentz stabilizer, exact matrix commutators. Compact EVI isotropy irreducible, invariant symmetric form only scalar positive/negative definite, so no full K-invariant Lorentz metric. MacDowell-Mansouri construction on supplied 4D base with nondegenerate solder e and independent connection: F^ab=R^ab−s e^a e^b/ell² (antisymmetric differential form products, s=±1). C epsilon FF expands Euler + Einstein term coefficient −2s C/ell² + volume C/ell⁴. In units c=hbar=1 matching conventional coefficient 1/(32πG) gives C=−s ell²/(64πG), Lambda=3s/ell², dimensionless |C|=3/(64πG|Lambda|). Checked scaled component identity in 120 integer cases. G and ell supplied; compact metric scale not physical, no Lorentzian real section selected by dynamics, no explanation of tiny G Lambda. Noncompact full Yang-Mills trace form indefinite, not an ordinary positive-energy gauge unification. This supplies an embedded Cartan model, not emergent 4D spacetime or action."
+}
