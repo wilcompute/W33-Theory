@@ -373,3 +373,20 @@ def test_pass12843_flippability_cycles_tomotope_orbifold():
     o = load("explore_pass12843b_family_localisation.json")
     assert o["M2317"]["net"] == 3 and o["M4987"]["net"] == 3
     assert sorted({q["k"] for q in o["M4987"]["doublets"] if q["rep"] == "(3,2)"}) == [0, 4, 5]
+
+def test_pass12844_radical_reductions():
+    r = load("explore_pass12844_radical_reductions.json")
+    c11 = [v for v in r["11-cell [3,5,3]@11"].values() if v.get("radical_dim") == 1][0]
+    assert c11["order"] == 660 and c11["N_vertices"] == 11 and c11["C_group"]
+    c57 = [v for v in r["57-cell [5,3,5]@19"].values() if v.get("radical_dim") == 1][0]
+    assert c57["order"] == 3420 and c57["N_vertices"] == 57 and c57["C_group"]
+    c5 = list(r["[5,3,3,5]@5"].values())[0]; assert c5["order"] == 7200 and c5["N_vertices"] == 1
+    ca = [v for v in r["[5,3,5,3]*a@11"].values() if v.get("radical_dim") == 1][0]; assert ca["order"] == 660 and not ca["C_group"]
+    b = load("explore_pass12844b_e6_b3_tomotope_monodromy.json")
+    e = b["E6_at_3"]; assert b["W(E6)_image_order_on_V/R"] == 51840
+    assert e["isotropic"] == 40 and e["ti_lines"] == 40 and e["root_projective_points"] == 36 and e["nonisotropic_types"] == [36, 45]
+    assert all(b["B3affine_mod_p_orders"][str(p)] == 48 * p ** 3 for p in (3, 5, 7))
+    m = b["monodromy"]
+    assert m["Q1=hc/2Z3"]["monodromy_order"] == 2304 * 16 and m["hc/2D3 (FCC period)"]["monodromy_order"] == 2304 * 64
+    assert m["Q2=hc/4Z3"]["monodromy_order"] == 36864 * 64 and m["hc/4D3 (FCC period)"]["monodromy_order"] == 2304 * 64 ** 2
+    assert not m["tomotope"]["C_connected_rank4_test"] and m["hc/2D3 (FCC period)"]["C_connected_rank4_test"]

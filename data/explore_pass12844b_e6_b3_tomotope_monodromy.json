@@ -1,0 +1,80 @@
+{
+ "E6_det": 3,
+ "E6_radical_mod3": [
+  1,
+  2,
+  0,
+  1,
+  2,
+  0
+ ],
+ "W(E6)_image_order_on_V/R": 51840,
+ "E6_at_3": {
+  "projective_points": 121,
+  "isotropic": 40,
+  "nonisotropic_types": [
+   36,
+   45
+  ],
+  "roots": 72,
+  "root_projective_points": 36,
+  "root_point_type": [
+   1
+  ],
+  "ti_lines": 40,
+  "points_per_line": [
+   4
+  ],
+  "lines_per_point": [
+   4
+  ]
+ },
+ "B3affine_mod_p_orders": {
+  "2": 24,
+  "3": 1296,
+  "5": 6000,
+  "7": 16464
+ },
+ "monodromy": {
+  "tomotope": {
+   "group_order": 96,
+   "flags": 192,
+   "monodromy_order": 18432,
+   "|<r0r1r2> cap <r1r2r3>|": 48,
+   "|<r1r2>|": 24,
+   "C_connected_rank4_test": false
+  },
+  "Q1=hc/2Z3": {
+   "group_order": 192,
+   "flags": 384,
+   "monodromy_order": 36864,
+   "|<r0r1r2> cap <r1r2r3>|": 48,
+   "|<r1r2>|": 24,
+   "C_connected_rank4_test": false
+  },
+  "hc/2D3 (FCC period)": {
+   "group_order": 384,
+   "flags": 768,
+   "monodromy_order": 147456,
+   "|<r0r1r2> cap <r1r2r3>|": 24,
+   "|<r1r2>|": 24,
+   "C_connected_rank4_test": true
+  },
+  "Q2=hc/4Z3": {
+   "group_order": 1536,
+   "flags": 3072,
+   "monodromy_order": 2359296,
+   "|<r0r1r2> cap <r1r2r3>|": 24,
+   "|<r1r2>|": 24,
+   "C_connected_rank4_test": true
+  },
+  "hc/4D3 (FCC period)": {
+   "group_order": 3072,
+   "flags": 6144,
+   "monodromy_order": 9437184,
+   "|<r0r1r2> cap <r1r2r3>|": 24,
+   "|<r1r2>|": 24,
+   "C_connected_rank4_test": true
+  }
+ }
+}
