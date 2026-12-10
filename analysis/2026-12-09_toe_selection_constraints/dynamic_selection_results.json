@@ -1,0 +1,315 @@
+{
+  "selection": {
+    "rows": [
+      {
+        "name": "all-positive",
+        "history": [
+          {
+            "t": 0,
+            "treeVolume": 10.025774092800004,
+            "weightMin": 0.06,
+            "weightMax": 0.78,
+            "active": 15
+          },
+          {
+            "t": 1,
+            "treeVolume": 10.147597179520837,
+            "weightMin": 0.061960553755481325,
+            "weightMax": 0.7692296349901981,
+            "active": 15
+          },
+          {
+            "t": 5,
+            "treeVolume": 10.589362710047064,
+            "weightMin": 0.07009728065603917,
+            "weightMax": 0.7300393306161229,
+            "active": 15
+          },
+          {
+            "t": 20,
+            "treeVolume": 11.76024638154263,
+            "weightMin": 0.10366737464694956,
+            "weightMax": 0.6267574030586563,
+            "active": 15
+          },
+          {
+            "t": 100,
+            "treeVolume": 13.118124018625803,
+            "weightMin": 0.26567891329819016,
+            "weightMax": 0.4587533842068514,
+            "active": 15
+          },
+          {
+            "t": 500,
+            "treeVolume": 13.271036065005179,
+            "weightMin": 0.3992840842163841,
+            "weightMax": 0.40024550922300367,
+            "active": 15
+          },
+          {
+            "t": 2000,
+            "treeVolume": 13.271039999999996,
+            "weightMin": 0.39999999999944524,
+            "weightMax": 0.40000000000019004,
+            "active": 15
+          }
+        ],
+        "finalWeights": [
+          0.3999999999995198,
+          0.40000000000012803,
+          0.40000000000006103,
+          0.4000000000001844,
+          0.40000000000010716,
+          0.40000000000007135,
+          0.400000000000131,
+          0.40000000000013897,
+          0.4000000000001392,
+          0.4000000000001875,
+          0.39999999999945296,
+          0.40000000000016084,
+          0.40000000000012587,
+          0.3999999999994945,
+          0.4000000000000982
+        ]
+      },
+      {
+        "name": "path-only",
+        "history": [
+          {
+            "t": 0,
+            "treeVolume": 2.4883199999999994,
+            "weightMin": 0,
+            "weightMax": 1.2,
+            "active": 5
+          },
+          {
+            "t": 1,
+            "treeVolume": 2.4883199999999994,
+            "weightMin": 0,
+            "weightMax": 1.2,
+            "active": 5
+          },
+          {
+            "t": 5,
+            "treeVolume": 2.4883199999999994,
+            "weightMin": 0,
+            "weightMax": 1.2,
+            "active": 5
+          },
+          {
+            "t": 20,
+            "treeVolume": 2.4883199999999994,
+            "weightMin": 0,
+            "weightMax": 1.2,
+            "active": 5
+          },
+          {
+            "t": 100,
+            "treeVolume": 2.4883199999999994,
+            "weightMin": 0,
+            "weightMax": 1.2,
+            "active": 5
+          },
+          {
+            "t": 500,
+            "treeVolume": 2.4883199999999994,
+            "weightMin": 0,
+            "weightMax": 1.2,
+            "active": 5
+          },
+          {
+            "t": 2000,
+            "treeVolume": 2.4883199999999994,
+            "weightMin": 0,
+            "weightMax": 1.2,
+            "active": 5
+          }
+        ],
+        "finalWeights": [
+          1.2,
+          0,
+          0,
+          0,
+          0,
+          1.2,
+          0,
+          0,
+          0,
+          1.2,
+          0,
+          0,
+          1.2,
+          0,
+          1.2
+        ]
+      },
+      {
+        "name": "cycle-only",
+        "history": [
+          {
+            "t": 0,
+            "treeVolume": 6,
+            "weightMin": 0,
+            "weightMax": 1,
+            "active": 6
+          },
+          {
+            "t": 1,
+            "treeVolume": 6,
+            "weightMin": 0,
+            "weightMax": 1,
+            "active": 6
+          },
+          {
+            "t": 5,
+            "treeVolume": 6,
+            "weightMin": 0,
+            "weightMax": 1,
+            "active": 6
+          },
+          {
+            "t": 20,
+            "treeVolume": 6,
+            "weightMin": 0,
+            "weightMax": 1,
+            "active": 6
+          },
+          {
+            "t": 100,
+            "treeVolume": 6,
+            "weightMin": 0,
+            "weightMax": 1,
+            "active": 6
+          },
+          {
+            "t": 500,
+            "treeVolume": 6,
+            "weightMin": 0,
+            "weightMax": 1,
+            "active": 6
+          },
+          {
+            "t": 2000,
+            "treeVolume": 6,
+            "weightMin": 0,
+            "weightMax": 1,
+            "active": 6
+          }
+        ],
+        "finalWeights": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    "proof": "d log tau/dw_e=effective resistance R_e, sum w_e R_e=n-1. Replicator flow dot w_e=w_e(R_e-(n-1)/W) preserves budget, has d log tau/dt=sum w_e(R_e-mean)^2>=0. Zero edges invariant. Numerical exponentiated Euler update with step0.1 checked monotonic on three starts, not unconditional discrete-time theorem. Positive full-support optimum uniform complete, fixed tree support cannot create faces or edges. This shows a dynamical metric/weight selector but no spacetime selection; a physical locality penalty and incidence-changing law still missing."
+  },
+  "joint": {
+    "rows": [
+      {
+        "i": 0,
+        "frequencyPair": [
+          4,
+          4
+        ],
+        "filterValues": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "i": 1,
+        "frequencyPair": [
+          4,
+          16
+        ],
+        "filterValues": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "i": 2,
+        "frequencyPair": [
+          16,
+          4
+        ],
+        "filterValues": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "i": 3,
+        "frequencyPair": [
+          16,
+          16
+        ],
+        "filterValues": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "i": 4,
+        "frequencyPair": [
+          36,
+          4
+        ],
+        "filterValues": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "i": 5,
+        "frequencyPair": [
+          36,
+          16
+        ],
+        "filterValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "proof": "Two commuting Z-direction global controls with repeated individual frequencies but distinct joint tuples; their adjoint squares commute, and a product of separating univariate factors gives joint spectral projector on X_j from global X control. Neither control resolves any site on its own in this example; joint labels do. Commutators recover local M2. If tuples coincide this filter only isolates collective blocks. This is a supplied 3-control model, not spontaneous subsystem emergence."
+  }
+}
