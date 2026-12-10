@@ -326,3 +326,14 @@ def test_pass12839_mutau_texture_z3fn_and_apartment_tilings():
     assert len(til) == 10
     assert sorted(p for a in til for p in a["points"]) == list(range(40))
     assert sorted(l for a in til for l in a["lines"]) == list(range(40))
+
+def test_pass12840_seesaw_ergodicity_wilson():
+    d = load("explore_pass12840_seesaw_ergodicity_wilson.json")
+    s = d["seesaw_inverse_texture"]
+    assert s["SK_normal"]["chi2"] < 3 and 0.12 < s["SK_normal"]["sum_m_eV"] < 0.16
+    assert s["min_chi2_with_sum_cap_SK_normal"]["0.071"] > 100
+    p = d["panel_model_ergodicity"]
+    assert p["frozen_search_status"] == "INFEASIBLE" and p["random_2factors"]["flippable_min"] > 0 and p["tiling_flippable_octagons"] > 0
+    w = d["wilson_line_residual"]
+    assert w["residual_order"] == 9 and w["independent_couplings_Delta54"] == 2 and w["independent_couplings_with_WL"] == 9
+    assert 0.3 < w["fixed_point_higgs_pattern"]["0.01"]["median_m1_m2"] < 1
