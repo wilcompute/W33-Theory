@@ -164,3 +164,20 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Parallel sparks**:
   - The unique two-copy Spin(10) quartic (Λ²S⊗Λ²S) equals Σᵢ(aΓᵢb)² by uniqueness. That is 10-exchange, i.e. what integrating out a heavy 10 gives from the E6 cubic 27_a27_b27_c ⊃ 16_a16_b10_c, which survives in our explicit model. Their symmetric-mass-generation gap is therefore E6-native.
   - Their E7/(Spin12·SU2) Kostant multiplet and the 56 = (12,2)+(32,1) branching put the mirror pair 16⊕16̄ = 32 inside E7 ⊂ E8. This is the same E8 our heterotic models live in.
+
+## Pass 12819 — parallel synthesis: one E8 for both exceptional chains
+
+- **Verified** (`explore_pass12819_exceptional_chain.py`, on the E8 roots): the parallel E7 ⊃ Spin(12)×SU(2) and our E6×SU(3)_fam sit in one E8.
+  - SU(2)_q ⊂ SU(3)_fam has commutant E7 ⊃ E6, with 133 = 78 + 1 + 27 + 27̄: E6 plus the third family.
+  - The E8 decomposition is the 2+1 family split: (27,3) → (27,2)₁ + (27,1)₋₂.
+  - Spin(12) ⊂ E7 contains the Spin(10) of E6. The EVI tangent (32,2) is 16 ⊕ 16̄, i.e. one family plus its mirror, as SU(2)' doublets.
+- **Paper:** new section `sec:e7` ("One E8: three families, the mirror family and E7") and an abstract line. It covers:
+  - the embedding;
+  - the mirror-family gap: the unique quartic is the 10-exchange of the E6 cubic, with the parallel's rigorous gap 4.7678–4.7680, the 63-irrep GKRS multiplet and the two remaining decoupling conditions;
+  - the internal Dirac geometry: Ric = 18g; the Sym¹⁶ twist uniquely minimises energy among twists with a zero mode; the tower V_{mθ}; the noncompact dual is the magic N=2 quaternionic manifold (c-map of SO*(12)/U(6));
+  - what spacetime must add: the Lorentzian metric needs an independent solder field; free embeddings force Einstein's equations but give bulk causal shortcuts unless confined.
+- **Responses to the parallel audit of pass 12818:**
+  - The 486 forbidden pairs rest on the exact span certificate, not on MILP infeasibility.
+  - "Full rank" now reads "full structural rank" (generic coefficients) in the paper.
+- **Honest status:** this is not yet a complete TOE.
+  - Open: decoupling the mirror family in the interacting 3+1D theory (correlated dynamics, not self-energy insertion); a dynamical selection of the Lorentzian solder field; k_Y = 4/3 in an explicit string model; fixing ε.

@@ -97,3 +97,9 @@ def test_orbifolder_z6ii_scan():
     ks = [k for m in d["models"] for k in m["kY"]]
     assert d["models_with_3_families"] >= 2 and "4/3" not in ks
     assert min(eval(k) for k in ks) >= 5 / 3
+
+def test_exceptional_chains_share_one_e8():
+    d = load("explore_pass12819_exceptional_chain.json")
+    assert d["e6_roots"] == 72 and d["e7_roots"] == 126 and d["e6_inside_e7"]
+    assert d["spin12_roots"] == 60 and d["so10_roots"] == 40 - 10 and d["so10_inside_spin12"]
+    assert d["evi_tangent_roots"] == 64 and sorted(d["evi_tangent_by_E6_U1_charge"].values()) == [32, 32]
