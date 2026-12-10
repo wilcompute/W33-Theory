@@ -1,0 +1,61 @@
+{
+  "canonicalOctadOrbit": [
+    15946,
+    6012944,
+    10748325
+  ],
+  "intersectionSizes": [
+    0,
+    0,
+    0
+  ],
+  "disjoint": true,
+  "unionWeight": 24,
+  "otherOctadProfiles": {
+    "0,4,4": 12
+  },
+  "ringCoefficients": [
+    {
+      "L": 4,
+      "numerator": "5",
+      "denominator": "2",
+      "paths": "24",
+      "coefficient": 2.5
+    },
+    {
+      "L": 6,
+      "numerator": "63",
+      "denominator": "8",
+      "paths": "720",
+      "coefficient": 7.875
+    },
+    {
+      "L": 8,
+      "numerator": "429",
+      "denominator": "16",
+      "paths": "40320",
+      "coefficient": 26.8125
+    },
+    {
+      "L": 10,
+      "numerator": "12155",
+      "denominator": "128",
+      "paths": "3628800",
+      "coefficient": 94.9609375
+    },
+    {
+      "L": 12,
+      "numerator": "88179",
+      "denominator": "256",
+      "paths": "479001600",
+      "coefficient": 344.44921875
+    }
+  ],
+  "secondOrder": -80,
+  "fourthOrder": -46.66666666666667,
+  "counts": {
+    "eq": 160,
+    "opp": 320,
+    "non": 12240
+  }
+}
