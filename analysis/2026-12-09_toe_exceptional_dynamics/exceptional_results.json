@@ -1,0 +1,32 @@
+{
+  "roots": {
+    "D6": 60,
+    "A1": 2,
+    "E7": 126,
+    "E8": 240
+  },
+  "e7Closure": [
+    62,
+    92,
+    122,
+    126
+  ],
+  "all64SeedsClose": 64,
+  "spinorBracketTargets": {
+    "A1": 64,
+    "D6": 960
+  },
+  "minusculeBranch": {
+    "vector": 24,
+    "spinor": 32
+  },
+  "adjointSpinorParity": 0,
+  "minusculeSpinorParity": 1,
+  "e8Closure": [
+    128,
+    182,
+    236,
+    240
+  ],
+  "proof": "In standard E8 root lattice (doubled coordinates), E7 orthogonal to e7-e8 contains D6 plus A1 plus even chiral spinor doublet. Closure under addition of roots with inner product -1 generates E7 from D6 plus any opposite pair of spinor roots; E8 from E7 plus a mixed root and negative. The 56 weights are E8 roots with inner product +1 against removed root projected onto E7 hyperplane. They branch as opposite chirality32 and vector12 doublet. This is conditional root completion with supplied extra generator, not evidence that microscopic Spin12 has actual E7 dynamical symmetry. 32 alone cannot be the 56 in this embedding."
+}
