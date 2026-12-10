@@ -291,3 +291,13 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Parallel 6e294fadf:**
   - The W33 flat line signs factorise into 40 independent 8-state lines (8⁴⁰/2³⁹ = 2⁸¹ classes); quantum flips keep local flatness, but Wilson loops decay.
   - A symplectic Ky Fan theorem: positive local matter in a direct sum cannot remove the O(k³) slow graviton modes. Paper corrected: the induced Einstein term needs matter inside the constraint algebra (open step).
+
+## Pass 12828
+
+- **Induced graviton from matter in the constraints** (`explore_pass12828_induced_graviton.py`): coupling h_xy to the conserved T_xy of a lattice scalar gives χ ≈ χ₀ − Bk² + B′ω² with B, B′ > 0, so z = 1 is induced.
+  - But **c_g² = B/B′ depends on the regulator**: 0.417 (sine lattice), 1.41 (linear dispersion on the cubic zone), 1.57 (spherical spatial cutoff).
+  - On a spacetime-symmetric Euclidean lattice, τ ↔ z symmetry forces c_g² = 1 (numerically 1 − 10⁻¹²).
+  - **Common matter/gravity cone requires discrete-time dynamics with equal spacings** (e.g. constraint-preserving circuits).
+- **Rotor ≠ Steinberg** (`explore_pass12828_rotor_and_c2.py`): the rotor is the fully symmetric S = 40 ferromagnetic multiplet (Laplacian 0, 10²⁴, 16¹⁵, gap 10J), with trivial automorphism action; Steinberg is irreducible and nontrivial. The 81 = 81 match is numerical (q = 3 only).
+  - Apartments: 1620, and 1620·8/160 = 81 apartments per chamber (the Steinberg dimension).
+- **C2 residue principle:** the Z^d edge link is the (d−1)-cross-polytope boundary, a C2 apartment (square) only for d = 3. "Edge residues of space have W33's Coxeter type C2" gives 4 squares per edge and d = 3 together. A principle to derive, but it ties the dimension to the internal building type.

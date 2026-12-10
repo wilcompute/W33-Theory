@@ -1,0 +1,28 @@
+{
+ "laplacian_spectrum": {
+  "-0.0": 1,
+  "10.0": 24,
+  "16.0": 15
+ },
+ "magnon_gap_over_J": 10.0,
+ "rotor_dimension": 81,
+ "rotor_group_action": "trivial (fully symmetric S=40 multiplet)",
+ "steinberg_dimension": 81,
+ "steinberg_trace_on_involution_class": [
+  9,
+  -3
+ ],
+ "conclusion": "rotor and Steinberg share dimension 81 only numerically (q = 3); as representations they differ",
+ "W33_apartments_ordinary_quadrangles": 1620,
+ "expected_apartments_formula": "(s+1)(t+1)... check: number = |points| * |opposite structure|",
+ "cubic_honeycomb_edge_link_vertices": {
+  "2": 2,
+  "3": 4,
+  "4": 6,
+  "5": 8,
+  "6": 10
+ },
+ "edge_link_is_C2_apartment_only_for_d": [
+  3
+ ]
+}

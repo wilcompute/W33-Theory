@@ -1,0 +1,36 @@
+{
+ "n=64": {
+  "chi0": 0.20919175545084068,
+  "B": 0.003807621242024605,
+  "Bprime": 0.009144524689519427,
+  "c_g_squared": 0.41638263018618493
+ },
+ "n=96": {
+  "chi0": 0.20919170697213169,
+  "B": 0.003812836367045324,
+  "Bprime": 0.009143427821900472,
+  "c_g_squared": 0.4170029491470105
+ },
+ "n=128": {
+  "chi0": 0.20919169882084243,
+  "B": 0.003813415132536412,
+  "Bprime": 0.009143337211692247,
+  "c_g_squared": 0.41707038078612285
+ },
+ "reading": "B > 0: matter loops induce a positive k^2 gradient term (and B' > 0 a kinetic term), so the TT graviton is relativistic (z=1) at small k. c_g^2 = B/B' differs from 1 by the lattice anisotropy of UV-dominated loops: the common light cone must be fixed by the lattice dispersion of matter, not automatic.",
+ "slac_cube": {
+  "B": 0.009793296842153241,
+  "Bprime": 0.006948998455957865,
+  "c_g_squared": 1.4093105508976995
+ },
+ "spherical": {
+  "B": 0.006544225986782059,
+  "Bprime": 0.0041715261404895445,
+  "c_g_squared": 1.5687846045749743
+ },
+ "euclidean_4d": {
+  "coef_p0sq": 0.004205334361181977,
+  "coef_pzsq": 0.004205334361176426,
+  "c_g_squared": 0.99999999999868
+ }
+}

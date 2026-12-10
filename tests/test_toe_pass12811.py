@@ -197,3 +197,13 @@ def test_pass12827_steinberg_flatness_cosets():
     assert f["linear_window"]["window_exists"] and f["regge"]["lambda_c_vs_tree"] < 0.01
     c = load("explore_pass12827_coset_search.json")
     assert c["n_solutions"] == 0 and c["control_c1"]
+
+def test_pass12828_induced_graviton_rotor_c2():
+    g = load("explore_pass12828_induced_graviton.json")
+    assert g["n=128"]["B"] > 0 and g["n=128"]["Bprime"] > 0
+    assert abs(g["n=128"]["c_g_squared"] - 0.417) < 0.01
+    assert abs(g["euclidean_4d"]["c_g_squared"] - 1) < 1e-9
+    assert g["slac_cube"]["c_g_squared"] > 1.3 and g["spherical"]["c_g_squared"] > 1.5
+    r = load("explore_pass12828_rotor_and_c2.json")
+    assert r["magnon_gap_over_J"] == 10.0 and r["W33_apartments_ordinary_quadrangles"] == 1620
+    assert 1620 * 8 // 160 == 81 and r["edge_link_is_C2_apartment_only_for_d"] == [3]
