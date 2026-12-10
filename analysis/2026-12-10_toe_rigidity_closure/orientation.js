@@ -10,12 +10,16 @@ let N=flags.length,A=R(4).map(()=>new Int32Array(N).fill(-1));for(let j of R(4))
 if(witness)return {label,op,flags:N,witness};
 
 let NN=2*N, Rg=R(4).map(i=>R(NN).map(x=>2*A[i][Math.floor(x/2)]+(1-x%2)));
-let comp=[];for(let i of R(4)){let a=new Int32Array(NN).fill(-1),n=0;for(let f of R(NN))if(a[f]<0){let Q=[f];a[f]=n;for(let x of Q)for(let j of R(4))if(j!==i&&a[Rg[j][x]]<0){a[Rg[j][x]]=n;Q.push(Rg[j][x])}n++}comp.push({a,n})}
-let offsets=R(4).map(i=>comp.slice(0,i).reduce((s,x)=>s+x.n,0)),vcount=comp.reduce((s,x)=>s+x.n,0),facets=R(NN).map(f=>R(4).map(i=>offsets[i]+comp[i].a[f])),edges=new Map(),tri=new Map();for(let f of facets){for(let i of R(4))for(let j of R(i)){let a=f[j],b=f[i],k=a+","+b;if(!edges.has(k))edges.set(k,[a,b,edges.size]);for(let l of R(j)){let t=[f[l],a,b],k=t.join();if(!tri.has(k))tri.set(k,t)}}}
-let adj=R(vcount).map(()=>[]);for(let [a,b,i] of edges.values()){adj[a].push([b,i]);adj[b].push([a,i])}let seen=new Set([0]),tree=new Set();for(let a of seen)for(let [b,i] of adj[a])if(!seen.has(b)){seen.add(b);tree.add(i)}ck(seen.size===vcount,"connected");
-let rel=[...tri.values()].map(([a,b,c])=>[[edges.get(a+","+b)[2],1],[edges.get(b+","+c)[2],1],[edges.get(a+","+c)[2],-1]].filter(([i])=>!tree.has(i)));
-let piv=new Map(),nonunits=0;for(let rr of rel){let r=new Map(rr);while(r.size){let i=-1;for(let j of r.keys())if(j>i)i=j;let x=r.get(i),b=piv.get(i);if(!b){if(Math.abs(x)!==1){nonunits++;break}for(let [j,y] of r)r.set(j,x*y);piv.set(i,r);break}for(let [j,y] of b){let z=(r.get(j)||0)-x*y;ck(Number.isSafeInteger(z),"safe");if(z)r.set(j,z);else r.delete(j)}}}
-let freeRank=edges.size-tree.size-piv.size;return {label,op,verticesByRank:comp.map(x=>x.n),simplices:[vcount,edges.size,tri.size,NN],uniqueTetrahedra:new Set(facets.map(f=>f.join())).size,chi:vcount-edges.size+tri.size-NN,unimodularPivots:piv.size,H1GeneratorUpperBound:freeRank,nonunitRows:nonunits}
+
+let comp=R(16).map(mask=>{let a=new Int32Array(NN).fill(-1),reps=[];for(let f of R(NN))if(a[f]<0){let Q=[f];a[f]=reps.length;reps.push(f);for(let x of Q)for(let j of R(4))if(!(mask>>j&1)&&a[Rg[j][x]]<0){a[Rg[j][x]]=a[f];Q.push(Rg[j][x])}}return {a,reps}});
+let masks=R(16).filter(x=>x),offset={},counts=R(4).map(i=>masks.filter(m=>pop(m)===i+1).reduce((s,m)=>(offset[m]=s,s+comp[m].reps.length),0)),edges=[],tri=[];
+for(let m of masks)if(pop(m)===2){let bits=R(4).filter(i=>m>>i&1);for(let f of comp[m].reps)edges.push(bits.map(i=>offset[1<<i]+comp[1<<i].a[f]))}
+for(let m of masks)if(pop(m)===3){let bits=R(4).filter(i=>m>>i&1);for(let f of comp[m].reps)tri.push(bits.map((i,j)=>{let b=m^(1<<i);return [offset[b]+comp[b].a[f],j%2?-1:1]}))}
+let adj=R(counts[0]).map(()=>[]);for(let [i,[a,b]] of edges.entries()){adj[a].push([b,i]);adj[b].push([a,i])}let seen=new Set([0]),tree=new Set();for(let a of seen)for(let [b,i] of adj[a])if(!seen.has(b)){seen.add(b);tree.add(i)}ck(seen.size===counts[0],"connected");
+let rel=tri.map(t=>t.filter(([i])=>!tree.has(i))),piv=new Map(),nonunits=0,max=0;for(let rr of rel){let r=new Map(rr);while(r.size){let i=-1;for(let j of r.keys())if(j>i)i=j;let x=r.get(i),b=piv.get(i);max=Math.max(max,Math.abs(x));if(!b){if(Math.abs(x)!==1){nonunits++;break}for(let [j,y] of r)r.set(j,x*y);piv.set(i,r);break}for(let [j,y] of b){let z=(r.get(j)||0)-x*y;ck(Number.isSafeInteger(z),"safe");if(z)r.set(j,z);else r.delete(j)}}}
+let chi=counts[0]-counts[1]+counts[2]-counts[3];ck(chi===0,"orientable closed Euler");let freeRank=edges.length-tree.size-piv.size;
+let p=101,md=x=>(x%p+p)%p,mp=new Map();for(let rr of rel){let r=new Map(rr.map(([i,x])=>[i,md(x)]));while(r.size){let i=-1;for(let j of r.keys())if(j>i)i=j;let x=r.get(i),b=mp.get(i);if(!b){let z=R(p).find(y=>md(x*y)===1);for(let [j,y] of r)r.set(j,md(z*y));mp.set(i,r);break}for(let [j,y] of b){let z=md((r.get(j)||0)-x*y);if(z)r.set(j,z);else r.delete(j)}}}
+return {label,op,simplices:counts,chi,unimodularPivots:piv.size,H1GeneratorUpperBound:freeRank,H1Mod101:edges.length-tree.size-mp.size,nonunitRows:nonunits,maxCoeff:max}
 })
 }
 console.log(JSON.stringify(posets(input,data.filter(x=>x.op==="base")),null,2));
