@@ -267,3 +267,11 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - **Correction:** the earlier claim that tensor links are the "natural z = 1 carrier" is removed. z = 1 comes from the matter-induced Sakharov √g R (Λ²Σ/2π, Σ = 170.5), dominant below the cutoff, Hořava-style.
 - **Spin structure:** the lattice translation quotient gives Ramond by default; NS needs a (−1)^F seam holonomy, i.e. a dynamical Z₂ coupled to fermion parity. Added to the paper.
 - Parallel 94c882064: ordered Z2 Higgs on the (−1)^F holonomy makes twists cost 2J N/L_i, so periodic transport is selected for J > J_c ~ W⁻³ (cited in paper). Also: finite-density spin-one exchange encoding with size-independent gap; oscillator spectral convergence proof; curvature correlator; E6×SU5_F singlet repair.
+
+## Pass 12826
+
+- **W33 natively carries flat Z₂ holonomies** (`explore_pass12826_w33_z2_cohomology.py`): the clique complex (40, 240, 160, 40) has Betti numbers (1, 81, 0, 0) over F₂, F₃, F₅ and F₇ (free, consistent with a wedge of 81 circles). So there are 2⁸¹ flat Z₂ connections.
+  - b₁ = 240 − 40 + 1 − 3·40 = 81 = 2·40 + 1, the dimension of the spin-40 rotor representation.
+  - This supplies the Z₂ field for the Higgs-selected periodic spin structure (paper).
+- **Crossover** (`explore_pass12826_crossover_and_complement.py`): ω² ≈ k²(1 + ηk²/M̄²)², so k* = M̄/√η. With M̄a = 12.8, z = 3 lies above the link cutoff unless η = Ja > 164. The graviton is relativistic across the whole lattice band.
+- **SU(6)₅ complement:** c_X = 23/11. No product of ≤ 4 unitary minimal models or Z_k parafermions (p, k < 200) gives it; the controls c = 1 and 8/5 are recovered.

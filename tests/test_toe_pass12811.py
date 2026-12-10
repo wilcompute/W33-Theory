@@ -180,3 +180,10 @@ def test_pass12825_embedding_integer_code_lifshitz():
                 assert v["logical"] == v["two_L3_plus_4"] and v["logical"] - v["Z_logicals_from_local_Riemann"] == 6
     z = load("explore_pass12825_lifshitz.json")
     assert abs(z["small_k_exponent_z"] - 3) < 0.01
+
+def test_pass12826_w33_cohomology_crossover_complement():
+    w = load("explore_pass12826_w33_z2_cohomology.json")
+    assert w["f_vector"] == [40, 240, 160, 40] and w["euler"] == -80
+    assert all(w[f"betti_F{p}"] == [1, 81, 0, 0] for p in (2, 3, 5, 7))
+    c = load("explore_pass12826_crossover_and_complement.json")
+    assert c["n_found"] == 0 and 160 < c["crossover"]["eta_max_for_z3_above_cutoff"] < 170
