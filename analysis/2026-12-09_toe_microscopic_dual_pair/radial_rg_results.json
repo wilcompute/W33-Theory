@@ -831,8 +831,14 @@
         ],
         "zeroMode": 0,
         "transverse": [
-          null,
-          null
+          {
+            "re": -0.08666666666666667,
+            "im": 0.006666666666666711
+          },
+          {
+            "re": -0.08666666666666667,
+            "im": -0.006666666666666711
+          }
         ],
         "finiteDifferenceResidual": 3.353012312246051e-12
       },
@@ -858,8 +864,14 @@
         ],
         "zeroMode": 0,
         "transverse": [
-          null,
-          null
+          {
+            "re": -0.1,
+            "im": 0.006666666666666646
+          },
+          {
+            "re": -0.1,
+            "im": -0.006666666666666646
+          }
         ],
         "finiteDifferenceResidual": 3.353012312246051e-12
       },
@@ -885,8 +897,14 @@
         ],
         "zeroMode": 0,
         "transverse": [
-          null,
-          null
+          {
+            "re": -0.14333333333333334,
+            "im": 0.012909944487358016
+          },
+          {
+            "re": -0.14333333333333334,
+            "im": -0.012909944487358016
+          }
         ],
         "finiteDifferenceResidual": 3.383002211698738e-12
       },
@@ -912,12 +930,18 @@
         ],
         "zeroMode": 0,
         "transverse": [
-          null,
-          null
+          {
+            "re": -0.15666666666666668,
+            "im": 0.015986105077709017
+          },
+          {
+            "re": -0.15666666666666668,
+            "im": -0.015986105077709017
+          }
         ],
         "finiteDifferenceResidual": 3.383002211698738e-12
       }
     ],
-    "proof": "Integrate published one-loop Roy-Juricic-Herbut 2016 beta functions for vF,vB,c,alphaF. D=2 fixed photon speed, fixed supplied Yukawa g²=.03 as in paper's critical-velocity approximation; D=3 gauge-only g²=0 with marginal alpha running, not full running Yukawa. RK4 dt=.002. Local Jacobian at common velocity with frozen positive g²,alpha is negative directed Laplacian; c flow present D3. All positive coefficients, one zero common-speed direction, two strictly negative transverse eigenvalues for connected coupling graph. Numerical finite difference checks; not proof full RG fixed point with couplings running, and no chiral gauge construction. Source https://arxiv.org/html/1510.07650 equations 11-14."
+    "proof": "Integrate published one-loop Roy-Juricic-Herbut 2016 beta functions for vF,vB,c,alphaF. D=2 fixed photon speed, fixed supplied Yukawa g²=.03 as in paper's critical-velocity approximation; D=3 gauge-only g²=0 with marginal alpha running, not full running Yukawa. RK4 dt=.002. Local Jacobian at common velocity with frozen positive g²,alpha is negative directed Laplacian; c flow present D3. All positive coefficients, one zero common-speed direction, two transverse eigenvalues with strictly negative real parts for connected coupling graph. Numerical finite difference checks; not proof full RG fixed point with couplings running, and no chiral gauge construction. Source https://arxiv.org/html/1510.07650 equations 11-14."
   }
 }
