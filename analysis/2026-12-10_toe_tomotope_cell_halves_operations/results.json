@@ -1,0 +1,518 @@
+{
+  "cells": [
+    {
+      "type": 4,
+      "f": [
+        13,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        1,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": 3,
+      "f": [
+        14,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        0,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "type": 3,
+      "f": [
+        14,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        0,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "type": 4,
+      "f": [
+        13,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        1,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": 3,
+      "f": [
+        14,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        0,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "type": 3,
+      "f": [
+        14,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        0,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "type": 4,
+      "f": [
+        13,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        1,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": 4,
+      "f": [
+        13,
+        36,
+        24
+      ],
+      "betti2": [
+        1,
+        1,
+        1
+      ],
+      "betti3": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "cellCrossingFlags": [
+    [
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6,
+      6
+    ],
+    [
+      6,
+      6,
+      6,
+      6
+    ]
+  ],
+  "barycentric": {
+    "f": [
+      40,
+      228,
+      384,
+      192
+    ],
+    "betti2": [
+      1,
+      0,
+      4,
+      1
+    ],
+    "betti3": [
+      1,
+      0,
+      3,
+      0
+    ],
+    "chi": 4,
+    "orientable": false
+  },
+  "wythoffCandidates": [
+    {
+      "active": [
+        0
+      ],
+      "faces": [
+        [
+          {
+            "mask": 0,
+            "subgroup": 14,
+            "count": 4
+          }
+        ],
+        [
+          {
+            "mask": 1,
+            "subgroup": 13,
+            "count": 12
+          }
+        ],
+        [
+          {
+            "mask": 3,
+            "subgroup": 11,
+            "count": 16
+          }
+        ],
+        [
+          {
+            "mask": 7,
+            "subgroup": 7,
+            "count": 8
+          }
+        ]
+      ],
+      "f": [
+        4,
+        12,
+        16,
+        8
+      ]
+    },
+    {
+      "active": [
+        1
+      ],
+      "faces": [
+        [
+          {
+            "mask": 0,
+            "subgroup": 13,
+            "count": 12
+          }
+        ],
+        [
+          {
+            "mask": 2,
+            "subgroup": 10,
+            "count": 48
+          }
+        ],
+        [
+          {
+            "mask": 3,
+            "subgroup": 11,
+            "count": 16
+          },
+          {
+            "mask": 6,
+            "subgroup": 6,
+            "count": 28
+          }
+        ],
+        [
+          {
+            "mask": 7,
+            "subgroup": 7,
+            "count": 8
+          },
+          {
+            "mask": 14,
+            "subgroup": 14,
+            "count": 4
+          }
+        ]
+      ],
+      "f": [
+        12,
+        48,
+        44,
+        12
+      ]
+    },
+    {
+      "active": [
+        0,
+        1
+      ],
+      "faces": [
+        [
+          {
+            "mask": 0,
+            "subgroup": 12,
+            "count": 24
+          }
+        ],
+        [
+          {
+            "mask": 1,
+            "subgroup": 13,
+            "count": 12
+          },
+          {
+            "mask": 2,
+            "subgroup": 10,
+            "count": 48
+          }
+        ],
+        [
+          {
+            "mask": 3,
+            "subgroup": 11,
+            "count": 16
+          },
+          {
+            "mask": 6,
+            "subgroup": 6,
+            "count": 28
+          }
+        ],
+        [
+          {
+            "mask": 7,
+            "subgroup": 7,
+            "count": 8
+          },
+          {
+            "mask": 14,
+            "subgroup": 14,
+            "count": 4
+          }
+        ]
+      ],
+      "f": [
+        24,
+        60,
+        44,
+        12
+      ]
+    },
+    {
+      "active": [
+        0,
+        3
+      ],
+      "faces": [
+        [
+          {
+            "mask": 0,
+            "subgroup": 6,
+            "count": 28
+          }
+        ],
+        [
+          {
+            "mask": 1,
+            "subgroup": 5,
+            "count": 48
+          },
+          {
+            "mask": 8,
+            "subgroup": 10,
+            "count": 48
+          }
+        ],
+        [
+          {
+            "mask": 3,
+            "subgroup": 3,
+            "count": 32
+          },
+          {
+            "mask": 9,
+            "subgroup": 9,
+            "count": 48
+          },
+          {
+            "mask": 12,
+            "subgroup": 12,
+            "count": 24
+          }
+        ],
+        [
+          {
+            "mask": 7,
+            "subgroup": 7,
+            "count": 8
+          },
+          {
+            "mask": 11,
+            "subgroup": 11,
+            "count": 16
+          },
+          {
+            "mask": 13,
+            "subgroup": 13,
+            "count": 12
+          },
+          {
+            "mask": 14,
+            "subgroup": 14,
+            "count": 4
+          }
+        ]
+      ],
+      "f": [
+        28,
+        96,
+        104,
+        40
+      ]
+    },
+    {
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "faces": [
+        [
+          {
+            "mask": 0,
+            "subgroup": 0,
+            "count": 192
+          }
+        ],
+        [
+          {
+            "mask": 1,
+            "subgroup": 1,
+            "count": 96
+          },
+          {
+            "mask": 2,
+            "subgroup": 2,
+            "count": 96
+          },
+          {
+            "mask": 4,
+            "subgroup": 4,
+            "count": 96
+          },
+          {
+            "mask": 8,
+            "subgroup": 8,
+            "count": 96
+          }
+        ],
+        [
+          {
+            "mask": 3,
+            "subgroup": 3,
+            "count": 32
+          },
+          {
+            "mask": 5,
+            "subgroup": 5,
+            "count": 48
+          },
+          {
+            "mask": 6,
+            "subgroup": 6,
+            "count": 28
+          },
+          {
+            "mask": 9,
+            "subgroup": 9,
+            "count": 48
+          },
+          {
+            "mask": 10,
+            "subgroup": 10,
+            "count": 48
+          },
+          {
+            "mask": 12,
+            "subgroup": 12,
+            "count": 24
+          }
+        ],
+        [
+          {
+            "mask": 7,
+            "subgroup": 7,
+            "count": 8
+          },
+          {
+            "mask": 11,
+            "subgroup": 11,
+            "count": 16
+          },
+          {
+            "mask": 13,
+            "subgroup": 13,
+            "count": 12
+          },
+          {
+            "mask": 14,
+            "subgroup": 14,
+            "count": 4
+          }
+        ]
+      ],
+      "f": [
+        192,
+        384,
+        228,
+        40
+      ]
+    }
+  ]
+}
