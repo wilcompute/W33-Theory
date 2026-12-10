@@ -1,0 +1,209 @@
+{
+  "chars": [
+    {
+      "p": 11,
+      "dimension": 10,
+      "characterNorm": 1,
+      "FrobeniusSchurSum": 1,
+      "invariantAlternatingForms": 0,
+      "invariantSymmetricForms": 1
+    },
+    {
+      "p": 19,
+      "dimension": 56,
+      "characterNorm": 3,
+      "FrobeniusSchurSum": 3,
+      "invariantAlternatingForms": 0,
+      "invariantSymmetricForms": 3
+    }
+  ],
+  "gateTeleportation": [
+    {
+      "outcome": 0,
+      "Z": [],
+      "CZ": [],
+      "global": 0
+    },
+    {
+      "outcome": 1,
+      "Z": [],
+      "CZ": [
+        [
+          1,
+          2
+        ]
+      ],
+      "global": 0
+    },
+    {
+      "outcome": 2,
+      "Z": [],
+      "CZ": [
+        [
+          0,
+          2
+        ]
+      ],
+      "global": 0
+    },
+    {
+      "outcome": 3,
+      "Z": [
+        2
+      ],
+      "CZ": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "global": 0
+    },
+    {
+      "outcome": 4,
+      "Z": [],
+      "CZ": [
+        [
+          0,
+          1
+        ]
+      ],
+      "global": 0
+    },
+    {
+      "outcome": 5,
+      "Z": [
+        1
+      ],
+      "CZ": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "global": 0
+    },
+    {
+      "outcome": 6,
+      "Z": [
+        0
+      ],
+      "CZ": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "global": 0
+    },
+    {
+      "outcome": 7,
+      "Z": [
+        0,
+        1,
+        2
+      ],
+      "CZ": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "global": 1
+    }
+  ],
+  "measurementCNOT": [
+    {
+      "zz": 0,
+      "xx": 0,
+      "za": 0,
+      "Zcontrol": 0,
+      "Xtarget": 0,
+      "global": 1
+    },
+    {
+      "zz": 0,
+      "xx": 0,
+      "za": 1,
+      "Zcontrol": 0,
+      "Xtarget": 1,
+      "global": 1
+    },
+    {
+      "zz": 0,
+      "xx": 1,
+      "za": 0,
+      "Zcontrol": 1,
+      "Xtarget": 0,
+      "global": 1
+    },
+    {
+      "zz": 0,
+      "xx": 1,
+      "za": 1,
+      "Zcontrol": 1,
+      "Xtarget": 1,
+      "global": -1
+    },
+    {
+      "zz": 1,
+      "xx": 0,
+      "za": 0,
+      "Zcontrol": 0,
+      "Xtarget": 1,
+      "global": 1
+    },
+    {
+      "zz": 1,
+      "xx": 0,
+      "za": 1,
+      "Zcontrol": 0,
+      "Xtarget": 0,
+      "global": 1
+    },
+    {
+      "zz": 1,
+      "xx": 1,
+      "za": 0,
+      "Zcontrol": 1,
+      "Xtarget": 1,
+      "global": -1
+    },
+    {
+      "zz": 1,
+      "xx": 1,
+      "za": 1,
+      "Zcontrol": 1,
+      "Xtarget": 0,
+      "global": 1
+    }
+  ],
+  "offlineParityCompute": {
+    "CNOTs": 34,
+    "CCZ": 1,
+    "depth": 19,
+    "ancillas": 3
+  },
+  "onlineTransversalCNOTs": 141,
+  "resourceNotes": "One encoded CCZ state, data-control CNOT into identical-code ancilla, measure ancilla Z and decode. Conditional corrections mixed CZ and Z via Pauli measurements. Full resource preparation/distillation and syndrome noise not verified."
+}
