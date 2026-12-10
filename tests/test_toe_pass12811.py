@@ -281,3 +281,15 @@ def test_pass12835_flavour_falsification_delta54_scheme():
     assert d["Delta54_order"] == 54 and d["Delta54_inside_clifford"] and d["index"] == 12.0
     w = load("explore_pass12835_lattice_massive_weight.json")
     assert w["large_mu_power"] < -4
+
+def test_pass12836_cp_yukawa_anomaly():
+    d = load("explore_pass12836_cp_yukawa_anomaly.json")
+    mt = d["mu_tau_reflection"]
+    assert abs(mt["s23sq_values"][0] - 0.5) < 1e-6 and abs(mt["s23sq_values"][1] - 0.5) < 1e-6
+    assert mt["abs_sin_delta_when_s13_gt_0_01"][0] > 0.9999
+    y = d["yukawa_texture"]
+    assert y["h=(1,0,0)"] == [0.1, 0.1, 1.0] and y["generic_h_min_ratio_m1_over_m3_median"] > 0.1
+    r = y["hierarchical_vev_mass_ratios"]["eps=0.05,b=0.001"]
+    assert abs(r[1] - 0.05) < 0.001 and abs(r[0] - 0.0025) < 0.0003
+    t = d["trace_anomaly"]
+    assert abs(t["a"] - 20.4375) < 1e-9 and abs(t["c"] - 24.875) < 1e-9 and 0.5 < t["a_over_c"] < 1.5

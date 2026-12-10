@@ -371,3 +371,13 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
 - **Orbifold Δ(54) inside** (`explore_pass12835_orbifold_delta54.py`): the families at the 3 fixed points of the Wilson-line-free torus carry Δ(54) = ⟨X, Z, P⟩ (Kobayashi et al.), which is ⊂ Clifford(648) with index 12 = |A4|. The viable flavour group is at most Δ(54), with the A4 extension broken (loopholes: generalized CP, further breaking).
 - **Scheme caveat** (`explore_pass12835_lattice_massive_weight.py`): the lattice massive weight decays as a power, ≈ μ^(−5.3), vs the exponential proper-time weight, so the string tower can't be summed in the lattice scheme. The 0.91 M_s closure is proper-time specific; induced G is not scheme-independent. Paper updated.
 - Parallel 07f841e80: the C3 roots generate D3 = FCC (coroots give Z³), so the Casimir-selected FCC is the C3 root lattice of the W33-edge building; FCC is the unique signed-permutation-invariant index-2 sublattice; global FCC Epstein minimisation for s > 3/2 reported (Luo–Wei); SUSY E6 alternative with complete AF. All added to the paper. Also: finite-oscillator shears; Golay subsystem (Bacon–Shor) code.
+
+## Pass 12836
+
+- **Parallel bd71b4a3a / e87ea45ca (read):** affine C3 Coxeter sign characters nontrivial on translations evaluate t_v as (ε₀ε₃)^Σv, so their common kernel is D3 = FCC, an intrinsic origin of FCC parity. Two of them give normalizable mixed-sign Hecke states (exact norm 112/3). Added to the paper.
+- **Generalised CP** (`explore_pass12836_cp_yukawa_anomaly.py`): Δ(54) Z3 (clock) × Z2 gives θ13 = 0 (excluded). P as CP gives μ–τ reflection: θ23 = 45° and |sin δ| = 1 exactly (verified on random matrices).
+  - vs NuFIT 6.0 without SK: 4.5σ (θ23), 4.8σ (δ). With SK: 1.8σ, 2.2σ. DUNE/Hyper-K decide.
+- **Δ(54) Yukawa texture:** two cubic invariants Σφ³ and φ₀φ₁φ₂ (= orbifold selection rule).
+  - Aligned vev gives (a, b, b), the one-heavy texture; symmetric vev gives (a+2b, a−b, a−b); generic vev has no hierarchy (median m1/m3 = 0.23).
+  - A hierarchical vev (1, ε, ε²) with b ≪ aε² gives a(1, ε, ε²), i.e. m1m3 ≈ m2². Up quarks within a factor of a few; down quarks and leptons not. So hierarchy is an input.
+- **Scheme-independent sector:** trace anomaly a = 20.44, c = 24.88, a/c = 0.82, inside the Hofman–Maldacena N=1 window. These fix the universal log running of Weyl² and Euler couplings.
