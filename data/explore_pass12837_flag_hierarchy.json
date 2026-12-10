@@ -1,0 +1,27 @@
+{
+ "flag_order3_elements": 144,
+ "eps=0.1": {
+  "median_m1_over_m3": 0.39528257744198214,
+  "min_m1_over_m3": 0.23051232225595705,
+  "median_m2_over_m3": 0.5590424734675721,
+  "min_m2_over_m3": 0.4667891570226436
+ },
+ "eps=0.03": {
+  "median_m1_over_m3": 0.35999564508110077,
+  "min_m1_over_m3": 0.31193693800261735,
+  "median_m2_over_m3": 0.5411184753654725,
+  "min_m2_over_m3": 0.5129561226285898
+ },
+ "eps=0.01": {
+  "median_m1_over_m3": 0.35136584203069154,
+  "min_m1_over_m3": 0.33547101905483306,
+  "median_m2_over_m3": 0.5351963507179596,
+  "min_m2_over_m3": 0.5257632679214768
+ },
+ "reading": "the flag Z3 eigenvectors are spread over all three fixed points with fixed weights (0.712, 0.202, 0.086; not mutually unbiased), so Froggatt-Nielsen suppression in the flag basis does not produce a fixed-point hierarchy: m1/m3 -> 0.35, m2/m3 -> 0.53 as eps -> 0",
+ "clock_overlap_min_max": [
+  0.08592426701047993,
+  0.7123860142010867
+ ],
+ "all_mutually_unbiased": false
+}

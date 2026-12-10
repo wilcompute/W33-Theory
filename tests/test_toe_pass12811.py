@@ -293,3 +293,13 @@ def test_pass12836_cp_yukawa_anomaly():
     assert abs(r[1] - 0.05) < 0.001 and abs(r[0] - 0.0025) < 0.0003
     t = d["trace_anomaly"]
     assert abs(t["a"] - 20.4375) < 1e-9 and abs(t["c"] - 24.875) < 1e-9 and 0.5 < t["a_over_c"] < 1.5
+
+def test_pass12837_cp_flag_ghost():
+    c = load("explore_pass12837_generalised_cp.json")
+    assert c["consistent_CP_count"] == 108
+    assert c["classes"]["CP-conserving: delta in {0, pi}, angles free"] == 162
+    assert c["classes"]["mu-tau reflection: theta23 = 45 deg, |sin delta| = 1"] == 54
+    f = load("explore_pass12837_flag_hierarchy.json")
+    assert f["flag_order3_elements"] == 144 and f["eps=0.01"]["min_m1_over_m3"] > 0.3 and not f["all_mutually_unbiased"]
+    g = load("explore_pass12837_weyl_ghost.json")
+    assert g["link_scale_Mbar_a_12.8"]["safety_factor"] > 500 and g["lattice_light_Mbar_a_3.7"]["safety_factor"] > 50

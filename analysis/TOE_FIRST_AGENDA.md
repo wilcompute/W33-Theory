@@ -381,3 +381,14 @@ Caveat: orbifold spectra are N=1 supersymmetric. Using the non-SUSY running assu
   - Aligned vev gives (a, b, b), the one-heavy texture; symmetric vev gives (a+2b, a−b, a−b); generic vev has no hierarchy (median m1/m3 = 0.23).
   - A hierarchical vev (1, ε, ε²) with b ≪ aε² gives a(1, ε, ε²), i.e. m1m3 ≈ m2². Up quarks within a factor of a few; down quarks and leptons not. So hierarchy is an input.
 - **Scheme-independent sector:** trace anomaly a = 20.44, c = 24.88, a/c = 0.82, inside the Hofman–Maldacena N=1 window. These fix the universal log running of Weyl² and Euler couplings.
+
+## Pass 12837
+
+- **All generalised CP of Δ(54)** (`explore_pass12837_generalised_cp.py`): 108 consistent CP transformations within Clifford(648). Over 648 (CP, row-assignment) cases:
+  - 162 CP-conserving (δ ∈ {0, π}, angles free);
+  - 54 μ–τ reflection;
+  - 432 unconstrained.
+  - **Viable sharp prediction: δ = π** (0.15σ NuFIT without SK, 0.8σ with SK). DUNE/Hyper-K test it.
+- **Flag Froggatt–Nielsen** (`explore_pass12837_flag_hierarchy.py`): the 144 order-3 SL(2,3)-type flag elements have eigenvectors spread over the fixed points with weights (0.712, 0.202, 0.086), not mutually unbiased (an earlier note was corrected). FN in that basis gives m1/m3 → 0.35, m2/m3 → 0.53: no hierarchy. The family hierarchy remains an input.
+- **Weyl ghost** (`explore_pass12837_weyl_ghost.py`): a ghost below the cutoff requires c ≥ 4π²e (M̄/Λ)², i.e. 1.8×10⁴ (link) or 1.5×10³ (lattice), vs c = 24.9. Safe by factors of 700 / 60.
+- Parallel 19fff5493 … 108082330 (tomotope / Golay combinatorics): no bearing on the paper.
