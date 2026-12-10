@@ -1,0 +1,13 @@
+"use strict";
+const E={"row":{"basis":[104475,691273,4326966,6562569,1353865,8675373],"requirements":[[8],[4,4],[4,2,2,0],[4,2,0,0,0,0,2,0],[2,2,0,0,0,0,0,0,0,0,0,0,2,2,0,0],[2,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0]],"trials":[1,2,24,206,646,380],"aborted":false,"map":[5,10,4,8,11,16,6,21,19,14,1,0,9,7,17,2,12,3,18,13,23,20,15,22],"targetBasis":[7973,8559,117786,1884576,10748325,4653488],"compressed":{"pairIncidence":{"1":54,"3":12},"odd":1536},"pairs":[[0,3],[1,4],[2,5],[6,19],[7,20],[8,21],[9,22],[10,17],[11,15],[12,16],[13,18],[14,23]]}},G=[11415553,14442498,1503236,3006472,6012944,10072096,11755584,15122560,6533376,15290880,8164352,14096384,7973,8559,17118,34236,68472,133589,265359,525883,1051766,2099145,4198290,8391395];
+function verify(E,G){
+const ck=(x,m)=>{if(!x)throw Error(m)},I=n=>Array.from({length:n},(_,i)=>i),pop=x=>{let n=0;while(x){x&=x-1;n++}return n},words=A=>{let w=new Set([0]);for(let x of A)for(let y of [...w])w.add(x^y);return [...w]},all=(1<<24)-1,C=words(G),S=words(E.row.targetBasis);ck(S.length===64&&S.every(x=>C.includes(x))&&S.includes(all),"embedding");
+let oct=S.filter(x=>pop(x)===8),ints={},trios=[];for(let i=0;i<oct.length;i++)for(let j=i+1;j<oct.length;j++){let n=pop(oct[i]&oct[j]);ints[n]=(ints[n]||0)+1;if(!n){let t=all^oct[i]^oct[j],k=oct.indexOf(t);ck(k>=0,"trio");if(k>j)trios.push([i,j,k])}}
+let reach=1;for(let i=0;i<24;i++)for(let x of oct)if(x&reach)reach|=x;ck(reach===all,"E8 overlap connectivity");
+let cosets=[],seen=new Set();for(let x of C)if(!seen.has(x)){let w=S.map(y=>x^y);w.forEach(y=>seen.add(y));let n=w.filter(y=>pop(y)===8).length;cosets.push({rep:x,octads:n,shell:1536+128*n+(x===0?1104:0)})}ck(cosets.length===64&&cosets.reduce((s,x)=>s+x.shell,0)===196560,"Leech shell");
+let shellHist={};for(let x of cosets)shellHist[x.shell]=(shellHist[x.shell]||0)+1;
+let dual=[];for(let x=0;x<=all;x++)if(E.row.targetBasis.every(y=>!(pop(x&y)%2)))dual.push(x);ck(dual.length===262144,"dual");let D=[],visited=new Set();for(let x of dual)if(!visited.has(x)){let w=S.map(y=>x^y);w.forEach(y=>visited.add(y));let min=Math.min(...w.map(pop)),q=pop(x)/2%2;ck(w.every(y=>pop(y)/2%2===q),"quadratic form");D.push({rep:x,min,q})}
+let hist={};for(let {min,q} of D){let k=min+","+q;hist[k]=(hist[k]||0)+1}ck(D.length===4096&&D.filter(x=>!x.q).length===2080,"split discriminant");
+return {rank:6,constructionA:{covolume:64,determinant:4096,rootCount:48,discriminantHistogram:hist},leech:{index:64,determinant:4096,shell:cosets[0].shell,cosetShellHistogram:shellHist,cosets},E8:{octads:oct,intersections:ints,trios,overlapConnected:true}};
+}
+console.log(JSON.stringify(verify(E,G),null,2));
