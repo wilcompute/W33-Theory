@@ -1,0 +1,33 @@
+{
+  "outputs": 44640,
+  "moments": [
+    256,
+    94080,
+    34769280,
+    12946321920
+  ],
+  "eigenvalues": [
+    504,
+    364,
+    360
+  ],
+  "multiplicities": [
+    10,
+    120,
+    126
+  ],
+  "minimalPolynomialResidual": 0,
+  "collectiveCharacteristicPolynomialAscending": [
+    "0",
+    "2811303936000",
+    "0",
+    "-15736135680",
+    "0",
+    "20022336",
+    "0",
+    "-8208",
+    "0",
+    "1"
+  ],
+  "proof": "Q Q† on initial (1,1) sector 16⊗16. Assemble exact Gram matrix via sparse (3,3) outputs. Spin10 decomposition 10+120+126 is multiplicity-free. Trace moments identify integer eigenvalues; full matrix cubic annihilator checked exactly, trace Vandermonde verifies multiplicities. This is a first-step singular spectrum, not full occupation ladder. Characteristic polynomial of nine-level collective Hamiltonian via exact tridiagonal recurrence."
+}
