@@ -434,3 +434,8 @@ def test_pass12847_witting_q63_liquid_hemi():
     c = load("explore_pass12847c_liquid_sectors_hemi.json")
     assert c["apartment_span_rank_F2"] == 81 and c["cycle_number_parity_flips"]["changed"] > 1000
     for v in c["A5_hemi"].values(): assert v["petersen_5cycles"] == 12 and v["A5_orbits_on_5cycles"] == [6, 6]
+
+def test_pass12847_N71_top_yukawa():
+    j = load("explore_pass12847e_N71_top_yukawa.json")
+    assert j["per_kY"]["2"] == ["F_1 F_4 F_11"] and j["sectors"]["F_1"] == j["sectors"]["F_4"] == j["sectors"]["F_11"] == "U"
+    assert len(j["kY2_down_trilinears"]) == 4 and j["fresh_scan"]["exact_three_family"] == 1
