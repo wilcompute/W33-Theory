@@ -1,0 +1,93 @@
+{
+  "fields": [
+    {
+      "p": 3,
+      "regular": 18,
+      "iso": 8,
+      "rankHist": {
+        "regular:4": 18,
+        "isotropic:2": 8
+      },
+      "checks": 208,
+      "fraction": 0.3076923076923077
+    },
+    {
+      "p": 5,
+      "regular": 100,
+      "iso": 24,
+      "rankHist": {
+        "regular:4": 100,
+        "isotropic:2": 24
+      },
+      "checks": 992,
+      "fraction": 0.1935483870967742
+    },
+    {
+      "p": 7,
+      "regular": 294,
+      "iso": 48,
+      "rankHist": {
+        "regular:4": 294,
+        "isotropic:2": 48
+      },
+      "checks": 2736,
+      "fraction": 0.14035087719298245
+    },
+    {
+      "p": 11,
+      "regular": 1210,
+      "iso": 120,
+      "rankHist": {
+        "regular:4": 1210,
+        "isotropic:2": 120
+      },
+      "checks": 10640,
+      "fraction": 0.09022556390977443
+    },
+    {
+      "p": 13,
+      "regular": 2028,
+      "iso": 168,
+      "rankHist": {
+        "regular:4": 2028,
+        "isotropic:2": 168
+      },
+      "checks": 17568,
+      "fraction": 0.07650273224043716
+    }
+  ],
+  "golay": {
+    "minStabilizerWeight": 4,
+    "locallyMaximallyMixedThrough": 3,
+    "examples": [
+      {
+        "infidelity": 0.000001,
+        "gapOverLocalNormUpper": 0.004000016000064
+      },
+      {
+        "infidelity": 0.0001,
+        "gapOverLocalNormUpper": 0.040016006402561026
+      },
+      {
+        "infidelity": 0.001,
+        "gapOverLocalNormUpper": 0.1269991028180072
+      },
+      {
+        "infidelity": 0.01,
+        "gapOverLocalNormUpper": 0.4166666666666667
+      },
+      {
+        "infidelity": 0.05,
+        "gapOverLocalNormUpper": 1.1180339887498947
+      },
+      {
+        "infidelity": 0.1,
+        "gapOverLocalNormUpper": 2.1081851067789197
+      },
+      {
+        "infidelity": 0.2,
+        "gapOverLocalNormUpper": 8.944271909999161
+      }
+    ]
+  }
+}
