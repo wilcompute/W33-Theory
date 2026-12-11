@@ -1,0 +1,2 @@
+# Native-face touching cycle ensemble
+Same exact Gauss-sum method as coupled_partition.js, but exclude cycles not touching native faces when selecting the 12 extra faces. The earlier shortest-cycle sample is a decoupled control (all4096 characters identically1); this sample selects the 12 shortest among the native-touching fundamental cycles. No global optimum or thermodynamic limit asserted.
