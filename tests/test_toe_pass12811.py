@@ -1057,3 +1057,17 @@ def test_pass12875_ty_texture_ckm():
     r = b["Fermat_point_rank_by_higgs"]; assert r["('xy', (2, 2))"] == [3] and r["('xy', (1, 1))"] == [9]
     for m in b["ckm_held_out"].values():
         assert m["medians"]["Vus"] > 0.5 and m["medians"]["Vcb"] < 0.02
+
+def test_pass12876_design_27_walk():
+    a = load("explore_pass12876a_design_27_walk.json")
+    assert a["max_t"] == 3 and a["t_design"]["3"]["is_t_design"] and not a["t_design"]["4"]["is_t_design"]
+    assert a["nonorthogonal_neighbours"] == 27 and a["orthogonality_degree_among_27"] == [8]
+    assert a["graph_|argDelta(p,a,b)|=30_is_Schlaefli_skew"] and a["graph_|argDelta(p,a,b)|=90_degrees"] == [2]
+    assert a["walk_spectrum"] == [-4, 2, 12] and not a["perfect_state_transfer"]
+
+def test_pass12876_ckm_koide_coloring_hexagons():
+    b = load("explore_pass12876b_ckm_koide_coloring_hexagons.json")
+    assert all(abs(g["Vcb"] - g["Vub"]) / g["Vcb"] < 0.5 for g in b["ckm_grid"] if g["Vcb"] > 0.005)
+    h = b["A2_root_triples_through_triangle_by_argDelta"]
+    assert h == {"-90": [6], "-30": [0], "30": [0], "90": [6]}
+    assert not b["quantum_4_colouring_found"]

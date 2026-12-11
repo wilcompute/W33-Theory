@@ -32,3 +32,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | Bargmann law <=> Eisenstein gauge; 240 phase lifts = E8 roots (reflection-closed) | analysis/explore_pass12875a_koide_e8_coloring.py |
 | Witting orthogonality graph: partial ovoid 7, chromatic number 6, clique 4 | analysis/explore_pass12875a_koide_e8_coloring.py |
 | CKM held-out test falsifies rank-one democracy + corrections (V_us ~ 0.7, V_cb ~ 0.01) | analysis/explore_pass12875b_ty_texture_ckm.py |
+| 40 Witting states = complex projective 3-design (not 4) | analysis/explore_pass12876a_design_27_walk.py |
+| 27 non-orthogonal partners of a state = 27 lines: skew <=> |arg Delta(p,a,b)| = 30 deg (Schlaefli skew graph) | analysis/explore_pass12876a_design_27_walk.py |
+| hyperbolic triangles <=> E8 hexagons contain an A2 subsystem (6 root triples) | analysis/explore_pass12876b_ckm_koide_coloring_hexagons.py |
+| CKM: rank-one + corrections gives |V_cb| ~ |V_ub| for all (rho, theta) -- structural failure | analysis/explore_pass12876b_ckm_koide_coloring_hexagons.py |

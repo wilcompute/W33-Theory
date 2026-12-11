@@ -1,0 +1,62 @@
+{
+ "t_design": {
+  "1": {
+   "frame_potential": 0.25,
+   "welch_bound": 0.25,
+   "is_t_design": true
+  },
+  "2": {
+   "frame_potential": 0.1,
+   "welch_bound": 0.1,
+   "is_t_design": true
+  },
+  "3": {
+   "frame_potential": 0.05,
+   "welch_bound": 0.05,
+   "is_t_design": true
+  },
+  "4": {
+   "frame_potential": 0.033333,
+   "welch_bound": 0.028571,
+   "is_t_design": false
+  }
+ },
+ "max_t": 3,
+ "nonorthogonal_neighbours": 27,
+ "orthogonality_degree_among_27": [
+  8
+ ],
+ "srg_params": {
+  "k": [
+   8
+  ],
+  "lam": [
+   1
+  ],
+  "mu": [
+   0,
+   3
+  ]
+ },
+ "graph_|argDelta(p,a,b)|=30_degrees": [
+  16
+ ],
+ "graph_|argDelta(p,a,b)|=30_is_Schlaefli_meeting": false,
+ "graph_|argDelta(p,a,b)|=90_degrees": [
+  2
+ ],
+ "graph_|argDelta(p,a,b)|=90_is_Schlaefli_meeting": false,
+ "graph_|argDelta(p,a,b)|=30_is_Schlaefli_skew": true,
+ "graph_|argDelta(p,a,b)|=90_is_Schlaefli_skew": false,
+ "orthogonality_among_27_is_meeting_graph": false,
+ "orthogonality_among_27_is_skew_graph": false,
+ "walk_spectrum": [
+  -4,
+  2,
+  12
+ ],
+ "walk_period": 3.1411,
+ "max_transfer_probability_amplitude": 0.245904,
+ "at_time": 0.5749,
+ "perfect_state_transfer": false
+}
