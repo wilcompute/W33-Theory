@@ -10,3 +10,21 @@
 
 Shared objects: the 40 Witting states = points of W(3,3); the tetracode = symplectic evaluation code at a point =
 E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsystems of E6 (45).
+
+## Certified identities (script -> data -> test in tests/test_toe_pass12811.py)
+
+| identity | script |
+|---|---|
+| 40 W(3,3) points = sign-even partitions of the E6 cubic (40 vs 160) | analysis/explore_pass12857b_sign_rule.py |
+| 160 odd partitions = flags of W(3,3) (stabiliser 324) | analysis/explore_pass12858a_chirality_cocycle_flags.py |
+| E6 reflections act antiunitarily on the Witting states; W(E6) sign character = Bargmann chirality | analysis/explore_pass12857g_reflections_are_antiunitary.py |
+| arg Delta = 30 chi (or -90 chi on hyperbolic lines), chi = symplectic triple product mod 3 | analysis/explore_pass12858a_chirality_cocycle_flags.py |
+| b1 = 0 of the triangle complex; 501 phases reconstruct the symplectic form (39-dim gauge) | analysis/explore_pass12859a_..., explore_pass12860a_... |
+| tetracode = symplectic evaluation code of p^perp/p = E8/A2^4 glue; point stabiliser acts by GL(2,3) | analysis/explore_pass12860a_tetracode_heisenberg_homology.py |
+| Heisenberg commutator eigenphases (1, w^-1 x3) on the Witting states | analysis/explore_pass12860a_tetracode_heisenberg_homology.py |
+| tetracode state is AME(4,3); induced involution is A1^2, fixed partial spread = meet of two root spreads | analysis/explore_pass12861a_..., explore_pass12862a_..., explore_pass12863a_... |
+| 45 tritangent planes = 45 D4 subsystems; stabiliser = Aut(D4) = W(F4); 27 = 3 + 8v + 8s + 8c | analysis/explore_pass12865a_..., explore_pass12866a_..., explore_pass12867a_... |
+| parallel D4 GKP obstruction group = subgroup of W(F4) mod 2 (explicit isomorphism, non-split triality) | analysis/explore_pass12869a_up_clebsch_iso48.py |
+| no equivariant Pauli embedding mod 3 either (plain, sign-twisted, anti-symplectic) | analysis/explore_pass12873a_..., explore_pass12874a_... |
+| Tian-Yau cover h21 = 23 with Z3 characters (9,7,7); 15/165 family triples allowed at the Fermat point | analysis/explore_pass12873a_..., explore_pass12874a_... |
+| single-photon reconstruction: soft BP, 1.6-3.2e4 photons, systematic floor eps ~ 0.22 | analysis/explore_pass12866b_..., 12867b_..., 12868b_..., 12870a_... |

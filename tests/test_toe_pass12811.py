@@ -1033,3 +1033,12 @@ def test_pass12873_mod3_pauli_ty():
     assert a["S3_symplectic_equivariant_maps"] == 0 and a["C3_symplectic_equivariant_maps"] == 0
     t = a["TY_deformation_characters"]; assert t["h21_cover_by_character"] == [9, 7, 7] and t["total"] == 23
     assert a["TY_matches_parallel_h21_[9,7,7]"] and a["common_eps_excluded"]
+
+def test_pass12874_twisted_selection_robust():
+    a = load("explore_pass12874a_twisted_selection_robust.json")
+    c = a["mod3_embedding_counts"]
+    assert c["plain_symp"] == c["plain_antisymp"] == c["sign_symp"] == c["sign_antisymp"] == 0 and a["cube_roots_of_unity_in_F3"] == [1]
+    assert a["TY_deformation_representatives"] == 23 and a["free_Z3_invariant_deformations"] == 9
+    assert a["family_triples_total"] == 165 and a["family_triples_allowed_at_Fermat_point"] == 15
+    r = a["robust_joint"]
+    assert r["up_generic_down_lepton_doublet_GJ"]["p_value"] > r["all_generic"]["p_value"] > 0.05

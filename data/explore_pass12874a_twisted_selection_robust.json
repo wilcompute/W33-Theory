@@ -1,0 +1,90 @@
+{
+ "mod3_embedding_counts": {
+  "plain_equiv": 9,
+  "plain_symp": 0,
+  "plain_antisymp": 0,
+  "sign_equiv": 9,
+  "sign_symp": 0,
+  "sign_antisymp": 0
+ },
+ "cube_roots_of_unity_in_F3": [
+  1
+ ],
+ "TY_deformation_representatives": 23,
+ "free_Z3_invariant_deformations": 9,
+ "family_triples_total": 165,
+ "family_triples_allowed_at_Fermat_point": 15,
+ "allowed_examples": [
+  [
+   "('x', (0, 2, 3))",
+   "('x', (0, 2, 3))",
+   "('x', (0, 2, 3))"
+  ],
+  [
+   "('x', (0, 2, 3))",
+   "('y', (0, 2, 3))",
+   "('xy', (1, 1))"
+  ],
+  [
+   "('x', (0, 2, 3))",
+   "('y', (1, 2, 3))",
+   "('xy', (1, 0))"
+  ],
+  [
+   "('x', (1, 2, 3))",
+   "('x', (1, 2, 3))",
+   "('x', (1, 2, 3))"
+  ],
+  [
+   "('x', (1, 2, 3))",
+   "('y', (0, 2, 3))",
+   "('xy', (0, 1))"
+  ],
+  [
+   "('x', (1, 2, 3))",
+   "('y', (1, 2, 3))",
+   "('xy', (1, 1))"
+  ]
+ ],
+ "invariant_deformations": [
+  "('x', (0, 2, 3))",
+  "('x', (1, 2, 3))",
+  "('y', (0, 2, 3))",
+  "('y', (1, 2, 3))",
+  "('xy', (0, 1))",
+  "('xy', (1, 0))",
+  "('xy', (1, 1))",
+  "('xy', (2, 2))",
+  "('xy', (3, 3))"
+ ],
+ "robust_joint": {
+  "all_generic": {
+   "percentiles": {
+    "c_u": 0.221,
+    "c_d": 0.954,
+    "27c_l": 0.889
+   },
+   "T": 4.911,
+   "p_value": 0.1784
+  },
+  "up_generic_down_lepton_doublet_GJ": {
+   "percentiles": {
+    "c_u": 0.221,
+    "c_d": 0.671,
+    "27c_l": 0.502
+   },
+   "T": 0.788,
+   "p_value": 0.8523
+  },
+  "all_doublet_GJ": {
+   "percentiles": {
+    "c_u": 0.053,
+    "c_d": 0.671,
+    "27c_l": 0.502
+   },
+   "T": 2.797,
+   "p_value": 0.424
+  }
+ },
+ "higgs_note": "H_u, H_d are generation singlets: same S3 representations in both sectors; up/down difference must come from vev alignment, not generation-S3 representation theory"
+}
