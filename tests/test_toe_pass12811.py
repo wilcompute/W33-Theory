@@ -966,3 +966,17 @@ def test_pass12866_protocol_simulation():
             for vis in (1.0, 0.8):
                 assert r[(drift, eps, vis, 20)]["recovery"] == 1.0
     assert r[(False, 0.2, 1.0, 20)]["recovery"] == 0.0 and r[(False, 0.0, 1.0, 5)]["recovery"] < 1.0
+
+def test_pass12867_triality_leptons_d4count():
+    a = load("explore_pass12867a_triality_leptons_d4count.json")
+    assert a["GL23_orbit_on_nonzero_vectors"] == 8 and a["GL23_vector_stabiliser_order"] == 6 and not a["GL23_vector_stabiliser_is_cyclic"]
+    assert a["D4_subsystems_in_E6"] == 45 and a["bijection_planes_D4s"]
+    assert a["c_distributions"]["doublet_eps0.2"]["median"] > a["c_distributions"]["generic_eps0.2"]["median"]
+    g = a["georgi_jarlskog"]["MZ"]
+    assert 25 < g["observed_ratio_cd_over_cl"] < 40 and abs(g["GJ_prediction_c_down_over_27"] - 0.1026) < 1e-3
+
+def test_pass12867_soft_decoder():
+    b = load("explore_pass12867b_soft_decoder.json")
+    r = {(x["drift"], x["eps"], x["visibility"], x["photons_per_triangle"]): x for x in b["soft_vs_hard"]}
+    assert r[(False, 0.0, 1.0, 5)]["soft_bp"] == 1.0 and r[(False, 0.0, 1.0, 5)]["hard_bp"] < 1.0
+    assert r[(False, 0.0, 0.8, 10)]["soft_bp"] == 1.0 and r[(True, 0.2, 1.0, 40)]["soft_bp"] == 1.0

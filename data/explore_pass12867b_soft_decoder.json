@@ -1,0 +1,100 @@
+{
+ "soft_vs_hard": [
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "hard_bp": 0.125,
+   "soft_bp": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 40,
+   "hard_bp": 0.375,
+   "soft_bp": 0.625
+  },
+  {
+   "drift": false,
+   "eps": 0.15,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "hard_bp": 0.625,
+   "soft_bp": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "hard_bp": 0.25,
+   "soft_bp": 0.875
+  },
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "hard_bp": 0.75,
+   "soft_bp": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "hard_bp": 0.375,
+   "soft_bp": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "hard_bp": 0.375,
+   "soft_bp": 0.625
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 40,
+   "hard_bp": 0.625,
+   "soft_bp": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.15,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "hard_bp": 0.75,
+   "soft_bp": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "hard_bp": 0.5,
+   "soft_bp": 0.875
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "hard_bp": 0.625,
+   "soft_bp": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "hard_bp": 0.375,
+   "soft_bp": 1.0
+  }
+ ]
+}

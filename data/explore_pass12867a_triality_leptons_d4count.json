@@ -1,0 +1,61 @@
+{
+ "GL23_orbit_on_nonzero_vectors": 8,
+ "GL23_vector_stabiliser_order": 6,
+ "GL23_vector_stabiliser_is_cyclic": false,
+ "GL23_vector_stabiliser_element_orders": {
+  "1": 1,
+  "2": 3,
+  "3": 2
+ },
+ "GL23_subgroups_of_order6_cyclic_exist": true,
+ "c_distributions": {
+  "generic_eps0.1": {
+   "median": 1.927,
+   "q05": 0.478,
+   "q95": 5.091,
+   "frac_below_lepton": 0.0013
+  },
+  "doublet_eps0.1": {
+   "median": 4.947,
+   "q05": 1.173,
+   "q95": 11.612,
+   "frac_below_lepton": 0.0001
+  },
+  "generic_eps0.2": {
+   "median": 1.024,
+   "q05": 0.254,
+   "q95": 2.722,
+   "frac_below_lepton": 0.0054
+  },
+  "doublet_eps0.2": {
+   "median": 2.173,
+   "q05": 0.561,
+   "q95": 4.888,
+   "frac_below_lepton": 0.0009
+  }
+ },
+ "D4_subsystems_in_E6": 45,
+ "all_have_24_roots": true,
+ "planes_give_distinct_D4s": 45,
+ "bijection_planes_D4s": true,
+ "georgi_jarlskog": {
+  "MZ": {
+   "c_down": 2.771,
+   "c_lepton": 0.0806,
+   "GJ_prediction_c_down_over_27": 0.1026,
+   "observed_ratio_cd_over_cl": 34.4,
+   "m_mu_over_m_s": 1.87,
+   "m_e_over_m_d": 0.168,
+   "m_tau_over_m_b": 0.604
+  },
+  "GUT_approx": {
+   "c_down": 2.717,
+   "c_lepton": 0.0809,
+   "GJ_prediction_c_down_over_27": 0.1006,
+   "observed_ratio_cd_over_cl": 33.6,
+   "m_mu_over_m_s": 4.07,
+   "m_e_over_m_d": 0.381,
+   "m_tau_over_m_b": 1.292
+  }
+ }
+}
