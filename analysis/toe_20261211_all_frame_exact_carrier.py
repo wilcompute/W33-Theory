@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Exact all-eight-frame distance-two carrier, and numerical d>=3 search.
-No reference-register protection; data-only errors with known frame.
+No reference-register protection; exact data-only error detection also
+holds for coherent reference superpositions.
 Coherent reference superpositions require common scalar compression
 across frames as well as diagonal detection, tested separately.
 """
@@ -49,7 +50,8 @@ print('exact all 144 single-site error/frame compressions scalar')
 print('frame-independent scalar syndromes',sum(all(row[i]==scalars[0][i] for row in scalars) for i in range(18)),'of 18')
 # Detect errors on full logical input+reference: block diagonal compression
 # must have same scalar in every frame. Otherwise reference info leaks.
-assert any(row!=scalars[0] for row in scalars) or all(row==scalars[0] for row in scalars)
+assert all(row==scalars[0] for row in scalars)
+print('PASS exact data-coordinate error detection even on coherent reference superpositions')
 # Weight2 failures on base frame, enough to certify distance=2.
 fails=0
 for i,j in it.combinations(range(6),2):
@@ -78,4 +80,4 @@ for _ in range(12):
  v=rng.normal(size=20);v/=np.linalg.norm(v);res=least_squares(fun,v,jac=jac,max_nfev=250,ftol=1e-10,xtol=1e-10,gtol=1e-10)
  best=min(best,np.linalg.norm(fun(res.x)))
 print('distance3 numerical search residual',best,'not no-go')
-print('PASS all-frame exact known-frame detection; reference protection separately required')
+print('PASS all-frame exact coherent data detection; reference protection separately required')
