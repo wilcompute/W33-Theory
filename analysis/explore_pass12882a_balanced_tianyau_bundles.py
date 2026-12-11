@@ -6,7 +6,8 @@ U(1)^2 charge.  A 'balanced' split bundle with index -1 from EACH L_i was shown 
 J = t Hx + s Hy.  Here: the full invariant Kaehler cone.
 
 Construction (independent of the parallel code).  X = (Sx x Sy) cap {x0y0+2x1y1+3x2y3+4x3y2 = 0}, Sx, Sy Fermat cubic surfaces;
-free Z3: x -> diag(1,1,w,w^2) x, y -> diag(1,1,w^2,w) y.  H^2(X) = H^2(Sx) + H^2(Sy) (Lefschetz).  On each surface the 27 lines
+free Z3: x -> diag(1,1,w,w^2) x, y -> diag(1,1,w,w^2) y  [corrected in pass 12883: the generator diag(1,1,w^2,w) used below on Sy
+spans the same Z3 on Sy, so the invariant lattice and all cover-level results are unchanged].  H^2(X) = H^2(Sx) + H^2(Sy) (Lefschetz).  On each surface the 27 lines
 are built explicitly, their meeting graph is identified with the standard model in Z^{1,6} (h, e_1..e_6; lines e_i, h-e_i-e_j,
 2h - sum e + e_i), the Z3 action is read off as an integral matrix, and the invariant lattice is computed exactly (rank 3).
 Intersections on X for D = a + b (a in H^2(Sx), b in H^2(Sy)), [X] = Hx + Hy:

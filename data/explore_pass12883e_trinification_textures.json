@@ -1,0 +1,203 @@
+{
+ "support": [
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   0,
+   2,
+   0
+  ],
+  [
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   2,
+   2
+  ],
+  [
+   2,
+   0,
+   0
+  ],
+  [
+   2,
+   1,
+   2
+  ]
+ ],
+ "tau": 2,
+ "wilson_block_charges": [
+  [
+   0,
+   2,
+   1
+  ],
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   2,
+   1,
+   0
+  ],
+  [
+   2,
+   0,
+   1
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   1,
+   0,
+   2
+  ]
+ ],
+ "cases": 54,
+ "summary (nQLR, rank_all, ranks_single_sorted, LLL, QQQ, RRR): count": {
+  "(6, 3, (2, 2, 2), 0, 0, 0)": 18,
+  "(3, 3, (1, 1, 1), 1, 1, 1)": 36
+ },
+ "examples": [
+  {
+   "wilson": [
+    0,
+    2,
+    1
+   ],
+   "s": [
+    0,
+    0,
+    2
+   ],
+   "couplings": {
+    "QLR": 1,
+    "QRL": 1,
+    "LQR": 1,
+    "LRQ": 1,
+    "RQL": 1,
+    "RLQ": 1,
+    "QQQ": 0,
+    "LLL": 0,
+    "RRR": 0
+   },
+   "n_QLR": 6,
+   "lepton_LLL": 0,
+   "quark_rank_all_higgs": 3,
+   "det": "v1*v2*v3*(y123*y231*y312 + y132*y213*y321)",
+   "rank_single_higgs": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    2,
+    1
+   ],
+   "s": [
+    0,
+    1,
+    1
+   ],
+   "couplings": {
+    "QLR": 1,
+    "QRL": 0,
+    "LQR": 0,
+    "LRQ": 1,
+    "RQL": 1,
+    "RLQ": 0,
+    "QQQ": 1,
+    "LLL": 1,
+    "RRR": 1
+   },
+   "n_QLR": 3,
+   "lepton_LLL": 1,
+   "quark_rank_all_higgs": 3,
+   "det": "v1*v2*v3*y123*y231*y312",
+   "rank_single_higgs": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    2,
+    1
+   ],
+   "s": [
+    0,
+    2,
+    0
+   ],
+   "couplings": {
+    "QLR": 0,
+    "QRL": 1,
+    "LQR": 1,
+    "LRQ": 0,
+    "RQL": 0,
+    "RLQ": 1,
+    "QQQ": 1,
+    "LLL": 1,
+    "RRR": 1
+   },
+   "n_QLR": 3,
+   "lepton_LLL": 1,
+   "quark_rank_all_higgs": 3,
+   "det": "v1*v2*v3*y132*y213*y321",
+   "rank_single_higgs": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    2,
+    1
+   ],
+   "s": [
+    1,
+    0,
+    1
+   ],
+   "couplings": {
+    "QLR": 0,
+    "QRL": 1,
+    "LQR": 1,
+    "LRQ": 0,
+    "RQL": 0,
+    "RLQ": 1,
+    "QQQ": 1,
+    "LLL": 1,
+    "RRR": 1
+   },
+   "n_QLR": 3,
+   "lepton_LLL": 1,
+   "quark_rank_all_higgs": 3,
+   "det": "v1*v2*v3*y132*y213*y321",
+   "rank_single_higgs": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "zero_diagonal_theorem": "M_aa = 0 for all a: Q_a L_b R_a carries U(1)^2 charge 2e_a + e_b != 0"
+}

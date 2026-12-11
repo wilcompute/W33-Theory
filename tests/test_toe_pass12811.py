@@ -1144,3 +1144,30 @@ def test_pass12882_balanced_three_family_bundles():
     assert f["all_strictly_ample_exact"]
     d = load("explore_pass12882d_multiplication_map.json")
     assert d["all_surjective"]
+
+
+def test_pass12883_tianyau_yukawa_nonzero_and_textures():
+    import importlib, sys, os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "analysis"))
+    a = importlib.import_module("explore_pass12883a_tianyau_yukawa_cech")
+    Y, out, _ = a.run(2)
+    assert out == {"nu1_dim": 3, "nu2_dim": 3, "nu3_dim": 3}
+    P, W = a.P, a.W
+    nz = [int(v) for v in Y.flatten() if v % P]
+    assert len(nz) == 6
+    units = {(s * 3 * pow(W, k, P)) % P for s in (1, -1) for k in range(3)}
+    assert all(v in units for v in nz)                       # every entry is +-3 w^k
+    assert a.rank(Y.reshape(3, 9)) == 3
+    b = load("explore_pass12883b_z3_quotient_yukawa.json")
+    assert b["invariant_up_to_tau"] and b["n_nonzero"] == 6
+    assert b["eigen_characters"] == [[0, 1, 2]] * 3
+    e = load("explore_pass12883e_trinification_textures.json")
+    assert e["cases"] == 54
+    assert e["summary (nQLR, rank_all, ranks_single_sorted, LLL, QQQ, RRR): count"] == {"(6, 3, (2, 2, 2), 0, 0, 0)": 18, "(3, 3, (1, 1, 1), 1, 1, 1)": 36}
+    f = load("explore_pass12883f_cp_invariant.json")
+    assert f["consistent_across_primes"] and f["r_identified_(x+y*w)/z"]["10009"] == [[-1, 0, 1]]
+    c = load("explore_pass12883c_spectrum_dflat_hidden.json")
+    assert c["psi_charges_on_27 (scaled, value:multiplicity)"] == {"-2.0": 10, "1.0": 16, "4.0": 1}
+    assert c["vectorlike_exact_bianchi"] == 0
+    d = load("explore_pass12883d_hidden_anomaly_free.json")
+    assert d["Lprime_exact_cancellation"] == 36 and d["five_brane_free_polystable"] == 36 and d["other_triples_with_a_good_hidden"] == 8

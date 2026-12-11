@@ -53,3 +53,9 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | Gauss sums: A2 c=2, E6 c=6, A2^3+repetition = E6 discriminant, A2^4+tetracode c = 0 mod 8 | analysis/explore_pass12880b_ckm23_game_gauss.py |
 | E8 at a Witting state: 240 = 6 (A2 of p) + 72 (E6 from the 12 orthogonal states) + 162 (27 partners); meet/skew = E6 weight inner products (-2/3 / 1/3) | analysis/explore_pass12881a_e8_hessian_phase_space.py |
 | stabiliser image on p^perp = Hessian group 216 (qutrit Clifford); MUBs = AG(2,3) striations; no invariant cubic | analysis/explore_pass12881a_e8_hessian_phase_space.py |
+| balanced Tian-Yau triples: 9 certified (one class), each L_i one family, no 27bar, 36-line-curve Bianchi, U(1)^2 selection rule lifted | analysis/explore_pass12882[a-f]_*.py |
+| Tian-Yau cubic 27_1 27_2 27_3 computed (Cech/Massey on Sx, mod 10009 and 10039): cover tensor 6 entries, all +-3 w^k, flattening ranks 3 | analysis/explore_pass12883a_tianyau_yukawa_cech.py |
+| Z3 quotient: each family space regular; 6 of 9 equivariant structures give a nonzero quotient coupling | analysis/explore_pass12883b_z3_quotient_yukawa.py |
+| trinification textures: zero-diagonal mass matrices; class A (18/54) has invariant r = -1 exactly -> det M = 0, one massless up and down generation; class B (36/54) single-Higgs rank 1 | analysis/explore_pass12883e_..., explore_pass12883f_cp_invariant.py |
+| 36 hidden L'+L'^-1 cancel the five-brane class exactly at a common slope-zero ample J (margin 0.004) | analysis/explore_pass12883d_hidden_anomaly_free.py |
+| D-flat lemma: psi charges on 27 = 16(+1), 10(-2), 1(+4); SM-singlet VEVs from 27s alone are never D-flat; no forced 27bar among 297 balanced triples | analysis/explore_pass12883c_spectrum_dflat_hidden.py |
