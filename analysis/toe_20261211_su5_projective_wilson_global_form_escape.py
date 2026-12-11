@@ -10,7 +10,7 @@ X=np.roll(np.eye(5,dtype=int),1,axis=0);Z=np.diag([pow(w,j,p) for j in range(5)]
 # Explicit clock-shift representative for every nonzero cocycle.
 for k in range(1,5):
  Y=np.linalg.matrix_power(Z,k)%p
- assert np.array_equal(Y@X%p,pow(w,k,p)*X%p)
+ assert np.array_equal(Y@X%p,pow(w,k,p)*(X@Y)%p)
  # Matrix-unit basis: commute with simple-spectrum diagonal => diagonal;
  # commute with cyclic shift => all diagonal entries equal.
  assert len(set(np.diag(Y)))==5
