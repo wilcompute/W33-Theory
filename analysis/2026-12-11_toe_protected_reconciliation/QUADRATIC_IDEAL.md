@@ -1,0 +1,2 @@
+# Boolean ideal closure of full determinant compatibility
+Build degree-three squarefree Macaulay matrix from the 132-dimensional quadratic space and all 36 coordinate multiples. Exact binary elimination records pivot degrees and low-degree consequences. This is a rigorous implication test, not a substitute for counting solutions of the entire quadratic system. Zero is always compatible.
