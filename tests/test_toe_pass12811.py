@@ -1008,3 +1008,11 @@ def test_pass12870_frames_twohiggs_systematic():
     assert a["orbits_on_40_trinifications"] == [16, 24] and a["eight_orbits"] == {} and a["kernel_fixes_16_orbit_pointwise"]
     assert a["two_higgs_up"]["0.3"]["pct_of_cu"] < 0.2
     r = a["systematic_sign_error_rate"]; assert r["0.1"] < 0.01 and 0.1 < r["0.2"] < 0.16 and 0.19 < a["eps_at_16pct_threshold"] < 0.25
+
+def test_pass12871_mod3_equivariance_c6_up():
+    a = load("explore_pass12871a_mod3_equivariance_c6_up.json")
+    assert a["Hom_S3(U, wedge2 U)"] == 3 and a["Hom_S3xpm(U, wedge2 U)"] == 1 and a["Hom_S3(F2^3, wedge2 F2^3)"] == 1
+    assert a["Hom_S3(Cperp/C, wedge2 U)"] == 3
+    assert a["C6_subgroups"] == 4 and a["C6_fixed_vectors_in_D4mod2"] == [1, 1, 1, 1]
+    assert a["C6_preimage_order"] == 12 and a["C6_preimage_fixed_lines"] == [] and a["C6_preimage_fixed_roots"] == 0
+    assert all(v["pct_cu"] < 0.1 for v in a["rank_one_direction_vs_c"].values())

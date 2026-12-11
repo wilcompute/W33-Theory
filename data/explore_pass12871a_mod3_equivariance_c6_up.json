@@ -1,0 +1,65 @@
+{
+ "Hom_S3(U, wedge2 U)": 3,
+ "Hom_S3xpm(U, wedge2 U)": 1,
+ "Hom_S3(Cperp, wedge2 U)": 3,
+ "Hom_S3xpm(Cperp, wedge2 U)": 1,
+ "C_in_Cperp_coords": [
+  1,
+  2
+ ],
+ "Hom_S3(Cperp/C, wedge2 U)": 3,
+ "Hom_S3xpm(Cperp/C, wedge2 U)": 1,
+ "Hom_S3(F2^3, wedge2 F2^3)": 1,
+ "order6_elements": 8,
+ "C6_subgroups": 4,
+ "C6_fixed_vectors_in_D4mod2": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "C6_fixed_sets": [
+  [
+   [
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  [
+   [
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  ]
+ ],
+ "C6_preimage_order": 12,
+ "C6_preimage_fixed_lines": [],
+ "C6_preimage_fixed_roots": 0,
+ "C6_preimage_fixed_trinifications": 0,
+ "C6_preimage_lines_orbits": [
+  3,
+  12,
+  12
+ ],
+ "rank_one_direction_vs_c": {
+  "u=(1,1,1)/sqrt3": {
+   "median": 2.157,
+   "pct_cu": 0.047,
+   "pct_cd": 0.679
+  },
+  "u=e1": {
+   "median": 1.722,
+   "pct_cu": 0.076,
+   "pct_cd": 0.797
+  },
+  "u=(1,-1,0)/sqrt2": {
+   "median": 1.826,
+   "pct_cu": 0.088,
+   "pct_cd": 0.747
+  }
+ }
+}
