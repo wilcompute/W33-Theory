@@ -1,0 +1,2 @@
+# Exceptional triple incidence of radical spread
+Compute all deficient-rank triples through root carrier and close each under actual PGL generators. By transitivity all triples recovered; verify orbit counts and cross-ratio signatures, compute pair multiplicity and vertex degrees. Rank-nine triples recorded explicitly. Stabilizer sizes follow from verified group order6840. No claim relation is physical spacetime or an error-correcting quantum code.
