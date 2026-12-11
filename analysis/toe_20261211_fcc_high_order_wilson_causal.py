@@ -72,7 +72,6 @@ def Hcov(Us):
  P=[0,0,0];W=0
  for r,U in zip(R,Us):
   C=(U+U.conj().T)/2
-  S=sum(c*(U**j-(U.conj().T)**j)/(2j) for c,j in []) if False else sum(float(c)*(U**j-(U.conj().T)**j)/(2j*1j/j) for c,j in [])
   # use integer powers by repeated sparse multiplication; avoid shadowing imaginary literal.
   D=sum(float(c)*(U**j-(U.conj().T)**j)/(2j) for c,j in zip([s.Rational(75,64),-s.Rational(25,384),s.Rational(3,640)],[1,3,5]))
   # above coefficients are half f, correct d(t).
