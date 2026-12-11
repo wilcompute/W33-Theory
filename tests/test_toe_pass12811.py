@@ -860,3 +860,16 @@ def test_pass12859_orbifold_generations_tetracode():
     t = b["tetracode"]
     assert t["n_words"] == 9 and t["linear"] and t["min_weight"] == 3 and t["roots_per_nonzero_word"] == [27]
     assert b["zero_position_of_word_pairs"] == [[0, 2], [1, 2], [2, 2], [3, 2]]
+
+def test_pass12860_tetracode_heisenberg_homology():
+    a = load("explore_pass12860a_tetracode_heisenberg_homology.json")
+    assert a["GSp43_order"] == 103680 and a["point_stabiliser_order"] == 2592
+    assert a["image_in_GL23"] == 48 and a["kernel_order"] == 54 and a["is_tetracode"]
+    assert a["lines_through_p_from_quotient_points"] == 4 and a["lines_totally_isotropic"]
+    assert a["heisenberg_lifts_unitary"] and a["commutator_eigenphases_deg"] == [-120, -120, -120, 0]
+    assert a["b1"] == {"Q": 0, "F2": 0, "F3": 0} and a["AG33_lines_by_support"] == {"1": 27, "2": 54, "3": 36}
+
+def test_pass12860_third_wilson_line():
+    b = load("explore_pass12860b_third_wilson_line.json")
+    assert b["consistent"] == 45 and len(b["SU3^3_survivors"]) == 3
+    assert b["cyclic_generations_in_survivors"] == [1] and b["exotics_remain_chiral"]
