@@ -1,0 +1,277 @@
+{
+  "perkel_rank_variety": [
+    {
+      "label": "57",
+      "D": 56,
+      "vertexRank": 28,
+      "kernelDimension": 28,
+      "rankVarietyTangentDimension": 1,
+      "tangentBasis": [
+        "138fe53f5e7dd4"
+      ],
+      "vertex": "138fe53f5e7dd4",
+      "kernelIntersectionCensus": {
+        "1:9": 171,
+        "2:7": 855,
+        "3:10": 570
+      },
+      "sectorDimensions": [
+        20,
+        36
+      ],
+      "cubicComponents": [
+        {
+          "Wlegs": 0,
+          "total": 1140,
+          "nonzero": 0
+        },
+        {
+          "Wlegs": 1,
+          "total": 6840,
+          "nonzero": 3359
+        },
+        {
+          "Wlegs": 2,
+          "total": 12600,
+          "nonzero": 6290
+        },
+        {
+          "Wlegs": 3,
+          "total": 7140,
+          "nonzero": 3493
+        }
+      ],
+      "adjacencyTensorOrbitDifferences": [
+        0,
+        13730,
+        13749
+      ],
+      "averagedTensorNonzeroCoefficients": 13675,
+      "projectedVertexRankCensus": {
+        "P20:30": 57,
+        "P36:40": 57,
+        "A:16": 57,
+        "A:36": 57
+      }
+    }
+  ],
+  "perkel_low_rank": [
+    {
+      "label": "57",
+      "D": 56,
+      "orbits": [
+        {
+          "name": "identity",
+          "vertexRank": 28,
+          "tangentDimension": 1,
+          "tangentBasis": [
+            "138fe53f5e7dd4"
+          ],
+          "vertex": "138fe53f5e7dd4",
+          "pairRankCensus": {
+            "1:38": 171,
+            "2:42": 855,
+            "3:36": 570
+          },
+          "kernelIntersectionCensus": {
+            "1:9": 171,
+            "2:7": 855,
+            "3:10": 570
+          },
+          "carrierRank": 56
+        },
+        {
+          "name": "adjacency",
+          "vertexRank": 16,
+          "tangentDimension": 1,
+          "tangentBasis": [
+            "38c3e33f7efff7"
+          ],
+          "vertex": "38c3e33f7efff7",
+          "pairRankCensus": {
+            "1:30": 171,
+            "2:22": 855,
+            "3:26": 570
+          },
+          "kernelIntersectionCensus": {
+            "1:25": 171,
+            "2:29": 855,
+            "3:27": 570
+          },
+          "carrierRank": 56
+        },
+        {
+          "name": "adjacencySquared",
+          "vertexRank": 36,
+          "tangentDimension": 1,
+          "tangentBasis": [
+            "98000f40208223"
+          ],
+          "vertex": "98000f40208223",
+          "pairRankCensus": {
+            "1:30": 171,
+            "2:30": 855,
+            "3:32": 570
+          },
+          "kernelIntersectionCensus": {
+            "1:5": 171,
+            "2:5": 855,
+            "3:4": 570
+          },
+          "carrierRank": 56
+        },
+        {
+          "name": "P20",
+          "vertexRank": 30,
+          "tangentDimension": 1,
+          "tangentBasis": [
+            "b34c0940000000"
+          ],
+          "vertex": "b34c0940000000",
+          "pairRankCensus": {
+            "1:38": 171,
+            "2:44": 855,
+            "3:40": 570
+          },
+          "kernelIntersectionCensus": {
+            "1:7": 171,
+            "2:4": 855,
+            "3:8": 570
+          },
+          "carrierRank": 20
+        },
+        {
+          "name": "P36",
+          "vertexRank": 40,
+          "tangentDimension": 8,
+          "tangentBasis": [
+            "b3ec0a80000001",
+            "55800c00000002",
+            "138fe53f5e7dd4",
+            "44b80f00000020",
+            "85180f80000200",
+            "c5b80380008000",
+            "c9380380200000",
+            "b34c0940000000"
+          ],
+          "vertex": "a0c3ec7f5e7dd4",
+          "pairRankCensus": {
+            "1:38": 171,
+            "2:38": 855,
+            "3:36": 570
+          },
+          "kernelIntersectionCensus": {
+            "1:6": 171,
+            "2:4": 855,
+            "3:0": 570
+          },
+          "carrierRank": 36
+        }
+      ],
+      "adjacencyCarrierSampleSize": 30913,
+      "adjacencyCarrierRankCensus": {
+        "16": 627,
+        "22": 855,
+        "24": 5985,
+        "26": 570,
+        "28": 14440,
+        "30": 171,
+        "32": 7695,
+        "36": 570
+      },
+      "sampleMin": 16,
+      "minCount": 627,
+      "minExactlyAdjacencyVertices": false
+    }
+  ],
+  "perkel_weight_four": [
+    {
+      "label": "57",
+      "D": 56,
+      "weightOrbits": [
+        {
+          "weight": 2,
+          "tuples": 1596,
+          "rankCensus": {
+            "22": 855,
+            "26": 570,
+            "30": 171
+          },
+          "lowOrbits": []
+        },
+        {
+          "weight": 3,
+          "tuples": 29260,
+          "rankCensus": {
+            "16": 570,
+            "24": 5985,
+            "28": 14440,
+            "32": 7695,
+            "36": 570
+          },
+          "lowOrbits": [
+            {
+              "rep": [
+                0,
+                3,
+                5
+              ],
+              "size": 570,
+              "rank": 16,
+              "dist": [
+                2,
+                2,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "weight": 4,
+          "tuples": 395010,
+          "rankCensus": {
+            "22": 18810,
+            "26": 92910,
+            "30": 145350,
+            "34": 129390,
+            "38": 8550
+          },
+          "lowOrbits": []
+        }
+      ],
+      "lowCount": 627,
+      "lowOrbits": [
+        {
+          "orbitSize": 57,
+          "rep": [
+            0
+          ],
+          "rank": 16,
+          "pairRankDegree": {
+            "22": 240,
+            "26": 320,
+            "30": 66
+          }
+        },
+        {
+          "orbitSize": 570,
+          "rep": [
+            0,
+            3,
+            5
+          ],
+          "rank": 16,
+          "pairRankDegree": {
+            "10": 2,
+            "14": 3,
+            "18": 24,
+            "22": 105,
+            "26": 366,
+            "30": 120,
+            "32": 6
+          }
+        }
+      ]
+    }
+  ]
+}
