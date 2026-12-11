@@ -1,0 +1,61 @@
+{
+  "core": {
+    "unit": "6f",
+    "generator": "1b",
+    "polynomial": [
+      1,
+      2,
+      1
+    ],
+    "unitNorm": 2,
+    "fixedVectors": [
+      "0",
+      "6f",
+      "b5",
+      "da"
+    ],
+    "isometries": [
+      "1:0",
+      "1:1"
+    ],
+    "normMultipliers": 1,
+    "automorphismLiftCount": 20,
+    "normMultiplicationChecks": 256,
+    "possibleEquivariantUnits": 3
+  },
+  "complement": {
+    "unit": "18",
+    "generator": "4e",
+    "polynomial": [
+      1,
+      2,
+      1
+    ],
+    "unitNorm": 2,
+    "fixedVectors": [
+      "0"
+    ],
+    "isometries": [
+      "1:0",
+      "1:1",
+      "10:1",
+      "9:0",
+      "4:1",
+      "4:0",
+      "9:1",
+      "10:0",
+      "6:1",
+      "6:0"
+    ],
+    "normMultipliers": 5,
+    "automorphismLiftCount": 4,
+    "normMultiplicationChecks": 256,
+    "possibleEquivariantUnits": 0
+  },
+  "carrierCount": 171,
+  "globalCoreUnitSections": 3,
+  "globalComplementUnitSections": 0,
+  "localFieldAutomorphismGroup": "Gal(F16/F4)=C2",
+  "coreGlobalMultiplication": "transport fixed unit and norm; multiplication independent of Schreier path",
+  "complementObstruction": "norm-one rotations forbid invariant unit"
+}
