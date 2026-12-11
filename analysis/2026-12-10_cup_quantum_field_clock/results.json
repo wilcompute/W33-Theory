@@ -1,0 +1,217 @@
+{
+  "magic": {
+    "genIndices": [
+      0,
+      3,
+      15,
+      39,
+      75,
+      99,
+      170
+    ],
+    "pairOrbits": 40,
+    "pairOrbitSizes": {
+      "1": 1,
+      "77": 3,
+      "330": 3,
+      "616": 3,
+      "1232": 3,
+      "2310": 3,
+      "4620": 3,
+      "13860": 1,
+      "18480": 9,
+      "27720": 3,
+      "36960": 1,
+      "55440": 3,
+      "110880": 3,
+      "221760": 1
+    },
+    "rankCensus": {
+      "0": 1,
+      "8": 539,
+      "12": 2310,
+      "14": 97020,
+      "16": 231154,
+      "18": 2199120,
+      "20": 16558080,
+      "22": 56253120,
+      "24": 240868320,
+      "26": 487872000,
+      "28": 269660160
+    },
+    "momentNumerator": "78749587456",
+    "momentDenominator": "2^60",
+    "M2": 23.80344668542636
+  },
+  "tomotope": {
+    "rankCensus": {
+      "0": 1,
+      "4": 49,
+      "6": 294,
+      "8": 168
+    },
+    "momentNumerator": "4768",
+    "momentDenominator": "2^18",
+    "M2": 5.780831479537838
+  },
+  "tenDisjointCCZM2": 15.405683813627027,
+  "randomControl8192ShiftRankSamples": [
+    {
+      "20": 61,
+      "22": 29,
+      "24": 279,
+      "26": 2136,
+      "28": 5687
+    },
+    {
+      "16": 1,
+      "18": 3,
+      "20": 44,
+      "22": 16,
+      "24": 308,
+      "26": 2132,
+      "28": 5688
+    },
+    {
+      "18": 3,
+      "20": 44,
+      "22": 14,
+      "24": 288,
+      "26": 2125,
+      "28": 5718
+    }
+  ],
+  "tqft": {
+    "cocycleMonomials": 56,
+    "anyonsByQuantumDimension": {
+      "1": 1024,
+      "4": 4928,
+      "8": 5280,
+      "16": 2464
+    },
+    "torus": 13696,
+    "globalDimension": 1048576,
+    "genus2": 1493303296,
+    "regularPairs": 13696,
+    "modularRowChecks": 1024,
+    "spins": {
+      "out": {
+        "+1": 4920,
+        "-1": 3896,
+        "+i": 2440,
+        "-i": 2440
+      },
+      "fluxByRankAndDiagonal": {
+        "6:0": 208,
+        "4:0": 51,
+        "8:0": 300,
+        "6:1": 122,
+        "8:1": 316,
+        "4:1": 26
+      }
+    },
+    "linearTwistSpins": {
+      "out": {
+        "+1": 4584,
+        "-1": 3560,
+        "+i": 2776,
+        "-i": 2776
+      },
+      "fluxByRankAndDiagonal": {
+        "6:1": 142,
+        "4:0": 47,
+        "4:1": 30,
+        "8:0": 276,
+        "8:1": 340,
+        "6:0": 188
+      }
+    },
+    "normalizedGaussSum": 1,
+    "schmidtLargestEigenvalue": 0.0130615234375
+  },
+  "temporal": {
+    "basis57": [
+      "64000008000000",
+      "2004002000000",
+      "6002000000000"
+    ],
+    "halfRanks57": [
+      0,
+      4,
+      4,
+      7,
+      4,
+      7,
+      7,
+      8
+    ],
+    "positiveWalsh57": 1,
+    "negativeKernelWitnessAt99over100": -0.008336680706950483,
+    "tomotopeHalfRanks": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "process": {
+      "halfIdentity": "25/256",
+      "fullIdentity": "107/8192",
+      "conditionalSecondIdentityIndependent": "25/256",
+      "conditionalSecondIdentityCorrelated": "107/8192"
+    }
+  },
+  "geometry": {
+    "intersectionArray": {
+      "b": [
+        22,
+        21,
+        20
+      ],
+      "c": [
+        1,
+        2,
+        6
+      ]
+    },
+    "laplacianSpectrum": {
+      "0": 1,
+      "16": 330,
+      "24": 616,
+      "32": 77
+    },
+    "normalizedGap": "8/11",
+    "lazyRicci": "1/22",
+    "nonlazyRicci": 0,
+    "resistance": [
+      "0",
+      "93/1024",
+      "73/768",
+      "293/3072"
+    ],
+    "kirchhoffIndex": "149600/3",
+    "resistanceNumerators": [
+      0,
+      8928,
+      9344,
+      9376
+    ],
+    "resistanceDenominator": 98304
+  },
+  "improvedFCCWeyl": {
+    "chiralityByActiveSineCount": {
+      "0:1": 1,
+      "0:-1": 3,
+      "1:-1": 6,
+      "2:1": 12,
+      "3:-1": 4
+    },
+    "positive": 13,
+    "negative": 13,
+    "total": 26,
+    "net": 0
+  }
+}
