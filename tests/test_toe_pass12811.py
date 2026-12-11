@@ -708,3 +708,9 @@ def test_pass12854h_signed_cubic_corrects_democratic_claim():
     assert s["unit_coordinate_A11"] == [[-1.0, 5], [0.0, 17], [1.0, 5]] and s["A_identity_mass_squared"] == [1.0, 4.0]
     assert s["family_blind_signed_g=h"] == [[-6.0, 1], [-3.0, 12], [3.0, 14]]
     assert sorted(m for _, m in s["family_blind_signed_h/g=0.75"]) == [1, 6, 6, 6, 8]
+
+def test_pass12854i_opposite_trinifications_are_trace_terms():
+    o = load("explore_pass12854i_opposite_trinifications.json")
+    assert o["opposite"] == 27 and o["collinear"] == 12 and o["two_point_stabiliser_order"] == 48
+    assert o["two_point_stabiliser_orbits_on_trace_planes"] == {"(1, 6, 8, 12)": 27} and o["canonical_bijection_opposite_to_trace_planes"]
+    assert o["contained_counts"] == [[12, 27]]
