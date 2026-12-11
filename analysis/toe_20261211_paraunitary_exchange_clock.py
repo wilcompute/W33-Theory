@@ -10,6 +10,10 @@ x=s.symbols('x');c=s.Rational(1,2)
 p=1-x/2-x*x/8-x**3/16
 assert s.series(s.sqrt(1-x)-p,x,0,4).removeO()==0
 assert p.subs(x,1)==s.Rational(5,16)
+# theta'= -p'(x) sqrt(x(1-x))/sqrt(1-p²).
+# Exact positivity proves |theta'|<=1/2 globally, not merely a grid scan.
+assert s.expand(1-p*p-4*x*(1-x)*s.diff(p,x)**2-7*x**4*(5*x*x+8*x+20)/256)==0
+print('exact global quasienergy group speed cap 1/2')
 # Laurent p(z) with x=(2-z-z^-1)/4
 z=s.symbols('z');pl=s.expand(p.subs(x,(2-z-1/z)/4))
 F=s.expand(z**6*(1-pl**2));assert s.Poly(F,z).degree()==12
@@ -42,4 +46,4 @@ k=np.linspace(1e-4,np.pi,10000);x=np.sin(k/2)**2;pv=1-x/2-x*x/8-x**3/16
 v=(.5+x/4+3*x*x/16)*np.sin(k)/2/np.sqrt(1-pv*pv)
 print('sampled max group velocity',max(v),'continuum .5, strict cone radius3 per step')
 assert max(v)<.50001
-print('PASS strict discrete-time cone and high-order gapless dispersion; no universal matching of strict and continuum speed')
+print('PASS exact group speed cap 1/2; strict discrete-time cone and high-order gapless dispersion; no universal matching of strict and continuum speed')
