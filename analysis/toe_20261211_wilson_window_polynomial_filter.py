@@ -9,7 +9,7 @@ Emax=np.sqrt(6*(149/120)**2/4+(lam*8/(2*np.sqrt(6)))**2)
 q=(Emax/alpha)**2;assert q<.25
 print('rigorous E bound',Emax,'cos² bound',q,'window halfwidth',np.arcsin(np.sqrt(q)))
 for k in [np.zeros(3),np.array([.2,.3,.5]),np.array([1.,2.,3.])]:
- H,W,S=model(k,True);n=len(W);I=np.eye(n)
+ H,W,S=model(k,True);n=len(W);I=np.eye(n,dtype=complex)
  C=(W+W.conj().T)/2;D=(W-W.conj().T)/(2j)
  assert np.allclose(C@D,D@C) and np.allclose(C@C+D@D,I)
  # Choose positive sine window around +pi/2, with flat bands at 0/pi.
