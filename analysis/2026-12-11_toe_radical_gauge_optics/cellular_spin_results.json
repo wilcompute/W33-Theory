@@ -1,0 +1,148 @@
+{
+  "configs": [
+    {
+      "name": "native",
+      "evenHarmonic": 1,
+      "oddHarmonic": 400,
+      "chi": -399,
+      "productBlocks": [
+        {
+          "q": 1,
+          "spinKernelDimension": 2500,
+          "spinIndex": 1,
+          "cellularSpinIndex": -399,
+          "productDimension": 2422500,
+          "gapLower": 0.7200178380495609
+        },
+        {
+          "q": -2,
+          "spinKernelDimension": 2500,
+          "spinIndex": 4,
+          "cellularSpinIndex": -1596,
+          "productDimension": 2422500,
+          "gapLower": 0.5343518367700959
+        },
+        {
+          "q": 4,
+          "spinKernelDimension": 2500,
+          "spinIndex": 16,
+          "cellularSpinIndex": -6384,
+          "productDimension": 2422500,
+          "gapLower": 0.11318061552244202
+        }
+      ],
+      "exceptionalProductIndex": -28728,
+      "minimumGapLower": 0.11318061552244202
+    },
+    {
+      "name": "full",
+      "evenHarmonic": 2166,
+      "oddHarmonic": 0,
+      "chi": 2166,
+      "productBlocks": [
+        {
+          "q": 1,
+          "spinKernelDimension": 2500,
+          "spinIndex": 1,
+          "cellularSpinIndex": 2166,
+          "productDimension": 8835000,
+          "gapLower": 0.7200178380495609
+        },
+        {
+          "q": -2,
+          "spinKernelDimension": 2500,
+          "spinIndex": 4,
+          "cellularSpinIndex": 8664,
+          "productDimension": 8835000,
+          "gapLower": 0.5343518367700959
+        },
+        {
+          "q": 4,
+          "spinKernelDimension": 2500,
+          "spinIndex": 16,
+          "cellularSpinIndex": 34656,
+          "productDimension": 8835000,
+          "gapLower": 0.11318061552244202
+        }
+      ],
+      "exceptionalProductIndex": 155952,
+      "minimumGapLower": 0.11318061552244202
+    },
+    {
+      "name": "minimal",
+      "evenHarmonic": 1,
+      "oddHarmonic": 0,
+      "chi": 1,
+      "productBlocks": [
+        {
+          "q": 1,
+          "spinKernelDimension": 2500,
+          "spinIndex": 1,
+          "cellularSpinIndex": 1,
+          "productDimension": 3422500,
+          "gapLower": 0.7200178380495609
+        },
+        {
+          "q": -2,
+          "spinKernelDimension": 2500,
+          "spinIndex": 4,
+          "cellularSpinIndex": 4,
+          "productDimension": 3422500,
+          "gapLower": 0.5343518367700959
+        },
+        {
+          "q": 4,
+          "spinKernelDimension": 2500,
+          "spinIndex": 16,
+          "cellularSpinIndex": 16,
+          "productDimension": 3422500,
+          "gapLower": 0.11318061552244202
+        }
+      ],
+      "exceptionalProductIndex": 72,
+      "minimumGapLower": 0.11318061552244202
+    }
+  ],
+  "twisted": [
+    {
+      "name": "native trivial line",
+      "b0": 1,
+      "b1": 400,
+      "b2": 0,
+      "index": -399,
+      "zero": 401
+    },
+    {
+      "name": "native nontrivial flat line",
+      "b0": 0,
+      "b1": 399,
+      "b2": 0,
+      "index": -399,
+      "zero": 399
+    },
+    {
+      "name": "minimal contractible",
+      "b0": 1,
+      "b1": 0,
+      "b2": 0,
+      "index": 1,
+      "zero": 1
+    },
+    {
+      "name": "full simply connected",
+      "b0": 1,
+      "b1": 0,
+      "b2": 2165,
+      "index": 2166,
+      "zero": 2166
+    }
+  ],
+  "signTraceChecks": 36,
+  "maxCancellation": 0,
+  "activationLaw": "flat local system extends iff every added relator holonomy is identity",
+  "gapProof": "H_total²=I tensor H_spin²+D_X² tensor I",
+  "heatTraceFactorization": "Tr exp(-s H_total²)=Tr exp(-s D_X²)*Tr exp(-s H_spin²)",
+  "indexFormula": "-Tr sign(H_total)/2=chi(X)*nu_spin",
+  "originalRootCount": 171,
+  "minimumAdded": 400
+}
