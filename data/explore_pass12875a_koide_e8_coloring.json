@@ -1,0 +1,56 @@
+{
+ "koide": {
+  "lepton": {
+   "Koide_Q": 0.666661,
+   "equipartition_ratio_r": 1.000018,
+   "eta2": 0.499991
+  },
+  "up_MZ": {
+   "Koide_Q": 0.888574,
+   "equipartition_ratio_r": 0.60034,
+   "eta2": 0.832861
+  },
+  "down_MZ": {
+   "Koide_Q": 0.74562,
+   "equipartition_ratio_r": 0.8085,
+   "eta2": 0.618429
+  }
+ },
+ "lepton_brannen_delta_mod_2pi_over_3": 1.872169,
+ "two_ninths": 0.222222,
+ "identity": "Q = 2/3 <=> |trivial component|^2 = |doublet component|^2 of sqrt(m) under Z3 (r = 1)",
+ "identity_Q = (1 + 1/r)/3 verified": true,
+ "eisenstein_gauge_overlap_phases": [
+  30,
+  90,
+  150,
+  210,
+  270,
+  330
+ ],
+ "E8_real_gram_values": [
+  -2.0,
+  -1.0,
+  0.0,
+  1.0,
+  2.0
+ ],
+ "E8_240_distinct": true,
+ "E8_norms_2": true,
+ "E8_reflection_closed_sampled": true,
+ "E8_rank": 8,
+ "E8_identified": true,
+ "E8_60deg_lift_pairs_per_nonorth_ray_pair": [
+  12
+ ],
+ "E8_orthogonal_ray_pairs_give_orthogonal_hexagons": true,
+ "max_coclique_partial_ovoid": 7,
+ "chromatic_lower_bound": 6,
+ "chromatic_number": 6,
+ "clique_number": 4,
+ "orthogonal_rank": 4,
+ "rank1_quantum_chromatic_number": "not certified for complex rays (theorem 1106.0712 is stated for real KS sets)",
+ "quantum_coloring_gap": 2,
+ "basis_unbiased_to_all_40_rays_residual": 6.0,
+ "Mc_construction_exists": false
+}

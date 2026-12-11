@@ -28,3 +28,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | no equivariant Pauli embedding mod 3 either (plain, sign-twisted, anti-symplectic) | analysis/explore_pass12873a_..., explore_pass12874a_... |
 | Tian-Yau cover h21 = 23 with Z3 characters (9,7,7); 15/165 family triples allowed at the Fermat point | analysis/explore_pass12873a_..., explore_pass12874a_... |
 | single-photon reconstruction: soft BP, 1.6-3.2e4 photons, systematic floor eps ~ 0.22 | analysis/explore_pass12866b_..., 12867b_..., 12868b_..., 12870a_... |
+| Koide Q = (1 + 1/r)/3, r = trivial/doublet Z3 norm ratio of sqrt(m); leptons r = 1.000018 | analysis/explore_pass12875a_koide_e8_coloring.py |
+| Bargmann law <=> Eisenstein gauge; 240 phase lifts = E8 roots (reflection-closed) | analysis/explore_pass12875a_koide_e8_coloring.py |
+| Witting orthogonality graph: partial ovoid 7, chromatic number 6, clique 4 | analysis/explore_pass12875a_koide_e8_coloring.py |
+| CKM held-out test falsifies rank-one democracy + corrections (V_us ~ 0.7, V_cb ~ 0.01) | analysis/explore_pass12875b_ty_texture_ckm.py |

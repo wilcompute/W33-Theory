@@ -1042,3 +1042,18 @@ def test_pass12874_twisted_selection_robust():
     assert a["family_triples_total"] == 165 and a["family_triples_allowed_at_Fermat_point"] == 15
     r = a["robust_joint"]
     assert r["up_generic_down_lepton_doublet_GJ"]["p_value"] > r["all_generic"]["p_value"] > 0.05
+
+def test_pass12875_koide_e8_coloring():
+    a = load("explore_pass12875a_koide_e8_coloring.json")
+    assert abs(a["koide"]["lepton"]["equipartition_ratio_r"] - 1) < 1e-4 and a["identity_Q = (1 + 1/r)/3 verified"]
+    assert a["koide"]["up_MZ"]["equipartition_ratio_r"] < 0.9 and a["koide"]["down_MZ"]["equipartition_ratio_r"] < 0.9
+    assert a["eisenstein_gauge_overlap_phases"] == [30, 90, 150, 210, 270, 330]
+    assert a["E8_real_gram_values"] == [-2.0, -1.0, 0.0, 1.0, 2.0] and a["E8_identified"] and a["E8_rank"] == 8
+    assert a["max_coclique_partial_ovoid"] == 7 and a["chromatic_number"] == 6 and not a["Mc_construction_exists"]
+
+def test_pass12875_ty_texture_ckm():
+    b = load("explore_pass12875b_ty_texture_ckm.json")
+    assert b["allowed_triples"] == 15
+    r = b["Fermat_point_rank_by_higgs"]; assert r["('xy', (2, 2))"] == [3] and r["('xy', (1, 1))"] == [9]
+    for m in b["ckm_held_out"].values():
+        assert m["medians"]["Vus"] > 0.5 and m["medians"]["Vcb"] < 0.02
