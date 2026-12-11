@@ -1,0 +1,85 @@
+{
+  "frameIndices": [
+    0,
+    4,
+    8
+  ],
+  "polarizedCubicValue": 1,
+  "sharedMomentZero": true,
+  "Fflat": "S=-lambda I3, Phi=0",
+  "brokenGaugeRank": 50,
+  "unbrokenRootCount": 24,
+  "unbrokenCartanRank": 4,
+  "unbrokenRootWeights": [
+    "1,0,1,0,1,0",
+    "1,0,1,0,0,1",
+    "1,0,1,0,-1,-1",
+    "0,-1,0,-1,-1,0",
+    "0,-1,0,-1,0,-1",
+    "0,-1,0,-1,1,1",
+    "1,1,1,1,-1,0",
+    "1,1,1,1,0,-1",
+    "1,1,1,1,1,1",
+    "0,1,0,1,1,0",
+    "0,1,0,1,0,1",
+    "0,1,0,1,-1,-1",
+    "-1,0,-1,0,-1,0",
+    "-1,0,-1,0,0,-1",
+    "-1,0,-1,0,1,1",
+    "-1,-1,-1,-1,1,0",
+    "-1,-1,-1,-1,0,1",
+    "-1,-1,-1,-1,-1,-1",
+    "0,0,0,0,-1,1",
+    "0,0,0,0,-2,-1",
+    "0,0,0,0,1,-1",
+    "0,0,0,0,-1,-2",
+    "0,0,0,0,2,1",
+    "0,0,0,0,1,2"
+  ],
+  "effectiveHessianRanks": [
+    {
+      "lambda": "0/36",
+      "rank": 66,
+      "nullity": 105,
+      "physicalQuadraticNullity": 55
+    },
+    {
+      "lambda": "1/36",
+      "rank": 121,
+      "nullity": 50,
+      "physicalQuadraticNullity": 0
+    },
+    {
+      "lambda": "2/36",
+      "rank": 121,
+      "nullity": 50,
+      "physicalQuadraticNullity": 0
+    },
+    {
+      "lambda": "3/36",
+      "rank": 121,
+      "nullity": 50,
+      "physicalQuadraticNullity": 0
+    },
+    {
+      "lambda": "6/36",
+      "rank": 121,
+      "nullity": 50,
+      "physicalQuadraticNullity": 0
+    },
+    {
+      "lambda": "12/36",
+      "rank": 121,
+      "nullity": 50,
+      "physicalQuadraticNullity": 0
+    },
+    {
+      "lambda": "36/36",
+      "rank": 121,
+      "nullity": 50,
+      "physicalQuadraticNullity": 0
+    }
+  ],
+  "D4OrderedA2Pairs": 192,
+  "orthogonalA1Roots": 0
+}
