@@ -150,9 +150,10 @@ def min_indices(M):
   out += [d]*(s-last);prev=h;last=s
   if len(out)==2:return out
  raise AssertionError('minimal indices')
+pencils={}
 for i,j in it.product(range(3),repeat=2):
  k=(i+j)%3;V=np.array([mm(mm(IT,T[a]),BS[j]) for a in AS[i]])
- assert not np.any(np.delete(V,[2*k,2*k+1],axis=1));V=V[:,2*k:2*k+2,:].transpose(1,0,2)
+ assert not np.any(np.delete(V,[2*k,2*k+1],axis=1));V=V[:,2*k:2*k+2,:].transpose(1,0,2);pencils[i,j]=V.copy()
  vals=ar([det(V[0]+a*V[1]) for a in range(9)])
  c=mm(inv(ar([[a**b for b in range(9)] for a in range(9)])),vals[:,None])[:,0]
  poly=sp.Poly(sum(K.to_sympy(v)*t**b for b,v in enumerate(c)),t,extension=K.ext.as_expr())
