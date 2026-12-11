@@ -1,0 +1,52 @@
+{
+ "branching_351p_SO10": true,
+ "branching_126_SU5": true,
+ "GJ_vev_traceless": true,
+ "GJ_texture_cd_over_cl": {
+  "median": 10.17,
+  "q16": 4.93,
+  "q84": 22.04,
+  "observed": 34.4,
+  "observed_percentile": 0.927
+ },
+ "joint_sector_test_eps0.2": {
+  "generic": {
+   "median": 1.019,
+   "percentiles": {
+    "c_u": 0.22,
+    "c_d": 0.955,
+    "27 c_l": 0.89
+   },
+   "two_sided_tails": {
+    "c_u": 0.44,
+    "c_d": 0.09,
+    "27 c_l": 0.22
+   },
+   "product_of_tails": 0.008712
+  },
+  "doublet": {
+   "median": 2.177,
+   "percentiles": {
+    "c_u": 0.053,
+    "c_d": 0.676,
+    "27 c_l": 0.5
+   },
+   "two_sided_tails": {
+    "c_u": 0.106,
+    "c_d": 0.648,
+    "27 c_l": 1.0
+   },
+   "product_of_tails": 0.06869
+  }
+ },
+ "D4_mod2_image_order": 576,
+ "D4_mod2_image_element_orders": {
+  "1": 1,
+  "2": 75,
+  "3": 80,
+  "4": 180,
+  "6": 240
+ },
+ "kernel_order_to_mod2": 2,
+ "contains_parallel_48_profile": true
+}

@@ -980,3 +980,15 @@ def test_pass12867_soft_decoder():
     r = {(x["drift"], x["eps"], x["visibility"], x["photons_per_triangle"]): x for x in b["soft_vs_hard"]}
     assert r[(False, 0.0, 1.0, 5)]["soft_bp"] == 1.0 and r[(False, 0.0, 1.0, 5)]["hard_bp"] < 1.0
     assert r[(False, 0.0, 0.8, 10)]["soft_bp"] == 1.0 and r[(True, 0.2, 1.0, 40)]["soft_bp"] == 1.0
+
+def test_pass12868_gj_d4mod2_joint():
+    a = load("explore_pass12868a_gj_d4mod2_joint.json")
+    assert a["branching_351p_SO10"] and a["branching_126_SU5"] and a["GJ_vev_traceless"]
+    g = a["GJ_texture_cd_over_cl"]; assert 5 < g["median"] < 20 and 0.8 < g["observed_percentile"] < 0.99
+    j = a["joint_sector_test_eps0.2"]
+    assert j["doublet"]["product_of_tails"] > 5 * j["generic"]["product_of_tails"]
+    assert a["D4_mod2_image_order"] == 576 and a["kernel_order_to_mod2"] == 2 and a["contains_parallel_48_profile"]
+
+def test_pass12868_soft_decoder_grid():
+    g = {(r["eps"], r["visibility"]): r["min_photons_all_success"] for r in load("explore_pass12868b_soft_decoder_grid.json")["grid"]}
+    assert g[(0.0, 1.0)] == 5 and g[(0.1, 0.8)] == 10 and g[(0.2, 1.0)] is None

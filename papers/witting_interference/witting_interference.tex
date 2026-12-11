@@ -64,7 +64,21 @@ $0.2$, $1$ & $0$ & $0$ & $0$ \\
 \bottomrule
 \end{tabular}
 \end{center}
-(fraction of runs recovering the symplectic form exactly; static errors; drifting errors give the same picture, with $0.38$ instead of $0$ at $\epsilon=0.2$, $20$ photons). With $20$ photons per triangle the full reconstruction needs $3240\times20\approx6.5\times10^4$ photons and tolerates miscalibration up to $\epsilon\approx0.1$ at visibility $0.8$. Soft-decision decoding, which weights each triangle by its count difference $n_+-n_-$ and the known class bias and caps the weight with an $8\%$ systematic floor, does markedly better. It succeeds in every run with $5$ photons per triangle for ideal optics (hard decoding: $38\%$) and with $10$ at visibility $0.8$. It also tolerates $\epsilon=0.15$ at $v=0.8$ with $20$ photons, and drifting $\epsilon=0.2$ with $40$. The realistic budget is therefore $1.6$--$3.2\times10^4$ photons.
+(fraction of runs recovering the symplectic form exactly; static errors; drifting errors give the same picture, with $0.38$ instead of $0$ at $\epsilon=0.2$, $20$ photons). With $20$ photons per triangle the full reconstruction needs $3240\times20\approx6.5\times10^4$ photons and tolerates miscalibration up to $\epsilon\approx0.1$ at visibility $0.8$. Soft-decision decoding, which weights each triangle by its count difference $n_+-n_-$ and the known class bias and caps the weight with an $8\%$ systematic floor, does markedly better. It succeeds in every run with $5$ photons per triangle for ideal optics (hard decoding: $38\%$) and with $10$ at visibility $0.8$. It also tolerates $\epsilon=0.15$ at $v=0.8$ with $20$ photons, and drifting $\epsilon=0.2$ with $40$. The realistic budget is therefore $1.6$--$3.2\times10^4$ photons. Over a grid of static miscalibration and visibility ($12$ trials per point), the minimal photon number per triangle with all trials successful is:
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+$\epsilon$ & $v=1$ & $v=0.9$ & $v=0.8$ & $v=0.7$ \\
+\midrule
+$0$ & 5 & 5 & 10 & 10 \\
+$0.05$ & 5 & 10 & 10 & 20 \\
+$0.1$ & 5 & 10 & 10 & 40 \\
+$0.15$ & 20 & 40 & 80 & 40 \\
+$0.2$ & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{center}
+(-- means not recovered with up to $80$ photons; at $\epsilon=0.2$ systematic sign errors exceed the decoding threshold.)
 
 \section{Two shorter tests}
 \emph{Quantum switch.} For a point $p$ of $W(3,3)$, the Heisenberg group of its stabiliser lifts to unitaries $U_x,U_y$ on $\mathbb C^4$. Their group commutator, in which the lift phases cancel, has eigenvalue $1$ on $|p\rangle$ and $\omega^{-1}$ on its orthogonal complement. A which-path qubit in superposition of the orders $U_xU_y$ and $U_yU_x$, acting on any of the $12$ states orthogonal to $|p\rangle$, reads $\langle U_x^\dagger U_y^\dagger U_xU_y\rangle=-\tfrac12-\tfrac{\sqrt3}2 i$. In the $Y$ quadrature the click probability is $0.067$, against $\tfrac12$ for any real four-dimensional model: $34$ shots for $5\sigma$, $53$ at visibility $0.8$.
@@ -73,6 +87,8 @@ $0.2$, $1$ & $0$ & $0$ & $0$ \\
 
 \section{Assumptions and scope}
 All tests assume the photon is confined to the four interferometer modes (a dimension bound) and fair sampling of the postselected events. They test the complex structure of a specific four-dimensional configuration; they are not device-independent tests of real quantum theory in all dimensions such as the network test of Renou et al.\ (Nature 600, 625 (2021)). The reconstruction is new in kind. It recovers an entire finite geometry, $W(3,3)$ with its symplectic form, from interference phases, with built-in error correction.
+
+\paragraph{Relation to existing tests.} The network tests of real quantum theory, Li et al.\ (photonic, two independent entangled sources, $4.5\sigma$; PRL 128, 040402 (2022)) and Chen et al.\ (superconducting, $43\sigma$; PRL 128, 040403 (2022)), are device-independent with respect to real quantum theory of any dimension. The protocols here need one photon, linear optics and a dimension bound, and they recover more: not one inequality violation but an entire finite symplectic geometry, together with the chirality fixed by the antiunitary symmetry. They complement the network tests rather than replace them.
 
 \paragraph{Related work.} Cycle tests and relational information between states: Oszmaniec, Brod and Galv\~ao, arXiv:2109.10006. Unitary-invariant imaginarity witnesses: Fernandes, Wagner, Novo and Galv\~ao, arXiv:2403.15066. Bargmann invariants for imaginarity: Li and Tan, arXiv:2412.08022.
 \end{document}
