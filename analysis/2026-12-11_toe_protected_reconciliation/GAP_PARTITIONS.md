@@ -1,0 +1,2 @@
+# Stronger syndrome gap certificate by disjoint spanning partitions
+Generate deterministic shuffled greedy full-rank check sets; retain only partitions whose complement also spans all666 quaternary constraints. For each nonzero syndrome, its support must meet both sides of every partition. Encode each check by96-bit membership signature and exhaust all pairs/triples, ruling out small supports if all have a monochromatic partition. This is a rigorous lower bound, not full gap if >3 supports survive.
