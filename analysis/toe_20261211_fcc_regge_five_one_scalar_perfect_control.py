@@ -42,11 +42,21 @@ for w in [np.ones(5)/5,*rng.dirichlet(np.ones(5)*4,4)]:
  x=w@P;q=np.sum((P-x)**2,axis=1);A,D,keys=curv(q,sub)
  assert abs(A@D-S0)<1e-10
  inside=np.array([5 in t for t in keys]);assert np.max(abs(D[inside]))<1e-10
- eps=1e-5;JA=[];JD=[]
- for v in np.eye(5):
-  a,b,_=curv(q+eps*v,sub);c,d,_=curv(q-eps*v,sub)
-  JA.append((a-c)/(2*eps));JD.append((b-d)/(2*eps))
- H=np.array(JA)@np.array(JD).T
+ # Analytic first derivatives of Gram determinant and dihedral angles.
+ L=Lmatrix(q);JA=np.zeros((5,len(keys)));JD=JA.copy()
+ for k,v in enumerate(np.eye(5)):
+  dL=np.zeros((6,6));dL[5,:5]=dL[:5,5]=v
+  for j,t in enumerate(keys):
+   JA[k,j]=A[j]*np.trace(np.linalg.solve(gram(t,L),gram(t,dL)))/2
+  for s in sub:
+   Gi=np.linalg.inv(gram(s,L));R=np.vstack([-np.ones(4),np.eye(4)])
+   B=R@Gi@R.T;dB=-R@Gi@gram(s,dL)@Gi@R.T
+   for i,j in it.combinations(range(5),2):
+    tri=tuple(v for k,v in enumerate(s) if k not in [i,j])
+    n=np.sqrt(B[i,i]*B[j,j]);co=-B[i,j]/n
+    dc=-dB[i,j]/n-co*(dB[i,i]/B[i,i]+dB[j,j]/B[j,j])/2
+    JD[k,keys.index(tri)]+=dc/np.sqrt(1-co*co)
+ H=JA@JD.T
  G=2*(x-P)
  assert np.linalg.norm(H-H.T)<1e-6
  assert np.linalg.norm(H@G)<1e-6
