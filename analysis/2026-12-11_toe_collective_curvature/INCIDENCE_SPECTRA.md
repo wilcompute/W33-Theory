@@ -1,0 +1,2 @@
+# Exact incidence spectra
+Factor root-shell quotient polynomials (integer factors found by SymPy, products checked exactly). Match all 21 trace moments by integer multiplicity search with top multiplicity1 (connected graph; can also infer from moments and spectral gap). Root-shell quotient covers full spectrum since adjacency is transitive and each spectral projection has nonzero root component; shell-constant invariant space contains root delta. Incidence Gram is A+5I or A+10I, full rank because corresponding negative degree is not root.
