@@ -930,3 +930,19 @@ def test_pass12864_error_corrected_reconstruction():
     dec = {r["p"]: r["success_rate"] for r in b["bit_flip_decoding"]}
     assert dec[0.01] == 1.0 and dec[0.03] == 1.0 and dec[0.12] >= 0.9 and dec[0.2] < 0.5
     assert b["photon_cost"][0]["total_photons_all_3240"] == 16200 and b["photon_cost"][0]["per_triangle_error"] < 0.04
+
+def test_pass12865_d4_triality_crosslinks():
+    a = load("explore_pass12865a_d4_triality_crosslinks.json")
+    assert a["tritangent_planes"] == 45 and a["plane_stabiliser_order"] == 1152 and a["action_on_3_lines"] == 6
+    assert a["kernel_order"] == 192 and a["reflections_in_kernel"] == 12 and a["27 = 1 + 10 + 16"]
+    assert a["E8_glue_over_E6xA2_is_Z3"] and a["GL23_onto_S3"] and a["GL23_triality_sections"] == 48
+    assert a["GL23_element_orders"] == {"1": 1, "2": 13, "3": 8, "4": 6, "6": 8, "8": 12}
+    assert a["parallel_48_element_orders"] == {"1": 1, "2": 7, "3": 8, "4": 24, "6": 8} and not a["same_order_statistics"]
+
+def test_pass12865_bp_and_democracy_audit():
+    b = load("explore_pass12865b_bp_decoder_democracy_audit.json")
+    assert b["pinned_edges"] == 39 and b["gauge_fixed_truth_complete"] and b["gauge_fixed_truth_consistent"]
+    dec = {r["p"]: r for r in b["decoders"]}
+    assert dec[0.12]["bp_success"] == 1.0 and dec[0.24]["bp_success"] == 0.0
+    assert b["delta_squared_rule_within_factor_3"] == {"up": True, "down": True, "lepton": False}
+    assert b["single_delta_all_sectors"] > 10

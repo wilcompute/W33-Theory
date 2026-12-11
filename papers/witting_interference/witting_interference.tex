@@ -1,0 +1,64 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\title{Reading a finite symplectic geometry off single-photon interference:\\ a proposal with the Witting configuration}
+\author{}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The $40$ Witting states of $\mathbb C^4$ realise the generalised quadrangle $W(3,3)$: orthogonality is collinearity, and the $40$ orthonormal bases are its lines. We show that every third-order Bargmann invariant of three pairwise non-orthogonal Witting states is non-real, that its phase is fixed by the symplectic form of $W(3,3)$ over $\mathbb F_3$, and that the phases therefore determine that form up to projective equivalence. We propose a single-photon interferometer that measures the sign of each phase without weak coupling. The resulting $[3240,501]$ binary code of triangle equations tolerates up to $\sim12\%$ sign errors, so the complete geometry can be reconstructed from $\sim1.6\times10^4$ photons, about $16$\,s at a $1$\,kHz detected rate. Two shorter tests need $34$ and $\sim130$ photons. All numbers below are exact computations or Monte Carlo simulations of ideal and noisy versions of the protocol.
+\end{abstract}
+
+\section{States and geometry}
+A single photon in four spatial modes is a ququart. The Witting states (one representative per ray) have entries in $\{0,\pm1,\pm\omega,\pm\omega^2\}/\sqrt3$ or are basis vectors, with $\omega=e^{2\pi i/3}$. Any two are either orthogonal or have overlap modulus $1/\sqrt3$. Each state is orthogonal to $12$ others. The $40$ orthonormal bases each contain $4$ states, and the incidence structure is $W(3,3)$: identify each state with a point $a\in PG(3,3)$, with $\langle a|b\rangle=0$ iff $B(a,b)=0$ for the standard symplectic form $B$ on $\mathbb F_3^4$. Preparing any state takes at most two beam splitters from a single input mode. Measuring in any basis of a spread (ten disjoint bases covering all $40$ states) takes at most four.
+
+\section{The phase law}
+For three pairwise non-orthogonal states let $\Delta(a,b,c)=\langle a|b\rangle\langle b|c\rangle\langle c|a\rangle$. It is invariant under rephasing of the states and under unitaries; complex conjugation sends $\Delta\to\bar\Delta$. Exhaustively, over all $3240$ such triples:
+\begin{itemize}
+\item $\Delta$ is never real: $\arg\Delta\in\{\pm30^\circ,\pm90^\circ\}$ and $|\Delta|=3^{-3/2}$.
+\item With $\chi(a,b,c)=B(a,b)B(b,c)B(c,a)\in\{\pm1\}$ (mod $3$; projectively invariant and alternating), $\arg\Delta=30^\circ\chi$ for the $2880$ triangles not on a hyperbolic line, and $\arg\Delta=-90^\circ\chi$ for the $360$ that lie on one.
+\item The complex built from the non-orthogonality graph ($40$ vertices, $540$ edges, $3240$ triangles) has vanishing first homology over $\mathbb Q$, $\mathbb F_2$ and $\mathbb F_3$. Hence every closed Bargmann cycle is a product of triangle phases and carries no further information.
+\item The symmetries of the configuration split by the sign character of $W(E_6)\cong PSp(4,3).2$. The $25920$ even elements act unitarily and preserve every $\Delta$; the $25920$ odd ones act antiunitarily and conjugate every $\Delta$.
+\end{itemize}
+Transition probabilities, which are all that contextuality or dimension witnesses use, are blind to the sign of the phase. The Bargmann phase is what carries the handedness of the configuration.
+
+\section{Measuring one phase with one photon}
+Prepare $|a\rangle$ and send it into two arms in superposition, one arm containing the reflection $R_b=1-2|b\rangle\langle b|$ (a four-mode unitary). Recombine, postselect the photon on $|c\rangle$, and read the which-arm qubit in the $Y$ basis. The two amplitudes are $\langle c|a\rangle$ and $\langle c|R_b|a\rangle=\langle c|a\rangle-2\langle c|b\rangle\langle b|a\rangle$, so the $Y$-asymmetry conditional on $|c\rangle$ is proportional to $\mathrm{Im}\,\Delta$:
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+triangle & postselection & $Y$-bias & photons for a $5.8\sigma$ sign \\
+\midrule
+$30^\circ$ & $2/9$ & $0.866$ & $202$ \\
+$90^\circ$ & $5/9$ & $0.693$ & $127$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+This is a Kirkwood--Dirac quasiprobability $\langle a|P_bP_c|a\rangle$, measured interferometrically rather than by weak coupling. A real model of the same dimension gives zero bias.
+
+\section{Reconstructing the geometry}
+Each measured sign gives one $\mathbb F_2$ equation $x_{ab}+x_{bc}+x_{ac}=y_{abc}$ for the unknown signs $x$ of $B$ on the $540$ non-orthogonal pairs. The $3240$ equations have rank $501$; the solution space is the $39$-dimensional rescaling of point representatives, so the measured signs fix the symplectic form up to projective equivalence. Each edge lies in $18$ triangles, so the triangle signs form a binary $[3240,501]$ code that corrects errors. Pinning the $39$ gauge edges, we decoded by belief propagation and by bit flipping:
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+per-triangle sign error $p$ & 0.05 & 0.12 & 0.16 & 0.20 & 0.24 \\
+\midrule
+belief propagation (success) & 1.00 & 1.00 & 0.70 & 0.17 & 0.00 \\
+bit flipping (success) & 0.97 & 0.93 & 0.70 & 0.03 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{center}
+With $5$ photons per triangle the per-triangle error is $3.6\%$, well inside the decodable region. The full reconstruction therefore needs $3240\times5\approx1.6\times10^4$ prepared photons. The redundancy also absorbs drift and crosstalk that flip individual signs.
+
+\section{Two shorter tests}
+\emph{Quantum switch.} For a point $p$ of $W(3,3)$, the Heisenberg group of its stabiliser lifts to unitaries $U_x,U_y$ on $\mathbb C^4$. Their group commutator, in which the lift phases cancel, has eigenvalue $1$ on $|p\rangle$ and $\omega^{-1}$ on its orthogonal complement. A which-path qubit in superposition of the orders $U_xU_y$ and $U_yU_x$, acting on any of the $12$ states orthogonal to $|p\rangle$, reads $\langle U_x^\dagger U_y^\dagger U_xU_y\rangle=-\tfrac12-\tfrac{\sqrt3}2 i$. In the $Y$ quadrature the click probability is $0.067$, against $\tfrac12$ for any real four-dimensional model: $34$ shots for $5\sigma$, $53$ at visibility $0.8$.
+
+\emph{Rank witness.} The $40\times40$ matrix of transition probabilities between the $40$ states and the $10$ bases of a spread has rank $16$ ($\sigma_{16}=2$, $\sigma_{17}=0$). Real quantum theory in dimension $\le5$ allows rank at most $15$. A matrix-Bernstein bound gives $5\sigma$ exclusion with $150$ photons per context ($6\times10^4$ in all). Static miscalibration keeps $\sigma_{17}=0$ exactly, so $\sigma_{17}$ monitors drift.
+
+\section{Assumptions and scope}
+All tests assume the photon is confined to the four interferometer modes (a dimension bound) and fair sampling of the postselected events. They test the complex structure of a specific four-dimensional configuration; they are not device-independent tests of real quantum theory in all dimensions such as the network test of Renou et al.\ (Nature 600, 625 (2021)). The reconstruction is new in kind. It recovers an entire finite geometry, $W(3,3)$ with its symplectic form, from interference phases, with built-in error correction.
+
+\paragraph{Related work.} Cycle tests and relational information between states: Oszmaniec, Brod and Galv\~ao, arXiv:2109.10006. Unitary-invariant imaginarity witnesses: Fernandes, Wagner, Novo and Galv\~ao, arXiv:2403.15066. Bargmann invariants for imaginarity: Li and Tan, arXiv:2412.08022.
+\end{document}
