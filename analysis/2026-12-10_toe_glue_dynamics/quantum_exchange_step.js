@@ -1,0 +1,19 @@
+function quantumGauge(){
+const R=n=>Array.from({length:n},(_,i)=>i),ck=(x,m)=>{if(!x)throw Error(m)},mod=x=>(x%3+3)%3,edges=R(4).flatMap(b=>R(b).map(a=>[a,b])),edgeIndex=(a,b)=>edges.findIndex(([x,y])=>x===Math.min(a,b)&&y===Math.max(a,b)),tri=R(4).flatMap(c=>R(c).flatMap(b=>R(b).map(a=>[a,b,c]))),N=3**6,flux=R(N).map(x=>R(6).map(i=>Math.floor(x/3**i)%3)),encode=e=>e.reduce((s,x,i)=>s+mod(x)*3**i,0),div=e=>R(4).map(a=>mod(edges.reduce((s,[x,y],i)=>s+(x===a?e[i]:y===a?-e[i]:0),0))),charge=m=>R(4).map(i=>mod(Number(i===m)-Number(i===0))),same=(a,b)=>a.every((x,i)=>x===b[i]),E=e=>e.filter(x=>x!==0).length,loop=tri.map(t=>R(6).map(i=>{let [x,y]=edges[i];return t.reduce((s,a,j)=>s+(a===x&&t[(j+1)%3]===y?1:a===y&&t[(j+1)%3]===x?-1:0),0)}));
+let states=[];for(let m of R(4))for(let e of flux)if(same(div(e),charge(m)))states.push({m,e});ck(states.length===108,"Gauss sector");
+let idx=new Map(states.map((a,i)=>[a.m*N+encode(a.e),i])),trans=[],gauss=0;for(let [i,{m,e}] of states.entries()){for(let l of loop)for(let s of [-1,1]){let f=e.map((x,j)=>mod(x+s*l[j])),j=idx.get(m*N+encode(f));ck(j!==undefined,"plaquette");trans.push([i,j,"B"]);gauss++}for(let n of R(4))if(n!==m){let a=edgeIndex(m,n),sg=m<n?-1:1,f=e.map((x,i)=>mod(x+(i===a?sg:0))),j=idx.get(n*N+encode(f));ck(j!==undefined,"hopping Gauss");trans.push([i,j,"T"]);gauss++}}
+
+let blocksB=loop.map(l=>{let out=[],seen=new Set();for(let [i,{m,e}] of states.entries())if(!seen.has(i)){let a=[i,...[1,2].map(k=>idx.get(m*N+encode(e.map((x,j)=>mod(x+k*l[j])))))];ck(new Set(a).size===3,"cycle");for(let j of a)seen.add(j);out.push(a)}return out});
+let matchings=[[[0,1],[2,3]],[[0,2],[1,3]],[[0,3],[1,2]]],blocksH=matchings.map(M=>{let pairs=[];for(let [a,b] of M)for(let [i,{m,e}] of states.entries())if(m===a){let k=edgeIndex(a,b),f=e.map((x,j)=>mod(x+(j===k?-1:0))),j=idx.get(b*N+encode(f));ck(j!==undefined,"matching");pairs.push([i,j])}ck(new Set(pairs.flat()).size===108,"matching coverage");return pairs});
+let plus=(a,b)=>[a[0]+b[0],a[1]+b[1]],scale=(a,x)=>[a[0]*x,a[1]*x],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],cis=x=>[Math.cos(x),Math.sin(x)],norm=v=>Math.sqrt(v.reduce((s,[a,b])=>s+a*a+b*b,0)),diff=(a,b)=>norm(a.map((x,i)=>plus(x,scale(b[i],-1))));
+let g=1.2,b=.35,t=.8;
+function electric(v,h){return v.map((a,i)=>mul(cis(-h*g*E(states[i].e)),a))}
+function mag(v,h){let w=v.map(a=>a.slice()),p=cis(-3*b*h);for(let cycles of blocksB)for(let C of cycles){let mean=scale(C.map(i=>w[i]).reduce(plus,[0,0]),1/3),other=mul(plus([1,0],scale(p,-1)),mean),old=C.map(i=>w[i]);C.forEach((i,j)=>w[i]=plus(mul(p,old[j]),other))}return w}
+function hopping(v,h,k){let w=v.map(a=>a.slice()),a=Math.cos(t*h),c=[0,Math.sin(t*h)];for(let [i,j] of blocksH[k]){w[i]=plus(scale(v[i],a),mul(c,v[j]));w[j]=plus(scale(v[j],a),mul(c,v[i]))}return w}
+function step(v,h){v=electric(v,h/2);v=mag(v,h/2);v=hopping(v,h/2,0);v=hopping(v,h/2,1);v=hopping(v,h,2);v=hopping(v,h/2,1);v=hopping(v,h/2,0);v=mag(v,h/2);return electric(v,h/2)}
+let ini=states.map((a,i)=>[Number(i===idx.get(0)),0]);ck(norm(ini)===1,"initial");function run(n){let v=ini;for(let j of R(n))v=step(v,1/n);return v}
+let ref=run(2048),samples=[4,8,16,32,64,128].map(n=>{let v=run(n),w=v;for(let j of R(n))w=step(w,-1/n);return {steps:n,normError:Math.abs(norm(v)-1),inverseError:diff(w,ini),referenceError:diff(v,ref),matterProbability:R(4).map(m=>v.reduce((s,[a,b],i)=>s+(states[i].m===m?a*a+b*b:0),0))}});
+ck(samples.every(a=>a.normError<1e-10&&a.inverseError<1e-10),"unitarity");
+return {physicalStates:states.length,magneticCyclesPerFace:blocksB.map(a=>a.length),hoppingPairsPerLayer:blocksH.map(a=>a.length),samples,exactGaugePreservation:"Each substep acts entirely in the physical Gauss sector; electric phase, magnetic 3-cycle, and hopping 2-cycle unitary."}
+}
+console.log(JSON.stringify(quantumGauge(),null,2));
