@@ -1,0 +1,67 @@
+{
+ "class_sizes": {
+  "root": 36,
+  "iso": 40,
+  "other": 45
+ },
+ "stabiliser_orders": {
+  "iso": 1296,
+  "root": 1440,
+  "other": 1152
+ },
+ "iso_stabiliser_orbits_on_planes": [
+  18,
+  27
+ ],
+ "root_stabiliser_orbits_on_planes": [
+  15,
+  30
+ ],
+ "other_stabiliser_orbits_on_planes": [
+  1,
+  12,
+  32
+ ],
+ "root_stabiliser_orbits_on_lines": [
+  12,
+  15
+ ],
+ "other_stabiliser_orbits_on_lines": [
+  3,
+  24
+ ],
+ "bijective": {
+  "iso": 40,
+  "root": 36,
+  "other": 45
+ },
+ "other_points_are_all_tritangent_planes": true,
+ "root_points_give_double_sixes": true,
+ "totally_isotropic_lines": 40,
+ "W33_point_four_triads_common_planes": 9,
+ "W33_point_four_triads_union_planes": 45,
+ "W33_point_planes_in_exactly_k_triads": {
+  "1": 36,
+  "4": 9
+ },
+ "iso_pairs_(perp, shared_planes)": {
+  "(False, 6)": 540,
+  "(True, 9)": 240
+ },
+ "root_iso_pairs_(perp, dsix_lines_in_grids, ...)": {
+  "(False, 12, 6)": 1080,
+  "(True, 12, 6)": 360
+ },
+ "plane_iso_pairs_(perp, plane_in_triad)": {
+  "(False, False)": 1080,
+  "(True, True)": 720
+ },
+ "W33_point_planes_partition_27_lines": true,
+ "distinct_partitions_from_W33_points": 40,
+ "all_partitions_into_9_tritangent_planes": 200,
+ "W33_points_are_exactly_these_partitions": false,
+ "dsix_vs_triad_grids_(perp, lines per grid)": {
+  "(False, (4, 4, 4))": 1080,
+  "(True, (0, 6, 6))": 360
+ }
+}

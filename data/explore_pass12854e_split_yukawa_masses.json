@@ -1,0 +1,76 @@
+{
+ "cross_degree": 6,
+ "parallel_meet_degree": 4,
+ "commute": true,
+ "spec_cross": [
+  [
+   6.0,
+   1
+  ],
+  [
+   3.0,
+   6
+  ],
+  [
+   -0.0,
+   12
+  ],
+  [
+   -3.0,
+   8
+  ]
+ ],
+ "spec_par": [
+  [
+   4.0,
+   3
+  ],
+  [
+   1.0,
+   12
+  ],
+  [
+   -2.0,
+   12
+  ]
+ ],
+ "joint_eigenspaces": [
+  {
+   "mult": 1,
+   "cross_eig": 6.0,
+   "par_eig": 4.0
+  },
+  {
+   "mult": 2,
+   "cross_eig": -3.0,
+   "par_eig": 4.0
+  },
+  {
+   "mult": 12,
+   "cross_eig": 0.0,
+   "par_eig": 1.0
+  },
+  {
+   "mult": 6,
+   "cross_eig": 3.0,
+   "par_eig": -2.0
+  },
+  {
+   "mult": 6,
+   "cross_eig": -3.0,
+   "par_eig": -2.0
+  }
+ ],
+ "mass_formula": "m = g_fp * cross_eig + g_grid * par_eig on each joint eigenspace",
+ "planes_through_a_line": 5,
+ "planes_through_a_line_family_vs_grid": {
+  "grid": 2,
+  "family": 3
+ },
+ "invariant_cubic_classes": 19,
+ "invariant_cubic_class_types": {
+  "other": 17,
+  "tritangent-grid": 1,
+  "tritangent-family": 1
+ }
+}

@@ -671,3 +671,34 @@ def test_pass12853_axis_overlaps_and_real_rank():
     assert f["minimal_32"]["5"]["objective"] > 0.1 and f["all_40"]["5"]["objective"] > 1.0 and f["minimal_32"]["8"]["objective"] < 1e-5
     c = load("explore_pass12853b_real_orthogonal_rank.json")
     assert c["R4_core"]["n_rays"] == 25 and c["R4_core"]["residual"] > 0.1
+
+def test_pass12854_real_dimension_witness_exact():
+    w = load("explore_pass12854_real_dimension_witness.json")
+    for k in ("all_40", "minimal_KS_32", "core_25"):
+        assert w[k]["rank_T"] == 16 and w[k]["min_real_dimension"] == 6 and w[k]["min_complex_dimension"] == 4
+    assert w["all_40_singular_values"] == [10.0, 2.0, 0.0]
+    m = load("explore_pass12854b_witness_min_and_psd.json")
+    assert m["min_bases_for_rank16"] == 5 and m["example_pairwise_shared_rays"] == [0] and not m["rank16_search"]["4"]
+
+def test_pass12854_full_dictionary_and_trinification():
+    d = load("explore_pass12854c_full_dictionary.json")
+    assert d["class_sizes"] == {"root": 36, "iso": 40, "other": 45} and d["stabiliser_orders"] == {"iso": 1296, "root": 1440, "other": 1152}
+    assert d["other_points_are_all_tritangent_planes"] and d["root_points_give_double_sixes"] and d["bijective"] == {"iso": 40, "root": 36, "other": 45}
+    assert d["plane_iso_pairs_(perp, plane_in_triad)"] == {"(False, False)": 1080, "(True, True)": 720}
+    assert d["iso_pairs_(perp, shared_planes)"] == {"(False, 6)": 540, "(True, 9)": 240}
+    assert d["W33_point_planes_partition_27_lines"] and d["distinct_partitions_from_W33_points"] == 40 and d["all_partitions_into_9_tritangent_planes"] == 200
+    assert d["dsix_vs_triad_grids_(perp, lines per grid)"] == {"(False, (4, 4, 4))": 1080, "(True, (0, 6, 6))": 360}
+    t = load("explore_pass12854g_trinification.json")
+    assert t["A2_subsystems"] == 120 and t["A2xA2xA2_subsystems"] == 40 and t["triples_whose_blocks_are_grids"] == 40
+    assert t["planes_inside_blocks"] == 18 and t["planes_meeting_all_three_blocks"] == 27 and t["stabiliser_order"] == 1296
+
+def test_pass12854_flavour_masses_and_hidden_shift_uniqueness():
+    f = load("explore_pass12854d_s3wrs3_flavour.json")
+    assert sorted(r["image_order"] for r in f["irreps"]) == [24, 24, 48, 48]
+    assert all(r["patterns"][0]["s13"] == 0.0 and r["patterns"][0]["best_dchi2"] > 1000 for r in f["irreps"])
+    m = load("explore_pass12854e_split_yukawa_masses.json")
+    js = sorted((j["mult"], j["cross_eig"], j["par_eig"]) for j in m["joint_eigenspaces"])
+    assert js == [(1, 6.0, 4.0), (2, -3.0, 4.0), (6, -3.0, -2.0), (6, 3.0, -2.0), (12, 0.0, 1.0)]
+    assert m["planes_through_a_line_family_vs_grid"] == {"grid": 2, "family": 3} and m["invariant_cubic_classes"] == 19
+    h = load("explore_pass12854f_hidden_shift_classes.json")
+    assert h["n_classes_SU3xSO10xU1"] == 1 and h["classes"][0]["V2_mod_third"] == "0"
