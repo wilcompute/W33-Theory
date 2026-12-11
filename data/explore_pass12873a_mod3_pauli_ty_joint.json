@@ -1,0 +1,89 @@
+{
+ "source_det_sign_under_transposition": 2,
+ "S3_equivariant_maps": 9,
+ "S3_symplectic_equivariant_maps": 0,
+ "C3_equivariant_maps": 81,
+ "C3_symplectic_equivariant_maps": 0,
+ "TY_deformation_characters": {
+  "polynomial": [
+   22,
+   17,
+   17
+  ],
+  "GL4xGL4": [
+   12,
+   10,
+   10
+  ],
+  "h21_cover_by_character": [
+   9,
+   7,
+   7
+  ],
+  "total": 23
+ },
+ "TY_matches_parallel_h21_[9,7,7]": true,
+ "TY_invariant_h21_equals_quotient_h21_9": true,
+ "relabelling_generations_by_parallel_S3": "same permutation representation (triv + doublet) -> identical c statistics",
+ "joint_fit_common_eps": {
+  "all_generic": {
+   "best_logL": -212.28,
+   "eps": 0.01,
+   "per_sector": {
+    "up": -120.47,
+    "down": -1.33,
+    "lepton": -90.49
+   }
+  },
+  "up_generic_down_lepton_doublet_GJ": {
+   "best_logL": -352.81,
+   "eps": 0.01,
+   "per_sector": {
+    "up": -327.24,
+    "down": -2.9,
+    "lepton": -22.67
+   }
+  }
+ },
+ "common_eps_excluded": true,
+ "joint_fit_sector_eps": {
+  "all_generic": {
+   "logL": -40.29,
+   "per_sector": {
+    "up": {
+     "logL": -26.1,
+     "eps": 0.003
+    },
+    "down": {
+     "logL": -1.41,
+     "eps": 0.01
+    },
+    "lepton": {
+     "logL": -12.79,
+     "eps": 0.04
+    }
+   }
+  },
+  "up_generic_down_lepton_doublet_GJ": {
+   "logL": -102.69,
+   "per_sector": {
+    "up": {
+     "logL": -88.8,
+     "eps": 0.003
+    },
+    "down": {
+     "logL": -2.92,
+     "eps": 0.01
+    },
+    "lepton": {
+     "logL": -10.97,
+     "eps": 0.01
+    }
+   }
+  }
+ },
+ "delta_logL_structured_minus_generic": -62.4,
+ "kde_tail_noise_same_up_model": 62.7,
+ "joint_likelihood_reliable": false,
+ "note": "identical up-sector models differ by the kde tail noise; the joint KDE likelihood is not a reliable discriminator -- use the per-sector percentile tests"
+}

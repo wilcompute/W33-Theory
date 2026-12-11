@@ -1026,3 +1026,10 @@ def test_pass12872_parallel_s3_map_antisym():
     c = a["corrections_by_S3_rep"]
     assert all(c[k]["pct_cu"] <= 0.05 for k in ("symmetric doublet", "antisymmetric doublet", "sign"))
     assert c["generic non-symmetric"]["pct_cu"] > 0.15 and c["generic non-symmetric"]["pct_cd"] > 0.9
+
+def test_pass12873_mod3_pauli_ty():
+    a = load("explore_pass12873a_mod3_pauli_ty_joint.json")
+    assert a["S3_equivariant_maps"] == 9 and a["C3_equivariant_maps"] == 81
+    assert a["S3_symplectic_equivariant_maps"] == 0 and a["C3_symplectic_equivariant_maps"] == 0
+    t = a["TY_deformation_characters"]; assert t["h21_cover_by_character"] == [9, 7, 7] and t["total"] == 23
+    assert a["TY_matches_parallel_h21_[9,7,7]"] and a["common_eps_excluded"]
