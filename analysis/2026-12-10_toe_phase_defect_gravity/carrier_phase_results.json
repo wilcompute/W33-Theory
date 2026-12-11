@@ -1,0 +1,356 @@
+[
+  {
+    "label": "11",
+    "quadraticKernel": [
+      {
+        "i": 0,
+        "rank": 0,
+        "radicalDimension": 10,
+        "gaussSign": 1,
+        "gaussSum": "1024"
+      },
+      {
+        "i": 1,
+        "rank": 10,
+        "radicalDimension": 0,
+        "gaussSign": -1,
+        "gaussSum": "-32"
+      }
+    ],
+    "phasePatterns": [
+      {
+        "i": 0,
+        "counts": {
+          "0": {
+            "total": 1,
+            "ones": 0
+          },
+          "4": {
+            "total": 77,
+            "ones": 0
+          },
+          "6": {
+            "total": 330,
+            "ones": 0
+          },
+          "8": {
+            "total": 616,
+            "ones": 616
+          }
+        }
+      },
+      {
+        "i": 1,
+        "counts": {
+          "0": {
+            "total": 1,
+            "ones": 0
+          },
+          "4": {
+            "total": 77,
+            "ones": 22
+          },
+          "6": {
+            "total": 330,
+            "ones": 110
+          },
+          "8": {
+            "total": 616,
+            "ones": 220
+          }
+        }
+      }
+    ],
+    "restrictions": [
+      [
+        "0",
+        [
+          0
+        ]
+      ],
+      [
+        "4",
+        [
+          1
+        ]
+      ],
+      [
+        "6",
+        [
+          0
+        ]
+      ],
+      [
+        "8",
+        [
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "57",
+    "quadraticKernel": [
+      {
+        "i": 0,
+        "rank": 0,
+        "radicalDimension": 56,
+        "gaussSign": 1,
+        "gaussSum": "72057594037927936"
+      },
+      {
+        "i": 1,
+        "rank": 36,
+        "radicalDimension": 20,
+        "gaussSign": 1,
+        "gaussSum": "274877906944"
+      },
+      {
+        "i": 2,
+        "rank": 36,
+        "radicalDimension": 20,
+        "gaussSign": 1,
+        "gaussSum": "274877906944"
+      },
+      {
+        "i": 3,
+        "rank": 36,
+        "radicalDimension": 20,
+        "gaussSign": 1,
+        "gaussSum": "274877906944"
+      },
+      {
+        "i": 4,
+        "rank": 20,
+        "radicalDimension": 36,
+        "gaussSign": 1,
+        "gaussSum": "70368744177664"
+      },
+      {
+        "i": 5,
+        "rank": 56,
+        "radicalDimension": 0,
+        "gaussSign": 1,
+        "gaussSum": "268435456"
+      },
+      {
+        "i": 6,
+        "rank": 56,
+        "radicalDimension": 0,
+        "gaussSign": 1,
+        "gaussSum": "268435456"
+      },
+      {
+        "i": 7,
+        "rank": 56,
+        "radicalDimension": 0,
+        "gaussSign": 1,
+        "gaussSum": "268435456"
+      }
+    ],
+    "phasePatterns": [
+      {
+        "i": 0,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 570
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 0
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 0
+          }
+        }
+      },
+      {
+        "i": 1,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 570
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 855
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 57
+          }
+        }
+      },
+      {
+        "i": 2,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 570
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 0
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 0
+          }
+        }
+      },
+      {
+        "i": 3,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 570
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 855
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 57
+          }
+        }
+      },
+      {
+        "i": 4,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 0
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 0
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 0
+          }
+        }
+      },
+      {
+        "i": 5,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 0
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 855
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 57
+          }
+        }
+      },
+      {
+        "i": 6,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 0
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 0
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 0
+          }
+        }
+      },
+      {
+        "i": 7,
+        "counts": {
+          "rank8Edges": {
+            "total": 171,
+            "ones": 0
+          },
+          "rank10Sylow": {
+            "total": 570,
+            "ones": 0
+          },
+          "rank14Orbit": {
+            "total": 855,
+            "ones": 855
+          },
+          "vertexOrbit": {
+            "total": 57,
+            "ones": 57
+          }
+        }
+      }
+    ],
+    "restrictions": [
+      [
+        "rank8Edges",
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "rank10Sylow",
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        "rank14Orbit",
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        "vertexOrbit",
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+]
