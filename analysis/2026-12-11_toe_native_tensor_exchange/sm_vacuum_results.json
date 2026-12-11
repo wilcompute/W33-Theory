@@ -1,0 +1,112 @@
+{
+  "Y": [
+    -3,
+    3,
+    3,
+    -3,
+    3,
+    3,
+    -6,
+    0,
+    0,
+    4,
+    4,
+    4,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -1,
+    -1,
+    2,
+    -1,
+    -1,
+    2,
+    -1,
+    -1,
+    2
+  ],
+  "neutral": [
+    7,
+    8
+  ],
+  "frameStabilizer": 24,
+  "SMStabilizer": 12,
+  "SMRootWeights": [
+    "1,-1,0,0,0,0",
+    "-1,1,0,0,0,0",
+    "0,0,0,0,-1,1",
+    "0,0,0,0,-2,-1",
+    "0,0,0,0,1,-1",
+    "0,0,0,0,-1,-2",
+    "0,0,0,0,2,1",
+    "0,0,0,0,1,2"
+  ],
+  "rootGaugeMassSquaredTimes6": {
+    "0": 8,
+    "2": 2,
+    "7": 24,
+    "26": 6,
+    "56": 4,
+    "97": 12,
+    "150": 12,
+    "217": 4
+  },
+  "cartanGaugeMassSquaredNonzeroPolynomialTimes36": [
+    1,
+    -32,
+    240
+  ],
+  "gaugeRank": 66,
+  "adjointPolynomialRoots": [
+    -6,
+    -3,
+    -2,
+    -1,
+    0,
+    2,
+    3,
+    4
+  ],
+  "adjointDerivativeValues": [
+    -259200,
+    3780,
+    -960,
+    600,
+    -864,
+    1920,
+    -3240,
+    16800
+  ],
+  "centralizerHessianRank": 16,
+  "neutralFrameImageRank": 4,
+  "fullHiggsFields": 186,
+  "physicalHessianRank": 120,
+  "chargeCounts": {
+    "0": 2,
+    "2": 3,
+    "3": 4,
+    "4": 3,
+    "-3": 2,
+    "-6": 1,
+    "-2": 6,
+    "-1": 6
+  },
+  "cubicMatterMassRank": 10,
+  "chiralMatterAfterNeutralMass": {
+    "0": 0,
+    "2": 0,
+    "3": 2,
+    "4": 3,
+    "-6": 1,
+    "-3": 0,
+    "-2": 3,
+    "-1": 6
+  },
+  "abelianAnomalies": [
+    0,
+    0
+  ]
+}
