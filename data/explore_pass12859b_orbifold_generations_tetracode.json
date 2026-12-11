@@ -1,0 +1,80 @@
+{
+ "unbroken_roots": 102,
+ "untwisted_states_per_plane": 9,
+ "first_E8_components": [
+  6,
+  6,
+  6
+ ],
+ "untwisted_irreps(dim, su3 factor dims)": [
+  [
+   9,
+   [
+    1,
+    3,
+    3
+   ]
+  ]
+ ],
+ "untwisted_bifundamentals": 1,
+ "net_chiral_SU3^3": {
+  "(1, 3, -3)": 3,
+  "(1, 3, 3)": 3,
+  "(3, -3, 1)": 6,
+  "(3, 1, -3)": -3,
+  "(3, 1, 3)": -3
+ },
+ "net_chiral_after_removing_3_x_27": {
+  "(3, -3, 1)": 3,
+  "(1, 3, 3)": 3,
+  "(3, 1, 3)": -3
+ },
+ "SU3_cubic_anomalies": [
+  0,
+  0,
+  0
+ ],
+ "one_WL_first_E8_components": [
+  6,
+  6,
+  6,
+  6
+ ],
+ "glue_words": {
+  "(0, 0, 0, 0)": 24,
+  "(0, 1, 2, 2)": 27,
+  "(0, 2, 1, 1)": 27,
+  "(1, 0, 2, 1)": 27,
+  "(1, 1, 1, 0)": 27,
+  "(1, 2, 0, 2)": 27,
+  "(2, 0, 1, 2)": 27,
+  "(2, 1, 0, 1)": 27,
+  "(2, 2, 2, 0)": 27
+ },
+ "tetracode": {
+  "n_words": 9,
+  "linear": true,
+  "min_weight": 3,
+  "roots_per_nonzero_word": [
+   27
+  ]
+ },
+ "zero_position_of_word_pairs": [
+  [
+   0,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   2
+  ]
+ ]
+}

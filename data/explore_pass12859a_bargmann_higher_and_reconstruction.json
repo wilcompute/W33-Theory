@@ -1,0 +1,36 @@
+{
+ "genuine_4cycles": 5400,
+ "arg_D4_by_chi4": {
+  "-1": {
+   "180": 3240
+  },
+  "1": {
+   "120": 1097,
+   "240": 1063
+  }
+ },
+ "modulus_D4": 0.111111,
+ "D4_determined_by_chi4": false,
+ "arg_D4_by_(chi4, eps=det/(B_ab B_cd))": {
+  "-1,-1": {
+   "180": 3240
+  },
+  "1,-1": {
+   "120": 1097,
+   "240": 1063
+  }
+ },
+ "D4_determined_by_chi4_and_eps": false,
+ "4cycles_with_cone_point": 5400,
+ "4cycles_without_cone_point": 0,
+ "all_higher_phases_fixed_by_triangle_law": true,
+ "unknown_signs": 540,
+ "triangle_equations": 3240,
+ "rank": 501,
+ "consistent_with_measured_phases": true,
+ "solution_space_dim": 39,
+ "true_form_satisfies": true,
+ "gauge_dim_expected (40 point rescalings, minus global)": 39,
+ "phases_determine_form_up_to_rescaling": true,
+ "minimal_triangles_needed": 501
+}

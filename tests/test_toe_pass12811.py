@@ -845,3 +845,18 @@ def test_pass12858_cycle_test_and_orbifolds():
     n = b["W2_13_U1_neutral_reps"]
     assert any(s.startswith("3 (1,  3, -3,  1)") for s in n) and any(s.startswith("3 (-3,  1,  3,  1)") for s in n) and any(s.startswith("3 (3, -3,  1,  1)") for s in n)
     assert b["two_WL_scan"]["SU3^3xSO14xU1^3_with_cyclic_3_generations"] == 10
+
+def test_pass12859_bargmann_reconstruction():
+    a = load("explore_pass12859a_bargmann_higher_and_reconstruction.json")
+    assert a["genuine_4cycles"] == 5400 and a["arg_D4_by_chi4"]["-1"] == {"180": 3240}
+    assert set(a["arg_D4_by_chi4"]["1"]) == {"120", "240"} and a["all_higher_phases_fixed_by_triangle_law"]
+    assert a["rank"] == 501 and a["solution_space_dim"] == 39 and a["phases_determine_form_up_to_rescaling"] and a["true_form_satisfies"]
+
+def test_pass12859_orbifold_generations_tetracode():
+    b = load("explore_pass12859b_orbifold_generations_tetracode.json")
+    assert b["untwisted_states_per_plane"] == 9 and b["untwisted_bifundamentals"] == 1
+    assert b["SU3_cubic_anomalies"] == [0, 0, 0]
+    assert b["net_chiral_after_removing_3_x_27"] == {"(3, -3, 1)": 3, "(1, 3, 3)": 3, "(3, 1, 3)": -3}
+    t = b["tetracode"]
+    assert t["n_words"] == 9 and t["linear"] and t["min_weight"] == 3 and t["roots_per_nonzero_word"] == [27]
+    assert b["zero_position_of_word_pairs"] == [[0, 2], [1, 2], [2, 2], [3, 2]]
