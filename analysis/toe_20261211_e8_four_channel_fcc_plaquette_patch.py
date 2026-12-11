@@ -16,6 +16,12 @@ K=np.diag(c/120-1);K02=O@K@O.T;K12=R@K02@R.T
 assert np.allclose(np.linalg.eigvalsh(K02),np.sort(c/120-1))
 assert np.linalg.norm(K02@K12-K12@K02)>1e-4
 H0=np.diag(c/60)
+# Crossed singlet has mean zero and norm²=1/d_adj, with exactly
+# one adjoint component (single generator on a singlet produces adjoint).
+for M in [K02,K12]:
+ assert abs(M[0,0])<1e-14 and np.isclose(np.linalg.norm(M[:,0])**2,1/248)
+ assert np.allclose(M[2:,0],0)
+print('single plaquette on local singlet product has norm 1/d_adj² =',1/248**2)
 rng=np.random.default_rng(1141)
 def model(Lx,Ly):
  N=Lx*Ly;shape=(5,)*N;dim=5**N
@@ -42,7 +48,7 @@ def model(Lx,Ly):
  # tensor factors. Matrix-free Hermiticity random bilinear check.
  x=rng.normal(size=shape);y=rng.normal(size=shape)
  assert abs(np.vdot(x,magnetic(y))-np.vdot(magnetic(x),y))<1e-8
- for g in [.25,1,3]:
+ for g in [.25,1,3,10,30]:
   def mv(v):
    A=v.reshape(shape);return (diag*A-g*magnetic(A)).ravel()
   A=LinearOperator((dim,dim),matvec=mv,dtype=float)
