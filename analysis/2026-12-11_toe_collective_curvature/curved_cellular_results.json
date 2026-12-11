@@ -1,0 +1,117 @@
+{
+  "data": {
+    "native": {
+      "oneFlip": {
+        "faces": 171,
+        "negativeFlux": 1,
+        "curvatureFrobeniusSquared": 4,
+        "rankMod": 285,
+        "maxPossibleRank": 285,
+        "exactRealRank": 285,
+        "parityIndex": -399,
+        "zeroModesUpper": 399,
+        "traceD2": 4104,
+        "traceD4": 41056,
+        "mixedCommutatorNormSquared": 8,
+        "traceH2": 5076,
+        "traceH4": 50280,
+        "signTrace": -399,
+        "gapLower": 1
+      },
+      "multiFlip": {
+        "faces": 171,
+        "negativeFlux": 67,
+        "curvatureFrobeniusSquared": 268,
+        "rankMod": 285,
+        "maxPossibleRank": 285,
+        "exactRealRank": 285,
+        "parityIndex": -399,
+        "zeroModesUpper": 399,
+        "traceD2": 4104,
+        "traceD4": 42112,
+        "mixedCommutatorNormSquared": 536,
+        "traceH2": 5274,
+        "traceH4": 54438,
+        "signTrace": -399,
+        "gapLower": 1
+      }
+    },
+    "minimal": {
+      "oneFlip": {
+        "faces": 571,
+        "negativeFlux": 15,
+        "curvatureFrobeniusSquared": 60,
+        "rankMod": 684,
+        "maxPossibleRank": 684,
+        "exactRealRank": 684,
+        "parityIndex": 1,
+        "zeroModesUpper": 1,
+        "traceD2": 7304,
+        "traceD4": 72592,
+        "mixedCommutatorNormSquared": 120,
+        "traceH2": 8718,
+        "traceH4": 89274,
+        "signTrace": 1,
+        "gapLower": 1
+      },
+      "multiFlip": {
+        "faces": 571,
+        "negativeFlux": 243,
+        "curvatureFrobeniusSquared": 972,
+        "rankMod": 684,
+        "maxPossibleRank": 684,
+        "exactRealRank": 684,
+        "parityIndex": 1,
+        "zeroModesUpper": 1,
+        "traceD2": 7304,
+        "traceD4": 76208,
+        "mixedCommutatorNormSquared": 1944,
+        "traceH2": 9402,
+        "traceH4": 103606,
+        "signTrace": 1,
+        "gapLower": 1
+      }
+    },
+    "full": {
+      "oneFlip": {
+        "faces": 2736,
+        "negativeFlux": 16,
+        "curvatureFrobeniusSquared": 64,
+        "rankMod": 684,
+        "maxPossibleRank": 684,
+        "exactRealRank": 684,
+        "parityIndex": 2166,
+        "zeroModesUpper": 2166,
+        "traceD2": 24624,
+        "traceD4": 478896,
+        "mixedCommutatorNormSquared": 128,
+        "traceH2": 28206,
+        "traceH4": 532430,
+        "signTrace": 2166,
+        "gapLower": 1
+      },
+      "multiFlip": {
+        "faces": 2736,
+        "negativeFlux": 1156,
+        "curvatureFrobeniusSquared": 4624,
+        "rankMod": 684,
+        "maxPossibleRank": 684,
+        "exactRealRank": 684,
+        "parityIndex": 2166,
+        "zeroModesUpper": 2166,
+        "traceD2": 24624,
+        "traceD4": 489712,
+        "mixedCommutatorNormSquared": 9248,
+        "traceH2": 31626,
+        "traceH4": 596826,
+        "signTrace": 2166,
+        "gapLower": 1
+      }
+    }
+  },
+  "connection": "Z2 signs on oriented edges, cochains anchored at first vertex",
+  "massRule": "mass=2 on negative-flux faces, 1 on all other cells",
+  "operator": "H=D_U+Gamma M",
+  "proof": "d1 d0=(hol-1) evaluation at face base; D_U odd; H²=D_U²+M²+Gamma[M,D_U]; Schur complement excludes |lambda|<min M; inertia fixed by continuous scaling of D_U to zero; sign trace even-odd",
+  "activation": "Adding a face as decoupled positive mass state changes sign trace before its couplings turn on; continuous activation at fixed dimension preserves gap and index."
+}
