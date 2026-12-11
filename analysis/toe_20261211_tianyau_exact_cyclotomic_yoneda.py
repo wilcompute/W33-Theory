@@ -128,13 +128,13 @@ for a in A.T:
  blocks=[zz((6,36)) for _ in range(4)]
  for q,(i,j) in enumerate(pairs):
   aa=a[q*10:(q+1)*10]
-  blocks[j]+=sum(k*v for k,v in zip(aa,CJ[i]) if k)
-  if i!=j:blocks[i]+=sum(k*v for k,v in zip(aa,CJ[j]) if k)
+  blocks[j]+=sum(v*k for k,v in zip(aa,CJ[i]) if k)
+  if i!=j:blocks[i]+=sum(v*k for k,v in zip(aa,CJ[j]) if k)
  v=mm(np.hstack(blocks),Vfull);assert not np.any(v[:,24:]);T.append(v[:,:24])
 T=np.array(T);print('exact tensor and all boundary checks completed',flush=True)
 AS=[np.flatnonzero(aex[afree]==i) for i in range(3)]
-BS=[null(GB-w**i*eye(24))[0] for i in range(3)]
-TS=[null(GT-w**i*eye(6))[0] for i in range(3)]
+BS=[null(GB-eye(24)*w**i)[0] for i in range(3)]
+TS=[null(GT-eye(6)*w**i)[0] for i in range(3)]
 assert list(map(len,AS))==[8]*3 and [v.shape[1] for v in BS]==[8]*3 and [v.shape[1] for v in TS]==[2]*3
 IT=inv(np.column_stack(TS));t=sp.symbols('t')
 def rank(a):return len(rr(a)[1])
@@ -172,7 +172,7 @@ for i,j in it.product(range(3),repeat=2):
   print('exact factor degrees/multiplicities',[(f.degree(),m) for f,m in fac],flush=True)
   for f,m in fac:
    if f.degree()!=1:continue
-   root=K.from_sympy(-f.nth(0)/f.nth(1));N=mm(inv(V[1]),V[0])+root*eye(8)
+   root=K.from_sympy(-f.nth(0)/f.nth(1));N=mm(inv(V[1]),V[0])+eye(8)*root
    P=N.copy();nul=[]
    for d in range(1,m+1):
     h=8-rank(P);nul.append(h)
