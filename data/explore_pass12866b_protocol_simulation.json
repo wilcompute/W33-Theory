@@ -1,0 +1,390 @@
+{
+ "hyperbolic_triangles": 360,
+ "calibration_agreement": 1.0,
+ "simulation": [
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.1713,
+   "recovery": 0.375
+  },
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.0772,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0175,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.2384,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.1404,
+   "recovery": 0.875
+  },
+  {
+   "drift": false,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0527,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.05,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.1879,
+   "recovery": 0.375
+  },
+  {
+   "drift": false,
+   "eps": 0.05,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.091,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.05,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0272,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.05,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.2449,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.05,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.1501,
+   "recovery": 0.75
+  },
+  {
+   "drift": false,
+   "eps": 0.05,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0699,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.1,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.2248,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.1,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.1281,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.1,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0629,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.2662,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.182,
+   "recovery": 0.75
+  },
+  {
+   "drift": false,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.1061,
+   "recovery": 1.0
+  },
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.3103,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.2524,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.1936,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.3486,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.2903,
+   "recovery": 0.0
+  },
+  {
+   "drift": false,
+   "eps": 0.2,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.2311,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.1779,
+   "recovery": 0.25
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.0773,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0189,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.2378,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.1393,
+   "recovery": 0.875
+  },
+  {
+   "drift": true,
+   "eps": 0.0,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.057,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.05,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.19,
+   "recovery": 0.5
+  },
+  {
+   "drift": true,
+   "eps": 0.05,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.0915,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.05,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0274,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.05,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.2455,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.05,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.1514,
+   "recovery": 0.875
+  },
+  {
+   "drift": true,
+   "eps": 0.05,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.0693,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.1,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.217,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.1,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.127,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.1,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.061,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.2716,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.1834,
+   "recovery": 0.125
+  },
+  {
+   "drift": true,
+   "eps": 0.1,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.1044,
+   "recovery": 1.0
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.3069,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.2485,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 1.0,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.1925,
+   "recovery": 0.375
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 0.8,
+   "photons_per_triangle": 5,
+   "sign_error_rate": 0.3459,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 0.8,
+   "photons_per_triangle": 10,
+   "sign_error_rate": 0.2827,
+   "recovery": 0.0
+  },
+  {
+   "drift": true,
+   "eps": 0.2,
+   "visibility": 0.8,
+   "photons_per_triangle": 20,
+   "sign_error_rate": 0.2279,
+   "recovery": 0.0
+  }
+ ]
+}

@@ -91,8 +91,18 @@ for p in (0.01, 0.03, 0.05, 0.08, 0.12, 0.16, 0.2):
 res['bit_flip_decoding'] = sim
 # photon cost: per-triangle error p(N) for the KD interferometer
 def p_err(N, bias, post):
-    n = N * post
-    return 0.5 * erfc(bias * sqrt(n) / sqrt(2 * (1 - bias ** 2) + 1e-12)) if bias < 1 else 0
+    """exact: N prepared photons, outcomes (c,+) with prob post(1+bias)/2, (c,-) with post(1-bias)/2, else lost;
+    error = P(n+ < n-) + P(tie)/2.  (Supersedes a Gaussian approximation that ignored ties and small counts.)"""
+    from math import comb
+    pp, pm = post * (1 + bias) / 2, post * (1 - bias) / 2; pl = 1 - pp - pm
+    err = 0.0
+    for npl in range(N + 1):
+        for nm in range(N + 1 - npl):
+            n0 = N - npl - nm
+            pr = comb(N, npl) * comb(N - npl, nm) * pp ** npl * pm ** nm * pl ** n0
+            if npl < nm: err += pr
+            elif npl == nm: err += pr / 2
+    return err
 frac90 = 360 / 3240
 cost = []
 for N in (5, 10, 20, 40):

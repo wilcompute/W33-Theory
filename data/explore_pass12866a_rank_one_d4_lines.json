@@ -1,0 +1,66 @@
+{
+ "c_distribution_rank_one_plus_generic": {
+  "0.05": {
+   "median_c": 3.753,
+   "q05": 0.938,
+   "q95": 9.902,
+   "frac_below_lepton": 0.0003,
+   "frac_above_down": 0.6679
+  },
+  "0.1": {
+   "median_c": 1.919,
+   "q05": 0.479,
+   "q95": 5.041,
+   "frac_below_lepton": 0.0014,
+   "frac_above_down": 0.2869
+  },
+  "0.2": {
+   "median_c": 1.019,
+   "q05": 0.245,
+   "q95": 2.726,
+   "frac_below_lepton": 0.0047,
+   "frac_above_down": 0.0467
+  }
+ },
+ "repetition_code_monomial_automorphisms": 12,
+ "image_on_coordinates": 6,
+ "split_S3": true,
+ "D4_roots_orthogonal_to_plane": 24,
+ "D4_rank": 4,
+ "plane_stabiliser_order": 1152,
+ "faithful_on_D4_roots": true,
+ "eights_sizes": [
+  8,
+  8,
+  8
+ ],
+ "eights_partition_the_other_24": true,
+ "eights_classes": [
+  {
+   "one_class": true,
+   "in_root_lattice": false,
+   "norm": 1.0,
+   "D4_orbit_size_under_kernel": null
+  },
+  {
+   "one_class": true,
+   "in_root_lattice": false,
+   "norm": 1.0,
+   "D4_orbit_size_under_kernel": null
+  },
+  {
+   "one_class": true,
+   "in_root_lattice": false,
+   "norm": 1.0,
+   "D4_orbit_size_under_kernel": null
+  }
+ ],
+ "eights_pairwise_distinct_classes": true,
+ "eights_nontrivial_classes": true,
+ "kernel_W(D4)_orbits_on_eights": [
+  8,
+  8,
+  8
+ ],
+ "three_lines_index_the_triality_triple": true
+}

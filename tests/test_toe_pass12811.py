@@ -929,7 +929,8 @@ def test_pass12864_error_corrected_reconstruction():
     assert b["triangles_per_edge"] == [18] and b["vertex_gauge_flip_weights"] == [0] and b["noise_free_success"]
     dec = {r["p"]: r["success_rate"] for r in b["bit_flip_decoding"]}
     assert dec[0.01] == 1.0 and dec[0.03] == 1.0 and dec[0.12] >= 0.9 and dec[0.2] < 0.5
-    assert b["photon_cost"][0]["total_photons_all_3240"] == 16200 and b["photon_cost"][0]["per_triangle_error"] < 0.04
+    assert b["photon_cost"][0]["total_photons_all_3240"] == 16200 and 0.17 < b["photon_cost"][0]["per_triangle_error"] < 0.18
+    assert 0.016 < b["photon_cost"][2]["per_triangle_error"] < 0.018
 
 def test_pass12865_d4_triality_crosslinks():
     a = load("explore_pass12865a_d4_triality_crosslinks.json")
@@ -946,3 +947,22 @@ def test_pass12865_bp_and_democracy_audit():
     assert dec[0.12]["bp_success"] == 1.0 and dec[0.24]["bp_success"] == 0.0
     assert b["delta_squared_rule_within_factor_3"] == {"up": True, "down": True, "lepton": False}
     assert b["single_delta_all_sectors"] > 10
+
+def test_pass12866_rank_one_d4_triality():
+    a = load("explore_pass12866a_rank_one_d4_lines.json")
+    d = a["c_distribution_rank_one_plus_generic"]["0.2"]
+    assert 0.8 < d["median_c"] < 1.3 and d["frac_below_lepton"] < 0.01
+    assert a["repetition_code_monomial_automorphisms"] == 12 and a["split_S3"]
+    assert a["D4_roots_orthogonal_to_plane"] == 24 and a["plane_stabiliser_order"] == 1152 and a["faithful_on_D4_roots"]
+    assert a["eights_sizes"] == [8, 8, 8] and a["eights_partition_the_other_24"] and a["three_lines_index_the_triality_triple"]
+    assert a["kernel_W(D4)_orbits_on_eights"] == [8, 8, 8]
+
+def test_pass12866_protocol_simulation():
+    b = load("explore_pass12866b_protocol_simulation.json")
+    assert b["calibration_agreement"] == 1.0 and b["hyperbolic_triangles"] == 360
+    r = {(x["drift"], x["eps"], x["visibility"], x["photons_per_triangle"]): x for x in b["simulation"]}
+    for drift in (False, True):
+        for eps in (0.0, 0.05, 0.1):
+            for vis in (1.0, 0.8):
+                assert r[(drift, eps, vis, 20)]["recovery"] == 1.0
+    assert r[(False, 0.2, 1.0, 20)]["recovery"] == 0.0 and r[(False, 0.0, 1.0, 5)]["recovery"] < 1.0
