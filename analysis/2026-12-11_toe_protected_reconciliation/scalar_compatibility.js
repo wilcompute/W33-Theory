@@ -1,0 +1,13 @@
+const fs=require('fs'),path=require('path');
+const paths=["analysis/2026-12-11_toe_native_tensor_exchange/native_tensor_results.json"];
+function verify(d){
+const R=n=>Array.from({length:n},(_,i)=>i),ck=(x,m)=>{if(!x)throw Error(m)},mul=(a,b)=>{let z=(b&1?a:0)^(b&2?a<<1:0);return z&4?z^7:z},sq=x=>mul(x,x),mon=R(18).flatMap(i=>R(i+1).map(j=>[j,i])),pack=v=>v.reduce((s,x,i)=>s|BigInt(x)<<BigInt(2*i),0n),N=d[0].transportFrames.map(f=>f.map(x=>R(18).map(i=>Number(BigInt("0x"+x)>>BigInt(2*i)&3n)))),Q=N.map(f=>pack(mon.map(([i,j])=>mul(f[0][i],f[3][j])^mul(f[1][i],f[2][j])^(i===j?0:mul(f[0][j],f[3][i])^mul(f[1][j],f[2][i]))))),low=R(1140).reduce((s,i)=>s|1n<<BigInt(2*i),0n),times=(x,a)=>{let l=x&low,h=(x>>1n)&low,z=h|((l^h)<<1n);return a===1?x:a===2?z:a===3?z^x:0n};
+function put(P,x,c=0n){while(x){let k=x.toString(2).length-1;if(P.has(k)){let [a,b]=P.get(k);x^=a;c^=b}else{P.set(k,[x,c]);return null}}return c}
+function fput(P,x){while(x){let k=(x.toString(2).length-1)>>1,a=Number(x>>BigInt(2*k)&3n);if(P.has(k))x^=times(P.get(k),a);else{P.set(k,times(x,sq(a)));return}}}
+let B=new Map(),A=new Map();Q.forEach(x=>{put(B,x);fput(A,x)});let W=[...B.values()].map(x=>x[0]),J=new Map(),K=[];for(let [i,x] of W.entries())put(J,x,1n<<BigInt(i));for(let [i,x] of W.entries()){let a=times(x,2),c=put(J,a,1n<<BigInt(W.length+i));if(c!==null){let z=W.reduce((s,x,j)=>c>>BigInt(j)&1n?s^x:s,0n);if(z)K.push(z)}}
+let F=new Map();K.forEach(x=>fput(F,x));ck(F.size===W.length-A.size,"intersection");let tri=R(18).flatMap(i=>R(i+1).flatMap(j=>R(j+1).map(k=>[k,j,i]))),ix=new Map(tri.map((v,i)=>[v.join(),i])),mult=R(18).map(k=>mon.map(([i,j])=>ix.get([i,j,k].sort((a,b)=>a-b).join()))),P=new Map();
+for(let x of F.values()){let a=mon.flatMap((v,i)=>{let c=Number(x>>BigInt(2*i)&3n);return c?[[i,c]]:[]});for(let k of R(18)){let z=a.reduce((s,[i,c])=>s^(BigInt(c)<<BigInt(2*mult[k][i])),0n);fput(P,z)}}
+let cubes=[];for(let i of R(18)){let x=1n<<BigInt(2*ix.get([i,i,i].join()));while(x){let k=(x.toString(2).length-1)>>1,a=Number(x>>BigInt(2*k)&3n);if(!P.has(k))break;x^=times(P.get(k),a)}if(!x)cubes.push(i)}
+return {quaternaryQuadraticSpanRank:A.size,binaryQuadraticSpanRank:B.size,scalarClosureRank:J.size,stableSubspaceQuaternaryDimension:F.size,stableForms:[...F.values()].map(x=>x.toString(16)),cubicMacaulayRank:P.size,cubicMonomials:tri.length,pureCubeConsequences:cubes,interpretation:"If q_a=Tr Q_a=0, all binary-span Q forms have trace zero. In scalar-stable subspace, both Tr Q and Tr omega Q vanish, implying Q=0 over F4. Degree-three multiples then give exact homogeneous polynomial consequences."}
+}
+console.log(JSON.stringify(verify(paths.map(p=>JSON.parse(fs.readFileSync(path.join(__dirname,'../..',p),'utf8')))),null,2));
