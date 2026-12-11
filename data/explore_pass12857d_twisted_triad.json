@@ -1,0 +1,63 @@
+{
+ "grids": [
+  9,
+  9,
+  9
+ ],
+ "order3_grid_cyclers_by_trace": {
+  "0": 72
+ },
+ "centraliser_order_trace0_cycler": 108,
+ "centraliser_orders_by_trace": {
+  "0": 108
+ },
+ "centraliser_preserves_triad": 18,
+ "trace_dist_C(s)": {
+  "-3": 0.0741,
+  "-2": 0.1944,
+  "0": 0.3611,
+  "1": 0.2778,
+  "3": 0.0556,
+  "4": 0.0278,
+  "6": 0.0093
+ },
+ "trace_dist_coset_C(s)s": {
+  "-3": 0.0741,
+  "-2": 0.1944,
+  "0": 0.3611,
+  "1": 0.2778,
+  "3": 0.0556,
+  "4": 0.0278,
+  "6": 0.0093
+ },
+ "invariant_monomial_orbits": 8,
+ "twist_defined_over_Q": true,
+ "twisted_max_coeff": 63,
+ "bad_primes": [
+  71
+ ],
+ "split_primes_equal_counts": true,
+ "inert_primes": 29,
+ "inert_a_hist": {
+  "-3": 4,
+  "-2": 2,
+  "0": 11,
+  "1": 9,
+  "3": 3
+ },
+ "inert_loglik": {
+  "coset C(s)s (twist)": -45.1,
+  "C(s) (no twist)": -45.1
+ },
+ "inert_violations_coset_support": 0,
+ "base_a_hist": {
+  "-3": 2,
+  "-2": 5,
+  "0": 17,
+  "1": 10,
+  "3": 5,
+  "4": 1,
+  "6": 1
+ },
+ "base_violations_C(s)_support": 0
+}

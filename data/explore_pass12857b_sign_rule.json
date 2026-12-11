@@ -1,0 +1,21 @@
+{
+ "partitions": 200,
+ "degrees": [
+  10,
+  10
+ ],
+ "W33_point_orbit_size": 40,
+ "table(type,sign)->count": {
+  "other,-1": 160,
+  "point,+1": 40
+ },
+ "sign_rule_exact": true,
+ "(type, #det monomials, sign) -> count": {
+  "other,0,-1": 12,
+  "other,3,-1": 108,
+  "other,6,-1": 36,
+  "other,9,-1": 4,
+  "point,3,+1": 36,
+  "point,9,+1": 4
+ }
+}

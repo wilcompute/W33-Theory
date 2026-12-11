@@ -1,0 +1,53 @@
+{
+ "prep_beam_splitters_hist": {
+  "0": 4,
+  "2": 36
+ },
+ "sigma16_ideal": 2.0,
+ "shots_per_context_5sigma_rigorous": 150,
+ "total_photons_5sigma": 60000,
+ "bernstein_table_sigma16_obs_1.8": [
+  {
+   "N": 1000,
+   "variance_proxy": 0.008,
+   "log10_p_bound": -77.6
+  },
+  {
+   "N": 3000,
+   "variance_proxy": 0.002667,
+   "log10_p_bound": -236.6
+  },
+  {
+   "N": 10000,
+   "variance_proxy": 0.0008,
+   "log10_p_bound": -300.0
+  }
+ ],
+ "simulated_max_||E||_N1000": 0.1808,
+ "bernstein_1e-3_threshold_N1000": 0.4311,
+ "bound_conservative": true,
+ "decision_rule": "reject real d<=5 if sigma16(T_hat) > x(alpha); accept ququart/static-calibration model if sigma17(T_hat) <= x(alpha)",
+ "clock": [
+  {
+   "detected_rate_Hz": 1000.0,
+   "reconfig_s": 0.01,
+   "seconds_to_5sigma": 64.0,
+   "photons_per_context_24h": 215990,
+   "log10_p_bound_24h": -300.0
+  },
+  {
+   "detected_rate_Hz": 10000.0,
+   "reconfig_s": 0.01,
+   "seconds_to_5sigma": 10.0,
+   "photons_per_context_24h": 2159900,
+   "log10_p_bound_24h": -300.0
+  },
+  {
+   "detected_rate_Hz": 100000.0,
+   "reconfig_s": 0.001,
+   "seconds_to_5sigma": 1.0,
+   "photons_per_context_24h": 21599900,
+   "log10_p_bound_24h": -300.0
+  }
+ ]
+}

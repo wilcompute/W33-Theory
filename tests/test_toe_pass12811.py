@@ -790,3 +790,40 @@ def test_pass12856_norm_form_galois():
     assert A["violations_of_G216_support"] == 0 and A["loglik"]["G216"] - A["loglik"]["S3xS3 x W(E6)-trace (independent)"] > 20
     assert B["violations_of_G432_support"] == 0 and d["bad_primes_B"] == [11]
     assert B["loglik"]["G432"] - B["loglik"]["G216 (no swap)"] > 100
+
+def test_pass12857_sign_rule_and_so10():
+    s = load("explore_pass12857b_sign_rule.json")
+    assert s["partitions"] == 200 and s["W33_point_orbit_size"] == 40 and s["sign_rule_exact"]
+    assert s["table(type,sign)->count"] == {"other,-1": 160, "point,+1": 40}
+    c = load("explore_pass12857c_rank_one_so10.json")
+    assert c["dim_e6_complex"] == 78 and c["dim_compact_form"] == 78 and c["colour_in_e6"]
+    v = c["vacua"]
+    assert v["symmetric A=B=C=1"]["dim_compact_stab"] == 45 and v["symmetric A=B=C=1"]["rank_compact_stab"] == 5
+    assert v["symmetric A=B=C=1"]["dim_stab_and_colour"] == 0
+    assert v["B = E33 (colourless rank-one entry, SO(10)-type)"]["dim_stab_and_colour"] == 8
+    assert v["A = 1 (rank 3)"]["dim_compact_stab"] == 52 and v["B = diag(1,1,0) (rank 2)"]["dim_compact_stab"] == 36
+
+def test_pass12857_wilson_line_cycle():
+    w = load("explore_pass12857a_wilson_line_cycle.json")["wilson_lines"]
+    assert not any(x["cycling_commutes_without_SU3prime"] for x in w.values())
+    assert w["q=(1/3,1/3)"]["cycling_commutes_with_W(A2prime)_element_traces"] == [5] and w["q=(1/3,1/3)"]["unbroken_roots"] == 72
+    assert w["q=(1/3,0)"]["cycling_commutes_with_W(A2prime)_element_traces"] == [] and w["q=(1/3,0)"]["unbroken_roots"] == 20
+
+def test_pass12857_rigorous_witness():
+    e = load("explore_pass12857e_witness_protocol_rigorous.json")
+    assert e["sigma16_ideal"] == 2.0 and e["shots_per_context_5sigma_rigorous"] <= 200 and e["bound_conservative"]
+    assert e["prep_beam_splitters_hist"] == {"0": 4, "2": 36}
+
+def test_pass12857_twisted_triad():
+    d = load("explore_pass12857d_twisted_triad.json")
+    assert d["order3_grid_cyclers_by_trace"] == {"0": 72} and d["centraliser_order_trace0_cycler"] == 108
+    assert d["twist_defined_over_Q"] and d["split_primes_equal_counts"]
+    assert d["inert_violations_coset_support"] == 0 and d["base_violations_C(s)_support"] == 0
+
+def test_pass12857_bargmann_chirality_home_run():
+    f = load("explore_pass12857f_bargmann_chirality.json")
+    assert f["triangles"] == 3240 and f["nonreal_fraction"] == 1.0
+    assert f["phase_by_common_perp"] == {"1": {"-30": 1440, "30": 1440}, "4": {"-90": 180, "90": 180}}
+    g = load("explore_pass12857g_reflections_are_antiunitary.json")
+    assert g["kind_by_det"] == {"antiunitary,-1": 25920, "unitary,+1": 25920}
+    assert g["reflections"] == {"antiunitary": 36} and g["sign_character_is_chirality"]

@@ -1,0 +1,43 @@
+{
+ "dim_e6_complex": 78,
+ "dim_compact_form": 78,
+ "colour_in_e6": true,
+ "vacua": {
+  "symmetric A=B=C=1": {
+   "dim_C_stab": 61,
+   "dim_compact_stab": 45,
+   "rank_compact_stab": 5,
+   "dim_stab_and_colour": 0
+  },
+  "A = E11 (rank-one entry, coloured)": {
+   "dim_C_stab": 61,
+   "dim_compact_stab": 45,
+   "rank_compact_stab": 5,
+   "dim_stab_and_colour": 3
+  },
+  "B = E33 (colourless rank-one entry, SO(10)-type)": {
+   "dim_C_stab": 61,
+   "dim_compact_stab": 45,
+   "rank_compact_stab": 5,
+   "dim_stab_and_colour": 8
+  },
+  "A = 1 (rank 3)": {
+   "dim_C_stab": 52,
+   "dim_compact_stab": 52,
+   "rank_compact_stab": 4,
+   "dim_stab_and_colour": 0
+  },
+  "B = 1 (colourless rank 3)": {
+   "dim_C_stab": 52,
+   "dim_compact_stab": 52,
+   "rank_compact_stab": 4,
+   "dim_stab_and_colour": 8
+  },
+  "B = diag(1,1,0) (rank 2)": {
+   "dim_C_stab": 52,
+   "dim_compact_stab": 36,
+   "rank_compact_stab": 4,
+   "dim_stab_and_colour": 8
+  }
+ }
+}

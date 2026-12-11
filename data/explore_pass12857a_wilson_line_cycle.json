@@ -1,0 +1,55 @@
+{
+ "E8_roots": 240,
+ "cycling_elements_in_W(E6)": 432,
+ "wilson_lines": {
+  "q=(0,0)": {
+   "unbroken_roots": 78,
+   "unbroken_in_E6": 18,
+   "unbroken_in_A2prime": 6,
+   "3V_in_lattice": true,
+   "V^2": 0.666667,
+   "cycling_commutes_without_SU3prime": false,
+   "cycling_commutes_with_W(A2prime)_element_traces": []
+  },
+  "q=(1/3,0)": {
+   "unbroken_roots": 20,
+   "unbroken_in_E6": 18,
+   "unbroken_in_A2prime": 2,
+   "3V_in_lattice": false,
+   "V^2": 0.740741,
+   "cycling_commutes_without_SU3prime": false,
+   "cycling_commutes_with_W(A2prime)_element_traces": []
+  },
+  "q=(0,1/3)": {
+   "unbroken_roots": 20,
+   "unbroken_in_E6": 18,
+   "unbroken_in_A2prime": 2,
+   "3V_in_lattice": false,
+   "V^2": 0.740741,
+   "cycling_commutes_without_SU3prime": false,
+   "cycling_commutes_with_W(A2prime)_element_traces": []
+  },
+  "q=(1/3,1/3)": {
+   "unbroken_roots": 72,
+   "unbroken_in_E6": 18,
+   "unbroken_in_A2prime": 0,
+   "3V_in_lattice": true,
+   "V^2": 0.888889,
+   "cycling_commutes_without_SU3prime": false,
+   "cycling_commutes_with_W(A2prime)_element_traces": [
+    5
+   ]
+  },
+  "q=(2/3,2/3)": {
+   "unbroken_roots": 72,
+   "unbroken_in_E6": 18,
+   "unbroken_in_A2prime": 0,
+   "3V_in_lattice": true,
+   "V^2": 1.555556,
+   "cycling_commutes_without_SU3prime": false,
+   "cycling_commutes_with_W(A2prime)_element_traces": [
+    5
+   ]
+  }
+ }
+}
