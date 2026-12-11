@@ -1,0 +1,75 @@
+{
+  "cubicPerturbation": [
+    {
+      "lambda": "0/36",
+      "rank": 28,
+      "physicalNullity": 1,
+      "scalingHessianRayleigh": 0
+    },
+    {
+      "lambda": "1/36",
+      "rank": 29,
+      "physicalNullity": 0,
+      "scalingHessianRayleigh": 0.08333333333333333
+    },
+    {
+      "lambda": "2/36",
+      "rank": 29,
+      "physicalNullity": 0,
+      "scalingHessianRayleigh": 0.16666666666666666
+    },
+    {
+      "lambda": "3/36",
+      "rank": 29,
+      "physicalNullity": 0,
+      "scalingHessianRayleigh": 0.25
+    },
+    {
+      "lambda": "4/36",
+      "rank": 29,
+      "physicalNullity": 0,
+      "scalingHessianRayleigh": 0.3333333333333333
+    },
+    {
+      "lambda": "6/36",
+      "rank": 29,
+      "physicalNullity": 0,
+      "scalingHessianRayleigh": 0.5
+    },
+    {
+      "lambda": "12/36",
+      "rank": 29,
+      "physicalNullity": 0,
+      "scalingHessianRayleigh": 1
+    },
+    {
+      "lambda": "36/36",
+      "rank": 29,
+      "physicalNullity": 0,
+      "scalingHessianRayleigh": 3
+    }
+  ],
+  "pairedHiggsStabilizers": [
+    {
+      "name": "coordinate",
+      "broken": 42,
+      "unbroken": 36
+    },
+    {
+      "name": "diagonal unequal",
+      "broken": 50,
+      "unbroken": 28
+    },
+    {
+      "name": "deterministic dense",
+      "broken": 70,
+      "unbroken": 8
+    },
+    {
+      "name": "coordinate B",
+      "broken": 57,
+      "unbroken": 21
+    }
+  ],
+  "rankThreeMomentZero": true
+}
