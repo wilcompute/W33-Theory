@@ -1,0 +1,2 @@
+# Quaternary radical incidence
+Reconstruct the Hermitian pencil from the actual charged cubic coefficients and neutral projections. Exact F4 elimination produces 171 four-dimensional kernels. Enumerate each of its 85 projective points, count point multiplicity and all 14535 pair intersections, compare against actual Perkel line relation and projective cross-ratio classes. All bases and shared point incidence frozen. This is a finite-field subspace configuration, not yet a quantum code or positive Hilbert space.
