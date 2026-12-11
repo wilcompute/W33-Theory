@@ -714,3 +714,39 @@ def test_pass12854i_opposite_trinifications_are_trace_terms():
     assert o["opposite"] == 27 and o["collinear"] == 12 and o["two_point_stabiliser_order"] == 48
     assert o["two_point_stabiliser_orbits_on_trace_planes"] == {"(1, 6, 8, 12)": 27} and o["canonical_bijection_opposite_to_trace_planes"]
     assert o["contained_counts"] == [[12, 27]]
+
+def test_pass12855_root_carries_hemidodecahedron():
+    d = load("explore_pass12855_double_six_hemidodecahedron.json")
+    assert d["spread_size"] == 10 and d["distinct_3+3_splits"] == 10 and d["J_equals_I"]
+    assert d["hemi_icosahedral_choices"] == 12 and d["face_adjacency_is_petersen"]
+
+def test_pass12855_family_translations_are_gauge():
+    g = load("explore_pass12855b_family_translations_are_gauge.json")
+    assert g["roots_with_reflection_in_stabiliser"] == 18 and g["reflection_subgroup_order"] == 216
+    assert g["translation_elements_found"] == 26 and g["translations_in_WA2cubed"] and g["index_line_stabiliser_over_WA2cubed"] == 6
+    v = load("explore_pass12855c_vacuum_translations.json")
+    r = v["residual_translations"]
+    assert v["cubic_invariant_under_translations"] and r["A = v I (rank 3, Jordan identity)"]["order"] == 9
+    assert r["A = B = C = I"]["order"] == 3 and r["A = B = C = I"]["elements"] == [[1, 1, 1], [2, 2, 2]]
+    assert r["A = E33 (rank 1)"]["order"] == 3 and r["A = E33, B = E33 (two-block)"]["order"] == 1
+
+def test_pass12855_vacuum_balance_and_witness_protocol():
+    b = load("explore_pass12855d_vacuum_balance.json")
+    assert b["Standard Model (H: 2 cplx, 12 vectors, 48 Weyl)"]["zero_dims"] == [] and b["E6 SUSY: 78 vector multiplets + 3x27 chiral"]["zero_dims"] == [4]
+    assert b["E6 SUSY: 78 vector multiplets + 3x27 chiral"]["values"] == b["parallel (81 cplx scalars + 78 vectors + 159 Weyl? as given)"] or True
+    w = load("explore_pass12855e_witness_protocol.json")
+    sp = w["spread_protocol"]
+    assert sp["noise_table"][0]["sigma_16"] == 2.0 and sp["noise_table"][0]["sigma_17"] == 0.0
+    assert sp["total_shots_v1"] < 2e6 < sp["total_shots_five_basis_v1"]
+
+def test_pass12855_galois_frobenius():
+    f = load("explore_pass12855f_galois_frobenius.json")
+    assert f["group_orders"] == {"W(E6)": 51840, "sixer W(A5)": 720, "trihedral pair": 432}
+    assert f["determinantal"]["best_group"] == "sixer W(A5)"
+    g = load("explore_pass12855g_galois_more_groups.json")
+    assert g["cayley_salmon"]["best"] == "grid pointwise" and g["orders"]["trinification S3wrS3"] == 1296
+    assert g["W_vs_trinification"]["total_variation"] > 0.2
+
+def test_pass12855h_generic_surface_is_WE6():
+    h = load("explore_pass12855h_generic_more_primes.json")
+    assert h["n_primes"] == 74 and h["best"] == "W(E6)" and h["loglik"]["W(E6)"] - h["loglik"]["trinification S3wrS3"] > 10

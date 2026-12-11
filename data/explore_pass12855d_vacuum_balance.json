@@ -1,0 +1,64 @@
+{
+ "parallel (81 cplx scalars + 78 vectors + 159 Weyl? as given)": {
+  "2": 3,
+  "4": 0,
+  "6": -162,
+  "8": -642,
+  "10": -1758
+ },
+ "Standard Model (H: 2 cplx, 12 vectors, 48 Weyl)": {
+  "values": {
+   "2": -44,
+   "4": -68,
+   "6": -140,
+   "8": -308,
+   "10": -668
+  },
+  "zero_dims": [],
+  "balanced_in_4d": false
+ },
+ "MSSM (49 cplx: 45 sfermion+4 higgs..., 12 vectors, 61 Weyl)": {
+  "values": {
+   "2": 37,
+   "4": 0,
+   "6": -98,
+   "8": -318,
+   "10": -782
+  },
+  "zero_dims": [
+   4
+  ],
+  "balanced_in_4d": true
+ },
+ "E6 SUSY: 78 vector multiplets + 3x27 chiral": {
+  "values": {
+   "2": 3,
+   "4": 0,
+   "6": -162,
+   "8": -642,
+   "10": -1758
+  },
+  "zero_dims": [
+   4
+  ],
+  "balanced_in_4d": true
+ },
+ "E6 SUSY: 78 vector + 4x27 chiral (3+1 Higgs)": {
+  "values": {
+   "2": 30,
+   "4": 0,
+   "6": -216,
+   "8": -804,
+   "10": -2136
+  },
+  "zero_dims": [
+   4
+  ],
+  "balanced_in_4d": true
+ },
+ "theorem": "a0(4)=0 <=> n_s + n_v = n_f; then a0(d)<0 for all even d>=6 and a0(2)=n_s-n_v; d=4 is the unique even zero whenever n_s != n_v. The rule therefore encodes 4-D boson/fermion matching (SUSY-like content), not geometry.",
+ "SM_dof_4d": {
+  "bosonic": 28,
+  "fermionic": 96
+ }
+}

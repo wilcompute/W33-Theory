@@ -1,0 +1,171 @@
+{
+ "states": 16,
+ "effects": 20,
+ "rank_T": 16,
+ "noise_table": [
+  {
+   "v": 1.0,
+   "sigma_11": 0.3674,
+   "sigma_16": 0.0373,
+   "shots_per_context_exclude_real_d_le_5": 1433777,
+   "shots_per_context_exclude_real_d4": 14821
+  },
+  {
+   "v": 0.99,
+   "sigma_11": 0.3637,
+   "sigma_16": 0.037,
+   "shots_per_context_exclude_real_d_le_5": 1462886,
+   "shots_per_context_exclude_real_d4": 15122
+  },
+  {
+   "v": 0.95,
+   "sigma_11": 0.349,
+   "sigma_16": 0.0355,
+   "shots_per_context_exclude_real_d_le_5": 1588662,
+   "shots_per_context_exclude_real_d4": 16421
+  },
+  {
+   "v": 0.9,
+   "sigma_11": 0.3306,
+   "sigma_16": 0.0336,
+   "shots_per_context_exclude_real_d_le_5": 1770072,
+   "shots_per_context_exclude_real_d4": 18296
+  },
+  {
+   "v": 0.8,
+   "sigma_11": 0.2939,
+   "sigma_16": 0.0299,
+   "shots_per_context_exclude_real_d_le_5": 2240222,
+   "shots_per_context_exclude_real_d4": 23155
+  }
+ ],
+ "contexts": "16 states x 5 bases = 80 preparation/measurement contexts",
+ "noise_table_20_states": [
+  {
+   "v": 1.0,
+   "sigma_11": 0.4226,
+   "sigma_16": 0.0572,
+   "sigma_17": 0.0,
+   "shots_per_context_exclude_real_d_le_5": 764338,
+   "shots_per_context_exclude_real_d4": 13996
+  },
+  {
+   "v": 0.95,
+   "sigma_11": 0.4015,
+   "sigma_16": 0.0543,
+   "sigma_17": 0.0,
+   "shots_per_context_exclude_real_d_le_5": 846912,
+   "shots_per_context_exclude_real_d4": 15508
+  },
+  {
+   "v": 0.9,
+   "sigma_11": 0.3804,
+   "sigma_16": 0.0515,
+   "sigma_17": 0.0,
+   "shots_per_context_exclude_real_d_le_5": 943627,
+   "shots_per_context_exclude_real_d4": 17279
+  },
+  {
+   "v": 0.8,
+   "sigma_11": 0.3381,
+   "sigma_16": 0.0458,
+   "sigma_17": 0.0,
+   "shots_per_context_exclude_real_d_le_5": 1194278,
+   "shots_per_context_exclude_real_d4": 21868
+  }
+ ],
+ "contexts_20": "20 states x 5 bases = 100 contexts",
+ "spread_protocol": {
+  "bases": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    13,
+    22,
+    31
+   ],
+   [
+    5,
+    18,
+    27,
+    35
+   ],
+   [
+    6,
+    20,
+    29,
+    39
+   ],
+   [
+    7,
+    15,
+    30,
+    37
+   ],
+   [
+    8,
+    17,
+    23,
+    32
+   ],
+   [
+    9,
+    19,
+    25,
+    36
+   ],
+   [
+    10,
+    14,
+    26,
+    34
+   ],
+   [
+    11,
+    16,
+    28,
+    38
+   ],
+   [
+    12,
+    21,
+    24,
+    33
+   ]
+  ],
+  "contexts": "40 states x 10 bases = 400",
+  "noise_table": [
+   {
+    "v": 1.0,
+    "sigma_16": 2.0,
+    "sigma_17": 0.0,
+    "shots_per_context_exclude_real_d_le_5": 2501
+   },
+   {
+    "v": 0.95,
+    "sigma_16": 1.9,
+    "sigma_17": 0.0,
+    "shots_per_context_exclude_real_d_le_5": 2771
+   },
+   {
+    "v": 0.9,
+    "sigma_16": 1.8,
+    "sigma_17": 0.0,
+    "shots_per_context_exclude_real_d_le_5": 3087
+   },
+   {
+    "v": 0.8,
+    "sigma_16": 1.6,
+    "sigma_17": 0.0,
+    "shots_per_context_exclude_real_d_le_5": 3907
+   }
+  ],
+  "total_shots_v1": 1000400,
+  "total_shots_five_basis_v1": 76433800
+ }
+}

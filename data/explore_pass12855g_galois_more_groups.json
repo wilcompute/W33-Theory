@@ -1,0 +1,59 @@
+{
+ "orders": {
+  "grid pointwise": 6,
+  "trinification S3wrS3": 1296
+ },
+ "group_trace_distributions_added": {
+  "grid pointwise": {
+   "3": 0.3333333333333333,
+   "4": 0.5,
+   "6": 0.16666666666666666
+  },
+  "trinification S3wrS3": {
+   "-3": 0.006172839506172839,
+   "-2": 0.1111111111111111,
+   "-1": 0.041666666666666664,
+   "0": 0.6134259259259259,
+   "1": 0.19444444444444445,
+   "2": 0.020833333333333332,
+   "3": 0.004629629629629629,
+   "4": 0.006944444444444444,
+   "6": 0.0007716049382716049
+  }
+ },
+ "generic": {
+  "loglik": {
+   "W(E6)": -61.2,
+   "sixer W(A5)": -162.4,
+   "trihedral pair": -61.4,
+   "grid pointwise": -870.4,
+   "trinification S3wrS3": -60.5
+  },
+  "best": "trinification S3wrS3"
+ },
+ "cayley_salmon": {
+  "loglik": {
+   "W(E6)": -331.5,
+   "sixer W(A5)": -210.0,
+   "trihedral pair": -231.0,
+   "grid pointwise": -101.6,
+   "trinification S3wrS3": -273.9
+  },
+  "best": "grid pointwise"
+ },
+ "determinantal": {
+  "loglik": {
+   "W(E6)": -74.5,
+   "sixer W(A5)": -52.9,
+   "trihedral pair": -70.5,
+   "grid pointwise": -830.7,
+   "trinification S3wrS3": -75.3
+  },
+  "best": "sixer W(A5)"
+ },
+ "W_vs_trinification": {
+  "total_variation": 0.2677,
+  "KL_T_W": 0.2055,
+  "primes_for_5_nats": 24
+ }
+}
