@@ -702,3 +702,9 @@ def test_pass12854_flavour_masses_and_hidden_shift_uniqueness():
     assert m["planes_through_a_line_family_vs_grid"] == {"grid": 2, "family": 3} and m["invariant_cubic_classes"] == 19
     h = load("explore_pass12854f_hidden_shift_classes.json")
     assert h["n_classes_SU3xSO10xU1"] == 1 and h["classes"][0]["V2_mod_third"] == "0"
+
+def test_pass12854h_signed_cubic_corrects_democratic_claim():
+    s = load("explore_pass12854h_signed_cubic_check.json")
+    assert s["unit_coordinate_A11"] == [[-1.0, 5], [0.0, 17], [1.0, 5]] and s["A_identity_mass_squared"] == [1.0, 4.0]
+    assert s["family_blind_signed_g=h"] == [[-6.0, 1], [-3.0, 12], [3.0, 14]]
+    assert sorted(m for _, m in s["family_blind_signed_h/g=0.75"]) == [1, 6, 6, 6, 8]
