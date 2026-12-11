@@ -44,8 +44,8 @@ def solve(L,q,tw):
 # SU3 Wilson phases with determinant1; lift the zero-flux family row.
 tw=[(.3,.4),(.2,.1),(-.5,-.5)]
 for L in [4,6,8]:
- cache={(i,q):solve(L,q,tw[i]) for i in range(3) for q in [-2,-1,0,1,2]}
  for conj in [1,-1]:
+  cache={(i,q):solve(L,q,tuple(conj*t for t in tw[i])) for i in range(3) for q in [-2,-1,0,1,2]}
   counts=[];indices=[]
   for i,row in enumerate(M):
    v=[cache[i,conj*q] for q in row];counts.append(int(np.prod([a[0] for a in v])));indices.append(int(np.prod([a[1] for a in v])))
