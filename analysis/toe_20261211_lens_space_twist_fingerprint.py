@@ -43,6 +43,12 @@ finger=[tuple(gauss(n,p) for n in [1,2,3,4,6,8,12,24]) for p in range(12)]
 classes={}
 for p,f in enumerate(finger):classes.setdefault(f,[]).append(p)
 print('lens fingerprints of all twists',list(classes.values()))
+assert len({(gauss(3,p),gauss(4,p)) for p in range(12)})==12
+# Each n is periodic mod144 since all spin phases have order dividing144.
+# A single closed lens space never separates all twelve twists.
+maxsep=max(len({gauss(n,p) for p in range(12)}) for n in range(1,145))
+assert maxsep<12
+print('minimal two lens spaces L(3,1), L(4,1) distinguish all12; best single lens separates',maxsep)
 # Exact D(Z12) vs p6 have same fusion, torus count144 and higher-genus 144^g;
 # L(4,1) amplitude 1/3 vs0. Orientation conjugation doesn't affect p6.
 print('PASS fusion-identical twists distinguished by L(4,1), all n mod8 classified')
