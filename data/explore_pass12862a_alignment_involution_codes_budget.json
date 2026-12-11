@@ -1,0 +1,146 @@
+{
+ "best_alignments_for_1_e_e2": [
+  {
+   "log_err": 0.714,
+   "k": [
+    1,
+    1
+   ],
+   "phases": [
+    0,
+    30
+   ],
+   "sv": [
+    1.0,
+    0.198,
+    0.0261
+   ]
+  },
+  {
+   "log_err": 0.714,
+   "k": [
+    1,
+    1
+   ],
+   "phases": [
+    0,
+    330
+   ],
+   "sv": [
+    1.0,
+    0.198,
+    0.0261
+   ]
+  },
+  {
+   "log_err": 0.714,
+   "k": [
+    1,
+    1
+   ],
+   "phases": [
+    30,
+    0
+   ],
+   "sv": [
+    1.0,
+    0.198,
+    0.0261
+   ]
+  },
+  {
+   "log_err": 0.714,
+   "k": [
+    1,
+    1
+   ],
+   "phases": [
+    90,
+    240
+   ],
+   "sv": [
+    1.0,
+    0.198,
+    0.0261
+   ]
+  },
+  {
+   "log_err": 0.714,
+   "k": [
+    1,
+    1
+   ],
+   "phases": [
+    120,
+    210
+   ],
+   "sv": [
+    1.0,
+    0.198,
+    0.0261
+   ]
+  },
+  {
+   "log_err": 0.714,
+   "k": [
+    1,
+    1
+   ],
+   "phases": [
+    120,
+    270
+   ],
+   "sv": [
+    1.0,
+    0.198,
+    0.0261
+   ]
+  }
+ ],
+ "n_alignments_within_0.1_dex": 0,
+ "sv_for_v=(1,e,e^2)": [
+  1.00011,
+  0.16461,
+  0.05472
+ ],
+ "up_quark_best": {
+  "log_err": 1.173,
+  "eps": 0.05,
+  "k": [
+   1,
+   1
+  ],
+  "phases": [
+   60,
+   300
+  ],
+  "sv": [
+   1.0,
+   0.1,
+   1.25e-05
+  ]
+ },
+ "Sp43_order": 51840,
+ "projective_centraliser_order": 96,
+ "class_size_in_PSp43": 270,
+ "class_size_in_W(E6)_if_centraliser_doubles": 270,
+ "W(E6)_involution_class": "A1^2",
+ "W33_lines": 40,
+ "invariant_lines": 4,
+ "invariant_lines_pairwise_disjoint": true,
+ "invariant_lines_cover_points": 16,
+ "[[3,1,2]]_3_single_erasures_correctable": true,
+ "[[3,1,2]]_3_two_erasures_correctable": false,
+ "[[9,1,4]]_3_all_3_erasures_correctable": true,
+ "[[9,1,4]]_3_some_4_erasure_fails": true,
+ "budget": {
+  "rank_witness_photons": 60000,
+  "switch_shots": 34,
+  "triangle_90deg_shots": 675,
+  "reconstruction_shots_501_triangles": 1668496,
+  "reconstruction_note": "cycle test needs three-photon interference; at 1 Hz threefold rate this is the bottleneck",
+  "reconstruction_hours_at_1Hz": 463.47,
+  "reconstruction_hours_at_100Hz": 4.63,
+  "reconstruction_hours_at_1000Hz": 0.46
+ }
+}

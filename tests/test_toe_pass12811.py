@@ -888,3 +888,14 @@ def test_pass12861_textures_switch_ame_ladder():
 def test_pass12861_z3z3_scan():
     b = load("explore_pass12861b_z3z3_scan.json")
     assert b["consistent"] == 98 and b["models_with_cyclic_trinification"] == 3 and b["clean_three_generation_models"] == 0
+
+def test_pass12862_alignment_involution_codes():
+    a = load("explore_pass12862a_alignment_involution_codes_budget.json")
+    assert a["n_alignments_within_0.1_dex"] == 0 and a["up_quark_best"]["log_err"] > 1
+    assert a["projective_centraliser_order"] == 96 and a["class_size_in_PSp43"] == 270 and a["W(E6)_involution_class"] == "A1^2"
+    assert a["invariant_lines"] == 4 and a["invariant_lines_pairwise_disjoint"] and a["invariant_lines_cover_points"] == 16
+    assert a["[[3,1,2]]_3_single_erasures_correctable"] and not a["[[3,1,2]]_3_two_erasures_correctable"]
+    assert a["[[9,1,4]]_3_all_3_erasures_correctable"] and a["[[9,1,4]]_3_some_4_erasure_fails"]
+    assert 4 < a["budget"]["reconstruction_hours_at_100Hz"] < 5
+    b = load("explore_pass12862b_exotics_obstruction.json")
+    assert b["every_model_has_net_chiral_exotics"]

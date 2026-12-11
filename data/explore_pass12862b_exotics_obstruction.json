@@ -1,0 +1,55 @@
+{
+ "Z3_two_WL_W2_13": {
+  "(3, -3, 1)": 3,
+  "(1, 3, 3)": 3,
+  "(3, 1, 3)": -3
+ },
+ "Z3_three_WL_survivors": {
+  "W3_28": {
+   "(1, 3, -3)": 1,
+   "(1, 3, 1)": 6,
+   "(1, 3, 3)": 1,
+   "(3, -3, 1)": 4,
+   "(3, 1, -3)": -1,
+   "(3, 1, 1)": -6,
+   "(3, 1, 3)": -1
+  },
+  "W3_124": {
+   "(1, 3, -3)": 1,
+   "(1, 3, 1)": 6,
+   "(1, 3, 3)": 1,
+   "(3, -3, 1)": 4,
+   "(3, 1, -3)": -1,
+   "(3, 1, 1)": -6,
+   "(3, 1, 3)": -1
+  },
+  "W3_143": {
+   "(1, 3, -3)": 1,
+   "(1, 3, 1)": 6,
+   "(1, 3, 3)": 1,
+   "(3, -3, 1)": 4,
+   "(3, 1, -3)": -1,
+   "(3, 1, 1)": -6,
+   "(3, 1, 3)": -1
+  }
+ },
+ "Z3xZ3_hits": [
+  {
+   "(3, 3, 1)": -9,
+   "(1, 3, 1)": 27,
+   "(3, 1, 1)": 27
+  },
+  {
+   "(1, 3, 1)": -27,
+   "(3, 3, 1)": 9,
+   "(3, 1, 1)": -27
+  },
+  {
+   "(3, 1, 1)": -27,
+   "(3, 3, 1)": 9,
+   "(1, 3, 1)": -27
+  }
+ ],
+ "every_model_has_net_chiral_exotics": true,
+ "conclusion": "singlet vevs cannot lift exotics that are chiral under the unbroken SU(3)^3; removing them requires breaking trinification itself (e.g. by bifundamental vevs), so in all scanned Z3 / Z3xZ3 models the clean spectrum is unreachable at the trinification stage"
+}
