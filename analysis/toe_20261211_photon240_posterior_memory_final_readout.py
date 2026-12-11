@@ -94,10 +94,11 @@ def sample(C,bw,n,B,seed,mode,threshold=.997):
  return dict(survival=float(weight.mean()),joint=float(score.mean()),conditional=float(score.sum()/weight.sum()),se=float(score.std(ddof=1)/np.sqrt(B)),queries=float(readouts.mean()/n))
 # Common noise/model, 192 histories each. Independent seeds across
 # methods; statistical errors reported rather than overinterpreting.
-for C,bw,n in [(100,.02,32),(1000,.02,32),(100,.1,64)]:
- ex=exact_baseline(C,bw,n);print('case',C,bw,n,'exact static survival/joint',ex,flush=True)
- for j,mode in enumerate(['static','memory','adaptive']):
-  ans=sample(C,bw,n,192,1211+j,mode)
-  if mode=='static':assert abs(ans['joint']-ex[1])<5*ans['se']+1e-5
-  print(mode,ans,flush=True)
-print('PASS posterior memory, dynamic routing and explicit final readout; no spectral-reset or free ideal final syndrome assumption')
+if __name__=='__main__':
+ for C,bw,n in [(100,.02,32),(1000,.02,32),(100,.1,64)]:
+  ex=exact_baseline(C,bw,n);print('case',C,bw,n,'exact static survival/joint',ex,flush=True)
+  for j,mode in enumerate(['static','memory','adaptive']):
+   ans=sample(C,bw,n,192,1211+j,mode)
+   if mode=='static':assert abs(ans['joint']-ex[1])<5*ans['se']+1e-5
+   print(mode,ans,flush=True)
+ print('PASS posterior memory, dynamic routing and explicit final readout; no spectral-reset or free ideal final syndrome assumption')
