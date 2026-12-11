@@ -38,6 +38,7 @@ def mat(l,r,R):
      for m,v in R.get((h,i),[]):
       q=ix.get((add(a,m),b[:j]+b[j+1:],tuple(sorted(c+(h,)))))
       if q is not None:M[q,k]+=sg*(-1)**j*v
+ assert np.max(abs(M),initial=0)<p//2, 'centered rational lift would alias'
  return M%p
 def ideal(l,r):
  B=basis(l,r);A=basis(l,r,True);ix=index(B);M=np.zeros((len(B),len(A)),np.int64)
@@ -46,6 +47,7 @@ def ideal(l,r):
    for i in range(5):
     u=list(a);u[i]+=5;q=ix.get((tuple(u),b,c))
     if q is not None:M[q,j]+=sg
+ assert np.max(abs(M),initial=0)<p//2, 'centered rational lift would alias'
  return M%p
 class Elim:
  def __init__(self,n):self.n=n;self.D={}
