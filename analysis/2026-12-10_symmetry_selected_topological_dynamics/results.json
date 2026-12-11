@@ -1,0 +1,515 @@
+{
+  "tqft": {
+    "fluxPairs": 1048576,
+    "fusionMultiplicityByFluxPair": {
+      "1": 424876,
+      "2": 346500,
+      "4": 277200
+    },
+    "outputCountByFluxPair": {
+      "1": 3279,
+      "2": 78540,
+      "4": 572880,
+      "8": 101640,
+      "16": 226611,
+      "32": 36960,
+      "64": 28050,
+      "256": 616
+    },
+    "maxmult": 4,
+    "originalModular": {
+      "count": 13696,
+      "traceS": 96,
+      "traceT": 1024
+    },
+    "invariantModular": {
+      "count": 13696,
+      "traceS": -208,
+      "traceT": 1024
+    },
+    "refinementInvariantSystem": {
+      "unknowns": 55,
+      "equations": 7168,
+      "rank": 55,
+      "inconsistent": false,
+      "terms": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "rankSpin": {
+        "8:0": 330,
+        "4:0": 77,
+        "16:1": 616
+      },
+      "spin": {
+        "+1": 6128,
+        "-1": 5104,
+        "+i": 1232,
+        "-i": 1232
+      }
+    },
+    "originalTrivialSubgroups": {
+      "lines": 559,
+      "planes": 28467
+    },
+    "invariantTrivialSubgroups": {
+      "lines": 407,
+      "planes": 11935
+    }
+  },
+  "temporal": {
+    "halfRank": 232,
+    "quarterRank": 1002,
+    "independentEnvironment": 53824,
+    "minimumPureEnvironment": 1002,
+    "amplitudeOverlap": 0.6535072275530158,
+    "householderNormSquared": 0.6929855448939684
+  },
+  "magic": {
+    "basis": [
+      2,
+      3,
+      8,
+      15,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "gates": [
+      [
+        0,
+        849,
+        360
+      ],
+      [
+        0,
+        612,
+        640
+      ],
+      [
+        0,
+        360,
+        465
+      ],
+      [
+        0,
+        640,
+        780
+      ],
+      [
+        1,
+        211,
+        360
+      ],
+      [
+        1,
+        132,
+        8
+      ],
+      [
+        1,
+        8,
+        87
+      ],
+      [
+        1,
+        352,
+        211
+      ],
+      [
+        2,
+        33,
+        390
+      ],
+      [
+        2,
+        770,
+        465
+      ],
+      [
+        2,
+        644,
+        33
+      ],
+      [
+        2,
+        496,
+        770
+      ],
+      [
+        3,
+        41,
+        614
+      ],
+      [
+        3,
+        586,
+        569
+      ],
+      [
+        3,
+        44,
+        41
+      ],
+      [
+        3,
+        528,
+        586
+      ],
+      [
+        4,
+        770,
+        360
+      ],
+      [
+        4,
+        516,
+        32
+      ],
+      [
+        4,
+        328,
+        770
+      ],
+      [
+        4,
+        32,
+        262
+      ],
+      [
+        5,
+        849,
+        898
+      ],
+      [
+        5,
+        898,
+        849
+      ],
+      [
+        5,
+        644,
+        24
+      ],
+      [
+        5,
+        24,
+        644
+      ],
+      [
+        6,
+        569,
+        898
+      ],
+      [
+        6,
+        770,
+        569
+      ],
+      [
+        6,
+        796,
+        128
+      ],
+      [
+        6,
+        128,
+        293
+      ],
+      [
+        7,
+        841,
+        620
+      ],
+      [
+        7,
+        266,
+        780
+      ],
+      [
+        7,
+        780,
+        579
+      ],
+      [
+        7,
+        352,
+        841
+      ],
+      [
+        8,
+        185,
+        106
+      ],
+      [
+        8,
+        106,
+        185
+      ],
+      [
+        8,
+        92,
+        512
+      ],
+      [
+        8,
+        512,
+        92
+      ],
+      [
+        9,
+        387,
+        228
+      ],
+      [
+        9,
+        228,
+        387
+      ],
+      [
+        9,
+        328,
+        496
+      ],
+      [
+        9,
+        496,
+        328
+      ]
+    ],
+    "CCZCount": 40,
+    "coordinateCCZCount": 336,
+    "stabilizerFidelityLower": 0.0009765625,
+    "stabilizerFidelityUpper": 0.01616635595122982,
+    "extentLower": 61.85685896170851,
+    "extentUpper": 1024
+  },
+  "matter": {
+    "spatialWilsonMassesIn75ths": [
+      [
+        0,
+        1
+      ],
+      [
+        150,
+        -4
+      ],
+      [
+        198,
+        12
+      ],
+      [
+        200,
+        -9
+      ]
+    ],
+    "phases": [
+      {
+        "threshold": "0/75",
+        "jump": 1,
+        "degreeAbove": 1
+      },
+      {
+        "threshold": "150/75",
+        "jump": -5,
+        "degreeAbove": -4
+      },
+      {
+        "threshold": "198/75",
+        "jump": 12,
+        "degreeAbove": 8
+      },
+      {
+        "threshold": "200/75",
+        "jump": -9,
+        "degreeAbove": -1
+      },
+      {
+        "threshold": "300/75",
+        "jump": 4,
+        "degreeAbove": 3
+      },
+      {
+        "threshold": "348/75",
+        "jump": -12,
+        "degreeAbove": -9
+      },
+      {
+        "threshold": "350/75",
+        "jump": 9,
+        "degreeAbove": 0
+      }
+    ],
+    "SMAnomalies": {
+      "SU3cube": 0,
+      "SU3sqY": 0,
+      "SU2sqY": 0,
+      "Ycube": 0,
+      "gravY": 0,
+      "SU2doublets": 4
+    },
+    "spin10CartanCubicChecks": 125
+  },
+  "continuum": [
+    {
+      "s": 0.01,
+      "M": 128,
+      "dimension": 0.5350494142914867,
+      "externalDimension": 0.09944926860423324,
+      "internalDimension": 0.43560014568725347,
+      "scaledReturn": 0.00007643248410369209
+    },
+    {
+      "s": 0.05,
+      "M": 128,
+      "dimension": 2.5762410949733017,
+      "externalDimension": 0.4861678885982539,
+      "internalDimension": 2.0900732063750476,
+      "scaledReturn": 0.0006684674564133004
+    },
+    {
+      "s": 0.1,
+      "M": 128,
+      "dimension": 4.904466324238368,
+      "externalDimension": 0.9444358937776418,
+      "internalDimension": 3.960030430460726,
+      "scaledReturn": 0.0007606112734281867
+    },
+    {
+      "s": 0.3,
+      "M": 128,
+      "dimension": 10.34308946184464,
+      "externalDimension": 2.499261566992094,
+      "internalDimension": 7.843827894852545,
+      "scaledReturn": 0.00009293599920407396
+    },
+    {
+      "s": 1,
+      "M": 128,
+      "dimension": 5.03287879310226,
+      "externalDimension": 5.031689349562592,
+      "internalDimension": 0.0011894435396669078,
+      "scaledReturn": 0.000024665823347075033
+    },
+    {
+      "s": 3,
+      "M": 128,
+      "dimension": 4.452168546654833,
+      "externalDimension": 4.452168546654833,
+      "internalDimension": 4.5149198146005265e-17,
+      "scaledReturn": 0.000014752012136212554
+    },
+    {
+      "s": 10,
+      "M": 128,
+      "dimension": 4.095739728337447,
+      "externalDimension": 4.095739728337447,
+      "internalDimension": 3.4399078900111424e-65,
+      "scaledReturn": 0.00001294683754574469
+    },
+    {
+      "s": 30,
+      "M": 128,
+      "dimension": 4.029999720018208,
+      "externalDimension": 4.029999720018208,
+      "internalDimension": 1.095049772653674e-203,
+      "scaledReturn": 0.000012552578299989445
+    },
+    {
+      "s": 100,
+      "M": 128,
+      "dimension": 4.008822769917768,
+      "externalDimension": 4.008822769917768,
+      "internalDimension": 0,
+      "scaledReturn": 0.000012422763506409287
+    }
+  ],
+  "convergence": [
+    {
+      "s": 10,
+      "M": 192,
+      "dimension": 4.09573972832313,
+      "externalDimension": 4.09573972832313,
+      "internalDimension": 3.4399078900111424e-65,
+      "scaledReturn": 0.000012946837545692027
+    },
+    {
+      "s": 30,
+      "M": 192,
+      "dimension": 4.029999720018253,
+      "externalDimension": 4.029999720018253,
+      "internalDimension": 1.095049772653674e-203,
+      "scaledReturn": 0.000012552578299984495
+    },
+    {
+      "s": 100,
+      "M": 192,
+      "dimension": 4.008822769917911,
+      "externalDimension": 4.008822769917911,
+      "internalDimension": 0,
+      "scaledReturn": 0.00001242276350640802
+    }
+  ],
+  "asymptoticScaledReturn": 0.00001236830855009006
+}
