@@ -1,7 +1,6 @@
-"""Global-form Wilson line control: projectively commuting SU5
-holonomies of C5 x C5 cannot realize standard SM centralizer, whether
-their commutator cocycle is trivial or nontrivial. Conditional on this
-factor and centralizer mechanism; not all heterotic gauge breaking."""
+"""Global-form Wilson line control: nontrivial projective commutator
+obstructs SM centralizer, but nontrivial projective power cocycle can
+permit SM block splitting. Honest bundle descent does not supply it."""
 import numpy as np,itertools as it
 p=101;w=next(k for k in range(2,p) if pow(k,5,p)==1)
 X=np.roll(np.eye(5,dtype=int),1,axis=0);Z=np.diag([pow(w,j,p) for j in range(5)])
