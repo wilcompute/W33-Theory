@@ -40,7 +40,7 @@ def norm(x):
 pts=[(K.one,w**a,-w**b) for a,b in [(2,2),(1,0),(0,1),(2,0),(0,2),(1,1)]]
 D=ar([1,w,w*w]);ex=np.array([0,0,1,2]);offset=0
 ch=lambda d:np.array([(e[1]+2*e[2])%3 for e in mons(d)])
-xpol=ar([[w-1,0,0,w*w-1,0,0,0,0,0,2*w+1],[2*w+1,0,0,w+2,0,0,0,0,0,w-1],[0,0,-3*(w+1),0,3*(w+1),0,0,3*(w+1),0,0],[0,-3*(w+1),0,0,0,0,-3*(w+1),3*(w+1),0,0]])
+xpol=ar([[w-1,0,0,w*w-1,0,0,0,0,0,2*w+1],[2*w+1,0,0,w+2,0,0,0,0,0,w-1],[0,0,-3*(w+1),0,3*(w+1),0,0,0,3*(w+1),0],[0,-3*(w+1),0,0,0,0,-3*(w+1),3*(w+1),0,0]])
 assert rr(xpol)[0].shape[0]==4
 assert not np.any(sum(poly_mul(poly_mul(v,3,v,3),6,v,3) for v in xpol))
 assert eq(xpol*ar([w**int(i) for i in ch(3)])[None,:],ar([w**int(i) for i in ex])[:,None]*xpol)
