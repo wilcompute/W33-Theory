@@ -83,7 +83,7 @@ def yuk(i,j,k):
  a=[v%7 for v in (i,j,k) if v<7];b=[v%7 for v in (i,j,k) if v>=7]
  if len(a)==2:return red(pair[a[0],a[1]]*L[b[0]])
  if len(b)==2:return red(pair[b[0],b[1]]*L[a[0]])
- return 0
+ return s.Integer(0)
 c=Counter()
 for i,j,k in it.product(range(14),repeat=3):
  val=yuk(i,j,k);key=tuple(sorted([labels[v%7] for v in (i,j,k)]))
