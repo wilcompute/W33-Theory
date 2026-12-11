@@ -992,3 +992,12 @@ def test_pass12868_gj_d4mod2_joint():
 def test_pass12868_soft_decoder_grid():
     g = {(r["eps"], r["visibility"]): r["min_photons_all_success"] for r in load("explore_pass12868b_soft_decoder_grid.json")["grid"]}
     assert g[(0.0, 1.0)] == 5 and g[(0.1, 0.8)] == 10 and g[(0.2, 1.0)] is None
+
+def test_pass12869_up_clebsch_iso48_syndrome():
+    a = load("explore_pass12869a_up_clebsch_iso48.json")
+    m = a["median_c_vs_clebsch_k"]; assert m["1"] > m["2"] > m["3"] > m["4"] > 0.569
+    assert a["k_putting_sector_at_median"]["up"] is None
+    assert a["explicit_isomorphism_found"] and a["image_subgroup_order"] == 48
+    assert a["line_action_well_defined_on_mod2_image"] and a["embedded_48_image_on_3_lines"] == 6 and not a["embedded_48_triality_splits"]
+    b = load("explore_pass12869b_syndrome_calibration.json")
+    assert b["second_pass_success"] >= b["first_pass_success"] and b["mean_spearman"] > 0

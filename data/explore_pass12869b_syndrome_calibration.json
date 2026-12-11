@@ -1,0 +1,81 @@
+{
+ "eps": 0.2,
+ "visibility": 1.0,
+ "photons_per_triangle": 40,
+ "retuned_states": 8,
+ "trials": [
+  {
+   "first_pass": true,
+   "spearman_load_vs_error": 0.156,
+   "flagged_in_true_worst8": 4,
+   "remeasured_triangles": 1619,
+   "second_pass": true
+  },
+  {
+   "first_pass": true,
+   "spearman_load_vs_error": -0.126,
+   "flagged_in_true_worst8": 2,
+   "remeasured_triangles": 1633,
+   "second_pass": true
+  },
+  {
+   "first_pass": false,
+   "spearman_load_vs_error": 0.334,
+   "flagged_in_true_worst8": 3,
+   "remeasured_triangles": 1576,
+   "second_pass": true
+  },
+  {
+   "first_pass": true,
+   "spearman_load_vs_error": 0.374,
+   "flagged_in_true_worst8": 2,
+   "remeasured_triangles": 1651,
+   "second_pass": true
+  },
+  {
+   "first_pass": false,
+   "spearman_load_vs_error": 0.288,
+   "flagged_in_true_worst8": 2,
+   "remeasured_triangles": 1561,
+   "second_pass": true
+  },
+  {
+   "first_pass": false,
+   "spearman_load_vs_error": 0.146,
+   "flagged_in_true_worst8": 2,
+   "remeasured_triangles": 1589,
+   "second_pass": false
+  },
+  {
+   "first_pass": false,
+   "spearman_load_vs_error": 0.375,
+   "flagged_in_true_worst8": 4,
+   "remeasured_triangles": 1602,
+   "second_pass": false
+  },
+  {
+   "first_pass": true,
+   "spearman_load_vs_error": 0.687,
+   "flagged_in_true_worst8": 4,
+   "remeasured_triangles": 1650,
+   "second_pass": true
+  },
+  {
+   "first_pass": false,
+   "spearman_load_vs_error": 0.332,
+   "flagged_in_true_worst8": 2,
+   "remeasured_triangles": 1560,
+   "second_pass": false
+  },
+  {
+   "first_pass": true,
+   "spearman_load_vs_error": 0.271,
+   "flagged_in_true_worst8": 3,
+   "remeasured_triangles": 1574,
+   "second_pass": true
+  }
+ ],
+ "first_pass_success": 0.5,
+ "second_pass_success": 0.7,
+ "mean_spearman": 0.284
+}
