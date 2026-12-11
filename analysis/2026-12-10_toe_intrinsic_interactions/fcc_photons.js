@@ -1,0 +1,13 @@
+function photons(){
+const R=n=>Array.from({length:n},(_,i)=>i),z=(a=0,b=0)=>[a,b],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],con=a=>[a[0],-a[1]],sc=(a,s)=>a.map(x=>s*x),abs=a=>Math.hypot(...a),cis=t=>[Math.cos(t),Math.sin(t)],dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),neg=a=>a.map(x=>-x),sub=(a,b)=>a.map((x,i)=>x-b[i]),lex=(a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2],ck=(x,m)=>{if(!x)throw Error(m)};
+let D=[];for(let i of R(3))for(let j of R(i))for(let s of [-1,1])D.push(R(3).map(k=>k===i?1:k===j?s:0));
+let ds=D.concat(D.map(neg)),tr=new Map();for(let a of ds)for(let b of ds)if(ds.some(d=>d.join()===sub(b,a).join())){let A=[[0,0,0],a,b].sort(lex),T=A.map(x=>sub(x,A[0]));tr.set(T.map(x=>x.join()).join(";"),T)}
+let triangles=[...tr.values()];ck(triangles.length===8,"8 triangles");
+function jacobi(A){let n=A.length;for(let it=0;it<10000;it++){let p=0,q=1,m=0;for(let i of R(n))for(let j of R(i))if(Math.abs(A[i][j])>m){p=j;q=i;m=Math.abs(A[i][j])}if(m<1e-13)break;let theta=.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(theta),s=Math.sin(theta),a=A[p][p],b=A[q][q],x=A[p][q];A[p][p]=c*c*a+s*s*b-2*c*s*x;A[q][q]=s*s*a+c*c*b+2*c*s*x;A[p][q]=A[q][p]=0;for(let i of R(n))if(i!==p&&i!==q){let a=A[i][p],b=A[i][q];A[i][p]=A[p][i]=c*a-s*b;A[i][q]=A[q][i]=s*a+c*b}}return A.map((r,i)=>r[i]).sort((a,b)=>a-b)}
+function calc(k){let C=triangles.map(T=>{let a=R(6).map(()=>z());for(let i of R(3)){let x=T[i],y=T[(i+1)%3],d=sub(y,x),j=D.findIndex(e=>e.join()===d.join()),s=1;if(j<0){j=D.findIndex(e=>e.join()===neg(d).join());s=-1}a[j]=add(a[j],sc(cis(dot(k,s===1?x:y)),s))}return a}),g=D.map(d=>add(cis(dot(k,d)),z(-1))),ward=Math.max(...C.map(r=>abs(r.reduce((s,x,i)=>add(s,mul(x,g[i])),z()))));ck(ward<1e-12,"curl grad");
+let M=R(6).map(i=>R(6).map(j=>C.reduce((s,r)=>add(s,mul(con(r[i]),r[j])),z()))),real=R(12).map(i=>R(12).map(j=>i<6===j<6?M[i%6][j%6][0]:(i<6?-1:1)*M[i%6][j%6][1])),ev=jacobi(real);ck(R(6).every(i=>Math.abs(ev[2*i]-ev[2*i+1])<1e-10),"realification");return {eigenvalues:R(6).map(i=>(ev[2*i]+ev[2*i+1])/2),ward}}
+let zero=calc([0,0,0]),dirs=[[1,0,0],[1,1,0],[1,1,1]].map(a=>a.map(x=>x/Math.hypot(...a))),disp=[.4,.2,.1,.05,.025].map(p=>({p,directions:dirs.map(d=>{let a=calc(d.map(x=>p*x));return {speeds:a.eigenvalues.slice(1,3).map(x=>Math.sqrt(x)/p),eigenvalues:a.eigenvalues,ward:a.ward}})}));
+let checks=0;for(let a of R(5))for(let b of R(5))for(let c of R(5)){let k=[a,b,c].map(x=>2*Math.PI*x/5),e=calc(k).eigenvalues,rank=e.filter(x=>x>1e-9).length;ck(rank===(a||b||c?5:3),"curl rank");checks++}
+return {directions:D,triangleRepresentatives:triangles,zeroMomentum:zero,dispersion:disp,finiteMomentumChecks:checks}
+}
+console.log(JSON.stringify(photons(),null,2));
