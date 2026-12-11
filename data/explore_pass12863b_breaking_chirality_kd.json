@@ -1,0 +1,53 @@
+{
+ "breaking_W2_13": {
+  "no vev": {
+   "unbroken_cartan_dim": 9,
+   "unmatched_all": 567,
+   "unmatched_3x27": 81,
+   "unmatched_exotics": 486
+  },
+  "rank1 neutral (3,3b,1)": {
+   "unbroken_cartan_dim": 8,
+   "unmatched_all": 480,
+   "unmatched_3x27": 48,
+   "unmatched_exotics": 432
+  },
+  "rank3 neutral (3,3b,1)": {
+   "unbroken_cartan_dim": 7,
+   "unmatched_all": 324,
+   "unmatched_3x27": 0,
+   "unmatched_exotics": 324
+  },
+  "rank1 exotic (3,3b,1) q=(4,0,0)": {
+   "unbroken_cartan_dim": 8,
+   "unmatched_all": 564,
+   "unmatched_3x27": 81,
+   "unmatched_exotics": 483
+  },
+  "rank3 exotic (3,3b,1) q=(4,0,0)": {
+   "unbroken_cartan_dim": 6,
+   "unmatched_all": 0,
+   "unmatched_3x27": 0,
+   "unmatched_exotics": 0
+  }
+ },
+ "kd_single_photon": {
+  "30": {
+   "postselection_prob": 0.2222,
+   "Y_bias": 0.866,
+   "Im_Delta": 0.09623,
+   "detected_shots_5p8sigma": 45,
+   "prepared_photons": 202
+  },
+  "90": {
+   "postselection_prob": 0.5556,
+   "Y_bias": 0.6928,
+   "Im_Delta": 0.19245,
+   "detected_shots_5p8sigma": 71,
+   "prepared_photons": 127
+  }
+ },
+ "reconstruction_prepared_photons": 97027,
+ "reconstruction_minutes_at_1kHz": 1.62,
+ "bias_equals_2ImDelta_over_post": true
+}

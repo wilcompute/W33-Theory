@@ -1,0 +1,44 @@
+{
+ "one_27_split_under_z": "27 = 9_0 + 9_1 + 9_2, each charge sector = one z-orbit per block (3 entries per block)",
+ "delta27_fit_O1_vevs": {
+  "residual": 2.13e-23,
+  "eps": 0.9906,
+  "v_moduli": [
+   1,
+   0.9888,
+   0.9997
+  ],
+  "v_phases_deg": [
+   0,
+   359.815,
+   359.612
+  ]
+ },
+ "note_unconstrained": "with unbounded vevs eps -> 0 and Y = diag(v): the hierarchy is then put in by hand",
+ "fraction_of_0.01_perturbations_within_0.3dex": 0.0,
+ "transversal_gates": {
+  "X": {
+   "transversal": false
+  },
+  "Z": {
+   "transversal": false
+  },
+  "S=diag(1,1,w)": {
+   "transversal": false
+  },
+  "F": {
+   "transversal": true,
+   "logical": "[[(0.5774-0j), (0.5774-0j), (0.5774-0j)], [(0.5774-0j), (-0.2887-0.5j), (-0.2887+0.5j)], [(0.5774-0j), (-0.2887+0.5j), (-0.2887-0.5j)]]"
+  },
+  "M2:|x>->|2x>": {
+   "transversal": true,
+   "logical": "[[(1+0j), 0j, 0j], [0j, 0j, (1+0j)], [0j, (1+0j), 0j]]"
+  }
+ },
+ "W33_spreads": 36,
+ "spreads_invariant_under_AME_involution": 8,
+ "invariant_spreads_containing_all_4_fixed_lines": 2,
+ "spreads_containing_the_4_fixed_lines": 2,
+ "those_two_spreads_meet_in_exactly_the_fixed_lines": true,
+ "each_of_the_two_spreads_invariant": true
+}

@@ -899,3 +899,20 @@ def test_pass12862_alignment_involution_codes():
     assert 4 < a["budget"]["reconstruction_hours_at_100Hz"] < 5
     b = load("explore_pass12862b_exotics_obstruction.json")
     assert b["every_model_has_net_chiral_exotics"]
+
+def test_pass12863_texture_gates_spreads():
+    a = load("explore_pass12863a_texture_gates_spreads.json")
+    f = a["delta27_fit_O1_vevs"]
+    assert f["residual"] < 1e-10 and abs(f["eps"] - 1) < 0.05 and min(f["v_moduli"]) > 0.95
+    assert a["fraction_of_0.01_perturbations_within_0.3dex"] < 0.05
+    tg = a["transversal_gates"]
+    assert tg["F"]["transversal"] and tg["M2:|x>->|2x>"]["transversal"] and not tg["X"]["transversal"] and not tg["Z"]["transversal"]
+    assert a["W33_spreads"] == 36 and a["spreads_invariant_under_AME_involution"] == 8
+    assert a["spreads_containing_the_4_fixed_lines"] == 2 and a["those_two_spreads_meet_in_exactly_the_fixed_lines"]
+
+def test_pass12863_breaking_and_kd():
+    b = load("explore_pass12863b_breaking_chirality_kd.json")
+    br = b["breaking_W2_13"]
+    assert br["no vev"]["unmatched_3x27"] == 81 and br["rank3 neutral (3,3b,1)"]["unmatched_3x27"] == 0
+    assert br["rank3 neutral (3,3b,1)"]["unmatched_exotics"] == 324 and br["rank3 exotic (3,3b,1) q=(4,0,0)"]["unmatched_all"] == 0
+    assert b["bias_equals_2ImDelta_over_post"] and b["reconstruction_minutes_at_1kHz"] < 2
