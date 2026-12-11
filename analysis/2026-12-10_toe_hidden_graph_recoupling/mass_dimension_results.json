@@ -1,0 +1,539 @@
+{
+  "massMatch": {
+    "vectorlike": "M Q Qbar; scalar M†M and fermion singular values coincide in F=D=0",
+    "rankOne": {
+      "squaredMasses": {
+        "0": 17,
+        "1": 10
+      },
+      "moments": [
+        27,
+        10,
+        10,
+        10
+      ]
+    },
+    "rankOneAllBasisChecks": 27,
+    "rankTwo": {
+      "squaredMasses": {
+        "0": 9,
+        "1": 16,
+        "2": 2
+      },
+      "moments": [
+        27,
+        20,
+        24,
+        32
+      ]
+    },
+    "rankThree": {
+      "squaredMasses": {
+        "1": 26,
+        "4": 1
+      },
+      "moments": [
+        27,
+        30,
+        42,
+        90
+      ]
+    },
+    "threeFamilies": {
+      "rank1": {
+        "0": 51,
+        "1": 30
+      },
+      "rank2": {
+        "0": 27,
+        "1": 48,
+        "2": 6
+      },
+      "rank3": {
+        "1": 78,
+        "4": 3
+      }
+    },
+    "cubicTerms": [
+      {
+        "idx": [
+          0,
+          4,
+          8
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          0,
+          5,
+          7
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          1,
+          3,
+          8
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          1,
+          5,
+          6
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          2,
+          3,
+          7
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          2,
+          4,
+          6
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          9,
+          13,
+          17
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          9,
+          14,
+          16
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          10,
+          12,
+          17
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          10,
+          14,
+          15
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          11,
+          12,
+          16
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          11,
+          13,
+          15
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          18,
+          22,
+          26
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          18,
+          23,
+          25
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          19,
+          21,
+          26
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          19,
+          23,
+          24
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          20,
+          21,
+          25
+        ],
+        "s": 1
+      },
+      {
+        "idx": [
+          20,
+          22,
+          24
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          0,
+          9,
+          18
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          0,
+          10,
+          21
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          0,
+          11,
+          24
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          1,
+          12,
+          18
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          1,
+          13,
+          21
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          1,
+          14,
+          24
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          2,
+          15,
+          18
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          2,
+          16,
+          21
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          2,
+          17,
+          24
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          3,
+          9,
+          19
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          3,
+          10,
+          22
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          3,
+          11,
+          25
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          4,
+          12,
+          19
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          4,
+          13,
+          22
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          4,
+          14,
+          25
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          5,
+          15,
+          19
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          5,
+          16,
+          22
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          5,
+          17,
+          25
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          6,
+          9,
+          20
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          6,
+          10,
+          23
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          6,
+          11,
+          26
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          7,
+          12,
+          20
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          7,
+          13,
+          23
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          7,
+          14,
+          26
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          8,
+          15,
+          20
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          8,
+          16,
+          23
+        ],
+        "s": -1
+      },
+      {
+        "idx": [
+          8,
+          17,
+          26
+        ],
+        "s": -1
+      }
+    ],
+    "weightChecks": 270,
+    "anomaly": {
+      "a": "261/16",
+      "c": "105/8",
+      "chiralMultiplets": 81,
+      "vectorMultiplets": 78
+    }
+  },
+  "geometric": {
+    "ranks": [
+      0,
+      36,
+      36,
+      36,
+      20,
+      56,
+      56,
+      56
+    ],
+    "r20": 4,
+    "r36": [
+      {
+        "i": 1,
+        "intersectionRadicalWithRank20": 0,
+        "sumRank": 56
+      },
+      {
+        "i": 2,
+        "intersectionRadicalWithRank20": 0,
+        "sumRank": 56
+      },
+      {
+        "i": 3,
+        "intersectionRadicalWithRank20": 0,
+        "sumRank": 56
+      }
+    ],
+    "allThreeRank36PairRadicalIntersections": [
+      {
+        "i": 2,
+        "k": 1,
+        "dimension": 20
+      },
+      {
+        "i": 3,
+        "k": 1,
+        "dimension": 20
+      },
+      {
+        "i": 3,
+        "k": 2,
+        "dimension": 20
+      }
+    ]
+  },
+  "dim": [
+    {
+      "d": 2,
+      "weylComponents": 1,
+      "signedA0": 3,
+      "positiveNormalizedLogDet": 91.84204925228718,
+      "oneLoopPerSite": 137.76307387843076
+    },
+    {
+      "d": 4,
+      "weylComponents": 2,
+      "signedA0": 0,
+      "positiveNormalizedLogDet": 92.34296420499167,
+      "oneLoopPerSite": 0
+    },
+    {
+      "d": 6,
+      "weylComponents": 4,
+      "signedA0": -162,
+      "positiveNormalizedLogDet": 92.50972884542934,
+      "oneLoopPerSite": -7493.288036479777
+    },
+    {
+      "d": 8,
+      "weylComponents": 8,
+      "signedA0": -642,
+      "positiveNormalizedLogDet": 92.59305898591035,
+      "oneLoopPerSite": -29722.37193447722
+    },
+    {
+      "d": 10,
+      "weylComponents": 16,
+      "signedA0": -1758,
+      "positiveNormalizedLogDet": 92.64303867947615,
+      "oneLoopPerSite": -81433.23099925954
+    },
+    {
+      "d": 12,
+      "weylComponents": 32,
+      "signedA0": -4146,
+      "positiveNormalizedLogDet": 92.67635042274978,
+      "oneLoopPerSite": -192118.07442636028
+    },
+    {
+      "d": 14,
+      "weylComponents": 64,
+      "signedA0": -9078,
+      "positiveNormalizedLogDet": 92.70014045883698,
+      "oneLoopPerSite": -420765.9375426611
+    }
+  ],
+  "soft": [
+    {
+      "scalarMassSquaredShift": 0.01,
+      "oneLoopVacuumShift": 3.017527723652821
+    },
+    {
+      "scalarMassSquaredShift": 0.1,
+      "oneLoopVacuumShift": 30.26479299516888
+    },
+    {
+      "scalarMassSquaredShift": 1,
+      "oneLoopVacuumShift": 311.64467870597133
+    }
+  ]
+}
