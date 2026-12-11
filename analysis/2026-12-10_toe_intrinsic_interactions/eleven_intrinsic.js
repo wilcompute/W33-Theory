@@ -9,7 +9,7 @@ let layer=[];for(let k of R(3)){let hh={};if(k===0)for(let x of C){let a=r(x);hh
 let M=minSet, idx=new Map(M.map((x,i)=>[x,i])),colors=M.map(x=>M.map(y=>r(x^y))),degrees=M.map((x,i)=>[4,6,8].map(k=>colors[i].filter(v=>v===k).length)),dh={};for(let d of degrees)dh[d]=(dh[d]||0)+1;
 let lines=[];for(let i of R(M.length))for(let j of R(i)){let k=idx.get(M[i]^M[j]);if(k!==undefined&&k<j)lines.push([k,j,i])}
 let perVertex=M.map((x,i)=>lines.filter(a=>a.includes(i)).length),lh={};for(let a of perVertex)lh[a]=(lh[a]||0)+1;
-let G=colors.map(a=>a.map((v,j)=>v===4?j:-1).filter(x=>x>=0)),common={};for(let i of R(M.length))for(let j of R(i)){let k=colors[i][j]+":"+G[i].filter(x=>G[j].includes(x)).length;common[k]=(common[k]||0)+1}
+let G=colors.map(a=>a.map((v,j)=>v===8?j:-1).filter(x=>x>=0)),common={};for(let i of R(M.length))for(let j of R(i)){let k=colors[i][j]+":"+G[i].filter(x=>G[j].includes(x)).length;common[k]=(common[k]||0)+1}
 let closure=R(2**n).map(i=>M.filter(x=>r(x^BigInt(i))===4).length),rankDegree={};for(let i of R(2**n)){let k=r(BigInt(i))+":"+closure[i];rankDegree[k]=(rankDegree[k]||0)+1}
 return {rankStratumSize:M.length,coloredDegrees:dh,lines:lines.length,lineDegrees:lh,commonNeighbors:common,rankDegree,vertexStratumDegrees:C.map(x=>degrees[idx.get(x)]),label:o.label,n,sampleCount:samples.size,exhaustive:n<=10,hist,minimum,minimumCount:minSet.length,vertexRanks,vertexSetExact,layer,minimumVectors:n<=10?minSet.map(x=>x.toString(16)):undefined}
 })
