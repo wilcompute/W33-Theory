@@ -439,3 +439,57 @@ def test_pass12847_N71_top_yukawa():
     j = load("explore_pass12847e_N71_top_yukawa.json")
     assert j["per_kY"]["2"] == ["F_1 F_4 F_11"] and j["sectors"]["F_1"] == j["sectors"]["F_4"] == j["sectors"]["F_11"] == "U"
     assert len(j["kY2_down_trilinears"]) == 4 and j["fresh_scan"]["exact_three_family"] == 1
+
+def test_pass12848_witting_point_group_is_Td_with_antiunitary_inversion():
+    w = load("explore_pass12848c_witting_point_group.json")
+    assert w["unitary_point_group_order"] == 24 and w["unitary_equals_coordinate_S4"] and w["monomial_unitaries"]
+    assert w["conjugation_is_inversion"] and not w["inversion_in_unitary"]
+    assert w["det_counts"] == {"-1": 12, "1": 12} and w["element_orders"] == {"1": 1, "2": 9, "3": 8, "4": 6}
+
+def test_pass12848_radical_tower_triality():
+    t = load("explore_pass12848d_tower.json")
+    q = {tuple(e["T"]): e for e in t["quotients"]}
+    assert q[(2, 3, 3)]["order_on_singular_points"] == "51840" and q[(3, 3, 4)]["order_on_singular_points"] == str(t["Omega_7_3"])
+    for c in [(3, 3, 5), (3, 3, 6)]:
+        assert q[c]["quotient_dim"] == 8 and q[c]["type"] == "+" and q[c]["order_on_singular_points"] == str(t["Omega_plus_8_3"])
+    assert q[(2, 3, 6)]["order_on_singular_points"] == "348364800" and q[(2, 4, 4)]["orbits_on_singular"] == 2
+    assert q[(2, 3, 9)]["singular_points"] == 29524 and q[(2, 3, 9)]["orbits_on_singular"] == 1
+    rad = {tuple(e["T"]): e["radical_dim_mod3"] for e in t["T_det_divisible_by_3"]}
+    assert rad[(3, 3, 6)] == 2
+    # no T_pqr of rank <= 12 has a 9-dimensional nondegenerate quotient mod 3 (Q(8,3) is skipped)
+    assert all(e["rank"] - e["radical_dim_mod3"] != 9 for e in t["T_det_divisible_by_3"])
+
+def test_pass12848_double_six_is_hemi_icosahedron():
+    a = load("explore_pass12848e_A5_27lines.json")
+    assert a["spread_stabiliser_order"] == 1440 and a["W33_lines_iso_points"] == 40 and a["spread_size"] == 10
+    cl = {tuple(c["W33_line_orbits"]): c for c in a["A5_classes"]}
+    assert cl[(10, 30)]["lines27_orbits"] == [1, 1, 5, 5, 5, 10]
+    h = cl[(5, 5, 10, 20)]
+    assert h["lines27_orbits"] == [6, 6, 15] and h["c_lines_are_edges_of_K6_on_a_sixer"] and h["A5_on_sixer_2transitive"]
+    assert h["A5_triangle_orbits_on_K6"] == [10, 10] and h["meeting_degree_check"] == [10]
+    assert not a["PSL211_in_WE6"] and not a["PSL219_in_WE6"]
+
+def test_pass12848_N71_order5_textures():
+    t = load("explore_pass12848f_N71_textures.json")
+    assert t["batch_size"] == 1089 and t["tested"] == 1059 and t["allowed_count"] == 61 and t["untested_all_down_F162_F109"]
+    assert t["up_rank_through_order5"] == 1 and list(t["textures"]["up"]) == ["F_1 F_4"]
+    md = t["min_order"]["down"]
+    assert md["F_1 F_154"] == md["F_1 F_166"] == 4 and md["F_150 F_154"] == md["F_162 F_166"] == 3
+    assert {e["singlets"][0] for e in t["top_doublet_down_couplings"]["F_1 F_154"]} == {"F_161"}
+    assert t["FI_flat_direction_neg"] is not None and all(t["FI_flat_with_each_needed_singlet"].values())
+    assert t["Vtb_vs_e_over_y"]["0.1"] < 0.2 and t["Vtb_vs_e_over_y"]["5"] > 0.98
+
+def test_pass12848_scan8000_three_family_and_top():
+    k = load("explore_pass12848g_kY_scan8000.json")
+    assert k["models_scanned"] == 8000 and k["models_with_3_families"] == 10
+    from fractions import Fraction as F
+    mins = sorted(min((F(x) for x in m["kY"])) for m in k["models"])
+    assert mins[0] == F(5, 3) and F(4, 3) not in mins and mins[1] == F(17, 9)
+    y = load("explore_pass12848h_scan27_yukawa.json")
+    models = {L: v for L, v in y.items() if not L.startswith("_")}
+    assert all(v["decided"] == v["candidates"] for v in models.values()) and sum(v["candidates"] for v in models.values()) == 414
+    assert sum(v["top_at_kYmin"] for v in models.values()) == 8
+    assert models["P4016"]["kY_min"] == "5/3" and models["P4016"]["top_at_any_kY"] == []
+    assert models["P5987"]["kY_min"] == "17/9" and models["P5987"]["top_at_kYmin"]
+    s = y["_summary_at_kYmin"]
+    assert sum(any(r["top_doublets_also_down"] for r in v["solutions"]) for v in s.values()) == 5

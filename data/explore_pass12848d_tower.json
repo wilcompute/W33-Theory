@@ -1,0 +1,256 @@
+{
+ "T_det_divisible_by_3": [
+  {
+   "T": [
+    2,
+    3,
+    3
+   ],
+   "rank": 6,
+   "det": 3,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    3,
+    3
+   ],
+   "rank": 7,
+   "det": 0,
+   "radical_dim_mod3": 2
+  },
+  {
+   "T": [
+    2,
+    4,
+    4
+   ],
+   "rank": 8,
+   "det": 0,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    3,
+    4
+   ],
+   "rank": 8,
+   "det": -3,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    2,
+    3,
+    6
+   ],
+   "rank": 9,
+   "det": 0,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    3,
+    5
+   ],
+   "rank": 9,
+   "det": -6,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    3,
+    6
+   ],
+   "rank": 10,
+   "det": -9,
+   "radical_dim_mod3": 2
+  },
+  {
+   "T": [
+    2,
+    4,
+    7
+   ],
+   "rank": 11,
+   "det": -6,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    3,
+    7
+   ],
+   "rank": 11,
+   "det": -12,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    4,
+    6
+   ],
+   "rank": 11,
+   "det": -18,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    4,
+    4,
+    5
+   ],
+   "rank": 11,
+   "det": -24,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    2,
+    3,
+    9
+   ],
+   "rank": 12,
+   "det": -3,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    2,
+    6,
+    6
+   ],
+   "rank": 12,
+   "det": -12,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    3,
+    8
+   ],
+   "rank": 12,
+   "det": -15,
+   "radical_dim_mod3": 1
+  },
+  {
+   "T": [
+    3,
+    5,
+    6
+   ],
+   "rank": 12,
+   "det": -27,
+   "radical_dim_mod3": 1
+  }
+ ],
+ "quotients": [
+  {
+   "T": [
+    2,
+    3,
+    3
+   ],
+   "rank": 6,
+   "quotient_dim": 5,
+   "singular_points": 40,
+   "orbits_on_singular": 1,
+   "expected_Q2k3": 40,
+   "order_on_singular_points": "51840"
+  },
+  {
+   "T": [
+    3,
+    3,
+    4
+   ],
+   "rank": 8,
+   "quotient_dim": 7,
+   "singular_points": 364,
+   "orbits_on_singular": 1,
+   "expected_Q2k3": 364,
+   "order_on_singular_points": "4585351680"
+  },
+  {
+   "T": [
+    3,
+    3,
+    5
+   ],
+   "rank": 9,
+   "quotient_dim": 8,
+   "singular_points": 1120,
+   "orbits_on_singular": 1,
+   "O_plus_count": 1120,
+   "O_minus_count": 1066,
+   "type": "+",
+   "order_on_singular_points": "9904359628800"
+  },
+  {
+   "T": [
+    3,
+    3,
+    6
+   ],
+   "rank": 10,
+   "quotient_dim": 8,
+   "singular_points": 1120,
+   "orbits_on_singular": 1,
+   "O_plus_count": 1120,
+   "O_minus_count": 1066,
+   "type": "+",
+   "order_on_singular_points": "9904359628800"
+  },
+  {
+   "T": [
+    2,
+    4,
+    4
+   ],
+   "rank": 8,
+   "quotient_dim": 7,
+   "singular_points": 364,
+   "orbits_on_singular": 2,
+   "expected_Q2k3": 364,
+   "order_on_singular_points": "1451520"
+  },
+  {
+   "T": [
+    2,
+    3,
+    6
+   ],
+   "rank": 9,
+   "quotient_dim": 8,
+   "singular_points": 1120,
+   "orbits_on_singular": 1,
+   "O_plus_count": 1120,
+   "O_minus_count": 1066,
+   "type": "+",
+   "order_on_singular_points": "348364800"
+  },
+  {
+   "T": [
+    2,
+    3,
+    9
+   ],
+   "rank": 12,
+   "quotient_dim": 11,
+   "singular_points": 29524,
+   "orbits_on_singular": 1,
+   "expected_Q2k3": 29524
+  }
+ ],
+ "Omega_7_3": 4585351680,
+ "Omega_5_3": 25920,
+ "Omega_plus_8_3": 9904359628800,
+ "Omega_minus_8_3": 10151968619520
+}

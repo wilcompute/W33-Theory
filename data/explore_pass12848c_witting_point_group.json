@@ -1,0 +1,35 @@
+{
+ "unitary_point_group_order": 24,
+ "conjugation_matrix": [
+  [
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   2
+  ]
+ ],
+ "conjugation_is_inversion": true,
+ "inversion_in_unitary": false,
+ "unitary_equals_coordinate_S4": true,
+ "det_counts": {
+  "-1": 12,
+  "1": 12
+ },
+ "element_orders": {
+  "1": 1,
+  "2": 9,
+  "3": 8,
+  "4": 6
+ },
+ "monomial_unitaries": true,
+ "interpretation": "unitary point group = W(A3) = S4 = T_d acting by permuting the four computational-basis phases; complex conjugation acts as -1 on the FCC torus D3/3D3, i.e. B3 = T_d x <-1> with antiunitary coset -T_d; the antiunitary symmetry is the inversion whose quotient of the torus is the tomotope (parallel)"
+}

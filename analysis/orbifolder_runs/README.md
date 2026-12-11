@@ -11,3 +11,12 @@ These steps reproduce the Z6-II k_Y scan without sudo, in WSL Ubuntu.
 5. Run `python analysis/explore_pass12818_orbifolder_kY.py <dumps>`. The output is `data/explore_pass12818_orbifolder_kY.json`.
 
 As a validation, `modelBHLR.txt` (Buchmüller–Hamaguchi–Lebedev–Ratz) should give a minimum of k_Y = 5/3.
+
+## Coupling scans (pass 12848)
+
+Each `create coupling(...)` forks a child process. Sending thousands at once exhausted the 7 GB VM. Two more traps:
+- The parent reports a finished child (`PID n done: ... k couplings created`) only when it reads more input. Feed blank lines while waiting.
+- After stdin closes, the parent spins on its prompt. Kill it once every child has reported.
+
+`N71_higher_order_scan.sh` and `scan27/scan27_yukawa.sh` do all of this. They send 30 to 70 couplings per session, run at most 3 sessions in parallel, and keep model files out of `/tmp`, which WSL can clear.
+`run27_fresh_scan.sh` generated the 8000-model scan; its outputs are in `scan27/`.
