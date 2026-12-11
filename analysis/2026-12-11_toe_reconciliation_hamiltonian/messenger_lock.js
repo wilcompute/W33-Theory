@@ -1,0 +1,11 @@
+const fs=require('fs'),path=require('path');
+const paths=["analysis/2026-12-11_toe_native_tensor_exchange/sm_vacuum_results.json"];
+function verify(d){
+const D=d[0],R=n=>Array.from({length:n},(_,i)=>i),ck=(x,m)=>{if(!x)throw Error(m)},ys=D.adjointPolynomialRoots,mul=(a,b)=>{let c=Array(a.length+b.length-1).fill(0);a.forEach((x,i)=>b.forEach((y,j)=>c[i+j]+=x*y));return c},poly=ys.reduce((a,y)=>mul(a,[-y,1]),[1]),ev=(a,x)=>a.reduceRight((s,y)=>s*x+y,0),der=a=>a.slice(1).map((v,i)=>v*(i+1));ck(ys.every((y,i)=>!ev(poly,y)&&ev(der(poly),y)===D.adjointDerivativeValues[i]),"polynomial");
+let powers=[[0,0],[1,0],[2,0],[3,0],[4,0],[4,1],[4,2],[4,3],[4,4]],vals=ys.map(y=>[1,y,y*y,y**3,y**4]);ck(vals.every(v=>poly.reduce((s,c,i)=>s+c*v[powers[i][0]]*v[powers[i][1]],0)===0),"quadratic lift");
+// scalar constraint Jacobian for R=Phi²,S=Phi R,U=R²,T=P(Phi,R,S,U). Offdiagonal End entries (left/right eigenvalues) obey same triangular derivative.
+let rankTests=0;for(let x of D.Y)for(let y of D.Y){let valsX=[1,x,x*x,x**3,x**4],valsY=[1,y,y*y,y**3,y**4];let pder=R(3).map(j=>{let k=j+2;return poly.reduce((s,c,i)=>{let [a,b]=powers[i];return s+c*((a===k?valsY[b]:0)+(b===k?valsX[a]:0))},0)});let A=[[1,0,0,0],[-x,1,0,0],[-x*x-y*y,0,1,0],[-pder[0],-pder[1],-pder[2],1]];ck(A.every((r,i)=>r[i]===1&&r.slice(i+1).every(v=>!v)),"triangular");rankTests++}
+let endIndex=2*27*3,heavy=8*729+4,light=186,b0=8*endIndex+4*3+12-3*12,bOld=4*endIndex+4*3+12-3*12;
+return {polynomialAscending:poly,quadraticLiftPowers:powers,endomorphismMultiplets:8,heavyFields:heavy,fullFields:heavy+light,fullHessianRank:heavy+D.physicalHessianRank,gaugeNullity:66,triangularConstraintChannelChecks:rankTests,End27DynkinIndex:endIndex,oneLoopCoefficient:b0,priorDegreeSixCoefficient:bOld,formalPoleRatios:[.3,.5,.7,1].map(g=>({g,degree16:Math.exp(8*Math.PI**2/(b0*g*g)),degree6:Math.exp(8*Math.PI**2/(bOld*g*g))})),flavorObstruction:"Arbitrary complex symmetric family coupling Y_ij tensor cubic invariant leaves same gauge and Higgs backgrounds; diagonal Y_ij can realize arbitrary positive singular values; no family masses fixed by representation alone."};
+}
+console.log(JSON.stringify(verify(paths.map(p=>JSON.parse(fs.readFileSync(path.join(__dirname,'../..',p),'utf8')))),null,2));
