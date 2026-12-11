@@ -1,0 +1,28 @@
+{
+ "sets": 81,
+ "distinct_profiles": [
+  {
+   "W_proportional_to_identity": true,
+   "alpha": 7.0,
+   "eta_best_state": null,
+   "eta_state_independent": null,
+   "lambda_max": 8.0,
+   "lambda_min": 8.0,
+   "noise_proof_violation": true,
+   "rays": 32
+  }
+ ],
+ "weighted_best_state_independent_margin_per_unit_weight": 0.03125,
+ "weighted_best": {
+  "lambda_min": 8.0,
+  "alpha_w": 7.0,
+  "total_weight": 32.0,
+  "eta_c": null
+ },
+ "protocol": "8 disjoint Witting bases of a coordinate plane minus a point give sum_r <P_r> = 8 identically; contextuality is certified only together with the exclusivity of cross-basis orthogonal pairs, which requires measuring 30 further bases (sequential compatible measurements); the full test uses 38 bases",
+ "cross_basis_orthogonal_pairs_extra_bases": [
+  30
+ ],
+ "extra_bases_meet_L": 12,
+ "extra_bases_in_torus": 18
+}

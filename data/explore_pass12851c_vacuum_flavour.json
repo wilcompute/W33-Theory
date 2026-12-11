@@ -1,0 +1,70 @@
+{
+ "orbit_sizes": [
+  10,
+  5
+ ],
+ "heavy_overlap_sq_10orbit_pairs": [
+  0.111111,
+  0.555556
+ ],
+ "stabiliser_order": 6,
+ "stabiliser_traces_on_3": [
+  -1.0,
+  -1.0,
+  -1.0,
+  0.0,
+  -0.0,
+  3.0
+ ],
+ "stabiliser_fixes_h_or_flips": [
+  1
+ ],
+ "heavy_vector_is_S3_eigen": true,
+ "axis_counts": {
+  "5": 6,
+  "2": 15,
+  "3": 10
+ },
+ "heavy_vector_is_axis_of_order": [
+  3
+ ],
+ "data_reference": {
+  "PMNS": {
+   "|Ue3|^2": 0.022,
+   "|Ue1|^2": 0.678,
+   "|Ue2|^2": 0.3,
+   "|Umu3|^2": 0.5486580000000001,
+   "|Utau3|^2": 0.429342
+  },
+  "CKM": {
+   "|Vtb|^2": 0.9983,
+   "|Vus|^2": 0.0504,
+   "|Vcb|^2": 0.00168
+  }
+ },
+ "prediction": "one fixed |U|^2 entry from {0, 1/5, 1, ...} set above; the doublet block is undetermined by symmetry",
+ "lepton_misaligned_prediction": {
+  "Utau3_sq": 0.5555555555555556,
+  "sin2_th23": 0.432,
+  "NuFIT6_with_SK": {
+   "best": 0.47,
+   "minus": 0.013,
+   "plus": 0.017,
+   "range3s": [
+    0.435,
+    0.585
+   ]
+  },
+  "NuFIT6_without_SK": {
+   "best": 0.561,
+   "range3s": [
+    0.43,
+    0.596
+   ]
+  },
+  "naive_pull_with_SK": 2.92,
+  "note": "quoted via search results citing arXiv:2410.05380; 1/9 alternative gives sin2_th23 = 0.886 (excluded)"
+ },
+ "quark_aligned_prediction": "same 10-orbit Higgs for up and down: |V_tb| = 1 at leading order",
+ "mass_ratio_heavy_to_doublet": 4.0
+}

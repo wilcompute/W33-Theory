@@ -580,3 +580,33 @@ def test_pass12850_minimal_KS_sets_are_coordinate_planes_minus_a_point():
     assert p["uncolourable_8sets_containing_origin"] == 24 and p["planes_carrying_KS"] == 9 and p["KS_points_per_good_plane"] == [9]
     o = load("explore_pass12850i_KS_normals_orbit.json")
     assert o["KS_normals_form_one_orbit"] and o["KS_normal_orbit_size"] == 3 and o["normal_orbit_sizes"] == [3, 4, 6]
+
+def test_pass12851_clebsch_lines_are_a_double_six():
+    c = load("explore_pass12851_clebsch_lines.json")
+    assert c["lines_found"] == 27 and c["meet_degrees"] == [10] and c["A5_orbit_sizes_on_lines"] == [6, 6, 15]
+    assert c["sixes_pairwise_skew"] and c["cross_meetings_per_line"] == [5] and c["c_lines_meet_2a_2b"]
+    assert c["left_constant_lines_are_one_six"] and c["right_constant_lines_are_other_six"]
+    assert c["six_massless_left_vectors_abs_cosines"] == [round(1 / 5 ** 0.5, 6)]
+
+def test_pass12851_no_charge_centre_locking():
+    k = load("explore_pass12851b_charge_centre_locking.json")
+    assert k["candidates"] == 345772 and k["locked"] == 0 and max(int(r) for r in k["unbroken_hidden_rank_histogram"]) == 6
+
+def test_pass12851_vacuum_flavour():
+    v = load("explore_pass12851c_vacuum_flavour.json")
+    assert v["orbit_sizes"] == [10, 5] and v["heavy_overlap_sq_10orbit_pairs"] == [0.111111, 0.555556]
+    assert v["heavy_vector_is_axis_of_order"] == [3] and v["stabiliser_order"] == 6
+    assert abs(v["lepton_misaligned_prediction"]["sin2_th23"] - 0.432) < 1e-3
+
+def test_pass12851_KS_experiment_cost():
+    k = load("explore_pass12851d_KS_visibility.json")
+    p = k["distinct_profiles"]
+    assert len(p) == 1 and p[0]["rays"] == 32 and p[0]["alpha"] == 7.0 and p[0]["W_proportional_to_identity"]
+    assert k["cross_basis_orthogonal_pairs_extra_bases"] == [30] and k["extra_bases_meet_L"] == 12
+
+def test_pass12851_hodge_spectrum_no_global_triplet():
+    h = load("explore_pass12851e_hodge_spectrum.json")
+    lv = h["levels"]
+    assert lv[0]["multiplicity"] == 10 and abs(lv[0]["eigenvalue"]) < 1e-9 and not h["any_multiplicity_3"]
+    assert [l["multiplicity"] for l in lv] == [10, 11, 12, 11, 11, 12, 10, 12, 12, 10, 11, 12, 10, 12]
+    assert lv[1]["A5"] == {"1": 0.0, "3": 1.0, "3'": 1.0, "4": -0.0, "5": 1.0} or (lv[1]["A5"]["3"] == 1.0 and lv[1]["A5"]["5"] == 1.0)
