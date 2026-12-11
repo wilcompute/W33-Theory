@@ -1,0 +1,108 @@
+{
+  "SU5Roots": 20,
+  "SU5CartanRank": 4,
+  "SMRoots": 8,
+  "SMCartanRank": 4,
+  "traceY2": 180,
+  "brokenSU5Generators": 12,
+  "physicalHessianNullityLower": 11,
+  "CartanModuliDimensionLower": 3,
+  "sameNormNonconjugateWitness": {
+    "numerator": [
+      108,
+      372,
+      372,
+      -372,
+      -108,
+      -108,
+      -264,
+      0,
+      0,
+      336,
+      96,
+      96,
+      72,
+      -168,
+      -168,
+      72,
+      -168,
+      -168,
+      -444,
+      36,
+      -72,
+      -204,
+      276,
+      168,
+      -204,
+      276,
+      168
+    ],
+    "denominator": 84,
+    "norm": 180,
+    "trace5Numerator": "-4898566471680",
+    "originalTrace5Scaled": "-18066755911680",
+    "unbrokenWithinSU5": 6
+  },
+  "asymptoticallyFreeOptions": [
+    {
+      "adjoint": 0,
+      "fundamentalPairs": 0,
+      "threeMatter27": true,
+      "b": -27
+    },
+    {
+      "adjoint": 0,
+      "fundamentalPairs": 1,
+      "threeMatter27": true,
+      "b": -21
+    },
+    {
+      "adjoint": 0,
+      "fundamentalPairs": 2,
+      "threeMatter27": true,
+      "b": -15
+    },
+    {
+      "adjoint": 0,
+      "fundamentalPairs": 3,
+      "threeMatter27": true,
+      "b": -9
+    },
+    {
+      "adjoint": 0,
+      "fundamentalPairs": 4,
+      "threeMatter27": true,
+      "b": -3
+    },
+    {
+      "adjoint": 1,
+      "fundamentalPairs": 0,
+      "threeMatter27": true,
+      "b": -15
+    },
+    {
+      "adjoint": 1,
+      "fundamentalPairs": 1,
+      "threeMatter27": true,
+      "b": -9
+    },
+    {
+      "adjoint": 1,
+      "fundamentalPairs": 2,
+      "threeMatter27": true,
+      "b": -3
+    },
+    {
+      "adjoint": 2,
+      "fundamentalPairs": 0,
+      "threeMatter27": true,
+      "b": -3
+    }
+  ],
+  "benchmarkCoefficients": {
+    "twoPairsOneAdjointThreeMatter": -3,
+    "minimal351primePairPlus27PairThreeMatter": 147,
+    "withAdjoint": 159
+  },
+  "proof": "All renormalizable terms on a single adjoint are quadratic (possibly singlet coefficient) and b Phi a. All neutral frame vectors annihilated by SU5, so F_Phi projected onto SU5 gives m_eff Y=0; at nonzero Y m_eff=0. All SU5 adjoint variations decouple from fundamentals; singlet mixing is only along Tr(Y deltaPhi). SM centralizer inside SU5 dimension12, leaving 11 physical Hessian null directions orthogonal to Y. Along fixed-norm SU5 Cartan, entire F and D equations unchanged for paired real frame and Hermitian adjoint. At least three complex Cartan moduli after finite Weyl quotient on complexified D-flat moduli. This no-go applies to fixed neutral frame, one adjoint and arbitrary singlets with renormalizable superpotential, not general E6 dynamics."
+}
