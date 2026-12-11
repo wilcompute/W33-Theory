@@ -8,7 +8,7 @@ import numpy as np,itertools as it
 import cvxpy as cp
 from scipy.sparse import coo_matrix
 from math import lcm
-from toe_20261211_d4_reference_phase_lift import U,D,Ra,P1,P2,h,power,basis,lk
+from toe_20261211_d4_reference_phase_lift import U,D,Ra,P1,P2,h,power,basis,lk,mult,e
 # Exact Gaussian integer array operations, split real/imag; complex arrays
 # only store small integers. Every matrix product here has bound <2^53.
 def gi(x):
@@ -25,6 +25,13 @@ def zero(a):return not any(np.any(x) for x in a)
 def sub(a,b):return tuple(x-y for x,y in zip(a,b))
 def val(a):return a[0]+np.sqrt(3)*a[1]
 P=gi(P1);Z=gi(P2)
+# Recover and check the exact subgroup representation in Gaussian halves.
+D2={k:gi(2*D[tuple(Ra[k])]) for k in h}
+assert np.array_equal(D2[e],2*np.eye(2))
+for k,l in it.product(h,repeat=2):
+ assert np.array_equal(D2[k]@D2[l],2*D2[mult[k,l]])
+ assert np.array_equal(np.argmax(U[k],axis=0)[np.argmax(U[l],axis=0)],np.argmax(U[mult[k,l]],axis=0))
+assert np.array_equal(P@P,np.eye(64)) and np.array_equal(Z@Z,np.eye(64)) and np.array_equal(P@Z,-Z@P)
 def projection(i):
  z=np.eye(64,dtype=int)[:,i]+Z[:,i];v=np.stack([z,P@z],axis=1)
  out=[np.zeros_like(v),np.zeros_like(v)]
@@ -35,6 +42,10 @@ def projection(i):
   out[0]+=a*y;out[1]+=b*y
  return tuple(gi(x) for x in out)
 F=[projection(i) for i in [0,1,2,3,4,6,7,18,22,23]]
+# Conservative intermediate integer magnitude bounds: even complex128
+# stores these Gaussian integer additions/products exactly.
+fmax=max(int(np.max(abs(a)))+1 for f in F for a in f)
+assert 64*64*fmax*fmax<2**45
 # Exact pairwise disjoint supports and projected-seed spanning.
 supp=[set(np.flatnonzero(np.any((a!=0)|(b!=0),axis=1))) for a,b in F]
 assert all(not a&b for a,b in it.combinations(supp,2))
@@ -67,6 +78,8 @@ for x,z in it.product(range(64),repeat=2):
    m=dot(adj(F[i]),EF[j]);a[:,i,j]=[np.trace(v@L) for v in m]
   a=tuple(gi(v) for v in a);assert zero(sub(a,adj(a)));A.append(a)
 assert len(A)==459
+amax=max(int(np.max(abs(x)))+1 for a in A for x in a)
+assert 459*64*amax*amax<2**52
 # Objective for normalized coefficient c: sum (c^dag A c)^2,
 # with c^dag G c=1 (all actual matrices divided by512).
 def kron(a,b):return (np.kron(a[0],b[0])+3*np.kron(a[1],b[1]),np.kron(a[0],b[1])+np.kron(a[1],b[0]))
@@ -104,6 +117,7 @@ def objint(a):return np.array(a,dtype=object)
 # Realification of exact slack T - PT(P) - 1*G2.
 # common denominator; P rational and T, G2 in Q(sqrt3,i).
 dd=lcm(den,scale**2)
+assert 4*max(np.max(abs(pr)),np.max(abs(pi)))<2**62
 pR=J.T@pt(pr)@J;pI=J.T@pt(pi)@J
 def realblock(r,i):return np.block([[r,-i],[i,r]])
 intpart=T[0]-GN[0];radpart=T[1]-GN[1]
