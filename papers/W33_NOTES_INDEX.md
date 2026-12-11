@@ -39,3 +39,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | 27 partners of p project onto p^perp as the qutrit Hesse SIC (9 rays x 3); fibres are tritangent planes; the SIC partition is a W(3,3) point (sign-even) | analysis/explore_pass12877a_magic_sic_lovasz.py, explore_pass12877b_sic_partition_class.py |
 | state-independent contextuality at the Lovasz bound: alpha = 7, theta = 10 = sum_v |<v|psi>|^2 for every psi | analysis/explore_pass12877a_magic_sic_lovasz.py |
 | shadow tomography: Witting bases give fidelity-estimator variance exactly 1 for all pure targets (MUBs up to 1.78) | analysis/explore_pass12877c_shadows_ckm_colouring.py |
+| p^perp = 4 qutrit MUBs (lines through p) + Hesse SIC (Hesse configuration); SIC states = strange states (mana log 5/3) | analysis/explore_pass12878a_qutrit_frame_magic.py |
+| Witting = tight 3-design and Levenstein-optimal packing (mu^2 = 1/3); 360 projected SIC rays = 3-design | analysis/explore_pass12878a_..., explore_pass12878b_... |
+| democratic Hankel point: exact up/down alignment (CKM = 1); delta_d ~ 0.01 gives V_us ~ 0.2, V_cb ~ 0 | analysis/explore_pass12878b_hankel_ckm_tight_search.py |
+| quantum walk search on W(3,3): 0.957 at t = 10.4 ~ pi sqrt(N)/2 | analysis/explore_pass12878b_hankel_ckm_tight_search.py |

@@ -1083,3 +1083,19 @@ def test_pass12877_magic_sic_lovasz_partition():
     s = c["shadow_fidelity_variance"]
     assert s["witting_40_bases"]["max_var_fidelity1"] == 1.0 and s["mub_5_bases"]["max_var_fidelity1"] > 1.5
     assert c["ckm_sequential_rank"]["pct_obs_ratio"] < 0.05 and not c["colouring_found"]
+
+def test_pass12878_qutrit_frame_magic():
+    a = load("explore_pass12878a_qutrit_frame_magic.json")
+    assert a["states_orthogonal_to_p"] == 12 and a["four_bases_mutually_unbiased_in_p_perp"] and a["hesse_configuration"]
+    assert a["MUBs_map_to_qutrit_stabiliser_bases"] and a["SIC_states_maximally_magic"] and a["SIC_wigner_negative_entries_example"] == 1
+    assert a["unitary_symmetries"] == 25920 and a["stabiliser_of_p_order"] == 648 and a["stabiliser_transitive_on_27"]
+    assert a["projected_SIC_rays_total"] == 360 and a["projected_SIC_t_design"]["3"] and a["total_photons"] == 840
+    assert a["hoffman_bound"] == 4.0
+
+def test_pass12878_hankel_tight_search():
+    b = load("explore_pass12878b_hankel_ckm_tight_search.json")
+    assert b["hankel_singular_values_equal_masses"]
+    g0 = next(g for g in b["hankel_ckm_grid"] if g["delta_u"] == 0 and g["delta_d"] == 0); assert g0["Vus"] == 0 and g0["Vcb"] == 0
+    g1 = next(g for g in b["hankel_ckm_grid"] if g["delta_u"] == 0 and g["delta_d"] == 0.01); assert 0.1 < g1["Vus"] < 0.3 and g1["Vcb"] < 0.001
+    assert b["witting_tight"] and abs(b["levenstein_bound_mu2"] - 1 / 3) < 1e-6
+    assert b["walk_search_first_window_t_le_20"]["max_success"] > 0.9
