@@ -57,7 +57,7 @@ let primary=aa?mm(aa,xor(aa,idM)):null;
 let proj=primary?xor(primary,idM):null;let relation=aa?eq(mm(mm(aa,aa),aa),xor(mm(aa,aa),aa)):null;
 let T=Array(D*D).fill(0n);for(let f of R(NN)){let a=offset[3]+comp[3].a[f],b=offset[6]+comp[6].a[f],c=offset[12]+comp[12].a[f];for(let i of bits(v[a]))for(let j of bits(v[b]))T[i*D+j]^=v[c]}
 let contract=x=>R(D).map(i=>bits(x).reduce((s,j)=>s^T[j*D+i],0n)),rankDist={};for(let i of R(V))for(let j of R(i)){let k=dist[i][j]+":"+rk(contract(C[i]^C[j]));rankDist[k]=(rankDist[k]||0)+1}
-return {label,D,adjacencyInPencil:!!aa,adjacencyMatches:matches,adjacencyPolynomialRelation:relation,adjacencyRank:aa?rk(aa):null,rankDistanceCensus:rankDist,projectorRanks:primary?[rk(primary),rk(proj)]:null,degree:graph[0].length,tripleOrbitCount:orbits.length,cubic,algebraClosed:closed,commutes,projectionRanks:projections,orders,vertexCount:V,intertwinerDimension:fixed.length,augmentationRankCensus:hh,fullRankMap:best,vertexPermutations:perms}
+return {label,D,adjacencyInPencil:!!aa,adjacencyMatches:matches,adjacencyPolynomialRelation:relation,adjacencyCubeIdentity:aa?eq(mm(mm(aa,aa),aa),idM):null,adjacencyFixedSpaceRank:aa?D-rk(xor(aa,idM)):null,primaryIdempotent:primary?eq(mm(primary,primary),primary):null,adjacencyRank:aa?rk(aa):null,rankDistanceCensus:rankDist,projectorRanks:primary?[rk(primary),rk(proj)]:null,degree:graph[0].length,tripleOrbitCount:orbits.length,cubic,algebraClosed:closed,commutes,projectionRanks:projections,orders,vertexCount:V,intertwinerDimension:fixed.length,augmentationRankCensus:hh,fullRankMap:best,vertexPermutations:perms}
 })
 }
 console.log(JSON.stringify(posets(input,data.filter(x=>x.op==="base"&&x.label!=="tomo")),null,2));
