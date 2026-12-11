@@ -31,7 +31,7 @@ def channel(C,esc,bw,gamma=.1,deph=.001,nq=48):
  assert np.all(P>=0) and np.all(P.sum(0)<=1+1e-12)
  return P
 def metric(P):
- surv=P[:15].sum(0);correct=np.array([P[k,s] for k,s in enumerate(labels)])
+ surv=P[:15].sum(0);correct=np.zeros(15);correct[labels]=[P[k,s] for k,s in enumerate(labels)]
  return min(surv),np.mean(surv),min(correct/surv),np.mean(correct/surv)
 for C in [10,30,100,300,1000]:
  P=channel(C,.995,.02)
