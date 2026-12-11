@@ -1,0 +1,20 @@
+{
+ "minimal_set_32_rays": {
+  "min_residual": 1.4597805060900368,
+  "max_abs_cos_nonorth": 0.9408174630617452,
+  "n_rays": 32,
+  "n_orth_pairs": 160
+ },
+ "full_40_rays": {
+  "min_residual": 4.81311312578157,
+  "max_abs_cos_nonorth": 0.8770609768696032,
+  "n_rays": 40,
+  "n_orth_pairs": 240
+ },
+ "control_two_bases": {
+  "min_residual": 1.9681523877159065e-17,
+  "max_abs_cos_nonorth": 0.8135883317403498,
+  "n_rays": 7,
+  "n_orth_pairs": 12
+ }
+}

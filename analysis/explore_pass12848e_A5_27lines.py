@@ -118,3 +118,17 @@ res['A5_classes'] = out
 res['PSL211_in_WE6'] = 51840 % 11 == 0; res['PSL219_in_WE6'] = 51840 % 19 == 0
 print(json.dumps(res, indent=1, default=str))
 json.dump(res, open(os.path.join(ROOT, 'data', 'explore_pass12848e_A5_27lines.json'), 'w'), indent=1, default=str)
+# export for the dictionary (pass 12852b): transitive A5 (orbits 6+6+15) permutations on the 27 weights, meeting graph,
+# and the stabiliser of a W(3,3) line (isotropic point mod 3) acting on the 27 weights
+Ainv_ = np.linalg.inv(A.astype(float))
+adj27 = [[int(i != j and abs(float(np.array(wts[i]) @ Ainv_ @ np.array(wts[j])) + 2 / 3) < 1e-6) for j in range(27)] for i in range(27)]
+Gt = next(G for (lo, wo), (G, ow) in classes.items() if wo == (6, 6, 15))
+A5w = [[widx[tuple(N @ np.array(w))] for w in wts] for _, N in Gt]
+p0 = iso[0]
+stabL = [(M, N) for M, N in W if ptkey(M @ np.array(p0)) == p0]
+stab_perms = [[widx[tuple(N @ np.array(w))] for w in wts] for _, N in stabL]
+opp = [q for q in iso if B(q, p0) != 0]
+oidx = {q: i for i, q in enumerate(opp)}
+stab_opp = [[oidx[ptkey(M @ np.array(q))] for q in opp] for M, _ in stabL]
+json.dump(dict(adj=adj27, A5=A5w, line_stabiliser=stab_perms, line_stabiliser_on_opposite=stab_opp), open(os.path.join(ROOT, 'data', 'explore_pass12852b_e6_export.json'), 'w'))
+print('line stabiliser order', len(stabL))

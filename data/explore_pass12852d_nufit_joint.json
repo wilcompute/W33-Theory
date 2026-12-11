@@ -1,0 +1,56 @@
+{
+ "source": "NuFIT 6.1 (www.nu-fit.org), JHEP 12 (2024) 216",
+ "ordering": "NO",
+ "TBoff": {
+  "min_table": 0.0,
+  "s12_best": 0.308,
+  "s13_best": 0.0225,
+  "s23_pred": 0.4317,
+  "delta_pred_deg": [
+   74.0,
+   -74.0
+  ],
+  "dchi2_joint": {
+   "74.0": 41.479,
+   "-74.0": 11.457
+  },
+  "joint_p_value_2dof": 0.003251951504250057,
+  "joint_sigma_2dof": 2.942860278806207,
+  "GR1_sum_rule_curve_min": {
+   "dchi2": 3.973,
+   "s23": 0.46,
+   "delta_deg": -73.5,
+   "sigma_1dof": 1.99
+  },
+  "A_alone_min_over_delta": {
+   "dchi2": 9.431,
+   "sigma_1dof": 3.07
+  }
+ },
+ "TByes": {
+  "min_table": 0.0,
+  "s12_best": 0.308,
+  "s13_best": 0.0225,
+  "s23_pred": 0.4317,
+  "delta_pred_deg": [
+   74.0,
+   -74.0
+  ],
+  "dchi2_joint": {
+   "74.0": 48.304,
+   "-74.0": 12.983
+  },
+  "joint_p_value_2dof": 0.0015162728920695514,
+  "joint_sigma_2dof": 3.1715509082390043,
+  "GR1_sum_rule_curve_min": {
+   "dchi2": 3.107,
+   "s23": 0.465,
+   "delta_deg": -73.4,
+   "sigma_1dof": 1.76
+  },
+  "A_alone_min_over_delta": {
+   "dchi2": 11.295,
+   "sigma_1dof": 3.36
+  }
+ }
+}

@@ -86,3 +86,7 @@ res['six_massless_left_vectors_abs_cosines'] = cos
 res['icosahedral_axes_cosine_1_over_sqrt5'] = round(1 / 5 ** 0.5, 6)
 print({k: res[k] for k in ['left_constant_lines_are_one_six', 'right_constant_lines_are_other_six', 'six_massless_left_vectors_abs_cosines']})
 json.dump(res, open(os.path.join(ROOT, "data", "explore_pass12851_clebsch_lines.json"), "w"), indent=1, default=int)
+# export for the dictionary (pass 12852b): A5 permutations on the 27 lines and the meeting graph
+A5perms = [[idx(img(x, lines[i])) for i in range(n)] for x in A5]
+json.dump(dict(adj=adj.astype(int).tolist(), A5=A5perms, six_left=sorted(left_const), six_right=sorted(right_const)),
+          open(os.path.join(ROOT, 'data', 'explore_pass12852b_clebsch_export.json'), 'w'))

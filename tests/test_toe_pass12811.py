@@ -610,3 +610,34 @@ def test_pass12851_hodge_spectrum_no_global_triplet():
     assert lv[0]["multiplicity"] == 10 and abs(lv[0]["eigenvalue"]) < 1e-9 and not h["any_multiplicity_3"]
     assert [l["multiplicity"] for l in lv] == [10, 11, 12, 11, 11, 12, 10, 12, 12, 10, 11, 12, 10, 12]
     assert lv[1]["A5"] == {"1": 0.0, "3": 1.0, "3'": 1.0, "4": -0.0, "5": 1.0} or (lv[1]["A5"]["3"] == 1.0 and lv[1]["A5"]["5"] == 1.0)
+
+def test_pass12852_27_dictionary_and_torus_mismatch():
+    d = load("explore_pass12852b_27_dictionary.json")
+    assert d["equivariant_isomorphism_found"] and d["left_six_maps_to_one_sixer"] and d["n_solutions_for_first_phi"] == 2
+    assert d["line_stabiliser_order"] == 1296 and d["line_stabiliser_orbits_on_E6_lines"] == [27]
+    assert d["torus_suborbits_same_group"] == [1, 6, 8, 12] and not d["actions_isomorphic"]
+    assert sorted(s[0] for s in d["suborbits_(size, how_many_meet_line_0)"]) == [1, 4, 4, 6, 12]
+
+def test_pass12852_nufit61_joint():
+    n = load("explore_pass12852d_nufit_joint.json")
+    for tag, lo, hi in (("TBoff", 11.0, 12.0), ("TByes", 12.5, 13.5)):
+        r = n[tag]
+        assert lo < r["dchi2_joint"]["-74.0"] < hi and r["dchi2_joint"]["74.0"] > 40
+        assert r["GR1_sum_rule_curve_min"]["dchi2"] < 4.5 and r["GR1_sum_rule_curve_min"]["delta_deg"] < 0
+    j = load("nufit61_NO_T23_DCP_projection.json")
+    assert set(j) == {"TBoff", "TByes"} and len(j["TBoff"]) > 1000
+
+def test_pass12852_hidden_confining_loophole():
+    h = load("explore_pass12852c_hidden_theorem.json")
+    assert h["kvis_values"] == ["23/21", "7/6"] and h["per_kvis"]["23/21"]["locked"] == 0 and h["any_locked"]
+    e = load("explore_pass12852e_hidden_confining_loophole.json")
+    assert e["all_locked"] and len(e["completions"]) == 8
+    assert all(sorted(c["H_components"]) == ["A2", "D5"] and c["centre_order"] == 12 for c in e["completions"])
+
+def test_pass12852_flat_connection_schur_and_real_realisability():
+    f = load("explore_pass12852f_flat_connection_masses.json")
+    assert f["quadratic_coefficients_relative_spread"] < 1e-4
+    q3 = f["directions"]["3"][0]["quartic_deviation_at_t02"]; q3p = f["directions"]["3'"][0]["quartic_deviation_at_t02"]
+    assert abs(q3 - q3p) > 1e-4
+    r = load("explore_pass12852_real_realisability.json")
+    assert r["minimal_set_32_rays"]["min_residual"] > 1.0 and r["full_40_rays"]["min_residual"] > 1.0 and r["control_two_bases"]["min_residual"] < 1e-10
