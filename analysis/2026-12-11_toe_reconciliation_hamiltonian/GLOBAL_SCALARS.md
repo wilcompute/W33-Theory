@@ -1,0 +1,2 @@
+# Common scalar obstruction
+A global F4-linear endomorphism A preserves R_i iff w^T A v=0 for all basis vectors v of R_i and w of its annihilator. Build every exact constraint on 324 matrix entries. The identity is always a solution. If rank323, all simultaneous preserving endomorphisms are scalars, excluding a common F16 action extending F4 and preserving every radical even without group equivariance. This does not exclude a field bundle with nonconstant local multiplication, nor other scalar actions that permute radicals or do not extend F4.
