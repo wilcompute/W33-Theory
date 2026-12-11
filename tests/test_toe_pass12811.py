@@ -493,3 +493,49 @@ def test_pass12848_scan8000_three_family_and_top():
     assert models["P5987"]["kY_min"] == "17/9" and models["P5987"]["top_at_kYmin"]
     s = y["_summary_at_kYmin"]
     assert sum(any(r["top_doublets_also_down"] for r in v["solutions"]) for v in s.values()) == 5
+
+def test_pass12849_hyperbolic_homology():
+    h = load("explore_pass12849f_hyperbolic_H1.json")["11-cell"]
+    assert h["image_order"] == 1320 and h["b1"] == 10 and h["torsion_primes"] == []
+    assert h["parabolic_orders"] == {"[0, 1, 2]": 120, "[1, 2, 3]": 120, "[0, 1, 3]": 12, "[0, 2, 3]": 12}
+    g = load("explore_pass12849g_harmonic_H1.json")
+    e, f = g["11-cell"], g["57-cell"]
+    assert e["b1"] == 10 and e["character_norm"] == 1.0 and e["central_involution_trace"] == [-10.0]
+    assert e["A5_decomposition"] == {"1": 0.0, "3": 1.0, "3'": 1.0, "4": 1.0, "5": 0.0}
+    assert f["image_order"] == 6840 and f["b1"] == 56 and f["character_norm"] == 3.0 and f["trivial_multiplicity"] == 0.0
+    assert f["A5_decomposition"] == {"1": 1.0, "3": 4.0, "3'": 4.0, "4": 4.0, "5": 3.0}
+
+def test_pass12849_witting_contextuality():
+    c = load("explore_pass12849b_witting_contextuality.json")
+    assert c["tight_frame"] and c["alpha"] == 7 and c["lovasz_theta_hoffman"] == 10.0
+    assert not c["KS_all_40_bases_colourable"] and not c["KS_27_clock_bases_colourable"]
+    assert c["noncontextual_max_satisfied_40"] == 28 and c["noncontextual_max_satisfied_28"] == 21
+    assert c["conjugation_is_graph_automorphism"] and c["conjugate_witness_same_spectrum"]
+
+def test_pass12849_radical_polytope_search():
+    d = load("explore_pass12849_radical_polytope_search.json")
+    assert len(d["diagrams"]) == 35
+    found = sorted((tuple(p["diagram"]), p["q"], p["order"], p["vertices"]) for p in d["string_C_groups"])
+    assert found == [((3, 5, 3), 11, 660, 11), ((5, 3, 5), 19, 3420, 57)]
+    x = load("explore_pass12849d_355_mod59.json")
+    assert any(r["order"] == 102660 and not r["string_C_group"] for r in x)
+
+def test_pass12849_residue_dimension_selection():
+    r = load("explore_pass12849c_residue_dimension_selection.json")
+    assert r["hamiltonian_cycle_exists"] and r["ground_state_k_vs_K"] == [0, 10] and not r["intermediate_ever_wins"]
+    assert abs(r["K_c_per_apartment"] - 0.129928) < 1e-6
+    mc = r["metropolis"]
+    assert mc["beta=30,K=0"]["mean_N8"] < 0.05 and mc["beta=30,K=0.25"]["mean_N8"] > 5
+
+def test_pass12849_untwisted_kY_bound():
+    from fractions import Fraction as F
+    u = load("explore_pass12849e_untwisted_kY_theorem.json")
+    b = u["embedding_1"]["bounds"]
+    assert b["Q+u+d+L+e"]["min_kY"] == "23/21" and b["e"]["min_kY"] == "1" and b["u"]["min_kY"] == "2/3"
+    assert u["same_for_both_embeddings"]
+    # hidden completion: 23/21 + 2|Y'|^2 = 4/3 with Y' = (14,3,2,1,0,0,0,0)/42
+    assert F(23, 21) + 2 * F(14**2 + 3**2 + 2**2 + 1, 42**2) == F(4, 3)
+
+def test_pass12849_gap_H1_11cell_torsion_free():
+    txt = open(os.path.join(ROOT, "analysis", "gap", "pass12849_hyperbolic_homology.out")).read().replace(" ", "").replace("\n", "")
+    assert "order:=1320" in txt and "ab:=[0,0,0,0,0,0,0,0,0,0]" in txt

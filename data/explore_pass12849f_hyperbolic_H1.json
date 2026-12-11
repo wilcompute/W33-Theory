@@ -1,0 +1,148 @@
+{
+ "11-cell": {
+  "diagram": [
+   3,
+   5,
+   3
+  ],
+  "ell": 11,
+  "phi": 4,
+  "image_order": 1320,
+  "parabolic_orders": {
+   "[0, 1, 2]": 120,
+   "[1, 2, 3]": 120,
+   "[0, 1, 3]": 12,
+   "[0, 2, 3]": 12
+  },
+  "vertices": 1320,
+  "edges": 2640,
+  "two_cells": 1562,
+  "rank_D1": 1319,
+  "rank_D2_Q": 1311,
+  "b1": 10,
+  "H1_dim_mod_p": {
+   "2": 10,
+   "3": 10,
+   "5": 10,
+   "7": 10,
+   "11": 10,
+   "13": 10,
+   "19": 10,
+   "31": 10
+  },
+  "torsion_primes": [],
+  "G_classes": [
+   {
+    "size": 1,
+    "order": 1,
+    "parity": 1,
+    "trace": 10.0
+   },
+   {
+    "size": 55,
+    "order": 2,
+    "parity": -1,
+    "trace": 2.0
+   },
+   {
+    "size": 110,
+    "order": 3,
+    "parity": 1,
+    "trace": 1.0
+   },
+   {
+    "size": 55,
+    "order": 2,
+    "parity": 1,
+    "trace": -2.0
+   },
+   {
+    "size": 132,
+    "order": 5,
+    "parity": 1,
+    "trace": -0.0
+   },
+   {
+    "size": 132,
+    "order": 10,
+    "parity": -1,
+    "trace": 0.0
+   },
+   {
+    "size": 110,
+    "order": 6,
+    "parity": -1,
+    "trace": -1.0
+   },
+   {
+    "size": 110,
+    "order": 6,
+    "parity": 1,
+    "trace": 1.0
+   },
+   {
+    "size": 132,
+    "order": 5,
+    "parity": 1,
+    "trace": 0.0
+   },
+   {
+    "size": 110,
+    "order": 6,
+    "parity": -1,
+    "trace": -1.0
+   },
+   {
+    "size": 60,
+    "order": 11,
+    "parity": 1,
+    "trace": -1.0
+   },
+   {
+    "size": 60,
+    "order": 11,
+    "parity": 1,
+    "trace": -1.0
+   },
+   {
+    "size": 132,
+    "order": 10,
+    "parity": -1,
+    "trace": -0.0
+   },
+   {
+    "size": 60,
+    "order": 22,
+    "parity": -1,
+    "trace": 1.0
+   },
+   {
+    "size": 60,
+    "order": 22,
+    "parity": -1,
+    "trace": 1.0
+   },
+   {
+    "size": 1,
+    "order": 2,
+    "parity": -1,
+    "trace": -10.0
+   }
+  ],
+  "character_norm": 1.0,
+  "trivial_multiplicity": 0.0,
+  "A5_class_traces": {
+   "(1, 10.0)": 1,
+   "(5, -0.0)": 24,
+   "(2, -2.0)": 15,
+   "(3, 1.0)": 20
+  },
+  "A5_decomposition_guess": {
+   "1": 0.0,
+   "3": 1.0,
+   "3'": 1.0,
+   "4": 1.0,
+   "5": 0.0
+  }
+ }
+}

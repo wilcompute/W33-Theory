@@ -1,0 +1,88 @@
+{
+ "hamiltonian_cycle_exists": true,
+ "hamiltonian_cycles_structure": [
+  80
+ ],
+ "ferm_tiling": 100.54679,
+ "ferm_hamiltonian": 101.846073,
+ "K_c_per_apartment": 0.129928,
+ "ground_state_k_vs_K": [
+  0,
+  10
+ ],
+ "intermediate_ever_wins": false,
+ "metropolis": {
+  "beta=5,K=0": {
+   "mean_N8": 0.127,
+   "mean_cycles": 1.707,
+   "min_cycles": 1,
+   "max_N8": 3
+  },
+  "beta=5,K=0.08": {
+   "mean_N8": 0.175,
+   "mean_cycles": 1.744,
+   "min_cycles": 1,
+   "max_N8": 4
+  },
+  "beta=5,K=0.12": {
+   "mean_N8": 0.224,
+   "mean_cycles": 1.81,
+   "min_cycles": 1,
+   "max_N8": 4
+  },
+  "beta=5,K=0.14": {
+   "mean_N8": 0.234,
+   "mean_cycles": 1.819,
+   "min_cycles": 1,
+   "max_N8": 4
+  },
+  "beta=5,K=0.18": {
+   "mean_N8": 0.302,
+   "mean_cycles": 1.877,
+   "min_cycles": 1,
+   "max_N8": 4
+  },
+  "beta=5,K=0.25": {
+   "mean_N8": 0.411,
+   "mean_cycles": 1.992,
+   "min_cycles": 1,
+   "max_N8": 4
+  },
+  "beta=30,K=0": {
+   "mean_N8": 0.003,
+   "mean_cycles": 1.161,
+   "min_cycles": 1,
+   "max_N8": 1
+  },
+  "beta=30,K=0.08": {
+   "mean_N8": 0.036,
+   "mean_cycles": 1.208,
+   "min_cycles": 1,
+   "max_N8": 2
+  },
+  "beta=30,K=0.12": {
+   "mean_N8": 0.184,
+   "mean_cycles": 1.36,
+   "min_cycles": 1,
+   "max_N8": 3
+  },
+  "beta=30,K=0.14": {
+   "mean_N8": 0.286,
+   "mean_cycles": 1.444,
+   "min_cycles": 1,
+   "max_N8": 3
+  },
+  "beta=30,K=0.18": {
+   "mean_N8": 0.964,
+   "mean_cycles": 2.111,
+   "min_cycles": 1,
+   "max_N8": 5
+  },
+  "beta=30,K=0.25": {
+   "mean_N8": 7.5,
+   "mean_cycles": 8.213,
+   "min_cycles": 4,
+   "max_N8": 10
+  }
+ }
+}
