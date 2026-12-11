@@ -1071,3 +1071,15 @@ def test_pass12876_ckm_koide_coloring_hexagons():
     h = b["A2_root_triples_through_triangle_by_argDelta"]
     assert h == {"-90": [6], "-30": [0], "30": [0], "90": [6]}
     assert not b["quantum_4_colouring_found"]
+
+def test_pass12877_magic_sic_lovasz_partition():
+    a = load("explore_pass12877a_magic_sic_lovasz.json")
+    assert a["is_qutrit_SIC"] and a["projected_distinct_rays"] == 9 and a["neighbours_per_projected_ray"] == [3]
+    assert a["SIC_fibres_are_tritangent_planes"] and a["theta_lovasz"] == 10.0 and a["state_independent_violation_at_lovasz_bound"]
+    assert a["states_at_max_magic"] == 0 and a["concurrence_counts"] == {"0.0": 4, "0.666667": 36}
+    b = load("explore_pass12877b_sic_partition_class.json")
+    assert b["witting_tritangent_planes"] == 45 and b["witting_partitions"] == 200 and b["SIC_partition_class"] == "point"
+    c = load("explore_pass12877c_shadows_ckm_colouring.json")
+    s = c["shadow_fidelity_variance"]
+    assert s["witting_40_bases"]["max_var_fidelity1"] == 1.0 and s["mub_5_bases"]["max_var_fidelity1"] > 1.5
+    assert c["ckm_sequential_rank"]["pct_obs_ratio"] < 0.05 and not c["colouring_found"]

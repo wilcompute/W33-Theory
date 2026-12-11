@@ -36,3 +36,6 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | 27 non-orthogonal partners of a state = 27 lines: skew <=> |arg Delta(p,a,b)| = 30 deg (Schlaefli skew graph) | analysis/explore_pass12876a_design_27_walk.py |
 | hyperbolic triangles <=> E8 hexagons contain an A2 subsystem (6 root triples) | analysis/explore_pass12876b_ckm_koide_coloring_hexagons.py |
 | CKM: rank-one + corrections gives |V_cb| ~ |V_ub| for all (rho, theta) -- structural failure | analysis/explore_pass12876b_ckm_koide_coloring_hexagons.py |
+| 27 partners of p project onto p^perp as the qutrit Hesse SIC (9 rays x 3); fibres are tritangent planes; the SIC partition is a W(3,3) point (sign-even) | analysis/explore_pass12877a_magic_sic_lovasz.py, explore_pass12877b_sic_partition_class.py |
+| state-independent contextuality at the Lovasz bound: alpha = 7, theta = 10 = sum_v |<v|psi>|^2 for every psi | analysis/explore_pass12877a_magic_sic_lovasz.py |
+| shadow tomography: Witting bases give fidelity-estimator variance exactly 1 for all pure targets (MUBs up to 1.78) | analysis/explore_pass12877c_shadows_ckm_colouring.py |

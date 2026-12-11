@@ -1,0 +1,36 @@
+{
+ "mub_check": true,
+ "shadow_fidelity_variance": {
+  "witting_40_bases": {
+   "mean_var_random": 0.8984,
+   "max_var_random": 1.11087,
+   "mean_var_fidelity1": 1.0,
+   "max_var_fidelity1": 1.0,
+   "max_bias": 1.11e-15
+  },
+  "mub_5_bases": {
+   "mean_var_random": 0.91051,
+   "max_var_random": 1.63474,
+   "mean_var_fidelity1": 0.99928,
+   "max_var_fidelity1": 1.779,
+   "max_bias": 1.67e-15
+  },
+  "haar_sampled": {
+   "mean_var_random": 0.8901,
+   "mean_var_fidelity1": 0.9953
+  }
+ },
+ "ckm_sequential_rank": {
+  "eps_up": 0.0051,
+  "eps_down": 0.0265,
+  "median_Vub_over_Vcb": 0.948,
+  "pct_obs_ratio": 0.008,
+  "median_Vus": 0.706,
+  "pct_obs_Vus": 0.05
+ },
+ "colouring_ansatz_residual": {
+  "klein": 48.0,
+  "Z4": 48.0
+ },
+ "colouring_found": false
+}

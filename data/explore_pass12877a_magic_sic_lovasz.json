@@ -1,0 +1,44 @@
+{
+ "M2_values": [
+  -0.0,
+  0.587787,
+  0.730888,
+  0.81093
+ ],
+ "M2_counts": {
+  "-0.0": 4,
+  "0.587787": 4,
+  "0.730888": 24,
+  "0.81093": 8
+ },
+ "two_qubit_max_log16_7": 0.826679,
+ "states_at_max_magic": 0,
+ "concurrence_counts": {
+  "0.0": 4,
+  "0.666667": 36
+ },
+ "projected_distinct_rays": 9,
+ "projected_pairwise_sq_overlaps": [
+  0.25
+ ],
+ "is_qutrit_SIC": true,
+ "neighbours_per_projected_ray": [
+  3
+ ],
+ "partners_over_each_SIC_ray_pairwise_meet": [
+  [
+   true,
+   true,
+   true
+  ]
+ ],
+ "SIC_fibres_are_tritangent_planes": true,
+ "SIC_fibres_pairwise_orthogonal": false,
+ "theta_lovasz": 10.0,
+ "alpha_classical": 7,
+ "quantum_value_range": [
+  10.0,
+  10.0
+ ],
+ "state_independent_violation_at_lovasz_bound": true
+}
