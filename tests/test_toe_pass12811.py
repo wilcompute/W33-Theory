@@ -916,3 +916,17 @@ def test_pass12863_breaking_and_kd():
     assert br["no vev"]["unmatched_3x27"] == 81 and br["rank3 neutral (3,3b,1)"]["unmatched_3x27"] == 0
     assert br["rank3 neutral (3,3b,1)"]["unmatched_exotics"] == 324 and br["rank3 exotic (3,3b,1) q=(4,0,0)"]["unmatched_all"] == 0
     assert b["bias_equals_2ImDelta_over_post"] and b["reconstruction_minutes_at_1kHz"] < 2
+
+def test_pass12864_omega_sector_and_codes():
+    a = load("explore_pass12864a_omega_sector_texture.json")
+    assert a["cubic_tensor_ok"] and a["generators_preserve_N"] and a["H_order"] == 27 and a["H_nonabelian"] and a["centre_is_z"]
+    assert a["omega_space_dim"] == 9 and a["omega_space_multiplicity_of_3dim_irrep"] == 9.0
+    assert a["Y_singular_values_basis_higgs"] == [[1.0] + [0.5] * 8]
+    assert a["transversal_logical_group_order"] == 8 and a["partial_spread_stabiliser_order_PSp"] == 96
+
+def test_pass12864_error_corrected_reconstruction():
+    b = load("explore_pass12864b_error_corrected_reconstruction.json")
+    assert b["triangles_per_edge"] == [18] and b["vertex_gauge_flip_weights"] == [0] and b["noise_free_success"]
+    dec = {r["p"]: r["success_rate"] for r in b["bit_flip_decoding"]}
+    assert dec[0.01] == 1.0 and dec[0.03] == 1.0 and dec[0.12] >= 0.9 and dec[0.2] < 0.5
+    assert b["photon_cost"][0]["total_photons_all_3240"] == 16200 and b["photon_cost"][0]["per_triangle_error"] < 0.04

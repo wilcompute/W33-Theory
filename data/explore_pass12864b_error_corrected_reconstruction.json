@@ -1,0 +1,62 @@
+{
+ "triangles_per_edge": [
+  18
+ ],
+ "min_weight_two_edge_flips_sampled": 34,
+ "vertex_gauge_flip_weights": [
+  0
+ ],
+ "noise_free_success": true,
+ "bit_flip_decoding": [
+  {
+   "p": 0.01,
+   "success_rate": 1.0
+  },
+  {
+   "p": 0.03,
+   "success_rate": 1.0
+  },
+  {
+   "p": 0.05,
+   "success_rate": 0.95
+  },
+  {
+   "p": 0.08,
+   "success_rate": 0.925
+  },
+  {
+   "p": 0.12,
+   "success_rate": 0.95
+  },
+  {
+   "p": 0.16,
+   "success_rate": 0.475
+  },
+  {
+   "p": 0.2,
+   "success_rate": 0.075
+  }
+ ],
+ "photon_cost": [
+  {
+   "photons_per_triangle": 5,
+   "per_triangle_error": 0.03625,
+   "total_photons_all_3240": 16200
+  },
+  {
+   "photons_per_triangle": 10,
+   "per_triangle_error": 0.005674,
+   "total_photons_all_3240": 32400
+  },
+  {
+   "photons_per_triangle": 20,
+   "per_triangle_error": 0.0001913,
+   "total_photons_all_3240": 64800
+  },
+  {
+   "photons_per_triangle": 40,
+   "per_triangle_error": 4.334e-07,
+   "total_photons_all_3240": 129600
+  }
+ ]
+}
