@@ -43,7 +43,7 @@ for g in rng.integers(0,d,20):
 H1=np.zeros((4,4));H2=H1.copy()
 for H,i,j in [(H1,1,2),(H2,2,1)]:
  H[0,i]=H[i,0]=1;H[j,3]=H[3,j]=1/d
-assert np.linalg.norm(H1@H2-H2@H1)<1e-12 # symmetric two-loop model
+assert np.linalg.norm(H1@H2-H2@H1)>1 # shared-link plaquettes do not commute
 # Electric term does not commute with loop updates.
 E=np.diag([0,3,3,4]);assert np.linalg.norm(E@H1-H1@E)>1
 # Independent explicit color contraction control on d=2,3,4: normalized
