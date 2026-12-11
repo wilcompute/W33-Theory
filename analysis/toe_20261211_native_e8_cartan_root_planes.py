@@ -18,7 +18,7 @@ def projector(v):
 H=projector(np.zeros(8,int));assert np.trace(H)==8*256
 # Pair character labels using symplectic dual, since conjugation on
 # T_u by each Pauli generator is (-1)^<generator,u>.
-S=[];roots=[];Ps=[]
+S=[];roots=[];Ps=[];numerators=[];denoms=[]
 for i,u in enumerate(U):
  v=np.r_[u[4:],u[:4]];P=projector(v)
  assert np.trace(P)==256
@@ -29,10 +29,15 @@ for i,u in enumerate(U):
  assert np.allclose(H@alpha,256*alpha)
  assert np.isclose(alpha@alpha,2)
  S.append(s);roots.append(alpha);Ps.append(P)
+ numerators.append(R[i].astype(np.int64)@P[:,j].astype(np.int64));denoms.append(32*256*int(P[j,j]))
 S=np.array(S);A=np.array(roots);assert np.allclose(S@S.T,np.eye(120))
 assert np.allclose(S.T@S+H/256,I)
 D=A@A.T;assert np.allclose(D,np.rint(D)) and np.array_equal(np.rint(D).astype(int)==0,N.astype(bool))
 assert np.linalg.matrix_rank(A)==8
+G0=np.rint(D).astype(int);V=np.array(numerators,dtype=np.int64);V=V@V.T
+for i,j in it.product(range(120),repeat=2):
+ assert int(V[i,j])**2==int(G0[i,j])**2*denoms[i]*denoms[j]
+ assert np.sign(V[i,j])==np.sign(G0[i,j])
 # Check each bracket of two invariant spinors vanishes, since all T_i
 # lie in nonzero grades. Use exact H numerator.
 for r in R:assert not np.any(H@r.astype(np.int32)@H)
@@ -44,7 +49,7 @@ lookup={tuple(row):i for i,row in enumerate(G)};assert len(lookup)==240
 for i,j in it.product(range(240),repeat=2):
  assert tuple(G[j]-G[i,j]*G[i]) in lookup
 print('native Cartan dimension8, 120 two-dimensional real root planes, complete 240 root reflection closure')
-print('root norm²2, row Gram distribution',Counter(G[0]),'orthogonality mismatches',np.count_nonzero((D==0)!=N))
+print('root norm²2, row Gram distribution',Counter(G[0]),'orthogonality mismatches',np.count_nonzero((G0==0)!=N))
 # Show all root planes are rotation pairs under any Cartan h:
 # [h,T_i/sqrt8]=-rho(T_i)h/sqrt8 = <alpha_i,h> s_i;
 # [h,s_i]=-<alpha_i,h>T_i/sqrt8.
