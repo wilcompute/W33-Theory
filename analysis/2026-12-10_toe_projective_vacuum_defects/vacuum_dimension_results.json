@@ -1,0 +1,104 @@
+{
+  "compactGenerators": 78,
+  "rootGenerators": 72,
+  "vacua": [
+    {
+      "k": 1,
+      "muNormSquared": 0.2222222222222222,
+      "muEigenvalue": 0.2222222222222222,
+      "FResidual": 0,
+      "brokenGenerators": 33,
+      "unbrokenGenerators": 45,
+      "HiggsContributionGramSpectrum": {
+        "0": 45,
+        "0.222222222": 1,
+        "0.083333333": 32
+      }
+    },
+    {
+      "k": 2,
+      "muNormSquared": 0.05555555555555554,
+      "muEigenvalue": 0.05555555555555554,
+      "FResidual": 2.0816681711721685e-17,
+      "brokenGenerators": 42,
+      "unbrokenGenerators": 36,
+      "HiggsContributionGramSpectrum": {
+        "0": 36,
+        "0.166666667": 9,
+        "0.055555556": 1,
+        "0.041666667": 32
+      }
+    },
+    {
+      "k": 3,
+      "muNormSquared": 1.781485198558193e-33,
+      "muEigenvalue": 1.5407439555097887e-33,
+      "FResidual": 4.1232272071461535e-18,
+      "brokenGenerators": 26,
+      "unbrokenGenerators": 52,
+      "HiggsContributionGramSpectrum": {
+        "0": 52,
+        "0.111111111": 26
+      }
+    }
+  ],
+  "dimension": {
+    "rows": [
+      {
+        "d": 2,
+        "s": 3,
+        "L": 91.84204870997766,
+        "signed": 137.76307306496648,
+        "penaltyThreshold": 0
+      },
+      {
+        "d": 4,
+        "s": 0,
+        "L": 92.34296366268195,
+        "signed": 0,
+        "penaltyThreshold": 0
+      },
+      {
+        "d": 6,
+        "s": -162,
+        "L": 92.50972830311915,
+        "signed": -7493.287992552651,
+        "penaltyThreshold": 0.2855238527874048
+      },
+      {
+        "d": 8,
+        "s": -642,
+        "L": 92.59305844360041,
+        "signed": -29722.371760395734,
+        "penaltyThreshold": 0.07211297386573241
+      },
+      {
+        "d": 10,
+        "s": -1758,
+        "L": 92.64303813716779,
+        "signed": -81433.23052257049,
+        "penaltyThreshold": 0.026348986955963535
+      },
+      {
+        "d": 12,
+        "s": -4146,
+        "L": 92.67634988044486,
+        "signed": -192118.0733021622,
+        "penaltyThreshold": 0.011176597911293398
+      },
+      {
+        "d": 14,
+        "s": -9078,
+        "L": 92.70013991652355,
+        "signed": -420765.93508110044,
+        "penaltyThreshold": 0.005105757871586448
+      }
+    ],
+    "minimumQuadraticPenaltyForD4": 0.2855238527874048
+  },
+  "beta": {
+    "threeChiral": 27,
+    "plusHiggsPair": 21,
+    "plusAdjoint": 9
+  }
+}
