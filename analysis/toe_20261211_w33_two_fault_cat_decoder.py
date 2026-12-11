@@ -3,32 +3,38 @@ logical measurement, with an ideal distance6 CSS decoder.
 Includes memory faults at every circuit boundary; not a full noisy EC exRec."""
 import itertools as it
 from collections import Counter,defaultdict
+import numpy as np
 from toe_20261211_w33_f4_native_subsystem import A
 n=40;mask=(1<<n)-1
-px=(1<<6)-1;pz=((1<<9)-1)^7
-masks=[sum(int(A[i,j])<<i for i in range(n)) for j in range(n)]
+base=A.copy()
+masks=[];dec={};px=pz=0
 def syn(e):
  s=0
  while e:
   l=e&-e;s^=masks[l.bit_length()-1];e^=l
  return s
-dec={}
-for k in range(3):
- for q in it.combinations(range(n),k):
-  e=sum(1<<j for j in q);s=syn(e);assert s not in dec;dec[s]=e
-assert len(dec)==821
-# use actual native weight9 representative rather than arbitrary support,
-# permute gadget's data interactions onto its physical X/Z supports.
+# Configure one or two code blocks and the actual measured Pauli.
 from toe_20261211_w33_f4_native_subsystem import words
-x,z=words[0];data=[i for i in range(n) if x[i] or z[i]]
-px=sum(int(x[i])<<i for i in data);pz=sum(int(z[i])<<i for i in data)
-assert len(data)==9 and syn(px)==syn(pz)==0
+def setup(x1,z1):
+ global n,mask,masks,dec,px,pz,x,z,data
+ x,z=np.array(x1),np.array(z1);n=len(x);mask=(1<<n)-1
+ blocks=n//40;AA=np.kron(np.eye(blocks,dtype=int),base)
+ masks=[sum(int(AA[i,j])<<i for i in range(n)) for j in range(n)]
+ dec={}
+ for k in range(3):
+  for q in it.combinations(range(n),k):
+   e=sum(1<<j for j in q);s=syn(e);assert s not in dec;dec[s]=e
+ assert len(dec)==1+n+n*(n-1)//2
+ data=[i for i in range(n) if x[i] or z[i]]
+ px=sum(int(x[i])<<i for i in data);pz=sum(int(z[i])<<i for i in data)
+ assert syn(px)==syn(pz)==0
+ print('decoder entries',len(dec),'measured Pauli weight',len(data),flush=True)
 def circuit(rounds):
- cat=list(range(n,n+9));ver=list(range(n+9,n+9+8*rounds));N=n+9+8*rounds
+ w=len(data);cat=list(range(n,n+w));ver=list(range(n+w,n+w+(w-1)*rounds));N=n+w+(w-1)*rounds
  gates=[('H',cat[0])]
  gates += [('CX',cat[0],j) for j in cat[1:]]
  for r in range(rounds):
-  for i,v in enumerate(ver[r*8:(r+1)*8]):gates += [('CX',cat[i],v),('CX',cat[i+1],v)]
+  for i,v in enumerate(ver[r*(w-1):(r+1)*(w-1)]):gates += [('CX',cat[i],v),('CX',cat[i+1],v)]
  for j,c in zip(data,cat):gates.append(('CP',c,j,int(x[j]),int(z[j])))
  def step(e,g):
   a,b=e
@@ -88,9 +94,11 @@ def circuit(rounds):
      if witness is None:witness=(s,a,b,u,v,w)
  print('rounds',rounds,'qubits',N,'gates',len(gates),'faults',total,'locations',loc,'two-fault pairs',pairs,'accepted',dict(accepted),'rejected',pairs-sum(accepted.values()),'bad',bad,'worst',worst,'witness',witness,flush=True)
  return bad,worst
-bad,w=circuit(1);assert bad==0 and w==2
+setup(*words[0]);bad,w=circuit(1);assert bad==0 and w==2
 bad,w=circuit(2);assert bad==0 and w==2
-print('PASS both one and two verification rounds satisfy two-fault criterion; ideal CSS decoding exact for all accepted cases')
+setup(base[0],np.zeros(40,int));bad,w=circuit(1);assert bad==0 and w==2
+setup(np.tile(words[0][0],2),np.tile(words[0][1],2));bad,w=circuit(1);assert bad==0 and w==2
+print('PASS two-fault propagation and ideal CSS decoder for logical weight9, stabilizer weight12 and two-block weight18 measurements')
 # Five accepted rounds with ideal EC between rounds: at most two total
 # faults can corrupt at most two reported outcomes, so majority correct.
 # No claim about noisy EC, state prep, optical loss or threshold.
