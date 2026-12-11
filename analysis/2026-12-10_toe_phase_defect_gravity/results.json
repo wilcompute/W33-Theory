@@ -1,0 +1,476 @@
+{
+  "selection": [
+    {
+      "label": "tomo",
+      "n": 3,
+      "unknowns": 6,
+      "equations": 18,
+      "cubicChecks": 3,
+      "rank": 6,
+      "nullity": 0,
+      "inconsistent": false,
+      "contradictions": 0,
+      "solutionHex": "3f",
+      "kernelHex": [],
+      "coefficientOrdering": "linear i, then pairs j=0..n-1 i<j",
+      "sampleOnes": 56
+    },
+    {
+      "label": "11",
+      "n": 10,
+      "unknowns": 55,
+      "equations": 220,
+      "cubicChecks": 480,
+      "rank": 54,
+      "nullity": 1,
+      "inconsistent": false,
+      "contradictions": 0,
+      "solutionHex": "1414a0a54b004",
+      "kernelHex": [
+        "6d91ef0e367406"
+      ],
+      "coefficientOrdering": "linear i, then pairs j=0..n-1 i<j",
+      "sampleOnes": 40
+    },
+    {
+      "label": "57",
+      "n": 56,
+      "unknowns": 1596,
+      "equations": 6384,
+      "cubicChecks": 110880,
+      "rank": 1593,
+      "nullity": 3,
+      "inconsistent": false,
+      "contradictions": 0,
+      "solutionHex": "71e2d127868ad87d33b37585ed9cdba8b106e6c79cc1bf476ba3310f47ba1db626ccfce46813e7a86d464e8c823101c838d55d6fc10cda7453e91ac0cb857a16e2e7fdcbece1851c3fc09e1f34fbda765f248a70ee8fd07c3fa57df0e35ba3f3e6ac70a6492be03487fa8c6bc52ba09ee29282103ab51005536d88029f136bc86c817f62ed594504dab1355e0245c12e506f1dcdfacccdc23154cf6a6eb0c9317144b217349ac2826cd2e70faac4ef9df45fe5a26e8c9c50d1d259fdfd26f4a08b7b8d2e613c554",
+      "kernelHex": [
+        "3e6a12322800602a754e47638006cd3a6fb7ec00dfc277e2c68609bc151061698411404d022cc0d4fb8aa9a7c127abc2443bcab4eb3f210dc86f780062379a26c399b50a30967ef82c20214c273b0a9661b84454a13b959e07ca8e64c5f04d721493be0493fe718d8e18486d99cea881559cfec7b611f1eb766fc57853e3f191952026d89a4b369a6676ebc384b6400d098d8b4ffd8170a53b3a4f96b3b0564bd108771ef8994113df6ee94b9f120c381b76489d5832e0441c9dec0363ca770043070117a219",
+        "f820ff3abaff56b3dd060312160df2134dbcf55ef3b1edf13abbdb54ac890ba1e0a4b4a75b548a0ac13a833d5c9aa0221b9ebe55a651e72ab7aad1c94518e69479503a6a6d8e5c2b18d533d164541fb663a5894388964c0a83410980dcd14c8b61eff55b355252e15a00cf2ad9a058001089bb681388c4a6155ab933df89e49795d9e1139e348683a9bd1b3a6788d2015caa698bf737d3854a2bc08676c7e3d36936eb928f188bdb6b0bcc3aa02a960d66fe61c5981e37b8e1857d2d34664e2da85f9cd34310892",
+        "980480171587a3821dc3c65819bbbf60c8183aca387e7cb143333bcebad7c7941d3c2877f7aad93be905b8e76b15c3691c9800ff16805818a2d638009eade1bfc496c5b1119a0958e5e6e70425cabbecb015f947416b7710891c60898aca534d1fca350b998eb8ea76924dcf92534cfe3a2826a39820a2e715cd726ca5caa8f1576b8f10e020a80657d82946da48110371897e475dc832d96e23451a60e309ea7e4728ab856eeaf177a51aadee52031e247094c925eea8681a5d0d54ed063f7e5714214162246e0"
+      ],
+      "coefficientOrdering": "linear i, then pairs j=0..n-1 i<j",
+      "sampleOnes": 32
+    }
+  ],
+  "boundaries": {
+    "pairs": 2926,
+    "defect": {
+      "intersect:8x8+2x16": 2310,
+      "disjoint:1x32": 616
+    },
+    "characterCensus": {
+      "2,2": 2310
+    },
+    "stabilizerBoundaryStateGram": {
+      "eigenvalues": {
+        "9": 1,
+        "11/16": 55,
+        "23/16": 21
+      },
+      "overlapDisjoint": "1/32",
+      "overlapIntersect": "1/8",
+      "optimalEqualPriorDiscrimination": 0.9181548649179289
+    }
+  },
+  "gauge": {
+    "M": 64,
+    "gridPoints": 2146689,
+    "gridMinimumSquaredNumerator": 1019258721,
+    "gridMinimumSquaredDenominator": 1358954496,
+    "minAt": [
+      -45,
+      -45,
+      -45
+    ],
+    "gradientBound": "76/9 per cosine",
+    "meshSquaredError": 0.19791666666666666,
+    "certifiedFreeGapSquaredNumerator": 144057403584,
+    "certifiedFreeGapSquaredDenominator": 260919263232,
+    "certifiedFreeGap": 0.7430443218209931,
+    "linkEpsilon": 0.025,
+    "perturbationNormUpper": 0.17500000000000002,
+    "certifiedGaugeGap": 0.5680443218209931,
+    "upperNorm": 8,
+    "binomialRatio": 0.9949582132569833,
+    "maxLinkEpsilon": 0.10614918883157044
+  },
+  "dimension": [
+    {
+      "s": 0.1,
+      "values": [
+        {
+          "d": 1,
+          "logReturn": -0.19002488945865773,
+          "dimension": 0.3601986757704357,
+          "derivative": -0.009925551573439884
+        },
+        {
+          "d": 2,
+          "logReturn": -0.19500312153224367,
+          "dimension": 0.38002495840482425,
+          "derivative": -0.0024953211649157703
+        },
+        {
+          "d": 3,
+          "logReturn": -0.19666759213560797,
+          "dimension": 0.3866740685912944,
+          "derivative": -0.0011101859466536024
+        },
+        {
+          "d": 4,
+          "logReturn": -0.19750039051653923,
+          "dimension": 0.39000312369847745,
+          "derivative": -0.0006247071668251253
+        },
+        {
+          "d": 5,
+          "logReturn": -0.19800019996444526,
+          "dimension": 0.3920015995734496,
+          "derivative": -0.00039988003554409374
+        },
+        {
+          "d": 6,
+          "logReturn": -0.19833344905979186,
+          "dimension": 0.39333425908782466,
+          "derivative": -0.0002777199193132601
+        },
+        {
+          "d": 7,
+          "logReturn": -0.19857150145111707,
+          "dimension": 0.39428629729677284,
+          "derivative": -0.00020405040039009337
+        },
+        {
+          "d": 8,
+          "logReturn": -0.19875004882472264,
+          "dimension": 0.39500039058431424,
+          "derivative": -0.00015623169157068933
+        },
+        {
+          "d": 9,
+          "logReturn": -0.19888892318055063,
+          "dimension": 0.39555582988139953,
+          "derivative": -0.0001234453599834283
+        },
+        {
+          "d": 10,
+          "logReturn": -0.1990000249988881,
+          "dimension": 0.39600019998666847,
+          "derivative": -0.00009999250055538547
+        },
+        {
+          "d": 11,
+          "logReturn": -0.1990909278731009,
+          "dimension": 0.3963637866183193,
+          "derivative": -0.00008263950581284193
+        },
+        {
+          "d": 12,
+          "logReturn": -0.1991666811338027,
+          "dimension": 0.39666678240204956,
+          "derivative": -0.00006944082773149493
+        }
+      ]
+    },
+    {
+      "s": 1,
+      "values": [
+        {
+          "d": 1,
+          "logReturn": -1.1760064585170478,
+          "dimension": 1.2089013681439746,
+          "derivative": -0.5715557744450604
+        },
+        {
+          "d": 2,
+          "logReturn": -1.5281712829856404,
+          "dimension": 2.2144401364138626,
+          "derivative": -0.21047560738935456
+        },
+        {
+          "d": 3,
+          "logReturn": -1.6754933628404534,
+          "dimension": 2.7356430349271217,
+          "derivative": -0.1025572817922975
+        },
+        {
+          "d": 4,
+          "logReturn": -1.7538011232580746,
+          "dimension": 3.0300015496767947,
+          "derivative": -0.05970008710491931
+        },
+        {
+          "d": 5,
+          "logReturn": -1.8019651619295307,
+          "dimension": 3.215584751128017,
+          "derivative": -0.03883455727310442
+        },
+        {
+          "d": 6,
+          "logReturn": -1.8344766533275172,
+          "dimension": 3.3424243377259186,
+          "derivative": -0.027210747410759684
+        },
+        {
+          "d": 7,
+          "logReturn": -1.8578651779062874,
+          "dimension": 3.434324097937859,
+          "derivative": -0.020100446991051152
+        },
+        {
+          "d": 8,
+          "logReturn": -1.875484917492922,
+          "dimension": 3.5038659923282776,
+          "derivative": -0.015443990166097904
+        },
+        {
+          "d": 9,
+          "logReturn": -1.889229954637719,
+          "dimension": 3.5582766496947857,
+          "derivative": -0.01223240331003625
+        },
+        {
+          "d": 10,
+          "logReturn": -1.9002488945865772,
+          "dimension": 3.6019867577043567,
+          "derivative": -0.009925551573439884
+        },
+        {
+          "d": 11,
+          "logReturn": -1.9092780508051568,
+          "dimension": 3.6378580337868773,
+          "derivative": -0.008213548537428922
+        },
+        {
+          "d": 12,
+          "logReturn": -1.9168108976547242,
+          "dimension": 3.6678187411667666,
+          "derivative": -0.006908460589278437
+        }
+      ]
+    },
+    {
+      "s": 10,
+      "values": [
+        {
+          "d": 1,
+          "logReturn": -2.4103895717557267,
+          "dimension": 1.013179684407711,
+          "derivative": -1.9037997295518712
+        },
+        {
+          "d": 2,
+          "logReturn": -4.114055833762609,
+          "dimension": 2.0560069618061645,
+          "derivative": -1.5430261764297633
+        },
+        {
+          "d": 3,
+          "logReturn": -5.541126370881324,
+          "dimension": 3.135592982632975,
+          "derivative": -1.324443293188279
+        },
+        {
+          "d": 4,
+          "logReturn": -6.78127289670986,
+          "dimension": 4.264674518236581,
+          "derivative": -1.1622339093978922
+        },
+        {
+          "d": 5,
+          "logReturn": -7.875136022422689,
+          "dimension": 5.459095559017961,
+          "derivative": -1.0291176485827416
+        },
+        {
+          "d": 6,
+          "logReturn": -8.845406189222432,
+          "dimension": 6.723997153245335,
+          "derivative": -0.9139012687666273
+        },
+        {
+          "d": 7,
+          "logReturn": -9.707359789033758,
+          "dimension": 8.046287868505429,
+          "derivative": -0.8120308363972918
+        },
+        {
+          "d": 8,
+          "logReturn": -10.473290630431771,
+          "dimension": 9.400130096447594,
+          "derivative": -0.7216531977759968
+        },
+        {
+          "d": 9,
+          "logReturn": -11.154165934569395,
+          "dimension": 10.756334505054031,
+          "derivative": -0.6417776313380422
+        },
+        {
+          "d": 10,
+          "logReturn": -11.760064585170477,
+          "dimension": 12.089013681439747,
+          "derivative": -0.5715557744450604
+        },
+        {
+          "d": 11,
+          "logReturn": -12.300196232291018,
+          "dimension": 13.37844615103033,
+          "derivative": -0.5100884687978048
+        },
+        {
+          "d": 12,
+          "logReturn": -12.782844323877207,
+          "dimension": 14.61137380090435,
+          "derivative": -0.45642978528541933
+        }
+      ]
+    },
+    {
+      "s": 100,
+      "values": [
+        {
+          "d": 1,
+          "logReturn": -3.5674706457765315,
+          "dimension": 1.0012562993425898,
+          "derivative": -3.0668424961052367
+        },
+        {
+          "d": 2,
+          "logReturn": -6.4405346201148355,
+          "dimension": 2.005050797932494,
+          "derivative": -2.719004610574294
+        },
+        {
+          "d": 3,
+          "logReturn": -9.050705353832775,
+          "dimension": 3.0114228334833473,
+          "derivative": -2.5149979790303676
+        },
+        {
+          "d": 4,
+          "logReturn": -11.489697992512781,
+          "dimension": 4.020413048600895,
+          "derivative": -2.3698728670530835
+        },
+        {
+          "d": 5,
+          "logReturn": -13.801065693238218,
+          "dimension": 5.032063465459742,
+          "derivative": -2.2570067921016697
+        },
+        {
+          "d": 6,
+          "logReturn": -16.01045631757639,
+          "dimension": 6.046417567145338,
+          "derivative": -2.1645412556672867
+        },
+        {
+          "d": 7,
+          "logReturn": -18.134813365121616,
+          "dimension": 7.063520386539586,
+          "derivative": -2.086150453121689
+        },
+        {
+          "d": 8,
+          "logReturn": -20.186175960006043,
+          "dimension": 8.083418603793596,
+          "derivative": -2.0180583322636556
+        },
+        {
+          "d": 9,
+          "logReturn": -22.17354275128633,
+          "dimension": 9.106160653641183,
+          "derivative": -1.957829158273971
+        },
+        {
+          "d": 10,
+          "logReturn": -24.103895717557265,
+          "dimension": 10.13179684407711,
+          "derivative": -1.9037997295518712
+        },
+        {
+          "d": 11,
+          "logReturn": -25.98280996370523,
+          "dimension": 11.16037948828501,
+          "derivative": -1.8547836563238842
+        },
+        {
+          "d": 12,
+          "logReturn": -27.81483982741971,
+          "dimension": 12.191963052188214,
+          "derivative": -1.8099048584438004
+        }
+      ]
+    }
+  ],
+  "gravity": [
+    {
+      "cutoff": 2,
+      "I0": 17.423454496939936,
+      "I1": 5.016363394366508,
+      "I2": 1.4718973387412744,
+      "EHMinimal": -0.002647207691131822,
+      "EHConformal": 0,
+      "EHXiOneThird": 0.002647207691131822,
+      "cosmological": -0.055167657274011475,
+      "RiemannSquared": -0.000025891385514109883
+    },
+    {
+      "cutoff": 4,
+      "I0": 18808.357213345374,
+      "I1": 1550.7798384629707,
+      "I2": 137.77410043752573,
+      "EHMinimal": -0.8183690041757373,
+      "EHConformal": 0,
+      "EHXiOneThird": 0.8183690041757373,
+      "cosmological": -59.552656725751724,
+      "RiemannSquared": -0.0024235130089563257
+    },
+    {
+      "cutoff": 8,
+      "I0": 1183055.701647349,
+      "I1": 28608.139705309197,
+      "I2": 847.3705863261372,
+      "EHMinimal": -15.09693008722546,
+      "EHConformal": 0,
+      "EHXiOneThird": 15.09693008722546,
+      "cosmological": -3745.8938751789315,
+      "RiemannSquared": -0.014905658123310067
+    },
+    {
+      "cutoff": 16,
+      "I0": 28620574.737343535,
+      "I1": 196608.45159935785,
+      "I2": 2028.7915326110112,
+      "EHMinimal": -103.75313036528237,
+      "EHConformal": 0,
+      "EHXiOneThird": 103.75313036528237,
+      "cosmological": -90620.95340348867,
+      "RiemannSquared": -0.035687423515225726
+    },
+    {
+      "cutoff": 32,
+      "I0": 514497220.9455535,
+      "I1": 951786.4879557447,
+      "I2": 3382.784032615207,
+      "EHMinimal": -502.27152882531107,
+      "EHConformal": 0,
+      "EHXiOneThird": 502.27152882531107,
+      "cosmological": -1629045.8564655269,
+      "RiemannSquared": -0.05950480593593287
+    },
+    {
+      "cutoff": 64,
+      "I0": 8490848208.191753,
+      "I1": 4063400.8793226033,
+      "I2": 4784.578350068824,
+      "EHMinimal": -2144.315555761887,
+      "EHConformal": 0,
+      "EHXiOneThird": 2144.315555761887,
+      "cosmological": -26884462.205669105,
+      "RiemannSquared": -0.08416304542681889
+    }
+  ],
+  "logdet": 3139.4971023490416
+}
