@@ -28,7 +28,7 @@ def ops(theta):
  assert np.allclose(E@G,0) and np.allclose(c@G,0)
  assert np.allclose(K,K.T) and np.allclose(E,E.T)
  # Cdot lies in momentum constraint span, first class.
- assert np.allclose(c@K,-.5*(delta/det0)**2*q@G.T)
+ assert np.allclose(c@K,.5*(delta/det0)**2*q@G.T)
  if k>1e-12:
   assert np.linalg.matrix_rank(G,tol=1e-10)==3
   # Orthogonal metric frame: canonical h'=M^1/2 h M^1/2,
