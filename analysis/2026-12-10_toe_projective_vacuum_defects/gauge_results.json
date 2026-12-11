@@ -1,0 +1,87 @@
+{
+  "admissibility": {
+    "C": 8.32842712474619,
+    "g": 0.7430443218209931,
+    "L": 128,
+    "eps": 0.0001,
+    "lower": 0.22290546952273227,
+    "best": {
+      "L": 68,
+      "eps": 0.00021735083019205136
+    },
+    "degree": {
+      "minus2": 1,
+      "zero": -2,
+      "minus4": 0
+    },
+    "rootSU2": {
+      "spin10": {
+        "doublets": 4,
+        "singlets": 8,
+        "indexForDegree1": -4
+      },
+      "E6": {
+        "doublets": 6,
+        "singlets": 15,
+        "indexForDegree1": -6
+      }
+    }
+  },
+  "winding": [
+    {
+      "L": 5,
+      "T": 3,
+      "m0": -2,
+      "mw": 1,
+      "matrix": 3000,
+      "index": -1,
+      "gap": 0.10481169241116817,
+      "plaquette": 0.658845199827289,
+      "hermiticity": 0
+    },
+    {
+      "L": 5,
+      "T": 3,
+      "m0": -4,
+      "mw": 1,
+      "matrix": 3000,
+      "index": 0,
+      "gap": 0.9738304877451825,
+      "plaquette": 0.17057084643488352,
+      "hermiticity": 0
+    },
+    {
+      "L": 3,
+      "T": 3,
+      "m0": -2,
+      "mw": 1,
+      "matrix": 648,
+      "index": 0,
+      "gap": 0.23906456650458335,
+      "plaquette": 1.098231492866503,
+      "hermiticity": 0
+    },
+    {
+      "L": 4,
+      "T": 3,
+      "m0": -2,
+      "mw": 1,
+      "matrix": 1536,
+      "index": 0,
+      "gap": 0.06860068467162206,
+      "plaquette": 0.874683277745393,
+      "hermiticity": 0
+    },
+    {
+      "L": 5,
+      "T": 3,
+      "m0": 0,
+      "mw": 1,
+      "matrix": 3000,
+      "index": 2,
+      "gap": 0.3223436234050288,
+      "plaquette": 0.8321222705229109,
+      "hermiticity": 0
+    }
+  ]
+}
