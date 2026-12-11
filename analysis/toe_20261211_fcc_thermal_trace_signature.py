@@ -26,7 +26,18 @@ t=k[:,:,None]*(n@R.T)[:,None,:];u=np.sin(t/2)
 for improved in [False,True]:
  E=np.sqrt(np.sum((u*(1+u*u/6+3*u**4/40) if improved else u)**2,axis=2))
  for T in [.025,.035,.05,.07,.1]:
-  x=E/T;U=np.sum(weights*E/np.expm1(x));P=-T*np.sum(weights*np.log(-np.expm1(-x)))
+  x=E/T;xx=k/T
+  # Subtract the continuum integrand at the same quadrature points to
+  # suppress absolute quadrature error; its excluded BZ tail is exponentially
+  # small for these temperatures (accounted separately by radial integral).
+  from scipy.special import gammaincc
+  # Bose expansion exact tail: integral_R^infty k³ exp(-j k/T),
+  # and pressure log series with integral k² exp(-j k/T)/j.
+  js=np.arange(1,30);tailU=np.sum(aw[:,None]*6*T**4/js**4*gammaincc(4,rmax[:,None]*js/T))/(4*np.pi**3)
+  tailP=np.sum(aw[:,None]*2*T**4/js**4*gammaincc(3,rmax[:,None]*js/T))/(4*np.pi**3)
+  dU=np.sum(weights*(E/np.expm1(x)-k/np.expm1(xx)))-tailU
+  dP=-T*np.sum(weights*(np.log(-np.expm1(-x))-np.log(-np.expm1(-xx))))-tailP
+  U=np.pi**2/15*T**4+dU;P=np.pi**2/45*T**4+dP
   U0=np.pi**2/15*T**4;P0=U0/3
   lead=coef*T**6 if improved else 5*zeta(6)/zeta(4)*T*T
   print('improved',improved,'T',T,'u/U0-1',U/U0-1,'P/P0-1',P/P0-1,'ratio leading',(U/U0-1)/lead,'trace/U0',(U-3*P)/U0)
