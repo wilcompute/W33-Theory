@@ -5,7 +5,9 @@ import json, os, io, contextlib
 from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 with contextlib.redirect_stdout(io.StringIO()):
-    exec(open(os.path.join(HERE, 'explore_pass12854c_full_dictionary.py')).read().split("# W(3,3) point = the 9 planes")[0])
+    _src = open(os.path.join(HERE, 'explore_pass12854c_full_dictionary.py')).read().split("# W(3,3) point = the 9 planes")[0]
+    _src = _src.replace("json.dump(res, open(os.path.join(ROOT, 'data', 'explore_pass12854c_full_dictionary.json'), 'w'), indent=1)", "")
+    exec(_src)
 p = iso[0]; P = obj[p]
 trace_p = [t for t in tri if t not in P]
 res = {'trace_planes_of_p': len(trace_p)}
