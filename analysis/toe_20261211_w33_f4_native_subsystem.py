@@ -68,7 +68,7 @@ for u in it.product([0,1],repeat=len(C)):
  if np.array_equal((H@H+H)%2,np.eye(8,dtype=int)):Hs.append(H)
 assert len(Hs)==2
 H,H2=Hs
-assert np.array_equal(H2,H@H%2) and np.array_equal(H@B,B@H2.T%2)
+assert np.array_equal(H2,H@H%2) and np.array_equal(H@B%2,B@H2.T%2)
 assert np.array_equal(np.sum((Q@H%2@B%2)*Q,axis=1)%2,q)
 assert np.array_equal((H@B+B@H.T)%2,B)
 # On CSS logical space (V,V), two orthogonal symplectic 8-spaces
