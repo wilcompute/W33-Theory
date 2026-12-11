@@ -1,0 +1,179 @@
+
+  ###########################################################################
+  #  The C++ Orbifolder                                                     #
+  #  Version: 1.2                                                           #
+  #  by H.P. Nilles, S. Ramos-Sanchez, P.K.S. Vaudrevange and A. Wingerter  #
+  ###########################################################################
+
+
+  Load orbifolds from file "su9/models_wl.txt".
+  3.00 W_1 x W_3 = 1.33 = 0 mod 2 failed!
+  3.00 W_1 x W_4 = 1.33 = 0 mod 2 failed!
+  3.00 W_2 x W_3 = 1.33 = 0 mod 2 failed!
+  3.00 W_2 x W_4 = 1.33 = 0 mod 2 failed!
+
+  Warning in bool COrbifoldGroup::LoadOrbifoldGroup(...): Orbifold group ill-defined.
+
+  3.00 W_1 x W_1 = 3.33 = 0 mod 2 failed!
+  3.00 W_1 x W_2 = 3.33 = 0 mod 2 failed!
+  3.00 W_2 x W_2 = 3.33 = 0 mod 2 failed!
+
+  Warning in bool COrbifoldGroup::LoadOrbifoldGroup(...): Orbifold group ill-defined.
+
+  2 orbifolds loaded.
+
+/> 
+  44 commands loaded from file "/tmp/tmp.jI3MNWfpiS".
+
+/> @print(=== MODEL SEWL1 ===)
+=== MODEL SEWL1 ===
+/> @print enter
+
+/> cd SEWL1
+/SEWL1> cd gauge group
+/SEWL1/gauge group> print gauge group
+
+  Gauge group in vev-configuration "TestConfig1": SU(3) x SU(3) x SU(3) x SU(3) and E_8
+
+/SEWL1/gauge group> print U1 generators
+
+  Number of U(1) generators is zero.
+
+/SEWL1/gauge group> cd ..
+/SEWL1> cd spectrum
+/SEWL1/spectrum> print summary
+
+  Gauge group in vev-configuration "TestConfig1": SU(3) x SU(3) x SU(3) x SU(3) and E_8
+
+    3 (  3, -3, -3,  1,  1)_l 
+    9 (  1, -3, -3,  1,  1)_l 
+    9 (  1,  1,  3,  3,  1)_l 
+    9 (  1,  3,  1, -3,  1)_l 
+   27 ( -3,  1,  1,  1,  1)_l 
+    9 (  3,  1, -3,  1,  1)_l 
+    9 (  1,  1,  3, -3,  1)_l 
+    9 ( -3,  1,  1,  3,  1)_l 
+   27 (  1,  3,  1,  1,  1)_l 
+    9 (  3, -3,  1,  1,  1)_l 
+    9 (  1,  3,  1,  3,  1)_l 
+    9 ( -3,  1,  1, -3,  1)_l 
+   27 (  1,  1,  3,  1,  1)_l 
+
+/SEWL1/spectrum> cd ..
+/SEWL1> cd ..
+/> @print(=== MODEL SEWL2same ===)
+=== MODEL SEWL2same ===
+/> @print enter
+
+/> cd SEWL2same
+/SEWL2same> cd gauge group
+/SEWL2same/gauge group> print gauge group
+
+  Gauge group in vev-configuration "TestConfig1": SU(3) x SU(3) x SU(3) x SU(3) and E_8
+
+/SEWL2same/gauge group> print U1 generators
+
+  Number of U(1) generators is zero.
+
+/SEWL2same/gauge group> cd ..
+/SEWL2same> cd spectrum
+/SEWL2same/spectrum> print summary
+
+  Gauge group in vev-configuration "TestConfig1": SU(3) x SU(3) x SU(3) x SU(3) and E_8
+
+    3 (  3, -3, -3,  1,  1)_l 
+    9 (  1, -3, -3,  1,  1)_l 
+    9 (  1,  1,  3,  3,  1)_l 
+    9 (  1,  3,  1, -3,  1)_l 
+   27 ( -3,  1,  1,  1,  1)_l 
+    9 (  3,  1, -3,  1,  1)_l 
+    9 (  1,  1,  3, -3,  1)_l 
+    9 ( -3,  1,  1,  3,  1)_l 
+   27 (  1,  3,  1,  1,  1)_l 
+    9 (  3, -3,  1,  1,  1)_l 
+    9 (  1,  3,  1,  3,  1)_l 
+    9 ( -3,  1,  1, -3,  1)_l 
+   27 (  1,  1,  3,  1,  1)_l 
+
+/SEWL2same/spectrum> cd ..
+/SEWL2same> cd ..
+/> @print(=== MODEL SEWL2 ===)
+=== MODEL SEWL2 ===
+/> @print enter
+
+/> cd SEWL2
+
+  Orbifold "SEWL2" not known.
+
+/> cd gauge group
+
+  Orbifold "gauge group" not known.
+
+/> print gauge group
+  bash: print gauge group: parameters not known.
+
+/> print U1 generators
+  bash: print U1 generators: parameters not known.
+
+/> cd ..
+
+  Orbifold ".." not known.
+
+/> cd spectrum
+
+  Orbifold "spectrum" not known.
+
+/> print summary
+  bash: print summary: parameters not known.
+
+/> cd ..
+
+  Orbifold ".." not known.
+
+/> cd ..
+
+  Orbifold ".." not known.
+
+/> @print(=== MODEL SEWL1h ===)
+=== MODEL SEWL1h ===
+/> @print enter
+
+/> cd SEWL1h
+
+  Orbifold "SEWL1h" not known.
+
+/> cd gauge group
+
+  Orbifold "gauge group" not known.
+
+/> print gauge group
+  bash: print gauge group: parameters not known.
+
+/> print U1 generators
+  bash: print U1 generators: parameters not known.
+
+/> cd ..
+
+  Orbifold ".." not known.
+
+/> cd spectrum
+
+  Orbifold "spectrum" not known.
+
+/> print summary
+  bash: print summary: parameters not known.
+
+/> cd ..
+
+  Orbifold ".." not known.
+
+/> cd ..
+
+  Orbifold ".." not known.
+
+/> 
+  Do you really want to quit? Type "yes" to quit or "no" to continue.
+
+/> 
+  End.
+

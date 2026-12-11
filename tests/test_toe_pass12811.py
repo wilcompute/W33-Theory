@@ -827,3 +827,21 @@ def test_pass12857_bargmann_chirality_home_run():
     g = load("explore_pass12857g_reflections_are_antiunitary.json")
     assert g["kind_by_det"] == {"antiunitary,-1": 25920, "unitary,+1": 25920}
     assert g["reflections"] == {"antiunitary": 36} and g["sign_character_is_chirality"]
+
+def test_pass12858_berry_law_flags_chirality():
+    a = load("explore_pass12858a_chirality_cocycle_flags.json")
+    assert a["sign(Im D) * chi"] == {"1": 2880, "-1": 360}
+    assert a["(|arg D|, on hyperbolic line)"] == {"30,False": 2880, "90,True": 360}
+    assert not a["minus1_in_WE6"] and a["minus1_fixes_all_iso_points"] and a["det_w0"] == 1
+    assert a["orbit_sizes"] == [40, 160] and a["stabiliser_order_160"] == 324 and a["is_flag"]
+
+def test_pass12858_cycle_test_and_orbifolds():
+    b = load("explore_pass12858b_cycle_test_and_orbifolds.json")
+    assert b["cycle_test"][0]["shots_5sigma"] == 675
+    assert b["SE_Q0_SU9"]["SU9a"]["gauge"] == "SU(9) and SO(14) and U(1)"
+    assert "3 (84,  1) q=(0)" in b["SE_Q0_SU9"]["SU9a"]["spectrum"] and "27 (-9,  1) q=(12)" in b["SE_Q0_SU9"]["SU9a"]["spectrum"]
+    assert b["one_wilson_line"]["SEWL1"]["gauge"] == "SU(3) x SU(3) x SU(3) x SU(3) and E_8"
+    assert b["two_wilson_lines_W2_13"]["gauge"].startswith("SU(3) x SU(3) x SU(3) and SO(14)")
+    n = b["W2_13_U1_neutral_reps"]
+    assert any(s.startswith("3 (1,  3, -3,  1)") for s in n) and any(s.startswith("3 (-3,  1,  3,  1)") for s in n) and any(s.startswith("3 (3, -3,  1,  1)") for s in n)
+    assert b["two_WL_scan"]["SU3^3xSO14xU1^3_with_cyclic_3_generations"] == 10
