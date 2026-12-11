@@ -1111,3 +1111,15 @@ def test_pass12879_symmetry_design_game():
     assert b["ks_game_classical_value"] == 0.975 and abs(b["herald_probability"] - 2 / 3) < 1e-6
     assert b["heralded_strange_state_fidelity_vs_eps"]["0.1"] > 0.99
     assert b["best"]["Vcb"] < 0.01 and 0.15 < b["best"]["Vus"] < 0.3
+
+def test_pass12880_fermat_sicpovm_gauss():
+    a = load("explore_pass12880a_css_fermat_sicpovm.json")
+    assert not a["css_commutes"] and a["iso_hyp_intersection_sizes"] == [0, 1] and a["rank_HX"] == 25
+    assert a["fermat_27_lines_on_surface"] and a["plane_w0_meeting_points"] == 9 and a["lines_through_each_point"] == [3]
+    assert a["points_on_fermat_curve"] and a["points_are_hesse_base_points"] and a["three_lines_through_flex_coplanar"]
+    assert a["SIC_in_stabiliser_frame_are_flexes"] and a["partners_form_tight_frame_on_qutrit"]
+    b = load("explore_pass12880b_ckm23_game_gauss.json")
+    assert b["ks_game_noise"]["visibility_threshold"] == 0.9333
+    assert b["central_charge_mod8"] == {"A2": 2.0, "E6": 6.0} and b["quotient_matches_E6_discriminant"]
+    assert b["tetracode_isotropic_selfdual"] and b["A2^4_central_charge_mod8"] == 0.0
+    assert all(v["inside"] for v in b["distillation_margin"].values())

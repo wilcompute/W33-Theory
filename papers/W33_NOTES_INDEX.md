@@ -47,3 +47,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | Witting symmetry group = unitary 3-design, not 4 (frame potentials 1, 2, 6, 25); Pauli symmetries {II, XY, YI, ZY} | analysis/explore_pass12879a_symmetry_colouring_design.py |
 | Witting KS pseudo-telepathy game: classical value 0.975 (ILP), quantum 1 | analysis/explore_pass12879b_ckm_strange_ksgame.py |
 | heralded strange states: probability 2/3, fidelity 0.9966 at eps = 0.1 | analysis/explore_pass12879b_ckm_strange_ksgame.py |
+| Witting complement = hyperplane section of the Fermat cubic surface: 27 lines -> 9 flexes x 3 (tritangent planes); SIC vectors = Hesse-pencil base points | analysis/explore_pass12880a_css_fermat_sicpovm.py |
+| 27 partners project to a tight frame 6*1_3 on p^perp: the Hesse SIC-POVM | analysis/explore_pass12880a_css_fermat_sicpovm.py |
+| no CSS code from iso/hyperbolic lines (intersections 0 or 1); incidence 2-rank 25 | analysis/explore_pass12880a_css_fermat_sicpovm.py |
+| Gauss sums: A2 c=2, E6 c=6, A2^3+repetition = E6 discriminant, A2^4+tetracode c = 0 mod 8 | analysis/explore_pass12880b_ckm23_game_gauss.py |

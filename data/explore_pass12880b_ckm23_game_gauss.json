@@ -1,0 +1,141 @@
+{
+ "ckm_23_grid": [
+  {
+   "delta_d": 0.005,
+   "t23": 0.0,
+   "Vus": 0.0677,
+   "Vcb": 0.0,
+   "Vub": 0.0,
+   "log_err": 14.702
+  },
+  {
+   "delta_d": 0.005,
+   "t23": 0.02,
+   "Vus": 0.0689,
+   "Vcb": 0.0197,
+   "Vub": 0.00126,
+   "log_err": 1.296
+  },
+  {
+   "delta_d": 0.005,
+   "t23": 0.04,
+   "Vus": 0.0688,
+   "Vcb": 0.0392,
+   "Vub": 0.00249,
+   "log_err": 0.705
+  },
+  {
+   "delta_d": 0.005,
+   "t23": 0.06,
+   "Vus": 0.0701,
+   "Vcb": 0.059,
+   "Vub": 0.00412,
+   "log_err": 0.712
+  },
+  {
+   "delta_d": 0.01,
+   "t23": 0.0,
+   "Vus": 0.1324,
+   "Vcb": 0.0,
+   "Vub": 0.0,
+   "log_err": 14.41
+  },
+  {
+   "delta_d": 0.01,
+   "t23": 0.02,
+   "Vus": 0.1303,
+   "Vcb": 0.0196,
+   "Vub": 0.00239,
+   "log_err": 0.746
+  },
+  {
+   "delta_d": 0.01,
+   "t23": 0.04,
+   "Vus": 0.1415,
+   "Vcb": 0.0396,
+   "Vub": 0.00517,
+   "log_err": 0.364
+  },
+  {
+   "delta_d": 0.01,
+   "t23": 0.06,
+   "Vus": 0.1335,
+   "Vcb": 0.0581,
+   "Vub": 0.00744,
+   "log_err": 0.683
+  },
+  {
+   "delta_d": 0.015,
+   "t23": 0.0,
+   "Vus": 0.186,
+   "Vcb": 0.0,
+   "Vub": 0.0,
+   "log_err": 14.262
+  },
+  {
+   "delta_d": 0.015,
+   "t23": 0.02,
+   "Vus": 0.2012,
+   "Vcb": 0.019,
+   "Vub": 0.00366,
+   "log_err": 0.388
+  },
+  {
+   "delta_d": 0.015,
+   "t23": 0.04,
+   "Vus": 0.2016,
+   "Vcb": 0.0374,
+   "Vub": 0.00757,
+   "log_err": 0.399
+  },
+  {
+   "delta_d": 0.015,
+   "t23": 0.06,
+   "Vus": 0.2067,
+   "Vcb": 0.0575,
+   "Vub": 0.01186,
+   "log_err": 0.691
+  }
+ ],
+ "ckm_23_best": {
+  "delta_d": 0.01,
+  "t23": 0.04,
+  "Vus": 0.1415,
+  "Vcb": 0.0396,
+  "Vub": 0.00517,
+  "log_err": 0.364
+ },
+ "note_ckm": "with a pure 2-3 rotation and a 1-2 rotation the third angle V_ub arises only as their product (V_us V_cb ~ 0.009)",
+ "ks_game_noise": {
+  "classical": 0.975,
+  "maximally_mixed_win": 0.625,
+  "visibility_threshold": 0.9333
+ },
+ "distillation_margin": {
+  "0.1": {
+   "fidelity": 0.99661,
+   "depolarising_equivalent": 0.0051,
+   "golay_threshold": 0.38,
+   "inside": true
+  },
+  "0.2": {
+   "fidelity": 0.98661,
+   "depolarising_equivalent": 0.0201,
+   "golay_threshold": 0.38,
+   "inside": true
+  }
+ },
+ "central_charge_mod8": {
+  "A2": 2.0,
+  "E6": 6.0
+ },
+ "A2^3_glue_isotropic": true,
+ "A2^3_glue_quotient_q_values": [
+  0.0,
+  0.666667,
+  0.666667
+ ],
+ "quotient_matches_E6_discriminant": true,
+ "tetracode_isotropic_selfdual": true,
+ "A2^4_central_charge_mod8": 0.0
+}
