@@ -1,0 +1,92 @@
+{
+ "texture_singular_values_eps0.1": {
+  "(1,0,0)": [
+   1.0,
+   0.1,
+   0.1
+  ],
+  "(1,1,1)": [
+   1.2,
+   0.9,
+   0.9
+  ],
+  "(1,w,w^2)": [
+   1.2,
+   0.9,
+   0.9
+  ]
+ },
+ "symmetric_alignments_give_degenerate_pair": true,
+ "random_vev_search_best_ratios": [
+  1.0,
+  0.2885,
+  0.002418
+ ],
+ "random_vev_search_log_distance": 8.29,
+ "switch_expectation": [
+  -0.5,
+  -0.866025
+ ],
+ "switch_shots": [
+  {
+   "visibility": 1.0,
+   "P_Y": 0.067,
+   "shots_5sigma": 34
+  },
+  {
+   "visibility": 0.9,
+   "P_Y": 0.1103,
+   "shots_5sigma": 42
+  },
+  {
+   "visibility": 0.8,
+   "P_Y": 0.1536,
+   "shots_5sigma": 53
+  }
+ ],
+ "collinear_rays_available": 12,
+ "tetracode_selfdual": true,
+ "AME(4,3)_two_site_marginals_maximally_mixed": {
+  "(0, 1)": true,
+  "(0, 2)": true,
+  "(0, 3)": true,
+  "(1, 2)": true,
+  "(1, 3)": true,
+  "(2, 3)": true
+ },
+ "is_AME": true,
+ "L": [
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   1
+  ]
+ ],
+ "pauli_map_symplectic": true,
+ "pauli_map_projective_order": 2,
+ "pauli_map_fixed_W33_points": 0,
+ "pauli_map_pairs_collinear": {
+  "True": 16,
+  "False": 24
+ },
+ "tetracode_shortenings_are_[3,1,3]_repetition_up_to_signs": true,
+ "27_blocks_form_coset_of_shortened_code": true,
+ "golay_generator_divides_x11-1": true,
+ "golay": {
+  "n_words": 729,
+  "weight_enumerator": {
+   "0": 1,
+   "6": 264,
+   "9": 440,
+   "12": 24
+  },
+  "selfdual": true
+ },
+ "golay_projection_onto_5_coords_full": true,
+ "golay_words_supported_in_4_coords": 0,
+ "M12_order_divisible_by_PSp43": false,
+ "2M12_order_divisible_by_PSp43": false
+}

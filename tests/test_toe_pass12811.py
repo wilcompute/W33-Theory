@@ -873,3 +873,18 @@ def test_pass12860_third_wilson_line():
     b = load("explore_pass12860b_third_wilson_line.json")
     assert b["consistent"] == 45 and len(b["SU3^3_survivors"]) == 3
     assert b["cyclic_generations_in_survivors"] == [1] and b["exotics_remain_chiral"]
+
+def test_pass12861_textures_switch_ame_ladder():
+    a = load("explore_pass12861a_textures_switch_ame_ladder.json")
+    assert a["symmetric_alignments_give_degenerate_pair"] and a["random_vev_search_log_distance"] > 1
+    assert a["switch_expectation"] == [-0.5, -0.866025] and a["switch_shots"][0]["shots_5sigma"] == 34
+    assert a["tetracode_selfdual"] and a["is_AME"] and a["pauli_map_symplectic"]
+    assert a["pauli_map_projective_order"] == 2 and a["pauli_map_fixed_W33_points"] == 0
+    assert a["pauli_map_pairs_collinear"] == {"True": 16, "False": 24}
+    assert a["tetracode_shortenings_are_[3,1,3]_repetition_up_to_signs"] and a["27_blocks_form_coset_of_shortened_code"]
+    assert a["golay"]["weight_enumerator"] == {"0": 1, "6": 264, "9": 440, "12": 24} and a["golay_words_supported_in_4_coords"] == 0
+    assert not a["M12_order_divisible_by_PSp43"] and not a["2M12_order_divisible_by_PSp43"]
+
+def test_pass12861_z3z3_scan():
+    b = load("explore_pass12861b_z3z3_scan.json")
+    assert b["consistent"] == 98 and b["models_with_cyclic_trinification"] == 3 and b["clean_three_generation_models"] == 0
