@@ -27,6 +27,15 @@ for q,p in zip(Q,perm):
  phasecounts[('constant' if np.allclose(r,1) else 'nonconstant')]+=1
  if not np.allclose(r,1):assert max(abs(r**4-1))>1e-8
 print('monomial phase counts',phasecounts,'nonconstant cube-root ratios obstruct Clifford in any relabeling of this frame basis',flush=True)
+# Stronger obstruction: a diagonal frame rephasing leaves eigenphases at
+# fixed points unchanged. Find one group element with unequal fixed phases.
+witness=[]
+for k,q in enumerate(Q):
+ p=perm[k];fixed=np.where(p==np.arange(8))[0]
+ if len(fixed)>1 and max(abs((q[fixed,fixed]/q[fixed[0],fixed[0]])**4-1))>1e-8:
+  witness.append((k,fixed.tolist(),q[fixed,fixed].tolist()))
+assert witness
+print('fixed-frame phase-ratio obstruction (invariant under diagonal rephasing)',witness[0],flush=True)
 # Character-projected carrier basis, Frob-normalized isometries.
 vs=[sum(U[k]@v@D[tuple(Ra[k])].conj().T*chi(k).conjugate() for k in h)/len(h) for v in maps]
 u,s,_=np.linalg.svd(np.stack([v.flatten() for v in vs],axis=1),full_matrices=False)
