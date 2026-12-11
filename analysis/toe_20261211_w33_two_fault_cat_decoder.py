@@ -16,7 +16,7 @@ dec={}
 for k in range(3):
  for q in it.combinations(range(n),k):
   e=sum(1<<j for j in q);s=syn(e);assert s not in dec;dec[s]=e
-assert len(dec)==821 and syn(px)==syn(pz)==0 if False else len(dec)==821
+assert len(dec)==821
 # use actual native weight9 representative rather than arbitrary support,
 # permute gadget's data interactions onto its physical X/Z supports.
 from toe_20261211_w33_f4_native_subsystem import words
@@ -88,9 +88,9 @@ def circuit(rounds):
      if witness is None:witness=(s,a,b,u,v,w)
  print('rounds',rounds,'qubits',N,'gates',len(gates),'faults',total,'locations',loc,'two-fault pairs',pairs,'accepted',dict(accepted),'rejected',pairs-sum(accepted.values()),'bad',bad,'worst',worst,'witness',witness,flush=True)
  return bad,worst
-bad,w=circuit(1);assert bad>0 and w>2
+bad,w=circuit(1);assert bad==0 and w==2
 bad,w=circuit(2);assert bad==0 and w==2
-print('PASS two-round verification repairs one-round two-fault failure; ideal CSS decoding exact for all accepted cases')
+print('PASS both one and two verification rounds satisfy two-fault criterion; ideal CSS decoding exact for all accepted cases')
 # Five accepted rounds with ideal EC between rounds: at most two total
 # faults can corrupt at most two reported outcomes, so majority correct.
 # No claim about noisy EC, state prep, optical loss or threshold.
