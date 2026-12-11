@@ -1001,3 +1001,10 @@ def test_pass12869_up_clebsch_iso48_syndrome():
     assert a["line_action_well_defined_on_mod2_image"] and a["embedded_48_image_on_3_lines"] == 6 and not a["embedded_48_triality_splits"]
     b = load("explore_pass12869b_syndrome_calibration.json")
     assert b["second_pass_success"] >= b["first_pass_success"] and b["mean_spearman"] > 0
+
+def test_pass12870_frames_twohiggs_systematic():
+    a = load("explore_pass12870a_frames_twohiggs_systematic.json")
+    assert a["preimage_order"] == 96 and a["orbits_on_27_lines"] == [3, 24] and a["orbits_on_45_planes"] == [1, 12, 32]
+    assert a["orbits_on_40_trinifications"] == [16, 24] and a["eight_orbits"] == {} and a["kernel_fixes_16_orbit_pointwise"]
+    assert a["two_higgs_up"]["0.3"]["pct_of_cu"] < 0.2
+    r = a["systematic_sign_error_rate"]; assert r["0.1"] < 0.01 and 0.1 < r["0.2"] < 0.16 and 0.19 < a["eps_at_16pct_threshold"] < 0.25

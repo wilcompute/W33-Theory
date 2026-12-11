@@ -1,0 +1,58 @@
+{
+ "preimage_order": 96,
+ "orbits_on_27_lines": [
+  3,
+  24
+ ],
+ "orbits_on_24_D4_roots": [
+  24
+ ],
+ "orbits_on_72_roots": [
+  24,
+  48
+ ],
+ "orbits_on_45_planes": [
+  1,
+  12,
+  32
+ ],
+ "orbits_on_40_trinifications": [
+  16,
+  24
+ ],
+ "eight_orbits": {},
+ "mod2_kernel_nontrivial_elements": 1,
+ "kernel_pairs_16_orbit": 16,
+ "pairs_are_2_element": false,
+ "kernel_fixes_16_orbit_pointwise": true,
+ "two_higgs_up": {
+  "0.0": {
+   "median": 2.174,
+   "pct_of_cu": 0.056
+  },
+  "0.01": {
+   "median": 2.213,
+   "pct_of_cu": 0.05
+  },
+  "0.03": {
+   "median": 2.176,
+   "pct_of_cu": 0.05
+  },
+  "0.1": {
+   "median": 2.025,
+   "pct_of_cu": 0.06
+  },
+  "0.3": {
+   "median": 1.36,
+   "pct_of_cu": 0.13
+  }
+ },
+ "systematic_sign_error_rate": {
+  "0.05": 0.0,
+  "0.1": 0.0034,
+  "0.15": 0.0457,
+  "0.2": 0.1294,
+  "0.25": 0.2051
+ },
+ "eps_at_16pct_threshold": 0.22
+}
