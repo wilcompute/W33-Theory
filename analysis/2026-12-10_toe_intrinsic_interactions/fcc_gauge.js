@@ -1,0 +1,18 @@
+function gauge(){
+let R=n=>Array.from({length:n},(_,i)=>i),m=5,N=m**3,mod=x=>(x%m+m)%m,coord=x=>[x%m,Math.floor(x/m)%m,Math.floor(x/m**2)],idx=a=>a.reduce((s,x,i)=>s+mod(x)*m**i,0),shift=(x,d)=>idx(coord(x).map((a,i)=>a+d[i])),add=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],co=a=>[a[0],-a[1]],sc=(a,s)=>a.map(x=>x*s),sum=a=>a.reduce(add,[0,0]),zero=[0,0],one=[1,0],I=[0,1],eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],ck=(x,m)=>{if(!x)throw Error(m)},phase=k=>[[1,0],[0,1],[-1,0],[0,-1]][(k%4+4)%4];
+let X=[[zero,one],[one,zero]],Y=[[zero,[0,-1]],[I,zero]],Z=[[one,zero],[zero,[-1,0]]],Id=[[one,zero],[zero,one]],kron=(A,B)=>R(4).map(i=>R(4).map(j=>mul(A[i>>1][j>>1],B[i%2][j%2]))),alpha=[X,Y,Z].map(a=>kron(X,a)),beta=kron(Z,Id),mv=(A,v)=>A.map(a=>sum(a.map((x,i)=>mul(x,v[i])))),dot=(a,b)=>sum(a.map((x,i)=>mul(co(x),b[i]))),directions=[];
+for(let i of R(3))for(let j of R(i))for(let s of [-1,1])directions.push(R(3).map(k=>k===i?1:k===j?s:0));
+let links=[],map=new Map();for(let x of R(N))for(let d of directions){let y=shift(x,d),u=phase((x*13+y*7+Math.floor(x/7))%4),i=links.length;links.push({x,y,u});map.set(x+","+y,[i,1]);map.set(y+","+x,[i,-1])}
+let psi=R(N).map(x=>R(4).map(j=>[(x+3*j)%7-3,(2*x+j)%5-2])),g=R(N).map(x=>phase(x+Math.floor(x/3))),psiG=psi.map((a,x)=>a.map(v=>mul(g[x],v))),paths=[];
+for(let {x,y} of links){let d=directions.find(d=>shift(x,d)===y),M=R(4).map(i=>R(4).map(j=>add(sc(beta[i][j],-24),sum(alpha.map((A,k)=>mul([0,-16*d[k]],A[i][j]))))));paths.push({p:[x,y],M})}
+for(let x of R(N))for(let i of R(3))for(let j of R(3))if(i!==j)for(let s of [-1,1]){let a=R(3).map(k=>k===i?1:k===j?s:0),b=R(3).map(k=>k===i?1:k===j?-s:0);paths.push({p:[x,shift(x,a),shift(shift(x,a),b)],M:alpha[i].map(a=>a.map(v=>mul([0,-1],v)))})}
+function run(psi,transform){let Hpsi=psi.map(a=>mv(beta,a).map(x=>sc(x,288))),J=links.map(()=>0),covChecks=0;for(let {p,M} of paths){let U=one,refs=[];for(let k=1;k<p.length;k++){let [i,s]=map.get(p[k-1]+","+p[k]);refs.push([i,s]);let {x,y,u}=links[i];if(transform)u=mul(mul(g[x],u),co(g[y]));U=mul(U,s===1?u:co(u))}
+let x=p[0],y=p.at(-1),h=M.map(a=>a.map(v=>mul(U,v))),q=mv(h,psi[y]),r=mv(R(4).map(i=>R(4).map(j=>co(h[j][i]))),psi[x]);Hpsi[x]=Hpsi[x].map((v,i)=>add(v,q[i]));Hpsi[y]=Hpsi[y].map((v,i)=>add(v,r[i]));let j=-2*dot(psi[x],q)[1];for(let [i,s] of refs)J[i]+=s*j}
+let div=R(N).map(()=>0);for(let [i,{x,y}] of links.entries()){div[x]+=J[i];div[y]-=J[i]}let dt=psi.map((a,x)=>2*dot(a,Hpsi[x])[1]);ck(dt.every((x,i)=>x===-div[i]),"continuity");return {Hpsi,J,dt}}
+let a=run(psi,false),b=run(psiG,true);ck(b.Hpsi.every((v,x)=>v.every((z,i)=>eq(z,mul(g[x],a.Hpsi[x][i])))),"gauge covariance");ck(a.J.every((x,i)=>x===b.J[i]),"current gauge");
+let triangles=[];for(let x of R(N)){let nbr=links.flatMap(l=>l.x===x?[l.y]:l.y===x?[l.x]:[]).filter(y=>y>x);for(let y of nbr)for(let z of nbr)if(z>y&&map.has(y+","+z))triangles.push([x,y,z])}
+let flux=(t,transform)=>{let v=one;for(let j of R(3)){let [i,s]=map.get(t[j]+","+t[(j+1)%3]);let {x,y,u}=links[i];if(transform)u=mul(mul(g[x],u),co(g[y]));v=mul(v,s===1?u:co(u))}return v};
+ck(triangles.every(t=>eq(flux(t,false),flux(t,true))),"flux");let F=triangles.reduce((s,t)=>s+1-flux(t,false)[0],0),curlGrad=triangles.every(t=>t.reduce((s,x,i)=>s+(t[(i+1)%3]**2-x*x),0)===0);
+return {period:m,sites:N,links:links.length,pathTerms:paths.length,triangles:triangles.length,integerHamiltonianScale:144,gaugeCovarianceSpinorChecks:4*N,currentChecks:links.length,continuityChecks:N,totalChargeDerivative:a.dt.reduce((s,x)=>s+x,0),triangleFluxChecks:triangles.length,magneticEnergy:F,curlGradientZero:curlGrad}
+}
+console.log(JSON.stringify(gauge(),null,2));
