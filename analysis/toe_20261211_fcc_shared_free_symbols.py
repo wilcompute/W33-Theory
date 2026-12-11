@@ -44,7 +44,11 @@ for th in it.product([0,.2,1.4,np.pi],repeat=3):
 print('63 momenta: scalar K, 2 Maxwell, 2 TT and 2 dispersive incidence bands exactly match')
 # Speed diagnostic: sample physical wavevector group gradient from reciprocal
 # coordinates. Finite differences, not a certified global extremum.
-def w(th):return np.sqrt(max(symbols(th)[4],0))
+def w(th):
+ a=np.sin(th/2);q=2*a*(1+a*a/6+3*a**4/40)
+ t=(th[:,None]-th[None,:])/2;u=np.sin(t)
+ g=g0*np.cos(t)*(1+u*u/2+3*u**4/8);d=np.linalg.det(g)
+ return np.sqrt(max(d**3*(q@np.linalg.solve(g,q))/64,0))
 maxv=(0,None)
 for th in it.product(np.linspace(-np.pi,np.pi,17,endpoint=False),repeat=3):
  th=np.array(th);eps=1e-5
