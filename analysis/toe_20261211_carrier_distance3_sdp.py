@@ -18,8 +18,10 @@ for j,(a,b) in enumerate(pairs):
 T=J.T@S@J
 print('two-copy symmetric spectrum',np.linalg.eigvalsh(T)[:10],flush=True)
 # Explicit real-block SDP, avoiding complex partial_transpose
-# canonicalization. A previous complex formulation returned a bound
-# greater than the known feasible pure upper bound, so it was rejected.
+# canonicalization. The earlier unconstrained least-squares residual
+# combined normalization penalty with the compression objective. It is
+# NOT a normalized pure-state upper bound. Normalize explicitly below.
+# Both complex and real-block PPT formulations agree near 4/3.
 from scipy.sparse import coo_matrix
 from scipy.optimize import least_squares
 from toe_20261211_all_frame_exact_carrier import fun,jac
