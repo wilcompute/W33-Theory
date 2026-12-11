@@ -1,0 +1,17 @@
+{
+  "dimension": 512,
+  "exactOrthonormalityChecks": 131328,
+  "nonzeroEntries": 3200,
+  "squaredMagnitudeCensus": {
+    "1": 128,
+    "0.0625": 2048,
+    "0.25": 1024
+  },
+  "rowMagnitudePatterns": {
+    "{\"0.0625\":8,\"0.25\":2}": 128,
+    "{\"0.25\":2,\"0.0625\":8}": 128,
+    "{\"0.25\":4}": 128,
+    "{\"1\":1}": 128
+  },
+  "nonPowerOfTwoSupportRows": 256
+}
