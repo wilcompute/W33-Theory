@@ -51,3 +51,5 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | 27 partners project to a tight frame 6*1_3 on p^perp: the Hesse SIC-POVM | analysis/explore_pass12880a_css_fermat_sicpovm.py |
 | no CSS code from iso/hyperbolic lines (intersections 0 or 1); incidence 2-rank 25 | analysis/explore_pass12880a_css_fermat_sicpovm.py |
 | Gauss sums: A2 c=2, E6 c=6, A2^3+repetition = E6 discriminant, A2^4+tetracode c = 0 mod 8 | analysis/explore_pass12880b_ckm23_game_gauss.py |
+| E8 at a Witting state: 240 = 6 (A2 of p) + 72 (E6 from the 12 orthogonal states) + 162 (27 partners); meet/skew = E6 weight inner products (-2/3 / 1/3) | analysis/explore_pass12881a_e8_hessian_phase_space.py |
+| stabiliser image on p^perp = Hessian group 216 (qutrit Clifford); MUBs = AG(2,3) striations; no invariant cubic | analysis/explore_pass12881a_e8_hessian_phase_space.py |

@@ -1123,3 +1123,11 @@ def test_pass12880_fermat_sicpovm_gauss():
     assert b["central_charge_mod8"] == {"A2": 2.0, "E6": 6.0} and b["quotient_matches_E6_discriminant"]
     assert b["tetracode_isotropic_selfdual"] and b["A2^4_central_charge_mod8"] == 0.0
     assert all(v["inside"] for v in b["distillation_margin"].values())
+
+def test_pass12881_e8_hessian_phase_space():
+    a = load("explore_pass12881a_e8_hessian_phase_space.json")
+    assert a["E6_count"] == 72 and a["E6_orthogonal_to_A2"] and a["E6_rank"] == 6 and a["E6_reflection_closed"]
+    assert a["partner_lifts"] == 162 and a["partner_projection_norms"] == [1.333333] and a["distinct_projections"] == 54
+    assert a["weight_inner_product_vs_meet"] == {"-0.66667,meet": 135, "0.33333,skew": 216} and a["meet_skew_is_E6_weight_relation"]
+    assert a["image_is_hessian_216"] and a["MUBs_are_AG23_striations"]
+    assert a["hessian_invariant_dims"]["3"] == 0 and a["TY_Z3_orbits_on_flexes_plane_x3=0"] == [1, 1, 1, 3, 3]
