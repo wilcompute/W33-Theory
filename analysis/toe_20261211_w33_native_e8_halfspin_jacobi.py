@@ -46,7 +46,7 @@ assert np.array_equal(B.reshape(120,-1).astype(np.int16)@B.reshape(120,-1).T,128
 # Verify pure-spinor Jacobi Fierz tensor, block by first index.
 # F_ijkl=sum_a B_aij B_akl. Identity F_ijkl+F_jkil+F_kijl=0.
 for i in range(128):
- t=np.zeros((128,128,128),dtype=np.int8)
+ t=np.zeros((128,128,128),dtype=np.int16)
  for a in range(120):
   j=np.flatnonzero(B[a,i])[0];t[j]+=B[a,i,j]*B[a]
  assert not np.any(t+t.transpose(1,2,0)-t.transpose(1,0,2)),i
