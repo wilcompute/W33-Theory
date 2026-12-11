@@ -54,7 +54,7 @@ Yp=y+CC/AA*z;Xp=AA*x+BB*Yp+(DD-2*BB*CC/AA)*z
 kap=EE-DD*CC/AA+BB*CC**2/AA**2
 assert s.simplify(F-z*(Xp*Yp+kap*z*z))==0
 k=s.symbols('k');f=z*(x*y+k*z*z)
-H=s.hessian(f,(x,y,z));assert s.expand(H.det())==2*z*(x*y-3*k*z*z)
+H=s.hessian(f,(x,y,z));assert s.expand(H.det()-2*z*(x*y-3*k*z*z))==0
 print('filtered cubic normal form z(xy+k z²); Hessian determinant',s.factor(H.det()))
 print('two GL3 types: three lines k=0 or line plus smooth conic k!=0; k not computed, no Wilson-resolved physical masses')
 print('PASS exact common hidden/visible chamber and filtered cubic normal form; no SM vacuum, HYM metric or local Bianchi solution')
