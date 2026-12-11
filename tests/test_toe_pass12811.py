@@ -1016,3 +1016,13 @@ def test_pass12871_mod3_equivariance_c6_up():
     assert a["C6_subgroups"] == 4 and a["C6_fixed_vectors_in_D4mod2"] == [1, 1, 1, 1]
     assert a["C6_preimage_order"] == 12 and a["C6_preimage_fixed_lines"] == [] and a["C6_preimage_fixed_roots"] == 0
     assert all(v["pct_cu"] < 0.1 for v in a["rank_one_direction_vs_c"].values())
+
+def test_pass12872_parallel_s3_map_antisym():
+    a = load("explore_pass12872a_parallel_s3_map_antisym.json")
+    assert a["W33_points_sign_even"] == 40 and a["cycle_preserves_signed_N"] and a["reversal_preserves_signed_N"]
+    assert a["S3_preserves_W33_points"] and a["generated_group_order"] == 6 and sum(a["S3_orbits_on_40_points"]) == 40
+    assert a["line_points_are_W33_points"] and a["S3_action_on_line_points"] == [1, 3, 3, 3]
+    assert a["map_kernel_dim"] == 0
+    c = a["corrections_by_S3_rep"]
+    assert all(c[k]["pct_cu"] <= 0.05 for k in ("symmetric doublet", "antisymmetric doublet", "sign"))
+    assert c["generic non-symmetric"]["pct_cu"] > 0.15 and c["generic non-symmetric"]["pct_cd"] > 0.9

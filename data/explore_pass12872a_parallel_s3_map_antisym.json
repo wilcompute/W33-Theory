@@ -1,0 +1,67 @@
+{
+ "partitions": 200,
+ "W33_points_sign_even": 40,
+ "cycle_preserves_signed_N": true,
+ "reversal_preserves_signed_N": true,
+ "S3_preserves_W33_points": true,
+ "generated_group_order": 6,
+ "S3_orbits_on_40_points": [
+  1,
+  1,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  6,
+  6,
+  6
+ ],
+ "line_points_are_W33_points": true,
+ "S3_action_on_line_points": [
+  1,
+  3,
+  3,
+  3
+ ],
+ "explicit_equivariant_map": [
+  "e0 -> 1*e0^e1 + 1*e0^e2",
+  "e1 -> 2*e0^e1 + 1*e1^e2",
+  "e2 -> 2*e0^e2 + 2*e1^e2"
+ ],
+ "map_kernel_dim": 0,
+ "corrections_by_S3_rep": {
+  "symmetric doublet": {
+   "median": 2.174,
+   "pct_cu": 0.048,
+   "pct_cd": 0.664,
+   "pct_27cl": 0.501
+  },
+  "antisymmetric doublet": {
+   "median": 4.12,
+   "pct_cu": 0.021,
+   "pct_cd": 0.295,
+   "pct_27cl": 0.208
+  },
+  "sign": {
+   "median": 3.57,
+   "pct_cu": 0.003,
+   "pct_cd": 0.24,
+   "pct_27cl": 0.094
+  },
+  "sym doublet + antisym doublet": {
+   "median": 2.126,
+   "pct_cu": 0.05,
+   "pct_cd": 0.696,
+   "pct_27cl": 0.517
+  },
+  "generic non-symmetric": {
+   "median": 1.029,
+   "pct_cu": 0.22,
+   "pct_cd": 0.954,
+   "pct_27cl": 0.896
+  }
+ }
+}
