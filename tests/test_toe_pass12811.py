@@ -1099,3 +1099,15 @@ def test_pass12878_hankel_tight_search():
     g1 = next(g for g in b["hankel_ckm_grid"] if g["delta_u"] == 0 and g["delta_d"] == 0.01); assert 0.1 < g1["Vus"] < 0.3 and g1["Vcb"] < 0.001
     assert b["witting_tight"] and abs(b["levenstein_bound_mu2"] - 1 / 3) < 1e-6
     assert b["walk_search_first_window_t_le_20"]["max_success"] > 0.9
+
+def test_pass12879_symmetry_design_game():
+    a = load("explore_pass12879a_symmetry_colouring_design.json")
+    assert a["symmetry_permutations"] == 51840 and a["unitary_projective"] == 25920
+    assert a["unitary_frame_potentials"]["3"] == 6.0 and a["unitary_frame_potentials"]["4"] == 25.0
+    assert a["total_orthogonal_movers"] == 36 and not a["four_mutually_moving_symmetries_found"]
+    assert a["stabiliser_unitary_order"] == 648 and a["kernel_on_4_lines"] == 54 and a["kernel_element_orders"]["3"] == 26
+    assert a["paulis_preserving_witting"] == ["II", "XY", "YI", "ZY"]
+    b = load("explore_pass12879b_ckm_strange_ksgame.json")
+    assert b["ks_game_classical_value"] == 0.975 and abs(b["herald_probability"] - 2 / 3) < 1e-6
+    assert b["heralded_strange_state_fidelity_vs_eps"]["0.1"] > 0.99
+    assert b["best"]["Vcb"] < 0.01 and 0.15 < b["best"]["Vus"] < 0.3

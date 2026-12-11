@@ -1,0 +1,37 @@
+{
+ "affine_planes": 39,
+ "plane_minus_point_sets": 351,
+ "all_plane_minus_point_uncolourable": false,
+ "full_planes_uncolourable": false,
+ "symmetry_permutations": 51840,
+ "unitary_projective": 25920,
+ "total_orthogonal_movers": 36,
+ "four_mutually_moving_symmetries_found": false,
+ "lifted_unitaries": 25920,
+ "unitary_frame_potentials": {
+  "1": 1.0,
+  "2": 2.0,
+  "3": 6.0,
+  "4": 25.0
+ },
+ "unitary_t_design": {
+  "1": "True",
+  "2": "True",
+  "3": "True",
+  "4": "False"
+ },
+ "stabiliser_unitary_order": 648,
+ "kernel_on_4_lines": 54,
+ "kernel_element_orders": {
+  "1": 1,
+  "2": 9,
+  "3": 26,
+  "6": 18
+ },
+ "paulis_preserving_witting": [
+  "II",
+  "XY",
+  "YI",
+  "ZY"
+ ]
+}

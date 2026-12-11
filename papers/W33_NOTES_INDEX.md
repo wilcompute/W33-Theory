@@ -43,3 +43,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | Witting = tight 3-design and Levenstein-optimal packing (mu^2 = 1/3); 360 projected SIC rays = 3-design | analysis/explore_pass12878a_..., explore_pass12878b_... |
 | democratic Hankel point: exact up/down alignment (CKM = 1); delta_d ~ 0.01 gives V_us ~ 0.2, V_cb ~ 0 | analysis/explore_pass12878b_hankel_ckm_tight_search.py |
 | quantum walk search on W(3,3): 0.957 at t = 10.4 ~ pi sqrt(N)/2 | analysis/explore_pass12878b_hankel_ckm_tight_search.py |
+| stabiliser of a Witting state: 648, kernel on its 4 lines = 3^{1+2} x 2 (point-stabiliser structure) | analysis/explore_pass12879a_symmetry_colouring_design.py |
+| Witting symmetry group = unitary 3-design, not 4 (frame potentials 1, 2, 6, 25); Pauli symmetries {II, XY, YI, ZY} | analysis/explore_pass12879a_symmetry_colouring_design.py |
+| Witting KS pseudo-telepathy game: classical value 0.975 (ILP), quantum 1 | analysis/explore_pass12879b_ckm_strange_ksgame.py |
+| heralded strange states: probability 2/3, fidelity 0.9966 at eps = 0.1 | analysis/explore_pass12879b_ckm_strange_ksgame.py |
