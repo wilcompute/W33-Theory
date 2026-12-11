@@ -1,0 +1,357 @@
+{
+  "quantum_gauge": {
+    "vertices": 4,
+    "links": 6,
+    "trianglePlaquettes": 4,
+    "unconstrainedStates": 2916,
+    "physicalStates": 108,
+    "gaussTransitionChecks": 1188,
+    "staticElectricMinimum": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "samples": [
+      {
+        "g": 0,
+        "energy": -2.9999999999999933,
+        "residual": 6.0141919739519285e-15,
+        "matterProbability": [
+          0.25000000000000017,
+          0.25000000000000017,
+          0.25000000000000017,
+          0.25000000000000017
+        ],
+        "meanElectricFlux": 4.000000000000002
+      },
+      {
+        "g": 0.1,
+        "energy": -2.6051391587968076,
+        "residual": 9.529599711838227e-11,
+        "matterProbability": [
+          0.25002622832706695,
+          0.249991257224311,
+          0.249991257224311,
+          0.249991257224311
+        ],
+        "meanElectricFlux": 3.8950319888785834
+      },
+      {
+        "g": 0.5,
+        "energy": -1.1566437298779308,
+        "residual": 9.715308484567206e-11,
+        "matterProbability": [
+          0.2556580204254922,
+          0.24811399319150276,
+          0.24811399319150276,
+          0.24811399319150274
+        ],
+        "meanElectricFlux": 3.285949253864838
+      },
+      {
+        "g": 1,
+        "energy": 0.17925106417733302,
+        "residual": 9.355772905714918e-11,
+        "matterProbability": [
+          0.32627577054600326,
+          0.22457474315133225,
+          0.22457474315133222,
+          0.22457474315133222
+        ],
+        "meanElectricFlux": 2.0017974548819852
+      },
+      {
+        "g": 2,
+        "energy": 1.3171839216541112,
+        "residual": 8.66660079058187e-11,
+        "matterProbability": [
+          0.6041735226628326,
+          0.13194215911238907,
+          0.13194215911238905,
+          0.13194215911238905
+        ],
+        "meanElectricFlux": 0.63233486003492
+      },
+      {
+        "g": 4,
+        "energy": 2.000580791495893,
+        "residual": 8.754033161200614e-11,
+        "matterProbability": [
+          0.8488572477463829,
+          0.05038091741787261,
+          0.050380917417872595,
+          0.050380917417872595
+        ],
+        "meanElectricFlux": 0.18597705816718746
+      },
+      {
+        "g": 8,
+        "energy": 2.3885484798945065,
+        "residual": 8.577151249118525e-11,
+        "matterProbability": [
+          0.95587227744714,
+          0.014709240850953539,
+          0.014709240850953539,
+          0.014709240850953539
+        ],
+        "meanElectricFlux": 0.050330164996721466
+      }
+    ]
+  },
+  "quantum_exchange_step": {
+    "physicalStates": 108,
+    "magneticCyclesPerFace": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "hoppingPairsPerLayer": [
+      54,
+      54,
+      54
+    ],
+    "samples": [
+      {
+        "steps": 4,
+        "normError": 1.9984014443252818e-15,
+        "inverseError": 4.383968653862238e-15,
+        "referenceError": 0.03672235279750726,
+        "matterProbability": [
+          0.15488041276531245,
+          0.27801651455385734,
+          0.28218811662646565,
+          0.2849149560543685
+        ]
+      },
+      {
+        "steps": 8,
+        "normError": 1.7763568394002505e-15,
+        "inverseError": 4.855599877827901e-15,
+        "referenceError": 0.009137012194492544,
+        "matterProbability": [
+          0.15463555325986825,
+          0.28087168137281243,
+          0.2819135275295432,
+          0.28257923783778
+        ]
+      },
+      {
+        "steps": 16,
+        "normError": 6.8833827526759706e-15,
+        "inverseError": 1.3991046782858846e-14,
+        "referenceError": 0.002281527524858405,
+        "matterProbability": [
+          0.154579820107913,
+          0.28157802059230375,
+          0.28183837450347765,
+          0.28200378479631927
+        ]
+      },
+      {
+        "steps": 32,
+        "normError": 1.4432899320127035e-14,
+        "inverseError": 3.1053224842164765e-14,
+        "referenceError": 0.0005701149637842802,
+        "matterProbability": [
+          0.15456621127114828,
+          0.2817541125800819,
+          0.28181919369647856,
+          0.28186048245232015
+        ]
+      },
+      {
+        "steps": 64,
+        "normError": 1.7985612998927536e-14,
+        "inverseError": 3.741249336117464e-14,
+        "referenceError": 0.00014241419710241793,
+        "matterProbability": [
+          0.15456282905361116,
+          0.281798104377079,
+          0.28181437418624017,
+          0.2818246923830333
+        ]
+      },
+      {
+        "steps": 128,
+        "normError": 3.1308289294429414e-14,
+        "inverseError": 5.936806896842843e-14,
+        "referenceError": 0.000035498509289475384,
+        "matterProbability": [
+          0.15456198474422098,
+          0.2818091003701852,
+          0.2818131677929492,
+          0.2818157470925821
+        ]
+      }
+    ],
+    "exactGaugePreservation": "Each substep acts entirely in the physical Gauss sector; electric phase, magnetic 3-cycle, and hopping 2-cycle unitary."
+  },
+  "compact_syndrome": {
+    "n": 44,
+    "k": 10,
+    "checkWeights": {
+      "X": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        22
+      ],
+      "Z": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    "distinctSingleErrorSyndromes": 111,
+    "singleErrorPaulis": 132,
+    "checkLevelHistories": 36176,
+    "residualCorrectableHistories": 1109,
+    "maxRounds": 4,
+    "checks": 34,
+    "X": [
+      "3",
+      "c",
+      "30",
+      "c0",
+      "300",
+      "c00",
+      "3000",
+      "c000",
+      "30000",
+      "c0000",
+      "300000",
+      "c00000",
+      "3000000",
+      "c000000",
+      "30000000",
+      "c0000000",
+      "300000000",
+      "c00000000",
+      "3000000000",
+      "c000000000",
+      "30000000000",
+      "c0000000000",
+      "55555555555"
+    ],
+    "Z": [
+      "f0f00300300",
+      "f0030ccc000",
+      "3f00c3c0000",
+      "3ccc0c00c00",
+      "f000f003c00",
+      "cfc0300c000",
+      "30c0c00c0cc",
+      "c0033c33",
+      "303030c3c0",
+      "c000c30c033",
+      "3c0c000f30"
+    ]
+  },
+  "verified_cat": [
+    {
+      "weight": 2,
+      "kind": "X",
+      "locations": 14,
+      "faults": 210,
+      "accepted": 173,
+      "rejected": 37,
+      "reportFlips": 91,
+      "maxAcceptedHookModuloCheck": 1,
+      "idleFaults": 114
+    },
+    {
+      "weight": 2,
+      "kind": "Z",
+      "locations": 14,
+      "faults": 210,
+      "accepted": 173,
+      "rejected": 37,
+      "reportFlips": 91,
+      "maxAcceptedHookModuloCheck": 1,
+      "idleFaults": 114
+    },
+    {
+      "weight": 12,
+      "kind": "X",
+      "locations": 104,
+      "faults": 7385,
+      "accepted": 6108,
+      "rejected": 1277,
+      "reportFlips": 3346,
+      "maxAcceptedHookModuloCheck": 1,
+      "idleFaults": 6579
+    },
+    {
+      "weight": 12,
+      "kind": "Z",
+      "locations": 104,
+      "faults": 7385,
+      "accepted": 6108,
+      "rejected": 1277,
+      "reportFlips": 3346,
+      "maxAcceptedHookModuloCheck": 1,
+      "idleFaults": 6579
+    },
+    {
+      "weight": 22,
+      "kind": "X",
+      "locations": 194,
+      "faults": 24460,
+      "accepted": 20543,
+      "rejected": 3917,
+      "reportFlips": 11301,
+      "maxAcceptedHookModuloCheck": 1,
+      "idleFaults": 22944
+    },
+    {
+      "weight": 22,
+      "kind": "Z",
+      "locations": 194,
+      "faults": 24460,
+      "accepted": 20543,
+      "rejected": 3917,
+      "reportFlips": 11301,
+      "maxAcceptedHookModuloCheck": 1,
+      "idleFaults": 22944
+    }
+  ],
+  "compact_gate_decoder": {
+    "gates": 176,
+    "faultTypes": 11088,
+    "pauliExpansionTerms": 92400,
+    "maxTermsPerFault": 16,
+    "distinctSyndromes": 9197,
+    "degenerateConsistentTerms": 83204,
+    "zeroSyndromeTrivial": true,
+    "decoderEntries": 9197
+  }
+}
