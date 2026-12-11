@@ -1,0 +1,2 @@
+# Triple ranks and equivariance of quaternary partial spread
+Exact F4 row insertion gives span and every triple containing root carrier0. Transport all kernel basis vectors under the actual lifted PSL generators and outer dilation, allowing direct or conjugate F4 representation according to which charged eigenbasis is used (results record both). Transitive action certifies full triple census by multiplying rooted counts by171/3. Low-rank witnesses frozen. No claim full automorphism group or quantum code.
