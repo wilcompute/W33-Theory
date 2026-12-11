@@ -5,7 +5,7 @@ Uses previous certified D4 symmetry group; no phase lift or FT claim.
 import numpy as np,itertools as it
 from collections import Counter
 from toe_20261211_exceptional_geometry_qec import S,B,pairs
-M=np.array(sorted({tuple(np.rint(np.linalg.solve(B,a@B/2)).astype(int).flat%2) for a in S})).reshape(-1,4,4)
+M=np.array(sorted({tuple(np.rint(np.linalg.solve(B,a@B/2)).astype(int).flatten()%2) for a in S})).reshape(-1,4,4)
 n=len(M);assert n==48
 lookup={tuple(m.flat):i for i,m in enumerate(M)}
 e=lookup[tuple(np.eye(4,dtype=int).flat)]
