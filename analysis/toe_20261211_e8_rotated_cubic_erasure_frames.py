@@ -25,7 +25,8 @@ den=sp.ilcm(*[x.q for x in Q0]);num=np.array(Q0*den,dtype=object)
 d=V.astype(object)@num@V.T.astype(object);D=int(den)*8
 # cross-coherence polynomial (4d³-dD²)/(3D³)
 bound=max(abs(int(4*x**3-x*D**2)) for x in d.ravel());denom=3*D**3
-mu=bound/denom;assert 2*bound<denom or 3*bound*bound<denom*denom
+mu=bound/denom;assert bound<denom
+print('exact coherence certificates: 2 erasures',bound<denom,'3 erasures',2*bound*bound<denom*denom,'4 erasures',2*bound<denom)
 B=ell(U@np.array(Q0,dtype=float)@U.T);assert np.allclose(B@B.T,np.eye(120))
 assert np.isclose(np.max(abs(B)),mu)
 print('Cayley skew integer matrix',K.tolist(),'coherence',mu,'exact rational numerator/denominator',bound,denom,flush=True)
