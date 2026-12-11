@@ -1,0 +1,59 @@
+{
+ "inputs": {
+  "JUNO": [
+   0.3092,
+   0.0087
+  ],
+  "NuFIT6": [
+   0.307,
+   0.0115
+  ],
+  "naive_combination": [
+   0.3084,
+   0.00694
+  ],
+  "s13sq": 0.02195,
+  "s23sq": 0.561
+ },
+ "patterns": {
+  "GR1 (A5, tan=1/phi)": {
+   "sin2_th12": 0.27639,
+   "th12_deg": 31.717,
+   "pull_JUNO": 3.77,
+   "pull_NuFIT": 2.66,
+   "pull_combined": 4.61,
+   "cos_delta_from_sum_rule(-1s,central,+1s)": [
+    0.269,
+    0.323,
+    0.377
+   ],
+   "delta_deg_central": 71.1
+  },
+  "GR2 (cos=phi/2)": {
+   "sin2_th12": 0.34549,
+   "th12_deg": 36.0,
+   "pull_JUNO": -4.17,
+   "pull_NuFIT": -3.35,
+   "pull_combined": -5.35,
+   "cos_delta_from_sum_rule(-1s,central,+1s)": [
+    -0.316,
+    -0.257,
+    -0.2
+   ],
+   "delta_deg_central": 104.9
+  },
+  "TBM (reference)": {
+   "sin2_th12": 0.33333,
+   "th12_deg": 35.264,
+   "pull_JUNO": -2.77,
+   "pull_NuFIT": -2.29,
+   "pull_combined": -3.59,
+   "cos_delta_from_sum_rule(-1s,central,+1s)": [
+    -0.213,
+    -0.155,
+    -0.098
+   ],
+   "delta_deg_central": 98.9
+  }
+ }
+}

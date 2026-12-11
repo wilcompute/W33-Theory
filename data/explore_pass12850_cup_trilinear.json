@@ -1,0 +1,73 @@
+{
+ "vertices": 242,
+ "edges": 1562,
+ "faces": 2640,
+ "tetrahedra": 1320,
+ "euler": 0,
+ "b1": 10,
+ "spectral_gap": 0.4806841327668123,
+ "tau_norm": 0.03941067749165487,
+ "tau_antisymmetry_defect": 2.9924509356191956e-17,
+ "generator_sign": [
+  -1,
+  -1,
+  -1,
+  -1
+ ],
+ "tau_equivariance_defect": 3.744689421909317e-17,
+ "A5_block_dims": [
+  3,
+  3,
+  4
+ ],
+ "tau_block_norms": {
+  "3 x 3 x 3": 0.016938,
+  "3 x 3 x 3'": 0.0,
+  "3 x 3 x 4": 0.0,
+  "3 x 3' x 3'": 0.0,
+  "3 x 3' x 4": 0.007882,
+  "3 x 4 x 4": 0.007402,
+  "3' x 3' x 3'": 0.012165,
+  "3' x 3' x 4": 0.0,
+  "3' x 4 x 4": 0.013918,
+  "4 x 4 x 4": 0.0
+ },
+ "tau_333_over_epsilon": 0.006915074027079977,
+ "tau_333_is_multiple_of_epsilon": true,
+ "Y_3x3prime_h4_singular_values": [
+  [
+   0.003239,
+   0.002087,
+   0.000827
+  ],
+  [
+   0.003248,
+   0.002174,
+   0.00051
+  ],
+  [
+   0.00357,
+   0.00145,
+   0.000829
+  ],
+  [
+   0.002883,
+   0.002242,
+   0.00148
+  ]
+ ],
+ "Y_3x3prime_generic_h4_singular_values": [
+  0.002456,
+  0.000988,
+  0.000225
+ ],
+ "detY_cubic_fit_residual": 2.0117032497289633e-21,
+ "dim_A5_invariant_cubics_on_4": 1,
+ "detY_A5_invariance_defect": 1.4233085836599883e-14,
+ "min_sigma2_over_sigma1": 0.24999999999999792,
+ "random_higgs_median_ratios": [
+  0.5461,
+  0.1626
+ ],
+ "random_higgs_min_s3_over_s1": 0.000313
+}

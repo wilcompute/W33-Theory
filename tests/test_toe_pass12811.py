@@ -539,3 +539,44 @@ def test_pass12849_untwisted_kY_bound():
 def test_pass12849_gap_H1_11cell_torsion_free():
     txt = open(os.path.join(ROOT, "analysis", "gap", "pass12849_hyperbolic_homology.out")).read().replace(" ", "").replace("\n", "")
     assert "order:=1320" in txt and "ab:=[0,0,0,0,0,0,0,0,0,0]" in txt
+
+def test_pass12850_cup_trilinear_and_clebsch():
+    c = load("explore_pass12850_cup_trilinear.json")
+    assert c["euler"] == 0 and c["b1"] == 10 and c["tau_norm"] > 1e-3 and c["tau_antisymmetry_defect"] < 1e-12
+    assert c["tau_equivariance_defect"] < 1e-12 and c["generator_sign"] == [-1, -1, -1, -1]
+    n = c["tau_block_norms"]
+    assert n["4 x 4 x 4"] == 0 and n["3 x 3 x 4"] == 0 and n["3 x 3' x 4"] > 0 and c["tau_333_is_multiple_of_epsilon"]
+    assert c["dim_A5_invariant_cubics_on_4"] == 1 and c["detY_A5_invariance_defect"] < 1e-9
+    assert abs(c["min_sigma2_over_sigma1"] - 0.25) < 1e-6
+    x = load("explore_pass12850f_clebsch_extremes.json")
+    assert x["min_s2_over_s1"]["A5_orbit_size"] == 10 and x["min_s2_over_s1"]["stabiliser_order_mod_sign"] == 6
+    assert x["max_s3_over_s1"]["A5_orbit_size"] == 5 and x["max_s3_over_s1"]["singular_values_normalised"] == [1.0, 1.0, 1.0]
+    m = load("explore_pass12850g_cup_mod2_check.json")
+    assert m["dim_H1_F2"] == 10 and m["matches_parallel"]
+
+def test_pass12850_golden_ratio_vs_juno():
+    g = load("explore_pass12850b_golden_ratio_mixing.json")["patterns"]
+    gr1 = g["GR1 (A5, tan=1/phi)"]
+    assert abs(gr1["sin2_th12"] - 0.27639) < 1e-5 and gr1["pull_JUNO"] > 3.5 and gr1["pull_combined"] > 4.5
+    assert abs(gr1["cos_delta_from_sum_rule(-1s,central,+1s)"][1] - 0.323) < 1e-3
+    assert g["GR2 (cos=phi/2)"]["pull_combined"] < -5
+
+def test_pass12850_hidden_fractional_charges():
+    h = load("explore_pass12850c_hidden_charges.json")["23/21"]
+    assert h["every_candidate_has_fractional_root"] and h["min_fractional_roots_over_candidates"] == 200
+    assert h["best_min_nonzero_charge"] == "1/21" and h["example_14_3_2_1"]["min_nonzero_charge"] == "1/42"
+
+def test_pass12850_flatness_hysteresis():
+    f = load("explore_pass12850e_flatness_hysteresis.json")
+    assert f["sweep_down_from_tiling"]["0.25"][0] == 10.0 and f["sweep_up_from_hamiltonian"]["0.25"][0] < 8
+    assert f["sweep_up_from_hamiltonian"]["0.13"][0] < 1 and abs(f["latent_fermion_energy_per_residue"] - 1.299283) < 1e-6
+
+def test_pass12850_minimal_KS_sets_are_coordinate_planes_minus_a_point():
+    k = load("explore_pass12850d_minimal_KS_torus.json")
+    assert k["exact_minimum_size"] == 8 and k["exact_minimum_affine_span_dim"] == 2
+    assert all(not k["exact_search"][str(n)]["uncolourable_found"] for n in range(3, 8))
+    p = load("explore_pass12850h_KS_planes.json")
+    assert p["affine_planes"] == 39 and p["total_minimal_KS_sets"] == 81 and p["all_are_plane_minus_point"]
+    assert p["uncolourable_8sets_containing_origin"] == 24 and p["planes_carrying_KS"] == 9 and p["KS_points_per_good_plane"] == [9]
+    o = load("explore_pass12850i_KS_normals_orbit.json")
+    assert o["KS_normals_form_one_orbit"] and o["KS_normal_orbit_size"] == 3 and o["normal_orbit_sizes"] == [3, 4, 6]

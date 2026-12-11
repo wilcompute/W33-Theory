@@ -1,0 +1,156 @@
+{
+ "deletion_core_sizes": {
+  "8": 34,
+  "9": 72,
+  "10": 127,
+  "11": 38,
+  "12": 9,
+  "13": 10,
+  "14": 8,
+  "15": 2
+ },
+ "n_family_directions": 13,
+ "smallest_deletion_core": [
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   2,
+   2
+  ],
+  [
+   1,
+   0,
+   2
+  ],
+  [
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   2,
+   0,
+   0
+  ],
+  [
+   2,
+   2,
+   1
+  ]
+ ],
+ "smallest_core_full_lines_per_direction": {
+  "(0, 0, 1)": 0,
+  "(0, 1, 0)": 0,
+  "(0, 1, 1)": 0,
+  "(0, 1, 2)": 2,
+  "(1, 0, 0)": 0,
+  "(1, 0, 1)": 2,
+  "(1, 0, 2)": 0,
+  "(1, 1, 0)": 2,
+  "(1, 1, 1)": 0,
+  "(1, 1, 2)": 0,
+  "(1, 2, 0)": 0,
+  "(1, 2, 1)": 0,
+  "(1, 2, 2)": 2
+ },
+ "smallest_core_affine_span_dim": 2,
+ "exact_search": {
+  "3": {
+   "tested": 325,
+   "uncolourable_found": false
+  },
+  "4": {
+   "tested": 2600,
+   "uncolourable_found": false
+  },
+  "5": {
+   "tested": 14950,
+   "uncolourable_found": false
+  },
+  "6": {
+   "tested": 65780,
+   "uncolourable_found": false
+  },
+  "7": {
+   "tested": 230230,
+   "uncolourable_found": false
+  },
+  "8": {
+   "tested": 463644,
+   "uncolourable_found": true
+  }
+ },
+ "exact_minimum_size": 8,
+ "exact_minimum_example": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   0,
+   2,
+   2
+  ],
+  [
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   2
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   2,
+   0,
+   2
+  ],
+  [
+   2,
+   1,
+   0
+  ]
+ ],
+ "exact_minimum_full_lines_per_direction": {
+  "(0, 0, 1)": 0,
+  "(0, 1, 0)": 0,
+  "(0, 1, 1)": 2,
+  "(0, 1, 2)": 0,
+  "(1, 0, 0)": 0,
+  "(1, 0, 1)": 2,
+  "(1, 0, 2)": 0,
+  "(1, 1, 0)": 0,
+  "(1, 1, 1)": 0,
+  "(1, 1, 2)": 2,
+  "(1, 2, 0)": 2,
+  "(1, 2, 1)": 0,
+  "(1, 2, 2)": 0
+ },
+ "exact_minimum_affine_span_dim": 2
+}
