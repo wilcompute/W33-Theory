@@ -37,7 +37,7 @@ for k in ks[:12]:
  assert np.linalg.norm(Q@Q)<1e-12 and np.allclose(H@H,K*np.eye(64))
  assert np.allclose(np.linalg.eigvalsh(sum(x*c for x,c in zip(d,g))),[-np.sqrt(K)]*4+[np.sqrt(K)]*4)
  for j in range(3):
-  t=(-1)**A[:,j];par=np.array([np.prod([t[l] for l in range(6) if b>>l&1]) for b in range(64)])
+  t=(-1)**(A[:,j]%2);par=np.array([np.prod([t[l] for l in range(6) if b>>l&1]) for b in range(64)])
   d1=D(k+2*np.pi*np.linalg.solve(B.T,np.eye(3)[j]))
   assert np.allclose(d1,t*d)
   assert np.allclose(sum(x*c for x,c in zip(d1,G)),par[:,None]*H*par[None,:])
