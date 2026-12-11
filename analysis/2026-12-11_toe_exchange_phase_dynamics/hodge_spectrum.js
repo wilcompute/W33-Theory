@@ -1,0 +1,22 @@
+const fs=require('fs'),path=require('path');
+const paths=["analysis/2026-12-10_toe_hidden_graph_recoupling/projective_graph_results.json","analysis/2026-12-10_toe_projective_vacuum_defects/projective_lift_results.json","analysis/2026-12-10_toe_orientation_quantum/geometry_results.json","analysis/2026-12-11_toe_exchange_phase_dynamics/exchange_topology_results.json"];
+function verify(d){
+const R=n=>Array.from({length:n},(_,i)=>i),ck=(x,m)=>{if(!x)throw Error(m)},P=JSON.parse(d[0]).edgeToConjugatePair,g=JSON.parse(d[1]).outerPermutation,stars=R(57).map(i=>R(171).filter(j=>P[j].edge.split(",").includes(String(i)))),opp=stars.map(a=>a.map(i=>g[i])),inc=stars.map(a=>opp.map(b=>a.some(i=>b.includes(i)))),edges=[],ix=new Map(),key=a=>a.slice().sort((a,b)=>a-b).join();
+for(let i of R(57))for(let j of R(57))if(inc[i][j]){ix.set(i+","+j,edges.length);edges.push([i,j])}
+let E=P.map(x=>BigInt("0x"+x.vector)),emap=new Map(E.map((x,i)=>[x,i])),Gs=JSON.parse(d[2]).cohomology_symmetry.find(x=>x.label==="57").generators.map(g=>g.map(x=>BigInt("0x"+x))),perms=Gs.map(A=>E.map(x=>emap.get(A.reduce((s,v,i)=>x>>BigInt(i)&1n?s^v:s,0n))));
+const sa=new Map(stars.map((x,i)=>[key(x),i])),sb=new Map(opp.map((x,i)=>[key(x),i])),ep=perms.map(p=>edges.map(([a,b])=>ix.get(sa.get(key(stars[a].map(i=>p[i])))+","+sb.get(key(opp[b].map(i=>p[i]))))));ep.push(edges.map(([a,b])=>ix.get(sa.get(key(opp[b].map(i=>g[i])))+","+sb.get(key(stars[a].map(i=>g[i]))))));
+ck(ep.every(p=>new Set(p).size===684&&!p.includes(undefined)),"group action");
+function orbits(n,perms){let seen=new Set(),O=[];for(let i of R(n))if(!seen.has(i)){let q=[i];seen.add(i);for(let j of q)for(let p of perms)if(!seen.has(p[j])){seen.add(p[j]);q.push(p[j])}O.push(q)}return O}
+let eo=orbits(684,ep),vo=orbits(114,perms.map(p=>stars.map(a=>sa.get(key(a.map(i=>p[i])))).concat(opp.map(a=>57+sb.get(key(a.map(i=>p[i])))))).concat([stars.map(a=>57+sb.get(key(a.map(i=>g[i])))).concat(opp.map(a=>sa.get(key(a.map(i=>g[i])))))]));
+let M=R(684).map(()=>new Int32Array(684)),faceCount=0;for(let i of R(57))for(let j of R(i)){let L=R(57).filter(k=>inc[i][k]&&inc[j][k]);for(let a of R(L.length))for(let b of R(a)){let f=[[ix.get(i+","+L[a]),1],[ix.get(j+","+L[a]),-1],[ix.get(j+","+L[b]),1],[ix.get(i+","+L[b]),-1]];for(let [x,s] of f)for(let [y,t] of f)M[x][y]+=s*t;faceCount++}}
+let L=R(114).map(i=>R(114).map(j=>i===j?12:0));for(let [i,j] of edges)L[i][57+j]=L[57+j][i]=-1;
+function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b){let t=a%b;a=b;b=t}return a}
+function krylov(M,root){let n=M.length,S=M.map(r=>Array.from(r.entries()).filter(x=>x[1]).map(([j,v])=>[j,BigInt(v)])),v=R(n).map(i=>i===root?1n:0n),piv=new Map(),mom=[],poly=null;for(let k=0;k<=n;k++){mom.push(v[root]);let x=v.slice(),c=R(k+1).map(i=>i===k?1n:0n);for(let i of R(n))if(x[i]){if(piv.has(i)){let [y,z]=piv.get(i),a=x[i],b=y[i];x=x.map((t,j)=>b*t-a*y[j]);c=c.map((t,j)=>b*t-a*(z[j]||0n));let h=x.concat(c).reduce(gcd,0n);if(h>1n){x=x.map(t=>t/h);c=c.map(t=>t/h)}}else{piv.set(i,[x,c]);break}}if(x.every(t=>!t)){let a=c.at(-1);ck(c.every(t=>t%a===0n),"integer polynomial");poly=c.map(t=>t/a);break}v=S.map(r=>r.reduce((s,[j,a])=>s+a*v[j],0n));if(k>100)throw Error("degree limit")}
+return {poly,mom}}
+function spectrum(M,O){let n=M.length,rs=O.map(o=>({size:o.length,...krylov(M,o[0])})),p=rs[0].poly;ck(rs.every(r=>r.poly.join()===p.join()),"same min polynomial");let deg=p.length-1,mom=R(deg+1).map(i=>rs.reduce((s,r)=>s+BigInt(r.size)*r.mom[i],0n));let q=p.slice().reverse(),roots=[];for(let x=0;x<=100;x++){let a=BigInt(x),b=[q[0]];for(let i=1;i<q.length;i++)b.push(q[i]+a*b[i-1]);if(!b.at(-1)){roots.push(x);q=b.slice(0,-1)}}
+let mult=[];for(let x of roots){let a=BigInt(x),b=[p.at(-1)];for(let i=deg-1;i>=0;i--)b.push(p[i]+a*b.at(-1));ck(!b.pop(),"factor");let den=b.reduce((s,t,i)=>s+t*a**BigInt(b.length-1-i),0n),num=b.reduce((s,t,i)=>s+t*mom[b.length-1-i],0n);ck(num%den===0n,"multiplicity");mult.push([x,Number(num/den)])}
+let remaining=n-mult.reduce((s,x)=>s+x[1],0);let charRest=q.map(String);return {orbitSizes:O.map(o=>o.length),minimalPolynomialAscending:p.map(String),traceMoments:mom.map(String),integerEigenvalues:mult,remainingDimension:remaining,remainingMinimalPolynomialDescending:charRest}}
+return {faces:faceCount,upperEdge:spectrum(M,eo),vertex:spectrum(L,vo)};
+}
+const root=path.resolve(__dirname,'../..');
+console.log(JSON.stringify(verify(paths.map(p=>fs.readFileSync(path.join(root,p),'utf8'))),null,2));
