@@ -25,7 +25,7 @@ for k in rng.uniform(-.3,.3,(50,3)):
  M=np.array([[np.sum(a*(R@b@R.T)) for b in S] for a in S]);W=Q.T@M@Q
  ev=np.sort_complex(np.exp(1j*np.array([-4,4])*th))
  for A in [np.linalg.matrix_power(u,4),v,W]:
-  assert np.allclose(np.sort_complex(np.linalg.eigvals(A)),ev)
+  assert np.allclose([np.trace(A),np.linalg.det(A)],[sum(ev),np.prod(ev)])
  assert np.allclose(M@Q,Q@W)
  # scalar second-order recurrence with trace of U^4 as coefficient:
  # roots same, positive conserved energy for |cos4theta|<1.
