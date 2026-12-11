@@ -1,0 +1,21 @@
+{
+ "models_generated": 12000,
+ "batches": {
+  "1": "hidden W = 0, |6V_vis| entries <= 4",
+  "2": "hidden W3 in {0, V_hid, 2 V_hid}, entries <= 6"
+ },
+ "all_load_and_keep_hidden_SU3xSO10": true,
+ "models_with_visible_SU3xSU2": 3233,
+ "exact_three_family_models": 0,
+ "models_with_some_net3_Q": 863,
+ "random_scan_ch27_models_with_net3_Q": 92,
+ "failure_modes": {
+  "nQ=3": 1055,
+  "Q consistent": 1055,
+  "net 3bar singlets=-7": 462,
+  "has SM x hidden mixed states": 1055,
+  "net 3bar singlets=0": 220,
+  "net 3bar singlets=-3": 85,
+  "net 3bar singlets=12": 288
+ }
+}

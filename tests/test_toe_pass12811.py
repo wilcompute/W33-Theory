@@ -641,3 +641,33 @@ def test_pass12852_flat_connection_schur_and_real_realisability():
     assert abs(q3 - q3p) > 1e-4
     r = load("explore_pass12852_real_realisability.json")
     assert r["minimal_set_32_rays"]["min_residual"] > 1.0 and r["full_40_rays"]["min_residual"] > 1.0 and r["control_two_bases"]["min_residual"] < 1e-10
+
+def test_pass12853_gray_graph_and_steiner_triads():
+    b = load("explore_pass12853c_27_bridge.json")
+    assert b["orbit_sizes"] == [81, 324, 324] and b["every_triple_is_an_affine_line"] and b["used_directions_form_orbit_of_size"] == [3]
+    assert b["tritangent_planes"] == 45 and b["tritangent_planes_from_family_points"] == 27 and b["other_tritangent_planes_all_parallel_triples"]
+    g = load("explore_pass12853g_e6_yukawa_on_torus.json")
+    assert g["zero_sum_triples"] == 45 and g["equal_to_tritangent_planes"] and g["cubic_terms_from_family_points"] == 27
+    assert g["incidence_graph"] == {"vertices": 54, "edges": 81, "degrees": [3], "girth": 8}
+    assert g["automorphisms"] == 1296 and not g["swaps_sides_possible"] and g["line_stabiliser_is_full_automorphism_group"]
+    s = load("explore_pass12853i_steiner_triads.json")
+    assert s["steiner_trihedral_pairs"] == 120 and s["steiner_triads"] == 40 and s["axis_triad_is_a_steiner_triad"]
+    assert s["line_stabiliser_preserves_triad"] and s["W_E6_over_line_stabiliser"] == 40
+
+def test_pass12853_hidden_colour_scan_closed():
+    h = load("explore_pass12853_hidden_colour_scan.json")
+    assert h["models_generated"] == 12000 and h["exact_three_family_models"] == 0 and h["models_with_visible_SU3xSU2"] == 3233
+    fm = h["failure_modes"]
+    assert fm["nQ=3"] == 1055 and fm["has SM x hidden mixed states"] == 1055 and "net 3bar singlets=6" not in fm
+    sc = load("explore_pass12853f_hidden_colour_scales.json")
+    assert abs(sc["alpha3_inv_at_Ms"] - 44.9) < 0.1
+
+def test_pass12853_axis_overlaps_and_real_rank():
+    a = load("explore_pass12853d_axis_overlaps_theta23.json")
+    for tag in ("TBoff", "TByes"):
+        r = a[tag]["ranked"]
+        assert r[0]["axes"] == "3-3" and abs(r[0]["Utau3_sq"] - 5 / 9) < 1e-5 and r[1]["dchi2"] > 100
+    f = load("explore_pass12853e_faithful_real_rank.json")
+    assert f["minimal_32"]["5"]["objective"] > 0.1 and f["all_40"]["5"]["objective"] > 1.0 and f["minimal_32"]["8"]["objective"] < 1e-5
+    c = load("explore_pass12853b_real_orthogonal_rank.json")
+    assert c["R4_core"]["n_rays"] == 25 and c["R4_core"]["residual"] > 0.1

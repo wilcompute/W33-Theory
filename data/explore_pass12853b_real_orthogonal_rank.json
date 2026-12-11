@@ -1,0 +1,79 @@
+{
+ "minimal_32": {
+  "4": {
+   "residual": 1.4597805060900537,
+   "max_abs_cos_nonorth": 0.940817
+  },
+  "5": {
+   "residual": 7.499630704718651e-16,
+   "max_abs_cos_nonorth": 1.0
+  },
+  "6": {
+   "residual": 1.5728144803801483e-05,
+   "max_abs_cos_nonorth": 1.0
+  },
+  "7": {
+   "residual": 0.00011230576561897377,
+   "max_abs_cos_nonorth": 0.999712
+  },
+  "8": {
+   "residual": 9.965671702839416e-07,
+   "max_abs_cos_nonorth": 0.841223
+  }
+ },
+ "all_40": {
+  "4": {
+   "residual": 4.813113125781591,
+   "max_abs_cos_nonorth": 0.877061
+  },
+  "5": {
+   "residual": 1.4073563817578227,
+   "max_abs_cos_nonorth": 0.925994
+  },
+  "6": {
+   "residual": 7.398746895418299e-05,
+   "max_abs_cos_nonorth": 1.0
+  },
+  "7": {
+   "residual": 0.0008598896654048343,
+   "max_abs_cos_nonorth": 0.999961
+  },
+  "8": {
+   "residual": 0.0018937036925189288,
+   "max_abs_cos_nonorth": 0.999745
+  }
+ },
+ "R4_core": {
+  "rays": [
+   4,
+   5,
+   8,
+   9,
+   10,
+   12,
+   13,
+   16,
+   17,
+   18,
+   22,
+   23,
+   25,
+   27,
+   28,
+   29,
+   30,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39
+  ],
+  "n_rays": 25,
+  "residual": 0.34974314651542626,
+  "n_orth_pairs": 96,
+  "bases_inside": 6
+ }
+}

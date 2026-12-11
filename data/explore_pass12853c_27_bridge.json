@@ -1,0 +1,90 @@
+{
+ "n_orbits_on_pairs": 3,
+ "orbit_sizes": [
+  81,
+  324,
+  324
+ ],
+ "correspondences": [
+  {
+   "size": 324,
+   "row_degree": 12,
+   "col_degree": 12,
+   "rank": 19,
+   "singular_values": [
+    12.0,
+    4.899,
+    1.7321,
+    0.0
+   ],
+   "MMt_offdiag": [
+    3,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "size": 324,
+   "row_degree": 12,
+   "col_degree": 12,
+   "rank": 19,
+   "singular_values": [
+    12.0,
+    3.4641,
+    2.4495,
+    0.0
+   ],
+   "MMt_offdiag": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "size": 81,
+   "row_degree": 3,
+   "col_degree": 3,
+   "rank": 19,
+   "singular_values": [
+    3.0,
+    2.4495,
+    1.7321,
+    0.0
+   ],
+   "MMt_offdiag": [
+    0,
+    1
+   ]
+  }
+ ],
+ "rank_X": 5.0,
+ "rank_Y": 4.0,
+ "inner_XY": 3.0,
+ "translation_group_found": true,
+ "n_directions": 13,
+ "every_triple_is_an_affine_line": true,
+ "directions_used": [
+  9,
+  9,
+  9
+ ],
+ "point_group_orbits_on_directions": [
+  3,
+  4,
+  6
+ ],
+ "used_directions_form_orbit_of_size": [
+  3
+ ],
+ "meeting_vs_axis_lines": {
+  "meet=0,common=0,parallel=False": 162,
+  "meet=0,common=0,parallel=True": 54,
+  "meet=1,common=0,parallel=True": 54,
+  "meet=1,common=1,parallel=False": 81
+ },
+ "tritangent_planes": 45,
+ "tritangent_planes_from_family_points": 27,
+ "family_point_triples_are_tritangent": true,
+ "other_tritangent_planes_all_parallel_triples": true
+}
