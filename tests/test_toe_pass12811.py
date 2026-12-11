@@ -1131,3 +1131,16 @@ def test_pass12881_e8_hessian_phase_space():
     assert a["weight_inner_product_vs_meet"] == {"-0.66667,meet": 135, "0.33333,skew": 216} and a["meet_skew_is_E6_weight_relation"]
     assert a["image_is_hessian_216"] and a["MUBs_are_AG23_striations"]
     assert a["hessian_invariant_dims"]["3"] == 0 and a["TY_Z3_orbits_on_flexes_plane_x3=0"] == [1, 1, 1, 3, 3]
+
+def test_pass12882_balanced_three_family_bundles():
+    b = load("explore_pass12882b_balanced_fast.json")
+    assert b["parallel_L1_index_check"] == 3.0 and b["index_minus1_divisors"] == 862 and b["balanced_triples"] == 1549
+    assert b["balanced_slope_zero_found"] >= 250
+    e = load("explore_pass12882e_balanced_certificate.json")
+    assert e["bianchi_effective_triples"] == 9 and e["full_winners"] == 9 and e["symmetry_invariant_classes"] == 1
+    for c in e["certificates"]:
+        assert c["all_one_family"] and c["bianchi_integer_effective"] and c["fivebrane_curves"] == 36
+    f = load("explore_pass12882f_slope_refinement.json")
+    assert f["all_strictly_ample_exact"]
+    d = load("explore_pass12882d_multiplication_map.json")
+    assert d["all_surjective"]
