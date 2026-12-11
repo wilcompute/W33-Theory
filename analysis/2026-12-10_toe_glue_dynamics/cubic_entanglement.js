@@ -1,0 +1,9 @@
+const t=[{"label":"11","cup":{"dimension":10,"encodedTensor":["0","168","288","186","0","382","382","26c","6a","e4","168","0","280","1d1","168","351","239","30c","b9","e4","288","280","0","21","20","18","80","243","200","183","186","1d1","21","0","302","284","302","323","2d3","1f0","0","168","20","302","0","106","302","0","26a","148","382","351","18","284","106","0","382","349","d3","cb","382","239","80","302","302","382","0","125","2b9","13b","26c","30c","243","323","0","349","125","0","6a","2f","6a","b9","200","2d3","26a","d3","2b9","6a","0","5c","e4","e4","183","1f0","148","cb","13b","2f","5c","0"]}},{"label":"tomo","cup":{"dimension":3,"encodedTensor":["0","4","2","4","0","1","2","1","0"]}}];
+function entropy(t){
+const R=n=>Array.from({length:n},(_,i)=>i),ck=(x,m)=>{if(!x)throw Error(m)},rank=A=>{let P=new Map();for(let x of A)while(x){let k=x.toString(2).length-1;if(P.has(k))x^=P.get(k);else{P.set(k,x);break}}return P.size};
+return t.filter(o=>o.cup.dimension<=10).map(o=>{let n=o.cup.dimension,N=2**n,T=o.cup.encodedTensor.map(x=>BigInt("0x"+x)),r=x=>rank(R(n).map(j=>R(n).reduce((s,i)=>x>>i&1?s^T[i*n+j]:s,0n))),ranks=R(N).map(r),max=Math.max(...ranks),a=ranks.map(r=>2**(max-r)),b=a.slice();for(let h=1;h<N;h*=2)for(let i=0;i<N;i+=2*h)for(let j=i;j<i+h;j++){let x=b[j],y=b[j+h];b[j]=x+y;b[j+h]=x-y}
+let den=N*2**max,hist={},rh={};for(let x of b){ck(x>=0,"positive Fourier");hist[x]=(hist[x]||0)+1}ck(b.reduce((s,x)=>s+x,0)===den,"trace");for(let x of ranks)rh[x]=(rh[x]||0)+1;let entropy=-b.reduce((s,x)=>x?s+x/den*Math.log2(x/den):s,0),purity=b.reduce((s,x)=>s+(x/den)**2,0),mean=ranks.reduce((s,x)=>s+x,0)/N;
+return {label:o.label,n,rankCensus:rh,conditionalBipartiteEntanglementMeanBits:mean,denominator:den,entanglementSpectrumNumeratorCensus:hist,entropyBits:entropy,purity,uniformRankMax:n,largestEigenvalue:Math.max(...b)/den,schmidtRank:b.filter(x=>x>0).length}
+})
+}
+console.log(JSON.stringify(entropy(t),null,2));
