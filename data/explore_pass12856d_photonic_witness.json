@@ -1,0 +1,169 @@
+{
+ "spread_bases": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   4,
+   13,
+   22,
+   31
+  ],
+  [
+   5,
+   18,
+   27,
+   35
+  ],
+  [
+   6,
+   20,
+   29,
+   39
+  ],
+  [
+   7,
+   15,
+   30,
+   37
+  ],
+  [
+   8,
+   17,
+   23,
+   32
+  ],
+  [
+   9,
+   19,
+   25,
+   36
+  ],
+  [
+   10,
+   14,
+   26,
+   34
+  ],
+  [
+   11,
+   16,
+   28,
+   38
+  ],
+  [
+   12,
+   21,
+   24,
+   33
+  ]
+ ],
+ "unitarity_ok": true,
+ "beam_splitters_per_basis": [
+  0,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ],
+ "max_beam_splitters_general_4mode": 6,
+ "nonzero_entries_per_basis": [
+  4,
+  12,
+  12,
+  12,
+  12,
+  12,
+  12,
+  12,
+  12,
+  12
+ ],
+ "systematics_drifting_per_context": [
+  {
+   "eps": 0.0,
+   "sigma_16": 2.0,
+   "sigma_17": 7.48e-16,
+   "shots_per_context_5sigma": 2500
+  },
+  {
+   "eps": 0.01,
+   "sigma_16": 1.9505,
+   "sigma_17": 0.0543,
+   "shots_per_context_5sigma": 2629
+  },
+  {
+   "eps": 0.03,
+   "sigma_16": 1.8335,
+   "sigma_17": 0.166,
+   "shots_per_context_5sigma": 2975
+  },
+  {
+   "eps": 0.1,
+   "sigma_16": 1.4456,
+   "sigma_17": 0.513,
+   "shots_per_context_5sigma": 4785
+  },
+  {
+   "eps": 0.2,
+   "sigma_16": 1.0684,
+   "sigma_17": 0.92,
+   "shots_per_context_5sigma": 8760
+  }
+ ],
+ "systematics_static_miscalibration": [
+  {
+   "eps": 0.01,
+   "sigma_16": 1.9429,
+   "sigma_17": 1.01e-15
+  },
+  {
+   "eps": 0.03,
+   "sigma_16": 1.8087,
+   "sigma_17": 1.08e-15
+  },
+  {
+   "eps": 0.1,
+   "sigma_16": 1.2754,
+   "sigma_17": 8.64e-16
+  },
+  {
+   "eps": 0.2,
+   "sigma_16": 0.757,
+   "sigma_17": 1.01e-15
+  }
+ ],
+ "shot_noise_simulation_static_eps0.03": [
+  {
+   "shots_per_context": 300,
+   "sigma16_mean": 1.7811,
+   "sigma17_mean": 0.2151,
+   "sigma17_max": 0.2333,
+   "gap_ratio": 7.64
+  },
+  {
+   "shots_per_context": 1000,
+   "sigma16_mean": 1.8056,
+   "sigma17_mean": 0.1154,
+   "sigma17_max": 0.1259,
+   "gap_ratio": 14.34
+  },
+  {
+   "shots_per_context": 3000,
+   "sigma16_mean": 1.8035,
+   "sigma17_mean": 0.0667,
+   "sigma17_max": 0.0732,
+   "gap_ratio": 24.63
+  }
+ ],
+ "total_photons_at_1000_per_context": 400000,
+ "logic": "complex QT d=4: rank<=16 (sigma_17 ~ 0, tests the ququart model); real QT d<=5: rank<=15 (sigma_16 = 0). Witness: sigma_16 well above the noise floor set by sigma_17.  Assumptions: dimension bound on the interferometer modes and fair sampling."
+}

@@ -1,0 +1,48 @@
+{
+ "W33_points_as_totally_singular_lines": 40,
+ "point_stabiliser_order": 1296,
+ "kernel_on_4_trinifications_order": 54,
+ "Heisenberg_order": 27,
+ "Heisenberg_centre_order": 3,
+ "Heisenberg_is_group": true,
+ "Heisenberg_orbits_on_27": [
+  27
+ ],
+ "centre_orbits_on_27": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "relations": {
+  "t_through_P": {
+   "|T|": 27,
+   "|W(A2)^3|": 216,
+   "|H&T|": 9,
+   "|H&W(A2)^3|": 9,
+   "|H&Stab(t)|": 27,
+   "commuting_pairs_out_of_729": 297,
+   "|<H,T>|": 81,
+   "H_centre_in_T": true,
+   "H_centre_in_W(A2)^3": true,
+   "t_perp_to_points_of_P": 3
+  },
+  "t_not_through_P": {
+   "|T|": 27,
+   "|W(A2)^3|": 216,
+   "|H&T|": 1,
+   "|H&W(A2)^3|": 1,
+   "|H&Stab(t)|": 3,
+   "commuting_pairs_out_of_729": 69,
+   "|<H,T>|": 25920,
+   "H_centre_in_T": false,
+   "H_centre_in_W(A2)^3": false,
+   "t_perp_to_points_of_P": 1
+  }
+ }
+}

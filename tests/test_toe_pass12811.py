@@ -750,3 +750,43 @@ def test_pass12855_galois_frobenius():
 def test_pass12855h_generic_surface_is_WE6():
     h = load("explore_pass12855h_generic_more_primes.json")
     assert h["n_primes"] == 74 and h["best"] == "W(E6)" and h["loglik"]["W(E6)"] - h["loglik"]["trinification S3wrS3"] > 10
+
+def test_pass12856_heisenberg_vs_gauge():
+    h = load("explore_pass12856a_heisenberg_vs_gauge.json")
+    assert h["W33_points_as_totally_singular_lines"] == 40 and h["point_stabiliser_order"] == 1296
+    assert h["Heisenberg_order"] == 27 and h["Heisenberg_centre_order"] == 3 and h["Heisenberg_orbits_on_27"] == [27]
+    inc, non = h["relations"]["t_through_P"], h["relations"]["t_not_through_P"]
+    assert inc["|H&T|"] == 9 and inc["|<H,T>|"] == 81 and inc["H_centre_in_T"]
+    assert non["|H&T|"] == 1 and non["|<H,T>|"] == 25920
+    c = load("explore_pass12856a2_centre_type.json")
+    assert c["centre_support"] == [3, 3] and sorted(set(c["support_sizes_of_H_and_T"])) == [0, 2, 3]
+    p = load("explore_pass12856a3_points_are_partitions.json")
+    assert p["W33_points_on_line_t"] == 4 and p["centres_are_all_4_diagonal_Z3s"] and p["plane_is_dot_perp_of_centre"]
+    e = load("explore_pass12856e_point_partitions_signs.json")
+    assert e["centre_orbits_are_tritangent_planes"] and e["all_patterns_even_product"] and e["distinct_patterns"] == 4
+    assert e["doublets"] == 6 and e["singlets"] == 15 and e["a_i_meets_b_j_iff_i_ne_j"]
+
+def test_pass12856_no_relics_and_vacuum_ranks():
+    r = load("explore_pass12856b_relics_and_vacua.json")
+    assert all(v["t_invariant"] and v["t_in_H0"] is True and not v["discrete_relic"] for v in r["relic_test"].values())
+    assert r["reflection_inverts_P"]
+    sp = r["spectrum_on_27_by_support"]
+    assert sp["axis (1,0,0)"] == [15, 6, 6] and sp["diag (1,1,1)"] == sp["support2 (1,2,0)"] == [9, 9, 9]
+    assert r["symmetric_vacuum"]["N"] == 0 and r["symmetric_vacuum"]["|z#|^2"] == 0
+    assert abs(r["A=1 vacuum"]["|z#|^2"] - 3) < 1e-9 and not r["rank2_ever_global_min"]
+    assert {p["rank"] for p in r["E6_potential_phase_diagram"]} == {"rank1", "rank3"}
+
+def test_pass12856_photonic_witness():
+    d = load("explore_pass12856d_photonic_witness.json")
+    assert d["unitarity_ok"] and sorted(d["beam_splitters_per_basis"]) == [0] + [4] * 9
+    assert all(r["sigma_17"] < 1e-12 and r["sigma_16"] > 0.7 for r in d["systematics_static_miscalibration"])
+    assert d["systematics_drifting_per_context"][2]["sigma_17"] > 0.1
+    assert d["shot_noise_simulation_static_eps0.03"][1]["gap_ratio"] > 10
+
+def test_pass12856_norm_form_galois():
+    d = load("explore_pass12856c_norm_form_surfaces.json")
+    assert d["orders"] == {"G432": 432, "G216": 216}
+    A, B = d["surface_A"], d["surface_B"]
+    assert A["violations_of_G216_support"] == 0 and A["loglik"]["G216"] - A["loglik"]["S3xS3 x W(E6)-trace (independent)"] > 20
+    assert B["violations_of_G432_support"] == 0 and d["bad_primes_B"] == [11]
+    assert B["loglik"]["G432"] - B["loglik"]["G216 (no swap)"] > 100

@@ -1,0 +1,100 @@
+{
+ "heisenberg_order": 27,
+ "centre_orbits": 9,
+ "centre_orbits_are_tritangent_planes": true,
+ "diagonal_subgroups": [
+  {
+   "translation": [
+    1,
+    1,
+    1
+   ],
+   "orbits_are_det_monomials": true,
+   "parity_per_block": [
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "sign_product": 1
+  },
+  {
+   "translation": [
+    1,
+    1,
+    2
+   ],
+   "orbits_are_det_monomials": true,
+   "parity_per_block": [
+    [
+     1
+    ],
+    [
+     -1
+    ],
+    [
+     -1
+    ]
+   ],
+   "sign_product": 1
+  },
+  {
+   "translation": [
+    1,
+    2,
+    1
+   ],
+   "orbits_are_det_monomials": true,
+   "parity_per_block": [
+    [
+     -1
+    ],
+    [
+     -1
+    ],
+    [
+     1
+    ]
+   ],
+   "sign_product": 1
+  },
+  {
+   "translation": [
+    2,
+    1,
+    1
+   ],
+   "orbits_are_det_monomials": true,
+   "parity_per_block": [
+    [
+     -1
+    ],
+    [
+     1
+    ],
+    [
+     -1
+    ]
+   ],
+   "sign_product": 1
+  }
+ ],
+ "all_patterns_even_product": true,
+ "distinct_patterns": 4,
+ "root_pairing_values": [
+  -1,
+  0,
+  1
+ ],
+ "doublets": 6,
+ "singlets": 15,
+ "doublet_pairs_are_skew": true,
+ "a_sixer_mutually_skew": true,
+ "b_sixer_mutually_skew": true,
+ "a_i_meets_b_j_iff_i_ne_j": true
+}

@@ -1,0 +1,265 @@
+{
+ "relic_test": {
+  "A=B=C=1 (symmetric)": {
+   "t": [
+    1,
+    1,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 8,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "A=1": {
+   "t": [
+    1,
+    1,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 16,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "A=1 axis": {
+   "t": [
+    0,
+    0,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 16,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "colourless B=1 (colour = factor 1)": {
+   "t": [
+    1,
+    1,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 16,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "colourless B rank1 e11, colour axis": {
+   "t": [
+    1,
+    0,
+    0
+   ],
+   "t_invariant": true,
+   "dim_h0": 15,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "generic t-invariant single 27, diag": {
+   "t": [
+    1,
+    1,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 2,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "generic t-invariant single 27, support-2": {
+   "t": [
+    1,
+    2,
+    0
+   ],
+   "t_invariant": true,
+   "dim_h0": 2,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "generic t-invariant single 27, axis": {
+   "t": [
+    1,
+    0,
+    0
+   ],
+   "t_invariant": true,
+   "dim_h0": 3,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "generic t-invariant colourless block (B only), diag": {
+   "t": [
+    1,
+    1,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 10,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "generic t-invariant two colourless blocks, diag": {
+   "t": [
+    1,
+    1,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 10,
+   "t_in_H0": true,
+   "discrete_relic": false
+  },
+  "generic t-invariant two 27s, diag": {
+   "t": [
+    1,
+    1,
+    1
+   ],
+   "t_invariant": true,
+   "dim_h0": 2,
+   "t_in_H0": true,
+   "discrete_relic": false
+  }
+ },
+ "reflection_inverts_P": true,
+ "spectrum_on_27_by_support": {
+  "axis (1,0,0)": [
+   15,
+   6,
+   6
+  ],
+  "support2 (1,2,0)": [
+   9,
+   9,
+   9
+  ],
+  "support2 (1,1,0)": [
+   9,
+   9,
+   9
+  ],
+  "diag (1,1,1)": [
+   9,
+   9,
+   9
+  ],
+  "diag (1,1,2)": [
+   9,
+   9,
+   9
+  ]
+ },
+ "gradN_exact_check": true,
+ "symmetric_vacuum": {
+  "N": 0.0,
+  "|z#|^2": 0.0,
+  "|z|^2": 9.0
+ },
+ "A=1 vacuum": {
+  "N": 1.0,
+  "|z#|^2": 2.9999999999999996,
+  "|z|^2": 3.0
+ },
+ "E6_potential_phase_diagram": [
+  {
+   "kappa": -0.3,
+   "c": 0.0,
+   "Vmin": -0.277778,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": -0.3,
+   "c": 0.2,
+   "Vmin": -0.294242,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": -0.3,
+   "c": 0.6,
+   "Vmin": -0.330534,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": -0.1,
+   "c": 0.0,
+   "Vmin": -0.258621,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": -0.1,
+   "c": 0.2,
+   "Vmin": -0.273394,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": -0.1,
+   "c": 0.6,
+   "Vmin": -0.305849,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": 0.1,
+   "c": 0.0,
+   "Vmin": -0.25,
+   "rank": "rank1",
+   "|N|/|z|^3": 0.0,
+   "|z#|^2/|z|^4": 0.0
+  },
+  {
+   "kappa": 0.1,
+   "c": 0.2,
+   "Vmin": -0.255289,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": 0.1,
+   "c": 0.6,
+   "Vmin": -0.284533,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  },
+  {
+   "kappa": 0.3,
+   "c": 0.0,
+   "Vmin": -0.25,
+   "rank": "rank1",
+   "|N|/|z|^3": 0.0,
+   "|z#|^2/|z|^4": 0.0
+  },
+  {
+   "kappa": 0.3,
+   "c": 0.2,
+   "Vmin": -0.25,
+   "rank": "rank1",
+   "|N|/|z|^3": 0.0,
+   "|z#|^2/|z|^4": 0.0
+  },
+  {
+   "kappa": 0.3,
+   "c": 0.6,
+   "Vmin": -0.265946,
+   "rank": "rank3",
+   "|N|/|z|^3": 0.1925,
+   "|z#|^2/|z|^4": 0.3333
+  }
+ ],
+ "rank2_ever_global_min": false,
+ "reference_ratio_rank3_A=1": 0.33333333333333326,
+ "symmetric_vacuum_ratio": 0.0
+}
