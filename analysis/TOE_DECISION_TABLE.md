@@ -70,6 +70,9 @@
 | Premise with 2025 inputs (12913) | μ₀ = 2.48×10¹⁰ (172.80, α_s 0.1180) to 8.4×10¹⁰ GeV (172.56, FLAG 0.1183): the zero survives every input |
 | A's axion mass band (12913) | m_a ∝ 1/μ₀: 205 μeV median, 64–658 μeV (68%); ALPHA 47%, CADEx 10%, BREAD 9%, gap 17%: planned searches cover A 65% (corrects 12912's "gap") |
 | Ledger prior sweep (12913) | B′'s ALP in its surviving windows: factor 0.077; defaults A:B′ 1.46; sweep over every alternative prior (972 combos): median 2.8, 68% 1.3–7.5, A ahead in 88% |
+| Gap haloscope (12914) | 200–330 μeV needs ×2.2–2.5 in β·B·√A over CADEx (×5–6 post-inflation) across 26 tuning steps: a V-band stack with ~15 T and ×1.5 boost, or single-photon readout |
+| B′ range prior (12914) | literature λ ∈ [10⁻⁴, 10⁻¹] (MVV extended): factor 0.45 (was 0.34) → **A:B′ 1.10**, sweep median 2.2 (68% 0.95–5.4), A ahead in 83% |
+| M_t choice (12914) | direct 172.56 puts A's axion at 90 μeV (22–360), toponium 172.80 at 205 (63–658); planned searches cover ~2/3 either way |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 

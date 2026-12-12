@@ -51,9 +51,9 @@
     "source": "Pass 12908"
    },
    {
-    "name": "dark-dimension coupling range",
-    "value": 0.34,
-    "source": "Pass 12709"
+    "name": "dark-dimension coupling range (literature prior lambda in [1e-4, 1e-1])",
+    "value": 0.45390927867253095,
+    "source": "Pass 12914 (was 0.34, Pass 12709)"
    },
    {
     "name": "Belle 2026 m_psi window",
@@ -81,8 +81,8 @@
    }
   ],
   "evidence": [
-   0.009686477288766288,
-   0.03588827863001876
+   0.012931711526534582,
+   0.04791183136985478
   ]
  },
  "hybrid (closed)": {
@@ -112,21 +112,21 @@
   ]
  },
  "prior_sweep": {
-  "n": 972,
-  "median": 2.843527018488239,
-  "p16": 1.283587951936132,
-  "p84": 7.491280244613753,
-  "p025": 0.6216093205279618,
-  "p975": 15.44009682192315,
-  "frac_A_ahead": 0.8827160493827161
+  "n": 3888,
+  "median": 2.2042912886758383,
+  "p16": 0.9519436985216558,
+  "p84": 5.345598189515115,
+  "p025": 0.47427004199899786,
+  "p975": 11.310966059173785,
+  "frac_A_ahead": 0.8266460905349794
  },
- "odds_A_Bprime": 1.4634497385449963,
+ "odds_A_Bprime": 1.0961946240897809,
  "information_bits": {
-  "FCC-hh top partner to ~10 TeV": 0.9743165432544965,
-  "broadband to 1.5 meV by ~2045": 0.8417543743153495,
-  "Belle II inclusive 50 ab-1": 0.6820861589547209,
-  "Belle II inclusive 10 ab-1": 0.482211541522567,
-  "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": 0.15262232258595665,
-  "HL-LHC top-partner discovery": 0.026844934841571202
+  "FCC-hh top partner to ~10 TeV": 0.9984803783462992,
+  "broadband to 1.5 meV by ~2045": 0.8732826382355298,
+  "Belle II inclusive 50 ab-1": 0.6832287598664557,
+  "Belle II inclusive 10 ab-1": 0.4769870268857362,
+  "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": 0.16593481301172053,
+  "HL-LHC top-partner discovery": 0.02593060953082474
  }
 }
