@@ -1353,3 +1353,10 @@ def test_pass12896_classB_ckm_susy2loop_proton_hidden_ext():
     assert c["two_loop_window_start"] == 13
     d = load("explore_pass12896d_classB_proton.json")
     assert 1e33 < d["min_tau"] < d["max_tau"] < 2e35
+
+
+def test_pass12897_stability_test_and_mixing_texture():
+    a = load("explore_pass12897a_hidden_extension_stability.json")
+    assert a["models"] == 10 and a["certified_in_box"] == 0
+    b = load("explore_pass12897b_classB_mixing_texture_p10009.json")
+    assert b["classB_cases"] == 36 and b["cases_with_new_offpattern"] == 36
