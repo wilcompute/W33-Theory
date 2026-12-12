@@ -1,0 +1,45 @@
+{
+ "coincidence": [
+  {
+   "convention": "non-reduced M_Pl 1.221e19",
+   "target_GeV": 54830157760.123215,
+   "alpha_s": 0.118,
+   "Mt_needed": 172.56612483202818,
+   "pulls": {
+    "toponium 172.80(26)": -0.8995198768147361,
+    "direct 172.56(31)": 0.01975752267154099
+   }
+  },
+  {
+   "convention": "non-reduced M_Pl 1.221e19",
+   "target_GeV": 54830157760.123215,
+   "alpha_s": 0.1183,
+   "Mt_needed": 172.67420613687645,
+   "pulls": {
+    "toponium 172.80(26)": -0.4838225504752376,
+    "direct 172.56(31)": 0.36840689314983005
+   }
+  },
+  {
+   "convention": "reduced M_Pl 2.435e18",
+   "target_GeV": 24485622311.879272,
+   "alpha_s": 0.118,
+   "Mt_needed": 172.80345924557182,
+   "pulls": {
+    "toponium 172.80(26)": 0.013304790660785014,
+    "direct 172.56(31)": 0.7853524050703652
+   }
+  },
+  {
+   "convention": "reduced M_Pl 2.435e18",
+   "target_GeV": 24485622311.879272,
+   "alpha_s": 0.1183,
+   "Mt_needed": 172.9108432580125,
+   "pulls": {
+    "toponium 172.80(26)": 0.42632022312497714,
+    "direct 172.56(31)": 1.131752445201623
+   }
+  }
+ ],
+ "verdict": "each Planck convention matches one top-mass interpretation within 1 sigma, so the coincidence cannot select between them and doubling the conventions doubles the trials factor (Pass 12698's ~12% becomes ~25%): no evidence that mu0 is set by sqrt(v M_Pl)"
+}

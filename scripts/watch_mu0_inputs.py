@@ -12,11 +12,14 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUERIES = ['ti:"top quark mass"', 'abs:"top-quark mass" AND abs:toponium', 'ti:"strong coupling" AND abs:"alpha_s"', 'abs:"FCC-ee" AND abs:"top threshold"']
+# decisive A vs B' inputs (Pass 12917): Belle II mesogenesis searches, haloscopes over A's 20-700 ueV band, DESI/Euclid growth
+DECISIVE = ['abs:mesogenesis', 'abs:"dark baryon" AND abs:Belle', 'abs:haloscope AND (abs:ALPHA OR abs:MADMAX OR abs:CADEx OR abs:BREAD)',
+            'abs:"plasma haloscope"', 'abs:DESI AND abs:"f sigma_8"', 'abs:DESI AND abs:"growth rate"']
 
 
-def arxiv(since):
+def arxiv(since, decisive=False):
     seen = {}
-    for q in QUERIES:
+    for q in (QUERIES + DECISIVE if decisive else QUERIES):
         url = "http://export.arxiv.org/api/query?" + urllib.parse.urlencode(dict(search_query=q, sortBy="submittedDate", sortOrder="descending", max_results=15))
         try:
             xml = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "quartic-zero-watcher/1.0"}), timeout=20).read()
@@ -54,9 +57,10 @@ def recompute(mt, smt, a_s, sas):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--since"); ap.add_argument("--mt", type=float); ap.add_argument("--smt", type=float, default=0.26)
+    ap.add_argument("--since"); ap.add_argument("--decisive", action="store_true", help="also watch Belle II mesogenesis, haloscopes and DESI growth")
+    ap.add_argument("--mt", type=float); ap.add_argument("--smt", type=float, default=0.26)
     ap.add_argument("--as", dest="a_s", type=float, default=0.1181); ap.add_argument("--sas", type=float, default=0.0007)
     a = ap.parse_args()
-    if a.since: arxiv(a.since)
+    if a.since: arxiv(a.since, a.decisive)
     if a.mt: recompute(a.mt, a.smt, a.a_s, a.sas)
     if not (a.since or a.mt): ap.print_help()
