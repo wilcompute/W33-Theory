@@ -1,0 +1,222 @@
+﻿{
+  "geometry": {
+    "roots": 240,
+    "dimensions": [
+      1,
+      8
+    ],
+    "inner_product_counts": {
+      "-2": 1,
+      "-1": 56,
+      "0": 126,
+      "1": 56,
+      "2": 1
+    },
+    "monomial_checks": 2082
+  },
+  "reference_frames": {
+    "cubic_S4_variance": "16/525",
+    "cubic_frequency_variance_k6": "1/18900",
+    "E8_S8_mean": "30",
+    "E8_S8_variance": "9/11",
+    "E8_frequency_variance_k14": "1/7153090560000"
+  },
+  "qca": {
+    "macro_time": 12,
+    "conditional_layers": 45,
+    "coordinate_support_bound": 20,
+    "normalized_causal_radius_bound": 2.8867513459481287,
+    "zero_phase_grid_nodes": 64,
+    "rows": [
+      {
+        "direction": [
+          1,
+          2,
+          3
+        ],
+        "errors": [
+          2.0690961942156488e-05,
+          6.525443871644929e-07,
+          2.043876428802446e-08,
+          6.390771319854838e-10
+        ]
+      },
+      {
+        "direction": [
+          1,
+          1,
+          1
+        ],
+        "errors": [
+          1.998629913155034e-05,
+          6.304464436013314e-07,
+          1.974759944368687e-08,
+          6.1747351010067e-10
+        ]
+      },
+      {
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "errors": [
+          1.5700924586837752e-16,
+          1.5700924586837752e-16,
+          1.5823112613210482e-16,
+          1.5700924586837752e-16
+        ]
+      }
+    ]
+  },
+  "gravity_code": {
+    "field": 7,
+    "sites": 27,
+    "physical_qudits": 162,
+    "X_check_rank": 78,
+    "Z_check_rank": 26,
+    "logical_qudits": 58,
+    "local_X_logical_weight": 4,
+    "wrapped_Z_logical_weight": 3,
+    "exact_distance": 3,
+    "uniform_distance_upper_bound": 4,
+    "Maxwell_flat_code": {
+      "physical_qudits": 81,
+      "gradient_rank": 26,
+      "curl_rank": 52,
+      "logical_qudits": 3
+    }
+  },
+  "chiral": {
+    "spin10_weights": 16,
+    "cubic_components_zero": 125,
+    "linear_components_zero": 5,
+    "bulk_degree_absolute": 1,
+    "left_handedness": -0.9999999999999997,
+    "rows": [
+      {
+        "k": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "L": 4,
+        "r": 0.0,
+        "energy": 0.0,
+        "residual": 0.0,
+        "bound": 0.0
+      },
+      {
+        "k": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "L": 8,
+        "r": 0.0,
+        "energy": 0.0,
+        "residual": 0.0,
+        "bound": 0.0
+      },
+      {
+        "k": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "L": 16,
+        "r": 0.0,
+        "energy": 0.0,
+        "residual": 0.0,
+        "bound": 0.0
+      },
+      {
+        "k": [
+          0.3,
+          0.4,
+          0.2
+        ],
+        "L": 4,
+        "r": 0.1435359390302673,
+        "energy": 0.5276820452413892,
+        "residual": 0.00042007045725256386,
+        "bound": 0.00042007045725256397
+      },
+      {
+        "k": [
+          0.3,
+          0.4,
+          0.2
+        ],
+        "L": 8,
+        "r": 0.1435359390302673,
+        "energy": 0.5276820452413892,
+        "residual": 1.7830549187775236e-07,
+        "bound": 1.7830549187775239e-07
+      },
+      {
+        "k": [
+          0.3,
+          0.4,
+          0.2
+        ],
+        "L": 16,
+        "r": 0.1435359390302673,
+        "energy": 0.5276820452413892,
+        "residual": 3.212589580125867e-14,
+        "bound": 3.2125504655514e-14
+      },
+      {
+        "k": [
+          0.8,
+          0.4,
+          0.3
+        ],
+        "L": 4,
+        "r": 0.42689580752434353,
+        "energy": 0.8680890501683698,
+        "residual": 0.030049699117294833,
+        "bound": 0.030049699117294826
+      },
+      {
+        "k": [
+          0.8,
+          0.4,
+          0.3
+        ],
+        "L": 8,
+        "r": 0.42689580752434353,
+        "energy": 0.8680890501683698,
+        "residual": 0.0009974435020042322,
+        "bound": 0.0009974435020042322
+      },
+      {
+        "k": [
+          0.8,
+          0.4,
+          0.3
+        ],
+        "L": 16,
+        "r": 0.42689580752434353,
+        "energy": 0.8680890501683698,
+        "residual": 1.1001785129942035e-06,
+        "bound": 1.1001785129942035e-06
+      }
+    ]
+  },
+  "additional_controls": {
+    "massive_Dirac_errors": [
+      3.0091062536692862e-05,
+      9.49146100362215e-07,
+      2.972994996937488e-08,
+      9.296018154785093e-10
+    ],
+    "massive_conditional_and_onsite_layers": 63,
+    "scalar_E8_cubic_coefficient": "-7/480",
+    "scalar_numerical_coefficients": [
+      -0.01458401378536065,
+      -0.014583503648506016,
+      -0.014583375518469053
+    ]
+  }
+}
