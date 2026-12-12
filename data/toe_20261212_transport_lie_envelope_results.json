@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "n": 4,
+      "local_generators": 4,
+      "Lie_closure_dimension": 12,
+      "max_directed_range": 3
+    },
+    {
+      "n": 5,
+      "local_generators": 5,
+      "Lie_closure_dimension": 20,
+      "max_directed_range": 4
+    },
+    {
+      "n": 8,
+      "local_generators": 8,
+      "Lie_closure_dimension": 56,
+      "max_directed_range": 7
+    },
+    {
+      "n": 12,
+      "local_generators": 12,
+      "Lie_closure_dimension": 132,
+      "max_directed_range": 11
+    },
+    {
+      "n": 16,
+      "local_generators": 16,
+      "Lie_closure_dimension": 240,
+      "max_directed_range": 15
+    }
+  ],
+  "modular_tests": [
+    {
+      "n": 5,
+      "prime": 101,
+      "primitive_root": 36,
+      "nonzero_Jacobi_triplets": 12
+    },
+    {
+      "n": 7,
+      "prime": 113,
+      "primitive_root": 16,
+      "nonzero_Jacobi_triplets": 30
+    },
+    {
+      "n": 9,
+      "prime": 109,
+      "primitive_root": 16,
+      "nonzero_Jacobi_triplets": 56
+    },
+    {
+      "n": 13,
+      "prime": 131,
+      "primitive_root": 39,
+      "nonzero_Jacobi_triplets": 132
+    }
+  ],
+  "centered_lowmode_convergence": [
+    {
+      "n": 32,
+      "max_lowmode_defect": 0.540358946577343
+    },
+    {
+      "n": 64,
+      "max_lowmode_defect": 0.1421528035022912
+    },
+    {
+      "n": 128,
+      "max_lowmode_defect": 0.035991429694332874
+    },
+    {
+      "n": 256,
+      "max_lowmode_defect": 0.009026371355783243
+    }
+  ],
+  "scope": "exact closure for row-sum-zero matrix transport; no-go for scalar difference-symbol bracket with fixed R and N>4R; not a no-go for arbitrary local nonlinear gravity or field-dependent frame algebra"
+}

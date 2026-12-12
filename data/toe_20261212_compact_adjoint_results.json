@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "type": "E6",
+      "root_pairs": 36,
+      "compact_type": "sp(4)",
+      "compact_nullity": 6,
+      "odd_root_nullity": 2,
+      "full_isotropy_nullity": 4,
+      "root_hopping_nullity": 8,
+      "full_adjoint_nullity": 10,
+      "mod2_nonsingular_count": 36,
+      "missing_labels": []
+    },
+    {
+      "type": "E7",
+      "root_pairs": 63,
+      "compact_type": "su(8)",
+      "compact_nullity": 7,
+      "odd_root_nullity": 1,
+      "full_isotropy_nullity": 0,
+      "root_hopping_nullity": 8,
+      "full_adjoint_nullity": 7,
+      "mod2_nonsingular_count": 64,
+      "missing_labels": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "type": "E8",
+      "root_pairs": 120,
+      "compact_type": "so(16)",
+      "compact_nullity": 8,
+      "odd_root_nullity": 0,
+      "full_isotropy_nullity": 0,
+      "root_hopping_nullity": 8,
+      "full_adjoint_nullity": 8,
+      "mod2_nonsingular_count": 120,
+      "missing_labels": []
+    }
+  ],
+  "scope": "specified cocycle and H=sum root generators in split real exceptional Lie algebra; compact adjoint plus odd-root compression; explains compact-rank contribution but not universal odd compression rank formula"
+}

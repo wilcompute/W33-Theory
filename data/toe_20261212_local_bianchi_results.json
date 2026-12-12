@@ -1,0 +1,51 @@
+{
+  "holonomy_tests": [
+    {
+      "t": "1/10",
+      "transported_Bianchi_exact": true,
+      "additive_curvature_residual": 0.5643819900204026
+    },
+    {
+      "t": "1/20",
+      "transported_Bianchi_exact": true,
+      "additive_curvature_residual": 0.13766823234724107
+    },
+    {
+      "t": "1/40",
+      "transported_Bianchi_exact": true,
+      "additive_curvature_residual": 0.03247640072590019
+    },
+    {
+      "t": "1/80",
+      "transported_Bianchi_exact": true,
+      "additive_curvature_residual": 0.007820568266169604
+    }
+  ],
+  "linearized_BF": [
+    {
+      "n": 2,
+      "vertices": 8,
+      "gauss_rank_SU2": 21,
+      "flatness_rank_SU2": 42,
+      "linearized_global_canonical_pairs": 9,
+      "local_propagating_pairs": 0
+    },
+    {
+      "n": 3,
+      "vertices": 27,
+      "gauss_rank_SU2": 78,
+      "flatness_rank_SU2": 156,
+      "linearized_global_canonical_pairs": 9,
+      "local_propagating_pairs": 0
+    },
+    {
+      "n": 4,
+      "vertices": 64,
+      "gauss_rank_SU2": 189,
+      "flatness_rank_SU2": 378,
+      "linearized_global_canonical_pairs": 9,
+      "local_propagating_pairs": 0
+    }
+  ],
+  "scope": "exact local group-valued Bianchi identity and SU2 BF constraint rank at trivial flat connection; topological comparator, not nonlinear spin-two gravity or generic moduli count"
+}
