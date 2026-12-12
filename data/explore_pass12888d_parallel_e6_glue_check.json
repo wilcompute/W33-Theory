@@ -1,0 +1,71 @@
+{
+ "nonzero_entries": 270,
+ "symmetric": true,
+ "support_satisfies_glue_rule": true,
+ "class_support": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   0,
+   2,
+   1
+  ],
+  [
+   1,
+   0,
+   2
+  ],
+  [
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   2,
+   0,
+   1
+  ],
+  [
+   2,
+   1,
+   0
+  ],
+  [
+   2,
+   2,
+   2
+  ]
+ ],
+ "class_support_is_full_code": true,
+ "signs_by_class_type": {
+  "(np.int64(0), np.int64(0), np.int64(0))": [
+   -1,
+   1
+  ],
+  "(np.int64(0), np.int64(1), np.int64(2))": [
+   -1
+  ],
+  "(np.int64(1), np.int64(1), np.int64(1))": [
+   -1,
+   1
+  ],
+  "(np.int64(2), np.int64(2), np.int64(2))": [
+   -1,
+   1
+  ]
+ },
+ "reading": "gauge cubic: symmetric over the code classes (det blocks + QLR); family cubic: antisymmetric eps = encoded strange state"
+}

@@ -81,3 +81,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | hidden E7: n56 <= 2, b in {54,48,42}, always condenses; naive m_3/2 ~ 1e7-1e8 GeV | analysis/explore_pass12886g_hidden_e7_condensation.py |
 | Bell nonlocality (LP, optimised Fourier settings): GHZ 0.628, Yukawa/Aharonov 0.696; hierarchy raises v* to 0.85 | analysis/explore_pass12886h_yukawa_nonlocality.py |
 | family-Yukawa code = [[3,1,2]]_3 (logical classes = E6 glue cosets): any single family erasure exactly correctable | analysis/explore_pass12887a_yukawa_code_erasure.py |
+| mirror x<->y (markings agree): 9 triples = 2 classes up to monodromy+mirror; triple 5 computed: Levi-Civita too (universal eps) | analysis/explore_pass12888a_mirror_classes.py, explore_pass12888b_triple5_yukawa.py |
+| conifold no-go is a theorem at the Fermat point (minor factorisation at 3 primes + symbolic singularity over Q(w)) | analysis/explore_pass12888c_conifold_nogo_proof.py |
+| single-arrow nilpotency: deformed cubic = f0 + eps f1 exactly; equal-character F-flat => light generation exactly massless on that branch | papers/couplings_from_geometry (pass 12888 paragraph) |
+| parallel E6 cubic support = full <XXX,ZZZ> glue code (symmetric); family cubic = antisymmetric encoded strange state | analysis/explore_pass12888d_parallel_e6_glue_check.py |

@@ -1255,3 +1255,16 @@ def test_pass12887_yukawa_code_single_erasure():
     a = load("explore_pass12887a_yukawa_code_erasure.json")
     assert a["single_erasure_correctable"] and a["distance"] == 2
     assert a["reference_erased_decoupling_max"] < 1e-12 and a["yukawa_one_site_marginals_max_dev"] < 1e-12
+
+
+def test_pass12888_mirror_universality_conifold_theorem_glue():
+    a = load("explore_pass12888a_mirror_classes.json")
+    assert a["R_xy"] == [[1, 0, 0], [0, 1, 0], [0, 0, 1]] and a["mirror_of"] == [4, 6, 7, 8, 0, None, 1, 2, 3]
+    assert a["classes_up_to_monodromy_and_mirror"] == 2
+    b = load("explore_pass12888b_triple5_yukawa_p10009.json")
+    assert (b["nu1_dim"], b["nu2_dim"], b["nu3_dim"]) == (3, 3, 3) and b["nonzero"] == 6
+    assert b["levi_civita_class"] and b["entries_are_pm3w^k"]
+    c = load("explore_pass12888c_conifold_nogo_proof.json")
+    assert c["zeta_block_pattern_identical_across_primes"] and c["symbolic_fixed_pairs_on_X_and_singular"]
+    d = load("explore_pass12888d_parallel_e6_glue_check.json")
+    assert d["nonzero_entries"] == 270 and d["symmetric"] and d["support_satisfies_glue_rule"] and d["class_support_is_full_code"]
