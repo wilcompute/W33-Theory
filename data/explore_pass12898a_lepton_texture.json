@@ -1,0 +1,42 @@
+{
+ "real_vevs_sum_rule_max_dev": 8.009230589978829e-16,
+ "real_vevs_sum_rule": "m3 = m1 + m2 exactly (zero trace)",
+ "complex_vevs_no_kaehler": {
+  "chi": 8.025388281993047,
+  "success": false,
+  "phases_deg": [
+   293.57,
+   64.52,
+   215.61
+  ],
+  "abs_v_ratio": [
+   1.0,
+   0.01023,
+   0.01364
+  ],
+  "D": null
+ },
+ "complex_vevs_with_kaehler": {
+  "chi": 8.025388281993045,
+  "success": false,
+  "phases_deg": [
+   58.85,
+   90.33,
+   330.64
+  ],
+  "abs_v_ratio": [
+   1.0,
+   0.13623,
+   0.0333
+  ],
+  "D": [
+   0.178,
+   2.4474,
+   0.421
+  ]
+ },
+ "invariant_phase_deg": 213.7,
+ "triangle_inequality_max_violation": 9.450867369231752e-16,
+ "lepton_violation": 0.9408964608864964,
+ "theorem": "for any complex symmetric zero-diagonal 3x3 matrix (any VEVs, phases, Kaehler factors) the singular values obey sigma3 <= sigma1 + sigma2; leptons violate it by 94%, so the tree-level class-B LLL texture is excluded and the tau mass must come from first-order (singlet) diagonal entries"
+}

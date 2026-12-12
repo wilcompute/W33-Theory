@@ -1360,3 +1360,11 @@ def test_pass12897_stability_test_and_mixing_texture():
     assert a["models"] == 10 and a["certified_in_box"] == 0
     b = load("explore_pass12897b_classB_mixing_texture_p10009.json")
     assert b["classB_cases"] == 36 and b["cases_with_new_offpattern"] == 36
+
+
+def test_pass12898_lepton_triangle_theorem():
+    a = load("explore_pass12898a_lepton_texture.json")
+    assert a["real_vevs_sum_rule_max_dev"] < 1e-12 and a["triangle_inequality_max_violation"] < 1e-12 and a["lepton_violation"] > 0.9
+    assert not a["complex_vevs_no_kaehler"]["success"] and not a["complex_vevs_with_kaehler"]["success"]
+    b = load("explore_pass12898b_lepton_diagonal_p10009.json")
+    assert b["classB_cases"] == 36 and b["diagonal_lepton_entry_allowed"] == 36

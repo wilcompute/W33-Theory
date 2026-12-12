@@ -109,3 +109,5 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | class-B proton decay: Super-K needs M_D >~ mu_* with m_S >~ 1e14 or M_D >~ 2 mu_*; tau ~ 4-9e34 yr | analysis/explore_pass12896d_classB_proton.py |
 | hidden-extension stability: sufficient test fails (forced sections of -L'-N in the slope window); lifting/cup product open | analysis/explore_pass12897a_hidden_extension_stability.py |
 | class-B mixing: 1_23 first-order corrections fill off-pattern entries in all 36 cases -> one CKM angle at O(eps) | analysis/explore_pass12897b_classB_mixing_texture.py |
+| lepton triangle theorem: zero-diagonal complex symmetric => sigma3 <= sigma1 + sigma2; tree-level class-B LLL texture excluded (leptons violate by 94%) | analysis/explore_pass12898a_lepton_texture.py |
+| first-order 1_23 channel allows the diagonal lepton entry in all 36 class-B cases (tau mass at O(eps)) | analysis/explore_pass12898b_lepton_diagonal.py |
