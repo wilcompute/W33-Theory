@@ -92,3 +92,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | gauge x family: tr(QLR)(x)eps sym dim 34 = 26+10-2, (eps(x)eps)(x)eps 26 = 18+10-2: no enhancement | analysis/explore_pass12890b_gauge_family_symmetry.py |
 | class A: exact accidental baryon number of the superpotential to all orders in singlets; det M_D = 0 -> massless exotic triplet along <S> (harmless: B exact); class B violates B | analysis/explore_pass12891a_baryon_number_proton.py |
 | NEW core TOE paper papers/toe_core/toe_core.tex (9 pp): only the chain W(3,3) -> couplings -> E6/E8 -> Tian-Yau families/flavour -> gravity/dark energy, with status table; archive stays in couplings_from_geometry | papers/toe_core |
+| audit: triples 1,2,3 computed directly -> all 9 Levi-Civita (5 direct + 4 mirror); monodromy classes corrected to 'at least 4' | analysis/explore_pass12893a_triple_yukawa_direct.py |
+| threshold solution reproduced (1-loop): M_V ~ 0.83 mu_*, M_H ~ mu_*/70-620 (content-dependent); couplings matched, not predicted | analysis/explore_pass12893b_threshold_audit.py |
+| p -> e+ pi0: tau ~ 1.2e35 yr (5e34-5e35), above Super-K, at Hyper-K reach | analysis/explore_pass12893c_proton_lifetime.py |
+| 27bar source: 288 forced vector-like balanced triples at |c1|<=4, all slope-zero, 45 pass Bianchi bound, all 45 effective with hidden L' | analysis/explore_pass12893d_vectorlike_box4.py |

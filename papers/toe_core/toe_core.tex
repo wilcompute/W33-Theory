@@ -67,13 +67,13 @@ result & status & method\\
 $\alpha=1/(2\pi S)$ for finite links & numerical (0.1\% at $S=8$) & Green's-function Monte Carlo\\
 spin-40 collective rotor on $\Wtt$ & exact (theorem) & interchange-process theorem\\
 $\alpha_Y^{-1}=20\pi$, $\mu_*\simeq1$--$1.4\times10^{16}$\,GeV & derived + SM running & one/two loops\\
-$\sin^2\theta_W=0.226$, $\alpha_s=0.114$ & prediction (2--4\% from data) & 27/26-carrier links\\
+couplings matched with $M_V\simeq7\times10^{15}$, $M_H\simeq10^{14}$\,GeV & derived (3 masses, 3 conditions) & thresholds, reproduced\\
 points of $\Wtt$ $=$ trinifications of $E_6$ & exact & enumeration\\
 $E_8\supset E_6\times SU(3)$ forced & exact & lattice discriminants\\
 balanced three-family Tian--Yau bundles & exact cohomology & Koszul/K\"unneth, surjectivity\\
 anomaly cancellation without five-branes & exact & hidden $L'\oplus L'^{-1}$, slope zero\\
 family Yukawa nonzero, $\simeq\epsilon_{abc}$ & finite field, 2--3 primes & \v Cech/Massey on $S_x$\\
-$\epsilon$ for all certified bundles & finite field & monodromy, mirror, direct\\
+$\epsilon$ for all nine certified bundles & finite field & 5 direct $+$ 4 mirror\\
 symmetry $SL_3\times SL_3$, $\Z_3$ = shift & exact & Lie algebra, $\Q(\omega)$\\
 massless generation in class A ($r=-1$) & finite field, 3 primes & invariant ratio\\
 first-order protection on the F-flat branch & finite field & $3\times60$ sampled points\\
@@ -115,7 +115,11 @@ Green's-function Monte Carlo with a photon-Jastrow guide confirms this from $S=\
 \begin{equation}
 \sin^2\theta_W(M_Z)=0.2257,\qquad\alpha_s(M_Z)=0.1135,\qquad\alpha_{\rm em}^{-1}(M_Z)=127.03.
 \end{equation}
-The measured values are $0.2312$, $0.118$ and $127.95$. The deviations of $2.4\%$ and $4\%$ are within the size expected from the $E_6$-breaking thresholds at $\mu_*$, which are not yet computed. Reducing them is the first open problem of this sector.
+The measured values are $0.2312$, $0.118$ and $127.95$. These are the values with no thresholds. With the heavy states included, three heavy masses absorb the three coupling conditions: the $E_6/SU(3)^3$ coset vectors (equal $\Delta b_i=-31.5$) at $M_V$, and the vector-like doublet pairs of the three $\mathbf{27}$'s at $M_H$. The archive solution, which we reproduced independently at one loop, is
+\begin{equation}
+\mu_*\simeq10^{15.9\text{--}16.0}\ \mathrm{GeV},\qquad M_V\simeq(0.83\text{--}0.88)\,\mu_*\simeq7\times10^{15}\ \mathrm{GeV},\qquad M_H\simeq\mu_*/(70\text{--}90)\simeq10^{14}\ \mathrm{GeV}.
+\end{equation}
+The low-energy couplings are therefore matched rather than predicted. The predictions of this sector are $M_V$, which sets proton decay, and $M_H$, which sets the seesaw scale.
 
 %======================================================================
 \section{$E_6$ from the quadrangle, and $E_8$}\label{sec:e6}
@@ -153,7 +157,7 @@ Within $|c_1|\le3$ there are nine triples, $L_1=(-2,-3,-2\,|\,1,1,1)$, $L_2=(1,0
 \item all slopes vanish on an open set of ample Kähler classes;
 \item $c_2(X)-c_2(V)$ is effective.
 \end{itemize}
-A hidden bundle $L'\oplus L'^{-1}$ in $E_8'$ cancels the five-brane class exactly ($36$ choices) and is slope-zero at a common ample class. Up to $W(E_6)$ monodromy and the $x\leftrightarrow y$ mirror, the nine triples form two classes.
+A hidden bundle $L'\oplus L'^{-1}$ in $E_8'$ cancels the five-brane class exactly ($36$ choices) and is slope-zero at a common ample class. The Yukawa computation below was done directly for triples $0,1,2,3,5$; the remaining four are their $x\leftrightarrow y$ mirrors (the same holomorphic data on the transposed threefold).
 \end{proposition}
 The hidden $E_7$ has at most two $\mathbf{56}$'s, so its one-loop coefficient is $b\in\{54,48,42\}$ and it always confines. A naive estimate gives $m_{3/2}\sim10^{7}$--$10^{8}$\,GeV.
 
@@ -205,7 +209,7 @@ On the six-parameter family of $\Z_3$-invariant bilinear equations, $h^1(X,L_1)$
 \end{itemize}
 In the first case the three fixed pairs lie on $X$ as ordinary double points with $\Z_3$ weights $(1,1,2,2)$. In the second, $X$ is singular elsewhere. The proof uses exact minors over $\Q(\omega)$ and a symbolic Jacobian.
 \end{theorem}
-The statement persists at all $157$ numerical jump points across eight invariant cubic deformations. The $\overline{\mathbf{27}}$ fields that a D-flat Standard-Model vacuum needs therefore do not come from complex-structure jumps of this bundle on a smooth free quotient. Supplying them is the main open problem of the vacuum.
+The statement persists at all $157$ numerical jump points across eight invariant cubic deformations. The $\overline{\mathbf{27}}$ fields that a D-flat Standard-Model vacuum needs therefore do not come from complex-structure jumps of this bundle on a smooth free quotient. Supplying them is the main open problem of the vacuum. A first source exists, though, among topologically different balanced bundles. With $|c_1|\le4$ there are $288$ balanced triples whose cohomology is forced to $(0,3+k_i,k_i,0)$ with some $k_i>0$, i.e.\ genuine vector-like pairs on a smooth free quotient. All of them are slope-zero in the ample cone, and $45$ pass the necessary Bianchi bound. None is anomaly-free with line-curve five-branes alone. For all $45$, a hidden $L'\oplus L'^{-1}$ makes the five-brane class effective. Joint slope-zero of the hidden sector and the Yukawa structure of these models remain to be checked.
 
 \subsection{Kähler sector}
 Up to Kähler factors, the class-A masses are the singular values of $D_Q(\epsilon\cdot\tilde v)D_R$, with $D_Q$ and $D_R$ diagonal and positive. Without splitting they are $(0,m,m)$. A hierarchy needs
@@ -233,8 +237,8 @@ Take the dark energy to be a pseudo-Goldstone field with $V=\Lambda^4[1+\cos(\ph
 \section{Predictions and falsifiers}\label{sec:predictions}
 %======================================================================
 \begin{enumerate}
-\item $\sin^2\theta_W(M_Z)=0.2257$, $\alpha_s(M_Z)=0.1135$, $\alpha_{\rm em}^{-1}(M_Z)=127.03$ before $E_6$ thresholds. A threshold computation that cannot close the $2$--$4\%$ gaps falsifies the carrier assignment.
-\item Gauge-mediated proton decay $p\to e^+\pi^0$ through the $E_6/SU(3)^3$ vectors at $M_V\simeq6.7\times10^{15}$\,GeV, with $\tau\sim2\times10^{35}$\,yr (range $5\times10^{33}$--$7\times10^{36}$). There is no superpotential (dimension-five) channel in class A.
+\item The link values fix the heavy spectrum, $M_V\simeq7\times10^{15}$\,GeV and $M_H\simeq10^{14}$\,GeV, once the low-energy couplings are matched. Without thresholds the links alone give $\sin^2\theta_W=0.2257$ and $\alpha_s=0.1135$.
+\item Gauge-mediated proton decay $p\to e^+\pi^0$ through the $E_6/SU(3)^3$ vectors at $M_V\simeq7\times10^{15}$\,GeV, with $\tau\simeq1.2\times10^{35}$\,yr (range $5\times10^{34}$--$5\times10^{35}$ from hadronic matrix elements and $M_V$; archive estimate $2\times10^{35}$). This is above the Super-Kamiokande bound and at Hyper-Kamiokande's reach. There is no superpotential (dimension-five or $D$-exchange) channel in class A.
 \item The lightest up- and down-type quarks are massless at tree level and are lifted at second order in the singlet VEVs. A class-A vacuum in which they are lifted at first order is excluded by the protection theorem.
 \item The trinification-breaking scale lies above $\sim10^{8}$\,GeV (exotic-triplet bound).
 \item Seesaw neutrino masses from right-handed neutrinos at $M_H\simeq9\times10^{13}$\,GeV: the atmospheric scale needs $y\simeq0.38$.
@@ -247,7 +251,7 @@ Take the dark energy to be a pseudo-Goldstone field with $V=\Lambda^4[1+\cos(\ph
 %======================================================================
 \begin{enumerate}
 \item $E_6$-breaking thresholds at $\mu_*$, and a dynamical derivation of the $40/27/26$ carrier assignment from one $\Wtt$ Hamiltonian.
-\item A source of $\overline{\mathbf{27}}$ fields (or another D-flat mechanism) for the Standard-Model vacuum, compatible with the conifold theorem.
+\item Completing the $|c_1|\le4$ vector-like models: a hidden bundle slope-zero at the same Kähler class, and the family Yukawa structure once vector-like pairs are present.
 \item The second-order light-generation mass, which needs Massey products of Koszul type-2 classes.
 \item Harmonic representatives and the HYM metric for the Kähler factors near the slope-zero wall.
 \item The induced gravitational kinetic term beyond harmonic order, and the closure of the constraint algebra at finite spacing.

@@ -1306,3 +1306,16 @@ def test_pass12892_leptoquark_scale_and_core_paper():
     tex = open(os.path.join(root, "papers", "toe_core", "toe_core.tex"), encoding="utf-8").read()
     for key in ("Levi-Civita Yukawa", "baryon number is an exact accidental symmetry", "Predictions and falsifiers"):
         assert key in tex
+
+
+def test_pass12893_audit_thresholds_proton_vectorlike():
+    for n in (1, 2, 3):
+        a = load(f"explore_pass12893a_triple{n}_yukawa_p10009.json")
+        assert (a["nu1_dim"], a["nu2_dim"], a["nu3_dim"]) == (3, 3, 3) and a["levi_civita_class"] and a["entries_are_pm3w^k"]
+    b = load("explore_pass12893b_threshold_audit.json")
+    assert b["weyl_fermion_pairs"]["converged"] and 0.8 < b["weyl_fermion_pairs"]["MV_over_mu"] < 0.9
+    c = load("explore_pass12893c_proton_lifetime.json")
+    assert c["above_super_K"] and 5e34 < c["tau_central_yr"] < 5e35
+    d = load("explore_pass12893d_vectorlike_box4.json")
+    assert d["forced_balanced_triples_with_27bar"] == 288 and d["slope_zero_vectorlike_bianchi_ok"] == 45
+    assert d["bianchi_integer_effective"] == 0 and d["hidden_rescue"]["hidden_rescued"] == 45
