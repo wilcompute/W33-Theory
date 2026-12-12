@@ -1,0 +1,113 @@
+{
+  "first_order": {
+    "rows": [
+      {
+        "N": 9,
+        "h": 0.6981317007977318,
+        "exact_lapse_bracket_residual": 1.1102230246251565e-15,
+        "DD_DH_reconstruction_residual": [
+          7.105427357601002e-15,
+          1.3322676295501878e-15
+        ],
+        "normal_overlap_defect": 0.0034252723667789198,
+        "continuum_rms": 0.14081336172372966,
+        "normal_derivative_residual": 2.4605648248077205e-10
+      },
+      {
+        "N": 17,
+        "h": 0.36959913571644626,
+        "exact_lapse_bracket_residual": 1.3322676295501878e-15,
+        "DD_DH_reconstruction_residual": [
+          1.4210854715202004e-14,
+          1.7763568394002505e-15
+        ],
+        "normal_overlap_defect": 0.0010415963659045069,
+        "continuum_rms": 0.07401123161599349,
+        "normal_derivative_residual": 2.6808878348608817e-10
+      },
+      {
+        "N": 33,
+        "h": 0.19039955476301776,
+        "exact_lapse_bracket_residual": 2.220446049250313e-15,
+        "DD_DH_reconstruction_residual": [
+          4.263256414560601e-14,
+          2.6645352591003757e-15
+        ],
+        "normal_overlap_defect": 0.0002828887793429047,
+        "continuum_rms": 0.03804102612681855,
+        "normal_derivative_residual": 0.0
+      },
+      {
+        "N": 65,
+        "h": 0.0966643893412244,
+        "exact_lapse_bracket_residual": 4.3298697960381105e-15,
+        "DD_DH_reconstruction_residual": [
+          8.526512829121202e-14,
+          3.552713678800501e-15
+        ],
+        "normal_overlap_defect": 7.336590613271632e-05,
+        "continuum_rms": 0.01930118071922671,
+        "normal_derivative_residual": 0.0
+      }
+    ],
+    "formula": "shift^a = g^{ab} (-n_i dot n_{i+b}) (A_i Delta_b B_i-B_i Delta_b A_i)",
+    "scope": "exact local field-dependent first-class embedding constraints, H_i=n_i dot P_i, D_ia=e_ia dot P_i; pure gauge embedding, not dynamical metric GR or Einstein cubic"
+  },
+  "second_order": {
+    "rows": [
+      {
+        "N": 9,
+        "h": 0.6981317007977318,
+        "exact_lapse_bracket_residual": 1.9984014443252818e-15,
+        "DD_DH_reconstruction_residual": [
+          1.4210854715202004e-14,
+          1.3322676295501878e-15
+        ],
+        "normal_overlap_defect": 0.004816483926703974,
+        "continuum_rms": 0.08330296822338086,
+        "normal_derivative_residual": 2.499116226462039e-10
+      },
+      {
+        "N": 17,
+        "h": 0.36959913571644626,
+        "exact_lapse_bracket_residual": 2.4424906541753444e-15,
+        "DD_DH_reconstruction_residual": [
+          2.842170943040401e-14,
+          1.7763568394002505e-15
+        ],
+        "normal_overlap_defect": 0.0011565753433462334,
+        "continuum_rms": 0.024882338932041226,
+        "normal_derivative_residual": 3.479482257873201e-10
+      },
+      {
+        "N": 33,
+        "h": 0.19039955476301776,
+        "exact_lapse_bracket_residual": 5.4262150328554526e-15,
+        "DD_DH_reconstruction_residual": [
+          1.1368683772161603e-13,
+          2.6645352591003757e-15
+        ],
+        "normal_overlap_defect": 0.0002911026221299462,
+        "continuum_rms": 0.0067292346698652325,
+        "normal_derivative_residual": 0.0
+      },
+      {
+        "N": 65,
+        "h": 0.0966643893412244,
+        "exact_lapse_bracket_residual": 1.1574075031717257e-14,
+        "DD_DH_reconstruction_residual": [
+          1.7053025658242404e-13,
+          3.552713678800501e-15
+        ],
+        "normal_overlap_defect": 7.391543301360493e-05,
+        "continuum_rms": 0.001743378643167088,
+        "normal_derivative_residual": 0.0
+      }
+    ],
+    "formula": "shift^a = g^{ab} (-n_i dot n_{i+b}) (A_i Delta_b B_i-B_i Delta_b A_i)",
+    "scope": "exact local field-dependent first-class embedding constraints, H_i=n_i dot P_i, D_ia=e_ia dot P_i; pure gauge embedding, not dynamical metric GR or Einstein cubic"
+  },
+  "general_formula": "shift^a=g^{ab} sum_j D_b(i,j)(-n_i dot n_j)(A_i B_j-B_i A_j)",
+  "second_order_symbol": "(-3+4z-z\u00b2)/(2h), only unit-circle zero z=1",
+  "scope": "exact local field-dependent first-class embedding constraints, H_i=n_i dot P_i, D_ia=e_ia dot P_i; pure gauge embedding, not dynamical metric GR or Einstein cubic"
+}

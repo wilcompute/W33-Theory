@@ -1,0 +1,118 @@
+{
+  "code_dimension": 16,
+  "carriers_per_block": 5,
+  "parent": "normalized total Casimir (gap 1), sum of two-body exchanges plus constant",
+  "pair_ranks": [
+    1,
+    5,
+    3,
+    3,
+    4
+  ],
+  "compressed_double_swap": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1/248",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1/3875",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1/27000",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/30380"
+    ]
+  ],
+  "approximate_endpoint": {
+    "walk_queries": 4,
+    "error_bound": "1/124",
+    "direct_phase_no_flag": true
+  },
+  "exact_selected_qubits": {
+    "degree": 3,
+    "walk_queries": 12,
+    "coefficients": [
+      "7688/61503",
+      "46127/123006",
+      "46127/123006",
+      "7688/61503"
+    ]
+  },
+  "exact_all_code": {
+    "degree": 9,
+    "walk_queries": 36,
+    "coefficients": [
+      "3698863942675781250000/1893787416087781222464443",
+      "44042053351748114171093750/2505480751484134557320458089",
+      "2818676073056050196376089975/40087692023746152917127329424",
+      "90614887178671354448356529219/552319312327169217969309872064",
+      "42182715776379974196917258773/171409441756707688335303063744",
+      "42182715776379974196917258773/171409441756707688335303063744",
+      "90614887178671354448356529219/552319312327169217969309872064",
+      "2818676073056050196376089975/40087692023746152917127329424",
+      "44042053351748114171093750/2505480751484134557320458089",
+      "3698863942675781250000/1893787416087781222464443"
+    ]
+  },
+  "passive_gate": {
+    "time": 3.1289758156235687,
+    "rigorous_full_state_error_bound_numerator": 16.282172274249294,
+    "penalty_sufficient_for_point01": 1630
+  },
+  "SU2_comparator": [
+    {
+      "penalty": 4,
+      "error": 0.2890450180722789,
+      "leakage_amplitude": 0.0693677311958445,
+      "rigorous_bound": 3.948136569461139
+    },
+    {
+      "penalty": 16,
+      "error": 0.0735427292133661,
+      "leakage_amplitude": 0.008328846310880484,
+      "rigorous_bound": 0.7896273138922277
+    },
+    {
+      "penalty": 64,
+      "error": 0.018406386228045014,
+      "leakage_amplitude": 0.001955058589031118,
+      "rigorous_bound": 0.18800650330767327
+    },
+    {
+      "penalty": 256,
+      "error": 0.00460192075073884,
+      "leakage_amplitude": 0.00048139381989707487,
+      "rigorous_bound": 0.046448665523072225
+    },
+    {
+      "penalty": 1024,
+      "error": 0.001150485253597824,
+      "leakage_amplitude": 0.00011989745335047754,
+      "rigorous_bound": 0.011578113106924161
+    }
+  ],
+  "scope": "5-adjoint singlet encoding; ideal 4-carrier cross double-swap Hamiltonian or controlled swaps/reflections, no hardware synthesis; passive protection costs large energy, pair interaction strengths supplied"
+}
