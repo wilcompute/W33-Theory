@@ -76,6 +76,7 @@
 | Ledger change policy (12915) | factors change only for new data/limits, an outside objection, or a demonstrated cross-model inconsistency; A:B′ stays 1.10 (sweep 2.2) |
 | B′ radion (12915) | a gravitational-strength radion needs m_r ≥ 5–7 meV (fifth force), i.e. a stabiliser ≥ 3.5–4 TeV; a Casimir-scale one gives m_r ~ 10⁻²⁷ eV (excluded); B′ keeps its evidence but loses its explanation of Λ (needs 10⁻⁴⁵–10⁻⁵¹ cancellation) |
 | Tools (12915) | `scripts/watch_mu0_inputs.py` (arXiv watch + μ₀/axion-band recompute); `NOTE_HALOSCOPE_200_330_UEV.md`; no cross-track reply yet to 12902/12905/12908/12914 requests |
+| Inputs and readiness (12916) | watcher-flagged papers 2611.22421 (review: MC–pole 0.35–0.9 GeV) and 2611.40436 (proof of principle) give no new M_t: ledger unchanged; Eöt-Wash < 38.6 μm confirms B′ radion ≥ 5 meV; weekly cloud watcher (Mondays 13:00 UTC); `scripts/apply_measurement.py`: Belle II null < 10⁻⁶ → A:B′ 2.9, fσ8 −2.5 ± 1.2% → 0.13 |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 
