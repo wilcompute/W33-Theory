@@ -10,13 +10,13 @@ f25 = J("explore_pass12725_round.json"); ax = J("explore_pass12725_axion_shift.j
 f26 = J("explore_pass12726_round.json"); f27 = J("explore_pass12727_round.json")
 f34 = J("explore_pass12734_round.json"); l01 = J("toe_pass12901_lepto.json"); f37 = J("explore_pass12737_round.json"); f38 = J("explore_pass12738_round.json")
 l02 = J("toe_pass12902_lepto.json"); s02 = J("toe_pass12902_so10.json")
-s03 = J("toe_pass12903_so10.json"); e03 = J("toe_pass12903_evidence.json"); x03 = J("toe_pass12903_e6_3plus2.json")
+h04 = J("toe_pass12904_hybrid.json"); s03 = J("toe_pass12903_so10.json"); e03 = J("toe_pass12903_evidence.json"); x03 = J("toe_pass12903_e6_3plus2.json")
 ps = [r["P_stable"] for r in misc["stability"]["rows"]]
 good = f25["partial_coupling"]["good"]; best = min(good, key=lambda p: p["chi2"]) if good else None
 b2 = {r["lumi_ab"]: r for r in f23["belle2"]["curve"]}
 mis = next(r for r in f26["misalignment"]["rows"] if abs(r["f_a"] - 2.48e10) < 1e9)
 status = {
-    "updated": datetime.date.today().isoformat(), "through_pass": 12903,
+    "updated": datetime.date.today().isoformat(), "through_pass": 12904,
     "Mt": "172.80 ± 0.26 GeV", "mu0": f"{web['top_mass']['rows'][1]['mu0']:.1e} GeV".replace("e+10", " × 10¹⁰"),
     "P_stable": f"{min(ps):.0e} to {max(ps):.0e}",
     "floor_today": f"{f24['y_floor_mc']['median']:.2f} (95%: {f24['y_floor_mc']['p2_5']:.2f}–{f24['y_floor_mc']['p97_5']:.2f})",
@@ -35,7 +35,8 @@ status = {
     "hybrid_pg_ok": f"{s02['scan']['frac_abs_delta_lt_0p5']:.0%}", "hybrid_pg_tau_min": f"{s02['scan']['tau_min_with_abs_delta_lt_0p5']:.1e} yr",
     "hybrid_pg_ok_2loop": f"{s03['two_loop']['by_vector_coefficient']['cV-2']['frac_lt_0p5']:.0%}",
     "hybrid_pg_ok_priors": "{:.0%}–{:.0%}".format(min(v["frac_two_loop"] for v in s03["prior_sensitivity"].values()), max(v["frac_two_loop"] for v in s03["prior_sensitivity"].values())),
-    "hybrid_tau_e_min": f"{s03['channels']['by_channel']['e+pi0']['min_with_unification']:.1e} yr",
+    "hybrid_tau_e_min": f"{h04['erratum']['so10_min_unifying']['e+pi0']:.1e} yr",
+    "hybrid_pg_ok_pert": "{:.0%}–{:.0%}".format(h04["yukawa_two_loop"]["by_coupling_cut"]["1.0"]["frac_light"], h04["yukawa_two_loop"]["by_coupling_cut"]["1.0"]["frac_heavy"]),
     "evidence_W15": "B′ {:.3f}; A {:.3f}–{:.3f}; hybrid {:.4f}–{:.4f}".format(e03["table"]["15"]["B'"][0], *e03["table"]["15"]["A"], *e03["table"]["15"]["hybrid"]),
     "e6_3p2_vector_shift": "{:+.1f} to {:.1f} (δ = 0 at ρ = {:.1f})".format(x03["shift_range"][0], abs(x03["shift_range"][1]), x03["rho_cross"]["1"]),
     "belle_10": f"{b2[10.0]['m4']['frac']:.0%}–{b2[10.0]['m1']['frac']:.0%}", "belle_50": f"{b2[50.0]['m4']['frac']:.0%}–{b2[50.0]['m1']['frac']:.0%}",

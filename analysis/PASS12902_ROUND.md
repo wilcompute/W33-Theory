@@ -1,5 +1,8 @@
 # Pass 12902: the hybrid's thresholds work in the pseudo-Goldstone SO(10) realisation (|δ| < 0.5 in 59%), which then predicts no e⁺π⁰ at Hyper-K; corrected 650 + 78 weights leave 1 of 23 vacua; A prefers normal ordering 2.4–630 to 1; an inverted-ordering A is fully inside LEGEND-1000/nEXO reach
 
+> **Erratum (Pass 12904).** Every proton lifetime here used the unsourced Pass 12717 normalisation 1.6×10³⁴ yr (M_X/10¹⁶)⁴. The review value ([arXiv:2202.01404](https://arxiv.org/pdf/2202.01404)) is 1×10³⁵, and a direct lattice estimate is longer still. All lifetimes are therefore ≥ 6.25× longer than stated (the conservative direction), and no hybrid channel comes near Hyper-K. See `PASS12904_ROUND.md`. Also, the "seven vacua excluded by Super-K" below miscounts the certificate, which lists eight; after the correction it is seven.
+
+
 Claude track. **Not a theory of everything.** All results are one-loop SUSY threshold estimates or approximate likelihoods, and are labelled as such.
 
 **Files**

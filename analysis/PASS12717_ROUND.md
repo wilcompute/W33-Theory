@@ -1,5 +1,8 @@
 # Pass 12717: a renormalisable 45 + 54 vacuum gives exactly 30 Goldstones with everything else heavy (fixing the unification issue); brane separation protects the accidental symmetry if 1/L ≲ M_*/31, but not inside B′'s dark dimension; proton decay ~4×10³⁶ yr; binary maximises bits per read and many levels bits per cell; ternary attention matches full precision with 50% zeros, while binary does not
 
+> **Erratum (Pass 12904).** The dimension-6 formula in section (3), 1.6×10³⁴ yr (M_X/10¹⁶)⁴ (α_G⁻¹/25)², had no source and is ≥ 6.25× too short. The review value is 1×10³⁵ ([arXiv:2202.01404](https://arxiv.org/pdf/2202.01404)), and lattice matrix elements ([arXiv:2111.01608](https://arxiv.org/abs/2111.01608)) give 3.7–4.9×10³⁵ at M_X = 10¹⁶. The "no signal at Hyper-K" conclusion is strengthened. See `PASS12904_ROUND.md`.
+
+
 Claude track. **Not a theory of everything.**
 - Script: `explore_pass12717_round.py` (≈15 s).
 - Certificate: `data/explore_pass12717_round.json`.

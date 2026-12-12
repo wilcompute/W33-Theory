@@ -1,5 +1,8 @@
 # Pass 12903: the pseudo-Goldstone hybrid survives two loops (56% of vacua) and every coupling prior tried (27–56%); with both X and X′ exchange no dimension-6 channel reaches Hyper-K in a unifying vacuum (e⁺π⁰ ≥ 2×10³⁵ yr, ν̄π⁺ ≈ e⁺π⁰, K⁺ν̄ ~100× longer); counting the unification odds puts the hybrid at 0.0009–0.0034 against the SM; A's ordering costs it ×0.84–0.92 (0.025–0.039); the other track's "3+2" E₆ vacuum gives vector thresholds from −2.1 to 0, which cancel the +0.26 mismatch exactly at |x|²/|A|² ≈ 3
 
+> **Erratum (Pass 12904).** Every proton lifetime here used the unsourced Pass 12717 normalisation 1.6×10³⁴ yr (M_X/10¹⁶)⁴. The review value ([arXiv:2202.01404](https://arxiv.org/pdf/2202.01404)) is 1×10³⁵, and a direct lattice estimate is longer still. All lifetimes are therefore ≥ 6.25× longer than stated (the conservative direction), and no hybrid channel comes near Hyper-K. See `PASS12904_ROUND.md`.
+
+
 Claude track. Follows Pass 12902. **Not a theory of everything.**
 - Scripts:
   - `analysis/toe_pass12903_so10.py` (≈2 min);

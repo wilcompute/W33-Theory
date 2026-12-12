@@ -35,6 +35,10 @@
 | Hybrid proton decay, all gauge channels (12903) | with X and X′ exchange (Nath–Fileviez Pérez coefficients): no unifying vacuum violates any Super-K limit or reaches Hyper-K in e⁺π⁰ (≥ 2×10³⁵ yr) or ν̄K⁺ (≥ 10³⁷); SO(10) fingerprint ν̄π⁺ ≈ e⁺π⁰ |
 | Evidence (12903) | unification charged as a penalty F = 0.21–0.57: hybrid 0.0009–0.0034; A's ordering factor 0.84–0.92: A 0.025–0.039; B′ 0.055 (W = 15 GeV); ranking unchanged, FCC-hh odds unchanged |
 | Other track's "3+2" E₆ vacuum (12903) | breaks E₆ → SM directly (checked: unbroken su(3)+su(2)+u(1) with SM hypercharge); vector thresholds alone shift δ by −2.1 to 0 and cancel the +0.26 at \|x\|²/\|A\|² ≈ 3; chiral part needs a superpotential |
+| Proton-lifetime erratum (12904) | the 1.6×10³⁴ (M_X/10¹⁶)⁴ normalisation used since 12717 was unsourced and ≥ 6× too short (review 2202.01404: 10³⁵; lattice 2111.01608: 3.7–4.9×10³⁵); hybrid e⁺π⁰ ≥ 1.2×10³⁶ yr, ν̄K⁺ ≥ 7.6×10³⁷ yr (lattice ratios) |
+| Hybrid Yukawa two loops (12904) | heavy-sector couplings λ, κ at two loops: for max(\|λ\|, \|κ\|) ≤ 1 shifts are < 0.3 (90%) and \|δ\| < 0.5 in 51–53%; at couplings ~3 shifts reach 8 (non-perturbative edge), so the 59% headline relied on large couplings |
+| Hybrid DT splitting, DW (12904) | closed for abelian symmetries: no Z_N^R (N > 2) fits the 45 + 54 vacuum; no single Z_N (N ≤ 40) or Z₂ × Z_N (N ≤ 30) with a singlet-driven 10′ keeps Goldstone quality (the X insertions bring it below dim 11; without them 864 assignments reach ≥ 11) |
+| "3+2" vacuum, 27 pairs (12904) | its 78 VEV is exactly 6Y on the 27; the 27 VEVs are the two SM singlets; minimal 27-pair couplings leave only singlets light; vectors + pairs give δ −1.1 to +0.9 (24% of the grid within 0.5) |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 
