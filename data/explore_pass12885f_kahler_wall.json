@@ -1,0 +1,24 @@
+{
+ "J": [
+  -2.71687,
+  -5.03652,
+  -2.71687,
+  -0.98683,
+  -0.39722,
+  -0.98683
+ ],
+ "margin": 0.0039722468807439175,
+ "smallest_curve_volumes": [
+  0.003972,
+  0.003972,
+  0.003972,
+  0.003972,
+  0.003972,
+  0.003972
+ ],
+ "number_of_curves_at_min": 12,
+ "kappa_J3": 155.529345,
+ "wall_reachable_on_slope_zero_locus": true,
+ "min_curve_volume_fraction_reached": 1.0000000000002043e-06,
+ "criterion": "hierarchy K_X/K_Y ~ 1/margin requires the BBCLP quadratic form q_X(t) = t.Lambda_X.t to vanish on this wall; Lambda_X (harmonic data of each block-family field) is the remaining computation"
+}

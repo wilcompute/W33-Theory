@@ -65,3 +65,10 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | family Yukawa tensor = Levi-Civita eps_abc (exact over Q(w)); geometric Z3 = signed cyclic shift inside emergent family SL(3) | analysis/explore_pass12884f_yukawa_tensor_orbit.py, explore_pass12884h_family_su3_z3.py |
 | eps as 3-qutrit state = Aharonov state = encoded strange state of the <XXX,ZZZ> code, mana log(5/3) (= Hesse SIC strange state) | analysis/explore_pass12884i_aharonov_yukawa_magic.py |
 | class-A Kaehler requirement: (K^Q ratio)(K^R ratio) >= (m3/m2)^2 (~7.8e4 up, ~2.7e3 down); families numerically distinct | analysis/explore_pass12884g_kahler_structure.py |
+| correction: the 9 balanced triples share invariants but are NOT related by Fermat-point holomorphic symmetries (27 diagonal + x<->y normaliser) | analysis/explore_pass12885a_triple_symmetry_hesse.py |
+| first-order lifting = ONE Higgs-independent functional delta0; F-flat singlet span (6) inside ker delta0 (7), mod p-image | analysis/explore_pass12885b_fflat_protection_structure.py |
+| 27bar no-go survives invariant cubic deformations of Sx (94 jumps, all through moved fixed points, singular) | analysis/explore_pass12885c_deformed_surface_jumping.py |
+| E6 = A2^3 + repetition glue: 27 = even-permutation classes, 27bar = odd; eps Yukawa = 27-indicator minus 27bar-indicator | analysis/explore_pass12885e_e6_glue_code_yukawa.py |
+| E8 = A2^4 + tetracode; tetracode state (mana 0) with bundle qutrit projected on the strange state = family Yukawa (p = 1/3, mana log 5/3) | analysis/explore_pass12885g_e8_tetracode_injection.py |
+| slope-zero hidden-compatible J equidistant from 12 curve walls; slope-zero locus reaches the wall (hierarchy is a modulus, given BBCLP Lambda) | analysis/explore_pass12885f_kahler_wall.py |
+| mana of physical Yukawa over Kaehler deformations 0.005-1.0, weak correlation with hierarchy (no fixed magic cost) | analysis/explore_pass12885d_magic_vs_hierarchy.py |

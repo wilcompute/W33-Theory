@@ -1202,3 +1202,25 @@ def test_pass12884_singlet_cubic_fflat_levi_civita_nodes():
     assert j["all_nodes"] and all(p["z3_weights_on_TW"] == [1, 1, 2, 2] for p in j["points"])
     g = load("explore_pass12884g_kahler_structure.json")
     assert g["families_distinguished"] and g["unsplit_masses"] == [0.0, 1.0, 1.0] and g["bound_check_max_ratio_over_bound"] <= 1.0
+
+
+def test_pass12885_symmetry_protection_deformation_glue_injection():
+    import math
+    a = load("explore_pass12885a_triple_symmetry_hesse.json")
+    assert a["diagonal_symmetries_mod_scalars"] == 27 and a["tau_included"] and a["group_order_on_triples"] == 1
+    b = load("explore_pass12885b_fflat_protection_structure_p10009.json")
+    assert b["delta_functionals_rank"] == 1 and b["fflat_span_inside_common_kernel"]
+    assert b["fflat_span_dim_mod_image"] == 6 and b["common_kernel_dim_mod_image"] == 7
+    c = load("explore_pass12885c_deformed_surface_jumping.json")
+    for k, v in c.items():
+        assert v["factorised_genuine_solutions"] > 10 and v["factorised_jumps_all_through_fixed_points"] and v["all_genuine_have_factorised_2x2"]
+    d = load("explore_pass12885d_magic_vs_hierarchy.json")
+    assert abs(d["holomorphic_mana"] - math.log(5 / 3)) < 1e-9 and d["m1_always_zero"]
+    e = load("explore_pass12885e_e6_glue_code_yukawa.json")
+    assert e["E6_roots_from_glue"] == 72 and e["27_weights"] == 27 and e["27bar_weights"] == 27
+    assert e["eps_plus_support_equals_27_classes"] and e["eps_minus_support_equals_27bar_classes"] and e["E8_roots_from_A2^4_tetracode"] == 240
+    f = load("explore_pass12885f_kahler_wall.json")
+    assert f["number_of_curves_at_min"] == 12 and f["wall_reachable_on_slope_zero_locus"]
+    g = load("explore_pass12885g_e8_tetracode_injection.json")
+    assert g["self_dual"] and abs(g["mana_tetracode_state"]) < 1e-9 and g["projection_equals_eps"]
+    assert abs(g["postselection_probability"] - 1 / 3) < 1e-12 and abs(g["mana_projected"] - math.log(5 / 3)) < 1e-9

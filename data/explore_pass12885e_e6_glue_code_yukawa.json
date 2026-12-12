@@ -1,0 +1,64 @@
+{
+ "A2_class_minimal": {
+  "0": [
+   6,
+   2.0
+  ],
+  "1": [
+   3,
+   0.666667
+  ],
+  "2": [
+   3,
+   0.666667
+  ]
+ },
+ "E6_roots_from_glue": 72,
+ "E6_root_span_rank": 6,
+ "27_classes": [
+  [
+   "0",
+   "1",
+   "2"
+  ],
+  [
+   "1",
+   "2",
+   "0"
+  ],
+  [
+   "2",
+   "0",
+   "1"
+  ]
+ ],
+ "27bar_classes": [
+  [
+   "0",
+   "2",
+   "1"
+  ],
+  [
+   "1",
+   "0",
+   "2"
+  ],
+  [
+   "2",
+   "1",
+   "0"
+  ]
+ ],
+ "27_weights": 27,
+ "27bar_weights": 27,
+ "27_inner_products": [
+  -0.666667,
+  0.333333,
+  1.333333
+ ],
+ "eps_plus_support_equals_27_classes": true,
+ "eps_minus_support_equals_27bar_classes": true,
+ "code_space_classes_sum_zero": true,
+ "tetracode_min_distance": 3,
+ "E8_roots_from_A2^4_tetracode": 240
+}
