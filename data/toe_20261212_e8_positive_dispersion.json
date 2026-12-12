@@ -1,0 +1,66 @@
+﻿{
+  "shell_counts": [
+    240,
+    2160,
+    6720,
+    17520,
+    30240
+  ],
+  "per_vector_weights": [
+    16422,
+    2254,
+    253,
+    21,
+    1
+  ],
+  "moment_checks": {
+    "2": {
+      "patterns": 1,
+      "nonradial_patterns": 0
+    },
+    "4": {
+      "patterns": 2,
+      "nonradial_patterns": 0
+    },
+    "6": {
+      "patterns": 3,
+      "nonradial_patterns": 0
+    },
+    "8": {
+      "patterns": 6,
+      "nonradial_patterns": 0
+    },
+    "10": {
+      "patterns": 8,
+      "nonradial_patterns": 0
+    },
+    "12": {
+      "patterns": 13,
+      "nonradial_patterns": 0
+    },
+    "14": {
+      "patterns": 18,
+      "nonradial_patterns": 17
+    }
+  },
+  "constraint_rank": 4,
+  "first_four_rank": 4,
+  "first_anisotropy_witness": {
+    "exponents": [
+      14,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "weighted_doubled_coordinate_residual": "25128714240",
+    "weighted_physical_residual": "1533735"
+  },
+  "quadratic_coefficient": "2550240",
+  "quartic_coefficient_magnitude": "283500",
+  "normalized_quartic": "-225/2024"
+}
+

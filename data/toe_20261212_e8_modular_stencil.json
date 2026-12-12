@@ -1,0 +1,183 @@
+﻿{
+  "8": {
+    "shells": 2,
+    "weights": [
+      24,
+      1
+    ],
+    "constraints": [
+      [
+        8,
+        0
+      ]
+    ],
+    "first_n_minus_one_rank": 1,
+    "neighbor_count": 2400,
+    "normalized_quartic": "-1/14"
+  },
+  "10": {
+    "shells": 3,
+    "weights": [
+      252,
+      21,
+      1
+    ],
+    "constraints": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "first_n_minus_one_rank": 2,
+    "neighbor_count": 9120,
+    "normalized_quartic": "-3/34"
+  },
+  "12": {
+    "shells": 5,
+    "weights": [
+      16422,
+      2254,
+      253,
+      21,
+      1
+    ],
+    "constraints": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        12,
+        0
+      ]
+    ],
+    "first_n_minus_one_rank": 4,
+    "neighbor_count": 56880,
+    "normalized_quartic": "-225/2024"
+  },
+  "14": {
+    "shells": 8,
+    "weights": [
+      5410992,
+      1074388,
+      194460,
+      31395,
+      4376,
+      499,
+      42,
+      2
+    ],
+    "constraints": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    "first_n_minus_one_rank": 7,
+    "neighbor_count": 340320,
+    "normalized_quartic": "-537/3887"
+  },
+  "16": {
+    "shells": 12,
+    "weights": [
+      17105976576,
+      4392114546,
+      1072254940,
+      247165506,
+      53320896,
+      10641847,
+      1934604,
+      313398,
+      43776,
+      4995,
+      420,
+      20
+    ],
+    "constraints": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        16,
+        0
+      ]
+    ],
+    "first_n_minus_one_rank": 11,
+    "neighbor_count": 1604400,
+    "normalized_quartic": "-145173/872947"
+  }
+}
+
