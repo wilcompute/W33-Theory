@@ -1368,3 +1368,19 @@ def test_pass12898_lepton_triangle_theorem():
     assert not a["complex_vevs_no_kaehler"]["success"] and not a["complex_vevs_with_kaehler"]["success"]
     b = load("explore_pass12898b_lepton_diagonal_p10009.json")
     assert b["classB_cases"] == 36 and b["diagonal_lepton_entry_allowed"] == 36
+
+
+def test_pass12899_majorana_tau_vectorlike():
+    import json, os
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    a = json.load(open(os.path.join(root, 'data', 'explore_pass12899a_majorana_selection.json')))
+    assert a['three_family_needed'] is True
+    assert a['singlet_rescue'] is True
+    assert a['min_singlet_degree_majorana']['(0, 1)']['22'] == 2
+    assert all(d['n_ew'] == 4 for d in a['two_family_with_singlets_no_eps_term'])
+    b = json.load(open(os.path.join(root, 'data', 'explore_pass12899b_tau_b_diagonal.json')))
+    assert abs(b['analytic_lower_bound_d_over_mtau'] - 0.3136) < 1e-3
+    assert 0.85 < b['minimal_d_over_mtau'] < 1.0
+    c = json.load(open(os.path.join(root, 'data', 'explore_pass12899c_three_family_vectorlike.json')))
+    assert c['families_with_27bar_pairs_all'] == {'2': 288}
+    assert c['families_with_27bar_pairs_bianchi'] == {'2': 45}

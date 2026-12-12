@@ -111,3 +111,10 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | class-B mixing: 1_23 first-order corrections fill off-pattern entries in all 36 cases -> one CKM angle at O(eps) | analysis/explore_pass12897b_classB_mixing_texture.py |
 | lepton triangle theorem: zero-diagonal complex symmetric => sigma3 <= sigma1 + sigma2; tree-level class-B LLL texture excluded (leptons violate by 94%) | analysis/explore_pass12898a_lepton_texture.py |
 | first-order 1_23 channel allows the diagonal lepton entry in all 36 class-B cases (tau mass at O(eps)) | analysis/explore_pass12898b_lepton_diagonal.py |
+
+## Pass 12899 — Majorana selection, tau from first order, two-family vector-like models
+- `analysis/explore_pass12899a_majorana_selection.py`: 27^2 27bar^2 Majorana needs {i,j}={k,l}. With all three families no EW-scale neutral states remain; with two families, four do. Singlet VEVs give the third nu^c an eps^2 Majorana mass, which removes them: M_R ~ M diag(1,1,eps^2). U(1)^2 level only.
+- `analysis/explore_pass12899b_tau_b_diagonal.py`: |d|/m_tau >= 0.31 (Weyl + triangle bound); numerical fit 0.94. The tau mass is first-order, so m_tau/m_b ~ eps|C|/y_b (tension with small eps).
+- `analysis/explore_pass12899c_three_family_vectorlike.py`: all 288 (and all 45 Bianchi-viable) vector-like models have 27bar pairs in exactly two families.
+- `analysis/TOE_PASS12899_TYPE2_KOSZUL_LIFT_PLAN.md`: design note for the 1_12/1_31 channels.
+- Core paper: Majorana and tau paragraphs, flavour-status table.

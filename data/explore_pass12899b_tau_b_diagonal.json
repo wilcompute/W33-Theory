@@ -1,0 +1,102 @@
+{
+ "analytic_lower_bound_d_over_mtau": 0.3135733333333333,
+ "target_ratios": [
+  0.00028,
+  0.059,
+  1.0
+ ],
+ "scan": [
+  {
+   "d_over_mtau_max": 0.05,
+   "chi2": 7.712205803224608,
+   "d_over_mtau": 0.05293153001626177,
+   "ratios": [
+    0.0002802301182834548,
+    0.9467882398654542,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 0.1,
+   "chi2": 7.413961355949776,
+   "d_over_mtau": 0.10303469735792903,
+   "ratios": [
+    0.00028023823067219406,
+    0.8966850644113983,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 0.2,
+   "chi2": 6.784358883718487,
+   "d_over_mtau": 0.20326777965055617,
+   "ratios": [
+    0.000280256545027236,
+    0.7964519638044163,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 0.3,
+   "chi2": 6.103904078927311,
+   "d_over_mtau": 0.3035451783161048,
+   "ratios": [
+    0.00028027835857308113,
+    0.6961745433253215,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 0.4,
+   "chi2": 5.36240760086939,
+   "d_over_mtau": 0.40388097046580257,
+   "ratios": [
+    0.00028030476252325503,
+    0.5958387247716735,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 0.5,
+   "chi2": 4.546312641566357,
+   "d_over_mtau": 0.504295059420124,
+   "ratios": [
+    0.0002803373397704137,
+    0.4954246032401052,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 0.6,
+   "chi2": 3.637393217760524,
+   "d_over_mtau": 0.6048140858595399,
+   "ratios": [
+    0.0002803781948067245,
+    0.3949055359456528,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 0.8,
+   "chi2": 1.4494051855111385,
+   "d_over_mtau": 0.8061377814749064,
+   "ratios": [
+    0.0002804824410265871,
+    0.1935817360840663,
+    1.0
+   ]
+  },
+  {
+   "d_over_mtau_max": 1.0,
+   "chi2": 3.574525976782712e-31,
+   "d_over_mtau": 0.9412265785059494,
+   "ratios": [
+    0.00028000000000000003,
+    0.05899999999999996,
+    1.0
+   ]
+  }
+ ],
+ "minimal_d_over_mtau": 0.9412265785059494,
+ "reading": "a single first-order diagonal entry rescues the charged-lepton hierarchy only if |d| is a sizeable fraction of m_tau; with m_tau ~ m_b at mu*, this requires eps|C|/y_b of that size (no small-eps expansion for the tau). Analytic bound |d|/m_tau >= (1-r_e-r_mu)/3 = 0.31 from Weyl + triangle; numerical optimum 0.94: the tau mass is essentially the first-order diagonal entry, so m_tau/m_b ~ eps|C|/y_b"
+}

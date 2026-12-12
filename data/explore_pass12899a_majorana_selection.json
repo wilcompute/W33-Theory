@@ -1,0 +1,249 @@
+{
+ "majorana_support_by_27bar_families": {
+  "(0, 1)": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "(0, 1, 2)": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ "rule": "Majorana entries only between families carrying 27bar VEVs (rank <= number of such families)",
+ "with_majorana_two_families": {
+  "n_light": 1,
+  "n_ew": 4,
+  "active_nu_weight_in_light": 0.967,
+  "active_nu_weight_in_ew": 0.704
+ },
+ "with_majorana_three_families": {
+  "n_light": 3,
+  "n_ew": 0,
+  "active_nu_weight_in_light": 1.671,
+  "active_nu_weight_in_ew": 0.0
+ },
+ "scan": {
+  "F=(0, 1),MR=1.0": [
+   {
+    "n_light": 1,
+    "n_ew": 4,
+    "active_nu_weight_in_light": 0.587,
+    "active_nu_weight_in_ew": 1.084
+   },
+   {
+    "n_light": 1,
+    "n_ew": 4,
+    "active_nu_weight_in_light": 0.967,
+    "active_nu_weight_in_ew": 0.704
+   },
+   {
+    "n_light": 1,
+    "n_ew": 4,
+    "active_nu_weight_in_light": 0.997,
+    "active_nu_weight_in_ew": 0.674
+   }
+  ],
+  "F=(0, 1),MR=0.01": [
+   {
+    "n_light": 0,
+    "n_ew": 6,
+    "active_nu_weight_in_light": 0.0,
+    "active_nu_weight_in_ew": 1.671
+   },
+   {
+    "n_light": 1,
+    "n_ew": 6,
+    "active_nu_weight_in_light": 0.967,
+    "active_nu_weight_in_ew": 0.704
+   },
+   {
+    "n_light": 1,
+    "n_ew": 6,
+    "active_nu_weight_in_light": 0.997,
+    "active_nu_weight_in_ew": 0.674
+   }
+  ],
+  "F=(0, 1, 2),MR=1.0": [
+   {
+    "n_light": 3,
+    "n_ew": 0,
+    "active_nu_weight_in_light": 1.671,
+    "active_nu_weight_in_ew": 0.0
+   },
+   {
+    "n_light": 3,
+    "n_ew": 0,
+    "active_nu_weight_in_light": 1.671,
+    "active_nu_weight_in_ew": 0.0
+   },
+   {
+    "n_light": 3,
+    "n_ew": 0,
+    "active_nu_weight_in_light": 1.671,
+    "active_nu_weight_in_ew": 0.0
+   }
+  ],
+  "F=(0, 1, 2),MR=0.01": [
+   {
+    "n_light": 0,
+    "n_ew": 5,
+    "active_nu_weight_in_light": 0.0,
+    "active_nu_weight_in_ew": 1.671
+   },
+   {
+    "n_light": 1,
+    "n_ew": 5,
+    "active_nu_weight_in_light": 0.973,
+    "active_nu_weight_in_ew": 0.698
+   },
+   {
+    "n_light": 1,
+    "n_ew": 5,
+    "active_nu_weight_in_light": 0.997,
+    "active_nu_weight_in_ew": 0.674
+   }
+  ]
+ },
+ "three_family_needed": true,
+ "reading_old": "Majorana masses can only arise for families that carry 27bar VEVs; whether the active neutrinos then become light is read off from the augmented neutral spectrum above (active-neutrino weight in the light vs electroweak states)",
+ "min_singlet_degree_reversed_orientation": {
+  "(0, 1)": {
+   "00": 0,
+   "01": 0,
+   "02": 1,
+   "11": 0,
+   "12": 1,
+   "22": 2
+  },
+  "(0, 1, 2)": {
+   "00": 0,
+   "01": 0,
+   "02": 0,
+   "11": 0,
+   "12": 0,
+   "22": 0
+  }
+ },
+ "min_singlet_degree_majorana": {
+  "(0, 1)": {
+   "00": 0,
+   "01": 0,
+   "02": 1,
+   "11": 0,
+   "12": 1,
+   "22": 2
+  },
+  "(0, 1, 2)": {
+   "00": 0,
+   "01": 0,
+   "02": 0,
+   "11": 0,
+   "12": 0,
+   "22": 0
+  }
+ },
+ "two_family_with_singlets": {
+  "eps=0.3": [
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.048022701777494875
+   },
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.0722875346364216
+   },
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.08305062059479398
+   }
+  ],
+  "eps=0.2": [
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.02134342301222606
+   },
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.03212779317205745
+   },
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.03691138693189709
+   }
+  ],
+  "eps=0.1": [
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.005335855753084992
+   },
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.008031948294484085
+   },
+   {
+    "n_ew": 0,
+    "n_light": 3,
+    "smallest_heavy": 0.009227846737074883
+   }
+  ]
+ },
+ "two_family_with_singlets_no_eps_term": [
+  {
+   "n_ew": 4,
+   "n_light": 1,
+   "smallest_heavy": 0.5027385001701626
+  },
+  {
+   "n_ew": 4,
+   "n_light": 1,
+   "smallest_heavy": 0.5275591132430798
+  },
+  {
+   "n_ew": 4,
+   "n_light": 1,
+   "smallest_heavy": 0.6500622633052778
+  }
+ ],
+ "singlet_rescue": true,
+ "reading": "Selection rule: the 27 27 27bar 27bar Majorana operator is U(1)^2-neutral only for {i,j}={k,l}, so the right-handed Majorana matrix lives on the families with 27bar VEVs.  With Majorana masses >> v on all three families every electroweak-scale neutral state disappears (3 seesaw-light states, 0 EW states, 3 seeds); with only two families 4 EW-scale neutral states survive.  So a viable neutrino sector needs 27bar VEVs (vector-like pairs) in all three families -- or Majorana masses much larger than the VEV scale v.  Toy: random O(1) couplings, v=1e-4.  Including singlet VEVs relaxes this: 2e_3-e_1-e_2 = 2 q_31 + q_12, so with 27bar pairs only in families 1,2 (the case for all 288 |c1|<=4 vector-like models, 12899c) the third right-handed neutrino gets a Majorana mass at order eps^2 (<1_31>^2 with 27bar_1 27bar_1, or <1_23>^2 with 27bar_2 27bar_2 in the other orientation; U(1)^2 selection only; the Z3 character of the coefficient is not computed).  With eps^3 M >> v no EW-scale neutral state survives (see two_family_with_singlets): a hierarchical M_R ~ M diag(1,1,eps^2)."
+}
