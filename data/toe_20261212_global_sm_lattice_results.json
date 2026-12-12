@@ -1,0 +1,163 @@
+{
+  "primitive_surface_bases": [
+    {
+      "surface": "X",
+      "primitive_minor_gcd": 1,
+      "coinvariant_smith": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "invariant_basis": [
+        [
+          -3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "surface": "Y",
+      "primitive_minor_gcd": 1,
+      "coinvariant_smith": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "invariant_basis": [
+        [
+          -3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "free_axion_rank": 6,
+  "H2_cohomology_torsion": "Z3",
+  "mixed_basic_class": "q(x+y)-q(x)-q(y)=<x,y>",
+  "adjoint_trace_factor": 60,
+  "checked_candidates": 45,
+  "global_cocharacter_basis": [
+    [
+      "1",
+      "0",
+      "0",
+      "2/3"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "1/3"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "2/3"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1/3"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "2/3"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1/3"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "direct_product_index": 6,
+  "central_glue_order": 6,
+  "connected_group": "(SU3 x SU2 x U1)/Z6",
+  "scope": "conditional level-one heterotic B-field differential-character transgression on free lattice; connected gauge group assuming stated Wilson centralizer and VEV pattern; torsion gerbe, universal axion/hidden gauge sectors and full stability/Yukawas not evaluated"
+}

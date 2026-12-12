@@ -1,0 +1,349 @@
+{
+  "density_checks": [
+    {
+      "cap": 1e-05,
+      "conditional_density": 0.1343504569325398,
+      "monte_carlo_density": 0.13367749999999998,
+      "conditional_factor": 1.343504569325398,
+      "factor_using_original_log_prior_1e_9_to_1e_4": 1.0748036554603184
+    },
+    {
+      "cap": 0.0001,
+      "conditional_density": 0.1731954456266365,
+      "monte_carlo_density": 0.172495,
+      "conditional_factor": 1.731954456266365,
+      "factor_using_original_log_prior_1e_9_to_1e_4": 1.731954456266365
+    }
+  ],
+  "coverage_checks": [
+    {
+      "scenario": "10 ab-1|background-limited|g=1",
+      "reach": 3.999687487792015e-06,
+      "analytic_coverage": 0.24685063084630132,
+      "Monte_Carlo": 0.24725702957463588
+    },
+    {
+      "scenario": "10 ab-1|background-limited|g=3",
+      "reach": 1.3332291625973383e-06,
+      "analytic_coverage": 0.5427938339270041,
+      "Monte_Carlo": 0.5428776816301294
+    },
+    {
+      "scenario": "10 ab-1|background-limited|g=10",
+      "reach": 3.999687487792015e-07,
+      "analytic_coverage": 0.8365051889406511,
+      "Monte_Carlo": 0.8364209112909909
+    },
+    {
+      "scenario": "10 ab-1|background-free|g=1",
+      "reach": 1.0665e-06,
+      "analytic_coverage": 0.602779803126976,
+      "Monte_Carlo": 0.6026377956788497
+    },
+    {
+      "scenario": "10 ab-1|background-free|g=3",
+      "reach": 3.5550000000000003e-07,
+      "analytic_coverage": 0.8583689985278389,
+      "Monte_Carlo": 0.8581821669443082
+    },
+    {
+      "scenario": "10 ab-1|background-free|g=10",
+      "reach": 1.0665e-07,
+      "analytic_coverage": 0.9887651120055664,
+      "Monte_Carlo": 0.9886789325531438
+    },
+    {
+      "scenario": "50 ab-1|background-limited|g=1",
+      "reach": 1.788714622291661e-06,
+      "analytic_coverage": 0.46362510892114017,
+      "Monte_Carlo": 0.4638061991178171
+    },
+    {
+      "scenario": "50 ab-1|background-limited|g=3",
+      "reach": 5.962382074305536e-07,
+      "analytic_coverage": 0.7507014354299748,
+      "Monte_Carlo": 0.7505212179226335
+    },
+    {
+      "scenario": "50 ab-1|background-limited|g=10",
+      "reach": 1.788714622291661e-07,
+      "analytic_coverage": 0.9534526443447698,
+      "Monte_Carlo": 0.953520118220326
+    },
+    {
+      "scenario": "50 ab-1|background-free|g=1",
+      "reach": 2.133e-07,
+      "analytic_coverage": 0.9343439850868424,
+      "Monte_Carlo": 0.9341165647199484
+    },
+    {
+      "scenario": "50 ab-1|background-free|g=3",
+      "reach": 7.110000000000001e-08,
+      "analytic_coverage": 0.9984267440551282,
+      "Monte_Carlo": 0.998368604197492
+    },
+    {
+      "scenario": "50 ab-1|background-free|g=10",
+      "reach": 2.133e-08,
+      "analytic_coverage": 1.0,
+      "Monte_Carlo": 1.0
+    }
+  ],
+  "conditional_detector_scenarios": [
+    {
+      "luminosity": 10,
+      "background_exponent": 0.5,
+      "visible_fraction": 1.0,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 3.999687487792015e-06,
+      "coverage": 0.24685063084630132,
+      "information_bits": 0.13826670866331647,
+      "null_odds_multiplier": 1.3277578671063395
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 0.5,
+      "visible_fraction": 1.0,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 3.999687487792015e-06,
+      "coverage": 0.5326160614990598,
+      "information_bits": 0.34210244744186685,
+      "null_odds_multiplier": 2.1395686022231346
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.5,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 7.99937497558403e-06,
+      "coverage": 0.06013125865544555,
+      "information_bits": 0.03130067734193792,
+      "null_odds_multiplier": 1.0639783578390138
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.5,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 7.99937497558403e-06,
+      "coverage": 0.41674311631283656,
+      "information_bits": 0.25207149237800514,
+      "null_odds_multiplier": 1.714510412081757
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.2,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 1.9998437438960072e-05,
+      "coverage": 0.0,
+      "information_bits": 0.0,
+      "null_odds_multiplier": 1.0
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.2,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 1.9998437438960072e-05,
+      "coverage": 0.2635674146338248,
+      "information_bits": 0.1486786087044234,
+      "null_odds_multiplier": 1.3578975453710698
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 1,
+      "visible_fraction": 1.0,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 1.0665e-06,
+      "coverage": 0.602779803126976,
+      "information_bits": 0.4031372845435706,
+      "null_odds_multiplier": 2.5174953536404936
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 1,
+      "visible_fraction": 1.0,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 1.0665e-06,
+      "coverage": 0.7534959894140926,
+      "information_bits": 0.5578748205408541,
+      "null_odds_multiplier": 4.05672912835427
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 1,
+      "visible_fraction": 0.5,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 2.133e-06,
+      "coverage": 0.4162057203915943,
+      "information_bits": 0.25168044158266967,
+      "null_odds_multiplier": 1.7129321662260455
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 1,
+      "visible_fraction": 0.5,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 2.133e-06,
+      "coverage": 0.6377132068977238,
+      "information_bits": 0.4357840220673833,
+      "null_odds_multiplier": 2.7602441464591085
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 1,
+      "visible_fraction": 0.2,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 5.3325e-06,
+      "coverage": 0.16937613643277216,
+      "information_bits": 0.09191828748535974,
+      "null_odds_multiplier": 1.2039143634826035
+    },
+    {
+      "luminosity": 10,
+      "background_exponent": 1,
+      "visible_fraction": 0.2,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 5.3325e-06,
+      "coverage": 0.4845375052187122,
+      "information_bits": 0.3032865991436262,
+      "null_odds_multiplier": 1.9400053546559248
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 0.5,
+      "visible_fraction": 1.0,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 1.788714622291661e-06,
+      "coverage": 0.46362510892114017,
+      "information_bits": 0.2870745321878013,
+      "null_odds_multiplier": 1.8643676589495244
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 0.5,
+      "visible_fraction": 1.0,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 1.788714622291661e-06,
+      "coverage": 0.6671403849316772,
+      "information_bits": 0.4646308747751773,
+      "null_odds_multiplier": 3.0042695320510413
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.5,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 3.577429244583322e-06,
+      "coverage": 0.2769057367302846,
+      "information_bits": 0.1570980865681662,
+      "null_odds_multiplier": 1.3829455588240482
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.5,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 3.577429244583322e-06,
+      "coverage": 0.551267439745454,
+      "information_bits": 0.35778656252228874,
+      "null_odds_multiplier": 2.2284988622905915
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.2,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 8.943573111458304e-06,
+      "coverage": 0.030076152771462472,
+      "information_bits": 0.015485615876802666,
+      "null_odds_multiplier": 1.0310087775008339
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 0.5,
+      "visible_fraction": 0.2,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 8.943573111458304e-06,
+      "coverage": 0.3980917380664424,
+      "information_bits": 0.2386275252188096,
+      "null_odds_multiplier": 1.6613827442534528
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 1,
+      "visible_fraction": 1.0,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 2.133e-07,
+      "coverage": 0.9343439850868424,
+      "information_bits": 0.8247556861565601,
+      "null_odds_multiplier": 15.230896991276229
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 1,
+      "visible_fraction": 1.0,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 2.133e-07,
+      "coverage": 0.9592556694685013,
+      "information_bits": 0.8776010472006309,
+      "null_odds_multiplier": 24.54329196124397
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 1,
+      "visible_fraction": 0.5,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 4.266e-07,
+      "coverage": 0.8238600158225975,
+      "information_bits": 0.646354104242434,
+      "null_odds_multiplier": 5.677302656010417
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 1,
+      "visible_fraction": 0.5,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 4.266e-07,
+      "coverage": 0.8906923342114261,
+      "information_bits": 0.7461791700235902,
+      "null_odds_multiplier": 9.14848920051252
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 1,
+      "visible_fraction": 0.2,
+      "BR_cap": 1e-05,
+      "BR_total_reach": 1.0665e-06,
+      "coverage": 0.602779803126976,
+      "information_bits": 0.4031372845435706,
+      "null_odds_multiplier": 2.5174953536404936
+    },
+    {
+      "luminosity": 50,
+      "background_exponent": 1,
+      "visible_fraction": 0.2,
+      "BR_cap": 0.0001,
+      "BR_total_reach": 1.0665e-06,
+      "coverage": 0.7534959894140926,
+      "information_bits": 0.5578748205408541,
+      "null_odds_multiplier": 4.05672912835427
+    }
+  ],
+  "illustrative_axion_mass_tilt": [
+    {
+      "source": "toponium 172.80(26)",
+      "unweighted_median": 204.61770375904348,
+      "log_sigma": 1.1699328617459996,
+      "illustrative_tilted_median": 454.6722079904944
+    },
+    {
+      "source": "direct 172.56(31)",
+      "unweighted_median": 90.11931115406009,
+      "log_sigma": 1.3873030258628791,
+      "illustrative_tilted_median": 276.946253072322
+    }
+  ],
+  "scope": "analytic reproduction under prior assumptions; detector scenario conditional on equal per-decay efficiencies and assumed background scaling; no new Belle II detector study or posterior for A"
+}

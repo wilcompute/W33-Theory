@@ -1,0 +1,92 @@
+{
+  "simplex_rows": [
+    {
+      "signature": "Euclidean",
+      "frame_det": 1,
+      "closure_rank": 12,
+      "reduced_real_dimension": 18,
+      "simplicity_reality_rank": 5,
+      "tetrad_solution_dimension": 13,
+      "urbantke_factor": "12"
+    },
+    {
+      "signature": "Lorentzian",
+      "frame_det": 1,
+      "closure_rank": 24,
+      "reduced_real_dimension": 36,
+      "simplicity_reality_rank": 20,
+      "tetrad_solution_dimension": 16,
+      "urbantke_factor": "12*I"
+    },
+    {
+      "signature": "Euclidean",
+      "frame_det": 3,
+      "closure_rank": 12,
+      "reduced_real_dimension": 18,
+      "simplicity_reality_rank": 5,
+      "tetrad_solution_dimension": 13,
+      "urbantke_factor": "12"
+    },
+    {
+      "signature": "Lorentzian",
+      "frame_det": 3,
+      "closure_rank": 24,
+      "reduced_real_dimension": 36,
+      "simplicity_reality_rank": 20,
+      "tetrad_solution_dimension": 16,
+      "urbantke_factor": "12*I"
+    },
+    {
+      "signature": "Euclidean",
+      "frame_det": 7,
+      "closure_rank": 12,
+      "reduced_real_dimension": 18,
+      "simplicity_reality_rank": 5,
+      "tetrad_solution_dimension": 13,
+      "urbantke_factor": "12"
+    },
+    {
+      "signature": "Lorentzian",
+      "frame_det": 7,
+      "closure_rank": 24,
+      "reduced_real_dimension": 36,
+      "simplicity_reality_rank": 20,
+      "tetrad_solution_dimension": 16,
+      "urbantke_factor": "12*I"
+    }
+  ],
+  "primary_simplicity_rank": 5,
+  "lapse_shift_dimension": 4,
+  "curved_fan_cells": 5,
+  "normal_holonomy": [
+    [
+      "9653287/9765625",
+      "-1476984/9765625"
+    ],
+    [
+      "1476984/9765625",
+      "9653287/9765625"
+    ]
+  ],
+  "chiral_holonomy": [
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "9653287/9765625",
+      "-1476984/9765625"
+    ],
+    [
+      "0",
+      "1476984/9765625",
+      "9653287/9765625"
+    ]
+  ],
+  "shape_matching": true,
+  "nontrivial_curvature": true,
+  "Bianchi_exact": true,
+  "scope": "local chiral Plebanski simplicity and Lorentzian reality, exact metric reconstruction and curved shape-matched cells; no nonlinear lattice Hamiltonian constraint closure or emergent gravity proof"
+}

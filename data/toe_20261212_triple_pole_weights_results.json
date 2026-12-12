@@ -1,0 +1,358 @@
+{
+  "B5_trace_rows": [
+    {
+      "weight": [
+        13,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "highest_weight_slice_dims": [
+        0,
+        32
+      ],
+      "trace": 256
+    },
+    {
+      "weight": [
+        13,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "highest_weight_slice_dims": [
+        0,
+        512
+      ],
+      "trace": 4096
+    },
+    {
+      "weight": [
+        13,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "highest_weight_slice_dims": [
+        0,
+        864
+      ],
+      "trace": 6912
+    },
+    {
+      "weight": [
+        13,
+        3,
+        3,
+        1,
+        1,
+        3
+      ],
+      "highest_weight_slice_dims": [
+        0,
+        1728
+      ],
+      "trace": 13824
+    },
+    {
+      "weight": [
+        13,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "highest_weight_slice_dims": [
+        0,
+        1536
+      ],
+      "trace": 12288
+    },
+    {
+      "weight": [
+        15,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "highest_weight_slice_dims": [
+        32,
+        288
+      ],
+      "trace": 4352
+    }
+  ],
+  "unresolved_rank_before_single_overlap": 1,
+  "single_triple_overlap_trace": "62272/115",
+  "all_pole_traces": {
+    "29": "69632/115",
+    "49": "430848/115",
+    "75": "22528/115",
+    "77": "69120/23",
+    "79": "338688/23",
+    "81": "199680/23",
+    "89": "82944/23",
+    "91": "138240/23",
+    "93": "25088/23",
+    "95": "6912/115"
+  },
+  "resolved_rows": [
+    {
+      "B5": [
+        13,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pole": 75,
+      "trace": "22528/115"
+    },
+    {
+      "B5": [
+        13,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pole": 95,
+      "trace": "6912/115"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "pole": 77,
+      "trace": "69120/23"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "pole": 93,
+      "trace": "25088/23"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pole": 79,
+      "trace": "112896/23"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "pole": 91,
+      "trace": "46080/23"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        3,
+        1,
+        1,
+        3
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "pole": 79,
+      "trace": "225792/23"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        3,
+        1,
+        1,
+        3
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        3,
+        3,
+        1,
+        1,
+        3
+      ],
+      "pole": 91,
+      "trace": "92160/23"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "pole": 81,
+      "trace": "199680/23"
+    },
+    {
+      "B5": [
+        13,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "pole": 89,
+      "trace": "82944/23"
+    },
+    {
+      "B5": [
+        15,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pole": 29,
+      "trace": "69632/115"
+    },
+    {
+      "B5": [
+        15,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "D5_chirality_aggregated": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pole": 49,
+      "trace": "430848/115"
+    }
+  ],
+  "total_trace": 41728,
+  "exact_resolvent_trace": "36024863535443588864/65322699106289625",
+  "numeric_resolvent_trace": 551.4907379565846,
+  "old_interval": [
+    471.1774646517434,
+    561.0243448449983
+  ],
+  "scope": "exact trace of strong-bath inverse across all single/triple insertions, conditional on prior Gram, pole and top-ground certificates. Full operator-valued Gram resolution and H6 not completed."
+}
