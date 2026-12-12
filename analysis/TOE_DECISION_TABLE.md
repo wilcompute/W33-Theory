@@ -64,6 +64,9 @@
 | B′ double count (12911) | B′'s 0.25 "reheating overlap" (12709) duplicated the T_R dependence now inside the baryogenesis density; removed: **B′ 0.125–0.23 vs A 0.026–0.040 (A:B′ 0.18)**; the 0.34 range factor stays |
 | Belle II reach (12911) | scaled from Belle's Λ + invisible limit: B′ coverage 25–86% (10 ab⁻¹), 46–100% (50 ab⁻¹), set by how many baryon channels the inclusive analysis sums |
 | Information ranking (12911) | FCC-hh top partner 0.62 bit > broadband haloscopes 0.57 > 400 μeV haloscopes 0.30 ≈ Belle II 50 ab⁻¹ 0.29 > Belle II 10 ab⁻¹ 0.19 > HL-LHC 0.01; A's overclosure factor unchanged by 2026 string results |
+| B′ second DM (12912) | mesogenesis gives only 19–50% of the DM; the remaining component (B′'s ULA) was never charged: factor 0.11–0.16 → **B′ 0.014–0.036 vs A 0.026–0.040, A:B′ 1.35 (tie)**; prior-range spread ×0.35–1.5 on B′ |
+| Haloscope gap (12912) | no projected experiment reaches 230 μeV at KSVZ (ALPHA ≲ 200 μeV, MADMAX 50–100 μeV, BREAD ≳ 1 meV): A's near-term test weak; Belle II inclusive becomes the most informative 2030s measurement (0.48–0.68 bit) |
+| Ledger (12912) | `analysis/toe_ledger.py` regenerates `TOE_LEDGER.md` from the certificates (controls reproduce A and the hybrid exactly); all ledger changes go through it |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 

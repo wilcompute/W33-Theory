@@ -1,0 +1,52 @@
+{
+ "second_dm": {
+  "psi_share": [
+   0.1869650281178694,
+   0.49724722645559893
+  ],
+  "dm_factor_ULA": 0.10922398476181303,
+  "dm_factor_generic_axion": 0.155
+ },
+ "prior_sensitivity": {
+  "range_factor": {
+   "[1e-4,1] (ledger)": 0.3404319590043982,
+   "[1e-6,1]": 0.22695463933626547,
+   "[1e-3,1] (MVV original 1e-3..1e-1)": 0.12057594533919762
+  },
+  "baryogenesis_factor": {
+   "A_CP >= 1e-4": 1.0057375,
+   "A_CP >= 1e-3": 1.348275,
+   "A_CP >= 1e-2": 1.9960249999999997
+  }
+ },
+ "haloscope": {
+  "P_cover_2035": [
+   0.0,
+   0.3
+  ],
+  "previous": 0.6,
+  "note": "no projected experiment reaches 230 ueV at KSVZ: ALPHA <~200 ueV, MADMAX 50-100 ueV, BREAD >~1 meV"
+ },
+ "early_tests": {
+  "fsigma8 3% (DESI DR2-era)": [
+   0.6666666666666667,
+   1.0
+  ],
+  "fsigma8 1.5% (DESI final)": [
+   1.3333333333333335,
+   2.0
+  ],
+  "fsigma8 1% (DESI + Euclid)": [
+   2.0,
+   3.0
+  ],
+  "CMB lensing 2.3% (ACT DR6)": [
+   0.6521739130434783,
+   1.5217391304347827
+  ],
+  "CMB lensing 1% (SO)": [
+   1.5,
+   3.5000000000000004
+  ]
+ }
+}

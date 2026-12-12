@@ -10,13 +10,13 @@ f25 = J("explore_pass12725_round.json"); ax = J("explore_pass12725_axion_shift.j
 f26 = J("explore_pass12726_round.json"); f27 = J("explore_pass12727_round.json")
 f34 = J("explore_pass12734_round.json"); l01 = J("toe_pass12901_lepto.json"); f37 = J("explore_pass12737_round.json"); f38 = J("explore_pass12738_round.json")
 l02 = J("toe_pass12902_lepto.json"); s02 = J("toe_pass12902_so10.json")
-r11 = J("toe_pass12911_round.json"); r10 = J("toe_pass12910_round.json"); r09 = J("toe_pass12909_round.json"); l08 = J("toe_pass12908_ledger.json"); d07 = J("toe_pass12907_dm.json"); f07 = J("toe_pass12907_fcc.json"); o06 = J("toe_pass12906_orbifold.json"); k06 = J("toe_pass12906_kappa.json"); h05 = J("toe_pass12905_hybrid.json"); h04 = J("toe_pass12904_hybrid.json"); s03 = J("toe_pass12903_so10.json"); e03 = J("toe_pass12903_evidence.json"); x03 = J("toe_pass12903_e6_3plus2.json")
+LG = J("toe_ledger.json"); r11 = J("toe_pass12911_round.json"); r10 = J("toe_pass12910_round.json"); r09 = J("toe_pass12909_round.json"); l08 = J("toe_pass12908_ledger.json"); d07 = J("toe_pass12907_dm.json"); f07 = J("toe_pass12907_fcc.json"); o06 = J("toe_pass12906_orbifold.json"); k06 = J("toe_pass12906_kappa.json"); h05 = J("toe_pass12905_hybrid.json"); h04 = J("toe_pass12904_hybrid.json"); s03 = J("toe_pass12903_so10.json"); e03 = J("toe_pass12903_evidence.json"); x03 = J("toe_pass12903_e6_3plus2.json")
 ps = [r["P_stable"] for r in misc["stability"]["rows"]]
 good = f25["partial_coupling"]["good"]; best = min(good, key=lambda p: p["chi2"]) if good else None
 b2 = {r["lumi_ab"]: r for r in f23["belle2"]["curve"]}
 mis = next(r for r in f26["misalignment"]["rows"] if abs(r["f_a"] - 2.48e10) < 1e9)
 status = {
-    "updated": datetime.date.today().isoformat(), "through_pass": 12911,
+    "updated": datetime.date.today().isoformat(), "through_pass": 12912,
     "Mt": "172.80 ± 0.26 GeV", "mu0": f"{web['top_mass']['rows'][1]['mu0']:.1e} GeV".replace("e+10", " × 10¹⁰"),
     "P_stable": f"{min(ps):.0e} to {max(ps):.0e}",
     "floor_today": f"{f24['y_floor_mc']['median']:.2f} (95%: {f24['y_floor_mc']['p2_5']:.2f}–{f24['y_floor_mc']['p97_5']:.2f})",
@@ -37,10 +37,10 @@ status = {
     "hybrid_pg_ok_priors": "{:.0%}–{:.0%}".format(min(v["frac_two_loop"] for v in s03["prior_sensitivity"].values()), max(v["frac_two_loop"] for v in s03["prior_sensitivity"].values())),
     "hybrid_tau_e_min": f"{h04['erratum']['so10_min_unifying']['e+pi0']:.1e} yr",
     "hybrid_pg_ok_pert": "{:.0%}–{:.0%}".format(h04["yukawa_two_loop"]["by_coupling_cut"]["1.0"]["frac_light"], h04["yukawa_two_loop"]["by_coupling_cut"]["1.0"]["frac_heavy"]),
-    "evidence_W15": "B′ {:.3f}–{:.3f}; A {:.3f}–{:.3f}; hybrid {:.4f}–{:.4f}".format(*r11["Bprime_factors"]["B_drop"], *r10["baryogenesis"]["ledger_after"]["1e-05"]["A"], *r09["hybrid_final"]["kappa_generic"]),
-    "A_evidence": "{:.3f}–{:.3f}".format(*r10["baryogenesis"]["ledger_after"]["1e-05"]["A"]),
-    "odds_A_Bp": "{:.2f}".format(r11["Bprime_factors"]["odds_drop"]),
-    "Bprime_evidence": "{:.3f}–{:.3f}".format(*r11["Bprime_factors"]["B_drop"]),
+    "evidence_W15": "B′ {:.3f}–{:.3f}; A {:.3f}–{:.3f}; hybrid {:.4f}–{:.4f}".format(*LG["B'"]["evidence"], *r10["baryogenesis"]["ledger_after"]["1e-05"]["A"], *r09["hybrid_final"]["kappa_generic"]),
+    "A_evidence": "{:.3f}–{:.3f}".format(*LG["A"]["evidence"]),
+    "odds_A_Bp": "{:.2f}".format(LG["odds_A_Bprime"]),
+    "Bprime_evidence": "{:.3f}–{:.3f}".format(*LG["B'"]["evidence"]),
     "fcc_syst_needed": "5%",
     "hybrid_evidence_axion": "{:.3f}".format(d07["axion"]["evidence"]["axion, post-inflation"][0]),
     "fcc_bf_017": "{:.0f}–{:.0f}".format(*sorted(x["BF_hybrid_over_Bprime"] for x in f07["rows"] if x["truth"] == "hybrid" and x["sigma"] == 0.017)),

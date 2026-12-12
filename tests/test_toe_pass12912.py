@@ -1,0 +1,32 @@
+"""Pass 12912 (Claude track): second DM component, ledger regeneration, haloscope gap, early tests."""
+import json, os, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+run = lambda s: subprocess.run([sys.executable, os.path.join(ROOT, "analysis", s)], capture_output=True, text=True, timeout=600)
+
+
+def test_round():
+    out = run("toe_pass12912_round.py"); assert out.returncode == 0, out.stderr[-2000:]
+    d = json.load(open(os.path.join(ROOT, "data", "toe_pass12912_round.json")))
+    assert 0.08 < d["second_dm"]["dm_factor_ULA"] < 0.14 and 0.18 < d["second_dm"]["psi_share"][0] < 0.2
+    assert abs(d["prior_sensitivity"]["range_factor"]["[1e-4,1] (ledger)"] - 0.34) < 0.01
+
+
+def test_ledger_reproduces_and_ties():
+    out = run("toe_ledger.py"); assert out.returncode == 0, out.stderr[-2000:]
+    L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
+    a = L["A"]["evidence"]; h = L["hybrid (closed)"]["evidence"]; b = L["B'"]["evidence"]
+    assert abs(a[0] - 0.0259) < 5e-4 and abs(a[1] - 0.0408) < 5e-4          # control: Pass 12910 A
+    assert abs(h[0] - 0.0019) < 2e-4 and abs(h[1] - 0.0038) < 2e-4          # control: Pass 12909 hybrid
+    assert 0.010 < b[0] < b[1] < 0.040 and 1.0 < L["odds_A_Bprime"] < 1.8
+
+
+def test_information_order():
+    L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
+    i = L["information_bits"]
+    assert i["Belle II inclusive 10 ab-1"] > i["haloscopes covering 230 ueV by ~2035 (P 0-0.3)"]
+
+
+def test_notes():
+    t = open(os.path.join(ROOT, "analysis", "NOTE_BELLE2_INCLUSIVE_MESOGENESIS.md"), encoding="utf-8").read()
+    assert "channel-summed" in t.lower() and os.path.exists(os.path.join(ROOT, "analysis", "TOE_LEDGER.md"))

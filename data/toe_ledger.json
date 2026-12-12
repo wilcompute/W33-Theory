@@ -1,0 +1,123 @@
+{
+ "A": {
+  "factors": [
+   {
+    "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t|",
+    "value": 5.229505158552772,
+    "source": "Pass 12909 (12733 recipe)"
+   },
+   {
+    "name": "axion DM (pre-inflation misalignment)",
+    "value": 0.082,
+    "source": "Pass 12733"
+   },
+   {
+    "name": "trials (coincidence f_a ~ mu0)",
+    "value": 0.125,
+    "source": "Pass 12733"
+   },
+   {
+    "name": "overclosure risk (2025-26 string ranges)",
+    "value": [
+     0.53,
+     0.77
+    ],
+    "source": "Pass 12744; unchanged in 12911"
+   },
+   {
+    "name": "neutrino ordering vs data",
+    "value": [
+     0.843,
+     0.916
+    ],
+    "source": "Pass 12903"
+   },
+   {
+    "name": "baryogenesis density (MFV leptogenesis)",
+    "value": 1.0799999999999998,
+    "source": "Pass 12910"
+   }
+  ],
+  "evidence": [
+   0.025864951050373012,
+   0.04083141358322499
+  ]
+ },
+ "B'": {
+  "factors": [
+   {
+    "name": "m_t sensitivity: W x |dy'/dM_t|",
+    "value": 0.6631300431366269,
+    "source": "Pass 12908"
+   },
+   {
+    "name": "dark-dimension coupling range",
+    "value": 0.34,
+    "source": "Pass 12709"
+   },
+   {
+    "name": "Belle 2026 m_psi window",
+    "value": [
+     0.4147058823529412,
+     0.5953423778673569
+    ],
+    "source": "Pass 12908"
+   },
+   {
+    "name": "baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4)",
+    "value": [
+     1.3367749999999996,
+     1.72495
+    ],
+    "source": "Pass 12910"
+   },
+   {
+    "name": "second DM component (>= 53% of DM; ULA or generic axion)",
+    "value": [
+     0.10922398476181303,
+     0.155
+    ],
+    "source": "Pass 12912"
+   }
+  ],
+  "evidence": [
+   0.013651933002057706,
+   0.03588827863001876
+  ]
+ },
+ "hybrid (closed)": {
+  "factors": [
+   {
+    "name": "m_t sensitivity: W x |dy'/dM_t|",
+    "value": 0.8035385440158762,
+    "source": "Pass 12908"
+   },
+   {
+    "name": "axion DM incl. PQ sector and T_RH bound",
+    "value": 0.022587239583333304,
+    "source": "Pass 12907"
+   },
+   {
+    "name": "unification (generic kappa, orbifold)",
+    "value": [
+     0.10703724029911545,
+     0.2090344609213862
+    ],
+    "source": "Passes 12907/12909"
+   }
+  ],
+  "evidence": [
+   0.0019426956849824346,
+   0.003793916436090722
+  ]
+ },
+ "odds_A_Bprime": 1.3463076243786816,
+ "information_bits": {
+  "FCC-hh top partner to ~10 TeV": 0.9842280067907414,
+  "broadband to 1.5 meV by ~2045": 0.8535004238928323,
+  "Belle II inclusive 50 ab-1": 0.6847159643601324,
+  "Belle II inclusive 10 ab-1": 0.48236919508374165,
+  "haloscopes covering 230 ueV by ~2035 (P 0-0.3)": 0.07328791945603785,
+  "HL-LHC top-partner discovery": 0.026671562892654974
+ }
+}
