@@ -12,14 +12,16 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 mu = 10 ** 15.89; mtau_hi = 1.0          # m_tau near 1e16 GeV is ~1.0 GeV (SM running); d ~ 0.94 m_tau
 d = 0.94 * mtau_hi; m3 = 0.050e-9        # GeV
 rows = []
-for eps in (0.1, 0.2, 0.3):
+for power in (2, 4):                     # parallel 355c33987: actual D-flat VEVs give weak Majorana eigenvalues eps^2 and eps^4
+  for eps in (0.1, 0.2, 0.3):
     for vbar_name, vbar in (('mu*', mu), ('mu*/10', mu / 10)):
         for Ms_name, Ms in (('mu*', mu), ('1e17', 1e17), ('M_Pl_red', 2.4e18)):
-            MR3 = eps ** 2 * vbar ** 2 / Ms
+            MR3 = eps ** power * vbar ** 2 / Ms
             r = np.sqrt(m3 * MR3) / d
-            rows.append(dict(eps=eps, vbar=vbar_name, Ms=Ms_name, MR3_GeV=float(f'{MR3:.3g}'), r_needed=float(f'{r:.3g}'),
-                             mD3_GeV=float(f'{r * d:.3g}'), perturbative=bool(r * d < 174 * 1.2)))
-res = dict(rows=rows, MR3_range=[min(r['MR3_GeV'] for r in rows), max(r['MR3_GeV'] for r in rows)],
+            rows.append(dict(power=power, eps=eps, vbar=vbar_name, Ms=Ms_name, MR3_GeV=float(f'{MR3:.3g}'), r_needed=float(f'{r:.3g}'),
+                             mD3_GeV=float(f'{r * d:.3g}'), perturbative=bool(r * d < 174 * 1.2), above_DI=bool(MR3 > 1e9)))
+res = dict(eps4_rows_above_DI=sum(r['above_DI'] for r in rows if r['power'] == 4), eps4_rows=sum(1 for r in rows if r['power'] == 4),
+           rows=rows, MR3_range=[min(r['MR3_GeV'] for r in rows), max(r['MR3_GeV'] for r in rows)],
            perturbative_fraction=sum(r['perturbative'] for r in rows) / len(rows))
 res['reading'] = ('m_3 = 0.05 eV needs m_D3 = sqrt(m_3 M_R3). Across eps = 0.1-0.3, <27bar> = mu*..mu*/10, M_s = mu*..M_Pl: '
                   'M_R3 = 2.5e9-7e14 GeV and m_D3 = 0.35-187 GeV (r = 0.4-200), perturbative in every row. Lightest RH neutrino above the '
