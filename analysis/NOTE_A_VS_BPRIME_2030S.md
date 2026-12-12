@@ -1,4 +1,4 @@
-# A vs B′: which result in the 2030s–2040s moves the odds, and by how much (Claude track, Pass 12909)
+# A vs B′: which result in the 2030s–2070s moves the odds, and by how much (Claude track; Pass 12909, rebuilt in Pass 12911)
 
 **The two completions** of the quartic-zero programme (the Higgs quartic λ vanishing near μ₀ ≈ 2.5×10¹⁰ GeV):
 - **A:** an intermediate-scale axion with f_a ≈ μ₀, plus seesaw leptogenesis. It has no new TeV states.
@@ -7,35 +7,47 @@
 ## Where they stand (evidence against the SM, SM top-mass prior width 15 GeV)
 | accounting | A | B′ | A : B′ |
 |---|---|---|---|
-| ledger as kept since Pass 12733 (baryogenesis not charged) | 0.024–0.037 | 0.023–0.034 | **≈ 1.1** |
-| baryogenesis charged for both (A: MFV leptogenesis success 9–12%; B′: share of a log prior on A_CP·BR above the 0.5–1.4×10⁻⁷ needed) | 0.0021–0.0046 | 0.0064–0.012 | ≈ 0.36 |
+| **adopted (Pass 12911):** baryogenesis charged like dark matter; B′'s old "reheating overlap" factor removed (it double-counted) | 0.026–0.040 | **0.125–0.23** | **0.18** (B′ ≈ 5:1) |
+| Pass 12910 (overlap kept) | 0.026–0.040 | 0.031–0.058 | 0.74 |
+| ledger before Pass 12910 (baryogenesis not charged) | 0.024–0.037 | 0.023–0.034 | 1.1 |
 
-**Both are 25–40× below the SM** in the standard accounting. Charging baryogenesis is a legitimate alternative convention; it favours B′ by about 3:1. Neither result is a discovery, and both conventions are shown.
+**All values remain below 1 against the SM.** B′'s preference over A depends on bookkeeping choices that are stated, not on data.
 
-## Outcomes and their effect (null results scale a model by 1 − the fraction of its parameter space probed)
-| outcome | year | factor on A | factor on B′ | A : B′ afterwards |
+## Belle II's reach for B → baryon + missing energy (Pass 12911 estimate)
+**Method.** The reach is scaled from Belle's B⁰ → Λ + invisible limit (3×10⁻⁵ at 711 fb⁻¹), with:
+- tagging improved ×2;
+- an inclusive gain g = 1–10 from summing baryon channels;
+- background-limited (∝ 1/√L) or background-free (∝ 1/L) scaling.
+
+| luminosity | reach | B′ covered |
+|---|---|---|
+| 10 ab⁻¹ (~2032) | 1×10⁻⁷ – 4×10⁻⁶ | **25–86%** (99% if background-free with g = 10) |
+| 50 ab⁻¹ (~2042) | 2×10⁻⁸ – 2×10⁻⁶ | **46–100%** |
+
+## Outcomes (adopted accounting, A : B′ = 0.18; only A and B′ considered)
+| experiment | P(signal) | expected information | A : B′ if signal | A : B′ if null |
 |---|---|---|---|---|
-| (today) | — | — | — | 1.1 |
-| Belle II sees no inclusive B → baryon + missing energy at 10 ab⁻¹ | ~2032 | 1 | 0.39–0.74 | **1.9** |
-| haloscopes see nothing up to ~400 μeV (covers A's 230 μeV) | ~2035 | 0.40 | 1 | **0.43** |
-| Belle II nothing at 50 ab⁻¹ | ~2042 | 1 | 0.11–0.38 | 4.4 |
-| broadband searches see nothing to 1.5 meV | ~2045 | 0.04 | 1 | 0.04 |
-| both of the last two | ~2045 | 0.04 | 0.25 | 0.17 |
-| **a ~2 TeV vectorlike top partner** (HL-LHC or FCC-hh) | 2030s–2070s | **0** (A has none) | survives | B′ (or the hybrid) |
-| **no top partner below ~6 TeV** at FCC-hh | 2070s | survives | **0** | A |
-| MADMAX/ALPHA-type detection at 230 μeV with g ≈ (0.4–1.7) g_KSVZ | 2030s | decisive for A | — | A |
-| Belle II signal at BR ~ 10⁻⁷–10⁻⁶ | 2030s | — | decisive for B′ | B′ |
-| FCC-ee finds the vacuum absolutely stable (M_t ≤ 171.0) | late 2050s | 0 | 0 | both dead |
+| FCC-hh top partner up to ~10 TeV (2070s) | 0.84 | **0.62 bit** | 0 (B′) | ∞ (A) |
+| broadband haloscopes up to 1.5 meV (~2045) | 0.15 | 0.57 bit | ∞ (A) | 0.007 |
+| haloscopes up to ~400 μeV, covering A's 230 μeV (~2035) | 0.09 | 0.30 bit | ∞ (A) | 0.07 |
+| Belle II inclusive, 50 ab⁻¹ (~2042) | 0.67 | 0.29 bit | 0 (B′) | 0.89 |
+| Belle II inclusive, 10 ab⁻¹ (~2032) | 0.52 | 0.19 bit | 0 (B′) | 0.49 |
+| HL-LHC top-partner discovery (2030s) | 0.04 | 0.01 bit | 0 (B′) | 0.19 |
+
+With the overlap kept (A : B′ = 0.74), the ranking is the same, but the two Belle II searches move above the 400 μeV haloscope search.
 
 ## What to watch
-1. **The top-partner search is the only decisive yes/no between them,** because A has no TeV coloured state.
-2. **Before that, two 2030s results each move the odds by 2–5×:** Belle II's inclusive search and the high-mass haloscopes.
-3. **Neutrino data barely separate them.** A's ordering factor is 0.84–0.92 and B′ says nothing about the ordering. A 0νββ signal above ~4 meV with normal ordering would hurt A's two-N version only.
+1. **A haloscope signal near 230 μeV is the one 2030s result that would overturn the current preference.** Its null result alone moves A : B′ to 0.07.
+2. **Belle II's inclusive search is B′'s near-term test.** A signal confirms B′ outright. A null at 10 ab⁻¹ moves the odds only about 2.7× toward A, because the coverage is uncertain.
+3. **The top-partner search remains the final yes/no:**
+   - a ~2 TeV partner ends A;
+   - no partner below ~6 TeV ends B′.
+
+   HL-LHC adds almost nothing, because its discovery reach is below the current exclusion.
 
 ## Sources
-- Coverage fractions: Passes 12723–12728 and the status page.
-- Belle 2026: arXiv:2601.07104.
-- Mesogenesis requirement: Pass 12709 (2211.10553, Dark_CP 2509.18246).
-- A's axion: Passes 12725–12727 and 12744.
-- Evidence recipe: Passes 12733 and 12903–12909.
-- Script: `analysis/toe_pass12909_round.py`; certificate: `data/toe_pass12909_round.json`.
+- Coverage and information numbers: `analysis/toe_pass12911_round.py` and `data/toe_pass12911_round.json`.
+- Baryogenesis convention: Pass 12910.
+- Belle limit: arXiv:2110.14086.
+- Belle II scaling cross-check: arXiv:2101.02706.
+- Haloscope coverage: Pass 12728.

@@ -1,0 +1,167 @@
+{
+ "belle2": {
+  "10 ab-1|background-limited|g=1": {
+   "reach": 3.999687487792015e-06,
+   "coverage": 0.24725702957463588
+  },
+  "10 ab-1|background-limited|g=3": {
+   "reach": 1.3332291625973383e-06,
+   "coverage": 0.5428776816301294
+  },
+  "10 ab-1|background-limited|g=10": {
+   "reach": 3.999687487792015e-07,
+   "coverage": 0.8364209112909909
+  },
+  "10 ab-1|background-free|g=1": {
+   "reach": 1.0665e-06,
+   "coverage": 0.6026377956788497
+  },
+  "10 ab-1|background-free|g=3": {
+   "reach": 3.5550000000000003e-07,
+   "coverage": 0.8581821669443082
+  },
+  "10 ab-1|background-free|g=10": {
+   "reach": 1.0665e-07,
+   "coverage": 0.9886789325531438
+  },
+  "50 ab-1|background-limited|g=1": {
+   "reach": 1.788714622291661e-06,
+   "coverage": 0.4638061991178171
+  },
+  "50 ab-1|background-limited|g=3": {
+   "reach": 5.962382074305536e-07,
+   "coverage": 0.7505212179226335
+  },
+  "50 ab-1|background-limited|g=10": {
+   "reach": 1.788714622291661e-07,
+   "coverage": 0.953520118220326
+  },
+  "50 ab-1|background-free|g=1": {
+   "reach": 2.133e-07,
+   "coverage": 0.9341165647199484
+  },
+  "50 ab-1|background-free|g=3": {
+   "reach": 7.110000000000001e-08,
+   "coverage": 0.998368604197492
+  },
+  "50 ab-1|background-free|g=10": {
+   "reach": 2.133e-08,
+   "coverage": 1.0
+  }
+ },
+ "Bprime_factors": {
+  "B_keep": [
+   0.03128053499999999,
+   0.057958319999999994
+  ],
+  "B_drop": [
+   0.12512213999999997,
+   0.23183327999999997
+  ],
+  "A": [
+   0.02592,
+   0.039959999999999996
+  ],
+  "odds_keep": 0.73824344787929,
+  "odds_drop": 0.1845608619698225,
+  "note": "0.25 reheating overlap double-counts the T_R dependence now inside the baryogenesis density; A never paid for its T_RH window"
+ },
+ "outcomes_info": {
+  "double count removed (adopted)": {
+   "odds_A_Bp": 0.1845608619698225,
+   "P_A": 0.15580530126828074,
+   "rows": [
+    {
+     "experiment": "FCC-hh top partner to ~10 TeV (2070s)",
+     "P_signal": 0.8441946987317193,
+     "info_bits": 0.6241793883850171,
+     "odds_if_signal": 0.0,
+     "odds_if_null": Infinity
+    },
+    {
+     "experiment": "broadband to 1.5 meV (~2045)",
+     "P_signal": 0.1495730892175495,
+     "info_bits": 0.5710205208976621,
+     "odds_if_signal": Infinity,
+     "odds_if_null": 0.0073824344787929074
+    },
+    {
+     "experiment": "haloscopes to ~400 ueV (~2035)",
+     "P_signal": 0.09348318076096844,
+     "info_bits": 0.29671132956972,
+     "odds_if_signal": Infinity,
+     "odds_if_null": 0.07382434478792901
+    },
+    {
+     "experiment": "Belle II inclusive, 50 ab^-1 (~2042)",
+     "P_signal": 0.66822571999237,
+     "info_bits": 0.2932896310705221,
+     "odds_if_signal": 0.0,
+     "odds_if_null": 0.8854134540330796
+    },
+    {
+     "experiment": "Belle II inclusive, 10 ab^-1 (~2032)",
+     "P_signal": 0.5244006173959184,
+     "info_bits": 0.19021721707360706,
+     "odds_if_signal": 0.0,
+     "odds_if_null": 0.48720508089915776
+    },
+    {
+     "experiment": "HL-LHC top-partner discovery (2030s)",
+     "P_signal": 0.04220973493658597,
+     "info_bits": 0.010558797063738329,
+     "odds_if_signal": 0.0,
+     "odds_if_null": 0.1942745915471816
+    }
+   ]
+  },
+  "0.25 kept": {
+   "odds_A_Bp": 0.73824344787929,
+   "P_A": 0.4247065903110232,
+   "rows": [
+    {
+     "experiment": "FCC-hh top partner to ~10 TeV (2070s)",
+     "P_signal": 0.5752934096889768,
+     "info_bits": 0.9835800527835488,
+     "odds_if_signal": 0.0,
+     "odds_if_null": Infinity
+    },
+    {
+     "experiment": "broadband to 1.5 meV (~2045)",
+     "P_signal": 0.40771832669858227,
+     "info_bits": 0.8723837597793099,
+     "odds_if_signal": Infinity,
+     "odds_if_null": 0.029529737915171626
+    },
+    {
+     "experiment": "Belle II inclusive, 50 ab^-1 (~2042)",
+     "P_signal": 0.45537581967030405,
+     "info_bits": 0.5693914364523952,
+     "odds_if_signal": 0.0,
+     "odds_if_null": 3.541653816132318
+    },
+    {
+     "experiment": "haloscopes to ~400 ueV (~2035)",
+     "P_signal": 0.2548239541866139,
+     "info_bits": 0.4064656481384622,
+     "odds_if_signal": Infinity,
+     "odds_if_null": 0.29529737915171606
+    },
+    {
+     "experiment": "Belle II inclusive, 10 ab^-1 (~2032)",
+     "P_signal": 0.3573633187675064,
+     "info_bits": 0.38980122217956514,
+     "odds_if_signal": 0.0,
+     "odds_if_null": 1.948820323596631
+    },
+    {
+     "experiment": "HL-LHC top-partner discovery (2030s)",
+     "P_signal": 0.02876467048444884,
+     "info_bits": 0.02339611753806231,
+     "odds_if_signal": 0.0,
+     "odds_if_null": 0.7770983661887264
+    }
+   ]
+  }
+ }
+}
