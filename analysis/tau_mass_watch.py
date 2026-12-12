@@ -14,17 +14,29 @@ PDG = (1776.93, 0.09)
 
 
 def arxiv(n):
-    q = '(abs:"tau lepton mass" OR abs:"mass of the tau lepton" OR abs:"tau mass measurement" OR ti:"tau mass" OR ti:"tau-lepton mass") AND (cat:hep-ex OR cat:hep-ph)'
-    url = "http://export.arxiv.org/api/query?" + urllib.parse.urlencode(dict(search_query=q, sortBy="submittedDate", sortOrder="descending", max_results=n))
-    req = urllib.request.Request(url, headers={"User-Agent": "toe-tau-watch/1.0"})
-    xml = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
-    out = []
-    for e in xml.split("<entry>")[1:]:
-        t = re.search(r"<title>(.*?)</title>", e, re.S).group(1).split()
-        d = re.search(r"<published>(.*?)</published>", e).group(1)[:10]
-        i = re.search(r"<id>(.*?)</id>", e).group(1).rsplit("/", 1)[-1]
-        out.append((d, i, " ".join(t)))
-    return out
+    """simple per-phrase queries (the single nested boolean query timed out at the arXiv API in the 2026-12-07 cloud run), retried"""
+    import time
+    phrases = ['abs:"tau lepton mass"', 'abs:"mass of the tau lepton"', 'abs:"tau mass measurement"', 'ti:"tau mass"', 'ti:"tau-lepton mass"']
+    seen = {}
+    for q in phrases:
+        url = "http://export.arxiv.org/api/query?" + urllib.parse.urlencode(dict(search_query=q, sortBy="submittedDate", sortOrder="descending", max_results=n))
+        req = urllib.request.Request(url, headers={"User-Agent": "toe-tau-watch/1.1"})
+        xml = None
+        for attempt in range(3):
+            try:
+                xml = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace"); break
+            except Exception:
+                time.sleep(3 * (attempt + 1))
+        if xml is None:
+            continue
+        for e in xml.split("<entry>")[1:]:
+            t = re.search(r"<title>(.*?)</title>", e, re.S).group(1).split()
+            d = re.search(r"<published>(.*?)</published>", e).group(1)[:10]
+            i = re.search(r"<id>(.*?)</id>", e).group(1).rsplit("/", 1)[-1]
+            cats = re.findall(r'<category term="([^"]+)"', e)
+            if any(c.startswith("hep-") for c in cats):
+                seen[i] = (d, i, " ".join(t))
+    return sorted(seen.values(), reverse=True)[:n]
 
 
 def pulls(m, s):
