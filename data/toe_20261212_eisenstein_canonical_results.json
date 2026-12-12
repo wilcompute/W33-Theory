@@ -1,0 +1,183 @@
+{
+  "canonical_escape": {
+    "symmetric_spectrum": [
+      {
+        "eigenvalue": 56,
+        "multiplicity": 1
+      },
+      {
+        "eigenvalue": 28,
+        "multiplicity": 8
+      },
+      {
+        "eigenvalue": 8,
+        "multiplicity": 35
+      },
+      {
+        "eigenvalue": -2,
+        "multiplicity": 112
+      },
+      {
+        "eigenvalue": -4,
+        "multiplicity": 84
+      }
+    ],
+    "shifted_hopping_gap": 20,
+    "positive_squared_hopping_gap": 400,
+    "kernel_projection": "D/60",
+    "real_two_component_skew_kernel_dimension": 16,
+    "complex_zero_orbitals": 8,
+    "quartic_frame_tensor_coefficient": "1/300"
+  },
+  "fiber_count": 40,
+  "ordered_pair_orbit_sizes": [
+    40,
+    480,
+    1080
+  ],
+  "universal_invariant_skew_nullity_lower": 40,
+  "alternating_values": {
+    "-1": 6480,
+    "-3": 240,
+    "1": 6480,
+    "3": 240
+  },
+  "scan": [
+    {
+      "coefficients": [
+        0,
+        1
+      ],
+      "nullity": 80,
+      "even_nullity": 40,
+      "odd_nullity": 40
+    },
+    {
+      "coefficients": [
+        0,
+        2
+      ],
+      "nullity": 80,
+      "even_nullity": 40,
+      "odd_nullity": 40
+    },
+    {
+      "coefficients": [
+        1,
+        -2
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        1,
+        -1
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        1,
+        0
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        1,
+        1
+      ],
+      "nullity": 100,
+      "even_nullity": 100,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        1,
+        2
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        2,
+        -2
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        2,
+        -1
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        2,
+        0
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        2,
+        1
+      ],
+      "nullity": 40,
+      "even_nullity": 40,
+      "odd_nullity": 0
+    },
+    {
+      "coefficients": [
+        2,
+        2
+      ],
+      "nullity": 100,
+      "even_nullity": 100,
+      "odd_nullity": 0
+    }
+  ],
+  "spectra": [
+    {
+      "operator": "alternating_weight",
+      "characteristic_even": "x**100*(x**2 + 432)**10",
+      "characteristic_odd": "(x**2 + 12)**36*(x**2 + 108)**20*(x**2 + 432)**4"
+    },
+    {
+      "operator": "1",
+      "characteristic_even": "x**40*(x**2 + 27)**30*(x**2 + 243)**10",
+      "characteristic_odd": "(x**2 + 3)**36*(x**2 + 108)**20*(x**2 + 243)**4"
+    },
+    {
+      "operator": "3",
+      "characteristic_even": "x**40*(x**2 + 27)**40",
+      "characteristic_odd": "x**40*(x**2 + 27)**40"
+    }
+  ],
+  "fiber_constant_actions": [
+    {
+      "rank": 0,
+      "constant_invariant": true
+    },
+    {
+      "rank": 0,
+      "constant_invariant": true
+    }
+  ],
+  "scope": "rank-three centralizer subgroup forces nullity at least40 for every real skew scalar root hopping commuting with these symmetries; ansatz spectra explicit; no universal Hamiltonian or obstruction for non-scalar fibers"
+}

@@ -1,0 +1,88 @@
+{
+  "nonlinear_HH": [
+    {
+      "grid": 5,
+      "prime": 1021,
+      "HH_defects": [
+        373,
+        8,
+        142
+      ]
+    },
+    {
+      "grid": 7,
+      "prime": 1009,
+      "HH_defects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "grid": 9,
+      "prime": 1009,
+      "HH_defects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "grid": 13,
+      "prime": 1093,
+      "HH_defects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "grid": 17,
+      "prime": 1021,
+      "HH_defects": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "linearized": [
+    {
+      "momentum": [
+        1,
+        0,
+        0
+      ],
+      "constraint_rank": 7,
+      "physical_canonical_pairs": 2
+    },
+    {
+      "momentum": [
+        1,
+        2,
+        3
+      ],
+      "constraint_rank": 7,
+      "physical_canonical_pairs": 2
+    },
+    {
+      "momentum": [
+        0,
+        2,
+        -1
+      ],
+      "constraint_rank": 7,
+      "physical_canonical_pairs": 2
+    },
+    {
+      "momentum": [
+        3,
+        4,
+        5
+      ],
+      "constraint_rank": 7,
+      "physical_canonical_pairs": 2
+    }
+  ],
+  "scope": "polynomial continuum Euclidean Ashtekar constraints sampled with alias-free low modes; exact finite-field bracket check, not nonlinear full finite lattice first-class algebra or Lorentzian GR"
+}

@@ -1,0 +1,55 @@
+{
+  "native_dim": 80,
+  "Jacobi_triples": 512000,
+  "Killing_pairing": -54,
+  "blocks": 81,
+  "channels": [
+    [
+      "-1",
+      1,
+      0
+    ],
+    [
+      "-1/2",
+      80,
+      80
+    ],
+    [
+      "-1/9",
+      1215,
+      0
+    ],
+    [
+      "0",
+      0,
+      3080
+    ],
+    [
+      "1/9",
+      1944,
+      0
+    ]
+  ],
+  "ladder_moments": [
+    "6400",
+    "0",
+    "80",
+    "-20",
+    "310/27",
+    "-485/81",
+    "15335/4374",
+    "-59045/26244",
+    "2303015/1417176"
+  ],
+  "native_Vogel_projective": [
+    "-2/9",
+    "2/9",
+    "1"
+  ],
+  "E8_Vogel_projective": [
+    "-1/15",
+    "2/5",
+    "2/3"
+  ],
+  "scope": "native two-qutrit Pauli commutator realizes sl9 after complex scalar rescaling; exact distinct Vogel fingerprint, no identification with exceptional E8"
+}
