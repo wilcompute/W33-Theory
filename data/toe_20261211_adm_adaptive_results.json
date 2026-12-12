@@ -1,0 +1,74 @@
+{
+  "grid": 24,
+  "min_metric_eigenvalue": 0.4704433484762937,
+  "lapse_pairs": 6,
+  "continuum_max_residual": 2.7506610672317426e-17,
+  "rows": [
+    {
+      "K": 1,
+      "box": {
+        "modes": 27,
+        "max_defect": 0.0034615744916502824,
+        "max_abs_tail": 0.008426915660811135
+      },
+      "adaptive": {
+        "modes": 26,
+        "max_defect": 0.0002234400351403985,
+        "max_abs_tail": 0.0008245353290385034
+      }
+    },
+    {
+      "K": 2,
+      "box": {
+        "modes": 125,
+        "max_defect": 2.697251374607013e-05,
+        "max_abs_tail": 6.0907307306494154e-05
+      },
+      "adaptive": {
+        "modes": 124,
+        "max_defect": 2.885984449926201e-07,
+        "max_abs_tail": 1.1436155003056618e-06
+      }
+    },
+    {
+      "K": 3,
+      "box": {
+        "modes": 343,
+        "max_defect": 7.572825851938445e-07,
+        "max_abs_tail": 2.1959726788564676e-06
+      },
+      "adaptive": {
+        "modes": 342,
+        "max_defect": 1.629703039185415e-10,
+        "max_abs_tail": 6.131598418143696e-10
+      }
+    },
+    {
+      "K": 4,
+      "box": {
+        "modes": 729,
+        "max_defect": 1.67258208519918e-08,
+        "max_abs_tail": 4.183942516758584e-08
+      },
+      "adaptive": {
+        "modes": 728,
+        "max_defect": 1.4270008785732813e-13,
+        "max_abs_tail": 4.5219817899072427e-13
+      }
+    },
+    {
+      "K": 5,
+      "box": {
+        "modes": 1331,
+        "max_defect": 6.605740804615373e-10,
+        "max_abs_tail": 9.711004606362784e-10
+      },
+      "adaptive": {
+        "modes": 1331,
+        "max_defect": 7.762887554996212e-17,
+        "max_abs_tail": 2.767420625519289e-16
+      }
+    }
+  ],
+  "scope": "three dimensional smooth metrics and all tensor components, fixed sample adaptive mask, not state-independent canonical regulator"
+}

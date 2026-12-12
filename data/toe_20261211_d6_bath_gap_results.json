@@ -1,0 +1,418 @@
+{
+  "algebra": {
+    "generators": 66,
+    "commutator_checks": 4356,
+    "cartan_weights": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ]
+    ],
+    "distinct_Fock_weights": 409985,
+    "max_Casimir": 144,
+    "max_Casimir_doubled_highest_weights": [
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        8,
+        8,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        8,
+        8,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        6,
+        6,
+        2,
+        2,
+        2
+      ],
+      [
+        12,
+        4,
+        4,
+        4,
+        0,
+        0
+      ],
+      [
+        14,
+        2,
+        2,
+        2,
+        2,
+        -2
+      ],
+      [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "half_filled": {
+      "ground_energy": -144,
+      "occupation": 16,
+      "exact_global_gap": 4,
+      "unique_ground": true,
+      "top_irrep_doubled_weight": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top_irrep_Spin10_singlet_H_charges": [
+        -8,
+        -6,
+        -4,
+        -2,
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "even_next_Casimir": 140,
+      "odd_max_Casimir": 142.5,
+      "particle_spinor_tensor_highest_weights": [
+        [
+          15,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          17,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "addition_removal_gap": 13,
+      "spectral_weights": [
+        "1/2",
+        "1/2"
+      ],
+      "green_function": "z/(z^2-169)",
+      "number_changing_epsilon": "1/1000",
+      "gap_bound_with_number_changing": "28/25",
+      "caveat": "algebraic spectrum of supplied isolated symmetrized pair Hamiltonian, not interacting chiral boundary"
+    }
+  },
+  "effective_bath": [
+    {
+      "U": 99,
+      "quartic_ground_energy": -0.00022953568194233306,
+      "global_gap_lower": 5.3236669362099165e-05,
+      "limiting_occupation": 6,
+      "within_N4_gap_lower": 0.0001304704578447441,
+      "chemical_shift_interval": [
+        -1.7929476546383915e-05,
+        5.7383920485583266e-05
+      ],
+      "corner_robust_gap_lower": 5.323666936209915e-05,
+      "anomalous_gap_lower_at_epsilon_005_numerical_lambda": 5.23385585341744e-05,
+      "coefficient_interval_max_width": 1.6358213549035674e-21,
+      "microscopic_certificate": {
+        "t_max": "1/250",
+        "chemical_counterterm_coefficient": "14721834652744955255621/56692009626850090790420480",
+        "fourth_order_reference_error_bound": "366599/885812650419532668600320",
+        "Feshbach_remainder_constant": "13074215891303951038079930532899063039/13752239736864525143396214374400000000",
+        "gap_lower_coefficient_number_conserving": 2.1234669362099165e-05,
+        "epsilon_scale": "1/1000000000",
+        "gap_lower_coefficient_with_Z4": 1.8354669362099166e-05,
+        "scope": "actual isolated 64-mode cluster+bath Hamiltonian, t^4 gap with tuned bath number term and epsilon<=1e-9*t^4; no spatial Weyl slab"
+      }
+    },
+    {
+      "U": 250,
+      "quartic_ground_energy": -3.932271381718538e-05,
+      "global_gap_lower": 1.0541847347382054e-05,
+      "limiting_occupation": 6,
+      "within_N4_gap_lower": 2.2813964274777017e-05,
+      "chemical_shift_interval": [
+        -3.894211866785344e-06,
+        9.830678454296345e-06
+      ],
+      "corner_robust_gap_lower": 1.054184734738198e-05,
+      "anomalous_gap_lower_at_epsilon_005_numerical_lambda": 1.0516138019119244e-05,
+      "coefficient_interval_max_width": 9.071637989715534e-21
+    }
+  ]
+}
