@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "hopping": [
+        [
+          2,
+          -1
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "cross_scalar": "16",
+      "exact_nonscalar_linked_residual": 0,
+      "rank": 2,
+      "lowest_energy": -889.5773662323871,
+      "ground_degeneracy": 1,
+      "gap": 44.02282129961338
+    },
+    {
+      "hopping": [
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "cross_scalar": "4",
+      "exact_nonscalar_linked_residual": 0,
+      "rank": 1,
+      "lowest_energy": -160.0000000000001,
+      "ground_degeneracy": 16,
+      "gap": 147.00000000000006
+    },
+    {
+      "hopping": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "cross_scalar": "1",
+      "exact_nonscalar_linked_residual": 0,
+      "rank": 2,
+      "lowest_energy": -2547.014060016301,
+      "ground_degeneracy": 1,
+      "gap": 443.8438517074296
+    }
+  ],
+  "scope": "exact integer fourth-order connected cancellation for two four-flavor baths with overlapping probe modes; no full 32-mode multi-cell diagonalization"
+}

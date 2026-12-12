@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "N": 9,
+      "K": 2,
+      "min_metric_eigenvalue": 0.7782958051212873,
+      "continuum_momentum": 0.25079567710428663,
+      "full_bracket": 0.25080364655616433,
+      "full_residual": 7.969451877698486e-06,
+      "low_bracket": 0.2597113232079069,
+      "discarded_bracket": -0.008907676651742708,
+      "projected_defect": 0.008915646103620278,
+      "restored_defect": 7.969451877587463e-06,
+      "gradient_error": 2.0691817819926128e-08
+    },
+    {
+      "N": 13,
+      "K": 2,
+      "min_metric_eigenvalue": 0.7794522983343792,
+      "continuum_momentum": 0.25079656639554976,
+      "full_bracket": 0.2507965667107062,
+      "full_residual": 3.1515645648738655e-10,
+      "low_bracket": 0.25960454614421236,
+      "discarded_bracket": -0.008807979433506159,
+      "projected_defect": 0.008807979748662598,
+      "restored_defect": 3.1515645648738655e-10,
+      "gradient_error": 3.15880186591011e-11
+    },
+    {
+      "N": 17,
+      "K": 2,
+      "min_metric_eigenvalue": 0.7796796853547728,
+      "continuum_momentum": 0.2507965665446884,
+      "full_bracket": 0.25079656654525806,
+      "full_residual": 5.696554339351678e-13,
+      "low_bracket": 0.259604548013926,
+      "discarded_bracket": -0.008807981468668132,
+      "projected_defect": 0.008807981469237613,
+      "restored_defect": 5.69488900481474e-13,
+      "gradient_error": 1.0866559388422736e-11
+    },
+    {
+      "N": 25,
+      "K": 2,
+      "min_metric_eigenvalue": 0.7766590127412314,
+      "continuum_momentum": 0.2507965665446989,
+      "full_bracket": 0.25079656654469895,
+      "full_residual": 5.551115123125783e-17,
+      "low_bracket": 0.2596045480128409,
+      "discarded_bracket": -0.008807981468141882,
+      "projected_defect": 0.00880798146814199,
+      "restored_defect": 1.1102230246251565e-16,
+      "gradient_error": 2.3821222772113515e-13
+    },
+    {
+      "N": 33,
+      "K": 2,
+      "min_metric_eigenvalue": 0.7766589281613946,
+      "continuum_momentum": 0.25079656654469895,
+      "full_bracket": 0.25079656654469884,
+      "full_residual": 1.1102230246251565e-16,
+      "low_bracket": 0.2596045480128406,
+      "discarded_bracket": -0.008807981468141893,
+      "projected_defect": 0.008807981468141657,
+      "restored_defect": 2.220446049250313e-16,
+      "gradient_error": 1.0864012814360002e-11
+    }
+  ],
+  "nontrivial_translation_invariant_projector_range_lower": "ceil(N/4)",
+  "scope": "nonlinear continuum ADM plus scalar Fourier regulator; high bracket restored by retaining canonical omitted pairs, not finite autonomous local constraints or derived Einstein gravity"
+}

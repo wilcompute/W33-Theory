@@ -1,0 +1,37 @@
+{
+  "exact_fourier_checks": 1200,
+  "conserving_checks": 606,
+  "primitive_root": 36,
+  "prime": 101,
+  "zero_momentum_vertex": 0,
+  "low_momentum_vertex_power": 8,
+  "low_momentum_ratio": [
+    {
+      "k": 0.1,
+      "vertex_ratio": 0.062291996197323195
+    },
+    {
+      "k": 0.05,
+      "vertex_ratio": 0.062447937277812775
+    },
+    {
+      "k": 0.025,
+      "vertex_ratio": 0.06248698045507436
+    },
+    {
+      "k": 0.0125,
+      "vertex_ratio": 0.06249674487203318
+    }
+  ],
+  "spin10_weight_cubic_trace_zero": true,
+  "SM_anomalies": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "SU2_doublets": 4,
+  "spin_Z4_16_mod16": 0,
+  "scope": "leading static fourth-order induced local bath vertex after linked cancellation; no kinetic energy denominator treatment, multi-cell thermodynamic gap or full anomaly matching"
+}

@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "N": 4,
+      "physical_momentum_modes": 63,
+      "staggered_zero_modes": 1,
+      "centered_zero_modes": 8,
+      "canonical_pairs_per_nonzero_momentum": 2,
+      "max_constraint_dispersion_residual": 6.661338147750939e-16,
+      "max_frequency": 3.4641016151377544
+    },
+    {
+      "N": 6,
+      "physical_momentum_modes": 215,
+      "staggered_zero_modes": 1,
+      "centered_zero_modes": 8,
+      "canonical_pairs_per_nonzero_momentum": 2,
+      "max_constraint_dispersion_residual": 8.881784197001252e-16,
+      "max_frequency": 3.4641016151377544
+    },
+    {
+      "N": 9,
+      "physical_momentum_modes": 728,
+      "staggered_zero_modes": 1,
+      "centered_zero_modes": 1,
+      "canonical_pairs_per_nonzero_momentum": 2,
+      "max_constraint_dispersion_residual": 8.881784197001252e-16,
+      "max_frequency": 3.4114741278097727
+    },
+    {
+      "N": 16,
+      "physical_momentum_modes": 4095,
+      "staggered_zero_modes": 1,
+      "centered_zero_modes": 8,
+      "canonical_pairs_per_nonzero_momentum": 2,
+      "max_constraint_dispersion_residual": 1.3322676295501878e-15,
+      "max_frequency": 3.4641016151377544
+    }
+  ],
+  "frequency": "2 sqrt(sum_i sin\u00b2(k_i/2)) / lattice spacing",
+  "scope": "linearized Lorentzian ADM on staggered component grids; exact symbol closure, nearest-neighbor centered-between-staggered-grid derivative; no nonlinear finite local gauge algebra"
+}
