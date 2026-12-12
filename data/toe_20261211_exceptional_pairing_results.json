@@ -1,0 +1,162 @@
+{
+  "cubic_support": 270,
+  "two_block_grade0": 729,
+  "two_block_grade1": 378,
+  "two_block_total": 1485,
+  "exceptional_scalar_tunneling": {
+    "cubic_operator_amplitude": 270,
+    "unperturbed_gap": 8,
+    "scan": [
+      {
+        "drive": [
+          1,
+          0,
+          0
+        ],
+        "t": 0.005,
+        "cubic": 0,
+        "gap": 0.0,
+        "leading_gap": 0.0
+      },
+      {
+        "drive": [
+          1,
+          0,
+          0
+        ],
+        "t": 0.01,
+        "cubic": 0,
+        "gap": 0.0,
+        "leading_gap": 0.0
+      },
+      {
+        "drive": [
+          1,
+          0,
+          0
+        ],
+        "t": 0.02,
+        "cubic": 0,
+        "gap": 0.0,
+        "leading_gap": 0.0
+      },
+      {
+        "drive": [
+          1,
+          1,
+          0
+        ],
+        "t": 0.005,
+        "cubic": 0,
+        "gap": 0.0,
+        "leading_gap": 0.0
+      },
+      {
+        "drive": [
+          1,
+          1,
+          0
+        ],
+        "t": 0.01,
+        "cubic": 0,
+        "gap": 1.7763568394002505e-15,
+        "leading_gap": 0.0
+      },
+      {
+        "drive": [
+          1,
+          1,
+          0
+        ],
+        "t": 0.02,
+        "cubic": 0,
+        "gap": 1.7763568394002505e-15,
+        "leading_gap": 0.0
+      },
+      {
+        "drive": [
+          1,
+          1,
+          1
+        ],
+        "t": 0.005,
+        "cubic": 6,
+        "gap": 2.3437454643726596e-08,
+        "leading_gap": 2.3437500000000004e-08
+      },
+      {
+        "drive": [
+          1,
+          1,
+          1
+        ],
+        "t": 0.01,
+        "cubic": 6,
+        "gap": 1.874985340322155e-07,
+        "leading_gap": 1.8750000000000003e-07
+      },
+      {
+        "drive": [
+          1,
+          1,
+          1
+        ],
+        "t": 0.02,
+        "cubic": 6,
+        "gap": 1.4999531234849428e-06,
+        "leading_gap": 1.5000000000000002e-06
+      },
+      {
+        "drive": [
+          1,
+          2,
+          3
+        ],
+        "t": 0.005,
+        "cubic": 36,
+        "gap": 1.4062372066803164e-07,
+        "leading_gap": 1.4062500000000003e-07
+      },
+      {
+        "drive": [
+          1,
+          2,
+          3
+        ],
+        "t": 0.01,
+        "cubic": 36,
+        "gap": 1.12495898463294e-06,
+        "leading_gap": 1.1250000000000002e-06
+      },
+      {
+        "drive": [
+          1,
+          2,
+          3
+        ],
+        "t": 0.02,
+        "cubic": 36,
+        "gap": 8.998687501815539e-06,
+        "leading_gap": 9.000000000000002e-06
+      }
+    ]
+  },
+  "E7_grade0": 79,
+  "E7_grades": [
+    27,
+    79,
+    27
+  ],
+  "E7_triple_checks": 19683,
+  "quartic_monomials": 1036,
+  "quartic_derivatives": 54,
+  "E8_grade_dimensions": [
+    1,
+    56,
+    134,
+    56,
+    1
+  ],
+  "E8_grade1_central_pairs": 28,
+  "scope": "exact matrix algebra and polynomial invariance; E7 is four carrier levels rather than two; E8 contact positive grades form Heisenberg, not commuting pairs"
+}

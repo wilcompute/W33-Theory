@@ -1,0 +1,96 @@
+{
+  "trees_verified": 94,
+  "rows": [
+    {
+      "graph": "K4",
+      "n": 4,
+      "m": 6,
+      "exact": "2/3",
+      "lower": "2/3",
+      "upper": "1",
+      "lower_float": 0.6666666666666666,
+      "upper_float": 1.0,
+      "exact_float": 0.6666666666666666
+    },
+    {
+      "graph": "K7",
+      "n": 7,
+      "m": 21,
+      "exact": "7/720",
+      "lower": "7/720",
+      "upper": "4096/117649",
+      "lower_float": 0.009722222222222222,
+      "upper_float": 0.0348154255454785,
+      "exact_float": 0.009722222222222222
+    },
+    {
+      "graph": "Q3",
+      "n": 8,
+      "m": 12,
+      "exact": "3119/3645",
+      "lower": "117649/196830",
+      "upper": "823543/279936",
+      "lower_float": 0.5977188436722044,
+      "upper_float": 2.9418974336991313,
+      "exact_float": 0.8556927297668039
+    },
+    {
+      "graph": "Q4",
+      "n": 16,
+      "m": 32,
+      "exact": "5634403158554699/485432135516160000",
+      "lower": "4805419921875/963034746978304",
+      "upper": "437893890380859375/1152921504606846976",
+      "lower_float": 0.004989871795335397,
+      "upper_float": 0.37981240581524567,
+      "exact_float": 0.011606984264780159
+    },
+    {
+      "graph": "Petersen",
+      "n": 10,
+      "m": 15,
+      "exact": "4856/5103",
+      "lower": "243/448",
+      "upper": "10077696/1953125",
+      "lower_float": 0.5424107142857143,
+      "upper_float": 5.159780352,
+      "exact_float": 0.9515970997452479
+    },
+    {
+      "graph": "K3,3",
+      "n": 6,
+      "m": 9,
+      "exact": "298/405",
+      "lower": "625/972",
+      "upper": "100000/59049",
+      "lower_float": 0.6430041152263375,
+      "upper_float": 1.6935087808430287,
+      "exact_float": 0.7358024691358025
+    },
+    {
+      "graph": "3x3 torus",
+      "n": 9,
+      "m": 18,
+      "exact": "15507/204800",
+      "lower": "2/35",
+      "upper": "16777216/43046721",
+      "lower_float": 0.05714285714285714,
+      "upper_float": 0.38974434312894585,
+      "exact_float": 0.0757177734375
+    },
+    {
+      "graph": "W33",
+      "n": 40,
+      "m": 240,
+      "exact": null,
+      "lower": "12646218552730347184269489080961456410641/70151133117359402430503509466907723764500840520523542691840000000",
+      "upper": "27783742160348572763840067510872319734178277/302231454903657293676544000000000000000000000000000000000000000",
+      "lower_float": 1.8027105181000917e-25,
+      "upper_float": 9.192869143685006e-20,
+      "exact_float": null
+    }
+  ],
+  "articulation_gluing": "exact multiplicativity under one-vertex join",
+  "formula": "integral over n-1 anchored real coordinates exp(-sum_edges |x_i-x_j|); time-order chambers recover cut denominator sum",
+  "scope": "positive uniform flip amplitude, graph cut excitation energy, leading Feshbach coefficient; not physical mass spectrum"
+}

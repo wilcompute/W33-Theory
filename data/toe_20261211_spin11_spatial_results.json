@@ -1,0 +1,905 @@
+{
+  "weights": 409985,
+  "B5_dominant_weights": 234,
+  "B5_max_Casimir": 136,
+  "second_even": 132,
+  "odd_max": 132.75,
+  "strong_anomalous": {
+    "epsilon": "1/2",
+    "ground": -272,
+    "exact_gap": 18,
+    "fermion_pole": 29,
+    "green": "z/(z\u00b2-841)",
+    "occupation_probabilities": [
+      "5/7429",
+      "96/7429",
+      "616/7429",
+      "1760/7429",
+      "2475/7429",
+      "1760/7429",
+      "616/7429",
+      "96/7429",
+      "5/7429"
+    ],
+    "occupation_variance": "512/23",
+    "unique_ground": true
+  },
+  "bare_hopping": {
+    "per_bond_second_order_ground_coefficient_weak": "-8/13",
+    "per_bond_second_order_ground_coefficient_strong": "-8/29",
+    "first_order_particle_hopping": "t/2",
+    "first_order_hole_hopping": "-t/2",
+    "finite_volume_gap_bound": "gap0-64*edges*abs(t)",
+    "caveat": "bare hopping stability in 1D follows from product-state weak perturbation theorem for sufficiently small t; no explicit uniform threshold here"
+  },
+  "dressed_hopping": {
+    "gap_bound": "gap0-32*z*abs(t)",
+    "strong_cubic_lattice_t_bound": "3/32",
+    "weak_cubic_lattice_t_bound": "1/48",
+    "caveat": "requires explicit local two-cell ground projector; not bare hopping"
+  },
+  "projected_two_cell": [
+    {
+      "atomic_pole": 13,
+      "t": 0.01,
+      "projected_two_cell_ground_shift": -6.153831588598761e-05,
+      "leading_shift": -6.153846153846154e-05,
+      "projected_particle_gap": 12.995061538315886,
+      "scope": "65 local states (ground and 64 odd); neutral singlet comparator, not full bare two-cell ED"
+    },
+    {
+      "atomic_pole": 13,
+      "t": 0.1,
+      "projected_two_cell_ground_shift": -0.006152390311286833,
+      "leading_shift": -0.006153846153846155,
+      "projected_particle_gap": 12.956152390311287,
+      "scope": "65 local states (ground and 64 odd); neutral singlet comparator, not full bare two-cell ED"
+    },
+    {
+      "atomic_pole": 13,
+      "t": 0.3,
+      "projected_two_cell_ground_shift": -0.05526713629407127,
+      "leading_shift": -0.05538461538461538,
+      "projected_particle_gap": 12.905267136294071,
+      "scope": "65 local states (ground and 64 odd); neutral singlet comparator, not full bare two-cell ED"
+    },
+    {
+      "atomic_pole": 29,
+      "t": 0.01,
+      "projected_two_cell_ground_shift": -2.7586193775895062e-05,
+      "leading_shift": -2.7586206896551727e-05,
+      "projected_particle_gap": 28.99502758619378,
+      "scope": "65 local states (ground and 64 odd); neutral singlet comparator, not full bare two-cell ED"
+    },
+    {
+      "atomic_pole": 29,
+      "t": 0.1,
+      "projected_two_cell_ground_shift": -0.002758489495443165,
+      "leading_shift": -0.002758620689655173,
+      "projected_particle_gap": 28.95275848949544,
+      "scope": "65 local states (ground and 64 odd); neutral singlet comparator, not full bare two-cell ED"
+    },
+    {
+      "atomic_pole": 29,
+      "t": 0.3,
+      "projected_two_cell_ground_shift": -0.02481696755381781,
+      "leading_shift": -0.02482758620689655,
+      "projected_particle_gap": 28.87481696755382,
+      "scope": "65 local states (ground and 64 odd); neutral singlet comparator, not full bare two-cell ED"
+    }
+  ],
+  "adiabatic_path": {
+    "grid": [
+      {
+        "epsilon": "0",
+        "ground_interval": [
+          "-309237645375/2147483648",
+          "-154618822625/1073741824"
+        ],
+        "global_gap_lower": 3.9999999571591616
+      },
+      {
+        "epsilon": "1/200",
+        "ground_interval": [
+          "-77455255375/536870912",
+          "-309821021375/2147483648"
+        ],
+        "global_gap_lower": 4.013435507658869
+      },
+      {
+        "epsilon": "1/100",
+        "ground_interval": [
+          "-311284711375/2147483648",
+          "-155642355625/1073741824"
+        ],
+        "global_gap_lower": 4.042801272589713
+      },
+      {
+        "epsilon": "3/200",
+        "ground_interval": [
+          "-78303911625/536870912",
+          "-313215646375/2147483648"
+        ],
+        "global_gap_lower": 4.076474288012832
+      },
+      {
+        "epsilon": "1/50",
+        "ground_interval": [
+          "-315389822125/2147483648",
+          "-19711863875/134217728"
+        ],
+        "global_gap_lower": 4.111104528419673
+      },
+      {
+        "epsilon": "1/40",
+        "ground_interval": [
+          "-317705405375/2147483648",
+          "-158852702625/1073741824"
+        ],
+        "global_gap_lower": 4.1460637003183365
+      },
+      {
+        "epsilon": "3/100",
+        "ground_interval": [
+          "-40014107125/268435456",
+          "-320112856875/2147483648"
+        ],
+        "global_gap_lower": 4.181246971711516
+      },
+      {
+        "epsilon": "7/200",
+        "ground_interval": [
+          "-40323158625/268435456",
+          "-322585268875/2147483648"
+        ],
+        "global_gap_lower": 4.216632398311049
+      },
+      {
+        "epsilon": "1/25",
+        "ground_interval": [
+          "-162553249375/1073741824",
+          "-325106498625/2147483648"
+        ],
+        "global_gap_lower": 4.252205952070653
+      },
+      {
+        "epsilon": "9/200",
+        "ground_interval": [
+          "-163833027875/1073741824",
+          "-327666055625/2147483648"
+        ],
+        "global_gap_lower": 4.287951975129545
+      },
+      {
+        "epsilon": "1/20",
+        "ground_interval": [
+          "-330256684875/2147483648",
+          "-165128342375/1073741824"
+        ],
+        "global_gap_lower": 4.323854052927345
+      },
+      {
+        "epsilon": "11/200",
+        "ground_interval": [
+          "-332873120625/2147483648",
+          "-83218280125/536870912"
+        ],
+        "global_gap_lower": 4.359896061941981
+      },
+      {
+        "epsilon": "3/50",
+        "ground_interval": [
+          "-167755697125/1073741824",
+          "-335511394125/2147483648"
+        ],
+        "global_gap_lower": 4.3960632174275815
+      },
+      {
+        "epsilon": "13/200",
+        "ground_interval": [
+          "-169084212375/1073741824",
+          "-338168424625/2147483648"
+        ],
+        "global_gap_lower": 4.432342364452779
+      },
+      {
+        "epsilon": "7/100",
+        "ground_interval": [
+          "-21302610125/134217728",
+          "-340841761875/2147483648"
+        ],
+        "global_gap_lower": 4.468721803277731
+      },
+      {
+        "epsilon": "3/40",
+        "ground_interval": [
+          "-343529419125/2147483648",
+          "-42941177375/268435456"
+        ],
+        "global_gap_lower": 4.5051914057694376
+      },
+      {
+        "epsilon": "2/25",
+        "ground_interval": [
+          "-346229758875/2147483648",
+          "-173114879375/1073741824"
+        ],
+        "global_gap_lower": 4.541742266155779
+      },
+      {
+        "epsilon": "17/200",
+        "ground_interval": [
+          "-174470706875/1073741824",
+          "-348941413625/2147483648"
+        ],
+        "global_gap_lower": 4.5783668756484985
+      },
+      {
+        "epsilon": "9/100",
+        "ground_interval": [
+          "-87915806875/536870912",
+          "-351663227375/2147483648"
+        ],
+        "global_gap_lower": 4.615058365743607
+      },
+      {
+        "epsilon": "19/200",
+        "ground_interval": [
+          "-88598553375/536870912",
+          "-354394213375/2147483648"
+        ],
+        "global_gap_lower": 4.651810973882675
+      },
+      {
+        "epsilon": "1/10",
+        "ground_interval": [
+          "-178566760875/1073741824",
+          "-357133521625/2147483648"
+        ],
+        "global_gap_lower": 4.688619519583881
+      },
+      {
+        "epsilon": "21/200",
+        "ground_interval": [
+          "-359880414625/2147483648",
+          "-89970103625/536870912"
+        ],
+        "global_gap_lower": 4.725479462649673
+      },
+      {
+        "epsilon": "11/100",
+        "ground_interval": [
+          "-181317123625/1073741824",
+          "-362634247125/2147483648"
+        ],
+        "global_gap_lower": 4.762386728543788
+      },
+      {
+        "epsilon": "23/200",
+        "ground_interval": [
+          "-45674306625/268435456",
+          "-365394452875/2147483648"
+        ],
+        "global_gap_lower": 4.799337883014232
+      },
+      {
+        "epsilon": "3/25",
+        "ground_interval": [
+          "-184080265125/1073741824",
+          "-368160530125/2147483648"
+        ],
+        "global_gap_lower": 4.836329608224332
+      },
+      {
+        "epsilon": "1/8",
+        "ground_interval": [
+          "-370932033625/2147483648",
+          "-92733008375/536870912"
+        ],
+        "global_gap_lower": 4.873359110206366
+      },
+      {
+        "epsilon": "13/100",
+        "ground_interval": [
+          "-186854282625/1073741824",
+          "-373708565125/2147483648"
+        ],
+        "global_gap_lower": 4.9104238278232515
+      },
+      {
+        "epsilon": "27/200",
+        "ground_interval": [
+          "-188244884125/1073741824",
+          "-376489768125/2147483648"
+        ],
+        "global_gap_lower": 4.947521374560893
+      },
+      {
+        "epsilon": "7/50",
+        "ground_interval": [
+          "-94818830375/536870912",
+          "-379275321375/2147483648"
+        ],
+        "global_gap_lower": 4.984649713151157
+      },
+      {
+        "epsilon": "29/200",
+        "ground_interval": [
+          "-382064934875/2147483648",
+          "-191032467375/1073741824"
+        ],
+        "global_gap_lower": 5.021806864533573
+      },
+      {
+        "epsilon": "3/20",
+        "ground_interval": [
+          "-384858345375/2147483648",
+          "-192429172625/1073741824"
+        ],
+        "global_gap_lower": 5.0589911988936365
+      },
+      {
+        "epsilon": "31/200",
+        "ground_interval": [
+          "-193827656875/1073741824",
+          "-387655313625/2147483648"
+        ],
+        "global_gap_lower": 5.096200970001519
+      },
+      {
+        "epsilon": "4/25",
+        "ground_interval": [
+          "-24403476375/134217728",
+          "-390455621875/2147483648"
+        ],
+        "global_gap_lower": 5.133434839081019
+      },
+      {
+        "epsilon": "33/200",
+        "ground_interval": [
+          "-393259070625/2147483648",
+          "-98314767625/536870912"
+        ],
+        "global_gap_lower": 5.170691467355937
+      },
+      {
+        "epsilon": "17/100",
+        "ground_interval": [
+          "-198032738375/1073741824",
+          "-396065476625/2147483648"
+        ],
+        "global_gap_lower": 5.2079695160500705
+      },
+      {
+        "epsilon": "7/40",
+        "ground_interval": [
+          "-99718668125/536870912",
+          "-398874672375/2147483648"
+        ],
+        "global_gap_lower": 5.245267937425524
+      },
+      {
+        "epsilon": "9/50",
+        "ground_interval": [
+          "-50210812875/268435456",
+          "-401686502875/2147483648"
+        ],
+        "global_gap_lower": 5.282585683744401
+      },
+      {
+        "epsilon": "37/200",
+        "ground_interval": [
+          "-101125206375/536870912",
+          "-404500825375/2147483648"
+        ],
+        "global_gap_lower": 5.319921707268804
+      },
+      {
+        "epsilon": "19/100",
+        "ground_interval": [
+          "-407317507875/2147483648",
+          "-203658753875/1073741824"
+        ],
+        "global_gap_lower": 5.357275134883821
+      },
+      {
+        "epsilon": "39/200",
+        "ground_interval": [
+          "-410136427875/2147483648",
+          "-205068213875/1073741824"
+        ],
+        "global_gap_lower": 5.394645151682198
+      },
+      {
+        "epsilon": "1/5",
+        "ground_interval": [
+          "-206478735875/1073741824",
+          "-412957471625/2147483648"
+        ],
+        "global_gap_lower": 5.432030942756683
+      },
+      {
+        "epsilon": "41/200",
+        "ground_interval": [
+          "-25986283375/134217728",
+          "-415780533875/2147483648"
+        ],
+        "global_gap_lower": 5.469431751407683
+      },
+      {
+        "epsilon": "21/100",
+        "ground_interval": [
+          "-418605516125/2147483648",
+          "-13081422375/67108864"
+        ],
+        "global_gap_lower": 5.506846937350929
+      },
+      {
+        "epsilon": "43/200",
+        "ground_interval": [
+          "-105358081625/536870912",
+          "-421432326375/2147483648"
+        ],
+        "global_gap_lower": 5.544275802094489
+      },
+      {
+        "epsilon": "11/50",
+        "ground_interval": [
+          "-424260879375/2147483648",
+          "-212130439625/1073741824"
+        ],
+        "global_gap_lower": 5.581717763561755
+      },
+      {
+        "epsilon": "9/40",
+        "ground_interval": [
+          "-427091094625/2147483648",
+          "-106772773625/536870912"
+        ],
+        "global_gap_lower": 5.619172297883779
+      },
+      {
+        "epsilon": "23/100",
+        "ground_interval": [
+          "-429922897125/2147483648",
+          "-53740362125/268435456"
+        ],
+        "global_gap_lower": 5.65663882298395
+      },
+      {
+        "epsilon": "47/200",
+        "ground_interval": [
+          "-432756216375/2147483648",
+          "-216378108125/1073741824"
+        ],
+        "global_gap_lower": 5.694116873200983
+      },
+      {
+        "epsilon": "6/25",
+        "ground_interval": [
+          "-217795493125/1073741824",
+          "-435590986125/2147483648"
+        ],
+        "global_gap_lower": 5.731605866458267
+      },
+      {
+        "epsilon": "49/200",
+        "ground_interval": [
+          "-219213572375/1073741824",
+          "-438427144625/2147483648"
+        ],
+        "global_gap_lower": 5.769105569925159
+      },
+      {
+        "epsilon": "1/4",
+        "ground_interval": [
+          "-441264633125/2147483648",
+          "-55158079125/268435456"
+        ],
+        "global_gap_lower": 5.8066153433173895
+      },
+      {
+        "epsilon": "51/200",
+        "ground_interval": [
+          "-444103396375/2147483648",
+          "-222051698125/1073741824"
+        ],
+        "global_gap_lower": 5.844134953804314
+      },
+      {
+        "epsilon": "13/50",
+        "ground_interval": [
+          "-446943382375/2147483648",
+          "-223471691125/1073741824"
+        ],
+        "global_gap_lower": 5.881663877516985
+      },
+      {
+        "epsilon": "53/200",
+        "ground_interval": [
+          "-449784542125/2147483648",
+          "-28111533875/134217728"
+        ],
+        "global_gap_lower": 5.919201881624758
+      },
+      {
+        "epsilon": "27/100",
+        "ground_interval": [
+          "-452626829125/2147483648",
+          "-56578353625/268435456"
+        ],
+        "global_gap_lower": 5.956748558674008
+      },
+      {
+        "epsilon": "11/40",
+        "ground_interval": [
+          "-113867549875/536870912",
+          "-455470199375/2147483648"
+        ],
+        "global_gap_lower": 5.994303559418768
+      },
+      {
+        "epsilon": "7/25",
+        "ground_interval": [
+          "-229157305875/1073741824",
+          "-458314611625/2147483648"
+        ],
+        "global_gap_lower": 6.031866709236056
+      },
+      {
+        "epsilon": "57/200",
+        "ground_interval": [
+          "-461160026375/2147483648",
+          "-230580013125/1073741824"
+        ],
+        "global_gap_lower": 6.069437600672245
+      },
+      {
+        "epsilon": "29/100",
+        "ground_interval": [
+          "-29000400375/134217728",
+          "-464006405875/2147483648"
+        ],
+        "global_gap_lower": 6.107016000896692
+      },
+      {
+        "epsilon": "59/200",
+        "ground_interval": [
+          "-466853715375/2147483648",
+          "-233426857625/1073741824"
+        ],
+        "global_gap_lower": 6.144601677078754
+      },
+      {
+        "epsilon": "3/10",
+        "ground_interval": [
+          "-117425480125/536870912",
+          "-469701920375/2147483648"
+        ],
+        "global_gap_lower": 6.182194279972464
+      },
+      {
+        "epsilon": "61/200",
+        "ground_interval": [
+          "-118137747375/536870912",
+          "-472550989375/2147483648"
+        ],
+        "global_gap_lower": 6.21979363495484
+      },
+      {
+        "epsilon": "31/100",
+        "ground_interval": [
+          "-14856277875/67108864",
+          "-475400891875/2147483648"
+        ],
+        "global_gap_lower": 6.257399567402899
+      },
+      {
+        "epsilon": "63/200",
+        "ground_interval": [
+          "-239125799375/1073741824",
+          "-478251598625/2147483648"
+        ],
+        "global_gap_lower": 6.295011786278337
+      },
+      {
+        "epsilon": "8/25",
+        "ground_interval": [
+          "-481103082375/2147483648",
+          "-240551541125/1073741824"
+        ],
+        "global_gap_lower": 6.33263005875051
+      },
+      {
+        "epsilon": "13/40",
+        "ground_interval": [
+          "-483955316375/2147483648",
+          "-241977658125/1073741824"
+        ],
+        "global_gap_lower": 6.370254268404096
+      },
+      {
+        "epsilon": "33/100",
+        "ground_interval": [
+          "-486808275625/2147483648",
+          "-121702068875/536870912"
+        ],
+        "global_gap_lower": 6.407884182408452
+      },
+      {
+        "epsilon": "67/200",
+        "ground_interval": [
+          "-244830968125/1073741824",
+          "-489661936125/2147483648"
+        ],
+        "global_gap_lower": 6.445519684348255
+      },
+      {
+        "epsilon": "17/50",
+        "ground_interval": [
+          "-492516275125/2147483648",
+          "-61564534375/268435456"
+        ],
+        "global_gap_lower": 6.483160424977541
+      },
+      {
+        "epsilon": "69/200",
+        "ground_interval": [
+          "-123842817625/536870912",
+          "-495371270375/2147483648"
+        ],
+        "global_gap_lower": 6.520806404296309
+      },
+      {
+        "epsilon": "7/20",
+        "ground_interval": [
+          "-124556725375/536870912",
+          "-498226901375/2147483648"
+        ],
+        "global_gap_lower": 6.558457447681576
+      },
+      {
+        "epsilon": "71/200",
+        "ground_interval": [
+          "-15658848375/67108864",
+          "-501083147875/2147483648"
+        ],
+        "global_gap_lower": 6.59611338051036
+      },
+      {
+        "epsilon": "9/25",
+        "ground_interval": [
+          "-251969995375/1073741824",
+          "-503939990625/2147483648"
+        ],
+        "global_gap_lower": 6.633774028159678
+      },
+      {
+        "epsilon": "73/200",
+        "ground_interval": [
+          "-126699352875/536870912",
+          "-506797411375/2147483648"
+        ],
+        "global_gap_lower": 6.671439274214208
+      },
+      {
+        "epsilon": "37/100",
+        "ground_interval": [
+          "-127413848125/536870912",
+          "-509655392375/2147483648"
+        ],
+        "global_gap_lower": 6.709108944050968
+      },
+      {
+        "epsilon": "3/8",
+        "ground_interval": [
+          "-64064239625/268435456",
+          "-512513916875/2147483648"
+        ],
+        "global_gap_lower": 6.746782921254635
+      },
+      {
+        "epsilon": "19/50",
+        "ground_interval": [
+          "-515372968875/2147483648",
+          "-257686484375/1073741824"
+        ],
+        "global_gap_lower": 6.784461147617549
+      },
+      {
+        "epsilon": "77/200",
+        "ground_interval": [
+          "-518232532375/2147483648",
+          "-259116266125/1073741824"
+        ],
+        "global_gap_lower": 6.8221434485167265
+      },
+      {
+        "epsilon": "39/100",
+        "ground_interval": [
+          "-521092592625/2147483648",
+          "-130273148125/536870912"
+        ],
+        "global_gap_lower": 6.859829707536846
+      },
+      {
+        "epsilon": "79/200",
+        "ground_interval": [
+          "-130988283875/536870912",
+          "-523953135375/2147483648"
+        ],
+        "global_gap_lower": 6.8975198664702475
+      },
+      {
+        "epsilon": "2/5",
+        "ground_interval": [
+          "-65851768375/268435456",
+          "-526814146875/2147483648"
+        ],
+        "global_gap_lower": 6.935213692486286
+      },
+      {
+        "epsilon": "81/200",
+        "ground_interval": [
+          "-33104725875/134217728",
+          "-529675613875/2147483648"
+        ],
+        "global_gap_lower": 6.972911243792623
+      },
+      {
+        "epsilon": "41/100",
+        "ground_interval": [
+          "-532537523625/2147483648",
+          "-133134380875/536870912"
+        ],
+        "global_gap_lower": 7.010612287558615
+      },
+      {
+        "epsilon": "83/200",
+        "ground_interval": [
+          "-267699931875/1073741824",
+          "-535399863625/2147483648"
+        ],
+        "global_gap_lower": 7.048316823784262
+      },
+      {
+        "epsilon": "21/50",
+        "ground_interval": [
+          "-134565655625/536870912",
+          "-538262622375/2147483648"
+        ],
+        "global_gap_lower": 7.086024677846581
+      },
+      {
+        "epsilon": "17/40",
+        "ground_interval": [
+          "-541125788625/2147483648",
+          "-135281447125/536870912"
+        ],
+        "global_gap_lower": 7.123735849745572
+      },
+      {
+        "epsilon": "43/100",
+        "ground_interval": [
+          "-67998668875/268435456",
+          "-543989350875/2147483648"
+        ],
+        "global_gap_lower": 7.161450164858252
+      },
+      {
+        "epsilon": "87/200",
+        "ground_interval": [
+          "-273426649625/1073741824",
+          "-546853299125/2147483648"
+        ],
+        "global_gap_lower": 7.199167623184621
+      },
+      {
+        "epsilon": "11/25",
+        "ground_interval": [
+          "-68714702875/268435456",
+          "-549717622875/2147483648"
+        ],
+        "global_gap_lower": 7.2368880501016974
+      },
+      {
+        "epsilon": "89/200",
+        "ground_interval": [
+          "-552582312625/2147483648",
+          "-138145578125/536870912"
+        ],
+        "global_gap_lower": 7.27461144560948
+      },
+      {
+        "epsilon": "9/20",
+        "ground_interval": [
+          "-555447358625/2147483648",
+          "-138861839625/536870912"
+        ],
+        "global_gap_lower": 7.3123377515003085
+      },
+      {
+        "epsilon": "91/200",
+        "ground_interval": [
+          "-279156375875/1073741824",
+          "-558312751625/2147483648"
+        ],
+        "global_gap_lower": 7.3500667931512
+      },
+      {
+        "epsilon": "23/50",
+        "ground_interval": [
+          "-561178483375/2147483648",
+          "-280589241625/1073741824"
+        ],
+        "global_gap_lower": 7.387798686977476
+      },
+      {
+        "epsilon": "93/200",
+        "ground_interval": [
+          "-282022272375/1073741824",
+          "-564044544625/2147483648"
+        ],
+        "global_gap_lower": 7.425533141940832
+      },
+      {
+        "epsilon": "47/100",
+        "ground_interval": [
+          "-283455463875/1073741824",
+          "-566910927625/2147483648"
+        ],
+        "global_gap_lower": 7.4632702162489295
+      },
+      {
+        "epsilon": "19/40",
+        "ground_interval": [
+          "-569777624375/2147483648",
+          "-284888812125/1073741824"
+        ],
+        "global_gap_lower": 7.501009793486446
+      },
+      {
+        "epsilon": "12/25",
+        "ground_interval": [
+          "-572644627125/2147483648",
+          "-71580578375/268435456"
+        ],
+        "global_gap_lower": 7.538751931861043
+      },
+      {
+        "epsilon": "97/200",
+        "ground_interval": [
+          "-287755964125/1073741824",
+          "-575511928125/2147483648"
+        ],
+        "global_gap_lower": 7.576496340334415
+      },
+      {
+        "epsilon": "49/100",
+        "ground_interval": [
+          "-578379520875/2147483648",
+          "-289189760375/1073741824"
+        ],
+        "global_gap_lower": 7.614243251737207
+      },
+      {
+        "epsilon": "99/200",
+        "ground_interval": [
+          "-290623698875/1073741824",
+          "-581247397625/2147483648"
+        ],
+        "global_gap_lower": 7.651992375031114
+      },
+      {
+        "epsilon": "1/2",
+        "ground_interval": [
+          "-584115552375/2147483648",
+          "-292057776125/1073741824"
+        ],
+        "global_gap_lower": 7.689743826631457
+      }
+    ],
+    "uniform_gap_lower": "247/100",
+    "scope": "whole Fock space; exact rational Sturm enclosures and Lipschitz bound, 0<=epsilon<=1/2"
+  }
+}

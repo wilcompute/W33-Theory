@@ -1,0 +1,195 @@
+{
+  "rows": [
+    {
+      "swap_eigenvalues": [
+        "1",
+        "-1",
+        "-1",
+        "1/2"
+      ],
+      "endpoint_bits": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "opposite_corner_bits": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "CZ_marked": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "max_flag_error": 0.0013810679320049757
+    },
+    {
+      "swap_eigenvalues": [
+        "-1",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "endpoint_bits": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "opposite_corner_bits": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "CZ_marked": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "max_flag_error": 0.0013810679320049757
+    },
+    {
+      "swap_eigenvalues": [
+        "1",
+        "-1/5",
+        "-1/5",
+        "-3/50"
+      ],
+      "endpoint_bits": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "opposite_corner_bits": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "CZ_marked": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "max_flag_error": 1.44815468787005e-07
+    },
+    {
+      "swap_eigenvalues": [
+        "1",
+        "1/30",
+        "1/30",
+        "4/225"
+      ],
+      "endpoint_bits": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "opposite_corner_bits": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "CZ_marked": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "max_flag_error": 2.3949830858661365e-15
+    },
+    {
+      "swap_eigenvalues": [
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "endpoint_bits": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "opposite_corner_bits": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "CZ_marked": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "max_flag_error": 0
+    }
+  ],
+  "test_repetitions": 10,
+  "controlled_walk_queries": 160,
+  "positive_LCU_exact": {
+    "degree": 11,
+    "coefficients": [
+      "19775390625/29013568020736",
+      "48548046875/7253392005184",
+      "7931156224375/261122112186624",
+      "22033146940325/261122112186624",
+      "3481051861967/21760176015552",
+      "18966140793961/87040704062208",
+      "18966140793961/87040704062208",
+      "3481051861967/21760176015552",
+      "22033146940325/261122112186624",
+      "7931156224375/261122112186624",
+      "48548046875/7253392005184",
+      "19775390625/29013568020736"
+    ],
+    "max_interior_amplitude": "0",
+    "full_state_error_bound": 0.0,
+    "controlled_walk_queries": 176,
+    "prepare_scratch_qubits": 4,
+    "flag_qubits": 2,
+    "controlled_total_Casimir_calls_mod13": 2816,
+    "controlled_total_Casimir_calls_mod64": 4224,
+    "mod13_absolute_Casimir_time_over_pi": "21120/13",
+    "mod64_absolute_Casimir_time_over_pi": "1386"
+  },
+  "positive_LCU_approximate": {
+    "degree": 5,
+    "coefficients": [
+      "25/576",
+      "1/6",
+      "167/576",
+      "167/576",
+      "1/6",
+      "25/576"
+    ],
+    "max_interior_amplitude": "7007/9375000",
+    "full_state_error_bound": 0.004228008290793932,
+    "controlled_walk_queries": 80,
+    "prepare_scratch_qubits": 3,
+    "flag_qubits": 2,
+    "controlled_total_Casimir_calls_mod13": 1280,
+    "controlled_total_Casimir_calls_mod64": 1920,
+    "mod13_absolute_Casimir_time_over_pi": "9600/13",
+    "mod64_absolute_Casimir_time_over_pi": "630"
+  },
+  "controlled_swap_queries": 160,
+  "controlled_sector_reflection_queries": 160,
+  "max_full_state_error_bound": 0.005524271728019903,
+  "leakage_probability_bound": 3.051757812500001e-05,
+  "test_scratch_qubits": 10,
+  "flag_qubits": 2,
+  "prior_reflection_queries": 106244848,
+  "scope": "coherent controlled physical swap and global sector reflection available; logical X extended unitarily; ideal ancillas; no actual hardware synthesis or Casimir filter gate counts"
+}

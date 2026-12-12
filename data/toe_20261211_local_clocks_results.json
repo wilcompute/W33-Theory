@@ -1,0 +1,29 @@
+{
+  "exact_rational_brackets": 258,
+  "max_support_radius": 2,
+  "dispersion": [
+    {
+      "step": 0.1,
+      "max_dispersion_residual": 5.321239109068454e-12,
+      "low_k_velocity": 0.9999999640712396
+    },
+    {
+      "step": 0.25,
+      "max_dispersion_residual": 4.519208358227944e-13,
+      "low_k_velocity": 0.9999999604855794
+    },
+    {
+      "step": 0.5,
+      "max_dispersion_residual": 7.83184281316629e-15,
+      "low_k_velocity": 0.999999968742168
+    },
+    {
+      "step": 0.9,
+      "max_dispersion_residual": 2.4279189769771392e-14,
+      "low_k_velocity": 0.9999999920590535
+    }
+  ],
+  "constraint": "C_i=p_clock_i+A_i; A_i=V_i(q)/2+|pprime_i|\u00b2/2+V_i(qprime)/2",
+  "uniform_linear_dispersion": "cos(omega h)=1-2 h\u00b2 sin\u00b2(k/2), two scalar polarizations",
+  "scope": "exact autonomous first-class multi-clock extension of supplied finite symplectic update; not ADM or dynamical metric; uniform finite-step evolution, not exact continuous-time semigroup"
+}
