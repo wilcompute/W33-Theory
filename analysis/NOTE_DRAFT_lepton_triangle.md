@@ -86,6 +86,21 @@ As far as our literature search goes, these are **new**:
 - **What the relation is:** a precise (10⁻⁵–10⁻⁷), statistically notable (z ≈ 5 a posteriori), non-exact and mechanism-free regularity of the charged-lepton pole masses.
 - **Outlook:** it makes sharp near-term predictions for m_τ and Σmν. We do not claim it is a law. We publish it with its pre-registered blind test and failure modes so it can be killed cleanly.
 
+## 6a. Status update (December 2026)
+- **m_τ:** no new measurement since this draft. The weekly τ-mass watch (cloud task, Mondays) checks arXiv and the web. Its arXiv listing was repaired on 2026-12-12 after silently timing out.
+
+  | value | pull vs Q = 2/3 (1776.969) | pull vs Φ = Q / δ = 2/9 (1776.9665) |
+  |---|---|---|
+  | PDG 2024, 1776.93 ± 0.09 MeV | −0.43σ | −0.41σ |
+  | Belle II 2023, 1777.09 ± 0.08 ± 0.11 MeV ([arXiv:2305.19116](https://arxiv.org/abs/2305.19116)) | +0.89σ | +0.91σ |
+
+  The two measurements straddle the prediction. BESIII's threshold scan aims at 50 keV; an August 2026 talk gives no value yet. The two rules differ by 2.5 keV, which only a ~1 keV measurement can separate. Both stay alive at every currently planned precision.
+- **Neutrinos:**
+  - JUNO's first result (Nature, June 2026) is not yet a mass-ordering measurement.
+  - An exploratory combination with its first data ([arXiv:2601.09791](https://arxiv.org/abs/2601.09791), not a collaboration result) gives p(IO) = 2–2.6%. That favours the normal ordering both variants require.
+  - The DESI ΛCDM penalty on Φ = Q (Δχ² = 2.1) is unchanged.
+- **Unchanged:** the relation stays a precise, non-exact, mechanism-free regularity. The decisive tests are still STCF-class m_τ at ~10 keV, JUNO's ordering and cosmological Σmν near 59–71 meV.
+
 ## References
 - Y. Koide, Lett. Nuovo Cim. 34 (1982) 201.
 - C. A. Brannen (2006), the δ = 2/9 observation.

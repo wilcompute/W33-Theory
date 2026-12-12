@@ -21,10 +21,15 @@ def arxiv(since, decisive=False):
     seen = {}
     for q in (QUERIES + DECISIVE if decisive else QUERIES):
         url = "http://export.arxiv.org/api/query?" + urllib.parse.urlencode(dict(search_query=q, sortBy="submittedDate", sortOrder="descending", max_results=15))
-        try:
-            xml = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "quartic-zero-watcher/1.0"}), timeout=20).read()
-        except Exception as e:
-            print(f"arXiv query failed ({e.__class__.__name__}); try again later"); return
+        xml = None
+        for attempt in range(3):                                         # retries: a single timeout must not abort the whole listing
+            try:
+                xml = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "quartic-zero-watcher/1.1"}), timeout=60).read(); break
+            except Exception as e:
+                err = e.__class__.__name__
+                import time; time.sleep(3 * (attempt + 1))
+        if xml is None:
+            print(f"arXiv query failed after 3 tries ({err}): {q}"); continue
         ns = {"a": "http://www.w3.org/2005/Atom"}
         for ent in ET.fromstring(xml).findall("a:entry", ns):
             d = ent.find("a:published", ns).text[:10]
