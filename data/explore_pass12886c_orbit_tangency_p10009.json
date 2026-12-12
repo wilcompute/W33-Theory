@@ -1,0 +1,75 @@
+{
+ "prime": 10009,
+ "tangent_dim": 65,
+ "expected_tangent_dim": 65,
+ "results": {
+  "generic_block0": {
+   "tangent": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "f1_nonzero": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "generic_block1": {
+   "tangent": [
+    false,
+    false,
+    false
+   ],
+   "f1_nonzero": [
+    true,
+    true,
+    true
+   ]
+  },
+  "generic_block2": {
+   "tangent": [
+    false,
+    false,
+    false
+   ],
+   "f1_nonzero": [
+    true,
+    true,
+    true
+   ]
+  },
+  "fflat_per_block": {
+   "(0, 0, 0)": {
+    "n": 25,
+    "f1_zero": 25,
+    "tangent_nonzero": 0
+   },
+   "(1, 2, 0)": {
+    "n": 25,
+    "f1_zero": 0,
+    "tangent_nonzero": 0
+   },
+   "(2, 1, 0)": {
+    "n": 25,
+    "f1_zero": 0,
+    "tangent_nonzero": 0
+   }
+  },
+  "fflat_physical": {
+   "n": 75,
+   "tangent": 25,
+   "f1_nonzero": 50
+  },
+  "p_image": {
+   "tangent": 8,
+   "n": 8
+  }
+ }
+}

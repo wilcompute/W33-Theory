@@ -72,3 +72,11 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | E8 = A2^4 + tetracode; tetracode state (mana 0) with bundle qutrit projected on the strange state = family Yukawa (p = 1/3, mana log 5/3) | analysis/explore_pass12885g_e8_tetracode_injection.py |
 | slope-zero hidden-compatible J equidistant from 12 curve walls; slope-zero locus reaches the wall (hierarchy is a modulus, given BBCLP Lambda) | analysis/explore_pass12885f_kahler_wall.py |
 | mana of physical Yukawa over Kaehler deformations 0.005-1.0, weak correlation with hierarchy (no fixed magic cost) | analysis/explore_pass12885d_magic_vs_hierarchy.py |
+| W(E6) centraliser monodromy: the 9 triples form at most 4 classes ({0,1,2,3},{4,7},{5},{6,8}) | analysis/explore_pass12886a_we6_monodromy_triples.py |
+| Z3 characters Pontryagin-dual to A2 glue classes; Fourier(eps) = eps reproduces computed support; block charge = <h, class> | analysis/explore_pass12886b_character_glue_duality.py |
+| family cubic det[nu1|nu2|nu3]: stabiliser sl3+sl3 (dim 16) = Jordan M3(C) structure group; right Cartan = bundle U(1)^2; Z3 on left | analysis/explore_pass12886f_jordan_family_symmetry.py, explore_pass12886c_orbit_tangency.py |
+| protection is character-level: equal-character singlet block F-flat => f1 = 0; other blocks f1 not orbit-tangent but delta = 0 | analysis/explore_pass12886c_orbit_tangency.py |
+| conifold 27bar no-go survives x1x2x3, x2^3 and complex combinations (63 more jumps) | analysis/explore_pass12886d_conifold_nogo_more_deformations.py |
+| FS-proxy character norms of the L1 family equal to 0.4%: no hierarchy from Fermat-point structure | analysis/explore_pass12886e_character_kahler_proxy.py |
+| hidden E7: n56 <= 2, b in {54,48,42}, always condenses; naive m_3/2 ~ 1e7-1e8 GeV | analysis/explore_pass12886g_hidden_e7_condensation.py |
+| Bell nonlocality (LP, optimised Fourier settings): GHZ 0.628, Yukawa/Aharonov 0.696; hierarchy raises v* to 0.85 | analysis/explore_pass12886h_yukawa_nonlocality.py |

@@ -1224,3 +1224,28 @@ def test_pass12885_symmetry_protection_deformation_glue_injection():
     g = load("explore_pass12885g_e8_tetracode_injection.json")
     assert g["self_dual"] and abs(g["mana_tetracode_state"]) < 1e-9 and g["projection_equals_eps"]
     assert abs(g["postselection_probability"] - 1 / 3) < 1e-12 and abs(g["mana_projected"] - math.log(5 / 3)) < 1e-9
+
+
+def test_pass12886_monodromy_duality_tangency_jordan_hidden():
+    a = load("explore_pass12886a_we6_monodromy_triples.json")
+    assert a["W_E6_order"] == 51840 and a["g_in_W"] and a["centraliser_orders"] == [108, 108]
+    assert sorted(len(o) for o in a["orbits"]) == [1, 2, 2, 4]
+    b = load("explore_pass12886b_character_glue_duality.json")
+    assert b["n_fourier"] == 6 and b["match_up_to_relabelling"] and b["block_charge_equals_pairing_with_glue_class"]
+    c = load("explore_pass12886c_orbit_tangency_p10009.json")
+    assert c["tangent_dim"] == 65 and c["results"]["p_image"]["tangent"] == 8
+    assert c["results"]["fflat_per_block"]["(0, 0, 0)"]["f1_zero"] == c["results"]["fflat_per_block"]["(0, 0, 0)"]["n"]
+    d = load("explore_pass12886d_conifold_nogo_more_deformations.json")
+    for v in d.values():
+        assert v["factorised_genuine_solutions"] > 5 and v["factorised_jumps_all_through_fixed_points"] and v["all_genuine_have_factorised_2x2"]
+    e = load("explore_pass12886e_character_kahler_proxy.json")
+    assert e["action_fit_residual"] < 1e-10 and e["max_over_min"] < 1.02
+    f = load("explore_pass12886f_jordan_family_symmetry.json")
+    assert f["stabiliser_dim"] == 16 and f["left_plus_right_span_dim"] == 16 and f["family_scalings_are_right_cartan"]
+    assert f["left_right_commute"] and f["geometric_Z3_preserves_det_on_left"]
+    g = load("explore_pass12886g_hidden_e7_condensation.json")
+    assert g["candidates"] == 36 and g["any_condensing_for_sure"] == 36
+    h = load("explore_pass12886h_yukawa_nonlocality.json")
+    assert h["ghz"] < h["aharonov"] < 1.0
+    vs = [p["v_crit"] for p in h["physical_yukawa"]]
+    assert vs[-1] > vs[0]
