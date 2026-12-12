@@ -1,0 +1,72 @@
+{
+ "success": {
+  "NO (m1 = 0)|Lambda = f_a": 0.08976666666666666,
+  "IO (m3 = 0)|Lambda = f_a": 0.1234
+ },
+ "sum_eV": {
+  "NO (m1 = 0)|Lambda = f_a": 0.05859999999999999,
+  "IO (m3 = 0)|Lambda = f_a": 0.09925484747717732
+ },
+ "L_cosmology": {
+  "DESI DR2 + CMB, LCDM (Sum < 0.0642)": 0.05024896066368157,
+  "DESI DR2 + CMB, w0wa (Sum < 0.163)": 0.6287909507949793
+ },
+ "L_KamLANDZen": {
+  "NO": 0.99564856081945,
+  "IO": 0.48281915575443995
+ },
+ "L_oscillation": {
+  "NuFIT 6.0 with SK-atm (dchi2 = 6.1)": 0.04735892439114093,
+  "NuFIT 6.0 without SK-atm (dchi2 ~ 0)": 1.0
+ },
+ "rows": [
+  {
+   "cosmology": "DESI DR2 + CMB, LCDM (Sum < 0.0642)",
+   "oscillation": "NuFIT 6.0 with SK-atm (dchi2 = 6.1)",
+   "odds_NO_to_IO": 630.3657428665713,
+   "P_IO": 0.0015838680056661444
+  },
+  {
+   "cosmology": "DESI DR2 + CMB, LCDM (Sum < 0.0642)",
+   "oscillation": "NuFIT 6.0 without SK-atm (dchi2 ~ 0)",
+   "odds_NO_to_IO": 29.853443555183333,
+   "P_IO": 0.03241129302832719
+  },
+  {
+   "cosmology": "DESI DR2 + CMB, w0wa (Sum < 0.163)",
+   "oscillation": "NuFIT 6.0 with SK-atm (dchi2 = 6.1)",
+   "odds_NO_to_IO": 50.37480799777386,
+   "P_IO": 0.019464792939826295
+  },
+  {
+   "cosmology": "DESI DR2 + CMB, w0wa (Sum < 0.163)",
+   "oscillation": "NuFIT 6.0 without SK-atm (dchi2 ~ 0)",
+   "odds_NO_to_IO": 2.3856967231848136,
+   "P_IO": 0.29536018189465385
+  }
+ ],
+ "future_coverage_IO": {
+  "LEGEND-1000 (9-21 meV)": {
+   "frac_above_pessimistic": 0.9802809292274446,
+   "frac_above_optimistic": 1.0
+  },
+  "nEXO (4.7-20.3 meV)": {
+   "frac_above_pessimistic": 0.9848730415991356,
+   "frac_above_optimistic": 1.0
+  }
+ },
+ "frac_IO_above_28meV": 0.9294975688816856,
+ "mbb_IO_percentiles": [
+  21.72257644915097,
+  34.38456660047582,
+  44.67575738073796,
+  47.99896428536869,
+  48.37492456560493
+ ],
+ "mbb_NO_percentiles": [
+  1.4431672134955935,
+  2.8041639317125266,
+  3.6562949962325666
+ ],
+ "note": "approximate likelihoods (half-Gaussian cosmology, Gaussian-rate 0nubb with zero best fit); lightest mass fixed to 0 in both orderings (A has two heavy N), so the Sum values are the minimal ones"
+}

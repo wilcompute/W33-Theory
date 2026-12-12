@@ -28,6 +28,9 @@ Pass 12706 showed that the 25 Q + U-only vacua of the 650 + 78 superpotential le
 | vacua with \|0.26 + shift\| < 0.5 | **3 of 23 (13%)** |
 | adding the 27 + 27̄ remainder (η = 1 or 0.1) | changes the shift by ≤ 1.4; 2 of 23 then keep \|δ\| < 0.5 |
 
+> **Erratum (Pass 12902):** the hypercharge weights of D, u^c and d^c in the 27 + 27̄ remainder were 3× too small. With corrected weights, 1 of 23 vacua keeps |δ| < 0.5 (η = 1), and the largest change at any vacuum is 0.89. The 650 + 78-only numbers are unaffected. See `PASS12902_ROUND.md` (2).
+
+
 **Reading:**
 - In this realisation, the hybrid's two-loop agreement (δ = +0.26) is not a prediction. GUT thresholds of order ±5 dominate it, and only 2–3 of 23 vacua land within 0.5.
 - Large thresholds from big E₆ representations are expected. For context, see the SUSY-E₆ threshold estimates of [arXiv:1602.04271](https://arxiv.org/pdf/1602.04271), the renormalizable SUSY E₆ models of [Bajc–Susič](https://ar5iv.arxiv.org/html/1310.4422) and [Babu–Bajc–Susič](https://link.springer.com/content/pdf/10.1007%2FJHEP05%282015%29108.pdf), and the E₆ vacuum-by-vacuum unification analysis of [arXiv:2403.20278](https://arxiv.org/pdf/2403.20278).
