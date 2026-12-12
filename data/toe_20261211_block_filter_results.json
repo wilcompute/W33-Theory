@@ -1,0 +1,490 @@
+[
+  {
+    "group": "E6",
+    "carrier": 27,
+    "logical_casimir": "26/3",
+    "distinct_irreps": 11,
+    "distinct_casimirs": 11,
+    "sectors": [
+      {
+        "C": "26/3",
+        "irreps": [
+          [
+            27,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "50/3",
+        "irreps": [
+          [
+            351,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "56/3",
+        "irreps": [
+          [
+            351,
+            3
+          ]
+        ]
+      },
+      {
+        "C": "65/3",
+        "irreps": [
+          [
+            1728,
+            8
+          ]
+        ]
+      },
+      {
+        "C": "80/3",
+        "irreps": [
+          [
+            7371,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "86/3",
+        "irreps": [
+          [
+            7722,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "92/3",
+        "irreps": [
+          [
+            17550,
+            1
+          ]
+        ]
+      },
+      {
+        "C": "104/3",
+        "irreps": [
+          [
+            51975,
+            3
+          ]
+        ]
+      },
+      {
+        "C": "110/3",
+        "irreps": [
+          [
+            34398,
+            2
+          ]
+        ]
+      },
+      {
+        "C": "116/3",
+        "irreps": [
+          [
+            54054,
+            3
+          ]
+        ]
+      },
+      {
+        "C": "128/3",
+        "irreps": [
+          [
+            19305,
+            1
+          ]
+        ]
+      }
+    ],
+    "target_multiplicity": 6,
+    "casimir_unit": "1",
+    "shifted_integer_spectrum": [
+      8,
+      10,
+      13,
+      18,
+      20,
+      22,
+      26,
+      28,
+      30,
+      34
+    ],
+    "minimum_penalty_gap": "64",
+    "polynomial_degree": 10,
+    "single_casimir_reflection": false,
+    "minimum_cyclic_filter_modulus": 12,
+    "binary_QPE_ancillas": 4,
+    "QPE_modulus": 16,
+    "pair_fusion_coefficients": [
+      [
+        27,
+        "1/2"
+      ],
+      [
+        351,
+        "-1/13"
+      ],
+      [
+        351,
+        "1/26"
+      ]
+    ],
+    "fusion_common_unit": "1/26",
+    "fusion_integer_coefficients": [
+      13,
+      -2,
+      1
+    ],
+    "fusion_independent_single_CZ": false,
+    "ensemble_lie_dimension": 45,
+    "composite": {
+      "normalized_odd_total_time": 0.7853981633974483,
+      "normalized_even_total_time": -0.39269908169872414,
+      "integer_generator_pulses": 12,
+      "local_quarter_X_pulses": 8,
+      "sectors": [
+        {
+          "integer_coefficient": 13,
+          "target": "ZZ(pi/4)",
+          "spectator_phase": [
+            -0.9999999999999992,
+            0.0
+          ],
+          "residual": 5.655298282114425e-15
+        },
+        {
+          "integer_coefficient": -2,
+          "target": "ZZ(pi/4)",
+          "spectator_phase": [
+            0.9999999999999993,
+            0.0
+          ],
+          "residual": 5.501271663452403e-16
+        },
+        {
+          "integer_coefficient": 1,
+          "target": "ZZ(pi/4)",
+          "spectator_phase": [
+            0.9999999999999989,
+            0.0
+          ],
+          "residual": 5.16113417772429e-16
+        }
+      ]
+    }
+  },
+  {
+    "group": "E8",
+    "carrier": 248,
+    "logical_casimir": "30",
+    "distinct_irreps": 20,
+    "distinct_casimirs": 20,
+    "sectors": [
+      {
+        "C": "0",
+        "irreps": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "C": "30",
+        "irreps": [
+          [
+            248,
+            16
+          ]
+        ]
+      },
+      {
+        "C": "48",
+        "irreps": [
+          [
+            3875,
+            17
+          ]
+        ]
+      },
+      {
+        "C": "60",
+        "irreps": [
+          [
+            30380,
+            23
+          ]
+        ]
+      },
+      {
+        "C": "62",
+        "irreps": [
+          [
+            27000,
+            18
+          ]
+        ]
+      },
+      {
+        "C": "72",
+        "irreps": [
+          [
+            147250,
+            13
+          ]
+        ]
+      },
+      {
+        "C": "80",
+        "irreps": [
+          [
+            779247,
+            21
+          ]
+        ]
+      },
+      {
+        "C": "90",
+        "irreps": [
+          [
+            2450240,
+            12
+          ]
+        ]
+      },
+      {
+        "C": "93",
+        "irreps": [
+          [
+            4096000,
+            16
+          ]
+        ]
+      },
+      {
+        "C": "96",
+        "irreps": [
+          [
+            1763125,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "98",
+        "irreps": [
+          [
+            6696000,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "100",
+        "irreps": [
+          [
+            4881384,
+            3
+          ]
+        ]
+      },
+      {
+        "C": "105",
+        "irreps": [
+          [
+            26411008,
+            8
+          ]
+        ]
+      },
+      {
+        "C": "112",
+        "irreps": [
+          [
+            76271625,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "114",
+        "irreps": [
+          [
+            70680000,
+            6
+          ]
+        ]
+      },
+      {
+        "C": "120",
+        "irreps": [
+          [
+            146325270,
+            1
+          ]
+        ]
+      },
+      {
+        "C": "124",
+        "irreps": [
+          [
+            344452500,
+            3
+          ]
+        ]
+      },
+      {
+        "C": "126",
+        "irreps": [
+          [
+            203205000,
+            2
+          ]
+        ]
+      },
+      {
+        "C": "128",
+        "irreps": [
+          [
+            281545875,
+            3
+          ]
+        ]
+      },
+      {
+        "C": "132",
+        "irreps": [
+          [
+            79143000,
+            1
+          ]
+        ]
+      }
+    ],
+    "target_multiplicity": 16,
+    "casimir_unit": "1",
+    "shifted_integer_spectrum": [
+      -30,
+      18,
+      30,
+      32,
+      42,
+      50,
+      60,
+      63,
+      66,
+      68,
+      70,
+      75,
+      82,
+      84,
+      90,
+      94,
+      96,
+      98,
+      102
+    ],
+    "minimum_penalty_gap": "324",
+    "polynomial_degree": 19,
+    "single_casimir_reflection": false,
+    "minimum_cyclic_filter_modulus": 13,
+    "binary_QPE_ancillas": 6,
+    "QPE_modulus": 64,
+    "pair_fusion_coefficients": [
+      [
+        1,
+        "1"
+      ],
+      [
+        248,
+        "1/2"
+      ],
+      [
+        3875,
+        "1/5"
+      ],
+      [
+        27000,
+        "-1/30"
+      ],
+      [
+        30380,
+        "0"
+      ]
+    ],
+    "fusion_common_unit": "1/30",
+    "fusion_integer_coefficients": [
+      30,
+      15,
+      6,
+      -1,
+      0
+    ],
+    "fusion_independent_single_CZ": false,
+    "ensemble_lie_dimension": 66,
+    "composite": {
+      "normalized_odd_total_time": -0.7853981633974483,
+      "normalized_even_total_time": -0.39269908169872414,
+      "integer_generator_pulses": 12,
+      "local_quarter_X_pulses": 8,
+      "sectors": [
+        {
+          "integer_coefficient": 30,
+          "target": "ZZ(pi/4)",
+          "spectator_phase": [
+            0.9999999999999991,
+            0.0
+          ],
+          "residual": 8.59266345722188e-15
+        },
+        {
+          "integer_coefficient": 15,
+          "target": "ZZ(pi/4)",
+          "spectator_phase": [
+            0.9999999999999991,
+            0.0
+          ],
+          "residual": 3.703822317008451e-15
+        },
+        {
+          "integer_coefficient": 6,
+          "target": "ZZ(pi/4)",
+          "spectator_phase": [
+            -0.9999999999999991,
+            0.0
+          ],
+          "residual": 1.4284940653712745e-15
+        },
+        {
+          "integer_coefficient": -1,
+          "target": "ZZ(pi/4)",
+          "spectator_phase": [
+            0.9999999999999991,
+            0.0
+          ],
+          "residual": 4.481472643203019e-16
+        },
+        {
+          "integer_coefficient": 0,
+          "target": "identity",
+          "spectator_phase": [
+            0.9999999999999991,
+            0.0
+          ],
+          "residual": 0.0
+        }
+      ]
+    }
+  }
+]

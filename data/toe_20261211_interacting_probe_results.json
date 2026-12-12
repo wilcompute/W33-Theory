@@ -1,0 +1,90 @@
+{
+  "charge_sector_dimensions": [
+    270,
+    720
+  ],
+  "zero_hopping_gap": [
+    19.999999999999677,
+    19.999999999845265
+  ],
+  "common_second_order": "-1/24026",
+  "fourth_coefficients": [
+    -5.211921933927027e-10,
+    -1.0565943499709882e-11
+  ],
+  "exact_fourth_order": {
+    "primitive_ground_norm": 480,
+    "excited_gaps": [
+      20,
+      24,
+      28,
+      36,
+      48
+    ],
+    "spectral_weights": [
+      "7/192",
+      "3/64",
+      "5/192",
+      "0",
+      "0"
+    ],
+    "reduced_resolvent": "253/53760",
+    "fourth_coefficients": [
+      "-3035929/5824970209621920",
+      "-3015769/285423540271474080"
+    ],
+    "splitting_coefficient": "3036349/5946323755655710"
+  },
+  "scan": [
+    {
+      "hopping": 1,
+      "E4": -48.00004162209807,
+      "E5": -48.000041621603714,
+      "probe_addition_gap": 4.943530029777321e-10,
+      "fourth_order_prediction": 5.106262498929928e-10,
+      "probe_residue": 0.9999999841311785,
+      "cluster_gap4": 19.999928015715383,
+      "cluster_gap5": 19.999995486970583
+    },
+    {
+      "hopping": 4,
+      "E4": -48.000666078674115,
+      "E5": -48.00066594793691,
+      "probe_addition_gap": 1.307372059500267e-07,
+      "fourth_order_prediction": 1.3072031997260615e-07,
+      "probe_residue": 0.999999738862605,
+      "cluster_gap4": 19.99884752679753,
+      "cluster_gap5": 19.999927793193727
+    },
+    {
+      "hopping": 10,
+      "E4": -48.00416737517291,
+      "E5": -48.0041622633086,
+      "probe_addition_gap": 5.111864311402314e-06,
+      "fourth_order_prediction": 5.106262498929928e-06,
+      "probe_residue": 0.9999981141626311,
+      "cluster_gap4": 19.992771659493027,
+      "cluster_gap5": 19.999548773181047
+    },
+    {
+      "hopping": 20,
+      "E4": -48.0167323799279,
+      "E5": -48.01665032014725,
+      "probe_addition_gap": 8.205978065234376e-05,
+      "fourth_order_prediction": 8.170019998287884e-05,
+      "probe_residue": 0.9999888063258657,
+      "cluster_gap4": 19.97072293897694,
+      "cluster_gap5": 19.99819603180854
+    },
+    {
+      "hopping": 40,
+      "E4": -48.06795195821404,
+      "E5": -48.066621504348745,
+      "probe_addition_gap": 0.0013304538652931797,
+      "fourth_order_prediction": 0.0013072031997260615,
+      "probe_residue": 0.9998951873755785,
+      "cluster_gap4": 19.877017918842487,
+      "cluster_gap5": 19.992799120188955
+    }
+  ]
+}
