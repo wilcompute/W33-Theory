@@ -1,0 +1,15 @@
+{
+  "contraction_upper": "269512281861527012054229264088521497187/625000000000000000000000000000000000000",
+  "margin": "355487718138472987945770735911478502813/625000000000000000000000000000000000000",
+  "center_residual": "980344527927913484910695431/10000000000000000000000000000000000000000",
+  "box_radius": "1/10000000000",
+  "gap_lower": "153/25",
+  "normalization_scale_interval": [
+    "-116973023752159620472677418971550703/2500000000000000000000000000000000000000",
+    "-93577233598486448617921847781681977/2000000000000000000000000000000000000000"
+  ],
+  "enlarged_jacobian": "[[J,K],[0,0]]",
+  "eigenvalues": "spec(J) union zeros",
+  "complement_first_possible_power": 4,
+  "conclusion": "conditional on prior representation and symmetry closure: unique local real analytic exact spectral fixed-shape branch, locally attractive for sufficiently small |t|; no explicit radius or coefficients of full branch"
+}

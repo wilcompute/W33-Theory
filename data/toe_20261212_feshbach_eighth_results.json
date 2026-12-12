@@ -1,0 +1,107 @@
+{
+  "s": "2",
+  "r": "2",
+  "H4_gaps": [
+    "147/8",
+    "21",
+    "21"
+  ],
+  "H6_gaps": [
+    "3675/32",
+    "525/4",
+    "525/4"
+  ],
+  "H8_gaps": [
+    "-77469/512",
+    "-1659/8",
+    "-1659/8"
+  ],
+  "filters": [
+    {
+      "degree": 2,
+      "charge_allowed": [
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "real_PH_even_top_degree_survives": false
+    },
+    {
+      "degree": 4,
+      "charge_allowed": [
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "real_PH_even_top_degree_survives": true
+    },
+    {
+      "degree": 6,
+      "charge_allowed": [
+        [
+          1,
+          5,
+          -1
+        ],
+        [
+          3,
+          3,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ]
+      ],
+      "real_PH_even_top_degree_survives": false
+    },
+    {
+      "degree": 8,
+      "charge_allowed": [
+        [
+          0,
+          8,
+          1
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          8,
+          0,
+          1
+        ]
+      ],
+      "real_PH_even_top_degree_survives": true
+    }
+  ],
+  "q4_singlet_rank": 3,
+  "scope": "exact four-flavor replay; any real Hermitian PH-even effective Hamiltonian with CAR degree<=6 and Z4 has no genuine degree6 term, hence previous Spin10 quartic invariant closure through sixth order; degree8 allows new q^4, not proof it is generated"
+}

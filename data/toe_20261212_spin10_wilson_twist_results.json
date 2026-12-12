@@ -1,0 +1,298 @@
+{
+  "ground_energy": -262.14239795174086,
+  "odd_poles": [
+    27.632944338730383,
+    70.07793394234554,
+    108.83297563709984,
+    143.89840929157447,
+    175.2748013788653,
+    202.9631540434271,
+    226.9653796722379,
+    247.28550985763505
+  ],
+  "weights": [
+    0.4999999998550911,
+    1.3678236118360926e-10,
+    8.126684658406633e-12,
+    3.2070644899141807e-21,
+    2.6117758578215618e-21,
+    9.321500930834222e-32,
+    3.3050883775629354e-30,
+    1.232595164407831e-32
+  ],
+  "green_zero": 0.0,
+  "inverse_energy_moment": 0.001309621135707094,
+  "rows": [
+    {
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "k_norm": 0.001,
+      "s": 0.0009999998333333417,
+      "Wilson_t": 4.999999583255033e-07,
+      "second_order_shift": -6.5481035299308985e-19,
+      "shift_over_k5": -0.0006548103529930898,
+      "band_separation_lower": 6.071968008002667,
+      "conservative_feshbach_bound": 4.216084182500714e-11,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "k_norm": 0.002,
+      "s": 0.0019999986666669333,
+      "Wilson_t": 1.999999333368585e-06,
+      "second_order_shift": -2.0953910672548738e-17,
+      "shift_over_k5": -0.000654809708517148,
+      "band_separation_lower": 6.023872064042651,
+      "conservative_feshbach_bound": 6.799536425929244e-10,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "k_norm": 0.004,
+      "s": 0.003999989333341867,
+      "Wilson_t": 7.999989333318247e-06,
+      "second_order_shift": -6.705225015481611e-16,
+      "shift_over_k5": -0.000654807130418126,
+      "band_separation_lower": 5.927488512682258,
+      "conservative_feshbach_bound": 1.1055777640342656e-08,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "k_norm": 0.008,
+      "s": 0.007999914666939733,
+      "Wilson_t": 3.199982933366208e-05,
+      "second_order_shift": -2.145638213926372e-14,
+      "shift_over_k5": -0.0006547968182148352,
+      "band_separation_lower": 5.733956106909539,
+      "conservative_feshbach_bound": 1.8283669632540086e-07,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "k_norm": 0.016,
+      "s": 0.015999317342071415,
+      "Wilson_t": 0.0001279972693566389,
+      "second_order_shift": -6.865609773626542e-13,
+      "shift_over_k5": -0.0006547555707575361,
+      "band_separation_lower": 5.343840942341747,
+      "conservative_feshbach_bound": 3.137004164568424e-06,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "k_norm": 0.032,
+      "s": 0.03199453894628012,
+      "Wilson_t": 0.0005119563108245684,
+      "second_order_shift": -2.1964415866666412e-11,
+      "shift_over_k5": -0.0006545906027158025,
+      "band_separation_lower": 4.551496926685782,
+      "conservative_feshbach_bound": 5.8755850466595974e-05,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "k_norm": 0.001,
+      "s": 0.0009999999166666687,
+      "Wilson_t": 4.999999791976961e-07,
+      "second_order_shift": -6.548104622299471e-19,
+      "shift_over_k5": -0.000654810462229947,
+      "band_separation_lower": 6.071968004001332,
+      "conservative_feshbach_bound": 4.216084537274305e-11,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "k_norm": 0.002,
+      "s": 0.0019999993333334,
+      "Wilson_t": 1.9999996667685593e-06,
+      "second_order_shift": -2.0953924643227005e-17,
+      "shift_over_k5": -0.0006548101451008439,
+      "band_separation_lower": 6.023872032021324,
+      "conservative_feshbach_bound": 6.7995387290276e-10,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "k_norm": 0.004,
+      "s": 0.0039999946666688,
+      "Wilson_t": 7.999994666718635e-06,
+      "second_order_shift": -6.705242896235488e-16,
+      "shift_over_k5": -0.0006548088765854968,
+      "band_separation_lower": 5.927488256341228,
+      "conservative_feshbach_bound": 1.1055792859370877e-08,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "k_norm": 0.008,
+      "s": 0.0079999573334016,
+      "Wilson_t": 3.199991466673602e-05,
+      "second_order_shift": -2.1456611009113318e-14,
+      "shift_over_k5": -0.0006548038027683507,
+      "band_separation_lower": 5.733954053458053,
+      "conservative_feshbach_bound": 1.8283773683731434e-07,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "k_norm": 0.016,
+      "s": 0.015999658668851193,
+      "Wilson_t": 0.00012799863467249928,
+      "second_order_shift": -6.865902715296315e-13,
+      "shift_over_k5": -0.0006547835078522028,
+      "band_separation_lower": 5.343824471276103,
+      "conservative_feshbach_bound": 3.137080724492119e-06,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "k_norm": 0.032,
+      "s": 0.03199726940323755,
+      "Wilson_t": 0.0005119781550395608,
+      "second_order_shift": -2.1968164920306686e-11,
+      "shift_over_k5": -0.0006547023332210387,
+      "band_separation_lower": 4.551364466722066,
+      "conservative_feshbach_bound": 5.8762559589307405e-05,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "k_norm": 0.001,
+      "s": 0.0009999999444444457,
+      "Wilson_t": 4.999999860810789e-07,
+      "second_order_shift": -6.548104984483731e-19,
+      "shift_over_k5": -0.0006548104984483731,
+      "band_separation_lower": 6.071968002667558,
+      "conservative_feshbach_bound": 4.216084654283958e-11,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "k_norm": 0.002,
+      "s": 0.0019999995555555856,
+      "Wilson_t": 1.999999777790862e-06,
+      "second_order_shift": -2.0953929297795007e-17,
+      "shift_over_k5": -0.000654810290556094,
+      "band_separation_lower": 6.023872021347554,
+      "conservative_feshbach_bound": 6.799539495972238e-10,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "k_norm": 0.004,
+      "s": 0.003999996444445393,
+      "Wilson_t": 7.99999644429672e-06,
+      "second_order_shift": -6.705248856122779e-16,
+      "shift_over_k5": -0.0006548094586057401,
+      "band_separation_lower": 5.927488170894186,
+      "conservative_feshbach_bound": 1.1055797931769114e-08,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "k_norm": 0.008,
+      "s": 0.007999971555585898,
+      "Wilson_t": 3.199994311131604e-05,
+      "second_order_shift": -2.1456687299781404e-14,
+      "shift_over_k5": -0.0006548061309747743,
+      "band_separation_lower": 5.733953368972752,
+      "conservative_feshbach_bound": 1.8283808367794616e-07,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "k_norm": 0.016,
+      "s": 0.015999772445415353,
+      "Wilson_t": 0.00012799908978033958,
+      "second_order_shift": -6.866000364946138e-13,
+      "shift_over_k5": -0.000654792820448507,
+      "band_separation_lower": 5.343818980874122,
+      "conservative_feshbach_bound": 3.1371062448823925e-06,
+      "expected_limit": -0.000654810567853547
+    },
+    {
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "k_norm": 0.032,
+      "s": 0.03199817958662423,
+      "Wilson_t": 0.0005119854366101295,
+      "second_order_shift": -2.1969414729264843e-11,
+      "shift_over_k5": -0.0006547395804305327,
+      "band_separation_lower": 4.551320311898989,
+      "conservative_feshbach_bound": 5.876479615436412e-05,
+      "expected_limit": -0.000654810567853547
+    }
+  ],
+  "scope": "one twisted 3D cell, 16 Weyl flavors with spin, exact 32-mode bath response and 64-mode Feshbach band separation bound, second-order dispersion not exact manybody spectrum; no multi-momentum local interactions"
+}
