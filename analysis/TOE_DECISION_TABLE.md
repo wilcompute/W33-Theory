@@ -57,6 +57,10 @@
 | A re-audit (12909) | \|d log₁₀ μ₀/dM_t\| = 1.395 at 172.80 → A 0.024–0.037; A : B′ ≈ 1.1 (ledger) or ≈ 0.36 if baryogenesis is charged for both (A leptogenesis 9–12%, B′ mesogenesis 27–36%) |
 | A vs B′ outcomes (12909) | `NOTE_A_VS_BPRIME_2030S.md`: Belle II null (10 ab⁻¹) → A:B′ 1.9; haloscope null to 400 μeV → 0.43; a ~2 TeV top partner ends A, none below 6 TeV ends B′ |
 | FCC-hh systematics (12909) | NLO single-VLQ: scale ~1–5%, PDF ~2–5% but 4FS/5FS central values differ ~25%: 8% (±0.017) realistic, 5% needs the scheme spread resolved |
+| Baryogenesis convention (12910) | charged like dark matter (density of log η at η_obs vs a 10-decade log-flat reference): A ×1.08, B′ ×1.34–1.72 → **A 0.026–0.040, B′ 0.031–0.058, A:B′ 0.67–0.86**; supersedes the success-fraction "B′ 3:1" of 12909 |
+| Belle II reach (12910) | B′ coverage 99% at an inclusive 10⁻⁷, 32–58% at the exclusive 3×10⁻⁶ (50 ab⁻¹): the inclusive search is the B′ test |
+| A's inflation vs 2025 n_s (12910) | plateau low-scale inflation 4.8–7.7σ below Planck+ACT(+SPT)+DESI, 1.8–3.4σ vs SPT+Planck; A's ledger uses the PQ escape, unaffected |
+| Hybrid closed (12910) | evidence 0.002–0.004, every rescue route closed; kept as a reference only |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 

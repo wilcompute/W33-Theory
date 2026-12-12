@@ -47,3 +47,12 @@
 - **Dark matter:** an axion works (gravitino dark matter is closed, Pass 12907).
 - **Final number:** the hybrid (orbifold + axion) has evidence **0.002–0.004** for generic κ, and 0.012 only if κ = 0 exactly (an unexplained small coefficient c ≲ 0.006).
 - **FCC-hh** separates it from B′ at 10:1 only with ≤ 5% single-production systematics. NLO gives about 3–7% theory, with a ~25% 4-flavour/5-flavour scheme spread to resolve (Pass 12909).
+
+## Closure (Pass 12910)
+**The hybrid is closed as a live option.** Its evidence is 0.002–0.004, about 10–20× below A and B′ (0.03–0.06 with baryogenesis charged by density). Every rescue route has failed:
+- κ symmetry;
+- the bulk 54;
+- gravitino dark matter;
+- 4D doublet–triplet splitting.
+
+It remains in the ledger as a reference. FCC-hh's y′(M_VL) slope would matter only if A and B′ were both excluded.
