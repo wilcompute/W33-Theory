@@ -1,0 +1,108 @@
+﻿{
+  "square": {
+    "dimension": 2,
+    "squared_radii": [
+      1,
+      2,
+      4,
+      5,
+      8
+    ],
+    "weights": [
+      960,
+      448,
+      84,
+      32,
+      1
+    ],
+    "neighbor_count": 24,
+    "minimum_max_shell": 5,
+    "rank": 4
+  },
+  "cubic": {
+    "dimension": 3,
+    "squared_radii": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "weights": [
+      448,
+      240,
+      96,
+      50,
+      16,
+      8,
+      1
+    ],
+    "neighbor_count": 92,
+    "minimum_max_shell": 7,
+    "rank": 6
+  },
+  "FCC": {
+    "dimension": 3,
+    "squared_radii": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "weights": [
+      6848,
+      2200,
+      640,
+      160,
+      32,
+      3
+    ],
+    "neighbor_count": 86,
+    "minimum_max_shell": 6,
+    "rank": 5
+  },
+  "BCC": {
+    "dimension": 3,
+    "squared_radii": [
+      3,
+      4,
+      8,
+      11,
+      12,
+      16
+    ],
+    "weights": [
+      464,
+      320,
+      64,
+      16,
+      10,
+      1
+    ],
+    "neighbor_count": 64,
+    "minimum_max_shell": 6,
+    "rank": 5
+  },
+  "D4": {
+    "dimension": 4,
+    "squared_radii": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "weights": [
+      224,
+      48,
+      8,
+      1
+    ],
+    "neighbor_count": 168,
+    "minimum_max_shell": 4,
+    "rank": 3
+  }
+}
