@@ -1,0 +1,152 @@
+{
+  "minimum_integer_U_certified_for_gap20": 99,
+  "rows": [
+    {
+      "U": 12000,
+      "mu": "36083/4",
+      "unperturbed_global_gap_lower": "20",
+      "limiting_occupation": 3,
+      "other_sector_gap_lower": "11981/4",
+      "perturbed_global_gap_lower": "244/25",
+      "Delta_minus": "12013/4",
+      "quartic_coefficient": 3.736124068298463e-16,
+      "residual": 1.695276689251651e-12,
+      "amplification": 1.0
+    },
+    {
+      "U": 1000,
+      "mu": "3083/4",
+      "unperturbed_global_gap_lower": "20",
+      "limiting_occupation": 3,
+      "other_sector_gap_lower": "981/4",
+      "perturbed_global_gap_lower": "244/25",
+      "Delta_minus": "1013/4",
+      "quartic_coefficient": 7.554643231066884e-12,
+      "residual": 1.3320844965045602e-12,
+      "amplification": 20220.536290989614
+    },
+    {
+      "U": 250,
+      "mu": "833/4",
+      "unperturbed_global_gap_lower": "20",
+      "limiting_occupation": 3,
+      "other_sector_gap_lower": "231/4",
+      "perturbed_global_gap_lower": "244/25",
+      "Delta_minus": "263/4",
+      "quartic_coefficient": 1.785370018245415e-09,
+      "residual": 2.0493073486137545e-13,
+      "amplification": 4778668.977817225
+    },
+    {
+      "U": 99,
+      "mu": "95",
+      "unperturbed_global_gap_lower": "20",
+      "limiting_occupation": 3,
+      "other_sector_gap_lower": "20",
+      "perturbed_global_gap_lower": "244/25",
+      "Delta_minus": "28",
+      "quartic_coefficient": 6.236880749477419e-08,
+      "residual": 1.7074175630761909e-12,
+      "amplification": 166934519.18254608
+    }
+  ],
+  "pair_operator_norm_squared_bound": 72,
+  "quartic_hermitian_norm_bound": 1440,
+  "epsilon": "1/200",
+  "improved_perturbed_gap_bound": "28/5",
+  "reduced_U_full_bath": {
+    "symmetry": "Spin10 x spin SU2, full 32 matching bath orbitals; number conserved",
+    "sectors": [
+      {
+        "N": 4,
+        "dimension": 3840,
+        "ham_nnz": 21440,
+        "hopping_nnz": 15360,
+        "coefficients": [
+          -48.0,
+          0.0,
+          -0.1428571428571428,
+          0.0,
+          0.0006042912102973918,
+          0.0,
+          -5.571449679152708e-06
+        ],
+        "solve_residuals": [
+          9.120093172398172e-16,
+          1.1978508149142529e-17,
+          2.5027632102234735e-18,
+          1.2764638941759042e-19,
+          4.754368857101522e-20
+        ]
+      },
+      {
+        "N": 5,
+        "dimension": 16000,
+        "ham_nnz": 96820,
+        "hopping_nnz": 78720,
+        "coefficients": [
+          -48.0,
+          0.0,
+          -0.14285714285714282,
+          0.0,
+          0.00034461026496407127,
+          0.0,
+          -3.1540038200784116e-06
+        ],
+        "solve_residuals": [
+          1.1287023527729028e-11,
+          9.60625508299157e-13,
+          8.150294177205831e-14,
+          4.2213040033367375e-15,
+          1.6304491382730155e-16
+        ]
+      }
+    ],
+    "addition_coefficients": [
+      0.0,
+      0.0,
+      -2.7755575615628914e-17,
+      0.0,
+      -0.0002596809453333205,
+      0.0,
+      2.4174458590742966e-06
+    ],
+    "scan": [
+      {
+        "t": 0.5,
+        "addition_gap": -1.6192416232740925e-05,
+        "fourth": -1.623005908333253e-05,
+        "sixth": -1.6192286491784496e-05,
+        "residue": 0.9999539164283257,
+        "sector_gaps": [
+          19.95641644475754,
+          19.938165740399572
+        ]
+      },
+      {
+        "t": 1.0,
+        "addition_gap": -0.000257296326957146,
+        "fourth": -0.0002596809453333205,
+        "sixth": -0.00025726349947424623,
+        "residue": 0.9998092949729899,
+        "sector_gaps": [
+          19.83198124035789,
+          19.761983912645505
+        ]
+      },
+      {
+        "t": 2.0,
+        "addition_gap": -0.0040082202487568,
+        "fourth": -0.004154895125333128,
+        "sixth": -0.004000178590352373,
+        "residue": 0.9991344607082979,
+        "sector_gaps": [
+          19.40893970101613,
+          19.16515920976624
+        ]
+      }
+    ]
+  },
+  "anomalous_to_signed_addition_coefficient_ratio": 0.00010523930496552088,
+  "scope": "unchanged quartic cluster, exact bound; leading perturbative coefficients numerical; no finite epsilon full bath spectrum"
+}
