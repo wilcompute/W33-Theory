@@ -10,13 +10,13 @@ f25 = J("explore_pass12725_round.json"); ax = J("explore_pass12725_axion_shift.j
 f26 = J("explore_pass12726_round.json"); f27 = J("explore_pass12727_round.json")
 f34 = J("explore_pass12734_round.json"); l01 = J("toe_pass12901_lepto.json"); f37 = J("explore_pass12737_round.json"); f38 = J("explore_pass12738_round.json")
 l02 = J("toe_pass12902_lepto.json"); s02 = J("toe_pass12902_so10.json")
-o06 = J("toe_pass12906_orbifold.json"); k06 = J("toe_pass12906_kappa.json"); h05 = J("toe_pass12905_hybrid.json"); h04 = J("toe_pass12904_hybrid.json"); s03 = J("toe_pass12903_so10.json"); e03 = J("toe_pass12903_evidence.json"); x03 = J("toe_pass12903_e6_3plus2.json")
+d07 = J("toe_pass12907_dm.json"); f07 = J("toe_pass12907_fcc.json"); o06 = J("toe_pass12906_orbifold.json"); k06 = J("toe_pass12906_kappa.json"); h05 = J("toe_pass12905_hybrid.json"); h04 = J("toe_pass12904_hybrid.json"); s03 = J("toe_pass12903_so10.json"); e03 = J("toe_pass12903_evidence.json"); x03 = J("toe_pass12903_e6_3plus2.json")
 ps = [r["P_stable"] for r in misc["stability"]["rows"]]
 good = f25["partial_coupling"]["good"]; best = min(good, key=lambda p: p["chi2"]) if good else None
 b2 = {r["lumi_ab"]: r for r in f23["belle2"]["curve"]}
 mis = next(r for r in f26["misalignment"]["rows"] if abs(r["f_a"] - 2.48e10) < 1e9)
 status = {
-    "updated": datetime.date.today().isoformat(), "through_pass": 12906,
+    "updated": datetime.date.today().isoformat(), "through_pass": 12907,
     "Mt": "172.80 ± 0.26 GeV", "mu0": f"{web['top_mass']['rows'][1]['mu0']:.1e} GeV".replace("e+10", " × 10¹⁰"),
     "P_stable": f"{min(ps):.0e} to {max(ps):.0e}",
     "floor_today": f"{f24['y_floor_mc']['median']:.2f} (95%: {f24['y_floor_mc']['p2_5']:.2f}–{f24['y_floor_mc']['p97_5']:.2f})",
@@ -38,6 +38,8 @@ status = {
     "hybrid_tau_e_min": f"{h04['erratum']['so10_min_unifying']['e+pi0']:.1e} yr",
     "hybrid_pg_ok_pert": "{:.0%}–{:.0%}".format(h04["yukawa_two_loop"]["by_coupling_cut"]["1.0"]["frac_light"], h04["yukawa_two_loop"]["by_coupling_cut"]["1.0"]["frac_heavy"]),
     "evidence_W15": "B′ {:.3f}; A {:.3f}–{:.3f}; hybrid {:.4f}–{:.4f}".format(e03["table"]["15"]["B'"][0], *e03["table"]["15"]["A"], min(o06["scan_kappa0"][k]["evidence"][0] for k in ("10", "12", "14")), max(o06["scan_kappa0"][k]["evidence"][1] for k in ("10", "12", "14"))),
+    "hybrid_evidence_axion": "{:.3f}".format(d07["axion"]["evidence"]["axion, post-inflation"][0]),
+    "fcc_bf_017": "{:.0f}–{:.0f}".format(*sorted(x["BF_hybrid_over_Bprime"] for x in f07["rows"] if x["truth"] == "hybrid" and x["sigma"] == 0.017)),
     "hybrid_k0_orb_ok": "{:.0%}–{:.0%}".format(min(o06["scan_kappa0"][k]["frac"][0] for k in ("10", "14")), max(o06["scan_kappa0"][k]["frac"][0] for k in ("10", "14"))),
     "hybrid_kappa_star": f"{k06['ir_focus']['kappa_star']:.2f}",
     "hybrid_pg_ok_planck": "{:.0%}–{:.0%}".format(min(h05["perturbativity"]["frac_ok_pert"]), max(h05["perturbativity_10"]["frac_ok"])),

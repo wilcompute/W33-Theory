@@ -1,0 +1,64 @@
+{
+ "gravitino": {
+  "rows": [
+   {
+    "m32": 2300000.0,
+    "T_RH": 4046728382.304742,
+    "x": 2.075750879829481,
+    "tail_Omega": 109196.87471682872,
+    "T_below_MSS": true,
+    "tail_subdominant": false
+   },
+   {
+    "m32": 10000000.0,
+    "T_RH": 7597124936.218507,
+    "x": 1.1056814348219903,
+    "tail_Omega": 1252501.2840629118,
+    "T_below_MSS": true,
+    "tail_subdominant": false
+   },
+   {
+    "m32": 100000000.0,
+    "T_RH": 20380775122.608143,
+    "x": 0.41215311731112636,
+    "tail_Omega": 25059574.991348606,
+    "T_below_MSS": false,
+    "tail_subdominant": false
+   },
+   {
+    "m32": 1000000000.0,
+    "T_RH": 54675419725.9625,
+    "x": 0.15363393718971816,
+    "tail_Omega": 324524249.7047762,
+    "T_below_MSS": false,
+    "tail_subdominant": false
+   }
+  ],
+  "n_window": 0,
+  "formula": "Omega h^2 = 0.11 (100 GeV/m32)^3 (T_RH/5.4e7 GeV)^7 (arXiv:1701.06574 eq. 16)"
+ },
+ "axion": {
+  "dm_factor": {
+   "post-inflation": 0.15488392857142838,
+   "pre-inflation": 0.1551589285714284
+  },
+  "PQ_cost": 0.25,
+  "T_RH_bound_prob": 0.5833333333333334,
+  "evidence": {
+   "bino freeze-in": [
+    0.0037887669645205557,
+    0.0038453157251850415
+   ],
+   "axion, post-inflation": [
+    0.011350087890624987,
+    0.011519492187499987
+   ],
+   "axion, pre-inflation": [
+    0.01137024023437499,
+    0.011539945312499989
+   ]
+  },
+  "dm_bino": 0.007539834755264787,
+  "caveats": "the hybrid's axion overlaps completion A's dark matter; isocurvature bounds H_I in the pre-inflation case; thermal leptogenesis needs T_RH >~ 1e9 > M_SS/26, so baryogenesis must be non-thermal (as already for bino freeze-in at x ~ 24)"
+ }
+}

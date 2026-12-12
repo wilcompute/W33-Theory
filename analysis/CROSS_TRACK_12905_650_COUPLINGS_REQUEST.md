@@ -18,3 +18,9 @@
 
 ## Why it matters
 This is the only E₆ vacuum in either track whose thresholds are not trivially SU(5)-symmetric. Its vector and 27 parts alone can produce or cancel the whole unification mismatch. The 650 part decides whether the 3+2 route is predictive.
+
+## Update (Pass 12906–12907): one number is enough
+A minimal-coupling 650 estimate (`analysis/toe_pass12906_e6_650.py`) shows the following:
+- **The 650 barely matters.** Its index checks at 150 per factor, matching your certificate. Over 20,000 coupling choices the threshold δ is driven almost entirely by ρ = |x|²/|A|² (Spearman +0.85). Every other parameter has |ρ_s| < 0.1.
+- **The one number needed** is the canonical kinetic normalisation of the 27 VEVs relative to the 78 VEV in your vacuum, or directly the ratio of the 27-induced to the 78-induced vector masses.
+- **What it decides:** with that ratio, `toe_pass12904_e6_3plus2.py` returns the 3+2 route's unification mismatch (vectors + 27 pairs), with an estimated ±0.3 spread from the 650.

@@ -45,7 +45,10 @@
 | Hybrid preferred form (12906) | κ tr S³ = 0 (technically natural, not symmetry-protected): \|δ\| < 0.5 in 63% (4D), **80–84% with the orbifold DT threshold** (which helps when κ = 0); a generic κ flows to κ* ≈ 0.46 and unifies only 28% (19% with the orbifold); evidence **0.0027–0.0041**; status note `HYBRID_STATUS_12906.md`: downgraded, not retired |
 | DW splitting, general (12906) | Δ(27): no assignment (Σ needs a self-conjugate representation); one copy per field means any group acts through its abelianisation; identity 2q₁₀ ≡ x gives harmful dim ≤ d_μ + 3 ≤ 9; Giudice–Masiero μ also fails; tripling the 10 costs δ +1.2 to +7.3 per extra Higgs pair |
 | "3+2" vacuum, 650 estimate (12906) | minimal 650·650·78 coupling: 650 index 150 checked; δ median +0.40, 26% within 0.5, driven by ρ (Spearman +0.85); equal-mass 78 remnants drop out (Hisano–Murayama–Yanagida check) |
-| Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way |
+| κ = 0 tolerance (12907) | no symmetry can forbid tr S³ (χ_S = 1 forced); unification 62/52/30% at \|κ\| = 0/0.01/0.03 (82/66/42% with orbifold); Planck tr S⁴/M_Pl gives κ_eff ≈ 0.07c, so κ = 0's advantage needs c ≲ 0.15 or a shielded 54 |
+| FCC-hh hybrid vs B′, recomputed (12907) | **corrects the "≈ 45" row:** at M_t = 172.80 and FCC-hh's ±0.017 the Bayes factor is 6–9 (hybrid truth) or 1/6–1/9 (B′ truth); with current priors a true hybrid stays at odds 0.3–0.7 against B′; decisive only at ±0.005 (factor 10⁴–10⁶) |
+| Hybrid dark matter (12907) | gravitino (1701.06574 high-scale SUSY formula) closed: m₃/₂ ≥ 2.3×10⁶ forces T_RH ~ M_SS/2, superpartner tail overproduces 10⁵–10⁸; axion DM with negligible bino: DM factor 21× the bino's, evidence **0.011** (κ ≲ 0.01) or 0.0025 (Planck κ) |
+| Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 
 **Not a theory of everything.** This is a map of three candidate completions of the Standard Model built around the zero of the Higgs quartic coupling near 10¹⁰–10¹¹ GeV, and of the experiments that decide between them. It summarises Passes 12684–12718.
@@ -78,8 +81,8 @@
 ## Which result kills which model
 - **FCC-ee finds the vacuum absolutely stable** (M_t ≤ 170.98 GeV): all three are gone, since the quartic zero they rely on doesn't exist. About 1% likely today.
 - **No vectorlike quark below ~6 TeV at FCC-hh:** B′ and the hybrid lose their TeV partner. A survives.
-- **A vectorlike quark with y′ ≈ 0.49–0.51 and no M_VL dependence:** B′ is favoured, at a Bayes factor of about 45 against the hybrid. Belle II must then see B → ψ + baryon.
-- **A vectorlike quark with y′ falling as 0.47 − 0.015·(M_VL/TeV − 1.74):** the hybrid is favoured (about 45:1).
+- **A vectorlike quark with y′ ≈ 0.49–0.51 and no M_VL dependence:** B′ is favoured, at a Bayes factor of about 45 against the hybrid if y′ is measured to ±0.005, but only 6–9 at FCC-hh's estimated ±0.017 (Pass 12907). Belle II must then see B → ψ + baryon.
+- **A vectorlike quark with y′ falling as 0.47 − 0.015·(M_VL/TeV − 1.74):** the hybrid is favoured (about 45:1 at ±0.005; 6–9 at ±0.017, not enough to overturn the current priors, Pass 12907).
 - **Belle II sees nothing at 10⁻⁸ (inclusive):** B′ is dead.
 - **Hyper-K sees proton decay:** the hybrid (τ ≈ 4×10³⁶ yr) is disfavoured.
 - **A haloscope finds an axion at 40–180 μeV with g ≈ g_KSVZ:** A is strongly favoured.
