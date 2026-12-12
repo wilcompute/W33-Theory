@@ -1,0 +1,73 @@
+{
+ "P1": {
+  "chi2_1_23_only": 1.1559063257994664,
+  "resid_1_23_only": {
+   "mu/mt": 0.0,
+   "mc/mt": -0.0,
+   "md/mb": 0.017,
+   "ms/mb": -0.017,
+   "Vus": 0.402,
+   "Vcb": -0.7,
+   "Vub": 0.7,
+   "tree_bound": 0.118
+  },
+  "chi2_all_start": 64.09669172201536,
+  "chi2_all": 0.26889123294434675,
+  "resid_all": {
+   "mu/mt": 0.011,
+   "mc/mt": 0.031,
+   "md/mb": -0.006,
+   "ms/mb": 0.123,
+   "Vus": -0.241,
+   "Vcb": -0.377,
+   "Vub": 0.228,
+   "tree_bound": 0.0
+  },
+  "eps_all": {
+   "1_23": 0.3,
+   "1_31": 0.159,
+   "1_12": 0.154
+  },
+  "max_coeff_over_eps": {
+   "1_23": 2.995,
+   "1_31": 0.039,
+   "1_12": 0.041
+  }
+ },
+ "P2": {
+  "chi2_1_23_only": 1.1559092812538951,
+  "resid_1_23_only": {
+   "mu/mt": 0.0,
+   "mc/mt": -0.0,
+   "md/mb": 0.017,
+   "ms/mb": -0.017,
+   "Vus": 0.402,
+   "Vcb": -0.7,
+   "Vub": 0.7,
+   "tree_bound": 0.118
+  },
+  "chi2_all_start": 28.581690788076713,
+  "chi2_all": 0.10170700614419007,
+  "resid_all": {
+   "mu/mt": 0.0,
+   "mc/mt": 0.01,
+   "md/mb": 0.042,
+   "ms/mb": 0.062,
+   "Vus": -0.176,
+   "Vcb": -0.228,
+   "Vub": 0.114,
+   "tree_bound": 0.013
+  },
+  "eps_all": {
+   "1_23": 0.3,
+   "1_31": 0.159,
+   "1_12": 0.179
+  },
+  "max_coeff_over_eps": {
+   "1_23": 3.0,
+   "1_31": 2.057,
+   "1_12": 2.614
+  }
+ },
+ "reading": "log residuals (0 = exact); chi2 = sum of squares. Compare the 1_23-only optimum with the warm-started all-channel fit: a large drop means the 1_31/1_12 channels (non-common Higgs labels) supply the missing mixing at U(1)^2 level."
+}

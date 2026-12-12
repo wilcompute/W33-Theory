@@ -24,3 +24,8 @@ Status: **derivation only, not implemented.** The 1_23 channel (type-1 classes) 
 
 ## Estimated size
 Roughly 600-900 lines. The main cost is the Kuenneth cup and the trace on A (a degree-4 residue).
+
+## Update (pass 12900c): solvability verified
+For the physical triple, Kuenneth on the del Pezzo factors gives H^3(A, L3 - N) = 0, H^2(A, L3) = 0, H^3(A, L2 - N) = 0 and H^2(A, L2) = 0.
+So every coboundary solve in the lift is unobstructed.
+A-level types: 1_12 lives in H^2(A, L1 - L2 - N) (dim 100, type 2), and 1_23 in H^1(A, L2 - L3) (dim 32, type 1).

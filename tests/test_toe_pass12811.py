@@ -1384,3 +1384,43 @@ def test_pass12899_majorana_tau_vectorlike():
     c = json.load(open(os.path.join(root, 'data', 'explore_pass12899c_three_family_vectorlike.json')))
     assert c['families_with_27bar_pairs_all'] == {'2': 288}
     assert c['families_with_27bar_pairs_bianchi'] == {'2': 45}
+
+
+def test_pass12900_vectorlike_lifting_and_type2_solvability():
+    import json, os
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    b = json.load(open(os.path.join(root, 'data', 'explore_pass12900b_vectorlike_singlet_lifting.json')))
+    assert b['models'] == 45 and b['majorana_rescue_forced'] == 45
+    assert b['rescue_kernel_dims'] == [0] and b['rescue_invariant_singlet_lower_bounds'] == [18]
+    c = json.load(open(os.path.join(root, 'data', 'explore_pass12900c_type2_lift_solvability.json')))
+    assert all(c['conditions'].values())
+    assert c['L1-L2']['H_A_L_minus_N'][2] == 100 and c['L2-L3']['H_A_L'][1] == 32
+
+
+def test_pass12900_flavour_structure():
+    import json, os
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    ld = lambda n: json.load(open(os.path.join(root, 'data', n)))
+    a = ld('explore_pass12900a_ckm_three_channels.json')
+    assert a['row_col_higgs']['P1:1_23+1_31+1_12']['mixed_entries'] == ['M12', 'M23', 'M31']
+    d = ld('explore_pass12900d_ckm_warmstart.json')
+    for pn in ('P1', 'P2'):
+        assert d[pn]['chi2_all'] < d[pn]['chi2_1_23_only']
+    f = ld('explore_pass12900f_single_channel_factorisation.json')
+    assert f['P1:1_23'] == ['rows (1,2,3)'] and f['P2:1_23'] == ['zero H12']
+    assert f['P1:1_23+1_31+1_12'] == [] and f['P2:1_23+1_31+1_12'] == []
+    g = ld('explore_pass12900g_neutrino_scale_map.json')
+    assert g['perturbative_fraction'] == 1.0
+    h = ld('explore_pass12900h_lepton_down_link.json')
+    for k, v in h.items():
+        if k == 'reading': continue
+        good = k.endswith(',h1')
+        assert (v['chi2_masses'] < 1e-8) == good
+
+
+def test_pass12900e_single_channel_vub_sum_rule():
+    import json, os
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    e = json.load(open(os.path.join(root, 'data', 'explore_pass12900e_vub_sum_rule.json')))
+    for k in ('P1:1_23', 'P2:1_23'):
+        assert 1.05 < e[k]['R_at_best'] < 1.15 and e[k]['best_chi2_without_Vub'] > 0.3

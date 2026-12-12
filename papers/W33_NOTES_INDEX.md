@@ -118,3 +118,13 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 - `analysis/explore_pass12899c_three_family_vectorlike.py`: all 288 (and all 45 Bianchi-viable) vector-like models have 27bar pairs in exactly two families.
 - `analysis/TOE_PASS12899_TYPE2_KOSZUL_LIFT_PLAN.md`: design note for the 1_12/1_31 channels.
 - Core paper: Majorana and tau paragraphs, flavour-status table.
+
+## Pass 12900 — three-channel CKM, single-channel constraints, b-family link, rescue-singlet F-terms, type-2 solvability
+- `analysis/explore_pass12900a_ckm_three_channels.py`: U(1)^2 entries and Higgs labels of the 1_23, 1_31 and 1_12 channels. The 1_31 and 1_12 channels add different-Higgs terms to every zeroth-order entry, which breaks the parallel common-shear obstruction. Fits at selection level.
+- `analysis/explore_pass12900d_ckm_warmstart.py`: warm-started fits. chi2 is 1.16 with 1_23 alone; with all channels it is 0.27 (P1) and 0.10 (P2).
+- `analysis/explore_pass12900e_vub_sum_rule.py`: single-channel fits give |V_ub|/(|V_us||V_cb|) = 1.09-1.12 (data 0.40), so the single-channel texture is excluded.
+- `analysis/explore_pass12900f_single_channel_factorisation.py`: exact (sympy) left-handed constraints of the single-channel texture. P1: H13 H22 = H12 H23. P2: H12 = 0. Both are broken by the other channels.
+- `analysis/explore_pass12900g_neutrino_scale_map.py`: m3 = 0.05 eV needs M_R3 between 2.5e9 and 7e14 GeV and m_D3 between 0.35 and 187 GeV across the scan. Perturbative everywhere; leptogenesis is kinematically open.
+- `analysis/explore_pass12900h_lepton_down_link.py`: the lepton tree matrix is fixed by the down Higgs vector. Exact lepton fits occur only when m_b is carried by h^d_1 (the tau-feeding family), with eps|C|/y between 1.6 and 2.9.
+- `analysis/explore_pass12900b_vectorlike_singlet_lifting.py`: all 45 models have a forced rescue singlet (at least 18 invariant modes, by Lefschetz). Its renormalisable coupling 27_c 27b_x 1_xc gives a square 3x3 F-term map (k_x = 3), so compatibility requires det lambda(s) = 0.
+- `analysis/explore_pass12900c_type2_lift_solvability.py`: H^3(A, L-N) = 0 and H^2(A, L) = 0 for L2 and L3, so the type-2 lift is unobstructed.

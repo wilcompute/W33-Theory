@@ -1,0 +1,4473 @@
+{
+ "models": 45,
+ "rescue_with_cover_kernel": 0,
+ "rescue_invariant_singlet_lower_bounds": [
+  18
+ ],
+ "rescue_invariant_undetermined": 8,
+ "rescue_kernel_dims": [
+  0
+ ],
+ "majorana_rescue_forced": 45,
+ "majorana_rescue_possible": 45,
+ "any_pair_lifting_forced": 45,
+ "rescue_singlet_always_mixes": 45,
+ "rows": [
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     -4,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     -4,
+     1,
+     0,
+     3
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     0,
+     -3
+    ],
+    [
+     1,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     -4,
+     1,
+     2,
+     -1
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     -2,
+     1
+    ],
+    [
+     1,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     -4,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     -2,
+     -2
+    ],
+    [
+     1,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     -4,
+     1,
+     3,
+     0
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     -3,
+     0
+    ],
+    [
+     1,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     4,
+     -2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     1,
+     -1,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     78,
+     81
+    ],
+    "21": [
+     60,
+     60
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     0,
+     0
+    ],
+    "32": [
+     78,
+     78
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": null
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -3,
+     1,
+     1,
+     3,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -3,
+     0
+    ],
+    [
+     1,
+     4,
+     -2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     1,
+     -2
+    ],
+    [
+     1,
+     2,
+     -3,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     78,
+     81
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     78,
+     78
+    ],
+    "31": [
+     60,
+     60
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": null
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     -2,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     -1,
+     -1,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     1,
+     -2,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     -1,
+     -1,
+     0,
+     -3
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     -1
+    ],
+    [
+     1,
+     -2,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     -1,
+     -1,
+     -2,
+     1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     -2,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     -1,
+     -1,
+     -2,
+     -2
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     -2,
+     -2
+    ],
+    [
+     1,
+     2,
+     -3,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     78,
+     81
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     78,
+     78
+    ],
+    "31": [
+     60,
+     60
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": null
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     0,
+     -1,
+     1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     1,
+     -2
+    ],
+    [
+     1,
+     1,
+     -2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     0,
+     -1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     -2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     0,
+     -1,
+     1,
+     0,
+     3
+    ],
+    [
+     1,
+     -3,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     -1,
+     -1,
+     0,
+     -3
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     78,
+     81
+    ],
+    "21": [
+     60,
+     60
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     0,
+     0
+    ],
+    "32": [
+     78,
+     78
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": null
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     0,
+     -1,
+     1,
+     2,
+     -1
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     -2,
+     1
+    ],
+    [
+     1,
+     1,
+     -2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     0,
+     -1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     -3,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     -1,
+     -1,
+     -2,
+     -2
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     78,
+     81
+    ],
+    "21": [
+     60,
+     60
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     0,
+     0
+    ],
+    "32": [
+     78,
+     78
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": null
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     0,
+     -1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     -1,
+     3,
+     -1,
+     -2,
+     -2
+    ],
+    [
+     1,
+     1,
+     -2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    3
+   ],
+   "third": 2,
+   "h1_singlets": {
+    "12": [
+     57,
+     57
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     3,
+     3
+    ],
+    "23": [
+     54,
+     54
+    ],
+    "31": [
+     36,
+     36
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_3 1_31": true,
+    "27_3 27b_1 1_13": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_2 27b_1 1_12": true,
+    "27_2 27b_3 1_32": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     1,
+     -3,
+     1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -2,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -2
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     1,
+     -3,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     -2,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     0,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     1,
+     -3,
+     1,
+     2,
+     -1
+    ],
+    [
+     1,
+     -2,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -2,
+     1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -2,
+     1,
+     -3,
+     1,
+     3,
+     0
+    ],
+    [
+     1,
+     -2,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -3,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "pair_families": [
+    1,
+    2
+   ],
+   "third": 3,
+   "h1_singlets": {
+    "12": [
+     0,
+     0
+    ],
+    "13": [
+     57,
+     57
+    ],
+    "21": [
+     36,
+     36
+    ],
+    "23": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     3
+    ],
+    "32": [
+     54,
+     54
+    ]
+   },
+   "majorana_rescue_forced": [
+    1
+   ],
+   "majorana_rescue_possible": [
+    1
+   ],
+   "pair_lifting_forced": {
+    "27_1 27b_2 1_21": true,
+    "27_2 27b_1 1_12": false
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_3 27b_1 1_13": true,
+    "27_3 27b_2 1_23": false
+   },
+   "rescue_singlet_invariant_modes": {
+    "1": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "1": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -3,
+     0,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     4,
+     -2
+    ],
+    [
+     1,
+     3,
+     0,
+     -2,
+     -3,
+     1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -3,
+     0,
+     1,
+     -1,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     2,
+     -3
+    ],
+    [
+     1,
+     3,
+     0,
+     -2,
+     -1,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     78,
+     78
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     60,
+     60
+    ],
+    "31": [
+     78,
+     81
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": null
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -3,
+     0,
+     1,
+     3,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     1
+    ],
+    [
+     1,
+     3,
+     0,
+     -2,
+     -1,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -2,
+     -2,
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     4
+    ],
+    [
+     1,
+     2,
+     2,
+     -2,
+     1,
+     -3
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -2,
+     -2,
+     1,
+     3,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     4
+    ],
+    [
+     1,
+     2,
+     2,
+     -2,
+     -4,
+     -3
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -2,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     4,
+     -2
+    ],
+    [
+     1,
+     2,
+     -1,
+     -2,
+     -3,
+     1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -2,
+     1,
+     1,
+     -1,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     4,
+     1
+    ],
+    [
+     1,
+     2,
+     -1,
+     -2,
+     -3,
+     -4
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     -2,
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     1
+    ],
+    [
+     1,
+     2,
+     -1,
+     -2,
+     1,
+     -4
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     -3,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     4,
+     -2
+    ],
+    [
+     1,
+     0,
+     3,
+     -2,
+     -3,
+     1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     -3,
+     1,
+     -1,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     4,
+     1
+    ],
+    [
+     1,
+     0,
+     3,
+     -2,
+     -3,
+     -4
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     -3,
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     4
+    ],
+    [
+     1,
+     0,
+     3,
+     -2,
+     1,
+     -3
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     -3,
+     1,
+     3,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     1
+    ],
+    [
+     1,
+     0,
+     3,
+     -2,
+     -1,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     0,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     4,
+     -2
+    ],
+    [
+     1,
+     0,
+     0,
+     -2,
+     -3,
+     1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     0,
+     1,
+     -1,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     -2
+    ],
+    [
+     1,
+     0,
+     0,
+     -2,
+     0,
+     -1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     0,
+     1,
+     -1,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     2,
+     -3
+    ],
+    [
+     1,
+     0,
+     0,
+     -2,
+     -1,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     78,
+     78
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     60,
+     60
+    ],
+    "31": [
+     78,
+     81
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": null
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     0,
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     4
+    ],
+    [
+     1,
+     0,
+     0,
+     -2,
+     1,
+     -3
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     0,
+     1,
+     3,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -3,
+     2
+    ],
+    [
+     1,
+     0,
+     0,
+     -2,
+     0,
+     -1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     9,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     78,
+     78
+    ],
+    "13": [
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     60,
+     60
+    ],
+    "31": [
+     78,
+     81
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": null
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     0,
+     0,
+     1,
+     3,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     -2,
+     -1,
+     0
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     1,
+     -2,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     4,
+     -2
+    ],
+    [
+     1,
+     -1,
+     2,
+     -2,
+     -3,
+     1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     1,
+     -2,
+     1,
+     -1,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     -2
+    ],
+    [
+     1,
+     -1,
+     2,
+     -2,
+     0,
+     -1
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  },
+  {
+   "L": [
+    [
+     -1,
+     1,
+     -2,
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     -2,
+     4
+    ],
+    [
+     1,
+     -1,
+     2,
+     -2,
+     1,
+     -3
+    ]
+   ],
+   "cohom": [
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     6,
+     3,
+     0
+    ]
+   ],
+   "pair_families": [
+    2,
+    3
+   ],
+   "third": 1,
+   "h1_singlets": {
+    "12": [
+     54,
+     54
+    ],
+    "13": [
+     3,
+     3
+    ],
+    "21": [
+     0,
+     0
+    ],
+    "23": [
+     36,
+     36
+    ],
+    "31": [
+     57,
+     57
+    ],
+    "32": [
+     0,
+     0
+    ]
+   },
+   "majorana_rescue_forced": [
+    3
+   ],
+   "majorana_rescue_possible": [
+    3
+   ],
+   "pair_lifting_forced": {
+    "27_2 27b_3 1_32": false,
+    "27_3 27b_2 1_23": true
+   },
+   "rescue_singlet_mixes_27c_with_27b": {
+    "27_1 27b_2 1_21": false,
+    "27_1 27b_3 1_31": true
+   },
+   "rescue_singlet_invariant_modes": {
+    "3": 18
+   },
+   "rescue_kernel_dim_cover": {
+    "3": 0
+   }
+  }
+ ],
+ "reading": "Majorana rescue needs a VEV of 1_xc (x a pair family, c the third family). The same singlet gives the renormalizable coupling 27_c 27b_x <1_xc>, which marries one 27b_x to a combination of the chiral 27_c (+ its 27_x partners): F_{27_c} = <1_xc> <27b_x> != 0 unless <27b_x> lies in the kernel; so the Majorana-rescue singlet and the D-flat 27bar VEV are in F-term tension at renormalizable order (SUSY limit). The F-term F_{27_c} = lambda(<1_xc>) <27b_x> maps k_x 27bar modes to the 3 chiral 27_c modes (cover), so a 27bar VEV compatible with the rescue singlet needs k_x > 3 (cover kernel dim >= k_x - 3); see rescue_kernel_dims. On the quotient the counts are divided by the Z3 action (equivariant count not computed). In all 45 models k_x = 3 exactly: lambda(s) is a square 3x3 matrix linear in the rescue-singlet VEV s, so for generic s <27b_x> = 0 is forced; compatibility requires s on the cubic determinantal hypersurface det lambda(s) = 0 (codimension one in the h^1(L_x - L_c)-dimensional singlet space) with <27b_x> along the kernel. The coupling lambda itself (a 3-point cohomology product) is not computed."
+}

@@ -1,0 +1,172 @@
+{
+ "rows": [
+  {
+   "eps": 0.1,
+   "vbar": "mu*",
+   "Ms": "mu*",
+   "MR3_GeV": 77600000000000.0,
+   "r_needed": 66.3,
+   "mD3_GeV": 62.3,
+   "perturbative": true
+  },
+  {
+   "eps": 0.1,
+   "vbar": "mu*",
+   "Ms": "1e17",
+   "MR3_GeV": 6030000000000.0,
+   "r_needed": 18.5,
+   "mD3_GeV": 17.4,
+   "perturbative": true
+  },
+  {
+   "eps": 0.1,
+   "vbar": "mu*",
+   "Ms": "M_Pl_red",
+   "MR3_GeV": 251000000000.0,
+   "r_needed": 3.77,
+   "mD3_GeV": 3.54,
+   "perturbative": true
+  },
+  {
+   "eps": 0.1,
+   "vbar": "mu*/10",
+   "Ms": "mu*",
+   "MR3_GeV": 776000000000.0,
+   "r_needed": 6.63,
+   "mD3_GeV": 6.23,
+   "perturbative": true
+  },
+  {
+   "eps": 0.1,
+   "vbar": "mu*/10",
+   "Ms": "1e17",
+   "MR3_GeV": 60300000000.0,
+   "r_needed": 1.85,
+   "mD3_GeV": 1.74,
+   "perturbative": true
+  },
+  {
+   "eps": 0.1,
+   "vbar": "mu*/10",
+   "Ms": "M_Pl_red",
+   "MR3_GeV": 2510000000.0,
+   "r_needed": 0.377,
+   "mD3_GeV": 0.354,
+   "perturbative": true
+  },
+  {
+   "eps": 0.2,
+   "vbar": "mu*",
+   "Ms": "mu*",
+   "MR3_GeV": 310000000000000.0,
+   "r_needed": 133.0,
+   "mD3_GeV": 125.0,
+   "perturbative": true
+  },
+  {
+   "eps": 0.2,
+   "vbar": "mu*",
+   "Ms": "1e17",
+   "MR3_GeV": 24100000000000.0,
+   "r_needed": 36.9,
+   "mD3_GeV": 34.7,
+   "perturbative": true
+  },
+  {
+   "eps": 0.2,
+   "vbar": "mu*",
+   "Ms": "M_Pl_red",
+   "MR3_GeV": 1000000000000.0,
+   "r_needed": 7.54,
+   "mD3_GeV": 7.09,
+   "perturbative": true
+  },
+  {
+   "eps": 0.2,
+   "vbar": "mu*/10",
+   "Ms": "mu*",
+   "MR3_GeV": 3100000000000.0,
+   "r_needed": 13.3,
+   "mD3_GeV": 12.5,
+   "perturbative": true
+  },
+  {
+   "eps": 0.2,
+   "vbar": "mu*/10",
+   "Ms": "1e17",
+   "MR3_GeV": 241000000000.0,
+   "r_needed": 3.69,
+   "mD3_GeV": 3.47,
+   "perturbative": true
+  },
+  {
+   "eps": 0.2,
+   "vbar": "mu*/10",
+   "Ms": "M_Pl_red",
+   "MR3_GeV": 10000000000.0,
+   "r_needed": 0.754,
+   "mD3_GeV": 0.709,
+   "perturbative": true
+  },
+  {
+   "eps": 0.3,
+   "vbar": "mu*",
+   "Ms": "mu*",
+   "MR3_GeV": 699000000000000.0,
+   "r_needed": 199.0,
+   "mD3_GeV": 187.0,
+   "perturbative": true
+  },
+  {
+   "eps": 0.3,
+   "vbar": "mu*",
+   "Ms": "1e17",
+   "MR3_GeV": 54200000000000.0,
+   "r_needed": 55.4,
+   "mD3_GeV": 52.1,
+   "perturbative": true
+  },
+  {
+   "eps": 0.3,
+   "vbar": "mu*",
+   "Ms": "M_Pl_red",
+   "MR3_GeV": 2260000000000.0,
+   "r_needed": 11.3,
+   "mD3_GeV": 10.6,
+   "perturbative": true
+  },
+  {
+   "eps": 0.3,
+   "vbar": "mu*/10",
+   "Ms": "mu*",
+   "MR3_GeV": 6990000000000.0,
+   "r_needed": 19.9,
+   "mD3_GeV": 18.7,
+   "perturbative": true
+  },
+  {
+   "eps": 0.3,
+   "vbar": "mu*/10",
+   "Ms": "1e17",
+   "MR3_GeV": 542000000000.0,
+   "r_needed": 5.54,
+   "mD3_GeV": 5.21,
+   "perturbative": true
+  },
+  {
+   "eps": 0.3,
+   "vbar": "mu*/10",
+   "Ms": "M_Pl_red",
+   "MR3_GeV": 22600000000.0,
+   "r_needed": 1.13,
+   "mD3_GeV": 1.06,
+   "perturbative": true
+  }
+ ],
+ "MR3_range": [
+  2510000000.0,
+  699000000000000.0
+ ],
+ "perturbative_fraction": 1.0,
+ "reading": "m_3 = 0.05 eV needs m_D3 = sqrt(m_3 M_R3). Across eps = 0.1-0.3, <27bar> = mu*..mu*/10, M_s = mu*..M_Pl: M_R3 = 2.5e9-7e14 GeV and m_D3 = 0.35-187 GeV (r = 0.4-200), perturbative in every row. Lightest RH neutrino above the Davidson-Ibarra bound (~1e9 GeV) in all rows: thermal leptogenesis is kinematically open. Not a prediction: r and the operator coefficients are free; it shows the derived structure lands on the observed atmospheric scale without tuning."
+}

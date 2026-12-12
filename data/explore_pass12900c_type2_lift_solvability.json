@@ -1,0 +1,105 @@
+{
+ "L1": {
+  "H_A_L": [
+   0,
+   0,
+   9,
+   0,
+   0
+  ],
+  "H_A_L_minus_N": [
+   0,
+   0,
+   12,
+   0,
+   0
+  ]
+ },
+ "L2": {
+  "H_A_L": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "H_A_L_minus_N": [
+   0,
+   0,
+   3,
+   0,
+   0
+  ]
+ },
+ "L3": {
+  "H_A_L": [
+   0,
+   3,
+   0,
+   0,
+   0
+  ],
+  "H_A_L_minus_N": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "L3-L1": {
+  "H_A_L": [
+   0,
+   0,
+   4,
+   0,
+   0
+  ],
+  "H_A_L_minus_N": [
+   0,
+   0,
+   10,
+   0,
+   0
+  ]
+ },
+ "L1-L2": {
+  "H_A_L": [
+   0,
+   0,
+   76,
+   0,
+   0
+  ],
+  "H_A_L_minus_N": [
+   0,
+   0,
+   100,
+   0,
+   0
+  ]
+ },
+ "L2-L3": {
+  "H_A_L": [
+   0,
+   32,
+   0,
+   0,
+   0
+  ],
+  "H_A_L_minus_N": [
+   0,
+   8,
+   0,
+   0,
+   0
+  ]
+ },
+ "conditions": {
+  "H3_A_L3_minus_N_zero": true,
+  "H2_A_L3_zero": true,
+  "H3_A_L2_minus_N_zero": true,
+  "H2_A_L2_zero": true
+ },
+ "reading": "Kuenneth bounds of A-level cohomology (entries are lower bounds when the del Pezzo cohomology is not forced; see surf_h); the type-2 lift steps are unobstructed iff the listed groups vanish"
+}
