@@ -96,3 +96,6 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | threshold solution reproduced (1-loop): M_V ~ 0.83 mu_*, M_H ~ mu_*/70-620 (content-dependent); couplings matched, not predicted | analysis/explore_pass12893b_threshold_audit.py |
 | p -> e+ pi0: tau ~ 1.2e35 yr (5e34-5e35), above Super-K, at Hyper-K reach | analysis/explore_pass12893c_proton_lifetime.py |
 | 27bar source: 288 forced vector-like balanced triples at |c1|<=4, all slope-zero, 45 pass Bianchi bound, all 45 effective with hidden L' | analysis/explore_pass12893d_vectorlike_box4.py |
+| D-flat + cubic F-flat SM vacuum with 27bar in two families: L_a = n E33, L_b = s E32 + conjugates; unbroken su(2)+u(1) | analysis/explore_pass12894b_dflat_sm_vacuum.py |
+| two-loop threshold audit reproduces archive exactly with fermionic doublets (10^15.887, 0.877 mu_*, mu_*/86); M_H content-dependent 1e12-4e14 | analysis/explore_pass12894c_two_loop_thresholds.py |
+| negative (bounded): none of the 45 vector-like models has a hidden L' (60 tried each) jointly slope-zero | analysis/explore_pass12894a_vectorlike_hidden_slope.py |

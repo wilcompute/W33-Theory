@@ -1319,3 +1319,13 @@ def test_pass12893_audit_thresholds_proton_vectorlike():
     d = load("explore_pass12893d_vectorlike_box4.json")
     assert d["forced_balanced_triples_with_27bar"] == 288 and d["slope_zero_vectorlike_bianchi_ok"] == 45
     assert d["bianchi_integer_effective"] == 0 and d["hidden_rescue"]["hidden_rescued"] == 45
+
+
+def test_pass12894_vacuum_thresholds_hidden():
+    b = load("explore_pass12894b_dflat_sm_vacuum.json")
+    assert b["max_D_SU3L"] == 0 and b["max_D_SU3R"] == 0 and b["unbroken_dim"] == 4 and b["su2L_unbroken"] and b["max_mixed_det_F"] == 0
+    c = load("explore_pass12894c_two_loop_thresholds.json")
+    a = c["fermion_pairs (archive content)"]
+    assert a["converged"] and abs(a["log10_mu"] - 15.89) < 0.01 and abs(a["MV_over_mu"] - 0.88) < 0.01 and 80 < a["mu_over_MH"] < 95
+    h = load("explore_pass12894a_vectorlike_hidden_slope.json")
+    assert h["candidates"] == 45 and h["complete_models"] == 0

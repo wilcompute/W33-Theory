@@ -1,0 +1,45 @@
+{
+ "fermion_pairs (archive content)": {
+  "converged": true,
+  "log10_mu": 15.887,
+  "MV_over_mu": 0.877,
+  "mu_over_MH": 85.7,
+  "MV_GeV": 6760000000000000.0,
+  "MH_GeV": 89800000000000.0,
+  "archive": {
+   "log10_mu": 15.89,
+   "MV_over_mu": 0.88,
+   "mu_over_MH": 88
+  },
+  "residual": 6.276685198258747e-07
+ },
+ "fermion+scalar pairs": {
+  "converged": true,
+  "log10_mu": 15.887,
+  "MV_over_mu": 0.877,
+  "mu_over_MH": 19.4,
+  "MV_GeV": 6760000000000000.0,
+  "MH_GeV": 396000000000000.0,
+  "archive": {
+   "log10_mu": 15.89,
+   "MV_over_mu": 0.88,
+   "mu_over_MH": 88
+  },
+  "residual": 4.069413321872162e-07
+ },
+ "scalar pairs": {
+  "converged": true,
+  "log10_mu": 15.887,
+  "MV_over_mu": 0.877,
+  "mu_over_MH": 7350.8,
+  "MV_GeV": 6760000000000000.0,
+  "MH_GeV": 1050000000000.0,
+  "archive": {
+   "log10_mu": 15.89,
+   "MV_over_mu": 0.88,
+   "mu_over_MH": 88
+  },
+  "residual": 4.071243608905206e-07
+ },
+ "reading": "two-loop + fermionic doublets reproduces the archive (10^15.89, 0.88 mu_*, mu_*/88); M_H is content-dependent (1e12-4e14 GeV)"
+}
