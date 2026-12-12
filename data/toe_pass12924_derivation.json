@@ -1,0 +1,57 @@
+{
+ "one_loop": {
+  "I Dirac fermion": "M**4*xi/(8*pi**2*Mbar**2)",
+  "I real scalar": "-M**4*xi/(32*pi**2*Mbar**2)",
+  "II Dirac fermion": "0",
+  "II real scalar": "0"
+ },
+ "supertrace_form": "prescription I: delta m^2 = - xi STr M^4/(32 pi^2 Mbar^2); prescription II: 0",
+ "pq_unification": {
+  "15 Dirac quarks, radial PQ scalar decoupled": {
+   "M_Q_GeV": 34806197424.52273,
+   "Mt_0p1180": 172.69646440717958,
+   "Mt_0p1183": 172.80415148717924,
+   "y_Q_for_m_a_25_60_ueV": [
+    0.2162715134112282,
+    0.5190516321869477
+   ]
+  },
+  "15 Dirac quarks, radial scalar at M_Q": {
+   "M_Q_GeV": 34952753075.73894,
+   "Mt_0p1180": 172.69521716466286,
+   "Mt_0p1183": 172.802909918437,
+   "y_Q_for_m_a_25_60_ueV": [
+    0.2171821504481016,
+    0.5212371610754438
+   ]
+  }
+ },
+ "gauge_two_loop": {
+  "delta_m2_GeV2": 4.600006303535295e+16,
+  "ratio_to_mh2": 2934605783165.654
+ },
+ "pidm": [
+  {
+   "fermion_dof": 4,
+   "M_GeV": 68498237027.486145,
+   "T_rh_needed_GeV": 68498237027.486145,
+   "Mt_0p1180": 172.50539414186693,
+   "Mt_0p1183": 172.6136513444634
+  },
+  {
+   "fermion_dof": 8,
+   "M_GeV": 57599921967.61236,
+   "T_rh_needed_GeV": 57599921967.61236,
+   "Mt_0p1180": 172.55251095146818,
+   "Mt_0p1183": 172.66062704184367
+  },
+  {
+   "fermion_dof": 16,
+   "M_GeV": 48435567901.458916,
+   "T_rh_needed_GeV": 48435567901.458916,
+   "Mt_0p1180": 172.6008370546115,
+   "Mt_0p1183": 172.7088282978818
+  }
+ ],
+ "verdict": "Derivation: the gravitational shift is a supertrace, -xi STr M^4/(32 pi^2 Mbar^2), in prescription I and vanishes in prescription II, so C is a statement about how gravity regularises the SM as much as about a heavy sector. Carrier: the axion's KSVZ/PQ-unification quarks would give M_t 172.70-172.81 but shift m_h^2 ~1e12 times too much through gauge loops, so they cannot carry C; a gravity-only, fermion-heavy dark sector at 5-7e10 GeV can (PIDM relic needs T_rh ~ M ~ mu0). In that reading C is decoupled from the axion and predicts no m_a. lambda(M) = 0 still imposed."
+}
