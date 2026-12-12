@@ -1,0 +1,127 @@
+{
+  "chirality_projectors": [
+    -1.0,
+    1.0
+  ],
+  "rows": [
+    {
+      "layers": 2,
+      "bulk_dimer_modes": 64,
+      "boundary_modes_each": 32,
+      "ground_degeneracy": "4294967296",
+      "quartic_gap_lower": "50245378073943125/173639395354255294464",
+      "bare_bath_gap_lower": "264165846342595444733/10598107626602496000000000000000000",
+      "wilson_mass_sufficient_band_separation_strict": "50245378073943125/44451685210689355382784"
+    },
+    {
+      "layers": 4,
+      "bulk_dimer_modes": 192,
+      "boundary_modes_each": 32,
+      "ground_degeneracy": "4294967296",
+      "quartic_gap_lower": "50245378073943125/173639395354255294464",
+      "bare_bath_gap_lower": "264165846342595444733/10598107626602496000000000000000000",
+      "wilson_mass_sufficient_band_separation_strict": "50245378073943125/88903370421378710765568"
+    },
+    {
+      "layers": 8,
+      "bulk_dimer_modes": 448,
+      "boundary_modes_each": 32,
+      "ground_degeneracy": "4294967296",
+      "quartic_gap_lower": "50245378073943125/173639395354255294464",
+      "bare_bath_gap_lower": "264165846342595444733/10598107626602496000000000000000000",
+      "wilson_mass_sufficient_band_separation_strict": "50245378073943125/177806740842757421531136"
+    },
+    {
+      "layers": 16,
+      "bulk_dimer_modes": 960,
+      "boundary_modes_each": 32,
+      "ground_degeneracy": "4294967296",
+      "quartic_gap_lower": "50245378073943125/173639395354255294464",
+      "bare_bath_gap_lower": "264165846342595444733/10598107626602496000000000000000000",
+      "wilson_mass_sufficient_band_separation_strict": "50245378073943125/355613481685514843062272"
+    }
+  ],
+  "TRIM": [
+    {
+      "k_over_pi": [
+        0,
+        0,
+        0
+      ],
+      "mu": 0,
+      "naive_chirality_sign": 1,
+      "localized_with_wilson": true
+    },
+    {
+      "k_over_pi": [
+        0,
+        0,
+        1
+      ],
+      "mu": 2,
+      "naive_chirality_sign": -1,
+      "localized_with_wilson": false
+    },
+    {
+      "k_over_pi": [
+        0,
+        1,
+        0
+      ],
+      "mu": 2,
+      "naive_chirality_sign": -1,
+      "localized_with_wilson": false
+    },
+    {
+      "k_over_pi": [
+        0,
+        1,
+        1
+      ],
+      "mu": 4,
+      "naive_chirality_sign": 1,
+      "localized_with_wilson": false
+    },
+    {
+      "k_over_pi": [
+        1,
+        0,
+        0
+      ],
+      "mu": 2,
+      "naive_chirality_sign": -1,
+      "localized_with_wilson": false
+    },
+    {
+      "k_over_pi": [
+        1,
+        0,
+        1
+      ],
+      "mu": 4,
+      "naive_chirality_sign": 1,
+      "localized_with_wilson": false
+    },
+    {
+      "k_over_pi": [
+        1,
+        1,
+        0
+      ],
+      "mu": 4,
+      "naive_chirality_sign": 1,
+      "localized_with_wilson": false
+    },
+    {
+      "k_over_pi": [
+        1,
+        1,
+        1
+      ],
+      "mu": 6,
+      "naive_chirality_sign": -1,
+      "localized_with_wilson": false
+    }
+  ],
+  "scope": "actual full quartic on terminal 32 modes in factorized transverse one-cell Wilson chain; no interacting transverse hopping, no Weyl-continuum proof; adding Wilson transverse term spoils factorization"
+}

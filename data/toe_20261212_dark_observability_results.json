@@ -1,0 +1,266 @@
+{
+  "rows": [
+    {
+      "graph": "path",
+      "ports": [
+        0
+      ],
+      "n": 7,
+      "observable_rank": 7,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "path",
+      "ports": [
+        3
+      ],
+      "n": 7,
+      "observable_rank": 4,
+      "dark_dim": 3,
+      "zero_dark_dim": 1,
+      "dark_fermionic_modes_32": 96,
+      "zero_dark_fermionic_modes_32": 32
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0
+      ],
+      "n": 7,
+      "observable_rank": 4,
+      "dark_dim": 3,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 96,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0,
+        1
+      ],
+      "n": 7,
+      "observable_rank": 7,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "path",
+      "ports": [
+        0
+      ],
+      "n": 8,
+      "observable_rank": 8,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "path",
+      "ports": [
+        4
+      ],
+      "n": 8,
+      "observable_rank": 8,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0
+      ],
+      "n": 8,
+      "observable_rank": 5,
+      "dark_dim": 3,
+      "zero_dark_dim": 1,
+      "dark_fermionic_modes_32": 96,
+      "zero_dark_fermionic_modes_32": 32
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0,
+        1
+      ],
+      "n": 8,
+      "observable_rank": 8,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "path",
+      "ports": [
+        0
+      ],
+      "n": 9,
+      "observable_rank": 9,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "path",
+      "ports": [
+        4
+      ],
+      "n": 9,
+      "observable_rank": 5,
+      "dark_dim": 4,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 128,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0
+      ],
+      "n": 9,
+      "observable_rank": 5,
+      "dark_dim": 4,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 128,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0,
+        1
+      ],
+      "n": 9,
+      "observable_rank": 9,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "path",
+      "ports": [
+        0
+      ],
+      "n": 12,
+      "observable_rank": 12,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "path",
+      "ports": [
+        6
+      ],
+      "n": 12,
+      "observable_rank": 12,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0
+      ],
+      "n": 12,
+      "observable_rank": 7,
+      "dark_dim": 5,
+      "zero_dark_dim": 1,
+      "dark_fermionic_modes_32": 160,
+      "zero_dark_fermionic_modes_32": 32
+    },
+    {
+      "graph": "cycle",
+      "ports": [
+        0,
+        1
+      ],
+      "n": 12,
+      "observable_rank": 12,
+      "dark_dim": 0,
+      "zero_dark_dim": 0,
+      "dark_fermionic_modes_32": 0,
+      "zero_dark_fermionic_modes_32": 0
+    }
+  ],
+  "torus": {
+    "spectrum": [
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "minimum_ports": 6,
+    "witness_coordinates": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "ports": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "n": 16,
+    "observable_rank": 16,
+    "dark_dim": 0,
+    "zero_dark_dim": 0,
+    "dark_fermionic_modes_32": 0,
+    "zero_dark_fermionic_modes_32": 0
+  },
+  "scope": "for arbitrary interacting bath, free one-body F, coupling matrix B, dark subspace intersection ker(B F^k) is invariant and exactly factors; absence of dark modes not sufficient for interaction-induced gap"
+}

@@ -1,0 +1,40 @@
+{
+  "symbolic": {
+    "exact_flat_pairs": 9,
+    "nonzero_matter_bracket_example": "-p1*q0 + p1*q1 + q0**2*t0 - q0*q1**3*t1 - 2*q0*q1*t0 - q0*q1*t1 + q0*q2*t1 + q1**4*t1 + q1**2*t0 + q1**2*t1 - q1*q2*t1",
+    "relational_invariant_checks": 18
+  },
+  "lattice": [
+    {
+      "N": 2,
+      "sites": 8,
+      "canonical_field_pairs": 56,
+      "flat_constraint_residual": 2.6645352591003757e-15,
+      "naive_constraint_defect": 4.689761368019587,
+      "time_derivative_error": 2.665636600340804e-10,
+      "gauge_double_curl_residual": 3.552713678800501e-15,
+      "Hessian_symmetry_residual": 1.1102230246251565e-16
+    },
+    {
+      "N": 3,
+      "sites": 27,
+      "canonical_field_pairs": 189,
+      "flat_constraint_residual": 2.220446049250313e-15,
+      "naive_constraint_defect": 5.128441067988589,
+      "time_derivative_error": 4.017572940995251e-10,
+      "gauge_double_curl_residual": 1.0658141036401503e-14,
+      "Hessian_symmetry_residual": 2.220446049250313e-16
+    },
+    {
+      "N": 4,
+      "sites": 64,
+      "canonical_field_pairs": 448,
+      "flat_constraint_residual": 5.329070518200751e-15,
+      "naive_constraint_defect": 5.766516021820524,
+      "time_derivative_error": 7.230127607726899e-10,
+      "gauge_double_curl_residual": 8.701454736308044e-15,
+      "Hessian_symmetry_residual": 2.220446049250313e-16
+    }
+  ],
+  "scope": "local flat canonical connection, arbitrary supplied split kinetic and curvature potential; pullback of physical constraints possible, not derivation of nonlinear Einstein dynamics or universal coupling"
+}
