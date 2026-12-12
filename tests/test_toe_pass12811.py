@@ -1279,3 +1279,14 @@ def test_pass12889_exact_factorisation_second_order_rules():
     b = load("explore_pass12889b_second_order_rules_triple5_singlets.json")
     assert b["every_diagonal_reachable_by_order_le_2"]
     assert b["singlets"]["triple5"]["guaranteed_cyclic_D_flat_triples"] == [["12", "23", "31"]]
+
+
+def test_pass12890_triple5_equivariant_and_no_enhancement():
+    for p in (10009, 10039):
+        a = load(f"explore_pass12890a_triple5_equivariant_p{p}.json")
+        assert a["invariant_up_to_scalar"] and a["actions_proportional_to_common_matrix"] == [True, True]
+        assert a["common_matrix_monomial"] and a["levi_civita_class"]
+        assert a["eigen_support"] == [[0, 1, 1], [0, 2, 0], [1, 0, 1], [1, 2, 2], [2, 0, 0], [2, 1, 2]]
+    b = load("explore_pass12890b_gauge_family_symmetry.json")
+    assert (b["sym_mm333"], b["sym_eps"], b["sym_product"], b["enhancement"]) == (26, 10, 34, 0)
+    assert (b["sym_detQ"], b["sym_detQ_times_eps"]) == (18, 26)

@@ -88,3 +88,5 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | conifold no-go at Fermat point proved in characteristic 0 (exact minors over Q(w)) | analysis/explore_pass12889a_exact_minor_factorisation.py |
 | correction: FS-proxy character 'degeneracy' (12886e) is basis-dependent, not physical | papers/couplings_from_geometry (pass 12889) |
 | second-order U(1)^2 rules: every diagonal mass entry reachable at order <= 2 on the D-flat ray; triple 5 singlet sector mirrors triple 0 | analysis/explore_pass12889b_second_order_rules_triple5_singlets.py |
+| triple 5 equivariant: actions = common shift in eps-frame, identical character support (2 primes) -> both classes same textures/r=-1 | analysis/explore_pass12890a_triple5_equivariant.py |
+| gauge x family: tr(QLR)(x)eps sym dim 34 = 26+10-2, (eps(x)eps)(x)eps 26 = 18+10-2: no enhancement | analysis/explore_pass12890b_gauge_family_symmetry.py |
