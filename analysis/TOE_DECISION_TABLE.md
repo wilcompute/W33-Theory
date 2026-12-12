@@ -48,6 +48,11 @@
 | κ = 0 tolerance (12907) | no symmetry can forbid tr S³ (χ_S = 1 forced); unification 62/52/30% at \|κ\| = 0/0.01/0.03 (82/66/42% with orbifold); Planck tr S⁴/M_Pl gives κ_eff ≈ 0.07c, so κ = 0's advantage needs c ≲ 0.15 or a shielded 54 |
 | FCC-hh hybrid vs B′, recomputed (12907) | **corrects the "≈ 45" row:** at M_t = 172.80 and FCC-hh's ±0.017 the Bayes factor is 6–9 (hybrid truth) or 1/6–1/9 (B′ truth); with current priors a true hybrid stays at odds 0.3–0.7 against B′; decisive only at ±0.005 (factor 10⁴–10⁶) |
 | Hybrid dark matter (12907) | gravitino (1701.06574 high-scale SUSY formula) closed: m₃/₂ ≥ 2.3×10⁶ forces T_RH ~ M_SS/2, superpartner tail overproduces 10⁵–10⁸; axion DM with negligible bino: DM factor 21× the bino's, evidence **0.011** (κ ≲ 0.01) or 0.0025 (Planck κ) |
+| B′ ledger audit (12908) | Belle 2026's minimal-mesogenesis exclusion (m_ψ > 2.5 GeV, 2.15–2.3 GeV) leaves 41–60% of the m_ψ prior; with \|dy′/dM_t\| = 0.0442 at 172.80, **B′ = 0.023–0.034**, level with A (0.025–0.039) |
+| FCC-hh target (12908) | Bayes factor hybrid/B′ vs single-production systematics: 3% → 10³–10⁴, 5% → 33–91, 8% → 5–8; 10:1 posterior needs ≤ 5% (true hybrid) or ≤ 8% (true B′) |
+| κ from a bulk 54 (12908) | 5D N = 1 forbids a bulk cubic; brane term volume-suppressed: κ_eff = (πΛR)^{−3/2}c = 0.003–0.006c; predicts λ ≈ 0.15–0.18, where κ = 0 vacua unify best (84% with orbifold); a brane 54 would give κ ≈ 1.6c |
+| A vs hybrid + axion (12908) | axion masses overlap (A 230 μeV; hybrid post-inflation 18 or 40–180 μeV); the TeV vectorlike quark decides (A has none) |
+| DW no-go, more groups (12908) | Z₂² × Z_N (N ≤ 12), Z₂⁴, Z₃³, Z₂² × Z₃²: none passes (control 8,960 at dim 12 without X); review request sent to the other track |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 

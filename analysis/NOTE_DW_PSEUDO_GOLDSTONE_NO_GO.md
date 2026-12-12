@@ -34,7 +34,15 @@ With one copy of each field in the DW chain (10, Σ, 10′, the field giving 10�
 | Δ(27), the identity, matter-free and Giudice–Masiero checks, extra-Higgs cost | `analysis/toe_pass12906_d27.py`, `data/toe_pass12906_d27.json` |
 
 **Not covered:**
-- abelianisations outside the searched range, for example Z₂³ or orders above 40;
+- abelianisations outside the searched range (orders above 40, or other multi-factor groups; Z₂³ and the groups in the addendum are now covered);
 - non-minimal field content beyond one tripled field.
 
 The identity in step 4 does not depend on the group, so it should extend to any abelian group with the same charge relations. That is argued, not proved here.
+
+## Addendum (Pass 12908): three and four cyclic factors
+`analysis/toe_pass12908_zk.py` (`data/toe_pass12908_zk.json`) checked nine further groups: Z₂ × Z₂ × Z_N for N = 2, 4, 6, 8, 10, 12 (N = 2 being Z₂³), Z₂⁴, Z₃³ and Z₂ × Z₂ × Z₃ × Z₃. **None passes.**
+- **Structural exclusions:**
+  - In Z₂^k every element has order 2, so 2q₁₀ ≡ 0 always: the Pass 12719 theorem then gives a GUT-scale μ.
+  - Odd-order groups cannot give Σ a charge, since χ_Σ² = 1 forces χ_Σ = 1.
+- **Quality exclusions (Z₂² × Z₆, Z₂² × Z₁₀, Z₂² × Z₁₂, Z₂² × Z₃²):** the X insertions cap the harmful dimension at 6–10.
+- **Control:** Z₂² × Z₁₀ has 8,960 assignments reaching dimension 12 without them.
