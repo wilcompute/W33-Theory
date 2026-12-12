@@ -1,0 +1,119 @@
+{
+  "rows": [
+    {
+      "seed": 410,
+      "full_cubic": 2.42861286636753e-16,
+      "projected_cubic": 2.0816681711721685e-17,
+      "full_quartic": 3.885780586188048e-16,
+      "projected_quartic": 0.10044982529661686,
+      "discarded_transform_norm": 100.1330947354718
+    },
+    {
+      "seed": 411,
+      "full_cubic": 2.220446049250313e-16,
+      "projected_cubic": 1.1102230246251565e-16,
+      "full_quartic": 6.38378239159465e-16,
+      "projected_quartic": 0.1425227567512625,
+      "discarded_transform_norm": 127.99225284896916
+    },
+    {
+      "seed": 412,
+      "full_cubic": 5.551115123125783e-17,
+      "projected_cubic": 2.7755575615628914e-17,
+      "full_quartic": 2.0383000842727483e-16,
+      "projected_quartic": 0.05130555306893279,
+      "discarded_transform_norm": 92.8567299328806
+    },
+    {
+      "seed": 413,
+      "full_cubic": 4.163336342344337e-17,
+      "projected_cubic": 4.163336342344337e-17,
+      "full_quartic": 2.7755575615628914e-17,
+      "projected_quartic": 0.014132752808209775,
+      "discarded_transform_norm": 100.57680686930664
+    },
+    {
+      "seed": 414,
+      "full_cubic": 2.220446049250313e-16,
+      "projected_cubic": 0.0,
+      "full_quartic": 1.6653345369377348e-16,
+      "projected_quartic": 0.040959929452679456,
+      "discarded_transform_norm": 117.69358267351222
+    },
+    {
+      "seed": 415,
+      "full_cubic": 3.469446951953614e-17,
+      "projected_cubic": 2.220446049250313e-16,
+      "full_quartic": 5.551115123125783e-17,
+      "projected_quartic": 0.033751517031601244,
+      "discarded_transform_norm": 136.23865683395604
+    }
+  ],
+  "projected_Witt_counterexamples": [
+    {
+      "K": 2,
+      "triple": [
+        -2,
+        -1,
+        1
+      ],
+      "jacobi_coefficient": 4,
+      "total_frequency": -2
+    },
+    {
+      "K": 3,
+      "triple": [
+        -3,
+        -2,
+        2
+      ],
+      "jacobi_coefficient": 7,
+      "total_frequency": -3
+    },
+    {
+      "K": 4,
+      "triple": [
+        -4,
+        -3,
+        3
+      ],
+      "jacobi_coefficient": 10,
+      "total_frequency": -4
+    },
+    {
+      "K": 5,
+      "triple": [
+        -5,
+        -4,
+        4
+      ],
+      "jacobi_coefficient": 13,
+      "total_frequency": -5
+    }
+  ],
+  "sine_algebra": {
+    "N": 7,
+    "prime": 1009,
+    "root": 105,
+    "exact_Jacobi_checks": 117649,
+    "convergence": [
+      {
+        "N": 17,
+        "max_error": 1.3059077252308446
+      },
+      {
+        "N": 33,
+        "max_error": 0.3756269685555518
+      },
+      {
+        "N": 65,
+        "max_error": 0.09892697550512519
+      },
+      {
+        "N": 129,
+        "max_error": 0.025257174266473115
+      }
+    ]
+  },
+  "scope": "dealiased finite Fourier projection preserves cubic integrated Ward identity but not quartic or Jacobi; sine algebra is area-preserving 2D comparator only, not full 3D gravity"
+}
