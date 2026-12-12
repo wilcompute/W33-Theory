@@ -73,6 +73,9 @@
 | Gap haloscope (12914) | 200–330 μeV needs ×2.2–2.5 in β·B·√A over CADEx (×5–6 post-inflation) across 26 tuning steps: a V-band stack with ~15 T and ×1.5 boost, or single-photon readout |
 | B′ range prior (12914) | literature λ ∈ [10⁻⁴, 10⁻¹] (MVV extended): factor 0.45 (was 0.34) → **A:B′ 1.10**, sweep median 2.2 (68% 0.95–5.4), A ahead in 83% |
 | M_t choice (12914) | direct 172.56 puts A's axion at 90 μeV (22–360), toponium 172.80 at 205 (63–658); planned searches cover ~2/3 either way |
+| Ledger change policy (12915) | factors change only for new data/limits, an outside objection, or a demonstrated cross-model inconsistency; A:B′ stays 1.10 (sweep 2.2) |
+| B′ radion (12915) | a gravitational-strength radion needs m_r ≥ 5–7 meV (fifth force), i.e. a stabiliser ≥ 3.5–4 TeV; a Casimir-scale one gives m_r ~ 10⁻²⁷ eV (excluded); B′ keeps its evidence but loses its explanation of Λ (needs 10⁻⁴⁵–10⁻⁵¹ cancellation) |
+| Tools (12915) | `scripts/watch_mu0_inputs.py` (arXiv watch + μ₀/axion-band recompute); `NOTE_HALOSCOPE_200_330_UEV.md`; no cross-track reply yet to 12902/12905/12908/12914 requests |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 

@@ -2,6 +2,8 @@
 
 Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a multiplicative factor with its source.
 
+**Change policy (Pass 12915):** a factor changes only for a new measurement or limit, an outside objection, or a demonstrated inconsistency between models, stated in the pass that makes the change. No further prior re-tuning without one of these.
+
 ## A: **0.026–0.041**
 
 | factor | value | source |
