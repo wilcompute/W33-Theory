@@ -18,13 +18,14 @@ def test_ledger_reproduces_and_ties():
     a = L["A"]["evidence"]; h = L["hybrid (closed)"]["evidence"]; b = L["B'"]["evidence"]
     assert abs(a[0] - 0.0259) < 5e-4 and abs(a[1] - 0.0408) < 5e-4          # control: Pass 12910 A
     assert abs(h[0] - 0.0019) < 2e-4 and abs(h[1] - 0.0038) < 2e-4          # control: Pass 12909 hybrid
-    assert 0.010 < b[0] < b[1] < 0.040 and 1.0 < L["odds_A_Bprime"] < 1.8
+    assert 0.008 < b[0] < b[1] < 0.040 and 1.0 < L["odds_A_Bprime"] < 1.8          # B' lower edge moved to 0.0097 with the ULA windows (Pass 12913)
 
 
 def test_information_order():
     L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
     i = L["information_bits"]
-    assert i["Belle II inclusive 10 ab-1"] > i["haloscopes covering 230 ueV by ~2035 (P 0-0.3)"]
+    halo = next(v for k, v in i.items() if k.startswith("haloscopes"))      # key renamed in Pass 12913
+    assert i["Belle II inclusive 10 ab-1"] > halo
 
 
 def test_notes():

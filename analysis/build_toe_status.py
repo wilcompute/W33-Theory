@@ -16,7 +16,7 @@ good = f25["partial_coupling"]["good"]; best = min(good, key=lambda p: p["chi2"]
 b2 = {r["lumi_ab"]: r for r in f23["belle2"]["curve"]}
 mis = next(r for r in f26["misalignment"]["rows"] if abs(r["f_a"] - 2.48e10) < 1e9)
 status = {
-    "updated": datetime.date.today().isoformat(), "through_pass": 12912,
+    "updated": datetime.date.today().isoformat(), "through_pass": 12913,
     "Mt": "172.80 ± 0.26 GeV", "mu0": f"{web['top_mass']['rows'][1]['mu0']:.1e} GeV".replace("e+10", " × 10¹⁰"),
     "P_stable": f"{min(ps):.0e} to {max(ps):.0e}",
     "floor_today": f"{f24['y_floor_mc']['median']:.2f} (95%: {f24['y_floor_mc']['p2_5']:.2f}–{f24['y_floor_mc']['p97_5']:.2f})",
@@ -40,6 +40,7 @@ status = {
     "evidence_W15": "B′ {:.3f}–{:.3f}; A {:.3f}–{:.3f}; hybrid {:.4f}–{:.4f}".format(*LG["B'"]["evidence"], *r10["baryogenesis"]["ledger_after"]["1e-05"]["A"], *r09["hybrid_final"]["kappa_generic"]),
     "A_evidence": "{:.3f}–{:.3f}".format(*LG["A"]["evidence"]),
     "odds_A_Bp": "{:.2f}".format(LG["odds_A_Bprime"]),
+    "odds_sweep": "{:.1f} (68%: {:.1f}–{:.1f})".format(LG["prior_sweep"]["median"], LG["prior_sweep"]["p16"], LG["prior_sweep"]["p84"]),
     "Bprime_evidence": "{:.3f}–{:.3f}".format(*LG["B'"]["evidence"]),
     "fcc_syst_needed": "5%",
     "hybrid_evidence_axion": "{:.3f}".format(d07["axion"]["evidence"]["axion, post-inflation"][0]),

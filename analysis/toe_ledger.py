@@ -7,6 +7,7 @@ import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda n: json.load(open(os.path.join(ROOT, "data", n), encoding="utf-8"))
+r13 = J("toe_pass12913_round.json")
 r09, r10, r12, l08, d07, k07 = (J(f) for f in ("toe_pass12909_round.json", "toe_pass12910_round.json", "toe_pass12912_round.json",
                                               "toe_pass12908_ledger.json", "toe_pass12907_dm.json", "toe_pass12907_kappa.json"))
 lp = J("toe_pass12902_lepto.json")
@@ -36,7 +37,7 @@ models = {
         ("dark-dimension coupling range", 0.34, "Pass 12709"),
         ("Belle 2026 m_psi window", tuple(l08["Bprime_audit"]["m_psi_share"]), "Pass 12908"),
         ("baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4)", (r10["baryogenesis"]["factors"]["Bprime"]["1e-05"], r10["baryogenesis"]["factors"]["Bprime"]["0.0001"]), "Pass 12910"),
-        ("second DM component (>= 53% of DM; ULA or generic axion)", (r12["second_dm"]["dm_factor_ULA"], r12["second_dm"]["dm_factor_generic_axion"]), "Pass 12912"),
+        ("second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion)", (r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_generic_axion"]), "Passes 12912-12913"),
     ],
     "hybrid (closed)": [
         ("m_t sensitivity: W x |dy'/dM_t|", W * abs(l08["Bprime_audit"]["dy_dMt_hybrid"]), "Pass 12908"),
@@ -56,7 +57,20 @@ for name, facs in models.items():
         lines.append(f"| {a} | {v} | {c} |")
     lines.append("")
 oddsAB = sum(out["A"]["evidence"]) / sum(out["B'"]["evidence"])
-lines += [f"**A : B′ = {oddsAB:.2f}** (midpoints). Prior-range sensitivity of B′ (Pass 12912): range factor 0.12–0.34, baryogenesis factor 1.0–2.0.", ""]
+# prior sweep (Pass 12913): every alternative prior choice varied together
+import itertools, statistics
+optsA = dict(overclosure=[0.53, 0.57, 0.77], ordering=[0.843, 0.916], trials=[1 / 4, 1 / 8, 1 / 16])
+optsB = dict(range_=[0.12, 0.23, 0.34], baryo=[1.01, 1.35, 2.00], dm2=[r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_ULA"], 0.155], mpsi=list(l08["Bprime_audit"]["m_psi_share"]))
+baseA = W * 0.25 * abs(r09["A_audit"]["dlog10mu0_dMt"]) * 0.082 * r10["baryogenesis"]["factors"]["A"]
+baseB = W * abs(l08["Bprime_audit"]["dy_dMt_172p80"])
+ratios = []
+for a in itertools.product(*optsA.values()):
+    for b in itertools.product(*optsB.values()):
+        ratios.append(baseA * a[0] * a[1] * a[2] / (baseB * b[0] * b[1] * b[2] * b[3]))
+ratios.sort(); q = lambda p: ratios[int(p * (len(ratios) - 1))]
+out["prior_sweep"] = dict(n=len(ratios), median=q(0.5), p16=q(0.16), p84=q(0.84), p025=q(0.025), p975=q(0.975), frac_A_ahead=sum(r > 1 for r in ratios) / len(ratios))
+lines += [f"**A : B′ = {oddsAB:.2f}** (midpoints). Prior sweep over every alternative choice ({len(ratios)} combinations, Pass 12913): "
+          f"median {q(0.5):.2f}, 68% {q(0.16):.2f}–{q(0.84):.2f}, 95% {q(0.025):.2f}–{q(0.975):.2f}; A ahead in {out['prior_sweep']['frac_A_ahead']:.0%}.", ""]
 out["odds_A_Bprime"] = oddsAB
 # expected information (A and B' only) at these odds; Belle II coverage from Pass 12911, haloscope coverage of 230 ueV from Pass 12912
 import math
@@ -65,7 +79,7 @@ c10 = [r11["belle2"][k]["coverage"] for k in r11["belle2"] if k.startswith("10 "
 c50 = [r11["belle2"][k]["coverage"] for k in r11["belle2"] if k.startswith("50 ")]
 H = lambda ps: -sum(p * math.log2(p) for p in ps if p > 0)
 pA = oddsAB / (1 + oddsAB); exps = {"FCC-hh top partner to ~10 TeV": (0.0, 1.0), "Belle II inclusive 50 ab-1": (0.0, sum(c50) / len(c50)),
-     "Belle II inclusive 10 ab-1": (0.0, sum(c10) / len(c10)), "haloscopes covering 230 ueV by ~2035 (P 0-0.3)": (0.15, 0.0),
+     "Belle II inclusive 10 ab-1": (0.0, sum(c10) / len(c10)), "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": (0.30, 0.0),
      "broadband to 1.5 meV by ~2045": (0.96, 0.0), "HL-LHC top-partner discovery": (0.0, 0.05)}
 info = []
 for e, (sA, sB) in exps.items():

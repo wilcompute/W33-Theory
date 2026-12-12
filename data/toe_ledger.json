@@ -72,16 +72,16 @@
     "source": "Pass 12910"
    },
    {
-    "name": "second DM component (>= 53% of DM; ULA or generic axion)",
+    "name": "second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion)",
     "value": [
-     0.10922398476181303,
+     0.07749786404785235,
      0.155
     ],
-    "source": "Pass 12912"
+    "source": "Passes 12912-12913"
    }
   ],
   "evidence": [
-   0.013651933002057706,
+   0.009686477288766288,
    0.03588827863001876
   ]
  },
@@ -111,13 +111,22 @@
    0.003793916436090722
   ]
  },
- "odds_A_Bprime": 1.3463076243786816,
+ "prior_sweep": {
+  "n": 972,
+  "median": 2.843527018488239,
+  "p16": 1.283587951936132,
+  "p84": 7.491280244613753,
+  "p025": 0.6216093205279618,
+  "p975": 15.44009682192315,
+  "frac_A_ahead": 0.8827160493827161
+ },
+ "odds_A_Bprime": 1.4634497385449963,
  "information_bits": {
-  "FCC-hh top partner to ~10 TeV": 0.9842280067907414,
-  "broadband to 1.5 meV by ~2045": 0.8535004238928323,
-  "Belle II inclusive 50 ab-1": 0.6847159643601324,
-  "Belle II inclusive 10 ab-1": 0.48236919508374165,
-  "haloscopes covering 230 ueV by ~2035 (P 0-0.3)": 0.07328791945603785,
-  "HL-LHC top-partner discovery": 0.026671562892654974
+  "FCC-hh top partner to ~10 TeV": 0.9743165432544965,
+  "broadband to 1.5 meV by ~2045": 0.8417543743153495,
+  "Belle II inclusive 50 ab-1": 0.6820861589547209,
+  "Belle II inclusive 10 ab-1": 0.482211541522567,
+  "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": 0.15262232258595665,
+  "HL-LHC top-partner discovery": 0.026844934841571202
  }
 }

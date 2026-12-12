@@ -13,7 +13,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | neutrino ordering vs data | 0.843–0.916 | Pass 12903 |
 | baryogenesis density (MFV leptogenesis) | 1.080 | Pass 12910 |
 
-## B': **0.014–0.036**
+## B': **0.010–0.036**
 
 | factor | value | source |
 |---|---|---|
@@ -21,7 +21,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | dark-dimension coupling range | 0.340 | Pass 12709 |
 | Belle 2026 m_psi window | 0.415–0.595 | Pass 12908 |
 | baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4) | 1.337–1.725 | Pass 12910 |
-| second DM component (>= 53% of DM; ULA or generic axion) | 0.109–0.155 | Pass 12912 |
+| second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion) | 0.077–0.155 | Passes 12912-12913 |
 
 ## hybrid (closed): **0.002–0.004**
 
@@ -31,15 +31,15 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | axion DM incl. PQ sector and T_RH bound | 0.023 | Pass 12907 |
 | unification (generic kappa, orbifold) | 0.107–0.209 | Passes 12907/12909 |
 
-**A : B′ = 1.35** (midpoints). Prior-range sensitivity of B′ (Pass 12912): range factor 0.12–0.34, baryogenesis factor 1.0–2.0.
+**A : B′ = 1.46** (midpoints). Prior sweep over every alternative choice (972 combinations, Pass 12913): median 2.84, 68% 1.28–7.49, 95% 0.62–15.44; A ahead in 88%.
 
 ## Expected information per experiment (A vs B′ only, at these odds)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 0.98 |
-| broadband to 1.5 meV by ~2045 | 0.85 |
+| FCC-hh top partner to ~10 TeV | 0.97 |
+| broadband to 1.5 meV by ~2045 | 0.84 |
 | Belle II inclusive 50 ab-1 | 0.68 |
 | Belle II inclusive 10 ab-1 | 0.48 |
-| haloscopes covering 230 ueV by ~2035 (P 0-0.3) | 0.07 |
+| haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.15 |
 | HL-LHC top-partner discovery | 0.03 |

@@ -67,6 +67,9 @@
 | B′ second DM (12912) | mesogenesis gives only 19–50% of the DM; the remaining component (B′'s ULA) was never charged: factor 0.11–0.16 → **B′ 0.014–0.036 vs A 0.026–0.040, A:B′ 1.35 (tie)**; prior-range spread ×0.35–1.5 on B′ |
 | Haloscope gap (12912) | no projected experiment reaches 230 μeV at KSVZ (ALPHA ≲ 200 μeV, MADMAX 50–100 μeV, BREAD ≳ 1 meV): A's near-term test weak; Belle II inclusive becomes the most informative 2030s measurement (0.48–0.68 bit) |
 | Ledger (12912) | `analysis/toe_ledger.py` regenerates `TOE_LEDGER.md` from the certificates (controls reproduce A and the hybrid exactly); all ledger changes go through it |
+| Premise with 2025 inputs (12913) | μ₀ = 2.48×10¹⁰ (172.80, α_s 0.1180) to 8.4×10¹⁰ GeV (172.56, FLAG 0.1183): the zero survives every input |
+| A's axion mass band (12913) | m_a ∝ 1/μ₀: 205 μeV median, 64–658 μeV (68%); ALPHA 47%, CADEx 10%, BREAD 9%, gap 17%: planned searches cover A 65% (corrects 12912's "gap") |
+| Ledger prior sweep (12913) | B′'s ALP in its surviving windows: factor 0.077; defaults A:B′ 1.46; sweep over every alternative prior (972 combos): median 2.8, 68% 1.3–7.5, A ahead in 88% |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 
