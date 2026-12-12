@@ -305,3 +305,36 @@ def surf_h0(D):
     if not D.any(): return 1
     return chi(D)
 def zclass(Z): return sum(m * cls[n] for n, m in Z)
+# ---------- stable cohomology: level-N cocycles modulo level-N2 coboundaries ----------
+def lift_cochain(C, i, ambvec, N2):
+    """ambient level-N vector of C^i -> ambient level-N2 vector (numerators times x_J^(N2-N))"""
+    D = Cech(C.Z, C.m, N2) if not isinstance(N2, Cech) else N2
+    out = []
+    for c, J in enumerate(SUBSETS[i]):
+        f = vec_poly(ambvec[c * C.amb[i]:(c + 1) * C.amb[i]], C.deg[i])
+        e = [0] * 4
+        for l in J: e[l] = D.N - C.N
+        out.append(to_vec(poly_mul(f, {tuple(e): 1}), D.deg[i]) if f else np.zeros(D.amb[i], np.int64))
+    return np.concatenate(out), D
+def stable_reps(C, i, N2):
+    """basis (I_Z coords at level N) of the image of H^i(C_N) in H^i(C_N2)"""
+    Zc = nullspace(C.delta(i)) if i < 3 else np.eye(C.dim(3), dtype=np.int64)
+    D = Cech(C.Z, C.m, N2)
+    Bb = colspace(D.delta(i - 1)) if i > 0 else np.zeros((len(SUBSETS[i]) * D.amb[i], 0), np.int64)
+    reps = []; cur = Bb; rb = rank(cur) if cur.shape[1] else 0
+    for t in range(Zc.shape[1]):
+        v, _ = lift_cochain(C, i, C.amb_vec(i, Zc[:, t]), D)
+        test = np.concatenate([cur, v[:, None]], 1) if cur.shape[1] else v[:, None]
+        rt = rank(test)
+        if rt > rb: reps.append(Zc[:, t]); cur = test; rb = rt
+    return (np.array(reps).T if reps else np.zeros((Zc.shape[0], 0), np.int64)), D, cur
+def trace_fast(w, M):
+    """trace of a normal-form 2-cocycle of O_S(-1): coefficient of x0^2 (x1 x2 x3)^(M-1) in w_(1,2,3)
+    (Laurent expansion of 1/F in x0; only the l=0 face contributes because normal forms have x0-degree <= 2)"""
+    return w.get((1, 2, 3), {}).get((2, M - 1, M - 1, M - 1), 0) % P
+def tcontract(T, mats):
+    """T[i0,i1,...] contracted on each axis with mats[a] (shape (dim_a, new_a)); stepwise mod P (no int64 overflow)"""
+    out = np.array(T, np.int64) % P
+    for ax, Mx in enumerate(mats):
+        out = np.moveaxis(np.tensordot(out, np.array(Mx, np.int64) % P, axes=([ax], [0])) % P, -1, ax)
+    return out % P

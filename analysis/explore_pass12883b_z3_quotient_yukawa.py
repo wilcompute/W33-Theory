@@ -101,7 +101,7 @@ def eig_basis(M):
         for t in range(Nn.shape[1]): cols.append(Nn[:, t]); vals.append(lam)
     return np.array(cols).T, vals
 def tri(Y, A, B, C):
-    return np.einsum('abt,ai,bj,tk->ijk', Y, A, B, C) % P
+    return tcontract(Y, [A, B, C])
 if __name__ == '__main__':
     t0 = time.time()
     Y, out, ctx = run(int(os.environ.get("N12883", 2)))

@@ -1,0 +1,339 @@
+{
+ "prime": 10009,
+ "cover": {
+  "dim_1_12": 24,
+  "h2_D31mH": 10,
+  "h0_K_minus_D31": 1,
+  "dim_1_31": 6,
+  "h1_D23": 8,
+  "h1_D23mH": 8,
+  "image_rank": 8,
+  "lambda_vanishes_on_p_image": true,
+  "dims": [
+   24,
+   6,
+   24
+  ],
+  "nonzero": 226,
+  "flattening_ranks": [
+   24,
+   6,
+   24
+  ],
+  "time": 26.2
+ },
+ "p_image_invariant": true,
+ "invariant_up_to_scalar": true,
+ "tau": 0,
+ "character_multiplicities": [
+  [
+   8,
+   8,
+   8
+  ],
+  [
+   2,
+   2,
+   2
+  ],
+  [
+   8,
+   8,
+   8
+  ]
+ ],
+ "blocks": [
+  {
+   "chars": [
+    0,
+    0,
+    0
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 0,
+   "squarefree": true,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    4,
+    4
+   ],
+   "nonzero": 28,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 6,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "chars": [
+    0,
+    1,
+    2
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 4,
+   "squarefree": false,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    4,
+    4
+   ],
+   "nonzero": 27,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 8,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "chars": [
+    0,
+    2,
+    1
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 4,
+   "squarefree": false,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    4,
+    4
+   ],
+   "nonzero": 27,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 8,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     4,
+     4
+    ]
+   }
+  },
+  {
+   "chars": [
+    1,
+    0,
+    2
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 5,
+   "squarefree": false,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    5,
+    5
+   ],
+   "nonzero": 24,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 8,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "chars": [
+    1,
+    1,
+    1
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 0,
+   "squarefree": true,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    5,
+    5
+   ],
+   "nonzero": 24,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 6,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "chars": [
+    1,
+    2,
+    0
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 4,
+   "squarefree": false,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    5,
+    5
+   ],
+   "nonzero": 24,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 8,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "chars": [
+    2,
+    0,
+    1
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 5,
+   "squarefree": false,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    5,
+    5
+   ],
+   "nonzero": 24,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 8,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "chars": [
+    2,
+    1,
+    0
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 4,
+   "squarefree": false,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    5,
+    5
+   ],
+   "nonzero": 24,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 8,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "chars": [
+    2,
+    2,
+    2
+   ],
+   "shape": [
+    8,
+    2,
+    8
+   ],
+   "det_degree": 0,
+   "squarefree": true,
+   "det_M1_nonzero": false,
+   "rank_M0_M1": [
+    5,
+    5
+   ],
+   "nonzero": 24,
+   "fflat_cyclic_excluded": false,
+   "generic_rank": 6,
+   "fflat_witness": {
+    "c": [
+     1,
+     0
+    ],
+    "kernel_dims": [
+     3,
+     3
+    ]
+   }
+  }
+ ],
+ "blocks_fflat_excluded": 0,
+ "blocks_with_fflat_witness": 9,
+ "blocks_zero": 0,
+ "time": 42.4
+}

@@ -1,0 +1,400 @@
+{
+ "prime": 10009,
+ "witnesses": [
+  {
+   "chars": [
+    0,
+    0,
+    0
+   ],
+   "theta_block": [
+    0
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    0,
+    1,
+    2
+   ],
+   "theta_block": [
+    2
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    0,
+    2,
+    1
+   ],
+   "theta_block": [
+    1
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    1,
+    0,
+    2
+   ],
+   "theta_block": [
+    2
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    1,
+    1,
+    1
+   ],
+   "theta_block": [
+    1
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    1,
+    2,
+    0
+   ],
+   "theta_block": [
+    0
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    2,
+    0,
+    1
+   ],
+   "theta_block": [
+    1
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    2,
+    1,
+    0
+   ],
+   "theta_block": [
+    0
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  },
+  {
+   "chars": [
+    2,
+    2,
+    2
+   ],
+   "theta_block": [
+    2
+   ],
+   "delta_nonzero_cases": 0,
+   "cases": 18
+  }
+ ],
+ "physical_block_random_fflat": [
+  {
+   "chars": [
+    0,
+    0,
+    0
+   ],
+   "fflat_points": 60,
+   "delta_nonzero": 0,
+   "evaluations": 1080,
+   "c_values": [
+    [
+     1,
+     32
+    ],
+    [
+     1,
+     466
+    ],
+    [
+     1,
+     580
+    ],
+    [
+     1,
+     593
+    ],
+    [
+     1,
+     893
+    ],
+    [
+     1,
+     1251
+    ]
+   ]
+  },
+  {
+   "chars": [
+    1,
+    2,
+    0
+   ],
+   "fflat_points": 60,
+   "delta_nonzero": 0,
+   "evaluations": 1080,
+   "c_values": [
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "chars": [
+    2,
+    1,
+    0
+   ],
+   "fflat_points": 60,
+   "delta_nonzero": 0,
+   "evaluations": 1080,
+   "c_values": [
+    [
+     1,
+     0
+    ]
+   ]
+  }
+ ],
+ "class_A_cases": 18,
+ "C_symmetric": true,
+ "image_check_pattern": [
+  [
+   true,
+   true,
+   true
+  ]
+ ],
+ "gauge_invariance_check_passes_all_blocks": true,
+ "physical_block_rule": "the Theta block whose 4-point support has character sum = 2 s3 + s1 (= 1 in class A): block 0",
+ "generic_delta_nonzero_blocks": [
+  0
+ ],
+ "fflat_protection": "delta = 0 at every sampled point of the cubic F-flat variety in the physical singlet blocks: the massless class-A generation is NOT lifted at first order on the D/F-flat branch",
+ "pattern": [
+  [
+   1,
+   0,
+   0
+  ]
+ ],
+ "rows": [
+  {
+   "wilson": [
+    0,
+    2,
+    1
+   ],
+   "s": [
+    0,
+    0,
+    2
+   ],
+   "image_check_per_block": [
+    true,
+    true,
+    true
+   ],
+   "physical_blocks": [
+    0,
+    1,
+    2
+   ],
+   "delta_per_Theta_char_block": [
+    1,
+    0,
+    0
+   ],
+   "lifted_in_physical_block": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    2,
+    1
+   ],
+   "s": [
+    1,
+    1,
+    0
+   ],
+   "image_check_per_block": [
+    true,
+    true,
+    true
+   ],
+   "physical_blocks": [
+    0,
+    1,
+    2
+   ],
+   "delta_per_Theta_char_block": [
+    1,
+    0,
+    0
+   ],
+   "lifted_in_physical_block": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    2,
+    1
+   ],
+   "s": [
+    2,
+    2,
+    1
+   ],
+   "image_check_per_block": [
+    true,
+    true,
+    true
+   ],
+   "physical_blocks": [
+    0,
+    1,
+    2
+   ],
+   "delta_per_Theta_char_block": [
+    1,
+    0,
+    0
+   ],
+   "lifted_in_physical_block": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    1,
+    2
+   ],
+   "s": [
+    0,
+    0,
+    2
+   ],
+   "image_check_per_block": [
+    true,
+    true,
+    true
+   ],
+   "physical_blocks": [
+    0,
+    1,
+    2
+   ],
+   "delta_per_Theta_char_block": [
+    1,
+    0,
+    0
+   ],
+   "lifted_in_physical_block": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    1,
+    2
+   ],
+   "s": [
+    1,
+    1,
+    0
+   ],
+   "image_check_per_block": [
+    true,
+    true,
+    true
+   ],
+   "physical_blocks": [
+    0,
+    1,
+    2
+   ],
+   "delta_per_Theta_char_block": [
+    1,
+    0,
+    0
+   ],
+   "lifted_in_physical_block": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "wilson": [
+    0,
+    1,
+    2
+   ],
+   "s": [
+    2,
+    2,
+    1
+   ],
+   "image_check_per_block": [
+    true,
+    true,
+    true
+   ],
+   "physical_blocks": [
+    0,
+    1,
+    2
+   ],
+   "delta_per_Theta_char_block": [
+    1,
+    0,
+    0
+   ],
+   "lifted_in_physical_block": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "time": 72.2
+}

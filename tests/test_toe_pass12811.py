@@ -1171,3 +1171,34 @@ def test_pass12883_tianyau_yukawa_nonzero_and_textures():
     assert c["vectorlike_exact_bianchi"] == 0
     d = load("explore_pass12883d_hidden_anomaly_free.json")
     assert d["Lprime_exact_cancellation"] == 36 and d["five_brane_free_polystable"] == 36 and d["other_triples_with_a_good_hidden"] == 8
+
+
+def test_pass12884_singlet_cubic_fflat_levi_civita_nodes():
+    a = load("explore_pass12884a_singlet_cubic_p10009.json")
+    assert (a["dim_1_12"], a["dim_1_31"], a["h1_D23"], a["h1_D23mH"]) == (24, 6, 8, 8)
+    assert a["lambda_vanishes_on_p_image"] and a["dims"] == [24, 6, 24] and a["flattening_ranks"] == [24, 6, 24]
+    for p in (10009, 10039):
+        b = load(f"explore_pass12884b_singlet_pencil_fflat_p{p}.json")
+        assert b["p_image_invariant"] and b["invariant_up_to_scalar"]
+        assert b["character_multiplicities"] == [[8, 8, 8], [2, 2, 2], [8, 8, 8]]
+        assert b["blocks_with_fflat_witness"] == 9 and b["blocks_fflat_excluded"] == 0
+    for p in (10009, 10039, 10069):
+        d = load(f"explore_pass12884d_first_generation_mass_p{p}.json")
+        assert d["C_symmetric"] and d["image_check_pattern"] == [[True, True, True]] and d["pattern"] == [[1, 0, 0]]
+    d = load("explore_pass12884d_first_generation_mass_p10009.json")
+    assert all(s["delta_nonzero"] == 0 and s["fflat_points"] > 0 for s in d["physical_block_random_fflat"])
+    e = load("explore_pass12884e_vectorlike_jumping_locus_p10009.json")
+    assert e["rank_TY_point"] == 9 and e["equivariant_up_to_scalar"] and e["all_rank_drop_points_have_singular_fixed_points"]
+    assert all(c["h1_cover"] - c["h2_cover"] == 3 for c in e["rank_drop_components"])
+    f = load("explore_pass12884f_yukawa_tensor_orbit.json")
+    assert f["equivalent_to_levi_civita"] and f["cyclic_ratio"] == "-1" and f["support_is_permutations"]
+    h = load("explore_pass12884h_family_su3_z3.json")
+    assert h["yukawa_is_eps_in_frame"] and h["M1_prop_M2"] and h["M1_prop_M3"] and h["A_is_monomial"]
+    i = load("explore_pass12884i_aharonov_yukawa_magic.json")
+    import math
+    assert i["aharonov_equals_encoded_strange_state"] and i["code_dimension"] == 3 and i["XXX_invariant"]
+    assert abs(i["aharonov_mana"][0] - math.log(5 / 3)) < 1e-9 and abs(i["strange_mana"][0] - math.log(5 / 3)) < 1e-9
+    j = load("explore_pass12884j_jumping_nodes.json")
+    assert j["all_nodes"] and all(p["z3_weights_on_TW"] == [1, 1, 2, 2] for p in j["points"])
+    g = load("explore_pass12884g_kahler_structure.json")
+    assert g["families_distinguished"] and g["unsplit_masses"] == [0.0, 1.0, 1.0] and g["bound_check_max_ratio_over_bound"] <= 1.0

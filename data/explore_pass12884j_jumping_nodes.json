@@ -1,0 +1,168 @@
+{
+ "points": [
+  {
+   "zeta_power": 0,
+   "y_fixed": 0,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    0.947812,
+    0.947812,
+    0.273685,
+    0.273685
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 0,
+   "y_fixed": 1,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    0.947812,
+    0.947812,
+    0.273685,
+    0.273685
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 0,
+   "y_fixed": 2,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    0.947812,
+    0.947812,
+    0.273685,
+    0.273685
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 1,
+   "y_fixed": 0,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    1.523036,
+    1.523036,
+    0.600652,
+    0.600652
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 1,
+   "y_fixed": 1,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    1.523036,
+    1.523036,
+    0.600652,
+    0.600652
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 1,
+   "y_fixed": 2,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    1.523036,
+    1.523036,
+    0.600652,
+    0.600652
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 2,
+   "y_fixed": 0,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    0.305345,
+    0.305345,
+    0.284785,
+    0.284785
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 2,
+   "y_fixed": 1,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    0.305345,
+    0.305345,
+    0.284785,
+    0.284785
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "zeta_power": 2,
+   "y_fixed": 2,
+   "jacobian_rank": 2,
+   "hessian_singular_values": [
+    0.305345,
+    0.305345,
+    0.284785,
+    0.284785
+   ],
+   "node": true,
+   "z3_weights_on_TW": [
+    1,
+    1,
+    2,
+    2
+   ]
+  }
+ ],
+ "all_nodes": true,
+ "local_model": "ODP {q(z1..z4) = 0} at a fixed point of Z3 with the listed weights; the quotient is the Z3-quotient of a conifold point"
+}

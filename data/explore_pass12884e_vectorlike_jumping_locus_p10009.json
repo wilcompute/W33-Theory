@@ -1,0 +1,250 @@
+{
+ "prime": 10009,
+ "rank_TY_point": 9,
+ "rank_random": 9,
+ "equivariant_up_to_scalar": true,
+ "block_dims": [
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   3
+  ]
+ ],
+ "rank_drop_components": [
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 0,
+   "c": [
+    5766,
+    1217,
+    5766,
+    1217,
+    6883,
+    9784
+   ],
+   "block_ranks": [
+    3,
+    2,
+    3
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 0,
+   "c": [
+    258,
+    5949,
+    258,
+    5949,
+    3844,
+    4910
+   ],
+   "block_ranks": [
+    3,
+    2,
+    3
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 0,
+   "c": [
+    9561,
+    3332,
+    9561,
+    3332,
+    7606,
+    4405
+   ],
+   "block_ranks": [
+    3,
+    2,
+    3
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 1,
+   "c": [
+    9359,
+    4676,
+    2012,
+    7361,
+    2842,
+    6377
+   ],
+   "block_ranks": [
+    3,
+    3,
+    2
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 1,
+   "c": [
+    2067,
+    7555,
+    6013,
+    328,
+    511,
+    926
+   ],
+   "block_ranks": [
+    3,
+    3,
+    2
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 1,
+   "c": [
+    2080,
+    6923,
+    9576,
+    1114,
+    4514,
+    4769
+   ],
+   "block_ranks": [
+    3,
+    3,
+    2
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 2,
+   "c": [
+    8310,
+    3614,
+    3862,
+    6772,
+    5153,
+    4227
+   ],
+   "block_ranks": [
+    2,
+    3,
+    3
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 2,
+   "c": [
+    5700,
+    8790,
+    8864,
+    2712,
+    1564,
+    5137
+   ],
+   "block_ranks": [
+    2,
+    3,
+    3
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "factorised 2x2 block",
+   "zeta_power": 2,
+   "c": [
+    6869,
+    4479,
+    8357,
+    3657,
+    4564,
+    8896
+   ],
+   "block_ranks": [
+    2,
+    3,
+    3
+   ],
+   "h1_cover": 4,
+   "h2_cover": 1,
+   "fixed_pairs_on_X": 3,
+   "singular_fixed_pairs": 3
+  },
+  {
+   "stratum": "c4 = 0, det = 0",
+   "c": [
+    2425,
+    5801,
+    7444,
+    3708,
+    0,
+    2872
+   ],
+   "block_ranks": [
+    2,
+    2,
+    2
+   ],
+   "h1_cover": 6,
+   "h2_cover": 3
+  },
+  {
+   "stratum": "c5 = 0, det = 0",
+   "c": [
+    7669,
+    3670,
+    2075,
+    5172,
+    3845,
+    0
+   ],
+   "block_ranks": [
+    2,
+    2,
+    2
+   ],
+   "h1_cover": 6,
+   "h2_cover": 3
+  }
+ ],
+ "all_rank_drop_points_have_singular_fixed_points": true,
+ "conclusion": "within the 6-parameter Z3-invariant bilinear family (Fermat factors fixed) the vector-like jumping locus is contained in degenerations of X: on the factorised component p = (x0+zeta x1)(c0y0+c1y1)+c4x2y3+c5x3y2 the three g-fixed pairs lie on X and are singular points (dp parallel to dF_x); the other components have dp = 0 at points of Sx x Sy. So 27bar fields appear only where the free quotient degenerates.",
+ "time": 0.0
+}
