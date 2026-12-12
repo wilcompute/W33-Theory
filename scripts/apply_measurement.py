@@ -7,6 +7,9 @@
    --belle2-signal BR      a signal at BR: B' confirmed (A predicts none); reports where the value falls in B's predicted distribution.
    --haloscope-null LO HI G   a null over m_a in [LO, HI] ueV down to coupling G (GeV^-1): factor on A = 1 - P(m_a in range and g_A sqrt(f_DM) > G),
                            with A's mass band (Pass 12913/12914) and g_A = 0.4-1.7 g_KSVZ (flat in log), f_DM = 1 (pre-inflation).
+   --mt MT ERR             a new top-quark pole mass (e.g. the FCC-ee threshold scan, ~0.04 GeV): if the quartic no longer vanishes below M_Pl
+                           (absolute stability, M_t <~ 171.0) every quartic-zero completion is excluded; otherwise reports the new mu0 and A's
+                           axion-mass band (scripts/watch_mu0_inputs.py machinery). Does not change A:B' by itself.
    --fsigma8 SHIFT ERR     a measured fractional fsigma8 offset from Planck-LCDM (e.g. -0.01 0.012): Bayes factor B'/A with B' predicting
                            -2..-3% (flat) and A predicting 0.
  Prints the factor and the resulting A:B' at the ledger's default (data/toe_ledger.json)."""
@@ -41,6 +44,7 @@ if __name__ == "__main__":
     ap.add_argument("--belle2-null", type=float); ap.add_argument("--belle2-signal", type=float)
     ap.add_argument("--haloscope-null", nargs=3, type=float, metavar=("LO", "HI", "G"))
     ap.add_argument("--fsigma8", nargs=2, type=float, metavar=("SHIFT", "ERR"))
+    ap.add_argument("--mt", nargs=2, type=float, metavar=("MT", "ERR"))
     a = ap.parse_args(); out = []
     if a.belle2_null:
         need = bprime_brneed(); out.append(report(f"Belle II inclusive null, BR < {a.belle2_null:g}", 1.0, float(np.mean(need < a.belle2_null))))
@@ -57,5 +61,17 @@ if __name__ == "__main__":
         x, e = a.fsigma8
         sB = np.linspace(-0.03, -0.02, 201); LB = float(np.mean(np.exp(-(x - sB) ** 2 / (2 * e * e)))); LA = math.exp(-x * x / (2 * e * e))
         out.append(report(f"fsigma8 offset {x:+.3f} +- {e:.3f}", LA, LB))
+    if a.mt:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("w", os.path.join(ROOT, "scripts", "watch_mu0_inputs.py")); w = importlib.util.module_from_spec(spec); spec.loader.exec_module(w)
+        src = open(os.path.join(ROOT, "analysis", "toe_pass12703_round.py"), encoding="utf-8").read().split("# ======================================================================= (1)")[0]
+        G = {"__file__": os.path.join(ROOT, "analysis", "toe_pass12703_round.py")}; exec(src, G)
+        m0 = G["mu0"](a.mt[0], a3=0.1181)
+        if not math.isfinite(m0) or m0 > 2.4e18:
+            print(f"M_t = {a.mt[0]}: no quartic zero below M_Pl (absolute stability): ALL quartic-zero completions (A, B', hybrid) are excluded")
+            out.append(dict(measurement=f"M_t = {a.mt[0]} +- {a.mt[1]}", all_excluded=True))
+        else:
+            r = w.recompute(a.mt[0], a.mt[1], 0.1181, 0.0007)
+            out.append(dict(measurement=f"M_t = {a.mt[0]} +- {a.mt[1]}", all_excluded=False, mu0=r["mu0"], m_a_median=r["m_a_median"], m_a_68=r["m_a_68"]))
     if not out: ap.print_help()
     else: print(json.dumps(out, indent=1))

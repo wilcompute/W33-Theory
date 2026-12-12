@@ -1,0 +1,46 @@
+{
+ "rows": [
+  {
+   "inputs": "172.56|0.118",
+   "mu0": 56056151338.16261,
+   "m32_GeV": 745.0526453598131,
+   "ratio_to_v_over_sqrt3": 5.241121907549315
+  },
+  {
+   "inputs": "172.56|0.1181",
+   "mu0": 63947881720.099846,
+   "m32_GeV": 969.6002819264535,
+   "ratio_to_v_over_sqrt3": 6.820717047070606
+  },
+  {
+   "inputs": "172.56|0.1183",
+   "mu0": 83949506804.87222,
+   "m32_GeV": 1671.0009822367415,
+   "ratio_to_v_over_sqrt3": 11.754766471982515
+  },
+  {
+   "inputs": "172.8|0.118",
+   "mu0": 24758661223.295265,
+   "m32_GeV": 145.3432013477144,
+   "ratio_to_v_over_sqrt3": 1.0224263230808002
+  },
+  {
+   "inputs": "172.8|0.1181",
+   "mu0": 27802630462.13747,
+   "m32_GeV": 183.2787784991687,
+   "ratio_to_v_over_sqrt3": 1.2892866392239561
+  },
+  {
+   "inputs": "172.8|0.1183",
+   "mu0": 35299025345.31752,
+   "m32_GeV": 295.43764667459504,
+   "ratio_to_v_over_sqrt3": 2.0782755848792984
+  }
+ ],
+ "m32_range": [
+  145.3432013477144,
+  1671.0009822367415
+ ],
+ "v_over_sqrt3": 142.15518327986968,
+ "verdict": "the boundary relocates the question rather than answering it: mu0 = M* = sqrt(sqrt3 m_3/2 Mbar_Pl) with m_3/2 = 0.15-1.7 TeV over the 2025 inputs. It becomes a prediction only if m_3/2 is fixed independently; m_3/2 ~ v/sqrt3 is the sqrt(v M_Pl) coincidence (convention-ambiguous, Pass 12917). The gravitino (stable or long-lived, F ~ mu0^2) is the framework's one extra handle."
+}
