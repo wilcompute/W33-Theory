@@ -1,0 +1,92 @@
+{
+ "orderings": {
+  "NO (m1 = 0)|Lambda = M_GUT": {
+   "frac_ge_obs": 0.08766666666666667,
+   "n_ok": 2630,
+   "eta_max": 2.6039865620697453e-06,
+   "P_cos_alpha_pos": 0.6326996197718631,
+   "P_cos_delta_pos": 0.5015209125475285,
+   "sigma": 0.009749719699587897,
+   "mbb_prior_meV": [
+    1.4435709536074723,
+    2.7933796500571044,
+    3.655976062665288
+   ],
+   "mbb_ok_meV": [
+    1.4423340239875744,
+    2.783782575627237,
+    3.655673618181182
+   ],
+   "frac_mbb_gt_20meV_ok": 0.0,
+   "sum_mnu_meV": 58.599999999999994
+  },
+  "NO (m1 = 0)|Lambda = f_a": {
+   "frac_ge_obs": 0.08976666666666666,
+   "n_ok": 2693,
+   "eta_max": 2.9529874038026553e-06,
+   "P_cos_alpha_pos": 0.6353509097660601,
+   "P_cos_delta_pos": 0.4920163386557742,
+   "sigma": 0.009635002410196155,
+   "mbb_prior_meV": [
+    1.4435709536074723,
+    2.7933796500571044,
+    3.655976062665288
+   ],
+   "mbb_ok_meV": [
+    1.4431672134955935,
+    2.8041639317125266,
+    3.6562949962325666
+   ],
+   "frac_mbb_gt_20meV_ok": 0.0,
+   "sum_mnu_meV": 58.599999999999994
+  },
+  "IO (m3 = 0)|Lambda = M_GUT": {
+   "frac_ge_obs": 0.122,
+   "n_ok": 3660,
+   "eta_max": 6.15451552084884e-09,
+   "P_cos_alpha_pos": 0.7991803278688525,
+   "P_cos_delta_pos": 0.47295081967213115,
+   "sigma": 0.008264745061341078,
+   "mbb_prior_meV": [
+    18.83844524832777,
+    36.58589833166005,
+    48.35246346216792
+   ],
+   "mbb_ok_meV": [
+    21.568513235430473,
+    44.71762983461116,
+    48.374730471215706
+   ],
+   "frac_mbb_gt_20meV_ok": 0.9871584699453552,
+   "sum_mnu_meV": 99.25484747717732
+  },
+  "IO (m3 = 0)|Lambda = f_a": {
+   "frac_ge_obs": 0.1234,
+   "n_ok": 3702,
+   "eta_max": 5.823010284048262e-09,
+   "P_cos_alpha_pos": 0.7963263101026472,
+   "P_cos_delta_pos": 0.4729875742841707,
+   "sigma": 0.008217728657577665,
+   "mbb_prior_meV": [
+    18.83844524832777,
+    36.58589833166005,
+    48.35246346216792
+   ],
+   "mbb_ok_meV": [
+    21.72257644915097,
+    44.67575738073796,
+    48.37492456560493
+   ],
+   "frac_mbb_gt_20meV_ok": 0.9870340356564019,
+   "sum_mnu_meV": 99.25484747717732
+  }
+ },
+ "A_cosmology": {
+  "y_N": 0.0007071067811865475,
+  "T_RH_min": 2480000.0,
+  "T_RH_max": 24800000000.0,
+  "T_max_from_HI": 315651037189.74036,
+  "H_I_max": 140000.0,
+  "note": "Thermal resonant leptogenesis needs T_RH >~ M0/5 (N produced thermally; strong washout erases initial conditions); pre-inflation PQ needs T_RH < f_a (no restoration). Instantaneous reheating at H_I = 1.4e5 GeV gives T_max ~ 3e11, so the window is 2.5e6 < T_RH < 2.5e10 GeV: compatible. y_N = sqrt2 M0/f_a."
+ }
+}

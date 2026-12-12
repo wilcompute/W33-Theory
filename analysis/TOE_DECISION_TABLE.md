@@ -26,6 +26,8 @@
 | B′ and Belle 2026 (12733) | B⁺ → p X_inv excludes minimal mesogenesis for m_ψ > 2.5 GeV: mesogenesis ≤ 50% of DM, coupled component ≥ 50% (still fits DESI) |
 | A and 0νββ (12706) | MFV leptogenesis leaves δ_CP free: m_ββ = 1.4–3.7 meV (normal ordering, m₁ = 0), so **no ton-scale signal**; a 0νββ detection kills the two-N realisation |
 | Hybrid via 650 + 78 (12706) | full 728-field mass matrix: the 25 Q + U-only E₆ vacua have no leftover massless states (zero modes = Goldstones), unlike SO(10) 45 + 210; consistent but tuned, so the pseudo-Goldstone route stays preferred |
+| Hybrid via 650 + 78, thresholds (12901) | one-loop GUT thresholds of the full heavy spectrum shift δ by −14 to +8 (median +1.2); only 3 of 23 Q + U vacua keep \|δ\| < 0.5; 2 of 25 vacua carry a light (1,3,0) that blocks unification; no single cubic removes the SO(10) leftovers (field content does): route disfavoured |
+| A and the mass ordering (12901) | inverted ordering (m₃ = 0): leptogenesis 12% and α pulled to 0, m_ββ = 22–48 meV (LEGEND-1000/nEXO signal predicted; Σ = 99 meV vs DESI); degeneracy at f_a instead of M_GUT changes nothing; T_RH window 2.5×10⁶–2.5×10¹⁰ GeV |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 
