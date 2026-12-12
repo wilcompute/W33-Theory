@@ -1,0 +1,47 @@
+{
+ "h0_a1mH": 3,
+ "h0_a1": 9,
+ "equivariant_up_to_scalar": true,
+ "cube_identity": true,
+ "blocks": [
+  {
+   "eigenvalue": "1",
+   "dims": [
+    4,
+    3
+   ],
+   "minors": [
+    "c4*c5*(c1 + sqrt(3)*I*c1 + 2*c3)/2",
+    "c4*c5*(c0 + sqrt(3)*I*c0 + 2*c2)/2",
+    "c4*(c0*c3 - c1*c2)",
+    "c5*(1 + sqrt(3)*I)*(c0*c3 - c1*c2)/2"
+   ]
+  },
+  {
+   "eigenvalue": "-1/2 + sqrt(3)*I/2",
+   "dims": [
+    4,
+    3
+   ],
+   "minors": [
+    "-c4*c5*(c1 - c3)",
+    "-c4*c5*(c0 - c2)",
+    "c4*(-1 + sqrt(3)*I)*(c0*c3 - c1*c2)/2",
+    "c5*(1 + sqrt(3)*I)*(c0*c3 - c1*c2)/2"
+   ]
+  },
+  {
+   "eigenvalue": "-1/2 - sqrt(3)*I/2",
+   "dims": [
+    4,
+    3
+   ],
+   "minors": [
+    "-c4*c5*(-c1 + sqrt(3)*I*c1 - 2*c3)/2",
+    "-c4*c5*(-c0 + sqrt(3)*I*c0 - 2*c2)/2",
+    "-c4*(1 + sqrt(3)*I)*(c0*c3 - c1*c2)/2",
+    "c5*(1 + sqrt(3)*I)*(c0*c3 - c1*c2)/2"
+   ]
+  }
+ ]
+}

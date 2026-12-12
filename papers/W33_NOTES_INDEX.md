@@ -85,3 +85,6 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | conifold no-go is a theorem at the Fermat point (minor factorisation at 3 primes + symbolic singularity over Q(w)) | analysis/explore_pass12888c_conifold_nogo_proof.py |
 | single-arrow nilpotency: deformed cubic = f0 + eps f1 exactly; equal-character F-flat => light generation exactly massless on that branch | papers/couplings_from_geometry (pass 12888 paragraph) |
 | parallel E6 cubic support = full <XXX,ZZZ> glue code (symmetric); family cubic = antisymmetric encoded strange state | analysis/explore_pass12888d_parallel_e6_glue_check.py |
+| conifold no-go at Fermat point proved in characteristic 0 (exact minors over Q(w)) | analysis/explore_pass12889a_exact_minor_factorisation.py |
+| correction: FS-proxy character 'degeneracy' (12886e) is basis-dependent, not physical | papers/couplings_from_geometry (pass 12889) |
+| second-order U(1)^2 rules: every diagonal mass entry reachable at order <= 2 on the D-flat ray; triple 5 singlet sector mirrors triple 0 | analysis/explore_pass12889b_second_order_rules_triple5_singlets.py |
