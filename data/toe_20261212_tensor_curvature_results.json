@@ -1,0 +1,28 @@
+{
+  "grid": 7,
+  "integer_gauge_checks": 10,
+  "physical_configuration_dof_per_nonzero_k": 2,
+  "nonlinear_potential": "lambda/4 sum (double curl h)_ij^4",
+  "scan": [
+    {
+      "step": 0.04,
+      "max_constraint_defect": 1.881819839236397e-14,
+      "max_relative_energy_error": 0.002203280088308036,
+      "initial_energy": 5.768378417961688
+    },
+    {
+      "step": 0.02,
+      "max_constraint_defect": 2.3282031329928824e-14,
+      "max_relative_energy_error": 0.0005510145077158144,
+      "initial_energy": 5.768378417961688
+    },
+    {
+      "step": 0.01,
+      "max_constraint_defect": 2.7306182996336323e-14,
+      "max_relative_energy_error": 0.00013779381336290574,
+      "initial_energy": 5.768378417961688
+    }
+  ],
+  "linear_dispersion": "omega^2=4 sum sin^2(k_i/2)",
+  "scope": "local positive quartic curvature on linear gauge constraints; no field-dependent ADM structure functions, nonlinear GR or derived Lorentz invariance"
+}

@@ -1,0 +1,227 @@
+{
+  "shared_shears": {
+    "M1": "(I+u E32)D(I+v E12)",
+    "M2": "(I+u E32)D(I+v E31)"
+  },
+  "illustrative_mass_ratios": {
+    "up": [
+      1.3e-05,
+      0.0073,
+      1.0
+    ],
+    "down": [
+      0.0011,
+      0.022,
+      1.0
+    ]
+  },
+  "ckm_first_order": [
+    {
+      "family_mass_order": [
+        0,
+        1,
+        2
+      ],
+      "pattern": "M1",
+      "left_coefficient": 0.00043094152945936416,
+      "right_coefficient": 0.051906140848602254,
+      "needed_left_shear": 95.14051720992492,
+      "needed_right_shear": 4.334747224924137
+    },
+    {
+      "family_mass_order": [
+        0,
+        1,
+        2
+      ],
+      "pattern": "M2",
+      "left_coefficient": 0.00043094152945936416,
+      "right_coefficient": 0.0011130013310038077,
+      "needed_left_shear": 95.14051720992492,
+      "needed_right_shear": 3.3243446318819743
+    },
+    {
+      "family_mass_order": [
+        0,
+        2,
+        1
+      ],
+      "pattern": "M1",
+      "left_coefficient": 0.00043094152945943875,
+      "right_coefficient": 0.0011130013310038077,
+      "needed_left_shear": 95.14051720990845,
+      "needed_right_shear": 3.3243446318819743
+    },
+    {
+      "family_mass_order": [
+        0,
+        2,
+        1
+      ],
+      "pattern": "M2",
+      "left_coefficient": 0.00043094152945943875,
+      "right_coefficient": 0.051906140848602254,
+      "needed_left_shear": 95.14051720990845,
+      "needed_right_shear": 4.334747224924137
+    },
+    {
+      "family_mass_order": [
+        1,
+        0,
+        2
+      ],
+      "pattern": "M1",
+      "left_coefficient": 1.209832464101743e-06,
+      "right_coefficient": 0.051906140848602254,
+      "needed_left_shear": 3058.2746866088746,
+      "needed_right_shear": 4.334747224924137
+    },
+    {
+      "family_mass_order": [
+        1,
+        0,
+        2
+      ],
+      "pattern": "M2",
+      "left_coefficient": 1.209832464101743e-06,
+      "right_coefficient": 0.029311042193859382,
+      "needed_left_shear": 3058.2746866088746,
+      "needed_right_shear": 1.3987902486998376
+    },
+    {
+      "family_mass_order": [
+        1,
+        2,
+        0
+      ],
+      "pattern": "M1",
+      "left_coefficient": 1.209832463988647e-06,
+      "right_coefficient": 0.029311042193859382,
+      "needed_left_shear": 3058.274686894764,
+      "needed_right_shear": 1.3987902486998376
+    },
+    {
+      "family_mass_order": [
+        1,
+        2,
+        0
+      ],
+      "pattern": "M2",
+      "left_coefficient": 1.209832463988647e-06,
+      "right_coefficient": 0.051906140848602254,
+      "needed_left_shear": 3058.274686894764,
+      "needed_right_shear": 4.334747224924137
+    },
+    {
+      "family_mass_order": [
+        2,
+        0,
+        1
+      ],
+      "pattern": "M1",
+      "left_coefficient": 0.0025030943274001105,
+      "right_coefficient": 0.0011130013310038077,
+      "needed_left_shear": 89.88874192116475,
+      "needed_right_shear": 3.3243446318819743
+    },
+    {
+      "family_mass_order": [
+        2,
+        0,
+        1
+      ],
+      "pattern": "M2",
+      "left_coefficient": 0.0025030943274001105,
+      "right_coefficient": 0.029311042193859382,
+      "needed_left_shear": 89.88874192116475,
+      "needed_right_shear": 1.3987902486998376
+    },
+    {
+      "family_mass_order": [
+        2,
+        1,
+        0
+      ],
+      "pattern": "M1",
+      "left_coefficient": 0.002503094327400035,
+      "right_coefficient": 0.029311042193859382,
+      "needed_left_shear": 89.88874192116747,
+      "needed_right_shear": 1.3987902486998376
+    },
+    {
+      "family_mass_order": [
+        2,
+        1,
+        0
+      ],
+      "pattern": "M2",
+      "left_coefficient": 0.002503094327400035,
+      "right_coefficient": 0.0011130013310038077,
+      "needed_left_shear": 89.88874192116747,
+      "needed_right_shear": 3.3243446318819743
+    }
+  ],
+  "min_needed_left_shear": 89.88874192116475,
+  "min_needed_right_shear": 1.3987902486998376,
+  "neutral": {
+    "heavy_rank": 3,
+    "light_doublet_dim": 3,
+    "light_singlet_dim": 6,
+    "det_C": "4*h1**2*h2**2*h3**2",
+    "nonzero_minor": [
+      [
+        0,
+        1,
+        4
+      ],
+      "-h3**3"
+    ],
+    "projected_dirac_rank": 3,
+    "nonzero_h_rank_lower": 1,
+    "rank3_majorana_scan": [
+      {
+        "v_over_M": 0.01,
+        "light_eigenvalues": [
+          -0.0002509370306066824,
+          -0.00017829036019850953,
+          -8.099344006271813e-05
+        ],
+        "leading": [
+          -0.0002510000000000001,
+          -0.00017832214765100665,
+          -8.100000000000002e-05
+        ],
+        "sterile_zeros": 3
+      },
+      {
+        "v_over_M": 0.001,
+        "light_eigenvalues": [
+          -2.5099936999249683e-06,
+          -1.7832182966465754e-06,
+          -8.099993438609935e-07
+        ],
+        "leading": [
+          -2.5099999999999997e-06,
+          -1.7832214765100673e-06,
+          -8.099999999999994e-07
+        ],
+        "sterile_zeros": 3
+      },
+      {
+        "v_over_M": 0.0001,
+        "light_eigenvalues": [
+          -2.5099999352804866e-08,
+          -1.7832214412225904e-08,
+          -8.099999855384026e-09
+        ],
+        "leading": [
+          -2.5100000000000003e-08,
+          -1.7832214765100674e-08,
+          -8.099999999999996e-09
+        ],
+        "sterile_zeros": 3
+      }
+    ]
+  },
+  "scope": "single computed singlet channel and shared diagonal kinetic metrics; first-order coefficients and supplied illustrative mass ratios; no full flavor fit; Majorana operator supplied, not derived or proton-safe proof"
+}
