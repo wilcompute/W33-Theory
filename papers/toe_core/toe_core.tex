@@ -1,0 +1,283 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\Wtt}{W(3,3)}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+
+\title{Couplings, Families and Flavour from $\Wtt$:\\ the core of a finite theory of everything}
+\author{W33 Theory collaboration}
+\date{11 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We model the universe as a finite quantum system built on the generalised quadrangle $\Wtt$ (40 points, 40 lines, 240 collinear pairs). This paper assembles the parts of the programme that form a single chain from that system to observable physics. Each claim is marked as exact, finite-field certified, numerical, or open. Material that is not part of the chain is kept in the companion archive paper.
+
+\emph{Couplings.} A finite-dimensional link cannot satisfy $[E,U]=U$ unitarily. Its closure gives $\alpha=1/(2\pi S)$, confirmed by Monte Carlo from $S=\tfrac12$ to $22$. On $\Wtt$, spin-one carriers form an exactly protected spin-$40$ collective rotor. Stepping it by the hypercharge quantum gives $\alpha_Y^{-1}=20\pi$, which Standard-Model running reaches at $\mu_*\simeq10^{16}$\,GeV. The $27$- and $26$-carrier links then give $\sin^2\theta_W(M_Z)=0.226$, $\alpha_s(M_Z)=0.114$ and $\alpha_{\rm em}^{-1}(M_Z)=127.0$.
+
+\emph{Unification group.} The points of $\Wtt$ are the $40$ trinifications $SU(3)^3\subset E_6$. Its lines partition the $72$ roots of $E_6$. Choosing a point is a $\Z_3$ Wilson-line vacuum, and lattice discriminant cancellation forces $E_8\supset E_6\times SU(3)$.
+
+\emph{Families.} On the Tian--Yau Calabi--Yau with its free $\Z_3$, there are balanced line-bundle sums that give exactly three families, one per line bundle, with no mirror families and five-brane-free anomaly cancellation. We compute the holomorphic family Yukawa coupling exactly by \v Cech cohomology. It is nonzero and is $GL_3^3$-equivalent to the Levi-Civita tensor $\epsilon_{abc}$ for every certified bundle. Its symmetry is $SL_3\times SL_3$: one factor is the complexified bundle group and the other contains the geometric $\Z_3$ as a cyclic shift. Consequences:
+\begin{itemize}
+\item in one texture class, exactly one up-type and one down-type generation are massless at tree level;
+\item the supersymmetric singlet vacuum protects this zero at first order;
+\item baryon number is an exact accidental symmetry of the superpotential;
+\item vector-like $\mathbf{27}+\overline{\mathbf{27}}$ pairs arise only where the free quotient acquires conifold points (a theorem at the Fermat point).
+\end{itemize}
+
+\emph{Gravity and cosmology.} A finite tensor block places the lattice scale at $\sim2\times10^{17}$\,GeV, consistent with $\mu_*$. A CP-symmetric hilltop dark energy predicts a thawing equation of state with no phantom crossing.
+\end{abstract}
+
+\tableofcontents
+
+%======================================================================
+\section{Thesis and the chain}
+%======================================================================
+An emergent theory must fix both the \emph{form} of the gauge and gravitational dynamics and their \emph{couplings}. With infinite-dimensional link Hilbert spaces the couplings are calibrations: the photon dispersion fixes only the ratio of two microscopic energies. Finite links remove this freedom. Finiteness forces an electric energy whose size is set by an integer. We take the integer, and much more, from the generalised quadrangle $\Wtt$.
+
+The argument is a chain, and each link of it is tested separately:
+\[
+\begin{aligned}
+&\Wtt\ \xrightarrow{\ \text{finite links}\ }\ \text{couplings},\qquad
+\Wtt\ \xrightarrow{\ \text{points}=\text{trinifications}\ }\ E_6\subset E_8,\\
+&E_8\ \xrightarrow{\ \text{compactification}\ }\ \text{three families}\ \xrightarrow{\ \text{cohomology}\ }\ \text{flavour}.
+\end{aligned}
+\]
+Gravity and dark energy close the chain at the lattice scale and today. Table~\ref{tab:status} lists every result used, with its status.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{>{\raggedright}p{6.6cm}>{\raggedright}p{3.6cm}>{\raggedright\arraybackslash}p{4.4cm}}
+\toprule
+result & status & method\\
+\midrule
+$\alpha=1/(2\pi S)$ for finite links & numerical (0.1\% at $S=8$) & Green's-function Monte Carlo\\
+spin-40 collective rotor on $\Wtt$ & exact (theorem) & interchange-process theorem\\
+$\alpha_Y^{-1}=20\pi$, $\mu_*\simeq1$--$1.4\times10^{16}$\,GeV & derived + SM running & one/two loops\\
+$\sin^2\theta_W=0.226$, $\alpha_s=0.114$ & prediction (2--4\% from data) & 27/26-carrier links\\
+points of $\Wtt$ $=$ trinifications of $E_6$ & exact & enumeration\\
+$E_8\supset E_6\times SU(3)$ forced & exact & lattice discriminants\\
+balanced three-family Tian--Yau bundles & exact cohomology & Koszul/K\"unneth, surjectivity\\
+anomaly cancellation without five-branes & exact & hidden $L'\oplus L'^{-1}$, slope zero\\
+family Yukawa nonzero, $\simeq\epsilon_{abc}$ & finite field, 2--3 primes & \v Cech/Massey on $S_x$\\
+$\epsilon$ for all certified bundles & finite field & monodromy, mirror, direct\\
+symmetry $SL_3\times SL_3$, $\Z_3$ = shift & exact & Lie algebra, $\Q(\omega)$\\
+massless generation in class A ($r=-1$) & finite field, 3 primes & invariant ratio\\
+first-order protection on the F-flat branch & finite field & $3\times60$ sampled points\\
+exact baryon number in class A & exact (selection rule) & $U(1)^2\times\Z_3$ characters\\
+$\overline{\mathbf{27}}$ only at conifold points (Fermat) & theorem, char.\ 0 & exact minors over $\Q(\omega)$\\
+same off the Fermat point & numerical (157 points) & continuation\\
+hidden $E_7$ confines & exact bound & cohomology bounds\\
+lattice scale $\sim2\times10^{17}$\,GeV & derived & finite tensor block\\
+thawing dark energy, $w\ge-1$ & fit + prediction & DESI DR2 BAO\\
+\bottomrule
+\end{tabular}
+\caption{Status of the results that make up the chain.}\label{tab:status}
+\end{table}
+
+%======================================================================
+\section{The finite system}
+%======================================================================
+$\Wtt$ is the generalised quadrangle of order $3$. It has $40$ points and $40$ lines, with four points per line and four lines per point, and $240$ collinear pairs. Its automorphism group is $PSp(4,3)$ of order $25920$, whose double extension is the Weyl group $W(E_6)$. The collinearity graph is $\mathrm{SRG}(40,12,2,4)$. The symplectic form $\Wtt$ and the orthogonal form $Q(4,3)$ are point--line duals with the same collinearity data. In the complex realisation, the $40$ points are the Witting rays of $\mathbb C^4$, whose $240$ phase lifts in the Eisenstein gauge form the $E_8$ root system. This is the second appearance of $E_8$ below.
+
+Gauge fields and geometry are long-wavelength collective phenomena of a lattice of finite links. Conventions: plaquette coupling $J=4$, lattice units, $\hbar=c=1$, $\alpha=g^2/4\pi$ with $V(r)\to\alpha/r$.
+
+%======================================================================
+\section{Couplings from finite links}\label{sec:couplings}
+%======================================================================
+\paragraph{The coupling law.} A link of dimension $d=2S+1$ cannot carry a unitary $U$ with $[E,U]=U$. The affine closure $[U,U^\dagger]\propto E$ selects the spin ladder, whose unitarity defect is quadratic in the electric flux. For pure ring exchange this defect is the electric energy. The plaquette Debye--Waller factor cancels from the coupling, giving
+\begin{equation}
+\alpha=\frac1{2\pi S}=\frac1{\pi(d-1)}.
+\end{equation}
+Green's-function Monte Carlo with a photon-Jastrow guide confirms this from $S=\tfrac12$ to $S=22$, to $0.1\%$ at $S=8$ on $8^3$ lattices. A direct measurement of the photon speed confirms the Debye--Waller structure. The induced term follows the curvature of the link phase space, so $1/\alpha$ is the circumference of the link's phase-space sphere. On a general lattice $\alpha=\sqrt{z_p}/(4\pi S)$. For $SU(2)$ quantum links $\alpha_s=2/[\pi\sqrt{n(n+3)}]$.
+
+\paragraph{The $\Wtt$ rotor and the hypercharge coupling.} Spin-one carriers with isotropic exchange on the $240$ edges of $\Wtt$ form an exactly protected collective rotor of spin $40$. Its ground multiplet has dimension $81=3^4$ and gap $10J$. The proof represents each spin-one by a symmetric pair of spin-halves and applies the Caputo--Liggett--Richthammer interchange-process theorem on the doubled graph. The rotor is a native spin-$40$ link. Stepping it by the doublet hypercharge $\tfrac12$ gives
+\begin{equation}
+\alpha_Y^{-1}=2\pi\cdot40\cdot\left(\tfrac12\right)^2=20\pi=62.83.
+\end{equation}
+
+\paragraph{The unification scale.} Standard-Model running from $M_Z$ reaches $\alpha_Y^{-1}=62.83$ at $\mu_*=1.4\times10^{16}$\,GeV at one loop and $1.0\times10^{16}$\,GeV at two loops. There $\alpha_2^{-1}\simeq46$ and $\alpha_3^{-1}\simeq45$ agree to $1.4\%$. The result is rigid. Spin-half carriers, or any other hypercharge quantum, put the matching scale below $M_Z$ or above $M_{\rm Pl}$.
+
+\paragraph{Non-abelian couplings.} The $SU(2)$ value corresponds to a rank-$27.6$ link. An $SO(5)$-vector rotor on the $27$ points not collinear with a given point realises the rank-$27$ link exactly. The colour link lives on the $26$-vertex incidence graph of their plane at infinity, $PG(2,3)$. With $\alpha_Y(M_Z)$ as the only input, the geometry gives
+\begin{equation}
+\sin^2\theta_W(M_Z)=0.2257,\qquad\alpha_s(M_Z)=0.1135,\qquad\alpha_{\rm em}^{-1}(M_Z)=127.03.
+\end{equation}
+The measured values are $0.2312$, $0.118$ and $127.95$. The deviations of $2.4\%$ and $4\%$ are within the size expected from the $E_6$-breaking thresholds at $\mu_*$, which are not yet computed. Reducing them is the first open problem of this sector.
+
+%======================================================================
+\section{$E_6$ from the quadrangle, and $E_8$}\label{sec:e6}
+%======================================================================
+\begin{proposition}[exact enumeration]
+The $40$ trinification subalgebras $SU(3)^3\subset E_6$ have $Q(4,3)$ as their disjointness geometry:
+\begin{itemize}
+\item the points are the trinifications;
+\item collinearity is disjointness of their root systems;
+\item the $40$ lines (maximal cliques of size $4$) are exactly the partitions of the $72$ roots of $E_6$ into four trinifications.
+\end{itemize}
+For a point $p$, its $12$ neighbours lie in the coset roots $(\mathbf3,\mathbf3,\mathbf3)\oplus\text{c.c.}$, and $p^\perp/p$ is the plane $PG(2,3)$.
+\end{proposition}
+
+\paragraph{The vacuum is a $\Z_3$ Wilson line.} Breaking $E_6\to SU(3)_C\times SU(3)_L\times SU(3)_R$ selects a point. Since $SU(3)^3$ has maximal rank, it is the centraliser of a torus element. Among the $3^6$ order-$3$ torus elements, exactly $80$ adjoint actions have centraliser $A_2^3$, realising all $40$ trinifications twice. The residual Weyl symmetry splits $\Wtt$ into the classes $\{p\}$, $12$ and $27$, which fixes the carrier assignment of the coupling links (40, 27, 26).
+
+\paragraph{$E_8$ is forced.} The $E_6$ root lattice built from the quadrangle has determinant $3$. Its minimal primitive embedding in an even unimodular lattice has rank $8$, with orthogonal complement $A_2$. Hence
+\begin{equation}
+E_8\supset E_6\times SU(3),\qquad \mathbf{248}=(\mathbf{78},\mathbf1)+(\mathbf1,\mathbf8)+(\mathbf{27},\mathbf3)+(\overline{\mathbf{27}},\bar{\mathbf3}).
+\end{equation}
+In lattice language $E_6=A_2^3$ glued by the ternary repetition code, and $E_8=A_2^4$ glued by the tetracode. The fourth $A_2$ is the $SU(3)$ that becomes the structure group of the internal bundle below. The $\mathbf{27}$ weights sit in the even-permutation glue classes and the $\overline{\mathbf{27}}$ weights in the odd ones, with inner products $\{-\tfrac23,\tfrac13,\tfrac43\}$.
+
+\paragraph{Three families.} Each line through the vacuum carries a geometric $S_3\supset\Z_3$ permuting three heavy trinifications. In the heterotic $E_8\times E_8$ string on $T^6/\Z_3$ with two Wilson lines preserving $SU(3)^3$, we computed the exact massless spectrum. It has exactly three net trinification families, one from each of the three fixed points of an affine line of $AG(3,3)$, permuted by $AGL(1,3)\cong S_3$. On a smooth Calabi--Yau the same structure is realised by the bundle of Sec.~\ref{sec:ty}, and there the family Yukawa coupling can be computed.
+
+%======================================================================
+\section{Families and flavour on the Tian--Yau manifold}\label{sec:ty}
+%======================================================================
+\subsection{Geometry and bundles}
+Let $S_x,S_y\subset\mathbb P^3$ be Fermat cubic surfaces. Let $X\subset S_x\times S_y$ be cut out by the bilinear equation $p=x_0y_0+2x_1y_1+3x_2y_3+4x_3y_2$, with the free $\Z_3$ action $g:x\mapsto\mathrm{diag}(1,1,\omega,\omega^2)x$, and the same on $y$. Then $X/\Z_3$ is the Tian--Yau manifold, with $(h^{1,1},h^{2,1})=(6,9)$. We take $V=L_1\oplus L_2\oplus L_3$ with $\sum c_1(L_i)=0$, structure group $S(U(1)^3)$, unbroken $E_6\times U(1)^2$. The invariant Picard lattice is built from the $27$ lines on each surface.
+
+\begin{proposition}[balanced bundles]
+Within $|c_1|\le3$ there are nine triples, $L_1=(-2,-3,-2\,|\,1,1,1)$, $L_2=(1,0,1\,|\,{-1},{-1},{-1})$, $L_3=(1,3,1\,|\,0,0,0)$ among them, such that:
+\begin{itemize}
+\item each $L_i$ has cover cohomology $(0,3,0,0)$, i.e.\ exactly one $\mathbf{27}$ per line bundle on the quotient and no $\overline{\mathbf{27}}$;
+\item all slopes vanish on an open set of ample Kähler classes;
+\item $c_2(X)-c_2(V)$ is effective.
+\end{itemize}
+A hidden bundle $L'\oplus L'^{-1}$ in $E_8'$ cancels the five-brane class exactly ($36$ choices) and is slope-zero at a common ample class. Up to $W(E_6)$ monodromy and the $x\leftrightarrow y$ mirror, the nine triples form two classes.
+\end{proposition}
+The hidden $E_7$ has at most two $\mathbf{56}$'s, so its one-loop coefficient is $b\in\{54,48,42\}$ and it always confines. A naive estimate gives $m_{3/2}\sim10^{7}$--$10^{8}$\,GeV.
+
+\subsection{The family Yukawa coupling}
+Because the families come from different $L_i$, the coupling $\mathbf{27}_1\mathbf{27}_2\mathbf{27}_3$ is $U(1)^2$-neutral, so the selection rule that killed earlier constructions is lifted. The projection $X\to S_x$ is a plane-cubic fibration with $R^1\pi_*\mathcal O_X=K_{S_x}$. It reduces the ambient Yukawa integral to a Massey product on $S_x$,
+\begin{equation}
+\lambda=\Big\langle\textstyle\sum_k s'_k\,e_k,\ \theta\Big\rangle_{S_x},\qquad\delta e_k=x_k\,c(\varphi).
+\end{equation}
+We evaluate it in \v Cech cohomology on $\{x_k\neq0\}$, with sections represented as polynomials vanishing on configurations of lines. Validation:
+\begin{itemize}
+\item the ideal dimensions reproduce the del Pezzo $h^0$ in all degrees used;
+\item the Serre pairing is the identity;
+\item the residue trace kills coboundaries;
+\item results agree at several pole orders and modulo $10009$, $10039$ and $10069$.
+\end{itemize}
+
+\begin{theorem}[Levi-Civita Yukawa]
+For every certified balanced bundle, the cover Yukawa tensor has six nonzero entries $\pm3\omega^k$, all flattenings of rank $3$, and identically vanishing slice determinants. It is $GL_3^3$-equivalent to $\epsilon_{abc}$ (exact over $\Q(\omega)$). The stabiliser of the family cubic $\det[\nu_1|\nu_2|\nu_3]$ is $\mathfrak{sl}_3\oplus\mathfrak{sl}_3$, the structure algebra of the Jordan algebra $M_3(\mathbb C)$. The family-mixing factor has the bundle's $U(1)^2$ as its Cartan, so it is the complexified bundle $SU(3)$. The other factor contains the geometric $\Z_3$, which acts as the cyclic shift on all three family slots. The $\Z_3$ characters are Pontryagin dual to the $A_2$ glue classes.
+\end{theorem}
+Thus the gauge cubic of $E_6$ and the family cubic are the determinants of the octonionic and complex cubic Jordan algebras respectively. Restricted to one trinification channel, the combined gauge$\times$family symmetry is exactly the product of the two, with no enhancement.
+
+On the quotient, each family space is the regular representation of $\Z_3$. For $6$ of the $9$ equivariant structures with trivial determinant, the quotient coupling is nonzero.
+
+\subsection{Textures, the massless generation and baryon number}
+An order-$3$ Wilson line in the centre of $SU(3)^3$ gives block charges that are a permutation of $(0,1,2)$. Every block $Q,L,R$ of every family survives once, giving three trinification families, one per $L_i$. $U(1)^2$ forces the quark mass matrices $M_{ac}=\sum_b y_{abc}\langle L_b\rangle$ to have zero diagonal. Over the $54$ Wilson-line and linearisation choices there are two classes:
+\begin{itemize}
+\item \textbf{Class A} (18 cases): all six $QLR$ couplings and nothing else.
+\item \textbf{Class B} (36 cases): three cyclic $QLR$ couplings plus $QQQ$, $LLL$, $RRR$.
+\end{itemize}
+In class A, $r=(y_{123}y_{231}y_{312})/(y_{132}y_{213}y_{321})$ is invariant under every holomorphic and Kähler rescaling. It equals $-1$ exactly, which is the quotient shadow of $\epsilon$. Hence
+\begin{equation}
+\det M=v_1v_2v_3\,y_{132}y_{213}y_{321}(1+r)=0
+\end{equation}
+for all Higgs VEVs. One up-type and one down-type generation are exactly massless at tree level, with the null direction along $\langle H\rangle$ in family space. In class A the $QLR$ terms conserve $B(Q)=\tfrac13$, $B(L)=0$, $B(R)=-\tfrac13$. Every $U(1)^2$-neutral singlet monomial has trivial $\Z_3$ character. Hence $QQQ$ and $RRR$ stay forbidden at all orders in the singlet VEVs, and \emph{baryon number is an exact accidental symmetry of the class-A superpotential}. Gauge-mediated decay through the $E_6/SU(3)^3$ vectors remains (Sec.~\ref{sec:predictions}). The exotic triplets get their mass $DSD^c$ from the same tensor, so one exotic triplet is also massless at tree level, along $\langle S\rangle$. If the light quark and this triplet are lifted by the same mechanism, then $m_D/\langle S\rangle\sim m_u/v_u$. LHC pair-production bounds ($m_D\gtrsim1.7$\,TeV) then require a trinification-breaking scale $\langle S\rangle\gtrsim10^{8}$\,GeV.
+
+\subsection{Vacuum}
+\begin{lemma}[D-flatness]
+In the $\mathbf{27}$ the two Standard-Model singlets have $U(1)_\psi$ charges $+1$ and $+4$. $U(1)_\psi$ lies in every rank-$6$ Wilson-line subgroup. So no SM-preserving VEV built from $\mathbf{27}$'s alone is D-flat.
+\end{lemma}
+The singlets $\mathbf1_{12},\mathbf1_{23},\mathbf1_{31}$ exist, with dimensions $(8,8,2)$ on the quotient. Their charges sum to zero, so the visible $U(1)^2$ D-terms vanish on a ray. We computed the singlet cubic. All nine quotient pencils are degenerate, with explicit points where every F-term vanishes and all three VEVs are nonzero. This is a supersymmetric branch on which $U(1)^2$ breaks and the bundle becomes a stable non-split $SU(3)$ bundle.
+
+On this branch the first-order shift of $\det M$ is governed by a single Higgs-independent functional $\delta_0$, and it vanishes at every sampled F-flat point. With a single singlet VEV the deformation is nilpotent, and in the equal-character block the deformed cubic is exactly unchanged. The selection rules allow $m_1/m_2\sim\epsilon^2$ at second order; the coefficient is open.
+
+\begin{theorem}[no vector-like pairs off conifold points; Fermat point]
+On the six-parameter family of $\Z_3$-invariant bilinear equations, $h^1(X,L_1)$ jumps exactly when either:
+\begin{itemize}
+\item the $(x_0,x_1)(y_0,y_1)$ block factorises as $(x_0+\zeta x_1)(c_0y_0+c_1y_1)$ with $\zeta^3=1$; or
+\item $c_4c_5=0$ and $c_0c_3=c_1c_2$.
+\end{itemize}
+In the first case the three fixed pairs lie on $X$ as ordinary double points with $\Z_3$ weights $(1,1,2,2)$. In the second, $X$ is singular elsewhere. The proof uses exact minors over $\Q(\omega)$ and a symbolic Jacobian.
+\end{theorem}
+The statement persists at all $157$ numerical jump points across eight invariant cubic deformations. The $\overline{\mathbf{27}}$ fields that a D-flat Standard-Model vacuum needs therefore do not come from complex-structure jumps of this bundle on a smooth free quotient. Supplying them is the main open problem of the vacuum.
+
+\subsection{Kähler sector}
+Up to Kähler factors, the class-A masses are the singular values of $D_Q(\epsilon\cdot\tilde v)D_R$, with $D_Q$ and $D_R$ diagonal and positive. Without splitting they are $(0,m,m)$. A hierarchy needs
+\begin{equation}
+\Big(\frac{K^Q_{\max}}{K^Q_{\min}}\Big)\Big(\frac{K^R_{\max}}{K^R_{\min}}\Big)\ \ge\ \Big(\frac{m_3}{m_2}\Big)^2,
+\end{equation}
+which is $\approx7.8\times10^4$ for up-type and $\approx2.7\times10^3$ for down-type quarks. By the localisation formula of Blesneag et al., these ratios are ratios of quadratic forms in the Kähler moduli. The slope-zero class lies at distance $0.004$ from $12$ curve walls, and the supersymmetric slope-zero locus reaches that wall. The hierarchy is therefore a modulus, provided the relevant forms vanish there. Computing them is open.
+
+%======================================================================
+\section{The mirror family and $E_7$}
+%======================================================================
+The same $E_8$ contains $E_7\supset\mathrm{Spin}(12)\times SU(2)$, with $SU(2)$ inside the family $SU(3)$. Its coset is one family's $\mathbf{16}$ together with its mirror. The unique Spin(10)-invariant quartic is the $\mathbf{10}$-exchange of the $E_6$ cubic. It gaps the mirror symmetrically, with a rigorous on-site gap, so the lattice-regularisation mirror is removed by the dynamics that the cubic already contains.
+
+%======================================================================
+\section{Gravity}
+%======================================================================
+A tensor mode carried by a collective spin-$S$ block has $[h,\pi]=i(1-n/S)$, the same unitarity defect as the gauge links. Its spectrum is exact and its field is bounded by $\sqrt S$. Matching the block range to an order-one metric excursion, for the $\Wtt$ spin $S=40$, gives a lattice spacing $a=63\,l_p$, i.e.\ $1.9\times10^{17}$\,GeV. The gravitational and gauge routes thus place the lattice scale in the same window, $10^{16}$--$10^{17}$\,GeV. Five independently normalised probes agree on the gravitational coupling to $2.4\times10^{-4}$. The constraints must be imposed exactly: energy penalties give $\omega\propto|p|^3$. The massless spectrum of the explicit $\Z_3$ model induces a Newton term at a cutoff $0.96\,\bar M_P$.
+
+%======================================================================
+\section{Dark energy}
+%======================================================================
+Take the dark energy to be a pseudo-Goldstone field with $V=\Lambda^4[1+\cos(\phi/f)]$. CP fixes the vacuum angle at $0$ or $\pi$, and the CP-symmetric point $\theta=\pi$ is a hilltop. For $f\sim M_p$, $m\sim H_0$, so the roll starts now. Against the DESI DR2 BAO distances the model improves on $\Lambda$CDM ($\Delta\chi^2=-1.8$, $f=0.7M_p$). It predicts a thawing equation of state $w_a\simeq-(1.5\text{--}2)(1+w_0)$ with $w\ge-1$ at all times.
+
+%======================================================================
+\section{Predictions and falsifiers}\label{sec:predictions}
+%======================================================================
+\begin{enumerate}
+\item $\sin^2\theta_W(M_Z)=0.2257$, $\alpha_s(M_Z)=0.1135$, $\alpha_{\rm em}^{-1}(M_Z)=127.03$ before $E_6$ thresholds. A threshold computation that cannot close the $2$--$4\%$ gaps falsifies the carrier assignment.
+\item Gauge-mediated proton decay $p\to e^+\pi^0$ through the $E_6/SU(3)^3$ vectors at $M_V\simeq6.7\times10^{15}$\,GeV, with $\tau\sim2\times10^{35}$\,yr (range $5\times10^{33}$--$7\times10^{36}$). There is no superpotential (dimension-five) channel in class A.
+\item The lightest up- and down-type quarks are massless at tree level and are lifted at second order in the singlet VEVs. A class-A vacuum in which they are lifted at first order is excluded by the protection theorem.
+\item The trinification-breaking scale lies above $\sim10^{8}$\,GeV (exotic-triplet bound).
+\item Seesaw neutrino masses from right-handed neutrinos at $M_H\simeq9\times10^{13}$\,GeV: the atmospheric scale needs $y\simeq0.38$.
+\item Dark energy is thawing with no phantom crossing. DESI DR3, Euclid and Rubin test this directly.
+\item Laboratory: finite-link $U(1)$ simulators have $\alpha=1/[\pi(d-1)]$, and spin-$S$ quantum spin ice has $\alpha\to0.195/S$.
+\end{enumerate}
+
+%======================================================================
+\section{Open problems}
+%======================================================================
+\begin{enumerate}
+\item $E_6$-breaking thresholds at $\mu_*$, and a dynamical derivation of the $40/27/26$ carrier assignment from one $\Wtt$ Hamiltonian.
+\item A source of $\overline{\mathbf{27}}$ fields (or another D-flat mechanism) for the Standard-Model vacuum, compatible with the conifold theorem.
+\item The second-order light-generation mass, which needs Massey products of Koszul type-2 classes.
+\item Harmonic representatives and the HYM metric for the Kähler factors near the slope-zero wall.
+\item The induced gravitational kinetic term beyond harmonic order, and the closure of the constraint algebra at finite spacing.
+\end{enumerate}
+
+\section*{Reproducibility}\sloppy
+Every number is regenerated by scripts in \texttt{analysis/}, with outputs in \texttt{data/} and tests in \texttt{tests/test\_toe\_pass12811.py}.
+\begin{itemize}
+\item Couplings and unification: \texttt{explore\_pass12798\_linkdim.py}, \texttt{explore\_pass12801\_bridge.py}.
+\item $E_6$ dictionary: \texttt{explore\_pass12805\_e6\_trinification.py}.
+\item Gravity and dark energy: \texttt{explore\_pass12801\_centre\_gravity.py}, \texttt{explore\_pass12801\_desi\_fit.py}.
+\item Balanced bundles: \texttt{explore\_pass12882[a--f]}.
+\item Yukawa computation: \texttt{explore\_pass12883[a--f]}.
+\item Singlets, protection and conifold points: \texttt{explore\_pass12884[a--j]}, \texttt{12885}--\texttt{12891}.
+\item Leptoquark bound: \texttt{explore\_pass12892a}.
+\end{itemize}
+The companion archive paper \texttt{papers/couplings\_from\_geometry} contains the full derivations and all side results.
+
+\section*{References}
+\small
+\begin{enumerate}
+\item G.~Tian and S.-T.~Yau, \emph{Three-dimensional algebraic manifolds with $c_1=0$ and $\chi=-6$}, in Mathematical Aspects of String Theory (1987).
+\item B.~R.~Greene, K.~H.~Kirklin, P.~J.~Miron and G.~G.~Ross, \emph{A three-generation superstring model}, Nucl.\ Phys.\ B278 (1986) 667.
+\item P.~Caputo, T.~M.~Liggett and T.~Richthammer, \emph{Proof of Aldous' spectral gap conjecture}, J.\ Amer.\ Math.\ Soc.\ 23 (2010) 831.
+\item E.~I.~Buchbinder, A.~Constantin, A.~Lukas et al., \emph{Holomorphic Yukawa couplings in heterotic string theory}, arXiv:1512.05322; \emph{Holomorphic Yukawa couplings for complete intersection Calabi--Yau manifolds}, arXiv:1607.03461.
+\item S.~Blesneag, E.~I.~Buchbinder, A.~Constantin, A.~Lukas and E.~Palti, \emph{Matter field Kähler metric in heterotic string theory from localisation}, JHEP 04 (2018) 139, arXiv:1801.09645.
+\item A.~Strominger, \emph{Massless black holes and conifolds in string theory}, Nucl.\ Phys.\ B451 (1995) 96.
+\item J.~C.~Baez, \emph{The octonions}, Bull.\ AMS 39 (2002) 145, arXiv:math/0105155; J.~M.~Landsberg and L.~Manivel, \emph{The projective geometry of Freudenthal's magic square}, arXiv:math/9908039.
+\item J.~H.~Conway and N.~J.~A.~Sloane, \emph{Sphere Packings, Lattices and Groups}, Springer.
+\item DESI Collaboration, DR2 BAO results (2025), arXiv:2503.14738.
+\item CMS Collaboration, CMS-PAS-EXO-24-019 (2026); ATLAS Collaboration, arXiv:2507.18295.
+\end{enumerate}
+\end{document}

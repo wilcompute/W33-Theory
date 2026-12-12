@@ -1296,3 +1296,13 @@ def test_pass12891_baryon_number_classA():
     a = load("explore_pass12891a_baryon_number_proton.json")
     assert (a["cases"], a["classA"], a["classA_B_conserved"], a["classB_B_violated"]) == (54, 18, 18, 36)
     assert a["QQQ_forbidden_to_all_orders_in_classA"] and a["massless_D_along_S_direction"] and a["classA_D_mass_det_max"] < 1e-12
+
+
+def test_pass12892_leptoquark_scale_and_core_paper():
+    import os
+    a = load("explore_pass12892a_leptoquark_scale_bound.json")
+    assert 5e7 < a["S_min_GeV_by_kappa"]["1.0"] < 1e9
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    tex = open(os.path.join(root, "papers", "toe_core", "toe_core.tex"), encoding="utf-8").read()
+    for key in ("Levi-Civita Yukawa", "baryon number is an exact accidental symmetry", "Predictions and falsifiers"):
+        assert key in tex
