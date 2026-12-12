@@ -1,0 +1,59 @@
+{
+ "conformal_rows": [
+  {
+   "N": 1,
+   "M_GeV": 68498237027.48615,
+   "m_a_ueV": 83.06783133289672,
+   "Mt_0.118": 172.50539414186693,
+   "Mt_0.1183": 172.6136513444634
+  },
+  {
+   "N": 2,
+   "M_GeV": 57599921967.61236,
+   "m_a_ueV": 98.78485604892674,
+   "Mt_0.118": 172.55251095146818,
+   "Mt_0.1183": 172.66062704184367
+  },
+  {
+   "N": 3,
+   "M_GeV": 52047404897.705246,
+   "m_a_ueV": 109.32341412954617,
+   "Mt_0.118": 172.58063106019756,
+   "Mt_0.1183": 172.68866377243396
+  },
+  {
+   "N": 4,
+   "M_GeV": 48435567901.458916,
+   "m_a_ueV": 117.47565366790327,
+   "Mt_0.118": 172.6008370546115,
+   "Mt_0.1183": 172.7088282978818
+  },
+  {
+   "N": 6,
+   "M_GeV": 43766476201.73896,
+   "m_a_ueV": 130.00818191924532,
+   "Mt_0.118": 172.62967948161096,
+   "Mt_0.1183": 172.73756481876472
+  },
+  {
+   "N": 9,
+   "M_GeV": 39547475586.833916,
+   "m_a_ueV": 143.87770434313907,
+   "Mt_0.118": 172.6589533658473,
+   "Mt_0.1183": 172.76674199302053
+  },
+  {
+   "N": 12,
+   "M_GeV": 36803072946.3293,
+   "m_a_ueV": 154.60665494693467,
+   "Mt_0.118": 172.67998885672088,
+   "Mt_0.1183": 172.78772974773835
+  }
+ ],
+ "Mt_range": [
+  172.50539414186693,
+  172.78772974773835
+ ],
+ "sign": "xi < 0 (conformal -1/6 in this convention) lowers the Higgs mass-squared: EW-breaking direction (inference, not stated in 2504.17846)",
+ "verdict": "Conformal Higgs (xi = -1/6) with N = 1-12 heavy Dirac equivalents predicts M_t = 172.51-172.79 GeV and, if the heavy sector is the PQ sector, m_a = 83-155 ueV. The band spans both top-mass readings (direct 172.56, toponium 172.80), so today it discriminates nothing; FCC-ee (40 MeV) would test it and, inside it, read off N (M_t moves ~0.18 GeV per decade of N). Below 172.45 or above 172.85 GeV the conformal reading needs N < 1 or N > 12. Sign is an inference; lambda(M) = 0 is still imposed, not derived."
+}
