@@ -32,10 +32,10 @@ We model the universe as a finite quantum system built on the generalised quadra
 
 \emph{Families.} On the Tian--Yau Calabi--Yau with its free $\Z_3$, there are balanced line-bundle sums that give exactly three families, one per line bundle, with no mirror families and five-brane-free anomaly cancellation. We compute the holomorphic family Yukawa coupling exactly by \v Cech cohomology. It is nonzero and is $GL_3^3$-equivalent to the Levi-Civita tensor $\epsilon_{abc}$ for every certified bundle. Its symmetry is $SL_3\times SL_3$: one factor is the complexified bundle group and the other contains the geometric $\Z_3$ as a cyclic shift. Consequences:
 \begin{itemize}
-\item in one texture class, exactly one up-type and one down-type generation are massless at tree level;
-\item the supersymmetric singlet vacuum protects this zero at first order;
-\item baryon number is an exact accidental symmetry of the superpotential;
-\item vector-like $\mathbf{27}+\overline{\mathbf{27}}$ pairs arise only where the free quotient acquires conifold points (a theorem at the Fermat point).
+\item a \emph{lepton--baryon dichotomy}: superpotential charged-lepton masses occur exactly when the baryon-number-violating $QQQ$, $RRR$ couplings do, to all orders in the singlets. The observed leptons therefore select the B-violating texture class, which forces the exotic triplets, and with them trinification breaking, close to the unification scale;
+\item in the other class, baryon number is exact and one quark generation is exactly massless, but so are the charged leptons;
+\item vector-like $\mathbf{27}+\overline{\mathbf{27}}$ pairs arise only where the free quotient acquires conifold points (a theorem at the Fermat point). With them, a D- and F-flat Standard-Model vacuum exists;
+\item matching the link couplings requires the superpartners above $\sim10^{11}$\,GeV.
 \end{itemize}
 
 \emph{Gravity and cosmology.} A finite tensor block places the lattice scale at $\sim2\times10^{17}$\,GeV, consistent with $\mu_*$. A CP-symmetric hilltop dark energy predicts a thawing equation of state with no phantom crossing.
@@ -83,6 +83,10 @@ same off the Fermat point & numerical (157 points) & continuation\\
 hidden $E_7$ confines & exact bound & cohomology bounds\\
 lattice scale $\sim2\times10^{17}$\,GeV & derived & finite tensor block\\
 thawing dark energy, $w\ge-1$ & fit + prediction & DESI DR2 BAO\\
+lepton masses $\Leftrightarrow$ $QQQ/RRR$ (all orders) & exact (selection rule) & $\Z_3$ characters, 54 cases\\
+D/F-flat SM vacuum given two vector-like families & exact (cubic order) & D-terms, mixed determinants\\
+minimal LLL sector: active $\nu$ at the EW scale & numerical (robust) & neutral mass matrix\\
+superpartners above $10^{11}$\,GeV for link matching & derived (one loop) & SM/MSSM running\\
 \bottomrule
 \end{tabular}
 \caption{Status of the results that make up the chain.}\label{tab:status}
@@ -159,7 +163,7 @@ Within $|c_1|\le3$ there are nine triples, $L_1=(-2,-3,-2\,|\,1,1,1)$, $L_2=(1,0
 \end{itemize}
 A hidden bundle $L'\oplus L'^{-1}$ in $E_8'$ cancels the five-brane class exactly ($36$ choices) and is slope-zero at a common ample class. The Yukawa computation below was done directly for triples $0,1,2,3,5$; the remaining four are their $x\leftrightarrow y$ mirrors (the same holomorphic data on the transposed threefold).
 \end{proposition}
-The hidden $E_7$ has at most two $\mathbf{56}$'s, so its one-loop coefficient is $b\in\{54,48,42\}$ and it always confines. A naive estimate gives $m_{3/2}\sim10^{7}$--$10^{8}$\,GeV.
+The hidden $E_7$ has at most two $\mathbf{56}$'s, so its one-loop coefficient is $b\in\{54,48,42\}$ and it always confines. A naive estimate gives $m_{3/2}\sim10^{7}$--$10^{8}$\,GeV. This conflicts with the coupling sector. With MSSM content above a scale $m_S$ (the coset vectors as massive $N=1$ vector multiplets, the doublets as chiral superfields), the three link conditions have a solution only for $m_S\gtrsim10^{11}$\,GeV (one loop). For $m_S=10^{11}$\,GeV, $\mu_*=10^{17.1}$\,GeV. Producing $m_{3/2}\gtrsim10^{11}$\,GeV by hidden $E_7$ condensation requires $\alpha_{\rm hid}^{-1}(\mu_*)\simeq17$--$22$, about twice the visible coupling. Unequal wall couplings of this size occur in strongly coupled heterotic M-theory, but their sign is model-dependent. Supersymmetry is therefore broken at a high scale, and the low-energy theory below $\sim10^{11}$\,GeV is the non-supersymmetric Standard Model plus whatever the vacuum leaves light.
 
 \subsection{The family Yukawa coupling}
 Because the families come from different $L_i$, the coupling $\mathbf{27}_1\mathbf{27}_2\mathbf{27}_3$ is $U(1)^2$-neutral, so the selection rule that killed earlier constructions is lifted. The projection $X\to S_x$ is a plane-cubic fibration with $R^1\pi_*\mathcal O_X=K_{S_x}$. It reduces the ambient Yukawa integral to a Massey product on $S_x$,
@@ -193,6 +197,17 @@ In class A, $r=(y_{123}y_{231}y_{312})/(y_{132}y_{213}y_{321})$ is invariant und
 \end{equation}
 for all Higgs VEVs. One up-type and one down-type generation are exactly massless at tree level, with the null direction along $\langle H\rangle$ in family space. In class A the $QLR$ terms conserve $B(Q)=\tfrac13$, $B(L)=0$, $B(R)=-\tfrac13$. Every $U(1)^2$-neutral singlet monomial has trivial $\Z_3$ character. Hence $QQQ$ and $RRR$ stay forbidden at all orders in the singlet VEVs, and \emph{baryon number is an exact accidental symmetry of the class-A superpotential}. Gauge-mediated decay through the $E_6/SU(3)^3$ vectors remains (Sec.~\ref{sec:predictions}). The exotic triplets get their mass $DSD^c$ from the same tensor, so one exotic triplet is also massless at tree level, along $\langle S\rangle$. If the light quark and this triplet are lifted by the same mechanism, then $m_D/\langle S\rangle\sim m_u/v_u$. LHC pair-production bounds ($m_D\gtrsim1.7$\,TeV) then require a trinification-breaking scale $\langle S\rangle\gtrsim10^{8}$\,GeV.
 
+\paragraph{The lepton--baryon dichotomy.} In trinification all charged-lepton and Dirac-neutrino masses ($ee^cH_d$, $\nu\nu^cH_u$, all three fields in the $L$ block) come from $\det L$. Quark masses come from $\operatorname{tr}QLR$. Baryon number is violated by $\det Q$ and $\det R$. In every one of the $54$ cases, $LLL$ is allowed exactly when $QQQ$ is, and exactly when $RRR$ is. Since every neutral singlet monomial has trivial character, this equivalence holds to all orders in the singlets.
+\begin{itemize}
+\item \textbf{Class A} has exactly massless charged leptons in the superpotential, so the observed lepton masses select \textbf{class B}.
+\item \textbf{Class B} has three cyclic $QLR$ couplings, with $\det M=v_1v_2v_3\,y_{123}y_{231}y_{312}$. Quark masses therefore need Higgs VEVs in several families; one family gives rank $1$.
+\item The charged-lepton matrix is $M_{ab}=y_Lv_c$: symmetric, with zero diagonal.
+\item $D$-exchange proton decay requires heavy exotic triplets ($\lambda_{QQD}\lambda_{QLD^c}\lesssim0.8$ at $M_D\simeq10^{15.9}$\,GeV), so trinification breaks near $\mu_*$.
+\end{itemize}
+The class-A statements above (the exact massless generation and exact $B$) are structural facts of the bundle, but they are not the physical vacuum unless lepton masses arise outside the superpotential.
+
+\paragraph{Neutrinos need more than $\det L$.} In the class-B vacuum (heavy $N,S$ VEVs, small electroweak VEVs), the neutral-fermion mass matrix generated by $\det L$ alone always has $6$ states at the heavy scale, $6$ at the electroweak scale and $3$ seesaw-light states ($\propto v^2/n$). This holds for heavy VEVs in two families, in three, or in all components. The three light states are, however, pure Standard-Model singlets: the active neutrinos sit among the electroweak-scale states, with Dirac masses $\sim v$. Realistic neutrino masses therefore need additional Majorana-type couplings, for instance through $\overline{\mathbf{27}}$ fields. This is the known lepton-sector problem of minimal trinification, here derived from the computed couplings.
+
 \subsection{Vacuum}
 \begin{lemma}[D-flatness]
 In the $\mathbf{27}$ the two Standard-Model singlets have $U(1)_\psi$ charges $+1$ and $+4$. $U(1)_\psi$ lies in every rank-$6$ Wilson-line subgroup. So no SM-preserving VEV built from $\mathbf{27}$'s alone is D-flat.
@@ -209,7 +224,7 @@ On the six-parameter family of $\Z_3$-invariant bilinear equations, $h^1(X,L_1)$
 \end{itemize}
 In the first case the three fixed pairs lie on $X$ as ordinary double points with $\Z_3$ weights $(1,1,2,2)$. In the second, $X$ is singular elsewhere. The proof uses exact minors over $\Q(\omega)$ and a symbolic Jacobian.
 \end{theorem}
-The statement persists at all $157$ numerical jump points across eight invariant cubic deformations. The $\overline{\mathbf{27}}$ fields that a D-flat Standard-Model vacuum needs therefore do not come from complex-structure jumps of this bundle on a smooth free quotient. Supplying them is the main open problem of the vacuum. A first source exists, though, among topologically different balanced bundles. With $|c_1|\le4$ there are $288$ balanced triples whose cohomology is forced to $(0,3+k_i,k_i,0)$ with some $k_i>0$, i.e.\ genuine vector-like pairs on a smooth free quotient. All of them are slope-zero in the ample cone, and $45$ pass the necessary Bianchi bound. None is anomaly-free with line-curve five-branes alone. For all $45$, a hidden $L'\oplus L'^{-1}$ makes the five-brane class effective. These models are not yet complete. For each of the $45$ we tried the $60$ hidden choices with the smallest residual five-brane class, and none is slope-zero at the same Kähler class as the visible bundle. A model with both vector-like pairs and a jointly polystable hidden sector therefore still has to be found, by a wider hidden search or a non-abelian hidden bundle. The Yukawa structure of these models is also not yet computed. When two families carry vector-like pairs, a Standard-Model-preserving vacuum is available. Take $\langle L_a\rangle=n\,E_{33}$ and $\langle L_b\rangle=s\,E_{32}$, with their $\overline{\mathbf{27}}$ partners conjugate-aligned. Then the $SU(3)_L\times SU(3)_R$, $U(1)^2$ and Cartan D-terms all vanish identically. The cubic F-terms vanish too: both VEVs lie in one row, so the mixed determinants are zero, and $\langle Q\rangle=\langle R\rangle=0$. The unbroken algebra is $\mathfrak{su}(2)_L\oplus\mathfrak u(1)$, which with colour is the Standard Model.
+The statement persists at all $157$ numerical jump points across eight invariant cubic deformations. The $\overline{\mathbf{27}}$ fields that a D-flat Standard-Model vacuum needs therefore do not come from complex-structure jumps of this bundle on a smooth free quotient. Supplying them is the main open problem of the vacuum. A first source exists, though, among topologically different balanced bundles. With $|c_1|\le4$ there are $288$ balanced triples whose cohomology is forced to $(0,3+k_i,k_i,0)$ with some $k_i>0$, i.e.\ genuine vector-like pairs on a smooth free quotient. All of them are slope-zero in the ample cone, and $45$ pass the necessary Bianchi bound. None is anomaly-free with line-curve five-branes alone. For all $45$, a hidden $L'\oplus L'^{-1}$ makes the five-brane class effective. These models are not yet complete. For each of the $45$ we tried the $60$ hidden choices with the smallest residual five-brane class, and none is slope-zero at the same Kähler class as the visible bundle. A model with both vector-like pairs and a jointly polystable hidden sector therefore still has to be found, by a wider hidden search or a non-abelian hidden bundle. The Yukawa structure of these models is also not yet computed. A wider search confirms the obstruction: over all $117{,}648$ hidden $U(1)$ bundles with $|c_1|\le3$, none satisfies even the necessary conditions (non-negative pairing of the five-brane class and a sign change of $L'\cdot J^2$ along the visible slope-zero locus) for any of the $45$ models. Completing them needs a non-abelian hidden bundle. When two families carry vector-like pairs, a Standard-Model-preserving vacuum is available. Take $\langle L_a\rangle=n\,E_{33}$ and $\langle L_b\rangle=s\,E_{32}$, with their $\overline{\mathbf{27}}$ partners conjugate-aligned. Then the $SU(3)_L\times SU(3)_R$, $U(1)^2$ and Cartan D-terms all vanish identically. The cubic F-terms vanish too: both VEVs lie in one row, so the mixed determinants are zero, and $\langle Q\rangle=\langle R\rangle=0$. The unbroken algebra is $\mathfrak{su}(2)_L\oplus\mathfrak u(1)$, which with colour is the Standard Model.
 
 \subsection{Kähler sector}
 Up to Kähler factors, the class-A masses are the singular values of $D_Q(\epsilon\cdot\tilde v)D_R$, with $D_Q$ and $D_R$ diagonal and positive. Without splitting they are $(0,m,m)$. A hierarchy needs
@@ -238,10 +253,10 @@ Take the dark energy to be a pseudo-Goldstone field with $V=\Lambda^4[1+\cos(\ph
 %======================================================================
 \begin{enumerate}
 \item The link values fix the heavy spectrum, $M_V\simeq7\times10^{15}$\,GeV and $M_H\simeq10^{14}$\,GeV, once the low-energy couplings are matched. Without thresholds the links alone give $\sin^2\theta_W=0.2257$ and $\alpha_s=0.1135$.
-\item Gauge-mediated proton decay $p\to e^+\pi^0$ through the $E_6/SU(3)^3$ vectors at $M_V\simeq7\times10^{15}$\,GeV, with $\tau\simeq1.2\times10^{35}$\,yr (range $5\times10^{34}$--$5\times10^{35}$ from hadronic matrix elements and $M_V$; archive estimate $2\times10^{35}$). This is above the Super-Kamiokande bound and at Hyper-Kamiokande's reach. There is no superpotential (dimension-five or $D$-exchange) channel in class A.
-\item The lightest up- and down-type quarks are massless at tree level and are lifted at second order in the singlet VEVs. A class-A vacuum in which they are lifted at first order is excluded by the protection theorem.
-\item The trinification-breaking scale lies above $\sim10^{8}$\,GeV (exotic-triplet bound).
-\item Seesaw neutrino masses from right-handed neutrinos at $M_H\simeq9\times10^{13}$\,GeV: the atmospheric scale needs $y\simeq0.38$.
+\item Gauge-mediated proton decay $p\to e^+\pi^0$ through the $E_6/SU(3)^3$ vectors at $M_V\simeq7\times10^{15}$\,GeV, with $\tau\simeq1.2\times10^{35}$\,yr (range $5\times10^{34}$--$5\times10^{35}$ from hadronic matrix elements and $M_V$; archive estimate $2\times10^{35}$). This is above the Super-Kamiokande bound and at Hyper-Kamiokande's reach. In class B the $D$-exchange channel adds to it, with strength set by the exotic-triplet couplings.
+\item Lepton masses imply superpotential baryon-number violation (class B). The exotic colour triplets and the trinification breaking then lie near $\mu_*\sim10^{16}$\,GeV, and proton decay via $D$ exchange competes with the gauge channel unless $\lambda_{QQD}\lambda_{QLD^c}\lesssim0.8$.
+\item Superpartners lie above $\sim10^{11}$\,GeV: no weak-scale supersymmetry.
+\item Neutrino masses need couplings beyond $\det L$: with $\det L$ alone the active neutrinos get electroweak-scale Dirac masses. A seesaw at $M_H\simeq9\times10^{13}$\,GeV would need $y\simeq0.38$.
 \item Dark energy is thawing with no phantom crossing. DESI DR3, Euclid and Rubin test this directly.
 \item Laboratory: finite-link $U(1)$ simulators have $\alpha=1/[\pi(d-1)]$, and spin-$S$ quantum spin ice has $\alpha\to0.195/S$.
 \end{enumerate}
@@ -252,7 +267,8 @@ Take the dark energy to be a pseudo-Goldstone field with $V=\Lambda^4[1+\cos(\ph
 \begin{enumerate}
 \item $E_6$-breaking thresholds at $\mu_*$, and a dynamical derivation of the $40/27/26$ carrier assignment from one $\Wtt$ Hamiltonian.
 \item Completing the $|c_1|\le4$ vector-like models: a hidden bundle slope-zero at the same Kähler class, and the family Yukawa structure once vector-like pairs are present.
-\item The second-order light-generation mass, which needs Massey products of Koszul type-2 classes.
+\item Neutrino masses: Majorana-type couplings beyond $\det L$ (from $\overline{\mathbf{27}}$ fields or higher order) that make the active neutrinos light.
+\item Lepton masses outside the superpotential, which is the only way class A could be physical. Otherwise, the class-B flavour structure.
 \item Harmonic representatives and the HYM metric for the Kähler factors near the slope-zero wall.
 \item The induced gravitational kinetic term beyond harmonic order, and the closure of the constraint algebra at finite spacing.
 \end{enumerate}

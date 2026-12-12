@@ -1329,3 +1329,16 @@ def test_pass12894_vacuum_thresholds_hidden():
     assert a["converged"] and abs(a["log10_mu"] - 15.89) < 0.01 and abs(a["MV_over_mu"] - 0.88) < 0.01 and 80 < a["mu_over_MH"] < 95
     h = load("explore_pass12894a_vectorlike_hidden_slope.json")
     assert h["candidates"] == 45 and h["complete_models"] == 0
+
+
+def test_pass12895_dichotomy_neutrinos_susy_scale_hidden():
+    a = load("explore_pass12895a_hidden_wide_search.json")
+    assert a["candidates"] == 45 and a["complete_models"] == 0 and a["total_survivors"] == 0
+    b = load("explore_pass12895b_lepton_baryon_dichotomy.json")
+    assert b["LLL_iff_QQQ_iff_RRR"] and (b["classA_cases"], b["classB_cases"]) == (18, 36)
+    c = load("explore_pass12895c_neutral_lepton_spectrum.json")
+    assert abs(c["light_scaling_v_exponent"] - 2) < 1e-3 and abs(c["light_scaling_n_exponent"] + 1) < 1e-3
+    for v in c["variants"].values():
+        assert v["groups"] == {"zero": 0, "seesaw": 3, "electroweak": 6, "heavy": 6} and v["active_nu_weight_in_lightest3"] < 1e-6
+    d = load("explore_pass12895d_susy_scale_consistency.json")
+    assert min(d["consistent_mS_window"]) == 11 and 15 < d["hidden_requirement"]["alpha_hidden_inv_needed_by_b"]["54"] < 25

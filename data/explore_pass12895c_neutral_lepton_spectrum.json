@@ -1,0 +1,129 @@
+{
+ "params": {
+  "n": 1.0,
+  "s": 0.7,
+  "v": 0.0001
+ },
+ "trials": [
+  {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "lightest_nonzero": 6.667858673005239e-09
+  },
+  {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "lightest_nonzero": 2.1726704818738223e-08
+  },
+  {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "lightest_nonzero": 4.059215454804003e-11
+  },
+  {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "lightest_nonzero": 1.677296797587859e-10
+  },
+  {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "lightest_nonzero": 6.662089409339244e-09
+  },
+  {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "lightest_nonzero": 3.835303632418394e-10
+  }
+ ],
+ "pattern": [
+  [
+   [
+    "electroweak",
+    6
+   ],
+   [
+    "heavy",
+    6
+   ],
+   [
+    "seesaw",
+    3
+   ],
+   [
+    "zero",
+    0
+   ]
+  ]
+ ],
+ "light_scaling_v_exponent": 1.9999985731607675,
+ "light_scaling_n_exponent": -0.9999996432976621,
+ "ew_scaling_v_exponent": 1.0000007412954135,
+ "light3_content": {
+  "H_u0": 0.0,
+  "H_d0": 0.0,
+  "nu-like(2,3)": 0.0,
+  "N/S(3,2)": 0.334,
+  "S/N(3,3)": 0.666
+ },
+ "ew6_content": {
+  "H_u0": 0.0,
+  "H_d0": 0.221,
+  "nu-like(2,3)": 0.279,
+  "N/S(3,2)": 0.333,
+  "S/N(3,3)": 0.167
+ },
+ "variants": {
+  "two families (12894b)": {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "active_nu_weight_in_lightest3": 0.0
+  },
+  "three families": {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "active_nu_weight_in_lightest3": 0.0
+  },
+  "three families, N and S in each": {
+   "groups": {
+    "zero": 0,
+    "seesaw": 3,
+    "electroweak": 6,
+    "heavy": 6
+   },
+   "active_nu_weight_in_lightest3": 0.0
+  }
+ }
+}

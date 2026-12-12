@@ -1,0 +1,149 @@
+{
+ "scan": [
+  {
+   "log10_mS": 3,
+   "solved": false,
+   "residual": 5.949900356936759,
+   "log10_mu": 17.249,
+   "MV_over_mu": 0.01,
+   "log10_MH": 17.25,
+   "physical": false
+  },
+  {
+   "log10_mS": 4,
+   "solved": false,
+   "residual": 4.482250191032001,
+   "log10_mu": 17.411,
+   "MV_over_mu": 0.01,
+   "log10_MH": 17.41,
+   "physical": false
+  },
+  {
+   "log10_mS": 5,
+   "solved": false,
+   "residual": 3.0146000233738164,
+   "log10_mu": 17.573,
+   "MV_over_mu": 0.01,
+   "log10_MH": 17.57,
+   "physical": false
+  },
+  {
+   "log10_mS": 6,
+   "solved": false,
+   "residual": 1.5469498545275115,
+   "log10_mu": 17.734,
+   "MV_over_mu": 0.01,
+   "log10_MH": 17.73,
+   "physical": false
+  },
+  {
+   "log10_mS": 7,
+   "solved": false,
+   "residual": 0.7017893332008853,
+   "log10_mu": 17.737,
+   "MV_over_mu": 0.013,
+   "log10_MH": 17.74,
+   "physical": false
+  },
+  {
+   "log10_mS": 8,
+   "solved": false,
+   "residual": 0.5101502086951939,
+   "log10_mu": 17.571,
+   "MV_over_mu": 0.021,
+   "log10_MH": 17.57,
+   "physical": false
+  },
+  {
+   "log10_mS": 9,
+   "solved": false,
+   "residual": 0.31851108425951935,
+   "log10_mu": 17.406,
+   "MV_over_mu": 0.034,
+   "log10_MH": 17.41,
+   "physical": false
+  },
+  {
+   "log10_mS": 10,
+   "solved": false,
+   "residual": 0.12687195980699073,
+   "log10_mu": 17.241,
+   "MV_over_mu": 0.055,
+   "log10_MH": 17.24,
+   "physical": false
+  },
+  {
+   "log10_mS": 10.5,
+   "solved": false,
+   "residual": 0.031052397575614066,
+   "log10_mu": 17.158,
+   "MV_over_mu": 0.07,
+   "log10_MH": 17.16,
+   "physical": false
+  },
+  {
+   "log10_mS": 11,
+   "solved": true,
+   "residual": 3.552713678800501e-14,
+   "log10_mu": 17.056,
+   "MV_over_mu": 0.087,
+   "log10_MH": 16.94,
+   "physical": true
+  },
+  {
+   "log10_mS": 11.5,
+   "solved": true,
+   "residual": 4.973799150320701e-14,
+   "log10_mu": 16.945,
+   "MV_over_mu": 0.108,
+   "log10_MH": 16.65,
+   "physical": true
+  },
+  {
+   "log10_mS": 12,
+   "solved": true,
+   "residual": 2.1316282072803006e-14,
+   "log10_mu": 16.834,
+   "MV_over_mu": 0.134,
+   "log10_MH": 16.36,
+   "physical": true
+  },
+  {
+   "log10_mS": 13,
+   "solved": true,
+   "residual": 1.2789769243681803e-13,
+   "log10_mu": 16.612,
+   "MV_over_mu": 0.205,
+   "log10_MH": 15.79,
+   "physical": true
+  },
+  {
+   "log10_mS": 14,
+   "solved": true,
+   "residual": 2.842170943040401e-14,
+   "log10_mu": 16.389,
+   "MV_over_mu": 0.314,
+   "log10_MH": 15.21,
+   "physical": true
+  }
+ ],
+ "consistent_mS_window": [
+  11,
+  11.5,
+  12,
+  13,
+  14
+ ],
+ "hidden_requirement": {
+  "mS_min_GeV": 100000000000,
+  "Lambda_needed_GeV": 8320000000000000.0,
+  "mu_star_GeV": 1.14e+17,
+  "alpha_hidden_inv_needed_by_b": {
+   "54": 22.48,
+   "48": 19.98,
+   "42": 17.48
+  },
+  "alpha_visible_inv": 44.7,
+  "reading": "the hidden E7 must be roughly twice as strongly coupled as the visible sector at mu_*; natural in strongly coupled heterotic (Horava-Witten) compactifications where the hidden wall coupling exceeds the visible one"
+ }
+}

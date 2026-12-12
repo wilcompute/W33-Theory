@@ -99,3 +99,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | D-flat + cubic F-flat SM vacuum with 27bar in two families: L_a = n E33, L_b = s E32 + conjugates; unbroken su(2)+u(1) | analysis/explore_pass12894b_dflat_sm_vacuum.py |
 | two-loop threshold audit reproduces archive exactly with fermionic doublets (10^15.887, 0.877 mu_*, mu_*/86); M_H content-dependent 1e12-4e14 | analysis/explore_pass12894c_two_loop_thresholds.py |
 | negative (bounded): none of the 45 vector-like models has a hidden L' (60 tried each) jointly slope-zero | analysis/explore_pass12894a_vectorlike_hidden_slope.py |
+| LEPTON-BARYON DICHOTOMY: LLL <=> QQQ <=> RRR in all 54 cases (all orders): lepton masses select class B (B violated, triplets near mu_*) | analysis/explore_pass12895b_lepton_baryon_dichotomy.py |
+| minimal det L neutral sector: 6 heavy + 6 EW + 3 seesaw-light, but light states are singlets; active nu get EW-scale Dirac masses | analysis/explore_pass12895c_neutral_lepton_spectrum.py |
+| SUSY-scale loop: link matching needs m_S >~ 1e11 GeV; hidden E7 then needs alpha_hid^-1(mu_*) ~ 17-22 | analysis/explore_pass12895d_susy_scale_consistency.py |
+| wide hidden search: 0 of 117648 hidden U(1) pass necessary filters for any of the 45 vector-like models | analysis/explore_pass12895a_hidden_wide_search.py |

@@ -1,0 +1,27 @@
+{
+ "cases": 54,
+ "LLL_iff_QQQ_iff_RRR": true,
+ "classA_cases": 18,
+ "classB_cases": 36,
+ "classA_has_6_QLR": true,
+ "classB_has_3_QLR": true,
+ "classB_lepton_matrix": {
+  "one Higgs family": {
+   "rank": 2,
+   "masses": [
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  "three Higgs families": {
+   "rank": 3,
+   "masses": [
+    0.4074,
+    3.0746,
+    3.482
+   ]
+  }
+ },
+ "conclusion": "charged-lepton masses in the superpotential occur exactly when QQQ/RRR do: the physical vacuum is class B. Proton stability then requires heavy exotic triplets (M_D ~ mu_*), i.e. trinification breaking near the unification scale; the exact massless quark generation of class A is not realised, and quark masses need several Higgs families."
+}
