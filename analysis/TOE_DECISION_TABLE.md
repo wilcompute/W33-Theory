@@ -53,6 +53,10 @@
 | κ from a bulk 54 (12908) | 5D N = 1 forbids a bulk cubic; brane term volume-suppressed: κ_eff = (πΛR)^{−3/2}c = 0.003–0.006c; predicts λ ≈ 0.15–0.18, where κ = 0 vacua unify best (84% with orbifold); a brane 54 would give κ ≈ 1.6c |
 | A vs hybrid + axion (12908) | axion masses overlap (A 230 μeV; hybrid post-inflation 18 or 40–180 μeV); the TeV vectorlike quark decides (A has none) |
 | DW no-go, more groups (12908) | Z₂² × Z_N (N ≤ 12), Z₂⁴, Z₃³, Z₂² × Z₃²: none passes (control 8,960 at dim 12 without X); review request sent to the other track |
+| Bulk 54 retracted (12909) | a PS-breaking orbifold makes the 54's (6,2,2) odd; Q pseudo-Goldstones couple to that KK tower (0.71a) and get m_Q ~ 5×10¹⁵ GeV: Σ-coupled fields must be on the SO(10) brane, κ_eff ≈ 1.6c; **hybrid final 0.002–0.004** (0.012 only for κ = 0 exactly) |
+| A re-audit (12909) | \|d log₁₀ μ₀/dM_t\| = 1.395 at 172.80 → A 0.024–0.037; A : B′ ≈ 1.1 (ledger) or ≈ 0.36 if baryogenesis is charged for both (A leptogenesis 9–12%, B′ mesogenesis 27–36%) |
+| A vs B′ outcomes (12909) | `NOTE_A_VS_BPRIME_2030S.md`: Belle II null (10 ab⁻¹) → A:B′ 1.9; haloscope null to 400 μeV → 0.43; a ~2 TeV top partner ends A, none below 6 TeV ends B′ |
+| FCC-hh systematics (12909) | NLO single-VLQ: scale ~1–5%, PDF ~2–5% but 4FS/5FS central values differ ~25%: 8% (±0.017) realistic, 5% needs the scheme spread resolved |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way (assumes σ(y′) ≤ 0.005; at ±0.017 only 6–9, Pass 12907) |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 

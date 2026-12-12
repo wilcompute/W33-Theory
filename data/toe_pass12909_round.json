@@ -1,0 +1,125 @@
+{
+ "bulk54": {
+  "Q_dirs": 12,
+  "proj": [
+   0.7140055472954169,
+   0.7140055472954165,
+   0.7140055472954168,
+   0.7140055472954165,
+   0.7140055472954163,
+   0.7140055472954169,
+   0.7140055472954168,
+   0.7140055472954167,
+   0.7140055472954163,
+   0.7140055472954168,
+   0.7140055472954165,
+   0.7140055472954164
+  ],
+  "m_Q": {
+   "10": {
+    "M_c": 1e+16,
+    "lambda_eff": 0.18,
+    "sum_odd": 1.8782106782106782,
+    "m_Q": 5215070704354464.0
+   },
+   "12": {
+    "M_c": 8333333333333333.0,
+    "lambda_eff": 0.16,
+    "sum_odd": 1.955133755133755,
+    "m_Q": 5147170689618873.0
+   },
+   "14": {
+    "M_c": 7142857142857143.0,
+    "lambda_eff": 0.15,
+    "sum_odd": 2.021800421800422,
+    "m_Q": 5457826452762918.0
+   }
+  },
+  "verdict": "a bulk 54 with PS-odd (6,2,2) breaks the accidental SO(10)_Sigma at tree level: the Q pseudo-Goldstones get GUT-scale masses"
+ },
+ "A_audit": {
+  "dlog10mu0_dMt": -1.3945347089474058,
+  "A_new": [
+   0.02371657668277901,
+   0.03699785962513526
+  ],
+  "leptogenesis_success": [
+   0.09,
+   0.123
+  ],
+  "mesogenesis_share": {
+   "0.5e-7": 0.360191,
+   "1.4e-7": 0.271647
+  },
+  "parity": {
+   "A": [
+    0.002134491901450111,
+    0.004550736733891636
+   ],
+   "Bprime": [
+    0.006356539800000001,
+    0.012102417599999998
+   ]
+  }
+ },
+ "A_vs_Bprime": {
+  "odds_today": 1.0651655492616539,
+  "outcomes": [
+   {
+    "outcome": "today",
+    "A_factor": 1,
+    "Bprime_factor": 1,
+    "odds_A_to_Bprime": 1.0651655492616539
+   },
+   {
+    "outcome": "Belle II null at 10 ab^-1 (B' probed 26-61%)",
+    "A_factor": 1,
+    "Bprime_factor": 0.565,
+    "odds_A_to_Bprime": 1.8852487597551397
+   },
+   {
+    "outcome": "haloscopes null to 400 ueV by ~2035 (A probed 60%)",
+    "A_factor": 0.4,
+    "Bprime_factor": 1,
+    "odds_A_to_Bprime": 0.4260662197046616
+   },
+   {
+    "outcome": "Belle II null at 50 ab^-1 (B' 62-89%)",
+    "A_factor": 1,
+    "Bprime_factor": 0.245,
+    "odds_A_to_Bprime": 4.347614486782261
+   },
+   {
+    "outcome": "broadband null to 1.5 meV by ~2045 (A 96%)",
+    "A_factor": 0.04,
+    "Bprime_factor": 1,
+    "odds_A_to_Bprime": 0.042606621970466156
+   },
+   {
+    "outcome": "both nulls by ~2045",
+    "A_factor": 0.04,
+    "Bprime_factor": 0.245,
+    "odds_A_to_Bprime": 0.17390457947129043
+   },
+   {
+    "outcome": "HL-LHC/FCC-hh finds a ~2 TeV top partner",
+    "A_factor": 0.0,
+    "Bprime_factor": 1,
+    "odds_A_to_Bprime": 0.0
+   },
+   {
+    "outcome": "no top partner below 6 TeV at FCC-hh",
+    "A_factor": 1,
+    "Bprime_factor": 0.0,
+    "odds_A_to_Bprime": Infinity
+   }
+  ]
+ },
+ "hybrid_final": {
+  "kappa0_exact": 0.012087368170628117,
+  "kappa_generic": [
+   0.0019449094711310472,
+   0.003798239768725956
+  ]
+ }
+}

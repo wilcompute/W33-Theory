@@ -37,3 +37,13 @@
 - **A measured y′ that is flat in M_VL** (B′-like) or **y′ < 0.35** (the class-wide falsifier).
 - **A stable vacuum at FCC-ee** (M_t ≤ 171.0).
 - **Proton decay at Hyper-K** in any gauge channel.
+
+## Update (Passes 12907–12909)
+- **κ = 0 is not robust.**
+  - No symmetry can forbid tr S³ (Pass 12907).
+  - It must hold to |κ| ≲ 0.01.
+  - In the orbifold the brane cutoff (~10¹⁷ GeV) induces κ ≈ 1.6c.
+  - The bulk-54 escape fails, because it lifts Q to ~5×10¹⁵ GeV (Pass 12909).
+- **Dark matter:** an axion works (gravitino dark matter is closed, Pass 12907).
+- **Final number:** the hybrid (orbifold + axion) has evidence **0.002–0.004** for generic κ, and 0.012 only if κ = 0 exactly (an unexplained small coefficient c ≲ 0.006).
+- **FCC-hh** separates it from B′ at 10:1 only with ≤ 5% single-production systematics. NLO gives about 3–7% theory, with a ~25% 4-flavour/5-flavour scheme spread to resolve (Pass 12909).

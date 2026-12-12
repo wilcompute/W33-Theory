@@ -1,5 +1,8 @@
 # Pass 12908: B′ loses its lead once Belle's 2026 m_ψ exclusion is charged (0.023–0.034, level with A); FCC-hh decides hybrid vs B′ at 10:1 only with ≤ 5% single-production systematics; a bulk 54 hypermultiplet makes κ ≈ 0.003–0.006c natural and predicts λ ≈ 0.15–0.18, where unification is best (84%); A and the hybrid-with-axion split on the TeV vectorlike quark, not on the axion; the DW no-go extends to Z₂² × Z_N, Z₂⁴ and Z₃³
 
+> **Retraction (Pass 12909) of section (4).** A bulk 54 cannot carry κ ≈ 0. Any orbifold that splits doublets from triplets breaks SO(10), so the 54's (6,2,2) block is odd and has KK modes at (2n+1)/R only. The Q-type pseudo-Goldstones couple linearly to that tower (|P₆₂₂(Σ₀δQ + δQΣ₀)| = 0.71a). Tree-level exchange therefore gives them masses of about 5×10¹⁵ GeV and destroys the Goldstone protection. The 54 must sit on the SO(10) brane, where κ_eff ≈ 1.6c. See `PASS12909_ROUND.md`.
+
+
 Claude track. Follows Pass 12907. **Not a theory of everything.**
 - Scripts: `analysis/toe_pass12908_ledger.py` (≈10 s) and `analysis/toe_pass12908_zk.py` (≈20 s).
 - Certificates: `data/toe_pass12908_ledger.json` and `data/toe_pass12908_zk.json`.
