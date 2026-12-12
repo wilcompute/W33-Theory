@@ -1,0 +1,559 @@
+{
+  "dark": {
+    "rest_singlet_multiplicity": 1,
+    "rest_adjoint_multiplicity": 5,
+    "channels": [
+      {
+        "dim": 1,
+        "c": "1",
+        "swap": 1,
+        "nonlocal_exchange_rate": "7/2"
+      },
+      {
+        "dim": 248,
+        "c": "1/2",
+        "swap": -1,
+        "nonlocal_exchange_rate": "-2"
+      },
+      {
+        "dim": 3875,
+        "c": "1/5",
+        "swap": 1,
+        "nonlocal_exchange_rate": "67/50"
+      },
+      {
+        "dim": 27000,
+        "c": "-1/30",
+        "swap": 1,
+        "nonlocal_exchange_rate": "214/225"
+      },
+      {
+        "dim": 30380,
+        "c": "0",
+        "swap": -1,
+        "nonlocal_exchange_rate": "-1"
+      }
+    ],
+    "integer_unit": "1/450",
+    "integer_coefficients": [
+      1575,
+      -900,
+      603,
+      428,
+      -450
+    ],
+    "ensemble_dimension": 75,
+    "parity_cascade_errors": [
+      2.928739444921902e-13,
+      1.2701450690254373e-13,
+      1.5655212509858486e-13,
+      1.3720876958048662e-12,
+      1.2931758300320173e-13
+    ],
+    "note": "ZZ coefficient is chi/4; projected cross physical exchange, rest irreps protect encoded subspace; ideal sector maintenance required"
+  },
+  "gauge": {
+    "reps": [
+      "1",
+      "27",
+      "27bar",
+      "78"
+    ],
+    "trivalent_tensor": [
+      [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    ],
+    "four_valent_nonzero": 82,
+    "center_allowed": 86,
+    "max_singlet_multiplicity": 5,
+    "dimensions": [
+      {
+        "L": 2,
+        "pure_gauge": 274,
+        "charged_pair": 1748
+      },
+      {
+        "L": 3,
+        "pure_gauge": 2532,
+        "charged_pair": 16200
+      },
+      {
+        "L": 4,
+        "pure_gauge": 24362,
+        "charged_pair": 153448
+      },
+      {
+        "L": 5,
+        "pure_gauge": 238246,
+        "charged_pair": 1473254
+      },
+      {
+        "L": 6,
+        "pure_gauge": 2359054,
+        "charged_pair": 14322978
+      }
+    ],
+    "static_checks": 51,
+    "static_rows": [
+      {
+        "L": 3,
+        "r": 1,
+        "electric_units": 13
+      },
+      {
+        "L": 4,
+        "r": 1,
+        "electric_units": 13
+      },
+      {
+        "L": 4,
+        "r": 2,
+        "electric_units": 26
+      },
+      {
+        "L": 5,
+        "r": 1,
+        "electric_units": 13
+      },
+      {
+        "L": 5,
+        "r": 2,
+        "electric_units": 26
+      },
+      {
+        "L": 6,
+        "r": 1,
+        "electric_units": 13
+      },
+      {
+        "L": 6,
+        "r": 2,
+        "electric_units": 26
+      },
+      {
+        "L": 6,
+        "r": 3,
+        "electric_units": 39
+      },
+      {
+        "L": 8,
+        "r": 1,
+        "electric_units": 13
+      },
+      {
+        "L": 8,
+        "r": 2,
+        "electric_units": 26
+      },
+      {
+        "L": 8,
+        "r": 3,
+        "electric_units": 39
+      },
+      {
+        "L": 8,
+        "r": 4,
+        "electric_units": 52
+      },
+      {
+        "L": 10,
+        "r": 1,
+        "electric_units": 13
+      },
+      {
+        "L": 10,
+        "r": 2,
+        "electric_units": 26
+      },
+      {
+        "L": 10,
+        "r": 3,
+        "electric_units": 39
+      },
+      {
+        "L": 10,
+        "r": 4,
+        "electric_units": 52
+      },
+      {
+        "L": 10,
+        "r": 5,
+        "electric_units": 65
+      }
+    ],
+    "center_string": "min(r,L-r) C27; dynamical screening min(r,L-r,2m/C27)",
+    "wilson_fundamental_matrix": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "pure_ring_spectrum": [
+      {
+        "L": 3,
+        "energies": [
+          -0.19388261280524013,
+          2.4185900994952116,
+          3.4999999999999996,
+          4.429138667156179
+        ]
+      },
+      {
+        "L": 6,
+        "energies": [
+          -0.0904017813722807,
+          5.419166437594508,
+          6.499999999999999,
+          8.478927651470073
+        ]
+      },
+      {
+        "L": 12,
+        "energies": [
+          -0.043427607426517946,
+          11.44693891689922,
+          12.5,
+          16.7118733059119
+        ]
+      }
+    ]
+  },
+  "meson": {
+    "string_tension": 1,
+    "relative_coordinate_cutoff": 24,
+    "meson_effective_hopping": "2 t^2 / sigma",
+    "scan": [
+      {
+        "hopping": 0.025,
+        "bandwidth": 0.0049813995167489935,
+        "predicted_bandwidth": 0.005000000000000001,
+        "dispersion": [
+          {
+            "momentum": 0.0,
+            "energy": -0.004981399516748983,
+            "second_order": -0.005000000000000001
+          },
+          {
+            "momentum": 0.39269908169872414,
+            "energy": -0.004792482066579452,
+            "second_order": -0.0048096988312782175
+          },
+          {
+            "momentum": 0.7853981633974483,
+            "energy": -0.004254199692786263,
+            "second_order": -0.004267766952966369
+          },
+          {
+            "momentum": 1.1780972450961724,
+            "energy": -0.003447796514238521,
+            "second_order": -0.0034567085809127252
+          },
+          {
+            "momentum": 1.5707963267948966,
+            "energy": -0.002495331284357742,
+            "second_order": -0.0025000000000000005
+          },
+          {
+            "momentum": 1.9634954084936207,
+            "energy": -0.0015415095353420354,
+            "second_order": -0.001543291419087276
+          },
+          {
+            "momentum": 2.356194490192345,
+            "energy": -0.0007318313967882349,
+            "second_order": -0.0007322330470336315
+          },
+          {
+            "momentum": 2.748893571891069,
+            "energy": -0.00019027401614592687,
+            "second_order": -0.0001903011687217832
+          },
+          {
+            "momentum": 3.141592653589793,
+            "energy": 1.053011137267274e-17,
+            "second_order": -0.0
+          }
+        ]
+      },
+      {
+        "hopping": 0.05,
+        "bandwidth": 0.019709289103405497,
+        "predicted_bandwidth": 0.020000000000000004,
+        "dispersion": [
+          {
+            "momentum": 0.0,
+            "energy": -0.019709289103405494,
+            "second_order": -0.020000000000000004
+          },
+          {
+            "momentum": 0.39269908169872414,
+            "energy": -0.01896947746666925,
+            "second_order": -0.01923879532511287
+          },
+          {
+            "momentum": 0.7853981633974483,
+            "energy": -0.016858311403147697,
+            "second_order": -0.017071067811865476
+          },
+          {
+            "momentum": 1.1780972450961724,
+            "energy": -0.013686555031161726,
+            "second_order": -0.013826834323650901
+          },
+          {
+            "momentum": 1.5707963267948966,
+            "energy": -0.009926184208043668,
+            "second_order": -0.010000000000000002
+          },
+          {
+            "momentum": 1.9634954084936207,
+            "energy": -0.006144865418278118,
+            "second_order": -0.006173165676349104
+          },
+          {
+            "momentum": 2.356194490192345,
+            "energy": -0.0029225283858114867,
+            "second_order": -0.002928932188134526
+          },
+          {
+            "momentum": 2.748893571891069,
+            "energy": -0.0007607706325976869,
+            "second_order": -0.0007612046748871327
+          },
+          {
+            "momentum": 3.141592653589793,
+            "energy": 4.406877376935864e-18,
+            "second_order": -0.0
+          }
+        ]
+      },
+      {
+        "hopping": 0.1,
+        "bandwidth": 0.07573312473199388,
+        "predicted_bandwidth": 0.08000000000000002,
+        "dispersion": [
+          {
+            "momentum": 0.0,
+            "energy": -0.0757331247319939,
+            "second_order": -0.08000000000000002
+          },
+          {
+            "momentum": 0.39269908169872414,
+            "energy": -0.07299061712913266,
+            "second_order": -0.07695518130045148
+          },
+          {
+            "momentum": 0.7853981633974483,
+            "energy": -0.06512549743585394,
+            "second_order": -0.0682842712474619
+          },
+          {
+            "momentum": 1.1780972450961724,
+            "energy": -0.05319707946846451,
+            "second_order": -0.055307337294603603
+          },
+          {
+            "momentum": 1.5707963267948966,
+            "energy": -0.03887154437865032,
+            "second_order": -0.04000000000000001
+          },
+          {
+            "momentum": 1.9634954084936207,
+            "energy": -0.024252691039112866,
+            "second_order": -0.024692662705396416
+          },
+          {
+            "momentum": 2.356194490192345,
+            "energy": -0.01161468284752459,
+            "second_order": -0.011715728752538105
+          },
+          {
+            "momentum": 2.748893571891069,
+            "energy": -0.003037899407386777,
+            "second_order": -0.003044818699548531
+          },
+          {
+            "momentum": 3.141592653589793,
+            "energy": -7.83959061453769e-18,
+            "second_order": -0.0
+          }
+        ]
+      },
+      {
+        "hopping": 0.2,
+        "bandwidth": 0.2676635737605974,
+        "predicted_bandwidth": 0.32000000000000006,
+        "dispersion": [
+          {
+            "momentum": 0.0,
+            "energy": -0.26766357376059746,
+            "second_order": -0.32000000000000006
+          },
+          {
+            "momentum": 0.39269908169872414,
+            "energy": -0.2588400729260194,
+            "second_order": -0.3078207252018059
+          },
+          {
+            "momentum": 0.7853981633974483,
+            "energy": -0.23326639917776548,
+            "second_order": -0.2731370849898476
+          },
+          {
+            "momentum": 1.1780972450961724,
+            "energy": -0.1936513426886844,
+            "second_order": -0.22122934917841441
+          },
+          {
+            "momentum": 1.5707963267948966,
+            "energy": -0.14456013895147773,
+            "second_order": -0.16000000000000003
+          },
+          {
+            "momentum": 1.9634954084936207,
+            "energy": -0.09242631178052943,
+            "second_order": -0.09877065082158566
+          },
+          {
+            "momentum": 2.356194490192345,
+            "energy": -0.045329420748272856,
+            "second_order": -0.04686291501015242
+          },
+          {
+            "momentum": 2.748893571891069,
+            "energy": -0.012070153908067979,
+            "second_order": -0.012179274798194124
+          },
+          {
+            "momentum": 3.141592653589793,
+            "energy": -3.233252659748448e-17,
+            "second_order": -0.0
+          }
+        ]
+      }
+    ],
+    "caveat": "one pair, no winding or pair creation; exact Wilson-line hopping on open chain, infinite-chain relative-coordinate cutoff for spectrum"
+  }
+}

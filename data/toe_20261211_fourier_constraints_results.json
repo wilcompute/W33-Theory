@@ -1,0 +1,85 @@
+{
+  "transport": [
+    {
+      "K": 3,
+      "dimension": 343,
+      "interior_dimension": 27,
+      "vector_field_pairs": 30,
+      "jacobi_exact": true,
+      "interior_bracket_defect": 0,
+      "vector_field_boundary_nnz": 1364,
+      "max_boundary_coefficient": 176,
+      "scalar_lapse_interior_defect": 0,
+      "scalar_lapse_boundary_nnz": 1506,
+      "shift_boundary_nnz": 98,
+      "shift_boundary_norm": 1
+    },
+    {
+      "K": 5,
+      "dimension": 1331,
+      "interior_dimension": 343,
+      "vector_field_pairs": 30,
+      "jacobi_exact": true,
+      "interior_bracket_defect": 0,
+      "vector_field_boundary_nnz": 4215,
+      "max_boundary_coefficient": 480,
+      "scalar_lapse_interior_defect": 0,
+      "scalar_lapse_boundary_nnz": 4532,
+      "shift_boundary_nnz": 242,
+      "shift_boundary_norm": 1
+    },
+    {
+      "K": 8,
+      "dimension": 4913,
+      "interior_dimension": 2197,
+      "vector_field_pairs": 30,
+      "jacobi_exact": true,
+      "interior_bracket_defect": 0,
+      "vector_field_boundary_nnz": 8695,
+      "max_boundary_coefficient": 1376,
+      "scalar_lapse_interior_defect": 0,
+      "scalar_lapse_boundary_nnz": 9020,
+      "shift_boundary_nnz": 578,
+      "shift_boundary_norm": 1
+    }
+  ],
+  "baryon": {
+    "per_family_mixed_anomalies": [
+      "0",
+      "1/2",
+      "-1/2"
+    ],
+    "three_family_instanton_B": [
+      "0",
+      "3",
+      "-3"
+    ],
+    "epsilon_diagonal_U1_dimension": 4,
+    "mixed_gauge_anomaly_free_dimension": 2,
+    "anomaly_free_basis": [
+      [
+        "-1",
+        "1",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "-1",
+        "1",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "1"
+      ]
+    ],
+    "caveat": "superpotential B conservation is not nonperturbative quantum U1 conservation; assumes full trinification multiplets, no compensating matter or anomaly inflow"
+  }
+}
