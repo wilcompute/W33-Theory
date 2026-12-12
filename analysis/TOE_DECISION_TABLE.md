@@ -24,6 +24,8 @@
 | Evidence (12733, explicit factors) | A-escape 0.008–0.057 ≈ B′ 0.007–0.055 > hybrid 0.0008–0.006 (bino freeze-in is tuned, ×0.008); none above the SM; supersedes 12732's heuristic ranking |
 | Universal falsifier (12732) | (Σ y⁴)^{1/4} < 0.35 over families and chiralities (floor ≈ 0.40·N^(−1/4)) |
 | B′ and Belle 2026 (12733) | B⁺ → p X_inv excludes minimal mesogenesis for m_ψ > 2.5 GeV: mesogenesis ≤ 50% of DM, coupled component ≥ 50% (still fits DESI) |
+| A and 0νββ (12706) | MFV leptogenesis leaves δ_CP free: m_ββ = 1.4–3.7 meV (normal ordering, m₁ = 0), so **no ton-scale signal**; a 0νββ detection kills the two-N realisation |
+| Hybrid via 650 + 78 (12706) | full 728-field mass matrix: the 25 Q + U-only E₆ vacua have no leftover massless states (zero modes = Goldstones), unlike SO(10) 45 + 210; consistent but tuned, so the pseudo-Goldstone route stays preferred |
 | Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way |
 | Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
 
