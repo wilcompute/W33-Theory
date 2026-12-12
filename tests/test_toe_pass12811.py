@@ -1290,3 +1290,9 @@ def test_pass12890_triple5_equivariant_and_no_enhancement():
     b = load("explore_pass12890b_gauge_family_symmetry.json")
     assert (b["sym_mm333"], b["sym_eps"], b["sym_product"], b["enhancement"]) == (26, 10, 34, 0)
     assert (b["sym_detQ"], b["sym_detQ_times_eps"]) == (18, 26)
+
+
+def test_pass12891_baryon_number_classA():
+    a = load("explore_pass12891a_baryon_number_proton.json")
+    assert (a["cases"], a["classA"], a["classA_B_conserved"], a["classB_B_violated"]) == (54, 18, 18, 36)
+    assert a["QQQ_forbidden_to_all_orders_in_classA"] and a["massless_D_along_S_direction"] and a["classA_D_mass_det_max"] < 1e-12
