@@ -1,0 +1,226 @@
+﻿{
+  "geometry": {
+    "weight_pair_projector_rank": 120,
+    "weight_difference_projector_rank": 120,
+    "D8_var_k6": "1/176400",
+    "E8_var_k14": "1/7153090560000",
+    "leading_ratio_E8_over_D8_coefficient": "1/40550400",
+    "branching_dimensions": [
+      45,
+      15,
+      60,
+      64,
+      64
+    ]
+  },
+  "chiral": {
+    "flux": [
+      [
+        -2,
+        -2,
+        2
+      ],
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        2,
+        -1
+      ],
+      [
+        4,
+        1,
+        -2
+      ]
+    ],
+    "kahler": [
+      6,
+      3,
+      2
+    ],
+    "individual_indices": [
+      8,
+      1,
+      2,
+      -8
+    ],
+    "net_index": 3,
+    "c2_12_13_23": [
+      -7,
+      12,
+      9
+    ],
+    "integrated_c2": 76,
+    "scan_solutions": 1,
+    "minimum_flux_norm": 42,
+    "mirror_atomic_dimension": 65536,
+    "mirror_atomic_gap": 2,
+    "odd_particle_gap": 16,
+    "green_numerator": "z",
+    "green_denominator": "z^2-256"
+  },
+  "protection": {
+    "verified_X_rank": 402,
+    "verified_Z_rank": 350,
+    "explicit_logical_weight": 9,
+    "inner": [
+      5,
+      1,
+      3,
+      7
+    ],
+    "inner_X": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        2,
+        2,
+        4
+      ]
+    ],
+    "inner_Z": [
+      [
+        0,
+        1,
+        4,
+        3,
+        6
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        4
+      ]
+    ],
+    "logical_X": [
+      0,
+      0,
+      1,
+      3,
+      6
+    ],
+    "logical_Z": [
+      0,
+      0,
+      3,
+      6,
+      6
+    ],
+    "concatenated": [
+      810,
+      58,
+      9,
+      7
+    ],
+    "concatenated_stabilizer_rank": 752,
+    "recursion": "[[162*5^r,58,3^(r+1)]]_7",
+    "transversal_SUM": true
+  },
+  "helicity": {
+    "vertices": 258,
+    "triangles": 512,
+    "runs": [
+      {
+        "radius": 0.01,
+        "chern": [
+          0.0,
+          0.9999999999999991,
+          1.9999999999999982,
+          3.9999999999999964
+        ]
+      },
+      {
+        "radius": 0.04,
+        "chern": [
+          0.0,
+          1.0000000000000002,
+          2.0000000000000004,
+          4.000000000000001
+        ]
+      }
+    ],
+    "common_macrostep_exponents": [
+      4,
+      2,
+      1
+    ],
+    "common_phase": "4 theta"
+  },
+  "gravity": [
+    {
+      "sites": 3,
+      "naive_generators": 3,
+      "first_bracket_rank": 4,
+      "Lie_closure_rank": 5,
+      "row_sum_zero_algebra_dimension": 6,
+      "scalar_lapse_bracket_augmented_rank": 4
+    },
+    {
+      "sites": 5,
+      "naive_generators": 5,
+      "first_bracket_rank": 6,
+      "Lie_closure_rank": 14,
+      "row_sum_zero_algebra_dimension": 20,
+      "scalar_lapse_bracket_augmented_rank": 6
+    },
+    {
+      "sites": 7,
+      "naive_generators": 7,
+      "first_bracket_rank": 8,
+      "Lie_closure_rank": 27,
+      "row_sum_zero_algebra_dimension": 42,
+      "scalar_lapse_bracket_augmented_rank": 8
+    },
+    {
+      "sites": 9,
+      "naive_generators": 9,
+      "first_bracket_rank": 10,
+      "Lie_closure_rank": 44,
+      "row_sum_zero_algebra_dimension": 72,
+      "scalar_lapse_bracket_augmented_rank": 10
+    },
+    {
+      "sites": 11,
+      "naive_generators": 11,
+      "first_bracket_rank": 12,
+      "Lie_closure_rank": 65,
+      "row_sum_zero_algebra_dimension": 110,
+      "scalar_lapse_bracket_augmented_rank": 12
+    }
+  ],
+  "quadratic_constraint_algebra": [
+    {
+      "sites": 3,
+      "full_quadratic_algebra_rank": 11,
+      "ordered_symmetric_basis_pairs": 36,
+      "checked_Poisson_identities": 144,
+      "shared_central_generator": true
+    },
+    {
+      "sites": 5,
+      "full_quadratic_algebra_rank": 29,
+      "ordered_symmetric_basis_pairs": 225,
+      "checked_Poisson_identities": 900,
+      "shared_central_generator": true
+    },
+    {
+      "sites": 7,
+      "full_quadratic_algebra_rank": 55,
+      "ordered_symmetric_basis_pairs": 784,
+      "checked_Poisson_identities": 3136,
+      "shared_central_generator": true
+    }
+  ]
+}
