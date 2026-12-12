@@ -1342,3 +1342,14 @@ def test_pass12895_dichotomy_neutrinos_susy_scale_hidden():
         assert v["groups"] == {"zero": 0, "seesaw": 3, "electroweak": 6, "heavy": 6} and v["active_nu_weight_in_lightest3"] < 1e-6
     d = load("explore_pass12895d_susy_scale_consistency.json")
     assert min(d["consistent_mS_window"]) == 11 and 15 < d["hidden_requirement"]["alpha_hidden_inv_needed_by_b"]["54"] < 25
+
+
+def test_pass12896_classB_ckm_susy2loop_proton_hidden_ext():
+    a = load("explore_pass12896a_classB_ckm.json")
+    assert a["all_monomial"] and a["ckm_always_permutation"]
+    b = load("explore_pass12896b_hidden_extension.json")
+    assert b["models"] == 45 and b["with_hidden_extension_candidate"] == 45
+    c = load("explore_pass12896c_two_loop_susy_scale.json")
+    assert c["two_loop_window_start"] == 13
+    d = load("explore_pass12896d_classB_proton.json")
+    assert 1e33 < d["min_tau"] < d["max_tau"] < 2e35

@@ -103,3 +103,7 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | minimal det L neutral sector: 6 heavy + 6 EW + 3 seesaw-light, but light states are singlets; active nu get EW-scale Dirac masses | analysis/explore_pass12895c_neutral_lepton_spectrum.py |
 | SUSY-scale loop: link matching needs m_S >~ 1e11 GeV; hidden E7 then needs alpha_hid^-1(mu_*) ~ 17-22 | analysis/explore_pass12895d_susy_scale_consistency.py |
 | wide hidden search: 0 of 117648 hidden U(1) pass necessary filters for any of the 45 vector-like models | analysis/explore_pass12895a_hidden_wide_search.py |
+| class B: monomial quark textures -> tree-level CKM is a permutation (180 trials); mixing from singlet corrections | analysis/explore_pass12896a_classB_ckm.py |
+| hidden rank-2 extensions satisfy necessary conditions for all 45 vector-like models (h1(2L') >= 18); stability open | analysis/explore_pass12896b_hidden_extension.py |
+| two-loop SUSY window: link matching needs m_S >~ 1e13 GeV | analysis/explore_pass12896c_two_loop_susy_scale.py |
+| class-B proton decay: Super-K needs M_D >~ mu_* with m_S >~ 1e14 or M_D >~ 2 mu_*; tau ~ 4-9e34 yr | analysis/explore_pass12896d_classB_proton.py |
