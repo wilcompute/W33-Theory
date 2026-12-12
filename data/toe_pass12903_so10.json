@@ -1,0 +1,146 @@
+{
+ "two_loop": {
+  "one_loop_frac": 0.592,
+  "by_vector_coefficient": {
+   "cV-2": {
+    "frac_lt_0p5": 0.5613333333333334,
+    "shift_median": 0.008072692558297456,
+    "shift_p05": -0.14495749540952416,
+    "shift_p95": 0.16968736786324046,
+    "shift_absmax": 0.6027368532022281
+   },
+   "cV-6": {
+    "frac_lt_0p5": 0.5563333333333333,
+    "shift_median": 0.04108749627112704,
+    "shift_p05": -0.1727536207456015,
+    "shift_p95": 0.2457296208086062,
+    "shift_absmax": 0.7379022896931042
+   },
+   "cV+2": {
+    "frac_lt_0p5": 0.5683333333333334,
+    "shift_median": -0.017632089540198514,
+    "shift_p05": -0.12839538327532554,
+    "shift_p95": 0.1174468258452523,
+    "shift_absmax": 0.4768564647051736
+   }
+  },
+  "note": "leading-log two-loop gauge running across the heavy spectrum, alpha_b ~ alpha_G; heavy-sector Yukawa part not included"
+ },
+ "channels": {
+  "by_channel": {
+   "e+pi0": {
+    "limit": 2.4e+34,
+    "frac_excluded": 0.034333333333333334,
+    "min_with_unification": 1.954515465676466e+35,
+    "median": 1.7330450872929443e+37,
+    "frac_excluded_among_unifying": 0.0,
+    "frac_unifying_inside_HK": 0.0
+   },
+   "n->e+pi-": {
+    "limit": 5.3e+33,
+    "frac_excluded": 0.026,
+    "min_with_unification": 9.77257732838233e+34,
+    "median": 8.665225436464721e+36,
+    "frac_excluded_among_unifying": 0.0
+   },
+   "nubar pi+": {
+    "limit": 3.5e+32,
+    "frac_excluded": 0.006,
+    "min_with_unification": 2.9337432358365494e+35,
+    "median": 2.7979610761541808e+37,
+    "frac_excluded_among_unifying": 0.0
+   },
+   "nubar K+": {
+    "limit": 5.9e+33,
+    "frac_excluded": 0.004,
+    "min_with_unification": 1.7247583375681446e+37,
+    "median": 1.5364883596969792e+39,
+    "frac_excluded_among_unifying": 0.0,
+    "frac_unifying_inside_HK": 0.0
+   },
+   "K0 e+": {
+    "limit": 1e+33,
+    "frac_excluded": 0.0003333333333333333,
+    "min_with_unification": 5.706602120534616e+37,
+    "median": 4.7562015607029513e+39,
+    "frac_excluded_among_unifying": 0.0
+   }
+  },
+  "median_ratio_to_epi0": {
+   "e+pi0": 1.0,
+   "n->e+pi-": 0.5,
+   "nubar pi+": 1.0986504523672744,
+   "nubar K+": 109.3443671543344,
+   "K0 e+": 246.95274152659132
+  },
+  "MXp_over_MX_median": 1.0958442450268766,
+  "epi0_X_prime_factor_median": 0.6852657194559784,
+  "epi0_X_prime_factor_min": 0.6317505889595226,
+  "frac_all_limits_ok": 0.9656666666666667,
+  "frac_unifying_and_allowed": 0.5613333333333334,
+  "sources": {
+   "formulas": "hep-ph/0601023 eqs. 20-32",
+   "epi0": "SK 2020 (arXiv:2010.16098)",
+   "nupi": "SK arXiv:2510.26232",
+   "Knu": "SK arXiv:1408.1195",
+   "nepi": "SK arXiv:1705.07221",
+   "K0e": "SK 2012"
+  }
+ },
+ "evidence_factor": {
+  "one_loop_sigma0.2": 0.29432038651901926,
+  "two_loop_sigma0.2": 0.2823279683555636,
+  "one_loop_sigma0.3": 0.4243631229618101,
+  "two_loop_sigma0.3": 0.40585722738043933,
+  "one_loop_sigma0.5": 0.5874312139690199,
+  "two_loop_sigma0.5": 0.5664537886487367
+ },
+ "prior_sensitivity": {
+  "p12902": {
+   "frac_one_loop": 0.592,
+   "frac_two_loop": 0.5613333333333334,
+   "n": 3000,
+   "F_sigma0p3": 0.40585722738043933
+  },
+  "loguniform_signed": {
+   "n": 1500,
+   "frac_one_loop": 0.5353333333333333,
+   "frac_two_loop": 0.5113333333333333,
+   "delta_median": -0.24077461040479048,
+   "F_sigma0p3": 0.3633677256565948,
+   "tau_e_min_unifying": 2.1522680970579453e+35
+  },
+  "order_one": {
+   "n": 1500,
+   "frac_one_loop": 0.30466666666666664,
+   "frac_two_loop": 0.2713333333333333,
+   "delta_median": -0.222081902508031,
+   "F_sigma0p3": 0.21309120694318115,
+   "tau_e_min_unifying": 9.77219538087205e+35
+  }
+ },
+ "meta": {
+  "seed": 12902,
+  "n": 3000,
+  "alpha_G_inv": 23.16,
+  "limits": {
+   "e+pi0": 2.4e+34,
+   "n->e+pi-": 5.3e+33,
+   "nubar pi+": 3.5e+32,
+   "nubar K+": 5.9e+33,
+   "K0 e+": 1e+33
+  },
+  "hyperK": {
+   "e+pi0": 1e+35,
+   "nubar K+": 3.2e+34
+  },
+  "hadronic": {
+   "D": 0.81,
+   "F": 0.44,
+   "m_B": 1.15,
+   "Vud": 0.9737,
+   "Vus": 0.2245,
+   "note": "chiral-Lagrangian ratios; lattice form factors differ by O(1) per channel"
+  }
+ }
+}

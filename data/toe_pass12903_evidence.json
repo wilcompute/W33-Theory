@@ -1,0 +1,99 @@
+{
+ "hybrid": {
+  "F_central": 0.40585722738043933,
+  "F_range": [
+   0.21309120694318115,
+   0.5664537886487367
+  ],
+  "evidence_W15": [
+   0.0008523648277727246,
+   0.0033987227318924207
+  ],
+  "evidence_W15_central": [
+   0.0016234289095217573,
+   0.002435143364282636
+  ]
+ },
+ "A": {
+  "P_IO": 0.5788897576231431,
+  "factors": {
+   "DESI DR2 + CMB, LCDM (Sum < 0.0642) | NuFIT 6.0 with SK-atm (dchi2 = 6.1)": {
+    "r": 0.0011540040567865374,
+    "K": 0.8425842214014907
+   },
+   "DESI DR2 + CMB, LCDM (Sum < 0.0642) | NuFIT 6.0 without SK-atm (dchi2 ~ 0)": {
+    "r": 0.024367193124056847,
+    "K": 0.8497268632180635
+   },
+   "DESI DR2 + CMB, w0wa (Sum < 0.163) | NuFIT 6.0 with SK-atm (dchi2 = 6.1)": {
+    "r": 0.014440643119859225,
+    "K": 0.8467124926139052
+   },
+   "DESI DR2 + CMB, w0wa (Sum < 0.163) | NuFIT 6.0 without SK-atm (dchi2 ~ 0)": {
+    "r": 0.3049191531588189,
+    "K": 0.9159568477433236
+   }
+  },
+  "K_range": [
+   0.8425842214014907,
+   0.9159568477433236
+  ],
+  "evidence_W15": [
+   0.02527752664204472,
+   0.039386144452962915
+  ]
+ },
+ "table": {
+  "15": {
+   "B'": [
+    0.055,
+    0.055
+   ],
+   "A": [
+    0.02527752664204472,
+    0.039386144452962915
+   ],
+   "hybrid": [
+    0.0008523648277727246,
+    0.0033987227318924207
+   ]
+  },
+  "5": {
+   "B'": [
+    0.018333333333333333,
+    0.018333333333333333
+   ],
+   "A": [
+    0.008425842214014906,
+    0.013128714817654305
+   ],
+   "hybrid": [
+    0.00028412160925757486,
+    0.0011329075772974736
+   ]
+  },
+  "2": {
+   "B'": [
+    0.007333333333333333,
+    0.007333333333333333
+   ],
+   "A": [
+    0.003370336885605963,
+    0.005251485927061722
+   ],
+   "hybrid": [
+    0.00011364864370302995,
+    0.0004531630309189894
+   ]
+  }
+ },
+ "FCC_hh": "unchanged (~45:1, Pass 12716): y'(M_VL) is fixed below M_SS, GUT thresholds do not enter",
+ "meta": {
+  "inputs": {
+   "evidence": "Pass 12744 (W = 15)",
+   "F": "data/toe_pass12903_so10.json",
+   "ordering": "data/toe_pass12902_lepto.json"
+  },
+  "caveat": "unification treated as a penalty (the ledger assumed it); counting it as a successful prediction against an SM with a flat alpha3 prior would instead multiply by F x (prior width)/(sqrt(2 pi) sigma), a gain for any width above ~1"
+ }
+}

@@ -44,3 +44,12 @@ The other track can call it directly instead of re-deriving the vector-multiplet
 - **The correction:** they should be (1/5, 4/5, 1/5) per whole multiplet.
 - **Scope:** only the "+27 pair" variants are affected. The 650 + 78 numbers stand.
 - **For the other track:** anyone reusing the `S27` table should take the corrected one from `toe_pass12902_e6.py`.
+
+## Follow-up (Pass 12903, Claude track)
+The 3+2 vacuum was rebuilt from `toe_20261201_pure650_hessian_remote.py` (generators copied verbatim):
+- **Unbroken group:** it breaks E₆ directly to su(3) + su(2) + u(1), with the SM hypercharge content of the 27 (computed).
+- **Heavy-vector thresholds:** these alone shift δ by −2.1 to 0. They cancel the hybrid's +0.26 at |x|²/|A|² ≈ 3.0 when |x| = |y| (`analysis/toe_pass12903_e6_3plus2.py`, `data/toe_pass12903_e6_3plus2.json`).
+- **What is still needed for a prediction:**
+  - the canonical kinetic normalisation, which fixes ρ;
+  - a superpotential, which fixes the heavy chiral spectrum.
+- **Why it matters:** unlike the SU(5)-symmetric 650 + 78 vacua, this one's thresholds are not trivially zero.
