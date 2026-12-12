@@ -1,0 +1,58 @@
+{
+ "rows": [
+  {
+   "Mt": 172.56,
+   "alpha_s": 0.118,
+   "mu_end": 2.435000000000008e+18,
+   "lam_MPl": -0.01012587312719846,
+   "beta0": 2.766225564286983e-06,
+   "lam_star": {
+    "0.1": -2.766225564286983e-05,
+    "1.0": -2.766225564286983e-06,
+    "10.0": -2.766225564286983e-07
+   },
+   "yt_MPl": 0.38817124062010067
+  },
+  {
+   "Mt": 172.8,
+   "alpha_s": 0.118,
+   "mu_end": 2.4350000000000067e+18,
+   "lam_MPl": -0.011689652577839922,
+   "beta0": -8.00721188467178e-06,
+   "lam_star": {
+    "0.1": 8.007211884671779e-05,
+    "1.0": 8.00721188467178e-06,
+    "10.0": 8.00721188467178e-07
+   },
+   "yt_MPl": 0.3893925655802104
+  },
+  {
+   "Mt": 172.8,
+   "alpha_s": 0.1183,
+   "mu_end": 2.4350000000000067e+18,
+   "lam_MPl": -0.010904841437455555,
+   "beta0": 9.785919420034568e-08,
+   "lam_star": {
+    "0.1": -9.785919420034568e-07,
+    "1.0": -9.785919420034568e-08,
+    "10.0": -9.785919420034567e-09
+   },
+   "yt_MPl": 0.38848797541755115
+  },
+  {
+   "Mt": 171.0,
+   "alpha_s": 0.118,
+   "mu_end": 2.4350000000000036e+18,
+   "lam_MPl": -5.629992680374462e-05,
+   "beta0": 6.913540032700803e-05,
+   "lam_star": {
+    "0.1": -0.0006913540032700802,
+    "1.0": -6.913540032700803e-05,
+    "10.0": -6.913540032700803e-06
+   },
+   "yt_MPl": 0.3803756443668968
+  }
+ ],
+ "lam_star_max": 0.0006913540032700802,
+ "verdict": "beta_SM(lambda=0) at M_Pl is ~1e-5 to 1e-8 and changes sign across the 2025 inputs (near-criticality), so asymptotic safety with f_lambda >~ 0.1 predicts lambda(M_Pl) = -beta_SM(0)/f_lambda ~ 0 (|lambda*| <~ 1e-4): the stability boundary, M_t ~ 171.0 GeV (lambda(M_Pl) = -0.0001 there). The measured M_t gives lambda(M_Pl) = -0.010 to -0.012, a zero at mu0 ~ 1e10. When AS predicts lambda it predicts no zero below M_Pl; with f_lambda < 0 lambda is unpredicted. AS cannot set mu0 (prior art: criticality wants ~170.9-171, Passes 12534-12537; universal f_y excluded, Pass 12752)."
+}
