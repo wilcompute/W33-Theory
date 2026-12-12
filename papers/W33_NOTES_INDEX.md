@@ -80,3 +80,4 @@ E8/A2^4 glue; the repetition code = E6/A2^3 glue; tritangent planes = D4 subsyst
 | FS-proxy character norms of the L1 family equal to 0.4%: no hierarchy from Fermat-point structure | analysis/explore_pass12886e_character_kahler_proxy.py |
 | hidden E7: n56 <= 2, b in {54,48,42}, always condenses; naive m_3/2 ~ 1e7-1e8 GeV | analysis/explore_pass12886g_hidden_e7_condensation.py |
 | Bell nonlocality (LP, optimised Fourier settings): GHZ 0.628, Yukawa/Aharonov 0.696; hierarchy raises v* to 0.85 | analysis/explore_pass12886h_yukawa_nonlocality.py |
+| family-Yukawa code = [[3,1,2]]_3 (logical classes = E6 glue cosets): any single family erasure exactly correctable | analysis/explore_pass12887a_yukawa_code_erasure.py |

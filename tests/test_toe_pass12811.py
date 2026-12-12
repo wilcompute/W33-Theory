@@ -1249,3 +1249,9 @@ def test_pass12886_monodromy_duality_tangency_jordan_hidden():
     assert h["ghz"] < h["aharonov"] < 1.0
     vs = [p["v_crit"] for p in h["physical_yukawa"]]
     assert vs[-1] > vs[0]
+
+
+def test_pass12887_yukawa_code_single_erasure():
+    a = load("explore_pass12887a_yukawa_code_erasure.json")
+    assert a["single_erasure_correctable"] and a["distance"] == 2
+    assert a["reference_erased_decoupling_max"] < 1e-12 and a["yukawa_one_site_marginals_max_dev"] < 1e-12
