@@ -25,7 +25,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4) | 1.337–1.725 | Pass 12910 |
 | second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion) | 0.077–0.155 | Passes 12912-12913 |
 
-## C-DM (conjecture, Passes 12922-12926): **0.002–0.053**
+## C-DM (conjecture, Passes 12922-12928): **0.006–0.053**
 
 | factor | value | source |
 |---|---|---|
@@ -35,7 +35,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | trials: coincidence M ~ mu0 (same as A's f_a ~ mu0) | 0.125 | Pass 12733 convention |
 | dark matter: inflationary gravitational production, Omega ~ m^2 T_rh, T_rh log-uniform 1e6-1e16 | 0.109 | Pass 12926 (1109.2524) |
 | baryogenesis: T_rh ~ 1e8 below thermal leptogenesis; non-thermal (inflaton -> N) leptogenesis, A's density x 1/3-1 | 0.360–1.080 | Pass 12926 |
-| inflation: Starobinsky-class n_s at the low T_rh vs CMB-SPA(+DESI); other high-scale models allowed | 0.300–1.000 | Pass 12926 |
+| inflation: polynomial alpha-attractors k = 1-2 fit n_s at N ~ 50 (2202.06492); mild model-choice cost | 0.800–1.000 | Pass 12928 (was 0.3-1, Pass 12926) |
 
 ## hybrid (closed): **0.002–0.004**
 
@@ -58,12 +58,12 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.17 |
 | HL-LHC top-partner discovery | 0.03 |
 
-## Expected information per experiment (A, B′, C-DM; priors 0.37 / 0.33 / 0.30 from evidence midpoints)
+## Expected information per experiment (A, B′, C-DM; priors 0.36 / 0.33 / 0.31 from evidence midpoints)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 0.92 |
-| broadband to 1.5 meV by ~2045 | 0.85 |
-| Belle II inclusive 50 ab-1 | 0.66 |
-| FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.19 |
+| FCC-hh top partner to ~10 TeV | 0.91 |
+| broadband to 1.5 meV by ~2045 | 0.84 |
+| Belle II inclusive 50 ab-1 | 0.65 |
+| FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.20 |
 | haloscopes by ~2035 (A's band) | 0.18 |

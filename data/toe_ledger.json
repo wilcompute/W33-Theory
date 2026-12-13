@@ -85,7 +85,7 @@
    0.04791183136985478
   ]
  },
- "C-DM (conjecture, Passes 12922-12926)": {
+ "C-DM (conjecture, Passes 12922-12928)": {
   "factors": [
    {
     "name": "m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof",
@@ -127,16 +127,16 @@
     "source": "Pass 12926"
    },
    {
-    "name": "inflation: Starobinsky-class n_s at the low T_rh vs CMB-SPA(+DESI); other high-scale models allowed",
+    "name": "inflation: polynomial alpha-attractors k = 1-2 fit n_s at N ~ 50 (2202.06492); mild model-choice cost",
     "value": [
-     0.3,
+     0.8,
      1.0
     ],
-    "source": "Pass 12926"
+    "source": "Pass 12928 (was 0.3-1, Pass 12926)"
    }
   ],
   "evidence": [
-   0.002148066338308994,
+   0.005728176902157317,
    0.052789746511750384
   ]
  },
@@ -185,15 +185,15 @@
   "HL-LHC top-partner discovery": 0.02593060953082474
  },
  "information_bits_three_models": {
-  "FCC-hh top partner to ~10 TeV": 0.9183924517148568,
-  "broadband to 1.5 meV by ~2045": 0.8462962525108482,
-  "Belle II inclusive 50 ab-1": 0.656794983308279,
-  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.1905296935513403,
-  "haloscopes by ~2035 (A's band)": 0.17674762984913595
+  "FCC-hh top partner to ~10 TeV": 0.911846610189567,
+  "broadband to 1.5 meV by ~2045": 0.84186349146702,
+  "Belle II inclusive 50 ab-1": 0.6533029919790825,
+  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.19593834146220712,
+  "haloscopes by ~2035 (A's band)": 0.17653771561621123
  },
  "posterior_three_models": {
-  "A": 0.36550415302585615,
-  "B'": 0.3334299813131728,
-  "C-DM (conjecture, Passes 12922-12926)": 0.301065865660971
+  "A": 0.35847115004640684,
+  "B'": 0.32701414709460136,
+  "C-DM (conjecture, Passes 12922-12928)": 0.3145147028589919
  }
 }
