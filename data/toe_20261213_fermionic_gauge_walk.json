@@ -1,0 +1,100 @@
+{
+  "numerical_nodes": [
+    {
+      "k_over_pi": [
+        0.499999999999966,
+        0.9999999999999927,
+        0.5000000000000016
+      ],
+      "quasienergy": 0,
+      "determinant": 0.9994832846232552,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.19586787134017905,
+        0.49999999999997485,
+        0.49999999999995837
+      ],
+      "quasienergy": 0,
+      "determinant": -0.968262032776949,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        7.835721974904313e-16,
+        0.5000000000000011,
+        0.4999999999999993
+      ],
+      "quasienergy": 0,
+      "determinant": 0.9994832846010461,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.5000000000000095,
+        0.4999999999999966,
+        8.905553108097847e-15
+      ],
+      "quasienergy": 0,
+      "determinant": 0.9994832845977687,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.19586787134014563,
+        0.9999999999999973,
+        3.56308715663931e-14
+      ],
+      "quasienergy": 0,
+      "determinant": -0.9682620327662536,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        0.6958678713401436,
+        0.0,
+        0.4999999999999997
+      ],
+      "quasienergy": 0,
+      "determinant": -0.9682620327951944,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        0.9999999999999989,
+        0.9999999999999991,
+        0.999999999999999
+      ],
+      "quasienergy": 0,
+      "determinant": 0.9994832846565294,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.6958678713409348,
+        0.5000000000006168,
+        1.0778546420515251e-12
+      ],
+      "quasienergy": 0,
+      "determinant": -0.9682620327722329,
+      "chirality": -1
+    }
+  ],
+  "node_counts_by_quasienergy_chirality": {
+    "(0, 1)": 4,
+    "(0, -1)": 4
+  },
+  "finite_BCC_sites": 16,
+  "two_fermion_dimension": 496,
+  "gauge_covariance_residual": 2.779829012898036e-15,
+  "interacting_four_steps_gauge_covariance_residual": 2.07679430804243e-15,
+  "erasure_recovery_entangled_state_residuals": [
+    3.528586096741156e-16,
+    3.256725356959127e-16,
+    3.115086276152433e-16,
+    3.1300819425869494e-16
+  ],
+  "independent_erasure_block_success_lower_bound": "(1-p)^4+4p(1-p)^3",
+  "scope": "Numerical node search on reduced momentum cube, not certified exhaustive. Exact free Fock lift and supplied onsite density interaction with background U1 link fields; no dynamical gauge field or anomalous chiral continuum. Native four-carrier code recovers any known single erasure including reference entanglement; no physical encoded FSWAP fault simulation or full noisy circuit threshold."
+}

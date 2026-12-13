@@ -1,0 +1,70 @@
+{
+  "exterior_degree_0_to_4_even_moments": [
+    [
+      1,
+      84,
+      61992,
+      202759200,
+      1302296704128,
+      9115917084320256
+    ],
+    [
+      8,
+      672,
+      343224,
+      564747120,
+      1491043729896,
+      4883583943119168
+    ],
+    [
+      28,
+      2352,
+      819504,
+      700449120,
+      905630798016,
+      1395769777472448
+    ],
+    [
+      56,
+      4704,
+      1180872,
+      522320400,
+      341903962008,
+      276848881235136
+    ],
+    [
+      70,
+      5880,
+      1285200,
+      367718400,
+      121433558400,
+      43576625635200
+    ]
+  ],
+  "moment_orders": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "alternating_even_trace_per_vertex": [
+    0,
+    0,
+    0,
+    0,
+    871393178880,
+    10746084700512000
+  ],
+  "first_nonzero_observed_order": 8,
+  "nine_cycle_holonomy_walk_counts_per_vertex": [
+    0,
+    0,
+    0,
+    0,
+    96821464320,
+    1194009411168000
+  ],
+  "scope": "Exact int64 matrix recurrence with bounded values and Python-integer norm squares. Local S9 exterior irreducibility and W(E8) transitivity give trace from one seed. Untwisted unweighted adjacency, not deformation coefficient. Odd supertrace moments vanish since odd reflection product cannot be 9-cycle."
+}

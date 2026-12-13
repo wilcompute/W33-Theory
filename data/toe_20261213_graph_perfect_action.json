@@ -1,0 +1,45 @@
+{
+  "native_one_vertex_neighbor_count": 84,
+  "existing_neighbor_edges": 756,
+  "generated_fill_edges": 2730,
+  "two_vertex_elimination_order_residuals": [
+    1.4210854715202004e-14,
+    1.4210854715202004e-14
+  ],
+  "determinant_factorization_residual": 1.8189894035458565e-12,
+  "exact_oscillator_refinement_rows": [
+    {
+      "clock": 0.2,
+      "interior_q": 0.2119222952561469,
+      "Hessian_eigenvalues": [
+        4.440892098500626e-16,
+        10.79885192662087
+      ]
+    },
+    {
+      "clock": 0.4,
+      "interior_q": 0.015395917359906006,
+      "Hessian_eigenvalues": [
+        0.0,
+        6.611489729987832
+      ]
+    },
+    {
+      "clock": 0.7,
+      "interior_q": -0.27808079030906246,
+      "Hessian_eigenvalues": [
+        -2.220446049250313e-16,
+        5.74729594829272
+      ]
+    },
+    {
+      "clock": 0.9,
+      "interior_q": -0.4614836014396794,
+      "Hessian_eigenvalues": [
+        0.0,
+        7.121971725121313
+      ]
+    }
+  ],
+  "scope": "Gaussian Schur complement gives exact graph-changing refinement/coarse-graining consistency, but creates nonlocal fill edges. Oscillator exact Hamilton principal action has local clock refinement null direction and Hamilton-Jacobi constraint; supplied parametrized dynamics, not ADM or dynamical gravity."
+}

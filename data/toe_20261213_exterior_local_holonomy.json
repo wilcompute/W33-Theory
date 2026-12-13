@@ -1,0 +1,51 @@
+{
+  "real_space_supertrace_moments_vanish_through": 9,
+  "first_nonzero_real_space_moment": 10,
+  "exact_integer_holonomy_certificate": true,
+  "birthday_search": [
+    {
+      "half_length": 5,
+      "samples": 300000,
+      "adjacent_endpoint_collisions": 215194,
+      "tested_pairs": 165
+    }
+  ],
+  "zero_voltage_nine_cycle_witness": {
+    "length": 10,
+    "root_indices": [
+      80,
+      48,
+      60,
+      40,
+      51,
+      82,
+      63,
+      108,
+      27,
+      44
+    ],
+    "permutation": [
+      6,
+      2,
+      7,
+      8,
+      5,
+      3,
+      1,
+      4,
+      0
+    ],
+    "translation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "scope": "Exact vanishing for full Bloch integral, or diagonal real-space trace, through order9, all positive edge weights. Witness provides upper bound on first surviving order; randomized search cannot prove absence at intermediate lengths. Root displacement law supplied. Exterior virtual matter not physical field content."
+}

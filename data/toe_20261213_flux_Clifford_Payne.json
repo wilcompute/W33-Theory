@@ -1,0 +1,27 @@
+{
+  "exact_product_Gram_scalar": "(3/2) [sum_{n in Z} exp(-pi sqrt(3) n^2)]^4",
+  "product_Gram_scalar": 1.5526809921384737,
+  "normalized_Yukawa_singular_value": 1.2460662069643305,
+  "analytic_numeric_residual": 1.432187701766452e-13,
+  "flux_point_group_order": 24,
+  "point_group_element_orders": {
+    "2": 1,
+    "1": 1,
+    "6": 8,
+    "3": 8,
+    "4": 6
+  },
+  "magnetic_symplectic_image": "SL(2,3)",
+  "projective_clifford_group_order": 216,
+  "two_copy_commutant_dimension": 2,
+  "symmetric_square_irreducible": true,
+  "Payne_group_law": "(a,b,d)*(c,e,f)=(a+c+b f-d e,b+e,d+f) mod3",
+  "Schr_rep": "omega^(a+2bd) X^b Z^d",
+  "Fourier_embedding": "T_j(g)=row_j(rho(g)^dagger)/3",
+  "Payne_multiplicity_block_eigenvalues": [
+    -5,
+    1,
+    1
+  ],
+  "scope": "Exact point group and abstract Clifford irreducibility force the continuum multiplication Gram scalar on Sym\u00b2 (provided full metric and cocycle symmetry). Payne regular shell embeds three copies of the magnetic irrep by explicit matrix coefficients; choice of generators/basis is not canonical, trinification gauge intertwiner not established. Graph spectrum on multiplicity not family factor."
+}

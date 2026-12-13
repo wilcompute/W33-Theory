@@ -1,0 +1,173 @@
+{
+  "grid_rows": [
+    {
+      "N": 6,
+      "zero_mode_Gram_eigenvalues": [
+        -1.3743350444564063e-16,
+        -1.0128998467314539e-16,
+        -9.299904463625688e-17,
+        0.17085062495709896,
+        0.39131286397070614,
+        1.4071275897811986
+      ],
+      "geometric_C3_eigenvalues": [
+        [
+          -0.5000000000000009,
+          -0.8660254037844402
+        ],
+        [
+          1.0000000000000053,
+          -1.1102230246251565e-16
+        ],
+        [
+          1.000000000000008,
+          5.551115123125783e-17
+        ]
+      ],
+      "C3_exponents": [
+        2,
+        0,
+        0
+      ],
+      "magnetic_operator_residual": 6.074720164391325e-12,
+      "product_Gram_eigenvalues": [
+        1.5526820029371766,
+        1.5526820029372983,
+        1.5526820029373343,
+        1.552682002937407,
+        1.5526820029374504,
+        1.5526820029375128
+      ],
+      "product_C3_exponents": [
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "N": 8,
+      "zero_mode_Gram_eigenvalues": [
+        -1.0374731547423617e-16,
+        -1.4730612756898028e-17,
+        8.528249490835652e-19,
+        0.17085062495709102,
+        0.3913128639706859,
+        1.4071275897811248
+      ],
+      "geometric_C3_eigenvalues": [
+        [
+          -0.5000000000000009,
+          -0.8660254037844402
+        ],
+        [
+          1.0000000000000038,
+          1.1102230246251565e-16
+        ],
+        [
+          1.0000000000000113,
+          5.551115123125783e-17
+        ]
+      ],
+      "C3_exponents": [
+        2,
+        0,
+        0
+      ],
+      "magnetic_operator_residual": 5.367746159365436e-12,
+      "product_Gram_eigenvalues": [
+        1.55268099213695,
+        1.5526809921369806,
+        1.5526809921391391,
+        1.5526809921392166,
+        1.5526809921392304,
+        1.55268099213929
+      ],
+      "product_C3_exponents": [
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "N": 10,
+      "zero_mode_Gram_eigenvalues": [
+        -1.6563811254488226e-17,
+        4.4319386870117146e-17,
+        5.551115122790259e-17,
+        0.17085062495709155,
+        0.3913128639706865,
+        1.4071275897811255
+      ],
+      "geometric_C3_eigenvalues": [
+        [
+          -0.5000000000000009,
+          -0.8660254037844405
+        ],
+        [
+          1.0000000000000022,
+          -1.1102230246251565e-16
+        ],
+        [
+          1.0000000000000064,
+          -5.551115123125783e-17
+        ]
+      ],
+      "C3_exponents": [
+        2,
+        0,
+        0
+      ],
+      "magnetic_operator_residual": 5.201770956306211e-12,
+      "product_Gram_eigenvalues": [
+        1.5526809921383304,
+        1.5526809921384237,
+        1.5526809921384501,
+        1.552680992138484,
+        1.5526809921385427,
+        1.5526809921385538
+      ],
+      "product_C3_exponents": [
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "charge2_zero_mode_dimension": 12,
+  "product_map_rank": 6,
+  "anomaly_example_fields": [
+    [
+      3,
+      16,
+      2,
+      1
+    ],
+    [
+      6,
+      10,
+      1,
+      -1
+    ],
+    [
+      12,
+      1,
+      0,
+      1
+    ]
+  ],
+  "anomaly_mixed_gravity_cubic": [
+    0,
+    0,
+    0
+  ],
+  "scope": "Actual continuum magnetic projector on horizontal Z4 torus, geometric C3 pullback in fixed symmetric gauge; common spin lift phase not computed. Gauge-invariant cubic uses charge -2 Higgs conjugate to 12 charge2 sections, not the prior 3 charge-one Higgs assumption. Gram supplies normalized overlap singular values but not physical Higgs VEVs. Anomaly example is supplied extra species, no mass/exotic lifting or local orbifold anomaly inflow derived."
+}
