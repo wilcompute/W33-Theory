@@ -1,0 +1,82 @@
+{
+ "quarks_displaced_wells": {
+  "0.001-0.003": {
+   "P_all7": 0.0152,
+   "V_median": [
+    0.0202,
+    0.0189,
+    0.0026
+   ]
+  },
+  "0.003-0.01": {
+   "P_all7": 0.012,
+   "V_median": [
+    0.0232,
+    0.0209,
+    0.0074
+   ]
+  },
+  "0.01-0.03": {
+   "P_all7": 0.0048,
+   "V_median": [
+    0.0448,
+    0.0321,
+    0.0225
+   ]
+  },
+  "0.03-0.1": {
+   "P_all7": 0.0008,
+   "V_median": [
+    0.1162,
+    0.0796,
+    0.0728
+   ]
+  },
+  "0.1-0.3": {
+   "P_all7": 0.0,
+   "V_median": [
+    0.3104,
+    0.2207,
+    0.2258
+   ]
+  }
+ },
+ "leptons_three_centre": {
+  "(0, 1, 2)": {
+   "P_all": 0.0,
+   "s12_median": 0.004454078356676905,
+   "Ue3_median": 0.007284809369040271
+  },
+  "(0, 2, 1)": {
+   "P_all": 0.0,
+   "s12_median": 0.4432543953821743,
+   "Ue3_median": 0.04244036962752835
+  },
+  "(1, 0, 2)": {
+   "P_all": 0.0006666666666666666,
+   "s12_median": 0.004147838842593999,
+   "Ue3_median": 0.007635857353482748
+  },
+  "(1, 2, 0)": {
+   "P_all": 0.0033333333333333335,
+   "s12_median": 0.1876981210331145,
+   "Ue3_median": 0.525352382951561
+  },
+  "(2, 0, 1)": {
+   "P_all": 0.014666666666666666,
+   "s12_median": 0.4661783466030199,
+   "Ue3_median": 0.04153333451263584
+  },
+  "(2, 1, 0)": {
+   "P_all": 0.004666666666666667,
+   "s12_median": 0.1819744893780963,
+   "Ue3_median": 0.5197325421454191
+  }
+ },
+ "nulls": {
+  "FN_quarks": 0.2,
+  "lepton_anarchy": 0.009,
+  "lepton_FN_L001": 0.027
+ },
+ "scope": "Evaluation-formula texture (exact for coherent centres, b70f7d2fe) with supplied random centres, shifts, displacements, mass-informed coefficient bands and phases; fair-null priors; 0.5 dex windows."
+}
