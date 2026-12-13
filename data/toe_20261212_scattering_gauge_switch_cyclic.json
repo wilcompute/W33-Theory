@@ -1,0 +1,524 @@
+﻿{
+  "scattering": {
+    "O8_real_quartic_invariants": 8,
+    "O8_complex_number_preserving_invariants": 21,
+    "continuum_frobenius_squared": 256000,
+    "rank120_best_relative_error_squared": "101/224",
+    "onsite_relative_error_squared": "23/4",
+    "minimum_exact_quartic_sampling_lines": 1716,
+    "eigenvalues": [
+      "120",
+      "360/7",
+      "20",
+      "100/21",
+      "0"
+    ],
+    "multiplicities": [
+      1,
+      35,
+      294,
+      1386,
+      5544
+    ],
+    "rank": 1716,
+    "pair_charge_dimensions": [
+      2420,
+      2420,
+      2420
+    ],
+    "charge_ranks": [
+      568,
+      574,
+      574
+    ],
+    "charge_nullities": [
+      1852,
+      1846,
+      1846
+    ],
+    "six_sector_labels": [
+      "30",
+      "03",
+      "21-linear",
+      "21-harmonic",
+      "12-linear",
+      "12-harmonic"
+    ],
+    "pair_ranks": [
+      {
+        "pair": [
+          0,
+          0
+        ],
+        "bidegree": [
+          6,
+          0
+        ],
+        "exact_rank": 84,
+        "bidegree_upper_bound": 84,
+        "structural_upper_bound": 84
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "bidegree": [
+          3,
+          3
+        ],
+        "exact_rank": 400,
+        "bidegree_upper_bound": 400,
+        "structural_upper_bound": 400
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "bidegree": [
+          5,
+          1
+        ],
+        "exact_rank": 35,
+        "bidegree_upper_bound": 224,
+        "structural_upper_bound": 35
+      },
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "bidegree": [
+          5,
+          1
+        ],
+        "exact_rank": 224,
+        "bidegree_upper_bound": 224,
+        "structural_upper_bound": 224
+      },
+      {
+        "pair": [
+          0,
+          4
+        ],
+        "bidegree": [
+          4,
+          2
+        ],
+        "exact_rank": 80,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 80
+      },
+      {
+        "pair": [
+          0,
+          5
+        ],
+        "bidegree": [
+          4,
+          2
+        ],
+        "exact_rank": 350,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 350
+      },
+      {
+        "pair": [
+          1,
+          1
+        ],
+        "bidegree": [
+          0,
+          6
+        ],
+        "exact_rank": 84,
+        "bidegree_upper_bound": 84,
+        "structural_upper_bound": 84
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "bidegree": [
+          2,
+          4
+        ],
+        "exact_rank": 80,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 80
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "bidegree": [
+          2,
+          4
+        ],
+        "exact_rank": 350,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 350
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "bidegree": [
+          1,
+          5
+        ],
+        "exact_rank": 35,
+        "bidegree_upper_bound": 224,
+        "structural_upper_bound": 35
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "bidegree": [
+          1,
+          5
+        ],
+        "exact_rank": 224,
+        "bidegree_upper_bound": 224,
+        "structural_upper_bound": 224
+      },
+      {
+        "pair": [
+          2,
+          2
+        ],
+        "bidegree": [
+          4,
+          2
+        ],
+        "exact_rank": 10,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 10
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "bidegree": [
+          4,
+          2
+        ],
+        "exact_rank": 80,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 80
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "bidegree": [
+          3,
+          3
+        ],
+        "exact_rank": 16,
+        "bidegree_upper_bound": 400,
+        "structural_upper_bound": 16
+      },
+      {
+        "pair": [
+          2,
+          5
+        ],
+        "bidegree": [
+          3,
+          3
+        ],
+        "exact_rank": 99,
+        "bidegree_upper_bound": 400,
+        "structural_upper_bound": 99
+      },
+      {
+        "pair": [
+          3,
+          3
+        ],
+        "bidegree": [
+          4,
+          2
+        ],
+        "exact_rank": 350,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 350
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "bidegree": [
+          3,
+          3
+        ],
+        "exact_rank": 99,
+        "bidegree_upper_bound": 400,
+        "structural_upper_bound": 99
+      },
+      {
+        "pair": [
+          3,
+          5
+        ],
+        "bidegree": [
+          3,
+          3
+        ],
+        "exact_rank": 400,
+        "bidegree_upper_bound": 400,
+        "structural_upper_bound": 400
+      },
+      {
+        "pair": [
+          4,
+          4
+        ],
+        "bidegree": [
+          2,
+          4
+        ],
+        "exact_rank": 10,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 10
+      },
+      {
+        "pair": [
+          4,
+          5
+        ],
+        "bidegree": [
+          2,
+          4
+        ],
+        "exact_rank": 80,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 80
+      },
+      {
+        "pair": [
+          5,
+          5
+        ],
+        "bidegree": [
+          2,
+          4
+        ],
+        "exact_rank": 350,
+        "bidegree_upper_bound": 350,
+        "structural_upper_bound": 350
+      }
+    ]
+  },
+  "switching": {
+    "coherent_switch_error": 3.3306690738754696e-16,
+    "closed_encoding_HTdagger_error": 5.51009619119041e-16,
+    "history_states": 29,
+    "protected_history": [
+      50,
+      1,
+      3
+    ],
+    "path_gap": 0.011724085691280806,
+    "gauge_rotation_weights": [
+      9,
+      7,
+      7
+    ],
+    "subsystem": [
+      15,
+      1,
+      3,
+      3
+    ],
+    "center_rank": 11,
+    "gauge_rank": 17,
+    "dressed_logical_counts": [
+      0,
+      0,
+      49
+    ],
+    "X_gauges": [
+      120,
+      102,
+      85
+    ],
+    "Z_gauges": [
+      2191,
+      645,
+      390
+    ],
+    "forward_reverse_logical_basis_checks": 32,
+    "max_switch_residual": 7.850462293418876e-17,
+    "outcome_probability": 0.12499999999999999,
+    "universal_ideal_gates": [
+      "H",
+      "S",
+      "CNOT",
+      "Tdagger"
+    ],
+    "circuit_level_fault_tolerance_tested": false
+  },
+  "cyclic": {
+    "reverse_arrow_dimension": 9,
+    "cases": [
+      {
+        "top": [
+          1,
+          0
+        ],
+        "lower": [
+          0,
+          0,
+          -1
+        ],
+        "reverse_cup_rank": 7,
+        "reverse_kernel": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "top": [
+          1,
+          1
+        ],
+        "lower": [
+          -1,
+          -1,
+          0
+        ],
+        "reverse_cup_rank": 7,
+        "reverse_kernel": [
+          [
+            0,
+            -1,
+            1,
+            -1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "top": [
+          1,
+          -1
+        ],
+        "lower": [
+          1,
+          -1,
+          0
+        ],
+        "reverse_cup_rank": 7,
+        "reverse_kernel": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    "quadratic_obstructions_cancel": true,
+    "higher_Massey_products_checked": false,
+    "actual_cyclic_bundle_proved": false
+  },
+  "geometry": {
+    "max_residual": 6.039613253960852e-14,
+    "SO8_generator_count": 28,
+    "edge_Ward_residual": 6.039613253960852e-14,
+    "nonlinear_shifted_Leibniz": true,
+    "nonabelian_bianchi_residual": 4.088619820174532e-14,
+    "spacetime_diffeomorphism_derived": false
+  },
+  "capacity": {
+    "bounds": [
+      {
+        "lines": 40,
+        "relative_Frobenius_squared": "2"
+      },
+      {
+        "lines": 80,
+        "relative_Frobenius_squared": "1/2"
+      },
+      {
+        "lines": 100,
+        "relative_Frobenius_squared": "1/5"
+      },
+      {
+        "lines": 119,
+        "relative_Frobenius_squared": "1/119"
+      },
+      {
+        "lines": 120,
+        "relative_Frobenius_squared": "0"
+      }
+    ],
+    "minimum_d_above_two": 8,
+    "next_known_exact_dimension": 23,
+    "channels_ratio": "115/6",
+    "spatial_dimension_derived": false
+  }
+}
