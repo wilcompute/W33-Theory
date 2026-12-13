@@ -17,7 +17,8 @@ lp = J("toe_pass12902_lepto.json")
 cdm = J("toe_pass12928_round.json")
 au1 = J("toe_pass12936_round.json")
 r37 = J("toe_pass12938_round.json")
-alvs = J("toe_pass12940_round.json")  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
+alvs = J("toe_pass12940_round.json")
+r41 = J("toe_pass12941_round.json")  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
 
 
 def span(*factors):
@@ -46,6 +47,7 @@ models = {
         ("Belle 2026 m_psi window", tuple(l08["Bprime_audit"]["m_psi_share"]), "Pass 12908"),
         ("baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4)", (r10["baryogenesis"]["factors"]["Bprime"]["1e-05"], r10["baryogenesis"]["factors"]["Bprime"]["0.0001"]), "Pass 12910"),
         ("second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion)", (r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_generic_axion"]), "Passes 12912-12913"),
+        ("meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression", tuple(r41["Bprime_radion_factor"]), "Pass 12941 (rule c: corner rows charged for moduli)"),
     ],
     "C-DM (conjecture, Passes 12922-12928)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
                                               for f in cdm["ledger_factors"]],
@@ -77,13 +79,13 @@ oddsAB = sum(out["A"]["evidence"]) / sum(out["B'"]["evidence"])
 import itertools, statistics
 optsA = dict(overclosure=[0.53, 0.57, 0.77], ordering=[0.843, 0.916], trials=[1 / 4, 1 / 8, 1 / 16], quality=[1.0],
              mt=[v["dlog"] / abs(r09["A_audit"]["dlog10mu0_dMt"]) for v in r14["A_mt_factor"].values()])
-optsB = dict(range_=list(r14["range_factor"].values()), baryo=[1.01, 1.35, 2.00], dm2=[r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_ULA"], 0.155], mpsi=list(l08["Bprime_audit"]["m_psi_share"]))
+optsB = dict(range_=list(r14["range_factor"].values()), baryo=[1.01, 1.35, 2.00], dm2=[r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_ULA"], 0.155], mpsi=list(l08["Bprime_audit"]["m_psi_share"]), radion=[r41["Bprime_radion_factor"][0], 0.68, 1.0])
 baseA = W * 0.25 * abs(r09["A_audit"]["dlog10mu0_dMt"]) * 0.082 * r10["baryogenesis"]["factors"]["A"]
 baseB = W * abs(l08["Bprime_audit"]["dy_dMt_172p80"])
 ratios = []
 for a in itertools.product(*optsA.values()):
     for b in itertools.product(*optsB.values()):
-        ratios.append(baseA * a[0] * a[1] * a[2] * a[3] * a[4] / (baseB * b[0] * b[1] * b[2] * b[3]))
+        ratios.append(baseA * a[0] * a[1] * a[2] * a[3] * a[4] / (baseB * b[0] * b[1] * b[2] * b[3] * b[4]))
 ratios.sort(); q = lambda p: ratios[int(p * (len(ratios) - 1))]
 out["prior_sweep"] = dict(n=len(ratios), median=q(0.5), p16=q(0.16), p84=q(0.84), p025=q(0.025), p975=q(0.975), frac_A_ahead=sum(r > 1 for r in ratios) / len(ratios))
 lines += ["**Outside the evidence (convention, Passes 12733/12938):** naturalness (A >= 7e5 vs B′ ~ 4) and strong CP (A solves it if its axion has quality; B′ and C-DM do not) are tracked separately, not multiplied in.", ""]
