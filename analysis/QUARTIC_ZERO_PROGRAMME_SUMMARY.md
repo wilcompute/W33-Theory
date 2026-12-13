@@ -78,3 +78,11 @@ The SM Higgs quartic λ vanishes at μ₀ ≈ 3.3×10¹⁰ GeV for the combined 
 Also:
 - Σm_ν at σ ≈ 0.015 eV (~2030) tests m_ν1 ≳ 0.03 eV, though not exact masslessness;
 - CMB-S4 ΔN_eff and r.
+
+## Addendum (Passes 12948–12950): the finite-unification closure
+
+**What it does.** Finite SU(5)'s g_t² = (8/5)g², combined with tan β = 1 SUSY at μ₀, predicts M_t = 172.68 (172.53–172.85), against the measured 172.71 ± 0.23.
+- Of four published gauge–Yukawa relations, only this one works. Look-elsewhere ≈ 0.05.
+- The parallel track's Spin(8) ratio 7/8 fails.
+
+**What breaks it.** The same model's b–τ unification fails structurally: y_b/y_τ = 0.77 at M_SS from SM running, and no states at or above M_SS reach 1. **It is a coincidence-level top hit, not a model.**
