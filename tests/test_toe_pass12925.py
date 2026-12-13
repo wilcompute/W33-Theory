@@ -17,4 +17,5 @@ def test_beta_half():
 def test_cdm_in_ledger():
     L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
     ev = [v for k, v in L.items() if k.startswith("C-DM")][0]["evidence"]
-    assert 0.005 < ev[0] < ev[1] < 0.05 and abs(L["odds_A_Bprime"] - 1.10) < 0.01
+    # band revised in Pass 12926 (inflationary production); only existence and A:B' are pinned here
+    assert 0 < ev[0] < ev[1] < 0.1 and abs(L["odds_A_Bprime"] - 1.10) < 0.01

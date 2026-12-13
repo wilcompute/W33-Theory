@@ -25,7 +25,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4) | 1.337–1.725 | Pass 12910 |
 | second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion) | 0.077–0.155 | Passes 12912-12913 |
 
-## C-DM (conjecture, Passes 12922-12925): **0.010–0.025**
+## C-DM (conjecture, Passes 12922-12926): **0.002–0.053**
 
 | factor | value | source |
 |---|---|---|
@@ -33,8 +33,9 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1)) | 0.200–0.333 | Pass 12925 |
 | prescription I (vs scale-invariant II, where C vanishes) | 0.500 | Pass 12924 |
 | trials: coincidence M ~ mu0 (same as A's f_a ~ mu0) | 0.125 | Pass 12733 convention |
-| dark matter: PIDM relic, T_rh log-uniform 1e9-1e16 | 0.052 | Pass 12925 |
-| baryogenesis density (thermal leptogenesis at T_rh ~ 1e13; A's factor) | 1.080 | Pass 12910 (A's value) |
+| dark matter: inflationary gravitational production, Omega ~ m^2 T_rh, T_rh log-uniform 1e6-1e16 | 0.109 | Pass 12926 (1109.2524) |
+| baryogenesis: T_rh ~ 1e8 below thermal leptogenesis; non-thermal (inflaton -> N) leptogenesis, A's density x 1/3-1 | 0.360–1.080 | Pass 12926 |
+| inflation: Starobinsky-class n_s at the low T_rh vs CMB-SPA(+DESI); other high-scale models allowed | 0.300–1.000 | Pass 12926 |
 
 ## hybrid (closed): **0.002–0.004**
 
@@ -56,3 +57,13 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | Belle II inclusive 10 ab-1 | 0.48 |
 | haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.17 |
 | HL-LHC top-partner discovery | 0.03 |
+
+## Expected information per experiment (A, B′, C-DM; priors 0.37 / 0.33 / 0.30 from evidence midpoints)
+
+| experiment | bits |
+|---|---|
+| FCC-hh top partner to ~10 TeV | 0.92 |
+| broadband to 1.5 meV by ~2045 | 0.85 |
+| Belle II inclusive 50 ab-1 | 0.66 |
+| FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.19 |
+| haloscopes by ~2035 (A's band) | 0.18 |

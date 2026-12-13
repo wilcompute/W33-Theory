@@ -16,6 +16,8 @@ Claude track. Script `analysis/toe_pass12925_cdm.py`. Data `data/toe_pass12925_c
 
 **Requirement:** high-scale inflation, with m_φ ~ 10¹³ GeV and ρ_end ~ 10⁶⁴ GeV⁴ (Starobinsky-like).
 
+> **CORRECTED in Pass 12926:** §1 counts only thermal production. Inflationary gravitational production of a fermion lighter than H_e ([Chung et al. 1109.2524](https://arxiv.org/abs/1109.2524), Eq. 28) dominates, and at T_rh ~ 10¹³ GeV it overproduces by about 10⁴–10⁵. The relic needs **T_rh ~ 10⁸ GeV** (a factor-10 band). The §3 ledger factors for dark matter and baryogenesis are revised in 12926.
+
 ## 2. Vacuum stability through that inflation: passes, non-trivially
 
 A metastable Higgs (λ < 0 above μ₀) survives high-scale inflation only within a window of the non-minimal coupling.

@@ -14,7 +14,7 @@ r13 = J("toe_pass12913_round.json"); r14 = J("toe_pass12914_round.json")
 r09, r10, r12, l08, d07, k07 = (J(f) for f in ("toe_pass12909_round.json", "toe_pass12910_round.json", "toe_pass12912_round.json",
                                               "toe_pass12908_ledger.json", "toe_pass12907_dm.json", "toe_pass12907_kappa.json"))
 lp = J("toe_pass12902_lepto.json")
-cdm = J("toe_pass12925_cdm.json")
+cdm = J("toe_pass12926_cdm2.json")  # C-DM factors: Pass 12925, revised in 12926 (1109.2524)
 
 
 def span(*factors):
@@ -43,7 +43,7 @@ models = {
         ("baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4)", (r10["baryogenesis"]["factors"]["Bprime"]["1e-05"], r10["baryogenesis"]["factors"]["Bprime"]["0.0001"]), "Pass 12910"),
         ("second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion)", (r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_generic_axion"]), "Passes 12912-12913"),
     ],
-    "C-DM (conjecture, Passes 12922-12925)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
+    "C-DM (conjecture, Passes 12922-12926)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
                                               for f in cdm["ledger_factors"]],
     "hybrid (closed)": [
         ("m_t sensitivity: W x |dy'/dM_t|", W * abs(l08["Bprime_audit"]["dy_dMt_hybrid"]), "Pass 12908"),
@@ -97,6 +97,20 @@ for e, (sA, sB) in exps.items():
 info.sort(key=lambda t: -t[1])
 out["information_bits"] = dict(info)
 lines += ["## Expected information per experiment (A vs B′ only, at these odds)", "", "| experiment | bits |", "|---|---|"] + [f"| {e} | {v:.2f} |" for e, v in info] + [""]
+# three-model information (Pass 12926): A, B', C-DM at evidence midpoints; outcomes are binary
+mid = {k: sum(out[k]["evidence"]) / 2 for k in ("A", "B'", "C-DM (conjecture, Passes 12922-12926)")}
+Z = sum(mid.values()); P3 = [mid[k] / Z for k in mid]
+exps3 = {"FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": (0.45, 0.45, 0.95),
+         "haloscopes by ~2035 (A's band)": (0.30, 0.0, 0.0), "broadband to 1.5 meV by ~2045": (0.96, 0.0, 0.0),
+         "Belle II inclusive 50 ab-1": (0.0, sum(c50) / len(c50), 0.0), "FCC-hh top partner to ~10 TeV": (0.0, 1.0, 0.0)}
+info3 = []
+for e, ss in exps3.items():
+    ps = sum(p * s_ for p, s_ in zip(P3, ss))
+    info3.append((e, H([ps, 1 - ps]) - sum(p * H([s_, 1 - s_]) for p, s_ in zip(P3, ss))))
+info3.sort(key=lambda t: -t[1])
+out["information_bits_three_models"] = dict(info3); out["posterior_three_models"] = dict(zip(mid, P3))
+lines += [f"## Expected information per experiment (A, B′, C-DM; priors {P3[0]:.2f} / {P3[1]:.2f} / {P3[2]:.2f} from evidence midpoints)", "",
+          "| experiment | bits |", "|---|---|"] + [f"| {e} | {v:.2f} |" for e, v in info3] + [""]
 json.dump(out, open(os.path.join(ROOT, "data", "toe_ledger.json"), "w", encoding="utf-8"), indent=1, default=float)
 open(os.path.join(ROOT, "analysis", "TOE_LEDGER.md"), "w", encoding="utf-8").write("\n".join(lines))
 for name in models: print(f"{name}: {out[name]['evidence'][0]:.4f}-{out[name]['evidence'][1]:.4f}")

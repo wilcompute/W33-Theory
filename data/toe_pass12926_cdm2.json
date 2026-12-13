@@ -1,0 +1,165 @@
+{
+ "gravity_only_lambda_threshold": {
+  "formula": "-5*M**4*xi**2/(8*pi**2*Mbar**4)",
+  "values": {
+   "4": -1.101538003139814e-33,
+   "64": -1.101538003139814e-33
+  },
+  "gravitational_running_at_mu0": 4.2164026495874246e-16
+ },
+ "relic": [
+  {
+   "fermion_dof": 4,
+   "M_GeV": 68498237027.486145,
+   "Chung x0.1": {
+    "T_rh": 852513378.9862202,
+    "thermal_share": 2.3733275124158137e-13,
+    "H_rh": 1.0212122152330607
+   },
+   "Chung": {
+    "T_rh": 85251337.89864223,
+    "thermal_share": 2.373327512417501e-16,
+    "H_rh": 0.010212122152335449
+   },
+   "Chung x10": {
+    "T_rh": 8525133.789864225,
+    "thermal_share": 2.373327512417503e-19,
+    "H_rh": 0.00010212122152335454
+   },
+   "overproduction_at_T_1p2e13": 140760.25427621024
+  },
+  {
+   "fermion_dof": 16,
+   "M_GeV": 48435567901.458916,
+   "Chung x0.1": {
+    "T_rh": 1705026757.9705558,
+    "thermal_share": 1.3425567824002052e-12,
+    "H_rh": 4.084848860923213
+   },
+   "Chung": {
+    "T_rh": 170502675.79728425,
+    "thermal_share": 1.3425567824056071e-15,
+    "H_rh": 0.0408484886093417
+   },
+   "Chung x10": {
+    "T_rh": 17050267.57972845,
+    "thermal_share": 1.3425567824056133e-18,
+    "H_rh": 0.0004084848860934182
+   },
+   "overproduction_at_T_1p2e13": 70380.12713810512
+  },
+  {
+   "fermion_dof": 64,
+   "M_GeV": 34249118513.743073,
+   "Chung x0.1": {
+    "T_rh": 3410053515.919792,
+    "thermal_share": 7.594648039562974e-12,
+    "H_rh": 16.339395443488545
+   },
+   "Chung": {
+    "T_rh": 341005351.5945664,
+    "thermal_share": 7.594648039735834e-15,
+    "H_rh": 0.1633939544373648
+   },
+   "Chung x10": {
+    "T_rh": 34100535.1594569,
+    "thermal_share": 7.59464803973601e-18,
+    "H_rh": 0.0016339395443736727
+   },
+   "overproduction_at_T_1p2e13": 35190.06356905256
+  }
+ ],
+ "inflation": {
+  "C-DM central": {
+   "T_rh": 85251337.89864223,
+   "N": 50.073347604353216,
+   "n_s": 0.9600585921316328,
+   "r": 0.004785948187521799,
+   "pull_SPA": -2.3761842025355087,
+   "pull_SPA_DESI": -4.4790742387025775
+  },
+  "C-DM low": {
+   "T_rh": 8525133.789864225,
+   "N": 49.31093358984255,
+   "n_s": 0.9594410437118154,
+   "r": 0.004935086805560619,
+   "pull_SPA": -2.5633200873286683,
+   "pull_SPA_DESI": -4.6996272457802295
+  },
+  "C-DM high": {
+   "T_rh": 852513378.9862202,
+   "N": 50.83583840082142,
+   "n_s": 0.9606576764952561,
+   "r": 0.004643455256255777,
+   "pull_SPA": -2.194643486286016,
+   "pull_SPA_DESI": -4.2651155374085326
+  },
+  "instant (1e15)": {
+   "T_rh": 1000000000000000.0,
+   "N": 55.465146297960715,
+   "n_s": 0.9639413193060751,
+   "r": 0.0039006853601593118,
+   "pull_SPA": -1.1996002102802756,
+   "pull_SPA_DESI": -3.0923859621160528
+  },
+  "r_lower_bound_from_He_10m": 7.636103609227046e-06
+ },
+ "stability_min_operator_dim": {
+  "4": 9,
+  "64": 8
+ },
+ "ledger_factors": [
+  {
+   "name": "m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof",
+   "value": [
+    14.655127494378053,
+    21.609401489936154
+   ],
+   "source": "Pass 12925"
+  },
+  {
+   "name": "trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1))",
+   "value": [
+    0.2,
+    0.3333333333333333
+   ],
+   "source": "Pass 12925"
+  },
+  {
+   "name": "prescription I (vs scale-invariant II, where C vanishes)",
+   "value": 0.5,
+   "source": "Pass 12924"
+  },
+  {
+   "name": "trials: coincidence M ~ mu0 (same as A's f_a ~ mu0)",
+   "value": 0.125,
+   "source": "Pass 12733 convention"
+  },
+  {
+   "name": "dark matter: inflationary gravitational production, Omega ~ m^2 T_rh, T_rh log-uniform 1e6-1e16",
+   "value": 0.10857362047581294,
+   "source": "Pass 12926 (1109.2524)"
+  },
+  {
+   "name": "baryogenesis: T_rh ~ 1e8 below thermal leptogenesis; non-thermal (inflaton -> N) leptogenesis, A's density x 1/3-1",
+   "value": [
+    0.36000000000000004,
+    1.08
+   ],
+   "source": "Pass 12926"
+  },
+  {
+   "name": "inflation: Starobinsky-class n_s at the low T_rh vs CMB-SPA(+DESI); other high-scale models allowed",
+   "value": [
+    0.3,
+    1.0
+   ],
+   "source": "Pass 12926"
+  }
+ ],
+ "ledger_evidence": [
+  0.002148066338308994,
+  0.052789746511750384
+ ],
+ "verdict": "C-DM round 2: inflationary gravitational production dominates, so the relic needs T_rh ~ 1e8 GeV (factor-10 band), not 1e13 (Pass 12925 corrected); thermal leptogenesis is then unavailable and a non-thermal route is needed; Starobinsky at that T_rh gives n_s ~ 0.960, in tension with CMB-SPA(+DESI); no tensor test; stability needs an exact discrete symmetry or decay operators of dimension >= 9. A gravity-only sector shifts lambda by ~1e-33, so lambda(M) = 0 cannot be set by the carrier: in C-DM it is a coincidence (the 1/8 trials factor stays)."
+}
