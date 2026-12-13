@@ -1,0 +1,82 @@
+{
+  "native_two_eliminated_mode_squared_frequencies": [
+    84,
+    86
+  ],
+  "boundary_memory_residue_eigenvalues": [
+    101,
+    65
+  ],
+  "memory_kernel": "-pp^T exp(-sqrt84 |t|)/(4 sqrt84) -mm^T exp(-sqrt86 |t|)/(4 sqrt86)",
+  "instantaneous_static_error_rows": [
+    {
+      "omega": 0,
+      "static_approx_operator_error": 0.0
+    },
+    {
+      "omega": 0.1,
+      "static_approx_operator_error": 0.00014312355105117875
+    },
+    {
+      "omega": 1,
+      "static_approx_operator_error": 0.014145658263305322
+    },
+    {
+      "omega": 4,
+      "static_approx_operator_error": 0.19238095238095237
+    },
+    {
+      "omega": 10,
+      "static_approx_operator_error": 0.6534679089026915
+    }
+  ],
+  "cluster_vertices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16
+  ],
+  "joint_space_time_refinement": [
+    {
+      "clock": 0.18,
+      "action_error": 7.105427357601002e-15,
+      "joint_schur_error": 1.3322676295501878e-15,
+      "clock_null_residual": 1.1411623821081933e-13,
+      "normalized_kernel_prefactor_error": 3.552713678800501e-15
+    },
+    {
+      "clock": 0.35,
+      "action_error": 0.0,
+      "joint_schur_error": 8.881784197001252e-16,
+      "clock_null_residual": 2.894186944517774e-14,
+      "normalized_kernel_prefactor_error": 0.0
+    },
+    {
+      "clock": 0.6,
+      "action_error": 0.0,
+      "joint_schur_error": 4.440892098500626e-16,
+      "clock_null_residual": 1.4686135753015265e-14,
+      "normalized_kernel_prefactor_error": 0.0
+    },
+    {
+      "clock": 0.91,
+      "action_error": 0.0,
+      "joint_schur_error": 2.220446049250313e-15,
+      "clock_null_residual": 1.140505478557173e-13,
+      "normalized_kernel_prefactor_error": 0.0
+    }
+  ],
+  "scope": "Exact Euclidean quadratic perfect propagator on supplied connected native cluster; determinant and intermediate clock null direction preserved by spatial elimination. Exact full native two-site frequency-dependent Schur kernel proves temporal memory and need for two auxiliary modes to realize it as finite oscillator model. Not graph-changing ADM gravity or derivation of two helicities."
+}

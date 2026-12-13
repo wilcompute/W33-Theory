@@ -1,0 +1,165 @@
+{
+  "BCC_sites": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      2
+    ]
+  ],
+  "tree_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ]
+  ],
+  "chord_edges": [
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "cycle_rank": 3,
+  "finite_gauge_group_order": 27,
+  "pure_gauge_invariant_dimension": 2835,
+  "matter_pair_invariant_dimension_per_location": 19683,
+  "physical_dimension_with_mobile_location_and_metric": 314928,
+  "gauge_fixed_simulated_dimension": 2834352,
+  "rows": [
+    {
+      "step": 1,
+      "normalization": 0.9999999999995128,
+      "gauge_residual": 1.2268317571560378e-16,
+      "metric_erasure_recovery_residual": 5.735698286964856e-16,
+      "metric_environment_entropy_bits": 0.08958456722105498,
+      "mobile_site_probabilities": [
+        0.7246941240297866,
+        0.059780978198749286,
+        0.053671462961641395,
+        0.04914241222506395,
+        0.04503141206620162,
+        0.02481735478263606,
+        0.022482862256446363,
+        0.020379393479475004
+      ]
+    },
+    {
+      "step": 2,
+      "normalization": 0.9999999999999355,
+      "gauge_residual": 1.4675549760300632e-16,
+      "metric_erasure_recovery_residual": 1.4818694667911265e-16,
+      "metric_environment_entropy_bits": 0.25910574870108305,
+      "mobile_site_probabilities": [
+        0.2323602689139267,
+        0.08415644391755764,
+        0.10690568046250669,
+        0.08889580019763471,
+        0.0738037252898688,
+        0.16840132569197072,
+        0.13606237447009578,
+        0.10941438105643989
+      ]
+    },
+    {
+      "step": 3,
+      "normalization": 0.9999999999999705,
+      "gauge_residual": 1.4395867473522176e-16,
+      "metric_erasure_recovery_residual": 2.0199218018116075e-16,
+      "metric_environment_entropy_bits": 0.40504179531264584,
+      "mobile_site_probabilities": [
+        0.02887182370260355,
+        0.02171693433089208,
+        0.06455381799361268,
+        0.04931803914644285,
+        0.0375823292956044,
+        0.36873583152936346,
+        0.25571443504791563,
+        0.17350678895356672
+      ]
+    },
+    {
+      "step": 4,
+      "normalization": 1.0000000000000047,
+      "gauge_residual": 1.3831713412715218e-16,
+      "metric_erasure_recovery_residual": 1.0122419937530335e-15,
+      "metric_environment_entropy_bits": 0.47186757597619616,
+      "mobile_site_probabilities": [
+        0.026213269923944748,
+        0.22760299322127622,
+        0.023764203399003998,
+        0.017691566242774574,
+        0.013110148526103049,
+        0.38040587802359244,
+        0.20688937976372915,
+        0.1043225608995774
+      ]
+    }
+  ],
+  "scope": "Finite non-Abelian H27 lattice gauge comparator, spanning-tree gauge fixed with exact residual Gauss invariance. One mobile fundamental fermion and fixed conjugate source; no many-fermion exchange in one-particle sector. Metric is supplied control qubit with dynamical rotation, not Einstein backreaction. Known single-carrier erasure ideal recovery on compressed Schmidt reference; no circuit-level noisy implementation, non-Abelian continuum SU3 or gravitational helicities."
+}

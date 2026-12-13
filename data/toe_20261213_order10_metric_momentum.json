@@ -1,0 +1,39 @@
+{
+  "sample_count": 120000,
+  "proposal_count": 4439660,
+  "exact_uniform_sampling_from_compressed_path_orbits": true,
+  "homogeneous_sample_mean": 0.7212742283950604,
+  "homogeneous_standard_error": 0.024763940210388684,
+  "homogeneous_exact": 0.7285932206634784,
+  "finite_q_rows": [
+    {
+      "q": 0.04,
+      "flat_subtracted_trace_coefficient_per_loop": 0.0001505681715319106,
+      "divided_by_q_squared": 0.09410510720744411,
+      "standard_error_over_q_squared": 0.009263672278766195,
+      "force_balance_residual": 2.3911970994827707e-12
+    },
+    {
+      "q": 0.08,
+      "flat_subtracted_trace_coefficient_per_loop": 0.0006017734678897642,
+      "divided_by_q_squared": 0.09402710435777566,
+      "standard_error_over_q_squared": 0.009254629110156891,
+      "force_balance_residual": 1.533140788560227e-10
+    },
+    {
+      "q": 0.16,
+      "flat_subtracted_trace_coefficient_per_loop": 0.00239910854365916,
+      "divided_by_q_squared": 0.09371517748668592,
+      "standard_error_over_q_squared": 0.009218591984935071,
+      "force_balance_residual": 1.0726404981904984e-08
+    },
+    {
+      "q": 0.32,
+      "flat_subtracted_trace_coefficient_per_loop": 0.009468839339241695,
+      "divided_by_q_squared": 0.09246913417228217,
+      "standard_error_over_q_squared": 0.009076586018087546,
+      "force_balance_residual": 5.005158733723444e-13
+    }
+  ],
+  "scope": "Uniform Monte Carlo from exact order-ten loop population (endpoint-orbit weighted rejection, uniform root and stabilizer). q response uses force-balanced linear stress and supplied homogeneous second-order term for real sinusoidal perturbation, normalized by cos\u00b2 average; no exact complete finite-q census or nonlinear metric completion. Standard errors Monte Carlo only, not systematic physical uncertainties."
+}
