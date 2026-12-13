@@ -21,8 +21,8 @@ def test_ledger_sweep():
     out = subprocess.run([sys.executable, os.path.join(ROOT, "analysis", "toe_ledger.py")], capture_output=True, text=True, timeout=300)
     assert out.returncode == 0, out.stderr[-2000:]
     L = J("toe_ledger.json"); s = L["prior_sweep"]
-    assert s["n"] >= 972 and s["p16"] < s["median"] < s["p84"] and 0.6 < s["frac_A_ahead"] < 0.95      # sweep enlarged in Pass 12914
-    assert abs(L["A"]["evidence"][0] - 0.0259) < 5e-4
+    assert s["n"] >= 972 and s["p16"] < s["median"] < s["p84"] and 0.5 < s["frac_A_ahead"] < 0.95      # sweep enlarged in Pass 12914; A quality factor in Pass 12937 lowers it to ~0.60
+    assert abs(L["A"]["evidence"][0] - 0.0078) < 5e-4  # x quality 0.3-1.0 (Pass 12937); was 0.0259
 
 
 def test_writeup():

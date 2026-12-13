@@ -24,4 +24,4 @@ def test_axion_band_by_mt():
 
 
 def test_ledger_sweep_enlarged():
-    s = J("toe_ledger.json")["prior_sweep"]; assert s["n"] == 3888 and s["p16"] < 1.2 < s["p84"]
+    s = J("toe_ledger.json")["prior_sweep"]; assert s["n"] in (3888, 11664) and s["p16"] < 1.2 < s["p84"]

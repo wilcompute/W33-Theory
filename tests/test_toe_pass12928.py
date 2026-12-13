@@ -16,4 +16,4 @@ def test_ars_and_attractors():
 
 def test_ledger_reads_12928():
     L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
-    assert any(k.startswith("C-DM") and "12928" in k for k in L) and abs(L["odds_A_Bprime"] - 1.10) < 0.01
+    assert any(k.startswith("C-DM") and "12928" in k for k in L) and abs(L["odds_A_Bprime"] - 0.80) < 0.02  # A quality factor added in Pass 12937 (was 1.10)

@@ -4,7 +4,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 
 **Change policy (Pass 12915):** a factor changes only for a new measurement or limit, an outside objection, or a demonstrated inconsistency between models, stated in the pass that makes the change. No further prior re-tuning without one of these.
 
-## A: **0.026–0.041**
+## A: **0.008–0.041**
 
 | factor | value | source |
 |---|---|---|
@@ -14,6 +14,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | overclosure risk (2025-26 string ranges) | 0.530–0.770 | Pass 12744; unchanged in 12911 |
 | neutrino ordering vs data | 0.843–0.916 | Pass 12903 |
 | baryogenesis density (MFV leptogenesis) | 1.080 | Pass 12910 |
+| axion quality: GS route (FI ~ 0, alpha_A^-1 >~ 27) or the N_DW >= 11 floor that breaks A's unification content | 0.300–1.000 | Pass 12937 (rule c, flagged in 12936) |
 
 ## B': **0.013–0.048**
 
@@ -58,25 +59,25 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | axion DM incl. PQ sector and T_RH bound | 0.023 | Pass 12907 |
 | unification (generic kappa, orbifold) | 0.107–0.209 | Passes 12907/12909 |
 
-**A : B′ = 1.10** (midpoints). Prior sweep over every alternative choice (3888 combinations, Passes 12913-12914): median 2.20, 68% 0.95–5.35, 95% 0.47–11.31; A ahead in 83%.
+**A : B′ = 0.80** (midpoints). Prior sweep over every alternative choice (11664 combinations, Passes 12913-12914): median 1.31, 68% 0.48–3.52, 95% 0.20–8.24; A ahead in 60%.
 
 ## Expected information per experiment (A vs B′ only, at these odds)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 1.00 |
-| broadband to 1.5 meV by ~2045 | 0.87 |
-| Belle II inclusive 50 ab-1 | 0.68 |
-| Belle II inclusive 10 ab-1 | 0.48 |
+| FCC-hh top partner to ~10 TeV | 0.99 |
+| broadband to 1.5 meV by ~2045 | 0.88 |
+| Belle II inclusive 50 ab-1 | 0.66 |
+| Belle II inclusive 10 ab-1 | 0.45 |
 | haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.17 |
-| HL-LHC top-partner discovery | 0.03 |
+| HL-LHC top-partner discovery | 0.02 |
 
-## Expected information per experiment (A, B′, C-DM; priors 0.36 / 0.33 / 0.31 from evidence midpoints)
+## Expected information per experiment (A, B′, C-DM; priors 0.29 / 0.36 / 0.35 from evidence midpoints)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 0.91 |
-| broadband to 1.5 meV by ~2045 | 0.84 |
-| Belle II inclusive 50 ab-1 | 0.65 |
-| FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.20 |
-| haloscopes by ~2035 (A's band) | 0.18 |
+| FCC-hh top partner to ~10 TeV | 0.94 |
+| broadband to 1.5 meV by ~2045 | 0.78 |
+| Belle II inclusive 50 ab-1 | 0.67 |
+| FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.21 |
+| haloscopes by ~2035 (A's band) | 0.17 |

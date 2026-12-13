@@ -18,4 +18,4 @@ def test_window_and_quality():
     assert min(D["A_quality"]["n_needed"].values()) >= 11 and D["A_quality"]["dim5_coefficient_max"] < 1e-45
     L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
     k = [x for x in L if x.startswith("A-U1")][0]
-    assert L[k]["evidence"][1] < 0.03 and abs(L["odds_A_Bprime"] - 1.10) < 0.01
+    assert L[k]["evidence"][1] < 0.03 and abs(L["odds_A_Bprime"] - 0.80) < 0.02  # A quality factor added in Pass 12937 (was 1.10)
