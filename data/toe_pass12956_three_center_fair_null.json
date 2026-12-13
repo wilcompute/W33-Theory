@@ -1,0 +1,64 @@
+{
+ "same_order": {
+  "P_all7": 0.00425,
+  "n": 4000,
+  "best_max_miss": 0.37990446079893525,
+  "best_residuals": {
+   "mc/mt": -0.315,
+   "mu/mc": 0.107,
+   "ms/mb": 0.351,
+   "md/ms": 0.216,
+   "Vus": -0.38,
+   "Vcb": -0.234,
+   "Vub": -0.066
+  },
+  "best_eps": [
+   0.002659618610820583,
+   0.18956431683421932
+  ],
+  "fail_fraction_per_observable": {
+   "mc/mt": 0.631,
+   "mu/mc": 0.67,
+   "ms/mb": 0.626,
+   "md/ms": 0.707,
+   "Vus": 0.767,
+   "Vcb": 0.502,
+   "Vub": 0.682
+  },
+  "J_median": 1.5578632106522714e-07
+ },
+ "independent_order": {
+  "P_all7": 0.0005,
+  "n": 4000,
+  "best_max_miss": 0.3679305542574425,
+  "best_residuals": {
+   "mc/mt": -0.368,
+   "mu/mc": 0.004,
+   "ms/mb": 0.141,
+   "md/ms": 0.035,
+   "Vus": -0.235,
+   "Vcb": -0.295,
+   "Vub": -0.18
+  },
+  "best_eps": [
+   0.0025144749478944635,
+   0.08750622321701661
+  ],
+  "fail_fraction_per_observable": {
+   "mc/mt": 0.628,
+   "mu/mc": 0.675,
+   "ms/mb": 0.609,
+   "md/ms": 0.72,
+   "Vus": 0.456,
+   "Vcb": 0.823,
+   "Vub": 0.744
+  },
+  "J_median": 0.0001967968915430967
+ },
+ "parallel_as_published_shared_eps": {
+  "P_all7": 0.0,
+  "n": 2000
+ },
+ "FN_textbook_reference_P": 0.2,
+ "scope": "Evaluation-formula texture of b70f7d2fe s4 with physical Q-sharing; supplied random eps, prefactors, phases, centres and shifts (fair-null priors, not fits). 0.5 dex windows as Passes 12944-12955."
+}
