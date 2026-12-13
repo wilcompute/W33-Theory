@@ -1,0 +1,158 @@
+{
+  "E8_quartic_channels": {
+    "1": {
+      "gram": [
+        [
+          "777600/31",
+          "0",
+          "-777600/31"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-777600/31",
+          "0",
+          "777600/31"
+        ]
+      ],
+      "energy": "777600*(t - 1)**4*(2*t + 1)**2/31",
+      "derivative_positive_factor": "9331200*(2*t + 1)/31",
+      "second_order": "-4665600/31",
+      "normalized_samples": [
+        1.0,
+        0.7119140625,
+        0.25,
+        0.0244140625,
+        0.0
+      ]
+    },
+    "3875": {
+      "gram": [
+        [
+          "14774400/7",
+          "0",
+          "259200"
+        ],
+        [
+          "0",
+          "8294400/7",
+          "0"
+        ],
+        [
+          "259200",
+          "0",
+          "7516800/7"
+        ]
+      ],
+      "energy": "259200*(t - 1)**4*(132*t**4 + 320*t**3 + 388*t**2 + 228*t + 57)/7",
+      "derivative_positive_factor": "1036800*(264*t**3 + 428*t**2 + 342*t + 91)/7",
+      "second_order": "-6739200",
+      "normalized_samples": [
+        1.0,
+        0.7980410927220395,
+        0.34676535087719296,
+        0.042695697985197366,
+        0.0
+      ]
+    },
+    "27000": {
+      "gram": [
+        [
+          "2911334400/217",
+          "0",
+          "-7257600/31"
+        ],
+        [
+          "0",
+          "78796800/7",
+          "0"
+        ],
+        [
+          "-7257600/31",
+          "0",
+          "1786406400/217"
+        ]
+      ],
+      "energy": "1036800*(t - 1)**4*(6789*t**4 + 15748*t**3 + 19106*t**2 + 11232*t + 2808)/217",
+      "derivative_positive_factor": "4147200*(13578*t**3 + 20770*t**2 + 16848*t + 4487)/217",
+      "second_order": "-1329177600/31",
+      "normalized_samples": [
+        1.0,
+        0.7980814713698167,
+        0.3470733729522792,
+        0.04280584286420773,
+        0.0
+      ]
+    }
+  },
+  "protected_reduction_parent": "[[8,6,2]]_3",
+  "reduction_adjoint_rank": 248,
+  "reduction_orbit_dimension": 162,
+  "one_site_compression_residual": 3.7522207554342654e-16,
+  "flavor_ratio_001_required_relative_perturbation": "49/101",
+  "W33_cubes": 3240,
+  "W33_squares": 1620,
+  "W33_cubes_per_square": 12,
+  "W33_cube_orbit": 3240,
+  "W33_boundary_ranks": [
+    [
+      2,
+      200,
+      201
+    ],
+    [
+      3,
+      201,
+      201
+    ],
+    [
+      5,
+      201,
+      201
+    ],
+    [
+      101,
+      201,
+      201
+    ]
+  ],
+  "W33_square_triangle_pi1_trivial": true,
+  "W33_BFS_level2_edge_checks": 4320,
+  "W33_spectral_dimension_peak_sample": 3.718481804448205,
+  "W33_spectral_dimension_strict_upper": 4,
+  "common_flat_BPS_c": [
+    "25/72",
+    "5/36"
+  ],
+  "common_curved_BPS_c_intersection": "-25/54",
+  "Spin10_16_long_root_doublets": 4,
+  "E6_27_long_root_doublets": 6,
+  "three_family_Spin10_long_root_doublets": 12,
+  "balanced_shift_ring_sizes": [
+    3,
+    32
+  ],
+  "QCA_single_shift_index": 3,
+  "QCA_balanced_shift_index": 1,
+  "W33_square_integral_H1": "Z/2",
+  "W33_square_triangle_integral_H1": "0",
+  "W33_square_HNF_determinant": 2,
+  "protected_pair_algebras": {
+    "(0, 1)": "commutative C9",
+    "(0, 2)": "matrix M3",
+    "(0, 3)": "commutative C9",
+    "(1, 2)": "commutative C9",
+    "(1, 3)": "matrix M3",
+    "(2, 3)": "commutative C9"
+  },
+  "logical_Paulis_min_weight_counts": [
+    1,
+    0,
+    32,
+    48
+  ],
+  "maximally_mixed_code_proper_region_entropy_first_variation_zero": true
+}
