@@ -140,6 +140,58 @@
    0.052789746511750384
   ]
  },
+ "A-U1' (built model, Passes 12932-12935)": {
+  "factors": [
+   {
+    "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| (as A)",
+    "value": 5.229505158552772,
+    "source": "Pass 12909"
+   },
+   {
+    "name": "viable fraction of the scanned U(1)' configurations (Pass 12934)",
+    "value": 0.24444444444444444,
+    "source": "Pass 12934"
+   },
+   {
+    "name": "stop mixing |X_t| <~ 0.5 M_SS (uniform prior on [0, 2])",
+    "value": 0.25,
+    "source": "Pass 12934"
+   },
+   {
+    "name": "axion all of DM: uniform-angle probability over viable configs",
+    "value": [
+     0.0,
+     0.2972
+    ],
+    "source": "Pass 12935"
+   },
+   {
+    "name": "overclosure risk (as A)",
+    "value": [
+     0.53,
+     0.77
+    ],
+    "source": "Pass 12744"
+   },
+   {
+    "name": "neutrino ordering (as A)",
+    "value": [
+     0.843,
+     0.916
+    ],
+    "source": "Pass 12903"
+   },
+   {
+    "name": "baryogenesis density (as A; T_rh ~ 1e9 from the bino bound)",
+    "value": 1.0799999999999998,
+    "source": "Pass 12910"
+   }
+  ],
+  "evidence": [
+   0.0,
+   0.07235016655082879
+  ]
+ },
  "hybrid (closed)": {
   "factors": [
    {
