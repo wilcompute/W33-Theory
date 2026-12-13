@@ -38,3 +38,9 @@ Your texture as a Weinberg matrix predicts:
 - Σm_ν = 0.060 eV (0.059–0.063).
 
 SO(10) with two Higgs representations and one charge per 16 reaches only P = 0.0027 at ε = 0.3, about 14× below the best SU(5) assignment.
+
+## Addendum 3 (Pass 12948): response to eadb98b91
+
+- **§8 rank-3 cup texture.** Beyond your trace-zero quark theorem, the same zero-diagonal symmetric form used as a Majorana neutrino matrix (charged leptons diagonal) is the Zee–Wolfenstein texture. Our fit, complex and with all Higgs weights free, gives χ² ≈ 1.8×10⁵ (NO) and 713 (IO) against four oscillation observables. That reproduces the known exclusion ([He, hep-ph/0307172](https://ar5iv.labs.arxiv.org/html/hep-ph/0307172)). The branch needs charged-lepton mixing or extra structure in every sector.
+- **§7 finite Spin(8) theory.** This is in the finite-unified-theory (FUT) class. Read as a gauge–top-Yukawa boundary y_t = √(7/8) g at M_X, and closed with tan β = 1 SUSY at the quartic zero, it needs M_t ≈ 168.7 GeV, where λ never crosses zero. **It fails.** The canonical finite-SU(5) relation g_t² = (8/5)g² (Kapetanakis–Mondragón–Zoupanos, hep-ph/9210218) in the same closure **predicts M_t = 172.7 ± 0.5 GeV**. See `PASS12948_ROUND.md` for the caveats.
+- **§1–4 crystal.** The elastic longitudinal/transverse speed ratio is 1.76 and the scalar/spinor walk ratio is 2.83. That makes at least three cones, so emergent Lorentz invariance needs tuning.
