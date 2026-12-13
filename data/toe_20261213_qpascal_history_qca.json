@@ -1,0 +1,880 @@
+{
+  "constants": [
+    {
+      "n": 10,
+      "e": 2.5937424601000023,
+      "pi": 3.221088996975674,
+      "phi": 1.6179775280898876
+    },
+    {
+      "n": 100,
+      "e": 2.7048138294215285,
+      "pi": 3.149456428081303,
+      "phi": 1.618033988749895
+    },
+    {
+      "n": 1000,
+      "e": 2.7169239322355936,
+      "pi": 3.1423781499034096,
+      "phi": 1.618033988749895
+    }
+  ],
+  "qLucas_counts": [
+    {
+      "p": 3,
+      "q": 2,
+      "order": 2,
+      "counts": [
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          18,
+          108
+        ],
+        [
+          54,
+          648
+        ]
+      ]
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "order": 3,
+      "counts": [
+        [
+          3,
+          6
+        ],
+        [
+          21,
+          168
+        ],
+        [
+          147,
+          4704
+        ],
+        [
+          1029,
+          131712
+        ]
+      ]
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "order": 4,
+      "counts": [
+        [
+          4,
+          10
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          100,
+          2250
+        ],
+        [
+          500,
+          33750
+        ]
+      ]
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "order": 1,
+      "counts": [
+        [
+          5,
+          15
+        ],
+        [
+          25,
+          225
+        ],
+        [
+          125,
+          3375
+        ]
+      ]
+    }
+  ],
+  "complex_root_support": "3 N(N+1) on 3N rows",
+  "qcommuting_frame": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      2
+    ]
+  ],
+  "LCU_cubes": [
+    {
+      "branches": 2,
+      "three_step_success": 0.0625,
+      "cubic_residual": 1.5649770047170465e-16
+    },
+    {
+      "branches": 3,
+      "three_step_success": 0.012345679012345678,
+      "cubic_residual": 1.4793048618989977e-16
+    },
+    {
+      "branches": 4,
+      "three_step_success": 0.00390625,
+      "cubic_residual": 7.864725342376807e-17
+    },
+    {
+      "branches": 5,
+      "three_step_success": 0.0016,
+      "cubic_residual": 6.245004513516506e-17
+    }
+  ],
+  "incoherent_eigenvalue_abs_squared_times16": {
+    "16": 3,
+    "7": 24,
+    "1": 36,
+    "4": 18
+  },
+  "tetrahedral_three_step_endpoints": [
+    20,
+    4
+  ],
+  "tetrahedral_success": 0.0009765624999999997,
+  "multinomial_support": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      3,
+      15
+    ],
+    [
+      2,
+      9,
+      225
+    ],
+    [
+      3,
+      27,
+      3375
+    ],
+    [
+      4,
+      81,
+      50625
+    ],
+    [
+      5,
+      243,
+      759375
+    ],
+    [
+      6,
+      729,
+      11390625
+    ]
+  ],
+  "multinomial_support_dimension": 2.464973520717927,
+  "CQCA_periods": [
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      9,
+      36
+    ],
+    [
+      27,
+      108
+    ],
+    [
+      81,
+      324
+    ]
+  ],
+  "trace_automaton_states": 12,
+  "trace_counts": [
+    1,
+    9,
+    59,
+    417,
+    3155,
+    24681,
+    195755,
+    1560945,
+    12472259,
+    99732153,
+    797719451,
+    6381342273,
+    51049498163
+  ],
+  "trace_generating_function": "(14*z**2 + 3*z - 1)/((z - 1)*(3*z - 1)*(8*z - 1))",
+  "trace_digit_transitions": [
+    [
+      0,
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      3
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      7,
+      8,
+      2,
+      9,
+      1,
+      5,
+      1,
+      9
+    ],
+    [
+      3,
+      8,
+      8,
+      3,
+      1,
+      3,
+      10,
+      10,
+      3
+    ],
+    [
+      4,
+      8,
+      7,
+      1,
+      9,
+      4,
+      1,
+      6,
+      9
+    ],
+    [
+      2,
+      9,
+      1,
+      5,
+      1,
+      9,
+      5,
+      10,
+      11
+    ],
+    [
+      9,
+      4,
+      1,
+      6,
+      9,
+      1,
+      11,
+      10,
+      6
+    ],
+    [
+      7,
+      1,
+      7,
+      3,
+      3,
+      7,
+      10,
+      9,
+      9
+    ],
+    [
+      8,
+      1,
+      8,
+      9,
+      9,
+      8,
+      11,
+      3,
+      3
+    ],
+    [
+      9,
+      7,
+      7,
+      9,
+      1,
+      9,
+      11,
+      11,
+      9
+    ],
+    [
+      3,
+      3,
+      7,
+      10,
+      9,
+      9,
+      10,
+      1,
+      10
+    ],
+    [
+      9,
+      9,
+      8,
+      11,
+      3,
+      3,
+      11,
+      1,
+      11
+    ]
+  ],
+  "trace_support_dimension": 1.892789260714372,
+  "offdiag_automaton_states": 14,
+  "offdiag_counts": [
+    0,
+    4,
+    50,
+    490,
+    4532,
+    41152,
+    371462,
+    3346438,
+    30127784,
+    271179580,
+    2440704794,
+    21966608866,
+    197700276956
+  ],
+  "offdiag_generating_function": "2*z*(3*z + 2)/((z + 1)*(3*z - 1)*(9*z - 1))",
+  "offdiag_digit_transitions": [
+    [
+      1,
+      2,
+      3,
+      0,
+      4,
+      0,
+      5,
+      6,
+      4
+    ],
+    [
+      0,
+      3,
+      2,
+      1,
+      7,
+      1,
+      8,
+      9,
+      7
+    ],
+    [
+      10,
+      2,
+      1,
+      6,
+      9,
+      2,
+      11,
+      0,
+      1
+    ],
+    [
+      12,
+      3,
+      0,
+      9,
+      6,
+      3,
+      13,
+      1,
+      0
+    ],
+    [
+      6,
+      10,
+      0,
+      4,
+      7,
+      4,
+      6,
+      5,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      5,
+      6,
+      4,
+      8,
+      11,
+      13
+    ],
+    [
+      4,
+      0,
+      10,
+      6,
+      4,
+      6,
+      11,
+      13,
+      9
+    ],
+    [
+      9,
+      12,
+      1,
+      7,
+      4,
+      7,
+      9,
+      8,
+      1
+    ],
+    [
+      1,
+      7,
+      1,
+      8,
+      9,
+      7,
+      5,
+      13,
+      11
+    ],
+    [
+      7,
+      1,
+      12,
+      9,
+      7,
+      9,
+      13,
+      11,
+      6
+    ],
+    [
+      2,
+      3,
+      12,
+      4,
+      0,
+      10,
+      6,
+      4,
+      6
+    ],
+    [
+      6,
+      9,
+      2,
+      11,
+      0,
+      1,
+      6,
+      11,
+      8
+    ],
+    [
+      3,
+      2,
+      10,
+      7,
+      1,
+      12,
+      9,
+      7,
+      9
+    ],
+    [
+      9,
+      6,
+      3,
+      13,
+      1,
+      0,
+      9,
+      13,
+      5
+    ]
+  ],
+  "memory": [
+    {
+      "memory_qutrits": 1,
+      "minimum_exact_classical_memory_dimension": 3,
+      "zero_input_period": 1
+    },
+    {
+      "memory_qutrits": 2,
+      "minimum_exact_classical_memory_dimension": 9,
+      "zero_input_period": 3
+    },
+    {
+      "memory_qutrits": 3,
+      "minimum_exact_classical_memory_dimension": 27,
+      "zero_input_period": 3
+    },
+    {
+      "memory_qutrits": 4,
+      "minimum_exact_classical_memory_dimension": 81,
+      "zero_input_period": 9
+    },
+    {
+      "memory_qutrits": 5,
+      "minimum_exact_classical_memory_dimension": 243,
+      "zero_input_period": 9
+    },
+    {
+      "memory_qutrits": 9,
+      "minimum_exact_classical_memory_dimension": 19683,
+      "zero_input_period": 9
+    },
+    {
+      "memory_qutrits": 10,
+      "minimum_exact_classical_memory_dimension": 59049,
+      "zero_input_period": 27
+    }
+  ],
+  "comb_Choi_rank": 9,
+  "comb_operator_Schmidt_ranks": [
+    9,
+    9
+  ],
+  "comb_causality_residuals": [
+    0.0,
+    1.3877787807814457e-17,
+    5.551115123125783e-17
+  ],
+  "Gupta_Sidki": [
+    {
+      "depth": 1,
+      "states": 3,
+      "group_order": 3,
+      "gap": 3.0
+    },
+    {
+      "depth": 2,
+      "states": 9,
+      "group_order": 27,
+      "gap": 1.2679491924311228
+    },
+    {
+      "depth": 3,
+      "states": 27,
+      "group_order": 2187,
+      "gap": 0.28480547229687136
+    },
+    {
+      "depth": 4,
+      "states": 81,
+      "group_order": 1162261467,
+      "gap": 0.06359978938077981
+    },
+    {
+      "depth": 5,
+      "states": 243,
+      "group_order": null,
+      "gap": 0.014149690159470207
+    }
+  ],
+  "diamond_Bloch": [
+    [
+      0.1,
+      [
+        [
+          0.49958347219741783,
+          0.9999999999999944
+        ],
+        [
+          0.49902686368820104,
+          0.9994423077345855
+        ],
+        [
+          0.4991672220238551,
+          0.999582968598249
+        ]
+      ]
+    ],
+    [
+      0.05,
+      [
+        [
+          0.4998958420134868,
+          0.9999999999999855
+        ],
+        [
+          0.49975688748244973,
+          0.9998609778988168
+        ],
+        [
+          0.49979170138580986,
+          0.999895810544523
+        ]
+      ]
+    ],
+    [
+      0.025,
+      [
+        [
+          0.4999739588757989,
+          0.9999999999999368
+        ],
+        [
+          0.49993923255353667,
+          0.9999652694571061
+        ],
+        [
+          0.4999479188366961,
+          0.9999739569090816
+        ]
+      ]
+    ],
+    [
+      0.0125,
+      [
+        [
+          0.49999348961691215,
+          0.9999999999996706
+        ],
+        [
+          0.4999848088054647,
+          0.9999913189244776
+        ],
+        [
+          0.49998697930249125,
+          0.9999934894945148
+        ]
+      ]
+    ]
+  ],
+  "comb_temporal_partial_transpose_negativity": [
+    1.0000000000000007,
+    1.0026435475585464e-16
+  ],
+  "causal_Pauli_hierarchy": [
+    {
+      "slots": 1,
+      "affine_dimension": 72,
+      "allowed_projective_Paulis": 36,
+      "symplectic_stabilizer_order": 576
+    },
+    {
+      "slots": 2,
+      "affine_dimension": 5904,
+      "allowed_projective_Paulis": 2952,
+      "symplectic_stabilizer_order": 331776
+    },
+    {
+      "slots": 3,
+      "affine_dimension": 478296,
+      "allowed_projective_Paulis": 239148,
+      "symplectic_stabilizer_order": 191102976
+    }
+  ],
+  "autonomous_Pascal_clocks": [
+    {
+      "n": 1,
+      "period": 3,
+      "Pascal_memory_qutrits": 2,
+      "optimal_orthogonal_clock_qutrits": 1,
+      "fourier_factor_error": 7.8497071255859805e-16
+    },
+    {
+      "n": 2,
+      "period": 9,
+      "Pascal_memory_qutrits": 4,
+      "optimal_orthogonal_clock_qutrits": 2,
+      "fourier_factor_error": 4.095805194048e-15
+    },
+    {
+      "n": 3,
+      "period": 27,
+      "Pascal_memory_qutrits": 10,
+      "optimal_orthogonal_clock_qutrits": 3,
+      "fourier_factor_error": 1.2081838514981732e-13
+    },
+    {
+      "n": 4,
+      "period": 81,
+      "Pascal_memory_qutrits": 28,
+      "optimal_orthogonal_clock_qutrits": 4,
+      "fourier_factor_error": 4.494083393445922e-13
+    },
+    {
+      "n": 5,
+      "period": 243,
+      "Pascal_memory_qutrits": 82,
+      "optimal_orthogonal_clock_qutrits": 5,
+      "fourier_factor_error": 4.123725841187381e-12
+    },
+    {
+      "n": 6,
+      "period": 729,
+      "Pascal_memory_qutrits": 244,
+      "optimal_orthogonal_clock_qutrits": 6,
+      "fourier_factor_error": 3.624908263714384e-11
+    }
+  ],
+  "Gupta_Sidki_upper_decimation": [
+    {
+      "depth": 2,
+      "upper_count": 1,
+      "full_size": 9,
+      "upper_map_error": 0.0
+    },
+    {
+      "depth": 3,
+      "upper_count": 3,
+      "full_size": 27,
+      "upper_map_error": 1.7763568394002505e-15
+    },
+    {
+      "depth": 4,
+      "upper_count": 7,
+      "full_size": 81,
+      "upper_map_error": 2.220446049250313e-15
+    },
+    {
+      "depth": 5,
+      "upper_count": 19,
+      "full_size": 243,
+      "upper_map_error": 3.552713678800501e-15
+    },
+    {
+      "depth": 6,
+      "upper_count": 55,
+      "full_size": 729,
+      "upper_map_error": 1.021405182655144e-14
+    }
+  ],
+  "Gupta_Sidki_spectral_dimension": 1.4608454206183703,
+  "diamond_metric_response_rank": 3,
+  "qcommuting_max_W33": 5,
+  "qcommuting_independent_max_W33": 4,
+  "static_branch_echo_max_error": 1.0948510389028342e-15,
+  "static_branch_success_lower_bound": "m^-4 for nonnegative weights summing to1",
+  "two_branch_exact_ratio_families": [
+    "(r,r,r)",
+    "(omega^2*r,r,omega*r)"
+  ],
+  "single_qutrit_failed_Kraus_rank": 2,
+  "temporal_supermap_cubic_identity": true,
+  "temporal_CSS_codes": [
+    {
+      "depth": 1,
+      "length": 3,
+      "logical": 1,
+      "distance": 2,
+      "relative_distance": 0.6666666666666666
+    },
+    {
+      "depth": 2,
+      "length": 9,
+      "logical": 1,
+      "distance": 4,
+      "relative_distance": 0.4444444444444444
+    },
+    {
+      "depth": 3,
+      "length": 27,
+      "logical": 1,
+      "distance": 8,
+      "relative_distance": 0.2962962962962962
+    },
+    {
+      "depth": 4,
+      "length": 81,
+      "logical": 1,
+      "distance": 16,
+      "relative_distance": 0.19753086419753083
+    },
+    {
+      "depth": 5,
+      "length": 243,
+      "logical": 1,
+      "distance": 32,
+      "relative_distance": 0.13168724279835387
+    }
+  ],
+  "ternary_concatenated_erasure_threshold": 0.5,
+  "flagged_Pauli_RG_certified_all_p_le": 0.174,
+  "flagged_Pauli_RG_interval_leaves": 156,
+  "flagged_Pauli_RG_max_cert_steps": 32,
+  "flagged_Pauli_RG_certified_points": [
+    [
+      0.1746,
+      24
+    ],
+    [
+      0.17469,
+      42
+    ],
+    [
+      0.1747,
+      -32
+    ]
+  ],
+  "flagged_Pauli_RG_numerical_transition": 0.1746901562408099
+}
