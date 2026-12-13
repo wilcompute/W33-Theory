@@ -1,0 +1,66 @@
+{
+ "flavour": {
+  "parallel texture (lower bound saturated)": {
+   "best_eps": 0.02,
+   "P_match": 0.0,
+   "median_r21": 0.34455621475225545,
+   "median_r32": 0.0010281998131778543
+  },
+  "FN control [[8,6,4],[6,4,2],[4,2,0]]": {
+   "best_eps": 0.19999999999999996,
+   "P_match": 0.5512,
+   "median_r21": 0.0023434454566935046,
+   "median_r32": 0.0019059487104592949
+  }
+ },
+ "bits_per_year": [
+  {
+   "experiment": "broadband to 1.5 meV by ~2045",
+   "bits": 0.7862678087714731,
+   "year": 2045,
+   "bits_per_year": 0.04138251625113016
+  },
+  {
+   "experiment": "Belle II inclusive 50 ab-1",
+   "bits": 0.5743613816725075,
+   "year": 2042,
+   "bits_per_year": 0.03589758635453172
+  },
+  {
+   "experiment": "haloscopes by ~2035 (A's band)",
+   "bits": 0.17121167960593503,
+   "year": 2033,
+   "bits_per_year": 0.024458811372276432
+  },
+  {
+   "experiment": "FCC-hh top partner to ~10 TeV",
+   "bits": 0.7806949484443874,
+   "year": 2075,
+   "bits_per_year": 0.0159325499682528
+  },
+  {
+   "experiment": "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)",
+   "bits": 0.23884641175573762,
+   "year": 2060,
+   "bits_per_year": 0.007024894463404048
+  }
+ ],
+ "nu_refit": {
+  "fit_bayes": {
+   "mean": -0.01999999999999999,
+   "sigma": 0.03888253625863624,
+   "BF": 1.6404178404986511
+  },
+  "fit_tight": {
+   "mean": -0.01999999999999999,
+   "sigma": 0.03306578148244089,
+   "BF": 1.7437995579891923
+  }
+ },
+ "derived_trials": {
+  "mu0_2012_inputs": 11345384177.866058,
+  "Ibanez_MSS": 50000000000.0,
+  "ratio": 4.4070786159490325,
+  "mu0_today": 33257100052.04183
+ }
+}
