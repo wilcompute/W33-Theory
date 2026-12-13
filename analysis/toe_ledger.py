@@ -104,8 +104,11 @@ r11 = J("toe_pass12911_round.json")
 c10 = [r11["belle2"][k]["coverage"] for k in r11["belle2"] if k.startswith("10 ")]
 c50 = [r11["belle2"][k]["coverage"] for k in r11["belle2"] if k.startswith("50 ")]
 H = lambda ps: -sum(p * math.log2(p) for p in ps if p > 0)
+f61 = J("toe_pass12961_forecast.json")
+_c = f61["scenarios"]["central"]; hal_A = 1 - (1 - _c[0]["sA"]) * (1 - _c[2]["sA"])
 pA = oddsAB / (1 + oddsAB); exps = {"FCC-hh top partner to ~10 TeV": (0.0, 1.0), "Belle II inclusive 50 ab-1": (0.0, sum(c50) / len(c50)),
-     "Belle II inclusive 10 ab-1": (0.0, sum(c10) / len(c10)), "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": (0.30, 0.0),
+     "Belle II inclusive 10 ab-1": (0.0, sum(c10) / len(c10)), "haloscopes by ~2035 (A's m_a 44-451 ueV at PDG 2026 M_t; P(signal|A) ~ 0.43, Pass 12961)": (hal_A, 0.0),
+     "Belle II ~2.5 ab-1 by ~2030 (realistic luminosity, Pass 12961)": (0.0, f61["belle_coverage_2p5_4p0"]["at_2p5"][1]),
      "broadband to 1.5 meV by ~2045": (0.96, 0.0), "HL-LHC top-partner discovery": (0.0, 0.05)}
 info = []
 for e, (sA, sB) in exps.items():
@@ -118,7 +121,7 @@ lines += ["## Expected information per experiment (A vs B′ only, at these odds
 mid = {k: sum(out[k]["evidence"]) / 2 for k in ("A", "B'", "C-DM (conjecture, Passes 12922-12928)")}
 Z = sum(mid.values()); P3 = [mid[k] / Z for k in mid]
 exps3 = {"FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": (0.45, 0.45, 0.95),
-         "haloscopes by ~2035 (A's band)": (0.30, 0.0, 0.0), "broadband to 1.5 meV by ~2045": (0.96, 0.0, 0.0),
+         "haloscopes by ~2035 (A's band)": (hal_A, 0.0, 0.0), "broadband to 1.5 meV by ~2045": (0.96, 0.0, 0.0),
          "Belle II inclusive 50 ab-1": (0.0, sum(c50) / len(c50), 0.0), "FCC-hh top partner to ~10 TeV": (0.0, 1.0, 0.0)}
 info3 = []
 for e, ss in exps3.items():

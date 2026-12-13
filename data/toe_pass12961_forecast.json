@@ -1,0 +1,164 @@
+{
+ "odds_start": 1.4120042513532467,
+ "stages": [],
+ "scenarios": {
+  "pessimistic reach": [
+   {
+    "stage": "2028 ALPHA Phase I (40-80 ueV)",
+    "sA": 0.0775080040441361,
+    "sB": 0.0,
+    "odds_if_all_null_so_far": 1.302562620129022,
+    "P_A_discovered_by_now": 0.045373730648618424,
+    "P_Bprime_discovered_by_now": 0.0,
+    "P_still_open": 0.9546262693513816
+   },
+   {
+    "stage": "2030 Belle II ~2.5 ab-1 (incremental)",
+    "sA": 0.0,
+    "sB": 0.4051155246120081,
+    "odds_if_all_null_so_far": 2.189606005904714,
+    "P_A_discovered_by_now": 0.045373730648618424,
+    "P_Bprime_discovered_by_now": 0.16795804749710513,
+    "P_still_open": 0.7866682218542764
+   },
+   {
+    "stage": "2035 MADMAX + full ALPHA (40-400 ueV, remaining share)",
+    "sA": 0.22460373221871804,
+    "sB": 0.0,
+    "odds_if_all_null_so_far": 1.697812324889995,
+    "P_A_discovered_by_now": 0.16666722578463672,
+    "P_Bprime_discovered_by_now": 0.16795804749710513,
+    "P_still_open": 0.6653747267182581
+   },
+   {
+    "stage": "2035 Belle II ~4 ab-1 (incremental over 2.5)",
+    "sA": 0.0,
+    "sB": 0.13046234518382271,
+    "odds_if_all_null_so_far": 1.95254606340069,
+    "P_A_discovered_by_now": 0.16666722578463672,
+    "P_Bprime_discovered_by_now": 0.20013461755456777,
+    "P_still_open": 0.6331981566607955
+   },
+   {
+    "stage": "~2041 HL-LHC top partner",
+    "sA": 0.0,
+    "sB": 0.05,
+    "odds_if_all_null_so_far": 2.0553116456849367,
+    "P_A_discovered_by_now": 0.16666722578463672,
+    "P_Bprime_discovered_by_now": 0.21085753504787677,
+    "P_still_open": 0.6224752391674866
+   }
+  ],
+  "central": [
+   {
+    "stage": "2028 ALPHA Phase I (40-80 ueV)",
+    "sA": 0.11626200606620415,
+    "sB": 0.0,
+    "odds_if_all_null_so_far": 1.2478418045169095,
+    "P_A_discovered_by_now": 0.0680605959729277,
+    "P_Bprime_discovered_by_now": 0.0,
+    "P_still_open": 0.9319394040270723
+   },
+   {
+    "stage": "2030 Belle II ~2.5 ab-1 (incremental)",
+    "sA": 0.0,
+    "sB": 0.4051155246120081,
+    "odds_if_all_null_so_far": 2.0976203887369054,
+    "P_A_discovered_by_now": 0.0680605959729277,
+    "P_Bprime_discovered_by_now": 0.16795804749710513,
+    "P_still_open": 0.7639813565299671
+   },
+   {
+    "stage": "2035 MADMAX + full ALPHA (40-400 ueV, remaining share)",
+    "sA": 0.3516797059577989,
+    "sB": 0.0,
+    "odds_if_all_null_so_far": 1.3599298672148263,
+    "P_A_discovered_by_now": 0.2500008386769553,
+    "P_Bprime_discovered_by_now": 0.16795804749710513,
+    "P_still_open": 0.5820411138259396
+   },
+   {
+    "stage": "2035 Belle II ~4 ab-1 (incremental over 2.5)",
+    "sA": 0.0,
+    "sB": 0.13046234518382271,
+    "odds_if_all_null_so_far": 1.5639689203595437,
+    "P_A_discovered_by_now": 0.2500008386769553,
+    "P_Bprime_discovered_by_now": 0.20013461755456777,
+    "P_still_open": 0.5498645437684769
+   },
+   {
+    "stage": "~2041 HL-LHC top partner",
+    "sA": 0.0,
+    "sB": 0.05,
+    "odds_if_all_null_so_far": 1.6462830740626777,
+    "P_A_discovered_by_now": 0.2500008386769553,
+    "P_Bprime_discovered_by_now": 0.21085753504787677,
+    "P_still_open": 0.539141626275168
+   }
+  ],
+  "optimistic reach": [
+   {
+    "stage": "2028 ALPHA Phase I (40-80 ueV)",
+    "sA": 0.1550160080882722,
+    "sB": 0.0,
+    "odds_if_all_null_so_far": 1.1931209889047971,
+    "P_A_discovered_by_now": 0.0907474612972369,
+    "P_Bprime_discovered_by_now": 0.0,
+    "P_still_open": 0.909252538702763
+   },
+   {
+    "stage": "2030 Belle II ~2.5 ab-1 (incremental)",
+    "sA": 0.0,
+    "sB": 0.4051155246120081,
+    "odds_if_all_null_so_far": 2.005634771569097,
+    "P_A_discovered_by_now": 0.0907474612972369,
+    "P_Bprime_discovered_by_now": 0.16795804749710513,
+    "P_still_open": 0.7412944912056579
+   },
+   {
+    "stage": "2035 MADMAX + full ALPHA (40-400 ueV, remaining share)",
+    "sA": 0.4904120012139271,
+    "sB": 0.0,
+    "odds_if_all_null_so_far": 1.0220474095396588,
+    "P_A_discovered_by_now": 0.3333344515692736,
+    "P_Bprime_discovered_by_now": 0.16795804749710513,
+    "P_still_open": 0.49870750093362126
+   },
+   {
+    "stage": "2035 Belle II ~4 ab-1 (incremental over 2.5)",
+    "sA": 0.0,
+    "sB": 0.13046234518382271,
+    "odds_if_all_null_so_far": 1.1753917773183984,
+    "P_A_discovered_by_now": 0.3333344515692736,
+    "P_Bprime_discovered_by_now": 0.20013461755456777,
+    "P_still_open": 0.4665309308761586
+   },
+   {
+    "stage": "~2041 HL-LHC top partner",
+    "sA": 0.0,
+    "sB": 0.05,
+    "odds_if_all_null_so_far": 1.2372545024404196,
+    "P_A_discovered_by_now": 0.3333344515692736,
+    "P_Bprime_discovered_by_now": 0.21085753504787677,
+    "P_still_open": 0.45580801338284965
+   }
+  ]
+ },
+ "belle_coverage_2p5_4p0": {
+  "at_2p5": [
+   0.06032532937527411,
+   0.4051155246120081,
+   0.6782574607026363
+  ],
+  "at_4p0": [
+   0.12407640370341745,
+   0.4827255483845736,
+   0.7366869442708862
+  ],
+  "at_10": [
+   0.24725702957463588,
+   0.6211844473600161,
+   0.8581821669443082
+  ]
+ }
+}

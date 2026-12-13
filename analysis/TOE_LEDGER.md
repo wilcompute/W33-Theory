@@ -86,7 +86,8 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | broadband to 1.5 meV by ~2045 | 0.85 |
 | Belle II inclusive 50 ab-1 | 0.68 |
 | Belle II inclusive 10 ab-1 | 0.48 |
-| haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.15 |
+| Belle II ~2.5 ab-1 by ~2030 (realistic luminosity, Pass 12961) | 0.25 |
+| haloscopes by ~2035 (A's m_a 44-451 ueV at PDG 2026 M_t; P(signal|A) ~ 0.43, Pass 12961) | 0.23 |
 | HL-LHC top-partner discovery | 0.03 |
 
 ## Expected information per experiment (A, B′, C-DM; priors 0.31 / 0.22 / 0.47 from evidence midpoints)
@@ -96,5 +97,5 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | broadband to 1.5 meV by ~2045 | 0.80 |
 | FCC-hh top partner to ~10 TeV | 0.76 |
 | Belle II inclusive 50 ab-1 | 0.56 |
+| haloscopes by ~2035 (A's band) | 0.26 |
 | FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.24 |
-| haloscopes by ~2035 (A's band) | 0.17 |
