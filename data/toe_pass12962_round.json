@@ -1,0 +1,61 @@
+{
+ "flag": {
+  "chi": 6,
+  "pi1": 0,
+  "quotient_generations": {
+   "1": 3.0,
+   "2": 1.5,
+   "3": 1.0,
+   "6": 0.5
+  },
+  "verdict": "three families only for trivial Gamma; any free quotient enabling Wilson lines gives 1.5, 1 or 0.5 generations"
+ },
+ "27_beta_shift": {
+  "delta_b_each_group_chiral_superfield": 3.0,
+  "equal_for_b1_b2_b3": true,
+  "note": "complete SU(5) multiplets: differences b_i - b_j unchanged, so unification mismatch at one loop unchanged"
+ },
+ "belle_vs_L": {
+  "1.0 ab-1": [
+   0.0,
+   0.2672320837449845,
+   0.5569400899688712
+  ],
+  "1.5 ab-1": [
+   0.0,
+   0.321759300213143,
+   0.6113450914261398
+  ],
+  "2.5 ab-1": [
+   0.06032532937527411,
+   0.4051155246120081,
+   0.6782574607026363
+  ],
+  "3.5 ab-1": [
+   0.10598671976773096,
+   0.46090632789752006,
+   0.720551769347451
+  ],
+  "5.0 ab-1": [
+   0.15427584928956997,
+   0.5186877227223079,
+   0.7629783029945238
+  ]
+ },
+ "haloscope_q": {
+  "g_DFSZ_over_KSVZ": 0.38888888888888884,
+  "share_g_ge_KSVZ": 0.3667297597999112,
+  "q": {
+   "P(DFSZ)=0.2, P(KSVZ only)=0.3": 0.3100189279399734,
+   "P(DFSZ)=0.2, P(KSVZ only)=0.5": 0.3833648798999556,
+   "P(DFSZ)=0.35, P(KSVZ only)=0.3": 0.46001892793997334,
+   "P(DFSZ)=0.35, P(KSVZ only)=0.5": 0.5333648798999555,
+   "P(DFSZ)=0.5, P(KSVZ only)=0.3": 0.6100189279399734,
+   "P(DFSZ)=0.5, P(KSVZ only)=0.5": 0.6833648798999556
+  },
+  "q_range": [
+   0.3100189279399734,
+   0.6833648798999556
+  ]
+ }
+}
