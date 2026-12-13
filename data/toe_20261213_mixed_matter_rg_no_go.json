@@ -1,0 +1,141 @@
+{
+  "mixed_bound_p": "21600/283",
+  "mixed_bound_q": "95625/1981",
+  "mixed_Y4_over_g2_bound": "3192750/1981",
+  "mixed_minimum_abs_b1": 2217,
+  "pure_tensor_Y4_bound": "23805/28",
+  "all_nonAF_mixed_supports_excluded": true,
+  "harmonic_projector_Wick_contractions": [
+    1411200,
+    322560,
+    20160
+  ],
+  "harmonic_fermion_source_factor": "29/190",
+  "pure_vector_gauge_source": "63",
+  "pure_harmonic_gauge_source": "6318/19",
+  "one_tensor_pair": [
+    {
+      "kind": "fixed",
+      "active": [],
+      "Yukawa_ratios": [
+        "0",
+        "0"
+      ],
+      "positive": true,
+      "harmonic_linear_coefficient": "-162",
+      "harmonic_source_average": "6318/19",
+      "discriminant": "-512244/19",
+      "quartic_average_beta_lower_minimum": "128061/760",
+      "no_real_quartic_solution": true,
+      "gauge_root": "11/3108"
+    },
+    {
+      "kind": "fixed",
+      "active": [
+        0
+      ],
+      "Yukawa_ratios": [
+        "184/65",
+        "0"
+      ],
+      "positive": true,
+      "harmonic_linear_coefficient": "-162",
+      "harmonic_source_average": "6318/19",
+      "discriminant": "-512244/19",
+      "quartic_average_beta_lower_minimum": "128061/760",
+      "no_real_quartic_solution": true,
+      "gauge_root": "143/39346"
+    },
+    {
+      "kind": "fixed",
+      "active": [
+        1
+      ],
+      "Yukawa_ratios": [
+        "0",
+        "69/22"
+      ],
+      "positive": true,
+      "harmonic_linear_coefficient": "-1506/11",
+      "harmonic_source_average": "2993976/11495",
+      "discriminant": "-52714548/2299",
+      "quartic_average_beta_lower_minimum": "13178637/91960",
+      "no_real_quartic_solution": true,
+      "gauge_root": "121/31014"
+    },
+    {
+      "kind": "fixed",
+      "active": [
+        0,
+        1
+      ],
+      "Yukawa_ratios": [
+        "-184/85",
+        "69/17"
+      ],
+      "positive": false
+    },
+    {
+      "kind": "AF_ray",
+      "active": [],
+      "Yukawa_ratios": [
+        "0",
+        "0"
+      ],
+      "positive": true,
+      "harmonic_linear_coefficient": "-151",
+      "harmonic_source_average": "6318/19",
+      "discriminant": "-577661/19",
+      "quartic_average_beta_lower_minimum": "577661/3040",
+      "no_real_quartic_solution": true,
+      "gauge_root": null
+    },
+    {
+      "kind": "AF_ray",
+      "active": [
+        0
+      ],
+      "Yukawa_ratios": [
+        "464/195",
+        "0"
+      ],
+      "positive": true,
+      "harmonic_linear_coefficient": "-151",
+      "harmonic_source_average": "6318/19",
+      "discriminant": "-577661/19",
+      "quartic_average_beta_lower_minimum": "577661/3040",
+      "no_real_quartic_solution": true,
+      "gauge_root": null
+    },
+    {
+      "kind": "AF_ray",
+      "active": [
+        1
+      ],
+      "Yukawa_ratios": [
+        "0",
+        "29/11"
+      ],
+      "positive": true,
+      "harmonic_linear_coefficient": "-1429/11",
+      "harmonic_source_average": "3237054/11495",
+      "discriminant": "-64786949/2299",
+      "quartic_average_beta_lower_minimum": "64786949/367840",
+      "no_real_quartic_solution": true,
+      "gauge_root": null
+    },
+    {
+      "kind": "AF_ray",
+      "active": [
+        0,
+        1
+      ],
+      "Yukawa_ratios": [
+        "-464/255",
+        "58/17"
+      ],
+      "positive": false
+    }
+  ],
+  "scope": "4D two-loop gauge/one-loop Yukawa and quartic, flavor symmetric real couplings. Excludes nonzero gauge UV fixed point in all non-AF mixed families, and fixed points or finite constant-ratio complete-AF rays for one tensor pair. Does not exclude nonperturbative completions, other matter or nonconstant asymptotic scaling."
+}

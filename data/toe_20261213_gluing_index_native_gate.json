@@ -1,0 +1,66 @@
+{
+  "gluing_cases": [
+    {
+      "N": 9,
+      "k": 3,
+      "rank": 8,
+      "coset_minimum_norm_squared": "2",
+      "coset_root_count": 84,
+      "simplex_cubic_value": "2/3",
+      "cubic_nonzero": true
+    },
+    {
+      "N": 8,
+      "k": 4,
+      "rank": 7,
+      "coset_minimum_norm_squared": "2",
+      "coset_root_count": 70,
+      "simplex_cubic_value": "0",
+      "cubic_nonzero": false
+    },
+    {
+      "N": 9,
+      "k": 6,
+      "rank": 8,
+      "coset_minimum_norm_squared": "2",
+      "coset_root_count": 84,
+      "simplex_cubic_value": "-2/3",
+      "cubic_nonzero": true
+    }
+  ],
+  "root_counts": {
+    "A7_extension": 126,
+    "A8_extension": 240
+  },
+  "dimension_selection": "among full-rank simply-laced norm2 extensions of A_n in its dual lattice, only E7 and E8; only E8 has nonzero regular-simplex cubic on added roots",
+  "full_Weyl_equivariant_index": {
+    "fixed_9cycle": 6,
+    "centralizer_W": 54,
+    "nonzero_character_classes": 2,
+    "absolute_index_character": 18,
+    "virtual_character_norm_squared": "6",
+    "possible_absolute_multiplicity_patterns": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "minimum_protected_zero_modes": 64,
+    "basic_spin_rep_index_coefficient": 1
+  },
+  "native_code_swap_spectrum": {
+    "+1": 3,
+    "-1": 1
+  },
+  "native_controlled_Z_after_basis_choice": true,
+  "scope": "conditional internal dimension-selection and genuine Pin Weyl-equivariant chiral protection. No spacetime dimension derivation. Gate basis choice supplied; not fault-tolerant physical circuit."
+}

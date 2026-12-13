@@ -1,0 +1,186 @@
+{
+  "bands": [
+    "adjacency zero",
+    "adjacency squared 144",
+    "adjacency squared 360"
+  ],
+  "squared_band_multiplicities": [
+    16832,
+    11200,
+    2688
+  ],
+  "shell_order": [
+    84,
+    24,
+    3,
+    0,
+    -3,
+    -24,
+    -84
+  ],
+  "all_shells_stabilizer_transitive": true,
+  "interaction_channels": [
+    {
+      "bands": [
+        0,
+        0
+      ],
+      "shell_kernel": [
+        "69169/14400",
+        "1/100",
+        "961/230400",
+        "1/3200",
+        "27/25600",
+        "0",
+        "0"
+      ],
+      "sector_eigenvalues": [
+        "9803/1920",
+        "1811/384",
+        "9227/1920",
+        "277/60",
+        "2323/480",
+        "155/32",
+        "263/30"
+      ]
+    },
+    {
+      "bands": [
+        0,
+        1
+      ],
+      "shell_kernel": [
+        "1841/576",
+        "0",
+        "-31/9216",
+        "-1/1920",
+        "-9/5120",
+        "0",
+        "0"
+      ],
+      "sector_eigenvalues": [
+        "405/128",
+        "6223/1920",
+        "405/128",
+        "13/4",
+        "1519/480",
+        "325/96",
+        "0"
+      ]
+    },
+    {
+      "bands": [
+        0,
+        2
+      ],
+      "shell_kernel": [
+        "1841/2400",
+        "-1/100",
+        "-31/38400",
+        "1/4800",
+        "9/12800",
+        "0",
+        "0"
+      ],
+      "sector_eigenvalues": [
+        "159/320",
+        "259/320",
+        "51/64",
+        "9/10",
+        "61/80",
+        "43/80",
+        "0"
+      ]
+    },
+    {
+      "bands": [
+        1,
+        1
+      ],
+      "shell_kernel": [
+        "1225/576",
+        "0",
+        "25/9216",
+        "1/1152",
+        "3/1024",
+        "0",
+        "0"
+      ],
+      "sector_eigenvalues": [
+        "815/384",
+        "273/128",
+        "815/384",
+        "25/12",
+        "69/32",
+        "185/96",
+        "35/6"
+      ]
+    },
+    {
+      "bands": [
+        1,
+        2
+      ],
+      "shell_kernel": [
+        "49/96",
+        "0",
+        "1/1536",
+        "-1/2880",
+        "-3/2560",
+        "0",
+        "0"
+      ],
+      "sector_eigenvalues": [
+        "35/64",
+        "147/320",
+        "35/64",
+        "1/2",
+        "41/80",
+        "25/48",
+        "0"
+      ]
+    },
+    {
+      "bands": [
+        2,
+        2
+      ],
+      "shell_kernel": [
+        "49/400",
+        "1/100",
+        "1/6400",
+        "1/7200",
+        "3/6400",
+        "0",
+        "0"
+      ],
+      "sector_eigenvalues": [
+        "57/160",
+        "21/160",
+        "9/160",
+        "0",
+        "1/8",
+        "41/120",
+        "7/5"
+      ]
+    }
+  ],
+  "harmonic_scalar_band_coupling_matrix": [
+    [
+      "9803/1920",
+      "405/128",
+      "159/320"
+    ],
+    [
+      "405/128",
+      "815/384",
+      "35/64"
+    ],
+    [
+      "159/320",
+      "35/64",
+      "57/160"
+    ]
+  ],
+  "scope": "exact Hilbert-Schmidt squared norm of projected local scalar multiplication for each real scalar sector and squared spinor spectral band; not an assumed physical Yukawa Lagrangian, no chiral mass or scattering prediction."
+}

@@ -1,0 +1,53 @@
+{
+  "integer_squared_polynomial": "z**3 - 81648*z**2 + 1360488960*z",
+  "factors": [
+    {
+      "factor": "z - 58320",
+      "multiplicity_per_squared_root": 2688,
+      "squared_eigenvalues": [
+        58320.0
+      ],
+      "adjacency_abs": [
+        18.973665961010276
+      ]
+    },
+    {
+      "factor": "z - 23328",
+      "multiplicity_per_squared_root": 11200,
+      "squared_eigenvalues": [
+        23328.0
+      ],
+      "adjacency_abs": [
+        12.0
+      ]
+    },
+    {
+      "factor": "z",
+      "multiplicity_per_squared_root": 16832,
+      "squared_eigenvalues": [
+        0.0
+      ],
+      "adjacency_abs": [
+        0.0
+      ]
+    }
+  ],
+  "dimension": 30720,
+  "annihilator_primes": [
+    1000033,
+    1000037,
+    1000039,
+    1000081
+  ],
+  "annihilator_CRT_modulus": "1000190012780367653857139",
+  "annihilator_component_bound": "1601790941579673600",
+  "moment_CRT_modulus": "1000109003951047619",
+  "moments": [
+    "1",
+    "13608",
+    "496011600"
+  ],
+  "max_abs_adjacency": 18.973665961010276,
+  "scope": "Exact polynomial and multiplicities, numerical root displays. Antipodal symmetry splits each nonzero squared multiplicity equally between signs; internal connection not physical spacetime.",
+  "laplacian_gap": 65.02633403898972
+}

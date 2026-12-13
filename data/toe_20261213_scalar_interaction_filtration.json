@@ -1,0 +1,132 @@
+{
+  "tensor_power_grams": [
+    {
+      "degree": 0,
+      "rank": 1,
+      "sector_eigenvalues": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1920"
+      ]
+    },
+    {
+      "degree": 1,
+      "rank": 112,
+      "sector_eigenvalues": [
+        "120/7",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "degree": 2,
+      "rank": 785,
+      "sector_eigenvalues": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "99/49",
+        "285/49",
+        "120/7"
+      ]
+    },
+    {
+      "degree": 3,
+      "rank": 960,
+      "sector_eigenvalues": [
+        "8565/2744",
+        "783/392",
+        "675/392",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "degree": 4,
+      "rank": 960,
+      "sector_eigenvalues": [
+        "0",
+        "0",
+        "0",
+        "5049/2744",
+        "76833/38416",
+        "89115/38416",
+        "8565/2744"
+      ]
+    },
+    {
+      "degree": 5,
+      "rank": 960,
+      "sector_eigenvalues": [
+        "4499205/2151296",
+        "614655/307328",
+        "86805/43904",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "degree": 6,
+      "rank": 960,
+      "sector_eigenvalues": [
+        "0",
+        "0",
+        "0",
+        "4274505/2151296",
+        "60236289/30118144",
+        "61022715/30118144",
+        "4499205/2151296"
+      ]
+    }
+  ],
+  "coordinate_ring_Hilbert_increments": [
+    1,
+    112,
+    784,
+    848,
+    175
+  ],
+  "scalar_soft_sector_dim": 112,
+  "high_odd_gaps": [
+    24,
+    30
+  ],
+  "frame_direction_cubic_projection_norms_squared": [
+    "4890615/8605184",
+    "1021815/1229312",
+    "30375/43904",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "Haar_average_cubic_projection_norms_squared": [
+    "79125/6047776",
+    "675/208544",
+    "675/215992",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "frame_direction_quartic_coefficient": "8565/10976",
+  "Haar_average_quartic_coefficient": "15/133",
+  "frame_direction_induced_sextic_coefficient_negative": "-567405/19668992",
+  "Haar_average_induced_sextic_coefficient_negative": "-11565/96764416",
+  "high_odd_leakage_fraction_frame": "873747/1199788",
+  "high_odd_leakage_fraction_Haar": "513/1568",
+  "scope": "finite internal graph, pointwise interaction and perturbative tree-level elimination for supplied odd scalar action; no relativistic continuum or physical scattering derived. Sextic negative term is local expansion, not globally unstable exact potential."
+}
