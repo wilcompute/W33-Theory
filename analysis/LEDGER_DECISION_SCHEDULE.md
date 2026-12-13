@@ -35,3 +35,18 @@ A one-page operating sheet. When new data arrive, find the row below and update 
 1. **Measurement of an existing row's input** → rule (a): recompute that row for **every** model that uses the input (rule c), then rerun `py -3 analysis/toe_ledger.py` and update the pinned controls in tests 12912/12913/12941/12959 with provenance.
 2. **Signal in a decisive test** → the other model's evidence for that observable is 0. Record it as a new row, not a factor tweak.
 3. **Null** → multiply by (1 − s_A)/(1 − s_B′) as in `analysis/toe_pass12961_forecast.py`; replace the forecast row by an evidence row.
+
+## Belle II evidence-row recipe (Pass 12964)
+
+When Belle II publishes a 90% CL upper limit BR_max on inclusive B → baryon + invisible, add the B′ evidence row "Belle II inclusive limit" with factor = P(B′'s required BR < BR_max), using the Pass 12911 prior (`analysis/toe_pass12964_round.py`):
+
+| BR_max | 1e-5 | 3e-6 | 1e-6 | 3e-7 | 1e-7 | 3e-8 |
+|---|---|---|---|---|---|---|
+| B′ factor | 1.00 | 0.68 | 0.38 | 0.11 | 0.009 | 0 |
+
+With A : B′ = 1.41:
+- a limit at 3·10⁻⁶ gives about 2.1;
+- one at 10⁻⁶ gives about 3.7;
+- one at 10⁻⁷ effectively excludes B′.
+
+Keep the existing m_ψ-window row (a different observable: the mass range, not the rate).

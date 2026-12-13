@@ -1,0 +1,21 @@
+{
+ "traces_over_27": {
+  "tr(Y chi)": "0",
+  "tr(Y psi)": "0",
+  "tr(chi psi)": "0",
+  "tr(Y Y)": "5",
+  "tr(Y)": "0"
+ },
+ "chi_psi_constant_on_SU5_multiplets": true,
+ "Y_varies_inside_SU5_multiplets": true,
+ "lemma": "flux generator X = aY + b chi + c psi; massless Y requires tr(XY) = a tr(Y^2) = 0 => a = 0 => X constant on SU(5) multiplets => SU(5) unbroken. Abelian Cartan flux + massless hypercharge cannot reach the SM.",
+ "low_energy_root_orthogonal_flux": "three complete 27s (E6SSM-like); complete SU(5) multiplets: alpha_1 mismatch unchanged",
+ "belle_evidence_factor": {
+  "1e-05": 1.0,
+  "3e-06": 0.6752926409336948,
+  "1e-06": 0.3800034825458341,
+  "3e-07": 0.11319205122880792,
+  "1e-07": 0.008912151384591317,
+  "3e-08": 0.0
+ }
+}
