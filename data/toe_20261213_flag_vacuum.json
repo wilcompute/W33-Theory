@@ -1,0 +1,186 @@
+{
+  "flag_curvature_norm2": 72,
+  "flag_quartic_norm2": 1152,
+  "flag_BPS_coefficient": 4,
+  "flag_index": 3,
+  "flag_line_indices": [
+    1,
+    1,
+    1
+  ],
+  "flag_BPS_linearization": [
+    {
+      "eigenvalue": -4.0,
+      "multiplicity": 1
+    },
+    {
+      "eigenvalue": 0.0,
+      "multiplicity": 32
+    },
+    {
+      "eigenvalue": 2.0,
+      "multiplicity": 24
+    },
+    {
+      "eigenvalue": 2.5358983848622456,
+      "multiplicity": 6
+    },
+    {
+      "eigenvalue": 6.0,
+      "multiplicity": 24
+    },
+    {
+      "eigenvalue": 8.0,
+      "multiplicity": 26
+    },
+    {
+      "eigenvalue": 9.464101615137753,
+      "multiplicity": 6
+    },
+    {
+      "eigenvalue": 12.0,
+      "multiplicity": 1
+    }
+  ],
+  "flag_symmetry_orbit_rank": 18,
+  "flag_extra_linear_nullity": 14,
+  "flag_second_order_obstruction": -6,
+  "flag_projector_residual": 3.109158174898612e-15,
+  "qutrit_erasure_residual": 3.7522207554342654e-16,
+  "flag_Ricci": 5,
+  "flag_dT_coefficients": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+  ],
+  "flag_pontryagin_ratio": "12-12t^2",
+  "flag_flux_mass_rank": 2,
+  "flag_invariant_connection_deformations": 0,
+  "flag_twisted_Dirac_gap_lower": "sqrt(12)-1",
+  "E8_even_trace_polynomial_check": true,
+  "flag_shape": [
+    {
+      "quadratic": 1,
+      "quartic": 0,
+      "C": 2,
+      "Lambda": 1,
+      "shape_quadratic_coefficient": "8/15"
+    },
+    {
+      "quadratic": 1,
+      "quartic": 1,
+      "C": 6,
+      "Lambda": 4,
+      "shape_quadratic_coefficient": "14/15"
+    },
+    {
+      "quadratic": 1,
+      "quartic": 2,
+      "C": 10,
+      "Lambda": 7,
+      "shape_quadratic_coefficient": "4/3"
+    }
+  ],
+  "repeat_loop": [
+    {
+      "repetitions": 1,
+      "ideal_quartic_enhancement": 1,
+      "normalized_error": 4.2666666111301765e-07,
+      "flag_R_over_ell_equal_weights": 0.816496580927726
+    },
+    {
+      "repetitions": 2,
+      "ideal_quartic_enhancement": 16,
+      "normalized_error": 1.7066665893850086e-06,
+      "flag_R_over_ell_equal_weights": 1.632993161855452
+    },
+    {
+      "repetitions": 4,
+      "ideal_quartic_enhancement": 256,
+      "normalized_error": 6.826665464032544e-06,
+      "flag_R_over_ell_equal_weights": 3.265986323710904
+    },
+    {
+      "repetitions": 8,
+      "ideal_quartic_enhancement": 4096,
+      "normalized_error": 2.730664744454714e-05,
+      "flag_R_over_ell_equal_weights": 6.531972647421808
+    },
+    {
+      "repetitions": 16,
+      "ideal_quartic_enhancement": 65536,
+      "normalized_error": 0.00010922635908450218,
+      "flag_R_over_ell_equal_weights": 13.063945294843617
+    },
+    {
+      "repetitions": 32,
+      "ideal_quartic_enhancement": 1048576,
+      "normalized_error": 0.0004369017453793589,
+      "flag_R_over_ell_equal_weights": 26.127890589687233
+    },
+    {
+      "repetitions": 64,
+      "ideal_quartic_enhancement": 16777216,
+      "normalized_error": 0.0017475479275823602,
+      "flag_R_over_ell_equal_weights": 52.255781179374466
+    }
+  ],
+  "W33_four_cycles": 1740,
+  "Einstein_symbol": [
+    {
+      "k": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "Einstein_rank": 6,
+      "gauge_rank": 4,
+      "kernel_mod_gauge": 0
+    },
+    {
+      "k": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "Einstein_rank": 4,
+      "gauge_rank": 4,
+      "kernel_mod_gauge": 2
+    },
+    {
+      "k": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "Einstein_rank": 6,
+      "gauge_rank": 4,
+      "kernel_mod_gauge": 0
+    }
+  ],
+  "Palatini_torsion_rank": 24,
+  "section_degree_bound": "10^100",
+  "explicit_rank5_by_transcendental_substitution": true,
+  "rank3_product_projector": false,
+  "commuting_branch_dimension": 14,
+  "commuting_branch_norm2_factor": "9/2",
+  "commuting_branch_sample_residual": 3.907985046680551e-14,
+  "commuting_round_sphere_index_at_canonical_ratio": "25/16",
+  "diagonal_linear_nullity": 14,
+  "offdiagonal_linear_nullity": 18
+}
