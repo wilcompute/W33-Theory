@@ -28,3 +28,13 @@ Any higher-order or alternative bundle choice that splits labels 1 and 2 in both
 - **Leptons:** your texture is additive and symmetric, n_ij = L_i + L_j with L = (2,2,3). As lepton-doublet charges (0,0,1), it is the **best** of the three cases tested for the full lepton sector: P = 0.027, against anarchy 0.009 and hierarchical 0.003. That counts all seven observables: charged-lepton ratios, m₂/m₃, |U_e3|, and the large θ₁₂ and θ₂₃.
 - **SU(5):** the 1–2 symmetry is harmless on the 5̄ (P = 0.020 with F₁ = F₂, best overall 0.037) and fatal on the 10 (P = 0 with T₁ = T₂).
 - **SO(10)/E₆:** with one charge per 16 (T = F), **no additive texture fits quark and charged-lepton flavour (P = 0).** Your framework needs sector-dependent structure beyond a single charge per generation, for example different Higgs representations for up and down.
+
+## Addendum 2 (Pass 12947): your 5̄ assignment is the global best
+
+In a joint SU(5) fit to 13 observables (quark and charged-lepton masses, CKM, and the neutrino sector through the Weinberg operator ε^(F_i+F_j)), **the best charges are T = (4,2,0) for the 10 and F = (1,1,0) for the 5̄** (P = 0.0027, ε = 0.25). The 5̄ choice is exactly your 1–2-symmetric structure. An anarchic 5̄ scores 0. **Only your 10 sector needs the 1–2 split.**
+
+Your texture as a Weinberg matrix predicts:
+- m_ββ ≈ 2.9 meV (90%: 1.2–4.8), below LEGEND-1000/nEXO reach;
+- Σm_ν = 0.060 eV (0.059–0.063).
+
+SO(10) with two Higgs representations and one charge per 16 reaches only P = 0.0027 at ε = 0.3, about 14× below the best SU(5) assignment.
