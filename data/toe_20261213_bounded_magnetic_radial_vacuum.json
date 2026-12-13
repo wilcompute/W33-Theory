@@ -1,0 +1,113 @@
+{
+  "shape_optimizations": {
+    "concentrated": {
+      "beta": 3.3757153885988065,
+      "gamma": 18.314354437939162,
+      "critical_a": 0.15555359081093925,
+      "a0_energy": -0.016990668556180123,
+      "Yukawa_ratios": [
+        1.0,
+        0.05571227441815077,
+        8.413301684581631e-08
+      ]
+    },
+    "threshold": {
+      "beta": 1.3857423974474359,
+      "gamma": 2.2107203745782953,
+      "critical_a": 0.21715568533284876,
+      "a0_energy": -0.08066332377053641,
+      "Yukawa_ratios": [
+        1.0,
+        0.8031170917077385,
+        0.5323151763652072
+      ]
+    },
+    "a0": {
+      "beta": 1.3820779972047885,
+      "gamma": 2.20018109997611,
+      "critical_a": 0.2170434504662298,
+      "a0_energy": -0.08079361247060192,
+      "Yukawa_ratios": [
+        1.0,
+        0.7774844616486707,
+        0.5492646516174076
+      ]
+    }
+  },
+  "radial_potential_rows": [
+    {
+      "a": -0.1,
+      "min_energy": -0.12439068264827052,
+      "norm_squared": 0.4523332563499921,
+      "Yukawa_ratios": [
+        1.0,
+        0.774198153061388,
+        0.5515535802387831
+      ],
+      "beta": 1.3817104053685652,
+      "gamma": 2.1993346756296352,
+      "radial_stationary_residual": 4.713130929978604e-08
+    },
+    {
+      "a": 0,
+      "min_energy": -0.08079361247062239,
+      "norm_squared": 0.4187770413444314,
+      "Yukawa_ratios": [
+        1.0,
+        0.777484467892721,
+        0.5492646763082598
+      ],
+      "beta": 1.382077998401808,
+      "gamma": 2.2001811028342004,
+      "radial_stationary_residual": 5.012292803030505e-10
+    },
+    {
+      "a": 0.1,
+      "min_energy": -0.04084990649046516,
+      "norm_squared": 0.37867682065808184,
+      "Yukawa_ratios": [
+        1.0,
+        0.7835406976308753,
+        0.5455414501827677
+      ],
+      "beta": 1.3827776562772878,
+      "gamma": 2.201945444048755,
+      "radial_stationary_residual": 2.979182741613684e-07
+    },
+    {
+      "a": 0.15,
+      "min_energy": -0.022504726492996202,
+      "norm_squared": 0.35450649853592553,
+      "Yukawa_ratios": [
+        1.0,
+        0.7886964366853136,
+        0.542143340283532
+      ],
+      "beta": 1.38345985877377,
+      "gamma": 2.2038112568986854,
+      "radial_stationary_residual": 2.376709362650331e-08
+    },
+    {
+      "a": 0.2,
+      "min_energy": -0.0054810258466810174,
+      "norm_squared": 0.32533811043538396,
+      "Yukawa_ratios": [
+        1.0,
+        0.7979389785115122,
+        0.5359857747660179
+      ],
+      "beta": 1.3848411666248897,
+      "gamma": 2.207895429592014,
+      "radial_stationary_residual": 1.0400291905465764e-07
+    },
+    {
+      "a": 0.23,
+      "min_energy": 0.0,
+      "norm_squared": 0.0,
+      "Yukawa_ratios": null
+    }
+  ],
+  "validation_max_moment_error": 3.720989463928959e-05,
+  "global_origin_for_a_ge_quarter": true,
+  "scope": "Actual 12 magnetic charge-two modes, supplied local bounded potential a||H||\u00b2-int|H|\u2074+int|H|\u2076, radial norm varied rather than imposed. Numerical multistart minima, not globally certified. No independent physical Wilson stabilization, sextic coefficient derivation, hierarchy fit or SM potential."
+}

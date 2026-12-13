@@ -1,0 +1,85 @@
+{
+  "exact_Fisher_eigenvalue": 6.284148776219034,
+  "exact_rank": 35,
+  "sample_eigenvalues": [
+    6.093499348644405,
+    6.112615809687484,
+    6.125608871486797,
+    6.132335283101564,
+    6.141737123881947,
+    6.165594852411396,
+    6.1757824503732195,
+    6.188986577138036,
+    6.196353713241998,
+    6.219991141781083,
+    6.22396868184656,
+    6.229069858707195,
+    6.235805832186651,
+    6.248173806677326,
+    6.265197498648323,
+    6.275606407222112,
+    6.281487437704951,
+    6.291319570838071,
+    6.299978579492569,
+    6.316803353705473,
+    6.319981140536496,
+    6.3336440380187495,
+    6.343985923283866,
+    6.351448100262058,
+    6.36135013720714,
+    6.3854236198564625,
+    6.3951647050892975,
+    6.403978498034957,
+    6.410142670510896,
+    6.42182308916014,
+    6.436281492449702,
+    6.445833191069282,
+    6.45999363549802,
+    6.479861222196958,
+    6.506834801259445
+  ],
+  "sectional_curvatures": [
+    {
+      "i": 0,
+      "j": 1,
+      "commutator_norm": 0.0,
+      "sectional_curvature": 0.0034732923977328104,
+      "batch_standard_error": 0.0017145165652706594,
+      "batch_mean": 0.004241981268737983
+    },
+    {
+      "i": 0,
+      "j": 7,
+      "commutator_norm": 1.4142135623730947,
+      "sectional_curvature": -0.07678014855573168,
+      "batch_standard_error": 0.0031885405821877764,
+      "batch_mean": -0.0760888071078749
+    },
+    {
+      "i": 0,
+      "j": 34,
+      "commutator_norm": 0.0,
+      "sectional_curvature": 0.002130038967434805,
+      "batch_standard_error": 0.001978633362231266,
+      "batch_mean": 0.0029492979434507845
+    },
+    {
+      "i": 7,
+      "j": 8,
+      "commutator_norm": 0.7071067811865474,
+      "sectional_curvature": -0.01865893833935634,
+      "batch_standard_error": 0.0027968418405612673,
+      "batch_mean": -0.01824813006775856
+    },
+    {
+      "i": 7,
+      "j": 34,
+      "commutator_norm": 0.0,
+      "sectional_curvature": 0.00278312332076034,
+      "batch_standard_error": 0.0018331497968375667,
+      "batch_mean": 0.003471785530684611
+    }
+  ],
+  "local_Ward_obstruction": "At isotropic point, S=sum KL gives K(k)=scalar Laplacian(k)*c I35. At nonzero nonreciprocal k all 35 traceless directions cost action. Constant shear degeneracy is global, not local diffeomorphism. With supplied positive time kinetic term all 35 modes propagate as scalar sigma-model fields, not two helicities.",
+  "scope": "Exact rank from prior Weyl covariance and census, curvature Monte Carlo from 120000 uniform loops using Gauss formula for 2sqrt(p) immersion in Euclidean probability amplitude space. Batch SE approximate, no full exact fourth-moment census. Affine metric coordinates, shared loop labels, supplied relative action; not spacetime curvature."
+}

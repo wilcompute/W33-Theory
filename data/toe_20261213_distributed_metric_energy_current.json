@@ -1,0 +1,43 @@
+{
+  "physical_dimension": 2376,
+  "kinematic_amplitudes": 46656,
+  "metric_qubits": 2,
+  "initial_energy": [
+    0.36444444444444457,
+    0.36444444444444457,
+    0.0
+  ],
+  "final_energy": [
+    0.362435832150792,
+    0.3624332980787969,
+    0.004019758659300189
+  ],
+  "total_energy_residual": 1.1102230246251565e-16,
+  "current_matrix": [
+    [
+      -0.0,
+      1.4129998504086583e-05,
+      -0.011347029316664202
+    ],
+    [
+      -1.4129998504086583e-05,
+      -0.0,
+      -0.011347025670007418
+    ],
+    [
+      0.011347029316664202,
+      0.011347025670007418,
+      -0.0
+    ]
+  ],
+  "local_energy_derivative": [
+    -0.011332899289007159,
+    -0.011361155649036725,
+    0.02269405494265391
+  ],
+  "continuity_residual": 4.401770614670397e-11,
+  "gauge_residual": 6.78819829059318e-16,
+  "antisymmetry_residual": 0.0,
+  "metric_environment_entropy_bits": 0.03695445948291258,
+  "scope": "Supplied gauge-invariant finite plaquette Hamiltonian and two spatially assigned metric qubits with Ising coupling. Exact Hamiltonian exponential numerical action, energy-current continuity for chosen partition, not gravitational stress tensor, Einstein constraints or continuum dispersion. Static fundamental source, no physical noisy recovery."
+}

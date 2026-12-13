@@ -1,0 +1,161 @@
+{
+  "Majorana_quartic": 1.3794249769962925,
+  "Dirac_quartic": 1.4509504767556403,
+  "Majorana_singular_values": [
+    0.6446580339813665,
+    0.47098260756086646,
+    0.37273594334061777
+  ],
+  "rows": [
+    {
+      "delta": 0,
+      "Dirac_ratios": [
+        1.0,
+        0.6729868087514923,
+        1.0948372712249225e-14
+      ],
+      "charged_lepton_ratios": [
+        1.0,
+        0.6729868087514923,
+        1.0948372712249225e-14
+      ],
+      "seesaw_ratios": [
+        1.0,
+        0.41969079966053224,
+        6.159021183309844e-17
+      ],
+      "light_Dirac_over_delta_squared": null,
+      "light_seesaw_over_delta_fourth": null,
+      "PMNS_abs": [
+        [
+          1.0000000000000002,
+          1.5954006508436488e-14,
+          4.957615109938663e-15
+        ],
+        [
+          1.339840760745634e-14,
+          0.9416897864168385,
+          0.3364823118058489
+        ],
+        [
+          9.870571090604826e-15,
+          0.33648231180584875,
+          0.9416897864168385
+        ]
+      ]
+    },
+    {
+      "delta": 0.005,
+      "Dirac_ratios": [
+        1.0,
+        0.6731041662685896,
+        0.00018751377431440927
+      ],
+      "charged_lepton_ratios": [
+        1.0,
+        0.672902900393272,
+        0.00010702831348281095
+      ],
+      "seesaw_ratios": [
+        1.0,
+        0.42076031567563366,
+        6.736246397113781e-08
+      ],
+      "light_Dirac_over_delta_squared": 7.50055097257637,
+      "light_seesaw_over_delta_fourth": 107.77994235382049,
+      "PMNS_abs": [
+        [
+          0.9996451937998296,
+          0.02581684392187349,
+          0.0065556908724229675
+        ],
+        [
+          0.02230983794654107,
+          0.9406939731116499,
+          0.3385219639583497
+        ],
+        [
+          0.014551894849132888,
+          0.33827258168721386,
+          0.9409356528663196
+        ]
+      ]
+    },
+    {
+      "delta": 0.01,
+      "Dirac_ratios": [
+        1.0,
+        0.6734570584502302,
+        0.0007508048986770401
+      ],
+      "charged_lepton_ratios": [
+        1.0,
+        0.6726521455869814,
+        0.0004270758940426731
+      ],
+      "seesaw_ratios": [
+        1.0,
+        0.42288928672247605,
+        1.1020717436940381e-06
+      ],
+      "light_Dirac_over_delta_squared": 7.508048986770401,
+      "light_seesaw_over_delta_fourth": 110.20717436940382,
+      "PMNS_abs": [
+        [
+          0.9985599760438031,
+          0.05210181107810053,
+          0.012781843598692366
+        ],
+        [
+          0.0452145655974001,
+          0.9388563164406949,
+          0.34132749689594105
+        ],
+        [
+          0.028872431508930863,
+          0.3403442644761214,
+          0.9398575234241464
+        ]
+      ]
+    },
+    {
+      "delta": 0.02,
+      "Dirac_ratios": [
+        1.0,
+        0.6748807147457832,
+        0.003015100232217948
+      ],
+      "charged_lepton_ratios": [
+        1.0,
+        0.6716636889060753,
+        0.0016918304135261869
+      ],
+      "seesaw_ratios": [
+        1.0,
+        0.43071230781175684,
+        1.8442266462979063e-05
+      ],
+      "light_Dirac_over_delta_squared": 7.53775058054487,
+      "light_seesaw_over_delta_fourth": 115.26416539361914,
+      "PMNS_abs": [
+        [
+          0.9940863140636769,
+          0.10587671570943664,
+          0.024135477245661754
+        ],
+        [
+          0.09264975504940974,
+          0.9324704428827455,
+          0.34916313671311283
+        ],
+        [
+          0.05664294378452752,
+          0.34538238840542923,
+          0.9367510783013723
+        ]
+      ]
+    }
+  ],
+  "exact_parity": "D(-delta)=D(delta)^T, determinant even, rank2 at zero implies sigma_min=O(delta\u00b2); invertible symmetric MR and rank2 seesaw at zero imply sigma_min(mnu)=O(delta^4)",
+  "scope": "Conditional type-I seesaw comparator with supplied singlet right-handed neutrinos, charge assignments, independent full-rank Majorana and C3 Dirac scalar sectors, unspecified heavy scale. Actual magnetic section overlaps, no fitted VEVs or lepton phenomenology, no full anomaly-canceling gauge embedding. Local potential not globally certified."
+}
