@@ -1,0 +1,222 @@
+﻿{
+  "cases": [
+    {
+      "top": [
+        1,
+        0
+      ],
+      "lower": [
+        0,
+        0,
+        -1
+      ],
+      "reverse_basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "tertiary_map_rank": 0,
+      "cochain_term_counts": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "nonzero_projected_components": 0
+    },
+    {
+      "top": [
+        1,
+        1
+      ],
+      "lower": [
+        -1,
+        -1,
+        0
+      ],
+      "reverse_basis": [
+        [
+          0,
+          -1,
+          1,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "tertiary_map_rank": 0,
+      "cochain_term_counts": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "nonzero_projected_components": 0
+    },
+    {
+      "top": [
+        1,
+        -1
+      ],
+      "lower": [
+        1,
+        -1,
+        0
+      ],
+      "reverse_basis": [
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "tertiary_map_rank": 0,
+      "cochain_term_counts": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "nonzero_projected_components": 0
+    }
+  ],
+  "obstruction_path_support": [
+    {
+      "order": 2,
+      "targets": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "cover_dimension": 76
+    },
+    {
+      "order": 3,
+      "targets": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "cover_dimension": 16
+    },
+    {
+      "order": 4,
+      "targets": [],
+      "cover_dimension": 0
+    },
+    {
+      "order": 5,
+      "targets": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "cover_dimension": 76
+    }
+  ],
+  "formal_extension_through_order": 4,
+  "fifth_order_computed": false,
+  "actual_bundle_proved": false,
+  "scope": "Smooth fixed tetraquadric; top shifted Cech projection independent of defining polynomial; no stability or Yukawa claim"
+}

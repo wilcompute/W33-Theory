@@ -1,0 +1,254 @@
+﻿{
+  "rg": {
+    "Haar_ray_closed": false,
+    "directional_probes": [
+      {
+        "f": "x",
+        "quartic": "3/80",
+        "one_loop": "9",
+        "ratio": "240"
+      },
+      {
+        "f": "x**3",
+        "quartic": "11/4096",
+        "one_loop": "2725/7168",
+        "ratio": "10900/77"
+      },
+      {
+        "f": "x**3 - 3*x/10",
+        "quartic": "3163/12800000",
+        "one_loop": "113257/4480000",
+        "ratio": "2265140/22141"
+      }
+    ],
+    "restricted_fixed_points": [
+      {
+        "name": "Gaussian",
+        "coordinates": [
+          "0",
+          "0",
+          "0"
+        ],
+        "eigenvalues": {
+          "-1": 3
+        }
+      },
+      {
+        "name": "O120",
+        "coordinates": [
+          "1/128",
+          "1/128",
+          "1/128"
+        ],
+        "eigenvalues": {
+          "1": 1,
+          "1/16": 1,
+          "-29/32": 1
+        }
+      },
+      {
+        "name": "decoupled",
+        "coordinates": [
+          "1/16",
+          "1/120",
+          "0"
+        ],
+        "eigenvalues": {
+          "1": 2,
+          "23/40": 1
+        }
+      }
+    ],
+    "O120_spin4_exponent": "-29/32",
+    "epsilon_factor_removed": true,
+    "full_eight_coupling_flow_solved": false
+  },
+  "regge": {
+    "flat_and_curved": [
+      {
+        "radius": 0.8944271909999159,
+        "Lambda": 0,
+        "deficit": -8.881784197001252e-16,
+        "gradient_norm": 7.776846151682843e-15,
+        "eigenvalues": [
+          3.598276452613911e-08,
+          3.605223485870668e-08,
+          3.6077517404831974e-08,
+          3.610440912565544e-08,
+          89.44271935933138
+        ],
+        "max_error": 2.593397852024282e-07
+      },
+      {
+        "radius": 1.0,
+        "Lambda": 9.42477796076938,
+        "deficit": 1.5707963267948966,
+        "gradient_norm": 0.0,
+        "eigenvalues": [
+          3.2831853089042746,
+          3.2831853089443364,
+          3.2831853089450305,
+          3.2831853089837026,
+          18.283185313694435
+        ],
+        "max_error": 6.514849104632958e-09
+      }
+    ],
+    "flat_exact": [
+      "0 x4",
+      "40 sqrt(5)"
+    ],
+    "curved_exact": [
+      "2 pi - 3 x4",
+      "2 pi + 12"
+    ],
+    "boundary_fixed": true,
+    "signature": "Euclidean"
+  },
+  "cyclic": {
+    "Ext1": [
+      [
+        0,
+        8,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        12
+      ],
+      [
+        0,
+        8,
+        0,
+        12
+      ],
+      [
+        36,
+        0,
+        0,
+        0
+      ]
+    ],
+    "Ext2": [
+      [
+        0,
+        0,
+        0,
+        36
+      ],
+      [
+        8,
+        0,
+        8,
+        0
+      ],
+      [
+        8,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        12,
+        0
+      ]
+    ],
+    "nonzero_cubic_paths": [
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ]
+    ],
+    "cubic_targets": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cover_target_dim": 16,
+    "quotient_target_dim": 4,
+    "second_order_correction_paths": [],
+    "restricted_quadratic_GIT_quotient_dimension": 2,
+    "positive_D_flat_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "actual_Massey_coefficients_computed": false
+  },
+  "cat_gadgets": {
+    "gadgets": [
+      {
+        "weight": 4,
+        "locations": 29,
+        "single_faults": 243,
+        "rejected": 106,
+        "accepted": 137,
+        "residual_weight_mod_measured_P": {
+          "0": 73,
+          "1": 64
+        }
+      },
+      {
+        "weight": 7,
+        "locations": 53,
+        "single_faults": 459,
+        "rejected": 220,
+        "accepted": 239,
+        "residual_weight_mod_measured_P": {
+          "0": 127,
+          "1": 112
+        }
+      },
+      {
+        "weight": 9,
+        "locations": 69,
+        "single_faults": 603,
+        "rejected": 296,
+        "accepted": 307,
+        "residual_weight_mod_measured_P": {
+          "0": 163,
+          "1": 144
+        }
+      }
+    ],
+    "measurement_rotation_identity": true,
+    "all_accepted_single_faults_weight_le1_mod_gauge": true,
+    "full_recovery_circuit_tested": false
+  },
+  "capacity": {
+    "entropy_lower_bounds_bits": [
+      6.906890595608519,
+      10.744833837499545
+    ],
+    "extra_quartic_bits": 3.8379432418910273,
+    "next_cubic_dimension_entropy_gap_bits": 4.260527550223219,
+    "euclidean_split": [
+      4,
+      4
+    ],
+    "order_parameter_minimum": "1/8",
+    "lorentz_positive_finite_unitary_rep_nontrivial": false,
+    "spacetime_derived": false
+  }
+}
