@@ -1,0 +1,104 @@
+{
+  "parent": "N=1 Spin(8), six (8v,8s,8c) chiral triplets",
+  "chiral_superfield_count": 18,
+  "matter_Weyl_components": 144,
+  "gauginos": 28,
+  "one_loop_gauge_b0": 0,
+  "unique_real_squared_yukawa_ratio": "7/8",
+  "Yukawa_reduction_Jacobian_det": 191102976,
+  "cubic_terms": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      14
+    ],
+    [
+      15,
+      16,
+      17
+    ]
+  ],
+  "nonanomalous_flavor_U1_count": 12,
+  "anomaly_free_R": "2/3",
+  "TrR": "-20",
+  "TrR3": "68/3",
+  "conformal_a": "33/4",
+  "conformal_c": "19/2",
+  "perturbative_finiteness": "by symmetry-restricted isolated one-loop reduction and all-order N=1 finiteness / formal NSVZ reduction; assumes supplied SUSY and gauge dynamics",
+  "vector_D_F_flat_direction": true,
+  "Spin7_massive_spinor_pairs": 8,
+  "Spin7_broken_gauge_generators": 7,
+  "one_loop_higgs_ladder": [
+    {
+      "Spin_n": 8,
+      "triplets": 6,
+      "matter_Weyl": 144,
+      "gauge_Weyl": 28,
+      "y_squared_over_g_squared": "7/8",
+      "vector_Casimir": "7/2",
+      "spinor_Casimir": "7/2",
+      "one_loop_finite_active_ansatz": true
+    },
+    {
+      "Spin_n": 7,
+      "triplets": 5,
+      "matter_Weyl": 115,
+      "gauge_Weyl": 21,
+      "y_squared_over_g_squared": "3/4",
+      "vector_Casimir": "3",
+      "spinor_Casimir": "21/8",
+      "one_loop_finite_active_ansatz": true
+    },
+    {
+      "Spin_n": 6,
+      "triplets": 4,
+      "matter_Weyl": 88,
+      "gauge_Weyl": 15,
+      "y_squared_over_g_squared": "5/8",
+      "vector_Casimir": "5/2",
+      "spinor_Casimir": "15/8",
+      "one_loop_finite_active_ansatz": true
+    },
+    {
+      "Spin_n": 5,
+      "triplets": 3,
+      "matter_Weyl": 63,
+      "gauge_Weyl": 10,
+      "y_squared_over_g_squared": "1/2",
+      "vector_Casimir": "2",
+      "spinor_Casimir": "5/4",
+      "one_loop_finite_active_ansatz": true
+    },
+    {
+      "Spin_n": 4,
+      "triplets": 2,
+      "matter_Weyl": 40,
+      "gauge_Weyl": 6,
+      "y_squared_over_g_squared": "3/8",
+      "vector_Casimir": "3/2",
+      "spinor_Casimir": "3/4",
+      "one_loop_finite_active_ansatz": true
+    }
+  ],
+  "scope": "formal weak-coupling finite 4D parent; no 112 elementary scalar, harmonic cubic only gauge-covariant composite. Descendant ladder is independent active-coupling ansatz at one loop, not demonstrated RG flow from parent: leftover singlet Yukawas must decouple, reducible representations and extra invariants need checking. No physical SUSY breaking, chirality or SM completion."
+}

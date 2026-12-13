@@ -1,0 +1,113 @@
+{
+  "casimir_integer_roots": [
+    1584,
+    2880,
+    3312,
+    4176,
+    7200,
+    9360,
+    22320
+  ],
+  "casimir_physical_normalization": "Omega=B^2/9",
+  "annihilator_primes": [
+    1000033,
+    1000037,
+    1000039,
+    1000081,
+    1000099,
+    1000117,
+    1000121
+  ],
+  "annihilator_component_bound": "95175459750737178521354009522995200000",
+  "squared_D_integer_roots": [
+    0,
+    23328,
+    58320
+  ],
+  "parity_plus_joint_counts": [
+    [
+      2800,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5600,
+      0
+    ],
+    [
+      5600,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1344
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      16,
+      0,
+      0
+    ]
+  ],
+  "parity_minus_joint_counts": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      7168,
+      0,
+      0
+    ],
+    [
+      0,
+      5600,
+      0
+    ],
+    [
+      800,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1344
+    ],
+    [
+      448,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "zero_band_equivariant_casimir_indices": [
+    2800,
+    -7168,
+    0,
+    4800,
+    0,
+    -448,
+    16
+  ],
+  "protected_modes_lower_bound": 15232,
+  "full_kernel_protected": false,
+  "scope": "exact Casimir-resolved index from full Pin-Weyl equivariance and J-oddness; if disjoint support all zero modes protected, not necessarily full individual irrep labels. Covariance and commutation checked mod prime; centrality also follows from standard Pin Casimir theorem."
+}

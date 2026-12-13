@@ -1,0 +1,91 @@
+{
+  "bundle": [
+    [
+      -2,
+      -2,
+      1,
+      1
+    ],
+    [
+      -1,
+      2,
+      -1,
+      0
+    ],
+    [
+      3,
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      -1
+    ]
+  ],
+  "slopes": [
+    1,
+    2,
+    3,
+    3
+  ],
+  "kahler": [
+    "7/4 + sqrt(105)/4",
+    "5/8 + sqrt(105)/8",
+    "1",
+    "1"
+  ],
+  "c2": [
+    12,
+    12,
+    4,
+    12
+  ],
+  "residual": [
+    12,
+    12,
+    20,
+    12
+  ],
+  "invariant_matter_dimensions": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "cubic_couplings": {
+    "(0, 1)": [
+      "-2"
+    ],
+    "(0, 2)": [
+      "2"
+    ],
+    "(1, 2)": [
+      "0",
+      "0",
+      "-2"
+    ]
+  },
+  "scope": "split slope-zero bundle on free Z2xZ2 tetraquadric, natural lifts, exact graded-commutative Cech-Koszul calculation, not SM spectrum or Higgs potential",
+  "matrix": [
+    [
+      "0",
+      "-2",
+      "2"
+    ],
+    [
+      "-2",
+      "0",
+      "-2"
+    ],
+    [
+      "2",
+      "-2",
+      "0"
+    ]
+  ],
+  "det": "16",
+  "rank": 3
+}

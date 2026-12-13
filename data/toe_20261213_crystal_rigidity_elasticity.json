@@ -1,0 +1,163 @@
+{
+  "joint_scalar_vector_multiplicities": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      567,
+      560,
+      210,
+      196,
+      35,
+      0
+    ],
+    [
+      0,
+      3240,
+      2450,
+      1400,
+      1100,
+      0,
+      560,
+      50,
+      0,
+      0,
+      0
+    ],
+    [
+      2240,
+      0,
+      0,
+      1344,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1400,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "scalar_eigenvalues": [
+    84,
+    24,
+    0,
+    -6,
+    -12
+  ],
+  "vector_eigenvalues": [
+    -9,
+    -5,
+    -3,
+    3,
+    9,
+    13,
+    15,
+    21,
+    33,
+    45,
+    63
+  ],
+  "rigidity_spectrum": {
+    "0": 8,
+    "10": 567,
+    "12": 560,
+    "16": 3240,
+    "18": 4900,
+    "24": 2800,
+    "30": 2640,
+    "36": 560,
+    "42": 85
+  },
+  "infinitesimal_periodic_mechanisms": 8,
+  "nontranslation_mechanisms": 0,
+  "periodic_rigidity_rank": 15352,
+  "stress_space_dimension": 65288,
+  "edge_count": 80640,
+  "relaxed_strain_examples": [
+    {
+      "trace": 72,
+      "norm_squared": 648,
+      "affine_energy_per_vertex": "6804",
+      "relaxation_correction_per_vertex": "0",
+      "relaxed_energy_per_vertex": "6804",
+      "T_source_squared_norms": {},
+      "relaxed_per_norm": "21/2"
+    },
+    {
+      "trace": 0,
+      "norm_squared": 8,
+      "affine_energy_per_vertex": "84/5",
+      "relaxation_correction_per_vertex": "48/35",
+      "relaxed_energy_per_vertex": "108/7",
+      "T_source_squared_norms": {
+        "45": 161243136
+      },
+      "relaxed_per_norm": "27/14"
+    },
+    {
+      "trace": 0,
+      "norm_squared": 8,
+      "affine_energy_per_vertex": "84/5",
+      "relaxation_correction_per_vertex": "48/35",
+      "relaxed_energy_per_vertex": "108/7",
+      "T_source_squared_norms": {
+        "45": 161243136
+      },
+      "relaxed_per_norm": "27/14"
+    },
+    {
+      "trace": 0,
+      "norm_squared": 6,
+      "affine_energy_per_vertex": "63/5",
+      "relaxation_correction_per_vertex": "36/35",
+      "relaxed_energy_per_vertex": "81/7",
+      "T_source_squared_norms": {
+        "45": 120932352
+      },
+      "relaxed_per_norm": "27/14"
+    }
+  ],
+  "direction_only_zero_drift_weight_dimension": 1,
+  "direction_weight_drift_gram_nonzero_eigenvalues": [
+    20736,
+    25920
+  ],
+  "exact_modular_primes": [
+    1000003,
+    1000033,
+    1000037,
+    1000039,
+    1000081,
+    1000099
+  ],
+  "scope": "central-force springs supplied on native periodic cover; zero-momentum rigidity and relaxed static homogeneous strain. Not a gravitational action or dynamical metric. Anisotropic direction-only conductances cannot preserve local zero drift; general vertex-dependent conductance space is larger."
+}
