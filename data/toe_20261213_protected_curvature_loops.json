@@ -1,0 +1,253 @@
+{
+  "chern_numbers": [
+    -1.0000000000000007,
+    1.0000000000000007
+  ],
+  "chern_triangles": 528,
+  "distance3_errors": 105,
+  "single_block": [
+    {
+      "A": "IZYII",
+      "B": "IXIIX",
+      "L": "IYYIX",
+      "theta": 0.13,
+      "erasure_residual": 6.100451104665082e-17,
+      "horizontal_residual": 4.7243591647736746e-17,
+      "isometry_residual": 9.42085616525045e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          0.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "YIIII"
+      ]
+    },
+    {
+      "A": "IZYII",
+      "B": "IXIIX",
+      "L": "IYYIX",
+      "theta": 0.37,
+      "erasure_residual": 6.463829353828965e-17,
+      "horizontal_residual": 1.6121806004359156e-16,
+      "isometry_residual": 9.420558365863083e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          0.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "YIIII"
+      ]
+    },
+    {
+      "A": "IZYII",
+      "B": "IXIIX",
+      "L": "IYYIX",
+      "theta": 0.39269908169872414,
+      "erasure_residual": 7.022175195159925e-17,
+      "horizontal_residual": 1.41539704803586e-16,
+      "isometry_residual": 6.280374834294149e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          0.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "YIIII"
+      ]
+    },
+    {
+      "A": "IZYII",
+      "B": "IXIIX",
+      "L": "IYYIX",
+      "theta": 0.7853981633974483,
+      "erasure_residual": 7.125882422456969e-17,
+      "horizontal_residual": 2.5596623234777404e-16,
+      "isometry_residual": 3.142093011584209e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          0.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "YIIII"
+      ]
+    },
+    {
+      "A": "ZIIYI",
+      "B": "XIIIZ",
+      "L": "YIIYZ",
+      "theta": 0.13,
+      "erasure_residual": 6.031736943001944e-17,
+      "horizontal_residual": 6.276287738795973e-17,
+      "isometry_residual": 9.420591447238434e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "IZIII"
+      ]
+    },
+    {
+      "A": "ZIIYI",
+      "B": "XIIIZ",
+      "L": "YIIYZ",
+      "theta": 0.37,
+      "erasure_residual": 6.463829353828965e-17,
+      "horizontal_residual": 1.6104717214210972e-16,
+      "isometry_residual": 9.420558365863083e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "IZIII"
+      ]
+    },
+    {
+      "A": "ZIIYI",
+      "B": "XIIIZ",
+      "L": "YIIYZ",
+      "theta": 0.39269908169872414,
+      "erasure_residual": 7.025710245897372e-17,
+      "horizontal_residual": 1.4279423519630986e-16,
+      "isometry_residual": 6.280374834294149e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "IZIII"
+      ]
+    },
+    {
+      "A": "ZIIYI",
+      "B": "XIIIZ",
+      "L": "YIIYZ",
+      "theta": 0.7853981633974483,
+      "erasure_residual": 7.125751002928999e-17,
+      "horizontal_residual": 2.568103195618584e-16,
+      "isometry_residual": 3.1407661425419713e-16,
+      "gate_residual": 0.0,
+      "curvature_norm": 2.8284271247461903,
+      "initial_logical": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "matching_syndrome_errors": [
+        "IZIII"
+      ]
+    }
+  ],
+  "two_block": {
+    "A": "ZIIYIYIIII",
+    "B": "XIIIZIIIYZ",
+    "L": "YIIYZYIIYZ",
+    "theta": 0.7853981633974483,
+    "erasure_residual": 8.326673814065861e-16,
+    "horizontal_residual": 6.051177033459029e-16,
+    "isometry_residual": 1.7763568394002505e-15,
+    "gate_residual": 0.0,
+    "curvature_norm": 4.0,
+    "initial_logical": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "matching_syndrome_errors": [
+      "IZIIIYIIII"
+    ]
+  },
+  "two_block_erasure_paulis": 256,
+  "concurrence": 0.9999999999999987,
+  "metric_eigenvalues": [
+    -0.9999999999999998,
+    -0.9999999999999998,
+    0.9999999999999998,
+    0.9999999999999998
+  ],
+  "metric_curvature_residual": 0.0,
+  "generic_distance_upper_bound": 2,
+  "mid_arc_weight2_logical_norm": 0.5507207011297418
+}
