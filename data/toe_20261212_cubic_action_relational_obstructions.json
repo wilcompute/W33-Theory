@@ -1,0 +1,397 @@
+﻿{
+  "dimensions": {
+    "ladder": [
+      {
+        "m": 2,
+        "d": 8,
+        "lines": 120,
+        "nonorthogonal_degree": 56,
+        "signed_eigenvalues": [
+          -2,
+          28
+        ]
+      },
+      {
+        "m": 3,
+        "d": 23,
+        "lines": 2300,
+        "nonorthogonal_degree": 891,
+        "signed_eigenvalues": [
+          -3,
+          297
+        ]
+      },
+      {
+        "m": 4,
+        "d": 44,
+        "lines": 15180,
+        "nonorthogonal_degree": 5504,
+        "signed_eigenvalues": [
+          -4,
+          1376
+        ]
+      },
+      {
+        "m": 5,
+        "d": 71,
+        "lines": 62196,
+        "nonorthogonal_degree": 21875,
+        "signed_eigenvalues": [
+          -5,
+          4375
+        ]
+      },
+      {
+        "m": 6,
+        "d": 104,
+        "lines": 192920,
+        "nonorthogonal_degree": 66744,
+        "signed_eigenvalues": [
+          -6,
+          11124
+        ]
+      }
+    ],
+    "quartic_cubic_sample": "299/163840",
+    "quartic_cubic_Haar": "11/4096",
+    "ratio": "299/440"
+  },
+  "sectors": {
+    "spherical_laplacian_spectrum": [
+      [
+        7,
+        8
+      ],
+      [
+        27,
+        112
+      ]
+    ],
+    "real_harmonic_projector_denominator": 30,
+    "sector_irreducible_dimensions": [
+      [
+        20,
+        20
+      ],
+      [
+        4,
+        36
+      ],
+      [
+        4,
+        36
+      ]
+    ],
+    "generators": 40,
+    "commutant": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "allowed_orbits": [
+      [
+        [
+          40,
+          1080
+        ],
+        [],
+        []
+      ],
+      [
+        [],
+        [
+          40,
+          1080
+        ],
+        []
+      ],
+      [
+        [],
+        [],
+        [
+          40,
+          1080
+        ]
+      ]
+    ],
+    "pair_orbit_sizes": [
+      40,
+      480,
+      1080
+    ],
+    "quartic_charge_tuples": 27,
+    "quartic_coefficient": "1/3",
+    "odd_cubic_invariant": false
+  },
+  "cup_obstruction": {
+    "generic_sample_ranks": [
+      [
+        12,
+        12,
+        24
+      ],
+      [
+        12,
+        12,
+        24
+      ],
+      [
+        12,
+        12,
+        24
+      ],
+      [
+        12,
+        12,
+        24
+      ],
+      [
+        12,
+        12,
+        24
+      ]
+    ],
+    "special_rank": 18,
+    "special_kernel_dimension": 6,
+    "invariant_extension_dimensions": [
+      2,
+      3,
+      9
+    ],
+    "equivariant_rank_deficient_cases": [
+      {
+        "e": [
+          1,
+          0
+        ],
+        "f": [
+          1,
+          0
+        ],
+        "rank": 5,
+        "cancellation": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "e": [
+          1,
+          1
+        ],
+        "f": [
+          1,
+          1
+        ],
+        "rank": 5,
+        "cancellation": [
+          -1,
+          -1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "e": [
+          1,
+          -1
+        ],
+        "f": [
+          1,
+          -1
+        ],
+        "rank": 5,
+        "cancellation": [
+          1,
+          -1,
+          0,
+          -1,
+          1,
+          0
+        ]
+      }
+    ],
+    "invariant_scan_cases": 25,
+    "chamber_slopes": [
+      16,
+      -5,
+      -5,
+      -6
+    ],
+    "filtered_branch_Yukawa_zero": true,
+    "full_stability_proved": false
+  },
+  "gravity": {
+    "symbols": [
+      {
+        "k": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "k_squared": 1,
+        "operator_rank": 6,
+        "gauge_rank": 4,
+        "physical_kernel": 0,
+        "conserved_source_dimension": 6
+      },
+      {
+        "k": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "k_squared": -2,
+        "operator_rank": 6,
+        "gauge_rank": 4,
+        "physical_kernel": 0,
+        "conserved_source_dimension": 6
+      },
+      {
+        "k": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "k_squared": 0,
+        "operator_rank": 4,
+        "gauge_rank": 4,
+        "physical_kernel": 2,
+        "conserved_source_dimension": 6
+      }
+    ],
+    "trace_coefficient": "1/2",
+    "static_mass_source_numerator": "1/2",
+    "massive_FP_numerator": "2/3",
+    "finite_difference_leibniz_counterexample": "sin(pi/2+pi/2)=0 !=2",
+    "cubic_ordinary_momentum_Leibniz_counts": [
+      {
+        "n": 5,
+        "allowed_1d": 13,
+        "all_1d": 25,
+        "allowed_3d": 2197,
+        "all_3d": 15625
+      },
+      {
+        "n": 11,
+        "allowed_1d": 31,
+        "all_1d": 121,
+        "allowed_3d": 29791,
+        "all_3d": 1771561
+      },
+      {
+        "n": 21,
+        "allowed_1d": 61,
+        "all_1d": 441,
+        "allowed_3d": 226981,
+        "all_3d": 85766121
+      },
+      {
+        "n": 41,
+        "allowed_1d": 121,
+        "all_1d": 1681,
+        "allowed_3d": 1771561,
+        "all_3d": 4750104241
+      }
+    ]
+  },
+  "history": {
+    "clock_steps": 8,
+    "path_gap": 0.15224093497742652,
+    "open_history_dimension": 2,
+    "closed_history_dimension": 1,
+    "data_KL_residual": 1.1102230246251565e-16,
+    "clock_only_logical": "H/4",
+    "joint_distance": 1,
+    "encoded_clock_history": [
+      28,
+      1,
+      3
+    ],
+    "weight3_data_logical": [
+      [
+        0.6249999999999997,
+        0.12499999999999999
+      ],
+      [
+        0.12499999999999999,
+        -0.6249999999999997
+      ]
+    ],
+    "encoded_clock_transition_locality_not_proved": true
+  },
+  "nonclifford_history": {
+    "data_code": [
+      15,
+      1,
+      3
+    ],
+    "clock_states": 16,
+    "logical_gate": "T dagger",
+    "clock_only_endpoint_observable": [
+      [
+        0.125,
+        0.0
+      ],
+      [
+        0.0,
+        0.08838834764831845
+      ]
+    ],
+    "path_gap": 0.03842943919353914,
+    "encoded_clock_history_lower_bound": [
+      43,
+      1,
+      3
+    ],
+    "common_universal_gate_set_not_proved": true
+  },
+  "quartic_action": {
+    "Haar_pair_couplings": [
+      "80/189",
+      "85/63",
+      "160/9"
+    ],
+    "overlaps": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "discrete_pair_couplings": [
+      "0",
+      "0",
+      "120"
+    ],
+    "pair_kernel_eigenvalues": [
+      "120",
+      "520/21",
+      "860/63"
+    ],
+    "multiplicities": [
+      1,
+      35,
+      84
+    ]
+  }
+}
