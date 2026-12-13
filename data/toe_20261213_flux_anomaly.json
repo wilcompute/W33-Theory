@@ -1,0 +1,47 @@
+{
+  "27": {
+    "spectrum": {
+      "(-3, 1)": 1,
+      "(1, -3)": 1
+    },
+    "anomaly": [
+      -1,
+      -1
+    ],
+    "trace_H6": 12
+  },
+  "27bar": {
+    "spectrum": {
+      "(-3, 1)": 1,
+      "(1, -3)": 1
+    },
+    "anomaly": [
+      -1,
+      -1
+    ],
+    "trace_H6": 12
+  },
+  "78": {
+    "spectrum": {
+      "(3, 3)": 2
+    },
+    "anomaly": [
+      6,
+      6
+    ],
+    "trace_H6": 168
+  },
+  "minimal_positive_4D_anomaly_cancellation": {
+    "spectrum": {
+      "(-3, 1)": 6,
+      "(1, -3)": 6,
+      "(3, 3)": 2
+    },
+    "anomaly": [
+      0,
+      0
+    ],
+    "trace_H6": 240
+  },
+  "signed_constraint_determinant": -240
+}
