@@ -1,0 +1,1045 @@
+{
+  "RG_local_plane_count": 7371,
+  "RG_invariant_plane_count": 1,
+  "RG_E": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "RG_E_minus": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "RG_test_coarse_ring_sizes": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    12
+  ],
+  "encoded_Weyl_exact": true,
+  "phase_noise": [
+    {
+      "theta": 0,
+      "loss": 0.1,
+      "syndrome_readout_error": 0,
+      "levels": [
+        {
+          "acceptance": 0.9,
+          "unconditional_entanglement_fidelity": 0.8999999999999999,
+          "conditional_entanglement_fidelity": 0.9999999999999999
+        },
+        {
+          "acceptance": 0.9720000000000001,
+          "unconditional_entanglement_fidelity": 0.9720000000000001,
+          "conditional_entanglement_fidelity": 1.0
+        },
+        {
+          "acceptance": 0.9976919039999997,
+          "unconditional_entanglement_fidelity": 0.9976919039999996,
+          "conditional_entanglement_fidelity": 0.9999999999999999
+        },
+        {
+          "acceptance": 0.999984042670437,
+          "unconditional_entanglement_fidelity": 0.999984042670437,
+          "conditional_entanglement_fidelity": 1.0
+        },
+        {
+          "acceptance": 0.9999999992360994,
+          "unconditional_entanglement_fidelity": 0.9999999992360993,
+          "conditional_entanglement_fidelity": 0.9999999999999999
+        },
+        {
+          "acceptance": 0.9999999999999996,
+          "unconditional_entanglement_fidelity": 0.9999999999999996,
+          "conditional_entanglement_fidelity": 1.0
+        },
+        {
+          "acceptance": 0.9999999999999996,
+          "unconditional_entanglement_fidelity": 0.9999999999999996,
+          "conditional_entanglement_fidelity": 1.0
+        }
+      ]
+    },
+    {
+      "theta": 0.1,
+      "loss": 0,
+      "syndrome_readout_error": 0,
+      "levels": [
+        {
+          "acceptance": 1.0,
+          "unconditional_entanglement_fidelity": 0.9933499796438431,
+          "conditional_entanglement_fidelity": 0.9933499796438431
+        },
+        {
+          "acceptance": 0.9804450809748809,
+          "unconditional_entanglement_fidelity": 0.9802480608066215,
+          "conditional_entanglement_fidelity": 0.9997990502761629
+        },
+        {
+          "acceptance": 0.9983409565428909,
+          "unconditional_entanglement_fidelity": 0.9982959191139132,
+          "conditional_entanglement_fidelity": 0.9999548877278023
+        },
+        {
+          "acceptance": 0.999857121836987,
+          "unconditional_entanglement_fidelity": 0.9998566577334755,
+          "conditional_entanglement_fidelity": 0.9999995358301688
+        },
+        {
+          "acceptance": 0.9999985468516027,
+          "unconditional_entanglement_fidelity": 0.9999985464534699,
+          "conditional_entanglement_fidelity": 0.9999999996018666
+        },
+        {
+          "acceptance": 0.9999999987992704,
+          "unconditional_entanglement_fidelity": 0.999999998799267,
+          "conditional_entanglement_fidelity": 0.9999999999999967
+        },
+        {
+          "acceptance": 0.9999999999999897,
+          "unconditional_entanglement_fidelity": 0.9999999999999896,
+          "conditional_entanglement_fidelity": 0.9999999999999999
+        }
+      ]
+    },
+    {
+      "theta": 0.3,
+      "loss": 0.05,
+      "syndrome_readout_error": 0,
+      "levels": [
+        {
+          "acceptance": 0.9499999999999998,
+          "unconditional_entanglement_fidelity": 0.8942684807784101,
+          "conditional_entanglement_fidelity": 0.9413352429246424
+        },
+        {
+          "acceptance": 0.8667487627521954,
+          "unconditional_entanglement_fidelity": 0.839446860473162,
+          "conditional_entanglement_fidelity": 0.9685007888648823
+        },
+        {
+          "acceptance": 0.9042384828980286,
+          "unconditional_entanglement_fidelity": 0.879539094687807,
+          "conditional_entanglement_fidelity": 0.972684873871922
+        },
+        {
+          "acceptance": 0.9169234242524391,
+          "unconditional_entanglement_fidelity": 0.9032631248271541,
+          "conditional_entanglement_fidelity": 0.9851020280822009
+        },
+        {
+          "acceptance": 0.9467549299114868,
+          "unconditional_entanglement_fidelity": 0.9403279705294412,
+          "conditional_entanglement_fidelity": 0.9932115913221107
+        },
+        {
+          "acceptance": 0.9746898562477956,
+          "unconditional_entanglement_fidelity": 0.972697592312653,
+          "conditional_entanglement_fidelity": 0.997956002186365
+        },
+        {
+          "acceptance": 0.9924499349211627,
+          "unconditional_entanglement_fidelity": 0.9921497064488679,
+          "conditional_entanglement_fidelity": 0.999697487538937
+        }
+      ]
+    },
+    {
+      "theta": 0.3,
+      "loss": 0.05,
+      "syndrome_readout_error": 0.001,
+      "levels": [
+        {
+          "acceptance": 0.9499999999999998,
+          "unconditional_entanglement_fidelity": 0.8942684807784101,
+          "conditional_entanglement_fidelity": 0.9413352429246424
+        },
+        {
+          "acceptance": 0.8660803896080672,
+          "unconditional_entanglement_fidelity": 0.838748611174291,
+          "conditional_entanglement_fidelity": 0.9684419844142357
+        },
+        {
+          "acceptance": 0.9031931458124864,
+          "unconditional_entanglement_fidelity": 0.8784037668242218,
+          "conditional_entanglement_fidelity": 0.9725536236593505
+        },
+        {
+          "acceptance": 0.9156525484082395,
+          "unconditional_entanglement_fidelity": 0.9018059251104832,
+          "conditional_entanglement_fidelity": 0.9848778629821682
+        },
+        {
+          "acceptance": 0.9450998936577215,
+          "unconditional_entanglement_fidelity": 0.9384852934505896,
+          "conditional_entanglement_fidelity": 0.9930011628913298
+        },
+        {
+          "acceptance": 0.9729316791083483,
+          "unconditional_entanglement_fidelity": 0.9708158769506521,
+          "conditional_entanglement_fidelity": 0.9978253332652964
+        },
+        {
+          "acceptance": 0.9909407418743511,
+          "unconditional_entanglement_fidelity": 0.9905984525787649,
+          "conditional_entanglement_fidelity": 0.9996545814687781
+        }
+      ]
+    },
+    {
+      "theta": 0.1,
+      "loss": 0.1,
+      "syndrome_readout_error": 0.01,
+      "levels": [
+        {
+          "acceptance": 0.9,
+          "unconditional_entanglement_fidelity": 0.8940149816794586,
+          "conditional_entanglement_fidelity": 0.9933499796438429
+        },
+        {
+          "acceptance": 0.9506682970702279,
+          "unconditional_entanglement_fidelity": 0.9472628144084061,
+          "conditional_entanglement_fidelity": 0.996417801380022
+        },
+        {
+          "acceptance": 0.9753172801638986,
+          "unconditional_entanglement_fidelity": 0.9743075021402566,
+          "conditional_entanglement_fidelity": 0.9989646671455751
+        },
+        {
+          "acceptance": 0.9860907176207778,
+          "unconditional_entanglement_fidelity": 0.9859339109222858,
+          "conditional_entanglement_fidelity": 0.9998409814678406
+        },
+        {
+          "acceptance": 0.989386023073151,
+          "unconditional_entanglement_fidelity": 0.9893715598374898,
+          "conditional_entanglement_fidelity": 0.9999853816050319
+        },
+        {
+          "acceptance": 0.989937638018211,
+          "unconditional_entanglement_fidelity": 0.989936584847135,
+          "conditional_entanglement_fidelity": 0.9999989361238167
+        },
+        {
+          "acceptance": 0.9899940779787048,
+          "unconditional_entanglement_fidelity": 0.9899940047117882,
+          "conditional_entanglement_fidelity": 0.9999999259925709
+        }
+      ]
+    },
+    {
+      "theta": 0.5,
+      "loss": 0.05,
+      "syndrome_readout_error": 0,
+      "levels": [
+        {
+          "acceptance": 0.9499999999999998,
+          "unconditional_entanglement_fidelity": 0.8012653462592091,
+          "conditional_entanglement_fidelity": 0.8434372065886413
+        },
+        {
+          "acceptance": 0.7483334666508807,
+          "unconditional_entanglement_fidelity": 0.6379368909445492,
+          "conditional_entanglement_fidelity": 0.8524767625315429
+        },
+        {
+          "acceptance": 0.7837790228049558,
+          "unconditional_entanglement_fidelity": 0.6289909941527251,
+          "conditional_entanglement_fidelity": 0.8025106258926378
+        },
+        {
+          "acceptance": 0.6901994616922268,
+          "unconditional_entanglement_fidelity": 0.5318031190573718,
+          "conditional_entanglement_fidelity": 0.7705064239741656
+        },
+        {
+          "acceptance": 0.6154372638467688,
+          "unconditional_entanglement_fidelity": 0.42681669155304097,
+          "conditional_entanglement_fidelity": 0.6935177907253103
+        },
+        {
+          "acceptance": 0.5391905923253705,
+          "unconditional_entanglement_fidelity": 0.3101197916738992,
+          "conditional_entanglement_fidelity": 0.5751580166420258
+        },
+        {
+          "acceptance": 0.45914866837155616,
+          "unconditional_entanglement_fidelity": 0.20205500466376441,
+          "conditional_entanglement_fidelity": 0.44006444662114486
+        }
+      ]
+    }
+  ],
+  "sequential_syndrome_single_faults": {
+    "flag": 378,
+    "stabilizer": 8,
+    "missed_syndrome": 90,
+    "undetected_logical": 4
+  },
+  "multidimensional_QCA": [
+    {
+      "dimension": 1,
+      "periods": [
+        [
+          3,
+          12
+        ],
+        [
+          9,
+          36
+        ]
+      ],
+      "Frobenius_trace_support": [
+        1,
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          12
+        ],
+        [
+          9,
+          3,
+          62
+        ],
+        [
+          27,
+          3,
+          420
+        ],
+        [
+          81,
+          3,
+          3158
+        ]
+      ]
+    },
+    {
+      "dimension": 2,
+      "periods": [
+        [
+          3,
+          12
+        ],
+        [
+          9,
+          36
+        ]
+      ],
+      "Frobenius_trace_support": [
+        1,
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          23
+        ],
+        [
+          9,
+          5,
+          300
+        ],
+        [
+          27,
+          5,
+          5521
+        ]
+      ]
+    },
+    {
+      "dimension": 3,
+      "periods": [
+        [
+          3,
+          12
+        ]
+      ],
+      "Frobenius_trace_support": [
+        1,
+        [
+          1,
+          6,
+          7
+        ],
+        [
+          3,
+          6,
+          32
+        ],
+        [
+          9,
+          6,
+          749
+        ]
+      ]
+    }
+  ],
+  "local_fractal_CSS": [
+    {
+      "L": 3,
+      "physical_qutrits": 54,
+      "logical_qutrits": 6,
+      "logical_pair_weight": 6,
+      "charge_translation_relations": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "L": 9,
+      "physical_qutrits": 1458,
+      "logical_qutrits": 18,
+      "logical_pair_weight": 36,
+      "charge_translation_relations": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          6
+        ],
+        [
+          3,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "L": 27,
+      "physical_qutrits": 39366,
+      "logical_qutrits": 54,
+      "logical_pair_weight": 216,
+      "charge_translation_relations": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          9,
+          18
+        ],
+        [
+          9,
+          18,
+          9
+        ]
+      ]
+    }
+  ],
+  "clock_contrast": [
+    {
+      "N": 3,
+      "epsilon": 0,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 1.0000000000000018
+    },
+    {
+      "N": 3,
+      "epsilon": 0,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 1.0
+    },
+    {
+      "N": 3,
+      "epsilon": 0,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 1.000000000000006
+    },
+    {
+      "N": 3,
+      "epsilon": 0.04,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 0.277277837679223
+    },
+    {
+      "N": 3,
+      "epsilon": 0.04,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 0.9957298337160775
+    },
+    {
+      "N": 3,
+      "epsilon": 0.04,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9968843529927188
+    },
+    {
+      "N": 3,
+      "epsilon": 0.1,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 0.36155588019542556
+    },
+    {
+      "N": 3,
+      "epsilon": 0.1,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 0.9717370658438531
+    },
+    {
+      "N": 3,
+      "epsilon": 0.1,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9761640035185795
+    },
+    {
+      "N": 5,
+      "epsilon": 0,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 1.0000000000000018
+    },
+    {
+      "N": 5,
+      "epsilon": 0,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 1.0000000000000033
+    },
+    {
+      "N": 5,
+      "epsilon": 0,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9999999999999983
+    },
+    {
+      "N": 5,
+      "epsilon": 0.04,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 0.2772778376792221
+    },
+    {
+      "N": 5,
+      "epsilon": 0.04,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 0.997298578861439
+    },
+    {
+      "N": 5,
+      "epsilon": 0.04,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9966292783876358
+    },
+    {
+      "N": 5,
+      "epsilon": 0.1,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 0.36155588019542284
+    },
+    {
+      "N": 5,
+      "epsilon": 0.1,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 0.9697125620679166
+    },
+    {
+      "N": 5,
+      "epsilon": 0.1,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9658407329402869
+    },
+    {
+      "N": 7,
+      "epsilon": 0,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 1.0000000000000018
+    },
+    {
+      "N": 7,
+      "epsilon": 0,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 0.9999999999999988
+    },
+    {
+      "N": 7,
+      "epsilon": 0,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9999999999999994
+    },
+    {
+      "N": 7,
+      "epsilon": 0.04,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 0.2772778376792208
+    },
+    {
+      "N": 7,
+      "epsilon": 0.04,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 0.996388158980257
+    },
+    {
+      "N": 7,
+      "epsilon": 0.04,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9963691544373605
+    },
+    {
+      "N": 7,
+      "epsilon": 0.1,
+      "J": 0,
+      "chirality": 0,
+      "period3_contrast": 0.36155588019541957
+    },
+    {
+      "N": 7,
+      "epsilon": 0.1,
+      "J": 1,
+      "chirality": 0,
+      "period3_contrast": 0.9689962929407095
+    },
+    {
+      "N": 7,
+      "epsilon": 0.1,
+      "J": 1,
+      "chirality": 0.37,
+      "period3_contrast": 0.9654798740945477
+    }
+  ],
+  "Weyl_nodes": [
+    {
+      "k_over_pi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quasienergy": 0,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "quasienergy": 1,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "quasienergy": 1,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "quasienergy": 0,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "quasienergy": 1,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        0.5,
+        0.5,
+        1.5
+      ],
+      "quasienergy": 0,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        0.5,
+        1.5,
+        0.5
+      ],
+      "quasienergy": 0,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        0.5,
+        1.5,
+        1.5
+      ],
+      "quasienergy": 1,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "quasienergy": 1,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "quasienergy": 0,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "quasienergy": 0,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "quasienergy": 1,
+      "chirality": 1
+    },
+    {
+      "k_over_pi": [
+        1.5,
+        0.5,
+        0.5
+      ],
+      "quasienergy": 0,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        1.5,
+        0.5,
+        1.5
+      ],
+      "quasienergy": 1,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        1.5,
+        1.5,
+        0.5
+      ],
+      "quasienergy": 1,
+      "chirality": -1
+    },
+    {
+      "k_over_pi": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "quasienergy": 0,
+      "chirality": -1
+    }
+  ],
+  "tetrahedral_Naimark_chiralities": [
+    0.9999999999999998,
+    -0.9999999999999993
+  ],
+  "tetrahedral_Naimark_speed": 0.5773502691896258,
+  "tetrahedral_Naimark_dispersion": [
+    [
+      0.1,
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -0.5767081276977706,
+        0.5767081276977687
+      ]
+    ],
+    [
+      0.1,
+      [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      [
+        -0.5773502691896284,
+        0.5773502691896245
+      ]
+    ],
+    [
+      0.1,
+      [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      [
+        -0.5771896934502065,
+        0.5771896934502083
+      ]
+    ],
+    [
+      0.05,
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -0.5771898540258589,
+        0.5771898540258645
+      ]
+    ],
+    [
+      0.05,
+      [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      [
+        -0.577350269189625,
+        0.5773502691896263
+      ]
+    ],
+    [
+      0.05,
+      [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      [
+        -0.5773101628885632,
+        0.5773101628885722
+      ]
+    ],
+    [
+      0.025,
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -0.5773101729151398,
+        0.577310172915147
+      ]
+    ],
+    [
+      0.025,
+      [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      [
+        -0.5773502691896257,
+        0.5773502691896301
+      ]
+    ],
+    [
+      0.025,
+      [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      [
+        -0.5773402449643237,
+        0.5773402449643247
+      ]
+    ],
+    [
+      0.0125,
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -0.5773402455908464,
+        0.5773402455908418
+      ]
+    ],
+    [
+      0.0125,
+      [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      [
+        -0.5773502691896075,
+        0.577350269189639
+      ]
+    ],
+    [
+      0.0125,
+      [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      [
+        -0.5773477632801308,
+        0.5773477632801404
+      ]
+    ]
+  ],
+  "tetrahedral_gauge_covariance": true,
+  "tetrahedral_plaquette_flux": -2.525266466411164,
+  "clock_two_boundary_conditional": [
+    0.4957211809207297,
+    0.4957211809207299,
+    0.008557638158540474
+  ],
+  "clock_unconditioned": [
+    0.016686875587263773,
+    0.9666262488254722,
+    0.016686875587263787
+  ],
+  "clock_postselection_probability": 0.032538395723933085,
+  "fractal_charge_separation": [
+    {
+      "depth": 0,
+      "separation": 1,
+      "operator_weight": 1,
+      "peak_violations": 3
+    },
+    {
+      "depth": 1,
+      "separation": 3,
+      "operator_weight": 6,
+      "peak_violations": 5
+    },
+    {
+      "depth": 2,
+      "separation": 9,
+      "operator_weight": 36,
+      "peak_violations": 7
+    },
+    {
+      "depth": 3,
+      "separation": 27,
+      "operator_weight": 216,
+      "peak_violations": 9
+    },
+    {
+      "depth": 4,
+      "separation": 81,
+      "operator_weight": 1296,
+      "peak_violations": 11
+    },
+    {
+      "depth": 5,
+      "separation": 243,
+      "operator_weight": 7776,
+      "peak_violations": 13
+    }
+  ],
+  "tetrahedral_coin_metric_rank": 5,
+  "tetrahedral_coin_tilt_rank": 3,
+  "tetrahedral_joint_metric_tilt_rank": 5,
+  "tetrahedral_metric_with_scale_rank": 6
+}
