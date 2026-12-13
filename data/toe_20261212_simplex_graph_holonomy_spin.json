@@ -1,0 +1,788 @@
+﻿{
+  "orbit": {
+    "states": 1920,
+    "frame_rank": 112,
+    "frame_operator_eigenvalue": 1440,
+    "overlap_counts": {
+      "-1": 1,
+      "-2/7": 84,
+      "-1/28": 560,
+      "0": 630,
+      "1/28": 560,
+      "2/7": 84,
+      "1": 1
+    },
+    "degree": 84,
+    "nearest_overlap": "2/7",
+    "equitable_quotient": [
+      [
+        0,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        18,
+        20,
+        45,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        27,
+        27,
+        27,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        24,
+        24,
+        24,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        27,
+        27,
+        27,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        45,
+        20,
+        18,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0
+      ]
+    ],
+    "overlap_shell_order": [
+      84,
+      24,
+      3,
+      0,
+      -3,
+      -24,
+      -84
+    ],
+    "adjacency_spectrum": {
+      "84": 1,
+      "24": 196,
+      "0": 1100,
+      "-6": 448,
+      "-12": 175
+    },
+    "antipodal_even_odd_multiplicities": {
+      "84": [
+        1,
+        0
+      ],
+      "24": [
+        84,
+        112
+      ],
+      "0": [
+        700,
+        400
+      ],
+      "-6": [
+        0,
+        448
+      ],
+      "-12": [
+        175,
+        0
+      ]
+    },
+    "harmonic_cubic_exact_odd_eigenspace": true,
+    "triangle_holonomy_moved_points": {
+      "2": 756
+    },
+    "triangle_transpositions": 36,
+    "holonomy": "S9",
+    "graph_distances": {
+      "0": 1,
+      "1": 84,
+      "2": 1190,
+      "3": 644,
+      "4": 1
+    },
+    "laplacian_gap": 60,
+    "normalized_gap": "5/7",
+    "scope": "exact internal finite graph and holonomy; no spacetime curvature or gravitational dynamics"
+  },
+  "spin": {
+    "real_orthogonal_embeddings": [
+      {
+        "vector_dims": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "spin_multiplicities": {
+          "6": 1,
+          "4": 5,
+          "2": 16,
+          "0": 40
+        },
+        "integer_half_integer": [
+          120,
+          0
+        ],
+        "massive_N1_superspin2_multiplicities": null
+      },
+      {
+        "vector_dims": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "spin_multiplicities": {
+          "3": 4,
+          "2": 12,
+          "1": 22,
+          "0": 24
+        },
+        "integer_half_integer": [
+          60,
+          60
+        ],
+        "massive_N1_superspin2_multiplicities": {
+          "2": 4,
+          "1": 4,
+          "0": 10
+        }
+      },
+      {
+        "vector_dims": [
+          1,
+          1,
+          1,
+          5
+        ],
+        "spin_multiplicities": {
+          "12": 1,
+          "8": 4,
+          "6": 1,
+          "4": 10,
+          "0": 14
+        },
+        "integer_half_integer": [
+          120,
+          0
+        ],
+        "massive_N1_superspin2_multiplicities": null
+      },
+      {
+        "vector_dims": [
+          1,
+          1,
+          3,
+          3
+        ],
+        "spin_multiplicities": {
+          "6": 4,
+          "4": 8,
+          "2": 14,
+          "0": 10
+        },
+        "integer_half_integer": [
+          120,
+          0
+        ],
+        "massive_N1_superspin2_multiplicities": null
+      },
+      {
+        "vector_dims": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "spin_multiplicities": {
+          "6": 1,
+          "5": 2,
+          "4": 4,
+          "3": 8,
+          "2": 9,
+          "1": 8,
+          "0": 6
+        },
+        "integer_half_integer": [
+          60,
+          60
+        ],
+        "massive_N1_superspin2_multiplicities": {
+          "5": 1,
+          "3": 3,
+          "2": 2,
+          "1": 2,
+          "0": 2
+        }
+      },
+      {
+        "vector_dims": [
+          1,
+          7
+        ],
+        "spin_multiplicities": {
+          "18": 1,
+          "14": 1,
+          "12": 2,
+          "10": 1,
+          "8": 2,
+          "6": 3,
+          "4": 1,
+          "2": 1,
+          "0": 2
+        },
+        "integer_half_integer": [
+          120,
+          0
+        ],
+        "massive_N1_superspin2_multiplicities": null
+      },
+      {
+        "vector_dims": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "spin_multiplicities": {
+          "3": 20,
+          "1": 20
+        },
+        "integer_half_integer": [
+          0,
+          120
+        ],
+        "massive_N1_superspin2_multiplicities": null
+      },
+      {
+        "vector_dims": [
+          3,
+          5
+        ],
+        "spin_multiplicities": {
+          "12": 1,
+          "10": 1,
+          "8": 3,
+          "6": 5,
+          "4": 4,
+          "2": 4,
+          "0": 2
+        },
+        "integer_half_integer": [
+          120,
+          0
+        ],
+        "massive_N1_superspin2_multiplicities": null
+      },
+      {
+        "vector_dims": [
+          4,
+          4
+        ],
+        "spin_multiplicities": {
+          "9": 4,
+          "7": 2,
+          "5": 6,
+          "3": 6,
+          "1": 2
+        },
+        "integer_half_integer": [
+          0,
+          120
+        ],
+        "massive_N1_superspin2_multiplicities": null
+      }
+    ],
+    "residual_diagonal_subgroups": [
+      {
+        "diagonal_blocks": [],
+        "supersymmetry_possible": true,
+        "obstructions": {},
+        "multiplets": {
+          "()": {
+            "2": 4,
+            "1": 4,
+            "0": 10
+          }
+        },
+        "joint_spin_internal_singlet_dim": 24
+      },
+      {
+        "diagonal_blocks": [
+          [
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0,)": {
+            "1": 4,
+            "3": 4
+          },
+          "(1,)": {
+            "0": 4,
+            "2": 6
+          },
+          "(2,)": {
+            "1": 6
+          },
+          "(3,)": {
+            "0": 4
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            1
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0,)": {
+            "1": 4,
+            "3": 4
+          },
+          "(1,)": {
+            "0": 4,
+            "2": 6
+          },
+          "(2,)": {
+            "1": 6
+          },
+          "(3,)": {
+            "0": 4
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            1,
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0,)": {
+            "0": 3,
+            "1": 6,
+            "2": 3,
+            "3": 4
+          },
+          "(2,)": {
+            "0": 3,
+            "1": 2,
+            "2": 3
+          },
+          "(4,)": {
+            "0": 1,
+            "1": 2
+          },
+          "(6,)": {
+            "0": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 3
+      },
+      {
+        "diagonal_blocks": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0, 0)": {
+            "1": 4,
+            "3": 4
+          },
+          "(1, 1)": {
+            "0": 2,
+            "2": 3
+          },
+          "(2, 2)": {
+            "1": 2
+          },
+          "(3, 3)": {
+            "0": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0,)": {
+            "0": 24
+          },
+          "(1,)": {
+            "1": 11
+          },
+          "(2,)": {
+            "2": 4
+          },
+          "(3,)": {
+            "3": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 24
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0,
+            2
+          ]
+        ],
+        "supersymmetry_possible": true,
+        "obstructions": {},
+        "multiplets": {
+          "(1,)": {
+            "1": 2,
+            "0": 1
+          },
+          "(3,)": {
+            "2": 1,
+            "0": 2
+          }
+        },
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0, 1)": {
+            "0": 4
+          },
+          "(0, 3)": {
+            "0": 4
+          },
+          "(1, 0)": {
+            "1": 2
+          },
+          "(1, 2)": {
+            "1": 3
+          },
+          "(2, 1)": {
+            "2": 2
+          },
+          "(3, 0)": {
+            "3": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0,
+            1
+          ]
+        ],
+        "supersymmetry_possible": true,
+        "obstructions": {},
+        "multiplets": {
+          "(1,)": {
+            "1": 2,
+            "0": 1
+          },
+          "(3,)": {
+            "2": 1,
+            "0": 2
+          }
+        },
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0,)": {
+            "0": 3,
+            "2": 1
+          },
+          "(1,)": {
+            "1": 4
+          },
+          "(2,)": {
+            "0": 3,
+            "2": 2
+          },
+          "(3,)": {
+            "1": 2,
+            "3": 1
+          },
+          "(4,)": {
+            "0": 1,
+            "2": 1
+          },
+          "(5,)": {
+            "1": 1
+          },
+          "(6,)": {
+            "0": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 3
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(1, 0)": {
+            "1": 2
+          },
+          "(1, 1)": {
+            "0": 2,
+            "2": 1
+          },
+          "(1, 2)": {
+            "1": 1
+          },
+          "(3, 0)": {
+            "3": 1
+          },
+          "(3, 1)": {
+            "2": 1
+          },
+          "(3, 2)": {
+            "1": 1
+          },
+          "(3, 3)": {
+            "0": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0, 1)": {
+            "0": 4
+          },
+          "(0, 3)": {
+            "0": 4
+          },
+          "(1, 0)": {
+            "1": 2
+          },
+          "(1, 2)": {
+            "1": 3
+          },
+          "(2, 1)": {
+            "2": 2
+          },
+          "(3, 0)": {
+            "3": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(1, 0)": {
+            "1": 2
+          },
+          "(1, 1)": {
+            "0": 2,
+            "2": 1
+          },
+          "(1, 2)": {
+            "1": 1
+          },
+          "(3, 0)": {
+            "3": 1
+          },
+          "(3, 1)": {
+            "2": 1
+          },
+          "(3, 2)": {
+            "1": 1
+          },
+          "(3, 3)": {
+            "0": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0, 0)": {
+            "0": 3
+          },
+          "(0, 2)": {
+            "0": 3
+          },
+          "(0, 4)": {
+            "0": 1
+          },
+          "(0, 6)": {
+            "0": 1
+          },
+          "(1, 0)": {
+            "1": 3
+          },
+          "(1, 2)": {
+            "1": 1
+          },
+          "(1, 4)": {
+            "1": 1
+          },
+          "(2, 0)": {
+            "2": 1
+          },
+          "(2, 2)": {
+            "2": 1
+          },
+          "(3, 0)": {
+            "3": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 3
+      },
+      {
+        "diagonal_blocks": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "supersymmetry_possible": false,
+        "obstructions": {
+          "(0, 1, 1)": {
+            "0": 2
+          },
+          "(0, 3, 3)": {
+            "0": 1
+          },
+          "(1, 0, 0)": {
+            "1": 2
+          },
+          "(1, 2, 2)": {
+            "1": 1
+          },
+          "(2, 1, 1)": {
+            "2": 1
+          },
+          "(3, 0, 0)": {
+            "3": 1
+          }
+        },
+        "multiplets": null,
+        "joint_spin_internal_singlet_dim": 0
+      }
+    ],
+    "scope": "real O8 conjugacy representation types; abstract massive N1; no physical rotation embedding, no supersymmetric action"
+  }
+}

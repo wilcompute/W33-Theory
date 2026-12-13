@@ -1,0 +1,34 @@
+﻿[
+  {
+    "direction": "to_RM",
+    "rounds": 3,
+    "gate_locations": 1704,
+    "accepted_single_weight_over_15": 13992,
+    "distinct_single_signatures": 790,
+    "accepted_two_weight_over_225": 97956012,
+    "accepted_same_gadget_weight_over_225": 2648064,
+    "rescued_rejected_single_pair_weight_over_225": 145392,
+    "transcript_count": 266489,
+    "ambiguous_two_transcripts": 14052,
+    "forced_by_single_priority_weight_over_225": 159728,
+    "minimum_failure_coefficient": "815896/225",
+    "minimum_failure_weight_over_225": 815896,
+    "scope": "three fixed rounds, no rejected gadgets or retries; equal per-location depolarizing probability, exact leading p^2 ambiguity lower bound with perfect final syndrome; no idle, extra basis gates, prep, correction or adaptive-stop faults"
+  },
+  {
+    "direction": "to_Steane",
+    "rounds": 3,
+    "gate_locations": 1656,
+    "accepted_single_weight_over_15": 13644,
+    "distinct_single_signatures": 772,
+    "accepted_two_weight_over_225": 93145452,
+    "accepted_same_gadget_weight_over_225": 2541768,
+    "rescued_rejected_single_pair_weight_over_225": 141720,
+    "transcript_count": 257698,
+    "ambiguous_two_transcripts": 8736,
+    "forced_by_single_priority_weight_over_225": 87544,
+    "minimum_failure_coefficient": "454424/225",
+    "minimum_failure_weight_over_225": 454424,
+    "scope": "three fixed rounds, no rejected gadgets or retries; equal per-location depolarizing probability, exact leading p^2 ambiguity lower bound with perfect final syndrome; no idle, extra basis gates, prep, correction or adaptive-stop faults"
+  }
+]

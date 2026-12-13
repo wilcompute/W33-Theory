@@ -1,0 +1,349 @@
+{
+  "fermion_dims": [
+    8,
+    35
+  ],
+  "b0": "77/6 - 22*N/3",
+  "b1": "-387*N - 1167",
+  "contractions": [
+    [
+      0,
+      0,
+      "35/8",
+      "1",
+      "3/4",
+      "35/4"
+    ],
+    [
+      0,
+      1,
+      "14",
+      "16/5",
+      "32/5",
+      "0"
+    ],
+    [
+      1,
+      0,
+      "35/8",
+      "1",
+      "2",
+      "0"
+    ],
+    [
+      1,
+      1,
+      "14",
+      "16/5",
+      "2/5",
+      "2"
+    ]
+  ],
+  "Yukawa_matrix": "Matrix([[35*N/4 + 55/16, 15], [75/16, 2*N + 9]])",
+  "nullclines": [
+    {
+      "active": [],
+      "Yukawa_over_g2": [
+        "0",
+        "0"
+      ],
+      "effective_b1": "-3*(129*N + 389)"
+    },
+    {
+      "active": [
+        0
+      ],
+      "Yukawa_over_g2": [
+        "552/(5*(28*N + 11))",
+        "0"
+      ],
+      "effective_b1": "-3*(3612*N**2 + 11782*N + 4279)/(28*N + 11)"
+    },
+    {
+      "active": [
+        1
+      ],
+      "Yukawa_over_g2": [
+        "0",
+        "69/(2*(2*N + 9))"
+      ],
+      "effective_b1": "-9*(86*N**2 + 470*N + 1167)/(2*N + 9)"
+    },
+    {
+      "active": [
+        0,
+        1
+      ],
+      "Yukawa_over_g2": [
+        "552*(N - 3)/(5*(28*N**2 + 137*N - 63))",
+        "69*(7*N - 1)/(28*N**2 + 137*N - 63)"
+      ],
+      "effective_b1": "-3*(3612*N**3 + 20630*N**2 + 47811*N - 24507)/(28*N**2 + 137*N - 63)"
+    }
+  ],
+  "source_reconstruction_relative_residual": 3.0752297862620147e-15,
+  "quartic_continuation": [
+    {
+      "n": 10000,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 1.2278320390590773e-18,
+      "coefficients": [
+        -3.3654236088661532e-09,
+        2.834368951291516e-09,
+        5.3078509374750544e-09,
+        2.0677202531608425e-08,
+        2.275008318339508e-09,
+        -1.7953573204180372e-12,
+        1.1710336773343188e-08,
+        -4.57565741874637e-13
+      ],
+      "min_quartic_stability": 0.9989611111470444,
+      "sample_min": 3.884839330031191e-05,
+      "total_Weyl_components": 430000
+    },
+    {
+      "n": 1000,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 7.80636152029601e-18,
+      "coefficients": [
+        -3.430862045886032e-08,
+        2.751666593531054e-08,
+        5.108118927891051e-08,
+        2.0549312911469032e-07,
+        2.2015633349088432e-08,
+        -1.7332115271524676e-10,
+        1.163639095278925e-07,
+        -4.346072862658121e-11
+      ],
+      "min_quartic_stability": 0.9895824169349454,
+      "sample_min": 0.0003760591445638522,
+      "total_Weyl_components": 43000
+    },
+    {
+      "n": 300,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 1.5612887738340327e-17,
+      "coefficients": [
+        -1.1963777801212977e-07,
+        8.544105611769088e-08,
+        1.5380270429681313e-07,
+        6.750181582917532e-07,
+        6.773508154013739e-08,
+        -1.7706311682550296e-09,
+        3.8193797322562575e-07,
+        -4.2202776616512004e-10
+      ],
+      "min_quartic_stability": 0.9650505301185746,
+      "sample_min": 0.0011567376855768292,
+      "total_Weyl_components": 12900
+    },
+    {
+      "n": 100,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 1.0650605567383385e-14,
+      "coefficients": [
+        -3.9719737585413176e-07,
+        2.171265041122356e-07,
+        3.334441019437218e-07,
+        1.9602956132089264e-06,
+        1.661838947627611e-07,
+        -1.3087443410871286e-08,
+        1.1031388225187114e-06,
+        -2.5108348717662698e-09
+      ],
+      "min_quartic_stability": 0.8935805497129785,
+      "sample_min": 0.0028203336108352664,
+      "total_Weyl_components": 4300
+    },
+    {
+      "n": 60,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 3.8978072285319575e-14,
+      "coefficients": [
+        -7.134113858635835e-07,
+        3.198638875833261e-07,
+        3.601665435539221e-07,
+        3.1969004095088177e-06,
+        2.3201656823876477e-07,
+        -3.114988144415634e-08,
+        1.7816381456097259e-06,
+        -4.149766458792119e-09
+      ],
+      "min_quartic_stability": 0.8203951878275827,
+      "sample_min": 0.003878741011666435,
+      "total_Weyl_components": 2580
+    },
+    {
+      "n": 40,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 3.622501092643329e-13,
+      "coefficients": [
+        -1.1456683239164378e-06,
+        4.336219630412538e-07,
+        1.8262147195741936e-07,
+        4.723008465863978e-06,
+        2.8248143263215554e-07,
+        -5.996077733682554e-08,
+        2.585063254578347e-06,
+        -2.872822963852455e-09
+      ],
+      "min_quartic_stability": 0.7264237519297467,
+      "sample_min": 0.004618410890706722,
+      "total_Weyl_components": 1720
+    },
+    {
+      "n": 30,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 3.028608576599279e-13,
+      "coefficients": [
+        -1.5940650406397787e-06,
+        5.5759208044635e-07,
+        -2.553152569263586e-07,
+        6.276370611484742e-06,
+        3.036347537557385e-07,
+        -9.363961156676997e-08,
+        3.3489077151484946e-06,
+        4.302169618357007e-09
+      ],
+      "min_quartic_stability": 0.6288185255552453,
+      "sample_min": 0.005004815374674963,
+      "total_Weyl_components": 1290
+    },
+    {
+      "n": 25,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 1.7268672787448756e-13,
+      "coefficients": [
+        -1.9317988983687726e-06,
+        6.891128726212502e-07,
+        -8.390247927579133e-07,
+        7.5777256808769725e-06,
+        2.990350301805003e-07,
+        -1.2302447994408227e-07,
+        3.934898975493019e-06,
+        1.506477047073511e-08
+      ],
+      "min_quartic_stability": 0.5466037691209424,
+      "sample_min": 0.005288194302810123,
+      "total_Weyl_components": 1075
+    },
+    {
+      "n": 20,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 3.738769361591378e-12,
+      "coefficients": [
+        -2.2469486235392863e-06,
+        1.0238546959424533e-06,
+        -2.299994252476473e-06,
+        9.739522886852892e-06,
+        2.448645601363754e-07,
+        -1.6894525294705136e-07,
+        4.770691942203992e-06,
+        3.702745553906936e-08
+      ],
+      "min_quartic_stability": 0.40852568418494434,
+      "sample_min": 0.006448960842548994,
+      "total_Weyl_components": 860
+    },
+    {
+      "n": 18,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 6.832416751277689e-13,
+      "coefficients": [
+        -2.092072040389729e-06,
+        1.3560255274310961e-06,
+        -3.6590831374237227e-06,
+        1.1166057629775905e-05,
+        1.7674678836728258e-07,
+        -1.933722277811004e-07,
+        5.205918928651969e-06,
+        4.5173275586240074e-08
+      ],
+      "min_quartic_stability": 0.31299077762672356,
+      "sample_min": 0.008291719446710153,
+      "total_Weyl_components": 774
+    },
+    {
+      "n": 16,
+      "positive_Yukawas": true,
+      "root_found": true,
+      "residual": 4.0460356557118355e-15,
+      "coefficients": [
+        5.489609823019002e-08,
+        1.9719132792984255e-06,
+        -7.358618552778564e-06,
+        1.3796305025479412e-05,
+        1.4901045959655282e-08,
+        -2.1298411562851855e-07,
+        5.6763162547396496e-06,
+        -1.1162831712214118e-09
+      ],
+      "min_quartic_stability": 0.10552046236487192,
+      "sample_min": 0.013112696793661404,
+      "total_Weyl_components": 688
+    },
+    {
+      "n": 14,
+      "positive_Yukawas": true,
+      "root_found": false,
+      "residual": 0.11031271693429164
+    },
+    {
+      "n": 12,
+      "positive_Yukawas": true,
+      "root_found": false,
+      "residual": 0.27761849831966695
+    },
+    {
+      "n": 10,
+      "positive_Yukawas": true,
+      "root_found": false,
+      "residual": 0.45682184274984455
+    },
+    {
+      "n": 8,
+      "positive_Yukawas": true,
+      "root_found": false,
+      "residual": 0.7495718002393282
+    },
+    {
+      "n": 6,
+      "positive_Yukawas": true,
+      "root_found": false,
+      "residual": 3.9076883852014794
+    },
+    {
+      "n": 5,
+      "positive_Yukawas": true,
+      "root_found": false,
+      "residual": 7.2780477195055475
+    },
+    {
+      "n": 4,
+      "positive_Yukawas": true,
+      "root_found": false,
+      "residual": 13.191211321980884
+    },
+    {
+      "n": 3,
+      "root_found": false,
+      "positive_Yukawas": false
+    },
+    {
+      "n": 2,
+      "root_found": false,
+      "positive_Yukawas": false
+    }
+  ],
+  "scope": "exact tensor Yukawa contractions and 4D two-loop/one-loop sign obstruction; numerical quartic continuation only, no exact global positivity certificate"
+}

@@ -1,0 +1,92 @@
+﻿{
+  "arrows": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "minimum_insertion_orders": {
+    "(1, 1)": 3,
+    "(1, 2)": 3,
+    "(2, 2)": 3,
+    "(1, 3)": 4,
+    "(2, 3)": 4,
+    "(3, 3)": 5
+  },
+  "ordered_charge_compatible_words": {
+    "('(1, 1)', 3)": 6,
+    "('(1, 2)', 3)": 12,
+    "('(2, 2)', 3)": 6,
+    "('(1, 1)', 4)": 48,
+    "('(1, 2)', 4)": 48,
+    "('(1, 3)', 4)": 36,
+    "('(2, 2)', 4)": 48,
+    "('(2, 3)', 4)": 36,
+    "('(1, 1)', 5)": 180,
+    "('(1, 2)', 5)": 240,
+    "('(1, 3)', 5)": 240,
+    "('(2, 2)', 5)": 180,
+    "('(2, 3)', 5)": 240,
+    "('(3, 3)', 5)": 120,
+    "('(1, 1)', 6)": 1080,
+    "('(1, 2)', 6)": 1260,
+    "('(1, 3)', 6)": 1260,
+    "('(2, 2)', 6)": 1080,
+    "('(2, 3)', 6)": 1260,
+    "('(3, 3)', 6)": 960,
+    "('(1, 1)', 7)": 6510,
+    "('(1, 2)', 7)": 7560,
+    "('(1, 3)', 7)": 7140,
+    "('(2, 2)', 7)": 6510,
+    "('(2, 3)', 7)": 7140,
+    "('(3, 3)', 7)": 5880,
+    "('(1, 1)', 8)": 36960,
+    "('(1, 2)', 8)": 42000,
+    "('(1, 3)', 8)": 43680,
+    "('(2, 2)', 8)": 36960,
+    "('(2, 3)', 8)": 43680,
+    "('(3, 3)', 8)": 35280
+  },
+  "matrix_order": [
+    [
+      3,
+      3,
+      4
+    ],
+    [
+      3,
+      3,
+      4
+    ],
+    [
+      4,
+      4,
+      5
+    ]
+  ],
+  "theorem": "For any word contributing to the shifted Koszul component, a>=1 nonambient arrows 0->1,2. Vertex0 balance gives reverse count r=a; vertex3 balance gives lower count f=a+d, d=#matter3 insertions. Therefore length >=3a+d>=3+d. Pure ambient words have no theta and H3(A,O)=0. Applies to path-homogeneous homotopy and closed corrections in the seven Ext1 arrow spaces; basis changes may mix texture entries. No guarantee that allowed coefficients are nonzero."
+}

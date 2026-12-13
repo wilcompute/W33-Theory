@@ -1,0 +1,61 @@
+﻿{
+  "dimension": 15360,
+  "covariant_adjacency_spectrum": {
+    "-9": 3640,
+    "-5": 3240,
+    "-3": 2450,
+    "3": 2744,
+    "9": 1100,
+    "13": 567,
+    "15": 1120,
+    "21": 260,
+    "33": 196,
+    "45": 35,
+    "63": 8
+  },
+  "laplacian_spectrum": {
+    "93": 3640,
+    "89": 3240,
+    "87": 2450,
+    "81": 2744,
+    "75": 1100,
+    "71": 567,
+    "69": 1120,
+    "63": 260,
+    "51": 196,
+    "39": 35,
+    "21": 8
+  },
+  "gap": 21,
+  "normalized_gap": "1/4",
+  "modular_primes": [
+    1000003,
+    1000033,
+    1000037,
+    1000039,
+    1000081,
+    1000099,
+    1000117
+  ],
+  "CRT_modulus": "1000409066626525356292764592763270990723111",
+  "integer_annihilator_component_bound": "18398980035746923508847186434677603125",
+  "localized_moments": [
+    "2",
+    "0",
+    "13608",
+    "1653372",
+    "562973166",
+    "184769281116",
+    "75032443549980",
+    "33397525399451976",
+    "16046135859908117754",
+    "8116942432721527199592",
+    "4257001078460496566624592"
+  ],
+  "triangle_count": 483840,
+  "triangle_vector_trace": 6,
+  "triangle_normalized_Wilson_action": "1/4",
+  "pin_plus_lift_order": 725760,
+  "disjoint_triangle_transposition_commutator": "-1 in Pin+, identity in O8",
+  "scope": "exact internal connection on given reflection graph; graph covariance and Pin lift, not Lorentz spacetime spin or physical gravitational curvature"
+}
