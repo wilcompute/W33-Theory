@@ -1,0 +1,167 @@
+{
+  "yukawa_nonzero_entries": 6,
+  "yukawa_largest_equals_sum_residual": 1.5543122344752192e-15,
+  "Dflat_equal_singular_values": [
+    2,
+    1,
+    1
+  ],
+  "first_diagonal_spurion_extra_scalars": 2,
+  "W33_conditioned_fibers": 120,
+  "W33_flags_per_fiber": 8,
+  "W33_flag_gram_eigenvalues": [
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    9
+  ],
+  "W33_fusion_frame_rank": 8,
+  "W33_triangles": 160,
+  "W33_induced_squares": 1620,
+  "W33_boundary_rank": 201,
+  "W33_induced_cubes": 3240,
+  "W33_induced_4cubes": 0,
+  "CP3_squash": "sqrt(2)",
+  "CP3_BPS_coefficient": "4 sqrt(2)/x",
+  "CP3_BPS_Ricci_diagonal": [
+    9.171572875253812,
+    9.171572875253812,
+    9.171572875253812,
+    9.171572875253812,
+    8.485281374238571,
+    8.485281374238571
+  ],
+  "CP3_index": [
+    1,
+    1
+  ],
+  "E8_A2_coroots_doubled": [
+    [
+      [
+        2,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -2,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "E8_diagonal_SU3_branching": {
+    "1": 28,
+    "8": 25,
+    "10": 1,
+    "10bar": 1
+  },
+  "E8_Q2": [
+    [
+      4320.0,
+      0.0
+    ],
+    [
+      0.0,
+      4320.0
+    ]
+  ],
+  "E8_Q4": [
+    [
+      124416.0,
+      0.0,
+      -14976.0
+    ],
+    [
+      0.0,
+      59904.0,
+      0.0
+    ],
+    [
+      -14976.0,
+      0.0,
+      77184.0
+    ]
+  ],
+  "E8_Q4_tracefree": [
+    [
+      "3079296/31",
+      "0",
+      "313344/31"
+    ],
+    [
+      "0",
+      "59904",
+      "0"
+    ],
+    [
+      "313344/31",
+      "0",
+      "1615104/31"
+    ]
+  ],
+  "E8_unwinding_quadratic_t2": -4320,
+  "E8_unwinding_quartic_t2": -467712,
+  "E8_unwinding_traceless_quartic_t2": "-9833472/31",
+  "simplicity_rank": 20,
+  "simplicity_tangent_dimension": 16,
+  "E8_unwinding_strict_monotone": true,
+  "reduction_field_stiffness_t2": 192,
+  "reduction_field_threshold_alpha": "45/2",
+  "reduction_field_threshold_beta": "51216/31"
+}
