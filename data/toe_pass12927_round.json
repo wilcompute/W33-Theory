@@ -1,0 +1,133 @@
+{
+ "leptogenesis": {
+  "M1_min_nonthermal": 249037877007.51288,
+  "M1_max_kinematic": 15000000000000.0,
+  "vissani_shift_at_M1_min_over_mh2": 41219178268728.77,
+  "M1_max_finite_natural": 7209397.344404738
+ },
+ "selection": {
+  "M_crit": 171.0,
+  "Mt_width_for_decade_1e10_1e11": 0.7000000000000001,
+  "P_flat": 0.023333333333333334,
+  "P_metastability": 0.1,
+  "P_criticality_attractor": {
+   "0.3": 6.00590188143328e-07,
+   "1.0": 0.05770280432914211,
+   "3.0": 0.07764193470101219
+  },
+  "BF_vs_flat": {
+   "metastability": 4.285714285714286,
+   "attractor sigma 0.3": 2.5739579491856914e-05,
+   "attractor sigma 1.0": 2.4729773283918046,
+   "attractor sigma 3.0": 3.3275114871862366
+  }
+ },
+ "inflation_scan": {
+  "Starobinsky / alpha-attractor (alpha ~ 1), N=50": {
+   "n_s": 0.96,
+   "r": 0.0048,
+   "pull_SPA": -2.3939393939393994,
+   "pull_SPA_DESI": -4.5000000000000195,
+   "r_ok": true
+  },
+  "Starobinsky / alpha-attractor (alpha ~ 1), N=55": {
+   "n_s": 0.9636363636363636,
+   "r": 0.003966942148760331,
+   "pull_SPA": -1.292011019283745,
+   "pull_SPA_DESI": -3.201298701298713,
+   "r_ok": true
+  },
+  "T-model alpha = 10, N=50": {
+   "n_s": 0.96,
+   "r": 0.048,
+   "pull_SPA": -2.3939393939393994,
+   "pull_SPA_DESI": -4.5000000000000195,
+   "r_ok": false
+  },
+  "T-model alpha = 10, N=55": {
+   "n_s": 0.9636363636363636,
+   "r": 0.03966942148760331,
+   "pull_SPA": -1.292011019283745,
+   "pull_SPA_DESI": -3.201298701298713,
+   "r_ok": false
+  },
+  "phi^(2/3) monodromy, N=50": {
+   "n_s": 0.9733333333333334,
+   "r": 0.05333333333333333,
+   "pull_SPA": 1.646464646464667,
+   "pull_SPA_DESI": 0.2619047619047727,
+   "r_ok": false
+  },
+  "phi^(2/3) monodromy, N=55": {
+   "n_s": 0.9757575757575757,
+   "r": 0.048484848484848485,
+   "pull_SPA": 2.381083562901736,
+   "pull_SPA_DESI": 1.1277056277056043,
+   "r_ok": false
+  },
+  "phi^(1/3), N=50": {
+   "n_s": 0.9766666666666667,
+   "r": 0.026666666666666665,
+   "pull_SPA": 2.656565656565667,
+   "pull_SPA_DESI": 1.452380952380951,
+   "r_ok": true
+  },
+  "phi^(1/3), N=55": {
+   "n_s": 0.9787878787878788,
+   "r": 0.024242424242424242,
+   "pull_SPA": 3.299357208448115,
+   "pull_SPA_DESI": 2.2099567099566935,
+   "r_ok": true
+  },
+  "phi^1 monodromy, N=50": {
+   "n_s": 0.97,
+   "r": 0.08,
+   "pull_SPA": 0.6363636363636336,
+   "pull_SPA_DESI": -0.9285714285714453,
+   "r_ok": false
+  },
+  "phi^1 monodromy, N=55": {
+   "n_s": 0.9727272727272728,
+   "r": 0.07272727272727272,
+   "pull_SPA": 1.4628099173553912,
+   "pull_SPA_DESI": 0.045454545454554865,
+   "r_ok": false
+  }
+ },
+ "timeline": [
+  {
+   "experiment": "haloscopes by ~2035 (A's band)",
+   "bits": 0.17674762984913595,
+   "year": 2033
+  },
+  {
+   "experiment": "Belle II inclusive 50 ab-1",
+   "bits": 0.656794983308279,
+   "year": 2042
+  },
+  {
+   "experiment": "broadband to 1.5 meV by ~2045",
+   "bits": 0.8462962525108482,
+   "year": 2045
+  },
+  {
+   "experiment": "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)",
+   "bits": 0.1905296935513403,
+   "year": 2060
+  },
+  {
+   "experiment": "FCC-hh top partner to ~10 TeV",
+   "bits": 0.9183924517148568,
+   "year": 2075
+  }
+ ],
+ "watchers_dec12": {
+  "mu0": [
+   "2612.04481 (Tera-Z SM parameters, projection)",
+   "2611.40436 (colour reconnection vs M_t, method)"
+  ],
+  "tau": "no new m_tau; PDG 1776.93 +- 0.09 (-0.43 sigma vs Koide)",
+  "verdict": "no new input; mu0, C band and ledger unchanged"
+ },
+ "verdict": "(1) C-DM's finite naturalness forbids the heavy right-handed neutrinos non-thermal leptogenesis needs: only low-scale leptogenesis fits, which gives C-DM a laboratory handle (heavy neutral leptons). (2) Metastability or criticality selection does not single out mu0 ~ 1e10-1e11: Bayes factors of order 1-4 against a flat prior. (3) at C-DM's N ~ 50 the simple families straddle the data: attractors 2.4-4.5 sigma red, the only r-allowed monomial (phi^1/3) 1.5-2.7 sigma blue; a deformed attractor is needed (model building, not exclusion). (4) First decisive data: haloscopes ~2033, then Belle II 50 ab-1 ~2042."
+}
