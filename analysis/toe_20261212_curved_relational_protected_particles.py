@@ -44,7 +44,18 @@ def curved():
     assert matter==[4,0,4,4] and sum(higgs)==4
     assert all(coh(v)[1]==ambient(v)[1] for v in dual+pairs)
     assert ambient((0,0,0,0))[3]==0
-    return dict(ambient_Yukawa_zero=True,matter_dual_H1=matter,higgs_H1=higgs,candidates=len(sol),bundle=B,index=ix,c2=c2,residual=residual,cohomology=hs,wedge2_cohomology=wedge,invariant_basepoint_patterns=patterns,quotient_cohomology=[0,0,3,0],fiber_common_zero_intersection=48)
+    # Classify all candidates under coordinate permutations and certify
+    # ambient restriction surjectivity for every matter/vector summand.
+    from collections import Counter
+    orbits=Counter();checks=0
+    for _,rows,_,_ in sol:
+        key=min(tuple(sorted(tuple(v[i] for i in p) for v in rows)) for p in it.permutations(range(4)))
+        orbits[key]+=1
+        for v in [tuple(-x for x in w) for w in rows]+[tuple(a+b for a,b in zip(v,w)) for v,w in it.combinations(rows,2)]:
+            assert ambient(tuple(x-2 for x in v))[2]==0
+            checks+=1
+    assert sorted(orbits.values())==[12,24] and checks==360
+    return dict(all_candidates_ambient_Yukawa_zero=True,orbit_sizes=sorted(orbits.values()),ambient_surjectivity_checks=checks,ambient_Yukawa_zero=True,matter_dual_H1=matter,higgs_H1=higgs,candidates=len(sol),bundle=B,index=ix,c2=c2,residual=residual,cohomology=hs,wedge2_cohomology=wedge,invariant_basepoint_patterns=patterns,quotient_cohomology=[0,0,3,0],fiber_common_zero_intersection=48)
 
 X=np.array([[0,1],[1,0]],complex);Y=np.array([[0,-1j],[1j,0]]);Z=np.diag([1,-1]);I=np.eye(2)
 def clocks():
