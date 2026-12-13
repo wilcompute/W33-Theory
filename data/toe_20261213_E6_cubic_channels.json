@@ -1,0 +1,158 @@
+{
+  "cubic_monomials_by_singlet_count": {
+    "0": 32,
+    "3": 1,
+    "1": 12
+  },
+  "singlet_polynomial": "f0*f1*f2",
+  "adjoint_bilinear": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "family_mass_pencil": "Matrix([[f0, 0, 0], [0, f1, 0], [0, 0, f2]])",
+  "family_determinant": "f0*f1*f2",
+  "adjoint_hessian_det": "det(Kf)^8 det(B0)^3",
+  "adjoint_cubic_by_family_grade": {
+    "(0, 1, 2)": 32
+  },
+  "same_family_adjoint_cubic": "0",
+  "mixed_symmetric_cubic": "z0*z1*z2 - z0*z13*z26/2 - z0*z14*z25/2 - z0*z16*z23/2 - z0*z17*z22/2 - z0*z4*z8/2 - z0*z5*z7/2 - z1*z12*z26/2 - z1*z14*z24/2 - z1*z15*z23/2 - z1*z17*z21/2 - z1*z3*z8/2 - z1*z5*z6/2 + z12*z13*z14 - z12*z19*z5/2 - z12*z2*z25/2 - z12*z20*z4/2 - z12*z22*z8/2 - z12*z23*z7/2 - z13*z18*z5/2 - z13*z2*z24/2 - z13*z20*z3/2 - z13*z21*z8/2 - z13*z23*z6/2 - z14*z18*z4/2 - z14*z19*z3/2 - z14*z21*z7/2 - z14*z22*z6/2 + z15*z16*z17 - z15*z19*z8/2 - z15*z2*z22/2 - z15*z20*z7/2 - z15*z25*z5/2 - z15*z26*z4/2 - z16*z18*z8/2 - z16*z2*z21/2 - z16*z20*z6/2 - z16*z24*z5/2 - z16*z26*z3/2 - z17*z18*z7/2 - z17*z19*z6/2 - z17*z24*z4/2 - z17*z25*z3/2 + z18*z19*z20 - z18*z22*z26/2 - z18*z23*z25/2 - z19*z21*z26/2 - z19*z23*z24/2 - z2*z3*z7/2 - z2*z4*z6/2 - z20*z21*z25/2 - z20*z22*z24/2 + z21*z22*z23 + z24*z25*z26 + z3*z4*z5 + z6*z7*z8",
+  "mixed_antisymmetric_cubic": "z0*z13*z26/2 - z0*z14*z25/2 - z0*z16*z23/2 + z0*z17*z22/2 - z0*z4*z8/2 + z0*z5*z7/2 - z1*z12*z26/2 + z1*z14*z24/2 + z1*z15*z23/2 - z1*z17*z21/2 + z1*z3*z8/2 - z1*z5*z6/2 + z12*z19*z5/2 + z12*z2*z25/2 - z12*z20*z4/2 + z12*z22*z8/2 - z12*z23*z7/2 - z13*z18*z5/2 - z13*z2*z24/2 + z13*z20*z3/2 - z13*z21*z8/2 + z13*z23*z6/2 + z14*z18*z4/2 - z14*z19*z3/2 + z14*z21*z7/2 - z14*z22*z6/2 - z15*z19*z8/2 - z15*z2*z22/2 + z15*z20*z7/2 - z15*z25*z5/2 + z15*z26*z4/2 + z16*z18*z8/2 + z16*z2*z21/2 - z16*z20*z6/2 + z16*z24*z5/2 - z16*z26*z3/2 - z17*z18*z7/2 + z17*z19*z6/2 - z17*z24*z4/2 + z17*z25*z3/2 - z18*z22*z26/2 + z18*z23*z25/2 + z19*z21*z26/2 - z19*z23*z24/2 - z2*z3*z7/2 + z2*z4*z6/2 - z20*z21*z25/2 + z20*z22*z24/2",
+  "mass_rows": [
+    {
+      "f": [
+        1,
+        1,
+        1
+      ],
+      "family_rank": 3,
+      "adjoint_Hessian_rank": 24,
+      "family_singular_values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "f": [
+        1,
+        0,
+        0
+      ],
+      "family_rank": 1,
+      "adjoint_Hessian_rank": 8,
+      "family_singular_values": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "f": [
+        1,
+        1,
+        0
+      ],
+      "family_rank": 2,
+      "adjoint_Hessian_rank": 16,
+      "family_singular_values": [
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "f": [
+        1,
+        2,
+        4
+      ],
+      "family_rank": 3,
+      "adjoint_Hessian_rank": 24,
+      "family_singular_values": [
+        4.0,
+        2.0,
+        1.0
+      ]
+    }
+  ],
+  "scope": "Exact supplied E6 cubic and fixed H27 embedding. No singlet-singlet-adjoint channel; tree-level integration of massive adjoint with no source cannot change singlet cubic. Threshold determinant is holomorphic Hessian, not physical mass or loop potential without kinetic and SUSY data."
+}

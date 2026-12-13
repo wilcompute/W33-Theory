@@ -1,0 +1,224 @@
+{
+  "full_infinitesimal_cubic_stabilizer_dimension": 78,
+  "constraint_rows": 2475,
+  "unknowns": 729,
+  "rows": [
+    {
+      "f": [
+        "1",
+        "1",
+        "1"
+      ],
+      "nonzero_moment_components": 12,
+      "witness_symmetric_generator": [
+        [
+          1,
+          18,
+          "-1"
+        ],
+        [
+          2,
+          9,
+          "-1"
+        ],
+        [
+          6,
+          13,
+          "1"
+        ],
+        [
+          7,
+          21,
+          "1"
+        ],
+        [
+          9,
+          2,
+          "-1"
+        ],
+        [
+          10,
+          20,
+          "-1"
+        ],
+        [
+          12,
+          22,
+          "1"
+        ],
+        [
+          13,
+          6,
+          "1"
+        ],
+        [
+          18,
+          1,
+          "-1"
+        ],
+        [
+          20,
+          10,
+          "-1"
+        ],
+        [
+          21,
+          7,
+          "1"
+        ],
+        [
+          22,
+          12,
+          "1"
+        ]
+      ],
+      "witness_moment": "-6",
+      "vectorlike_full_moment_zero": true
+    },
+    {
+      "f": [
+        "1",
+        "2",
+        "4"
+      ],
+      "nonzero_moment_components": 18,
+      "witness_symmetric_generator": [
+        [
+          0,
+          0,
+          "-2"
+        ],
+        [
+          2,
+          2,
+          "2"
+        ],
+        [
+          3,
+          3,
+          "-2"
+        ],
+        [
+          5,
+          5,
+          "2"
+        ],
+        [
+          6,
+          6,
+          "-2"
+        ],
+        [
+          8,
+          8,
+          "2"
+        ],
+        [
+          9,
+          9,
+          "2"
+        ],
+        [
+          11,
+          11,
+          "-2"
+        ],
+        [
+          13,
+          13,
+          "-2"
+        ],
+        [
+          14,
+          14,
+          "2"
+        ],
+        [
+          15,
+          15,
+          "-2"
+        ],
+        [
+          16,
+          16,
+          "2"
+        ]
+      ],
+      "witness_moment": "-310/9",
+      "vectorlike_full_moment_zero": true
+    },
+    {
+      "f": [
+        "1",
+        "1/10",
+        "1/100"
+      ],
+      "nonzero_moment_components": 18,
+      "witness_symmetric_generator": [
+        [
+          0,
+          0,
+          "-2"
+        ],
+        [
+          2,
+          2,
+          "2"
+        ],
+        [
+          3,
+          3,
+          "-2"
+        ],
+        [
+          5,
+          5,
+          "2"
+        ],
+        [
+          6,
+          6,
+          "-2"
+        ],
+        [
+          8,
+          8,
+          "2"
+        ],
+        [
+          9,
+          9,
+          "2"
+        ],
+        [
+          11,
+          11,
+          "-2"
+        ],
+        [
+          13,
+          13,
+          "-2"
+        ],
+        [
+          14,
+          14,
+          "2"
+        ],
+        [
+          15,
+          15,
+          "-2"
+        ],
+        [
+          16,
+          16,
+          "2"
+        ]
+      ],
+      "witness_moment": "-99/500000",
+      "vectorlike_full_moment_zero": true
+    }
+  ],
+  "scope": "Exact rational full E6 cubic stabilizer and real moment-map witnesses for the three explicit diagonal F-flat points. Adding equal conjugate partner cancels all E6 moments and remains F-flat for separate cubic superpotentials with no bilinear mass term. Extra fields and chosen superpotential supplied; no stabilized vacuum, anomaly/exotic decoupling or realistic mass derived."
+}

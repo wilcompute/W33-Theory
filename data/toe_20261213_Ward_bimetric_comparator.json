@@ -1,0 +1,16 @@
+{
+  "ward_coefficients": "(a,-a,a,-a)",
+  "max_Ward_residual": 9.208737684611888e-16,
+  "max_conserved_source_exchange_residual": 1.0658141036401503e-14,
+  "lorentz_null_shell_kernel_dimension": 6,
+  "gauge_dimension": 4,
+  "physical_polarizations": 2,
+  "pure_embedding_TT_residual_rank": 2,
+  "prior_shear_coefficient": "3690302579/5064969690",
+  "prior_gradient_response": 0.09410510720744411,
+  "prior_ratio": 7.742334526620077,
+  "bimetric_TT_schur": "x*(A*C*x + A*mu + C*mu)/(C*x + mu)",
+  "bimetric_TT_propagator": "C**2/((A + C)*(A*C*x + A*mu + C*mu)) + 1/(x*(A + C))",
+  "massive_pole_squared": "mu*(A+C)/(A*C)",
+  "scope": "Supplied linearized Fierz-Pauli comparator with BCC spatial derivative. Pure displacement cannot relax TT shear. Independent reference metric can cancel static common shear but requires positive relative stiffness, supplied gauge kinetic terms, full FP trace structure and nonlinear ghost-free dynamics. Existing exterior action has opposite sign; cannot identify it with healthy mu. Lattice derivative may have extra zeros; no native GR derivation."
+}

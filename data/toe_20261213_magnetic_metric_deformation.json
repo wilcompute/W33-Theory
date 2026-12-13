@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "s": 0,
+      "N": 8,
+      "metric_eigenvalues": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "product_gram_eigenvalues": [
+        1.5526809921369273,
+        1.5526809921369318,
+        1.5526809921392462,
+        1.5526809921392508,
+        1.5526809921392515,
+        1.5526809921392544
+      ],
+      "theta_trace": 9.316085952830843,
+      "trace_residual": 1.9539925233402755e-14,
+      "singular_value_ratio": 0.9999999999992506
+    },
+    {
+      "s": 0.35,
+      "N": 8,
+      "metric_eigenvalues": [
+        0.7046880897187133,
+        1.0,
+        1.0,
+        1.4190675485932573
+      ],
+      "product_gram_eigenvalues": [
+        1.3181292723401061,
+        1.3181292723401403,
+        1.318129277534032,
+        1.8212001900569903,
+        1.821200190057038,
+        1.821200197233208
+      ],
+      "theta_trace": 9.417988399561496,
+      "trace_residual": 1.9539925233402755e-14,
+      "singular_value_ratio": 0.8507464744551622
+    },
+    {
+      "s": 0.7,
+      "N": 12,
+      "metric_eigenvalues": [
+        0.4965853037914091,
+        0.9999999999999997,
+        1.0,
+        2.013752707470476
+      ],
+      "product_gram_eigenvalues": [
+        1.0438725235384425,
+        1.0438725235384436,
+        1.0438725235384463,
+        2.165808657600101,
+        2.165808657600104,
+        2.165808657600108
+      ],
+      "theta_trace": 9.629043543415458,
+      "trace_residual": 1.8829382497642655e-13,
+      "singular_value_ratio": 0.6942464864397309
+    }
+  ],
+  "validation": {
+    "s": 0.7,
+    "N": 14,
+    "metric_eigenvalues": [
+      0.4965853037914091,
+      0.9999999999999997,
+      1.0,
+      2.013752707470476
+    ],
+    "product_gram_eigenvalues": [
+      1.0438725235384252,
+      1.0438725235384279,
+      1.0438725235384307,
+      2.1658086576000635,
+      2.165808657600074,
+      2.1658086576000817
+    ],
+    "theta_trace": 9.629043543415458,
+    "trace_residual": 4.440892098500626e-14,
+    "singular_value_ratio": 0.6942464864397293
+  },
+  "kinetic_Schur_obstruction": "Translation-invariant kinetic endomorphism of single charge-one irreducible H27 is scalar. Compatible constant metric deformation cannot generate three distinct kinetic eigenvalues without translation symmetry breaking or multiple inequivalent species.",
+  "scope": "Supplied constant compatible metric GJG=J det1 with primitive flux, actual normalized LLL sections. Theta trace and triplet degeneracy checked on two grids. No physical moduli potential, Higgs minimization under metric deformation, or derived mass hierarchy."
+}

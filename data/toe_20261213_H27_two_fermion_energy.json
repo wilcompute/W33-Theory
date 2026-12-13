@@ -1,0 +1,86 @@
+{
+  "sites": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ]
+  ],
+  "mobile_fermions": 2,
+  "static_fundamental_sources": 1,
+  "physical_dimension": 74358,
+  "gauge_fixed_amplitudes": 1417176,
+  "energy_rows": [
+    {
+      "dt": 0.1,
+      "energy_initial": [
+        0.31000000000000005,
+        0.02185185185185185,
+        0.39000000000000007
+      ],
+      "energy_final": [
+        0.30136278472251515,
+        0.021942252794645085,
+        0.39767444790540735
+      ],
+      "total_energy_drift": 0.0008723664292843887,
+      "metric_energy_change": -0.0086372152774849,
+      "gauge_residual": 6.831106945806551e-16,
+      "antisymmetry_residual": 5.565799350447776e-17,
+      "normalization": 0.9999999999999567,
+      "metric_environment_entropy_bits": 0.09705736602903162
+    },
+    {
+      "dt": 0.05,
+      "energy_initial": [
+        0.31000000000000005,
+        0.02185185185185185,
+        0.39000000000000007
+      ],
+      "energy_final": [
+        0.3013334310084129,
+        0.021942654365856396,
+        0.3983578326818345
+      ],
+      "total_energy_drift": 0.00021793379574815488,
+      "metric_energy_change": -0.008666568991587131,
+      "gauge_residual": 6.541496432806925e-16,
+      "antisymmetry_residual": 1.2388121638012414e-16,
+      "normalization": 1.0000000000000575,
+      "metric_environment_entropy_bits": 0.09727181055308892
+    }
+  ],
+  "metric_recovery_residuals": [
+    4.2066369215169197e-16,
+    4.2066369215169197e-16,
+    3.506215149143411e-16,
+    3.506215149143411e-16
+  ],
+  "two_carrier_environment_trace_distance": 1.0000000000000007,
+  "scope": "Supplied finite H27 gauge model on two noncoplanar BCC plaquettes; exact antisymmetry, residual Gauss symmetry, second-order Trotter energy convergence, coherent metric energy exchange, ideal flagged recovery. Static fundamental source, finite group, not chiral SU3 or Einstein dynamics. Two-erasure counterexample for first two carriers. No physical fault-tolerant gate synthesis."
+}

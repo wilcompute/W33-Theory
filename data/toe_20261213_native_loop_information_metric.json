@@ -1,0 +1,67 @@
+{
+  "exact_Fisher_information": "31829023079/2532484845",
+  "Fisher_decimal": 12.568297552438068,
+  "exact_KL_relative_quadratic_coefficient": "31829023079/5064969690",
+  "sample_Fisher": 12.563131624768305,
+  "standard_error": 0.05276706689012353,
+  "rows": [
+    {
+      "s": 0,
+      "r": 0,
+      "KL": 0.0,
+      "quadratic_prediction": 0.0,
+      "ratio_to_sample_Fisher": null
+    },
+    {
+      "s": 0.001,
+      "r": 0,
+      "KL": 6.281509417283819e-06,
+      "quadratic_prediction": 6.284148776219034e-06,
+      "ratio_to_sample_Fisher": 0.9999910221269637
+    },
+    {
+      "s": 0.005,
+      "r": 0,
+      "KL": 0.00015703552523750974,
+      "quadratic_prediction": 0.00015710371940547585,
+      "ratio_to_sample_Fisher": 0.9999769479635988
+    },
+    {
+      "s": 0.01,
+      "r": 0,
+      "KL": 0.0006281619339614385,
+      "quadratic_prediction": 0.0006284148776219034,
+      "ratio_to_sample_Fisher": 1.0000085213196568
+    },
+    {
+      "s": 0.02,
+      "r": 0,
+      "KL": 0.0025132190352359397,
+      "quadratic_prediction": 0.0025136595104876137,
+      "ratio_to_sample_Fisher": 1.0002358927296082
+    },
+    {
+      "s": 0.005,
+      "r": -0.005,
+      "KL": 0.0006281670318161587,
+      "quadratic_prediction": 0.0006284148776219034,
+      "ratio_to_sample_Fisher": 1.000016636899231
+    },
+    {
+      "s": 0.015,
+      "r": 0.005,
+      "KL": 0.0006283286309321308,
+      "quadratic_prediction": 0.0006284148776219032,
+      "ratio_to_sample_Fisher": 1.0002738961890307
+    },
+    {
+      "s": 0.02,
+      "r": 0.02,
+      "KL": 0.0,
+      "quadratic_prediction": 0.0,
+      "ratio_to_sample_Fisher": null
+    }
+  ],
+  "scalar_gradient_energy_coefficient": "222803161553/3376646460",
+  "scope": "Positive relative KL of supplied normalized native ten-loop weights, exact Fisher coefficient from census, 120000-loop numerical validation. This is a new proposed information-geometric action, not the previously derived log determinant and not an established physical law. Common homogeneous strain costs zero in relative or neighboring-distribution action. Full metric covariance, nonlinear spacetime dynamics and spin-two constraints remain unproved."
+}

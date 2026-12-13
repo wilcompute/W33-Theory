@@ -1,0 +1,18 @@
+{
+  "centered_BCC_derivative": [
+    "sin(x)*cos(y)*cos(z)",
+    "sin(y)*cos(x)*cos(z)",
+    "sin(z)*cos(x)*cos(y)"
+  ],
+  "nodal_set_reduced_cube": "origin plus three lines with two coordinates pi/2 (meeting at pi/2,pi/2,pi/2)",
+  "generic_nodal_line_Jacobian_rank": 2,
+  "intersection_Jacobian_rank": 0,
+  "primitive_basis_determinant": 4,
+  "projected_forward_common_phase_zero_index": 4,
+  "full_forward_identity": "||B^T d/4||\u00b2+|sum d/4|\u00b2=||d||\u00b2/4; full scalar Laplacian vanishes only at reciprocal lattice points",
+  "relative_shear_eigenvalues": [
+    "0",
+    "2*mu"
+  ],
+  "scope": "Exact trigonometric BCC derivative obstruction: Ward comparator alone admits nodal lines. Retaining scalar exchange channel removes common-phase zeros in norm, not a derivation of a local gauge-invariant spin-two kinetic operator. Negative relative stiffness remains unstable."
+}

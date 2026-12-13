@@ -1,0 +1,56 @@
+{
+  "singlet_only_F_flat_locus": "union of three coordinate axes; at most one nonzero f, adjoint Hessian rank <=8",
+  "full_diagonal_F_flat_family": "a0,a1 arbitrary nonzero; t=f0*f1*f2; a2=t/(a0*a1); c_i=t/(a_i f_i)",
+  "toric_family_complex_dimension": 5,
+  "rows": [
+    {
+      "f": [
+        "1",
+        "1",
+        "1"
+      ],
+      "A_first_two": [
+        "1",
+        "1"
+      ],
+      "full_Hessian_rank": 10,
+      "F_flat_tangent_dimension": 17,
+      "centralizer_complex_orbit_rank": 4,
+      "adjoint_Hessian_rank": 10,
+      "compact_centralizer_D_flat": true
+    },
+    {
+      "f": [
+        "1",
+        "2",
+        "4"
+      ],
+      "A_first_two": [
+        "2",
+        "3"
+      ],
+      "full_Hessian_rank": 10,
+      "F_flat_tangent_dimension": 17,
+      "centralizer_complex_orbit_rank": 6,
+      "adjoint_Hessian_rank": 10,
+      "compact_centralizer_D_flat": true
+    },
+    {
+      "f": [
+        "1",
+        "1/10",
+        "1/100"
+      ],
+      "A_first_two": [
+        "1",
+        "1"
+      ],
+      "full_Hessian_rank": 10,
+      "F_flat_tangent_dimension": 17,
+      "centralizer_complex_orbit_rank": 6,
+      "adjoint_Hessian_rank": 10,
+      "compact_centralizer_D_flat": true
+    }
+  ],
+  "scope": "Conditional cubic superpotential on E6 27; exact F-flatness and local Hessian at supplied diagonal trinification points, compact centralizer D-term check only, not full E6 D-flatness, physical SUSY breaking, stabilized hierarchy or removal of exotics. Rank10 Hessian leaves 17-dimensional infinitesimal F-flat tangent; not a proof of global vacuum moduli beyond explicit toric family."
+}

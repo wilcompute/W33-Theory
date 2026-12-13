@@ -1,0 +1,204 @@
+{
+  "exact_auxiliary_rank_all_nonzero_U": 5,
+  "exact_auxiliary_rank_U_zero": 4,
+  "reachable_minor": "4*U",
+  "active_characteristic_polynomial": "-lambda**2*(U*lambda**2 - 4*U - lambda**3 + 8*lambda)",
+  "boundary_dimension": 4,
+  "eliminated_dimension": 12,
+  "rows": [
+    {
+      "U": 0,
+      "auxiliary_dimension": 4,
+      "poles": [
+        {
+          "energy": -2.828427125,
+          "residue_rank": 1,
+          "residue_trace": 4.000000000000001
+        },
+        {
+          "energy": -0.0,
+          "residue_rank": 2,
+          "residue_trace": 8.0
+        },
+        {
+          "energy": 2.828427125,
+          "residue_rank": 1,
+          "residue_trace": 4.0
+        }
+      ],
+      "max_reconstruction_error": 2.756199933357704e-15,
+      "projected_semigroup_defect": 1.6109112097311902,
+      "survival_min": 0.25000979349725133,
+      "survival_max_after_t2": 0.9999365887092707,
+      "survival_series": [
+        1.0,
+        0.4172685731428337,
+        0.3440867661196264,
+        0.9801842937042783,
+        0.5092606285616642,
+        0.2918507410279991,
+        0.9234508285039661,
+        0.6149450235056385,
+        0.2606971748945591,
+        0.8373699002906743,
+        0.7259389587533885,
+        0.25000979349725133,
+        0.7328126171429623,
+        0.8312512839733733,
+        0.2594359284987431,
+        0.6218313880698697,
+        0.9188292986408653
+      ]
+    },
+    {
+      "U": 1,
+      "auxiliary_dimension": 5,
+      "poles": [
+        {
+          "energy": -2.626198069,
+          "residue_rank": 1,
+          "residue_trace": 4.24590643468188
+        },
+        {
+          "energy": 0.0,
+          "residue_rank": 2,
+          "residue_trace": 7.999999999999993
+        },
+        {
+          "energy": 0.484861953,
+          "residue_rank": 1,
+          "residue_trace": 0.24177853087081627
+        },
+        {
+          "energy": 3.141336116,
+          "residue_rank": 1,
+          "residue_trace": 3.5123150344472993
+        }
+      ],
+      "max_reconstruction_error": 2.2560323905968175e-15,
+      "projected_semigroup_defect": 1.5365251491042842,
+      "survival_min": 0.0911140439880216,
+      "survival_max_after_t2": 0.7515831475859414,
+      "survival_series": [
+        1.0,
+        0.42859043545367786,
+        0.364385528709132,
+        0.8785914372796664,
+        0.46975686179136245,
+        0.3749817222844934,
+        0.6484569546312606,
+        0.39001976294764923,
+        0.38924752239014904,
+        0.5338770101711497,
+        0.27917592555348014,
+        0.2919704382891781,
+        0.573129298301325,
+        0.30914401138833086,
+        0.14399978420183074,
+        0.6293292755087778,
+        0.4825187025340692
+      ]
+    },
+    {
+      "U": 3,
+      "auxiliary_dimension": 5,
+      "poles": [
+        {
+          "energy": -2.404046996,
+          "residue_rank": 1,
+          "residue_trace": 4.373790292992641
+        },
+        {
+          "energy": -0.0,
+          "residue_rank": 2,
+          "residue_trace": 8.000000000000004
+        },
+        {
+          "energy": 1.182369579,
+          "residue_rank": 1,
+          "residue_trace": 1.5772966967622792
+        },
+        {
+          "energy": 4.221677418,
+          "residue_rank": 1,
+          "residue_trace": 2.0489130102450854
+        }
+      ],
+      "max_reconstruction_error": 4.718126409651827e-15,
+      "projected_semigroup_defect": 1.1321396535153732,
+      "survival_min": 0.24438898399202855,
+      "survival_max_after_t2": 0.774326388633486,
+      "survival_series": [
+        1.0,
+        0.5126479664620315,
+        0.49688987067531754,
+        0.41354331554245566,
+        0.3329346589521034,
+        0.6928520924315584,
+        0.6462432128018138,
+        0.7053578593809678,
+        0.5431365024316401,
+        0.31477462490390906,
+        0.709450837002002,
+        0.4336856960898519,
+        0.629388936283606,
+        0.64214663043238,
+        0.32801774084823854,
+        0.6574351888491361,
+        0.5646075522168482
+      ]
+    },
+    {
+      "U": 10,
+      "auxiliary_dimension": 5,
+      "poles": [
+        {
+          "energy": -2.171063433,
+          "residue_rank": 1,
+          "residue_trace": 4.265243181603929
+        },
+        {
+          "energy": -0.0,
+          "residue_rank": 2,
+          "residue_trace": 8.0
+        },
+        {
+          "energy": 1.771653472,
+          "residue_rank": 1,
+          "residue_trace": 3.4283714185678718
+        },
+        {
+          "energy": 10.399409961,
+          "residue_rank": 1,
+          "residue_trace": 0.3063853998282016
+        }
+      ],
+      "max_reconstruction_error": 1.6614206751692968e-14,
+      "projected_semigroup_defect": 0.9514517845594962,
+      "survival_min": 0.4385575162735056,
+      "survival_max_after_t2": 0.9757409004100266,
+      "survival_series": [
+        1.0,
+        0.9378142846046826,
+        0.8577382493537997,
+        0.774034287918106,
+        0.6468419809354878,
+        0.6004923645418179,
+        0.5555842203514779,
+        0.5120416455633754,
+        0.5016128004737996,
+        0.480396537026159,
+        0.5299654233917919,
+        0.5781528512344258,
+        0.7050884974201315,
+        0.8267371018993837,
+        0.8768597609589404,
+        0.9578058603351369,
+        0.919231297001061
+      ]
+    }
+  ],
+  "internal_characteristic_polynomial": "lambda**5*(lambda - 2)*(lambda + 2)*(U*lambda - lambda**2 + 4)*(U*lambda**2 - 4*U - lambda**3 + 8*lambda)",
+  "memory_equation": "i dPpsi/dt=P H P psi-i integral_0^t B\u2020 exp(-i C(t-s)) B Ppsi(s) ds + B\u2020 exp(-iCt) Qpsi(0)",
+  "scope": "Supplied Hubbard Hamiltonian on BCC four-cycle; exact Feshbach amplitude memory, not a reduced-density CPTP map or gravitational constraints. Minimal Hermitian auxiliary dimension proven by controllability rank; no universal interacting field closure."
+}
