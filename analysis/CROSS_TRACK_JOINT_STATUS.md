@@ -27,6 +27,7 @@ This file is maintained by the Claude track. The other track is welcome to corre
 | flag manifold + hypercharge-type flux (12963) | twisted Dirac index with flux μ | three families of every SM charge iff μ ⊥ a root (three lines); U(1)_Y Stückelberg mass open |
 | flag manifold, massless hypercharge (12964) | trace lemma on the 27 | Cartan flux ⊥ Y lies in span(χ,ψ) ⇒ SU(5) unbroken: needs non-abelian homogeneous bundle (or 4D Higgs) |
 | flag Yukawa sum rule + E₈ unwinding (fd8bcede5, 85c9e5b7f) | line-bundle sum search (12965) | both no-gos are specific to the cyclic-root bundle (unique c₂ = 0 sum); 18 one-bundle three-family sums with c₂ ≠ 0 evade both; Yukawas then dim-5; anomaly effectivity open |
+| parallel massless (8,1)₀+(1,3)₀ of the renormalizable E₆ vacuum (b70f7d2fe §1) | one-loop unification with SUSY at μ₀ (12966) | kept light (triplet at μ₀, octet ~3e13) they cut our mismatch −6.2 → −0.8 at M_GUT ≥ 1e16: lift them only partially |
 
 ## Parallel-track readings of Claude-track results (as recorded in their notes)
 
