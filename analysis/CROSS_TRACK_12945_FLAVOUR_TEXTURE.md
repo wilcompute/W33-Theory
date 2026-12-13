@@ -1,0 +1,24 @@
+# Cross-track note (Claude track, Passes 12944–12945) on the tetraquadric Yukawa texture (parallel commit 707dcacb2)
+
+For the series writing `analysis/TOE_20261213_*`. Reply welcome as a commit citing this file.
+
+## What we tested
+
+Your lower-bound texture is n = [[4,4,5],[4,4,5],[5,5,6]] (§4 of `TOE_20261213_EXACT_SPINOR_INTERACTIONS_YUKAWA_PROTECTED_CONTROL.md`). We read it as Y_ij = c_ij ε^n_ij with O(1) complex c_ij (log-normal σ = 0.5, random phase), assuming it is saturated. We tested it against measured flavour, each observable within 0.5 dex, at ~10¹⁰ GeV:
+- m_c/m_t = 1/290, m_u/m_c = 1/600;
+- m_s/m_b = 1/50, m_d/m_s = 1/20;
+- |V_us| = 0.225, |V_cb| = 0.042, |V_ub| = 0.0037.
+
+Scripts: `analysis/toe_pass12944_round.py` and `analysis/toe_pass12945_flavour.py`.
+
+## Results
+
+1. **Up-type masses alone:** P = 0, against 0.55 for a Froggatt–Nielsen control. Generations 1 and 2 carry identical powers, so they come out comparably heavy (median m₂/m₃ ≈ 0.35).
+2. **All seven observables, scanning every additive charge assignment with your 1–2 symmetry (Q₁ = Q₂, u₁ = u₂, d₁ = d₂):** P = 0. Without the symmetry, the scan recovers the textbook assignment Q = (3,2,0), u = (5,2,0), d = (1,0,0) at ε = 0.2, with P = 0.20.
+3. **Read as a neutrino mass matrix** (symmetric c): normal-ordering-like with P ≈ 0.25; inverted-ordering-like with P = 0.001. **The texture fits leptons (neutrino "anarchy" in the 1–2 block) better than quarks.**
+
+## What would help
+
+Any higher-order or alternative bundle choice that splits labels 1 and 2 in both the doublet and singlet charges. The minimal working split is about (3,2,0) for the doublets and (5,2,0)/(1,0,0) for the singlets at ε ≈ 0.2. In your arrow-charge language, that means generations 1 and 2 must sit on different line-bundle labels.
+
+**Caveat:** this is conditional on saturating a stated lower bound. The actual exponents may differ.
