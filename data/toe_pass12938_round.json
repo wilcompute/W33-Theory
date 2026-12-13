@@ -1,0 +1,76 @@
+{
+ "dark_radiation": {
+  "by_nH_Z1": {
+   "2": [
+    1.56,
+    1.74
+   ],
+   "4": [
+    0.78,
+    0.87
+   ],
+   "6": [
+    0.52,
+    0.58
+   ],
+   "10": [
+    0.312,
+    0.348
+   ],
+   "12": [
+    0.26,
+    0.29
+   ]
+  },
+  "nH_needed_for_DNeff_0p3": [
+   10.4,
+   11.6
+  ],
+  "sigma_excl_minimal": 9.235294117647058
+ },
+ "modulus_relics": {
+  "T_over_m": 3.828828828828829e-06,
+  "LSP_branching_max_for_mchi_1e10": 1.1439529411764705e-14,
+  "YB_max_nonthermal": 4.454141728675822e-12,
+  "YB_obs": 8.7e-11,
+  "axion_T_osc_GeV": 1.0
+ },
+ "couplings_at_Ms": {
+  "2.7e+15": {
+   "alpha_inv": [
+    33.97154285077686,
+    37.31490866634716,
+    36.06690642565149
+   ],
+   "alphaA_inv_U3": 216.40143855390892,
+   "alphaA_inv_U2": 149.25963466538863,
+   "alphaA_inv_U1Y": 33.97154285077686
+  },
+  "5.8e+15": {
+   "alpha_inv": [
+    33.159980498358266,
+    37.17978666669863,
+    36.4252639329274
+   ],
+   "alphaA_inv_U3": 218.5515835975644,
+   "alphaA_inv_U2": 148.71914666679453,
+   "alphaA_inv_U1Y": 33.159980498358266
+  },
+  "1.3e+16": {
+   "alpha_inv": [
+    32.303306313570474,
+    37.037185053200254,
+    36.80354694516987
+   ],
+   "alphaA_inv_U3": 220.82128167101922,
+   "alphaA_inv_U2": 148.14874021280102,
+   "alphaA_inv_U1Y": 32.303306313570474
+  }
+ },
+ "cmbs4_dneff_bits": 0.21163016125985323,
+ "A_quality_factor": [
+  1.0,
+  1.0
+ ],
+ "A_quality_note": "Pass 12937's 0.3-1.0 charge reverted: axion quality matters only for strong CP, which the ledger does not credit (Pass 12733 convention); in the sequestered corner the GS route has FI = 0 and alpha_A^-1 ~ 150-220 >> 27 anyway"
+}

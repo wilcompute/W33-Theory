@@ -22,4 +22,4 @@ def test_inflation_and_stability():
 def test_ledger_three_model_info():
     L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
     b = L["information_bits_three_models"]
-    assert abs(L["odds_A_Bprime"] - 0.80) < 0.02 and min(v for k, v in b.items() if k.startswith("FCC-ee")) < 0.3  # A quality factor added in Pass 12937 (was 1.10)
+    assert abs(L["odds_A_Bprime"] - 1.10) < 0.02 and min(v for k, v in b.items() if k.startswith("FCC-ee")) < 0.3  # 12937 quality charge reverted in 12938

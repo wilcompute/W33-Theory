@@ -16,7 +16,7 @@ r09, r10, r12, l08, d07, k07 = (J(f) for f in ("toe_pass12909_round.json", "toe_
 lp = J("toe_pass12902_lepto.json")
 cdm = J("toe_pass12928_round.json")
 au1 = J("toe_pass12936_round.json")
-r37 = J("toe_pass12937_round.json")  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
+r37 = J("toe_pass12938_round.json")  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
 
 
 def span(*factors):
@@ -37,7 +37,7 @@ models = {
         ("overclosure risk (2025-26 string ranges)", (0.53, 0.77), "Pass 12744; unchanged in 12911"),
         ("neutrino ordering vs data", (0.843, 0.916), "Pass 12903"),
         ("baryogenesis density (MFV leptogenesis)", r10["baryogenesis"]["factors"]["A"], "Pass 12910"),
-        ("axion quality: GS route (FI ~ 0, alpha_A^-1 >~ 27) or the N_DW >= 11 floor that breaks A's unification content", tuple(r37["A_quality_factor"]), "Pass 12937 (rule c, flagged in 12936)"),
+        ("axion quality: not charged (strong CP not credited by convention; GS route at the sequestered singularity has alpha_A^-1 ~ 150-220)", tuple(r37["A_quality_factor"]), "Pass 12938 (reverts 12937)"),
     ],
     "B'": [
         ("m_t sensitivity: W x |dy'/dM_t|", W * abs(l08["Bprime_audit"]["dy_dMt_172p80"]), "Pass 12908"),
@@ -72,7 +72,7 @@ for name, facs in models.items():
 oddsAB = sum(out["A"]["evidence"]) / sum(out["B'"]["evidence"])
 # prior sweep (Pass 12913): every alternative prior choice varied together
 import itertools, statistics
-optsA = dict(overclosure=[0.53, 0.57, 0.77], ordering=[0.843, 0.916], trials=[1 / 4, 1 / 8, 1 / 16], quality=[0.3, 0.65, 1.0],
+optsA = dict(overclosure=[0.53, 0.57, 0.77], ordering=[0.843, 0.916], trials=[1 / 4, 1 / 8, 1 / 16], quality=[1.0],
              mt=[v["dlog"] / abs(r09["A_audit"]["dlog10mu0_dMt"]) for v in r14["A_mt_factor"].values()])
 optsB = dict(range_=list(r14["range_factor"].values()), baryo=[1.01, 1.35, 2.00], dm2=[r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_ULA"], 0.155], mpsi=list(l08["Bprime_audit"]["m_psi_share"]))
 baseA = W * 0.25 * abs(r09["A_audit"]["dlog10mu0_dMt"]) * 0.082 * r10["baryogenesis"]["factors"]["A"]
@@ -83,6 +83,7 @@ for a in itertools.product(*optsA.values()):
         ratios.append(baseA * a[0] * a[1] * a[2] * a[3] * a[4] / (baseB * b[0] * b[1] * b[2] * b[3]))
 ratios.sort(); q = lambda p: ratios[int(p * (len(ratios) - 1))]
 out["prior_sweep"] = dict(n=len(ratios), median=q(0.5), p16=q(0.16), p84=q(0.84), p025=q(0.025), p975=q(0.975), frac_A_ahead=sum(r > 1 for r in ratios) / len(ratios))
+lines += ["**Outside the evidence (convention, Passes 12733/12938):** naturalness (A >= 7e5 vs B′ ~ 4) and strong CP (A solves it if its axion has quality; B′ and C-DM do not) are tracked separately, not multiplied in.", ""]
 lines += [f"**A : B′ = {oddsAB:.2f}** (midpoints). Prior sweep over every alternative choice ({len(ratios)} combinations, Passes 12913-12914): "
           f"median {q(0.5):.2f}, 68% {q(0.16):.2f}–{q(0.84):.2f}, 95% {q(0.025):.2f}–{q(0.975):.2f}; A ahead in {out['prior_sweep']['frac_A_ahead']:.0%}.", ""]
 out["odds_A_Bprime"] = oddsAB

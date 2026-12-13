@@ -24,6 +24,8 @@ All in GeV.
 
 ## 3. A's ledger row: quality charged (resolves the Pass 12936 flag)
 
+> **REVERTED in Pass 12938.** The quality charge was itself inconsistent: axion quality matters only for strong CP, which the ledger never credits (the Pass 12733 convention keeps naturalness-type considerations out of the evidence). Also, in the sequestered corner, the GS route has FI = 0 and α_A⁻¹ ≈ 150–220 ≫ 27. A : B′ is back to 1.10.
+
 **The factor:** 0.3–1.0. It is 1 if the GS route is available (FI ≈ 0 and α_A⁻¹ ≳ 27), lower otherwise. Without GS, the N_DW ≥ 11 floor breaks A's PQ-assisted unification content. The factor is also added to the prior sweep (quality ∈ {0.3, 0.65, 1}).
 
 **Result:**

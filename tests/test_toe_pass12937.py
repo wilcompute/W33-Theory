@@ -16,6 +16,6 @@ def test_lvs_recurrence_and_moduli():
     assert abs(u["M_s"] - (2.435e18 * 3.33e10) ** 0.5) / u["M_s"] < 1e-6 and 0.05 < u["T_decay"] < 5
 
 
-def test_ledger_quality_applied():
-    L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
-    assert abs(L["odds_A_Bprime"] - 0.80) < 0.02 and any("quality" in f["name"] for f in L["A"]["factors"])
+def test_quality_factor_recorded():
+    # Pass 12937 recorded a 0.3-1.0 quality charge for A; Pass 12938 reverted it in the ledger (strong CP is not credited by convention)
+    assert D["A_quality_factor"] == [0.3, 1.0]

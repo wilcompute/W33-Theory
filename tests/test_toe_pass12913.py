@@ -22,7 +22,7 @@ def test_ledger_sweep():
     assert out.returncode == 0, out.stderr[-2000:]
     L = J("toe_ledger.json"); s = L["prior_sweep"]
     assert s["n"] >= 972 and s["p16"] < s["median"] < s["p84"] and 0.5 < s["frac_A_ahead"] < 0.95      # sweep enlarged in Pass 12914; A quality factor in Pass 12937 lowers it to ~0.60
-    assert abs(L["A"]["evidence"][0] - 0.0078) < 5e-4  # x quality 0.3-1.0 (Pass 12937); was 0.0259
+    assert abs(L["A"]["evidence"][0] - 0.0259) < 5e-4  # 12937 quality charge reverted in 12938
 
 
 def test_writeup():
