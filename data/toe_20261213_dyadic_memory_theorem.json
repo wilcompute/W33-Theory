@@ -1,0 +1,171 @@
+{
+  "dyadic_rows": [
+    {
+      "n": 4,
+      "r": 1,
+      "parity_spectral_counts": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "free_auxiliary_rank": 4,
+      "full_reachable_rank": 8
+    },
+    {
+      "n": 8,
+      "r": 2,
+      "parity_spectral_counts": [
+        5,
+        6,
+        6,
+        3
+      ],
+      "free_auxiliary_rank": 16,
+      "full_reachable_rank": 20
+    },
+    {
+      "n": 16,
+      "r": 4,
+      "parity_spectral_counts": [
+        13,
+        20,
+        20,
+        9
+      ],
+      "free_auxiliary_rank": 58,
+      "full_reachable_rank": 62
+    },
+    {
+      "n": 32,
+      "r": 8,
+      "parity_spectral_counts": [
+        41,
+        72,
+        72,
+        33
+      ],
+      "free_auxiliary_rank": 214,
+      "full_reachable_rank": 218
+    },
+    {
+      "n": 64,
+      "r": 16,
+      "parity_spectral_counts": [
+        145,
+        272,
+        272,
+        129
+      ],
+      "free_auxiliary_rank": 814,
+      "full_reachable_rank": 818
+    },
+    {
+      "n": 128,
+      "r": 32,
+      "parity_spectral_counts": [
+        545,
+        1056,
+        1056,
+        513
+      ],
+      "free_auxiliary_rank": 3166,
+      "full_reachable_rank": 3170
+    }
+  ],
+  "exact_krylov_checks": [
+    {
+      "n": 4,
+      "U": 0,
+      "full_dimension": 16,
+      "retained_dimension": 4,
+      "eliminated_dimension": 12,
+      "symmetry_reduced_eliminated_dimension": 5,
+      "exact_auxiliary_rank": 4,
+      "closure_order": 2
+    },
+    {
+      "n": 4,
+      "U": 1,
+      "full_dimension": 16,
+      "retained_dimension": 4,
+      "eliminated_dimension": 12,
+      "symmetry_reduced_eliminated_dimension": 6,
+      "exact_auxiliary_rank": 5,
+      "closure_order": 3
+    },
+    {
+      "n": 4,
+      "U": 3,
+      "full_dimension": 16,
+      "retained_dimension": 4,
+      "eliminated_dimension": 12,
+      "symmetry_reduced_eliminated_dimension": 6,
+      "exact_auxiliary_rank": 5,
+      "closure_order": 3
+    },
+    {
+      "n": 8,
+      "U": 0,
+      "full_dimension": 64,
+      "retained_dimension": 4,
+      "eliminated_dimension": 60,
+      "symmetry_reduced_eliminated_dimension": 21,
+      "exact_auxiliary_rank": 16,
+      "closure_order": 5
+    },
+    {
+      "n": 8,
+      "U": 1,
+      "full_dimension": 64,
+      "retained_dimension": 4,
+      "eliminated_dimension": 60,
+      "symmetry_reduced_eliminated_dimension": 30,
+      "exact_auxiliary_rank": 22,
+      "closure_order": 7
+    },
+    {
+      "n": 8,
+      "U": 3,
+      "full_dimension": 64,
+      "retained_dimension": 4,
+      "eliminated_dimension": 60,
+      "symmetry_reduced_eliminated_dimension": 30,
+      "exact_auxiliary_rank": 22,
+      "closure_order": 7
+    },
+    {
+      "n": 16,
+      "U": 0,
+      "full_dimension": 256,
+      "retained_dimension": 4,
+      "eliminated_dimension": 252,
+      "symmetry_reduced_eliminated_dimension": 77,
+      "exact_auxiliary_rank": 58,
+      "closure_order": 19
+    },
+    {
+      "n": 16,
+      "U": 1,
+      "full_dimension": 256,
+      "retained_dimension": 4,
+      "eliminated_dimension": 252,
+      "symmetry_reduced_eliminated_dimension": 126,
+      "exact_auxiliary_rank": 86,
+      "closure_order": 31
+    },
+    {
+      "n": 16,
+      "U": 3,
+      "full_dimension": 256,
+      "retained_dimension": 4,
+      "eliminated_dimension": 252,
+      "symmetry_reduced_eliminated_dimension": 126,
+      "exact_auxiliary_rank": 86,
+      "closure_order": 31
+    }
+  ],
+  "formula": "d_free=3(n/4)^2+3n/4-2 for n=2^k,k>=2",
+  "generic_interacting_lower_bound": "For fixed n, outside finitely many real roots of a nonzero Krylov minor polynomial, d(U)>=d(0). Union over dyadic n countable, hence almost every common U gives quadratic lower bound.",
+  "scope": "Exact free Hubbard-cycle boundary spectral count and polynomial-minor generic interacting lower bound; not a universal bound for every nonzero U or a spacetime entropy law."
+}

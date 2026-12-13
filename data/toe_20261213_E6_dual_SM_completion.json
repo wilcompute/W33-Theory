@@ -1,0 +1,27 @@
+{
+  "SM_adjoint_singlet_dimension": 5,
+  "rows": [
+    {
+      "sector": "27 pair generic",
+      "dimension": 45
+    },
+    {
+      "sector": "351 pair generic",
+      "dimension": 12
+    },
+    {
+      "sector": "27+351 pairs",
+      "dimension": 12
+    },
+    {
+      "sector": "two 27 pairs+351 pair",
+      "dimension": 12
+    },
+    {
+      "sector": "27+351 pairs+adjoint",
+      "dimension": 12
+    }
+  ],
+  "SM_exact_if_dimension_12": true,
+  "scope": "Explicit D-flat vectorlike 27 and 351-prime pairs and Hermitian adjoint VEV, exact stabilizer rank. Supplied directions, not solution of interacting F-term equations, no physical hierarchy or chiral spectrum."
+}

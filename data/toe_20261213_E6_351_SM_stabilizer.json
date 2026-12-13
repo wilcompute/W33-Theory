@@ -1,0 +1,237 @@
+{
+  "SM_generators": 12,
+  "SM_singlets_27": 2,
+  "hypercharge_neutral_sym2_coordinates": 29,
+  "SM_singlets_sym2": 7,
+  "SM_singlets_351prime": 5,
+  "rows": [
+    {
+      "sector": "all 27 SM singlets",
+      "stabilizer": 49
+    },
+    {
+      "sector": "351 singlet 0",
+      "stabilizer": 37,
+      "with_both_27": 16
+    },
+    {
+      "sector": "351 singlet 1",
+      "stabilizer": 37,
+      "with_both_27": 16
+    },
+    {
+      "sector": "351 singlet 2",
+      "stabilizer": 61,
+      "with_both_27": 49
+    },
+    {
+      "sector": "351 singlet 3",
+      "stabilizer": 50,
+      "with_both_27": 49
+    },
+    {
+      "sector": "351 singlet 4",
+      "stabilizer": 61,
+      "with_both_27": 49
+    },
+    {
+      "sector": "generic rational 351 singlet combination",
+      "stabilizer": 16,
+      "with_both_27": 16,
+      "with_one_27": 16
+    }
+  ],
+  "singlet_27_vectors": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "singlet_351_matrices": [
+    [
+      [
+        2,
+        24,
+        "-2/3"
+      ],
+      [
+        5,
+        25,
+        "-2/3"
+      ],
+      [
+        8,
+        26,
+        "-2/3"
+      ],
+      [
+        9,
+        13,
+        "-1"
+      ],
+      [
+        10,
+        12,
+        "1"
+      ],
+      [
+        12,
+        10,
+        "1"
+      ],
+      [
+        13,
+        9,
+        "-1"
+      ],
+      [
+        24,
+        2,
+        "-2/3"
+      ],
+      [
+        25,
+        5,
+        "-2/3"
+      ],
+      [
+        26,
+        8,
+        "-2/3"
+      ]
+    ],
+    [
+      [
+        2,
+        21,
+        "2/3"
+      ],
+      [
+        5,
+        22,
+        "2/3"
+      ],
+      [
+        8,
+        23,
+        "2/3"
+      ],
+      [
+        9,
+        14,
+        "-1"
+      ],
+      [
+        11,
+        12,
+        "1"
+      ],
+      [
+        12,
+        11,
+        "1"
+      ],
+      [
+        14,
+        9,
+        "-1"
+      ],
+      [
+        21,
+        2,
+        "2/3"
+      ],
+      [
+        22,
+        5,
+        "2/3"
+      ],
+      [
+        23,
+        8,
+        "2/3"
+      ]
+    ],
+    [
+      [
+        16,
+        16,
+        "1"
+      ]
+    ],
+    [
+      [
+        16,
+        17,
+        "1"
+      ],
+      [
+        17,
+        16,
+        "1"
+      ]
+    ],
+    [
+      [
+        17,
+        17,
+        "1"
+      ]
+    ]
+  ],
+  "scope": "Exact Lie stabilizer of supplied SM-preserving VEV directions in 27 and kernel of cubic contraction Sym\u00b227 (351-prime conjugacy convention). Vectorlike D-flat completion, not F-flat or stable vacuum, no chiral spectrum or mass decoupling. Hypercharge normalized 6Y."
+}

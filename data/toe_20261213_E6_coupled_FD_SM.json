@@ -1,0 +1,43 @@
+{
+  "cross_invariant": "a**2*u2 + 2*a*b*u3 + b**2*u4",
+  "F_equations": [
+    "a*m + eta*(2*a*u2 + 2*b*u3)",
+    "b*m + eta*(2*a*u3 + 2*b*u4)",
+    "20*M*u0/3 + 20*u0*u4/3 - 20*u1*u3/3",
+    "20*M*u1/3 - 20*u0*u3/3 + 20*u1*u2/3",
+    "M*u2 + a**2*eta + 10*u1**2/3",
+    "2*M*u3 + 2*a*b*eta - 20*u0*u1/3",
+    "M*u4 + b**2*eta + 10*u0**2/3"
+  ],
+  "analytic_solution": [
+    "sqrt(2)*sqrt(M)*sqrt(m)/(2*eta)",
+    "0",
+    "sqrt(30)*M/10",
+    "0",
+    "-m/(2*eta)",
+    "0",
+    "-M"
+  ],
+  "exact_SM_FD_flat": true,
+  "representative": [
+    "sqrt(2)/2",
+    "0",
+    "sqrt(30)/10",
+    "0",
+    "-1/2",
+    "0",
+    "-1"
+  ],
+  "stabilizer_dimension": 12,
+  "matter_mass_rank": 12,
+  "matter_massless_dimension": 15,
+  "hypercharge_weights": {
+    "1": 6,
+    "-3": 2,
+    "6": 1,
+    "-4": 3,
+    "2": 3
+  },
+  "equal_real_singlet_Hessian_rank": 6,
+  "scope": "Exact supplied renormalizable invariant W for 27+dual and 351-prime+dual, positive m,M,eta and cubic coefficients set to1. Full F-flatness follows from SM-singlet restriction and equal-real dual symmetry; exact compact D-flatness and SM Lie algebra at representative. Full holomorphic Hessian on 756 fields, physical moduli, light electroweak Higgs, chiral Yukawa spectrum and coupling origin not established."
+}

@@ -1,0 +1,76 @@
+{
+  "matter_mass_rank": 12,
+  "massless_dimension": 15,
+  "hypercharge_weights": {
+    "1": 6,
+    "-3": 2,
+    "6": 1,
+    "-4": 3,
+    "2": 3
+  },
+  "highest_weight_irreps": [
+    {
+      "SU3_Dynkin": [
+        0,
+        0
+      ],
+      "SU2_Dynkin": 0,
+      "sixY": 6,
+      "multiplicity": 1
+    },
+    {
+      "SU3_Dynkin": [
+        0,
+        0
+      ],
+      "SU2_Dynkin": 1,
+      "sixY": -3,
+      "multiplicity": 1
+    },
+    {
+      "SU3_Dynkin": [
+        0,
+        1
+      ],
+      "SU2_Dynkin": 0,
+      "sixY": -4,
+      "multiplicity": 1
+    },
+    {
+      "SU3_Dynkin": [
+        0,
+        1
+      ],
+      "SU2_Dynkin": 0,
+      "sixY": 2,
+      "multiplicity": 1
+    },
+    {
+      "SU3_Dynkin": [
+        1,
+        0
+      ],
+      "SU2_Dynkin": 1,
+      "sixY": 1,
+      "multiplicity": 1
+    }
+  ],
+  "exact_one_chiral_SM_family": true,
+  "gravitational_hypercharge_anomaly": 0,
+  "cubic_hypercharge_anomaly": 0,
+  "nonzero_mass_singular_values": [
+    8.12310562561766,
+    2.23606797749979,
+    2.23606797749979,
+    2.23606797749979,
+    2.23606797749979,
+    1.4907119849998598,
+    1.4907119849998598,
+    1.4907119849998598,
+    1.4907119849998596,
+    1.4907119849998596,
+    1.4907119849998596,
+    0.12310562561766068
+  ],
+  "scope": "Supplied dual 351-prime SM-preserving VEV and invariant matter bilinear; exact kernel branching and rank, no F-flat VEV selection, no electroweak breaking or flavor Yukawa derivation. Gauge-invariant masses in units of supplied coupling; chiral matter kernel only."
+}

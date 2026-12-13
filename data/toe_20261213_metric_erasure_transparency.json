@@ -1,0 +1,181 @@
+{
+  "erasure_rows": [
+    {
+      "erased": [
+        0
+      ],
+      "correctable": true,
+      "KL_diagonal_difference": 1.0764762360093083e-16,
+      "KL_offdiagonal": 6.077494039351222e-17,
+      "environment_trace_distance": 1.2409948230697087e-16
+    },
+    {
+      "erased": [
+        1
+      ],
+      "correctable": true,
+      "KL_diagonal_difference": 1.0764762360093083e-16,
+      "KL_offdiagonal": 6.077494039351222e-17,
+      "environment_trace_distance": 1.2409948230697087e-16
+    },
+    {
+      "erased": [
+        2
+      ],
+      "correctable": true,
+      "KL_diagonal_difference": 1.3799900511558312e-16,
+      "KL_offdiagonal": 6.967731874881428e-17,
+      "environment_trace_distance": 1.6720970015594758e-16
+    },
+    {
+      "erased": [
+        3
+      ],
+      "correctable": true,
+      "KL_diagonal_difference": 1.3799900511558312e-16,
+      "KL_offdiagonal": 6.967731874881428e-17,
+      "environment_trace_distance": 1.6720970015594758e-16
+    },
+    {
+      "erased": [
+        0,
+        1
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 1.0606601717798212,
+      "KL_offdiagonal": 1.7189748991384283e-16,
+      "environment_trace_distance": 1.0000000000000009
+    },
+    {
+      "erased": [
+        0,
+        2
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.260441568294362,
+      "KL_offdiagonal": 0.125,
+      "environment_trace_distance": 0.7190688775510203
+    },
+    {
+      "erased": [
+        0,
+        3
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.260441568294362,
+      "KL_offdiagonal": 0.125,
+      "environment_trace_distance": 0.7190688775510203
+    },
+    {
+      "erased": [
+        1,
+        2
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.260441568294362,
+      "KL_offdiagonal": 0.125,
+      "environment_trace_distance": 0.7190688775510203
+    },
+    {
+      "erased": [
+        1,
+        3
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.260441568294362,
+      "KL_offdiagonal": 0.125,
+      "environment_trace_distance": 0.7190688775510203
+    },
+    {
+      "erased": [
+        2,
+        3
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 1.0606601717798212,
+      "KL_offdiagonal": 1.9707721832873255e-16,
+      "environment_trace_distance": 1.0000000000000009
+    },
+    {
+      "erased": [
+        0,
+        1,
+        2
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.4999999999999998,
+      "KL_offdiagonal": 0.3535533905932738,
+      "environment_trace_distance": 1.000000000000001
+    },
+    {
+      "erased": [
+        0,
+        1,
+        3
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.4999999999999998,
+      "KL_offdiagonal": 0.3535533905932738,
+      "environment_trace_distance": 1.000000000000001
+    },
+    {
+      "erased": [
+        0,
+        2,
+        3
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.49999999999999994,
+      "KL_offdiagonal": 0.35355339059327356,
+      "environment_trace_distance": 1.0000000000000009
+    },
+    {
+      "erased": [
+        1,
+        2,
+        3
+      ],
+      "correctable": false,
+      "KL_diagonal_difference": 0.49999999999999994,
+      "KL_offdiagonal": 0.35355339059327356,
+      "environment_trace_distance": 1.0000000000000009
+    }
+  ],
+  "correctable_subsets_by_size": [
+    1,
+    4,
+    0,
+    0,
+    0
+  ],
+  "success_rows": [
+    {
+      "p": 0.001,
+      "one_block_success": 0.999994007997,
+      "two_block_success": 0.9999880160299041
+    },
+    {
+      "p": 0.01,
+      "one_block_success": 0.9994079699999999,
+      "two_block_success": 0.9988162904995207
+    },
+    {
+      "p": 0.05,
+      "one_block_success": 0.9859812499999998,
+      "two_block_success": 0.9721590253515622
+    },
+    {
+      "p": 0.1,
+      "one_block_success": 0.9477,
+      "two_block_success": 0.8981352899999999
+    },
+    {
+      "p": 0.2,
+      "one_block_success": 0.8192000000000002,
+      "two_block_success": 0.6710886400000002
+    }
+  ],
+  "transparent_single_erasure_XZ": true,
+  "weight_two_Z_on_12": true,
+  "scope": "Exact numerical KL and surviving-generator intertwining for native four octit metric code, all erased subsets through size3. Flagged adaptive Hamiltonian support and ideal logical gates, not local physical synthesis or autonomous noisy recovery; independent erasure model."
+}
