@@ -1,0 +1,33 @@
+{
+ "odds_now": 1.4120042513532467,
+ "mu0_ratio": 1.4607038852705019,
+ "m_a_band_old_ueV": [
+  64.0,
+  658.0
+ ],
+ "m_a_band_new_ueV": [
+  43.81449289302609,
+  450.4677550564245
+ ],
+ "coverage_40_400_old": 0.7864070215657726,
+ "coverage_40_400_new": 0.9490104975923923,
+ "coverage_ALPHA_phaseI_40_80_new": 0.2583600134804537,
+ "flip_map": {
+  "neutrino ordering (any significance)": {
+   "odds_after": 1.4120042513532467,
+   "note": "A's factor already at its NO-certain limit 0.842 (Pass 12960 s4)"
+  },
+  "haloscope null over A's band (P(signal|A) ~ 0.3)": {
+   "odds_after": 0.9884029759472727,
+   "note": "A loses its whole lead"
+  },
+  "haloscope null restricted to ALPHA Phase I share": {
+   "odds_after": 1.302562620129022,
+   "note": "partial"
+  },
+  "rows needed to flip": {
+   "A_row_multiplier": 0.7082131651102416,
+   "Bprime_row_multiplier": 1.4120042513532467
+  }
+ }
+}

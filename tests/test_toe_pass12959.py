@@ -14,4 +14,4 @@ def test_mu0_pdg2026_and_radion_scale():
 
 def test_ledger_ratio():
     L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
-    assert 1.1 < L["odds_A_Bprime"] < 1.3
+    assert 1.1 < L["odds_A_Bprime"] < 1.5  # 1.21 at Pass 12959; 1.41 after Pass 12960 (consistent M_t rows)

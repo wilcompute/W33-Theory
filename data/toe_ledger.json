@@ -2,9 +2,9 @@
  "A": {
   "factors": [
    {
-    "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t|",
-    "value": 5.229505158552772,
-    "source": "Pass 12909 (12733 recipe)"
+    "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| at PDG 2026 172.60",
+    "value": 5.773550641122083,
+    "source": "Pass 12960 (rule a; was 172.80, Pass 12909)"
    },
    {
     "name": "axion DM (pre-inflation misalignment)",
@@ -47,16 +47,16 @@
    }
   ],
   "evidence": [
-   0.025843179249642596,
-   0.03795989647033592
+   0.028531744324103284,
+   0.04190901011825136
   ]
  },
  "B'": {
   "factors": [
    {
-    "name": "m_t sensitivity: W x |dy'/dM_t|",
-    "value": 0.6631300431366269,
-    "source": "Pass 12908"
+    "name": "m_t sensitivity: W x |dy'/dM_t| at PDG 2026 172.60",
+    "value": 0.6277914144122945,
+    "source": "Pass 12960 (rule a; was 172.80, Pass 12908)"
    },
    {
     "name": "dark-dimension coupling range (literature prior lambda in [1e-4, 1e-1])",
@@ -97,19 +97,19 @@
    }
   ],
   "evidence": [
-   0.004783401304137776,
-   0.04791183136985478
+   0.004528490756084708,
+   0.04535857890028859
   ]
  },
  "C-DM (conjecture, Passes 12922-12928)": {
   "factors": [
    {
-    "name": "m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof",
+    "name": "m_t sharpness: W x <p_pred(M_t) x likelihood> (toponium; PDG 2026 172.60 +- 0.27)",
     "value": [
      14.655127494378053,
-     21.609401489936154
+     21.722080808307066
     ],
-    "source": "Pass 12925"
+    "source": "Pass 12960 (rule a; direct 172.56 replaced)"
    },
    {
     "name": "trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1))",
@@ -156,15 +156,15 @@
   ],
   "evidence": [
    0.0028617367818607933,
-   0.10532758291343325
+   0.10587679943170972
   ]
  },
  "A-U1' (built model, Passes 12932-12936)": {
   "factors": [
    {
-    "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| (as A)",
-    "value": 5.229505158552772,
-    "source": "Pass 12909"
+    "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| (as A) [PDG 2026]",
+    "value": 5.773550641122083,
+    "source": "Pass 12960 (rule c: follows A)"
    },
    {
     "name": "viable fraction of the scanned U(1)' configurations (Pass 12934)",
@@ -216,15 +216,15 @@
   ],
   "evidence": [
    0.0,
-   0.014470033310165758
+   0.015975406383973323
   ]
  },
  "A-LVS (string corner, Passes 12932-12940)": {
   "factors": [
    {
-    "name": "m_t sensitivity (as A)",
-    "value": 5.229505158552772,
-    "source": "Pass 12909"
+    "name": "m_t sensitivity (as A) [PDG 2026]",
+    "value": 5.773550641122083,
+    "source": "Pass 12960 (rule c: follows A)"
    },
    {
     "name": "axion DM, pre-inflation misalignment (as A)",
@@ -283,8 +283,8 @@
    }
   ],
   "evidence": [
-   0.00017243300700248675,
-   0.016332565433289994
+   0.0001903718741918838,
+   0.018031704868732894
   ]
  },
  "hybrid (closed)": {
@@ -322,25 +322,25 @@
   "p975": 21.918464451901745,
   "frac_A_ahead": 0.9135802469135802
  },
- "odds_A_Bprime": 1.2107940791286833,
+ "odds_A_Bprime": 1.4120042513532467,
  "information_bits": {
-  "FCC-hh top partner to ~10 TeV": 0.9934321274249067,
-  "broadband to 1.5 meV by ~2045": 0.8653863541405897,
-  "Belle II inclusive 50 ab-1": 0.6853759501133412,
-  "Belle II inclusive 10 ab-1": 0.4806155944305206,
-  "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": 0.1618430696618744,
-  "HL-LHC top-partner discovery": 0.026343702507727607
+  "FCC-hh top partner to ~10 TeV": 0.9788493589680269,
+  "broadband to 1.5 meV by ~2045": 0.8470437351183091,
+  "Belle II inclusive 50 ab-1": 0.6834389622959547,
+  "Belle II inclusive 10 ab-1": 0.4824440467112312,
+  "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": 0.1544916969608512,
+  "HL-LHC top-partner discovery": 0.026779777699717747
  },
  "information_bits_three_models": {
-  "FCC-hh top partner to ~10 TeV": 0.785819159935359,
-  "broadband to 1.5 meV by ~2045": 0.7763756195584575,
-  "Belle II inclusive 50 ab-1": 0.5776562897605605,
-  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.23965338063408081,
-  "haloscopes by ~2035 (A's band)": 0.1699498187045707
+  "broadband to 1.5 meV by ~2045": 0.8008511569494562,
+  "FCC-hh top partner to ~10 TeV": 0.7561011152103465,
+  "Belle II inclusive 50 ab-1": 0.5583858316861836,
+  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.2387521694898196,
+  "haloscopes by ~2035 (A's band)": 0.17294016093406483
  },
  "posterior_three_models": {
-  "A": 0.2839634574567252,
-  "B'": 0.23452663202736515,
-  "C-DM (conjecture, Passes 12922-12928)": 0.48150991051590963
+  "A": 0.3075124358998807,
+  "B'": 0.21778435553941478,
+  "C-DM (conjecture, Passes 12922-12928)": 0.4747032085607046
  }
 }

@@ -4,11 +4,11 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 
 **Change policy (Pass 12915):** a factor changes only for a new measurement or limit, an outside objection, or a demonstrated inconsistency between models, stated in the pass that makes the change. No further prior re-tuning without one of these.
 
-## A: **0.026–0.038**
+## A: **0.029–0.042**
 
 | factor | value | source |
 |---|---|---|
-| m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| | 5.230 | Pass 12909 (12733 recipe) |
+| m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| at PDG 2026 172.60 | 5.774 | Pass 12960 (rule a; was 172.80, Pass 12909) |
 | axion DM (pre-inflation misalignment) | 0.082 | Pass 12733 |
 | trials (coincidence f_a ~ mu0) | 0.125 | Pass 12733 |
 | overclosure risk (2025-26 string ranges) | 0.530–0.770 | Pass 12744; unchanged in 12911 |
@@ -16,22 +16,22 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis density (MFV leptogenesis) | 1.080 | Pass 12910 |
 | axion quality: not charged (strong CP not credited by convention; GS route at the sequestered singularity has alpha_A^-1 ~ 150-220) | 1.000–1.000 | Pass 12938 (reverts 12937) |
 
-## B': **0.005–0.048**
+## B': **0.005–0.045**
 
 | factor | value | source |
 |---|---|---|
-| m_t sensitivity: W x |dy'/dM_t| | 0.663 | Pass 12908 |
+| m_t sensitivity: W x |dy'/dM_t| at PDG 2026 172.60 | 0.628 | Pass 12960 (rule a; was 172.80, Pass 12908) |
 | dark-dimension coupling range (literature prior lambda in [1e-4, 1e-1]) | 0.454 | Pass 12914 (was 0.34, Pass 12709) |
 | Belle 2026 m_psi window | 0.415–0.595 | Pass 12908 |
 | baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4) | 1.337–1.725 | Pass 12910 |
 | second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion) | 0.077–0.155 | Passes 12912-12913 |
 | meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression | 0.370–1.000 | Pass 12941 (rule c: corner rows charged for moduli) |
 
-## C-DM (conjecture, Passes 12922-12928): **0.003–0.105**
+## C-DM (conjecture, Passes 12922-12928): **0.003–0.106**
 
 | factor | value | source |
 |---|---|---|
-| m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof | 14.655–21.609 | Pass 12925 |
+| m_t sharpness: W x <p_pred(M_t) x likelihood> (toponium; PDG 2026 172.60 +- 0.27) | 14.655–21.722 | Pass 12960 (rule a; direct 172.56 replaced) |
 | trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1)) | 0.200–0.333 | Pass 12925 |
 | prescription I: data posterior over n_s sets and neutrino-tension cases (was prior 0.5) | 0.250–0.998 | Pass 12942 (rule a) |
 | trials: coincidence M ~ mu0 (same as A's f_a ~ mu0) | 0.125 | Pass 12733 convention |
@@ -39,11 +39,11 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis: T_rh ~ 1e8 below thermal leptogenesis; non-thermal (inflaton -> N) leptogenesis, A's density x 1/3-1 | 0.360–1.080 | Pass 12926 |
 | inflation: polynomial alpha-attractors k = 1-2 fit n_s at N ~ 50 (2202.06492); mild model-choice cost | 0.800–1.000 | Pass 12928 (was 0.3-1, Pass 12926) |
 
-## A-U1' (built model, Passes 12932-12936): **0.000–0.014**
+## A-U1' (built model, Passes 12932-12936): **0.000–0.016**
 
 | factor | value | source |
 |---|---|---|
-| m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| (as A) | 5.230 | Pass 12909 |
+| m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| (as A) [PDG 2026] | 5.774 | Pass 12960 (rule c: follows A) |
 | viable fraction of the scanned U(1)' configurations (Pass 12934) | 0.244 | Pass 12934 |
 | stop mixing |X_t| <~ 0.5 M_SS (uniform prior on [0, 2]) | 0.250 | Pass 12934 |
 | axion all of DM: uniform-angle probability over viable configs | 0.000–0.297 | Pass 12935 |
@@ -52,11 +52,11 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis density (as A; T_rh ~ 1e9 from the bino bound) | 1.080 | Pass 12910 |
 | structural prior: SUSY tan beta = 1 among known lambda(M)=0 mechanisms x U(1)' among f_a routes | 0.067–0.200 | Pass 12936 |
 
-## A-LVS (string corner, Passes 12932-12940): **0.000–0.016**
+## A-LVS (string corner, Passes 12932-12940): **0.000–0.018**
 
 | factor | value | source |
 |---|---|---|
-| m_t sensitivity (as A) | 5.230 | Pass 12909 |
+| m_t sensitivity (as A) [PDG 2026] | 5.774 | Pass 12960 (rule c: follows A) |
 | axion DM, pre-inflation misalignment (as A) | 0.082 | Pass 12733 |
 | overclosure risk (as A) | 0.530–0.770 | Pass 12744 |
 | neutrino ordering (as A) | 0.843–0.916 | Pass 12903 |
@@ -76,25 +76,25 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 
 **Outside the evidence (convention, Passes 12733/12938):** naturalness (A >= 7e5 vs B′ ~ 4) and strong CP (A solves it if its axion has quality; B′ and C-DM do not) are tracked separately, not multiplied in.
 
-**A : B′ = 1.21** (midpoints). Prior sweep over every alternative choice (11664 combinations, Passes 12913-12914): median 3.51, 68% 1.39–9.04, 95% 0.60–21.92; A ahead in 91%.
+**A : B′ = 1.41** (midpoints). Prior sweep over every alternative choice (11664 combinations, Passes 12913-12914): median 3.51, 68% 1.39–9.04, 95% 0.60–21.92; A ahead in 91%.
 
 ## Expected information per experiment (A vs B′ only, at these odds)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 0.99 |
-| broadband to 1.5 meV by ~2045 | 0.87 |
-| Belle II inclusive 50 ab-1 | 0.69 |
+| FCC-hh top partner to ~10 TeV | 0.98 |
+| broadband to 1.5 meV by ~2045 | 0.85 |
+| Belle II inclusive 50 ab-1 | 0.68 |
 | Belle II inclusive 10 ab-1 | 0.48 |
-| haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.16 |
+| haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.15 |
 | HL-LHC top-partner discovery | 0.03 |
 
-## Expected information per experiment (A, B′, C-DM; priors 0.28 / 0.23 / 0.48 from evidence midpoints)
+## Expected information per experiment (A, B′, C-DM; priors 0.31 / 0.22 / 0.47 from evidence midpoints)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 0.79 |
-| broadband to 1.5 meV by ~2045 | 0.78 |
-| Belle II inclusive 50 ab-1 | 0.58 |
+| broadband to 1.5 meV by ~2045 | 0.80 |
+| FCC-hh top partner to ~10 TeV | 0.76 |
+| Belle II inclusive 50 ab-1 | 0.56 |
 | FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.24 |
 | haloscopes by ~2035 (A's band) | 0.17 |

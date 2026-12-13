@@ -20,7 +20,8 @@ r37 = J("toe_pass12938_round.json")
 alvs = J("toe_pass12940_round.json")
 r41 = J("toe_pass12941_round.json")
 r42 = J("toe_pass12942_round.json")
-r59 = J("toe_pass12959_ledger_refresh.json")  # post-JUNO ordering factor (rule a)  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
+r59 = J("toe_pass12959_ledger_refresh.json")
+r60 = J("toe_pass12960_consistent_mt.json")  # M_t rows at PDG 2026 172.60 (rule a)  # post-JUNO ordering factor (rule a)  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
 
 
 def span(*factors):
@@ -35,7 +36,7 @@ W = 15.0
 sIO, sNO = lp["success"]["IO (m3 = 0)|Lambda = f_a"], lp["success"]["NO (m1 = 0)|Lambda = f_a"]
 models = {
     "A": [
-        ("m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t|", W * 0.25 * abs(r09["A_audit"]["dlog10mu0_dMt"]), "Pass 12909 (12733 recipe)"),
+        ("m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| at PDG 2026 172.60", W * 0.25 * r60["A_slope_172p60"], "Pass 12960 (rule a; was 172.80, Pass 12909)"),
         ("axion DM (pre-inflation misalignment)", 0.082, "Pass 12733"),
         ("trials (coincidence f_a ~ mu0)", 1 / 8, "Pass 12733"),
         ("overclosure risk (2025-26 string ranges)", (0.53, 0.77), "Pass 12744; unchanged in 12911"),
@@ -44,7 +45,7 @@ models = {
         ("axion quality: not charged (strong CP not credited by convention; GS route at the sequestered singularity has alpha_A^-1 ~ 150-220)", tuple(r37["A_quality_factor"]), "Pass 12938 (reverts 12937)"),
     ],
     "B'": [
-        ("m_t sensitivity: W x |dy'/dM_t|", W * abs(l08["Bprime_audit"]["dy_dMt_172p80"]), "Pass 12908"),
+        ("m_t sensitivity: W x |dy'/dM_t| at PDG 2026 172.60", W * abs(r60["Bp_dy_dMt_172p60"]), "Pass 12960 (rule a; was 172.80, Pass 12908)"),
         ("dark-dimension coupling range (literature prior lambda in [1e-4, 1e-1])", r14["range_factor"]["MVV extended [1e-4, 1e-1]"], "Pass 12914 (was 0.34, Pass 12709)"),
         ("Belle 2026 m_psi window", tuple(l08["Bprime_audit"]["m_psi_share"]), "Pass 12908"),
         ("baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4)", (r10["baryogenesis"]["factors"]["Bprime"]["1e-05"], r10["baryogenesis"]["factors"]["Bprime"]["0.0001"]), "Pass 12910"),
@@ -52,12 +53,13 @@ models = {
         ("meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression", tuple(r41["Bprime_radion_factor"]), "Pass 12941 (rule c: corner rows charged for moduli)"),
     ],
     "C-DM (conjecture, Passes 12922-12928)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
-                                              if not f["name"].startswith("prescription I") else
+                                              if not (f["name"].startswith("prescription I") or f["name"].startswith("m_t sharpness")) else
+                                              ("m_t sharpness: W x <p_pred(M_t) x likelihood> (toponium; PDG 2026 172.60 +- 0.27)", tuple(r60["CDM_mt_factor_new"]), "Pass 12960 (rule a; direct 172.56 replaced)") if f["name"].startswith("m_t sharpness") else
                                               ("prescription I: data posterior over n_s sets and neutrino-tension cases (was prior 0.5)", tuple(r42["CDM_prescription_factor"]), "Pass 12942 (rule a)")
                                               for f in cdm["ledger_factors"]],
-    "A-U1' (built model, Passes 12932-12936)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
+    "A-U1' (built model, Passes 12932-12936)": [(f["name"] + " [PDG 2026]", W * 0.25 * r60["A_slope_172p60"], "Pass 12960 (rule c: follows A)") if f["name"].startswith("m_t sensitivity") else (f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
                                                   for f in au1["ledger_factors"]],
-    "A-LVS (string corner, Passes 12932-12940)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
+    "A-LVS (string corner, Passes 12932-12940)": [(f["name"] + " [PDG 2026]", W * 0.25 * r60["A_slope_172p60"], "Pass 12960 (rule c: follows A)") if f["name"].startswith("m_t sensitivity") else (f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
                                                    for f in alvs["ledger_factors"]],
     "hybrid (closed)": [
         ("m_t sensitivity: W x |dy'/dM_t|", W * abs(l08["Bprime_audit"]["dy_dMt_hybrid"]), "Pass 12908"),
