@@ -1,0 +1,29 @@
+{
+  "polynomial": "x*(x - 1)*(x - 24/35)*(x - 32/105)",
+  "adjoint_nullities": [
+    0,
+    0
+  ],
+  "doublet_minor": "-(12525975*z**2 - 33223801)/33223801",
+  "triplet_minor": "-(382718925*z**2 - 3100446811)/3100446811",
+  "rows": [
+    {
+      "lambda27": "sqrt(1849602225471)/835065",
+      "full_Hessian_rank": 764,
+      "physical_massless_dimension": 4,
+      "physical_weights": {
+        "(0, 0, 1, 3)": 1,
+        "(0, 0, 1, -3)": 1,
+        "(0, 0, -1, 3)": 1,
+        "(0, 0, -1, -3)": 1
+      }
+    },
+    {
+      "lambda27": "1",
+      "full_Hessian_rank": 768,
+      "physical_massless_dimension": 0,
+      "physical_weights": {}
+    }
+  ],
+  "scope": "Supplied high-degree E6 invariant Tr[P(XY)^2]/2 with P chosen to annihilate vacuum; exact zero gradient, exact Hessian rank. Nonrenormalizable effective deformation, not a native prediction or dynamical explanation of tuning."
+}

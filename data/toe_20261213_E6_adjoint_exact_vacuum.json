@@ -1,0 +1,35 @@
+{
+  "selected": {
+    "alpha": "1/4",
+    "beta": "-1/4",
+    "u2": "-1",
+    "u4": "-2",
+    "values": [
+      "2",
+      "6/5",
+      "2",
+      "2",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "exact_FD_flat": true,
+  "stabilizer_dimension": 12,
+  "matter_mass_rank": 12,
+  "number_rational_candidates": 39,
+  "F_equations": [
+    "a*m + 2*a*u2 + al*(2*a*(-2*l - t) - 2*b*j)/2 + 2*b*u3",
+    "2*a*u3 + al*(-2*a*j + 2*b*(-2*l + r + t))/2 + b*m + 2*b*u4",
+    "20*M*u0/3 + be*(-40*j*u1/3 + 16*l*u0/3 + 4*u0*(l - r) + 4*u0*(l - t) + 8*u0*(-r - t)/3 - 2*u0*(-2*l + r + t) - 4*u0*(-4*l/3 + 2*r/3 + 2*t/3) + 2*u0*(2*l - r - t))/2 + 20*u0*u4/3 - 20*u1*u3/3",
+    "20*M*u1/3 + be*(-40*j*u0/3 + 16*l*u1/3 + 8*t*u1/3 - 2*u1*(-2*l - t) + 4*u1*(l - r) + 4*u1*(4*l/3 + 2*t/3) + 2*u1*(2*l + t) + 4*u1*(l + r + t))/2 - 20*u0*u3/3 + 20*u1*u2/3",
+    "M*u2 + a**2 + be*(-4*j*u3 + u2*(-4*l - 2*t) + 2*u2*(-2*l - t))/2 + 10*u1**2/3",
+    "2*M*u3 + 2*a*b + be*(-4*j*u2 - 4*j*u4 + 2*u3*(-4*l + r) + 2*u3*(-2*l - t) + 2*u3*(-2*l + r + t))/2 - 20*u0*u1/3",
+    "M*u4 + b**2 + be*(-4*j*u3 + u4*(-4*l + 2*r + 2*t) + 2*u4*(-2*l + r + t))/2 + 10*u0**2/3",
+    "al*(-2*a**2 - 2*b**2)/2 + be*(40*u0**2/3 + 40*u1**2/3 - 4*u2**2 - 8*u3**2 - 4*u4**2)/2 + 18*l*mu",
+    "al*b**2/2 + be*(-20*u0**2/3 + 2*u3**2 + 2*u4**2)/2 + mu*(24*r + 12*t)/4",
+    "al*(-a**2 + b**2)/2 + be*(-20*u0**2/3 + 20*u1**2/3 - 2*u2**2 + 2*u4**2)/2 + mu*(12*r + 24*t)/4",
+    "-a*al*b + be*(-40*u0*u1/3 - 2*u2*u3 - 2*u3*u4 + 2*u3*(-u2 - u4))/2 + 6*j*mu"
+  ],
+  "scope": "Supplied renormalizable adjoint extension, exact SM-singlet F equations including symmetric offdiagonal adjoint, equal real dual symmetry ensures remaining antisymmetric singlet vanishes; all other F by SM invariance. D-flat by dual cancellation and Hermitian adjoint. Candidate couplings chosen algebraically, not native predictions."
+}

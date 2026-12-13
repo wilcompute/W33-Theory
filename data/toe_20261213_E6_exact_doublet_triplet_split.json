@@ -1,0 +1,42 @@
+{
+  "selected": {
+    "alpha": "-1",
+    "beta": "-1",
+    "u2": "-1",
+    "u4": "-1",
+    "values": [
+      "4/7",
+      "24/35",
+      "17/7",
+      "10/7",
+      "0",
+      "0",
+      "-3/7"
+    ]
+  },
+  "doublet_minor": "-(12525975*z**2 - 33223801)/33223801",
+  "triplet_minor": "-(382718925*z**2 - 3100446811)/3100446811",
+  "exact_lambda27": "sqrt(1849602225471)/835065",
+  "lambda27_numeric": 1.628616716288698,
+  "full_Hessian_rank": 753,
+  "physical_massless_dimension": 15,
+  "physical_weights": {
+    "(0, 0, 1, 3)": 1,
+    "(0, 0, 1, -3)": 1,
+    "(0, 0, -1, 3)": 1,
+    "(0, 0, -1, -3)": 1,
+    "(0, 0, 0, 0)": 3,
+    "(2, -1, 0, 0)": 1,
+    "(1, 1, 0, 0)": 1,
+    "(-2, 1, 0, 0)": 1,
+    "(-1, 2, 0, 0)": 1,
+    "(-1, -1, 0, 0)": 1,
+    "(1, -2, 0, 0)": 1,
+    "(0, 0, 2, 0)": 1,
+    "(0, 0, -2, 0)": 1
+  },
+  "exact_doublet_pair": true,
+  "all_color_triplet_Higgs_massive": true,
+  "remaining_color_octet_and_weak_triplet": true,
+  "scope": "Exact algebraic doublet-triplet split at nonzero adjoint VEV of supplied invariant W, all 834 Hessian directions. Physical tangent contains one doublet pair plus octet/triplet, not fully realistic; fine-tuning of lambda27, no mass scale or proton-decay amplitude."
+}

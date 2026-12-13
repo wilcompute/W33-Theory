@@ -1,0 +1,37 @@
+{
+  "spatial_Ward_exact": true,
+  "lapse_constraint": "q\u00b2 tr h-q^T h q=0",
+  "TT_rank": 2,
+  "shifted_associativity": true,
+  "shifted_Leibniz": true,
+  "exterior_nilpotency": true,
+  "nonlinear_Bianchi_residual": 4.163336342344337e-16,
+  "affine_gauge_covariance_residual": 5.273559366969494e-16,
+  "curvature_norm": 1.377941639824513,
+  "Wilson_components": 4,
+  "Wilson_unique_zero": true,
+  "Wilson_dispersion_matches_through_order4": true,
+  "Wilson_rows": [
+    {
+      "k": 0.2,
+      "max_squared_dispersion_error": 7.554743521112628e-06,
+      "error_over_k6": 0.11804286751738477
+    },
+    {
+      "k": 0.1,
+      "max_squared_dispersion_error": 1.1978508853566217e-07,
+      "error_over_k6": 0.11978508853566212
+    },
+    {
+      "k": 0.05,
+      "max_squared_dispersion_error": 1.878497446136662e-09,
+      "error_over_k6": 0.12022383655274634
+    },
+    {
+      "k": 0.025,
+      "max_squared_dispersion_error": 2.937835055522725e-11,
+      "error_over_k6": 0.12033372387421078
+    }
+  ],
+  "scope": "Supplied spatial FP+lapse constraint and exact shifted matrix differential algebra on BCC, affine Cartan connection with nonlinear Bianchi/gauge covariance, not Einstein-Hilbert action or diffeomorphism algebra. Four-component Wilson Hamiltonian sacrifices exact free dispersion and finite-spacing chirality, matches common scalar/spin2 dispersion through quartic momentum; no interacting speed proof."
+}

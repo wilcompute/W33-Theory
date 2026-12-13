@@ -1,0 +1,59 @@
+{
+  "split_prime": 10559,
+  "polynomial": "x*(x - 1)*(x - 24/35)*(x - 32/105)",
+  "doublet_minor": "-(12525975*z**2 - 33223801)/33223801",
+  "triplet_minor": "-(382718925*z**2 - 3100446811)/3100446811",
+  "selected": {
+    "alpha": "-1",
+    "beta": "-1",
+    "u2": "-1",
+    "u4": "-1",
+    "values": [
+      "4/7",
+      "24/35",
+      "17/7",
+      "10/7",
+      "0",
+      "0",
+      "-3/7"
+    ]
+  },
+  "rows": [
+    {
+      "model": "renormalizable",
+      "lambda27": "sqrt(1849602225471)/835065",
+      "full_Hessian_rank": 753,
+      "physical_massless_dimension": 15,
+      "physical_weights": {
+        "(0, 0, 1, 3)": 1,
+        "(0, 0, 1, -3)": 1,
+        "(0, 0, -1, 3)": 1,
+        "(0, 0, -1, -3)": 1,
+        "(0, 0, 0, 0)": 3,
+        "(2, -1, 0, 0)": 1,
+        "(1, 1, 0, 0)": 1,
+        "(-2, 1, 0, 0)": 1,
+        "(-1, 2, 0, 0)": 1,
+        "(-1, -1, 0, 0)": 1,
+        "(1, -2, 0, 0)": 1,
+        "(0, 0, 2, 0)": 1,
+        "(0, 0, -2, 0)": 1
+      },
+      "exact_doublet_block_rank": 15
+    },
+    {
+      "model": "spectral",
+      "lambda27": "sqrt(1849602225471)/835065",
+      "full_Hessian_rank": 764,
+      "physical_massless_dimension": 4,
+      "physical_weights": {
+        "(0, 0, 1, 3)": 1,
+        "(0, 0, 1, -3)": 1,
+        "(0, 0, -1, 3)": 1,
+        "(0, 0, -1, -3)": 1
+      },
+      "exact_doublet_block_rank": 15
+    }
+  ],
+  "scope": "Exact rank via splitting-prime lower bound plus gauge and explicit number-field nullity upper bound, SM representation symmetry. Spectral correction is supplied high-degree invariant preserving vacuum, no physical coupling derivation."
+}

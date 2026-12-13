@@ -1,0 +1,109 @@
+{
+  "path_order_rows": [
+    {
+      "order": 0,
+      "one_opposite_norm": 0.0,
+      "both_opposite_norm": 0.0
+    },
+    {
+      "order": 1,
+      "one_opposite_norm": 0.0,
+      "both_opposite_norm": 0.0
+    },
+    {
+      "order": 2,
+      "one_opposite_norm": 0.34003013837011564,
+      "both_opposite_norm": 0.0
+    },
+    {
+      "order": 3,
+      "one_opposite_norm": 0.8666223173292775,
+      "both_opposite_norm": 0.0
+    },
+    {
+      "order": 4,
+      "one_opposite_norm": 2.4161939590542336,
+      "both_opposite_norm": 0.7890601902318237
+    }
+  ],
+  "arrival_rows": [
+    {
+      "t": 0.025,
+      "one_opposite_probability": 1.1290163301460584e-08,
+      "both_opposite_probability": 1.6490957156793577e-16,
+      "one_over_t4": 0.02890281805173909,
+      "both_over_t8": 0.0010807513682276233,
+      "gauge_residual": 6.472422897205617e-16
+    },
+    {
+      "t": 0.05,
+      "one_opposite_probability": 1.8059938667636964e-07,
+      "both_opposite_probability": 4.2195861488979414e-14,
+      "one_over_t4": 0.028895901868219137,
+      "both_over_t8": 0.0010802140541178724,
+      "gauge_residual": 6.613896734278786e-16
+    },
+    {
+      "t": 0.1,
+      "one_opposite_probability": 2.88682508010683e-06,
+      "both_opposite_probability": 1.0780672491056031e-11,
+      "one_over_t4": 0.028868250801068293,
+      "both_over_t8": 0.0010780672491056025,
+      "gauge_residual": 6.465674549864231e-16
+    },
+    {
+      "t": 0.2,
+      "one_opposite_probability": 4.601258412127881e-05,
+      "both_opposite_probability": 2.7379690050574765e-09,
+      "one_over_t4": 0.028757865075799253,
+      "both_over_t8": 0.0010695191426005762,
+      "gauge_residual": 6.606883541049023e-16
+    }
+  ],
+  "numerical_memory_Krylov_dimension": 18,
+  "Arnoldi_residuals": [
+    0.8692562243348475,
+    0.9750853828423747,
+    0.6527038512920351,
+    0.9526291754393543,
+    1.2041752966337538,
+    0.9204946447583439,
+    0.4292306816731739,
+    0.4781687920402263,
+    0.7402210025181275,
+    0.9726494846013023,
+    0.749097238294469,
+    0.7788142617223194,
+    1.0579329671068478,
+    0.6948667487699852,
+    0.6943718170193943,
+    0.9609429070019068,
+    0.6527561047098837
+  ],
+  "memory_kernel_rows": [
+    {
+      "t": 0.1,
+      "absolute_error": 1.1107649934270853e-16,
+      "kernel_magnitude": 0.6505364630627994
+    },
+    {
+      "t": 0.5,
+      "absolute_error": 2.2887833992611187e-16,
+      "kernel_magnitude": 0.5934887824366343
+    },
+    {
+      "t": 1.0,
+      "absolute_error": 8.005932084973442e-16,
+      "kernel_magnitude": 0.439329627468416
+    },
+    {
+      "t": 2.0,
+      "absolute_error": 1.0208667107691106e-15,
+      "kernel_magnitude": 0.10785810107642059
+    }
+  ],
+  "all_single_loss_pairs": 16,
+  "max_logical_intertwiner_residual": 2.8973556100878636e-16,
+  "metric_ZZ_expectation_residual": 2.0816681711721685e-17,
+  "scope": "Actual prior H27 two-fermion two-metric Hamiltonian; graph-local Taylor path orders, numerical reduced scalar memory kernel via Krylov, actual evolved metric reference with ideal flagged loss-transparent X/Z and ZZ supports. Not full physical gate synthesis, autonomous error correction, exact finite memory rank or relativistic light cone."
+}
