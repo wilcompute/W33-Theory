@@ -1,0 +1,107 @@
+﻿{
+  "gravity": {
+    "scale_factor": "eta^2",
+    "curvature_scalar": "12/eta^6 (flat FLRW, conventional sign)",
+    "source": "(4 eta^3+k^2 eta^5)/10",
+    "k": 1.7,
+    "interval": [
+      1,
+      1.7
+    ],
+    "H": [
+      [
+        3.083443606171519,
+        -4.782396238350475
+      ],
+      [
+        -4.782396238350475,
+        -2.0545343636057836
+      ]
+    ],
+    "linear": [
+      0.40466299990242866,
+      1.6627204656480306
+    ],
+    "constant": -0.026128769220204174,
+    "split_tests": 13,
+    "max_gluing_residual": 1.0081607569278731e-13,
+    "TT_rank": 2,
+    "source_and_prefactor_gluing": true,
+    "scope": "linear tensor perturbation on prescribed dust FLRW, overall gravitational normalization absorbed; not nonlinear backreacting perfect Regge action"
+  },
+  "spin": {
+    "SU2_four_branching": [
+      {
+        "highest_weights": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "multiplicity": 2
+      },
+      {
+        "highest_weights": [
+          0,
+          0,
+          3,
+          3
+        ],
+        "multiplicity": 1
+      },
+      {
+        "highest_weights": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "multiplicity": 2
+      },
+      {
+        "highest_weights": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "multiplicity": 1
+      },
+      {
+        "highest_weights": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "multiplicity": 1
+      },
+      {
+        "highest_weights": [
+          3,
+          3,
+          0,
+          0
+        ],
+        "multiplicity": 1
+      }
+    ],
+    "spin_multiplicities": [
+      24,
+      22,
+      12,
+      4
+    ],
+    "bosonic_dimensions": 60,
+    "fermionic_dimensions": 60,
+    "abstract_massive_N1_multiplets": {
+      "superspin0": 10,
+      "superspin1/2": 4,
+      "superspin1": 4
+    },
+    "CAR_residual": 4.864753555590494e-15,
+    "full_internal_singlet_supercharges_possible": false,
+    "obstruction": "spin3/2 internal (4,1,1) lacks required spin1 partners",
+    "scope": "representation-level rest-frame construction, not physical spin-statistics, super-Poincare field theory, or dynamics"
+  }
+}

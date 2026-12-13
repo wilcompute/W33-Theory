@@ -1,0 +1,43 @@
+﻿{
+  "conversions": [
+    {
+      "direction": "to_RM",
+      "idle_fault_classes": 21600,
+      "idle_exact": 19312,
+      "idle_contained": 2288,
+      "correction_location_faults": 84,
+      "distinct_idle_syndrome_transcripts": 2504,
+      "minimum_logical_failures_by_weight": [
+        0,
+        0,
+        315
+      ],
+      "weight2_total": 945,
+      "decoder_syndromes": 676
+    },
+    {
+      "direction": "to_Steane",
+      "idle_fault_classes": 21600,
+      "idle_exact": 19672,
+      "idle_contained": 1928,
+      "correction_location_faults": 96,
+      "distinct_idle_syndrome_transcripts": 2440,
+      "minimum_logical_failures_by_weight": [
+        0,
+        0,
+        147
+      ],
+      "weight2_total": 945,
+      "decoder_syndromes": 781
+    }
+  ],
+  "verified_ancilla": {
+    "encoder_CNOT": 12,
+    "encoder_H": 4,
+    "prep_fault_cases": 216,
+    "max_raw_propagated_weight": 6,
+    "verification_fault_classes": 1024,
+    "all_single_faults_contained": true
+  },
+  "scope": "single independent fault in preparation or extraction or idle or correction; no simultaneous faults; no fully autonomous controller; weight2 decoder bound only for independent data errors"
+}

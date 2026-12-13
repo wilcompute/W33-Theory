@@ -1,0 +1,825 @@
+{
+  "prime": 101,
+  "MC": [
+    {
+      "order": 2,
+      "initial_terms": 0,
+      "cochain_terms": 826,
+      "verified": true
+    },
+    {
+      "order": 3,
+      "initial_terms": 0,
+      "cochain_terms": 6053,
+      "verified": true
+    },
+    {
+      "order": 4,
+      "initial_terms": 0,
+      "cochain_terms": 73153,
+      "verified": true
+    },
+    {
+      "order": 5,
+      "initial_terms": 14,
+      "cochain_terms": 200893,
+      "rank": 14,
+      "augmented": 14,
+      "variables": 23,
+      "correction": [
+        "39",
+        "33",
+        "0",
+        "0",
+        "0",
+        "0",
+        "50",
+        "0",
+        "0",
+        "0",
+        "0",
+        "45",
+        "78",
+        "87",
+        "62",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "verified": true
+    }
+  ],
+  "formal_order": 5,
+  "Higgs": [
+    {
+      "order": 1,
+      "cochain_terms": 8,
+      "projections": {}
+    },
+    {
+      "order": 2,
+      "cochain_terms": 48,
+      "projections": {}
+    },
+    {
+      "order": 3,
+      "cochain_terms": 3162,
+      "projections": {}
+    },
+    {
+      "order": 4,
+      "cochain_terms": 1687,
+      "projections": {}
+    },
+    {
+      "order": 5,
+      "cochain_terms": 14404,
+      "projections": {}
+    }
+  ],
+  "matter": [
+    [
+      {
+        "order": 1,
+        "cochain_terms": 194,
+        "projections": {}
+      },
+      {
+        "order": 2,
+        "cochain_terms": 940,
+        "projections": {}
+      },
+      {
+        "order": 3,
+        "cochain_terms": 1447,
+        "projections": {}
+      },
+      {
+        "order": 4,
+        "cochain_terms": 37250,
+        "projections": {}
+      },
+      {
+        "order": 5,
+        "cochain_terms": 122892,
+        "projections": {}
+      }
+    ],
+    [
+      {
+        "order": 1,
+        "cochain_terms": 194,
+        "projections": {}
+      },
+      {
+        "order": 2,
+        "cochain_terms": 1373,
+        "projections": {}
+      },
+      {
+        "order": 3,
+        "cochain_terms": 3508,
+        "projections": {}
+      },
+      {
+        "order": 4,
+        "cochain_terms": 66315,
+        "projections": {}
+      },
+      {
+        "order": 5,
+        "cochain_terms": 173681,
+        "projections": {}
+      }
+    ],
+    [
+      {
+        "order": 1,
+        "cochain_terms": 8,
+        "projections": {}
+      },
+      {
+        "order": 2,
+        "cochain_terms": 2010,
+        "projections": {}
+      },
+      {
+        "order": 3,
+        "cochain_terms": 5241,
+        "projections": {}
+      },
+      {
+        "order": 4,
+        "cochain_terms": 5958,
+        "projections": {}
+      },
+      {
+        "order": 5,
+        "cochain_terms": 60992,
+        "projections": {}
+      }
+    ]
+  ],
+  "Yukawa": [
+    {
+      "order": 0,
+      "entries": [
+        {
+          "entry": [
+            0,
+            0
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            2,
+            2
+          ],
+          "coefficient": []
+        }
+      ]
+    },
+    {
+      "order": 1,
+      "entries": [
+        {
+          "entry": [
+            0,
+            0
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            2,
+            2
+          ],
+          "coefficient": []
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "entries": [
+        {
+          "entry": [
+            0,
+            0
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            2,
+            2
+          ],
+          "coefficient": []
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "entries": [
+        {
+          "entry": [
+            0,
+            0
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            2,
+            2
+          ],
+          "coefficient": []
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "entries": [
+        {
+          "entry": [
+            0,
+            0
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            2,
+            2
+          ],
+          "coefficient": []
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "entries": [
+        {
+          "entry": [
+            0,
+            0
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            0,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            1
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            1,
+            2
+          ],
+          "coefficient": []
+        },
+        {
+          "entry": [
+            2,
+            2
+          ],
+          "coefficient": []
+        }
+      ]
+    }
+  ],
+  "extra_sign_symmetric": false,
+  "defining_polynomial": [
+    [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      7
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      7
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      9
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        0
+      ],
+      9
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      10
+    ],
+    [
+      [
+        2,
+        2,
+        0,
+        2
+      ],
+      10
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        2
+      ],
+      5
+    ],
+    [
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      5
+    ],
+    [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      5
+    ],
+    [
+      [
+        2,
+        0,
+        2,
+        2
+      ],
+      5
+    ],
+    [
+      [
+        0,
+        2,
+        0,
+        2
+      ],
+      18
+    ],
+    [
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      18
+    ],
+    [
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      4
+    ],
+    [
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      4
+    ],
+    [
+      [
+        0,
+        2,
+        2,
+        2
+      ],
+      13
+    ],
+    [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      13
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      -5
+    ],
+    [
+      [
+        2,
+        2,
+        1,
+        1
+      ],
+      -5
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      -2
+    ],
+    [
+      [
+        2,
+        1,
+        2,
+        1
+      ],
+      -2
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      -1
+    ],
+    [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        2
+      ],
+      4
+    ],
+    [
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      4
+    ],
+    [
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      2
+    ],
+    [
+      [
+        2,
+        1,
+        0,
+        1
+      ],
+      2
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      -2
+    ],
+    [
+      [
+        2,
+        0,
+        1,
+        1
+      ],
+      -2
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      -3
+    ],
+    [
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      -3
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      -3
+    ],
+    [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      -3
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      3
+    ],
+    [
+      [
+        1,
+        2,
+        1,
+        0
+      ],
+      3
+    ],
+    [
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      -4
+    ],
+    [
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      -4
+    ],
+    [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      4
+    ],
+    [
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      4
+    ],
+    [
+      [
+        1,
+        1,
+        0,
+        2
+      ],
+      2
+    ],
+    [
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      3
+    ]
+  ],
+  "scope": "finite equivariant formal jets in graded-commutative model, actual cohomology products along chosen primitive/correction branch; not stability or all-order convergence"
+}
