@@ -37,7 +37,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis: T_rh ~ 1e8 below thermal leptogenesis; non-thermal (inflaton -> N) leptogenesis, A's density x 1/3-1 | 0.360–1.080 | Pass 12926 |
 | inflation: polynomial alpha-attractors k = 1-2 fit n_s at N ~ 50 (2202.06492); mild model-choice cost | 0.800–1.000 | Pass 12928 (was 0.3-1, Pass 12926) |
 
-## A-U1' (built model, Passes 12932-12935): **0.000–0.072**
+## A-U1' (built model, Passes 12932-12936): **0.000–0.014**
 
 | factor | value | source |
 |---|---|---|
@@ -48,6 +48,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | overclosure risk (as A) | 0.530–0.770 | Pass 12744 |
 | neutrino ordering (as A) | 0.843–0.916 | Pass 12903 |
 | baryogenesis density (as A; T_rh ~ 1e9 from the bino bound) | 1.080 | Pass 12910 |
+| structural prior: SUSY tan beta = 1 among known lambda(M)=0 mechanisms x U(1)' among f_a routes | 0.067–0.200 | Pass 12936 |
 
 ## hybrid (closed): **0.002–0.004**
 

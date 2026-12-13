@@ -1,0 +1,131 @@
+{
+ "dfsz": {
+  "solution": "[{q_d: 0, q_u: 0}]",
+  "Hu_Hd_charge": "[0]",
+  "verdict": "q_u = q_d = 0: H_u H_d is U(1)'-neutral, so mu H_u H_d is allowed and no gauge-protected PQ charge can sit on the Higgs bilinear; colour anomaly must come from new heavy quarks (floor of Pass 12935 stands)"
+ },
+ "lvs": {
+  "0.01": {
+   "V_unseq": 731231.2312312312,
+   "Ms_unseq": 2847551579866464.5,
+   "V_seq": 8116.519219246109,
+   "Ms_seq": 2.702800900008956e+16,
+   "m32_seq": 3000054499009.948
+  },
+  "1.0": {
+   "V_unseq": 73123123.12312312,
+   "Ms_unseq": 284755157986646.5,
+   "V_seq": 174865.10568254313,
+   "Ms_seq": 5823008019228692.0,
+   "m32_seq": 13925019462834.357
+  },
+  "10.0": {
+   "V_unseq": 731231231.2312312,
+   "Ms_unseq": 90047487471888.97,
+   "V_seq": 811651.9219246106,
+   "Ms_seq": 2702800900008956.5,
+   "m32_seq": 30000544990099.492
+  }
+ },
+ "Ms_range": [
+  90047487471888.97,
+  2.702800900008956e+16
+ ],
+ "pole_range": [
+  9.28417918138346e+16,
+  8.361542037820556e+18
+ ],
+ "bino_lepto": {
+  "T_lepto_min": 2000000000.0,
+  "m_chi_min": 46000000000.0,
+  "M_SS_min": 46000000000.0,
+  "Mt_max": 172.61546432674098,
+  "pull_combined": 0.411024666343614
+ },
+ "structural_prior": {
+  "lambda_mechanisms": [
+   "SUSY tan beta = 1 (shift-symmetric Kahler)",
+   "SUSY tan beta = 1 (H_u <-> H_d^dag exchange)",
+   "supersoft Dirac gauginos",
+   "5D gauge-Higgs unification",
+   "Higgs parity / mirror Z2"
+  ],
+  "fa_mechanisms": [
+   "U(1)' broken by soft terms (f ~ M_SS/g')",
+   "anomalous U(1) D-term (f ~ sqrt(m M))",
+   "Kim-Nilles / flat direction (f ~ sqrt(M_SS M))"
+  ],
+  "factor": [
+   0.06666666666666667,
+   0.19999999999999998
+  ]
+ },
+ "A_quality": {
+  "n_needed": {
+   "1e+10": 11,
+   "2e+10": 12,
+   "6e+10": 12,
+   "1e+11": 12
+  },
+  "dim5_coefficient_max": 8.101897205984e-49,
+  "Z_N_floor": "Ibanez-Ross: Z_N x SU(3)^2 anomaly N_Q/2 = 0 mod N/2 -> N_Q = N_DW >= N >= n"
+ },
+ "ledger_factors": [
+  {
+   "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| (as A)",
+   "value": 5.229505158552772,
+   "source": "Pass 12909"
+  },
+  {
+   "name": "viable fraction of the scanned U(1)' configurations (Pass 12934)",
+   "value": 0.24444444444444444,
+   "source": "Pass 12934"
+  },
+  {
+   "name": "stop mixing |X_t| <~ 0.5 M_SS (uniform prior on [0, 2])",
+   "value": 0.25,
+   "source": "Pass 12934"
+  },
+  {
+   "name": "axion all of DM: uniform-angle probability over viable configs",
+   "value": [
+    0.0,
+    0.2972
+   ],
+   "source": "Pass 12935"
+  },
+  {
+   "name": "overclosure risk (as A)",
+   "value": [
+    0.53,
+    0.77
+   ],
+   "source": "Pass 12744"
+  },
+  {
+   "name": "neutrino ordering (as A)",
+   "value": [
+    0.843,
+    0.916
+   ],
+   "source": "Pass 12903"
+  },
+  {
+   "name": "baryogenesis density (as A; T_rh ~ 1e9 from the bino bound)",
+   "value": 1.0799999999999998,
+   "source": "Pass 12910"
+  },
+  {
+   "name": "structural prior: SUSY tan beta = 1 among known lambda(M)=0 mechanisms x U(1)' among f_a routes",
+   "value": [
+    0.06666666666666667,
+    0.19999999999999998
+   ],
+   "source": "Pass 12936"
+  }
+ ],
+ "ledger_evidence": [
+  0.0,
+  0.014470033310165758
+ ]
+}

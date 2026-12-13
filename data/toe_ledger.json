@@ -140,7 +140,7 @@
    0.052789746511750384
   ]
  },
- "A-U1' (built model, Passes 12932-12935)": {
+ "A-U1' (built model, Passes 12932-12936)": {
   "factors": [
    {
     "name": "m_t sensitivity: W x 0.25 x |dlog10 mu0/dM_t| (as A)",
@@ -185,11 +185,19 @@
     "name": "baryogenesis density (as A; T_rh ~ 1e9 from the bino bound)",
     "value": 1.0799999999999998,
     "source": "Pass 12910"
+   },
+   {
+    "name": "structural prior: SUSY tan beta = 1 among known lambda(M)=0 mechanisms x U(1)' among f_a routes",
+    "value": [
+     0.06666666666666667,
+     0.19999999999999998
+    ],
+    "source": "Pass 12936"
    }
   ],
   "evidence": [
    0.0,
-   0.07235016655082879
+   0.014470033310165758
   ]
  },
  "hybrid (closed)": {
