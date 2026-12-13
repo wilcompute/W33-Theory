@@ -33,3 +33,5 @@ Along p=e11, q=(cos theta,sin theta,0) real rank-one idempotent, write c=cos^2 t
 ## Evidence
 
 Replay python analysis/toe_20261213_albert_exchange.py data/toe_20261213_albert_exchange.json. Server independently ran equivalent matrix computations, normalizer and locality closure, rotor-independent ring and indices. Workstation replay asserts ranks, code checks, weight distribution, six-dimensional Lie closure. Full CI not run. Source anchors: Baez https://arxiv.org/abs/math/0105155 ; EIII https://doi.org/10.1016/j.geomphys.2024.105331 ; Pontryagin numbers https://www.mdpi.com/2075-1680/7/4/72 ; Bott index https://math.uchicago.edu/~amathew/dirac.pdf . No empirical masses, dynamical gauge/gravity, family selection, or complete TOE.
+
+Supplementary locality resolution: the six-dimensional compact closure has center dimension 3 and derived dimension 3, so is su(2) direct sum u(1)^3. Normalized quadratic Casimir gives 15 spin-zero states and 12 spin-half states (six doublets) on the 27. This is a numerical rank and representation certificate in the fixed embedding, not a global optimum. Server and workstation replay verify the same identities.

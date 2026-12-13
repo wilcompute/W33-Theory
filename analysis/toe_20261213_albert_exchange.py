@@ -118,6 +118,17 @@ for eps in [.1,.05,.025,.0125]:
  for i in range(4):w=w@polar(vs[i].conj().T@vs[(i+1)%4])
  plaquettes.append(dict(eps=eps,action=float((3-np.trace(w).real)/eps**4),det_phase=float(np.angle(np.linalg.det(w)))))
 output=dict(algebras=results,parent_kl_residual=er,EIII_curvature_rank=cr,charge_multiplicities={'4':1,'1':16,'-2':10},logical_Pauli_minimum_weights=dict(Counter(wt.values())),E6_k_local_intersection=dims,E6_3local_lie_closure=len(B),E6_3local_constraint_sv_tail=ss[-8:].tolist(),indices_T6=indices,OP2_tangent_twisted_index=str(twisted),OP2_ch4=str(ch4),OP2_ch8=str(ch8),OP2_Ahat4=str(ahat4),ring=ring,plaquettes=plaquettes)
+# Resolve the six-dimensional accessible control algebra.
+br=np.array([[np.vdot(b,comm(a,c)).real for b in B] for a,c in it.product(B,repeat=2)]).reshape(6,6,6)
+center=6-rank(br.transpose(1,2,0).reshape(36,6));derived=rank(br.reshape(36,6))
+assert (center,derived)==(3,3)
+_,_,vbr=np.linalg.svd(br.reshape(36,6),full_matrices=False)
+db=np.einsum('ij,jkl->ikl',vbr[:3],np.array(B))
+cas=-sum(a@a for a in db);scale=np.linalg.norm(comm(db[0],db[1]))**2
+spin_cas=np.linalg.eigvalsh(cas)/scale
+assert err(spin_cas-sorted([0.]*15+[.75]*12))<1e-10
+output.update(E6_3local_center=center,E6_3local_derived=derived,E6_3local_spin_multiplicity={'singlet':15,'doublet':6},E6_3local_normalized_casimir=spin_cas.tolist())
+
 if __name__=='__main__':
  print(json.dumps({k:v for k,v in output.items() if k!='algebras'},indent=2))
  if len(sys.argv)>1:Path(sys.argv[1]).write_text(json.dumps(output,indent=2)+'\n')
