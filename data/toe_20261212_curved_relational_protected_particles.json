@@ -1,0 +1,223 @@
+﻿{
+  "curved": {
+    "ambient_Yukawa_zero": true,
+    "matter_dual_H1": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "higgs_H1": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    "candidates": 36,
+    "bundle": [
+      [
+        -1,
+        -1,
+        0,
+        2
+      ],
+      [
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        -1,
+        -1
+      ],
+      [
+        2,
+        -1,
+        0,
+        -1
+      ]
+    ],
+    "index": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "c2": [
+      8,
+      8,
+      16,
+      8
+    ],
+    "residual": [
+      16,
+      16,
+      8,
+      16
+    ],
+    "cohomology": [
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ]
+    ],
+    "wedge2_cohomology": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "invariant_basepoint_patterns": 81,
+    "quotient_cohomology": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "fiber_common_zero_intersection": 48
+  },
+  "clocks": {
+    "flatness_residuals": [
+      2.7208326809773026e-10,
+      2.128651391189974e-10,
+      2.849100527008292e-10
+    ],
+    "max_path_residual": 1.1649904857163791e-15,
+    "bare_path_difference": 0.3663208790547805,
+    "paths": 6
+  },
+  "protection": {
+    "parameters": [
+      40,
+      16,
+      3,
+      7
+    ],
+    "check_ranks": [
+      12,
+      12
+    ],
+    "max_check_weight": 8,
+    "max_per_type_degree": 6,
+    "logical": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "particle": {
+    "momenta": 30,
+    "scalar_parent_dimension": 4,
+    "spin1_parent_dimension": 3,
+    "spin2_parent_dimension": 9,
+    "physical_dimensions": [
+      2,
+      2,
+      2
+    ],
+    "max_orthogonality_error": 3.141992280698067e-14
+  },
+  "rotor": {
+    "D8_variance": "1/176400",
+    "E8_variance": "1/7153090560000",
+    "D8_energy_shift_coefficient": "-1/7056000",
+    "E8_energy_shift_coefficient": "-1/801146142720000",
+    "D8_leakage_coefficient": "1/282240000",
+    "E8_leakage_coefficient": "1/89728367984640000",
+    "energy_prefers_anisotropy": true
+  }
+}
