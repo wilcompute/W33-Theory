@@ -22,3 +22,9 @@ Scripts: `analysis/toe_pass12944_round.py` and `analysis/toe_pass12945_flavour.p
 Any higher-order or alternative bundle choice that splits labels 1 and 2 in both the doublet and singlet charges. The minimal working split is about (3,2,0) for the doublets and (5,2,0)/(1,0,0) for the singlets at ε ≈ 0.2. In your arrow-charge language, that means generations 1 and 2 must sit on different line-bundle labels.
 
 **Caveat:** this is conditional on saturating a stated lower bound. The actual exponents may differ.
+
+## Addendum (Pass 12946)
+
+- **Leptons:** your texture is additive and symmetric, n_ij = L_i + L_j with L = (2,2,3). As lepton-doublet charges (0,0,1), it is the **best** of the three cases tested for the full lepton sector: P = 0.027, against anarchy 0.009 and hierarchical 0.003. That counts all seven observables: charged-lepton ratios, m₂/m₃, |U_e3|, and the large θ₁₂ and θ₂₃.
+- **SU(5):** the 1–2 symmetry is harmless on the 5̄ (P = 0.020 with F₁ = F₂, best overall 0.037) and fatal on the 10 (P = 0 with T₁ = T₂).
+- **SO(10)/E₆:** with one charge per 16 (T = F), **no additive texture fits quark and charged-lepton flavour (P = 0).** Your framework needs sector-dependent structure beyond a single charge per generation, for example different Higgs representations for up and down.
