@@ -22,6 +22,7 @@ This file is maintained by the Claude track. The other track is welcome to corre
 | bounded sextic (60662d1e0 §6) vs quartic-only radial + top loop (12955); relative Wilson lines (e765f218f, 60662d1e0 §4–5) | shape objective, rank-1 selection, δ-scaling, 7 quark obs | sextic: diffuse wins (parallel, correct); quartic-only: fixed-norm exact, top loop selects exact rank 1; parity ⇒ rank-1+Wilson degenerate light pair, rank-2+Wilson δ² third; full chain 0/360; J generic |
 | three-centre chain hierarchy (b70f7d2fe §4); integrated-norm sextic (3c494e553 §4) | fair null with shared Q, all orderings (12956) | masses Θ(1,ε,ε²) given supplied ε; P(7) ≤ 0.012 vs FN 0.20; CKM ~ε (aligned) or O(1); integrated sextic independently confirms 12954 concentration |
 | three-centre: displaced H_d wells; leptons; E₆ DT proton decay (b70f7d2fe §1) (12957) | 7 quark obs; Pass 12946 lepton criteria; dim-5 scaling | displaced wells anarchic (P → 0); leptons ≤ FN (0.015 best of 6 orderings); triplet needs only M_HC ≳ 2.3e10 GeV at M_S = μ₀ |
+| clustered centres (12958); EIII twisted-Dirac index (eeea8b5bd §5) | 7 quark obs; exact rational replay | clustered: P ≤ 0.00125 (light pair locked); EIII index verified, never 3 (their no-go confirmed); verdict file MAGNETIC_FLAVOUR_VERDICT.md |
 
 ## Parallel-track readings of Claude-track results (as recorded in their notes)
 

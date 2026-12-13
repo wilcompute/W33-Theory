@@ -1,0 +1,116 @@
+{
+ "O1_coefficients": {
+  "0.003-0.01": {
+   "P_all7": 0.0,
+   "medians": {
+    "mc/mt": 0.00014,
+    "mu/mc": 0.06661,
+    "ms/mb": 0.00014,
+    "md/ms": 0.06773,
+    "Vus": 0.48812,
+    "Vcb": 0.01666,
+    "Vub": 0.0073
+   }
+  },
+  "0.01-0.03": {
+   "P_all7": 0.0,
+   "medians": {
+    "mc/mt": 0.00134,
+    "mu/mc": 0.06392,
+    "ms/mb": 0.00147,
+    "md/ms": 0.06303,
+    "Vus": 0.48754,
+    "Vcb": 0.05032,
+    "Vub": 0.02292
+   }
+  },
+  "0.03-0.1": {
+   "P_all7": 0.0005,
+   "medians": {
+    "mc/mt": 0.01345,
+    "mu/mc": 0.07446,
+    "ms/mb": 0.01344,
+    "md/ms": 0.06789,
+    "Vus": 0.49822,
+    "Vcb": 0.15393,
+    "Vub": 0.07262
+   }
+  },
+  "0.1-0.3": {
+   "P_all7": 0.0,
+   "medians": {
+    "mc/mt": 0.11331,
+    "mu/mc": 0.09431,
+    "ms/mb": 0.11332,
+    "md/ms": 0.09309,
+    "Vus": 0.50339,
+    "Vcb": 0.38051,
+    "Vub": 0.23156
+   }
+  }
+ },
+ "chain_coefficients": {
+  "0.003-0.01": {
+   "P_all7": 0.0,
+   "medians": {
+    "mc/mt": 0.0,
+    "mu/mc": 0.00052,
+    "ms/mb": 1e-05,
+    "md/ms": 0.00918,
+    "Vus": 0.54179,
+    "Vcb": 0.01312,
+    "Vub": 0.00722
+   }
+  },
+  "0.01-0.03": {
+   "P_all7": 0.0,
+   "medians": {
+    "mc/mt": 1e-05,
+    "mu/mc": 0.00055,
+    "ms/mb": 0.00011,
+    "md/ms": 0.00825,
+    "Vus": 0.53942,
+    "Vcb": 0.04119,
+    "Vub": 0.02256
+   }
+  },
+  "0.03-0.1": {
+   "P_all7": 0.0,
+   "medians": {
+    "mc/mt": 6e-05,
+    "mu/mc": 0.00051,
+    "ms/mb": 0.00109,
+    "md/ms": 0.01013,
+    "Vus": 0.55272,
+    "Vcb": 0.13119,
+    "Vub": 0.07175
+   }
+  },
+  "0.1-0.3": {
+   "P_all7": 0.0,
+   "medians": {
+    "mc/mt": 0.00048,
+    "mu/mc": 0.00075,
+    "ms/mb": 0.00854,
+    "md/ms": 0.01177,
+    "Vus": 0.5505,
+    "Vcb": 0.36336,
+    "Vub": 0.23418
+   }
+  }
+ },
+ "best_independent_radius_bands_O1": {
+  "P_all7": 0.00125,
+  "r_u_band": [
+   0.01,
+   0.03
+  ],
+  "r_d_band": [
+   0.03,
+   0.1
+  ],
+  "n_band_pairs": 16
+ },
+ "FN_textbook_P": 0.2,
+ "scope": "Evaluation-formula texture with clustered supplied centres, random O(1) or chain coefficients, Q-shared shifts; fair-null priors; the cluster radius is a supplied (not derived) parameter."
+}
