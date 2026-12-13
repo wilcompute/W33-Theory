@@ -1,0 +1,53 @@
+{
+ "uv_principles": {
+  "finite SU(5) 8/5": {
+   "c": 1.2649110640673518,
+   "Mt_pred": 172.68408025156265
+  },
+  "N = 2 hypermultiplet sqrt2": {
+   "c": 1.4142135623730951,
+   "Mt_pred": 174.12255037709912
+  },
+  "gauge-Higgs unification 1": {
+   "c": 1.0,
+   "Mt_pred": null
+  }
+ },
+ "kinetic_with_down": {
+  "samples": 200000,
+  "P_up_only": 0.06827,
+  "P_all7": 0.00026,
+  "example": {
+   "Q": [
+    1,
+    5,
+    3
+   ],
+   "u": [
+    5,
+    3,
+    1
+   ],
+   "d": [
+    4,
+    3,
+    3
+   ]
+  }
+ },
+ "h45": {
+  "y_over_x": 0.09265175718849841,
+  "note": "y_b/y_tau = (x + y)/(x - 3y) = 0.71 for a 45_H admixture y/x = 0.093"
+ },
+ "H27": {
+  "P_general": 0.0,
+  "P_shear_diagonal": 0.0,
+  "P_anarchic_same_vevs": 0.0,
+  "median_Vus_diagonal": 0.0
+ },
+ "H27_fit": {
+  "max_abs_log10_residual": 0.9626937766540122,
+  "b_over_a_up": 0.00040027388661497207,
+  "b_over_a_down": 0.09300486959714983
+ }
+}

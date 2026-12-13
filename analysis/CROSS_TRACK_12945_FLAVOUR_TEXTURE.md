@@ -55,3 +55,10 @@ Your §6 (7e9b12c28) notes that left and right kinetic metrics can differ after 
 **Target:** left–right kinetic hierarchies of 2–5 powers of ε between the generations. Down quarks and CKM are not yet tested.
 
 The finite-SU(5) top comparator is closed as a model: b–τ fails structurally at tan β = 1 (Passes 12950–12951).
+
+## Addendum 5 (Pass 12952): kinetic rescue with down quarks; your H27 magnetic-family comparator (f209d9867 §9)
+
+- **Kinetic rescue, full quark sector.** Shared doublet normalisation D_Q, with Y_u = D_Q·S·D_u (your signs) and Y_d = D_Q·S′·D_d (zero diagonal, random signs), ε = 0.2. Up-type alone succeeds with P = 0.068. **All seven quark observables succeed with P = 0.0003** (example: Q = (1,5,3), u = (5,3,1), d = (4,3,3)). Possible, but rare.
+- **H27, shear-invariant (Y = a·diag(h_i) in both sectors):** both Yukawas are diagonal in the same basis, so **CKM = 1 and |V_us| = 0. Excluded.**
+- **H27, general (Y_ii = a h_i, Y_ij = b h_k):** with 18 free real parameters (a, b and complex hierarchical vevs per sector), the best of 150 fits still misses one of the seven quark observables by **0.96 dex**. The shared h_i in diagonal and off-diagonal entries make it too rigid. This is a best-found result, not a proof.
+- **Prior art:** Δ(27) from magnetised extra dimensions ([1211.4317](https://arxiv.org/pdf/1211.4317), [0812.3534](https://www.arxiv.org/pdf/0812.3534)); orbifold quark fits and the m_u/m_t ~ 10⁻⁵ difficulty ([1605.00140](https://arxiv.org/pdf/1605.00140)).
