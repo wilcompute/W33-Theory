@@ -1,0 +1,47 @@
+{
+ "higgs_dilaton_inflaton": {
+  "xi_h=1e+03, mu=7.7e+16": {
+   "172.56": -0.010145666901813889,
+   "172.8": -0.011721300109972785,
+   "Mt_max_for_lambda_positive": 170.9949840605846,
+   "pull_toponium": 6.94236899775153,
+   "pull_direct": 5.04843851424319
+  },
+  "xi_h=5e+03, mu=3.4e+16": {
+   "172.56": -0.010054921661998024,
+   "172.8": -0.011631532332162603,
+   "Mt_max_for_lambda_positive": 171.0089796332469,
+   "pull_toponium": 6.88853987212737,
+   "pull_direct": 5.003291505655185
+  }
+ },
+ "prescription_II_EW_corrections": {
+  "v_over_MP_sq": 1.0206392909697304e-32,
+  "note": "all non-renormalisable terms of the scale-invariant SM are suppressed by v^2/chi0^2 ~ 1e-32: no collider test"
+ },
+ "A_grav_shift_y0.3": {
+  "delta_m2_over_mh2": 1.7965424795354805e-05,
+  "gauge_two_loop_over_mh2_order": 10000000000.0
+ },
+ "A_grav_shift_y1.0": {
+  "delta_m2_over_mh2": 0.0022179536784388654,
+  "gauge_two_loop_over_mh2_order": 10000000000.0
+ },
+ "asimov_forecast": {
+  "today's errors (Asimov check)": {
+   "dchi2_lcdm": 7.64096687069638,
+   "dchi2_hd_bound": 7.098835235561626,
+   "lnB_cpl_vs_hd": -2.0905823822191865
+  },
+  "DESI DR3-like BAO (cov x0.6)": {
+   "dchi2_lcdm": 8.558781633114066,
+   "dchi2_hd_bound": 8.021470662756363,
+   "lnB_cpl_vs_hd": -1.8846774805048137
+  },
+  "final DESI + next-gen SN (BAO x0.4, SN x0.5)": {
+   "dchi2_lcdm": 14.497324417306132,
+   "dchi2_hd_bound": 13.26884155266066,
+   "lnB_cpl_vs_hd": 0.18970182011328074
+  }
+ }
+}
