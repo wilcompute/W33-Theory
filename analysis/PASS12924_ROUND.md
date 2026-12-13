@@ -54,6 +54,7 @@ A fermion-heavy dark sector with no SM charges, coupled only through gravity, is
 
 - **Scale:** C fixes M = 4.8–6.9e10 GeV for 4–16 fermion dof, giving M_t = 172.51–172.71.
 - **Relic abundance:** in the heavy limit, gravitational freeze-in gives the measured abundance for T_rh ≈ √γ·m_X up to logs. So **T_rh ≈ M ≈ μ₀**.
+- **CORRECTED in Pass 12925:** the T_rh ≈ m_X relation is Garny et al.'s heavy-mass limit and was misapplied here. With the Clery–Mambrini–Olive–Verner rate, the relic needs **T_rh ≈ 1.1–1.7×10¹³ GeV**, not μ₀. The "reheating at the same scale" sentence below is withdrawn.
 - **The resulting picture:** one gravity-only sector sets the dark-matter abundance, sources the weak scale through ξ = −1/6, and sits at the quartic zero, with reheating at the same scale.
 - **Costs:**
   - The sector must be stable, for example through a Z₂.

@@ -1,0 +1,96 @@
+{
+ "beta_half": 0.01697300571942917,
+ "relic": [
+  {
+   "fermion_dof": 4,
+   "M_GeV": 68498237027.486145,
+   "T_rh_thermal_only": 13769409377292.072,
+   "T_rh_with_condensate_range": [
+    10928787465247.113,
+    13769409377292.072
+   ]
+  },
+  {
+   "fermion_dof": 8,
+   "M_GeV": 57599921967.61236,
+   "T_rh_thermal_only": 14588181066365.756,
+   "T_rh_with_condensate_range": [
+    11578646985525.785,
+    14588181066365.756
+   ]
+  },
+  {
+   "fermion_dof": 16,
+   "M_GeV": 48435567901.458916,
+   "T_rh_thermal_only": 15455639453645.549,
+   "T_rh_with_condensate_range": [
+    12267149163779.076,
+    15455639453645.549
+   ]
+  },
+  {
+   "fermion_dof": 64,
+   "M_GeV": 34249118513.743073,
+   "T_rh_thermal_only": 17348368719070.14,
+   "T_rh_with_condensate_range": [
+    13769409377292.072,
+    17348368719070.14
+   ]
+  }
+ ],
+ "correction_12924": "T_rh ~ 1e13 GeV (not ~ mu0): 12924 sec. 4 applied Garny et al.'s heavy-limit T_rh ~ m_X outside its range",
+ "ledger_factors": [
+  {
+   "name": "m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof",
+   "value": [
+    14.655127494378053,
+    21.609401489936154
+   ],
+   "source": "Pass 12925"
+  },
+  {
+   "name": "trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1))",
+   "value": [
+    0.2,
+    0.3333333333333333
+   ],
+   "source": "Pass 12925"
+  },
+  {
+   "name": "prescription I (vs scale-invariant II, where C vanishes)",
+   "value": 0.5,
+   "source": "Pass 12924"
+  },
+  {
+   "name": "trials: coincidence M ~ mu0 (same as A's f_a ~ mu0)",
+   "value": 0.125,
+   "source": "Pass 12733 convention"
+  },
+  {
+   "name": "dark matter: PIDM relic, T_rh log-uniform 1e9-1e16",
+   "value": 0.0517017240361014,
+   "source": "Pass 12925"
+  },
+  {
+   "name": "baryogenesis density (thermal leptogenesis at T_rh ~ 1e13; A's factor)",
+   "value": 1.08,
+   "source": "Pass 12910 (A's value)"
+  }
+ ],
+ "ledger_evidence": [
+  0.010228887325280921,
+  0.02513797452940494
+ ],
+ "susy_grav_shift_mS_1e+13": {
+  "delta_m2": 89002272326851.45,
+  "ratio_to_mh2": 5677961416.803494,
+  "ratio_to_direct_threshold": 1.4054675498624744e-10
+ },
+ "susy_grav_shift_mS_1e+14": {
+  "delta_m2": 8.900227232685147e+17,
+  "ratio_to_mh2": 56779614168034.95,
+  "ratio_to_direct_threshold": 1.405467549862475e-08
+ },
+ "inflation_stability": "conformal coupling is xi = +1/6 in the Herranen-Markkanen-Nurmi-Rajantie convention (V contains xi R h^2/2): above their inflation bound xi >~ 0.1 (1407.3141) and below the xi >~ 1 post-inflation destabilisation (1506.04065); the 2015 paper states that for xi > 1/6 the Higgs is effectively massive during inflation and is not displaced. C's xi lies in the window that keeps the metastable vacuum safe through the high-scale inflation C-DM needs.",
+ "verdict": "C-DM: gravity-only fermion dark sector at 5-7e10 GeV, relic for T_rh ~ 1e13 GeV (corrects 12924), conformal xi inside the inflation-stability window. Ledger evidence 0.010-0.025, the same order as A and B'. Its strength is M_t sharpness and it has no other near-term handle."
+}

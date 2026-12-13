@@ -85,6 +85,50 @@
    0.04791183136985478
   ]
  },
+ "C-DM (conjecture, Passes 12922-12925)": {
+  "factors": [
+   {
+    "name": "m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof",
+    "value": [
+     14.655127494378053,
+     21.609401489936154
+    ],
+    "source": "Pass 12925"
+   },
+   {
+    "name": "trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1))",
+    "value": [
+     0.2,
+     0.3333333333333333
+    ],
+    "source": "Pass 12925"
+   },
+   {
+    "name": "prescription I (vs scale-invariant II, where C vanishes)",
+    "value": 0.5,
+    "source": "Pass 12924"
+   },
+   {
+    "name": "trials: coincidence M ~ mu0 (same as A's f_a ~ mu0)",
+    "value": 0.125,
+    "source": "Pass 12733 convention"
+   },
+   {
+    "name": "dark matter: PIDM relic, T_rh log-uniform 1e9-1e16",
+    "value": 0.0517017240361014,
+    "source": "Pass 12925"
+   },
+   {
+    "name": "baryogenesis density (thermal leptogenesis at T_rh ~ 1e13; A's factor)",
+    "value": 1.08,
+    "source": "Pass 12910 (A's value)"
+   }
+  ],
+  "evidence": [
+   0.010228887325280921,
+   0.02513797452940494
+  ]
+ },
  "hybrid (closed)": {
   "factors": [
    {

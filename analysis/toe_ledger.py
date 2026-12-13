@@ -14,6 +14,7 @@ r13 = J("toe_pass12913_round.json"); r14 = J("toe_pass12914_round.json")
 r09, r10, r12, l08, d07, k07 = (J(f) for f in ("toe_pass12909_round.json", "toe_pass12910_round.json", "toe_pass12912_round.json",
                                               "toe_pass12908_ledger.json", "toe_pass12907_dm.json", "toe_pass12907_kappa.json"))
 lp = J("toe_pass12902_lepto.json")
+cdm = J("toe_pass12925_cdm.json")
 
 
 def span(*factors):
@@ -42,6 +43,8 @@ models = {
         ("baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4)", (r10["baryogenesis"]["factors"]["Bprime"]["1e-05"], r10["baryogenesis"]["factors"]["Bprime"]["0.0001"]), "Pass 12910"),
         ("second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion)", (r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_generic_axion"]), "Passes 12912-12913"),
     ],
+    "C-DM (conjecture, Passes 12922-12925)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
+                                              for f in cdm["ledger_factors"]],
     "hybrid (closed)": [
         ("m_t sensitivity: W x |dy'/dM_t|", W * abs(l08["Bprime_audit"]["dy_dMt_hybrid"]), "Pass 12908"),
         ("axion DM incl. PQ sector and T_RH bound", d07["axion"]["evidence"]["axion, post-inflation"][0] / (15 * 0.05 * 0.67), "Pass 12907"),

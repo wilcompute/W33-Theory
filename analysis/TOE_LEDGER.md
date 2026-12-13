@@ -25,6 +25,17 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4) | 1.337–1.725 | Pass 12910 |
 | second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion) | 0.077–0.155 | Passes 12912-12913 |
 
+## C-DM (conjecture, Passes 12922-12925): **0.010–0.025**
+
+| factor | value | source |
+|---|---|---|
+| m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof | 14.655–21.609 | Pass 12925 |
+| trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1)) | 0.200–0.333 | Pass 12925 |
+| prescription I (vs scale-invariant II, where C vanishes) | 0.500 | Pass 12924 |
+| trials: coincidence M ~ mu0 (same as A's f_a ~ mu0) | 0.125 | Pass 12733 convention |
+| dark matter: PIDM relic, T_rh log-uniform 1e9-1e16 | 0.052 | Pass 12925 |
+| baryogenesis density (thermal leptogenesis at T_rh ~ 1e13; A's factor) | 1.080 | Pass 12910 (A's value) |
+
 ## hybrid (closed): **0.002–0.004**
 
 | factor | value | source |
