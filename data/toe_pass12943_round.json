@@ -1,0 +1,27 @@
+{
+ "nu_likelihood": {
+  "mean": -0.01999999999999999,
+  "sigma": 0.03888253625863624,
+  "bayes_up": 0.0641999999999999,
+  "fc_up": 0.058000000000000045
+ },
+ "nu_BF_m1zero_vs_free": 1.6404178404986511,
+ "nu_forecast": {
+  "sigma": 0.015,
+  "sep_m1_0p03": 4.060130192315746,
+  "sep_m1_0p01": 1.0384559726338727
+ },
+ "look_elsewhere": {
+  "n_scales": 12,
+  "window_dex": 0.3,
+  "P_coincidence": 0.5153080781986967,
+  "mu0_log10": 10.52244423350632
+ },
+ "heavy_quarks": {
+  "m_Q": 13500000000.0,
+  "mixing": 1.2320328542094456e-08,
+  "lifetime_s": 3.229084293139688e-17,
+  "produced_at_Trh": false,
+  "note": "T_rh <= 3e3 GeV << m_Q: never produced; even if stable no relic. In field-theory A with high T_rh they decay via dim-5 mixing"
+ }
+}

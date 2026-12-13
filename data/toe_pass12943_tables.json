@@ -1,0 +1,107 @@
+{
+ "structural": {
+  "A (field theory)": [
+   "QCD axion at f_a ~ mu0 (coincidence, trials 1/8)",
+   "KSVZ quarks for PQ-assisted unification",
+   "MFV leptogenesis",
+   "pre-inflation PQ + low-scale inflation (isocurvature)"
+  ],
+  "A-LVS (string corner)": [
+   "SUSY at mu0, tan beta = 1 symmetry",
+   "sequestered LVS at a D-brane singularity (FI = 0)",
+   "GS anomalous U(1) axion",
+   "pNGB inflaton tuned 0.015 (f/M_P)^2",
+   "Affleck-Dine baryogenesis (m_nu1 ~ 0)",
+   "radiative PQ breaking y_Q >= 0.38"
+  ],
+  "B' (dark dimension)": [
+   "one micron-size extra dimension, species scale ~ mu0",
+   "TeV vectorlike top partner y' ~ 0.5",
+   "meV radion with displacement <= 5e-7 M_P",
+   "B-mesogenesis",
+   "second DM component (ULA)"
+  ],
+  "C-DM": [
+   "gravity-only fermion sector at 5-7e10",
+   "conformal Higgs coupling xi = -1/6",
+   "prescription I (data-favoured 0.25-0.998)",
+   "polynomial-attractor high-scale inflation",
+   "ARS leptogenesis with GeV HNLs",
+   "lambda(M) = 0 coincidence"
+  ]
+ },
+ "predictions": [
+  {
+   "observable": "top-quark mass M_t",
+   "prediction": "A: correlates with m_a; corner: (M_t, m_a) with y_Q 0.38-0.7; C-DM 172.5-172.8; Unwin Higgsino <= 172.47",
+   "today": "172.71 +- 0.23 (combined)",
+   "decisive": "FCC-ee ~2060 (40 MeV)"
+  },
+  {
+   "observable": "QCD axion mass m_a",
+   "prediction": "A 64-658 ueV; corner 204-825 ueV at 172.71 (+1.46 dex/GeV); B', C-DM: none",
+   "today": "no signal above 60 ueV",
+   "decisive": "MADMAX (2030s, 40-400 ueV), BREAD-class above"
+  },
+  {
+   "observable": "axion-photon E/N",
+   "prediction": "A content (PQ-assisted unification quarks) / A-U1' 8/3",
+   "today": "-",
+   "decisive": "with a haloscope signal"
+  },
+  {
+   "observable": "Sum m_nu",
+   "prediction": "corner 0.0588 eV exactly (m_nu1 ~ 0); others NO >= 0.0588",
+   "today": "< 0.064 (LCDM 95%), BF(m1=0:free) 1.6",
+   "decisive": "DESI-final/Euclid sigma ~0.015 (~2030)"
+  },
+  {
+   "observable": "Delta N_eff",
+   "prediction": "corner ~0 (1e-7); minimal unsequestered LVS ~1.8 (excluded)",
+   "today": "2.99 +- 0.17",
+   "decisive": "CMB-S4 sigma 0.03"
+  },
+  {
+   "observable": "tensor-to-scalar r",
+   "prediction": "corner ~1e-18; C-DM polynomial attractor small; scale-invariant plateau 0.004",
+   "today": "< 0.036",
+   "decisive": "LiteBIRD/CMB-S4 1e-3"
+  },
+  {
+   "observable": "n_s / prescription",
+   "prediction": "exact scale invariance n_s <= 1-2/N (0.964-0.965); prescription I any",
+   "today": "0.9693-0.9737 (data-set dependent)",
+   "decisive": "SO/CMB-S4; P(decisive) <= 0.03-0.21"
+  },
+  {
+   "observable": "dark energy w(z)",
+   "prediction": "scale invariance: thawing, never phantom; A, C-DM: LCDM-like; I allows CPL",
+   "today": "DESI CPL 2.2 sigma (our fit)",
+   "decisive": "DESI DR3 / Euclid"
+  },
+  {
+   "observable": "vectorlike top partner",
+   "prediction": "B': TeV, y' ~ 0.5",
+   "today": "none",
+   "decisive": "HL-LHC partial, FCC-hh"
+  },
+  {
+   "observable": "Belle II inclusive B -> psi + baryon",
+   "prediction": "B' (mesogenesis)",
+   "today": "none",
+   "decisive": "Belle II 50 ab-1 (~2042)"
+  },
+  {
+   "observable": "proton decay",
+   "prediction": "none of the rows predicts it within Hyper-K (unsequestered string scale would, and is excluded)",
+   "today": "> 2.4e34 yr",
+   "decisive": "Hyper-K"
+  },
+  {
+   "observable": "heavy neutral leptons",
+   "prediction": "C-DM with ARS: degenerate GeV HNLs",
+   "today": "-",
+   "decisive": "SHiP (~2030s)"
+  }
+ ]
+}
