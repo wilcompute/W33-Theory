@@ -1,0 +1,113 @@
+{
+ "inflation": {
+  "H_max_from_modulus": 125292485.56500359,
+  "H_max_from_axion_isocurvature": [
+   3500000.0,
+   7800000.0
+  ],
+  "H_KMI_seq_estimate": 19225763964.014538
+ },
+ "instanton": {
+  "S": {
+   "t": 0.6539264674066639,
+   "b": 4.656463480375642,
+   "tau": 4.605170185988091,
+   "c": 5.952243833954701,
+   "s": 8.622553707074063,
+   "mu": 7.418580902748128,
+   "u": 12.110762465725848,
+   "d": 11.330603908176274,
+   "e": 12.750799820971846
+  },
+  "best_S0": 0.67,
+  "residual": 0.030911131313147537,
+  "random_control_p": 0.01,
+  "eps": 0.5117085777865424,
+  "robustness": {
+   "median_p": 0.52,
+   "p10": 0.09,
+   "p90": 0.855,
+   "frac_p_below_0p05": 0.05
+  },
+  "verdict": "artefact: p = 0.01 on the nominal inputs, median 0.52 under +-20% input perturbations; no instanton/FN regularity beyond chance"
+ },
+ "calibration": {
+  "our_mu0_over_LambdaV_ref": 2.4287643095054268,
+  "buttazzo_Lambda_lambda_over_LambdaV": 2.0,
+  "Mt_crit_buttazzo_at_our_inputs": 170.99714285714285,
+  "Mt_crit_ours": 170.98
+ },
+ "neutrino": {
+  "sum_NO_min": 0.0588,
+  "DESI_LCDM_95": 0.0642,
+  "DESI_FC": 0.053,
+  "DESI_w0wa_95": 0.163,
+  "verdict": "the package predicts the NO minimum - the least-tension NO point; in LCDM it sits inside the Bayesian 95% bound but above the FC bound; with w0wa (evolving DE) no tension"
+ },
+ "ledger_factors": [
+  {
+   "name": "m_t sensitivity (as A)",
+   "value": 5.229505158552772,
+   "source": "Pass 12909"
+  },
+  {
+   "name": "axion DM, pre-inflation misalignment (as A)",
+   "value": 0.082,
+   "source": "Pass 12733"
+  },
+  {
+   "name": "overclosure risk (as A)",
+   "value": [
+    0.53,
+    0.77
+   ],
+   "source": "Pass 12744"
+  },
+  {
+   "name": "neutrino ordering (as A)",
+   "value": [
+    0.843,
+    0.916
+   ],
+   "source": "Pass 12903"
+  },
+  {
+   "name": "baryogenesis (as A; thermal leptogenesis window restored, Pass 12939)",
+   "value": 1.0799999999999998,
+   "source": "Pass 12910"
+  },
+  {
+   "name": "structural prior: tan beta = 1 SUSY among lambda=0 mechanisms x GS route among f_a ties",
+   "value": [
+    0.06666666666666667,
+    0.19999999999999998
+   ],
+   "source": "Pass 12936"
+  },
+  {
+   "name": "sequestering (vs unsequestered LVS)",
+   "value": 0.5,
+   "source": "Pass 12940"
+  },
+  {
+   "name": "stop mixing |X_t| <~ 0.5 M_SS keeps f_a ~ mu0",
+   "value": [
+    0.25,
+    1.0
+   ],
+   "source": "Pass 12934"
+  },
+  {
+   "name": "a separate low-scale inflaton H <~ 1e7 with n_s ~ 0.97 (tuned inflection, 0912.2324)",
+   "value": [
+    0.1,
+    0.5
+   ],
+   "source": "Pass 12940"
+  }
+ ],
+ "ledger_evidence": [
+  0.00017243300700248675,
+  0.016332565433289994
+ ]
+}

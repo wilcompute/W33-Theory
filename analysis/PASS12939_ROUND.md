@@ -47,7 +47,9 @@ B′'s radion (m ≥ 5 meV, Pass 12915) is far lighter than any inflationary H. 
 - **This is B′'s counterpart of A's moduli question, and it is harsher:** B′'s modulus is light, while A's is heavy.
 - It is not charged in the ledger, because it is prior-dependent and B′'s dark-dimension cosmology literature may address it. Flagged for a fair comparison.
 
-## 5. μ₀ calibration against the NNLO literature fit, and a correction to 2609.28740
+## 5. μ₀ calibration against the NNLO literature fit
+
+> **Label corrected in Pass 12940.** Buttazzo et al. Eq. (67) fits **Λ_V**, the barrier height, not Λ_I. The paper states Λ_λ ≈ 2Λ_V for the MS-bar zero. Our μ₀ = 2.2–2.4 Λ_V at the reference point therefore agrees with their NNLO running. Their stability condition also reproduces our M_t,crit = 171.0. The linearisation finding below is unchanged., and a correction to 2609.28740
 
 We compare with the fit log₁₀Λ_I = 9.5 + 0.7(M_h − 125.15) − 1.0(M_t − 173.34) + 0.3(α_s − 0.1184)/0.0007 ([Buttazzo et al. 1307.3536](https://arxiv.org/abs/1307.3536)).
 

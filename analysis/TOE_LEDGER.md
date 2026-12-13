@@ -51,6 +51,20 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis density (as A; T_rh ~ 1e9 from the bino bound) | 1.080 | Pass 12910 |
 | structural prior: SUSY tan beta = 1 among known lambda(M)=0 mechanisms x U(1)' among f_a routes | 0.067–0.200 | Pass 12936 |
 
+## A-LVS (string corner, Passes 12932-12940): **0.000–0.016**
+
+| factor | value | source |
+|---|---|---|
+| m_t sensitivity (as A) | 5.230 | Pass 12909 |
+| axion DM, pre-inflation misalignment (as A) | 0.082 | Pass 12733 |
+| overclosure risk (as A) | 0.530–0.770 | Pass 12744 |
+| neutrino ordering (as A) | 0.843–0.916 | Pass 12903 |
+| baryogenesis (as A; thermal leptogenesis window restored, Pass 12939) | 1.080 | Pass 12910 |
+| structural prior: tan beta = 1 SUSY among lambda=0 mechanisms x GS route among f_a ties | 0.067–0.200 | Pass 12936 |
+| sequestering (vs unsequestered LVS) | 0.500 | Pass 12940 |
+| stop mixing |X_t| <~ 0.5 M_SS keeps f_a ~ mu0 | 0.250–1.000 | Pass 12934 |
+| a separate low-scale inflaton H <~ 1e7 with n_s ~ 0.97 (tuned inflection, 0912.2324) | 0.100–0.500 | Pass 12940 |
+
 ## hybrid (closed): **0.002–0.004**
 
 | factor | value | source |

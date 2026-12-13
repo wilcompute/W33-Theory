@@ -208,6 +208,74 @@
    0.014470033310165758
   ]
  },
+ "A-LVS (string corner, Passes 12932-12940)": {
+  "factors": [
+   {
+    "name": "m_t sensitivity (as A)",
+    "value": 5.229505158552772,
+    "source": "Pass 12909"
+   },
+   {
+    "name": "axion DM, pre-inflation misalignment (as A)",
+    "value": 0.082,
+    "source": "Pass 12733"
+   },
+   {
+    "name": "overclosure risk (as A)",
+    "value": [
+     0.53,
+     0.77
+    ],
+    "source": "Pass 12744"
+   },
+   {
+    "name": "neutrino ordering (as A)",
+    "value": [
+     0.843,
+     0.916
+    ],
+    "source": "Pass 12903"
+   },
+   {
+    "name": "baryogenesis (as A; thermal leptogenesis window restored, Pass 12939)",
+    "value": 1.0799999999999998,
+    "source": "Pass 12910"
+   },
+   {
+    "name": "structural prior: tan beta = 1 SUSY among lambda=0 mechanisms x GS route among f_a ties",
+    "value": [
+     0.06666666666666667,
+     0.19999999999999998
+    ],
+    "source": "Pass 12936"
+   },
+   {
+    "name": "sequestering (vs unsequestered LVS)",
+    "value": 0.5,
+    "source": "Pass 12940"
+   },
+   {
+    "name": "stop mixing |X_t| <~ 0.5 M_SS keeps f_a ~ mu0",
+    "value": [
+     0.25,
+     1.0
+    ],
+    "source": "Pass 12934"
+   },
+   {
+    "name": "a separate low-scale inflaton H <~ 1e7 with n_s ~ 0.97 (tuned inflection, 0912.2324)",
+    "value": [
+     0.1,
+     0.5
+    ],
+    "source": "Pass 12940"
+   }
+  ],
+  "evidence": [
+   0.00017243300700248675,
+   0.016332565433289994
+  ]
+ },
  "hybrid (closed)": {
   "factors": [
    {

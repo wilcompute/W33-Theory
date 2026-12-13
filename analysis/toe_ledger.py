@@ -16,7 +16,8 @@ r09, r10, r12, l08, d07, k07 = (J(f) for f in ("toe_pass12909_round.json", "toe_
 lp = J("toe_pass12902_lepto.json")
 cdm = J("toe_pass12928_round.json")
 au1 = J("toe_pass12936_round.json")
-r37 = J("toe_pass12938_round.json")  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
+r37 = J("toe_pass12938_round.json")
+alvs = J("toe_pass12940_round.json")  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
 
 
 def span(*factors):
@@ -50,6 +51,8 @@ models = {
                                               for f in cdm["ledger_factors"]],
     "A-U1' (built model, Passes 12932-12936)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
                                                   for f in au1["ledger_factors"]],
+    "A-LVS (string corner, Passes 12932-12940)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
+                                                   for f in alvs["ledger_factors"]],
     "hybrid (closed)": [
         ("m_t sensitivity: W x |dy'/dM_t|", W * abs(l08["Bprime_audit"]["dy_dMt_hybrid"]), "Pass 12908"),
         ("axion DM incl. PQ sector and T_RH bound", d07["axion"]["evidence"]["axion, post-inflation"][0] / (15 * 0.05 * 0.67), "Pass 12907"),
