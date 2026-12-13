@@ -19,7 +19,8 @@ au1 = J("toe_pass12936_round.json")
 r37 = J("toe_pass12938_round.json")
 alvs = J("toe_pass12940_round.json")
 r41 = J("toe_pass12941_round.json")
-r42 = J("toe_pass12942_round.json")  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
+r42 = J("toe_pass12942_round.json")
+r59 = J("toe_pass12959_ledger_refresh.json")  # post-JUNO ordering factor (rule a)  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
 
 
 def span(*factors):
@@ -38,7 +39,7 @@ models = {
         ("axion DM (pre-inflation misalignment)", 0.082, "Pass 12733"),
         ("trials (coincidence f_a ~ mu0)", 1 / 8, "Pass 12733"),
         ("overclosure risk (2025-26 string ranges)", (0.53, 0.77), "Pass 12744; unchanged in 12911"),
-        ("neutrino ordering vs data", (0.843, 0.916), "Pass 12903"),
+        ("neutrino ordering vs data (post-JUNO global fit, dchi2 4.6/9.4)", tuple(r59["ordering_factor_new"]), "Pass 12959 (rule a; was 0.843-0.916 with NuFIT 6.0, Pass 12903)"),
         ("baryogenesis density (MFV leptogenesis)", r10["baryogenesis"]["factors"]["A"], "Pass 12910"),
         ("axion quality: not charged (strong CP not credited by convention; GS route at the sequestered singularity has alpha_A^-1 ~ 150-220)", tuple(r37["A_quality_factor"]), "Pass 12938 (reverts 12937)"),
     ],

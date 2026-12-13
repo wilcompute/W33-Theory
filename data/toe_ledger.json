@@ -25,12 +25,12 @@
     "source": "Pass 12744; unchanged in 12911"
    },
    {
-    "name": "neutrino ordering vs data",
+    "name": "neutrino ordering vs data (post-JUNO global fit, dchi2 4.6/9.4)",
     "value": [
-     0.843,
-     0.916
+     0.8422904054610427,
+     0.851581224244291
     ],
-    "source": "Pass 12903"
+    "source": "Pass 12959 (rule a; was 0.843-0.916 with NuFIT 6.0, Pass 12903)"
    },
    {
     "name": "baryogenesis density (MFV leptogenesis)",
@@ -47,8 +47,8 @@
    }
   ],
   "evidence": [
-   0.025864951050373012,
-   0.04083141358322499
+   0.025843179249642596,
+   0.03795989647033592
   ]
  },
  "B'": {
@@ -322,25 +322,25 @@
   "p975": 21.918464451901745,
   "frac_A_ahead": 0.9135802469135802
  },
- "odds_A_Bprime": 1.2657001639261312,
+ "odds_A_Bprime": 1.2107940791286833,
  "information_bits": {
-  "FCC-hh top partner to ~10 TeV": 0.9900568701001922,
-  "broadband to 1.5 meV by ~2045": 0.86084374096582,
-  "Belle II inclusive 50 ab-1": 0.6854691156641131,
-  "Belle II inclusive 10 ab-1": 0.4816154585157809,
-  "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": 0.15984306627145034,
-  "HL-LHC top-partner discovery": 0.026495201992053713
+  "FCC-hh top partner to ~10 TeV": 0.9934321274249067,
+  "broadband to 1.5 meV by ~2045": 0.8653863541405897,
+  "Belle II inclusive 50 ab-1": 0.6853759501133412,
+  "Belle II inclusive 10 ab-1": 0.4806155944305206,
+  "haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3)": 0.1618430696618744,
+  "HL-LHC top-partner discovery": 0.026343702507727607
  },
  "information_bits_three_models": {
-  "broadband to 1.5 meV by ~2045": 0.7862678087714731,
-  "FCC-hh top partner to ~10 TeV": 0.7806949484443874,
-  "Belle II inclusive 50 ab-1": 0.5743613816725075,
-  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.23884641175573762,
-  "haloscopes by ~2035 (A's band)": 0.17121167960593503
+  "FCC-hh top partner to ~10 TeV": 0.785819159935359,
+  "broadband to 1.5 meV by ~2045": 0.7763756195584575,
+  "Belle II inclusive 50 ab-1": 0.5776562897605605,
+  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.23965338063408081,
+  "haloscopes by ~2035 (A's band)": 0.1699498187045707
  },
  "posterior_three_models": {
-  "A": 0.29306659588137884,
-  "B'": 0.23154504062976705,
-  "C-DM (conjecture, Passes 12922-12928)": 0.4753883634888541
+  "A": 0.2839634574567252,
+  "B'": 0.23452663202736515,
+  "C-DM (conjecture, Passes 12922-12928)": 0.48150991051590963
  }
 }

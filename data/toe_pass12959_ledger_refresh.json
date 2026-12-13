@@ -1,0 +1,41 @@
+{
+ "P_A_IO": 0.5788897576231431,
+ "ordering_factor_old": [
+  0.8425842214014907,
+  0.9159568477433236
+ ],
+ "ordering_factor_new": [
+  0.8422904054610427,
+  0.851581224244291
+ ],
+ "ordering_factor_new_detail": {
+  "DESI DR2 + CMB, LCDM (Sum < 0.0642) | post-JUNO global, no atm (dchi2 4.6)": 0.8429895250754406,
+  "DESI DR2 + CMB, LCDM (Sum < 0.0642) | post-JUNO global, with SK+IC atm (dchi2 9.4)": 0.8422904054610427,
+  "DESI DR2 + CMB, w0wa (Sum < 0.163) | post-JUNO global, no atm (dchi2 4.6)": 0.851581224244291,
+  "DESI DR2 + CMB, w0wa (Sum < 0.163) | post-JUNO global, with SK+IC atm (dchi2 9.4)": 0.8430932118915706
+ },
+ "JUNO_LBL_bayes_factor_NO": 10.18,
+ "sources": [
+  "arXiv:2601.09791 (JHEP04(2026)089)",
+  "arXiv:2609.37895"
+ ],
+ "mu0": {
+  "Mt_old": 172.71,
+  "mu0_old": 33257100052.04183,
+  "Mt_PDG2026": 172.6,
+  "sMt_PDG2026": 0.27,
+  "mu0_PDG2026": 48578775258.847305,
+  "mu0_band_1sigma": [
+   19849868477.609413,
+   136071830442.15556
+  ],
+  "dlog10mu0_dMt_at_172p60": -1.539613504299222,
+  "FUT_closure_prediction": [
+   172.68,
+   0.3
+  ],
+  "FUT_pull_sigma": 0.19821177233260867
+ },
+ "S6_micron_Mstar_GeV": 0.002079553296631755,
+ "Belle_II_2610_11335": "restates 2601.07104 exclusion already charged (Pass 12908): no change"
+}
