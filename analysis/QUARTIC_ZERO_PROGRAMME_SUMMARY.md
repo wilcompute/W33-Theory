@@ -86,3 +86,12 @@ Also:
 - The parallel track's Spin(8) ratio 7/8 fails.
 
 **What breaks it.** The same model's b–τ unification fails structurally: y_b/y_τ = 0.77 at M_SS from SM running, and no states at or above M_SS reach 1. **It is a coincidence-level top hit, not a model.**
+
+## Open-questions update (Pass 12951)
+
+**Settled:**
+- "Derive λ(μ₀) = 0" is solved by tan β = 1 SUSY at μ₀.
+- That corner is incompatible with every published finite theory's third-generation relations (b = τ or t = b need tan β ≈ 50), and with b–τ unification in general (y_b/y_τ = 0.77 is set below M_SS).
+- The finite-SU(5) top relation works only at tan β ≈ 1: M_t = 172.68 ± 0.30, coincidence-level.
+
+**Next open question:** a UV principle that fixes tan β = 1 and y_t/g ≈ 1.27 at M_X without fixing b = τ or t = b.

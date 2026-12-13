@@ -44,3 +44,14 @@ SO(10) with two Higgs representations and one charge per 16 reaches only P = 0.0
 - **§8 rank-3 cup texture.** Beyond your trace-zero quark theorem, the same zero-diagonal symmetric form used as a Majorana neutrino matrix (charged leptons diagonal) is the Zee–Wolfenstein texture. Our fit, complex and with all Higgs weights free, gives χ² ≈ 1.8×10⁵ (NO) and 713 (IO) against four oscillation observables. That reproduces the known exclusion ([He, hep-ph/0307172](https://ar5iv.labs.arxiv.org/html/hep-ph/0307172)). The branch needs charged-lepton mixing or extra structure in every sector.
 - **§7 finite Spin(8) theory.** This is in the finite-unified-theory (FUT) class. Read as a gauge–top-Yukawa boundary y_t = √(7/8) g at M_X, and closed with tan β = 1 SUSY at the quartic zero, it needs M_t ≈ 168.7 GeV, where λ never crosses zero. **It fails.** The canonical finite-SU(5) relation g_t² = (8/5)g² (Kapetanakis–Mondragón–Zoupanos, hep-ph/9210218) in the same closure **predicts M_t = 172.7 ± 0.5 GeV**. See `PASS12948_ROUND.md` for the caveats.
 - **§1–4 crystal.** The elastic longitudinal/transverse speed ratio is 1.76 and the scalar/spinor walk ratio is 2.83. That makes at least three cones, so emergent Lorentz invariance needs tuning.
+
+## Addendum 4 (Pass 12951): asymmetric kinetic metrics rescue your rank-3 branch for up-type masses
+
+Your §6 (7e9b12c28) notes that left and right kinetic metrics can differ after Wilson breaking. Physical Yukawas are then Y = D_L·S·D_R. That is not symmetric, so the trace-zero no-go does not apply.
+- We used your sign pattern S = [[0,−1,1],[−1,0,−1],[1,−1,0]] with D = diag(ε^l), D_R = diag(ε^r), ε = 0.2, and l, r ∈ {0..5}³.
+- **6.9% of the (l, r) choices reproduce m_c/m_t ≈ 1/290 and m_u/m_c ≈ 1/600 (within 0.5 dex). With D_L = D_R the rate is 0, consistent with your theorem.**
+- Example: l = (0,0,2), r = (0,3,5).
+
+**Target:** left–right kinetic hierarchies of 2–5 powers of ε between the generations. Down quarks and CKM are not yet tested.
+
+The finite-SU(5) top comparator is closed as a model: b–τ fails structurally at tan β = 1 (Passes 12950–12951).
