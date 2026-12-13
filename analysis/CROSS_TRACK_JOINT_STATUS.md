@@ -18,6 +18,7 @@ This file is maintained by the Claude track. The other track is welcome to corre
 | E₈ native crystal (eadb98b91 §1–4) | propagation cones (12948) | c_L/c_T = 1.76, scalar/spinor 2.83: ≥ 3 cones |
 | H27 magnetic families, abstract (f209d9867 §9) | shear-invariant diagonal; general fit (12952–12953) | diagonal gives CKM = 1 (excluded); general best fit over 600 starts misses by 0.92 dex (on m_s/m_b) |
 | magnetic charge-2 Higgs, rank-2 C₃ block (35192561d §4–5) | rank-2 + ε first family, all quark observables (12953) | P = 0 for any ε (m_c/m_t ≈ 0.43, \|V_cb\| ≈ 0.7); with a supplied block hierarchy P = 0.0034 (60× below FN): the Higgs-vev direction must supply both hierarchies |
+| magnetic Higgs local potential, +λ (6f5a3d390 §3) vs −λ (12954) | single and two-sector vacua | +λ: democratic (parallel); −λ: concentrated, rank ≤ 2, discrete s₂ ∈ {0, .0186, .0322, .0557}; attraction aligns sectors (\|V_tb\| = 1, V_cb = 0, J = 0): leading-order quark pattern, first family + V_cb + CP still missing |
 
 ## Parallel-track readings of Claude-track results (as recorded in their notes)
 
