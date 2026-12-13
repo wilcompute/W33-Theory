@@ -1,0 +1,409 @@
+{
+  "anomaly_trace_table": [
+    [
+      27,
+      78,
+      351,
+      351,
+      650
+    ],
+    [
+      12,
+      48,
+      300,
+      336,
+      600
+    ],
+    [
+      12,
+      72,
+      660,
+      840,
+      1440
+    ],
+    [
+      12,
+      168,
+      2100,
+      2856,
+      4800
+    ],
+    [
+      1614204,
+      15232296,
+      216186660,
+      317881512,
+      520450080
+    ]
+  ],
+  "anomaly_relation_without_singlet": [
+    -13,
+    18,
+    -25,
+    -28,
+    27
+  ],
+  "anomaly_relation_with_one_singlet": [
+    -1,
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "exact_zero_polynomial_degrees": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "small_relation_also_degree8": true,
+  "small_relation_index_ledger": [
+    {
+      "dynkin_labels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "multiplicity": 4,
+      "dimension": 3
+    },
+    {
+      "dynkin_labels": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "multiplicity": 6,
+      "dimension": 6
+    },
+    {
+      "dynkin_labels": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 4,
+      "dimension": 3
+    },
+    {
+      "dynkin_labels": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "multiplicity": 8,
+      "dimension": 9
+    },
+    {
+      "dynkin_labels": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "multiplicity": 2,
+      "dimension": 18
+    },
+    {
+      "dynkin_labels": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "multiplicity": 2,
+      "dimension": 18
+    },
+    {
+      "dynkin_labels": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "multiplicity": 2,
+      "dimension": 24
+    },
+    {
+      "dynkin_labels": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "multiplicity": 2,
+      "dimension": 24
+    },
+    {
+      "dynkin_labels": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 6,
+      "dimension": 6
+    }
+  ],
+  "large_relation_index_ledger": [
+    {
+      "dynkin_labels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "multiplicity": 109,
+      "dimension": 3
+    },
+    {
+      "dynkin_labels": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "multiplicity": 171,
+      "dimension": 6
+    },
+    {
+      "dynkin_labels": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 109,
+      "dimension": 3
+    },
+    {
+      "dynkin_labels": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "multiplicity": 234,
+      "dimension": 9
+    },
+    {
+      "dynkin_labels": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "multiplicity": 54,
+      "dimension": 18
+    },
+    {
+      "dynkin_labels": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "multiplicity": 54,
+      "dimension": 18
+    },
+    {
+      "dynkin_labels": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "multiplicity": 53,
+      "dimension": 24
+    },
+    {
+      "dynkin_labels": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "multiplicity": 53,
+      "dimension": 24
+    },
+    {
+      "dynkin_labels": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 171,
+      "dimension": 6
+    }
+  ],
+  "E8_internal_trace": {
+    "2": 120,
+    "4": 144,
+    "6": 240
+  },
+  "KK_covariant_scalar_towers": {
+    "singlet": [
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        14,
+        27
+      ],
+      [
+        24,
+        77
+      ],
+      [
+        36,
+        182
+      ],
+      [
+        50,
+        378
+      ],
+      [
+        66,
+        714
+      ],
+      [
+        84,
+        1254
+      ]
+    ],
+    "fundamental": [
+      [
+        2,
+        7
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        10,
+        27
+      ],
+      [
+        17,
+        64
+      ],
+      [
+        20,
+        77
+      ],
+      [
+        28,
+        189
+      ],
+      [
+        32,
+        182
+      ],
+      [
+        41,
+        448
+      ]
+    ],
+    "adjoint": [
+      [
+        3,
+        14
+      ],
+      [
+        5,
+        27
+      ],
+      [
+        12,
+        128
+      ],
+      [
+        15,
+        77
+      ],
+      [
+        21,
+        77
+      ],
+      [
+        23,
+        378
+      ],
+      [
+        27,
+        182
+      ],
+      [
+        33,
+        286
+      ]
+    ]
+  },
+  "loop_interference": [
+    {
+      "spacing": 0.2,
+      "joint_probability": 8.419237847670605e-09,
+      "normalized_continuum_error": 0.00016466292604125783
+    },
+    {
+      "spacing": 0.1,
+      "joint_probability": 3.290280577704747e-11,
+      "normalized_continuum_error": 1.029259063823902e-05
+    },
+    {
+      "spacing": 0.05,
+      "joint_probability": 1.2853028668042305e-13,
+      "normalized_continuum_error": 6.432914327684452e-07
+    },
+    {
+      "spacing": 0.025,
+      "joint_probability": 5.020723360196496e-16,
+      "normalized_continuum_error": 4.020583786305609e-08
+    }
+  ],
+  "equal_weight_radius_over_spacing": 0.6454972243679028,
+  "embedding_quotient_ranks": [
+    6,
+    6,
+    3
+  ],
+  "embedding_gauss_1212": 1,
+  "rank5_candidate_seed": 16,
+  "rank5_candidate_training_min": 0.026606514474283124,
+  "rank5_candidate_test_min": 0.009863652305007202,
+  "rank5_candidate_residual": 4.453492418386697e-15,
+  "rank5_candidate_local_minima": [
+    0.001694438305268988,
+    0.0002450874017197501,
+    0.0006945112718990461,
+    0.0008447876714957373,
+    0.0006269379710724703,
+    0.0016620927651188624,
+    0.0006825750698040607,
+    0.00048261022044331536,
+    0.001044449419791834,
+    0.000978992863796154,
+    0.00020321425685228001,
+    0.0014340031667717864,
+    0.00019689835608744863,
+    0.0008135820914828421,
+    0.00039232908040131697,
+    0.0005671245926987975,
+    0.00019689835615912938,
+    0.0001968983562467157,
+    0.001044449419794013,
+    0.000245087401719628
+  ],
+  "rank5_globally_certified": false
+}
