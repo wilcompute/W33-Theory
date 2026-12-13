@@ -1,0 +1,49 @@
+{
+ "magnetic_rank2": {
+  "0.003": {
+   "P_all7": 0.0,
+   "median_r_ct": 0.4272118967169271,
+   "median_Vcb": 0.7078773478067533
+  },
+  "0.01": {
+   "P_all7": 0.0,
+   "median_r_ct": 0.42693382419164694,
+   "median_Vcb": 0.704533523614242
+  },
+  "0.03": {
+   "P_all7": 0.0,
+   "median_r_ct": 0.4279437777396735,
+   "median_Vcb": 0.7051864132697525
+  },
+  "0.1": {
+   "P_all7": 0.0,
+   "median_r_ct": 0.4313270724199624,
+   "median_Vcb": 0.6968752746805582
+  },
+  "0.3": {
+   "P_all7": 0.0,
+   "median_r_ct": 0.4648391524334503,
+   "median_Vcb": 0.6558095685381036
+  }
+ },
+ "magnetic_rank2_plus_block_hierarchy": {
+  "P": 0.00345,
+  "eps": 0.1,
+  "q": 3,
+  "e2": 0.2
+ },
+ "H27_fit_hard": {
+  "starts": 600,
+  "max_abs_log10_residual": 0.9210976737698084,
+  "residuals": [
+   0.2648506743824295,
+   0.031895428378571324,
+   0.9210976737698084,
+   0.0017371426010608594,
+   0.4955853867355543,
+   -0.6646170045030493,
+   0.3098491252809583
+  ]
+ },
+ "delta_cp_note": "random O(1) phases give delta_CP ~ uniform for every texture: a delta_CP window rescales all lepton P equally (ratios of Pass 12946/12948 unchanged)"
+}
