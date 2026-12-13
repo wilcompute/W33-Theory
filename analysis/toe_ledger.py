@@ -18,7 +18,8 @@ cdm = J("toe_pass12928_round.json")
 au1 = J("toe_pass12936_round.json")
 r37 = J("toe_pass12938_round.json")
 alvs = J("toe_pass12940_round.json")
-r41 = J("toe_pass12941_round.json")  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
+r41 = J("toe_pass12941_round.json")
+r42 = J("toe_pass12942_round.json")  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
 
 
 def span(*factors):
@@ -50,6 +51,8 @@ models = {
         ("meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression", tuple(r41["Bprime_radion_factor"]), "Pass 12941 (rule c: corner rows charged for moduli)"),
     ],
     "C-DM (conjecture, Passes 12922-12928)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
+                                              if not f["name"].startswith("prescription I") else
+                                              ("prescription I: data posterior over n_s sets and neutrino-tension cases (was prior 0.5)", tuple(r42["CDM_prescription_factor"]), "Pass 12942 (rule a)")
                                               for f in cdm["ledger_factors"]],
     "A-U1' (built model, Passes 12932-12936)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])
                                                   for f in au1["ledger_factors"]],

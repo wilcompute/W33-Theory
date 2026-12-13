@@ -27,13 +27,13 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion) | 0.077–0.155 | Passes 12912-12913 |
 | meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression | 0.370–1.000 | Pass 12941 (rule c: corner rows charged for moduli) |
 
-## C-DM (conjecture, Passes 12922-12928): **0.006–0.053**
+## C-DM (conjecture, Passes 12922-12928): **0.003–0.105**
 
 | factor | value | source |
 |---|---|---|
 | m_t sharpness: W x <p_pred(M_t) x likelihood>, N log-uniform [4, 16-256] dof | 14.655–21.609 | Pass 12925 |
 | trials: xi = -1/6 among ~3-5 natural values (0, -1/6, loop-induced, O(1)) | 0.200–0.333 | Pass 12925 |
-| prescription I (vs scale-invariant II, where C vanishes) | 0.500 | Pass 12924 |
+| prescription I: data posterior over n_s sets and neutrino-tension cases (was prior 0.5) | 0.250–0.998 | Pass 12942 (rule a) |
 | trials: coincidence M ~ mu0 (same as A's f_a ~ mu0) | 0.125 | Pass 12733 convention |
 | dark matter: inflationary gravitational production, Omega ~ m^2 T_rh, T_rh log-uniform 1e6-1e16 | 0.109 | Pass 12926 (1109.2524) |
 | baryogenesis: T_rh ~ 1e8 below thermal leptogenesis; non-thermal (inflaton -> N) leptogenesis, A's density x 1/3-1 | 0.360–1.080 | Pass 12926 |
@@ -89,12 +89,12 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | haloscopes by ~2035 (A's m_a 64-658 ueV; P(signal|A) ~ 0.3) | 0.16 |
 | HL-LHC top-partner discovery | 0.03 |
 
-## Expected information per experiment (A, B′, C-DM; priors 0.37 / 0.30 / 0.33 from evidence midpoints)
+## Expected information per experiment (A, B′, C-DM; priors 0.29 / 0.23 / 0.48 from evidence midpoints)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 0.88 |
-| broadband to 1.5 meV by ~2045 | 0.85 |
-| Belle II inclusive 50 ab-1 | 0.63 |
-| FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.20 |
-| haloscopes by ~2035 (A's band) | 0.18 |
+| broadband to 1.5 meV by ~2045 | 0.79 |
+| FCC-hh top partner to ~10 TeV | 0.78 |
+| Belle II inclusive 50 ab-1 | 0.57 |
+| FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.24 |
+| haloscopes by ~2035 (A's band) | 0.17 |

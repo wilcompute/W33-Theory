@@ -120,9 +120,12 @@
     "source": "Pass 12925"
    },
    {
-    "name": "prescription I (vs scale-invariant II, where C vanishes)",
-    "value": 0.5,
-    "source": "Pass 12924"
+    "name": "prescription I: data posterior over n_s sets and neutrino-tension cases (was prior 0.5)",
+    "value": [
+     0.24979472795114102,
+     0.997614024249847
+    ],
+    "source": "Pass 12942 (rule a)"
    },
    {
     "name": "trials: coincidence M ~ mu0 (same as A's f_a ~ mu0)",
@@ -152,8 +155,8 @@
    }
   ],
   "evidence": [
-   0.005728176902157317,
-   0.052789746511750384
+   0.0028617367818607933,
+   0.10532758291343325
   ]
  },
  "A-U1' (built model, Passes 12932-12936)": {
@@ -329,15 +332,15 @@
   "HL-LHC top-partner discovery": 0.026495201992053713
  },
  "information_bits_three_models": {
-  "FCC-hh top partner to ~10 TeV": 0.8765850858727697,
-  "broadband to 1.5 meV by ~2045": 0.8517621565099732,
-  "Belle II inclusive 50 ab-1": 0.6334972956029593,
-  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.20142802956743544,
-  "haloscopes by ~2035 (A's band)": 0.17692546669907167
+  "broadband to 1.5 meV by ~2045": 0.7862678087714731,
+  "FCC-hh top partner to ~10 TeV": 0.7806949484443874,
+  "Belle II inclusive 50 ab-1": 0.5743613816725075,
+  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.23884641175573762,
+  "haloscopes by ~2035 (A's band)": 0.17121167960593503
  },
  "posterior_three_models": {
-  "A": 0.37488923787280226,
-  "B'": 0.2961911901077083,
-  "C-DM (conjecture, Passes 12922-12928)": 0.32891957201948946
+  "A": 0.29306659588137884,
+  "B'": 0.23154504062976705,
+  "C-DM (conjecture, Passes 12922-12928)": 0.4753883634888541
  }
 }

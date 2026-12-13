@@ -1,0 +1,107 @@
+{
+ "pngb_inflaton": {
+  "H 1e+06, f 1.0e+16": {
+   "Lambda": 2053665921329.5176,
+   "epsilon": 1.0171688265925883e-18,
+   "tuning_1p4k": 2.5298415897524555e-07,
+   "m_inf": 421754371.6430216,
+   "T_rh_grav": 211.6258440871732
+  },
+  "H 1e+06, f 1.0e+17": {
+   "Lambda": 2053665921329.5176,
+   "epsilon": 1.0171688265925883e-18,
+   "tuning_1p4k": 2.5298415897524547e-05,
+   "m_inf": 42175437.16430216,
+   "T_rh_grav": 6.692196790711445
+  },
+  "H 1e+06, f 2.4e+18": {
+   "Lambda": 2053665921329.5176,
+   "epsilon": 1.0171688265925883e-18,
+   "tuning_1p4k": 0.015,
+   "m_inf": 1732050.8075688772,
+   "T_rh_grav": 0.05569551896536106
+  },
+  "H 6e+06, f 1.0e+16": {
+   "Lambda": 5030433609400.019,
+   "epsilon": 3.6618077757333174e-17,
+   "tuning_1p4k": 2.5298415897524555e-07,
+   "m_inf": 2530526229.85813,
+   "T_rh_grav": 3110.252006396178
+  },
+  "H 6e+06, f 1.0e+17": {
+   "Lambda": 5030433609400.019,
+   "epsilon": 3.6618077757333174e-17,
+   "tuning_1p4k": 2.5298415897524547e-05,
+   "m_inf": 253052622.985813,
+   "T_rh_grav": 98.35480437320514
+  },
+  "H 6e+06, f 2.4e+18": {
+   "Lambda": 5030433609400.019,
+   "epsilon": 3.6618077757333174e-17,
+   "tuning_1p4k": 0.015,
+   "m_inf": 10392304.845413264,
+   "T_rh_grav": 0.8185536145478274
+  }
+ },
+ "radiative_PQ": {
+  "by_y": {
+   "0.3": {
+    "run_factor": 0.6113914485010958,
+    "tachyonic": false,
+    "c_m": 0.0
+   },
+   "0.35": {
+    "run_factor": 0.8321716937931581,
+    "tachyonic": false,
+    "c_m": 0.0
+   },
+   "0.4": {
+    "run_factor": 1.0869181306686149,
+    "tachyonic": true,
+    "c_m": 0.29481880989620535
+   },
+   "0.5": {
+    "run_factor": 1.6983095791697107,
+    "tachyonic": true,
+    "c_m": 0.835649196235903
+   },
+   "0.7": {
+    "run_factor": 3.3286867751726326,
+    "tachyonic": true,
+    "c_m": 1.5260035305243014
+   }
+  },
+  "y_min": 0.3836732975540129,
+  "verdict": "c_m is set by y_Q (0 at y = 0.38, ~1 at y ~ 0.5): the band is not narrowed, the axion-top correlation measures y_Q"
+ },
+ "CDM_prescription_factor": [
+  0.24979472795114102,
+  0.997614024249847
+ ],
+ "forecast": {
+  "truth ~ CMB-SPA+DESI (0.9737 +- 0.0025), nu tension 0.0": {
+   "P_decisive_I": 0.0285,
+   "P_decisive_II": 0.0
+  },
+  "truth ~ CMB-SPA+DESI (0.9737 +- 0.0025), nu tension 2.5": {
+   "P_decisive_I": 0.2105,
+   "P_decisive_II": 0.0
+  },
+  "truth ~ CMB-SPA (0.9693 +- 0.0029), nu tension 0.0": {
+   "P_decisive_I": 0.0,
+   "P_decisive_II": 0.0
+  },
+  "truth ~ CMB-SPA (0.9693 +- 0.0029), nu tension 2.5": {
+   "P_decisive_I": 0.02,
+   "P_decisive_II": 0.0
+  },
+  "truth ~ Planck PR4 (0.9638 +- 0.0040), nu tension 0.0": {
+   "P_decisive_I": 0.0005,
+   "P_decisive_II": 0.0
+  },
+  "truth ~ Planck PR4 (0.9638 +- 0.0040), nu tension 2.5": {
+   "P_decisive_I": 0.0045,
+   "P_decisive_II": 0.0
+  }
+ }
+}
