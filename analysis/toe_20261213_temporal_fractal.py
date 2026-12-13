@@ -224,5 +224,41 @@ for k in rng.uniform(-np.pi,np.pi,size=(20,3)):
  assert err(U.conj()-Y@U@Y)<1e-12
 out.update(Hanoi_uniform_suffix_intertwines=True,Hanoi_classical_lumpability_not_quantum_partial_trace=True,temporal_Bell_link_success='1/9',Sp4_order=total,TP_symplectic_stabilizer_order=local,star_tetrahedral_harmonic_gram='27/10 I3',star_tetrahedral_deck_index=16,temporal_adjoint_SU2_winding=4)
 
+
+# Fractal generator plus affine controls: exact full symmetric group at every depth.
+from sympy.combinatorics import Permutation,PermutationGroup
+group_orders=[]
+for n in [2,3]:
+ words=list(it.product(range(3),repeat=n));ix={x:i for i,x in enumerate(words)}
+ def p0(f):return Permutation([ix[tuple(f(x))] for x in words])
+ def ha(x):
+  y=list(x)
+  for j,a in enumerate(x):
+   if a!=2:y[j]=1-a;break
+  return y
+ a=p0(ha)
+ tl=p0(lambda x:(*x[:-1],(x[-1]+1)%3))
+ # SymPy permutations compose left-to-right; check commutator support, not orientation.
+ co=a*tl*(a**-1)*(tl**-1)
+ assert set(co.support())=={ix[(2,)*(n-1)+(j,)] for j in range(3)} and co.order()==3
+ gens=[p0(lambda x:((x[0]+1)%3,*x[1:])),p0(lambda x:(-x[0]%3,*x[1:])),p0(lambda x:tuple(x[1:])+(x[0],)),p0(lambda x:((x[0]+x[1])%3,*x[1:]))]
+ G=PermutationGroup(gens);H=PermutationGroup(gens+[a])
+ assert G.order()==3**n*math.prod(3**n-3**i for i in range(n)) and H.order()==math.factorial(3**n)
+ group_orders.append(dict(n=n,affine_order=int(G.order()),extended_order=int(H.order())))
+# How many Clifford Choi vectors remain valid after the same fractal history permutation?
+words=list(it.product(range(3),repeat=2));perm=[words.index(tuple(ha(x))) for x in words]
+S0=np.eye(9)[perm,:].T
+counts=[]
+for j in range(24):
+ ct=0
+ for U0 in unitaries[9*j:9*j+9]:
+  M0=(S0@U0.ravel()).reshape(3,3)
+  ct+=int(err(M0.conj().T@M0-I)<1e-10)
+ counts.append(ct)
+assert counts==[3]*24
+for a in stars:
+ assert Counter(sum(int(x)**2 for x in C[np.ix_(a,b)].ravel()) for b in stars)==overlap
+out.update(Hanoi_affine_full_symmetric_group_orders=group_orders,Hanoi_gate_valid_Clifford_Choi=72,Hanoi_gate_valid_per_context=counts,star_selection_uniform_purity='1/9',star_selection_pure_purity=3,star_selection_energy_gap_over_J='26/9')
+
 print(json.dumps({k:v for k,v in out.items() if k!='environment_records'},indent=2))
 if len(sys.argv)>1:Path(sys.argv[1]).write_text(json.dumps(out,indent=2)+'\n')

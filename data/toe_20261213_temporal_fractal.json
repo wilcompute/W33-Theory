@@ -318,14 +318,14 @@
     {
       "level": 6,
       "dimension": 729,
-      "gap": 0.0011568152328278458,
-      "scaled_gap": 3.615047602587018
+      "gap": 0.0011568152327932069,
+      "scaled_gap": 3.6150476024787714
     },
     {
       "level": 7,
       "dimension": 2187,
-      "gap": 0.00023137375328330378,
-      "scaled_gap": 3.6152148950516216
+      "gap": 0.00023137375327353382,
+      "scaled_gap": 3.615214894898966
     }
   ],
   "hanoi_spectral_dimension": 1.3652123889719707,
@@ -509,5 +509,47 @@
   "TP_symplectic_stabilizer_order": 576,
   "star_tetrahedral_harmonic_gram": "27/10 I3",
   "star_tetrahedral_deck_index": 16,
-  "temporal_adjoint_SU2_winding": 4
+  "temporal_adjoint_SU2_winding": 4,
+  "Hanoi_affine_full_symmetric_group_orders": [
+    {
+      "n": 2,
+      "affine_order": 432,
+      "extended_order": 362880
+    },
+    {
+      "n": 3,
+      "affine_order": 303264,
+      "extended_order": 10888869450418352160768000000
+    }
+  ],
+  "Hanoi_gate_valid_Clifford_Choi": 72,
+  "Hanoi_gate_valid_per_context": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "star_selection_uniform_purity": "1/9",
+  "star_selection_pure_purity": 3,
+  "star_selection_energy_gap_over_J": "26/9"
 }
