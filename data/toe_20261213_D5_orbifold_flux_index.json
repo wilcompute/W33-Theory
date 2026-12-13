@@ -1,0 +1,224 @@
+{
+  "D5_to_D4_circle_glue": "Z2",
+  "D5_basis": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      1
+    ]
+  ],
+  "D4_circle_basis": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "glue_vector": [
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "horizontal_projection": "Z4",
+  "reflection_fixed_components_before_glide": 2,
+  "reflection_fixed_components_after_glide": 1,
+  "integral_flux_on_D5": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      3,
+      -3,
+      -3
+    ],
+    [
+      0,
+      -3,
+      0,
+      3,
+      3
+    ],
+    [
+      0,
+      3,
+      -3,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      -3,
+      0,
+      0
+    ]
+  ],
+  "flux_quanta": [
+    1,
+    3
+  ],
+  "cover_T4_index": 6,
+  "descended_T4_index": 3,
+  "orbifold_4D_chiral_index_magnitude": 3,
+  "overlap_index_rows": [
+    {
+      "N": 6,
+      "flux": -3,
+      "index": 3,
+      "kernel_gap": 0.7301923138762051
+    },
+    {
+      "N": 6,
+      "flux": -1,
+      "index": 1,
+      "kernel_gap": 0.9115743795172985
+    },
+    {
+      "N": 6,
+      "flux": 0,
+      "index": 0,
+      "kernel_gap": 0.999999999999999
+    },
+    {
+      "N": 6,
+      "flux": 1,
+      "index": -1,
+      "kernel_gap": 0.9115743795172985
+    },
+    {
+      "N": 6,
+      "flux": 3,
+      "index": -3,
+      "kernel_gap": 0.7301923138762053
+    },
+    {
+      "N": 8,
+      "flux": -3,
+      "index": 3,
+      "kernel_gap": 0.8487367305932652
+    },
+    {
+      "N": 8,
+      "flux": -1,
+      "index": 1,
+      "kernel_gap": 0.9505173708871691
+    },
+    {
+      "N": 8,
+      "flux": 0,
+      "index": 0,
+      "kernel_gap": 0.9999999999999982
+    },
+    {
+      "N": 8,
+      "flux": 1,
+      "index": -1,
+      "kernel_gap": 0.9505173708871688
+    },
+    {
+      "N": 8,
+      "flux": 3,
+      "index": -3,
+      "kernel_gap": 0.848736730593265
+    },
+    {
+      "N": 10,
+      "flux": -3,
+      "index": 3,
+      "kernel_gap": 0.9040741285523884
+    },
+    {
+      "N": 10,
+      "flux": -1,
+      "index": 1,
+      "kernel_gap": 0.9684147921311019
+    },
+    {
+      "N": 10,
+      "flux": 0,
+      "index": 0,
+      "kernel_gap": 0.999999999999998
+    },
+    {
+      "N": 10,
+      "flux": 1,
+      "index": -1,
+      "kernel_gap": 0.9684147921311016
+    },
+    {
+      "N": 10,
+      "flux": 3,
+      "index": -3,
+      "kernel_gap": 0.9040741285523887
+    }
+  ],
+  "scope": "Conditional continuum construction: charge-one massless 9D Dirac in supplied internal gauge representation, pulled-back positive horizontal U(1) flux, trivial circle holonomy and reflection parity. At y=0 and1 fixed slices identified by glide; y=1/2 quotient has free horizontal shift. Orbifold projects one external chirality. Numerical 2D overlap product comparator, not native E8 Dirac index. No derivation of flux (1,3), Spin10 gauge origin, anomaly inflow, backreaction, supersymmetry or full particle spectrum."
+}

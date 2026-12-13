@@ -1,0 +1,91 @@
+{
+  "D5_lattice_points_enumerated": 665244,
+  "casimir_scalar_sum_interval": [
+    2.0794472067496277,
+    2.080493290793865
+  ],
+  "periodic_scalar_energy": "-105/(16 pi^4) S/(3L)^4",
+  "matched_boson_periodic_fermion_twisted_rows": [
+    {
+      "character_class": "0",
+      "multiplicity": 1,
+      "negative_roots": 0,
+      "twist_sum": 0.0,
+      "tail_upper_bound": 0.0,
+      "negative_energy_coefficient_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "character_class": "1",
+      "multiplicity": 5,
+      "negative_roots": 16,
+      "twist_sum": 1.7874529520968512,
+      "tail_upper_bound": 0.0020921680884752477,
+      "negative_energy_coefficient_interval": [
+        0.12042161438546799,
+        0.12056256481355304
+      ]
+    },
+    {
+      "character_class": "2",
+      "multiplicity": 10,
+      "negative_roots": 24,
+      "twist_sum": 2.3933200888203956,
+      "tail_upper_bound": 0.0020921680884752477,
+      "negative_energy_coefficient_interval": [
+        0.16123919149806382,
+        0.16138014192614886
+      ]
+    },
+    {
+      "character_class": "half",
+      "multiplicity": 16,
+      "negative_roots": 20,
+      "twist_sum": 2.096376258888592,
+      "tail_upper_bound": 0.0020921680884752477,
+      "negative_energy_coefficient_interval": [
+        0.1412339346658526,
+        0.14137488509393767
+      ]
+    }
+  ],
+  "compactification_result": "massless free matched periodic species cancel; nontrivial fermion twists yield strictly negative -A/L^4, monotone and no stationary radius. Positive quantized two-form flux contributes +B L in five compact dimensions, also monotone for this sign. No rank or radius selection.",
+  "E8_root_Z4_characters": {
+    "0": 52,
+    "3": 64,
+    "1": 64,
+    "2": 60
+  },
+  "E8_Wilson_centralizer_dimensions": [
+    {
+      "power": 0,
+      "roots": 240,
+      "Lie_dimension": 248
+    },
+    {
+      "power": 1,
+      "roots": 52,
+      "Lie_dimension": 60
+    },
+    {
+      "power": 2,
+      "roots": 112,
+      "Lie_dimension": 120
+    },
+    {
+      "power": 3,
+      "roots": 52,
+      "Lie_dimension": 60
+    }
+  ],
+  "geometric_torus_continuous_gauge_group": "U(1)^5, not Spin(10)",
+  "flat_9D_Dirac_periodic_4D_Dirac_count_per_internal_gauge_component": 4,
+  "flat_4D_chiral_index": 0,
+  "periodic_wall_zero_modes": [
+    1,
+    1
+  ],
+  "scope": "Continuum flat D5 torus free massless Casimir, excluding zero winding; no native lattice UV compactification energy. E8 centralizer presumes E8 gauge algebra; flat translations/Wilson lines alone cannot produce nonabelian gauge algebra or net chirality. Domain-wall comparator is periodic and vectorlike."
+}

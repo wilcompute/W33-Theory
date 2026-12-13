@@ -1,0 +1,80 @@
+{
+  "native_graph_vertices": 1920,
+  "nearest_edges": 80640,
+  "nonadjacent_distance2_pairs": 1142400,
+  "induced_path": [
+    0,
+    1,
+    15,
+    41,
+    58,
+    82
+  ],
+  "lapse_bracket": "(p0 + p1)*(q0 - q1)*(M0*N1 - M1*N0)/2 + (p1 + p2)*(q1 - q2)*(M1*N2 - M2*N1)/2",
+  "shift_commutator": "-p0*q1 + p0*q2 - p1*q0 + p1*q2 - p2*q0 + p2*q1",
+  "shift_commutator_matrix": [
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      1,
+      0
+    ]
+  ],
+  "path_lie_closure": [
+    {
+      "vertices": 2,
+      "generated_dimension_mod1009": 1,
+      "upper_bound": 1
+    },
+    {
+      "vertices": 3,
+      "generated_dimension_mod1009": 3,
+      "upper_bound": 5
+    },
+    {
+      "vertices": 4,
+      "generated_dimension_mod1009": 6,
+      "upper_bound": 11
+    },
+    {
+      "vertices": 5,
+      "generated_dimension_mod1009": 10,
+      "upper_bound": 19
+    },
+    {
+      "vertices": 6,
+      "generated_dimension_mod1009": 15,
+      "upper_bound": 29
+    },
+    {
+      "vertices": 7,
+      "generated_dimension_mod1009": 21,
+      "upper_bound": 41
+    },
+    {
+      "vertices": 8,
+      "generated_dimension_mod1009": 28,
+      "upper_bound": 55
+    }
+  ],
+  "flat_repair_Maurer_Cartan_residual": 3.9099945503551226e-11,
+  "flat_repair_symplectic_residual": 6.106226635438361e-16,
+  "clock0_coupling_by_path_site": [
+    2.4175323823945964,
+    1.4124386160621687,
+    0.08003966654161754,
+    0.002017530974827022,
+    3.202499281039571e-05,
+    3.792846987199838e-07
+  ],
+  "scope": "Exact Poisson bracket for fixed-graph scalar lapse ansatz, not full ADM; naive nearest-edge shifts fail to close. Flat many-clock parametrization restores first-class constraints by conjugated generally nonlocal Hamiltonians, but is pure parametrization, not emergent gravity. Modular path closure is lower bound unless matches stated upper bound."
+}

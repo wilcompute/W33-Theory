@@ -1,0 +1,48 @@
+{
+  "path_and_triangle_tail_rows": [
+    {
+      "n": 3,
+      "path_dimension": 3,
+      "triangle_tail_dimension": 5
+    },
+    {
+      "n": 4,
+      "path_dimension": 6,
+      "triangle_tail_dimension": 11
+    },
+    {
+      "n": 5,
+      "path_dimension": 10,
+      "triangle_tail_dimension": 19
+    },
+    {
+      "n": 6,
+      "path_dimension": 15,
+      "triangle_tail_dimension": 29
+    },
+    {
+      "n": 7,
+      "path_dimension": 21,
+      "triangle_tail_dimension": 41
+    },
+    {
+      "n": 8,
+      "path_dimension": 28,
+      "triangle_tail_dimension": 55
+    },
+    {
+      "n": 9,
+      "path_dimension": 36,
+      "triangle_tail_dimension": 71
+    }
+  ],
+  "exhaustive_connected_triangle_containing_small_graph_counts": {
+    "3": 1,
+    "4": 19,
+    "5": 521
+  },
+  "odd_cycle_counterexample_5": 14,
+  "native_graph_shift_Lie_dimension": 3684479,
+  "native_graph_shift_Lie_algebra": "sl(1919,R) semidirect R^1919 (on quotient by constant mode and its translation ideal)",
+  "scope": "The native graph is connected and contains triangles; extension theorem applies to this particular scalar shift ansatz. The dimension counts algebraic generators, not independent physical constraints or a GR no-go. Modular ranks certify exact lower bounds matching proven upper bounds."
+}

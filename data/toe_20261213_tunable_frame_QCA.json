@@ -1,0 +1,72 @@
+{
+  "tetrahedral_directions": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ]
+  ],
+  "frame": [
+    [
+      0.983797307811421,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0159443179343048
+    ]
+  ],
+  "principal_frame_error": 1.7266188478970435e-12,
+  "Chern_number": 1.0000000000000022,
+  "sphere_triangles": 2048,
+  "explicit_additional_same_chirality_nodes_mod_pi": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "finite_BCC_sites": 128,
+  "inhomogeneous_reversal_residual": 1.1144145616523122e-15,
+  "exact_conditional_shift_swap_compilation": true,
+  "logical_depth": "8 substeps; each has on-site coin, rail swaps in two disjoint layers, inverse coin",
+  "limitation": "Even number of shifts decouples two simple cubic sublattices; four explicit same-handed zero nodes mod pi imply additional compensating Weyl nodes elsewhere. Full node census not done.",
+  "scope": "Exact single-particle unitary, engineered principal frame equals sqrt of scalar metric. Inhomogeneous coins introduce lower-order connections not demonstrated Levi-Civita. Encoded rail compilation is exact at abstract logical-gate level; no hardware noise, fermionic many-body locality or autonomous recovery proof. Frame choice supplied, not forced by Pin transport."
+}

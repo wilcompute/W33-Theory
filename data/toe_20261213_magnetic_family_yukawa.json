@@ -1,0 +1,83 @@
+{
+  "ordered_triple_invariants": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ]
+  ],
+  "ternary_shear_exponents": [
+    0,
+    1,
+    1
+  ],
+  "symmetric_triple_invariant_dimension": 2,
+  "symmetric_H27_and_shear_invariant_dimension": 1,
+  "Yukawa_matrix": [
+    [
+      "a*h0",
+      "b*h2",
+      "b*h1"
+    ],
+    [
+      "b*h2",
+      "a*h1",
+      "b*h0"
+    ],
+    [
+      "b*h1",
+      "b*h0",
+      "a*h2"
+    ]
+  ],
+  "determinant": "a**3*h0*h1*h2 - a*b**2*h0**3 - a*b**2*h1**3 - a*b**2*h2**3 + 2*b**3*h0*h1*h2",
+  "shear_invariant_Yukawa": "a diag(h0,h1,h2)",
+  "conjugate_families_singlet_Higgs_intertwiner_dimension": 1,
+  "scope": "Exact abstract representation-theory comparator for three charge-one H27 triplets and a particular order-three shear lift D; not computed theta-function Yukawa overlaps or geometric C3 lift on actual flux zero modes. A family triplet Higgs, charges and VEV potential are supplied. Full H27 invariance alone does not fix VEVs or physical masses."
+}

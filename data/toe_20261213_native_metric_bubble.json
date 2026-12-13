@@ -1,0 +1,62 @@
+{
+  "L1_Frobenius_squared_per_vertex": 114.33333333333334,
+  "L2_Frobenius_per_sqrt_vertex": 11.532562594670788,
+  "minimum_second_order_edge_weight": -0.9444444444444449,
+  "all_twist_lower_bounds": [
+    {
+      "mass_squared": 336.0,
+      "lower_bound": 0.009651299969574676
+    },
+    {
+      "mass_squared": 1344.0,
+      "lower_bound": 0.003413716307263939
+    },
+    {
+      "mass_squared": 2688.0,
+      "lower_bound": 0.0018229811391198391
+    },
+    {
+      "mass_squared": 5376.0,
+      "lower_bound": 0.0009430705660032126
+    }
+  ],
+  "bubble_rows": [
+    {
+      "q": 0.04,
+      "bubble_cross": 0.004192586399180257,
+      "bubble_uniform_average": 0.004192335125304918,
+      "flat_subtracted_bubble_action_coefficient": -6.281846883491628e-08,
+      "coefficient_over_q_squared": -3.926154302182267e-05,
+      "normalized_stress_norm_per_vertex": 57.16721122341164,
+      "balance_residual": 8.788225183702356e-13
+    },
+    {
+      "q": 0.08,
+      "bubble_cross": 0.004193330798493991,
+      "bubble_uniform_average": 0.0041923278757601086,
+      "flat_subtracted_bubble_action_coefficient": -2.5073068347057637e-07,
+      "coefficient_over_q_squared": -3.917666929227756e-05,
+      "normalized_stress_norm_per_vertex": 57.168846240428,
+      "balance_residual": 5.631679977744497e-11
+    },
+    {
+      "q": 0.16,
+      "bubble_cross": 0.004196276049866848,
+      "bubble_uniform_average": 0.004192299032160637,
+      "flat_subtracted_bubble_action_coefficient": -9.94254426552781e-07,
+      "coefficient_over_q_squared": -3.8838063537218004e-05,
+      "normalized_stress_norm_per_vertex": 57.175406460806784,
+      "balance_residual": 3.939714673243237e-09
+    },
+    {
+      "q": 0.32,
+      "bubble_cross": 0.004207545316015366,
+      "bubble_uniform_average": 0.00419218611174513,
+      "flat_subtracted_bubble_action_coefficient": -3.839801067558914e-06,
+      "coefficient_over_q_squared": -3.7498057300380016e-05,
+      "normalized_stress_norm_per_vertex": 57.201966522429515,
+      "balance_residual": 1.8238296618442337e-13
+    }
+  ],
+  "scope": "Uniform positive lower bound for sufficiently high mass squared for all Bloch twists (not just sampled). Nonzero-q two-mode determinant bubble samples, flat-subtracted; local seagull/measure terms and full BZ integration not included. Cannot identify coefficient with Einstein-Hilbert term or nonlinear Ward identity."
+}
