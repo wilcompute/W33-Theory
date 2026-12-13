@@ -1,0 +1,184 @@
+{
+  "horizontal_A3_Gram": [
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ]
+  ],
+  "vertical_D5_Gram": [
+    [
+      2,
+      1,
+      1,
+      1,
+      -3
+    ],
+    [
+      1,
+      2,
+      1,
+      1,
+      -3
+    ],
+    [
+      1,
+      1,
+      2,
+      1,
+      -3
+    ],
+    [
+      1,
+      1,
+      1,
+      2,
+      -3
+    ],
+    [
+      -3,
+      -3,
+      -3,
+      -3,
+      8
+    ]
+  ],
+  "intersection_determinants": [
+    4,
+    4
+  ],
+  "glue_index": 4,
+  "glue_group": "Z4",
+  "root_projected_norm_squared_counts": {
+    "2": 12,
+    "3/4": 128,
+    "0": 40,
+    "1": 60
+  },
+  "root_glue_sector_counts": [
+    52,
+    60,
+    64,
+    64
+  ],
+  "dual_D5_min_norm_squared": 1,
+  "dual_D5_first_shell_count": 10,
+  "dual_D5_second_shell_norm_squared": "5/4",
+  "dual_D5_second_shell_count": 32,
+  "first_continuum_KK_gap_squared": "4*pi^2/(9 L^2) times c^2",
+  "compactified_spectral_dimension": [
+    {
+      "x": 0.02,
+      "spectral_dimension": 8.0
+    },
+    {
+      "x": 0.05,
+      "spectral_dimension": 8.0
+    },
+    {
+      "x": 0.1,
+      "spectral_dimension": 8.0
+    },
+    {
+      "x": 0.25,
+      "spectral_dimension": 8.0
+    },
+    {
+      "x": 0.5,
+      "spectral_dimension": 7.999999999999977
+    },
+    {
+      "x": 1,
+      "spectral_dimension": 7.999995775354941
+    },
+    {
+      "x": 2,
+      "spectral_dimension": 7.959235849571451
+    },
+    {
+      "x": 3,
+      "spectral_dimension": 7.303480519541691
+    },
+    {
+      "x": 4,
+      "spectral_dimension": 5.729999564738167
+    },
+    {
+      "x": 6,
+      "spectral_dimension": 3.545579762163298
+    },
+    {
+      "x": 8,
+      "spectral_dimension": 3.0824773329885136
+    },
+    {
+      "x": 12,
+      "spectral_dimension": 3.001768223721534
+    },
+    {
+      "x": 20,
+      "spectral_dimension": 3.000000846682155
+    }
+  ],
+  "orientation_count": 126,
+  "orientation_Gram_spectrum": {
+    "0": 90,
+    "5/4": 27,
+    "405/16": 8,
+    "567/4": 1
+  },
+  "orientation_Laplacian_spectrum": {
+    "0": 1,
+    "9": 8,
+    "16": 27,
+    "21": 48,
+    "24": 42
+  },
+  "classical_alignment_gap": "15/16 J",
+  "two_cell_second_order_gap": "96/5 Gamma^2/J",
+  "two_cell_quantum_results": [
+    {
+      "gamma_over_J": 0.01,
+      "ground_energy": -0.010060644622648735,
+      "gap": 0.002470383901129661,
+      "gap_over_gamma_squared": 24.70383901129661,
+      "aligned_probability": 0.9874070626512461,
+      "mean_overlap": 2.9881124245308666
+    },
+    {
+      "gamma_over_J": 0.004,
+      "ground_energy": -0.001452707815080736,
+      "gap": 0.0003374092785211832,
+      "gap_over_gamma_squared": 21.088079907573952,
+      "aligned_probability": 0.9983521838153245,
+      "mean_overlap": 2.9984536975007803
+    },
+    {
+      "gamma_over_J": 0.002,
+      "ground_energy": -0.00035187929489435854,
+      "gap": 8.040129034735826e-05,
+      "gap_over_gamma_squared": 20.100322586839567,
+      "aligned_probability": 0.9996131136021849,
+      "mean_overlap": 2.999637211438978
+    },
+    {
+      "gamma_over_J": 0.0005,
+      "ground_energy": -2.1493961254084237e-05,
+      "gap": 4.854368001934225e-06,
+      "gap_over_gamma_squared": 19.4174720077369,
+      "aligned_probability": 0.9999769006488434,
+      "mean_overlap": 2.9999783440607297
+    }
+  ],
+  "scope": "Exact orthogonal A3/D5 sublattices and glue; compactification is supplied, heat kernel uses continuum acoustic approximation (large L). Two-cell Hamiltonian supplied; symmetric finite ground state averages rank3 projectors to rank8 covariance, no spontaneous dimension selection at finite size."
+}

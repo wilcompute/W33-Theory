@@ -1,0 +1,141 @@
+{
+  "sector_weights": {
+    "0": [
+      "5/16",
+      "1/2",
+      "3/16"
+    ],
+    "1": [
+      "9/16",
+      "0",
+      "7/16"
+    ],
+    "1/8": [
+      "11/32",
+      "7/16",
+      "7/32"
+    ],
+    "1/27": [
+      "139/432",
+      "13/27",
+      "85/432"
+    ],
+    "1/28": [
+      "9/28",
+      "27/56",
+      "11/56"
+    ]
+  },
+  "total_reachable_dimension": 47,
+  "microscopic_reduction": "2 Delta (I-vv^T)+J diag(2,0,-2) on each logical eigenline; at d=1 two states, others three",
+  "dynamics": [
+    {
+      "J_over_Delta": 0.1,
+      "exact_rate": -0.011463324660008323,
+      "leading_rate": -0.011250000000000001,
+      "square_pulse_leading_time": 279.2526803190927,
+      "square_pulse_leading": {
+        "max_leakage": 0.038525250608226314,
+        "controlled_phase_error": 0.0598404554135217
+      },
+      "square_pulse_calibrated_time": 274.05597824074124,
+      "square_pulse_calibrated": {
+        "max_leakage": 0.014044024523932608,
+        "controlled_phase_error": 0.011275976846005587
+      },
+      "ramp_duration": 40.0,
+      "calibrated_plateau": 244.0904392157741,
+      "smooth_pulse": {
+        "max_leakage": 3.778928048259189e-08,
+        "controlled_phase_error": 0.00017866279241143324
+      }
+    },
+    {
+      "J_over_Delta": 0.05,
+      "exact_rate": -0.0028525161393891385,
+      "leading_rate": -0.0028125000000000003,
+      "square_pulse_leading_time": 1117.0107212763708,
+      "square_pulse_leading": {
+        "max_leakage": 0.004198453003844915,
+        "controlled_phase_error": 0.047723756587800176
+      },
+      "square_pulse_calibrated_time": 1101.340886457722,
+      "square_pulse_calibrated": {
+        "max_leakage": 0.004517447649070583,
+        "controlled_phase_error": 0.002266255380918981
+      },
+      "ramp_duration": 40.0,
+      "calibrated_plateau": 1071.3967925315033,
+      "smooth_pulse": {
+        "max_leakage": 5.4005449001692796e-09,
+        "controlled_phase_error": 4.478874379578791e-05
+      }
+    },
+    {
+      "J_over_Delta": 0.02,
+      "exact_rate": -0.0004530557924906087,
+      "leading_rate": -0.00045,
+      "square_pulse_leading_time": 6981.317007977318,
+      "square_pulse_leading": {
+        "max_leakage": 0.0007788647824783501,
+        "controlled_phase_error": 0.021568238414812837
+      },
+      "square_pulse_calibrated_time": 6934.229085383374,
+      "square_pulse_calibrated": {
+        "max_leakage": 0.0004967415489517402,
+        "controlled_phase_error": 0.00015344751502091092
+      },
+      "ramp_duration": 40.0,
+      "calibrated_plateau": 6904.260585330363,
+      "smooth_pulse": {
+        "max_leakage": 6.562757004502373e-10,
+        "controlled_phase_error": 7.063152835296697e-06
+      }
+    },
+    {
+      "J_over_Delta": 0.01,
+      "exact_rate": -0.0001129020720897489,
+      "leading_rate": -0.0001125,
+      "square_pulse_leading_time": 27925.268031909272,
+      "square_pulse_leading": {
+        "max_leakage": 0.00037162861822204185,
+        "controlled_phase_error": 0.011145537795187255
+      },
+      "square_pulse_calibrated_time": 27825.819273648554,
+      "square_pulse_calibrated": {
+        "max_leakage": 0.00014845917904104944,
+        "controlled_phase_error": 0.00013145065534938616
+      },
+      "ramp_duration": 40.0,
+      "calibrated_plateau": 27795.836528815442,
+      "smooth_pulse": {
+        "max_leakage": 1.7063328527910926e-10,
+        "controlled_phase_error": 1.7527646643207414e-06
+      }
+    },
+    {
+      "J_over_Delta": 0.005,
+      "exact_rate": -2.817650146608175e-05,
+      "leading_rate": -2.8125e-05,
+      "square_pulse_leading_time": 111701.07212763709,
+      "square_pulse_leading": {
+        "max_leakage": 1.938106863996758e-05,
+        "controlled_phase_error": 0.0057716451075980005
+      },
+      "square_pulse_calibrated_time": 111496.9030974826,
+      "square_pulse_calibrated": {
+        "max_leakage": 4.010415140387469e-05,
+        "controlled_phase_error": 3.1415227654818523e-06
+      },
+      "ramp_duration": 40.0,
+      "calibrated_plateau": 111466.91209945107,
+      "smooth_pulse": {
+        "max_leakage": 3.209899013256745e-11,
+        "controlled_phase_error": 4.3633554749412963e-07
+      }
+    }
+  ],
+  "logical_BCC_hopping_dispersion": "8 t cos(kx)cos(ky)cos(kz)",
+  "logical_BCC_band_edge": "quadratic, not Weyl",
+  "scope": "Exact ideal microscopic two-block Hamiltonian in reachable invariant subspace (assuming supplied singlet penalties and swaps), numerical smooth-pulse dynamics. No hardware noise or full fault tolerance. XY hopping is a supplied synthesized control comparator, not autonomous relativistic propagation."
+}

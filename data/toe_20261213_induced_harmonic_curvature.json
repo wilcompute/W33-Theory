@@ -1,0 +1,79 @@
+{
+  "heat_trace_rows": [
+    {
+      "t": 0.2,
+      "K2_over_K0": -0.5081690214026837,
+      "volume_subtracted_curvature_coefficient": -0.04084510701341859
+    },
+    {
+      "t": 0.1,
+      "K2_over_K0": -0.5041252959730951,
+      "volume_subtracted_curvature_coefficient": -0.04125295973095078
+    },
+    {
+      "t": 0.05,
+      "K2_over_K0": -0.5020729537659423,
+      "volume_subtracted_curvature_coefficient": -0.04145907531884596
+    },
+    {
+      "t": 0.02,
+      "K2_over_K0": -0.5008316690449761,
+      "volume_subtracted_curvature_coefficient": -0.041583452248805663
+    },
+    {
+      "t": 0.01,
+      "K2_over_K0": -0.500416250297454,
+      "volume_subtracted_curvature_coefficient": -0.041625029745395725
+    },
+    {
+      "t": 0.005,
+      "K2_over_K0": -0.500208229203859,
+      "volume_subtracted_curvature_coefficient": -0.04164584077179789
+    },
+    {
+      "t": 0.002,
+      "K2_over_K0": -0.5000833166690473,
+      "volume_subtracted_curvature_coefficient": -0.04165833452363099
+    },
+    {
+      "t": 0.001,
+      "K2_over_K0": -0.5000416625002978,
+      "volume_subtracted_curvature_coefficient": -0.04166250029780105
+    }
+  ],
+  "direct_finite_matrix_checks": [
+    {
+      "kx": 2,
+      "ky": 0,
+      "t": 0.15,
+      "perturbative": -1.1609089607281335,
+      "finite_difference": -1.1609082828378803
+    },
+    {
+      "kx": 3,
+      "ky": 1,
+      "t": 0.08,
+      "perturbative": -1.5456825305074613,
+      "finite_difference": -1.5456816138126328
+    },
+    {
+      "kx": 1,
+      "ky": 1,
+      "t": 0.12,
+      "perturbative": -1.4892077620370048,
+      "finite_difference": -1.4892069106764438
+    }
+  ],
+  "geometric_prediction": "K2/K0=-1/2-t/24+O(t\u00b2); curvature from integrated density -a\u00b2/4",
+  "triality_species": {
+    "real_scalars": 288,
+    "Weyl": 172,
+    "massless_gauge_vectors": 28
+  },
+  "signed_a0": 0,
+  "induced_Einstein_coefficient_in_scalar_units": "348 - 1728*xi",
+  "minimal_scalar_coefficient": 348,
+  "conformal_scalar_coefficient": 60,
+  "inverse_Newton": "(348-1728 xi) Lambda\u00b2/(12 pi) plus counterterm and thresholds",
+  "scope": "Continuum heat-kernel comparator only, not native lattice UV determinant. Common covariant 4D metric, proper-time cutoff, massless free quadratic matter and gauge ghosts supplied. Quartic volume divergence cancels in matched SUSY species; does not predict physical cosmological constant or Newton constant, no dynamical lapse from microscopic stresses."
+}

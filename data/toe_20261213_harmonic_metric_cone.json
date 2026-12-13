@@ -1,0 +1,37 @@
+{
+  "hodge_pair_rows": [
+    {
+      "scalar_laplacian": 0.02709029284592386,
+      "incidence_Dirac_energy": 0.16459129031003997,
+      "pair_residual": 3.425172434237374e-13
+    },
+    {
+      "scalar_laplacian": 0.02540314438059417,
+      "incidence_Dirac_energy": 0.15938363899909605,
+      "pair_residual": 5.338998446358214e-13
+    },
+    {
+      "scalar_laplacian": 0.02624671854800964,
+      "incidence_Dirac_energy": 0.1620083903629983,
+      "pair_residual": 4.604202067012655e-13
+    }
+  ],
+  "exact_pair_identity": "Hodge incidence Dirac square is scalar/edge Laplacian for every positive conductance",
+  "acoustic_Hodge_Chern": 0,
+  "frame_compatible_principal_metric_residual": 1.1102230246251565e-15,
+  "frame_local_derivative_residual": 4.618527782440651e-14,
+  "frame_amplitude_norm_range": [
+    1.4028033158134234,
+    1.4255324819669541
+  ],
+  "nonlinear_metric": "Matrix([[1 - u(z), 0, 0], [0, u(z) + 1, 0], [0, 0, 1 - u(z)**2]])",
+  "harmonic_coordinate_condition": true,
+  "scalar_curvature": "(4*u(z)**3*Derivative(u(z), (z, 2)) - 5*u(z)**2*Derivative(u(z), z)**2 - 4*u(z)*Derivative(u(z), (z, 2)) - 3*Derivative(u(z), z)**2)/(2*(u(z) - 1)**3*(u(z) + 1)**3)",
+  "cosine_curvature_at_max": "-2*alpha**2/(alpha**4 - 2*alpha**2 + 1)",
+  "cosine_curvature_at_zero": "3*alpha**2/2",
+  "mean_EH_density_quadratic_coefficient": "-1/4",
+  "required_vertex_measure": "det Q in 3D (not fixed degree)",
+  "fixed_degree_diffusion_equals_LB": false,
+  "source_obstruction": "uniform local stress norm gives finite projected susceptibility at k->0; no Newton 1/k^2 pole. A supplied gradient-only stress stiffness gives pole but TT-only response annihilates isotropic spatial source and does not supply lapse/T00 coupling.",
+  "scope": "Harmonic-gauge nonlinear metric is exact continuum reconstruction from divergence-free positive densitized inverse metric; no nonlinear Einstein action derived. Hodge cone pairing exact but nonchiral, Chern zero since smooth scalar eigenline mapped isomorphically. Square-root Clifford frame is supplied nonunitary-amplitude repair, not original Pin holonomy, no full spacetime Ward identity."
+}
