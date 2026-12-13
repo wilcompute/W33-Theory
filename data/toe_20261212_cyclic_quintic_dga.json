@@ -1,0 +1,607 @@
+{
+  "polynomial": [
+    [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      7
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      7
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      9
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        0
+      ],
+      9
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      10
+    ],
+    [
+      [
+        2,
+        2,
+        0,
+        2
+      ],
+      10
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        2
+      ],
+      5
+    ],
+    [
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      5
+    ],
+    [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      5
+    ],
+    [
+      [
+        2,
+        0,
+        2,
+        2
+      ],
+      5
+    ],
+    [
+      [
+        0,
+        2,
+        0,
+        2
+      ],
+      18
+    ],
+    [
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      18
+    ],
+    [
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      4
+    ],
+    [
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      4
+    ],
+    [
+      [
+        0,
+        2,
+        2,
+        2
+      ],
+      13
+    ],
+    [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      13
+    ]
+  ],
+  "cover_tests": [
+    {
+      "top": [
+        1,
+        0
+      ],
+      "reverse": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 568,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 1756,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 4977,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 7399,
+          "nonzero_projections": {
+            "(0, 3)": [
+              0,
+              2
+            ],
+            "(3, 2)": [
+              0,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        0
+      ],
+      "reverse": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 568,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 1756,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 5144,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 7956,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              2
+            ],
+            "(0, 3)": [
+              0,
+              2
+            ],
+            "(3, 2)": [
+              0,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        0
+      ],
+      "reverse": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 712,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 2688,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 7269,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 13109,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              4
+            ],
+            "(0, 3)": [
+              0,
+              4
+            ],
+            "(3, 2)": [
+              0,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        1
+      ],
+      "reverse": [
+        0,
+        -1,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 1504,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 5792,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 9892,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 24485,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              4
+            ],
+            "(3, 2)": [
+              0,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        1
+      ],
+      "reverse": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 1216,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 4428,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 7013,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 16266,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              4
+            ],
+            "(0, 3)": [
+              0,
+              24
+            ],
+            "(3, 2)": [
+              0,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        1
+      ],
+      "reverse": [
+        0,
+        -1,
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 2176,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 10220,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 20034,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 54550,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              12
+            ],
+            "(0, 3)": [
+              0,
+              24
+            ],
+            "(3, 2)": [
+              0,
+              12
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        -1
+      ],
+      "reverse": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 1472,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 5496,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 9532,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 23191,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              4
+            ],
+            "(3, 2)": [
+              0,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        -1
+      ],
+      "reverse": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 1248,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 4382,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 6628,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 15445,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              4
+            ],
+            "(0, 3)": [
+              0,
+              20
+            ],
+            "(3, 2)": [
+              0,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "top": [
+        1,
+        -1
+      ],
+      "reverse": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "results": [
+        {
+          "order": 2,
+          "cochain_terms": 2144,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 3,
+          "cochain_terms": 9878,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 4,
+          "cochain_terms": 19210,
+          "nonzero_projections": {}
+        },
+        {
+          "order": 5,
+          "cochain_terms": 51950,
+          "nonzero_projections": {
+            "(3, 1)": [
+              0,
+              12
+            ],
+            "(0, 3)": [
+              0,
+              20
+            ],
+            "(3, 2)": [
+              0,
+              12
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "specific invariant polynomial; smoothness not tested; homotopy choices on cover not equivariant; nonzero fifth obstruction not an intrinsic no-go"
+}

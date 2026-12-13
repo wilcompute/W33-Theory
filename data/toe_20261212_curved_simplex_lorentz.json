@@ -1,0 +1,74 @@
+﻿{
+  "curved": {
+    "boundary_cosine": 0.5,
+    "radial_cosine": 0.7745966692414834,
+    "deficit_residual": 9.325873406851315e-15,
+    "Hessian_eigenvalues": [
+      2.3430579831983754e-08,
+      2.3438177443969032e-08,
+      2.3464383919256225e-08,
+      2.35038570859381e-08,
+      78.08200446658638
+    ],
+    "Hessian_symmetry_error": 3.2136325759387675e-09,
+    "constant_curvature": 1,
+    "vertex_displacement_zero_modes": 4,
+    "scope": "constant sectional curvature and fixed boundary; not general perfect action"
+  },
+  "lorentz": {
+    "rapidity_norms": [
+      1.0,
+      1.0
+    ],
+    "momentum_before": [
+      1.2776213132048866,
+      0.0
+    ],
+    "momentum_after": [
+      1.7087353924241029,
+      1.1346631312276667
+    ],
+    "Wigner_cocycle_residual": 4.976600878627743e-16,
+    "diagonal_SU2_spin_twice_multiplicities": {
+      "0": 40,
+      "2": 16,
+      "4": 5,
+      "6": 1
+    },
+    "left_SU2_spin_twice_multiplicities": {
+      "0": 24,
+      "1": 22,
+      "2": 12,
+      "3": 4
+    },
+    "scope": "supplied massive orbit and Lorentz group; no emergent spacetime or physical spin-statistics derivation"
+  },
+  "selection_and_gauge": {
+    "SO8_scalar_indices": [
+      "1",
+      "54"
+    ],
+    "one_loop_b0": "77/6",
+    "Weyl_8_screening_count": 20,
+    "lowest_reverse_dependent_Yukawa_degrees": [
+      [
+        3,
+        3,
+        4
+      ],
+      [
+        3,
+        3,
+        4
+      ],
+      [
+        4,
+        4,
+        5
+      ]
+    ],
+    "determinant_minimum_degree": 11,
+    "vector_pair_possible_lifting_degree": 3,
+    "scope": "charge-allowed monomials only; acyclic terms known zero on integrable branch, actual coefficients and cohomology not computed"
+  }
+}

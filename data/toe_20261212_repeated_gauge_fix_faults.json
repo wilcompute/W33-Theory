@@ -1,0 +1,28 @@
+﻿{
+  "switches": [
+    {
+      "direction": "to_RM",
+      "checks": 14,
+      "incoming_error_cases": 368,
+      "accepted_fault_classes_times_locations": 15872,
+      "exactly_corrected": 15144,
+      "contained_residual": 728,
+      "max_rounds": 4
+    },
+    {
+      "direction": "to_Steane",
+      "checks": 14,
+      "incoming_error_cases": 368,
+      "accepted_fault_classes_times_locations": 15488,
+      "exactly_corrected": 14872,
+      "contained_residual": 616,
+      "max_rounds": 4
+    }
+  ],
+  "gadget_fault_classes": {
+    "8": 50,
+    "4": 26,
+    "6": 38
+  },
+  "scope": "single fault or one incoming error, not both; verified cat retry after rejection, ideal classical decoder and product Pauli correction; no memory faults or autonomous controller"
+}
