@@ -21,7 +21,8 @@ alvs = J("toe_pass12940_round.json")
 r41 = J("toe_pass12941_round.json")
 r42 = J("toe_pass12942_round.json")
 r59 = J("toe_pass12959_ledger_refresh.json")
-r60 = J("toe_pass12960_consistent_mt.json")  # M_t rows at PDG 2026 172.60 (rule a)  # post-JUNO ordering factor (rule a)  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
+r60 = J("toe_pass12960_consistent_mt.json")
+r71 = J("toe_pass12971_act_lensing.json")  # ACT DR6 lensing on B' ULA branch (rule a)  # M_t rows at PDG 2026 172.60 (rule a)  # post-JUNO ordering factor (rule a)  # the packaged string corner (Passes 12932-12940)  # quality factor reverted to 1 in Pass 12938  # built A-variant: SUSY at mu0 + gauged U(1)' axion (Passes 12932-12935)  # C-DM factors: Pass 12925, revised in 12926 (1109.2524) and 12928 (2202.06492)
 
 
 def span(*factors):
@@ -49,7 +50,7 @@ models = {
         ("dark-dimension coupling range (literature prior lambda in [1e-4, 1e-1])", r14["range_factor"]["MVV extended [1e-4, 1e-1]"], "Pass 12914 (was 0.34, Pass 12709)"),
         ("Belle 2026 m_psi window", tuple(l08["Bprime_audit"]["m_psi_share"]), "Pass 12908"),
         ("baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4)", (r10["baryogenesis"]["factors"]["Bprime"]["1e-05"], r10["baryogenesis"]["factors"]["Bprime"]["0.0001"]), "Pass 12910"),
-        ("second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion)", (r13["ula"]["factor_windows"], r12["second_dm"]["dm_factor_generic_axion"]), "Passes 12912-12913"),
+        ("second DM component (>= 50% of DM; ULA in its surviving mass windows x ACT DR6 lensing, or a generic axion)", (r13["ula"]["factor_windows"] * r71["factor_range"][0], r12["second_dm"]["dm_factor_generic_axion"]), "Passes 12912-12913; ULA end x ACT DR6 A_lens (Pass 12971, rule a)"),
         ("meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression", tuple(r41["Bprime_radion_factor"]), "Pass 12941 (rule c: corner rows charged for moduli)"),
     ],
     "C-DM (conjecture, Passes 12922-12928)": [(f["name"], tuple(f["value"]) if isinstance(f["value"], list) else f["value"], f["source"])

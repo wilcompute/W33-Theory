@@ -80,12 +80,12 @@
     "source": "Pass 12910"
    },
    {
-    "name": "second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion)",
+    "name": "second DM component (>= 50% of DM; ULA in its surviving mass windows x ACT DR6 lensing, or a generic axion)",
     "value": [
-     0.07749786404785235,
+     0.010301525213034044,
      0.155
     ],
-    "source": "Passes 12912-12913"
+    "source": "Passes 12912-12913; ULA end x ACT DR6 A_lens (Pass 12971, rule a)"
    },
    {
     "name": "meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression",
@@ -97,7 +97,7 @@
    }
   ],
   "evidence": [
-   0.004528490756084708,
+   0.0006019567413108726,
    0.04535857890028859
   ]
  },
@@ -322,26 +322,26 @@
   "p975": 21.918464451901745,
   "frac_A_ahead": 0.9135802469135802
  },
- "odds_A_Bprime": 1.4120042513532467,
+ "odds_A_Bprime": 1.5326356287849228,
  "information_bits": {
-  "FCC-hh top partner to ~10 TeV": 0.9788493589680269,
-  "broadband to 1.5 meV by ~2045": 0.8470437351183091,
-  "Belle II inclusive 50 ab-1": 0.6834389622959547,
-  "Belle II inclusive 10 ab-1": 0.4824440467112312,
-  "Belle II ~2.5 ab-1 by ~2030 (realistic luminosity, Pass 12961)": 0.2492549227081174,
-  "haloscopes by ~2035 (A's m_a 44-451 ueV at PDG 2026 M_t; P(signal|A) ~ 0.43, Pass 12961)": 0.23489244945102916,
-  "HL-LHC top-partner discovery": 0.026779777699717747
+  "FCC-hh top partner to ~10 TeV": 0.967855486620631,
+  "broadband to 1.5 meV by ~2045": 0.8343854848537664,
+  "Belle II inclusive 50 ab-1": 0.6798479275052436,
+  "Belle II inclusive 10 ab-1": 0.4815482579517473,
+  "Belle II ~2.5 ab-1 by ~2030 (realistic luminosity, Pass 12961)": 0.24968317513920185,
+  "haloscopes by ~2035 (A's m_a 44-451 ueV at PDG 2026 M_t; P(signal|A) ~ 0.43, Pass 12961)": 0.22854401325279383,
+  "HL-LHC top-partner discovery": 0.026908486391779812
  },
  "information_bits_three_models": {
-  "broadband to 1.5 meV by ~2045": 0.8008511569494562,
-  "FCC-hh top partner to ~10 TeV": 0.7561011152103465,
-  "Belle II inclusive 50 ab-1": 0.5583858316861836,
-  "haloscopes by ~2035 (A's band)": 0.2582856078727892,
-  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.2387521694898196
+  "broadband to 1.5 meV by ~2045": 0.8059238884139986,
+  "FCC-hh top partner to ~10 TeV": 0.7301355030874288,
+  "Belle II inclusive 50 ab-1": 0.5412556658022041,
+  "haloscopes by ~2035 (A's band)": 0.25921486892804446,
+  "FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t)": 0.23983804267820397
  },
  "posterior_three_models": {
-  "A": 0.3075124358998807,
-  "B'": 0.21778435553941478,
-  "C-DM (conjecture, Passes 12922-12928)": 0.4747032085607046
+  "A": 0.31287558314656627,
+  "B'": 0.20414218309319535,
+  "C-DM (conjecture, Passes 12922-12928)": 0.4829822337602384
  }
 }

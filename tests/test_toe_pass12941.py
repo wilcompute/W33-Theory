@@ -19,4 +19,4 @@ def test_eta_and_corrections():
 def test_joint_and_ledger():
     assert D["joint"]["z 3.0"]["BF_I_II"] > D["joint"]["z 0.0"]["BF_I_II"]
     L = json.load(open(os.path.join(ROOT, "data", "toe_ledger.json")))
-    assert any("radion" in f["name"] for f in L["B'"]["factors"]) and 1.2 < L["odds_A_Bprime"] < 1.5
+    assert any("radion" in f["name"] for f in L["B'"]["factors"]) and 1.2 < L["odds_A_Bprime"] < 1.7  # 1.53 after ACT DR6 lensing (Pass 12971)

@@ -4,7 +4,7 @@
 
 ## 1. The model ledger (`analysis/toe_ledger.py`, `TOE_LEDGER.md`, `LEDGER_DECISION_SCHEDULE.md`)
 
-- **A** (axion, f_a ~ μ₀) : **B′** (micron dark dimension + vectorlike top) = **1.41**. No robust preference.
+- **A** (axion, f_a ~ μ₀) : **B′** (micron dark dimension + vectorlike top) = **1.53** (Pass 12971, ACT DR6 lensing on B′'s ULA branch). No robust preference.
 - **History under the change policy:** 1.27 → 1.21 (post-JUNO ordering, 12959) → 1.41 (consistent PDG 2026 M_t rows, 12960).
 - **Saturated inputs:** neutrino ordering and α_s.
 - **Decision schedule:**
@@ -22,7 +22,10 @@ Roughly half of the question is resolved by ~2041.
 - **Magnetic flavour** (both tracks, 12953–12958): masses yes, mixing no. Every completion has P ≤ 0.015 against FN 0.20. Paused with a pre-registered evidence rule (`MAGNETIC_FLAVOUR_VERDICT.md`).
 - **Finite-unification top closure** (12948–12952): M_t = 172.68 ± 0.30 (0.2σ from PDG 2026), but b–τ fails. Root cause: tan β = 1 versus the tan β ~ 50 that finite models need. Paused.
 
-## 3. Reopened branch: the flag manifold SU(3)/T² (with parallel 5ee4dc8e4, fd8bcede5, 85c9e5b7f)
+## 3. Reopened branch: the flag manifold SU(3)/T²
+
+**Pass 12970–12971:** with Y = (−2,−2,−2,1,1,4)/6, 24 configurations give three chiral SM families. 16 of them have exactly one Higgs pair and a renormalizable top Yukawa. The massless U(1)′s are anomaly-free (checked against a known-negative control) and the five-brane class is effective. Open: lifting the Y = 0 doublets (only possible at higher order).
+ (with parallel 5ee4dc8e4, fd8bcede5, 85c9e5b7f)
 
 - **Works:** three protected families; one-bundle sums with c₂ ≠ 0 that escape the parallel Yukawa sum rule and the E₈ unwinding; effective anomaly class; nearly-Kähler instantons (argued).
 - **Excluded:** Wilson lines, standard-embedding flux, level-1 adjoint Higgs.

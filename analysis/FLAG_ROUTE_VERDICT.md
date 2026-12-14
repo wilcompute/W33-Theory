@@ -6,6 +6,8 @@
 >
 > **Pass 12970 update:** the exact-normalisation alternative embedding Y = (−2,−2,−2,1,1,4)/6 gives 24 configurations (|p|,|q| ≤ 2) with exactly three chiral SM families and massless Y. The only leftover is (1,2,0) doublets, chiral under two extra U(1)′s and vectorlike under the SM. Tree-level Yukawas are allowed.
 >
+> **Pass 12971 update:** in all 24 the massless U(1)′s are anomaly-free (control: wrong convention 13.8, random vector 342) and the five-brane class is effective. **16 of 24 have exactly one Higgs pair and a renormalizable top operator Q u^c H_u.** The six Y = 0 doublets have no renormalizable singlet mass term, so lifting them needs U(1)′ breaking at higher order.
+>
 > **Status: REOPENED.** Excluded: Wilson lines, standard-embedding flux, and level-1 adjoint Higgs. Open: alternative-embedding line-bundle sums S(U(1)⁶) on SU(3)/T².
 
 Claude track, 2026-12-14. **Route:** perturbative heterotic E₈ × E₈ on the nearly-Kähler flag manifold SU(3)/T², with homogeneous gauge bundles.

@@ -16,7 +16,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | baryogenesis density (MFV leptogenesis) | 1.080 | Pass 12910 |
 | axion quality: not charged (strong CP not credited by convention; GS route at the sequestered singularity has alpha_A^-1 ~ 150-220) | 1.000–1.000 | Pass 12938 (reverts 12937) |
 
-## B': **0.005–0.045**
+## B': **0.001–0.045**
 
 | factor | value | source |
 |---|---|---|
@@ -24,7 +24,7 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 | dark-dimension coupling range (literature prior lambda in [1e-4, 1e-1]) | 0.454 | Pass 12914 (was 0.34, Pass 12709) |
 | Belle 2026 m_psi window | 0.415–0.595 | Pass 12908 |
 | baryogenesis density (Dark_CP mesogenesis, BR <= 1e-5 to 1e-4) | 1.337–1.725 | Pass 12910 |
-| second DM component (>= 50% of DM; ULA in its surviving mass windows, or a generic axion) | 0.077–0.155 | Passes 12912-12913 |
+| second DM component (>= 50% of DM; ULA in its surviving mass windows x ACT DR6 lensing, or a generic axion) | 0.010–0.155 | Passes 12912-12913; ULA end x ACT DR6 A_lens (Pass 12971, rule a) |
 | meV radion misalignment: displacement <= 5e-7 M_P (log-uniform) or adiabatic suppression | 0.370–1.000 | Pass 12941 (rule c: corner rows charged for moduli) |
 
 ## C-DM (conjecture, Passes 12922-12928): **0.003–0.106**
@@ -76,26 +76,26 @@ Evidence against the SM at SM top-mass prior width W = 15 GeV. Each row is a mul
 
 **Outside the evidence (convention, Passes 12733/12938):** naturalness (A >= 7e5 vs B′ ~ 4) and strong CP (A solves it if its axion has quality; B′ and C-DM do not) are tracked separately, not multiplied in.
 
-**A : B′ = 1.41** (midpoints). Prior sweep over every alternative choice (11664 combinations, Passes 12913-12914): median 3.51, 68% 1.39–9.04, 95% 0.60–21.92; A ahead in 91%.
+**A : B′ = 1.53** (midpoints). Prior sweep over every alternative choice (11664 combinations, Passes 12913-12914): median 3.51, 68% 1.39–9.04, 95% 0.60–21.92; A ahead in 91%.
 
 ## Expected information per experiment (A vs B′ only, at these odds)
 
 | experiment | bits |
 |---|---|
-| FCC-hh top partner to ~10 TeV | 0.98 |
-| broadband to 1.5 meV by ~2045 | 0.85 |
+| FCC-hh top partner to ~10 TeV | 0.97 |
+| broadband to 1.5 meV by ~2045 | 0.83 |
 | Belle II inclusive 50 ab-1 | 0.68 |
 | Belle II inclusive 10 ab-1 | 0.48 |
 | Belle II ~2.5 ab-1 by ~2030 (realistic luminosity, Pass 12961) | 0.25 |
 | haloscopes by ~2035 (A's m_a 44-451 ueV at PDG 2026 M_t; P(signal|A) ~ 0.43, Pass 12961) | 0.23 |
 | HL-LHC top-partner discovery | 0.03 |
 
-## Expected information per experiment (A, B′, C-DM; priors 0.31 / 0.22 / 0.47 from evidence midpoints)
+## Expected information per experiment (A, B′, C-DM; priors 0.31 / 0.20 / 0.48 from evidence midpoints)
 
 | experiment | bits |
 |---|---|
-| broadband to 1.5 meV by ~2045 | 0.80 |
-| FCC-hh top partner to ~10 TeV | 0.76 |
-| Belle II inclusive 50 ab-1 | 0.56 |
+| broadband to 1.5 meV by ~2045 | 0.81 |
+| FCC-hh top partner to ~10 TeV | 0.73 |
+| Belle II inclusive 50 ab-1 | 0.54 |
 | haloscopes by ~2035 (A's band) | 0.26 |
 | FCC-ee M_t inside C-DM band 172.50-172.85 (P|A,B' ~ 0.45 from today's M_t) | 0.24 |

@@ -10,6 +10,7 @@ A one-page operating sheet. When new data arrive, find the row below and update 
 | 12959 | post-JUNO global ordering fit (Δχ² 4.6 / 9.4): A's ordering factor 0.843–0.916 → 0.842–0.852 | a | 1.21 |
 | 12960 | PDG 2026 M_t = 172.60 ± 0.27 in **both** slope rows (A 1.395 → 1.540, B′ 0.0442 → 0.0419; A-variants follow; C-DM direct → PDG) | a, c | **1.41** |
 | 12961 | forecast rows only (haloscope P(signal\|A) 0.30 → 0.43; Belle II at realistic luminosity) | — | 1.41 |
+| 12971 | ACT DR6 lensing A_lens = 1.013 ± 0.023 (arXiv:2304.05202) on B′'s ULA second-DM branch, ×0.13–0.70 (previously forecast only) | a | **1.53** |
 
 **Saturated inputs** (can no longer move the ratio):
 - neutrino ordering: A's factor is at its normal-ordering-certain limit 0.842 (Pass 12960);

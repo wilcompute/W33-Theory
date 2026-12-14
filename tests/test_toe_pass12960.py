@@ -11,7 +11,7 @@ def test_slopes_and_ordering_limit():
 
 def test_flip_map():
     d = load("toe_pass12960_flip_map.json")
-    assert 1.3 < d["odds_now"] < 1.5
+    assert 1.3 < d["odds_now"] < 1.5  # flip map computed at 1.41 (Pass 12960)
     assert d["flip_map"]["haloscope null over A's band (P(signal|A) ~ 0.3)"]["odds_after"] < 1.05
     assert d["coverage_40_400_new"] > d["coverage_40_400_old"] and d["coverage_ALPHA_phaseI_40_80_new"] > 0.2
 
