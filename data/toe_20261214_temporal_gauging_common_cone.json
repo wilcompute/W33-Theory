@@ -1,0 +1,643 @@
+{
+  "temporal": {
+    "contexts": 40,
+    "outcomes": 360,
+    "identity_support_census": {
+      "3": 12,
+      "9": 27,
+      "1": 1
+    },
+    "tomography_eigenvalues": [
+      4,
+      40
+    ],
+    "T_wigner": [
+      [
+        0.04989986501236523,
+        -0.03256982376191916,
+        0.09378106986066505,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.03256982376191916,
+        0.09378106986066502,
+        0.04989986501236527,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.09378106986066505,
+        0.04989986501236527,
+        -0.032569823761919144,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.09378106986066509,
+        0.04989986501236522,
+        -0.03256982376191916,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.04989986501236522,
+        -0.03256982376191913,
+        0.09378106986066499,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -0.03256982376191916,
+        0.09378106986066499,
+        0.04989986501236527,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09378106986066509,
+        0.04989986501236524,
+        -0.03256982376191912
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.04989986501236524,
+        -0.0325698237619191,
+        0.09378106986066499
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.03256982376191912,
+        0.09378106986066499,
+        0.04989986501236529
+      ]
+    ],
+    "T_negativity": 0.2931284138572723,
+    "T_min": -0.03256982376191916,
+    "depolarizing_visibility_threshold": 0.2748645400763356,
+    "control_dephased_uniform": 0.1111111111111111,
+    "deterministic_assignments": 81,
+    "compatibility_constraint_rank": 36,
+    "reconstruction": "(sum of 40 affine-plane probabilities - 4)/36",
+    "T_negativity_exact": "(2 cos(pi/9)-1)/3",
+    "T_depolarizing_threshold_exact": "1/(6 cos(pi/9)-2)",
+    "repeated_T_visibility_0p9": [
+      {
+        "steps": 1,
+        "ideal_negativity": 0.2931284138572723,
+        "noisy_negativity": 0.2527044613604339
+      },
+      {
+        "steps": 2,
+        "ideal_negativity": 0.2931284138572723,
+        "noisy_negativity": 0.21632290411327948
+      },
+      {
+        "steps": 3,
+        "ideal_negativity": 5.551115123125783e-16,
+        "noisy_negativity": 2.220446049250313e-16
+      },
+      {
+        "steps": 4,
+        "ideal_negativity": 0.2931284138572725,
+        "noisy_negativity": 0.15411044122064543
+      },
+      {
+        "steps": 5,
+        "ideal_negativity": 0.2931284138572726,
+        "noisy_negativity": 0.12758828598746974
+      },
+      {
+        "steps": 6,
+        "ideal_negativity": 1.1102230246251565e-15,
+        "noisy_negativity": 2.220446049250313e-16
+      },
+      {
+        "steps": 7,
+        "ideal_negativity": 0.29312841385727295,
+        "noisy_negativity": 0.08223540053873968
+      },
+      {
+        "steps": 8,
+        "ideal_negativity": 0.29312841385727284,
+        "noisy_negativity": 0.06290074937375445
+      },
+      {
+        "steps": 9,
+        "ideal_negativity": 1.6653345369377348e-15,
+        "noisy_negativity": 3.3306690738754696e-16
+      }
+    ]
+  },
+  "common_frame": {
+    "directions": 16,
+    "plaquette_types": 120,
+    "metric": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.05,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.05,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.05
+      ]
+    ],
+    "leading_compound": [
+      [
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0025000000000000005,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0025000000000000005,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0025000000000000005
+      ]
+    ],
+    "electric_magnetic_ratio": 20,
+    "ring_determinant_ratios": [
+      1.0002021743458058,
+      1.0002484171920245,
+      1.0034074368673123,
+      1.0034074368673123
+    ],
+    "scope": "supplied independent plaquette auxiliary fields; leading weak curvature",
+    "finite_hopping": 0.1,
+    "volume_density": 89.73844586028024,
+    "ring_normalization_range": [
+      8.658045620323364,
+      9.467206644408858
+    ],
+    "all_120_ring_max_residual": 2.1418075104272238e-16,
+    "exact_action": "2 log(1 + kappa^4 density w_a w_b (2-Re tr U))"
+  },
+  "gauged_fractal": {
+    "twisted_sector_ranks": [
+      {
+        "holonomy": [
+          1,
+          1,
+          1
+        ],
+        "k": 9,
+        "even_ground_space": 9842
+      },
+      {
+        "holonomy": [
+          1,
+          1,
+          -1
+        ],
+        "k": 0,
+        "even_ground_space": 1
+      },
+      {
+        "holonomy": [
+          1,
+          -1,
+          1
+        ],
+        "k": 0,
+        "even_ground_space": 1
+      },
+      {
+        "holonomy": [
+          1,
+          -1,
+          -1
+        ],
+        "k": 0,
+        "even_ground_space": 1
+      },
+      {
+        "holonomy": [
+          -1,
+          1,
+          1
+        ],
+        "k": 0,
+        "even_ground_space": 1
+      },
+      {
+        "holonomy": [
+          -1,
+          1,
+          -1
+        ],
+        "k": 0,
+        "even_ground_space": 1
+      },
+      {
+        "holonomy": [
+          -1,
+          -1,
+          1
+        ],
+        "k": 0,
+        "even_ground_space": 1
+      },
+      {
+        "holonomy": [
+          -1,
+          -1,
+          -1
+        ],
+        "k": 0,
+        "even_ground_space": 1
+      }
+    ],
+    "total_gauged_GSD": 9849,
+    "mobile_orbit_fusion": "D tensor D = 1 + sign + D",
+    "scope": "flat C2 gauging of global inversion, not H27 gauge group",
+    "mixed_orbit_fusion": "D_q tensor D_r = D_(q+r) + D_(q-r)",
+    "generic_GSD_formula": "(3^(2L+3)+1)/2+7 for L=3^n, L>=9 local boxes"
+  },
+  "collective": {
+    "metric_hessian": [
+      1.1458333333333335,
+      0.8958333333333335,
+      1.3958333333333335
+    ],
+    "multiplicities": [
+      1,
+      2,
+      3
+    ],
+    "tilt_hessian": 0.475,
+    "aux_gap": 2.8284271247461903,
+    "response_weight": 1.2291666666666663,
+    "adiabatic_inertia": 0.15364583333333326,
+    "RPA_poles": [
+      1.9645989725150061,
+      1.836450113563623,
+      2.0625150312102587
+    ],
+    "scope": "homogeneous auxiliary Gaussian response, no bare metric kinetic term or spin2 constraints",
+    "full_nine_variable_hessian": [
+      [
+        0.9791666666666663,
+        0.08333333333333333,
+        0.08333333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.08333333333333333,
+        0.9791666666666663,
+        0.08333333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.08333333333333333,
+        0.08333333333333333,
+        0.9791666666666663,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.395833333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.7071067811865476
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.395833333333333,
+        0.0,
+        0.0,
+        -0.7071067811865476,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.395833333333333,
+        -0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.7071067811865476,
+        0.475,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.475,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.475
+      ]
+    ],
+    "full_eigenvalues": [
+      0.0916255154068038,
+      0.09162551540680386,
+      0.09162551540680386,
+      0.895833333333333,
+      0.8958333333333331,
+      1.145833333333333,
+      1.7792078179265292,
+      1.7792078179265292,
+      1.7792078179265292
+    ],
+    "full_ball_radius": 0.003,
+    "full_ball_hessian_lower": 0.04968866386411365,
+    "full_ball_boundary_gap": 2.2359898738851146e-07,
+    "full_determinant_remainder": 1.0469011725293133e-10,
+    "full_weak_hopping": 0.005,
+    "relaxed_tilt_metric_hessian_eigenvalues": [
+      0.34320175438596445,
+      0.34320175438596445,
+      0.34320175438596445,
+      0.895833333333333,
+      0.8958333333333331,
+      1.145833333333333
+    ],
+    "relaxed_tilt_response_poles": [
+      1.3214252058351452,
+      1.3214252058351452,
+      1.3214252058351452,
+      1.836450113563623,
+      1.8364501135636229,
+      1.9645989725150061
+    ]
+  },
+  "magic_injection": {
+    "phase_weight_enumerators": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        16,
+        24,
+        24
+      ],
+      [
+        60,
+        30,
+        30
+      ],
+      [
+        48,
+        64,
+        64
+      ],
+      [
+        64,
+        84,
+        84
+      ],
+      [
+        48,
+        24,
+        24
+      ],
+      [
+        6,
+        13,
+        13
+      ]
+    ],
+    "acceptance_polynomial": "81*p**6/8 - 81*p**5/2 + 135*p**4/2 - 60*p**3 + 30*p**2 - 8*p + 1",
+    "error_numerator": "-243*p**8/128 + 81*p**7/8 - 135*p**6/8 + 9*p**5 + 15*p**4/4 - 6*p**3 + 2*p**2",
+    "fixed_polynomial": "-p*(3*p - 2)*(81*p**6 + 54*p**5 - 972*p**4 + 1848*p**3 - 1488*p**2 + 544*p - 64)/128",
+    "fixed_points": [
+      0.0,
+      0.21100119130802245,
+      0.6666666666666666
+    ],
+    "corrections": [
+      {
+        "outcome": 0,
+        "quadratic_linear": [
+          0,
+          0
+        ],
+        "global_exponent": 0
+      },
+      {
+        "outcome": 1,
+        "quadratic_linear": [
+          2,
+          2
+        ],
+        "global_exponent": 8
+      },
+      {
+        "outcome": 2,
+        "quadratic_linear": [
+          1,
+          2
+        ],
+        "global_exponent": 1
+      }
+    ],
+    "gate_fault_census": {
+      "harmless": 6,
+      "measurement_flag": 162,
+      "data_residual": 72
+    },
+    "terminal_cats": [
+      {
+        "flag": 646,
+        "harmless": 34,
+        "local_residual": 90
+      },
+      {
+        "flag": 646,
+        "harmless": 34,
+        "local_residual": 90
+      }
+    ],
+    "online_locations": 47,
+    "raw_magic_projection_probability": 0.00411522633744856,
+    "scope": "ideal magic resource; actual noisy terminal cats leave local residual, not full noisy recursion",
+    "raw_uniform_Pauli_single_cases": 64,
+    "raw_uniform_Pauli_pair_cases": 1792,
+    "raw_uniform_Pauli_acceptance_linear": -5.999999999999997,
+    "raw_uniform_Pauli_conditional_infidelity_quadratic": 1.1250000000000007,
+    "offline_verified_plus": {
+      "locations": 285,
+      "preps": 76,
+      "gates": 141,
+      "readouts": 68,
+      "flags": 38,
+      "check_weights": [
+        6,
+        6,
+        8,
+        3,
+        4,
+        4,
+        3,
+        4
+      ],
+      "fault_census": {
+        "flag": 11140,
+        "harmless": 476,
+        "local_residual": 408
+      },
+      "weighted_numerator_over80": {
+        "flag": 20548,
+        "harmless": 1844,
+        "local_residual": 408
+      }
+    },
+    "offline_factory_locations": 668,
+    "full_factory_and_online_locations": 715,
+    "full_one_fault_scope": "independent Pauli locations, ideal classical processing, accepted output weight <=1 modulo A stabilizers; no ideal magic state",
+    "encoded_measurement_outcomes": 9,
+    "raw_Pauli_quadratic_exact": "9/8"
+  }
+}
