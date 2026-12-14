@@ -1,0 +1,266 @@
+{
+  "braid": {
+    "(3, 1)": {
+      "random_checks": 100
+    },
+    "(3, 2)": {
+      "random_checks": 100
+    },
+    "(5, 1)": {
+      "random_checks": 100
+    },
+    "(5, 2)": {
+      "random_checks": 100
+    }
+  },
+  "double": {
+    "(3, 1)": {
+      "dimensions": {
+        "1": 27,
+        "3": 78
+      },
+      "genus2": 26001,
+      "spin_exponents": {
+        "(1, 0)": 27,
+        "(3, 0)": 26,
+        "(3, 1)": 26,
+        "(3, 2)": 26
+      },
+      "torus": 105
+    },
+    "(3, 2)": {
+      "dimensions": {
+        "1": 243,
+        "3": 2160,
+        "9": 486
+      },
+      "genus2": 28874961,
+      "spin_exponents": {
+        "(1, 0)": 243,
+        "(3, 0)": 720,
+        "(3, 1)": 720,
+        "(3, 2)": 720,
+        "(9, 0)": 162,
+        "(9, 1)": 162,
+        "(9, 2)": 162
+      },
+      "torus": 2889
+    },
+    "(5, 1)": {
+      "dimensions": {
+        "1": 125,
+        "5": 620
+      },
+      "genus2": 2340625,
+      "spin_exponents": {
+        "(1, 0)": 125,
+        "(5, 0)": 124,
+        "(5, 1)": 124,
+        "(5, 2)": 124,
+        "(5, 3)": 124,
+        "(5, 4)": 124
+      },
+      "torus": 745
+    },
+    "(5, 2)": {
+      "dimensions": {
+        "1": 3125,
+        "5": 78000,
+        "25": 12500
+      },
+      "genus2": 61181640625,
+      "spin_exponents": {
+        "(1, 0)": 3125,
+        "(25, 0)": 2500,
+        "(25, 1)": 2500,
+        "(25, 2)": 2500,
+        "(25, 3)": 2500,
+        "(25, 4)": 2500,
+        "(5, 0)": 15600,
+        "(5, 1)": 15600,
+        "(5, 2)": 15600,
+        "(5, 3)": 15600,
+        "(5, 4)": 15600
+      },
+      "torus": 93625
+    }
+  },
+  "examples": [
+    {
+      "component_sum_rank": 0,
+      "components": 1,
+      "gauge_orbit": 1,
+      "pure_orbit": 9,
+      "rank": 2,
+      "strands": 3
+    },
+    {
+      "component_sum_rank": 0,
+      "components": 1,
+      "gauge_orbit": 3,
+      "pure_orbit": 27,
+      "rank": 2,
+      "strands": 4
+    },
+    {
+      "component_sum_rank": 0,
+      "components": 1,
+      "gauge_orbit": 9,
+      "pure_orbit": 81,
+      "rank": 2,
+      "strands": 5
+    }
+  ],
+  "maxwell": {
+    "cofactor_blocking_checks": 50,
+    "exact_charpoly_checks": 50,
+    "hostile_squared_speeds": [
+      5,
+      8
+    ],
+    "photon_blocked_cone": [
+      2,
+      2,
+      4
+    ],
+    "scalar_blocked_cone": [
+      2,
+      2,
+      5
+    ],
+    "twirled_squared_speeds": [
+      "35/4",
+      "35/4"
+    ]
+  },
+  "minimal_full_rank_closed": {
+    "(3, 1)": [
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 1,
+        "pure_orbit": 9,
+        "rank": 2,
+        "strands": 3
+      },
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 3,
+        "pure_orbit": 27,
+        "rank": 2,
+        "strands": 4
+      }
+    ],
+    "(3, 2)": [
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 1,
+        "pure_orbit": 81,
+        "rank": 4,
+        "strands": 5
+      },
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 3,
+        "pure_orbit": 243,
+        "rank": 4,
+        "strands": 6
+      }
+    ],
+    "(3, 3)": [
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 1,
+        "pure_orbit": 729,
+        "rank": 6,
+        "strands": 7
+      },
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 3,
+        "pure_orbit": 2187,
+        "rank": 6,
+        "strands": 8
+      }
+    ],
+    "(5, 1)": [
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 1,
+        "pure_orbit": 25,
+        "rank": 2,
+        "strands": 3
+      },
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 5,
+        "pure_orbit": 125,
+        "rank": 2,
+        "strands": 4
+      }
+    ],
+    "(5, 2)": [
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 1,
+        "pure_orbit": 625,
+        "rank": 4,
+        "strands": 5
+      },
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 5,
+        "pure_orbit": 3125,
+        "rank": 4,
+        "strands": 6
+      }
+    ],
+    "(5, 3)": [
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 1,
+        "pure_orbit": 15625,
+        "rank": 6,
+        "strands": 7
+      },
+      {
+        "component_sum_rank": 0,
+        "components": 1,
+        "gauge_orbit": 5,
+        "pure_orbit": 78125,
+        "rank": 6,
+        "strands": 8
+      }
+    ]
+  },
+  "twisted_rank_census": {
+    "(3, 1)": {
+      "0": 1,
+      "2": 26
+    },
+    "(3, 2)": {
+      "0": 1,
+      "2": 80,
+      "4": 162
+    },
+    "(5, 1)": {
+      "0": 1,
+      "2": 124
+    },
+    "(5, 2)": {
+      "0": 1,
+      "2": 624,
+      "4": 2500
+    }
+  }
+}
