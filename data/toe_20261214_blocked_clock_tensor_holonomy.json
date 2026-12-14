@@ -1,0 +1,409 @@
+{
+  "transfer": {
+    "mu": 23.14466042422262,
+    "sample_min_lambda": -0.13127177513070715,
+    "sample_max_lambda": 0.35366543909168635,
+    "B_zero_theta": 1.943153620418935,
+    "B_zero_cos": -0.36381219451897745,
+    "local_kernel_nonzero_offsets": 375,
+    "spatial_range": 2,
+    "coarse_temporal_range": 1,
+    "blocked_kernel": "A-2B^2/A*(1+cos q)",
+    "local_comparator": "A^2-2B^2*(1+cos q)",
+    "scope": "free scalar only, positive two-step transfer, zero eigenvalues at B=0; comparator preserves dispersion not original covariance"
+  },
+  "clock": {
+    "approximants": [
+      {
+        "p": 1,
+        "q": 2,
+        "prefix": 3,
+        "block_order": 3,
+        "clock_data_projective_period": 6
+      },
+      {
+        "p": 2,
+        "q": 3,
+        "prefix": 1,
+        "block_order": 3,
+        "clock_data_projective_period": 9
+      },
+      {
+        "p": 3,
+        "q": 5,
+        "prefix": 11,
+        "block_order": 3,
+        "clock_data_projective_period": 15
+      },
+      {
+        "p": 5,
+        "q": 8,
+        "prefix": 6,
+        "block_order": 9,
+        "clock_data_projective_period": 72
+      },
+      {
+        "p": 8,
+        "q": 13,
+        "prefix": 32,
+        "block_order": 3,
+        "clock_data_projective_period": 39
+      },
+      {
+        "p": 13,
+        "q": 21,
+        "prefix": 19,
+        "block_order": 3,
+        "clock_data_projective_period": 63
+      },
+      {
+        "p": 21,
+        "q": 34,
+        "prefix": 87,
+        "block_order": 3,
+        "clock_data_projective_period": 102
+      },
+      {
+        "p": 34,
+        "q": 55,
+        "prefix": 53,
+        "block_order": 9,
+        "clock_data_projective_period": 495
+      },
+      {
+        "p": 55,
+        "q": 89,
+        "prefix": 231,
+        "block_order": 3,
+        "clock_data_projective_period": 267
+      },
+      {
+        "p": 89,
+        "q": 144,
+        "prefix": 142,
+        "block_order": 3,
+        "clock_data_projective_period": 432
+      },
+      {
+        "p": 144,
+        "q": 233,
+        "prefix": 608,
+        "block_order": 3,
+        "clock_data_projective_period": 699
+      },
+      {
+        "p": 233,
+        "q": 377,
+        "prefix": 375,
+        "block_order": 9,
+        "clock_data_projective_period": 3393
+      },
+      {
+        "p": 377,
+        "q": 610,
+        "prefix": 1595,
+        "block_order": 3,
+        "clock_data_projective_period": 1830
+      },
+      {
+        "p": 610,
+        "q": 987,
+        "prefix": 985,
+        "block_order": 3,
+        "clock_data_projective_period": 2961
+      },
+      {
+        "p": 987,
+        "q": 1597,
+        "prefix": 4179,
+        "block_order": 3,
+        "clock_data_projective_period": 4791
+      }
+    ],
+    "irrational_phase_mean_negativity": 0.21799556208845877,
+    "quadrature_mean": 0.2179955619946125,
+    "maximum_grid": 0.2931284137861821,
+    "scope": "fixed reversible clock initialized in a basis state, rational approximants periodic; continuous-valued autonomous phase resource not a time crystal"
+  },
+  "tensor_gauge": {
+    "ranks": [
+      {
+        "L": 1,
+        "sites": 1,
+        "k": 6,
+        "rank_G": 0,
+        "rank_C": 0,
+        "kernel_G": 3,
+        "cokernel_C": 1
+      },
+      {
+        "L": 2,
+        "sites": 8,
+        "k": 20,
+        "rank_G": 21,
+        "rank_C": 7,
+        "kernel_G": 3,
+        "cokernel_C": 1
+      },
+      {
+        "L": 3,
+        "sites": 27,
+        "k": 64,
+        "rank_G": 75,
+        "rank_C": 23,
+        "kernel_G": 6,
+        "cokernel_C": 4
+      },
+      {
+        "L": 4,
+        "sites": 64,
+        "k": 132,
+        "rank_G": 189,
+        "rank_C": 63,
+        "kernel_G": 3,
+        "cokernel_C": 1
+      },
+      {
+        "L": 6,
+        "sites": 216,
+        "k": 442,
+        "rank_G": 642,
+        "rank_C": 212,
+        "kernel_G": 6,
+        "cokernel_C": 4
+      }
+    ],
+    "logical_dimension": "2 L^3 + 4 + 6*[3 divides L]",
+    "local_X_logical_weight": 4,
+    "forward_bracket_nonzero_basis_jacobi_count": 30,
+    "scope": "exact finite-field CSS gauge redundancy, extensive local logicals, not massless gravitational Hamiltonian"
+  },
+  "higher_holonomy": {
+    "sectors": [
+      {
+        "layers": 3,
+        "sectors": [
+          {
+            "m": 1,
+            "g": 1,
+            "count": 24
+          },
+          {
+            "m": 2,
+            "g": 1,
+            "count": 2
+          },
+          {
+            "m": 3,
+            "g": 3,
+            "count": 1
+          }
+        ],
+        "GSD": {
+          "3": "2541875906025",
+          "9": "381520424479647535335965066265"
+        }
+      },
+      {
+        "layers": 9,
+        "sectors": [
+          {
+            "m": 1,
+            "g": 1,
+            "count": 648
+          },
+          {
+            "m": 2,
+            "g": 1,
+            "count": 54
+          },
+          {
+            "m": 3,
+            "g": 3,
+            "count": 24
+          },
+          {
+            "m": 6,
+            "g": 3,
+            "count": 2
+          },
+          {
+            "m": 9,
+            "g": 9,
+            "count": 1
+          }
+        ],
+        "GSD": {
+          "3": "49269609804781975095208404279985555467",
+          "9": "166599860176309800046026634524986248338387270415443319212190064058920611355194770941363547"
+        }
+      },
+      {
+        "layers": 27,
+        "sectors": [
+          {
+            "m": 1,
+            "g": 1,
+            "count": 17496
+          },
+          {
+            "m": 2,
+            "g": 1,
+            "count": 1458
+          },
+          {
+            "m": 3,
+            "g": 3,
+            "count": 648
+          },
+          {
+            "m": 6,
+            "g": 3,
+            "count": 54
+          },
+          {
+            "m": 9,
+            "g": 9,
+            "count": 24
+          },
+          {
+            "m": 18,
+            "g": 9,
+            "count": 2
+          },
+          {
+            "m": 27,
+            "g": 27,
+            "count": 1
+          }
+        ],
+        "GSD": {
+          "3": "3229246017998554007515224836513361914702373052027103765029354165427917012076145297330190760365324070709196979112225",
+          "9": "124849745640593184256214502788000232711984346194239284918599169775251467106591187580476305077269760425041524851815824603780459743356149062088461418068319368794075618359984765362353919570667111424243550532738790594096902742816952934482928516244736015056717467400687826385"
+        }
+      }
+    ],
+    "direct_L3_r9": [
+      {
+        "t": [
+          1,
+          0,
+          0
+        ],
+        "k": 9,
+        "fixed": 9
+      },
+      {
+        "t": [
+          1,
+          2,
+          1
+        ],
+        "k": 15,
+        "fixed": 9
+      },
+      {
+        "t": [
+          3,
+          6,
+          3
+        ],
+        "k": 45,
+        "fixed": 9
+      }
+    ],
+    "mobile_quotients": [
+      {
+        "layers": 3,
+        "quotient_order": "27",
+        "nilpotency_class": 2,
+        "lower_central_log3": [
+          1,
+          0
+        ]
+      },
+      {
+        "layers": 9,
+        "quotient_order": "59049",
+        "nilpotency_class": 8,
+        "lower_central_log3": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "layers": 27,
+        "quotient_order": "68630377364883",
+        "nilpotency_class": 26,
+        "lower_central_log3": [
+          25,
+          24,
+          23,
+          22,
+          21,
+          20,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "scope": "equivariant prior RG plus reduced complexes; flat electric orbit monodromy under linked cyclic symmetry flux, no full nonflat braiding/energy barrier"
+  },
+  "erasure": {
+    "decode_SUM_gates": 2,
+    "reencode_SUM_gates": 3,
+    "fresh_ancillas": 2,
+    "acceptance": "-81*p**3/64 + 27*p**2/8 - 3*p + 1",
+    "harmless": "-63*p**3/64 + 3*p**2 - 3*p + 1",
+    "accepted_error": "-9*p**3/32 + 3*p**2/8",
+    "single_erasure_logical_error": "-9*p**2/8 + 2*p",
+    "weight_counts": {
+      "(0, 'harmless')": 1,
+      "(2, 'bad')": 24,
+      "(3, 'harmless')": 8,
+      "(3, 'bad')": 48
+    },
+    "pure_erasure_threshold": 0.5,
+    "pure_unlocated_initial_separatrix_numeric": 0.17469015604450178,
+    "contraction": "D_next <= 3D/4+3D^2",
+    "scope": "ideal decoder, independent known erasures and conditional uniform Pauli, no noisy recursive recovery threshold"
+  },
+  "input_rectangle": {
+    "input_input": "3/8",
+    "input_online": "15/32",
+    "input_converter": "27/160",
+    "input_storage": "3/16",
+    "input_gate_mixed": "51/80",
+    "actual_boundary_single_fault_rejection": "1939/40",
+    "actual_boundary_single_fault_clean": "127/40",
+    "actual_boundary_single_fault_local": "27/20",
+    "actual_boundary_input_online_nonlocal_or_wrong_clifford": "15/32",
+    "actual_boundary_input_input_nonlocal_or_wrong_clifford": "3/8",
+    "independent_statevector_pairs": 576,
+    "scope": "specified incoming independent physical Pauli locations; actual noisy checks leave local residual; ideal final diagnostic required for exact infidelity coefficients; no full concatenated exRec"
+  }
+}
