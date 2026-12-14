@@ -22,9 +22,9 @@ Roughly half of the question is resolved by ~2041.
 - **Magnetic flavour** (both tracks, 12953–12958): masses yes, mixing no. Every completion has P ≤ 0.015 against FN 0.20. Paused with a pre-registered evidence rule (`MAGNETIC_FLAVOUR_VERDICT.md`).
 - **Finite-unification top closure** (12948–12952): M_t = 172.68 ± 0.30 (0.2σ from PDG 2026), but b–τ fails. Root cause: tan β = 1 versus the tan β ~ 50 that finite models need. Paused.
 
-## 3. Flag manifold SU(3)/T²: perturbatively closed (Pass 12972)
+## 3. Flag manifold SU(3)/T²: perturbatively closed, non-perturbatively open (Passes 12972–12973)
 
-The alternative-hypercharge solutions carry massless Q = ±½ doublets that no SM-singlet vev can lift (block-sum theorem; box-3 search with control). Only a non-perturbative escape remains.
+The alternative-hypercharge solutions carry massless Q = ±½ doublets that no SM-singlet vev can lift (block-sum theorem; box-3 search with control). Worldsheet instantons could lift them to 10⁶–10¹⁵ GeV (plausible, not derived). The flag is the unique three-family homogeneous nearly-Kähler manifold.
 
 ### History
 

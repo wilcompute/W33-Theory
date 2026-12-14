@@ -10,7 +10,9 @@
 >
 > **Pass 12972 update:** every alternative-embedding three-family solution up to box 3 (336) carries net Y = 0 doublets with **electric charge ±½**. A block-sum theorem forbids any SM-singlet mass term at any order. The perturbative spectrum therefore has massless fractional charges and is excluded.
 >
-> **Status: PERTURBATIVELY CLOSED** (both embeddings); only a non-perturbative lifting of the Y = 0 doublets would reopen it. Excluded: Wilson lines, standard-embedding flux, and level-1 adjoint Higgs. Open: alternative-embedding line-bundle sums S(U(1)⁶) on SU(3)/T².
+> **Pass 12973 update:** worldsheet instantons (A ≈ 2π(R M_s)²) would give the Y = 0 doublets masses of ~10⁶–10¹⁵ GeV for R M_s = 0.8–2, far above collider bounds. That is quantitatively plausible but not derived. The flag is the unique three-family homogeneous nearly-Kähler manifold (generations 1, 0, 2, 3 for S⁶, S³ × S³, CP³, F₁,₂).
+>
+> **Status: PERTURBATIVELY CLOSED, NON-PERTURBATIVELY OPEN** (instanton lifting of the fractional-charge doublets, conditional on the D·D operator being generated). Excluded: Wilson lines, standard-embedding flux, and level-1 adjoint Higgs. Open: alternative-embedding line-bundle sums S(U(1)⁶) on SU(3)/T².
 
 Claude track, 2026-12-14. **Route:** perturbative heterotic E₈ × E₈ on the nearly-Kähler flag manifold SU(3)/T², with homogeneous gauge bundles.
 
