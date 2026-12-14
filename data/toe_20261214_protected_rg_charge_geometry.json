@@ -1,0 +1,505 @@
+{
+  "gauge_planes": {
+    "1": 34,
+    "2": 6
+  },
+  "protected_invariant": 0,
+  "transitions": {
+    "3": 4,
+    "6": 4,
+    "9": 4,
+    "12": 4
+  },
+  "replica_QCA": true,
+  "barrier_state_table": [
+    {
+      "corners": [
+        0,
+        0,
+        0
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        0,
+        0,
+        1
+      ],
+      "base": 3,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        0,
+        0,
+        2
+      ],
+      "base": 2,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        0,
+        1,
+        0
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        0,
+        1,
+        1
+      ],
+      "base": 3,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        0,
+        1,
+        2
+      ],
+      "base": 2,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        0,
+        2,
+        0
+      ],
+      "base": 2,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        0,
+        2,
+        1
+      ],
+      "base": 2,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        0,
+        2,
+        2
+      ],
+      "base": 2,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        1,
+        0,
+        0
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        1,
+        0,
+        1
+      ],
+      "base": 3,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        1,
+        0,
+        2
+      ],
+      "base": 2,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        1,
+        1,
+        0
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        1,
+        1,
+        1
+      ],
+      "base": 3,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        1,
+        1,
+        2
+      ],
+      "base": 3,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        1,
+        2,
+        0
+      ],
+      "base": 2,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        1,
+        2,
+        1
+      ],
+      "base": 3,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        1,
+        2,
+        2
+      ],
+      "base": 3,
+      "level1": 6,
+      "level2": 8
+    },
+    {
+      "corners": [
+        2,
+        0,
+        0
+      ],
+      "base": 2,
+      "level1": 4,
+      "level2": 6
+    },
+    {
+      "corners": [
+        2,
+        0,
+        1
+      ],
+      "base": 2,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        2,
+        0,
+        2
+      ],
+      "base": 2,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        2,
+        1,
+        0
+      ],
+      "base": 2,
+      "level1": 4,
+      "level2": 6
+    },
+    {
+      "corners": [
+        2,
+        1,
+        1
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        2,
+        1,
+        2
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        2,
+        2,
+        0
+      ],
+      "base": 2,
+      "level1": 4,
+      "level2": 6
+    },
+    {
+      "corners": [
+        2,
+        2,
+        1
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    },
+    {
+      "corners": [
+        2,
+        2,
+        2
+      ],
+      "base": 3,
+      "level1": 5,
+      "level2": 7
+    }
+  ],
+  "barrier_formula": "3+2n for this path",
+  "distance_L3": 6,
+  "syndrome_pairs": 5833,
+  "syndrome_triples": 198432,
+  "charge_module_RG_rank": 3,
+  "cartier": [
+    {
+      "d": 1,
+      "observable": "trace",
+      "states": 12,
+      "polynomial": "(z - 8)*(z - 3)*(z - 1)",
+      "counts": [
+        1,
+        9,
+        59,
+        417,
+        3155,
+        24681,
+        195755,
+        1560945,
+        12472259,
+        99732153,
+        797719451,
+        6381342273
+      ],
+      "certificate_steps": 12
+    },
+    {
+      "d": 1,
+      "observable": "off",
+      "states": 14,
+      "polynomial": "(z - 9)*(z - 3)*(z + 1)",
+      "counts": [
+        0,
+        4,
+        50,
+        490,
+        4532,
+        41152,
+        371462,
+        3346438,
+        30127784,
+        271179580,
+        2440704794,
+        21966608866
+      ],
+      "certificate_steps": 14
+    },
+    {
+      "d": 2,
+      "observable": "trace",
+      "states": 76,
+      "polynomial": "z*(z - 3)*(z - 1)**2*(z**3 - 30*z**2 + 185*z + 252)",
+      "counts": [
+        1,
+        18,
+        295,
+        5516,
+        110361,
+        2228038,
+        45066923,
+        912100608,
+        18464434333,
+        373838326394,
+        7569382390191,
+        153268350759796
+      ],
+      "certificate_steps": 76
+    },
+    {
+      "d": 2,
+      "observable": "off",
+      "states": 53,
+      "polynomial": "(z - 5)*(z**2 - 9*z + 2)*(z**3 - 30*z**2 + 185*z + 252)",
+      "counts": [
+        0,
+        6,
+        192,
+        4590,
+        99360,
+        2069958,
+        42435024,
+        863926062,
+        17535423504,
+        355451764518,
+        7200986605920,
+        145845018606126
+      ],
+      "certificate_steps": 53
+    },
+    {
+      "d": 3,
+      "observable": "trace",
+      "states": 43,
+      "polynomial": "(z - 33)*(z - 3)*(z - 1)",
+      "counts": [
+        1,
+        26,
+        743,
+        24080,
+        793229,
+        26172230,
+        863670515,
+        28501087676,
+        940535775257,
+        31037680229234,
+        1024243446501887,
+        33800033731373672
+      ],
+      "certificate_steps": 43
+    },
+    {
+      "d": 3,
+      "observable": "off",
+      "states": 33,
+      "polynomial": "(z - 33)*(z - 19)",
+      "counts": [
+        0,
+        7,
+        364,
+        14539,
+        527800,
+        18329647,
+        622211044,
+        20862285619,
+        694712527600,
+        23044398352087,
+        762723959503324,
+        25212808127414299
+      ],
+      "certificate_steps": 33
+    }
+  ],
+  "cat_faults": [
+    {
+      "w": 3,
+      "kind": "SUM",
+      "counts": {
+        "accepted_clean_mod_stabilizer": 232,
+        "flag": 564,
+        "accepted_single_site": 564
+      },
+      "gates": 9
+    },
+    {
+      "w": 3,
+      "kind": "CZ",
+      "counts": {
+        "accepted_clean_mod_stabilizer": 232,
+        "flag": 564,
+        "accepted_single_site": 564
+      },
+      "gates": 9
+    },
+    {
+      "w": 4,
+      "kind": "SUM",
+      "counts": {
+        "accepted_clean_mod_stabilizer": 384,
+        "flag": 978,
+        "accepted_single_site": 910
+      },
+      "gates": 13
+    },
+    {
+      "w": 4,
+      "kind": "CZ",
+      "counts": {
+        "accepted_clean_mod_stabilizer": 384,
+        "flag": 978,
+        "accepted_single_site": 910
+      },
+      "gates": 13
+    }
+  ],
+  "encoded_Bell_labels": 81,
+  "Bell_gate_faults": {
+    "harmless": 24,
+    "flag": 216
+  },
+  "Bell_only_gate_threshold_lower_bound": 0.1933333333333333,
+  "Yang_monopole_c2": -1,
+  "Berry_phase_torus_curvature_norms": [
+    0.16666666666666663,
+    0.16666666666666663,
+    0.16666666666666666,
+    0.16666666666666655,
+    0.16666666666666663,
+    0.16666666666666663
+  ],
+  "Bell_resource_check_weights": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+  ],
+  "coin_metric_Hessian_eigenvalues": [
+    -1.4696068050439195e-16,
+    -2.04148574105047e-32,
+    1.4696068050439195e-16,
+    2.6666666666666634,
+    2.666666666666664,
+    2.6666666666666656,
+    2.666666666666667,
+    2.6666666666666674
+  ],
+  "Yang_monopole_north_cone_rank": 1,
+  "coin_sigma_model_mass_squared_units_lambda_over_kappa": [
+    0,
+    0,
+    0,
+    1.3333333333333333,
+    1.3333333333333333,
+    1.3333333333333333,
+    1.3333333333333333,
+    1.3333333333333333
+  ]
+}
