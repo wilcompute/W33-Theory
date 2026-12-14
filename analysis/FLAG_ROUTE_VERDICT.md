@@ -1,5 +1,11 @@
 # Flag-manifold three-family route: one-page verdict (Passes 12961–12968 with parallel 5ee4dc8e4, fd8bcede5, 85c9e5b7f)
 
+> **CORRECTION (Pass 12969): the "closed" verdict below is an over-read.** The lemmas of Passes 12964, 12965 and 12968 assume the **standard** embedding of hypercharge, Y ∈ SU(5)_GUT ⊂ E₈ (Y ∝ (1,1,1,1,1,−5) in the SU(6) commuting with SU(3) × SU(2)); that is where C(SM) = u(1)_Y ⊕ su(5)′ comes from.
+>
+> [arXiv:1411.0034](https://ar5iv.labs.arxiv.org/html/1411.0034) uses E₈ ⊃ SU(3) × SU(2) × SU(6), structure group S(U(n₁) × … × U(n_f)) ⊂ SU(6), and **alternative** hypercharge vectors y with unification normalisation Σn_a y_a² ≈ 10/3. Its massless-hypercharge condition Σ_a y_a c₁(U_a) = 0 (their eq. 3.3) is the same flux-⊥-Y condition used here, yet E₈ breaks **directly** to SM × U(1)s, because y is not the standard direction. Their no-go on Calabi–Yau comes from **index conditions**, which on the flag manifold collapse to a single cubic (Pass 12963).
+>
+> **Status: REOPENED.** Excluded: Wilson lines, standard-embedding flux, and level-1 adjoint Higgs. Open: alternative-embedding line-bundle sums S(U(1)⁶) on SU(3)/T².
+
 Claude track, 2026-12-14. **Route:** perturbative heterotic E₈ × E₈ on the nearly-Kähler flag manifold SU(3)/T², with homogeneous gauge bundles.
 
 ## What works
@@ -37,4 +43,4 @@ The flag manifold gives a genuine, protected three-family **E₆** theory. Withi
 - (ii) Higher-level or non-perturbative (F-theory-like, five-brane) constructions.
 - (iii) Accepting a 4D E₆ field theory below the compactification scale with 351′/78 Higgs from elsewhere. That is the parallel track's 4D model, whose light-adjoint unification fix holds at two loops (Pass 12967) and requires λ_T ≲ 0.06 to keep λ(μ₀) = 0 (Pass 12968).
 
-**Decision:** the flag route is **closed on the Claude track** unless one of escapes (i)–(ii) is constructed explicitly. The 4D E₆ model (iii) remains a phenomenological comparator, not a derived TOE.
+**Decision (superseded, Pass 12969):** ~~closed unless (i)–(ii) are constructed~~. Escape (i) is the published framework of 1411.0034 (alternative y-embeddings). The flag route is reopened pending the S(U(1)⁶) index search on SU(3)/T². The 4D E₆ model (iii) remains a phenomenological comparator, not a derived TOE.

@@ -1,0 +1,37 @@
+# Claude track — front page (as of Pass 12969, 2026-12-14)
+
+**Programme:** the Higgs quartic zero λ(μ₀) = 0 at μ₀ ≈ 4.9·10¹⁰ GeV (PDG 2026 M_t = 172.60 ± 0.27), and the competing completions that explain it.
+
+## 1. The model ledger (`analysis/toe_ledger.py`, `TOE_LEDGER.md`, `LEDGER_DECISION_SCHEDULE.md`)
+
+- **A** (axion, f_a ~ μ₀) : **B′** (micron dark dimension + vectorlike top) = **1.41**. No robust preference.
+- **History under the change policy:** 1.27 → 1.21 (post-JUNO ordering, 12959) → 1.41 (consistent PDG 2026 M_t rows, 12960).
+- **Saturated inputs:** neutrino ordering and α_s.
+- **Decision schedule:**
+
+| test | when | effect on A : B′ |
+|---|---|---|
+| Belle II null at ~1–1.5 ab⁻¹ | ~2027–28 | → 1.9–2.1 (Pass 12969) |
+| Belle II at ~2.5 ab⁻¹ | ~2030 | first decisive test, aimed at B′ |
+| haloscopes (A's axion 44–451 μeV, 95% inside MADMAX/ALPHA) | 2030s | a null over the band → ~1.0 |
+
+Roughly half of the question is resolved by ~2041.
+
+## 2. Closed branches
+
+- **Magnetic flavour** (both tracks, 12953–12958): masses yes, mixing no. Every completion has P ≤ 0.015 against FN 0.20. Paused with a pre-registered evidence rule (`MAGNETIC_FLAVOUR_VERDICT.md`).
+- **Finite-unification top closure** (12948–12952): M_t = 172.68 ± 0.30 (0.2σ from PDG 2026), but b–τ fails. Root cause: tan β = 1 versus the tan β ~ 50 that finite models need. Paused.
+
+## 3. Reopened branch: the flag manifold SU(3)/T² (with parallel 5ee4dc8e4, fd8bcede5, 85c9e5b7f)
+
+- **Works:** three protected families; one-bundle sums with c₂ ≠ 0 that escape the parallel Yukawa sum rule and the E₈ unwinding; effective anomaly class; nearly-Kähler instantons (argued).
+- **Excluded:** Wilson lines, standard-embedding flux, level-1 adjoint Higgs.
+- **Reopened (Pass 12969):** alternative E₈ hypercharge embeddings (arXiv:1411.0034), where massless Y and direct E₈ → SM breaking coexist. **Next computation:** the S(U(1)⁶) line-bundle index search on the flag.
+- **4D comparator (parallel E₆ model):** light octet + triplet fix unification at two loops (−5.14 → −0.71). It needs λ_T ≲ 0.06 to keep λ(μ₀) = 0, gives τ_p ≈ 8·10³⁵ yr, and carries four tunings.
+
+## 4. Lessons recorded this session (memory)
+
+- A no-go lemma's scope must list its fixed embedding choices (12969).
+- A cross-check must be independent.
+- Grep for the result, not the topic.
+- A clean zero needs a second source.
