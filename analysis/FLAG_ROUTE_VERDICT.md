@@ -4,6 +4,8 @@
 >
 > [arXiv:1411.0034](https://ar5iv.labs.arxiv.org/html/1411.0034) uses E₈ ⊃ SU(3) × SU(2) × SU(6), structure group S(U(n₁) × … × U(n_f)) ⊂ SU(6), and **alternative** hypercharge vectors y with unification normalisation Σn_a y_a² ≈ 10/3. Its massless-hypercharge condition Σ_a y_a c₁(U_a) = 0 (their eq. 3.3) is the same flux-⊥-Y condition used here, yet E₈ breaks **directly** to SM × U(1)s, because y is not the standard direction. Their no-go on Calabi–Yau comes from **index conditions**, which on the flag manifold collapse to a single cubic (Pass 12963).
 >
+> **Pass 12970 update:** the exact-normalisation alternative embedding Y = (−2,−2,−2,1,1,4)/6 gives 24 configurations (|p|,|q| ≤ 2) with exactly three chiral SM families and massless Y. The only leftover is (1,2,0) doublets, chiral under two extra U(1)′s and vectorlike under the SM. Tree-level Yukawas are allowed.
+>
 > **Status: REOPENED.** Excluded: Wilson lines, standard-embedding flux, and level-1 adjoint Higgs. Open: alternative-embedding line-bundle sums S(U(1)⁶) on SU(3)/T².
 
 Claude track, 2026-12-14. **Route:** perturbative heterotic E₈ × E₈ on the nearly-Kähler flag manifold SU(3)/T², with homogeneous gauge bundles.
