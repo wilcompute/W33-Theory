@@ -29,6 +29,7 @@ This file is maintained by the Claude track. The other track is welcome to corre
 | flag Yukawa sum rule + E₈ unwinding (fd8bcede5, 85c9e5b7f) | line-bundle sum search (12965) | both no-gos are specific to the cyclic-root bundle (unique c₂ = 0 sum); 18 one-bundle three-family sums with c₂ ≠ 0 evade both; Yukawas then dim-5; anomaly effectivity open |
 | parallel massless (8,1)₀+(1,3)₀ of the renormalizable E₆ vacuum (b70f7d2fe §1) | one-loop unification with SUSY at μ₀ (12966) | kept light (triplet at μ₀, octet ~3e13) they cut our mismatch −6.2 → −0.8 at M_GUT ≥ 1e16: lift them only partially |
 | parallel 27+351′+78 E₆ breaking on the heterotic flag (12967) | level-1 zero-mode content | 351′ and chiral 78 absent (b₁ = 0): the 4D breaking and the light-adjoint unification fix (−5.14 → −0.71 at two loops) live only in the 4D model; flag E₆→SM needs a non-abelian direct-breaking bundle |
+| flag route overall (5ee4dc8e4 … 85c9e5b7f; 12961–12968) | verdict | C_E₈(SM) = u(1)_Y ⊕ su(5)′: no structure group gives SM with massless Y; flag route closed (FLAG_ROUTE_VERDICT.md); 4D E₆ comparator needs λ_T ≲ 0.06 |
 
 ## Parallel-track readings of Claude-track results (as recorded in their notes)
 
