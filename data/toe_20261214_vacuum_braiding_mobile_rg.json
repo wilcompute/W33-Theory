@@ -1,0 +1,2150 @@
+{
+  "vacuum": {
+    "q": 0.11525487805302362,
+    "beta": 0.3394920883511479,
+    "potential": -1.0033075705416137,
+    "critical_q": 0.17157287525381,
+    "certified_q_interval": [
+      0.08,
+      0.15
+    ],
+    "remainder_bound": 1.3706140350877198e-06,
+    "outside_gap": 0.00024152044247549576,
+    "auxiliary_mass": 1,
+    "auxiliary_coupling_squared": 2,
+    "relative_strength": 1.25,
+    "old_tracefree_diagonal_hessian": -0.17246357762572448,
+    "stable_local_metric": {
+      "q": 0.05,
+      "beta": 0.22360679774997896,
+      "auxiliary_strength": 0.10429825022501578,
+      "coupling_squared": 20.0,
+      "radius": 0.02,
+      "hessian_lower": 0.6017254309260649,
+      "boundary_gap": 0.00012034508618521298,
+      "remainder_bound": 1.096491228070176e-06
+    }
+  },
+  "gauge": {
+    "area_moments": {
+      "4": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          32,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          32
+        ]
+      ],
+      "6": [
+        [
+          480,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          480,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          480,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          960,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          960,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          960
+        ]
+      ]
+    },
+    "electric_to_magnetic_leading": "10*kappa^2*lambda^2",
+    "convergence_bound_ratio": 2.5,
+    "required_metric_ratio_min": 5.828427124746187,
+    "eight_step_words": 2520,
+    "eight_step_area_types": 85,
+    "eight_step_moment": [
+      [
+        -0.42240663000000583,
+        -3.122502256758253e-16,
+        -1.1102230246251565e-16
+      ],
+      [
+        -3.122502256758253e-16,
+        -0.42240663000000567,
+        -5.551115123125783e-17
+      ],
+      [
+        -1.1102230246251565e-16,
+        -5.551115123125783e-17,
+        -0.42240663000000717
+      ]
+    ],
+    "eight_step_derivatives": [
+      [
+        [
+          -31.29904402068839,
+          -2.0816681711721685e-12,
+          -2.42861286636753e-12
+        ],
+        [
+          -2.0816681711721685e-12,
+          -26.22149201855217,
+          7.979727989493313e-12
+        ],
+        [
+          -2.42861286636753e-12,
+          7.979727989493313e-12,
+          -26.22149201861046
+        ]
+      ],
+      [
+        [
+          -2.775557561562891e-12,
+          7.468704001140427,
+          2.42861286636753e-12
+        ],
+        [
+          7.468704001140427,
+          1.4432899320127035e-10,
+          0.0
+        ],
+        [
+          2.42861286636753e-12,
+          0.0,
+          9.992007221626408e-11
+        ]
+      ],
+      [
+        [
+          3.0531133177191805e-11,
+          -3.816391647148976e-12,
+          7.468704001164366
+        ],
+        [
+          -3.816391647148976e-12,
+          -2.2204460492503128e-11,
+          -7.632783294297951e-12
+        ],
+        [
+          7.468704001164366,
+          -7.632783294297951e-12,
+          2.775557561562891e-11
+        ]
+      ],
+      [
+        [
+          -26.221492018729805,
+          -7.632783294297951e-12,
+          1.5612511283791262e-12
+        ],
+        [
+          -7.632783294297951e-12,
+          -31.299044021160235,
+          4.163336342344337e-12
+        ],
+        [
+          1.5612511283791262e-12,
+          4.163336342344337e-12,
+          -26.221492018735358
+        ]
+      ],
+      [
+        [
+          -5.828670879282072e-11,
+          2.42861286636753e-12,
+          1.474514954580286e-11
+        ],
+        [
+          2.42861286636753e-12,
+          5.551115123125782e-12,
+          7.468704001127937
+        ],
+        [
+          1.474514954580286e-11,
+          7.468704001127937,
+          -1.1102230246251564e-11
+        ]
+      ],
+      [
+        [
+          -26.221492018604906,
+          -3.4694469519536138e-12,
+          6.9388939039072276e-12
+        ],
+        [
+          -3.4694469519536138e-12,
+          -26.221492018624335,
+          -1.3877787807814455e-12
+        ],
+        [
+          6.9388939039072276e-12,
+          -1.3877787807814455e-12,
+          -31.299044020879904
+        ]
+      ]
+    ],
+    "shear_sign": "positive; minimal Maxwell negative"
+  },
+  "mobile_RG": {
+    "blocks": [
+      {
+        "residue": [
+          0,
+          0,
+          0
+        ],
+        "dimensions": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "matrices": [
+          "Matrix([[G, F]])",
+          "Matrix([[-F], [G]])",
+          "Matrix(1, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 2,
+            "pivot": [
+              1,
+              2
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0",
+              "-U"
+            ],
+            "column_coefficients": [
+              "-G",
+              "0"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "-U"
+            ],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          0,
+          0,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "F*U",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          0,
+          0,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "F*U",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          0,
+          1,
+          0
+        ],
+        "dimensions": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "matrices": [
+          "Matrix([[G, U, F]])",
+          "Matrix([[-U, -F, 0], [G, 0, -F], [0, G, U]])",
+          "Matrix([[F], [-U], [G]])"
+        ],
+        "operations": []
+      },
+      {
+        "residue": [
+          0,
+          1,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          0,
+          1,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          0,
+          2,
+          0
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              2
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G",
+              "U"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "U",
+              "0"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": -1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "-G"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          0,
+          2,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          0,
+          2,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "U"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          0,
+          0
+        ],
+        "dimensions": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "matrices": [
+          "Matrix([[G, F]])",
+          "Matrix([[-F], [G]])",
+          "Matrix(1, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 2,
+            "pivot": [
+              1,
+              2
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0",
+              "-1"
+            ],
+            "column_coefficients": [
+              "-G",
+              "0"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "-1"
+            ],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          0,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "F",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          0,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "F",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          1,
+          0
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "F",
+              "0"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          1,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          1,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          2,
+          0
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          2,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          1,
+          2,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          0,
+          0
+        ],
+        "dimensions": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "matrices": [
+          "Matrix([[G, F]])",
+          "Matrix([[-F], [G]])",
+          "Matrix(1, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 2,
+            "pivot": [
+              1,
+              2
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0",
+              "-1"
+            ],
+            "column_coefficients": [
+              "-G",
+              "0"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "-1"
+            ],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          0,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "F",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          0,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "F",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          1,
+          0
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "F",
+              "0"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          1,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          1,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-F"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          2,
+          0
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              1
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "G"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": -1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          2,
+          1
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      },
+      {
+        "residue": [
+          2,
+          2,
+          2
+        ],
+        "dimensions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matrices": [
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])",
+          "Matrix(0, 0, [])"
+        ],
+        "operations": [
+          {
+            "differential": 1,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [
+              "0"
+            ],
+            "column_coefficients": [
+              "0",
+              "-1"
+            ]
+          },
+          {
+            "differential": 2,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": [
+              "1"
+            ]
+          },
+          {
+            "differential": 3,
+            "pivot": [
+              0,
+              0
+            ],
+            "value": 1,
+            "row_coefficients": [],
+            "column_coefficients": []
+          }
+        ]
+      }
+    ],
+    "unit_cancellations": {
+      "2": 49,
+      "3": 26,
+      "1": 23
+    },
+    "active": 9,
+    "product": 72
+  },
+  "mobile_distance": {
+    "L": 3,
+    "n": 108,
+    "k": 9,
+    "d": 3,
+    "census": [
+      {
+        "syndrome_rows": 27,
+        "distinct_weight_one_labels": 216,
+        "stabilizer_rank": 76
+      },
+      {
+        "syndrome_rows": 108,
+        "distinct_weight_one_labels": 216,
+        "stabilizer_rank": 23
+      }
+    ],
+    "independent_strings": 3
+  },
+  "braided_QCA": {
+    "group_order": 27,
+    "conjugacy_class_counts": {
+      "3": 8,
+      "1": 3
+    },
+    "braid_cases": 19683,
+    "guarded_collision_changed": 16900,
+    "RG_tests": 400,
+    "W33_points": 40,
+    "W33_edges": 240
+  },
+  "module_collision": {
+    "initial": [
+      1,
+      0,
+      0
+    ],
+    "final": [
+      0,
+      2,
+      2
+    ],
+    "difference": "G",
+    "weight_change": [
+      1,
+      2
+    ]
+  },
+  "hybrid_pair_audit": {
+    "locations": 746,
+    "within_A_numerator_over6400": 51594,
+    "within_B_numerator_over6400": 40846,
+    "phase_pair_numerator_over6400": 800,
+    "A_phase_numerator_over19200": 5760,
+    "A_B_numerator_over19200": 33408,
+    "phase_B_numerator_over6400": 9760,
+    "accepted_logical_coefficient": 18.13375,
+    "coefficient_exact": "14507/800",
+    "single_rejection_coefficient": 687.85,
+    "ideal_outer_p": 0.0001,
+    "contraction_upper": 0.07487638727,
+    "pair_configurations": 476363560,
+    "location_pairs": 277885,
+    "improved_ideal_twirl_outer_p": 0.000115,
+    "improved_contraction_upper": 0.083197985722955,
+    "universal_gate_checks": [
+      "Fourier inverse",
+      "quadratic phase inverse",
+      "SUM",
+      "T by code conversion"
+    ]
+  },
+  "photonic_loss": {
+    "affine_phase_layer_sites": 8,
+    "uncorrectable_two_erasure_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "leading_known_erasure_failure_coefficient": 4,
+    "scope": "ideal independent known losses, affine layer only"
+  },
+  "H27_quantum_double": {
+    "pure_electric_fusion": {
+      "rho1*rho1": "3 rho2",
+      "rho2*rho2": "3 rho1",
+      "rho1*rho2": "sum 9 characters"
+    },
+    "anyon_types": 105,
+    "dimension_1": 27,
+    "dimension_3": 78,
+    "total_quantum_dimension": 27,
+    "scope": "standard D(H27) construction, not the CSS model or guarded collision QCA"
+  }
+}
