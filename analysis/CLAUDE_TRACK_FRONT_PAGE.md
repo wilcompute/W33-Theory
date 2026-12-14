@@ -22,7 +22,11 @@ Roughly half of the question is resolved by ~2041.
 - **Magnetic flavour** (both tracks, 12953–12958): masses yes, mixing no. Every completion has P ≤ 0.015 against FN 0.20. Paused with a pre-registered evidence rule (`MAGNETIC_FLAVOUR_VERDICT.md`).
 - **Finite-unification top closure** (12948–12952): M_t = 172.68 ± 0.30 (0.2σ from PDG 2026), but b–τ fails. Root cause: tan β = 1 versus the tan β ~ 50 that finite models need. Paused.
 
-## 3. Reopened branch: the flag manifold SU(3)/T²
+## 3. Flag manifold SU(3)/T²: perturbatively closed (Pass 12972)
+
+The alternative-hypercharge solutions carry massless Q = ±½ doublets that no SM-singlet vev can lift (block-sum theorem; box-3 search with control). Only a non-perturbative escape remains.
+
+### History
 
 **Pass 12970–12971:** with Y = (−2,−2,−2,1,1,4)/6, 24 configurations give three chiral SM families. 16 of them have exactly one Higgs pair and a renormalizable top Yukawa. The massless U(1)′s are anomaly-free (checked against a known-negative control) and the five-brane class is effective. Open: lifting the Y = 0 doublets (only possible at higher order).
  (with parallel 5ee4dc8e4, fd8bcede5, 85c9e5b7f)

@@ -32,6 +32,7 @@ This file is maintained by the Claude track. The other track is welcome to corre
 | flag route overall (5ee4dc8e4 … 85c9e5b7f; 12961–12968) | verdict | C_E₈(SM) = u(1)_Y ⊕ su(5)′: no structure group gives SM with massless Y; flag route closed (FLAG_ROUTE_VERDICT.md); 4D E₆ comparator needs λ_T ≲ 0.06 |
 | flag route, correction (12969) | 1411.0034 body | standard-embedding lemma only; alternative y-embeddings (S(U(1)^f) ⊂ SU(6)) give direct E₈→SM with massless Y: route REOPENED; next: S(U(1)⁶) index search on the flag |
 | flag route, alternative hypercharge (12970) | S(U(1)⁶) index search | Y = (−2,−2,−2,1,1,4)/6: 24 three-family chiral SM configurations, massless Y, exact normalisation, extra Y=0 doublets vectorlike under SM; tree Yukawas allowed — invite independent replay |
+| flag route, fractional charges (12972) | block-sum theorem + box-3 search with control | all alt-Y three-family solutions carry massless Q = ±½ doublets with no perturbative lifting: perturbatively closed; escape only non-perturbative |
 
 ## Parallel-track readings of Claude-track results (as recorded in their notes)
 

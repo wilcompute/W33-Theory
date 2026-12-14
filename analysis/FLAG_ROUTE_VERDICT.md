@@ -8,7 +8,9 @@
 >
 > **Pass 12971 update:** in all 24 the massless U(1)′s are anomaly-free (control: wrong convention 13.8, random vector 342) and the five-brane class is effective. **16 of 24 have exactly one Higgs pair and a renormalizable top operator Q u^c H_u.** The six Y = 0 doublets have no renormalizable singlet mass term, so lifting them needs U(1)′ breaking at higher order.
 >
-> **Status: REOPENED.** Excluded: Wilson lines, standard-embedding flux, and level-1 adjoint Higgs. Open: alternative-embedding line-bundle sums S(U(1)⁶) on SU(3)/T².
+> **Pass 12972 update:** every alternative-embedding three-family solution up to box 3 (336) carries net Y = 0 doublets with **electric charge ±½**. A block-sum theorem forbids any SM-singlet mass term at any order. The perturbative spectrum therefore has massless fractional charges and is excluded.
+>
+> **Status: PERTURBATIVELY CLOSED** (both embeddings); only a non-perturbative lifting of the Y = 0 doublets would reopen it. Excluded: Wilson lines, standard-embedding flux, and level-1 adjoint Higgs. Open: alternative-embedding line-bundle sums S(U(1)⁶) on SU(3)/T².
 
 Claude track, 2026-12-14. **Route:** perturbative heterotic E₈ × E₈ on the nearly-Kähler flag manifold SU(3)/T², with homogeneous gauge bundles.
 
