@@ -1,0 +1,81 @@
+{
+  "dark": {
+    "rank": 24,
+    "p": 0.5333333333333333,
+    "phi": 1.5082555649984053,
+    "varphi": 1.5082555649984053,
+    "projectorResidual": 3.3306690738754696e-16,
+    "frameResidual": 1.0235750533041806e-15,
+    "frameChecks": 45,
+    "probeChecks": 135,
+    "gram": [
+      [
+        0.9999999999999998,
+        0.06250000000000014,
+        0.06250000000000011
+      ],
+      [
+        0.06250000000000014,
+        0.9999999999999998,
+        0.06250000000000008
+      ],
+      [
+        0.06250000000000011,
+        0.06250000000000008,
+        0.9999999999999998
+      ]
+    ],
+    "selectedDarkDimension": 3,
+    "allUniformPhaseOverlapValues": [
+      1,
+      0.0625,
+      -0.25
+    ]
+  },
+  "thermal": {
+    "checks": 40,
+    "clockChecks": 32008,
+    "rows": [
+      {
+        "r": 1,
+        "N": 3,
+        "integratedBlackbodyDeficit": 0.037037037037037035
+      },
+      {
+        "r": 2,
+        "N": 9,
+        "integratedBlackbodyDeficit": 0.0013717421124828531
+      },
+      {
+        "r": 3,
+        "N": 27,
+        "integratedBlackbodyDeficit": 0.00005080526342529086
+      },
+      {
+        "r": 4,
+        "N": 81,
+        "integratedBlackbodyDeficit": 0.0000018816764231589208
+      },
+      {
+        "r": 5,
+        "N": 243,
+        "integratedBlackbodyDeficit": 6.969171937625632e-8
+      },
+      {
+        "r": 6,
+        "N": 729,
+        "integratedBlackbodyDeficit": 2.581174791713197e-9
+      },
+      {
+        "r": 7,
+        "N": 2187,
+        "integratedBlackbodyDeficit": 9.559906635974805e-11
+      },
+      {
+        "r": 8,
+        "N": 6561,
+        "integratedBlackbodyDeficit": 3.5407061614721497e-12
+      }
+    ]
+  }
+}
