@@ -1,0 +1,964 @@
+{
+  "compiler": {
+    "tests": 750,
+    "total": {
+      "F": 20,
+      "CZ": 9,
+      "SUM": 42,
+      "SWAP": 0,
+      "NEG": 16,
+      "ancilla": 20
+    },
+    "steps": [
+      {
+        "vertex": 0,
+        "r": 0,
+        "s": 1,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 0,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 1
+          },
+          {
+            "type": "SUM",
+            "control": 0,
+            "target": 1,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 1,
+        "r": 1,
+        "s": 2,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [
+          {
+            "i": 0,
+            "power": 2
+          }
+        ],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 2
+          },
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 2,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 2,
+        "r": 2,
+        "s": 3,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [
+          {
+            "i": 1,
+            "power": 2
+          }
+        ],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 3,
+            "target": 2,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 3
+          },
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 3,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 3,
+        "r": 3,
+        "s": 2,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 0,
+            "power": 1
+          }
+        ],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 4,
+        "r": 2,
+        "s": 1,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 0,
+            "power": 1
+          },
+          {
+            "type": "SUM",
+            "control": 0,
+            "target": 1,
+            "power": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 0,
+            "power": 1
+          }
+        ],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 10,
+        "r": 1,
+        "s": 2,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 2
+          },
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 2,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 11,
+        "r": 2,
+        "s": 3,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [
+          {
+            "i": 1,
+            "power": 1
+          }
+        ],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 3,
+            "target": 2,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 3
+          },
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 3,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 12,
+        "r": 3,
+        "s": 3,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 0,
+            "power": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 3,
+            "target": 2,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 3
+          },
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 3,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 13,
+        "r": 3,
+        "s": 2,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 0,
+            "power": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 1
+          }
+        ],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 14,
+        "r": 2,
+        "s": 1,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 0,
+            "power": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 0,
+            "power": 2
+          }
+        ],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 5,
+        "r": 1,
+        "s": 2,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [
+          {
+            "i": 0,
+            "power": 2
+          }
+        ],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 2
+          },
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 2,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 6,
+        "r": 2,
+        "s": 3,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [
+          {
+            "i": 0,
+            "power": 2
+          },
+          {
+            "i": 1,
+            "power": 2
+          }
+        ],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 3,
+            "target": 2,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 3
+          },
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 3,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 7,
+        "r": 3,
+        "s": 3,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "NEG",
+            "i": 2
+          },
+          {
+            "type": "SUM",
+            "control": 0,
+            "target": 2,
+            "power": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 3,
+            "target": 2,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 3
+          },
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 3,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 8,
+        "r": 3,
+        "s": 2,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "NEG",
+            "i": 2
+          },
+          {
+            "type": "SUM",
+            "control": 0,
+            "target": 2,
+            "power": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 1
+          }
+        ],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 9,
+        "r": 2,
+        "s": 1,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "NEG",
+            "i": 1
+          },
+          {
+            "type": "SUM",
+            "control": 0,
+            "target": 1,
+            "power": 2
+          }
+        ],
+        "phaseControls": [],
+        "post": [],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 15,
+        "r": 1,
+        "s": 2,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [
+          {
+            "i": 0,
+            "power": 1
+          }
+        ],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 2
+          },
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 2,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 16,
+        "r": 2,
+        "s": 3,
+        "case": "Fourier-fresh",
+        "pre": [],
+        "phaseControls": [
+          {
+            "i": 0,
+            "power": 1
+          },
+          {
+            "i": 1,
+            "power": 1
+          }
+        ],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 3,
+            "target": 2,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 3
+          },
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 3,
+            "power": 1
+          }
+        ],
+        "extraZero": 1,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 17,
+        "r": 3,
+        "s": 2,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "SUM",
+            "control": 0,
+            "target": 2,
+            "power": 1
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 1,
+            "power": 2
+          },
+          {
+            "type": "SUM",
+            "control": 2,
+            "target": 0,
+            "power": 1
+          }
+        ],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 18,
+        "r": 2,
+        "s": 1,
+        "case": "Fourier-existing",
+        "pre": [
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 0,
+            "power": 1
+          },
+          {
+            "type": "NEG",
+            "i": 1
+          },
+          {
+            "type": "SUM",
+            "control": 0,
+            "target": 1,
+            "power": 1
+          }
+        ],
+        "phaseControls": [],
+        "post": [
+          {
+            "type": "SUM",
+            "control": 1,
+            "target": 0,
+            "power": 1
+          }
+        ],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      },
+      {
+        "vertex": 19,
+        "r": 1,
+        "s": 0,
+        "case": "Fourier-existing",
+        "pre": [],
+        "phaseControls": [],
+        "post": [],
+        "extraZero": 0,
+        "amplitude": "1/sqrt(3)"
+      }
+    ]
+  },
+  "verification": {
+    "faults": 60,
+    "distinctPatterns": [
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        2
+      ]
+    ],
+    "checks": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "minimum": 2,
+    "allSingleFaultsDetected": true
+  },
+  "witness": {
+    "support": [
+      {
+        "p": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "cnt": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "p": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cnt": [
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "p": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "cnt": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "p": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "cnt": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "p": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "cnt": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "p": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cnt": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "p": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "cnt": [
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "p": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cnt": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "p": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "cnt": [
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "p": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cnt": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "p": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "cnt": [
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "p": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "cnt": [
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "p": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "cnt": [
+          0,
+          -1,
+          0
+        ]
+      }
+    ],
+    "minimumContexts": 4,
+    "contexts": [
+      [
+        "0001",
+        "0100",
+        "0101",
+        "0102"
+      ],
+      [
+        "0102",
+        "1012",
+        "1111",
+        "1210"
+      ],
+      [
+        "0102",
+        "1010",
+        "1112",
+        "1211"
+      ],
+      [
+        "0102",
+        "1011",
+        "1110",
+        "1212"
+      ]
+    ],
+    "expectedWitness": "-t²/3"
+  }
+}
