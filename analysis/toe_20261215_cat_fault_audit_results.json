@@ -1,0 +1,222 @@
+{
+  "per_check": [
+    {
+      "check": 0,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 120
+      }
+    },
+    {
+      "check": 1,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 120
+      }
+    },
+    {
+      "check": 2,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 108,
+        "accepted_weight1_equivalent": 12
+      }
+    },
+    {
+      "check": 3,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "accepted_weight1_equivalent": 42,
+        "later_check_reject": 78
+      }
+    },
+    {
+      "check": 4,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 120
+      }
+    },
+    {
+      "check": 5,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 114,
+        "accepted_weight1_equivalent": 6
+      }
+    },
+    {
+      "check": 6,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 108,
+        "accepted_weight1_equivalent": 12
+      }
+    },
+    {
+      "check": 7,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "accepted_weight1_equivalent": 72,
+        "later_check_reject": 48
+      }
+    },
+    {
+      "check": 8,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 120
+      }
+    },
+    {
+      "check": 9,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 114,
+        "accepted_weight1_equivalent": 6
+      }
+    },
+    {
+      "check": 10,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 108,
+        "accepted_weight1_equivalent": 12
+      }
+    },
+    {
+      "check": 11,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "accepted_weight1_equivalent": 72,
+        "later_check_reject": 48
+      }
+    },
+    {
+      "check": 12,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 120
+      }
+    },
+    {
+      "check": 13,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 120
+      }
+    },
+    {
+      "check": 14,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "later_check_reject": 108,
+        "accepted_weight1_equivalent": 12
+      }
+    },
+    {
+      "check": 15,
+      "weight": 4,
+      "locations": 28,
+      "counts": {
+        "accepted_harmless": 48,
+        "check_reject": 350,
+        "cat_reject": 600,
+        "accepted_weight1_equivalent": 42,
+        "later_check_reject": 78
+      }
+    },
+    {
+      "check": 16,
+      "weight": 9,
+      "locations": 68,
+      "counts": {
+        "accepted_harmless": 108,
+        "check_reject": 780,
+        "cat_reject": 1660,
+        "later_check_reject": 84,
+        "accepted_weight1_equivalent": 186
+      }
+    },
+    {
+      "check": 17,
+      "weight": 9,
+      "locations": 68,
+      "counts": {
+        "accepted_harmless": 108,
+        "check_reject": 780,
+        "cat_reject": 1660,
+        "accepted_weight1_equivalent": 270
+      }
+    }
+  ],
+  "totals": {
+    "accepted_harmless": 984,
+    "check_reject": 7160,
+    "cat_reject": 12920,
+    "later_check_reject": 1716,
+    "accepted_weight1_equivalent": 744
+  },
+  "fault_cases": 23524,
+  "scope": "one prep, Fourier, SUM, local controlled Weyl, or classical measurement fault at one location of verifier; ideal resource input, earlier/later checks otherwise ideal; no idles, loss, leakage, or two faults; accepted weight1 errors NOT removed by postselection, correctable using block distance3 with ideal recovery"
+}

@@ -1,0 +1,120 @@
+{
+  "rows": [
+    {
+      "char": 0,
+      "regular_size": 4,
+      "right_indices": [
+        0,
+        0
+      ],
+      "left_indices": [
+        1,
+        1
+      ],
+      "specials": [
+        {
+          "parameter": "-1/26 + 11*sqrt(3)*I/26",
+          "multiplicity": 2,
+          "rank": 4,
+          "nullity": 4,
+          "derivative_pairing_rank": 2,
+          "singular_pair_fiber_dim": 5
+        },
+        {
+          "parameter": "-1/26 - 11*sqrt(3)*I/26",
+          "multiplicity": 2,
+          "rank": 4,
+          "nullity": 4,
+          "derivative_pairing_rank": 2,
+          "singular_pair_fiber_dim": 5
+        }
+      ],
+      "rank_le1_base_dim": 3,
+      "rank0_right_dim": 2,
+      "rank0_left_dim": 0,
+      "exceptional_projection_dimension_upper": 9,
+      "singular_locus_dimension_upper": 5,
+      "projective_X_dim": 12,
+      "codimension_singular_lower": 7
+    },
+    {
+      "char": 1,
+      "regular_size": 2,
+      "right_indices": [
+        1,
+        1
+      ],
+      "left_indices": [
+        1,
+        1
+      ],
+      "specials": [
+        {
+          "parameter": "20/13 + sqrt(3)*I/13",
+          "multiplicity": 1,
+          "rank": 5,
+          "nullity": 3,
+          "derivative_pairing_rank": 1,
+          "singular_pair_fiber_dim": 3
+        },
+        {
+          "parameter": "20/13 - sqrt(3)*I/13",
+          "multiplicity": 1,
+          "rank": 5,
+          "nullity": 3,
+          "derivative_pairing_rank": 1,
+          "singular_pair_fiber_dim": 3
+        }
+      ],
+      "rank_le1_base_dim": 2,
+      "rank0_right_dim": 0,
+      "rank0_left_dim": 0,
+      "exceptional_projection_dimension_upper": 8,
+      "singular_locus_dimension_upper": 3,
+      "projective_X_dim": 12,
+      "codimension_singular_lower": 9
+    },
+    {
+      "char": 2,
+      "regular_size": 2,
+      "right_indices": [
+        1,
+        1
+      ],
+      "left_indices": [
+        1,
+        1
+      ],
+      "specials": [
+        {
+          "parameter": "-20/13 + sqrt(3)*I/13",
+          "multiplicity": 1,
+          "rank": 5,
+          "nullity": 3,
+          "derivative_pairing_rank": 1,
+          "singular_pair_fiber_dim": 3
+        },
+        {
+          "parameter": "-20/13 - sqrt(3)*I/13",
+          "multiplicity": 1,
+          "rank": 5,
+          "nullity": 3,
+          "derivative_pairing_rank": 1,
+          "singular_pair_fiber_dim": 3
+        }
+      ],
+      "rank_le1_base_dim": 2,
+      "rank0_right_dim": 0,
+      "rank0_left_dim": 0,
+      "exceptional_projection_dimension_upper": 8,
+      "singular_locus_dimension_upper": 3,
+      "projective_X_dim": 12,
+      "codimension_singular_lower": 9
+    }
+  ],
+  "H0_O_1_2": 272,
+  "canonical_class": "O(-6,-6)",
+  "generic_projection_fiber": "P^5",
+  "generic_nonzero_kappa_zero_fiber": "P^4",
+  "scope": "two-arrow projective F-flat branch; no HYM stability for all points or actual kappa tensor"
+}
