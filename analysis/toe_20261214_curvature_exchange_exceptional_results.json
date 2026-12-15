@@ -1,0 +1,227 @@
+{
+  "gravity": {
+    "weak_contrast_cases": 23,
+    "max_scaled_error": 1.1716305152731366e-06,
+    "examples": [
+      {
+        "target": 0.5,
+        "observed": [
+          0.5000750187578173,
+          0.5000187511428056,
+          0.5000046876180164,
+          0.5000011716305153
+        ]
+      },
+      {
+        "target": -0.5,
+        "observed": [
+          -0.5000500100027505,
+          -0.5000125006260348,
+          -0.5000031250368409,
+          -0.5000007812405727
+        ]
+      },
+      {
+        "target": -0.0,
+        "observed": [
+          6.106226635438361e-12,
+          -7.771561172376096e-12,
+          1.7763568394002505e-11,
+          7.283063041541027e-10
+        ]
+      }
+    ],
+    "curved_exact_det_residual": 6.661338147750939e-16,
+    "scalar_curvature_at_z0": -0.3
+  },
+  "local_duality": {
+    "lattice_sites": 27,
+    "full_dimension": 648,
+    "symmetry_residual": 0.0,
+    "gauss_residual": 0.0,
+    "curl_kernel_dimension": 58,
+    "kernel_residual": 8.261568867894091e-15,
+    "low_cluster_gap": 6.993750741466554,
+    "effective_symmetry_residual": 2.6198576758634158e-12,
+    "SW_operator_error": 0.005458044810600471,
+    "doublers_even_lattice": 8
+  },
+  "enriched": {
+    "cyclic_span_histogram": {
+      "6": 484,
+      "5": 242,
+      "1": 2
+    },
+    "gram_states": 468,
+    "components": [
+      {
+        "size": 80,
+        "pfaffian": 1,
+        "diameter": 6,
+        "root_shells": {
+          "0": 1,
+          "1": 6,
+          "2": 20,
+          "3": 34,
+          "4": 17,
+          "5": 2
+        }
+      },
+      {
+        "size": 72,
+        "pfaffian": 1,
+        "diameter": 5,
+        "root_shells": {
+          "0": 1,
+          "1": 6,
+          "2": 20,
+          "3": 38,
+          "4": 7
+        }
+      },
+      {
+        "size": 80,
+        "pfaffian": 1,
+        "diameter": 6,
+        "root_shells": {
+          "0": 1,
+          "1": 6,
+          "2": 20,
+          "3": 37,
+          "4": 15,
+          "5": 1
+        }
+      },
+      {
+        "size": 90,
+        "pfaffian": 2,
+        "diameter": 7,
+        "root_shells": {
+          "0": 1,
+          "1": 4,
+          "2": 12,
+          "3": 28,
+          "4": 31,
+          "5": 12,
+          "6": 2
+        }
+      },
+      {
+        "size": 72,
+        "pfaffian": 2,
+        "diameter": 5,
+        "root_shells": {
+          "0": 1,
+          "1": 4,
+          "2": 12,
+          "3": 30,
+          "4": 23,
+          "5": 2
+        }
+      },
+      {
+        "size": 72,
+        "pfaffian": 2,
+        "diameter": 5,
+        "root_shells": {
+          "0": 1,
+          "1": 4,
+          "2": 12,
+          "3": 30,
+          "4": 23,
+          "5": 2
+        }
+      },
+      {
+        "size": 1,
+        "pfaffian": 1,
+        "diameter": 0,
+        "root_shells": {
+          "0": 1
+        }
+      },
+      {
+        "size": 1,
+        "pfaffian": 1,
+        "diameter": 0,
+        "root_shells": {
+          "0": 1
+        }
+      }
+    ],
+    "noncommutation_edge_counts": {
+      "6": 180,
+      "7": 120,
+      "8": 120,
+      "5": 24,
+      "10": 24
+    },
+    "free_center_capacity": 243
+  },
+  "reed_muller": {
+    "n": 242,
+    "k": 1,
+    "dX": 80,
+    "dZ": 5,
+    "X_stabilizer_rank": 20,
+    "Z_stabilizer_rank": 221,
+    "monomial_product_checks": 12649,
+    "Z_witness_indices": [
+      26,
+      53,
+      80,
+      107,
+      134
+    ],
+    "Z_witness_values": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "physical_gate_power": -1
+  },
+  "exceptional": {
+    "group_order": 243,
+    "center_sector_dimensions": [
+      86,
+      81,
+      81
+    ],
+    "neutral_character_multiplicity_histogram": {
+      "14": 1,
+      "8": 8,
+      "1": 8,
+      "0": 64
+    },
+    "charged_schrodinger_multiplicities": [
+      9,
+      9
+    ],
+    "fixed_lie_dimension": 14,
+    "fixed_A2_module_dimensions": [
+      8,
+      3,
+      3
+    ],
+    "epsilon_contraction": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "net_charged_adjoint_asymmetry": 0
+  }
+}

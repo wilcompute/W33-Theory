@@ -1,0 +1,113 @@
+{
+  "adjacent_exchange": {
+    "fixed": [
+      [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ]
+    ],
+    "components": [
+      {
+        "size": 1,
+        "pfaffian": 1,
+        "invariants": [
+          "1,1,4,0"
+        ]
+      },
+      {
+        "size": 1,
+        "pfaffian": 1,
+        "invariants": [
+          "1,0,0,4"
+        ]
+      },
+      {
+        "size": 72,
+        "pfaffian": 1,
+        "invariants": [
+          "1,2,4,4"
+        ]
+      },
+      {
+        "size": 72,
+        "pfaffian": 2,
+        "invariants": [
+          "2,1,4,4"
+        ]
+      },
+      {
+        "size": 72,
+        "pfaffian": 2,
+        "invariants": [
+          "2,2,4,4"
+        ]
+      },
+      {
+        "size": 80,
+        "pfaffian": 1,
+        "invariants": [
+          "1,1,4,2"
+        ]
+      },
+      {
+        "size": 80,
+        "pfaffian": 1,
+        "invariants": [
+          "1,0,2,4"
+        ]
+      },
+      {
+        "size": 90,
+        "pfaffian": 2,
+        "invariants": [
+          "2,0,2,2"
+        ]
+      }
+    ]
+  },
+  "all_pair_exchange": {
+    "fixed": [],
+    "components": [
+      {
+        "size": 234,
+        "pfaffian": 1,
+        "invariants": []
+      },
+      {
+        "size": 234,
+        "pfaffian": 2,
+        "invariants": []
+      }
+    ]
+  },
+  "exceptional": {
+    "neutral_character_hist": {
+      "0": 64,
+      "1": 8,
+      "8": 8,
+      "14": 1
+    },
+    "center_dims": [
+      86,
+      81,
+      81
+    ]
+  },
+  "quartic_gate": {
+    "extended_dual_witness_weight": 6,
+    "logical_weight": 5,
+    "logical_basis_tests": 81
+  }
+}
