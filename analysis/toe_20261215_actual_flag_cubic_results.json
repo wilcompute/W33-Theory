@@ -1,0 +1,924 @@
+{
+  "prime": 10009,
+  "base_cup_tensor": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4492
+      ],
+      [
+        0,
+        81,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        4492
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        782,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        81,
+        0
+      ],
+      [
+        9227,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "base_cup_flat_rank": 3,
+  "rows": [
+    {
+      "epsilon_normal_form": true,
+      "permutations_y_z": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "even_odd_products": [
+        9666,
+        343
+      ],
+      "char": 0,
+      "lift_residue_rank": 6,
+      "x_y_coordinates": [
+        [
+          [
+            1,
+            9744
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            6036
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2526
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            943
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5835
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            4822
+          ]
+        ]
+      ],
+      "z_quotient_duals": [
+        [
+          9324,
+          0,
+          0
+        ],
+        [
+          0,
+          8159,
+          0
+        ],
+        [
+          0,
+          0,
+          9432
+        ]
+      ],
+      "mixed_flag_tensor": [
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 1143
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 3037
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 5671
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 1872
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 8721
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 2598
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 0
+        }
+      ],
+      "same_weight_values": [
+        0,
+        0,
+        0
+      ],
+      "nonzero": 6
+    },
+    {
+      "epsilon_normal_form": true,
+      "permutations_y_z": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "even_odd_products": [
+        2219,
+        7790
+      ],
+      "char": 1,
+      "lift_residue_rank": 6,
+      "x_y_coordinates": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            3422
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            7811
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            9691
+          ],
+          [
+            0,
+            5673
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            8956
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3825
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "z_quotient_duals": [
+        [
+          6847,
+          0,
+          0
+        ],
+        [
+          0,
+          9871,
+          0
+        ],
+        [
+          0,
+          0,
+          5889
+        ]
+      ],
+      "mixed_flag_tensor": [
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 2369
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 8516
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 4230
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 1741
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 7158
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 5202
+        }
+      ],
+      "same_weight_values": [
+        2369,
+        4230,
+        5202
+      ],
+      "nonzero": 6
+    },
+    {
+      "epsilon_normal_form": true,
+      "permutations_y_z": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "even_odd_products": [
+        7584,
+        2425
+      ],
+      "char": 2,
+      "lift_residue_rank": 6,
+      "x_y_coordinates": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            3386
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2994
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            4115
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            5943
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            3520
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            5861
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "z_quotient_duals": [
+        [
+          9744,
+          0,
+          0
+        ],
+        [
+          0,
+          9255,
+          0
+        ],
+        [
+          0,
+          0,
+          6516
+        ]
+      ],
+      "mixed_flag_tensor": [
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 8728
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 7162
+        },
+        {
+          "x_weight": 0,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 7097
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 3594
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 1,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 0,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 0,
+          "value": 9533
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 1,
+          "z_weight": 2,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 0,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 1,
+          "value": 0
+        },
+        {
+          "x_weight": 2,
+          "y_weight": 2,
+          "z_weight": 2,
+          "value": 2978
+        }
+      ],
+      "same_weight_values": [
+        8728,
+        3594,
+        2978
+      ],
+      "nonzero": 6
+    }
+  ],
+  "scope": "actual associated-flag determinant cup with one argument in L1, one E12, one V; residue and Cech frames, overall sign/trivialization conventional; not other cubic coefficients or metric"
+}

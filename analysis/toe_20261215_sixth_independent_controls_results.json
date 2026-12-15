@@ -1,0 +1,178 @@
+[
+  {
+    "N": 3,
+    "case": "adjacent3_4",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      58,
+      60
+    ],
+    "target": 1,
+    "explicit_words": 3.400524756309096e-21,
+    "direct_recurrence": 3.400524756309095e-21
+  },
+  {
+    "N": 3,
+    "case": "adjacent3_4",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      58,
+      60
+    ],
+    "target": 60,
+    "explicit_words": 3.400524756309096e-21,
+    "direct_recurrence": 3.400524756309095e-21
+  },
+  {
+    "N": 3,
+    "case": "disjoint3_3",
+    "edges": [
+      56,
+      57,
+      58,
+      92,
+      94,
+      95
+    ],
+    "target": 56,
+    "explicit_words": -9.455538590884766e-22,
+    "direct_recurrence": -9.455538590884747e-22
+  },
+  {
+    "N": 3,
+    "case": "disjoint3_3",
+    "edges": [
+      56,
+      57,
+      58,
+      92,
+      94,
+      95
+    ],
+    "target": 95,
+    "explicit_words": -1.2798263991668252e-21,
+    "direct_recurrence": -1.2798263991668244e-21
+  },
+  {
+    "N": 3,
+    "case": "star4_extra",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      60
+    ],
+    "target": 1,
+    "explicit_words": 9.443232597387119e-22,
+    "direct_recurrence": 9.44323259738712e-22
+  },
+  {
+    "N": 3,
+    "case": "star4_extra",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      60
+    ],
+    "target": 60,
+    "explicit_words": 9.443232597387119e-22,
+    "direct_recurrence": 9.44323259738712e-22
+  },
+  {
+    "N": 9,
+    "case": "adjacent3_4",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      58,
+      60
+    ],
+    "target": 1,
+    "explicit_words": -1.1160453085198328e-21,
+    "direct_recurrence": -1.1160453085198242e-21
+  },
+  {
+    "N": 9,
+    "case": "adjacent3_4",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      58,
+      60
+    ],
+    "target": 60,
+    "explicit_words": -1.1160453085198328e-21,
+    "direct_recurrence": -1.1160453085198242e-21
+  },
+  {
+    "N": 9,
+    "case": "disjoint3_3",
+    "edges": [
+      56,
+      57,
+      58,
+      92,
+      94,
+      95
+    ],
+    "target": 56,
+    "explicit_words": -1.0119321794689961e-21,
+    "direct_recurrence": -1.0119321794689935e-21
+  },
+  {
+    "N": 9,
+    "case": "disjoint3_3",
+    "edges": [
+      56,
+      57,
+      58,
+      92,
+      94,
+      95
+    ],
+    "target": 95,
+    "explicit_words": -1.3269279846959215e-21,
+    "direct_recurrence": -1.326927984695928e-21
+  },
+  {
+    "N": 9,
+    "case": "star4_extra",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      60
+    ],
+    "target": 1,
+    "explicit_words": -7.193479479883421e-22,
+    "direct_recurrence": -7.193479479883369e-22
+  },
+  {
+    "N": 9,
+    "case": "star4_extra",
+    "edges": [
+      1,
+      52,
+      56,
+      57,
+      60
+    ],
+    "target": 60,
+    "explicit_words": -7.193479479883421e-22,
+    "direct_recurrence": -7.193479479883369e-22
+  }
+]

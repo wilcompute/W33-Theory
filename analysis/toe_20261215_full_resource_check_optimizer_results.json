@@ -1,0 +1,164 @@
+{
+  "all_80_quotient_vectors_tested": true,
+  "quotient_min_weight_histogram": {
+    "9": 24,
+    "12": 52,
+    "6": 4
+  },
+  "optimal_basis": [
+    {
+      "weight": 6,
+      "quotient": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "x": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "weight": 6,
+      "quotient": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "x": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "weight": 9,
+      "quotient": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "x": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "weight": 9,
+      "quotient": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "x": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "complete_stabilizer_rank": 100,
+  "encoded_check_weights": {
+    "4": 80,
+    "12": 16,
+    "18": 2,
+    "27": 2
+  },
+  "full_weight": 602,
+  "max_check_weight": 27,
+  "cat_ancilla_peak": 53,
+  "new_cat_audits": [
+    {
+      "weight": 18,
+      "verification_rounds": 1,
+      "fault_locations": 140,
+      "single_faults": 5878,
+      "single_accepted_weights": {
+        "0": 690,
+        "1": 1620
+      },
+      "distinct_location_pairs_accepted": 2643972,
+      "accepted_pairs_residual_gt2": 0,
+      "max_accepted_residual_weight_upper": 2,
+      "nonzero_complementary_flag_groups": 80,
+      "witness_bad": null,
+      "ancillas_parallel": 35,
+      "ancillas_sequential_reuse": 35
+    }
+  ],
+  "scope": "min weight basis among supplied encoded graph-generator cosets; local inner stabilizers already fixed; full independent 100-generator resource verifier, no complete noisy preparation theorem"
+}

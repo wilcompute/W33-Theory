@@ -1,0 +1,89 @@
+{
+  "field": "Q(omega), omega^2+omega+1=0",
+  "exact_tensor": [
+    [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-81/2 + 81*sqrt(3)*I/2"
+      ],
+      [
+        "0",
+        "81",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "-81/2 + 81*sqrt(3)*I/2"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-162 - 81*sqrt(3)*I",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "81",
+        "0"
+      ],
+      [
+        "162 + 81*sqrt(3)*I",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "permutations_y_z": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "even_product": "2657205/2 - 531441*sqrt(3)*I/2",
+  "odd_product": "-2657205/2 + 531441*sqrt(3)*I/2",
+  "rescalings": [
+    [
+      "1",
+      "2/7 - sqrt(3)*I/7",
+      "1/81"
+    ],
+    [
+      "1",
+      "-2/7 + sqrt(3)*I/7",
+      "-1/81"
+    ],
+    [
+      "1",
+      "1",
+      "-1/162 + sqrt(3)*I/54"
+    ]
+  ],
+  "epsilon_normal_form": true,
+  "scope": "actual original L1,L2,L3 cup tensor in characteristic zero; invariant under independent GL3 basis changes. Full filtered V cubic beyond mixed component not determined."
+}

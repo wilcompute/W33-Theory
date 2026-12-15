@@ -1,0 +1,250 @@
+{
+  "integer_reservoir_dim_per_flux": 256,
+  "integer_neutral_dim_per_flux": 70,
+  "integer_neutral_triple_creators_zero": true,
+  "CAR": 128,
+  "flux_note": "f in Z, tree creators preserve f; alternate path shifts f by -1, exact bilateral Wilson shift (no finite truncation claim)",
+  "regulator_aliases": [
+    {
+      "modulus": 1,
+      "allowed_occupations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "states_per_flux": 256,
+      "total_finite_flux_states": 256,
+      "integer_charge_exact": false,
+      "odd_neutral_alias": true
+    },
+    {
+      "modulus": 2,
+      "allowed_occupations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "states_per_flux": 128,
+      "total_finite_flux_states": 256,
+      "integer_charge_exact": false,
+      "odd_neutral_alias": false
+    },
+    {
+      "modulus": 3,
+      "allowed_occupations": [
+        1,
+        4,
+        7
+      ],
+      "states_per_flux": 86,
+      "total_finite_flux_states": 258,
+      "integer_charge_exact": false,
+      "odd_neutral_alias": true
+    },
+    {
+      "modulus": 4,
+      "allowed_occupations": [
+        0,
+        4,
+        8
+      ],
+      "states_per_flux": 72,
+      "total_finite_flux_states": 288,
+      "integer_charge_exact": false,
+      "odd_neutral_alias": false
+    },
+    {
+      "modulus": 5,
+      "allowed_occupations": [
+        4
+      ],
+      "states_per_flux": 70,
+      "total_finite_flux_states": 350,
+      "integer_charge_exact": true,
+      "odd_neutral_alias": false
+    },
+    {
+      "modulus": 6,
+      "allowed_occupations": [
+        4
+      ],
+      "states_per_flux": 70,
+      "total_finite_flux_states": 420,
+      "integer_charge_exact": true,
+      "odd_neutral_alias": false
+    },
+    {
+      "modulus": 7,
+      "allowed_occupations": [
+        4
+      ],
+      "states_per_flux": 70,
+      "total_finite_flux_states": 490,
+      "integer_charge_exact": true,
+      "odd_neutral_alias": false
+    },
+    {
+      "modulus": 8,
+      "allowed_occupations": [
+        4
+      ],
+      "states_per_flux": 70,
+      "total_finite_flux_states": 560,
+      "integer_charge_exact": true,
+      "odd_neutral_alias": false
+    },
+    {
+      "modulus": 9,
+      "allowed_occupations": [
+        4
+      ],
+      "states_per_flux": 70,
+      "total_finite_flux_states": 630,
+      "integer_charge_exact": true,
+      "odd_neutral_alias": false
+    }
+  ],
+  "native_bipartite_matrix_rank": 28,
+  "zero_modes_left": 12,
+  "zero_modes_right": 12,
+  "chiral_index": 0,
+  "minimum_link_twists_to_full_rank": 12,
+  "twisted_edges": [
+    {
+      "edge": 0,
+      "sites": [
+        0,
+        40
+      ]
+    },
+    {
+      "edge": 4,
+      "sites": [
+        1,
+        44
+      ]
+    },
+    {
+      "edge": 8,
+      "sites": [
+        2,
+        48
+      ]
+    },
+    {
+      "edge": 13,
+      "sites": [
+        3,
+        53
+      ]
+    },
+    {
+      "edge": 21,
+      "sites": [
+        5,
+        56
+      ]
+    },
+    {
+      "edge": 25,
+      "sites": [
+        6,
+        59
+      ]
+    },
+    {
+      "edge": 29,
+      "sites": [
+        7,
+        62
+      ]
+    },
+    {
+      "edge": 33,
+      "sites": [
+        8,
+        65
+      ]
+    },
+    {
+      "edge": 38,
+      "sites": [
+        9,
+        69
+      ]
+    },
+    {
+      "edge": 53,
+      "sites": [
+        13,
+        45
+      ]
+    },
+    {
+      "edge": 73,
+      "sites": [
+        18,
+        61
+      ]
+    },
+    {
+      "edge": 78,
+      "sites": [
+        19,
+        67
+      ]
+    }
+  ],
+  "ternary_phase_full_rank_mod_prime": 10009,
+  "determinant_polynomial": "C*(t-1)^12",
+  "C": -1,
+  "projected_zero_mode_splitting_singular_values": [
+    0.6078788664292036,
+    0.5354134690884935,
+    0.4925325781809964,
+    0.46938780588520046,
+    0.34073728815767457,
+    0.26822662134912345,
+    0.1696312343516741,
+    0.13297844523745447,
+    0.12275591728879898,
+    0.07818474961068873,
+    0.05571726157770092,
+    0.028876472455663695
+  ],
+  "small_angle_tests": [
+    {
+      "theta": 0.1,
+      "min_gap": 0.0028875956823312832,
+      "max_of_small_gaps": 0.06075385077136995,
+      "max_rescaled_projection_residual": 0.003548091728367453
+    },
+    {
+      "theta": 0.01,
+      "min_gap": 0.00028876467314256963,
+      "max_of_small_gaps": 0.006078754677305428,
+      "max_rescaled_projection_residual": 3.5515033549260444e-05
+    },
+    {
+      "theta": 0.001,
+      "min_gap": 2.8876472404564027e-05,
+      "max_of_small_gaps": 0.0006078788324427989,
+      "max_rescaled_projection_residual": 3.5515266560981473e-07
+    },
+    {
+      "theta": 0.0001,
+      "min_gap": 2.8876472453867627e-06,
+      "max_of_small_gaps": 6.0787886609046115e-05,
+      "max_rescaled_projection_residual": 3.5523021191252724e-09
+    }
+  ],
+  "scope": "exact rank and integer Gauss law, balanced bipartite chiral symmetry not relativistic chirality or generation count"
+}

@@ -1,0 +1,1528 @@
+{
+  "spatial_cycle_rank": 78,
+  "ordered_configuration_states": 6320,
+  "squares": 11784,
+  "translation_witness_rank": 78,
+  "surjective_difference_group": "Z^78 semidirect Z2 (inversion)",
+  "exchange_loop": [
+    [
+      41,
+      62
+    ],
+    [
+      14,
+      62
+    ],
+    [
+      65,
+      62
+    ],
+    [
+      65,
+      14
+    ],
+    [
+      65,
+      41
+    ],
+    [
+      14,
+      41
+    ],
+    [
+      62,
+      41
+    ]
+  ],
+  "exchange_difference_zero": true,
+  "fundamental_cycles": [
+    {
+      "non_tree_edge": [
+        1,
+        44
+      ],
+      "tree_cycle": [
+        1,
+        44,
+        7,
+        62,
+        14,
+        41,
+        13,
+        45,
+        1
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        1,
+        46
+      ],
+      "tree_cycle": [
+        1,
+        46,
+        22,
+        42,
+        0,
+        41,
+        13,
+        45,
+        1
+      ],
+      "spectator": 2,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        1,
+        47
+      ],
+      "tree_cycle": [
+        1,
+        47,
+        37,
+        65,
+        14,
+        41,
+        13,
+        45,
+        1
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        2,
+        48
+      ],
+      "tree_cycle": [
+        2,
+        48,
+        8,
+        65,
+        14,
+        41,
+        13,
+        49,
+        2
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        2,
+        50
+      ],
+      "tree_cycle": [
+        2,
+        50,
+        26,
+        62,
+        14,
+        41,
+        13,
+        49,
+        2
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        2,
+        51
+      ],
+      "tree_cycle": [
+        2,
+        51,
+        31,
+        43,
+        0,
+        41,
+        13,
+        49,
+        2
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        3,
+        52
+      ],
+      "tree_cycle": [
+        3,
+        52,
+        4,
+        40,
+        0,
+        41,
+        13,
+        53,
+        3
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        3,
+        54
+      ],
+      "tree_cycle": [
+        3,
+        54,
+        27,
+        65,
+        14,
+        41,
+        13,
+        53,
+        3
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        3,
+        55
+      ],
+      "tree_cycle": [
+        3,
+        55,
+        38,
+        62,
+        14,
+        41,
+        13,
+        53,
+        3
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        4,
+        44
+      ],
+      "tree_cycle": [
+        4,
+        44,
+        7,
+        62,
+        14,
+        41,
+        0,
+        40,
+        4
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        4,
+        48
+      ],
+      "tree_cycle": [
+        4,
+        48,
+        8,
+        65,
+        14,
+        41,
+        0,
+        40,
+        4
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        5,
+        57
+      ],
+      "tree_cycle": [
+        5,
+        57,
+        37,
+        65,
+        14,
+        41,
+        0,
+        40,
+        5
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        5,
+        58
+      ],
+      "tree_cycle": [
+        5,
+        58,
+        38,
+        62,
+        14,
+        41,
+        0,
+        40,
+        5
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        6,
+        59
+      ],
+      "tree_cycle": [
+        6,
+        59,
+        27,
+        65,
+        14,
+        41,
+        0,
+        40,
+        6
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        6,
+        61
+      ],
+      "tree_cycle": [
+        6,
+        61,
+        26,
+        62,
+        14,
+        41,
+        0,
+        40,
+        6
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        9,
+        69
+      ],
+      "tree_cycle": [
+        9,
+        69,
+        32,
+        43,
+        0,
+        40,
+        4,
+        52,
+        9
+      ],
+      "spectator": 1,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        9,
+        70
+      ],
+      "tree_cycle": [
+        9,
+        70,
+        23,
+        42,
+        0,
+        40,
+        4,
+        52,
+        9
+      ],
+      "spectator": 1,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        10,
+        44
+      ],
+      "tree_cycle": [
+        10,
+        44,
+        7,
+        62,
+        14,
+        41,
+        15,
+        71,
+        10
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        10,
+        72
+      ],
+      "tree_cycle": [
+        10,
+        72,
+        24,
+        42,
+        0,
+        41,
+        15,
+        71,
+        10
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        10,
+        73
+      ],
+      "tree_cycle": [
+        10,
+        73,
+        27,
+        65,
+        14,
+        41,
+        15,
+        71,
+        10
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        11,
+        52
+      ],
+      "tree_cycle": [
+        11,
+        52,
+        4,
+        40,
+        0,
+        41,
+        15,
+        74,
+        11
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        11,
+        75
+      ],
+      "tree_cycle": [
+        11,
+        75,
+        37,
+        65,
+        14,
+        41,
+        15,
+        74,
+        11
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        11,
+        76
+      ],
+      "tree_cycle": [
+        11,
+        76,
+        26,
+        62,
+        14,
+        41,
+        15,
+        74,
+        11
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        12,
+        48
+      ],
+      "tree_cycle": [
+        12,
+        48,
+        8,
+        65,
+        14,
+        41,
+        15,
+        77,
+        12
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        12,
+        78
+      ],
+      "tree_cycle": [
+        12,
+        78,
+        38,
+        62,
+        14,
+        41,
+        15,
+        77,
+        12
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        12,
+        79
+      ],
+      "tree_cycle": [
+        12,
+        79,
+        33,
+        43,
+        0,
+        41,
+        15,
+        77,
+        12
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        16,
+        59
+      ],
+      "tree_cycle": [
+        16,
+        59,
+        27,
+        65,
+        14,
+        41,
+        13,
+        45,
+        16
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        16,
+        69
+      ],
+      "tree_cycle": [
+        16,
+        69,
+        32,
+        43,
+        0,
+        41,
+        13,
+        45,
+        16
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        16,
+        78
+      ],
+      "tree_cycle": [
+        16,
+        78,
+        38,
+        62,
+        14,
+        41,
+        13,
+        45,
+        16
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        17,
+        60
+      ],
+      "tree_cycle": [
+        17,
+        60,
+        6,
+        40,
+        0,
+        41,
+        13,
+        49,
+        17
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        17,
+        63
+      ],
+      "tree_cycle": [
+        17,
+        63,
+        7,
+        62,
+        14,
+        41,
+        13,
+        49,
+        17
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        17,
+        75
+      ],
+      "tree_cycle": [
+        17,
+        75,
+        37,
+        65,
+        14,
+        41,
+        13,
+        49,
+        17
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        18,
+        61
+      ],
+      "tree_cycle": [
+        18,
+        61,
+        26,
+        62,
+        14,
+        41,
+        13,
+        53,
+        18
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        18,
+        66
+      ],
+      "tree_cycle": [
+        18,
+        66,
+        8,
+        65,
+        14,
+        41,
+        13,
+        53,
+        18
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        18,
+        72
+      ],
+      "tree_cycle": [
+        18,
+        72,
+        24,
+        42,
+        0,
+        41,
+        13,
+        53,
+        18
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        19,
+        56
+      ],
+      "tree_cycle": [
+        19,
+        56,
+        5,
+        40,
+        0,
+        41,
+        13,
+        45,
+        19
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        19,
+        67
+      ],
+      "tree_cycle": [
+        19,
+        67,
+        8,
+        65,
+        14,
+        41,
+        13,
+        45,
+        19
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        19,
+        76
+      ],
+      "tree_cycle": [
+        19,
+        76,
+        26,
+        62,
+        14,
+        41,
+        13,
+        45,
+        19
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        20,
+        57
+      ],
+      "tree_cycle": [
+        20,
+        57,
+        37,
+        65,
+        14,
+        41,
+        13,
+        53,
+        20
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        20,
+        64
+      ],
+      "tree_cycle": [
+        20,
+        64,
+        7,
+        62,
+        14,
+        41,
+        13,
+        53,
+        20
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        20,
+        79
+      ],
+      "tree_cycle": [
+        20,
+        79,
+        33,
+        43,
+        0,
+        41,
+        13,
+        53,
+        20
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        21,
+        58
+      ],
+      "tree_cycle": [
+        21,
+        58,
+        38,
+        62,
+        14,
+        41,
+        13,
+        49,
+        21
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        21,
+        70
+      ],
+      "tree_cycle": [
+        21,
+        70,
+        23,
+        42,
+        0,
+        41,
+        13,
+        49,
+        21
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        21,
+        73
+      ],
+      "tree_cycle": [
+        21,
+        73,
+        27,
+        65,
+        14,
+        41,
+        13,
+        49,
+        21
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        22,
+        50
+      ],
+      "tree_cycle": [
+        22,
+        50,
+        26,
+        62,
+        14,
+        41,
+        0,
+        42,
+        22
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        22,
+        54
+      ],
+      "tree_cycle": [
+        22,
+        54,
+        27,
+        65,
+        14,
+        41,
+        0,
+        42,
+        22
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        23,
+        67
+      ],
+      "tree_cycle": [
+        23,
+        67,
+        8,
+        65,
+        14,
+        41,
+        0,
+        42,
+        23
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        24,
+        75
+      ],
+      "tree_cycle": [
+        24,
+        75,
+        37,
+        65,
+        14,
+        41,
+        0,
+        42,
+        24
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        24,
+        78
+      ],
+      "tree_cycle": [
+        24,
+        78,
+        38,
+        62,
+        14,
+        41,
+        0,
+        42,
+        24
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        25,
+        46
+      ],
+      "tree_cycle": [
+        25,
+        46,
+        22,
+        42,
+        0,
+        40,
+        6,
+        60,
+        25
+      ],
+      "spectator": 1,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        25,
+        68
+      ],
+      "tree_cycle": [
+        25,
+        68,
+        9,
+        52,
+        4,
+        40,
+        6,
+        60,
+        25
+      ],
+      "spectator": 0,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        25,
+        79
+      ],
+      "tree_cycle": [
+        25,
+        79,
+        33,
+        43,
+        0,
+        40,
+        6,
+        60,
+        25
+      ],
+      "spectator": 1,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        28,
+        46
+      ],
+      "tree_cycle": [
+        28,
+        46,
+        22,
+        42,
+        0,
+        41,
+        15,
+        74,
+        28
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        28,
+        58
+      ],
+      "tree_cycle": [
+        28,
+        58,
+        38,
+        62,
+        14,
+        41,
+        15,
+        74,
+        28
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        28,
+        66
+      ],
+      "tree_cycle": [
+        28,
+        66,
+        8,
+        65,
+        14,
+        41,
+        15,
+        74,
+        28
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        29,
+        54
+      ],
+      "tree_cycle": [
+        29,
+        54,
+        27,
+        65,
+        14,
+        41,
+        15,
+        77,
+        29
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        29,
+        56
+      ],
+      "tree_cycle": [
+        29,
+        56,
+        5,
+        40,
+        0,
+        41,
+        15,
+        77,
+        29
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        29,
+        63
+      ],
+      "tree_cycle": [
+        29,
+        63,
+        7,
+        62,
+        14,
+        41,
+        15,
+        77,
+        29
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        30,
+        50
+      ],
+      "tree_cycle": [
+        30,
+        50,
+        26,
+        62,
+        14,
+        41,
+        15,
+        71,
+        30
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        30,
+        57
+      ],
+      "tree_cycle": [
+        30,
+        57,
+        37,
+        65,
+        14,
+        41,
+        15,
+        71,
+        30
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        30,
+        69
+      ],
+      "tree_cycle": [
+        30,
+        69,
+        32,
+        43,
+        0,
+        41,
+        15,
+        71,
+        30
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        31,
+        47
+      ],
+      "tree_cycle": [
+        31,
+        47,
+        37,
+        65,
+        14,
+        41,
+        0,
+        43,
+        31
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        31,
+        55
+      ],
+      "tree_cycle": [
+        31,
+        55,
+        38,
+        62,
+        14,
+        41,
+        0,
+        43,
+        31
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        32,
+        63
+      ],
+      "tree_cycle": [
+        32,
+        63,
+        7,
+        62,
+        14,
+        41,
+        0,
+        43,
+        32
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        32,
+        66
+      ],
+      "tree_cycle": [
+        32,
+        66,
+        8,
+        65,
+        14,
+        41,
+        0,
+        43,
+        32
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        33,
+        73
+      ],
+      "tree_cycle": [
+        33,
+        73,
+        27,
+        65,
+        14,
+        41,
+        0,
+        43,
+        33
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        33,
+        76
+      ],
+      "tree_cycle": [
+        33,
+        76,
+        26,
+        62,
+        14,
+        41,
+        0,
+        43,
+        33
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        34,
+        47
+      ],
+      "tree_cycle": [
+        34,
+        47,
+        37,
+        65,
+        14,
+        62,
+        26,
+        61,
+        34
+      ],
+      "spectator": 0,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        34,
+        70
+      ],
+      "tree_cycle": [
+        34,
+        70,
+        23,
+        42,
+        0,
+        41,
+        14,
+        62,
+        26,
+        61,
+        34
+      ],
+      "spectator": 1,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        35,
+        51
+      ],
+      "tree_cycle": [
+        35,
+        51,
+        31,
+        43,
+        0,
+        41,
+        15,
+        74,
+        35
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        35,
+        59
+      ],
+      "tree_cycle": [
+        35,
+        59,
+        27,
+        65,
+        14,
+        41,
+        15,
+        74,
+        35
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        35,
+        64
+      ],
+      "tree_cycle": [
+        35,
+        64,
+        7,
+        62,
+        14,
+        41,
+        15,
+        74,
+        35
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        36,
+        55
+      ],
+      "tree_cycle": [
+        36,
+        55,
+        38,
+        62,
+        14,
+        41,
+        15,
+        71,
+        36
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        36,
+        60
+      ],
+      "tree_cycle": [
+        36,
+        60,
+        6,
+        40,
+        0,
+        41,
+        15,
+        71,
+        36
+      ],
+      "spectator": 1,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        36,
+        67
+      ],
+      "tree_cycle": [
+        36,
+        67,
+        8,
+        65,
+        14,
+        41,
+        15,
+        71,
+        36
+      ],
+      "spectator": 0,
+      "access_length": 6
+    },
+    {
+      "non_tree_edge": [
+        39,
+        51
+      ],
+      "tree_cycle": [
+        39,
+        51,
+        31,
+        43,
+        0,
+        40,
+        5,
+        56,
+        39
+      ],
+      "spectator": 1,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        39,
+        68
+      ],
+      "tree_cycle": [
+        39,
+        68,
+        9,
+        52,
+        4,
+        40,
+        5,
+        56,
+        39
+      ],
+      "spectator": 0,
+      "access_length": 8
+    },
+    {
+      "non_tree_edge": [
+        39,
+        72
+      ],
+      "tree_cycle": [
+        39,
+        72,
+        24,
+        42,
+        0,
+        40,
+        5,
+        56,
+        39
+      ],
+      "spectator": 1,
+      "access_length": 8
+    }
+  ],
+  "chosen_spectral_lattice_rank": 14,
+  "lattice_projection": "first 14 fundamental coordinates, arbitrary marking, surjective",
+  "spectral_character_correction": "chi_T(difference,parity)=(-1)^parity * T(total_flux mod2); equality because difference and total agree mod2. No exact equality to exchange alone for surjective nonzero T on translation lattice; correct by spatial T or restrict translations to index-two kernel.",
+  "scope": "actual equivariant difference Abel-Jacobi map on configuration complex into marked Kummer orbifold; lattice quotient choice not canonical or physical identification"
+}
