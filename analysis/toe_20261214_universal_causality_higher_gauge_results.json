@@ -1,0 +1,433 @@
+{
+  "geometric_mean": {
+    "trials": 100,
+    "max_abs_error": 7.176481631177012e-13
+  },
+  "laminate": {
+    "rational_trials": 103,
+    "examples": [
+      {
+        "layers": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            4
+          ]
+        ],
+        "photon_Q": [
+          "5/2",
+          "5/2",
+          "1"
+        ],
+        "scalar_Q": [
+          "8/5",
+          "8/5",
+          "16/25"
+        ]
+      },
+      {
+        "layers": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "photon_Q": [
+          "3/2",
+          "4/3",
+          "2"
+        ],
+        "scalar_Q": [
+          "9/7",
+          "8/7",
+          "12/7"
+        ]
+      },
+      {
+        "layers": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "photon_Q": [
+          "1",
+          "4/3",
+          "4/3"
+        ],
+        "scalar_Q": [
+          "1",
+          "4/3",
+          "4/3"
+        ]
+      }
+    ],
+    "scalar_bloch_velocity": [
+      [
+        0.1,
+        0.7998122373537894
+      ],
+      [
+        0.03,
+        0.7999831228758034
+      ],
+      [
+        0.01,
+        0.7999981249737789
+      ],
+      [
+        0.003,
+        0.7999998312497877
+      ]
+    ]
+  },
+  "autonomous_ancilla": {
+    "trials": 120,
+    "max_symmetry_error": 2.084119245527701e-12,
+    "max_SW_error_delta32": 0.0003678852546393524
+  },
+  "modular": [
+    {
+      "p": 3,
+      "n": 1,
+      "sectors": 105,
+      "S_entries": 11025,
+      "T_entries": 105,
+      "orthogonality_pairs": 289,
+      "fusion_coefficients": 525,
+      "fusion": [
+        {
+          "pair": [
+            0,
+            27
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            27,
+            104
+          ],
+          "nonzero": 3,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            104,
+            104
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 3
+        },
+        {
+          "pair": [
+            70,
+            42
+          ],
+          "nonzero": 3,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            22,
+            100
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 1
+        }
+      ],
+      "nonzero_S": 5409
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "sectors": 2889,
+      "S_entries": 8346321,
+      "T_entries": 2889,
+      "orthogonality_pairs": 361,
+      "fusion_coefficients": 14445,
+      "fusion": [
+        {
+          "pair": [
+            0,
+            243
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            243,
+            2888
+          ],
+          "nonzero": 27,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            2888,
+            2888
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 9
+        },
+        {
+          "pair": [
+            314,
+            574
+          ],
+          "nonzero": 27,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            24,
+            1073
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 1
+        }
+      ],
+      "nonzero_S": 2864241
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "sectors": 745,
+      "S_entries": 555025,
+      "T_entries": 745,
+      "orthogonality_pairs": 361,
+      "fusion_coefficients": 3725,
+      "fusion": [
+        {
+          "pair": [
+            0,
+            125
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            125,
+            744
+          ],
+          "nonzero": 5,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            744,
+            744
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 5
+        },
+        {
+          "pair": [
+            274,
+            589
+          ],
+          "nonzero": 5,
+          "max_multiplicity": 1
+        },
+        {
+          "pair": [
+            111,
+            180
+          ],
+          "nonzero": 1,
+          "max_multiplicity": 1
+        }
+      ],
+      "nonzero_S": 183025
+    }
+  ],
+  "fourform": [
+    {
+      "p": 3,
+      "n": 1,
+      "holonomy_multiplicities": [
+        1,
+        72,
+        8
+      ],
+      "ranks": [
+        {
+          "0": 81
+        },
+        {
+          "0": 3,
+          "2": 78
+        },
+        {
+          "0": 3,
+          "2": 78
+        }
+      ],
+      "reduced_sectors": [
+        6561,
+        945,
+        945
+      ],
+      "T3_dimension": 82161
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "holonomy_multiplicities": [
+        1,
+        648,
+        80
+      ],
+      "ranks": [
+        {
+          "0": 729
+        },
+        {
+          "0": 3,
+          "2": 240,
+          "4": 486
+        },
+        {
+          "0": 27,
+          "2": 702
+        }
+      ],
+      "reduced_sectors": [
+        531441,
+        26001,
+        76545
+      ],
+      "T3_dimension": 23503689
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "holonomy_multiplicities": [
+        1,
+        600,
+        24
+      ],
+      "ranks": [
+        {
+          "0": 625
+        },
+        {
+          "0": 5,
+          "2": 620
+        },
+        {
+          "0": 5,
+          "2": 620
+        }
+      ],
+      "reduced_sectors": [
+        390625,
+        18625,
+        18625
+      ],
+      "T3_dimension": 12012625
+    }
+  ],
+  "free_center_braids": {
+    "trials": 235,
+    "same_graph_K5": {
+      "p": 5,
+      "symplectic_exponent": 0,
+      "free_center_exponent": 5
+    },
+    "sample": [
+      [
+        3,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        3,
+        2,
+        5,
+        2
+      ],
+      [
+        3,
+        2,
+        5,
+        2
+      ]
+    ]
+  }
+}

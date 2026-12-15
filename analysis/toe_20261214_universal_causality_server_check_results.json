@@ -1,0 +1,48 @@
+{
+  "modular": [
+    {
+      "p": 3,
+      "n": 2,
+      "passed": 300,
+      "nonzero": 136
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "passed": 300,
+      "nonzero": 135
+    }
+  ],
+  "fourform": [
+    {
+      "p": 3,
+      "n": 1,
+      "sum": [
+        6561,
+        945,
+        945
+      ],
+      "total": 82161,
+      "method": "direct kernel enumeration, five holonomies"
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "sum": [
+        531441,
+        26001,
+        76545
+      ],
+      "total": 23503689,
+      "method": "direct kernel enumeration, five holonomies"
+    }
+  ],
+  "braid_bfs": {
+    "raw": 243,
+    "gauge_reduced": 9
+  },
+  "coordinate_pullback": {
+    "trials": 100,
+    "max_error": 3.774758283725532e-15
+  }
+}
