@@ -42,6 +42,6 @@ def main():
         assert r==10 and forbid==5
         # Rank10 means any formal cubic, even with all filtration zero
         # conditions, can be manufactured by an unknown weight lambda.
-        out.append({'char':f['char'],'weight':b['weight'],'trace_ansatz_rank':r,'flag_constraints_rank':forbid,'allowed_cubic_image_dim':r-forbid,'weight_kernel_after_flag_dim':12-forbid})
+        out.append({'char':f['char'],'weight':b['weight'],'trace_ansatz_rank':r,'flag_constraints_rank':forbid,'allowed_cubic_image_dim':r-forbid,'allowed_weight_space_dim':12-forbid,'cubic_map_kernel_dim':12-r})
  return {'prime':p,'rows':out,'scope':'hypothetical point-local cubic trace ansatz in residue-dual coordinates; rank proves locality+flag cannot uniquely fix actual kappa, not actual geometric cubic'}
 if __name__=='__main__':print(json.dumps(main(),indent=2))
