@@ -1,0 +1,513 @@
+{
+  "geometry": {
+    "planes": 90,
+    "spreads": 459,
+    "closed_spreads": 27,
+    "orbits": [
+      {
+        "size": 27,
+        "stabilizer": 1920,
+        "complement_in_orbit": true
+      },
+      {
+        "size": 216,
+        "stabilizer": 240,
+        "complement_in_orbit": false
+      },
+      {
+        "size": 216,
+        "stabilizer": 240,
+        "complement_in_orbit": false
+      }
+    ],
+    "schlafli_spectrum": {
+      "-2.0": 20,
+      "4.0": 6,
+      "16.0": 1
+    },
+    "GQ24_triples": 45,
+    "chart_transfer_spectrum": {
+      "8.0": 50,
+      "20.0": 24,
+      "32.0": 15,
+      "80.0": 1
+    },
+    "Schreier_distinct": 507,
+    "holonomy_order": 576,
+    "holonomy_generators": 3,
+    "example_closed_spread": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        13,
+        22,
+        31
+      ],
+      [
+        5,
+        16,
+        26,
+        36
+      ],
+      [
+        6,
+        19,
+        30,
+        38
+      ],
+      [
+        7,
+        15,
+        27,
+        39
+      ],
+      [
+        8,
+        20,
+        24,
+        34
+      ],
+      [
+        9,
+        17,
+        28,
+        33
+      ],
+      [
+        10,
+        14,
+        29,
+        35
+      ],
+      [
+        11,
+        21,
+        25,
+        32
+      ],
+      [
+        12,
+        18,
+        23,
+        37
+      ]
+    ]
+  },
+  "temporal": {
+    "photon_speed": 1.5,
+    "minimal_scalar_speed_limit": 1.8371173070873836,
+    "layers": [
+      {
+        "k": 0.1,
+        "half_trace": 0.9831577878028976,
+        "stable": true,
+        "scalar_speed": 1.8379174285320024,
+        "growth_per_period": 0
+      },
+      {
+        "k": 0.03,
+        "half_trace": 0.9984815157632392,
+        "stable": true,
+        "scalar_speed": 1.8371890917701064,
+        "growth_per_period": 0
+      },
+      {
+        "k": 0.01,
+        "half_trace": 0.9998312532812252,
+        "stable": true,
+        "scalar_speed": 1.837125280962164,
+        "growth_per_period": 0
+      },
+      {
+        "k": 0.003,
+        "half_trace": 0.999984812526578,
+        "stable": true,
+        "scalar_speed": 1.8371180247197818,
+        "growth_per_period": 0
+      },
+      {
+        "k": 2.0,
+        "half_trace": -1.8507833229890247,
+        "stable": false,
+        "scalar_speed": null,
+        "growth_per_period": 1.226170370233964
+      }
+    ],
+    "smooth": [
+      {
+        "k": 0.03,
+        "minimal_half_trace": 0.9987472995556252,
+        "conformal_half_trace": 0.9989876708139939,
+        "photon_half_trace": 0.9989876708478425
+      },
+      {
+        "k": 0.2,
+        "minimal_half_trace": 0.9447179166583061,
+        "conformal_half_trace": 0.9553364890922096,
+        "photon_half_trace": 0.955336489125606
+      },
+      {
+        "k": 1.0,
+        "minimal_half_trace": -0.1574026586028288,
+        "conformal_half_trace": 0.07073720166310474,
+        "photon_half_trace": 0.0707372016677029
+      },
+      {
+        "k": 2.0,
+        "minimal_half_trace": -1.536946480726883,
+        "conformal_half_trace": -0.989992496581676,
+        "photon_half_trace": -0.9899924966004454
+      },
+      {
+        "k": 3.0,
+        "minimal_half_trace": -0.6350018346693324,
+        "conformal_half_trace": -0.21079579941829035,
+        "photon_half_trace": -0.2107957994307797
+      }
+    ]
+  },
+  "exchange": {
+    "adjacent": {
+      "zero_modes": 8,
+      "gap": 0.5063257131820567,
+      "largest_eigenvalue": 12.00000000000004,
+      "heat_spectral_dimension": [
+        [
+          0.03,
+          0.4226401974492036
+        ],
+        [
+          0.1,
+          1.2463186904172563
+        ],
+        [
+          0.3,
+          2.4710443993788775
+        ],
+        [
+          1,
+          2.2624765080957805
+        ],
+        [
+          3,
+          0.43695779706869897
+        ],
+        [
+          10,
+          0.00931053440927806
+        ]
+      ],
+      "trace": 3456,
+      "trace_square": 30768
+    },
+    "all_pairs": {
+      "zero_modes": 2,
+      "gap": 7.640393128760477,
+      "largest_eigenvalue": 29.09905258717141,
+      "heat_spectral_dimension": [
+        [
+          0.03,
+          1.0438607416247718
+        ],
+        [
+          0.1,
+          2.984712508587416
+        ],
+        [
+          0.3,
+          5.115566339563649
+        ],
+        [
+          1,
+          0.08483483052525748
+        ],
+        [
+          3,
+          2.038489150018351e-08
+        ],
+        [
+          10,
+          1.2337291463022054e-31
+        ]
+      ],
+      "trace": 8640,
+      "trace_square": 175920
+    }
+  },
+  "weighted_code_and_projection": {
+    "code": {
+      "n": 161,
+      "k": 1,
+      "dX": 53,
+      "dZ": 5,
+      "X_rank": 19,
+      "Z_rank": 141,
+      "weighted_monomial_checks": 12649,
+      "weight_counts": {
+        "2": 81,
+        "1": 80
+      }
+    },
+    "closed_gauge_projection": {
+      "surviving": 49,
+      "annihilated": 32,
+      "phase_checks": 729
+    }
+  },
+  "holonomy": {
+    "center_containing_subgroups": 212,
+    "center_free_subgroups": 481,
+    "center_containing_census": [
+      {
+        "rank": 0,
+        "projection_ranks": [
+          0,
+          0
+        ],
+        "fixed_dim": 86,
+        "count": 1
+      },
+      {
+        "rank": 1,
+        "projection_ranks": [
+          0,
+          1
+        ],
+        "fixed_dim": 38,
+        "count": 4
+      },
+      {
+        "rank": 1,
+        "projection_ranks": [
+          1,
+          0
+        ],
+        "fixed_dim": 80,
+        "count": 4
+      },
+      {
+        "rank": 1,
+        "projection_ranks": [
+          1,
+          1
+        ],
+        "fixed_dim": 32,
+        "count": 32
+      },
+      {
+        "rank": 2,
+        "projection_ranks": [
+          0,
+          2
+        ],
+        "fixed_dim": 22,
+        "count": 1
+      },
+      {
+        "rank": 2,
+        "projection_ranks": [
+          1,
+          1
+        ],
+        "fixed_dim": 32,
+        "count": 16
+      },
+      {
+        "rank": 2,
+        "projection_ranks": [
+          1,
+          2
+        ],
+        "fixed_dim": 16,
+        "count": 32
+      },
+      {
+        "rank": 2,
+        "projection_ranks": [
+          2,
+          0
+        ],
+        "fixed_dim": 78,
+        "count": 1
+      },
+      {
+        "rank": 2,
+        "projection_ranks": [
+          2,
+          1
+        ],
+        "fixed_dim": 30,
+        "count": 32
+      },
+      {
+        "rank": 2,
+        "projection_ranks": [
+          2,
+          2
+        ],
+        "fixed_dim": 14,
+        "count": 48
+      },
+      {
+        "rank": 3,
+        "projection_ranks": [
+          1,
+          2
+        ],
+        "fixed_dim": 16,
+        "count": 4
+      },
+      {
+        "rank": 3,
+        "projection_ranks": [
+          2,
+          1
+        ],
+        "fixed_dim": 30,
+        "count": 4
+      },
+      {
+        "rank": 3,
+        "projection_ranks": [
+          2,
+          2
+        ],
+        "fixed_dim": 14,
+        "count": 32
+      },
+      {
+        "rank": 4,
+        "projection_ranks": [
+          2,
+          2
+        ],
+        "fixed_dim": 14,
+        "count": 1
+      }
+    ],
+    "residual_types": [
+      {
+        "ranks": [
+          0,
+          0
+        ],
+        "type": "A2+E6",
+        "count": 1
+      },
+      {
+        "ranks": [
+          0,
+          1
+        ],
+        "type": "A2+D4+U1^2",
+        "count": 4
+      },
+      {
+        "ranks": [
+          0,
+          2
+        ],
+        "type": "A2+G2",
+        "count": 1
+      },
+      {
+        "ranks": [
+          1,
+          0
+        ],
+        "type": "U1^2+E6",
+        "count": 4
+      },
+      {
+        "ranks": [
+          1,
+          1
+        ],
+        "type": "U1^2+D4+U1^2",
+        "count": 48
+      },
+      {
+        "ranks": [
+          1,
+          2
+        ],
+        "type": "U1^2+G2",
+        "count": 36
+      },
+      {
+        "ranks": [
+          2,
+          0
+        ],
+        "type": "0+E6",
+        "count": 1
+      },
+      {
+        "ranks": [
+          2,
+          1
+        ],
+        "type": "0+D4+U1^2",
+        "count": 36
+      },
+      {
+        "ranks": [
+          2,
+          2
+        ],
+        "type": "0+G2",
+        "count": 81
+      }
+    ],
+    "center_free_census": [
+      {
+        "rank": 0,
+        "fixed_dim": 248,
+        "count": 1
+      },
+      {
+        "rank": 1,
+        "fixed_dim": 86,
+        "count": 96
+      },
+      {
+        "rank": 1,
+        "fixed_dim": 92,
+        "count": 12
+      },
+      {
+        "rank": 1,
+        "fixed_dim": 134,
+        "count": 12
+      },
+      {
+        "rank": 2,
+        "fixed_dim": 32,
+        "count": 216
+      },
+      {
+        "rank": 2,
+        "fixed_dim": 50,
+        "count": 144
+      }
+    ],
+    "E6_clock_invariant_root_components": [
+      [
+        24,
+        4
+      ]
+    ],
+    "G2_order5_fixed_positive_roots": [
+      [
+        1,
+        0
+      ]
+    ],
+    "SM_Lie_algebra_example": "A2+G2 -> A2+A1+U1"
+  }
+}
