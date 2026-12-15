@@ -1,0 +1,2149 @@
+{
+  "cuts": [
+    {
+      "name": "square_pair",
+      "vertices": 6,
+      "edges": 7,
+      "minCut": 2,
+      "maxCut": 3,
+      "pairChecks": 15,
+      "edgeCuts": [
+        {
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            0,
+            1
+          ],
+          "cut": 2,
+          "firstPossiblePower": 3
+        },
+        {
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0
+          ],
+          "cut": 2,
+          "firstPossiblePower": 3
+        },
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "cut": 2,
+          "firstPossiblePower": 3
+        },
+        {
+          "a": [
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            1,
+            0
+          ],
+          "b": [
+            2,
+            0
+          ],
+          "cut": 2,
+          "firstPossiblePower": 3
+        },
+        {
+          "a": [
+            1,
+            1
+          ],
+          "b": [
+            2,
+            1
+          ],
+          "cut": 2,
+          "firstPossiblePower": 3
+        },
+        {
+          "a": [
+            2,
+            0
+          ],
+          "b": [
+            2,
+            1
+          ],
+          "cut": 2,
+          "firstPossiblePower": 3
+        }
+      ]
+    },
+    {
+      "name": "cube",
+      "vertices": 8,
+      "edges": 12,
+      "minCut": 3,
+      "maxCut": 3,
+      "pairChecks": 28,
+      "edgeCuts": [
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            0,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            0
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            0
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            0,
+            0,
+            1
+          ],
+          "b": [
+            0,
+            1,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            0,
+            0,
+            1
+          ],
+          "b": [
+            1,
+            0,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1,
+            0
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            0,
+            1,
+            1
+          ],
+          "b": [
+            1,
+            1,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            1,
+            0
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            1,
+            0,
+            1
+          ],
+          "b": [
+            1,
+            1,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        },
+        {
+          "a": [
+            1,
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1,
+            1
+          ],
+          "cut": 3,
+          "firstPossiblePower": 5
+        }
+      ]
+    },
+    {
+      "name": "periodic_3cube",
+      "vertices": 27,
+      "edges": 81,
+      "minCut": 6,
+      "maxCut": 6,
+      "pairChecks": 351,
+      "edgeCuts": [
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            0,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            1
+          ],
+          "b": [
+            0,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            1
+          ],
+          "b": [
+            0,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            1
+          ],
+          "b": [
+            0,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            1
+          ],
+          "b": [
+            1,
+            0,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            1
+          ],
+          "b": [
+            2,
+            0,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            2
+          ],
+          "b": [
+            0,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            2
+          ],
+          "b": [
+            0,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            2
+          ],
+          "b": [
+            1,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            0,
+            2
+          ],
+          "b": [
+            2,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            0,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            2,
+            1,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            1
+          ],
+          "b": [
+            0,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            1
+          ],
+          "b": [
+            0,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            1
+          ],
+          "b": [
+            1,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            1
+          ],
+          "b": [
+            2,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            0,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            1,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            2,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            0
+          ],
+          "b": [
+            0,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            0
+          ],
+          "b": [
+            0,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            0
+          ],
+          "b": [
+            1,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            0
+          ],
+          "b": [
+            2,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            1
+          ],
+          "b": [
+            0,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            1
+          ],
+          "b": [
+            1,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            1
+          ],
+          "b": [
+            2,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            2
+          ],
+          "b": [
+            1,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            0,
+            2,
+            2
+          ],
+          "b": [
+            2,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            1,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            1
+          ],
+          "b": [
+            1,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            1
+          ],
+          "b": [
+            1,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            1
+          ],
+          "b": [
+            1,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            1
+          ],
+          "b": [
+            2,
+            0,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            2
+          ],
+          "b": [
+            1,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            2
+          ],
+          "b": [
+            1,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            0,
+            2
+          ],
+          "b": [
+            2,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            0
+          ],
+          "b": [
+            1,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            0
+          ],
+          "b": [
+            2,
+            1,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            1
+          ],
+          "b": [
+            1,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            1
+          ],
+          "b": [
+            1,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            1
+          ],
+          "b": [
+            2,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            2
+          ],
+          "b": [
+            1,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            1,
+            2
+          ],
+          "b": [
+            2,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            2,
+            0
+          ],
+          "b": [
+            1,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            2,
+            0
+          ],
+          "b": [
+            1,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            2,
+            0
+          ],
+          "b": [
+            2,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            2,
+            1
+          ],
+          "b": [
+            1,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            2,
+            1
+          ],
+          "b": [
+            2,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            1,
+            2,
+            2
+          ],
+          "b": [
+            2,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            1,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            1
+          ],
+          "b": [
+            2,
+            0,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            1
+          ],
+          "b": [
+            2,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            1
+          ],
+          "b": [
+            2,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            2
+          ],
+          "b": [
+            2,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            0,
+            2
+          ],
+          "b": [
+            2,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            1,
+            0
+          ],
+          "b": [
+            2,
+            1,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            1,
+            0
+          ],
+          "b": [
+            2,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            1,
+            0
+          ],
+          "b": [
+            2,
+            2,
+            0
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            1,
+            1
+          ],
+          "b": [
+            2,
+            1,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            1,
+            1
+          ],
+          "b": [
+            2,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            1,
+            2
+          ],
+          "b": [
+            2,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            2,
+            0
+          ],
+          "b": [
+            2,
+            2,
+            1
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            2,
+            0
+          ],
+          "b": [
+            2,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        },
+        {
+          "a": [
+            2,
+            2,
+            1
+          ],
+          "b": [
+            2,
+            2,
+            2
+          ],
+          "cut": 6,
+          "firstPossiblePower": 11
+        }
+      ]
+    }
+  ],
+  "bell": {
+    "normalizer": 729,
+    "checks": 23328,
+    "rows": [
+      {
+        "erased": 0,
+        "mask": 0,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 1,
+        "mask": 1,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 1,
+        "mask": 2,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 2,
+        "mask": 3,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 1,
+        "mask": 4,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 2,
+        "mask": 5,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 2,
+        "mask": 6,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 3,
+        "mask": 7,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 1,
+        "mask": 8,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 2,
+        "mask": 9,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 2,
+        "mask": 10,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 3,
+        "mask": 11,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 2,
+        "mask": 12,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 3,
+        "mask": 13,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 3,
+        "mask": 14,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 4,
+        "mask": 15,
+        "distinctObserved": 9,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 1,
+        "mask": 16,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 2,
+        "mask": 17,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 2,
+        "mask": 18,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 3,
+        "mask": 19,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 2,
+        "mask": 20,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 3,
+        "mask": 21,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 3,
+        "mask": 22,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 4,
+        "mask": 23,
+        "distinctObserved": 9,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 2,
+        "mask": 24,
+        "distinctObserved": 729,
+        "minLabels": 1,
+        "maxLabels": 1
+      },
+      {
+        "erased": 3,
+        "mask": 25,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 3,
+        "mask": 26,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 4,
+        "mask": 27,
+        "distinctObserved": 9,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 3,
+        "mask": 28,
+        "distinctObserved": 81,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 4,
+        "mask": 29,
+        "distinctObserved": 9,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 4,
+        "mask": 30,
+        "distinctObserved": 9,
+        "minLabels": 9,
+        "maxLabels": 9
+      },
+      {
+        "erased": 5,
+        "mask": 31,
+        "distinctObserved": 1,
+        "minLabels": 9,
+        "maxLabels": 9
+      }
+    ],
+    "clifford": 81,
+    "survival": [
+      {
+        "pairSuccess": 0.5,
+        "logicalBell": 0.5,
+        "twoBlockGate": 0.25
+      },
+      {
+        "pairSuccess": 0.6,
+        "logicalBell": 0.6825600000000001,
+        "twoBlockGate": 0.4658881536000001
+      },
+      {
+        "pairSuccess": 0.7,
+        "logicalBell": 0.8369199999999999,
+        "twoBlockGate": 0.7004350863999999
+      },
+      {
+        "pairSuccess": 0.8,
+        "logicalBell": 0.94208,
+        "twoBlockGate": 0.8875147264000001
+      },
+      {
+        "pairSuccess": 0.9,
+        "logicalBell": 0.9914399999999999,
+        "twoBlockGate": 0.9829532735999997
+      },
+      {
+        "pairSuccess": 0.95,
+        "logicalBell": 0.9988418749999999,
+        "twoBlockGate": 0.9976850912535153
+      },
+      {
+        "pairSuccess": 0.99,
+        "logicalBell": 0.9999901494,
+        "twoBlockGate": 0.9999802988970342
+      }
+    ]
+  },
+  "clock": {
+    "checks": 11584,
+    "rows": [
+      {
+        "L": 3,
+        "eta": 0.1,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-13
+      },
+      {
+        "L": 3,
+        "eta": 0.1,
+        "r": 0.1,
+        "maxInvariantResidual": 2.842170943040401e-14
+      },
+      {
+        "L": 3,
+        "eta": 0.1,
+        "r": 1,
+        "maxInvariantResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 3,
+        "eta": 0.1,
+        "r": 10,
+        "maxInvariantResidual": 1.6653345369377348e-16
+      },
+      {
+        "L": 3,
+        "eta": 0.25,
+        "r": 0.0145947,
+        "maxInvariantResidual": 5.684341886080802e-14
+      },
+      {
+        "L": 3,
+        "eta": 0.25,
+        "r": 0.1,
+        "maxInvariantResidual": 7.105427357601002e-15
+      },
+      {
+        "L": 3,
+        "eta": 0.25,
+        "r": 1,
+        "maxInvariantResidual": 8.881784197001252e-16
+      },
+      {
+        "L": 3,
+        "eta": 0.25,
+        "r": 10,
+        "maxInvariantResidual": 1.1102230246251565e-16
+      },
+      {
+        "L": 3,
+        "eta": 0.5,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-13
+      },
+      {
+        "L": 3,
+        "eta": 0.5,
+        "r": 0.1,
+        "maxInvariantResidual": 2.842170943040401e-14
+      },
+      {
+        "L": 3,
+        "eta": 0.5,
+        "r": 1,
+        "maxInvariantResidual": 8.881784197001252e-16
+      },
+      {
+        "L": 3,
+        "eta": 0.5,
+        "r": 10,
+        "maxInvariantResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 3,
+        "eta": 0.5773502691896258,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-12
+      },
+      {
+        "L": 3,
+        "eta": 0.5773502691896258,
+        "r": 0.1,
+        "maxInvariantResidual": 2.842170943040401e-14
+      },
+      {
+        "L": 3,
+        "eta": 0.5773502691896258,
+        "r": 1,
+        "maxInvariantResidual": 1.0658141036401503e-14
+      },
+      {
+        "L": 3,
+        "eta": 0.5773502691896258,
+        "r": 10,
+        "maxInvariantResidual": 3.552713678800501e-15
+      },
+      {
+        "L": 4,
+        "eta": 0.1,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-13
+      },
+      {
+        "L": 4,
+        "eta": 0.1,
+        "r": 0.1,
+        "maxInvariantResidual": 2.842170943040401e-14
+      },
+      {
+        "L": 4,
+        "eta": 0.1,
+        "r": 1,
+        "maxInvariantResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 4,
+        "eta": 0.1,
+        "r": 10,
+        "maxInvariantResidual": 2.220446049250313e-16
+      },
+      {
+        "L": 4,
+        "eta": 0.25,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-13
+      },
+      {
+        "L": 4,
+        "eta": 0.25,
+        "r": 0.1,
+        "maxInvariantResidual": 7.105427357601002e-15
+      },
+      {
+        "L": 4,
+        "eta": 0.25,
+        "r": 1,
+        "maxInvariantResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 4,
+        "eta": 0.25,
+        "r": 10,
+        "maxInvariantResidual": 2.220446049250313e-16
+      },
+      {
+        "L": 4,
+        "eta": 0.5,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.2505552149377763e-12
+      },
+      {
+        "L": 4,
+        "eta": 0.5,
+        "r": 0.1,
+        "maxInvariantResidual": 8.526512829121202e-14
+      },
+      {
+        "L": 4,
+        "eta": 0.5,
+        "r": 1,
+        "maxInvariantResidual": 5.329070518200751e-15
+      },
+      {
+        "L": 4,
+        "eta": 0.5,
+        "r": 10,
+        "maxInvariantResidual": 3.552713678800501e-15
+      },
+      {
+        "L": 4,
+        "eta": 0.5773502691896258,
+        "r": 0.0145947,
+        "maxInvariantResidual": 2.1600499167107046e-12
+      },
+      {
+        "L": 4,
+        "eta": 0.5773502691896258,
+        "r": 0.1,
+        "maxInvariantResidual": 2.5579538487363607e-13
+      },
+      {
+        "L": 4,
+        "eta": 0.5773502691896258,
+        "r": 1,
+        "maxInvariantResidual": 3.375077994860476e-14
+      },
+      {
+        "L": 4,
+        "eta": 0.5773502691896258,
+        "r": 10,
+        "maxInvariantResidual": 7.105427357601002e-15
+      },
+      {
+        "L": 5,
+        "eta": 0.1,
+        "r": 0.0145947,
+        "maxInvariantResidual": 5.684341886080802e-14
+      },
+      {
+        "L": 5,
+        "eta": 0.1,
+        "r": 0.1,
+        "maxInvariantResidual": 1.4210854715202004e-14
+      },
+      {
+        "L": 5,
+        "eta": 0.1,
+        "r": 1,
+        "maxInvariantResidual": 8.881784197001252e-16
+      },
+      {
+        "L": 5,
+        "eta": 0.1,
+        "r": 10,
+        "maxInvariantResidual": 2.220446049250313e-16
+      },
+      {
+        "L": 5,
+        "eta": 0.25,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-13
+      },
+      {
+        "L": 5,
+        "eta": 0.25,
+        "r": 0.1,
+        "maxInvariantResidual": 1.4210854715202004e-14
+      },
+      {
+        "L": 5,
+        "eta": 0.25,
+        "r": 1,
+        "maxInvariantResidual": 8.881784197001252e-16
+      },
+      {
+        "L": 5,
+        "eta": 0.25,
+        "r": 10,
+        "maxInvariantResidual": 1.1102230246251565e-16
+      },
+      {
+        "L": 5,
+        "eta": 0.5,
+        "r": 0.0145947,
+        "maxInvariantResidual": 3.410605131648481e-13
+      },
+      {
+        "L": 5,
+        "eta": 0.5,
+        "r": 0.1,
+        "maxInvariantResidual": 8.526512829121202e-14
+      },
+      {
+        "L": 5,
+        "eta": 0.5,
+        "r": 1,
+        "maxInvariantResidual": 5.329070518200751e-15
+      },
+      {
+        "L": 5,
+        "eta": 0.5,
+        "r": 10,
+        "maxInvariantResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 5,
+        "eta": 0.5773502691896258,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-12
+      },
+      {
+        "L": 5,
+        "eta": 0.5773502691896258,
+        "r": 0.1,
+        "maxInvariantResidual": 1.8474111129762605e-13
+      },
+      {
+        "L": 5,
+        "eta": 0.5773502691896258,
+        "r": 1,
+        "maxInvariantResidual": 1.0658141036401503e-14
+      },
+      {
+        "L": 5,
+        "eta": 0.5773502691896258,
+        "r": 10,
+        "maxInvariantResidual": 7.105427357601002e-15
+      },
+      {
+        "L": 8,
+        "eta": 0.1,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-13
+      },
+      {
+        "L": 8,
+        "eta": 0.1,
+        "r": 0.1,
+        "maxInvariantResidual": 2.842170943040401e-14
+      },
+      {
+        "L": 8,
+        "eta": 0.1,
+        "r": 1,
+        "maxInvariantResidual": 3.552713678800501e-15
+      },
+      {
+        "L": 8,
+        "eta": 0.1,
+        "r": 10,
+        "maxInvariantResidual": 2.7755575615628914e-16
+      },
+      {
+        "L": 8,
+        "eta": 0.25,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.1368683772161603e-13
+      },
+      {
+        "L": 8,
+        "eta": 0.25,
+        "r": 0.1,
+        "maxInvariantResidual": 1.4210854715202004e-14
+      },
+      {
+        "L": 8,
+        "eta": 0.25,
+        "r": 1,
+        "maxInvariantResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 8,
+        "eta": 0.25,
+        "r": 10,
+        "maxInvariantResidual": 2.220446049250313e-16
+      },
+      {
+        "L": 8,
+        "eta": 0.5,
+        "r": 0.0145947,
+        "maxInvariantResidual": 1.2505552149377763e-12
+      },
+      {
+        "L": 8,
+        "eta": 0.5,
+        "r": 0.1,
+        "maxInvariantResidual": 8.526512829121202e-14
+      },
+      {
+        "L": 8,
+        "eta": 0.5,
+        "r": 1,
+        "maxInvariantResidual": 5.329070518200751e-15
+      },
+      {
+        "L": 8,
+        "eta": 0.5,
+        "r": 10,
+        "maxInvariantResidual": 3.552713678800501e-15
+      },
+      {
+        "L": 8,
+        "eta": 0.5773502691896258,
+        "r": 0.0145947,
+        "maxInvariantResidual": 2.1600499167107046e-12
+      },
+      {
+        "L": 8,
+        "eta": 0.5773502691896258,
+        "r": 0.1,
+        "maxInvariantResidual": 2.5579538487363607e-13
+      },
+      {
+        "L": 8,
+        "eta": 0.5773502691896258,
+        "r": 1,
+        "maxInvariantResidual": 3.375077994860476e-14
+      },
+      {
+        "L": 8,
+        "eta": 0.5773502691896258,
+        "r": 10,
+        "maxInvariantResidual": 7.105427357601002e-15
+      }
+    ],
+    "criticalCourant": 0.5773502691896258,
+    "note": "strict inequality needed for stable all modes; boundary Jordan block possible"
+  },
+  "family": {
+    "rows": [
+      {
+        "i": 0,
+        "j": 1,
+        "k": 2,
+        "dualLineBundle": "L_3^*",
+        "mirrorH1": 0,
+        "source": "balanced Tian-Yau report"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "k": 1,
+        "dualLineBundle": "L_2^*",
+        "mirrorH1": 0,
+        "source": "balanced Tian-Yau report"
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "k": 0,
+        "dualLineBundle": "L_1^*",
+        "mirrorH1": 0,
+        "source": "balanced Tian-Yau report"
+      }
+    ],
+    "symChecks": 25,
+    "metric": [
+      {
+        "g": 0,
+        "symmetricMass": 2,
+        "doubleMass": 1,
+        "ratio": 2
+      },
+      {
+        "g": 0.5,
+        "symmetricMass": 1,
+        "doubleMass": 0.8,
+        "ratio": 1.25
+      },
+      {
+        "g": 1,
+        "symmetricMass": 0.4,
+        "doubleMass": 0.5,
+        "ratio": 0.8
+      },
+      {
+        "g": 2,
+        "symmetricMass": 0.11764705882352941,
+        "doubleMass": 0.2,
+        "ratio": 0.5882352941176471
+      },
+      {
+        "g": 4,
+        "symmetricMass": 0.03076923076923077,
+        "doubleMass": 0.058823529411764705,
+        "ratio": 0.5230769230769231
+      },
+      {
+        "g": 10,
+        "symmetricMass": 0.004987531172069825,
+        "doubleMass": 0.009900990099009901,
+        "ratio": 0.5037406483790524
+      }
+    ],
+    "antisymDimension": 351,
+    "symDimension": 378,
+    "adjointBranchDimension": 248
+  }
+}
