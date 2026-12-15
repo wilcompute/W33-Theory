@@ -1,0 +1,104 @@
+{
+  "prime": 10009,
+  "Fermat_rational_flex_points": [
+    [
+      0,
+      1,
+      1045
+    ],
+    [
+      0,
+      1,
+      8965
+    ],
+    [
+      0,
+      1,
+      10008
+    ],
+    [
+      1,
+      0,
+      1045
+    ],
+    [
+      1,
+      0,
+      8965
+    ],
+    [
+      1,
+      0,
+      10008
+    ],
+    [
+      1,
+      1045,
+      0
+    ],
+    [
+      1,
+      8965,
+      0
+    ],
+    [
+      1,
+      10008,
+      0
+    ]
+  ],
+  "rows": [
+    {
+      "char": 0,
+      "projective_equivalence": false,
+      "reason": "nonmatching rational flex point count"
+    },
+    {
+      "char": 1,
+      "projective_equivalence": true,
+      "matrix_from_Fermat_to_family": [
+        [
+          4777,
+          4731,
+          3571
+        ],
+        [
+          2763,
+          5900,
+          9028
+        ],
+        [
+          5770,
+          7913,
+          9425
+        ]
+      ],
+      "scalar": 9573,
+      "frames_tested": 55
+    },
+    {
+      "char": 2,
+      "projective_equivalence": true,
+      "matrix_from_Fermat_to_family": [
+        [
+          4777,
+          4731,
+          3571
+        ],
+        [
+          9343,
+          1987,
+          57
+        ],
+        [
+          2800,
+          7265,
+          5722
+        ]
+      ],
+      "scalar": 9590,
+      "frames_tested": 60
+    }
+  ],
+  "scope": "direct polynomial substitution proves exact Fp-projective equivalence of genuine intrinsic invariant plane cubics for branches1/2 to Fermat; branch0 not equivalent over Fp. No characteristic-zero lift certified."
+}

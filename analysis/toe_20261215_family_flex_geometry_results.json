@@ -1,0 +1,207 @@
+{
+  "prime": 10009,
+  "rows": [
+    {
+      "char": 0,
+      "rational_flex_count": 3,
+      "rational_flex_points": [
+        [
+          0,
+          1,
+          1478
+        ],
+        [
+          0,
+          1,
+          1646
+        ],
+        [
+          0,
+          1,
+          6885
+        ]
+      ],
+      "Hessian_terms": [
+        {
+          "exponent": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": 9432
+        }
+      ]
+    },
+    {
+      "char": 1,
+      "rational_flex_count": 9,
+      "rational_flex_points": [
+        [
+          1,
+          4524,
+          1467
+        ],
+        [
+          1,
+          5192,
+          8610
+        ],
+        [
+          1,
+          5579,
+          641
+        ],
+        [
+          1,
+          6009,
+          4917
+        ],
+        [
+          1,
+          6247,
+          8740
+        ],
+        [
+          1,
+          6677,
+          171
+        ],
+        [
+          1,
+          7762,
+          6361
+        ],
+        [
+          1,
+          8817,
+          8371
+        ],
+        [
+          1,
+          9247,
+          758
+        ]
+      ],
+      "Hessian_terms": [
+        {
+          "exponent": [
+            3,
+            0,
+            0
+          ],
+          "coefficient": 7485
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": 7535
+        },
+        {
+          "exponent": [
+            0,
+            3,
+            0
+          ],
+          "coefficient": 8369
+        },
+        {
+          "exponent": [
+            0,
+            0,
+            3
+          ],
+          "coefficient": 1716
+        }
+      ]
+    },
+    {
+      "char": 2,
+      "rational_flex_count": 9,
+      "rational_flex_points": [
+        [
+          1,
+          868,
+          3976
+        ],
+        [
+          1,
+          1737,
+          6505
+        ],
+        [
+          1,
+          1799,
+          8395
+        ],
+        [
+          1,
+          3759,
+          7218
+        ],
+        [
+          1,
+          4837,
+          915
+        ],
+        [
+          1,
+          5292,
+          4689
+        ],
+        [
+          1,
+          5382,
+          8824
+        ],
+        [
+          1,
+          6473,
+          5118
+        ],
+        [
+          1,
+          9889,
+          4405
+        ]
+      ],
+      "Hessian_terms": [
+        {
+          "exponent": [
+            3,
+            0,
+            0
+          ],
+          "coefficient": 6205
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            1
+          ],
+          "coefficient": 9650
+        },
+        {
+          "exponent": [
+            0,
+            3,
+            0
+          ],
+          "coefficient": 5482
+        },
+        {
+          "exponent": [
+            0,
+            0,
+            3
+          ],
+          "coefficient": 1571
+        }
+      ]
+    }
+  ],
+  "scope": "actual plane cubic Hessian flexes over finite field. Branches with same j and point count as Fermat plus rational flex are projectively equivalent after selecting flex origin; zero rational flex rules out projective equivalence over base field."
+}

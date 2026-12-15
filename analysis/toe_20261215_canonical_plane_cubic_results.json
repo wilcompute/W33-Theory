@@ -1,0 +1,171 @@
+{
+  "prime": 10009,
+  "rows": [
+    {
+      "char": 0,
+      "canonical_Y_to_Z_up_to_scalar": [
+        [
+          676,
+          0,
+          0
+        ],
+        [
+          0,
+          8575,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "invariant_map_rank": 10,
+      "lift_shear_rank": 8,
+      "curve_type": "Hesse diagonal",
+      "cubic_coefficients": [
+        {
+          "exponents": [
+            3,
+            0,
+            0
+          ],
+          "value": 8004
+        },
+        {
+          "exponents": [
+            0,
+            3,
+            0
+          ],
+          "value": 5036
+        },
+        {
+          "exponents": [
+            0,
+            0,
+            3
+          ],
+          "value": 2429
+        }
+      ],
+      "smooth": true,
+      "discriminant_nonzero_test": 1179,
+      "j_invariant": 0,
+      "rational_points": 10173,
+      "Frobenius_trace": -163,
+      "same_character_normal_forms": "a!=0: z(a xy + Delta z\u00b2) with Delta=e-cd/a+b c\u00b2/a\u00b2; a=0,b!=0: z(b y\u00b2+c xz+d yz+e z\u00b2), c decides smooth tangent conic vs degenerate."
+    },
+    {
+      "char": 1,
+      "canonical_Y_to_Z_up_to_scalar": [
+        [
+          0,
+          2092,
+          0
+        ],
+        [
+          0,
+          0,
+          5310
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "invariant_map_rank": 10,
+      "lift_shear_rank": 8,
+      "curve_type": "cyclic order-three cubic",
+      "cubic_coefficients": [
+        {
+          "exponents": [
+            2,
+            1,
+            0
+          ],
+          "value": 2446
+        },
+        {
+          "exponents": [
+            1,
+            0,
+            2
+          ],
+          "value": 3253
+        },
+        {
+          "exponents": [
+            0,
+            2,
+            1
+          ],
+          "value": 5239
+        }
+      ],
+      "smooth": true,
+      "discriminant_nonzero_test": null,
+      "j_invariant": 0,
+      "rational_points": 9828,
+      "Frobenius_trace": 182,
+      "same_character_normal_forms": "a!=0: z(a xy + Delta z\u00b2) with Delta=e-cd/a+b c\u00b2/a\u00b2; a=0,b!=0: z(b y\u00b2+c xz+d yz+e z\u00b2), c decides smooth tangent conic vs degenerate."
+    },
+    {
+      "char": 2,
+      "canonical_Y_to_Z_up_to_scalar": [
+        [
+          0,
+          0,
+          9048
+        ],
+        [
+          4841,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "invariant_map_rank": 10,
+      "lift_shear_rank": 8,
+      "curve_type": "cyclic order-three cubic",
+      "cubic_coefficients": [
+        {
+          "exponents": [
+            2,
+            0,
+            1
+          ],
+          "value": 1543
+        },
+        {
+          "exponents": [
+            1,
+            2,
+            0
+          ],
+          "value": 4052
+        },
+        {
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "value": 3429
+        }
+      ],
+      "smooth": true,
+      "discriminant_nonzero_test": null,
+      "j_invariant": 0,
+      "rational_points": 9828,
+      "Frobenius_trace": 182,
+      "same_character_normal_forms": "a!=0: z(a xy + Delta z\u00b2) with Delta=e-cd/a+b c\u00b2/a\u00b2; a=0,b!=0: z(b y\u00b2+c xz+d yz+e z\u00b2), c decides smooth tangent conic vs degenerate."
+    }
+  ],
+  "scope": "actual canonical ternary cubic on intrinsic-plane quotient defined by determinant kernel identification and actual YYZ; invariant under lift shears up to scalar; remaining xzz,yzz,zzz not computed"
+}

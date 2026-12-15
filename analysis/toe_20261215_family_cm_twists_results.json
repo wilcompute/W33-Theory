@@ -1,0 +1,78 @@
+{
+  "prime": 10009,
+  "primitive_root": 11,
+  "j0_twist_classes": [
+    {
+      "twist_class": 0,
+      "B": 1,
+      "point_count": 9828,
+      "trace": 182
+    },
+    {
+      "twist_class": 1,
+      "B": 11,
+      "point_count": 9847,
+      "trace": 163
+    },
+    {
+      "twist_class": 2,
+      "B": 121,
+      "point_count": 10029,
+      "trace": -19
+    },
+    {
+      "twist_class": 3,
+      "B": 1331,
+      "point_count": 10192,
+      "trace": -182
+    },
+    {
+      "twist_class": 4,
+      "B": 4632,
+      "point_count": 10173,
+      "trace": -163
+    },
+    {
+      "twist_class": 5,
+      "B": 907,
+      "point_count": 9991,
+      "trace": 19
+    }
+  ],
+  "Fermat_plane_cubic_point_count": 9828,
+  "Fermat_twist": [
+    {
+      "twist_class": 0,
+      "B": 1,
+      "point_count": 9828,
+      "trace": 182
+    }
+  ],
+  "family_curves": [
+    {
+      "char": 0,
+      "point_count": 10173,
+      "trace": -163,
+      "sextic_twist_class": 4,
+      "B": 4632,
+      "CM_trace_integer_v": 67
+    },
+    {
+      "char": 1,
+      "point_count": 9828,
+      "trace": 182,
+      "sextic_twist_class": 0,
+      "B": 1,
+      "CM_trace_integer_v": 48
+    },
+    {
+      "char": 2,
+      "point_count": 9828,
+      "trace": 182,
+      "sextic_twist_class": 0,
+      "B": 1,
+      "CM_trace_integer_v": 48
+    }
+  ],
+  "scope": "arithmetic of finite-field intrinsic cubic invariants; genus-one curve over finite field has rational point, j=0 curves fall into six classes, matched by distinct traces. Not characteristic-zero modulus or observed physics"
+}

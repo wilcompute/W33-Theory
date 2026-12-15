@@ -1,0 +1,82 @@
+{
+  "malignant_distinct_syndromes": 2180,
+  "malignant_supports": 634,
+  "minimal_supports": 32,
+  "forced_repeat_checks": [
+    74,
+    80,
+    81,
+    84,
+    85,
+    88,
+    89,
+    93,
+    97,
+    98,
+    99
+  ],
+  "remaining_constraints": 21,
+  "solutions": [
+    {
+      "objective": "count",
+      "checks": [
+        14,
+        34,
+        54,
+        74,
+        80,
+        81,
+        83,
+        84,
+        85,
+        87,
+        88,
+        89,
+        92,
+        93,
+        94,
+        97,
+        98,
+        99
+      ],
+      "count": 18,
+      "weight": 220,
+      "objective_value": 18,
+      "proved_no_cheaper_hitting_set": true,
+      "exact_search_nodes": 3,
+      "eliminated_malignant_pairs": 189270,
+      "total_verification_weight": 822
+    },
+    {
+      "objective": "weight",
+      "checks": [
+        13,
+        14,
+        33,
+        34,
+        54,
+        74,
+        75,
+        80,
+        81,
+        84,
+        85,
+        88,
+        89,
+        92,
+        93,
+        97,
+        98,
+        99
+      ],
+      "count": 18,
+      "weight": 196,
+      "objective_value": 196,
+      "proved_no_cheaper_hitting_set": true,
+      "exact_search_nodes": 32,
+      "eliminated_malignant_pairs": 189270,
+      "total_verification_weight": 798
+    }
+  ],
+  "proof": "For mixed prep+original-check fault, appended repeat subset ideal and hits every malignant residual. For mixed prep+appended-check fault first rank100 verification ideal; accepted prep stabilizer, single cat fault residual <=1. Two prep faults ideal first verification; two check faults accepted data residual <=2 including same circuit. Hence accepted output correctable for all <=2 modeled preparation+verification faults with ideal block decoder. No hardware threshold or recovery-noise proof."
+}
