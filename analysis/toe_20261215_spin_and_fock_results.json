@@ -1,0 +1,84 @@
+{
+  "short_spatial_cycle_counts": {
+    "4": 0,
+    "6": 0
+  },
+  "all_filling_sixth_moment_difference": "24*302*binomial(76,n-2) for 2<=n<=78; proof in report",
+  "many_particle_cover": [
+    {
+      "particles": 2,
+      "configurations": 3160,
+      "hopping_edges": 12246,
+      "ordered_parity_cover_reachable": 6320,
+      "moments_boson": [
+        24492,
+        451452,
+        11036796
+      ],
+      "moments_fermion": [
+        24492,
+        451452,
+        11029548
+      ],
+      "sixth_difference": 7248
+    },
+    {
+      "particles": 3,
+      "configurations": 82160,
+      "hopping_edges": 471471,
+      "ordered_parity_cover_reachable": 164320,
+      "moments_boson": [
+        942942,
+        27986502,
+        1192616556
+      ],
+      "moments_fermion": [
+        942942,
+        27986502,
+        1192065708
+      ],
+      "sixth_difference": 550848
+    }
+  ],
+  "spin_transport": {
+    "tested_SU2_transports": 64,
+    "conjugacy_residual": 1.1312701557838515e-16,
+    "spin_exchange_spectrum": [
+      -1,
+      1,
+      1,
+      1
+    ],
+    "sum_three_singlet_projections_spectrum": [
+      -5.551115123125783e-17,
+      -5.551115123125783e-17,
+      0.0,
+      0.0,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "common_all_singlet_space_dimension": 0
+  },
+  "gauge_dressed_pair": {
+    "native_octagon": [
+      0,
+      40,
+      4,
+      44,
+      1,
+      45,
+      13,
+      41
+    ],
+    "physical_dimension": 210,
+    "reference_occupation": 170,
+    "pair_creation_rank": 60,
+    "pair_nilpotent": true,
+    "disjoint_pairs_commute": true,
+    "path_difference_exact_Wilson_loop": true,
+    "closed_Gauss_one_charge_creation_forbidden": true,
+    "scope": "staggered particle-hole pair operators in fixed neutral total occupation; no relativistic pair-production rates"
+  }
+}

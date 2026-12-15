@@ -1,0 +1,41 @@
+{
+  "prior_verifier_faults": {
+    "exact_after_recovery": 1728,
+    "nontrivial_corrected": 744
+  },
+  "one_recovery_fault": {
+    "cat_reject": 19200,
+    "accepted_exact": 2304,
+    "round_disagree": 13504,
+    "accepted_correctable": 768
+  },
+  "one_total": 35776,
+  "two_distinct_check_faults": {
+    "round_disagree": 127855472,
+    "accepted_exact": 2607456,
+    "accepted_bad": 333000,
+    "decoder_reject": 115104,
+    "cat_reject": 486873600,
+    "accepted_correctable": 2177672
+  },
+  "two_total": 619962304,
+  "unique_cat_accepted_patterns_per_check": [
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99,
+    99
+  ],
+  "scope": "verified local cat measurements, two rounds, abort disagreement, blockwise virtual Pauli frame. Every nonidentity Pauli at single prep/gate and classical outcome flip; pairs in distinct recovery check circuits only, not pairs within a circuit, preparation+recovery mixed pairs, idles, loss or hardware thresholds"
+}
