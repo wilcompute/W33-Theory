@@ -1,0 +1,79 @@
+{
+  "channel": {
+    "spread_compression_entries": 6480,
+    "edge_gap_classes": 270,
+    "perfect_transfer_rank": 8
+  },
+  "flux": {
+    "line_cohomology_with_nontrivial_flat_third_factor": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "SM_anomalies": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mixed_E6_U1_normalized": [
+      1,
+      2
+    ],
+    "c2_Kahler_pairing_at_areas_6_3_2": 24
+  },
+  "scaling": [
+    {
+      "rank": 2,
+      "transvection_direction_orbit": 40,
+      "oriented_isotropic_planes": 80
+    },
+    {
+      "rank": 3,
+      "transvection_direction_orbit": 364,
+      "oriented_isotropic_planes": 7280
+    },
+    {
+      "rank": 4,
+      "transvection_direction_orbit": 3280,
+      "oriented_isotropic_planes": 596960
+    },
+    {
+      "rank": 5,
+      "transvection_direction_orbit": 29524,
+      "oriented_isotropic_planes": 48419360
+    }
+  ],
+  "boundary": {
+    "charge_multiplicities": [
+      49,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "projector_character_checks": 6561,
+    "postselection_probability": "1/9",
+    "minimal_boundary_character_dimension": 9
+  }
+}

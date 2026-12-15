@@ -1,0 +1,284 @@
+{
+  "channel": {
+    "orbit_sizes": [
+      45,
+      540,
+      1440
+    ],
+    "commutant_dimension": 3,
+    "edges": 270,
+    "unique_edge_gaps": 270,
+    "separating_weights": [
+      3512685,
+      3422622,
+      5153122,
+      1042681,
+      8563733,
+      6781152,
+      7721173,
+      786537,
+      5062223,
+      3853832,
+      1312378,
+      4638403,
+      9248972,
+      2859300,
+      737744,
+      7900070,
+      6112347,
+      7016021,
+      5217716,
+      7652084,
+      8443384,
+      8345551,
+      7438644,
+      4854149,
+      365695,
+      247595,
+      2251034,
+      493766,
+      3828876,
+      9216722,
+      9079761,
+      6421898,
+      3038386,
+      7892988,
+      5543638,
+      6916592,
+      1016343,
+      8813512,
+      7755005,
+      2778240
+    ],
+    "single_control_rank": 8,
+    "single_control_singular_values": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "all_control_ranks": [
+      8
+    ],
+    "C_to_W_frame_scalar": 3.9999999999999973,
+    "W_to_C_frame_scalar": 3.333333333333331,
+    "lie_dimension": 2025
+  },
+  "chirality": {
+    "flux_rows": [
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        2,
+        -1
+      ],
+      [
+        2,
+        -1,
+        0
+      ]
+    ],
+    "inverse_areas": [
+      1,
+      2,
+      3
+    ],
+    "indices": [
+      1,
+      2,
+      0
+    ],
+    "net_27_index": 3,
+    "c2_coefficients": [
+      3,
+      0,
+      3
+    ],
+    "c3": 6,
+    "flux_solutions_in_box": 18,
+    "SM_anomaly_numerators": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "weak_doublets": 4
+  },
+  "conformal": [
+    {
+      "delta": 0,
+      "frequency": 1,
+      "small_mass_coefficient": 1.0,
+      "observed": 0.9999996666842925,
+      "finite_mass_halftrace": -0.6194681233803327
+    },
+    {
+      "delta": 0,
+      "frequency": 2,
+      "small_mass_coefficient": 1.0,
+      "observed": 0.9999996666842925,
+      "finite_mass_halftrace": -0.6194681233803327
+    },
+    {
+      "delta": 0.1,
+      "frequency": 1,
+      "small_mass_coefficient": 1.0022296571715914,
+      "observed": 1.0022293233102886,
+      "finite_mass_halftrace": -0.6200588909379681
+    },
+    {
+      "delta": 0.1,
+      "frequency": 2,
+      "small_mass_coefficient": 1.0022296571715914,
+      "observed": 1.0022293225331325,
+      "finite_mass_halftrace": -0.6199575540978062
+    },
+    {
+      "delta": 0.25,
+      "frequency": 1,
+      "small_mass_coefficient": 1.01418510567422,
+      "observed": 1.0141847686107042,
+      "finite_mass_halftrace": -0.6232249789940667
+    },
+    {
+      "delta": 0.25,
+      "frequency": 2,
+      "small_mass_coefficient": 1.01418510567422,
+      "observed": 1.0141847643918567,
+      "finite_mass_halftrace": -0.6225764258263724
+    },
+    {
+      "delta": 0.5,
+      "frequency": 1,
+      "small_mass_coefficient": 1.0606601717798212,
+      "observed": 1.060659822416099,
+      "finite_mass_halftrace": -0.6355085835455478
+    },
+    {
+      "delta": 0.5,
+      "frequency": 2,
+      "small_mass_coefficient": 1.0606601717798212,
+      "observed": 1.0606598030427072,
+      "finite_mass_halftrace": -0.6326695445412259
+    }
+  ],
+  "scaling": [
+    {
+      "rank": 2,
+      "states_formula": 80,
+      "degree": 8,
+      "endpoint_zero_fraction": 0.1,
+      "normalized_gap_upper_bound": 0.2777777777777778,
+      "measured_normalized_gap": 0.10912427985148208,
+      "graph_enumerated": true,
+      "heat_dimension": [
+        {
+          "t": 0.3,
+          "d_s": 0.5099871693524031
+        },
+        {
+          "t": 1.0,
+          "d_s": 1.4650933450894057
+        },
+        {
+          "t": 3.0,
+          "d_s": 2.7161671618452314
+        },
+        {
+          "t": 10.0,
+          "d_s": 2.3389992532526316
+        },
+        {
+          "t": 20.0,
+          "d_s": 0.9179454154537185
+        }
+      ],
+      "root_distance_shells": {
+        "0": 1,
+        "1": 4,
+        "2": 12,
+        "3": 21,
+        "4": 30,
+        "5": 10,
+        "6": 2
+      }
+    },
+    {
+      "rank": 3,
+      "states_formula": 7280,
+      "degree": 12,
+      "endpoint_zero_fraction": 0.10989010989010989,
+      "normalized_gap_upper_bound": 0.18724279835390947,
+      "measured_normalized_gap": 0.03641194226274139,
+      "graph_enumerated": true,
+      "heat_dimension": [
+        {
+          "t": 0.3,
+          "d_s": 0.5166395248775655,
+          "sampling_se": 0.0005975962811585902
+        },
+        {
+          "t": 1.0,
+          "d_s": 1.5859881486398704,
+          "sampling_se": 0.0020981643356875854
+        },
+        {
+          "t": 3.0,
+          "d_s": 3.6376989529693295,
+          "sampling_se": 0.008131889819432544
+        },
+        {
+          "t": 10.0,
+          "d_s": 5.050745735240078,
+          "sampling_se": 0.04123855046672651
+        },
+        {
+          "t": 20.0,
+          "d_s": 4.694286000493849,
+          "sampling_se": 0.08006045338890636
+        }
+      ],
+      "root_distance_shells": {
+        "0": 1,
+        "1": 4,
+        "2": 16,
+        "3": 46,
+        "4": 117,
+        "5": 224,
+        "6": 456,
+        "7": 824,
+        "8": 1556,
+        "9": 2221,
+        "10": 1321,
+        "11": 392,
+        "12": 87,
+        "13": 13,
+        "14": 2
+      }
+    },
+    {
+      "rank": 4,
+      "states_formula": 596960,
+      "degree": 16,
+      "endpoint_zero_fraction": 0.11097560975609756,
+      "normalized_gap_upper_bound": 0.14060356652949246,
+      "graph_enumerated": false
+    }
+  ],
+  "boundary": {
+    "bulk_charge_sectors": 81,
+    "combined_gauge_invariant_sectors": 81,
+    "exact_phase_checks": 59049,
+    "resource_basis_states": 729,
+    "physical_encoding": "|a,b,x> |q=abx> |y>; gauge invariant charged rotor"
+  }
+}
