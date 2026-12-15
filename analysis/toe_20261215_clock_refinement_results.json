@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "r": 1,
+      "N": 3,
+      "fine_address_dimension": 1,
+      "naive_commutator_exponent_mod_N": 1,
+      "coarse_phase_exponent_mod_3": 1,
+      "checks": 12,
+      "carry_states": 3
+    },
+    {
+      "r": 2,
+      "N": 9,
+      "fine_address_dimension": 3,
+      "naive_commutator_exponent_mod_N": 0,
+      "coarse_phase_exponent_mod_3": 1,
+      "checks": 36,
+      "carry_states": 3
+    },
+    {
+      "r": 3,
+      "N": 27,
+      "fine_address_dimension": 9,
+      "naive_commutator_exponent_mod_N": 0,
+      "coarse_phase_exponent_mod_3": 1,
+      "checks": 108,
+      "carry_states": 3
+    },
+    {
+      "r": 4,
+      "N": 81,
+      "fine_address_dimension": 27,
+      "naive_commutator_exponent_mod_N": 0,
+      "coarse_phase_exponent_mod_3": 1,
+      "checks": 324,
+      "carry_states": 3
+    },
+    {
+      "r": 5,
+      "N": 243,
+      "fine_address_dimension": 81,
+      "naive_commutator_exponent_mod_N": 0,
+      "coarse_phase_exponent_mod_3": 1,
+      "checks": 972,
+      "carry_states": 3
+    },
+    {
+      "r": 6,
+      "N": 729,
+      "fine_address_dimension": 243,
+      "naive_commutator_exponent_mod_N": 0,
+      "coarse_phase_exponent_mod_3": 1,
+      "checks": 2916,
+      "carry_states": 3
+    },
+    {
+      "r": 7,
+      "N": 2187,
+      "fine_address_dimension": 729,
+      "naive_commutator_exponent_mod_N": 0,
+      "coarse_phase_exponent_mod_3": 1,
+      "checks": 8748,
+      "carry_states": 3
+    }
+  ],
+  "total_checks": 13116,
+  "note": "Exact algebraic embedding via a tensor factor; does not determine physical refinement geometry or action scale."
+}

@@ -1,0 +1,253 @@
+{
+  "planck": {
+    "weyl_torus": [
+      {
+        "N": 3,
+        "degree": 3,
+        "gaussian_commutator_imag": 0.8839858375755567,
+        "commutator_residual": 0.13610640893247794,
+        "trace_abs": 0.0
+      },
+      {
+        "N": 9,
+        "degree": 9,
+        "gaussian_commutator_imag": 0.999984711053589,
+        "commutator_residual": 0.011251697241046325,
+        "trace_abs": 0.0
+      },
+      {
+        "N": 27,
+        "degree": 27,
+        "gaussian_commutator_imag": 1.0000000000000004,
+        "commutator_residual": 1.065230317383729e-08,
+        "trace_abs": 0.0
+      },
+      {
+        "N": 81,
+        "degree": 81,
+        "gaussian_commutator_imag": 0.9999999999999999,
+        "commutator_residual": 1.898913554449365e-14,
+        "trace_abs": 0.0
+      },
+      {
+        "N": 243,
+        "degree": 243,
+        "gaussian_commutator_imag": 1.0000000000000002,
+        "commutator_residual": 9.738333373404127e-14,
+        "trace_abs": 0.0
+      }
+    ],
+    "vector_holonomies": {
+      "0": 2241,
+      "2": 2160,
+      "1": 2160
+    },
+    "projective_representative_holonomies": {
+      "0": 520,
+      "2": 540,
+      "1": 540
+    },
+    "SI_reference": {
+      "h_SI_defined": 6.62607015e-34,
+      "hbar_SI": 1.0545718176461565e-34,
+      "length": 1.6162550244237053e-35,
+      "time": 5.391246448313605e-44,
+      "mass": 2.1764343427178984e-08,
+      "energy": 1956081636.698373
+    },
+    "conditional_planck_length_over_spacing": [
+      0.6387341629257717,
+      1.456275132062797,
+      3.341296322835318
+    ]
+  },
+  "planes": {
+    "bounds": [
+      {
+        "n": 2,
+        "conditional_gap": 0.15,
+        "gibbs_sigma_bound": 0.3333333333333333,
+        "all_direction_gap_lower": 0.1,
+        "adjacent_unnormalized_lower": 0.00022675736961451248
+      },
+      {
+        "n": 3,
+        "conditional_gap": 0.1978021978021978,
+        "gibbs_sigma_bound": 0.08333333333333333,
+        "all_direction_gap_lower": 0.1813186813186813,
+        "adjacent_unnormalized_lower": 0.0001665001665001665
+      },
+      {
+        "n": 4,
+        "conditional_gap": 0.21402439024390243,
+        "gibbs_sigma_bound": 0.02564102564102564,
+        "all_direction_gap_lower": 0.20853658536585365,
+        "adjacent_unnormalized_lower": 0.00010298102981029809
+      },
+      {
+        "n": 5,
+        "conditional_gap": 0.21948245495190355,
+        "gibbs_sigma_bound": 0.008333333333333333,
+        "all_direction_gap_lower": 0.21765343449397104,
+        "adjacent_unnormalized_lower": 6.699090012125917e-05
+      },
+      {
+        "n": 8,
+        "conditional_gap": 0.2221206168553609,
+        "gibbs_sigma_bound": 0.0003049710277523635,
+        "all_direction_gap_lower": 0.2220528765025535,
+        "adjacent_unnormalized_lower": 2.5673820846635854e-05
+      },
+      {
+        "n": 16,
+        "conditional_gap": 0.2222222067351736,
+        "gibbs_sigma_bound": 4.646114948879494e-08,
+        "all_direction_gap_lower": 0.22222219641047442,
+        "adjacent_unnormalized_lower": 6.221051941728239e-06
+      },
+      {
+        "n": 64,
+        "conditional_gap": 0.2222222222222222,
+        "gibbs_sigma_bound": 5.824648117512526e-31,
+        "all_direction_gap_lower": 0.2222222222222222,
+        "adjacent_unnormalized_lower": 3.797209999952535e-07
+      }
+    ],
+    "n2_gibbs_sigma": 0.33333333333333376,
+    "n2_conditional_adjacency_spectrum": {
+      "-6.0": 3,
+      "-0.0": 20,
+      "18.0": 1
+    },
+    "pair_charge_checks": 1458
+  },
+  "ward": {
+    "pure_gauge": [
+      {
+        "L": 6,
+        "wave": 1,
+        "q": 1.0471975511965976,
+        "bubble": -0.014837586857808513,
+        "seagull": 0.06020731290582336,
+        "pure_gauge_quadratic": 0.04536972604801485
+      },
+      {
+        "L": 6,
+        "wave": 2,
+        "q": 2.0943951023931953,
+        "bubble": -0.016880800778543755,
+        "seagull": 0.06020731290582336,
+        "pure_gauge_quadratic": 0.0433265121272796
+      },
+      {
+        "L": 8,
+        "wave": 1,
+        "q": 0.7853981633974483,
+        "bubble": -0.014403238109704996,
+        "seagull": 0.06022440323317456,
+        "pure_gauge_quadratic": 0.045821165123469565
+      },
+      {
+        "L": 8,
+        "wave": 2,
+        "q": 1.5707963267948966,
+        "bubble": -0.01588994906257225,
+        "seagull": 0.06022440323317456,
+        "pure_gauge_quadratic": 0.044334454170602305
+      },
+      {
+        "L": 12,
+        "wave": 1,
+        "q": 0.5235987755982988,
+        "bubble": -0.014058483296676059,
+        "seagull": 0.060228084606442266,
+        "pure_gauge_quadratic": 0.0461696013097662
+      },
+      {
+        "L": 12,
+        "wave": 2,
+        "q": 1.0471975511965976,
+        "bubble": -0.014852008909798656,
+        "seagull": 0.060228084606442266,
+        "pure_gauge_quadratic": 0.045376075696643606
+      },
+      {
+        "L": 16,
+        "wave": 1,
+        "q": 0.39269908169872414,
+        "bubble": -0.013930587832648006,
+        "seagull": 0.060228294146214376,
+        "pure_gauge_quadratic": 0.04629770631356637
+      },
+      {
+        "L": 16,
+        "wave": 2,
+        "q": 0.7853981633974483,
+        "bubble": -0.014406727153625556,
+        "seagull": 0.060228294146214376,
+        "pure_gauge_quadratic": 0.04582156699258882
+      },
+      {
+        "L": 24,
+        "wave": 1,
+        "q": 0.2617993877991494,
+        "bubble": -0.013837024974373988,
+        "seagull": 0.06022831234423167,
+        "pure_gauge_quadratic": 0.04639128736985768
+      },
+      {
+        "L": 24,
+        "wave": 2,
+        "q": 0.5235987755982988,
+        "bubble": -0.01405870752497368,
+        "seagull": 0.06022831234423167,
+        "pure_gauge_quadratic": 0.04616960481925799
+      }
+    ],
+    "similarity_bubble": -0.5188069073783359,
+    "similarity_seagull": 0.5188069073783358,
+    "similarity_residual": -1.1102230246251565e-16
+  },
+  "photons": {
+    "code": "[[5,1,3]]_3",
+    "weight_le2_checks": 681,
+    "weight3_logical_paulis": 80,
+    "single_error_syndromes": 41,
+    "KL_residual": 2.664535260207475e-15,
+    "three_photon_erasure_checks": 27
+  },
+  "matter": {
+    "E6_cubic_charge_triples": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "conditional_FD_flat_tests": 27,
+    "geometric_partner_found": false
+  },
+  "syndrome": [
+    {
+      "L": 3,
+      "edges": 189,
+      "vertices": 27,
+      "triangles": 324,
+      "single_X_or_Z_syndromes": 379,
+      "one_bad_round_trials": 758
+    },
+    {
+      "L": 4,
+      "edges": 448,
+      "vertices": 64,
+      "triangles": 768,
+      "single_X_or_Z_syndromes": 897,
+      "one_bad_round_trials": 1794
+    }
+  ]
+}

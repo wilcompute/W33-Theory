@@ -1,0 +1,76 @@
+{
+  "action": {
+    "hist": [
+      2241,
+      2160,
+      2160
+    ],
+    "associative": 531441,
+    "lifts": 100,
+    "planck_cell_phase_mismatch": 1.0943951023931953
+  },
+  "plane": {
+    "rows": [
+      {
+        "n": 2,
+        "all_direction_bound": 0.1,
+        "local_bound": 0.00022675736961451248
+      },
+      {
+        "n": 3,
+        "all_direction_bound": 0.1813186813186813,
+        "local_bound": 0.0001665001665001665
+      },
+      {
+        "n": 4,
+        "all_direction_bound": 0.20853658536585365,
+        "local_bound": 0.00010298102981029809
+      },
+      {
+        "n": 5,
+        "all_direction_bound": 0.217653434493971,
+        "local_bound": 0.00006699090012125917
+      },
+      {
+        "n": 8,
+        "all_direction_bound": 0.2220528765025535,
+        "local_bound": 0.000025673820846635854
+      },
+      {
+        "n": 16,
+        "all_direction_bound": 0.22222219641047442,
+        "local_bound": 0.000006221051941728239
+      },
+      {
+        "n": 64,
+        "all_direction_bound": 0.2222222222222222,
+        "local_bound": 3.797209999952535e-7
+      }
+    ],
+    "conditional_graph_checks": 576
+  },
+  "code": {
+    "distance_checks": 681,
+    "weight3_logicals": 80,
+    "syndromes": 41
+  },
+  "syndrome": {
+    "one_fault_checks": 21,
+    "all_equal_probability_model_wrong_patterns": 42,
+    "all_distinct_patterns": 18
+  },
+  "matter": {
+    "allowed": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ]
+  }
+}
