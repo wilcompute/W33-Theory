@@ -1,0 +1,763 @@
+{
+  "clock": {
+    "checks": 68920,
+    "maxSquaredRatio": 1.000000000000032,
+    "sample": [
+      {
+        "k": 0.7853981633974483,
+        "theta": 1.3245982664026021,
+        "speedRatio": 0.9200347266709854
+      },
+      {
+        "k": 1.5707963267948966,
+        "theta": 2.418858405776377,
+        "speedRatio": 0.6546536707079773
+      },
+      {
+        "k": 2.356194490192345,
+        "theta": 3.0294485155691206,
+        "speedRatio": 0.23471366782640218
+      },
+      {
+        "k": 3.141592653589793,
+        "theta": 3.141592653589793,
+        "speedRatio": 0
+      }
+    ],
+    "formula": "w=prod cos(k_i/2); theta=2 arccos(w)",
+    "scope": "half-shifts require finer lattice; group velocity bound not exact signal cone; integer implementation has doublers"
+  },
+  "memory": {
+    "rows": [
+      {
+        "t": 0,
+        "unitalNegativity": 0,
+        "pureResetNegativity": 0,
+        "identityCliffordFidelity": 0.1111111111111111,
+        "orthogonalCliffordFidelity": 0.1111111111111111
+      },
+      {
+        "t": 0.01,
+        "unitalNegativity": 0,
+        "pureResetNegativity": 0.003400666531340706,
+        "identityCliffordFidelity": 0.12,
+        "orthogonalCliffordFidelity": 0.11
+      },
+      {
+        "t": 0.05,
+        "unitalNegativity": 0,
+        "pureResetNegativity": 0.018416219575713287,
+        "identityCliffordFidelity": 0.15555555555555556,
+        "orthogonalCliffordFidelity": 0.10555555555555556
+      },
+      {
+        "t": 0.1,
+        "unitalNegativity": 0,
+        "pureResetNegativity": 0.04065148190976295,
+        "identityCliffordFidelity": 0.2,
+        "orthogonalCliffordFidelity": 0.1
+      },
+      {
+        "t": 0.2,
+        "unitalNegativity": 0,
+        "pureResetNegativity": 0.09814239699997197,
+        "identityCliffordFidelity": 0.2888888888888889,
+        "orthogonalCliffordFidelity": 0.08888888888888889
+      },
+      {
+        "t": 0.25,
+        "unitalNegativity": 0,
+        "pureResetNegativity": 0.13379593962199912,
+        "identityCliffordFidelity": 0.3333333333333333,
+        "orthogonalCliffordFidelity": 0.08333333333333333
+      },
+      {
+        "t": 0.3,
+        "unitalNegativity": 0.06666666666666665,
+        "pureResetNegativity": 0.17398481524309625,
+        "identityCliffordFidelity": 0.37777777777777777,
+        "orthogonalCliffordFidelity": 0.07777777777777778
+      },
+      {
+        "t": 0.5,
+        "unitalNegativity": 0.3333333333333333,
+        "pureResetNegativity": 0.37267799624996495,
+        "identityCliffordFidelity": 0.5555555555555556,
+        "orthogonalCliffordFidelity": 0.05555555555555555
+      },
+      {
+        "t": 1,
+        "unitalNegativity": 1,
+        "pureResetNegativity": 1,
+        "identityCliffordFidelity": 1,
+        "orthogonalCliffordFidelity": 0
+      }
+    ],
+    "frame": {
+      "unitaryChoiStates": 216,
+      "correlationDimension": 64,
+      "centeredFrameEigenvalue": 3,
+      "normalizedSecondMoment": 0.013888888888888888
+    },
+    "scope": "all unitary fidelity tests insensitive to output translation; negativity not universal quantum capacity"
+  },
+  "bell": {
+    "masks": [
+      {
+        "mask": 0,
+        "n": 5,
+        "all": [
+          1,
+          0,
+          0,
+          80,
+          240,
+          408
+        ],
+        "good": [
+          1,
+          0,
+          0,
+          0,
+          40,
+          40
+        ],
+        "accept": [
+          1,
+          40,
+          240,
+          2720,
+          10280,
+          16608
+        ],
+        "correct": [
+          1,
+          40,
+          0,
+          160,
+          1360,
+          1760
+        ]
+      },
+      {
+        "mask": 1,
+        "n": 4,
+        "all": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "good": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ],
+        "accept": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "correct": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ]
+      },
+      {
+        "mask": 2,
+        "n": 4,
+        "all": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "good": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ],
+        "accept": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "correct": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ]
+      },
+      {
+        "mask": 3,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 4,
+        "n": 4,
+        "all": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "good": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ],
+        "accept": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "correct": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ]
+      },
+      {
+        "mask": 5,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 6,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 8,
+        "n": 4,
+        "all": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "good": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ],
+        "accept": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "correct": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ]
+      },
+      {
+        "mask": 9,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 10,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 12,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 16,
+        "n": 4,
+        "all": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "good": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ],
+        "accept": [
+          1,
+          0,
+          48,
+          224,
+          456
+        ],
+        "correct": [
+          1,
+          0,
+          0,
+          32,
+          48
+        ]
+      },
+      {
+        "mask": 17,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 18,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 20,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "mask": 24,
+        "n": 3,
+        "all": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "good": [
+          1,
+          0,
+          24,
+          56
+        ],
+        "accept": [
+          1,
+          24,
+          192,
+          512
+        ],
+        "correct": [
+          1,
+          0,
+          24,
+          56
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "pairSurvival": 0.8,
+        "pairSubstitution": 0,
+        "accept": 0.9420799999999995,
+        "correct": 0.9420799999999995,
+        "conditionalLogicalError": 0,
+        "twoBlockAccept": 0.887514726399999,
+        "twoBlockCorrect": 0.887514726399999,
+        "commonCatastrophe02Accept": 0.869764431871999,
+        "commonCatastrophe02Correct": 0.869764431871999
+      },
+      {
+        "pairSurvival": 0.8,
+        "pairSubstitution": 0.001,
+        "accept": 0.9404423193310958,
+        "correct": 0.9398270767793788,
+        "conditionalLogicalError": 0.0006542055148630599,
+        "twoBlockAccept": 0.8844317559888507,
+        "twoBlockCorrect": 0.8832749342476724,
+        "commonCatastrophe02Accept": 0.8667431208690737,
+        "commonCatastrophe02Correct": 0.865609435562719
+      },
+      {
+        "pairSurvival": 0.8,
+        "pairSubstitution": 0.01,
+        "accept": 0.9257701814686393,
+        "correct": 0.9195439379081922,
+        "conditionalLogicalError": 0.006725474297054834,
+        "twoBlockAccept": 0.8570504288964774,
+        "twoBlockCorrect": 0.8455610537437053,
+        "commonCatastrophe02Accept": 0.8399094203185479,
+        "commonCatastrophe02Correct": 0.8286498326688312
+      },
+      {
+        "pairSurvival": 0.8,
+        "pairSubstitution": 0.05,
+        "accept": 0.8622485094999993,
+        "correct": 0.8296895230999999,
+        "conditionalLogicalError": 0.037760559793695414,
+        "twoBlockAccept": 0.7434724921349705,
+        "twoBlockCorrect": 0.6883847047419053,
+        "commonCatastrophe02Accept": 0.7286030422922709,
+        "commonCatastrophe02Correct": 0.6746170106470671
+      },
+      {
+        "pairSurvival": 0.9,
+        "pairSubstitution": 0,
+        "accept": 0.99144,
+        "correct": 0.99144,
+        "conditionalLogicalError": 0,
+        "twoBlockAccept": 0.9829532736,
+        "twoBlockCorrect": 0.9829532736,
+        "commonCatastrophe02Accept": 0.963294208128,
+        "commonCatastrophe02Correct": 0.963294208128
+      },
+      {
+        "pairSurvival": 0.9,
+        "pairSubstitution": 0.001,
+        "accept": 0.9901263304114758,
+        "correct": 0.9899054200391504,
+        "conditionalLogicalError": 0.0002231133195231827,
+        "twoBlockAccept": 0.980350150174095,
+        "twoBlockCorrect": 0.9799127406228868,
+        "commonCatastrophe02Accept": 0.960743147170613,
+        "commonCatastrophe02Correct": 0.960314485810429
+      },
+      {
+        "pairSurvival": 0.9,
+        "pairSubstitution": 0.01,
+        "accept": 0.9781769553305348,
+        "correct": 0.9757724671658631,
+        "conditionalLogicalError": 0.002458132091099241,
+        "twoBlockAccept": 0.9568301559397151,
+        "twoBlockCorrect": 0.9521319076789554,
+        "commonCatastrophe02Accept": 0.9376935528209208,
+        "commonCatastrophe02Correct": 0.9330892695253762
+      },
+      {
+        "pairSurvival": 0.9,
+        "pairSubstitution": 0.05,
+        "accept": 0.9229296008069,
+        "correct": 0.9069411406061373,
+        "conditionalLogicalError": 0.017323596715052014,
+        "twoBlockAccept": 0.8517990480455838,
+        "twoBlockCorrect": 0.8225422325239613,
+        "commonCatastrophe02Accept": 0.8347630670846722,
+        "commonCatastrophe02Correct": 0.806091387873482
+      },
+      {
+        "pairSurvival": 0.95,
+        "pairSubstitution": 0,
+        "accept": 0.9988418749999999,
+        "correct": 0.9988418749999999,
+        "conditionalLogicalError": 0,
+        "twoBlockAccept": 0.9976850912535153,
+        "twoBlockCorrect": 0.9976850912535153,
+        "commonCatastrophe02Accept": 0.9777313894284451,
+        "commonCatastrophe02Correct": 0.9777313894284451
+      },
+      {
+        "pairSurvival": 0.95,
+        "pairSubstitution": 0.001,
+        "accept": 0.9980239169399844,
+        "correct": 0.9979566367928968,
+        "conditionalLogicalError": 0.00006741336148918808,
+        "twoBlockAccept": 0.9960517387842288,
+        "twoBlockCorrect": 0.9959174489189898,
+        "commonCatastrophe02Accept": 0.9761307040085443,
+        "commonCatastrophe02Correct": 0.97599909994061
+      },
+      {
+        "pairSurvival": 0.95,
+        "pairSubstitution": 0.01,
+        "accept": 0.9903604091425142,
+        "correct": 0.9894241827803266,
+        "conditionalLogicalError": 0.0009453390437913489,
+        "twoBlockAccept": 0.9808137399969281,
+        "twoBlockCorrect": 0.9789602134705172,
+        "commonCatastrophe02Accept": 0.9611974651969896,
+        "commonCatastrophe02Correct": 0.9593810092011068
+      },
+      {
+        "pairSurvival": 0.95,
+        "pairSubstitution": 0.05,
+        "accept": 0.9506390289228109,
+        "correct": 0.9405814232482306,
+        "conditionalLogicalError": 0.010579836687303779,
+        "twoBlockAccept": 0.903714563311305,
+        "twoBlockCorrect": 0.884693413759667,
+        "commonCatastrophe02Accept": 0.8856402720450789,
+        "commonCatastrophe02Correct": 0.8669995454844737
+      },
+      {
+        "pairSurvival": 0.99,
+        "pairSubstitution": 0,
+        "accept": 0.9999901494000005,
+        "correct": 0.9999901494000005,
+        "conditionalLogicalError": 0,
+        "twoBlockAccept": 0.9999802988970353,
+        "twoBlockCorrect": 0.9999802988970353,
+        "commonCatastrophe02Accept": 0.9799806929190946,
+        "commonCatastrophe02Correct": 0.9799806929190946
+      },
+      {
+        "pairSurvival": 0.99,
+        "pairSubstitution": 0.001,
+        "accept": 0.9997924238302769,
+        "correct": 0.9997859199662086,
+        "conditionalLogicalError": 0.00000650521439582441,
+        "twoBlockAccept": 0.99958489074842,
+        "twoBlockCorrect": 0.9995718857626781,
+        "commonCatastrophe02Accept": 0.9795931929334516,
+        "commonCatastrophe02Correct": 0.9795804480474244
+      },
+      {
+        "pairSurvival": 0.99,
+        "pairSubstitution": 0.01,
+        "accept": 0.9975200270460369,
+        "correct": 0.9971369857612702,
+        "conditionalLogicalError": 0.00038399357845575466,
+        "twoBlockAccept": 0.9950462043579262,
+        "twoBlockCorrect": 0.9942821683730716,
+        "commonCatastrophe02Accept": 0.9751452802707676,
+        "commonCatastrophe02Correct": 0.9743965250056101
+      },
+      {
+        "pairSurvival": 0.99,
+        "pairSubstitution": 0.05,
+        "accept": 0.9779077030061352,
+        "correct": 0.9694939443153046,
+        "conditionalLogicalError": 0.008603837217936117,
+        "twoBlockAccept": 0.9563034755987354,
+        "twoBlockCorrect": 0.9399185080640469,
+        "commonCatastrophe02Accept": 0.9371774060867607,
+        "commonCatastrophe02Correct": 0.9211201379027659
+      }
+    ],
+    "scope": "uniform wrong complete pair label, independent conditional on no common catastrophe; exact classical label decoder, no physical optical analyzer"
+  }
+}
