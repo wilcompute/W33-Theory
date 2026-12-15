@@ -1,0 +1,137 @@
+{
+  "cup": [
+    {
+      "L": 3,
+      "cells": 1944,
+      "random_checks": 40,
+      "quartic_checks": 729,
+      "greedy_gate_layers": 24,
+      "max_gates_per_physical_edge": 24
+    },
+    {
+      "L": 4,
+      "cells": 6144,
+      "random_checks": 40,
+      "quartic_checks": 729,
+      "greedy_gate_layers": 24,
+      "max_gates_per_physical_edge": 24
+    }
+  ],
+  "extensions": {
+    "ext": [
+      {
+        "from": 2,
+        "to": 1,
+        "h": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "from": 3,
+        "to": 1,
+        "h": [
+          0,
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "h": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "h": [
+          0,
+          0,
+          9,
+          0
+        ]
+      },
+      {
+        "from": 1,
+        "to": 3,
+        "h": [
+          0,
+          0,
+          6,
+          0
+        ]
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "h": [
+          0,
+          9,
+          0,
+          0
+        ]
+      }
+    ],
+    "allowed": [
+      {
+        "L1_dual": 2,
+        "L2_dual": 1,
+        "moduli_powers": [
+          1,
+          0
+        ]
+      },
+      {
+        "L1_dual": 3,
+        "L2_dual": 0,
+        "moduli_powers": [
+          2,
+          1
+        ]
+      }
+    ],
+    "texture": "x^2 (a x+b y+c z)"
+  },
+  "gap": [
+    {
+      "rank": 2,
+      "bound": 0.12920918810140178
+    },
+    {
+      "rank": 3,
+      "bound": 0.055555555555555504
+    },
+    {
+      "rank": 4,
+      "bound": 0.033316142468122395
+    },
+    {
+      "rank": 5,
+      "bound": 0.02351478619382239
+    },
+    {
+      "rank": 8,
+      "bound": 0.012551252626079853
+    },
+    {
+      "rank": 16,
+      "bound": 0.005756031051816844
+    },
+    {
+      "rank": 32,
+      "bound": 0.002812870036288599
+    },
+    {
+      "rank": 64,
+      "bound": 0.0013982856966228453
+    }
+  ]
+}
