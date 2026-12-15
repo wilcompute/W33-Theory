@@ -1,0 +1,77 @@
+{
+  "intervals": {
+    "rows": [
+      {
+        "interior": 2,
+        "boundary_choices": 9,
+        "ground_dimension_per_boundary": 2,
+        "mobile": 8
+      },
+      {
+        "interior": 4,
+        "boundary_choices": 9,
+        "ground_dimension_per_boundary": 2,
+        "mobile": 80
+      },
+      {
+        "interior": 6,
+        "boundary_choices": 9,
+        "ground_dimension_per_boundary": 2,
+        "mobile": 728
+      }
+    ],
+    "transition_checks": 84672,
+    "overlap_numerator": 1067284,
+    "overlap_denominator": 4782969,
+    "epsilon": 0.22314257106830507,
+    "lower": 0.000005913482612065764
+  },
+  "allDirection": [
+    {
+      "n": 2,
+      "points": 40,
+      "checks": 1600,
+      "k": 27,
+      "mu": 18
+    },
+    {
+      "n": 3,
+      "points": 364,
+      "checks": 132496,
+      "k": 243,
+      "mu": 162
+    }
+  ],
+  "optics": {
+    "tree": [
+      {
+        "n": 45,
+        "gates": 44,
+        "layers": 6
+      },
+      {
+        "n": 27,
+        "gates": 26,
+        "layers": 5
+      }
+    ],
+    "padded_survival": [
+      0.9847820759357481,
+      0.9260703762198629,
+      0.8573248540370232
+    ]
+  },
+  "gravity": {
+    "L": 8,
+    "m": 0.25,
+    "fibre_zero_gradient": 0.0003425458756487554
+  },
+  "matter": {
+    "tests": 27,
+    "full_rank": 8
+  },
+  "fourier": {
+    "phase_checks": 81,
+    "correction": "X^(-b) Z^(-a) up to phase"
+  }
+}
