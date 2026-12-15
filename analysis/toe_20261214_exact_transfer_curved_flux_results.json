@@ -1,0 +1,254 @@
+{
+  "transfer": {
+    "input_dimension": 20,
+    "controlled_reflections": 3,
+    "phase_real": -0.25,
+    "phase_imag": 0.9682458365518543,
+    "min_success": 0.9999999999999979,
+    "transfer_residual": 3.7367087251761354e-16,
+    "mixed_input_control_spectrum": {
+      "-0.0": 16,
+      "0.0416666667": 24
+    }
+  },
+  "compact": {
+    "flux_rows": [
+      [
+        -1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        -1,
+        2,
+        -1
+      ],
+      [
+        1,
+        1,
+        -2,
+        -1
+      ]
+    ],
+    "Kahler_coordinates": [
+      1,
+      4,
+      4,
+      4
+    ],
+    "slope_weights": [
+      48,
+      24,
+      24,
+      24
+    ],
+    "upstairs_indices": [
+      2,
+      4,
+      0
+    ],
+    "downstairs_index": 3,
+    "search_solutions": 6,
+    "c2_pair_coefficients": [
+      -1,
+      2,
+      3,
+      4,
+      0,
+      0
+    ],
+    "fivebrane_upstairs_coefficients": [
+      5,
+      2,
+      1,
+      0,
+      4,
+      4
+    ],
+    "fivebrane_upstairs_pairings": [
+      16,
+      14,
+      20,
+      14
+    ],
+    "line_cohomology": [
+      {
+        "k": [
+          -1,
+          0,
+          0,
+          2
+        ],
+        "ambient": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shifted": [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "cohomology": [
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "k": [
+          0,
+          -1,
+          2,
+          -1
+        ],
+        "ambient": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shifted": [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        "cohomology": [
+          0,
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "k": [
+          1,
+          1,
+          -2,
+          -1
+        ],
+        "ambient": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shifted": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cohomology": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "ambient_fixed_points": 16
+  },
+  "metric_qfi": {
+    "vacuum_QFI": [
+      {
+        "m": 0.0,
+        "k": 1.1,
+        "f": 1,
+        "predicted": 0.0,
+        "observed": 3.4904495627180127e-25
+      },
+      {
+        "m": 0.5,
+        "k": 0.7,
+        "f": 1,
+        "predicted": 0.0006453791714145821,
+        "observed": 0.0006453805820613688
+      },
+      {
+        "m": 1.0,
+        "k": 1.3,
+        "f": 1,
+        "predicted": 0.022910502531912087,
+        "observed": 0.022910502393290656
+      },
+      {
+        "m": 1.0,
+        "k": 1.3,
+        "f": 2,
+        "predicted": 0.000489213457860266,
+        "observed": 0.0004892142497163132
+      },
+      {
+        "m": 2.0,
+        "k": 0.5,
+        "f": 1,
+        "predicted": 0.3601056529048778,
+        "observed": 0.36010566958583234
+      },
+      {
+        "m": 1.0,
+        "k": 1.9854587380462376,
+        "f": 1,
+        "predicted": 0.022515818587186175,
+        "observed": 0.022515792558959476
+      }
+    ],
+    "TT_angular_average": 0.2800000000000001,
+    "TT_trace_square": 2.1
+  },
+  "scaling": [
+    {
+      "n": 2,
+      "projective_states": 40,
+      "normalized_gap": 0.0632907141477559,
+      "unnormalized_gap": 0.5063257131820472,
+      "plane_incidence_injective": false,
+      "zero_fraction": 0.325
+    },
+    {
+      "n": 3,
+      "projective_states": 364,
+      "normalized_gap": 0.03641194226274152,
+      "unnormalized_gap": 0.4369433071528982,
+      "plane_incidence_injective": true,
+      "zero_fraction": 0.3324175824175824
+    },
+    {
+      "n": 4,
+      "projective_states": 3280,
+      "normalized_gap": 0.025054429847298235,
+      "unnormalized_gap": 0.40087087755677175,
+      "plane_incidence_injective": true,
+      "zero_fraction": 0.3332317073170732
+    },
+    {
+      "n": 5,
+      "projective_states": 29524,
+      "normalized_gap": 0.018910720491548728,
+      "unnormalized_gap": 0.37821440983097454,
+      "plane_incidence_injective": true,
+      "zero_fraction": 0.33332204308359303
+    }
+  ],
+  "boundary": {
+    "exact_phase_checks": 531441,
+    "local_constraint_measurements": 3,
+    "maximum_support": 3,
+    "worst_case_extra_cubic_resource_measurements": 1,
+    "zero_cubic_correction_probability": "1/9",
+    "note": "non-Pauli quadratic-constraint projectors supplied"
+  }
+}

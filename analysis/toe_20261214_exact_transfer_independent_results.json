@@ -1,0 +1,164 @@
+{
+  "transfer": {
+    "exact_bad_amplitude": [
+      0,
+      0
+    ],
+    "control_density_denominator": 86400,
+    "control_density_numerator_values": [
+      2160,
+      360,
+      -240
+    ],
+    "control_entries": 1600,
+    "control_rank": 24,
+    "nonzero_eigenvalue": "1/24"
+  },
+  "compact": {
+    "indices": [
+      2,
+      4,
+      0
+    ],
+    "residual_curve_coefficients": [
+      5,
+      2,
+      1,
+      0,
+      4,
+      4
+    ],
+    "equal_area_parity_checks": 1331,
+    "allowed_cubic_line_multisets": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "nonzero_split_bundle_27_cubics": 0
+  },
+  "qfi": [
+    {
+      "m": 0,
+      "k": 1.1,
+      "f": 1,
+      "midpoint_QFI": 0
+    },
+    {
+      "m": 0.5,
+      "k": 0.7,
+      "f": 1,
+      "midpoint_QFI": 0.0006453791712313561
+    },
+    {
+      "m": 1,
+      "k": 1.3,
+      "f": 1,
+      "midpoint_QFI": 0.022910502528042324
+    },
+    {
+      "m": 1,
+      "k": 1.3,
+      "f": 2,
+      "midpoint_QFI": 0.000489213457294775
+    },
+    {
+      "m": 2,
+      "k": 0.5,
+      "f": 1,
+      "midpoint_QFI": 0.36010565284116447
+    },
+    {
+      "m": 1,
+      "k": 1.9854587380462376,
+      "f": 1,
+      "midpoint_QFI": 0.022515818587186844
+    }
+  ],
+  "scaling": [
+    {
+      "rank": 2,
+      "projective_states": 40,
+      "incidence_gram_spectrum": [
+        [
+          16,
+          1
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "injective": false
+    },
+    {
+      "rank": 3,
+      "projective_states": 364,
+      "incidence_gram_spectrum": [
+        [
+          160,
+          1
+        ],
+        [
+          48,
+          195
+        ],
+        [
+          30,
+          168
+        ]
+      ],
+      "injective": true
+    },
+    {
+      "rank": 4,
+      "projective_states": 3280,
+      "incidence_gram_spectrum": [
+        [
+          1456,
+          1
+        ],
+        [
+          390,
+          1680
+        ],
+        [
+          336,
+          1599
+        ]
+      ],
+      "injective": true
+    },
+    {
+      "rank": 5,
+      "projective_states": 29524,
+      "incidence_gram_spectrum": [
+        [
+          13120,
+          1
+        ],
+        [
+          3360,
+          14883
+        ],
+        [
+          3198,
+          14640
+        ]
+      ],
+      "injective": true
+    }
+  ],
+  "boundary": {
+    "multiplication_graph_size": 9,
+    "non_affine_support": true,
+    "gauge_shift_checks": 13122,
+    "local_x_shift_support": 3,
+    "full_a_shift_support": 7
+  }
+}
