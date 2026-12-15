@@ -1,0 +1,73 @@
+{
+  "code": "[[100,4,9]] (four concatenated [[25,1,9]] blocks)",
+  "local_inner_checks": 80,
+  "outer_local_checks": 16,
+  "extra_resource_checks": 2,
+  "encoded_outer_weights": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    27,
+    27
+  ],
+  "total_recovery_stabilizer_weight": 512,
+  "total_with_resource_verification_weight": 566,
+  "recovery_peak_cat_ancillas": 23,
+  "resource_peak_cat_ancillas": 53,
+  "inner_logical_min_weight_all_8": {
+    "(0, 1)": 3,
+    "(0, 2)": 3,
+    "(1, 0)": 3,
+    "(1, 1)": 3,
+    "(1, 2)": 3,
+    "(2, 0)": 3,
+    "(2, 1)": 3,
+    "(2, 2)": 3
+  },
+  "decoder": {
+    "enumerated_le2_errors": 19401,
+    "distinct_syndromes": 18801,
+    "weight_le4_random_checks": 120,
+    "same_syndrome_collisions_only_stabilizer": true
+  },
+  "cat_lemma": [
+    {
+      "check_weight": 4,
+      "cases": {
+        "accepted_weight0": 158,
+        "reject": 600,
+        "accepted_weight1": 360
+      }
+    },
+    {
+      "check_weight": 12,
+      "cases": {
+        "accepted_weight0": 462,
+        "reject": 2296,
+        "accepted_weight1": 1080
+      }
+    },
+    {
+      "check_weight": 27,
+      "cases": {
+        "accepted_weight0": 1032,
+        "reject": 5476,
+        "accepted_weight1": 2430
+      }
+    }
+  ],
+  "two_distinct_check_fault_bound": "Each cat-accepted fault gives <=1 data Pauli modulo stabilizer; two faults <=2; accept frame only if some <=2 physical Pauli matches agreed history, so residual <=4, corrected by distance9. Applies regardless of history correctness. Not same-check double faults, hardware or emitter encoding."
+}

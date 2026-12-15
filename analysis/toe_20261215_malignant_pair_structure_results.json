@@ -1,0 +1,259 @@
+{
+  "total_bad": 333000,
+  "zero_history_bad": 112392,
+  "nonzero_history_bad": 220608,
+  "distinct_bad_history_count": 161,
+  "bad_classes": [
+    {
+      "rounds": [
+        0,
+        0
+      ],
+      "same_block": true,
+      "zero_record": false,
+      "count": 41472
+    },
+    {
+      "rounds": [
+        0,
+        1
+      ],
+      "same_block": true,
+      "zero_record": false,
+      "count": 179136
+    },
+    {
+      "rounds": [
+        0,
+        1
+      ],
+      "same_block": true,
+      "zero_record": true,
+      "count": 12312
+    },
+    {
+      "rounds": [
+        1,
+        1
+      ],
+      "same_block": true,
+      "zero_record": true,
+      "count": 100080
+    }
+  ],
+  "bad_check_pairs": 88,
+  "largest_bad_check_pairs": [
+    {
+      "checks": [
+        18,
+        19
+      ],
+      "count": 11700
+    },
+    {
+      "checks": [
+        22,
+        23
+      ],
+      "count": 11700
+    },
+    {
+      "checks": [
+        26,
+        27
+      ],
+      "count": 11700
+    },
+    {
+      "checks": [
+        30,
+        31
+      ],
+      "count": 11700
+    },
+    {
+      "checks": [
+        3,
+        19
+      ],
+      "count": 10980
+    },
+    {
+      "checks": [
+        7,
+        23
+      ],
+      "count": 10980
+    },
+    {
+      "checks": [
+        11,
+        27
+      ],
+      "count": 10980
+    },
+    {
+      "checks": [
+        15,
+        31
+      ],
+      "count": 10980
+    },
+    {
+      "checks": [
+        2,
+        18
+      ],
+      "count": 6456
+    },
+    {
+      "checks": [
+        6,
+        22
+      ],
+      "count": 6456
+    }
+  ],
+  "zero_record_witness": {
+    "checks": [
+      1,
+      16
+    ],
+    "e1": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "e2": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "syndrome1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "syndrome2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "residual": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "multiplicity": 18
+  },
+  "scope": "Prior two-round recovery exact same distinct-check Pauli pair model."
+}
