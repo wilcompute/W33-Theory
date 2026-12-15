@@ -1,0 +1,580 @@
+{
+  "impedance": {
+    "R": 25812.807459304513,
+    "alphaInverse": 137.03600360036003,
+    "alpha": 0.007297352328781519,
+    "referenceInverse": 137.035999177,
+    "referenceUncertainty": 2.1e-8,
+    "deviation": 0.000004423360024929934,
+    "sigma": 210.6361916633302,
+    "relativeAlphaError": -3.227881661960197e-8,
+    "Z": 376.73030125108954,
+    "referenceZ": 376.73031341149823,
+    "impedanceDeviation": -0.000012160408687122981,
+    "epsilon": 8.854188104604643e-12,
+    "mu": 0.0000012566370207054694,
+    "rows": [
+      {
+        "r": 0.001,
+        "Z": 25.812807459304512,
+        "epsilon": 1.2922426036921263e-10,
+        "mu": 8.61022576468702e-8,
+        "firstElectric": 0.001,
+        "firstMagnetic": 1000,
+        "fluxRatio": 1000000
+      },
+      {
+        "r": 0.014594704657563039,
+        "Z": 376.73030125108954,
+        "epsilon": 8.854188104604643e-12,
+        "mu": 0.0000012566370207054694,
+        "firstElectric": 0.014594704657563039,
+        "firstMagnetic": 68.51800180018002,
+        "fluxRatio": 4694.716570689472
+      },
+      {
+        "r": 0.1,
+        "Z": 2581.2807459304513,
+        "epsilon": 1.2922426036921264e-12,
+        "mu": 0.000008610225764687019,
+        "firstElectric": 0.1,
+        "firstMagnetic": 10,
+        "fluxRatio": 99.99999999999999
+      },
+      {
+        "r": 1,
+        "Z": 25812.807459304513,
+        "epsilon": 1.2922426036921265e-13,
+        "mu": 0.0000861022576468702,
+        "firstElectric": 1,
+        "firstMagnetic": 1,
+        "fluxRatio": 1
+      },
+      {
+        "r": 10,
+        "Z": 258128.07459304514,
+        "epsilon": 1.2922426036921264e-14,
+        "mu": 0.000861022576468702,
+        "firstElectric": 10,
+        "firstMagnetic": 0.1,
+        "fluxRatio": 0.01
+      },
+      {
+        "r": 100,
+        "Z": 2581280.7459304514,
+        "epsilon": 1.2922426036921264e-15,
+        "mu": 0.008610225764687021,
+        "firstElectric": 100,
+        "firstMagnetic": 0.01,
+        "fluxRatio": 0.0001
+      }
+    ],
+    "selfDualAlpha": 0.5,
+    "magneticAlpha": 34.25900090009001,
+    "minimalEqualEnergyFlux": {
+      "electric": 152247,
+      "magnetic": 2222
+    },
+    "gcd": 1
+  },
+  "maxwell": {
+    "checks": 29457,
+    "cochain": 864,
+    "rows": [
+      {
+        "L": 3,
+        "modes": 52,
+        "zeroMomenta": 1,
+        "minimumFrequency": 1.7320508075688772,
+        "maximumFrequency": 3.0000000000000004,
+        "maxResidual": 8.881784197001252e-16
+      },
+      {
+        "L": 4,
+        "modes": 126,
+        "zeroMomenta": 1,
+        "minimumFrequency": 1.414213562373095,
+        "maximumFrequency": 3.4641016151377544,
+        "maxResidual": 8.881784197001252e-16
+      },
+      {
+        "L": 5,
+        "modes": 248,
+        "zeroMomenta": 1,
+        "minimumFrequency": 1.1755705045849463,
+        "maximumFrequency": 3.294556414185328,
+        "maxResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 8,
+        "modes": 1022,
+        "zeroMomenta": 1,
+        "minimumFrequency": 0.7653668647301796,
+        "maximumFrequency": 3.4641016151377544,
+        "maxResidual": 1.7763568394002505e-15
+      },
+      {
+        "L": 12,
+        "modes": 3454,
+        "zeroMomenta": 1,
+        "minimumFrequency": 0.5176380902050415,
+        "maximumFrequency": 3.4641016151377544,
+        "maxResidual": 1.7763568394002505e-15
+      }
+    ],
+    "max": 1.7763568394002505e-15
+  },
+  "carry": {
+    "checks": 29514,
+    "rows": [
+      {
+        "r": 1,
+        "N": 3,
+        "counts": [
+          2
+        ],
+        "mean": 1,
+        "maxCarry": 1,
+        "gap": [
+          1
+        ]
+      },
+      {
+        "r": 2,
+        "N": 9,
+        "counts": [
+          6,
+          2
+        ],
+        "mean": 1.25,
+        "maxCarry": 2,
+        "gap": [
+          1,
+          3
+        ]
+      },
+      {
+        "r": 3,
+        "N": 27,
+        "counts": [
+          18,
+          6,
+          2
+        ],
+        "mean": 1.3846153846153846,
+        "maxCarry": 3,
+        "gap": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "r": 4,
+        "N": 81,
+        "counts": [
+          54,
+          18,
+          6,
+          2
+        ],
+        "mean": 1.45,
+        "maxCarry": 4,
+        "gap": [
+          1,
+          3,
+          9,
+          27
+        ]
+      },
+      {
+        "r": 5,
+        "N": 243,
+        "counts": [
+          162,
+          54,
+          18,
+          6,
+          2
+        ],
+        "mean": 1.4793388429752066,
+        "maxCarry": 5,
+        "gap": [
+          1,
+          3,
+          9,
+          27,
+          81
+        ]
+      },
+      {
+        "r": 6,
+        "N": 729,
+        "counts": [
+          486,
+          162,
+          54,
+          18,
+          6,
+          2
+        ],
+        "mean": 1.4917582417582418,
+        "maxCarry": 6,
+        "gap": [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243
+        ]
+      },
+      {
+        "r": 7,
+        "N": 2187,
+        "counts": [
+          1458,
+          486,
+          162,
+          54,
+          18,
+          6,
+          2
+        ],
+        "mean": 1.4967978042086,
+        "maxCarry": 7,
+        "gap": [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243,
+          729
+        ]
+      },
+      {
+        "r": 8,
+        "N": 6561,
+        "counts": [
+          4374,
+          1458,
+          486,
+          162,
+          54,
+          18,
+          6,
+          2
+        ],
+        "mean": 1.498780487804878,
+        "maxCarry": 8,
+        "gap": [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243,
+          729,
+          2187
+        ]
+      },
+      {
+        "r": 9,
+        "N": 19683,
+        "counts": [
+          13122,
+          4374,
+          1458,
+          486,
+          162,
+          54,
+          18,
+          6,
+          2
+        ],
+        "mean": 1.499542729397419,
+        "maxCarry": 9,
+        "gap": [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243,
+          729,
+          2187,
+          6561
+        ]
+      }
+    ]
+  },
+  "gravity": {
+    "rows": [
+      {
+        "t": 0.02,
+        "scalar": 2.0391403085262882,
+        "maxwell": -8.083331628126022,
+        "proca": -6.044191319599723
+      },
+      {
+        "t": 0.01,
+        "scalar": 2.019451267697736,
+        "maxwell": -8.041498991837814,
+        "proca": -6.022047724140078
+      },
+      {
+        "t": 0.005,
+        "scalar": 2.009696090937574,
+        "maxwell": -8.020708008816069,
+        "proca": -6.011011917878406
+      },
+      {
+        "t": 0.0025,
+        "scalar": 2.0048406819979547,
+        "maxwell": -8.010343659825558,
+        "proca": -6.005502977827604
+      },
+      {
+        "t": 0.00125,
+        "scalar": 2.0024185029082986,
+        "maxwell": -8.00516924716188,
+        "proca": -6.00275074425376
+      },
+      {
+        "t": 0.000625,
+        "scalar": 2.001208792276188,
+        "maxwell": -8.002583978313638,
+        "proca": -6.00137518603745
+      }
+    ],
+    "fibre": [
+      {
+        "g": 0,
+        "scalar": 1.1936620731892151,
+        "gaugeVector": -4.7746482927568605
+      },
+      {
+        "g": 0.001,
+        "scalar": 1.124917882086493,
+        "gaugeVector": -3.401279470108128
+      },
+      {
+        "g": 0.01,
+        "scalar": 0.8278659897772906,
+        "gaugeVector": -2.510123793180521
+      },
+      {
+        "g": 0.05,
+        "scalar": 0.3537283285191487,
+        "gaugeVector": -1.0877108094060952
+      },
+      {
+        "g": 0.1,
+        "scalar": 0.16452645329379204,
+        "gaugeVector": -0.5201051837300253
+      },
+      {
+        "g": 0.25,
+        "scalar": 0.043686649977036696,
+        "gaugeVector": -0.1575857737797593
+      },
+      {
+        "g": 1,
+        "scalar": 0.026531874572759708,
+        "gaugeVector": -0.10612144756692835
+      }
+    ],
+    "note": "g=0 model 45 massless Maxwell fields; g>0 one Maxwell and 44 Proca, massless limit includes longitudinal scalars"
+  },
+  "optics": {
+    "out": [
+      {
+        "a": 0,
+        "b": 0,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 2,
+        "b": 0,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 2,
+        "b": 1,
+        "amplitude": 0.3333333333333334,
+        "success": 0.11111111111111117
+      },
+      {
+        "a": 2,
+        "b": 2,
+        "amplitude": -0.3333333333333332,
+        "success": 0.11111111111111102
+      }
+    ],
+    "purity": 0.6049382716049383,
+    "eig": [
+      0.7290614236454256,
+      0.2709385763545744,
+      0
+    ],
+    "entropy": 0.842808212533381,
+    "noise": [
+      {
+        "transmission": 0.32,
+        "meanSuccess": 0.10542222222222224,
+        "worstSuccess": 0.1024,
+        "conditionalProcessFidelity": 0.9985010305415025
+      },
+      {
+        "transmission": 0.3333333333333333,
+        "meanSuccess": 0.1111111111111111,
+        "worstSuccess": 0.1111111111111111,
+        "conditionalProcessFidelity": 1
+      },
+      {
+        "transmission": 0.35,
+        "meanSuccess": 0.11888888888888888,
+        "worstSuccess": 0.09000000000000002,
+        "conditionalProcessFidelity": 0.9979231568016613
+      },
+      {
+        "transmission": 0.4,
+        "meanSuccess": 0.1466666666666667,
+        "worstSuccess": 0.03999999999999998,
+        "conditionalProcessFidelity": 0.9730639730639731
+      }
+    ],
+    "fivePairsSuccess": 0.000016935087808430282,
+    "scope": "coincidence postselection, not nondestructive heralding or a logical transversal entangler"
+  },
+  "matter": [
+    {
+      "target": [
+        1,
+        1,
+        2
+      ],
+      "offdiagonal": [
+        1,
+        1,
+        1
+      ],
+      "kineticEigenvalues": [
+        1,
+        1,
+        1
+      ],
+      "conditionNumber": 1,
+      "lowerBound": 1
+    },
+    {
+      "target": [
+        0.01,
+        1,
+        100
+      ],
+      "offdiagonal": [
+        0.01,
+        0.7106335201775947,
+        0.7106335201775947
+      ],
+      "kineticEigenvalues": [
+        1,
+        1,
+        0.0101
+      ],
+      "conditionNumber": 99.00990099009901,
+      "lowerBound": 99.00990099009901
+    },
+    {
+      "target": [
+        0.001,
+        1,
+        500
+      ],
+      "offdiagonal": [
+        0.001,
+        0.7074602462329597,
+        0.7074602462329597
+      ],
+      "kineticEigenvalues": [
+        1,
+        1,
+        0.002002
+      ],
+      "conditionNumber": 499.50049950049953,
+      "lowerBound": 499.50049950049953
+    },
+    {
+      "target": [
+        1,
+        10,
+        1000
+      ],
+      "offdiagonal": [
+        1,
+        7.416198487095663,
+        7.416198487095663
+      ],
+      "kineticEigenvalues": [
+        1,
+        1,
+        0.011
+      ],
+      "conditionNumber": 90.90909090909092,
+      "lowerBound": 90.9090909090909
+    },
+    {
+      "target": [
+        0.0001,
+        1,
+        10000
+      ],
+      "offdiagonal": [
+        0.0001,
+        0.7071421356417675,
+        0.7071421356417675
+      ],
+      "kineticEigenvalues": [
+        1,
+        1,
+        0.00010001
+      ],
+      "conditionNumber": 9999.00009999,
+      "lowerBound": 9999.00009999
+    }
+  ]
+}
