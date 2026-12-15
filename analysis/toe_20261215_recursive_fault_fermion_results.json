@@ -1,0 +1,327 @@
+{
+  "faults": {
+    "locationTypes": {
+      "PREP": 20,
+      "F": 20,
+      "SUM": 42,
+      "NEG": 16,
+      "CZ": 9
+    },
+    "counts": {
+      "localDetected": 4204,
+      "harmless": 162,
+      "localUndetected": 162
+    },
+    "patterns": [
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        2
+      ]
+    ],
+    "oldChecksMissedPatterns": [],
+    "minimumChecks": 2,
+    "checks": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scope": "all nonidentity Pauli faults after each ideal prep or elementary gate, one location at a time; no measurement or loss faults"
+  },
+  "fermion": {
+    "cycle": [
+      0,
+      40,
+      4,
+      44,
+      1,
+      45,
+      13,
+      41
+    ],
+    "rows": [
+      {
+        "N": 3,
+        "cyclic": true,
+        "dimension": 210,
+        "transitions": 1380,
+        "fermionicExchangeSign": -1,
+        "moments": [
+          {
+            "boson": true,
+            "trace": [
+              0,
+              0,
+              1380,
+              420,
+              24300,
+              21300,
+              636300,
+              1016820,
+              20796300,
+              50592372
+            ]
+          },
+          {
+            "boson": false,
+            "trace": [
+              0,
+              0,
+              1380,
+              420,
+              24300,
+              21300,
+              636300,
+              1016820,
+              20796300,
+              48504948
+            ]
+          }
+        ]
+      },
+      {
+        "N": 3,
+        "cyclic": false,
+        "dimension": 117,
+        "transitions": 622,
+        "fermionicExchangeSign": -1,
+        "moments": [
+          {
+            "boson": true,
+            "trace": [
+              0,
+              0,
+              622,
+              0,
+              8978,
+              0,
+              192490,
+              0,
+              5085706,
+              324864
+            ]
+          },
+          {
+            "boson": false,
+            "trace": [
+              0,
+              0,
+              622,
+              0,
+              8978,
+              0,
+              192490,
+              0,
+              5085706,
+              -324864
+            ]
+          }
+        ]
+      },
+      {
+        "N": 5,
+        "cyclic": true,
+        "dimension": 350,
+        "transitions": 2300,
+        "fermionicExchangeSign": -1,
+        "moments": []
+      },
+      {
+        "N": 5,
+        "cyclic": false,
+        "dimension": 257,
+        "transitions": 1542,
+        "fermionicExchangeSign": -1,
+        "moments": []
+      },
+      {
+        "N": 9,
+        "cyclic": true,
+        "dimension": 630,
+        "transitions": 4140,
+        "fermionicExchangeSign": -1,
+        "moments": []
+      },
+      {
+        "N": 9,
+        "cyclic": false,
+        "dimension": 537,
+        "transitions": 3382,
+        "fermionicExchangeSign": -1,
+        "moments": []
+      }
+    ],
+    "scope": "native octagon spinless staggered fermions and dynamical Abelian flux; not full 80-site many-body evolution"
+  },
+  "memory": {
+    "rows": [
+      {
+        "intervals": 2,
+        "optimalTransfer": 1,
+        "maximumNegativity": 1
+      },
+      {
+        "intervals": 3,
+        "optimalTransfer": 0.6666666666666666,
+        "maximumNegativity": 0.14814814814814817
+      },
+      {
+        "intervals": 4,
+        "optimalTransfer": 0.5,
+        "maximumNegativity": 0.0625
+      },
+      {
+        "intervals": 5,
+        "optimalTransfer": 0.4,
+        "maximumNegativity": 0.03456
+      },
+      {
+        "intervals": 8,
+        "optimalTransfer": 0.25,
+        "maximumNegativity": 0.0111236572265625
+      },
+      {
+        "intervals": 16,
+        "optimalTransfer": 0.125,
+        "maximumNegativity": 0.002409532388188751
+      },
+      {
+        "intervals": 32,
+        "optimalTransfer": 0.0625,
+        "maximumNegativity": 0.0005635057172311127
+      },
+      {
+        "intervals": 64,
+        "optimalTransfer": 0.03125,
+        "maximumNegativity": 0.00013640377989435488
+      }
+    ],
+    "checks": 1089,
+    "operatorSchmidtRank": 9,
+    "scope": "single retained qutrit, identical partial swaps, deterministic reset after each nonfinal interval; operator Schmidt bound derived separately"
+  }
+}
