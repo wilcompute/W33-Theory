@@ -1,0 +1,36 @@
+{
+  "cone": {
+    "quadrics_dimension": 1,
+    "curvature": "4/r",
+    "nonshared_speeds_example": [
+      "1",
+      "2"
+    ]
+  },
+  "tetrahedron": {
+    "trees": 16,
+    "rank": 3,
+    "phase_numerator_histogram": {
+      "16": 2,
+      "0": 30,
+      "4": 32
+    },
+    "weighted_sum": 571,
+    "one_fast_edge_probability": "1/2"
+  },
+  "tomotope": {
+    "trees": 128,
+    "rank": 9,
+    "phase_numerator_histogram": {
+      "128": 2,
+      "64": 24,
+      "24": 192,
+      "8": 1600,
+      "0": 1886,
+      "32": 104,
+      "16": 288
+    },
+    "weighted_sum": 846079560,
+    "one_fast_edge_probability": "1/4"
+  }
+}
