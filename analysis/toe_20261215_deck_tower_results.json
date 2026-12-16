@@ -1,0 +1,74 @@
+{
+  "orders": {
+    "2": 192,
+    "3": 648,
+    "6": 5184
+  },
+  "element_orders": {
+    "2": {
+      "1": 1,
+      "2": 43,
+      "3": 32,
+      "4": 84,
+      "6": 32
+    },
+    "3": {
+      "1": 1,
+      "2": 45,
+      "3": 98,
+      "4": 162,
+      "6": 198,
+      "9": 144
+    },
+    "6": {
+      "1": 1,
+      "2": 187,
+      "3": 314,
+      "4": 1476,
+      "6": 1262,
+      "9": 576,
+      "12": 792,
+      "18": 576
+    }
+  },
+  "native_element_orders": {
+    "1": 1,
+    "2": 891,
+    "3": 800,
+    "4": 5940,
+    "5": 5184,
+    "6": 12960,
+    "8": 6480,
+    "9": 5760,
+    "10": 5184,
+    "12": 8640
+  },
+  "order_18_witness": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    0,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    11,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "full_lift_embeds_in_native_group": false,
+  "scope": "The common S4 fiber product for the connected unramified cyclic lifts over the simple tetragonal map. Only the ternary lift is used in reconstructing W33."
+}

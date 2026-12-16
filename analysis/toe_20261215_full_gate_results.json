@@ -1,0 +1,90 @@
+{
+  "pulses": 480,
+  "results": [
+    {
+      "mode": "schur",
+      "duration_per_pulse": 128,
+      "segments": 128,
+      "total_duration": 61440,
+      "peak_abs_increment": 0.0975023356055561,
+      "max_orthogonality_defect_one_pulse": 1.1906485307186364e-13,
+      "max_peak_splitting_error": null,
+      "final_orthogonality_defect": 2.869175929720679e-12,
+      "worst_final_leakage_probability": 1.2654969461294392e-05,
+      "worst_pulse_boundary_leakage_probability": 1.3454725265265122e-05,
+      "projected_operator_error": 0.0037023663290241884,
+      "full_state_error": 0.004385244471964648
+    },
+    {
+      "mode": "resolvent",
+      "duration_per_pulse": 128,
+      "segments": 128,
+      "total_duration": 61440,
+      "peak_abs_increment": 0.09760602232218613,
+      "max_orthogonality_defect_one_pulse": 1.2836861788876672e-13,
+      "max_peak_splitting_error": 3.2786273695961654e-16,
+      "final_orthogonality_defect": 3.247651133764659e-12,
+      "worst_final_leakage_probability": 1.265372103343668e-05,
+      "worst_pulse_boundary_leakage_probability": 1.3454336992397031e-05,
+      "projected_operator_error": 0.0004803731811598775,
+      "full_state_error": 0.0035723357513746585
+    },
+    {
+      "mode": "quartic",
+      "duration_per_pulse": 128,
+      "segments": 128,
+      "total_duration": 61440,
+      "peak_abs_increment": 0.13106692297753186,
+      "max_orthogonality_defect_one_pulse": 1.3194647573528755e-13,
+      "max_peak_splitting_error": 3.638582490861353e-16,
+      "final_orthogonality_defect": 2.8803217291947777e-12,
+      "worst_final_leakage_probability": 1.559948460167484e-07,
+      "worst_pulse_boundary_leakage_probability": 1.6530748042255324e-07,
+      "projected_operator_error": 0.0010513057446641754,
+      "full_state_error": 0.001078854664066541
+    },
+    {
+      "mode": "quartic",
+      "duration_per_pulse": 256,
+      "segments": 256,
+      "total_duration": 122880,
+      "peak_abs_increment": 0.06462550255821739,
+      "max_orthogonality_defect_one_pulse": 1.8598983332240543e-13,
+      "max_peak_splitting_error": 4.475586568020162e-16,
+      "final_orthogonality_defect": 5.663705330848214e-12,
+      "worst_final_leakage_probability": 5.443670554693526e-11,
+      "worst_pulse_boundary_leakage_probability": 6.286125315254871e-11,
+      "projected_operator_error": 0.00013346566479509642,
+      "full_state_error": 0.0001335435429185835
+    },
+    {
+      "mode": "quartic",
+      "duration_per_pulse": 256,
+      "segments": 512,
+      "total_duration": 122880,
+      "peak_abs_increment": 0.06462920198459392,
+      "max_orthogonality_defect_one_pulse": 3.3633041130704226e-13,
+      "max_peak_splitting_error": 4.163336342344337e-16,
+      "final_orthogonality_defect": 1.130748791249427e-11,
+      "worst_final_leakage_probability": 5.4800777667019605e-11,
+      "worst_pulse_boundary_leakage_probability": 6.327993192490588e-11,
+      "projected_operator_error": 0.00013553013556835862,
+      "full_state_error": 0.00013560807933825898
+    },
+    {
+      "mode": "quartic",
+      "duration_per_pulse": 512,
+      "segments": 512,
+      "total_duration": 245760,
+      "peak_abs_increment": 0.03210025732485525,
+      "max_orthogonality_defect_one_pulse": 3.7027532848820407e-13,
+      "max_peak_splitting_error": 3.8012128167341785e-16,
+      "final_orthogonality_defect": 1.157980203743969e-11,
+      "worst_final_leakage_probability": 1.0237611471053028e-13,
+      "worst_pulse_boundary_leakage_probability": 1.0237611471053028e-13,
+      "projected_operator_error": 1.7032420159516607e-05,
+      "full_state_error": 1.703380458447374e-05
+    }
+  ],
+  "assumptions": "Coherent 80-mode drift, no reset or projection between pulses. Signed increments in units of base hopping. Norms maximize over the whole 24-dimensional initial zero band. Leakage at intermediate times within pulses is not bounded by the boundary statistic."
+}
