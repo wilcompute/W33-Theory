@@ -1,0 +1,31 @@
+{
+  "cutoff": 16,
+  "term_count_upper": 6480,
+  "whole_absolute_sum_upper": "3543290211834/17599375390625",
+  "whole_absolute_sum_upper_float": 0.20133045254103013,
+  "pattern_count": {
+    "bond": 39,
+    "zero_net": 261,
+    "adjacent": 3
+  },
+  "shortest_gap_histogram": {
+    "50": 151,
+    "46": 152
+  },
+  "dimensionless_tail_upper": "9981808195945075569/24566341063147520000000000",
+  "scaled_tail_upper_approx": 7.069543302328873e-22,
+  "groups": {
+    "bond": {
+      "exact": "1595874993320887677/4913268212629504000000000",
+      "scaled_approx": 5.651334482147715e-22
+    },
+    "zero_net": {
+      "exact": "5743153679013/131816304640000000000",
+      "scaled_approx": 7.580605926439793e-23
+    },
+    "adjacent": {
+      "exact": "25006792059/659081523200000000",
+      "scaled_approx": 6.601482275371788e-23
+    }
+  }
+}

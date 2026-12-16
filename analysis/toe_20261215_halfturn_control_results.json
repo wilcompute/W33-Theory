@@ -1,0 +1,706 @@
+{
+  "projected": {
+    "pair_rotations": [
+      {
+        "side": "metric_left",
+        "angle_cosines_from_first": [
+          "-2371/2660",
+          "-181/196",
+          "-181/196",
+          "-197/245",
+          "-544/665",
+          "-1193/1225",
+          "-1193/1225",
+          "-103/105",
+          "-17/35",
+          "-2371/2660",
+          "-661/665"
+        ],
+        "adjoint_trace_pair_0_4": "3747/133"
+      },
+      {
+        "side": "metric_right",
+        "angle_cosines_from_first": [
+          "-47/63",
+          "-47/63",
+          "-27/28",
+          "-179/228",
+          "-47/63",
+          "-53/57",
+          "-27/28",
+          "-27/28",
+          "-71/72",
+          "-47/63",
+          "-27/28"
+        ],
+        "adjoint_trace_pair_0_4": "1958/63"
+      }
+    ],
+    "closed_even_word_group": "SO(12) x SO(12)",
+    "closed_full_group": "pairs in O(12) with equal determinant",
+    "controlled_edge_ids": [
+      0,
+      4,
+      8,
+      13,
+      21,
+      25,
+      29,
+      33,
+      38,
+      53,
+      73,
+      78
+    ]
+  },
+  "finite_simulation": {
+    "spectral_gap": 0.32425804930305363,
+    "profile_comparison": [
+      {
+        "edge": 0,
+        "duration": 64,
+        "mode": "square",
+        "steps": 1,
+        "peak_increment": 0.14883160126823392,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 0.006917388809272258,
+        "worst_full_state_vector_error": 0.12636237338775524,
+        "worst_projected_operator_error": 0.09645575684922272
+      },
+      {
+        "edge": 0,
+        "duration": 64,
+        "mode": "smooth",
+        "steps": 64,
+        "peak_increment": 0.29748392835468596,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.4725394105483852e-05,
+        "worst_full_state_vector_error": 0.14968104945696498,
+        "worst_projected_operator_error": 0.14963533887362857
+      },
+      {
+        "edge": 0,
+        "duration": 64,
+        "mode": "smooth",
+        "steps": 128,
+        "peak_increment": 0.29761837724075185,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.4906384477298114e-05,
+        "worst_full_state_vector_error": 0.1497174251550509,
+        "worst_projected_operator_error": 0.1496711638084358
+      },
+      {
+        "edge": 0,
+        "duration": 64,
+        "mode": "corrected",
+        "steps": 64,
+        "peak_increment": 0.3158837128174968,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.3678956962670597e-05,
+        "worst_full_state_vector_error": 0.02221886226273895,
+        "worst_projected_operator_error": 0.021912221047377948
+      },
+      {
+        "edge": 0,
+        "duration": 64,
+        "mode": "corrected",
+        "steps": 128,
+        "peak_increment": 0.3160353119796351,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.3843577996049132e-05,
+        "worst_full_state_vector_error": 0.022262819481183964,
+        "worst_projected_operator_error": 0.02195308944314826
+      },
+      {
+        "edge": 0,
+        "duration": 128,
+        "mode": "square",
+        "steps": 1,
+        "peak_increment": 0.07441580063411696,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 0.0003353758822269559,
+        "worst_full_state_vector_error": 0.05049479015542979,
+        "worst_projected_operator_error": 0.04710410545196596
+      },
+      {
+        "edge": 0,
+        "duration": 128,
+        "mode": "smooth",
+        "steps": 128,
+        "peak_increment": 0.14880918862037593,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.731037681081718e-08,
+        "worst_full_state_vector_error": 0.07173248914297044,
+        "worst_projected_operator_error": 0.07173237132205307
+      },
+      {
+        "edge": 0,
+        "duration": 128,
+        "mode": "smooth",
+        "steps": 256,
+        "peak_increment": 0.14882599789530757,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.7531299771011974e-08,
+        "worst_full_state_vector_error": 0.07173667150211543,
+        "worst_projected_operator_error": 0.07173655219135394
+      },
+      {
+        "edge": 0,
+        "duration": 128,
+        "mode": "corrected",
+        "steps": 128,
+        "peak_increment": 0.15327524034223458,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.865519068935022e-08,
+        "worst_full_state_vector_error": 0.0050849528064206995,
+        "worst_projected_operator_error": 0.005083120962817153
+      },
+      {
+        "edge": 0,
+        "duration": 128,
+        "mode": "corrected",
+        "steps": 256,
+        "peak_increment": 0.15329307377574966,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.8891266847117577e-08,
+        "worst_full_state_vector_error": 0.005089422711058202,
+        "worst_projected_operator_error": 0.005087569321153463
+      },
+      {
+        "edge": 0,
+        "duration": 256,
+        "mode": "square",
+        "steps": 1,
+        "peak_increment": 0.03720790031705848,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 0.0005927027336897964,
+        "worst_full_state_vector_error": 0.03360472945898469,
+        "worst_projected_operator_error": 0.023292673457642427
+      },
+      {
+        "edge": 0,
+        "duration": 256,
+        "mode": "smooth",
+        "steps": 256,
+        "peak_increment": 0.07441299894765378,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 4.6180689629428165e-09,
+        "worst_full_state_vector_error": 0.03510853588418807,
+        "worst_projected_operator_error": 0.03510847108629266
+      },
+      {
+        "edge": 0,
+        "duration": 256,
+        "mode": "smooth",
+        "steps": 512,
+        "peak_increment": 0.07441510020590848,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 4.6783554244593905e-09,
+        "worst_full_state_vector_error": 0.035109041803836005,
+        "worst_projected_operator_error": 0.03510897616168999
+      },
+      {
+        "edge": 0,
+        "duration": 256,
+        "mode": "corrected",
+        "steps": 256,
+        "peak_increment": 0.07551325558141025,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 4.597451961046982e-09,
+        "worst_full_state_vector_error": 0.001238101578906484,
+        "worst_projected_operator_error": 0.0012362445031775411
+      },
+      {
+        "edge": 0,
+        "duration": 256,
+        "mode": "corrected",
+        "steps": 512,
+        "peak_increment": 0.0755154194375662,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 4.6575016073445e-09,
+        "worst_full_state_vector_error": 0.0012386455352495702,
+        "worst_projected_operator_error": 0.0012367650134358702
+      },
+      {
+        "edge": 0,
+        "duration": 512,
+        "mode": "square",
+        "steps": 1,
+        "peak_increment": 0.01860395015852924,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 9.038297273376581e-05,
+        "worst_full_state_vector_error": 0.014942839994216814,
+        "worst_projected_operator_error": 0.011546695355401038
+      },
+      {
+        "edge": 0,
+        "duration": 512,
+        "mode": "smooth",
+        "steps": 512,
+        "peak_increment": 0.03720755010295424,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 3.3492604885097766e-11,
+        "worst_full_state_vector_error": 0.01736185709715455,
+        "worst_projected_operator_error": 0.017361856140783147
+      },
+      {
+        "edge": 0,
+        "duration": 512,
+        "mode": "smooth",
+        "steps": 1024,
+        "peak_increment": 0.037207812763326395,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 3.393816340204372e-11,
+        "worst_full_state_vector_error": 0.017361919131079557,
+        "worst_projected_operator_error": 0.017361918162020738
+      },
+      {
+        "edge": 0,
+        "duration": 512,
+        "mode": "corrected",
+        "steps": 512,
+        "peak_increment": 0.03748061113841588,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 3.347478742454004e-11,
+        "worst_full_state_vector_error": 0.00030549708394045393,
+        "worst_projected_operator_error": 0.0003054422998093394
+      },
+      {
+        "edge": 0,
+        "duration": 512,
+        "mode": "corrected",
+        "steps": 1024,
+        "peak_increment": 0.03748087766820432,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 3.3920238623847016e-11,
+        "worst_full_state_vector_error": 0.0003055607484192305,
+        "worst_projected_operator_error": 0.0003055052468135948
+      }
+    ],
+    "individual_corrected": [
+      {
+        "edge": 0,
+        "duration": 128,
+        "peak_increment": 0.15327524034223458,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 1.865519068935022e-08,
+        "worst_full_state_vector_error": 0.0050849528064206995,
+        "worst_projected_operator_error": 0.005083120962817153
+      },
+      {
+        "edge": 4,
+        "duration": 128,
+        "peak_increment": 0.15669953460897354,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 5.7465185969566965e-08,
+        "worst_full_state_vector_error": 0.006623270286241643,
+        "worst_projected_operator_error": 0.006618934491539212
+      },
+      {
+        "edge": 8,
+        "duration": 128,
+        "peak_increment": 0.14912249253048104,
+        "projected_strength": 0.3379631847096874,
+        "worst_final_leakage_probability": 8.375039845541204e-08,
+        "worst_full_state_vector_error": 0.004946210468639126,
+        "worst_projected_operator_error": 0.004937751948193191
+      },
+      {
+        "edge": 13,
+        "duration": 128,
+        "peak_increment": 0.1491224925304811,
+        "projected_strength": 0.3379631847096873,
+        "worst_final_leakage_probability": 8.375039845489327e-08,
+        "worst_full_state_vector_error": 0.0049462104686368805,
+        "worst_projected_operator_error": 0.0049377519481999385
+      },
+      {
+        "edge": 21,
+        "duration": 128,
+        "peak_increment": 0.15736534884614528,
+        "projected_strength": 0.3214671108233364,
+        "worst_final_leakage_probability": 1.7590726167625855e-08,
+        "worst_full_state_vector_error": 0.006003657520011546,
+        "worst_projected_operator_error": 0.006002192353968948
+      },
+      {
+        "edge": 25,
+        "duration": 128,
+        "peak_increment": 0.15669953460897354,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 5.7465185969400086e-08,
+        "worst_full_state_vector_error": 0.00662327028623673,
+        "worst_projected_operator_error": 0.006618934491525696
+      },
+      {
+        "edge": 29,
+        "duration": 128,
+        "peak_increment": 0.16961659018875722,
+        "projected_strength": 0.2934579801565907,
+        "worst_final_leakage_probability": 7.846412470195704e-08,
+        "worst_full_state_vector_error": 0.005764375900720488,
+        "worst_projected_operator_error": 0.0057575742620894705
+      },
+      {
+        "edge": 33,
+        "duration": 128,
+        "peak_increment": 0.1625342685023291,
+        "projected_strength": 0.30851676645296777,
+        "worst_final_leakage_probability": 8.191269493822507e-08,
+        "worst_full_state_vector_error": 0.006160121662393132,
+        "worst_projected_operator_error": 0.006153477441807969
+      },
+      {
+        "edge": 38,
+        "duration": 128,
+        "peak_increment": 0.1892758721910543,
+        "projected_strength": 0.2709733813985671,
+        "worst_final_leakage_probability": 1.4433561739156527e-06,
+        "worst_full_state_vector_error": 0.01595480959485214,
+        "worst_projected_operator_error": 0.015909726431093996
+      },
+      {
+        "edge": 53,
+        "duration": 128,
+        "peak_increment": 0.1501164954825575,
+        "projected_strength": 0.3344968040028361,
+        "worst_final_leakage_probability": 2.0670585450223405e-07,
+        "worst_full_state_vector_error": 0.0063008715861750594,
+        "worst_projected_operator_error": 0.006284496801383613
+      },
+      {
+        "edge": 73,
+        "duration": 128,
+        "peak_increment": 0.15478199642139243,
+        "projected_strength": 0.32146711082333645,
+        "worst_final_leakage_probability": 7.98142763879608e-08,
+        "worst_full_state_vector_error": 0.004770101233260113,
+        "worst_projected_operator_error": 0.004761743885754017
+      },
+      {
+        "edge": 78,
+        "duration": 128,
+        "peak_increment": 0.15478199642139243,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 7.981427638803073e-08,
+        "worst_full_state_vector_error": 0.004770101233261456,
+        "worst_projected_operator_error": 0.004761743885751684
+      },
+      {
+        "edge": 0,
+        "duration": 256,
+        "peak_increment": 0.07551325558141025,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 4.597451961046982e-09,
+        "worst_full_state_vector_error": 0.001238101578906484,
+        "worst_projected_operator_error": 0.0012362445031775411
+      },
+      {
+        "edge": 4,
+        "duration": 256,
+        "peak_increment": 0.07733939560857378,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 1.1465163318408333e-08,
+        "worst_full_state_vector_error": 0.0016612306222209946,
+        "worst_projected_operator_error": 0.0016577766970867704
+      },
+      {
+        "edge": 8,
+        "duration": 256,
+        "peak_increment": 0.07358185269649445,
+        "projected_strength": 0.3379631847096874,
+        "worst_final_leakage_probability": 8.361790644169145e-09,
+        "worst_full_state_vector_error": 0.001193010011595622,
+        "worst_projected_operator_error": 0.0011895020622032584
+      },
+      {
+        "edge": 13,
+        "duration": 256,
+        "peak_increment": 0.07358185269649448,
+        "projected_strength": 0.3379631847096873,
+        "worst_final_leakage_probability": 8.36179064412867e-09,
+        "worst_full_state_vector_error": 0.0011930100115945088,
+        "worst_projected_operator_error": 0.0011895020622049444
+      },
+      {
+        "edge": 21,
+        "duration": 256,
+        "peak_increment": 0.07750123553113995,
+        "projected_strength": 0.3214671108233364,
+        "worst_final_leakage_probability": 6.280202218678413e-09,
+        "worst_full_state_vector_error": 0.001467960431977214,
+        "worst_projected_operator_error": 0.0014658209167064146
+      },
+      {
+        "edge": 25,
+        "duration": 256,
+        "peak_increment": 0.07733939560857378,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 1.1465163318110975e-08,
+        "worst_full_state_vector_error": 0.0016612306222197756,
+        "worst_projected_operator_error": 0.0016577766971026234
+      },
+      {
+        "edge": 29,
+        "duration": 256,
+        "peak_increment": 0.08422133254477726,
+        "projected_strength": 0.2934579801565907,
+        "worst_final_leakage_probability": 3.2971515002541823e-09,
+        "worst_full_state_vector_error": 0.001470006636630392,
+        "worst_projected_operator_error": 0.0014688848419244797
+      },
+      {
+        "edge": 33,
+        "duration": 256,
+        "peak_increment": 0.08040441943795051,
+        "projected_strength": 0.30851676645296777,
+        "worst_final_leakage_probability": 7.48384982971007e-09,
+        "worst_full_state_vector_error": 0.0015389609754525187,
+        "worst_projected_operator_error": 0.001536528503904401
+      },
+      {
+        "edge": 38,
+        "duration": 256,
+        "peak_increment": 0.09256600358073462,
+        "projected_strength": 0.2709733813985671,
+        "worst_final_leakage_probability": 1.835751327428973e-08,
+        "worst_full_state_vector_error": 0.003763163625949052,
+        "worst_projected_operator_error": 0.003760726449866385
+      },
+      {
+        "edge": 53,
+        "duration": 256,
+        "peak_increment": 0.0742098900414298,
+        "projected_strength": 0.3344968040028361,
+        "worst_final_leakage_probability": 2.190200747992988e-08,
+        "worst_full_state_vector_error": 0.0015621458913710876,
+        "worst_projected_operator_error": 0.001555125154933165
+      },
+      {
+        "edge": 73,
+        "duration": 256,
+        "peak_increment": 0.07686938242827707,
+        "projected_strength": 0.32146711082333645,
+        "worst_final_leakage_probability": 1.076192900941524e-08,
+        "worst_full_state_vector_error": 0.0012311966174326304,
+        "worst_projected_operator_error": 0.001226820400142406
+      },
+      {
+        "edge": 78,
+        "duration": 256,
+        "peak_increment": 0.07686938242827705,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 1.0761929009520666e-08,
+        "worst_full_state_vector_error": 0.0012311966174358663,
+        "worst_projected_operator_error": 0.0012268204001463616
+      },
+      {
+        "edge": 0,
+        "duration": 512,
+        "peak_increment": 0.03748061113841588,
+        "projected_strength": 0.3298182966121023,
+        "worst_final_leakage_probability": 3.347478742454004e-11,
+        "worst_full_state_vector_error": 0.00030549708394045393,
+        "worst_projected_operator_error": 0.0003054422998093394
+      },
+      {
+        "edge": 4,
+        "duration": 512,
+        "peak_increment": 0.03842086743645283,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 6.103170974111258e-11,
+        "worst_full_state_vector_error": 0.0004161013987344172,
+        "worst_projected_operator_error": 0.00041602805718426203
+      },
+      {
+        "edge": 8,
+        "duration": 512,
+        "peak_increment": 0.036549831655298126,
+        "projected_strength": 0.3379631847096874,
+        "worst_final_leakage_probability": 5.0093834695645507e-11,
+        "worst_full_state_vector_error": 0.00029303160779569937,
+        "worst_projected_operator_error": 0.00029294613236609826
+      },
+      {
+        "edge": 13,
+        "duration": 512,
+        "peak_increment": 0.03654983165529814,
+        "projected_strength": 0.3379631847096873,
+        "worst_final_leakage_probability": 5.009383466031689e-11,
+        "worst_full_state_vector_error": 0.0002930316077904591,
+        "worst_projected_operator_error": 0.0002929461323724429
+      },
+      {
+        "edge": 21,
+        "duration": 512,
+        "peak_increment": 0.03846076637679841,
+        "projected_strength": 0.3214671108233364,
+        "worst_final_leakage_probability": 5.5332247719326325e-11,
+        "worst_full_state_vector_error": 0.0003630361906281719,
+        "worst_projected_operator_error": 0.0003629599883140471
+      },
+      {
+        "edge": 25,
+        "duration": 512,
+        "peak_increment": 0.03842086743645283,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 6.103170976807838e-11,
+        "worst_full_state_vector_error": 0.00041610139872015844,
+        "worst_projected_operator_error": 0.00041602805717622657
+      },
+      {
+        "edge": 29,
+        "duration": 512,
+        "peak_increment": 0.04196425439187843,
+        "projected_strength": 0.2934579801565907,
+        "worst_final_leakage_probability": 4.2039551392325086e-11,
+        "worst_full_state_vector_error": 0.0003716390776423223,
+        "worst_projected_operator_error": 0.0003715825226686837
+      },
+      {
+        "edge": 33,
+        "duration": 512,
+        "peak_increment": 0.03998881181477055,
+        "projected_strength": 0.30851676645296777,
+        "worst_final_leakage_probability": 2.9670278449348224e-11,
+        "worst_full_state_vector_error": 0.00038499759273706905,
+        "worst_projected_operator_error": 0.0003849590623245403
+      },
+      {
+        "edge": 38,
+        "duration": 512,
+        "peak_increment": 0.04578053788008711,
+        "projected_strength": 0.2709733813985671,
+        "worst_final_leakage_probability": 6.975932036163319e-12,
+        "worst_full_state_vector_error": 0.0009172826697644339,
+        "worst_projected_operator_error": 0.0009172788684361601
+      },
+      {
+        "edge": 53,
+        "duration": 512,
+        "peak_increment": 0.036895383165811715,
+        "projected_strength": 0.3344968040028361,
+        "worst_final_leakage_probability": 3.8126452526851064e-11,
+        "worst_full_state_vector_error": 0.0003886673393180255,
+        "worst_projected_operator_error": 0.00038861829787147767
+      },
+      {
+        "edge": 73,
+        "duration": 512,
+        "peak_increment": 0.03830451566170313,
+        "projected_strength": 0.32146711082333645,
+        "worst_final_leakage_probability": 4.306840119096518e-11,
+        "worst_full_state_vector_error": 0.00031216857570856365,
+        "worst_projected_operator_error": 0.0003120995915862213
+      },
+      {
+        "edge": 78,
+        "duration": 512,
+        "peak_increment": 0.03830451566170312,
+        "projected_strength": 0.3214671108233365,
+        "worst_final_leakage_probability": 4.306840119707539e-11,
+        "worst_full_state_vector_error": 0.00031216857571617323,
+        "worst_projected_operator_error": 0.0003120995915739614
+      }
+    ],
+    "product_tests": [
+      {
+        "edges": [
+          0,
+          4
+        ],
+        "duration_each": 128,
+        "steps_each": 128,
+        "worst_final_leakage_probability": 6.807251854709134e-08,
+        "worst_full_state_vector_error": 0.00645394639580427,
+        "worst_projected_operator_error": 0.006448885244820215
+      },
+      {
+        "edges": [
+          0,
+          4,
+          8,
+          13,
+          21,
+          25,
+          29,
+          33,
+          38,
+          53,
+          73,
+          78
+        ],
+        "duration_each": 128,
+        "steps_each": 128,
+        "worst_final_leakage_probability": 2.171785458130264e-06,
+        "worst_full_state_vector_error": 0.01838821917973875,
+        "worst_projected_operator_error": 0.018354399166809997
+      },
+      {
+        "edges": [
+          0,
+          4
+        ],
+        "duration_each": 256,
+        "steps_each": 256,
+        "worst_final_leakage_probability": 1.1215879246452422e-08,
+        "worst_full_state_vector_error": 0.0016172058725727478,
+        "worst_projected_operator_error": 0.001613983360063478
+      },
+      {
+        "edges": [
+          0,
+          4,
+          8,
+          13,
+          21,
+          25,
+          29,
+          33,
+          38,
+          53,
+          73,
+          78
+        ],
+        "duration_each": 256,
+        "steps_each": 256,
+        "worst_final_leakage_probability": 7.015929300400492e-08,
+        "worst_full_state_vector_error": 0.004381550527341254,
+        "worst_projected_operator_error": 0.004378824317573208
+      },
+      {
+        "edges": [
+          0,
+          4
+        ],
+        "duration_each": 512,
+        "steps_each": 512,
+        "worst_final_leakage_probability": 6.100036401665077e-11,
+        "worst_full_state_vector_error": 0.0004049861853918162,
+        "worst_projected_operator_error": 0.0004049166537736006
+      },
+      {
+        "edges": [
+          0,
+          4,
+          8,
+          13,
+          21,
+          25,
+          29,
+          33,
+          38,
+          53,
+          73,
+          78
+        ],
+        "duration_each": 512,
+        "steps_each": 512,
+        "worst_final_leakage_probability": 4.0914318353092043e-10,
+        "worst_full_state_vector_error": 0.0010731640384299581,
+        "worst_projected_operator_error": 0.0010731099820777577
+      }
+    ],
+    "assumptions": "Unit uniform drift and coherent dynamics. Midpoint piecewise constant pulses. The corrected amplitude is a zero-energy Schur-complement prescription. Final leakage maximized over the input zero band. No optical loss, decoherence, disorder or duration optimization."
+  }
+}
