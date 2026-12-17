@@ -1,0 +1,50 @@
+{
+  "standard": {
+    "singles": 55492,
+    "distinct_pairs": 1539289785,
+    "parts": [
+      {
+        "matched": 131061654,
+        "harmful": 81612,
+        "loss": 29.30666667,
+        "accept": 1078015.42944464
+      },
+      {
+        "matched": 25073612,
+        "harmful": 22436,
+        "loss": 35.92694444,
+        "accept": 341446.45222256
+      },
+      {
+        "matched": 1374139,
+        "harmful": 0,
+        "loss": 0,
+        "accept": 30875.57777778
+      }
+    ]
+  },
+  "strict": {
+    "singles": 55492,
+    "distinct_pairs": 1539289785,
+    "parts": [
+      {
+        "matched": 131061654,
+        "harmful": 32900,
+        "loss": 13.26986111,
+        "accept": 521597.87611109
+      },
+      {
+        "matched": 25073612,
+        "harmful": 5724,
+        "loss": 3.67444444,
+        "accept": 204570.45
+      },
+      {
+        "matched": 1374139,
+        "harmful": 0,
+        "loss": 0,
+        "accept": 23822.95555556
+      }
+    ]
+  }
+}
