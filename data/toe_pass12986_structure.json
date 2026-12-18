@@ -1,0 +1,92 @@
+{
+ "two_loop_chains": {
+  "up: UUU": {
+   "diagrams": 20,
+   "one_particle_irreducible": 1
+  },
+  "up: UUD": {
+   "diagrams": 10,
+   "one_particle_irreducible": 0
+  },
+  "up: UDU": {
+   "diagrams": 12,
+   "one_particle_irreducible": 0
+  },
+  "up: UDD": {
+   "diagrams": 10,
+   "one_particle_irreducible": 2
+  },
+  "up: DUU": {
+   "diagrams": 10,
+   "one_particle_irreducible": 0
+  },
+  "up: DUD": {
+   "diagrams": 4,
+   "one_particle_irreducible": 0
+  },
+  "up: DDU": {
+   "diagrams": 10,
+   "one_particle_irreducible": 2
+  },
+  "down: UUD": {
+   "diagrams": 10,
+   "one_particle_irreducible": 2
+  },
+  "down: UDU": {
+   "diagrams": 4,
+   "one_particle_irreducible": 0
+  },
+  "down: UDD": {
+   "diagrams": 10,
+   "one_particle_irreducible": 0
+  },
+  "down: DUU": {
+   "diagrams": 10,
+   "one_particle_irreducible": 2
+  },
+  "down: DUD": {
+   "diagrams": 12,
+   "one_particle_irreducible": 0
+  },
+  "down: DDU": {
+   "diagrams": 10,
+   "one_particle_irreducible": 0
+  },
+  "down: DDD": {
+   "diagrams": 20,
+   "one_particle_irreducible": 1
+  }
+ },
+ "alternating_irreducible": {
+  "up": 0,
+  "down": 0
+ },
+ "jarlskog_real_multiplets": 0.0,
+ "jarlskog_with_adjoint_vev": 0.012626197318693036,
+ "origins": {
+  "E8 -> SO(10)xSU(4)": "248 = (45,1)+(1,15)+(10,6)+(16,4)+(16bar,4bar): SO(3) triplets of 16 and 10, only one 45",
+  "SO(30) -> SO(10)xSO(3)": "435 = (45,1)+(45,5)+(54,3)+(1,3): a triplet of 54, no 16"
+ },
+ "inverse_alpha_one real multiplet": 25.93161091699544,
+ "inverse_alpha_doubled": 5.463221833990879,
+ "sphere_flux_1": {
+  "families": 1,
+  "spin": 0.0,
+  "real_representation": true
+ },
+ "sphere_flux_2": {
+  "families": 2,
+  "spin": 0.5,
+  "real_representation": false
+ },
+ "sphere_flux_3": {
+  "families": 3,
+  "spin": 1.0,
+  "real_representation": true
+ },
+ "sphere_flux_4": {
+  "families": 4,
+  "spin": 1.5,
+  "real_representation": false
+ }
+}

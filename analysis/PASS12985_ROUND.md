@@ -1,5 +1,7 @@
 # Pass 12985 — SO(3) family symmetry makes the heavy-quark coupling universal: θ̄ then vanishes at the order where generic left-right models fail
 
+> **Scope corrected by Pass 12986.** θ̄ = 0 holds for the two-loop Yukawa terms. One loop further an estimate gives |d_n| ~ 10⁻²⁵·c e·cm with an uncomputed coefficient c, so the "100% allowed" entries and the test stated in §2 are too strong.
+
 Claude track. Scripts: `analysis/toe_pass12985_{so3_breaking,tests,theta}.py`. Data: `data/toe_pass12985_*`. Test: `tests/test_toe_pass12985.py`.
 
 ## 1. The model (item 1)
