@@ -1,5 +1,7 @@
 # Pass 12980 — An explicit K3 and bundle with three families, living in the Coxeter–Todd lattice
 
+> **Corrected by Pass 12981:** the total family number is three (no localised families). A further condition on the fixed curves reduces the 535,248 pairs to 164,592. The cubic tensor of §6 is zero in the bulk (parallel track, ec0b7112e).
+
 Claude track. Scripts: `analysis/toe_pass12980_{k3,rest}.py`. Data: `data/toe_pass12980_*.json`. Test: `tests/test_toe_pass12980.py`.
 
 Pass 12979 left the model "not excluded, but no bundle constructed". This pass constructs one.

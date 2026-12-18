@@ -1,0 +1,81 @@
+{
+ "osc 1": {
+  "pairs": 40,
+  "with_T_Tbar": 28,
+  "with_T3": 40,
+  "loci_pairs_histogram": {
+   "0": 12,
+   "3": 10,
+   "6": 18
+  }
+ },
+ "osc -1": {
+  "pairs": 40,
+  "with_T_Tbar": 18,
+  "with_T3": 40,
+  "loci_pairs_histogram": {
+   "0": 22,
+   "3": 6,
+   "6": 11,
+   "12": 1
+  }
+ },
+ "singlet_weights_first_model": [
+  186,
+  99
+ ],
+ "local_norms_x3": {
+  "(6, (6, 6, 6, 2, 2, 2, 2, 2, 2))": 648,
+  "(6, (8, 6, 6, 2, 2, 2, 2, 2, 0))": 4536,
+  "(9, (8, 8, 2, 2, 2, 2, 2, 2, 2))": 324,
+  "(6, (8, 8, 6, 2, 2, 2, 2, 0, 0))": 324,
+  "(6, (8, 8, 8, 2, 2, 2, 0, 0, 0))": 216
+ },
+ "one_bulk_two_local": 324,
+ "string coupling, K3 at string size": 29.09812429333533,
+ "string coupling, K3 twice string size": 465.5699886933653,
+ "hidden_ratio_needed": 0.05411255411255411,
+ "classes": {
+  "total_classes": 729,
+  "hit_by_norm10": 252,
+  "hit_by_good": 252,
+  "norm10_per_class": [
+   [
+    240,
+    252
+   ]
+  ],
+  "good_per_class": [
+   [
+    6,
+    32
+   ],
+   [
+    18,
+    100
+   ],
+   [
+    30,
+    84
+   ],
+   [
+    42,
+    34
+   ],
+   [
+    54,
+    2
+   ]
+  ],
+  "good_is_union_of_classes": false
+ },
+ "orbits": {
+  "geometric_group_order": 36,
+  "orbits": 89,
+  "sizes": {
+   "72": 80,
+   "36": 6,
+   "24": 3
+  }
+ }
+}
