@@ -1,5 +1,7 @@
 # Pass 12975 — A change of frame: one number κ decides proton stability, grand unification and the family anomaly together, and the quartic zero is explained better without supersymmetry
 
+> **Corrected by Pass 12976:** M_t is 172.45 (54) or 172.86 (45) ± 0.40 GeV, not 172.70 ± 0.60 (gauge matching belongs at m_W′, and the quartic threshold is now computed). The conflict of §4 is resolved there.
+
 Claude track. Scripts: `analysis/toe_pass12975_kappa.py`, `analysis/toe_pass12975_higgs_parity.py`. Data: `data/toe_pass12975_*.json`. Test: `tests/test_toe_pass12975.py`.
 
 ## 0. What prompted this

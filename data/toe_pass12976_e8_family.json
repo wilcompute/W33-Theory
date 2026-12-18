@@ -1,0 +1,191 @@
+{
+ "scan": [
+  {
+   "gauge": "A2 A2 A2 A2",
+   "chiral_zero_modes": 27,
+   "count": 240
+  },
+  {
+   "gauge": "A2 A2 A2 U1^2",
+   "chiral_zero_modes": 27,
+   "count": 480
+  },
+  {
+   "gauge": "A4 A1 A1 U1^2",
+   "chiral_zero_modes": 24,
+   "count": 1296
+  },
+  {
+   "gauge": "A4 A1 A1 U1^2",
+   "chiral_zero_modes": 27,
+   "count": 1296
+  },
+  {
+   "gauge": "A4 A1 A1 U1^2",
+   "chiral_zero_modes": 30,
+   "count": 1296
+  },
+  {
+   "gauge": "A5 A2 U1^1",
+   "chiral_zero_modes": 18,
+   "count": 144
+  },
+  {
+   "gauge": "A5 A2 U1^1",
+   "chiral_zero_modes": 45,
+   "count": 72
+  },
+  {
+   "gauge": "A5 U1^3",
+   "chiral_zero_modes": 27,
+   "count": 432
+  },
+  {
+   "gauge": "D4 A2 U1^2",
+   "chiral_zero_modes": 27,
+   "count": 270
+  },
+  {
+   "gauge": "D4 U1^4",
+   "chiral_zero_modes": 27,
+   "count": 540
+  },
+  {
+   "gauge": "D5 A1 U1^2",
+   "chiral_zero_modes": 18,
+   "count": 162
+  },
+  {
+   "gauge": "D5 A1 U1^2",
+   "chiral_zero_modes": 21,
+   "count": 162
+  },
+  {
+   "gauge": "D5 A1 U1^2",
+   "chiral_zero_modes": 42,
+   "count": 162
+  },
+  {
+   "gauge": "E6 A2",
+   "chiral_zero_modes": 0,
+   "count": 2
+  },
+  {
+   "gauge": "E6 A2",
+   "chiral_zero_modes": 81,
+   "count": 1
+  },
+  {
+   "gauge": "E6 U1^2",
+   "chiral_zero_modes": 27,
+   "count": 6
+  }
+ ],
+ "zero_mode_content": {
+  "(1, 0, 1)": 9,
+  "(1, 1, 0)": 9,
+  "(0, 1, 1)": 9
+ },
+ "cubic": {
+  "triples": 27,
+  "within_fewer_than_three_blocks": 0,
+  "note": "root triples: each has one Q, one Qc, one L (the SU(3)_F epsilon tensor)"
+ },
+ "baryon": [
+  {
+   "charges_on_blocks": {
+    "(0, 1, 1)": 0,
+    "(1, 0, 1)": 1,
+    "(1, 1, 0)": -1
+   },
+   "spectrum_on_248_roots": {
+    "-2.0": 1,
+    "-1.0": 56,
+    "-0.0": 126,
+    "1.0": 56,
+    "2.0": 1
+   }
+  },
+  {
+   "charges_on_blocks": {
+    "(0, 1, 1)": 0,
+    "(1, 0, 1)": -1,
+    "(1, 1, 0)": 1
+   },
+   "spectrum_on_248_roots": {
+    "-2.0": 1,
+    "-1.0": 56,
+    "0.0": 126,
+    "1.0": 56,
+    "2.0": 1
+   }
+  },
+  {
+   "charges_on_blocks": {
+    "(0, 1, 1)": 1,
+    "(1, 0, 1)": 0,
+    "(1, 1, 0)": -1
+   },
+   "spectrum_on_248_roots": {
+    "-2.0": 1,
+    "-1.0": 56,
+    "-0.0": 126,
+    "1.0": 56,
+    "2.0": 1
+   }
+  },
+  {
+   "charges_on_blocks": {
+    "(0, 1, 1)": 1,
+    "(1, 0, 1)": -1,
+    "(1, 1, 0)": 0
+   },
+   "spectrum_on_248_roots": {
+    "-2.0": 1,
+    "-1.0": 56,
+    "0.0": 126,
+    "1.0": 56,
+    "2.0": 1
+   }
+  },
+  {
+   "charges_on_blocks": {
+    "(0, 1, 1)": -1,
+    "(1, 0, 1)": 0,
+    "(1, 1, 0)": 1
+   },
+   "spectrum_on_248_roots": {
+    "-2.0": 1,
+    "-1.0": 56,
+    "0.0": 126,
+    "1.0": 56,
+    "2.0": 1
+   }
+  },
+  {
+   "charges_on_blocks": {
+    "(0, 1, 1)": -1,
+    "(1, 0, 1)": 1,
+    "(1, 1, 0)": 0
+   },
+   "spectrum_on_248_roots": {
+    "-2.0": 1,
+    "-1.0": 56,
+    "-0.0": 126,
+    "1.0": 56,
+    "2.0": 1
+   }
+  }
+ ],
+ "max_3B_in_248": 2.0,
+ "kappa": {
+  "higgsing": "a vev from one 248 has |3B| <= 2, i.e. B = 1/3 or 2/3: it breaks B completely (kappa = 0); order-3 kappa needs a B = 3 (3B = 9) field",
+  "green_schwarz": {
+   "1": "Z_1",
+   "2": "Z_2",
+   "3": "Z_3",
+   "4": "Z_4"
+  },
+  "note": "one SU(2)_L instanton violates B by N_g, so a Green-Schwarz-massive U(1)_B leaves Z_{N_g}: kappa = 1/N_g"
+ }
+}

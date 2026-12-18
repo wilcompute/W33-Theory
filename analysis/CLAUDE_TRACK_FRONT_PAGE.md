@@ -1,12 +1,12 @@
-# Claude track — front page (as of Pass 12969, 2026-12-14)
+# Claude track — front page (as of Pass 12976, 2026-12-18)
 
 **Programme:** the Higgs quartic zero λ(μ₀) = 0 at μ₀ ≈ 4.9·10¹⁰ GeV (PDG 2026 M_t = 172.60 ± 0.27), and the competing completions that explain it.
 
 ## 0. Change of frame (Pass 12975, 2026-12-18)
 
-**Grand unification is now a hypothesis under test, not the default.** One number κ = a + b (gauged phase exp 2πi(aB + bL)) decides proton stability (κ ≠ 0), SU(5)-type unification (κ = 0) and the family anomaly (N_g κ ∈ ℤ). The quartic zero is explained by Higgs Parity (v_R = μ₀) without supersymmetry; its published unification prediction, replicated with 2026 inputs, is M_t = 172.70 ± 0.60 GeV.
+**Grand unification is now a hypothesis under test, not the default.** One number κ = a + b (gauged phase exp 2πi(aB + bL)) decides proton stability (κ ≠ 0), SU(5)-type unification (κ = 0) and the family anomaly (N_g κ ∈ ℤ). The quartic zero is explained by Higgs Parity (v_R = μ₀) without supersymmetry; its published unification prediction, replicated with 2026 inputs, is M_t = 172.45 or 172.86 ± 0.40 GeV, for the top's heavy partner in a 54 or 45 (Pass 12976, replacing 172.70 ± 0.60).
 
-**Open conflict:** a ternary protector (κ = ±1/3) versus intact SO(10) 16s (κ = 0). See `PASS12975_ROUND.md`.
+**Conflict resolved (Pass 12976):** SO(10) on T²/ℤ₃ twisted by the centre of SU(3)_colour puts Q, Q^c and {L, L^c} in separate 16s and leaves the Higgs Parity doublets, so κ = ±1/3 and meeting couplings coexist. **Open:** flavour (generic parity Yukawas have P = 4·10⁻⁴ against a null of 0.19), local Green–Schwarz terms, gravity. See `PASS12976_ROUND.md`.
 
 ## 1. The model ledger (`analysis/toe_ledger.py`, `TOE_LEDGER.md`, `LEDGER_DECISION_SCHEDULE.md`)
 
