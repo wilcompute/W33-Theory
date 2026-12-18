@@ -1,0 +1,46 @@
+# Branching, radius stabilization and geometric normalization
+
+17 December 2026. Base e6d60bfa5. Companion to [the local spin-two construction](TOE_20261217_TETRA_GRAVITY.md). These are separate tests. The Python suffixes refer to files beginning toe_20261217_ in analysis. Run with Python, NumPy, SciPy, SymPy and mpmath. Run ty_balanced before ty_ritz. The latter imports a previous exact residue computation. Matching JSON files contain the numerical outputs. Complex numbers are stored as real and imaginary pairs.
+
+## Ordered-limit reduction of the radiation problem
+
+Use the conventions and reduced link Lagrangian of [radiation path](TOE_20261217_RADIATION_PATH.md). Take a fixed finite rooted tree with positive finite kinetic and edge coefficients, nonzero negative b1 on every directed parent-to-child link, the dynamical small-ratio radiation branch and no additional sources. Write x_i=a_i/a_0 and y=3H_0^2 in interaction units. The dominant child lapse equations give x_j ~ const x_i^3/y for parent i. For the e2 action the constant is three times the edge weight divided by the child kinetic weight. The other invariant powers give terms higher in x_j/x_i. This expansion assumes a regular differentiable branch. For e2 it also follows by substituting x_i=y^(-b_i) z_i with b_root=0, b_child=3b_parent+1 into the lapse equations. After division by the leading powers, the limiting equations in z are triangular with nonzero diagonal. Hence they define a local analytic branch in 1/y. The density equation has D=y+O(1) and radiation conservation gives p_i=d log a_i/d log a_0 approaching 1+4 b_i.
+
+There is a way to justify the frozen-parent reduction for an ordered pair of limits. Fix finite nonzero k/(a_0 H_0) at the evaluation epoch while taking y to infinity first. Work in root e-fold time, with dimensionless fractional perturbations, shifts in units of the root light speed and a rescaled radiation clock H_0 delta phi/dot phi. Remove the common a_0^3 H_0 action factor. Each site's Einstein block then scales as x_i^2 times finite factors because l_i=x_i p_i. The gradient terms have this same scaling at fixed dimensionless wave number. On an incoming edge i to j the b1 action, including the quadratic shift term with denominator n+x, scales as
+
+    x_i^4 (x_j/x_i) / y = O(x_j^2).
+
+Here n=l_j/l_i and x=x_j/x_i have finite positive ratio. Pure parent b0 volume terms scale as x_i^4/y. Higher symmetric terms cost further powers of x. Thus after normalizing each metric perturbation by writing it as its rescaled variable divided by x_i, every off-diagonal block vanishes like x_j/x_i. Incoming pure-child terms survive. Logarithmic time derivatives of the normalizations are bounded for a fixed tree, so this counting survives differentiation. Undo the diagonal rescaling within each limiting block when using the child-time action. The root is the ordinary radiation system. Each other surviving block is precisely the single-child problem with parent perturbations frozen.
+
+This argument uses continuity of auxiliary elimination at fixed momentum on the regular part of the limiting blocks. It applies at sufficiently large finite dimensionless momentum: the single-link lapse denominator is positive, the transverse auxiliary coefficient is nonzero there (its leading coefficient is -h+3c/[2(1+c)]=3/[2c(1+c)]), and the reduced kinetic term is positive. The flat root scalar gauge is regular for nonzero momentum and radiation. Taking the short-wave limit of those blocks afterwards gives one radiation speed squared 1/3 and one value
+
+    -p_i(p_i+4)/3
+
+per outgoing edge of parent i, where p_i=2*3^depth(i)-1. This is an iterated limit. The kinetic coefficients tend to zero at large momentum, so bounded inverse estimates uniform in both parameters do not follow. No statement about all nonlinear branches or validity above the cutoff is implied.
+
+tree_limit constructs full unit-weight e2 ADM systems for four non-path trees. At y=10^6 and k=10^8 with a_0=1 the three-leaf star has three values near -1.66671. Rooted parents (-1,0,0,1,2) give two near -15.00033 and two near -1.66669. All four examples satisfy a .001 absolute check against the depth rule. Branching redistributes the instability. It does not cure these examples.
+
+## Radion test (radion)
+
+Use the finite circle winding terms of [the previous calculation](TOE_20261217_EXCHANGE_TESTS.md), with a free angle at pi, fixed charges and no local bulk or brane counterterms. See [Casimir stabilization](https://arxiv.org/abs/hep-ph/0105021). Assign mass m to the 80 neutral modes and add N neutral periodic Dirac fermions of mass r m. These inputs are speculative. At x=2 pi m R the dimensionless bracket is
+
+    B=(13-extra) zeta(5) - 80 F(x) + 4N F(rx)
+    F(x)=sum_{n>=1} exp(-nx) [1+nx+(nx)^2/3] / n^5.
+
+The charged bosons contribute 13 zeta(5) at pi. Their angle curvature is positive and the mixed derivative vanishes. Einstein-frame potential scales as R^-6 B at fixed reference radius. Find stationary points using log-radius derivatives B'-6B=0 and test B''-12B'+36B>0. The original massless ansatz is monotone in radius. It cannot stabilize the earlier conditional length unaided.
+
+For extra=0, 24 of 840 sampled pairs with 17<=N<=100 and ten mass ratios yield positive local minima by bracketing. Converting their energies to the same illustrative dark-energy density as before at the reference radius gives 3.74 to 8.79 micrometers. This is a calibration. For example N=27,r=1.5 gives x=2.85456 and 4.01 micrometers. The canonical radion with field sqrt(3/2) M_Pl log R would have mass about 31 H0 there, raising a severe light-scalar coupling problem if coupled gravitationally to matter.
+
+Adding five periodic massless bosonic polarizations as a flat-space graviton-loop sensitivity test removes the positive minima in all 24 original pairs on the scanned domain. At r=1.5 a new scan gives N=39,40,41. This illustrates sensitivity to field content. Neither those integers nor the masses are predictions. A curved-background determinant, local terms, coupling constraints and decay rates remain necessary.
+
+## Geometry on the explicit Tian-Yau comparison
+
+ty_balanced samples the two Fermat cubics and the same invariant bilinear as the previous Cayley computation. Alternate random line/plane slices between factors. Their mixture has measure proportional to the product Fubini-Study volume on this complete intersection because the pure cubes vanish on restriction. In orthonormal projective tangent coordinates the residue density relative to this volume is proportional to 1/det(J J*) for the normal Jacobian J. The 21600 points come in groups of nine, so the importance-weight diagnostic is not an independent sample count. The last 5400 points are held out.
+
+Use 15 sections of O(1,1) after removing the defining relation. Fifty balanced iterations give held-out mean absolute relative volume error .16651 versus .21118 initially. For O(1,-1) at equal projective polarizations fit a potential made of invariant projective moment functions by least squares on the mean-curvature residual. Held-out RMS falls from .47366 to .23935. This is a line-bundle control in a different polarization from the visible extension.
+
+ty_ritz uses nine invariant polynomial deformations in the standard tangent embedding. A minimum-norm normal lift of deformation f is -J* (JJ*)^-1 f. Its projected antiholomorphic derivative contracts the conjugate defining Hessians on tangent frames with -(JJ*)^-1 f. Improve each representative by adding exact forms from projected projective vector fields multiplied by moment functions, fitted in the section metric. Separate characters before regression. The held-out trace of the Gram matrix falls from .25908 to .09439. The resulting condition number is 7.93. These are finite-dimensional estimates.
+
+The integrated polarization of the determinant of the representatives with the squared complex residue fixes one overall complex factor by projection onto the earlier exact cubic. Its relative discrepancy is .1633. The JSON gives all 729 ordered entries after inverse Cholesky normalization. Example zero-based absolute diagonal coefficients 000 and 666 are about .0517 and .4701. Their precision is limited by the metric, finite trial space, sampling and common normalization. They are not Standard Model masses or coefficients of the three-family nonsplit bundle.
+
+yoneda_balance separately applies operator scaling to the actual nine character pencils of the extension. Small moment residuals can be misleading: diagonal (1,1) and (2,2) transformations reach condition numbers above 10^15. The earlier exact normal rank six implies a right singular Kronecker block with more columns than rows. Its column subspace maps into a strictly smaller row subspace for both slices. Equal row and column marginals would assign more weight to this subspace than its image can receive, an impossibility even after invertible basis changes. For (0,0), truncating the common kernel changes the dimensions to 2 by 8 by 6. Operator scaling is a diagnostic and does not compute a Hermitian Yang-Mills metric. Physical normalization still needs the actual extension connection and harmonic matter forms, as in [nonstandard embedding calculations](https://arxiv.org/abs/2402.01615).
