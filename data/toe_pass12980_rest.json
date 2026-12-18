@@ -1,0 +1,114 @@
+{
+ "hidden_groups": [
+  {
+   "group": "SU4",
+   "count": 4320,
+   "dual_coxeter_max": 4,
+   "soft_mass_if_alpha_equal": 1.384433371429789e-19,
+   "alpha_h_inv_needed": 2.4980252975212456
+  }
+ ],
+ "falsifiers": [
+  {
+   "field": "singlet vectorlike top (T)",
+   "mass_GeV": 2000.0,
+   "J": "8",
+   "shift_decades": -1.9713456650146846,
+   "dMt_gauge_part": 1.2386888196547885,
+   "verdict": "excludes the prediction"
+  },
+  {
+   "field": "vectorlike quark doublet (Q)",
+   "mass_GeV": 2000.0,
+   "J": "-12",
+   "shift_decades": 9.528170714237653,
+   "dMt_gauge_part": -5.986995961664818,
+   "verdict": "excludes the prediction"
+  },
+  {
+   "field": "vectorlike lepton doublet / higgsino",
+   "mass_GeV": 1000.0,
+   "J": "-4",
+   "shift_decades": 1.7522724779628744,
+   "dMt_gauge_part": -1.1010348747870335,
+   "verdict": "excludes the prediction"
+  },
+  {
+   "field": "vectorlike d quark or KSVZ triplet (Y = -1/3)",
+   "mass_GeV": 2000.0,
+   "J": "4",
+   "shift_decades": -1.1433804857085177,
+   "dMt_gauge_part": 0.7184395153997778,
+   "verdict": "tension"
+  },
+  {
+   "field": "KSVZ quark Y = 0",
+   "mass_GeV": 5000000000.0,
+   "J": "8/3",
+   "shift_decades": -0.08430287628238817,
+   "dMt_gauge_part": 0.05297144593612263,
+   "verdict": "harmless"
+  },
+  {
+   "field": "wino triplet",
+   "mass_GeV": 1000.0,
+   "J": "-12",
+   "shift_decades": 9.929544041789624,
+   "dMt_gauge_part": -6.239197623793191,
+   "verdict": "excludes the prediction"
+  },
+  {
+   "field": "gluino",
+   "mass_GeV": 2000.0,
+   "J": "8",
+   "shift_decades": -1.9713456650146846,
+   "dMt_gauge_part": 1.2386888196547885,
+   "verdict": "excludes the prediction"
+  },
+  {
+   "field": "second Higgs doublet",
+   "mass_GeV": 1000.0,
+   "J": "-1",
+   "shift_decades": 0.37235790156711057,
+   "dMt_gauge_part": -0.23396991089224448,
+   "verdict": "tension"
+  },
+  {
+   "field": "complete 5 + 5bar",
+   "mass_GeV": 2000.0,
+   "J": "0",
+   "shift_decades": 0.0,
+   "dMt_gauge_part": -0.0,
+   "verdict": "harmless"
+  },
+  {
+   "field": "split SUSY (gluino, wino, higgsinos)",
+   "mass_GeV": 2000.0,
+   "J": "-8",
+   "shift_decades": 4.3976172527250705,
+   "dMt_gauge_part": -2.7632289053837624,
+   "verdict": "excludes the prediction"
+  },
+  {
+   "field": "singlet fermion (N, axion, dark matter)",
+   "mass_GeV": 1000.0,
+   "J": "0",
+   "shift_decades": 0.0,
+   "dMt_gauge_part": -0.0,
+   "verdict": "harmless"
+  }
+ ],
+ "Mt_per_decade": 0.6283468402511548,
+ "cubic_flavour": {
+  "P": 0.0,
+  "median": [
+   0.572,
+   0.354,
+   0.573,
+   0.353,
+   0.509,
+   0.457,
+   0.377
+  ]
+ }
+}
