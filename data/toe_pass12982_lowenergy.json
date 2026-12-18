@@ -1,0 +1,155 @@
+{
+ "marginal": {
+  "no parity, narrow": {
+   "P": 6.338602266648438e-05,
+   "err": 6.549604999611184e-06,
+   "accepted": 10954
+  },
+  "no parity, wide overall scales": {
+   "P": 6.553958385832764e-05,
+   "err": 3.3639315948604675e-06,
+   "accepted": 7287
+  },
+  "parity, masses only": {
+   "P": 6.274804612889762e-08,
+   "err": 2.8799271935278053e-08,
+   "accepted": 8
+  },
+  "parity, masses only, M/v' in 0.1..1e4": {
+   "P": 3.680929308332674e-07,
+   "err": 1.384760929250024e-07,
+   "accepted": 8
+  },
+  "parity, masses + columns, wide": {
+   "note": "sampler explores one corner only (effective sample < 10 in 14 dimensions): P NOT usable; kept as a source of models for the EDM",
+   "plain_sampling": "0 accepted in 3e7 draws (columns >= 1e-2, M/v' 1e-2..1e5): P < 1e-7 at 95%"
+  }
+ },
+ "bayes_parity_vs_null": {
+  "parity, masses only": 0.0009574068438477685,
+  "parity, masses only, M/v' in 0.1..1e4": 0.00561634525524221
+ },
+ "edm": {
+  "parity, masses only | M ratio": {
+   "n": 11,
+   "percentiles_5_16_50_84_95": [
+    7.348586800771972e-28,
+    2.1606023570132544e-27,
+    9.013461049668023e-27,
+    1.186890327127965e-25,
+    1.5556165081813638e-25
+   ],
+   "below_present_limit": 0.5454545454545454,
+   "visible_1em27_if_allowed": 0.8333333333333334,
+   "visible_1em28_if_allowed": 1.0,
+   "median_number_of_light_D": 0.0
+  },
+  "parity, masses only | O(1) random": {
+   "n": 11,
+   "percentiles_5_16_50_84_95": [
+    2.8770023949568787e-25,
+    4.0270656960559052e-25,
+    2.591198629774122e-24,
+    1.5547299188237416e-23,
+    2.0418333833669997e-23
+   ],
+   "below_present_limit": 0.0,
+   "visible_1em27_if_allowed": null,
+   "visible_1em28_if_allowed": null,
+   "median_number_of_light_D": 0.0
+  },
+  "parity, masses only, M/v' in 0.1..1e4 | M ratio": {
+   "n": 29,
+   "percentiles_5_16_50_84_95": [
+    3.0630133816614537e-28,
+    1.0428847540757913e-27,
+    9.470244775004128e-27,
+    3.6739490058673397e-26,
+    6.364003832238522e-26
+   ],
+   "below_present_limit": 0.6551724137931034,
+   "visible_1em27_if_allowed": 0.7368421052631579,
+   "visible_1em28_if_allowed": 0.9473684210526315,
+   "median_number_of_light_D": 0.0
+  },
+  "parity, masses only, M/v' in 0.1..1e4 | O(1) random": {
+   "n": 29,
+   "percentiles_5_16_50_84_95": [
+    2.408904307561252e-25,
+    8.733771542221848e-25,
+    4.7557067295498784e-24,
+    2.0481884384738288e-23,
+    5.238088814333299e-23
+   ],
+   "below_present_limit": 0.034482758620689655,
+   "visible_1em27_if_allowed": 1.0,
+   "visible_1em28_if_allowed": 1.0,
+   "median_number_of_light_D": 0.0
+  },
+  "parity, masses + columns, wide | M ratio": {
+   "n": 3571,
+   "percentiles_5_16_50_84_95": [
+    8.738101082576612e-26,
+    3.1727141119085323e-25,
+    1.2560211439372152e-24,
+    3.561298744615083e-24,
+    6.340393836339735e-24
+   ],
+   "below_present_limit": 0.013161579389526744,
+   "visible_1em27_if_allowed": 0.9148936170212766,
+   "visible_1em28_if_allowed": 0.9787234042553191,
+   "median_number_of_light_D": 3.0
+  },
+  "parity, masses + columns, wide | O(1) random": {
+   "n": 3571,
+   "percentiles_5_16_50_84_95": [
+    1.459781838578636e-23,
+    4.9962729584320554e-23,
+    1.7792684219341232e-22,
+    4.651412308488746e-22,
+    7.831296225043392e-22
+   ],
+   "below_present_limit": 0.0,
+   "visible_1em27_if_allowed": null,
+   "visible_1em28_if_allowed": null,
+   "median_number_of_light_D": 3.0
+  }
+ },
+ "susy_unification": {
+  "1e+10": {
+   "M_U": 2.1928229825749348e+16,
+   "mismatch_2pi_over_alpha": -30.8104895202315,
+   "percent": -13.449054006908684
+  },
+  "5e+10": {
+   "M_U": 2.249941325588407e+16,
+   "mismatch_2pi_over_alpha": -33.62110374332289,
+   "percent": -14.264197401050996
+  },
+  "2e+11": {
+   "M_U": 2.313853181861435e+16,
+   "mismatch_2pi_over_alpha": -36.44576888155481,
+   "percent": -15.040613458081669
+  }
+ },
+ "lepto": {
+  "5e+10": {
+   "M2": 4128682.7850442594,
+   "eps_max": 4.0694378820984883e-10,
+   "eta_max": 3.906660366814548e-12,
+   "enhancement_needed": 156.1435965055206
+  },
+  "9e+10": {
+   "M2": 13376932.2235434,
+   "eps_max": 1.3184978737999103e-09,
+   "eta_max": 1.2657579588479138e-11,
+   "enhancement_needed": 48.19246805725944
+  },
+  "1e+12": {
+   "M2": 1651473114.017704,
+   "eps_max": 1.6277751528393957e-07,
+   "eta_max": 1.5626641467258197e-09,
+   "enhancement_needed": 0.3903589912638014
+  }
+ }
+}

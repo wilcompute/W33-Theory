@@ -1,0 +1,63 @@
+{
+ "norm 4": {
+  "vectors": 756,
+  "orbits": [
+   756
+  ]
+ },
+ "norm 6": {
+  "vectors": 4032,
+  "orbits": [
+   4032
+  ]
+ },
+ "norm 10": {
+  "vectors": 60480,
+  "orbits": [
+   60480
+  ]
+ },
+ "group_order": 39191040,
+ "stabiliser_of_norm10": 648,
+ "fraction_of_good_kept_by_a_reflection": [
+  0.19047619047619047,
+  0.6309523809523809
+ ],
+ "expected_if_random": 0.1,
+ "stabiliser_K12_norm10": {
+  "order": 648,
+  "element_orders": {
+   "1": 1,
+   "2": 45,
+   "3": 98,
+   "4": 162,
+   "6": 198,
+   "9": 144
+  },
+  "centre": 1
+ },
+ "point_stabiliser_W33": {
+  "order": 648,
+  "element_orders": {
+   "1": 1,
+   "2": 9,
+   "3": 98,
+   "4": 54,
+   "6": 234,
+   "9": 144,
+   "12": 108
+  },
+  "centre": 3
+ },
+ "pair_stabiliser_P12978": {
+  "order": 648,
+  "element_orders": {
+   "1": 1,
+   "2": 63,
+   "3": 98,
+   "6": 342,
+   "9": 144
+  },
+  "centre": 1
+ }
+}
