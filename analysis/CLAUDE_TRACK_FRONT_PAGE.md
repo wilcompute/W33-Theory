@@ -2,6 +2,12 @@
 
 **Programme:** the Higgs quartic zero λ(μ₀) = 0 at μ₀ ≈ 4.9·10¹⁰ GeV (PDG 2026 M_t = 172.60 ± 0.27), and the competing completions that explain it.
 
+## 0. Change of frame (Pass 12975, 2026-12-18)
+
+**Grand unification is now a hypothesis under test, not the default.** One number κ = a + b (gauged phase exp 2πi(aB + bL)) decides proton stability (κ ≠ 0), SU(5)-type unification (κ = 0) and the family anomaly (N_g κ ∈ ℤ). The quartic zero is explained by Higgs Parity (v_R = μ₀) without supersymmetry; its published unification prediction, replicated with 2026 inputs, is M_t = 172.70 ± 0.60 GeV.
+
+**Open conflict:** a ternary protector (κ = ±1/3) versus intact SO(10) 16s (κ = 0). See `PASS12975_ROUND.md`.
+
 ## 1. The model ledger (`analysis/toe_ledger.py`, `TOE_LEDGER.md`, `LEDGER_DECISION_SCHEDULE.md`)
 
 - **A** (axion, f_a ~ μ₀) : **B′** (micron dark dimension + vectorlike top) = **1.53** (Pass 12971, ACT DR6 lensing on B′'s ULA branch). No robust preference.
