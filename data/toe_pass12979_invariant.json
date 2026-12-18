@@ -1,0 +1,86 @@
+{
+ "K_contributions": {
+  "gauge bosons": "0",
+  "one family": "0",
+  "H_L + H_R": "0",
+  "vector superfields": "0",
+  "family superfields": "0",
+  "Higgs superfields": "0",
+  "bidoublet (1,2,2)": "-1",
+  "SU(2) triplets Delta_L + Delta_R": "1",
+  "colour octet scalar": "1"
+ },
+ "susy_scale": {
+  "None": {
+   "Mt": 172.87537087006737,
+   "M_U": 3.0366272744633936e+16,
+   "alpha_U_inv": 46.21122695980527
+  },
+  "10": {
+   "Mt": 172.8800469156045,
+   "M_U": 2.6763151507231296e+16,
+   "alpha_U_inv": 43.746238402847496
+  },
+  "7": {
+   "Mt": 172.88400032632313,
+   "M_U": 2.4183980047578984e+16,
+   "alpha_U_inv": 41.73261476834087
+  },
+  "4": {
+   "Mt": 172.8880865377479,
+   "M_U": 2.1890894565759476e+16,
+   "alpha_U_inv": 39.714104044702374
+  },
+  "0": {
+   "Mt": 172.89374471912538,
+   "M_U": 1.9230471167441372e+16,
+   "alpha_U_inv": 37.01340137787802
+  }
+ },
+ "scale_from_couplings": 28017461619.5506,
+ "mod27": {
+  "E6_compatible_reps_checked": 449,
+  "violations": 0,
+  "gaugino_sum_per_phase": [
+   "9",
+   "9",
+   "-18"
+  ]
+ },
+ "charges": {
+  "(3,1,1) colour triplet": "0",
+  "(1,3,1)": [
+   "-2/3",
+   "1/3",
+   "1/3"
+  ]
+ },
+ "hidden": {
+  "2e+08": {
+   "energy_fraction": 5.541063030258629e-31,
+   "over_dark_matter": 4.155797272693971e-16
+  },
+  "1e+10": {
+   "energy_fraction": 6.926328787823287e-26,
+   "over_dark_matter": 5.194746590867465e-11
+  },
+  "1e+12": {
+   "energy_fraction": 6.926328787823287e-20,
+   "over_dark_matter": 5.194746590867465e-05
+  },
+  "1e+13": {
+   "energy_fraction": 6.926328787823287e-17,
+   "over_dark_matter": 0.05194746590867465
+  },
+  "1e+15": {
+   "energy_fraction": 6.926328787823285e-11,
+   "over_dark_matter": 51947.46590867463
+  },
+  "T_RH_for_all_DM": 26800642836861.402
+ },
+ "condensation": {
+  "Lambda_needed_for_soft_masses_above_vprime": 8111107304196747.0,
+  "alpha_h_inv": 1.873518973140934,
+  "soft_mass_if_alpha_h_equals_alpha_U": 4.3208991973001905e-30
+ }
+}

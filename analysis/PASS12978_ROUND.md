@@ -1,5 +1,7 @@
 # Pass 12978 — A supergravity home for the model: three families need nine 27s, which fixes the base to F₃ and forces a hidden SU(3)
 
+> **Updated by Pass 12979:** supersymmetry breaking by the twist (§2) is excluded for geometric ℤ₃ actions; in the surviving N = 1 version the Higgs can come from the lepton multiplets. Parity's flavour cost is a factor 3.5 once all hyperparameters are optimised (§4).
+
 Claude track. Scripts: `analysis/toe_pass12978_{sites,sugra}.py`. Data: `data/toe_pass12978_*.json`. Test: `tests/test_toe_pass12978.py`.
 
 **Status:** first contact with a gravity-containing framework. The 6D theory is anomaly-free including gravity. Its ℤ₃ compactification to four dimensions is only partly built. Not a theory of everything.
