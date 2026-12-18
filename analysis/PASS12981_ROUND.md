@@ -16,6 +16,8 @@ Full massless-state search in every sector with fixed points, over all 16 gauge 
 
 **Independent confirmation.** The parallel track computed the same sectors separately and committed first (ad440ebb5, `toe_20261218_sectors.py`): zero E₆-charged states at the σ loci, nine at the mixed ones. They also find that the resolved space has χ = 72, h¹¹ = 36, h²¹ = 0. The result is theirs; this is the confirmation.
 
+**The triplets are a second mass problem.** The parallel track (8f18d0ddb, `TOE_20261218_ICOSA_AND_SECTORS.md`) checked all 19,440 hidden-twist pairs: the hidden charges of a triplet and its conjugate never cancel. So their mass, like the Yukawas of §3, needs fixed-point vevs that also break hidden symmetry.
+
 The hidden SU(4)³ anomaly cancels, but each piece vanishes by itself, so it is a weak check.
 
 ## 2. Correction to Pass 12980: one more consistency condition
