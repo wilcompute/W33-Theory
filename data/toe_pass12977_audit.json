@@ -1,0 +1,158 @@
+{
+ "audit": {
+  "10s at phase None": {
+   "zero_modes_of_10s": 0,
+   "gauge": [
+    {},
+    {},
+    {}
+   ],
+   "lorentz": [
+    {
+     "('BL', 'BL')": "16/9",
+     "('3', '3')": "8/9",
+     "('L', 'L')": "2/3",
+     "('R', 'R')": "2/3",
+     "R2": "16/3"
+    },
+    {},
+    {}
+   ]
+  },
+  "10s at phase 0": {
+   "zero_modes_of_10s": 10,
+   "gauge": [
+    {},
+    {},
+    {}
+   ],
+   "lorentz": [
+    {
+     "('BL', 'BL')": "8/3",
+     "('3', '3')": "4/3",
+     "('L', 'L')": "1",
+     "('R', 'R')": "1",
+     "R2": "26/3"
+    },
+    {},
+    {}
+   ]
+  },
+  "10s at phase 1": {
+   "zero_modes_of_10s": 0,
+   "gauge": [
+    {},
+    {},
+    {}
+   ],
+   "lorentz": [
+    {
+     "R2": "-4/3"
+    },
+    {},
+    {}
+   ]
+  },
+  "10s at phase 2": {
+   "zero_modes_of_10s": 10,
+   "gauge": [
+    {},
+    {},
+    {}
+   ],
+   "lorentz": [
+    {
+     "('BL', 'BL')": "8/3",
+     "('3', '3')": "4/3",
+     "('L', 'L')": "1",
+     "('R', 'R')": "1",
+     "R2": "26/3"
+    },
+    {},
+    {}
+   ]
+  }
+ },
+ "gravity": {
+  "net_dimension_three_families": 234,
+  "need": "234 neutral 6D Weyl fermions of opposite chirality (or fewer with mixed family chiralities) for Tr R^4"
+ },
+ "theta": {
+  "Lambda = 3.8e16 (Lambda R = 2), S/Lambda = 1": {
+   "theta": 4.2343610239355116e-10,
+   "d_n_e_cm": 5.081233228722614e-26
+  },
+  "Lambda = 3.8e16 (Lambda R = 2), S/Lambda = 0.1": {
+   "theta": 4.234361023935512e-11,
+   "d_n_e_cm": 5.081233228722614e-27
+  },
+  "Lambda = 3.8e16 (Lambda R = 2), S/Lambda = 0.01": {
+   "theta": 4.234361023935511e-12,
+   "d_n_e_cm": 5.081233228722614e-28
+  },
+  "Lambda = 5.9e16 (Lambda R = 8), S/Lambda = 1": {
+   "theta": 1.7565117261025223e-10,
+   "d_n_e_cm": 2.1078140713230268e-26
+  },
+  "Lambda = 5.9e16 (Lambda R = 8), S/Lambda = 0.1": {
+   "theta": 1.7565117261025223e-11,
+   "d_n_e_cm": 2.1078140713230267e-27
+  },
+  "Lambda = 5.9e16 (Lambda R = 8), S/Lambda = 0.01": {
+   "theta": 1.7565117261025222e-12,
+   "d_n_e_cm": 2.1078140713230266e-28
+  },
+  "M_Pl, S/Lambda = 1": {
+   "theta": 1.0312338153068705e-13,
+   "d_n_e_cm": 1.2374805783682445e-29
+  },
+  "M_Pl, S/Lambda = 0.1": {
+   "theta": 1.0312338153068706e-14,
+   "d_n_e_cm": 1.2374805783682447e-30
+  },
+  "M_Pl, S/Lambda = 0.01": {
+   "theta": 1.0312338153068705e-15,
+   "d_n_e_cm": 1.2374805783682447e-31
+  }
+ },
+ "top_test": {
+  "split": 0.4043877137845868,
+  "dMt_dalpha_s": 386.80128054721763,
+  "scenarios": {
+   "today": {
+    "sigma": 0.47908472394784485,
+    "separation_sigma": 0.8440839241382494,
+    "model_prior_free_test_sigma": 0.47908472394784485
+   },
+   "HL-LHC + lattice alpha_s": {
+    "sigma": 0.33591314884315104,
+    "separation_sigma": 1.2038460393028818,
+    "model_prior_free_test_sigma": 0.33591314884315104
+   },
+   "FCC-ee threshold + lattice": {
+    "sigma": 0.17585279828437814,
+    "separation_sigma": 2.2995807728384072,
+    "model_prior_free_test_sigma": 0.17585279828437814
+   },
+   "FCC-ee, Tera-Z alpha_s": {
+    "sigma": 0.12866618908559,
+    "separation_sigma": 3.1429213584276146,
+    "model_prior_free_test_sigma": 0.12866618908559
+   },
+   "same, GUT thresholds known to 1/3": {
+    "sigma": 0.07112134127628968,
+    "separation_sigma": 5.685884244134763,
+    "model_prior_free_test_sigma": 0.07112134127628968
+   }
+  }
+ },
+ "external_check": {
+  "their_Mt_at_0p1180": 172.78125,
+  "ours": [
+   172.4518007302706,
+   172.8561884440552
+  ],
+  "their_slope": 362.49999999999994,
+  "our_slope": 386.80128054721763
+ }
+}

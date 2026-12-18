@@ -1,5 +1,7 @@
 # Pass 12976 — The colour-centre orbifold: one ternary twist gives split families, the left-right group and the Higgs Parity doublets, and the proton conflict of Pass 12975 is resolved
 
+> **Corrected by Pass 12977:** the flavour failure in §5 holds only in the seesaw limit; with exact light states P = 0.021 against 0.19. The W(3,3) link called "only a resemblance" in §3 now has an explicit map: the splitting twist is the A₈ twist.
+
 Claude track. Scripts: `analysis/toe_pass12976_{colour_centre_orbifold,e8_family,threshold,flavour_ledger}.py`. Data: `data/toe_pass12976_*.json`. Test: `tests/test_toe_pass12976.py`.
 
 **Status in one line:** this is a consistent-looking skeleton for the non-gravitational part, not a theory of everything. Flavour, gravity, the hierarchy and the cosmological constant are not explained.

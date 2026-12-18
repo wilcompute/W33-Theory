@@ -1,0 +1,175 @@
+{
+ "bound": {
+  "max_sum_w_at_untwisted_point": "1",
+  "sum_over_classes_at_colour_twisted_point": [
+   "0"
+  ],
+  "N_max_split": "1",
+  "N_max_unsplit": "3",
+  "argument": "sum over the 16 x 4 of net(r): flux part is a trace = 0; a colour-twisted point contributes sum_c s(phi + c) = 0; so 16 N <= 16 x (fixed point 0)"
+ },
+ "X_class": {
+  "n": 480,
+  "norm_mod6_and_VW_mod3": {
+   "(2, 0)": 480
+  }
+ },
+ "all_twists": [
+  {
+   "class_of_X": "A8",
+   "anomaly_class": 1,
+   "chiral_modes": 18,
+   "family_weights_used": 3,
+   "count": 144
+  },
+  {
+   "class_of_X": "A8",
+   "anomaly_class": 1,
+   "chiral_modes": 24,
+   "family_weights_used": 3,
+   "count": 1296
+  },
+  {
+   "class_of_X": "A8",
+   "anomaly_class": 1,
+   "chiral_modes": 27,
+   "family_weights_used": 3,
+   "count": 480
+  },
+  {
+   "class_of_X": "D7 U1",
+   "anomaly_class": 2,
+   "chiral_modes": 21,
+   "family_weights_used": 3,
+   "count": 162
+  },
+  {
+   "class_of_X": "D7 U1",
+   "anomaly_class": 2,
+   "chiral_modes": 27,
+   "family_weights_used": 3,
+   "count": 702
+  },
+  {
+   "class_of_X": "D7 U1",
+   "anomaly_class": 2,
+   "chiral_modes": 30,
+   "family_weights_used": 3,
+   "count": 1296
+  },
+  {
+   "class_of_X": "E6 A2",
+   "anomaly_class": 0,
+   "chiral_modes": 0,
+   "family_weights_used": 0,
+   "count": 2
+  },
+  {
+   "class_of_X": "E6 A2",
+   "anomaly_class": 0,
+   "chiral_modes": 18,
+   "family_weights_used": 3,
+   "count": 162
+  },
+  {
+   "class_of_X": "E6 A2",
+   "anomaly_class": 0,
+   "chiral_modes": 27,
+   "family_weights_used": 3,
+   "count": 2076
+  },
+  {
+   "class_of_X": "E7 U1",
+   "anomaly_class": 1,
+   "chiral_modes": 27,
+   "family_weights_used": 1,
+   "count": 6
+  },
+  {
+   "class_of_X": "E7 U1",
+   "anomaly_class": 1,
+   "chiral_modes": 42,
+   "family_weights_used": 3,
+   "count": 162
+  },
+  {
+   "class_of_X": "E7 U1",
+   "anomaly_class": 1,
+   "chiral_modes": 45,
+   "family_weights_used": 3,
+   "count": 72
+  },
+  {
+   "class_of_X": "E8",
+   "anomaly_class": 0,
+   "chiral_modes": 81,
+   "family_weights_used": 3,
+   "count": 1
+  }
+ ],
+ "heterotic": {
+  "W2": "(2,0^7)/3: SO(14) x U(1)",
+  "blocks": [
+   "(0, 1, 1)",
+   "(1, 0, 1)",
+   "(1, 1, 0)"
+  ],
+  "fields": {
+   "((0, 0), (0, 0), (0, 0)) T0": 81,
+   "((0, 0), (0, 0), (0, 1)) T2": 9,
+   "((0, 0), (0, 0), (1, 0)) T1": 9,
+   "((0, 0), (0, 1), (0, 0)) T1": 9,
+   "((0, 0), (0, 1), (0, 1)) T0": 9,
+   "((0, 0), (0, 1), (0, 1)) U": 3,
+   "((0, 0), (1, 0), (0, 0)) T2": 9,
+   "((0, 1), (0, 0), (0, 0)) T2": 9,
+   "((0, 1), (0, 0), (1, 0)) T0": 9,
+   "((0, 1), (0, 0), (1, 0)) U": 3,
+   "((1, 0), (0, 0), (0, 0)) T1": 9,
+   "((1, 0), (1, 0), (0, 0)) T0": 9,
+   "((1, 0), (1, 0), (0, 0)) U": 3
+  },
+  "cubic_anomalies": [
+   0,
+   0,
+   0
+  ],
+  "net": {
+   "((1, 0), (1, 0), (0, 0))": 12,
+   "((0, 1), (0, 0), (1, 0))": 12,
+   "((0, 0), (0, 1), (0, 1))": 12
+  },
+  "q_SU3i_mixed": {
+   "{'(0, 1, 1)': 0, '(1, 0, 1)': 1, '(1, 1, 0)': -1}": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "{'(0, 1, 1)': 0, '(1, 0, 1)': -1, '(1, 1, 0)': 1}": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "{'(0, 1, 1)': 1, '(1, 0, 1)': 0, '(1, 1, 0)': -1}": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "{'(0, 1, 1)': 1, '(1, 0, 1)': -1, '(1, 1, 0)': 0}": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "{'(0, 1, 1)': -1, '(1, 0, 1)': 0, '(1, 1, 0)': 1}": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "{'(0, 1, 1)': -1, '(1, 0, 1)': 1, '(1, 1, 0)': 0}": [
+    -0.0,
+    -0.0,
+    -0.0
+   ]
+  }
+ }
+}
