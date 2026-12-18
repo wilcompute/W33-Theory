@@ -33,7 +33,7 @@ int main(){
   for(auto &r:X)for(int &v:r)cin>>v;
   vector<long long> sums(d*8);
   for(int i=0;i<n;i++){
-   int a[6][6];
+   int a[6][6]={};
    for(int u=0;u<6;u++)for(int v=0;v<6;v++)a[u][v]=X[idx[i][u]][idx[i][v]];
    int b[6]={};
    for(int u=0;u<6;u++)for(int v=0;v<6;v++)if(u!=v&&adj[idx[i][u]][idx[i][v]])b[u]++;

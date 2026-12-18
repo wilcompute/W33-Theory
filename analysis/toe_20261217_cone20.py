@@ -15,9 +15,17 @@ def gram(o):
     D=null_space(N[o])
     return (np.outer(v,v)+48*D@D.T)/24
 X=np.array(list(map(gram,O)))
-if __name__=="__main__":
-    M=sum(np.kron(x,x) for x in X)/36
-    print(np.unique(np.linalg.eigvalsh(M).round(5),return_counts=True))
+
+P=8*np.eye(40,dtype=int)-4*(adj-4*np.eye(40,dtype=int))+1
+F=np.rint(24*(N@X@N.T)).astype(np.int64)
+assert len(O)==36 and not np.any(B@F)
+assert np.all(F[:,adj==4]==9) and np.all(F[:,adj==1]==-3)
+D=(F-P).reshape(36,-1)
+assert not D.sum(0).any()
+assert not np.any(D@D.T%576)
+Y=D@D.T//576
+assert np.array_equal(Y@Y,54*Y) and np.trace(Y)==20*54
+assert np.array_equal(P@P,24*P) and np.trace(P)==15*24
 def group():
     A=np.array([[len(set(a)&set(b))==4 for b in O] for a in O])
     refs=[]
@@ -27,10 +35,12 @@ def group():
         for j in range(36):
             same=np.where((v==v[j]).all(1))[0]
             r.append(same.sum()-j if len(same)==2 else j)
+        assert sorted(r)==list(range(36))
+        assert np.array_equal(Y[r][:,r],Y)
         refs.append(r)
     rows={bytes(range(36))}
     for r in refs:
-        tab=bytes(r)+bytes(range(36,256))
+
         todo=list(rows)
         while todo:
             h=todo.pop()
@@ -40,15 +50,51 @@ def group():
         if len(rows)==51840:break
     return np.frombuffer(b"".join(sorted(rows)),dtype=np.uint8).reshape(-1,36)
 def molien(g):
-    c=np.ones((len(g),7),dtype=np.int64)
+    c=np.ones((len(g),9),dtype=np.int64)
     t=[]
-    Y=np.rint((X-np.eye(15)).reshape(36,-1)@(X-np.eye(15)).reshape(36,-1).T).astype(int)
+
     h=g
-    for j in range(1,7):
+    for j in range(1,9):
+        assert not np.any(Y[h,np.arange(36)].sum(1)%54)
         t.append(Y[h,np.arange(36)].sum(1)//54)
-        c[:,j]=sum(t[i-1]*c[:,j-i] for i in range(1,j+1))//j
+        num=sum(t[i-1]*c[:,j-i] for i in range(1,j+1))
+        assert not np.any(num%j)
+        c[:,j]=num//j
         h=g[np.arange(len(g))[:,None],h]
+    assert not np.any(c.sum(0)%len(g))
     return c.sum(0)//len(g)
 if __name__=='__main__':
     g=group()
     print(g.shape,molien(g))
+
+def verify(h,g,rank):
+    assert len(np.unique(h,axis=0))==51840
+    # All 40 site labels give distinct incidence masks.
+    assert all(np.array_equal(np.sort(r),np.arange(40)) for r in h)
+    for a in range(0,len(h),512):
+        z=h[a:a+512]
+        assert np.all(adj[z[:,:,None],z[:,None,:]]==adj)
+    # F(o) is uniquely characterized by its collapsed face (earlier proof).
+    # Also verify directly for a generating family by growing its closure.
+    done={bytes(range(40))}
+    tabs=[]
+    for r in h.astype(np.uint8):
+        key=r.tobytes()
+        if key in done:continue
+        lookup={tuple(o):i for i,o in enumerate(O)}
+        for i,o in enumerate(O):
+            j=lookup[tuple(sorted(r[o]))]
+            assert np.array_equal(F[j][r][:,r],F[i])
+        tabs.append(key+bytes(range(40,256)))
+        todo=list(done)
+        while todo:
+            b=todo.pop()
+            for tab in tabs:
+                t=b.translate(tab)
+                if t not in done:done.add(t);todo.append(t)
+        if len(done)==51840:break
+    assert len(done)==51840
+    assert rank(B)==25 and rank(P)==15
+    i,j=np.where(np.triu(adj))
+    A=np.stack([P[i,a]*P[j,b]+P[j,a]*P[i,b] for a,b in combinations(range(40),2)],axis=1)
+    assert rank(A)==100

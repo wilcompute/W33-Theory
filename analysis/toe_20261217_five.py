@@ -1,4 +1,4 @@
-from cone20 import *
+from toe_20261217_cone20 import *
 from pathlib import Path
 import subprocess,tempfile,json
 p=1009
@@ -21,6 +21,7 @@ def run():
     lut={x:i for i,x in enumerate(codes@inc)}
     h=np.array([[lut[x] for x in row] for row in codes@inc[g]],np.int16)
     assert len(g)==51840
+    verify(h,g,rank)
     dims=molien(g)[:6]
     print(dims,flush=True)
     seen=set()
@@ -34,17 +35,13 @@ def run():
         seen.update(z.tolist())
         blocks.append(a[ix])
     blocks.sort(key=len)
-    rand=np.random.default_rng(20)
-    for j in range(0):
-        blocks.append(h[:,rand.choice(40,12,replace=False)])
     count=sum(map(len,blocks))
     print(len(blocks),sum(map(len,blocks)),flush=True)
-    F=np.rint(24*(N@X@N.T)).astype(np.int64)
     rng=np.random.default_rng(171)
     C=rng.integers(p,size=(24,36))
     matrices=(C@F.reshape(36,-1))%p
     with tempfile.TemporaryDirectory() as tmp:
-        src=Path(__file__).with_name('five.cpp')
+        src=Path(__file__).with_name('toe_20261217_five.cpp')
         exe=Path(tmp)/'minor'
         subprocess.run(['g++','-O3',str(src),'-o',str(exe)],check=True)
         with tempfile.TemporaryFile('w+') as fp:
@@ -55,9 +52,9 @@ def run():
             np.savetxt(fp,matrices,fmt='%d')
             fp.seek(0)
             V=np.loadtxt(subprocess.check_output([str(exe)],stdin=fp).splitlines(),dtype=int)%p
-    np.save('five.npy',V)
     a=rank(V)
     b=rank(np.column_stack([V,(C.sum(1)%p)**5%p]))
     print(a,b)
+    assert a==19
     return dict(dims=dims.tolist(),orbits=len(blocks),rank=a,augmented=b)
 if __name__=='__main__':Path(__file__).with_suffix('.json').write_text(json.dumps(run(),indent=2)+'\n')

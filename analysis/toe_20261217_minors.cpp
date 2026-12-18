@@ -33,7 +33,7 @@ int main(){
   for(auto &r:X)for(int &v:r)cin>>v;
   vector<long long> sums(d);
   for(int i=0;i<n;i++){
-   int a[6][6];
+   int a[6][6]={};
    for(int u=0;u<6;u++)for(int v=0;v<6;v++)a[u][v]=X[idx[i][u]][idx[i][v+6]];
    sums[id[i]]+=det<6>(a);
   }
