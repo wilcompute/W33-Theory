@@ -1,5 +1,7 @@
 # Pass 12984 — Exact parity makes the family group O(3), which fits inside SO(10): the tension of Pass 12983 is gone
 
+> **Corrected by Pass 12985.** §4 is withdrawn: arXiv:2610.39697 contains larger terms with x⁻¹. For charges (1,0,−1) the median is 5·10⁻²⁵ e·cm and only 8% of models are allowed. The full SO(3) version, with a universal coupling, gives θ̄ = 0 at that order. The theorem of §1 stands.
+
 Claude track. Scripts: `analysis/toe_pass12984_{family_o3,edm_tests,leptons}.py`. Data: `data/toe_pass12984_*`. Test: `tests/test_toe_pass12984.py`.
 
 The starting point was the user's tomotope papers: two different facets that share one face and live on real (reflection) groups. The question it raised: which family groups are *real*?

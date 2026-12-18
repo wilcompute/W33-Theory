@@ -1,5 +1,7 @@
 # Pass 12983 — Parity allows only one kind of family symmetry, and that kind gives the quark pattern and protects the neutron EDM
 
+> **Corrected by Pass 12985.** The neutron EDM of §3 is withdrawn: the leading terms computed in arXiv:2610.39697 give a median of 4·10⁻²⁶ e·cm for charges (3,2,0), with 38% allowed.
+
 > **Corrected by Pass 12984.** (i) §4 is wrong: intact SO(10) multiplets are allowed with charges (1,0,−1), because parity may exchange families 1 and 3; the "0" in §1 counted only non-negative charges. (ii) The lepton factor 800 was an artefact of tying the electron to one charge; it is ~8. (iii) The neutron EDM of §3 is one of two contributions of the same order; the published structure gives a value ~50–200 times smaller.
 
 Claude track. Scripts: `analysis/toe_pass12983_{selection,edm_rival,leptons}.py`. Data: `data/toe_pass12983_*`. Test: `tests/test_toe_pass12983.py`.
