@@ -1,0 +1,304 @@
+{
+ "E6": [
+  {
+   "families": 1,
+   "n27": 3,
+   "self_intersection": -3,
+   "genus_zero": true,
+   "opposite_curve": "none (E6 sits on the -3 curve itself)",
+   "neutral_hypers": 241
+  },
+  {
+   "families": 2,
+   "n27": 6,
+   "self_intersection": 0,
+   "genus_zero": true,
+   "opposite_curve": "-",
+   "neutral_hypers": 160
+  },
+  {
+   "families": 3,
+   "n27": 9,
+   "self_intersection": 3,
+   "genus_zero": true,
+   "opposite_curve": "SU3",
+   "neutral_hypers": 87
+  },
+  {
+   "families": 4,
+   "n27": 12,
+   "self_intersection": 6,
+   "genus_zero": true,
+   "opposite_curve": "E6",
+   "neutral_hypers": 76
+  },
+  {
+   "families": 5,
+   "n27": 15,
+   "self_intersection": 9,
+   "genus_zero": true,
+   "opposite_curve": "no such base without extra tensors"
+  },
+  {
+   "families": 6,
+   "n27": 18,
+   "self_intersection": 12,
+   "genus_zero": true,
+   "opposite_curve": "E8",
+   "neutral_hypers": 84
+  },
+  {
+   "families": 7,
+   "n27": 21,
+   "self_intersection": 15,
+   "genus_zero": true,
+   "opposite_curve": "no such base without extra tensors"
+  }
+ ],
+ "heterotic_check": {
+  "instantons": [
+   15,
+   9
+  ],
+  "bundle_moduli_visible": 37,
+  "bundle_moduli_hidden": 30,
+  "K3": 20,
+  "total": 87
+ },
+ "E8_adjoint_hypers": {
+  "0": {
+   "a_dot_b": "10",
+   "b_dot_b": "-12",
+   "H_minus_V": -248,
+   "gravity_ok_for_some_T": true
+  },
+  "1": {
+   "a_dot_b": "0",
+   "b_dot_b": "0",
+   "H_minus_V": 0,
+   "gravity_ok_for_some_T": true
+  },
+  "2": {
+   "a_dot_b": "-10",
+   "b_dot_b": "12",
+   "H_minus_V": 248,
+   "gravity_ok_for_some_T": true
+  },
+  "3": {
+   "a_dot_b": "-20",
+   "b_dot_b": "24",
+   "H_minus_V": 496,
+   "gravity_ok_for_some_T": false
+  }
+ },
+ "gaugino": {
+  "(0, 0, 0)": {
+   "anomaly": [
+    "0",
+    "3",
+    "-3"
+   ],
+   "zero_modes_LH": 24,
+   "zero_modes_RH": 0
+  },
+  "(0, 1, 2)": {
+   "anomaly": [
+    "0",
+    "-6",
+    "-3"
+   ],
+   "zero_modes_LH": 27,
+   "zero_modes_RH": 0
+  },
+  "(0, 2, 1)": {
+   "anomaly": [
+    "0",
+    "3",
+    "6"
+   ],
+   "zero_modes_LH": 27,
+   "zero_modes_RH": 0
+  },
+  "(1, 0, 2)": {
+   "anomaly": [
+    "0",
+    "3",
+    "-3"
+   ],
+   "zero_modes_LH": 0,
+   "zero_modes_RH": 0
+  },
+  "(1, 1, 1)": {
+   "anomaly": [
+    "0",
+    "-6",
+    "6"
+   ],
+   "zero_modes_LH": 0,
+   "zero_modes_RH": 0
+  },
+  "(1, 2, 0)": {
+   "anomaly": [
+    "0",
+    "3",
+    "-3"
+   ],
+   "zero_modes_LH": 0,
+   "zero_modes_RH": 0
+  },
+  "(2, 0, 1)": {
+   "anomaly": [
+    "0",
+    "3",
+    "6"
+   ],
+   "zero_modes_LH": 0,
+   "zero_modes_RH": 27
+  },
+  "(2, 1, 0)": {
+   "anomaly": [
+    "0",
+    "-6",
+    "-3"
+   ],
+   "zero_modes_LH": 0,
+   "zero_modes_RH": 27
+  },
+  "(2, 2, 2)": {
+   "anomaly": [
+    "0",
+    "3",
+    "-3"
+   ],
+   "zero_modes_LH": 0,
+   "zero_modes_RH": 24
+  }
+ },
+ "scalars": {
+  "(0, 0, 0)": {
+   "(0, 0, 0)": [
+    1,
+    0
+   ],
+   "(0, 1, 2)": [
+    1,
+    0
+   ],
+   "(0, 2, 1)": [
+    1,
+    0
+   ]
+  },
+  "(1, 0, 2)": {
+   "(0, 0, 0)": [
+    0,
+    0
+   ],
+   "(0, 1, 2)": [
+    0,
+    0
+   ],
+   "(0, 2, 1)": [
+    0,
+    0
+   ]
+  },
+  "(1, 1, 1)": {
+   "(0, 0, 0)": [
+    0,
+    0
+   ],
+   "(0, 1, 2)": [
+    0,
+    0
+   ],
+   "(0, 2, 1)": [
+    0,
+    0
+   ]
+  },
+  "(1, 2, 0)": {
+   "(0, 0, 0)": [
+    0,
+    0
+   ],
+   "(0, 1, 2)": [
+    0,
+    0
+   ],
+   "(0, 2, 1)": [
+    0,
+    0
+   ]
+  }
+ },
+ "pair_stabiliser": {
+  "orbit_of_X": 480,
+  "stabiliser_of_g0": 311040,
+  "reflection_part": 311040,
+  "pair_stabiliser_order": 648,
+  "A2_cubed": 216,
+  "action_on_colour_L_R": {
+   "(0, 1, 2)": 30576,
+   "(1, 2, 0)": 3432,
+   "(2, 0, 1)": 3432
+  }
+ },
+ "hidden": [
+  {
+   "alpha_h_inv": 46.2,
+   "Lambda_h": 103838.8530396063,
+   "glueball_mass": 623033.1182376378,
+   "tau_s_dim6_at_MU": 142690515854174.72,
+   "tau_s_gravity": 6.193069465169736e+21
+  },
+  {
+   "alpha_h_inv": 36.2,
+   "Lambda_h": 31408280.594380867,
+   "glueball_mass": 188449683.5662852,
+   "tau_s_dim6_at_MU": 56.3603536370227,
+   "tau_s_gravity": 2446158268.236448
+  },
+  {
+   "alpha_h_inv": 30.200000000000003,
+   "Lambda_h": 967062916.638915,
+   "glueball_mass": 5802377499.833489,
+   "tau_s_dim6_at_MU": 2.0366709567020624e-06,
+   "tau_s_gravity": 88.39581689815967
+  },
+  {
+   "alpha_h_inv": 26.200000000000003,
+   "Lambda_h": 9500105798.733122,
+   "glueball_mass": 57000634792.39873,
+   "tau_s_dim6_at_MU": 2.2261391677471792e-11,
+   "tau_s_gravity": 0.0009661913703558924
+  },
+  {
+   "alpha_h_inv": 21.200000000000003,
+   "Lambda_h": 165223029760.12625,
+   "glueball_mass": 991338178560.7576,
+   "tau_s_dim6_at_MU": 1.3990769823130113e-17,
+   "tau_s_gravity": 6.072289308589691e-10
+  },
+  {
+   "alpha_h_inv": 16.200000000000003,
+   "Lambda_h": 2873510057830.7144,
+   "glueball_mass": 17241060346984.285,
+   "tau_s_dim6_at_MU": 8.792875264932241e-24,
+   "tau_s_gravity": 3.81629339471653e-16
+  }
+ ],
+ "hidden_min_mass_for_decay_before_1s": 422075510.51429,
+ "hidden_max_alpha_inv": 34.788313939200464,
+ "edm": {
+  "theta_operator_range": [
+   9.805888687008554e-16,
+   4.2343610239355116e-10
+  ],
+  "theta_two_loop_published": 1.8e-11,
+  "d_n_two_loop": 2.16e-27,
+  "n2EDM_class_reach": 1e-27,
+  "SNS_class_reach": 3e-28,
+  "S_window_fraction_visible_at_1e-27": 0.3027290205724047
+ }
+}

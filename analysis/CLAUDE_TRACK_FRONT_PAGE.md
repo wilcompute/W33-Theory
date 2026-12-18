@@ -1,4 +1,4 @@
-# Claude track — front page (as of Pass 12977, 2026-12-18)
+# Claude track — front page (as of Pass 12978, 2026-12-18)
 
 **Programme:** the Higgs quartic zero λ(μ₀) = 0 at μ₀ ≈ 4.9·10¹⁰ GeV (PDG 2026 M_t = 172.60 ± 0.27), and the competing completions that explain it.
 
@@ -6,7 +6,7 @@
 
 **Grand unification is now a hypothesis under test, not the default.** One number κ = a + b (gauged phase exp 2πi(aB + bL)) decides proton stability (κ ≠ 0), SU(5)-type unification (κ = 0) and the family anomaly (N_g κ ∈ ℤ). The quartic zero is explained by Higgs Parity (v_R = μ₀) without supersymmetry; its published unification prediction, replicated with 2026 inputs, is M_t = 172.45 or 172.86 ± 0.40 GeV, for the top's heavy partner in a 54 or 45 (Pass 12976, replacing 172.70 ± 0.60).
 
-**Conflict resolved (Pass 12976):** SO(10) on T²/ℤ₃ twisted by the centre of SU(3)_colour puts Q, Q^c and {L, L^c} in separate 16s and leaves the Higgs Parity doublets, so κ = ±1/3 and meeting couplings coexist. **Pass 12977:** the twist that splits a family is the A₈ twist behind W(3,3); one E₈ carries at most one split family, and the twist needs 3 | k copies; three 16s + three 10s per family uniquely cancel the local gauge anomalies. **Open:** the origin of the flavour hierarchy (parity P = 0.021 against a null of 0.19), gravitational anomalies, a UV setting for three E₈s, gravity. See `PASS12976_ROUND.md`, `PASS12977_ROUND.md`.
+**Conflict resolved (Pass 12976):** SO(10) on T²/ℤ₃ twisted by the centre of SU(3)_colour puts Q, Q^c and {L, L^c} in separate 16s and leaves the Higgs Parity doublets, so κ = ±1/3 and meeting couplings coexist. **Pass 12977:** the twist that splits a family is the A₈ twist behind W(3,3); one E₈ carries at most one split family, and the twist needs 3 | k copies; three 16s + three 10s per family uniquely cancel the local gauge anomalies. **Pass 12978:** a 6D supergravity parent exists, E₆ on F₃ with nine 27s, free of gravitational anomalies, which forces a hidden SU(3). **Open:** the 4D compactification, the Higgs (must sit at a fixed point), the flavour hierarchy (best parity model P = 0.043 against a null of 0.19), the cosmological constant. See `PASS12976_ROUND.md` to `PASS12978_ROUND.md`.
 
 ## 1. The model ledger (`analysis/toe_ledger.py`, `TOE_LEDGER.md`, `LEDGER_DECISION_SCHEDULE.md`)
 
