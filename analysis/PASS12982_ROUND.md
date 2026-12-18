@@ -1,5 +1,7 @@
 # Pass 12982 — Low-energy verdicts: parity is heavily penalised by flavour, its best-fitting solutions are excluded by the neutron EDM, and the K3 geometry is dropped
 
+> **Scope corrected by Pass 12983:** the flavour penalty (§1) and EDM exclusion (§2) apply to family factors shared by Q and Q^c. Anomalies forbid that form as a U(1) symmetry. The allowed form, commuting with parity, costs only a factor ~5 and has a neutron EDM near 2·10⁻²⁸. The result of §4 is proved for generic couplings by the parallel track (9ddb4772f).
+
 Claude track. Scripts: `analysis/toe_pass12982_{lowenergy,geometry,k12_leech}.py`. Data: `data/toe_pass12982_*.json`. Test: `tests/test_toe_pass12982.py`.
 
 ## 1. Parity and flavour with a fair penalty (item 1)
