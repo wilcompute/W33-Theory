@@ -1,0 +1,27 @@
+{
+  "radiation": [
+    {
+      "parent": 1,
+      "child": 5,
+      "anchor": "-5/3"
+    },
+    {
+      "parent": 5,
+      "child": 17,
+      "anchor": "-15"
+    },
+    {
+      "parent": 17,
+      "child": 53,
+      "anchor": "-119"
+    },
+    {
+      "parent": 53,
+      "child": 161,
+      "anchor": "-1007"
+    }
+  ],
+  "anchor": "-p*(p + 4)/3",
+  "kinetic": "9*c/(4*K**2 + 6*K*c + 6*K + 27*c)",
+  "speed": "-(2*c - 5)/(3*c**2)"
+}
