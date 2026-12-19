@@ -1,0 +1,30 @@
+{
+  "nonzero": 511,
+  "minimum": 0.585786437626905,
+  "tests": [
+    {
+      "size": 5,
+      "gauge_error": 3.197442310920451e-14,
+      "momentum_error": 1.1716006119586425e-15,
+      "nonlinear_change": 87.86008414714347
+    },
+    {
+      "size": 6,
+      "gauge_error": 2.1316282072803006e-14,
+      "momentum_error": 1.5403231957081545e-15,
+      "nonlinear_change": 88.81075936567576
+    },
+    {
+      "size": 9,
+      "gauge_error": 3.019806626980426e-14,
+      "momentum_error": 1.3656057723790636e-15,
+      "nonlinear_change": 154.0564266794703
+    },
+    {
+      "size": 12,
+      "gauge_error": 4.263256414560601e-14,
+      "momentum_error": 1.8004131281499845e-15,
+      "nonlinear_change": 284.2421050587031
+    }
+  ]
+}
