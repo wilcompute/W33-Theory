@@ -34,9 +34,9 @@ def run(M, x0, lam, on=1., nstep=70):
         if n[f]: K[f] = K[f] + X[f] @ np.linalg.inv(Ms[f]) @ X[f].conj().T
     return {f: K[f] * VP for f in "ude"}, X, XN
 def eig(K): e, U = np.linalg.eigh(K); k = np.argsort(abs(e)); return abs(e[k]), U[:, k]
-def res(z, a, k, x0, lam, on, full=False):
+def res(z, a, k, x0, lam, on, full=False, eq=0.):
     """z: 3 shape, log up (3), log down (2: pair, third), 2 neutrino ratios, log N"""
-    q, ls, t, turn = a; W = points(z, turn); cu = q[0] * np.exp(z[3:6]); cd = np.exp(z[[6, 6, 7]]); ce = math.exp(z[10]) * cd * np.array([(-1.) ** k[0] * 3. ** k[0], (-1.) ** k[1] * 3. ** k[1], 1.]) if k is not None else ls * np.exp(z[10:13])
+    q, ls, t, turn = a; W = points(z, turn); cu = q[0] * np.exp(z[3:6]); cd = np.exp(z[[6, 6, 7]] + np.array([eq / 2, -eq / 2, 0])); ce = math.exp(z[10]) * cd * np.array([(-1.) ** k[0] * 3. ** k[0], (-1.) ** k[1] * 3. ** k[1], 1.]) if k is not None else ls * np.exp(z[10:13])
     M = {f: (W * c) @ W.conj().T * 1e11 for f, c in (("u", cu), ("d", cd), ("e", ce))}; K, X, xn = run(M, x0, lam, on); yu, Uu = eig(K["u"]); yd, Ud = eig(K["d"]); ye, Ue = eig(K["e"]); V = Uu.conj().T @ Ud; b = abs(V); U, m, o = lep(Ue, W, np.array([1, t[0] * np.exp(z[8]), t[1] * np.exp(z[9])]))
     r = np.array([np.log(b[0, 1] / .225) / .004, np.log(b[1, 2] / .0435) / .02, np.log(b[0, 2] / .0039) / .05, (ang(V)[1] - 65.9) / 3, np.log(yu[1] / yu[0] / 600) / .2, np.log(yu[2] / 290 / yu[1]) / .05, np.log(yu[2] / YT) / .01, np.log(yd[1] / yd[0] / 20.2) / .05, np.log(yd[2] / 50 / yd[1]) / .04, np.log(yd[2] / YB) / .01, *((o - T7) / E7), np.log(ye[1] / ye[0] / 207) / .01, np.log(ye[2] / ye[1] / 16.8) / .01, np.log(ye[2] / YTAU) / .01])
     return (r, X, K, xn, (U, m, o)) if full else r
