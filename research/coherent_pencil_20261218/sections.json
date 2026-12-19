@@ -1,0 +1,139 @@
+{
+  "mapping": [
+    0,
+    8,
+    5,
+    19,
+    23,
+    3,
+    1,
+    9,
+    15,
+    11,
+    18,
+    2,
+    22,
+    20,
+    14,
+    16,
+    4,
+    17,
+    6,
+    21,
+    13,
+    12,
+    7,
+    10
+  ],
+  "tests": [
+    {
+      "index": "15_support",
+      "orbit": 1344,
+      "order": 48,
+      "generators": [
+        3575140,
+        10368641,
+        22634349
+      ],
+      "split": false,
+      "common_with_compensated": 48
+    },
+    {
+      "index": "15_pure",
+      "orbit": 1344,
+      "order": 16,
+      "generators": [
+        3575140,
+        112797265,
+        127004062
+      ],
+      "split": false,
+      "common_with_compensated": 16
+    },
+    {
+      "index": "15_compensated",
+      "orbit": 1344,
+      "order": 48,
+      "generators": [
+        3575140,
+        10368641,
+        22634349
+      ],
+      "split": false,
+      "common_with_compensated": 48
+    },
+    {
+      "index": "39_support",
+      "orbit": 336,
+      "order": 192,
+      "generators": [
+        913734,
+        2252402,
+        10348465
+      ],
+      "split": false,
+      "common_with_compensated": 192
+    },
+    {
+      "index": "39_pure",
+      "orbit": 336,
+      "order": 64,
+      "generators": [
+        913734,
+        20846247,
+        46944963,
+        57208815,
+        62067641
+      ],
+      "split": false,
+      "common_with_compensated": 64
+    },
+    {
+      "index": "39_compensated",
+      "orbit": 336,
+      "order": 192,
+      "generators": [
+        913734,
+        2252402,
+        10348465
+      ],
+      "split": false,
+      "common_with_compensated": 192
+    },
+    {
+      "index": "39_half323",
+      "orbit": 336,
+      "order": 96,
+      "generators": [
+        913734,
+        12569403
+      ],
+      "split": false,
+      "common_with_compensated": 96
+    },
+    {
+      "index": "39_half324",
+      "orbit": 336,
+      "order": 96,
+      "generators": [
+        2252402,
+        10348465,
+        33437851
+      ],
+      "split": false,
+      "common_with_compensated": 96
+    },
+    {
+      "index": "39_half325",
+      "orbit": 336,
+      "order": 96,
+      "generators": [
+        3575140,
+        6677196,
+        12569403
+      ],
+      "split": false,
+      "common_with_compensated": 96
+    }
+  ]
+}
