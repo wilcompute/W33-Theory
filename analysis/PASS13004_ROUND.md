@@ -50,7 +50,7 @@ The fits never included δ. Read from Figure 1 of NuFIT 7.0 (normal ordering):
 
 **Including it (350°, 9 degrees of freedom):** version 3 has p = 8% (3% with the tables), version 12 p = 5% (2%). So the honest present standing of the model is **a tension of about two standard deviations, mostly from δ and α.**
 
-**Is there a branch near 180°, which the data prefer?** All 16 quark sign choices, 4 lepton and 4 neutrino sign choices, 3 phase centers and both lepton orientations were scanned at tree level. There are 24 minima with χ² below 400. **None has δ between 110° and 300°.** All good ones lie within about 17° of 0°.
+**Is there a branch near 180°, which the data prefer?** All 16 quark sign choices, 4 lepton and 4 neutrino sign choices, 3 phase centers and both lepton orientations were scanned at tree level. All 96 combinations were completed; 72 have real quark points. There are 95 minima with χ² below 400. **None has δ between 110° and 300°.** The 20 minima with χ² below 30 all lie within 17° of 0°. (Correction: the first commit of this pass, f41c52ee5, made this claim from 2 of 7 scan files, because five workers had crashed. The full scan confirms it.)
 
 **So δ ≈ 0° is a firm prediction of the whole model class with real sizes, and a measurement near 180° ends it.** Hyper-Kamiokande and DUNE will decide.
 
