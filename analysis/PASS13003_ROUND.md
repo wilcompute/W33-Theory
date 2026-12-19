@@ -1,5 +1,7 @@
 # Pass 13003 — Four size ratios are powers of 3; eleven settings now describe eighteen numbers; predictions frozen
 
+> **Withdrawn in part by Pass 13004.** The powers of 3 fail with running lepton masses, and the chance estimate below ignored correlated errors. Sections 2 to 5 stand.
+
 Claude track. Scripts: `analysis/toe_pass13003_{predict,modes,democratic,tilt,sizes,three,point1,freeze}.py`. Data: `data/toe_pass13003_*.json`. Test: `tests/test_toe_pass13003.py`.
 **Frozen predictions: [CP2_PREDICTIONS.md](CP2_PREDICTIONS.md).**
 

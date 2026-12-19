@@ -9,15 +9,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.ins
 import toe_pass13000_audit as Au, toe_pass12999_triangle as T, toe_pass12997_loops as L
 from toe_pass13000_reopen import center
 from toe_pass12995_real import delta
-I3 = np.eye(3, dtype=complex); c0 = 1 / (16 * math.pi ** 2); VEW = 174.
+I3 = np.eye(3, dtype=complex); c0 = 1 / (16 * math.pi ** 2); VEW = 174.; GBL = 0.; LEP = (207., 16.8); MR = [502., 290., 20.07, Au.MS['mb_ms'][0]]   # Pass 13004: g_{B-L}^2 and running lepton mass ratios can be set from outside
 def run(M, x0, lam, split=True, nstep=80):
     F = "uden"; X = {f: x0 * I3.copy() for f in F}; Ms = {f: M[f].copy() for f in F}; K = {f: np.zeros((3, 3), complex) for f in F}; n = dict.fromkeys(F, 3); L0, L1 = math.log(lam), math.log(L.VP); h = (L1 - L0) / nstep
     def rhs(t, X, Ms, K):
         g = {f: X[f] @ X[f].conj().T for f in F}; s = (t - L1) / (math.log(6e16) - L1); g3, g2 = .50 + s * (.31 - .50), .33 + s * (.31 - .33); Tr = np.trace(3 * g["u"] + 3 * g["d"] + g["e"] + g["n"]).real; A = {}, {}, {}
         for f, o in zip(F, "dune"):
             q = 8 * g3 if f in "ud" else 0.; w = X[f].conj().T @ X[f]; A[0][f] = c0 * ((1.5 * (g[f] - g[o])) @ X[f] + (Tr - q - 2.25 * g2) * X[f]); G = .5 * g[f] - 1.5 * g[o]
-            if f == "n": A[1][f] = c0 * (Ms[f] @ w + w.T @ Ms[f]); A[2][f] = c0 * (G @ K[f] + K[f] @ G.T + (2 * Tr - 4.5 * g2) * K[f])
-            else: A[1][f] = c0 * (Ms[f] @ w + w @ Ms[f] - q * Ms[f]); A[2][f] = c0 * (G @ K[f] + K[f] @ G + (2 * Tr - q - 4.5 * g2) * K[f])
+            if f == "n": A[1][f] = c0 * (Ms[f] @ w + w.T @ Ms[f]); A[2][f] = c0 * (G @ K[f] + K[f] @ G.T + (2 * Tr - 4.5 * g2 + 1.5 * GBL) * K[f])
+            else: A[1][f] = c0 * (Ms[f] @ w + w @ Ms[f] - q * Ms[f]); A[2][f] = c0 * (G @ K[f] + K[f] @ G + (2 * Tr - q - 4.5 * g2 - 1.5 * GBL) * K[f])
         return A
     add = lambda P, Q, s: {f: P[f] + s * Q[f] for f in F}; t = L0
     for _ in range(nstep):
@@ -38,7 +38,7 @@ def model(u, sg, ls, t, j, x0=.6, lam=6e16, split=True, full=False):
     """u: th12 th23 f, 3 ln up, 3 ln down, 2 neutrino ratios, 3 ln lepton, ln n1 [1e14 GeV], turn"""
     W = L.points(u, u[15]); Wc = center(W, j).conj(); M = {f: (W * c) @ W.conj().T * 1e11 for f, c in (("u", sg[0] * np.exp(u[3:6])), ("d", sg[1] * np.exp(u[6:9])), ("e", ls * np.exp(u[11:14])))}; M["n"] = (Wc * (np.exp(u[14]) * 1e14 * np.array([1, t[0] * np.exp(u[9]), t[1] * np.exp(u[10])]))) @ Wc.T
     K = run(M, x0, lam, split); yu, Uu = L.eig(K["u"] * L.VP); yd, Ud = L.eig(K["d"] * L.VP); ye, Ue = L.eig(K["e"] * L.VP); V = Uu.conj().T @ Ud; R, m, _ = np.linalg.svd(K["n"] * VEW ** 2 * 1e9); R, m = R[:, ::-1], m[::-1]; U = Ue.conj().T @ R; a = abs(U) ** 2; c = 1 - a[0, 2]; d31 = m[2] ** 2 - m[0] ** 2; o = np.array([a[0, 1] / c, a[0, 2], a[1, 2] / c, (m[1] ** 2 - m[0] ** 2) / d31])
-    r = np.r_[Au.ck(V), np.log(yu[1] / yu[0] / 502) / .05, np.log(yu[2] / 290 / yu[1]) / .05, np.log(yu[2] / L.YT) / .01, np.log(yd[1] / yd[0] / 20.07) / .018, np.log(yd[2] / yd[1] / Au.MS["mb_ms"][0]) / .018, np.log(yd[2] / L.YB) / .01, (o - L.T7) / L.E7, np.log(ye[1] / ye[0] / 207) / .01, np.log(ye[2] / ye[1] / 16.8) / .01, np.log(ye[2] / L.YTAU) / .01, np.log(d31 / 2.514e-3) / .01]
+    r = np.r_[Au.ck(V), np.log(yu[1] / yu[0] / MR[0]) / .05, np.log(yu[2] / MR[1] / yu[1]) / .05, np.log(yu[2] / L.YT) / .01, np.log(yd[1] / yd[0] / MR[2]) / .018, np.log(yd[2] / yd[1] / MR[3]) / .018, np.log(yd[2] / L.YB) / .01, (o - L.T7) / L.E7, np.log(ye[1] / ye[0] / LEP[0]) / .01, np.log(ye[2] / ye[1] / LEP[1]) / .01, np.log(ye[2] / L.YTAU) / .01, np.log(d31 / 2.514e-3) / .01]
     return (r, V, U, m, o) if full else r
 NAM = Au.OBS + L.NAM[4:] + ["dm31"]
 def start(i):

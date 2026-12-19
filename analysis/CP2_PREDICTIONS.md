@@ -23,4 +23,5 @@ The errors are from the fit. Two-loop running and finite matching are not includ
 
 ## Log
 
-(none)
+- **Pass 13004 (2026-12-19). Model A is withdrawn.** It failed an internal check, not a new measurement: with published running masses (arXiv:2510.01312) the powers of 3 are excluded (χ² = 40.7 for 12). Its column stays for the record and must not be counted as a success if it comes true.
+- **Pass 13004. Model B stands.** With the same published inputs its values move by less than its errors (γ 63.9°/62.5°, α 92.9°/94.7°, \|δ\| 9.6°/9.9°). δ had not been part of its χ²; including NuFIT 7.0 at 350° adds 4 to 7.
