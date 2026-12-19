@@ -27,7 +27,7 @@ The only phase of three points is that of D = ⟨1|2⟩⟨2|3⟩⟨3|1⟩ ∝ 1 
 - **A CP-odd scalar coupled to Im D, when exchanged, gives an energy −(Im D)². Its minimum is at exactly 90°, for any sizes and distances.** The sign is fixed, because exchange of a heavy scalar always lowers the energy. CP is then broken spontaneously and as strongly as these sides allow.
 - Candidates exist: the massive CP² modes of the two-form B couple to the flux through the triangle.
 
-**What is missing:** the CP-even energy must be small. If it is 5% of the CP-odd one (relative to twice its strength) the angle moves to 92.9°, at 10% to 95.7°. The data allow at most about that. No reason for such a suppression has been found, and the coupling has not been derived.
+**What is missing:** the CP-even energy must be small. If it is 5% of the CP-odd one (relative to twice its strength) the angle moves to 92.9°, at 10% to 95.7°. The data allow at most about that. (Pass 13000: because |a| ≈ 0.06, this means a pair force of about 1% of the CP-odd energy; and the full data disfavour exactly 90° and prefer the rival rule below.) No reason for such a suppression has been found, and the coupling has not been derived.
 
 A rival rule, "the triangle encloses the most flux at fixed sides", gives cos t = −a, an angle of 93.5–94.1° (choice 12). It fits choice 12 slightly better (3.7 against 4.8, equal sizes free) and choice 4 slightly worse (8.4 against 7.3). The data cannot tell the two apart.
 
