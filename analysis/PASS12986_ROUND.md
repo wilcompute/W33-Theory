@@ -1,5 +1,7 @@
 # Pass 12986 — Stress tests of the SO(3) model: neutrinos work, hierarchies can come from powers, but the simplest potential fails and the next order of θ̄ is not negligible
 
+> **Updated by Pass 12987.** The estimate 10⁻²⁵·c in §1 used mass functions that do not decouple. A determinant argument suppresses the term by the second partner mass, giving ~10⁻³⁰–10⁻²⁸ e·cm. The universal mass of §4 is absent for zero modes on a flux-3 sphere.
+
 Claude track. Scripts: `analysis/toe_pass12986_{round,structure}.py`. Data: `data/toe_pass12986_*.json`. Test: `tests/test_toe_pass12986.py`.
 
 ## 1. The next order of θ̄ (item 3): a correction
