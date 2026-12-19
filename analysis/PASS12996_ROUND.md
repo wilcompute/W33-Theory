@@ -19,7 +19,7 @@ The anomaly is X₄X₆ with X₄ = tr F_L² − tr F_R², cancelled by one two-
 - the axion solves strong CP to 10⁻¹⁰: S ≥ 181;
 - the weak gravity bound f_a S ≲ M_Pl, up to a factor of order one.
 
-Then f_a ≲ 1.3·10¹⁶ GeV and **m_a ≳ 0.43 neV (103 kHz)**. An extra-dimensional f_a is expected near this bound ([arXiv:2505.15884](https://arxiv.org/abs/2505.15884) finds 0.5 neV in its benchmark). DMRadio-GUT is designed for 0.4–120 neV ([arXiv:2203.11246](https://arxiv.org/abs/2203.11246)).
+Then f_a ≲ 1.3·10¹⁶ GeV and **m_a ≳ 0.43 neV (103 kHz)** (Pass 12997: 0.87 neV if strings can wrap once, 0.43 neV if only even wrappings exist). An extra-dimensional f_a is expected near this bound ([arXiv:2505.15884](https://arxiv.org/abs/2505.15884) finds 0.5 neV in its benchmark). DMRadio-GUT is designed for 0.4–120 neV ([arXiv:2203.11246](https://arxiv.org/abs/2203.11246)).
 
 **Consequences.**
 - Strong CP is now solved twice: by parity and by the axion. Corrections at the points can no longer generate a large neutron EDM through θ̄.
@@ -61,7 +61,7 @@ Within the real-size version, one neutrino measurement decides whether quarks an
 | exponent found, sign choice 12 | 2.12 ± 0.02 | −0.96 ± 0.02 | 0 |
 | exponent found, sign choice 4 | 2.07 ± 0.02 | −0.95 ± 0.02 | 0 |
 
-**Imposed exactly, it fails at the stated errors:** χ² = 28.6 (sign choice 12) or 14.3 (sign choice 4) for 6 degrees of freedom, because m_s/m_b comes out 11–19% high. One-loop QCD running between the partner scales cancels, so it does not help. Loops of the large top coupling could shift sizes by a few per cent (estimate). Random lepton masses come as close in 6% of cases, and the pattern was found by looking. **Status: a hint, not a result.** It would also need quark–lepton multiplets, so it goes with δ = +14.6°, the sign the data like less.
+**Imposed exactly, it fails at the stated errors:** χ² = 28.6 (sign choice 12) or 14.3 (sign choice 4) for 6 degrees of freedom, because m_b/m_s comes out 11–19% high (wording corrected in Pass 12997, which also shows that loops make this worse). One-loop QCD running between the partner scales cancels, so it does not help. Loops of the large top coupling could shift sizes by a few per cent (estimate). Random lepton masses come as close in 6% of cases, and the pattern was found by looking. **Status: a hint, not a result.** It would also need quark–lepton multiplets, so it goes with δ = +14.6°, the sign the data like less.
 
 **(b) Small-integer relations** among the log sizes of the four sectors: nothing (chance 46%).
 
