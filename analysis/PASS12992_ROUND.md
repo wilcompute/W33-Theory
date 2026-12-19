@@ -1,5 +1,7 @@
 # Pass 12992 — SO(10) breaking supplies the opposite sign of the local coupling; neutrinos need their own points
 
+> **Superseded by Pass 12993.** The parity-odd B−L source violates the θ̄ limit by 6–1600 in a logarithmic estimate. The opposite sign is not required by the data. A (B−L)² source fits and keeps parity.
+
 Claude track. Scripts: `analysis/toe_pass12992_{bl,odd}.py`. Data: `data/toe_pass12992_*.json`. Test: `tests/test_toe_pass12992.py`.
 
 ## 1. Origin of the sign
