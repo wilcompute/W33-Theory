@@ -1,5 +1,7 @@
 # Pass 12987 — The dangerous neutron term decouples; a flux-3 sphere forbids the universal mass and fixes the form of the partner masses
 
+> **Updated by Pass 12988.** The three-point arrangement of §3 with parity is excluded by |V_ub|. The gaugino sketch of §4 fails in gauged supergravity (R-flux at most 1). The decoupling rate of §1 is now confirmed at two loops.
+
 Claude track. Script: `analysis/toe_pass12987_sphere.py`. Data: `data/toe_pass12987_sphere.json`. Test: `tests/test_toe_pass12987.py`.
 
 ## 1. The coefficient c of Pass 12986 (item 1)
