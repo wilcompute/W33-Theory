@@ -25,3 +25,4 @@ The errors are from the fit. Two-loop running and finite matching are not includ
 
 - **Pass 13004 (2026-12-19). Model A is withdrawn.** It failed an internal check, not a new measurement: with published running masses (arXiv:2510.01312) the powers of 3 are excluded (χ² = 40.7 for 12). Its column stays for the record and must not be counted as a success if it comes true.
 - **Pass 13004. Model B stands.** With the same published inputs its values move by less than its errors (γ 63.9°/62.5°, α 92.9°/94.7°, \|δ\| 9.6°/9.9°). δ had not been part of its χ²; including NuFIT 7.0 at 350° adds 4 to 7.
+- **Pass 13005 (2026-12-19).** Model B is in tension (p 4–5% with δ). A separate, weaker statement is added, not a change of Model B: **with free neutrino phases the three-point model still forbids δ = 60°–150° and requires Σm_ν ≈ 102–107 meV if δ = 180°–210°, 62–65 meV if δ = 240°–270°, about 59–60 meV if δ is near 0°.**
