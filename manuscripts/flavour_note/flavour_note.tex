@@ -13,7 +13,7 @@
 
 \begin{abstract}
 \noindent
-We study a left-right symmetric universal seesaw in which the mass matrices of the heavy vector-like partners, not the light Yukawa matrices, have a simple form. The up-type partner matrix is a real symmetric matrix $S$. The down-type matrix adds a family-blind mass and a purely imaginary antisymmetric term built from one real vector $\vec a$. Four numbers then describe six quark observables with $\chi^2\simeq 2$. A random-data test gives a fit of this quality in about one of 800 cases. The model predicts $\gamma = 63.8^\circ\pm0.3^\circ$ for the CKM angle. The charged-lepton matrix is described by the same $S$ with a factor 3 and the symmetric product of the same vector. Together with a tau lepton that is mostly its own heavy partner, ten numbers fit 13 quark and lepton observables. The lepton part is one successful relation, $m_\mu/m_e$, and its statistical weight is modest. We state what is assumed, what fails, and which measurements exclude the model.
+We study a left-right symmetric universal seesaw in which the mass matrices of the heavy vector-like partners, not the light Yukawa matrices, have a simple form. The up-type partner matrix is a real symmetric matrix $S$. The down-type matrix adds a family-blind mass and a purely imaginary antisymmetric term built from one real vector $\vec a$. Four numbers then describe six quark observables with $\chi^2\simeq 2$. Random mixing matrices are fitted equally well in about one of 400 cases. The model predicts $\gamma = 63.9^\circ\pm0.5^\circ$ for the CKM angle. The charged-lepton matrix is described by the same $S$ with a factor 3 and the symmetric product of the same vector. Together with a tau lepton that is mostly its own heavy partner, ten numbers fit 13 quark and lepton observables. The lepton part is one successful relation, $m_\mu/m_e$, and its statistical weight is modest. We state what is assumed, what fails, and which measurements exclude the model.
 \end{abstract}
 
 \section{Setting}
@@ -67,7 +67,9 @@ $k$ & 0.85 & 0.85 & 1 if $SO(10)$ exact\\
 \label{tab:fit}
 \end{table}
 
-At $\vp=9\times10^{10}\GeV$ the fit gives, in units of the largest eigenvalue of $S$, $S=(1,\,1.9\times10^{-3},\,3\times10^{-6})$, $\mu=8\times10^{-4}$ and $\vec a=(0.0010,\,-0.0103,\,0.245)$.
+\paragraph{Independent check.} A second program was written without using the first. It derives the loop coefficients from component fields and from numerically determined $Spin(10)$ invariants, uses a different integrator, starts from random points, and includes the mixing of the third-family quark and lepton doublets with the partners in the 45. It takes the inputs and the errors at $10^{12}\GeV$ directly from Ref.~\cite{AHS}. It finds the same solution with $\chi^2=2.6$, $k=0.84$, a freed factor $3.007\pm0.023$ and, with $\gamma$ left out, $\gamma=64.0^\circ\pm0.4^\circ$. The only visible difference is $x_D=0.012$.
+
+At $\vp=9\times10^{10}\GeV$ the first program gives, in units of the largest eigenvalue of $S$, $S=(1,\,1.9\times10^{-3},\,3\times10^{-6})$, $\mu=8\times10^{-4}$ and $\vec a=(0.0010,\,-0.0103,\,0.245)$.
 
 \paragraph{Each CKM quantity from the rest.} Removing one input at a time gives Table~\ref{tab:leave}. A real admixture in the vector term of $M_D$, $i[\vec a]_\times\to i[\vec a]_\times+s\,|\vec a|_\circ$, is fitted as $s=0.010\pm0.008$, so the term is imaginary within about 1\%.
 
@@ -81,6 +83,7 @@ $|V_{us}|$ & $0.2240\pm0.0012$ & $0.2252\pm0.0007$\\
 $|V_{cb}|$ at $\vp$ & $0.0506\pm0.0045$ & $0.0461\pm0.0005$\\
 $|V_{ub}|$ at $\vp$ & $0.0038\pm0.0004$ & $0.0041\pm0.0001$\\
 $\gamma$ & $63.8^\circ\pm0.3^\circ$ & $65.3^\circ\pm1.4^\circ$\\
+
 \bottomrule
 \end{tabular}
 \caption{Leave-one-out predictions of the joint fit. The latest LHCb combination is $\gamma=(63.2^{+2.3}_{-2.2})^\circ$ \cite{LHCb}. Solutions with $|V_{us}|\simeq0.212$ to $0.220$ also exist for the same masses; the table shows the branch selected by the data.}
@@ -89,7 +92,7 @@ $\gamma$ & $63.8^\circ\pm0.3^\circ$ & $65.3^\circ\pm1.4^\circ$\\
 
 \section{How significant is it?}
 
-\paragraph{Quarks.} We replaced the CKM input by random values (mixing angles log-uniform over about one decade, uniform phase) and fitted $\mu$ and $\vec a$ to the same six observables. One of 800 random sets gave $\chi^2<5$ and two gave $\chi^2<10$. The data give 1.5 to 1.9. Eight variants of the ansatz (which sector is real, and light or heavy matrices) were examined before this one was chosen, so the corrected chance is about 1\%. Other classes of textures were tested earlier in this project and are not included in that number.
+\paragraph{Quarks.} We replaced the CKM input by random values (mixing angles log-uniform over about one decade, uniform phase) and fitted $\mu$ and $\vec a$ to the same six observables. Two separate programs with different priors and errors gave $\chi^2<5$ for one of 800 and two of 400 random sets. The data give 1.0 to 1.9. Eight variants of the ansatz (which sector is real, and light or heavy matrices) were examined before this one was chosen, so the corrected chance is about 2\%. Other classes of textures were tested earlier in this project and are not included in that number.
 
 \paragraph{Leptons.} The quark fit fixes $m_\mu/m_e$ to about 4\%, and the joint fit absorbs the difference. The simple rule $m_\mu/m_e=9\,m_s/m_d$ \cite{GJ} is 15\% low at the same scale. If only the factor 3 is admitted, agreement at this level has a chance of 3\%. It is 13\% if any of ten simple factors is admitted, and 33\% if the coefficient of $|\vec a|_\circ$ may vary as well. An imaginary antisymmetric term gives nearly the same ratio. We regard Eq.~(\ref{eq:l}) as a compact description and not as evidence.
 
@@ -103,14 +106,14 @@ All lepton matrices are real at this level. Hence
 \begin{equation}
  \delta_{\rm CP}^{\rm lepton}=180^\circ\ \text{or}\ 0^\circ .
 \end{equation}
-Current global data allow $180^\circ$ and disfavour $0^\circ$ \cite{nufit}. The same reality forbids leptogenesis from these couplings. A baryon asymmetry needs an additional source of CP violation in the lepton sector, which would also shift $\delta_{\rm CP}$.
+Current global data allow $180^\circ$ and disfavour $0^\circ$ \cite{nufit}. This statement is fragile. A dimension-5 coupling of the $B-L$ vacuum with relative strength 3\% shifts $\delta_{\rm CP}$ by 15 to $20^\circ$ in the solutions above. The same reality forbids leptogenesis from these couplings. The dimension-5 source does not repair this: for $\vp<10^{12}\GeV$ the asymmetry stays more than three orders of magnitude too small, and it reaches at most 2 to 20\% of the observed value for $\vp\simeq 10^{13}\GeV$.
 
 \section{Tests}
 
 \begin{itemize}\setlength\itemsep{2pt}
  \item $\gamma$ outside $61.5^\circ$ to $65.1^\circ$ excludes the quark ansatz. This range was fixed before the joint fit and includes the spread over couplings.
  \item $\alpha=93.3^\circ\pm0.4^\circ$ and $\beta=23.4^\circ\pm0.6^\circ$. Through unitarity they are partly correlated with $\gamma$ and $|V_{us}|$.
- \item A lepton phase established away from $0^\circ$ and $180^\circ$ excludes the real lepton sector.
+ \item A lepton phase established far from $0^\circ$ and $180^\circ$ excludes the real lepton sector. A shift by up to about $20^\circ$ can be absorbed by a small dimension-5 term.
  \item A better lattice value of $m_s/m_d$ sharpens $|V_{us}|$, which is now the second most sensitive test.
 \end{itemize}
 
@@ -126,7 +129,7 @@ Current global data allow $180^\circ$ and disfavour $0^\circ$ \cite{nufit}. The 
  \item Running is at one loop, and the fit does not include correlated errors of the mass inputs.
 \end{enumerate}
 
-\paragraph{Code and data.} Scripts \texttt{analysis/toe\_pass13011\_*.py} to \texttt{toe\_pass13015\_*.py}, results in \texttt{data/}, tests in \texttt{tests/}, notes \texttt{analysis/PASS13007\_ROUND.md} to \texttt{PASS13015\_ROUND.md} of the project repository.
+\paragraph{Code and data.} Scripts \texttt{analysis/toe\_pass13011\_*.py} to \texttt{toe\_pass13016\_*.py}, independent check in \texttt{research/flavour\_check/}, results in \texttt{data/}, tests in \texttt{tests/}, notes \texttt{analysis/PASS13007\_ROUND.md} to \texttt{PASS13016\_ROUND.md} of the project repository.
 
 \begin{thebibliography}{99}\setlength\itemsep{1pt}
 \bibitem{HH} L.~J. Hall and K.~Harigaya, \emph{Higgs Parity Grand Unification}, \href{https://arxiv.org/abs/1905.12722}{arXiv:1905.12722}.

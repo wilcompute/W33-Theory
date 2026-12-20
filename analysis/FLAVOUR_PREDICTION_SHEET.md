@@ -29,3 +29,7 @@ The table above is unchanged. Its delta_CP row holds only if charged leptons car
 ## Addition 2 of 2026-12-20 (Pass 13014)
 
 Unchanged table. Two refinements: gamma = 63.8° ± 0.3° in the joint fit with leptons (inside the frozen 63.3° ± 0.6°). If the up partners are in complete 45s, the neutrino masses prefer v′ = 2·10^11 to 2·10^12 GeV and M_t = 172.1 to 172.7 GeV. Real mixing gives m_ee = 1.5 or 3.7 meV for a massless lightest neutrino.
+
+## Addition 3 of 2026-12-20 (Pass 13016)
+
+Unchanged table. delta_CP = 180° holds only if a dimension-5 lepton coupling is absent; its natural size (2 to 6%) moves it by about 10 to 30°. An independent program gives gamma = 64.0° ± 0.4°, inside the frozen range.
