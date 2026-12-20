@@ -1,0 +1,53 @@
+{
+ "required": {
+  "psi X phi": true,
+  "psi X~ phi": true,
+  "X X s": true,
+  "X~ X~ t": true,
+  "X X a Sigma": true,
+  "X X a (leptons)": true
+ },
+ "first_order": {
+  "psi X phi x s": 3,
+  "psi X phi x st": 3,
+  "psi X phi x as": 3,
+  "psi X phi x ast": 3,
+  "psi X phi x t": 3,
+  "psi X phi x at": 3,
+  "psi X phi x a": 3,
+  "psi X~ phi x s": 3,
+  "psi X~ phi x st": 3,
+  "psi X~ phi x as": 3,
+  "psi X~ phi x ast": 3,
+  "psi X~ phi x t": 3,
+  "psi X~ phi x at": 3,
+  "psi X~ phi x a": 3
+ },
+ "psi psi phi phi": {
+  "0": false,
+  "1": false,
+  "2": true,
+  "3": false
+ },
+ "relative_size": {
+  "psi X phi x s": 2.9206207982688634e-14,
+  "psi X phi x st": 2.9665722868409895e-06,
+  "psi X phi x as": 7.116835356292624e-15,
+  "psi X phi x ast": 7.172603101606267e-11,
+  "psi X phi x t": 0.02989818440428171,
+  "psi X phi x at": 7.228807844723243e-07,
+  "psi X phi x a": 4.2258143081840473e-16,
+  "psi X~ phi x s": 6.637715004550925e-16,
+  "psi X~ phi x st": 6.74214926912832e-08,
+  "psi X~ phi x as": 1.6174480732788836e-16,
+  "psi X~ phi x ast": 1.6301224471673993e-12,
+  "psi X~ phi x t": 0.0006794980962498166,
+  "psi X~ phi x at": 1.6428961378476686e-08,
+  "psi X~ phi x a": 9.604037284301045e-18
+ },
+ "scales_over_MPl": {
+  "t": 0.07295102153974405,
+  "s": 7.238381965613675e-06,
+  "a": 1.763815854689673e-06
+ }
+}

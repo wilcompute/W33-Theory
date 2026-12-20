@@ -1,0 +1,35 @@
+{
+ "psi(t) X(t2) phi(u)": 1,
+ "universal_matrix": [
+  [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  [
+   -0.0,
+   1.0,
+   -0.0
+  ],
+  [
+   -0.0,
+   -0.0,
+   1.0
+  ]
+ ],
+ "psi(t) X(t) phi(t)": 2,
+ "psi(t) X(t) phi(u)": 0,
+ "psi(t) X(t2) phi(t)": 0,
+ "X X a": {
+  "n": 2,
+  "eps": false,
+  "abs_eps": true,
+  "delta": true
+ },
+ "X X a Sigma(R-odd)": {
+  "n": 1,
+  "eps": true,
+  "abs_eps": false,
+  "delta": false
+ }
+}
