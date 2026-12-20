@@ -25,7 +25,20 @@ Both models contain the 48 sparse orientations. Only the first isolates them. Ex
 
 ### An interface between the two components
 
-Fix unit representatives l,r in opposite chiralities and restrict to z = l cos θ + r sin θ. With fixed norm and energy density |z′|²+V the reduced potential is sin²(2θ). Completing the square gives θ′=sin(2θ), tan θ=exp(2x), dimensionless tension 2, and chirality −tanh(2x). A separate one-dimensional Dirac probe with mass tanh(2x) has a localized component proportional to 1/√cosh(2x). wall_index.py checks the profile. A probe coupled to the entire chirality matrix has equal numbers of opposite signs. The localized example supplies no net family count. No unrestricted radial-wall minimization is claimed.
+Fix unit representatives l,r in opposite chiralities and restrict to z = l cos θ + r sin θ. With fixed norm and energy density |z′|²+V the reduced potential is sin²(2θ). Completing the square gives θ′=sin(2θ), tan θ=exp(2x), dimensionless tension 2, and chirality −tanh(2x). A separate one-dimensional Dirac probe with mass tanh(2x) has a localized component proportional to 1/√cosh(2x). wall_index.py checks the profile. A probe coupled to the entire chirality matrix has equal numbers of opposite signs. The localized example supplies no net family count. The fixed-norm wall is only a benchmark.
+
+### Exact unrestricted minimum
+
+For the same invariant potential with ordinary gradient energy, allow arbitrary paths in all 16 complex coordinates. Write a,b for the nonnegative norms of the two chiral projections, u=a+b and v=a−b. The Bloch bound above and the norm derivative inequality give, almost everywhere,
+
+    |z′|² + V ≥ a′² + b′² + (a²+b²−1)² + 4a²b²
+              = [u′² + (1−u²)² + v′² + (1−v²)²]/2.
+
+At the ends u=1 while v goes from 1 to −1. Dropping the u contribution and completing the v square gives a lower bound [−v+v³/3] evaluated across the wall, hence 4/3. Every inequality saturates for u=1 and v=−tanh(x−x₀) with constant rank-one directions l,r in the opposite chiral blocks. Thus the global minimum for these boundary conditions is
+
+    z = [(1−tanh x)l + (1+tanh x)r]/2,    tension = 4/3
+
+up to translation. Its core squared norm is 1/2. The unnormalized chirality is −tanh x, giving a normalized probe mode sech(x)/√2 for the same mass prescription. The mirrored index still cancels. radial_wall.py checks the full real gradient equation ∇V=2z″ for 144 endpoint pairs and independently samples the potential bound. This result concerns the stated classical scalar functional without gauge fields, additional interactions or fermion backreaction.
 
 ## 2. Why a topological three appears and can disappear
 
@@ -70,4 +83,4 @@ The only zero is the origin on this connected Brillouin torus. The constrained s
 
 ## Reproduction
 
-Work from this directory with Python, NumPy and SciPy. Keep assertions enabled and redirect each script's stdout to the same stem with .json in UTF-8. Run vacuum_landscape, invariant_phase, relative_triplet, sign_compatibility, wall_index, walk_echo, null_threshold, lepton_response, collective_cone and simplex_wave. The rate test requires the full repository analysis and data folders. Other inputs include the graph, signed matrices, affine partner fixtures and previous local modules. Floating results may vary slightly by platform. No external communication or hardware is required for replay.
+Work from this directory with Python, NumPy and SciPy. Keep assertions enabled and redirect each script's stdout to the same stem with .json in UTF-8. Run vacuum_landscape, invariant_phase, relative_triplet, sign_compatibility, wall_index, radial_wall, walk_echo, null_threshold, lepton_response, collective_cone and simplex_wave. The rate test requires the full repository analysis and data folders. Other inputs include the graph, signed matrices, affine partner fixtures and previous local modules. Floating results may vary slightly by platform. No external communication or hardware is required for replay.
