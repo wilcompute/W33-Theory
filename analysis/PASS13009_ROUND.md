@@ -37,6 +37,8 @@ Fraction of draws with all five within a factor 1.3: **2.0·10⁻⁴**, against 
 
 ## 2. The same CP source and the baryon asymmetry
 
+> **Corrected by Pass 13010:** rate equations give smaller values. At x = 1 the best case is 1.2 and the median 0.3 of the observed asymmetry, and late decays of the right-handed neutrinos can dilute it unless they have an extra small coupling. The table below is too optimistic.
+
 The partner couplings are family-universal and the neutrino matrix is taken real. Then Y⁺Y = x²·1 and the usual leptogenesis asymmetry from the decays of the heavy neutrino partners N is **exactly zero at leading order**.
 
 The first correction: the electron partner, with mass x² v′/y_e ≈ 3·10¹⁶ x² GeV, is heavier than the N (about 10¹⁵ x² GeV) and drops out first. This leaves Y⁺Y = x²(1 + 2d |e><e|), d ≈ 0.04 at x = 1. The phase comes from the charged-lepton mixing, so **from the vector A, the source of the quark CP phase.**

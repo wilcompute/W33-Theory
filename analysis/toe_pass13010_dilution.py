@@ -1,0 +1,14 @@
+"""Pass 13010, part 5.  (a) Entropy from late decays of the right-handed neutrinos (mass m_i (v'/v)^2, thermal above 3e8 GeV), decaying only through W_R, and the extra coupling y l_L H_L nu_R that would avoid it, against its washout / neutrino-mass bound.
+ (b) Link leptogenesis - top mass: coupling x_n needed at 1e15 GeV, the QCD-enhanced x_u at v' if both are equal at the unification scale, and the resulting M_t.
+ (c) Mediators that do give M_f = mu + c V V^T + i alpha (v2 v1^T - v1 v2^T): three singlets of common mass plus one pair with a purely off-diagonal mass."""
+import json, math, os
+import numpy as np
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = lambda n: json.load(open(os.path.join(ROOT, "data", f"toe_pass13010_{n}.json"))); VP, V, MPL, g = 9e10, 174., 2.435e18, 110.; out = {}
+H = lambda T: math.pi * math.sqrt(g / 90) * T * T / MPL; GF = 1 / (2 * math.sqrt(2) * VP**2); Y0 = 45 * 1.5 * 1.202 / (2 * math.pi**4 * g)
+for m in (.0061, .0106, .0505):
+    M = m * 1e-9 * (VP / V)**2; G = 2 * 9 * GF**2 * M**5 / (192 * math.pi**3); Td = math.sqrt(G * MPL / math.pi) * (90 / g)**.25; Tm = 4 / 3 * M * Y0; Gn = math.pi * math.sqrt(g / 90) * Tm**2 / MPL; ymin = math.sqrt(8 * math.pi * Gn / M); ymax = math.sqrt(1.08e-12 * M / V**2); out[str(m)] = dict(M=M, T_decay=Td, T_dominate=Tm, dilution=Tm / Td, ymin=ymin, ymax=ymax); print(f"nu_R mass {M:.2g} GeV: decays at {Td:.2g} GeV, dominates below {Tm:.2g} GeV, dilution {Tm/Td:.0f}; extra coupling window {ymin:.1g} < y < {ymax:.1g}")
+R = D("rates"); T = D("top"); xs = [.5, .7, 1., 1.3, 1.6]; f = math.exp(8 * .40 * math.log(6e16 / VP) / (16 * math.pi**2)); a = [R[f"{x},5e+15"]["max_a"] for x in xs]; b = [R[f"{x},5e+15"]["m6"][0] for x in xs]
+need = lambda y: float(np.interp(0, np.log(y[:4]), xs[:4])) if max(y) >= 1 else None; n, n6 = need(a), need([v for v in b]); mt = lambda lab, r: float(np.interp(r, [float(k.split(",")[1]) for k in T if k.startswith(lab + ",")], [T[k] for k in T if k.startswith(lab + ",")]))
+for lab, x in (("best masses", n), ("m1 = 6 meV", n6)): r = x * f / .535; out[lab] = dict(x=x, x_u=x * f, Mt54=mt("54", r), Mt45=mt("45+", r)); print(lab, "needs x >= %.2f, x_u(v') >= %.2f, M_t <= %.2f (54) or %.2f (45)" % (x, x * f, mt("54", r), mt("45+", r)))
+rng = np.random.default_rng(0); Vv = rng.normal(size=(3, 3)); al = 2.3; W = np.hstack([Vv, Vv[:, :2]]); m = np.zeros((5, 5), complex); m[:3, :3] = np.eye(3); m[3, 4] = 1j / al; m[4, 3] = -1j / al; M = W @ np.linalg.inv(m) @ W.T; J3 = np.array([[0, -1, 0], [1, 0, 0], [0, 0, 0]]); ok = min(abs(M - Vv @ (np.eye(3) + s * 1j * al * J3) @ Vv.T).max() for s in (1, -1)); out["five_mediators_error"] = float(ok); print("five mediators reproduce the form, error", ok)
+json.dump(out, open(os.path.join(ROOT, "data", "toe_pass13010_dilution.json"), "w"), indent=1)

@@ -1,0 +1,9 @@
+"""Pass 13010, part 3.  Is the direction o3 (with alpha, mu, up masses at the data) special?  Percentiles of extremal quantities over isotropic o3: |J|, |sin gamma|, CP strength of the commutator, entropy of |V|^2, sum of mixing angles, m_d, and their dependence."""
+from toe_pass13009_typical import *
+if __name__ == "__main__":
+    rng = np.random.default_rng(4); N = 400000; q = json.load(open(os.path.join(ROOT, "data", "toe_pass13007_joint_fit.json")))["best3"][0]; S = np.abs(S0((1, 1))); A = np.array(q[2][1:4]); b = A * np.sqrt(S); al = np.linalg.norm(b) / math.sqrt(S.prod()); o = rng.normal(size=(N, 3)); o /= np.linalg.norm(o, axis=1)[:, None]; o = np.vstack([b / np.linalg.norm(b), o]); AA = al * math.sqrt(S.prod()) * o / np.sqrt(S); M = np.zeros((N + 1, 3, 3), complex); M[:, range(3), range(3)] = S + q[2][0]
+    for i, j, k, s in ((0, 1, 2, 1), (1, 2, 0, 1), (0, 2, 1, -1)): M[:, i, j] = 1j * s * AA[:, k]; M[:, j, i] = -1j * s * AA[:, k]
+    w, U = np.linalg.eigh(M); ix = np.argsort(1 / abs(w), 1); U = np.take_along_axis(U, ix[:, None, :], 2); m = np.take_along_axis(1 / abs(w), ix, 1); J_ = (U[:, 0, 0] * U[:, 1, 1] * U[:, 0, 1].conj() * U[:, 1, 0].conj()).imag; a = abs(U)**2; n = math.sqrt
+    s13, s12, s23 = np.sqrt(a[:, 0, 2]), np.sqrt(a[:, 0, 1] / (1 - a[:, 0, 2])), np.sqrt(a[:, 1, 2] / (1 - a[:, 0, 2])); Jm = s12 * s13 * s23 * np.sqrt((1 - s12**2) * (1 - s23**2)) * (1 - s13**2); H = -(a * np.log(a + 1e-300)).sum((1, 2))
+    Q = {"|J|": abs(J_), "|sin delta|": abs(J_) / Jm, "entropy of |V|^2": H, "m_d m_s m_b": m.prod(1), "m_d": m[:, 0] / m[:, 2], "product of |o_i|": abs(o.prod(1)), "smallest |o_i|": abs(o).min(1)}; out = {k: [float(v[0]), float((v[1:] < v[0]).mean())] for k, v in Q.items()}; [print(k, "data %.4g percentile %.3f" % tuple(v)) for k, v in out.items()]; print("alpha", al, "o3", o[0], "o3^2", o[0]**2)
+    json.dump(out, open(os.path.join(ROOT, "data", "toe_pass13010_direction.json"), "w"), indent=1)
