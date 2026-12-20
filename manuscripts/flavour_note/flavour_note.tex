@@ -1,0 +1,141 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\GeV}{\,\mathrm{GeV}}
+\newcommand{\meV}{\,\mathrm{meV}}
+\newcommand{\vp}{v'}
+\title{Quark and charged-lepton masses from one symmetric matrix and one CP-odd family vector in a left-right universal seesaw}
+\author{Draft for external review, 20 December 2026\\ \small (author list to be added)}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+We study a left-right symmetric universal seesaw in which the mass matrices of the heavy vector-like partners, not the light Yukawa matrices, have a simple form. The up-type partner matrix is a real symmetric matrix $S$. The down-type matrix adds a family-blind mass and a purely imaginary antisymmetric term built from one real vector $\vec a$. Four numbers then describe six quark observables with $\chi^2\simeq 2$. A random-data test gives a fit of this quality in about one of 800 cases. The model predicts $\gamma = 63.8^\circ\pm0.3^\circ$ for the CKM angle. The charged-lepton matrix is described by the same $S$ with a factor 3 and the symmetric product of the same vector. Together with a tau lepton that is mostly its own heavy partner, ten numbers fit 13 quark and lepton observables. The lepton part is one successful relation, $m_\mu/m_e$, and its statistical weight is modest. We state what is assumed, what fails, and which measurements exclude the model.
+\end{abstract}
+
+\section{Setting}
+
+We use the gauge group $SU(3)\times SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ with a parity that exchanges the two $SU(2)$ factors. Each ordinary fermion obtains its mass by mixing with a heavy vector-like partner $F=U,D,\Delta$. With a family-universal coupling $x_F$ and the scale $\vp$ of $SU(2)_R$ breaking,
+\begin{equation}
+ Y_F = x_F^2\,\vp\, M_F^{-1}\qquad\text{for } M_F\gg x_F\vp .
+ \label{eq:seesaw}
+\end{equation}
+Parity makes the partner matrices $M_F$ Hermitian, so the strong CP phase vanishes at tree level. In Higgs Parity unification \cite{HH,CHHL}, $\vp$ is the scale where the Standard Model quartic coupling vanishes, which gives $\vp\sim10^{11}$ to $10^{12}\GeV$. There, $U$ comes from a real 45 and $D$ together with a lepton doublet $\Delta$ from a real 10 of $SO(10)$.
+
+If the mass of a partner is not large compared with $x\vp$, the exact tree-level relation for universal $x$ is
+\begin{equation}
+ y = \frac{C}{\sqrt{1+(C/x)^2}},\qquad C = \frac{x^2\vp}{M}.
+ \label{eq:direct}
+\end{equation}
+For $C\gg x$ the Yukawa coupling saturates at $y=x$ and the light fermion is mostly its partner. Ref.~\cite{CHHL} introduced this ``direct'' third generation.
+
+\section{Ansatz}
+
+Let $S$ be a real symmetric matrix and $\vec a$ a real vector in family space. Define $([\vec a]_\times)_{ij}=\epsilon_{ijk}a_k$ and its symmetric counterpart $(|\vec a|_\circ)_{ij}=|\epsilon_{ijk}|a_k$ in the basis where $S$ is diagonal. We take
+\begin{align}
+ M_U &= S, \label{eq:u}\\
+ M_D &= r\,\bigl(S+\mu\,\mathbf 1+i[\vec a]_\times\bigr), \label{eq:d}\\
+ M_\Delta &= r\,k\,\bigl(3S+|\vec a|_\circ\bigr). \label{eq:l}
+\end{align}
+A term $i r[\vec a]_\times$ in $M_U$, of the same absolute size as in $M_D$, changes the fit by $\Delta\chi^2\simeq 0.1$, because $r\sim10^{-4}$.
+
+\paragraph{Origin of the terms.} In $SO(10)$ the light down and lepton matrices come from $(\psi_i\phi)_{10}(\psi_j\phi)_{10}$, which is symmetric in family. The antisymmetric term therefore needs a 45 vacuum along $B-L$, which acts on $D$ and not on $\Delta$. This also makes the charged-lepton matrix real \cite{CHHL}. The form $S+i[\vec a]_\times$ with spontaneous CP violation has appeared before in a different model \cite{CK}. An $E_6$ model with one symmetric and one imaginary antisymmetric matrix in the down and lepton sectors is given in Ref.~\cite{ST}. The symmetric product $|\vec a|_\circ$ is not allowed by $SO(3)$ but is allowed by discrete groups such as $S_4$. The absence of $\mu$ in $M_\Delta$ follows if $\mu$ arises from the square of the $B-L$ vacuum, which vanishes on $\Delta$. The factor 3 and the unit coefficient in Eq.~(\ref{eq:l}), and the absence of $|\vec a|_\circ$ in $M_D$, are \emph{assumed}. They correspond to specific ratios of $SO(10)$ singlet and 54 contributions that we do not derive.
+
+\section{Fit}
+
+Equations (\ref{eq:u}) to (\ref{eq:l}) are imposed at $3\times10^{16}\GeV$ and run to $\vp$ at one loop, including each partner threshold and the loops of the complete 10 and 45 multiplets. Running masses at $\vp$ are interpolated from Ref.~\cite{AHS}. The CKM input is $|V_{us}|$, $|V_{cb}|$, $|V_{ub}|$ and $\gamma$. We assign errors of 5\% to $m_c/m_u$, 2\% to the other quark mass ratios and 1\% to the lepton ratios, which are dominated by theory. The free numbers are $S$ (3), $\mu$, $\vec a$ (3), $r$, $k$ and the common coupling $x_D=x_\Delta$. The up-type coupling is fixed at $x_U=0.55$; its value has little influence.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lccc}
+\toprule
+ & $\vp=9\times10^{10}\GeV$ & $\vp=10^{12}\GeV$ & \\
+\midrule
+$\chi^2$ (13 observables, 10 numbers) & 2.5 & 3.1 & \\
+largest single pull & 1.1 & 1.3 & \\
+$\gamma$ & $63.9^\circ$ & $63.9^\circ$ & \\
+factor in front of $S$ if freed & $3.007\pm0.025$ & $3.002\pm0.025$ & assumed 3\\
+coefficient of $|\vec a|_\circ$ if freed & $0.998\pm0.008$ & & assumed 1\\
+$x_D=x_\Delta$ at $3\times10^{16}\GeV$ & 0.0090 & 0.0093 & \\
+$k$ & 0.85 & 0.85 & 1 if $SO(10)$ exact\\
+\bottomrule
+\end{tabular}
+\caption{Joint fit. The two freed numbers probe the same observable, $m_\mu/m_e$, and are not independent tests.}
+\label{tab:fit}
+\end{table}
+
+At $\vp=9\times10^{10}\GeV$ the fit gives, in units of the largest eigenvalue of $S$, $S=(1,\,1.9\times10^{-3},\,3\times10^{-6})$, $\mu=8\times10^{-4}$ and $\vec a=(0.0010,\,-0.0103,\,0.245)$.
+
+\paragraph{Each CKM quantity from the rest.} Removing one input at a time gives Table~\ref{tab:leave}. A real admixture in the vector term of $M_D$, $i[\vec a]_\times\to i[\vec a]_\times+s\,|\vec a|_\circ$, is fitted as $s=0.010\pm0.008$, so the term is imaginary within about 1\%.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+ & predicted & input\\
+\midrule
+$|V_{us}|$ & $0.2240\pm0.0012$ & $0.2252\pm0.0007$\\
+$|V_{cb}|$ at $\vp$ & $0.0506\pm0.0045$ & $0.0461\pm0.0005$\\
+$|V_{ub}|$ at $\vp$ & $0.0038\pm0.0004$ & $0.0041\pm0.0001$\\
+$\gamma$ & $63.8^\circ\pm0.3^\circ$ & $65.3^\circ\pm1.4^\circ$\\
+\bottomrule
+\end{tabular}
+\caption{Leave-one-out predictions of the joint fit. The latest LHCb combination is $\gamma=(63.2^{+2.3}_{-2.2})^\circ$ \cite{LHCb}. Solutions with $|V_{us}|\simeq0.212$ to $0.220$ also exist for the same masses; the table shows the branch selected by the data.}
+\label{tab:leave}
+\end{table}
+
+\section{How significant is it?}
+
+\paragraph{Quarks.} We replaced the CKM input by random values (mixing angles log-uniform over about one decade, uniform phase) and fitted $\mu$ and $\vec a$ to the same six observables. One of 800 random sets gave $\chi^2<5$ and two gave $\chi^2<10$. The data give 1.5 to 1.9. Eight variants of the ansatz (which sector is real, and light or heavy matrices) were examined before this one was chosen, so the corrected chance is about 1\%. Other classes of textures were tested earlier in this project and are not included in that number.
+
+\paragraph{Leptons.} The quark fit fixes $m_\mu/m_e$ to about 4\%, and the joint fit absorbs the difference. The simple rule $m_\mu/m_e=9\,m_s/m_d$ \cite{GJ} is 15\% low at the same scale. If only the factor 3 is admitted, agreement at this level has a chance of 3\%. It is 13\% if any of ten simple factors is admitted, and 33\% if the coefficient of $|\vec a|_\circ$ may vary as well. An imaginary antisymmetric term gives nearly the same ratio. We regard Eq.~(\ref{eq:l}) as a compact description and not as evidence.
+
+\section{Neutrinos}
+
+With $U$ in a complete 45, its components $T_L,T_R$ (triplets) and $S_0$ (singlet) give neutrino masses. For degenerate components $m_\nu=\tfrac25\,y\,v^2/\vp$ per family \cite{CHHL}, where $y$ is the up-type coupling. The second family alone would give about $0.24\,$eV at $\vp=9\times10^{10}\GeV$, before running corrections that lower it by up to a factor of about two. This favours $\vp$ between $2\times10^{11}$ and $2\times10^{12}\GeV$, which corresponds to a top mass of 172.1 to $172.7\GeV$ for $\alpha_s(M_Z)=0.118$.
+
+With degenerate components the neutrino matrix is fixed by the charged fermions, and it \textbf{fails}: the electron almost decouples and $\theta_{12},\theta_{13}$ are close to zero. If the triplet mass matrix is $M_T=\mu_T+sS+t|\vec a|_\circ$, three numbers reproduce the three mixing angles and the ratio of mass splittings. The same is achieved with random vectors in 26\% of trials, so this shows consistency only. The solution with $\vp\simeq5\times10^{11}\GeV$ has normal ordering, $\sum m_\nu\simeq60\meV$ and $m_{ee}\simeq0.7\meV$.
+
+All lepton matrices are real at this level. Hence
+\begin{equation}
+ \delta_{\rm CP}^{\rm lepton}=180^\circ\ \text{or}\ 0^\circ .
+\end{equation}
+Current global data allow $180^\circ$ and disfavour $0^\circ$ \cite{nufit}. The same reality forbids leptogenesis from these couplings. A baryon asymmetry needs an additional source of CP violation in the lepton sector, which would also shift $\delta_{\rm CP}$.
+
+\section{Tests}
+
+\begin{itemize}\setlength\itemsep{2pt}
+ \item $\gamma$ outside $61.5^\circ$ to $65.1^\circ$ excludes the quark ansatz. This range was fixed before the joint fit and includes the spread over couplings.
+ \item $\alpha=93.3^\circ\pm0.4^\circ$ and $\beta=23.4^\circ\pm0.6^\circ$. Through unitarity they are partly correlated with $\gamma$ and $|V_{us}|$.
+ \item A lepton phase established away from $0^\circ$ and $180^\circ$ excludes the real lepton sector.
+ \item A better lattice value of $m_s/m_d$ sharpens $|V_{us}|$, which is now the second most sensitive test.
+\end{itemize}
+
+\section{Open points}
+
+\begin{enumerate}\setlength\itemsep{2pt}
+ \item The factor 3, the unit coefficient and the absence of $|\vec a|_\circ$ in $M_D$ are not derived.
+ \item $k=0.85$ means that the lepton partner masses are 15\% below the $SO(10)$ value. A 54 contribution of about 6\% would account for it. This has not been computed.
+ \item The hierarchy of $S$ and $\vec a$ and the small number $r$ are inputs.
+ \item No scalar potential is given that produces the required vacuum.
+ \item At $\vp\simeq10^{12}\GeV$ unification needs threshold corrections. Ref.~\cite{CHHL} finds that a spread of heavy gauge boson masses by a factor of about four to eight is enough.
+ \item The baryon asymmetry is not explained.
+ \item Running is at one loop, and the fit does not include correlated errors of the mass inputs.
+\end{enumerate}
+
+\paragraph{Code and data.} Scripts \texttt{analysis/toe\_pass13011\_*.py} to \texttt{toe\_pass13015\_*.py}, results in \texttt{data/}, tests in \texttt{tests/}, notes \texttt{analysis/PASS13007\_ROUND.md} to \texttt{PASS13015\_ROUND.md} of the project repository.
+
+\begin{thebibliography}{99}\setlength\itemsep{1pt}
+\bibitem{HH} L.~J. Hall and K.~Harigaya, \emph{Higgs Parity Grand Unification}, \href{https://arxiv.org/abs/1905.12722}{arXiv:1905.12722}.
+\bibitem{CHHL} J.~Carrasco-Martinez, L.~J. Hall, K.~Harigaya and K.~Langhoff, \emph{A Flavor of SO(10) Unification with a Spinor Higgs}, \href{https://arxiv.org/abs/2506.20708}{arXiv:2506.20708}.
+\bibitem{CK} D.~Chang and W.-Y. Keung, \emph{A New Class of Solutions to the Strong CP Problem with a Small Two-Loop theta}, \href{https://arxiv.org/abs/hep-ph/0312139}{hep-ph/0312139}.
+\bibitem{ST} B.~Stech and Z.~Tavartkiladze, \emph{Fermion Masses and Coupling Unification in E6}, \href{https://arxiv.org/abs/hep-ph/0311161}{hep-ph/0311161}.
+\bibitem{AHS} S.~Antusch, K.~Hinze and S.~Saad, \emph{Updated Running Quark and Lepton Parameters at Various Scales}, \href{https://arxiv.org/abs/2510.01312}{arXiv:2510.01312}.
+\bibitem{LHCb} LHCb collaboration, \emph{Progress in measurements of the CKM angle $\gamma$ and charm mixing at LHCb}, \href{https://arxiv.org/abs/2611.26449}{arXiv:2611.26449}.
+\bibitem{GJ} H.~Georgi and C.~Jarlskog, \emph{A New Lepton-Quark Mass Relation in a Unified Theory}, Phys.\ Lett.\ B \textbf{86} (1979) 297.
+\bibitem{nufit} I.~Esteban et al., \emph{NuFit 7.0}, \href{https://arxiv.org/abs/2612.27390}{arXiv:2612.27390}.
+\end{thebibliography}
+\end{document}
