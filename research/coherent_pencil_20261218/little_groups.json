@@ -1,0 +1,132 @@
+{
+  "1": {
+    "subgroups": [],
+    "block": [
+      [
+        1,
+        96
+      ],
+      [
+        1,
+        96
+      ],
+      [
+        1,
+        96
+      ],
+      [
+        1,
+        96
+      ],
+      [
+        2,
+        192
+      ],
+      [
+        2,
+        192
+      ],
+      [
+        3,
+        288
+      ],
+      [
+        3,
+        288
+      ],
+      [
+        3,
+        288
+      ],
+      [
+        3,
+        288
+      ],
+      [
+        6,
+        832
+      ],
+      [
+        6,
+        832
+      ],
+      [
+        6,
+        832
+      ],
+      [
+        6,
+        832
+      ]
+    ],
+    "order": 192,
+    "classes": 14,
+    "regular_classes": 14,
+    "sign_split": false,
+    "commuting_conflict": null,
+    "traces": {
+      "24576": 1,
+      "0": 188,
+      "-2048": 1,
+      "2048": 2
+    },
+    "character_norm": 3211264
+  },
+  "2": {
+    "subgroups": [
+      "DETAIL (C2 x C2 x C2) : D8 | (C2 x C2 x C2) : (C2 x C2)",
+      "SUB [ 32, 28 ] (C4 x C2) : C2 4 4 true",
+      "SUB [ 32, 28 ] (C4 x C2) : C2 4 4 true",
+      "SUB [ 32, 30 ] (C4 x C2) : C2 4 4 true",
+      "SUB [ 32, 22 ] C2 x D8 8 2 false",
+      "SUB [ 32, 27 ] C2 x D8 4 4 true",
+      "SUB [ 32, 28 ] C2 x D8 4 4 true",
+      "SUB [ 32, 46 ] C2 x D8 8 2 false",
+      "SUB [ 32, 28 ] C2 x D8 4 4 true",
+      "SUB [ 32, 27 ] C2 x D8 4 4 true",
+      "SUB [ 32, 27 ] C2 x D8 4 4 true",
+      "SUB [ 32, 46 ] C2 x D8 8 2 false",
+      "SUB [ 32, 30 ] (C4 x C2) : C2 4 4 true",
+      "SUB [ 32, 27 ] C2 x D8 4 4 true",
+      "SUB [ 32, 30 ] (C4 x C2) : C2 4 4 true",
+      "SUB [ 32, 30 ] (C4 x C2) : C2 4 4 true"
+    ],
+    "block": [
+      [
+        2,
+        1536
+      ],
+      [
+        2,
+        1536
+      ],
+      [
+        2,
+        1536
+      ],
+      [
+        2,
+        1536
+      ],
+      [
+        4,
+        3072
+      ]
+    ],
+    "order": 32,
+    "classes": 17,
+    "regular_classes": 5,
+    "sign_split": false,
+    "commuting_conflict": [
+      9,
+      2,
+      14,
+      1
+    ],
+    "traces": {
+      "24576": 1,
+      "0": 31
+    },
+    "character_norm": 18874368
+  }
+}
