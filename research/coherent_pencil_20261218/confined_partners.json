@@ -1,0 +1,163 @@
+{
+  "scan": [
+    {
+      "N": 3,
+      "flavours": 10,
+      "pf_degree": 5,
+      "mesons": 45,
+      "cubic_SUf": 6,
+      "uniform_Z3": false,
+      "beta": 7
+    },
+    {
+      "N": 4,
+      "flavours": 12,
+      "pf_degree": 6,
+      "mesons": 66,
+      "cubic_SUf": 8,
+      "uniform_Z3": true,
+      "beta": 9
+    },
+    {
+      "N": 5,
+      "flavours": 14,
+      "pf_degree": 7,
+      "mesons": 91,
+      "cubic_SUf": 10,
+      "uniform_Z3": false,
+      "beta": 11
+    },
+    {
+      "N": 6,
+      "flavours": 16,
+      "pf_degree": 8,
+      "mesons": 120,
+      "cubic_SUf": 12,
+      "uniform_Z3": false,
+      "beta": 13
+    },
+    {
+      "N": 7,
+      "flavours": 18,
+      "pf_degree": 9,
+      "mesons": 153,
+      "cubic_SUf": 14,
+      "uniform_Z3": true,
+      "beta": 15
+    },
+    {
+      "N": 8,
+      "flavours": 20,
+      "pf_degree": 10,
+      "mesons": 190,
+      "cubic_SUf": 16,
+      "uniform_Z3": false,
+      "beta": 17
+    },
+    {
+      "N": 9,
+      "flavours": 22,
+      "pf_degree": 11,
+      "mesons": 231,
+      "cubic_SUf": 18,
+      "uniform_Z3": false,
+      "beta": 19
+    }
+  ],
+  "SU12_cubic": [
+    8,
+    8
+  ],
+  "U1_ledger": [
+    0,
+    -1920,
+    8
+  ],
+  "flips": [
+    {
+      "flipV": 0,
+      "flipS": 0,
+      "anomaly": [
+        0,
+        -1920,
+        8
+      ],
+      "instant_mod3": 1,
+      "grav_mod3": 0,
+      "cubic_mod9": 6,
+      "extra_charge_one": 3
+    },
+    {
+      "flipV": 0,
+      "flipS": 1,
+      "anomaly": [
+        10,
+        -920,
+        8
+      ],
+      "instant_mod3": 1,
+      "grav_mod3": 1,
+      "cubic_mod9": 7,
+      "extra_charge_one": 2
+    },
+    {
+      "flipV": 1,
+      "flipS": 0,
+      "anomaly": [
+        40,
+        -1280,
+        12
+      ],
+      "instant_mod3": 0,
+      "grav_mod3": 1,
+      "cubic_mod9": 7,
+      "extra_charge_one": 2
+    },
+    {
+      "flipV": 1,
+      "flipS": 1,
+      "anomaly": [
+        50,
+        -280,
+        12
+      ],
+      "instant_mod3": 0,
+      "grav_mod3": 2,
+      "cubic_mod9": 8,
+      "extra_charge_one": 1
+    },
+    {
+      "flipV": 2,
+      "flipS": 0,
+      "anomaly": [
+        80,
+        -640,
+        16
+      ],
+      "instant_mod3": 2,
+      "grav_mod3": 2,
+      "cubic_mod9": 8,
+      "extra_charge_one": 1
+    },
+    {
+      "flipV": 2,
+      "flipS": 1,
+      "anomaly": [
+        90,
+        360,
+        16
+      ],
+      "instant_mod3": 2,
+      "grav_mod3": 0,
+      "cubic_mod9": 0,
+      "extra_charge_one": 0
+    }
+  ],
+  "final_ledger": [
+    51,
+    -279,
+    12
+  ],
+  "phase_error": 1.2412670766236366e-15,
+  "beta_SO10_three_sectors_plus_3x16": -9
+}
