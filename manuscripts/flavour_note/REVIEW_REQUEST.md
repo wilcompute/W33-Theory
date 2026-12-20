@@ -20,7 +20,7 @@ Please try to break `flavour_note.pdf` (source `flavour_note.tex`) in this folde
 
 7. Does any operator allowed by the symmetries spoil the form of M_D (a symmetric arrow term, aaᵀ, S²)? How large may each be?
 8. Is the hierarchy between S and r (10⁻⁴) stable against loops?
-9. Is strong CP still solved when the third family is mostly its partner? arXiv:1905.12722 warns that the two-loop suppression is then not guaranteed.
+9. **Strong CP (new section 5 of the draft).** We claim that family-universal couplings and Hermitian partner masses make the whole two-loop result of arXiv:2109.01630, eq. 12, vanish. Check the traces. Then check our estimate for the crossed diagrams with one U and one Q partner, where we used simplified loop functions. Is a suppression (v'/M_U2)^2 really there? This is the point where an error would kill the model.
 10. Does the light lepton doublet of the third family violate universality or anything else that is measured?
 
 ## Known weak points, no need to report
