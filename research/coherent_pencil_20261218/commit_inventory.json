@@ -1,0 +1,4662 @@
+[
+  {
+    "sha": "ed59ed9a75a6cd8ea2f163842b589b9e75908be1",
+    "message": "Pass 13019: helical hypercharge light can supply the primordial electron charge through the chiral anomaly with 1e-12 of the energy (idea of the user; mechanism arXiv:2210.06412), the field that makes it is open; corrects 13018 - with unification thresholds the narrow strip disappears and proton decay at Hyper-K has a chance of 26 to 69 percent; remaining two-loop strong CP diagrams bounded by 2e-11; E8 to SO(10) x SU(4) gives universal couplings but lacks three 45s. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 39396,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/FLAVOUR_PREDICTION_SHEET.md",
+        "added_chars": 262,
+        "topics": {
+          "threshold": 2
+        }
+      },
+      {
+        "path": "analysis/PASS13018_ROUND.md",
+        "added_chars": 268,
+        "topics": {
+          "threshold": 1
+        }
+      },
+      {
+        "path": "analysis/PASS13019_ROUND.md",
+        "added_chars": 4992,
+        "topics": {
+          "threshold": 6,
+          "anomaly": 1,
+          "helicity": 2,
+          "Wash-in": 1,
+          "leptogenesis": 1,
+          "Strong CP": 1,
+          "flavour": 1,
+          "gravity": 1,
+          "strong CP": 1,
+          "Gravity": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 412,
+        "topics": {
+          "Threshold": 1,
+          "threshold": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13019_light.py",
+        "added_chars": 2029,
+        "topics": {
+          "anomaly": 1,
+          "Anomaly": 1,
+          "wash-in": 1,
+          "helicity": 1
+        },
+        "definitions": [
+          "numbers"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13019_more.py",
+        "added_chars": 2747,
+        "topics": {},
+        "definitions": [
+          "gauge_bound",
+          "e8"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13019_thresholds.py",
+        "added_chars": 6215,
+        "topics": {
+          "threshold": 4,
+          "wash-in": 1
+        },
+        "definitions": [
+          "low",
+          "tables",
+          "solve"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13019_light.json",
+        "added_chars": 1789,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13019_more.json",
+        "added_chars": 371,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13019_thresholds.json",
+        "added_chars": 4231,
+        "topics": {}
+      },
+      {
+        "path": "manuscripts/flavour_note/REVIEW_REQUEST.md",
+        "added_chars": 448,
+        "topics": {
+          "wash-in": 1,
+          "leptogenesis": 1,
+          "threshold": 2
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.pdf",
+        "added_chars": 523,
+        "topics": {
+          "anomaly": 1,
+          "helicity": 1,
+          "threshold": 1
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.tex",
+        "added_chars": 1590,
+        "topics": {
+          "leptogenesis": 2,
+          "Wash-in": 1,
+          "anomaly": 1,
+          "helicity": 1
+        }
+      },
+      {
+        "path": "tests/test_toe_pass13019.py",
+        "added_chars": 969,
+        "topics": {
+          "threshold": 1
+        },
+        "definitions": [
+          "load",
+          "test_light",
+          "test_proton_softer",
+          "test_theta_bounds",
+          "test_e8_branching"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "ae09211b5c9692fafeab7adda1724d40d9b5e334",
+    "message": "Pass 13019 reserved: unification thresholds and the proton prediction, source of the electron charge, gauge diagrams for theta, E8 packaging, adversarial review of the strip (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 276,
+    "files": []
+  },
+  {
+    "sha": "e9b532107163a75102dbce0bddbd9808e9016f8e",
+    "message": "Pass 13018: crossed two-loop strong CP diagrams computed, at most 3e-12; one extra 10 as dark matter (arXiv:2407.01696) with exact unification gives the parity scale 5.6e11 GeV at the measured top mass, and with wash-in leptogenesis leaves a strip M_t = 172.6 + 0.37 (alpha_s - 0.118)/0.0009 with proton lifetime 2.4e34 to 2e35 years; assumes zero thresholds and an unknown source of electron charge; gamma alone has limited power; one arrow serves both S4 representations of the parallel track (64f72bd98) if the B-L field is in the sign representation. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 90955,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/FLAVOUR_PREDICTION_SHEET.md",
+        "added_chars": 342,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13018_ROUND.md",
+        "added_chars": 6229,
+        "topics": {
+          "flavour": 6,
+          "Strong CP": 1,
+          "triplet": 2,
+          "leptogenesis": 2,
+          "wash-in": 1,
+          "threshold": 1,
+          "Threshold": 1,
+          "TRIPLET": 2,
+          "s4": 1,
+          "wall": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 462,
+        "topics": {
+          "flavour": 1,
+          "wash-in": 1,
+          "leptogenesis": 1,
+          "threshold": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13018_dark.py",
+        "added_chars": 5433,
+        "topics": {
+          "triplet": 6,
+          "threshold": 3
+        },
+        "definitions": [
+          "world",
+          "row",
+          "octet",
+          "solve_octet",
+          "proton"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13018_dark10.py",
+        "added_chars": 3325,
+        "topics": {},
+        "definitions": [
+          "run",
+          "solve"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13018_s4.py",
+        "added_chars": 1793,
+        "topics": {
+          "TRIPLET": 1,
+          "S4": 1,
+          "triplet": 1,
+          "s4": 1
+        },
+        "definitions": [
+          "group",
+          "check"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13018_strip.py",
+        "added_chars": 1989,
+        "topics": {
+          "wash-in": 1
+        },
+        "definitions": [
+          "unify",
+          "ok"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13018_theta.py",
+        "added_chars": 4074,
+        "topics": {},
+        "definitions": [
+          "grid",
+          "ang",
+          "closed",
+          "integrals",
+          "theta"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13018_window.py",
+        "added_chars": 2428,
+        "topics": {
+          "flavour": 1,
+          "wash-in": 3,
+          "leptogenesis": 1,
+          "triplet": 1
+        },
+        "definitions": [
+          "tau_p",
+          "tau_D",
+          "Yeq",
+          "xmin"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13018_dark.json",
+        "added_chars": 2348,
+        "topics": {
+          "triplet": 2
+        }
+      },
+      {
+        "path": "data/toe_pass13018_dark10.json",
+        "added_chars": 20430,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13018_s4.json",
+        "added_chars": 131,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13018_strip.json",
+        "added_chars": 10211,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13018_theta.json",
+        "added_chars": 2319,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13018_window.json",
+        "added_chars": 4379,
+        "topics": {}
+      },
+      {
+        "path": "manuscripts/flavour_note/REVIEW_REQUEST.md",
+        "added_chars": 843,
+        "topics": {
+          "Strong CP": 1,
+          "flavour": 1,
+          "wash-in": 1,
+          "leptogenesis": 1,
+          "threshold": 1
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.pdf",
+        "added_chars": 1028,
+        "topics": {}
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.tex",
+        "added_chars": 1272,
+        "topics": {
+          "flavour": 1
+        }
+      },
+      {
+        "path": "research/flavour_check/gamma_power.json",
+        "added_chars": 860,
+        "topics": {}
+      },
+      {
+        "path": "research/flavour_check/gamma_power.py",
+        "added_chars": 2033,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "tests/test_toe_pass13018.py",
+        "added_chars": 1783,
+        "topics": {
+          "flavour": 1,
+          "s4": 2
+        },
+        "definitions": [
+          "load",
+          "test_angular_average",
+          "test_theta_zero_for_equal_partners_and_for_parity",
+          "test_one_loop_check_of_unification",
+          "test_strip",
+          "test_gamma_budget",
+          "test_s4_assignment"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "64f72bd98128927f443a8df79ad24c183e39804a",
+    "message": "Realize the S4 correlation triplet, restrict flavor arrows and document the warped wall response",
+    "patch_chars": 16148,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/ANCHOR_TRIPLET.md",
+        "added_chars": 3056,
+        "topics": {
+          "wall": 2,
+          "triplet": 8,
+          "octad": 6,
+          "WALL": 1,
+          "flavor": 2
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/WARPED_RESPONSE.md",
+        "added_chars": 8175,
+        "topics": {
+          "wall": 11,
+          "WALL": 1,
+          "gravity": 3,
+          "threshold": 1,
+          "spinor": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/anchor_triplet.json",
+        "added_chars": 1298,
+        "topics": {
+          "octad": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/anchor_triplet.py",
+        "added_chars": 2115,
+        "topics": {
+          "S4": 1,
+          "triplet": 1,
+          "octad": 1
+        },
+        "definitions": [
+          "read",
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "8221e73e2368313b672abfe2b798534afa2d20e3",
+    "message": "Pass 13018 reserved: exact crossed two-loop integrals for theta, sources for wash-in, dark matter inside the model, power of future gamma measurements (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 253,
+    "files": []
+  },
+  {
+    "sha": "c22fdb69ddb750f6f77359f30e3e072f5f0d5763",
+    "message": "Pass 13017: the loop-induced strong CP angle survives - the complete two-loop result of arXiv:2109.01630 vanishes for family-universal couplings and the extra diagrams of the 45 are estimated below 4e-11; terms quadratic in the family vector must stay 30 times below natural size; the chance including the texture search is of order 10 percent, not 2; wash-in leptogenesis fits the right-handed neutrinos but lacks a source; draft updated. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 57247,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13017_ROUND.md",
+        "added_chars": 3779,
+        "topics": {
+          "Strong CP": 1,
+          "flavour": 1,
+          "wash-in": 1,
+          "leptogenesis": 2,
+          "Wash-in": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 406,
+        "topics": {
+          "Strong CP": 1,
+          "wash-in": 1,
+          "leptogenesis": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13017_stability.py",
+        "added_chars": 4875,
+        "topics": {
+          "flavour": 1
+        },
+        "definitions": [
+          "extra",
+          "resid",
+          "base",
+          "scan",
+          "init",
+          "joint"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13017_theta.py",
+        "added_chars": 4306,
+        "topics": {
+          "Flavour": 1,
+          "flavour": 4
+        },
+        "definitions": [
+          "herm",
+          "traces",
+          "fitted",
+          "bound"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13017_washin.py",
+        "added_chars": 4314,
+        "topics": {
+          "Wash-in": 1,
+          "leptogenesis": 1,
+          "flavour": 3
+        },
+        "definitions": [
+          "coefficient",
+          "survive",
+          "window"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13017_joint.json",
+        "added_chars": 7739,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13017_terms.json",
+        "added_chars": 1123,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13017_theta.json",
+        "added_chars": 1287,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13017_washin.json",
+        "added_chars": 1628,
+        "topics": {}
+      },
+      {
+        "path": "manuscripts/flavour_note/REVIEW_REQUEST.md",
+        "added_chars": 420,
+        "topics": {
+          "Strong CP": 1
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.pdf",
+        "added_chars": 4135,
+        "topics": {
+          "Wash-in": 1,
+          "leptogenesis": 1,
+          "flavour": 1,
+          "Strong CP": 1,
+          "Wash-In": 1,
+          "Leptogenesis": 1
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.tex",
+        "added_chars": 5840,
+        "topics": {
+          "leptogenesis": 2,
+          "Wash-in": 1,
+          "Strong CP": 2,
+          "flavour": 2,
+          "Wash-In": 1,
+          "Leptogenesis": 1
+        }
+      },
+      {
+        "path": "tests/test_toe_pass13017.py",
+        "added_chars": 1323,
+        "topics": {},
+        "definitions": [
+          "load",
+          "test_two_loop_traces",
+          "test_theta_bound",
+          "test_terms",
+          "test_joint",
+          "test_washin"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "9381ec184d3544a43c014ebec9141879bcb08140",
+    "message": "Pass 13017 reserved: loop-induced theta with a direct third family, operator stability, joint random test of masses and mixing, baryon asymmetry alternatives (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 260,
+    "files": []
+  },
+  {
+    "sha": "7731d619e6a7ac604433019a06d19f4aa6f9642d",
+    "message": "Pass 13016: the flavour draft survives a from-scratch check - separate code from random starts gives chi2 2.6, a freed factor 3.007 +- 0.023 and gamma 64.0 +- 0.4 without gamma as input, 2 of 400 random matrices fit as well; loop coefficients confirmed with numerically found Spin(10) invariants; the 180 degree lepton phase is fragile and one lepton CP source does not give the baryon asymmetry; review request for the parallel track. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 144416,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/FLAVOUR_PREDICTION_SHEET.md",
+        "added_chars": 262,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13016_ROUND.md",
+        "added_chars": 3937,
+        "topics": {
+          "flavour": 6,
+          "triplet": 1,
+          "strong CP": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 428,
+        "topics": {}
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13016_cp.py",
+        "added_chars": 4424,
+        "topics": {
+          "triplet": 1,
+          "flavour": 1
+        },
+        "definitions": [
+          "parts",
+          "pm",
+          "asym",
+          "refit"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13016_cp.json",
+        "added_chars": 35886,
+        "topics": {}
+      },
+      {
+        "path": "manuscripts/flavour_note/REVIEW_REQUEST.md",
+        "added_chars": 2126,
+        "topics": {
+          "flavour": 2,
+          "strong CP": 1
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.pdf",
+        "added_chars": 3706,
+        "topics": {
+          "leptogenesis": 1,
+          "flavour": 1
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.tex",
+        "added_chars": 3408,
+        "topics": {
+          "leptogenesis": 1,
+          "flavour": 1
+        }
+      },
+      {
+        "path": "research/flavour_check/independent.py",
+        "added_chars": 16814,
+        "topics": {
+          "flavour": 2,
+          "threshold": 1
+        },
+        "definitions": [
+          "Fields",
+          "loops",
+          "cross",
+          "circ",
+          "run",
+          "light",
+          "angles",
+          "gamma",
+          "model",
+          "residuals",
+          "start",
+          "fit1",
+          "core",
+          "rnd"
+        ]
+      },
+      {
+        "path": "research/flavour_check/independent_fit.json",
+        "added_chars": 15703,
+        "topics": {}
+      },
+      {
+        "path": "research/flavour_check/independent_freed.json",
+        "added_chars": 16638,
+        "topics": {}
+      },
+      {
+        "path": "research/flavour_check/independent_loops.json",
+        "added_chars": 318,
+        "topics": {}
+      },
+      {
+        "path": "research/flavour_check/independent_random.json",
+        "added_chars": 7775,
+        "topics": {}
+      },
+      {
+        "path": "research/flavour_check/invariants.json",
+        "added_chars": 553,
+        "topics": {}
+      },
+      {
+        "path": "research/flavour_check/invariants.py",
+        "added_chars": 4442,
+        "topics": {
+          "s4": 2
+        },
+        "definitions": [
+          "setup",
+          "invariant",
+          "main"
+        ]
+      },
+      {
+        "path": "research/flavour_check/leave_out.json",
+        "added_chars": 332,
+        "topics": {}
+      },
+      {
+        "path": "research/flavour_check/leave_out.py",
+        "added_chars": 1175,
+        "topics": {},
+        "definitions": [
+          "one"
+        ]
+      },
+      {
+        "path": "tests/test_toe_pass13016.py",
+        "added_chars": 1841,
+        "topics": {
+          "flavour": 1
+        },
+        "definitions": [
+          "load",
+          "test_loops_standard_model_control",
+          "test_invariants",
+          "test_project_uses_the_same",
+          "test_fit",
+          "test_gamma_and_random",
+          "test_delta_fragile"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "fe3a19a0cf63328e4a63ee85147a8f55c42877a1",
+    "message": "Pass 13016 reserved: independent re-derivation of the draft's loop factors, fit and random test, origin of the factor 3, lepton CP source, adversarial review, EDM (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 265,
+    "files": []
+  },
+  {
+    "sha": "efa24db0191dc9d672c66b4365906f2496887261",
+    "message": "Pass 13015: with separate triplet masses three numbers fit the neutrino angles and mass ratio (chi2 0.04), but 21 of 80 random vectors do too; the solution at a plausible scale (4.7e11 GeV) has delta 180 and a mass sum of 60 meV; unification there needs a threshold of -3 in 1/alpha; the down-quark vector is imaginary within 1 percent; the missing lepton blind mass follows from the square of the B-L vacuum; four-page paper draft. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 70593,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13015_ROUND.md",
+        "added_chars": 3919,
+        "topics": {
+          "flavour": 5,
+          "triplet": 1,
+          "threshold": 2,
+          "Leptogenesis": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 385,
+        "topics": {
+          "triplet": 1,
+          "threshold": 1,
+          "flavour": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13015_checks.py",
+        "added_chars": 3248,
+        "topics": {
+          "threshold": 2
+        },
+        "definitions": [
+          "sol",
+          "uni",
+          "imag"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13015_nu.py",
+        "added_chars": 5215,
+        "topics": {
+          "triplet": 1
+        },
+        "definitions": [
+          "leptonside",
+          "mnu",
+          "obs_",
+          "resn",
+          "best",
+          "forms",
+          "job",
+          "ctl"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13015_checks.json",
+        "added_chars": 3994,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13015_nu.json",
+        "added_chars": 21074,
+        "topics": {}
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.pdf",
+        "added_chars": 10741,
+        "topics": {
+          "strong CP": 1,
+          "S4": 1,
+          "threshold": 2,
+          "triplet": 2,
+          "leptogenesis": 1,
+          "Flavor": 1,
+          "Spinor": 1,
+          "Strong CP": 1
+        }
+      },
+      {
+        "path": "manuscripts/flavour_note/flavour_note.tex",
+        "added_chars": 12503,
+        "topics": {
+          "strong CP": 1,
+          "threshold": 2,
+          "triplet": 2,
+          "leptogenesis": 1,
+          "Flavor": 1,
+          "Spinor": 1,
+          "Strong CP": 1
+        }
+      },
+      {
+        "path": "tests/test_toe_pass13015.py",
+        "added_chars": 1588,
+        "topics": {
+          "triplet": 1,
+          "S4": 3
+        },
+        "definitions": [
+          "load",
+          "test_formula_against_so10",
+          "test_solutions",
+          "test_control_not_evidence",
+          "test_vv_fails",
+          "test_imaginary",
+          "test_unification",
+          "test_blind_mass_projector"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "b97876cdf11d02d48111e5b243f77eaeb678cc9b",
+    "message": "Pass 13015 reserved: neutrino angles with separate triplet masses, higher parity scale checks, origin of the 10 splittings, the 15 percent, paper draft (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 254,
+    "files": []
+  },
+  {
+    "sha": "9f0428aa38bdc355269a4edeb68a49f8d631921f",
+    "message": "Pass 13014: charged leptons from the quark matrices - M_Delta = r k (3S + symmetric product of the same arrow) with a direct tau fits 13 observables with 10 numbers (chi2 2.4), a freed factor returns 3.007 +- 0.025 (chance 3 to 33 percent depending on the forms counted); the tiny down coupling makes an equal B-L arrow in the up sector harmless; complete 45s give m_nu = 0.4 y v^2/v' and prefer a parity scale of 2e11 to 2e12 GeV; the minimal neutrino angles fail; quark core control 1 of 800. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 231617,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/FLAVOUR_PREDICTION_SHEET.md",
+        "added_chars": 360,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13014_ROUND.md",
+        "added_chars": 4841,
+        "topics": {
+          "wall": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 398,
+        "topics": {}
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13005_common.py",
+        "added_chars": 377,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13011_fit.py",
+        "added_chars": 154,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13011_rge.py",
+        "added_chars": 258,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13014_chance.py",
+        "added_chars": 1650,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13014_control.py",
+        "added_chars": 716,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13014_joint.py",
+        "added_chars": 5156,
+        "topics": {
+          "s4": 1
+        },
+        "definitions": [
+          "direct",
+          "F",
+          "start",
+          "jf",
+          "jl_"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13014_more.py",
+        "added_chars": 3071,
+        "topics": {},
+        "definitions": [
+          "nu",
+          "bb",
+          "ctl"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13014_nu.py",
+        "added_chars": 3279,
+        "topics": {},
+        "definitions": [
+          "masses",
+          "el",
+          "ratio"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13014_pmns.py",
+        "added_chars": 4940,
+        "topics": {},
+        "definitions": [
+          "quarkfit",
+          "herm3",
+          "eigs",
+          "lepton_branches",
+          "nuobs",
+          "chi",
+          "scan"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13014_s4.py",
+        "added_chars": 3495,
+        "topics": {
+          "triplet": 2,
+          "S4": 2,
+          "s4": 1
+        },
+        "definitions": [
+          "dt",
+          "branches",
+          "sc",
+          "setup",
+          "tensors"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13014_zero.py",
+        "added_chars": 3363,
+        "topics": {
+          "s4": 1
+        },
+        "definitions": [
+          "lam",
+          "at_vp",
+          "jr"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_chance.json",
+        "added_chars": 211,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_control.json",
+        "added_chars": 15482,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_joint_fit.json",
+        "added_chars": 25684,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_joint_free.json",
+        "added_chars": 31793,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_joint_leave.json",
+        "added_chars": 2121,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_more_1e12.json",
+        "added_chars": 13460,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_nu.json",
+        "added_chars": 620,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_pmns.json",
+        "added_chars": 11568,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_s4.json",
+        "added_chars": 49987,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13014_zero.json",
+        "added_chars": 24377,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13014.py",
+        "added_chars": 1709,
+        "topics": {
+          "s4": 2
+        },
+        "definitions": [
+          "load",
+          "test_neutrino_relation",
+          "test_joint_fit",
+          "test_up_arrow_harmless",
+          "test_scale",
+          "test_minimal_neutrino_fails",
+          "test_control",
+          "test_chance",
+          "test_symmetric_product"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "a3cb66ab5a25862a934d8ff6420b13c3b84f72b8",
+    "message": "Pass 13014 reserved: neutrino masses from complete 45s and the parity scale, common B-L vector for up and down partners, quark core control and inputs, CP-real leptons and double beta decay (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 292,
+    "files": []
+  },
+  {
+    "sha": "461fdda49f90c3b5247c61b244f1f29b38fcbfbb",
+    "message": "Pass 13013: corrects 13012 - the light down and lepton matrices are symmetric for any number of 10s, so the family vector needs a B-L vacuum and never reaches charged leptons; with complete SO(10) multiplets in the loops and no lepton vector the fit has exactly equal couplings (chi2 2.3), the lepton factor is 2.5 to 2.6 instead of 3 and delta_CP is 180 or 0; second-neutrino leptogenesis needs M_t near 171.8 to 172.0; the parallel track's order-192 wall group has exactly one S4 quotient. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 151697,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/FLAVOUR_PREDICTION_SHEET.md",
+        "added_chars": 349,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13011_ROUND.md",
+        "added_chars": 117,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13012_ROUND.md",
+        "added_chars": 303,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13013_ROUND.md",
+        "added_chars": 5076,
+        "topics": {
+          "threshold": 2,
+          "flavour": 1,
+          "octad": 2,
+          "wall": 1,
+          "WALL": 1,
+          "triplet": 2
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 391,
+        "topics": {
+          "leptogenesis": 1,
+          "S4": 1,
+          "wall": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13011_rge.py",
+        "added_chars": 418,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13013_extra.py",
+        "added_chars": 2626,
+        "topics": {
+          "leptogenesis": 1,
+          "wall": 1,
+          "octad": 3,
+          "threshold": 2
+        },
+        "definitions": [
+          "mt"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13013_family.py",
+        "added_chars": 2376,
+        "topics": {
+          "wall": 1,
+          "octad": 2,
+          "S4": 3,
+          "triplet": 1
+        },
+        "definitions": [
+          "gen",
+          "invp",
+          "run"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13013_fit.py",
+        "added_chars": 3901,
+        "topics": {},
+        "definitions": [
+          "lepton",
+          "fr13",
+          "j13",
+          "show13"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13013_min.py",
+        "added_chars": 3378,
+        "topics": {},
+        "definitions": [
+          "jm"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13013_so10.py",
+        "added_chars": 6559,
+        "topics": {
+          "S4": 6
+        },
+        "definitions": [
+          "y10",
+          "y45",
+          "norm10",
+          "light",
+          "AX",
+          "dirs",
+          "loops"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13013_extra.json",
+        "added_chars": 829,
+        "topics": {
+          "octad": 1
+        }
+      },
+      {
+        "path": "data/toe_pass13013_family.json",
+        "added_chars": 146,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13013_fit_arrow.json",
+        "added_chars": 16868,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13013_fit_real.json",
+        "added_chars": 26033,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13013_min_free.json",
+        "added_chars": 24734,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13013_min_relations.json",
+        "added_chars": 37305,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13013_so10.json",
+        "added_chars": 983,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13013.py",
+        "added_chars": 1829,
+        "topics": {
+          "octad": 1
+        },
+        "definitions": [
+          "load",
+          "test_no_singlet_arrow",
+          "test_b_minus_l_arrow_only_for_quarks",
+          "test_loops",
+          "test_equal_coupling_fit",
+          "test_pure_54_fails",
+          "test_lepto_top",
+          "test_family_group"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "c540e69f483613e53606eb19cf4b1ea7692b686c",
+    "message": "Pass 13013 reserved: origin of the doubled 10s (E6), factor 3, full SO(10) partner loops, comparison with arXiv:2506.20708, asymmetry from second-family neutrinos (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 265,
+    "files": []
+  },
+  {
+    "sha": "56171240c78779087283c5f8b291e00b7f6aa46b",
+    "message": "Pass 13012: the family vector skips up quarks because one real multiplet per family cannot carry an antisymmetric mass (Fermi statistics) - U in a real 45, D and a heavy lepton doublet in a pair of 10s, affordable gauge load, chi2 4.3 with a 10 percent coupling difference; corrects 13010 and 13011: partners in the 16 are excluded by gauge running (too heavy by 25 to 110); factor 3 becomes one tuned number and leptogenesis from the electron partner closes (at most 0.06). Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 91710,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13010_ROUND.md",
+        "added_chars": 96,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13011_ROUND.md",
+        "added_chars": 243,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13012_ROUND.md",
+        "added_chars": 5919,
+        "topics": {
+          "wall": 4,
+          "leptogenesis": 1,
+          "FLAVOUR": 2
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 366,
+        "topics": {
+          "leptogenesis": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13011_rge.py",
+        "added_chars": 365,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13012_cq.py",
+        "added_chars": 3448,
+        "topics": {},
+        "definitions": [
+          "resid",
+          "jq"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13012_doublet.py",
+        "added_chars": 1066,
+        "topics": {},
+        "definitions": [
+          "jj"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13012_embed.py",
+        "added_chars": 4687,
+        "topics": {
+          "triplet": 1
+        },
+        "definitions": [
+          "remainder",
+          "reps",
+          "content"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13012_real.py",
+        "added_chars": 3489,
+        "topics": {},
+        "definitions": [
+          "gens",
+          "adjoint",
+          "invariant_forms",
+          "directions"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13012_rest.py",
+        "added_chars": 7581,
+        "topics": {
+          "wall": 14
+        },
+        "definitions": [
+          "legs",
+          "lep",
+          "wall"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13012_ten.py",
+        "added_chars": 1701,
+        "topics": {},
+        "definitions": [
+          "j"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13012_cq.json",
+        "added_chars": 13008,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13012_doublet.json",
+        "added_chars": 6943,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13012_embed.json",
+        "added_chars": 2474,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13012_real.json",
+        "added_chars": 575,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13012_rest.json",
+        "added_chars": 2090,
+        "topics": {
+          "wall": 2
+        }
+      },
+      {
+        "path": "data/toe_pass13012_ten.json",
+        "added_chars": 22325,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13012.py",
+        "added_chars": 1771,
+        "topics": {
+          "wall": 2
+        },
+        "definitions": [
+          "load",
+          "test_partner_doublets_excluded",
+          "test_singlet_E_only_in_120",
+          "test_sm_lepton_leg",
+          "test_statistics",
+          "test_arrow_vanishes_for_random_vector",
+          "test_doublet_fit",
+          "test_quark_doublet_mixing_no_help",
+          "test_lepto_closed",
+          "test_wall"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "c11329a8634524ef9d2ed791b982bcb3797207bf",
+    "message": "Pass 13012 reserved: why only two operators (SO(10) class of the partners), gauge running test of partner doublets, neutrino partner mass, blind mass ratio, unification-scale corrections, W mass on the wall (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 309,
+    "files": []
+  },
+  {
+    "sha": "86abb6954e9a3d9170a01e61f9b599e6697db5a9",
+    "message": "Parallel track's local work of 2026-12-20, committed unchanged at the user's request: Hopf structure of the vacuum link, two octahedra, code action, normal spin index, warped wall, heat kernels and current response (18 programs, outputs, HOPF_AND_WALL.md). Replayed by the Claude track with identical output. WARPED_RESPONSE.md, linked in the note, was never written. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 105102,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/HOPF_AND_WALL.md",
+        "added_chars": 14010,
+        "topics": {
+          "wall": 7,
+          "WALL": 1,
+          "triplet": 3,
+          "spinor": 3,
+          "octad": 4
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/color_transport.json",
+        "added_chars": 1453,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/color_transport.py",
+        "added_chars": 2622,
+        "topics": {},
+        "definitions": [
+          "rays",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/fiber_cayley.json",
+        "added_chars": 148,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/fiber_cayley.py",
+        "added_chars": 1723,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/golay_wall.json",
+        "added_chars": 3620,
+        "topics": {
+          "wall": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/golay_wall.py",
+        "added_chars": 2102,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/hopf_bridge.json",
+        "added_chars": 333,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/hopf_bridge.py",
+        "added_chars": 2339,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/induced_profile.json",
+        "added_chars": 881,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/induced_profile.py",
+        "added_chars": 1296,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/invariant_codes.json",
+        "added_chars": 2121,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/invariant_codes.py",
+        "added_chars": 2846,
+        "topics": {
+          "octad": 7
+        },
+        "definitions": [
+          "reduce_basis",
+          "weights",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mixed_flux.json",
+        "added_chars": 2373,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mixed_flux.py",
+        "added_chars": 1266,
+        "topics": {
+          "S4": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/normal_spin.json",
+        "added_chars": 6422,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/normal_spin.py",
+        "added_chars": 1461,
+        "topics": {
+          "spinor": 1
+        },
+        "definitions": [
+          "line",
+          "cohom",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/octa_action.json",
+        "added_chars": 1304,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/octa_action.py",
+        "added_chars": 5146,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/ray_coordinates.json",
+        "added_chars": 10643,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/ray_coordinates.py",
+        "added_chars": 1824,
+        "topics": {
+          "wall": 3
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/real_hopf.json",
+        "added_chars": 468,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/real_hopf.py",
+        "added_chars": 3277,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/segre_curve.json",
+        "added_chars": 543,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/segre_curve.py",
+        "added_chars": 2140,
+        "topics": {},
+        "definitions": [
+          "frame",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/tomo_transport.json",
+        "added_chars": 2535,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/tomo_transport.py",
+        "added_chars": 3075,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "mul",
+          "close",
+          "swap",
+          "order",
+          "center",
+          "profile",
+          "identify",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/twistor_census.json",
+        "added_chars": 184,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/twistor_census.py",
+        "added_chars": 2506,
+        "topics": {},
+        "definitions": [
+          "orbit",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/vacuum_tower.json",
+        "added_chars": 976,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/vacuum_tower.py",
+        "added_chars": 1055,
+        "topics": {},
+        "definitions": [
+          "levels",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_heat.json",
+        "added_chars": 1053,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_heat.py",
+        "added_chars": 1299,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_response.json",
+        "added_chars": 749,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_response.py",
+        "added_chars": 1466,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/warped_wall.json",
+        "added_chars": 996,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/warped_wall.py",
+        "added_chars": 2331,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "ddd4d4a25ae82a7076f60487ea737d361c3d5adc",
+    "message": "Pass 13011: the quark-lepton mass relation holds when imposed at 1e16 to 1e17 GeV and run through every partner threshold - factor 3 gives chi2 2.4 (2 of 48 random lepton sets as good under the prior fit), quark fit needs a down coupling below about 0.7; S along hypercharge (chi2 7.2) beats B-L (31); the family vector must vanish for up quarks to about 1 percent; both directions follow from one vacuum of the parallel track (f12c514e2); corrects the top mass tension of 13010 (none, M_t 172.2 to 172.7) and V_us of 13007 (0.220 to 0.222); frozen prediction sheet. Staged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 332163,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/FLAVOUR_PREDICTION_SHEET.md",
+        "added_chars": 1835,
+        "topics": {
+          "Flavour": 1
+        }
+      },
+      {
+        "path": "analysis/PASS13010_ROUND.md",
+        "added_chars": 212,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13011_ROUND.md",
+        "added_chars": 8531,
+        "topics": {
+          "FLAVOUR": 2,
+          "threshold": 3,
+          "Strong CP": 1,
+          "wall": 8,
+          "flavour": 1,
+          "leptogenesis": 1,
+          "Leptogenesis": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 512,
+        "topics": {
+          "threshold": 1,
+          "FLAVOUR": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13011_branch.py",
+        "added_chars": 857,
+        "topics": {},
+        "definitions": [
+          "j"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_delta.py",
+        "added_chars": 1547,
+        "topics": {},
+        "definitions": [
+          "Ue",
+          "deltas",
+          "eps_max"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_fit.py",
+        "added_chars": 5320,
+        "topics": {},
+        "definitions": [
+          "unpack",
+          "mats",
+          "obs",
+          "quark",
+          "jq",
+          "allr",
+          "je"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_hyper.py",
+        "added_chars": 2725,
+        "topics": {},
+        "definitions": [
+          "job2"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_mu.py",
+        "added_chars": 1938,
+        "topics": {},
+        "definitions": [
+          "j3"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_predict.py",
+        "added_chars": 4390,
+        "topics": {},
+        "definitions": [
+          "loose",
+          "jsheet",
+          "jprof",
+          "jctl",
+          "proton"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_rge.py",
+        "added_chars": 5203,
+        "topics": {
+          "flavour": 1,
+          "threshold": 4
+        },
+        "definitions": [
+          "gauge",
+          "Run",
+          "light",
+          "set_gauge"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_single.py",
+        "added_chars": 3686,
+        "topics": {},
+        "definitions": [
+          "nudir",
+          "fr",
+          "job",
+          "show",
+          "run"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_toplink.py",
+        "added_chars": 2425,
+        "topics": {},
+        "definitions": [
+          "mt",
+          "run"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_up.py",
+        "added_chars": 2782,
+        "topics": {},
+        "definitions": [
+          "H2",
+          "rq",
+          "jk",
+          "leps",
+          "jl"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13011_vacuum.py",
+        "added_chars": 3011,
+        "topics": {},
+        "definitions": [
+          "su",
+          "vacuum",
+          "center",
+          "detsign"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 49,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_branch.json",
+        "added_chars": 924,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_c.json",
+        "added_chars": 1146,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_control.json",
+        "added_chars": 2446,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_delta.json",
+        "added_chars": 1174,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_hyper.json",
+        "added_chars": 62083,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_lepton.json",
+        "added_chars": 55861,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_mu.json",
+        "added_chars": 6624,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_proton.json",
+        "added_chars": 764,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_scan.json",
+        "added_chars": 51911,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_sheet.json",
+        "added_chars": 13367,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_single.json",
+        "added_chars": 26677,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_toplink.json",
+        "added_chars": 8938,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_up.json",
+        "added_chars": 24114,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13011_vacuum.json",
+        "added_chars": 197,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13011.py",
+        "added_chars": 3334,
+        "topics": {},
+        "definitions": [
+          "load",
+          "test_tree_limit",
+          "test_parity_keeps_matrices_hermitian",
+          "test_quark_fit_prefers_small_down_coupling",
+          "test_factor_three",
+          "test_hypercharge_beats_b_minus_l",
+          "test_single_coupling_fails_at_one_percent",
+          "test_up_sector_zero",
+          "test_blind_mass_ratio",
+          "test_top_link",
+          "test_nu_R_source_too_small",
+          "test_delta",
+          "test_vacuum_gives_projector_and_hypercharge",
+          "test_theta_zero_branch_fits",
+          "test_control"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "ce4855ebd4413707a567f6cd92a1c515d1d13012",
+    "message": "Test conditional gauge localization and its singular bulk limit on aligned walls",
+    "patch_chars": 7902,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/GAUGE_PROFILE.md",
+        "added_chars": 2799,
+        "topics": {
+          "wall": 10,
+          "WALL": 1,
+          "gravity": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_gauge.json",
+        "added_chars": 2741,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_gauge.py",
+        "added_chars": 1327,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "ade6a136e2ecc2b36b7e20e75c9814836b24d8f0",
+    "message": "Resolve aligned wall symmetry, bound spectra, orbit geometry and three-path optical readout",
+    "patch_chars": 51342,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/ALIGNED_WALLS.md",
+        "added_chars": 13748,
+        "topics": {
+          "wall": 19,
+          "spinor": 3,
+          "triplet": 1,
+          "threshold": 2,
+          "anomaly": 1,
+          "gravity": 2,
+          "flavor": 2
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/alignment_modes.json",
+        "added_chars": 1804,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/alignment_modes.py",
+        "added_chars": 1979,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/holomorphic_pencil.json",
+        "added_chars": 511,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/holomorphic_pencil.py",
+        "added_chars": 1748,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/orbit_geometry.json",
+        "added_chars": 564,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/orbit_geometry.py",
+        "added_chars": 2660,
+        "topics": {},
+        "definitions": [
+          "immersion",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_color.json",
+        "added_chars": 2107,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_color.py",
+        "added_chars": 2656,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_gravity.json",
+        "added_chars": 871,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_gravity.py",
+        "added_chars": 1775,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_modes.json",
+        "added_chars": 2374,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_modes.py",
+        "added_chars": 1751,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_probe.json",
+        "added_chars": 2133,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_probe.py",
+        "added_chars": 1379,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_readout.json",
+        "added_chars": 3421,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_readout.py",
+        "added_chars": 3877,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "0438c498fd97ecf08f3f7b185bfe56d4e8c8a6a6",
+    "message": "Prove global wall tension 4/3 and check the full 32 real field equations",
+    "patch_chars": 6947,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/VACUUM_AND_WALK.md",
+        "added_chars": 2488,
+        "topics": {
+          "wall": 6,
+          "triplet": 1,
+          "threshold": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/radial_wall.json",
+        "added_chars": 179,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/radial_wall.py",
+        "added_chars": 1819,
+        "topics": {
+          "wall": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "04fa08d1d9d934bac3f32692a3ab2208d6689a0f",
+    "message": "Test vacuum orbits, conditional topological index, exact walk filters, mediator thresholds and tetrahedral propagation",
+    "patch_chars": 55328,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/VACUUM_AND_WALK.md",
+        "added_chars": 11351,
+        "topics": {
+          "triplet": 4,
+          "wall": 3,
+          "S4": 1,
+          "spinor": 2,
+          "threshold": 4,
+          "strong-CP": 1,
+          "gravity": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/collective_cone.json",
+        "added_chars": 1376,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/collective_cone.py",
+        "added_chars": 2656,
+        "topics": {
+          "triplet": 3,
+          "helicity": 1
+        },
+        "definitions": [
+          "cross",
+          "check",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/invariant_phase.json",
+        "added_chars": 435,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/invariant_phase.py",
+        "added_chars": 1951,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/lepton_response.json",
+        "added_chars": 1414,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/lepton_response.py",
+        "added_chars": 1137,
+        "topics": {
+          "threshold": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/null_threshold.json",
+        "added_chars": 7089,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/null_threshold.py",
+        "added_chars": 1432,
+        "topics": {
+          "threshold": 1
+        },
+        "definitions": [
+          "calc",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/relative_triplet.json",
+        "added_chars": 1613,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/relative_triplet.py",
+        "added_chars": 2430,
+        "topics": {
+          "triplet": 2,
+          "S4": 1
+        },
+        "definitions": [
+          "betti",
+          "factor",
+          "triplet",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/sign_compatibility.json",
+        "added_chars": 295,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/sign_compatibility.py",
+        "added_chars": 1115,
+        "topics": {
+          "spinor": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/simplex_wave.json",
+        "added_chars": 877,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/simplex_wave.py",
+        "added_chars": 1372,
+        "topics": {
+          "triplet": 3
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/vacuum_landscape.json",
+        "added_chars": 1533,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/vacuum_landscape.py",
+        "added_chars": 3327,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "geometry",
+          "cart",
+          "cx",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/walk_echo.json",
+        "added_chars": 3005,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/walk_echo.py",
+        "added_chars": 2025,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_index.json",
+        "added_chars": 158,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/wall_index.py",
+        "added_chars": 1688,
+        "topics": {
+          "wall": 1,
+          "triplet": 2
+        },
+        "definitions": [
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "f12c514e236b4ec05c1a3f4b7bc1be6bc9015838",
+    "message": "Reconstruct the charge and partner projectors from anonymous graph edges and certify the affine mediator bound",
+    "patch_chars": 56108,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/GRAPH_RECONSTRUCTION.md",
+        "added_chars": 13167,
+        "topics": {
+          "flavor": 5,
+          "threshold": 1,
+          "leptogenesis": 1,
+          "strong-CP": 1,
+          "triplet": 2,
+          "spinor": 2
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/affine_partner.json",
+        "added_chars": 2746,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/affine_partner.py",
+        "added_chars": 2183,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cubic_symmetry.json",
+        "added_chars": 332,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cubic_symmetry.py",
+        "added_chars": 3144,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/export_shell.py",
+        "added_chars": 345,
+        "topics": {
+          "spinor": 1
+        },
+        "definitions": []
+      },
+      {
+        "path": "research/coherent_pencil_20261218/graph_aut.json",
+        "added_chars": 138,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/graph_aut.py",
+        "added_chars": 3135,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "linear",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/graph_flavor.json",
+        "added_chars": 482,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/graph_flavor.py",
+        "added_chars": 5419,
+        "topics": {
+          "spinor": 1
+        },
+        "definitions": [
+          "kernel",
+          "sub",
+          "support",
+          "symmetry",
+          "charges",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/partner_orbits.json",
+        "added_chars": 1081,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/partner_orbits.py",
+        "added_chars": 2585,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "projector",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/shell_edges.json",
+        "added_chars": 17108,
+        "topics": {}
+      }
+    ]
+  },
+  {
+    "sha": "ced0a534a31660485b8e0cfe4ce617971a596039",
+    "message": "Pass 13011 reserved: sequential partner thresholds in the joint fit, frozen prediction sheet, why up quarks lack the vector, extra neutrino coupling as CP source, proton decay pattern (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 286,
+    "files": []
+  },
+  {
+    "sha": "865d21abda0c35a61901b0bfb486eab6a5b64e06",
+    "message": "Pass 13010: rate equations lower the baryon asymmetry estimate of Pass 13009 (best 1.2, median 0.3 of the observed value at coupling x = 1) and late right-handed neutrino decays would dilute it by 50 to 1200 unless they have an extra coupling of 1e-7 to 1e-5; with equal couplings the mechanism requires a top mass at or below 172.1 GeV (1.1 to 1.8 sigma tension); the simplest three-mediator model is excluded (chi2 991), five mediators reproduce the structure; the direction of the family vectors looks random\n\nStaged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 70291,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13009_ROUND.md",
+        "added_chars": 280,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13010_ROUND.md",
+        "added_chars": 4509,
+        "topics": {
+          "flavour": 2,
+          "threshold": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 797,
+        "topics": {
+          "Leptogenesis": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13010_dilution.py",
+        "added_chars": 2827,
+        "topics": {
+          "leptogenesis": 1
+        },
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13010_direction.py",
+        "added_chars": 1951,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13010_mediator.py",
+        "added_chars": 2816,
+        "topics": {
+          "triplet": 1
+        },
+        "definitions": [
+          "Md",
+          "fit",
+          "run"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13010_rates.py",
+        "added_chars": 5811,
+        "topics": {
+          "flavour": 2
+        },
+        "definitions": [
+          "fraction",
+          "kappa",
+          "final",
+          "solutions",
+          "jb",
+          "init"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13010_top.py",
+        "added_chars": 1164,
+        "topics": {
+          "threshold": 2
+        },
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13010_dilution.json",
+        "added_chars": 933,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13010_direction.json",
+        "added_chars": 394,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13010_mediator.json",
+        "added_chars": 31102,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13010_rates.json",
+        "added_chars": 4817,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13010_top.json",
+        "added_chars": 670,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13010.py",
+        "added_chars": 1485,
+        "topics": {},
+        "definitions": [
+          "load",
+          "test_fraction_and_washout",
+          "test_real_mixing_gives_nothing",
+          "test_rates",
+          "test_dilution",
+          "test_top_link",
+          "test_mediator",
+          "test_direction"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "c89e856fdaab40f5ac6e2a66bd1bbe3f1698143c",
+    "message": "Pass 13010 reserved: rate equations, sign and mirror side for leptogenesis, common coupling with the top mass, direction of the vectors, mediator model, SO(10) directions (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 273,
+    "files": []
+  },
+  {
+    "sha": "1ece78a64787bf80b15d3e58f1170c4a8b93ac73",
+    "message": "Pass 13009: three family vectors replace the tensor and the vector - S = VV^T, A = alpha v1 x v2 turns a spread of 251 in A into 2.2, puts all five down-quark observables at the 33rd to 57th percentile of random draws (22 times likelier than independent sizes) and has a stable renormalizable vacuum; the same CP source gives a baryon asymmetry of the right size for coupling x near 1 (estimate, no Boltzmann equations); the equal-constant relation for leptons holds near v prime only; the E8 origin of A and the factor 3 of S conflict in their simplest forms; simplest real neutrino matrix gives delta 191 or 213 and mass sum 67 meV but is not evidence\n\nStaged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 145586,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13009_ROUND.md",
+        "added_chars": 5808,
+        "topics": {
+          "leptogenesis": 1,
+          "wall": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 409,
+        "topics": {}
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13009_e6charges.py",
+        "added_chars": 1214,
+        "topics": {
+          "triplet": 1
+        },
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13009_lepto.py",
+        "added_chars": 3254,
+        "topics": {
+          "Leptogenesis": 1,
+          "flavour": 1
+        },
+        "definitions": [
+          "gl",
+          "eta"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13009_nu0.py",
+        "added_chars": 3171,
+        "topics": {},
+        "definitions": [
+          "fitz",
+          "jobs"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13009_scale.py",
+        "added_chars": 1255,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13009_typical.py",
+        "added_chars": 2964,
+        "topics": {},
+        "definitions": [
+          "many"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13009_vectors.py",
+        "added_chars": 2555,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13009_e6charges.json",
+        "added_chars": 456,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13009_lepto.json",
+        "added_chars": 1572,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13009_nu0.json",
+        "added_chars": 107802,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13009_nu0_control.json",
+        "added_chars": 497,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13009_scale.json",
+        "added_chars": 527,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13009_typical.json",
+        "added_chars": 1122,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13009_vectors.json",
+        "added_chars": 2969,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13009.py",
+        "added_chars": 1974,
+        "topics": {
+          "leptogenesis": 1
+        },
+        "definitions": [
+          "load",
+          "test_three_vector_identity",
+          "test_spread",
+          "test_typical",
+          "test_leptogenesis",
+          "test_two_zero",
+          "test_scale",
+          "test_charges"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "b926bcd6a50708311316b518fcbcd29535c14450",
+    "message": "Pass 13009 reserved: flavour from three family vectors only, scale of the factor 3, neutrinos from the same vectors, E8 charges, leptogenesis from the shared CP vector (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 270,
+    "files": []
+  },
+  {
+    "sha": "63bdb27e68891b626faca3d038050a5e769f5161",
+    "message": "Pass 13008: charged leptons with a factor of exactly 3 favour the inverse quark formula (chi2 10) over the E6 seesaw form (75), though both pass random-CKM controls (0 of 200, 0 of 100); coupling S to electric charge fails by 15 percent in the up mass (4.2 sigma); no neutrino matrix built from S and A works (null against random targets); a renormalizable vacuum with the required directions is impossible with one vector, not found with two, stable with three\n\nStaged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 152506,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13008_ROUND.md",
+        "added_chars": 4545,
+        "topics": {}
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 336,
+        "topics": {}
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13008_charge.py",
+        "added_chars": 2479,
+        "topics": {},
+        "definitions": [
+          "fitq"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13008_nu.py",
+        "added_chars": 5741,
+        "topics": {},
+        "definitions": [
+          "blocks",
+          "obs",
+          "chi",
+          "job",
+          "allj"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13008_potential.py",
+        "added_chars": 5361,
+        "topics": {},
+        "definitions": [
+          "invariants",
+          "analyse"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13008_rival.py",
+        "added_chars": 3017,
+        "topics": {},
+        "definitions": [
+          "mat",
+          "gg",
+          "one"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13008_rivaljoint.py",
+        "added_chars": 1755,
+        "topics": {},
+        "definitions": [
+          "fitj"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13008_charge.json",
+        "added_chars": 5596,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13008_nu.json",
+        "added_chars": 94929,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13008_nu_control.json",
+        "added_chars": 352,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13008_potential.json",
+        "added_chars": 1617,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13008_rival.json",
+        "added_chars": 2783,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13008_rivaljoint.json",
+        "added_chars": 13321,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13008.py",
+        "added_chars": 1670,
+        "topics": {},
+        "definitions": [
+          "load",
+          "test_rival_control",
+          "test_leptons_prefer_inverse",
+          "test_charge_rule",
+          "test_neutrino_null",
+          "test_potential",
+          "test_potential_recomputed",
+          "test_blocks_symmetric"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "4ce65b86630a09fad7817230acfddd4d58b2126d",
+    "message": "Pass 13008 reserved: neutrinos through E6 lepton-doublet partners, two-copy E8 coupling and the factor 3, separating the two quark formulas, third field in the potential, top mass without up partners (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 302,
+    "files": []
+  },
+  {
+    "sha": "a057c5e13ad3ad485faf21537d6446e973041d8b",
+    "message": "Parallel track (coherent pencil): E8 in Z3 grading from the Albert cubic, commuting sl2 triples, 256-seed transition network, spectral light-sector filter, singlet brackets for 24 vacua, polar holonomy and 128-port mode sorter - 13 programs with results\n\nWritten by the parallel (Codex) track, left uncommitted when that session was cut off; committed by the Claude track at the user's request, files unchanged. All 13 programs were rerun and reproduce their saved JSON exactly. No report was written for them; interpretation is left to their author. Staged and committed via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 89302,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/band_filter.json",
+        "added_chars": 923,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/band_filter.py",
+        "added_chars": 1546,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/commuting_248.json",
+        "added_chars": 1062,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/commuting_248.py",
+        "added_chars": 2568,
+        "topics": {},
+        "definitions": [
+          "terms",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/exchange_device.json",
+        "added_chars": 30310,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/exchange_device.py",
+        "added_chars": 2695,
+        "topics": {},
+        "definitions": [
+          "unitary",
+          "mesh",
+          "replay",
+          "paulis",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/graded_248.json",
+        "added_chars": 262,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/graded_248.py",
+        "added_chars": 2592,
+        "topics": {},
+        "definitions": [
+          "tensors",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/heavy_test.json",
+        "added_chars": 504,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/heavy_test.py",
+        "added_chars": 1512,
+        "topics": {
+          "spinor": 2
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/holonomy_rank.json",
+        "added_chars": 184,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/holonomy_rank.py",
+        "added_chars": 1915,
+        "topics": {},
+        "definitions": [
+          "inverse",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mode_sorter.json",
+        "added_chars": 11490,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mode_sorter.py",
+        "added_chars": 2173,
+        "topics": {},
+        "definitions": [
+          "build"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/onsite_cubic.json",
+        "added_chars": 239,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/onsite_cubic.py",
+        "added_chars": 1310,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/sign_walk.json",
+        "added_chars": 727,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/sign_walk.py",
+        "added_chars": 1851,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/singlet_bridge.json",
+        "added_chars": 1138,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/singlet_bridge.py",
+        "added_chars": 2071,
+        "topics": {},
+        "definitions": [
+          "realrank",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/spectral_boundary.json",
+        "added_chars": 1088,
+        "topics": {
+          "triplet": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/spectral_boundary.py",
+        "added_chars": 2376,
+        "topics": {
+          "spinor": 1,
+          "triplet": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/tangent_transport.json",
+        "added_chars": 605,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/tangent_transport.py",
+        "added_chars": 1675,
+        "topics": {},
+        "definitions": [
+          "polar",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/transition_net.json",
+        "added_chars": 2895,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/transition_net.py",
+        "added_chars": 2308,
+        "topics": {
+          "threshold": 1
+        },
+        "definitions": [
+          "net",
+          "cloud",
+          "components",
+          "layers",
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "89ff574d60c4f7ebd6f68438e39e1e475341e4fa",
+    "message": "Pass 13007: the family vector is needed only by down quarks and charged leptons - M_u = S, M_d = S + mu + i[A]x (heavy partners, light = inverse) fits 10 quark flavour numbers with 8 at chi2 1.5, none of 200 random CKM matrices below 5; from masses, V_ub and V_cb it gives V_us 0.2248 +- 0.0019 and gamma 63.6 +- 0.4 degrees; M_e = 3S + mu_e + i[A]x adds the three charged-lepton masses with one number (chi2 10 at 1 percent, 3.6 at 3 percent, control 1 of 64); neutrinos open; physical idea prior: Stech-Tavartkiladze E6 x SO(3), whose form also fits (chi2 4.0, gamma 64.9); corrects Pass 13006 (one of its nine numbers can be dropped)\n\nStaged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 647160,
+    "files": [
+      {
+        "path": "TOPICAL_ALIASES.md",
+        "added_chars": 143155,
+        "topics": {
+          "WALL": 6,
+          "flavor": 18,
+          "gravity": 18,
+          "FLAVOUR": 8,
+          "SPINOR": 8,
+          "GRAVITY": 10,
+          "threshold": 7,
+          "S4": 68,
+          "spinor": 8,
+          "ANOMALY": 2,
+          "THRESHOLD": 2,
+          "s4": 4,
+          "LEPTOGENESIS": 2,
+          "triplet": 2
+        }
+      },
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13006_ROUND.md",
+        "added_chars": 168,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13007_ROUND.md",
+        "added_chars": 7045,
+        "topics": {
+          "flavour": 1,
+          "triplet": 1,
+          "Strong CP": 1,
+          "FLAVOR": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 406,
+        "topics": {}
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13007_clean.py",
+        "added_chars": 3019,
+        "topics": {},
+        "definitions": [
+          "diag",
+          "model",
+          "res",
+          "fit",
+          "job"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_control.py",
+        "added_chars": 1275,
+        "topics": {},
+        "definitions": [
+          "one"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_e6.py",
+        "added_chars": 2015,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13007_e6fit.py",
+        "added_chars": 2365,
+        "topics": {},
+        "definitions": [
+          "light",
+          "f",
+          "job"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_e8.py",
+        "added_chars": 2706,
+        "topics": {
+          "triplet": 2,
+          "spinor": 1
+        },
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13007_joint.py",
+        "added_chars": 4015,
+        "topics": {},
+        "definitions": [
+          "joint",
+          "Ue_of",
+          "jc"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_lepton.py",
+        "added_chars": 4295,
+        "topics": {},
+        "definitions": [
+          "quark",
+          "eigs",
+          "score",
+          "optim",
+          "jobC"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_predict.py",
+        "added_chars": 4756,
+        "topics": {},
+        "definitions": [
+          "ck",
+          "angs",
+          "solve4"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_race.py",
+        "added_chars": 1795,
+        "topics": {},
+        "definitions": [
+          "vals"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_solutions.py",
+        "added_chars": 2003,
+        "topics": {},
+        "definitions": [
+          "canon",
+          "pack",
+          "polish",
+          "sols"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_stech.py",
+        "added_chars": 2015,
+        "topics": {},
+        "definitions": [
+          "g",
+          "jb"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13007_unify.py",
+        "added_chars": 2690,
+        "topics": {},
+        "definitions": [
+          "ev",
+          "lep",
+          "solve_free"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_clean_variants.json",
+        "added_chars": 83310,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_control.json",
+        "added_chars": 22355,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_e6.json",
+        "added_chars": 3751,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_e6fit.json",
+        "added_chars": 3363,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_e8.json",
+        "added_chars": 222,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_joint_control.json",
+        "added_chars": 1283,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_joint_delta.json",
+        "added_chars": 973,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_joint_fit.json",
+        "added_chars": 8579,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_lepton_dirac.json",
+        "added_chars": 2738,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_predict.json",
+        "added_chars": 3202,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_race.json",
+        "added_chars": 1140,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_solutions.json",
+        "added_chars": 9781,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_stech.json",
+        "added_chars": 2284,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13007_unify.json",
+        "added_chars": 1038,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13007.py",
+        "added_chars": 1986,
+        "topics": {},
+        "definitions": [
+          "load",
+          "test_clean_fit_recomputed",
+          "test_only_one_placement",
+          "test_control",
+          "test_predictions",
+          "test_factor_three",
+          "test_dirac_neutrinos_fail",
+          "test_e6_singlet_coupling",
+          "test_rival",
+          "test_two_component_theorem"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "1ce34a9a55127a4b6a28162803cd40815875c59d",
+    "message": "Prove mixed two-slot E6 generation and test signed pure vacua, Lorentz compatibility, free bending and Bell preparation",
+    "patch_chars": 123034,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/TWO_SLOTS.md",
+        "added_chars": 12878,
+        "topics": {
+          "spinor": 9,
+          "triplet": 1,
+          "gravity": 2
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/bending_chart.json",
+        "added_chars": 85,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/bending_chart.py",
+        "added_chars": 1142,
+        "topics": {},
+        "definitions": [
+          "chart",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/charge_channels.json",
+        "added_chars": 788,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/charge_channels.py",
+        "added_chars": 2220,
+        "topics": {
+          "spinor": 2
+        },
+        "definitions": [
+          "spectral",
+          "model",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/gauge_intersection.json",
+        "added_chars": 2903,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/gauge_intersection.py",
+        "added_chars": 2866,
+        "topics": {},
+        "definitions": [
+          "independent",
+          "restrict",
+          "dim",
+          "slice_of",
+          "fixed",
+          "comm",
+          "algebras",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/offline_pairs.json",
+        "added_chars": 6896,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/offline_pairs.py",
+        "added_chars": 2057,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/optical_graph.json",
+        "added_chars": 711,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/optical_graph.py",
+        "added_chars": 1202,
+        "topics": {},
+        "definitions": [
+          "inv",
+          "main"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/optical_shortcut.json",
+        "added_chars": 454,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/optical_shortcut.py",
+        "added_chars": 1232,
+        "topics": {},
+        "definitions": [
+          "lc",
+          "solve"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/plane_gravity.json",
+        "added_chars": 812,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/plane_gravity.py",
+        "added_chars": 2136,
+        "topics": {},
+        "definitions": [
+          "gauss",
+          "jet",
+          "test"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/small_seed.json",
+        "added_chars": 7098,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/small_seed.py",
+        "added_chars": 1396,
+        "topics": {},
+        "definitions": [
+          "point",
+          "span",
+          "jordan",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/spinor_selector.json",
+        "added_chars": 3583,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/spinor_selector.py",
+        "added_chars": 2891,
+        "topics": {
+          "spinor": 1
+        },
+        "definitions": [
+          "spin_basis",
+          "realify",
+          "bracket_dim",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/sum_network.json",
+        "added_chars": 3291,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/sum_network.py",
+        "added_chars": 1275,
+        "topics": {},
+        "definitions": [
+          "canon",
+          "step",
+          "solve"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/three_axes.json",
+        "added_chars": 160,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/three_axes.py",
+        "added_chars": 1872,
+        "topics": {},
+        "definitions": [
+          "kernel",
+          "split",
+          "common",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/two_seed.json",
+        "added_chars": 44866,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/two_seed.py",
+        "added_chars": 2415,
+        "topics": {
+          "spinor": 1
+        },
+        "definitions": [
+          "reduce_set",
+          "rotations",
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/vacuum_scan.json",
+        "added_chars": 1087,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/vacuum_scan.py",
+        "added_chars": 1605,
+        "topics": {
+          "spinor": 1
+        },
+        "definitions": [
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "f2dc480f976917eb1714df7aa12e0351a3f6ddbe",
+    "message": "Certify compact E6 density from one order-four gate, marked Clifford cuts, flavor restrictions and encoded route costs",
+    "patch_chars": 111066,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/ONE_GATE.md",
+        "added_chars": 11209,
+        "topics": {
+          "spinor": 4,
+          "Flavor": 1,
+          "flavor": 2
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cubic_rigidity.json",
+        "added_chars": 1589,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cubic_rigidity.py",
+        "added_chars": 3954,
+        "topics": {},
+        "definitions": [
+          "actions",
+          "product",
+          "rank",
+          "deriv",
+          "generators",
+          "sparse",
+          "cubic_eq",
+          "main"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/gate_family.json",
+        "added_chars": 1294,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/gate_family.py",
+        "added_chars": 1478,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/one_flow.json",
+        "added_chars": 25684,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/one_flow.py",
+        "added_chars": 1421,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/pentagon_cone.json",
+        "added_chars": 4814,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/pentagon_cone.py",
+        "added_chars": 2681,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/projected_spinor.json",
+        "added_chars": 2051,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/projected_spinor.py",
+        "added_chars": 1748,
+        "topics": {
+          "spinor": 2
+        },
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/reflection_gate.json",
+        "added_chars": 914,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/reflection_gate.py",
+        "added_chars": 1989,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/routed_memory.json",
+        "added_chars": 21793,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/routed_memory.py",
+        "added_chars": 2186,
+        "topics": {},
+        "definitions": [
+          "circuits",
+          "channel",
+          "budget"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/slice_flavor.json",
+        "added_chars": 14390,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/slice_flavor.py",
+        "added_chars": 1818,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "coords",
+          "matrix",
+          "test"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "173f0d60b63345e295157aebc0f23dc4a89d5d7e",
+    "message": "Separate spin and projective signs in a faithful Albert action, profile flavor and test lattice and encoded photon limits",
+    "patch_chars": 369627,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/SPIN_SIGN.md",
+        "added_chars": 9457,
+        "topics": {
+          "Spinor": 1,
+          "spinor": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/center_audit.json",
+        "added_chars": 175,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/center_audit.py",
+        "added_chars": 1836,
+        "topics": {},
+        "definitions": [
+          "audit"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cover_table.json",
+        "added_chars": 15872,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/encoded_route.json",
+        "added_chars": 7260,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/encoded_route.py",
+        "added_chars": 1933,
+        "topics": {},
+        "definitions": [
+          "verify",
+          "majority",
+          "main"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/exceptional_actions.json",
+        "added_chars": 15274,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/exceptional_actions.py",
+        "added_chars": 2257,
+        "topics": {},
+        "definitions": [
+          "q",
+          "bar",
+          "octmul",
+          "kernel",
+          "main",
+          "len_col"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/export_cover.py",
+        "added_chars": 570,
+        "topics": {},
+        "definitions": [
+          "mul"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/jordan_verify.json",
+        "added_chars": 30340,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/jordan_verify.py",
+        "added_chars": 2579,
+        "topics": {},
+        "definitions": [
+          "run_checks"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/link_texture.json",
+        "added_chars": 233121,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/link_texture.py",
+        "added_chars": 1902,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mass_pencil.json",
+        "added_chars": 16549,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mass_pencil.py",
+        "added_chars": 2935,
+        "topics": {},
+        "definitions": [
+          "F",
+          "run",
+          "profile"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/race_inputs.json",
+        "added_chars": 779,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/race_inputs.py",
+        "added_chars": 519,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "research/coherent_pencil_20261218/shift_closure.json",
+        "added_chars": 2212,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/shift_closure.py",
+        "added_chars": 1384,
+        "topics": {},
+        "definitions": [
+          "closure",
+          "cayley"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/signed_matrices.json",
+        "added_chars": 4895,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/signed_matrices.py",
+        "added_chars": 1835,
+        "topics": {},
+        "definitions": [
+          "generate",
+          "induced",
+          "pauli_test",
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "3b7737e33103e48cbd5bfc5ef6b71a854270bc3f",
+    "message": "Pass 13007 reserved: lepton source for the shared tensor-vector seesaw, fewer numbers, theta-bar at one and two loops, SO(10) link, origin of S and a (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 252,
+    "files": []
+  },
+  {
+    "sha": "fcdeab8c3f52a6385c57b0ada46897a3d979f4a3",
+    "message": "Verify light neutrino branch near 209 degrees, solve shared tensor extension and test ADM, cavity and signed group sectors",
+    "patch_chars": 181681,
+    "files": [
+      {
+        "path": "research/coherent_pencil_20261218/FIVE_TESTS.md",
+        "added_chars": 8053,
+        "topics": {
+          "flavor": 1,
+          "FLAVOR": 1
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/FLAVOR_WINDOW.md",
+        "added_chars": 7131,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/adm_probe.json",
+        "added_chars": 3181,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/adm_probe.py",
+        "added_chars": 3624,
+        "topics": {},
+        "definitions": [
+          "probe"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cavity_route.json",
+        "added_chars": 5080,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cavity_route.py",
+        "added_chars": 3074,
+        "topics": {},
+        "definitions": [
+          "response",
+          "evaluate"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/check_interior.py",
+        "added_chars": 1385,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cubic_clock.json",
+        "added_chars": 1297,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/cubic_clock.py",
+        "added_chars": 3240,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "cubic",
+          "grad",
+          "test",
+          "clock"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/direct_refit.py",
+        "added_chars": 1515,
+        "topics": {},
+        "definitions": [
+          "measure",
+          "integrate"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/export_frames.py",
+        "added_chars": 1100,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": []
+      },
+      {
+        "path": "research/coherent_pencil_20261218/flavor_frames.json",
+        "added_chars": 3666,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/geometry_link.json",
+        "added_chars": 2953,
+        "topics": {
+          "threshold": 9
+        }
+      },
+      {
+        "path": "research/coherent_pencil_20261218/geometry_link.py",
+        "added_chars": 1476,
+        "topics": {
+          "threshold": 1,
+          "flavor": 1
+        },
+        "definitions": [
+          "link"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/interior.json",
+        "added_chars": 11922,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/interior.py",
+        "added_chars": 1061,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "solve"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/inverse_tensor.json",
+        "added_chars": 66546,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/inverse_tensor.py",
+        "added_chars": 3843,
+        "topics": {},
+        "definitions": [
+          "cross",
+          "trace",
+          "invariant",
+          "angles",
+          "delta",
+          "shifts",
+          "solve",
+          "main"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/ivp_12.json",
+        "added_chars": 963,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/ivp_3.json",
+        "added_chars": 1687,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/ivp_window.py",
+        "added_chars": 1591,
+        "topics": {},
+        "definitions": [
+          "measure"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/joint_12.json",
+        "added_chars": 5236,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/joint_3.json",
+        "added_chars": 9165,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/joint_window.py",
+        "added_chars": 1211,
+        "topics": {},
+        "definitions": [
+          "measure",
+          "fit"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/little_groups.json",
+        "added_chars": 2090,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/little_groups.py",
+        "added_chars": 3013,
+        "topics": {},
+        "definitions": [
+          "little"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mass_window.json",
+        "added_chars": 2019,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/mass_window.py",
+        "added_chars": 1811,
+        "topics": {
+          "flavor": 1
+        },
+        "definitions": [
+          "obs",
+          "search"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/refit_3.json",
+        "added_chars": 2533,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/signed_branch.json",
+        "added_chars": 2729,
+        "topics": {}
+      },
+      {
+        "path": "research/coherent_pencil_20261218/signed_branch.py",
+        "added_chars": 1851,
+        "topics": {},
+        "definitions": [
+          "key",
+          "char",
+          "perm",
+          "dual"
+        ]
+      },
+      {
+        "path": "research/coherent_pencil_20261218/verify_followup.py",
+        "added_chars": 1862,
+        "topics": {
+          "gravity": 1
+        },
+        "definitions": [
+          "data",
+          "Results"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "c71c00af3b1fe6d9e522184bb1c0dc9d3ec069a7",
+    "message": "Pass 13006: one tensor and one vector shared by the up and down heavy-partner matrices (universal seesaw, SO(3) families, form of Chang-Keung hep-ph/0312139) fit all ten quark flavour numbers with nine, chi2 0.01, while none of 60 random data sets gets below 1; the strict lepton version is excluded; the 1968 relation would not be significant if found by search (19 percent); top mass prediction 172.49 or 172.90 +- 0.33\n\nStaged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 254465,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 58,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13006_ROUND.md",
+        "added_chars": 5635,
+        "topics": {
+          "flavour": 3,
+          "strong CP": 2
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 342,
+        "topics": {
+          "flavour": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13006_control.py",
+        "added_chars": 928,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13006_exact_top.py",
+        "added_chars": 1033,
+        "topics": {},
+        "definitions": [
+          "job"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_interference.py",
+        "added_chars": 6799,
+        "topics": {
+          "threshold": 1
+        },
+        "definitions": [
+          "phi"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_lepton.py",
+        "added_chars": 3148,
+        "topics": {},
+        "definitions": [
+          "oe",
+          "rot",
+          "ang",
+          "dl",
+          "sols"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_predict.py",
+        "added_chars": 2769,
+        "topics": {},
+        "definitions": [
+          "vals",
+          "loo"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_shared.py",
+        "added_chars": 3124,
+        "topics": {},
+        "definitions": [
+          "herm",
+          "eig",
+          "obsq",
+          "build",
+          "fq",
+          "one"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_shared2.py",
+        "added_chars": 2212,
+        "topics": {},
+        "definitions": [
+          "run"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_shared_lepton.py",
+        "added_chars": 2827,
+        "topics": {},
+        "definitions": [
+          "lepton",
+          "pmns"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_shared_nu.py",
+        "added_chars": 2523,
+        "topics": {},
+        "definitions": [
+          "nu",
+          "job"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13006_sum.py",
+        "added_chars": 877,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13006_texture.py",
+        "added_chars": 8687,
+        "topics": {},
+        "definitions": [
+          "canon",
+          "enum",
+          "perm",
+          "target",
+          "mats",
+          "res",
+          "basis",
+          "resjac",
+          "fit"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_control.json",
+        "added_chars": 10284,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_exact_top.json",
+        "added_chars": 2698,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_interference.json",
+        "added_chars": 2059,
+        "topics": {
+          "threshold": 1
+        }
+      },
+      {
+        "path": "data/toe_pass13006_lepton.json",
+        "added_chars": 425,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_predict.json",
+        "added_chars": 2353,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_seesaw_control.json",
+        "added_chars": 2549,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_seesaw_control21.json",
+        "added_chars": 5125,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_seesaw_zero.json",
+        "added_chars": 66502,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_shared_00.json",
+        "added_chars": 1714,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_shared_01.json",
+        "added_chars": 6831,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_shared_10.json",
+        "added_chars": 6800,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_shared_11.json",
+        "added_chars": 4815,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_shared_lepton.json",
+        "added_chars": 1410,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_shared_nu.json",
+        "added_chars": 17063,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_sum.json",
+        "added_chars": 1109,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13006_texture_0_2.json",
+        "added_chars": 69130,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13006.py",
+        "added_chars": 1275,
+        "topics": {},
+        "definitions": [
+          "load",
+          "test_shared_seesaw_fit_recomputed",
+          "test_all_parameters_needed",
+          "test_control",
+          "test_leptons_fail",
+          "test_textures",
+          "test_search_control"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "373864b1762af1d57df10bf4db864366dd6dce4f",
+    "message": "Pass 13006 reserved: information structure of flavour - no-interference rule, texture search with trial control, quark-lepton phase, delta-Sigma-cosmology joint test, top mass error budget (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 291,
+    "files": []
+  },
+  {
+    "sha": "087976b7086c7efc90ac66309bb1270e60f2166b",
+    "message": "Pass 13005: fair race of flavour rules - |Vus| = sqrt(md/ms) (Bayes factor 254) and alpha = 90 degrees (23) beat the CP2 flux rule (12); quarks alone still allow equal sizes and an exact right angle in version 12; with two free neutrino phases version 3 fits at chi2 9.5 for 7 including delta_CP, forbids delta 60 to 150 degrees and ties delta 180 to 210 degrees to a neutrino mass sum of 102 to 107 meV\n\nStaged via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 148858,
+    "files": [
+      {
+        "path": "analysis/CLAUDE_TRACK_FRONT_PAGE.md",
+        "added_chars": 6203,
+        "topics": {
+          "gravity": 1,
+          "anomaly": 3,
+          "strong-CP": 1,
+          "flavour": 1
+        }
+      },
+      {
+        "path": "analysis/CP2_PREDICTIONS.md",
+        "added_chars": 323,
+        "topics": {}
+      },
+      {
+        "path": "analysis/PASS13005_ROUND.md",
+        "added_chars": 5064,
+        "topics": {
+          "flavour": 3,
+          "Flavour": 1
+        }
+      },
+      {
+        "path": "analysis/TOE_DECISION_TABLE.md",
+        "added_chars": 383,
+        "topics": {
+          "flavour": 1
+        }
+      },
+      {
+        "path": "analysis/build_toe_status.py",
+        "added_chars": 72,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13005_common.py",
+        "added_chars": 1712,
+        "topics": {
+          "threshold": 1
+        },
+        "definitions": [
+          "ddelta",
+          "flux",
+          "base"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13005_nuphase.py",
+        "added_chars": 4121,
+        "topics": {},
+        "definitions": [
+          "obs",
+          "line"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13005_pair.py",
+        "added_chars": 648,
+        "topics": {},
+        "definitions": [
+          "shape"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13005_phase.py",
+        "added_chars": 2373,
+        "topics": {},
+        "definitions": [
+          "args",
+          "res"
+        ]
+      },
+      {
+        "path": "analysis/toe_pass13005_pull.py",
+        "added_chars": 1827,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13005_quark.py",
+        "added_chars": 1777,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13005_quarkonly.py",
+        "added_chars": 2113,
+        "topics": {},
+        "definitions": []
+      },
+      {
+        "path": "analysis/toe_pass13005_race.py",
+        "added_chars": 4828,
+        "topics": {},
+        "definitions": [
+          "ckm",
+          "phase_rule",
+          "size_rule"
+        ]
+      },
+      {
+        "path": "analysis/toe_status.json",
+        "added_chars": 23,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_12_both.json",
+        "added_chars": 15363,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_12_real.json",
+        "added_chars": 502,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_12_three.json",
+        "added_chars": 3825,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_12_two.json",
+        "added_chars": 5999,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_3_both.json",
+        "added_chars": 12959,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_3_real.json",
+        "added_chars": 500,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_3_three.json",
+        "added_chars": 3819,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_phase_3_two.json",
+        "added_chars": 4896,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_pull_12.json",
+        "added_chars": 1845,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_pull_12pair.json",
+        "added_chars": 1847,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_pull_3.json",
+        "added_chars": 1839,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quark_0.json",
+        "added_chars": 717,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quark_11.json",
+        "added_chars": 716,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quark_12.json",
+        "added_chars": 719,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quark_3.json",
+        "added_chars": 714,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quark_4.json",
+        "added_chars": 719,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quark_8.json",
+        "added_chars": 714,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quarkonly_0.json",
+        "added_chars": 5369,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quarkonly_11.json",
+        "added_chars": 5438,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quarkonly_12.json",
+        "added_chars": 5428,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quarkonly_3.json",
+        "added_chars": 5403,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quarkonly_4.json",
+        "added_chars": 5403,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_quarkonly_8.json",
+        "added_chars": 5397,
+        "topics": {}
+      },
+      {
+        "path": "data/toe_pass13005_race.json",
+        "added_chars": 2583,
+        "topics": {}
+      },
+      {
+        "path": "tests/test_toe_pass13005.py",
+        "added_chars": 882,
+        "topics": {},
+        "definitions": [
+          "load",
+          "test_race",
+          "test_quarks_alone",
+          "test_all_rules_give_similar_gamma",
+          "test_phases_repair",
+          "test_delta_sum_link"
+        ]
+      }
+    ]
+  },
+  {
+    "sha": "32e445107616ad714c75d4d4e81b5566f7dd9454",
+    "message": "Pass 13005 reserved: fair comparison with rival flavour relations, neutrino phase, quark flux rule alone, top mass update (Claude track). Empty commit via shell git.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "patch_chars": 224,
+    "files": []
+  }
+]
