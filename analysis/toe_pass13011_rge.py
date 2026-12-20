@@ -12,6 +12,7 @@ def gauge(L):   # one-loop couplings squared as functions of ln mu; partners cou
     g3, g2, gX = GV["g3"]**2, GV["g2"]**2, 1 / (1 / GV["gY"]**2 - 1 / GV["g2"]**2); t0 = math.log(VP); t1 = math.log(1e14)
     def f(g, b, B): return lambda t: 1 / (1 / g - 2 * (b * (t - t0) + B * max(t - t1, 0)) / P16)
     return f(g3, -7 + 2/3, 2.), f(g2, -19/6, 0.), f(gX, 3 + 16/9, 5.)
+AE = [.5, -1.5]   # lepton doublet leg: own partner, neutrino partner (E singlet).  Changed in Pass 13012 for a heavy lepton doublet
 class Run:
     def __init__(s, x, M, L, hmax=1.5, nu=None):
         """x = dict of couplings at L, M = dict of Hermitian partner matrices at L (GeV); nu = (x_n, masses of the neutrino partners, real matrix of their family directions) adds their effect on the lepton doublet.  Returns light Yukawa matrices at v' (top-type with the full seesaw formula)."""
@@ -26,7 +27,7 @@ class Run:
         def rhs(t, X, m, C):
             a3, a2, aX = (g(t) for g in s.g); K = {f: X[f] @ X[f].conj().T for f in f_}; Kn = nu[0]**2 * (nu[2] * (np.log(nu[1]) < t + 1e-9)) @ nu[2].T if nu else 0.; T = sum(NC[f] * np.trace(K[f]).real for f in f_) + (np.trace(Kn) if nu else 0.); dX, dm, dC = {}, {}, {}
             for f in f_:
-                o = {"u": "d", "d": "u"}.get(f); a = K[f] / 2 - 1.5 * (K[o] if o in K else Kn if f == 'e' else 0.); q = X[f].conj().T @ X[f]; Gx = 6 * C3[f] * a3 + 9/4 * a2 + 3 * (XQ[f]**2 + XF[f]**2) * aX
+                o = {"u": "d", "d": "u"}.get(f); a = K[f] / 2 - 1.5 * K[o] if o in K else AE[0] * K[f] + AE[1] * Kn if f == 'e' else K[f] / 2; q = X[f].conj().T @ X[f]; Gx = 6 * C3[f] * a3 + 9/4 * a2 + 3 * (XQ[f]**2 + XF[f]**2) * aX
                 dX[f] = (a @ X[f] + X[f] @ q + (T - Gx) * X[f]) / P16; dm[f] = (q @ m[f] + m[f] @ q - 6 * (C3[f] * a3 + XF[f]**2 * aX) * m[f]) / P16
                 dC[f] = (a @ C[f] + C[f] @ a + (2 * T - 6 * C3[f] * a3 - 9/2 * a2 - 6 * (XQ[f]**2 + .25) * aX) * C[f]) / P16
             return dX, dm, dC
