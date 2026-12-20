@@ -1,0 +1,88 @@
+{
+  "chirality_pairs": 56,
+  "oriented": 48,
+  "spectrum": [
+    -0.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    8.0,
+    8.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    12.0,
+    18.0,
+    18.0,
+    18.0,
+    18.0
+  ],
+  "tests": [
+    {
+      "label": "equal",
+      "hits": 128,
+      "distinct": 47,
+      "zero": 128,
+      "median_infidelity": 5.551115123125783e-16,
+      "max_energy": 3.412847305878784e-14
+    },
+    {
+      "label": "varied",
+      "hits": 124,
+      "distinct": 43,
+      "zero": 124,
+      "median_infidelity": 8.881784197001252e-16,
+      "max_energy": 0.354767881011212
+    },
+    {
+      "label": "no_axis",
+      "hits": 0,
+      "distinct": 0,
+      "zero": 128,
+      "median_infidelity": 0.2951183244532902,
+      "max_energy": 1.6323450319130452e-14
+    },
+    {
+      "label": "chirality_instead",
+      "hits": 66,
+      "distinct": 38,
+      "zero": 128,
+      "median_infidelity": 6.161737786669619e-15,
+      "max_energy": 3.0108560871409694e-14
+    },
+    {
+      "label": "no_component",
+      "hits": 52,
+      "distinct": 32,
+      "zero": 128,
+      "median_infidelity": 0.4999999873375859,
+      "max_energy": 2.1557866116069098e-14
+    },
+    {
+      "label": "no_cubic",
+      "hits": 64,
+      "distinct": 33,
+      "zero": 126,
+      "median_infidelity": 0.23735903220003157,
+      "max_energy": 0.5000000000000048
+    }
+  ]
+}
