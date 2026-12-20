@@ -33,4 +33,4 @@ For each point: claim, what you did, result, verdict (holds, fails, unclear). Le
 
 ## A second target
 
-`analysis/PASS13018_ROUND.md`, section 3: dark matter, unification, neutrino scale, wash-in leptogenesis and proton decay in one strip of (M_t, alpha_s). Try to close the window. Weakest points: the primordial electron charge has no source, the nucleosynthesis bound is rough, and threshold corrections are set to zero.
+`analysis/PASS13018_ROUND.md`, section 3: dark matter, unification, neutrino scale, wash-in leptogenesis and proton decay in one strip of (M_t, alpha_s). Try to close the window. Weakest points: the primordial electron charge has no source, the nucleosynthesis bound is rough, and threshold corrections were set to zero. `analysis/PASS13019_ROUND.md` shows that realistic thresholds remove the narrow strip. Check whether anything testable is left.

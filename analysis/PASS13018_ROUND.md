@@ -1,5 +1,7 @@
 # Pass 13018 — Dark matter, unification, neutrino scale and proton decay meet in one strip
 
+> **Correction (Pass 13019):** the narrow strip and the lifetime range of section 3 hold only without thresholds at the unification scale. With realistic ones the proton lifetime has a median of 2 to 7·10^35 years and a chance of 26 to 44% to be within Hyper-K reach.
+
 Claude track. Scripts `analysis/toe_pass13018_{theta,dark,dark10,window,strip}.py`, `research/flavour_check/gamma_power.py`, data `data/toe_pass13018_*.json`, test `tests/test_toe_pass13018.py`.
 
 ## 1. Strong CP: the open estimate is now a calculation

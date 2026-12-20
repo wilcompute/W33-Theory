@@ -37,3 +37,5 @@ Unchanged table. delta_CP = 180° holds only if a dimension-5 lepton coupling is
 ## Addition 4 of 2026-12-20 (Pass 13018)
 
 Unchanged table. The row on proton decay holds for the model without dark matter. **With one extra 10 as dark matter and exact unification the prediction is the opposite:** proton lifetime 2.4·10^34 to 2·10^35 years in e+ pi0, M_t = 172.6 + 0.37 (alpha_s − 0.118)/0.0009 GeV, dark matter at 1.1 TeV.
+
+**Correction (Pass 13019):** addition 4 assumes zero thresholds at the unification scale. With realistic thresholds the proton lifetime is 4·10^34 to 4·10^37 years (68% range, depending on the assumption) and M_t is not tied to alpha_s more closely than before.
