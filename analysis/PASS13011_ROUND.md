@@ -1,5 +1,7 @@
 # Pass 13011 — The factor 3 survives the full running, and one direction explains up, down and lepton
 
+> **Correction (Pass 13013):** with complete SO(10) multiplets the limit on the down coupling is about 1.0, not 0.7.
+
 > **Correction (Pass 13012):** partners in the 16 (sections 4 to 6) would need an extra SU(2) that becomes strongly coupled below the partner masses. That reading is excluded. The fits and the charge patterns stand; their origin is different.
 
 Claude track. Scripts `analysis/toe_pass13011_*.py`, data `data/toe_pass13011_*.json`, test `tests/test_toe_pass13011.py`. Predictions with limits: [FLAVOUR_PREDICTION_SHEET.md](FLAVOUR_PREDICTION_SHEET.md).

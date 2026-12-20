@@ -1,5 +1,7 @@
 # Pass 13012 — Why the arrow skips up quarks: one real multiplet cannot carry it
 
+> **Correction (Pass 13013):** a pair of 10s does not carry a singlet arrow to the light masses; they are symmetric for any number of 10s. Section 3 holds for U and N only. The loop factors of section 4 used partial multiplets; with complete ones and no lepton arrow the couplings can be exactly equal.
+
 Claude track. Scripts `analysis/toe_pass13012_*.py`, data `data/toe_pass13012_*.json`, test `tests/test_toe_pass13012.py`.
 
 ## 1. Correction: the heavy partners are not in the 16

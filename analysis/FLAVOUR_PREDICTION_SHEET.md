@@ -21,3 +21,7 @@ Notes.
 - gamma is the sharpest test. The other quark angles follow from it and \|V_us\| partly through unitarity, so they are not independent.
 - delta_CP additionally assumes a real neutrino matrix.
 - The proton and EDM rows are orders of magnitude.
+
+## Addition of 2026-12-20 (Pass 13013)
+
+The table above is unchanged. Its delta_CP row holds only if charged leptons carry the vector. SO(10) with one 10 per family forbids that (PASS13013_ROUND.md). In that version **delta_CP = 180°** (or 0°, disfavoured now). A measurement decides between the versions: 180° against 196° to 198° or 213° to 215°.
