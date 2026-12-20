@@ -34,3 +34,7 @@ For each point: claim, what you did, result, verdict (holds, fails, unclear). Le
 ## A second target
 
 `analysis/PASS13018_ROUND.md`, section 3: dark matter, unification, neutrino scale, wash-in leptogenesis and proton decay in one strip of (M_t, alpha_s). Try to close the window. Weakest points: the primordial electron charge has no source, the nucleosynthesis bound is rough, and threshold corrections were set to zero. `analysis/PASS13019_ROUND.md` shows that realistic thresholds remove the narrow strip. Check whether anything testable is left.
+
+## Universality
+
+The strong CP result needs family-universal couplings to about 3 parts in 10 000 (`analysis/PASS13021_ROUND.md`, section 3). What protects this against higher-dimensional operators? If nothing does, the strong CP claim fails.
