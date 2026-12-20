@@ -6,7 +6,7 @@
    The quartic |H|^2|H'|^2 also enters below thresholds; it is ~0 in Higgs Parity and dropped.
  F legs cancel in X M^-1 X^+; what breaks the old relation is the doublet leg: partners of different families decouple at different scales."""
 from toe_pass13007_joint import *
-VP = 9e10; GV = dict(g3=.627, g2=.561, gY=.407)     # SM couplings at v' (trajectory of Pass 12976)
+VP = float(os.environ.get('TOE_VP', 9e10)); _l = math.log(VP / 9e10) / (8 * math.pi**2); GV = {k: 1 / math.sqrt(1 / g**2 - b * _l) for k, g, b in (('g3', .627, -7), ('g2', .561, -19/6), ('gY', .407, 41/6))}     # SM couplings at v' (trajectory of Pass 12976)
 P16 = 16 * math.pi**2; XF = dict(u=2/3, d=-1/3, e=-1.); C3 = dict(u=4/3, d=4/3, e=0.); XQ = dict(u=1/6, d=1/6, e=-.5); NC = dict(u=3, d=3, e=1)
 def gauge(L):   # one-loop couplings squared as functions of ln mu; partners counted above a typical 1e14
     g3, g2, gX = GV["g3"]**2, GV["g2"]**2, 1 / (1 / GV["gY"]**2 - 1 / GV["g2"]**2); t0 = math.log(VP); t1 = math.log(1e14)

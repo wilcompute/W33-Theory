@@ -3,7 +3,7 @@
  Parts: scan | lepton | predict"""
 from toe_pass13011_rge import *
 from toe_pass13007_predict import angs
-YT = .5108; YB = .5108 * Y["b"] / Y["t"]    # y_t from the 2026 top mass; m_b/m_t from the tables
+YT = .5108 * Y['t'] / 0.535439 if 'TOE_VP' in os.environ else .5108; YB = .5108 * Y["b"] / Y["t"]    # y_t from the 2026 top mass; m_b/m_t from the tables
 P0 = X0; LG = [math.log(Y[k]) for k in "uct"]
 def unpack(y): M = np.exp(y[:3]); s = M[0]; return M, sh(y[3]) * s, sh(y[4:7]) * s, math.exp(y[7])
 def mats(y, sg): M, mu, A, r = unpack(y); S = M * np.array([1, sg[0], sg[1]]); return S, dict(u=np.diag(S), d=r * herm(S + mu, A))
