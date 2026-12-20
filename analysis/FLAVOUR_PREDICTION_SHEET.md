@@ -1,0 +1,23 @@
+# Flavour model: predictions and limits
+
+Frozen 2026-12-20 (Pass 13011). Change only with a new dated version below; keep the old one.
+
+**Model.** Light masses are the inverse of heavy partner matrices at 10^16 to 10^17 GeV:
+M_u = S, M_d = r(S + mu_d + i[A]x), M_e = r(3S + mu_e + i[A]x), S real symmetric, A one real family vector; neutrino matrix real; Higgs Parity at v' of about 9·10^10 GeV.
+
+| quantity | prediction | model fails if measured (3 sigma) | today | source of the decision |
+|---|---|---|---|---|
+| gamma (CKM) | 63.3° ± 0.6° | outside 61.5° to 65.1° | 63.2° +2.3 −2.2 | LHCb Upgrade, Belle II |
+| alpha (CKM) | 93.3° ± 0.4° | outside 92.1° to 94.5° | consistent | Belle II |
+| beta (CKM) | 23.4° ± 0.6° | outside 21.6° to 25.2° | consistent | LHCb, Belle II |
+| \|V_us\| from masses, \|V_ub\|, \|V_cb\| | 0.2200 ± 0.0025 (down coupling 0.4 to 0.7) | outside 0.2125 to 0.2275 | 0.2252 | lattice m_d/m_s |
+| top mass | 172.2 to 172.7, ± 0.33 GeV | below 171.2 or above 173.7 | 172.60 ± 0.27 | HL-LHC, e+e− collider |
+| delta_CP (leptons) | 196° to 198° or 213° to 215° | none of the eight solutions (these two, 145–148, 161–163, 331–334, 346–349, 10–13, 27–30) | allowed | DUNE, Hyper-K |
+| neutron EDM from theta | below about 10^−28 e cm | a theta-type signal above that | below 1.8·10^−26 | nEDM experiments |
+| proton decay | none at Hyper-K | any signal there | none | Hyper-K |
+
+Notes.
+- gamma, alpha, beta are for the branch selected by the measured \|V_us\|. Errors include input masses and the range of couplings. They do not include an error for higher-loop running.
+- gamma is the sharpest test. The other quark angles follow from it and \|V_us\| partly through unitarity, so they are not independent.
+- delta_CP additionally assumes a real neutrino matrix.
+- The proton and EDM rows are orders of magnitude.

@@ -1,5 +1,7 @@
 # Pass 13010 — The baryon asymmetry is harder than estimated, but it is now tied to the top mass
 
+> **Correction (Pass 13011):** section 2 is wrong. The couplings were run with QCD only. With their own damping included the asymmetry allows M_t up to about 172.47 GeV, so there is no tension with the top mass.
+
 Claude track. Scripts `analysis/toe_pass13010_*.py`, data `data/toe_pass13010_*.json`, test `tests/test_toe_pass13010.py`.
 
 ## 1. Correction to Pass 13009
