@@ -33,3 +33,7 @@ Unchanged table. Two refinements: gamma = 63.8° ± 0.3° in the joint fit with 
 ## Addition 3 of 2026-12-20 (Pass 13016)
 
 Unchanged table. delta_CP = 180° holds only if a dimension-5 lepton coupling is absent; its natural size (2 to 6%) moves it by about 10 to 30°. An independent program gives gamma = 64.0° ± 0.4°, inside the frozen range.
+
+## Addition 4 of 2026-12-20 (Pass 13018)
+
+Unchanged table. The row on proton decay holds for the model without dark matter. **With one extra 10 as dark matter and exact unification the prediction is the opposite:** proton lifetime 2.4·10^34 to 2·10^35 years in e+ pi0, M_t = 172.6 + 0.37 (alpha_s − 0.118)/0.0009 GeV, dark matter at 1.1 TeV.

@@ -20,7 +20,7 @@ Please try to break `flavour_note.pdf` (source `flavour_note.tex`) in this folde
 
 7. Does any operator allowed by the symmetries spoil the form of M_D (a symmetric arrow term, aaᵀ, S²)? How large may each be?
 8. Is the hierarchy between S and r (10⁻⁴) stable against loops?
-9. **Strong CP (new section 5 of the draft).** We claim that family-universal couplings and Hermitian partner masses make the whole two-loop result of arXiv:2109.01630, eq. 12, vanish. Check the traces. Then check our estimate for the crossed diagrams with one U and one Q partner, where we used simplified loop functions. Is a suppression (v'/M_U2)^2 really there? This is the point where an error would kill the model.
+9. **Strong CP (new section 5 of the draft).** We claim that family-universal couplings and Hermitian partner masses make the whole two-loop result of arXiv:2109.01630, eq. 12, vanish. Check the traces. Then check the crossed diagrams with one U and one Q partner: the momentum routing, the integral in `analysis/toe_pass13018_theta.py` and the claim that they vanish for M_Q = M_U. Are gauge-boson diagrams with the same flavour structure larger? This is the point where an error would kill the model.
 10. Does the light lepton doublet of the third family violate universality or anything else that is measured?
 
 ## Known weak points, no need to report
@@ -30,3 +30,7 @@ The factor 3, the unit coefficient and k = 0.85 are not derived. No vacuum poten
 ## Format
 
 For each point: claim, what you did, result, verdict (holds, fails, unclear). Lead with anything that fails.
+
+## A second target
+
+`analysis/PASS13018_ROUND.md`, section 3: dark matter, unification, neutrino scale, wash-in leptogenesis and proton decay in one strip of (M_t, alpha_s). Try to close the window. Weakest points: the primordial electron charge has no source, the nucleosynthesis bound is rough, and threshold corrections are set to zero.
