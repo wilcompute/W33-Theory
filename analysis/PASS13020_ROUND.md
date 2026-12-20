@@ -57,3 +57,8 @@ Flat from 0.5 to 0.9. The gauge value is allowed and **not preferred**. The hint
 ## 5. Handedness and the parallel track's wall
 
 Their wall separates a left-type and a right-type vacuum. With section 2, phi has opposite sign on the two sides, so the light would be twisted oppositely. In this cosmology the temperature (4·10⁵ GeV) never reaches the parity scale, so no such walls form after inflation and one sign fills the universe. Their optical model was not found to contain a term that selects the sign by itself.
+
+## 6. Results of the parallel track that bear on this (f26af2607)
+
+- [WALL_LIMITS.md](../research/coherent_pencil_20261218/WALL_LIMITS.md): the hot-plasma source of Pass 13019 (phidot/f of about 900 GeV) needs the field to turn by at least 4·10⁹ radians for one e-fold, about 4·10¹⁰ for ten. **So twisting the light after reheating is not realistic.** Only production before the plasma remains (section 2, about 10⁴ f).
+- [RULINGS_AND_FLAVOUR.md](../research/coherent_pencil_20261218/RULINGS_AND_FLAVOUR.md): they replayed the Pass 13014 fit with a cubic pseudovector as the arrow. It reproduces the fit but is only a new parametrization. Replacing the symmetric arrow by simpler vectors fails (χ² about 3120).
