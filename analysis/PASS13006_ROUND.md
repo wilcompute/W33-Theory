@@ -19,7 +19,7 @@ This is what SO(3) families with spontaneously broken CP allow at lowest order. 
 | up direct, down heavy | 1299 |
 | both light matrices directly | 2744 |
 
-- **None of the 9 can be dropped:** setting any of them to zero gives χ² > 1500.
+- **Setting S1, S2, a1, a2, a3 or mu_d to zero gives χ² > 1500.** *Corrected in Pass 13007: k_u = 0 had not been tested. It gives χ² 1.5, so one number can be dropped.*
 - **Control:** 60 random CKM matrices with the real masses. None gives χ² < 1, one gives 2.6, the rest > 7. So chance is below about 2% for one version and a few per cent after four versions. The random matrix that came closest had |V_us| = 0.2245: the model effectively contains the 1968 relation.
 - **Exact top mass formula:** the seesaw limit is not valid for the top. Using the exact light states moves only one eigenvalue; χ² stays 0.01 for x/y_t from 1.01 to 3.
 
