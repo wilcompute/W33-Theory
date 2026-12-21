@@ -1,0 +1,36 @@
+{
+ "K_spectrum": [
+  -1.0,
+  -1.0,
+  -1.0,
+  -1.0,
+  -1.0,
+  -1.0,
+  -1.0,
+  -1.0,
+  -1.0,
+  3.0,
+  3.0,
+  3.0
+ ],
+ "a1=0 at=0 rot=60": {
+  "unitary": true,
+  "second_singular": 0.2948176362558729,
+  "half_periods": {
+   "u": "v",
+   "v": "uv"
+  },
+  "commutator_with_K": 9.177321373036202e-15,
+  "normalises_qutrit_x_halfperiods": true
+ },
+ "a1=0 at=0 rot=120": {
+  "unitary": true,
+  "second_singular": 0.29481763625587326,
+  "half_periods": {
+   "u": "uv",
+   "v": "u"
+  },
+  "commutator_with_K": 1.0020339420032733e-14,
+  "normalises_qutrit_x_halfperiods": true
+ }
+}

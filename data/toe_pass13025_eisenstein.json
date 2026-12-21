@@ -1,0 +1,81 @@
+{
+ "(1, 1)": {
+  "vertices": 3,
+  "faces": 1,
+  "edges": 9,
+  "rotation_group": 6,
+  "order_profile": {
+   "1": 1,
+   "2": 3,
+   "3": 2
+  },
+  "ring_units": 2
+ },
+ "(2, 1)": {
+  "vertices": 7,
+  "faces": 14,
+  "edges": 21,
+  "rotation_group": 42,
+  "order_profile": {
+   "1": 1,
+   "2": 7,
+   "3": 14,
+   "6": 14,
+   "7": 6
+  },
+  "ring_units": 6
+ },
+ "(3, 0)": {
+  "vertices": 9,
+  "faces": 18,
+  "edges": 27,
+  "rotation_group": 54,
+  "order_profile": {
+   "1": 1,
+   "2": 9,
+   "3": 26,
+   "6": 18
+  },
+  "ring_units": 6
+ },
+ "(2, 2)": {
+  "vertices": 12,
+  "faces": 24,
+  "edges": 36,
+  "rotation_group": 72,
+  "order_profile": {
+   "1": 1,
+   "2": 15,
+   "3": 26,
+   "6": 30
+  },
+  "ring_units": 6
+ },
+ "csaszar_isomorphic_to_(2,1)": true,
+ "repo_csaszar_aut": 42,
+ "G162_mod_phase_order_profile": {
+  "1": 1,
+  "2": 9,
+  "3": 26,
+  "6": 18
+ },
+ "U60_on_F3^2": [
+  [
+   0,
+   2
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "U60_charpoly_(trace,det)_mod3": [
+  1,
+  1
+ ],
+ "zeta_charpoly_(trace,det)": [
+  1,
+  1
+ ],
+ "profiles_match_(3,0)": true
+}
