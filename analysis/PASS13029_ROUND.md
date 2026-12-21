@@ -78,3 +78,5 @@ charge provides, and neutral partners on a clock orbit realise it. Remaining ass
 - the winding mediator.
 
 This is not a theory of everything.
+
+**Correction (Pass 13034):** the clock translation that commutes with the 120-degree rotation is the sqrt(-3) translation (the vortex direction), not x -> x+1/3; the fit results here are basis-independent. See [Pass 13034](PASS13034_ROUND.md).
