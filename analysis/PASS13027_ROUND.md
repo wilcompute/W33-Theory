@@ -77,3 +77,5 @@ running outside the repository.
 - **Wilson line:** explicit (centre of SU(2)_L) and consistent with all selection rules.
 
 This is not a theory of everything.
+
+**Correction (Pass 13028):** the three-plane partners of section 1 cannot couple universally to flux families (invariant coupling rank at most 1); see [Pass 13028](PASS13028_ROUND.md).
