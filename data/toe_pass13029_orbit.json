@@ -1,0 +1,50 @@
+{
+ "generic_point": {
+  "offdiag": 3.756305933051333e-16,
+  "profile": [
+   0.23657268691702255,
+   0.870112324585126,
+   0.7107386598350487
+  ]
+ },
+ "equal_first_two": {
+  "mismatch": 0.0,
+  "z0": [
+   0.09166666666666666,
+   0.6666666666666666
+  ],
+  "profile": [
+   1.0,
+   1.0,
+   0.24810852799281477
+  ],
+  "offdiag": 3.3765426934648243e-16
+ },
+ "circulant_offdiag_in_Fourier": 3.480187009880806e-16,
+ "composite_multiplicities": {
+  "chi(D)=1, chi(R)=1": {
+   "in_S2": 1,
+   "in_Lambda2": 0
+  },
+  "chi(D)=1, chi(R)=-1": {
+   "in_S2": 0,
+   "in_Lambda2": 0
+  },
+  "chi(D)=(-0.5+0.866j), chi(R)=1": {
+   "in_S2": 1,
+   "in_Lambda2": 0
+  },
+  "chi(D)=(-0.5+0.866j), chi(R)=-1": {
+   "in_S2": 0,
+   "in_Lambda2": 1
+  },
+  "chi(D)=(-0.5-0.866j), chi(R)=1": {
+   "in_S2": 0,
+   "in_Lambda2": 0
+  },
+  "chi(D)=(-0.5-0.866j), chi(R)=-1": {
+   "in_S2": 0,
+   "in_Lambda2": 0
+  }
+ }
+}

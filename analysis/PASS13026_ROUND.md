@@ -62,3 +62,5 @@ The factor-3 operator now has a geometric meaning: a covering projector, with D 
 Csaszar/Szilassi pair and our nine-point map are explicit siblings: F7 with two Fano planes, versus AG(2,3) with a rotation-fixed
 parallel class. Localized neutral partners are excluded. Open: charged up-type partners, and why the K self-term vanishes. This is not a
 theory of everything.
+
+**Revised (Pass 13029):** section 4 tested equal couplings. Strong CP only needs couplings aligned with the partner masses, and neutral partners on an orbit of the clock translation give exactly aligned couplings; see [Pass 13029](PASS13029_ROUND.md).
