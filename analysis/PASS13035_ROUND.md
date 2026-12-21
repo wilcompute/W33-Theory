@@ -66,3 +66,4 @@ the vortex (√−3) basis as that basis, the numbers of Pass 13029 apply unchan
 
 New tension, found this pass: the Z2 Wilson line behind the factor-3 operator cannot coexist with the hexagonal rotation. The factor 3
 needs a rotation-compatible origin. This is not a theory of everything.
+See [Pass 13036](PASS13036_ROUND.md): the conflict has a rotation-compatible way out through the half-period twirl (all three characters at once).

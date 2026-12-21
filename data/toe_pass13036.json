@@ -1,0 +1,279 @@
+{
+ "invariant_subgroups": {
+  "2": {
+   "subgroups": 3,
+   "rotation_invariant": 0,
+   "twirl_factor": 1,
+   "examples": []
+  },
+  "3": {
+   "subgroups": 4,
+   "rotation_invariant": 1,
+   "twirl_factor": 2,
+   "examples": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   ]
+  },
+  "4": {
+   "subgroups": 7,
+   "rotation_invariant": 1,
+   "twirl_factor": 3,
+   "examples": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   ]
+  },
+  "5": {
+   "subgroups": 6,
+   "rotation_invariant": 0,
+   "twirl_factor": 4,
+   "examples": []
+  },
+  "6": {
+   "subgroups": 12,
+   "rotation_invariant": 0,
+   "twirl_factor": 5,
+   "examples": []
+  },
+  "7": {
+   "subgroups": 8,
+   "rotation_invariant": 2,
+   "twirl_factor": 6,
+   "examples": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   ]
+  },
+  "8": {
+   "subgroups": 15,
+   "rotation_invariant": 0,
+   "twirl_factor": 7,
+   "examples": []
+  },
+  "9": {
+   "subgroups": 13,
+   "rotation_invariant": 1,
+   "twirl_factor": 8,
+   "examples": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      6
+     ]
+    ]
+   ]
+  }
+ },
+ "flux2": {
+  "phases": [
+   0,
+   0
+  ],
+  "solve_residuals": [
+   5.001847147288841e-16,
+   3.7477647974830924e-16,
+   3.3719720888512438e-16,
+   4.121006809283215e-16
+  ],
+  "anticommutator": 8.317205176304158e-15,
+  "rotation_cycles": {
+   "R_Tx_Rinv_vs_Ty": 4.160954415796764e-15,
+   "R_Ty_Rinv_vs_Txy": 5.292144464030163e-15,
+   "R_Txy_Rinv_vs_Tx": 3.1905514758747906e-15
+  },
+  "R_cubed_scalar": 7.680647849568716e-16,
+  "K_spectrum": [
+   -1.0000000000000016,
+   -0.9999999999999996,
+   -0.9999999999999996,
+   3.000000000000002
+  ],
+  "K_Bell_eigen": 2.999999999999999,
+  "K_commutes_with_rotation": 7.965382784750185e-15,
+  "rotation_on_triplet_phases_in_units_2pi_over_3": [
+   -1.0,
+   0.0,
+   1.0
+  ]
+ },
+ "three_character_orbit": {
+  "ratio_to_periodic": [
+   -0.9375001085592078,
+   -0.937500107697102,
+   -0.9375001075963804,
+   -0.9375000840367548,
+   -0.9375000771247217
+  ],
+  "predicted": -0.9375,
+  "curvature": {
+   "periodic": {
+    "min": 8.185724340279421,
+    "max": 8.38021074095252
+   },
+   "Z3 (1,1)": {
+    "min": -3.7326963782469136,
+    "max": -3.6300127897881396
+   },
+   "Z2 three-character orbit": {
+    "min": -7.856407508981533,
+    "max": -7.674158296602229
+   },
+   "Z2 (1,0) single": {
+    "min": -1725.5872534661341,
+    "max": 1746.8954865104713
+   }
+  }
+ },
+ "kk_first_level": {
+  "count": 6,
+  "classes_mod2": {
+   "(0, 1)": 2,
+   "(1, 0)": 2,
+   "(1, 1)": 2
+  }
+ },
+ "pauli_pair_su2": {
+  "doublet_commutator": "(-1+0j)",
+  "adjoint_characters": {
+   "T_x": [
+    0,
+    1
+   ],
+   "T_y": [
+    1,
+    0
+   ],
+   "T_z": [
+    1,
+    1
+   ]
+  }
+ },
+ "neutral_count": {
+  "k_periodic": 8.28296754061597,
+  "k_Z3": -3.6813545840175266,
+  "ratio": -0.4444487517264566,
+  "boson_E_curvature": 129.76221022039886,
+  "periodic_boson_equivalents": 15.666149792825212,
+  "note": "V = -(boson E) so positive E-curvature from bosons makes omega a maximum of V"
+ }
+}
