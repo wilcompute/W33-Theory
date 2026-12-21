@@ -1,0 +1,103 @@
+{
+ "hexagonal tau=omega, 60 deg": {
+  "null_singular_values": [
+   0.6963336314366425,
+   0.5304100386308539,
+   0.4667046969640851
+  ],
+  "unitary_residual": 0.8874066257796689,
+  "heisenberg_image": [
+   null,
+   null
+  ],
+  "order_mod_phase": null,
+  "U_abs": [
+   [
+    0.5701,
+    0.4037,
+    0.5317
+   ],
+   [
+    0.7634,
+    0.7972,
+    0.8179
+   ],
+   [
+    0.4184,
+    0.5211,
+    0.5023
+   ]
+  ]
+ },
+ "hexagonal tau=omega, 120 deg": {
+  "null_singular_values": [
+   0.736364154844542,
+   0.5291816716163841,
+   0.4492898897320614
+  ],
+  "unitary_residual": 0.5211746266504039,
+  "heisenberg_image": [
+   null,
+   null
+  ],
+  "order_mod_phase": null,
+  "U_abs": [
+   [
+    0.8361,
+    0.6527,
+    0.4458
+   ],
+   [
+    0.88,
+    0.7549,
+    0.2804
+   ],
+   [
+    0.7456,
+    0.5917,
+    0.3408
+   ]
+  ]
+ },
+ "square tau=i, 90 deg": {
+  "null_singular_values": [
+   0.7343632971323166,
+   0.6928100201908196,
+   6.543805080394902e-16
+  ],
+  "unitary_residual": 8.881784197001252e-16,
+  "heisenberg_image": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "order_mod_phase": 4,
+  "U_abs": [
+   [
+    0.5774,
+    0.5774,
+    0.5774
+   ],
+   [
+    0.5774,
+    0.5774,
+    0.5774
+   ],
+   [
+    0.5774,
+    0.5774,
+    0.5774
+   ]
+  ],
+  "group_with_PQ": 108,
+  "group_with_PQR": 108
+ },
+ "G162 reference": {
+  "order": 162
+ }
+}
