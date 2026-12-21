@@ -52,3 +52,5 @@ Snapshot `data/toe_pass13034_control_snapshot.json`: 266 sets, 19 better than th
 The construction is now internally consistent: the vortex translation is the clock, and the extra partner is harmless for strong CP.
 The hexagonal shape is a minimum only for a suitable field content (periodic fermions or twisted bosons dominating), and the S hierarchy
 still needs its own source. This is not a theory of everything.
+
+**Correction (Pass 13035):** the antiperiodic rows of section 2 were evaluated at the equivalent point 1+omega on a coarse grid. No nontrivial Z2 twist is rotation invariant, and at tau = omega such fields give a linear (non-stationary) term. Only the periodic result (minimum) stands. See [Pass 13035](PASS13035_ROUND.md).
