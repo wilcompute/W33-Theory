@@ -1,0 +1,73 @@
+{
+ "nine_hexagons": {
+  "triangles": 18,
+  "adjacent_pairs": 27,
+  "nonadjacent_pairs": 9,
+  "rotation_fixed_direction": [
+   [
+    1,
+    1
+   ]
+  ],
+  "nonadjacent_are_fixed_direction_cosets": true
+ },
+ "csaszar_fano": {
+  "up_is_fano": true,
+  "down_is_fano": true,
+  "distinct": true,
+  "up_base": [
+   0,
+   1,
+   5
+  ],
+  "down_base": [
+   1,
+   5,
+   6
+  ]
+ },
+ "fixed_point_partners": {
+  "(0.5,0.5)": {
+   "gram": [
+    [
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     1.0,
+     0.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "deviation_from_identity": 0.5,
+   "rank": 2
+  },
+  "(0,0)": {
+   "gram": [
+    [
+     1.0,
+     0.16374,
+     0.16374
+    ],
+    [
+     0.16374,
+     1.0,
+     0.16374
+    ],
+    [
+     0.16374,
+     0.16374,
+     1.0
+    ]
+   ],
+   "deviation_from_identity": 0.16374000103666322,
+   "rank": 3
+  }
+ }
+}
