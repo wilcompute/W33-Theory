@@ -1,0 +1,72 @@
+{
+ "half_commutator_c": "1",
+ "rotation_lift_Gamma1": [
+  [
+   0,
+   -2,
+   1,
+   -2,
+   -3
+  ]
+ ],
+ "lift_orders": [
+  3
+ ],
+ "e6_positivity": {
+  "(3,3)": {
+   "lattice": "odd",
+   "b": [
+    -4,
+    -1
+   ],
+   "j": [
+    -8,
+    -7
+   ]
+  },
+  "(6,2)": {
+   "lattice": "odd",
+   "b": [
+    -4,
+    -2
+   ],
+   "j": [
+    -8,
+    -7
+   ]
+  },
+  "(8,1)": {
+   "lattice": "odd",
+   "b": [
+    -3,
+    -1
+   ],
+   "j": [
+    -8,
+    -7
+   ]
+  }
+ },
+ "harmonic_ceiling": {
+  "rectangular X/Y=203.27, (p,q)=(0,1)": 2.7816390407267093e-12,
+  "rectangular best odd q over p": 2.7816390407267093e-12,
+  "square X/Y=1, (p,q)=(0,1)": 0.8773057690983457,
+  "square, (p,q)=(0,3)": 0.307863971328499,
+  "our hexagonal odd link singular value": 0.8888
+ },
+ "om5_E2_invariant": true,
+ "K4": {
+  "adjacency": [
+   -1.0,
+   -1.0,
+   -1.0,
+   3.0
+  ],
+  "laplacian_3_minus_A": [
+   -0.0,
+   4.0,
+   4.0,
+   4.0
+  ]
+ }
+}
