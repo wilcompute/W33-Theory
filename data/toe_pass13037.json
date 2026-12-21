@@ -1,0 +1,165 @@
+{
+ "flux_condition": {
+  "2": {
+   "kind": "anticommute",
+   "twirl_eigenvalues": [
+    -1.732051,
+    1.732051
+   ],
+   "qutrit_too": false
+  },
+  "4": {
+   "kind": "commute",
+   "twirl_eigenvalues": [
+    -1.0,
+    3.0
+   ],
+   "qutrit_too": false
+  },
+  "6": {
+   "kind": "anticommute",
+   "twirl_eigenvalues": [
+    -1.732051,
+    1.732051
+   ],
+   "qutrit_too": true
+  },
+  "8": {
+   "kind": "commute",
+   "twirl_eigenvalues": [
+    -1.0,
+    3.0
+   ],
+   "qutrit_too": false
+  },
+  "10": {
+   "kind": "anticommute",
+   "twirl_eigenvalues": [
+    -1.732051,
+    1.732051
+   ],
+   "qutrit_too": false
+  },
+  "12": {
+   "kind": "commute",
+   "twirl_eigenvalues": [
+    -1.0,
+    3.0
+   ],
+   "qutrit_too": true
+  },
+  "14": {
+   "kind": "anticommute",
+   "twirl_eigenvalues": [
+    -1.732051,
+    1.732051
+   ],
+   "qutrit_too": false
+  },
+  "16": {
+   "kind": "commute",
+   "twirl_eigenvalues": [
+    -1.0,
+    3.0
+   ],
+   "qutrit_too": false
+  },
+  "18": {
+   "kind": "anticommute",
+   "twirl_eigenvalues": [
+    -1.732051,
+    1.732051
+   ],
+   "qutrit_too": true
+  },
+  "20": {
+   "kind": "commute",
+   "twirl_eigenvalues": [
+    -1.0,
+    3.0
+   ],
+   "qutrit_too": false
+  },
+  "22": {
+   "kind": "anticommute",
+   "twirl_eigenvalues": [
+    -1.732051,
+    1.732051
+   ],
+   "qutrit_too": false
+  },
+  "24": {
+   "kind": "commute",
+   "twirl_eigenvalues": [
+    -1.0,
+    3.0
+   ],
+   "qutrit_too": true
+  }
+ },
+ "twelve_flux": {
+  "rotation_residual": 1.6703480736293806e-15,
+  "commutant_dim": 3,
+  "K_plus3": "{'U': (1.224745+1.224745j), 'U2': (1.732051-0j), 'UX4': (-0-0j), 'UZ4': (-0-0j), 'UX4Z4': (0.448288-1.673033j), 'X4': (-0-0j), 'Z4': (-0+0j)}",
+  "K_minus1_blocks": [
+   {
+    "dim": 3,
+    "traces": "{'U': (1.224745+1.224745j), 'U2': (1.732051-0j), 'UX4': -0j, 'UZ4': (-0-0j), 'UX4Z4': (0.448288-1.673033j), 'X4': 0j, 'Z4': (-0+0j)}",
+    "same_as_plus3": true,
+    "same_up_to_phase": true
+   },
+   {
+    "dim": 3,
+    "traces": "{'U': (-1.673033+0.448288j), 'U2': (-0.866025-1.5j), 'UX4': -0j, 'UZ4': (-0+0j), 'UX4Z4': (1.224745+1.224745j), 'X4': 0j, 'Z4': 0j}",
+    "same_as_plus3": false,
+    "same_up_to_phase": true
+   },
+   {
+    "dim": 3,
+    "traces": "{'U': (0.448288-1.673033j), 'U2': (-0.866025+1.5j), 'UX4': (-0+0j), 'UZ4': 0j, 'UX4Z4': (-1.673033+0.448288j), 'X4': (-0+0j), 'Z4': (-0+0j)}",
+    "same_as_plus3": false,
+    "same_up_to_phase": true
+   }
+  ]
+ },
+ "su3_klein": {
+  "det_P": 1.0,
+  "conjugations": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "characters_on_3": [
+   [
+    "1",
+    "0"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "0",
+    "1"
+   ]
+  ]
+ },
+ "lr_torus_automorphisms": {
+  "order": 16,
+  "element_orders": [
+   1,
+   2,
+   4
+  ]
+ },
+ "family_rotation_relative_phases": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "minimal_fermions": {
+  "periodic_weyl_needed": 4,
+  "with_Sigma": 5
+ }
+}
