@@ -59,3 +59,4 @@ odd one. The flux U(1) is still not included.
 - **Open:** a dynamical reason for the amplitudes, the flux U(1) in the anomaly, and the S hierarchy.
 
 This is not a theory of everything.
+Superseded in part by [Pass 13042](PASS13042_ROUND.md): with the families on the half-period quotient the selection is exact and needs no amplitude.
