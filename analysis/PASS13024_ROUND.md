@@ -21,10 +21,23 @@ element conjugates one onto the other.
 **So G162 is exactly the symmetry group of a hexagonal torus with three flux units and boundary phases (½,½): magnetic translations
 plus 60° rotations.** The quadratic phase is the 120° rotation. The arrow's character ω means the arrow field carries angular
 momentum 1 mod 3. The (½,½) phases for odd flux on Z3 tori are standard in the magnetized-orbifold literature (e.g. Abe, Kobayashi,
-Ohki et al.); the identification with the selection group of Pass 13023 is new here.
+Ohki et al.).
+
+**Prior art in the parallel track (cite, earlier commit b32c365d2, THETA_TWELVE.md §5).** That note already realizes G162 in every
+flux triplet as a representation identity of the level-12 modular transformation, T₁₂⁸ = I⊗D. It adds the caveat that modular
+transport is not automatically an internal symmetry at fixed modulus. **What this pass adds:** on the hexagonal torus (τ = ω) the 60°
+rotation is such an internal symmetry at fixed modulus, with boundary phases (½,½). The same note shows that χ(D) = ω arises
+automatically if the arrow is the symmetric off-diagonal bilinear of two triplets (V*⊗V* = V ⊕ χV ⊕ σχV).
 
 **Scope:** this holds for fields that see the flux. The parallel track (7b214cb3c) showed the 45 is neutral under the family flux, so
 for the partners the same group has to act through another charge. That obstruction remains.
+
+### 1b. The square torus is excluded by the leptons (`toe_pass13024_square.py`)
+
+The parallel ruling curve has j = 1728 (the square torus). Its geometric group on three flux modes is ⟨P,Q,F⟩, of order 108. Under it
+the lepton arrow X X a is a fixed mixture of δ and |ε| with **δ : |ε| = 1+√3 or 1−√3** (for χ(F) = ±1). The data need δ/|ε| < 2e-3
+(Pass 13022), so the square torus is excluded and the equilateral torus (j = 0) is selected. The antisymmetric quark arrow ε and the
+identity coupling are allowed on both. Note that 1+√3 is the Hesse parameter a of THETA_TWELVE §1.
 
 ## 2. Alignment of up and down partner masses
 
@@ -72,6 +85,15 @@ Equal brane masses at every fixed point where a component is untwisted would giv
 two points and has no light bulk mode (orbifold doublet–triplet splitting). A working version needs D on the SO(10) fixed point and Δ
 from the bulk, and the mixing of the brane and bulk doublets would have to preserve the 3. That model is not built. The counting is a
 candidate, not a derivation.
+
+### 5b. Relation to the parallel factor-3 candidate (3ddf83d59, EXCHANGE_AND_PACKET.md)
+
+The other track found, earlier, the exchange operator K = u + v + uv summed over the three half-period translations. It acts as +3 on Δ
+and −1 on D under a boundary-condition projection of the 10. Both mechanisms count characters over three group elements; theirs needs
+equal exchange weights, which hold by isometry on the equilateral torus (they note this; the square-torus heat kernel gives 3.38). Part
+1b now independently selects the equilateral torus. A common background (hexagonal torus with flux) is therefore the natural place to
+combine G162 and K. That combination is not built. Their PACKET_AND_PARTNER.md also excludes the charged 45 inside the 3875 as a
+massless perturbative heterotic state (it needs level ≥ 18), so the partner problem stays open.
 
 ## Status
 

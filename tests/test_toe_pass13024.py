@@ -13,3 +13,5 @@ def test_cp_needs_all_components():
 def test_wilson_line():
     w = load("data/toe_pass13024_wilson.json"); assert w["unbroken_dim (LR group has 8+3+3+1=15)"] == 15
     assert w["fixed points seen"]["1x2x2, B-L=0"] == 3 and w["fixed points seen"]["3x1x1, B-L=2/3"] == 1
+def test_square_torus_excluded():
+    s = load("data/toe_pass13024_square.json"); assert not s["chi(F)=1, Sigma absent"]["abs_eps"] and not s["chi(F)=1, Sigma absent"]["delta"]
