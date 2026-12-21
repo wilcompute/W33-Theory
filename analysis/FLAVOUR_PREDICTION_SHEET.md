@@ -39,3 +39,23 @@ Unchanged table. delta_CP = 180° holds only if a dimension-5 lepton coupling is
 Unchanged table. The row on proton decay holds for the model without dark matter. **With one extra 10 as dark matter and exact unification the prediction is the opposite:** proton lifetime 2.4·10^34 to 2·10^35 years in e+ pi0, M_t = 172.6 + 0.37 (alpha_s − 0.118)/0.0009 GeV, dark matter at 1.1 TeV.
 
 **Correction (Pass 13019):** addition 4 assumes zero thresholds at the unification scale. With realistic thresholds the proton lifetime is 4·10^34 to 4·10^37 years (68% range, depending on the assumption) and M_t is not tied to alpha_s more closely than before.
+
+## Addition 5 of 2026-12-21 (Pass 13031)
+
+Unchanged table. State of the model after Passes 13020–13030, and what it now predicts beyond the table.
+
+**Strong CP (neutron EDM row).** The protection no longer needs equal couplings, only couplings aligned with the partner masses
+(Pass 13029). It is realised by three flux modes on a hexagonal torus (family symmetry of order 162) for the down and lepton partners,
+and by neutral up partners on an orbit of the clock translation. The estimated θ̄ ≈ 10⁻¹² gives d_n ≈ 1.5·10⁻²⁸ e cm. The row stands.
+
+**Heavy partners** (fit values, not measurable directly):
+- up partners 1.8·10¹⁷, 3.3·10¹⁴ and 7.5·10¹¹ GeV;
+- down and lepton partners near r·S, with r = 9.9·10⁻⁵;
+- in the clock basis the up-partner masses fall by steps of 1.9·10⁻³ and 2.25·10⁻³. An exactly geometric sequence is disfavoured
+  (Δχ² = 16.8).
+
+**Statistics.** The quark content is one phase (γ) with a chance of 1.5–3.5% at fixed angles (Pass 13023). The texture-search
+calibration currently stands at 13 of 208 random data sets better than the data (6.3%).
+
+**What would kill the construction rather than the fit:** a θ̄-type EDM signal above about 10⁻²⁷ e cm; γ outside 61.5°–65.1°; δ_CP
+measured far from 180° with the real lepton sector (Pass 13016 caveat).

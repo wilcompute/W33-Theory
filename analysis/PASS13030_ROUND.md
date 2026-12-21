@@ -59,3 +59,5 @@ Snapshot `data/toe_pass13030_control_snapshot.json`: **195 random data sets, 11 
 The up-partner construction of Pass 13029 passes the full fit. The three-site picture turns the S hierarchy into "democracy plus two
 small departures of 3e-3". One of the two hierarchy steps remains a 1-in-250 cancellation, and a massless top partner is excluded by
 the shared down sector. This is not a theory of everything.
+
+**Revised (Pass 13031):** the "1-in-250 cancellation" in section 2 is a basis artefact. In the clock basis S is diagonal and the small top-partner entry is simply S2 << S1; see [Pass 13031](PASS13031_ROUND.md).
