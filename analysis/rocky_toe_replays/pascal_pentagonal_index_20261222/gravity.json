@@ -1,0 +1,56 @@
+{
+  "checks": 450,
+  "max": 2.2745132444157434e-8,
+  "examples": [
+    {
+      "f1": 0,
+      "f2": 1,
+      "f3": 0,
+      "homogeneousChiSquare": 1,
+      "orthogonalSquares": [
+        1.0666666666666667,
+        0.8666666666666667
+      ]
+    },
+    {
+      "f1": 0,
+      "f2": -1,
+      "f3": 0,
+      "homogeneousChiSquare": 1,
+      "orthogonalSquares": [
+        0.9411764705882353,
+        1.1176470588235294
+      ]
+    },
+    {
+      "f1": -1,
+      "f2": 1,
+      "f3": 0,
+      "homogeneousChiSquare": 0.5,
+      "orthogonalSquares": [
+        0.6956521739130435,
+        0.9130434782608695
+      ]
+    },
+    {
+      "f1": 0,
+      "f2": 0,
+      "f3": 0.1,
+      "homogeneousChiSquare": 1,
+      "orthogonalSquares": [
+        1.0005862810240376,
+        0.9976548759038499
+      ]
+    },
+    {
+      "f1": 0,
+      "f2": 0,
+      "f3": -0.1,
+      "homogeneousChiSquare": 1,
+      "orthogonalSquares": [
+        0.9994144056217061,
+        1.002342377513176
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "validated_manifolds": 350,
+  "patches": [
+    {
+      "patches": 1,
+      "base": [
+        7,
+        15,
+        10,
+        0
+      ],
+      "histogram": [
+        1,
+        1
+      ],
+      "projection_residual": 0.0
+    },
+    {
+      "patches": 2,
+      "base": [
+        10,
+        24,
+        16,
+        0
+      ],
+      "histogram": [
+        1,
+        2,
+        1
+      ],
+      "projection_residual": 2.220446049250313e-16
+    },
+    {
+      "patches": 3,
+      "base": [
+        13,
+        33,
+        22,
+        0
+      ],
+      "histogram": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "projection_residual": 4.440892098500626e-16
+    },
+    {
+      "patches": 4,
+      "base": [
+        16,
+        42,
+        28,
+        0
+      ],
+      "histogram": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "projection_residual": 4.440892098500626e-16
+    },
+    {
+      "patches": 6,
+      "base": [
+        23,
+        63,
+        42,
+        0
+      ],
+      "histogram": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "projection_residual": 8.881784197001252e-16
+    },
+    {
+      "patches": 8,
+      "base": [
+        30,
+        84,
+        56,
+        0
+      ],
+      "histogram": [
+        1,
+        8,
+        28,
+        56,
+        70,
+        56,
+        28,
+        8,
+        1
+      ],
+      "projection_residual": 5.329070518200751e-15
+    }
+  ],
+  "dependent_path_uniform_hopping": {
+    "best_probability_0_to_100": 0.7046416567262394,
+    "time": 8.776,
+    "perfect_transfer_impossible": "P15 adjacent nonzero eigenvalue ratio sin(pi/16)/sin(pi/8)=1/(2cos(pi/16)) irrational"
+  }
+}

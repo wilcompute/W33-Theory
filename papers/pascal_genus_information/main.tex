@@ -1,0 +1,229 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,geometry,hyperref}
+\geometry{margin=1in}
+\definecolor{ink}{HTML}{162F48}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink}
+\newtheorem{theorem}{Theorem}[section]
+\newcommand{\G}{\mathcal G}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\e}{\mathrm e}
+\title{\textbf{Beyond Pascal's Triangle}\\[3pt]
+\large The three classical constants, neighborly surfaces,\\ fermionic partition indices, and coherent topology exchange}
+\author{W33--Theory research programme\\ \small Working research manuscript prepared for Wil Dahn}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Schwartz's Howard Community College article obtains $e$, $\phi$ and $\pi$ from three constructions on Pascal's triangle. We extend that programme to exact incidences, spectra and quantum operator models. An orientable neighborly triangular surface on $n$ vertices uses $\binom n2$ edges and has genus $g=\binom{n-3}{2}/6$. We prove that the admissible genera are precisely half the even generalized pentagonal numbers. Consequently a parity-resolved fermionic partition generating function detects exactly the admissible genera, including the tetrahedron ($g=0$), Cs\'asz\'ar--Szilassi pair ($g=1$) and abstract $K_{12}$ dual pair ($g=6$). A genus resolvent gives $\sum_g(48g+1)^{-1}=\pi^2(8+5\sqrt2)/144$. An edge Hodge operator supplies a separate spectral characterization of genus. A local exclusion model realizes Fibonacci degeneracy; its genus-weighted heat trace contains all three constants. Independent handle replacements yield coherent Pascal probabilities from uniform patch exchanges. These results distinguish mathematical identities, engineered quantum models and unresolved physics.
+\end{abstract}
+
+\section{Three constants and a common geometric question}
+Russell Schwartz's Howard Community College article \emph{Fee-fi-fo-fum} \cite{schwartz} uses products of rows, shallow diagonals and triangular reciprocals. Schwartz credits Brothers \cite{brothers} with the row-product observation and Castillo Toloza with the triangular reciprocal connection. We give independent derivations, then ask when the same triangle counts the allowed configurations of an actual geometry. The golden ratio $\phi$ is algebraic, whereas $\e$ and $\pi$ are transcendental.
+
+Write $P_{n,k}=\binom nk$; it counts $k$-subsets of an $n$-set. Put $A_n=\prod_{k=0}^n P_{n,k}$. Factorial cancellation gives
+\[
+ A_n=\frac{(n!)^{n+1}}{\prod_{k=0}^n(k!)^2},\qquad
+ \frac{A_{n+1}A_{n-1}}{A_n^2}=(1+1/n)^n\longrightarrow\e.
+\]
+For Fibonacci numbers $F_0=0,F_1=1$,
+\[
+ F_n=\sum_{k=0}^{\lfloor(n-1)/2\rfloor}\binom{n-1-k}{k},
+ \qquad F_{n+1}/F_n\to\phi=\frac{1+\sqrt5}{2}.
+\]
+Tilings of a length $n-1$ interval by units and dimers obey $F_n=F_{n-1}+F_{n-2}$, with the indicated positive characteristic root.
+Finally put $T_j=\binom{j+1}{2}$ and $a_j=(-1)^{\lfloor(j-1)/2\rfloor}$.
+\[
+ \pi=2+\sum_{j\ge1}\frac{a_j}{T_j}.
+\]
+Write $1/T_j=2(1/j-1/(j+1))$; $a_j-a_{j-1}$ is zero for even $j$ and alternates $-2,+2$ for odd $j\ge3$. The resulting series is Gregory--Leibniz. The original triangular series is absolutely convergent. These identities are different limiting operations and do not identify a physical coupling.
+
+\section{The Pascal surface ladder}
+\begin{theorem}[Complete adjacency]
+For a closed orientable simplicial triangulation with complete one-skeleton $K_n$, $n\ge4$,
+\[
+ (V,E,F)=\left(n,\binom n2,\frac23\binom n2\right),
+ \qquad g=\frac{(n-3)(n-4)}{12}=\frac16\binom{n-3}{2}.
+\]
+The dual cellular map has $(F,E,V)$ and every dual face is an $(n-1)$-gon. Such abstract triangular embeddings exist precisely for $n\equiv0,3,4,7\pmod{12}$, $n\ge4$.
+\end{theorem}
+\begin{proof}
+Counting pairs and edge-face incidences gives $E=\binom n2$, $3F=2E$. Euler's formula $n-E+F=2-2g$ then yields the genus. Integrality reduces to $n=0,1$ modulo 3 and $n=0,3$ modulo 4. Sufficiency is the classical triangular-embedding theorem from the Ringel--Youngs programme \cite{ringel,jungerman}. Duality exchanges vertices and faces.
+\end{proof}
+\begin{center}
+\begin{tabular}{rrrrrrl}
+\toprule
+$n$ & $E$ & $\binom n3$ & $F$ & Missing triples & $g$ & Geometry\\
+\midrule
+4 & 6 & 4 & 4 & 0 & 0 & Tetrahedron\\
+7 & 21 & 35 & 14 & 21 & 1 & Cs\'asz\'ar\\
+12 & 66 & 220 & 44 & 176 & 6 & Abstract $K_{12}$\\
+15 & 105 & 455 & 70 & 385 & 11 & Abstract $K_{15}$\\
+16 & 120 & 560 & 80 & 480 & 13 & Abstract $K_{16}$\\
+19 & 171 & 969 & 114 & 855 & 20 & Abstract $K_{19}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The tetrahedron is vertex- and face-neighborly; Cs\'asz\'ar is vertex-neighborly and its Szilassi dual face-neighborly. The genus-six dual has 44 vertices, 66 edges and 12 eleven-gons. The 59 minimal 12-vertex orientable genus-six triangulations were enumerated in \cite{alt}; Schewe proved none admits a straight triangular geometric embedding in $\mathbb R^3$ \cite{schewe}. This does not resolve the strict geometric face-neighborly dual realization, open in the cited recent literature \cite{dual}. The table is a list of abstract maps, not necessarily geometric polyhedra. In row 7 the coefficient 35 counts potential triangular faces, not the 14 realized triangles. In general the occupied fraction is $2/(n-2)$.
+
+\section{Genus as a spectral invariant}
+Orient each edge and face. Let $B_1$ and $B_2$ denote signed vertex-edge and edge-face boundaries, so $B_1 B_2=0$. Define the dimensionless unit-weight edge stiffness
+\[
+ L_1=B_1^{\mathsf T}B_1+B_2B_2^{\mathsf T}.
+\]
+Exact, harmonic and coexact ranks are $n-1,2g,F-1$. Dual orientation permits $B'_1=B_2^{\mathsf T}$ and $B'_2=-B_1^{\mathsf T}$, hence $L'_1=L_1$.
+\begin{theorem}[Hodge moments]
+Uniform trace on the edge space gives
+\[
+ \frac{\Tr L_1}{E}=4,\quad\frac{\Tr L_1^2}{E}=2(n+4),
+ \quad v=\Var(L_1)=2(n-4),\quad
+ \boxed{(v+1)^2=48g+1.}
+\]
+\end{theorem}
+\begin{proof}
+$B_1B_1^{\mathsf T}=nI-\boldsymbol1\boldsymbol1^{\mathsf T}$ has eigenvalue $n$ with multiplicity $n-1$ and one zero. $B_2^{\mathsf T}B_2$ is the Laplacian of the simple cubic dual graph, with trace $3F$ and squared trace $12F$. The cross term vanishes by $B_1B_2=0$. Thus $\Tr L_1=2E+3F$ and $\Tr L_1^2=n^2(n-1)+12F$; substitution finishes.
+\end{proof}
+In previous project computations \cite{prior}, the tetrahedron has $L_1=4I_6$; the cyclic Cs\'asz\'ar triangulation $\{i,i+1,i+3\}$ and $\{i,i+2,i+3\}$ ($i\in\Z_7$) has spectrum
+\[
+ \{0^{(2)},7^{(6)},6^{(1)},(3+\sqrt2)^{(6)},(3-\sqrt2)^{(6)}\}.
+\]
+The tetrahedron is a self-dual isotropic oscillator in the supplied unit-mass model. The torus has two zero modes and several frequencies $\sqrt\lambda$; $\sqrt{7/6}$ is irrational, so there is no common finite recurrence period for all normal modes. Hodge duality supplies a reciprocal spectral identification, not a topology-changing Hamiltonian.
+
+\section{Euler's pentagonal theorem selects the surface ladder}
+Put $m=2n-7=v+1$. Admitted positive $m$ satisfy $m\equiv\pm1,\pm7\pmod{24}$ and $48g=m^2-1$.
+\begin{theorem}[Pentagonal genus selection]
+If $P(j)=j(3j-1)/2$ for $j\in\Z$, the admissible genus set is
+\[
+ \boxed{\G=\{P(j)/2:j\in\Z,\ P(j)\ {\rm even}\}.}
+\]
+Each such genus corresponds to a unique $j$ and
+$n=(|6j-1|+7)/2$.
+\end{theorem}
+\begin{proof}
+$24P(j)+1=(6j-1)^2$. Every positive number coprime to 6 has exactly one signed representative congruent to $-1\bmod6$. $P(j)$ is even exactly when $(6j-1)^2\equiv1\bmod48$, equivalent to the four residues $\pm1,\pm7\bmod24$. The inverse formula and strict monotonicity of $g(n)$ for $n\ge4$ give the claim.
+\end{proof}
+Euler's classical identity \cite{dlmf} is
+$\mathcal E(x)=\prod_{r\ge1}(1-x^r)=\sum_{j\in\Z}(-1)^j x^{P(j)}$.
+Extract even powers:
+\begin{equation}
+ \frac{\mathcal E(\sqrt z)+\mathcal E(-\sqrt z)}2
+ =\sum_{g\in\G}\epsilon_g z^g,\qquad
+ \epsilon_g=\begin{cases}
+ +1 &n\equiv3,4\bmod12,\\
+ -1 &n\equiv0,7\bmod12.
+ \end{cases}
+ \label{eq:index}
+\end{equation}
+The first terms are $1-z-z^6+z^{11}+z^{13}-z^{20}-z^{35}+z^{44}+\cdots$.
+This signed indicator is not the number of nonisomorphic maps.
+
+\subsection{Finite $q$-Pascal and fermionic parity}
+Use the formal deformation variable $x$, distinct from a finite field order. The finite $q$-binomial theorem states
+\[
+ \prod_{r=1}^{L}(1+y x^r)=
+ \sum_{k=0}^{L} y^k x^{k(k+1)/2}{L\brack k}_x.
+\]
+The coefficient counts occupations of $k$ distinct positions at fixed total position sum. For binary fermionic occupation labels put $Q=\sum_{r=1}^{L} r\hat n_r$ and $\mathcal P=(-1)^{\sum_r\hat n_r}$. Setting $y=-1$ produces the graded trace. At charge $2g$ the coefficient stabilizes for $L\ge2g$. In the limit its even coefficients detect exactly the admitted genera by \eqref{eq:index}.
+
+Franklin's classical involution pairs distinct partitions of fixed charge with opposite occupation parity. For increasing distinct parts $a_1<\cdots<a_k$, set $s=a_1$ and let $t$ be the length of the consecutive run ending at $a_k$. If $s\le t$, remove the smallest part and add one to the largest $s$ remaining parts; if $s>t$, subtract one from the top $t$ parts and append the part $t$. The operations are inverse, preserve charge, and reverse parity. The exceptions are $s=t=k$ and $t=k,s=k+1$, together with the empty partition. Their charges are exactly the generalized pentagonal numbers. A formal differential pairs the nonexceptional even-charge configurations, leaving one unpaired state per admissible genus. This map is not bounded-range in occupation-position space; it is not a derivation of a local supersymmetric field theory.
+
+\section{The three constants restricted to admissible surfaces}
+\begin{theorem}[Genus resolvent]
+\[
+ \boxed{\sum_{g\in\G}\frac{1}{48g+1}=\frac{\pi^2}{144}(8+5\sqrt2).}
+\]
+\end{theorem}
+\begin{proof}
+Use $48g+1=m^2$ and the signed residue pairs. The sum over positive representatives in $\pm1,\pm7\bmod24$ is equivalent to the sum over all integers in residues 1 and 7. By the standard partial fractions of $\csc^2$ it equals
+\[
+ \frac{\pi^2}{24^2}
+ \left(\csc^2\frac{\pi}{24}+\csc^2\frac{7\pi}{24}\right).
+\]
+Half-angle formulas reduce the bracket to $32+20\sqrt2$.
+\end{proof}
+Thus $\pi$ can be recovered directly from the resolvent trace of the squared Hodge variance label: $12\sqrt{(\sum_g(48g+1)^{-1})/(8+5\sqrt2)}$.
+
+For $n\to\infty$ along any admitted residue class, $n\pm12$ remain on the ladder. The twelve-step second difference of $\log A_n$ is the convolution of its one-step second difference with weights $12-|j|$, $-11\le j\le11$. Their sum is 144, hence
+\[
+ \boxed{\lim_{n\to\infty}
+ (A_{n+12}A_{n-12}/A_n^2)^{1/144}=\e.}
+\]
+The Fibonacci recurrence restricted to a residue class is
+$F_{n+24}-322F_{n+12}+F_n=0$, since $\phi^{12}=161+72\sqrt5$ and the other root is $\phi^{-12}$. Hence
+\[
+ \boxed{\lim_{n\to\infty}(F_{n+12}/F_n)^{1/12}=\phi.}
+\]
+All three quantities now have exact surface-filtered analogues of Schwartz's identities, without numerical fitting.
+
+\section{Heat traces and local information constraints}
+For dimensionless inverse temperature $t>0$ choose one abstract map per admitted size and genus energy $g$. Poisson summation gives
+\[
+ Z(t)=\sum_{g\in\G}\e^{-tg}
+ =\frac{\e^{t/48}}{48}\sqrt{\frac{48\pi}{t}}
+ \sum_{k\in\Z}\left(2\cos\frac{\pi k}{12}
+ +2\cos\frac{7\pi k}{12}\right)\e^{-\pi^2k^2/(12t)}.
+\]
+Indeed the Fourier transform of the Gaussian on residue classes has spacing 24 and the positive representatives contribute half the bilateral trace. Thus $Z(t)\sim\sqrt{\pi/(3t)}$.
+For $I(t)=\sum_g\epsilon_g\e^{-tg}$ put $x=\e^{-t/2}$ in \eqref{eq:index}. The identities
+$\mathcal E(-x)=\mathcal E(x^2)^3/[\mathcal E(x)\mathcal E(x^4)]$ and
+$\mathcal E(\e^{-s})\sim\sqrt{2\pi/s}\e^{-\pi^2/(6s)+s/24}$ yield
+\[
+ I(t)\sim\sqrt{\frac{\pi}{2t}}\e^{-\pi^2/(12t)+t/48},
+ \qquad I(t)/Z(t)\sim\sqrt{3/2}\e^{-\pi^2/(12t)}.
+\]
+The signed trace is exponentially suppressed relative to the positive one, even while each surviving coefficient selects exactly an admissible topology.
+
+\subsection{A local source of Fibonacci multiplicity}
+Take $n-2$ binary variables on a path with local commuting Hamiltonian $H_{\rm ex}=\sum_i\hat n_i\hat n_{i+1}$. Its zero-energy states have no adjacent ones. For exactly $k$ occupied positions the count is $\binom{n-1-k}{k}$, by deleting the mandatory intervening zeros. Hence its ground space has dimension $F_n$ and the first positive energy is 1 when $n\ge4$. This is not a protected code: the ground words are locally distinguishable.
+
+Use the tensor product of each chosen map and its exclusion zero space. Then
+\[
+ Z_F(t)=\sum_{n\ \mathrm{admitted}}F_n\e^{-tg(n)}.
+\]
+Binet's formula $F_n=(\phi^n-(-\phi^{-1})^n)/\sqrt5$ and
+$g(n)=(n-7/2)^2/12-1/48$ give a Gaussian centered at $n_*=7/2+6\log\phi/t$; the admissible density is $1/3$. Completing the square gives
+\[
+ \boxed{Z_F(t)\sim\frac{\phi^{7/2}}{3\sqrt5}
+ \sqrt{\frac{12\pi}{t}}
+ \exp\left(\frac{t}{48}+\frac{3(\log\phi)^2}{t}\right).}
+\]
+Extending to the lattice and discarding the negative Binet root introduce exponentially small relative errors as $t\downarrow0$. The three constants appear in one spectral-entropy formula. The specific relation between size and exclusion bits, and the genus energy, are modelling assumptions. If a $q_{\rm mem}$-ary homological CSS code adds $q_{\rm mem}^{2g}$ logical basis states, its trace is $Z_F(t-2\log q_{\rm mem})$, converging exactly for $t>2\log q_{\rm mem}$. No physical temperature is fixed.
+
+\section{Coherent exchange and Pascal couplings}
+Previous project work \cite{prior} constructed explicit genus-cut and contraction paths from Cs\'asz\'ar and abstract $K_{12}$ to the tetrahedron, joining each to its reversed dual path. In the first case there are 14 transitions and the tetrahedron is the midpoint. The engineered hopping $J_j\propto\sqrt{(j+1)(14-j)}$ gives binomial probabilities. A simple uniform 15-vertex path does not: its eigenvalues $2\cos(k\pi/16)$ have alternating endpoint reflection parities. Perfect transfer would imply rational ratios of eigenvalue differences from the center zero, but $\sin(\pi/16)/\sin(\pi/8)=1/[2\cos(\pi/16)]$ is irrational. Can uniform microscopic switches produce the desired effective couplings without individually engineered strengths?
+\begin{theorem}[Independent handle patches]
+Choose an oriented triangulated sphere with $h$ mutually vertex-disjoint marked triangular faces. At each mark independently choose a triangular disk or a punctured Cs\'asz\'ar torus (delete one actual face), gluing the boundary with reversed orientation. The replacement subset $S$ produces genus $|S|$ with counts increasing by $(4,18,12)$ per handle. Let $H=J\sum_{i=1}^h X_i$ act on the binary patch labels. On normalized layer vectors
+$|k\rangle=\binom hk^{-1/2}\sum_{|S|=k}|S\rangle$,
+\[
+ \langle k+1|H|k\rangle=J\sqrt{(k+1)(h-k)},\quad
+ \Pr(g=k;\tau)=\binom hk\sin^{2k}(J\tau)\cos^{2(h-k)}(J\tau)
+\]
+when starting from the sphere.
+\end{theorem}
+\begin{proof}
+Replacing the disk with a punctured torus is connected sum with a torus. Subtract the shared three boundary vertices and edges, and replace one triangle by 13. Disjoint patches commute. The hypercube edges between layers number $\binom hk(h-k)=\binom h{k+1}(k+1)$. Dividing by their normalization factors yields the hopping. The independent rotations factorize, producing the stated probability.
+\end{proof}
+The required quotient coefficients emerge from uniform bounded-support patch exchanges. These new surfaces are generally nonneighborly, not the minimal $K_n$ ladder. The label operation is not yet a physical two-body circuit and does not by itself preserve logical winding data when cutting a handle. This is a mathematical mechanism and exposes the missing interaction: it must dynamically select independent patches, preserve homology information, and maintain comparable exchange energies.
+
+\section{Generalizations and what they do not imply}
+For finite field order $q$ and rank $r$, Gaussian Pascal counts projective subspaces. Put $N={r\brack1}_q$, $L={r\brack2}_q$. A point pair determines a unique line, hence $L\binom{q+1}{2}=\binom N2$. If $N$ is admitted, the pair-expanded complete skeleton supports a triangular embedding; the Gaussian recurrence does not select faces. For $q=2,r\ge3$, $N=2^r-1$ is admitted. For $q=3,r=4$, $N=40,L=130$; selecting the 40 isotropic lines of W(3,3) requires an additional alternating form. 
+Multinomial Pascal counts occupancies of multiple species. Modulo prime $p$ the no-carry generalization of Lucas's theorem leads to $\binom{p+d-1}{d}^a$ retained cells at depth $a$ in a $d$-dimensional digit simplex. Its similarity dimension $\log_p\binom{p+d-1}{d}$ is not automatically a physical spectral dimension. Fractional binomial coefficients define series $(1+x)^\alpha$ but can have negative coefficients, so need not count finite states or probabilities. These structures are distinct; the formal $q$-product is especially fruitful because its coefficients count occupations before the parity projection.
+
+\section{Reproducibility and outlook}
+The accompanying research packet includes three executable replays. \texttt{pascal\_genus\_index.py} verifies 4,001 integer coefficients, 5,272,175 partitions in Franklin's involution through charge 100, and 8,190 subset cases for finite Gaussian polynomials. \texttt{genus\_constants.py} checks the genus resolvent and the residue-filtered limits: truncation at $n<2\times10^6$ gives $\pi\approx3.1415925902$. \texttt{patch\_oscillator.py} validates 350 orientable triangulation configurations through eight disjoint patches, uniform layer projections and the dependent-path comparator. Prior Hodge, surgery and heat-trace computations are independently documented in \cite{prior}. Finite tests support, not substitute for, the proofs.
+
+The strongest extension is not another coincidence of cardinalities. A graded trace selects a known family of topologies; a genus resolvent gives $\pi$; and a uniform switch model yields precise Pascal couplings. Open problems include making partition pairing local, deriving reciprocal gauge-preserving exchanges for the minimal neighborly ladder, and establishing a controlled continuum limit. No physical coupling, particle spectrum or complete TOE is claimed.
+
+\begin{thebibliography}{99}
+\bibitem{schwartz} R. Schwartz, \emph{Fee-fi-fo-fum: Deriving $e$, $\phi$, and $\pi$ from Pascal's Triangle}, Journal of Research in Progress, vol. 1, Howard Community College (2018), pp. 57--64. \href{https://pressbooks.howardcc.edu/jrip1/chapter/fee-fi-fo-fum-deriving-e-latex-theta\%CE\%B8-and-latex-pi\%CF\%80-from-pascals-triangle/}{Online article}. Mentors: M. Long and L. F. Tokoly.
+\bibitem{brothers} H. J. Brothers, Finding $e$ in Pascal's triangle, \emph{Mathematics Magazine} 85 (2012), 51.
+\bibitem{ringel} G. Ringel and J. W. T. Youngs, Solution of the Heawood map-coloring problem, \emph{Proc. Natl. Acad. Sci. USA} 60 (1968), 438--445.
+\bibitem{jungerman} M. Jungerman and G. Ringel, Minimal triangulations on orientable surfaces, \emph{Acta Math.} 145 (1980), 121--154. \href{https://doi.org/10.1007/BF02414187}{DOI}.
+\bibitem{alt} A. Altshuler, J. Bokowski and P. Schuchert, Neighborly 2-manifolds with 12 vertices, \emph{J. Combin. Theory Ser. A} \href{https://doi.org/10.1006/jcta.1996.0069}{(1996)}.
+\bibitem{schewe} L. Schewe, Nonrealizable minimal vertex triangulations of surfaces: Showing nonrealizability using oriented matroids and SAT solvers, \href{https://arxiv.org/abs/0801.2582}{arXiv:0801.2582}.
+\bibitem{dual} J. Bokowski and Kevin H., Polyhedral Embeddings of Triangular Regular Maps of Genus $2\leq g\leq14$, and Neighborly Spatial Polyhedra, \emph{Symmetry} 17 (2025), 622. \href{https://www.mdpi.com/2073-8994/17/4/622}{Article}.
+\bibitem{dlmf} NIST Digital Library of Mathematical Functions, \href{https://dlmf.nist.gov/27.14}{Section 27.14, Unrestricted Partitions}; \href{https://dlmf.nist.gov/20.5}{Section 20.5, Infinite Products}.
+\bibitem{prior} W33--Theory research repository, Pascal toroidal oscillator genus packet (22 December 2026). \href{https://github.com/wilcompute/W33-Theory/tree/32932ee822f41edfaace2bb3d5509b1ff7b4c071/analysis/rocky_toe_replays/pascal_toroidal_oscillator_genus_20261222}{Source, proofs and replay}.
+\end{thebibliography}
+\end{document}
