@@ -86,3 +86,18 @@ The golden-chain ground state has stabiliser Rényi entropy M₂ of 0.11–0.16 
 ## Relation to the theory programme (context only)
 
 In the W(3,3) programme the hidden F4 gauge group at level 1, together with G2₁, gives the Fibonacci theory inside E8₁, and the SU(3)₁ modular data describe the three-family qutrit. These experiments test the mathematics, not the physical claims of that programme.
+
+## Addendum (Pass 13081): seven strands on two photons
+
+- Two photons, each in polarisation x OAM{-1, 0, +1}, host the seven-strand register (dimension 21) with a prefix/suffix split (Pass 13080). Eight strands need one photon with eight modes (four OAM values).
+- For the middle cut, only two braid generators act across the photons. Each crossing gate is a postselected two-photon gate succeeding with probability about 1/9.
+- Expected rates, assuming a pair source of 1e6 pairs/s, detection efficiency 0.5 per photon, and 1e4 events per setting:
+
+| crossing gates in the word | detected rate (/s) | time per setting |
+|---|---|---|
+| 0 | 2.5e5 | 0.04 s |
+| 1 | 2.8e4 | 0.36 s |
+| 2 | 3.1e3 | 3.2 s |
+| 4 | 38 | 4.4 min |
+
+- Words with up to about four crossing gates are practical. Seven-strand knots whose braid words keep crossings between the halves rare are the natural first targets.
