@@ -1,0 +1,11 @@
+# Exceptional graded contraction, actual root frames, and reciprocal physical fronts
+2026-12-22; base 2c35668cb5c84f607eec753925fb2b0589c3bfbe. See [E8 deformation report](E8_DEFORMATION.md). Main results: grade-preserving contraction impossible in either direction between independently regraded affine A1^8 and affine E8; actual embedded orthogonal A1 factors have different grades. Exact one-parameter E8-to-frame-plus-complement contraction with full polynomial Jacobi/chain checks; root-support Hamming code fixes t and t² bracket amplitudes. Exhaustive all 2,025 frame census computes actual quadratic and quartic grade2 excitation energies and proves no frame matches independent cohomology at both grades2/3. This is an algebraic interpolation, not a physical local Hamiltonian or a measured hierarchy.
+
+Five independent TOE fronts:
+- [Protected homological transfer](processor.md): actual Csaszár winding pair moved to receipts via affine prefix control; coherent state-blind refocusing cancels detuning for all nine branches with supplied pulse.
+- [Geometry-induced synthetic flux](clock.md): shared quantum Gauss bridge gives positive or negative effective hopping by port parity, all-positive primitive hopping. Cubic pi-flux model exact order-t² Bloch crossing, not a derived photon.
+- [Inhomogeneous linear gravity response](gravity.md): exact finite-wavevector tensor and transverse-vector equations, no scalar kinetic ghost; scalar entropy/mass stability open.
+- [A concrete E6 vacuum escape](yukawa.md): 650+27 stable constrained potential gives ordinary LR stabilizer; engineered not renormalizable completion or coupling fit. Pass13095 restored Tian–Yau tangent swap parity for down/leptons and changed gauge target to free SO10 thresholds; no claim excluding that target.
+- [Electroweak spectator finite-rate bound](cosmo.md): signed response kernel invalidates scalar sign lock; three crossover profiles fail either seed sign under the stated benchmark, later/broader profile remains possible.
+
+All four Python files and five Node entry points directly executed, frozen JSON included. Python uses sympy and numpy; OPENBLAS_NUM_THREADS=1. Literature references in each report. Full CI and hardware not run. Parallel changes preserved; no validated physical TOE claimed.

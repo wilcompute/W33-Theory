@@ -1,0 +1,3 @@
+console.log(JSON.stringify((()=>{
+const n=[6,6,2,2,3,3,4,1],q=[1,-1,-3,3,-2,2,0,0],p=[1,1,1,1,-2,-2,-2,4],d=[-4,3,0,1,-2,4,-1,2];const sum=f=>n.reduce((a,v,i)=>a+v*f(i),0);const tr=[sum(i=>d[i]),sum(i=>d[i]*q[i]),sum(i=>d[i]*p[i])];if(tr.some(x=>x)||new Set(d).size!==8)throw Error("bad 650 vector");const diff=d.flatMap((x,i)=>d.slice(i+1).map(y=>Math.abs(x-y)));const hs=[2,1,3];if(hs.some(i=>i===0)||q[7]!==0||p[7]===0)throw Error("bad embedding");return {tr,weights:d,traceSquare:sum(i=>d[i]**2),deltaMin:Math.min(...diff),deltaMax:Math.max(...diff),nRootsBrokenBy650:78-16,nGeneratorsBrokenAfter27:78-15};
+})(),null,2));
