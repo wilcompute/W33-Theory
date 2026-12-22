@@ -12,7 +12,7 @@
 \title{\textbf{Beyond Pascal's Triangle}\\[3pt]
 \large The three classical constants, neighborly surfaces,\\ fermionic partition indices, and coherent topology exchange}
 \author{W33--Theory research programme\\ \small Working research manuscript prepared for Wil Dahn}
-\date{22 December 2026}
+\date{22 December 2026 (revised)}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -115,7 +115,7 @@ Extract even powers:
  \end{cases}
  \label{eq:index}
 \end{equation}
-The first terms are $1-z-z^6+z^{11}+z^{13}-z^{20}-z^{35}+z^{44}+\cdots$.
+The first terms are $1-z-z^6+z^{11}+z^{13}-z^{20}-z^{35}+z^{46}+z^{50}+\cdots$.
 This signed indicator is not the number of nonisomorphic maps.
 
 \subsection{Finite $q$-Pascal and fermionic parity}
@@ -210,10 +210,42 @@ The required quotient coefficients emerge from uniform bounded-support patch exc
 For finite field order $q$ and rank $r$, Gaussian Pascal counts projective subspaces. Put $N={r\brack1}_q$, $L={r\brack2}_q$. A point pair determines a unique line, hence $L\binom{q+1}{2}=\binom N2$. If $N$ is admitted, the pair-expanded complete skeleton supports a triangular embedding; the Gaussian recurrence does not select faces. For $q=2,r\ge3$, $N=2^r-1$ is admitted. For $q=3,r=4$, $N=40,L=130$; selecting the 40 isotropic lines of W(3,3) requires an additional alternating form. 
 Multinomial Pascal counts occupancies of multiple species. Modulo prime $p$ the no-carry generalization of Lucas's theorem leads to $\binom{p+d-1}{d}^a$ retained cells at depth $a$ in a $d$-dimensional digit simplex. Its similarity dimension $\log_p\binom{p+d-1}{d}$ is not automatically a physical spectral dimension. Fractional binomial coefficients define series $(1+x)^\alpha$ but can have negative coefficients, so need not count finite states or probabilities. These structures are distinct; the formal $q$-product is especially fruitful because its coefficients count occupations before the parity projection.
 
+\section{A uniformly gapped local selector from affine Lie theory}
+The index alone leaves open whether paired zero modes survive. The previous Witt-algebra extension \cite{wittpacket} used the classical positive Witt bracket $[e_i,e_j]=(j-i)e_{i+j}$ and Goncharova's cohomology theorem to remove all such pairs, but its interaction amplitudes and ranges grow. Here we find an alternative with a particularly simple ground space.
+
+Take the positive nilradical of the untwisted affine $\mathfrak{sl}_2$ loop algebra. Label modes $e\otimes t^r$, $f\otimes t^{r+1}$, and $h\otimes t^{r+1}$ by $3r+1$, $3r+2$, and $3r+3$ respectively ($r\ge0$). Its Cartan grading assigns the affine simple root weight 2 and the other simple root weight 1. In a normalized basis the nonzero bracket coefficients are $\pm\sqrt2$. The exterior boundary merges distinct occupied modes via these coefficients and antisymmetry; Jacobi makes its square zero. Its Hodge Laplacian $H_{\mathrm{aff}}=dd^\dagger+d^\dagger d$ is a genuine positive Hamiltonian in this supplied metric.
+
+Let $W$ be total occupation weight and $j$ the number of $f$-modes minus the number of $e$-modes. The affine Cartan coefficients $(a,b)$ satisfy $W=2a+b$, $j=a-b$. The classical Kac--Moody Laplacian formula \cite{fuchswilmarth} gives
+\[
+ H_{\mathrm{aff}}\big|_{W,j}=
+ \left[a+b-(a-b)^2\right]I
+ =\frac{2}{3}\left(W-\frac{j(3j+1)}{2}\right)I .
+\]
+This is scalar even on each occupation basis vector. It produces the same pentagonal charges as the Witt model, but different positive energies and different harmonic vectors. The minimal weight at fixed $j>0$ is attained only by occupying $2,5,\ldots,3j-1$. For $j<0$ the analogous list is $1,4,\ldots,3|j|-2$, and for $j=0$ it is the vacuum. Adding any one neutral $h$-mode supplies an arbitrary positive multiple of three to this minimum. Therefore the harmonic states are exactly these prefix configurations, with the even-weight restriction selecting the neighborly surface ladder. In particular, genus six is simply the occupation state $|1,4,7\rangle$ in this alternative algebra, whereas its Witt counterpart is a nontrivial superposition. We verified all 24,661 states through $W=48$ and the scalar identity on 4,865,861 matrix entries.
+
+\subsection{Local projectors with exactly the same harmonic space}
+Write $E_r,F_r,H_r\in\{0,1\}$ for occupation bits in cell $r$. Define the commuting projector Hamiltonian on $L$ cells, with integer eigenvalues,
+\[
+ H_{\rm sel}=
+ \sum_{r=0}^{L-2}\left[(1-E_r)E_{r+1}+(1-F_r)F_{r+1}\right]
+ +E_0F_0+\sum_{r=0}^{L-1}H_r .
+\]
+Zero energy requires a prefix of each of the two real-root rails, and at most one rail nonempty; the neutral modes are empty. This is exactly the affine harmonic space for the cutoff $|j|\le L$. Unlike the preceding parity-odd boundary, this is a parity-even, local, uniformly gapped selector, not a local supercharge. It preserves only the harmonic projector, not the full Lie spectrum. Its first positive energy is at least 1 independently of $L$, and its ground words are locally distinguishable.
+
+In the even-weight sector $j\equiv0,1\pmod4$. Along each rail, consecutive admitted prefix lengths differ by 1 or 3. Implement a coherent transition between lengths $k,k+d$ ($d=1,3$) by simultaneously raising those $d$ bits and adding the Hermitian conjugate, conditioned on a preceding occupied bit and a following vacant bit, with boundary controls excluding occupation of the opposite rail. These terms have support at most five bits and preserve the legal subspace exactly. Projected to the ordered admitted $j$ labels they are equal-amplitude hopping on a path. Thus the constant-amplitude update moves between allowed genus labels, without the exponentially large copy-and-sum graphs of the earlier construction. This does not yet transport actual surface homology or conserve the full integer weight (only its parity).
+
+For penalty $U$ and hopping amplitude $J>0$, every violating occupation with $B\ge1$ violated projectors has at most $2B+4$ allowed directed hops: each rail has one more descending than ascending occupied-bit boundary when the endpoints are padded by 1 and 0, and each descent yields at most two moves. Gershgorin's bound therefore puts the illegal-sector bottom above $U-6J$ if $U>2J$. The legal path band lies within $[-2J,2J]$; for $U>8J$ its separation from illegal states is uniform in $L$. Exhaustive tests through eight cells checked 87,380 two-rail configurations and 123,790 directed moves. Neutral bits only add penalty. This is a local quantum geometry-label model, not a dynamical derivation of a physical lattice.
+
+\subsection{Exceptional comparison: identical graded index, unequal harmonic spaces}
+For an untwisted affine algebra of finite rank $\ell$ and Coxeter number $h$, assign grade 2 to the affine simple root and grade 1 to the others. Then a loop translation has grade $h+1$. The number of positive finite roots of height $r$ equals the number of exponents at least $r$; the symmetry of exponents about $h/2$ implies that every positive grade has multiplicity $\ell$ (imaginary modes also have rank multiplicity). The common graded exterior Euler index is
+$\prod_{m\ge1}(1-x^m)^\ell$. In rank 8 this equals the index of eight independent affine $A_1$ copies, but not their harmonic degeneracies.
+
+For affine $E_8$ we reconstructed all 240 finite roots by reflections, assembled the affine Cartan form, and enumerated Weyl weights $\rho-w\rho$ up to grade 24 through 40,825 orbit elements. Each has zero Cartan Laplace eigenvalue and harmonic parity given by Coxeter length. The rank-eight index agrees with the direct product of eight independent selectors at every tested grade. At grade 2 the affine $E_8$ harmonic dimensions are $(21,1)$ in even and odd parity, whereas the eight independent $A_1$ copies have $(28,8)$. Both yield the same signed index 20. At grade 24 the pairs are $(3421,2231)$ and $(23870,22680)$, both index 1190. The equality of Euler products is the classical generalized denominator specialization \cite{macdonald}; the operator comparison is the new project computation. Equality of a graded index does not identify quantum information registers, and the exceptional model does not individually select the genus ladder.
+
 \section{Reproducibility and outlook}
 The accompanying research packet includes three executable replays. \texttt{pascal\_genus\_index.py} verifies 4,001 integer coefficients, 5,272,175 partitions in Franklin's involution through charge 100, and 8,190 subset cases for finite Gaussian polynomials. \texttt{genus\_constants.py} checks the genus resolvent and the residue-filtered limits: truncation at $n<2\times10^6$ gives $\pi\approx3.1415925902$. \texttt{patch\_oscillator.py} validates 350 orientable triangulation configurations through eight disjoint patches, uniform layer projections and the dependent-path comparator. Prior Hodge, surgery and heat-trace computations are independently documented in \cite{prior}. Finite tests support, not substitute for, the proofs.
 
-The strongest extension is not another coincidence of cardinalities. A graded trace selects a known family of topologies; a genus resolvent gives $\pi$; and a uniform switch model yields precise Pascal couplings. Open problems include making partition pairing local, deriving reciprocal gauge-preserving exchanges for the minimal neighborly ladder, and establishing a controlled continuum limit. No physical coupling, particle spectrum or complete TOE is claimed.
+The strongest extension is not another coincidence of cardinalities. A graded trace selects a known family of topologies; a genus resolvent gives $\pi$; and a uniform switch model yields precise Pascal couplings. Open problems include making partition pairing local, deriving reciprocal gauge-preserving exchanges for the minimal neighborly ladder, and establishing a controlled continuum limit. The new affine, local-prefix and exceptional-index computations are available in the companion affine-genus research packet. No physical coupling, particle spectrum or complete TOE is claimed.
 
 \begin{thebibliography}{99}
 \bibitem{schwartz} R. Schwartz, \emph{Fee-fi-fo-fum: Deriving $e$, $\phi$, and $\pi$ from Pascal's Triangle}, Journal of Research in Progress, vol. 1, Howard Community College (2018), pp. 57--64. \href{https://pressbooks.howardcc.edu/jrip1/chapter/fee-fi-fo-fum-deriving-e-latex-theta\%CE\%B8-and-latex-pi\%CF\%80-from-pascals-triangle/}{Online article}. Mentors: M. Long and L. F. Tokoly.
@@ -225,5 +257,9 @@ The strongest extension is not another coincidence of cardinalities. A graded tr
 \bibitem{dual} J. Bokowski and Kevin H., Polyhedral Embeddings of Triangular Regular Maps of Genus $2\leq g\leq14$, and Neighborly Spatial Polyhedra, \emph{Symmetry} 17 (2025), 622. \href{https://www.mdpi.com/2073-8994/17/4/622}{Article}.
 \bibitem{dlmf} NIST Digital Library of Mathematical Functions, \href{https://dlmf.nist.gov/27.14}{Section 27.14, Unrestricted Partitions}; \href{https://dlmf.nist.gov/20.5}{Section 20.5, Infinite Products}.
 \bibitem{prior} W33--Theory research repository, Pascal toroidal oscillator genus packet (22 December 2026). \href{https://github.com/wilcompute/W33-Theory/tree/32932ee822f41edfaace2bb3d5509b1ff7b4c071/analysis/rocky_toe_replays/pascal_toroidal_oscillator_genus_20261222}{Source, proofs and replay}.
+
+\bibitem{wittpacket} W33--Theory research repository, Witt genus Hamiltonian and local compiler (22 December 2026). \href{https://github.com/wilcompute/W33-Theory/tree/02ecb2a21fe0d0f33040b98956fd31bd263fc509/analysis/rocky_toe_replays/witt_genus_local_compiler_20261222}{Proofs and replays}.
+\bibitem{fuchswilmarth} D. Fuchs and C. Wilmarth, Laplacian spectrum for the nilpotent Kac--Moody Lie algebras, \emph{Pacific J. Math.} 247 (2010), 323--336. \href{https://msp.org/pjm/2010/247-2/pjm-v247-n2-p04-s.pdf}{Article}.
+\bibitem{macdonald} I. G. Macdonald, Affine root systems and Dedekind's eta-function, \emph{Invent. Math.} 15 (1972), 91--143.
 \end{thebibliography}
 \end{document}

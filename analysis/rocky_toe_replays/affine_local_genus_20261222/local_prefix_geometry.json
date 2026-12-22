@@ -1,0 +1,185 @@
+{
+  "checked_two_rail_configurations": 87380,
+  "directed_move_checks": 123790,
+  "penalty": 9.0,
+  "hop": 1.0,
+  "analytic_uniform_legal_illegal_band_separation": 1.0,
+  "data": [
+    {
+      "L": 1,
+      "all_bitsets": 8,
+      "two_rail_states": 4,
+      "even_genus_labels": [
+        0,
+        1
+      ],
+      "even_genus": [
+        0,
+        1
+      ],
+      "min_illegal_energy": 9.0,
+      "legal_band_min": -1.0000000000000002,
+      "legal_band_max": 1.0000000000000002
+    },
+    {
+      "L": 2,
+      "all_bitsets": 64,
+      "two_rail_states": 16,
+      "even_genus_labels": [
+        0,
+        1
+      ],
+      "even_genus": [
+        0,
+        1
+      ],
+      "min_illegal_energy": 7.999999999999998,
+      "legal_band_min": -1.0000000000000002,
+      "legal_band_max": 1.0000000000000002
+    },
+    {
+      "L": 3,
+      "all_bitsets": 512,
+      "two_rail_states": 64,
+      "even_genus_labels": [
+        -3,
+        0,
+        1
+      ],
+      "even_genus": [
+        6,
+        0,
+        1
+      ],
+      "min_illegal_energy": 7.585786437626903,
+      "legal_band_min": -1.4142135623730951,
+      "legal_band_max": 1.4142135623730951
+    },
+    {
+      "L": 4,
+      "all_bitsets": 4096,
+      "two_rail_states": 256,
+      "even_genus_labels": [
+        -4,
+        -3,
+        0,
+        1,
+        4
+      ],
+      "even_genus": [
+        11,
+        6,
+        0,
+        1,
+        13
+      ],
+      "min_illegal_energy": 6.585786437626904,
+      "legal_band_min": -1.7320508075688774,
+      "legal_band_max": 1.7320508075688774
+    },
+    {
+      "L": 5,
+      "all_bitsets": 32768,
+      "two_rail_states": 1024,
+      "even_genus_labels": [
+        -4,
+        -3,
+        0,
+        1,
+        4,
+        5
+      ],
+      "even_genus": [
+        11,
+        6,
+        0,
+        1,
+        13,
+        20
+      ],
+      "min_illegal_energy": 6.381966011250106,
+      "legal_band_min": -1.8019377358048383,
+      "legal_band_max": 1.8019377358048383
+    },
+    {
+      "L": 6,
+      "all_bitsets": 262144,
+      "two_rail_states": 4096,
+      "even_genus_labels": [
+        -4,
+        -3,
+        0,
+        1,
+        4,
+        5
+      ],
+      "even_genus": [
+        11,
+        6,
+        0,
+        1,
+        13,
+        20
+      ],
+      "min_illegal_energy": null,
+      "legal_band_min": -1.8019377358048383,
+      "legal_band_max": 1.8019377358048383
+    },
+    {
+      "L": 7,
+      "all_bitsets": 2097152,
+      "two_rail_states": 16384,
+      "even_genus_labels": [
+        -7,
+        -4,
+        -3,
+        0,
+        1,
+        4,
+        5
+      ],
+      "even_genus": [
+        35,
+        11,
+        6,
+        0,
+        1,
+        13,
+        20
+      ],
+      "min_illegal_energy": null,
+      "legal_band_min": -1.8477590650225735,
+      "legal_band_max": 1.8477590650225735
+    },
+    {
+      "L": 8,
+      "all_bitsets": 16777216,
+      "two_rail_states": 65536,
+      "even_genus_labels": [
+        -8,
+        -7,
+        -4,
+        -3,
+        0,
+        1,
+        4,
+        5,
+        8
+      ],
+      "even_genus": [
+        46,
+        35,
+        11,
+        6,
+        0,
+        1,
+        13,
+        20,
+        50
+      ],
+      "min_illegal_energy": null,
+      "legal_band_min": -1.902113032590307,
+      "legal_band_max": 1.902113032590307
+    }
+  ]
+}

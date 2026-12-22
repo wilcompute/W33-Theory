@@ -1,0 +1,586 @@
+{
+  "states": 24661,
+  "exact_scalar_matrix_entries": 4865861,
+  "nilpotence_blocks": 448,
+  "prefix_checks": 11,
+  "gap_formula_checks": 598,
+  "gaps": [
+    {
+      "j": -3,
+      "W": 12,
+      "genus": 6,
+      "gap": 8
+    },
+    {
+      "j": -4,
+      "W": 22,
+      "genus": 11,
+      "gap": 10
+    },
+    {
+      "j": 4,
+      "W": 26,
+      "genus": 13,
+      "gap": 14
+    },
+    {
+      "j": 5,
+      "W": 40,
+      "genus": 20,
+      "gap": 12
+    },
+    {
+      "j": -7,
+      "W": 70,
+      "genus": 35,
+      "gap": 20
+    },
+    {
+      "j": -8,
+      "W": 92,
+      "genus": 46,
+      "gap": 10
+    },
+    {
+      "j": 8,
+      "W": 100,
+      "genus": 50,
+      "gap": 20
+    }
+  ],
+  "spectra": [
+    {
+      "W": 0,
+      "dimension": 1,
+      "spectrum": {
+        "0": 1
+      },
+      "zero_states": [
+        []
+      ]
+    },
+    {
+      "W": 1,
+      "dimension": 1,
+      "spectrum": {
+        "0": 1
+      },
+      "zero_states": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "W": 2,
+      "dimension": 1,
+      "spectrum": {
+        "0": 1
+      },
+      "zero_states": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "W": 3,
+      "dimension": 2,
+      "spectrum": {
+        "2": 2
+      },
+      "zero_states": []
+    },
+    {
+      "W": 4,
+      "dimension": 2,
+      "spectrum": {
+        "2": 2
+      },
+      "zero_states": []
+    },
+    {
+      "W": 5,
+      "dimension": 3,
+      "spectrum": {
+        "0": 1,
+        "2": 2
+      },
+      "zero_states": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "W": 6,
+      "dimension": 4,
+      "spectrum": {
+        "4": 4
+      },
+      "zero_states": []
+    },
+    {
+      "W": 7,
+      "dimension": 5,
+      "spectrum": {
+        "0": 1,
+        "4": 4
+      },
+      "zero_states": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "W": 8,
+      "dimension": 6,
+      "spectrum": {
+        "2": 2,
+        "4": 4
+      },
+      "zero_states": []
+    },
+    {
+      "W": 9,
+      "dimension": 8,
+      "spectrum": {
+        "6": 8
+      },
+      "zero_states": []
+    },
+    {
+      "W": 10,
+      "dimension": 10,
+      "spectrum": {
+        "2": 2,
+        "6": 8
+      },
+      "zero_states": []
+    },
+    {
+      "W": 11,
+      "dimension": 12,
+      "spectrum": {
+        "4": 4,
+        "6": 8
+      },
+      "zero_states": []
+    },
+    {
+      "W": 12,
+      "dimension": 15,
+      "spectrum": {
+        "0": 1,
+        "8": 14
+      },
+      "zero_states": [
+        [
+          1,
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "W": 13,
+      "dimension": 18,
+      "spectrum": {
+        "4": 4,
+        "8": 14
+      },
+      "zero_states": []
+    },
+    {
+      "W": 14,
+      "dimension": 22,
+      "spectrum": {
+        "6": 8,
+        "8": 14
+      },
+      "zero_states": []
+    },
+    {
+      "W": 15,
+      "dimension": 27,
+      "spectrum": {
+        "0": 1,
+        "2": 2,
+        "10": 24
+      },
+      "zero_states": [
+        [
+          2,
+          5,
+          8
+        ]
+      ]
+    },
+    {
+      "W": 16,
+      "dimension": 32,
+      "spectrum": {
+        "6": 8,
+        "10": 24
+      },
+      "zero_states": []
+    },
+    {
+      "W": 17,
+      "dimension": 38,
+      "spectrum": {
+        "8": 14,
+        "10": 24
+      },
+      "zero_states": []
+    },
+    {
+      "W": 18,
+      "dimension": 46,
+      "spectrum": {
+        "2": 2,
+        "4": 4,
+        "12": 40
+      },
+      "zero_states": []
+    },
+    {
+      "W": 19,
+      "dimension": 54,
+      "spectrum": {
+        "8": 14,
+        "12": 40
+      },
+      "zero_states": []
+    },
+    {
+      "W": 20,
+      "dimension": 64,
+      "spectrum": {
+        "10": 24,
+        "12": 40
+      },
+      "zero_states": []
+    },
+    {
+      "W": 21,
+      "dimension": 76,
+      "spectrum": {
+        "4": 4,
+        "6": 8,
+        "14": 64
+      },
+      "zero_states": []
+    },
+    {
+      "W": 22,
+      "dimension": 89,
+      "spectrum": {
+        "0": 1,
+        "10": 24,
+        "14": 64
+      },
+      "zero_states": [
+        [
+          1,
+          4,
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "W": 23,
+      "dimension": 104,
+      "spectrum": {
+        "12": 40,
+        "14": 64
+      },
+      "zero_states": []
+    },
+    {
+      "W": 24,
+      "dimension": 122,
+      "spectrum": {
+        "6": 8,
+        "8": 14,
+        "16": 100
+      },
+      "zero_states": []
+    },
+    {
+      "W": 25,
+      "dimension": 142,
+      "spectrum": {
+        "2": 2,
+        "12": 40,
+        "16": 100
+      },
+      "zero_states": []
+    },
+    {
+      "W": 26,
+      "dimension": 165,
+      "spectrum": {
+        "0": 1,
+        "14": 64,
+        "16": 100
+      },
+      "zero_states": [
+        [
+          2,
+          5,
+          8,
+          11
+        ]
+      ]
+    },
+    {
+      "W": 27,
+      "dimension": 192,
+      "spectrum": {
+        "8": 14,
+        "10": 24,
+        "18": 154
+      },
+      "zero_states": []
+    },
+    {
+      "W": 28,
+      "dimension": 222,
+      "spectrum": {
+        "4": 4,
+        "14": 64,
+        "18": 154
+      },
+      "zero_states": []
+    },
+    {
+      "W": 29,
+      "dimension": 256,
+      "spectrum": {
+        "2": 2,
+        "16": 100,
+        "18": 154
+      },
+      "zero_states": []
+    },
+    {
+      "W": 30,
+      "dimension": 296,
+      "spectrum": {
+        "10": 24,
+        "12": 40,
+        "20": 232
+      },
+      "zero_states": []
+    },
+    {
+      "W": 31,
+      "dimension": 340,
+      "spectrum": {
+        "6": 8,
+        "16": 100,
+        "20": 232
+      },
+      "zero_states": []
+    },
+    {
+      "W": 32,
+      "dimension": 390,
+      "spectrum": {
+        "4": 4,
+        "18": 154,
+        "20": 232
+      },
+      "zero_states": []
+    },
+    {
+      "W": 33,
+      "dimension": 448,
+      "spectrum": {
+        "12": 40,
+        "14": 64,
+        "22": 344
+      },
+      "zero_states": []
+    },
+    {
+      "W": 34,
+      "dimension": 512,
+      "spectrum": {
+        "8": 14,
+        "18": 154,
+        "22": 344
+      },
+      "zero_states": []
+    },
+    {
+      "W": 35,
+      "dimension": 585,
+      "spectrum": {
+        "0": 1,
+        "6": 8,
+        "20": 232,
+        "22": 344
+      },
+      "zero_states": [
+        [
+          1,
+          4,
+          7,
+          10,
+          13
+        ]
+      ]
+    },
+    {
+      "W": 36,
+      "dimension": 668,
+      "spectrum": {
+        "14": 64,
+        "16": 100,
+        "24": 504
+      },
+      "zero_states": []
+    },
+    {
+      "W": 37,
+      "dimension": 760,
+      "spectrum": {
+        "10": 24,
+        "20": 232,
+        "24": 504
+      },
+      "zero_states": []
+    },
+    {
+      "W": 38,
+      "dimension": 864,
+      "spectrum": {
+        "2": 2,
+        "8": 14,
+        "22": 344,
+        "24": 504
+      },
+      "zero_states": []
+    },
+    {
+      "W": 39,
+      "dimension": 982,
+      "spectrum": {
+        "16": 100,
+        "18": 154,
+        "26": 728
+      },
+      "zero_states": []
+    },
+    {
+      "W": 40,
+      "dimension": 1113,
+      "spectrum": {
+        "0": 1,
+        "12": 40,
+        "22": 344,
+        "26": 728
+      },
+      "zero_states": [
+        [
+          2,
+          5,
+          8,
+          11,
+          14
+        ]
+      ]
+    },
+    {
+      "W": 41,
+      "dimension": 1260,
+      "spectrum": {
+        "4": 4,
+        "10": 24,
+        "24": 504,
+        "26": 728
+      },
+      "zero_states": []
+    },
+    {
+      "W": 42,
+      "dimension": 1426,
+      "spectrum": {
+        "18": 154,
+        "20": 232,
+        "28": 1040
+      },
+      "zero_states": []
+    },
+    {
+      "W": 43,
+      "dimension": 1610,
+      "spectrum": {
+        "2": 2,
+        "14": 64,
+        "24": 504,
+        "28": 1040
+      },
+      "zero_states": []
+    },
+    {
+      "W": 44,
+      "dimension": 1816,
+      "spectrum": {
+        "6": 8,
+        "12": 40,
+        "26": 728,
+        "28": 1040
+      },
+      "zero_states": []
+    },
+    {
+      "W": 45,
+      "dimension": 2048,
+      "spectrum": {
+        "20": 232,
+        "22": 344,
+        "30": 1472
+      },
+      "zero_states": []
+    },
+    {
+      "W": 46,
+      "dimension": 2304,
+      "spectrum": {
+        "4": 4,
+        "16": 100,
+        "26": 728,
+        "30": 1472
+      },
+      "zero_states": []
+    },
+    {
+      "W": 47,
+      "dimension": 2590,
+      "spectrum": {
+        "8": 14,
+        "14": 64,
+        "28": 1040,
+        "30": 1472
+      },
+      "zero_states": []
+    },
+    {
+      "W": 48,
+      "dimension": 2910,
+      "spectrum": {
+        "22": 344,
+        "24": 504,
+        "32": 2062
+      },
+      "zero_states": []
+    }
+  ]
+}
