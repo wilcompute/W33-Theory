@@ -1,0 +1,264 @@
+{
+  "frame_joint_spectrum": [
+    {
+      "A": -14,
+      "S": 0,
+      "multiplicity": 50,
+      "weights": [
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "A": -5,
+      "S": 0,
+      "multiplicity": 700,
+      "weights": [
+        "0",
+        "3/7",
+        "4/7"
+      ]
+    },
+    {
+      "A": -2,
+      "S": 18,
+      "multiplicity": 168,
+      "weights": [
+        "2/7",
+        "0",
+        "5/7"
+      ]
+    },
+    {
+      "A": 3,
+      "S": 8,
+      "multiplicity": 972,
+      "weights": [
+        "8/63",
+        "5/9",
+        "20/63"
+      ]
+    },
+    {
+      "A": 10,
+      "S": 36,
+      "multiplicity": 50,
+      "weights": [
+        "4/7",
+        "0",
+        "3/7"
+      ]
+    },
+    {
+      "A": 13,
+      "S": 18,
+      "multiplicity": 84,
+      "weights": [
+        "2/7",
+        "5/7",
+        "0"
+      ]
+    },
+    {
+      "A": 28,
+      "S": 63,
+      "multiplicity": 1,
+      "weights": [
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "integer_trace_moments": [
+    2025,
+    0,
+    56700,
+    56700,
+    5953500,
+    24551100,
+    1325475900
+  ],
+  "active_ranks": [
+    1275,
+    1756,
+    1940
+  ],
+  "dark_ranks": [
+    300,
+    4544,
+    4360
+  ],
+  "flag_count": 14175,
+  "degree": 10,
+  "arcs": 141750,
+  "undirected_edges": 70875,
+  "gap_equal_strength": 1.575571099101948,
+  "phase_gap": 0.5689949814762445,
+  "crossing_ratio": 14,
+  "crossing_energy_over_kappa": 2,
+  "crossing_multiplicity": 134,
+  "gap_scan": [
+    {
+      "eta_over_kappa": 0.001,
+      "gap": 0.0004285306132169699,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 0.01,
+      "gap": 0.00428163362742183,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 0.1,
+      "gap": 0.042449976665867195,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 0.5,
+      "gap": 0.20421837383476985,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 1,
+      "gap": 0.3889597513739191,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 2,
+      "gap": 0.7049821158083445,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 4,
+      "gap": 1.1640795479721286,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 7,
+      "gap": 1.5755710991019491,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 10,
+      "gap": 1.8124549063692263,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 13.99,
+      "gap": 1.9996426417755253,
+      "sector": 10
+    },
+    {
+      "eta_over_kappa": 14,
+      "gap": 1.9999999999999991,
+      "sector": 13
+    },
+    {
+      "eta_over_kappa": 14.01,
+      "gap": 2.0001098065707947,
+      "sector": 13
+    },
+    {
+      "eta_over_kappa": 20,
+      "gap": 2.045220407494568,
+      "sector": 13
+    },
+    {
+      "eta_over_kappa": 100,
+      "gap": 2.1242540743505707,
+      "sector": 13
+    },
+    {
+      "eta_over_kappa": 1000,
+      "gap": 2.141018046993679,
+      "sector": 13
+    }
+  ],
+  "grover_plus1_multiplicity": 56702,
+  "grover_minus1_multiplicity": 56700,
+  "nonperiodicity_cos": "3/10",
+  "adjacency_spectrum_blocks": [
+    [
+      4.0,
+      50,
+      -14
+    ],
+    [
+      5.605551275463988,
+      700,
+      -5
+    ],
+    [
+      -1.6055512754639878,
+      700,
+      -5
+    ],
+    [
+      7.0,
+      168,
+      -2
+    ],
+    [
+      0.0,
+      168,
+      -2
+    ],
+    [
+      7.0,
+      972,
+      3
+    ],
+    [
+      2.2360679774997907,
+      972,
+      3
+    ],
+    [
+      -2.2360679774997934,
+      972,
+      3
+    ],
+    [
+      8.42442890089805,
+      50,
+      10
+    ],
+    [
+      -1.424428900898052,
+      50,
+      10
+    ],
+    [
+      8.16227766016838,
+      84,
+      13
+    ],
+    [
+      1.83772233983162,
+      84,
+      13
+    ],
+    [
+      10.0,
+      1,
+      28
+    ],
+    [
+      3,
+      300,
+      "dark"
+    ],
+    [
+      0,
+      4544,
+      "dark"
+    ],
+    [
+      -3,
+      4360,
+      "dark"
+    ]
+  ]
+}
