@@ -1,4 +1,4 @@
-# Claude track — front page (as of Pass 13091, 2026-12-22)
+# Claude track — front page (as of Pass 13092, 2026-12-22)
 
 **Programme:** the Higgs quartic zero λ(μ₀) = 0 at μ₀ ≈ 4.9·10¹⁰ GeV (PDG 2026 M_t = 172.60 ± 0.27), and the competing completions that explain it.
 

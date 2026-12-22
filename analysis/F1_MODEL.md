@@ -5,7 +5,7 @@ This file collects, in one place, the heterotic construction the Claude track ha
 - **[chosen]**: a choice among allowed options;
 - **[open]**: not done.
 
-> **Pass 13091: this is not one consistent model.** (a) The de Sitter vacua of section 4 used curvature and flux coefficients that geometry does not allow; the chosen point t = 63.35 is withdrawn. (b) On F1 the visible gauge coupling diverges unless S is very large, and the hidden condensate is then far too weak to break supersymmetry at μ0. (c) Section 4 was computed on K3 × T² with hidden F4, while the best five-brane solution here has hidden E7 on F1. (d) The smooth threefold is simply connected, so no Wilson line can break E6, and no other breaking is built. Sections 1–3 stand as separate geometric results.
+> **Pass 13091: this is not one consistent model.** (a) The de Sitter vacua of section 4 used curvature and flux coefficients that geometry does not allow; the chosen point t = 63.35 is withdrawn. (b) On F1 the visible gauge coupling diverges unless S is very large, and the hidden condensate is then far too weak to break supersymmetry at μ0. (c) Section 4 was computed on K3 × T² with hidden F4, while the best five-brane solution here has hidden E7 on F1. (d) The smooth threefold is simply connected, so no Wilson line can break E6, and no other breaking is built. Sections 1–3 stand as separate geometric results. **A better starting point already exists:** `papers/toe_core/toe_core.pdf` (Passes 12882–12900) has three families on the Tian–Yau manifold with a free ℤ₃, Wilson-line breaking and no five-branes (Pass 13092).
 
 It is not a theory of everything. It is a single candidate vacuum with its known gaps listed.
 

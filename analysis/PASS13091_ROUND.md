@@ -39,6 +39,8 @@ Two further inconsistencies in F1_MODEL.md: the vacuum was computed for hidden F
 
 ## D. Which hidden group? (creative, inconclusive)
 
+> **Withdrawn by Pass 13092.** The numbers below assume a condensate prefactor of order M_P^3. With the physical cutoff cubed (3e16 GeV) F4 needs 1/alpha_hid = 7, not 27, and with 7e15 GeV no group works. "t of order 4" is not supported.
+
 If the condensate sets m3/2 ~ mu0, then 1/alpha_hid is fixed by the dual Coxeter number: F4 21-32, E6 28-42, E7 41-63 (A = 0.1-10, t = 1-4, m3/2 within x3). MSSM running above mu0 crosses at 1/alpha_U = 36-39 (not one point). F4 then fits at t ~ 3.8, through 1/alpha_hid = 1/alpha_U - 3t. One free parameter fits one number, so this is a consistency statement, not evidence. It does say where a repaired K3 x T2 vacuum should be sought: **t of order 4, not 63.**
 
 ## E. Where could three come from? Families come in odd numbers
