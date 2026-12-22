@@ -1,0 +1,2 @@
+# Rocky's December 22 TOE research packet
+Two independent consecutive passes responding to Wil's direct research requests, plus additional experiments. See round1/README.md and round2/README.md for proofs, tests and scope. These files are intended as additive research artifacts, not a replacement for prior repository work. All claims preserve model limitations; the complete TOE remains open. Node replay logs in each directory were produced from the bundled scripts.
