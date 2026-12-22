@@ -1,0 +1,206 @@
+{
+  "bounded_interval": [
+    {
+      "width": 1,
+      "max_start": 0,
+      "max_mode_touched": 0,
+      "charge_preserving_odd_differences": 0,
+      "witness": null
+    },
+    {
+      "width": 2,
+      "max_start": 1,
+      "max_mode_touched": 3,
+      "charge_preserving_odd_differences": 2,
+      "witness": [
+        1,
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 3,
+      "max_start": 2,
+      "max_mode_touched": 5,
+      "charge_preserving_odd_differences": 6,
+      "witness": [
+        2,
+        [
+          -1,
+          -1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 4,
+      "max_start": 4,
+      "max_mode_touched": 8,
+      "charge_preserving_odd_differences": 18,
+      "witness": [
+        4,
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 5,
+      "max_start": 6,
+      "max_mode_touched": 11,
+      "charge_preserving_odd_differences": 54,
+      "witness": [
+        6,
+        [
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 6,
+      "max_start": 9,
+      "max_mode_touched": 15,
+      "charge_preserving_odd_differences": 164,
+      "witness": [
+        9,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 7,
+      "max_start": 12,
+      "max_mode_touched": 19,
+      "charge_preserving_odd_differences": 494,
+      "witness": [
+        12,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 8,
+      "max_start": 16,
+      "max_mode_touched": 24,
+      "charge_preserving_odd_differences": 1488,
+      "witness": [
+        16,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 9,
+      "max_start": 20,
+      "max_mode_touched": 29,
+      "charge_preserving_odd_differences": 4466,
+      "witness": [
+        20,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "width": 10,
+      "max_start": 25,
+      "max_mode_touched": 35,
+      "charge_preserving_odd_differences": 13364,
+      "witness": [
+        25,
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "finite_difference": [
+    {
+      "N": 32,
+      "Jacobi_123": 0.17966163109997968,
+      "scaled": 4.660103454249724
+    },
+    {
+      "N": 64,
+      "Jacobi_123": 0.05441168148007547,
+      "scaled": 5.645369314847863
+    },
+    {
+      "N": 128,
+      "Jacobi_123": 0.014240734155757107,
+      "scaled": 5.91006941428604
+    },
+    {
+      "N": 256,
+      "Jacobi_123": 0.0036007653431662234,
+      "scaled": 5.977437087136323
+    },
+    {
+      "N": 512,
+      "Jacobi_123": 0.0009027390293603332,
+      "scaled": 5.994354243988624
+    },
+    {
+      "N": 1024,
+      "Jacobi_123": 0.00022584416564574994,
+      "scaled": 5.998588246607419
+    }
+  ],
+  "exact_Witt_Jacobi_triples": 6859
+}
