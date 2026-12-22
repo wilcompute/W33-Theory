@@ -1,4 +1,4 @@
-# The F1 model, end to end (status as of Pass 13084)
+# The F1 model, end to end (status as of Pass 13085)
 
 This file collects, in one place, the heterotic construction the Claude track has assembled in Passes 13044–13084. Each line is tagged:
 - **[derived]**: computed and checked, with a control where possible;
@@ -35,7 +35,8 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | bundle | SU(2) spectral cover through the short-root SU(2) of G2 (index 3); commutant F4 × SU(2); 12 completions on F1 | [derived] | 13082 |
 | excluded routes | principal SU(2) (index 28); SO(4) ⊂ G2 (needs at least 16S + 28E of room) | [derived] | 13081, 13084 |
 | Fibonacci | F4 at level 1 survives in every hidden remnant: E8₁ ⊃ G2₁ × F4₁, E7₁ ⊃ F4₁ × SU(2)₃, E6₁ ⊃ F4₁ × Potts | [derived] | 13083 |
-| five-branes | unavoidable in single-bundle FMW constructions on F1: base class about 5S + 6E and 73–112 fibre branes, giving about 100 U(1)s and about 300 moduli | [derived] (cost) / [open] (stabilisation) | 13082–84 |
+| five-branes | unavoidable in single-bundle FMW constructions on F1 and on all of F0, F2, dP2–dP8: base class about 5S + 6E and 73–112 fibre branes, giving about 100 U(1)s and about 300 moduli | [derived] (cost) / [open] (stabilisation) | 13082–85 |
+| dark radiation | ~100 brane U(1)s: ΔN_eff ≈ 5.4 if ever thermal (excluded); a decaying modulus must branch into them at under 5–10% of its rate into the SM | [derived] constraint | 13085 |
 
 ## 4. Vacuum
 
@@ -44,6 +45,7 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | shape modulus | frozen by the Z6 action at τ = e^{iπ/3} | [derived] | 13075 |
 | dilaton and size | no perturbative de Sitter (exact null-space criterion); F4 gaugino condensate + one-loop + curvature + flux gives de Sitter with the axion stable (18 natural-sign points) | [derived] (two-modulus model) | 13076–77 |
 | spectrum | moduli 2–10 × m3/2; V = 0.2–8 m3/2² M_P² | [derived] | 13078 |
+| Im T axion | exactly flat in the two-modulus model (W has no T dependence): a massless axion until worldsheet instantons e^{-2πT} lift it | [derived] flat / [open] mass | 13085 |
 | cosmological constant | needs about 10¹⁰¹ vacua; F1's 488 flux integers give that at Σn² ≤ 65 (the best base tested) | landscape selection, not explanation | 13079–83 |
 | SUSY scale and Higgs | m3/2 near μ0 at 3 of 18 points; tan β in [0.84, 1.19] (Higgs Parity); stop mixing below 1.25 M_S | [derived] window | 13078–80 |
 
@@ -58,7 +60,8 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 
 ## 6. Open items, in priority order
 
-1. Five-brane moduli and their 100 or so U(1)s: stabilisation, or a hidden bundle that removes them.
+1. Five-brane moduli and their 100 or so U(1)s: stabilisation, or a hidden bundle that removes them. These U(1)s are now also a dark-radiation constraint (13085).
+1a. The Im T axion: its mass from worldsheet instantons, and its role (dark matter, dark energy or QCD axion).
 2. The visible bundle on the resolved torsion threefold. The cover meets the type-IV points 75–78 times.
 3. Predicting the light-family coefficients.
 4. Dynamical gravity and the photon/graviton speed relation.
