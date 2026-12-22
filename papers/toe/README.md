@@ -19,7 +19,7 @@ One paper that carries the programme's central argument. It is **not** a finishe
 | gate | what must exist | now |
 |---|---|---|
 | 1 one spectrum | couplings and flavour use the same particle content | flavour kept, hypercharge link dropped (v0.2); ordinary SO(10) unification works with two moderate thresholds (v0.3); the common value is unexplained |
-| 2 origin of S | partner matrix computed from a geometry, including its diagonal | partly: Tian-Yau with three line bundles is out, with its tangent bundle it gives the right form for D and leptons (v0.3); up-type masses need SUSY breaking there and lose the link to S (v0.4); steps and vacuum values open |
+| 2 origin of S | partner matrix computed from a geometry, including its diagonal | partly: Tian-Yau with three line bundles is out, with its tangent bundle it gives the right form for D and leptons (v0.3); data require up masses ~ S^-1, which the induced Higgs there does not give (v0.5): an up-type partner or another n = 1 source is needed; steps open, loop mechanism for vacuum values proposed |
 | 3 vacuum | one stabilised vacuum with quantised coefficients | open; last candidate withdrawn |
 | 4 gravity | Einstein's equations from the microscopic rule, with the right coefficient | open; benchmarks and no-go results only |
 | 5 blind test | one number predicted before it is measured, then confirmed | waiting: gamma, delta_CP, m_u/m_c |
