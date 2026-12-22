@@ -1,0 +1,47 @@
+{
+  "bare_uniform": -6.0,
+  "parameters": {
+    "mu": 4.0,
+    "J": 8.0,
+    "t": 0.5
+  },
+  "soft_boson": [
+    {
+      "frame": 276,
+      "second_order_shift": -5.985574896065049,
+      "oscillator_truncation_bound": 3.441734550513646e-22,
+      "max_changed_auxiliaries": 3,
+      "intermediate_terms": 3108
+    },
+    {
+      "frame": 277,
+      "second_order_shift": -5.9855740754192714,
+      "oscillator_truncation_bound": 3.4439573515014655e-22,
+      "max_changed_auxiliaries": 3,
+      "intermediate_terms": 3108
+    },
+    {
+      "frame": 327,
+      "second_order_shift": -5.985575999340854,
+      "oscillator_truncation_bound": 3.4382089894602564e-22,
+      "max_changed_auxiliaries": 3,
+      "intermediate_terms": 3108
+    }
+  ],
+  "hard_spin": [
+    {
+      "frame": 1,
+      "second_order_shift": -5.875236493003593,
+      "oscillator_truncation_bound": 0.0,
+      "max_changed_auxiliaries": 3,
+      "intermediate_terms": 132
+    },
+    {
+      "frame": 153,
+      "second_order_shift": -5.8730713994240284,
+      "oscillator_truncation_bound": 0.0,
+      "max_changed_auxiliaries": 2,
+      "intermediate_terms": 130
+    }
+  ]
+}

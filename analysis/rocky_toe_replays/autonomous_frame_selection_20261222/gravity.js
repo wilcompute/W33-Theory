@@ -1,0 +1,2 @@
+function replay(){let N=0;for(let z=-60n;z<=60n;z++){if((1536n-96n*z)*(160n-32n*z)-(256n-16n*z)**2n!==2816n*(z-4n)*(z-16n))throw Error("det");N++}for(let i=1n;i<=100n;i++){const F=i,H=2n,D=11n,R=i-20n,X=2n*i-3n,U=5n-i;const d=F*D+2n*H*H,n=F*D*X-D*U-H*R;if(d*n+(D*U+H*R-F*D*X)*d!==0n)throw Error("stationarity");N++}return {checks:N,eigenvalues:[4,16]}}
+console.log(JSON.stringify(replay()));
