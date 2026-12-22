@@ -1,0 +1,12 @@
+const add=(x,y,d)=>x.map((a,i)=>a+d*y[i]);
+function step(x,t,h,f){let a=f(t,x),b=f(t+h/2,add(x,a,h/2)),c=f(t+h/2,add(x,b,h/2)),d=f(t+h,add(x,c,h));return x.map((v,i)=>v+h*(a[i]+2*b[i]+2*c[i]+d[i])/6)}
+const g=.195,p=.95;
+function floquet(q,N=12000){let z=[1,0,0,1],h=Math.PI/N;const f=(t,y)=>{let w=q*q+g*Math.cos(t)**2;return[y[1],-w*y[0],y[3],-w*y[2]]};for(let i=0;i<N;i++)z=step(z,i*h,h,f);const tr=z[0]+z[3],det=z[0]*z[3]-z[1]*z[2];return{pOverk:q,trace:tr,det,mu:Math.abs(tr)>2?Math.acosh(Math.abs(tr)/2)/Math.PI:0}}
+function pump(h,T=600){let z=[1,0,.0001,0],E=y=>(y[1]**2+y[0]**2+y[3]**2+p*p*y[2]**2+g*y[0]**2*y[2]**2)/2,Ep=E(z),err=0,best={eta:0,bathFraction:0},snap=[];const f=(t,y)=>[y[1],-y[0]*(1+g*y[2]**2),y[3],-y[2]*(p*p+g*y[0]**2)];let last=0;for(let i=0;i<Math.round(T/h);i++){z=step(z,i*h,h,f);let e=E(z),bath=(z[3]**2+p*p*z[2]**2)/2/e;err=Math.max(err,Math.abs(e/Ep-1));if(bath>best.bathFraction)best={eta:(i+1)*h,bathFraction:bath};if((i+1)*h+1e-9>=last+50){snap.push({eta:(i+1)*h,bathFraction:bath});last+=50}}return{step:h,totalTime:T,energy:Ep,maxEnergyResidual:err,peak:best,finalBathFraction:(z[3]**2+p*p*z[2]**2)/2/E(z),samples:snap}}
+const out={floquet:[.9,.925,.94,.95,.96,.975,1,1.025].map(x=>floquet(x)),fineFloquet:floquet(.95,24000),pump:[pump(.02),pump(.01)]};if(out.pump.some(z=>z.maxEnergyResidual>2e-6)||out.floquet[3].mu<.01||out.floquet[6].mu>0||out.pump[1].peak.bathFraction<.1)throw Error("failed certificate");function J0(x){let s=1,t=1;for(let k=1;k<80;k++){t*=-(x*x/4)/(k*k);s+=t;if(Math.abs(t)<1e-17*Math.max(1,Math.abs(s)))break}return s}
+function J1(x){let s=x/2,t=s;for(let k=1;k<80;k++){t*=-(x*x/4)/(k*(k+1));s+=t;if(Math.abs(t)<1e-17*Math.max(1,Math.abs(s)))break}return s}
+function tr(c){if(c===0)return .5;let b=2*Math.sqrt(c);return J0(b)-J1(b)/b}
+let lo=0,hi=2;for(let i=0;i<60;i++){let m=(lo+hi)/2;if(tr(m)>0)lo=m;else hi=m}
+const c0=(lo+hi)/2;
+function integrate(c,h=.002,T=25){let y=[1,-.5];const f=(t,x)=>[x[1],-x[1]-c*Math.exp(-t)*x[0]];for(let i=0;i<Math.round(T/h);i++)y=step(y,i*h,h,f);return y}
+const cList=[0,.1,.5,c0,1,2,3,5],rows=cList.map(c=>({c,exact:tr(c),rk:integrate(c)[0]}));const err=Math.max(...rows.map(x=>Math.abs(x.exact-x.rk)));if(err>1e-8||Math.abs(tr(c0))>1e-14)throw Error("Bessel transfer");out.bessel={zeroC:c0,rows,err}; console.log(JSON.stringify(out,null,2));
