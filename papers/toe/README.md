@@ -1,0 +1,32 @@
+# papers/toe: the main paper
+
+One paper that carries the programme's central argument. It is **not** a finished theory of everything, and it says so.
+
+- `toe.tex`, `toe.pdf`: the paper.
+- `claims.json`: every claim with its status, evidence file and what would refute it. The table in the paper is generated from it.
+- `figures.py`: figures, drawn only from committed data.
+- `build.py`: checks the ledger, draws the figures, compiles. Run `py -3 papers/toe/build.py`.
+
+## Rules
+
+1. Nothing enters the text without a line in `claims.json` and an evidence file. The build fails otherwise.
+2. Status words mean what Section 1 of the paper says. Upgrade a claim only with new evidence.
+3. A withdrawn claim stays in the ledger.
+4. Side results go to the other papers, not here.
+
+## Gates before the paper may be called a theory of everything
+
+| gate | what must exist | now |
+|---|---|---|
+| 1 one spectrum | couplings and flavour use the same particle content | **fails** (Section 7) |
+| 2 origin of S | partner matrix computed from a geometry, including its diagonal | open; up-type partner has no source |
+| 3 vacuum | one stabilised vacuum with quantised coefficients | open; last candidate withdrawn |
+| 4 gravity | Einstein's equations from the microscopic rule, with the right coefficient | open; benchmarks and no-go results only |
+| 5 blind test | one number predicted before it is measured, then confirmed | waiting: gamma, delta_CP, m_u/m_c |
+
+## Before submission
+
+- [ ] Author list and acknowledgements (owner decides)
+- [ ] Referee-style read by someone outside the project
+- [ ] Two-loop running in the flavour fit
+- [ ] Novelty check of the theorems in Sections 4 and 6 against the literature

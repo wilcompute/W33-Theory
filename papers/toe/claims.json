@@ -1,0 +1,20 @@
+[
+ {"id":"C1","claim":"A link of finite dimension $2S+1$ has $\\alpha=1/(2\\pi S)$","status":"computed","evidence":"analysis/explore_pass12798_linkdim.py","kill":"a finite-link simulator that measures another value"},
+ {"id":"C2","claim":"Spin-one carriers on the 40-point quadrangle form a protected spin-40 rotor","status":"theorem","evidence":"papers/toe_core/toe_core.tex","kill":"an error in the proof"},
+ {"id":"C3","claim":"The rotor is the hypercharge link: $1/\\alpha_Y=20\\pi$","status":"conflict","evidence":"research/flavour_check/join_couplings.json","kill":"any charged matter below $10^{16}\\,$GeV that shifts the running"},
+ {"id":"G1","claim":"The 40 points are the 40 trinifications of $E_6$","status":"theorem","evidence":"analysis/explore_pass12805_e6_trinification.py","kill":"an error in the enumeration"},
+ {"id":"F1","claim":"Three families without mirrors on the Tian--Yau quotient","status":"theorem","evidence":"papers/toe_core/toe_core.tex","kill":"an error in the cohomology"},
+ {"id":"F2","claim":"Rational matter curve and $SU(3)$ cover: odd number of families","status":"theorem","evidence":"analysis/toe_pass13091.py","kill":"an error in the proof"},
+ {"id":"F3","claim":"Complete numerical list of smooth curves with three families","status":"theorem","evidence":"analysis/toe_pass13093.py","kill":"an error in the proof"},
+ {"id":"F4","claim":"Family coupling is $\\epsilon_{abc}$","status":"computed","evidence":"analysis/explore_pass12883a_tianyau_yukawa_cech.py","kill":"a different result over the rationals"},
+ {"id":"M1","claim":"One partner matrix $S$ describes quarks and charged leptons","status":"fit","evidence":"research/flavour_check/equal_steps.json","kill":"$\\gamma$ outside $61.5^\\circ$--$65.1^\\circ$"},
+ {"id":"M2","claim":"$S\\propto(1,\\epsilon,\\epsilon^2)$","status":"fit","evidence":"research/flavour_check/equal_steps.json","kill":"$x_U$ shown to differ from $0.487\\pm0.010$"},
+ {"id":"M3","claim":"$\\ln(1/\\epsilon)=2\\pi$","status":"conjecture","evidence":"research/flavour_check/nome_predict.json","kill":"$m_u/m_c$ known to 1\\% and off by $3\\sigma$"},
+ {"id":"M4","claim":"The Dirac phase of leptons is $0^\\circ$ or $180^\\circ$","status":"conditional","evidence":"manuscripts/flavour_note/flavour_note.tex","kill":"$\\delta_{\\rm CP}$ more than $35^\\circ$ from both"},
+ {"id":"B1","claim":"$S$ cannot come from couplings between different families only","status":"theorem","evidence":"analysis/toe_pass13093.py","kill":"an error in the proof"},
+ {"id":"B2","claim":"Tian--Yau class A with parity gives $i[\\vec a]_\\times$ exactly","status":"theorem","evidence":"analysis/toe_pass13093.py","kill":"an error in the proof"},
+ {"id":"V1","claim":"A stabilised vacuum with these properties","status":"open","evidence":"analysis/PASS13091_ROUND.md","kill":"---"},
+ {"id":"R1","claim":"Einstein gravity from the finite system","status":"open","evidence":"analysis/rocky_toe_replays/reciprocal_exchange_20261222/round1/gravity.md","kill":"---"},
+ {"id":"A1","claim":"Axion-like particle with $g_{a\\gamma}=(1.7$--$6.6)\\times10^{-11}\\,$GeV$^{-1}$","status":"conditional","evidence":"manuscripts/flavour_note/flavour_note.tex","kill":"IAXO excludes the band"},
+ {"id":"W1","claim":"Vacuum at $t=63.35$, its $1.33\\,$neV axion, tensor ratio, inflation scale and $n_s$","status":"withdrawn","evidence":"analysis/PASS13091_ROUND.md","kill":"---"}
+]
