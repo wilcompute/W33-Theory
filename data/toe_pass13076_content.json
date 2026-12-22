@@ -1,0 +1,159 @@
+{
+ "pass13061_split": {
+  "lhs": "333",
+  "instanton_total": 26,
+  "anomalous": true
+ },
+ "realisations": [
+  {
+   "second": "trivial",
+   "k2": 0,
+   "n5": 9,
+   "T": 10,
+   "second_charged": {},
+   "neutral": "66"
+  },
+  {
+   "second": "SU2",
+   "k2": 4,
+   "n5": 5,
+   "T": 6,
+   "second_charged": {
+    "56": "0"
+   },
+   "neutral": "67"
+  },
+  {
+   "second": "SU2",
+   "k2": 5,
+   "n5": 4,
+   "T": 5,
+   "second_charged": {
+    "56": "1/2"
+   },
+   "neutral": "68"
+  },
+  {
+   "second": "SU2",
+   "k2": 6,
+   "n5": 3,
+   "T": 4,
+   "second_charged": {
+    "56": "1"
+   },
+   "neutral": "69"
+  },
+  {
+   "second": "SU2",
+   "k2": 7,
+   "n5": 2,
+   "T": 3,
+   "second_charged": {
+    "56": "3/2"
+   },
+   "neutral": "70"
+  },
+  {
+   "second": "SU2",
+   "k2": 8,
+   "n5": 1,
+   "T": 2,
+   "second_charged": {
+    "56": "2"
+   },
+   "neutral": "71"
+  },
+  {
+   "second": "SU2",
+   "k2": 9,
+   "n5": 0,
+   "T": 1,
+   "second_charged": {
+    "56": "5/2"
+   },
+   "neutral": "72"
+  },
+  {
+   "second": "line",
+   "k2": 4,
+   "n5": 5,
+   "T": 6,
+   "second_charged": {
+    "56_q1": "0",
+    "1_q2": "6"
+   },
+   "neutral": "62"
+  },
+  {
+   "second": "line",
+   "k2": 6,
+   "n5": 3,
+   "T": 4,
+   "second_charged": {
+    "56_q1": "1",
+    "1_q2": "10"
+   },
+   "neutral": "60"
+  },
+  {
+   "second": "line",
+   "k2": 8,
+   "n5": 1,
+   "T": 2,
+   "second_charged": {
+    "56_q1": "2",
+    "1_q2": "14"
+   },
+   "neutral": "58"
+  },
+  {
+   "second": "G2",
+   "k2": 7,
+   "n5": 2,
+   "T": 3,
+   "second_charged": {
+    "26": "0"
+   },
+   "neutral": "73"
+  },
+  {
+   "second": "G2",
+   "k2": 8,
+   "n5": 1,
+   "T": 2,
+   "second_charged": {
+    "26": "1"
+   },
+   "neutral": "76"
+  },
+  {
+   "second": "G2",
+   "k2": 9,
+   "n5": 0,
+   "T": 1,
+   "second_charged": {
+    "26": "2"
+   },
+   "neutral": "79"
+  }
+ ],
+ "verdict": "13061's split is anomalous (instanton number 26). Nine 27s need SU(3) k = 15; the 13062 content (E7 x U(1) with no charged 56s and 6 singlets) needs the m = 2 line bundle (k = 4) plus five five-branes, T = 6. With a G2 bundle k2 = 9 in the second E8 the (9,0) content and a Fibonacci F4 sector coexist with T = 1 and no five-branes.",
+ "E6xF4": {
+  "b_E6": [
+   -2,
+   -1
+  ],
+  "b_F4": [
+   1,
+   2
+  ],
+  "positivity_count": 210,
+  "example_j": [
+   -30,
+   -29
+  ],
+  "H": 374,
+  "V": 130,
+  "neutral": 79
+ }
+}
