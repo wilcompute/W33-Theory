@@ -1,6 +1,6 @@
 # Predictions of the F1 model (chosen vacuum t = 63.35) — one page
 
-Status: Claude track, Pass 13089. Each line gives the prediction, the experiment that tests it, and what a result would do. Model details: `F1_MODEL.md`. These are conditional on the construction and on the vacuum choice of Pass 13087: m3/2 within a factor 10 of μ0, plus axion quality.
+Status: Claude track, Pass 13090. Each line gives the prediction, the experiment that tests it, and what a result would do. Model details: `F1_MODEL.md`. These are conditional on the construction and on the vacuum choice of Pass 13087: m3/2 within a factor 10 of μ0, plus axion quality.
 
 | # | prediction | test (approximate timeline) | excluded if | pass |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Status: Claude track, Pass 13089. Each line gives the prediction, the experiment
 | 6 | lightest charged-fermion family massless at tree level; its mass is a loop effect with step2 ≈ ln(16π²) + O(1) | mass-ratio fits (existing data: step2 = 6.10, c = 0.36) | a fit requiring c ≫ 1 or ≪ 0.01 | 13086–89 |
 | 7 | no observable dark radiation from the brane U(1)s (massless, no tree-level moduli decay) | Simons Observatory / CMB-S4 N_eff (σ ≈ 0.03–0.06) | ΔN_eff ≳ 0.1 attributable to new massless vectors | 13085–87 |
 | 8 | a 24-axion "brane axiverse" from the genus-24 five-brane, with non-perturbatively small masses | superradiance, CMB birefringence (speculative) | — | 13089 |
+| 10 | global gauge group (SU(3)×SU(2)×U(1))/ℤ₆: minimal magnetic monopole = 1 Dirac unit (with colour/weak centre flux); no fractionally charged colour singlets | MoEDAL, fractional-charge searches | a free fractionally charged colour singlet, or a minimal monopole of 2, 3 or 6 Dirac units | 13090 |
+| 11 | inflation at the F4 scale must be plateau-like: n_s = 1 − 2/N* ≈ 0.959–0.962 (N* ≈ 49–52) | Planck (0.9649 ± 0.0042: consistent); ACT DR6 + Planck + DESI (0.974 ± 0.003: about 4σ tension) | n_s ≥ 0.97 confirmed | 13090 |
 | 9 | single-photon tests: Fibonacci/Jones register, Potts modular group (order 1440), emergent supersymmetry gap ratio 5.42 at 6 sites | photonics labs (now) | measured values disagree with the exact targets (tests the mathematics, not the model) | 13079–88 |
 
 **Not predicted:**

@@ -1,4 +1,4 @@
-# The F1 model, end to end (status as of Pass 13088)
+# The F1 model, end to end (status as of Pass 13090)
 
 This file collects, in one place, the heterotic construction the Claude track has assembled in Passes 13044–13084. Each line is tagged:
 - **[derived]**: computed and checked, with a control where possible;
@@ -62,6 +62,8 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | axion-like particle | g_aγ = 12α/(2πf) ≈ 1.7–6.6 × 10⁻¹¹ GeV⁻¹ (BabyIAXO) | 13064 |
 | fit | p = 0.45; look-elsewhere about 7% (weak evidence from existing data) | 13069 |
 | QCD axion (Im T at t = 63.35) | m_a = 1.33 neV (321 kHz), inside DMRadio-GUT's 0.4–120 neV range; g_aγγ ≈ 2–5 × 10⁻¹⁹ GeV⁻¹ | 13088 |
+| global gauge group | all SM pieces of the E6 27 and 78 are ℤ₆-neutral, so Γ = ℤ₆: minimal monopole = 1 Dirac unit | [derived] | 13090 |
+| inflation class | H from the F4 scale needs a plateau potential: n_s ≈ 0.96 (fits Planck, ~4σ below ACT DR6 combined) | [derived] class / [open] potential | 13089–90 |
 | tensor ratio | axion dark matter with θ_i ≈ 7×10⁻³ and isocurvature β < 0.038 needs H_inf < 9×10⁸ GeV, so r < 1.3×10⁻¹¹; a LiteBIRD/CMB-S4 detection would exclude this scenario | 13088 |
 | photonic | single-photon Fibonacci/Jones register and OAM modular-group test (proposal) | 13079–82 |
 | family × Fibonacci | Potts ≅ Fib (G2₁) ⊠ ℤ₃ (E6₁ family data), a known MTC identity; its modular group (order 1440 projectively) fits one photon's 6 modes | 13086 |

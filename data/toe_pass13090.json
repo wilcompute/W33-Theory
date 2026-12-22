@@ -1,0 +1,155 @@
+{
+ "Gamma": {
+  "all_trivial": true,
+  "Gamma": "Z6",
+  "minimal_monopole_dirac": 1
+ },
+ "octonion_family": {
+  "identity_pairs": [
+   [
+    "1",
+    "0"
+   ],
+   [
+    "3",
+    "w"
+   ],
+   [
+    "3",
+    "w2"
+   ],
+   [
+    "3b",
+    "w"
+   ],
+   [
+    "3b",
+    "w2"
+   ]
+  ],
+  "unique": [
+   [
+    "G2",
+    2,
+    "9/5"
+   ],
+   [
+    "G2",
+    3,
+    "4/5"
+   ],
+   [
+    "F4",
+    2,
+    "21/5"
+   ],
+   [
+    "F4",
+    3,
+    "16/5"
+   ],
+   [
+    "F4",
+    4,
+    "11/5"
+   ]
+  ]
+ },
+ "J3O": {
+  "dims_ok": true,
+  "consistent_with_model": false
+ },
+ "inflation": [
+  {
+   "H": 17000.0,
+   "V14": 267765276276.28207,
+   "N": 48.98134340733011,
+   "model": "exponential plateau / Kahler-moduli type: 1 - 2/N",
+   "ns": 0.9591681268647952,
+   "within_2sigma": true
+  },
+  {
+   "H": 17000.0,
+   "V14": 267765276276.28207,
+   "N": 48.98134340733011,
+   "model": "hilltop p=4: 1 - 3/N",
+   "ns": 0.9387521902971929,
+   "within_2sigma": false
+  },
+  {
+   "H": 530000.0,
+   "V14": 1495091358314.9407,
+   "N": 50.127897961493424,
+   "model": "exponential plateau / Kahler-moduli type: 1 - 2/N",
+   "ns": 0.9601020573107547,
+   "within_2sigma": true
+  },
+  {
+   "H": 530000.0,
+   "V14": 1495091358314.9407,
+   "N": 50.127897961493424,
+   "model": "hilltop p=4: 1 - 3/N",
+   "ns": 0.9401530859661321,
+   "within_2sigma": false
+  },
+  {
+   "H": 6900000.0,
+   "V14": 5394539057544.072,
+   "N": 50.98336452283982,
+   "model": "exponential plateau / Kahler-moduli type: 1 - 2/N",
+   "ns": 0.9607715179506439,
+   "within_2sigma": true
+  },
+  {
+   "H": 6900000.0,
+   "V14": 5394539057544.072,
+   "N": 50.98336452283982,
+   "model": "hilltop p=4: 1 - 3/N",
+   "ns": 0.9411572769259658,
+   "within_2sigma": false
+  },
+  {
+   "H": 46000000.0,
+   "V14": 13928639953555.766,
+   "N": 51.615737851135115,
+   "model": "exponential plateau / Kahler-moduli type: 1 - 2/N",
+   "ns": 0.9612521280666723,
+   "within_2sigma": true
+  },
+  {
+   "H": 46000000.0,
+   "V14": 13928639953555.766,
+   "N": 51.615737851135115,
+   "model": "hilltop p=4: 1 - 3/N",
+   "ns": 0.9418781921000084,
+   "within_2sigma": false
+  },
+  {
+   "H": 200000000.0,
+   "V14": 29043221985276.414,
+   "N": 52.10562984115476,
+   "model": "exponential plateau / Kahler-moduli type: 1 - 2/N",
+   "ns": 0.9616164317349767,
+   "within_2sigma": true
+  },
+  {
+   "H": 200000000.0,
+   "V14": 29043221985276.414,
+   "N": 52.10562984115476,
+   "model": "hilltop p=4: 1 - 3/N",
+   "ns": 0.942424647602465,
+   "within_2sigma": false
+  }
+ ],
+ "axiverse": {
+  "log10m_range": [
+   -61.83604435973304,
+   8.43290896632528
+  ],
+  "windows": {
+   "stellar BH superradiance (1e-13 - 2e-11 eV)": 0,
+   "SMBH superradiance (1e-21 - 1e-17 eV)": 1,
+   "fuzzy DM (1e-22 - 1e-20 eV)": 0
+  }
+ }
+}
