@@ -1,0 +1,118 @@
+[
+  {
+    "q": 3,
+    "N": 40,
+    "degree": 12,
+    "stats": {
+      "diag:12,0": 40,
+      "adj:0,0": 480,
+      "opp:4,0": 1080
+    },
+    "ABstats": {
+      "diag:0,0": 40,
+      "adj:9,0": 480,
+      "opp:0,0": 1080
+    },
+    "samples": 1600,
+    "parityGauge": true,
+    "spectrum": {
+      "positive": 5,
+      "negative": 5,
+      "zero": 30,
+      "eigenvalue": 6.928203230275509
+    },
+    "quarterPeriod": {
+      "return": 0.5625,
+      "neighborTotal": 0.25,
+      "oppositeTotal": 0.1875
+    },
+    "halfPeriodReturn": 0.25
+  },
+  {
+    "q": 5,
+    "N": 156,
+    "degree": 30,
+    "stats": {
+      "diag:30,0": 156,
+      "adj:0,0": 4680,
+      "opp:6,0": 19500
+    },
+    "ABstats": {
+      "diag:0,0": 156,
+      "adj:25,0": 4680,
+      "opp:0,0": 19500
+    },
+    "samples": 24336,
+    "parityGauge": true,
+    "spectrum": {
+      "positive": 13,
+      "negative": 13,
+      "zero": 130,
+      "eigenvalue": 13.416407864998739
+    },
+    "quarterPeriod": {
+      "return": 0.6944444444444444,
+      "neighborTotal": 0.16666666666666666,
+      "oppositeTotal": 0.1388888888888889
+    },
+    "halfPeriodReturn": 0.4444444444444444
+  },
+  {
+    "q": 7,
+    "N": 400,
+    "degree": 56,
+    "stats": {
+      "diag:56,0": 400,
+      "adj:0,0": 22400,
+      "opp:8,0": 137200
+    },
+    "ABstats": {
+      "diag:0,0": 400,
+      "adj:49,0": 22400,
+      "opp:0,0": 137200
+    },
+    "samples": 160000,
+    "parityGauge": true,
+    "spectrum": {
+      "positive": 25,
+      "negative": 25,
+      "zero": 350,
+      "eigenvalue": 21.166010488516726
+    },
+    "quarterPeriod": {
+      "return": 0.765625,
+      "neighborTotal": 0.125,
+      "oppositeTotal": 0.109375
+    },
+    "halfPeriodReturn": 0.5625
+  },
+  {
+    "q": 11,
+    "N": 1464,
+    "degree": 132,
+    "stats": {
+      "diag:132,0": 1464,
+      "adj:0,0": 193248,
+      "opp:12,0": 1948584
+    },
+    "ABstats": {
+      "diag:0,0": 1464,
+      "adj:121,0": 193248,
+      "opp:0,0": 1948584
+    },
+    "samples": 2143296,
+    "parityGauge": true,
+    "spectrum": {
+      "positive": 61,
+      "negative": 61,
+      "zero": 1342,
+      "eigenvalue": 39.7994974842648
+    },
+    "quarterPeriod": {
+      "return": 0.8402777777777778,
+      "neighborTotal": 0.08333333333333333,
+      "oppositeTotal": 0.0763888888888889
+    },
+    "halfPeriodReturn": 0.6944444444444444
+  }
+]
