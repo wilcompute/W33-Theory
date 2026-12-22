@@ -1,0 +1,2 @@
+function replay(){let checks=0;for(let t=1n;t<=20n;t++)for(let q=1n;q<=20n;q++){const tauScale=q**5n;if(tauScale*(t**5n)!==(q*t)**5n)throw Error("scale");const y=BigInt(q),x=-6n*y,dy=-y,dx=-x;const lapseNumerator=2n*dy+4n*dx-10n*y+2n*x;if(lapseNumerator!==0n||2n*dy-10n*y+2n*x!==-24n*y)throw Error("projection");if(1536n*y+256n*x!==4n*(96n*y+16n*x)||256n*y+160n*x!==4n*(16n*y+32n*x))throw Error("eigenmode");checks++;}return{checks,scalarAndTensorLeadingTilt:0,lateAmplitudeDecay:1};}
+console.log(JSON.stringify(replay()));

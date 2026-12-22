@@ -1,0 +1,47 @@
+{
+  "cell_count": 1575,
+  "flag_count": 14175,
+  "frame_valency": 7,
+  "cell_valency": 9,
+  "cell_intersection_histogram": {
+    "1": 42525,
+    "0": 1197000
+  },
+  "pair_incidence_histogram": {
+    "(True, 8, False, 7)": 2025,
+    "(False, 4, True, 1)": 56700,
+    "(False, 0, False, 1)": 56700
+  },
+  "commutator_nnz": 0,
+  "BBt_annihilator_roots": [
+    0,
+    8,
+    18,
+    36,
+    63
+  ],
+  "BBt_spectrum_exact": {
+    "0": 750,
+    "8": 972,
+    "18": 252,
+    "36": 50,
+    "63": 1
+  },
+  "trace_moments": [
+    2025,
+    14175,
+    212625,
+    4550175,
+    130169025
+  ],
+  "flag_two_projector_spectrum": {
+    "2": 1,
+    "1\u00b1sqrt(4/7)": 50,
+    "1\u00b1sqrt(2/7)": 252,
+    "1\u00b1sqrt(8/63)": 972,
+    "1": 1050,
+    "0": 10576
+  },
+  "ground_gap_shifted_negative_projector_sum": 0.2440710539815456,
+  "unitary_nonrevival_cos_double_angle": "1/7"
+}

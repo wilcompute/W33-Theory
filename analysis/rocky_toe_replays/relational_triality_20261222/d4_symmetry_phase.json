@@ -1,0 +1,132 @@
+{
+  "root_lines": 120,
+  "frames": 2025,
+  "chosen_cell_indices": [
+    136,
+    137,
+    135,
+    271,
+    272,
+    270,
+    1,
+    2,
+    0
+  ],
+  "outside_occupation_histogram": {
+    "0": 9,
+    "4": 216,
+    "6": 1152,
+    "8": 648
+  },
+  "symmetry_group_order_on_cell": 72,
+  "symmetry_checks": 48600,
+  "orbital_sizes": [
+    1,
+    4,
+    4
+  ],
+  "second_order_virtual_returns": {
+    "0": {
+      "4": 24
+    },
+    "1": {},
+    "4": {}
+  },
+  "series": [
+    [
+      "0",
+      "-4",
+      "-6",
+      "-15/2",
+      "-117/8",
+      "-1413/32",
+      "-20451/128",
+      "-288663/512",
+      "-3832629/2048"
+    ],
+    [
+      "0",
+      "-1",
+      "-6",
+      "-3",
+      "-9/2",
+      "-45/4",
+      "-39/8",
+      "393/16",
+      "1875/32"
+    ],
+    [
+      "0",
+      "2",
+      "-6",
+      "3/2",
+      "-9/2",
+      "45/8",
+      "-93/32",
+      "-1581/128",
+      "975/32"
+    ]
+  ],
+  "nonadditive_series": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "-81/8",
+    "-513/32",
+    "-19575/128",
+    "-320139/512",
+    "-4010229/2048"
+  ],
+  "leading_interaction_coefficient": "-9/8",
+  "numeric": [
+    {
+      "kappa_over_lambda": 0.005,
+      "singlet": -0.020150946781155775,
+      "quartet1": -0.005150377847731046,
+      "quartet2": 0.009850184705031899,
+      "quartet_residual": 3.0513785942432037e-15,
+      "nonadditive_phase_energy": -6.380661783655928e-09,
+      "ratio_to_leading": 1.0083021090221713,
+      "phase_pi_dwell_lambda": 492361570.0235023,
+      "next_band_gap": 3.9446106620332233,
+      "total_cell_overlap": 0.9999624042784152
+    },
+    {
+      "kappa_over_lambda": 0.01,
+      "singlet": -0.04060765083122945,
+      "quartet1": -0.01060304612962276,
+      "quartet2": 0.019401455559474666,
+      "quartet_residual": 3.86843335142828e-15,
+      "nonadditive_phase_energy": -1.0301250926228467e-07,
+      "ratio_to_leading": 1.0174074988867623,
+      "phase_pi_dwell_lambda": 30497195.69097037,
+      "next_band_gap": 3.888382264824358,
+      "total_cell_overlap": 0.9998492181494759
+    },
+    {
+      "kappa_over_lambda": 0.02,
+      "singlet": -0.08246249229830721,
+      "quartet1": -0.02242475627900563,
+      "quartet2": 0.03761129779894544,
+      "quartet_residual": 3.5180192092809648e-15,
+      "nonadditive_phase_energy": -1.681941350507865e-06,
+      "ratio_to_leading": 1.0382354015480648,
+      "phase_pi_dwell_lambda": 1867837.2183674441,
+      "next_band_gap": 3.7730080303019222,
+      "total_cell_overlap": 0.9993934801220008
+    },
+    {
+      "kappa_over_lambda": 0.04,
+      "singlet": -0.1701227224435602,
+      "quartet1": -0.0498046875306388,
+      "quartet2": 0.07048504226051253,
+      "quartet_residual": 7.556455461354972e-15,
+      "nonadditive_phase_energy": -2.8305121770072494e-05,
+      "ratio_to_leading": 1.0920185868083525,
+      "phase_pi_dwell_lambda": 110990.25395861235,
+      "next_band_gap": 3.5272395937782255,
+      "total_cell_overlap": 0.997543316641138
+    }
+  ]
+}
