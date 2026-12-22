@@ -1,0 +1,61 @@
+{
+  "census": {
+    "clique_census": {
+      "0": 1,
+      "1": 40,
+      "2": 540,
+      "3": 3240,
+      "4": 9450,
+      "5": 13824,
+      "6": 10080,
+      "7": 2880
+    },
+    "maximal": {
+      "4": 90,
+      "7": 2880
+    },
+    "maximum_size": 7,
+    "maximum_count": 2880,
+    "pair_coefficients": [
+      "3/250",
+      "7/2250"
+    ],
+    "edge_preference": "-2/225",
+    "examples": [
+      [
+        0,
+        11,
+        14,
+        17,
+        31,
+        33,
+        37
+      ],
+      [
+        0,
+        11,
+        14,
+        17,
+        31,
+        33,
+        39
+      ],
+      [
+        0,
+        11,
+        14,
+        17,
+        31,
+        34,
+        37
+      ]
+    ]
+  },
+  "selection": {
+    "selected_occupancy": 7,
+    "mu": 5.999990622222222e-06,
+    "certified_f": 1e-05,
+    "excluded_other_occupancy_gap": 1.355551555475554e-13,
+    "excluded_nonclique_gap": 8.702218488814221e-13
+  }
+}

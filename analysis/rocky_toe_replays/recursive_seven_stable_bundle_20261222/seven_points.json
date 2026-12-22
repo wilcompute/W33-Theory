@@ -1,0 +1,48 @@
+{
+  "census": {
+    "seven_sets": 2880,
+    "dependent_triples": {
+      "2": 2880
+    },
+    "degree_profiles": {
+      "(0, 1, 1, 1, 1, 1, 1)": 2880
+    },
+    "examples": {
+      "(0, 1, 1, 1, 1, 1, 1)": {
+        "points": [
+          0,
+          11,
+          14,
+          17,
+          31,
+          33,
+          37
+        ],
+        "dependent": [
+          [
+            0,
+            31,
+            37
+          ],
+          [
+            11,
+            14,
+            17
+          ]
+        ]
+      }
+    },
+    "representative_switching_group": 9,
+    "orders": {
+      "1": 1,
+      "3": 8
+    }
+  },
+  "coordinates": {
+    "count": 2880,
+    "rank_one_cross_pairing": true,
+    "omitted_directions_hist": {
+      "(0, True)": 2880
+    }
+  }
+}
