@@ -1,0 +1,15 @@
+# Exact local deformation brackets of sampled embeddings
+
+Motivation: test the deformation algebra before assuming ADM or identifying a sound cone with gravity. Unlike prior periodic continuum constraint benchmark, this uses finite geometric update vector fields, not field equations. Let X_i be a sampled embedding in flat Minkowski spacetime and v_{ia}=D_a X_i a chosen finite stencil with a spacelike d-frame, h_{iab}=v_{ia}·v_{ib}, unit future normal n_i. This holds on the open nonsingular-frame domain. Define finite continuous event generators δ_N X_i=N_i n_i and spatial generators δ_β X_i=β^a_i v_{ia}. Their flows have local generators; no claim the exact finite exponential has finite range.
+
+Differentiating n·n=−1, n·v_a=0 gives δn_i=−v_{ib}h_i^{ba}(n_i·D_a δX_i). Consequently the commutator of two normal generators is *exactly* tangent, with shift:
+β_i^b=h_i^{ba}Σ_j D_{a,ij} (M_i N_j−N_i M_j) [−n_i·n_j].
+Signs use [δ_N,δ_M]X=δ_N(δ_M X)−δ_M(δ_N X). This derives the spatial response of normal exchanges in any hypersurface dimension. The link factor is a relative normal boost, not an on-site field. Exact canonical realization uses one momentum p_i per embedding and J_V=Σp_i·V_i, with {X,p}=+1 and {J_V,J_W}=−J_[V,W]. The usual Jacobi identity holds exactly for these actual vector-field commutators (state-dependent shifts must be differentiated). This is a kinematic algebra of embeddings, not the Hamiltonian/momentum constraints of interacting Einstein gravity.
+
+## Minimal counterexample to an ordinary on-site deformation algebra
+
+Take 1+1, stencil D X=(X_{i+1}−X_{i−1})/2, local five vertices [(0,0),(0,1),(0,2),(0,3),(3/2,9/2)] in (time,space) order. Center tangent and left tangent are (0,1); right tangent is (3/4,5/4), all length one. At center choose lapse N with only center value one, and M supported once at left, once at right. True spatial brackets at center are (0,1/2) and (0,−5/8) vs unweighted stencil (0,1/2) and (0,−1/2). Thus no single on-site inverse metric reproduces both, even if allowed to depend on the entire local state. The mismatch is not controlled by the center tangent length alone.
+
+Further the ordinary tangential vector fields are not closed among themselves: [δ_β,δ_γ] X_i=Σ_j D_ij (γ_i β_j−β_i γ_j) v_j. With β at center and γ at right this is (−3/8,−5/8), not tangent at center. For smooth modes with symmetric centered spacings a the extra NN factor is 1+O(a²) on a smooth embedding, but the finite algebra is not an exact spatial diffeomorphism algebra. A link-dependent correction or alternative set of generators must be justified from actual exchange composition, not just installed in the bracket while ignoring Jacobi.
+
+Replay deformation.js differentiates the underlying vector fields numerically to check all three rational targets, max residual 2.10e−11. The identities and counterexample themselves are exact. Literature context: Bahr and Dittrich, https://arxiv.org/abs/0905.1670 (lattice gravity gauge symmetry), and the repo's CRYSTAL_GRAVITY/GRAVITY_RESPONSE tests. No proof of a local constraint action, physical graviton, matter backreaction, or continuum limit.

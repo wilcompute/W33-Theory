@@ -1,0 +1,5 @@
+# Parallel reconciliation at 91f6cfe7fb43e4c27b7dbeb17259a1029635cfb4
+
+While the original tree was being prepared, Pass 13091 landed. Its actual-geometry coefficients, threshold-corrected gauge functions and distinct hidden-sector audit withdraw the earlier t=63.35 chosen vacuum and several associated cosmological predictions. The seesaw and reheating benchmark here is an algebraic conditional effective-model example based on explicitly supplied values and is not a rescue of the withdrawn vacuum. No eligible compactification or derived inflation history follows from it. The current parallel result also derives an odd-family parity for SU(3) spectral covers on rational matter curves; the q=3 tomography theorem from the earlier packet is a different operational criterion and does not identify q with physical family number.
+
+Read: https://github.com/wilcompute/W33-Theory/blob/91f6cfe7fb43e4c27b7dbeb17259a1029635cfb4/analysis/PASS13091_ROUND.md. This additive packet preserves that entire commit. No tests of the parallel scripts claimed.
