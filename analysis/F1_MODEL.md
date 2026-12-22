@@ -1,9 +1,11 @@
-# The F1 model, end to end (status as of Pass 13090)
+# The F1 model, end to end (status as of Pass 13091)
 
 This file collects, in one place, the heterotic construction the Claude track has assembled in Passes 13044–13084. Each line is tagged:
 - **[derived]**: computed and checked, with a control where possible;
 - **[chosen]**: a choice among allowed options;
 - **[open]**: not done.
+
+> **Pass 13091: this is not one consistent model.** (a) The de Sitter vacua of section 4 used curvature and flux coefficients that geometry does not allow; the chosen point t = 63.35 is withdrawn. (b) On F1 the visible gauge coupling diverges unless S is very large, and the hidden condensate is then far too weak to break supersymmetry at μ0. (c) Section 4 was computed on K3 × T² with hidden F4, while the best five-brane solution here has hidden E7 on F1. (d) The smooth threefold is simply connected, so no Wilson line can break E6, and no other breaking is built. Sections 1–3 stand as separate geometric results.
 
 It is not a theory of everything. It is a single candidate vacuum with its known gaps listed.
 
@@ -47,12 +49,12 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | item | content | status | pass |
 |---|---|---|---|
 | shape modulus | frozen by the Z6 action at τ = e^{iπ/3} | [derived] | 13075 |
-| dilaton and size | no perturbative de Sitter (exact null-space criterion); F4 gaugino condensate + one-loop + curvature + flux gives de Sitter with the axion stable (18 natural-sign points) | [derived] (two-modulus model) | 13076–77 |
-| spectrum | moduli 2–10 × m3/2; V = 0.2–8 m3/2² M_P² | [derived] | 13078 |
-| vacuum choice | of the 18 natural points, three have m3/2 near μ0; only t = 63.35 (m3/2 = 2.2×10¹⁰ GeV) makes Im T a high-quality QCD axion (quality needs t > 28.3): f = 4.3×10¹⁵ GeV, m_a = 1.3×10⁻⁹ eV, dark-matter abundance needs θ_i ≈ 7×10⁻³ | [chosen] by quality + μ0 | 13087 |
-| Im T axion | exactly flat perturbatively; worldsheet instantons give m ~ e^{-πt}: heavy for t ≲ 26, ultralight (10^-23.6 eV) at t ≈ 35, frozen (dark-energy-like) for t ≳ 60 | [derived] estimate (A_ws = 1) | 13085–86 |
+| **[withdrawn 13091]** dilaton and size | no perturbative de Sitter (exact null-space criterion); F4 gaugino condensate + one-loop + curvature + flux gives de Sitter with the axion stable (18 natural-sign points) | [derived] (two-modulus model) | 13076–77 |
+| **[withdrawn 13091]** spectrum | moduli 2–10 × m3/2; V = 0.2–8 m3/2² M_P² | [derived] | 13078 |
+| **[withdrawn 13091]** vacuum choice | of the 18 natural points, three have m3/2 near μ0; only t = 63.35 (m3/2 = 2.2×10¹⁰ GeV) makes Im T a high-quality QCD axion (quality needs t > 28.3): f = 4.3×10¹⁵ GeV, m_a = 1.3×10⁻⁹ eV, dark-matter abundance needs θ_i ≈ 7×10⁻³ | [chosen] by quality + μ0 | 13087 |
+| **[withdrawn 13091]** Im T axion | exactly flat perturbatively; worldsheet instantons give m ~ e^{-πt}: heavy for t ≲ 26, ultralight (10^-23.6 eV) at t ≈ 35, frozen (dark-energy-like) for t ≳ 60 | [derived] estimate (A_ws = 1) | 13085–86 |
 | cosmological constant | needs about 10¹⁰¹ vacua; F1's 488 flux integers give that at Σn² ≤ 65 (the best base tested) | landscape selection, not explanation | 13079–83 |
-| SUSY scale and Higgs | m3/2 near μ0 at 3 of 18 points; tan β in [0.84, 1.19] (Higgs Parity); stop mixing below 1.25 M_S | [derived] window | 13078–80 |
+| **[withdrawn 13091]** SUSY scale and Higgs | m3/2 near μ0 at 3 of 18 points; tan β in [0.84, 1.19] (Higgs Parity); stop mixing below 1.25 M_S | [derived] window | 13078–80 |
 
 ## 5. Predictions and tests
 
@@ -61,10 +63,10 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | δ_CP (leptons) | 0° or 180°; Hyper-K excludes the model if the measured value differs from 180° by more than about 35° | 13070 |
 | axion-like particle | g_aγ = 12α/(2πf) ≈ 1.7–6.6 × 10⁻¹¹ GeV⁻¹ (BabyIAXO) | 13064 |
 | fit | p = 0.45; look-elsewhere about 7% (weak evidence from existing data) | 13069 |
-| QCD axion (Im T at t = 63.35) | m_a = 1.33 neV (321 kHz), inside DMRadio-GUT's 0.4–120 neV range; g_aγγ ≈ 2–5 × 10⁻¹⁹ GeV⁻¹ | 13088 |
+| **[withdrawn 13091]** QCD axion (Im T at t = 63.35) | m_a = 1.33 neV (321 kHz), inside DMRadio-GUT's 0.4–120 neV range; g_aγγ ≈ 2–5 × 10⁻¹⁹ GeV⁻¹ | 13088 |
 | global gauge group | all SM pieces of the E6 27 and 78 are ℤ₆-neutral, so Γ = ℤ₆: minimal monopole = 1 Dirac unit | [derived] | 13090 |
-| inflation class | H from the F4 scale needs a plateau potential: n_s ≈ 0.96 (fits Planck, ~4σ below ACT DR6 combined) | [derived] class / [open] potential | 13089–90 |
-| tensor ratio | axion dark matter with θ_i ≈ 7×10⁻³ and isocurvature β < 0.038 needs H_inf < 9×10⁸ GeV, so r < 1.3×10⁻¹¹; a LiteBIRD/CMB-S4 detection would exclude this scenario | 13088 |
+| **[withdrawn 13091]** inflation class | H from the F4 scale needs a plateau potential: n_s ≈ 0.96 (fits Planck, ~4σ below ACT DR6 combined) | [derived] class / [open] potential | 13089–90 |
+| **[withdrawn 13091]** tensor ratio | axion dark matter with θ_i ≈ 7×10⁻³ and isocurvature β < 0.038 needs H_inf < 9×10⁸ GeV, so r < 1.3×10⁻¹¹; a LiteBIRD/CMB-S4 detection would exclude this scenario | 13088 |
 | photonic | single-photon Fibonacci/Jones register and OAM modular-group test (proposal) | 13079–82 |
 | family × Fibonacci | Potts ≅ Fib (G2₁) ⊠ ℤ₃ (E6₁ family data), a known MTC identity; its modular group (order 1440 projectively) fits one photon's 6 modes | 13086 |
 
