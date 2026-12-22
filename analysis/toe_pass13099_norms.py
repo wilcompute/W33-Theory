@@ -39,13 +39,13 @@ class CI:
         def put(d): o = np.zeros_like(Z); np.put_along_axis(o, free, d, 1); return o
         def logdet(Zz, t, q, dq):      # det of the dependent block of p + t q
             E = np.take_along_axis(np.take_along_axis(s.dP(Zz) + t * dq(Zz), free[:, None, :], 2), dep[:, None, :], 2); return np.linalg.det(E)
-        res = []
+        res = []; s.A, s.h2 = [], om**2 / abs(om)**2
         for q, dq in qs:
             f = lambda Y: s.lift(Y, fix, free, q); v = f(Z); A = np.zeros((n, d3, d3), complex); div = 0
             for i in range(d3):
                 t = put(T[:, i]); a = (f(Z + h * t) - f(Z - h * t)) / (2 * h); b = (f(Z + 1j * h * t) - f(Z - 1j * h * t)) / (2 * h); an, bar = (a - 1j * b) / 2, (a + 1j * b) / 2
                 A[:, :, i] = np.take_along_axis(bar, ind, 1); div = div + an[np.arange(n), ind[:, i]]
-            vv = put(v); k = -(logdet(Z + h * vv, h, q, dq) - logdet(Z - h * vv, -h, q, dq)) / (2 * h) / np.linalg.det(Dd) + div; res.append((np.einsum("nij,nji->n", A, A.conj()).real, k))
+            vv = put(v); k = -(logdet(Z + h * vv, h, q, dq) - logdet(Z - h * vv, -h, q, dq)) / (2 * h) / np.linalg.det(Dd) + div; s.A.append(A); res.append((np.einsum("nij,nji->n", A, A.conj()).real, k))
         J = s.fs(Z, fix, free); g = [np.einsum("nia,njb,nab->nij", T, T.conj(), J * ((free >= a) & (free < b))[:, :, None] * ((free >= a) & (free < b))[:, None, :]) for a, b in zip(s.off, s.off[1:])]
         return abs(om)**2, g, res
 def line(rng, n, N): return (rng.normal(size=(2, n, N)) + 1j * rng.normal(size=(2, n, N)))

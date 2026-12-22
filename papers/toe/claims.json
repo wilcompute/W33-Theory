@@ -147,6 +147,13 @@
   "kill": "gauge loops that keep the squared mass positive"
  },
  {
+  "id": "M9",
+  "claim": "Loops with the computed Tian--Yau couplings give widely spread vacuum values but not the fitted partner masses",
+  "status": "computed",
+  "evidence": "data/toe_pass13100_scan.json",
+  "kill": "a calculation with mirrors and flatness conditions that gives the fitted steps"
+ },
+ {
   "id": "B1",
   "claim": "$S$ cannot come from couplings between different families only",
   "status": "theorem",
@@ -215,6 +222,13 @@
   "status": "computed",
   "evidence": "data/toe_pass13099_select.json",
   "kill": "an independent calculation with other values"
+ },
+ {
+  "id": "B11",
+  "claim": "Down-type partners on the fibres of the up-type partners have $M_D/M_U=\\tfrac12$; the data require $10^{-4}$",
+  "status": "conflict",
+  "evidence": "research/flavour_check/half_ratio.json",
+  "kill": "a different normalisation of the two kinds of modes by a factor $10^{4}$"
  },
  {
   "id": "V1",
