@@ -69,3 +69,5 @@ non-perturbative negative source not considered here.
 - **Not done:** baryon asymmetry, neutrinos.
 
 This is not a theory of everything.
+
+**Correction (Pass 13052):** the non-Hermitian partner mass this mechanism requires fails the flavour fit (chi2 >= 624 even with all block angles free, against 3.4), so the near-fixed-point S hierarchy and its lepton delta prediction are excluded. See [Pass 13052](PASS13052_ROUND.md).
