@@ -1,0 +1,49 @@
+{
+  "T": 133.09,
+  "T0": 135,
+  "k": 0.00003620048,
+  "q": 0.7089815403622064,
+  "c": 0.7213970394769251,
+  "rho": 11792785512.642256,
+  "values": [
+    {
+      "f": 0.0001,
+      "B": 1535.759454644005,
+      "landau": 1088.8251037793286,
+      "homogeneousBarrierScale": 30077642.721293442,
+      "localCriticalT": 129.5915793031487,
+      "landauLength": 0.030305463968751993,
+      "fluxQuantaPerReducedArea": 132235968021.57921,
+      "fractionBulkLandauLimit": 0.339258089693529
+    },
+    {
+      "f": 0.00256,
+      "B": 7770.396503700977,
+      "landau": 5509.067682419021,
+      "homogeneousBarrierScale": 152182172.2369157,
+      "localCriticalT": 112.84791100926196,
+      "landauLength": 0.013472895646827032,
+      "fluxQuantaPerReducedArea": 669066956072.6083,
+      "fractionBulkLandauLimit": 0.06705176737932793
+    },
+    {
+      "f": 0.01,
+      "B": 15357.594546440048,
+      "landau": 10888.251037793287,
+      "homogeneousBarrierScale": 300776427.2129344,
+      "localCriticalT": 99.19756486327549,
+      "landauLength": 0.009583429168942219,
+      "fluxQuantaPerReducedArea": 1322359680215.792,
+      "fractionBulkLandauLimit": 0.0339258089693529
+    }
+  ],
+  "retune": {
+    "vMin": 77.94228634059948,
+    "mMin": 55.259642229110376,
+    "gMax": 0.019245008972987525,
+    "alphaMax": 0.000029473137609610248,
+    "oldAlpha": 0.01,
+    "sWaveRatio": 0.00000868665840555022,
+    "minMassAt133": 54.477820624239264
+  }
+}

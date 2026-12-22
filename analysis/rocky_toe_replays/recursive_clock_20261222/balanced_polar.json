@@ -1,0 +1,86 @@
+{
+  "checks": [
+    {
+      "q": 2,
+      "rank": 2,
+      "frames": 9,
+      "cells": 1,
+      "maximals": 6,
+      "checks": 36,
+      "dual_eigenvalues": [
+        3,
+        0,
+        -3
+      ],
+      "top_two_BBt": [
+        4.1766451280834986e-32,
+        9.0
+      ],
+      "exact_two_projector_gap": 1.0,
+      "uniform_balanced_lower": 0.75
+    },
+    {
+      "q": 2,
+      "rank": 3,
+      "frames": 105,
+      "cells": 35,
+      "maximals": 30,
+      "checks": 1260,
+      "dual_eigenvalues": [
+        7,
+        2,
+        -2,
+        -7
+      ],
+      "top_two_BBt": [
+        12.000000000000005,
+        27.000000000000004
+      ],
+      "exact_two_projector_gap": 0.33333333333333337,
+      "uniform_balanced_lower": 0.25
+    },
+    {
+      "q": 2,
+      "rank": 4,
+      "frames": 2025,
+      "cells": 1575,
+      "maximals": 270,
+      "checks": 56700,
+      "dual_eigenvalues": [
+        15,
+        6,
+        0,
+        -6,
+        -15
+      ],
+      "top_two_BBt": [
+        36.00000000000002,
+        63.0
+      ],
+      "exact_two_projector_gap": 0.2440710539815456,
+      "uniform_balanced_lower": 0.1830532904861592
+    },
+    {
+      "q": 3,
+      "rank": 3,
+      "frames": 520,
+      "cells": 130,
+      "maximals": 80,
+      "checks": 15600,
+      "dual_eigenvalues": [
+        13,
+        3,
+        -3,
+        -13
+      ],
+      "top_two_BBt": [
+        24.00000000000001,
+        64.00000000000001
+      ],
+      "exact_two_projector_gap": 0.38762756430420553,
+      "uniform_balanced_lower": 0.34455783493707154
+    }
+  ],
+  "rank_uniform_gap_lower_at_q2": 0.13762756430420547,
+  "rank_uniform_two_projector_gap_formula": "1-sqrt(2(r-1)/(r(q+1)))"
+}
