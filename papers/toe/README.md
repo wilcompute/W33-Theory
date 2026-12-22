@@ -18,15 +18,16 @@ One paper that carries the programme's central argument. It is **not** a finishe
 
 | gate | what must exist | now |
 |---|---|---|
-| 1 one spectrum | couplings and flavour use the same particle content | **fails** (Section 7) |
-| 2 origin of S | partner matrix computed from a geometry, including its diagonal | open; up-type partner has no source |
+| 1 one spectrum | couplings and flavour use the same particle content | flavour kept, hypercharge link dropped (v0.2); coupling values now unexplained |
+| 2 origin of S | partner matrix computed from a geometry, including its diagonal | open; Tian-Yau is ruled out as its source (v0.2); up-type partner has no source |
 | 3 vacuum | one stabilised vacuum with quantised coefficients | open; last candidate withdrawn |
 | 4 gravity | Einstein's equations from the microscopic rule, with the right coefficient | open; benchmarks and no-go results only |
 | 5 blind test | one number predicted before it is measured, then confirmed | waiting: gamma, delta_CP, m_u/m_c |
 
 ## Before submission
 
-- [ ] Author list and acknowledgements (owner decides)
+- [x] Author: Wil Dahn
+- [ ] Acknowledgements
 - [ ] Referee-style read by someone outside the project
 - [ ] Two-loop running in the flavour fit
 - [ ] Novelty check of the theorems in Sections 4 and 6 against the literature

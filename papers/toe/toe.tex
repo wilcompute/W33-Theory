@@ -8,8 +8,8 @@
 \newcommand{\C}[1]{\textsf{[#1]}}
 \newcommand{\vp}{v'}
 \title{Couplings, families and flavour from finite information:\\ a candidate framework, its tests, and where it fails}
-\author{W33 Theory collaboration}
-\date{Version 0.1, 22 December 2026}
+\author{Wil Dahn}
+\date{Version 0.2, 22 December 2026}
 \begin{document}
 \maketitle
 
@@ -17,7 +17,7 @@
 \noindent
 We ask how much of particle physics follows if nature stores only a finite amount of information in each place. The paper joins two lines of work. In the first, gauge fields live on links with finitely many states; the coupling is then fixed by the number of states, and a 40-point finite geometry supplies both a natural link and the maximal subgroups $SU(3)^3$ of $E_6$. In the second, three families arise from the topology of a compact space, and quark and charged-lepton masses follow from one symmetric matrix of heavy partner masses.
 
-We report four new results. (i) The partner matrix may have equal logarithmic steps, $S\propto(1,\epsilon,\epsilon^2)$, with $\ln(1/\epsilon)=6.267\pm0.025$. This is compatible with $2\pi$, but a chance match to a simple multiple of $\pi$ has a probability between $0.5\%$ and $12\%$, depending on which multiples count as simple. (ii) We list all smooth matter curves on a del Pezzo surface that can give exactly three families; for $SU(5)$ there is only one. (iii) A partner matrix with such a hierarchy cannot arise from couplings between different families alone. The antisymmetric part of the down-type matrix, however, has exactly the form that the Tian--Yau geometry gives when left-right parity holds. (iv) The two lines contradict each other as they stand: the partners that explain flavour spoil the values of the couplings.
+We report five new results. (i) The partner matrix may have equal logarithmic steps, $S\propto(1,\epsilon,\epsilon^2)$, with $\ln(1/\epsilon)=6.267\pm0.025$. This is compatible with $2\pi$, but a chance match to a simple multiple of $\pi$ has a probability between $0.5\%$ and $12\%$, depending on which multiples count as simple. (ii) We list all smooth matter curves on a del Pezzo surface that can give exactly three families; for $SU(5)$ there is only one. (iii) A partner matrix with such a hierarchy cannot arise from couplings between different families alone. (iv) The Tian--Yau geometry can give the antisymmetric part of the down-type matrix, but only when the lepton partners are massless, so it cannot host this model. (v) The two lines contradict each other: the partners that explain flavour spoil the values of the couplings, and no other assignment of the geometric numbers repairs this. We therefore keep the flavour model and give up the numerical link between the 40 points and hypercharge.
 
 This is not yet a theory of everything. No stabilised vacuum is known, and Einstein gravity is not derived. We state which measurement would refute each claim, list what has been withdrawn, and set out what must be shown next.
 \end{abstract}
@@ -113,7 +113,7 @@ $SU(5)$ & 1 & 1 & $1$ & $1/2$ \ ($c_1^2=1$ only)\\\bottomrule
 \caption{Every smooth curve that can give three families. These are necessary conditions; existence of a stable bundle that also cancels all anomalies is a separate question.}\label{tab:curves}
 \end{table}
 
-The $SU(5)$ row was found independently in the parallel track of this project \cite{par}. That track also showed that dividing by a free group, which is needed for Wilson lines, conflicts with this solution, and built a bundle on a singular version of the geometry that restores three classes of the right determinant. Its stability is not proved, its full $SU(5)$ matter content is not computed, and it needs five-branes.
+The $SU(5)$ row was found independently in the parallel track of this project \cite{par}. That track also showed that dividing by a free group, which is needed for Wilson lines, conflicts with this solution, and built a bundle on a singular version of the geometry that restores three classes of the right determinant. This bundle is stable for a suitable choice of metric. Its full $SU(5)$ matter content is not computed, and it needs five-branes.
 
 Two unrelated conditions thus make small odd numbers natural. Anomaly freedom of $SU(2)$ requires an odd number of colours in each family \cite{Witten}, and a rational matter curve requires an odd number of families. CP violation in quark mixing needs at least three families. This narrows the choice to three or more; it does not select three.
 
@@ -159,13 +159,24 @@ predicted $-$ input, in input errors & $-0.6\pm0.7$ & $0.8\pm1.4$ & $-1.7\pm1.1$
 
 Coincidence is a serious possibility. If the step were a random number between 3 and 10, it would lie this close to a multiple of $2\pi$ in $0.5\%$ of cases, to a multiple of $\pi$ in $1.4\%$, and to $\pi a/b$ with $b\le4$ or $b\le6$ in $6\%$ or $12\%$. We had no reason to expect $2\pi$ beforehand, so the larger numbers are the fair ones.
 
-There is a natural source to look for. An instanton of action $2\pi T$ contributes $e^{-2\pi T}$, and duality exchanges $T$ and $1/T$, with a fixed point at $T=1$. If the three partners carry charges $0,1,2$ under the corresponding symmetry, Eq.~(\ref{eq:equal}) with $\epsilon=e^{-2\pi}$ follows, and $S$ is real as required. We have not built such a model. There is also a tension: the family symmetry of Ref.~\cite{flav} uses a hexagonal torus, whose natural parameter is $e^{-\sqrt3\pi}$. That step, $5.44$, is excluded.
+\paragraph{Where could $2\pi$ come from?} There is a natural source to look for. An instanton of action $2\pi T$ contributes $e^{-2\pi T}$, and duality exchanges $T$ and $1/T$, with a fixed point at $T=1$. If the three partners carry charges $0,1,2$ under the corresponding symmetry, Eq.~(\ref{eq:equal}) with $\epsilon=e^{-2\pi}$ follows, and $S$ is real as required. 
+
+Two requirements pull this idea apart. Something must \emph{enforce} the charges $0,1,2$, and something must fix $T=1$. A gauge symmetry that shifts $T$ enforces the charges, but it gives no reason for $T=1$. Duality singles out $T=1$, but it does not enforce the charges:
+\begin{proposition}\label{pr:mod}
+Let a coupling be a modular form of $SL(2,\mathbb Z)$, possibly with a character. Modular symmetry can force it to vanish as $q^\nu$ for small $q=e^{2\pi i\tau}$ only with $\nu<1$. \C{M5}
+\end{proposition}
+\begin{proof}
+The character fixes $\nu$ modulo 1. A form $f$ of weight $k$ that vanishes with $\nu\ge1$ has $k\ge12\nu$. Let $\nu_0$ be the fractional part of $\nu$. Then $\eta^{24\nu_0}E$, with $E$ an Eisenstein series of weight $k-12\nu_0\ge12$, has the same weight and character as $f$ but vanishes only as $q^{\nu_0}$.
+\end{proof}
+Charges 1 and 2 are thus out of reach. The data are also sharp enough to test corrections. For $\epsilon=q\,(1+cq)$ at $\tau=i$ they allow roughly $-18<c<35$ at two standard deviations. The discriminant function $\Delta$, with $c=-24$, gives $\chi^2=8.8$ and is disfavoured. No mechanism for $\epsilon=e^{-2\pi}$ is known.
+
+There is also a tension: the family symmetry of Ref.~\cite{flav} uses a hexagonal torus, whose natural parameter is $e^{-\sqrt3\pi}$. That step, $5.44$, is excluded.
 
 The error on the step comes mainly from $m_u$ and $m_c$. With $m_u/m_c$ known to about 1\% the error would fall to about $0.017$. That is a better test, though not a decisive one.
 
 \subsection{Predictions}
 
-The quark fit gives a unitarity-triangle angle $\gamma=64.1^\circ$, with an allowed range of $61.5^\circ$ to $65.1^\circ$ once model variations are included. The lepton matrices are real, so the leptonic CP phase is $0^\circ$ or $180^\circ$ up to corrections of about $20^\circ$ \C{M4}. The strong CP phase vanishes at tree level, and the known loop contributions stay below the experimental limit \cite{flav}.
+The quark fit gives a unitarity-triangle angle $\gamma=64.1^\circ$, with an allowed range of $61.5^\circ$ to $65.1^\circ$ once model variations are included. The lepton matrices are real, so the leptonic CP phase is $0^\circ$ or $180^\circ$ up to corrections of about $20^\circ$ \C{M4}. An independent argument in the couplings archive reaches the same phase from a generalised CP symmetry of the family group $\Delta(54)$ \cite{arch}. The strong CP phase vanishes at tree level, and the known loop contributions stay below the experimental limit \cite{flav}.
 
 \section{Can the geometry produce the matrix?}\label{sec:bridge}
 
@@ -180,7 +191,7 @@ Takagi factorisation gives $M_{aa}=\sum_k\sigma_kU_{ak}^2$ with $U$ unitary. Hen
 
 For the partner matrix (\ref{eq:equal}) the diagonal entries must add up to at least $99.8\%$ of the largest mass, in every family basis. On the Tian--Yau manifold with three line bundles, the unbroken $U(1)^2$ symmetry forbids couplings of a family to itself, so the diagonal is zero at leading order. The matrix $S$ can therefore only come from terms that contain further fields, and these terms must be the \emph{largest} ones, not small corrections.
 
-The other part fits well. The surviving couplings fall into two classes. In class A all six couplings between different families are present, and their one invariant ratio equals $-1$.
+The antisymmetric part looks better at first. The surviving couplings fall into two classes. In class A all six couplings between different families are present, and their one invariant ratio equals $-1$.
 
 \begin{proposition}\label{pr:anti}
 In class A, if left-right parity makes the wave-function factors of left- and right-handed fields equal, the coupling matrix is exactly antisymmetric: $M_{ab}=\epsilon_{abc}a_c$. \C{B2}
@@ -189,9 +200,17 @@ In class A, if left-right parity makes the wave-function factors of left- and ri
 The ratio $-1$ is the only invariant of the six entries under independent rescalings of rows and columns, so $M=K_L[\vec v]_\times K_R$ with diagonal $K_L$, $K_R$. Parity gives $K_L=K_R=K$, with $K$ positive. Then $M_{ab}=K_aK_b\,\epsilon_{abc}v_c$, which has the stated form with $a_c=v_c\det K/K_c$.
 \end{proof}
 
-This is the term $i[\vec a]_\times$ of $M_D$, provided the field behind $\vec a$ is imaginary, that is, breaks CP spontaneously. Class A was set aside in earlier work because its superpotential leaves the charged leptons massless \cite{core}. In a seesaw their masses arise differently, so that objection has to be examined again.
+This is the term $i[\vec a]_\times$ of $M_D$, provided the field behind $\vec a$ is imaginary, that is, breaks CP spontaneously. Class A was set aside in earlier work because its superpotential leaves the charged leptons massless \cite{core}. The seesaw does not remove this objection; it moves it to the lepton partners.
 
-Two obstacles remain. First, the fit needs $|\vec a|\simeq0.25$ in units of the largest entry of $S$, so the leading-order coupling would have to be smaller than the higher-order one. Secondly, the $\mathbf{27}$ of $E_6$ contains the partners of the down quarks and charged leptons but none for the up quarks. The up-type partner sits in the adjoint representation, for which this construction supplies no light fields. Either it is a massive state of the compact space or the geometry is the wrong one.
+\begin{theorem}\label{th:nogo}
+Take the Tian--Yau family tensor and any $\mathbb Z_3$ Wilson line that leaves $SU(2)_L\times SU(2)_R$ unbroken. If the mass matrix of the down-type partners is antisymmetric at leading order, the lepton partners are massless at this order. \C{B3}
+\end{theorem}
+\begin{proof}
+Each field carries a $\mathbb Z_3$ charge $w$, and each line bundle a shift $s_i$ with $\sum s_i=0$. The coupling of three fields from bundles 1, 2, 3 is $\epsilon$ evaluated on $w_i+s_i$. The shifts are either all equal or all distinct. The lepton partners $H$ form a single $(\mathbf2,\mathbf2)$, so the mass term $HHS$ requires $2w_H+w_S=0$, that is $w_S=w_H$; its coupling is $\epsilon(s_1,s_2,s_3)$. This vanishes when the shifts are equal. When they are distinct, consider $DD^cS$. If its three charges are equal, all six couplings are the same number and the matrix is symmetric. If they are distinct, only three couplings survive and the matrix has one entry in each row and column. An antisymmetric matrix therefore occurs only for equal shifts.
+\end{proof}
+An enumeration of all 243 combinations of Wilson line and shifts confirms this. The flavour model needs both matrices at once.
+
+Two further obstacles exist. First, the fit needs $|\vec a|\simeq0.25$ in units of the largest entry of $S$, so the leading-order coupling would have to be smaller than the higher-order one. Secondly, the $\mathbf{27}$ of $E_6$ contains the partners of the down quarks and charged leptons but none for the up quarks. The up-type partner sits in the adjoint representation, for which this construction supplies no light fields. Earlier work in this project showed that a neutral bulk adjoint does not supply three such partners with the required family charges either. We conclude that the Tian--Yau construction, useful as a proof that three families can occur, is not the geometry behind Eq.~(\ref{eq:partners}).
 
 \section{The two halves do not yet fit}\label{sec:join}
 
@@ -217,9 +236,9 @@ The mismatch in $\alpha_3^{-1}$ is about 25\%, far beyond two-loop effects. At l
 \begin{enumerate}\setlength\itemsep{1pt}
 \item Keep the flavour model and drop the hypercharge link. The law $\alpha=1/(2\pi S)$ survives, but the number 40 loses its role. The flavour model unifies on its own terms: at $3\times10^{16}\GeV$ the inverse couplings, with the usual $3/5$ for hypercharge, are $28.5$, $30.9$ and $30.1$. They agree to 8\% and need moderate corrections from heavy states.
 \item Keep the hypercharge link and drop the partners. Flavour is then unexplained.
-\item Find a different assignment of links for the left-right group. Any such assignment must be made before looking at the numbers.
+\item Find a different assignment of links for the left-right group. We tried all of them: one link for $B-L$ with any of its five charge units and one each for $SU(2)$ and $SU(3)$, with sizes from the nine numbers 4, 9, 12, 13, 26, 27, 36, 40 and 45 that occur in the geometry. The best choice misses by 19\%. Random sets of nine numbers do at least as well in 98\% of cases. A colour link of 26 or 27 states is excluded outright, because $\alpha_3^{-1}$ never exceeds 35 below $3\times10^{17}\GeV$. \C{C4}
 \end{enumerate}
-We regard the first as the most economical. The flavour model faces definite tests within a decade, while the number 40 enters through an identification that nothing else requires.
+We adopt the first option. The flavour model faces definite tests within a decade, while the number 40 enters through an identification that nothing else requires. The price is that the values of the couplings are at present unexplained.
 
 \section{Gravity, time and the vacuum}
 
@@ -257,8 +276,8 @@ General CKM fits already prefer a value of $\gamma$ within about one standard de
 \section{What must be shown next}
 
 \begin{enumerate}\setlength\itemsep{2pt}
-\item \textbf{One spectrum.} The couplings and the masses must use the same particles (Section~\ref{sec:join}).
-\item \textbf{The origin of $S$.} A geometry must supply the up-type partner and a dominant diagonal with steps $\epsilon$. If $\epsilon=e^{-2\pi}$, the charges $0,1,2$ and the fixed point have to follow from the construction.
+\item \textbf{The couplings} must be explained with the particle content that explains the masses (Section~\ref{sec:join}).
+\item \textbf{The origin of $S$.} A geometry other than Tian--Yau must supply the up-type partner, a dominant diagonal with steps $\epsilon$, and lepton partners with mass.
 \item \textbf{One vacuum,} with every coefficient computed or quantised.
 \item \textbf{Gravity} from the same microscopic rule that gives the gauge fields, with its coefficient.
 \item \textbf{A confirmed prediction} that was fixed before the measurement.
@@ -266,10 +285,11 @@ General CKM fits already prefer a value of $\gamma$ within about one standard de
 Until the first four are done, this is a framework with testable parts, not a theory of everything.
 
 \section*{Reproducibility}
-The repository is \url{https://github.com/wilcompute/W33-Theory}. Running \texttt{papers/toe/build.py} checks that every claim has an evidence file, redraws the figures from stored data and compiles the paper. \sloppy New results: \texttt{analysis/toe\_pass13093.py} (Theorems \ref{th:three} and \ref{th:diag}, Proposition~\ref{pr:anti}), and \texttt{equal\_steps.py}, \texttt{nome\_test.py}, \texttt{nome\_predict.py} and \texttt{join\_couplings.py} in \texttt{research/flavour\_check/} (Sections \ref{sec:steps} and \ref{sec:join}). Test: \texttt{tests/test\_toe\_pass13093.py}. The literature has not been searched systematically for Theorems \ref{th:odd} to \ref{th:diag}, so we make no claim of priority.
+The repository is \url{https://github.com/wilcompute/W33-Theory}. Running \texttt{papers/toe/build.py} checks that every claim has an evidence file, redraws the figures from stored data and compiles the paper. \sloppy New results: \texttt{analysis/toe\_pass13093.py} (Theorems \ref{th:three} and \ref{th:diag}, Proposition~\ref{pr:anti}), \texttt{analysis/toe\_pass13094.py} (Theorem~\ref{th:nogo} and the scan of links), and \texttt{equal\_steps.py}, \texttt{nome\_test.py}, \texttt{nome\_predict.py}, \texttt{modular\_step.py} and \texttt{join\_couplings.py} in \texttt{research/flavour\_check/} (Sections \ref{sec:steps} and \ref{sec:join}). Test: \texttt{tests/test\_toe\_pass13093.py}. The literature has not been searched systematically for the theorems and propositions of this paper, so we make no claim of priority.
 
 \begin{thebibliography}{99}\setlength\itemsep{1pt}\small
 \bibitem{core} W33 Theory collaboration, \emph{Couplings, Families and Flavour from $W(3,3)$: the core of a finite theory of everything}, \texttt{papers/toe\_core} in the project repository (2026).
+\bibitem{arch} \emph{Couplings from geometry}, archive paper, \texttt{papers/couplings\_from\_geometry} in the project repository (2026).
 \bibitem{flav} \emph{Quark and charged-lepton masses from one symmetric partner matrix shared by up and down quarks in a left-right universal seesaw}, draft, \texttt{manuscripts/flavour\_note} in the project repository (2026).
 \bibitem{par} Parallel research track, \texttt{analysis/rocky\_toe\_replays} in the project repository, packets of 22 December 2026.
 \bibitem{TY} G.~Tian and S.-T.~Yau, \emph{Three-dimensional algebraic manifolds with $c_1=0$ and $\chi=-6$}, in Mathematical Aspects of String Theory (1987).
