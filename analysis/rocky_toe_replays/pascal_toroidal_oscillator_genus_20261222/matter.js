@@ -1,0 +1,4 @@
+console.log(JSON.stringify((()=>{
+const a=1/(12*Math.PI), b=21*a,D=[15.291644934864266,15.09255525826076,14.880718524368408],T=[[26/3,6,4],[8/3,0,1],[1/3,3,2],[10/3,0,2],[1,1,0],[2,0,0]],S=[18,10,9],dot=(x,y)=>x.reduce((s,v,j)=>s+v*y[j],0);
+let info=[];for(const [vsign,y,j,k] of [[1,-3/10,2,3],[-1,33/7,3,2]]){const P=[1,y,-2-10*y/9], C=T.map(t=>dot(P,t));if(Math.abs(dot(P,S))>1e-12||Math.abs(C[k])>1e-12||C[4]<0||C[5]<0||C[j]+C[4]+C[5]>=0)throw Error("certificate");const bound=-b*(C[1]*Math.log(2)+C[j]*Math.log(1/2)+(C[4]+C[5])*Math.log(5/2));const need=dot(P,D);if(need>=bound)throw Error("not separated");for(let i=0;i<1000;i++){const u=(i%10)/11,v=vsign*(i+0.1)/193;const q=[1,2,Math.hypot(u,v+0.5),Math.hypot(u,v-0.5),Math.hypot(u,v-1.5),Math.hypot(u,v+1.5)];if(-b*dot(C,q.map(Math.log))<bound-1e-10)throw Error("bound check");}info.push({vsign,P,C,need,bound,excludedBy:bound-need});}return info;
+})(),null,2));

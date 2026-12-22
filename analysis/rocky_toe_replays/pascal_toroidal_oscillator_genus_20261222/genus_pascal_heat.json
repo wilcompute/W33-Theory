@@ -1,0 +1,181 @@
+{
+  "rows": [
+    {
+      "n": 4,
+      "ordinary_row_1": 4,
+      "ordinary_row_2": 6,
+      "ordinary_row_3": 4,
+      "actual_F": 4,
+      "missing": 0,
+      "genus": 0,
+      "shifted_row": 0,
+      "rotor": 1
+    },
+    {
+      "n": 7,
+      "ordinary_row_1": 7,
+      "ordinary_row_2": 21,
+      "ordinary_row_3": 35,
+      "actual_F": 14,
+      "missing": 21,
+      "genus": 1,
+      "shifted_row": 6,
+      "rotor": 7
+    },
+    {
+      "n": 12,
+      "ordinary_row_1": 12,
+      "ordinary_row_2": 66,
+      "ordinary_row_3": 220,
+      "actual_F": 44,
+      "missing": 176,
+      "genus": 6,
+      "shifted_row": 36,
+      "rotor": 17
+    },
+    {
+      "n": 15,
+      "ordinary_row_1": 15,
+      "ordinary_row_2": 105,
+      "ordinary_row_3": 455,
+      "actual_F": 70,
+      "missing": 385,
+      "genus": 11,
+      "shifted_row": 66,
+      "rotor": 23
+    },
+    {
+      "n": 16,
+      "ordinary_row_1": 16,
+      "ordinary_row_2": 120,
+      "ordinary_row_3": 560,
+      "actual_F": 80,
+      "missing": 480,
+      "genus": 13,
+      "shifted_row": 78,
+      "rotor": 25
+    },
+    {
+      "n": 19,
+      "ordinary_row_1": 19,
+      "ordinary_row_2": 171,
+      "ordinary_row_3": 969,
+      "actual_F": 114,
+      "missing": 855,
+      "genus": 20,
+      "shifted_row": 120,
+      "rotor": 31
+    },
+    {
+      "n": 24,
+      "ordinary_row_1": 24,
+      "ordinary_row_2": 276,
+      "ordinary_row_3": 2024,
+      "actual_F": 184,
+      "missing": 1840,
+      "genus": 35,
+      "shifted_row": 210,
+      "rotor": 41
+    },
+    {
+      "n": 27,
+      "ordinary_row_1": 27,
+      "ordinary_row_2": 351,
+      "ordinary_row_3": 2925,
+      "actual_F": 234,
+      "missing": 2691,
+      "genus": 46,
+      "shifted_row": 276,
+      "rotor": 47
+    },
+    {
+      "n": 28,
+      "ordinary_row_1": 28,
+      "ordinary_row_2": 378,
+      "ordinary_row_3": 3276,
+      "actual_F": 252,
+      "missing": 3024,
+      "genus": 50,
+      "shifted_row": 300,
+      "rotor": 49
+    },
+    {
+      "n": 40,
+      "ordinary_row_1": 40,
+      "ordinary_row_2": 780,
+      "ordinary_row_3": 9880,
+      "actual_F": 520,
+      "missing": 9360,
+      "genus": 111,
+      "shifted_row": 666,
+      "rotor": 73
+    }
+  ],
+  "heat_controls": [
+    {
+      "t": ".2",
+      "unweighted_ratio": 1.0157986765404294,
+      "fib_weighted_ratio": 0.9968500022738929,
+      "poisson_relative_error": 3.628391990300967e-81,
+      "mean_genus": 19.485695231787872,
+      "predicted_mean": 19.846528209956247,
+      "truncation": 212
+    },
+    {
+      "t": ".1",
+      "unweighted_ratio": 1.0022753769431854,
+      "fib_weighted_ratio": 0.9996962613376271,
+      "poisson_relative_error": 3.9004170152229593e-81,
+      "mean_genus": 74.45647696847261,
+      "predicted_mean": 74.44861283982499,
+      "truncation": 306
+    },
+    {
+      "t": ".05",
+      "unweighted_ratio": 1.0010422602150664,
+      "fib_weighted_ratio": 0.9999999183794416,
+      "poisson_relative_error": 9.20469576610524e-81,
+      "mean_genus": 287.8570024237245,
+      "predicted_mean": 287.85695135929996,
+      "truncation": 449
+    },
+    {
+      "t": ".02",
+      "unweighted_ratio": 1.0004167534842798,
+      "fib_weighted_ratio": 0.9999999999999999,
+      "poisson_relative_error": 3.495120399872072e-81,
+      "mean_genus": 1761.7153209956248,
+      "predicted_mean": 1761.7153209956246,
+      "truncation": 760
+    },
+    {
+      "t": ".01",
+      "unweighted_ratio": 1.0002083550362293,
+      "fib_weighted_ratio": 1.0,
+      "poisson_relative_error": 8.239794231038837e-81,
+      "mean_genus": 6996.923783982498,
+      "predicted_mean": 6996.923783982498,
+      "truncation": 1158
+    },
+    {
+      "t": ".005",
+      "unweighted_ratio": 1.0001041720922024,
+      "fib_weighted_ratio": 1.0,
+      "poisson_relative_error": 4.6616170608999815e-81,
+      "mean_genus": 27887.757635929993,
+      "predicted_mean": 27887.757635929993,
+      "truncation": 1806
+    },
+    {
+      "t": ".001",
+      "unweighted_ratio": 1.0000208335503487,
+      "fib_weighted_ratio": 1.0,
+      "poisson_relative_error": 1.4594385834689205e-80,
+      "mean_genus": 695194.4408982499,
+      "predicted_mean": 695194.4408982499,
+      "truncation": 5629
+    }
+  ],
+  "fibonacci_checks": 129,
+  "recurrence": "F[n+24] - 322 F[n+12] + F[n] = 0"
+}

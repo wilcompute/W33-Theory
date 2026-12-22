@@ -1,0 +1,68 @@
+# The tetrahedron–Császár–Szilassi oscillator: exact incidence, Hodge variance, surgery clock and Fibonacci-weighted genus heat kernel
+
+The question raised by Wil: do the three polyhedra form an oscillator, do ordinary and generalized Pascal count their rungs, and do π,e,φ enter the same mathematics rather than separate coincidences?
+
+## 1. Prior repository and mathematical literature
+Read relevant sections of analysis/TOE_20261204_TOROIDAL_OSCILLATOR_ARCHAEOLOGY.md (its 419 sampled commit records and paths), exploration/w33_dual_polyhedra_oscillator.py (genus/count ladder), analysis/w33_toroidal_h6_66_bridge.py, analysis/w33_toroidal_dual_genus_horizon.py, analysis/w33_temporal_torus_minimal_triangulation.py, exploration/PASCAL_CONSTANTS_BRIDGE.py, analysis/rocky_toe_replays/pascal_surfaces_and_fluctuating_modes/pascal/README.md, analysis/BT1412_toroidal_q4_oscillator_boundary.md, analysis/BT1844_F12_genus6_edge_bridge.md, analysis/BT1846_current_graph_lift.md, analysis/BT1847_F12_to_K12_functor.md, analysis/w33_universal_oscillator_stack.py and the concrete K12 faces/oscillator in analysis/w33_genus_six_execution.py. The earlier count-only oscillator levels do not by themselves determine a Hamiltonian; the prior Heawood mechanical oscillator is real mathematics but on a graph with fixed topology. The previous q-Pascal Singer gluing already constructs polygon surfaces, and the earlier surgery VM uses connected sums and receipts. Here we test the actual surfaces, cut handles rather than merely enumerate levels, and derive an exact spectral moment and a new combined weighted heat kernel. No historical priority claim.
+
+Wil's memory of the paper is correct: [Jungerman–Ringel, Minimal triangulations on orientable surfaces (1980)](https://doi.org/10.1007/BF02414187) is explicitly cited by the [Szilassi page](https://en.wikipedia.org/wiki/Szilassi_polyhedron). [Császár page](https://en.wikipedia.org/wiki/Cs%C3%A1sz%C3%A1r_polyhedron) identifies the primal complete adjacency. By [Ringel–Youngs](https://grannell.net/Papers/BIEMB12.pdf) triangular embeddings of K_n exist abstractly for n≡0,3,4,7 mod12 (n≥4). [Altshuler–Bokowski–Schuchert (1996)](https://doi.org/10.1006/jcta.1996.0069) enumerate 59 orientable neighborly K12 genus-six surfaces. [Schewe](https://arxiv.org/abs/0801.2582) proves none of those minimal 12-vertex triangulations admit straight-edged planar-triangle embeddings in R³. This is NOT still an open existence question for the vertex-neighborly 12-vertex primal. The 44-vertex, 12 eleven-gon dual face-neighborly geometric realization remains open according to the Szilassi page and [Bokowski et al. (2025)](https://www.mdpi.com/2073-8994/17/4/622). Do not infer failure of the geometric dual from failure of the primal; combinatorial duality is not geometric polar reciprocity for arbitrary nonconvex maps.
+
+## 2. Exact Pascal–genus law (ranked rows, not all counts as entries)
+A neighborly triangular orientable surface has n vertices, E=C(n,2), 3F=2E, hence
+(V,E,F)=(n,C(n,2),2 C(n,2)/3), g=1+E/6−n/2=C(n−3,2)/6.
+The dual swaps V,F with E invariant. Its faces have degree n−1. The two divisibility steps are n(n−1) divisible by 3 for integer triangle count, and (n−3)(n−4) divisible by 4 for orientable Euler parity. Their combination yields precisely the four residue classes. The exact combinatorial existence theorem is separate from divisibility. At n=4,7,12:
+- row 4: 4,6,4 genuine consecutive entries and all possible triples are actual faces.
+- row 7: 7,21,35; actual triangles 14=2/5 of 35; missing 21.
+- row 12: 12,66,220; actual triangles 44=1/5 of 220; missing 176; dual (44,66,12).
+In general F/C(n,3)=2/(n−2), and missing=n(n−1)(n−4)/6. Therefore 66 is exactly the second binomial entry of row 12 and 44 isn't itself a row-12 coefficient. The shifted Pascal entry C(n−3,2)=6g gives 0,6,36 for the three rungs. These are genuine binomial relations and topological constraints, not the statement that all three counts appear verbatim in each row.
+
+## 3. Universal edge oscillator spectrum gives genus in one exact spectral moment
+
+Let B1 and B2 be signed incidence/face boundary matrices of the actual oriented triangular complex. With unit combinatorial weights, use the edge Hodge stiffness
+L1=B1^T B1+B2 B2^T.
+Because B1 B2=0, nonzero exact and coexact spectra are disjoint *as subspaces* (eigenvalues may coincide). The primal vertex Laplacian is nI−J and dual face Laplacian 3I−A_dual, a simple cubic graph. It follows that
+Tr L1 = 2E+3F=4E,
+Tr L1²=n²(n−1)+12F=2E(n+4).
+Thus in the normalized uniform trace of L1 on the E-dimensional edge register, mean=4 and variance V=2(n−4). In particular
+**48g = V(V+2)** and **48g+1=(V+1)^2.**
+This statement uses the actual incidence matrices, not fitted mass or heat scales; it applies to every neighborly triangular map with unit weights, including all abstract genus-six cases. For the chosen K12 map, exact polynomials computed from the actual facet list carried in the repo (analysis/w33_genus_six_execution.py), rather than inventing an embedding.
+
+| n | E | genus | Hodge spectral variance | harmonic edge modes |
+| 4 | 6 | 0 | 0 | 0 |
+| 7 | 21 | 1 | 6 | 2 |
+| 12 | 66 | 6 | 16 | 12 |
+
+Tetrahedron stiffness spectrum is solely 4 (sixfold), giving one mechanical frequency ω=2 (unit mass), a genuinely isotropic oscillator. Császár has stiffness 7^6,6^1,(3±√2)^6,0^2; frequencies are their square roots. Szilassi has the identical spectrum after consistent edge dual orientation: choose B1'=B2^T,B2'=−B1^T, giving L1'=L1. Thus the tetrahedron is self-dual and has no harmonic topological zero mode, while the toroidal primal/dual have two zero modes and exchange exact and coexact portions. The rank split is 3/0/3,6/2/13 vs 13/2/6,11/12/43 vs 43/12/11. The K12 dual polynomial from the map is in the JSON; it has more distinct nonzero frequencies. In particular Császár frequencies √7 and √6 have irrational ratio; the complete mechanical oscillator has no single finite recurrence common to all modes. Those are genuine harmonic normal modes, not an equally spaced genus ladder. The mechanical energy and unit stiffness are supplied, and weighted geometric Hodge stars may change this variance.
+
+On the equal 21-edge primal and dual registers one may choose an explicit coherent flip-flop H=I⊗L1+J σx⊗I in compatible dual labels. It exactly transfers every edge state between the two at π/(2J) while evolving the shared internal Hodge operator; harmonic components are transferred unchanged. This is a genuine coupled quantum oscillator when this J term is supplied, not dynamics forced by duality. The tetrahedron cannot participate in the same fixed 21-edge unitary without additional geometry labels/ancillary storage.
+
+## 4. Actual cut-and-cap topology-changing path via the tetrahedron; exact Pascal-row probability oscillation
+
+Independently constructed surgery starting from the actual cyclic Császár faces (i,i+1,i+3) and (i,i+3,i+2), and the repo's actual K12 facet list. Use binary homology to find a nonseparating closed cycle; cut along it by duplicating each cycle vertex and splitting its vertex-link circle into the two induced arcs; verify the two opposite boundary circles; cap each by a triangle (or triangulated cone for a longer boundary). Explicit orientations and vertex links are validated at every stage; undo cut by dropping caps and joining duplicate vertices, checking the identical face set. Then legally contract edges of the genus-zero sphere (link test and full orientation/manifold checks) until the tetrahedron; record split receipts and verify inverse face replacement.
+
+The actual Császár missing cycle (0,1,2) produces sphere (10,24,16). Six edge contractions reach the tetrahedron. The actual abstract genus-six K12 map reduces through six nonseparating length-three cuts:
+(12,66,44,g6) → (15,69,46,g5) → (18,72,48,g4) → (21,75,50,g3) → (24,78,52,g2) → (27,81,54,g1) → (30,84,56,g0).
+26 contractions reach the tetrahedron. These are combinatorial cut-cap surgery and edge contractions, NOT fixed vertex Pachner flips, and no geometric R3 realizability is claimed. Receipts in handle_cut.json.
+
+Now take the primal surgery path, glue it at the self-dual tetrahedron to its *dual* reversed path. This gives 15 actual geometry labels, 14 transitions, Császár–tetrahedron–Szilassi, and separately 65 labels for the abstract K12 pair. Choose geometry clock J_j=J sqrt((j+1)(L−j))/M, M=max sqrt((j+1)(L−j)), L=14 or 64. These engineered perfect state transfer couplings were used in other previous repo work; new aspect is the actual surgery path. Since this finite matrix is spin L/2 x-rotation, geometry occupation probabilities are the Pascal row L binomial distribution with p=sin²(Jt/M). Exact end-to-end time πM/(2J), reciprocal return at twice this time. For L=14: T=11.75476/J, tetrahedron midpoint probability C(14,7)/2^14≈.209473; L=64: T=51.04484/J, midpoint probability ≈.099347. Direct matrix time evolution at 41 times agrees with binomial law <6e-15. Thus a true oscillation *between geometry labels* can be constructed from explicit surgery and a supplied coherent transition law. The tetrahedron is the central, self-dual node. A different choice of surgery changes clock path length; no assertion the counts force these couplings or physical time. To retain every logical state when cutting a handle, reserve two qudits per handle (using previous fixed-dimensional gauge transfer ideas); this script verifies topology and clock only, not a local quantum transport intertwinement for every surgery stage.
+
+## 5. Pascal, genus, π,e,φ in one exact statistical model
+
+Rewrite the variance/genus relation via m=2n−7: g=(m²−1)/48. The admitted positive m have residues ±1,±7 mod24. Thus genus itself is a quadratic *rotor* spectrum, the allowed sector of the circle momentum Hamiltonian (-d²/dθ²−1)/48. This is not the linear-in-level quantum harmonic oscillator spectrum. The squared angular label comes directly from Hodge variance+1. The residue projection can be imposed by finite translation Fourier projectors; it is a modeling choice, not a derived curvature energy.
+
+Unweighted heat sum over one abstract map per admitted n, Z(t)=Σ exp(-t g(n)), is half the residue-filtered integer Gaussian times exp(t/48). Poisson summation gives exactly
+Z(t)=e^(t/48) sqrt(48π/t)/48 Σ_{k∈Z} [2 cos(πk/12)+2 cos(7πk/12)] exp(−π²k²/(12t)).
+Leading Z(t)~sqrt(π/(3t)). The two independent sums agree at 80-digit precision across seven t values. This combines the geometric arithmetic and a Gaussian appearance of π rather than numerical coincidence.
+
+Now the ordinary Pascal shallow diagonals give F_n=Σ_k C(n−1−k,k), the Fibonacci number which counts tilings of length n−1 by units and dimers. Its two eigenvalues are φ and -φ^-1, φ the golden ratio. On the admissible residue subsequences, F_(n+24)−322 F_(n+12)+F_n=0, since Lucas L12=322. Pascal binomial controls checked for all n≤129. The traditional repository PASCAL_CONSTANTS_BRIDGE.py also uses e via (1+1/n)^n and π via central binomial coefficients/Wallis. φ is algebraic, unlike π and e.
+
+Combine all three in ONE well-defined genus partition sum, rather than list independent limits:
+Z_F(t)=Σ_{n≥4,allowed} F_n exp(-t g(n)).
+As t→0+, use Binet and complete the square at n=7/2+6 log(φ)/t; the allowed density is 1/3:
+**Z_F(t) ∼ [φ^(7/2)/sqrt5] sqrt(12π/t)/3 · exp(t/48 + 3 log²(φ)/t).**
+The negative Binet root is asymptotically negligible. Average genus is 3 log²(φ)/t²+1/(2t)−1/48 to leading order and exponentially small corrections (differentiate the Gaussian asymptotics). The numerical finite-sums check through t=.001, using accurate multiprecision and explicit truncation; the unweighted identity is exact and weighted expression is asymptotic. This is a reproducible mathematical connection between Pascal tiling entropy, triangular genus and all three constants in one spectral/thermodynamic formula, not derivation of the numerical physical constants or evidence nature chooses Fibonacci multiplicity.
+
+If each genus has its topological q_mem-state code memory of dimension q_mem^(2g), the same model has Z(t)=Z_F(t−2 log q_mem) and converges precisely when t>2 log q_mem. For qutrit memory the genus-entropic divergence threshold is 2 log 3. Near it, the above Gaussian saddle gives the essential singularity. This assumes one map per n, supplied genus energy and Fibonacci tiling multiplicity; it is not a physical thermodynamic transition or a cosmological calculation.
+
+## 6. A clean Gaussian-Pascal extension without mistaking q-lines for ordinary edges
+Let N=[m choose1]_q and L=[m choose2]_q be projective point and line counts. Every ordinary point pair lies in exactly one line with q+1 points, so L C(q+1,2)=C(N,2). The complete *pair-expanded* projective incidence therefore gives a neighborly-triangular genus arithmetic when N is admissible. The line itself is NOT an ordinary two-endpoint edge; the Gaussian triangle by itself does not select a surface. The recurrence (N,q^m) mod12 exactly enumerates admissible q,ranks; checked many prime powers. For q=2, N=2^m−1, m≥3, each is admissible (3 or 7 mod12), explaining why the binary-Pascal ladder also permits a totally different genus surface on the same complete skeleton. The first three user rungs happen as [2 choose1]_3=4, [3 choose1]_2=7, [2 choose1]_11=12, but these labels do NOT give a single uniform q/geometry law, and projective line versus projective plane labels have different internal structure. The actual reciprocal Singer surface gluing from the prior repository is a distinct construction. 
