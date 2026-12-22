@@ -1,0 +1,144 @@
+[
+  {
+    "k": 1,
+    "count": 40,
+    "second": "-13/128",
+    "coefficient_minima": [
+      {
+        "order": 3,
+        "coefficient": "9/128",
+        "min_count": 40,
+        "edge_counts": {
+          "0": 40
+        },
+        "gap": "None",
+        "example": [
+          0
+        ]
+      },
+      {
+        "order": 4,
+        "coefficient": "-1271/32768",
+        "min_count": 40,
+        "edge_counts": {
+          "0": 40
+        },
+        "gap": "None",
+        "example": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "k": 2,
+    "count": 780,
+    "second": "-19/96",
+    "coefficient_minima": [
+      {
+        "order": 3,
+        "coefficient": "1/8",
+        "min_count": 240,
+        "edge_counts": {
+          "1": 240
+        },
+        "gap": "1/144",
+        "example": [
+          0,
+          1
+        ],
+        "certified_f": "1/100000"
+      },
+      {
+        "order": 4,
+        "coefficient": "-3869/55296",
+        "min_count": 540,
+        "edge_counts": {
+          "0": 540
+        },
+        "gap": "1579/110592",
+        "example": [
+          0,
+          3
+        ],
+        "certified_f": "1/1000"
+      }
+    ]
+  },
+  {
+    "k": 3,
+    "count": 9880,
+    "second": "-37/128",
+    "coefficient_minima": [
+      {
+        "order": 3,
+        "coefficient": "21/128",
+        "min_count": 160,
+        "edge_counts": {
+          "3": 160
+        },
+        "gap": "5/576",
+        "example": [
+          0,
+          1,
+          2
+        ],
+        "certified_f": "1/100000"
+      },
+      {
+        "order": 4,
+        "coefficient": "-28847/294912",
+        "min_count": 2160,
+        "edge_counts": {
+          "0": 2160
+        },
+        "gap": "175/18432",
+        "example": [
+          0,
+          3,
+          6
+        ],
+        "certified_f": "1/1000"
+      }
+    ]
+  },
+  {
+    "k": 4,
+    "count": 91390,
+    "second": "-3/8",
+    "coefficient_minima": [
+      {
+        "order": 3,
+        "coefficient": "3/16",
+        "min_count": 40,
+        "edge_counts": {
+          "6": 40
+        },
+        "gap": "5/288",
+        "example": [
+          0,
+          1,
+          2,
+          33
+        ],
+        "certified_f": "1/100000"
+      },
+      {
+        "order": 4,
+        "coefficient": "-193/1536",
+        "min_count": 2700,
+        "edge_counts": {
+          "0": 2700
+        },
+        "gap": "245/13824",
+        "example": [
+          0,
+          3,
+          6,
+          34
+        ],
+        "certified_f": "1/1000"
+      }
+    ]
+  }
+]

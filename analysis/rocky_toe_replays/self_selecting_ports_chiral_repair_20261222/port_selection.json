@@ -1,0 +1,146 @@
+[
+  {
+    "k": 1,
+    "sets": 40,
+    "rounding_error": 2.7755575615628914e-17,
+    "second_values": 1,
+    "second": -0.1015625,
+    "results": [
+      {
+        "order": 3,
+        "coefficient": 0.0703125,
+        "degeneracy": 40,
+        "edge_counts": {
+          "0": 40
+        },
+        "example": [
+          0
+        ],
+        "gap": null
+      },
+      {
+        "order": 4,
+        "coefficient": -0.038787841796875,
+        "degeneracy": 40,
+        "edge_counts": {
+          "0": 40
+        },
+        "example": [
+          0
+        ],
+        "gap": null
+      }
+    ]
+  },
+  {
+    "k": 2,
+    "sets": 780,
+    "rounding_error": 5.551115123125783e-17,
+    "second_values": 1,
+    "second": -0.19791666666666666,
+    "results": [
+      {
+        "order": 3,
+        "coefficient": 0.125,
+        "degeneracy": 240,
+        "edge_counts": {
+          "1": 240
+        },
+        "example": [
+          0,
+          1
+        ],
+        "gap": 0.006944444444444444
+      },
+      {
+        "order": 4,
+        "coefficient": -0.06996889467592593,
+        "degeneracy": 540,
+        "edge_counts": {
+          "0": 540
+        },
+        "example": [
+          0,
+          3
+        ],
+        "gap": 0.014277705439814815
+      }
+    ]
+  },
+  {
+    "k": 3,
+    "sets": 9880,
+    "rounding_error": 5.551115123125783e-17,
+    "second_values": 1,
+    "second": -0.2890625,
+    "results": [
+      {
+        "order": 3,
+        "coefficient": 0.1640625,
+        "degeneracy": 160,
+        "edge_counts": {
+          "3": 160
+        },
+        "example": [
+          0,
+          1,
+          2
+        ],
+        "gap": 0.008680555555555556
+      },
+      {
+        "order": 4,
+        "coefficient": -0.09781561957465278,
+        "degeneracy": 2160,
+        "edge_counts": {
+          "0": 2160
+        },
+        "example": [
+          0,
+          3,
+          6
+        ],
+        "gap": 0.009494357638888888
+      }
+    ]
+  },
+  {
+    "k": 4,
+    "sets": 91390,
+    "rounding_error": 1.3877787807814457e-16,
+    "second_values": 1,
+    "second": -0.375,
+    "results": [
+      {
+        "order": 3,
+        "coefficient": 0.1875,
+        "degeneracy": 40,
+        "edge_counts": {
+          "6": 40
+        },
+        "example": [
+          0,
+          1,
+          2,
+          33
+        ],
+        "gap": 0.017361111111111112
+      },
+      {
+        "order": 4,
+        "coefficient": -0.12565104166666666,
+        "degeneracy": 2700,
+        "edge_counts": {
+          "0": 2700
+        },
+        "example": [
+          0,
+          3,
+          6,
+          34
+        ],
+        "gap": 0.017722800925925927
+      }
+    ]
+  }
+]
