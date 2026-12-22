@@ -1,0 +1,24 @@
+{
+  "marginalChecks": 5184,
+  "gaugeChecks": 20736,
+  "localMultiplicationChecks": 41472,
+  "syndromeDimension": 34,
+  "doubleFaultOver12": [
+    12,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "identitySignSingleFault": {
+    "acceptNumerator": 25,
+    "acceptDenominator": 36
+  }
+}

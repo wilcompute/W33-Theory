@@ -1,0 +1,22 @@
+{
+  "physical_dimension": 36,
+  "logical_dimension": 9,
+  "gauss_residual": 7.059192778755253e-16,
+  "isometry_residual": 3.5295963893776264e-16,
+  "random_sequence_residual": 6.597425008528064e-16,
+  "steps": 80,
+  "gauss_bit_checks": 73812,
+  "local_swap_checks": 63972,
+  "weight_one_logical_faults": [
+    {
+      "physical_index": 0,
+      "trace": 1.0,
+      "undetected": true
+    },
+    {
+      "physical_index": 1,
+      "trace": 3.0,
+      "undetected": true
+    }
+  ]
+}
