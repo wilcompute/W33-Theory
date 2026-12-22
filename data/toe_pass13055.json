@@ -1,0 +1,63 @@
+{
+ "axiogenesis": {
+  "1e+08": {
+   "rotation_fraction": 0.014237168661686807,
+   "Y": 7.1185843308434045,
+   "ma_meV": 57.0,
+   "relic_over_DM": 0.9221802428592594
+  },
+  "2e+08": {
+   "rotation_fraction": 0.05694867464674723,
+   "Y": 28.474337323373618,
+   "ma_meV": 28.5,
+   "relic_over_DM": 1.8443604857185187
+  },
+  "4e+08": {
+   "rotation_fraction": 0.22779469858698892,
+   "Y": 113.89734929349447,
+   "ma_meV": 14.25,
+   "relic_over_DM": 3.6887209714370375
+  },
+  "8e+08": {
+   "rotation_fraction": 0.9111787943479557,
+   "Y": 455.5893971739779,
+   "ma_meV": 7.125,
+   "relic_over_DM": 7.377441942874075
+  }
+ },
+ "qcd_axion": {
+  "f_max_no_overproduction": 108438671.04541922,
+  "ma_min_meV": 52.56427384297777,
+  "sn_bound_meV": "about 15-20"
+ },
+ "alp_mass_max_meV": {
+  "1e+08": 61.810042495888936,
+  "8e+08": 0.9657819139982646
+ },
+ "bF": {
+  "tolerance": 0.95484828499467,
+  "b_light_only": 5.666666666666667,
+  "b_with_partners": -30.999999999999996,
+  "needed": 7.0
+ },
+ "nufit6_NO": {
+  "delta_best_IC24": 212,
+  "one_sigma": [
+   171,
+   238
+  ],
+  "three_sigma": [
+   124,
+   364
+  ],
+  "delta_best_IC19": 177,
+  "CPC_dchi2": [
+   0.02,
+   0.55
+  ],
+  "verdict_180": "inside 1 sigma",
+  "verdict_0": "at the edge of 3 sigma"
+ },
+ "contact_c_M11_1.2e+16": 0.06857142857142857,
+ "contact_c_M11_4.3e+16": 0.24571428571428572
+}

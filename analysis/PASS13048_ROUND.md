@@ -79,3 +79,5 @@ Recompiled.
 - **Open:** the S hierarchy, gravity, and the cosmological constant.
 
 This is not a theory of everything.
+
+**Correction (Pass 13055):** the Horava-Witten exclusion holds only if the heaviest up partner is a state; as a contact term at M_11 (coefficient 0.07-0.25) the M-theory route remains open. See [Pass 13055](PASS13055_ROUND.md).

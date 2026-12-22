@@ -76,3 +76,5 @@ energy**. Λ must be a tuned constant (landscape) or come from a sector not yet 
 | dark energy | dark dimension excluded (M_s 2e7 vs partner 1.75e17); **no dynamical dark energy** in the preferred completion |
 
 This is not a theory of everything.
+
+**Correction (Pass 13055):** the 7-15 meV QCD-axion window of section 3 is wrong: the rotation's conserved charge overproduces axion dark matter (7.4x at f = 8e8 GeV); see [Pass 13055](PASS13055_ROUND.md).
