@@ -3,6 +3,7 @@
  {"id": "C2", "claim": "Spin-one carriers on the 40-point quadrangle form a protected spin-40 rotor", "status": "theorem", "evidence": "papers/toe_core/toe_core.tex", "kill": "an error in the proof"},
  {"id": "C3", "claim": "The rotor is the hypercharge link: $1/\\alpha_Y=20\\pi$", "status": "conflict", "evidence": "research/flavour_check/join_couplings.json", "kill": "any charged matter below $10^{16}\\,$GeV that shifts the running"},
  {"id": "C4", "claim": "No assignment of geometric link sizes fits the couplings of the flavour model", "status": "computed", "evidence": "data/toe_pass13094.json", "kill": "an assignment outside the scan that fits, fixed in advance"},
+ {"id": "C5", "claim": "The coupling conflict does not depend on the partner masses (one loop)", "status": "computed", "evidence": "analysis/toe_pass13094_plane.py", "kill": "large two-loop or matching corrections"},
  {"id": "G1", "claim": "The 40 points are the 40 trinifications of $E_6$", "status": "theorem", "evidence": "analysis/explore_pass12805_e6_trinification.py", "kill": "an error in the enumeration"},
  {"id": "F1", "claim": "Three families without mirrors on the Tian--Yau quotient", "status": "theorem", "evidence": "papers/toe_core/toe_core.tex", "kill": "an error in the cohomology"},
  {"id": "F2", "claim": "Rational matter curve and $SU(3)$ cover: odd number of families", "status": "theorem", "evidence": "analysis/toe_pass13091.py", "kill": "an error in the proof"},

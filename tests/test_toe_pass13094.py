@@ -8,3 +8,5 @@ def test_links_and_steps():
     s = {o["name"]: o["chi2"] for o in json.load(open(os.path.join(R, "research", "flavour_check", "modular_step.json")))}; assert s["Delta(i)"] > 7 > s["q(i) = exp(-2 pi)"]
 def test_ledger():
     import build; assert build.check() == []
+def test_partner_masses_drop_out():
+    import toe_pass13094_plane as L; assert all(L.F(x) == 0 for x in (L.down, L.bidoublet, L.up)) and L.scale()[2] > 1.22e19
