@@ -81,3 +81,5 @@ Recompiled.
 This is not a theory of everything.
 
 **Correction (Pass 13055):** the Horava-Witten exclusion holds only if the heaviest up partner is a state; as a contact term at M_11 (coefficient 0.07-0.25) the M-theory route remains open. See [Pass 13055](PASS13055_ROUND.md).
+
+**Correction (Pass 13065):** the wall group shares G162/centre's order and element-order spectrum but is not the same matrix group; isomorphism and conjugacy are open. See [Pass 13065](PASS13065_ROUND.md).
