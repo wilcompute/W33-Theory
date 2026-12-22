@@ -1,0 +1,128 @@
+{
+  "checks": 50,
+  "out": [
+    {
+      "n": 5,
+      "O": 1,
+      "nullity": 0,
+      "free": 0,
+      "torsion": {}
+    },
+    {
+      "n": 7,
+      "O": 1,
+      "nullity": 0,
+      "free": 0,
+      "torsion": {}
+    },
+    {
+      "n": 9,
+      "O": 2,
+      "nullity": 14,
+      "free": 6,
+      "torsion": {}
+    },
+    {
+      "n": 11,
+      "O": 1,
+      "nullity": 10,
+      "free": 0,
+      "torsion": {
+        "3": 1
+      }
+    },
+    {
+      "n": 13,
+      "O": 1,
+      "nullity": 0,
+      "free": 0,
+      "torsion": {
+        "5": 1
+      }
+    },
+    {
+      "n": 15,
+      "O": 3,
+      "nullity": 24,
+      "free": 22,
+      "torsion": {}
+    },
+    {
+      "n": 17,
+      "O": 2,
+      "nullity": 0,
+      "free": 16,
+      "torsion": {}
+    },
+    {
+      "n": 21,
+      "O": 3,
+      "nullity": 34,
+      "free": 32,
+      "torsion": {
+        "3": 1
+      }
+    },
+    {
+      "n": 23,
+      "O": 1,
+      "nullity": 0,
+      "free": 0,
+      "torsion": {
+        "89": 1
+      }
+    },
+    {
+      "n": 31,
+      "O": 3,
+      "nullity": 0,
+      "free": 60,
+      "torsion": {}
+    },
+    {
+      "n": 63,
+      "O": 7,
+      "nullity": 344,
+      "free": 336,
+      "torsion": {
+        "3": 3
+      }
+    },
+    {
+      "n": 127,
+      "O": 9,
+      "nullity": 0,
+      "free": 1008,
+      "torsion": {}
+    },
+    {
+      "n": 255,
+      "O": 19,
+      "nullity": 3948,
+      "free": 4378,
+      "torsion": {
+        "3": 12,
+        "5": 10
+      }
+    },
+    {
+      "n": 511,
+      "O": 29,
+      "nullity": 0,
+      "free": 14184,
+      "torsion": {
+        "7": 28
+      }
+    },
+    {
+      "n": 1023,
+      "O": 55,
+      "nullity": 52592,
+      "free": 54540,
+      "torsion": {
+        "3": 138,
+        "11": 33
+      }
+    }
+  ]
+}
