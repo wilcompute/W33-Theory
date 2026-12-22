@@ -1,0 +1,36 @@
+{
+  "tetrahedron": {
+    "V": 4,
+    "E": 6,
+    "F": 4,
+    "chi": 2,
+    "complete_vertices": true,
+    "complete_face_adjacency": true,
+    "face_intersection_hist": {
+      "1": 6
+    }
+  },
+  "abstract_K5": {
+    "V": 5,
+    "E": 10,
+    "F": 5,
+    "chi": 0,
+    "complete_vertices": true,
+    "complete_face_adjacency": true,
+    "face_intersection_hist": {
+      "1": 10
+    }
+  },
+  "Csaszar": {
+    "V": 7,
+    "E": 21,
+    "F": 14,
+    "chi": 0,
+    "complete_vertices": true,
+    "complete_face_adjacency": false,
+    "face_intersection_hist": {
+      "0": 70,
+      "1": 21
+    }
+  }
+}
