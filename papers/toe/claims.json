@@ -85,9 +85,9 @@
  },
  {
   "id": "F5",
-  "claim": "The masses are fitted equally well with the singlet up-type partner alone; the step is then $6.16$",
+  "claim": "The masses are fitted equally well with the singlet up-type partner alone; only the first step is then measured",
   "status": "fit",
-  "evidence": "research/flavour_check/u_only.json",
+  "evidence": "research/flavour_check/u_only_profile.json",
   "kill": "$\\gamma$ outside the range of Table~\\ref{tab:tests}"
  },
  {
@@ -201,6 +201,20 @@
   "status": "theorem",
   "evidence": "data/toe_pass13098_flux.json",
   "kill": "an error in the index count (construction known, Font--Ib\\'a\\~nez)"
+ },
+ {
+  "id": "B9",
+  "claim": "On an elliptic surface over a torus three up-type partners sit at three points and get diagonal masses from an adjoint field",
+  "status": "theorem",
+  "evidence": "data/toe_pass13099_masses.json",
+  "kill": "an error in the proof of Proposition~\\ref{pr:ell}"
+ },
+ {
+  "id": "B10",
+  "claim": "At the symmetric Tian--Yau point the quark normalisations take two values; couplings alone give no large hierarchy",
+  "status": "computed",
+  "evidence": "data/toe_pass13099_select.json",
+  "kill": "an independent calculation with other values"
  },
  {
   "id": "V1",
