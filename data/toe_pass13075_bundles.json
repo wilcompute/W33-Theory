@@ -1,0 +1,684 @@
+{
+ "controls": [
+  {
+   "config": [
+    "SU2",
+    12,
+    "SU2",
+    12
+   ],
+   "lhs": "244",
+   "rhs": 244,
+   "ok": true
+  },
+  {
+   "config": [
+    "SU2",
+    24,
+    "trivial",
+    0
+   ],
+   "lhs": "244",
+   "rhs": 244,
+   "ok": true
+  },
+  {
+   "config": [
+    "E8",
+    24,
+    "trivial",
+    0
+   ],
+   "lhs": "244",
+   "rhs": 244,
+   "ok": true
+  },
+  {
+   "config": [
+    "SU3",
+    24,
+    "trivial",
+    0
+   ],
+   "lhs": "244",
+   "rhs": 244,
+   "ok": true
+  },
+  {
+   "config": [
+    "SU2",
+    22,
+    "SU2",
+    2
+   ],
+   "lhs": "244",
+   "rhs": 244,
+   "ok": true
+  }
+ ],
+ "fib_scan": [
+  {
+   "n5": 0,
+   "k1": 20,
+   "k2": 4,
+   "n56": "8",
+   "n26": "-3",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 2
+  },
+  {
+   "n5": 0,
+   "k1": 19,
+   "k2": 5,
+   "n56": "15/2",
+   "n26": "-2",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 6
+  },
+  {
+   "n5": 0,
+   "k1": 18,
+   "k2": 6,
+   "n56": "7",
+   "n26": "-1",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 10
+  },
+  {
+   "n5": 0,
+   "k1": 17,
+   "k2": 7,
+   "n56": "13/2",
+   "n26": "0",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 14
+  },
+  {
+   "n5": 0,
+   "k1": 16,
+   "k2": 8,
+   "n56": "6",
+   "n26": "1",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 18
+  },
+  {
+   "n5": 0,
+   "k1": 15,
+   "k2": 9,
+   "n56": "11/2",
+   "n26": "2",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 22
+  },
+  {
+   "n5": 0,
+   "k1": 14,
+   "k2": 10,
+   "n56": "5",
+   "n26": "3",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 26
+  },
+  {
+   "n5": 0,
+   "k1": 13,
+   "k2": 11,
+   "n56": "9/2",
+   "n26": "4",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 30
+  },
+  {
+   "n5": 0,
+   "k1": 12,
+   "k2": 12,
+   "n56": "4",
+   "n26": "5",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 34
+  },
+  {
+   "n5": 0,
+   "k1": 11,
+   "k2": 13,
+   "n56": "7/2",
+   "n26": "6",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 38
+  },
+  {
+   "n5": 0,
+   "k1": 10,
+   "k2": 14,
+   "n56": "3",
+   "n26": "7",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 42
+  },
+  {
+   "n5": 0,
+   "k1": 9,
+   "k2": 15,
+   "n56": "5/2",
+   "n26": "8",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 46
+  },
+  {
+   "n5": 0,
+   "k1": 8,
+   "k2": 16,
+   "n56": "2",
+   "n26": "9",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 50
+  },
+  {
+   "n5": 0,
+   "k1": 7,
+   "k2": 17,
+   "n56": "3/2",
+   "n26": "10",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 54
+  },
+  {
+   "n5": 0,
+   "k1": 6,
+   "k2": 18,
+   "n56": "1",
+   "n26": "11",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 58
+  },
+  {
+   "n5": 0,
+   "k1": 5,
+   "k2": 19,
+   "n56": "1/2",
+   "n26": "12",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 62
+  },
+  {
+   "n5": 0,
+   "k1": 4,
+   "k2": 20,
+   "n56": "0",
+   "n26": "13",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 66
+  }
+ ],
+ "five_branes": [
+  {
+   "n5": 1,
+   "k1": 19,
+   "k2": 4,
+   "n56": "15/2",
+   "n26": "-3",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 2
+  },
+  {
+   "n5": 1,
+   "k1": 18,
+   "k2": 5,
+   "n56": "7",
+   "n26": "-2",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 6
+  },
+  {
+   "n5": 1,
+   "k1": 17,
+   "k2": 6,
+   "n56": "13/2",
+   "n26": "-1",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 10
+  },
+  {
+   "n5": 1,
+   "k1": 16,
+   "k2": 7,
+   "n56": "6",
+   "n26": "0",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 14
+  },
+  {
+   "n5": 1,
+   "k1": 15,
+   "k2": 8,
+   "n56": "11/2",
+   "n26": "1",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 18
+  },
+  {
+   "n5": 1,
+   "k1": 14,
+   "k2": 9,
+   "n56": "5",
+   "n26": "2",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 22
+  },
+  {
+   "n5": 1,
+   "k1": 13,
+   "k2": 10,
+   "n56": "9/2",
+   "n26": "3",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 26
+  },
+  {
+   "n5": 1,
+   "k1": 12,
+   "k2": 11,
+   "n56": "4",
+   "n26": "4",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 30
+  },
+  {
+   "n5": 1,
+   "k1": 11,
+   "k2": 12,
+   "n56": "7/2",
+   "n26": "5",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 34
+  },
+  {
+   "n5": 1,
+   "k1": 10,
+   "k2": 13,
+   "n56": "3",
+   "n26": "6",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 38
+  },
+  {
+   "n5": 1,
+   "k1": 9,
+   "k2": 14,
+   "n56": "5/2",
+   "n26": "7",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 42
+  },
+  {
+   "n5": 1,
+   "k1": 8,
+   "k2": 15,
+   "n56": "2",
+   "n26": "8",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 46
+  },
+  {
+   "n5": 1,
+   "k1": 7,
+   "k2": 16,
+   "n56": "3/2",
+   "n26": "9",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 50
+  },
+  {
+   "n5": 1,
+   "k1": 6,
+   "k2": 17,
+   "n56": "1",
+   "n26": "10",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 54
+  },
+  {
+   "n5": 1,
+   "k1": 5,
+   "k2": 18,
+   "n56": "1/2",
+   "n26": "11",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 58
+  },
+  {
+   "n5": 1,
+   "k1": 4,
+   "k2": 19,
+   "n56": "0",
+   "n26": "12",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 62
+  },
+  {
+   "n5": 2,
+   "k1": 18,
+   "k2": 4,
+   "n56": "7",
+   "n26": "-3",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 2
+  },
+  {
+   "n5": 2,
+   "k1": 17,
+   "k2": 5,
+   "n56": "13/2",
+   "n26": "-2",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 6
+  },
+  {
+   "n5": 2,
+   "k1": 16,
+   "k2": 6,
+   "n56": "6",
+   "n26": "-1",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 10
+  },
+  {
+   "n5": 2,
+   "k1": 15,
+   "k2": 7,
+   "n56": "11/2",
+   "n26": "0",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 14
+  },
+  {
+   "n5": 2,
+   "k1": 14,
+   "k2": 8,
+   "n56": "5",
+   "n26": "1",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 18
+  },
+  {
+   "n5": 2,
+   "k1": 13,
+   "k2": 9,
+   "n56": "9/2",
+   "n26": "2",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 22
+  },
+  {
+   "n5": 2,
+   "k1": 12,
+   "k2": 10,
+   "n56": "4",
+   "n26": "3",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 26
+  },
+  {
+   "n5": 2,
+   "k1": 11,
+   "k2": 11,
+   "n56": "7/2",
+   "n26": "4",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 30
+  },
+  {
+   "n5": 2,
+   "k1": 10,
+   "k2": 12,
+   "n56": "3",
+   "n26": "5",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 34
+  },
+  {
+   "n5": 2,
+   "k1": 9,
+   "k2": 13,
+   "n56": "5/2",
+   "n26": "6",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 38
+  },
+  {
+   "n5": 2,
+   "k1": 8,
+   "k2": 14,
+   "n56": "2",
+   "n26": "7",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 42
+  },
+  {
+   "n5": 2,
+   "k1": 7,
+   "k2": 15,
+   "n56": "3/2",
+   "n26": "8",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 46
+  },
+  {
+   "n5": 2,
+   "k1": 6,
+   "k2": 16,
+   "n56": "1",
+   "n26": "9",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 50
+  },
+  {
+   "n5": 2,
+   "k1": 5,
+   "k2": 17,
+   "n56": "1/2",
+   "n26": "10",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 54
+  },
+  {
+   "n5": 2,
+   "k1": 4,
+   "k2": 18,
+   "n56": "0",
+   "n26": "11",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 58
+  },
+  {
+   "n5": 3,
+   "k1": 17,
+   "k2": 4,
+   "n56": "13/2",
+   "n26": "-3",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 2
+  },
+  {
+   "n5": 3,
+   "k1": 16,
+   "k2": 5,
+   "n56": "6",
+   "n26": "-2",
+   "six_delta": true,
+   "nine_families": false,
+   "G2_moduli": 6
+  },
+  {
+   "n5": 3,
+   "k1": 15,
+   "k2": 6,
+   "n56": "11/2",
+   "n26": "-1",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 10
+  },
+  {
+   "n5": 3,
+   "k1": 14,
+   "k2": 7,
+   "n56": "5",
+   "n26": "0",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 14
+  },
+  {
+   "n5": 3,
+   "k1": 13,
+   "k2": 8,
+   "n56": "9/2",
+   "n26": "1",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 18
+  },
+  {
+   "n5": 3,
+   "k1": 12,
+   "k2": 9,
+   "n56": "4",
+   "n26": "2",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 22
+  },
+  {
+   "n5": 3,
+   "k1": 11,
+   "k2": 10,
+   "n56": "7/2",
+   "n26": "3",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 26
+  },
+  {
+   "n5": 3,
+   "k1": 10,
+   "k2": 11,
+   "n56": "3",
+   "n26": "4",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 30
+  },
+  {
+   "n5": 3,
+   "k1": 9,
+   "k2": 12,
+   "n56": "5/2",
+   "n26": "5",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 34
+  },
+  {
+   "n5": 3,
+   "k1": 8,
+   "k2": 13,
+   "n56": "2",
+   "n26": "6",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 38
+  },
+  {
+   "n5": 3,
+   "k1": 7,
+   "k2": 14,
+   "n56": "3/2",
+   "n26": "7",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 42
+  },
+  {
+   "n5": 3,
+   "k1": 6,
+   "k2": 15,
+   "n56": "1",
+   "n26": "8",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 46
+  },
+  {
+   "n5": 3,
+   "k1": 5,
+   "k2": 16,
+   "n56": "1/2",
+   "n26": "9",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 50
+  },
+  {
+   "n5": 3,
+   "k1": 4,
+   "k2": 17,
+   "n56": "0",
+   "n26": "10",
+   "six_delta": false,
+   "nine_families": false,
+   "G2_moduli": 54
+  }
+ ],
+ "verdict": "n26 = k2 - 7 (anomaly-checked), not (k2-14)/2: Fibonacci F4 sector + six Delta pairs is possible at (k1,k2) = (16,8) or (17,7); nine 56s (the (9,0) family content) needs k1 = 22, leaving k2 = 2 < 7, so Fibonacci excludes the (9,0) content; five-branes lower k1 + k2 and never help"
+}

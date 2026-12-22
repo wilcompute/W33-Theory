@@ -1,0 +1,110 @@
+{
+ "anisotropy": {
+  "directions": {
+   "100": {
+    "c0": 1.4142136096243214,
+    "c2_rel": -0.041701579298223726
+   },
+   "110": {
+    "c0": 1.4142138893330718,
+    "c2_rel": -0.08357472827542563
+   },
+   "111": {
+    "c0": 1.4142136137649428,
+    "c2_rel": -0.09726022623421214
+   }
+  },
+  "spread": 0.055558646935988415,
+  "max_spacing_m_GW170817": 0.06401414215111824
+ },
+ "dS": {
+  "potential": "V = Lambda6 x - 4T x^2 + n^2 x^3, x = 1/R^2",
+  "window": "3 a c < b^2 < 4 a c with a = Lambda6, b = 2 pi chi - sum T_i, c = n^2 (normalised units)",
+  "shape_fixed": [
+   "1/2 - sqrt(3)*I/2",
+   "1/2 + sqrt(3)*I/2"
+  ],
+  "caveats": [
+   "6D dilaton not stabilised",
+   "Lambda6 > 0 needs a non-SUSY 6D vacuum",
+   "b comes from the sphere curvature of T2/Z6 (chi = 2), reduced by any positive brane tensions",
+   "the dS4 x S2 Einstein-Maxwell-Lambda branch is known (Bousso, DeWolfe, Myers, hep-th/0205080); only the hexagonal Z6 realisation is ours",
+   "flux-changing and decay-to-nothing tunnelling not computed"
+  ]
+ },
+ "photon_test": [
+  {
+   "qplate": 0.99,
+   "crosstalk": 0.01,
+   "F": 0.9826,
+   "K": 2.93,
+   "photons_5sigma_vs_separable": 2
+  },
+  {
+   "qplate": 0.99,
+   "crosstalk": 0.03,
+   "F": 0.9628,
+   "K": 2.851,
+   "photons_5sigma_vs_separable": 5
+  },
+  {
+   "qplate": 0.99,
+   "crosstalk": 0.05,
+   "F": 0.943,
+   "K": 2.772,
+   "photons_5sigma_vs_separable": 7
+  },
+  {
+   "qplate": 0.97,
+   "crosstalk": 0.01,
+   "F": 0.9678,
+   "K": 2.871,
+   "photons_5sigma_vs_separable": 4
+  },
+  {
+   "qplate": 0.97,
+   "crosstalk": 0.03,
+   "F": 0.9484,
+   "K": 2.794,
+   "photons_5sigma_vs_separable": 7
+  },
+  {
+   "qplate": 0.97,
+   "crosstalk": 0.05,
+   "F": 0.929,
+   "K": 2.716,
+   "photons_5sigma_vs_separable": 9
+  },
+  {
+   "qplate": 0.95,
+   "crosstalk": 0.01,
+   "F": 0.953,
+   "K": 2.812,
+   "photons_5sigma_vs_separable": 6
+  },
+  {
+   "qplate": 0.95,
+   "crosstalk": 0.03,
+   "F": 0.934,
+   "K": 2.736,
+   "photons_5sigma_vs_separable": 9
+  },
+  {
+   "qplate": 0.95,
+   "crosstalk": 0.05,
+   "F": 0.915,
+   "K": 2.66,
+   "photons_5sigma_vs_separable": 12
+  }
+ ],
+ "newton": {
+  "cell_volume": 31.999999999999986,
+  "tau_over_tP": 3.650842206186827,
+  "tau2_over_tP2": "3*sqrt(2)*pi",
+  "conditions": [
+   "corpus identification u = extra count/72 (K = 48 E0)",
+   "E0 = hbar/tau",
+   "c = acoustic speed"
+  ]
+ }
+}
