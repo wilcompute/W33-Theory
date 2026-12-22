@@ -1,0 +1,84 @@
+{
+ "anomaly": {
+  "min_pairs": 6,
+  "first_solutions": [
+   [
+    6,
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   [
+    8,
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1
+    ]
+   ]
+  ],
+  "E6_contents_with_enough_10s": {
+   "(3,3)": 3,
+   "(6,2)": 6,
+   "(8,1)": 8,
+   "(9,0)": 9
+  }
+ },
+ "cascade": {
+  "0.5": {
+   "step": 7.6549882263725495,
+   "pull": 55.439529054901975
+  },
+  "0.75": {
+   "step": 6.844058010156221,
+   "pull": 23.002320406248842
+  },
+  "1.0": {
+   "step": 6.268693865252659,
+   "pull": -0.012245389893656977
+  },
+  "1.5": {
+   "step": 5.45776364903633,
+   "pull": -32.44945403854679
+  },
+  "2.0": {
+   "step": 4.882399504132769,
+   "pull": -55.46401983468925
+  }
+ },
+ "cascade_note": "alpha_F was fitted from step1 (circular); the content is the requirement M_X = m, automatic in a supersymmetric Higgs mechanism (the physical scalar lies in the massive vector multiplet)",
+ "gravity_dynamics": {
+  "two_scalars_radiative_dof": 2,
+  "GR_radiative_dof": 2,
+  "scalar_modes_in_GR": 0,
+  "note": "two scalar fields radiate scalar (monopole/dipole) waves; GR has only the two tensor modes. Binary pulsars bound dipole radiation to below ~1e-3 of quadrupole, so the dynamical theory needs the traceless spatial tensor, not two scalars."
+ },
+ "thermalisation": {
+  "3e+05": {
+   "Gamma_over_H_per_b": 6785.527205238414,
+   "b_needed": 0.00014737248407581386
+  },
+  "1e+06": {
+   "Gamma_over_H_per_b": 22618.424017461384,
+   "b_needed": 4.421174522274415e-05
+  },
+  "1e+07": {
+   "Gamma_over_H_per_b": 226184.24017461383,
+   "b_needed": 4.421174522274416e-06
+  },
+  "1e+08": {
+   "Gamma_over_H_per_b": 2261842.4017461385,
+   "b_needed": 4.4211745222744154e-07
+  }
+ }
+}

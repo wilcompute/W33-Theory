@@ -78,3 +78,5 @@ assignments.
 | gravity | two harmonic fields: β = γ = 1, M_ADM = M_Komar (static check) |
 
 This is not a theory of everything.
+
+**Correction (Pass 13059):** the 12 'saddles' of section 1 were most likely runaway endpoints accepted by the finite-difference solver (energies were not stored); with analytic gradients the symmetric sector has no stationary points at all. See [Pass 13059](PASS13059_ROUND.md).
