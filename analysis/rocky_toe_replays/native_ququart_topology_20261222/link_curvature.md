@@ -1,0 +1,13 @@
+# Exact link holonomy and reciprocal canonical momentum transfer
+
+Previous sampled-embedding normal-normal bracket depended on −n_i·n_j. A natural related connection is the minimal boost (hyperbolic geodesic parallel transport) between adjacent future unit normals p,q in ambient Minkowski signature −++. On a tangent vector v∈p^⊥,
+T_{p→q} v = v+(v·q)(p+q)/(1−p·q).
+Direct dot products give q·Tv=0 and preservation of tangent inner products. This is equivalent to the boost that fixes the orthogonal complement of span(p,q). Unlike arbitrary frame transitions F_j F_i^(-1), whose loop products telescope, the boosts have nonzero normal-space curvature. The rotation is the established Thomas–Wigner holonomy; see Rhodes and Semon https://arxiv.org/abs/gr-qc/0501070. We use its exact rational family as a local geometric exchange test, not evidence for physical gravity.
+
+Take n0=(1,0,0), n1=(c,s,0), n2=(c,0,s) with c=(1+t²)/(1−t²), s=2t/(1−t²). In the anchor frame along 0→1→2→0 the product gives rotation θ=−2 arctan(t²): entrywise cos=(1−t⁴)/(1+t⁴), sin=−2t²/(1+t⁴). Reverse orientation reverses the angle; retracing cancels exactly. At t=1/3 the two anchor basis images are (40/41,−9/41) and (9/41,40/41). Under local frame changes the anchored loop merely conjugates, preserving angle with oriented frames. Hence a candidate exchanging only pure-gauge frame labels cannot reproduce even this finite curvature observable. These are normals in flat ambient spacetime: the curvature is on the normal hyperboloid/pulled-back tangent connection, not an ambient Riemann tensor by itself.
+
+## A genuinely reciprocal canonical realization of the geometric link
+
+For an X-dependent link or loop matrix L(X) acting on matter coordinates m, the update X′=X, m′=Lm, π′=L^(-T)π preserves the matter fiber symplectic pairing but is generally not symplectic on combined geometry–matter phase space if P is left fixed. The exact cotangent lift forces P′_a=P_a−π′·(∂_a L)m. Indeed π′dm′=πdm+π′(dL)m, so with that kick P′dX+π′dm′=PdX+πdm exactly. On a composed path kicks obey the matrix product rule; path reversal reverses the whole lift. This gives a concrete reciprocal geometry momentum kick dictated by symplectic consistency, not a chosen backreaction coefficient. For the t-parametrized anchored loop, with m=(1,0), π=(0,1), ΔP_t=−θ′(t)=4t/(1+t⁴), giving +54/41 at t=1/3. The curvature and kick are measurable independent signatures of this model; they do not establish universal stress-energy, causal field evolution, or first-class Einstein constraints.
+
+Exact rational replay link_curvature.js checks 196 transport/orthogonality identities at t=1/k, 2≤k≤50. Reference repo tip at check 3d9d1a6b, previous bracket packet e74c01dd. 

@@ -1,0 +1,137 @@
+{
+  "dual": {
+    "squares": 1620,
+    "negative": 0,
+    "generators": 201,
+    "eliminated": 200,
+    "remaining": [
+      201
+    ],
+    "relators": [
+      [
+        -201,
+        -201,
+        -201,
+        -201
+      ],
+      [
+        201,
+        201,
+        201,
+        201
+      ]
+    ],
+    "peak": 4,
+    "edgePhase": [
+      120,
+      41,
+      0,
+      79
+    ],
+    "trianglePhase": [
+      0,
+      80,
+      0,
+      80
+    ],
+    "edgeOpposition": 240,
+    "primitiveMinSupport": 120,
+    "balancedBinaryGaugeAssignments": 324,
+    "binaryMinimumSupport": 80,
+    "starRank": 25,
+    "exampleColor": [
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ]
+  },
+  "primal": {
+    "squares": 1620,
+    "negative": null,
+    "generators": 201,
+    "eliminated": 200,
+    "remaining": [
+      181
+    ],
+    "relators": [
+      [
+        181,
+        181
+      ],
+      [
+        -181,
+        -181
+      ]
+    ],
+    "peak": 4
+  },
+  "logicalGroundDimensions": [
+    {
+      "q": 2,
+      "primal": 2,
+      "dual": 2
+    },
+    {
+      "q": 3,
+      "primal": 1,
+      "dual": 1
+    },
+    {
+      "q": 4,
+      "primal": 2,
+      "dual": 4
+    },
+    {
+      "q": 6,
+      "primal": 2,
+      "dual": 2
+    },
+    {
+      "q": 8,
+      "primal": 2,
+      "dual": 4
+    },
+    {
+      "q": 12,
+      "primal": 2,
+      "dual": 4
+    }
+  ]
+}
