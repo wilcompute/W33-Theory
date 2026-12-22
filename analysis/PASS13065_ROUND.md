@@ -12,3 +12,5 @@ The spectra are identical. But diag(1,w,w) is not in the wall group, C is not in
 **Correction to Pass 13048:** 'generate exactly G162/centre' is an overstatement. Same order and same element-order spectrum: yes. Same matrix group: no. Isomorphism or conjugacy (a different embedding): open. The draft is corrected.
 
 Next: test isomorphism (invariants such as the derived subgroup and the centre, or an explicit search for a conjugating unitary).
+
+**Update (Pass 13066):** the two groups are conjugate by a qutrit Clifford unitary (54 of 216 elements), so the identity holds up to a change of family basis. See [Pass 13066](PASS13066_ROUND.md).
