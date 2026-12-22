@@ -1,4 +1,4 @@
-# The F1 model, end to end (status as of Pass 13086)
+# The F1 model, end to end (status as of Pass 13087)
 
 This file collects, in one place, the heterotic construction the Claude track has assembled in Passes 13044–13084. Each line is tagged:
 - **[derived]**: computed and checked, with a control where possible;
@@ -38,6 +38,7 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | five-branes | unavoidable in single-bundle FMW constructions on F1 and on all of F0, F2, dP2–dP8: base class about 5S + 6E and 73–112 fibre branes, giving about 100 U(1)s and about 300 moduli | [derived] (cost) / [open] (stabilisation) | 13082–85 |
 | dark radiation | ~100 brane U(1)s: ΔN_eff ≈ 5.4 if ever thermal (excluded); a decaying modulus must branch into them at under 5–10% of its rate into the SM | [derived] constraint | 13085 |
 | brane U(1) couplings | fibre-wrapping M5 U(1)s have gauge kinetic function set by the fibre τ, frozen at e^{iπ/3} (α ≈ 0.58), so S and T do not couple at tree level; loop branching ~4×10⁻³ is below the bound | [derived] (estimate) | 13086 |
+| five-brane absorption | 20 hidden spectral covers absorb all fibre five-branes (small-instanton transitions); the best leaves one base brane on 4S + 11E, genus 24, so 24 U(1)s instead of ~100 (hidden SU(2) leaving E7, which still contains Fibonacci) | [derived] | 13087 |
 | monad hidden bundles | positive monads (one C entry, small degrees) reach c2·J0 ≤ 65 at index 1 (94–100 needed) and match nothing at index 3 | [derived] no-go in scanned range | 13086 |
 
 ## 4. Vacuum
@@ -47,6 +48,7 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | shape modulus | frozen by the Z6 action at τ = e^{iπ/3} | [derived] | 13075 |
 | dilaton and size | no perturbative de Sitter (exact null-space criterion); F4 gaugino condensate + one-loop + curvature + flux gives de Sitter with the axion stable (18 natural-sign points) | [derived] (two-modulus model) | 13076–77 |
 | spectrum | moduli 2–10 × m3/2; V = 0.2–8 m3/2² M_P² | [derived] | 13078 |
+| vacuum choice | of the 18 natural points, three have m3/2 near μ0; only t = 63.35 (m3/2 = 2.2×10¹⁰ GeV) makes Im T a high-quality QCD axion (quality needs t > 28.3): f = 4.3×10¹⁵ GeV, m_a = 1.3×10⁻⁹ eV, dark-matter abundance needs θ_i ≈ 7×10⁻³ | [chosen] by quality + μ0 | 13087 |
 | Im T axion | exactly flat perturbatively; worldsheet instantons give m ~ e^{-πt}: heavy for t ≲ 26, ultralight (10^-23.6 eV) at t ≈ 35, frozen (dark-energy-like) for t ≳ 60 | [derived] estimate (A_ws = 1) | 13085–86 |
 | cosmological constant | needs about 10¹⁰¹ vacua; F1's 488 flux integers give that at Σn² ≤ 65 (the best base tested) | landscape selection, not explanation | 13079–83 |
 | SUSY scale and Higgs | m3/2 near μ0 at 3 of 18 points; tan β in [0.84, 1.19] (Higgs Parity); stop mixing below 1.25 M_S | [derived] window | 13078–80 |
