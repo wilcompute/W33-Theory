@@ -1,4 +1,4 @@
-# The F1 model, end to end (status as of Pass 13087)
+# The F1 model, end to end (status as of Pass 13088)
 
 This file collects, in one place, the heterotic construction the Claude track has assembled in Passes 13044–13084. Each line is tagged:
 - **[derived]**: computed and checked, with a control where possible;
@@ -38,6 +38,7 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | five-branes | unavoidable in single-bundle FMW constructions on F1 and on all of F0, F2, dP2–dP8: base class about 5S + 6E and 73–112 fibre branes, giving about 100 U(1)s and about 300 moduli | [derived] (cost) / [open] (stabilisation) | 13082–85 |
 | dark radiation | ~100 brane U(1)s: ΔN_eff ≈ 5.4 if ever thermal (excluded); a decaying modulus must branch into them at under 5–10% of its rate into the SM | [derived] constraint | 13085 |
 | brane U(1) couplings | fibre-wrapping M5 U(1)s have gauge kinetic function set by the fibre τ, frozen at e^{iπ/3} (α ≈ 0.58), so S and T do not couple at tree level; loop branching ~4×10⁻³ is below the bound | [derived] (estimate) | 13086 |
+| brane moduli | the genus-24 base brane carries 49 deformation + 24 Jacobian + 1 interval moduli; only the interval position feels the condensate | [derived] count / [open] stabilisation | 13088 |
 | five-brane absorption | 20 hidden spectral covers absorb all fibre five-branes (small-instanton transitions); the best leaves one base brane on 4S + 11E, genus 24, so 24 U(1)s instead of ~100 (hidden SU(2) leaving E7, which still contains Fibonacci) | [derived] | 13087 |
 | monad hidden bundles | positive monads (one C entry, small degrees) reach c2·J0 ≤ 65 at index 1 (94–100 needed) and match nothing at index 3 | [derived] no-go in scanned range | 13086 |
 
@@ -60,6 +61,8 @@ It is not a theory of everything. It is a single candidate vacuum with its known
 | δ_CP (leptons) | 0° or 180°; Hyper-K excludes the model if the measured value differs from 180° by more than about 35° | 13070 |
 | axion-like particle | g_aγ = 12α/(2πf) ≈ 1.7–6.6 × 10⁻¹¹ GeV⁻¹ (BabyIAXO) | 13064 |
 | fit | p = 0.45; look-elsewhere about 7% (weak evidence from existing data) | 13069 |
+| QCD axion (Im T at t = 63.35) | m_a = 1.33 neV (321 kHz), inside DMRadio-GUT's 0.4–120 neV range; g_aγγ ≈ 2–5 × 10⁻¹⁹ GeV⁻¹ | 13088 |
+| tensor ratio | axion dark matter with θ_i ≈ 7×10⁻³ and isocurvature β < 0.038 needs H_inf < 9×10⁸ GeV, so r < 1.3×10⁻¹¹; a LiteBIRD/CMB-S4 detection would exclude this scenario | 13088 |
 | photonic | single-photon Fibonacci/Jones register and OAM modular-group test (proposal) | 13079–82 |
 | family × Fibonacci | Potts ≅ Fib (G2₁) ⊠ ℤ₃ (E6₁ family data), a known MTC identity; its modular group (order 1440 projectively) fits one photon's 6 modes | 13086 |
 

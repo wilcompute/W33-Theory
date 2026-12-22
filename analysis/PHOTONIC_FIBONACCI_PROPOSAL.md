@@ -101,3 +101,22 @@ In the W(3,3) programme the hidden F4 gauge group at level 1, together with G2â‚
 | 4 | 38 | 4.4 min |
 
 - Words with up to about four crossing gates are practical. Seven-strand knots whose braid words keep crossings between the halves rare are the natural first targets.
+
+## Addendum (Passes 13086-13088): one-photon tests of emergent supersymmetry and the Potts modular group
+
+**Experiment 3: emergent supersymmetry in a 6-site golden-chain ring (36 modes).**
+
+- The ring of six SU(2)_3 labels with H = -sum e_i is the tricritical Ising model at finite size.
+- Prepare the eigenstates for the levels eps and eps' with a 36-mode mesh and measure their energies (each e_i in its eigenbasis).
+- Targets at L = 6: scaling dimensions x(eps) = 0.203 and x(eps') = 1.102, ratio **5.42**. The supersymmetric limit is 6 (eps' = G_{-1/2} eps). Larger rings give 5.65, 5.77, 5.83, 5.87 at L = 8, 10, 12, 14.
+- From the 13085 budget, mesh errors <~3 mrad per cell keep energies at the 1e-3 level, adequate for the ratio at about 1%.
+
+**Experiment 4: the Potts modular group on one photon (6 modes).**
+
+- S = S_Fib (polarisation, 2 x 2) tensor DFT3 (OAM, 3 x 3); T = diag(1, e^{4 pi i/5}) tensor diag(1, e^{4 pi i/3}, e^{4 pi i/3}).
+- The group generated has projective order 1440, and T has order 15.
+- Checks:
+  - (ST)^3 proportional to S^2 on the full 6 modes;
+  - the Fibonacci factor's R^5 structure;
+  - the family rotation R = S T^-2 of order 3 on the OAM factor.
+- This merges Experiments 1 and 2 into one device. It tests the identity Potts = Fib x Z3 (the family modular data), which the theory programme places inside its hidden sector.
