@@ -1,0 +1,274 @@
+{
+ "covers": [
+  {
+   "base": "F0",
+   "eta": "6S+7E",
+   "lam": "1/2",
+   "D": "0S+1E",
+   "D2": 0,
+   "genus": 0,
+   "smooth_reduced": true
+  },
+  {
+   "base": "F0",
+   "eta": "7S+6E",
+   "lam": "1/2",
+   "D": "1S+0E",
+   "D2": 0,
+   "genus": 0,
+   "smooth_reduced": true
+  },
+  {
+   "base": "F1",
+   "eta": "6S+10E",
+   "lam": "1/2",
+   "D": "0S+1E",
+   "D2": 0,
+   "genus": 0,
+   "smooth_reduced": true
+  },
+  {
+   "base": "F1",
+   "eta": "7S+9E",
+   "lam": "3/2",
+   "D": "1S+0E",
+   "D2": -1,
+   "genus": 0,
+   "smooth_reduced": true
+  },
+  {
+   "base": "F1",
+   "eta": "8S+9E",
+   "lam": "3/2",
+   "D": "2S+0E",
+   "D2": -4,
+   "genus": -2,
+   "smooth_reduced": false
+  },
+  {
+   "base": "F2",
+   "eta": "6S+13E",
+   "lam": "1/2",
+   "D": "0S+1E",
+   "D2": 0,
+   "genus": 0,
+   "smooth_reduced": true
+  },
+  {
+   "base": "dP2",
+   "D": "(1, 1, 1)",
+   "D2": -1,
+   "c1D": 1,
+   "eta": "(10, 4, 4)",
+   "I": 2,
+   "lam": "3/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  },
+  {
+   "base": "dP2",
+   "D": "(1, 1, 0)",
+   "D2": 0,
+   "c1D": 2,
+   "eta": "(10, 4, 3)",
+   "I": 6,
+   "lam": "1/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  },
+  {
+   "base": "dP3",
+   "D": "(1, 0, 1, 1)",
+   "D2": -1,
+   "c1D": 1,
+   "eta": "(10, 3, 4, 4)",
+   "I": 2,
+   "lam": "3/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  },
+  {
+   "base": "dP3",
+   "D": "(1, 1, 0, 0)",
+   "D2": 0,
+   "c1D": 2,
+   "eta": "(10, 4, 3, 3)",
+   "I": 6,
+   "lam": "1/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  },
+  {
+   "base": "dP5",
+   "D": "(1, 0, 0, 0, 1, 1)",
+   "D2": -1,
+   "c1D": 1,
+   "eta": "(10, 3, 3, 3, 4, 4)",
+   "I": 2,
+   "lam": "3/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  },
+  {
+   "base": "dP5",
+   "D": "(1, 1, 0, 0, 0, 0)",
+   "D2": 0,
+   "c1D": 2,
+   "eta": "(10, 4, 3, 3, 3, 3)",
+   "I": 6,
+   "lam": "1/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  },
+  {
+   "base": "dP8",
+   "D": "(1, 0, 0, 0, 0, 0, 0, 1, 1)",
+   "D2": -1,
+   "c1D": 1,
+   "eta": "(10, 3, 3, 3, 3, 3, 3, 4, 4)",
+   "I": 2,
+   "lam": "3/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  },
+  {
+   "base": "dP8",
+   "D": "(1, 1, 0, 0, 0, 0, 0, 0, 0)",
+   "D2": 0,
+   "c1D": 2,
+   "eta": "(10, 4, 3, 3, 3, 3, 3, 3, 3)",
+   "I": 6,
+   "lam": "1/2",
+   "eta_nef": true,
+   "three": true,
+   "hidden_room_nef": true
+  }
+ ],
+ "fn": {
+  "n": 4000,
+  "median": 1.0360175367719306,
+  "q16": 0.7125025755541179,
+  "q84": 1.3312097933141087,
+  "p_measured_or_further": 0.92725
+ },
+ "fivebranes": {
+  "base_4S6E_genus": 9,
+  "base_4S6E_deform": 24
+ },
+ "torsion_meet": {
+  "8S+9E": 78,
+  "7S+9E": 75,
+  "6S+10E": 78
+ },
+ "target7": {
+  "word": [
+   1,
+   1,
+   2,
+   -3,
+   4,
+   6,
+   6,
+   -5,
+   2,
+   3
+  ],
+  "crossing": 2,
+  "dim": 21,
+  "bracket": "(0.11803398874989508+0.36327126400268095j)",
+  "agrees": true
+ },
+ "hidden_corrected": [
+  {
+   "visible": "7S+9E",
+   "etaW": "4S+7E",
+   "lam": 0,
+   "W5_base": "5S+6E",
+   "W5_fibres": "103"
+  },
+  {
+   "visible": "7S+9E",
+   "etaW": "4S+7E",
+   "lam": 1,
+   "W5_base": "5S+6E",
+   "W5_fibres": "91"
+  },
+  {
+   "visible": "7S+9E",
+   "etaW": "4S+7E",
+   "lam": -1,
+   "W5_base": "5S+6E",
+   "W5_fibres": "91"
+  },
+  {
+   "visible": "7S+9E",
+   "etaW": "4S+9E",
+   "lam": 0,
+   "W5_base": "5S+0E",
+   "W5_fibres": "109"
+  },
+  {
+   "visible": "7S+9E",
+   "etaW": "4S+9E",
+   "lam": 1,
+   "W5_base": "5S+0E",
+   "W5_fibres": "73"
+  },
+  {
+   "visible": "7S+9E",
+   "etaW": "4S+9E",
+   "lam": -1,
+   "W5_base": "5S+0E",
+   "W5_fibres": "73"
+  },
+  {
+   "visible": "6S+10E",
+   "etaW": "4S+7E",
+   "lam": 0,
+   "W5_base": "6S+5E",
+   "W5_fibres": "109"
+  },
+  {
+   "visible": "6S+10E",
+   "etaW": "4S+7E",
+   "lam": 1,
+   "W5_base": "6S+5E",
+   "W5_fibres": "97"
+  },
+  {
+   "visible": "6S+10E",
+   "etaW": "4S+7E",
+   "lam": -1,
+   "W5_base": "6S+5E",
+   "W5_fibres": "97"
+  },
+  {
+   "visible": "6S+10E",
+   "etaW": "6S+7E",
+   "lam": 0,
+   "W5_base": "0S+5E",
+   "W5_fibres": "112"
+  },
+  {
+   "visible": "6S+10E",
+   "etaW": "6S+7E",
+   "lam": 1,
+   "W5_base": "0S+5E",
+   "W5_fibres": "88"
+  },
+  {
+   "visible": "6S+10E",
+   "etaW": "6S+7E",
+   "lam": -1,
+   "W5_base": "0S+5E",
+   "W5_fibres": "88"
+  }
+ ]
+}
