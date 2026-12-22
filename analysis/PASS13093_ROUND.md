@@ -40,7 +40,7 @@ Complete list: E6 (c1.D, g, lambda) = (1, 0, 3/2) or (2, 0, 1/2); SO(10) (1, 0, 
 
 ## 6. Parallel commits read (22 December)
 
-All six packets plus 1ce1741f6. Used in the paper: the gravity no-go results, Regge benchmarks, order-independent clocks, the dP8 bundle and its determinant obstruction. **Conflict with our draft:** a one-Hubble estimate at about 1e6 GeV needs g_a >= 2.7e-9 GeV^-1 for direct helical-field growth, about 50 times our particle's coupling. The estimate assumes constant conditions.
+All six packets plus 1ce1741f6. Used in the paper: the gravity no-go results, Regge benchmarks, order-independent clocks, the dP8 bundle, whose determinant obstruction was repaired by a2848c957 (stability, full matter and Wilson-line breaking still open; five-branes needed). **Conflict with our draft:** a one-Hubble estimate at about 1e6 GeV needs g_a >= 2.7e-9 GeV^-1 for direct helical-field growth, about 50 times our particle's coupling. The estimate assumes constant conditions.
 
 ## Reading
 
