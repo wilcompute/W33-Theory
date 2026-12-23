@@ -1,0 +1,1052 @@
+{
+  "path3Tests": 90,
+  "largestNonzeroRelativeDefectProbability": 0.9489619658786339,
+  "neutralEnergyCoefficients": {
+    "8": 558060300,
+    "10": 56700
+  },
+  "cutRows": [
+    {
+      "eta": 12,
+      "A": 0.00005189037206917571,
+      "neutralLogPartitionPerPlaquetteUpper": 2.6927504376743264e-9,
+      "neutralAnyViolationL16Upper": 0.0010582721907047767
+    },
+    {
+      "eta": 15,
+      "A": 4.432614569867758e-9,
+      "neutralLogPartitionPerPlaquetteUpper": 1.9648072012096258e-17,
+      "neutralAnyViolationL16Upper": 7.725936284278598e-12
+    },
+    {
+      "eta": 18,
+      "A": 1.0959748926031806e-11,
+      "neutralLogPartitionPerPlaquetteUpper": 1.2011609652297176e-22,
+      "neutralAnyViolationL16Upper": 4.723157101037686e-17
+    },
+    {
+      "eta": 20,
+      "A": 2.0073473921113912e-13,
+      "neutralLogPartitionPerPlaquetteUpper": 4.029443552617212e-26,
+      "neutralAnyViolationL16Upper": 1.5844416759859297e-20
+    },
+    {
+      "eta": 25,
+      "A": 9.113343031781392e-18,
+      "neutralLogPartitionPerPlaquetteUpper": 8.305302121491845e-35,
+      "neutralAnyViolationL16Upper": 3.2657776790045376e-29
+    }
+  ],
+  "negativeResidueExample": {
+    "beta": 0.1,
+    "kappa": 1,
+    "eta": 1,
+    "parts": [
+      {
+        "r": 0,
+        "Z": 1.0100848515766012,
+        "W": 0.05384362582833346
+      },
+      {
+        "r": 1,
+        "Z": 0.5329677159313251,
+        "W": -0.04686270470987974
+      }
+    ],
+    "full": 0.01905983161615032
+  },
+  "sectorRows": [
+    {
+      "beta": 0.005,
+      "kappa": 1,
+      "eta": 0,
+      "parts": [
+        {
+          "r": 0,
+          "Z": 4.009320298040731,
+          "W": 1.1698459177061983e-22
+        },
+        {
+          "r": 1,
+          "Z": 4.009320298040732,
+          "W": -1.169845917706198e-22
+        }
+      ],
+      "full": -1.1727617286119306e-38
+    },
+    {
+      "beta": 0.01,
+      "kappa": 1,
+      "eta": 0,
+      "parts": [
+        {
+          "r": 0,
+          "Z": 2.849017742654501,
+          "W": 8.423463754545732e-12
+        },
+        {
+          "r": 1,
+          "Z": 2.8490177425585066,
+          "W": -8.423463754391598e-12
+        }
+      ],
+      "full": 2.1897618970864926e-22
+    },
+    {
+      "beta": 0.025,
+      "kappa": 1,
+      "eta": 0,
+      "parts": [
+        {
+          "r": 0,
+          "Z": 1.828283881205923,
+          "W": 0.000027537272892738396
+        },
+        {
+          "r": 1,
+          "Z": 1.828082514509803,
+          "W": -0.00002753562571604112
+        }
+      ],
+      "full": 2.3401004317255404e-9
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "eta": 0,
+      "parts": [
+        {
+          "r": 0,
+          "Z": 1.074521378779154,
+          "W": 0.052237093645999946
+        },
+        {
+          "r": 1,
+          "Z": 0.8799126854532416,
+          "W": -0.046798929000573176
+        }
+      ],
+      "full": 0.007649734963332051
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "eta": 0,
+      "parts": [
+        {
+          "r": 0,
+          "Z": 1.0000038542837948,
+          "W": 0.659236818864417
+        },
+        {
+          "r": 1,
+          "Z": 0.07451752449535924,
+          "W": 0.3296203150965492
+        }
+      ],
+      "full": 0.6363780778670961
+    }
+  ],
+  "rows": [
+    {
+      "beta": 0.005,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.9489619658786339,
+      "relativeWilsonFactor": 0.0038659201394728076,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.005,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.9489619658786339,
+      "relativeWilsonFactor": 0.10836802322189541,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": -8.881784197001252e-16
+    },
+    {
+      "beta": 0.005,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.8006283169472646,
+      "relativeWilsonFactor": 0.005214287053525137,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.8006283169472646,
+      "relativeWilsonFactor": 0.11496988895344906,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.4821386789921269,
+      "relativeWilsonFactor": 0.005784398846223257,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.4821386789921269,
+      "relativeWilsonFactor": 0.1160526936806047,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.9463008303751924,
+      "relativeWilsonFactor": 0.32919298780790635,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.005,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.9463008303751924,
+      "relativeWilsonFactor": 0.6411803884299542,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.005,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.7972547683823301,
+      "relativeWilsonFactor": 0.3333415175081202,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.7972547683823301,
+      "relativeWilsonFactor": 0.642731960126292,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.4787697932917995,
+      "relativeWilsonFactor": 0.33488727660625334,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.4787697932917995,
+      "relativeWilsonFactor": 0.6429845103093051,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.9457306891241964,
+      "relativeWilsonFactor": 0.8007374029168091,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.005,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.9457306891241964,
+      "relativeWilsonFactor": 0.9149472287300311,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": -2.7755575615628914e-17
+    },
+    {
+      "beta": 0.005,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.796525437233334,
+      "relativeWilsonFactor": 0.8011423825356756,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.796525437233334,
+      "relativeWilsonFactor": 0.9150360746700164,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.4780377496918786,
+      "relativeWilsonFactor": 0.8012940434011184,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.005,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.4780377496918786,
+      "relativeWilsonFactor": 0.9150505918717803,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.7943345610904107,
+      "relativeWilsonFactor": 0.003867720128999812,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": -1.7763568394002505e-15
+    },
+    {
+      "beta": 0.025,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.7943345610904107,
+      "relativeWilsonFactor": 0.10836961495702031,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.025,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.6438738044960781,
+      "relativeWilsonFactor": 0.0068680292797648045,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.6438738044960781,
+      "relativeWilsonFactor": 0.12809412370007933,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.34928254463709774,
+      "relativeWilsonFactor": 0.012542733724105894,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.34928254463709774,
+      "relativeWilsonFactor": 0.14327296700494524,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.744810903623672,
+      "relativeWilsonFactor": 0.32919506112869773,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.025,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.744810903623672,
+      "relativeWilsonFactor": 0.6411810873752242,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.025,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.5899290100209622,
+      "relativeWilsonFactor": 0.33746088863391743,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.5899290100209622,
+      "relativeWilsonFactor": 0.6457727212036934,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.30170294694075583,
+      "relativeWilsonFactor": 0.3479104112243397,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.30170294694075583,
+      "relativeWilsonFactor": 0.6492199487760394,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.7315063404156033,
+      "relativeWilsonFactor": 0.8007377534909694,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.025,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.7315063404156033,
+      "relativeWilsonFactor": 0.9149472904558833,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": -2.7755575615628914e-17
+    },
+    {
+      "beta": 0.025,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.5752991095086583,
+      "relativeWilsonFactor": 0.8015498619300211,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.5752991095086583,
+      "relativeWilsonFactor": 0.9152125043566408,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.2889396745275,
+      "relativeWilsonFactor": 0.8026042702766158,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.025,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.2889396745275,
+      "relativeWilsonFactor": 0.9154149592228014,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.517304963319821,
+      "relativeWilsonFactor": 0.04319268756014612,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": -1.7763568394002505e-15
+    },
+    {
+      "beta": 0.1,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.517304963319821,
+      "relativeWilsonFactor": 0.14314082080130733,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.1,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.39019992479210885,
+      "relativeWilsonFactor": 0.06329201086544216,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.39019992479210885,
+      "relativeWilsonFactor": 0.19402327334159805,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.19218729977807525,
+      "relativeWilsonFactor": 0.09786545202061092,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.19218729977807525,
+      "relativeWilsonFactor": 0.2480441674661068,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.20936232660036536,
+      "relativeWilsonFactor": 0.37102576287127403,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.20936232660036536,
+      "relativeWilsonFactor": 0.6552845566605636,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.13565788454920003,
+      "relativeWilsonFactor": 0.3913054254765283,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.13565788454920003,
+      "relativeWilsonFactor": 0.665138886997238,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.05282106110126028,
+      "relativeWilsonFactor": 0.4191850259790498,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.05282106110126028,
+      "relativeWilsonFactor": 0.6736097391948634,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.12392970579557783,
+      "relativeWilsonFactor": 0.8073005435252028,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": -5.551115123125783e-17
+    },
+    {
+      "beta": 0.1,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.12392970579557783,
+      "relativeWilsonFactor": 0.9161032495944234,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.1,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.07465633742443412,
+      "relativeWilsonFactor": 0.8091269470029461,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.07465633742443412,
+      "relativeWilsonFactor": 0.9165842154764353,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.02570380710785758,
+      "relativeWilsonFactor": 0.8113786700597033,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.1,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.02570380710785758,
+      "relativeWilsonFactor": 0.9169746993535547,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.3116956346281037,
+      "relativeWilsonFactor": 0.45109362557414956,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": -1.7763568394002505e-15
+    },
+    {
+      "beta": 0.4,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.3116956346281037,
+      "relativeWilsonFactor": 0.5004156811890429,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 0.4,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.23419767705679018,
+      "relativeWilsonFactor": 0.46307502990973404,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.23419767705679018,
+      "relativeWilsonFactor": 0.5221169970466264,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.11949502840745718,
+      "relativeWilsonFactor": 0.47873866624741607,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.11949502840745718,
+      "relativeWilsonFactor": 0.5408814212327557,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.004968282907060639,
+      "relativeWilsonFactor": 0.6277730123930255,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": 4.440892098500626e-16
+    },
+    {
+      "beta": 0.4,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.004968282907060639,
+      "relativeWilsonFactor": 0.7479172197085961,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": 1.1102230246251565e-16
+    },
+    {
+      "beta": 0.4,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.003582104788687035,
+      "relativeWilsonFactor": 0.6292322806035321,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.003582104788687035,
+      "relativeWilsonFactor": 0.7481568884869307,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.00172317334025196,
+      "relativeWilsonFactor": 0.6312343749796162,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.00172317334025196,
+      "relativeWilsonFactor": 0.7483345656174539,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.000017271679053187938,
+      "relativeWilsonFactor": 0.8423084396843906,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": 5.551115123125783e-17
+    },
+    {
+      "beta": 0.4,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.000017271679053187938,
+      "relativeWilsonFactor": 0.9228190682719386,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": -2.7755575615628914e-17
+    },
+    {
+      "beta": 0.4,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.000011581225057288869,
+      "relativeWilsonFactor": 0.8423117120071294,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.000011581225057288869,
+      "relativeWilsonFactor": 0.922819459873387,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.00000506151305224023,
+      "relativeWilsonFactor": 0.8423159861206203,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 0.4,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.00000506151305224023,
+      "relativeWilsonFactor": 0.9228197495370949,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.26474810407077887,
+      "relativeWilsonFactor": 0.7228769980659706,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": 3.552713678800501e-15
+    },
+    {
+      "beta": 1,
+      "kappa": 0.2,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.26474810407077887,
+      "relativeWilsonFactor": 0.7389761343567228,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 1,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.20100616623577172,
+      "relativeWilsonFactor": 0.7257353114420986,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 0.2,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.20100616623577172,
+      "relativeWilsonFactor": 0.7435986468602281,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.10444519213706172,
+      "relativeWilsonFactor": 0.7294951067178469,
+      "analyticPerimeterLower": 0.003865920139472811,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 0.2,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.10444519213706172,
+      "relativeWilsonFactor": 0.7474511303805808,
+      "analyticPerimeterLower": 0.10836802322189582,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.0007458511540586743,
+      "relativeWilsonFactor": 0.7802547797817558,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": 4.440892098500626e-16
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.0007458511540586743,
+      "relativeWilsonFactor": 0.8265627476431279,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": 1.1102230246251565e-16
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.0005521875404080889,
+      "relativeWilsonFactor": 0.7803593369311274,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.0005521875404080889,
+      "relativeWilsonFactor": 0.8265641667209502,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 0.00027402336054693777,
+      "relativeWilsonFactor": 0.780509451799102,
+      "analyticPerimeterLower": 0.3291929878079056,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 0.00027402336054693777,
+      "relativeWilsonFactor": 0.826565216712908,
+      "analyticPerimeterLower": 0.6411803884299545,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 5.980511641467956e-10,
+      "relativeWilsonFactor": 0.8792772885706296,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": 5.551115123125783e-17
+    },
+    {
+      "beta": 1,
+      "kappa": 5,
+      "eta": 0,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 5.980511641467956e-10,
+      "relativeWilsonFactor": 0.9322302563900784,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": 0
+    },
+    {
+      "beta": 1,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 4.4273229526936575e-10,
+      "relativeWilsonFactor": 0.8792772888349446,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 5,
+      "eta": 0.3,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 4.4273229526936575e-10,
+      "relativeWilsonFactor": 0.9322302563905137,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 0,
+      "nonzeroRelativeDefectProbability": 2.1967561103508615e-10,
+      "relativeWilsonFactor": 0.8792772892149409,
+      "analyticPerimeterLower": 0.8007374029168081,
+      "exactQuadraticResidual": null
+    },
+    {
+      "beta": 1,
+      "kappa": 5,
+      "eta": 1,
+      "sheet": 1,
+      "nonzeroRelativeDefectProbability": 2.1967561103508615e-10,
+      "relativeWilsonFactor": 0.9322302563908356,
+      "analyticPerimeterLower": 0.914947228730031,
+      "exactQuadraticResidual": null
+    }
+  ]
+}

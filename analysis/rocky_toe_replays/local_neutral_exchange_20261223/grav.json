@@ -1,0 +1,155 @@
+{
+  "shells": [
+    {
+      "R": 9,
+      "D": 8,
+      "N": 102,
+      "reactions": 3435,
+      "delta": 0.07839322500949641,
+      "base_bidirectional_activity": 0.3458862777710717,
+      "results": [
+        {
+          "rho": 0.05,
+          "xi": 0.1,
+          "mean_active_rate": 114.80583939377104,
+          "stationary_events_per_unit": 39.709764454294934,
+          "max_response_error": 0.020207039197147725,
+          "max_rotation_difference": 0.0007388678216261374,
+          "max_bound": 5.622321126664216
+        },
+        {
+          "rho": 0.01,
+          "xi": 0.01,
+          "mean_active_rate": 1262.8642333314813,
+          "stationary_events_per_unit": 436.80740899724424,
+          "max_response_error": 0.0040638646798768045,
+          "max_rotation_difference": 7.06456285991688e-05,
+          "max_bound": 0.7943006180398122
+        },
+        {
+          "rho": 0.001,
+          "xi": 0.001,
+          "mean_active_rate": 12743.448172708584,
+          "stationary_events_per_unit": 4407.783854426738,
+          "max_response_error": 0.00040523251362625985,
+          "max_rotation_difference": 6.251748670993501e-05,
+          "max_bound": 0.0779020568423289
+        }
+      ]
+    },
+    {
+      "R": 27,
+      "D": 10,
+      "N": 318,
+      "reactions": 30003,
+      "delta": 0.06755821785132993,
+      "base_bidirectional_activity": 0.35752986324025793,
+      "results": [
+        {
+          "rho": 0.05,
+          "xi": 0.1,
+          "mean_active_rate": 133.21843420745046,
+          "stationary_events_per_unit": 47.62956856327106,
+          "max_response_error": 0.020198175007260795,
+          "max_rotation_difference": 0.0012647588955493878,
+          "max_bound": 5.622321126664216
+        },
+        {
+          "rho": 0.01,
+          "xi": 0.01,
+          "mean_active_rate": 1465.4027762819549,
+          "stationary_events_per_unit": 523.9252541959816,
+          "max_response_error": 0.004061835661966824,
+          "max_rotation_difference": 0.00012937005113407163,
+          "max_bound": 0.7943006180398122
+        },
+        {
+          "rho": 0.001,
+          "xi": 0.001,
+          "mean_active_rate": 14787.246197027,
+          "stationary_events_per_unit": 5286.882110523087,
+          "max_response_error": 0.0004050550696025744,
+          "max_rotation_difference": 3.27345448394512e-05,
+          "max_bound": 0.0779020568423289
+        }
+      ]
+    },
+    {
+      "R": 45,
+      "D": 14,
+      "N": 510,
+      "reactions": 71013,
+      "delta": 0.06377357542785585,
+      "base_bidirectional_activity": 0.3843615908670812,
+      "results": [
+        {
+          "rho": 0.05,
+          "xi": 0.1,
+          "mean_active_rate": 141.12428132842092,
+          "stationary_events_per_unit": 54.24275328136539,
+          "max_response_error": 0.020297212458110447,
+          "max_rotation_difference": 0.0006169168519396423,
+          "max_bound": 5.622321126664216
+        },
+        {
+          "rho": 0.01,
+          "xi": 0.01,
+          "mean_active_rate": 1552.3670946126301,
+          "stationary_events_per_unit": 596.6702860950194,
+          "max_response_error": 0.004073124304151921,
+          "max_rotation_difference": 5.702477642861861e-05,
+          "max_bound": 0.7943006180398122
+        },
+        {
+          "rho": 0.001,
+          "xi": 0.001,
+          "mean_active_rate": 15664.795227454722,
+          "stationary_events_per_unit": 6020.9456142315585,
+          "max_response_error": 0.0004060680468679852,
+          "max_rotation_difference": 5.5460785240266466e-06,
+          "max_bound": 0.0779020568423289
+        }
+      ]
+    },
+    {
+      "R": 63,
+      "D": 18,
+      "N": 918,
+      "reactions": 223299,
+      "delta": 0.058410254261635965,
+      "base_bidirectional_activity": 0.36910621157858897,
+      "results": [
+        {
+          "rho": 0.05,
+          "xi": 0.1,
+          "mean_active_rate": 154.0825342017254,
+          "stationary_events_per_unit": 56.87282046962722,
+          "max_response_error": 0.0203024940776134,
+          "max_rotation_difference": 0.00035416343098973414,
+          "max_bound": 5.622321126664216
+        },
+        {
+          "rho": 0.01,
+          "xi": 0.01,
+          "mean_active_rate": 1694.9078762189793,
+          "stationary_events_per_unit": 625.6010251658995,
+          "max_response_error": 0.004073554741146996,
+          "max_rotation_difference": 3.382120365285037e-05,
+          "max_bound": 0.7943006180398122
+        },
+        {
+          "rho": 0.001,
+          "xi": 0.001,
+          "mean_active_rate": 17103.161296391518,
+          "stationary_events_per_unit": 6312.883072128622,
+          "max_response_error": 0.0004061115844197179,
+          "max_rotation_difference": 3.378283358763607e-06,
+          "max_bound": 0.0779020568423289
+        }
+      ]
+    }
+  ],
+  "exact_microscopic_balance_checks": 5067,
+  "general_gate_cases": 900,
+  "max_f_to_upper": 1.0000000000073241
+}

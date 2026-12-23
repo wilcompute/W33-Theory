@@ -1,0 +1,179 @@
+{
+  "modularAutomorphisms": [
+    {
+      "p": 11,
+      "z": 3,
+      "input": 2500,
+      "counts": {
+        "44": 1,
+        "45": 2499
+      },
+      "surviving": [
+        [
+          1,
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "p": 31,
+      "z": 2,
+      "input": 1,
+      "counts": {
+        "44": 1
+      },
+      "surviving": [
+        [
+          1,
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "p": 101,
+      "z": 36,
+      "input": 1,
+      "counts": {
+        "44": 1
+      },
+      "surviving": [
+        [
+          1,
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "targetCubicScale": 0.00012685496536597135,
+  "metric": [
+    {
+      "run": 0,
+      "hym": 2.6369352198779175,
+      "relativeEigenvalues": [
+        102.32035457922471,
+        252.5624146698753,
+        3114.281825935729
+      ],
+      "condition": 30.436581643434394,
+      "optimalScalar": 0.0006217741230529835,
+      "bestRelativeOperatorDistance": 0.9363798512610322,
+      "minimumMultiplicativeFactor": 5.516935892634098,
+      "maxOverlap": 0.5296850869882906,
+      "orthogonalityOnlyConditionLower": 3.2524698763915363,
+      "amplitudeEqualityConditionLower": 15.928905712818421,
+      "commonCouplingLowerAtFixedMetric": 22.046737850713967,
+      "unitCouplingMetricViolationFactor": 7.86254043762318
+    },
+    {
+      "run": 1,
+      "hym": 2.76817438864095,
+      "relativeEigenvalues": [
+        97.9224497344216,
+        239.4112794164599,
+        2927.604800113767
+      ],
+      "condition": 29.897176878783274,
+      "optimalScalar": 0.0006610418068785709,
+      "bestRelativeOperatorDistance": 0.9352691668935819,
+      "minimumMultiplicativeFactor": 5.467831094573357,
+      "maxOverlap": 0.5284238720949211,
+      "orthogonalityOnlyConditionLower": 3.2410967851251575,
+      "amplitudeEqualityConditionLower": 15.729386108581151,
+      "commonCouplingLowerAtFixedMetric": 20.094451072693396,
+      "unitCouplingMetricViolationFactor": 7.391242158810729
+    },
+    {
+      "run": 2,
+      "hym": 1.8076493725866813,
+      "relativeEigenvalues": [
+        97.28520330885718,
+        237.7720014447762,
+        3078.488615573045
+      ],
+      "condition": 31.643955204570858,
+      "optimalScalar": 0.0006297677712779123,
+      "bestRelativeOperatorDistance": 0.9387329143338624,
+      "minimumMultiplicativeFactor": 5.625296010395441,
+      "maxOverlap": 0.5414924135211877,
+      "orthogonalityOnlyConditionLower": 3.361977988977987,
+      "amplitudeEqualityConditionLower": 15.35756105295935,
+      "commonCouplingLowerAtFixedMetric": 21.66774914176606,
+      "unitCouplingMetricViolationFactor": 7.7721743180494
+    },
+    {
+      "run": 3,
+      "hym": 1.5309246297463375,
+      "relativeEigenvalues": [
+        97.03260413014986,
+        237.60454459869064,
+        3105.9380286912265
+      ],
+      "condition": 32.00922057626353,
+      "optimalScalar": 0.0006244203363919935,
+      "bestRelativeOperatorDistance": 0.9394108686880607,
+      "minimumMultiplicativeFactor": 5.65766918229261,
+      "maxOverlap": 0.5439117211117926,
+      "orthogonalityOnlyConditionLower": 3.385115979904898,
+      "amplitudeEqualityConditionLower": 15.40098632169147,
+      "commonCouplingLowerAtFixedMetric": 21.958195650551435,
+      "unitCouplingMetricViolationFactor": 7.841475085511536
+    },
+    {
+      "run": 4,
+      "hym": 1.5202834580770497,
+      "relativeEigenvalues": [
+        99.00882787898868,
+        236.72296251235974,
+        3387.253589521938
+      ],
+      "condition": 34.21163205428442,
+      "optimalScalar": 0.0005736802800665353,
+      "bestRelativeOperatorDistance": 0.9432005878933224,
+      "minimumMultiplicativeFactor": 5.849071041993286,
+      "maxOverlap": 0.5635577698577116,
+      "orthogonalityOnlyConditionLower": 3.582507974418429,
+      "amplitudeEqualityConditionLower": 15.81729363478603,
+      "commonCouplingLowerAtFixedMetric": 25.008004486454322,
+      "unitCouplingMetricViolationFactor": 8.55170463324989
+    },
+    {
+      "run": 5,
+      "hym": 1.311439053452083,
+      "relativeEigenvalues": [
+        100.60799477550277,
+        242.27641228023444,
+        3364.1748220176355
+      ],
+      "condition": 33.438444226271216,
+      "optimalScalar": 0.0005772367579019334,
+      "bestRelativeOperatorDistance": 0.9419253672767741,
+      "minimumMultiplicativeFactor": 5.782598397456909,
+      "maxOverlap": 0.5591840750302687,
+      "orthogonalityOnlyConditionLower": 3.537041170046954,
+      "amplitudeEqualityConditionLower": 15.71667322313953,
+      "commonCouplingLowerAtFixedMetric": 24.752855430118558,
+      "unitCouplingMetricViolationFactor": 8.493438312828308
+    }
+  ]
+}

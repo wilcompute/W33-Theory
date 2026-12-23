@@ -1,0 +1,40 @@
+{
+  "bernstein": {
+    "degree": [
+      12,
+      12,
+      12
+    ],
+    "initialNegative": 1,
+    "count": 37,
+    "leaves": 18,
+    "maxdepth": 18,
+    "fail": 0,
+    "originCert": 1,
+    "originBoundRatio": 0.08525147116974877
+  },
+  "samples": 12341,
+  "sameDispersionResidual": 1.2434497875801753e-14,
+  "qmin": 0.5925925925925926,
+  "rmin": 0.5,
+  "vMax": 0.9969188190085488,
+  "bareVMax": 1.106791724967463,
+  "staticCorners": [
+    {
+      "active": 1,
+      "staticRatio": 0.411522633744856,
+      "commonGap": 0.5702224880885192
+    },
+    {
+      "active": 2,
+      "staticRatio": 0.3292181069958848,
+      "commonGap": 1.1404449761770383
+    },
+    {
+      "active": 3,
+      "staticRatio": 0.25,
+      "commonGap": 1.7320508075688772
+    }
+  ],
+  "gaugePathDivergenceChecks": 9331
+}

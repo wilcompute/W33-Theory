@@ -1,0 +1,103 @@
+{
+  "cell_frames_shape": [
+    1575,
+    2025
+  ],
+  "incidence_gram_spectrum": {
+    "0": 300,
+    "8": 972,
+    "18": 252,
+    "36": 50,
+    "63": 1
+  },
+  "cell_pair_common_frame_histogram": {
+    "1": 42525,
+    "0": 1197000
+  },
+  "single_component_adjacency_spectrum": [
+    -2.449489742783177,
+    -1.732050807568879,
+    -1.7320508075688776,
+    -1.7320508075688772,
+    -1.732050807568877,
+    -7.466840103027135e-17,
+    -5.798064985590567e-17,
+    1.3863509598402661e-16,
+    7.05416815518834e-16,
+    1.1731866725588173e-15,
+    1.7320508075688772,
+    1.7320508075688772,
+    1.7320508075688779,
+    1.7320508075688779,
+    2.449489742783178
+  ],
+  "same_cell_nonadjacent_ordered_pairs": 174,
+  "same_cell_pair_orbit_sizes": [
+    12,
+    18,
+    36,
+    36,
+    36,
+    36
+  ],
+  "same_cell_pair_quotient_charpolynomial": "lambda**4*(lambda**2 - 20)",
+  "same_cell_pair_quotient": [
+    [
+      0,
+      0,
+      3,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+    ]
+  ],
+  "same_cell_pair_largest_eigenvalue": 4.472135954999583,
+  "separate_cell_pair_largest_eigenvalue": 4.898979485566356,
+  "same_cell_first_order_gap_in_units_h": 0.4268435305667726,
+  "separate_cell_ground_multiplicity": 2479050,
+  "intercell_frame_hopping_normal_h2_over_J": 0.005555555555555556,
+  "intercell_hopping_shared_negative_h2_over_J": 0.005504115226337448,
+  "shared_to_normal_ratio": 0.9907407407407407,
+  "isolated_probe_cell_gap_h2_over_J": 0.15,
+  "scope": "leading degenerate perturbation; two-particle effective generator includes hard-core and shared-frame corrections; isolated probe gap not full pair gap"
+}
