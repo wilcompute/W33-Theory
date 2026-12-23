@@ -1,0 +1,159 @@
+{
+  "pairTests": 50000,
+  "groundTests": 13356,
+  "maxGroundResidual": 0,
+  "harmonicTests": 6139,
+  "table": [
+    {
+      "M": 7,
+      "L": 4,
+      "minDetect": 2,
+      "minAvg": 0.31956290612649496
+    },
+    {
+      "M": 15,
+      "L": 5,
+      "minDetect": 2,
+      "minAvg": 0.26038446678054705
+    },
+    {
+      "M": 21,
+      "L": 6,
+      "minDetect": 2,
+      "minAvg": 0.32810528986452875
+    },
+    {
+      "M": 31,
+      "L": 6,
+      "minDetect": 2,
+      "minAvg": 0.22118370404468843
+    },
+    {
+      "M": 63,
+      "L": 7,
+      "minDetect": 2,
+      "minAvg": 0.1917530519305424
+    },
+    {
+      "M": 127,
+      "L": 8,
+      "minDetect": 2,
+      "minAvg": 0.1688025513763696
+    },
+    {
+      "M": 255,
+      "L": 9,
+      "minDetect": 2,
+      "minAvg": 0.15051409022385245
+    },
+    {
+      "M": 511,
+      "L": 10,
+      "minDetect": 2,
+      "minAvg": 0.13567618735542072
+    },
+    {
+      "M": 1023,
+      "L": 11,
+      "minDetect": 2,
+      "minAvg": 0.12343974853631465
+    },
+    {
+      "M": 4096,
+      "L": 13,
+      "minDetect": 1,
+      "minAvg": 0.0769230769230769
+    }
+  ],
+  "bankM63": [
+    45,
+    6,
+    3,
+    10,
+    17,
+    50,
+    38,
+    62
+  ],
+  "bankMinDetected": 3,
+  "bankNormalizedGapLower": 0.10048094716167105,
+  "ptr": [
+    3,
+    0,
+    0,
+    3,
+    3,
+    0,
+    0
+  ],
+  "height": [
+    7,
+    1,
+    2,
+    13,
+    8,
+    0,
+    3,
+    8,
+    10,
+    6,
+    4,
+    0,
+    11,
+    13,
+    2,
+    9,
+    14,
+    10,
+    12,
+    14,
+    5
+  ],
+  "covers": [
+    {
+      "k": 1,
+      "V": 7,
+      "E": 21,
+      "rankHeight": 15,
+      "roundLength": 21
+    },
+    {
+      "k": 2,
+      "V": 28,
+      "E": 84,
+      "rankHeight": 15,
+      "roundLength": 84
+    },
+    {
+      "k": 3,
+      "V": 63,
+      "E": 189,
+      "rankHeight": 15,
+      "roundLength": 189
+    },
+    {
+      "k": 5,
+      "V": 175,
+      "E": 525,
+      "rankHeight": 15,
+      "roundLength": 525
+    },
+    {
+      "k": 8,
+      "V": 448,
+      "E": 1344,
+      "rankHeight": 15,
+      "roundLength": 1344
+    },
+    {
+      "k": 12,
+      "V": 1008,
+      "E": 3024,
+      "rankHeight": 15,
+      "roundLength": 3024
+    }
+  ],
+  "modularChecks": 31122,
+  "roundChecks": 18,
+  "cycleChecks": 226
+}

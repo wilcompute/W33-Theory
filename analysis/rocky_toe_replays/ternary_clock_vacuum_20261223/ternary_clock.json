@@ -1,0 +1,213 @@
+[
+  {
+    "mask": 7,
+    "live": 196,
+    "fixed_residue_assignments_checked": 196,
+    "pointer_carry_solutions": 9608,
+    "local_ternary_transition_checks": 47364,
+    "distributed_count_increment_checks": 966,
+    "examples": [
+      {
+        "component": 0,
+        "pointer_states": 48,
+        "ternary_states": 144,
+        "edges_directed": 234,
+        "Laplacian_gap": 0.009645257005511691,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "3": 18,
+          "2": 27,
+          "4": 6,
+          "1": 12
+        }
+      },
+      {
+        "component": 1,
+        "pointer_states": 50,
+        "ternary_states": 150,
+        "edges_directed": 249,
+        "Laplacian_gap": 0.009449009183191005,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "3": 18,
+          "2": 24,
+          "4": 9,
+          "1": 12
+        }
+      },
+      {
+        "component": 2,
+        "pointer_states": 48,
+        "ternary_states": 144,
+        "edges_directed": 234,
+        "Laplacian_gap": 0.009645257005504053,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "3": 18,
+          "2": 27,
+          "4": 6,
+          "1": 12
+        }
+      },
+      {
+        "component": 3,
+        "pointer_states": 50,
+        "ternary_states": 150,
+        "edges_directed": 249,
+        "Laplacian_gap": 0.009449009183190964,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "3": 18,
+          "2": 24,
+          "4": 9,
+          "1": 12
+        }
+      }
+    ]
+  },
+  {
+    "mask": 11,
+    "live": 420,
+    "fixed_residue_assignments_checked": 420,
+    "pointer_carry_solutions": 17736,
+    "local_ternary_transition_checks": 81612,
+    "distributed_count_increment_checks": 1926,
+    "examples": [
+      {
+        "component": 0,
+        "pointer_states": 42,
+        "ternary_states": 126,
+        "edges_directed": 189,
+        "Laplacian_gap": 0.010321170404226759,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "2": 42,
+          "1": 12,
+          "3": 6,
+          "4": 3
+        }
+      },
+      {
+        "component": 1,
+        "pointer_states": 40,
+        "ternary_states": 120,
+        "edges_directed": 177,
+        "Laplacian_gap": 0.010601442087617872,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "2": 45,
+          "1": 12,
+          "3": 6
+        }
+      },
+      {
+        "component": 2,
+        "pointer_states": 42,
+        "ternary_states": 126,
+        "edges_directed": 189,
+        "Laplacian_gap": 0.010321170404224913,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "3": 6,
+          "4": 3,
+          "2": 42,
+          "1": 12
+        }
+      },
+      {
+        "component": 3,
+        "pointer_states": 46,
+        "ternary_states": 138,
+        "edges_directed": 225,
+        "Laplacian_gap": 0.009371811625234285,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "2": 33,
+          "3": 12,
+          "1": 12,
+          "4": 6
+        }
+      },
+      {
+        "component": 4,
+        "pointer_states": 36,
+        "ternary_states": 108,
+        "edges_directed": 153,
+        "Laplacian_gap": 0.01046680190283794,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "2": 45,
+          "1": 18
+        }
+      },
+      {
+        "component": 5,
+        "pointer_states": 46,
+        "ternary_states": 138,
+        "edges_directed": 225,
+        "Laplacian_gap": 0.009371811625235933,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "2": 33,
+          "3": 12,
+          "4": 6,
+          "1": 12
+        }
+      },
+      {
+        "component": 6,
+        "pointer_states": 46,
+        "ternary_states": 138,
+        "edges_directed": 225,
+        "Laplacian_gap": 0.009371811625239281,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "1": 12,
+          "2": 33,
+          "3": 12,
+          "4": 6
+        }
+      },
+      {
+        "component": 7,
+        "pointer_states": 42,
+        "ternary_states": 126,
+        "edges_directed": 189,
+        "Laplacian_gap": 0.010321170404221971,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "1": 12,
+          "2": 42,
+          "3": 6,
+          "4": 3
+        }
+      },
+      {
+        "component": 8,
+        "pointer_states": 40,
+        "ternary_states": 120,
+        "edges_directed": 177,
+        "Laplacian_gap": 0.010601442087628865,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "1": 12,
+          "2": 45,
+          "3": 6
+        }
+      },
+      {
+        "component": 9,
+        "pointer_states": 40,
+        "ternary_states": 120,
+        "edges_directed": 177,
+        "Laplacian_gap": 0.010601442087628806,
+        "all_63_count_residues": true,
+        "count_multiplicity_histogram": {
+          "2": 45,
+          "1": 12,
+          "3": 6
+        }
+      }
+    ]
+  }
+]

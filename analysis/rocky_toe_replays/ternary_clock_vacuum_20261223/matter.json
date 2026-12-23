@@ -1,0 +1,200 @@
+{
+  "exactMinor": {
+    "vals": [
+      "0",
+      "1626008032051200000",
+      "13008064256409600000",
+      "43902216865382400000",
+      "104064514051276800000",
+      "203251004006400000000"
+    ],
+    "coefficient": "1626008032051200000",
+    "monomial": true
+  },
+  "physicalSingularities": [
+    {
+      "p": 31,
+      "f": [
+        13,
+        28,
+        8,
+        5,
+        30,
+        5,
+        26,
+        4,
+        7,
+        27,
+        21
+      ],
+      "degree": 10,
+      "squarefree": [
+        1
+      ],
+      "nonzeroAt0": 13,
+      "branchGCD": [
+        1
+      ]
+    },
+    {
+      "p": 101,
+      "f": [
+        49,
+        91,
+        1,
+        94,
+        63,
+        99,
+        29,
+        65,
+        89,
+        62,
+        31
+      ],
+      "degree": 10,
+      "squarefree": [
+        1
+      ],
+      "nonzeroAt0": 49,
+      "branchGCD": [
+        1
+      ]
+    },
+    {
+      "p": 103,
+      "f": [
+        81,
+        41,
+        93,
+        1,
+        23,
+        45,
+        64,
+        86,
+        20,
+        23,
+        2
+      ],
+      "degree": 10,
+      "squarefree": [
+        1
+      ],
+      "nonzeroAt0": 81,
+      "branchGCD": [
+        1
+      ]
+    },
+    {
+      "p": 107,
+      "f": [
+        17,
+        96,
+        80,
+        25,
+        85,
+        39,
+        27,
+        23,
+        28,
+        41,
+        9
+      ],
+      "degree": 10,
+      "squarefree": [
+        1
+      ],
+      "nonzeroAt0": 17,
+      "branchGCD": [
+        1
+      ]
+    }
+  ],
+  "lambdaZero": {
+    "p": 101,
+    "rank": 30
+  },
+  "stabilityAwayZero": {
+    "p": 101,
+    "minorRows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      15,
+      5,
+      6,
+      7,
+      8,
+      16,
+      17,
+      9,
+      10,
+      11,
+      20,
+      18,
+      22,
+      12,
+      13,
+      21,
+      19,
+      23,
+      26,
+      14,
+      24,
+      25,
+      27,
+      28,
+      29
+    ],
+    "degree": 3,
+    "minorPolynomial": [
+      0,
+      0,
+      0,
+      96
+    ],
+    "discGCD": [
+      1
+    ]
+  },
+  "localModules": {
+    "checks": 101,
+    "rows": [
+      {
+        "n": 0,
+        "total": 0,
+        "flat": 0,
+        "naive": 1,
+        "difference": 1
+      },
+      {
+        "n": 1,
+        "total": 6,
+        "flat": 6,
+        "naive": 6,
+        "difference": 0
+      },
+      {
+        "n": 2,
+        "total": 20,
+        "flat": 14,
+        "naive": 14,
+        "difference": 0
+      },
+      {
+        "n": 3,
+        "total": 45,
+        "flat": 25,
+        "naive": 25,
+        "difference": 0
+      }
+    ]
+  },
+  "localLinkTorsionOrder": 6,
+  "stabilizedLinkCharge": 0,
+  "eulerSmooth": -3,
+  "eulerHull": -2,
+  "eulerFlat": -3,
+  "determinantRelativeZeros": 10
+}
