@@ -1,0 +1,130 @@
+{
+  "exact_modular_checks": 7371,
+  "examples": [
+    {
+      "ms": [
+        2,
+        3
+      ],
+      "d": 5,
+      "old_torsion": [
+        30
+      ],
+      "variables": 23
+    },
+    {
+      "ms": [
+        3,
+        3
+      ],
+      "d": 2,
+      "old_torsion": [
+        3,
+        6
+      ],
+      "variables": 20
+    },
+    {
+      "ms": [
+        4,
+        4,
+        2
+      ],
+      "d": 5,
+      "old_torsion": [
+        2,
+        4,
+        20
+      ],
+      "variables": 35
+    }
+  ],
+  "native": [
+    {
+      "ms": [
+        15,
+        15,
+        15,
+        27315
+      ],
+      "d": 1824,
+      "variables": 46,
+      "hard_rows": 42,
+      "old_rows": 46,
+      "neutral_variables": 37,
+      "neutral_min": 4.356534806694436e-8,
+      "new_minimal_pin_neutral_min": 8.700422443317867e-8,
+      "rayleigh_bound": 3.0106883954014275e-7,
+      "all_neutral_pinned_min": 1.000000087004225,
+      "old_torsion_orders": [
+        15,
+        15,
+        15,
+        27315,
+        1824
+      ]
+    },
+    {
+      "block_count": 5310,
+      "N": 27360,
+      "d": 27360,
+      "remaining_old": {
+        "Z15": 1575,
+        "Z27360": 1
+      },
+      "note": "formula only; dense SNF avoided"
+    }
+  ],
+  "native_tree_routes": [
+    {
+      "size": 15,
+      "root": 3735,
+      "bfs_depth": 4,
+      "path_hist": {
+        "1": 14,
+        "7": 4
+      },
+      "max_tree_distance": 7,
+      "mean_tree_distance": 2.3333333333333335
+    },
+    {
+      "size": 15,
+      "root": 3798,
+      "bfs_depth": 4,
+      "path_hist": {
+        "1": 14,
+        "7": 4
+      },
+      "max_tree_distance": 7,
+      "mean_tree_distance": 2.3333333333333335
+    },
+    {
+      "size": 15,
+      "root": 3879,
+      "bfs_depth": 4,
+      "path_hist": {
+        "1": 14,
+        "7": 4
+      },
+      "max_tree_distance": 7,
+      "mean_tree_distance": 2.3333333333333335
+    },
+    {
+      "size": 27315,
+      "root": 0,
+      "bfs_depth": 5,
+      "path_hist": {
+        "1": 27314,
+        "2": 6960,
+        "3": 7306,
+        "5": 7312,
+        "6": 1088,
+        "7": 16000,
+        "8": 11264,
+        "9": 7680
+      },
+      "max_tree_distance": 9,
+      "mean_tree_distance": 4.444821251942914
+    }
+  ]
+}
