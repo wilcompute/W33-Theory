@@ -1,0 +1,39 @@
+{
+ "lowrank": {
+  "7x7, 9 fields": 5,
+  "7x7 symmetric, 6 even fields": 5,
+  "3x3, 9 fields": 1,
+  "3x3 symmetric, 6 even fields": 1,
+  "3x3, 3 fields": 2
+ },
+ "equal masses, parity": {
+  "n": 80,
+  "median_steps": [
+   0.36897293585610064,
+   0.8779035761577343
+  ],
+  "total_above_12": 0.0,
+  "both_above_3": 0.0,
+  "match_20pct": 0.0
+ },
+ "random masses, parity": {
+  "n": 240,
+  "median_steps": [
+   0.4804644067901308,
+   1.020916014463772
+  ],
+  "total_above_12": 0.0,
+  "both_above_3": 0.0,
+  "match_20pct": 0.0
+ },
+ "random masses, no parity": {
+  "n": 240,
+  "median_steps": [
+   0.5010448805217144,
+   1.0859687365300776
+  ],
+  "total_above_12": 0.0,
+  "both_above_3": 0.0,
+  "match_20pct": 0.0
+ }
+}
