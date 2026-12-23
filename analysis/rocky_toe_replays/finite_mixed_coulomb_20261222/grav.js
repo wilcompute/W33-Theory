@@ -1,0 +1,39 @@
+const A=require("node:assert/strict");
+function exact(){const p=1000003,R=9,mod=x=>(x%p+p)%p,inv=x=>{let a=mod(x),r=1,e=p-2;while(e){if(e%2)r=r*a%p;a=a*a%p;e=Math.floor(e/2)}if(!x)throw Error("zero");return r};const P=[],W=[],wt={"0,0,9":237020,"1,4,8":164025,"4,4,7":45927,"3,6,6":193968};for(let x=-9;x<=9;x++)for(let y=-9;y<=9;y++)for(let z=-9;z<=9;z++)if(x*x+y*y+z*z===81){let a=[x,y,z];P.push(a);W.push(wt[a.map(Math.abs).sort((a,b)=>a-b).join(",")])}let n=P.length;let groups=new Map;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let k=P[i].map((v,k)=>v+P[j][k]).join(",");if(!groups.has(k))groups.set(k,[]);groups.get(k).push([i,j])}let H=[0,1,2].map(()=>Array.from({length:n},()=>Array(n).fill(0)));for(let G of groups.values()){if(G.length<2)continue;let g=G.reduce((s,[i,j])=>mod(s+W[i]*W[j]),0),iG=inv(g);for(let a=0;a<G.length;a++)for(let b=a+1;b<G.length;b++){let idx=G[a].concat(G[b]),w=idx.reduce((s,i)=>s*W[i]%p,1);if(new Set(idx).size!==4)throw Error("support");let f=[w,w*iG%p,w*inv(G.length)%p];for(let m=0;m<3;m++)for(let i=0;i<4;i++)for(let j=0;j<4;j++)H[m][idx[i]][idx[j]]=mod(H[m][idx[i]][idx[j]]+f[m]*(i<2?1:-1)*(j<2?1:-1))}}
+let K=[P.map(()=>1),...Array.from({length:3},(_,i)=>P.map(v=>v[i]))];for(let h of H)for(let i=0;i<n;i++)for(let j=0;j<n;j++)for(let k of K)h[i][j]=mod(h[i][j]+k[i]*k[j]);const S=[P.map(v=>2*v[0]*v[1]),P.map(v=>v[0]*v[0]-v[1]*v[1])].map(s=>s.map((x,i)=>mod(x*W[i])));function solve(M,b){let a=M.map((v,i)=>v.concat(b[i]));for(let j=0;j<n;j++){let k=j;while(k<n&&!a[k][j])k++;if(k===n)throw Error("singular");[a[j],a[k]]=[a[k],a[j]];let f=inv(a[j][j]);for(let q=j;q<=n;q++)a[j][q]=a[j][q]*f%p;for(let k=0;k<n;k++)if(k!==j){let f=a[k][j];for(let q=j;q<=n;q++)a[k][q]=mod(a[k][q]-f*a[j][q])}}return a.map(v=>v[n])}return H.map(h=>{let s=S.map(b=>solve(h,b).reduce((v,x,i)=>mod(v+x*b[i]),0));return {bilinear:s,difference:mod(s[1]-s[0])}})};const exactResid=exact();A.deepEqual(exactResid.map(r=>r.difference),[64873,495938,840403]);
+function exactBall(){let W={"0,0,9":237020n,"1,4,8":164025n,"4,4,7":45927n,"3,6,6":193968n},a=0n,b=0n;for(let x=-9;x<=9;x++)for(let y=-9;y<=9;y++)for(let z=-9;z<=9;z++)if(x*x+y*y+z*z===81){let w=W[[x,y,z].map(Math.abs).sort((a,b)=>a-b).join(",")];let X=BigInt(x),Y=BigInt(y),Z=BigInt(z);a+=w*4n*X**2n*Y**2n*Z**6n;b+=w*(X*X-Y*Y)**2n*Z**6n}let d=4n*15052800n*9n**10n;A.equal((b-a)*24800580n,1451n*d)};exactBall();
+const result=(()=>{const sum=a=>a.reduce((s,x)=>s+x,0), dot=(a,b)=>sum(a.map((v,i)=>v*b[i]));
+function shell(R){
+ const P=[],W=[],wt3={'0,0,3':52,'1,2,2':27},wt9={'0,0,9':1693/107520,'1,4,8':2187/200704,'3,6,6':4041/313600,'4,4,7':2187/716800},wt=R===3?wt3:wt9;
+ for(let x=-R;x<=R;x++)for(let y=-R;y<=R;y++)for(let z=-R;z<=R;z++)if(x*x+y*y+z*z===R*R){let p=[x,y,z];P.push(p);W.push(wt[p.map(Math.abs).sort((a,b)=>a-b).join(',')]);}
+ const N=P.length,Z=sum(W);A(Math.abs(Z-1)<1e-12);A(W.every(x=>x>0));let momentChecks=0;
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){A(Math.abs(3*sum(P.map((p,a)=>W[a]*p[i]*p[j]))-Z*R*R*+(i===j))<1e-9);momentChecks++;
+ for(let k=0;k<3;k++)for(let l=0;l<3;l++){A(Math.abs(15*sum(P.map((p,a)=>W[a]*p[i]*p[j]*p[k]*p[l]))-Z*R**4*(+(i===j&&k===l)+ +(i===k&&j===l)+ +(i===l&&j===k)))<1e-8);momentChecks++}}
+ const groups=new Map;
+ for(let i=0;i<N;i++)for(let j=i;j<N;j++){let key=P[i].map((x,k)=>x+P[j][k]).join(',');if(!groups.has(key))groups.set(key,[]);groups.get(key).push([i,j])}
+ const models=Array.from({length:8},()=>Array.from({length:N},()=>Array(N).fill(0)));const channels=new Map; const reactions=[], H=Array.from({length:N},()=>Array(N).fill(0));
+ for(let G of groups.values())for(let a=0;a<G.length;a++)for(let b=a+1;b<G.length;b++){let v=Array(N).fill(0);for(let i of G[a])v[i]++;for(let i of G[b])v[i]--;A.equal(sum(v),0);for(let k=0;k<3;k++)A.equal(dot(v,P.map(p=>p[k])),0);let supp=v.map((x,i)=>x?i:-1).filter(i=>i!==-1);A.equal(supp.length,4);let w=supp.reduce((z,i)=>z*W[i],1);
+ let aa=G[a],bb=G[b],key=dot(P[aa[0]],P[aa[1]]);if(!channels.has(key))channels.set(key,Array.from({length:N},()=>Array(N).fill(0)));let h=channels.get(key);for(let i of supp)for(let j of supp){H[i][j]+=w*v[i]*v[j];h[i][j]+=w*v[i]*v[j]; let g=sum(G.map(([u,v])=>W[u]*W[v]/(u===v?2:1))),d=1-key/81;let f=[1,1/g,1/G.length,d,Math.sqrt(d),1/d,1/g*Math.sqrt(d),1/g*d];for(let m=0;m<f.length;m++)models[m][i][j]+=w*v[i]*v[j]*f[m]}
+ reactions.push(v)}
+ function rank(M,p=1009){let m=M.map(v=>v.map(x=>(x%p+p)%p)),r=0;for(let c=0;c<N&&r<m.length;c++){let h=-1;for(let i=r;i<m.length;i++)if(m[i][c]){h=i;break}if(h<0)continue;[m[h],m[r]]=[m[r],m[h]];let a=m[r][c],z=1;while(a*z%p!==1)z++;for(let j=c;j<N;j++)m[r][j]=m[r][j]*z%p;for(let i=r+1;i<m.length;i++){let z=m[i][c];if(z)for(let j=c;j<N;j++)m[i][j]=(m[i][j]-z*m[r][j]+p*p)%p}r++}return r}
+ let K=[P.map(()=>1),...Array.from({length:3},(_,k)=>P.map(p=>p[k]))];
+ if(R===3)K.push(...Array.from({length:3},(_,k)=>P.map(p=>Math.abs(p[k])%2?Math.sign(p[k]):0)));
+ A(reactions.every(v=>K.every(k=>dot(v,k)===0)));A.equal(rank(K),K.length);A.equal(rank(reactions),N-K.length);
+const S=[P.map(p=>p[0]*p[1]/R**2),P.map(p=>(p[0]**2-p[1]**2)/(2*R**2))]; function solve(A,b){let m=A.map((v,i)=>v.concat(b[i]));for(let j=0;j<N;j++){let k=j;for(let i=j+1;i<N;i++)if(Math.abs(m[i][j])>Math.abs(m[k][j]))k=i;[m[k],m[j]]=[m[j],m[k]];let d=m[j][j];A2(Math.abs(d)>1e-10);for(let i=j+1;i<N;i++){let a=m[i][j]/d;for(let k=j;k<=N;k++)m[i][k]-=a*m[j][k]}}let x=Array(N).fill(0);for(let j=N-1;j>=0;j--){let t=m[j][N];for(let k=j+1;k<N;k++)t-=m[j][k]*x[k];x[j]=t/m[j][j]}return x}const A2=A;
+
+function measure(M){let scale=Math.max(...M.map((r,i)=>r[i]/W[i])), B=M.map(r=>r.map(x=>x/scale));for(let k of K){let norm=dot(k,k);for(let i=0;i<N;i++)for(let j=0;j<N;j++)B[i][j]+=k[i]*k[j]/norm}let out=S.map(s=>{let x=solve(B,s.map((v,i)=>v*W[i]));return sum(x.map((v,i)=>v*s[i]*W[i]))/Z});return {eta:out,ratio:out[1]/out[0],L:M.map((r,i)=>r.map(x=>x/W[i]/scale))}}
+
+
+let make=t=>H.map((r,i)=>r.map((x,j)=>x+t*channels.get(-16)[i][j])),lo=0,hi=100;
+for(let j=0;j<45;j++){let mid=(lo+hi)/2;if(measure(make(mid)).ratio<1)lo=mid;else hi=mid;}
+let t=(lo+hi)/2, tuned=make(t);
+function sym(M){let sc=Math.max(...M.map((r,i)=>r[i]/W[i]));return M.map((r,i)=>r.map((x,j)=>x/Math.sqrt(W[i]*W[j])/sc))}
+let U=[P.map(()=>1),P.map(p=>p[0]/R),...S].map(v=>v.map((a,i)=>Math.sqrt(W[i])*a)), names=["scalar","shear","cross","plus"];
+function response(C,k,om,n){let mu=P.map(p=>dot(p,n)/R),N2=2*N, M=Array.from({length:N2},(_,i)=>Array.from({length:N2},(_,j)=>{if(i<N&&j<N)return C[i][j];if(i>=N&&j>=N)return C[i-N][j-N];if(i>=N&&i-N===j)return k*mu[j]-om;if(j>=N&&j-N===i)return om-k*mu[i];return 0}));let B=Array.from({length:N2},(_,i)=>U.map(u=>i<N?u[i]:0));let check=0, result={};
+for(let i=0;i<N2;i++){let j=i;for(let k=i+1;k<N2;k++)if(Math.abs(M[k][i])>Math.abs(M[j][i]))j=k;[M[j],M[i]]=[M[i],M[j]];[B[j],B[i]]=[B[i],B[j]];let d=M[i][i];if(Math.abs(d)<1e-12)throw Error("singular");for(let j=i+1;j<N2;j++){let f=M[j][i]/d;if(!f)continue;for(let k=i;k<N2;k++)M[j][k]-=f*M[i][k];for(let k=0;k<U.length;k++)B[j][k]-=f*B[i][k]}}
+for(let i=N2-1;i>=0;i--)for(let a=0;a<U.length;a++){for(let j=i+1;j<N2;j++)B[i][a]-=M[i][j]*B[j][a];B[i][a]/=M[i][i]}
+for(let a=0;a<U.length;a++){let x=B.slice(0,N).map(v=>v[a]),y=B.slice(N).map(v=>v[a]),c=2*dot(U[a],x), noise=2*(dot(x,C.map(r=>dot(r,x)))+dot(y,C.map(r=>dot(r,y))));check=Math.max(check,Math.abs(c-noise));if(c< -1e-8)throw Error("negative");let chi0=dot(U[a],U[a]);result[names[a]]={spectral:c,chi:[chi0-om*dot(U[a],y),om*c/2]};}
+return {k,om,check,result};}
+let C=sym(tuned), outs=[];for(let k of [.2,.5,1])for(let om of [0,k/Math.sqrt(3),1,3])outs.push(response(C,k,om,[0,0,1]));
+let ballistic=S.map(s=>sum(s.map((v,i)=>W[i]*v*v*(P[i][2]/R)**6)));
+return {t,ratios:models.map(M=>measure(M).ratio),ballistic,outs};}return shell(9);})();A(Math.max(...result.outs.map(o=>o.check))<1e-8);console.log(JSON.stringify({exactResid,...result},null,2));

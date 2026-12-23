@@ -1,0 +1,142 @@
+{
+  "eta_bounds": [
+    {
+      "eta": 10,
+      "log_Z_ratio_per_base_plaquette_upper": 366.2249964797261,
+      "relative_integer_gradient_squared_density_upper": 984.2815249526861,
+      "prob_any_defect_4D_L4_upper": 1,
+      "prob_any_defect_4D_L16_upper": 1
+    },
+    {
+      "eta": 20,
+      "log_Z_ratio_per_base_plaquette_upper": 2.484080581366573,
+      "relative_integer_gradient_squared_density_upper": 6.751904443095981,
+      "prob_any_defect_4D_L4_upper": 1,
+      "prob_any_defect_4D_L16_upper": 1
+    },
+    {
+      "eta": 30,
+      "log_Z_ratio_per_base_plaquette_upper": 0.016738358052916853,
+      "relative_integer_gradient_squared_density_upper": 0.04549955061773647,
+      "prob_any_defect_4D_L4_upper": 0.9999999999931729,
+      "prob_any_defect_4D_L16_upper": 1
+    },
+    {
+      "eta": 40,
+      "log_Z_ratio_per_base_plaquette_upper": 0.00011278220368013156,
+      "relative_integer_gradient_squared_density_upper": 0.0003065738137514935,
+      "prob_any_defect_4D_L4_upper": 0.15905873830304065,
+      "prob_any_defect_4D_L16_upper": 1
+    },
+    {
+      "eta": 50,
+      "log_Z_ratio_per_base_plaquette_upper": 7.599205123925476e-07,
+      "relative_integer_gradient_squared_density_upper": 2.065678119860655e-06,
+      "prob_any_defect_4D_L4_upper": 0.0011665569498412625,
+      "prob_any_defect_4D_L16_upper": 0.2583018349348437
+    },
+    {
+      "eta": 60,
+      "log_Z_ratio_per_base_plaquette_upper": 5.120304136089488e-09,
+      "relative_integer_gradient_squared_density_upper": 1.3918429689313504e-08,
+      "prob_any_defect_4D_L4_upper": 7.864756225676051e-06,
+      "prob_any_defect_4D_L16_upper": 0.0020113600101677653
+    },
+    {
+      "eta": 80,
+      "log_Z_ratio_per_base_plaquette_upper": 2.3246144814104514e-13,
+      "relative_integer_gradient_squared_density_upper": 6.318957302990778e-13,
+      "prob_any_defect_4D_L4_upper": 3.5706078428089916e-10,
+      "prob_any_defect_4D_L16_upper": 9.140755661455825e-08
+    }
+  ],
+  "tiny_graph_checks": [
+    {
+      "vertices": 3,
+      "edges": 3,
+      "eta": 0.5,
+      "truncated_exact_sum": 7.255197456719407,
+      "tree_upper": 15.618717900328297
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "eta": 1,
+      "truncated_exact_sum": 3.6276406738534193,
+      "tree_upper": 6.561144193388736
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "eta": 3,
+      "truncated_exact_sum": 1.2994997434161755,
+      "tree_upper": 2.106194818900195
+    },
+    {
+      "vertices": 3,
+      "edges": 3,
+      "eta": 5,
+      "truncated_exact_sum": 1.0404295297753654,
+      "tree_upper": 1.3555033206840084
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "eta": 0.5,
+      "truncated_exact_sum": 22.273310537443663,
+      "tree_upper": 61.7259910254018
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "eta": 1,
+      "truncated_exact_sum": 7.874828533873611,
+      "tree_upper": 16.806194038150682
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "eta": 3,
+      "truncated_exact_sum": 1.6153603995090438,
+      "tree_upper": 3.0566647606831525
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "eta": 5,
+      "truncated_exact_sum": 1.0811351302912275,
+      "tree_upper": 1.5781594447322114
+    },
+    {
+      "vertices": 4,
+      "edges": 6,
+      "eta": 0.5,
+      "truncated_exact_sum": 11.136656351188122,
+      "tree_upper": 61.7259910254018
+    },
+    {
+      "vertices": 4,
+      "edges": 6,
+      "eta": 1,
+      "truncated_exact_sum": 3.93984640966936,
+      "tree_upper": 16.806194038150682
+    },
+    {
+      "vertices": 4,
+      "edges": 6,
+      "eta": 3,
+      "truncated_exact_sum": 1.103819976137648,
+      "tree_upper": 3.0566647606831525
+    },
+    {
+      "vertices": 4,
+      "edges": 6,
+      "eta": 5,
+      "truncated_exact_sum": 1.0046970993017093,
+      "tree_upper": 1.5781594447322114
+    }
+  ],
+  "shifted_theta_checks": 1681,
+  "maximum_ratio": 1.0000000000000002,
+  "scope": "partition and mixed integer defect density; does not prove area/perimeter law at finite penalty"
+}

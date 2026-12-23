@@ -1,0 +1,63 @@
+{
+  "random_gauss_dispersion_checks": 1000,
+  "relative_frequency_sq_residual": 3.5917405730908717e-12,
+  "gauss_residual": 2.563437407172453e-14,
+  "axial_bounds": [
+    {
+      "distance": 10,
+      "massive_to_diagonal_upper": 1038555.7572285533
+    },
+    {
+      "distance": 20,
+      "massive_to_diagonal_upper": 44236.786865962415
+    },
+    {
+      "distance": 40,
+      "massive_to_diagonal_upper": 40.12925459103587
+    },
+    {
+      "distance": 50,
+      "massive_to_diagonal_upper": 1.0683040306682696
+    },
+    {
+      "distance": 60,
+      "massive_to_diagonal_upper": 0.027302340226103436
+    },
+    {
+      "distance": 70,
+      "massive_to_diagonal_upper": 0.0006783759225110429
+    },
+    {
+      "distance": 80,
+      "massive_to_diagonal_upper": 1.651148496512829e-05
+    },
+    {
+      "distance": 100,
+      "massive_to_diagonal_upper": 9.36146178871101e-09
+    },
+    {
+      "target_ratio": 1,
+      "all_R_at_least": 51,
+      "bound": 0.7415277614449339
+    },
+    {
+      "target_ratio": 0.1,
+      "all_R_at_least": 57,
+      "bound": 0.08230502500480857
+    },
+    {
+      "target_ratio": 0.01,
+      "all_R_at_least": 63,
+      "bound": 0.009034129293125295
+    },
+    {
+      "target_ratio": 0.001,
+      "all_R_at_least": 69,
+      "bound": 0.0009826279198382006
+    }
+  ],
+  "analytic_fibre_gap_lower": 0.15,
+  "diagonal_lattice_green_lower_constant": 0.007110898591568863,
+  "common_speed_condition": "Ux Kx = Uy Km",
+  "scope": "noncompact canonical relative field, hard internal compact flatness for the reduction; no proof of a photon spectral residue of interacting compact diagonal sector"
+}

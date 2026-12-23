@@ -1,0 +1,68 @@
+{
+  "N": 27360,
+  "contact": [
+    {
+      "site_type": "frame",
+      "fraction_total_squared_couplings_in_diagonal": 3.654970760233918e-05,
+      "relative_to_diagonal_total_squared_couplings": 27359,
+      "contact_coefficient_in_units_g_sq_over_m_sq": 0.08670710516679037,
+      "contact_to_photon_ratio_coefficient": 2372.3063973633843,
+      "max_p_over_m_certifying_1pct": 0.002053121306675175
+    },
+    {
+      "site_type": "cell",
+      "fraction_total_squared_couplings_in_diagonal": 3.654970760233918e-05,
+      "relative_to_diagonal_total_squared_couplings": 27359,
+      "contact_coefficient_in_units_g_sq_over_m_sq": 0.12403072316735195,
+      "contact_to_photon_ratio_coefficient": 3393.4805858587492,
+      "max_p_over_m_certifying_1pct": 0.0017166324408051461
+    },
+    {
+      "site_type": "point",
+      "fraction_total_squared_couplings_in_diagonal": 3.654970760233918e-05,
+      "relative_to_diagonal_total_squared_couplings": 27359,
+      "contact_coefficient_in_units_g_sq_over_m_sq": 0.008285030996918376,
+      "contact_to_photon_ratio_coefficient": 226.6784480756868,
+      "max_p_over_m_certifying_1pct": 0.0066419390304103855
+    },
+    {
+      "site_type": "flag",
+      "fraction_total_squared_couplings_in_diagonal": 3.654970760233918e-05,
+      "relative_to_diagonal_total_squared_couplings": 27359,
+      "contact_coefficient_in_units_g_sq_over_m_sq": 0.3479000225576886,
+      "contact_to_photon_ratio_coefficient": 9518.54461717836,
+      "max_p_over_m_certifying_1pct": 0.0010249784275868676
+    },
+    {
+      "site_type": "tri",
+      "fraction_total_squared_couplings_in_diagonal": 3.654970760233918e-05,
+      "relative_to_diagonal_total_squared_couplings": 27359,
+      "contact_coefficient_in_units_g_sq_over_m_sq": 0.3790456046515301,
+      "contact_to_photon_ratio_coefficient": 10370.687743265864,
+      "max_p_over_m_certifying_1pct": 0.000981965480232018
+    }
+  ],
+  "one_loop_comparators": [
+    {
+      "light_Dirac_species": 1,
+      "diagonal_loop_charge_sq_sum_over_local_g_sq": 3.654970760233918e-05,
+      "relative_inverse_coupling_shift_per_ln_scale_for_g1": 6.172099393417263e-07
+    },
+    {
+      "light_Dirac_species": 3,
+      "diagonal_loop_charge_sq_sum_over_local_g_sq": 0.00010964912280701755,
+      "relative_inverse_coupling_shift_per_ln_scale_for_g1": 1.8516298180251786e-06
+    },
+    {
+      "light_Dirac_species": 27,
+      "diagonal_loop_charge_sq_sum_over_local_g_sq": 0.000986842105263158,
+      "relative_inverse_coupling_shift_per_ln_scale_for_g1": 1.666466836222661e-05
+    },
+    {
+      "light_Dirac_species": 27360,
+      "diagonal_loop_charge_sq_sum_over_local_g_sq": 1.0,
+      "relative_inverse_coupling_shift_per_ln_scale_for_g1": 0.01688686394038963
+    }
+  ],
+  "scope": "tree-level Gaussian propagator and supplied light Dirac species count, not observed alpha"
+}

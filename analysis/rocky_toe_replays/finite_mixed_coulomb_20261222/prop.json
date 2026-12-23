@@ -1,0 +1,121 @@
+{
+  "counts": 6655,
+  "results": [
+    {
+      "n": 4,
+      "maxSquaredError": 1.0422796988603782,
+      "minDoublerCornerEnergy": 1.749104707211581,
+      "rangeBound": 16
+    },
+    {
+      "n": 8,
+      "maxSquaredError": 0.563761593073052,
+      "minDoublerCornerEnergy": 1.9084006887758604,
+      "rangeBound": 32
+    },
+    {
+      "n": 16,
+      "maxSquaredError": 0.2946114737655957,
+      "minDoublerCornerEnergy": 1.9647777595696676,
+      "rangeBound": 64
+    },
+    {
+      "n": 32,
+      "maxSquaredError": 0.1508453622879108,
+      "minDoublerCornerEnergy": 1.9836168802501664,
+      "rangeBound": 128
+    },
+    {
+      "n": 64,
+      "maxSquaredError": 0.07581800040246542,
+      "minDoublerCornerEnergy": 1.992010130122406,
+      "rangeBound": 256
+    }
+  ],
+  "IR": [
+    {
+      "M": 0,
+      "error": 0.00007486761907811645,
+      "residual": 0.00007487509370784906,
+      "theoremBound": 0.00014993757033563123
+    },
+    {
+      "M": 1,
+      "error": 1.4039061856612571e-7,
+      "residual": 1.4039064484550057e-7,
+      "theoremBound": 3.745316600056002e-7
+    },
+    {
+      "M": 2,
+      "error": 2.922676509391637e-10,
+      "residual": 2.922676510530575e-10,
+      "theoremBound": 9.355491357673131e-10
+    },
+    {
+      "M": 3,
+      "error": 6.388362061565787e-13,
+      "residual": 6.388362061571229e-13,
+      "theoremBound": 2.336924428289665e-12
+    }
+  ],
+  "RG": [
+    {
+      "qs": [
+        1
+      ],
+      "S": 1,
+      "eig": [
+        3
+      ],
+      "slowExponentBounds": [
+        2,
+        3
+      ],
+      "log10RunningScaleFor1e6Suppression": 2
+    },
+    {
+      "qs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "S": 5,
+      "eig": [
+        0.3999999999999999,
+        0.39999999999999997,
+        0.4,
+        0.4,
+        1.4
+      ],
+      "slowExponentBounds": [
+        0.4,
+        0.6
+      ],
+      "log10RunningScaleFor1e6Suppression": 15.000000000000004
+    },
+    {
+      "qs": [
+        -9,
+        -5,
+        -1,
+        7,
+        8
+      ],
+      "S": 220,
+      "eig": [
+        0.010579696872925108,
+        0.2569672496261898,
+        0.4885988223036197,
+        0.6531497858010031,
+        1.5907044453962624
+      ],
+      "slowExponentBounds": [
+        0.00909090909090909,
+        0.013636363636363636
+      ],
+      "log10RunningScaleFor1e6Suppression": 567.1239991152129
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "branchTests": 7371,
+  "projectionTests": 748,
+  "phaseTests": 1085768,
+  "driftTests": 4832,
+  "fourierResidual": 1.4635803470927357e-15,
+  "rows": [
+    {
+      "d": 2,
+      "principal": {
+        "P": 0.75,
+        "Fe": 0.7285533905932735,
+        "herald": 0.5,
+        "tests": 4
+      },
+      "nondegenerate": {
+        "P": 0.5,
+        "Fe": 0.4999999999999999,
+        "herald": 0,
+        "tests": 4
+      }
+    },
+    {
+      "d": 3,
+      "principal": {
+        "P": 0.7037037037037037,
+        "Fe": 0.6798344877184869,
+        "herald": 0.3333333333333333,
+        "tests": 9
+      },
+      "nondegenerate": {
+        "P": 0.3333333333333333,
+        "Fe": 0.3333333333333333,
+        "herald": 0,
+        "tests": 9
+      }
+    },
+    {
+      "d": 4,
+      "principal": {
+        "P": 0.6875,
+        "Fe": 0.6626549702653375,
+        "herald": 0.25,
+        "tests": 16
+      },
+      "nondegenerate": {
+        "P": 0.25,
+        "Fe": 0.25,
+        "herald": 0,
+        "tests": 16
+      }
+    },
+    {
+      "d": 5,
+      "principal": {
+        "P": 0.68,
+        "Fe": 0.6546264250237883,
+        "herald": 0.2,
+        "tests": 25
+      },
+      "nondegenerate": {
+        "P": 0.2,
+        "Fe": 0.19999999999999998,
+        "herald": 0,
+        "tests": 25
+      }
+    },
+    {
+      "d": 8,
+      "principal": {
+        "P": 0.671875,
+        "Fe": 0.645813027474522,
+        "herald": 0.125,
+        "tests": 64
+      },
+      "nondegenerate": {
+        "P": 0.125,
+        "Fe": 0.12499999999999997,
+        "herald": 0,
+        "tests": 64
+      }
+    },
+    {
+      "d": 16,
+      "principal": {
+        "P": 0.66796875,
+        "Fe": 0.6414837431296199,
+        "herald": 0.0625,
+        "tests": 256
+      },
+      "nondegenerate": {
+        "P": 0.0625,
+        "Fe": 0.0625,
+        "herald": 0,
+        "tests": 256
+      }
+    }
+  ]
+}

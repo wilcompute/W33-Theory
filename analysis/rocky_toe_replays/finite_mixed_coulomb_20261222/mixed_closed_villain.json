@@ -1,0 +1,149 @@
+{
+  "fiber_vertices": 27360,
+  "edges": 85050,
+  "faces": 70875,
+  "green_diagonal": {
+    "frame": {
+      "diagonal": 0.08670710516679037,
+      "residual_norm": 3.212524008340608e-12,
+      "analytic_remainder_bound": 6.880207002776539e-23,
+      "perimeter_exponent_upper_kappa1": 0.04335355258339518
+    },
+    "cell": {
+      "diagonal": 0.12403072316735195,
+      "residual_norm": 2.2158947313411048e-11,
+      "analytic_remainder_bound": 3.2734596402568444e-21,
+      "perimeter_exponent_upper_kappa1": 0.062015361583675974
+    },
+    "point": {
+      "diagonal": 0.008285030996918376,
+      "residual_norm": 5.718167118100218e-15,
+      "analytic_remainder_bound": 2.1798290127015034e-28,
+      "perimeter_exponent_upper_kappa1": 0.004142515498459188
+    },
+    "flag": {
+      "diagonal": 0.3479000225576886,
+      "residual_norm": 7.262519360388654e-11,
+      "analytic_remainder_bound": 3.5162791640013347e-20,
+      "perimeter_exponent_upper_kappa1": 0.1739500112788443
+    },
+    "tri": {
+      "diagonal": 0.3790456046515301,
+      "residual_norm": 2.5067182505692036e-11,
+      "analytic_remainder_bound": 4.189090925157819e-21,
+      "perimeter_exponent_upper_kappa1": 0.18952280232576504
+    }
+  },
+  "loop_tests": [
+    {
+      "beta": 0.001,
+      "kappa": 0.2,
+      "diagonal_beta": 27.36,
+      "relative_loop_variance": 6.771131727537766,
+      "relative_Wilson_factor": 0.03385847763811394,
+      "perimeter_lower": 0.030838226896233226,
+      "linear_residual": 1.8308142685734757e-10
+    },
+    {
+      "beta": 0.001,
+      "kappa": 1,
+      "diagonal_beta": 27.36,
+      "relative_loop_variance": 1.3838131518870258,
+      "relative_Wilson_factor": 0.500620687242337,
+      "perimeter_lower": 0.4986753255900661,
+      "linear_residual": 3.7459105251066735e-10
+    },
+    {
+      "beta": 0.001,
+      "kappa": 5,
+      "diagonal_beta": 27.36,
+      "relative_loop_variance": 0.2780058684140461,
+      "relative_Wilson_factor": 0.870225475032805,
+      "perimeter_lower": 0.8700887952611461,
+      "linear_residual": 7.359764482101809e-10
+    },
+    {
+      "beta": 0.01,
+      "kappa": 0.2,
+      "diagonal_beta": 273.6,
+      "relative_loop_variance": 5.618503839668912,
+      "relative_Wilson_factor": 0.060250047403327886,
+      "perimeter_lower": 0.030838226896233226,
+      "linear_residual": 5.031029932265455e-10
+    },
+    {
+      "beta": 0.01,
+      "kappa": 1,
+      "diagonal_beta": 273.6,
+      "relative_loop_variance": 1.320314246161032,
+      "relative_Wilson_factor": 0.5167701315974466,
+      "perimeter_lower": 0.4986753255900661,
+      "linear_residual": 9.54006102228769e-10
+    },
+    {
+      "beta": 0.01,
+      "kappa": 5,
+      "diagonal_beta": 273.6,
+      "relative_loop_variance": 0.275237786227338,
+      "relative_Wilson_factor": 0.8714307367241916,
+      "perimeter_lower": 0.8700887952611461,
+      "linear_residual": 9.117036878144489e-11
+    },
+    {
+      "beta": 0.1,
+      "kappa": 0.2,
+      "diagonal_beta": 2736.0,
+      "relative_loop_variance": 2.5403618701936255,
+      "relative_Wilson_factor": 0.2807808140782919,
+      "perimeter_lower": 0.030838226896233226,
+      "linear_residual": 6.77880348891456e-10
+    },
+    {
+      "beta": 0.1,
+      "kappa": 1,
+      "diagonal_beta": 2736.0,
+      "relative_loop_variance": 0.9693315281198976,
+      "relative_Wilson_factor": 0.6159030192903592,
+      "perimeter_lower": 0.4986753255900661,
+      "linear_residual": 7.111530527211571e-10
+    },
+    {
+      "beta": 0.1,
+      "kappa": 5,
+      "diagonal_beta": 2736.0,
+      "relative_loop_variance": 0.2521236195109179,
+      "relative_Wilson_factor": 0.8815603560693736,
+      "perimeter_lower": 0.8700887952611461,
+      "linear_residual": 8.819047592335685e-10
+    },
+    {
+      "beta": 1,
+      "kappa": 0.2,
+      "diagonal_beta": 27360,
+      "relative_loop_variance": 0.4448285320483647,
+      "relative_Wilson_factor": 0.8005836410265618,
+      "perimeter_lower": 0.030838226896233226,
+      "linear_residual": 3.3869101755286726e-10
+    },
+    {
+      "beta": 1,
+      "kappa": 1,
+      "diagonal_beta": 27360,
+      "relative_loop_variance": 0.3291080683153198,
+      "relative_Wilson_factor": 0.8482719200473052,
+      "perimeter_lower": 0.4986753255900661,
+      "linear_residual": 8.392635276615233e-10
+    },
+    {
+      "beta": 1,
+      "kappa": 5,
+      "diagonal_beta": 27360,
+      "relative_loop_variance": 0.15568257614488729,
+      "relative_Wilson_factor": 0.925111241080898,
+      "perimeter_lower": 0.8700887952611461,
+      "linear_residual": 9.322288142055402e-10
+    }
+  ],
+  "Guth_beta_threshold": 0.000217557783347257,
+  "scope": "relative monopole-free Villain model at finite mixed stiffness; not unrestricted compact Wilson"
+}
