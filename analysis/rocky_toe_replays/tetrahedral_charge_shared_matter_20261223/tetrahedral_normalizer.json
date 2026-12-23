@@ -1,0 +1,151 @@
+{
+  "projective_directions": 13,
+  "cone": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1
+    ]
+  ],
+  "determinant_hist": {
+    "0": 4,
+    "2": 6,
+    "1": 3
+  },
+  "normalizer_GL3": 48,
+  "projective_permutations": 24,
+  "conjugation_image": 24,
+  "units": [
+    {
+      "spin": 2,
+      "end_dimension": 14,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 13
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 3,
+      "end_dimension": 55,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 46,
+        "9": 4
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 4,
+      "end_dimension": 140,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 113,
+        "9": 13
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 5,
+      "end_dimension": 285,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 258,
+        "9": 13
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 6,
+      "end_dimension": 506,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 451,
+        "9": 21,
+        "27": 4
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 7,
+      "end_dimension": 819,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 714,
+        "9": 46,
+        "27": 4
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 8,
+      "end_dimension": 1240,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 1135,
+        "9": 46,
+        "27": 4
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 9,
+      "end_dimension": 1785,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 1608,
+        "9": 82,
+        "27": 4
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 10,
+      "end_dimension": 2470,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 2204,
+        "9": 113,
+        "27": 13
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 11,
+      "end_dimension": 3311,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 3045,
+        "9": 113,
+        "27": 13
+      },
+      "graded_normalizer_order": 96
+    },
+    {
+      "spin": 12,
+      "end_dimension": 4324,
+      "unit_group_sign_factor": 2,
+      "unipotent_cyclic_factors": {
+        "3": 3930,
+        "9": 177,
+        "27": 13
+      },
+      "graded_normalizer_order": 96
+    }
+  ]
+}

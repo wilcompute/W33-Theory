@@ -1,0 +1,245 @@
+{
+  "mobiusTruncation": [
+    {
+      "K": 2,
+      "dimension": 5,
+      "relative": 1.25,
+      "R2": 0,
+      "S2": 78.125,
+      "interior": 0,
+      "boundaryResidual": 6.25
+    },
+    {
+      "K": 4,
+      "dimension": 9,
+      "relative": 1.590990257669732,
+      "R2": 0,
+      "S2": 820.125,
+      "interior": 0,
+      "boundaryResidual": 20.25
+    },
+    {
+      "K": 8,
+      "dimension": 17,
+      "relative": 2.125,
+      "R2": 0,
+      "S2": 10440.125,
+      "interior": 0,
+      "boundaryResidual": 72.25
+    },
+    {
+      "K": 16,
+      "dimension": 33,
+      "relative": 2.9168154723945086,
+      "R2": 0,
+      "S2": 148240.125,
+      "interior": 0,
+      "boundaryResidual": 272.25
+    },
+    {
+      "K": 32,
+      "dimension": 65,
+      "relative": 4.0625,
+      "R2": 0,
+      "S2": 2231328.125,
+      "interior": 0,
+      "boundaryResidual": 1056.25
+    },
+    {
+      "K": 64,
+      "dimension": 129,
+      "relative": 5.701048423316539,
+      "R2": 0,
+      "S2": 34615360.125,
+      "interior": 0,
+      "boundaryResidual": 4160.25
+    },
+    {
+      "K": 128,
+      "dimension": 257,
+      "relative": 8.03125,
+      "R2": 0,
+      "S2": 545308800.125,
+      "interior": 0,
+      "boundaryResidual": 16512.25
+    }
+  ],
+  "alignedTransport": [
+    {
+      "n": 16,
+      "rawDDNormal": 0.05204153615426242,
+      "alignedDDNormal": 2.7755575615628914e-17,
+      "compatibility": 0.41016259574893227,
+      "compatNormal": 0.4122568737949365,
+      "physicalTheta": 0.4143618451625147,
+      "alignTheta": 1.1510745933611766e-16,
+      "convLimit": 0.24501368906041343,
+      "rawFormula": 3.469446951953614e-17,
+      "hol": 5.551115123125783e-17,
+      "parallelError": 2.2887833992611187e-16
+    },
+    {
+      "n": 32,
+      "rawDDNormal": 0.035561876276196,
+      "alignedDDNormal": 5.551115123125783e-17,
+      "compatibility": 0.42049439490072427,
+      "compatNormal": 0.42105536387946085,
+      "physicalTheta": 0.4216170812301112,
+      "alignTheta": 2.250196244219065e-16,
+      "convLimit": 0.14049920384931835,
+      "rawFormula": 2.7755575615628914e-17,
+      "hol": 5.551115123125783e-17,
+      "parallelError": 3.3306690738754696e-16
+    },
+    {
+      "n": 64,
+      "rawDDNormal": 0.01973494012670654,
+      "alignedDDNormal": 5.551115123125783e-17,
+      "compatibility": 0.4231206790539141,
+      "compatNormal": 0.42326335218714783,
+      "physicalTheta": 0.42340607342869646,
+      "alignTheta": 6.854795806306785e-16,
+      "convLimit": 0.07094751926250967,
+      "rawFormula": 5.204170427930421e-17,
+      "hol": 2.3592239273284576e-16,
+      "parallelError": 2.482534153247273e-16
+    },
+    {
+      "n": 128,
+      "rawDDNormal": 0.010252416481155616,
+      "alignedDDNormal": 5.551115123125783e-17,
+      "compatibility": 0.423779986831115,
+      "compatNormal": 0.4238158085341207,
+      "physicalTheta": 0.42385163326509945,
+      "alignTheta": 9.442442833684962e-16,
+      "convLimit": 0.03581640586593918,
+      "rawFormula": 4.597017211338539e-17,
+      "hol": 1.6653345369377348e-16,
+      "parallelError": 2.482534153247273e-16
+    },
+    {
+      "n": 256,
+      "rawDDNormal": 0.005207978100392932,
+      "alignedDDNormal": 5.551115123125783e-17,
+      "compatibility": 0.4239449852674134,
+      "compatNormal": 0.42395395030527877,
+      "physicalTheta": 0.4239629155327253,
+      "alignTheta": 2.7753981554278813e-15,
+      "convLimit": 0.01793569884099941,
+      "rawFormula": 5.2475385148298415e-17,
+      "hol": -3.608224830031759e-16,
+      "parallelError": 2.7755575615628914e-16
+    },
+    {
+      "n": 512,
+      "rawDDNormal": 0.0026225429131384037,
+      "alignedDDNormal": 5.551115123125783e-17,
+      "compatibility": 0.4239862456016575,
+      "compatNormal": 0.42398848746224677,
+      "physicalTheta": 0.42399072933469,
+      "alignTheta": 4.817556008336841e-15,
+      "convLimit": 0.008967308518633699,
+      "rawFormula": 5.399326818977812e-17,
+      "hol": 3.191891195797325e-16,
+      "parallelError": 2.482534153247273e-16
+    }
+  ],
+  "relational": {
+    "finite": [
+      {
+        "h": 0.2,
+        "commutatorScaled": [
+          0.77462475710693,
+          0.06975558651495793
+        ],
+        "expected": [
+          0.9210609940028851,
+          0.26749882862458735
+        ],
+        "flowResidual": 0.24606088936739984,
+        "matterEndpointResidual": 3.3646928360409116e-16,
+        "closedPathResidual": 6.91201376374278e-16,
+        "bareGateLoopDistance": 0.0789390059971149
+      },
+      {
+        "h": 0.1,
+        "commutatorScaled": [
+          0.8497484006719901,
+          0.16849696173748538
+        ],
+        "expected": [
+          0.9210609940028851,
+          0.26749882862458735
+        ],
+        "flowResidual": 0.12201170277768059,
+        "matterEndpointResidual": 4.457439820669113e-16,
+        "closedPathResidual": 6.671087163759633e-16,
+        "bareGateLoopDistance": 0.019933422158758374
+      },
+      {
+        "h": 0.05,
+        "commutatorScaled": [
+          0.8858708764383881,
+          0.2181453017009893
+        ],
+        "expected": [
+          0.9210609940028851,
+          0.26749882862458735
+        ],
+        "flowResidual": 0.06061447841895066,
+        "matterEndpointResidual": 2.2565854849899227e-16,
+        "closedPathResidual": 4.444308824693689e-16,
+        "bareGateLoopDistance": 0.004995834721974233
+      },
+      {
+        "h": 0.025,
+        "commutatorScaled": [
+          0.9035803793491225,
+          0.24288097340914303
+        ],
+        "expected": [
+          0.9210609940028851,
+          0.26749882862458735
+        ],
+        "flowResidual": 0.03019289128390852,
+        "matterEndpointResidual": 2.234188882483253e-16,
+        "closedPathResidual": 2.2258738232257006e-16,
+        "bareGateLoopDistance": 0.0012497396050337533
+      },
+      {
+        "h": 0.0125,
+        "commutatorScaled": [
+          0.9123490074770756,
+          0.25520734721879984
+        ],
+        "expected": [
+          0.9210609940028851,
+          0.26749882862458735
+        ],
+        "flowResidual": 0.01506582969420226,
+        "matterEndpointResidual": 2.494770111422848e-16,
+        "closedPathResidual": 4.441773509431194e-16,
+        "bareGateLoopDistance": 0.0003124837242974138
+      },
+      {
+        "h": 0.00625,
+        "commutatorScaled": [
+          0.9167120437169273,
+          0.2613577867180083
+        ],
+        "expected": [
+          0.9210609940028851,
+          0.26749882862458735
+        ],
+        "flowResidual": 0.007525009255017081,
+        "matterEndpointResidual": 2.23687684730893e-16,
+        "closedPathResidual": 1.7211617634846663e-18,
+        "bareGateLoopDistance": 0.00007812398275269401
+      }
+    ],
+    "flatCurvature": 0,
+    "bareProjectedCurvatureAtInitial": 1.5666538192549668,
+    "minBare": 0.19966683329365648,
+    "maxProjection": 1.5666538192549668
+  }
+}
