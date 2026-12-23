@@ -29,5 +29,5 @@ One paper that carries the programme's central argument. It is **not** a finishe
 - [x] Author: Wil Dahn
 - [ ] Acknowledgements
 - [ ] Referee-style read by someone outside the project
-- [ ] Two-loop running in the flavour fit (gauge and QCD terms done for both fits, v0.15; Yukawa terms missing)
+- [x] Two-loop running in the flavour fit (gauge, QCD, Yukawa and mixed terms, main fit, v0.16; quartic couplings neglected)
 - [ ] Novelty check of the theorems in Sections 4 and 6 against the literature

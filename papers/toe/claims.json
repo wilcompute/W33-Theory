@@ -113,9 +113,9 @@
  },
  {
   "id": "F9",
-  "claim": "Without $\\theta_{12}$ as input the fits predict $|V_{us}|=0.2229$--$0.2236$ with an error of $0.0011$",
+  "claim": "Without $\\theta_{12}$ as input the fits predict $|V_{us}|=0.2229$--$0.2238$ with an error of $0.0009$",
   "status": "fit",
-  "evidence": "research/flavour_check/rebuild_two.json",
+  "evidence": "research/flavour_check/two_loop_yukawa.json",
   "kill": "a settled value $|V_{us}|>0.2260$ with unchanged light-quark masses"
  },
  {
@@ -320,5 +320,33 @@
   "status": "withdrawn",
   "evidence": "analysis/PASS13091_ROUND.md",
   "kill": "---"
+ },
+ {
+  "id": "F10",
+  "claim": "Two-loop Yukawa terms leave the step at $6.276\\pm0.025$",
+  "status": "fit",
+  "evidence": "research/flavour_check/two_loop_yukawa.json",
+  "kill": "an error in the general two-loop formula or the field content"
+ },
+ {
+  "id": "M14",
+  "claim": "In the quintic model of \\cite{par} the normalised family couplings are about $20$, $0.6$ and $0.35$ times the gauge coupling",
+  "status": "computed",
+  "evidence": "data/toe_pass13108_quintic.json",
+  "kill": "a converged bundle metric with a different result"
+ },
+ {
+  "id": "T7",
+  "claim": "The family cubic of the quintic class is a sum of three cubes, one for each orbit of degenerate points",
+  "status": "theorem",
+  "evidence": "data/toe_pass13108_points.json",
+  "kill": "a generic member with another cubic"
+ },
+ {
+  "id": "T8",
+  "claim": "$\\mathcal O(1,-1,0)$ on $(2,2,-K_B)$ gives three up-type partner pairs and no $(\\mathbf3,\\mathbf2,\\mathbf2)$",
+  "status": "theorem",
+  "evidence": "data/toe_pass13108_onegeometry.json",
+  "kill": "an error in the Koszul sequence"
  }
 ]
