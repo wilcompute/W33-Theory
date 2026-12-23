@@ -376,5 +376,26 @@
   "status": "computed",
   "evidence": "data/toe_pass13109_candidate.json",
   "kill": "a destabilising subsheaf"
+ },
+ {
+  "id": "T11",
+  "claim": "One $E_6$ brane on an explicit elliptic surface gives three families, three $U$ pairs and one pair each of $H_L$, $H_R$, if $J$ is positive on multisections",
+  "status": "conditional",
+  "evidence": "data/toe_pass13110_explicit.json",
+  "kill": "a multisection with $J\\cdot C\\le0$ on every such surface"
+ },
+ {
+  "id": "T12",
+  "claim": "On this surface at most one of $H_L$, $H_R$ stays light when an adjoint field makes $U$ heavy",
+  "status": "theorem",
+  "evidence": "analysis/PASS13110_ROUND.md",
+  "kill": "an error in the charges or the cohomology sequence"
+ },
+ {
+  "id": "T13",
+  "claim": "The point formula on the quintic allows any ratio of the three family couplings",
+  "status": "computed",
+  "evidence": "data/toe_pass13110_points.json",
+  "kill": "a relation between the three values $f(p_a)$"
  }
 ]
