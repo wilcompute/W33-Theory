@@ -348,5 +348,33 @@
   "status": "theorem",
   "evidence": "data/toe_pass13108_onegeometry.json",
   "kill": "an error in the Koszul sequence"
+ },
+ {
+  "id": "T9",
+  "claim": "Among 62 rank-three examples on the quintic only one has as many degenerate points as families",
+  "status": "computed",
+  "evidence": "data/toe_pass13109_monads.json",
+  "kill": "a miscount of the degeneracy degree"
+ },
+ {
+  "id": "T10",
+  "claim": "Flux partners $U$ on a Calabi--Yau threefold have no classical mass while flux and $SU(4)$ bundle do not mix",
+  "status": "theorem",
+  "evidence": "analysis/PASS13109_ROUND.md",
+  "kill": "a neutral field with a classical coupling to $UU^c$"
+ },
+ {
+  "id": "M15",
+  "claim": "The degenerate points can be placed so that all three cosines are below $0.1$",
+  "status": "computed",
+  "evidence": "data/toe_pass13109_tune.json",
+  "kill": "a converged bundle metric with a different result"
+ },
+ {
+  "id": "G9",
+  "claim": "One rank-four kernel bundle on $(2,2,3)$ has three net families, allowed anomalies and passes a necessary stability test",
+  "status": "computed",
+  "evidence": "data/toe_pass13109_candidate.json",
+  "kill": "a destabilising subsheaf"
  }
 ]

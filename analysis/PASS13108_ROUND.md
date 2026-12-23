@@ -20,6 +20,7 @@ Units: torus 1, Kaehler modulus of the standard embedding 2/sqrt 3.
 | balanced m=3 | 23.0, 0.65, 0.37 | -.55 -.56 .06 | 1.3 |
 
 NOT converged to the HYM metric (error of order one); 20 g is outside perturbation theory. Related numerical work: arXiv:2512.10907, arXiv:2402.01615.
+CORRECTED in Pass 13109 (set 6 was too small by 22; medians 7.0, 2.1, 1.1; 9 usable sets, at most 3.6%).
 21 coefficient sets: median kappa/g 5.4, 2.0, 0.9; median |cos| 0.38 (10 of 63 below 0.1).
 Loop ladders with computed couplings, angles ignored, g = 0.55, squared starting masses 1 +- 0.5: 11 sets with all couplings below 3; both steps within 20% in 0-3.3% of trials.
 Mixing from the metric is of order one, the fit needs 0.247, 0.0105, 0.0010. Not explained.
