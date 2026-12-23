@@ -1,0 +1,166 @@
+{
+  "counts": [
+    12,
+    20,
+    11,
+    2
+  ],
+  "chosenElectric": 0,
+  "chosenMagnetic": 9,
+  "records": [
+    {
+      "p": 2,
+      "ranks": [
+        11,
+        9,
+        2
+      ],
+      "gaugeCommutatorChecks": 2804,
+      "dipoleTransitionChecks": 36,
+      "physicalDimensionPower": 31,
+      "localCodeDimension": 4,
+      "plaquetteFirstLeaving": 22,
+      "plaquetteSecondReturns": 22,
+      "fractionalPhasePower": 2
+    },
+    {
+      "p": 3,
+      "ranks": [
+        11,
+        9,
+        2
+      ],
+      "gaugeCommutatorChecks": 2804,
+      "dipoleTransitionChecks": 81,
+      "physicalDimensionPower": 31,
+      "localCodeDimension": 9,
+      "plaquetteFirstLeaving": 22,
+      "plaquetteSecondReturns": 22,
+      "fractionalPhasePower": 3
+    },
+    {
+      "p": 5,
+      "ranks": [
+        11,
+        9,
+        2
+      ],
+      "gaugeCommutatorChecks": 2804,
+      "dipoleTransitionChecks": 225,
+      "physicalDimensionPower": 31,
+      "localCodeDimension": 25,
+      "plaquetteFirstLeaving": 22,
+      "plaquetteSecondReturns": 22,
+      "fractionalPhasePower": 5
+    },
+    {
+      "p": 19,
+      "ranks": [
+        11,
+        9,
+        2
+      ],
+      "gaugeCommutatorChecks": 2804,
+      "dipoleTransitionChecks": 3249,
+      "physicalDimensionPower": 31,
+      "localCodeDimension": 361,
+      "plaquetteFirstLeaving": 22,
+      "plaquetteSecondReturns": 22,
+      "fractionalPhasePower": 19
+    }
+  ],
+  "cosetHist": {
+    "0,0": 512,
+    "1,0": 512,
+    "0,1": 512,
+    "1,1": 512
+  },
+  "stringRows": [
+    {
+      "p": 2,
+      "Lambda": 0,
+      "cutEnergyMinimumWithPParallelLinks": 0.5,
+      "analyticalLower": 0.5
+    },
+    {
+      "p": 2,
+      "Lambda": 0.5,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 1
+    },
+    {
+      "p": 2,
+      "Lambda": 1,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 1
+    },
+    {
+      "p": 3,
+      "Lambda": 0,
+      "cutEnergyMinimumWithPParallelLinks": 0.3333333333333333,
+      "analyticalLower": 0.3333333333333333
+    },
+    {
+      "p": 3,
+      "Lambda": 0.5,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 0.8333333333333333
+    },
+    {
+      "p": 3,
+      "Lambda": 1,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 1
+    },
+    {
+      "p": 5,
+      "Lambda": 0,
+      "cutEnergyMinimumWithPParallelLinks": 0.2,
+      "analyticalLower": 0.2
+    },
+    {
+      "p": 5,
+      "Lambda": 0.5,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 0.7
+    },
+    {
+      "p": 5,
+      "Lambda": 1,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 1
+    },
+    {
+      "p": 19,
+      "Lambda": 0,
+      "cutEnergyMinimumWithPParallelLinks": 0.05263157894736844,
+      "analyticalLower": 0.05263157894736842
+    },
+    {
+      "p": 19,
+      "Lambda": 0.5,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 0.5526315789473684
+    },
+    {
+      "p": 19,
+      "Lambda": 1,
+      "cutEnergyMinimumWithPParallelLinks": 1,
+      "analyticalLower": 1
+    }
+  ],
+  "virtualSecondOrderScalarCoefficient": 1.375,
+  "perturbation": {
+    "Lambda": 100,
+    "g": 0.01,
+    "Bnorm": 21,
+    "eb": 0.01,
+    "exitNorm2": 0.00055,
+    "vnorm": 0.11,
+    "schur": 0.000006972616632860041,
+    "scalar": -0.0000013750000000000002,
+    "scalarResidual": 3.681541582150102e-7,
+    "priorCodeBandGap": 19.0569,
+    "priorMinimumLevelSpacing": 0.000031436
+  }
+}

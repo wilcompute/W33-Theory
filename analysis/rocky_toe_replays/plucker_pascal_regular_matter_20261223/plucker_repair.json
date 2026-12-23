@@ -1,0 +1,498 @@
+[
+  {
+    "spin": 1,
+    "quotient_dimension": 3,
+    "plucker_constant_generators": 3,
+    "original_constant_generators": 3,
+    "missing": 0,
+    "union": 3,
+    "G": [
+      [
+        "pz"
+      ],
+      [
+        "py"
+      ],
+      [
+        "px"
+      ]
+    ],
+    "H": [
+      [
+        "0",
+        "-px",
+        "py"
+      ],
+      [
+        "px",
+        "0",
+        "-pz"
+      ],
+      [
+        "-py",
+        "pz",
+        "0"
+      ]
+    ],
+    "periods": [
+      {
+        "m": 1,
+        "sites": 15,
+        "n": 45,
+        "rank_H": 28,
+        "rank_G": 14,
+        "k": 3
+      },
+      {
+        "m": 3,
+        "sites": 405,
+        "n": 1215,
+        "rank_H": 808,
+        "rank_G": 404,
+        "k": 3
+      }
+    ]
+  },
+  {
+    "spin": 2,
+    "quotient_dimension": 5,
+    "plucker_constant_generators": 5,
+    "original_constant_generators": 5,
+    "missing": 0,
+    "union": 5,
+    "G": [
+      [
+        "py",
+        "pz",
+        "0"
+      ],
+      [
+        "-pz",
+        "py",
+        "0"
+      ],
+      [
+        "px",
+        "0",
+        "pz"
+      ],
+      [
+        "0",
+        "px",
+        "py"
+      ],
+      [
+        "-pz",
+        "0",
+        "px"
+      ]
+    ],
+    "H": [
+      [
+        "0",
+        "-px**3 - px*pz**2",
+        "-px**2*pz - py**2*pz",
+        "px**2*py + py*pz**2",
+        "-px*py**2 + px*pz**2"
+      ],
+      [
+        "px**3 + px*pz**2",
+        "0",
+        "-px**2*py + py*pz**2",
+        "-px**2*pz - pz**3",
+        "-px*py*pz"
+      ],
+      [
+        "px**2*pz + py**2*pz",
+        "px**2*py - py*pz**2",
+        "0",
+        "-px*py**2 - px*pz**2",
+        "py**3 + py*pz**2"
+      ],
+      [
+        "-px**2*py - py*pz**2",
+        "px**2*pz + pz**3",
+        "px*py**2 + px*pz**2",
+        "0",
+        "-py**2*pz - pz**3"
+      ],
+      [
+        "px*py**2 - px*pz**2",
+        "px*py*pz",
+        "-py**3 - py*pz**2",
+        "py**2*pz + pz**3",
+        "0"
+      ]
+    ],
+    "periods": [
+      {
+        "m": 1,
+        "sites": 15,
+        "n": 75,
+        "rank_H": 24,
+        "rank_G": 42,
+        "k": 9
+      },
+      {
+        "m": 3,
+        "sites": 405,
+        "n": 2025,
+        "rank_H": 790,
+        "rank_G": 1205,
+        "k": 30
+      }
+    ]
+  },
+  {
+    "spin": 3,
+    "quotient_dimension": 7,
+    "plucker_constant_generators": 7,
+    "original_constant_generators": 3,
+    "missing": 4,
+    "union": 7,
+    "G": [
+      [
+        "py",
+        "pz",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-pz",
+        "py",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "px",
+        "0",
+        "py",
+        "pz",
+        "0"
+      ],
+      [
+        "0",
+        "px",
+        "-pz",
+        "py",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "px",
+        "0",
+        "pz"
+      ],
+      [
+        "-pz",
+        "0",
+        "0",
+        "px",
+        "py"
+      ],
+      [
+        "0",
+        "0",
+        "-pz",
+        "0",
+        "px"
+      ]
+    ],
+    "H": [
+      [
+        "0",
+        "-px**5 + px**3*pz**2 - px*pz**4",
+        "-px**4*pz - px**2*py**2*pz - px**2*pz**3 - py**2*pz**3",
+        "px**4*py - px**2*py*pz**2 + py*pz**4",
+        "-px**3*py*pz - px*py**3*pz",
+        "-px**3*py**2 + px**3*pz**2 - px*py**2*pz**2 + px*pz**4",
+        "px**2*py**3 - py**3*pz**2 - py*pz**4"
+      ],
+      [
+        "px**5 - px**3*pz**2 + px*pz**4",
+        "0",
+        "-px**4*py + py*pz**4",
+        "-px**4*pz + px**2*pz**3 - pz**5",
+        "px**3*py**2 - px**3*pz**2 - px*pz**4",
+        "-px**3*py*pz - px*py*pz**3",
+        "px**2*pz**3 + py**2*pz**3 + pz**5"
+      ],
+      [
+        "px**4*pz + px**2*py**2*pz + px**2*pz**3 + py**2*pz**3",
+        "px**4*py - py*pz**4",
+        "0",
+        "-px**3*py**2 - px**3*pz**2 - px*py**2*pz**2 - px*pz**4",
+        "-px**2*py**2*pz - px**2*pz**3 - py**4*pz - py**2*pz**3",
+        "px**2*py**3 + px**2*py*pz**2 + py**3*pz**2 + py*pz**4",
+        "-px*py**4 + px*pz**4"
+      ],
+      [
+        "-px**4*py + px**2*py*pz**2 - py*pz**4",
+        "px**4*pz - px**2*pz**3 + pz**5",
+        "px**3*py**2 + px**3*pz**2 + px*py**2*pz**2 + px*pz**4",
+        "0",
+        "-px**2*py**3 - px**2*py*pz**2 + py**3*pz**2 + py*pz**4",
+        "-px**2*py**2*pz - px**2*pz**3 - py**2*pz**3 - pz**5",
+        "-px*py**3*pz - px*py*pz**3"
+      ],
+      [
+        "px**3*py*pz + px*py**3*pz",
+        "-px**3*py**2 + px**3*pz**2 + px*pz**4",
+        "px**2*py**2*pz + px**2*pz**3 + py**4*pz + py**2*pz**3",
+        "px**2*py**3 + px**2*py*pz**2 - py**3*pz**2 - py*pz**4",
+        "0",
+        "-px*py**4 + px*py**2*pz**2 - px*pz**4",
+        "py**5 - py**3*pz**2 + py*pz**4"
+      ],
+      [
+        "px**3*py**2 - px**3*pz**2 + px*py**2*pz**2 - px*pz**4",
+        "px**3*py*pz + px*py*pz**3",
+        "-px**2*py**3 - px**2*py*pz**2 - py**3*pz**2 - py*pz**4",
+        "px**2*py**2*pz + px**2*pz**3 + py**2*pz**3 + pz**5",
+        "px*py**4 - px*py**2*pz**2 + px*pz**4",
+        "0",
+        "-py**4*pz + py**2*pz**3 - pz**5"
+      ],
+      [
+        "-px**2*py**3 + py**3*pz**2 + py*pz**4",
+        "-px**2*pz**3 - py**2*pz**3 - pz**5",
+        "px*py**4 - px*pz**4",
+        "px*py**3*pz + px*py*pz**3",
+        "-py**5 + py**3*pz**2 - py*pz**4",
+        "py**4*pz - py**2*pz**3 + pz**5",
+        "0"
+      ]
+    ],
+    "periods": [
+      {
+        "m": 1,
+        "sites": 15,
+        "n": 105,
+        "rank_H": 24,
+        "rank_G": 70,
+        "k": 11
+      },
+      {
+        "m": 3,
+        "sites": 405,
+        "n": 2835,
+        "rank_H": 756,
+        "rank_G": 1998,
+        "k": 81
+      }
+    ]
+  },
+  {
+    "spin": 4,
+    "quotient_dimension": 9,
+    "plucker_constant_generators": 9,
+    "original_constant_generators": 9,
+    "missing": 0,
+    "union": 9,
+    "G": [
+      [
+        "py",
+        "pz",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-pz",
+        "py",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "px",
+        "0",
+        "py",
+        "pz",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "px",
+        "-pz",
+        "py",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "px",
+        "0",
+        "py",
+        "pz",
+        "0"
+      ],
+      [
+        "-pz",
+        "0",
+        "0",
+        "px",
+        "-pz",
+        "py",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "px",
+        "0",
+        "pz"
+      ],
+      [
+        "0",
+        "0",
+        "-pz",
+        "0",
+        "0",
+        "px",
+        "py"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-pz",
+        "0",
+        "px"
+      ]
+    ],
+    "H": [
+      [
+        "0",
+        "-px**7 - px*pz**6",
+        "-px**6*pz - px**4*py**2*pz + px**4*pz**3 + px**2*py**2*pz**3 - px**2*pz**5 - py**2*pz**5",
+        "px**6*py + py*pz**6",
+        "-px**5*py*pz - px**3*py**3*pz - px**3*py*pz**3 - px*py**3*pz**3",
+        "-px**5*py**2 + px**5*pz**2 + px**3*py**2*pz**2 - px**3*pz**4 - px*py**2*pz**4 + px*pz**6",
+        "px**4*pz**3 - px**2*py**2*pz**3 + px**2*pz**5 + py**4*pz**3 + py**2*pz**5",
+        "px**4*py**3 - px**2*py*pz**4 - py**3*pz**4 - py*pz**6",
+        "-px**3*py**4 - px**3*pz**4 - px*py**2*pz**4 - px*pz**6"
+      ],
+      [
+        "px**7 + px*pz**6",
+        "0",
+        "-px**6*py - px**4*py*pz**2 + px**2*py*pz**4 + py*pz**6",
+        "-px**6*pz - pz**7",
+        "px**5*py**2 - px**5*pz**2 + px**3*py**2*pz**2 + px**3*pz**4 - px*pz**6",
+        "-px**5*py*pz + px**3*py*pz**3 - px*py*pz**5",
+        "-px**4*py**3 - px**2*py*pz**4 - py**3*pz**4 - py*pz**6",
+        "px**4*pz**3 + px**2*py**2*pz**3 - px**2*pz**5 + py**2*pz**5 + pz**7",
+        "px**3*py**3*pz - px**3*py*pz**3 - px*py**3*pz**3 - px*py*pz**5"
+      ],
+      [
+        "px**6*pz + px**4*py**2*pz - px**4*pz**3 - px**2*py**2*pz**3 + px**2*pz**5 + py**2*pz**5",
+        "px**6*py + px**4*py*pz**2 - px**2*py*pz**4 - py*pz**6",
+        "0",
+        "-px**5*py**2 - px**5*pz**2 + px**3*py**2*pz**2 + px**3*pz**4 - px*py**2*pz**4 - px*pz**6",
+        "-px**4*py**2*pz - px**4*pz**3 - px**2*py**4*pz + px**2*py**2*pz**3 - px**2*pz**5 - py**4*pz**3 - py**2*pz**5",
+        "px**4*py**3 + px**4*py*pz**2 - px**2*py**3*pz**2 - px**2*py*pz**4 + py**3*pz**4 + py*pz**6",
+        "-px**3*py**3*pz - px**3*py*pz**3 - px*py**5*pz - px*py**3*pz**3",
+        "-px**3*py**4 + px**3*pz**4 - px*py**4*pz**2 + px*pz**6",
+        "px**2*py**5 + px**2*py**3*pz**2 - py**5*pz**2 + py**3*pz**4 - py*pz**6"
+      ],
+      [
+        "-px**6*py - py*pz**6",
+        "px**6*pz + pz**7",
+        "px**5*py**2 + px**5*pz**2 - px**3*py**2*pz**2 - px**3*pz**4 + px*py**2*pz**4 + px*pz**6",
+        "0",
+        "-px**4*py**3 - px**4*py*pz**2 + py**3*pz**4 + py*pz**6",
+        "-px**4*py**2*pz - px**4*pz**3 + px**2*py**2*pz**3 + px**2*pz**5 - py**2*pz**5 - pz**7",
+        "px**3*py**4 - px**3*pz**4 - px*py**2*pz**4 - px*pz**6",
+        "-px**3*py**3*pz - px**3*py*pz**3 - px*py**3*pz**3 - px*py*pz**5",
+        "px**2*py**2*pz**3 + px**2*pz**5 + py**4*pz**3 - py**2*pz**5 + pz**7"
+      ],
+      [
+        "px**5*py*pz + px**3*py**3*pz + px**3*py*pz**3 + px*py**3*pz**3",
+        "-px**5*py**2 + px**5*pz**2 - px**3*py**2*pz**2 - px**3*pz**4 + px*pz**6",
+        "px**4*py**2*pz + px**4*pz**3 + px**2*py**4*pz - px**2*py**2*pz**3 + px**2*pz**5 + py**4*pz**3 + py**2*pz**5",
+        "px**4*py**3 + px**4*py*pz**2 - py**3*pz**4 - py*pz**6",
+        "0",
+        "-px**3*py**4 + px**3*py**2*pz**2 - px**3*pz**4 - px*py**4*pz**2 + px*py**2*pz**4 - px*pz**6",
+        "-px**2*py**4*pz + px**2*py**2*pz**3 - px**2*pz**5 - py**6*pz + py**4*pz**3 - py**2*pz**5",
+        "px**2*py**5 - px**2*py**3*pz**2 + px**2*py*pz**4 + py**5*pz**2 - py**3*pz**4 + py*pz**6",
+        "-px*py**6 - px*py**4*pz**2 + px*py**2*pz**4 + px*pz**6"
+      ],
+      [
+        "px**5*py**2 - px**5*pz**2 - px**3*py**2*pz**2 + px**3*pz**4 + px*py**2*pz**4 - px*pz**6",
+        "px**5*py*pz - px**3*py*pz**3 + px*py*pz**5",
+        "-px**4*py**3 - px**4*py*pz**2 + px**2*py**3*pz**2 + px**2*py*pz**4 - py**3*pz**4 - py*pz**6",
+        "px**4*py**2*pz + px**4*pz**3 - px**2*py**2*pz**3 - px**2*pz**5 + py**2*pz**5 + pz**7",
+        "px**3*py**4 - px**3*py**2*pz**2 + px**3*pz**4 + px*py**4*pz**2 - px*py**2*pz**4 + px*pz**6",
+        "0",
+        "-px**2*py**5 + px**2*py**3*pz**2 - px**2*py*pz**4 + py**5*pz**2 - py**3*pz**4 + py*pz**6",
+        "-px**2*py**4*pz + px**2*py**2*pz**3 - px**2*pz**5 - py**4*pz**3 + py**2*pz**5 - pz**7",
+        "-px*py**5*pz + px*py**3*pz**3 - px*py*pz**5"
+      ],
+      [
+        "-px**4*pz**3 + px**2*py**2*pz**3 - px**2*pz**5 - py**4*pz**3 - py**2*pz**5",
+        "px**4*py**3 + px**2*py*pz**4 + py**3*pz**4 + py*pz**6",
+        "px**3*py**3*pz + px**3*py*pz**3 + px*py**5*pz + px*py**3*pz**3",
+        "-px**3*py**4 + px**3*pz**4 + px*py**2*pz**4 + px*pz**6",
+        "px**2*py**4*pz - px**2*py**2*pz**3 + px**2*pz**5 + py**6*pz - py**4*pz**3 + py**2*pz**5",
+        "px**2*py**5 - px**2*py**3*pz**2 + px**2*py*pz**4 - py**5*pz**2 + py**3*pz**4 - py*pz**6",
+        "0",
+        "-px*py**6 - px*pz**6",
+        "py**7 + py*pz**6"
+      ],
+      [
+        "-px**4*py**3 + px**2*py*pz**4 + py**3*pz**4 + py*pz**6",
+        "-px**4*pz**3 - px**2*py**2*pz**3 + px**2*pz**5 - py**2*pz**5 - pz**7",
+        "px**3*py**4 - px**3*pz**4 + px*py**4*pz**2 - px*pz**6",
+        "px**3*py**3*pz + px**3*py*pz**3 + px*py**3*pz**3 + px*py*pz**5",
+        "-px**2*py**5 + px**2*py**3*pz**2 - px**2*py*pz**4 - py**5*pz**2 + py**3*pz**4 - py*pz**6",
+        "px**2*py**4*pz - px**2*py**2*pz**3 + px**2*pz**5 + py**4*pz**3 - py**2*pz**5 + pz**7",
+        "px*py**6 + px*pz**6",
+        "0",
+        "-py**6*pz - pz**7"
+      ],
+      [
+        "px**3*py**4 + px**3*pz**4 + px*py**2*pz**4 + px*pz**6",
+        "-px**3*py**3*pz + px**3*py*pz**3 + px*py**3*pz**3 + px*py*pz**5",
+        "-px**2*py**5 - px**2*py**3*pz**2 + py**5*pz**2 - py**3*pz**4 + py*pz**6",
+        "-px**2*py**2*pz**3 - px**2*pz**5 - py**4*pz**3 + py**2*pz**5 - pz**7",
+        "px*py**6 + px*py**4*pz**2 - px*py**2*pz**4 - px*pz**6",
+        "px*py**5*pz - px*py**3*pz**3 + px*py*pz**5",
+        "-py**7 - py*pz**6",
+        "py**6*pz + pz**7",
+        "0"
+      ]
+    ],
+    "periods": [
+      {
+        "m": 1,
+        "sites": 15,
+        "n": 135,
+        "rank_H": 24,
+        "rank_G": 98,
+        "k": 13
+      },
+      {
+        "m": 3,
+        "sites": 405,
+        "n": 3645,
+        "rank_H": 720,
+        "rank_G": 2790,
+        "k": 135
+      }
+    ]
+  }
+]

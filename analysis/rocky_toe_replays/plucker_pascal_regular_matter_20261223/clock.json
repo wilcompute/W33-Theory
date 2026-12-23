@@ -1,0 +1,251 @@
+{
+  "orientationCycleRank": 4957,
+  "rankHist": {
+    "4": 840,
+    "6": 840,
+    "8": 2940,
+    "10": 2940,
+    "12": 3192
+  },
+  "cycleHist": {
+    "4": 840,
+    "6": 0,
+    "8": 4200,
+    "10": 0,
+    "12": 4284
+  },
+  "shortestCandidateCount": 4957,
+  "rankAfterShortest": 3682,
+  "addShortest": {
+    "14": 213,
+    "16": 72,
+    "18": 149,
+    "20": 12,
+    "24": 44
+  },
+  "addFund": {
+    "14": 27,
+    "16": 12,
+    "18": 55,
+    "20": 40,
+    "22": 50,
+    "24": 54,
+    "26": 60,
+    "28": 84,
+    "30": 102,
+    "32": 117,
+    "34": 145,
+    "36": 137,
+    "38": 130,
+    "40": 92,
+    "42": 85,
+    "44": 50,
+    "46": 26,
+    "48": 9
+  },
+  "maxFundamentalLength": 54,
+  "lower": 0.0008094445287492488,
+  "ring": [
+    {
+      "L": 3,
+      "localJ": 9,
+      "localStiffness": 0.7199013280378048,
+      "commonJ": 49284,
+      "commonStiffness": 5454.638160440836
+    },
+    {
+      "L": 4,
+      "localJ": 16,
+      "localStiffness": 0.7071626899385998,
+      "commonJ": 49284,
+      "commonStiffness": 3063.501560309438
+    },
+    {
+      "L": 5,
+      "localJ": 25,
+      "localStiffness": 0.7013340048775976,
+      "commonJ": 49284,
+      "commonStiffness": 1957.69529727045
+    },
+    {
+      "L": 7,
+      "localJ": 49,
+      "localStiffness": 0.6962925656471451,
+      "commonJ": 49284,
+      "commonStiffness": 995.871265039033
+    },
+    {
+      "L": 8,
+      "localJ": 64,
+      "localStiffness": 0.6950664700021816,
+      "commonJ": 49284,
+      "commonStiffness": 761.3435535488031
+    },
+    {
+      "L": 9,
+      "localJ": 81,
+      "localStiffness": 0.6942269255745306,
+      "commonJ": 49284,
+      "commonStiffness": 600.6730774336105
+    },
+    {
+      "L": 12,
+      "localJ": 144,
+      "localStiffness": 0.6928460235770721,
+      "commonJ": 49284,
+      "commonStiffness": 336.39546088271663
+    },
+    {
+      "L": 14,
+      "localJ": 196,
+      "localStiffness": 0.6923755196691402,
+      "commonJ": 49284,
+      "commonStiffness": 246.42330160372893
+    },
+    {
+      "L": 21,
+      "localJ": 441,
+      "localStiffness": 0.6916521949973667,
+      "commonJ": 49284,
+      "commonStiffness": 108.39730500119117
+    },
+    {
+      "L": 55,
+      "localJ": 3025,
+      "localStiffness": 0.6911582622864525,
+      "commonJ": 49284,
+      "commonStiffness": 15.010162118470312
+    },
+    {
+      "L": 100,
+      "localJ": 10000,
+      "localStiffness": 0.6910994847113254,
+      "commonJ": 49284,
+      "commonStiffness": 4.22614680365361
+    },
+    {
+      "L": 222,
+      "localJ": 49284,
+      "localStiffness": 0.6910791666794897,
+      "commonJ": 49284,
+      "commonStiffness": 0.6910791666794897
+    },
+    {
+      "L": 1000,
+      "localJ": 1000000,
+      "localStiffness": 0.6910742495682577,
+      "commonJ": 49284,
+      "commonStiffness": 0.004551838508888304
+    }
+  ],
+  "rotor": [
+    {
+      "L": 5,
+      "q": 3,
+      "UoverK": 0.00038285088808158815,
+      "trialUpper": 0.08888888888888892,
+      "classicalMinLower": 0.17777777777777778,
+      "fluxGapLower": 0.08888888888888886,
+      "harmonicGap": 0.02300188937252053
+    },
+    {
+      "L": 5,
+      "q": 63,
+      "UoverK": 1.968577331881202e-9,
+      "trialUpper": 0.0002015621063240111,
+      "classicalMinLower": 0.00040312421264802217,
+      "fluxGapLower": 0.00020156210632401106,
+      "harmonicGap": 0.000052158479302767625
+    },
+    {
+      "L": 9,
+      "q": 3,
+      "UoverK": 0.00002954096358654229,
+      "trialUpper": 0.049382716049382734,
+      "classicalMinLower": 0.09876543209876543,
+      "fluxGapLower": 0.04938271604938269,
+      "harmonicGap": 0.003717868364181683
+    },
+    {
+      "L": 9,
+      "q": 63,
+      "UoverK": 1.5189639906490753e-10,
+      "trialUpper": 0.00011197894795778396,
+      "classicalMinLower": 0.00022395789591556789,
+      "fluxGapLower": 0.00011197894795778393,
+      "harmonicGap": 0.000008430540508348486
+    },
+    {
+      "L": 12,
+      "q": 3,
+      "UoverK": 0.000008789047017483656,
+      "trialUpper": 0.03703703703703704,
+      "classicalMinLower": 0.07407407407407407,
+      "fluxGapLower": 0.03703703703703703,
+      "harmonicGap": 0.0015346068065057944
+    },
+    {
+      "L": 12,
+      "q": 63,
+      "UoverK": 4.519231707716257e-11,
+      "trialUpper": 0.00008398421096833796,
+      "classicalMinLower": 0.0001679684219366759,
+      "fluxGapLower": 0.00008398421096833793,
+      "harmonicGap": 0.00000347983402835781
+    },
+    {
+      "L": 21,
+      "q": 3,
+      "UoverK": 8.681426033596097e-7,
+      "trialUpper": 0.021164021164021163,
+      "classicalMinLower": 0.042328042328042326,
+      "fluxGapLower": 0.021164021164021163,
+      "harmonicGap": 0.00027773779017189137
+    },
+    {
+      "L": 21,
+      "q": 63,
+      "UoverK": 4.4638941766013626e-12,
+      "trialUpper": 0.000047990977696193116,
+      "classicalMinLower": 0.00009598195539238623,
+      "fluxGapLower": 0.000047990977696193116,
+      "harmonicGap": 6.297909074192548e-7
+    },
+    {
+      "L": 55,
+      "q": 3,
+      "UoverK": 1.7361080528362772e-8,
+      "trialUpper": 0.00808080808080808,
+      "classicalMinLower": 0.01616161616161616,
+      "fluxGapLower": 0.00808080808080808,
+      "harmonicGap": 0.000015044209352372115
+    },
+    {
+      "L": 55,
+      "q": 63,
+      "UoverK": 8.926877447340751e-14,
+      "trialUpper": 0.00001832382784763737,
+      "classicalMinLower": 0.000036647655695274745,
+      "fluxGapLower": 0.000018323827847637376,
+      "harmonicGap": 3.4113853406739484e-8
+    },
+    {
+      "L": 222,
+      "q": 3,
+      "UoverK": 6.362080411015862e-11,
+      "trialUpper": 0.002002002002002002,
+      "classicalMinLower": 0.004004004004004004,
+      "fluxGapLower": 0.002002002002002002,
+      "harmonicGap": 2.257417957435986e-7
+    },
+    {
+      "L": 222,
+      "q": 63,
+      "UoverK": 3.2713120618548147e-16,
+      "trialUpper": 0.00000453968707936962,
+      "classicalMinLower": 0.000009079374158739238,
+      "fluxGapLower": 0.000004539687079369618,
+      "harmonicGap": 5.118861581487497e-10
+    }
+  ]
+}

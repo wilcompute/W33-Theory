@@ -1,0 +1,246 @@
+{
+  "checks": 100,
+  "explicit_tetrahedral_composition_checks": 12,
+  "examples": [
+    {
+      "spin": 1,
+      "hilbert": [
+        1
+      ],
+      "pascal_row": 3,
+      "charge_dimension": 1,
+      "stable_k": 3
+    },
+    {
+      "spin": 2,
+      "hilbert": [
+        3,
+        4,
+        3
+      ],
+      "pascal_row": 5,
+      "charge_dimension": 10,
+      "stable_k": 30
+    },
+    {
+      "spin": 3,
+      "hilbert": [
+        5,
+        8,
+        9,
+        8,
+        5
+      ],
+      "pascal_row": 7,
+      "charge_dimension": 35,
+      "stable_k": 105
+    },
+    {
+      "spin": 4,
+      "hilbert": [
+        7,
+        12,
+        15,
+        16,
+        15,
+        12,
+        7
+      ],
+      "pascal_row": 9,
+      "charge_dimension": 84,
+      "stable_k": 252
+    },
+    {
+      "spin": 5,
+      "hilbert": [
+        9,
+        16,
+        21,
+        24,
+        25,
+        24,
+        21,
+        16,
+        9
+      ],
+      "pascal_row": 11,
+      "charge_dimension": 165,
+      "stable_k": 495
+    },
+    {
+      "spin": 6,
+      "hilbert": [
+        11,
+        20,
+        27,
+        32,
+        35,
+        36,
+        35,
+        32,
+        27,
+        20,
+        11
+      ],
+      "pascal_row": 13,
+      "charge_dimension": 286,
+      "stable_k": 858
+    },
+    {
+      "spin": 7,
+      "hilbert": [
+        13,
+        24,
+        33,
+        40,
+        45,
+        48,
+        49,
+        48,
+        45,
+        40,
+        33,
+        24,
+        13
+      ],
+      "pascal_row": 15,
+      "charge_dimension": 455,
+      "stable_k": 1365
+    },
+    {
+      "spin": 8,
+      "hilbert": [
+        15,
+        28,
+        39,
+        48,
+        55,
+        60,
+        63,
+        64,
+        63,
+        60,
+        55,
+        48,
+        39,
+        28,
+        15
+      ],
+      "pascal_row": 17,
+      "charge_dimension": 680,
+      "stable_k": 2040
+    },
+    {
+      "spin": 9,
+      "hilbert": [
+        17,
+        32,
+        45,
+        56,
+        65,
+        72,
+        77,
+        80,
+        81,
+        80,
+        77,
+        72,
+        65,
+        56,
+        45,
+        32,
+        17
+      ],
+      "pascal_row": 19,
+      "charge_dimension": 969,
+      "stable_k": 2907
+    },
+    {
+      "spin": 10,
+      "hilbert": [
+        19,
+        36,
+        51,
+        64,
+        75,
+        84,
+        91,
+        96,
+        99,
+        100,
+        99,
+        96,
+        91,
+        84,
+        75,
+        64,
+        51,
+        36,
+        19
+      ],
+      "pascal_row": 21,
+      "charge_dimension": 1330,
+      "stable_k": 3990
+    },
+    {
+      "spin": 11,
+      "hilbert": [
+        21,
+        40,
+        57,
+        72,
+        85,
+        96,
+        105,
+        112,
+        117,
+        120,
+        121,
+        120,
+        117,
+        112,
+        105,
+        96,
+        85,
+        72,
+        57,
+        40,
+        21
+      ],
+      "pascal_row": 23,
+      "charge_dimension": 1771,
+      "stable_k": 5313
+    },
+    {
+      "spin": 12,
+      "hilbert": [
+        23,
+        44,
+        63,
+        80,
+        95,
+        108,
+        119,
+        128,
+        135,
+        140,
+        143,
+        144,
+        143,
+        140,
+        135,
+        128,
+        119,
+        108,
+        95,
+        80,
+        63,
+        44,
+        23
+      ],
+      "pascal_row": 25,
+      "charge_dimension": 2300,
+      "stable_k": 6900
+    }
+  ]
+}

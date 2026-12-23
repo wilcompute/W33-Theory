@@ -1,0 +1,95 @@
+{
+  "native": [
+    {
+      "m": 1,
+      "sites": 15,
+      "faces": 45,
+      "ranks": {
+        "2": [
+          28,
+          14
+        ],
+        "3": [
+          28,
+          14
+        ],
+        "5": [
+          28,
+          14
+        ],
+        "7": [
+          28,
+          14
+        ]
+      },
+      "pair_paths": 105,
+      "max_distance": 2,
+      "path_hist": {
+        "1": 45,
+        "2": 60
+      },
+      "endpoint_energy_equal_J": 2,
+      "mobile": {
+        "two_charge_basis": 210,
+        "transition_count": 2340,
+        "max_adjacency_eigenvalue": 11.24700327197392,
+        "min_energy": 1.437649836401304,
+        "rigorous_lower": 1.4,
+        "hopping": 0.05
+      }
+    },
+    {
+      "m": 2,
+      "sites": 120,
+      "faces": 360,
+      "ranks": {
+        "2": [
+          238,
+          119
+        ],
+        "3": [
+          238,
+          119
+        ],
+        "5": [
+          238,
+          119
+        ],
+        "7": [
+          238,
+          119
+        ]
+      },
+      "pair_paths": 7140,
+      "max_distance": 6,
+      "path_hist": {
+        "1": 360,
+        "2": 1080,
+        "3": 1920,
+        "4": 2100,
+        "5": 1320,
+        "6": 360
+      },
+      "endpoint_energy_equal_J": 2,
+      "mobile": {
+        "two_charge_basis": 14280,
+        "transition_count": 169920,
+        "max_adjacency_eigenvalue": 11.921408983813969,
+        "min_energy": 1.4039295508093015,
+        "rigorous_lower": 1.4,
+        "hopping": 0.05
+      }
+    }
+  ],
+  "stueckelberg_identities": 2100,
+  "relative_character_checks": 170064,
+  "integer_charge_hop_checks": 1200,
+  "residue_channels": {
+    "sparse": 27356,
+    "all_small": 22050
+  },
+  "T3_deg_exponent_q": {
+    "sparse": 82068,
+    "all_small": 66150
+  }
+}
