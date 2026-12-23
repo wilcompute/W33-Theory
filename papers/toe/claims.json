@@ -101,7 +101,7 @@
   "id": "F7",
   "claim": "The coupling of the up-type partners may equal the gauge coupling at $3\\times10^{16}\\GeV$; then both steps are measured",
   "status": "fit",
-  "evidence": "research/flavour_check/gauge_xu.json",
+  "evidence": "research/flavour_check/two_loop.json",
   "kill": "a top mass input that moves $x_u$ away from $0.54$--$0.55$"
  },
  {
@@ -176,9 +176,9 @@
  },
  {
   "id": "M10",
-  "claim": "One driving field with a discrete symmetry forces two nearly equal steps, of any size",
+  "claim": "One driving field with a discrete symmetry forces two nearly equal steps, of any size; its simple form fails for the down-type partners",
   "status": "conditional",
-  "evidence": "data/toe_pass13102_ideas.json",
+  "evidence": "data/toe_pass13103_ideas.json",
   "kill": "two steps that differ by much more than one unit"
  },
  {
