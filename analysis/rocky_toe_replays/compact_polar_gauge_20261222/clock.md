@@ -1,0 +1,38 @@
+# Reusable work reservoirs: synchronization has a coherence lifetime
+2026-12-22. Follow-up to [polar gauge compactification clock](https://github.com/wilcompute/W33-Theory/blob/master/analysis/rocky_toe_replays/polar_gauge_compactification_20261222/clock.md). That packet proved additive energy cannot conserve the receipt gate S and supplied a one-use translation battery. Here we extend it to many fresh clock pairs, a physical unary reservoir, an autonomous finite history implementation, and a work-free relational encoding. Literature context: [Åberg's catalytic coherence](https://arxiv.org/abs/1304.1060), [Vaccaro, Croke and Barnett's repeated-use critique](https://arxiv.org/abs/1804.05154), [Malabarba, Short and Kammerlander, clock-driven thermal engines](https://doi.org/10.1088/1367-2630/17/4/045027). The distinction between marginal and global accuracy is established; the specific three-valued work random walk, constants, and complementary receipt encoding are project-specific calculations, not a rediscovery of catalytic-coherence theory.
+
+## 1. Exact many-use fidelity
+As before, d=4, principal clock momenta p,q and receipt h map by S(p,q,h)=(p+h,q-h,q) mod d; w=(P+Q-p-q)/d. The battery translates by -w on its true integer energy ladder with spacing 2π. Use m independently prepared time-basis clock pairs with fresh zero-time receipts. For each use the squared magnitudes of the three momentum labels are uniform, so w has probabilities ±1 each 5/32 and 0 with 11/16. Write P_m for the m-fold convolution and T for one battery translation, using enough buffer to avoid all boundaries. In the joint final pure state each basis history carries battery T^(−sum w)β. Projecting all clock systems onto their product ideal target cancels all input phases exactly, leaving battery vector Σ_k P_m(k)T^kβ. Thus
+F_m = ||Σ_k P_m(k) T^k β||²
+= ∫_{−π}^{π}|β̂(θ)|²(11/16+(5/16)cosθ)^(2m) dθ/(2π)
+= Σ_s P_{2m}(s)⟨β|T^s|β⟩.
+Here F denotes pure-state target overlap, not its square root. The one-use fidelity equals the previously calculated value. Each individual output retains precisely F_1 even after many uses, because averaging all other orthogonal output labels leaves inner products of two translates unchanged. However all clocks jointly see the same unknown phase distribution |β̂|², retaining correlations: F_2>F_1² for finite support by strict Jensen. A marginal fidelity test therefore systematically misses the correlation channel.
+
+Finite support N implies |β̂|²≤N by Cauchy-Schwarz. Since 0<φ(θ)=11/16+5 cosθ/16≤1, with equality only at 0 modulo 2π,
+F_m ≤ min(1,N P_{2m}(0)).
+By the aperiodic local central limit theorem, P_{2m}(0)~1/√(4πmσ²), σ²=5/16. Consequently F_m→0 at fixed N; sustained fixed global accuracy requires N=Ω(√m). This is a statement for the supplied translation-lift model. For a sine battery on N consecutive levels, c1=cos(π/(N+1)), and 1−φ^(2m)≤2m(1−φ) gives
+1−F_m ≤ 2mσ²[1−cos(π/(N+1))] ≤ mσ²π²/(N+1)².
+Thus N=Θ(√m) suffices for any fixed target accuracy (buffer separately). Different correlated inputs may obey other scaling; a sequence of deterministic w=+1 inputs demands at least m work quanta irrespective of coherence. Ensemble mean work is zero, but its variance grows as (2π)²mσ² and the battery energy width increases. For typical random histories a buffer B bounds the exit probability by mσ²/B² by the martingale maximal inequality. Any finite shell-completed implementation differs from the infinite-padded one only on histories exiting its safe interval; comparing pure states gives a norm difference at most 2√P_exit. An exact worst-case finite implementation pads on both sides by m levels.
+
+Numerical convolution / independent Fourier quadrature (residual 1.23e-15):
+| Initial support N | F_1 | F_64 | F_1024 |
+|---:|---:|---:|---:|
+|8|0.96393235|0.41392193|0.11207198|
+|32|0.99719869|0.86581224|0.39055359|
+|128|0.99981513|0.98881362|0.86115387|
+
+## 2. Explicit spin reservoir and autonomous history-chain control
+Take L physical spins and encode battery rung b by |1^b 0^(L−b)>, b=0,…,L. Let n_0=1 and n_(L+1)=0 be fixed boundary sentinels. H_B=2π Σ_j n_j and the local directed transition operator
+T_+ = Σ_(j=1)^L n_(j−1) σ_j^+ (1−n_(j+1)), T_−=T_+†.
+On the unary wall subspace these raise/lower the wall by one (zero at the endpoints), and [H_B,T_±]=±2π T_±. The wall subspace is exactly invariant. Optionally penalize all reversed walls by J Σ(1−n_j)n_(j+1), zero on this subspace; each raising/lowering term has support at most three neighboring spins. This makes the work spectrum a collective occupation of elementary two-level cells, rather than an abstract rotor.
+
+For each fresh packet i define V_i=Σ_x |Sx><x|⊗T^(−w_x), with T^0=I and T^±1=T_±. The sum of local supported transitions commutes exactly with the additive clock+battery energy. V_i is a partial isometry at boundary rungs, a reversible translation-lift on all padded interior reachable states. Use a supplied controller position chain j=0,…,m with static interaction
+H_hist=Σ_(j=0)^(m−1) J_j (|j+1><j|⊗V_(j+1)+h.c.),
+J_j=g√((j+1)(m−j)).
+In the padded history subspace |j>⊗V_j…V_1|ψ> its exact matrix is 2g J_x for spin m/2; perfect transfer to m at π/(2g). The Hamiltonian is fixed in time, commutes with additive energy, and no external switching occurs during the process. Full Hamiltonian can include H_add; its free phases vanish at integer multiples of four time units under the d=4 choice. Choose g=π/(8r) with integer r scaling with m if the maximum hopping is bounded. Then endpoint time 4r=O(m), rather than allowing individual couplings to diverge. This is a supplied history program, not a thermal or native geometry-generated schedule; controller addressing fresh cells and reservoir couplings is nonlocal in the overall physical embedding, and exact autonomous halt/reuse or robust clock generation not established. The local battery itself is explicit and finite. All 263 tested unary encodings up to L=128 checked the unique active term and both directions. The history-chain analytic identity is not a circuit-level test.
+
+## 3. Exact work-free clock synchronization via complementary encodings
+Define E(p,q,h)=(d−1−p,d−1−q,−h mod d). On the dual-rail subspace |x>⊗|E(x)> the additive clock energy is constant: ε(2d−2), ε=2π/d. Define the second gate Sbar(p,q,h)=(p+h,q−h,q+1) mod d. Direct substitution gives Sbar E=E S for all x. Therefore (S⊗Sbar)|x,E(x)>=|Sx,E(Sx)> and it exactly preserves additive total clock energy on the complementary subspace, with no work battery. Sbar differs from S only by a fixed receipt offset. Both halves can be implemented by an energy-preserving unitary acting on that degenerate shell (extend as identity off the shell), or a constant self-adjoint logarithm on the shell. Checked every one of 4832 triples across d=2,3,4,5,8,16. This realizes synchronization of a *relationally encoded* clock without work exchange. Crucially, the common free physical tick on the encoded subspace acts as a global phase: these are not two independently ticking physical clocks, and the code alone does not supply physical time translation. An external relational measurement or energizing interaction can reintroduce the work/coherence issue. This identifies the exact encoding assumption under which the previous additive-energy no-go is evaded.
+
+## Replay
+Run node clock.js (standard JavaScript, no dependencies). The output reproduces convolution table, Fourier cross-check, dual-rail checks and wall checks. No full CI, hardware, geometry-derived scheduling, or physical proper-time law claimed. 
