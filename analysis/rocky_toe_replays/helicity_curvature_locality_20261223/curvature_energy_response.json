@@ -1,0 +1,226 @@
+[
+  {
+    "spin": 1,
+    "odd_filter_polynomial_on_axis": "m",
+    "even_projector_polynomial_on_axis": "m**2",
+    "minimal_odd_degree": 1,
+    "minimal_even_degree": 2,
+    "canonical_curvature_energy_ir_power": 0,
+    "local_curvature_static_susceptibility_ir_power": 0,
+    "local_curvature_positive_frequency_residue_ir_power": 1,
+    "min_local_energy_norm_for_unit_speed": [
+      {
+        "L": 8,
+        "lower_bound": 1.0
+      },
+      {
+        "L": 16,
+        "lower_bound": 1.0
+      },
+      {
+        "L": 32,
+        "lower_bound": 1.0
+      },
+      {
+        "L": 64,
+        "lower_bound": 1.0
+      },
+      {
+        "L": 256,
+        "lower_bound": 1.0
+      }
+    ]
+  },
+  {
+    "spin": 2,
+    "odd_filter_polynomial_on_axis": "m*(m - 1)*(m + 1)/6",
+    "even_projector_polynomial_on_axis": "m**2*(m - 1)*(m + 1)/12",
+    "minimal_odd_degree": 3,
+    "minimal_even_degree": 4,
+    "canonical_curvature_energy_ir_power": -2,
+    "local_curvature_static_susceptibility_ir_power": 2,
+    "local_curvature_positive_frequency_residue_ir_power": 3,
+    "min_local_energy_norm_for_unit_speed": [
+      {
+        "L": 8,
+        "lower_bound": 1.7071067811865475
+      },
+      {
+        "L": 16,
+        "lower_bound": 6.568535592272046
+      },
+      {
+        "L": 32,
+        "lower_bound": 26.021717229954362
+      },
+      {
+        "L": 64,
+        "lower_bound": 103.83626555797538
+      },
+      {
+        "L": 256,
+        "lower_bound": 1660.1296086394257
+      }
+    ]
+  },
+  {
+    "spin": 3,
+    "odd_filter_polynomial_on_axis": "m*(m - 2)*(m - 1)*(m + 1)*(m + 2)/120",
+    "even_projector_polynomial_on_axis": "m**2*(m - 2)*(m - 1)*(m + 1)*(m + 2)/360",
+    "minimal_odd_degree": 5,
+    "minimal_even_degree": 6,
+    "canonical_curvature_energy_ir_power": -4,
+    "local_curvature_static_susceptibility_ir_power": 4,
+    "local_curvature_positive_frequency_residue_ir_power": 5,
+    "min_local_energy_norm_for_unit_speed": [
+      {
+        "L": 8,
+        "lower_bound": 2.914213562373095
+      },
+      {
+        "L": 16,
+        "lower_bound": 43.14565982694469
+      },
+      {
+        "L": 32,
+        "lower_bound": 677.1297675957038
+      },
+      {
+        "L": 64,
+        "lower_bound": 10781.970045026386
+      },
+      {
+        "L": 256,
+        "lower_bound": 2756030.317481293
+      }
+    ]
+  },
+  {
+    "spin": 4,
+    "odd_filter_polynomial_on_axis": "m*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)/5040",
+    "even_projector_polynomial_on_axis": "m**2*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)/20160",
+    "minimal_odd_degree": 7,
+    "minimal_even_degree": 8,
+    "canonical_curvature_energy_ir_power": -6,
+    "local_curvature_static_susceptibility_ir_power": 6,
+    "local_curvature_positive_frequency_residue_ir_power": 7,
+    "min_local_energy_norm_for_unit_speed": [
+      {
+        "L": 8,
+        "lower_bound": 4.974873734152916
+      },
+      {
+        "L": 16,
+        "lower_bound": 283.40380222534833
+      },
+      {
+        "L": 32,
+        "lower_bound": 17620.07934036012
+      },
+      {
+        "L": 64,
+        "lower_bound": 1119559.5048334957
+      },
+      {
+        "L": 256,
+        "lower_bound": 4575367532.358611
+      }
+    ]
+  },
+  {
+    "spin": 5,
+    "odd_filter_polynomial_on_axis": "m*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)*(m + 4)/362880",
+    "even_projector_polynomial_on_axis": "m**2*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)*(m + 4)/1814400",
+    "minimal_odd_degree": 9,
+    "minimal_even_degree": 10,
+    "canonical_curvature_energy_ir_power": -8,
+    "local_curvature_static_susceptibility_ir_power": 8,
+    "local_curvature_positive_frequency_residue_ir_power": 9,
+    "min_local_energy_norm_for_unit_speed": [
+      {
+        "L": 8,
+        "lower_bound": 8.492640687119284
+      },
+      {
+        "L": 16,
+        "lower_bound": 1861.5479619024284
+      },
+      {
+        "L": 32,
+        "lower_bound": 458504.72216421185
+      },
+      {
+        "L": 64,
+        "lower_bound": 116250878.05184628
+      },
+      {
+        "L": 256,
+        "lower_bound": 7595703110876.036
+      }
+    ]
+  },
+  {
+    "spin": 6,
+    "odd_filter_polynomial_on_axis": "m*(m - 5)*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)/39916800",
+    "even_projector_polynomial_on_axis": "m**2*(m - 5)*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)/239500800",
+    "minimal_odd_degree": 11,
+    "minimal_even_degree": 12,
+    "canonical_curvature_energy_ir_power": -10,
+    "local_curvature_static_susceptibility_ir_power": 10,
+    "local_curvature_positive_frequency_residue_ir_power": 11,
+    "min_local_energy_norm_for_unit_speed": [
+      {
+        "L": 8,
+        "lower_bound": 14.497844507162108
+      },
+      {
+        "L": 16,
+        "lower_bound": 12227.644044477589
+      },
+      {
+        "L": 32,
+        "lower_bound": 11931080.22875591
+      },
+      {
+        "L": 64,
+        "lower_bound": 12071057044.739323
+      },
+      {
+        "L": 256,
+        "lower_bound": 1.2609851632799904e+16
+      }
+    ]
+  },
+  {
+    "spin": 7,
+    "odd_filter_polynomial_on_axis": "m*(m - 6)*(m - 5)*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)/6227020800",
+    "even_projector_polynomial_on_axis": "m**2*(m - 6)*(m - 5)*(m - 4)*(m - 3)*(m - 2)*(m - 1)*(m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)/43589145600",
+    "minimal_odd_degree": 13,
+    "minimal_even_degree": 14,
+    "canonical_curvature_energy_ir_power": -12,
+    "local_curvature_static_susceptibility_ir_power": 12,
+    "local_curvature_positive_frequency_residue_ir_power": 13,
+    "min_local_energy_norm_for_unit_speed": [
+      {
+        "L": 8,
+        "lower_bound": 24.749368670764575
+      },
+      {
+        "L": 16,
+        "lower_bound": 80317.71511578436
+      },
+      {
+        "L": 32,
+        "lower_bound": 310467195.9605855
+      },
+      {
+        "L": 64,
+        "lower_bound": 1253413484863.022
+      },
+      {
+        "L": 256,
+        "lower_bound": 2.093398805616133e+19
+      }
+    ]
+  }
+]

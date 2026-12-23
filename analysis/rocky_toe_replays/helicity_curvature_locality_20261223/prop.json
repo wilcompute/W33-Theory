@@ -1,0 +1,291 @@
+{
+  "data": [
+    {
+      "p": 2,
+      "q": 8,
+      "N": 96,
+      "edges": 192,
+      "diam": 8,
+      "minD": 2,
+      "maxD": 6,
+      "maxLoad": 1376,
+      "gapLower": 0.13953488372093023,
+      "gapRayleighUpper": 0.5108854182387361,
+      "gapResidual": 8.745627425773067e-16
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "N": 9,
+      "edges": 18,
+      "diam": 2,
+      "minD": 4,
+      "maxD": 4,
+      "maxLoad": 10,
+      "gapLower": 1.8,
+      "gapRayleighUpper": 3,
+      "gapResidual": 3.1463121132764933e-16
+    },
+    {
+      "p": 5,
+      "q": 5,
+      "N": 30,
+      "edges": 60,
+      "diam": 4,
+      "minD": 2,
+      "maxD": 7,
+      "maxLoad": 236,
+      "gapLower": 0.2542372881355932,
+      "gapRayleighUpper": 0.5552256669645299,
+      "gapResidual": 6.767467331101678e-16
+    },
+    {
+      "p": 19,
+      "q": 19,
+      "N": 380,
+      "edges": 760,
+      "diam": 18,
+      "minD": 2,
+      "maxD": 21,
+      "maxLoad": 46492,
+      "gapLower": 0.016346898391121054,
+      "gapRayleighUpper": 0.06864353850483361,
+      "gapResidual": 1.6713613354269323e-13
+    }
+  ],
+  "brightRows": [
+    {
+      "p": 5,
+      "Delta": 5,
+      "sign": 1,
+      "eig": 18,
+      "negativeEnergy": -2.5665512859349207,
+      "epsilonLower": 1.6846584384264909,
+      "epsilonUpper": 3.772001872658766,
+      "residual": 0
+    },
+    {
+      "p": 5,
+      "Delta": 5,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.3722813232690143,
+      "epsilonLower": 0.21699056602830194,
+      "epsilonUpper": 1,
+      "residual": 0
+    },
+    {
+      "p": 5,
+      "Delta": 10,
+      "sign": 1,
+      "eig": 18,
+      "negativeEnergy": -1.6000924277612412,
+      "epsilonLower": 1.18535277187245,
+      "epsilonUpper": 2.196152422706632,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "p": 5,
+      "Delta": 10,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.19615242270663186,
+      "epsilonLower": 0.14142842854284998,
+      "epsilonUpper": 0.31662479035539987,
+      "residual": 0
+    },
+    {
+      "p": 5,
+      "Delta": 20,
+      "sign": 1,
+      "eig": 18,
+      "negativeEnergy": -0.8704946630441315,
+      "epsilonLower": 0.7279220613578554,
+      "epsilonUpper": 1.0553851381374166,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "p": 5,
+      "Delta": 20,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.09950493836207794,
+      "epsilonLower": 0.08304597359457207,
+      "epsilonUpper": 0.12403840463596036,
+      "residual": 0
+    },
+    {
+      "p": 5,
+      "Delta": 100,
+      "sign": 1,
+      "eig": 18,
+      "negativeEnergy": -0.17974868901273766,
+      "epsilonLower": 0.1727898429823283,
+      "epsilonUpper": 0.18713521262703164,
+      "residual": 2.7755575615628914e-17
+    },
+    {
+      "p": 5,
+      "Delta": 100,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.019996001599200446,
+      "epsilonLower": 0.019227214559810298,
+      "epsilonUpper": 0.020828814171877014,
+      "residual": 0
+    },
+    {
+      "p": 19,
+      "Delta": 5,
+      "sign": 1,
+      "eig": 74,
+      "negativeEnergy": -6.586230240798159,
+      "epsilonLower": 5.2082439194738,
+      "epsilonUpper": 8.116843969807043,
+      "residual": 0
+    },
+    {
+      "p": 19,
+      "Delta": 5,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.3722813232690143,
+      "epsilonLower": 0.21699056602830194,
+      "epsilonUpper": 1,
+      "residual": 0
+    },
+    {
+      "p": 19,
+      "Delta": 10,
+      "sign": 1,
+      "eig": 74,
+      "negativeEnergy": -5.017417870480585,
+      "epsilonLower": 4.090536506409417,
+      "epsilonUpper": 6.110433579144298,
+      "residual": 0
+    },
+    {
+      "p": 19,
+      "Delta": 10,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.19615242270663186,
+      "epsilonLower": 0.14142842854284998,
+      "epsilonUpper": 0.31662479035539987,
+      "residual": 0
+    },
+    {
+      "p": 19,
+      "Delta": 20,
+      "sign": 1,
+      "eig": 74,
+      "negativeEnergy": -3.2119484128340723,
+      "epsilonLower": 2.7648230602334007,
+      "epsilonUpper": 3.7473401244707305,
+      "residual": 4.440892098500626e-16
+    },
+    {
+      "p": 19,
+      "Delta": 20,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.09950493836207794,
+      "epsilonLower": 0.08304597359457207,
+      "epsilonUpper": 0.12403840463596036,
+      "residual": 0
+    },
+    {
+      "p": 19,
+      "Delta": 100,
+      "sign": 1,
+      "eig": 74,
+      "negativeEnergy": -0.7348912185099783,
+      "epsilonLower": 0.7067358124177522,
+      "epsilonUpper": 0.7647413609464354,
+      "residual": 0
+    },
+    {
+      "p": 19,
+      "Delta": 100,
+      "sign": -1,
+      "eig": 2,
+      "negativeEnergy": -0.019996001599200446,
+      "epsilonLower": 0.019227214559810298,
+      "epsilonUpper": 0.020828814171877014,
+      "residual": 0
+    }
+  ],
+  "blocks": [
+    {
+      "active": [],
+      "labels": 3732480,
+      "allowed": 1,
+      "dimension": 3732480
+    },
+    {
+      "active": [
+        2
+      ],
+      "labels": 1244160,
+      "allowed": 3,
+      "dimension": 3732480
+    },
+    {
+      "active": [
+        5
+      ],
+      "labels": 155520,
+      "allowed": 6,
+      "dimension": 933120
+    },
+    {
+      "active": [
+        2,
+        5
+      ],
+      "labels": 51840,
+      "allowed": 18,
+      "dimension": 933120
+    },
+    {
+      "active": [
+        19
+      ],
+      "labels": 10368,
+      "allowed": 20,
+      "dimension": 207360
+    },
+    {
+      "active": [
+        2,
+        19
+      ],
+      "labels": 3456,
+      "allowed": 60,
+      "dimension": 207360
+    },
+    {
+      "active": [
+        5,
+        19
+      ],
+      "labels": 432,
+      "allowed": 120,
+      "dimension": 51840
+    },
+    {
+      "active": [
+        2,
+        5,
+        19
+      ],
+      "labels": 144,
+      "allowed": 360,
+      "dimension": 51840
+    }
+  ],
+  "physicalDimension": 9849600,
+  "overlapSimultaneouslyFrozen": 9797760,
+  "productGapLower": 0.016346898391121054,
+  "productGapRayleighUpper": 0.06864353850483361
+}

@@ -1,0 +1,159 @@
+{
+  "rows": [
+    {
+      "spin": 1,
+      "symmetric_tensor_components": 3,
+      "local_bracket_degree": 1,
+      "axis_normalization": "1",
+      "axis_filtered_eigenvalues": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "projector_residual": 6.661338147750939e-16,
+      "helicity_residual": 5.551115123125783e-16,
+      "staggered_periodicity_residual": 1.2788336284828351e-15,
+      "momentum_checks": 180,
+      "local_energy_gap_scaling_exponent": 1
+    },
+    {
+      "spin": 2,
+      "symmetric_tensor_components": 6,
+      "local_bracket_degree": 3,
+      "axis_normalization": "3/4",
+      "axis_filtered_eigenvalues": [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "projector_residual": 1.9984014443252818e-15,
+      "helicity_residual": 9.992007221626409e-16,
+      "staggered_periodicity_residual": 1.0235750533041806e-15,
+      "momentum_checks": 180,
+      "local_energy_gap_scaling_exponent": 3
+    },
+    {
+      "spin": 3,
+      "symmetric_tensor_components": 10,
+      "local_bracket_degree": 5,
+      "axis_normalization": "40/81",
+      "axis_filtered_eigenvalues": [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "projector_residual": 1.5543122344752192e-15,
+      "helicity_residual": 9.992007221626409e-16,
+      "staggered_periodicity_residual": 1.6504651808933464e-15,
+      "momentum_checks": 180,
+      "local_energy_gap_scaling_exponent": 5
+    },
+    {
+      "spin": 4,
+      "symmetric_tensor_components": 15,
+      "local_bracket_degree": 7,
+      "axis_normalization": "315/1024",
+      "axis_filtered_eigenvalues": [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "projector_residual": 2.1094237467877974e-15,
+      "helicity_residual": 9.992007221626409e-16,
+      "staggered_periodicity_residual": 1.5218182408308988e-15,
+      "momentum_checks": 180,
+      "local_energy_gap_scaling_exponent": 7
+    },
+    {
+      "spin": 5,
+      "symmetric_tensor_components": 21,
+      "local_bracket_degree": 9,
+      "axis_normalization": "72576/390625",
+      "axis_filtered_eigenvalues": [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "projector_residual": 4.107825191113079e-15,
+      "helicity_residual": 2.1094237467877974e-15,
+      "staggered_periodicity_residual": 2.0327998643932593e-15,
+      "momentum_checks": 180,
+      "local_energy_gap_scaling_exponent": 9
+    },
+    {
+      "spin": 6,
+      "symmetric_tensor_components": 28,
+      "local_bracket_degree": 11,
+      "axis_normalization": "1925/17496",
+      "axis_filtered_eigenvalues": [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "projector_residual": 3.219646771412954e-15,
+      "helicity_residual": 1.27675647831893e-15,
+      "staggered_periodicity_residual": 1.848613018811863e-15,
+      "momentum_checks": 180,
+      "local_energy_gap_scaling_exponent": 11
+    },
+    {
+      "spin": 7,
+      "symmetric_tensor_components": 36,
+      "local_bracket_degree": 13,
+      "axis_normalization": "889574400/13841287201",
+      "axis_filtered_eigenvalues": [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "projector_residual": 4.6629367034256575e-15,
+      "helicity_residual": 2.55351295663786e-15,
+      "staggered_periodicity_residual": 2.3420180361420893e-15,
+      "momentum_checks": 180,
+      "local_energy_gap_scaling_exponent": 13
+    }
+  ],
+  "scope": "free constrained helicity exchange; no interacting higher-spin field or nonlinear gravity claim"
+}

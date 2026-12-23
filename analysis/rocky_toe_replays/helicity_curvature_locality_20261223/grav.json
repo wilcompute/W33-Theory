@@ -1,0 +1,327 @@
+{
+  "ADM": {
+    "checks": 500,
+    "bracket_potential_residual": 3.526504218100161e-14,
+    "shared_dispersion_residual": 3.552713678800501e-15,
+    "TT_axis_sum_eigenvalues": [
+      0.9999999999999998,
+      0.9999999999999998,
+      0.9999999999999998,
+      1.4999999999999996,
+      1.5000000000000004
+    ]
+  },
+  "tensor": [
+    {
+      "R": 9,
+      "active_mu": 12,
+      "kinetic_weights": 0.9999999999999998,
+      "chi_front": 1.2391616839043305,
+      "crit_bare_speed": 0.8307885284619169,
+      "front_at_bare1": 1.1353745428140118,
+      "front_at_crit": 1.0000000000000002,
+      "rows": [
+        {
+          "k": 0.001,
+          "non_derivative_diff_re_over_k2": -3.200020682505446,
+          "non_derivative_im": 1.6940658945086007e-21,
+          "derivative_phase_speed": 1.0000001831052017,
+          "derivative_damping_over_k2": -0.1562497820175148,
+          "collisionless_acoustic_q_weight": 4.012318488524673e-06,
+          "analytic_weight_bound": 0.000806438605828938,
+          "collisionless_total_low_pi_weight": 5.714245442431817e-07,
+          "collisionless_total_low_q_weight": 0.9999960000205714,
+          "high_abs_frequency_min": 0.5000011428553739
+        },
+        {
+          "k": 0.003,
+          "non_derivative_diff_re_over_k2": -3.2001861583715256,
+          "non_derivative_im": -1.0164395367051604e-20,
+          "derivative_phase_speed": 1.0000016479276663,
+          "derivative_damping_over_k2": -0.1562480381831145,
+          "collisionless_acoustic_q_weight": 3.61084295263752e-05,
+          "analytic_weight_bound": 0.007375960923798127,
+          "collisionless_total_low_pi_weight": 5.14253095735744e-06,
+          "collisionless_total_low_q_weight": 0.9999640016661998,
+          "high_abs_frequency_min": 0.5000102855710246
+        },
+        {
+          "k": 0.01,
+          "non_derivative_diff_re_over_k2": -3.202070428481276,
+          "non_derivative_im": 8.131516293641283e-20,
+          "derivative_phase_speed": 1.000018307886516,
+          "derivative_damping_over_k2": -0.1562282051125255,
+          "collisionless_acoustic_q_weight": 0.0004008969469945141,
+          "analytic_weight_bound": 0.08680555555555554,
+          "collisionless_total_low_pi_weight": 5.710261050897882e-05,
+          "collisionless_total_low_q_weight": 0.9996002055968063,
+          "high_abs_frequency_min": 0.5001142680330954
+        },
+        {
+          "k": 0.03,
+          "non_derivative_diff_re_over_k2": -3.2187939532507803,
+          "non_derivative_im": -2.168404344971009e-19,
+          "derivative_phase_speed": 1.0001645797276222,
+          "derivative_damping_over_k2": -0.1560540891347825,
+          "collisionless_acoustic_q_weight": 0.003583836290112089,
+          "analytic_weight_bound": 0.9297520661157024,
+          "collisionless_total_low_pi_weight": 0.0005110421515896418,
+          "collisionless_total_low_q_weight": 0.9964165776236851,
+          "high_abs_frequency_min": 0.5010271430509019
+        },
+        {
+          "k": 0.1,
+          "non_derivative_diff_re_over_k2": -3.431737857191513,
+          "non_derivative_im": -1.0408340855860843e-17,
+          "derivative_phase_speed": 1.0018048926230376,
+          "derivative_damping_over_k2": -0.15410336273429384,
+          "collisionless_acoustic_q_weight": 0.036919618357945924,
+          "analytic_weight_bound": 22.22222222222222,
+          "collisionless_total_low_pi_weight": 0.005335544720793836,
+          "collisionless_total_low_q_weight": 0.9619462491414075,
+          "high_abs_frequency_min": 0.511257349302968
+        }
+      ]
+    },
+    {
+      "R": 27,
+      "active_mu": 28,
+      "kinetic_weights": 0.9999999999999999,
+      "chi_front": 1.243447434307699,
+      "crit_bare_speed": 0.8301434462929135,
+      "front_at_bare1": 1.1354885229450251,
+      "front_at_crit": 1.0000000000000002,
+      "rows": [
+        {
+          "k": 0.001,
+          "non_derivative_diff_re_over_k2": -3.200020682505451,
+          "non_derivative_im": -4.235164736271502e-22,
+          "derivative_phase_speed": 1.0000001831052021,
+          "derivative_damping_over_k2": -0.1562497820175419,
+          "collisionless_acoustic_q_weight": 6.567152162466691e-06,
+          "analytic_weight_bound": 0.000806438605828938,
+          "collisionless_total_low_pi_weight": 5.714245442432894e-07,
+          "collisionless_total_low_q_weight": 0.9999960000205708,
+          "high_abs_frequency_min": 0.5000011428553741
+        },
+        {
+          "k": 0.003,
+          "non_derivative_diff_re_over_k2": -3.200186158371533,
+          "non_derivative_im": 3.3881317890172014e-21,
+          "derivative_phase_speed": 1.0000016479276668,
+          "derivative_damping_over_k2": -0.1562480381831145,
+          "collisionless_acoustic_q_weight": 5.90996276052222e-05,
+          "analytic_weight_bound": 0.007375960923798127,
+          "collisionless_total_low_pi_weight": 5.142530957446698e-06,
+          "collisionless_total_low_q_weight": 0.9999640016661988,
+          "high_abs_frequency_min": 0.5000102855710248
+        },
+        {
+          "k": 0.01,
+          "non_derivative_diff_re_over_k2": -3.2020704284812855,
+          "non_derivative_im": -5.421010862427522e-20,
+          "derivative_phase_speed": 1.0000183078865168,
+          "derivative_damping_over_k2": -0.15622820511252983,
+          "collisionless_acoustic_q_weight": 0.0006560635843514719,
+          "analytic_weight_bound": 0.08680555555555554,
+          "collisionless_total_low_pi_weight": 5.710261063136796e-05,
+          "collisionless_total_low_q_weight": 0.9996002055968053,
+          "high_abs_frequency_min": 0.5001142680331054
+        },
+        {
+          "k": 0.03,
+          "non_derivative_diff_re_over_k2": -3.2187939532567014,
+          "non_derivative_im": -2.168404344971009e-18,
+          "derivative_phase_speed": 1.0001645797276193,
+          "derivative_damping_over_k2": -0.15605408913451843,
+          "collisionless_acoustic_q_weight": 0.005857448513454545,
+          "analytic_weight_bound": 0.9297520661157024,
+          "collisionless_total_low_pi_weight": 0.0005110422399123026,
+          "collisionless_total_low_q_weight": 0.9964165776241081,
+          "high_abs_frequency_min": 0.5010271430582718
+        },
+        {
+          "k": 0.1,
+          "non_derivative_diff_re_over_k2": -3.431737869965402,
+          "non_derivative_im": -2.0816681711721685e-17,
+          "derivative_phase_speed": 1.0018048925959575,
+          "derivative_damping_over_k2": -0.15410336249817577,
+          "collisionless_acoustic_q_weight": 0.05948830492719243,
+          "analytic_weight_bound": 22.22222222222222,
+          "collisionless_total_low_pi_weight": 0.0053356530046313085,
+          "collisionless_total_low_q_weight": 0.9619462546463431,
+          "high_abs_frequency_min": 0.5112573584538181
+        }
+      ]
+    },
+    {
+      "R": 45,
+      "active_mu": 37,
+      "kinetic_weights": 1.0,
+      "chi_front": 1.2502576282107716,
+      "crit_bare_speed": 0.8291173577650555,
+      "front_at_bare1": 1.1355559561271804,
+      "front_at_crit": 1.0000000000000004,
+      "rows": [
+        {
+          "k": 0.001,
+          "non_derivative_diff_re_over_k2": -3.200020682505455,
+          "non_derivative_im": -8.470329472543003e-22,
+          "derivative_phase_speed": 1.0000001831052026,
+          "derivative_damping_over_k2": -0.1562497820176232,
+          "collisionless_acoustic_q_weight": 4.279122268072756e-06,
+          "analytic_weight_bound": 0.000806438605828938,
+          "collisionless_total_low_pi_weight": 5.71424544243301e-07,
+          "collisionless_total_low_q_weight": 0.9999960000205718,
+          "high_abs_frequency_min": 0.5000011428553739
+        },
+        {
+          "k": 0.003,
+          "non_derivative_diff_re_over_k2": -3.200186158371524,
+          "non_derivative_im": 0.0,
+          "derivative_phase_speed": 1.0000016479276659,
+          "derivative_damping_over_k2": -0.1562480381830904,
+          "collisionless_acoustic_q_weight": 3.85099614150987e-05,
+          "analytic_weight_bound": 0.007375960923798127,
+          "collisionless_total_low_pi_weight": 5.142530957446756e-06,
+          "collisionless_total_low_q_weight": 0.9999640016662003,
+          "high_abs_frequency_min": 0.5000102855710243
+        },
+        {
+          "k": 0.01,
+          "non_derivative_diff_re_over_k2": -3.2020704284812784,
+          "non_derivative_im": 1.3552527156068805e-19,
+          "derivative_phase_speed": 1.0000183078865161,
+          "derivative_damping_over_k2": -0.15622820511253416,
+          "collisionless_acoustic_q_weight": 0.00042761823749079867,
+          "analytic_weight_bound": 0.08680555555555554,
+          "collisionless_total_low_pi_weight": 5.710261063139163e-05,
+          "collisionless_total_low_q_weight": 0.9996002055968051,
+          "high_abs_frequency_min": 0.5001142680331052
+        },
+        {
+          "k": 0.03,
+          "non_derivative_diff_re_over_k2": -3.218793953256698,
+          "non_derivative_im": -2.6020852139652106e-18,
+          "derivative_phase_speed": 1.0001645797276189,
+          "derivative_damping_over_k2": -0.15605408913451266,
+          "collisionless_acoustic_q_weight": 0.0038272712046227043,
+          "analytic_weight_bound": 0.9297520661157024,
+          "collisionless_total_low_pi_weight": 0.0005110422400630741,
+          "collisionless_total_low_q_weight": 0.9964165776241078,
+          "high_abs_frequency_min": 0.5010271430582814
+        },
+        {
+          "k": 0.1,
+          "non_derivative_diff_re_over_k2": -3.4317378698884142,
+          "non_derivative_im": 6.938893903907228e-18,
+          "derivative_phase_speed": 1.0018048925961316,
+          "derivative_damping_over_k2": -0.15410336249906534,
+          "collisionless_acoustic_q_weight": 0.03995400138837352,
+          "analytic_weight_bound": 22.22222222222222,
+          "collisionless_total_low_pi_weight": 0.005335655016456318,
+          "collisionless_total_low_q_weight": 0.9619462547422636,
+          "high_abs_frequency_min": 0.5112573585811161
+        }
+      ]
+    },
+    {
+      "R": 63,
+      "active_mu": 66,
+      "kinetic_weights": 0.9999999999999999,
+      "chi_front": 1.2500050646801768,
+      "crit_bare_speed": 0.8291554340592334,
+      "front_at_bare1": 1.135552609083438,
+      "front_at_crit": 0.9999999999999999,
+      "rows": [
+        {
+          "k": 0.001,
+          "non_derivative_diff_re_over_k2": -3.200020682505454,
+          "non_derivative_im": -8.470329472543003e-22,
+          "derivative_phase_speed": 1.0000001831052023,
+          "derivative_damping_over_k2": -0.1562497820175148,
+          "collisionless_acoustic_q_weight": 9.85284503309439e-06,
+          "analytic_weight_bound": 0.000806438605828938,
+          "collisionless_total_low_pi_weight": 5.714245442432926e-07,
+          "collisionless_total_low_q_weight": 0.9999960000205721,
+          "high_abs_frequency_min": 0.500001142855374
+        },
+        {
+          "k": 0.003,
+          "non_derivative_diff_re_over_k2": -3.2001861583715265,
+          "non_derivative_im": 6.776263578034403e-21,
+          "derivative_phase_speed": 1.000001647927666,
+          "derivative_damping_over_k2": -0.15624803818307836,
+          "collisionless_acoustic_q_weight": 8.86707634955956e-05,
+          "analytic_weight_bound": 0.007375960923798127,
+          "collisionless_total_low_pi_weight": 5.14253095744674e-06,
+          "collisionless_total_low_q_weight": 0.9999640016661988,
+          "high_abs_frequency_min": 0.5000102855710244
+        },
+        {
+          "k": 0.01,
+          "non_derivative_diff_re_over_k2": -3.2020704284812886,
+          "non_derivative_im": 5.421010862427522e-20,
+          "derivative_phase_speed": 1.000018307886515,
+          "derivative_damping_over_k2": -0.1562282051125168,
+          "collisionless_acoustic_q_weight": 0.0009846178564581801,
+          "analytic_weight_bound": 0.08680555555555554,
+          "collisionless_total_low_pi_weight": 5.710261063139115e-05,
+          "collisionless_total_low_q_weight": 0.9996002055968056,
+          "high_abs_frequency_min": 0.5001142680331055
+        },
+        {
+          "k": 0.03,
+          "non_derivative_diff_re_over_k2": -3.218793953256699,
+          "non_derivative_im": -2.6020852139652106e-18,
+          "derivative_phase_speed": 1.0001645797276195,
+          "derivative_damping_over_k2": -0.15605408913451266,
+          "collisionless_acoustic_q_weight": 0.008812446661115098,
+          "analytic_weight_bound": 0.9297520661157024,
+          "collisionless_total_low_pi_weight": 0.0005110422400630747,
+          "collisionless_total_low_q_weight": 0.9964165776241077,
+          "high_abs_frequency_min": 0.5010271430582811
+        },
+        {
+          "k": 0.1,
+          "non_derivative_diff_re_over_k2": -3.4317378698884133,
+          "non_derivative_im": 0.0,
+          "derivative_phase_speed": 1.0018048925961314,
+          "derivative_damping_over_k2": -0.15410336249906567,
+          "collisionless_acoustic_q_weight": 0.0910561145551263,
+          "analytic_weight_bound": 22.22222222222222,
+          "collisionless_total_low_pi_weight": 0.005335655016199478,
+          "collisionless_total_low_q_weight": 0.9619462547422507,
+          "high_abs_frequency_min": 0.5112573585811057
+        }
+      ]
+    }
+  ],
+  "ward": [
+    {
+      "R": 9,
+      "pair_exchange_kappa": "1",
+      "explicit_pair_check": true
+    },
+    {
+      "R": 27,
+      "pair_exchange_kappa": "1",
+      "explicit_pair_check": true
+    },
+    {
+      "R": 45,
+      "pair_exchange_kappa": "1",
+      "explicit_pair_check": false
+    },
+    {
+      "R": 63,
+      "pair_exchange_kappa": "1",
+      "explicit_pair_check": false
+    }
+  ],
+  "Vlasov_bracket_checks": 1000,
+  "Vlasov_residual": 2.1316282072803006e-14,
+  "finite_trace_checks": 23,
+  "min_sample_commutator_error": 2.0034698402768334,
+  "trace_residual": 0.0
+}

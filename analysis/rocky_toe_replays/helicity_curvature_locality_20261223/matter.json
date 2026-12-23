@@ -1,0 +1,84 @@
+{
+  "maxProjectionResidual": 2.220446049250313e-16,
+  "maxNormResidual": 8.881784197001252e-16,
+  "maxSyzygyResidual": 1.1102230246251565e-16,
+  "maxEigResidual": 1.5298873279334657e-13,
+  "grids": [
+    {
+      "N": 4,
+      "maxZeroModes": 1,
+      "minZeroModes": 0,
+      "maxFirstGap": 2.472135954999579,
+      "minFirstGap": 1.3891854213354426
+    },
+    {
+      "N": 8,
+      "maxZeroModes": 1,
+      "minZeroModes": 0,
+      "maxFirstGap": 2.7783708426708853,
+      "minFirstGap": 1.4762937514128318
+    },
+    {
+      "N": 16,
+      "maxZeroModes": 1,
+      "minZeroModes": 0,
+      "maxFirstGap": 2.9525875028256636,
+      "minFirstGap": 1.5226213063597533
+    },
+    {
+      "N": 32,
+      "maxZeroModes": 1,
+      "minZeroModes": 0,
+      "maxFirstGap": 3.0452426127195067,
+      "minFirstGap": 1.5464796951124664
+    },
+    {
+      "N": 64,
+      "maxZeroModes": 1,
+      "minZeroModes": 0,
+      "maxFirstGap": 3.092959390224933,
+      "minFirstGap": 1.5585810946556842
+    },
+    {
+      "N": 128,
+      "maxZeroModes": 1,
+      "minZeroModes": 0,
+      "maxFirstGap": 3.1171621893113683,
+      "minFirstGap": 1.564674536829826
+    }
+  ],
+  "dyadic": [
+    {
+      "n": 1,
+      "r": 0.5,
+      "localNormSquaredOverAngular": 1,
+      "cutoffGraphCostLower": 2
+    },
+    {
+      "n": 5,
+      "r": 0.03125,
+      "localNormSquaredOverAngular": 0.0625,
+      "cutoffGraphCostLower": 32
+    },
+    {
+      "n": 10,
+      "r": 0.0009765625,
+      "localNormSquaredOverAngular": 0.001953125,
+      "cutoffGraphCostLower": 1024
+    },
+    {
+      "n": 20,
+      "r": 9.5367431640625e-7,
+      "localNormSquaredOverAngular": 0.0000019073486328125,
+      "cutoffGraphCostLower": 1048576
+    },
+    {
+      "n": 40,
+      "r": 9.094947017729282e-13,
+      "localNormSquaredOverAngular": 1.8189894035458565e-12,
+      "cutoffGraphCostLower": 1099511627776
+    }
+  ],
+  "puncturedOrdinary": 3,
+  "reflexiveOrdinary": 2
+}

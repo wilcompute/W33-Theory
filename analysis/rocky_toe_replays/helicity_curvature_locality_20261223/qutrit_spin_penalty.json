@@ -1,0 +1,248 @@
+{
+  "qutrit_pair_SdotS_eigenvalues": [
+    -2.0000000000000004,
+    -1.0000000000000002,
+    -1.0000000000000002,
+    -1.0000000000000002,
+    1.0,
+    1.0,
+    1.0000000000000002,
+    1.0000000000000002,
+    1.0000000000000004
+  ],
+  "spin2_projector_rank": 5.0,
+  "ferromagnetic_gap_over_J": 2,
+  "rows": [
+    {
+      "spin": 1,
+      "lowest_unwanted_penalty_over_Delta": [
+        {
+          "N": 8,
+          "value": 0.585786437626905
+        },
+        {
+          "N": 16,
+          "value": 0.15224093497742647
+        },
+        {
+          "N": 32,
+          "value": 0.038429439193539104
+        },
+        {
+          "N": 64,
+          "value": 0.009630546655606228
+        },
+        {
+          "N": 128,
+          "value": 0.0024090875896552147
+        },
+        {
+          "N": 256,
+          "value": 0.0006023626075915597
+        }
+      ],
+      "STF_dimension": 3,
+      "physical_nonzero_p_helicities": 2,
+      "constraint_rank": 1,
+      "zero_p_constraint_rank": 0
+    },
+    {
+      "spin": 2,
+      "lowest_unwanted_penalty_over_Delta": [
+        {
+          "N": 8,
+          "value": 1.7573593128807148
+        },
+        {
+          "N": 16,
+          "value": 0.4567228049322794
+        },
+        {
+          "N": 32,
+          "value": 0.1152883175806173
+        },
+        {
+          "N": 64,
+          "value": 0.028891639966818684
+        },
+        {
+          "N": 128,
+          "value": 0.0072272627689656446
+        },
+        {
+          "N": 256,
+          "value": 0.001807087822774679
+        }
+      ],
+      "STF_dimension": 5,
+      "physical_nonzero_p_helicities": 2,
+      "constraint_rank": 3,
+      "zero_p_constraint_rank": 0
+    },
+    {
+      "spin": 3,
+      "lowest_unwanted_penalty_over_Delta": [
+        {
+          "N": 8,
+          "value": 2.928932188134525
+        },
+        {
+          "N": 16,
+          "value": 0.7612046748871324
+        },
+        {
+          "N": 32,
+          "value": 0.19214719596769553
+        },
+        {
+          "N": 64,
+          "value": 0.048152733278031136
+        },
+        {
+          "N": 128,
+          "value": 0.012045437948276073
+        },
+        {
+          "N": 256,
+          "value": 0.0030118130379577987
+        }
+      ],
+      "STF_dimension": 7,
+      "physical_nonzero_p_helicities": 2,
+      "constraint_rank": 5,
+      "zero_p_constraint_rank": 0
+    },
+    {
+      "spin": 4,
+      "lowest_unwanted_penalty_over_Delta": [
+        {
+          "N": 8,
+          "value": 4.100505063388335
+        },
+        {
+          "N": 16,
+          "value": 1.0656865448419852
+        },
+        {
+          "N": 32,
+          "value": 0.26900607435477375
+        },
+        {
+          "N": 64,
+          "value": 0.0674138265892436
+        },
+        {
+          "N": 128,
+          "value": 0.016863613127586503
+        },
+        {
+          "N": 256,
+          "value": 0.004216538253140918
+        }
+      ],
+      "STF_dimension": 9,
+      "physical_nonzero_p_helicities": 2,
+      "constraint_rank": 7,
+      "zero_p_constraint_rank": 0
+    },
+    {
+      "spin": 5,
+      "lowest_unwanted_penalty_over_Delta": [
+        {
+          "N": 8,
+          "value": 5.272077938642145
+        },
+        {
+          "N": 16,
+          "value": 1.3701684147968383
+        },
+        {
+          "N": 32,
+          "value": 0.3458649527418519
+        },
+        {
+          "N": 64,
+          "value": 0.08667491990045605
+        },
+        {
+          "N": 128,
+          "value": 0.021681788306896932
+        },
+        {
+          "N": 256,
+          "value": 0.0054212634683240375
+        }
+      ],
+      "STF_dimension": 11,
+      "physical_nonzero_p_helicities": 2,
+      "constraint_rank": 9,
+      "zero_p_constraint_rank": 0
+    },
+    {
+      "spin": 6,
+      "lowest_unwanted_penalty_over_Delta": [
+        {
+          "N": 8,
+          "value": 6.443650813895955
+        },
+        {
+          "N": 16,
+          "value": 1.674650284751691
+        },
+        {
+          "N": 32,
+          "value": 0.42272383112893014
+        },
+        {
+          "N": 64,
+          "value": 0.1059360132116685
+        },
+        {
+          "N": 128,
+          "value": 0.02649996348620736
+        },
+        {
+          "N": 256,
+          "value": 0.0066259886835071564
+        }
+      ],
+      "STF_dimension": 13,
+      "physical_nonzero_p_helicities": 2,
+      "constraint_rank": 11,
+      "zero_p_constraint_rank": 0
+    },
+    {
+      "spin": 7,
+      "lowest_unwanted_penalty_over_Delta": [
+        {
+          "N": 8,
+          "value": 7.615223689149764
+        },
+        {
+          "N": 16,
+          "value": 1.9791321547065441
+        },
+        {
+          "N": 32,
+          "value": 0.49958270951600836
+        },
+        {
+          "N": 64,
+          "value": 0.12519710652288096
+        },
+        {
+          "N": 128,
+          "value": 0.03131813866551779
+        },
+        {
+          "N": 256,
+          "value": 0.007830713898690276
+        }
+      ],
+      "STF_dimension": 15,
+      "physical_nonzero_p_helicities": 2,
+      "constraint_rank": 13,
+      "zero_p_constraint_rank": 0
+    }
+  ]
+}
