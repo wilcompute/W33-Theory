@@ -397,5 +397,33 @@
   "status": "computed",
   "evidence": "data/toe_pass13110_points.json",
   "kill": "a relation between the three values $f(p_a)$"
+ },
+ {
+  "id": "T14",
+  "claim": "With the adjoint field on, the massless charged matter is three complete families on its zero fibre and nothing else",
+  "status": "theorem",
+  "evidence": "analysis/PASS13111_ROUND.md",
+  "kill": "an error in the hypercohomology"
+ },
+ {
+  "id": "T15",
+  "claim": "An explicit surface has an exact geometric left-right parity compatible with the fluxes",
+  "status": "conditional",
+  "evidence": "data/toe_pass13111_parity.json",
+  "kill": "a multisection with $J\\cdot C\\le0$"
+ },
+ {
+  "id": "T16",
+  "claim": "An $E_8$ brane has no net families in the bulk",
+  "status": "theorem",
+  "evidence": "analysis/PASS13111_ROUND.md",
+  "kill": "a commutant bundle with nonzero trace"
+ },
+ {
+  "id": "T17",
+  "claim": "On the parity-symmetric surface the two largest partner masses differ by at most $2^{1/4}$; the fit needs about $530$",
+  "status": "conflict",
+  "evidence": "data/toe_pass13111_parity.json",
+  "kill": "large corrections to the leading order"
  }
 ]
