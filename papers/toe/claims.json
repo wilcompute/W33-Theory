@@ -113,9 +113,9 @@
  },
  {
   "id": "F9",
-  "claim": "Without $\\theta_{12}$ as input the fits predict $|V_{us}|=0.2229$--$0.2237$ with an error of $0.0011$",
+  "claim": "Without $\\theta_{12}$ as input the fits predict $|V_{us}|=0.2229$--$0.2236$ with an error of $0.0011$",
   "status": "fit",
-  "evidence": "data/toe_pass13106_ideas.json",
+  "evidence": "research/flavour_check/rebuild_two.json",
   "kill": "a settled value $|V_{us}|>0.2260$ with unchanged light-quark masses"
  },
  {
@@ -201,6 +201,13 @@
   "status": "conditional",
   "evidence": "data/toe_pass13105_ideas.json",
   "kill": "no axion-like field that cancels the anomalies of the required $\\mathbb Z_4^R$"
+ },
+ {
+  "id": "M13",
+  "claim": "With a family coupling $x^3+y^3+z^3$ loops give two steps of the fitted size in $1$--$3\\%$ of random starting masses",
+  "status": "computed",
+  "evidence": "data/toe_pass13107_ideas.json",
+  "kill": "a computed coupling far below or above one, or mixing terms of the same size"
  },
  {
   "id": "B1",

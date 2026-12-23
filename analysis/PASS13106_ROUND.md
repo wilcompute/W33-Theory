@@ -16,7 +16,7 @@ Scripts `research/flavour_check/rebuild.py`, `independent.py` (fixed), `analysis
 | upper limit on M_3 | 8e11 | 7e11 GeV |
 | draft `manuscripts/flavour_note` setting (x_U = 0.55 fixed) | chi2 2.5, gamma 63.9 | chi2 4.5, gamma 64.1 |
 
-Tau/bottom, mu and r = delta^2/2.4 do not change. The draft text itself has NOT been updated yet. Older scripts that import `independent.py` (before Pass 13093) have not been rerun.
+Tau/bottom, mu and r = delta^2/2.4 do not change. The draft text was updated in Pass 13107. Older scripts that import `independent.py` (before Pass 13093) have not been rerun.
 
 ## 2. Separate code
 `rebuild.py` (own loop coefficients from textbook rules, fixed-step Runge-Kutta) agrees with `u_only.py` in all light masses, |V| and third-family couplings to 4e-4 at 1000 steps, improving with step number. It covers the singlet version. The two-partner version is covered by the Standard Model limit of the loop code only.
