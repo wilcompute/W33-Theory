@@ -1,0 +1,69 @@
+{
+  "metricChecks": 1000,
+  "metricError": 8.881784197001252e-15,
+  "identityError": 3.552713678800501e-15,
+  "algebraicZero": 1.7763568394002505e-15,
+  "chargeDisplacements": 2196,
+  "samples": 29478,
+  "matrices": 120,
+  "cliff": 0,
+  "matrixResidual": 2.4382912738842432e-15,
+  "cochainResidual": 1.7763568394002505e-15,
+  "minimaxChecks": 4000,
+  "diffs": [
+    {
+      "M": 0.01,
+      "maxSquaredError": 0.008431903736237256,
+      "exactWorst": 0.008431903736237256,
+      "minRatio": 0.9989454560014479,
+      "minCornerGap": 1.9978909120028958,
+      "heavyGap": 0.01
+    },
+    {
+      "M": 0.1,
+      "maxSquaredError": 0.08245776716841036,
+      "exactWorst": 0.08245776716841036,
+      "minRatio": 0.9896391050316764,
+      "minCornerGap": 1.9792782100633528,
+      "heavyGap": 0.1
+    },
+    {
+      "M": 1,
+      "maxSquaredError": 0.6701006441693238,
+      "exactWorst": 0.6701006441693238,
+      "minRatio": 0.9124005912742873,
+      "minCornerGap": 1.8248011825485746,
+      "heavyGap": 1
+    },
+    {
+      "M": 2,
+      "maxSquaredError": 1.097779732779311,
+      "exactWorst": 1.097779732779311,
+      "minRatio": 0.8517952023844536,
+      "minCornerGap": 1.7035904047689072,
+      "heavyGap": 2
+    },
+    {
+      "M": 10,
+      "maxSquaredError": 2.1295251308268526,
+      "exactWorst": 2.1295251308268526,
+      "minRatio": 0.6838265257309685,
+      "minCornerGap": 1.367653051461937,
+      "heavyGap": 10
+    },
+    {
+      "M": 1000,
+      "maxSquaredError": 2.6605153912153146,
+      "exactWorst": 2.6605153912153146,
+      "minRatio": 0.5786805268852334,
+      "minCornerGap": 1.1573610537704668,
+      "heavyGap": 1000
+    }
+  ],
+  "gauge": {
+    "delta": 0.4119853441838395,
+    "signed": 0.41198534418383953,
+    "res": 2.7755575615628914e-16,
+    "operatorSquareCurvatureBound": 4.943824130206074
+  }
+}
