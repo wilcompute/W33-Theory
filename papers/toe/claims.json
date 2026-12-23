@@ -379,10 +379,10 @@
  },
  {
   "id": "T11",
-  "claim": "One $E_6$ brane on an explicit elliptic surface gives three families, three $U$ pairs and one pair each of $H_L$, $H_R$, if $J$ is positive on multisections",
+  "claim": "One $E_6$ brane on a very general elliptic surface with three orthogonal sections gives three families, three $U$ pairs and one pair each of $H_L$, $H_R$; the lepton count assumes semistable push-forwards",
   "status": "conditional",
-  "evidence": "data/toe_pass13110_explicit.json",
-  "kill": "a multisection with $J\\cdot C\\le0$ on every such surface"
+  "evidence": "data/toe_pass13113_ample.json",
+  "kill": "an error in the cohomology or in Proposition~\\ref{pr:ample}"
  },
  {
   "id": "T12",
@@ -446,5 +446,33 @@
   "status": "theorem",
   "evidence": "data/toe_pass13112_ecology.json",
   "kill": "a representation with $3C_R<C_A$"
+ },
+ {
+  "id": "T21",
+  "claim": "The class $J$ is ample on a very general surface of the $E_6$ model",
+  "status": "theorem",
+  "evidence": "data/toe_pass13113_ample.json",
+  "kill": "an effective curve with $J\\cdot C\\le0$"
+ },
+ {
+  "id": "T22",
+  "claim": "A Gaussian coupling of the three lowest levels gives equal logarithmic steps",
+  "status": "theorem",
+  "evidence": "data/toe_pass13113_oscillator.json",
+  "kill": "a quadratic exponent with unequal leading steps"
+ },
+ {
+  "id": "M16",
+  "claim": "The step is $2\\pi$ because the coupling is $q^N$ on a square torus",
+  "status": "conjecture",
+  "evidence": "data/toe_pass13113_oscillator.json",
+  "kill": "a step that differs from $2\\pi$ by more than its error"
+ },
+ {
+  "id": "M17",
+  "claim": "The flavour model saves about 17 bits before, and about 4 bits after, the cost of the search",
+  "status": "computed",
+  "evidence": "data/toe_pass13113_bits.json",
+  "kill": "more precise data that raise $\\chi^2$"
  }
 ]
