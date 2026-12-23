@@ -425,5 +425,26 @@
   "status": "conflict",
   "evidence": "data/toe_pass13111_parity.json",
   "kill": "large corrections to the leading order"
+ },
+ {
+  "id": "T18",
+  "claim": "In $E_7$, a point of order three on the zero fibre leaves exactly one light $H_L$ and one light $H_R$ pair without triplets beside heavy $U$",
+  "status": "conditional",
+  "evidence": "data/toe_pass13112_higgs.json",
+  "kill": "a multisection with $J\\cdot C\\le0$, or an extra light coloured field"
+ },
+ {
+  "id": "T19",
+  "claim": "Partner masses $|\\Phi(b_a)|$ give no two large steps on a torus of ordinary shape",
+  "status": "computed",
+  "evidence": "data/toe_pass13112_higgs.json",
+  "kill": "a surface with both steps near $6.27$"
+ },
+ {
+  "id": "T20",
+  "claim": "With one real adjoint scalar and equal charges, one-loop running reduces hierarchies towards low energy for every simple group",
+  "status": "theorem",
+  "evidence": "data/toe_pass13112_ecology.json",
+  "kill": "a representation with $3C_R<C_A$"
  }
 ]

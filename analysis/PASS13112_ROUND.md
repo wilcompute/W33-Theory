@@ -1,0 +1,11 @@
+# Pass 13112: light Higgs doublets from a 3-torsion point; the steps are not positions; an ecology of families
+
+1. **Couplings and distance.** (a) S_a = |Phi(b_a)| with b1+b2+b3 = 0: given ln(S2/S3) = 6.27 +- 0.3 the largest ln(S1/S2) sampled is 0.002-0.006 (Im tau 1-4), 0.11 (8), 1.6 (16). (b) Exchange of a flat-bundle field on F0 gives sum_p exp(-pi|p|^2/(3 Im tau))/pbar W_p x W_-p, qutrit Weyl operators. Random Higgs directions, alpha of order three: median steps 1.1/1.3 (independent) and 1.3/1.8 (same direction), 0 of 50400 near (6.27, 6.27). (b) is a model of the shape: harmonic modes, flat fibre, one propagator; the actual E7 operator needs three phi-type modes and was not computed.
+2. **Light Higgs.** E7, n' = 2 alpha + flat bundle P0. On F0: q' 2a, q'^c a, l' 0, l'^c 3a. With 3P = O on F0 exactly one l' and one l'^c pair. Also 3 families, 3 N, 3 each of D, D^c, Delta (as conjugates, class -beta), U and (3,2,2) none. Slopes are zero automatically, so the J of 13110/13111 serves. P0 must be nontrivial, otherwise l' has a gauge partner. Surface: v = 3k^2, h = (a2+3v^2)/(6k); example mod 43.
+3. **Down partners:** massless in E7 (D D^c needs charge 4 under U(1)_b). On a matter curve, D without Delta needs alpha.Sigma = e nonzero, and then the 10 has SU(3) anomaly 2e, which only incomplete families could cancel. Not solved.
+4. **Breaking parity slightly:** does not help, by item 1(a).
+5. **Near f(p_a) = 0:** core radius |f|^(2/3) from the local equation (exponent 0.6667), coupling 1/|f|. The parallel packet 00227a859 proves the compact version; theirs is the stronger result.
+
+**Selection rule.** Fibre degree: families, N, conjugate D, Delta all +3, Higgs 0. No perturbative family coupling for generic charges. With c = c' = 2a the conjugates of l and N (degree -3, bulk) are light and q q^c Hbar_L Hbar_R Nbar has total class zero. Then there is a second H_L pair.
+
+**Separate idea: families as an ecology.** dx_i/dtau = x_i (R - sum a_ij x_j). Coexistence, not exclusion: a_ii - a_ij = 2(3 C_R - C_A) > 0 for a real adjoint scalar, minimum of C_R/C_A = 3/8 at SU(2). Up quarks 9 against 6. Reversing the sign numerically gives one survivor. Consequence: hierarchy is inherited, not evolved, at this order. The Standard Model statement was known (2003.08401); no prior use of the ecological form was found in one search.
