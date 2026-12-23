@@ -98,6 +98,20 @@
   "kill": "light quark masses that differ from the input by a large factor"
  },
  {
+  "id": "F7",
+  "claim": "The coupling of the up-type partners may equal the gauge coupling at $3\\times10^{16}\\GeV$; then both steps are measured",
+  "status": "fit",
+  "evidence": "research/flavour_check/gauge_xu.json",
+  "kill": "a top mass input that moves $x_u$ away from $0.54$--$0.55$"
+ },
+ {
+  "id": "F8",
+  "claim": "An unbroken $\\mathbf{10}$ for down-type and lepton partners is excluded; the data need a $7\\%$ shift of one coupling",
+  "status": "fit",
+  "evidence": "research/flavour_check/tau_bottom.json",
+  "kill": "computed threshold corrections of the wrong sign or size"
+ },
+ {
   "id": "M1",
   "claim": "One partner matrix $S$ describes quarks and charged leptons",
   "status": "fit",
@@ -159,6 +173,13 @@
   "status": "computed",
   "evidence": "data/toe_pass13100_scan.json",
   "kill": "a calculation with mirrors and flatness conditions that gives the fitted steps"
+ },
+ {
+  "id": "M10",
+  "claim": "One driving field with a discrete symmetry forces two nearly equal steps, of any size",
+  "status": "conditional",
+  "evidence": "data/toe_pass13102_ideas.json",
+  "kill": "two steps that differ by much more than one unit"
  },
  {
   "id": "B1",
@@ -250,6 +271,13 @@
   "status": "open",
   "evidence": "analysis/rocky_toe_replays/reciprocal_exchange_20261222/round1/gravity.md",
   "kill": "---"
+ },
+ {
+  "id": "R2",
+  "claim": "Unification scale and coupling give Newton's constant in order of magnitude (known relation)",
+  "status": "conditional",
+  "evidence": "data/toe_pass13102_ideas.json",
+  "kill": "unification far from $10^{16}\\GeV$"
  },
  {
   "id": "A1",
