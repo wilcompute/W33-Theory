@@ -1,0 +1,72 @@
+{
+  "checks": 1186290,
+  "supportChecks": 2895,
+  "residualChecks": 5445,
+  "flowChecks": 13083,
+  "rkChecks": 36,
+  "charges": [
+    {
+      "type": "frame",
+      "baseContactRatio": 2372.3063973633843,
+      "refinedContactRatio": 202272332.6647916,
+      "priorPoverM": 0.002053121306675175,
+      "refinedPoverM": 0.000007031237351627312,
+      "relativeChargeSquared": 85260.88362573099,
+      "diagPoleFraction": 4.28680844396511e-10
+    },
+    {
+      "type": "cell",
+      "baseContactRatio": 3393.4805858587492,
+      "refinedContactRatio": 289341728.6726604,
+      "priorPoverM": 0.0017166324408051461,
+      "refinedPoverM": 0.000005878878221935432,
+      "relativeChargeSquared": 85260.88362573099,
+      "diagPoleFraction": 4.28680844396511e-10
+    },
+    {
+      "type": "point",
+      "baseContactRatio": 226.6784480756868,
+      "refinedContactRatio": 19327511.196725357,
+      "priorPoverM": 0.0066419390304103855,
+      "refinedPoverM": 0.00002274636654250132,
+      "relativeChargeSquared": 85260.88362573099,
+      "diagPoleFraction": 4.28680844396511e-10
+    },
+    {
+      "type": "flag",
+      "baseContactRatio": 9518.54461717836,
+      "refinedContactRatio": 811589188.2390957,
+      "priorPoverM": 0.0010249784275868676,
+      "refinedPoverM": 0.000003510200094475574,
+      "relativeChargeSquared": 85260.88362573099,
+      "diagPoleFraction": 4.28680844396511e-10
+    },
+    {
+      "type": "tri",
+      "baseContactRatio": 10370.687743265864,
+      "refinedContactRatio": 884246319.7418206,
+      "priorPoverM": 0.000981965480232018,
+      "refinedPoverM": 0.000003362895480246637,
+      "relativeChargeSquared": 85260.88362573099,
+      "diagPoleFraction": 4.28680844396511e-10
+    }
+  ],
+  "gcds": [
+    1,
+    3,
+    3,
+    0
+  ],
+  "native": {
+    "N": 27360,
+    "K": 292,
+    "E": 85050,
+    "quotientLog10": 67450.40943277728,
+    "fiberOrbitLog10": 142230.4020829107,
+    "magneticCovolumeLog10": -67445.97231668423,
+    "residualFiniteOrder": 27360,
+    "activationOld": 1026,
+    "activationFixedPhysicalJ": 0.012033214486770501,
+    "activationFixedIntegerJ": 1026
+  }
+}

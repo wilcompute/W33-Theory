@@ -1,0 +1,88 @@
+{
+  "faceGateCount": 1710,
+  "ltypes": {
+    "2,2,4,12": 1710
+  },
+  "flagsPerOrder": {
+    "12": 1710
+  },
+  "faceGateDistinct": 1710,
+  "facePairOrbits": [
+    20,
+    380
+  ],
+  "faceThreeCycleWitness": {
+    "word": [
+      753,
+      1072,
+      495,
+      318
+    ],
+    "power": 26,
+    "cycle": [
+      15,
+      16,
+      17
+    ]
+  },
+  "sectionMaxWord": 18,
+  "transportChecks": 129600,
+  "logicalChecks": 27360,
+  "spectrum": [
+    {
+      "e": 1,
+      "m": 1,
+      "physicalMultiplicity": 27360
+    },
+    {
+      "e": -0.5,
+      "m": 2,
+      "physicalMultiplicity": 54720
+    },
+    {
+      "e": -0.2,
+      "m": 5,
+      "physicalMultiplicity": 136800
+    },
+    {
+      "e": 0.1,
+      "m": 10,
+      "physicalMultiplicity": 273600
+    },
+    {
+      "e": -0.05263157894736842,
+      "m": 19,
+      "physicalMultiplicity": 519840
+    },
+    {
+      "e": 0.02631578947368421,
+      "m": 38,
+      "physicalMultiplicity": 1039680
+    },
+    {
+      "e": 0.010526315789473684,
+      "m": 95,
+      "physicalMultiplicity": 2599200
+    },
+    {
+      "e": -0.005263157894736842,
+      "m": 190,
+      "physicalMultiplicity": 5198400
+    }
+  ],
+  "gap": 0.9,
+  "factorCounts": [
+    {
+      "p": 2,
+      "groupOrder": 6,
+      "order3": 2,
+      "offdiag": 1
+    },
+    {
+      "p": 5,
+      "groupOrder": 60,
+      "order3": 20,
+      "offdiag": 4
+    }
+  ]
+}

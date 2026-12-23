@@ -1,0 +1,31 @@
+{
+  "missing_ground_probability": "314843249/356967948",
+  "propagating_carrier_probability": "224888035/356967948",
+  "propagating_carrier_probability_numeric": 0.6299950352965583,
+  "propagating_bands_per_missing_class": 5,
+  "localized_bands_per_missing_class": 2,
+  "localized_bands_per_face_class": 7,
+  "native_speed_sq_moments": [
+    {
+      "order": 2,
+      "missing_class": "7/450",
+      "mixed_vacuum": "2203902743/160635576600",
+      "mixed_value": 0.013719891879791715
+    },
+    {
+      "order": 4,
+      "missing_class": "7/16200",
+      "mixed_vacuum": "2203902743/5782880757600",
+      "mixed_value": 0.0003811081077719921
+    },
+    {
+      "order": 6,
+      "missing_class": "4753/364500000",
+      "mixed_vacuum": "1496449962497/130114817046000000",
+      "mixed_value": 1.1500995785652561e-05
+    }
+  ],
+  "mean_covariance_per_axis": "2203902743/321271153200",
+  "sixth_angular_relative_harmonic": "1/10",
+  "scope": "kinematic one-round SWAP ensemble; not coherent Hamiltonian quasiparticle mass or photon pole"
+}

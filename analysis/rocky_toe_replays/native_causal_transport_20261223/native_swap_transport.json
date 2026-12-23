@@ -1,0 +1,832 @@
+[
+  {
+    "mask": 7,
+    "live": 196,
+    "pointer_transport_classes": 2,
+    "SCCs": [
+      {
+        "scc": 0,
+        "pointers": 48,
+        "T": 15,
+        "propagating_carriers": 5,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-2/15",
+              "1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-2/15",
+              "1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "2/15",
+              "-1/15"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "1/15",
+              "-1/30"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 1,
+        "pointers": 50,
+        "T": 15,
+        "propagating_carriers": 5,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-2/15",
+              "1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "2/15",
+              "-1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "2/15",
+              "-1/15"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-1/15",
+              "1/30"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 2,
+        "pointers": 48,
+        "T": 15,
+        "propagating_carriers": 5,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-2/15",
+              "1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "2/15",
+              "-1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "2/15",
+              "-1/15"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-1/15",
+              "1/30"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 3,
+        "pointers": 50,
+        "T": 15,
+        "propagating_carriers": 5,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-2/15",
+              "1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              -2,
+              1
+            ],
+            "velocity_per_event_layer": [
+              "-2/15",
+              "1/15"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "2/15",
+              "-1/15"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              2,
+              -1
+            ],
+            "velocity_per_event_layer": [
+              "1/15",
+              "-1/30"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mask": 11,
+    "live": 420,
+    "pointer_transport_classes": 2,
+    "SCCs": [
+      {
+        "scc": 0,
+        "pointers": 42,
+        "T": 16,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 1,
+        "pointers": 40,
+        "T": 16,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 2,
+        "pointers": 42,
+        "T": 16,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 3,
+        "pointers": 46,
+        "T": 17,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 4,
+        "pointers": 36,
+        "T": 18,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 5,
+        "pointers": 46,
+        "T": 17,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 6,
+        "pointers": 46,
+        "T": 17,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 7,
+        "pointers": 42,
+        "T": 16,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 8,
+        "pointers": 40,
+        "T": 16,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "scc": 9,
+        "pointers": 40,
+        "T": 16,
+        "propagating_carriers": 0,
+        "cycles": [
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 1,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 2,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cycle_length": 3,
+            "winding": [
+              0,
+              0
+            ],
+            "velocity_per_event_layer": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
