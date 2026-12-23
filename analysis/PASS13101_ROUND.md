@@ -1,5 +1,7 @@
 # Pass 13101: the ratio 1e-4 is not independent; mirrors do not rescue the loop mechanism
 
+> **Correction (Pass 13105):** the singlet-only fits used here stopped integrating near 4e13 GeV because of a solver failure. Corrected numbers are in `PASS13105_ROUND.md`; the stored JSON files have been regenerated.
+
 Scripts `research/flavour_check/delta_ratio.py`, `analysis/toe_pass13101_mirrors.py`; test `tests/test_toe_pass13101.py`; paper v0.9.
 
 ## 1. M_D/M_U = r

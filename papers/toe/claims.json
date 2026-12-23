@@ -106,7 +106,7 @@
  },
  {
   "id": "F8",
-  "claim": "An unbroken $\\mathbf{10}$ for down-type and lepton partners is excluded; the data need a $7\\%$ shift of one coupling",
+  "claim": "An unbroken $\\mathbf{10}$ for down-type and lepton partners is excluded; the data need a $10\\%$ shift of one coupling",
   "status": "fit",
   "evidence": "research/flavour_check/tau_bottom.json",
   "kill": "computed threshold corrections of the wrong sign or size"
@@ -176,17 +176,24 @@
  },
  {
   "id": "M10",
-  "claim": "One driving field with a discrete symmetry forces two nearly equal steps, of any size; its simple form fails for the down-type partners",
+  "claim": "One driving field with a discrete symmetry forces two nearly equal steps, of any size",
   "status": "conditional",
   "evidence": "data/toe_pass13103_ideas.json",
   "kill": "two steps that differ by much more than one unit"
  },
  {
   "id": "M11",
-  "claim": "With steps of $2\\pi$ the largest mixing entry equals $2e^{-2\\pi/3}$",
-  "status": "conjecture",
-  "evidence": "research/flavour_check/entries.json",
-  "kill": "a more precise Cabibbo angle or strange-quark mass that moves the entry away from $0.2463$"
+  "claim": "The largest mixing entry equals $2e^{-2\\pi/3}$",
+  "status": "withdrawn",
+  "evidence": "data/toe_pass13105_ideas.json",
+  "kill": "---"
+ },
+ {
+  "id": "M12",
+  "claim": "$\\mathbb Z_{12}\\times\\mathbb Z_3$ separates $U$ from $D$, gives $M_D/M_U\\propto\\delta^2$ and has no colour, weak or gravitational anomaly",
+  "status": "conditional",
+  "evidence": "data/toe_pass13105_ideas.json",
+  "kill": "an anomaly of the required $R$ symmetry that cannot be cancelled"
  },
  {
   "id": "B1",

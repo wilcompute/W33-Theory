@@ -1,5 +1,7 @@
 # Pass 13104: which entries the data need; a second relation with exp(-2 pi); flux and tau/bottom
 
+> **Correction (Pass 13105):** the singlet-only fits used here stopped integrating near 4e13 GeV because of a solver failure. Corrected numbers are in `PASS13105_ROUND.md`; the stored JSON files have been regenerated.
+
 Scripts `research/flavour_check/entries.py`, `analysis/toe_pass13104_ideas.py`; test `tests/test_toe_pass13104.py`; paper v0.12. All fits: two loops, x_u = g3 = 0.553, sign -1.
 
 ## 1. mu

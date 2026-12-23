@@ -6,6 +6,12 @@ for old, new in (("xS = math.sqrt(3) / 2; xT = 1 / math.sqrt(2)", "xS = 0.; xT =
                  ('two = {"u": 2.', 'two = {"u": 1.'), ("(('u', 2., xu, MU)", "(('u', 1., xu, MU)"), ("math.log(2 * xu**2 * VP", "math.log(xu**2 * VP"),
                  ('a = 2 * x3["u"] / yu[2]; yu = yu.copy(); yt = 2 * x3["u"] * a / (1 + a * a); cQ = a / math.sqrt(1 + a * a)', 'a = x3["u"] / yu[2]; yu = yu.copy(); yt = x3["u"] / math.sqrt(1 + a * a); cQ = 1.')):
     assert SRC.count(old) == 1, (SRC.count(old), old); SRC = SRC.replace(old, new)
+# Pass 13105: with atol = 1e-30 the solver stopped silently at the second partner threshold; tolerance now follows each block and failure raises
+for old, new in (("rtol=1e-7, atol=1e-30)", "rtol=1e-7, atol=np.concatenate([np.full(a.size, 1e-9 * max(np.abs(a).max(initial=0.), 1e-40)) for f in st for a in st[f]]))"), ("new = unpack(s.y[:, -1])", "new = unpack(ok(s).y[:, -1])")):
+    assert SRC.count(old) == 1, old; SRC = SRC.replace(old, new)
+def ok(s):
+    if not s.success: raise RuntimeError(s.message)
+    return s
 exec(compile(SRC, __file__, "exec"), globals())
 if __name__ == "__main__":
     print("loops", loops()); J = [(s, x, sp, "") for x in (.6, .75, .9) for sp in (1, -1) for s in range(8)]

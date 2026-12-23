@@ -1,5 +1,7 @@
 # Pass 13103: two-loop fit, tau/bottom threshold, texture test of the aligned model, explicit geometries
 
+> **Correction (Pass 13105):** the singlet-only fits used here stopped integrating near 4e13 GeV because of a solver failure. Corrected numbers are in `PASS13105_ROUND.md`; the stored JSON files have been regenerated.
+
 Scripts `research/flavour_check/two_loop.py`, `analysis/toe_pass13103_ideas.py`; test `tests/test_toe_pass13103.py`; paper v0.11.
 
 ## 1. Correction to 13102

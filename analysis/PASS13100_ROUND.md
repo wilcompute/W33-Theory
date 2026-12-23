@@ -1,5 +1,7 @@
 # Pass 13100: how the vacuum settles, with computed couplings; one clean prediction made and excluded
 
+> **Correction (Pass 13105):** the singlet-only fits used here stopped integrating near 4e13 GeV because of a solver failure. Corrected numbers are in `PASS13105_ROUND.md`; the stored JSON files have been regenerated.
+
 Scripts `analysis/toe_pass13100_{vacuum,scan,ideas}.py`, `research/flavour_check/half_ratio.py`; test `tests/test_toe_pass13100.py`; paper v0.8.
 
 ## 1. Vacuum values from loops at the symmetric Tian-Yau point

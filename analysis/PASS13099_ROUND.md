@@ -1,5 +1,7 @@
 # Pass 13099: masses for the flux partners, two corrections, and computed normalisations
 
+> **Correction (Pass 13105):** the singlet-only fits used here stopped integrating near 4e13 GeV because of a solver failure. Corrected numbers are in `PASS13105_ROUND.md`; the stored JSON files have been regenerated.
+
 Scripts `analysis/toe_pass13099_{masses,long,select,norms}.py`, `research/flavour_check/u_only_profile.py`; test `tests/test_toe_pass13099.py`; paper v0.7.
 
 ## Corrections to Pass 13098

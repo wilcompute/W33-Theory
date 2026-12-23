@@ -1,5 +1,7 @@
 # Pass 13102: alignment by a symmetry, x_u as a gauge coupling, tau against bottom, size of Newton's constant
 
+> **Correction (Pass 13105):** the singlet-only fits used here stopped integrating near 4e13 GeV because of a solver failure. Corrected numbers are in `PASS13105_ROUND.md`; the stored JSON files have been regenerated.
+
 Scripts `analysis/toe_pass13102_ideas.py`, `research/flavour_check/gauge_xu.py`, `tau_bottom.py`; test `tests/test_toe_pass13102.py`; paper v0.10.
 
 ## 1. Alignment

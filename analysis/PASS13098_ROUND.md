@@ -1,5 +1,7 @@
 # Pass 13098: three up-type partners from flux, and what they cost
 
+> **Correction (Pass 13105):** the singlet-only fits used here stopped integrating near 4e13 GeV because of a solver failure. Corrected numbers are in `PASS13105_ROUND.md`; the stored JSON files have been regenerated.
+
 > **Corrected in Pass 13099:** the step 6.16 came from fixing x_u = 0.6; with x_u free the first step is 6.26 +- 0.03 and the second is not measured. The seven quark normalisations take two values, not seven.
 
 Scripts `analysis/toe_pass13098_{flux,e8,run,orbits}.py`, `research/flavour_check/{u_only,power_running}.py`; test `tests/test_toe_pass13098.py`; paper v0.6.
