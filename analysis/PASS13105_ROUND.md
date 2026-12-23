@@ -1,5 +1,7 @@
 # Pass 13105: solver failure in the singlet-only fits; modular power rule; Z12 x Z3; blind tests
 
+> **Correction (Pass 13106):** the Higgs loop term was a factor 2 too small in both fits. The stored JSON files are regenerated; the verdict on 2 pi twice changes to allowed. See `PASS13106_ROUND.md`.
+
 Scripts `research/flavour_check/predict.py`, `u_only.py` (fixed), `analysis/toe_pass13105_ideas.py`; test `tests/test_toe_pass13105.py`; paper v0.13.
 
 ## 1. Correction to 13098-13104

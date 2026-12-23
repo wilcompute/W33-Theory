@@ -112,6 +112,13 @@
   "kill": "computed threshold corrections of the wrong sign or size"
  },
  {
+  "id": "F9",
+  "claim": "Without $\\theta_{12}$ as input the fits predict $|V_{us}|=0.2229$--$0.2237$ with an error of $0.0011$",
+  "status": "fit",
+  "evidence": "data/toe_pass13106_ideas.json",
+  "kill": "a settled value $|V_{us}|>0.2260$ with unchanged light-quark masses"
+ },
+ {
   "id": "M1",
   "claim": "One partner matrix $S$ describes quarks and charged leptons",
   "status": "fit",
@@ -193,7 +200,7 @@
   "claim": "$\\mathbb Z_{12}\\times\\mathbb Z_3$ separates $U$ from $D$, gives $M_D/M_U\\propto\\delta^2$ and has no colour, weak or gravitational anomaly",
   "status": "conditional",
   "evidence": "data/toe_pass13105_ideas.json",
-  "kill": "an anomaly of the required $R$ symmetry that cannot be cancelled"
+  "kill": "no axion-like field that cancels the anomalies of the required $\\mathbb Z_4^R$"
  },
  {
   "id": "B1",

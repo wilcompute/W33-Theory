@@ -67,8 +67,8 @@ def loops(sm=False):
             Yo = Y({"u": float(other == "u"), "d": float(other == "d")}); leg = .5 * sum(y.conj().T @ y for y in Yo)[row, row].real; r[other] = float(round(leg + (vert(Yt) if other == tag else vert(Yb) - vert(Yt)), 10))
         return r
     ids = lambda *n: np.concatenate([F.i[k].ravel() for k in n])
-    if sm: return dict(u=coef(F.i["q"][0, 0], ids("u"), "u"), d=coef(F.i["q"][0, 0], ids("d"), "d"))
-    Yu, Yd = Y(dict(u=1., d=0.)), Y(dict(u=0., d=1.)); H = {t: round(.5 * np.trace(y[0].conj().T @ y[0]).real, 10) for t, y in (("u", Yu), ("d", Yd))}
+    if sm: return dict(T=round(np.trace(Y(dict(u=1., d=0.))[0].conj().T @ Y(dict(u=1., d=0.))[0]).real, 10), u=coef(F.i["q"][0, 0], ids("u"), "u"), d=coef(F.i["q"][0, 0], ids("d"), "d"))
+    Yu, Yd = Y(dict(u=1., d=0.)), Y(dict(u=0., d=1.)); H = {t: round(np.trace(y[0].conj().T @ y[0]).real, 10) for t, y in (("u", Yu), ("d", Yd))}
     return dict(u_U=coef(F.i["q"][0, 0], ids("Uc"), "u"), u_Q=coef(F.i["q"][0, 0], ids("Qc"), "u"), d=coef(F.i["q"][0, 0], ids("Dc"), "d"), e=coef(F.i["l"][0], ids("Del"), "d"), higgs=H)
 # ---------- 2. running ----------
 P16 = 16 * math.pi**2
@@ -99,7 +99,7 @@ def run(MU, MD, ME, xu, xd):
         return o
     XQ = dict(u=1/6, d=1/6, e=-.5); XF = dict(u=2/3, d=-1/3, e=0.); C3 = dict(u=4/3, d=4/3, e=0.); C2F = dict(u=0., d=0., e=1.5)
     def rhs(t, y):
-        o = unpack(y); a3, a2, aX = gauge(t); K = {f: o[f][0] @ o[f][0].conj().T for f in o}; T = hu * np.trace(K["u"]).real + hd * (np.trace(K["d"]).real * .75 + np.trace(K["e"]).real * .25); out = []
+        o = unpack(y); a3, a2, aX = gauge(t); K = {f: o[f][0] @ o[f][0].conj().T for f in o}; T = hu * np.trace(K["u"]).real + hd * (np.trace(K["d"]).real * .6 + np.trace(K["e"]).real * .4); out = []
         for f in st:
             X, M, C = o[f]; A = k[f]["u"] * K["u"] + k[f]["d"] * K["d" if f != "e" else "e"]; q = X.conj().T @ X; base = 3 * C3[f] * 2 * a3
             gX = 3 * (2 * C3[f] * a3 + (.75 + (C2F[f])) * a2 + (XQ[f]**2 + XF[f]**2) * aX); gM = 6 * (C3[f] * a3 + C2F[f] * a2 + XF[f]**2 * aX); gC = 6 * C3[f] * a3 + 4.5 * a2 + 6 * (XQ[f]**2 + .25) * aX

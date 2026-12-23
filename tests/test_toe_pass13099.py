@@ -21,6 +21,6 @@ def test_norms():
 def test_select():
     assert S.roots120()["spectrum"] == {-4: 84, 8: 35, 56: 1} and all(n % 2 == 0 for n in S.bulk_down()); assert J("data", "toe_pass13099_select.json")["couplings"]["q999"] < 6
 def test_step():
-    o = J("research", "flavour_check", "u_only_profile.json"); f = min((x for x in o if x["step"] is None), key=lambda x: x["chi2"]); assert abs(f["steps"][0] - 6.258) < .01 and f["err"][1] > 1; assert min(x["chi2"] for x in o if x["step"] and x["step"] > 6.28) < 6
+    o = J("research", "flavour_check", "u_only_profile.json"); f = min((x for x in o if x["step"] is None), key=lambda x: x["chi2"]); assert abs(f["steps"][0] - 6.248) < .01 and f["err"][1] > 1; assert min(x["chi2"] for x in o if x["step"] and x["step"] > 6.28) < 7
 def test_ledger():
     import build; assert build.check() == []

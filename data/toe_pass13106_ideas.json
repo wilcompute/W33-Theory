@@ -1,0 +1,49 @@
+{
+ "green_schwarz": {
+  "2": [
+   4
+  ],
+  "4": [
+   3,
+   6
+  ],
+  "6": [
+   4,
+   8
+  ]
+ },
+ "without": {
+  "2": [],
+  "4": [
+   3,
+   6
+  ],
+  "6": []
+ },
+ "Z4": {
+  "XSS": true,
+  "mass_term_partner": true,
+  "flavon_only_forbidden": true,
+  "X2_forbidden": true,
+  "B_and_L_cubic_forbidden": true,
+  "QQQL_forbidden": true
+ },
+ "tau": {
+  "without stage": {
+   "z": 0.48058252427184495,
+   "coefficient": 3.535748013273463
+  },
+  "with SU(4) stage": {
+   "z": 0.2981313703284259,
+   "coefficient": 2.193416004733784
+  }
+ },
+ "theta12_pulls": {
+  "two_partner / fit_input": -1.0531123785449155,
+  "two_partner / K_l3": 0.4897251762482462,
+  "two_partner / K_mu2": -1.268808065099808,
+  "singlet / fit_input": -1.6129125622069083,
+  "singlet / K_l3": -0.13668885154903815,
+  "singlet / K_mu2": -1.8954278053013973
+ }
+}

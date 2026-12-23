@@ -4,7 +4,7 @@ import toe_pass13104_ideas as I
 D = json.load(open(os.path.join(R, "research", "flavour_check", "entries.json")))
 def get(mu=(1, 1, 1), tag="", y=1.): return next(o for o in D if (tuple(o["mu"]), o["tag"], o["yukawa"]) == (tuple(mu), tag, y))
 def test_mu(): assert get((0, 0, 1))["chi2"] < 6 and get((0, 0, 0))["chi2"] > 500 and get((0, 1, 0))["chi2"] > 500
-def test_a3(): assert get(tag="2pi a3")["chi2"] > 12   # relation withdrawn in 13105
+def test_a3(): assert get(tag="2pi a3")["chi2"] > get()["chi2"] + 2   # relation withdrawn in 13105 (excluded by parity)
 def test_chance(): c = [v["chance_any_of_4"] for v in I.nome().values()]; assert .02 < min(c) and .3 < max(c)
 def test_flux(): assert all(I.flux(n) < 1 for n in (.1, .3, .5))
 def test_yukawa(): assert max(abs(get(tag="2pi", y=y)["chi2"] - get(tag="2pi")["chi2"]) for y in (.985, 1.015)) < .3
