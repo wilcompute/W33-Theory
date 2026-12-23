@@ -1,0 +1,72 @@
+[
+  {
+    "mask": 0,
+    "live": 0,
+    "dead": 279936,
+    "live_kinetic_radius": null,
+    "dead_kinetic_radius": {
+      "lower_rayleigh": 3.6762431989952593,
+      "upper_collatz": 3.67624319899526,
+      "gap": 8.881784197001252e-16,
+      "iterations": 500
+    }
+  },
+  {
+    "mask": 1,
+    "live": 0,
+    "dead": 279936,
+    "live_kinetic_radius": null,
+    "dead_kinetic_radius": {
+      "lower_rayleigh": 3.8103816370299386,
+      "upper_collatz": 3.8104712520941226,
+      "gap": 8.961506418403431e-05,
+      "iterations": 500
+    }
+  },
+  {
+    "mask": 3,
+    "live": 0,
+    "dead": 279936,
+    "live_kinetic_radius": null,
+    "dead_kinetic_radius": {
+      "lower_rayleigh": 3.8940097038762884,
+      "upper_collatz": 3.894009758276946,
+      "gap": 5.440065775630387e-08,
+      "iterations": 500
+    }
+  },
+  {
+    "mask": 7,
+    "live": 196,
+    "dead": 279740,
+    "live_kinetic_radius": {
+      "lower_rayleigh": 3.7198594215839127,
+      "upper_collatz": 3.7198594228837045,
+      "gap": 1.2997918297230626e-09,
+      "iterations": 500
+    },
+    "dead_kinetic_radius": {
+      "lower_rayleigh": 3.8878598046880124,
+      "upper_collatz": 3.887859804968667,
+      "gap": 2.8065461066262287e-10,
+      "iterations": 500
+    }
+  },
+  {
+    "mask": 11,
+    "live": 420,
+    "dead": 279516,
+    "live_kinetic_radius": {
+      "lower_rayleigh": 3.7071271453795824,
+      "upper_collatz": 3.7071271453795833,
+      "gap": 8.881784197001252e-16,
+      "iterations": 500
+    },
+    "dead_kinetic_radius": {
+      "lower_rayleigh": 3.887528858412101,
+      "upper_collatz": 3.887859804968667,
+      "gap": 0.0003309465565659586,
+      "iterations": 500
+    }
+  }
+]

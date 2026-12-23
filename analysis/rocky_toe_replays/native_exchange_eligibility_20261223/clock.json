@@ -1,0 +1,74 @@
+{
+  "padding": [
+    {
+      "L": 12,
+      "failureBound": 0.38720703125
+    },
+    {
+      "L": 24,
+      "failureBound": 0.003305375576019287
+    },
+    {
+      "L": 48,
+      "failureBound": 6.840242150474296e-9
+    },
+    {
+      "L": 64,
+      "failureBound": 4.5014084690611633e-13
+    }
+  ],
+  "catalystResidual": 1.3877787807814457e-16,
+  "catalystChecks": 49,
+  "gateChecks": 1029,
+  "unitaryChecks": 55566,
+  "gateResidual": 5.736279132490399e-15,
+  "unitaryResidual": 1.3322676295501878e-15,
+  "baseReturnError": 1.863084274257374e-15,
+  "odeChecks": 456,
+  "odeResidual": 2.2775698856949188e-14,
+  "energyResidual": 1.1013412404281553e-13,
+  "timeRows": [
+    {
+      "L": 6,
+      "t": 0.1,
+      "meanCount": 0.05980026647627507,
+      "complete": 9.801921345186402e-13
+    },
+    {
+      "L": 6,
+      "t": 0.3,
+      "meanCount": 0.5239931552709646,
+      "complete": 4.436558185337852e-7
+    },
+    {
+      "L": 6,
+      "t": 0.7,
+      "meanCount": 2.4900985712992774,
+      "complete": 0.005109656817586639
+    },
+    {
+      "L": 6,
+      "t": 0.7853981633974483,
+      "meanCount": 3,
+      "complete": 0.015624999999999983
+    },
+    {
+      "L": 6,
+      "t": 1.2,
+      "meanCount": 5.212181146623733,
+      "complete": 0.42974368504427723
+    },
+    {
+      "L": 6,
+      "t": 1.5707963267948966,
+      "meanCount": 6,
+      "complete": 1
+    }
+  ],
+  "hypercubeEdges": 8194,
+  "commutationSquares": 29692,
+  "walkChecks": 30,
+  "walkNormErr": 3.1086244689504383e-15,
+  "fisherChecks": 25,
+  "fisherErr": 1.8474111129762605e-13
+}

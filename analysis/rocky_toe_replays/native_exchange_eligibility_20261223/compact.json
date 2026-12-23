@@ -1,0 +1,177 @@
+{
+  "sumTests": 48,
+  "routes": [
+    {
+      "n": 2,
+      "moves": 3,
+      "maxFailures": 2,
+      "maxGradientEnergy": 1
+    },
+    {
+      "n": 3,
+      "moves": 5,
+      "maxFailures": 2,
+      "maxGradientEnergy": 2
+    },
+    {
+      "n": 4,
+      "moves": 8,
+      "maxFailures": 2,
+      "maxGradientEnergy": 2
+    },
+    {
+      "n": 7,
+      "moves": 17,
+      "maxFailures": 2,
+      "maxGradientEnergy": 4
+    },
+    {
+      "n": 12,
+      "moves": 37,
+      "maxFailures": 2,
+      "maxGradientEnergy": 6
+    },
+    {
+      "n": 31,
+      "moves": 129,
+      "maxFailures": 2,
+      "maxGradientEnergy": 16
+    },
+    {
+      "n": 64,
+      "moves": 328,
+      "maxFailures": 2,
+      "maxGradientEnergy": 32
+    }
+  ],
+  "flatRows": [
+    {
+      "n": 27360,
+      "delta": 15,
+      "p0": 0.000036549707602362425,
+      "globalNonzero": 0.9999634502923976,
+      "w": 1,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 0.0017444948383624572,
+      "flatGaussPathUpper": 30
+    },
+    {
+      "n": 27360,
+      "delta": 20,
+      "p0": 0.2137947104686393,
+      "globalNonzero": 0.7862052895313607,
+      "w": 0.00013441222984417536,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 2.3427718085815647e-7,
+      "flatGaussPathUpper": 40
+    },
+    {
+      "n": 27360,
+      "delta": 22,
+      "p0": 0.8115560559367253,
+      "globalNonzero": 0.1884439440632747,
+      "w": 0.000008487180586562878,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 1.4792943509334517e-8,
+      "flatGaussPathUpper": 44
+    },
+    {
+      "n": 27360,
+      "delta": 24,
+      "p0": 0.9721370880715092,
+      "globalNonzero": 0.027862911928490774,
+      "w": 0.0000010476079138745877,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 1.8259543827709216e-9,
+      "flatGaussPathUpper": 48
+    },
+    {
+      "n": 27360,
+      "delta": 26,
+      "p0": 0.9961829351728557,
+      "globalNonzero": 0.0038170648271442786,
+      "w": 1.4005229133776152e-7,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 2.441076395053351e-10,
+      "flatGaussPathUpper": 52
+    },
+    {
+      "n": 27360,
+      "delta": 30,
+      "p0": 0.9999299566927446,
+      "globalNonzero": 0.0000700433072553519,
+      "w": 2.5603353069898706e-9,
+      "TVbadNoGradientUpper": 0.9999999999989081,
+      "TVbadEta15Upper": 4.462600376521378e-12,
+      "flatGaussPathUpper": 60
+    },
+    {
+      "n": 27360,
+      "delta": 34,
+      "p0": 0.9999987170679665,
+      "globalNonzero": 0.000001282932033497275,
+      "w": 4.689256476479024e-11,
+      "TVbadNoGradientUpper": 0.3961743164431064,
+      "TVbadEta15Upper": 8.173256706012201e-14,
+      "flatGaussPathUpper": 68
+    }
+  ],
+  "heatRows": [
+    {
+      "t": 0.0001,
+      "tau": 2.736,
+      "p0": 0.17495508566236154,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 0.0017444948383624572,
+      "midpointModularBarrierLower": 116509.73085857414
+    },
+    {
+      "t": 0.000001,
+      "tau": 0.02736,
+      "p0": 0.9474590419602064,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 0.00009803812755776584,
+      "midpointModularBarrierLower": 179513.87628289123
+    },
+    {
+      "t": 1e-8,
+      "tau": 0.0002736,
+      "p0": 0.9994530245026269,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 9.540173584977985e-7,
+      "midpointModularBarrierLower": 242512.6586000083
+    },
+    {
+      "t": 1e-9,
+      "tau": 0.000027360000000000002,
+      "p0": 0.9999452822456406,
+      "TVbadNoGradientUpper": 1,
+      "TVbadEta15Upper": 9.537820489273577e-8,
+      "midpointModularBarrierLower": 274012.0231646469
+    },
+    {
+      "t": 1e-11,
+      "tau": 2.7359999999999996e-7,
+      "p0": 0.9999994528002245,
+      "TVbadNoGradientUpper": 0.21516779519999996,
+      "TVbadEta15Upper": 9.53756169607331e-10,
+      "midpointModularBarrierLower": 337010.75136313675
+    },
+    {
+      "t": 1e-13,
+      "tau": 2.736e-9,
+      "p0": 0.999999994528,
+      "TVbadNoGradientUpper": 0.002151677952,
+      "TVbadEta15Upper": 9.537559108188671e-12,
+      "midpointModularBarrierLower": 400009.47950799554
+    }
+  ],
+  "native": {
+    "N": 27360,
+    "P": 393216,
+    "sumDistance": 142628,
+    "commonUnitMoves": 169988,
+    "gradientBarrierLower": 1026,
+    "gradientRouteUpper": 85050
+  }
+}
