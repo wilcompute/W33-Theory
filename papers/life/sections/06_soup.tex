@@ -1,0 +1,25 @@
+\section{A soup of programs}\label{sec:soup}
+
+To see whether anything can live on this budget, we built digital worlds. The method follows earlier work, in which random programs that act on each other were seen to start copying themselves \cite{bff}. The new ingredient here is a law that never erases.
+
+\subsection{What the soup is}
+
+The world is a pool of a few thousand short strings, each 16 symbols long, with symbols from 0 to 15. The symbol 0 is blank and does nothing. Some of the other symbols are instructions. A string is both a piece of data, which can be copied, and a program, which can be run, much as DNA is both a molecule and a recipe.
+
+In each round the strings are paired at random. The first string of each pair is run, and its instructions act on the second. Then the pairs are split up and new ones are formed. A few symbols are changed at random; these are the \term{mutations}. That is all. There are no organisms in the rules.
+
+\begin{example}{Example: the simplest living string}
+The symbol 9 means \emph{write my whole string onto my partner, using the XOR rule}. Take the string \texttt{9000000000000000}. If its partner is blank, the partner becomes \texttt{9000000000000000}: a copy, which can itself copy. If the partner is not blank, its symbols are scrambled with those of the copier, and the result is usually junk.
+
+Now take \texttt{9000abc000000000}, where \texttt{a}, \texttt{b} and \texttt{c} stand for other symbols. Onto a blank partner it writes itself including \texttt{abc}. The extra symbols are \term{inherited}. If one of them changes by mutation, the offspring inherit the change.
+\end{example}
+
+What do we count as life? We use three marks: \emph{copying} (a string makes strings like itself), \emph{inheritance} (changes are passed on) and \emph{improvement} (over time, later strings do something better than earlier ones). This is a working definition for these experiments, not a claim about what life is.
+
+\subsection{Three things we learned}
+
+\paragraph{Without blank memory, nothing.} If a reversible soup starts completely random, it stays completely random for ever. This is a theorem and does not depend on the instructions. \C{L9} A shuffled deck remains a shuffled deck, whatever fixed way of rearranging the cards you use. Even a soup that started 90\% blank became random in the end.
+
+\paragraph{With blank memory, copying.} We then let blank strings flow in from outside: in each round some places were wiped, as if fresh pages were delivered. Copiers appeared and stayed. In a comparison world whose law \emph{does} erase, copiers needed no delivery, because they made their own blank space by overwriting others. \C{L10}
+
+\paragraph{Inheritance, but no improvement.} The first instruction set only gave copiers of one working symbol. Longer ones failed because each copy left behind a little mess that spoiled the next. An instruction that returns everything to its starting position solved this, and strings with ten and more working symbols then copied themselves. But the inherited symbols were passengers. In direct contests, different winners beat the plain copier by exactly the same margin; what they carried made no difference. Nothing in this world rewarded doing anything other than copying.

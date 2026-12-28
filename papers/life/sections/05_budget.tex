@@ -1,0 +1,32 @@
+\section{The budget: blank memory and records}\label{sec:budget}
+
+We now join the two halves of the story, time and copying. Give each part of the world a \term{blankness}: how much it could hold minus how uncertain it is. A bit that is surely 0 has blankness 1. A bit that is a complete coin toss has blankness 0. Add this up over all parts and call the sum $B$. Call the total of all records $I$, as in Section~\ref{sec:tools}.
+
+\begin{example}{Example: one record costs one blank}
+Bit $A$ is a coin toss. Bit $M$ is surely 0. Copy $A$ into $M$ with the XOR rule.
+\begin{center}\begin{tabular}{lcccc}\toprule
+ & blankness of $A$ & blankness of $M$ & records $I$ & $B+I$\\\midrule
+before & 0 & 1 & 0 & 1\\
+after & 0 & 0 & 1 & 1\\\bottomrule
+\end{tabular}\end{center}
+Afterwards $M$ alone is as uncertain as $A$, so it is no longer blank. In return the two are now tied: there is one bit of record. One blank was spent on one record.
+\end{example}
+
+This holds for every reversible law, however complicated.
+
+\begin{proposition}[The budget]\label{pr:budget}
+Under any reversible law, blankness plus records, $B+I$, never changes. \C{L7}
+\end{proposition}
+
+The proof takes two lines (Appendix~\ref{app:proofs}). The consequence is worth spelling out. If the whole world is in a perfectly known state, then at a beginning, where $I=0$, all the budget is in blankness. \textbf{The beginning is the moment when all memory is blank.} From then on, every record is paid for with blank memory. The one-way feeling of time, in this picture, is the turning of blank pages into written ones.
+
+\begin{figure}[ht]\centering\includegraphics[width=0.72\linewidth]{fig_budget.pdf}
+\caption{The budget in a calculated world of six qubits in a chain, starting from a beginning. Blank memory turns into records. Their sum, 6 bits, never changes.}\label{fig:budget}\end{figure}
+
+Figure~\ref{fig:budget} shows this happening. Near the end the curves bend back a little, because the world is small: with only six qubits, some records are undone again. In a large world such returns become extremely rare.
+
+The budget also shows what cannot happen. If every part starts as a complete coin toss, unrelated to all others, the budget is zero. It stays zero, and nothing in that world ever knows anything about anything else.
+
+\paragraph{Not everything uses up the budget.} A calculation that only needs a scratchpad can clean up after itself. Suppose a law needs, at every step, a quantity that can be worked out from the present situation, such as the area of a rectangle whose sides keep changing. If it overwrites the old value each time, it erases. There is a better order: \emph{un}-compute the old value while the old sides are still there, which leaves the pad blank; change the sides; compute the new value. One pad then lasts for ever. In our test, 5000 steps used one register and could be run back exactly; the careless order used 5001. \C{L8} Only \emph{lasting} records use up blank memory.
+
+\paragraph{How big is the real budget?} Physicists assign our part of the universe a largest possible entropy, set by the size of the horizon beyond which we can never see. It is about $10^{122}$, where one unit is roughly one and a half bits. The entropy so far is estimated at about $10^{104}$, mostly in black holes \cite{egan}. If this limit is indeed the total budget, only about one part in $10^{18}$ has been spent. This uses known numbers and our reading of them; it is not a new prediction.

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "L1",
+  "claim": "In three six-qubit worlds the clock with the fastest growth of records gives back the hidden history",
+  "status": "computed",
+  "evidence": "data/toe_pass13114_records_check.json",
+  "kill": "a different clock scores as high in such a world"
+ },
+ {
+  "id": "L2",
+  "claim": "For almost all laws between neighbours on qubits, and almost every beginning, no second beginning has the same weights",
+  "status": "theorem",
+  "evidence": "data/toe_pass13116_local.json",
+  "kill": "an error in the exact calculation or in the attaching step"
+ },
+ {
+  "id": "L3",
+  "claim": "All 165 beginnings reached from random clocks, for five to eight qubits, were the hidden one",
+  "status": "computed",
+  "evidence": "data/toe_pass13115_beginning.json",
+  "kill": "a search that ends at another beginning"
+ },
+ {
+  "id": "L4",
+  "claim": "Chains of four qubits have exceptional pairs of beginnings with equal weights",
+  "status": "computed",
+  "evidence": "data/toe_pass13117_closest.json",
+  "kill": "the equality fails at higher precision"
+ },
+ {
+  "id": "L5",
+  "claim": "Parts with up to five levels can be attached to a piece with one beginning; three three-level parts show one beginning in searches",
+  "status": "computed",
+  "evidence": "data/toe_pass13117_parts.json",
+  "kill": "a second beginning in such a world"
+ },
+ {
+  "id": "L6",
+  "claim": "Chains and rings have quiet beginnings, where records grow as the fourth power of time; none were found with all pairs linked",
+  "status": "computed",
+  "evidence": "data/toe_pass13117_soft.json",
+  "kill": "a typical fully linked law with a quiet beginning"
+ },
+ {
+  "id": "L7",
+  "claim": "Blankness plus records is constant under every reversible law",
+  "status": "theorem",
+  "evidence": "data/toe_pass13115_balance.json",
+  "kill": "none (total entropy is conserved)"
+ },
+ {
+  "id": "L8",
+  "claim": "A quantity that depends only on the present state can be kept up to date for ever with one register",
+  "status": "theorem",
+  "evidence": "data/toe_pass13116_budget.json",
+  "kill": "none (the inverse is explicit)"
+ },
+ {
+  "id": "L9",
+  "claim": "A closed reversible soup that starts uniformly random stays so",
+  "status": "theorem",
+  "evidence": "data/toe_pass13114_soup.json",
+  "kill": "none (a permutation keeps the uniform distribution)"
+ },
+ {
+  "id": "L10",
+  "claim": "In reversible soups that receive blank memory copiers live; without supply none lasted",
+  "status": "computed",
+  "evidence": "data/toe_pass13115_soup.json",
+  "kill": "lasting copiers in a reversible soup without supply"
+ },
+ {
+  "id": "L11",
+  "claim": "If blank memory is given for skill, reversible soups evolve to the hardest of five tasks (5 of 5); with equal supply by chance they do not (0 of 5)",
+  "status": "computed",
+  "evidence": "data/toe_pass13116_task.json",
+  "kill": "a run with supply by chance that climbs as high"
+ },
+ {
+  "id": "L12",
+  "claim": "Programs that set each other's tasks become longer calculators but level off",
+  "status": "computed",
+  "evidence": "data/toe_pass13117_race.json",
+  "kill": "steady growth in longer or larger runs"
+ },
+ {
+  "id": "L13",
+  "claim": "Why there is a beginning is not known; random and thermal lists of weights have none",
+  "status": "open",
+  "evidence": "data/toe_pass13116_weights.json",
+  "kill": "--"
+ },
+ {
+  "id": "L14",
+  "claim": "The simple rules tried so far do not select one list of weights",
+  "status": "open",
+  "evidence": "data/toe_pass13117_evolve.json",
+  "kill": "--"
+ },
+ {
+  "id": "L15",
+  "claim": "Typical simple (Ising) chains of four qubits are fixed by their energies",
+  "status": "computed",
+  "evidence": "data/toe_pass13117_collide.json",
+  "kill": "two typical four-qubit chains with equal energies, apart from known relabelings, as a rule"
+ },
+ {
+  "id": "L16",
+  "claim": "For three to five qubits each of 62 worlds has exactly one clock setting with perfect independence",
+  "status": "computed",
+  "evidence": "data/toe_pass13117_photon.json",
+  "kill": "a second perfect setting"
+ }
+]

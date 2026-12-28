@@ -558,5 +558,12 @@
   "status": "theorem",
   "evidence": "data/toe_pass13116_budget.json",
   "kill": "none (explicit inverse)"
+ },
+ {
+  "id": "I13",
+  "claim": "Chains and rings of qubits have beginnings after which entanglement grows as $t^4$; none were found with all pairs linked",
+  "status": "computed",
+  "evidence": "data/toe_pass13117_soft.json",
+  "kill": "a typical fully linked law with such a beginning"
  }
 ]

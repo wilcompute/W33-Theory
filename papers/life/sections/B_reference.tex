@@ -1,0 +1,41 @@
+\section{Reference}\label{app:ref}
+
+\subsection*{Glossary}
+\begin{description}\setlength\itemsep{0pt}
+\item[beginning] a moment at which no part of a world carries a record of another part.
+\item[blank] known to be in the empty state 0; ready to be written on.
+\item[blankness] how much a part could hold minus how uncertain it is.
+\item[copier] a program that turns a blank partner into a copy of itself.
+\item[energy levels] the ``pitches'' of a quantum world, set by its law.
+\item[entangled] tied together so that only the whole has a complete description.
+\item[entropy] the number of missing yes-or-no answers.
+\item[law] the rule by which a world changes.
+\item[link] a direct influence between two parts.
+\item[product state] a state in which all parts are independent.
+\item[qubit] the smallest quantum memory; its state is an arrow on a globe.
+\item[quiet beginning] a beginning after which records grow unusually slowly.
+\item[records] how much the parts of a world know about each other.
+\item[reversible] never erasing; the past can be worked out from the present.
+\item[soup] a pool of programs that act on each other in random pairs.
+\item[weight] the ``loudness'' of an energy level in a state; it never changes during a history.
+\item[XOR] a reversible way of combining two bits; it copies onto blank memory and scrambles anything else.
+\end{description}
+
+\subsection*{Claims}
+\emph{Theorem}: proved, possibly with an exact computer calculation. \emph{Computed}: seen in numerical work. \emph{Open}: not known.
+
+{\small\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{6.6cm}l>{\raggedright\arraybackslash}p{4.8cm}@{}}\toprule
+ & claim & status & wrong if\\\midrule\endhead\bottomrule\endfoot
+\input{claims_table}\end{longtable}}
+
+\subsection*{Files}
+\sloppy The repository is \url{https://github.com/wilcompute/W33-Theory}. The command \texttt{papers/life/build.py} checks that every claim has an evidence file, redraws the figures from stored data and builds this paper. The calculations are in \texttt{analysis/} in files whose names start with \texttt{toe\_pass13114} to \texttt{toe\_pass13117}, their results in \texttt{data/}, and their tests in \texttt{tests/}. The companion paper \texttt{papers/toe} is about particles and forces. Calculations and drafting were done with the help of an AI assistant, Claude.
+
+\begin{thebibliography}{9}\setlength\itemsep{1pt}\small
+\bibitem{pw} D.~N.~Page and W.~K.~Wootters, \emph{Evolution without evolution: dynamics described by stationary observables}, Phys.\ Rev.\ D \textbf{27}, 2885 (1983).
+\bibitem{moreva} E.~Moreva, G.~Brida, M.~Gramegna, V.~Giovannetti, L.~Maccone and M.~Genovese, \emph{Time from quantum entanglement: an experimental illustration}, Phys.\ Rev.\ A \textbf{89}, 052122 (2014), \href{https://arxiv.org/abs/1310.4691}{arXiv:1310.4691}.
+\bibitem{egan} C.~A.~Egan and C.~H.~Lineweaver, \emph{A larger estimate of the entropy of the universe}, Astrophys.\ J.\ \textbf{710}, 1825 (2010), \href{https://arxiv.org/abs/0909.3983}{arXiv:0909.3983}.
+\bibitem{bff} B.~Ag\"uera y Arcas et al., \emph{Computational Life: How Well-formed, Self-replicating Programs Emerge from Simple Interaction}, \href{https://arxiv.org/abs/2406.19108}{arXiv:2406.19108}.
+\bibitem{lenski} R.~E.~Lenski, C.~Ofria, R.~T.~Pennock and C.~Adami, \emph{The evolutionary origin of complex features}, Nature \textbf{423}, 139 (2003).
+\bibitem{coevo} F.~Cicala et al., \emph{Coevolution of self-replication and function in a digital primordial soup}, \href{https://arxiv.org/abs/2607.09211}{arXiv:2607.09211}.
+\end{thebibliography}

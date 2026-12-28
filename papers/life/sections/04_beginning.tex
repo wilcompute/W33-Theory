@@ -1,0 +1,64 @@
+\section{At most one beginning}\label{sec:beginning}
+
+\subsection{What we mean by a beginning}
+
+Think of a party of strangers. Before anyone has spoken, no guest knows anything about any other. As the evening goes on, stories spread, and everyone carries traces of the others. If you were shown snapshots of the evening in random order, you could pick out the start: the moment when nobody carries a trace of anybody else.
+
+We define a \term{beginning} in the same way: a moment at which no part of the world carries a record of any other part. In quantum terms it is a product state. The definition does not require anything to be small, hot or dense. It only asks that no part knows about another part yet.
+
+\subsection{The question becomes one about lists of numbers}
+
+All histories in one unchanging world share the same weights. If two different beginnings were hidden in the same world, they would be two different product states with exactly the same list of weights. The question ``how many beginnings can a timeless world have?'' has become: \emph{can two different product states have the same weights?}
+
+Counting gives a first idea. A product state of $N$ qubits is a set of $N$ arrows. Each arrow needs two numbers, latitude and longitude, so there are $2N$ numbers to choose. The list of weights has one entry for each energy level, and $N$ qubits have $2^N$ levels.
+
+\begin{center}\begin{tabular}{lcccccc}\toprule
+qubits $N$ & 1 & 2 & 3 & 4 & 5 & 10\\\midrule
+numbers to choose, $2N$ & 2 & 4 & 6 & 8 & 10 & 20\\
+independent weights to match, $2^N-1$ & 1 & 3 & 7 & 15 & 31 & 1023\\\bottomrule
+\end{tabular}\end{center}
+
+For one or two qubits there are more choices than demands, so many states share the same weights. From three qubits on there are more demands than choices, and a match should be a rare accident. Counting alone proves nothing, because demands can be secretly related, above all for the special laws that nature seems to use, in which things act only on their neighbours. So we proved it.
+
+\begin{theorem}[One beginning]\label{th:local}
+Take qubits that are joined by links into a network, in which every connected piece has at least three qubits. Let the law contain all possible terms for single qubits and for linked pairs, with strengths chosen at will. Then, for almost all choices of the strengths and almost every beginning, no other beginning has the same weights. An unchanging world with such a law contains that beginning and no second one.
+\end{theorem}
+
+\C{L2} ``Almost all'' has a precise meaning: the exceptions have probability zero if the strengths are picked at random. In the same sense, a dart thrown at a board almost never hits an exact point chosen in advance. The network can be a chain, a sheet, a block or anything else.
+
+\begin{example}{How the proof works, without formulas}
+\textbf{Step 1: a small block, checked exactly.} For three qubits in a row, we wrote the matching conditions as equations and counted their solutions exactly, using whole-number arithmetic and no rounding. The answer is one.
+
+\textbf{Step 2: grow the network.} Join one more qubit by a very weak link. Each energy level of the old block then splits into two close neighbours. Adding up the weights of the two neighbours gives back the old list, which fixes the old block. The way each pair shares its weight fixes the new arrow. So still only one beginning fits.
+
+\textbf{Step 3: from one example to almost all.} Conditions of this type have a useful property: if a \emph{single} law has only one solution, counted properly, then almost all laws do. So it is enough that Steps 1 and 2 work once.
+\end{example}
+
+We also ran the calculation where it ought to fail. If the law is identical to its own mirror image in time, each beginning has a mirror twin with the same weights, and the count must be two. The calculation gives exactly two. For two qubits it does not give one, as expected.
+
+In a separate numerical test we started from random clocks for five to eight qubits. All 165 beginnings that the searches reached were the one we had hidden. \C{L3}
+
+\subsection{What the theorem does not say}
+
+\begin{itemize}\setlength\itemsep{1pt}
+\item It says \emph{at most} one. Most unchanging states have no beginning at all. Why our world should have one is open. \C{L13}
+\item It says \emph{almost} every beginning, and this word is needed. For four qubits in a chain we found pairs of different beginnings with equal weights to the accuracy of the computer. \C{L4} For five and six qubits we found none that are clearly apart, but this is not a proof.
+\item It is proved for qubits. Larger parts, with up to five levels, can be attached to a piece that already has three qubits in a row; this uses a rank that we computed numerically. For three parts with three levels each we have only searches: 186 exact matches, all of them the original. \C{L5}
+\end{itemize}
+
+\subsection{Quiet beginnings}\label{sec:quiet}
+
+While looking for exceptions we came across something we had not expected. The searches kept stopping at pairs of nearly identical beginnings. The reason is a special kind of beginning, which we call \term{quiet}.
+
+Normally, once the parts can act on each other, records start to form at once. After a short time $t$ the amount, measured by how mixed each part has become, grows like $t^2$. Halve the time and you have a quarter of the records. In a quiet beginning the first effects of the links only turn the arrows and create no ties between them. The records then grow like $t^4$: halve the time and only a sixteenth is left. For a moment the world moves, but nothing in it has noticed anything else.
+
+Whether quiet beginnings exist depends on the shape of the world. Each link makes two demands, and each qubit offers two free numbers. A chain has one link fewer than it has qubits, so freedom is left over. A closed ring has as many links as qubits, so only single points are expected. In a denser network the demands win.
+
+\begin{center}\begin{tabular}{lccc}\toprule
+network (4 or 5 qubits) & freedom left & quiet beginnings & records grow as\\\midrule
+chain & 2 & a whole family (6 of 6 laws) & $t^{4}$\\
+ring & 0 & isolated ones (6 of 6 laws) & $t^{4}$\\
+every pair linked & less than 0 & none (6 laws) & --\\\bottomrule
+\end{tabular}\end{center}
+
+\C{L6} In a sheet or block of qubits there are more links than qubits. If the counting holds there too, typical laws in such worlds have no quiet beginning: they start recording at once. We have not tested sheets and blocks.

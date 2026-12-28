@@ -1,0 +1,43 @@
+\section{Blank memory as food}\label{sec:food}
+
+In nature, skill pays: the animal that finds food has more young. What is food in a soup that never erases? The budget suggests an answer. The scarce thing that every copier needs is blank memory.
+
+\subsection{The experiment}
+
+We added five instructions for arithmetic. Each program is handed two numbers, $x$ and $y$, and has a third number, which starts at 0, for its answer. The instructions can, for example, add $x$ to the answer. All of them are reversible. XOR of two numbers means: write both in zeros and ones, and apply the XOR rule to each digit. There are five tasks of growing difficulty:
+
+\begin{center}\begin{tabular}{clc}\toprule
+level & the answer must always be & chance of a blank partner\\\midrule
+0 & anything else & 0\%\\
+1 & $x$ & 10\%\\
+2 & $x+y$ & 25\%\\
+3 & $2x+y$ & 45\%\\
+4 & $2x+y$, then XOR with $x$ & 70\%\\
+5 & $3x+2y$, then XOR with $x$ & 100\%\\\bottomrule
+\end{tabular}\end{center}
+
+The only reward is in the last column. Before a program acts on its partner, the partner is wiped with the chance given there. A program that solves a hard task therefore more often finds an empty page to copy itself onto. In addition 30\% of all places are wiped at random in each round, so that beginners can survive.
+
+The comparison world matters as much as the experiment itself. It received \emph{exactly the same amount} of extra blank memory, round by round, but handed out without regard to skill. If more food were all that mattered, both worlds would do equally well.
+
+\subsection{The result}
+
+\begin{figure}[ht]\centering\includegraphics[width=0.95\linewidth]{fig_climb.pdf}
+\caption{Average skill of the working copiers over time. Left: a law that never erases; five worlds in which blank memory is given for skill and five in which the same amount is given by chance. Right: the same experiment with a law that can overwrite; three worlds each. Each line is one world.}\label{fig:climb}\end{figure}
+
+In all five worlds with food for skill, the copiers climbed to the hardest task (Figure~\ref{fig:climb}, left). At the end their average level was between 3.9 and 4.3 out of 5. In all five comparison worlds it stayed near the bottom, at or below 0.3 at the end. When the evolved winners were put into a fresh soup together with the plain copier, they left between 7 and 21 times as many copies. \C{L11}
+
+The third comparison is the most telling. We repeated the experiment with a law that can overwrite. The same reward now did nothing (Figure~\ref{fig:climb}, right). A copier that can overwrite its neighbours does not need blank memory, so blank memory is worth nothing to it. \textbf{Blank memory became food because the law does not erase.}
+
+So here are all three marks of life, copying, inheritance and improvement, in a world whose law never destroys information.
+
+\paragraph{What this does not show.} We chose the tasks and the reward, and progress ended when the tasks ran out. The blank memory came from outside. The step-by-step ladder matters too: digital organisms were already known to reach complex functions by way of simpler rewarded ones \cite{lenski}, and copying and problem solving have recently been seen to evolve together in a soup that overwrites \cite{coevo}. What we have not found in earlier work is the law without erasing, blank memory as the only reward, and the comparison with an equal supply; we have not searched the literature thoroughly.
+
+\subsection{Can the programs set the tasks themselves?}
+
+We then removed the list of tasks. A program now earned blank memory by \emph{outdoing} another one: on the way to its own answer it had to pass through the other's answer. It could do what the other did, and something more. In each round it faced 16 programs drawn from the soup, and one win was enough. (For this test we used a simpler soup, in which only the copy and arithmetic instructions do anything.) We hoped for an arms race without end.
+
+\begin{figure}[ht]\centering\includegraphics[width=0.72\linewidth]{fig_race.pdf}
+\caption{Programs that set each other's tasks. Average number of working steps in the copiers, in the second half of each run. Each dot is one world, with three worlds for each length of memory.}\label{fig:race}\end{figure}
+
+We did not get one. The copiers became longer calculators than in the comparison worlds, in nine of nine cases (Figure~\ref{fig:race}). But most of the gain came early, and then it levelled off. The effect was large for short strings and slight for long ones. New answers kept turning up, more than a thousand in the largest worlds, but programs from the end of a run did not reliably outdo programs from near its start. \C{L12} The result is variety without lasting progress. Our worlds may be too small, the reward too weak, or the rule for winning too simple. What lets progress continue is one of the main open questions of this work.
