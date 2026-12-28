@@ -1,0 +1,31 @@
+{
+ "reversible, 0 blank cells": {
+  "total_bits": 1.430415145748043,
+  "records_start": 0.0,
+  "records_max": 1.3838826877817922,
+  "drift": 1.7763568394002505e-15
+ },
+ "reversible, 2 blank cells": {
+  "total_bits": 4.611561829217784,
+  "records_start": -4.440892098500626e-16,
+  "records_max": 4.21757967618367,
+  "drift": 8.881784197001252e-16
+ },
+ "reversible, 4 blank cells": {
+  "total_bits": 6.688843689389206,
+  "records_start": -1.3322676295501878e-15,
+  "records_max": 4.707073363735635,
+  "drift": 1.7763568394002505e-15
+ },
+ "irreversible, 2 blank cells": {
+  "total_start": 4.395454909492564,
+  "total_end": 6.692065739219821
+ },
+ "uniformly random": 0.0,
+ "six qubits": {
+  "blank_at_beginning": 5.999999999997217,
+  "records_at_beginning": 2.782731376096228e-12,
+  "records_max": 5.864401943314577,
+  "total": 6.0
+ }
+}

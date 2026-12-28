@@ -1,0 +1,175 @@
+{
+ "rank": [
+  {
+   "N": 3,
+   "seed": 0,
+   "unknowns_modulo_rotations": 24,
+   "data": 14,
+   "rank": 14,
+   "gap": [
+    0.2078734090093287,
+    9.859637814389315e-16
+   ]
+  },
+  {
+   "N": 3,
+   "seed": 1,
+   "unknowns_modulo_rotations": 24,
+   "data": 14,
+   "rank": 14,
+   "gap": [
+    0.2961543370573056,
+    9.410119787370251e-16
+   ]
+  },
+  {
+   "N": 4,
+   "seed": 0,
+   "unknowns_modulo_rotations": 35,
+   "data": 30,
+   "rank": 30,
+   "gap": [
+    0.03503712979681678,
+    9.147516398016348e-16
+   ]
+  },
+  {
+   "N": 4,
+   "seed": 1,
+   "unknowns_modulo_rotations": 35,
+   "data": 30,
+   "rank": 30,
+   "gap": [
+    0.03397027329633055,
+    7.068223270836249e-16
+   ]
+  },
+  {
+   "N": 5,
+   "seed": 0,
+   "unknowns_modulo_rotations": 46,
+   "data": 62,
+   "rank": 46,
+   "gap": [
+    0.07725998077791334,
+    1.4519723383143123e-15
+   ]
+  },
+  {
+   "N": 5,
+   "seed": 1,
+   "unknowns_modulo_rotations": 46,
+   "data": 62,
+   "rank": 46,
+   "gap": [
+    0.07629261394787332,
+    1.7205197244033496e-15
+   ]
+  },
+  {
+   "N": 6,
+   "seed": 0,
+   "unknowns_modulo_rotations": 57,
+   "data": 126,
+   "rank": 57,
+   "gap": [
+    0.14068475623234866,
+    3.210975098985401e-15
+   ]
+  },
+  {
+   "N": 6,
+   "seed": 1,
+   "unknowns_modulo_rotations": 57,
+   "data": 126,
+   "rank": 57,
+   "gap": [
+    0.07398245566069818,
+    3.917783958402332e-15
+   ]
+  }
+ ],
+ "recovery": [
+  {
+   "N": 5,
+   "seed": 0,
+   "spread": null,
+   "tries": 12,
+   "exact": 0,
+   "exact_and_same_physics": 0,
+   "best_failed": 0.03969846383338724
+  },
+  {
+   "N": 5,
+   "seed": 0,
+   "spread": null,
+   "tries": 13,
+   "exact": 0,
+   "exact_and_same_physics": 0,
+   "best_failed": 0.049674846304745376
+  },
+  {
+   "N": 5,
+   "seed": 0,
+   "spread": null,
+   "tries": 12,
+   "exact": 0,
+   "exact_and_same_physics": 0,
+   "best_failed": 0.04471741354322439
+  },
+  {
+   "N": 5,
+   "seed": 1,
+   "spread": null,
+   "tries": 17,
+   "exact": 0,
+   "exact_and_same_physics": 0,
+   "best_failed": 0.020742179945067378
+  },
+  {
+   "N": 5,
+   "seed": 1,
+   "spread": null,
+   "tries": 13,
+   "exact": 0,
+   "exact_and_same_physics": 0,
+   "best_failed": 0.012347170035497474
+  },
+  {
+   "N": 5,
+   "seed": 0,
+   "spread": 0.1,
+   "tries": 64,
+   "exact": 63,
+   "exact_and_same_physics": 63,
+   "best_failed": 0.008581903598109768
+  },
+  {
+   "N": 5,
+   "seed": 1,
+   "spread": 0.1,
+   "tries": 67,
+   "exact": 59,
+   "exact_and_same_physics": 59,
+   "best_failed": 0.002712001825112201
+  },
+  {
+   "N": 5,
+   "seed": 0,
+   "spread": 0.3,
+   "tries": 16,
+   "exact": 1,
+   "exact_and_same_physics": 1,
+   "best_failed": 0.01393642370477281
+  },
+  {
+   "N": 5,
+   "seed": 1,
+   "spread": 0.3,
+   "tries": 20,
+   "exact": 0,
+   "exact_and_same_physics": 0,
+   "best_failed": 0.009717766269675864
+  }
+ ]
+}
