@@ -33,3 +33,20 @@ from toe_pass13115_beginning import product
 from toe_pass13117_evolve import records
 E, V, r = chain(6, 0); t = np.linspace(0, 3, 300); R = records(V, E, product(r.uniform(0, np.pi, 12))[0], t / E.std() * 1.5) / np.log(2); f, a = plt.subplots(figsize=(4.9, 2.7))
 a.plot(t, 6 - R, color=A, lw=2); a.plot(t, R, color=B, lw=2); a.plot(t, 0 * t + 6, color=T2, lw=1, ls="--"); a.text(3.04, 6 - R[-1], "blank memory", va="center", color=T1); a.text(3.04, R[-1], "records", va="center", color=T1); a.text(3.04, 6, "sum", va="center", color=T1); a.set_xlabel("time since the beginning"); a.set_ylabel("bits"); a.set_ylim(0, 6.4); a.set_xlim(0, 3); a.grid(axis="y", color=G, lw=.7); a.set_xticks([0, 1, 2, 3]); save(f, "fig_budget")
+
+d = [r for r in D("toe_pass13118_closed") if r["kind"] == "pantry"]; f, ax = plt.subplots(1, 3, figsize=(8.2, 2.7), gridspec_kw=dict(wspace=.32, width_ratios=[1.35, 1, 1]))
+for M, c in zip((50, 100, 200), ("#9cc6f5", A, "#0f3f7a")):
+    h = np.array(next(r for r in d if r["pantry"] == M and r["seed"] == 1)["history"]); y = np.convolve(np.pad(h[:, 1], 3, mode="edge"), np.ones(7) / 7, "valid"); ax[0].plot(h[:, 0], 100 * y, color=c, lw=1.7, label=f"pantry {M}")
+ax[0].set_xlabel("round"); ax[0].set_ylabel("copiers (% of the soup)"); ax[0].set_ylim(0, 24); ax[0].legend(frameon=False, loc="upper right", fontsize=8)
+q = [r for r in d if 0 < r["pantry"] <= 200]; ax[1].scatter([r["pantry"] for r in q], [r["last_alive"] for r in q], s=22, color=A, edgecolor="white", lw=.5, zorder=3); k = np.sum([r["pantry"] * r["last_alive"] for r in q]) / np.sum([r["pantry"]**2 for r in q]); ax[1].plot([0, 215], [0, 215 * k], color=T2, lw=1, ls="--"); ax[1].set_xlabel("size of the pantry"); ax[1].set_ylabel("lifespan (rounds)"); ax[1].set_ylim(0, 2750); ax[1].set_xlim(0, 215)
+S0 = (0, 25, 50, 100, 200, 400, 800); ax[2].scatter([S0.index(r["pantry"]) + (r["seed"] - 2) * .12 for r in d], [r["best_skill"] for r in d], s=22, color=A, edgecolor="white", lw=.5, zorder=3); ax[2].set_xticks(range(7), map(str, S0), fontsize=8); ax[2].set_ylim(0, 5.2); ax[2].set_xlabel("size of the pantry"); ax[2].set_ylabel("highest average level")
+for a in ax: a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+save(f, "fig_closed")
+f, ax = plt.subplots(1, 2, figsize=(7.2, 2.7), gridspec_kw=dict(wspace=.28)); m = (1e-4, 3e-4, 1e-3, 3e-3)
+for r in D("toe_pass13118_ladder")["runs"]:
+    if r["L"] == 64 and r["islands"] == 1: ax[0].scatter(m.index(r["mutation"]) + (r["seed"] - 2) * .07 + (.14 if r["smooth"] else -.14), np.mean([h[1] for h in r["ladder"][10:]]), s=24, color=B if r["smooth"] else A, marker="s" if r["smooth"] else "o", edgecolor="white", lw=.5, zorder=3)
+ax[0].set_xticks(range(4), ["0.01%", "0.03%", "0.1%", "0.3%"]); ax[0].set_xlabel("copying errors"); ax[0].set_ylabel("average level"); ax[0].set_ylim(0, 7); ax[0].legend([plt.Line2D([], [], color=c, marker=k, ls="", ms=5) for c, k in ((A, "o"), (B, "s"))], ["ladder with double steps", "single steps only"], frameon=False, fontsize=8)
+for r in D("toe_pass13118_ladder_long"): ax[1].step(np.arange(1, 21) * 600, [h[2] for h in r["ladder"]], where="post", color=A if r["mutation"] < 2e-4 else B, lw=1.4, alpha=.85)
+ax[1].set_xlabel("round"); ax[1].set_ylabel("level of the best tenth"); ax[1].set_ylim(0, 16); ax[1].legend([plt.Line2D([], [], color=c, lw=1.6) for c in (A, B)], ["errors 0.01%", "errors 0.03%"], frameon=False, fontsize=8, loc="upper left", ncol=2)
+for a in ax: a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+save(f, "fig_ladder")

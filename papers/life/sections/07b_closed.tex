@@ -1,0 +1,46 @@
+\section{A closed living world}\label{sec:closed}
+
+So far our soups were fed. Blank memory arrived from outside, and used memory was wiped away. That is how a planet works: the Earth receives sunlight and sends its waste heat to the dark sky. The world as a whole has no outside. What happens to life when \emph{nothing} comes in and nothing is ever wiped?
+
+\subsection{The pantry}
+
+We gave the soup a \term{pantry}: a long row of strings that are all blank at the start. Whenever the rules of Section~\ref{sec:food} would have wiped a place in the soup, that place is now \emph{swapped} with the next string in the pantry. The soup gets a blank page, and the old page goes into the pantry. Nothing is lost, and every step can be undone. When the end of the row is reached, the soup starts again at the front, where it now meets its own old pages.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_closed.pdf}
+\caption{Closed worlds. Left: the share of copiers over time, for one world with each size of pantry (in strings per place in the soup). Middle: the lifespan grows in proportion to the pantry; each dot is one world. Right: the highest skill that was reached.}\label{fig:closed}\end{figure}
+
+\subsection{Rise, learning, end}
+
+\textbf{Life died out in every world that we followed to the end}, 15 of 15 (Figure~\ref{fig:closed}, left). The lifespan grew in step with the pantry: twice the blank memory, about twice the time (middle). This is the budget of Section~\ref{sec:budget} at work.
+
+What life achieved in its time depended on the pantry too. With up to 200 blank strings per place, the copiers died without having learned much: none of 15 worlds got past level 2. With 400, two of three climbed high, to level 3.6 and 4.8. With 800, all three reached about level 4.8 (right). \C{L17} (We did not follow the six worlds with the largest pantries to their end; copiers were still alive when we stopped.) Skill needs time to be discovered, and time is paid for with blank memory. \textbf{A closed world must start with enough blank memory for life not only to exist, but to become good at something.}
+
+Life did not end at the moment when the pantry had been used once. The used pages still held some blank ones, because two equal strings that meet can cancel each other. Living on leftovers, the copiers lasted three to four times as long as the first pass through the pantry. Then nothing was left that could be told apart from noise.
+
+\subsection{How blank must a beginning be?}
+
+A perfectly blank start is a very special one. Does life need that? We started closed soups without a pantry. Some of the places were blank, the others were filled at random, and one place in a hundred held a copier.
+
+\begin{center}\begin{tabular}{lccccccc}\toprule
+share of blank places at the start & 10\% & 30\% & 50\% & 70\% & 80\% & 90\% & 99\%\\\midrule
+highest share of copiers & 1\% & 1\% & 2\% & 3\% & 5\% & 8\% & 26\%\\\bottomrule
+\end{tabular}\end{center}
+
+\C{L18} There is no sharp border. Life of a kind is possible in a half-blank world, but it hardly grows. The blanker the start, the more there can be. A half-blank world is still an extraordinary accident if worlds are drawn at random: a single string of 16 symbols is blank by chance only once in about $2\times10^{19}$ draws. So ``there is life'' tells us that the start was very special, but not that it was perfect, and it does not explain why.
+
+\section{Can progress go on for ever?}\label{sec:ladder}
+
+In Section~\ref{sec:food} progress ended with the last task, and when programs set each other's tasks it levelled off. We wanted to know what stops it. We built a ladder of tasks with no top: each rung asks for the result of a longer calculation, up to the length of the program's own memory (64 symbols, enough for about 40 to 60 rungs). Food went to those who stood higher on the ladder than other copiers.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_ladder.pdf}
+\caption{A ladder without a top. Left: average level against the rate of copying errors (chance per symbol and round); each dot is one world. Right: level reached by the best tenth of the copiers in six long runs.}\label{fig:ladder}\end{figure}
+
+Three things came out.
+
+\begin{itemize}\setlength\itemsep{1pt}
+\item \textbf{Errors set the height.} The more copying errors, the lower the level at which a population can stay (Figure~\ref{fig:ladder}, left). A longer calculation is a longer message, and there is more in it to spoil. This is an old insight about the origin of life: a copier can only keep as much information as its accuracy allows \cite{eigen}.
+\item \textbf{But errors are also the only source of new ideas.} With few errors, a step up is rarely lost and rarely found. In long runs, progress comes in sudden steps with long waits in between (right), like stairs.
+\item \textbf{Memory was not the limit.} The best copiers used only a fraction of the rungs that their memory allows. We also suspected steps that need two new instructions at once. We tested this by removing all such steps, and the copiers got no further. That idea was wrong.
+\end{itemize}
+
+\C{L19} So progress in these worlds is slow rather than finished. In all six long runs the best copiers stood higher at the end than after the first tenth. Whether it would go on without end we cannot tell. Life on Earth found ways around the same barrier, among them repair of copying errors and the exchange of parts between genomes. Our programs have neither, and this is a natural next step.

@@ -36,10 +36,10 @@
  },
  {
   "id": "L6",
-  "claim": "Chains and rings have quiet beginnings, where records grow as the fourth power of time; none were found with all pairs linked",
-  "status": "computed",
-  "evidence": "data/toe_pass13117_soft.json",
-  "kill": "a typical fully linked law with a quiet beginning"
+  "claim": "Networks without loops have a two-parameter family of quiet beginnings, those with one loop have $2^{N+1}$ (with multiplicity), all others none, for almost all laws between neighbours",
+  "status": "theorem",
+  "evidence": "data/toe_pass13118_quiet.json",
+  "kill": "an error in the counting argument"
  },
  {
   "id": "L7",
@@ -110,5 +110,33 @@
   "status": "computed",
   "evidence": "data/toe_pass13117_photon.json",
   "kill": "a second perfect setting"
+ },
+ {
+  "id": "L17",
+  "claim": "In closed reversible soups life dies out; its lifespan is proportional to the pantry, and high skill appears only with a large one",
+  "status": "computed",
+  "evidence": "data/toe_pass13118_closed.json",
+  "kill": "life that lasts in a closed soup, or high skill with a small pantry"
+ },
+ {
+  "id": "L18",
+  "claim": "The highest number of copiers in a closed soup rises steadily with the share of blank places at the start",
+  "status": "computed",
+  "evidence": "data/toe_pass13118_closed.json",
+  "kill": "strong growth from a mostly random start"
+ },
+ {
+  "id": "L19",
+  "claim": "On a ladder without a top, more copying errors mean a lower level; long runs climb in rare steps",
+  "status": "computed",
+  "evidence": "data/toe_pass13118_ladder.json",
+  "kill": "a higher level with more errors"
+ },
+ {
+  "id": "L20",
+  "claim": "One static quantum state can contain copiers that multiply, with skilled ones gaining ground",
+  "status": "computed",
+  "evidence": "data/toe_pass13118_static.json",
+  "kill": "none (explicit example)"
  }
 ]

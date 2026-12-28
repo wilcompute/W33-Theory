@@ -561,9 +561,9 @@
  },
  {
   "id": "I13",
-  "claim": "Chains and rings of qubits have beginnings after which entanglement grows as $t^4$; none were found with all pairs linked",
-  "status": "computed",
-  "evidence": "data/toe_pass13117_soft.json",
-  "kill": "a typical fully linked law with such a beginning"
+  "claim": "For almost all neighbour laws on connected networks, beginnings after which entanglement grows as $t^4$ exist only if the network has at most one loop",
+  "status": "theorem",
+  "evidence": "data/toe_pass13118_quiet.json",
+  "kill": "an error in the counting argument"
  }
 ]

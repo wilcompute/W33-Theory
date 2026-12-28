@@ -52,13 +52,29 @@ While looking for exceptions we came across something we had not expected. The s
 
 Normally, once the parts can act on each other, records start to form at once. After a short time $t$ the amount, measured by how mixed each part has become, grows like $t^2$. Halve the time and you have a quarter of the records. In a quiet beginning the first effects of the links only turn the arrows and create no ties between them. The records then grow like $t^4$: halve the time and only a sixteenth is left. For a moment the world moves, but nothing in it has noticed anything else.
 
-Whether quiet beginnings exist depends on the shape of the world. Each link makes two demands, and each qubit offers two free numbers. A chain has one link fewer than it has qubits, so freedom is left over. A closed ring has as many links as qubits, so only single points are expected. In a denser network the demands win.
+Whether a world can start quietly depends on its shape, and here we have a complete answer. What matters is the number of closed loops in the network of links.
 
-\begin{center}\begin{tabular}{lccc}\toprule
-network (4 or 5 qubits) & freedom left & quiet beginnings & records grow as\\\midrule
-chain & 2 & a whole family (6 of 6 laws) & $t^{4}$\\
-ring & 0 & isolated ones (6 of 6 laws) & $t^{4}$\\
-every pair linked & less than 0 & none (6 laws) & --\\\bottomrule
+\begin{theorem}[Quiet beginnings]\label{th:quiet}
+Take a connected network of $N$ qubits with a law as in Theorem~\ref{th:local}. For almost all choices of the strengths:
+\begin{itemize}\setlength\itemsep{0pt}
+\item if the network has no loop, like a chain or a tree, quiet beginnings always exist, and they form a family with two free numbers;
+\item if it has exactly one loop, like a ring, there are finitely many. Counted with multiplicity, their number is $2^{N+1}$;
+\item if it has more than one loop, like any sheet or block, there are none.
+\end{itemize}
+\end{theorem}
+
+The reason is a balance of demands and freedom. Each link makes two demands, and each qubit offers two free numbers. Without loops there is one link fewer than there are qubits, so freedom is left over. One loop uses up all of it. Each further loop asks for more than there is.
+
+\begin{center}\begin{tabular}{lcc}\toprule
+network & predicted number & found by computer\\\midrule
+ring of 3 qubits & 16 & 16, 16, 16\\
+ring of 4 qubits & 32 & 32, 32, 32\\
+ring of 3 with a tail of 1 & 32 & 32, 32, 32\\
+ring of 5 qubits & 64 & 63, 63, 63\\
+ring of 4 with a tail of 1 & 64 & 63, 61, 62\\
+sheets and blocks, 16 to 36 qubits & 0 & 0 (10 laws)\\\bottomrule
 \end{tabular}\end{center}
 
-\C{L6} In a sheet or block of qubits there are more links than qubits. If the counting holds there too, typical laws in such worlds have no quiet beginning: they start recording at once. We have not tested sheets and blocks.
+(Three different laws for each ring. The search starts from random points, so for 64 solutions it can miss a few; it never found too many.)
+
+\C{L6} Our space has three dimensions, and any network that fills a surface or a volume is full of loops. In such a world, if its law is a typical one of this kind, a beginning cannot be quiet: \textbf{records start to form at once.} Only a world as thin as a thread can start in silence. This is a statement about our models. We do not know whether space is a network of this kind.
