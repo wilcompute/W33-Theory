@@ -50,3 +50,8 @@ for r in D("toe_pass13118_ladder_long"): ax[1].step(np.arange(1, 21) * 600, [h[2
 ax[1].set_xlabel("round"); ax[1].set_ylabel("level of the best tenth"); ax[1].set_ylim(0, 16); ax[1].legend([plt.Line2D([], [], color=c, lw=1.6) for c in (A, B)], ["errors 0.01%", "errors 0.03%"], frameon=False, fontsize=8, loc="upper left", ncol=2)
 for a in ax: a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
 save(f, "fig_ladder")
+
+d = D("toe_pass13120_dice")["competition"]; f, a = plt.subplots(figsize=(5.6, 2.9))
+for R, c in zip((1, 3, 10, 30, 100), ("#c9dff9", "#9cc6f5", "#5b9fec", A, "#0f3f7a")): h = np.array(next(r for r in d if r["reserve"] == R and r["advantage"] and r["seed"] == 1)["history"]); a.plot(h[:, 0], 100 * h[:, 2] / (h[:, 1] + h[:, 2]), color=c, lw=1.8, label=f"{R} page" + "s" * (R > 1))
+h = np.array(next(r for r in d if r["reserve"] == 100 and not r["advantage"] and r["seed"] == 1)["history"]); a.plot(h[:, 0], 100 * h[:, 2] / (h[:, 1] + h[:, 2]), color=T2, lw=1.2, ls="--", label="no advantage")
+a.set_xscale("log"); a.set_xlabel("round (each step to the right is ten times longer)"); a.set_ylabel("share of the better type (%)"); a.set_ylim(0, 80); a.set_xlim(1, 1500); a.legend(frameon=False, fontsize=8, loc="lower right"); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True); save(f, "fig_dice")

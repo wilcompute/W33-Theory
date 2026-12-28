@@ -10,9 +10,8 @@ A closed world is one unchanging state. Read against a clock, it shows a history
 
 \begin{itemize}\setlength\itemsep{2pt}
 \item \textbf{Why is there a beginning at all?} A randomly chosen unchanging state has none. For four, five and six qubits we compared random lists of weights, and lists from worlds in thermal balance, with all product states. None of them came close. So ``the most random state'' is not the rule. \C{L13}
-\item \textbf{What picks the weights?} We tried natural rules. Choosing the beginning whose history uses the most energy levels, or the one that finally makes the most records, gives many nearly equal winners: for six qubits a typical beginning already reaches 95\% of the possible records and the best one 98\%. Choosing the history that takes longest to unfold does pick out unusual beginnings, but again several of them come close to each other. None of these rules selects one world. A third rule looks better: \emph{choose the quietest beginning}. When all links follow one law, the four uniform quiet beginnings of Proposition~\ref{pr:same} differed in how fast their first records grow, in all nine worlds we tried. So this rule would pick one of the four. We have not compared all other quiet beginnings, and we know no reason why nature should follow it. \C{L14}
-\item \textbf{The quantum worlds and the digital soups are separate models.} The budget holds in both. We have joined them only in a very small case (Section~\ref{sec:inside}), with copiers but without real evolution.
-\item \textbf{Pairings and errors in the soups are drawn by lot.} A closed world has no dice. In a quantum world, chance would have to come from entanglement.
+\item \textbf{What picks the weights?} We tried natural rules. Choosing the beginning whose history uses the most energy levels, or the one that finally makes the most records, gives many nearly equal winners: for six qubits a typical beginning already reaches 95\% of the possible records and the best one 98\%. Choosing the history that takes longest to unfold does pick out unusual beginnings, but again several of them come close to each other. None of these rules selects one world. A third rule, \emph{choose the quietest beginning}, looked promising when we compared only the four uniform ones of Proposition~\ref{pr:same}. We then collected other quiet beginnings on small networks. In 24 of 30 worlds a non-uniform one was quieter than all four, and on a ring of four and a cube there seem to be endless families of them. So this rule does not explain a uniform start either. \C{L14}
+\item \textbf{The joint model is built by hand.} Section~\ref{sec:dice} puts a whole soup inside one unchanging state, but we designed the law for that purpose. A typical law between neighbours has not yet given evolution.
 \item \textbf{No link to particles or gravity.} Nothing here yields a mass, a force or a constant of nature.
 \end{itemize}
 
@@ -33,6 +32,29 @@ records $I$ (bits) & 0.0 & 2.2 & 4.3 & 5.8 & 6.1\\\bottomrule
 \C{L20} The copiers multiply, the skilled ones gain ground, blank memory turns into records, and the sum stays at 12.7 bits. All of it sits in one motionless state. (Quantum mechanics forbids copying an unknown state perfectly. There is no conflict: what is copied here is the \emph{type}, a letter, and the copies are entangled with the original.) The example is built by hand. The clock was given, the law is a special one to which Theorem~\ref{th:local} does not apply, and no new type can arise. It shows that the picture is consistent and does not show that nature works this way.
 
 \paragraph{Without a schedule.} In that example we chose the order of the steps. We also tried a ring of six or seven cells with a fixed law that acts on all links at all times and has no symmetry. Copies sometimes came out as a new type, and better types copied faster. A single unchanging state again holds the whole history. Starting from one founder, copiers spread to about three quarters of the cells and new types appeared by themselves. But the better types did \emph{not} win: in the end they were slightly rarer (28\%) than the original (39\%). \C{L24} In a law that can be undone, whatever copies faster is also un-copied faster. In so small a world there is no large blank reserve that would make copying a one-way street. Selection, it seems, needs that reserve.
+
+\subsection{A whole evolving soup in one unchanging state}\label{sec:dice}
+
+The small example can be scaled up without limit. The obstacle was chance. In our soups, pairs are drawn by lot and copying errors happen at random, but a closed world has no lottery outside it. Quantum mechanics offers a way out: put the dice \emph{inside}.
+
+\begin{example}{a quantum die}
+A qubit can be in an even mixture of 0 and 1. It is not secretly one of them; its state is perfectly known and it is as blank as a page can be. Now let a rule read it: ``if 0, do nothing; if 1, copy''. Afterwards both stories are present, each tied to its own face of the die. Look at only one part of the world, and it seems that a coin was tossed.
+\end{example}
+
+So take a world that consists of the soup, a store of blank pages, a long row of fresh quantum dice, and a counter. One single rule is applied again and again: look at the counter, read the die at that place, do what it says in the soup, move the counter on.
+
+\begin{proposition}[Evolution at rest]\label{pr:dice}
+For every reversible soup with a finite store of pages there is one state that never changes, under a law that is the same at every step, which contains the complete history of the soup. Its beginning is clean. At each reading of the clock, the average number of programs of each kind is exactly the average in the ordinary soup with random draws.
+\end{proposition}
+
+The proof is short (Appendix~\ref{app:proofs}), and in a tiny world with 172\,800 basis states the two averages agreed to fifteen digits. \C{L26} The consequence is large. \textbf{Everything we saw in the closed soups of Section~\ref{sec:closed}, including programs that learn a difficult task and later die out, can be read off a single motionless quantum state.}
+
+\begin{figure}[ht]\centering\includegraphics[width=.72\linewidth]{fig_dice.pdf}
+\caption{Selection lasts as long as the blank reserve. Share of the better type among all copiers, for different reserves (pages per place in the soup). At the start all copiers are of the plain type. Without an advantage, both types end up equal (dashed).}\label{fig:dice}\end{figure}
+
+Now we can also test the guess about the reserve. We ran such a soup with two types, plain and better. The better one is more often given a blank page. Copying errors turn each into the other. With little or no reserve, the better type never gets ahead. With three or more pages per place it rises from nothing to about two thirds of all copiers. It stays there while the pages last and falls back to one half when they are gone (Figure~\ref{fig:dice}). \C{L27} \textbf{The direction of evolution is borrowed from the blank memory of the beginning.}
+
+Three things keep this from being a theory of nature. We designed the law. The dice must be supplied in the right state at the beginning, and since each is used only once, they are part of the budget too. And the result says that such a state \emph{can} exist, not that ours is one.
 
 \subsection{Could two worlds share one list?}
 
