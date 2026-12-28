@@ -1,0 +1,70 @@
+{
+ "threshold_1mg_1mm_N2_per_Hz": 2.815411471281239e-47,
+ "paper_value": 2.8e-47,
+ "experiments": [
+  {
+   "name": "LISA Pathfinder (2 kg cubes)",
+   "S_aa": 3.0276000000000003e-30,
+   "threshold": 5.296370293524721e-43,
+   "orders_short": 12.757120155554132,
+   "distance_at_which_this_noise_would_decide_m": 2.102879850812202e-05,
+   "src": "PRL 120, 061101"
+  }
+ ],
+ "smearing_window": {
+  "lower_m": {
+   "force noise, LISA Pathfinder": [
+    4.01e-14,
+    "arXiv:1606.03637"
+   ],
+   "heat flow of Neptune": [
+    3.7e-12,
+    "quoted in search summary of a heating paper; not checked"
+   ],
+   "spontaneous radiation, Majorana Demonstrator": [
+    2.54e-10,
+    "arXiv:2202.01343"
+   ]
+  },
+  "upper_m": 5.2e-05,
+  "decades_open": 5.311169627014861
+ },
+ "noise_at_ends": {
+  "2.5e-10 m": {
+   "sqrt_S_aa": 4.144960182496812e-08,
+   "heating_W_per_kg_3axes": 1.2885521185863005e-15
+  },
+  "1e-06 m": {
+   "sqrt_S_aa": 1.6779187916228962e-13,
+   "heating_W_per_kg_3axes": 2.1115586034609302e-26
+  },
+  "5.2e-05 m": {
+   "sqrt_S_aa": 4.474720591169326e-16,
+   "heating_W_per_kg_3axes": 1.501734327677607e-31
+  }
+ },
+ "touching_gold_spheres": {
+  "1e-05 m": {
+   "mass_kg": 1.010545636904717e-11,
+   "force_noise_N_rtHz": 5.362000735459351e-26,
+   "thermal_Q_over_T_needed_per_K_at_1Hz": 1.219622240166986e+18
+  },
+  "1e-04 m": {
+   "mass_kg": 1.010545636904717e-08,
+   "force_noise_N_rtHz": 1.6956135139549526e-24,
+   "thermal_Q_over_T_needed_per_K_at_1Hz": 1.2196222401669857e+18
+  },
+  "1e-03 m": {
+   "mass_kg": 1.010545636904717e-05,
+   "force_noise_N_rtHz": 5.36200073545935e-23,
+   "thermal_Q_over_T_needed_per_K_at_1Hz": 1.219622240166986e+18
+  },
+  "1e-02 m": {
+   "mass_kg": 0.01010545636904717,
+   "force_noise_N_rtHz": 1.6956135139549525e-21,
+   "thermal_Q_over_T_needed_per_K_at_1Hz": 1.219622240166986e+18
+  }
+ },
+ "size_independent_S_FF_over_m": 2.8451017783947457e-40,
+ "Q_over_T_needed_any_size_1Hz": 1.219622240166986e+18
+}

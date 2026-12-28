@@ -474,5 +474,40 @@
   "status": "computed",
   "evidence": "data/toe_pass13113_bits.json",
   "kill": "more precise data that raise $\\chi^2$"
+ },
+ {
+  "id": "I1",
+  "claim": "The match between the magic minimum and the strong coupling at many scales is one match of $y_t^2/g_3^2$; the joint minimum does not fix the couplings",
+  "status": "computed",
+  "evidence": "data/toe_pass13114_magic.json",
+  "kill": "an error in the amplitudes, or a measure whose joint minimum is the observed point"
+ },
+ {
+  "id": "I2",
+  "claim": "The clock for which records grow fastest recovers one history from a timeless state",
+  "status": "computed",
+  "evidence": "data/toe_pass13114_records_check.json",
+  "kill": "a system in which an inequivalent clock scores as high"
+ },
+ {
+  "id": "I3",
+  "claim": "A reversible law acting on a uniformly random soup never produces structure",
+  "status": "theorem",
+  "evidence": "data/toe_pass13114_soup.json",
+  "kill": "none (a bijection preserves the uniform distribution)"
+ },
+ {
+  "id": "I4",
+  "claim": "A gravity that cannot entangle remains allowed if it is smeared over a length between $2.5\\times10^{-10}\\,$m and about $5\\times10^{-5}\\,$m",
+  "status": "computed",
+  "evidence": "data/toe_pass13114_noise.json",
+  "kill": "force noise below $4G\\hbar m^2/d^3$ at a tested distance"
+ },
+ {
+  "id": "I5",
+  "claim": "Fusion rules with one Higgs field per sector realise 34 of the 36 quark textures with nine connected entries; abelian groups realise none",
+  "status": "computed",
+  "evidence": "data/toe_pass13114_fusion.json",
+  "kill": "an error in the enumeration"
  }
 ]
