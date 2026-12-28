@@ -55,6 +55,25 @@ def cost(w,r,power):
     return m+(w[-1]+1)**2/r[-1]
 
 
+def second(w,r,power):
+    """Exact directional recurrence along w -> w + epsilon (w+1)."""
+    m,d,dd=r[0]/2,0.,0.
+    for left,right,x,y in zip(w,w[1:],r,r[1:]):
+        t,h,u=(x+y)/2,y-x,(left+right)/2
+        a=2*(right-left)**2/(t*h)
+        E=math.exp(-a) if power==1 else 1/(1+a)
+        Ep=-2*a*(E if power==1 else E**2)
+        Epp=E*(4*a*a-2*a) if power==1 else 8*a*a*E**3-2*a*E**2
+        V=h*(1-u*u)**2/(2*t*t)
+        vp=2*h*u*(u*u-1)*(1+u)/t**2
+        vpp=2*h*(3*u*u-1)*(1+u)**2/t**2
+        b=m+V/2-t/2
+        dd=E*dd+2*Ep*(d+vp/2)+Epp*b+(1+E)*vpp/2
+        d=E*d+Ep*b+(1+E)*vp/2
+        m+=(t/2-m-V/2)*(1-E)+V
+    return dd+2*(w[-1]+1)**2/r[-1]
+
+
 def test(n,power,R=80.):
     x=brentq(lambda x:chain(x,n,R,power=power)[0],.32,.36,xtol=1e-14)
     res,m,S,history=chain(x,n,R,power=power,profile=True)
@@ -66,8 +85,10 @@ def test(n,power,R=80.):
     assert abs(deriv)<1e-8
     # Curvature of terminal objective in amplitude direction, not Lorentzian stability.
     z=w+1
-    e=1e-4
-    curv=(cost(w+e*z,r,power)+cost(w-e*z,r,power)-2*cost(w,r,power))/e**2
+    e=1e-3
+    approx=(cost(w+e*z,r,power)+cost(w-e*z,r,power)-2*cost(w,r,power))/e**2
+    curv=second(w,r,power)
+    assert curv<0 and abs(approx-curv)<1e-4
     return dict(n=n,power=power,R=R,w_h=x,m_R=m,S_h=S,derivative=deriv,
                 amplitude_curvature=curv,nodes=int(sum(w[1:]*w[:-1]<0)))
 
