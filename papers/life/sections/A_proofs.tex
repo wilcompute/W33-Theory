@@ -24,6 +24,8 @@ This appendix is for readers who know linear algebra and some algebraic geometry
 
 \emph{One loop, $L=N$.} The $N$ forms on $(\mathbb P^1)^N$ have intersection number $\prod_{kl}(2h_k+2h_l)=2^N\cdot2$ in units of $\prod_kh_k$. The factor $2$ counts the ways to assign each link to one of its ends, which are the two orientations of the loop. So solutions always exist, and if they are finite in number there are $2^{N+1}$, counted with multiplicity. They are finite for almost all strengths by the dimension count above. $\square$
 
+\paragraph{Proposition~\ref{pr:same}.} Put $u_k=u$ for all $k$. Every condition becomes $u^TJu=0$, in which only the symmetric part of $J$ enters, so the orientation of a link is irrelevant. On the conic $u\cdot u=0$ this is a form of degree four, with four zeros counted with multiplicity (all points, if the symmetric part of $J$ is a multiple of the identity). $\square$
+
 \paragraph{Copiers in one state.} Let $U_t$ be the permutation applied at step $t$ and $\Psi=(T+1)^{-1/2}\sum_t\ket t\otimes U_t\cdots U_1\ket p$. Then $H\Psi=0$ for $H=\frac12\sum_t\big[(\ket t\langle t|+\ket{t{+}1}\langle t{+}1|)\otimes1-\ket{t{+}1}\langle t|\otimes U_{t+1}-\ket t\langle t{+}1|\otimes U_{t+1}^\dagger\big]$. The copying gate exchanges $(x,0)$ and $(x,x)$ and leaves all other pairs alone.
 
 \paragraph{Proposition~\ref{pr:budget}.} Let $S_k$ be the entropy of part $k$, $d_k$ its number of states, and $S$ the entropy of the whole. With $B=\sum_k(\log d_k-S_k)$ and $I=\sum_kS_k-S$ we get $B+I=\sum_k\log d_k-S$. A reversible law keeps $S$ fixed. $\square$

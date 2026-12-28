@@ -44,3 +44,30 @@ Three things came out.
 \end{itemize}
 
 \C{L19} So progress in these worlds is slow rather than finished. In all six long runs the best copiers stood higher at the end than after the first tenth. Whether it would go on without end we cannot tell. Life on Earth found ways around the same barrier, among them repair of copying errors and the exchange of parts between genomes. Our programs have neither, and this is a natural next step.
+
+\subsection{Repair helps, mixing does not}
+
+We gave the programs the two tricks of life on Earth. For \emph{repair}, a symbol that had been idle now lowers the error rate of the string that carries it; each further one halves it again. Nobody put it into the first programs. It had to appear by accident and spread by itself. For \emph{mixing}, two copiers can exchange a stretch of their strings.
+
+\begin{center}\begin{tabular}{lcccc}\toprule
+copying errors & plain & repair & repair at a price & mixing\\\midrule
+0.03\% & 3.6 & 4.5 & 3.8 & 0.2\\
+0.1\% & 1.3 & 3.5 & 2.2 & 0.5\\
+0.3\% & 0.8 & 2.0 & 1.2 & 0.7\\\bottomrule
+\end{tabular}\end{center}
+
+(Average level, four worlds each. ``At a price'' means that each repair symbol costs 3\% of the food.) \C{L22} At the two higher error rates, every world with free repair climbed higher than every world without. At the lowest rate the worlds overlap. Mixing did harm: here a program is one long calculation, and a piece from another program usually spoils it. In living things, genes are more like separate tools, which can be exchanged one by one.
+
+\subsection{Greed beats thrift}
+
+Can life learn to make a finite supply last? In a new closed world each copier carries inherited appetites. They say how often it takes a blank page to replace a partner that is another copier, or junk. (Pages are used once and stamped with the time, so every step can still be undone.)
+
+\begin{center}\begin{tabular}{lc}\toprule
+appetite & lifespan (rounds)\\\midrule
+greedy: always take a page & 1600\\
+thrifty: only replace junk, and only one time in 15 & 13000\\
+no pages at all & 1500\\
+\textbf{appetite evolves, one common pantry} & \textbf{1700}\\\bottomrule
+\end{tabular}\end{center}
+
+Thrift makes life last eight times as long, and yet it is not what evolves. \C{L23} With a common pantry the appetite for replacing other copiers rose to 99\% in all three worlds, and the pages were gone after about 120 rounds. A thrifty copier saves pages for everybody, and its greedy neighbour uses them. This is known as the tragedy of the commons. When each small group of eight had a pantry of its own, greed grew much less (to 40--75\%), but thrift still did not win.

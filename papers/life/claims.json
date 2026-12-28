@@ -36,7 +36,7 @@
  },
  {
   "id": "L6",
-  "claim": "Networks without loops have a two-parameter family of quiet beginnings, those with one loop have $2^{N+1}$ (with multiplicity), all others none, for almost all laws between neighbours",
+  "claim": "For almost all neighbour laws with separate strengths on each link: networks without loops have a two-parameter family of quiet beginnings, those with one loop have $2^{N+1}$ (with multiplicity), all others none",
   "status": "theorem",
   "evidence": "data/toe_pass13118_quiet.json",
   "kill": "an error in the counting argument"
@@ -138,5 +138,33 @@
   "status": "computed",
   "evidence": "data/toe_pass13118_static.json",
   "kill": "none (explicit example)"
+ },
+ {
+  "id": "L21",
+  "claim": "If all links follow the same law, every network has a quiet beginning with all arrows alike",
+  "status": "theorem",
+  "evidence": "data/toe_pass13119_quiet.json",
+  "kill": "an error in the short proof"
+ },
+ {
+  "id": "L22",
+  "claim": "Repair genes spread by themselves and raise the level when copying errors are frequent; mixing does not help",
+  "status": "computed",
+  "evidence": "data/toe_pass13119_repair.json",
+  "kill": "plain worlds that climb as high"
+ },
+ {
+  "id": "L23",
+  "claim": "Thrift lengthens life in a closed world, but with a common pantry greed evolves",
+  "status": "computed",
+  "evidence": "data/toe_pass13119_frugal.json",
+  "kill": "thrift that spreads with a common pantry"
+ },
+ {
+  "id": "L24",
+  "claim": "With a fixed law and no schedule, one static state shows copying and new types, but better types do not win",
+  "status": "computed",
+  "evidence": "data/toe_pass13119_inside.json",
+  "kill": "better types that win in such a small ring"
  }
 ]
