@@ -1,0 +1,870 @@
+{
+ "targets": [
+  "none",
+  "x",
+  "x+y",
+  "2x+y",
+  "(2x+y)^x",
+  "(3x+2y)^x"
+ ],
+ "reward_chance": [
+  0.0,
+  0.1,
+  0.25,
+  0.45,
+  0.7,
+  1.0
+ ],
+ "background": 0.3,
+ "epochs": 1000,
+ "runs": [
+  {
+   "reversible": true,
+   "seed": 1,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     861,
+     45,
+     17,
+     26,
+     79,
+     3751
+    ],
+    "copier_mean_level": [
+     0.31,
+     0.44,
+     0.8,
+     0.48,
+     0.53,
+     3.65,
+     4.05,
+     3.95,
+     4.03,
+     4.32
+    ],
+    "final_levels": [
+     0.774,
+     0.009,
+     0.003,
+     0.002,
+     0.005,
+     0.208
+    ],
+    "epoch_when_level_reached_5pct": [
+     59,
+     349,
+     561,
+     561,
+     563
+    ],
+    "mean_blank_supply": 0.2145234375,
+    "winner": [
+     "fc21b28c1a04d432",
+     189,
+     15,
+     0,
+     1
+    ],
+    "winner_level": 5,
+    "replicators": 0.262,
+    "mean_symbols": 12.87,
+    "duel_winner_vs_ancestor": [
+     5513,
+     323
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     1679,
+     226,
+     17,
+     36,
+     0,
+     0
+    ],
+    "copier_mean_level": [
+     0.19,
+     0.39,
+     0.31,
+     0.34,
+     0.17,
+     0.2,
+     0.11,
+     0.09,
+     0.24,
+     0.3
+    ],
+    "final_levels": [
+     0.981,
+     0.014,
+     0.002,
+     0.002,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     170,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.21452343749999994,
+    "winner": [
+     "f1e10bf90f00f0ef",
+     23,
+     11,
+     1,
+     0
+    ],
+    "winner_level": 3,
+    "replicators": 0.086,
+    "mean_symbols": 5.04,
+    "duel_winner_vs_ancestor": null
+   }
+  },
+  {
+   "reversible": true,
+   "seed": 2,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     866,
+     65,
+     16,
+     16,
+     8,
+     4205
+    ],
+    "copier_mean_level": [
+     0.53,
+     0.99,
+     3.3,
+     3.68,
+     4.08,
+     4.08,
+     4.15,
+     4.1,
+     4.05,
+     4.1
+    ],
+    "final_levels": [
+     0.778,
+     0.011,
+     0.002,
+     0.002,
+     0.002,
+     0.204
+    ],
+    "epoch_when_level_reached_5pct": [
+     45,
+     198,
+     208,
+     221,
+     221
+    ],
+    "mean_blank_supply": 0.2081884765625,
+    "winner": [
+     "d9ccf9ab1b1f030d",
+     172,
+     14,
+     2,
+     1
+    ],
+    "winner_level": 5,
+    "replicators": 0.233,
+    "mean_symbols": 13.54,
+    "duel_winner_vs_ancestor": [
+     5712,
+     279
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     1557,
+     157,
+     40,
+     0,
+     0,
+     0
+    ],
+    "copier_mean_level": [
+     0.43,
+     0.33,
+     0.24,
+     0.31,
+     0.12,
+     0.2,
+     0.07,
+     0.23,
+     0.04,
+     0.12
+    ],
+    "final_levels": [
+     0.977,
+     0.019,
+     0.003,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     51,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.20818847656250022,
+    "winner": [
+     "0000000090000000",
+     26,
+     1,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.073,
+    "mean_symbols": 3.52,
+    "duel_winner_vs_ancestor": null
+   }
+  },
+  {
+   "reversible": true,
+   "seed": 3,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     906,
+     37,
+     22,
+     53,
+     130,
+     3813
+    ],
+    "copier_mean_level": [
+     0.38,
+     0.69,
+     0.98,
+     1.18,
+     2.3,
+     3.45,
+     4.13,
+     4.26,
+     4.13,
+     3.93
+    ],
+    "final_levels": [
+     0.796,
+     0.009,
+     0.003,
+     0.001,
+     0.003,
+     0.187
+    ],
+    "epoch_when_level_reached_5pct": [
+     47,
+     280,
+     366,
+     464,
+     525
+    ],
+    "mean_blank_supply": 0.18993896484375003,
+    "winner": [
+     "d21044cbf24cdf94",
+     193,
+     15,
+     1,
+     0
+    ],
+    "winner_level": 5,
+    "replicators": 0.219,
+    "mean_symbols": 13.71,
+    "duel_winner_vs_ancestor": [
+     5592,
+     733
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     1562,
+     183,
+     41,
+     30,
+     2,
+     1
+    ],
+    "copier_mean_level": [
+     0.33,
+     0.16,
+     0.2,
+     0.26,
+     0.26,
+     0.25,
+     0.13,
+     0.17,
+     0.16,
+     0.3
+    ],
+    "final_levels": [
+     0.98,
+     0.018,
+     0.002,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     48,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.18993896484375156,
+    "winner": [
+     "0000000900000000",
+     34,
+     1,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.075,
+    "mean_symbols": 2.67,
+    "duel_winner_vs_ancestor": null
+   }
+  },
+  {
+   "reversible": true,
+   "seed": 4,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     912,
+     172,
+     28,
+     53,
+     316,
+     3165
+    ],
+    "copier_mean_level": [
+     0.49,
+     0.8,
+     0.75,
+     0.93,
+     1.18,
+     2.01,
+     3.62,
+     4.23,
+     4.19,
+     4.03
+    ],
+    "final_levels": [
+     0.781,
+     0.014,
+     0.003,
+     0.002,
+     0.005,
+     0.196
+    ],
+    "epoch_when_level_reached_5pct": [
+     48,
+     132,
+     444,
+     536,
+     629
+    ],
+    "mean_blank_supply": 0.20226464843750003,
+    "winner": [
+     "43911fb1312eedff",
+     139,
+     16,
+     1,
+     0
+    ],
+    "winner_level": 5,
+    "replicators": 0.235,
+    "mean_symbols": 13.81,
+    "duel_winner_vs_ancestor": [
+     5592,
+     733
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     1410,
+     219,
+     78,
+     36,
+     1,
+     0
+    ],
+    "copier_mean_level": [
+     0.29,
+     0.27,
+     0.23,
+     0.28,
+     0.27,
+     0.39,
+     0.35,
+     0.37,
+     0.13,
+     0.11
+    ],
+    "final_levels": [
+     0.976,
+     0.017,
+     0.007,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     50,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.20226464843750003,
+    "winner": [
+     "0000000000000090",
+     28,
+     1,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.065,
+    "mean_symbols": 2.41,
+    "duel_winner_vs_ancestor": null
+   }
+  },
+  {
+   "reversible": true,
+   "seed": 5,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     949,
+     70,
+     33,
+     73,
+     159,
+     3488
+    ],
+    "copier_mean_level": [
+     0.4,
+     0.61,
+     0.55,
+     0.74,
+     0.75,
+     2.33,
+     4.14,
+     3.91,
+     4.12,
+     4.27
+    ],
+    "final_levels": [
+     0.778,
+     0.009,
+     0.002,
+     0.001,
+     0.002,
+     0.208
+    ],
+    "epoch_when_level_reached_5pct": [
+     50,
+     390,
+     563,
+     584,
+     590
+    ],
+    "mean_blank_supply": 0.21060693359375005,
+    "winner": [
+     "cbf29ddcbda2e942",
+     150,
+     16,
+     2,
+     1
+    ],
+    "winner_level": 5,
+    "replicators": 0.23,
+    "mean_symbols": 14.87,
+    "duel_winner_vs_ancestor": [
+     5300,
+     302
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     1564,
+     202,
+     31,
+     7,
+     0,
+     0
+    ],
+    "copier_mean_level": [
+     0.27,
+     0.42,
+     0.34,
+     0.26,
+     0.33,
+     0.18,
+     0.06,
+     0.16,
+     0.26,
+     0.14
+    ],
+    "final_levels": [
+     0.979,
+     0.02,
+     0.001,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     62,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.21060693359374966,
+    "winner": [
+     "00afffffffffffee",
+     29,
+     14,
+     0,
+     1
+    ],
+    "winner_level": 0,
+    "replicators": 0.066,
+    "mean_symbols": 4.28,
+    "duel_winner_vs_ancestor": null
+   }
+  },
+  {
+   "reversible": false,
+   "seed": 1,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     5221,
+     666,
+     230,
+     115,
+     4,
+     0
+    ],
+    "copier_mean_level": [
+     0.13,
+     0.26,
+     0.3,
+     0.27,
+     0.23,
+     0.16,
+     0.16,
+     0.33,
+     0.3,
+     0.23
+    ],
+    "final_levels": [
+     0.96,
+     0.023,
+     0.012,
+     0.005,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     117,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.007847656249999996,
+    "winner": [
+     "f0f0f010090f00f0",
+     96,
+     7,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.309,
+    "mean_symbols": 7.2,
+    "duel_winner_vs_ancestor": [
+     3670,
+     3640
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     5057,
+     664,
+     325,
+     84,
+     6,
+     0
+    ],
+    "copier_mean_level": [
+     0.11,
+     0.26,
+     0.31,
+     0.35,
+     0.14,
+     0.18,
+     0.32,
+     0.34,
+     0.26,
+     0.2
+    ],
+    "final_levels": [
+     0.951,
+     0.028,
+     0.019,
+     0.003,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     119,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.007847656250000033,
+    "winner": [
+     "7219cbc0000077c7",
+     43,
+     11,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.303,
+    "mean_symbols": 7.91,
+    "duel_winner_vs_ancestor": null
+   }
+  },
+  {
+   "reversible": false,
+   "seed": 2,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     5049,
+     761,
+     305,
+     57,
+     9,
+     0
+    ],
+    "copier_mean_level": [
+     0.21,
+     0.31,
+     0.23,
+     0.19,
+     0.34,
+     0.23,
+     0.3,
+     0.24,
+     0.28,
+     0.22
+    ],
+    "final_levels": [
+     0.947,
+     0.045,
+     0.005,
+     0.001,
+     0.001,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     79,
+     535,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.007384765624999992,
+    "winner": [
+     "1110101191010011",
+     56,
+     11,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.271,
+    "mean_symbols": 6.11,
+    "duel_winner_vs_ancestor": [
+     3670,
+     3640
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     4711,
+     908,
+     385,
+     45,
+     3,
+     0
+    ],
+    "copier_mean_level": [
+     0.19,
+     0.29,
+     0.19,
+     0.13,
+     0.15,
+     0.21,
+     0.38,
+     0.22,
+     0.33,
+     0.37
+    ],
+    "final_levels": [
+     0.914,
+     0.058,
+     0.027,
+     0.001,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     93,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.007384765624999984,
+    "winner": [
+     "009e00000000a009",
+     62,
+     4,
+     2,
+     1
+    ],
+    "winner_level": 0,
+    "replicators": 0.262,
+    "mean_symbols": 6.28,
+    "duel_winner_vs_ancestor": null
+   }
+  },
+  {
+   "reversible": false,
+   "seed": 3,
+   "mutation": 0.001,
+   "task": {
+    "copiers_by_level_last_half": [
+     4972,
+     764,
+     338,
+     90,
+     0,
+     0
+    ],
+    "copier_mean_level": [
+     0.12,
+     0.25,
+     0.32,
+     0.4,
+     0.33,
+     0.26,
+     0.27,
+     0.21,
+     0.31,
+     0.33
+    ],
+    "final_levels": [
+     0.945,
+     0.034,
+     0.018,
+     0.002,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     132,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.008867187499999998,
+    "winner": [
+     "000090dd00000000",
+     62,
+     3,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.27,
+    "mean_symbols": 4.95,
+    "duel_winner_vs_ancestor": [
+     3670,
+     3640
+    ]
+   },
+   "control": {
+    "copiers_by_level_last_half": [
+     5019,
+     636,
+     326,
+     26,
+     1,
+     0
+    ],
+    "copier_mean_level": [
+     0.12,
+     0.25,
+     0.16,
+     0.2,
+     0.14,
+     0.2,
+     0.29,
+     0.18,
+     0.26,
+     0.21
+    ],
+    "final_levels": [
+     0.952,
+     0.038,
+     0.009,
+     0.001,
+     0.0,
+     0.0
+    ],
+    "epoch_when_level_reached_5pct": [
+     121,
+     null,
+     null,
+     null,
+     null
+    ],
+    "mean_blank_supply": 0.008867187499999958,
+    "winner": [
+     "fff03009000000e2",
+     79,
+     7,
+     1,
+     0
+    ],
+    "winner_level": 0,
+    "replicators": 0.256,
+    "mean_symbols": 6.26,
+    "duel_winner_vs_ancestor": null
+   }
+  }
+ ]
+}

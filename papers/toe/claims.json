@@ -530,5 +530,33 @@
   "status": "theorem",
   "evidence": "data/toe_pass13115_balance.json",
   "kill": "none (conservation of total entropy)"
+ },
+ {
+  "id": "I9",
+  "claim": "For almost all neighbour-only laws on qubits (connected pieces of three or more sites) and almost every beginning, a timeless state contains no second beginning",
+  "status": "theorem",
+  "evidence": "data/toe_pass13116_local.json",
+  "kill": "an error in the exact rank computation or in the step that attaches a site"
+ },
+ {
+  "id": "I10",
+  "claim": "In searches, all exact fits to the energies and weights of four-site Ising chains were the original system; with three sites different systems share one list",
+  "status": "computed",
+  "evidence": "data/toe_pass13116_second.json",
+  "kill": "two inequivalent four-site chains with the same list"
+ },
+ {
+  "id": "I11",
+  "claim": "Under a reversible law, programs rewarded only with blank memory evolve to the hardest of five tasks; the same supply without regard to skill has no such effect",
+  "status": "computed",
+  "evidence": "data/toe_pass13116_task.json",
+  "kill": "a run with random supply that climbs as high"
+ },
+ {
+  "id": "I12",
+  "claim": "A register that is a function of the present state can be updated reversibly for ever with one register",
+  "status": "theorem",
+  "evidence": "data/toe_pass13116_budget.json",
+  "kill": "none (explicit inverse)"
  }
 ]

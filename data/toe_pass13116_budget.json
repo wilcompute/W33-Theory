@@ -1,0 +1,35 @@
+{
+ "bits_lost_per_overwrite": {
+  "2": 0.5,
+  "4": 1.3443609377704338,
+  "16": 3.284060432731387,
+  "256": 7.278683776660854,
+  "4096": 11.278652641546262
+ },
+ "machine": [
+  {
+   "steps": 5000,
+   "uncompute": false,
+   "registers_used": 5001,
+   "returned_exactly": true,
+   "moved": true
+  },
+  {
+   "steps": 5000,
+   "uncompute": true,
+   "registers_used": 1,
+   "returned_exactly": true,
+   "moved": true
+  }
+ ],
+ "cosmic": {
+  "horizon_radius_m": 1.6583650893412472e+26,
+  "blank_budget_nats": 3.308471922212397e+122,
+  "planck_cell_updates_per_horizon_time": 4.6456209390313236e+244,
+  "waste_allowed_per_update": 7.121700124983204e-123,
+  "one_record_per_cell_size_m": 5.562825486540609e-05,
+  "size_over_sqrt_R_lP": 1.0745699318235418,
+  "entropy_today_nats": 3.1e+104,
+  "share_used": 9.3698845657031e-19
+ }
+}
