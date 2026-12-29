@@ -1,0 +1,69 @@
+# Coherent path order produces a fixed-coupling compact Wilson perimeter law — and perimeter alone does not prove photons
+
+Follow-up to master 938a165 (Pass13131 and Pass13132 read; the former corrects the 3+1 record edge exponent, the latter finds strip growth still too fast). Previous native compact-rotor result in native_centres_paired_records_20261229/photon.md proved exponentially small but nonzero upper bound on the string slope using phase-only dressing. The new strategy deliberately changes geometry to make coherent path amplitudes controllable. This is a rigorous solvable **comparator**, not the native Freudenthal triangulation. The model is fully compact (cosine magnetic energy and integer electric spectra), at fixed nonzero coupling, with a growing width. It supplies both an escape from the prior phase-only obstruction and a counterexample to using a perimeter law alone as evidence of a propagating photon.
+
+## 1. Exact Gauss reduction of a bundle of genuine square loops
+
+Take a chain of ell+1 hubs. Between consecutive hubs put W distinct length-two paths via W degree-two midpoint vertices. For every edge ij of a connected d-regular branch graph G_W, add the oriented square face formed by path i and reversed path j. Put ordinary compact link angles and Wilson cosine on these square faces, electric coefficient U on every original link. Each original link belongs to only d faces. There is no magnetic term crossing adjacent bundles. Hub degree does grow with W, which is a decisive caveat; branch graph and routing are supplied.
+
+Gauss law at each midpoint equates the two link electric integers to n_i. Path angle theta_i is the sum of its two link angles modulo 2pi. The effective rotor coefficient is Ue=2U (two electric energies U n_i²/2). Gauss at the hubs equates the total integer flux Q=sum_i n_i between consecutive bundles. For zero external charge and open chain, Q=0 in each bundle. A +q,-q charge pair at the extreme hubs gives Q=q in every bundle. Gauge equivalence does not add an extra degree of freedom: physical Fourier basis is exactly the tuples of path integers satisfying these constraints. Connected G_W implies its oriented incidence vectors generate all integer charge-zero differences. The reduced Hamiltonian is the sum of ell independent identical operators
+H= (Ue/2) sum_i n_i² - K sum_ij in E(G_W) cos(theta_i-theta_j),
+on the respective q sector. The unique full-angle ground Omega is strictly positive by heat-kernel domination and thus invariant under all common shifts and graph automorphisms: it is precisely the q=0 ground. Its energy is E0. Denote lowest q-sector energy E_q. This is ordinary compact Wilson dynamics on a supplied complex, not an imposed effective Gaussian or Villain approximation.
+
+## 2. Exact amplitude/coherence bound on charge energy and bare Wilson rectangle
+
+Define F=(1/W) sum_i exp(i theta_i), p=<|F|²>_Omega. F has charge 1 and is a coherent average of all W elementary branch Wilson amplitudes, with variable modulus and possible zeros. The ground-transform identity yields
+< F Omega,(H-E0) F Omega > = (Ue/2) integral Omega² sum_i |partial_i F|² = Ue/(2W).
+Thus E1-E0 <= Ue/(2Wp). In the untruncated full model this identity is exact and nonperturbative.
+
+A matching lower bound follows by separating the normalized common-shift direction e=(1,...,1)/sqrt(W) in the kinetic energy of any normalized charge-q wavefunction psi: derivative along e is i q psi/sqrt(W), while |psi| is neutral and its derivative along e is zero. The orthogonal derivative energy of psi bounds that of |psi| by the diamagnetic inequality. The potential expectation is unchanged on taking modulus. Hence
+E_q-E0 >= Ue q²/(2W).
+In particular Ue/(2W) <= E1-E0 <= Ue/(2Wp). If p stays positive uniformly, the true charged gap is of order 1/W, not an optimization artifact.
+
+For a *fixed* branch i, let v_i=e^(i theta_i) Omega and Z_i(T)=<v_i,exp[-T(H-E0)] v_i>. If G_W is vertex transitive, Z_i is independent of i by symmetry, and the norm-square convexity of vectors exp[-T(H-E0)/2]v_i gives
+Z_i(T)>= <F Omega,exp[-T(H-E0)] F Omega>.
+The spectral measure of normalized F Omega and Jensen's inequality then give
+Z_i(T)>= p exp[-T Ue/(2Wp)].
+No asymptotic charged ground overlap or interchange of limits is needed. In a chain the bare selected-branch Wilson rectangle is the product of these factors, by exact factorization in the charged sector. If p>=c>0 independently of W, then for all T>=0,
+-log Z(ell,T) <= ell log(1/c) + Ue T ell/(2 c W).
+In the family with W>=ell this is a genuine uniform perimeter bound O(ell+T) at fixed K/Ue and growing aspect. The static charge gap lies between Ue ell/(2W) and Ue ell/(2cW); the string energy per hub step vanishes as W grows. **Fixed width** has a positive tension lower bound Ue/(2W); the geometry/limit cannot be omitted. The full long-time spectral rate for bare branch equals the charge gap by strictly positive Fourier coefficients in the connected neutral/charged sectors (as already shown in the previous native photon report). Even without this fact the finite-T perimeter lower bound holds. Two additional fixed single-link bottlenecks at ends add a finite source self-energy U and exp(-UT) factor without changing perimeter scaling, but this is not a physical inverse-distance Coulomb law.
+
+## 3. Obtain the uniform order p by two independent methods
+
+### A. Closed elementary expander estimate (no external rotor theorem needed)
+
+For z_i=e^(i theta_i), pointwise graph Poincare inequality gives sum_ij |z_i-z_j|² >= lambda [ W-|sum z_i|²/W ], with lambda the graph Laplacian gap. Therefore p>=1-2 <sum_ij(1-cos(theta_i-theta_j))>/(lambda W). Shift the potential by K|E|, so electric and magnetic energies are both nonnegative. A one-site normalized state supported on n=-m,...,m with amplitudes proportional to the positive open-chain sine eigenvector has mean <e^(i theta)>=cos(pi/(2m+2)), variance <n²><=m². Use its W-fold product as a trial for the *full* angle ground (which is neutral by positivity; we do not need the trial itself to be neutral). Its energy per rotor is at most Ue m²/2 + K d sin²(pi/(2m+2))/2. Thus
+p >= c_m = 1-[ m²/(K/Ue) + d sin²(pi/(2m+2)) ]/lambda.
+Choose any integer m>=1 with c_m>0. This provides a coupling and volume-uniform bound on the actual interacting ground-state order.
+
+The degree-six vertex-transitive LPS Ramanujan family has lambda>=6-2 sqrt(5)=1.527864... (primary Lubotzky–Phillips–Sarnak, [Ramanujan graphs, 1988](https://doi.org/10.1007/BF02126799)). It supplies W tending to infinity with fixed local face degree and fixed K. At K/Ue=30,m=4, c=.2759288015. At 100,m=5, c=.5733103408. At dimensionless time Ue T=W, the corresponding per-hub upper -log Wilson bounds are 3.099674 and 1.428456 respectively. These are analytic conservative bounds for the expander family, not simulated large-expander rotors.
+
+### B. Stronger local square-lattice branch graph via an established infrared bound
+
+One can replace the expander with an even LxL nearest-neighbor square torus (W=L²), degree four and vertex transitive. The Hamiltonian exactly matches the interacting planar quantum rotor model of [Wojtkiewicz–Pusz–Stachura, arXiv:1507.03079, Theorem 3.3 and eqs. 51–52](https://arxiv.org/abs/1507.03079), with I=1/Ue, J=K and unordered neighbor pairs. Their cosine-component Fourier two-point g_k obeys sum g_k=W/2 and for k≠0, g_k <= 1/[2 sqrt(IJ E(k))], E(k)=2-cos k_x-cos k_y. Because the unique ground is shift invariant, p=2 g_0/W. Their exact finite infrared inequalities imply
+p>=1-sqrt(Ue/K) W^(-1) sum_(k!=0) E(k)^(-1/2).
+A direct finite-volume shell bound: q_i=2pi*k_i/L, signed integers, max-norm shell m contains at most 8m points; E(q)>=8m²/L² by sin x >=2x/pi for x<=pi/2. Sum over m<=L/2 gives W^(-1) sum E^(-1/2)<=sqrt(2). Hence the same finite-time Wilson perimeter theorem holds with
+c=1-sqrt(2 Ue/K)>0 when K/Ue>2.
+At K/Ue=8, c=1/2 uniformly. This is a consequence of the established rotor infrared theorem plus our specific gauge/path comparator; the external theorem is not itself new. Unlike the expander branch graph, the branch-index interactions are geometrically nearest-neighbor on an ordinary square torus. The hub valence still grows, so this is not an embedding into a bounded-degree 3D space or the prior generalized Heawood torus.
+
+## 4. Why the amplitude actually matters, not just another phase dressing
+
+The phase-only obstruction from Dec29n has a direct realization here. For fixed Ue,K>0 and fixed maximum degree d of the branch graph, the conditional ground measure of any theta_i (holding the others fixed) is bounded below by a positive multiple of uniform, independently of W. To see this, split H=H_rest-(Ue/2)partial_i²+V_i, |V_i|<=Kd. For any fixed t>0, Feynman-Kac comparison bounds the full semigroup kernel above and below by the decoupled positive kernel times exp(±t Kd). The one-angle heat kernel on a circle has finite positive max/min ratio r_t. Ground-state eigenfunction identity then bounds Omega(theta_i,rest)/Omega(theta_i',rest)<=D=exp(2t Kd)r_t. The conditional density Omega² normalized at fixed rest is at least D^(-2) times uniform, with no volume dependence.
+
+For any smooth unit-modulus equivariant charge-one multiplier g, each angle-coordinate winding is an integer w_i, independent of the other coordinates; sum_i w_i=1. Uniform-angle integral of |partial_i g|² >= w_i² by Cauchy-Schwarz. The ground-transform energy is therefore at least Ue/(2D²) sum_i w_i² >= Ue/(2D²), uniformly in W. The same argument bundle-by-bundle for a phase-only multiplier with all ell charges fixed gives a linear lower bound ell Ue/(2D²). The prior H¹ phase-lift extension applies where defined; smooth class already proves a strict obstruction. The exact charge gap and coherent amplitude trial above instead scale ell/W. For arbitrarily large W this proves phase-only dressing cannot be optimal, even for a demonstrably perimeter-law model. The normalization and zeros of the summed path function are part of the actual escape, not decoration.
+
+## 5. Physical consequence and negative control
+
+Perimeter law is insufficient for photon dynamics. In the neutral sector H is a product of independent bundle Hamiltonians. Time evolution of any bundle-local gauge-invariant operator never spreads to another bundle; in the factorized neutral ground, all connected inter-bundle correlators of observables with disjoint support vanish for all times. There cannot be a longitudinally propagating Maxwell pole in this graph, despite the exact compact perimeter law at fixed coupling and width growing with distance. Both local propagation and independent transverse spectral residues remain necessary to claim photons. The high-valence hubs are essential to the comparator and explain why vanishing static charge energy is easier here than in the native bounded-degree lattice.
+
+A useful native target is not another fractional phase: find block-scale gauge-covariant path amplitudes with an order denominator bounded below, controlled derivative numerator, and genuine local transport between blocks. Our bound gives a precise benchmark for the missing uniform coherence. No implication from this comparator to the Freudenthal topology, monopole spectrum, or interacting photon at fixed coupling has been demonstrated.
+
+Repo search cross-checked exact phrases "Ramanujan Wilson", "coherent path rotor" and "parallel rotor perimeter"; prior hits include the recent native phase-only and compact polar packets, earlier W33 Wilson graph work, no matching bundle comparator found. Primary literature also distinguishes deconfinement from propagating field: [Guth's 4D Villain perimeter proof](https://doi.org/10.1103/PhysRevD.21.2291) and [Frohlich–Marchetti fluctuating Mandelstam strings](https://arxiv.org/abs/hep-th/9812004), neither used as a proof for the native real-time cosine Hamiltonian.
+
+## 6. Executed numerical controls and a deliberately failed cutoff
+
+The replay solves compact charge-neutral and charge-one integer Fourier matrices for K2, K3, C4, K4, K3,3. Twenty-two numerically controlled cases (current cutoffs through 20, up to 88,242 charged basis states) checked the spectral gap sandwich to tolerance 5e-4, the ideal coherent numerator Ue/(2Wp) against the actual truncated trial energy (maximum discrepancy 3.0228201e-5), expander order lower bound, and the finite-time Jensen lower bound at three times (66 checks). All passed. In C4 at K/Ue=100, p=.97609381545, charge gap/Ue=.12499999825, lower exact untruncated bound .125, trial upper .12806146092; Wilson at dimensionless T=3 is .67079042161 vs coherent lower .66472560097. These numbers are current-cutoff approximations, not rigorous error enclosures. In K3,3 at K/Ue=1, p=.77330416695, charge gap .08354748579, flat lower .08333333, ideal upper .10776268498.
+
+An intentionally inadequate asymmetric neutral/charged current cutoff (K3,3 K/Ue=30, M=3 versus q1 cutoff4) gives a spurious *negative* charge gap -8.873753948 and Z(3)>2.7e11. This violates the analytic full-model constraints and is explicitly rejected as unphysical, demonstrating why cutoff convergence cannot be inferred from the existence of a positive Fourier ground alone. The file retains it flagged as deliberate_cutoff_failure. No such failure is claimed as a physical result.
+
+Also verified 3000 direct pointwise graph Poincare inequalities and eight finite square-torus infrared sums (L=4 through 512), all below sqrt(2), with last sum 0.9074582088159739. The untruncated proofs are analytic; numerics are controls. The entry point is OPENBLAS_NUM_THREADS=1 python photon.py; all 22 main-case assertions, one expected-failure control, Poincare and IR shell checks executed in Python (IR loop run separately as well). No hardware or repository-wide CI claimed.

@@ -1,0 +1,45 @@
+{
+  "twoCases": [
+    34992,
+    34992,
+    8748
+  ],
+  "twoAccept": [
+    4374,
+    34992,
+    8748
+  ],
+  "threeErasureCases": 20412,
+  "postselectDictionarySize": 66096,
+  "pulses": 36,
+  "twoRailPulses": 27,
+  "singleRailPulses": 9,
+  "sumError": 3.6739403974420594e-16,
+  "fourierError": 3.1401849173675503e-16,
+  "chargeChecks": 133056,
+  "maxChargeLeak": 0,
+  "faultTypes": 432,
+  "localFaultColumns": 3888,
+  "totalNonzeroFaultBranches": 18249,
+  "leakBranches": 14772,
+  "nontrivialOutcomeBranches": 2694,
+  "coherentRows": 4291,
+  "maxNormResidual": 8.881784197001252e-16,
+  "logicalWords": [
+    81,
+    81,
+    81
+  ],
+  "minLogical": 4,
+  "distances": {
+    "4": 13122,
+    "7": 26244
+  },
+  "corruptions": 6804,
+  "uniqueDecodedRecords": 6804,
+  "sumIdentities": 59049,
+  "fourierIdentities": 59049,
+  "fourierUnexpected": 58320,
+  "pairChecks": 8503056,
+  "correctionIdentities": 27
+}
