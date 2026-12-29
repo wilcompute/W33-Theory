@@ -635,5 +635,19 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13128_higgs.py",
   "kill": "evidence for a large Higgs curvature coupling"
+ },
+ {
+  "id": "I24",
+  "claim": "The scalar with coupling $1/6$ required by the balance rule is the minimally coupled scalar of the record-distance route, seen in the metric $\\cosh^2(\\phi/\\sqrt6)\\,g$ of vanishing Ricci scalar",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13129_join.py",
+  "kill": "an algebraic error"
+ },
+ {
+  "id": "I25",
+  "claim": "On random causal orders, keeping $N$ divided by the longest chain as the number of modes gives entropy growing as $\\frac16\\ln N$ in 1+1 and about $N^{0.37}$ in 2+1",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13129_witness.py",
+  "kill": "departure from the edge law at larger $N$"
  }
 ]

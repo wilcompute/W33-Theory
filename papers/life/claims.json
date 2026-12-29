@@ -2098,5 +2098,47 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/curvature_from_record_clouds/walk.json",
   "kill": "a reversal or permutation error"
+ },
+ {
+  "id": "L301",
+  "claim": "Waves that best predict unseen relations between events remain a fixed fraction of the number of events, so prediction does not remove the surplus",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13129_witness.py",
+  "kill": "a falling fraction at larger size"
+ },
+ {
+  "id": "L302",
+  "claim": "Keeping as many waves as events divided by the longest chain makes records grow with the edge in one and two dimensions of space as the number of events grows",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13129_witness.py",
+  "kill": "a power that moves away from the edge law at larger size"
+ },
+ {
+  "id": "L303",
+  "claim": "A plain field with coupling 0 and one with coupling 1/6 are one theory in two rulers; the event ruler is singled out by vanishing total curvature, and holding its volume fixed removes the extra term of the balance rule",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13129_join.py",
+  "kill": "an algebraic error"
+ },
+ {
+  "id": "L304",
+  "claim": "For a massless field of which only changes are observable, the capacity of a small ball counts motion with weight 2/3 and gradients with weight 2",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13129_shift.py",
+  "kill": "a different weight on a finer lattice"
+ },
+ {
+  "id": "L305",
+  "claim": "Without owner, restraint or special symbols, copies finished in one visit survive raiders in 4 of 4 worlds if head positions are unbounded and in 0 of 4 if they are bounded",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13129_distance.py",
+  "kill": "survival with bounded heads"
+ },
+ {
+  "id": "L306",
+  "claim": "Within 18000 rounds the hardest task dominates in 12 of 12 worlds that begin careless and in 0 of 12 that begin careful; an inert control gives 6 of 6",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13129_rate.py",
+  "kill": "equal success of careful worlds"
  }
 ]

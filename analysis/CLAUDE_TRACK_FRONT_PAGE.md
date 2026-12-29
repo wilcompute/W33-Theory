@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13129:** both gravity routes are one theory in two rulers; modes = events / longest chain gives the edge law in N (1+1, 2+1), size dependence only partial; shift-symmetric massless scalars get weight 4/3 in the balance rule; distance is a wall without special symbols; careful worlds lose care, learn, then regain some.
+
 **Pass 13128:** worlds invent walls (12/12) and proofreading (12/12); contest walls take learning worlds to the hardest task (11/12); the balance rule fixes scalar curvature coupling xi=1/6; more witnesses do NOT give the surface law.
 
 **Programme:** the Higgs quartic zero λ(μ₀) = 0 at μ₀ ≈ 4.9·10¹⁰ GeV (PDG 2026 M_t = 172.60 ± 0.27), and the competing completions that explain it.
