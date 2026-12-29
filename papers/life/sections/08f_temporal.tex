@@ -1,0 +1,63 @@
+\section{One qutrit at two times}\label{sec:temporal}
+
+The question is whether the mathematical space of two qutrits could instead describe one qutrit at two moments. There is an exact way to make that comparison. A qutrit has three orthogonal states. A quantum channel describes a transition from its input to its output, and its Choi operator uses two three-dimensional indices. This gives a nine-dimensional process representation even if the actual experiment passes a single carrier through the two times. It is not nine independently controllable single-time modes.
+
+\subsection{Where three positive and three negative directions come from}
+
+Prepare the input maximally mixed and observe the correlations of sequential projective measurements. A convenient representation is the input partial transpose of the normalized Choi operator, called a pseudo-density operator. For the identity channel it is exactly one third of the swap operator: it interchanges the two temporal indices.
+
+Of its nine directions, six have eigenvalue $+1/3$ and three have eigenvalue $-1/3$. Choose one common qutrit basis. Three positive directions have equal input and output labels. The remaining six are three ordered pairs of distinct labels:
+\[
+ (01,10),\qquad (02,20),\qquad(12,21).
+\]
+Within each pair the symmetric combination is positive and the antisymmetric one negative. Thus their six-dimensional signed form has signature $(3,3)$. The same signature holds for all nonzero pair coherences of a dephasing channel in that basis. \C{L96}
+
+These signs are not probabilities of negative-energy particles. They are reconstructed temporal correlation operators; the actual sequential measurement probabilities stay nonnegative. The choice of the diagonal directions to remove is basis-dependent.
+
+There is a further exact symmetry. For every qutrit Pauli channel, common translations and phases on the two temporal indices commute with the correlation operator. They form a three-dimensional Heisenberg representation repeated three times. In collective and relative coordinates the operator is identity on the collective label times a $3\times3$ relative operator. For the identity channel, the latter is relative-label parity, up to normalization.
+
+Among all 511 nonempty equally weighted subsets of the nine Weyl channels, 315 have inertia $(6,3,0)$ in order positive, negative, zero. The others have no negative eigenvalues. Notably, the twelve collinear triples of the affine Pauli plane give exactly the twelve rank-three positive cases. \C{L97} Thus the paired temporal algebra controls substantial operator information, not just dimensions.
+
+\subsection{The forty-point process geometry}
+
+The projective two-index Pauli commutation geometry, known as $W(3,3)$, describes the Weyl labels of the Choi space. The condition that a map preserve trace excludes some ordinary two-qutrit states. Restricting to normalized stabilizer projectors gives exactly 325 deterministic single-qutrit channel records: one depolarizing channel, twelve pure stabilizer resets, 96 Pauli transfer channels of rank three, and 216 unitary Clifford channels. \C{L98}
+
+All 105625 ordered pairs of these discrete channels compose within the set, but only 10693 commute. Two channels can have identical unordered exchange counts and equal absolute transfer support and still differ in a phase after composition. This is an exact example of why counting alone does not identify a reversible record's operator content.
+
+It uses the established Choi correspondence and temporal correlation formalism \cite{choi,zhao}. We distinguish the mathematical two-time representation from physical spatial entanglement: the latter needs a second physical subsystem, whereas the sequential correlators can be measured by repeatedly preparing one carrier.
+
+\subsection{Comparison with the six conserved gravitational source directions}
+
+The four Pauli coordinates split into a two-coordinate input and two-coordinate output. Their alternating two-plane coordinates give six coordinates with the Klein quadratic form
+\[
+ 2(uv-\det M),\qquad M\in\mathbb R^{2\times2}.
+\]
+This auxiliary real form has signature $(3,3)$. In the finite field of three elements, the full Klein quadric has 130 points, and the input/output symplectic-isotropy condition selects the forty $W(3,3)$ Lagrangian lines as a hyperplane section. The section itself has five real coordinates in the analogous real construction, not six.
+
+Remarkably, the conserved static gravitational source direction from the earlier constraint calculation is exactly isometric to the ambient split form. For density $\rho$, transverse stress trace $s$, current $(j_1,j_2)$ and transverse traceless stress $(p,q)$, set
+\[
+ u=\rho,\quad v=\rho/4+s/2,\quad
+ M=\begin{pmatrix}j_1+p&-j_2+q\\j_2+q&j_1-p\end{pmatrix}.
+\]
+Then $2(uv-\det M)$ is exactly the six-source numerator
+$\rho^2/2+\rho s-2(j_1^2+j_2^2)+2(p^2+q^2)$. The temporal three-pair form also admits an explicit isometry. \C{L99} This is stronger than matching the count of signs.
+
+However, the physical rotation test must also work. Gravity's transverse current rotates at the ordinary angle, while its transverse traceless components rotate at twice that angle. If the temporal input and output rotate together with the same angle, their natural mixed-label action does not have these two different weights. An equivariant real comparison can be obtained by assigning different half-angle weights $3\theta/2$ and $\theta/2$ to the two label planes, but those weights are not supplied by the common single-qutrit action. \C{L100} A physical derivation must explain this distinction. Our auxiliary real $(3,3)$ form is not the signature of spacetime, and the equality does not yet derive gravity from temporal entanglement.
+
+\subsection{Two optical modes and two clocks}
+
+Two photons shared between two optical modes form a three-dimensional spin-one register. Reciprocal beam-splitter coupling can establish relative phase coherence, with entanglement entropy $1.5$ bits between the modes at zero detuning, while each individual mode has no absolute phase expectation. One photon in three modes also supplies a qutrit, but admits different optical operations.
+
+In fact, among 216 projective qutrit Clifford gates, only six can be realized by passive two-mode optics on the two-photon spin-one encoding. A single photon in three modes does not have this passive-control restriction. \C{L101} Thus dimension matching is not an identification of available physical operations. The preceding two-time operator space is different again.
+
+For two actual cyclic clocks of periods $p,q$, a supplied reciprocal energy penalty favoring equal fractional phases has exactly $\gcd(p,q)$ locked configurations. The first transitions between neighboring locked configurations are produced by virtual local ticks. For $p=6,q=9$, the two clocks make two and three ticks respectively and the leading common gear hopping has coefficient ten at fifth perturbative order, $-10J^5/\Delta^4$ for equal coupling. Its three-state gap is $30J^5/\Delta^4$. \C{L102} The 54-state computation agrees with that leading coefficient as hopping decreases. One count is not automatically a universal clock rate, and a closed coherent Hamiltonian need not relax into synchronization.
+
+\subsection{Further controls on the proposed microscopic theory}
+
+A measurement-free parent construction for the quiet beginning now replaces the earlier heralded singlet amplitude by a three-state local history clock on each block of four spins. Positive propagation and terminal penalties yield exactly four dressed quiet ground branches, with a volume-independent unperturbed gap for distinct quiet roots. \C{L103} The auxiliary clock architecture and penalties are supplied; the native finite-coupling unique branch and spontaneous preparation remain open.
+
+For the tensor-source problem, an exact reduced Weyl Gauss sector can be equipped with two positive finite-spin oscillator modes. Each has a positive vacuum pole at every finite register size, and a controlled fixed-time oscillator limit survives a noncommuting mobile source coupling. \C{L104} The global mode identification and number-operator Hamiltonian are supplied, not derived from microscopic local shears.
+
+Trying to keep the charged matter mass finite in the induced compact gauge limit exposed a different obstruction: reducing the actual unit-charge cost also reduces the denominators that produce the electric and magnetic terms. At low charge cost the charged population cannot vanish uniformly with volume. A nonrelativistic alternative scaling can balance bare kinetic, photon and Coulomb terms after subtracting a heavy rest threshold; dressed-charge and thermodynamic limits are unproved. \C{L105}
+
+Finally we made the reversible decoder pay explicit energy for new live organisms and, in a second comparator, for its helper. All 512 trajectories reversed with exact energy accounting. Correct decoder adaptation persists but weakens under scarce work and paid helpers. \C{L106} This does not turn the prepared ecology into a Gibbs experiment. The two-contrast thermal theorem applies only with its actual forward and reverse equilibrium preparations; energy sequestration in a reversible charged store is not automatically heat or irreversible dissipation.

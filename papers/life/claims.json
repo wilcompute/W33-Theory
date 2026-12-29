@@ -663,5 +663,82 @@
   "status": "computed",
   "evidence": "data/toe_pass13123_recycle.json",
   "kill": "takeovers with random letters"
+ },
+ {
+  "id": "L96",
+  "claim": "A single-qutrit identity temporal correlation operator has six positive and three negative directions; its basis off-diagonal part and coherent dephasing comparators have signature (3,3)",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/temporal_signature.md",
+  "kill": "a failure of the pair-block calculation"
+ },
+ {
+  "id": "L97",
+  "claim": "The paired Pauli channel PDM has a collective-relative factorization; 511 equal-subset channels have the stated exact affine inertia census",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/temporal_signature.json",
+  "kill": "a mismatch in the integer inertia or affine incidence census"
+ },
+ {
+  "id": "L98",
+  "claim": "There are 325 deterministic stabilizer Choi projector channels on one qutrit and all their ordered compositions close",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/temporal.md",
+  "kill": "failure of the subgroup enumeration or exact transfer composition"
+ },
+ {
+  "id": "L99",
+  "claim": "The ambient Klein form, temporal three-pair form and supplied static conserved-source quadratic form admit the explicit isometries",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/temporal_signature.md",
+  "kill": "a failure of the polynomial identities"
+ },
+ {
+  "id": "L100",
+  "claim": "Equal input-output rotations cannot reproduce the distinct current and transverse traceless rotation weights under the stated isometry",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/temporal_signature.md",
+  "kill": "a failed weight comparison"
+ },
+ {
+  "id": "L101",
+  "claim": "Only six of the 216 projective qutrit Clifford gates occur in the passive two-mode two-photon spin-one encoding",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/temporal_signature.md",
+  "kill": "a violation of the spin-coherent or monomial restriction"
+ },
+ {
+  "id": "L102",
+  "claim": "A reciprocal counter lock induces the stated virtual gear hopping and unequal local tick counts; a fixed-number optical qutrit supports relative coherence",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/clock.md",
+  "kill": "a failure of the shortest-path coefficient or spin-one formula"
+ },
+ {
+  "id": "L103",
+  "claim": "Supplied local three-state block clocks realize the dressed quiet four-branch parent with a uniform unperturbed gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/quiet.md",
+  "kill": "failure of kernel or finite-block projector gap argument"
+ },
+ {
+  "id": "L104",
+  "claim": "Supplied exact logical Gauss registers with finite-spin oscillator Hamiltonian have positive poles and controlled fixed-time moving-source limit",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/gravity.md",
+  "kill": "a failure of the ladder pole or convergence bound"
+ },
+ {
+  "id": "L105",
+  "claim": "Lowering the actual unit charge cost cannot retain the controlled induced neutral gauge scale with finite relative rest mass",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/photon.md",
+  "kill": "a failure of the virtual denominator or charge-density bound"
+ },
+ {
+  "id": "L106",
+  "claim": "Energy-accounted reversible recycler populations retain adaptation with work and helper costs; all tested trajectories reverse exactly",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/temporal_qutrit_split_signature_20261229/ecology.json",
+  "kill": "failure of the energy or inversion census"
  }
 ]
