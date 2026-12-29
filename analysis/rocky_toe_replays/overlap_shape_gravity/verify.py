@@ -12,7 +12,7 @@ def check(a,b):
         for x,y in zip(a,b):check(x,y)
     elif isinstance(a,str):assert a==b
     else:np.testing.assert_allclose(a,b,atol=2e-8,rtol=1e-6)
-for name in ['kinematics','exceptional','finite','overlap','matter']:
+for name in ['kinematics','exceptional','finite','access','overlap','matter']:
     r=json.loads(subprocess.check_output([sys.executable,'-B',name+'.py'],cwd=root,env=dict(os.environ,OPENBLAS_NUM_THREADS='1')))
     check(json.loads((root/(name+'.json')).read_text()),r)
     if name=='overlap':
