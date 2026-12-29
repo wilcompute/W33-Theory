@@ -1,0 +1,710 @@
+{
+  "exact_cyclotomic_traces": 5184,
+  "adjoint_checks": 216,
+  "mub_overlap_checks": 5184,
+  "commutator_pairs": 46656,
+  "support_size": 72,
+  "genus_laws": [
+    {
+      "g": 1,
+      "entropy_bits": 5.9883853496779285,
+      "tv_from_uniform": 0.16666666666666669,
+      "pmax": 0.046296296296296294,
+      "identity_probability": 0.046296296296296294,
+      "distribution_count_classes": [
+        [
+          216,
+          9
+        ],
+        [
+          576,
+          54
+        ],
+        [
+          1431,
+          8
+        ],
+        [
+          2160,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    },
+    {
+      "g": 2,
+      "entropy_bits": 6.1586193789497905,
+      "tv_from_uniform": 0.03587962962962963,
+      "pmax": 0.01809252829218107,
+      "identity_probability": 0.01809252829218107,
+      "distribution_count_classes": [
+        [
+          23794560,
+          9
+        ],
+        [
+          29859840,
+          54
+        ],
+        [
+          38852055,
+          8
+        ],
+        [
+          39383496,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    },
+    {
+      "g": 3,
+      "entropy_bits": 6.1692189249064615,
+      "tv_from_uniform": 0.008326903292181033,
+      "pmax": 0.014817491207811785,
+      "identity_probability": 0.014817491207811785,
+      "distribution_count_classes": [
+        [
+          1328200022016,
+          9
+        ],
+        [
+          1408620036096,
+          54
+        ],
+        [
+          1504476344511,
+          8
+        ],
+        [
+          1504863765000,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    },
+    {
+      "g": 4,
+      "entropy_bits": 6.169880941949769,
+      "tv_from_uniform": 0.0020102809213534247,
+      "pmax": 0.014112306417612406,
+      "identity_probability": 0.014112306417612406,
+      "distribution_count_classes": [
+        [
+          64812649198878720,
+          9
+        ],
+        [
+          65800821308129280,
+          54
+        ],
+        [
+          66869206940354535,
+          8
+        ],
+        [
+          66869489369891016,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    },
+    {
+      "g": 5,
+      "entropy_bits": 6.169922249232062,
+      "tv_from_uniform": 0.0004946319079281222,
+      "pmax": 0.013943848817612084,
+      "identity_probability": 0.013943848817612084,
+      "distribution_count_classes": [
+        [
+          3058633075563223842816,
+          9
+        ],
+        [
+          3070419108534593519616,
+          54
+        ],
+        [
+          3082621108211684573391,
+          8
+        ],
+        [
+          3082621314102816668040,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    },
+    {
+      "g": 6,
+      "entropy_bits": 6.169924829452941,
+      "tv_from_uniform": 0.0001227759411586444,
+      "pmax": 0.013902530673063778,
+      "identity_probability": 0.013902530673063778,
+      "distribution_count_classes": [
+        [
+          143116810322960346230292480,
+          9
+        ],
+        [
+          143255630417785746955960320,
+          54
+        ],
+        [
+          143396606985929717686717815,
+          8
+        ],
+        [
+          143396607136024352983716936,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    },
+    {
+      "g": 7,
+      "entropy_bits": 6.169924990693309,
+      "tv_from_uniform": 3.05959813092704e-05,
+      "pmax": 0.01389228844256981,
+      "identity_probability": 0.01389228844256981,
+      "distribution_count_classes": [
+        [
+          6682119687402720077227141103616,
+          9
+        ],
+        [
+          6683745872016349786814740955136,
+          54
+        ],
+        [
+          6685383235861959807780740143071,
+          8
+        ],
+        [
+          6685383235971378796912252502280,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    },
+    {
+      "g": 8,
+      "entropy_bits": 6.169925000770505,
+      "tv_from_uniform": 7.638105996161416e-06,
+      "pmax": 0.013889737567336066,
+      "identity_probability": 0.013889737567336066,
+      "distribution_count_classes": [
+        [
+          311817901319912042947970804314275840,
+          9
+        ],
+        [
+          311836905357996426925553927281704960,
+          54
+        ],
+        [
+          311855967349273559236942771026917895,
+          8
+        ],
+        [
+          311855967349353325680019643536781256,
+          1
+        ]
+      ],
+      "fixed_7bit_perfect": true
+    }
+  ],
+  "coherent_controller": [
+    {
+      "g": 1,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.1685644431995965,
+      "dephased_accept_same_measurement": 0.16189822979946428,
+      "dephased_conditional_entanglement_fidelity": 0.5830363347006478
+    },
+    {
+      "g": 2,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.16992465767276,
+      "dephased_accept_same_measurement": 0.1270106642400593,
+      "dephased_conditional_entanglement_fidelity": 0.292251389118345
+    },
+    {
+      "g": 3,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.169925001358337,
+      "dephased_accept_same_measurement": 0.1251227760410949,
+      "dephased_conditional_entanglement_fidelity": 0.23739463512104717
+    },
+    {
+      "g": 4,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.1699250014422917,
+      "dephased_accept_same_measurement": 0.12500763810602086,
+      "dephased_conditional_entanglement_fidelity": 0.22581778346881712
+    },
+    {
+      "g": 5,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.1699250014423117,
+      "dephased_accept_same_measurement": 0.12500047694470712,
+      "dephased_conditional_entanglement_fidelity": 0.22310288033485937
+    },
+    {
+      "g": 6,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.169925001442312,
+      "dephased_accept_same_measurement": 0.1250000298036501,
+      "dephased_conditional_entanglement_fidelity": 0.22244057121026894
+    },
+    {
+      "g": 7,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.1699250014423126,
+      "dephased_accept_same_measurement": 0.1250000018626615,
+      "dephased_conditional_entanglement_fidelity": 0.22227662007818458
+    },
+    {
+      "g": 8,
+      "coherent_outcomes": 9,
+      "coherent_success": 1.0,
+      "coherent_entropy_bits": 3.169925001442312,
+      "dephased_accept_same_measurement": 0.12500000011641546,
+      "dephased_conditional_entanglement_fidelity": 0.2222358013887003
+    }
+  ],
+  "uniform_probe": [
+    {
+      "k": 1,
+      "rank": 9,
+      "p_guess": 0.125,
+      "p_unambiguous": 0.0,
+      "eigenvalue_counts": [
+        [
+          0.0,
+          63
+        ],
+        [
+          7.99999999999999,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -3,
+          21
+        ],
+        "multiplicities": [
+          63,
+          9
+        ]
+      }
+    },
+    {
+      "k": 2,
+      "rank": 45,
+      "p_guess": 0.6107022603955161,
+      "p_unambiguous": 0.0,
+      "eigenvalue_counts": [
+        [
+          0.0,
+          27
+        ],
+        [
+          1.3333333333333302,
+          36
+        ],
+        [
+          2.6666666666666647,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -9,
+          3,
+          15
+        ],
+        "multiplicities": [
+          27,
+          36,
+          9
+        ]
+      }
+    },
+    {
+      "k": 3,
+      "rank": 69,
+      "p_guess": 0.9520283072980305,
+      "p_unambiguous": 0.0,
+      "eigenvalue_counts": [
+        [
+          0.0,
+          3
+        ],
+        [
+          0.9999999999999979,
+          64
+        ],
+        [
+          1.333333333333333,
+          4
+        ],
+        [
+          2.6666666666666674,
+          1
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -27,
+          0,
+          9,
+          45
+        ],
+        "multiplicities": [
+          3,
+          64,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "k": 4,
+      "rank": 72,
+      "p_guess": 0.9976238757681133,
+      "p_unambiguous": 0.8888888888888881,
+      "eigenvalue_counts": [
+        [
+          0.8888888888888881,
+          27
+        ],
+        [
+          1.0370370370370352,
+          36
+        ],
+        [
+          1.1851851851851851,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -9,
+          3,
+          15
+        ],
+        "multiplicities": [
+          27,
+          36,
+          9
+        ]
+      }
+    },
+    {
+      "k": 5,
+      "rank": 72,
+      "p_guess": 0.9997426523824404,
+      "p_unambiguous": 0.9876543209876518,
+      "eigenvalue_counts": [
+        [
+          0.9876543209876518,
+          63
+        ],
+        [
+          1.0864197530864192,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -3,
+          21
+        ],
+        "multiplicities": [
+          63,
+          9
+        ]
+      }
+    },
+    {
+      "k": 6,
+      "rank": 72,
+      "p_guess": 0.9999714041848071,
+      "p_unambiguous": 0.9876543209876535,
+      "eigenvalue_counts": [
+        [
+          0.9876543209876535,
+          7
+        ],
+        [
+          0.9999999999999948,
+          64
+        ],
+        [
+          1.086419753086424,
+          1
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -9,
+          0,
+          63
+        ],
+        "multiplicities": [
+          7,
+          64,
+          1
+        ]
+      }
+    },
+    {
+      "k": 7,
+      "rank": 72,
+      "p_guess": 0.9999967205374087,
+      "p_unambiguous": 0.9986282578875143,
+      "eigenvalue_counts": [
+        [
+          0.9986282578875143,
+          63
+        ],
+        [
+          1.00960219478738,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -3,
+          21
+        ],
+        "multiplicities": [
+          63,
+          9
+        ]
+      }
+    },
+    {
+      "k": 8,
+      "rank": 72,
+      "p_guess": 0.9999996341898352,
+      "p_unambiguous": 0.9986282578875162,
+      "eigenvalue_counts": [
+        [
+          0.9986282578875162,
+          27
+        ],
+        [
+          1.0004572473708255,
+          36
+        ],
+        [
+          1.0022862368541374,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -9,
+          3,
+          15
+        ],
+        "multiplicities": [
+          27,
+          36,
+          9
+        ]
+      }
+    },
+    {
+      "k": 9,
+      "rank": 72,
+      "p_guess": 0.9999999593544232,
+      "p_unambiguous": 0.9986282578875173,
+      "eigenvalue_counts": [
+        [
+          0.9986282578875173,
+          3
+        ],
+        [
+          0.9999999999999954,
+          64
+        ],
+        [
+          1.0004572473708269,
+          4
+        ],
+        [
+          1.0022862368541405,
+          1
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -27,
+          0,
+          9,
+          45
+        ],
+        "multiplicities": [
+          3,
+          64,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "k": 10,
+      "rank": 72,
+      "p_guess": 0.9999999954830439,
+      "p_unambiguous": 0.9998475842097226,
+      "eigenvalue_counts": [
+        [
+          0.9998475842097226,
+          27
+        ],
+        [
+          1.000050805263423,
+          36
+        ],
+        [
+          1.0002540263171262,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -9,
+          3,
+          15
+        ],
+        "multiplicities": [
+          27,
+          36,
+          9
+        ]
+      }
+    },
+    {
+      "k": 11,
+      "rank": 72,
+      "p_guess": 0.9999999994981317,
+      "p_unambiguous": 0.9999830649121877,
+      "eigenvalue_counts": [
+        [
+          0.9999830649121877,
+          63
+        ],
+        [
+          1.0001185456146582,
+          9
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -3,
+          21
+        ],
+        "multiplicities": [
+          63,
+          9
+        ]
+      }
+    },
+    {
+      "k": 12,
+      "rank": 72,
+      "p_guess": 0.9999999999442379,
+      "p_unambiguous": 0.9999830649121898,
+      "eigenvalue_counts": [
+        [
+          0.9999830649121898,
+          7
+        ],
+        [
+          0.9999999999999958,
+          64
+        ],
+        [
+          1.000118545614663,
+          1
+        ]
+      ],
+      "exact_cyclotomic_certificate": {
+        "scaled_shift_roots": [
+          -9,
+          0,
+          63
+        ],
+        "multiplicities": [
+          7,
+          64,
+          1
+        ]
+      }
+    }
+  ],
+  "uniform_clifford_codebook": [
+    {
+      "labels": 1,
+      "clifford_codebook_fidelity": 0.11111111111111122
+    },
+    {
+      "labels": 2,
+      "clifford_codebook_fidelity": 0.13580246913580263
+    },
+    {
+      "labels": 3,
+      "clifford_codebook_fidelity": 0.1481481481481483
+    },
+    {
+      "labels": 4,
+      "clifford_codebook_fidelity": 0.16049382716049404
+    },
+    {
+      "labels": 8,
+      "clifford_codebook_fidelity": 0.2098765432098768
+    },
+    {
+      "labels": 9,
+      "clifford_codebook_fidelity": 0.22222222222222252
+    },
+    {
+      "labels": 16,
+      "clifford_codebook_fidelity": 0.3086419753086423
+    },
+    {
+      "labels": 24,
+      "clifford_codebook_fidelity": 0.4074074074074078
+    },
+    {
+      "labels": 36,
+      "clifford_codebook_fidelity": 0.5555555555555559
+    },
+    {
+      "labels": 64,
+      "clifford_codebook_fidelity": 0.9012345679012349
+    },
+    {
+      "labels": 72,
+      "clifford_codebook_fidelity": 1.0000000000000004
+    }
+  ],
+  "conditional_char_counts": {
+    "8": 1,
+    "-1": 56,
+    "0": 135,
+    "2": 24
+  },
+  "conditional_eb_nonidentity": true
+}
