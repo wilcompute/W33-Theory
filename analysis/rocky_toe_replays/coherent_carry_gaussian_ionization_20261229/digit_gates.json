@@ -1,0 +1,179 @@
+{
+  "tests": [
+    {
+      "n": 9,
+      "operator_error": 1.4697356992414397e-15,
+      "squared_schmidt": [
+        0.6666666666666666,
+        0.3333333333333333,
+        1.70885967926008e-64
+      ],
+      "entropy_bits": 0.9182958340544896,
+      "shared_bus_phase_fault_residual": 0.0
+    },
+    {
+      "n": 27,
+      "operator_error": 2.830524433501838e-15,
+      "squared_schmidt": [
+        0.6666666666666666,
+        0.33333333333333304,
+        2.0672715437477376e-65
+      ],
+      "entropy_bits": 0.9182958340544894,
+      "shared_bus_phase_fault_residual": 0.0
+    },
+    {
+      "n": 81,
+      "operator_error": 8.888720382515244e-15,
+      "squared_schmidt": [
+        0.6666666666666663,
+        0.33333333333333226,
+        5.715258801762354e-32
+      ],
+      "entropy_bits": 0.9182958340544896,
+      "shared_bus_phase_fault_residual": 0.0
+    },
+    {
+      "n": 243,
+      "operator_error": 1.5230973278013746e-14,
+      "squared_schmidt": [
+        0.6666666666666666,
+        0.33333333333333537,
+        5.08945684111671e-33
+      ],
+      "entropy_bits": 0.9182958340544899,
+      "shared_bus_phase_fault_residual": 0.0
+    }
+  ],
+  "hierarchy": {
+    "cubic_not_quadratic": true,
+    "all_nine_Pauli_shift_differences_quadratic": [
+      {
+        "shift": [
+          0,
+          0
+        ],
+        "quadratic": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "shift": [
+          0,
+          1
+        ],
+        "quadratic": [
+          0,
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "shift": [
+          0,
+          2
+        ],
+        "quadratic": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "shift": [
+          1,
+          0
+        ],
+        "quadratic": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "shift": [
+          1,
+          1
+        ],
+        "quadratic": [
+          0,
+          2,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "shift": [
+          1,
+          2
+        ],
+        "quadratic": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "shift": [
+          2,
+          0
+        ],
+        "quadratic": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "shift": [
+          2,
+          1
+        ],
+        "quadratic": [
+          0,
+          2,
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "shift": [
+          2,
+          2
+        ],
+        "quadratic": [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ]
+      }
+    ]
+  }
+}

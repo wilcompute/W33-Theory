@@ -1,0 +1,42 @@
+# Eligibility-driven causal records: schedule width, autonomous semaphore and exact timing repair
+
+This extends the many-slot stabilizer comb memory theorem from a supplied chronological list to a partial order of local events. The controller has no timed gate pulses. The graph, local update rules and initial event state are still supplied; we do not assert creation of these rules from a vacuum state. The related established space-time circuit-to-Hamiltonian framework is [Breuckmann and Terhal](https://arxiv.org/abs/1311.6101).
+
+## Payload is graph cut width, but coherent scheduling uses the larger width
+
+Let m independent record lanes each have source s_i and sink t_i, with local precedence s_i<t_i. Additional precedence edges may constrain their relative scheduling. Each event has a single data-qutrit input/output; quantum bypass record retains one unknown qutrit (weight w_i=1), classical Bell-label copy retains two classical trits (w_i=2) as in the earlier comb witness. Labels occupy independent record registers; a source prepares/copies/loads the payload and sink uses/extracts it. These are explicit elementary channels: bypass swaps an early input into a blank quantum record, prepares dummy early output, later swaps record out and routes unused later input to a discard wire; classical copy samples two-trit label, applies corresponding Pauli at source, reuses inverse at sink, then exports label. For a reversible dilation, every consumed input and entropy export has a physical terminal register. No irreversible erasure is counted as free.
+
+For any valid completed set I (an order ideal of the precedence poset), the exact minimum active *payload* memory dimension is
+
+    D(I)=3^w(I),    w(I)=sum_i w_i 1[s_i∈I,t_i∉I].
+
+This follows from the independent EPR/classical record canonical form across the chronological cut, and is attained by storing just those live records. Along a deterministic permitted linear extension, maximum w is weighted cutwidth with precedence; optimizing over linear extensions gives a graph-dependent minimum. The exact dynamic program on ideals is dp(empty)=0, dp(I∪{v})=min(max(dp(I),w(I∪{v}))) over predecessors I. It is an active memory bound; controller and terminal garbage are separate.
+
+Now implement a genuinely local, time-independent eligibility rule. Event flag n_v∈{0,1}; forward term flips n_v 0→1 only if all immediate predecessors have flag 1 and successors 0, performing the local unitary dilation U_v. Include its adjoint. Thus
+
+    H=Σ_v J_v (|1><0|_v Π_pred=1,succ=0 ⊗U_v + h.c.).
+
+The support is event v and adjacent precedence flags and its incident record registers. Starting with all flags zero, reachable flags are exactly the ideals; all legal partial schedules are allowed, no fixed lane order. Incomparable independent-record events commute, so the accumulated U_I is independent of the topological ordering of I. Applying the block frame |I>⊗U_I transforms H to adjacency of the ideal lattice acting on event flags, tensor identity on initialized data and environment degrees. This is an exact flat history connection on supplied inputs, not a general interacting commutativity claim.
+
+Any reachable ideal I has nonzero amplitude at small positive time, because its shortest monotone paths of |I| edges have strictly positive coefficient sum times (-it)^|I|, and higher paths cannot cancel the leading term. Therefore the exact coherent-support payload requirement of this unconstrained independent-record controller is max over all ideals w(I), not minimum over a selected linear extension. To cap it one must change eligibility or send payload outside active storage (not merely decrease positive hopping strengths). For independent lanes, minimum schedule width is max w_i by serial service, but coherent-support width is Σw_i. For a barrier requiring all sources before any sink, even the minimum equals Σw_i. For serial precedence forcing sink i before source i+1, both equal max w_i.
+
+The uncapped H with uniform J factors into m three-site paths. Each has perfect transfer at T=π/(√2J); at half T probability of every lane simultaneously open is 2^(-m). Thus exact endpoint transfer alone does not show that the processor can run on its greedy schedule's minimal storage.
+
+## Local reversible semaphore and timing obstruction
+
+Use a single shared bus with payload capacity one record (if both types supported, two trits physical capacity), local owner mode idle or i, and per-lane statuses unopened/open/closed. Source i may take bus only if idle and unopened; sink i may act only if owner=i and status=open. Include both reverse moves. This is finite time-independent nearest-neighbor interaction on the bus-to-lane graph, with owner a physical mode or register. Active payload returns to blank by swap into the output/export register; no two records simultaneously live. All complete lane permutations are possible, not chosen ahead of time. Incomparable completed independent lanes act identically regardless of permutation; using blank initial bus, accumulated data transformation is determined by the current completed set and active owner, so the history adjacency reduction holds on that initialized subspace. We do not assert flatness for an arbitrary initially occupied/invalid bus.
+
+For m independent single-weight lanes, this graph contains 2^m idle configurations and m2^(m−1) active configurations. Its permutation-symmetric quotient has vertices S_d (d done, bus idle) and A_d (d done, one active). Uniform allowed hopping J gives quotient coupling J√(m−d) between S_d,A_d and J√(d+1) between A_d,S_(d+1). For m=2, equivalent chain weights (√2,1,1,√2)J yield endpoint amplitude
+
+    <S_2|exp(-itH)|S_0> = [(1+cos 2Jt)/2−cos(√2 Jt)]/2.
+
+Perfect transfer would require simultaneously 2Jt even multiple of pi and √2 Jt odd multiple of pi, impossible. So imposing the active-memory cap can ruin an originally exact autonomous clock even though legal schedules still exist. This is exact for symmetric uniform couplings; it does not exclude arbitrary Hamiltonians.
+
+## Autonomously updated local counter repairs exact transfer
+
+Let central bus additionally carry progress counter d, updated +1 on forward sink completion and −1 on inverse sink; owner and lane flags remain. Use static conditional weights J_open(d)=J√[2(2d+1)] and J_close(d)=J√[2(2m−2d−1)] on allowed source (idle at d) and sink (active at d) edges (and their adjoints). These depend only on local central counter, not global external pulses or which lane is chosen. Multiply the quotient weights above: for p=2d and 2d+1 both become J√[(p+1)(2m−p)], the spin-m perfect transfer path on 2m+1 quotient vertices. At T'=π/(2J), the initialized symmetric idle state transfers exactly to all done; after 2T' global return. This is a supplied counter and tuned static weights, not a free derivation of time from counting exchanges. Peak conditional coupling grows as √m and quotient operator scale as m; physical bounded interaction norms require corresponding normalization/accounting.
+
+This construction realizes asynchronous local eligibility with bounded active payload per record, but not constant total memory. Owner uses m+1 modes, progress counter m+1 labels and lane status flags record which lanes have completed. More fundamentally, the mixed comb of m classical Bell-copy pairs has normalized Choi rank 3^(2m); a pure-environment unitary realization with all outputs kept needs terminal hidden environment dimension at least 3^(2m), regardless of semaphore payload width. Quantum bypass records can reset blank payload via swapping out the conserved data, but the arbitrary later inputs routed to discard wires still require environmental space (comb rank 3^m). In open operational memory accounting those terminal degrees may leave the processor; in completely closed accounting they cannot be erased merely because no longer eligible. Neither the graph nor the counter violates the earlier microscopic finite-unitary permanent-latch obstruction. A monotone external exchange-time law is not established.
+
+Run node dec29k_temporal.js. Exact ideal enumeration and forward/reverse adjacency checks for m=1..6, four scheduling modes each (24 cases). It independently computes weighted min/max width, semaphore quotient coefficients, and their corrected spin-m squared weights. Analytic transfer obstruction uses irrational frequencies, not a numerical optimizer. Read latest repo baseline comparison 057152fa and primary local-clock paper.
+

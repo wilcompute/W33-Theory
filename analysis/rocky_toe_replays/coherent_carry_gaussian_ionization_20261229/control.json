@@ -1,0 +1,269 @@
+{
+  "roots": [
+    {
+      "n": 9,
+      "m": 3,
+      "r": 4
+    },
+    {
+      "n": 27,
+      "m": 9,
+      "r": 22
+    },
+    {
+      "n": 81,
+      "m": 27,
+      "r": 22
+    },
+    {
+      "n": 243,
+      "m": 81,
+      "r": 22
+    },
+    {
+      "n": 729,
+      "m": 243,
+      "r": 508
+    }
+  ],
+  "splitChecks": 9801,
+  "encodeChecks": 243,
+  "injectChecks": 81,
+  "faultChecks": 180,
+  "shiftSyndromes": [
+    "1,0",
+    "2,0",
+    "2,1",
+    "1,2",
+    "0,2",
+    "0,1"
+  ],
+  "conjugation": [
+    0,
+    0,
+    6
+  ],
+  "corrections": [
+    {
+      "y": 0,
+      "q": [
+        0,
+        0,
+        0
+      ],
+      "polynomial": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "y": 1,
+      "q": [
+        0,
+        0,
+        1
+      ],
+      "polynomial": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "y": 2,
+      "q": [
+        0,
+        1,
+        1
+      ],
+      "polynomial": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "coherent": [
+    {
+      "epsilon": 0.1,
+      "F": 0.9950093679715746,
+      "infidelityOverE2": 0.49906320284254224
+    },
+    {
+      "epsilon": 0.03,
+      "F": 0.9995500759323743,
+      "infidelityOverE2": 0.4999156306951925
+    },
+    {
+      "epsilon": 0.01,
+      "F": 0.999950000937493,
+      "infidelityOverE2": 0.4999906250702235
+    },
+    {
+      "epsilon": 0.003,
+      "F": 0.9999955000075936,
+      "infidelityOverE2": 0.4999991562633828
+    }
+  ],
+  "higher": [
+    {
+      "n": 9,
+      "correctionOrder": 3,
+      "clifford": true
+    },
+    {
+      "n": 27,
+      "correctionOrder": 9,
+      "clifford": false
+    },
+    {
+      "n": 81,
+      "correctionOrder": 27,
+      "clifford": false
+    },
+    {
+      "n": 243,
+      "correctionOrder": 81,
+      "clifford": false
+    },
+    {
+      "n": 729,
+      "correctionOrder": 243,
+      "clifford": false
+    }
+  ],
+  "walks": [
+    {
+      "n": 9,
+      "gateGroupOrder": 27,
+      "expectedResources": 21.210526315789473,
+      "direct": 21.210526315789448
+    },
+    {
+      "n": 27,
+      "gateGroupOrder": 243,
+      "expectedResources": 199.94288123888637,
+      "direct": null
+    },
+    {
+      "n": 81,
+      "gateGroupOrder": 2187,
+      "expectedResources": 1807.6325480123076,
+      "direct": null
+    },
+    {
+      "n": 243,
+      "gateGroupOrder": 19683,
+      "expectedResources": 16276.709761714012,
+      "direct": null
+    },
+    {
+      "n": 729,
+      "gateGroupOrder": 177147,
+      "expectedResources": 146498.38973245045,
+      "direct": null
+    }
+  ],
+  "rmPhaseChecks": 27,
+  "enumerator": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      4
+    ],
+    [
+      16,
+      24,
+      24
+    ],
+    [
+      60,
+      30,
+      30
+    ],
+    [
+      48,
+      64,
+      64
+    ],
+    [
+      64,
+      84,
+      84
+    ],
+    [
+      48,
+      24,
+      24
+    ],
+    [
+      6,
+      13,
+      13
+    ]
+  ],
+  "rmNoise": [
+    {
+      "p": 0.1,
+      "success": 0.4463551250000002,
+      "conditionalLogicalPhaseError": 0.03237135120970102
+    },
+    {
+      "p": 0.03,
+      "success": 0.7854336982311249,
+      "conditionalLogicalPhaseError": 0.0020896023712879018
+    },
+    {
+      "p": 0.01,
+      "success": 0.9229406709601247,
+      "conditionalLogicalPhaseError": 0.00021023928117091669
+    },
+    {
+      "p": 0.003,
+      "success": 0.9762683854576658,
+      "conditionalLogicalPhaseError": 0.00001827192828369406
+    },
+    {
+      "p": 0.001,
+      "success": 0.9920299400674594,
+      "conditionalLogicalPhaseError": 0.0000020100237688869956
+    }
+  ],
+  "rmCoherent": [
+    {
+      "epsilon": 0.1,
+      "success": 0.9619755834058281,
+      "error": 0.00020845852252582061,
+      "errorOverE4": 2.0845852252582056
+    },
+    {
+      "epsilon": 0.03,
+      "success": 0.9964163660098758,
+      "error": 0.0000016263603854794784,
+      "errorOverE4": 2.0078523277524427
+    },
+    {
+      "epsilon": 0.01,
+      "success": 0.9996002024498882,
+      "error": 2.000874721135422e-8,
+      "errorOverE4": 2.000874721135422
+    },
+    {
+      "epsilon": 0.003,
+      "success": 0.9999640016402126,
+      "error": 1.6200637856711483e-10,
+      "errorOverE4": 2.000078747742158
+    }
+  ]
+}

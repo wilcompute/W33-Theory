@@ -1,0 +1,123 @@
+{
+  "census": [
+    {
+      "n": 9,
+      "normalized_first_two_profile_pairs": 81,
+      "optimized_success_histogram": {
+        "5": 54,
+        "7": 27
+      },
+      "best": [
+        7,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "n": 27,
+      "normalized_first_two_profile_pairs": 6561,
+      "optimized_success_histogram": {
+        "3": 2106,
+        "4": 2916,
+        "5": 1296,
+        "6": 162,
+        "7": 81
+      },
+      "best": [
+        7,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            24,
+            25,
+            26
+          ]
+        ]
+      ]
+    },
+    {
+      "n": 81,
+      "normalized_first_two_profile_pairs": 531441,
+      "optimized_success_histogram": {
+        "3": 375192,
+        "4": 139968,
+        "5": 14094,
+        "6": 1944,
+        "7": 243
+      },
+      "best": [
+        7,
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            78,
+            79,
+            80
+          ]
+        ]
+      ]
+    }
+  ],
+  "full": [
+    {
+      "n": 9,
+      "m": 3,
+      "HenselRoot": 4,
+      "logicalBasis": 9,
+      "lowHighAmplitudeChecks": 729,
+      "phaseChecks": 81,
+      "maxAmplitudeError": 2.498001805406602e-16
+    },
+    {
+      "n": 27,
+      "m": 9,
+      "HenselRoot": 22,
+      "logicalBasis": 27,
+      "lowHighAmplitudeChecks": 6561,
+      "phaseChecks": 729,
+      "maxAmplitudeError": 1.6883057536160649e-16
+    },
+    {
+      "n": 81,
+      "m": 27,
+      "HenselRoot": 22,
+      "logicalBasis": 81,
+      "lowHighAmplitudeChecks": 59049,
+      "phaseChecks": 6561,
+      "maxAmplitudeError": 1.3530843112619095e-16
+    }
+  ]
+}
