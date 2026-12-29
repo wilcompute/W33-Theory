@@ -1,0 +1,148 @@
+Invariant alternating forms {(0, 0, -3*d, d, 0, 0)}
+harmonic J Matrix([[0, 12, 0, 0], [-12, 0, 0, 0], [0, 0, 0, -4], [0, 0, 4, 0]])
+harmonic generator Matrix([[0, -3, 0, 0], [3, 0, 0, 0], [0, 0, 0, -1], [0, 0, 1, 0]])
+weight 0 dimension 2 restricted bilinear Matrix([[0, 1], [1, 0]])
+weight 2 dimension 2 restricted bilinear Matrix([[-2, 0], [0, -2]])
+weight 4 dimension 2 restricted bilinear Matrix([[2, 0], [0, 2]])
+degenerate isotropic lines 49
+{
+  "standard": {
+    "unique_invariant_plane": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2
+      ]
+    ],
+    "forms": [
+      {
+        "entries": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "det_mod3": 0
+      },
+      {
+        "entries": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "det_mod3": 0
+      },
+      {
+        "entries": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "det_mod3": 0
+      }
+    ]
+  },
+  "neighbor": {
+    "unique_invariant_plane": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "forms": [
+      {
+        "entries": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "det_mod3": 0
+      },
+      {
+        "entries": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "det_mod3": 0
+      },
+      {
+        "entries": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "det_mod3": 0
+      }
+    ]
+  },
+  "real": {
+    "harmonic_J": "Matrix([[0, 12, 0, 0], [-12, 0, 0, 0], [0, 0, 0, -4], [0, 0, 4, 0]])",
+    "generator": "Matrix([[0, -3, 0, 0], [3, 0, 0, 0], [0, 0, 0, -1], [0, 0, 1, 0]])",
+    "exterior_weights": [
+      -2.0,
+      -1.0,
+      0.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "isotropic_lines_char3": 49
+  }
+}

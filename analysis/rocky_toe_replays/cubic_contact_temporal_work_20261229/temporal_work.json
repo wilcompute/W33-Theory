@@ -1,0 +1,34 @@
+{
+  "global_rank_deficit_nats": 0.6931471805599453,
+  "local_flag_and_carrier_nats": 0.05663301226513251,
+  "dephased_joint_nats": 0.4432204496182527,
+  "minus_branch_nats": 0.8109302162163288,
+  "plus_branch_nats": 0.1744160479215161,
+  "p_minus": 0.3333333333333333,
+  "battery_gap1_beta1": [
+    {
+      "n": 8,
+      "full": 0.6058319382879865,
+      "minus_conditional": 0.6354184414568501,
+      "uninformed": 0.35283120022320164
+    },
+    {
+      "n": 64,
+      "full": 0.7211044379167328,
+      "minus_conditional": 0.7923576856602618,
+      "uninformed": 0.36787792933204067
+    },
+    {
+      "n": 512,
+      "full": 0.7357446544254557,
+      "minus_conditional": 0.8268762119520319,
+      "uninformed": 0.3678794411714256
+    },
+    {
+      "n": 4096,
+      "full": 0.7357588823417877,
+      "minus_conditional": 0.8277287425413093,
+      "uninformed": 0.36787944117089383
+    }
+  ]
+}
