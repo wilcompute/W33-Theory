@@ -747,5 +747,19 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13137_charge.py",
   "kill": "a difference that does not vanish with more events"
+ },
+ {
+  "id": "I40",
+  "claim": "In 3+1 a copying floor is hidden from every order count if messages carry hop counts and records carry lots; the round light rule is then an input",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13138_floor4.py",
+  "kill": "an order count that depends on speed or direction relative to the floor"
+ },
+ {
+  "id": "I41",
+  "claim": "In 3+1 the inside part of the massive wave is on average exactly a function of the number of events between; two Dirac steps on its smooth part converge to Dirac's law",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13138_electron4.py",
+  "kill": "a ratio that does not approach one"
  }
 ]

@@ -1,0 +1,220 @@
+{
+ "odometer": [
+  {
+   "speed": 0,
+   "direction": "axis",
+   "lots": false,
+   "mean": 1.002375656946383,
+   "var_over_mean": 0.6229569411700946,
+   "err": 0.00504399118188386
+  },
+  {
+   "speed": 0,
+   "direction": "axis",
+   "lots": true,
+   "mean": 1.015169167891882,
+   "var_over_mean": 1.0483683844383798,
+   "err": 0.006585006618459792
+  },
+  {
+   "speed": 0,
+   "direction": "diagonal",
+   "lots": false,
+   "mean": 0.9992791383735873,
+   "var_over_mean": 0.5633102286009406,
+   "err": 0.0047890269115859665
+  },
+  {
+   "speed": 0,
+   "direction": "diagonal",
+   "lots": true,
+   "mean": 0.9899488389897679,
+   "var_over_mean": 1.012757542083385,
+   "err": 0.0063912994635914626
+  },
+  {
+   "speed": 0.6,
+   "direction": "axis",
+   "lots": false,
+   "mean": 0.9991976510427243,
+   "var_over_mean": 0.12741586473114772,
+   "err": 0.0022775478167169003
+  },
+  {
+   "speed": 0.6,
+   "direction": "axis",
+   "lots": true,
+   "mean": 1.001194090648869,
+   "var_over_mean": 1.007714564766207,
+   "err": 0.00641147502789737
+  },
+  {
+   "speed": 0.6,
+   "direction": "diagonal",
+   "lots": false,
+   "mean": 0.9981383157415046,
+   "var_over_mean": 0.26840231855661684,
+   "err": 0.00330383647574171
+  },
+  {
+   "speed": 0.6,
+   "direction": "diagonal",
+   "lots": true,
+   "mean": 1.001642270968616,
+   "var_over_mean": 1.1024709838377265,
+   "err": 0.006707643222849962
+  },
+  {
+   "speed": 0.9,
+   "direction": "axis",
+   "lots": false,
+   "mean": 1.02580326456951,
+   "var_over_mean": 5.1573752498973935,
+   "err": 0.014681703622583045
+  },
+  {
+   "speed": 0.9,
+   "direction": "axis",
+   "lots": true,
+   "mean": 1.0021719386192256,
+   "var_over_mean": 0.8883591494897752,
+   "err": 0.006022758612585978
+  },
+  {
+   "speed": 0.9,
+   "direction": "diagonal",
+   "lots": false,
+   "mean": 0.9991161637118611,
+   "var_over_mean": 0.08945926107169075,
+   "err": 0.001908317769544207
+  },
+  {
+   "speed": 0.9,
+   "direction": "diagonal",
+   "lots": true,
+   "mean": 0.9961826198007914,
+   "var_over_mean": 1.0608997955010226,
+   "err": 0.006562007335416279
+  },
+  {
+   "speed": 0.97,
+   "direction": "axis",
+   "lots": false,
+   "mean": 1.0150061932301562,
+   "var_over_mean": 73.57416184971098,
+   "err": 0.055160355470756664
+  },
+  {
+   "speed": 0.97,
+   "direction": "axis",
+   "lots": true,
+   "mean": 0.9989531890501352,
+   "var_over_mean": 0.899730266198983,
+   "err": 0.006051440706593902
+  },
+  {
+   "speed": 0.97,
+   "direction": "diagonal",
+   "lots": false,
+   "mean": 0.9958159268119077,
+   "var_over_mean": 0.25967554519045866,
+   "err": 0.003245899795271405
+  },
+  {
+   "speed": 0.97,
+   "direction": "diagonal",
+   "lots": true,
+   "mean": 0.9972826987674426,
+   "var_over_mean": 0.9693414225599541,
+   "err": 0.006275922569211228
+  }
+ ],
+ "four": [
+  {
+   "speed": 0,
+   "direction": "corner",
+   "own_time": 1.0,
+   "round": 1.0
+  },
+  {
+   "speed": 0,
+   "direction": "anticorner",
+   "own_time": 1.0,
+   "round": 1.0
+  },
+  {
+   "speed": 0,
+   "direction": "axis",
+   "own_time": 1.0,
+   "round": 1.0
+  },
+  {
+   "speed": 0.3,
+   "direction": "corner",
+   "own_time": 0.9824693799875565,
+   "round": 0.9539392014169457
+  },
+  {
+   "speed": 0.3,
+   "direction": "anticorner",
+   "own_time": 0.9866604503958174,
+   "round": 0.9539392014169457
+  },
+  {
+   "speed": 0.3,
+   "direction": "axis",
+   "own_time": 0.9848857801796104,
+   "round": 0.9539392014169457
+  },
+  {
+   "speed": 0.6,
+   "direction": "corner",
+   "own_time": 0.911802822781911,
+   "round": 0.8
+  },
+  {
+   "speed": 0.6,
+   "direction": "anticorner",
+   "own_time": 0.9513656920021768,
+   "round": 0.8
+  },
+  {
+   "speed": 0.6,
+   "direction": "axis",
+   "own_time": 0.9380831519646858,
+   "round": 0.8
+  }
+ ],
+ "cone": [
+  {
+   "K": 4,
+   "fastest": 2.9841251412368477,
+   "mean": 1.4096913033806486
+  },
+  {
+   "K": 6,
+   "fastest": 1.7266911705188572,
+   "mean": 1.2212557336217535
+  },
+  {
+   "K": 12,
+   "fastest": 1.4170416253616744,
+   "mean": 1.1021354344583154
+  },
+  {
+   "K": 20,
+   "fastest": 1.2192488099404981,
+   "mean": 1.0570035160615316
+  },
+  {
+   "K": 100,
+   "fastest": 1.0377164931482024,
+   "mean": 1.0106089648069458
+  },
+  {
+   "K": 1000,
+   "fastest": 1.0033779870949917,
+   "mean": 1.001037203709754
+  }
+ ]
+}

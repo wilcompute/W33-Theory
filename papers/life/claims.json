@@ -3694,5 +3694,40 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/prep_random.md",
   "kill": "failed concentration or simultaneous recurrence bound"
+ },
+ {
+  "id": "L529",
+  "claim": "In 3+1 a floor whose messages count hops and whose records carry lots for the place inside the cell has exactly the order of a random scatter under the supplied round light rule; four or more fixed light directions hide the floor but give a wrong clock rule",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13138_floor4.py",
+  "kill": "an order count that depends on the direction or speed relative to the floor"
+ },
+ {
+  "id": "L530",
+  "claim": "In 3+1 the part of the massive wave inside the light cone is on average exactly a function of the number of events between, and two spin steps on its smooth part approach Dirac's law as events are added",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13138_electron4.py",
+  "kill": "a ratio of double step to exact value that does not approach one"
+ },
+ {
+  "id": "L531",
+  "claim": "For two charges on bent paths the pushes from received ticks do not cancel, those from a phase shared by each pair of ticks joined by light do",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13138_reaction.py",
+  "kill": "a nonzero total push under the pair rule"
+ },
+ {
+  "id": "L532",
+  "claim": "Five letters and 32 birth rules grow the flat A15 space from one family; among all 4140 spellings of the eight places of a cell exactly one leaves no rule undecided",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13138_five.py",
+  "kill": "another spelling of a cell without doubt or a crack in error-free growth"
+ },
+ {
+  "id": "L533",
+  "claim": "If a fact cannot be checked but wrong belief shortens life, copying deeds of neighbours finds it even with 60 percent liars who act on the truth, while believing words fails from 10 percent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13138_unseen.py",
+  "kill": "deeds failing while liars act on the truth"
  }
 ]

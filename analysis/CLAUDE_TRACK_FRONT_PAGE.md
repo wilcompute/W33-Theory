@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13138:** 3+1 floor hidden exactly by hop counters + lots (round cone supplied); inside part of the massive 3+1 wave = function of N, two Dirac steps .96/1.01/1.02 at 3000 events; pair-of-ticks phase gives zero net push (Wheeler-Feynman); FIVE letters and 32 rules grow flat A15, unique among 4140 (corrects 64 of 13137); deeds beat words for facts nobody can check.
+
 **Pass 13137:** lots for ties make a copying floor exactly Poisson in 1+1 (answers Life L455); constant field = phase per enclosed event, two corner orders = two Dirac components (rms .005); Lienard-Wiechert phase = relative change of retarded distance by own motion = minus that by received ticks; 3+1 spin step on the N-wave 3.51/2.35/1.64 -> 1; 64-letter birth rule grows A15; sly liars defeat trust by name, trust by subject .89; busy parents alone give two parents.
 
 **Pass 13136:** Dirac step on ordered events in 1+1 = direction x change per additional event, square gives the scalar wave (1.066/1.036/1.013 at 1200/2500/5000 events); 3+1 spin turns from ten counts; local 5/6 rules never flat; two parents win at 5-20% price per further parent; own sightings protect truth against 80% liars.
