@@ -1,0 +1,165 @@
+\section{Can records tell whether space is curved?}\label{sec:clouds}
+
+Give an observer a collection of quantum preparations and tell them which one is home. For every pair, report the probability that one passes the projection test for the other. Hide the preparation settings. Can the observer distinguish a positively curved neighbourhood from a flat or negatively curved one?
+
+We give a construction where the answer is yes. We then ask a different question. Can changes of those preparations produce all six changes of a spatial metric, including the ones needed when two local advances of time are interchanged? That requires a separate rank condition. Finally we distinguish those results from a dynamical explanation of why nature uses such records.
+
+\subsection{The calculation using only projection probabilities}
+
+For a smooth family of pure records put $P=|\psi\rangle\langle\psi|$ and $Y=P/\sqrt2$ in the real Euclidean space of Hermitian operators with trace inner product. For $F_{ab}=\mathrm{tr}(P_aP_b)$,
+\[
+ |Y_a-Y_b|^2=1-F_{ab},\qquad
+ (Y_a-Y_0)\cdot(Y_b-Y_0)=
+ \tfrac12(F_{ab}-F_{a0}-F_{0b}+1).
+\]
+The second expression is a Gram matrix made entirely of observations. Its derivatives or finite differences give all pairings of first and second changes of $Y$. The induced metric agrees with the leading rate of $-\log F$. This is the metric of distinguishability. Identifying it with physical space is a hypothesis.
+
+Write $T_i=\partial_iY$, $H_{ij}=\partial_i\partial_jY$ and $g_{ij}=T_i\cdot T_j$. Assume $g$ is nonsingular. Remove the tangent contribution from the second changes by forming
+\[
+ C_{ij,kl}=H_{ij}\cdot H_{kl}
+ -(H_{ij}\cdot T_a)g^{ab}(T_b\cdot H_{kl}).
+\]
+These are the pairings of normal second derivatives $B_{ij}$. In the flat ambient space, equality of mixed third derivatives of $Y$, resolved into tangent and normal parts, gives the Gauss equation
+\[
+ R_{ijkl}=C_{ik,jl}-C_{il,jk},\qquad
+ R=\underbrace{|g^{ij}B_{ij}|^2}_{U}
+   -\underbrace{g^{ik}g^{jl}C_{ij,kl}}_{V}.
+\]
+Thus the continuum spatial potential can be evaluated using only first and second changes of records. The expression is independent of the chosen coordinates. It does require a smooth local family, or sufficient data to estimate one. \C{L290}
+
+\begin{proposition}
+Among homogeneous quadratic scalars made by contracting two normal second derivatives with the induced metric and ambient inner product, invariance under changes of the realization at fixed intrinsic metric selects $U-V$ up to scale.
+\end{proposition}
+\begin{proof}
+There are three pairings of four tangent indices. Symmetry leaves just $U,V$. For necessity, take a product of three independent unit-speed curves in three separate Euclidean factors. These give the same flat metric, $U=V$, and the sum of their squared curvatures can vary. Such examples also arise from separate qubit latitude circles with their speeds adjusted, using half Bloch vectors in direct sum. For the single joint projector embedding one may instead vary one of the latitude circles at fixed speed. Its second derivative contributes a variable squared norm while the other diagonal terms remain fixed. In flat space $U=V$ by the Gauss equation. The coefficients must therefore be opposite. Sufficiency follows from the same equation.
+\end{proof}
+
+This is a restriction on the permitted local functional, not on all possible record theories. A constant term, higher derivatives and extra fields are outside the argument. For context see \href{https://arxiv.org/abs/2205.15353}{Avdoshkin and Popov} on quantum state geometry and \href{https://arxiv.org/abs/2308.02615}{intrinsic estimation from point clouds}.
+
+\subsection{Three spaces with the same infinitesimal ruler}
+
+Normalize the following six complex amplitudes to unit norm:
+\[
+ \left(1,\ u+\tfrac i2(u^2+v^2+w^2),\
+ v+\tfrac i2v^2,\ w+\tfrac i2w^2,\
+ b_1uv+i b_2uw,\ b_3vw\right).
+\]
+At the origin the metric is the identity and its first derivatives vanish. The three real tangent directions are totally real in the projective metric, with ambient sectional curvature one in this normalization. Equivalently one can differentiate the normalized projector above. The diagonal Hessians have pairwise normal inner product one in projective space and the mixed Hessians have lengths $|b_i|$. Hence the three coordinate sectional curvatures are $2-b_i^2$ and
+\[
+ R=12-2\sum_i b_i^2.
+\]
+The first-order ruler alone cannot distinguish these examples. For nonzero $b_i$ the six projective normal Hessians are independent. A projective space of complex dimension $d-1$ needs $2(d-1)\ge3+6$ for this rank, so six levels are minimal for this particular pure-state condition. \C{L291}
+
+We hid the coordinates of 100 nearby points in opposite pairs. The estimator received the centre and the pairwise probabilities, with no pairing labels. It used the three leading Gram eigenvectors scaled by the square roots of their eigenvalues as local coordinates. A quadratic least-squares fit gave the derivative pairings above. The estimator was given dimension three. \C{L292}
+
+\begin{center}\small
+\begin{tabular}{rrrrr}\toprule
+$b_1=b_2=b_3$ & exact $R$ & radius $0.1$ & $0.025$ & $0.0125$\\\midrule
+$1$ & 6 & 6.17519 & 6.01086 & 6.00271\\
+$\sqrt2$ & 0 & 0.12077 & 0.00745 & 0.00186\\
+$2$ & $-12$ & $-11.98833$ & $-11.99937$ & $-11.99984$\\\bottomrule
+\end{tabular}
+\end{center}
+
+The unequal triple $(0.7,1.4,2.1)$ gave $-1.71841$ against $-1.72$. The test uses exact probabilities. In 50 separate noisy simulations with $10^8$ trials per pair, the positive case at radius $0.08$ gave a 10th to 90th percentile range of about $4.35$ to $8.21$. At radius $0.02$ it widened to about $-88$ to $93$. Subtracting nearly equal probabilities to fourth order is costly.
+
+\subsection{Combining records before the measurement}
+
+With stronger access there is another option. Assume controlled preparation of both a ket and its conjugate in a fixed basis. Their product represents $P$ as a vector. For a second-difference row $a$ with signs, prepare a control superposition with probabilities $|a_i|/\|a\|_1$, write the signed vectors, and undo the control preparation. The probability of the initial control outcome is
+\[
+ p_a=\frac{\|\sum_i a_iP_i\|^2}{\|a\|_1^2}
+     =\frac{a^TFa}{\|a\|_1^2}.
+\]
+The constant and linear terms cancel before counting. In orthonormal normal coordinates at the centre, seven rows suffice for the trace, three diagonal and three mixed terms. Divide their signed squared norms by $2h^4$, counting mixed terms twice. For generic smooth data $p_a=O(h^4)$. Independent pair projection failures are instead $O(h^2)$. With a fixed stencil the corresponding variances for one total trial budget $S$ scale as $O(1/(Sh^4))$ and $O(1/(Sh^6))$. \C{L293}
+
+At $h=0.0125$ in the positive case the predicted standard deviations times $\sqrt S$ for equal allocation were $8.75\times10^5$ and $3.39\times10^7$, respectively. These compare statistical errors, not gate costs. Both numbers are large. This protocol requires calibrated offsets and controlled preparation. One cannot conjugate an arbitrary unknown state by a universal quantum gate.
+
+\subsection{Can a change of records vary the gravitational action?}
+
+Let $Y$ now take values in an allowed state manifold inside Euclidean space. For a variation $Z$ tangent to that manifold but orthogonal to the three $T_i$,
+\[
+ \delta g_{ij}=\partial_i Z\cdot T_j+T_i\cdot\partial_jZ
+             =-2 Z\cdot H_{ij}.
+\]
+Project the six $H_{ij}$ into the allowed normal directions. If their Gram matrix is invertible on a patch, its inverse supplies a smooth pointwise right inverse for every symmetric $\delta g$. Compact support is preserved. Consequently stationarity of an action depending on these records only through $g$ implies stationarity under arbitrary metric variations there. Conversely metric stationarity implies record stationarity. This includes time-dependent variations of the spatial metric when the condition holds smoothly on each slice. The lapse and shift still require independent variation. It is the spatial version of the free embedding idea, related to \href{https://arxiv.org/abs/gr-qc/0509090}{free membrane formulations} and the earlier bending chart in our repository. \C{L294}
+
+For a periodic example take six qubit half Bloch vectors in direct sum. This gives the infinitesimal metric of independent product records since their squared overlaps multiply. Use azimuths $k_a\cdot x$ with $k_a$ the six vectors
+\[
+ (1,\pm1,0),\qquad(1,0,\pm1),\qquad(0,1,\pm1).
+\]
+At common constant polar angle $\theta$ the six latitude variations change $g$ by multiples of $k_a k_a^T$ with factor $\sin(2\theta)/4$. Pair differences isolate the three mixed entries and pair sums span the three diagonal entries. Thus rank six holds whenever $\sin(2\theta)\ne0$ and persists for small smooth perturbations. This is a local immersion. Global injectivity is unnecessary.
+
+We made the angles nonconstant and varied the records using the normal right inverse. For a separate deformation in the kernel of that map the two bending terms each changed by about $0.474$ on a $23^3$ grid. Their difference changed by $2.5\times10^{-7}$, while the metric change was below $5.2\times10^{-9}$. \C{L295}
+
+\subsection{Reconstructing the spatial term from the order of advances}
+
+Use the canonical assumptions of Section~\ref{sec:volume_pointer}, now with vacuum potential $-\alpha\sqrt{\det g}(U-V)$. No coordinate curvature routine enters the variation. After the cancellation above there are two unknowns, $\alpha$ and the kinetic trace coefficient $b$. The smeared bracket is linear in $\alpha$ and $\alpha b$. We varied the record arrays by an imaginary step along the lifted kinetic velocities. We compared the two orders against an independent spatial Lie derivative. Four sets of momenta and smearing functions on a three-torus gave the following fit. \C{L296}
+
+\begin{center}\small
+\begin{tabular}{rrrr}\toprule
+sites per axis & fitted $\alpha$ & fitted $b$ & error at $(1,1/2)$\\\midrule
+7 & 0.988918 & 0.502867 & $6.17\times10^{-3}$\\
+9 & 0.999935 & 0.500017 & $3.26\times10^{-5}$\\
+13 & 0.9999999998 & 0.50000000004 & $3.06\times10^{-10}$\\
+17 & 1.0000000000 & 0.50000000000 & $4.35\times10^{-14}$\\\bottomrule
+\end{tabular}
+\end{center}
+
+On the finest grid omitting curvature left error $0.6355$ and omitting the trace correction left $1.0022$. These are maxima over four smooth smeared tests with spectral differentiation. They do not measure physical accuracy. The continuum argument uses the earlier bracket identity. It assumes the canonical algebra, its normalization, and an induced metric. It still leaves an arbitrary cosmological term. We have not shown that a microscopic quantum exchange must enforce this algebra.
+
+\subsection{An obstruction even with arbitrary complex phases}
+
+Can phases between quantum records evade the power bound of Section~\ref{sec:volume_pointer}? The following argument uses the family of all choices of the spectator axis. Restricting to just one fixed block loses the topological step.
+
+\begin{theorem}
+On the full positive cone of three by three Hermitian matrices over $\mathbb R,\mathbb C,\mathbb H$ or $\mathbb O$, let $N$ denote the Jordan determinant and $d=1,2,4,8$ the real dimension of the respective algebra. Put $F(X,Y)=\sqrt{N(X)N(Y)}/N((X+Y)/2)$. If $F^p$ for $p>0$ is the squared overlap of pure states, even with arbitrary complex phases, then $p\ge d$. In particular eight is sharp on the full exceptional cone. \C{L297}
+\end{theorem}
+
+\begin{proof}
+Work near the identity $I$. The projectors representing the states form a smooth Hilbert--Schmidt valued map because their real Gram kernel $F^p$ is smooth. Indeed inner products of difference quotients are mixed difference quotients of the kernel. Their limits show the quotients are Cauchy, and the argument iterates for higher derivatives. Project a fixed representative of the central ray into each ray and divide by its central overlap to get a smooth vector $v$ satisfying $\langle v(I),v(X)\rangle=1$, with $v(I)$ unit. In particular the imaginary part of the Gram form of $dv_I$ is a real alternating form $\omega$ on the Jordan algebra.
+
+Fix a primitive idempotent $e$ as spectator. The complementary two by two algebra has identity $f=I-e$ and a traceless subspace of dimension $d+1$. Write its elements as $(x_0,\mathbf x)$ with determinant $\Delta(x)=x_0^2-|\mathbf x|^2$. In the following ball coordinates set
+\[
+ X(x)=e+\frac{(1-\Delta(x))f+2\mathbf x}{\Delta(f-x)} .
+\]
+Here $f=(1,0)$ in block coordinates. At zero the derivative is twice the identity on the block. Expanding the two by two determinant gives
+\[
+ |\langle v(X(x)),v(X(y))\rangle|^2
+ =\frac{F(X(x),X(y))^p}{F(X(x),I)^p F(I,X(y))^p}
+ =(1-2x\cdot y+\Delta(x)\Delta(y))^{-p},
+\]
+where the dot is Euclidean on $D=d+2$ coordinates.
+
+We can choose $e$ so that $\omega(f,z)=0$ for every traceless $z$ in its complementary block. Otherwise the metric dual of this functional, normalized to unit spatial length, gives a continuous choice $z_e$ with Jordan square $f$. Then $e\mapsto(f+z_e)/2$ is a continuous map of the projective plane of primitive idempotents to itself with no fixed point, since its image is orthogonal to $e$ at each point. This is impossible. For the real plane the rational Lefschetz number is one. For the others the rational cohomology ring is generated in even degree $d$ with cube zero and nonzero square. A self-map acting by $k$ on the generator has Lefschetz number $1+k+k^2>0$. Apply the Lefschetz fixed-point theorem. For the exceptional plane see \href{https://arxiv.org/abs/1909.07047}{Lackmann} and the Jordan model in \href{https://arxiv.org/abs/math/0105155}{Baez}.
+
+At this choice of $e$, expand the vector as $v_0+\sum_i a_i x_i+\sum_{ij} b_{ij}x_i x_j+\cdots$. All nonconstant coefficients are orthogonal to $v_0$. Write $\eta=(1,-1,\ldots,-1)$. The term of degree one in each variable gives
+$\langle a_i,a_j\rangle=p\delta_{ij}+iA_{ij}$ with $A$ real skew and $A_{0j}=0$. Sum the coefficients of $x_i^2 y_j^2$ with weights $\eta_i\eta_j$. The explicit kernel gives $2p(p+1)D-pD^2$. The vector expansion gives
+\[
+ 2\left\|\sum_i\eta_i b_{ii}\right\|^2+
+ \sum_{ij}\eta_i\eta_j|\langle a_i,a_j\rangle|^2
+ =2\left\|\sum_i\eta_i b_{ii}\right\|^2+Dp^2+\sum_{i,j>0} A_{ij}^2.
+\]
+Subtracting $Dp^2$ yields $Dp(p-d)\ge0$. The integral construction in Section~\ref{sec:recordshape} attains $p=8$ for octonions.
+\end{proof}
+
+The replay checks the coordinate conversion and polynomial contraction. The fixed-point argument is mathematical, not a numerical test. The proof requires access to a neighbourhood in the full cone, including determinant variations. It leaves the determinant-one restriction open.
+
+\subsection{Which modes leave no record?}
+
+At each lattice site use six canonical oscillators for a symmetric spatial tensor. Their local annihilators are $a=(Q+iP)/\sqrt2$. Couple fresh vacuum outputs to its trace and three forward divergences. At momentum $k$ the jump matrix is $D:T\mapsto(\mathrm{tr}T,Tq)$ with $q_j=e^{ik_j}-1$. At $q\ne0$ its four rows are independent. A dependence would give $\lambda I+\mathrm{sym}(u q^T)=0$. The second term has rank at most two, so $\lambda=0$, then $u=0$. Exactly two directions are invisible to these outputs. At zero momentum five remain.
+
+Use the componentwise free wave Hamiltonian with nearest-neighbour squared differences. In the linear equations for first moments the drift is
+\[
+ \begin{pmatrix}-D^\dagger D/2&I\\-|q|^2 I&-D^\dagger D/2\end{pmatrix}.
+\]
+The two invisible modes have frequencies $|q|$ and no direct bath noise. All other modes at nonzero momentum decay in first moment. On a $36^3$ grid all 46,655 nonzero momenta passed. Omitting the trace leaves three modes. A centred difference produces eight exceptional momenta. The slowest nonzero damping vanishes quadratically at long wavelength, so this does not give a uniform projection timescale. The bath and its measured observables are designed. The model does not derive a nonlinear quantum gauge symmetry. \C{L298}
+
+\subsection{When does exchange determine the charge of a composite?}
+
+Suppose an additive Hermitian charge is conserved by every unitary mixing states of equal total energy, including reversible conversions between a bound object and its constituents with any released radiation. On a fixed total-energy eigenspace the charge commutes with the full unitary group and is scalar there. If equal energies in different sectors can be compared by these operations with a common vacuum reference, the eigenvalue depends only on energy. Write it as $q(E)$ with $q(0)=0$. Independent composition gives $q(E+E')=q(E)+q(E')$. On a common energy ladder this fixes $q(E)=cE$ by induction, and on the positive real line continuity suffices. Thus binding is counted if the conversion really is accessible. It remains an assumption that this charge sources the lapse.
+
+On a ladder of 24 levels the entire set of two-body energy-preserving pair conversions left one independent charge after fixing the vacuum. Prohibiting changes in the number of odd-level constituents left two. Conservation with restricted access does not imply universal gravity. \C{L299}
+
+\subsection{A walk without site addresses}
+
+Take 81 preparations and let $r$ be five times the median nearest-neighbour squared chord distance. Normalize each row of $\exp[-(1-F_{ij})/r]$ with diagonal deleted to probabilities, and take their square roots as local unit vectors. Reflect the outgoing amplitudes in those vectors and exchange the two ends of each directed edge. This gives a reversible step defined by the record table alone. In the test, relabelling before 75 steps or afterwards agreed within $10^{-12}$, as did reversing the entire path. A leading eigenvalue gap suggested dimension three for this sample. The recovered scalar was $-11.978$ against $-12$. A fixed table, a chosen bandwidth and the global step remain supplied. This is an address-independent walk, not yet an evolving universe. \C{L300}

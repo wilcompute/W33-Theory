@@ -2021,5 +2021,82 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/volume_pointer_closure/triality.py",
   "kill": "a failed generator"
+ },
+ {
+  "id": "L290",
+  "claim": "Intrinsic curvature from derivatives of projection probabilities",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_clouds.tex",
+  "kill": "a different curvature for identical smooth kernels"
+ },
+ {
+  "id": "L291",
+  "claim": "Six levels suffice for the full local normal rank",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_clouds.tex",
+  "kill": "a dependent set of six normal derivatives"
+ },
+ {
+  "id": "L292",
+  "claim": "Unlabelled local fits distinguish three curvature signs in the limit of small radii in the tests",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/curvature_from_record_clouds/cloud.json",
+  "kill": "failure of the noiseless radius tests"
+ },
+ {
+  "id": "L293",
+  "claim": "Coherent second differences improve stencil variance scaling with controlled access",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_clouds.tex",
+  "kill": "a lower order term in the success amplitude"
+ },
+ {
+  "id": "L294",
+  "claim": "Full normal rank permits arbitrary metric variations locally",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_clouds.tex",
+  "kill": "a missing symmetric variation on a full rank patch"
+ },
+ {
+  "id": "L295",
+  "claim": "Extrinsic energies change under a nearly isometric variation",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/curvature_from_record_clouds/bending.json",
+  "kill": "no variation or a persistent difference"
+ },
+ {
+  "id": "L296",
+  "claim": "Record variations recover both spatial and trace coefficients",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/curvature_from_record_clouds/inverse.json",
+  "kill": "rank loss or inconsistent coefficients"
+ },
+ {
+  "id": "L297",
+  "claim": "Complex phases cannot lower the full exceptional cone threshold below eight",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_clouds.tex",
+  "kill": "a defect in the fixed point or fourth order argument"
+ },
+ {
+  "id": "L298",
+  "claim": "Trace and divergence loss leave two undamped waves per nonzero momentum",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_clouds.tex",
+  "kill": "an extra kernel direction or direct bath noise"
+ },
+ {
+  "id": "L299",
+  "claim": "Restricted exchange retains an additional charge on the tested ladders",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/curvature_from_record_clouds/composition.json",
+  "kill": "equal nullities"
+ },
+ {
+  "id": "L300",
+  "claim": "The finite record walk is reversible and insensitive to labels",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/curvature_from_record_clouds/walk.json",
+  "kill": "a reversal or permutation error"
  }
 ]
