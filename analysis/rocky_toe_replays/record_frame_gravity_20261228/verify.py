@@ -11,7 +11,7 @@ def compare(a,b):
         for k in a:compare(a[k],b[k])
     elif isinstance(a,(float,int)):np.testing.assert_allclose(a,b,atol=2e-7,rtol=5e-5)
     else:assert a==b
-for stem in ['bonds','history','witness','albert','select_form','feedback','four','ports','nonlinear']:
+for stem in ['bonds','history','witness','albert','select_form','feedback','four','ports','nonlinear','newton','source']:
     output=subprocess.check_output([sys.executable,stem+'.py'],cwd=home,env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
     compare(json.loads(output),json.loads((home/(stem+'.json')).read_text()))
     print(stem,'OK',flush=True)
