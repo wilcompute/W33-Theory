@@ -84,4 +84,19 @@ copiers kept alive per page & 2 & 2 & 4 & 10 & 25\\\bottomrule
 
 (Middle of three worlds, when half of the pages were used. The second row counts rounds of life of one copier.) \C{L28} The more a family keeps to itself, the less greed pays, and a page supports up to ten times as much life. But the appetite never fell below 50\%, where it started. Isolation takes away the reward for greed. It did not reward thrift. We also gave copiers an armour against being replaced. It did not spread reliably, and greed rose above 90\% all the same.
 
-\paragraph{Separate parts.} We thought that mixing failed because each program was one long calculation. So we built programs from eight separate parts, each with its own small ladder, and let them exchange whole parts. Frequent mixing again did harm (at 0.1\% errors, level 8 instead of 11), and rare mixing made no clear difference. \C{L29} That guess was wrong as well, and we do not yet know why. In nature, too, the benefit of sex is not obvious, and biologists still debate it.
+\paragraph{Separate parts.} We thought that mixing failed because each program was one long calculation. So we built programs from eight separate parts, each with its own small ladder, and let them exchange whole parts. Frequent mixing again did harm (at 0.1\% errors, level 8 instead of 11), and rare mixing made no clear difference. \C{L29} That guess was wrong as well.
+
+\paragraph{Choosing a partner.} The reason turned out to be the partner. If a very good program exchanges a part with a chance partner, it will usually get a worse one. So we let programs exchange parts only with partners of \emph{equal} level.
+
+\begin{center}\begin{tabular}{lcc}\toprule
+ & errors 0.03\% & errors 0.1\%\\\midrule
+no mixing & 16 & 11\\
+exchange with any partner & 13 & 9\\
+exchange with an equal partner & 20 & 13\\\midrule
+child of two, second parent at least as good & 25 & 18\\
+no mixing, but copy the better one of two & 38 & 36\\\bottomrule
+\end{tabular}\end{center}
+
+(Average level, four worlds each; ``child of two'' and ``copy the better'' at three births in ten.) \C{L34} Mixing between equals helped in seven of eight comparisons. The fourth line looks even better, but the last line warns against reading too much into it: there, most of the gain comes from picking the better one and not from mixing.
+
+\paragraph{Savings.} Finally we let pages belong to the copiers and pass to their children, and in a second version only a richer copier could replace a poorer one. Greed still rose, to about 90\% or more at its peak. With the second rule the supply lasted three times as long, about 360 instead of 120 rounds. \C{L35} We have now tried families, armour, inheritance and protection by wealth. Each weakened greed, and none made thrift win.

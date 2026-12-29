@@ -55,3 +55,9 @@ d = D("toe_pass13120_dice")["competition"]; f, a = plt.subplots(figsize=(5.6, 2.
 for R, c in zip((1, 3, 10, 30, 100), ("#c9dff9", "#9cc6f5", "#5b9fec", A, "#0f3f7a")): h = np.array(next(r for r in d if r["reserve"] == R and r["advantage"] and r["seed"] == 1)["history"]); a.plot(h[:, 0], 100 * h[:, 2] / (h[:, 1] + h[:, 2]), color=c, lw=1.8, label=f"{R} page" + "s" * (R > 1))
 h = np.array(next(r for r in d if r["reserve"] == 100 and not r["advantage"] and r["seed"] == 1)["history"]); a.plot(h[:, 0], 100 * h[:, 2] / (h[:, 1] + h[:, 2]), color=T2, lw=1.2, ls="--", label="no advantage")
 a.set_xscale("log"); a.set_xlabel("round (each step to the right is ten times longer)"); a.set_ylabel("share of the better type (%)"); a.set_ylim(0, 80); a.set_xlim(1, 1500); a.legend(frameon=False, fontsize=8, loc="lower right"); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True); save(f, "fig_dice")
+
+d = [r for r in D("toe_pass13121_local")["runs"] if r["kind"] == "tasks" and r["wipe"] == .2]; f, ax = plt.subplots(1, 2, figsize=(7.4, 2.6), gridspec_kw=dict(wspace=.28))
+for r, c in zip(d, ("#9cc6f5", "#5b9fec", A, "#0f3f7a")): h = np.array(r["history"]); k = h[:, 1] > .03; ax[0].plot(h[k, 0], h[k, 2], color=c, lw=1.6); ax[1].plot(h[:, 0], 100 * h[:, 1], color=c, lw=1.6)
+ax[0].set_ylabel("average level (5 = hardest task)"); ax[0].set_ylim(0, 5.3); ax[1].set_ylabel("copiers (% of places)"); ax[1].set_ylim(0, 50)
+for a in ax: a.set_xlabel("round"); a.set_xlim(0, 2560); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+save(f, "fig_near")
