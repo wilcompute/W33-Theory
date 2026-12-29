@@ -1853,5 +1853,61 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/record_pole_and_constraint/scalar_bound.py",
   "kill": "a positive mixture outside the bound"
+ },
+ {
+  "id": "L266",
+  "claim": "Fixed-volume Gaussian shapes on a plane transform with spin weight two",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/overlap_shape_gravity/kinematics.py",
+  "kill": "a different rotation weight"
+ },
+ {
+  "id": "L267",
+  "claim": "Clock integrability ties the gain weight to the action weight",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/overlap_shape_gravity/kinematics.py",
+  "kill": "nonproportional weights closing for all data"
+ },
+ {
+  "id": "L268",
+  "claim": "The two record rules imply the reduced Einstein and scalar equations",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_record_shape.tex",
+  "kill": "a smooth counterexample under both rules"
+ },
+ {
+  "id": "L269",
+  "claim": "The local overlap evolution passes vacuum and scalar Ricci tests",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/overlap_shape_gravity/matter.json",
+  "kill": "a persistent residual under refinement"
+ },
+ {
+  "id": "L270",
+  "claim": "Finite pointer cutoffs affect measured distinguishability",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/overlap_shape_gravity/finite.py",
+  "kill": "failed direct amplitude replay"
+ },
+ {
+  "id": "L271",
+  "claim": "The qubit contribution embeds into a vacuum third orbit axis",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_record_shape.tex",
+  "kill": "incorrect current or clock transformation"
+ },
+ {
+  "id": "L272",
+  "claim": "Mass sensitivities depend on extra momentum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/overlap_shape_gravity/kinematics.py",
+  "kill": "equal log gradients for the given probes"
+ },
+ {
+  "id": "L273",
+  "claim": "The exceptional determinant fails at power one and works at power eight",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_record_shape.tex",
+  "kill": "a Gram or integral identity error"
  }
 ]

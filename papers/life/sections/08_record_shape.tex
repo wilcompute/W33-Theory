@@ -1,0 +1,133 @@
+\section{Can the shape of a record carry gravity?}\label{sec:recordshape}
+
+A detector can be more precise along one axis than another. Draw its uncertainty ellipse. Rotate the ellipse halfway around and the picture has already returned to its starting point. This is the first clue to a factor of two. The harder question is whether the changes of that ellipse can also govern how clocks run.
+
+We obtain a conditional answer in a world with two commuting spatial translation symmetries. The inputs are a family of quantum records, a signed rule comparing neighbours, an area count, and a rule for reading a clock from overlaps. The outputs include both nonlinear wave polarizations and their effect on that clock. We give the input rules explicitly because many other rules would be possible for the same quantum states.
+
+\subsection{Preparing and comparing records}
+
+Let a classical label select a positive symmetric matrix $B$ of size $n$. Write a blank pointer into the normalized state
+\[
+ \psi_B(y)=\pi^{-n/4}(\det B)^{1/4}\exp(-y^TBy/2).
+\]
+One implementation translates the label into a linear squeeze of the standard Gaussian. A controlled preparation can write several initially independent blanks from an orthogonal label. The label is retained. For two possible labels the probability of projecting one record onto the other is
+\[
+ F(B,C)=|\langle\psi_B|\psi_C\rangle|^2
+ =\frac{\sqrt{\det B\det C}}{\det((B+C)/2)}.
+\]
+For independent copies these probabilities multiply. Continuous additive loss therefore has the form $-c\log F$; choose natural units $c=1$. Taylor expansion of the log determinant gives the directional rate
+\[
+ I_D(B)=\lim_{\epsilon\to0}\frac{-\log F(B,B+\epsilon DB)}{\epsilon^2}
+ =\tfrac18\mathrm{tr}\big[(B^{-1}DB)^2\big].
+\]
+In particular a phase common to one entire state has no effect. These are distinguishability rates between alternative preparations. They are not entropy production.
+
+Let $t>0$ count transverse volume in continuum units and impose $\sqrt{\det B}=t$. Write $B=t^{2/n}G$ with $\det G=1$. For $n=2$ a tangent at the round record is
+$\left(\begin{smallmatrix}p&q\\q&-p\end{smallmatrix}\right)$.
+An active rotation by $\alpha$ multiplies $p+iq$ by $e^{2i\alpha}$. Thus the two circular combinations have weights $\pm2$. In general the number of shapes is $n(n+1)/2-1$. Exactly two occur only for $n=2$, with four total coordinates in our construction. \C{L266}
+
+This is the spin weight under rotations in a screen already supplied. It does not establish the particle spectrum of a Lorentz-invariant quantum theory. Freeing the determinant admits a scalar. Permitting displacements admits vectors. Even classical Gaussian probability densities give this same overlap geometry through their square roots. Shape alone cannot establish a quantum origin of gravity.
+
+\subsection{Two rules and what each contributes}
+
+Use a periodic coordinate $x$ and a base with characteristic derivatives $D_\pm=\partial_t\pm\partial_x$. The other $n$ coordinates are ignorable. Let $Y$ comprise $G$ and any additional independent pure record with smooth parameters. Denote by $|DY|^2$ their summed rates, excluding the volume term. The extra record has the usual projective quantum metric from $-\log F$ to second order. For a real qubit $(\cos(\phi/\sqrt2),\sin(\phi/\sqrt2))$ it contributes $(D\phi)^2/2$.
+
+\begin{enumerate}
+\item Require stationarity of $\int t(|Y_t|^2-|Y_x|^2)\,dt\,dx$. The factor $t$ represents the density of independent copies. The relative minus sign and stationarity are dynamical assumptions.
+\item Assign the base clock factor $\Omega$ by
+\[
+ D_\pm\log(\sqrt t\,\Omega)=t I_{D_\pm}(\text{full record}).
+\]
+The full rate includes the changing volume and the optional qubit. This postulates inverse square root dilution in the absence of loss and unit logarithmic clock gain per unit rate. Additivity does not fix that gain.
+\end{enumerate}
+
+There is a constraint on these choices. Replace the action weight by $w(t)>0$ and the gain weight on shape and matter by $f(t)$. Set $E=|Y_t|^2+|Y_x|^2$ and $J=2\langle Y_t,Y_x\rangle$. In target normal coordinates the equation is
+$\nabla_tY_t-\nabla_xY_x=-(w'/w)Y_t$.
+Consequently
+\[
+ \partial_t(fJ)-\partial_x(fE)=(f'-fw'/w)J.
+\]
+A path-independent clock for arbitrary local data forces $f$ proportional to $w$. The proportionality constant survives. On a circle require zero integrated momentum as well. Our time-symmetric start satisfies that constraint. \C{L267}
+
+\begin{proposition}
+For smooth solutions of these two rules, where the clock exists, set
+\[
+ ds^2=\Omega^2(-dt^2+dx^2)+B_{ij}dy^i dy^j .
+\]
+With only the Gaussian record this is a vacuum Einstein metric. With the real qubit it obeys $R_{\mu\nu}=\partial_\mu\phi\,\partial_\nu\phi$ and $\Box_g\phi=0$ in the chosen units. \C{L268}
+\end{proposition}
+\begin{proof}
+Put $K_a=G^{-1}\partial_aG$, $L=\log\Omega$, and let $a,b$ run over the base. Variation of $G$ gives
+$\partial_t(tK_t)-\partial_x(tK_x)=0$.
+Indeed the variation of $K_a$ is a derivative plus a commutator whose trace pairing with $K_a$ vanishes. The weighted divergence is trace-free and self-adjoint with respect to $G$, so the allowed variations suffice. The qubit equation is $\partial_t(t\phi_t)=\partial_x(t\phi_x)$. The volume part of the Gaussian rate is $1/(2nt^2)$ along either characteristic. The clock rule reads
+\[
+ L_t=-\frac{1-1/n}{2t}+tE,\qquad L_x=tJ.
+\]
+For clarity, write $h=\Omega^2(-dt^2+dx^2)$ and $U_a=B^{-1}\partial_aB$. The only additional connection blocks are $\Gamma^i_{aj}=(U_a)^i{}_j/2$ and $\Gamma^a_{ij}=-h^{ab}\partial_bB_{ij}/2$. Thus mixed Ricci vanishes, the orbit block is proportional after raising an index to $\partial_t(tU_t)-\partial_x(tU_x)=0$, and
+\[
+ R_{ab}=R_{ab}(h)-\nabla^h_a\nabla^h_b\log t
+             -\tfrac14\mathrm{tr}(U_a U_b).
+\]
+Along either null direction this gives
+$R_{\pm\pm}=1/t^2+2D_\pm L/t-\mathrm{tr}(U_\pm^2)/4=(D_\pm\phi)^2$.
+For the remaining combination, the wave equation gives
+$\partial_t E-\partial_x J=-2|Y_t|^2/t$.
+Hence $L_{tt}-L_{xx}=(1-1/n)/(2t^2)+|Y_x|^2-|Y_t|^2$. Substitution yields $R_{tt}-R_{xx}=\phi_t^2-\phi_x^2$. Set $\phi$ constant for vacuum.
+\end{proof}
+
+For $n=2$, write $G_{11}=e^P$, $G_{12}=e^P Q$. Its shape rate is $[(DP)^2+e^{2P}(DQ)^2]/4$. In particular the $P$ equation has the nonlinear source $e^{2P}(Q_t^2-Q_x^2)$. This is the known Gowdy reduction, reviewed by \href{https://doi.org/10.12942/lrr-2010-2}{Ringstr\"om}. The comparison with our earlier Pass 11992 is in how we generate the dynamics. The symmetry, signature, coordinate choice and metric interpretation remain inputs.
+
+\subsection{An update using overlaps alone}
+
+Represent the shape by $X=(X_0,X_1,X_2)$ on the positive unit hyperboloid with product of signature $(+--)$, so $G_{11}=X_0+X_1$, $G_{22}=X_0-X_1$, $G_{12}=X_2$. Then $F=2/(1+X\cdot Y)$ for two shapes. Differentiating a link loss gives, up to a common sign, the tangent vector
+\[
+ V(X,Y)=\frac{Y-(X\cdot Y)X}{1+X\cdot Y}.
+\]
+At a site the future vector times $t+\Delta t/2$ equals the two spatial vectors summed and multiplied by $t(\Delta t/\Delta x)^2$, minus the past vector times $t-\Delta t/2$. This is stationarity of the signed link sum. The future point is $[(1+s)X+2V]/(1-s)$ for $s=-V\cdot V<1$. It needs no Ricci tensor. The qubit uses the tangent of the angle difference. This is a classical update of state labels, not a linear unitary acting on unknown inputs.
+
+We evolved independent profiles $P=0.53\cos x+0.09\cos 3x$, $Q=0.35\cos 2x$ from rest at $t=1$, with $\Delta t=\Delta x/2$. The joint run added $\phi=0.48\cos x+0.25\cos 3x$. After the update we reconstructed the clock and differentiated the metric directly. The entries are maximum absolute coordinate residuals on $t=1+\pi/4$ across all components and sites. \C{L269}
+
+\begin{center}\small
+\begin{tabular}{rrrrr}\toprule
+sites & vacuum & no feedback & with qubit & lifted vacuum\\\midrule
+128 & 0.01316 & 0.3833 & 0.04750 & 0.04509\\
+256 & 0.00296 & 0.3840 & 0.01079 & 0.01016\\
+512 & 0.00068 & 0.3842 & 0.00252 & 0.00236\\
+1024 & 0.00016 & 0.3843 & 0.00061 & 0.00058\\\bottomrule
+\end{tabular}
+\end{center}
+
+Omitting the area weight in the shape update gave $0.917$ at 256 sites. Omitting the qubit in the clock gave $0.496$ against the scalar-source target at 1024 sites. Refinement supports consistency on this slice. It does not prove stability. Direct normalized amplitudes on two finite registers of dimension 3, 9 and 27 gave absolute errors $0.420$, $0.0370$ and $0.0000142$ in one local shape-rate test. A finite implementation also faces sampling noise. \C{L270}
+
+\subsection{One qubit, a third axis and a free-fall test}
+
+Put $a=\sqrt{2/3}$. The fifth-dimensional metric
+\[
+ ds_5^2=e^{a\phi}ds_4^2+e^{-2a\phi}dz^2
+\]
+preserves the orbit volume. Its three-dimensional orbit block has cubic determinant $t^2$. In a direction $D_\pm$, its full Gaussian rate minus the original Gaussian rate is $3a^2(D_\pm\phi)^2/4+aD_\pm\phi/(2t)$. The first term equals the qubit rate. The second integrates into the required change $L_5-L_4=a\phi/2$. The block currents obey the same weighted divergence law. Thus this is a vacuum lift in the familiar Kaluza--Klein sense, here checked directly with record rates. Taking $a=1/2$ instead left a residual of $0.311$ at 1024 sites. \C{L271}
+
+The lift shows why counting polarizations alone cannot select a dimension. It also gives a way to fail universal motion. For a five-dimensional point probe of mass $m$ and conserved extra momentum $k$, the four-dimensional mass shell has
+$m_{\rm eff}^2=m^2e^{a\phi}+k^2e^{3a\phi}$.
+At $\phi=0$ the logarithmic mass derivatives in units of $a$ are $1/2,1,3/2$ for $(m,k)=(1,0),(1,1),(0,1)$. Different mixtures generally respond differently to a scalar gradient. A common null cone is insufficient for universal free fall. No result here fixes the response of all bound states. \C{L272}
+
+\subsection{An exceptional determinant can fail a quantum test}
+
+The real symmetric three by three block sits inside the exceptional Jordan algebra of Hermitian octonionic matrices. Can the same formula $F=\sqrt{N(B)N(C)}/N((B+C)/2)$ with cubic determinant $N$ serve as squared pure-state overlap everywhere? There is an exact obstruction. \C{L273}
+
+Use the determinant-one two by two block with a unit spectator. Its hyperboloid coordinates are $(1+|z|^2,2z)/(1-|z|^2)$ for $z$ in the nine-dimensional unit ball. The proposed kernel becomes
+\[
+ F(z,w)=\frac{(1-|z|^2)(1-|w|^2)}{1-2z\cdot w+|z|^2|w|^2}.
+\]
+Take the centre and the 18 points $\pm r e_i$, $r=2/5$. A squared pure-state overlap matrix must be the Gram matrix of rank-one projectors. Yet the quadratic form with centre weight $-(1-r^2)$ and all outer weights $1/18$ is $-28406864/3032330625$. Phases cannot repair it.
+
+An eighth power does work. In real coordinates write $N=a\delta-c|x|^2-b|y|^2+2x^TL_z y$, with $\delta=bc-|z|^2$ and $L_z$ left octonion multiplication. Set
+\[
+ H=\begin{pmatrix}bI&L_z\\L_z^T&cI\end{pmatrix},
+ \qquad U=(x,y)^T .
+\]
+On the positive cone $\det H=\delta^8$ and $a-U^TH^{-1}U=N/\delta$. For each cone point use the wavefunction proportional to
+\[
+ \exp[-(as+v^THv+2\sqrt{s}\,U^Tv)/2]
+\]
+on $s>0$, $v\in\mathbb R^{16}$ with measure $s^3\,ds\,dv$. Completing the square then integrating over $s$ gives squared norm before normalization proportional to $N^{-4}$. The exponent is linear in the cone point. Normalized overlaps therefore equal $F^4$, giving squared overlaps $F^8$. This construction changes the rate by eight. Dividing it back out would be an extra calibration. For mathematical context see \href{https://arxiv.org/abs/1301.2449}{Scott and Sokal} on positivity of determinant powers. We have no evidence that nature selects this extension.
