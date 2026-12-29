@@ -1,0 +1,103 @@
+\section{Light cones from copying, and maps from mixed texts}\label{sec:copying}
+
+\emph{In plain words: until now we always told our worlds how fast influence may travel. Here we take that rule away. Neighbours copy from each other at random moments, and nothing else is given. A largest speed appears by itself, and clocks that move run slow in the way Einstein found. We then ask whether the living can find out what kind of space they live in, using nothing but their own texts. They can, if neighbours mix their texts, and cannot if they only copy them. And we ask how many examples it takes to teach a world a rule: a single one is enough, if it keeps changing.}
+
+\subsection{A largest speed that nobody ordered}
+
+Take a floor of places, each with a few neighbours. At random moments two neighbours meet, and each takes over all the marks the other one has. There is no light in this world, no speed limit and no geometry of space and time. There are only meetings.
+
+Now and then, very rarely compared with the meetings, something happens at some place that leaves a new mark. We call this an event. Event $a$ comes ``before'' event $b$ if the mark of $a$ has already arrived where $b$ happens. This is the order of Section~\ref{sec:unseen}, but now nobody supplies the rule by which marks spread.
+
+On a line everything can be calculated. For a mark to get $x$ places further, $x$ meetings have to happen one after the other, and each takes one unit of time on average. The chance that this is done within the time $t$ is the chance that a random counter with average $t$ shows at least $x$. For short distances that is a vague affair. For long ones it becomes sharp: with $x$ a little below $t$ the mark has almost surely arrived, with $x$ a little above almost surely not. A border has appeared, and it moves with a fixed speed. \C{L413}
+
+Figure~\ref{fig:copycone} shows the same for a square floor, and the table gives the share of pairs that a sharp light rule would judge differently:
+
+\begin{center}\small\begin{tabular}{lcccc}\toprule
+floor (places along one side) & small & & & large \\\midrule
+line (1000, 4000, 16000) & 5.7\% & 3.1\% & & 1.5\% \\
+square grid (100, 200, 400) & 23\% & 14\% & & 8.5\% \\
+places thrown at random in a plane (100, 200, 400) & 39\% & 25\% & & 16\% \\
+cube grid (40, 80, 120) & 48\% & 28\% & & 20\% \\\bottomrule
+\end{tabular}\end{center}
+
+In every kind of floor the disagreement keeps falling as the world grows. The step from many random meetings to one sharp speed is the same as the step from many tossed coins to ``one half''.
+
+\begin{figure}[ht]\centering\includegraphics[width=0.85\linewidth]{figures/copycone.pdf}
+\caption{Which events can influence which? Neighbours only copy from each other. Across: distance divided by what light would cover in the same time. Up: the share of pairs in which the first event has reached the second. The larger the world, the closer the curve comes to a sharp light rule (dashed).}\label{fig:copycone}\end{figure}
+
+\subsection{Moving clocks}
+
+A speed limit alone is not yet relativity. Einstein's clocks also run slow when they move, by the factor $\sqrt{1-v^2}$, where $v$ is the speed as a fraction of the speed of light. What is a clock here? As before: the longest chain of events, one after the other, between two given events (Section~\ref{sec:moment}).
+
+Mathematicians solved a closely related problem on a line in full \cite{johansson}. Marks run left and right, and at every crossing a random number of events takes place, few or many depending on a number $q$ between 0 and 1. For large $t$ and $x$ the longest chain is
+\[\frac{q\,t+\sqrt q\,\sqrt{t^2-x^2}}{1-q}.\]
+The second part is exactly Einstein's formula. The first part is not: it is a clock that does not care how it moves. The ratio of the two depends on $\sqrt q$ alone. \emph{If events are rare compared with crossings, $q$ is small, the first part disappears and Einstein's clocks remain.} We checked the formula with dice for $q$ from $0.5$ to $0.001$, up to a few percent. \C{L414}
+
+This gives a new reading of an old puzzle, why the world does not show its smallest parts. In our picture relativity holds because most copying leaves no record. The floor is busy, but what is \emph{kept} is rare. That most marks are lost does no harm to the order of the others, as long as they are lost before they spread (Section~\ref{sec:recordfoundations}).
+
+On the floors where neighbours only copy, the clocks do the same (largest worlds; a resting clock counts as 1):
+
+\begin{center}\small\begin{tabular}{lcccc}\toprule
+speed of the clock & 0.3 & 0.6 & 0.8 & 0.94 \\\midrule
+Einstein & 0.96 & 0.80 & 0.60 & 0.35 \\
+line & 0.95 & 0.79 & 0.59 & 0.35 \\
+square grid & 0.94 & 0.77 & 0.55 & 0.32 \\
+the same events with an exact light rule instead & 0.94 & 0.78 & 0.57 & 0.34 \\\bottomrule
+\end{tabular}\end{center}
+
+The last line shows that the small differences come from the limited number of events, not from the copying. We also counted the events that lie between two given events. Resting and moving observers who measure the same time of their own found the same number, to within 2\% on the largest line and grid. \C{L415}
+
+\textbf{What this does not show.} First, the floor itself is at rest somewhere. We found no trace of this in the order of rare events, but it is there in the small print. It has been shown that such a hidden resting frame can come back through quantum effects and become visible at the percent level, unless something protects against it \cite{collins}. We have no such protection yet. Second, a regular floor is out of the question for our universe: on the square grid light is 1.3\% faster along the lines than across, and this does not become smaller in larger worlds. Others have found the same for growth on grids \cite{fppstudy}. In reality such differences, if any, are smaller than one part in a million billion. The floor with places thrown at random has no preferred direction to begin with. Third, the number of neighbours, and with it the dimension of space, was still our choice.
+
+\subsection{Can the living find out where they live?}
+
+Genes know geography. If one takes the genes of many Europeans and asks a computer for a drawing in which similar people stand close together, the drawing looks like a map of Europe \cite{genesmap}. Nobody told it about places. Could the texts in our worlds do the same, and even tell how many \emph{directions} their space has?
+
+Each place holds a long text. Now and then a place takes over letters from a neighbour, and single letters change by accident. Then we shuffle all texts, throw the addresses away, and hand them to a reader. The reader connects each text to those most similar to it, and asks how many others can be reached in one, two, three and more steps. On a line this number doubles if the steps double, on a sheet it becomes four times as large, in a solid eight times.
+
+\begin{center}\small\begin{tabular}{lccc}\toprule
+directions found by the reader & ring & sheet & solid \\\midrule
+from the true distances (test of the reader) & 1.04 & 2.00 & 2.98 \\
+neighbours \emph{mix}: half of the letters taken over & 1.00 & 2.15 & 3.07 \\
+neighbours \emph{copy}: all letters taken over & none & none & none \\\bottomrule
+\end{tabular}\end{center}
+
+We had not expected the last line. With pure copying the world falls apart into clans. Within a clan all texts are nearly the same, between clans they have nothing in common, and the largest connected piece holds two texts in a hundred. The clans do live somewhere, but no reader can put them on a common map. If neighbours mix their texts, every letter has its own history of travel. Thousands of such histories add up, and the space appears. On the sheet the agreement with the true map is $0.93$ (where $1$ is perfect). A world without places, where anybody may mix with anybody, gave no number of directions at all, as it should.
+
+So sharing makes a common space visible, and copying alone does not. In biology this is the difference between life with sex and life without. \C{L416}
+
+\textbf{Fossils.} What if old texts are kept? We put texts from ten moments of a small sheet into one heap, again without dates. The reader found $3.05$ directions instead of two: the past appears as one direction more. For a ring with 16 moments it found $1.7$, more than one but not yet two. This works only if the moments are well chosen. We chose them so that one step in time changes a text as much as one step in space. With moments four times closer together, the reader found 2.5 and 1.3. And time looks here just like another direction of space; the light rule cannot be seen in it. \C{L417}
+
+\subsection{How many examples teach the whole?}
+
+In Section~\ref{sec:unseen} worlds solved versions of a goal they had never met. But there the family of programs was so small that they had hardly any choice. Now we made the lesson as poor as possible. The goal is a rule that turns two numbers into a third. There are 256 questions one could ask. A world is judged on a few of them only, and at the end we try its texts on all 256. Six worlds each:
+
+\begin{center}\small\begin{tabular}{lcc}\toprule
+questions asked & worlds that passed the test & worlds that learned the rule \\\midrule
+always the same 1 & 6 & \textbf{0} \\
+always the same 2 & 6 & 4 \\
+always the same 4 & 6 & 3 \\
+always the same 8 & 6 & 6 \\
+one at a time, a new one every 900 rounds & 6 & \textbf{6} \\
+all 256 & 6 & 6 \\\bottomrule
+\end{tabular}\end{center}
+
+(Learned: more than half of the living texts are right on all 256 questions; in fact it was always 93\% or more.) The first line is a lesson about schools. These worlds passed their exam with full marks and had understood nothing. The fifth line had just as short an exam, and in the end the world knew the whole rule. At any moment it was asked only a single question. In 36,000 rounds it met about 37 different ones, one question in seven. What holds the earlier questions in memory is life itself: a text that had answered the last one wrongly is not there any more. \C{L418}
+
+We also counted. There are 488{,}280 programs with up to eight arithmetic symbols, and they do 8640 different things. If a program gets one random question right, the chance that it knows the whole rule is 4\%. With two questions it is 26\%, with four 72\%, with eight 97\%. This fits the table. No two questions in the world are enough to exclude all impostors, but three well-chosen ones are, for instance $(15,15)$, $(5,2)$ and $(4,3)$. \C{L419}
+
+That few changing examples can be better than many fixed ones is known to people who let programs evolve on computers \cite{randomsampling}. New is only that a world does this by itself, without anybody who selects the best.
+
+\subsection{Why records grow too fast in denser worlds}
+
+Section~\ref{sec:unseen} left a mismatch: when events become twice as dense, the records of space in a slice grow by more than the edge law allows. We had two guesses, and both were wrong.
+
+\emph{First guess: only the shortest waves are spoiled by the dice.} We left out the shortest half, then three quarters. The growth did not become slower.
+
+\emph{Second guess: the sharp limit for waves is to blame.} Sharp limits are known to spoil edge laws \cite{gioevklich}. So we calculated the same slices in perfectly smooth space, with the same number of waves. There the edge law holds already, with factors of about $1.26$ and $1.40$ per doubling, as it should.
+
+So the difference is made by the dice themselves. In three dimensions every wave we keep, short or long, brings about $0.035$ to $0.05$ records too many. In two dimensions the surplus is about the same for the short waves and vanishes for the longest: with an eighth of the waves we measured $0.88$, and smooth space gives $0.87$. The number of waves grows faster than the edge law, so in the end the surplus wins. We tried to put this into a formula and wrote down what it says for larger worlds before we calculated them. In three dimensions the prediction was right (for half of the waves $8.1$, measured $7.7\pm0.3$; for a quarter $4.2$, measured $4.2$). In two dimensions it was wrong (predicted $3.5$, measured $4.7\pm0.1$). So we know now where the surplus comes from, but not yet its law. \C{L420}
+
+\subsection{A calmer way to grow}
+
+When a layer of events is chosen by dice so that its own counts balance, it scatters by 20\% (Section~\ref{sec:unseen}). Two changes helped. First, the world looks at six possible throws, chooses the size that is right on average, and only then makes one of them real. That gave 16\%. Second, each layer also has to make up for half of what the earlier layers left unbalanced. Together: 14\%, and all eight worlds grew to the end; with so few worlds this gain is not beyond doubt. Paying back everything at once was worse again, because the world then overreacts. In a ring more than twice as long the scatter was not smaller but $18\%$, so the gain is modest. With counts spread over three neighbours only, most worlds still fail. It is progress, but not yet a stable law of growth. \C{L421}

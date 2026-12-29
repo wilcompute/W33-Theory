@@ -288,6 +288,7 @@
 | Confirmed waves; massive fermions; learning from dice; static page law; wall (13127) | Split-half confirmation cuts SJ surplus 119->2.8 in 1+1 (still grows; 3+1 untestable at N=1600). Mass energy weight 3/2 (Speranza Delta=3). Dice-born worlds learn 8/8 vs 0/8. Page law injective (8.1M states), fixed order 4/4. CORRECTS 13126: inherited wall holds 62-65% at error 1e-5. |
 | Does the balance rule fix the Higgs curvature coupling? (13128) | yes: xi=1/6 only |
 | Do the record-distance and balance routes to gravity agree? (13129) | yes: one theory, two metrics |
+| Must the light rule be supplied? (13133) | no, neighbour copying with rare records gives it at large scale; hidden rest frame and dimension stay open |
 | Can causal order be read from records? (13132) | yes, by containment, if records are redundant; spreading rule supplied |
 | Why does the event count balance? (13131) | the total is stationary under adding events at fixed order (trace of Einstein's equation) |
 | What picks the event ruler without geometry? (13130) | the balanced count N1-9N2+16N3-8N4=1 on average |
