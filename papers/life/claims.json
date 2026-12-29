@@ -3547,5 +3547,152 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13137_busy.py",
   "kill": "a win of three parents at short busy times"
+ },
+ {
+  "id": "L508",
+  "claim": "Uniform one-trit witness conditional correction entropy has exact minimum three bits",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/controller_entropy.py",
+  "kill": "unitary branch exceeding one eighth or failed eight-bank certificate"
+ },
+ {
+  "id": "L509",
+  "claim": "At conditional entropy minimum exactly 21 distinct corrections are necessary and sufficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/controller_entropy.md",
+  "kill": "more than three shared labels or failed cyclic bank"
+ },
+ {
+  "id": "L510",
+  "claim": "Common-strength spin-N/2 boost channel covariance is equivalent to spherical 2N-design",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/novel.md",
+  "kill": "complete covariant channel with nonzero higher moment"
+ },
+ {
+  "id": "L511",
+  "claim": "Minimum weighted qutrit covariant boost directions is ten; Choi rank is nine",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/novel.mjs",
+  "kill": "nine-point positive design or incorrect rank"
+ },
+ {
+  "id": "L512",
+  "claim": "Covariant finite qutrit updates obey second multipole damping strictly below cube of first",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/novel.mjs",
+  "kill": "finite positive angle violating inequality"
+ },
+ {
+  "id": "L513",
+  "claim": "Identical reduced boost channels have different retained two-step inverse rates with asymptotic ratio six",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/novel.mjs",
+  "kill": "same channel mismatch or antipodal weighted reversal error"
+ },
+ {
+  "id": "L514",
+  "claim": "Material rod cotangent reduction leaves gauge-invariant six-coordinate relative metric and optical pairs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/gravity.md",
+  "kill": "failure of one-form or Gauss reduction"
+ },
+ {
+  "id": "L515",
+  "claim": "Reciprocal Gaussian triangle develops polar holonomy and material metric deformation including improper control",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/gravity.mjs",
+  "kill": "commuting residual or failed energy/purity checks"
+ },
+ {
+  "id": "L516",
+  "claim": "Nearest-neighbor scalar spatial shift Lie closure is the full symmetric endpoint algebra",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/gravity.md",
+  "kill": "missing endpoint generator or algebra outside form"
+ },
+ {
+  "id": "L517",
+  "claim": "Five-site scalar shear reduction modulo three generates actual W(3,3) symplectic incidence",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/gravity.mjs",
+  "kill": "group or isotropic incidence mismatch"
+ },
+ {
+  "id": "L518",
+  "claim": "Shared translation-uniform port transfers arbitrary anchor coherence into colour geometry",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/prep.md",
+  "kill": "anchor-dependent projected marker or local guard failure"
+ },
+ {
+  "id": "L519",
+  "claim": "Finite-penalty cylinder permits long coherent plateaus and certified infinite outlet",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/prep.py",
+  "kill": "failure of gap condition or microscopic fidelity"
+ },
+ {
+  "id": "L520",
+  "claim": "Full translation witness has five-unitary tetrahedral latitude decomposition from one rotation source per genus",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/control.md",
+  "kill": "moment mismatch or inconsistent context latitude"
+ },
+ {
+  "id": "L521",
+  "claim": "Clifford-only full translation-witness correction needs 72 labels rather than 45",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/control.md",
+  "kill": "smaller exact Clifford ensemble"
+ },
+ {
+  "id": "L522",
+  "claim": "Reciprocal boost reflection walk cancels boosts and has scalar discriminant without link twist",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/ecology.md",
+  "kill": "noninverse reciprocal edge or spectral mapping mismatch"
+ },
+ {
+  "id": "L523",
+  "claim": "Supplied reciprocal twist splits a Weyl-like cone but cubic chirality cancels",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/ecology.mjs",
+  "kill": "slope or chirality mismatch"
+ },
+ {
+  "id": "L524",
+  "claim": "Complete icosahedral shift graph has rank-six additive module and incompatible Euclidean proximity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/ecology.md",
+  "kill": "rank-three discrete embedding with original shifts"
+ },
+ {
+  "id": "L525",
+  "claim": "Exponentially intersecting-tail coherent path trial states admit bounded electric excess in wrapped reference",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/photon.md",
+  "kill": "loss of tail bound or kernel estimate"
+ },
+ {
+  "id": "L526",
+  "claim": "Scale-growing closed loop phases certify two transverse twist gains in weak-noise wrapped reference",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/photon.md",
+  "kill": "failed conditional tail or translated gradient bound"
+ },
+ {
+  "id": "L527",
+  "claim": "Wrapped reference can retain finite gap despite static charge and transverse variational gain",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/photon.md",
+  "kill": "gap closure or invalid reference parent"
+ },
+ {
+  "id": "L528",
+  "claim": "Projected random-spectrum Jacobi memory admits exponentially long hold intervals with finite recurrence",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_resources_20261229/prep_random.md",
+  "kill": "failed concentration or simultaneous recurrence bound"
  }
 ]
