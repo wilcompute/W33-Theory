@@ -1,0 +1,87 @@
+\section{Space, weight and thrift}\label{sec:weight}
+
+The tests so far left five loose ends. Our clocks kept Einstein's time only on a line. Nothing was seen to move along the longest chain. The first copier was too easy, because the language had a word for ``copy''. The loss rate was fixed by us. And thrift never paid. We take them one by one.
+
+\subsection{Time without a grid}\label{sec:gas}
+
+On a square grid news travels faster along some directions than along others. So let us throw the grid away. Imagine a plane full of particles of light, each flying straight ahead in a direction of its own. Nothing else exists. Whenever two of them pass very close to each other, we call it an \term{event}. This is a very simple law, and it creates its own events.
+
+Then we did the test of Section~\ref{sec:events} in a sharper form. We compared travellers at different speeds whose journeys take equally long \emph{by their own clocks} according to Einstein. If time is a count of events, all of them must find equally long chains.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_weight.pdf}
+\caption{Left: counted time divided by Einstein's prediction. One means agreement. On a square grid with influence from neighbour to neighbour, agreement is lost and depends on the direction. Without a grid it holds. Middle: how far a quantum walker falls in 600 steps when more happens on one side; the line is the prediction, which does not depend on the mass. Right: share of tidy copiers for different costs of tidiness.}\label{fig:weight}\end{figure}
+
+They do. In the plane the longest chains held 57, 57, 54 and 55 events at 0, 30, 60 and 80\% of the speed of light. Purely random events gave 48, 47, 46 and 46 in the plane and about 20 at all four speeds in three-dimensional space. \C{L87} (The counts for the light particles are higher because their meetings lie on straight lines and are not fully random.) On the grid, by contrast, a traveller at 80\% along the diagonal had no chain at all: the step-by-step news never catches up.
+
+There is a second way out. If influence travels as a long wave rather than from cell to cell at top speed, the wave front is round even on a grid. We did not simulate the wave itself, but we used a round front for the influence, with the events still on the grid. This gave Einstein's factor to within about 6\% in both directions that we tried. \textbf{A grid need not show, if events are rare and news travels as long waves.}
+
+What we assumed: every event can influence all later ones that light can reach. For the light particles this means that something else, a field, carries the news.
+
+\subsection{Something that really falls}\label{sec:walker}
+
+In Section~\ref{sec:fall} the longest chain bent towards the busy side, but nothing moved along it. Now we add something that moves.
+
+\begin{example}{Example: Feynman's checkerboard}
+A bishop on a chessboard moves only along diagonals. Let a particle on a line do the same: at each step it goes one place left or right, always at the speed of light. If it never turns, it is light. If it sometimes turns around, it moves more slowly on average, and it can even stay near one place by going back and forth. Feynman noticed that a quantum particle with \emph{mass} can be described like this. The more often it turns, the heavier it is.
+\end{example}
+
+So let the particle turn a little at every event. Then its mass is nothing but the number of events per step. If more happens on the right than on the left, where does it go? We put quantum walkers at rest and let go. All of them fell towards the side where \emph{less} happens. For masses that differ by a factor of eight, they fell the same distance to within about 5\%: 68 to 71 places in 600 steps, where the prediction from Einstein's rule is 71 (Figure~\ref{fig:weight}, middle). \C{L88} Heavy and light fall together, as Galileo found. Here the reason is simple: whatever its mass, its inner clock counts the same events.
+
+In the soup with the spent half (Section~\ref{sec:fall}) we used the average activity as the rate of events. A walker released on the border moved 146 places into the spent half in 200 steps. One released in the middle of the living half stayed within 4 places. Used-up memory attracts.
+
+The step to \emph{single} random events is delicate. If events are few compared with the ticks of the particle's inner clock, they knock it about and it does not fall at all. If there are many, it falls: 47 and 59 places in our two finer-grained cases, where the smooth rule gives 63 for this very light walker. \C{L89} So the grain of events must be much finer than anything that is to feel gravity. In the soup itself the events are far too sparse; that is why we had to use the average.
+
+\subsection{Eating bodies attract}\label{sec:eat}
+
+How strong would such a pull be? Here is a small model, to see what comes out. Let blank pages wander about in space, like molecules in still air. Let a body be a place where much happens, and let every event use up one page. Then:
+
+\begin{itemize}\setlength\itemsep{1pt}
+\item The body's mass is its number of events per second.
+\item That is also the number of pages it eats per second.
+\item Around it blank pages become a little rarer. In three dimensions the shortage falls off as one over the distance. We checked this in a simulated cube: the shortage followed the known formula for spreading, which settles to $1/r$. \C{L90}
+\item Less happens where blank pages are rare, so other bodies fall towards it.
+\end{itemize}
+
+Together this gives a force proportional to both masses and to one over the distance squared. That is Newton's law of gravity. The equality of the mass that pulls and the mass that resists, a deep riddle in Newton's theory, is here a matter of counting: both count the same events.
+
+Before anyone celebrates, here is why this is \emph{not} the gravity of our world.
+\begin{itemize}\setlength\itemsep{1pt}
+\item \emph{Light would not bend.} In this model the shortage slows clocks but does not change the paths of light. A theory of this kind was proposed by Gunnar Nordstr\"om in 1913. It fails, because the Sun does bend light, by the amount that Einstein predicted, as checked to a few parts in a hundred thousand \cite{will}.
+\item \emph{The pull would fade.} If ordinary activity everywhere also eats pages, the force has a limited range. We saw this too: with some background use, the dip died away much faster than $1/r$.
+\item \emph{It is slow.} Spreading pages do not carry news at the speed of light, and there are no gravitational waves.
+\item We put in the wandering, the rate, and the rule that each event eats one page.
+\end{itemize}
+
+\paragraph{What is missing, in one line.} One can ask what a counting world would have to do to bend light correctly. Near a mass, light must slow down (seen from afar), and events must crowd together. We found that in weak gravity Einstein's theory asks for exactly this: \emph{the number of events per volume times the speed of light stays the same}. It is the rule of a steady stream of traffic: where cars slow down, they stand closer. Moreover, this rule agrees with Einstein's theory in three dimensions of space only. \C{L91} (The calculation is in Appendix~\ref{app:proofs}. It rests on a certain natural choice of coordinates and restates known formulas; it is not a new law.) So the next model should have places with a fixed capacity, where events and passing news compete for room.
+
+\subsection{A copier built from parts}\label{sec:parts}
+
+We removed both symbols for ``copy yourself'' from the language of our programs. What is left are small steps: move a reading or writing head by one, add, subtract, and combine \emph{one} symbol with another. Can programs still copy themselves?
+
+They can. For example, ``combine one symbol, move the reading head, move the writing head'' copies a whole program, since the law runs each program sixteen times over. How rare are such programs? Out of forty million random strings, 940,842 were copiers, about one in 42. \C{L92} That was a surprise, and it also set a trap. When we first looked for copiers in a soup that started blank, we counted single ones, and even pure noise contains some. So we counted only families, copiers with at least five identical copies.
+
+With enough copying errors (0.1\% per symbol) and few losses (10\%), families arose from blank pages in 4 of 4 worlds, after 250 to 400 rounds. With 20\% losses it was 2 of 4, with 30\% none of 4. With three times fewer errors they appeared in only 1 of 12 worlds. Without the combining step there were none. There were no half-copiers on the way: nearly every program copies itself wholly or not at all, so the first one must come together by luck. These copiers remain weak. A family never filled more than a quarter of the world, and none learned anything.
+
+One help from our law remains: it runs every program sixteen times and returns the heads to their start. A world without such help would have to invent the loop too.
+
+\subsection{Life that sets its own losses}\label{sec:armour}
+
+Now let loss be a matter of inheritance. Each copier carries some armour, from 0 to 12. More armour means fewer losses but slower copying. Errors change it by one step.
+
+Evolution went to strong armour (10 to 12) from both ends. Then we let the world grow harsher and harsher. Copiers without armour that could not change died when the loss rate had reached 0.47. Copiers that \emph{could} change started with no armour as well, but they lived until about 2.75, six times as far. The best fixed armour, chosen in advance, reached 2.90. \C{L93}
+
+For a well-mixed world there is a simple reason (Appendix~\ref{app:proofs}): whoever can live with the fewest free places wins, and that is the same type that stands farthest from the edge of extinction. \textbf{In such a world evolution moves away from the cliff by itself.} But only if copying and loss are all that counts. With a shared store to plunder, greed can still win, as we saw in Section~\ref{sec:closed}.
+
+\subsection{When thrift pays at last}\label{sec:thrift}
+
+In every earlier test, those who saved lost to those who grabbed. Our new idea was that savings should be \emph{readable only by relatives}. When a copier dies, let it leave its place tidy, so that it can be reused at once, or leave it as noise, which turns blank only slowly. Tidiness costs a share of the attempts to copy. In some worlds only relatives with the same key could use the tidy remains, in others anybody could.
+
+The idea was half wrong, and the truth is simpler. When copiers spread to their neighbours, tidiness won in all 18 worlds with a cost of up to 60\% of the copying attempts, \emph{with or without} a key. When copies landed anywhere in the world, it lost in all 24 (Figure~\ref{fig:weight}, right). At a cost of 80\% the key did matter: with it tidiness kept a majority, without it hardly any were left. \C{L94} The tidy worlds were also much fuller of life: 57 to 90\% of the places, against 16\% in the mixed ones.
+
+So \textbf{thrift pays when those who benefit are near, and near means related}. No contract and no lock is needed, only a family that stays close. Biologists know this as kin selection \cite{hamilton}.
+
+\subsection{Learning to read hidden order}\label{sec:reader}
+
+Section~\ref{sec:exchange} showed that copiers which can undo a known relation between two pages beat those which cannot. There the skill was built in. Can it evolve? We gave every place a letter that looks random but is tied to a visible key by one fixed secret shift. Simple copiers can use only one letter in eight and are dying out. Copying errors sometimes produce a reader, but for a random one of eight shifts.
+
+It was a race. In 12 of 16 worlds a reader with the \emph{right} shift appeared in time and filled the world. In the other four life died first. When the letters were truly random, life died in 16 of 16. \C{L95} For a copier that knows the relation, order is food; for one that does not, the same page is waste. What counts as a resource depends on what one can read. The parallel experiment in Section~\ref{sec:reciprocal} came to the same result under a law that never erases: there, too, the readers that fit the hidden shift grew, and only while the relation lasted. (The world keeps supplying ordered letters here, so this is not a closed world.)

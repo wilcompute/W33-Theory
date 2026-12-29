@@ -93,6 +93,19 @@ d = D("toe_pass13122_cliff"); f, a = plt.subplots(figsize=(5.2, 2.8)); w = (.23,
 for k, c, m, l, o in (("skilled", A, "o", "evolved founders", 4), ("plain", B, "s", "simple founders", -13)):
     y = [100 * np.mean([r["late_skill"] > 3 for r in d if r["kind"] == k and r["wipe"] == x]) for x in w]; a.plot(range(4), y, color=c, marker=m, lw=1.8, ms=6, label=l)
 a.set_xticks(range(4), ["23%", "24%", "25%", "26%"]); a.set_xlabel("places wiped per round"); a.set_ylabel("worlds still skilled (%)"); a.set_ylim(-4, 106); a.legend(frameon=False, fontsize=8, loc="lower left"); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True); save(f, "fig_cliff")
+d = D("toe_pass13123_space"); f, ax = plt.subplots(1, 3, figsize=(8.6, 2.9), gridspec_kw=dict(wspace=.36)); V = (0., .3, .6, .8); a = ax[0]; a.axhline(1, color=T2, lw=1)
+q = [np.mean([r["chain"] for r in d if r["kind"] == "gas" and r["v"] == v]) for v in V]; a.plot(V, np.array(q) / q[0], color=A, marker="o", lw=1.6, ms=5, label="light particles, no grid")
+z = np.mean([r["chains"]["axis"] for r in d if r["kind"] == "grid" and r["v"] == 0])
+for n, m, l in (("axis", "s", "grid, along an axis"), ("diagonal", "^", "grid, diagonal")): a.plot(V, [np.mean([r["chains"][n] for r in d if r["kind"] == "grid" and r["v"] == v]) / z / np.sqrt(1 - v * v) for v in V], color=B, marker=m, lw=1.2, ms=5, ls="-" if n == "axis" else "--", label=l)
+a.set_ylim(-.05, 1.3); a.set_xlabel("speed (1 = light)"); a.set_ylabel("counted / predicted time"); a.legend(frameon=False, fontsize=7.5, loc="lower left")
+a = ax[1]; d = D("toe_pass13123_fall")["smooth"]
+for s, c, m, l in ((2e-4, B, "s", "gentle slope"), (4e-4, A, "o", "twice the slope")): q = [r for r in d if r["slope"] == s and r["mass"] > .03]; a.axhline(-q[0]["predicted"], color=T2, lw=1); a.plot([r["mass"] for r in q], [-r["fall"] for r in q], color=c, marker=m, ls="", ms=6, label=l)
+a.set_xscale("log"); a.set_xticks([.05, .1, .2, .4], ["1", "2", "4", "8"]); a.minorticks_off(); a.set_ylim(0, 100); a.set_xlabel("mass (lightest = 1)"); a.set_ylabel("fall (places)"); a.legend(frameon=False, fontsize=7.5, loc="lower left")
+a = ax[2]; d = [r for r in D("toe_pass13123_recycle") if r["kind"] == "tidy"]; C = (.1, .3, .6, .8)
+for x, c, k, m, ls, l in ((False, A, 64, "o", "-", "neighbours, private"), (False, A, 1, "^", "--", "neighbours, public"), (True, B, 64, "s", "-", "anywhere")): a.plot([100 * v for v in C], [100 * np.mean([r["tidy"] for r in d if r["mixed"] == x and r["keys"] == k and r["cost"] == v]) for v in C], color=c, marker=m, ls=ls, lw=1.5, ms=5, label=l)
+a.set_ylim(-4, 106); a.set_xlabel("cost of tidiness (%)"); a.set_ylabel("tidy copiers (%)"); a.legend(frameon=False, fontsize=7.5, loc="center left", bbox_to_anchor=(0, .4))
+for a in ax: a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+save(f, "fig_weight")
 # Mobile particle controls for the record experiment.
 with open(os.path.join(H, "..", "..", "analysis", "rocky_toe_replays",
                        "record_exchange_dynamics", "mobile.json")) as src:

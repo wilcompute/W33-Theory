@@ -600,5 +600,68 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_records_autonomous_exchange_20261229/extra.md",
   "kill": "a mismatch of the orbit census or inversion"
+ },
+ {
+  "id": "L87",
+  "claim": "Without a grid, longest chains of events are equally long for equal proper time at all speeds tried, in two and three space dimensions",
+  "status": "computed",
+  "evidence": "data/toe_pass13123_space.json",
+  "kill": "chains that shrink with speed in larger runs"
+ },
+ {
+  "id": "L88",
+  "claim": "Quantum walkers whose mass is their number of events fall towards the side with fewer events at a rate that does not depend on the mass",
+  "status": "computed",
+  "evidence": "data/toe_pass13123_fall.json",
+  "kill": "a fall that depends on the mass beyond the packet size effects"
+ },
+ {
+  "id": "L89",
+  "claim": "Single random events make a walker fall only if they are many per turn of its inner clock",
+  "status": "computed",
+  "evidence": "data/toe_pass13123_fall.json",
+  "kill": "a fall in the coarse case, or none in the fine case"
+ },
+ {
+  "id": "L90",
+  "claim": "A body that uses up wandering blank pages causes a dip that tends to $1/r$ in three dimensions, and an attraction proportional to both masses. It does not bend light",
+  "status": "theorem",
+  "evidence": "data/toe_pass13123_fall.json",
+  "kill": "an error in the diffusion or light-path argument"
+ },
+ {
+  "id": "L91",
+  "claim": "Event density times light speed is constant to first order for $\\gamma=2/(d-1)$, which agrees with general relativity for $d=3$ only",
+  "status": "theorem",
+  "evidence": "data/toe_pass13123_traffic.json",
+  "kill": "an algebra error"
+ },
+ {
+  "id": "L92",
+  "claim": "Without a copying symbol one random string in 42 copies itself, and families of copiers arise from blank pages at 10\\% loss and 0.1\\% errors in 4 of 4 worlds",
+  "status": "computed",
+  "evidence": "data/toe_pass13123_parts.json",
+  "kill": "runs with the same settings and no families"
+ },
+ {
+  "id": "L93",
+  "claim": "A population that can evolve its armour survives about six times the loss rate that its unarmoured founders do",
+  "status": "computed",
+  "evidence": "data/toe_pass13123_armour.json",
+  "kill": "new ramps that end near the founders' limit"
+ },
+ {
+  "id": "L94",
+  "claim": "Tidy remains evolve at a cost of up to 60\\% if copies stay near, with or without a private key, and never if they land anywhere",
+  "status": "computed",
+  "evidence": "data/toe_pass13123_recycle.json",
+  "kill": "tidiness that wins in mixed worlds or loses in local ones"
+ },
+ {
+  "id": "L95",
+  "claim": "Readers of a hidden relation arose and took over in 12 of 16 worlds, and in none of 16 with random letters",
+  "status": "computed",
+  "evidence": "data/toe_pass13123_recycle.json",
+  "kill": "takeovers with random letters"
  }
 ]
