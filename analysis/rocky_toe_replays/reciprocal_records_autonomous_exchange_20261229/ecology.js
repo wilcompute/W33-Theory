@@ -1,0 +1,30 @@
+function run(){
+const q=3,N=96,T=240,G=7;
+const rng=s=>()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/2**32};
+function apply(x,k,d,op,inv=false){let [kind,i,j,v]=op;if(kind===0){let g=x[i]-q;if(g<0)return;let h=(j+((j-i+N)%N===1?1:-1)+N)%N;if(g>=1&&g<=3&&!d[j])return;if(g>=4&&x[h]<q+4)return;let f=g===0?0:(k[(j+1)%N]+(g-1)%3)%q;if(x[j]===f)x[j]=q+g;else if(x[j]===q+g)x[j]=f;}
+else if(kind===1){if(x[i]>=q){let g=x[i]-q,a=v%G,b=Math.floor(v/G);if(g===a)x[i]=q+b;else if(g===b)x[i]=q+a;}}
+else { [x[i],x[j]]=[x[j],x[i]];if(kind===2){let a=(i+1)%N,b=(j+1)%N;[k[a],k[b]]=[k[b],k[a]];}}}
+const out={};const raw={};for(let mode of ['matched','mixed','scramble','noMove','noSocial','shifted','freeKey']){
+ let data=[];
+ for(let seed=1;seed<=64;seed++){
+ let r=rng(seed),k=Array.from({length:N},()=>Math.floor(r()*q)),d=Array.from({length:N},()=>+(r()<.2)),noise=Array.from({length:N},()=>Math.floor(r()*q));
+ if(mode==='freeKey')d.fill(1);
+ let x=k.map((a,i)=>mode==='mixed'?noise[i]:(k[(i+1)%N]+(mode==='shifted'?1:0))%q);
+ let order=Array.from({length:N},(_,i)=>i);for(let i=N-1;i>0;i--){let j=Math.floor(r()*(i+1));[order[i],order[j]]=[order[j],order[i]];}for(let i=0;i<18;i++)x[order[i]]=q;
+ let init=x.join()+'|'+k.join(),ops=[],rows=[];
+ function summary(){let a=Array(G).fill(0);for(let v of x)if(v>=q)a[v-q]++;return a;}
+ for(let t=0;t<=T;t++){
+ if([0,20,60,120,240].includes(t))rows.push(summary());if(t===T)break;
+ for(let e=0;e<N;e++){let i=Math.floor(r()*N),j=(i+(r()<.5?1:-1)+N)%N,s=r(),v=Math.floor(r()*G*G),kind=s<.07?1:s<.18?2:0;if(kind===2&&mode==='noMove')kind=4;else if(kind===2&&mode==='scramble')kind=3;
+ // noSocial substitutes a rejected mutation to social genes? cannot reject selectively; instead disable social copying while mutations unchanged.
+ if(kind===0&&mode==='noSocial'&&x[i]>=q+4){} // use static mode-specific copy gate below
+ let op=[kind,i,j,v];if(kind!==4){if(mode==='noSocial'&&kind===0&&x[i]>=q+4){}else apply(x,k,d,op);}
+ ops.push(op);
+ }}
+ for(let op of ops.reverse()){if(op[0]===4)continue;if(mode==='noSocial'&&op[0]===0&&x[op[1]]>=q+4)continue;apply(x,k,d,op,true);}
+ if(x.join()+'|'+k.join()!==init)throw Error('inverse');data.push(rows);
+ }
+ raw[mode]=data;out[mode]=[0,20,60,120,240].map((t,i)=>({t,mean:Array.from({length:G},(_,g)=>data.reduce((s,r)=>s+r[i][g],0)/data.length)}));
+}
+return {out,raw};}
+console.log(JSON.stringify(run(),null,2));

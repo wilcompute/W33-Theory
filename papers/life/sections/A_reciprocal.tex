@@ -1,0 +1,38 @@
+\section{Reciprocal visibility and local exchange proofs}\label{app:reciprocal}
+
+\paragraph{Theorem~\ref{th:thermal}.}
+Put $F(z)=\sum_j p_j e^{iw_jz}$ for the finite forward work distribution. By the fluctuation relation the reflected reverse characteristic function is $F(z+i\beta)/F(i\beta)$. Suppose $F,G$ are competing distributions with the same two magnitude curves. Their meromorphic ratio $R=F/G$ obeys two reflection identities obtained by analytic continuation:
+\[
+ R(z)\overline{R(\bar z)}=1,\qquad
+ R(z)\overline{R(\bar z+2i\beta)}=c^2,
+\]
+with $c=F(i\beta)/G(i\beta)>0$. Thus $R(z+2i\beta)=c^2R(z)$. Each finite positive exponential sum is zero-free sufficiently far above or below the real axis, uniformly in the real part, because its extreme work term dominates the remaining terms. Therefore no zero or pole of the ratio can repeat along the imaginary direction and none exists. Hadamard factorization for exponential-type entire functions implies $R=e^{az+b}$; real-line modulus forces $a,b$ purely imaginary and normalization gives $R=e^{i\delta z}$. This translates the work distribution by $\delta$. Both $\mathbb E W$ and $\Delta F=-\beta^{-1}\log F(i\beta)$ shift by $\delta$, preserving their difference. This applies to finite spectra; infinite work distributions require additional hypotheses. See general two-line phase retrieval \cite{wellershoff}.
+
+For a constructive ideal reconstruction let $f(s)=\log F(is)$, $a(s)=f(s)+f(-s)$ and $b(s)=f(s+\beta)+f(\beta-s)-2f(\beta)$. The latter two functions are the logarithms of the analytically continued squared contrast spectra, obtainable in principle from their work-difference autocorrelation coefficients. Then
+\[
+ f(s+2\beta)-f(s)=b(s+\beta)-a(s)+2f(\beta).
+\]
+Differentiating and telescoping yields $\mathbb E W-w_{\min}=\sum_{j\geq0}[b'((2j+1)\beta)-a'(2j\beta)]$, since $f'(s)\to-w_{\min}$ as $s\to\infty$. The limit of $b(s+\beta)-a(s)$ is $2\beta(\Delta F-w_{\min})$. Their combination recovers dissipation. These analytic-continuation operations do not carry a noise-uniform guarantee.
+
+\paragraph{Quiet amplitude and a fixed-strength counterexample.}
+Let $S$ project onto the symmetric four-spin sector, let $s=(|01\rangle-|10\rangle)/\sqrt2$, and let $E_J$ be the original bond exchange on sites 2 and 3. The row $K=\langle s_{12}s_{34}|E_JS$ acting on $v^{\otimes4}$ equals $-u(v)^TJu(v)/2$ by evaluating the Pauli matrices between a coherent pair and a singlet. Since coherent powers span the symmetric sector, $K^\dagger K$ is exactly the unnormalized quartic parent term divided by four. A finite sum of controlled native-duration pulses can implement this row as a heralded amplitude by inverting a Vandermonde matrix on the distinct eigenphases. This uses additional controls.
+
+For the witness $J=\mathrm{diag}(-1,0,1)$ and field $(1,2,3)$ let $\Lambda$ be the parent strength, $g$ the native strength. Tilt the favored quiet Bloch vector $n_*=(-1,0,-1)/\sqrt2$ toward $-e_y$ through angle $\delta$. Its native exchange expectation stays zero while its field expectation changes. A normalized parent term costs at most $4\delta^2$ per site by a four-spin product norm bound. With $\delta=g/(8\Lambda+4g)$ the total energy density decreases by at least
+\[
+ \frac{g^2}{2(8\Lambda+4g)}.
+\]
+Hence the bare quiet product is not the combined ground state at finite strengths in this example.
+
+\paragraph{The carry clock.}
+For coefficients $c=1$ except $c=-m$ on wrap of a cycle of length $m^3+1$, one winding has $\sum c^3=0$ and $\sum c=m^3-m$. The cyclic products for different starting registers are conjugate. The product is itself conjugate near zero momentum to a symmetric product with a half-power of the accumulated forward block (used only as a proof, not a physical fractional step). Its logarithm is odd and has no cubic term. The winding eigenphase $\Omega$ becomes the primitive-counter eigenphases $(\Omega+2\pi l)/T$. An additional phase kick at a single boundary sees probability $1/T$ in each eigenstate's counter position, giving winding phase derivative divided by $T$. This is why a raw count must be calibrated across differing counter implementations.
+
+\paragraph{Constraint-preserving shears and compact scaling.}
+For commuting skew differences $D_i$, write $R(h)=D^ThD-D^2\mathrm{tr}h$, $L(p)=pD$. Define the self-adjoint kinetic map $Ap=2p-I\mathrm{tr}p$ and curvature map $B$ by
+\[
+ Bh=D^2h-D\otimes(hD)-(hD)\otimes D+DD^T\mathrm{tr}h+
+ I(D^ThD-D^2\mathrm{tr}h).
+\]
+The identities $(Bh)D=0$ and $R(Ap)=2D^TpD$ show that $p\mapsto p+Bh$, then $h\mapsto h+A(p-p_s)$, preserve the charged constraints with supplied source momentum dressing $p_s$. In neutral coordinates the curvature update contains the physical conditional kick $Bh_s$. With real transverse traceless variables, $A=2I$, $B=-|d|^2I$ and two scaled shears have $\cos\theta=1-\alpha\beta |d|^2$; finite-field Clifford transport is not a proof of the corresponding quantum pole.
+
+For the finite-link Hamiltonian the gap of the bare charge penalty in units of $M$ is two. On a fixed finite graph, the normalized hopping has norm at most twice the edge count, independent of spin. Analytic projection onto the neutral band supplies a uniform-in-spin finite-graph expansion. Removing the scalar second-order term and scaling by $Mx^3$, the second-order electric expression becomes $\kappa^{-1}\sum E^2$ and the triangular third-order expression $-3\sum (W+W^\dagger)/2$. At $S\to\infty$ the ladder coefficients converge to one on fixed flux labels; positive electric coercivity and bounded plaquette loops give finite low-spectrum convergence. No thermodynamic compact phase or physical finite-mass conclusion follows. The details, proofs and replay files are in the
+\href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/reciprocal_records_autonomous_exchange_20261229}{reciprocal records and autonomous exchange packet}.
