@@ -1,0 +1,121 @@
+{
+  "rows": [
+    {
+      "d": 2,
+      "copyShearVariance": 71.9151484244073,
+      "expected": 71.9151484244073,
+      "pairedK": 2.2858869876965495,
+      "target": 2.2858869876965495
+    },
+    {
+      "d": 2,
+      "copyShearVariance": 32.767862127269424,
+      "expected": 32.767862127269424,
+      "pairedK": 1.7954506280160247,
+      "target": 1.7954506280160247
+    },
+    {
+      "d": 2,
+      "copyShearVariance": 248.8412987153878,
+      "expected": 248.84129871538786,
+      "pairedK": 14.636493049083734,
+      "target": 14.636493049083738
+    },
+    {
+      "d": 2,
+      "copyShearVariance": 47.874684396030844,
+      "expected": 47.87468439603083,
+      "pairedK": -1.997889407605535,
+      "target": -1.9978894076055354
+    },
+    {
+      "d": 3,
+      "copyShearVariance": 188.65701499102394,
+      "expected": 188.65701499102394,
+      "pairedK": 9.498883431716104,
+      "target": 9.498883431716107
+    },
+    {
+      "d": 3,
+      "copyShearVariance": 59.98368158351913,
+      "expected": 59.98368158351913,
+      "pairedK": 3.549286900220141,
+      "target": 3.5492869002201415
+    },
+    {
+      "d": 3,
+      "copyShearVariance": 208.94452855058972,
+      "expected": 208.94452855058975,
+      "pairedK": 12.670846773921818,
+      "target": 12.670846773921822
+    },
+    {
+      "d": 3,
+      "copyShearVariance": 1088.623538523783,
+      "expected": 1088.623538523783,
+      "pairedK": 30.66716938582023,
+      "target": 30.66716938582021
+    },
+    {
+      "d": 4,
+      "copyShearVariance": 5473.142869132775,
+      "expected": 5473.142869132775,
+      "pairedK": 340.59756068935417,
+      "target": 340.5975606893541
+    },
+    {
+      "d": 4,
+      "copyShearVariance": 674.4796750954674,
+      "expected": 674.4796750954674,
+      "pairedK": 35.86286463020442,
+      "target": 35.86286463020443
+    },
+    {
+      "d": 4,
+      "copyShearVariance": 377.7068761983879,
+      "expected": 377.706876198388,
+      "pairedK": 18.641308565243133,
+      "target": 18.64130856524314
+    },
+    {
+      "d": 4,
+      "copyShearVariance": 2520.990145695171,
+      "expected": 2520.9901456951716,
+      "pairedK": 137.4508130403137,
+      "target": 137.45081304031373
+    }
+  ],
+  "rawTwoCopyVariance": 0.08203125,
+  "estimatorChecks": [
+    {
+      "M": 8,
+      "totalRecords": 48,
+      "surrogateVariance": 0.00305544279973875,
+      "analyticVariance": 0.0029296875
+    },
+    {
+      "M": 16,
+      "totalRecords": 96,
+      "surrogateVariance": 0.0006773177053240625,
+      "analyticVariance": 0.00068359375
+    },
+    {
+      "M": 32,
+      "totalRecords": 192,
+      "surrogateVariance": 0.0001629570793211355,
+      "analyticVariance": 0.00016538558467741934
+    },
+    {
+      "M": 64,
+      "totalRecords": 384,
+      "surrogateVariance": 4.020326479569484e-05,
+      "analyticVariance": 4.0690104166666664e-05
+    },
+    {
+      "M": 128,
+      "totalRecords": 768,
+      "surrogateVariance": 1.0460491881498763e-05,
+      "analyticVariance": 1.0092427411417324e-05
+    }
+  ]
+}

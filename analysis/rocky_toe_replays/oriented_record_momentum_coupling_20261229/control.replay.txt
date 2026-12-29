@@ -1,0 +1,97 @@
+{
+  "faultLocations": 1674,
+  "singles": {
+    "total": 1674,
+    "success": 1674,
+    "flag": 0,
+    "mixed": 0
+  },
+  "pairs": {
+    "total": 1342656,
+    "success": 256374,
+    "flag": 1086282,
+    "mixed": 0,
+    "acceptedRecordWords": 62298882
+  },
+  "readPatterns": 163,
+  "phaseChecks": 9,
+  "corrections": [
+    {
+      "e": 0,
+      "f": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "e": 1,
+      "f": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "e": 2,
+      "f": [
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "wrong": 18,
+  "teleFaultAssignments": 2430,
+  "teleSingles": {
+    "total": 2430,
+    "success": 2430,
+    "flag": 0,
+    "mixed": 0
+  },
+  "telePairs": {
+    "total": 2865132,
+    "success": 1086624,
+    "flag": 1778508,
+    "mixed": 0
+  },
+  "teleportBasis": 27,
+  "support": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "bad": [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "malignant": 243,
+  "parentMasks": 256,
+  "parentRecords": 62208,
+  "strictSingles": {
+    "total": 2430,
+    "success": 126,
+    "flag": 2304,
+    "mixed": 0
+  },
+  "strictPairs": {
+    "total": 2865132,
+    "success": 16956,
+    "flag": 2848176,
+    "mixed": 0
+  },
+  "strictTriples": {
+    "total": 91305,
+    "success": 83,
+    "flag": 91222,
+    "mixed": 0
+  }
+}

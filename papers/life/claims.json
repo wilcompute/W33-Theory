@@ -2140,5 +2140,124 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13129_rate.py",
   "kill": "equal success of careful worlds"
+ },
+ {
+  "id": "L307",
+  "claim": "Chirped Gaussian record Berry form is exactly the canonical precision-momentum one-form up to an exact differential",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/gaussian_momentum.md",
+  "kill": "a mismatch of the symplectic pullback"
+ },
+ {
+  "id": "L308",
+  "claim": "Single-vector affine quadratic Casimir collapses and cannot yield both kinetic signs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/gaussian_momentum.json",
+  "kill": "a nonconstant difference of the two quadratic contractions"
+ },
+ {
+  "id": "L309",
+  "claim": "Two independent chirped records yield the signed ADM momentum polynomial as a dilation observable",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/gaussian_momentum.json",
+  "kill": "a discrepancy in the exact product expectation"
+ },
+ {
+  "id": "L310",
+  "claim": "Copy-index shear identity and quadratic record estimator give a cheaper near-zero variance scaling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/copy_shear.json",
+  "kill": "a wrong operator contraction or variance formula"
+ },
+ {
+  "id": "L311",
+  "claim": "Nonminimal scalar-metric canonical frame transformation closes for any positive F with momentum shift",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/conformal_closure.md",
+  "kill": "a nonlocal lapse correction or failed canonical one-form identity"
+ },
+ {
+  "id": "L312",
+  "claim": "Off-axis reduced tensor poles have finite-spacing splitting but approach a common cone",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/gravity.json",
+  "kill": "a missing pole or nonconverging measured slope"
+ },
+ {
+  "id": "L313",
+  "claim": "Fixed-weight overlap-only record data cannot distinguish metric inversion and corresponding cubic curvature",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/gravity.md",
+  "kill": "an overlap distinction without an additional calibrated observable"
+ },
+ {
+  "id": "L314",
+  "claim": "Protected coherent collision phase clock has input-independent Fisher information and threshold access",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/temporal.md",
+  "kill": "a phase-dependent unauthorized marginal or incorrect retained Fisher value"
+ },
+ {
+  "id": "L315",
+  "claim": "Protected clock tick generator has pair accessibility and cannot be code-preserving one-share additive",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/temporal.md",
+  "kill": "a nontrivial compressed one-share operator"
+ },
+ {
+  "id": "L316",
+  "claim": "Energy-preserving local GHZ phase decoding needs a finite battery with step-ladder coherence",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/quiet.md",
+  "kill": "a battery state beating the sine overlap optimum"
+ },
+ {
+  "id": "L317",
+  "claim": "Energy invariant retained GHZ Fisher fraction has a battery variance lower bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/quiet.md",
+  "kill": "an energy-invariant measurement exceeding the conditional-variance bound"
+ },
+ {
+  "id": "L318",
+  "claim": "Compact separated point-transfer amplitudes have nonvanishing transverse lower bound even with zeros",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/photon.md",
+  "kill": "a failure of conditional circle Fourier or endpoint resistance estimate"
+ },
+ {
+  "id": "L319",
+  "claim": "Fixed-aspect-ratio Wilson perimeter bound suffices for finite charged imaginary-time trial energy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/photon.md",
+  "kill": "a reversed spectral-convexity inequality or failed variational implication"
+ },
+ {
+  "id": "L320",
+  "claim": "Six-gate protected collision Bell transport converts tested two-location faults to recovery or located erasure",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/control.json",
+  "kill": "an accepted wrong logical frame in the specified census"
+ },
+ {
+  "id": "L321",
+  "claim": "Strict valid-word decoder converts up to three local faults to exact recovery or located erasure",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/control.md",
+  "kill": "a wrong acceptance within interlabel distance bound"
+ },
+ {
+  "id": "L322",
+  "claim": "Weighted activity synchronization gives exact cheapest genome buffer threshold from sorted weights",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/ecology.md",
+  "kill": "a lower threshold than the monotone-path bound"
+ },
+ {
+  "id": "L323",
+  "claim": "Recombinant genome subsequently becomes a single-parent lineage selected by cheaper local energy accessibility",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/oriented_record_momentum_coupling_20261229/ecology.json",
+  "kill": "failure of strict ancestry trace or matched control"
  }
 ]

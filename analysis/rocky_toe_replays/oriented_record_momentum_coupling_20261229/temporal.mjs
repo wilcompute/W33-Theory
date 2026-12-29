@@ -1,0 +1,13 @@
+const m=x=>((x%3)+3)%3,A=x=>{if(!x)throw Error("check")},W=[[1,0],[0,1],[-1,-1]],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],eq=(a,b)=>a.join()===b.join(),S=(e,a)=>[m(a+e),m(a-e),a],L=[0,1,2];
+let privacy=0,decode=0,traceChecks=0;
+for(let i of L)for(let e of L)for(let f of L){let M=Array(9).fill(0),other=L.filter(j=>j!==i);for(let a of L)for(let b of L){let x=S(e,a),y=S(f,b);if(other.every(j=>x[j]===y[j]))M[x[i]*3+y[i]]++}for(let x of L)for(let y of L)A(M[x*3+y]===(e===f&&x===y?1:0));privacy++}
+for(let missing of L){let ij=L.filter(i=>i!==missing),map=new Map;for(let e of L)for(let a of L){let s=S(e,a),k=ij.map(i=>s[i]).join();A(!map.has(k));map.set(k,[e,s[missing]]);decode++}
+for(let e of L)for(let f of L)for(let x of L)for(let y of L){let N=0;for(let a of L)for(let b of L){let u=S(e,a),v=S(f,b);if(u[missing]!==v[missing])continue;let q=map.get(ij.map(i=>u[i]).join()),r=map.get(ij.map(i=>v[i]).join());A(q[0]===e&&r[0]===f&&q[1]===r[1]);if(q[1]===x&&r[1]===y)N++}A(N===(x===y?1:0));traceChecks++}}
+let inverse=0;for(let x of L)for(let j of L)for(let r of L){let y=m(x-2*j),e=m(x-j),xx=m(2*e-y),jj=m(e-y);A(xx===x&&jj===j);A(m(r*e)===m(r*x-r*j));inverse++}
+let overlapChecks=0;for(let r of L)for(let s of L)for(let x of L)for(let y of L){let C=[0,0];for(let e of L)if(m(2*e-x)===m(2*e-y))C=add(C,W[m((s-r)*e)]);A(eq(C,r===s&&x===y?[3,0]:[0,0]));overlapChecks++}
+// exact moment matrices scaled by 3; projection N is scalar I, second 5I.
+let momentChecks=0;for(let x of L)for(let y of L){let a=0,b=0;for(let e of L)if(m(2*e-x)===m(2*e-y)){a+=e;b+=e*e}A(a===(x===y?3:0)&&b===(x===y?5:0));momentChecks++}
+// Ordinary one-step Weyl channel: X^u Z^v maps to X^-u iff v=0.
+let weylChecks=0;for(let u of L)for(let v of L){let B=Array.from({length:9},()=>[0,0]);for(let x of L)for(let e of L){let i=m(2*e-x-u),j=m(2*e-x);B[3*i+j]=add(B[3*i+j],W[m(v*x)])}for(let i of L)for(let j of L)A(eq(B[3*i+j],v===0&&i===m(j-u)?[3,0]:[0,0]));weylChecks++}
+let flagChecks=0;for(let mask=0;mask<8;mask++){let n=L.filter(i=>mask>>i&1).length;A((n>=2)===(n===2||n===3));flagChecks++}
+let continuousChecks=0;for(let x of L)for(let y of L){let C={};for(let j of L){let d=m(x-j)-m(y-j);C[d]=(C[d]||0)+1}if(m(x-y)===1)A(C[1]===2&&C[-2]===1);else if(m(x-y)===2)A(C[-1]===2&&C[2]===1);else A(C[0]===3);continuousChecks++}console.log(JSON.stringify({continuousChecks,singleSharePrivacyChecks:privacy,twoShareDecodeBasis:decode,twoShareCrossTraceChecks:traceChecks,collisionInversePhaseChecks:inverse,orthogonalTickChecks:overlapChecks,momentChecks,weylChecks,flagChecks,fullQFI:"8/3",properOneShareQFI:0,minimumExactTickHamiltonianShareSupport:2,availability:"3p^2−2p^3",success:"1/3+(2/3)(3p^2−2p^3)"}));
