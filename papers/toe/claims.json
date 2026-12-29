@@ -733,5 +733,19 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13136_wave.py",
   "kill": "an error that does not shrink with more events"
+ },
+ {
+  "id": "I38",
+  "claim": "In 1+1 a copying floor whose records carry random lots for ties has exactly the causal order of a Poisson scatter, so no order count detects its rest frame",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13137_lots.py",
+  "kill": "an order count that depends on the floor time"
+ },
+ {
+  "id": "I39",
+  "claim": "In 1+1 a constant electric field acts on the ordered-event wave as a phase per enclosed event, and the two corner orders give the two Dirac components",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13137_charge.py",
+  "kill": "a difference that does not vanish with more events"
  }
 ]

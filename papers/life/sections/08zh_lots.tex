@@ -1,0 +1,118 @@
+\section{Hiding the floor, and charge as a turn per record}\label{sec:lots}
+
+\emph{In plain words: a world copied from cell to cell has a floor, and Section~\ref{sec:autonomousframes} showed that a careful observer with two kinds of records could find it. Here is a way to hide it completely, at least on a line: let every record draw two lots. Then we ask what electric charge could be in a world of records, and find an answer that needs only counting. The spin law takes its first step into three directions. We learn how many letters a text needs to build flat space. And we go back to liars, who have become cleverer, and to parents, who have become busy.}
+
+\subsection{Two lots}
+
+Remember the floor. Texts are copied from cell to cell in two directions, call them rows and columns. One record is later than another if copies of the first could reach the second. The trouble comes from \emph{ties}: two records in the same row, or the same column. The floor has to decide which of them is the later one, and this decision betrays it. If the one further along always counts as later, clocks run a little too fast, by an amount that depends on the time \emph{of the floor}. With one kind of record nobody can tell. With two kinds, one rare and one frequent, the error differs, and from the difference one can read the hidden time.
+
+Here is the cure. \emph{Every record draws two random numbers when it is made, a row lot and a column lot.} If two records share a row, the one with the smaller row lot counts as earlier in that direction, and likewise for columns. One record is before another if it is earlier in both directions. Let the number of records in a cell follow the usual law of rare accidents (Poisson's law).
+
+Then something exact happens. A lot is nothing but a random place \emph{inside} the cell. And records with a random number per cell and random places inside the cells are simply records strewn at random over the whole sheet. In such a scatter there is no trace of where the cells were. So \emph{no} count of any kind, of any number of kinds of records, frequent or rare, contains anything about the floor. This is a theorem, not an approximation. That a random scatter shows no frame is known \cite{bombellilife}; new here is that a floor on which texts are copied from neighbour to neighbour can produce exactly this scatter.
+
+We checked it with clocks that have the same own time but move at different speeds. The table shows the floor time that somebody would infer from two kinds of records, 4 and 36 per hundred cells:
+
+\begin{center}\small\begin{tabular}{lcccc}\toprule
+speed (light = 1) & 0 & 0.60 & 0.88 & 0.97 \\\midrule
+true time of the floor & 256 & 320 & 544 & 1040 \\
+inferred, further along counts as later & 127 & 198 & 425 & 950 \\
+inferred, with two lots & 31 & 23 & 30 & 27 \\\bottomrule
+\end{tabular}\end{center}
+
+The uncertainty is 3 to 6. Without lots the inferred time follows the floor. With lots it is always the same number, whatever the speed: a remainder due to the finite length of the clocks, which says nothing about the floor. \C{L501}
+
+\textbf{What this does not do.} It works for a line, where being later means being later in two directions, each with its own lot. In a world with three directions of space there is no such pair. And of course a being that could read the cell numbers themselves would see the floor. The rule says what matter must \emph{not} be able to read: it may read the order and the lots, never the address.
+
+\subsection{Charge: turn a little for every record you pass}
+
+An electron feels electric fields. What could that mean if there are only records? In quantum theory a field acts on a wave in one way only: along each path the arrow of the wave is \emph{turned} by some angle, and different paths are turned differently. So we need a rule for the angle.
+
+On a line a constant electric field has a beautiful property: two paths with the same beginning and end differ in their angle by the area between them. But area is number of events! So the rule is: \emph{for every event that lies between the two paths, turn by a fixed small angle.} An angle proportional to a whole number. Nothing else.
+
+In detail each hop of the wave goes around a corner: first along the light to the right and then to the left, or the other way round. The two choices enclose different events and hence give two different waves. We calculated both by adding up all chains of events, and compared them with the exact solution of Dirac's equation in an electric field. That equation has two parts, one for each direction of the electron's inner arrow.
+
+\begin{center}\small\begin{tabular}{lcc}\toprule
+average difference (the wave starts at 0.5) & right first & left first \\\midrule
+to Dirac's electron in the field, first or second part & 0.005 & 0.005 \\
+to an electron without field, for comparison & 0.129 & 0.117 \\\bottomrule
+\end{tabular}\end{center}
+
+(3000 events.) The two ways around the corner \emph{are} the two parts of the electron. A particle without spin would need an average over corners; the electron with spin is the simpler object. This is related to an old idea of Feynman, who drew the electron on a line as a zigzag at the speed of light \cite{feynmanhibbs}; here the electric field joins in as a count. \C{L502}
+
+\textbf{And in our space?} There we have so far only a rule for one charge acting on another, not yet a wave. Let the source be a clock that ticks, and let its ticks spread as records. Somebody who passes by sees tick after tick. At each moment there is a distance to the source, the one it had when the last visible tick was sent. This distance changes for two reasons: because I move, and because new ticks arrive. The known law for moving charges \cite{jackson} turns out to say:
+
+\begin{center}\emph{Turn by the relative change of the distance that comes from your own motion.}\end{center}
+
+\noindent or, which is the same up to a sign and a part that cancels between any two paths with common ends,
+
+\begin{center}\emph{turn by the relative change of the distance that comes from the ticks you receive.}\end{center}
+
+The reason is short: both parts together are the change of the logarithm of the distance, and this depends only on beginning and end. It is true for every number of ticks, also for a source that is shaken. For two paths around such a source we found an angle of $-1.1779$ with 1000 ticks per unit of time, $-1.170$ with 100, about $-1.10$ with 10, and the known law gives $-1.1789$ (for unit charge). In other words, one can feel an electric charge just by counting its ticks and comparing distances. \C{L503}
+
+What is missing: that the source feels something in return, and that light itself carries energy. A rule for the angle is not yet a theory of light.
+
+\subsection{The spin law in three directions of space}
+
+For a line the law was: change per event, times direction (Section~\ref{sec:wave}). In a space of any number of directions the count of events grows as a power of own time, $N\propto\tau^{D}$, with $D=2$ on a line and $D=4$ for us. Hence the single step becomes
+\[D\cdot\frac{\hat x}{\tau^2}\cdot N\,\frac{\Delta G}{\Delta N},\]
+and again only counts appear. The test is the same as before: do two steps make a wave? In our space the simplest wave that can be written with whole numbers only is $N$ itself, the number of events between. We added up both sides:
+
+\begin{center}\small\begin{tabular}{lccc}\toprule
+double step divided by exact value & 750 events & 1500 & 3000 \\\midrule
+short own time (0.35) & 3.51 & 2.35 & 1.64 \\
+middle (0.5) & 1.75 & 1.42 & 1.16 \\
+long (0.68) & 1.28 & 1.17 & 1.03 \\\midrule
+long, but without directions & 0.61 & 0.58 & 0.55 \\\bottomrule
+\end{tabular}\end{center}
+
+(Uncertainty 0.02 to 0.07.) The error roughly halves or better when the events double, and slow and fast pairs nearly agree. If one leaves out the directions, the result moves to a wrong value. So the step works in our space, too, \emph{on this wave}. \C{L504}
+
+\textbf{Not reached.} The electron's own wave is a different matter. In three directions of space it runs mostly along the border of light, and has to be built from direct links between events. With 6000 events it was still far from the known curve, also when we built links from several layers to cancel the first errors. We need either many more events or a better idea.
+
+\subsection{How many letters does flat space need?}
+
+Last time families could not build flat space because no text knew where a line of sixes had to continue. Now we give each text a letter, and the birth rule reads: the letters of the three parents, and of the text behind them, decide the letter of the child. The rules are read off from the alloy. No text has coordinates; the letter only says what kind of place this is.
+
+\begin{center}\small\begin{tabular}{lccccc}\toprule
+letters in the alphabet & 4 & 8 & 16 & 32 & 64 \\\midrule
+birth rules & 28 & 124 & 288 & 656 & 1472 \\
+rules with more than one answer & 3 & 24 & 32 & 32 & \textbf{0} \\
+texts within 3 steps (flat: 180) & 277--305 & 176--179 & 165--182 & 173--175 & \textbf{180} \\
+pairs that could not be closed & 492--570 & 513--568 & 570--607 & 622--625 & \textbf{2} \\\bottomrule
+\end{tabular}\end{center}
+
+As long as a single rule leaves a choice, wrong choices meet later and space gets cracks. With 64 letters every rule has one answer, and \emph{one} family grows a flat space of 1500 texts, exactly the alloy. The two open pairs are at the edge of growth. An alphabet of 64 is not small, and one can say that the letters are coordinates in disguise: they repeat after two cells of the crystal in each direction. True. But they are \emph{finite}, and they are inherited. A finite text can carry the plan of an endless flat space.
+
+How exact must the copying be? With one wrong letter in 1000 births the space stayed flat, because neighbours close around the mistake. With one in 100 it cracked, 244 and 645 open pairs in two attempts. Flatness has an error limit, as life has. \C{L505}
+
+\subsection{Cleverer liars}
+
+Our liars were simple: they always lied. Now there are three new kinds. \emph{Half-honest} ones lie only some of the time. \emph{Forgers} sign every report with one of ten names. And \emph{sly} ones always tell the truth about things everybody can check, and always lie about the thing that is hard to see. To test this there are two facts now, an easy one, seen by each text once in 100 rounds, and a rare one, once in 1000. The table shows who is right about the \emph{rare} fact.
+
+\begin{center}\small\begin{tabular}{lccc}\toprule
+ & one voice & one record & a record \\
+ & per name & per name & per name \emph{and subject} \\\midrule
+60\% half-honest, lie in half of the cases & 0.93 & 0.98 & 0.61 \\
+60\% who lie in 65\% of the cases & 0 & 1.00 & 0.86 \\
+30\% forgers with ten names each & 0 & 1.00 & 0.81 \\
+15\% sly ones & 0.17 & \textbf{0.02} & 0.89 \\
+60\% sly ones & 0 & \textbf{0} & 0.89 \\\bottomrule
+\end{tabular}\end{center}
+
+Half-honest liars and forgers do no harm to those who keep a record of each name: a new name simply starts with no weight. But the sly liar defeats this completely. He earns trust with small truths and spends it on the one big lie. \emph{Even 15\% are enough, and trust makes it worse than no trust.} The cure is to keep the record by subject: that somebody is right about the weather says nothing about what he says of the well. It costs something. Everybody learns more slowly whom to believe about rare things, and one in ten remains wrong. \C{L506}
+
+\subsection{Busy parents}
+
+We explained two parents by a small price for every further partner, but we had put the price in by hand. Where does it come from? Now there is no price at all. There is only this: \emph{whoever takes part in a birth is busy for a while.} If a chosen partner is busy, nothing comes of it.
+
+\begin{center}\small\begin{tabular}{lccccc}\toprule
+busy for (in lifetimes) & 0 & 0.03 & 0.1 & 0.3 & 1 \\\midrule
+moving goal, all parents busy & 2 or 3 & \textbf{2} & \textbf{2} & 1 & 1 \\
+moving goal, only the first busy & -- & \textbf{2} & \textbf{2} & 2 or 1 & 1 \\
+long texts, all parents busy & 3 or 4 & \textbf{2} & \textbf{2} & \textbf{2} & 2 or 1 \\
+long texts, only the first busy & -- & \textbf{2} & \textbf{2} & \textbf{2} & \textbf{2} \\\bottomrule
+\end{tabular}\end{center}
+
+(Number of parents that won; three worlds for each entry.) As soon as a birth takes any time at all, two parents win, with 93\% or more of all texts wherever the entry is a bold 2. Three partners are free at the same time more rarely than two. That is all. And if births take very long, partners are so rarely free that texts with a short plan return to copying themselves, while texts with a long plan still pay the price. \C{L507}
+
+So the number two has a simple reason, and it is a reason of \emph{time}. In a world where nothing takes time, four parents would be fine.
