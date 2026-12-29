@@ -32,7 +32,7 @@ def trial(seed,n,h,b,shots=0):
     x=h*np.vstack([np.zeros(3),X,-X])
     F=gram(x,b)
     if shots:
-        r=np.triu(rng.binomial(shots,np.clip(1-F,0,1))/shots,1)
+        r=np.triu(rng.binomial(shots,np.round(np.clip(1-F,0,1),10))/shots,1)
         F=1-r-r.T
     eig,gap=infer(F)
     K=2-np.array(b)**2
