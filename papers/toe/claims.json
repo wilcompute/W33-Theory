@@ -649,5 +649,19 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13129_witness.py",
   "kill": "departure from the edge law at larger $N$"
+ },
+ {
+  "id": "I26",
+  "claim": "The event metric of I24 is the event density for which the Benincasa--Dowker count balances on average; with matter the imbalance is proportional to the rest-mass density",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13130_count.py",
+  "kill": "an unbalanced average for massless matter"
+ },
+ {
+  "id": "I27",
+  "claim": "An exactly shift-symmetric massless scalar enters the balance rule with weight $(d+1)^2/4d$ in $d$ space dimensions ($4/3$ for $d=3$); as the angle of a two-component field it has weight one for balls much smaller than $1/f$",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13130_weight.py",
+  "kill": "an algebraic error"
  }
 ]

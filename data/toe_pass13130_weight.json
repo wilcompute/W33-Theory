@@ -1,0 +1,52 @@
+{
+ "identity": "0",
+ "equals_l1": "0",
+ "motion": "(d + 1)/(2*d)",
+ "gradient": "(d + 1)/2",
+ "weight": "(d + 1)**2/(4*d)",
+ "scalar_part": "-(d - 1)*(d + 1)/(4*d)",
+ "by_dimension": {
+  "1": [
+   "1",
+   "1",
+   "1"
+  ],
+  "2": [
+   "3/4",
+   "3/2",
+   "9/8"
+  ],
+  "3": [
+   "2/3",
+   "2",
+   "4/3"
+  ],
+  "4": [
+   "5/8",
+   "5/2",
+   "25/16"
+  ]
+ },
+ "angle_energy_residual": "0",
+ "angle_field_square": "f**2",
+ "lattice": [
+  {
+   "R": 8,
+   "motion_quantum_part": 0.22807554753934992,
+   "motion_with_total": 0.6604461441778297,
+   "motion_full_field": 1.0117617968413053
+  },
+  {
+   "R": 12,
+   "motion_quantum_part": 0.2678790188664755,
+   "motion_with_total": 0.6635100390223693,
+   "motion_full_field": 1.0310424793312392
+  },
+  {
+   "R": 16,
+   "motion_quantum_part": 0.29217141350773457,
+   "motion_with_total": 0.6641392926739837,
+   "motion_full_field": 1.0583428062050075
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "begin": {
+  "event_size": "eta/2 + 1/2",
+  "curvature": "0",
+  "events_since_start": "31/80",
+  "records_per_area": "eta",
+  "kasner_event_density_power": "1-4q/sqrt6 >= -1/3 > -1 for q<=sqrt(2/3): finite number of events since the start"
+ },
+ "rows": [
+  {
+   "ruler": "record ruler",
+   "age": 1.0,
+   "balance": [
+    1.2143437044335237,
+    0.8090801360456465,
+    0.7554036899625269,
+    0.7483284135009644
+   ],
+   "finer_grid": 0.7554036886447012,
+   "minus_half_curvature": 0.75
+  },
+  {
+   "ruler": "record ruler",
+   "age": 2.0,
+   "balance": [
+    0.09494599766828268,
+    0.09358758853191239,
+    0.09353951063502183,
+    0.09361266077093294
+   ],
+   "finer_grid": 0.09353950150105476,
+   "minus_half_curvature": 0.09375
+  },
+  {
+   "ruler": "event ruler cosh(phi/sqrt6)",
+   "age": 1.0,
+   "balance": [
+    -0.004834389722730155,
+    0.00524507147747035,
+    0.0021446767971206506,
+    0.0007464877899150505
+   ],
+   "finer_grid": 0.0021446746409911877,
+   "minus_half_curvature": 0.0
+  },
+  {
+   "ruler": "event ruler cosh(phi/sqrt6)",
+   "age": 2.0,
+   "balance": [
+    0.0032479748540103427,
+    0.0010219831855564408,
+    0.0003252104440772532,
+    7.895747509968034e-05
+   ],
+   "finer_grid": 0.00032520060848519473,
+   "minus_half_curvature": 0.0
+  },
+  {
+   "ruler": "other ruler: size (1+eta^2)/2",
+   "age": 1.0,
+   "balance": [
+    -3.1514809475564562,
+    -2.831486932545646,
+    -2.907781334079612,
+    -2.9592179413843245
+   ],
+   "finer_grid": -2.9077813356412117,
+   "minus_half_curvature": -3.0
+  },
+  {
+   "ruler": "other ruler: size (1+eta^2)/2",
+   "age": 2.0,
+   "balance": [
+    -0.1830294312445025,
+    -0.1884658357256872,
+    -0.19065408300591122,
+    -0.1915343277148066
+   ],
+   "finer_grid": -0.19065408480715765,
+   "minus_half_curvature": -0.192
+  },
+  {
+   "ruler": "other ruler: cosh(phi/2)",
+   "age": 1.0,
+   "balance": [
+    -0.2643485331596925,
+    -0.39028446045721,
+    -0.4258557246781117,
+    -0.41595876786943714
+   ],
+   "finer_grid": -0.42668180273741363,
+   "minus_half_curvature": -0.375
+  },
+  {
+   "ruler": "other ruler: cosh(phi/2)",
+   "age": 2.0,
+   "balance": [
+    -0.033786458664686866,
+    -0.03757724430263938,
+    -0.038832357535588675,
+    -0.03928106431442261
+   ],
+   "finer_grid": -0.03883590128594587,
+   "minus_half_curvature": -0.03934930454993631
+  },
+  {
+   "ruler": "event ruler + matter at rest (.2)",
+   "age": 1.0,
+   "balance": [
+    -0.45928803343410207,
+    -0.4417824923568189,
+    -0.4457747983305551,
+    -0.44860418488627446
+   ],
+   "finer_grid": -0.445774800289521,
+   "minus_half_curvature": -0.4507888805409465
+  },
+  {
+   "ruler": "event ruler + matter at rest (.2)",
+   "age": 2.0,
+   "balance": [
+    -0.08412657169115001,
+    -0.08622266503741013,
+    -0.08701723775031396,
+    -0.08734764180044673
+   ],
+   "finer_grid": -0.08701724191081595,
+   "minus_half_curvature": -0.08747630849978132
+  }
+ ]
+}
