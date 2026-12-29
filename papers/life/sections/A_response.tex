@@ -1,0 +1,68 @@
+\section{From a probe to a response}\label{app:energy}
+
+\subsection*{Theorem~\ref{th:energy}}
+
+Let the initial state $\ket{0}$ be a ground eigenstate of $H_0$. One branch evolves under $H_0$, the other under $H_1$. Write $E_*$ for the lowest eigenvalue of $H_1$. In its spectral decomposition let $p_j$ be the probabilities in $\ket{0}$ at energies $E_*+\omega_j$, with $\omega_0=0$. Then
+\[
+ F(z)=\sum_j p_j e^{-i\omega_j z},\qquad
+ V(t)=|F(t)|,\qquad Q=\sum_j p_j\omega_j .
+\]
+The two eigenvalues of the reduced probe are $(1\pm V)/2$. Thus for the pure joint state the record budget gives $I=2h_2((1-V)/2)$ with $h_2$ binary entropy. Measurements at different times refer to identically prepared trials.
+
+For $y>0$ the function $F$ is bounded by one in the lower half-plane. Compose it with the disk map $z=-iy(1+w)/(1-w)$. The mean inequality for $\log|F|$ on circles about $w=0$, followed by Fatou's lemma for its negative, gives
+\[
+ {1\over\pi}\int_{\mathbb R}{-\log |F(t)|\over t^2+y^2}\,dt
+ \ \leq\ {-\log F(-iy)\over y}.
+\]
+Indeed the boundary angle measure becomes $y\,dt/[\pi(t^2+y^2)]$. The right side tends to $Q$ as $y$ decreases to zero. Monotone convergence and evenness give the claimed inequality. If $p_0>1/2$, then $|F|\geq2p_0-1$ throughout the lower half-plane. The logarithm of its modulus is bounded and harmonic, so the mean inequality is an equality and the boundary limit follows by dominated convergence. $\square$
+
+\subsection*{A clock that counts whole steps}
+
+For a unique ground state and $H_1=H_0+fA$ with Hermitian $A$, ordinary perturbation theory at fixed time gives, using unperturbed gaps $\Delta_j>0$ and $a_j=|\langle j|A|0\rangle|^2$,
+\[
+ D_2(t)=\lim_{f\to0}{-\log V_f(t)\over f^2}
+       =\sum_{j>0}{a_j(1-\cos\Delta_jt)\over\Delta_j^2},
+ \qquad \chi=2\sum_{j>0}{a_j\over\Delta_j}.
+\]
+The first expression follows by expanding the excited probabilities to second order. The second follows from the ground energy shift. Degenerate excited spaces can be grouped by gap. For $|x|\leq\pi$ the cosine series of $|x|$ gives
+\[
+ \sum_{n\geq1,\ n\ {\rm odd}}{1-\cos(nx)\over n^2}={\pi|x|\over4}.
+\]
+This proves the odd-tick formula. For a finite cutoff $N$, the omitted weak response is at most $16\sum a_j/\Delta_j^2$ divided by $\pi\delta N$. The bound applies to any real combination of sources. Polarizing the resulting quadratic form recovers cross responses.
+
+\paragraph{Finite sources.} Put $q=(1-p_0)/p_0<1$, $W=\max\omega_j>0$ and $m=\lfloor\pi/(\delta W)\rfloor$. The sampled estimate and a deterministic bound are
+\begin{align*}
+ Q_N&={4\over\pi\delta}\sum_{\substack{1\leq n\leq N\\n\ {\rm odd}}}{D(n\delta)\over n^2},\\
+ |Q_N-Q|&\leq {Wq^{m+1}\over1-q}
+       +{4[-\log(2p_0-1)]\over\pi\delta N}.
+\end{align*}
+To see this, expand $\log(1+\sum_{j>0}(p_j/p_0)e^{-i\omega_jt})$ in powers of the sum and subtract the value at zero. In $D$ the order $r$ terms are multiples of $1-\cos(\nu t)$ with $0\leq\nu\leq rW$ and total absolute coefficient at most $q^r/r$. The absolute first moment is summable. The infinite odd sum replaces each frequency by its distance to the nearest multiple of $2\pi/\delta$. This leaves the first $m$ orders unchanged and costs at most $\sum_{r>m}Wq^r$ for the others. The remaining bound uses $D\leq-\log(2p_0-1)$ and $\sum_{n>N}n^{-2}\leq1/N$. A uniform absolute error $\epsilon$ in $D$ would add at most $\pi\epsilon/(2\delta)$ per estimate. Near zero visibility the logarithm is ill-conditioned.
+
+\subsection*{Models and controls}
+
+For the spin ring use periodic indices, Pauli matrices and
+\[
+ H_0=-\sum_{i=0}^5 (X_i+0.4Z_iZ_{i+1}+0.15Z_i).
+\]
+For the table of binding energies in Section~\ref{sec:force} use $H_1=H_0-0.46\sum_{i\in S}Z_i$ with one or two pinned sites. All ground overlaps squared exceed $0.91$. For the mobile case add hopping $-0.13$ in each direction for each particle and the local terms $-g_a\sum_i |i\rangle_a\langle i|\otimes Z_i$. Each nonzero $|g_a|=0.65$. The Hilbert dimension is $6^2\,2^6=2304$. The initial spin state is the ground state of $H_0$. Sample the joint evolution every $0.25$ from $0.25$ through 24.
+
+For the unit oscillator lattice let $L$ be the positive nearest-neighbour Laplacian and use $(P^TP+X^TLX)/2-j^TX$ on the mean-zero subspace. Completing the square gives $Q=j^TL^+j/2$ for the unforced vacuum, with $L^+$ the inverse on that subspace. For mode frequency $\omega$, the coherent displacement gives $D=|j_\omega|^2(1-\cos\omega t)/(2\omega^3)$. Hence the odd sum is exact at infinite sampling depth when $\delta\max\omega\leq\pi$. The force test differences two neutral dipole energies. The dispersion is $\omega^2=4\sum_i\sin^2(k_i/2)$, so $|\nabla_k\omega|\leq1$ where differentiable. The low momentum inverse is $1/|\mathbf k|^2$, whose three-dimensional Fourier transform is $1/(4\pi r)$. This group velocity bound does not give an exact causal horizon.
+
+For the six components use $M=M^T$ with Frobenius norm and $\sum_i\|M_{i+1}-U_iM_iU_i^T\|^2$. A zero mode must be fixed by the product transport. For each eigenphase $\theta$ of this product in the six-dimensional representation, the five stiffness eigenvalues are $2-2\cos((2\pi k+\theta)/5)$ for $0\leq k<5$. The exceptional cubic $\det A+\det B+\det C-\mathrm{tr}(ABC)$ restricts on $(M,2M,0)/\sqrt5$ to $9\det M/5^{3/2}$.
+
+\subsection*{The additional gravitational assumptions}
+
+In a supplied four-dimensional chart assume a positive contravariant tensor density $K=\sum_v (p_v^2+q_v^2)vv^T$ and a nonzero current density $J=\sum_v(p_v+q_v)v$. A coherent reference $r$ gives a signed amplitude by differencing $(p+r)^2$ and $(p-r)^2$ and dividing by $4r$. Define
+\[
+ W=K-2JJ^T/(J^TK^{-1}J),\qquad g=\sqrt{-\det W}\,W^{-1}.
+\]
+This sign choice is an input. At fixed $J$ the reflection is involutive. Four axes and six pair sums span symmetric matrices through their outer products. Unequal parallel channels therefore allow arbitrary infinitesimal metric variations at fixed current.
+
+Factor $g=E^T\eta E$ with $\eta=\mathrm{diag}(-1,1,1,1)$. With zero spin connection define $T^\rho{}_{\mu\nu}=(E^{-1})^\rho{}_a(\partial_\mu E^a{}_\nu-\partial_\nu E^a{}_\mu)$ and $v_\mu=T^\rho{}_{\rho\mu}$. Restrict the action to the three constant-coefficient parity-even contractions $T_{abc}T^{abc}$, $T_{abc}T^{cba}$ and $v_av^a$. At the flat frame allow only time derivatives, with $u_i=\partial_0 E^0{}_i$ and $B_{ji}=\partial_0 E^j{}_i$ for spatial indices. The contractions are respectively
+\[
+ 2(|u|^2-\|B\|^2),\qquad |u|^2-\mathrm{tr}(B^2),\qquad
+ |u|^2-(\mathrm{tr} B)^2 .
+\]
+Independence of boosts and spatial rotations removes $|u|^2$ and the squared antisymmetric part of $B$. The coefficients are proportional to $(1,2,-4)$. With multiplier $-1/4$ the teleparallel identity gives the Ricci scalar up to a divergence. We hold the zero connection convention fixed when changing frame. Simultaneously transforming an independent connection would change this argument.
+
+Assume stationarity of $\lambda$ times this integrated gravitational term plus matter with density $-W^{\mu\nu}\partial_\mu\phi\,\partial_\nu\phi/2$. Compactly supported variations yield $\lambda G_{\mu\nu}=T_{\mu\nu}^{\rm matter}/2$, hence $G_{\rm Newton}=1/(16\pi\lambda)$. Nothing in the two-branch measurement fixes $\lambda$, imposes stationarity or enforces the same coupling for every species.

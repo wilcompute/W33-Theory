@@ -11,7 +11,7 @@ def compare(a,b):
         assert len(a)==len(b)
         for x,y in zip(a,b):compare(x,y)
     else:np.testing.assert_allclose(a,b,rtol=1.e-6,atol=5.e-8)
-for name in ['support','response','finite','mobile','waves','transport']:
+for name in ['support','cuts','response','finite','mobile','waves','transport']:
     r=subprocess.check_output([sys.executable,'-B',name+'.py'],cwd=here,env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
     compare(json.loads((here/(name+'.json')).read_text()),json.loads(r))
     print(name,'OK',flush=True)

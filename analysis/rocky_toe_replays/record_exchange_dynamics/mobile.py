@@ -35,7 +35,7 @@ def test(n=6):
             records.append(float(1-np.linalg.norm(rho)**2))
         out.append(dict(charges=[g,b],ground_energy=float(val[0]),mean_distance=dist@p,
             ground_coincidence=p[dist==0].sum(),mean_dynamic=np.mean(coc[1:]),
-            peak_impurity=max(records),times_0_6_12_18_24=coc[::24]))
+            peak_impurity=max(records),coincidence=coc,impurity=records,times_0_6_12_18_24=coc[::24]))
     assert out[1]['ground_coincidence']>out[0]['ground_coincidence']>out[2]['ground_coincidence']
     return out
 if __name__=='__main__':print(json.dumps(test(),indent=2))

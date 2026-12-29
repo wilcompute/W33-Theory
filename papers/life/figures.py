@@ -61,3 +61,19 @@ for r, c in zip(d, ("#9cc6f5", "#5b9fec", A, "#0f3f7a")): h = np.array(r["histor
 ax[0].set_ylabel("average level (5 = hardest task)"); ax[0].set_ylim(0, 5.3); ax[1].set_ylabel("copiers (% of places)"); ax[1].set_ylim(0, 50)
 for a in ax: a.set_xlabel("round"); a.set_xlim(0, 2560); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
 save(f, "fig_near")
+# Mobile particle controls for the record experiment.
+with open(os.path.join(H, "..", "..", "analysis", "rocky_toe_replays",
+                       "record_exchange_dynamics", "mobile.json")) as src:
+    mobile = json.load(src)
+f, ax = plt.subplots(1, 2, figsize=(7.2, 2.7), gridspec_kw={"wspace": .33})
+for row, label, color, style in zip(mobile, ("uncoupled", "same sign", "opposite signs"),
+                                    (T2, "#135fa4", "#b94414"), (":", "-", "--")):
+    for a, key in zip(ax, ("coincidence", "impurity")):
+        a.plot(np.arange(97)/4, row[key], color=color, ls=style, lw=1.55, label=label)
+for a, title in zip(ax, ("Probability of sharing a site", "Particle pair impurity")):
+    a.set(xlabel="time", xticks=[0, 6, 12, 18, 24], ylim=(-.012, .49), xlim=(0, 24))
+    a.set_title(title, fontsize=10, loc="left")
+    a.grid(axis="y", color=G, lw=.7)
+f.legend(*ax[0].get_legend_handles_labels(), loc="upper center", bbox_to_anchor=(.5, .06),
+         ncol=3, frameon=False)
+save(f, "fig_motion")

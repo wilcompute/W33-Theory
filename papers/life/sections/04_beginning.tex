@@ -50,7 +50,7 @@ In a separate numerical test we started from random clocks for five to eight qub
 
 While looking for exceptions we came across something we had not expected. The searches kept stopping at pairs of nearly identical beginnings. The reason is a special kind of beginning, which we call \term{quiet}.
 
-Normally, once the parts can act on each other, records start to form at once. After a short time $t$ the amount, measured by how mixed each part has become, grows like $t^2$. Halve the time and you have a quarter of the records. In a quiet beginning the first effects of the links only turn the arrows and create no ties between them. The records then grow like $t^4$: halve the time and only a sixteenth is left. For a moment the world moves, but nothing in it has noticed anything else.
+Normally, once the parts can act on each other, records start to form at once. After a short time $t$ the amount, measured by how mixed each part has become, grows like $t^2$. Halve the time and you have a quarter of the records. In a quiet beginning the first effects of the links only turn the arrows and create no ties between them. The leading change in linear impurity is then of order $t^4$ or smaller. When the fourth-order coefficient is positive, halving a short interval leaves about a sixteenth of the change. For a moment the world moves, but nothing in it has noticed anything else.
 
 Whether a world can start quietly depends on its shape, and here we have a complete answer. What matters is the number of closed loops in the network of links.
 
@@ -80,13 +80,13 @@ sheets and blocks, 16 to 36 qubits & 0 & 0 (10 laws)\\\bottomrule
 \C{L6} This theorem lets every link have strengths of its own. Version 0.2 of this paper concluded that a world like ours, with three dimensions and many loops, cannot start in silence. \textbf{That conclusion was wrong}, because it overlooked the most natural case.
 
 \begin{proposition}[One law everywhere]\label{pr:same}
-If all links of a network follow the same law, up to a strength that may differ from link to link, a quiet beginning exists on every network, in any number of dimensions. All arrows then point the same way, and in general there are four such directions.
+If all links of a network follow the same law, up to a strength that may differ from link to link, a quiet beginning exists on every network, in any number of dimensions. One can choose all arrows to point the same way, and in general there are four such directions.
 \end{proposition}
 
 The reason is short. If every arrow is the same and every link is the same, all the demands are the same demand. One equation remains, and it always has a solution. We checked this by calculating the evolution of a triangle, a cube and a network of five qubits that are all linked. In all 36 cases the records grew like $t^4$. With unequal links they grew roughly like $t^2$. \C{L21}
 
 Only the \emph{form} of the law has to be the same. One link may be a hundred times stronger than another, and the beginning is still quiet. We confirmed this for cubes with twelve random strengths. \C{L25}
 
-How equal must the forms be? If they differ by a small amount $\delta$, the slowest start is no longer silent, but the rate of recording is only of order $\delta^2$. In a block of 64 qubits, differences of 1\% leave about one part in ten thousand of the usual rate. The same holds if the law differs only between directions, say up--down and left--right: a uniform start then records at a rate of order $\delta^2$.
+How equal must the forms be? In our sampled perturbations of size $\delta$, the uniform starts tested had a quadratic recording coefficient of order $\delta^2$. In a block of 64 qubits, differences of 1\% leave about one part in ten thousand of the usual rate. The same holds if the law differs only between directions, say up--down and left--right: a uniform start then records at a rate of order $\delta^2$.
 
-In nature, as far as we know, the laws \emph{are} the same everywhere and in all directions. In these models that is exactly what allows a silent beginning, and one with every arrow alike: a perfectly uniform start. Our early universe was very uniform too. We find this suggestive, but it is an analogy and not a derivation.
+Common laws permit uniformity but need not select it. For a square with one symmetric link law we can alternate two kinds of arrows. Once the first is chosen, the link equation usually gives two choices for the second. Repeating that pair works around the square. This freedom explains why finding a quiet start alone does not explain cosmological uniformity.

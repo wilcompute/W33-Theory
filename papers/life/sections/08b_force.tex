@@ -1,0 +1,111 @@
+\clearpage
+\section{Can a record tell us the strength of a force?}\label{sec:force}
+
+Put two small weights on a stretched sheet. Each lowers the sheet. Each can feel the slope made by the other. Now imagine that we cannot see the sheet or measure its slope. All we can do is ask how well it remembers where we put a weight. Can we work out how strongly the two weights affect each other?
+
+In a quantum model we can make this question precise. We will first measure an energy difference. Its change with separation gives a force. We will then let the two objects move and see whether they tend to come together. The distinction matters for a theory of everything. An attractive force is only one of the tests that gravity must pass.
+
+\subsection{A switch with two branches}
+
+Prepare a medium in its lowest energy state. Set a qubit to a pure superposition of two equally likely alternatives. In one branch leave the medium alone. In the other apply a source, for example a small magnetic field at one site. After a time $t$, recombine the branches. The contrast of the interference fringes, called the \emph{visibility} $V(t)$, tells us how well the medium can distinguish the alternatives. A visibility of one means the medium carries no record of the choice. A visibility of zero means it can distinguish the two perfectly.
+
+\begin{example}{What the switch pays}
+With just the switch and the medium as our two parts, the switch has probabilities $(1+V)/2$ and $(1-V)/2$ in its own preferred measurement basis. At $V=0.8$ these are $0.9$ and $0.1$. Its entropy is $0.469$ bits. The medium has exactly the same entropy because the joint state is pure. Together the two parts have spent $0.938$ bits of blankness and gained $0.938$ bits of correlation in the budget of Section~\ref{sec:budget}. That correlation can disappear again if the branches meet.
+\end{example}
+
+We use $D(t)=-\log V(t)$ with the natural logarithm. This is a convenient conversion of the measured contrast. It differs from the entropy in bits and from the linear impurity used to study quiet starts. For this pure two-branch experiment each of the three measurements determines the other two. The conversion need not work for a larger partition or a mixed initial state.
+
+\subsection{Reading energy from the history}
+
+Switch on the source suddenly. Immediately afterwards the medium still has its old state. Its average energy under the new law exceeds the new lowest energy by an amount $Q$. We measure energies in units with $\hbar=1$.
+
+\begin{theorem}[Energy from a record]\label{th:energy}
+For a finite quantum medium in this experiment,
+\[
+  0\leq {2\over\pi}\int_0^\infty {-\log V(t)\over t^2}\,dt\leq Q.
+\]
+Equality on the right holds if the initial state has more than half its probability in the new ground space.
+\end{theorem}
+
+\C{L36} The entire curve matters. We can use the formula even when the switch is strong. The overlap condition requires separate evidence. For example, take two energy levels a unit apart. Placing $80\%$ of the probability on the lower level gives $Q=0.2$. Swapping the probabilities gives $Q=0.8$. Every visibility reading is identical in the two experiments. No analysis of these readings alone can distinguish them.
+
+\paragraph{Why this gives an interaction.}
+Repeat the experiment with source A, with source B and with both together. Suppose the sources add in the energy operator and each experiment meets the overlap condition. The initial mean energies then cancel in the combination
+\[
+  Q_{AB}-Q_A-Q_B=E_A+E_B-E_{AB}-E_0 .
+\]
+Here each $E$ is a lowest energy, and $E_0$ belongs to the undisturbed medium. A positive answer means that placing the two sources together costs less than the sum of their separate costs. The answer can depend on their distance even though there is no direct link between them. Measuring environmental correlations with qubits and generating interactions through a shared environment have precedents in quantum noise spectroscopy \cite{noise,common}.
+
+\subsection{What an exchange clock can miss}
+
+A clock that counts equal steps gives us samples, not a continuous curve. At weak coupling there is an exact shortcut. Write $D_2(t)$ for the coefficient of the squared source strength in $D(t)$ and $\chi$ for minus the second derivative of the ground energy. Assume a unique initial ground state. If every excited energy gap reached by the source is at most $\pi/\delta$, a clock with step $\delta$ gives
+\[
+ \boxed{\displaystyle
+ \chi={8\over\pi\delta}\sum_{n=1,3,5,\ldots}{D_2(n\delta)\over n^2}.}
+\]
+\C{L37} Only the odd readings enter. Appendix~\ref{app:energy} gives the proof and the error bound for finite sources. A step here is calibrated. A general exchange counter need not advance in equal physical intervals.
+
+\begin{example}{Two clocks that cannot tell two worlds apart}
+Take $\delta=1$. A mode of frequency $\pi/3$ and one of frequency $5\pi/3$ have the same cosine on every integer tick. Choose the coupling to each mode proportional to its frequency. Both give the same weak record $1-\cos(n\pi/3)$, but their static responses differ by a factor of five. A faster clock can resolve the difference.
+\end{example}
+
+\subsection{Two sources on a ring}
+
+Take six quantum spins on a ring. Neighbours prefer to agree, and a field turns each spin away from this preferred direction. Each source changes the local field by $0.46$ in the units of the model. We calculated the switch visibility at odd ticks up to 131071 with $\delta=0.03$. We also calculated the energies directly. No energy difference was fitted to the record curve. Both calculations use the same model spectrum.
+
+\begin{center}
+\begin{tabular}{rrrr}\toprule
+Separation & From records & From energies & Error bound for records\\\midrule
+1 & 0.0341653 & 0.0341676 & 0.000104\\
+2 & 0.0131843 & 0.0131856 & 0.000100\\
+3 & 0.0082266 & 0.0082276 & 0.000098\\\bottomrule
+\end{tabular}
+\end{center}
+\C{L38} The intervals are disjoint. Moving the two sources closer lowers their joint energy. The bounds cover sampling and the omitted late readings under the stated spectral assumptions. A laboratory would also have to account for measurement errors.
+
+\paragraph{Letting the sources move.}
+We next gave two distinguishable particles the ability to hop between neighbouring sites. Each particle changes the local spin field wherever it happens to be. One time-independent quantum law now evolves the two particles and the six spins together. We included no direct force between the particles. We asked how often both would be found at the same site. \C{L39}
+
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Couplings & Ground state & Average during motion\\\midrule
+Both zero & $16.7\%$ & $16.7\%$\\
+Same sign & $28.5\%$ & $29.4\%$\\
+Opposite signs & $4.2\%$ & $7.3\%$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.96\linewidth]{fig_motion}
+\caption{The two particles begin equally likely to be anywhere. Opposite couplings suppress encounters even while the pair becomes strongly entangled with the medium. The right panel shows $1-\mathrm{tr}(\rho_{\rm pair}^2)$.}\label{fig:motion}
+\end{figure}
+
+The moving particles in Figure~\ref{fig:motion} started spread uniformly around the ring. We averaged 96 readings ending at time 24. The ground state is a separate calculation. The opposite signs created the \emph{largest} peak impurity in the particle pair, yet the particles were least likely to meet. Simply counting how much mixing occurs misses the sign of the interaction.
+
+\section{What would make the force gravity?}\label{sec:gravity}
+
+\subsection{A wave, a force and a missing prediction}
+
+Replace the spins by identical oscillators connected by springs on a three-dimensional cubic grid. A displacement here can influence the next site, so disturbances travel in waves. At wavelengths much longer than the spacing, the wave equation has a time derivative with the opposite sign to the spatial derivatives. This gives a reason for a wave cone in this model. The oscillators already have a law of motion and a clock.
+
+A steady unit source in this same grid gives a potential that approaches $-1/(4\pi r)$ far from the source and well inside the grid. Its slope approaches an inverse-square force. We checked three grid sizes. On a small periodic grid the force between separations two and three was $0.0147950$ from the record sum and $0.0147969$ from the static equations. \C{L40}
+
+For sources of strengths $q_1,q_2$ the force scales with $q_1q_2$. If we impose $q_i=\alpha m_i$, the coefficient in Newton's law becomes $\alpha^2/(4\pi)$ in unit stiffness conventions. Neither the common ratio $\alpha$ nor its value follows from the springs. Light bending and two independent gravitational wave polarizations also need more than one scalar displacement.
+
+\subsection{What the geometry calculation assumes}
+
+There is another route. Ask two parallel exchange channels to carry signed amplitudes $p$ and $q$. A calibrated reference distinguishes the signs. Keep their sum fixed and increase one while decreasing the other. Their total squared strength then changes whenever $p\ne q$. We can change the response of a link without changing its net current.
+
+In a four-dimensional model this lets us vary all ten independent entries of a spacetime metric. We supply the directions of the links and a rule that reverses one sign along the current. A local frame is a set of measuring axes for this metric. The measured metric cannot tell which frame we used. Requiring a particular quadratic measure of the failure of small paths to close to be independent of that choice, after summing over space and time, selects the familiar gravitational action up to an overall factor and a boundary term. This is the teleparallel formulation of general relativity \cite{tegr}. The technical assumptions are in Appendix~\ref{app:energy}. \C{L41}
+
+These two routes solve different problems. The oscillator model generates attraction directly but lacks the observed gravitational degrees of freedom. The frame model has the gravitational field equations once we impose an action principle, but the exchange dynamics has yet to select that principle. A theory of everything would have to explain why the same microscopic dynamics does both, and why different kinds of matter measure the same geometry.
+
+\subsection{A further test with six components}
+
+We also allowed a travelling disturbance to have six complex components. Pack them into a symmetric three by three matrix. A change of axes by a special unitary matrix $U$ acts by $M\mapsto UMU^T$. This preserves the determinant, a quantity cubic in the components. It is the restriction, up to scale, of a cubic invariant used in the exceptional symmetry group $E_6$.
+
+We transported this disturbance around a five-site ring. With identical axes and trivial transport, six independent patterns cost no energy. In our twisted example no nonzero pattern returned unchanged. The record sum recovered the resulting static response to within $0.030\%$ in relative matrix norm. \C{L42} This tests transport with specified links. The example gives no reason yet for nature to select those links, those six components or that symmetry group.
+
+\paragraph{A decisive experiment.}
+Prepare the same small medium three times and add the sources separately and jointly. Measure only the switch fringes to predict the interaction. Then determine the energy shifts independently by spectroscopy. Vary the clock spacing and flip one coupling. The test needs a bound on the ground overlap, the bandwidth and the uncertainty in visibility. Passing it would test the record formula in hardware. Universal free fall would still need a different experiment.

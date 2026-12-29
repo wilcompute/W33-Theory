@@ -176,7 +176,7 @@
  },
  {
   "id": "L26",
-  "claim": "For every reversible closed soup one static state with one step law contains its history, with chance supplied by quantum dice",
+  "claim": "Every finite run with reversible updates, fixed initial configuration and fresh finite dice has a stationary history representation",
   "status": "theorem",
   "evidence": "data/toe_pass13120_dice.json",
   "kill": "an error in the short proof"
@@ -243,5 +243,68 @@
   "status": "computed",
   "evidence": "data/toe_pass13121_savings.json",
   "kill": "thrift that spreads under these rules"
+ },
+ {
+  "id": "L36",
+  "claim": "The visibility integral bounds excess energy and equals it for ground weight above one half",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/finite.json",
+  "kill": "a finite example violating the bound or equality under its hypotheses"
+ },
+ {
+  "id": "L37",
+  "claim": "Odd ticks recover weak susceptibility under the gap cutoff",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/response.json",
+  "kill": "a transition below the cutoff violating the cosine identity"
+ },
+ {
+  "id": "L38",
+  "claim": "The ring binding energies decrease with distance and fall inside the record bounds",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/finite.json",
+  "kill": "a direct energy outside the interval"
+ },
+ {
+  "id": "L39",
+  "claim": "Equal couplings favour coincidence on the mobile ring and opposite signs suppress it",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/mobile.json",
+  "kill": "failure to reproduce the ordering"
+ },
+ {
+  "id": "L40",
+  "claim": "A neutral dipole record recovers the scalar lattice force within one part in a thousand",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/waves.json",
+  "kill": "a larger discrepancy for the stated grid"
+ },
+ {
+  "id": "L41",
+  "claim": "Ten independent metric variations are accessible with unequal channels and a fixed nonzero current on the stated directions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_frame_gravity_20261228/README.md",
+  "kill": "loss of rank under the stated conditions"
+ },
+ {
+  "id": "L42",
+  "claim": "The six-component transport test preserves the cubic and resolves the static response",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/transport.json",
+  "kill": "cubic drift or response error above the reported tolerance"
+ },
+ {
+  "id": "L43",
+  "claim": "The three-site support certificate has 70 invertible matrices modulo 101",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/support.json",
+  "kill": "a singular matrix in the certificate"
+ },
+ {
+  "id": "L44",
+  "claim": "Local readings agree on legal cuts. Clock consistency and pure product input penalties select a unique history",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/cuts.json",
+  "kill": "a second ground state for those same gates and input after both penalties"
  }
 ]
