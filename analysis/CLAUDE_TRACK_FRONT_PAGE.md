@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13136:** Dirac step on ordered events in 1+1 = direction x change per additional event, square gives the scalar wave (1.066/1.036/1.013 at 1200/2500/5000 events); 3+1 spin turns from ten counts; local 5/6 rules never flat; two parents win at 5-20% price per further parent; own sightings protect truth against 80% liars.
+
 **Pass 13135:** Wigner turn (half for spin 1/2) from six event counts, blind to the copying floor; mixing bears about a quarter of the full cost, or full cost with doubled care; free contests do not favour two parents; three-parent families close at 5/8/120 (600-cell), never flat; finite evolved memory; named sightings beat echoes.
 
 **Pass 13134:** order-based waves do not see the copying floor's rest frame, floor-based waves do (one loop, cell-size independent); 16-mark diaries recover the order without false links; similarity alone makes no space, partner limit sets curvature; mixing evolves with chosen partners (free only) and reveals the map; disputes keep rare exceptions.

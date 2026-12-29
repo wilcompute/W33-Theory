@@ -726,5 +726,12 @@
   "status": "theorem",
   "evidence": "analysis/toe_pass13135_turn.py",
   "kill": "a mismatch with the spinor matrices"
+ },
+ {
+  "id": "I37",
+  "claim": "On ordered events in 1+1 a Dirac step is direction times change of the wave per additional event; its square reproduces the scalar wave as the number of events grows",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13136_wave.py",
+  "kill": "an error that does not shrink with more events"
  }
 ]

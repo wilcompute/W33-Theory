@@ -3190,5 +3190,40 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/autonomous_record_frames_20261229/control_syndrome.mjs",
   "kill": "non-isometric first-order error or wrong signed slope"
+ },
+ {
+  "id": "L457",
+  "claim": "On ordered events in 1+1 a spinor step is direction times change of the wave per additional event; two such steps reproduce the scalar wave, with an error that halves when the number of events doubles, also for an order made by copying",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13136_wave.py",
+  "kill": "an error that does not shrink with more events"
+ },
+ {
+  "id": "L458",
+  "claim": "In 3+1 the turns of a spin along different loops of motions, and their dependence on the order of the loops, are functions of ten event counts up to one mirror",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13136_turn4.py",
+  "kill": "a mismatch with the spinor matrices"
+ },
+ {
+  "id": "L459",
+  "claim": "Local rules that mix five and six families per pair do not give flat space; the flat A15 pattern of fives and sixes has its sixes on unbroken lines",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13136_flat.py",
+  "kill": "a local rule that grows a flat space"
+ },
+ {
+  "id": "L460",
+  "claim": "If each further parent lowers the number of children by 5 to 20 percent, two parents win against one, three and four",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13136_parents.py",
+  "kill": "a win of three parents at such a price"
+ },
+ {
+  "id": "L461",
+  "claim": "Witnesses weighed by agreement with own sightings keep the truth with up to 80 percent consistent liars; one voice per witness fails from about 30 percent, counting reports from 15 percent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13136_liars.py",
+  "kill": "loss of the truth with consistent liars under own checks"
  }
 ]
