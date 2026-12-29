@@ -1,0 +1,205 @@
+{
+  "roots": [
+    0.6586754215891106,
+    -0.49200875492244395
+  ],
+  "moment": -1.1102230246251565e-16,
+  "target": [
+    [
+      0.8660254037844389,
+      0.5
+    ],
+    [
+      0.8660254037844388,
+      -0.49999999999999994
+    ],
+    [
+      0.8660254037844388,
+      -0.4999999999999999
+    ],
+    [
+      0.8660254037844388,
+      0.49999999999999994
+    ]
+  ],
+  "rows": [
+    {
+      "k": "dFrac",
+      "phaseSpread": 6.740114999686115e-7,
+      "echo": {
+        "success": 0.9999955302956807,
+        "infidelity": 1.1357581541915351e-13,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999999187145503,
+        "infidelity": 1.6240845779336155e-7,
+        "falseAccept": 0
+      }
+    },
+    {
+      "k": "dAdd",
+      "phaseSpread": 1.1644608888250474e-12,
+      "echo": {
+        "success": 0.9999872950117608,
+        "infidelity": 0,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999992703816761,
+        "infidelity": 0.0000014636248227839488,
+        "falseAccept": 0
+      }
+    },
+    {
+      "k": "p",
+      "phaseSpread": 5.028443462263487e-7,
+      "echo": {
+        "success": 0.999992381447247,
+        "infidelity": 6.317169010117141e-14,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999978325373416,
+        "infidelity": 1.4871025455498454e-7,
+        "falseAccept": 0
+      }
+    },
+    {
+      "k": "q",
+      "phaseSpread": 5.028443458377691e-7,
+      "echo": {
+        "success": 0.9999923814472473,
+        "infidelity": 6.328271240363392e-14,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999978325373415,
+        "infidelity": 1.4871025444396224e-7,
+        "falseAccept": 0
+      }
+    },
+    {
+      "k": "phase",
+      "phaseSpread": 5.074665120213237e-7,
+      "echo": {
+        "success": 0.9999954361363904,
+        "infidelity": 6.417089082333405e-14,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999987003021333,
+        "infidelity": 1.2205978738855094e-7,
+        "falseAccept": 0
+      }
+    },
+    {
+      "k": "time",
+      "phaseSpread": 9.492592933779733e-15,
+      "echo": {
+        "success": 0.9999607965047606,
+        "infidelity": 1.1102230246251565e-16,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999934202853792,
+        "infidelity": 3.6075586962169837e-12,
+        "falseAccept": 0
+      }
+    }
+  ],
+  "combined": [
+    {
+      "v": 0.03,
+      "echo": {
+        "success": 0.9502103971326552,
+        "infidelity": 2.6987493351171565e-8,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9909392890319736,
+        "infidelity": 0.0026073479407285882,
+        "falseAccept": 0
+      },
+      "noisyEcho": {
+        "success": 0.9426839144799781,
+        "infidelity": 0.00003676798061102993,
+        "falseAccept": 0.00005160561015048068
+      },
+      "unheraldedEcho": {
+        "success": 1.0000000000000002,
+        "infidelity": 0.035352964156398325,
+        "falseAccept": 0.04978960286734527
+      }
+    },
+    {
+      "v": 0.01,
+      "echo": {
+        "success": 0.994383022606766,
+        "infidelity": 3.2361224810983913e-10,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9990033798745976,
+        "infidelity": 0.000289254749763046,
+        "falseAccept": 0
+      },
+      "noisyEcho": {
+        "success": 0.9864613134498106,
+        "infidelity": 0.0000040480124375852355,
+        "falseAccept": 0.000005644332005798974
+      },
+      "unheraldedEcho": {
+        "success": 1.0000000000000004,
+        "infidelity": 0.004026811422177201,
+        "falseAccept": 0.0056169773932345565
+      }
+    },
+    {
+      "v": 0.003,
+      "echo": {
+        "success": 0.999494635309278,
+        "infidelity": 3.0726532429525832e-12,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999108180209036,
+        "infidelity": 0.000026104089983380874,
+        "falseAccept": 0
+      },
+      "noisyEcho": {
+        "success": 0.991527109933048,
+        "infidelity": 3.638489299850889e-7,
+        "falseAccept": 5.060459176594243e-7
+      },
+      "unheraldedEcho": {
+        "success": 1.0000000000000002,
+        "infidelity": 0.0003633456830338666,
+        "falseAccept": 0.0005053646907223625
+      }
+    },
+    {
+      "v": 0.001,
+      "echo": {
+        "success": 0.9999438832276194,
+        "infidelity": 4.007905118896815e-14,
+        "falseAccept": 0
+      },
+      "single": {
+        "success": 0.9999901091711336,
+        "infidelity": 0.000002903586833968852,
+        "falseAccept": 0
+      },
+      "noisyEcho": {
+        "success": 0.9919723303877632,
+        "infidelity": 4.042045154140084e-8,
+        "falseAccept": 5.6175107336122337e-8
+      },
+      "unheraldedEcho": {
+        "success": 1.0000000000000004,
+        "infidelity": 0.000040378308765132154,
+        "falseAccept": 0.00005611677238082807
+      }
+    }
+  ]
+}

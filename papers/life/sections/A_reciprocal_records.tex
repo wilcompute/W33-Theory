@@ -1,0 +1,28 @@
+\section{Proof details for the later reciprocal-record tests}\label{sec:reciprocalproof}
+\paragraph{Cyclic digit extraction.}
+For $n=3m$ the logical input restricted by $E$ is stabilized by $X_n^{mu}$ and $X_n^{mv}$, and also by $Z_n^u$. Writing $P=EE^\dagger$, grouping the lifts of $a,j$ in the three-share word gives
+\[
+ P^{\otimes3}V_n E=3^{-1/2}E^{\otimes3}V_m.
+\]
+Indeed each residue word has nine preimages, and each of the three physical projections contributes $3^{-1/2}$. Let $\Pi_{\chi}$ denote the eigenspace of $X_n^m$ having eigenvalue $\omega^\chi$. The two shift constraints allow only $\chi=t u\pmod3$. Multiplying the branch by the stabilizer $Z_n^{tu}$ shifts every outcome to zero, so every corrected branch is exactly the same projected vector above. Since each $u_i$ is a unit, each share independently identifies the same $t$ from its own outcome, and the full local unitary
+\[
+ W_i=\sum_{t=0}^{2}(E^\dagger Z_n^{tu_i}\Pi_{tu_i})\otimes\ket t
+\]
+realizes the claimed GHZ identity by coherent summation. These maps are unitary between equal-dimensional spaces $n=3m$. There is no discarded classical outcome. Note the restriction of the input; the full logical $n$-dimensional code is not compressed to dimension $m$.
+
+\paragraph{Conditional continuum closure.}
+Writing $G_{ij}=\partial F/\partial\Pi^{ij}$, variation of the supplied scalar-curvature term and integration by parts give the entire antisymmetric lapse-derivative contribution
+\[
+ \{H_g[N],H_g[M]\}
+ =B\int\sqrt q\,(N\partial_jM-M\partial_jN)
+ \nabla_i(G^{ij}-q^{ij}\operatorname{tr}G).
+\]
+Comparison to $-2\int\sqrt q\,(N\partial_jM-M\partial_jN)\nabla_i\Pi^{ij}$ for arbitrary off-shell jets imposes the trace-reversed momentum derivative exactly. Inverting the trace reversal in $d>1$ and integrating gives the quadratic form in Section~\ref{sec:reciprocalrecords}, up to a constant and linear trace. Matter contributes the same lapse derivative with vector $\sqrt q f_z f_Y q^{ij}\partial_i\phi$, so $f_z f_Y=z$ is necessary and sufficient within this local scalar ansatz. Metric-matter cross terms are ultralocal in lapse and cancel upon antisymmetrization. This uses canonical continuum Poisson brackets, the standard tangential generator, and supplied $R(q)$. No finite microscopic anomaly cancellation follows from the argument.
+
+\paragraph{Reversible tape escape.}
+Denote the core Hamiltonian by $H_c$, and its collision boundary projection by $P_B$. The attached uniform leads have boundary resolvent
+\[
+ g(z)=\frac{z-\sqrt{z^2-4K^2}}{2K^2},\qquad
+ G_c(z)=[zI-H_c-J^2g(z)P_B]^{-1}.
+\]
+The square-root branch is asymptotic to $z$. For energies strictly inside the band, the nonzero imaginary part forces any putative null vector of the denominator to vanish on the boundary. The inward recursion rules it out. At the band endpoints any square-summable lead eigenvector is identically zero, and row-sum bounds exclude outside-band eigenvalues when $K\geq2J$. The core spectral measures are therefore absolutely continuous; Riemann--Lebesgue implies pointwise core amplitude decay. Finite tails agree over finite windows by the power-series path bound and have eventual recurrence. The open resource is the entire tape, not an invisible sink.
