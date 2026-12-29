@@ -1,0 +1,77 @@
+{
+  "random_cases": 300,
+  "max_eikonal_identity_residual": 3.885780586188048e-16,
+  "max_axis_clock_residual": 3.920475055707584e-15,
+  "slopes": [
+    3.9719920320337887,
+    5.964989751482202
+  ],
+  "rows": [
+    [
+      0.8,
+      0.0798876065793711,
+      -7.252659627787761e-05
+    ],
+    [
+      0.4,
+      0.006016352151171966,
+      -1.4410281317378537e-06
+    ],
+    [
+      0.2,
+      0.00039387224579748303,
+      -2.3862796121043583e-08
+    ],
+    [
+      0.1,
+      2.490372441022251e-05,
+      -3.7826770014903754e-10
+    ],
+    [
+      0.05,
+      1.5609936169910452e-06,
+      -5.931670519349064e-12
+    ],
+    [
+      0.025,
+      9.76327047022248e-08,
+      -9.323770054636693e-14
+    ],
+    [
+      0.0125,
+      6.103147540001625e-09,
+      -9.822600632175549e-16
+    ]
+  ],
+  "compensation_cost": {
+    "coefficients": [
+      1,
+      1,
+      1,
+      1,
+      -2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "net": 6,
+    "absolute": 10,
+    "speed_ratio": 0.6
+  }
+}
+{
+  "standing_packet": {
+    "mean_group_velocity": 0,
+    "individual_speed": 0.9182631030260704,
+    "phase_clock_rate": 0.39597116988604486,
+    "predicted_clock_rate": 0.39597079894978643,
+    "visibility": 0.9999999999998093,
+    "ticks": 64,
+    "coupling": 1e-06
+  }
+}
+optimal signed budget 2 net 6 cost 10 rate 0.6 eikonal -2.3862796121043583e-08
+optimal signed budget 3 net 48 cost 60 rate 0.8 eikonal -1.3160576795012702e-11
+optimal signed budget 4 net 60 cost 68 rate 0.8823529411764706 eikonal -9.578886295269484e-12
+optimal signed budget 5 net 240 cost 260 rate 0.9230769230769231 eikonal -1.987993103469421e-14

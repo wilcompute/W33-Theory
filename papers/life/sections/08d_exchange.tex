@@ -1,0 +1,56 @@
+\section{Can the exchange law select its own history?}\label{sec:exchange}
+
+The preceding constructions left three difficult questions: what determines the next event, what makes a clock advance at its physical rate, and what makes one initial condition preferable to another? This section tests them together, while keeping the assumptions of each model separate.
+
+\subsection{A local reversible event can write its own order}
+
+Suppose two possible meetings, A and B, act on the same qubit and fail to commute. Start at an empty local record. Either meeting may take place first. The first writes A or B. The second then writes AB or BA, preserving the order; the first is not eligible to undo itself until the second has been undone. The local update for each meeting is a reversible transposition. There is no preset choice of which meeting wins.
+
+The positive propagation Hamiltonian on this history graph is equivalent to the Laplacian of a path of five vertices. Its ground state can carry an arbitrary qubit; the gap is $2-2\cos(\pi/5)$ and the probability of a completed pair in its uniform ground history is $2/5$. \C{L57} These figures describe a stationary history, not a monotonic forward clock.
+
+Alternatively, keep the two completion bits and one dynamically updated phase bit. Acting on the latter when a conflicting event fires produces an eight-cycle with gap $2-\sqrt2$. If $M$ pairs are disjoint, individual local phase bits give $8^M$ configurations, while a common parity bit gives only $2\cdot4^M$, with gap $\min(2,M(2-\sqrt2))$. \C{L58} The common bit must be touched by all the pairs, so this compression trades away spatial locality and the ability to read each individual order record. The local arbitration rule is supplied, not yet derived from the primitive geometry.
+
+\subsection{Memory recovery can cause hereditary selection}
+
+We replaced the isolated birth demonstration of Section~\ref{sec:access} with a reversible population on an 80-site ring. Two hereditary types compete for the same sites. Both use the same blank-only copy/delete involution; the second additionally interprets an environmental letter using a local key. New daughters become parents, but neither type receives a fitness score or fresh pages from outside. The environment's keys and initial correlations are supplied.
+
+In 128 matched starts with four of each type and correlated garbage, the mean population after 250 sweeps was 4.945 for the fixed-blank type and 29.031 for the decoder. The decoder won in all 128 runs. For independent uniform garbage the means were both 5.094. If the garbage was equally correlated but shifted by one letter, the decoder lost on average. A fixed periodic matching schedule, independent of either phenotype, gave a similar ordering. All 1024 recorded trajectories reversed bit for bit. \C{L59}
+
+This is actual differential hereditary growth over a finite interval, not just a reward scored by the experimenter. The correlation must be usable by the organism: equal conditional entropy does not imply equal value to a given decoder. Mutation of the key-reading program, autonomous scheduling, the work cost of looking up the key and long-run stability remain open. In a finite reversible model one cannot infer perpetual population growth from these finite runs.
+
+\subsection{Selecting quiet states rather than guessing a starting orientation}
+
+A generic homogeneous nearest-neighbour qubit ring has no uniform product state with perfectly flat energy weights even on its allowed momentum-zero subspace. We checked this by exact finite-field projective certificates for sizes three through eight. Nor does maximizing spectral entropy among product states reliably select a quiet start: there are open sets of laws where a nonquiet product has higher spectral entropy than every quiet uniform state. \C{L60}
+
+A different construction starts directly with the exchange tensor. Its uniform quiet equation is a homogeneous quartic in two complex coordinates. From its coefficients one can construct one four-site projector, then combine it with neighbour-symmetry projectors. The resulting local positive Hamiltonian selects a four-dimensional ground space spanned by the four quiet uniform products if the quartic has distinct roots. The construction works for all ring sizes at least four; for fixed distinct roots its unperturbed gap has a size-independent positive lower bound. \C{L61}
+
+The original native energy projected onto this subspace selects the least-energy quiet branch asymptotically when the four branch energy densities differ. But we have supplied this additional projector Hamiltonian. We have not shown that the original exchange law generates it or that fixed-strength perturbations of an infinite system select the same branch. This is a candidate mechanism, not a solution of the initial condition.
+
+\subsection{How fast does an internal clock run?}
+
+Consider a finite-step Dirac quantum walk. A site-local phase probe can measure a clock rate $r$ independently of the group velocity $v$ of the carrier. For the one-dimensional rule in Appendix~\ref{app:exchange}, the two obey exactly
+\[
+ r^2+v^2=1.
+\]
+No continuum approximation is necessary for this particular clock identity. Varying the rest parameter of the walk is a different experiment, because that also changes hopping.
+
+If the carrier is in an equal coherent superposition of two opposite momenta, its mean velocity is zero but the probe still advances more slowly than a resting carrier. In a 64-tick echo test with individual speeds about $0.9183$, the phase clock rate was about $0.3960$. \C{L62} This is a weak internal phase readout, not a claim that every quantum superposition has one classical proper time.
+
+Three dimensions give a sharp failure. A simple symmetric split-step rule agrees on every spatial axis but has a nonzero off-axis clock defect. In fact no analytic periodic scalar coefficient in this particular Dirac-block and local-clock class can obey the exact all-direction isotropic identity in two or more dimensions. A positive mixture of path displacements cannot even match its required fourth moment in every direction. \C{L63}
+
+Coherent exchange can improve the situation: an integer palindrome of local forward and inverse substeps cancels the leading error and improves the off-axis defect from fourth to sixth power of momentum. The absolute step budget is ten for net six in the simplest construction. \C{L64} This gives an explicit tradeoff between clock accuracy and elementary exchanges; the palindrome is supplied, not generated spontaneously. Related discrete Dirac dynamics recover relativistic equations at long wavelengths \cite{dariano1,dariano3}. Here the extra criterion is an independently readable clock, not only a dispersion curve.
+
+\subsection{A stronger test of interacting record measurements}
+
+The earlier exact visibility deficit was demonstrated on two interacting spins. We repeated the test on the actual interacting ring from Section~\ref{sec:force}, increasing the size from four to eight spins. For a strong local field the eight-spin excess energy is $4.219712$, whereas its visibility integral, truncated at time 80, is $3.392439$. Computed complex zeros account for most of that deficit. For the four-spin model, an exact rational residual and Taylor-moment certificate encloses a lower-half-plane zero and its reflected partner, proving an energy deficit greater than $0.59315$ without trusting floating eigenvalues. \C{L69} For a weak applied field the majority ground-overlap condition remains valid. A separate phase-sensitive reconstruction, allowing bounded visibility-readout error and clock jitter, recovered an interval $[3.986469,4.351806]$ which contains the true value and excludes the truncated contrast result. \C{L65}
+
+The reason this can scale is local: moments of the work distribution are bounded by the norm of the local disturbance and its commutator with the original Hamiltonian, independent of the total Hilbert-space dimension. If the background gap has a uniform lower bound, this also provides a size-independent sufficient condition for the no-zero visibility formula. These are model and noise bounds, not measurements on hardware.
+
+\subsection{A moving source that obeys the discrete constraints}
+
+The compact-support obstruction in Appendix~\ref{app:new} suggests that the elementary mobile source should be a compensated configuration rather than a single undisguised mass. In a finite-field comparator we used a signed quadrupole packet with an accompanying metric and momentum register, and derived its discrete scalar and momentum constraints algebraically. A local Weyl dressing of each nearest-neighbour update preserves both constraints and gives exact source-current and momentum-flow identities on each allowed transition.
+
+We then coupled two mobile packets to a common, gauge-invariant field mode. Only the bare field pulses are applied in addition to their dressed local walks. The source-dependent phase of the field pulse follows from the dressing. Joint probabilities changed relative to the independent controls, and the packets developed nonzero mutual information. \C{L66} The field mode is a genuine noncommuting register; it is not a propagating graviton. Remarkably, the pinned-source spectra of the two separate field pulses are identical, since their phases can be removed by an inner displacement. A finite-Weyl closed-word test shows that a charged Gauss relation is necessary for source-dependent static spectra from selected bare field words. A third local word provides such a relation and changes the pinned spectrum. \C{L68} The test uses signed finite-field quadrupoles, not ordinary positive-mass particles, and a supplied pulse schedule. It demonstrates that reciprocal mobile information and exact discrete constraints can coexist, not that the stress record has been identified with physical energy-momentum.
+
+\paragraph{Photon comparator.}
+On a separate finite-spin gauge-link model with no bare electric or magnetic energy, the same local charge-creating exchange gives both magnetic flux motion and charged-pair transport. On a five-link Freudenthal patch with link spin two, the converged low flux peaks are near $0.0002$ and a prepared charge pattern moves with probability $0.5479$ by dimensionless time 25, while the probability of retaining one charge pair is $0.99967$. \C{L67} Local flux motion is not a massless transverse photon. A volume-refined, fixed-coupling test with both polarizations and spectral residues is still required.

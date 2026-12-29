@@ -1,0 +1,42 @@
+\section{Clock and selection controls}\label{app:exchange}
+
+\paragraph{Reversible event order.}
+The first-event latch has transitions $0\leftrightarrow A$, $B\leftrightarrow BA$ for A and $0\leftrightarrow B$, $A\leftrightarrow AB$ for B. The history graph is the length-five path, whose unitaries can all be gauged away. With completion bits $a,b$ instead, let A toggle $a$ and let B toggle $b$ and add $a$ to a phase bit. The Pauli transport is consistent in the frame $(-1)^p X^a Z^b$ and the graph is the eight-cycle. With one shared phase bit across $M$ independent pairs, its even Fourier sector is the product of untwisted square graphs (gap 2) and its odd sector the product of antiperiodic square Laplacians (lowest energy $M(2-\sqrt2)$). This establishes the gap and storage tradeoff for the stated local or nonlocal registers.
+
+\paragraph{Quiet parent.}
+Write a uniform ray as $(x,y)$ and the tangent polarization vector as $u=(x^2-y^2,i(x^2+y^2),-2xy)$. The quiet condition is $f_J=u^TJu=0$, a binary quartic. Use the corresponding symmetric four-site covector $q_J$ with $\langle q_J|(x,y)^{\otimes4}=f_J$. The joint kernel of the neighboring antisymmetric projections is the global symmetric subspace. On that space the four-site contraction has adjoint multiplication by the nonzero quartic (with the usual symmetric tensor inner product). Multiplication by a nonzero polynomial is injective, so the contraction onto degree $N-4$ is surjective. Its kernel has dimension four and contains the four distinct coherent products at the roots, which are independent by Vandermonde. For fixed distinct roots, blocking enough sites makes the four block products nearly orthogonal, with overlaps at most $r^L$ for maximal root overlap $r<1$. The adjacent-block ground-space projectors have intersection exactly the matching triple-product span and their overlap outside it is $O(r^L)$. Taking fixed block length with overlap $\epsilon<1/2$ gives the coarse positive projector gap $1-2\epsilon$ by squaring the sum. Each coarse term is bounded by the corresponding finite parent block divided by its positive finite-block gap. Each parent term is counted at most twice, giving a positive uniform lower bound for the unperturbed parent. This is a standard product-vacuum parent-gap argument, detailed and certified in the packet; it does not certify the fixed-strength extensive tie-break perturbation.
+
+\paragraph{Operational proper time.}
+Take $W=dI-i\mathbf n\cdot\boldsymbol\sigma\in SU(2)$ with $d^2+|\mathbf n|^2=1$. Its four-component Dirac block is
+\[
+ U=\cos\mu\, d I-i(\cos\mu\,\tau_z\otimes\mathbf n\cdot\boldsymbol\sigma+\sin\mu\,\beta),
+ \quad \beta=\tau_x\otimes I.
+\]
+The eigenphase is $\Omega=\arccos(\cos\mu\,d)$. On the positive-phase band projector $P$, Clifford anticommutation gives $P\beta P=rP$ with $r=\sin\mu/\sin\Omega$. Inserting a local kick $e^{-i\epsilon\beta}$ and differentiating the phase at $\epsilon=0$ measures this value, including on either degenerate state. Group velocity is $v=-\cos\mu\,\nabla d/\sin\Omega$. For $d=\cos k$ the clock identity follows exactly. For a coherent mixture of momenta the weak echo reads the corresponding mean $r$, not generally the rate obtained from the mean velocity.
+
+In general the deficit is
+\[
+ 1-r^2-|v|^2=\frac{\cos^2\mu}{\sin^2\Omega}
+ \left(1-d^2-|\nabla d|^2\right).
+\]
+For the symmetric split walk in three dimensions $d=\cos k_x\cos k_y\cos k_z$. The expression in parentheses is the probability of at least two successes in three independent Bernoulli trials of probabilities $\sin^2 k_i$. Hence axis tests alone miss the defect.
+
+If an analytic scalar $d$ with $d(0)=1$ and Hessian $-I$ obeys the exact identity, it must satisfy the eikonal equation $|\nabla d|^2=1-d^2$. Compare its Taylor series with $d_0=\cos |k|$. The first hypothetical difference of homogeneous degree $l\geq3$ contributes $-2(l-1)P_l$ to the equation, so vanishes. Analytic continuation forces the radial cosine globally. In dimension at least two this is not periodic: along any nonzero period yielding value one its transverse Hessian vanishes, unlike the Hessian at the origin. For a positive path mixture $d=\mathbb E\cos(k\cdot p)$ with isotropic covariance $c^2 I$ the direction-averaged fourth moment is $3\mathbb E|p|^4/[d_s(d_s+2)]\geq3d_s c^4/(d_s+2)$ in $d_s$ spatial dimensions, larger than the radial target $c^4$ if $d_s>1$.
+
+Finally a symmetric second-order walk has an odd logarithm, linear term the Weyl generator and error cubic in momentum. Composing with palindromic coefficients $(1,1,1,1,-2,1,1,1,1)$ makes the net linear coefficient six and the cubic coefficient sum zero. The logarithm then has fifth-order error, the scalar trace sixth-order error, and the clock defect improves accordingly. At maximum integer coefficient magnitude $m$, cancellation of cubes implies the positive absolute sum $P_+$ is no greater than $m^2 P_-$, giving net advance per absolute budget at most $(m^2-1)/(m^2+1)$. The tested integer palindromes attain it. This is a comparator for counted transport operations, not a derived physical speed limit.
+
+\paragraph{Minimality and a local energy estimator.}
+The four distinct quiet coherent rays restrict to a spanning set of the symmetric subspace of at most three sites. Therefore any positive term on at most three sites annihilating all four quiet product states must annihilate every symmetric local vector, and cannot distinguish the quiet products from arbitrary uniform products. The four-site positive parent is minimal within that frustration-free selector class.
+
+For a ground input of $H_0$ with energy $E_0$, local quench $V$, work variable $W$ under $H_0+V-E_0$, put $v=\|V\|$, $c=\|[H_0,V]\|$. The second and fourth spectral moments obey
+\[
+ \mathbb E W^2\leq v^2,\qquad
+ \mathbb E W^4\leq(c+v^2)^2.
+\]
+The latter follows by applying $(H_0+V-E_0)^2$ to the initial ground vector; the result is $([H_0,V]+V^2)|0\rangle$. Thus $\mathbb E|W|^3\leq v(c+v^2)$ by Cauchy--Schwarz. These bounds give finite-time phase and timestamp-error bounds without using an extensive spectral bandwidth; see the replay for the detailed filter and ground-edge assumptions. If $\Delta_0>2v$ is the unperturbed gap, Weyl separation plus the variance of $V$ yields $p_0\geq1-\operatorname{Var}(V)/(\Delta_0-2v)^2$. A sufficiently small local disturbance under a uniform gap therefore gives a volume-independent sufficient majority-ground-weight test.
+
+The discrete quadrupole, two-packet walk and magnetic spectral calculations are documented with the exact polynomial identities and converged numerical controls in the research packet
+\href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/local_exchange_clock_mobility_20261229}{local exchange, clock and mobility}.
+
+\paragraph{Closed-word static test.}
+For a finite Weyl algebra, let $S$ be the commuting constraint span, and let the chosen bare gauge-invariant words span $W\subseteq S^\perp$. A source-dependent conjugation supplies a character of $W$. It is removable by an inner displacement on the neutral logical quotient precisely when its restriction to $W\cap S$ is trivial: then the character descends to the symplectic quotient, extends linearly, and is represented by a displacement using the nondegenerate pairing. The converse follows because a central scalar is invariant under conjugation. Thus a nontrivial charged closed relation is needed for a source-dependent spectrum in this word family. In the three-word qutrit example the equal-coupling characteristic polynomial changes from $x^3-9x$ to $x^3-9x+9$ in the nonzero charged sectors. This is a static discriminator, not a derivation of the Einstein interaction.
