@@ -1,0 +1,88 @@
+{
+  "nominal": {
+    "pulses": 16,
+    "time_sum_abs": 9.233458164471411,
+    "max_nominal_error": 4.496403249731884e-15,
+    "derivative_norm": 7.607646791040578,
+    "sweep": [
+      {
+        "eps": 0,
+        "operator_error": 5.85636068302217e-15,
+        "worst_bare_leakage": 2.5915313331674646e-29
+      },
+      {
+        "eps": 0.0001,
+        "operator_error": 0.0009104442570538862,
+        "worst_bare_leakage": 6.763727469515729e-07
+      },
+      {
+        "eps": 0.001,
+        "operator_error": 0.009108296405607674,
+        "worst_bare_leakage": 6.769132166706575e-05
+      },
+      {
+        "eps": 0.005,
+        "operator_error": 0.04562206047471953,
+        "worst_bare_leakage": 0.0016959274676173518
+      },
+      {
+        "eps": 0.01,
+        "operator_error": 0.09142204913321855,
+        "worst_bare_leakage": 0.006780498731850076
+      },
+      {
+        "eps": 0.02,
+        "operator_error": 0.18339574694253635,
+        "worst_bare_leakage": 0.02682059254890834
+      },
+      {
+        "eps": 0.05,
+        "operator_error": 0.45929621658118025,
+        "worst_bare_leakage": 0.1502950446210857
+      }
+    ]
+  },
+  "robust": {
+    "pulses": 32,
+    "time_sum_abs": 15.866827492696835,
+    "max_nominal_error": 9.992007221626409e-16,
+    "derivative_norm": 3.0531133177191805e-15,
+    "sweep": [
+      {
+        "eps": 0,
+        "operator_error": 1.0235750533041806e-15,
+        "worst_bare_leakage": 1.0477058897466563e-30
+      },
+      {
+        "eps": 0.0001,
+        "operator_error": 1.4030849187951347e-06,
+        "worst_bare_leakage": 7.047597153270927e-13
+      },
+      {
+        "eps": 0.001,
+        "operator_error": 0.0001403972956349716,
+        "worst_bare_leakage": 7.239372938584431e-09
+      },
+      {
+        "eps": 0.005,
+        "operator_error": 0.003517935349736945,
+        "worst_bare_leakage": 5.063947671782732e-06
+      },
+      {
+        "eps": 0.01,
+        "operator_error": 0.014094516207024007,
+        "worst_bare_leakage": 9.190402430098193e-05
+      },
+      {
+        "eps": 0.02,
+        "operator_error": 0.05632835751224049,
+        "worst_bare_leakage": 0.001807149218654349
+      },
+      {
+        "eps": 0.05,
+        "operator_error": 0.33959070271628017,
+        "worst_bare_leakage": 0.0944054392033962
+      }
+    ]
+  }
+}

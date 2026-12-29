@@ -1,0 +1,42 @@
+{
+  "nominal": [
+    {
+      "eps": 0,
+      "actual_operator_error": 1.6436917220558892e-14,
+      "worst_aux_leakage": 3.733308683268746e-29,
+      "outer_entanglement_infidelity_upper_bound": 9.459898429260766e-53
+    },
+    {
+      "eps": 0.001,
+      "actual_operator_error": 0.009108296405609683,
+      "worst_aux_leakage": 6.769132166708133e-05,
+      "outer_entanglement_infidelity_upper_bound": 9.308275655075287e-06
+    },
+    {
+      "eps": 0.01,
+      "actual_operator_error": 0.0914220491332188,
+      "worst_aux_leakage": 0.00678049873185019,
+      "outer_entanglement_infidelity_upper_bound": 0.1404225896136129
+    }
+  ],
+  "robust": [
+    {
+      "eps": 0,
+      "actual_operator_error": 3.0573991792593256e-14,
+      "worst_aux_leakage": 1.0365870755783512e-28,
+      "outer_entanglement_infidelity_upper_bound": 1.1324357733636709e-51
+    },
+    {
+      "eps": 0.001,
+      "actual_operator_error": 0.00014039729563216936,
+      "worst_aux_leakage": 7.23937293879251e-09,
+      "outer_entanglement_infidelity_upper_bound": 5.038769926663771e-13
+    },
+    {
+      "eps": 0.01,
+      "actual_operator_error": 0.014094516207020033,
+      "worst_aux_leakage": 9.190402430097321e-05,
+      "outer_entanglement_infidelity_upper_bound": 5.463919619925668e-05
+    }
+  ]
+}

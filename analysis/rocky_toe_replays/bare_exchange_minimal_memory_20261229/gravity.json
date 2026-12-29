@@ -1,0 +1,91 @@
+{
+  "plaquetteBasisChecks": 54040,
+  "locality": [
+    {
+      "N": 4,
+      "maxMatterSites": 4,
+      "maxClockSettings": 7
+    },
+    {
+      "N": 8,
+      "maxMatterSites": 4,
+      "maxClockSettings": 7
+    },
+    {
+      "N": 16,
+      "maxMatterSites": 4,
+      "maxClockSettings": 7
+    },
+    {
+      "N": 32,
+      "maxMatterSites": 4,
+      "maxClockSettings": 7
+    },
+    {
+      "N": 64,
+      "maxMatterSites": 4,
+      "maxClockSettings": 7
+    }
+  ],
+  "linkCases": 27,
+  "ys": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      1
+    ]
+  ],
+  "entropyBits": 1.584962500721156,
+  "boost": [
+    {
+      "v": -0.8,
+      "h0x": 0.00008888888888888893,
+      "plusSpeed": 0.999820016198524,
+      "minusSpeed": 0.9999977777802467,
+      "odd": -0.00017776158172266854,
+      "prediction": -0.00017777777777777787
+    },
+    {
+      "v": -0.6,
+      "h0x": 0.0000375,
+      "plusSpeed": 0.9999200031998641,
+      "minusSpeed": 0.9999950000124994,
+      "odd": -0.00007499681263534175,
+      "prediction": -0.000075
+    },
+    {
+      "v": 0,
+      "h0x": 0,
+      "plusSpeed": 0.999980000199996,
+      "minusSpeed": 0.999980000199996,
+      "odd": 0,
+      "prediction": 0
+    },
+    {
+      "v": 0.6,
+      "h0x": -0.0000375,
+      "plusSpeed": 0.9999950000124994,
+      "minusSpeed": 0.9999200031998641,
+      "odd": 0.00007499681263534175,
+      "prediction": 0.000075
+    },
+    {
+      "v": 0.8,
+      "h0x": -0.00008888888888888893,
+      "plusSpeed": 0.9999977777802467,
+      "minusSpeed": 0.999820016198524,
+      "odd": 0.00017776158172266854,
+      "prediction": 0.00017777777777777787
+    }
+  ]
+}
