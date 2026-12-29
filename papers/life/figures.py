@@ -61,6 +61,38 @@ for r, c in zip(d, ("#9cc6f5", "#5b9fec", A, "#0f3f7a")): h = np.array(r["histor
 ax[0].set_ylabel("average level (5 = hardest task)"); ax[0].set_ylim(0, 5.3); ax[1].set_ylabel("copiers (% of places)"); ax[1].set_ylim(0, 50)
 for a in ax: a.set_xlabel("round"); a.set_xlim(0, 2560); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
 save(f, "fig_near")
+d = D("toe_pass13122_time"); f, ax = plt.subplots(1, 3, figsize=(8.4, 3.0), gridspec_kw=dict(wspace=.36, width_ratios=[1, 1.15, 1.15])); n = 40; r = np.random.default_rng(4); Z = r.random((n + 1, n + 1)) < .06
+
+
+def longest(a, b):  # one longest chain of events between two corners of the light-cone grid
+    F = np.zeros((n + 1, n + 1), int)
+    for i in range(a[0], b[0] + 1):
+        for j in range(a[1], b[1] + 1): F[i, j] = max(F[i - 1, j] if i > a[0] else 0, F[i, j - 1] if j > a[1] else 0) + Z[i, j]
+    i, j = b; c = [b]
+    while (i, j) != a:
+        if Z[i, j]: c.append((i, j))
+        if i > a[0] and (j == a[1] or F[i - 1, j] >= F[i, j - 1]): i -= 1
+        else: j -= 1
+    return np.array(c + [a])
+
+
+g = np.argwhere(Z); a = ax[0]; a.scatter(g[:, 0] - g[:, 1], g.sum(1), s=5, color="#b5b5b5", lw=0)
+for b, c in (((20, 20), A), ((38, 2), B)): q = longest((0, 0), b); a.plot(q[:, 0] - q[:, 1], q.sum(1), color=c, lw=1.6, marker="o", ms=3.2)
+a.plot([0, 40], [0, 40], color=T2, lw=.7, ls="--"); a.plot([0, -40], [0, 40], color=T2, lw=.7, ls="--"); a.set_xlim(-22, 40); a.set_ylim(0, 44); a.set_xticks([]); a.set_yticks([]); a.set_xlabel("place"); a.set_ylabel("steps")
+a = ax[1]; v = np.linspace(0, 1, 300); a.plot(v, np.sqrt(1 - v**2), color=T2, lw=1.3, label="Einstein")
+for p, c, k, l in ((.003, A, "o", "rare events"), (.3, B, "s", "common events")): q = np.mean([x["speed_and_ticks"] for x in d["dilation"] if x["p"] == p], 0); a.plot(q[:, 0], q[:, 1] / q[0, 1], color=c, marker=k, ls="", ms=5, label=l)
+a.set_xlabel("speed (1 = light)"); a.set_ylabel("time that passes"); a.set_ylim(0, 1.06); a.set_xlim(-.03, 1.02); a.legend(frameon=False, fontsize=8, loc="lower left")
+a = ax[2]; s = np.linspace(1e-6, 7e-4, 100); a.plot(1e4 * s, np.log(np.cosh(s * 1200)) / s, color=T2, lw=1.3, label="thrown ball")
+for p, c, k, l, o in ((.005, A, "o", "rare events", -.06), (.02, B, "s", "common events", .06)):
+    for x in (0., 3e-4, 6e-4): q = [y["middle"] for y in d["fall"] if y["a"] == x and y["p"] == p]; a.errorbar(1e4 * x + o, np.mean(q), np.std(q, ddof=1) / np.sqrt(len(q)), color=c, marker=k, ms=5, lw=1.2, label=l if x == 0 else None)
+a.set_xticks([0, 3, 6], ["none", "gentle", "steeper"]); a.set_xlabel("slope in the rate of events"); a.set_ylabel("bulge (places)"); a.legend(frameon=False, fontsize=8, loc="upper left")
+for a in ax[1:]: a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+save(f, "fig_events")
+
+d = D("toe_pass13122_cliff"); f, a = plt.subplots(figsize=(5.2, 2.8)); w = (.23, .24, .25, .26)
+for k, c, m, l, o in (("skilled", A, "o", "evolved founders", 4), ("plain", B, "s", "simple founders", -13)):
+    y = [100 * np.mean([r["late_skill"] > 3 for r in d if r["kind"] == k and r["wipe"] == x]) for x in w]; a.plot(range(4), y, color=c, marker=m, lw=1.8, ms=6, label=l)
+a.set_xticks(range(4), ["23%", "24%", "25%", "26%"]); a.set_xlabel("places wiped per round"); a.set_ylabel("worlds still skilled (%)"); a.set_ylim(-4, 106); a.legend(frameon=False, fontsize=8, loc="lower left"); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True); save(f, "fig_cliff")
 # Mobile particle controls for the record experiment.
 with open(os.path.join(H, "..", "..", "analysis", "rocky_toe_replays",
                        "record_exchange_dynamics", "mobile.json")) as src:

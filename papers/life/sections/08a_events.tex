@@ -1,0 +1,87 @@
+\section{Testing the picture}\label{sec:tests}
+
+The last section built a living world inside a state that never changes. Here we push on it. Can its film really be run backwards? Must life be put in by hand? How close to the edge does it live? And do its many small clocks behave at all like the time we know?
+
+\subsection{A film that runs backwards}\label{sec:back}
+
+We have said again and again that nothing is erased. That should be tested, not just said. If nothing is lost, one can take the world at a late moment, apply every step in reverse, and get back the exact beginning.
+
+There was a gap to close first. Each place has a store of blank pages and a counter that says which page is next. In our earlier programs the counter stopped when the store was empty.
+
+\begin{example}{Example: how a counter can forget}
+A shop has one ticket left. The display shows how many were sold, and it stops at 100. You come back later and read 100. Was the last ticket sold a moment ago, or was the shop sold out all along? The display cannot tell you. If it kept counting every customer who asked, 100, 101, 102, \dots, it could.
+\end{example}
+
+So we let the counter keep counting after the store is empty. This changes nothing in the life of the soup, since an empty store still gives no pages.
+
+\begin{proposition}[Nothing is lost]\label{pr:back}
+With a counter that never stops, every meeting in the world of Section~\ref{sec:near} can be undone: two different states before the meeting never lead to the same state after it.
+\end{proposition}
+
+\C{L70} The proof lists the steps of a meeting and undoes them one by one (Appendix~\ref{app:proofs}). Then we did it. Eight worlds of 1024 places ran forward for 600 or 2600 rounds. Life appeared, in seven of the eight it learned hard tasks, stores ran dry, and in six of them life had ended or nearly ended by the last round. Then we ran the film backwards. \textbf{In all eight, every symbol of every program, every page and every die returned to its starting value.} The worlds looked like noise at the end, with up to 1024 different strings in 1024 places. But it was not noise. The whole history was still in there, as the shattered glass still knows that it was a glass.
+
+\subsection{The first copier}\label{sec:first}
+
+So far each world was given some simple copiers at the start. What if there are none? We filled \emph{all} places with blanks. The only thing that differs from place to place is one fair coin, a single quantum die, which starts the kneading of the local dice.
+
+In six of six worlds copying errors soon wrote the first copier onto a blank page. After 40 rounds copiers held a noticeable part of the world, and later they reached the hardest task (average level 4.8 to 4.9 out of 5). By round 2600 four worlds had used up most of their stores and lost all copiers or all but a handful. In the other two life was still going on. \C{L71}
+
+This is less than the origin of life. Our programs are written in a language in which ``copy yourself'' is a single symbol. A blank page is one error away from a copier. In nature the first copier had to be put together from many parts. What the test shows is narrower: \textbf{the beginning does not need to contain life.} Blank pages, coins and the law are enough.
+
+\paragraph{Is that language special?} We asked how rare copying is among \emph{all} possible laws of a very small kind. Suppose a cell is blank or has one of two colours, and a law says what happens when two cells meet. The law must never erase, and it must leave two blanks alone. There are exactly $8!=40{,}320$ such laws, and we went through all of them. In exactly three out of seven, some colour turns a blank partner into its own colour. That is a copier. \C{L72}
+
+With more colours there are too many laws to list, but the average can be worked out: a law picked at random with $d$ kinds of cell has on average $2/(d+1)$ copying colours. Laws with a copier therefore become rarer, but slowly. For sixteen kinds it is still about one law in eight. We also let the 40,320 worlds run with fresh blank cells supplied. In 94\% of the cases with a copier it kept itself going, and some colours kept going by a detour, with one making the other. The simplest kind of copying is not a miracle of design. What is hard is copying something long enough to be worth improving.
+
+\subsection{Life moves its own cliff}\label{sec:cliff}
+
+In Section~\ref{sec:near} we found a cliff. If too many places are wiped in each round, nothing learns. Where is the edge? And is it the same edge for a world that is just beginning and for one that has already evolved?
+
+We took the most common skilled program from one world and used it as the founder of new worlds. Then we compared these with worlds founded by simple copiers, at the same loss rate.
+
+\begin{figure}[ht]\centering\includegraphics[width=.72\linewidth]{fig_cliff.pdf}
+\caption{Two edges. Share of worlds (out of twelve) that are still skilled at the end, an average level above 3 in rounds 1400 to 1800, for different loss rates.}\label{fig:cliff}\end{figure}
+
+Figure~\ref{fig:cliff} shows two different edges. When 24\% of the places are wiped per round, skilled life survives in all twelve worlds, but only four of twelve get there from simple copiers. At 25\% it is ten against two. At 26\% both fail. \C{L73} \textbf{There are conditions in which life can go on but would hardly ever have begun.} The reason is easy to see: skill earns blank pages, more pages mean more copies, and more copies make up for more losses. So by learning, life moves a little away from the edge.
+
+It is a little, not a lot: about two points in the loss rate. And the loss rate was fixed by us, so we did not test whether evolution would change it. A related effect, two stable states under the same conditions, has been found in models of chemistry before life \cite{prelife}.
+
+\subsection{Time counted by events}\label{sec:events}
+
+Our world has no universal clock. Each place has its own, and a meeting is possible only between neighbours. So news can travel at most one place per step. In physics, too, there is a greatest speed, that of light. How far does the likeness go?
+
+To find out we need a way to measure time \emph{inside} the world. The number of steps will not do, because nobody inside can see it. What can be seen is that something \emph{happened}. Let us call a meeting an \term{event} if it leaves a record. Then we define:
+
+\begin{quote}The time between two events is the largest number of events that can be lined up between them, each able to influence the next.\end{quote}
+
+\begin{example}{Example: the longest gossip chain}
+Anna tells Ben, Ben tells Chris, Chris tells Dana. A story has passed through four people, one after the other. Eve and Frank talked at the same time in another town, so they do not make the chain longer. Of all the chains between Anna and Dana we count the longest one. It says how much could happen, one thing after another. No clock was needed.
+\end{example}
+
+This definition is not ours. It comes from an approach to quantum gravity called \emph{causal sets}, in which space and time are made of events and the order between them \cite{myr,bg}. What we ask is what it gives in a world of meetings.
+
+Now let one traveller stay at home and let another leave at some speed. In both cases we ask how many events can be lined up along the way.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_events.pdf}
+\caption{Left: meetings on a line. Time runs upwards, and news moves along the diagonals. Dots are events. The blue chain is a longest one between two moments at the same place, the orange one a longest one between two places that a fast traveller connects in the same number of steps: it has fewer events. Middle: time that passes for a traveller, as a share of the time at home. Dots: counted events, with an event in 0.3\% or in 30\% of the meetings. Line: Einstein's formula. Right: where the longest chain runs when more happens on one side.}\label{fig:events}\end{figure}
+
+The traveller's chain is shorter: less time passes for the one who moves (Figure~\ref{fig:events}, middle). That is what Einstein's theory says about fast clocks. In his formula a clock moving at a fraction $v$ of the speed of light runs slow by the factor $\sqrt{1-v^2}$. When events are rare, we get this formula: at $v=0.6$ we count 0.813, where the formula says 0.800, and at $v=0.9$ we count 0.455, where it says 0.436. The rarer the events, the closer the agreement. When events are common, there is still a slowing down but by a different amount (0.886 at $v=0.6$). \C{L74}
+
+It is worth pausing here. We put in a grid with a fixed ``at rest''. We put in no law about moving clocks. Yet when time is counted by what happens, and what happens is sparse and random, the grid fades from view, and the time that remains is the time of relativity.
+
+There is an important limit. This works because our space is a line. On a sheet or in a block, news on a square grid travels faster along some directions than along others, and our count would show it. To get the relativity of three dimensions, the events themselves would have to be spread without a grid. That is what causal sets assume, and we do not know a law between neighbours that brings it about. Section~\ref{sec:exchange} comes to the same border from another side: a clock carried by a quantum particle on a line obeys Einstein's formula exactly, and for a whole class of such clocks this is proved to be impossible in all directions of a sheet or a block.
+
+\subsection{Why things would fall}\label{sec:fall}
+
+In Einstein's theory of gravity, clocks near a heavy body run slower than clocks far away. And a body that moves freely follows the path on which \emph{most} time passes between start and finish. A ball thrown straight up and caught again does this: it rises because time runs a little faster higher up, but not too far, because moving fast costs time. In this sense, gravity is a slope in the rate of clocks.
+
+If time is a count of events, we know what a slope is: more happens on one side than on the other. So we let the rate of events grow from left to right and looked at where the longest chain runs between two moments at the same place. It does not stay there. It bulges towards the side where more happens, and comes back (Figure~\ref{fig:events}, right). The size agrees with the path of a thrown ball for the gentler slope: 213 places, with an uncertainty of 34, against a predicted 212. For twice the slope we found $499\pm36$ against 399, which is somewhat too much. When events are more common, the bulge is about 30\% too large in both cases. \C{L75}
+
+Then we asked about our living soup. What counts as an event there is clear: a blank page is used up. We let a soup live on a line where the right half has only a few pages. These are soon gone. On the living side 2.5\% of the meetings still leave a record, on the spent side only 0.04\%. The count of time follows: between the same two layers we found 111 ticks on the living side and 9 on the spent side. \textbf{Where the blank memory is used up, time nearly stops.} And a longest chain that starts and ends on the border bulges into the living side, by $39\pm6$ places. Far from the border, on the living side, the shift was $13\pm9$. \C{L76}
+
+Seen the other way round, whatever follows the longest chain behaves as if the used-up region pulled at it: thrown away from that region, it comes back. In this one respect, a place full of old records acts like a heavy body.
+
+We find this striking, and it must not be oversold. We \emph{defined} time so that this could happen. We have not shown that anything in the soup moves along the longest chain. How strongly the clocks are slowed is set by our rules and not by Einstein's equations, which would tie it to energy. And all this is on a line, where Einstein's gravity has no waves and no planets. Section~\ref{sec:gravity} lists what a real derivation needs.
+
+\subsection{How firmly is history held?}\label{sec:gap}
+
+The history sits in the state of lowest energy of its law, and with the right extra terms it is the only one (Appendix~\ref{app:proofs}). But how much energy does it take to disturb it? We calculated the distance to the next energy level for small fabrics of clocks. It shrinks as the history gets longer: twice as many steps, one quarter of the energy. With more places it shrinks a little further. \C{L77} A long history is held only gently in place. For a world at perfect rest this does not matter. For anyone who wants to \emph{build} such a state in a laboratory, it is the main difficulty.
