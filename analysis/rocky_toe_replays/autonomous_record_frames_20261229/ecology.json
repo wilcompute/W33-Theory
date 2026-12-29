@@ -1,0 +1,1877 @@
+{
+  "allGraphs": {
+    "graphChecks": 1094,
+    "allStates": 15724,
+    "allTr": 36952,
+    "independentChecks": 38954,
+    "noncommutingWitnesses": 29618
+  },
+  "native": [
+    {
+      "name": "tetrahedron",
+      "n": 4,
+      "edgeCount": 6,
+      "counts": [
+        0,
+        1,
+        3,
+        6,
+        6
+      ],
+      "states": 16,
+      "transitions": 30,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 30,
+      "full": 6,
+      "coverMin": 3,
+      "coverMax": 3,
+      "comparablesMin": 6,
+      "comparablesMax": 6,
+      "coefficient": -6,
+      "T10": 6,
+      "connectedSpanningSubsets": 38
+    },
+    {
+      "name": "Csaszar vertex graph",
+      "n": 7,
+      "edgeCount": 21,
+      "counts": [
+        0,
+        1,
+        6,
+        30,
+        120,
+        360,
+        720,
+        720
+      ],
+      "states": 1957,
+      "transitions": 3912,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 4875,
+      "full": 720,
+      "coverMin": 6,
+      "coverMax": 6,
+      "comparablesMin": 21,
+      "comparablesMax": 21,
+      "coefficient": 720,
+      "T10": 720,
+      "connectedSpanningSubsets": 1866256
+    },
+    {
+      "name": "Heawood",
+      "n": 14,
+      "edgeCount": 21,
+      "counts": [
+        0,
+        1,
+        3,
+        9,
+        28,
+        90,
+        285,
+        833,
+        2236,
+        5364,
+        11220,
+        19811,
+        28290,
+        29133,
+        16161
+      ],
+      "states": 113464,
+      "transitions": 468858,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 0,
+      "full": 16161,
+      "coverMin": 13,
+      "coverMax": 21,
+      "comparablesMin": 43,
+      "comparablesMax": 91,
+      "coefficient": -16161,
+      "T10": 16161,
+      "connectedSpanningSubsets": 176719
+    },
+    {
+      "name": "cycle 12",
+      "n": 12,
+      "edgeCount": 12,
+      "counts": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        11
+      ],
+      "states": 77,
+      "transitions": 242,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 0,
+      "full": 11,
+      "coverMin": 11,
+      "coverMax": 12,
+      "comparablesMin": 41,
+      "comparablesMax": 66,
+      "coefficient": -11,
+      "T10": 11,
+      "connectedSpanningSubsets": 13
+    }
+  ],
+  "chains": [
+    {
+      "L": 1,
+      "x": 0.5,
+      "counts": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "states": 5,
+      "transitions": 8,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 5,
+      "full": 2,
+      "coverMin": 2,
+      "coverMax": 2,
+      "comparablesMin": 3,
+      "comparablesMax": 3,
+      "exactMeanDensity": 0.4,
+      "rayleigh": 1.25,
+      "analyticBound": 3.125,
+      "density": 0.4,
+      "variance": 0.5599999999999998,
+      "meanBackbone": 0.4,
+      "varBackbone": 0.24,
+      "endProbability": 0.4,
+      "rayleighUpperBound": 3.125
+    },
+    {
+      "L": 1,
+      "x": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "states": 5,
+      "transitions": 8,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 5,
+      "full": 2,
+      "coverMin": 2,
+      "coverMax": 2,
+      "comparablesMin": 3,
+      "comparablesMax": 3,
+      "exactMeanDensity": 0.6,
+      "rayleigh": 1.6666666666666665,
+      "analyticBound": 4.166666666666667,
+      "density": 0.6,
+      "variance": 0.5599999999999998,
+      "meanBackbone": 0.6,
+      "varBackbone": 0.24,
+      "endProbability": 0.6,
+      "rayleighUpperBound": 4.166666666666667
+    },
+    {
+      "L": 2,
+      "x": 0.5,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        4
+      ],
+      "states": 17,
+      "transitions": 40,
+      "commutingChecks": 34,
+      "noncommutingWitnesses": 32,
+      "full": 4,
+      "coverMin": 4,
+      "coverMax": 4,
+      "comparablesMin": 8,
+      "comparablesMax": 10,
+      "exactMeanDensity": 0.390625,
+      "rayleigh": 0.6153846153846154,
+      "analyticBound": 1.2307692307692308,
+      "density": 0.390625,
+      "variance": 1.49609375,
+      "meanBackbone": 0.875,
+      "varBackbone": 0.609375,
+      "endProbability": 0.25,
+      "rayleighUpperBound": 1.2307692307692308
+    },
+    {
+      "L": 2,
+      "x": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        4
+      ],
+      "states": 17,
+      "transitions": 40,
+      "commutingChecks": 34,
+      "noncommutingWitnesses": 32,
+      "full": 4,
+      "coverMin": 4,
+      "coverMax": 4,
+      "comparablesMin": 8,
+      "comparablesMax": 10,
+      "exactMeanDensity": 0.6470588235294118,
+      "rayleigh": 0.985507246376812,
+      "analyticBound": 2.0942028985507255,
+      "density": 0.6470588235294117,
+      "variance": 1.3010380622837365,
+      "meanBackbone": 1.411764705882353,
+      "varBackbone": 0.4775086505190309,
+      "endProbability": 0.5294117647058824,
+      "rayleighUpperBound": 2.0942028985507255
+    },
+    {
+      "L": 3,
+      "x": 0.5,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        8
+      ],
+      "states": 53,
+      "transitions": 160,
+      "commutingChecks": 424,
+      "noncommutingWitnesses": 113,
+      "full": 8,
+      "coverMin": 6,
+      "coverMax": 6,
+      "comparablesMin": 15,
+      "comparablesMax": 21,
+      "exactMeanDensity": 0.3863636363636364,
+      "rayleigh": 0.3586956521739131,
+      "analyticBound": 0.6576086956521738,
+      "density": 0.3863636363636364,
+      "variance": 2.8078512396694206,
+      "meanBackbone": 1.3636363636363635,
+      "varBackbone": 1.1404958677685952,
+      "endProbability": 0.18181818181818182,
+      "rayleighUpperBound": 0.6576086956521738
+    },
+    {
+      "L": 3,
+      "x": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        8
+      ],
+      "states": 53,
+      "transitions": 160,
+      "commutingChecks": 424,
+      "noncommutingWitnesses": 113,
+      "full": 8,
+      "coverMin": 6,
+      "coverMax": 6,
+      "comparablesMin": 15,
+      "comparablesMax": 21,
+      "exactMeanDensity": 0.6855345911949686,
+      "rayleigh": 0.7314225053078562,
+      "analyticBound": 1.4909766454352424,
+      "density": 0.6855345911949685,
+      "variance": 1.9871840512637995,
+      "meanBackbone": 2.320754716981132,
+      "varBackbone": 0.670701317194732,
+      "endProbability": 0.5094339622641508,
+      "rayleighUpperBound": 1.4909766454352424
+    },
+    {
+      "L": 4,
+      "x": 0.5,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        30,
+        44,
+        40,
+        16
+      ],
+      "states": 161,
+      "transitions": 592,
+      "commutingChecks": 2898,
+      "noncommutingWitnesses": 356,
+      "full": 16,
+      "coverMin": 8,
+      "coverMax": 8,
+      "comparablesMin": 24,
+      "comparablesMax": 36,
+      "exactMeanDensity": 0.38392857142857145,
+      "rayleigh": 0.23333333333333295,
+      "analyticBound": 0.4083333333333334,
+      "density": 0.38392857142857145,
+      "variance": 4.494897959183673,
+      "meanBackbone": 1.8571428571428572,
+      "varBackbone": 1.8367346938775508,
+      "endProbability": 0.14285714285714285,
+      "rayleighUpperBound": 0.4083333333333334
+    },
+    {
+      "L": 4,
+      "x": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        30,
+        44,
+        40,
+        16
+      ],
+      "states": 161,
+      "transitions": 592,
+      "commutingChecks": 2898,
+      "noncommutingWitnesses": 356,
+      "full": 16,
+      "coverMin": 8,
+      "coverMax": 8,
+      "comparablesMin": 24,
+      "comparablesMax": 36,
+      "exactMeanDensity": 0.7142857142857143,
+      "rayleigh": 0.6229444766879468,
+      "analyticBound": 1.253675759334496,
+      "density": 0.7142857142857143,
+      "variance": 2.5270629991126867,
+      "meanBackbone": 3.279503105590062,
+      "varBackbone": 0.7976544114810373,
+      "endProbability": 0.5031055900621118,
+      "rayleighUpperBound": 1.253675759334496
+    },
+    {
+      "L": 5,
+      "x": 0.5,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        62,
+        104,
+        128,
+        96,
+        32
+      ],
+      "states": 485,
+      "transitions": 2104,
+      "commutingChecks": 15520,
+      "noncommutingWitnesses": 1085,
+      "full": 32,
+      "coverMin": 10,
+      "coverMax": 10,
+      "comparablesMin": 35,
+      "comparablesMax": 55,
+      "exactMeanDensity": 0.3823529411764706,
+      "rayleigh": 0.16346153846154,
+      "analyticBound": 0.2778846153846155,
+      "density": 0.3823529411764706,
+      "variance": 6.557093425605535,
+      "meanBackbone": 2.3529411764705883,
+      "varBackbone": 2.6989619377162617,
+      "endProbability": 0.11764705882352941,
+      "rayleighUpperBound": 0.2778846153846155
+    },
+    {
+      "L": 5,
+      "x": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        62,
+        104,
+        128,
+        96,
+        32
+      ],
+      "states": 485,
+      "transitions": 2104,
+      "commutingChecks": 15520,
+      "noncommutingWitnesses": 1085,
+      "full": 32,
+      "coverMin": 10,
+      "coverMax": 10,
+      "comparablesMin": 35,
+      "comparablesMax": 55,
+      "exactMeanDensity": 0.7352577319587629,
+      "rayleigh": 0.5738073587359233,
+      "analyticBound": 1.1499858222600252,
+      "density": 0.7352577319587628,
+      "variance": 2.9334211924752935,
+      "meanBackbone": 4.261855670103092,
+      "varBackbone": 0.8695759379317707,
+      "endProbability": 0.5010309278350514,
+      "rayleighUpperBound": 1.1499858222600252
+    },
+    {
+      "L": 6,
+      "x": 0.5,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        126,
+        228,
+        336,
+        352,
+        224,
+        64
+      ],
+      "states": 1457,
+      "transitions": 7288,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 0,
+      "full": 64,
+      "coverMin": 12,
+      "coverMax": 12,
+      "comparablesMin": 48,
+      "comparablesMax": 78,
+      "exactMeanDensity": 0.38125000000000003,
+      "rayleigh": 0.12072434607645885,
+      "analyticBound": 0.20120724346076463,
+      "density": 0.38125000000000003,
+      "variance": 8.994374999999998,
+      "meanBackbone": 2.85,
+      "varBackbone": 3.727499999999999,
+      "endProbability": 0.1,
+      "rayleighUpperBound": 0.20120724346076463
+    },
+    {
+      "L": 6,
+      "x": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        126,
+        228,
+        336,
+        352,
+        224,
+        64
+      ],
+      "states": 1457,
+      "transitions": 7288,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 0,
+      "full": 64,
+      "coverMin": 12,
+      "coverMax": 12,
+      "comparablesMin": 48,
+      "comparablesMax": 78,
+      "exactMeanDensity": 0.7506291466483642,
+      "rayleigh": 0.5512932858076607,
+      "analyticBound": 1.1033438426123694,
+      "density": 0.7506291466483641,
+      "variance": 3.2511440992741427,
+      "meanBackbone": 5.254632807137955,
+      "varBackbone": 0.9063357780039958,
+      "endProbability": 0.5003431708991077,
+      "rayleighUpperBound": 1.1033438426123694
+    },
+    {
+      "L": 7,
+      "x": 0.5,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        254,
+        480,
+        792,
+        1024,
+        928,
+        512,
+        128
+      ],
+      "states": 4373,
+      "transitions": 24784,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 0,
+      "full": 128,
+      "coverMin": 14,
+      "coverMax": 14,
+      "comparablesMin": 63,
+      "comparablesMax": 105,
+      "exactMeanDensity": 0.3804347826086957,
+      "rayleigh": 0.09274193548387147,
+      "analyticBound": 0.1523617511520738,
+      "density": 0.3804347826086957,
+      "variance": 11.806710775047254,
+      "meanBackbone": 3.347826086956522,
+      "varBackbone": 4.9224952741020775,
+      "endProbability": 0.08695652173913043,
+      "rayleighUpperBound": 0.1523617511520738
+    },
+    {
+      "L": 7,
+      "x": 1,
+      "counts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        254,
+        480,
+        792,
+        1024,
+        928,
+        512,
+        128
+      ],
+      "states": 4373,
+      "transitions": 24784,
+      "commutingChecks": 0,
+      "noncommutingWitnesses": 0,
+      "full": 128,
+      "coverMin": 14,
+      "coverMax": 14,
+      "comparablesMin": 63,
+      "comparablesMax": 105,
+      "exactMeanDensity": 0.7621116592074745,
+      "rayleigh": 0.5411160622300403,
+      "analyticBound": 1.082479661542709,
+      "density": 0.7621116592074745,
+      "variance": 3.5192130953046217,
+      "meanBackbone": 6.251772238737709,
+      "varBackbone": 0.9238048856962706,
+      "endProbability": 0.500114337983078,
+      "rayleighUpperBound": 1.082479661542709
+    }
+  ],
+  "checks": 244832,
+  "rkResidual": 2.220446049250313e-16,
+  "ratioResidual": 1.0671117114813116e-16,
+  "thermodynamic": [
+    {
+      "L": 16,
+      "x": 0.25,
+      "density": 0.031249946632864706,
+      "variance": 1.9999615884040618,
+      "meanBackbone": 0.5999987306587043,
+      "varBackbone": 0.9599789105809596,
+      "endProbability": 7.646634310920562e-8,
+      "rayleighUpperBound": 0.651055969158492
+    },
+    {
+      "L": 16,
+      "x": 0.49,
+      "density": 0.34370898936921607,
+      "variance": 52.83896050558627,
+      "meanBackbone": 7.144096447530822,
+      "varBackbone": 22.8679625760207,
+      "endProbability": 0.03112207607089765,
+      "rayleighUpperBound": 0.03257832863436664
+    },
+    {
+      "L": 16,
+      "x": 0.5,
+      "density": 0.3775,
+      "variance": 53.99359999999999,
+      "meanBackbone": 7.84,
+      "varBackbone": 23.174400000000006,
+      "endProbability": 0.04,
+      "rayleighUpperBound": 0.03236329743164871
+    },
+    {
+      "L": 16,
+      "x": 0.51,
+      "density": 0.4109342244408647,
+      "variance": 53.85007088242941,
+      "meanBackbone": 8.524590383127785,
+      "varBackbone": 22.90738601496885,
+      "endProbability": 0.050154737182081806,
+      "rayleighUpperBound": 0.032958801999784904
+    },
+    {
+      "L": 16,
+      "x": 0.75,
+      "density": 0.7375237482960124,
+      "variance": 9.819894579331162,
+      "meanBackbone": 14.571906088186198,
+      "varBackbone": 2.6450854754326656,
+      "endProbability": 0.33334285645955386,
+      "rayleighUpperBound": 0.33080216428804565
+    },
+    {
+      "L": 16,
+      "x": 1,
+      "density": 0.8020833433757165,
+      "variance": 5.555546705997585,
+      "meanBackbone": 15.250000194556051,
+      "varBackbone": 0.9374967433639654,
+      "endProbability": 0.5000000058076435,
+      "rayleighUpperBound": 1.0666703720076485
+    },
+    {
+      "L": 16,
+      "x": 2,
+      "density": 0.8895833333333334,
+      "variance": 3.0044444444444025,
+      "meanBackbone": 15.722222222222223,
+      "varBackbone": 0.26234567901229866,
+      "endProbability": 0.7499999999999997,
+      "rayleighUpperBound": 5.7176470588245545
+    },
+    {
+      "L": 64,
+      "x": 0.25,
+      "density": 0.007812499999999997,
+      "variance": 2.000000000000001,
+      "meanBackbone": 0.6000000000000001,
+      "varBackbone": 0.9599999999999995,
+      "endProbability": 2.7350869597471978e-28,
+      "rayleighUpperBound": 0.651041666666667
+    },
+    {
+      "L": 64,
+      "x": 0.49,
+      "density": 0.25846076744148444,
+      "variance": 655.2082050358247,
+      "meanBackbone": 21.91058912707722,
+      "varBackbone": 290.6874576671256,
+      "endProbability": 0.0033600335089236533,
+      "rayleighUpperBound": 0.0025628900743736955
+    },
+    {
+      "L": 64,
+      "x": 0.5,
+      "density": 0.3756443298969072,
+      "variance": 791.9931980019132,
+      "meanBackbone": 31.835051546391753,
+      "varBackbone": 348.50887448187905,
+      "endProbability": 0.010309278350515464,
+      "rayleighUpperBound": 0.0021520255434384836
+    },
+    {
+      "L": 64,
+      "x": 0.51,
+      "density": 0.49185303683862797,
+      "variance": 672.4457217118493,
+      "meanBackbone": 41.61412318078824,
+      "varBackbone": 292.4418976784091,
+      "endProbability": 0.022960618857462176,
+      "rayleighUpperBound": 0.0025817094130275897
+    },
+    {
+      "L": 64,
+      "x": 0.75,
+      "density": 0.7843750000000002,
+      "variance": 21.359999999998763,
+      "meanBackbone": 62.57142857142856,
+      "varBackbone": 2.6530612244910117,
+      "endProbability": 0.3333333333333333,
+      "rayleighUpperBound": 0.3298076923075412
+    },
+    {
+      "L": 64,
+      "x": 1,
+      "density": 0.8255208333333333,
+      "variance": 16.222222222220807,
+      "meanBackbone": 63.24999999999999,
+      "varBackbone": 0.9375000000004547,
+      "endProbability": 0.4999999999999992,
+      "rayleighUpperBound": 1.0666666666661493
+    },
+    {
+      "L": 64,
+      "x": 2,
+      "density": 0.8973958333333333,
+      "variance": 10.684444444446854,
+      "meanBackbone": 63.722222222222214,
+      "varBackbone": 0.26234567901292394,
+      "endProbability": 0.7499999999999986,
+      "rayleighUpperBound": 5.717647058810926
+    },
+    {
+      "L": 256,
+      "x": 0.25,
+      "density": 0.0019531249999999993,
+      "variance": 2.000000000000001,
+      "meanBackbone": 0.6000000000000001,
+      "varBackbone": 0.9599999999999995,
+      "endProbability": 4.476870609963294e-110,
+      "rayleighUpperBound": 0.651041666666667
+    },
+    {
+      "L": 256,
+      "x": 0.49,
+      "density": 0.095384979754289,
+      "variance": 2387.4441152718155,
+      "meanBackbone": 32.44808843829384,
+      "varBackbone": 1064.540606498612,
+      "endProbability": 0.000008663622417873565,
+      "rayleighUpperBound": 0.0006998323929139582
+    },
+    {
+      "L": 256,
+      "x": 0.5,
+      "density": 0.37516233766233764,
+      "variance": 12383.993091583747,
+      "meanBackbone": 127.83376623376624,
+      "varBackbone": 5489.84249620509,
+      "endProbability": 0.0025974025974025974,
+      "rayleighUpperBound": 0.00013661594126214825
+    },
+    {
+      "L": 256,
+      "x": 0.51,
+      "density": 0.6551831739035021,
+      "variance": 2541.9670989731385,
+      "meanBackbone": 222.68019015241077,
+      "varBackbone": 1097.961003091972,
+      "endProbability": 0.019617308201890424,
+      "rayleighUpperBound": 0.0006876382657251412
+    },
+    {
+      "L": 256,
+      "x": 0.75,
+      "density": 0.7960937499999999,
+      "variance": 67.44000000003143,
+      "meanBackbone": 254.57142857142853,
+      "varBackbone": 2.6530612244969234,
+      "endProbability": 0.33333333333333365,
+      "rayleighUpperBound": 0.3298076923068063
+    },
+    {
+      "L": 256,
+      "x": 1,
+      "density": 0.8313802083333333,
+      "variance": 58.88888888890506,
+      "meanBackbone": 255.25,
+      "varBackbone": 0.9375,
+      "endProbability": 0.4999999999999991,
+      "rayleighUpperBound": 1.0666666666666667
+    },
+    {
+      "L": 256,
+      "x": 2,
+      "density": 0.8993489583333334,
+      "variance": 41.40444444442983,
+      "meanBackbone": 255.72222222222223,
+      "varBackbone": 0.2623456790097407,
+      "endProbability": 0.749999999999998,
+      "rayleighUpperBound": 5.717647058880303
+    },
+    {
+      "L": 1024,
+      "x": 0.25,
+      "density": 0.00048828124999999984,
+      "variance": 2.000000000000001,
+      "meanBackbone": 0.6000000000000001,
+      "varBackbone": 0.9599999999999995,
+      "endProbability": 0,
+      "rayleighUpperBound": 0.651041666666667
+    },
+    {
+      "L": 1024,
+      "x": 0.49,
+      "density": 0.023925781249974302,
+      "variance": 2449.9999999191377,
+      "meanBackbone": 32.55704697983036,
+      "varBackbone": 1092.5183549928893,
+      "endProbability": 7.030250058233299e-16,
+      "rayleighUpperBound": 0.0006819107400761692
+    },
+    {
+      "L": 1024,
+      "x": 0.5,
+      "density": 0.3750406636304489,
+      "variance": 196991.99306458898,
+      "meanBackbone": 511.8334417696812,
+      "varBackbone": 87495.17590181719,
+      "endProbability": 0.0006506180871828237,
+      "rayleighUpperBound": 0.000008571901162203654
+    },
+    {
+      "L": 1024,
+      "x": 0.51,
+      "density": 0.7280611850247958,
+      "variance": 2805.974904284347,
+      "meanBackbone": 990.5562913907872,
+      "varBackbone": 1129.7772026942112,
+      "endProbability": 0.019607843137256033,
+      "rayleighUpperBound": 0.0006682733535422122
+    },
+    {
+      "L": 1024,
+      "x": 0.75,
+      "density": 0.7990234375000002,
+      "variance": 251.75999999931082,
+      "meanBackbone": 1022.5714285714288,
+      "varBackbone": 2.6530612241476774,
+      "endProbability": 0.3333333333333353,
+      "rayleighUpperBound": 0.3298076923502218
+    },
+    {
+      "L": 1024,
+      "x": 1,
+      "density": 0.8328450520833334,
+      "variance": 229.55555555503815,
+      "meanBackbone": 1023.25,
+      "varBackbone": 0.9375000001164153,
+      "endProbability": 0.5000000000000141,
+      "rayleighUpperBound": 1.066666666534212
+    },
+    {
+      "L": 1024,
+      "x": 2,
+      "density": 0.8998372395833334,
+      "variance": 164.28444444434717,
+      "meanBackbone": 1023.7222222222222,
+      "varBackbone": 0.26234567910432816,
+      "endProbability": 0.7499999999999828,
+      "rayleighUpperBound": 5.717647056818834
+    },
+    {
+      "L": 4096,
+      "x": 0.25,
+      "density": 0.00012207031249999996,
+      "variance": 2.000000000000001,
+      "meanBackbone": 0.6000000000000001,
+      "varBackbone": 0.9599999999999995,
+      "endProbability": 0,
+      "rayleighUpperBound": 0.651041666666667
+    },
+    {
+      "L": 4096,
+      "x": 0.49,
+      "density": 0.005981445312500013,
+      "variance": 2449.9999999999823,
+      "meanBackbone": 32.55704697986566,
+      "varBackbone": 1092.5183550290596,
+      "endProbability": 3.0534661065078576e-56,
+      "rayleighUpperBound": 0.0006819107400535929
+    },
+    {
+      "L": 4096,
+      "x": 0.5,
+      "density": 0.37501017087062655,
+      "variance": 3147263.9930578154,
+      "meanBackbone": 2047.833360455655,
+      "varBackbone": 1398556.5092532309,
+      "endProbability": 0.00016273393002441008,
+      "rayleighUpperBound": 5.362672119701962e-7
+    },
+    {
+      "L": 4096,
+      "x": 0.51,
+      "density": 0.7463717318997524,
+      "variance": 3573.899617701769,
+      "meanBackbone": 4062.5562913907297,
+      "varBackbone": 1129.777202744037,
+      "endProbability": 0.01960784313725491,
+      "rayleighUpperBound": 0.0006682733535127397
+    },
+    {
+      "L": 4096,
+      "x": 0.75,
+      "density": 0.7997558593749999,
+      "variance": 989.0400000065565,
+      "meanBackbone": 4094.571428571429,
+      "varBackbone": 2.6530612241476774,
+      "endProbability": 0.3333333333333265,
+      "rayleighUpperBound": 0.3298076923502218
+    },
+    {
+      "L": 4096,
+      "x": 1,
+      "density": 0.8332112630208331,
+      "variance": 912.2222222313285,
+      "meanBackbone": 4095.2499999999995,
+      "varBackbone": 0.9375000018626451,
+      "endProbability": 0.4999999999999605,
+      "rayleighUpperBound": 1.0666666645473903
+    },
+    {
+      "L": 4096,
+      "x": 2,
+      "density": 0.8999593098958333,
+      "variance": 655.8044444471598,
+      "meanBackbone": 4095.722222222222,
+      "varBackbone": 0.262345677241683,
+      "endProbability": 0.7499999999999137,
+      "rayleighUpperBound": 5.717647097413928
+    }
+  ],
+  "lossChecks": 25264,
+  "lossPassRows": [
+    {
+      "n": 4,
+      "edges": 4,
+      "orientations": 3,
+      "meanExactAtHalfLoss": 0.10416666666666667
+    },
+    {
+      "n": 4,
+      "edges": 6,
+      "orientations": 6,
+      "meanExactAtHalfLoss": 0.125
+    },
+    {
+      "n": 5,
+      "edges": 6,
+      "orientations": 4,
+      "meanExactAtHalfLoss": 0.0625
+    },
+    {
+      "n": 5,
+      "edges": 10,
+      "orientations": 24,
+      "meanExactAtHalfLoss": 0.0625
+    }
+  ],
+  "bath": [
+    {
+      "L": 3,
+      "x": 0.25,
+      "states": 53,
+      "lambda": 3.25,
+      "rows": [
+        {
+          "time": 1,
+          "TV": 0.21298467745639482,
+          "density": 0.05570792476588781,
+          "stationaryDensity": 0.14409896355733864,
+          "norm": 0.9999999999999991
+        },
+        {
+          "time": 5,
+          "TV": 0.046781343845239694,
+          "density": 0.12162002807678261,
+          "stationaryDensity": 0.14409896355733864,
+          "norm": 0.9999999999999979
+        },
+        {
+          "time": 20,
+          "TV": 0.0005543926230263073,
+          "density": 0.1438375915151389,
+          "stationaryDensity": 0.14409896355733864,
+          "norm": 0.999999999999991
+        },
+        {
+          "time": 100,
+          "TV": 1.8899957553858426e-12,
+          "density": 0.1440989635573328,
+          "stationaryDensity": 0.14409896355733864,
+          "norm": 0.9999999999999603
+        },
+        {
+          "time": 300,
+          "TV": 6.172222021677554e-14,
+          "density": 0.14409896355732082,
+          "stationaryDensity": 0.14409896355733864,
+          "norm": 0.9999999999998765
+        }
+      ],
+      "maxNorm": 1.234568003383174e-13
+    },
+    {
+      "L": 3,
+      "x": 0.5,
+      "states": 53,
+      "lambda": 3.5,
+      "rows": [
+        {
+          "time": 1,
+          "TV": 0.4749003541451847,
+          "density": 0.11620067475394262,
+          "stationaryDensity": 0.3863636363636361,
+          "norm": 0.9999999999999999
+        },
+        {
+          "time": 5,
+          "TV": 0.14772556803454978,
+          "density": 0.29865680677056694,
+          "stationaryDensity": 0.3863636363636361,
+          "norm": 0.9999999999999986
+        },
+        {
+          "time": 20,
+          "TV": 0.0036780774826979234,
+          "density": 0.3848877373131283,
+          "stationaryDensity": 0.3863636363636361,
+          "norm": 0.9999999999999899
+        },
+        {
+          "time": 100,
+          "TV": 0.000001389430929540393,
+          "density": 0.3863637048357768,
+          "stationaryDensity": 0.3863636363636361,
+          "norm": 0.9999999999999535
+        },
+        {
+          "time": 300,
+          "TV": 7.028795948049726e-14,
+          "density": 0.38636363636358273,
+          "stationaryDensity": 0.3863636363636361,
+          "norm": 0.9999999999998591
+        }
+      ],
+      "maxNorm": 1.4088730182493236e-13
+    },
+    {
+      "L": 3,
+      "x": 1,
+      "states": 53,
+      "lambda": 5,
+      "rows": [
+        {
+          "time": 1,
+          "TV": 0.6702554277282409,
+          "density": 0.244128790194063,
+          "stationaryDensity": 0.6855345911949691,
+          "norm": 0.9999999999999999
+        },
+        {
+          "time": 5,
+          "TV": 0.12573163095244563,
+          "density": 0.612928465565698,
+          "stationaryDensity": 0.6855345911949691,
+          "norm": 0.9999999999999964
+        },
+        {
+          "time": 20,
+          "TV": 0.013695170587224064,
+          "density": 0.6865650550338015,
+          "stationaryDensity": 0.6855345911949691,
+          "norm": 0.999999999999986
+        },
+        {
+          "time": 100,
+          "TV": 0.00260238639770213,
+          "density": 0.6857102678465868,
+          "stationaryDensity": 0.6855345911949691,
+          "norm": 0.9999999999999338
+        },
+        {
+          "time": 300,
+          "TV": 0.00004129374239871843,
+          "density": 0.6855373726431696,
+          "stationaryDensity": 0.6855345911949691,
+          "norm": 0.9999999999998133
+        }
+      ],
+      "maxNorm": 1.8673951274195133e-13
+    },
+    {
+      "L": 5,
+      "x": 0.25,
+      "states": 485,
+      "lambda": 5.25,
+      "rows": [
+        {
+          "time": 1,
+          "TV": 0.22466411316435117,
+          "density": 0.03344124148605408,
+          "stationaryDensity": 0.09714670791662178,
+          "norm": 0.9999999999999983
+        },
+        {
+          "time": 5,
+          "TV": 0.06112417172393437,
+          "density": 0.07453333783063949,
+          "stationaryDensity": 0.09714670791662178,
+          "norm": 0.9999999999999953
+        },
+        {
+          "time": 20,
+          "TV": 0.003435941642600533,
+          "density": 0.09573590403026297,
+          "stationaryDensity": 0.09714670791662178,
+          "norm": 0.9999999999999838
+        },
+        {
+          "time": 100,
+          "TV": 3.522122885318773e-9,
+          "density": 0.09714670679850142,
+          "stationaryDensity": 0.09714670791662178,
+          "norm": 0.9999999999999323
+        },
+        {
+          "time": 300,
+          "TV": 1.1326653319692487e-13,
+          "density": 0.09714670791659942,
+          "stationaryDensity": 0.09714670791662178,
+          "norm": 0.9999999999997753
+        }
+      ],
+      "maxNorm": 2.2470914018413168e-13
+    },
+    {
+      "L": 5,
+      "x": 0.5,
+      "states": 485,
+      "lambda": 5.5,
+      "rows": [
+        {
+          "time": 1,
+          "TV": 0.6081386720842443,
+          "density": 0.06995731861109734,
+          "stationaryDensity": 0.38235294117647134,
+          "norm": 0.9999999999999973
+        },
+        {
+          "time": 5,
+          "TV": 0.33977716706319616,
+          "density": 0.19874953146770707,
+          "stationaryDensity": 0.38235294117647134,
+          "norm": 0.9999999999999961
+        },
+        {
+          "time": 20,
+          "TV": 0.05781730757108655,
+          "density": 0.3515281852960731,
+          "stationaryDensity": 0.38235294117647134,
+          "norm": 0.9999999999999836
+        },
+        {
+          "time": 100,
+          "TV": 0.00026282348846533396,
+          "density": 0.38236299752220493,
+          "stationaryDensity": 0.38235294117647134,
+          "norm": 0.9999999999999221
+        },
+        {
+          "time": 300,
+          "TV": 2.0234507774226904e-7,
+          "density": 0.38235294984801393,
+          "stationaryDensity": 0.38235294117647134,
+          "norm": 0.9999999999997657
+        }
+      ],
+      "maxNorm": 2.3425705819590803e-13
+    },
+    {
+      "L": 5,
+      "x": 1,
+      "states": 485,
+      "lambda": 7,
+      "rows": [
+        {
+          "time": 1,
+          "TV": 0.9027054280009763,
+          "density": 0.14948403940124114,
+          "stationaryDensity": 0.7352577319587605,
+          "norm": 0.9999999999999976
+        },
+        {
+          "time": 5,
+          "TV": 0.4403700853292937,
+          "density": 0.5046301309826011,
+          "stationaryDensity": 0.7352577319587605,
+          "norm": 0.9999999999999953
+        },
+        {
+          "time": 20,
+          "TV": 0.0284023501722923,
+          "density": 0.7339710966794145,
+          "stationaryDensity": 0.7352577319587605,
+          "norm": 0.9999999999999817
+        },
+        {
+          "time": 100,
+          "TV": 0.018045128303527988,
+          "density": 0.7366591758750128,
+          "stationaryDensity": 0.7352577319587605,
+          "norm": 0.9999999999999036
+        },
+        {
+          "time": 300,
+          "TV": 0.010984038812080058,
+          "density": 0.7359335795909872,
+          "stationaryDensity": 0.7352577319587605,
+          "norm": 0.9999999999997234
+        }
+      ],
+      "maxNorm": 2.765565554341265e-13
+    }
+  ],
+  "bitChecks": 35,
+  "bitSmall": [
+    {
+      "L": 1,
+      "x": 0.25,
+      "Z": 1.625,
+      "probabilityA": 0.038461538461538464,
+      "exitFlow": 0.038461538461538464,
+      "gapUpper": 1.04,
+      "time90Retention": 0.1
+    },
+    {
+      "L": 1,
+      "x": 0.5,
+      "Z": 2.5,
+      "probabilityA": 0.1,
+      "exitFlow": 0.1,
+      "gapUpper": 1.111111111111111,
+      "time90Retention": 0.1
+    },
+    {
+      "L": 1,
+      "x": 0.75,
+      "Z": 3.625,
+      "probabilityA": 0.15517241379310345,
+      "exitFlow": 0.15517241379310345,
+      "gapUpper": 1.183673469387755,
+      "time90Retention": 0.1
+    },
+    {
+      "L": 1,
+      "x": 1,
+      "Z": 5,
+      "probabilityA": 0.2,
+      "exitFlow": 0.2,
+      "gapUpper": 1.2499999999999998,
+      "time90Retention": 0.1
+    },
+    {
+      "L": 1,
+      "x": 2,
+      "Z": 13,
+      "probabilityA": 0.3076923076923077,
+      "exitFlow": 0.3076923076923077,
+      "gapUpper": 1.4444444444444444,
+      "time90Retention": 0.1
+    },
+    {
+      "L": 2,
+      "x": 0.25,
+      "Z": 1.859375,
+      "probabilityA": 0.0546218487394958,
+      "exitFlow": 0.03361344537815126,
+      "gapUpper": 0.650940170940171,
+      "time90Retention": 0.1625
+    },
+    {
+      "L": 2,
+      "x": 0.5,
+      "Z": 4,
+      "probabilityA": 0.15625,
+      "exitFlow": 0.0625,
+      "gapUpper": 0.4740740740740741,
+      "time90Retention": 0.25
+    },
+    {
+      "L": 2,
+      "x": 0.75,
+      "Z": 8.546875,
+      "probabilityA": 0.23857404021937842,
+      "exitFlow": 0.06581352833638025,
+      "gapUpper": 0.3622966427950491,
+      "time90Retention": 0.36250000000000004
+    },
+    {
+      "L": 2,
+      "x": 1,
+      "Z": 17,
+      "probabilityA": 0.29411764705882354,
+      "exitFlow": 0.058823529411764705,
+      "gapUpper": 0.2833333333333333,
+      "time90Retention": 0.5
+    },
+    {
+      "L": 2,
+      "x": 2,
+      "Z": 133,
+      "probabilityA": 0.39097744360902253,
+      "exitFlow": 0.03007518796992481,
+      "gapUpper": 0.12630579297245964,
+      "time90Retention": 1.3
+    },
+    {
+      "L": 3,
+      "x": 0.25,
+      "Z": 1.947265625,
+      "probabilityA": 0.059679037111334,
+      "exitFlow": 0.0320962888665998,
+      "gapUpper": 0.5719484593837535,
+      "time90Retention": 0.1859375
+    },
+    {
+      "L": 3,
+      "x": 0.5,
+      "Z": 5.5,
+      "probabilityA": 0.18181818181818182,
+      "exitFlow": 0.045454545454545456,
+      "gapUpper": 0.3055555555555556,
+      "time90Retention": 0.4
+    },
+    {
+      "L": 3,
+      "x": 0.75,
+      "Z": 17.775390625,
+      "probabilityA": 0.27046478408966046,
+      "exitFlow": 0.03164487418964949,
+      "gapUpper": 0.16037858845178013,
+      "time90Retention": 0.8546875
+    },
+    {
+      "L": 3,
+      "x": 1,
+      "Z": 53,
+      "probabilityA": 0.32075471698113206,
+      "exitFlow": 0.018867924528301886,
+      "gapUpper": 0.08660130718954247,
+      "time90Retention": 1.7000000000000002
+    },
+    {
+      "L": 3,
+      "x": 2,
+      "Z": 1333,
+      "probabilityA": 0.39909977494373594,
+      "exitFlow": 0.003000750187546887,
+      "gapUpper": 0.01251255479522777,
+      "time90Retention": 13.3
+    },
+    {
+      "L": 4,
+      "x": 0.25,
+      "Z": 1.980224609375,
+      "probabilityA": 0.061459746023918134,
+      "exitFlow": 0.031562076192824556,
+      "gapUpper": 0.5471695217013931,
+      "time90Retention": 0.1947265625
+    },
+    {
+      "L": 4,
+      "x": 0.5,
+      "Z": 7,
+      "probabilityA": 0.19642857142857142,
+      "exitFlow": 0.03571428571428571,
+      "gapUpper": 0.22626262626262625,
+      "time90Retention": 0.55
+    },
+    {
+      "L": 4,
+      "x": 0.75,
+      "Z": 35.078857421875,
+      "probabilityA": 0.2850337200643082,
+      "exitFlow": 0.01603529993109832,
+      "gapUpper": 0.07868560475326551,
+      "time90Retention": 1.7775390625
+    },
+    {
+      "L": 4,
+      "x": 1,
+      "Z": 161,
+      "probabilityA": 0.32919254658385094,
+      "exitFlow": 0.006211180124223602,
+      "gapUpper": 0.028127183787561145,
+      "time90Retention": 5.300000000000001
+    },
+    {
+      "L": 4,
+      "x": 2,
+      "Z": 13333,
+      "probabilityA": 0.39990999774994374,
+      "exitFlow": 0.00030000750018750467,
+      "gapUpper": 0.0012501250546982452,
+      "time90Retention": 133.3
+    },
+    {
+      "L": 5,
+      "x": 0.25,
+      "Z": 1.992584228515625,
+      "probabilityA": 0.062112324445193205,
+      "exitFlow": 0.03136630266644204,
+      "gapUpper": 0.5384367789953787,
+      "time90Retention": 0.1980224609375
+    },
+    {
+      "L": 5,
+      "x": 0.5,
+      "Z": 8.5,
+      "probabilityA": 0.20588235294117646,
+      "exitFlow": 0.029411764705882353,
+      "gapUpper": 0.17989417989417988,
+      "time90Retention": 0.7000000000000001
+    },
+    {
+      "L": 5,
+      "x": 0.75,
+      "Z": 67.52285766601562,
+      "probabilityA": 0.2922248551357708,
+      "exitFlow": 0.008330512354531276,
+      "gapUpper": 0.04027719832260653,
+      "time90Retention": 3.5078857421875003
+    },
+    {
+      "L": 5,
+      "x": 1,
+      "Z": 485,
+      "probabilityA": 0.3319587628865979,
+      "exitFlow": 0.002061855670103093,
+      "gapUpper": 0.009297599877310022,
+      "time90Retention": 16.1
+    },
+    {
+      "L": 5,
+      "x": 2,
+      "Z": 133333,
+      "probabilityA": 0.39999099997749993,
+      "exitFlow": 0.000030000075000187502,
+      "gapUpper": 0.0001250012500546886,
+      "time90Retention": 1333.3000000000002
+    },
+    {
+      "L": 6,
+      "x": 0.25,
+      "Z": 1.9972190856933594,
+      "probabilityA": 0.06235495903995538,
+      "exitFlow": 0.031293512288013386,
+      "gapUpper": 0.5352354257099496,
+      "time90Retention": 0.1992584228515625
+    },
+    {
+      "L": 6,
+      "x": 0.5,
+      "Z": 10,
+      "probabilityA": 0.2125,
+      "exitFlow": 0.025,
+      "gapUpper": 0.14939309056956118,
+      "time90Retention": 0.8500000000000001
+    },
+    {
+      "L": 6,
+      "x": 0.75,
+      "Z": 128.3553581237793,
+      "probabilityA": 0.2959097928775695,
+      "exitFlow": 0.004382364774032681,
+      "gapUpper": 0.021033952172003063,
+      "time90Retention": 6.752285766601563
+    },
+    {
+      "L": 6,
+      "x": 1,
+      "Z": 1457,
+      "probabilityA": 0.332875772134523,
+      "exitFlow": 0.0006863417982155113,
+      "gapUpper": 0.0030906622544652324,
+      "time90Retention": 48.5
+    },
+    {
+      "L": 6,
+      "x": 2,
+      "Z": 1333333,
+      "probabilityA": 0.399999099999775,
+      "exitFlow": 0.0000030000007500001877,
+      "gapUpper": 0.00001250001250005469,
+      "time90Retention": 13333.300000000001
+    },
+    {
+      "L": 7,
+      "x": 0.25,
+      "Z": 1.9989571571350098,
+      "probabilityA": 0.06244565693180796,
+      "exitFlow": 0.03126630292045761,
+      "gapUpper": 0.5340449866294273,
+      "time90Retention": 0.19972190856933594
+    },
+    {
+      "L": 7,
+      "x": 0.5,
+      "Z": 11.5,
+      "probabilityA": 0.21739130434782608,
+      "exitFlow": 0.021739130434782608,
+      "gapUpper": 0.12777777777777777,
+      "time90Retention": 1
+    },
+    {
+      "L": 7,
+      "x": 0.75,
+      "Z": 242.41629648208618,
+      "probabilityA": 0.29783430401495803,
+      "exitFlow": 0.00232038855540212,
+      "gapUpper": 0.011095487509485797,
+      "time90Retention": 12.83553581237793
+    },
+    {
+      "L": 7,
+      "x": 1,
+      "Z": 4373,
+      "probabilityA": 0.33318088268922935,
+      "exitFlow": 0.000228675966155957,
+      "gapUpper": 0.0010292773263362246,
+      "time90Retention": 145.70000000000002
+    },
+    {
+      "L": 7,
+      "x": 2,
+      "Z": 13333333,
+      "probabilityA": 0.39999990999999774,
+      "exitFlow": 3.0000000750000017e-7,
+      "gapUpper": 0.0000012500001250000547,
+      "time90Retention": 133333.30000000002
+    }
+  ],
+  "bitLarge": [
+    {
+      "L": 8,
+      "x": 0.5,
+      "p": 0.22115384615384615,
+      "log10GapUpper": -0.9521495199334808,
+      "log10Time90": 0.06069784035361173
+    },
+    {
+      "L": 8,
+      "x": 0.51,
+      "p": 0.22655076780216526,
+      "log10GapUpper": -0.9959427034931588,
+      "log10Time90": 0.10751089082289773
+    },
+    {
+      "L": 8,
+      "x": 0.75,
+      "p": 0.2988493921268244,
+      "log10GapUpper": -2.230373126895031,
+      "log10Time90": 1.3845618120055805
+    },
+    {
+      "L": 8,
+      "x": 1,
+      "p": 0.33328252419785076,
+      "log10GapUpper": -3.464721316218688,
+      "log10Time90": 2.6407794773448563
+    },
+    {
+      "L": 8,
+      "x": 2,
+      "p": 0.399999991,
+      "log10GapUpper": -6.903089982648998,
+      "log10Time90": 6.124938725750937
+    },
+    {
+      "L": 16,
+      "x": 0.5,
+      "p": 0.235,
+      "log10GapUpper": -1.2547292974253534,
+      "log10Time90": 0.3710678622717362
+    },
+    {
+      "L": 16,
+      "x": 0.51,
+      "p": 0.24059670971980218,
+      "log10GapUpper": -1.3530545758617842,
+      "log10Time90": 0.4725821013784718
+    },
+    {
+      "L": 16,
+      "x": 0.75,
+      "p": 0.2999925005381014,
+      "log10GapUpper": -4.417219764421338,
+      "log10Time90": 3.572117071610691
+    },
+    {
+      "L": 16,
+      "x": 1,
+      "p": 0.3333333255898089,
+      "log10GapUpper": -7.281757547314324,
+      "log10Time90": 6.457848801325552
+    },
+    {
+      "L": 16,
+      "x": 2,
+      "p": 0.3999999999999999,
+      "log10GapUpper": -14.903089986991946,
+      "log10Time90": 14.124938736608302
+    },
+    {
+      "L": 32,
+      "x": 0.5,
+      "p": 0.2423469387755102,
+      "log10GapUpper": -1.5561639919216212,
+      "log10Time90": 0.6766936096248666
+    },
+    {
+      "L": 32,
+      "x": 0.51,
+      "p": 0.24783436788036972,
+      "log10GapUpper": -1.7699301129235006,
+      "log10Time90": 0.8936166271258573
+    },
+    {
+      "L": 32,
+      "x": 0.75,
+      "p": 0.2999999996786359,
+      "log10GapUpper": -8.785258727912263,
+      "log10Time90": 7.940160687698625
+    },
+    {
+      "L": 32,
+      "x": 1,
+      "p": 0.33333333333333315,
+      "log10GapUpper": -14.915697632917833,
+      "log10Time90": 14.091788891973517
+    },
+    {
+      "L": 32,
+      "x": 2,
+      "p": 0.4,
+      "log10GapUpper": -30.903089986991944,
+      "log10Time90": 30.1249387366083
+    },
+    {
+      "L": 64,
+      "x": 0.5,
+      "p": 0.2461340206185567,
+      "log10GapUpper": -1.857297516407738,
+      "log10Time90": 0.9800033715837463
+    },
+    {
+      "L": 64,
+      "x": 0.51,
+      "p": 0.25117147919120086,
+      "log10GapUpper": -2.3252076735861364,
+      "log10Time90": 1.4508252964645343
+    },
+    {
+      "L": 64,
+      "x": 0.75,
+      "p": 0.3,
+      "log10GapUpper": -17.521299434749384,
+      "log10Time90": 16.67620139473513
+    },
+    {
+      "L": 64,
+      "x": 1,
+      "p": 0.3333333333333333,
+      "log10GapUpper": -30.18357778394703,
+      "log10Time90": 29.359669043002707
+    },
+    {
+      "L": 64,
+      "x": 2,
+      "p": 0.4,
+      "log10GapUpper": -62.903089986991944,
+      "log10Time90": 62.124938736608314
+    },
+    {
+      "L": 128,
+      "x": 0.5,
+      "p": 0.24805699481865284,
+      "log10GapUpper": -2.1583537020434975,
+      "log10Time90": 1.2821687783046416
+    },
+    {
+      "L": 128,
+      "x": 0.51,
+      "p": 0.25230572886591124,
+      "log10GapUpper": -3.2124890588005908,
+      "log10Time90": 2.3387650057243063
+    },
+    {
+      "L": 128,
+      "x": 0.75,
+      "p": 0.3,
+      "log10GapUpper": -34.99338084682859,
+      "log10Time90": 34.14828280681433
+    },
+    {
+      "L": 128,
+      "x": 1,
+      "p": 0.3333333333333333,
+      "log10GapUpper": -60.71933808600542,
+      "log10Time90": 59.8954293450611
+    },
+    {
+      "L": 128,
+      "x": 2,
+      "p": 0.4,
+      "log10GapUpper": -126.90308998699196,
+      "log10Time90": 126.12493873660831
+    },
+    {
+      "L": 256,
+      "x": 0.5,
+      "p": 0.24902597402597404,
+      "log10GapUpper": -2.459390284555175,
+      "log10Time90": 1.5837653682849997
+    },
+    {
+      "L": 256,
+      "x": 0.51,
+      "p": 0.25247156691722705,
+      "log10GapUpper": -4.87597608360832,
+      "log10Time90": 4.002348367419736
+    },
+    {
+      "L": 256,
+      "x": 0.75,
+      "p": 0.3,
+      "log10GapUpper": -69.93754367098701,
+      "log10Time90": 69.09244563097276
+    },
+    {
+      "L": 256,
+      "x": 1,
+      "p": 0.3333333333333333,
+      "log10GapUpper": -121.79085869012219,
+      "log10Time90": 120.96694994917789
+    },
+    {
+      "L": 256,
+      "x": 2,
+      "p": 0.4,
+      "log10GapUpper": -254.90308998699194,
+      "log10Time90": 254.1249387366083
+    },
+    {
+      "L": 1024,
+      "x": 0.5,
+      "p": 0.24975601821730645,
+      "log10GapUpper": -3.061452341118496,
+      "log10Time90": 2.1862498207790875
+    },
+    {
+      "L": 1024,
+      "x": 0.51,
+      "p": 0.25247524752475203,
+      "log10GapUpper": -14.799936846029473,
+      "log10Time90": 13.926311268182934
+    },
+    {
+      "L": 1024,
+      "x": 0.75,
+      "p": 0.3,
+      "log10GapUpper": -279.6025206159375,
+      "log10Time90": 278.7574225759233
+    },
+    {
+      "L": 1024,
+      "x": 1,
+      "p": 0.3333333333333333,
+      "log10GapUpper": -488.21998231482286,
+      "log10Time90": 487.3960735738785
+    },
+    {
+      "L": 1024,
+      "x": 2,
+      "p": 0.4,
+      "log10GapUpper": -1022.9030899869921,
+      "log10Time90": 1022.1249387366084
+    }
+  ],
+  "microChecks": 20520,
+  "microRows": [
+    {
+      "L": 1,
+      "b": 2,
+      "m": 1,
+      "x": 0.5,
+      "states": 10,
+      "directedTransitions": 24,
+      "macroStates": 5,
+      "meanDensity": 0.4,
+      "maxProjection": 1.1102230246251565e-16
+    },
+    {
+      "L": 2,
+      "b": 2,
+      "m": 1,
+      "x": 0.5,
+      "states": 64,
+      "directedTransitions": 216,
+      "macroStates": 17,
+      "meanDensity": 0.390625,
+      "maxProjection": 1.1102230246251565e-16
+    },
+    {
+      "L": 2,
+      "b": 4,
+      "m": 3,
+      "x": 0.75,
+      "states": 2188,
+      "directedTransitions": 18480,
+      "macroStates": 17,
+      "meanDensity": 0.5457038391224863,
+      "maxProjection": 1.1102230246251565e-16
+    },
+    {
+      "L": 3,
+      "b": 2,
+      "m": 1,
+      "x": 0.5,
+      "states": 352,
+      "directedTransitions": 1440,
+      "macroStates": 53,
+      "meanDensity": 0.3863636363636364,
+      "maxProjection": 1.1102230246251565e-16
+    },
+    {
+      "L": 2,
+      "b": 1,
+      "m": 2,
+      "x": 2,
+      "states": 133,
+      "directedTransitions": 360,
+      "macroStates": 17,
+      "meanDensity": 0.8195488721804511,
+      "maxProjection": 2.220446049250313e-16
+    }
+  ]
+}

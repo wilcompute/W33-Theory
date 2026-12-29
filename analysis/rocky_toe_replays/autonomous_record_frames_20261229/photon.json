@@ -1,0 +1,612 @@
+{
+  "heatKernelChecks": 636,
+  "heat": [
+    {
+      "a": 0.3,
+      "min": 6.572058479418669e-7,
+      "max": 4.576456164318845,
+      "neutralGapLowerOverU": 7.180292177448233e-8,
+      "singleLinkOverlap": 0.8607079764250578,
+      "bareWilsonPerLinkLower": 0.7408182206817179
+    },
+    {
+      "a": 0.5,
+      "min": 0.0003667078422722009,
+      "max": 3.5449077018110318,
+      "neutralGapLowerOverU": 0.00005172318620381234,
+      "singleLinkOverlap": 0.7788007830714049,
+      "bareWilsonPerLinkLower": 0.6065306597126334
+    },
+    {
+      "a": 1,
+      "min": 0.036054756335124914,
+      "max": 2.5066282880429056,
+      "neutralGapLowerOverU": 0.007191883317345649,
+      "singleLinkOverlap": 0.6065306597126334,
+      "bareWilsonPerLinkLower": 0.36787944117144233
+    },
+    {
+      "a": 2,
+      "min": 0.30062580086898444,
+      "max": 1.772637204826652,
+      "neutralGapLowerOverU": 0.08479620083862081,
+      "singleLinkOverlap": 0.36787944117144233,
+      "bareWilsonPerLinkLower": 0.1353352832366127
+    },
+    {
+      "a": 3,
+      "min": 0.5586944422138029,
+      "max": 1.451220566643868,
+      "neutralGapLowerOverU": 0.19249122258026388,
+      "singleLinkOverlap": 0.22313016014842982,
+      "bareWilsonPerLinkLower": 0.049787068367863944
+    },
+    {
+      "a": 4,
+      "min": 0.7300003283226455,
+      "max": 1.2713415221890152,
+      "neutralGapLowerOverU": 0.2870984371947987,
+      "singleLinkOverlap": 0.1353352832366127,
+      "bareWilsonPerLinkLower": 0.01831563888873418
+    }
+  ],
+  "pairs": 161312,
+  "enumCases": [
+    {
+      "L": 2,
+      "a": 0.3,
+      "paths": 4,
+      "replicaPairs": 16,
+      "Z": 0.0753456062561017,
+      "contact": 0.7557336829789214,
+      "dpUpdates": 32
+    },
+    {
+      "L": 2,
+      "a": 1,
+      "paths": 4,
+      "replicaPairs": 16,
+      "Z": 0.1623290015457914,
+      "contact": 1.4224691884551877,
+      "dpUpdates": 32
+    },
+    {
+      "L": 2,
+      "a": 2,
+      "paths": 4,
+      "replicaPairs": 16,
+      "Z": 0.8999710942678787,
+      "contact": 1.8958299876550313,
+      "dpUpdates": 32
+    },
+    {
+      "L": 2,
+      "a": 4,
+      "paths": 4,
+      "replicaPairs": 16,
+      "Z": 46.624343547527005,
+      "contact": 1.9979892478292067,
+      "dpUpdates": 32
+    },
+    {
+      "L": 4,
+      "a": 0.3,
+      "paths": 36,
+      "replicaPairs": 1296,
+      "Z": 0.025166715046963724,
+      "contact": 0.976001975004622,
+      "dpUpdates": 544
+    },
+    {
+      "L": 4,
+      "a": 1,
+      "paths": 36,
+      "replicaPairs": 1296,
+      "Z": 0.07632571956321368,
+      "contact": 2.312913004120546,
+      "dpUpdates": 544
+    },
+    {
+      "L": 4,
+      "a": 2,
+      "paths": 36,
+      "replicaPairs": 1296,
+      "Z": 1.8449375960010335,
+      "contact": 3.7431872711024914,
+      "dpUpdates": 544
+    },
+    {
+      "L": 4,
+      "a": 4,
+      "paths": 36,
+      "replicaPairs": 1296,
+      "Z": 4890.29757812204,
+      "contact": 3.9962554461567947,
+      "dpUpdates": 544
+    },
+    {
+      "L": 6,
+      "a": 0.3,
+      "paths": 400,
+      "replicaPairs": 160000,
+      "Z": 0.012541104564474331,
+      "contact": 1.1144833542514128,
+      "dpUpdates": 3136
+    },
+    {
+      "L": 6,
+      "a": 1,
+      "paths": 400,
+      "replicaPairs": 160000,
+      "Z": 0.04815677468303798,
+      "contact": 3.004184244334393,
+      "dpUpdates": 3136
+    },
+    {
+      "L": 6,
+      "a": 2,
+      "paths": 400,
+      "replicaPairs": 160000,
+      "Z": 4.667863357576006,
+      "contact": 5.586859345854408,
+      "dpUpdates": 3136
+    },
+    {
+      "L": 6,
+      "a": 4,
+      "paths": 400,
+      "replicaPairs": 160000,
+      "Z": 633263.8306221826,
+      "contact": 5.994483877300948,
+      "dpUpdates": 3136
+    }
+  ],
+  "limits": [
+    {
+      "a": 0.1,
+      "logGap": -116.71263442015402,
+      "lambdaMinusOne": 2.052801247411144e-51,
+      "freeEnergy": 2.052801247411144e-51,
+      "edgeContactDensity": 2.5774775134663548e-48,
+      "dressedEnergyPerLayerOverU": 1.2887387567331774e-48
+    },
+    {
+      "a": 0.2,
+      "logGap": -53.98537905912029,
+      "lambdaMinusOne": 3.5846583610660984e-24,
+      "freeEnergy": 3.5846583610660984e-24,
+      "edgeContactDensity": 1.1224072876416302e-21,
+      "dressedEnergyPerLayerOverU": 5.612036438208151e-22
+    },
+    {
+      "a": 0.3,
+      "logGap": -33.14581705243634,
+      "lambdaMinusOne": 4.02674896708114e-15,
+      "freeEnergy": 4.026748967081132e-15,
+      "edgeContactDensity": 5.580423273858103e-13,
+      "dressedEnergyPerLayerOverU": 2.7902116369290513e-13
+    },
+    {
+      "a": 0.5,
+      "logGap": -16.59839808654086,
+      "lambdaMinusOne": 6.185962779869378e-8,
+      "freeEnergy": 6.185962588538708e-8,
+      "edgeContactDensity": 0.000003045423872767744,
+      "dressedEnergyPerLayerOverU": 0.000001522711936383872
+    },
+    {
+      "a": 0.75,
+      "logGap": -8.479168105900094,
+      "lambdaMinusOne": 0.000207751458062888,
+      "freeEnergy": 0.000207729880717156,
+      "edgeContactDensity": 0.004422118105954354,
+      "dressedEnergyPerLayerOverU": 0.002211059052977177
+    },
+    {
+      "a": 1,
+      "logGap": -4.591256978990806,
+      "lambdaMinusOne": 0.010140104461076969,
+      "freeEnergy": 0.010089038521009742,
+      "edgeContactDensity": 0.11139823684006823,
+      "dressedEnergyPerLayerOverU": 0.05569911842003412
+    },
+    {
+      "a": 1.5,
+      "logGap": -1.384565594763794,
+      "lambdaMinusOne": 0.2504325653835335,
+      "freeEnergy": 0.22348954375874694,
+      "edgeContactDensity": 0.7135273477692486,
+      "dressedEnergyPerLayerOverU": 0.3567636738846243
+    },
+    {
+      "a": 2,
+      "logGap": -0.09769932988417054,
+      "lambdaMinusOne": 0.9069215469706091,
+      "freeEnergy": 0.6454901862705136,
+      "edgeContactDensity": 0.9250427306771939,
+      "dressedEnergyPerLayerOverU": 0.46252136533859695
+    },
+    {
+      "a": 3,
+      "logGap": 1.3959584030924668,
+      "lambdaMinusOne": 4.038843558468483,
+      "freeEnergy": 1.6171766030701578,
+      "edgeContactDensity": 0.9926497458504977,
+      "dressedEnergyPerLayerOverU": 0.49632487292524885
+    },
+    {
+      "a": 4,
+      "logGap": 2.5380919790391925,
+      "lambdaMinusOne": 12.655500958623009,
+      "freeEnergy": 2.6141424410797467,
+      "edgeContactDensity": 0.9991083279937161,
+      "dressedEnergyPerLayerOverU": 0.49955416399685804
+    }
+  ],
+  "finite": [
+    {
+      "a": 0.5,
+      "L": 8,
+      "lambdaMinusOne": 0.003510213544570373,
+      "density": 0.012265854358276899
+    },
+    {
+      "a": 0.5,
+      "L": 16,
+      "lambdaMinusOne": 0.0009756858361957832,
+      "density": 0.003799750676523801
+    },
+    {
+      "a": 0.5,
+      "L": 32,
+      "lambdaMinusOne": 0.0002741713824683245,
+      "density": 0.001200135562271061
+    },
+    {
+      "a": 0.5,
+      "L": 64,
+      "lambdaMinusOne": 0.00007819342392201278,
+      "density": 0.0003900475663819709
+    },
+    {
+      "a": 0.5,
+      "L": 128,
+      "lambdaMinusOne": 0.000022741495274036794,
+      "density": 0.0001317105710975323
+    },
+    {
+      "a": 0.5,
+      "L": 256,
+      "lambdaMinusOne": 0.000006791490950508461,
+      "density": 0.00004683268135631966
+    },
+    {
+      "a": 1,
+      "L": 8,
+      "lambdaMinusOne": 0.022313555115426986,
+      "density": 0.10104843862886762
+    },
+    {
+      "a": 1,
+      "L": 16,
+      "lambdaMinusOne": 0.012140207037529827,
+      "density": 0.0950679280276204
+    },
+    {
+      "a": 1,
+      "L": 32,
+      "lambdaMinusOne": 0.010202695811805995,
+      "density": 0.10966488970188921
+    },
+    {
+      "a": 1,
+      "L": 64,
+      "lambdaMinusOne": 0.010140173640770467,
+      "density": 0.1113938904794682
+    },
+    {
+      "a": 1,
+      "L": 128,
+      "lambdaMinusOne": 0.010140104461203059,
+      "density": 0.11139823683621126
+    },
+    {
+      "a": 1,
+      "L": 256,
+      "lambdaMinusOne": 0.01014010446107827,
+      "density": 0.11139823685304337
+    },
+    {
+      "a": 2,
+      "L": 8,
+      "lambdaMinusOne": 0.9069231209238762,
+      "density": 0.9250341399445715
+    },
+    {
+      "a": 2,
+      "L": 16,
+      "lambdaMinusOne": 0.9069215469720566,
+      "density": 0.9250427306811679
+    },
+    {
+      "a": 2,
+      "L": 32,
+      "lambdaMinusOne": 0.9069215469706053,
+      "density": 0.9250427306971819
+    },
+    {
+      "a": 2,
+      "L": 64,
+      "lambdaMinusOne": 0.906921546970604,
+      "density": 0.9250427306971819
+    },
+    {
+      "a": 2,
+      "L": 128,
+      "lambdaMinusOne": 0.9069215469706124,
+      "density": 0.925042730697195
+    },
+    {
+      "a": 2,
+      "L": 256,
+      "lambdaMinusOne": 0.9069215469706129,
+      "density": 0.9250427306971639
+    },
+    {
+      "a": 4,
+      "L": 8,
+      "lambdaMinusOne": 12.6555009586232,
+      "density": 0.9991083275997786
+    },
+    {
+      "a": 4,
+      "L": 16,
+      "lambdaMinusOne": 12.655500958623009,
+      "density": 0.9991083275998869
+    },
+    {
+      "a": 4,
+      "L": 32,
+      "lambdaMinusOne": 12.655500958622994,
+      "density": 0.9991083275998853
+    },
+    {
+      "a": 4,
+      "L": 64,
+      "lambdaMinusOne": 12.655500958622977,
+      "density": 0.9991083275998859
+    },
+    {
+      "a": 4,
+      "L": 128,
+      "lambdaMinusOne": 12.655500958623012,
+      "density": 0.9991083275998843
+    },
+    {
+      "a": 4,
+      "L": 256,
+      "lambdaMinusOne": 12.655500958623069,
+      "density": 0.9991083275999122
+    }
+  ],
+  "bridge": [
+    {
+      "a": 0.5,
+      "L": 8,
+      "coherentNorm": 0.032715772592079376,
+      "minusLogNormPerLayer": 0.42748724688789286,
+      "contactDensity": 0.20506306338643665,
+      "energyPerLayerOverU": 0.10253153169321833,
+      "updates": 11328
+    },
+    {
+      "a": 1,
+      "L": 8,
+      "coherentNorm": 0.002088216958967369,
+      "minusLogNormPerLayer": 0.7714305883510423,
+      "contactDensity": 0.44892369454812886,
+      "energyPerLayerOverU": 0.22446184727406443,
+      "updates": 11328
+    },
+    {
+      "a": 2,
+      "L": 8,
+      "coherentNorm": 0.0002618921844642431,
+      "minusLogNormPerLayer": 1.0309472060718727,
+      "contactDensity": 0.92904693485773,
+      "energyPerLayerOverU": 0.464523467428865,
+      "updates": 11328
+    },
+    {
+      "a": 4,
+      "L": 8,
+      "coherentNorm": 0.00020481362056372915,
+      "minusLogNormPerLayer": 1.0616762700439446,
+      "contactDensity": 0.9990882508967529,
+      "energyPerLayerOverU": 0.49954412544837645,
+      "updates": 11328
+    },
+    {
+      "a": 0.5,
+      "L": 12,
+      "coherentNorm": 0.004742422535805814,
+      "minusLogNormPerLayer": 0.4459339325275422,
+      "contactDensity": 0.15578313979993116,
+      "energyPerLayerOverU": 0.07789156989996558,
+      "updates": 72800
+    },
+    {
+      "a": 1,
+      "L": 12,
+      "coherentNorm": 0.000052926149311191606,
+      "minusLogNormPerLayer": 0.8205510854443614,
+      "contactDensity": 0.38258543825635655,
+      "energyPerLayerOverU": 0.19129271912817827,
+      "updates": 72800
+    },
+    {
+      "a": 2,
+      "L": 12,
+      "coherentNorm": 0.000001708535686672137,
+      "minusLogNormPerLayer": 1.1066561564906447,
+      "contactDensity": 0.9273093759064803,
+      "energyPerLayerOverU": 0.46365468795324016,
+      "updates": 72800
+    },
+    {
+      "a": 4,
+      "L": 12,
+      "coherentNorm": 0.0000011775202200631857,
+      "minusLogNormPerLayer": 1.1376749865979245,
+      "contactDensity": 0.9990953761043825,
+      "energyPerLayerOverU": 0.49954768805219124,
+      "updates": 72800
+    },
+    {
+      "a": 0.5,
+      "L": 16,
+      "coherentNorm": 0.0006740292343011166,
+      "minusLogNormPerLayer": 0.45638981710366283,
+      "contactDensity": 0.127389174022655,
+      "energyPerLayerOverU": 0.0636945870113275,
+      "updates": 280704
+    },
+    {
+      "a": 1,
+      "L": 16,
+      "coherentNorm": 0.0000012509112231526191,
+      "minusLogNormPerLayer": 0.8494773933564846,
+      "contactDensity": 0.3408469515118155,
+      "energyPerLayerOverU": 0.17042347575590774,
+      "updates": 280704
+    },
+    {
+      "a": 2,
+      "L": 16,
+      "coherentNorm": 1.0004959283055195e-8,
+      "minusLogNormPerLayer": 1.1512615586611654,
+      "contactDensity": 0.9266043810115863,
+      "energyPerLayerOverU": 0.46330219050579313,
+      "updates": 280704
+    },
+    {
+      "a": 4,
+      "L": 16,
+      "coherentNorm": 6.080136946107646e-9,
+      "minusLogNormPerLayer": 1.182389913574446,
+      "contactDensity": 0.999098769903981,
+      "energyPerLayerOverU": 0.4995493849519905,
+      "updates": 280704
+    },
+    {
+      "a": 0.5,
+      "L": 24,
+      "coherentNorm": 0.00001323000731711955,
+      "minusLogNormPerLayer": 0.4680426261153043,
+      "contactDensity": 0.09519685333824413,
+      "energyPerLayerOverU": 0.04759842666912206,
+      "updates": 1942720
+    },
+    {
+      "a": 1,
+      "L": 24,
+      "coherentNorm": 6.267144797146581e-10,
+      "minusLogNormPerLayer": 0.8829387522610898,
+      "contactDensity": 0.2897371853823006,
+      "energyPerLayerOverU": 0.1448685926911503,
+      "updates": 1942720
+    },
+    {
+      "a": 2,
+      "L": 24,
+      "coherentNorm": 2.923535076858448e-13,
+      "minusLogNormPerLayer": 1.2025338617549868,
+      "contactDensity": 0.9260015467172495,
+      "energyPerLayerOverU": 0.4630007733586248,
+      "updates": 1942720
+    },
+    {
+      "a": 4,
+      "L": 24,
+      "coherentNorm": 1.3820505764745424e-13,
+      "minusLogNormPerLayer": 1.2337515786527518,
+      "contactDensity": 0.99910205696119,
+      "energyPerLayerOverU": 0.499551028480595,
+      "updates": 1942720
+    },
+    {
+      "a": 0.5,
+      "L": 32,
+      "coherentNorm": 2.5455672277523377e-7,
+      "minusLogNormPerLayer": 0.47449194207861645,
+      "contactDensity": 0.0770542637719375,
+      "energyPerLayerOverU": 0.03852713188596875,
+      "updates": 7803136
+    },
+    {
+      "a": 1,
+      "L": 32,
+      "coherentNorm": 2.8968456787042877e-13,
+      "minusLogNormPerLayer": 0.9021869925281364,
+      "contactDensity": 0.25877165716318434,
+      "energyPerLayerOverU": 0.12938582858159217,
+      "updates": 7803136
+    },
+    {
+      "a": 2,
+      "L": 32,
+      "coherentNorm": 7.63158845251416e-18,
+      "minusLogNormPerLayer": 1.2316948645355503,
+      "contactDensity": 0.9257336479351734,
+      "energyPerLayerOverU": 0.4628668239675867,
+      "updates": 7803136
+    },
+    {
+      "a": 4,
+      "L": 32,
+      "coherentNorm": 2.806981792287354e-18,
+      "minusLogNormPerLayer": 1.262950683221009,
+      "contactDensity": 0.9991036617849971,
+      "energyPerLayerOverU": 0.49955183089249855,
+      "updates": 7803136
+    }
+  ],
+  "critical": [
+    {
+      "transverseDimension": 3,
+      "spaceDimension": 4,
+      "N": 200000,
+      "Glower": 1.3932039281798492,
+      "Gupper": 1.3932039311915998,
+      "aCriticalLower": 1.908380360546938,
+      "aCriticalUpper": 1.9083803623880515
+    },
+    {
+      "transverseDimension": 4,
+      "spaceDimension": 5,
+      "N": 200000,
+      "Glower": 1.118636387162295,
+      "Gupper": 1.1186363871660945,
+      "aCriticalLower": 2.728057285180043,
+      "aCriticalUpper": 2.728057285183217
+    },
+    {
+      "transverseDimension": 5,
+      "spaceDimension": 6,
+      "N": 200000,
+      "Glower": 1.0468255498335446,
+      "Gupper": 1.0468255498335495,
+      "aCriticalLower": 3.452163212819465,
+      "aCriticalUpper": 3.4521632128194693
+    },
+    {
+      "transverseDimension": 6,
+      "spaceDimension": 7,
+      "N": 200000,
+      "Glower": 1.0204607770646945,
+      "Gupper": 1.0204607770646945,
+      "aCriticalLower": 4.154447734036374,
+      "aCriticalUpper": 4.154447734036374
+    }
+  ]
+}

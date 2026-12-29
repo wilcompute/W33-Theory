@@ -1,0 +1,360 @@
+{
+  "guardChecks": 3306,
+  "models": [
+    {
+      "N": 2,
+      "dimension": 4,
+      "columnProjectionResidual": 2.220446049250313e-16,
+      "hermiticityDefect": 2.220446049250313e-16,
+      "penaltyGap": 3.9999999999999996,
+      "lowerBound": 1.9999999999999998,
+      "cases": [
+        {
+          "J": 2,
+          "T": 4.442882938158366,
+          "F": 0.9890607483671655,
+          "leakage": 0.00010195930674694598,
+          "eigenResidual": 2.6645352591003757e-15,
+          "sweeps": 4,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 10,
+          "T": 4.442882938158366,
+          "F": 0.9995661426127249,
+          "leakage": 9.384561294734084e-8,
+          "eigenResidual": 2.748264843387674e-13,
+          "sweeps": 4,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 50,
+          "T": 4.442882938158366,
+          "F": 0.9999826510047397,
+          "leakage": 2.4771074080831568e-11,
+          "eigenResidual": 9.831024883055761e-14,
+          "sweeps": 4,
+          "rigorousInfidelityBound": 0.15636538713815737
+        },
+        {
+          "J": 200,
+          "T": 4.442882938158366,
+          "F": 0.9999989156921003,
+          "leakage": 5.605516051332415e-13,
+          "eigenResidual": 1.7053025658242404e-13,
+          "sweeps": 4,
+          "rigorousInfidelityBound": 0.009772836696134836
+        },
+        {
+          "J": 1000,
+          "T": 4.442882938158366,
+          "F": 0.9999999566277148,
+          "leakage": -2.220446049250313e-16,
+          "eigenResidual": 7.320888858154909e-13,
+          "sweeps": 4,
+          "rigorousInfidelityBound": 0.0003909134678453933
+        }
+      ]
+    },
+    {
+      "N": 3,
+      "dimension": 10,
+      "columnProjectionResidual": 1.13984921680578e-15,
+      "hermiticityDefect": 8.881784197001252e-16,
+      "penaltyGap": 1.9999999999999998,
+      "lowerBound": 0.9999999999999998,
+      "cases": [
+        {
+          "J": 2,
+          "T": 8.16209713905398,
+          "F": 0.938776227261535,
+          "leakage": 0.00041687061990702823,
+          "eigenResidual": 4.878319970202938e-13,
+          "sweeps": 6,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 10,
+          "T": 8.16209713905398,
+          "F": 0.9974328920538121,
+          "leakage": 5.217919721856035e-7,
+          "eigenResidual": 6.041833700010102e-13,
+          "sweeps": 6,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 50,
+          "T": 8.16209713905398,
+          "F": 0.9998971236743458,
+          "leakage": 9.400521472358037e-10,
+          "eigenResidual": 1.5631940186722204e-13,
+          "sweeps": 6,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 200,
+          "T": 8.16209713905398,
+          "F": 0.999993569760199,
+          "leakage": 3.828160011210002e-12,
+          "eigenResidual": 4.606454107047853e-13,
+          "sweeps": 6,
+          "rigorousInfidelityBound": 0.12005108295425151
+        },
+        {
+          "J": 1000,
+          "T": 8.16209713905398,
+          "F": 0.9999997427892086,
+          "leakage": 1.2212453270876722e-15,
+          "eigenResidual": 3.865352482534945e-12,
+          "sweeps": 6,
+          "rigorousInfidelityBound": 0.00480204331817006
+        }
+      ]
+    },
+    {
+      "N": 4,
+      "dimension": 34,
+      "columnProjectionResidual": 3.1522106553012055e-15,
+      "hermiticityDefect": 1.3322676295501878e-15,
+      "penaltyGap": 1.1715728752538113,
+      "lowerBound": 0.5857864376269049,
+      "cases": [
+        {
+          "J": 2,
+          "T": 12.566370614359172,
+          "F": 0.8451936279944328,
+          "leakage": 0.001951416477462553,
+          "eigenResidual": 7.083222897108499e-13,
+          "sweeps": 8,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 10,
+          "T": 12.566370614359172,
+          "F": 0.9929138257405267,
+          "leakage": 0.000003811526928743092,
+          "eigenResidual": 7.814859870336477e-13,
+          "sweeps": 8,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 50,
+          "T": 12.566370614359172,
+          "F": 0.9997149300599425,
+          "leakage": 6.158051846227863e-9,
+          "eigenResidual": 6.821210263296962e-13,
+          "sweeps": 8,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 200,
+          "T": 12.566370614359172,
+          "F": 0.9999821791460876,
+          "leakage": 2.4046875601868578e-11,
+          "eigenResidual": 1.2505552149377763e-12,
+          "sweeps": 8,
+          "rigorousInfidelityBound": 0.7960700817269671
+        },
+        {
+          "J": 1000,
+          "T": 12.566370614359172,
+          "F": 0.9999992871556621,
+          "leakage": 1.9317880628477724e-14,
+          "eigenResidual": 6.366462912410498e-12,
+          "sweeps": 8,
+          "rigorousInfidelityBound": 0.03184280326907867
+        }
+      ]
+    },
+    {
+      "N": 5,
+      "dimension": 154,
+      "columnProjectionResidual": 1.0124088264301248e-14,
+      "hermiticityDefect": 3.219646771412954e-15,
+      "penaltyGap": 0.7639320225002121,
+      "lowerBound": 0.3819660112501051,
+      "cases": [
+        {
+          "J": 2,
+          "T": 17.562036827601816,
+          "F": 0.7144593680888637,
+          "leakage": 0.0076514437586143735,
+          "eigenResidual": 9.880984919163893e-13,
+          "sweeps": 9,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 10,
+          "T": 17.562036827601816,
+          "F": 0.9853463562520757,
+          "leakage": 0.000016666582741353686,
+          "eigenResidual": 9.697312397527469e-13,
+          "sweeps": 10,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 50,
+          "T": 17.562036827601816,
+          "F": 0.9994071070272609,
+          "leakage": 2.7057575180400306e-8,
+          "eigenResidual": 1.3073986337985843e-12,
+          "sweeps": 11,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 200,
+          "T": 17.562036827601816,
+          "F": 0.9999629275199613,
+          "leakage": 1.056523757370087e-10,
+          "eigenResidual": 2.7284841053187847e-12,
+          "sweeps": 11,
+          "rigorousInfidelityBound": 1
+        },
+        {
+          "J": 1000,
+          "T": 17.562036827601816,
+          "F": 0.9999985170581828,
+          "leakage": 3.8413716652030416e-14,
+          "eigenResidual": 1.375610736431554e-11,
+          "sweeps": 11,
+          "rigorousInfidelityBound": 0.1431080229283768
+        }
+      ]
+    }
+  ],
+  "sparseChecks": [
+    {
+      "N": 3,
+      "J": 50,
+      "d": 10,
+      "order": 2045,
+      "tailBound": 4.9134272047463016e-79,
+      "norm": 0.999999999999991,
+      "F": 0.9998971236743349,
+      "leakage": 9.400636935552598e-10,
+      "T": 8.16209713905398,
+      "denseDifference": 1.0880185641326534e-14
+    },
+    {
+      "N": 4,
+      "J": 50,
+      "d": 34,
+      "order": 4285,
+      "tailBound": 7.217343251389736e-72,
+      "norm": 0.9999999999999756,
+      "F": 0.9997149300599025,
+      "leakage": 6.158089260743793e-9,
+      "T": 12.566370614359172,
+      "denseDifference": 3.9968028886505635e-14
+    },
+    {
+      "N": 5,
+      "J": 50,
+      "d": 154,
+      "order": 7640,
+      "tailBound": 6.338640635430431e-68,
+      "norm": 0.9999999999999987,
+      "F": 0.9994071070271862,
+      "leakage": 2.7057675655584035e-8,
+      "T": 17.562036827601816,
+      "denseDifference": 7.471800955727304e-14
+    }
+  ],
+  "actual6": [
+    {
+      "N": 6,
+      "J": 10,
+      "d": 874,
+      "order": 2788,
+      "tailBound": 9.525124710641168e-76,
+      "norm": 0.9999999999999883,
+      "F": 0.9741188007641717,
+      "leakage": 0.000053124345602673095,
+      "T": 23.085896942913553
+    },
+    {
+      "N": 6,
+      "J": 50,
+      "d": 874,
+      "order": 12255,
+      "tailBound": 3.3804202036104735e-65,
+      "norm": 1.0000000000000127,
+      "F": 0.9989447653874568,
+      "leakage": 8.704119680569278e-8,
+      "T": 23.085896942913553
+    },
+    {
+      "N": 6,
+      "J": 200,
+      "d": 874,
+      "order": 47216,
+      "tailBound": 8.950163742231309e-60,
+      "norm": 0.9999999999999375,
+      "F": 0.9999339980133577,
+      "leakage": 3.4037905827233317e-10,
+      "T": 23.085896942913553
+    }
+  ],
+  "retention": [
+    {
+      "N": 2,
+      "average": 0.375,
+      "scaledAverage": 0.9399856029866251,
+      "fractionalWindowAt99Percent": 0.045110073059418165
+    },
+    {
+      "N": 3,
+      "average": 0.3125,
+      "scaledAverage": 0.959368788699833,
+      "fractionalWindowAt99Percent": 0.03683736282978262
+    },
+    {
+      "N": 4,
+      "average": 0.2734375,
+      "scaledAverage": 0.969310699713954,
+      "fractionalWindowAt99Percent": 0.03190431888863005
+    },
+    {
+      "N": 5,
+      "average": 0.24609375,
+      "scaledAverage": 0.9753500771452293,
+      "fractionalWindowAt99Percent": 0.028537285428060954
+    },
+    {
+      "N": 6,
+      "average": 0.2255859375,
+      "scaledAverage": 0.9794056043142176,
+      "fractionalWindowAt99Percent": 0.026051585597074718
+    },
+    {
+      "N": 10,
+      "average": 0.17619705200195312,
+      "scaledAverage": 0.9875829288261564,
+      "fractionalWindowAt99Percent": 0.020180598238520357
+    },
+    {
+      "N": 20,
+      "average": 0.12537068761957926,
+      "scaledAverage": 0.9937701371246289,
+      "fractionalWindowAt99Percent": 0.014270435459813543
+    },
+    {
+      "N": 50,
+      "average": 0.07958923738717881,
+      "scaledAverage": 0.9975031639551057,
+      "fractionalWindowAt99Percent": 0.00902564262774619
+    },
+    {
+      "N": 100,
+      "average": 0.056348479009256436,
+      "scaledAverage": 0.9987507861262521,
+      "fractionalWindowAt99Percent": 0.006382146558956742
+    },
+    {
+      "N": 1000,
+      "average": 0.017839011145854306,
+      "scaledAverage": 0.9998750078173814,
+      "fractionalWindowAt99Percent": 0.0020182271616040314
+    }
+  ]
+}
