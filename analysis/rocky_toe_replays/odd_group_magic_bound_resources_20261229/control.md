@@ -1,0 +1,42 @@
+# Repeated noisy syndrome extraction for the protected digit processor
+
+Context: checked master 349638c8 (Pass 13127 reserved), 167a88f3 (Life v0.23 parallel matter/light/records), 1dd4ddd9 (Life v0.22); this continues the protected no-bare-bus digit processor and mixed-code verified resource teleport of dec29l. It replaces the previous assumption of perfect syndrome readout by explicit cat fault and adaptive full-syndrome analysis. It does not claim general hardware thresholds.
+
+## 1. Exact two-fault cat preparation/verification for actual outer checks
+
+The concatenated nine-qutrit code V9 has four X and four Z stabilizer generators. Its support weights are six (outer check) and three (inner checks). For length n=3 or6 cat, initialize all qudits, Fourier first, SUM from root to every other site. Verify adjacent differences using a fresh target per pair: SUM from left, inverse SUM from right, computational readout. Reject any nonzero verification outcome before data coupling. Compare one or two complete verification rounds.
+
+Using exact Pauli propagation over F3, compile a linear fault signature for each nonidentity Pauli after every initialization, Fourier, SUM and verification readout location. For two distinct fault locations, add the two signatures; verification record and residual cat Pauli are exactly linear. The accepted cat X spread is its minimum weight modulo uniform X (the GHZ stabilizer). This is the relevant spread through a transversal controlled-P measurement of one stabilizer (uniform X induces the measured Pauli, scalar in projected eigenspace). All pairs were executed in the standalone replay.
+
+| Cat length | Verification rounds | Distinct-location two-fault assignments | Accepted | Max nonuniform X spread |
+|---|---:|---:|---:|---:|
+|3|1|128,512|17,632|2|
+|6|1|843,904|54,298|2|
+|3|2|369,024|25,134|2|
+|6|2|2,374,464|91,398|2|
+
+For the actual length-six cat and **one** verification round, accepted spread histogram at weights 0,1,2 is (21,808,26,010,6,480). No >2 witness exists in the enumerated fault model. Thus one round already confines two faults here; the two-round variant gives a general simpler structural argument (if a preparation fault occurs, one of the following rounds is fault-free, and remaining faults add at most one site each), at greater circuit cost. These are not acceptance probabilities: assignments have different physical fault weights and locations. Both models omit idle noise unless it is represented by an equivalent local Pauli at a listed location. Phase faults can remain accepted and corrupt the measured syndrome trit; repeated full syndromes are still needed.
+
+Each cat site couples to only one data site via a control-P. A single fault in coupling itself damages at most that one data site; a cat readout fault changes the syndrome but not data. Thus accepted faults during any check induce at most as many data-site Pauli errors modulo stabilizer as faults, for up to two in the stated model. The verification rejection does not touch data. Cat phase and data timing faults may arbitrarily corrupt the current check's trit and produce a changing syndrome across the rest of a round.
+
+## 2. Adaptive full-syndrome verification, not per-trit vote
+
+Use all eight checks in fixed order; accumulate the complete 8-trit syndrome. Do not vote each coordinate independently: a data error can change the actual syndrome halfway through a round, so hybrid majority syndromes may not correspond to any consistent state. Instead require k consecutive identical **complete** syndrome records, with k=t+1 for t possible faults, then look up the syndrome in the exact weight-one decoder. Apply a Pauli frame correction if represented; flag and retain the block otherwise. Classical record/Pauli-frame controller assumed reliable; no physical correction pulse is added. Each sequential check may have an arbitrary syndrome offset together with a data Pauli, which overapproximates the actual reduced error signatures of a faulty verified cat/coupling/readout gadget.
+
+Proof for clean input, t≤2: among k equal full records at least one is a completely fault-free round, because each fault affects at most one round. The data Pauli at that clean round has weight ≤t modulo stabilizers. If its syndrome has a weight≤1 representative, the difference has weight ≤3 and cannot be nontrivial logical in distance four. Hence the recovery frame would correct that clean-round state exactly; following faults contribute at most t residual errors. Unknown weight-two syndromes are flagged, not guessed. Between faulty rounds the clean syndrome is constant; at most t clean rounds can appear in each of the t preceding clean segments without termination, plus t faulty rounds and t+1 final clean rounds, giving at most (t+1)^2 total. With t=1, residual ≤1, with t=2 residual ≤2 (not necessarily corrected). For a single inherited error and zero faults, exactly two agreeing records then correction suffice. With an inherited error and one fault, the total-error version can instead flag an unrepresented syndrome. This is stronger than assuming ideal recovery each round but does not guarantee correction of two arbitrary data faults.
+
+Replay:
+- 7,008 exact single-fault check-level combinations: 4 possible round positions, 8 check positions, all 73 weight≤1 errors including identity, all three trit offsets. Stop after two matching rounds; all residual weights ≤1, maximum rounds 4.
+- Three matching rounds for t=2: all 18,432 same-check distinct-site nontrivial Pauli error pairs across eight checks at round one, plus 20,000 reproducible pseudo-random separated/timed two-event assignments with all trit offsets. Total 38,432; 22,905 flagged and 15,527 passed, maximum 9 rounds, maximum residual weight modulo stabilizers 2. These counts are not noise failure rates: the deterministic test oversamples hard two-data-fault patterns. The proof above covers arbitrary ordering of reduced fault signatures, not merely the sampled cases.
+- Stable syndrome records can be exported as reversible logs; they cannot simply be erased for free. Adaptive retry/preparation and the external reliable controller are supplied.
+
+## 3. Sharp correlated-fault obstruction
+
+Exhaust all 2,304 distinct weight-two Pauli patterns on the nine data sites. 2,232 yield syndromes absent from the exact 73-entry weight≤1 dictionary and are flagged; 72 yield degenerate stabilizer-equivalent single-error syndromes. Among comparisons against the first weight-two representative for each syndrome, 336 are logically inequivalent, giving a concrete same-syndrome ambiguity. Example (zero-indexed): Z on sites 1 and 3 versus Z on sites 0 and 4, both syndrome 00000110 in our row convention, differ by logical Z². Thus even indefinitely repeated faultless syndrome measurements cannot uniquely recover arbitrary two-site faults. A common bus/control error acting at all aligned sites, or a bad logical magic resource, is not reduced to independent single-site faults by repetition. Verified-cat spread plus repeated syndrome readout protects against the stipulated local fault family, not such correlated logical operators.
+
+The code remains distance four: one arbitrary unknown Pauli correctable, two unknown cannot generally be corrected, three known erasures can be. Escalating flags to a larger outer code or replacing offline flagged magic resources is required. The full protected gate sequence can use this adaptive extraction rather than an ideal syndrome oracle, but an end-to-end noisy magic verification / syndrome preparation / decoder / leakage threshold is still not established. The raw phase-only and coherent RM8 bounds are unchanged and must not be confused with general syndrome-circuit reliability.
+
+## 4. Verification and literature
+
+Standalone dec29m_control.mjs executed in V8, dependency-free. Complete counts and explicit two-site ambiguity in dec29m_control.json. Primary context: DiVincenzo and Shor https://arxiv.org/abs/quant-ph/9605031; Chao and Reichardt https://arxiv.org/abs/1912.09549; fault-tolerant cat preparation https://arxiv.org/abs/2108.02184. Repeated complete syndrome extraction is established Shor-style technique; the project-specific work is the exact qutrit cat pair census, decoder ambiguity, and combining those with the protected radix architecture under the specified location model. No claim of new physical TOE or autonomous error controller.
+

@@ -1,0 +1,103 @@
+\section{Magic, entanglement and the costs of a record}\label{sec:magicrecords}
+
+\emph{A technical section. In plain words: a protected memory may lose a whole share and still preserve a measure of how nonclassical its content was. We show that two different measures, ordinarily studied separately, are exactly equal in this encoding. Yet even those measures can both vanish while the remaining pair is still quantum entangled. We then ask which physical resources can maintain this information under actual exchange.}
+
+\subsection{A full classification of the odd-order group-label memories}
+
+The previous section on local factors left the higher ternary exponents open. For $k=3^s$ copies now use cyclic shifts $(p_a,p_+,p_-)=(4,3,6)$ and identity on the reference. Put $T$ for cyclic shift, $L=T-1$, $S_3=1+T+T^2$. The first matching equation gives $a=T^{-3}S_3j+\text{constant}$; the second reduces to
+\[
+ (T^3-1)(T-1)^2(T+1)j=0.
+\]
+Because $k$ is odd and the alphabet group $G$ has odd order $n$, $T+1$ is invertible. Thus $L^2j$ is a three-periodic vector, determined by $(h_0,h_1,h_2)$. Write $q=k/3$, $H=h_0+h_1+h_2$, $V=h_1+2h_2$. Solvability of the second cyclic difference is equivalent to vanishing sum and weighted sum belonging to $kG$, hence $qH=0$, $qV\in kG$. There are $n|G[q]|^2|kG|$ choices of $h$, $n|G[k]|$ preimages per choice, and $n$ integration constants for $a$. The resulting contraction is
+\[
+ I_s=\frac{|G[3^{s-1}]|^2}{n^{2\,3^s-4}}.
+\]
+Successive ratios now read the whole ternary exponent profile. Together with the $p\ge5$ witnesses of Section~\ref{sec:localfactors}, these classify the specified perfect tensors for \emph{all} finite abelian groups of odd order: local unitary equivalence holds precisely for isomorphic groups. The critical-state filtering argument also covers invertible local filters and successful unassisted local Kraus branches. Even equal-rank groups $C_{27}\times C_3$ and $C_9^2$ differ by a factor of nine at 27 copies. Exact modular checks through 243 copies and all exponent partitions through total exponent ten agree. This is not a classification of arbitrary perfect tensors. \C{L221}
+
+\subsection{The pair that survives erasure}
+
+For an arbitrary logical density operator $\rho$ in the group alphabet, use the native code
+\[
+ V|j\rangle=n^{-1/2}\sum_a|a+j,a-j,a\rangle.
+\]
+Discard the third share. The pair density operator is $R(\rho)=n^{-1}\sum_{a,j,k}\rho_{jk}|a+j,a-j\rangle\langle a+k,a-k|$. Partial transpose on the second share preserves the difference label $s=j+k$. In the block $|x,x-s\rangle$ its entries are
+\[
+ R(\rho)^{T_2}_s[x,y]=\frac1n\rho_{(s+x-y)/2,(s-x+y)/2}.
+\]
+These matrices are circulant. Their fixed eigenvectors are the maximally entangled character states $n^{-1/2}\sum_x\overline{\chi(x)}|x,x-s\rangle$. The corresponding eigenvalues are precisely the normalized odd-group discrete Wigner function~\cite{grosshudson}
+\[
+ W_\rho(s/2,\chi)=\frac1n\sum_d\chi(d)\rho_{s/2+d/2,s/2-d/2}.
+\]
+In particular, with the same logarithm on both sides,
+\[
+ \boxed{E_N(R(\rho))=\log\|R(\rho)^{T_2}\|_1
+ =\log\sum_{x,\chi}|W_\rho(x,\chi)|=\operatorname{mana}(\rho).}
+\]
+This is an operator identity for the specified two surviving shares of the three-share code, valid for arbitrary mixed inputs. It is not an assertion about arbitrary entanglement measures or two temporal points of an unencoded single photon. A Wigner entry can be measured by a physical pair observable: $n(|b\rangle\langle b|)^{T_2}$ is a Hermitian involution locally conjugate to SWAP, so its two outcomes have mean $nW$. No unphysical partial-transpose operation is required in the laboratory. Fifty-four pure and mixed spectra, covering six group alphabets, agree with explicit diagonalization and character eigenvectors below $10^{-12}$. \C{L222}
+
+For a pure input, positivity requires $|\psi(x+y)\psi(x-y)|\le |\psi(x)|^2$. The midpoint-closed support is a coset of a subgroup $H$, its amplitudes have constant modulus by finite cyclic concavity, and equality in the character transform forces its phase to be quadratic up to a character. Such a pure state gives a separable pair: remove the corresponding local half-phases and Fourier-transform within $H$ to obtain a product-character mixture. The number of pure logical rays giving PPT pairs is therefore
+\[
+ n\sum_{H\le G}\prod_{i\le j}\gcd(d_i,d_j),
+\]
+where $d_i$ are the cyclic factors of $H$. This is another local-unitary invariant of the encoded state space. For $n=9$ the cyclic and split counts are 117 and 360; at $n=27$ the cyclic, mixed and fully split counts are 1,080, 3,996 and 30,240. All enumerated rays are distinct and Wigner-positive. \C{L223}
+
+\paragraph{Zero mana can conceal bound entanglement.}
+The mixed-state conclusion is strictly subtler. Take the exact rational logical state
+\[
+ \rho=\frac1{100}
+ \begin{pmatrix}53&22&20\\22&24&4+13i\\20&4-13i&23\end{pmatrix}.
+\]
+The integer matrix has leading principal minors $53,788,2239$, so it is positive definite. Its Wigner array is
+\[
+ 300W=\begin{pmatrix}61&49+13\sqrt3&49-13\sqrt3\\64&4&4\\67&1&1\end{pmatrix}.
+\]
+The minimum is $1/300$; mana and pair negativity are exactly zero. But expand the pair in Hilbert--Schmidt normalized Weyl operators. Its realignment singular values are $|\operatorname{Tr}(\rho W_v)|/3$. The four independent nontrivial squared magnitudes are
+\[ 871/10^4,\quad 457/2000,\quad 461/10^4\pm13\sqrt3/5000.\]
+ Exact rational lower bounds on their magnitudes sum to $6/5$ and establish a realignment norm strictly larger than $17/15>1$, violating the separability criterion~\cite{realign}. The pair is strictly PPT yet entangled, and the input cannot be a mixture of pure stabilizer rays since each such ray gives a separable pair. This is an explicit Wigner-positive nonstabilizer whose hidden resource is revealed as bound entanglement after erasure. It is a strong counterexample to using either negativity or mana as a complete measure of information structure. \C{L224}
+
+For the ninth-root qutrit phase resource, the direct mana and pair negativity are $0.461377$ nats and $0.293128$. Under logical depolarization the pair loses its NPT witness at retained resource fraction $1/(2\cos(\pi/9))\simeq0.532089$. This is a test of a particular resource and noise mixture, not a universal distillation threshold. \C{L225}
+
+\subsection{Protected digits with imperfect syndromes}
+
+The earlier no-bare-bus modulus-nine digit transport assumed ideal syndrome readout. On the actual weight-three and weight-six check cats, exhaustive two-location Pauli tests show accepted errors spread to at most two data sites. A single adjacent verification round suffices for that spread bound in the tested circuits (not for their readout); additional rounds lower acceptance. The adaptive controller reads the complete syndrome until $t+1$ consecutive full rounds agree. Given at most $t$ faulty rounds, a run of $t+1$ clean rounds exists within $(t+1)^2$ rounds; at least one of any agreeing block is clean. For true error weight at most two, a matching weight-one representative cannot differ logically because distance is four. Flag syndromes without such a representative rather than pretending to correct them. The one-fault check-level census comprises 7,008 assignments; the two-fault study has 38,432 exhaustive or sampled assignments, with 22,905 flags and 15,527 accepted. \C{L226}
+
+All 2,304 two-site Pauli patterns were classified. The same syndrome can occur for $Z_1 Z_3$ and $Z_0 Z_4$ (zero-based indices), yet these differ by logical $Z^2$. No measurement repetition can fix that ambiguity; a stronger code or a detected-location resource is necessary. The circuit model includes local Pauli faults and the described cat checks, not arbitrary nonlocal logical faults, leakage, idle errors or a hardware threshold. \C{L227}
+
+\subsection{Removing the accidental gravity null geometrically}
+
+The four-dimensional flat simplicial action of the preceding pass has an accidental fifth null associated with right-triangle hypotenuses. Skew the flat simplex metric rather than inserting a mass for an undesired mode. Using rational Gram formulas for the Regge Hessian divided by $\sqrt{\det Q}$, the four exact displacement Ward identities persist through both Euclidean and analytically continued Lorentzian skew Gram choices. Generic rank rises to eleven out of fifteen edge types; the four genuine coordinate nulls remain. At the fourth-root momenta special additional nulls persist, and the skew Euclidean comparator also develops extra negative directions, so geometric lifting is not a stability proof. \C{L228}
+
+For a diagonal continued Lorentzian Gram matrix $\mathrm{diag}(1,1,1,-5)$, both projected transverse traceless forms at momentum $(k,0,0,rk)$ approach $k^2(1-r^2/5)/2$. A conserved signed vector shear response satisfies $k^2\chi\to-10$ in the same normalization, in contrast with the Euclidean $+2$. This recovers the expected continuum sign change but does not yet isolate physical poles and positive residues on the skew geometry, establish nonlinear constraint closure or derive a Newton constant. \C{L229}
+
+\subsection{What compact charge localization must actually prove}
+
+The prior compact inequality used fixed grounded volume. To bound a one-charge energy uniformly, use a coherent average of integer Wilson strings from the charge to grounded boundary, $F=\sum_\gamma p_\gamma W_\gamma$. The exact ground-state transform of the neutral compact rotor gives the excess variational energy
+\[
+ \epsilon(F)=\frac U2\frac{\sum_{\gamma,\eta}p_\gamma p_\eta (s_\gamma\cdot s_\eta)O_{\gamma\eta}}{\sum_{\gamma,\eta}p_\gamma p_\eta O_{\gamma\eta}},\qquad
+ O_{\gamma\eta}=\langle W_\gamma^\dagger W_\eta\rangle.
+\]
+Decompose the longitudinal electrical unit flow into acyclic downhill paths, making all path inner products nonnegative. The cycle-filled stoquastic rotor vacuum has $0\le O\le1$. The numerator is bounded by $G_{xx}$, so $\epsilon\le UG_{xx}/(2\mathcal D_L)$ for the two-path overlap average $\mathcal D_L$ in the denominator. A uniform positive lower bound on this coherent average would suffice for finite bulk charge energy. An ordinary perimeter-law estimate need not supply it for long loops. Grounded tetrahedral rotor controls confirm the exact variational ordering; at $U=1,K=\!3$ coherent overlap is about $0.8563$. Even a noncompact Gaussian comparator gives declining bare-path overlap under lattice growth (illustrative $0.743$ at extent eight, $0.527$ at sixteen), so the sufficient constant-overlap condition may be overly strong. A normalized local dressing or a uniform temporal Wilson-energy rate is a better target. This criterion, not the desired compact deconfinement result itself, is now derived. \C{L230}
+
+The continuum-time transfer route has an important obstacle. The exact temporal Villain parameter is $\beta_t=1/(Ua)$; to match the spatial Wilson interaction, $e^{-1/(2\beta_s)}=Ka/2$. Hence $\beta_s\to0$ as temporal step $a\to0$, unlike an isotropic weak-coupling limit. Minimized elementary defect action for a primal spatial plaquette scales as $2\pi^2\beta_s$ and tends to zero, while that for a primal temporal plaquette grows as $2\pi^2\sqrt{\beta_t\beta_s}\langle\sqrt{s}\rangle/3$ with the spatial momentum symbol $s$. Exact finite-volume transfer converges to the Hamiltonian comparator, but the isotropic dilute-loop estimate cannot be imported uniformly through this limit. The cheap loops have shrinking physical time thickness; their existence alone does not establish confinement. A genuinely anisotropic, coarse-grained or Hamiltonian deconfinement argument remains necessary. \C{L231}
+
+\subsection{The cost of making an unknown memory blank}
+
+An unknown $k$-qubit memory may have arbitrary entanglement with a reference. Supply $m$ independently thermal qubits with excitation probability $p<1/2$, and no further pure storage. An externally controlled unitary can reset the memory with maximum uniform success probability equal to the mass of the largest $2^{m-k}$ of the $2^m$ bath eigenvalues. The bound is Ky Fan's spectral inequality on the uniform input; equality is constructive: pack each selected eigenlabel and all $2^k$ memory values into distinct bath outputs with blank memory. Conditional on success all reference coherences survive in the bath. The large-bath rate threshold is exactly $1-h_2(p)$ unknown memory qubits per thermal qubit. For $m=512,p=.1$, success for $k=205,256,307,358$ is respectively $0.999797,0.838625,0.086896,0.000169$. \C{L232}
+
+If the memory is degenerate and no external work or additional resource is supplied, its uniform state together with the Gibbs bath is already a global Gibbs state. A strictly energy-conserving unitary leaves that input invariant, giving no uniform reset advantage over $2^{-k}$. With controlled work, for failure probability $\epsilon$,
+\[
+ \beta W\ge k\ln2-h_2^{\rm nat}(\epsilon)-\epsilon\ln(2^k-1).
+\]
+At maximum success the minimum mean work on the uniform input follows by spectral rearrangement within the selected blank and nonblank sectors. For $m=64,k=8,p=.1$, $P=0.9999998466$ and exact finite optimization gives $\beta W\simeq6.536905$, compared to the entropy lower bound $5.545174$. This is a quantitative resource cost of resetting a quantum record while keeping its reference coherence elsewhere. No autonomous zero-work erasure is claimed. \C{L233}
+
+\subsection{A conversion law selected by energy rather than a copy command}
+
+The conditioned birth in the earlier ecology can arise in a low-energy shell of an unconditioned spin-one system. Use $F,A,B$ as $m_z=0,+1,-1$, a uniform single-site $S_x$ field, and the supplied symmetric wall energy $\Delta$ for unequal nearest-neighbor labels. The spin selection rule gives $F\leftrightarrow A$ and $F\leftrightarrow B$, not a direct $A\leftrightarrow B$ flip. In the fixed wall-number sector, a site with neighbors $A,F$ can resonantly change $F\to A$ but the alternative $F\to B$ costs an extra wall. Thus the effective copy selection comes from the geometry of the energy shell rather than a primitive conditional copy operation. The minimal integer three-symbol wall costs satisfying the stated resonance and suppression constraints are all equal. From separated A and B seeds and two separating blank runs the projected connected census is $N\binom{N-1}{3}$, checked at $N=6,8,10$; finite detuning suppresses, but does not eliminate, off-shell leakage. Direct additional $A\leftrightarrow B$ mixing spoils seed persistence, a falsifiable role for the spin selection rule. \C{L234}
+
+A mobile three-level energy packet can supply the two wall quanta necessary for nucleation in a homogeneous blank precursor. The zero-resource comparator remains frozen in the projected dynamics. At six sites the packet model reaches 450 states with mean live count about 3.498 and probability of at least one live cell about 0.892. Restricting to two charged precursors makes the effect much smaller; mobile precursors plus mobile packet improve access over frozen controls. The packet cannot return to its initial fully charged state while leaving walls behind. This is an energy-accounted route to seed formation and transient copying, not creation out of a physical vacuum; the spin states, wall energy and exchange interaction remain supplied. \C{L235}
+
+A direct virtual homogeneous conversion $F^N\to A^N$ first appears at order $N$, with shortest-path coefficient magnitude
+\[
+ \frac{g^N}{\Delta^{N-1}}\frac{\binom{2N-2}{N-1}}{2^{N-1}}.
+\]
+The Catalan subset-run recurrence explains this independently of a conditioned copying gate. However the two uniform backgrounds have different second-order energy corrections, so degeneracy is generally lifted before the conversion resonance; the high-order matrix element alone does not imply efficient autonomous birth. These controls give a mechanism to test, not yet spontaneous emergence of complex hereditary programs. \C{L236}

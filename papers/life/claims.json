@@ -1538,5 +1538,117 @@
   "status": "computed",
   "evidence": "data/toe_pass13126_lock.json",
   "kill": "worlds in which the aids persist"
+ },
+ {
+  "id": "L221",
+  "claim": "Ternary multi-copy witnesses recover every exponent; odd group-label perfect tensors classify by the group",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/temporal.md",
+  "kill": "a differing group with identical full witnesses"
+ },
+ {
+  "id": "L222",
+  "claim": "The surviving pair partial-transpose spectrum is exactly the logical discrete Wigner array",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/magic_pair.json",
+  "kill": "a counterexample to the circulant eigenvector identity"
+ },
+ {
+  "id": "L223",
+  "claim": "Pure logical inputs with PPT surviving pairs are uniform subgroup-coset quadratic phases",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/magic_pair.json",
+  "kill": "a nonquadratic PPT ray or duplicate in the ray count"
+ },
+ {
+  "id": "L224",
+  "claim": "Explicit strictly positive Wigner state gives strictly PPT bound entanglement after one-share erasure",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/bound_magic.json",
+  "kill": "a wrong rational positivity or realignment certificate"
+ },
+ {
+  "id": "L225",
+  "claim": "Ninth-root phase resource pair negativity has a sharp logical depolarization threshold",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/magic_pair.json",
+  "kill": "a mismatch of threshold eigenvalue with the Wigner prediction"
+ },
+ {
+  "id": "L226",
+  "claim": "Adaptive full syndrome repetition and verified cats confine specified local one and two faults",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/control.json",
+  "kill": "an incorrect accepted syndrome or larger spread under the model"
+ },
+ {
+  "id": "L227",
+  "claim": "Two-site Pauli patterns with identical syndrome can differ by a logical operator",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/control.json",
+  "kill": "the two witness errors differ only by a stabilizer"
+ },
+ {
+  "id": "L228",
+  "claim": "Skew flat Regge background lifts generic accidental null while preserving exact displacement Ward identities",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/gravity.json",
+  "kill": "a nonzero Ward coefficient or wrong generic rank"
+ },
+ {
+  "id": "L229",
+  "claim": "Continued TT and conserved vector responses approach expected Lorentzian signs",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/gravity.json",
+  "kill": "failure of the stated low-momentum limit"
+ },
+ {
+  "id": "L230",
+  "claim": "Coherent downhill Wilson-string overlap gives a sufficient compact charged-energy bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/photon.md",
+  "kill": "an error in the exact ground-state path variational form"
+ },
+ {
+  "id": "L231",
+  "claim": "Anisotropic Villain transfer has elementary cheap thin-time defects despite fixed Hamiltonian weak coupling",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/photon.json",
+  "kill": "a discrepancy in the transfer or minimized defect limit"
+ },
+ {
+  "id": "L232",
+  "claim": "Controlled thermal bath reset capacity is one minus binary entropy per bath qubit",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/quiet.md",
+  "kill": "a uniform input defeating the Ky Fan bound or packing"
+ },
+ {
+  "id": "L233",
+  "claim": "Energy-conserving thermal reset has no uniform advantage; optimal controlled reset work follows sorting",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/quiet.md",
+  "kill": "a lower-energy target eigenvalue rearrangement at optimum success"
+ },
+ {
+  "id": "L234",
+  "claim": "Spin-one energy-shell dynamics selects parent copying without a conditional mixer",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/ecology.json",
+  "kill": "a wrong projected resonance or reachable shell census"
+ },
+ {
+  "id": "L235",
+  "claim": "Explicit mobile energy packet nucleates active precursors while conserving wall and fuel budget",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/ecology.json",
+  "kill": "a missing energy cost or nonconserving transition"
+ },
+ {
+  "id": "L236",
+  "claim": "Uniform conversion shortest paths have Catalan coefficient but distinct second order diagonal energies",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/odd_group_magic_bound_resources_20261229/ecology.md",
+  "kill": "a lower-order path or a recurrence counterexample"
  }
 ]
