@@ -106,6 +106,12 @@ for x, c, k, m, ls, l in ((False, A, 64, "o", "-", "neighbours, private"), (Fals
 a.set_ylim(-4, 106); a.set_xlabel("cost of tidiness (%)"); a.set_ylabel("tidy copiers (%)"); a.legend(frameon=False, fontsize=7.5, loc="center left", bbox_to_anchor=(0, .4))
 for a in ax: a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
 save(f, "fig_weight")
+d = [r for r in D("toe_pass13124_bend") if r["d"] == 3]; f, ax = plt.subplots(1, 2, figsize=(7.4, 2.8), gridspec_kw=dict(wspace=.32)); a = ax[0]; a.axhline(1, color=T2, lw=1)
+for x, c, m, l in ((False, A, "o", "slow down, turn at random"), (True, B, "s", "refracted as in glass")): a.plot([1, .7, .5], [1] + [np.mean([r["meetings"] for r in d if r["slow"] == s and r["refract"] == x]) * s for s in (.7, .5)], color=c, marker=m, lw=1.7, ms=6, label=l)
+a.set_xlim(1.03, .47); a.set_ylim(0, 17); a.set_xticks([1, .7, .5]); a.set_xlabel("speed of light in the slow region"); a.set_ylabel("events x speed of light"); a.legend(frameon=False, fontsize=8, loc="upper left")
+a = ax[1]; d = D("toe_pass13124_tests")["noise"]; K = sorted({r["predicted"] for r in d}); a.plot([3e-5, 2e-3], [3e-5, 2e-3], color=T2, lw=1); a.plot(K, [np.mean([r["rate"] for r in d if r["predicted"] == k]) for k in K], color=A, marker="o", ls="", ms=6); a.set_xscale("log"); a.set_yscale("log"); a.set_xlabel("calculated rate of loss"); a.set_ylabel("simulated rate of loss")
+for a in ax: a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+save(f, "fig_light")
 # Mobile particle controls for the record experiment.
 with open(os.path.join(H, "..", "..", "analysis", "rocky_toe_replays",
                        "record_exchange_dynamics", "mobile.json")) as src:

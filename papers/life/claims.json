@@ -950,5 +950,47 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/paired_control_causal_records_20261229/ecology.md",
   "kill": "failure of the rank gate or entropy identity"
+ },
+ {
+  "id": "L137",
+  "claim": "Carriers that fly at a local speed $c$ and turn at random meet at a rate proportional to $1/c$ in any dimension, which gives $\\gamma=2/(d-1)$, equal to one in three dimensions",
+  "status": "theorem",
+  "evidence": "data/toe_pass13124_bend.json",
+  "kill": "an error in the steady state, or a simulated product away from one"
+ },
+ {
+  "id": "L138",
+  "claim": "With $c=(1-2U/k)^k$ the model has $\\beta=1-1/k$; without a response to motion it has $\\alpha_1=-8$, $\\alpha_2=-1$ and is excluded",
+  "status": "theorem",
+  "evidence": "data/toe_pass13124_tests.json",
+  "kill": "an algebra error, or a response to motion inside the model"
+ },
+ {
+  "id": "L139",
+  "claim": "A walker whose mass comes from random single events leaves its quantum state at the rate mass squared times $(1-p)/p$",
+  "status": "computed",
+  "evidence": "data/toe_pass13124_tests.json",
+  "kill": "a rate that differs in finer runs"
+ },
+ {
+  "id": "L140",
+  "claim": "News carried only by crossing light particles gives equally long chains for equal proper time, if few meetings are recorded",
+  "status": "computed",
+  "evidence": "data/toe_pass13124_news.json",
+  "kill": "chains that change with speed in larger runs"
+ },
+ {
+  "id": "L141",
+  "claim": "If a program runs once per meeting, the one-symbol copier survives and longer copiers do not, in 30 worlds",
+  "status": "computed",
+  "evidence": "data/toe_pass13124_once.json",
+  "kill": "a longer copier that persists under this law"
+ },
+ {
+  "id": "L142",
+  "claim": "Copiers that clear places by un-copying lead in 15 of 16 contests under a reversible law, without longer life or higher skill",
+  "status": "computed",
+  "evidence": "data/toe_pass13124_thrift.json",
+  "kill": "new contests without the lead"
  }
 ]
