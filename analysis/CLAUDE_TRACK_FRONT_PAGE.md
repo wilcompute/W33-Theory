@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13134:** order-based waves do not see the copying floor's rest frame, floor-based waves do (one loop, cell-size independent); 16-mark diaries recover the order without false links; similarity alone makes no space, partner limit sets curvature; mixing evolves with chosen partners (free only) and reveals the map; disputes keep rare exceptions.
+
 **Pass 13133:** neighbour copying alone gives light cones, rare records give relativistic clocks (Johansson limit shape); rest frame of the floor remains; dimension read from recombined texts (not from clones); one changing example teaches a rule, one fixed never; density excess of records is dice noise (two other guesses refuted).
 
 **Pass 13132:** order read from containment of shared records (needs redundancy); 3+1 slices level off with thickness (edge law in size, not yet in density); isotropic start gives maximal capacity per event; square worlds learn 3.4x faster than 2x800; worlds meeting the two extreme goal versions solve unseen ones 6/6; growth with dice only rough.
