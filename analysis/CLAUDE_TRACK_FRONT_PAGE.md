@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13131:** balanced count = total Benincasa-Dowker action stationary under event number at fixed order; layer-by-layer growth from it; capacity-free beginning survives light/matter/curvature, not anisotropy; count weighs rho-3p = full mass of self-held objects; 2+1 size power 0.95-1.16; restless worlds select lasting answers 8/8 vs 0/8.
+
 **Pass 13130:** event ruler = density for which the Benincasa-Dowker count balances (rest mass unbalances it); weight (d+1)^2/4d proved, axion-as-angle weighs 1; one common frequency limit repairs size dependence in 2+1/3+1, not 1+1; worlds evolve the finished visit; moving goals measured.
 
 **Pass 13129:** both gravity routes are one theory in two rulers; modes = events / longest chain gives the edge law in N (1+1, 2+1), size dependence only partial; shift-symmetric massless scalars get weight 4/3 in the balance rule; distance is a wall without special symbols; careful worlds lose care, learn, then regain some.

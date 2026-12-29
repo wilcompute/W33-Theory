@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "field": 1.0,
+   "light": 0,
+   "matter": 0,
+   "curvature": 0,
+   "found": true,
+   "size_at_start": 0.7041241452319323,
+   "slope_of_records_at_start": 0.9198639314088486,
+   "events_since": 0.5063831856912189,
+   "constraint_error": 0.0
+  },
+  {
+   "field": 1.0,
+   "light": 0.5,
+   "matter": 0,
+   "curvature": 0,
+   "found": true,
+   "size_at_start": 0.6357767505804424,
+   "slope_of_records_at_start": 1.0800722139043728,
+   "events_since": 0.34280794519513214,
+   "constraint_error": 2.7755575615628914e-17
+  },
+  {
+   "field": 1.0,
+   "light": 0.5,
+   "matter": 0.5,
+   "curvature": 0,
+   "found": true,
+   "size_at_start": 0.6086569696958763,
+   "slope_of_records_at_start": 1.142800056351166,
+   "events_since": 0.2839641519660888,
+   "constraint_error": -1.5265566588595902e-15
+  },
+  {
+   "field": 1.0,
+   "light": 0.5,
+   "matter": 0.5,
+   "curvature": 0.3,
+   "found": true,
+   "size_at_start": 0.6150472099805675,
+   "slope_of_records_at_start": 0.9431018433830785,
+   "events_since": 0.3748300693271578,
+   "constraint_error": 2.3592239273284576e-16
+  },
+  {
+   "field": 1.0,
+   "light": 0.5,
+   "matter": 0.5,
+   "curvature": -0.3,
+   "found": true,
+   "size_at_start": 0.603647227105347,
+   "slope_of_records_at_start": 1.2865345467719047,
+   "events_since": 0.24014746944630133,
+   "constraint_error": 1.3877787807814457e-17
+  },
+  {
+   "field": 0.2,
+   "light": 0.5,
+   "matter": 0.5,
+   "curvature": 0,
+   "found": true,
+   "size_at_start": 0.39749074616575053,
+   "slope_of_records_at_start": 0.722904575047739,
+   "events_since": 0.30844559648180964,
+   "constraint_error": -2.345346139520643e-15
+  }
+ ],
+ "random_worlds": 300,
+ "smallest_size": 0.005214353498828838,
+ "quantiles": [
+  0.0706453645770932,
+  0.5222889005344491,
+  0.8755193515336375
+ ],
+ "smallest_record_slope": 0.009828292772879048,
+ "worst_constraint": 3.3861802251067274e-15,
+ "unequal": [
+  {
+   "field_strength": 0.816496580927726,
+   "size_power": 0.0,
+   "events_power": 0.6667
+  },
+  {
+   "field_strength": 0.8,
+   "size_power": 0.0067,
+   "events_power": 0.6936
+  },
+  {
+   "field_strength": 0.5,
+   "size_power": 0.1292,
+   "events_power": 1.1835
+  },
+  {
+   "field_strength": 0.0,
+   "size_power": 0.3333,
+   "events_power": 2.0
+  }
+ ]
+}

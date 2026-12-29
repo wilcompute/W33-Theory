@@ -2658,5 +2658,54 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/native_centres_paired_records_20261229/control.json",
   "kill": "a failed spectral compiler or loss Knill-Laflamme check"
+ },
+ {
+  "id": "L381",
+  "claim": "The event ruler is the stationary point of the Benincasa--Dowker total when the order is fixed and the number of events varies",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13131_why.py",
+  "kill": "a bump of added events that changes the total to first order"
+ },
+ {
+  "id": "L382",
+  "claim": "Giving each new layer the number of events that balances its own past count continues a one-field universe along the straight line of smooth theory, within one percent over one doubling of its age",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13131_why.py",
+  "kill": "a departure from the line at finer grids"
+ },
+ {
+  "id": "L383",
+  "claim": "With light, matter at rest and curvature the event ruler keeps a nonzero size where the capacity for records vanishes; unequal growth destroys this but leaves the number of events finite",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13131_start.py",
+  "kill": "a universe of equal growth whose event size vanishes there"
+ },
+ {
+  "id": "L384",
+  "claim": "A static object that holds itself together contributes its full energy to the count, because its pressures add up to zero (weak gravity)",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13131_weigh.py",
+  "kill": "a static isolated object with nonzero total pressure"
+ },
+ {
+  "id": "L385",
+  "claim": "The raw count over random orders fluctuates by more than the number of events for 500 to 4000 events",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13131_weigh.py",
+  "kill": "a much smaller spread in larger samples"
+ },
+ {
+  "id": "L386",
+  "claim": "With one common frequency limit records grow with size as power 0.95 to 1.16 in 2+1, but 2.6 instead of 2 in 3+1; on a line the finite size of the world accounts for most of the flat curve",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13131_space.py",
+  "kill": "departure from the edge law in larger orders"
+ },
+ {
+  "id": "L387",
+  "claim": "Worlds whose goal keeps flipping settle on programs that solve both versions; worlds with a fixed goal do not",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13131_lasting.py",
+  "kill": "a fixed-goal world that settles on such programs as often"
  }
 ]

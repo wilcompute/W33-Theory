@@ -663,5 +663,19 @@
   "status": "theorem",
   "evidence": "analysis/toe_pass13130_weight.py",
   "kill": "an algebraic error"
+ },
+ {
+  "id": "I28",
+  "claim": "With the causal order fixed, stationarity of the Benincasa--Dowker total under changes of the event density is equivalent to the balanced count of I26",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13131_why.py",
+  "kill": "an algebraic error"
+ },
+ {
+  "id": "I29",
+  "claim": "In homogeneous isotropic one-field universes with radiation, dust and curvature the event metric stays nonzero where the record capacity vanishes; with anisotropic expansion it does not",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13131_start.py",
+  "kill": "an isotropic solution with vanishing event size there"
  }
 ]
