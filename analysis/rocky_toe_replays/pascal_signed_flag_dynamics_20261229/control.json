@@ -1,0 +1,911 @@
+{
+  "mediator": [
+    {
+      "l": 1,
+      "n": 3,
+      "masks": 4,
+      "stages": 5,
+      "checks": 40,
+      "fullChecks": 27,
+      "reflections": 5
+    },
+    {
+      "l": 2,
+      "n": 9,
+      "masks": 256,
+      "stages": 9,
+      "checks": 4608,
+      "fullChecks": 729,
+      "reflections": 9
+    }
+  ],
+  "marginalChecks": 4648,
+  "crossChecks": 780,
+  "logicalChecks": 560052,
+  "trans": [
+    {
+      "l": 1,
+      "n": 3,
+      "d": 2,
+      "stages": [
+        {
+          "k": 0,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 6,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 9,
+              "bad": 6
+            }
+          ]
+        },
+        {
+          "k": 1,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 6,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 9,
+              "bad": 6
+            }
+          ]
+        },
+        {
+          "k": 2,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 6,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 9,
+              "bad": 6
+            }
+          ]
+        },
+        {
+          "k": 3,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 6,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 9,
+              "bad": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l": 2,
+      "n": 9,
+      "d": 4,
+      "stages": [
+        {
+          "k": 0,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 1,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 2,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 3,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 4,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 5,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 6,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 7,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 8,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        },
+        {
+          "k": 9,
+          "rows": [
+            {
+              "w": 0,
+              "good": 1,
+              "bad": 0
+            },
+            {
+              "w": 1,
+              "good": 18,
+              "bad": 0
+            },
+            {
+              "w": 2,
+              "good": 153,
+              "bad": 0
+            },
+            {
+              "w": 3,
+              "good": 816,
+              "bad": 0
+            },
+            {
+              "w": 4,
+              "good": 3006,
+              "bad": 54
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phaseWitness": [
+    {
+      "l": 1,
+      "n": 3,
+      "logicalZWeight": 2,
+      "reason": "Z on computed mediator produces omega^e and is invisible when it returns blank"
+    },
+    {
+      "l": 2,
+      "n": 9,
+      "logicalZWeight": 4,
+      "reason": "Z on computed mediator produces omega^e and is invisible when it returns blank"
+    },
+    {
+      "l": 3,
+      "n": 27,
+      "logicalZWeight": 8,
+      "reason": "Z on computed mediator produces omega^e and is invisible when it returns blank"
+    },
+    {
+      "l": 4,
+      "n": 81,
+      "logicalZWeight": 16,
+      "reason": "Z on computed mediator produces omega^e and is invisible when it returns blank"
+    },
+    {
+      "l": 5,
+      "n": 243,
+      "logicalZWeight": 32,
+      "reason": "Z on computed mediator produces omega^e and is invisible when it returns blank"
+    }
+  ],
+  "mixed": [
+    {
+      "l": 1,
+      "n": 3,
+      "stages": [
+        {
+          "k": 0,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 6
+        },
+        {
+          "k": 1,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 6
+        },
+        {
+          "k": 2,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 6
+        },
+        {
+          "k": 3,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 6
+        }
+      ]
+    },
+    {
+      "l": 2,
+      "n": 9,
+      "stages": [
+        {
+          "k": 0,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 1134
+        },
+        {
+          "k": 1,
+          "min": 6,
+          "witness": {
+            "payloadBefore": [
+              2,
+              0,
+              1,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "clockGauge": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "payloadAfter": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "erasedPayload": [
+              2,
+              3,
+              4
+            ],
+            "erasedClock": [
+              0,
+              1,
+              2
+            ]
+          },
+          "malignant": 24,
+          "checked": 1134
+        },
+        {
+          "k": 2,
+          "min": 6,
+          "witness": {
+            "payloadBefore": [
+              1,
+              2,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "clockGauge": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "payloadAfter": [
+              1,
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "erasedPayload": [
+              0,
+              3,
+              4
+            ],
+            "erasedClock": [
+              0,
+              1,
+              2
+            ]
+          },
+          "malignant": 24,
+          "checked": 1134
+        },
+        {
+          "k": 3,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 1134
+        },
+        {
+          "k": 4,
+          "min": 6,
+          "witness": {
+            "payloadBefore": [
+              1,
+              2,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "clockGauge": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "payloadAfter": [
+              2,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "erasedPayload": [
+              0,
+              1,
+              4
+            ],
+            "erasedClock": [
+              3,
+              4,
+              5
+            ]
+          },
+          "malignant": 24,
+          "checked": 1134
+        },
+        {
+          "k": 5,
+          "min": 6,
+          "witness": {
+            "payloadBefore": [
+              1,
+              2,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "clockGauge": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "payloadAfter": [
+              2,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "erasedPayload": [
+              0,
+              1,
+              4
+            ],
+            "erasedClock": [
+              3,
+              4,
+              5
+            ]
+          },
+          "malignant": 24,
+          "checked": 1134
+        },
+        {
+          "k": 6,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 1134
+        },
+        {
+          "k": 7,
+          "min": 6,
+          "witness": {
+            "payloadBefore": [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "clockGauge": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "payloadAfter": [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "erasedPayload": [
+              0,
+              1,
+              8
+            ],
+            "erasedClock": [
+              6,
+              7,
+              8
+            ]
+          },
+          "malignant": 24,
+          "checked": 1134
+        },
+        {
+          "k": 8,
+          "min": 6,
+          "witness": {
+            "payloadBefore": [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              0
+            ],
+            "clockGauge": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "payloadAfter": [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "erasedPayload": [
+              0,
+              1,
+              6
+            ],
+            "erasedClock": [
+              6,
+              7,
+              8
+            ]
+          },
+          "malignant": 24,
+          "checked": 1134
+        },
+        {
+          "k": 9,
+          "min": null,
+          "witness": null,
+          "malignant": 0,
+          "checked": 1134
+        }
+      ]
+    }
+  ],
+  "energy": [
+    {
+      "l": 1,
+      "min": -4,
+      "max": 2,
+      "paths": 27,
+      "counts": {
+        "0": 9,
+        "1": 6,
+        "2": 3,
+        "-1": 6,
+        "-2": 3
+      },
+      "comparisons": [
+        {
+          "W": 8,
+          "shared": 0.8395061728395061,
+          "fresh": 0.49234155306927296,
+          "meanAbsWorkDifference": 1.2839506172839505
+        },
+        {
+          "W": 16,
+          "shared": 0.9197530864197531,
+          "fresh": 0.702043614433299,
+          "meanAbsWorkDifference": 1.2839506172839505
+        },
+        {
+          "W": 32,
+          "shared": 0.9598765432098766,
+          "fresh": 0.8382112296356913,
+          "meanAbsWorkDifference": 1.2839506172839505
+        },
+        {
+          "W": 64,
+          "shared": 0.9799382716049383,
+          "fresh": 0.9156576742524146,
+          "meanAbsWorkDifference": 1.2839506172839505
+        }
+      ]
+    },
+    {
+      "l": 2,
+      "min": -4,
+      "max": 2,
+      "paths": 729,
+      "counts": {
+        "0": 243,
+        "1": 162,
+        "2": 81,
+        "-1": 162,
+        "-2": 81
+      },
+      "comparisons": [
+        {
+          "W": 8,
+          "shared": 0.8395061728395061,
+          "fresh": 0.26263460637907404,
+          "meanAbsWorkDifference": 1.2839506172839505
+        },
+        {
+          "W": 16,
+          "shared": 0.9197530864197531,
+          "fresh": 0.5101763930876687,
+          "meanAbsWorkDifference": 1.2839506172839505
+        },
+        {
+          "W": 32,
+          "shared": 0.9598765432098766,
+          "fresh": 0.7141028673932726,
+          "meanAbsWorkDifference": 1.2839506172839505
+        },
+        {
+          "W": 64,
+          "shared": 0.9799382716049383,
+          "fresh": 0.8450842861829236,
+          "meanAbsWorkDifference": 1.2839506172839505
+        }
+      ]
+    }
+  ],
+  "energyPermChecks": 4752,
+  "energyPathChecks": 6696
+}

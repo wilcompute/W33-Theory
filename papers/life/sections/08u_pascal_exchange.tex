@@ -1,0 +1,110 @@
+\section{A signed Pascal exchange geometry for metric momentum}\label{sec:pascalexchange}
+\emph{The previous section constructed six finite metric--momentum pairs using seven flags. The new result is a much more symmetric choice of their probe directions: with a rank-one frame made of equiangular lines, the signed DeWitt quadratic is exactly a complete-graph exchange expression with only one magnitude of coupling. This gives an explicit bridge to the tetrahedron and the Cs\'asz\'ar--Szilassi complete adjacency, without identifying the probe dimensions with the dimension of a torus.}
+
+\subsection{The minimal rank-one frame}
+Let $d\ge2$, $N=d(d+1)/2$, and take $N$ maximal real equiangular unit lines $n_a$ with squared mutual overlap $1/(d+2)$. Such frames are known in dimensions $2,3,7,23$~\cite{flaglines}; their classification beyond these examples is not assumed. Write $Q_a=n_an_a^T$. The trace-free operators $Q_a-I/d$ are a regular simplex in dimension $N-1$: their inner product is $(d-1)/d$ on the diagonal and $1/(d+2)-1/d$ off the diagonal. Their sum vanishes and the common positive Gram eigenvalue is $(d+1)/(d+2)$. Including the trace part gives
+\[
+ \sum_a Q_a=\frac Nd I,\qquad
+ \sum_a[\operatorname{tr}(P Q_a)]^2
+ =\frac{N}{d(d+2)}
+ \left[(\operatorname{tr}P)^2+2\operatorname{tr}(P^2)\right].
+\]
+Choose the flag probe metrics $G_0=(1-tN/[d(N+1)])I$, $G_a=G_0+tQ_a$ for sufficiently small $t>0$. They are positive, average to $I$, and form an affine basis of the symmetric metric space. The relative flag phases of Section~\ref{sec:causalrecordcurvature} are $\phi_a=t\operatorname{tr}(PQ_a)$.
+
+\subsection{One magnitude, two signs}
+Give every edge between satellites weight $+1$, and every spoke from the distinguished centre weight $-1$. Put $\phi_0=0$. This yields
+\begin{align*}
+ E(\phi)&=\sum_{1\le a<b\le N}(\phi_a-\phi_b)^2-\sum_a\phi_a^2\\
+ &=(N-1)\sum_a\phi_a^2-\left(\sum_a\phi_a\right)^2,\\
+ \operatorname{tr}(P^2)-\frac{(\operatorname{tr}P)^2}{d-1}
+ &=\frac{2E(\phi)}{t^2(d^2-1)} .
+\end{align*}
+The last line follows from the two frame identities and $N-1=(d-1)(d+2)/2$. It is the exact signed kinetic polynomial at the isotropic metric, including the trace coefficient, from one signed bond magnitude. The graph Laplacian has eigenvalues $-(N+1),0,(N-1)^{(N-1)}$. The common phase is null and the negative mode is the relative centre--satellite direction; all remaining modes are positive. This is the superspace kinetic signature, not the signature of physical spacetime.
+
+Conversely, in the stated rank-one minimal-frame ansatz with $\sum Q_a=(N/d)I$, an exactly proportional DeWitt form fixes the normalization on $P=I$ and forces isotropic evaluation on tracefree $P$. Equal norms and the zero frame sum then make the $N$ vectors a tight regular simplex in dimension $N-1$, so their squared line overlaps must be $1/(d+2)$. The special equiangular condition is necessary within this ansatz. \C{L344}
+
+\begin{center}
+\begin{tabular}{rrrrl}
+\toprule
+$d$ & satellites & flags & bonds & frame\\
+\midrule
+2 & 3 & 4 & 6 & planar equiangular axes\\
+3 & 6 & 7 & 21 & icosahedral axes\\
+7 & 28 & 29 & 406 & two-subset frame\\
+23 & 276 & 277 & 38226 & Golay--Witt frame\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first two graphs are exactly the four-vertex complete tetrahedral adjacency and the seven-vertex complete adjacency of Cs\'asz\'ar (dually the seven faces of Szilassi). For three probe dimensions, 15 edges have positive sign and six negative. The satellite counts are Pascal binomials $\binom{d+1}{2}$. This is an object-level signed exchange identity, not a numerical count coincidence. The toroidal embedding itself has not been recovered.
+
+For $d=7$ the 28 axes are the normalized $e_i+e_j-\mathbf1/4$ in the eight-dimensional sum-zero space. For $d=23$, generate the binary cyclic Golay code by $x^{11}+x^9+x^7+x^6+x^5+x+1$. Its 253 weight-seven words form the Witt design: all 8855 four-subsets occur exactly once. With $b=(-1+3\sqrt3/2)/23$ and $c=(-7-\sqrt3)/23$, take the 23 point-vectors $(e_i+b\mathbf1)2/\sqrt5$ and 253 block-vectors $(\mathbf1_B+c\mathbf1)/\sqrt5$. Their pair dot products are $\pm1/5$. The exact pair cases and numerical Gram, as well as the four frame constructions' signed kinetic forms, were independently checked in the executable. Across 400 random symmetric matrices, the maximum kinetic error is $2.85\times10^{-13}$. \C{L345}
+
+At uniform populations the bounded single-flag Hamiltonian $2(N+1)L_s/[t^2(d^2-1)]$ realizes the actual corresponding cosine exchange, using one signed coupling magnitude and row-sum diagonal terms. Its small-phase expectation is the displayed quadratic. The negative relative mode makes the stationary uniform state a saddle. The sign choice and central flag remain supplied; this does not predict the value of Newton's constant or physical dimension.
+
+\subsection{The finite nonlinear kinetic obstruction}
+A fixed Hermitian observable on any finite number of copies of the flag state has expectation analytic in the interior populations and a finite Fourier polynomial in phases. It cannot equal a nonconstant quadratic in phase throughout an open chart. There is a stronger obstruction even for the phase Hessian at zero phase. At a simplex boundary $p_a=0$, the state is independent of $\phi_a$, so the entire corresponding Hessian row vanishes continuously. Yet the target nonlinear DeWitt Hessian in canonical flag coordinates is invertible including that boundary, since every $G_a$ is strictly positive. Analytic continuation would extend equality on any open interior patch over the interior and then continuously to the boundary, a contradiction. This finite-copy fixed-observable obstruction also holds for a fixed, independent ancillary state. It is not a no-go against other charts, a collective limit or state-dependent controls. \C{L346}
+
+There is a systematic bounded-domain approximation. The flag current
+\[J_a=(\ket0\langle a|-\ket a\langle0|)/(2i)\]
+has expectation $\sqrt{p_0p_a}\sin\phi_a$. For populations at least $\delta>0$, approximate $p^{-1/2}$ by
+\[
+ q_m(p)=\sum_{k=0}^m\frac{\binom{2k}k}{4^k}(1-p)^k,
+ \quad |q_m(p)-p^{-1/2}|\le\frac{(1-\delta)^{m+1}}{\delta}.
+\]
+The product of the current with $q_m(p_0)q_m(p_a)$ approximates $\sin\phi_a$ uniformly. Products of independent population and current observables synthesize the nonlinear $g$-dependent quadratic with at most $4m+4$ replicas, using two current and two metric factors. Thus a bounded patch admits controlled approximation to the sine-regularized kinetic term. In 32 profiles at $m=64$ the maximum error relative to this target is $1.11\times10^{-6}$. Phase regularization incurs a further quartic small-phase error. The number of replicas and coefficient norms need not stay bounded as the chart approaches the boundary. This is an explicitly supplied tensor interaction, not a derived primitive. \C{L347}
+
+\subsection{A reference-chart two-record dynamics}
+Even a single-flag Hamiltonian stationary at the uniform real ray cannot yield pure momentum energy without amplitude curvature: the two real tangent blocks of its quadratic expectation are tied. A two-record interaction removes this restriction. Write $e=\mathbf1/\sqrt7$ and $v_i$ for an orthonormal real tangent basis, $Y_i=-i\ket e\langle v_i|+i\ket{v_i}\langle e|$. If $J$ is the metric Jacobian in these coordinates, choose $W=J^{-1}(I-tt^T/2)J^{-T}$ where $t$ represents trace. The bounded replica exchange
+\[
+ H_M=\frac2{M-1}\sum_{a<b}\sum_{ij} W_{ij}Y_i^{(a)}Y_j^{(b)}
+\]
+has product energy density $\langle Y\rangle^T W\langle Y\rangle$. It vanishes at all real flag amplitudes and reproduces the signed kinetic Hessian at the flat chart. The mean-field uniform state is stationary while the exact quantum state creates pairs: $\|H_M e^{\otimes M}\|^2=2M\|W\|_F^2/(M-1)$. Actual symmetric occupation-space evolution through 16 replicas shows the predicted finite quantum fluctuations. In normalized coupling units at time 0.1 the one-record excitation is 0.011175 and its purity 0.977803. A quartic positive regulator can lift the other 63 real sign aliases without changing the quadratic expansion; this is supplied. \C{L348}
+
+A supplied linearized Fierz--Pauli spatial curvature symbol and four linear constraints give two transverse traceless poles at $\omega^2=|k|^2$ in the mean-field model; tested at five arbitrary momenta, constraint residual below $9.2\times10^{-15}$. This does not derive the curvature potential or nonlinear constraints. Moreover a fixed output-plus-flag operator preserving every branch subspace of the original causal probe chart cannot change branch populations: its off-diagonal blocks must be scalars from the common zero probe, and then distinct unitary probe branches cannot be mixed. The actual calibrated carrier coupling must therefore be part of the dynamics. \C{L349}
+
+\subsection{Spatial rulers must be conditioned and glued}
+A local marginal of a global Gaussian does not generally have the affine precision required by our two-mass theorem. For region $A$ and complement $B$, write the coupled precision block $V=Q_{AB}$. The marginal precision is $Q_{AA}-V Q_{BB}^{-1}V^T$, and differentiated with respect to the squared mass it gives $W_A+VQ_{BB}^{-1}W_BQ_{BB}^{-1}V^T\succeq W_A$. Even an odd-cycle patch with calibrated off-diagonal couplings can falsely infer too large a ruler. A tetrahedron with a single exterior leaf gives $13/12$ instead of $1$ on the linked vertex. Conditioning on the immediate boundary alone, by Gaussian Markov separation, gives the true precision $Q_{AA}$: the normalized conditional correlation matrix is recovered by a Schur complement and renormalization, so detector gains cancel. Twenty-four full 27-site Gaussian tests verify the conditional precision to $4.44\times10^{-16}$. \C{L350}
+
+A patch ruler $W_p(i)=a_p\Omega_i^2$ with unknown positive calibration factor glues to a global profile precisely when every overlap ratio $W_p/W_q$ is constant on the overlap and all products round patch cycles equal one. Three individually calibrated Gaussian triangle charts exhibit holonomy $6/5$, not removable by a change of patch scale. A separate clock profile $C_p(i)=b_p\Omega_i$ requires $W_p/C_p^2$ to be constant on each patch to share this frame. Global integrability alone does not guarantee common coupling. \C{L351}
+
+For the refined Freudenthal torus reference with seven binary directions, use $S=\sum dd^T$ and its associated positive Laplacian $L_h$. For $v=W^{1/4}$ the supplied conformal metric has curvature comparator $R_h=8v^{-5}L_hv$. The finite integrated curvature identity is
+\[
+ \frac{h^3}{\sqrt{32}}\sum_i v_i^6R_{h,i}
+ =\frac{8h^3}{\sqrt{32}}v^T L_hv\ge0 .
+\]
+The complete local conditional calibration, patch gluing and refinement tests use 36,864 local probe matrices across 18,432 vertices: maximum $W$ reconstruction error $5.11\times10^{-12}$. The scale-invariant volume-normalized curvature functional converges to 4.051676 (values 3.49154, 3.90326, 3.98502); the exact edge-energy residual is $1.14\times10^{-13}$. This reconstructs conformal spatial curvature in a supplied reference geometry; it neither fixes the masses nor selects physical clock coupling or Einstein dynamics. \C{L352}
+
+\subsection{A persistent magnetic cluster estimate}
+The crossing-only proof of Section~\ref{sec:causalrecordcurvature} did not control faces that never enter the low-flux band. Now a local and possibly time-dependent weakening of the magnetic coefficient, $K_p(t)\ge K/2$, admits a monotone comparison by the ferromagnetic Abelian Ginibre inequality. One can first use a temporal Wilson transfer kernel with positive cosine coupling and open constant boundary vectors, then take the continuous-time heat-kernel limit. Directly applying the cosine ferromagnetic proof to the logarithm of the heat kernel would not be valid. Comparing to the uniform weakened vacuum gives face potential expectation at most $\sqrt3\sqrt{U/K}$. Integrating the local tilt yields a joint normalized probability bound for prescribed persistent cells; combining with the stopped-martingale crossing estimate controls all specified high-flux cells. For $h=(\sqrt3/36)/\sqrt{UK}$ one obtains the conservative rate
+\[
+ \lambda=\frac{\sqrt{K/U}}{144\sqrt3}-\frac74\ln2.
+\]
+Connected cell clusters have a uniform exponential size tail when $\lambda>2\ln47$, a sufficient (very nonoptimal) fixed-coupling threshold $K/U>4.943\times10^6$. The new bound allows correlated persistent cells, not only independent or crossing events. A separate single-block optimization gives mean tetrahedral magnetic-charge magnitude at most
+\[
+ 4(4+e^{\sqrt3/12})\exp[-\sqrt{K/U}/36].
+\]
+The variational, numerical monotonicity and transfer tests are in the replay. These are magnetic-defect bounds and do not themselves establish a compact photon pole. \C{L353}
+
+For an open Wilson path $\gamma$, lift the ground-state diffusion. Uniqueness of the positive ground function makes it invariant under flat shifts. Its drift lies in the curl subspace, so the flat Brownian factor separates:
+\[
+ Z(T)=e^{-UT\|P_{\ker C}\gamma\|^2/2} Z_{\mathrm{curl}}(T).
+\]
+The flat projection contains Coulomb and harmonic components $l,h$. A single full link winding changes the curl phase modulo $2\pi$ by $-2\pi(l_e+h_e)$, not by an extensive bare string phase. The sum of squared sensitivities divided by $(2\pi)^2$ is bounded by $\|l\|^2+\|h\|^2$. Native Fourier tests through size 64 give about 0.184 while a straight path grows from length 2 to 16. Control of collective winding clusters and a positive lower bound on the remaining curl characteristic function are still necessary for a Wilson perimeter theorem. \C{L354}
+
+\subsection{Protecting the flags and the clock while they act}
+The seven flag coordinates now have an actual native protected actuator. Encode two trits in four physical qutrits by
+\[
+ C\ket{x,y}=3^{-1/2}\sum_a\ket{a,a+x,a+y,a+x+y}.
+\]
+This has parameters $[[4,2,2]]_3$. Restrict to seven of the nine labels. Two-local diagonal pair-difference projectors realize all logical diagonal phases, and weight-two normalizers supply controlled shifts. Of the 36 possible two-label deletions, 18 axial deletions give a connected seven-label invariant transition graph and full $\mathfrak u(7)$; 18 diagonal deletions split into components of size two and five. The code stays protected against a single flag erasure during each code-preserving control. Full controllability permits compiling the complete signed graph but does not establish all 21 equal-magnitude exchanges as simultaneous two-local physical terms. A flag-conditioned carrier probe can be implemented as a sum of three-body terms (one carrier and at most two shares). A directly code-preserving two-body Hamiltonian cannot couple the carrier nontrivially to the flag, by the one-share Knill--Laflamme condition. The replay verifies 2916 erasure cross-traces, 648 controlled shifts and all 36 deletion patterns. \C{L355}
+
+Two-pair partitions reveal two complementary classical commuting logical contexts and one genuine quantum-factor split. After two erasures at a reference probe, local accessible generic tangent ranks are 6,8,8 rather than the full 12, confirmed by modular exact Jacobian certificates. Thus the metric--momentum variables are encoded in correlations, not all present in a lone surviving subsystem. This is an operational connection to the ternary Pauli geometry, not an origin of physical spin two. \C{L356}
+
+The intermediate clock-erasure vulnerability can be avoided using one clean mediator: compute the logical clock label into it by $2^\ell$ reflections, perform the payload reflection once, then uncompute. Any originally correctable clock erasure remains correctable at every prefix for arbitrary clock and payload. The total reflection count is $2^{\ell+1}+1$. The exhaustive checks include 4648 erased marginal comparisons and 756 full paths. A mediator phase fault at the midpoint gives a logical clock phase, so this is not arbitrary-fault protection. The fully transversal encoded comparator preserves joint distance throughout; for level two all weight-three-or-less erasures are correctable, but mixed six-coordinate erasures can fail. \C{L357}
+
+Assign integer energies to the payload, mediator and work ladder. Every reflection can be made energy conserving by shifting the shared work coordinate by the negative change of carrier energy. With a shared work register, intermediate offsets are confined to $[-4,2]$ independent of concatenation depth and the final shift depends only on the logical work, not the erased gauge. A uniform work ladder of width $W$ gives entanglement fidelity $1-104/(81W)$ for the specified protocol; fresh per-gate work cells leave more intermediate information and lose coherence more rapidly. A paired alternating phase echo cancels a common unknown work-register phase exactly on all 756 checked paths, with supplied sign-switch controls. Independent faults, physical recovery and preparation remain open. \C{L358}
+
+\subsection{Inherited instructions can control their own energy access}
+The previous label-symmetric copying law now has two classes of mutable instructions: decoder parities and a distinct proofreading bit. An elementary reversible energy-conserving permutation charges a work token from a supplied one-excitation bath pair only if the inherited decoder creates a blank syndrome bit. With $M$ of four matching parities the packet capacity is binomial with mean $M\eta$. The copied proofreading bit selects strict acceptance or unfiltered capture. Actual complete six-qutrit copying kernels and 81,920 exact capacity checks supply the open population model.
+
+Starting all trajectories with the fully matched but unfiltered program, 96 matched seeds of 240 sweeps evolve on average 42.56 checking organisms among 45.84 survivors; the control ignoring the check bit has 16.14 among 21.55. The strict gate initially reduces individual capture probability, so the eventual enrichment is not a supplied positive fitness bonus. The model also finds a counterexample to energy-only selection: a three-of-four matching decoder extracts less mean packet energy (2.46 versus 3.28) yet has greater strict copy probability (0.114718 versus 0.087007) than the fully matched one. Under an environmental shift the checking strategy reduces adaptation relative to unfiltered control. Useful work, reproduction and proofreading are therefore not equivalent optimizations. The bath and correlated substrate are prepared resources; the population is open stochastic sampling of coherent small-system kernels, not autonomous closed metabolism. \C{L359}

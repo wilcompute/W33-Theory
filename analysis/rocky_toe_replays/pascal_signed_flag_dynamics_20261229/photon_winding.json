@@ -1,0 +1,90 @@
+{
+  "S": [
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      2,
+      4
+    ]
+  ],
+  "S_inverse": [
+    [
+      0.375,
+      -0.125,
+      -0.12499999999999999
+    ],
+    [
+      -0.125,
+      0.375,
+      -0.12499999999999997
+    ],
+    [
+      -0.125,
+      -0.12499999999999997,
+      0.37499999999999994
+    ]
+  ],
+  "controls": [
+    {
+      "L": 8,
+      "ell": 2,
+      "coulomb_projection_norm2": 0.16280510638538187,
+      "harmonic_norm2": 0.0029296875,
+      "bare_path_norm2": 2,
+      "periodic_winding_sensitivity_norm2": 0.16573479388538187,
+      "flat_Brownian_factor_at_T_equals_ell_U_equals_1": 0.8472709058208994,
+      "max_fractional_winding": 0.08286739694269096
+    },
+    {
+      "L": 16,
+      "ell": 4,
+      "coulomb_projection_norm2": 0.17460427794905548,
+      "harmonic_norm2": 0.00146484375,
+      "bare_path_norm2": 4,
+      "periodic_winding_sensitivity_norm2": 0.17606912169905548,
+      "flat_Brownian_factor_at_T_equals_ell_U_equals_1": 0.703182904862422,
+      "max_fractional_winding": 0.07314447584066629
+    },
+    {
+      "L": 32,
+      "ell": 8,
+      "coulomb_projection_norm2": 0.18056656544201918,
+      "harmonic_norm2": 0.000732421875,
+      "bare_path_norm2": 8,
+      "periodic_winding_sensitivity_norm2": 0.1812989873170192,
+      "flat_Brownian_factor_at_T_equals_ell_U_equals_1": 0.4842296752080479,
+      "max_fractional_winding": 0.07237530247190872
+    },
+    {
+      "L": 48,
+      "ell": 12,
+      "coulomb_projection_norm2": 0.18256118168609858,
+      "harmonic_norm2": 0.00048828125,
+      "bare_path_norm2": 12,
+      "periodic_winding_sensitivity_norm2": 0.18304946293609856,
+      "flat_Brownian_factor_at_T_equals_ell_U_equals_1": 0.3334385202767884,
+      "max_fractional_winding": 0.07222384874876825
+    },
+    {
+      "L": 64,
+      "ell": 16,
+      "coulomb_projection_norm2": 0.18355935252609712,
+      "harmonic_norm2": 0.0003662109375,
+      "bare_path_norm2": 16,
+      "periodic_winding_sensitivity_norm2": 0.18392556346359712,
+      "flat_Brownian_factor_at_T_equals_ell_U_equals_1": 0.22960277974452395,
+      "max_fractional_winding": 0.07217021189146565
+    }
+  ],
+  "scope": "Projection identities, not curl-phase expectation or perimeter lower bound."
+}
+

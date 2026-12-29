@@ -1,0 +1,68 @@
+# Localized magnetic tilts close the persistent-flux gap (Dec29q)
+
+Reviewed master 415247b2bff7b4b33e39500f52735e7b71eadc3b, Life v0.34, analysis/rocky_toe_replays/finite_causal_metric_20261229/photon.md and photon_crossings.md (previous pass). This advances the native compact U(1) Hamiltonian at fixed nonzero coupling. The previous stopped-martingale argument controlled crossing-only clusters but not a plaquette that remains at high flux throughout a block. The new localized quantum tilt comparison fills that specific gap. It does not yet prove an interacting photon pole or growing Wilson perimeter bound.
+
+## 1. Ferromagnetic correlation monotonicity in Hamiltonian imaginary time
+
+For finitely many compact angle variables x with normalized Haar measure and any integer character vectors m_j, consider a classical density proportional to exp(sum_j J_j cos(m_j.x)), J_j>=0. Then covariance of cos(a.x) and cos(b.x) is nonnegative for any integer vectors a,b. For a self-contained proof use the independent-double formula for covariance and the Haar-preserving torus covering (x,y)=(u+v,u-v). The product of cosine differences becomes 4 sin(a.u)sin(b.u)sin(a.v)sin(b.v). The doubled Boltzmann factor is exp(2 sum_j J_j cos(m_j.u)cos(m_j.v)). Termwise power-series expansion and independent integration over u and v give
+2 Z^2 Cov(cos(a.x),cos(b.x))
+=4 sum_{n_j>=0} [product_j (2J_j)^(n_j)/n_j!] [integral sin(a.u) sin(b.u) product_j cos(m_j.u)^(n_j) du]^2 >=0.
+Uniform absolute convergence justifies the expansion. Thus each cosine expectation is monotone under increasing any interaction coefficient. This is the classical Ginibre inequality, not a new general correlation theorem.
+
+Apply it to a finite link torus and a Euclidean open time window with constant boundary vector 1. At a temporal step a, use the normalized Wilson convolution kernel e^{cos(theta'-theta)/(Ua)}/I0(1/(Ua)) independently on every link, and exact spatial factors exp[a sum_p K_p(t) cos(C_p theta)] (positive constants from the shifted potential retained in partition ratios). All interaction coefficients are nonnegative even for inhomogeneous plaquette strengths. Therefore any spatial cosine expectation is monotone in all space-time couplings. This applies directly to the Freudenthal complex: integer plaquette characters need not be elementary square plaquettes. No spatial reflection positivity or comparison to an isotropic lattice is required.
+
+Continuum-time transfer: the temporal convolution operator Q_a has single-link Fourier eigenvalues r_n(a)=I_|n|(1/(Ua))/I0(1/(Ua)); fixed-mode expansion r_n(a)=1-U a n²/2+O(a²) gives (Q_a-I)/a -> (U/2) Delta on the trigonometric polynomial core. Q_a is a contraction. Multiplication by e^{-a V} for bounded real nonnegative spatial potential preserves contraction and has generator -V. The Chernoff product formula gives strong convergence of (Q_a e^{-aV})^[t/a] to e^{-tH}, H=-(U/2)Delta+V. Piecewise constant time-dependent spatial couplings use a finite composition of such limits. Bounded multiplication insertions also converge. This argument uses matrix elements of the constant boundary vector, avoiding trace-norm or ultraviolet volume limits. For fixed finite graph, pad the open window on both sides with the uniform vacuum time P, then send P to infinity after the step limit. Positivity improving elliptic semigroup on the compact connected torus gives a unique strictly positive ground Omega and convergence to its normalized ground-state matrix elements. Gauge invariance follows from uniqueness. Uniform comparison on the weakened model can be padded with its own uniform lower coupling and similarly converges. In active window of fixed duration, bounded insertion means permit the integrated comparison. Hence spatial cosine monotonicity holds for finite, inhomogeneous time windows of the stationary continuous-time ground-transform process.
+
+Subtlety: the logarithm of the temporal heat-kernel density does not itself generally have nonnegative nonconstant cosine coefficients, so applying the elementary Ginibre expansion directly to that logarithm is not valid. The Wilson approximation above resolves this without losing continuum time. Numerical control at U a=1 gives log heat-kernel cosine coefficients 1.91903,-0.425459,0.156547,-0.068930 for first four harmonics. On an exact triangular cycle the Wilson transfer control with piecewise strengths (4,2,3,4) approaches the continuous time matrix element .03219089917, error falling from .00072188 at a=.05 to .00004026 at a=.0025.
+
+Primary sources: Ginibre, "General formulation of Griffiths' inequalities", Commun Math Phys 16, 310–328 (1970), https://scixplorer.org/abs/1970CMaPh..16..310G/abstract; and the modern rigorous discussion "Villain Action in Lattice Gauge Theory", https://doi.org/10.1007/s10955-025-03420-1, especially Corollary 1.6 and Remark 1.7. The latter uses another limiting construction for Villain interactions. The native Hamiltonian inhomogeneous-tilt argument here is derived directly from Wilson kernels and does not assume a Villain perimeter theorem.
+
+## 2. Exact local tilt generating function
+
+Let H(U,K)=(U/2) sum_e E_e²+K sum_p V_p with V_p=1-cos B_p, B=C theta. Ground transform gives stationary reversible process X with density Omega². Consider a finite prescribed set A of distinct face/time-block pairs (p,b), all blocks disjoint of common duration h, with faces possibly overlapping or recurring in different blocks. Define
+I_A= sum_(p,b in A) integral_b V_p(X_t) dt.
+Then for 0<=s<=K/2,
+log E_Omega exp(s I_A) <= s h |A| c_K,
+where c_K= sup_p <V_p>_(uniform K/2).
+Proof: at finite Wilson open path level, multiplying by e^{s I_A} decreases specified plaquette coefficients from K to K-s, leaving all other coefficients K. The log partition ratio derivative is sum over marked spacetime cells of their tilted expected V_p, each bounded above by uniform K/2 expected V_p via the preceding correlation monotonicity. Integrate in s, take fixed finite graph continuum time and vacuum padding limits. The bounded potential tilt equivalently has exact Feynman-Kac semigroup expression. This bound is local in the selected marked spacetime volume, not total lattice volume, and requires no independence between faces or blocks.
+
+The prior pass proved harmonic upper bound E_g(U,k)<=sqrt(Uk)/2 Tr sqrt(C^T C)<=sqrt(54 Uk)L^3. Native 12 face types per cell form two symmetry orbits of six: (|a|,|b|)=(1,1), and (1,2) or (2,1), where disjoint binary a,b are successive triangle directions. Coordinate permutations and global inversion (which reverses triangle order) preserve the graph, link kinetic and cosine potential; periodic translations preserve each type. Each orbit therefore has 6L^3 faces with equal expectation. Positivity of kinetic and V implies each face expectation at uniform coupling k is at most E_g(U,k)/(6 k L^3)<=sqrt(3/2)*sqrt(U/k). At k=K/2,
+c_K <= sqrt(3)*sqrt(U/K).
+The inequality is valid even if loose at small K.
+
+Persistent cell: pick 0<epsilon<pi/2, v0=1-cos epsilon. If each of m specified cells has |principal B_p(t)|>epsilon throughout its block, then I_A>=v0 h m. Markov at s=K/2 yields the normalized joint probability bound
+P(all persistent cells) <= min(1, exp[-m beta]), beta=(Kh/2)(v0-sqrt(3)*sqrt(U/K)).
+This is the missing connected-occupation input from the previous pass. It works for arbitrary prescribed local sets including all correlations, and does not merely estimate total defect density.
+
+Actual compact finite model control: isolated tetrahedral sphere with three integer cycle coordinates and fourth triangle cycle c0-c1+c2. At both cutoffs |n_i|<=5 and <=7, tested four uniform strengths K=.3,1,3,8 and four inequivalent inhomogeneous strengths in [K/2,K]; all local expectations were below uniform half-coupling comparisons. Exact finite-matrix continuous-time ground-state tilted propagator with four blocks and recurring masks [0,2],[1],[0,1,3],[2,3], h=.13, s=K/2 gives log mgf .12448686,.21798079,.35758182,.59250583 at cutoff7, below corresponding local bounds .14014398,.33322747,.48950514,.78219320. Largest cutoff5/7 log mgf difference .00014196 (K=8), so these are numerical tests, not spectral enclosures. A separate classical three-variable torus quadrature checked 1,000 arbitrary-character covariance/monotonicity comparisons (worst residual -1.14e-14). No finite quadrature is used as proof.
+
+## 3. Full high-flux-cell cluster theorem
+
+Define a bad face/time cell as one whose angular distance to zero reaches pi/2 anywhere in its duration-h block. A bad cell either visits low-band |principal B|<=epsilon during the block (coarse crossing), or stays outside that low band the entire block (persistent). No other possibility; angular distance to zero is continuous even at the branch cut. The Dec29p stopped-martingale argument applies to any specified crossing set, using d0=cos epsilon-cos(pi/2)=cos epsilon. For completeness: reversible forward-backward cancellation for f=cos B implies any crossing hits magnitude a0=d0/4 in a forward or reverse block martingale. For m crossings take n=ceil(m/2) same direction. The sum of stopped signed martingales has total bracket <=18 U h n using ||C||²<=18 for the actual triangulation, without independence. Union over directions, subsets and signs yields
+P(all m specified crossings) <= min(1, 2^(3/2) exp[-m alpha]), alpha=d0²/(1152Uh)-(3/2)ln2.
+Combine with the new persistent bound: if m specified cells are bad, at least n=ceil(m/2) are crossings or at least n persistent. Union over subsets; when alpha,beta>0,
+P(all specified bad cells) <= min(1, (2^(3/2)+1) exp[-m lambda]),
+lambda=(1/2)min(alpha,beta)-ln2.
+This is a normalized joint probability estimate for ALL bad-flux cells, not just crossing-only components.
+
+Choose cos epsilon=2/3, which maximizes d0 sqrt(v0)=cos epsilon sqrt(1-cos epsilon) for the selected high threshold pi/2. Choose h=(sqrt(3)/36)/sqrt(UK) to balance leading crossing and persistent exponents. With R=sqrt(K/U),
+alpha= R/(72sqrt(3))-(3/2)ln2,
+beta = R/(72sqrt(3))-1/24.
+Thus lambda=R/(144sqrt(3))-(7/4)ln2 on the regime alpha,beta>0. In the spacetime graph adjoin faces sharing an edge in one block, and in neighboring blocks adjoining equal/edge-sharing faces (degree <=47 from native incidence). A deterministic depth-first spanning-tree walk bounds the number of connected m-sets through a root by 47^(2(m-1)). Consequently
+P(root bad component size >= m) <= min(1,(2^(3/2)+1)47^(2(m-1)) exp[-lambda m]).
+For sufficiently large but fixed K/U, lambda>2 ln47 and this is a uniform exponential component-size tail for all high-flux cells, at all volumes and finite time horizons. The conservative sufficient K/U is [144sqrt(3)(2 ln47+(7/4)ln2)]²=4,942,236.877. At 1e7 the cluster exponential rate lambda-2 ln47 is 3.76546 per cell. These enormous constants reflect loose analytic comparisons, not a simulated phase boundary. Any stationary local thermodynamic limit retaining the finite-window joint bounds has no infinite high-flux-cell cluster in this regime. In particular a winding high-flux cluster in a periodic finite volume requires large cell count and is exponentially suppressed. At each instant a nonzero tetrahedral magnetic charge needs a high face by the sum 2pi of four signed principal fluxes. The theorem controls these necessary supports, not a full gauge-dual path-integral gas or electric potential.
+
+## 4. Stronger single-cell and magnetic density law
+
+For one face use the sharper individual bracket 3 U h instead of 18 U h for a sum. The same forward/reverse union gives P(crossing)<=4 exp[-d0²/(96Uh)]. Take cos epsilon=2/3 and h=(1/6)/sqrt(UK) for this single-event estimate, balancing it with persistence. Both exponents leading order R/36, with persistent additive correction sqrt(3)/12. Therefore
+P(|principal B_p(t)|>=pi/2) <= min(1,(4+exp(sqrt(3)/12))exp[-sqrt(K/U)/36]).
+This follows since a high flux at a fixed time makes its containing block bad. Except on Haar-null endpoints a tetrahedron charge magnitude is either zero or one; smooth ground density preserves nullness. Union over four high-face possibilities gives
+<|q_t|> <= min(1, 4(4+exp(sqrt(3)/12))exp[-sqrt(K/U)/36]).
+The previous native quantum estimate was only O(sqrt(U/K)); this is a genuine nonperturbative exponential estimate at all finite sizes and fixed large K/U. Constants are conservative and need not approximate actual defect probabilities.
+
+## 5. Wilson perimeter boundary of the result
+
+The earlier square-aspect Wilson criterion still targets a lower bound on Z_L(T)=<Omega W,exp[-T(H-E_g)]Omega W> of form exp[-a distance-b T-c]. The present proof closes a real probabilistic obstacle: full high-flux cluster tails in the normalized Hamiltonian imaginary-time measure, uniformly in volume/time-step. But small, finite defects and the remaining low-flux field can still affect the Wilson observable nonlocally. A high-cell cluster suppression theorem alone does not bound the phase cancellation of W, nor does it yield photon's pole, dynamical charges, nor proof of a Coulomb phase. Indeed dilute defects are not sufficient in lower dimension where monopole topology differs. The next mathematical target is an explicit decomposition linking connected high-flux clusters plus the smooth-field contribution to the Wilson rectangle itself, with a signed/positive expectation estimate; do not infer it solely from the cluster result.
+
+Replay: OPENBLAS_NUM_THREADS=1 python dec29q_photon.py (NumPy/SciPy), frozen dec29q_photon.json. All assertions executed successfully. The analytic normalized-tail theorem is independent of the numerical controls.
+
