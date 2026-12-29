@@ -2994,5 +2994,54 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13134_except.py",
   "kill": "loss of exceptions under disputes at low error rates"
+ },
+ {
+  "id": "L429",
+  "claim": "In 2+1 the Wigner turn of a frame carried along three directions of motion, half of it for spin 1/2, is a function of six own times and so of six event counts",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13135_turn.py",
+  "kill": "a mismatch with the spinor matrices"
+ },
+ {
+  "id": "L430",
+  "claim": "In an order made by neighbour copying the turn measured from counts follows the true one, with a small offset that does not depend on speed against the floor",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13135_spin.py",
+  "kill": "an error that grows with speed against the floor"
+ },
+ {
+  "id": "L431",
+  "claim": "Recombination with fit partners survives up to about a quarter of the full transmission cost; at full cost it needs a twofold advantage of children with two parents",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13135_price.py",
+  "kill": "survival at higher cost in larger populations"
+ },
+ {
+  "id": "L432",
+  "claim": "Without a cost for further parents, three or four parents usually outcompete two",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13135_price.py",
+  "kill": "a free contest won by two parents"
+ },
+ {
+  "id": "L433",
+  "claim": "Three-parent families with at most n families per pair close after 5, 8 and 120 texts for n=3, 4, 5; no whole number gives flat space",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13135_three.py",
+  "kill": "an error in the count of regular solids"
+ },
+ {
+  "id": "L434",
+  "claim": "Evolved memory length converges from both sides to a finite value if questions are unevenly frequent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13135_memory.py",
+  "kill": "different end lengths from the two starts in longer runs"
+ },
+ {
+  "id": "L435",
+  "claim": "Neighbours who join lists of named sightings find and follow a fact nobody can look up; neighbours who add anonymous tallies lock in",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13135_judge.py",
+  "kill": "lock-in with named sightings and honest names"
  }
 ]

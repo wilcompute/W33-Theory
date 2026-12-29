@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13135:** Wigner turn (half for spin 1/2) from six event counts, blind to the copying floor; mixing bears about a quarter of the full cost, or full cost with doubled care; free contests do not favour two parents; three-parent families close at 5/8/120 (600-cell), never flat; finite evolved memory; named sightings beat echoes.
+
 **Pass 13134:** order-based waves do not see the copying floor's rest frame, floor-based waves do (one loop, cell-size independent); 16-mark diaries recover the order without false links; similarity alone makes no space, partner limit sets curvature; mixing evolves with chosen partners (free only) and reveals the map; disputes keep rare exceptions.
 
 **Pass 13133:** neighbour copying alone gives light cones, rare records give relativistic clocks (Johansson limit shape); rest frame of the floor remains; dimension read from recombined texts (not from clones); one changing example teaches a rule, one fixed never; density excess of records is dice noise (two other guesses refuted).
