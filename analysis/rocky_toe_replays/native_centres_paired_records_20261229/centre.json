@@ -1,0 +1,445 @@
+{
+  "jointFlag": {
+    "signLaplacianSpectra": 128,
+    "unconditionalFlagEntropy": 1.791759469228055,
+    "conditionalCentralPopulation": 0.8571428571428571,
+    "conditionalSatellitePopulation": 0.023809523809523808
+  },
+  "faces": {
+    "A": [
+      11,
+      22,
+      44,
+      88,
+      49,
+      98,
+      69
+    ],
+    "B": [
+      13,
+      26,
+      52,
+      104,
+      81,
+      35,
+      70
+    ],
+    "V": 7,
+    "E": 21,
+    "F": 14,
+    "chi": 0,
+    "affineMaps": 42,
+    "energyChecks": 5376
+  },
+  "syndromeCensus": {
+    "A": {
+      "closureChecks": 64,
+      "zeroSyndromes": 16,
+      "centres": [
+        46,
+        92,
+        57,
+        114,
+        101,
+        75,
+        23
+      ],
+      "readoutChecks": 56
+    },
+    "B": {
+      "closureChecks": 64,
+      "zeroSyndromes": 16,
+      "centres": [
+        78,
+        29,
+        58,
+        116,
+        105,
+        83,
+        39
+      ],
+      "readoutChecks": 56
+    }
+  },
+  "spectra": [
+    {
+      "J": 0.5,
+      "K": 0.755,
+      "dual": false,
+      "gap": 0.040000000000000036,
+      "groundSize": 14
+    },
+    {
+      "J": 0.5,
+      "K": 0.755,
+      "dual": true,
+      "gap": 0.040000000000000036,
+      "groundSize": 14
+    },
+    {
+      "J": 0.5,
+      "K": 1,
+      "dual": false,
+      "gap": 2,
+      "groundSize": 14
+    },
+    {
+      "J": 0.5,
+      "K": 1,
+      "dual": true,
+      "gap": 2,
+      "groundSize": 14
+    },
+    {
+      "J": 0.5,
+      "K": 2,
+      "dual": false,
+      "gap": 4,
+      "groundSize": 14
+    },
+    {
+      "J": 0.5,
+      "K": 2,
+      "dual": true,
+      "gap": 4,
+      "groundSize": 14
+    },
+    {
+      "J": 0.5,
+      "K": 4.5,
+      "dual": false,
+      "gap": 4,
+      "groundSize": 14
+    },
+    {
+      "J": 0.5,
+      "K": 4.5,
+      "dual": true,
+      "gap": 4,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 1.51,
+      "dual": false,
+      "gap": 0.08000000000000007,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 1.51,
+      "dual": true,
+      "gap": 0.08000000000000007,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 2,
+      "dual": false,
+      "gap": 4,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 2,
+      "dual": true,
+      "gap": 4,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 4,
+      "dual": false,
+      "gap": 8,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 4,
+      "dual": true,
+      "gap": 8,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 9,
+      "dual": false,
+      "gap": 8,
+      "groundSize": 14
+    },
+    {
+      "J": 1,
+      "K": 9,
+      "dual": true,
+      "gap": 8,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 3.02,
+      "dual": false,
+      "gap": 0.16000000000000014,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 3.02,
+      "dual": true,
+      "gap": 0.16000000000000014,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 4,
+      "dual": false,
+      "gap": 8,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 4,
+      "dual": true,
+      "gap": 8,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 8,
+      "dual": false,
+      "gap": 16,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 8,
+      "dual": true,
+      "gap": 16,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 18,
+      "dual": false,
+      "gap": 16,
+      "groundSize": 14
+    },
+    {
+      "J": 2,
+      "K": 18,
+      "dual": true,
+      "gap": 16,
+      "groundSize": 14
+    }
+  ],
+  "groundSignChecks": 7056,
+  "tunneling": {
+    "single": {
+      "pathCounts": {
+        "72,24,24,0": 42
+      },
+      "coefficient": 0.010044642857142837,
+      "paths": 5040
+    },
+    "both": {
+      "pathCounts": {
+        "36,36,36,12": 42
+      },
+      "coefficient": 0.009062499999999987,
+      "paths": 5040
+    }
+  },
+  "quantum": [
+    {
+      "dual": false,
+      "h": 0.03,
+      "ground": -11.002923526020316,
+      "polarityGap": 2.9248390376324096e-9,
+      "polarityPerturbationRatio": 0.9985733035050446,
+      "centreGap": 0.002361028448905955,
+      "centrePerturbationRatio": 0.999377121230034,
+      "groundCentreProbability": 0.9994384579002047,
+      "unconditionalEdgeSign": 0.4287317473783163,
+      "maxResidual": 7.993605777301127e-15
+    },
+    {
+      "dual": false,
+      "h": 0.05,
+      "ground": -11.0081136577155,
+      "polarityGap": 3.751902788451389e-8,
+      "polarityPerturbationRatio": 0.9960607106525758,
+      "centreGap": 0.00655117770702951,
+      "centrePerturbationRatio": 0.9982746982140204,
+      "groundCentreProbability": 0.99844486232461,
+      "unconditionalEdgeSign": 0.429014815470973,
+      "maxResidual": 4.440892098500626e-15
+    },
+    {
+      "dual": false,
+      "h": 0.08,
+      "ground": -11.020726112466429,
+      "polarityGap": 3.910175490062784e-7,
+      "polarityPerturbationRatio": 0.989989454225965,
+      "centreGap": 0.01672625576672182,
+      "centrePerturbationRatio": 0.9956104623048703,
+      "groundCentreProbability": 0.9960478127742188,
+      "unconditionalEdgeSign": 0.4296945156542803,
+      "maxResidual": 3.552713678800501e-15
+    },
+    {
+      "dual": false,
+      "h": 0.12,
+      "ground": -11.046430217988394,
+      "polarityGap": 0.0000029327630208797473,
+      "polarityPerturbationRatio": 0.977811173323342,
+      "centreGap": 0.03743102602788895,
+      "centrePerturbationRatio": 0.9902387838065859,
+      "groundCentreProbability": 0.9912377421682926,
+      "unconditionalEdgeSign": 0.43104447315633704,
+      "maxResidual": 1.7763568394002505e-15
+    },
+    {
+      "dual": false,
+      "h": 0.2,
+      "ground": -11.12724254877577,
+      "polarityGap": 0.00003630131274334758,
+      "polarityPerturbationRatio": 0.9411451451978999,
+      "centreGap": 0.1022500461143121,
+      "centrePerturbationRatio": 0.9738099629934485,
+      "groundCentreProbability": 0.9767373097213607,
+      "unconditionalEdgeSign": 0.43499486848814184,
+      "maxResidual": 3.552713678800501e-15
+    },
+    {
+      "dual": false,
+      "h": 0.4,
+      "ground": -11.481537265453834,
+      "polarityGap": 0.0009933481040196313,
+      "polarityPerturbationRatio": 0.8047959176084973,
+      "centreGap": 0.38170599510988446,
+      "centrePerturbationRatio": 0.9088237978806772,
+      "groundCentreProbability": 0.9223693173471488,
+      "unconditionalEdgeSign": 0.4479044294450325,
+      "maxResidual": 4.440892098500626e-15
+    },
+    {
+      "dual": true,
+      "h": 0.03,
+      "ground": -11.002923517210357,
+      "polarityGap": 2.638879337268918e-9,
+      "polarityPerturbationRatio": 0.9985825977083085,
+      "centreGap": 0.002361021543562103,
+      "centrePerturbationRatio": 0.9993741983331652,
+      "groundCentreProbability": 0.9994384615989397,
+      "unconditionalEdgeSign": 0.42873174907628747,
+      "maxResidual": 4.440892098500626e-15
+    },
+    {
+      "dual": true,
+      "h": 0.05,
+      "ground": -11.008113589165005,
+      "polarityGap": 3.385139279998839e-8,
+      "polarityPerturbationRatio": 0.9960869605513823,
+      "centreGap": 0.006551123728607777,
+      "centrePerturbationRatio": 0.9982664729307088,
+      "groundCentreProbability": 0.9984448910998748,
+      "unconditionalEdgeSign": 0.42901482873429897,
+      "maxResidual": 3.0545227805434116e-15
+    },
+    {
+      "dual": true,
+      "h": 0.08,
+      "ground": -11.020725658628029,
+      "polarityGap": 3.52808600112553e-7,
+      "polarityPerturbationRatio": 0.9900564613431467,
+      "centreGap": 0.01672589620142162,
+      "centrePerturbationRatio": 0.9955890596084298,
+      "groundCentreProbability": 0.9960480028428333,
+      "unconditionalEdgeSign": 0.42969460407356186,
+      "maxResidual": 2.6645352591003757e-15
+    },
+    {
+      "dual": true,
+      "h": 0.12,
+      "ground": -11.046427899357266,
+      "polarityGap": 0.000002646405802053664,
+      "polarityPerturbationRatio": 0.9779596674019325,
+      "centreGap": 0.03742917631184817,
+      "centrePerturbationRatio": 0.9901898495197927,
+      "groundCentreProbability": 0.9912387067104911,
+      "unconditionalEdgeSign": 0.4310449298938581,
+      "maxResidual": 2.6645352591003757e-15
+    },
+    {
+      "dual": true,
+      "h": 0.2,
+      "ground": -11.127224584500945,
+      "polarityGap": 0.00003276555769637923,
+      "polarityPerturbationRatio": 0.941539014263771,
+      "centreGap": 0.10223556975261161,
+      "centrePerturbationRatio": 0.9736720928820153,
+      "groundCentreProbability": 0.9767446024313182,
+      "unconditionalEdgeSign": 0.4349985020245875,
+      "maxResidual": 1.9984014443252818e-15
+    },
+    {
+      "dual": true,
+      "h": 0.4,
+      "ground": -11.48126530878134,
+      "polarityGap": 0.0008976705004570817,
+      "polarityPerturbationRatio": 0.8060977913587298,
+      "centreGap": 0.3814845336731789,
+      "centrePerturbationRatio": 0.908296508745664,
+      "groundCentreProbability": 0.9224690929563041,
+      "unconditionalEdgeSign": 0.44796330519169547,
+      "maxResidual": 3.337607967779377e-15
+    }
+  ],
+  "kineticRays": 343,
+  "crossover": [
+    {
+      "x": 0,
+      "energy": 0,
+      "conditionedNegative": 0,
+      "averageQuadratic": 0
+    },
+    {
+      "x": 0.00001,
+      "energy": 0.000029999761902210764,
+      "conditionedNegative": -0.00007000000000000001,
+      "averageQuadratic": 0.000030000000000000004
+    },
+    {
+      "x": 0.01,
+      "energy": 0.029759044538728574,
+      "conditionedNegative": -0.07,
+      "averageQuadratic": 0.03
+    },
+    {
+      "x": 0.2,
+      "energy": 0.4777999115530811,
+      "conditionedNegative": -1.4000000000000001,
+      "averageQuadratic": 0.6000000000000001
+    },
+    {
+      "x": 0.6428571428571429,
+      "energy": 0,
+      "conditionedNegative": -4.5,
+      "averageQuadratic": 1.9285714285714288
+    },
+    {
+      "x": 1,
+      "energy": -1.8032245486636196,
+      "conditionedNegative": -7,
+      "averageQuadratic": 3
+    },
+    {
+      "x": 3,
+      "energy": -15.198684153570664,
+      "conditionedNegative": -21,
+      "averageQuadratic": 9
+    }
+  ],
+  "gadgets": 36,
+  "ququartChecks": 256
+}
+
