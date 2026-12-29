@@ -1,0 +1,106 @@
+\section{From stored record geometry to dynamical fields}\label{sec:recorddynamics}
+
+\emph{In plain words.} The record of a quantum process encodes much more than an outcome distribution. We test which geometrical and dynamical information remains accessible, how clock histories can carry a nontrivial transport, and when coherent work or charged propagation is possible. These are exact results in the indicated mathematical models, not a derivation of all physical laws.
+
+\subsection{The best possible determinant record}
+For an unknown rank-$d$ subspace $W$ of $\mathbb C^D$, $D>d$, let $\rho=P_W/d$. Its determinant ray $\wedge^d W$ has the integral Berry period that the normalized trace connection in Section~\ref{sec:reciprocalconstraints} lacks. From $n$ identical stored mixed records the optimal probability of universally heralding this ray \emph{exactly}, allowing arbitrary quantum instruments, is
+\[
+ p_{n,d}=\frac1{d^n}\sum_{\substack{\lambda\vdash n\\\ell(\lambda)=d}}
+ f^\lambda\dim S_\lambda(\mathbb C^d).
+\]
+Indeed each successful Kraus operator must map $W^{\otimes n}$ to the one-dimensional determinant line. Every product vector of span dimension less than $d$ admits two extensions to distinct $d$-planes; the intersection of their determinant lines is zero. The span of all such product vectors is exactly the sum of Schur--Weyl blocks of row count below $d$. The remaining blocks bound the success probability. Let $A_S$ be the antisymmetric projector on a $d$-subset of slots, $A=\sum_S A_S$. The instrument $A_S A^{-1/2}$ (inverse on support), followed by reordering and discarding unused slots, has total squared Kraus norm equal to the support projector of $A$. Young branching shows that this support consists of all blocks with at least $d$ rows, and each successful output is the desired ray. This realizes the bound without knowing $W$. Schur sampling and efficient approximate antisymmetrization are established related methods \cite{keylwernerlife,antisymcheaplife}; our bound is for exact fixed-copy universal heralding, not approximate or efficient streaming algorithms. \C{L555}
+
+Even with every Choi reference retained, one cannot improve this exact success probability. For an isometry $V$, write the polynomial $f(V)=K\operatorname{vec}(V)^{\otimes n}$ for any success map $K$. The equations $v_j\wedge f(V)=0$ extend from isometries to all full column-rank matrices by the complex Zariski density of the unitary group. At rank-deficient matrices, two different $d$-plane extensions again force $f=0$. Polarization and the multiplicity-free Cauchy decomposition show that the rank-deficient tensors span all symmetric Choi blocks with fewer than $d$ rows. Their probability is the Schur weight of the reference marginal $I/d$. Discarding references attains the upper bound. In contrast, by calling a controllable isometry on $d$ pre-entangled antisymmetric input legs one obtains the determinant deterministically. A record of an operation is not the same resource as the ability to intervene in it. \C{L556}
+
+For qubits $1-p_{n,2}=(n+1)2^{-n}$; for qutrits the two-row hook and Weyl dimensions give
+\[
+ \boxed{1-p_{n,3}=\frac{n^2+3n+8}{8}\left(\frac23\right)^n}.
+\]
+For a derivation set $N=n+1$ and reflect the two-row sum in its midpoint. The relevant binomial moments of the sum $X$ of $N$ fair signs are $\mathbb E X^2=N$, $\mathbb E X^4=3N^2-2N$.
+Three stored qutrit records reach $1/27$, 22 reach $0.9906774115$, and 29 reach $0.9990847508$; disjoint triples with 22 records reach only $0.2321664460$. We verified 120 closed-form identities, 17,346 word insertion shapes, eight actual projector spectra and twelve random embedded three-planes. The subspace and records must be identical, and the ray does not restore the hidden frame or an absolute phase. \C{L557}
+
+For nonuniform positive eigenvalues $p_1\ge\cdots\ge p_d>0$, replace each dimension in the Schur probability by $s_\lambda(p)$. The failure probability $q_n$ has exact exponential rate
+\[
+ (1-p_d)^n\le q_n\le (n+d)^{d(d-1)/2}(1-p_d)^n.
+\]
+Missing the rarest letter forces failure by word insertion; dominance of the highest weight bounds the Schur polynomial, and the multinomial bound on tableau counts gives the upper bound. The rarest occupied information direction determines the exponential rate. Three nonuniform qutrit spectra were checked with rational Jacobi--Trudi weights through 40 copies. \C{L558}
+
+\subsection{Six commuting metric actions, and the curvature they conceal}
+In the binary-port chart of Section~\ref{sec:reciprocalconstraints}, let $Q=I-Z^\dagger Z$ and choose the real positive principal-minor section. The strictly interlacing six Gelfand--Tsetlin eigenvalues, $\nu;\mu_1,\mu_2;\lambda_1,\lambda_2,\lambda_3$, determine a real positive definite representative $R$ in a specified arrowhead sign gauge. Its upper two-by-two block has diagonal entries $\nu,\mu_1+\mu_2-\nu$ and squared off-diagonal entry $(\mu_1-\nu)(\nu-\mu_2)$. The next border components in that block's eigenbasis have squared magnitudes
+\[
+ b_i^2=-\frac{\prod_j(\mu_i-\lambda_j)}{\prod_{k\ne i}(\mu_i-\mu_k)},
+\]
+and the last diagonal is the trace difference. Interlacing makes these positive. The six strict actions are locally equivalent to six real metric coordinates in this sign section; Taking the actual upper branch columns $r_i=\sqrt R e_i$ gives squared tetrahedral edges $R_{ii}$ and $R_{ii}+R_{jj}-2R_{ij}$ and volume $\sqrt{\det R}/6$. This does not select physical rods dynamically. \C{L559}
+
+Starting at $Z_0=\sqrt{I-R}$, the six commuting spectral-projector flows on principal subblocks, $Z\mapsto Z\exp(i\theta E_{k,j}(Q_k))$, give periodic angle variables. The normalized trace Berry form pulls back (with the connection convention of the verifier) to $(1/3)\sum(\lambda_{k,j}-1)d\theta_{k,j}$, with curvature $(1/3)\sum d\lambda_{k,j}\wedge d\theta_{k,j}$. For $g=\operatorname{vec}_{\mathrm{sym}} R$ and Jacobian $J=\partial g/\partial\lambda$, local momenta are $p=-J^{-t}\theta/3$ with $F=\sum dp_i\wedge dg_i$. Thus a true local canonical chart can be built from six branch coordinates and six conjugate record angles. It uses a chosen chart and sign section, not a gravitational kinetic action. \C{L560}
+
+A more stringent test retains the entire frame connection. For a real base $V=(S,Z)^t$ with $S^2=R$, $M=Z^2=I-R$, the horizontal derivatives of action flows with embedded projectors $E,F$ yield the matrix curvature
+\[
+ S(EMF-FME)S.
+\]
+Its trace is zero along these fixed-action flows, while the matrix need not vanish. Polar overlap links transform covariantly under independent input-frame choices. Their determinant gives only determinant-line holonomy, not the traceless curvature. A rational-complex witness even has a nonzero imaginary determinant of the three-by-three traceless anti-Hermitian curvature (approximately $-0.0005261594i$); it cannot be conjugate to a real antisymmetric three-dimensional rod curvature. A real orthogonal connection needs a further physical reality condition. The metric actions and determinant can be identical while non-Abelian geometry differs. \C{L561}
+
+\subsection{A clock graph with coherent winding}
+Consider even $N$ periodic wires with adjacent height differences $\pm1$, half of each sign, and a height anchor modulo $2T$. Legal local height changes flip nearest minima to maxima (or the reverse) by two, giving $T\binom{N}{N/2}$ clock states. The corresponding disjoint incomparable brickwork events commute, even when successive overlapping gates do not. On the universal cover the path product is flat; a uniform winding of all heights by $2T$ carries the actual $T$-round Floquet operation $F^T$. This legal-cut graph follows the established toroidal circuit-history construction \cite{breuckmannterhallife}. It is a non-Cartesian history space, not the independent fixed-support clocks of the earlier obstruction. A positive propagation Laplacian on the periodic graph has zero-energy matter exactly in $\operatorname{Fix}(F^T)$ after untwisting local edges. A finite cyclic clock with nontrivial holonomy cannot be a zero-energy witness of arbitrary matter states. \C{L562}
+
+For a Floquet eigenphase $\theta$ distribute the twist over $NT$ forward events. On an unweighted ring equal numbers of local minima and maxima give zero signed divergence. Ground-state perturbation theory gives exact curvature
+\[
+ E_0''(0)=\frac1{2(N-1)T^2}.
+\]
+With positive rates $w_i$ local phase $\theta/(Tw_i\sum_j1/w_j)$ leaves weighted divergence zero, and
+\[
+ E_0''(0)=\frac{N}{2(N-1)T^2\sum_i1/w_i}.
+\]
+This reciprocal rate law is a harmonic-mean clock susceptibility; it is not the signed DeWitt kinetic form. Exact finite graph checks include 6,328 transport edges and full 486- and 972-dimensional matter-clock spectra. A concrete swap circuit transports matter farther at each round rather than saturating a constant radius. In the actual $N=6,T=2$ clock, a quantum register controlling one rate between $1$ and $.05$ with coherent mixing $.006$ changes the weak-rate ground-state probability from $1/2$ at $\theta=0$ to $.979007$ at $\theta=2$. This is reciprocal rate selection, not universal gravitational coupling. Clock state space grows, and the graph and gates are supplied. No physical spin-two field has yet appeared. \C{L563}
+
+\subsection{A local source of coherent work}
+On a connected $n$-site graph with fixed $M$ bosons, write $c_e=(a_i+a_j)/\sqrt2$, $d_e=(a_i-a_j)/\sqrt2$ for each edge. The pair collision $L_e=c_e^\dagger d_e$ damps a relative mode into a common mode without changing total number. A two-outcome collision uses $K_1=\epsilon L_e$, $K_0=\sqrt{I-\epsilon^2L_e^\dagger L_e}$ with $\epsilon$ sufficiently small, and an initially blank neutral ancilla. The relative-mode cooling jump is established in dissipative condensate preparation \cite{diehllife}. The fixed-number uniform condensate $\ket{W_M}$ is dark. Products of adjoint jumps on it span the whole $M$-boson space in at most $M$ jumps: at excitation grade $r$ the highest component is a nonzero constant times products of the edge-difference creation modes on $\ket{W_{M-r}}$. Connectedness spans the relative one-particle space, and induction spans its symmetric powers. For the uniformly mixed edge channel $\mathcal E$, $\delta=\lambda_{\min}((\mathcal E^\dagger)^M(P_W)-P_W)$ restricted to the orthogonal complement is strictly positive. Thus
+\[
+ 1-F_k\le(1-\delta)^{\lfloor k/M\rfloor}(1-F_0).
+\]
+Local dissipation can prepare the common work mode from arbitrary fixed-number input; no externally coordinated spatial pulse is necessary, but the ordered collision mechanism and fresh entropy sinks are real resources. \C{L564}
+
+After unbiased particle addition, which alone does not generate condensation, the same collisions restore it. In a three-site test with two initial bosons and one addition, fidelity rises from $0.6$ to $0.9999994$ in 100 collisions. The closed alternative is a local clocked collection and spreading of bosons, using a known-number local fusion for refill; it is exactly unitary but requires a supplied low-entropy program and clock. A real passive static splitter can transfer a localized number state perfectly, but its time-averaged probability of remaining in an orthogonal pure target mode is bounded by $\binom{2M}{M}/4^M$; a two-frequency Rabi oscillation attains the bound. Preparation, retention and replenishment are distinct tasks. \C{L565}
+
+\subsection{Geometry can survive invisibly in the process memory}
+The ten-direction and icosahedral spin-one record ensembles give the same single-use channel, as in the earlier complete-design calculation. The process-tensor framework \cite{pollockprocesslife} distinguishes such histories from their one-use marginals. With independently fresh axes they agree at all uses. However, let the direction be frozen across two uses in each of two independent blocks, sharing an unknown common orientation. Prepare four maximally entangled Choi probes and measure the product of two matched SWAP observables between blocks. For rotation angle $\theta$ with $t=\cos\theta$, and dot product $x$ of frozen axes, the expected observable is $(A+Bx+Cx^2)^4$, where
+\[
+ A=t(t+2)/3,\quad B=2(1-t^2)/3,\quad C=(1-t)^2/3.
+\]
+The first four dot moments coincide; the differences for orders 5 through 8 (ten-direction minus icosahedral) are
+\[
+ (8/225,-32/1875,1624/28125,-4352/140625).
+\]
+The positive terms dominate throughout $0<\theta\le\pi/2$. Once independent identity coins are included, the unflagged contrast equals the rotation-only contrast times the fourth power of its rotation probability, approaching $283/62500$. No external directional reference or recorded axis label is read. With predetermined block uses and hidden common frame, three or fewer probes cannot distinguish these geometries; one block has at most one active use, or all probes share a single Haar-distributed axis. \C{L566}
+
+If latent axes persist within the two blocks with probabilities $\alpha,\beta$, the four-probe covariance of the one-pair SWAP observable is $\alpha\beta\operatorname{Var}(F(x))$, where $F$ includes the independent identity coins. Any one-block refresh kills this covariance by isotropic conditional averaging. A latent refresh process with persistence $r$ per tick yields ratios $r^{s_1+s_2}$ when the internal separations are $s_1,s_2$. Geometry is then detectable through memory rather than a one-use carrier. The witness is small, and these are supplied causal memory models, not an absolute clock or spacetime derivation. \C{L567}
+
+\subsection{A finite-step isotropic Weyl pair with dynamical links}
+The previous reciprocal-reflection walk had a same-quasienergy Fermi shell. A new supplied regulator uses a palindromic product of nine finite-range factors. With Pauli matrices, choose
+\[
+ H_x=\sin k_x\sigma_x-\cos k_x\sigma_z,\quad
+ H_y=\sin k_y\sigma_y-\cos k_y\sigma_z,\quad H_0=2\sigma_z,
+\]
+and $H_{z\pm}=(\pm\sin k_z\sigma_x-\cos k_z\sigma_z)/2$. The ordered factor generators, exponentiated with $-i\theta$, are
+\[
+\tfrac12H_x,\ \tfrac12H_y,\ \tfrac12H_0,\ \tfrac12H_{z+},\ H_{z-},\ \tfrac12H_{z+},\ \tfrac12H_0,\ \tfrac12H_y,\ \tfrac12H_x.
+\] Each squares to a scalar; hence the exponentials are exactly finite range. The summed two-band symbol $h$ has a lower bound $|h|\ge 2\operatorname{dist}(k,\{(0,0,\pm\pi/2)\})/(3\pi)$ on the periodic momentum cube. Palindromic oddness bounds the derivative error of the vector part divided by $\theta$ by $\sqrt3(\cosh(5\theta)-1)$. For $\theta=.09$ it is strictly less than the lower bound coefficient; the product equals the identity exactly at the two targeted nodes and nowhere else at zero phase. The norm bound $\|U-I\|\le5\theta$ excludes $\pi$ nodes. The two Berry degrees are opposite. \C{L568}
+
+Linear isotropy can be made exact at finite $\theta$ by weighting the three directions with $a=1$, $b=\arcsin(2\sin\theta)/\theta-1$, $c=2\arcsin(\sin\theta/2)/\theta$ and replacing $H_0$ by $(a+b)\sigma_z$. The three absolute slopes become $\sin\theta$; the weighted derivative bound continues to exclude extra nodes. These weights are calibrated, not derived. Applied to an untuned background-flux walk, the $6^2,10^2,14^2$ cross-sections give crossings at $|k_*|=1.48495,1.53952,1.55478$ for one flux quantum, with opposite slopes tending to one in Hamiltonian units. Reversed flux reverses the crossing signs, and two flux quanta double the sign jumps. Net flow is zero. Local uniform charge commuting with the two-band walk must commute with its three independent node derivatives, hence is scalar; the opposite nodes carry the same charge and cancel both linear and cubic Abelian anomalies. No single chiral species or interacting anomaly inflow is established. \C{L569}
+
+The split factors also admit genuine reciprocal quantum links: replace the translation by a unitary matter hop with its compensating electric shift in the physical Gauss sector. Each spin hopping coefficient is nilpotent, so $H_j^2$ remains scalar with operator-valued links. An actual $157464$-dimensional $\mathbb Z_3$ thin periodic graph with a static neutralizing source passed 236196 Gauss shift checks and gave electric occupation $5.29744\to1.43574$ after ten macrosteps as the electric coefficient changed from zero to $.6$; the matter probability changed too. These are finite one-particle results; neither the thin graph nor the finite group supplies interacting continuum chiral matter. \C{L570}
+
+\subsection{Compact gauge sectors, critical groups and mobile charges}
+For a finite connected graph with divergence $D$, $\Delta=DD^t$, and compact link angles, define the Coulomb scalar $C(q)=h q^t\Delta^+q/2$ for neutral integral source $q$. For any smooth real gauge-invariant multiplication potential, the compact character $e^{iD^tu\cdot A}$ with integral vertex vector $u$ maps the $q$ sector to $q+\Delta u$; the Hamiltonian changes by exactly $C(q+\Delta u)-C(q)$. Consequently the \emph{entire} Coulomb-subtracted spectrum, including degeneracies and thermal free energy, depends only on the critical-group class $[q]\in\mathbb Z^V_0/\Delta\mathbb Z^V$. The modulus/phase kinetic decomposition gives $E_q-E_0\ge C(q)$, and strict positivity of the neutral ground state means equality is possible exactly when the phase gradient $D^t\Delta^+q$ is integral, equivalently $[q]=0$. This holds at every finite positive elementary $h$, including confining comparators. It is a stronger false positive for static Coulomb diagnostics: arithmetic charge multiples can produce exact Coulomb-shaped energies without a photon. \C{L571}
+
+The minimum exact-floor dipole multiple is its critical-group order. Exact integer solves give $162,960,8250,997920$ on the cubic tori of side 3 through 6. On the native 15-vertex Freudenthal torus and its factors 2 and 3 the orders are respectively 15, $7575100056873869520$, and a 50-digit integer. This is a graph arithmetic result, not a physical charge spectrum. On a periodic graph the exact-floor ground has zero harmonic electric flow; an elementary charged hop changes that flow by $Q$ times its displacement. Its matrix element between two exact-floor grounds is therefore identically zero. Even on an open short-cycle edge the overlap is bounded by $4\sqrt{\langle E_e^2\rangle}/|Q(1-R_{\rm eff})|$, where $R_{\rm eff}$ is the effective resistance. The arithmetic shortcut fails to supply mobile matter. \C{L572}
+
+A separate double-scaling construction genuinely keeps reciprocal matter coupling finite: choose $h=m^{-20}$, $Q_m=\operatorname{round}(\lambda/\sqrt h)$ and follow one conserved harmonic-flow branch instead of minimizing independently for every particle position. This retains Coulomb interaction of coefficient $\lambda^2$ and Peierls phases $\exp(i\lambda(P_W e)\cdot z)$ in the coexact oscillator coordinate $z=A/\sqrt h$. The harmonic-flow energy is $O(m^{-1})$ for nonwrapping paths of diameter $O(m)$. For localized matter and the harmonic vacuum with injective chart cutoff $r=m^{-4}$, a coherent-state Dyson expansion bounds the quartic Taylor error uniformly per plaquette at fixed time horizon. The norm error from the Schr\"odinger residual is bounded by constants times
+\[
+ h m^3 + (\sqrt h/r)m^{3/2}+hm^3/r^2+m^{-1},
+\]
+which vanishes under the stated scaling. Hence actual compact reciprocal finite-volume evolution converges in norm to the interacting oscillator--particle reference uniformly on each fixed time interval, rather than only to independent free oscillators. The earlier sharp vacuum photon poles apply to the same weak/refinement family; this is not a proof of sharp charged-sector poles or a fixed elementary coupling Coulomb phase. \C{L573}
+
+Twenty-five fixed-coupling compact square spectra confirm the arithmetic identity (nontrivial charge twists included). In the reciprocal mobile-charge square, $Q=16$, $h=.005625$ and $\lambda=1.2$, the actual compact evolution at time 3 matches the interacting oscillator comparator with fidelity $.999998716$, versus $.829226$ at $Q=1,h=1.44$. Matter--field entanglement reaches $.19705$ bits, and field excitation is nonzero. All basis hops preserve Gauss. The large-volume theorem uses the nonwrapping branch, supplied hopping and growing charge representation, while the square test is a finite compact comparator with wrap transitions. Neither is a realistic relativistic charged particle. \C{L574}
+
+\paragraph{Boundary of the result.} The critical-group law explains why static energies alone cannot certify radiation, the legal clock graph connects nontrivial transport to exchange rates, and the temporal record geometry now possesses actual local Gram and momentum coordinates. The common challenge is a dynamics selecting both the correct real orientation and the signed kinetic response, with stable mobile physical excitations at finite elementary coupling. None of the supplied interactions alone implies that law.

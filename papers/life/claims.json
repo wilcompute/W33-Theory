@@ -3876,5 +3876,145 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/novel.py",
   "kill": "failed contraction, normalization or success rate"
+ },
+ {
+  "id": "L555",
+  "claim": "Universal exact fixed-copy determinant herald equals full-row Schur weight",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/determinant_records.py",
+  "kill": "successful instrument exceeding Schur weight"
+ },
+ {
+  "id": "L556",
+  "claim": "Pure Choi references do not improve exact determinant herald; oracle input can",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/determinant_records.py",
+  "kill": "counterexample to rank-deficient tensor nullity"
+ },
+ {
+  "id": "L557",
+  "claim": "Qutrit determinant failure is polynomial times (2/3) to power n",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/determinant_records.py",
+  "kill": "hook formula or tensor instrument mismatch"
+ },
+ {
+  "id": "L558",
+  "claim": "Nonuniform determinant failure exponential rate is one minus smallest eigenvalue",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/determinant_records.py",
+  "kill": "Schur weight violates bound"
+ },
+ {
+  "id": "L559",
+  "claim": "Six strict interlacing branch spectra determine a positive Gram metric in chosen sign section",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/novel.py",
+  "kill": "failed inverse spectral or Gram identities"
+ },
+ {
+  "id": "L560",
+  "claim": "Six spectral flows supply canonical local metric and periodic momentum pairs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/novel.py",
+  "kill": "failed Berry pullback or Poisson bracket"
+ },
+ {
+  "id": "L561",
+  "claim": "Fixed metric and determinant can conceal complex traceless non-Abelian curvature",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/novel.py",
+  "kill": "zero curvature or real-frame conjugacy of witness"
+ },
+ {
+  "id": "L562",
+  "claim": "Periodic causal-cut history zero modes select the Floquet-fixed matter space",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/gravity.py",
+  "kill": "clock loop or full-spectrum mismatch"
+ },
+ {
+  "id": "L563",
+  "claim": "Clock winding susceptibility is harmonic mean of rates; quantum rate responds",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/gravity.py",
+  "kill": "failed exact curvature or feedback replay"
+ },
+ {
+  "id": "L564",
+  "claim": "Connected local number-preserving collisions contract toward common condensate",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/prep.py",
+  "kill": "adjoint-span or dark-state failure"
+ },
+ {
+  "id": "L565",
+  "claim": "Cooling restores refill coherence; passive real fixed-target retention has binomial bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/prep.py",
+  "kill": "mixing counterexample or passive bound violation"
+ },
+ {
+  "id": "L566",
+  "claim": "Four frozen-axis probes optimally distinguish equal marginal channels in specified model",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/records.py",
+  "kill": "three-call distinction or four-call contrast zero"
+ },
+ {
+  "id": "L567",
+  "claim": "Four-probe excess covariance isolates latent refresh persistence",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/records.py",
+  "kill": "conditional average or contraction mismatch"
+ },
+ {
+  "id": "L568",
+  "claim": "Supplied finite-range palindrome has exactly two opposite Weyl nodes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/chiral.py",
+  "kill": "extra zero or pi node within analytic bound"
+ },
+ {
+  "id": "L569",
+  "claim": "Calibrated finite-angle Weyl slopes equal; local charges vectorlike with opposite flow",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/chiral.py",
+  "kill": "failed slope or non-scalar local charge commutant"
+ },
+ {
+  "id": "L570",
+  "claim": "Dynamical Z3 link split evolution preserves Gauss and exhibits reciprocal response",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/chiral.py",
+  "kill": "Gauss violation or norm failure"
+ },
+ {
+  "id": "L571",
+  "claim": "Coulomb-subtracted compact spectrum is critical-group periodic; equality iff integer Laplacian image",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/photon.py",
+  "kill": "spectral shift or strictness counterexample"
+ },
+ {
+  "id": "L572",
+  "claim": "Minimum exact-floor dipole class order and harmonic obstruction to local hopping",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/photon.py",
+  "kill": "failed denominator solve or forbidden winding matrix element"
+ },
+ {
+  "id": "L573",
+  "claim": "Growing charge with decreasing elementary coupling gives finite reciprocal oscillator-particle comparison",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/photon.py",
+  "kill": "finite-time cutoff or residual bound fails"
+ },
+ {
+  "id": "L574",
+  "claim": "Mobile compact square replay approaches interacting oscillator with nonzero entanglement",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/photon.py",
+  "kill": "failed fidelity or Gauss checks"
  }
 ]
