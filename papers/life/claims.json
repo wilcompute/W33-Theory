@@ -2707,5 +2707,47 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13131_lasting.py",
   "kill": "a fixed-goal world that settles on such programs as often"
+ },
+ {
+  "id": "L388",
+  "claim": "Causal order can be recovered from the numbers of shared marks alone; exactly without loss, and with half of the marks lost to 99 percent of pairs if marks are kept in 1000 copies, never reversed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13132_order.py",
+  "kill": "reversed or unrecoverable order at high redundancy"
+ },
+ {
+  "id": "L389",
+  "claim": "For slices of growing thickness in 3+1 random orders the entropy levels off while the number of waves keeps growing; its growth with density is still faster than the edge law",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13132_strip.py",
+  "kill": "renewed growth with thickness in larger orders"
+ },
+ {
+  "id": "L390",
+  "claim": "In one-field Kasner universes record capacity grows as a power of the number of events, from $1/3$ to $1$, the maximum being reached only for isotropic expansion",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13132_uneven.py",
+  "kill": "an algebraic error"
+ },
+ {
+  "id": "L391",
+  "claim": "With equal numbers of places, learning worlds need 3.4 times longer in a $2\\times800$ shape than in a square",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13132_uneven.py",
+  "kill": "equal learning times in other learning tasks"
+ },
+ {
+  "id": "L392",
+  "claim": "Layer growth in 1+1 from the counts of single random events scatters by about 20 percent for counts spread over ten neighbours and fails for three and thirty",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13132_dice.py",
+  "kill": "a stable growth at other spreads"
+ },
+ {
+  "id": "L393",
+  "claim": "Worlds that met the two most different of four versions of a goal solve the two unseen versions; worlds that met two similar versions do not",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13132_unseen.py",
+  "kill": "failure on unseen versions for programs solving the two extremes"
  }
 ]
