@@ -1,0 +1,276 @@
+{
+  "reference": [
+    {
+      "d": 2,
+      "exactIntegerReferenceTransfer": true
+    },
+    {
+      "d": 3,
+      "exactIntegerReferenceTransfer": true
+    },
+    {
+      "d": 5,
+      "exactIntegerReferenceTransfer": true
+    },
+    {
+      "d": 9,
+      "exactIntegerReferenceTransfer": true
+    }
+  ],
+  "thermal": [
+    {
+      "d": 2,
+      "error": 0.1,
+      "betaDelta": 2.1972245773362196,
+      "betaQ": 0.8788898309344879,
+      "entropyDecrease": 0.3680642071684971,
+      "relativeEntropy": 0.5108256237659907
+    },
+    {
+      "d": 2,
+      "error": 0.01,
+      "betaDelta": 4.59511985013459,
+      "betaQ": 2.251608726565949,
+      "entropyDecrease": 0.637145646205098,
+      "relativeEntropy": 1.614463080360851
+    },
+    {
+      "d": 2,
+      "error": 0.001,
+      "betaDelta": 6.906754778648554,
+      "betaQ": 3.446470634545628,
+      "entropyDecrease": 0.6852399254477132,
+      "relativeEntropy": 2.761230709097915
+    },
+    {
+      "d": 3,
+      "error": 0.1,
+      "betaDelta": 2.8903717578961645,
+      "betaQ": 1.6378773294744933,
+      "entropyDecrease": 0.7042145972206668,
+      "relativeEntropy": 0.9336627322538262
+    },
+    {
+      "d": 3,
+      "error": 0.01,
+      "betaDelta": 5.288267030694535,
+      "betaQ": 3.472628683489411,
+      "entropyDecrease": 1.0356792825076628,
+      "relativeEntropy": 2.4369494009817485
+    },
+    {
+      "d": 3,
+      "error": 0.001,
+      "betaDelta": 7.599901959208498,
+      "betaQ": 5.05900140417979,
+      "entropyDecrease": 1.0900118863753174,
+      "relativeEntropy": 3.9689895178044727
+    },
+    {
+      "d": 9,
+      "error": 0.1,
+      "betaDelta": 4.276666119016055,
+      "betaQ": 3.3738143827793325,
+      "entropyDecrease": 1.6641974497767877,
+      "relativeEntropy": 1.7096169330025448
+    },
+    {
+      "d": 9,
+      "error": 0.01,
+      "betaDelta": 6.674561391814426,
+      "betaQ": 5.866197845472456,
+      "entropyDecrease": 2.120428627564574,
+      "relativeEntropy": 3.745769217907883
+    },
+    {
+      "d": 9,
+      "error": 0.001,
+      "betaDelta": 8.98619632032839,
+      "betaQ": 7.978743866193795,
+      "entropyDecrease": 2.1872378806823076,
+      "relativeEntropy": 5.7915059855114865
+    },
+    {
+      "d": 33,
+      "error": 0.1,
+      "betaDelta": 5.662960480135946,
+      "betaQ": 4.925059569087929,
+      "entropyDecrease": 2.8248509977950595,
+      "relativeEntropy": 2.100208571292869
+    },
+    {
+      "d": 33,
+      "error": 0.01,
+      "betaDelta": 8.060855752934316,
+      "betaQ": 7.7359788392554485,
+      "entropyDecrease": 3.4058486680836357,
+      "relativeEntropy": 4.330130171171811
+    },
+    {
+      "d": 33,
+      "error": 0.001,
+      "betaDelta": 10.37249068144828,
+      "betaQ": 10.047800291329006,
+      "entropyDecrease": 3.4851345704514483,
+      "relativeEntropy": 6.562665720877554
+    }
+  ],
+  "head": [
+    {
+      "M": 16,
+      "meanReturn": 0.08823529411764708,
+      "trajectory": [
+        {
+          "t": 5,
+          "p0": 0.00007559518637773337,
+          "resetSuccessForD9Error01": 0.989933560230639
+        },
+        {
+          "t": 10,
+          "p0": 0.00004440866506281355,
+          "resetSuccessForD9Error01": 0.989960969717706
+        },
+        {
+          "t": 20,
+          "p0": 0.008326928846909509,
+          "resetSuccessForD9Error01": 0.9826815547578829
+        },
+        {
+          "t": 40,
+          "p0": 0.09745089340638508,
+          "resetSuccessForD9Error01": 0.9043514925728325
+        },
+        {
+          "t": 50,
+          "p0": 0.14171639591849905,
+          "resetSuccessForD9Error01": 0.8654470342538525
+        }
+      ]
+    },
+    {
+      "M": 64,
+      "meanReturn": 0.02307692307692309,
+      "trajectory": [
+        {
+          "t": 5,
+          "p0": 0.0000755951863784887,
+          "resetSuccessForD9Error01": 0.9899335602306385
+        },
+        {
+          "t": 10,
+          "p0": 0.00004466666487104427,
+          "resetSuccessForD9Error01": 0.9899607429645411
+        },
+        {
+          "t": 20,
+          "p0": 0.000039714144034360224,
+          "resetSuccessForD9Error01": 0.9899650956800764
+        },
+        {
+          "t": 40,
+          "p0": 0.0000019640128191217497,
+          "resetSuccessForD9Error01": 0.9899982738509556
+        },
+        {
+          "t": 50,
+          "p0": 0.0000023807733465470294,
+          "resetSuccessForD9Error01": 0.9899979075647587
+        }
+      ]
+    },
+    {
+      "M": 128,
+      "meanReturn": 0.011627906976744179,
+      "trajectory": [
+        {
+          "t": 5,
+          "p0": 0.00007559518637849003,
+          "resetSuccessForD9Error01": 0.9899335602306385
+        },
+        {
+          "t": 10,
+          "p0": 0.00004466666487104302,
+          "resetSuccessForD9Error01": 0.9899607429645411
+        },
+        {
+          "t": 20,
+          "p0": 0.00003971414403435917,
+          "resetSuccessForD9Error01": 0.9899650956800764
+        },
+        {
+          "t": 40,
+          "p0": 0.0000019640128191172956,
+          "resetSuccessForD9Error01": 0.9899982738509556
+        },
+        {
+          "t": 50,
+          "p0": 0.0000023805621349500353,
+          "resetSuccessForD9Error01": 0.9899979077503903
+        }
+      ]
+    },
+    {
+      "M": 256,
+      "meanReturn": 0.005836575875486378,
+      "trajectory": [
+        {
+          "t": 5,
+          "p0": 0.00007559518637848878,
+          "resetSuccessForD9Error01": 0.9899335602306385
+        },
+        {
+          "t": 10,
+          "p0": 0.00004466666487104659,
+          "resetSuccessForD9Error01": 0.9899607429645411
+        },
+        {
+          "t": 20,
+          "p0": 0.000039714144034360095,
+          "resetSuccessForD9Error01": 0.9899650956800764
+        },
+        {
+          "t": 40,
+          "p0": 0.000001964012819117985,
+          "resetSuccessForD9Error01": 0.9899982738509556
+        },
+        {
+          "t": 50,
+          "p0": 0.0000023805621349482637,
+          "resetSuccessForD9Error01": 0.9899979077503903
+        }
+      ]
+    }
+  ],
+  "clock": [
+    {
+      "mean": 1,
+      "maxEntropy": 1.3862943611198906,
+      "numericalGeometricEntropy": 1.3862943611198906
+    },
+    {
+      "mean": 2,
+      "maxEntropy": 1.909542504884438,
+      "numericalGeometricEntropy": 1.9095425048844374
+    },
+    {
+      "mean": 4,
+      "maxEntropy": 2.5020121176909393,
+      "numericalGeometricEntropy": 2.5020121176909362
+    },
+    {
+      "mean": 16,
+      "maxEntropy": 3.803207293119179,
+      "numericalGeometricEntropy": 3.8032072931191694
+    },
+    {
+      "mean": 64,
+      "maxEntropy": 5.166655208197426,
+      "numericalGeometricEntropy": 5.166655208197384
+    },
+    {
+      "mean": 256,
+      "maxEntropy": 6.5471280313036,
+      "numericalGeometricEntropy": 6.547128031303393
+    }
+  ]
+}

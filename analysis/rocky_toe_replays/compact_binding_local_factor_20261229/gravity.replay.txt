@@ -1,0 +1,189 @@
+{
+  "simplexCount": 24,
+  "results": [
+    {
+      "k": [
+        0.4,
+        0.3,
+        0.2,
+        0.1
+      ],
+      "gaugeRank": 4,
+      "maxGauge": 3.3290677966842037e-16,
+      "zeroEigenvalues": 5,
+      "negative": 1,
+      "positive": 9,
+      "minNonzero": 0.031623721846306664
+    },
+    {
+      "k": [
+        1,
+        1.2,
+        0.2,
+        -0.4
+      ],
+      "gaugeRank": 4,
+      "maxGauge": 3.2321330609121455e-16,
+      "zeroEigenvalues": 5,
+      "negative": 1,
+      "positive": 9,
+      "minNonzero": 0.13753769549376182
+    },
+    {
+      "k": [
+        0.2,
+        0,
+        0,
+        0
+      ],
+      "gaugeRank": 4,
+      "maxGauge": 1.1595611929613585e-16,
+      "zeroEigenvalues": 5,
+      "negative": 1,
+      "positive": 9,
+      "minNonzero": 0.0017561378354870203
+    },
+    {
+      "k": [
+        0,
+        0,
+        0,
+        0.2
+      ],
+      "gaugeRank": 4,
+      "maxGauge": 1.8501198954522922e-16,
+      "zeroEigenvalues": 5,
+      "negative": 1,
+      "positive": 9,
+      "minNonzero": 0.0017561378354872701
+    },
+    {
+      "k": [
+        0.07,
+        0.11,
+        0.13,
+        0.17
+      ],
+      "gaugeRank": 4,
+      "maxGauge": 8.549647184960895e-16,
+      "zeroEigenvalues": 5,
+      "negative": 1,
+      "positive": 9,
+      "minNonzero": 0.007287149789920456
+    }
+  ],
+  "tt": [
+    {
+      "x": 0.5,
+      "plus": 0.12241743810962741,
+      "cross": 0.12327470092041241,
+      "plusOverK2": 0.48966975243850963,
+      "crossOverK2": 0.49309880368164966,
+      "mix": [
+        -5.075350628084246e-18,
+        -3.4694469519536154e-17
+      ]
+    },
+    {
+      "x": 0.25,
+      "plus": 0.031087578289355378,
+      "cross": 0.0311416624463669,
+      "plusOverK2": 0.49740125262968604,
+      "crossOverK2": 0.4982665991418704,
+      "mix": [
+        1.7347234759768005e-18,
+        1.3877787807814457e-17
+      ]
+    },
+    {
+      "x": 0.125,
+      "plus": 0.007802332770671161,
+      "cross": 0.007805720964475897,
+      "plusOverK2": 0.4993492973229543,
+      "crossOverK2": 0.4995661417264574,
+      "mix": [
+        -1.0842021724853039e-19,
+        5.20417042793042e-18
+      ]
+    },
+    {
+      "x": 0.0625,
+      "plus": 0.0019524892999011056,
+      "cross": 0.001952701186138111,
+      "plusOverK2": 0.49983726077468305,
+      "crossOverK2": 0.49989150365135643,
+      "mix": [
+        3.009265538105057e-36,
+        1.925929944387236e-34
+      ]
+    }
+  ],
+  "row15": 0,
+  "denom": 48,
+  "wardTerms": 720,
+  "rankCensus": {
+    "4": 1,
+    "10": 255
+  },
+  "gaugeCensus": {
+    "0": 1,
+    "4": 255
+  },
+  "source": [
+    {
+      "x": 0.5,
+      "response": 8.16877085031368,
+      "scaledResponse": 2.04219271257842,
+      "inducedTimeDiagonal": -3.1663567415168204e-15,
+      "residual": 6.630926029970742e-14
+    },
+    {
+      "x": 0.25,
+      "response": 32.16718879458091,
+      "scaledResponse": 2.010449299661307,
+      "inducedTimeDiagonal": -2.1145403666783596e-14,
+      "residual": 3.5224462869544743e-13
+    },
+    {
+      "x": 0.125,
+      "response": 128.16679695578378,
+      "scaledResponse": 2.0026062024341216,
+      "inducedTimeDiagonal": -4.429898248928712e-14,
+      "residual": 6.284458179448423e-13
+    },
+    {
+      "x": 0.0625,
+      "response": 512.1666992237656,
+      "scaledResponse": 2.0006511688428343,
+      "inducedTimeDiagonal": -3.8059692975735474e-14,
+      "residual": 2.122412258841665e-12
+    }
+  ],
+  "sourcePolynomialChecks": 21,
+  "emb": [
+    {
+      "L": 4,
+      "vertices": 64,
+      "maxError": 1.4730083641991818e-11,
+      "maxNormalResidual": 1.470363849931781e-11,
+      "overlapCorrection": 0.0003886067250222225,
+      "tangentialBracketNormal": 1.734723475976807e-18
+    },
+    {
+      "L": 6,
+      "vertices": 216,
+      "maxError": 1.9455836247628255e-11,
+      "maxNormalResidual": 1.9191176425792378e-11,
+      "overlapCorrection": 0.0005439260001434687,
+      "tangentialBracketNormal": 0.00006492872388078746
+    },
+    {
+      "L": 8,
+      "vertices": 512,
+      "maxError": 1.5468865771639528e-11,
+      "maxNormalResidual": 1.5417332341338685e-11,
+      "overlapCorrection": 0.0005389575070834374,
+      "tangentialBracketNormal": 0.00006878439641362817
+    }
+  ]
+}

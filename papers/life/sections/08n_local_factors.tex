@@ -1,0 +1,110 @@
+\section{Information that cannot be split locally}\label{sec:localfactors}
+
+\emph{A technical section. In plain words: two protected memories can have precisely the same size and precisely the same amount of information across every cut, yet be different kinds of memory. To turn one into the other, the shares need quantum communication or an extra shared entanglement resource. We calculate a test of this distinction, and then study actual exchange mechanisms for protected computation, gravity, light and life.}
+
+\subsection{A witness beyond entropy and the carry rule}
+
+Write $G$ for any finite abelian group of odd order $n$, and form the normalized four-party perfect tensor
+\[
+ |A_G\rangle=\frac1n\sum_{a,j\in G}|j,a+j,a-j,a\rangle.
+\]
+The first party is an input reference, not a fourth physical share of the code. Any two coordinates uniquely recover $(a,j)$, since doubling is invertible. Every two-party marginal is therefore maximally mixed. The Hensel frame of Section~\ref{sec:carrythreshold} is related by local rescaling to this tensor. The cyclic group and a product group of the same order give the same entropy for every subset of parties.
+
+Take $k$ identical copies and independently permute the copies at each party. The expectation $I$ of the resulting permutation is unchanged by every local unitary, since $U^{\otimes k}$ commutes with a copy permutation. Such local invariants are established tools~\cite{grasslinv}. With first permutation identity, denote the fourth, second and third permutations by $p_a,p_+,p_-$. The contraction is the count of all solutions of
+\[
+ a_{p_a(i)}\pm j_i=a_{p_\pm(i)}\pm j_{p_\pm(i)}
+\]
+in $G$, divided by $n^{2k}$. If the integer relation matrix has Smith factors $d_i$, the count is $\prod_i|\ker(d_i:G\to G)|$, including $|G|$ for a zero factor.
+
+For four copies choose, in zero-based notation,
+\[
+ p_a=(2,3,1,0),\quad p_+=(3,2,0,1),\quad p_-=(1,0,3,2).
+\]
+The Smith factors are $1,1,1,1,3,3,0,0$. Thus $I=|G[3]|^2/n^6$. For $n=9$,
+\[
+ I(\mathbb Z_9)=\frac1{59049},\qquad
+ I(\mathbb Z_3^2)=\frac1{6561}.
+\]
+This is a factor-nine discrepancy invisible to all bipartition entropies. It holds for every adjacent ternary cyclic split and forbids arbitrary local unitaries even when the logical basis on the reference is allowed to change. \C{L198}
+
+\paragraph{The obstruction includes postselection.}
+Suppose a nonzero product of local operators converts one full-local-rank perfect tensor to another. Each factor must be invertible. Polar-decompose, absorb local unitaries, and normalize each positive factor to determinant one, writing their tensor product as $e^H$ with $H=\sum_i H_i$ local and traceless. Then
+\[
+ f(s)=\log\|e^{sH}\psi\|^2,\qquad
+ f'(s)=2\langle H\rangle_s,\quad f''(s)=4\operatorname{Var}_s(H)\ge0 .
+\]
+Both endpoints have maximally mixed local marginals, so $f'(0)=f'(1)=0$. The variance vanishes and the normalized state is unchanged by the positive factor. A successful product map would therefore be equivalent to a local unitary on the input. Consequently even a successful postselected branch of finite-round local operations and classical communication, without additional shared entanglement, cannot implement the exact full conversion. This does not forbid an approximate transformation or the preceding coherent quantum bus. \C{L199}
+
+\paragraph{Every odd prime, and whole prime-power hierarchies.}
+For $p\ge5$ and $k=p^s$ copies choose cyclic permutation shifts $(a,1,2)$, with $a=4/3\bmod k$. On the cyclic ring put $t$ for the shift and $D=t-1$. Integer polynomial row and column operations reduce the relation to $D$ and $DF$, where
+\[
+ F(t)=\frac{(t^a-t)(t^2-1)+(t^a-t^2)(t-1)}{(t-1)^2}.
+\]
+The constant and linear coefficients in $t-1$ are divisible by $k$; the quadratic coefficient is $a(a-1)^2/2$, a $p$-adic unit. At a primitive $p^j$-th root the quadratic term dominates, so the $p$-valuation of $F$ is $2/\varphi(p^j)$. The product of the nonzero eigenvalues of $DF$ has valuation $3s$; the cofactor divides it by $k$, giving torsion valuation $2s$. Modulo $p^s$, $T=t-1$ is nilpotent and $F$ is $T^2$ times a unit. The cokernel of $DF$ is free of rank three modulo $p^s$, since $(1+T)^k-1=0\bmod (p^s,T^3)$. Together with the $D$ block this proves there are two free directions and precisely two $p$-primary torsion factors $p^s$. Hence the contraction recovers $|G[p^s]|$ from the $p$-primary part of $n^{2k-2}I$. This determines the lengths of all cyclic $p$-primary factors, and thus the group for odd order prime to three, from multipartite information alone. The ternary witness above detects rank but not yet the entire exponent profile. Seventeen prime and four further prime-power Smith calculations and two direct contractions independently check the construction. \C{L200}
+
+For independent phase lifts the classical carry inequality already gives a sharp, but narrower, bound: Pollard's sumset theorem applied by Alon~\cite{aloncarry} gives at least $(p^2-1)/4$ failed pairs among $p^2$; balanced digits attain it. In the normalized zero-sum label plane the minimum syndrome leakage is consequently $(p^2-1)/(4p^2)$. The four-copy test is stronger, for it does not assume a phase-lift form. \C{L201}
+
+\subsection{A protected implementation without a bare carry bus}
+
+For the nine-level carrier the local carry phases on legal upper labels $(a,b,-a-b)$ are
+\[
+ \delta_1=a+b+2ab+ab^2+a^2,\quad
+ \delta_2=a+b+2b^2+a^2+a^2b,\quad \delta_3=0 .
+\]
+They are evaluated on separately protected radix blocks, not computed into one unprotected shared trit. An encoded product scratch, cubic phases and their inverses compile the correction using at most 40 balanced ternary $T$ equivalents; each splitter takes at most 31, hence the whole split at most 133. There is a genuine quartic term on the legal six-digit configuration, so a phase polynomial of degree at most three on just those original digits is insufficient. The replay checks all branches, 3,168 transversal Pauli faults and 4,860 logical readout modifications. This is single-fault confinement with supplied encoded digits and ideal recovery; it is not a protected conversion from an initially unencoded physical nine-level carrier. \C{L202}
+
+A distilled eight-qutrit magic resource can be transferred offline into the nine-share outer code by measuring a cross-code six-site logical parity with a verified cat, then destructively measuring the source logical $X$. Among 1,336 cat preparation and verification fault assignments, 292 pass, all with at most one nonuniform bit error; 186 accepted phase faults can corrupt readout. Three independent parity rounds with ideal correction or source rejection between them address the single-fault readout issue. No noisy syndrome extraction or threshold is inferred. \C{L203}
+
+\subsection{Exchange counts that produce their own clock weights}
+
+Let an independently addressable lane open and close once, and let only one lane hold the payload at a time. The earlier counter controller had progress-dependent couplings. Instead initialize two conserved occupation ladders at $(n_a,n_b)=(0,2m)$, and couple an eligible opening by $\sqrt2 J a^\dagger S_b$ and closing by $\sqrt2 J S_a^\dagger b$, together with their adjoints, where $S$ is unit-amplitude downward shift. At progress $p$, occupations are $(p,2m-p)$. The fixed local operators supply the required square-root factors; after lane-symmetry reduction the weights are exactly $J\sqrt{(p+1)(2m-p)}$. Perfect endpoint transport takes $\pi/(2J)$ with no external timed pulse or progress-indexed coupling. The ordinary bilinear $a^\dagger b$ on both operations fails already at two lanes: frequencies $\pm2\sqrt2J,\pm2\sqrt5J,0$ are incommensurable. The unit shift and eligibility grammar remain supplied. \C{L204}
+
+The one-payload capacity does not erase status memory: exact local eligibility queries distinguish at least $2^m+m2^{m-1}$ orthogonal configurations. Coherent permutations of the lane order need not themselves survive as distinct histories, but if every order must remain readable then $m!$ states are needed. These bounds distinguish immediate storage, history and entropy exported at the terminal channel. \C{L205}
+
+\subsection{Curvature directly from simplices and from embedded normals}
+
+Use the actual four-dimensional Euclidean Freudenthal lattice Regge action rather than a pointwise discrete derivative. There are 24 simplices per cell and 15 oriented edge types. The Hessian about the flat embedding has exact Laurent-polynomial vertex-displacement Ward identities (720 integer coefficients vanish). At every nonzero fourth-root momentum tested over $\mathbb F_{97}$ its rank is ten: four coordinate null directions and one accidental body-diagonal null. Both spatial transverse traceless stiffnesses approach $k^2/2$ with vanishing mixing, and a conserved vector shear readout has the exact Euclidean inverse response
+\[
+ \chi(k)=\frac2{2-e^{ik}-e^{-ik}}.
+\]
+The latter is certified by a polynomial determinant identity, not fitted. The fifth null originates in right triangles whose area has zero first derivative with respect to their hypotenuse. This is a genuine lattice curvature calculation, but Euclidean linearized gravity is not complete Lorentzian dynamics. \C{L206}
+
+Independently, let $X_i$ embed a spatial mesh in Minkowski space, $e_{ia}$ denote its tangent frame, $q_i$ the induced metric and $n_i$ the timelike normal. Define $H[f]=\sum_i f_i n_i\cdot P_i$ and $D[S]=\sum_i S_i^a e_{ia}\cdot P_i$. Differentiation of the normal constraints gives the exact discrete identity
+\[
+ \{H[f],H[g]\}=D[S],\quad
+ S_i^b=q_i^{ba}\{g_i n_i\cdot D_a(fn)_i-f_i n_i\cdot D_a(gn)_i\}.
+\]
+The metric and neighboring-normal overlaps, not a false lattice Leibniz rule, generate the shift. A tangential-tangential bracket can still acquire a normal component; the numerical witness is nonzero at finite spacing. Pure embedding constraints close as a change of basis of coordinate momenta and alone have no tensor gravitons. Combining independent curvature with exact nonlinear constraint closure remains open. \C{L207}
+
+\subsection{The compact gauge field: a binding inequality without a false phase assumption}
+
+Consider a finite grounded graph, compact gauge rotor angles, integer electric flux $E$, divergence $D$ and $G=(DD^{\mathsf T})^{-1}$. The gauge Hamiltonian has electric term $U\|E\|^2/2$ and a supplied real magnetic cosine potential. In the physical charge sector $DE=\rho$, it separates exactly into
+\[
+ H_g=H_T+\frac U2\rho^{\mathsf T}G\rho,\qquad
+ H_T=\frac U2 E^{\mathsf T}(I-D^{\mathsf T}GD)E+V_{\rm mag}.
+\]
+The transverse operator is a positivity-preserving diffusion with potential on the angle torus. The positive neutral ground state of the full elliptic rotor is also a ground state of $H_T$; its ground-state transform defines a stationary Markov path measure. Crucially, one need not make a nonperiodic fractional gauge shift to remove the longitudinal energy.
+
+With opposite fixed-number charge species and unitary Wilson multiplication, condition both hopping evolutions on this same real field path. Their matrices are conjugates. The same endpoint Jensen argument as in Section~\ref{sec:carrythreshold} applies to the compact transverse operator. Restore the longitudinal cross term $-UG_{xy}$ and let both particles share a finite matter box $B$. Relative to the vacuum energy $E_g$,
+\[
+ E_{2,B}-E_g\le2(E_{1,B}-E_g)-U\min_{x,y\in B}G_{xy}.
+\]
+This is a compact all-mode finite-volume statement with exact Gauss constraint and no magnetic weak-phase assumption. Matter-only localization and the grounded Green function extend a strict deficit below twice the bulk boundary-dressed one-charge energy uniformly for sufficiently large boxes. It does not identify an infinite-volume separated threshold. At zero magnetic stiffness, integer flux must run along a string to the boundary; the bulk one-charge energy diverges with distance, despite the inequality. A finite graph with flat locus equal to the gauge orbit converges instead to the scalar Coulomb comparator as $K/U\to\infty$, by a local gauge-equivariant ground-state cutoff and variational comparison. The constants are graph-dependent. A nonzero-coupling thermodynamic compact photon, finite mass, and derivation of this fixed-number unitary Wilson model from the original finite-spin interaction remain open. \C{L208}
+
+\subsection{Recycling records is not erasing them}
+
+A uniform moving head can take on the contents of a fresh thermal cell and leave its previous record, including correlations with a reference, behind at its original position. On a half-line the boundary-head probability tends to zero in the supplied translation dynamics; the reduced active memory channel approaches replenishment by the thermal state. A finite rail still recurs. The separate energy-conserving stationary SWAP with matching thermal levels achieves the optimal worst-case blank probability among single-cell resets without auxiliary resources (the Ky Fan spectral bound). It transfers physical heat, whereas merely reassigning the moving head's role does not. \C{L209}
+
+A unary clock register with split of size $L+1$ and mean marker energy $E$ at gap $\mu$ satisfies
+\[
+ S_{\rm record}\le \log(L+1)+(n+1)\log(n+1)-n\log n,\qquad n=E/\mu .
+\]
+The geometric distribution is extremal; count can grow without entropy growing proportionally. A coherent pure history may carry no such marginal entropy at all. For a nine-level reset at blank probability $0.99$, the tested thermal model transfers $\beta Q\simeq5.866$ and removes $2.120$ nats from a maximally mixed memory, the difference being bath relative entropy. These are finite-resource statements, not irreversible dynamics of a closed pure state. \C{L210}
+
+\subsection{Shared quantum records for competing copiers}
+
+A shared rail of mobile charged and spent tokens can supply capture fuel to competing local births. The grammar preserves total energy and rail charge, and every allowed transition has an exact inverse. In the full quantum six-site calculation the mobile rail expands the reachable graph to 73,386 states and 248,184 undirected edges. Coherent propagation changes the mean matching-genotype population from 2.089 to 2.119 over the tested time window. The four-site rail improves growth more strongly, but the five-site case is a counterexample to monotonic improvement relative to no rail. It is access to the correct correlated substrate and energy, not merely the number of available records, that matters. \C{L211}
+
+There is also a microscopic symmetry obstacle to the simplest copy grammar: for three equal-energy site symbols $A,B,F$ (blank), an exchange-symmetric two-site unitary cannot deterministically map the ordered input $AF$ to the symmetric output $AA$. Its antisymmetric component has squared norm $1/2$, so the maximum probability for that output is $1/2$. A distinguishable orientation record can remove the obstruction while retaining unitarity. The supplied conversion grammar and such records do not yet arise from an unstructured vacuum. \C{L212}
+
+A simpler uniform local Hamiltonian couples $AA$ to $(AF+FA)/\sqrt2$ and likewise for $B$. It needs no cursor or prescribed execution sequence. The cyclic order of the occupied symbols preserves one run of each species, and translation by birth followed by inverse birth connects every configuration with this cyclic pattern. Choosing the occupied sites and two run boundaries gives exactly $N(N-1)2^{N-2}$ states: 480, 3,584 and 23,040 at $N=6,8,10$. From two initial seeds the late sampled mean live counts are 3.533, 4.403 and 4.944 respectively; a completely blank configuration remains isolated. In the separate six-site rail construction actual reproduction by a recorded nonseed parent is observed (late expected count 0.309). We have reduced the required control structures but still supplied the conversion interaction, not derived a first copier from the primitive information law. \C{L213}

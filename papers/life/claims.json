@@ -1377,5 +1377,117 @@
   "status": "computed",
   "evidence": "data/toe_pass13125_job.json",
   "kill": "loss of the copier in repeated worlds"
+ },
+ {
+  "id": "L198",
+  "claim": "A four-copy invariant distinguishes cyclic ternary perfect tensors from adjacent splits despite equal entropies",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/lu_invariant.json",
+  "kill": "a local product unitary preserving the computed contraction"
+ },
+ {
+  "id": "L199",
+  "claim": "No nonzero product Kraus branch can perform the exact full cyclic split without an extra shared resource",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/lu_invariant.md",
+  "kill": "an invertible local branch between the inequivalent critical states"
+ },
+ {
+  "id": "L200",
+  "claim": "Prime-power permutation witnesses determine the p-primary group for p at least five",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/lu_invariant.json",
+  "kill": "a wrong Smith valuation or group reconstruction"
+ },
+ {
+  "id": "L201",
+  "claim": "Uniform independent prime-radix lifts have the sharp Pollard lower syndrome leakage bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/lu_invariant.md",
+  "kill": "a normalized lift profile beating the Pollard bound"
+ },
+ {
+  "id": "L202",
+  "claim": "Encoded modulus-nine carry avoids the bare bus with at most 133 T-equivalent operations for split and carry",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/control.json",
+  "kill": "an erroneous phase branch or specified transversal fault exceeding confinement"
+ },
+ {
+  "id": "L203",
+  "claim": "Verified six-cat mixed-code magic transfer confines bit errors but needs repeated readout",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/control.json",
+  "kill": "an accepted fault producing larger nonuniform spread"
+ },
+ {
+  "id": "L204",
+  "claim": "Fixed complementary ladder exchanges generate perfect symmetric semaphore transfer without progress-dependent couplings",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/temporal.json",
+  "kill": "a disagreement with the spin-chain matrix element identity"
+ },
+ {
+  "id": "L205",
+  "claim": "Exact lane queries require exponentially many orthogonal controller statuses",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/temporal.md",
+  "kill": "two different deterministic statuses with nonorthogonal states"
+ },
+ {
+  "id": "L206",
+  "claim": "Actual flat Regge Hessian has exact Ward identities, two TT stiffnesses, and accidental fifth null",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/gravity.json",
+  "kill": "a nonzero Laurent Ward coefficient or discrepancy in inverse response"
+ },
+ {
+  "id": "L207",
+  "claim": "Embeddable mesh normal-normal bracket closes exactly into a metric-dependent tangent shift",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/gravity.md",
+  "kill": "a nonzero normal component of the analytic normal bracket"
+ },
+ {
+  "id": "L208",
+  "claim": "Finite grounded compact rotor pair satisfies a dressed Coulomb cross bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/photon.md",
+  "kill": "a positivity or gauge equivariance failure in the stated Markov proof"
+ },
+ {
+  "id": "L209",
+  "claim": "Thermal-cell reset and moving-head role recycling have distinct heat accounting",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/quiet.md",
+  "kill": "a single-cell reset beating the spectral bound"
+ },
+ {
+  "id": "L210",
+  "claim": "Unary marker record at fixed mean energy obeys geometric maximum entropy bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/quiet.md",
+  "kill": "an entropy exceeding the geometric maximum"
+ },
+ {
+  "id": "L211",
+  "claim": "Shared quantum fuel rail changes competing growth with exact inverse transitions",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/ecology.json",
+  "kill": "a nonconserving edge or failed inverse replay"
+ },
+ {
+  "id": "L212",
+  "claim": "Reflection-symmetric two-site exchange cannot copy an ordered blank deterministically",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/ecology.md",
+  "kill": "a symmetric unitary exceeding the one-half copy probability"
+ },
+ {
+  "id": "L213",
+  "claim": "Uniform symmetric local conversion has an exact two-run reachable census and seeded growth without cursor",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/compact_binding_local_factor_20261229/ecology.json",
+  "kill": "a missing reachable edge or discrepancy in the coherent census"
  }
 ]

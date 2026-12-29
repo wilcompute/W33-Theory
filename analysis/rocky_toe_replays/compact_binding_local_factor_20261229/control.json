@@ -1,0 +1,25 @@
+{
+  "phaseChecks": 54,
+  "carryChecks": 81,
+  "splitChecks": 18,
+  "classicalDistance": 4,
+  "distanceChecks": 19683,
+  "readoutChecks": 4860,
+  "uniqueReadoutWords": 4617,
+  "syndromes": 73,
+  "faultChecks": 3168,
+  "rmSingle": 16,
+  "catFaults": 1336,
+  "catAccepted": 292,
+  "catSpread": [
+    184,
+    108
+  ],
+  "catPhase": 186,
+  "teleportChecks": 27,
+  "phaseCost": {
+    "carryBalancedT": 40,
+    "localSplitterBalancedTUpperBound": 31,
+    "wholeSplitUpperBound": 133
+  }
+}
