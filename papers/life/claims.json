@@ -1335,5 +1335,47 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/coherent_carry_gaussian_ionization_20261229/control.json",
   "kill": "failure of code phase arithmetic or amplitude class sum"
+ },
+ {
+  "id": "L192",
+  "claim": "Demanding balanced capacity for every traveller around a slowly moving mass fixes the dragging of space to $-4Uv$; without dragging it holds only for travellers at rest",
+  "status": "theorem",
+  "evidence": "data/toe_pass13125_balance.json",
+  "kill": "an error in the linear calculation"
+ },
+ {
+  "id": "L193",
+  "claim": "The same demand gives $\\beta=\\gamma=1$ and exactly two free ripples, at the speed of light",
+  "status": "theorem",
+  "evidence": "data/toe_pass13125_balance.json",
+  "kill": "another static or wave solution"
+ },
+ {
+  "id": "L194",
+  "claim": "Around a point mass events per volume times light speed is $(1-U^2/4)^2$, so the traffic rule holds only to first order",
+  "status": "theorem",
+  "evidence": "data/toe_pass13125_balance.json",
+  "kill": "an error in the exact solution"
+ },
+ {
+  "id": "L195",
+  "claim": "The records of a ball in a weakly warmed plain field follow energy plus a term proportional to surface; energy alone fails",
+  "status": "computed",
+  "evidence": "data/toe_pass13125_capacity.json",
+  "kill": "a mismatch that does not vanish for weak warming"
+ },
+ {
+  "id": "L196",
+  "claim": "Particles that tick regularly in their own time give equally long chains for travellers at different speeds if each ticks only a few times",
+  "status": "computed",
+  "evidence": "data/toe_pass13125_ticks.json",
+  "kill": "chains that differ with speed at few ticks"
+ },
+ {
+  "id": "L197",
+  "claim": "A 16-symbol copier lives without a loop if pages end, writing needs a blank and starting needs a complete text",
+  "status": "computed",
+  "evidence": "data/toe_pass13125_job.json",
+  "kill": "loss of the copier in repeated worlds"
  }
 ]

@@ -607,5 +607,12 @@
   "status": "theorem",
   "evidence": "data/toe_pass13124_bend.json",
   "kill": "an error in the steady state or in the parameter matching"
+ },
+ {
+  "id": "I20",
+  "claim": "Balanced capacity for every traveller, unlike the static traffic rule, fixes the shift $-4Uv$, $\\beta=\\gamma=1$ and two tensor waves",
+  "status": "theorem",
+  "evidence": "data/toe_pass13125_balance.json",
+  "kill": "an error in the linear or second-order calculation"
  }
 ]
