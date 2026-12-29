@@ -4044,5 +4044,166 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13139_invent.py",
   "kill": "a smooth three letter world with another space"
+ },
+ {
+  "id": "L579",
+  "claim": "A15 weighted acoustic quartic isotropy condition derived including internal basis relaxation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/a15_dispersion.py",
+  "kill": "quartic coefficient or symmetry mismatch"
+ },
+ {
+  "id": "L580",
+  "claim": "No positive original three-shell A15 weights give sextic isotropy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/a15_dispersion.py",
+  "kill": "positive simultaneous root"
+ },
+ {
+  "id": "L581",
+  "claim": "Positive translation extension gives exact sixth-order isotropy and optimal added weighted degree",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/a15_dispersion.py",
+  "kill": "primal or dual infeasibility"
+ },
+ {
+  "id": "L582",
+  "claim": "Acoustic eigenvalue resolvent has explicit directional inverse-cube correction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/a15_green.py",
+  "kill": "low-momentum Fourier mismatch"
+ },
+ {
+  "id": "L583",
+  "claim": "Natural real-frame-compatible causal isometry has at most d(r−1) canonical pairs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/novel.py",
+  "kill": "symplectic column-injection counterexample"
+ },
+ {
+  "id": "L584",
+  "claim": "Five-state coherent port symmetric-square lift has six canonical pairs and real polar transport",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/novel.py",
+  "kill": "curvature rank, polar or gap identity fails"
+ },
+ {
+  "id": "L585",
+  "claim": "Selected real reference Gram gives local canonical metric and induced spin-two rotation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/novel.py",
+  "kill": "rank or spin-two character mismatch"
+ },
+ {
+  "id": "L586",
+  "claim": "Restricted symmetric-square normalized Berry line is integral",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/novel.py",
+  "kill": "determinant identity or CP1 flux mismatch"
+ },
+ {
+  "id": "L587",
+  "claim": "Mobile quantum-rate winding curvature is shifted harmonic mean minus mobility",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/gravity.py",
+  "kill": "joint Poisson or spectral mismatch"
+ },
+ {
+  "id": "L588",
+  "claim": "Quartic clock susceptibility selects rate arrangement and can favor separation or clustering",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/gravity.py",
+  "kill": "dual Poisson or finite graph replay fails"
+ },
+ {
+  "id": "L589",
+  "claim": "Optimal determinant first success follows sum of independent geometric waits at every rank",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/prep.py",
+  "kill": "RSK or geometric-wait identity fails"
+ },
+ {
+  "id": "L590",
+  "claim": "Online Schur-branching and Pieri extraction attain all-horizon determinant optimum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/prep.py",
+  "kill": "wrong success ray or branching weight"
+ },
+ {
+  "id": "L591",
+  "claim": "Exact anytime extraction requires coherent failure-irrep memory dimension",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/prep.py",
+  "kill": "reversible compression lower-bound counterexample"
+ },
+ {
+  "id": "L592",
+  "claim": "Stopped determinant resource entropy is transferred to tape and residual irrep",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/prep.py",
+  "kill": "entropy budget fails"
+ },
+ {
+  "id": "L593",
+  "claim": "Three temporal probes detect oriented triad while all lower marginals agree",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/records.py",
+  "kill": "two-slot distinction or triple zero"
+ },
+ {
+  "id": "L594",
+  "claim": "Static shared frame and directed updater require latent write access to distinguish",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/records.py",
+  "kill": "passive process distinction or failed write statistic"
+ },
+ {
+  "id": "L595",
+  "claim": "Arbitrary-depth parity hidden in every proper marginal has frame-invariant witness",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/records.py",
+  "kill": "proper subset difference or parity witness failure"
+ },
+ {
+  "id": "L596",
+  "claim": "Pure compact cubic fixed-small-h equal-time monopole clusters have exponential tails",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/photon.py",
+  "kill": "RP or Agmon tail estimate fails"
+ },
+ {
+  "id": "L597",
+  "claim": "Smoothed periodic phase and spectral moments imply sharp transverse probes for h=o(1/L)",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/photon.py",
+  "kill": "Hodge or moment concentration inequality fails"
+ },
+ {
+  "id": "L598",
+  "claim": "Periodic primitive gives compact static trial near Coulomb floor in weak refinement",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/photon.py",
+  "kill": "Dirichlet excess bound fails"
+ },
+ {
+  "id": "L599",
+  "claim": "Five-charge particle-hole invariant singlet quartics impose accidental Kramers obstruction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/chiral.py",
+  "kill": "neutral quadratic or nonreal quartic exception"
+ },
+ {
+  "id": "L600",
+  "claim": "Symmetric sextic atom has unique singlet ground and exact gap 2sqrt2−2",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/chiral.py",
+  "kill": "characteristic polynomial or charged bound fails"
+ },
+ {
+  "id": "L601",
+  "claim": "Adjacent-layer gap transmission vanishes at second and fourth and splits at sixth order",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/chiral.py",
+  "kill": "effective perturbative replay mismatch"
  }
 ]

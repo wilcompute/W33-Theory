@@ -1,0 +1,127 @@
+\section{Real-frame selection, directional information and reciprocal dynamics}\label{sec:frameselection}
+
+\emph{In plain words.} A wave can forget the direction of its lattice at long wavelengths without forgetting it exactly. A quantum record can carry a complete local metric without having the correct spatial rotation group. We seek the additional requirements, and test whether they can coexist with reciprocal matter and the production of information. The following constructions identify concrete mechanisms and obstructions rather than establish a physical theory of everything.
+
+\subsection{Cubic long waves: when can they be rounder?}
+The A15 floor in Section~\ref{sec:invent} has eight basis sites and 108 directed bonds per cell. Give the three squared quarter-cell displacement lengths $4,5,6$ weights $a,b,c>0$. All 48 signed spatial permutations act by basis reindexing and translated cells. Thus the leading acoustic eigenvalue is isotropic, but the finite cubic symmetry allows additional invariants at degree four and six. Degree two gives $D=(a+5b+6c)/16$ in the supplied scalar wave equation. The uniform vector is the unique zero mode at zero momentum; the remaining Bloch eigenvalues there are $12b,16b$, $4b+12c$ (twice), $4a+4b+8c$ (three times).
+
+We independently expand the analytic simple acoustic eigenvalue. Set $L(tv)=\sum_jt^jL_j$, $u=(1,\ldots,1)^t$, $P=uu^t/8$, $G=(L_0+P)^{-1}-P$. For eigenvector coefficients $v_n$ normalized by $u^t v_n=0$ for $n>0$,
+\[
+ z_n=\sum_{j=1}^n L_jv_{n-j},\quad
+ \lambda_n=u^t z_n/8,\quad
+ v_n=G\left(\sum_{j=1}^n\lambda_jv_{n-j}-z_n\right).
+\]
+This retains the internal basis relaxation rather than merely averaging bond lengths. If $A_j,F_j,C_j$ are coefficients of $|k|^j$ along axis, face and body diagonals, the exact quartic difference is
+\[
+ A_4-F_4=-\frac{3a^2-2ab-6ac+2b^2+6bc}{1536(b+3c)},\qquad
+ A_4-C_4=\tfrac43(A_4-F_4).
+\]
+Quartic isotropy requires $c\ge5b/3$ and $a=b/3+c\pm\sqrt{9c^2-12bc-5b^2}/3$. At $a:b:c=2:1:5/3$ the directional speed spread starts at order $k^4$ rather than $k^2$. This is an exact supplied wave regulator, not a photon identification or a derivation of the microscopic couplings. \C{L579}
+
+Can the same three weights make the sextic term isotropic too? Scale $b=1$. Quartic isotropy requires $a>1$, $c=(3a^2-2a+2)/(6(a-1))$. Substitution gives
+\[
+ A_6-C_6=-\frac{36a^4+18a^3-227a^2+320a-90}{1658880a^2(a-1)}.
+\]
+Writing $x=a-1>0$, the numerator is $36x^4+162x^3+43x^2+64x+57>0$. Thus no positive reweighting of these three original bond lengths can make the scalar branch isotropic through degree six. Cubic symmetry by itself is not exact Lorentz symmetry. \C{L580}
+
+A positive extension is possible: on each of the eight sublattices add Bravais translation edges tied across cubic orbits. Their Fourier symbol is scalar, so it leaves all internal optical modes and corrections intact. The usual isotropic finite-difference design idea is established \cite{patrakarttunenlife}; here the actual eight-site band is repaired. With original $a=b=c=1$, a linear program over all translation shells in $[-2,2]^3$ excluding zero minimizes extra weighted outgoing degree under the three exact anisotropy cancellation constraints. A rational primal--dual certificate gives
+\[
+\begin{array}{c|r|c}
+\text{sorted absolute translation}&\text{count}&\text{weight}\\ \hline
+(0,2,2)&12&57/5242880\\
+(0,1,2)&24&571/655360\\
+(1,1,1)&8&2359/655360
+\end{array}
+\]
+All other new weights zero. The extra weighted degree is $65323/1310720$, optimal in the stated class, though actual coordination increases by 44 edges per site. The scalar acoustic eigenvalue is then
+\[
+ \lambda(k)=\frac{51249}{65536}|k|^2-\frac{651}{32768}|k|^4+
+ \frac{1547}{1966080}|k|^6+O(|k|^8).
+\]
+The speed spread formally begins at order $k^6$. In 1,485 actual band evaluations, at $|k|=.4$ the spread across the sampled directions decreased from $6.96377\cdot10^{-5}$ to $2.49800\cdot10^{-8}$, over 2,700-fold. This is a scalar, single acoustic branch, and it retains radial lattice dispersion; a physical electromagnetic field still needs gauge constraints and two polarizations. \C{L581}
+
+This same acoustic dispersion controls a static response. At equal weights write $\lambda=D|k|^2+A|k|^4+B\sum_i k_i^4+O(k^6)$ with $B=-1/1024$. In a smooth low-momentum inverse Fourier transform, the leading anisotropic noncontact correction of $1/\lambda$ follows from $\mathcal F^{-1}|k|^{-4}=-r/(8\pi)$ and $\sum_i\partial_i^4r=(9-15\sum_i n_i^4)/r^3$:
+\[
+ G_{\rm aniso}(r,n)=\frac{B(9-15\sum_i n_i^4)}{8\pi D^2r^3}.
+\]
+Relative to $1/(4\pi Dr)$ the axis-minus-corner difference is asymptotically $5/(768r^2)$. Quartic repair eliminates this directional term; sextic repair also eliminates the directional $r^{-5}$ term of the acoustic eigenvalue resolvent. A separate Gaussian cutoff calculation checks the asymptotic coefficient. Individual site Green functions also involve eigenvectors and optical bands, so this is not yet a correction to actual hydrogen energies or a universal electromagnetic force. \C{L582}
+
+\subsection{A minimal obstruction to real-frame reduction, and a constructive lift}
+For a rank-$d$ causal isometry into $\mathbb C^{dr}$, the horizontal Grassmann tangent is $X\in\mathbb C^{m\times d}$, $m=d(r-1)$, with natural matrix curvature $X^\dagger Y-Y^\dagger X$. Suppose a symplectic submanifold of the natural connection reduces to $U(1)\times SO(d)$. In a real-compatible frame the diagonal imaginary entries of its curvature must coincide. Each column tangent map to $\mathbb C^m$ therefore pulls back the same nondegenerate scalar symplectic form up to normalization, so each map is injective. The real symplectic dimension is at most $2m$. In particular the binary-port qutrit ($d=3,r=2$) can have at most three canonical pairs with this real-frame reduction, even though its unconstrained geometry has nine. Six pairs require $r\ge3$. This is an intrinsic obstruction, not just a failure of a particular metric parameterization. \C{L583}
+
+An integrated positive construction exists at $r=5$. Start with a rank-two isometry $W:\mathbb C^2\to\mathbb C^5$, with chart
+\[
+ W=\begin{pmatrix}\sqrt{I-Z^\dagger Z}\\Z\end{pmatrix},\qquad
+ Z\in\mathbb C^{3\times2}.
+\]
+Apply its symmetric square $V=\operatorname{Sym}^2 W$, an isometry from one qutrit into $\operatorname{Sym}^2\mathbb C^5$ of dimension 15. The supplied one-particle penalty $h_0=\Delta(I_5-WW^\dagger)$ on two symmetric bosons yields a selected rank-three band with spectrum $0^{(3)},\Delta^{(6)},(2\Delta)^{(6)}$; induced one-body motion transports it exactly. The induced connection of $U(2)$ in the spin-one Cartesian basis is precisely a central phase and real $SO(3)$ rotation. For any invertible overlap, polar decomposition is carried through the symmetric square, so finite polar gluing obeys the same reduction. The trace of the induced connection is three times the base trace; the normalized qutrit Berry connection is $i\operatorname{Tr} W^\dagger dW=-\operatorname{Im}\operatorname{Tr}Z^\dagger dZ$, with curvature $-2\sum dx_{ij}\wedge dy_{ij}$ and rank 12: six genuine canonical pairs. \C{L584}
+
+This reference section even has a genuine metric: set $Z=X+iY$, choose three specified rows of the real-reference symmetric square to form a $3\times3$ matrix $K(X)$, and form $G=K^tK$. An exact polynomial Jacobian determinant is nonzero at a supplied rational reference. Thus six commuting real coordinates can be locally replaced by six Gram coordinates with conjugate momenta from $Y$. The reduced SO(3) links act on real rods and induce the usual traceless symmetric spin-two representation, with character $1+2\cos\phi+2\cos2\phi$. This is representation and local symplectic geometry, not a propagating graviton. The material selection of rows and the real-reference calibration remain supplied; the actual complex record Gram need not coincide with the reference Gram. \C{L585}
+
+The lift also changes the global fractional-flux problem: $\det(\operatorname{Sym}^2 U)=\det(U)^3$. Thus the normalized qutrit Berry connection is the integral base determinant connection, with flux $-2\pi$ on an embedded base projective line. Within this restricted family the first-root line is available from retained spinorial structure without taking three independent generic records. The minimum port size remains between three and five; a pointwise quaternionic candidate at three ports does not integrate by simply using a linear chart, as its curvature fails real reduction away from the reference. \C{L586}
+
+\subsection{Mobile quantum exchange rates}
+For the dependent periodic causal-cut clock of Section~\ref{sec:recorddynamics}, let a finite inventory of positive rates $w_i$ move by adjacent transpositions with rate $g$. The causal clock and rate patterns form a joint weighted graph, with matter winding phase $\theta/(NT)$ on each forward clock move and zero on the rate moves. The ground phase curvature is the resistor-network variational minimum over phase corrections. Remarkably, for any fixed multiset of rates, an exact solution gives
+\[
+ \boxed{\kappa(g)=E_0''(0)=
+ \frac{\left(\frac1N\sum_i\frac1{w_i+g}\right)^{-1}-g}{2(N-1)T^2}.}
+\]
+For the solution choose phase $p=1/(NT)$, $f_i=p-A/(w_i+g)$ with $A=pN/\sum_i(w_i+g)^{-1}$; write a periodic zero-mean primitive $b_i-b_{i-1}=f_i$, and phase correction $\chi=\sum_i b_i(s_i-1/2)$ for half-filled slopes $s_i$. The clock generator acts on this form with weights $w_if_i$, and the neighboring rate interchange acts with weights $f_i$. Together $(w_i+g)f_i$ differs from the source weights by a constant, which drops out. The half-filled covariance gives the stated curvature. Its limits are the static harmonic and fast-mobile arithmetic means; it is increasing and concave in $g$. Leading winding response cannot tell fixed-inventory arrangements apart. \C{L587}
+
+At fourth order a static arrangement does matter. In the harmonic gauge the first derivative of the Laplacian kills the uniform ground, and the quartic coefficient contains a negative spectral susceptibility $-\langle v,L_0^+v\rangle$ as well as the direct cosine fourth-order term. Local flippability is a polynomial of degree two in exclusion slopes; the exclusion generator preserves that polynomial degree, reducing the susceptibility solve to a two-particle Poisson problem. Quantum-mobile rate simulations display actual matter--rate entanglement and phase-dependent geometry preferences, but not a universal attraction law: different inventories favor clustering or separation. The Hessian of the shifted harmonic mean in rate strengths is negative semidefinite; around a uniform rate $w_0$, it contains $-\operatorname{Var}(\delta)/(w_0+g)$, before the common normalization. This is a signed static response, not the negative DeWitt kinetic direction or spin-two propagation. \C{L588}
+
+\subsection{The full determinant waiting law and the cost of streaming}
+The optimal determinant herald of Section~\ref{sec:recorddynamics} has a simpler form at every rank. By word insertion its first success is the first strictly decreasing subsequence of length $d$ in an iid word on $d$ letters of probabilities $p_i$. Such a subsequence has to read $d,d-1,\ldots,1$. Greedy waiting for these successive letters gives
+\[
+ T\stackrel{\rm law}=\sum_{i=1}^d \mathrm{Geom}(p_i).
+\]
+For uniform records $\Pr(T\le n)=\Pr(\mathrm{Bin}(n,1/d)\ge d)$, with mean $d^2$ and variance $d^2(d-1)$. Nonuniform means are $\sum_i1/p_i\ge d^2$. Thus a qutrit optimum which reaches 99.07\% by the 22-record horizon consumes only nine records on average with stopping. The derivation uses latent classical words only to compute the distribution, not to measure unknown eigenvector labels. \C{L589}
+
+There is an actual quantum streaming implementation through sequential Schur--Clebsch--Gordan branching. Retain the current Young label classically and its irrep $V_\lambda$ coherently, append one record, and measure the next irrep label. Transition probabilities telescope as Schur-polynomial ratios. At the first occurrence of $d$ rows, a Pieri isometric embedding removes a full antisymmetric first column, returning the determinant ray and a residual irrep. The protocol attains the global optimum at every horizon. The standard sequential Schur transform is established; the exact determinant stopping and its resource cost are the present application. \C{L590}
+
+For universal exact \emph{anytime} optimality there is also a sharp quantum memory bound: on a failure irrep $V_\lambda$ with $\ell(\lambda)<d$ the coherent memory cannot compress its full matrix algebra. Looking ahead $d-\ell(\lambda)$ additional records, exact success forces the projector onto the full-row summand on the appropriate input span. Its blocks generate the full irrep matrix algebra (invariance under the simple $SU(D)$ action, irreducibility and a nonscalar block); Stinespring intertwining implies that the complementary channel of any exact compression is constant there. Thus a classical side label cannot substitute for the coherent dimension. The optimal memory capacity at horizon $n$ in this anytime model is $\max_{\lambda\vdash n,\,\ell(\lambda)<d}\dim V_\lambda$. For $D=4,d=3,n=22$ it is 17,556 dimensions, or 15 qubits excluding fresh input, output and work registers. This is not a lower bound for approximate extraction or a fixed-only-horizon protocol. \C{L591}
+
+For uniform records the stopped path tape and residual irrep share the original entropy budget: their combined entropy is $\mathbb E[T]\log_2 d=d^2\log_2d$ bits in the infinite-horizon limit. The pure determinant did not erase the input entropy. Thus a local sequential architecture replaces a huge parallel collection by a polynomial-sized irrep memory but still requires real coherent storage, ancillas and an entropy account. The explicit circuit uses supplied Clebsch--Gordan gates; no spontaneous work or clock preparation follows. \C{L592}
+
+\subsection{Temporal orientation, a record write, and arbitrary-depth memory}
+Consider three latent directions $n_1=G e_x,n_2=G e_y,n_3=\sigma G e_z$, $\sigma=\pm1$, with an unknown shared proper frame $G$. For a rotation Choi probe let $X_a$ connect the normalized scalar $I$ mode with the antisymmetric cross-product mode $[e_a\times]$. With the real rotation ensemble and independent identity coins of the prior model these observables have mean $\gamma n_a$ for a known strength factor $\gamma$. Then
+\[
+ \left\langle\sum_a X_a\otimes X_a\right\rangle=\gamma^2 n\cdot m,\quad
+ \left\langle\sum_{abc}\epsilon_{abc}X_a\otimes X_b\otimes X_c\right\rangle
+ =\gamma^3\det(n,m,k).
+\]
+Their norms are $\sqrt3,\sqrt6$. Relative Gram and oriented volume can therefore be calibrated without an absolute direction or strength, using repeated same-axis probes. The two signs have identical one- and two-slot process tensors, including carrier interventions. Three probes separate them with normalized contrast $.41624$ at an optimized angle. A finite shared frame drawn from the 60 proper icosahedral rotations gives the same equality; the resulting 30-point coordinate-axis orbit is a spherical 5-design. This internal orientation is temporal-order odd, not proof of spatial parity violation. \C{L593}
+
+An oriented temporal record does not itself establish causation. A pre-shared static triad and a directed updater constructing its third axis by a cross product have identical passive process tensors even with carrier-only interventions. A fair latent sign-write $q=\pm1$ before the second record separates the supplied examples: the static model has mean orientation witness zero and nonzero correlation with $q$; the directed example has nonzero mean and zero correlation. A mixture's responding fraction is recovered from the ratio of those two observables, independent of strength and chirality. This requires write access to the actual latent record, not merely a measurement of the carrier. \C{L594}
+
+More generally, let $m$ hidden sign bits be uniform conditional on their product $\sigma$. Every proper-subset marginal is exactly uniform, yet paired dot-product probes (and one triad for odd $m$) read the parity without reference-axis labels. For even $m$ the normalized mean is $\sigma\gamma^m/3^{m/4}$, for odd $m\ge3$ it is $\sigma\gamma^m/[\sqrt6\,3^{(m-3)/4}]$. The distinction is hidden at every lower-order marginal, and the usable signal is exponentially costly. We checked 2,035 proper-subset histograms and 2,044 complete histories through ten records. This is a mathematical source of long-order hidden information, not an intrinsic time arrow or a particle interaction. \C{L595}
+
+\subsection{Weak fixed elementary compact coupling: defects and response}
+The exact static arithmetic sectors of Section~\ref{sec:recorddynamics} do not establish a photon. Here attack the actual pure Wilson Hamiltonian at positive elementary $h$ with a spatial chessboard estimate. For the cubic periodic lattice set $V=\sum_p(1-\cos b_p)$, $H=(h/2)E^2+V/h$. A localized product-link trial gives $E_0\le B L^3$ for a volume-independent $B$ at small $h$. The bound $\|\nabla V\|^2\le24 V$ and an Agmon weight $e^{\alpha V/h}$, $\alpha=1/\sqrt{24}$, give an exponentially small probability of extensive potential energy. Spatial reflection positivity of the imaginary-time ground distribution and chessboard dissemination then give a joint bad-plaquette bound (even periodic cubic side and stated small-coupling condition $h\le(1-\cos\theta)/(8B)$, $B=3.40717\ldots$):
+\[
+ \Pr\bigl(|b_p|\ge\theta\ \forall p\in S\bigr)
+ \le \exp[-\alpha(1-\cos\theta)|S|/(6h)] .
+\]
+A magnetic monopole cube needs a plaquette of absolute angle at least $\pi/3$; summing its six possible witnesses and allowing a face to witness at most two neighboring cubes bounds the joint cube probabilities by $[6\exp(-\alpha/(24h))]^{|T|}$. Connected cluster tails are exponentially small in cluster size for $h<\alpha/(24\log216)\approx.00158228$ at fixed elementary coupling. This equal-time result is not an imaginary-time monopole-loop control or by itself a sharp photon pole. \C{L596}
+
+A local phase construction avoids the earlier global coordinate chart. Let $f$ be a normalized transverse electric plane-wave direction with curl frequency $\omega$, choose a smooth periodic function $s(b)=b$ for $|b|\le\theta$ away from the branch cut, and set
+\[
+ \varphi_f=\sum_p g_p s(b_p),\quad g=(B^t)^+ f .
+\]
+The phase gradient differs from $f$ only where $s'\ne1$, and $\|g\|=1/\omega$. The single-face estimate bounds its mean-square error by $C e^{-c/h}/\omega^2$, giving inverse electric moment saturation for logarithmically decreasing $h$. Local angle tails control $\mu=\langle\cos b\rangle=1-O(h)$ and $\mathrm{Var}(\cos b)=O(h^2)$. If $d_0=2m_{-1}$ then the exact electric moment bounds give
+\[
+ m_1=\mu\omega^2/2,\qquad
+ m_3\le[\mu^2\omega^4+12\operatorname{Var}(\cos b)\omega^2]/2.
+\]
+Under the inverse-energy weighted spectral probability distribution, its variance relative to the target $\omega^2$ is bounded by $[(1-\mu)^2+12\operatorname{Var}(\cos b)/\omega^2]/d_0$. Thus $h=o(1/L)$ already yields two sharp vacuum spectral probes in growing cubic volume, a much milder scaling than $L^{-20}$. The bound uses spatial site-plane reflection on the cubic torus and is not extended to the native Singer-period Freudenthal lattice. At fixed $h$ this proof still loses control at sufficiently long wavelength; it does not show a fixed-coupling infrared pole. \C{L597}
+
+The same phase removes the coexact component of an integer path flow representing a charge. Multiply the neutral ground by the compact path character and the inverse smoothed coexact phase. Its Dirichlet excess over the longitudinal and harmonic Coulomb floor is bounded by $C h L^2 R e^{-c/h}$ for a unit path of length $R$. In sufficiently small logarithmic or power-law weak/refinement limits the error is negligible, including the large-representation scaling of the preceding pass. At fixed coupling the bound grows with distance and cannot establish unit-charge deconfinement. The improvement is precise: no global flat-field chart is required for these vacuum and static estimates. \C{L598}
+
+\subsection{A symmetry-preserving chiral-multiplet mirror interaction and its transfer obstruction}
+For charges $(-9,-5,-1,7,8)$, take two spin components per flavor, and work in the full 1024-state onsite Fock space. The admissible neutral even quartic occupancy changes span charge-orthogonal rank four, with Smith factors $(1,1,1,2,0)$, leaving gauge charge and parity but no additional continuous flavor charge. There is no nontrivial neutral quadratic conversion. Six neutral even singlet occupancy configurations are connected by five singlet quartics. Under the natural spin-covariant particle--hole symmetry $P$, these terms map to their adjoints; invariance forces real coefficients. Since $P$ is real and $P^2=-(-1)^F$, the additional antiunitary $PK$ enforces a doublet on the even sector for this real quartic ansatz. This is a concrete obstruction to a unique symmetric quartic onsite singlet. \C{L599}
+
+A sextic spectator-density term supplies an escape: $i(n_4-1)(O_1-O_1^\dagger)$ in the verifier's indexing, with spectator flavor of charge 8. Both factors change sign under $P$, so the term is particle--hole invariant but breaks the accidental real symmetry. With the five real quartics and a supplied $2Q^2$ penalty the exact six-singlet spectrum is $-2\sqrt2,-2,1-\sqrt5,0,2\sqrt2,1+\sqrt5$. Full Fock verification gives the unique charge-neutral, parity-even spin singlet ground at $-2\sqrt2$, gap $2\sqrt2-2$, half-filled orbitals and zero charged pairing. The diagonal zero-frequency single-mode Green functions vanish by particle--hole symmetry. This is a finite onsite atomic state, not yet a gapped mirror boundary in a chiral continuum. \C{L600}
+
+Coupling that atom to a fresh ten-mode neighboring site shows why the onsite gap alone is insufficient. The second-order Schrieffer--Wolff term is scalar, approximately $-.41536239\,t^2I$, and the fourth-order effective interaction remains real and particle--hole invariant with a degenerate lowest neutral-even doublet. The first actual numerical split in the specified perturbation calculation occurs at sixth order, with gap coefficient approximately $2.4951\cdot10^{-6}t^6$. This is a finite perturbative result, not an interval-certified many-body gap or a solution of mirror relocation across a full slab. The very small coefficient highlights the difficulty of transmitting symmetric mirror gapping through ordinary hopping. \C{L601}
+
+\paragraph{Current boundary.} We have an actual real-compatible six-pair information geometry, a controlled but still model-specific mobile rate response, and stronger compact and chiral microscopic comparisons. Universal signed spacetime dynamics, a fixed-coupling interacting chiral field theory, autonomous interaction selection and the continuum limit remain to be established.
