@@ -1,0 +1,47 @@
+{
+  "TP_stabilizer_channels": 325,
+  "symplectic_group": 51840,
+  "TP_preserving_all": 576,
+  "unital_TP_preserving_all": 1152,
+  "TP_projective_Clifford_count": 46656,
+  "unitary_Choi_preserved_and_channel_count_hist": [
+    {
+      "surviving_channels": 205,
+      "surviving_unitary_contexts": 12,
+      "symplectic_maps": 13824
+    },
+    {
+      "surviving_channels": 232,
+      "surviving_unitary_contexts": 15,
+      "symplectic_maps": 18432
+    },
+    {
+      "surviving_channels": 235,
+      "surviving_unitary_contexts": 15,
+      "symplectic_maps": 18432
+    },
+    {
+      "surviving_channels": 313,
+      "surviving_unitary_contexts": 24,
+      "symplectic_maps": 576
+    },
+    {
+      "surviving_channels": 325,
+      "surviving_unitary_contexts": 24,
+      "symplectic_maps": 576
+    }
+  ],
+  "cubic_return_hist": [
+    {
+      "surviving_channels": 235,
+      "surviving_unitary_contexts": 15,
+      "maps": 12
+    },
+    {
+      "surviving_channels": 325,
+      "surviving_unitary_contexts": 24,
+      "maps": 6
+    }
+  ],
+  "cubic_causal": 6
+}

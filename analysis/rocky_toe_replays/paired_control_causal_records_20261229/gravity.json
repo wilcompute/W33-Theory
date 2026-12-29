@@ -1,0 +1,56 @@
+{
+  "exactOddRingClosure": [
+    {
+      "n": 3,
+      "edgeGenerators": 3,
+      "LieRank": 5,
+      "nonlocal02Coefficient": 1
+    },
+    {
+      "n": 5,
+      "edgeGenerators": 5,
+      "LieRank": 14,
+      "nonlocal02Coefficient": 1
+    },
+    {
+      "n": 7,
+      "edgeGenerators": 7,
+      "LieRank": 27,
+      "nonlocal02Coefficient": 1
+    },
+    {
+      "n": 9,
+      "edgeGenerators": 9,
+      "LieRank": 44,
+      "nonlocal02Coefficient": 1
+    },
+    {
+      "n": 11,
+      "edgeGenerators": 11,
+      "LieRank": 65,
+      "nonlocal02Coefficient": 1
+    }
+  ],
+  "smoothShiftBracket": [
+    {
+      "n": 16,
+      "relativeError": 0.44726685209180767
+    },
+    {
+      "n": 32,
+      "relativeError": 0.13467128719424498
+    },
+    {
+      "n": 64,
+      "relativeError": 0.035423784328796636
+    },
+    {
+      "n": 128,
+      "relativeError": 0.008971899137943872
+    },
+    {
+      "n": 256,
+      "relativeError": 0.0022503237029487273
+    }
+  ]
+}

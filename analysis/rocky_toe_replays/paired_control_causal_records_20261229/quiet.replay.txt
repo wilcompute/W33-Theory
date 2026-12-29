@@ -1,0 +1,14 @@
+ring 1 quiet configurations 9 desired 9 physical weight 27
+ring 2 quiet configurations 33 desired 33 physical weight 297
+ring 3 quiet configurations 105 desired 105 physical weight 2835
+ring 4 quiet configurations 417 desired 321 physical weight 33777
+ring 5 quiet configurations 1689 desired 969 physical weight 410427
+ring 6 quiet configurations 7185 desired 2913 physical weight 5237865
+ring 7 quiet configurations 30921 desired 8745 physical weight 67624227
+ring 8 quiet configurations 134337 desired 26241 physical weight 881385057
+ring 9 quiet configurations 585465 desired 78729 physical weight 11523707595
+ring 10 quiet configurations 2556273 desired 236193 physical weight 150945364377
+ring 11 quiet configurations 11169321 desired 708585 physical weight 1978611707187
+ring 12 quiet configurations 48821025 desired 2125761 physical weight 25945494347025
+lines [ [ 0, 3, 6 ], [ 0, 1, 2 ], [ 0, 4, 8 ], [ 0, 5, 7 ] ] native shift graph connected 8
+balanced tags attain overlap 1/2, worst entanglement fidelity 7/9
