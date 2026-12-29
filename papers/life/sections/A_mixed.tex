@@ -1,0 +1,17 @@
+\section{Mixed contact modules and weak evolution}\label{sec:mixedproof}
+The monomial pairing $B=-3(a_0b_3-a_3b_0)+a_1b_2-a_2b_1$ over $\mathbb Z/9$ has radical the multiples of three in its first and fourth directions. Removing it gives $A\cong\mathbb Z_3^2\oplus\mathbb Z_9^2$. For $\ell=\langle(0,3,0,0)\rangle$ the annihilator requires $a_2$ divisible by three, and the quotient further identifies $a_1$ modulo three. The pairing divided by three is nondegenerate on the resulting four coordinates. Explicit cubic substitution checks all 648 determinant-one matrices and their action on all labels. The four-line orbit, return group and restricted action are direct finite computations.
+
+Write the low pair as $r$ with form $-J$, the high pair as $h$ with form $J$. Every mixed isometry has blocks $r'=Pr+Qh$, $h'=3Rr+Sh$, with $P$ ternary determinant one, $Q$ arbitrary ternary, $S$ determinant $1+3\det Q$ modulo nine, and $R$ fixed by the cross pairing. This yields the isometry count. For the stabilizer of $\ell$ the projected data are $P$, one column of $Q$, one nonzero ternary diagonal of $S$ and one additional trit of $S$. Explicit lifts give all 1,296 point-stabilizer matrices. No isometry can move the characteristic subgroup $3A$ outside itself.
+
+In the 27-dimensional primitive Weyl carrier, obtain a numerical intertwiner for an isometry $f$ by the group average $\sum_v W(fv) F W(v)^\dagger$ for arbitrary matrix $F$. Whenever nonzero its adjoint product is scalar by irreducibility; normalize to a unitary. Two explicit examples demonstrate code movement and entanglement. The commuting shift and phase cubes give a nine-label joint basis tensored with a three-level state; the four line-projectors each select three labels and intersect in the zero label only. The block-diagonal mixed states give the stated discrimination and entropy values.
+
+For the local tensor model write $A p=a p+bI\operatorname{tr}p$ and
+\[
+ Kh=c k^2h+d[k\otimes(hk)+(hk)\otimes k]
+ +e[kk^T\operatorname{tr}h+I k^Thk]+f k^2I\operatorname{tr}h .
+\]
+Weak preservation gives $b=-a/2$, $d=-c$, $f=c-2e$. The difference from $e=c$ is a constraint multiple. Independent conserved stress in the chosen bare representation gives $e=c$. Writing $R(h)=D^ThD-D^2\operatorname{tr}h$, $L=pD$, the kick--drift map gives $L'=-gj'$ and $R'=ag\rho'$ exactly if the old tick obeys constraints and the source is discretely conserved in the stated stagger. The two real TT oscillators conserve a positive quadratic shadow Hamiltonian below the stability bound. Its positive residues do not automatically hold in the finite-prime Weyl representation.
+
+The local thermal exchange transfers one energy quantum and writes a flag exactly when bath occupation and battery capacity permit. Its inverse is explicit. If all initial $l$ quanta are captured and the output bath is blank, the chronology alone has $\binom nl$ alternatives in the $l$-transfer branch. The flags retain precisely such distinctions. In the supplied greedy protocol the exact conditional entropy of flags is the expectation of $\log\binom Kl$ with $K$ the initial run of zeros in the final bath; record restoration therefore has a nonzero cost even with final side information.
+
+Complete reports, primary references and replays: \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229}{mixed contact and weak exchange packet}.

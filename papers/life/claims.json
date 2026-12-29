@@ -810,5 +810,75 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/cubic_contact_temporal_work_20261229/temporal_work.md",
   "kill": "failure of the Choi rank and entropy accounting"
+ },
+ {
+  "id": "L117",
+  "claim": "The actual mixed cubic pairing modulo nine has four ternary symplectic reductions each with the W33 incidence geometry",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/mixed_contact.md",
+  "kill": "failure of the annihilator quotient"
+ },
+ {
+  "id": "L118",
+  "claim": "Cubic return actions have order 18 and a numerical carrier intertwiner yields maximal two-logical-qutrit entanglement",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/carrier.json",
+  "kill": "failure of the finite group census or Weyl conjugation"
+ },
+ {
+  "id": "L119",
+  "claim": "The full mixed-module isometry return action is the 1296-element point stabilizer, not the full symplectic group",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/mixed_contact.md",
+  "kill": "an isometry violating the characteristic filtration or a missing lift"
+ },
+ {
+  "id": "L120",
+  "claim": "Four gauge-code spaces intersect in the same three-dimensional sector and their label-discrimination and entropy formulas are exact",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/gauge_codes.json",
+  "kill": "a projector or commuting-state discrimination mismatch"
+ },
+ {
+  "id": "L121",
+  "claim": "A supplied time-independent two-rail Hamiltonian implements the coherent order switch with exact revival and a finite NPT imbalance window",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/temporal.md",
+  "kill": "failure of the transfer or PT polynomial"
+ },
+ {
+  "id": "L122",
+  "claim": "A reciprocal ternary gear with a shared record has nontrivial clock-record entanglement and record-only loops",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/clock.md",
+  "kill": "failure of the path coefficients or outgoing state calculation"
+ },
+ {
+  "id": "L123",
+  "claim": "Fixed-memory quiet-label recovery saturates the exact uniform discrimination bound for repeated branch blocks",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/quiet.md",
+  "kill": "failure of the recovery Gram identity"
+ },
+ {
+  "id": "L124",
+  "claim": "A restricted weak tensor ansatz gives the relative signed source coefficients and exact completed-tick constraints with real positive acoustic TT poles",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/gravity.md",
+  "kill": "a coefficient identity or one-tick constraint counterexample"
+ },
+ {
+  "id": "L125",
+  "claim": "The supplied gauge-matter comparator has a nonadiabatic logarithmic curvature correction and a nonpositive local pair-band contact shift",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/photon.md",
+  "kill": "failure of the vertex identity or pair-band contact calculation"
+ },
+ {
+  "id": "L126",
+  "claim": "Identical local greedy charging exchanges reverse with retained flags; their conditional record entropy can exceed the battery gain",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/mixed_contact_weak_exchange_20261229/ecology.md",
+  "kill": "failure of energy, permutation or entropy accounting"
  }
 ]
