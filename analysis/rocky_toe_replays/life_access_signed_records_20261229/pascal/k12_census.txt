@@ -1,0 +1,37 @@
+{
+  maps: 59,
+  distinctSpectra: 57,
+  ties: [ [ 40, 42 ], [ 54, 59 ] ],
+  prefixCounts: [
+     1,  1,  1,  1,  1,
+    10, 36, 49, 56, 57
+  ],
+  cycle6: {
+    '2': 9,
+    '3': 6,
+    '4': 8,
+    '5': 12,
+    '6': 10,
+    '7': 5,
+    '8': 4,
+    '9': 3,
+    '11': 1,
+    '13': 1
+  },
+  witnesses: [
+    {
+      a: 40,
+      b: 42,
+      subsetSize: 6,
+      inducedFaceCount: 1,
+      multiplicities: [Array]
+    },
+    {
+      a: 54,
+      b: 59,
+      subsetSize: 5,
+      inducedFaceCount: 0,
+      multiplicities: [Array]
+    }
+  ]
+}

@@ -306,5 +306,89 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/record_exchange_dynamics/cuts.json",
   "kill": "a second ground state for those same gates and input after both penalties"
+ },
+ {
+  "id": "L45",
+  "claim": "A separated single Bell pair hides blank purity until causal cones meet; the free-target matching-layer depth is exactly the stated ceiling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/blankness.md",
+  "kill": "a shallower allowed decoder or failure of the constructive decoder"
+ },
+ {
+  "id": "L46",
+  "claim": "A reversible correlated-substrate decoder enables a factor of $q$ more tagged births than idle; no gain on independent substrate",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/blankness_copier.json",
+  "kill": "a mismatch in the exact forward or inverse census"
+ },
+ {
+  "id": "L47",
+  "claim": "Quiet tangent alternatives have energy-only squared statistical distance of order at most six; a nonzero local phase response distinguishes at order one in amplitude",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/beginning.md",
+  "kill": "a failure of the tangent expansion or local commutator calculation"
+ },
+ {
+  "id": "L48",
+  "claim": "Generic uniform beginnings on homogeneous rings of sizes 3--8 are individually unique, also on the quiet subset",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/beginning.md",
+  "kill": "a flaw in the finite-field fibre certificates or genericity argument"
+ },
+ {
+  "id": "L49",
+  "claim": "A connected local-history connection has parallel zero states precisely on the common holonomy fixed space; finite deterministic arbitrary-payload lifts need at least the loop-image order",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/holonomy.md",
+  "kill": "a violation of the kernel or sheet-count proof"
+ },
+ {
+  "id": "L50",
+  "claim": "Finite-spectrum visibility deficits equal the smallest occupied gap plus the lower-half-plane analytic zero contributions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/spectroscopy.md",
+  "kill": "a violation of the factorization identity"
+ },
+ {
+  "id": "L51",
+  "claim": "A two-spin interacting spectrum and a positive reflected-root spectrum have the same contrast but different energies",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/spectroscopy.json",
+  "kill": "a different contrast or incorrect root identity"
+ },
+ {
+  "id": "L52",
+  "claim": "The Gaussian massless comparator retains exact record energy despite vanishing overlap, with a volume-independent sampling-tail bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/spectroscopy.md",
+  "kill": "an error in the Gaussian identity, infrared estimate or bound"
+ },
+ {
+  "id": "L53",
+  "claim": "Passive affine-source ground-state susceptibility cannot reproduce the whole stationary conserved spin-two kernel",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/gravity.md",
+  "kill": "a failure of concavity or the source signature"
+ },
+ {
+  "id": "L54",
+  "claim": "Supplied linearized constraints plus positive TT modes reproduce the full conserved-source exchange, including phases invisible to contrast",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/gravity.md",
+  "kill": "a mismatch of constrained and covariant kernels"
+ },
+ {
+  "id": "L55",
+  "claim": "Compactly supported lattice scalar-constraint source updates are exactly those with zero total and first moment",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/gravity.md",
+  "kill": "a counterexample to the augmentation ideal identity"
+ },
+ {
+  "id": "L56",
+  "claim": "In the supplied two-copy invariant mode relay a single shared register resets exactly while its outputs become entangled",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/life_access_signed_records_20261229/pascal/README.md",
+  "kill": "failure of the three-mode invariant block or exact return"
  }
 ]

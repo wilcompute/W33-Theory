@@ -1,0 +1,57 @@
+\section{What kind of record can a world use?}\label{sec:access}
+
+The budget in Section~\ref{sec:budget} is exact, but it does not tell us how quickly the correlations can be turned back into useful memory. A part may be perfectly mixed on its own while a known relation between two parts still lets us recover a blank.
+
+\begin{example}{Two memories with equal budgets}
+Put two qudits in the state $q^{-1/2}\sum_{a=0}^{q-1}|a,a\rangle$, where each has $q$ possible values. If they are neighbours, reversing the operation that entangled them recovers two pure qudits in one two-site gate. Now put the same pair at opposite ends of a long chain, and fill the intervening sites with independent, completely mixed states. The budget has not changed. But a local gate cannot reach both halves of the record until enough information has travelled along the chain.
+\end{example}
+
+\begin{theorem}[Access costs causal depth]\label{th:access}
+On an undirected interaction graph, let the halves of one maximally entangled pair be at distance $D\geq1$. All other sites are independently maximally mixed. A layer consists of arbitrary two-qudit gates on disjoint edges, with no resets, measurements or pure ancillary sites. The minimum depth to recover an exactly blank qudit at a freely chosen site is
+\[
+  \left\lceil {D+1\over 2}\right\rceil.
+\]
+Before this depth, every output qudit remains completely mixed. The same result holds for a classical duplicated random letter if only one blank is to be recovered.
+\end{theorem}
+
+\C{L45} The proof is a light-cone argument (Appendix~\ref{app:new}). It gives an important refinement of the notion of a food reserve. A world may have many recoverable blanks but be unable to get to them in time. A reversible local decoder test found that a copier with the ability to undo a correlated letter generated $q$ times as many tagged births as an idle comparator on correlated inputs, and no advantage on independent inputs. \C{L46} The copy gate acts only on a blank target; no separate fitness score was used. This is a small prepared-substrate control, not an evolved population or evidence that thrift necessarily wins. It suggests measuring locally recovered blankness and the layers required to recover it, alongside the total budget.
+
+This is related to the study of work stored in correlations and the limits of the local spread of correlations \cite{huber,bhv}. The resource here is recoverable blank purity; equating it to work would require an energy account.
+
+\subsection{When unique does not mean easy to recognize}
+
+There is a useful distinction between a unique beginning and one that can be identified with a finite number of measurements. A quiet beginning has an infinitesimal evolution tangent to the product-state manifold. Product alternatives displaced by $+\delta$ and $-\delta$ along that tangent can be separated by order $\delta$, while their spectral probabilities differ only at order $\delta^3$.
+
+For independent samples of the energy weights the squared statistical distance is at most of order $\delta^6$. Thus distinguishing such alternatives with fixed error can require order $\delta^{-6}$ samples. However a local probe that fails to commute with the Hamiltonian can distinguish the alternatives at first order. We verified the differing powers in homogeneous rings of three to seven qubits. \C{L47} This does not select the state of the universe; it is a practical warning for the two-photon experiment in Section~\ref{sec:together}.
+
+\paragraph{Uniform beginnings.} In a translation-invariant law, if the energy spectrum on the zero-momentum subspace is disjoint from the spectrum on the other momentum subspaces, every product-state rival of a uniform beginning must itself be uniform. The search is then a search over one Bloch sphere rather than $N$ separate ones. An exact finite-field fibre certificate establishes generic uniqueness for uniform nearest-neighbour rings of sizes three through eight, including oriented link laws. On the quiet-start subset the inverse fibre is generically one point of multiplicity two: exact uniqueness survives, but the inverse is singular. \C{L48} This is a finite-size generic result, not a theorem for every homogeneous Hamiltonian, nor a selection rule for the beginning.
+
+\subsection{What happens when two clocks disagree?}
+
+In Section~\ref{sec:near} truly independent meetings commute, so their order does not matter. If two proposed meetings share a degree of freedom they may fail to commute. If both orders are assigned the same final clock setting, the two amplitude vectors must agree there. Consider two gates $X$ and $Z$ on a qubit, with $XZ=-ZX$. Their two histories disagree by a relative phase. For equal propagation terms $\|\psi_w-U_e\psi_v\|^2/2$ on the four edges of a square, the lowest energy is $1-1/\sqrt{2}$, not zero.
+
+The general criterion is exact: a zero-energy history on a connected graph is specified by a vector fixed by all products of gates around closed paths. A register that stores which group element has accumulated along the path can restore arbitrary payloads without a special final correction. If this register is a finite deterministic sheet of the history graph, distinct represented holonomies require distinct sheets. Two tested cases need two and eight sheets, respectively. \C{L49} A shared conjugate qubit can instead restore a single Bell-state history but loses the rest of an arbitrary payload. Mere positive weights on the two possible histories do not repair the disagreement.
+
+Such unitary-labeled graphs are familiar in circuit-to-Hamiltonian theory \cite{bauschcrosson}. The result offers a precise consistency test for a law of local exchanges. It does not demonstrate that physical curvature is this energy penalty or that a world generates the register or chooses its next event by itself.
+
+\subsection{Recovering the energy when interference has almost disappeared}
+
+The majority-overlap condition in Theorem~\ref{th:energy} is sufficient but not necessary. A complex amplitude has more information than its magnitude. In Appendix~\ref{app:new} we give the exact contribution of its invisible analytic zeros to the difference between the energy and the visibility integral. \C{L50}
+
+For example, take 64 independent two-level systems, each with probability 0.6 of occupying its new ground state. The probability of the combined ground state is only $6.33\times10^{-15}$, but the record integral still recovers the full energy $25.6$ in unit-gap conventions. In an interacting pair of spins with a different spectrum, the same integral recovers $0.873914$ out of the true $1.25$; the difference is fixed by an analytic zero of the amplitude, not an experimental error. A reflected-root distribution has the same visibility at every time but the smaller excess energy and a majority ground weight. Contrast alone therefore cannot certify that the overlap condition holds. \C{L51}
+
+There is also a long-range example. Put a point source on a periodic three-dimensional Gaussian oscillator lattice, subtracting the uniform source to remove the zero mode. The true ground overlap decreases as a power of the size, but the record integral recovers the entire excess energy exactly, even in the infinite-volume limit. \C{L52} We checked sizes up to $128^3$ sites; the odd-tick estimate $2.007059$ approaches the exact energy $2.007737$ at that size. The sampling tail has a bound independent of volume. These are results for the supplied Gaussian medium, not a proof for interacting fields.
+
+\subsection{The sign of the force needs more than contrast}
+
+There is a sharp obstruction to using the visibility susceptibility alone as gravity. The ground energy of a fixed medium under an affine Hermitian source is concave in the source; the negative Hessian is positive semidefinite. But even the linearized gravitational response to conserved stress sources is indefinite. At nonzero static spatial momentum its six independent real source directions have three positive and three negative signs. \C{L53}
+
+In a comparator with the standard local linearized gravitational constraints, the missing signs come from the constrained trace and longitudinal momentum, not from negative-norm propagating modes. The two transverse traceless modes remain positive oscillators. The constrained source terms affect the phase of an interferometer but not its contrast; the visibility theorem is unchanged because a scalar energy added in a source branch cancels in its excess energy. At a full period of the transverse oscillators the medium returns exactly to its initial state, yet two coherent source registers acquire a joint phase. \C{L54}
+
+The same constrained comparator reproduces the conserved-source response at nonzero frequency as well as in the static limit. This is a useful demanding target for an information theory: recover the constraints, their coherent phases, and the two propagating modes from one underlying exchange law. The comparator assumes the linearized gravitational Hamiltonian; it does not derive it, the nonlinear equations, or Newton's constant. Phase-sensitive probe spectroscopy has precedent \cite{dorner,mazzola}; this particular signed source comparison is documented in the new research packet.
+
+\paragraph{Locality of the gravitational constraint.}
+In an infinite discrete scalar-constraint comparator, with commuting forward differences $D_i=z_i-1$, a finitely supported field change produces a source change in the ideal generated by $D_iD_j$. Exactly these changes have zero total charge and first moment. A compactly supported one-site hop of an isolated source cannot satisfy this condition, while a dipole translation or compensated counterflow can. \C{L55} This is an obstruction to a strictly compact constraint-preserving exchange, not a claim that matter cannot move in gravity; a real particle may move with a changing extended field.
+
+\paragraph{A clean reusable symmetry record.}
+There is a small mechanical and quantum-mode comparator from the toroidal geometry work. Two optical modes can be converted into an entangled pair of harmonic modes by the same invariant two-site interaction with a shared three-state register. Unlike single-copy transfer, the pair can return that register exactly to its symmetric start. \C{L56} The normalized pair-creation and transfer channels must have equal matrix elements for this fixed-Hamiltonian construction. The interaction and its symmetry carriers are supplied. It suggests a way to recycle a register without discarding the physical result.

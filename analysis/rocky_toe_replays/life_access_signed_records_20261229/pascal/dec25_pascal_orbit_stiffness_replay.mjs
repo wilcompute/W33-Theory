@@ -1,0 +1,41 @@
+import assert from 'node:assert/strict';
+const V=Array.from({length:7},(_,i)=>i), D=[1,2,3], E=V.flatMap(i=>D.map(d=>[i,(i+d)%7]));
+const T=V.flatMap(i=>V.filter(j=>i<j).flatMap(j=>V.filter(k=>j<k).map(k=>[i,j,k])));
+const key=t=>[...t].sort((a,b)=>a-b).join('');
+const orbit=t=>V.map(i=>t.map(x=>(x+i)%7));
+const F=[...orbit([0,1,3]),...orbit([0,2,3])];
+const missing=D.map(d=>orbit([0,d,2*d]));
+assert.equal(new Set([...F,...missing.flat()].map(key)).size,T.length);
+const mat=(n,m,fn)=>Array.from({length:n},(_,i)=>Array.from({length:m},(_,j)=>fn(i,j)));
+const outer=v=>mat(v.length,v.length,(i,j)=>v[i]*v[j]||0);
+const plus=(...ms)=>mat(ms[0].length,ms[0][0].length,(i,j)=>ms.reduce((s,m)=>s+m[i][j],0));
+const scale=(c,m)=>m.map(r=>r.map(x=>c*x||0));
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+const times=(a,b)=>mat(a.length,b[0].length,(i,j)=>dot(a[i],b.map(r=>r[j])));
+const minus=(a,b)=>plus(a,scale(-1,b));
+const eye=n=>mat(n,n,(i,j)=>+(i===j));
+const edge=([a,b,c])=>E.map(([x,y])=>[[a,b],[b,c],[c,a]].reduce((s,[u,v])=>s+ +(x===u&&y===v)- +(x===v&&y===u),0));
+const stiffness=ts=>plus(...ts.map(t=>outer(edge(t))));
+const gradient=plus(...V.map(i=>outer(E.map(([a,b])=>+(i===b)- +(i===a)))));
+const L0=plus(gradient,stiffness(F));
+const G=missing.map(stiffness);
+assert.deepEqual(plus(L0,...G),scale(7,eye(21)));
+const project=A=>mat(3,3,(d,e)=>V.reduce((s,i)=>s+V.reduce((t,j)=>t+A[3*i+d][3*j+e],0),0)/7);
+const f=[1,1,-1], a=[[2,-1,0],[0,2,1],[-1,0,-2]];
+assert.deepEqual(project(L0),scale(2,outer(f)));
+G.forEach((g,i)=>assert.deepEqual(project(g),outer(a[i])));
+const [P,Q,R]=a.map(outer);
+const comm=(x,y)=>minus(times(x,y),times(y,x));
+const norm2Skew=C=>C[0][1]**2+C[0][2]**2+C[1][2]**2;
+assert.equal(norm2Skew(comm(P,Q)),84);
+assert.equal(norm2Skew(comm(plus(project(L0),P),plus(project(L0),Q))),140);
+assert.deepEqual(a.map(x=>a.map(y=>dot(x,y))),[[5,-2,-2],[-2,5,-2],[-2,-2,5]]);
+for (const t of [0,1,2,3,6]) {
+ const A=plus(project(L0),scale(t,P));
+ const trace=A.reduce((s,r,i)=>s+r[i],0);
+ const trSq=times(A,A).reduce((s,r,i)=>s+r[i],0);
+ assert.equal(trace,6+5*t);
+ assert.equal((trace**2-trSq)/2,28*t);
+}
+console.log('Exact 21x21 completion, 3x3 blocks, commutators, and trace/minor checks passed.');
+

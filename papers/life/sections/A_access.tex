@@ -1,0 +1,50 @@
+\section{Access, history consistency and energy phases}\label{app:new}
+
+\paragraph{Theorem~\ref{th:access}.}
+A single output site's backward light cone after $t\geq1$ matching layers has pairwise graph distance at most $2t-1$. The first reverse layer reaches at most two adjacent sites, and each later layer can extend each end by at most one step. If the cone fails to contain both pair endpoints, its input reduction is maximally mixed. Unitary conjugation of any single-output measurement therefore leaves the output distribution uniform. Conversely, repeatedly swap the endpoints inward along a geodesic using disjoint edges, then decode the adjacent pair in one final gate. This achieves the stated depth. More generally, if a combined cone $C$ has $n$ sites and we want $k$ simultaneous blanks, the probability of the all-zero result is bounded by the sum of the largest $q^{n-k}$ eigenvalues of the reduced input on $C$ (the evolved projector has that rank). For a prime-$q$ stabilizer reduction with $s(C)$ independent stabilizers supported entirely inside $C$, this is $\min(1,q^{s(C)-k})$. Attaining this latter bound with restricted depth is a separate question.
+
+\paragraph{Beginning conditioning.}
+At a quiet product $p$, write the product tangent alternatives as $p(\pm\delta)$. Their energies' probabilities agree through quadratic order. At nonzero reference probabilities the squared Hellinger distance is therefore $O(\delta^6)$; even at a zero probability the amplitudes start at order $\delta^2$ with equal leading term, giving the same upper bound on squared Hellinger distance. A local rank-one projector $A=|p_i\rangle\langle p_i|$ and its Hermitian law-built probe $C=i[H,A]$ give an expectation difference $-4\delta|\eta_i|^2+O(\delta^3)$, where $\eta_i$ is the single-site flip amplitude of $H|p\rangle$ in the tangent direction. If this amplitude is nonzero and the binary readout is regular, the corresponding statistical distance is of order $\delta^2$. This changes the independent-sample scaling, not the logical uniqueness claim.
+
+\paragraph{History graphs.}
+With unitary edge transports $U_e$, the quadratic form $\frac12\sum_e\|\psi_w-U_e\psi_v\|^2$ has kernel given by parallel sections. Gauge a spanning tree to identity. A root vector must then be fixed by every fundamental cycle product; conversely each common fixed vector extends along the tree and agrees on the non-tree edges. For a single cycle of length $\ell$ with holonomy eigenphase $\phi$, the spectrum is $1-\cos((2\pi k+\phi)/\ell)$ in that sector. A deterministic lift that preserves an arbitrary input vector requires at least as many distinct sheets as elements of the represented loop image: loops carrying distinct unitaries must not map the same starting sheet to the same ending sheet. The regular lift achieves the bound for a finite group by updating the sheet with the actual transport. This is not a lower bound for every coherent quantum compensator.
+
+\paragraph{Exact visibility deficit.}
+Use the notation of Appendix~\ref{app:energy}. Define the energy integral $\mathcal I$ by\[\mathcal I=\frac2\pi\int_0^\infty\frac{-\log |F(t)|}{t^2}\,dt,\] distinct from the entropy correlation budget. For a finite spectral distribution let $\omega_{\min}$ be the smallest gap with nonzero weight. Factor the entire function $F$, bounded on the lower half-plane, into its outer factor, lower-half-plane Blaschke factors, and its exponential delay. Isolated finite-order zeros on the real axis give no singular inner measure. After removing $e^{-i\omega_{\min}z}$, the remaining function tends to a positive constant down the imaginary axis, so there is no further exponential delay. The Poisson--Jensen identity at $z=-iy$, divided by $y$ and taken to $y\downarrow0$, gives
+\[
+ Q-\mathcal I=\omega_{\min}+\sum_{a-ib:\ F(a-ib)=0,\ b>0}{2b\over a^2+b^2}.
+\]
+The zeros are counted with multiplicity. Convergence follows from the Blaschke condition and the zero-free neighbourhood of the origin. For commensurate gaps $j\epsilon$, this reduces to a finite polynomial: each root $r$ of $P(w)=\sum_j p_jw^j$ with $|r|<1$ contributes $\epsilon(1-|r|^2)/|1-r|^2$ (including roots at zero). Divide out disk Blaschke factors, whose boundary moduli equal one; their radial derivatives at one give those terms. Thus visibility by itself cannot identify those factors. Equality needs occupied ground support and absence of lower-half-plane zeros, not necessarily majority overlap.
+
+For the periodic massless Gaussian lattice, let $\omega_k=2\sqrt{\sum_i\sin^2(k_i/2)}$, $k\ne0$, and $\mu_k=q^2/(2L^3\omega_k^3)$ for a point source with uniform neutralizing background. Then
+\[
+ F(t)=\exp\left[\sum_k\mu_k(e^{-i\omega_k t}-1)\right],\qquad Q=\sum_k\mu_k\omega_k.
+\]
+Tonelli's theorem and the cosine integral give exact recovery regardless of overlap. Counting infrared modes gives $\sum_k\mu_k=(q^2/(4\pi^2))\log L+O(1)$, while $Q$ has a finite limit. If $\delta\leq\pi/(2\sqrt3)$, the positive omitted odd-tick response after $N$ ticks is at most
+\[
+ {13q^2\over8\pi\delta N}\big[6+\log(1+\delta N)\big].
+\]
+The proof bounds each shell of $r=\max_i|m_i|$ by $26r^2$ modes and uses $\omega\geq4r/L$; split the sum at $r=L/(1+t)$ to obtain $-\log V(t)\leq(13q^2/32)(5+\log(1+t))$. Integrating the decreasing envelope gives the displayed cutoff bound.
+
+\paragraph{The six-channel source test.}
+For stationary sources with momentum $k$ along $z$, conservation imposes $T^{z\nu}=0$. Put $\rho=T^{00}$, $j=(T^{0x},T^{0y})$, $s=\mathrm{tr} S$ with $S$ the transverse spatial stress, and $S_{\rm TT}=S-sI_2/2$. The conserved spin-two numerator is
+\[
+ N=\rho^2/2+\rho s-2|j|^2+\|S_{\rm TT}\|^2.
+\]
+Its inertia is $(3,3)$; hence it cannot equal a positive semidefinite static susceptibility. Supply the local linearized ADM constraint $R_{\rm lin}=2g\rho$ and momentum constraint $\partial_i p_{ij}=-gT^{0j}$ in canonical units. Gauge away longitudinal spatial metric entries and the transverse momentum trace. The reduced energy is $P^2+k^2Q^2/4-gQ:S_{\rm TT}+C$, with 
+\[
+ C=-{g^2\over k^2}(\rho^2/2+\rho s-2|j|^2).
+\]
+Here $Q,P$ are two orthonormal transverse traceless coordinates. Completion of the square gives $-g^2N/k^2$ for the ground-energy shift. For frequency $\omega$ put $a=1-(\omega/k)^2$; conservation fixes the longitudinal source entries. The local constraint contribution becomes $-g^2(a\rho^2/2+\rho s-2|j|^2)/k^2$. Two retarded TT propagators supply the remaining term, exactly reconstructing the conserved numerator $a^2\rho^2/2+a\rho s-2a|j|^2+\|S_{\rm TT}\|^2$ divided by $k^2-(\omega+i0)^2$ away from the pole.
+
+For static source quench, $\beta^2=g^2\|S_{\rm TT}\|^2/k^3$ and the echo amplitude is
+\[
+ F(t)=\exp[-iCt+ik\beta^2t-\beta^2(1-e^{-ikt})].
+\]
+At $t=2\pi/k$ its contrast is one but its phase is the full signed energy shift times minus the duration. The source register relative phase can be measured even when no visibility signal remains. This is an application of supplied Pauli--Fierz constraints, not a derivation of them. Replays and fuller derivations for all these developments are in the repository research packet
+\href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/life_access_signed_records_20261229}{Life: access and signed records}.
+
+\paragraph{Local constraint changes and reusable record.}
+In the Laurent polynomial ring on an infinite simple lattice, the augmentation ideal $\mathfrak m=(z_i-1)$ consists of finite source polynomials of zero total charge. Its square consists exactly of those also having zero first moment, by Taylor expansion at the identity (multiply by a Laurent monomial to reduce to polynomials). Trace reversal in three spatial dimensions is invertible, so the double-divergence scalar constraint maps local symmetric field variations onto $\mathfrak m^2$. This is the asserted compact-support condition.
+
+For the clean-register model write $f$ for the symmetric mode and $e_1,e_2$ for a real orthogonal doublet. Each copy interacts with the register by $g(P+T)$, where $P=|ff\rangle\langle B|+\mathrm{h.c.}$, $B=(|e_1e_1\rangle+|e_2e_2\rangle)/\sqrt{2}$ and $T=\sum_i|e_if\rangle\langle fe_i|+\mathrm{h.c.}$. On the closed invariant three-dimensional subspace spanned by $|fff\rangle$, $\sum_i(|e_ife_i\rangle+|fe_ie_i\rangle)/2$, and $|Bf\rangle$, both off-diagonal couplings are $\sqrt{2}g$. Evolution for $\pi/(2g)$ gives $-|Bf\rangle$ from $|fff\rangle$. The final register factor is exactly $f$; each individual edge mode has nonzero entropy. A direct amplitude replay checks this without fitting. See the packet's Pascal subdirectory.
