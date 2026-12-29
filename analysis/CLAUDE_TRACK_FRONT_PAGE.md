@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13139:** long waves on the five-letter (A15) floor are round up to 4.3e-4 (ka)^2; hydrogen in that space from sharing ticks (1/r to 2e-4; 1s 1.444/1.156/1.050 -> 1); pairs-only emission rate 0.014 -> 1.02 with absorber depth; random 3-letter rules invent the Zr4Al3 (Z) pattern 30/30, 12 rules, neighbour counts equal to the real crystal.
+
 **Pass 13138:** 3+1 floor hidden exactly by hop counters + lots (round cone supplied); inside part of the massive 3+1 wave = function of N, two Dirac steps .96/1.01/1.02 at 3000 events; pair-of-ticks phase gives zero net push (Wheeler-Feynman); FIVE letters and 32 rules grow flat A15, unique among 4140 (corrects 64 of 13137); deeds beat words for facts nobody can check.
 
 **Pass 13137:** lots for ties make a copying floor exactly Poisson in 1+1 (answers Life L455); constant field = phase per enclosed event, two corner orders = two Dirac components (rms .005); Lienard-Wiechert phase = relative change of retarded distance by own motion = minus that by received ticks; 3+1 spin step on the N-wave 3.51/2.35/1.64 -> 1; 64-letter birth rule grows A15; sly liars defeat trust by name, trust by subject .89; busy parents alone give two parents.

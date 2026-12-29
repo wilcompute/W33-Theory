@@ -288,6 +288,8 @@
 | Confirmed waves; massive fermions; learning from dice; static page law; wall (13127) | Split-half confirmation cuts SJ surplus 119->2.8 in 1+1 (still grows; 3+1 untestable at N=1600). Mass energy weight 3/2 (Speranza Delta=3). Dice-born worlds learn 8/8 vs 0/8. Page law injective (8.1M states), fixed order 4/4. CORRECTS 13126: inherited wall holds 62-65% at error 1e-5. |
 | Does the balance rule fix the Higgs curvature coupling? (13128) | yes: xi=1/6 only |
 | Do the record-distance and balance routes to gravity agree? (13129) | yes: one theory, two metrics |
+| Why is light round? (13139) | long waves on any cube-symmetric floor are, up to (ka)^2; one common speed for all fields open |
+| Can a world invent flat space? (13139) | yes: 3 letters, 12 rules, always the Zr4Al3 pattern; frame (tetrahedra, 5/6) is input |
 | Can the floor be hidden in 3+1? (13138) | yes with hop counters and lots; the round cone is an input, its origin open |
 | Can the 3+1 electron wave be made of counts? (13138) | inside the cone yes; on the cone links still needed |
 | Can the copying floor be hidden from several record rates? (13137) | yes exactly in 1+1 with random lots for ties; 3+1 open |

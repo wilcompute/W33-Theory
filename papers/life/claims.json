@@ -4016,5 +4016,33 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/record_field_dynamics_20261229/photon.py",
   "kill": "failed fidelity or Gauss checks"
+ },
+ {
+  "id": "L575",
+  "claim": "Long waves on a floor with cube symmetry have the same speed in all directions, with a difference falling as the square of cell size over wavelength; checked on the five letter space",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13139_round.py",
+  "kill": "a direction difference that does not fall with the square"
+ },
+ {
+  "id": "L576",
+  "claim": "In the five letter space, ticks passed on evenly give a stock falling as one over distance, and an electron wave turned by that stock has energies approaching those of hydrogen as the atom grows",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13139_atom.py",
+  "kill": "levels that do not approach the smooth values"
+ },
+ {
+  "id": "L577",
+  "claim": "With only even pair links and no loss into empty space, an excited atom in a thin cloud of absorbers keeps its energy and in a thick one decays at the ordinary rate",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13139_shine.py",
+  "kill": "a decay without absorbers under pair links"
+ },
+ {
+  "id": "L578",
+  "claim": "Worlds with three letters and rules made up by dice, kept only without contradiction, that grow smoothly all find one flat space with 12 rules, the pattern of the crystal Zr4Al3",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13139_invent.py",
+  "kill": "a smooth three letter world with another space"
  }
 ]
