@@ -1,0 +1,151 @@
+{
+  "exact": [
+    {
+      "group": [
+        3
+      ],
+      "n": 3,
+      "programLabel": [
+        1
+      ],
+      "order": 3,
+      "exactNegativeMultiplicityLower": 0,
+      "negativeEigenvalue": null,
+      "supportEntries": 15,
+      "numericalPTMin": -3.4706014833766445e-17
+    },
+    {
+      "group": [
+        5
+      ],
+      "n": 5,
+      "programLabel": [
+        1
+      ],
+      "order": 5,
+      "exactNegativeMultiplicityLower": 5,
+      "negativeEigenvalue": "-1/20",
+      "supportEntries": 25,
+      "numericalPTMin": -0.05
+    },
+    {
+      "group": [
+        7
+      ],
+      "n": 7,
+      "programLabel": [
+        1
+      ],
+      "order": 7,
+      "exactNegativeMultiplicityLower": 7,
+      "negativeEigenvalue": "-1/28",
+      "supportEntries": 35,
+      "numericalPTMin": -0.03571428571428571
+    },
+    {
+      "group": [
+        9
+      ],
+      "n": 9,
+      "programLabel": [
+        1
+      ],
+      "order": 9,
+      "exactNegativeMultiplicityLower": 9,
+      "negativeEigenvalue": "-1/36",
+      "supportEntries": 45,
+      "numericalPTMin": -0.027777777777777776
+    },
+    {
+      "group": [
+        11
+      ],
+      "n": 11,
+      "programLabel": [
+        1
+      ],
+      "order": 11,
+      "exactNegativeMultiplicityLower": 11,
+      "negativeEigenvalue": "-1/44",
+      "supportEntries": 55,
+      "numericalPTMin": -0.022727272727272728
+    },
+    {
+      "group": [
+        15
+      ],
+      "n": 15,
+      "programLabel": [
+        1
+      ],
+      "order": 15,
+      "exactNegativeMultiplicityLower": 15,
+      "negativeEigenvalue": "-1/60",
+      "supportEntries": 75,
+      "numericalPTMin": -0.016666666666666666
+    },
+    {
+      "group": [
+        3,
+        3
+      ],
+      "n": 9,
+      "programLabel": [
+        0,
+        1
+      ],
+      "order": 3,
+      "exactNegativeMultiplicityLower": 0,
+      "negativeEigenvalue": null,
+      "supportEntries": 45,
+      "numericalPTMin": 0.0
+    },
+    {
+      "group": [
+        3,
+        9
+      ],
+      "n": 27,
+      "programLabel": [
+        0,
+        1
+      ],
+      "order": 9,
+      "exactNegativeMultiplicityLower": 27,
+      "negativeEigenvalue": "-1/108",
+      "supportEntries": 135,
+      "numericalPTMin": -0.009259259259259259
+    }
+  ],
+  "dilation": [
+    {
+      "group": [
+        3
+      ],
+      "permutationEntries": 9,
+      "choiResidual": 0.0
+    },
+    {
+      "group": [
+        5
+      ],
+      "permutationEntries": 25,
+      "choiResidual": 0.0
+    },
+    {
+      "group": [
+        9
+      ],
+      "permutationEntries": 81,
+      "choiResidual": 0.0
+    },
+    {
+      "group": [
+        3,
+        3
+      ],
+      "permutationEntries": 81,
+      "choiResidual": 0.0
+    }
+  ]
+}

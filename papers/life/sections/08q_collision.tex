@@ -1,0 +1,91 @@
+\section{Two exchanges, one missing record}\label{sec:collision}
+
+\emph{A technical section. In plain words: a single three-state system can exchange information with a fresh program and keep some quantum information from its previous state. But after two such exchanges, without a record of what happened, it cannot keep any entanglement with its original reference. This is an exact feature of the specified ternary geometry; changing just the label group changes the answer. Keeping the right record restores the missing information.}
+
+\subsection{A physical input--output collision}
+
+For any odd finite abelian group $G$ of order $n$, use the reversible linear exchange
+\[
+ U|x,j\rangle=|x-2j,x-j\rangle.
+\]
+Feed the first input with the carrier and the second with program $\rho$. Keep the first output and discard the second. The channel $\Lambda_\rho(A)=\operatorname{Tr}_E U(A\otimes\rho)U^\dagger$ has matrix-unit action
+\[
+ \Lambda_\rho(E_{xy})=\sum_{u,v:\,x-u=y-v}\rho_{uv}E_{x-2u,y-2v}.
+\]
+Its normalized Choi state is precisely $R(\rho)$ of Section~\ref{sec:magicrecords}, by relabeling $x=a+j$. Thus the earlier Wigner spectrum is the partial transpose of a physical input--output process. There is one carrier and one separate program/environment, not two independently accessible time copies of a bare photon. \C{L242}
+
+Let $\Phi_\rho=T\circ\Lambda_\rho$ be the algebraic transpose of the output. It is a positive map, but completely positive precisely when $W_\rho\ge0$. Its multiplier on the symmetric Weyl operator $D(a,b)$ is
+\[
+ \Phi_\rho(D(a,b))=\operatorname{Tr}\{\rho D(-a,2b)\}\,D(a,b).
+\]
+For exponent-three groups, $2b=-b$. Put $P|x\rangle=|-x\rangle$. The composite $\Phi_\sigma\Phi_\rho$ has an ordinary measure-and-prepare realization: the covariant POVM $D_u(P\rho P)D_u^\dagger/n$, followed by preparation $D_u\sigma D_u^\dagger$. Their Weyl multipliers agree identically, so the composite is entanglement breaking. This does not make a non-completely-positive intermediate map physically admissible on a reference-entangled input.
+
+The actual physical serial channel obeys $\Lambda_\sigma\Lambda_\rho=\Phi_{\sigma^T}\Phi_\rho$ and therefore is also entanglement breaking. The direct matrix-unit calculation independently gives a local Bell twirl of a product state for its Choi. Both pure and mixed program checks on $C_3$ and $C_3^2$ verify this identity. \C{L243}
+
+\paragraph{A sharp converse.}
+Suppose the label group contains an element $r$ of odd order at least five. Feed the program $\psi=(|0\rangle+|r\rangle)/\sqrt2$ into each of two physical collisions. The resulting diagonal channel outputs have shifts $0,-2r,-4r$ with probabilities $1/4,1/2,1/4$. Meanwhile $E_{x,x+r}\mapsto E_{x-2r,x-r}/4$. The partial transpose of the two-step Choi connects $|x,x-r\rangle$ and $|x+r,x-2r\rangle$ with coefficient $1/(4n)$ and both diagonal entries zero. For every $x$ there is a disjoint antisymmetric eigenvector of eigenvalue $-1/(4n)$. All groups of odd order other than exponent dividing three contain such an element. Consequently \emph{every two ordinary native program collisions are entanglement breaking if and only if the group has exponent dividing three}. The nine-level cyclic and two-qutrit split carriers have sharply different temporal transport. This is not the general PPT-squared conjecture (already refuted); individual native channels may be NPT. \C{L244}
+
+\paragraph{A positive quantum capacity despite the two-tick limit.}
+For one ternary collision with pure program, the complementary channel is obtained by flipping the program by parity. Let $\rho=vv^\dagger/\|v\|^2$, $\tau=AA^\dagger/\operatorname{Tr}(AA^\dagger)$ with
+\[
+ v=(-2-i,1-2i,1-i)^T,\qquad
+ A=\begin{pmatrix}2+i&-1+i\\-2+2i&i\\-2+2i&-2+i\end{pmatrix}.
+\]
+Rational root isolation of the two exact output characteristic polynomials and certified logarithm bounds give
+\[
+ S(\Lambda_\rho\tau)-S(\Lambda_{P\rho P}\tau)>3/50\ \text{bits},
+\]
+with value in $[0.06245067578,0.06245067622]$. By the established quantum coding theorem~\cite{devetakcapacity}, independent parallel uses of this channel have a strictly positive achievable quantum rate. Yet ordinary serial double use has zero quantum capacity. This does not contradict the coding theorem: error control and independent parallel copies are distinct from a single uncontrolled serial carrier. \C{L245}
+
+\paragraph{The missing record is explicit.}
+Measure the discarded environment in its label basis. Given outcome $e=x-j$, the receiver operator is $K_e|x\rangle=\psi(x-e)|2e-x\rangle$. For a pure flat-modulus program every conditional operator is a unitary times $1/\sqrt n$. The outcome is uniformly random independent of the input, and a permutation and phase correction restores the full input including its reference coherence. Keeping the record and acting on it allows arbitrarily many corrected collisions. For a nonuniform pure program, a diagonal contraction after inversion restores the entire input with state-independent total success $n\min_j|\psi(j)|^2$, optimal for the specified environment measurement and full-dimensional exact correction. For flat programs Choi rank $n$ also requires at least $n$ distinct classical outcomes for exact one-shot full-space reversal without a quantum side channel. Four group examples verify all conditional amplitudes and Kraus Gram matrices. \C{L246}
+
+\subsection{A finer map of hidden logical resources}
+
+The previous Wigner-positive example with bound-entangled pair does not exhaust the possibilities. Twirling a product $|u\rangle\langle u|\otimes|v\rangle\langle v|$ over the center-coordinate Weyls corresponds to decoding and discarding the center; its output pair is separable. For $u=(0,1,-2)/\sqrt5$, $v=(0,1,1)/\sqrt2$, the logical state is
+\[
+ \rho=\frac1{10}\begin{pmatrix}5&0&0\\0&1&-2\\0&-2&4\end{pmatrix}.
+\]
+Its Wigner line-marginal minima across the four striations are $.1,.2,.2,.2$. Their sum $.7<1$ violates the exact qutrit stabilizer-polytope condition (for line mixtures the line marginal is $m_{d\ell}=p_{d\ell}+(1-P_d)/3$). Hence this state is Wigner-positive and nonstabilizer, but the pair is separable. In general the separable pair region is the convex hull of decoded product inputs. \C{L247}
+
+A rank-two logical slice admits a sharper analytic boundary. Write $\rho=r|0\rangle\langle0|+(1-r)|\psi\rangle\langle\psi|$, $\psi=\alpha|1\rangle+\beta|2\rangle$, with $\lambda=\beta/\alpha$ and $\lambda^3\ne1$. The exact separable region is $r\ge2(1-r)|\alpha\beta|$ by the two-label product-vector support constraint and AM--GM, attained by appropriate product ratios. The PPT condition is $r\ge-2(1-r)\min_p\operatorname{Re}(\omega^p\alpha\bar\beta)$, which can be strictly weaker. At $\psi=(|1\rangle+i|2\rangle)/\sqrt2$, $r=12/25$, the pair is strictly PPT and entangled, yet even the realignment norm equals exactly one. This gives a sharper hidden resource than the previous realignment-detected family. \C{L248}
+
+\subsection{A normalized compact dressing must leave room for zeros}
+
+The auxiliary compact XY conditional magnetization, pinned at grounded boundary, gives a gauge-equivariant charged function $F_x(\theta)=\langle e^{i\phi_x}\rangle_{\phi|\theta}$. Its phase responds to local connected current correlations, instead of averaging unnormalized strings. But global phase normalization alone cannot solve the compact problem. For a finite-energy unit-modulus function define the real current $j=-i\bar f\nabla f$. Its weak curl vanishes and its torus winding vector $n_e$ is integer. Gauge covariance forces $D n=\delta_x$, hence $\sum n_e^2$ is at least the graph distance to the grounded boundary. At fixed $U,K$ bounded local plaquette degree gives a uniform coordinate-wise ground-state contrast constant $C$ by conditional Feynman--Kac. Weighted Cauchy along each coordinate then gives a string-like lower bound $U\,\mathrm{dist}(x,\partial)/(2C^2)$. Therefore an arbitrarily smooth phase-only dressing, and even a finite-energy $H^1$ unit-modulus one, cannot have finite bulk energy. A successful compact charged wavefunction must allow zeros or moduli that become arbitrarily small. This remains true even in a deconfined phase. \C{L249}
+
+Use instead $f_\epsilon=F/\sqrt{|F|^2+\epsilon^2}$, keeping variable amplitude. The transverse variational energy is the Coulomb self-energy plus $U\langle\|P_T\nabla f\|^2\rangle/(2\langle|f|^2\rangle)$. Grounded tetrahedral rotor controls at $K=3,U=1$ give charged energy $0.250230$ (cutoff calculation), regulated XY trial $0.251190$, versus the earlier bare string mixture $0.291938$. Unregulated phase-only trials show near-zero singular response. A product of local scale-dependent block transfers telescopes to the desired charge; summable modulus deficits and summable square roots of ground-weighted transverse gradient costs would yield a volume-uniform bound by Minkowski, because longitudinal endpoint fields telescope exactly. The full gradients of point-to-point transfers cannot themselves have summable costs: each has an unavoidable longitudinal charge-pair contribution. Neither such uniform estimates nor a compact thermodynamic photon pole have been proved. The actual finite tetrahedral neutral flux spectrum approaches the harmonic oscillator at large magnetic stiffness but is not a spatially dispersing photon. \C{L250}
+
+\subsection{The two tensor poles in the reduced skew-simplex model}
+
+On a Lorentzian skew Gram choice adapted to axial propagation, use six metric amplitudes after fixing the four displacement directions and retain five nonmetric edge coordinates. The auxiliary block has all nonzero eigenvalues at the origin (smallest magnitude about $0.0179$), permitting its local Schur reduction. The resulting six-dimensional metric operator has two simultaneous roots whose frequency-to-wave-number ratio converges to $\sqrt{5/2}$. At wave numbers $0.3,0.1,0.025$ the ratios are approximately $1.590254,1.582130,1.581201$. Both response slopes have the expected sign; in the normalized metric probes $(h_{11}-h_{22},h_{12})$ the positive pole residues approach $(24,8)$. This is an actual reduced response rather than testing an unreduced operator on assumed tensor strains. \C{L251}
+
+All 98 nontrivial pairs of momentum Laurent variables over $\mathbb F_{101}$ satisfying $2(2-w-w^{-1})=5(2-z-z^{-1})$ give full edge rank nine, corresponding to four displacement nulls and two pole nulls. The real roots numerically obey $\sin^2(\omega/2)=\tfrac52\sin^2(k/2)$ to $1.2\times10^{-11}$. A characteristic-zero divisibility proof, nonaxial pole analysis, nonlinear closure and dynamical matter reciprocity are not established. The auxiliary block is indefinite; this is not a global stability or quantum unitarity proof. \C{L252}
+
+\subsection{Flags as information rather than discarded data}
+
+The distance-four concatenated ternary code distinguishes located erasure and unlocated Pauli noise. In the specified ideal decoder, exhausting mixed patterns through four affected sites gives a conservative flag channel: two unlocated errors flag with probability $96.875\%$ over their nontrivial Pauli patterns, while three can escape as logical errors. Using independently twirled input block channels, a positive polynomial envelope bounds recursive erasure and logical-error rates. At independent effective input error $0.01$, level two gives $e\le2.602\times10^{-8}$ and $u\le8.209\times10^{-11}$; no hardware threshold follows. Shape-aware pure erasure recovery exactly checks all 512 masks; it rescues 99 of 126 weight-four and 27 of 126 weight-five patterns. At one percent erasure the shape-aware failure probability is $2.664\times10^{-7}$ rather than $1.210\times10^{-6}$. \C{L253}
+
+An aligned two-block gate can spread two separately correctable masks into an uncorrectable union; one explicit pair is bit masks $1$ and $26$, whose union $27$ loses two shares in each of two constituent triples. Recovery must precede such propagation. Correlated logical operators with zero syndrome are another explicit obstruction to an independent-noise recursion. Conditional budgeting for the 133-$T$ split, with ideal outer recovery and phase-only verified magic, gives a tradeoff: level-three protection and three distillation rounds imply a union bound around $2.08\times10^{-12}$ at the stipulated effective one-percent input error, at roughly 73\,906 expected raw magic states. The assumptions exclude noisy ancilla generation, leaks and common controls; detected flags must not simply discard unknown logical information. \C{L254}
+
+\subsection{Finite work batteries and exact conditional record transfer}
+
+The thermal reset permutation can be extended to an energy-conserving unitary on a finite ladder battery: translate the battery level by the input-minus-output energy difference and complete the remaining basis permutation separately in each total-energy sector. A coherent uniform ladder over $W$ interior levels suppresses dephasing due to different work shifts, with overlap $\max(1-|\delta|/W,0)$ and conditional entanglement fidelity loss bounded by $m/W$ for $m$ bath qubits.
+
+A stronger alternative needs no battery phase coherence. Pack each full logical block inside one fixed bath Hamming-energy shell, giving shell capacity $\sum_w\lfloor\binom{m}{w}/2^k\rfloor$. Every logical amplitude in a selected block now has the same work shift. A battery number state suffices for exact conditional reference recovery when the success flag checks both blank memory and a full selected output shell block. The loss against optimum all-blank probability is bounded by $(m+1)(1-p)^m$, leaving the same asymptotic rate. For $m=64,k=26,p=.1$ the two success probabilities differ by about $10^{-12}$. Thirty-four exact finite full-unitary layouts verify energy conservation. \C{L255}
+
+An independently prepared finite battery cannot power a nontrivial reset of a global Gibbs input while returning exactly unchanged: total energy and entropy conservation and the Gibbs variational inequality force the same Gibbs marginal, even permitting final correlations. Approximate return has a quantitative Gibbs relative-entropy bound in terms of the battery trace error, energy range and entropy capacity. Thus finite energy storage is not a free catalyst. \C{L256}
+
+\subsection{Longer genomes from bound fronts and their recombination barrier}
+
+Use one spin-one lane per genome symbol. A strong lane wall energy with supplied left-genome and right-blank boundaries restricts each lane to a prefix height $h_a$. The generic onsite field moves one height; uniform interlane mismatch penalizes $U\sum_{a<b}|h_a-h_b|$. A synchronized genome front then moves by an $\ell$-step virtual process, with leading magnitude
+\[
+ J_\ell=\frac{\ell g^\ell}{(\ell-1)! U^{\ell-1}} .
+\]
+The factorial and energy denominators come from the $\ell!$ microscopic paths. Exact symmetric-sector spectra check the prediction for $\ell=2,\ldots,6$. But edge self-energy detuning can trap the composite near the parent, so bound fronts alone are not efficient replication. \C{L257}
+
+Provide a finite mobile energy buffer with conserved mismatch plus buffer energy. On a single blank target the allowed cube of partial genome conversions supports exact full copying in time $\pi/(2g)$ if the capacity $M\ge\lfloor\ell^2/4\rfloor$; one less cannot reach the completed copy. The exact projected result is a finite-control model with supplied packet and boundary. With two complementary parents and three empty sites, the minimum buffer to form a complete center with minority size $k$ is
+\[
+ B_k=\max\left(\left\lfloor\ell^2/4\right\rfloor,\ \ell-1+2k(\ell-k)\right).
+\]
+The last-step predecessor gives the lower bound; a sequential minority-conversion path attains it. All tested small sectors agree, with the first any-chimera threshold meeting the pure-copy threshold at $\ell=11$. The result is a physical energy-barrier tradeoff between inherited fidelity and recombination, and a warning that making more energy available can open competing hereditary paths. Full finite-detuning checks converge toward the projected control but require a hierarchy of scales. These are supplied lanes, couplings and precursor resources, not spontaneous complex programs. \C{L258}

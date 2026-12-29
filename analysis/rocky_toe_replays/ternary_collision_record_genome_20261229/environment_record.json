@@ -1,0 +1,84 @@
+[
+  {
+    "group": [
+      3
+    ],
+    "flat": true,
+    "krausGramRank": 3,
+    "success": 1.0000000000000002,
+    "minimumOutcomeLabelsForFlat": 3,
+    "maxRecoveryError": 3.3521799253951306e-17
+  },
+  {
+    "group": [
+      3
+    ],
+    "flat": false,
+    "krausGramRank": 3,
+    "success": 0.2142857142857143,
+    "minimumOutcomeLabelsForFlat": null,
+    "maxRecoveryError": 1.464154417286913e-17
+  },
+  {
+    "group": [
+      5
+    ],
+    "flat": true,
+    "krausGramRank": 5,
+    "success": 0.9999999999999997,
+    "minimumOutcomeLabelsForFlat": 5,
+    "maxRecoveryError": 5.721958498152797e-17
+  },
+  {
+    "group": [
+      5
+    ],
+    "flat": false,
+    "krausGramRank": 5,
+    "success": 0.09090909090909093,
+    "minimumOutcomeLabelsForFlat": null,
+    "maxRecoveryError": 2.8063523741878936e-17
+  },
+  {
+    "group": [
+      9
+    ],
+    "flat": true,
+    "krausGramRank": 9,
+    "success": 0.9999999999999994,
+    "minimumOutcomeLabelsForFlat": 9,
+    "maxRecoveryError": 5.721958498152797e-17
+  },
+  {
+    "group": [
+      9
+    ],
+    "flat": false,
+    "krausGramRank": 9,
+    "success": 0.03157894736842105,
+    "minimumOutcomeLabelsForFlat": null,
+    "maxRecoveryError": 7.757919228897728e-18
+  },
+  {
+    "group": [
+      3,
+      3
+    ],
+    "flat": true,
+    "krausGramRank": 9,
+    "success": 0.9999999999999994,
+    "minimumOutcomeLabelsForFlat": 9,
+    "maxRecoveryError": 5.721958498152797e-17
+  },
+  {
+    "group": [
+      3,
+      3
+    ],
+    "flat": false,
+    "krausGramRank": 9,
+    "success": 0.03157894736842105,
+    "minimumOutcomeLabelsForFlat": null,
+    "maxRecoveryError": 7.757919228897728e-18
+  }
+]

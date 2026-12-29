@@ -1685,5 +1685,124 @@
   "status": "computed",
   "evidence": "data/toe_pass13127_manners.json",
   "kill": "loss of the wall in longer or repeated worlds"
+ },
+ {
+  "id": "L242",
+  "claim": "Native two-register linear collision realizes the surviving-pair Choi channel",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/collision.json",
+  "kill": "a nonunitary permutation or Choi mismatch"
+ },
+ {
+  "id": "L243",
+  "claim": "Exponent-three native collision compositions are entanglement breaking by covariant preparation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/temporal.md",
+  "kill": "an erroneous matrix-unit identity or nonseparable composite"
+ },
+ {
+  "id": "L244",
+  "claim": "Every other odd group has an exact negative two-collision Choi eigenvalue",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/collision.json",
+  "kill": "a missing negative block for an element of order greater than three"
+ },
+ {
+  "id": "L245",
+  "claim": "Explicit physical ternary collision has single-use coherent information greater than 3/50 bits",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/capacity_certificate.json",
+  "kill": "an error in rational spectra or logarithm bounds"
+ },
+ {
+  "id": "L246",
+  "claim": "Flat pure program environment record allows exact reversal and requires n outcome labels",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/environment_record.json",
+  "kill": "a failing branch inversion or Choi rank discrepancy"
+ },
+ {
+  "id": "L247",
+  "claim": "Wigner-positive nonstabilizer can also give a separable surviving pair",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/temporal.md",
+  "kill": "a false product twirl or stabilizer line witness"
+ },
+ {
+  "id": "L248",
+  "claim": "Native rank-two pair separability has a strict analytic PPT-entangled interval",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/temporal.md",
+  "kill": "a violating product-vector decomposition or threshold"
+ },
+ {
+  "id": "L249",
+  "claim": "Globally phase-only compact charged dressing has volume-growing winding energy lower bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/photon.md",
+  "kill": "a finite-energy equivariant winding violating the bound"
+ },
+ {
+  "id": "L250",
+  "claim": "Regularized compact XY amplitude dressing improves finite charged trial energy",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/photon.json",
+  "kill": "a gauge covariance or variational ordering failure"
+ },
+ {
+  "id": "L251",
+  "claim": "Reduced skew Lorentzian metric response has two axial poles with positive residues",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/gravity.json",
+  "kill": "a missing pole or incorrect response residue"
+ },
+ {
+  "id": "L252",
+  "claim": "Finite-field Laurent shell gives two physical nulls plus four displacement nulls",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/gravity.json",
+  "kill": "a rank failure on a checked shell point"
+ },
+ {
+  "id": "L253",
+  "claim": "Recursive mixed error-erasure decoder and shape-aware masks suppress ideal flagged errors",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/control.json",
+  "kill": "a decoder or mask census counterexample"
+ },
+ {
+  "id": "L254",
+  "claim": "Explicit gate-spread masks and common-control logical fault obstruct independent-channel extrapolation",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/control.md",
+  "kill": "an incorrect mask or zero-syndrome witness"
+ },
+ {
+  "id": "L255",
+  "claim": "Equal-energy shell encoding achieves exact conditional battery-number-state reference recovery",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/quiet.md",
+  "kill": "an energy-sector permutation or shell-count failure"
+ },
+ {
+  "id": "L256",
+  "claim": "Exact finite battery return cannot power nontrivial Gibbs-input reset",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/quiet.md",
+  "kill": "a nontrivial exactly returning independent battery protocol"
+ },
+ {
+  "id": "L257",
+  "claim": "Bound synchronized genome fronts have factorial virtual hopping amplitude",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/ecology.md",
+  "kill": "a wrong perturbative denominator or measured leading order"
+ },
+ {
+  "id": "L258",
+  "claim": "Pure copying and minority recombination have distinct exact finite-buffer energy thresholds",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/ternary_collision_record_genome_20261229/ecology.md",
+  "kill": "a cheaper path or failure of the attaining construction"
  }
 ]

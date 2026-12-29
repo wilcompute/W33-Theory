@@ -1,0 +1,831 @@
+{
+  "maskCount": 256,
+  "decChecks": 69490,
+  "rows": [
+    {
+      "s": 0,
+      "t": 0,
+      "correct": 1,
+      "flag": 0,
+      "logical": 0,
+      "total": 1
+    },
+    {
+      "s": 0,
+      "t": 1,
+      "correct": 1,
+      "flag": 0,
+      "logical": 0,
+      "total": 72
+    },
+    {
+      "s": 0,
+      "t": 2,
+      "correct": 0.03125,
+      "flag": 0.96875,
+      "logical": 0,
+      "total": 2304
+    },
+    {
+      "s": 0,
+      "t": 3,
+      "correct": 0.012276785714285714,
+      "flag": 0.9676339285714286,
+      "logical": 0.020089285714285716,
+      "total": 43008
+    },
+    {
+      "s": 0,
+      "t": 4,
+      "correct": 0.002232142857142857,
+      "flag": 0.9772600446428571,
+      "logical": 0.0205078125,
+      "total": 516096
+    },
+    {
+      "s": 1,
+      "t": 0,
+      "correct": 1,
+      "flag": 0,
+      "logical": 0,
+      "total": 81
+    },
+    {
+      "s": 1,
+      "t": 1,
+      "correct": 1,
+      "flag": 0,
+      "logical": 0,
+      "total": 5184
+    },
+    {
+      "s": 1,
+      "t": 2,
+      "correct": 0.0625,
+      "flag": 0.8035714285714286,
+      "logical": 0.13392857142857142,
+      "total": 145152
+    },
+    {
+      "s": 1,
+      "t": 3,
+      "correct": 0.025669642857142856,
+      "flag": 0.84375,
+      "logical": 0.13058035714285715,
+      "total": 2322432
+    },
+    {
+      "s": 2,
+      "t": 0,
+      "correct": 1,
+      "flag": 0,
+      "logical": 0,
+      "total": 2916
+    },
+    {
+      "s": 2,
+      "t": 1,
+      "correct": 0.03571428571428571,
+      "flag": 0.9642857142857143,
+      "logical": 0,
+      "total": 163296
+    },
+    {
+      "s": 2,
+      "t": 2,
+      "correct": 0.008928571428571428,
+      "flag": 0.9642857142857143,
+      "logical": 0.026785714285714284,
+      "total": 3919104
+    },
+    {
+      "s": 3,
+      "t": 0,
+      "correct": 1,
+      "flag": 0,
+      "logical": 0,
+      "total": 61236
+    },
+    {
+      "s": 3,
+      "t": 1,
+      "correct": 0.10714285714285714,
+      "flag": 0.6785714285714286,
+      "logical": 0.21428571428571427,
+      "total": 2939328
+    },
+    {
+      "s": 4,
+      "t": 0,
+      "correct": 0,
+      "flag": 1,
+      "logical": 0,
+      "total": 826686
+    }
+  ],
+  "scenarios": [
+    {
+      "p0": 0.001,
+      "levels": [
+        {
+          "ell": 1,
+          "e": 0,
+          "u": 0.001,
+          "C": 0.999965285796447,
+          "F": 0.00003471252345601115,
+          "U": 1.6799713690424448e-9,
+          "tail": 1.2558053968507003e-13,
+          "FB": 0.000034956404510765625,
+          "UB": 1.6902099843750005e-9,
+          "eNext": 0.000034956404510765625,
+          "uNext": 1.6902099843750005e-9,
+          "gate133UnionBound": 0.00464942659785975
+        },
+        {
+          "ell": 2,
+          "e": 0.000034956404510765625,
+          "u": 1.6902099843750005e-9,
+          "C": 0.999999999999999,
+          "F": 7.895327303586309e-16,
+          "U": 1.1165720323877159e-20,
+          "tail": 6.577467506425719e-21,
+          "FB": 7.89701837079773e-16,
+          "UB": 1.7746024027008345e-20,
+          "eNext": 7.89701837079773e-16,
+          "uNext": 1.7746024027008345e-20,
+          "gate133UnionBound": 1.050327045528054e-13
+        },
+        {
+          "ell": 3,
+          "e": 7.89701837079773e-16,
+          "u": 1.7746024027008345e-20,
+          "C": 1.0000000000000002,
+          "F": 1.0982882738443872e-38,
+          "U": 8.393431373184666e-54,
+          "tail": 3.870214921639853e-74,
+          "FB": 1.0982882738443932e-38,
+          "UB": 8.393431373184706e-54,
+          "eNext": 1.0982882738443932e-38,
+          "uNext": 8.393431373184706e-54,
+          "gate133UnionBound": 1.460723404213044e-36
+        },
+        {
+          "ell": 4,
+          "e": 1.0982882738443932e-38,
+          "u": 8.393431373184706e-54,
+          "C": 1,
+          "F": 2.4569329462956003e-105,
+          "U": 2.611374817295239e-143,
+          "tail": 2.013502990495166e-188,
+          "FB": 2.4569329462956003e-105,
+          "UB": 2.611374817295239e-143,
+          "eNext": 2.4569329462956003e-105,
+          "uNext": 2.611374817295239e-143,
+          "gate133UnionBound": 3.267720818573148e-103
+        }
+      ]
+    },
+    {
+      "p0": 0.003,
+      "levels": [
+        {
+          "ell": 1,
+          "e": 0,
+          "u": 0.003,
+          "C": 0.9996904471519997,
+          "F": 0.00030950786300383825,
+          "U": 4.4954683363220496e-8,
+          "tail": 3.031299891466281e-11,
+          "FB": 0.0003160795982840157,
+          "UB": 4.580242073437501e-8,
+          "eNext": 0.0003160795982840157,
+          "uNext": 4.580242073437501e-8,
+          "gate133UnionBound": 0.042044678293731756
+        },
+        {
+          "ell": 2,
+          "e": 0.0003160795982840157,
+          "u": 4.580242073437501e-8,
+          "C": 0.9999999999975597,
+          "F": 2.4391314578608884e-12,
+          "U": 1.7830196047968918e-16,
+          "tail": 3.9738348652700483e-16,
+          "FB": 2.4437860864582195e-12,
+          "UB": 5.763936326754934e-16,
+          "eNext": 2.4437860864582195e-12,
+          "uNext": 5.763936326754934e-16,
+          "gate133UnionBound": 3.2510020985208904e-10
+        },
+        {
+          "ell": 3,
+          "e": 2.4437860864582195e-12,
+          "u": 5.763936326754934e-16,
+          "C": 0.9999999999999999,
+          "F": 1.1586508826575177e-29,
+          "U": 2.7401885685318677e-41,
+          "tail": 1.0995084957533876e-56,
+          "FB": 1.158650882677343e-29,
+          "UB": 2.740188568572057e-41,
+          "eNext": 1.158650882677343e-29,
+          "uNext": 2.740188568572057e-41,
+          "gate133UnionBound": 1.5410056739645107e-27
+        },
+        {
+          "ell": 4,
+          "e": 1.158650882677343e-29,
+          "u": 2.740188568572057e-41,
+          "C": 1,
+          "F": 2.6186358952273763e-80,
+          "U": 2.9362110884672247e-109,
+          "tail": 2.6310768247458175e-143,
+          "FB": 2.6186358952273763e-80,
+          "UB": 2.9362110884672247e-109,
+          "eNext": 2.6186358952273763e-80,
+          "uNext": 2.9362110884672247e-109,
+          "gate133UnionBound": 3.4827857406524104e-78
+        }
+      ]
+    },
+    {
+      "p0": 0.01,
+      "levels": [
+        {
+          "ell": 1,
+          "e": 0,
+          "u": 0.01,
+          "C": 0.9966701009098567,
+          "F": 0.003328273583588189,
+          "U": 0.0000016133211864114082,
+          "tail": 1.2185368570000003e-8,
+          "FB": 0.0035700251976562504,
+          "UB": 0.0000017259398437500005,
+          "eNext": 0.0035700251976562504,
+          "uNext": 0.0000017259398437500005,
+          "gate133UnionBound": 0.47504290128750004
+        },
+        {
+          "ell": 2,
+          "e": 0.0035700251976562504,
+          "u": 0.0000017259398437500005,
+          "C": 0.999999974453156,
+          "F": 2.546578460668545e-8,
+          "U": 8.6829889069144e-12,
+          "tail": 7.23767066727965e-11,
+          "FB": 2.6018571328043074e-8,
+          "UB": 8.208576426990418e-11,
+          "eNext": 2.6018571328043074e-8,
+          "uNext": 8.208576426990418e-11,
+          "gate133UnionBound": 0.0000034713873932776263
+        },
+        {
+          "ell": 3,
+          "e": 2.6018571328043074e-8,
+          "u": 8.208576426990418e-11,
+          "C": 1,
+          "F": 2.350037812677452e-19,
+          "U": 5.917970767905246e-27,
+          "tail": 1.526257152592386e-36,
+          "FB": 2.350038242036681e-19,
+          "UB": 5.917971696205064e-27,
+          "eNext": 2.350038242036681e-19,
+          "uNext": 5.917971696205064e-27,
+          "gate133UnionBound": 3.125550940617809e-17
+        },
+        {
+          "ell": 4,
+          "e": 2.350038242036681e-19,
+          "u": 5.917971696205064e-27,
+          "C": 1,
+          "F": 1.2214058163527329e-51,
+          "U": 2.777758433214341e-70,
+          "tail": 9.03119558437804e-92,
+          "FB": 1.2214058163527329e-51,
+          "UB": 2.777758433214341e-70,
+          "eNext": 1.2214058163527329e-51,
+          "uNext": 2.777758433214341e-70,
+          "gate133UnionBound": 1.6244697357491348e-49
+        }
+      ]
+    },
+    {
+      "p0": 0.03,
+      "levels": [
+        {
+          "ell": 1,
+          "e": 0,
+          "u": 0.03,
+          "C": 0.9726832370276913,
+          "F": 0.02727424610703077,
+          "U": 0.00003974964077137617,
+          "tail": 0.0000027672245063099994,
+          "FB": 0.03368489471015625,
+          "UB": 0.000050717327343749996,
+          "eNext": 0.03368489471015625,
+          "uNext": 0.000050717327343749996,
+          "gate133UnionBound": 1
+        },
+        {
+          "ell": 2,
+          "e": 0.03368489471015625,
+          "u": 0.000050717327343749996,
+          "C": 0.9998462373062141,
+          "F": 0.00014867100397393437,
+          "U": 1.7877630031506498e-7,
+          "tail": 0.000004912913511870994,
+          "FB": 0.0001824847048368152,
+          "UB": 0.000005718052341925396,
+          "eNext": 0.0001824847048368152,
+          "uNext": 0.000005718052341925396,
+          "gate133UnionBound": 0.0250309667047725
+        },
+        {
+          "ell": 3,
+          "e": 0.0001824847048368152,
+          "u": 0.000005718052341925396,
+          "C": 0.9999999988134254,
+          "F": 1.1863688244201943e-9,
+          "U": 2.0523216114515246e-13,
+          "tail": 2.973226411554878e-17,
+          "FB": 1.1879239790049544e-9,
+          "UB": 2.0549310536689848e-13,
+          "eNext": 1.1879239790049544e-9,
+          "uNext": 2.0549310536689848e-13,
+          "gate133UnionBound": 1.580212197906727e-7
+        },
+        {
+          "ell": 4,
+          "e": 1.1879239790049544e-9,
+          "u": 2.0549310536689848e-13,
+          "C": 0.9999999999999998,
+          "F": 1.472751609679373e-24,
+          "U": 1.6930517515357673e-33,
+          "tail": 2.983248204190258e-43,
+          "FB": 1.4727516219280266e-24,
+          "UB": 1.693051763903436e-33,
+          "eNext": 1.4727516219280266e-24,
+          "uNext": 1.693051763903436e-33,
+          "gate133UnionBound": 1.9587596594160343e-22
+        }
+      ]
+    }
+  ],
+  "readoutCases": 70956,
+  "readoutMasks": 130,
+  "magicTrade": [
+    {
+      "p0": 0.001,
+      "levels": [
+        {
+          "ell": 1,
+          "p": 0.0000020100237688869956,
+          "accept": 0.9920299400674594,
+          "rawPerMagic": 8.064272737026455,
+          "rawFor133": 1072.5482740245186,
+          "magic133Union": 0.00026733316126197044
+        },
+        {
+          "ell": 2,
+          "p": 8.080472312259935e-12,
+          "accept": 0.9999839199310544,
+          "rawPerMagic": 64.51521930538611,
+          "rawFor133": 8580.524167616353,
+          "magic133Union": 1.0747028175305714e-9
+        },
+        {
+          "ell": 3,
+          "p": 1.305880655836749e-22,
+          "accept": 0.9999999999353566,
+          "rawPerMagic": 516.1217544764528,
+          "rawFor133": 68644.19334536823,
+          "magic133Union": 1.7368212722628763e-20
+        }
+      ]
+    },
+    {
+      "p0": 0.01,
+      "levels": [
+        {
+          "ell": 1,
+          "p": 0.00021023928117091666,
+          "accept": 0.9229406709601248,
+          "rawPerMagic": 8.667946111506485,
+          "rawFor133": 1152.8368328303625,
+          "magic133Union": 0.027961824395731916
+        },
+        {
+          "ell": 2,
+          "p": 8.849408403227348e-8,
+          "accept": 0.9983194112098633,
+          "rawPerMagic": 69.46030309879922,
+          "rawFor133": 9238.220312140296,
+          "magic133Union": 0.000011769713176292372
+        },
+        {
+          "ell": 3,
+          "p": 1.56624127475749e-14,
+          "accept": 0.9999992920475624,
+          "rawPerMagic": 555.6828181873993,
+          "rawFor133": 73905.81481892412,
+          "magic133Union": 2.0831008954274615e-12
+        }
+      ]
+    },
+    {
+      "p0": 0.03,
+      "levels": [
+        {
+          "ell": 1,
+          "p": 0.0020896023712879013,
+          "accept": 0.785433698231125,
+          "rawPerMagic": 10.185455523511148,
+          "rawFor133": 1354.6655846269828,
+          "magic133Union": 0.2779171153812909
+        },
+        {
+          "ell": 2,
+          "p": 0.00000882457089343934,
+          "accept": 0.9834136280099668,
+          "rawPerMagic": 82.8579570866628,
+          "rawFor133": 11020.10829252615,
+          "magic133Union": 0.001173667928827432
+        },
+        {
+          "ell": 3,
+          "p": 1.5575297501333203e-10,
+          "accept": 0.9999294057690026,
+          "rawPerMagic": 662.9104543470471,
+          "rawFor133": 88167.09042815726,
+          "magic133Union": 2.071514567677316e-8
+        }
+      ]
+    }
+  ],
+  "lx": 6561,
+  "laneChecks": 16900,
+  "failWitness": {
+    "a": 1,
+    "b": 26,
+    "joined": 27
+  },
+  "complete": [
+    {
+      "p0": 0.001,
+      "dataLevels": 1,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 1072.5482740245186,
+      "flaggedOrWrongUnion": 0.14345568913745396
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 1,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 8580.524167616353,
+      "flaggedOrWrongUnion": 0.14318835705089483
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 1,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 68644.19334536823,
+      "flaggedOrWrongUnion": 0.143188355976192
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 2,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 1072.5482740245186,
+      "flaggedOrWrongUnion": 0.00026733316449666187
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 2,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 8580.524167616353,
+      "flaggedOrWrongUnion": 1.0779375089429645e-9
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 2,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 68644.19334536823,
+      "flaggedOrWrongUnion": 3.2346914297613775e-12
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 3,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 1072.5482740245186,
+      "flaggedOrWrongUnion": 0.00026733316126197044
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 3,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 8580.524167616353,
+      "flaggedOrWrongUnion": 1.0747028175305714e-9
+    },
+    {
+      "p0": 0.001,
+      "dataLevels": 3,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 68644.19334536823,
+      "flaggedOrWrongUnion": 1.7368212722628808e-20
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 1,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 1152.8368328303625,
+      "flaggedOrWrongUnion": 1
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 1,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 9238.220312140296,
+      "flaggedOrWrongUnion": 1
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 1,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 73905.81481892412,
+      "flaggedOrWrongUnion": 1
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 2,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 1152.8368328303625,
+      "flaggedOrWrongUnion": 0.02806873268718203
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 2,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 9238.220312140296,
+      "flaggedOrWrongUnion": 0.00011867800462640633
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 2,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 73905.81481892412,
+      "flaggedOrWrongUnion": 0.00010690829353321485
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 3,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 1152.8368328303625,
+      "flaggedOrWrongUnion": 0.027961824395732877
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 3,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 9238.220312140296,
+      "flaggedOrWrongUnion": 0.000011769713177254947
+    },
+    {
+      "p0": 0.01,
+      "dataLevels": 3,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 73905.81481892412,
+      "flaggedOrWrongUnion": 2.0840634711156397e-12
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 1,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 1354.6655846269828,
+      "flaggedOrWrongUnion": 1
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 1,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 11020.10829252615,
+      "flaggedOrWrongUnion": 1
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 1,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 99,
+      "rawMagicExpected": 88167.09042815726,
+      "flaggedOrWrongUnion": 1
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 2,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 1354.6655846269828,
+      "flaggedOrWrongUnion": 1
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 2,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 11020.10829252615,
+      "flaggedOrWrongUnion": 0.772052161332949
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 2,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 891,
+      "rawMagicExpected": 88167.09042815726,
+      "flaggedOrWrongUnion": 0.7708785141192672
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 3,
+      "magicLevels": 1,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 1354.6655846269828,
+      "flaggedOrWrongUnion": 0.27792198195960865
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 3,
+      "magicLevels": 2,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 11020.10829252615,
+      "flaggedOrWrongUnion": 0.001178534507145196
+    },
+    {
+      "p0": 0.03,
+      "dataLevels": 3,
+      "magicLevels": 3,
+      "onlineSlots": 2048,
+      "blockOpportunities": 4096,
+      "liveBlocks": 11,
+      "livePhysical": 8019,
+      "rawMagicExpected": 88167.09042815726,
+      "flaggedOrWrongUnion": 0.000004887293463440649
+    }
+  ],
+  "erasureShape": [
+    {
+      "yes": 1,
+      "no": 0
+    },
+    {
+      "yes": 9,
+      "no": 0
+    },
+    {
+      "yes": 36,
+      "no": 0
+    },
+    {
+      "yes": 84,
+      "no": 0
+    },
+    {
+      "yes": 99,
+      "no": 27
+    },
+    {
+      "yes": 27,
+      "no": 99
+    },
+    {
+      "yes": 0,
+      "no": 84
+    },
+    {
+      "yes": 0,
+      "no": 36
+    },
+    {
+      "yes": 0,
+      "no": 9
+    },
+    {
+      "yes": 0,
+      "no": 1
+    }
+  ],
+  "shapeOnly": [
+    {
+      "e": 0.01,
+      "fail": 2.663590728159999e-7,
+      "hard": 0.000001210432831444,
+      "improvement": 4.544364938078019
+    },
+    {
+      "e": 0.03,
+      "fail": 0.00002096689703572799,
+      "hard": 0.00009040961916925198,
+      "improvement": 4.312017129439433
+    },
+    {
+      "e": 0.1,
+      "fail": 0.002308096000000001,
+      "hard": 0.008331094000000002,
+      "improvement": 3.6095093098380655
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "shell": [
+    {
+      "m": 4,
+      "k": 1,
+      "p": 0.1,
+      "optimal": 0.9720000000000001,
+      "shell": 0.9639000000000001,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 4,
+      "k": 1,
+      "p": 0.25,
+      "optimal": 0.84375,
+      "shell": 0.80859375,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "p": 0.1,
+      "optimal": 0.8748,
+      "shell": 0.8019000000000001,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "p": 0.25,
+      "optimal": 0.6328125,
+      "shell": 0.52734375,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 8,
+      "k": 1,
+      "p": 0.1,
+      "optimal": 0.9972720000000004,
+      "shell": 0.9972063900000003,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 8,
+      "k": 1,
+      "p": 0.25,
+      "optimal": 0.9294433593750002,
+      "shell": 0.9282073974609377,
+      "blocksLost": "1",
+      "gapUpper": 0.9010162353515625
+    },
+    {
+      "m": 8,
+      "k": 2,
+      "p": 0.1,
+      "optimal": 0.9778514400000002,
+      "shell": 0.9772609500000002,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 8,
+      "k": 2,
+      "p": 0.25,
+      "optimal": 0.7786560058593751,
+      "shell": 0.7749481201171876,
+      "blocksLost": "1",
+      "gapUpper": 0.9010162353515625
+    },
+    {
+      "m": 8,
+      "k": 3,
+      "p": 0.1,
+      "optimal": 0.9353361600000003,
+      "shell": 0.9247073400000002,
+      "blocksLost": "2",
+      "gapUpper": 1
+    },
+    {
+      "m": 8,
+      "k": 3,
+      "p": 0.25,
+      "optimal": 0.6229248046875,
+      "shell": 0.600677490234375,
+      "blocksLost": "2",
+      "gapUpper": 0.9010162353515625
+    },
+    {
+      "m": 8,
+      "k": 5,
+      "p": 0.1,
+      "optimal": 0.7652750400000002,
+      "shell": 0.5739562800000002,
+      "blocksLost": "4",
+      "gapUpper": 1
+    },
+    {
+      "m": 8,
+      "k": 5,
+      "p": 0.25,
+      "optimal": 0.333709716796875,
+      "shell": 0.20022583007812506,
+      "blocksLost": "4",
+      "gapUpper": 0.9010162353515625
+    },
+    {
+      "m": 16,
+      "k": 1,
+      "p": 0.1,
+      "optimal": 0.9999663751120325,
+      "shell": 0.9999663708073604,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 16,
+      "k": 1,
+      "p": 0.25,
+      "optimal": 0.9827001616358761,
+      "shell": 0.9826986340340231,
+      "blocksLost": "1",
+      "gapUpper": 0.1703841278795153
+    },
+    {
+      "m": 16,
+      "k": 3,
+      "p": 0.1,
+      "optimal": 0.997158971280543,
+      "shell": 0.9971582739236627,
+      "blocksLost": "2",
+      "gapUpper": 1
+    },
+    {
+      "m": 16,
+      "k": 3,
+      "p": 0.25,
+      "optimal": 0.8283146079629663,
+      "shell": 0.8282871111296121,
+      "blocksLost": "2",
+      "gapUpper": 0.1703841278795153
+    },
+    {
+      "m": 16,
+      "k": 6,
+      "p": 0.1,
+      "optimal": 0.9408292719255076,
+      "shell": 0.9406315712499709,
+      "blocksLost": "7",
+      "gapUpper": 1
+    },
+    {
+      "m": 16,
+      "k": 6,
+      "p": 0.25,
+      "optimal": 0.4454487003386022,
+      "shell": 0.4445825500879438,
+      "blocksLost": "7",
+      "gapUpper": 0.1703841278795153
+    },
+    {
+      "m": 16,
+      "k": 10,
+      "p": 0.1,
+      "optimal": 0.6222487547749395,
+      "shell": 0.6085226793019629,
+      "blocksLost": "6",
+      "gapUpper": 1
+    },
+    {
+      "m": 16,
+      "k": 10,
+      "p": 0.25,
+      "optimal": 0.11581666208803656,
+      "shell": 0.10913493158295755,
+      "blocksLost": "6",
+      "gapUpper": 0.1703841278795153
+    },
+    {
+      "m": 32,
+      "k": 1,
+      "p": 0.1,
+      "optimal": 0.9999999931487984,
+      "shell": 0.9999999931487983,
+      "blocksLost": "1",
+      "gapUpper": 1
+    },
+    {
+      "m": 32,
+      "k": 1,
+      "p": 0.25,
+      "optimal": 0.998698374600458,
+      "shell": 0.9986983745981244,
+      "blocksLost": "1",
+      "gapUpper": 0.0033149300487808984
+    },
+    {
+      "m": 32,
+      "k": 6,
+      "p": 0.1,
+      "optimal": 0.9994271767748696,
+      "shell": 0.999427176627154,
+      "blocksLost": "15",
+      "gapUpper": 1
+    },
+    {
+      "m": 32,
+      "k": 6,
+      "p": 0.25,
+      "optimal": 0.7775328792818699,
+      "shell": 0.7775328537643102,
+      "blocksLost": "15",
+      "gapUpper": 0.0033149300487808984
+    },
+    {
+      "m": 32,
+      "k": 13,
+      "p": 0.1,
+      "optimal": 0.9237868806057898,
+      "shell": 0.9237859760543253,
+      "blocksLost": "14",
+      "gapUpper": 1
+    },
+    {
+      "m": 32,
+      "k": 13,
+      "p": 0.25,
+      "optimal": 0.1917872436153644,
+      "shell": 0.19178531448784714,
+      "blocksLost": "14",
+      "gapUpper": 0.0033149300487808984
+    },
+    {
+      "m": 32,
+      "k": 19,
+      "p": 0.1,
+      "optimal": 0.6144519889847642,
+      "shell": 0.614410121174122,
+      "blocksLost": "8",
+      "gapUpper": 1
+    },
+    {
+      "m": 32,
+      "k": 19,
+      "p": 0.25,
+      "optimal": 0.028513607063812403,
+      "shell": 0.028503685836580736,
+      "blocksLost": "8",
+      "gapUpper": 0.0033149300487808984
+    },
+    {
+      "m": 64,
+      "k": 1,
+      "p": 0.1,
+      "optimal": 1.000000000000002,
+      "shell": 1.000000000000002,
+      "blocksLost": "1",
+      "gapUpper": 0.07663619975530092
+    },
+    {
+      "m": 64,
+      "k": 1,
+      "p": 0.25,
+      "optimal": 0.9999904240392691,
+      "shell": 0.9999904240392691,
+      "blocksLost": "1",
+      "gapUpper": 6.558948391553576e-7
+    },
+    {
+      "m": 64,
+      "k": 13,
+      "p": 0.1,
+      "optimal": 0.999962882007151,
+      "shell": 0.999962882007151,
+      "blocksLost": "30",
+      "gapUpper": 0.07663619975530092
+    },
+    {
+      "m": 64,
+      "k": 13,
+      "p": 0.25,
+      "optimal": 0.6785743844890236,
+      "shell": 0.6785743844890229,
+      "blocksLost": "30",
+      "gapUpper": 6.558948391553576e-7
+    },
+    {
+      "m": 64,
+      "k": 26,
+      "p": 0.1,
+      "optimal": 0.9518411864906975,
+      "shell": 0.9518411864896079,
+      "blocksLost": "29",
+      "gapUpper": 0.07663619975530092
+    },
+    {
+      "m": 64,
+      "k": 26,
+      "p": 0.25,
+      "optimal": 0.056297315379752445,
+      "shell": 0.05629731537810053,
+      "blocksLost": "29",
+      "gapUpper": 6.558948391553576e-7
+    },
+    {
+      "m": 64,
+      "k": 38,
+      "p": 0.1,
+      "optimal": 0.5031671080595121,
+      "shell": 0.5031670614703562,
+      "blocksLost": "21",
+      "gapUpper": 0.07663619975530092
+    },
+    {
+      "m": 64,
+      "k": 38,
+      "p": 0.25,
+      "optimal": 0.0012277927275495194,
+      "shell": 0.0012277924368712114,
+      "blocksLost": "21",
+      "gapUpper": 6.558948391553576e-7
+    },
+    {
+      "m": 128,
+      "k": 1,
+      "p": 0.1,
+      "optimal": 1.0000000000000044,
+      "shell": 1.0000000000000044,
+      "blocksLost": "1",
+      "gapUpper": 0.00017932090356651727
+    },
+    {
+      "m": 128,
+      "k": 1,
+      "p": 0.25,
+      "optimal": 0.9999999993051423,
+      "shell": 0.9999999993051423,
+      "blocksLost": "1",
+      "gapUpper": 1.313504074886428e-14
+    },
+    {
+      "m": 128,
+      "k": 26,
+      "p": 0.1,
+      "optimal": 0.9999998514014484,
+      "shell": 0.9999998514014484,
+      "blocksLost": "61",
+      "gapUpper": 0.00017932090356651727
+    },
+    {
+      "m": 128,
+      "k": 26,
+      "p": 0.25,
+      "optimal": 0.6001700217583901,
+      "shell": 0.6001700217583901,
+      "blocksLost": "61",
+      "gapUpper": 1.313504074886428e-14
+    },
+    {
+      "m": 128,
+      "k": 51,
+      "p": 0.1,
+      "optimal": 0.9839581510790351,
+      "shell": 0.9839581510790351,
+      "blocksLost": "54",
+      "gapUpper": 0.00017932090356651727
+    },
+    {
+      "m": 128,
+      "k": 51,
+      "p": 0.25,
+      "optimal": 0.00731939042092475,
+      "shell": 0.00731939042092475,
+      "blocksLost": "54",
+      "gapUpper": 1.313504074886428e-14
+    },
+    {
+      "m": 128,
+      "k": 77,
+      "p": 0.1,
+      "optimal": 0.34474965289812753,
+      "shell": 0.34474965289812565,
+      "blocksLost": "44",
+      "gapUpper": 0.00017932090356651727
+    },
+    {
+      "m": 128,
+      "k": 77,
+      "p": 0.25,
+      "optimal": 0.000001669334017987429,
+      "shell": 0.0000016693340179874044,
+      "blocksLost": "44",
+      "gapUpper": 1.313504074886428e-14
+    },
+    {
+      "m": 512,
+      "k": 1,
+      "p": 0.1,
+      "optimal": 1.0000000000000313,
+      "shell": 1.0000000000000313,
+      "blocksLost": "1",
+      "gapUpper": 1.915500184041457e-21
+    },
+    {
+      "m": 512,
+      "k": 1,
+      "p": 0.25,
+      "optimal": 1.000000000000033,
+      "shell": 1.000000000000033,
+      "blocksLost": "1",
+      "gapUpper": 5.514221683181448e-62
+    },
+    {
+      "m": 512,
+      "k": 102,
+      "p": 0.1,
+      "optimal": 1.0000000000000313,
+      "shell": 1.0000000000000313,
+      "blocksLost": "228",
+      "gapUpper": 1.915500184041457e-21
+    },
+    {
+      "m": 512,
+      "k": 102,
+      "p": 0.25,
+      "optimal": 0.4870357425476792,
+      "shell": 0.4870357425476792,
+      "blocksLost": "228",
+      "gapUpper": 5.514221683181448e-62
+    },
+    {
+      "m": 512,
+      "k": 205,
+      "p": 0.1,
+      "optimal": 0.9997970886070143,
+      "shell": 0.9997970886070143,
+      "blocksLost": "216",
+      "gapUpper": 1.915500184041457e-21
+    },
+    {
+      "m": 512,
+      "k": 205,
+      "p": 0.25,
+      "optimal": 1.6908279506416562e-8,
+      "shell": 1.6908279506416562e-8,
+      "blocksLost": "216",
+      "gapUpper": 5.514221683181448e-62
+    },
+    {
+      "m": 512,
+      "k": 307,
+      "p": 0.1,
+      "optimal": 0.08689619605703656,
+      "shell": 0.08689619605703656,
+      "blocksLost": "171",
+      "gapUpper": 1.915500184041457e-21
+    },
+    {
+      "m": 512,
+      "k": 307,
+      "p": 0.25,
+      "optimal": 7.060670318737597e-23,
+      "shell": 7.060670318737597e-23,
+      "blocksLost": "171",
+      "gapUpper": 5.514221683181448e-62
+    }
+  ],
+  "lifts": [
+    {
+      "m": 2,
+      "k": 1,
+      "mode": "all",
+      "batteryLevels": 7,
+      "unitaryPermutationSize": 56,
+      "successBathLabels": 2,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 2,
+      "k": 1,
+      "mode": "shell",
+      "batteryLevels": 7,
+      "unitaryPermutationSize": 56,
+      "successBathLabels": 1,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 2,
+      "k": 2,
+      "mode": "all",
+      "batteryLevels": 7,
+      "unitaryPermutationSize": 112,
+      "successBathLabels": 1,
+      "maxWorkSpread": 2
+    },
+    {
+      "m": 2,
+      "k": 2,
+      "mode": "shell",
+      "batteryLevels": 7,
+      "unitaryPermutationSize": 112,
+      "successBathLabels": 0,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 3,
+      "k": 1,
+      "mode": "all",
+      "batteryLevels": 9,
+      "unitaryPermutationSize": 144,
+      "successBathLabels": 4,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 3,
+      "k": 1,
+      "mode": "shell",
+      "batteryLevels": 9,
+      "unitaryPermutationSize": 144,
+      "successBathLabels": 2,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "mode": "all",
+      "batteryLevels": 9,
+      "unitaryPermutationSize": 288,
+      "successBathLabels": 2,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "mode": "shell",
+      "batteryLevels": 9,
+      "unitaryPermutationSize": 288,
+      "successBathLabels": 0,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 3,
+      "k": 3,
+      "mode": "all",
+      "batteryLevels": 9,
+      "unitaryPermutationSize": 576,
+      "successBathLabels": 1,
+      "maxWorkSpread": 3
+    },
+    {
+      "m": 3,
+      "k": 3,
+      "mode": "shell",
+      "batteryLevels": 9,
+      "unitaryPermutationSize": 576,
+      "successBathLabels": 0,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 4,
+      "k": 1,
+      "mode": "all",
+      "batteryLevels": 11,
+      "unitaryPermutationSize": 352,
+      "successBathLabels": 8,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 4,
+      "k": 1,
+      "mode": "shell",
+      "batteryLevels": 11,
+      "unitaryPermutationSize": 352,
+      "successBathLabels": 7,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "mode": "all",
+      "batteryLevels": 11,
+      "unitaryPermutationSize": 704,
+      "successBathLabels": 4,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "mode": "shell",
+      "batteryLevels": 11,
+      "unitaryPermutationSize": 704,
+      "successBathLabels": 3,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 4,
+      "k": 3,
+      "mode": "all",
+      "batteryLevels": 11,
+      "unitaryPermutationSize": 1408,
+      "successBathLabels": 2,
+      "maxWorkSpread": 2
+    },
+    {
+      "m": 4,
+      "k": 3,
+      "mode": "shell",
+      "batteryLevels": 11,
+      "unitaryPermutationSize": 1408,
+      "successBathLabels": 0,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 5,
+      "k": 1,
+      "mode": "all",
+      "batteryLevels": 13,
+      "unitaryPermutationSize": 832,
+      "successBathLabels": 16,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 5,
+      "k": 1,
+      "mode": "shell",
+      "batteryLevels": 13,
+      "unitaryPermutationSize": 832,
+      "successBathLabels": 14,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 5,
+      "k": 2,
+      "mode": "all",
+      "batteryLevels": 13,
+      "unitaryPermutationSize": 1664,
+      "successBathLabels": 8,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 5,
+      "k": 2,
+      "mode": "shell",
+      "batteryLevels": 13,
+      "unitaryPermutationSize": 1664,
+      "successBathLabels": 6,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 5,
+      "k": 3,
+      "mode": "all",
+      "batteryLevels": 13,
+      "unitaryPermutationSize": 3328,
+      "successBathLabels": 4,
+      "maxWorkSpread": 2
+    },
+    {
+      "m": 5,
+      "k": 3,
+      "mode": "shell",
+      "batteryLevels": 13,
+      "unitaryPermutationSize": 3328,
+      "successBathLabels": 2,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 6,
+      "k": 1,
+      "mode": "all",
+      "batteryLevels": 15,
+      "unitaryPermutationSize": 1920,
+      "successBathLabels": 32,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 6,
+      "k": 1,
+      "mode": "shell",
+      "batteryLevels": 15,
+      "unitaryPermutationSize": 1920,
+      "successBathLabels": 30,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 6,
+      "k": 2,
+      "mode": "all",
+      "batteryLevels": 15,
+      "unitaryPermutationSize": 3840,
+      "successBathLabels": 16,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 6,
+      "k": 2,
+      "mode": "shell",
+      "batteryLevels": 15,
+      "unitaryPermutationSize": 3840,
+      "successBathLabels": 13,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 6,
+      "k": 3,
+      "mode": "all",
+      "batteryLevels": 15,
+      "unitaryPermutationSize": 7680,
+      "successBathLabels": 8,
+      "maxWorkSpread": 2
+    },
+    {
+      "m": 6,
+      "k": 3,
+      "mode": "shell",
+      "batteryLevels": 15,
+      "unitaryPermutationSize": 7680,
+      "successBathLabels": 4,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 7,
+      "k": 1,
+      "mode": "all",
+      "batteryLevels": 17,
+      "unitaryPermutationSize": 4352,
+      "successBathLabels": 64,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 7,
+      "k": 1,
+      "mode": "shell",
+      "batteryLevels": 17,
+      "unitaryPermutationSize": 4352,
+      "successBathLabels": 60,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 7,
+      "k": 2,
+      "mode": "all",
+      "batteryLevels": 17,
+      "unitaryPermutationSize": 8704,
+      "successBathLabels": 32,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 7,
+      "k": 2,
+      "mode": "shell",
+      "batteryLevels": 17,
+      "unitaryPermutationSize": 8704,
+      "successBathLabels": 28,
+      "maxWorkSpread": 0
+    },
+    {
+      "m": 7,
+      "k": 3,
+      "mode": "all",
+      "batteryLevels": 17,
+      "unitaryPermutationSize": 17408,
+      "successBathLabels": 16,
+      "maxWorkSpread": 1
+    },
+    {
+      "m": 7,
+      "k": 3,
+      "mode": "shell",
+      "batteryLevels": 17,
+      "unitaryPermutationSize": 17408,
+      "successBathLabels": 12,
+      "maxWorkSpread": 0
+    }
+  ],
+  "coherent": [
+    {
+      "m": 4,
+      "W": 4,
+      "minOverlap": 0,
+      "maxTraceDistance": 1,
+      "entanglementFidelityLower": 0
+    },
+    {
+      "m": 4,
+      "W": 40,
+      "minOverlap": 0.9,
+      "maxTraceDistance": 0.4358898943540673,
+      "entanglementFidelityLower": 0.9
+    },
+    {
+      "m": 4,
+      "W": 400,
+      "minOverlap": 0.99,
+      "maxTraceDistance": 0.14106735979665894,
+      "entanglementFidelityLower": 0.99
+    },
+    {
+      "m": 4,
+      "W": 4000,
+      "minOverlap": 0.999,
+      "maxTraceDistance": 0.04471017781221601,
+      "entanglementFidelityLower": 0.999
+    },
+    {
+      "m": 16,
+      "W": 16,
+      "minOverlap": 0,
+      "maxTraceDistance": 1,
+      "entanglementFidelityLower": 0
+    },
+    {
+      "m": 16,
+      "W": 160,
+      "minOverlap": 0.9,
+      "maxTraceDistance": 0.4358898943540673,
+      "entanglementFidelityLower": 0.9
+    },
+    {
+      "m": 16,
+      "W": 1600,
+      "minOverlap": 0.99,
+      "maxTraceDistance": 0.14106735979665894,
+      "entanglementFidelityLower": 0.99
+    },
+    {
+      "m": 16,
+      "W": 16000,
+      "minOverlap": 0.999,
+      "maxTraceDistance": 0.04471017781221601,
+      "entanglementFidelityLower": 0.999
+    },
+    {
+      "m": 64,
+      "W": 64,
+      "minOverlap": 0,
+      "maxTraceDistance": 1,
+      "entanglementFidelityLower": 0
+    },
+    {
+      "m": 64,
+      "W": 640,
+      "minOverlap": 0.9,
+      "maxTraceDistance": 0.4358898943540673,
+      "entanglementFidelityLower": 0.9
+    },
+    {
+      "m": 64,
+      "W": 6400,
+      "minOverlap": 0.99,
+      "maxTraceDistance": 0.14106735979665894,
+      "entanglementFidelityLower": 0.99
+    },
+    {
+      "m": 64,
+      "W": 64000,
+      "minOverlap": 0.999,
+      "maxTraceDistance": 0.04471017781221601,
+      "entanglementFidelityLower": 0.999
+    }
+  ]
+}
