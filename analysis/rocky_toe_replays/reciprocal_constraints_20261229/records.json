@@ -1,0 +1,1666 @@
+{
+  "proofThresholds": [
+    {
+      "name": "ten",
+      "delta": 0.3422824674525135,
+      "coneEta": 4.223679450853507,
+      "growthEta": 3.5305322702935618,
+      "antipodalCount": 2,
+      "momentError": 1.1102230246251565e-16,
+      "finiteEta5": {
+        "g": 2.0849270462974645,
+        "z": 0.052922036417847734
+      }
+    },
+    {
+      "name": "icosa",
+      "delta": 0.5257311121191335,
+      "coneEta": 3.3653723229564902,
+      "growthEta": 2.6722251423965444,
+      "antipodalCount": 12,
+      "momentError": 5.551115123125783e-17,
+      "finiteEta5": {
+        "g": 3.202358049172632,
+        "z": 0.009508684736403473
+      }
+    },
+    {
+      "name": "dodeca",
+      "delta": 0.3568220897730899,
+      "coneEta": 4.140477480467153,
+      "growthEta": 3.4473302999072075,
+      "antipodalCount": 20,
+      "momentError": 2.220446049250313e-16,
+      "finiteEta5": {
+        "g": 2.17349147685313,
+        "z": 0.0448093076907809
+      }
+    }
+  ],
+  "enumeration": [
+    {
+      "name": "ten",
+      "eta": 0.2,
+      "m": 2,
+      "histories": 100,
+      "returnNumerator": "32",
+      "returnDenominator": "2304",
+      "returnProbability": 0.013888888888888888,
+      "scaledOptimalReversal": 0.5955678633939141,
+      "actualOptimalReversal": 0.536056139007636,
+      "deterministicFeedbackFidelity": 0.9495996122792141,
+      "deterministicTheory": 0.9495996122792139,
+      "maxDirectReducedRelativeResidual": 0,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "ten",
+      "eta": 0.2,
+      "m": 4,
+      "histories": 10000,
+      "returnNumerator": "1536",
+      "returnDenominator": "5308416",
+      "returnProbability": 0.00028935185185185184,
+      "scaledOptimalReversal": 0.49191193888070417,
+      "actualOptimalReversal": 0.3985156677283207,
+      "deterministicFeedbackFidelity": 0.903206738221491,
+      "deterministicTheory": 0.9032067382214908,
+      "maxDirectReducedRelativeResidual": 2.220446049250313e-16,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "icosa",
+      "eta": 0.2,
+      "m": 2,
+      "histories": 144,
+      "returnNumerator": "12",
+      "returnDenominator": "144",
+      "returnProbability": 0.08333333333333333,
+      "scaledOptimalReversal": 0.6045529632409794,
+      "actualOptimalReversal": 0.5441434087020894,
+      "deterministicFeedbackFidelity": 0.9495996122792134,
+      "deterministicTheory": 0.9495996122792139,
+      "maxDirectReducedRelativeResidual": 0,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "icosa",
+      "eta": 0.2,
+      "m": 4,
+      "histories": 20736,
+      "returnNumerator": "276",
+      "returnDenominator": "20736",
+      "returnProbability": 0.013310185185185185,
+      "scaledOptimalReversal": 0.4929088547633561,
+      "actualOptimalReversal": 0.3993233053708386,
+      "deterministicFeedbackFidelity": 0.9032067382215079,
+      "deterministicTheory": 0.9032067382214908,
+      "maxDirectReducedRelativeResidual": 2.220446049250313e-16,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "dodeca",
+      "eta": 0.2,
+      "m": 2,
+      "histories": 400,
+      "returnNumerator": "20",
+      "returnDenominator": "400",
+      "returnProbability": 0.05,
+      "scaledOptimalReversal": 0.600562202326332,
+      "actualOptimalReversal": 0.5405514219293015,
+      "deterministicFeedbackFidelity": 0.9495996122792126,
+      "deterministicTheory": 0.9495996122792139,
+      "maxDirectReducedRelativeResidual": 0,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "dodeca",
+      "eta": 0.2,
+      "m": 4,
+      "histories": 160000,
+      "returnNumerator": "780",
+      "returnDenominator": "160000",
+      "returnProbability": 0.004875,
+      "scaledOptimalReversal": 0.4917497369582044,
+      "actualOptimalReversal": 0.3983842620795802,
+      "deterministicFeedbackFidelity": 0.9032067382213678,
+      "deterministicTheory": 0.9032067382214908,
+      "maxDirectReducedRelativeResidual": 4.324038739652301e-16,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "ten",
+      "eta": 1,
+      "m": 2,
+      "histories": 100,
+      "returnNumerator": "32",
+      "returnDenominator": "2304",
+      "returnProbability": 0.013888888888888888,
+      "scaledOptimalReversal": 0.09316438329340379,
+      "actualOptimalReversal": 0.011538933227137942,
+      "deterministicFeedbackFidelity": 0.4919289705898287,
+      "deterministicTheory": 0.49192897058982876,
+      "maxDirectReducedRelativeResidual": 2.220446049250313e-16,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "ten",
+      "eta": 1,
+      "m": 4,
+      "histories": 10000,
+      "returnNumerator": "1536",
+      "returnDenominator": "5308416",
+      "returnProbability": 0.00028935185185185184,
+      "scaledOptimalReversal": 0.039515369603693666,
+      "actualOptimalReversal": 0.0006061743310942203,
+      "deterministicFeedbackFidelity": 0.37539707294263747,
+      "deterministicTheory": 0.3753970729426325,
+      "maxDirectReducedRelativeResidual": 5.721180288718875e-16,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "icosa",
+      "eta": 1,
+      "m": 2,
+      "histories": 144,
+      "returnNumerator": "12",
+      "returnDenominator": "144",
+      "returnProbability": 0.08333333333333333,
+      "scaledOptimalReversal": 0.13742343563322848,
+      "actualOptimalReversal": 0.01702066596224637,
+      "deterministicFeedbackFidelity": 0.4919289705898279,
+      "deterministicTheory": 0.49192897058982876,
+      "maxDirectReducedRelativeResidual": 2.220446049250313e-16,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "icosa",
+      "eta": 1,
+      "m": 4,
+      "histories": 20736,
+      "returnNumerator": "276",
+      "returnDenominator": "20736",
+      "returnProbability": 0.013310185185185185,
+      "scaledOptimalReversal": 0.0460653953309873,
+      "actualOptimalReversal": 0.0007066531448750996,
+      "deterministicFeedbackFidelity": 0.37539707294266794,
+      "deterministicTheory": 0.3753970729426325,
+      "maxDirectReducedRelativeResidual": 1.7763568394002505e-15,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "dodeca",
+      "eta": 1,
+      "m": 2,
+      "histories": 400,
+      "returnNumerator": "20",
+      "returnDenominator": "400",
+      "returnProbability": 0.05,
+      "scaledOptimalReversal": 0.1172015841640553,
+      "actualOptimalReversal": 0.014516075843326842,
+      "deterministicFeedbackFidelity": 0.49192897058982804,
+      "deterministicTheory": 0.49192897058982876,
+      "maxDirectReducedRelativeResidual": 4.440892098500626e-16,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "dodeca",
+      "eta": 1,
+      "m": 4,
+      "histories": 160000,
+      "returnNumerator": "780",
+      "returnDenominator": "160000",
+      "returnProbability": 0.004875,
+      "scaledOptimalReversal": 0.041206357968363465,
+      "actualOptimalReversal": 0.0006321144589766636,
+      "deterministicFeedbackFidelity": 0.3753970729427029,
+      "deterministicTheory": 0.3753970729426325,
+      "maxDirectReducedRelativeResidual": 1.7763568394002505e-15,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "ten",
+      "eta": 2.5,
+      "m": 2,
+      "histories": 100,
+      "returnNumerator": "32",
+      "returnDenominator": "2304",
+      "returnProbability": 0.013888888888888888,
+      "scaledOptimalReversal": 0.014585358326544444,
+      "actualOptimalReversal": 0.000005879531844139856,
+      "deterministicFeedbackFidelity": 0.34016025309095677,
+      "deterministicTheory": 0.3401602530909565,
+      "maxDirectReducedRelativeResidual": 7.105427357601002e-15,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "ten",
+      "eta": 2.5,
+      "m": 4,
+      "histories": 10000,
+      "returnNumerator": "1536",
+      "returnDenominator": "5308416",
+      "returnProbability": 0.00028935185185185184,
+      "scaledOptimalReversal": 0.0006822967131859809,
+      "actualOptimalReversal": 1.1087268543889268e-10,
+      "deterministicFeedbackFidelity": 0.33343550086208745,
+      "deterministicTheory": 0.3334355008620868,
+      "maxDirectReducedRelativeResidual": 9.379164112033322e-13,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "icosa",
+      "eta": 2.5,
+      "m": 2,
+      "histories": 144,
+      "returnNumerator": "12",
+      "returnDenominator": "144",
+      "returnProbability": 0.08333333333333333,
+      "scaledOptimalReversal": 0.08360414692576842,
+      "actualOptimalReversal": 0.00003370182844651862,
+      "deterministicFeedbackFidelity": 0.3401602530909561,
+      "deterministicTheory": 0.3401602530909565,
+      "maxDirectReducedRelativeResidual": 1.4210854715202004e-14,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "icosa",
+      "eta": 2.5,
+      "m": 4,
+      "histories": 20736,
+      "returnNumerator": "276",
+      "returnDenominator": "20736",
+      "returnProbability": 0.013310185185185185,
+      "scaledOptimalReversal": 0.013374798908272806,
+      "actualOptimalReversal": 2.173394424312823e-9,
+      "deterministicFeedbackFidelity": 0.3334355008620781,
+      "deterministicTheory": 0.3334355008620868,
+      "maxDirectReducedRelativeResidual": 2.2737367544323206e-13,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "dodeca",
+      "eta": 2.5,
+      "m": 2,
+      "histories": 400,
+      "returnNumerator": "20",
+      "returnDenominator": "400",
+      "returnProbability": 0.05,
+      "scaledOptimalReversal": 0.05051140909819543,
+      "actualOptimalReversal": 0.000020361751260147262,
+      "deterministicFeedbackFidelity": 0.3401602530909572,
+      "deterministicTheory": 0.3401602530909565,
+      "maxDirectReducedRelativeResidual": 1.4210854715202004e-14,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "dodeca",
+      "eta": 2.5,
+      "m": 4,
+      "histories": 160000,
+      "returnNumerator": "780",
+      "returnDenominator": "160000",
+      "returnProbability": 0.004875,
+      "scaledOptimalReversal": 0.004961008944742036,
+      "actualOptimalReversal": 8.061600965678202e-10,
+      "deterministicFeedbackFidelity": 0.33343550086207774,
+      "deterministicTheory": 0.3334355008620868,
+      "maxDirectReducedRelativeResidual": 1.0800249583553523e-12,
+      "minimumGrowth": null,
+      "coneBound": null
+    },
+    {
+      "name": "ten",
+      "eta": 5,
+      "m": 2,
+      "histories": 100,
+      "returnNumerator": "32",
+      "returnDenominator": "2304",
+      "returnProbability": 0.013888888888888888,
+      "scaledOptimalReversal": 0.013888925654548133,
+      "actualOptimalReversal": 2.5762149123360997e-10,
+      "deterministicFeedbackFidelity": 0.3333787373848417,
+      "deterministicTheory": 0.3333787373848416,
+      "maxDirectReducedRelativeResidual": 1.8189894035458565e-12,
+      "minimumGrowth": 7.128575918790935,
+      "coneBound": 2.0849270462974645
+    },
+    {
+      "name": "ten",
+      "eta": 5,
+      "m": 4,
+      "histories": 10000,
+      "returnNumerator": "1536",
+      "returnDenominator": "5308416",
+      "returnProbability": 0.00028935185185185184,
+      "scaledOptimalReversal": 0.0002893533535784496,
+      "actualOptimalReversal": 9.955323873531061e-20,
+      "deterministicFeedbackFidelity": 0.3333333379709303,
+      "deterministicTheory": 0.333333337970929,
+      "maxDirectReducedRelativeResidual": 2.48473952524364e-9,
+      "minimumGrowth": 5.317534361736271,
+      "coneBound": 2.0849270462974645
+    },
+    {
+      "name": "icosa",
+      "eta": 5,
+      "m": 2,
+      "histories": 144,
+      "returnNumerator": "12",
+      "returnDenominator": "144",
+      "returnProbability": 0.08333333333333333,
+      "scaledOptimalReversal": 0.08333334638185015,
+      "actualOptimalReversal": 1.5457250977039417e-9,
+      "deterministicFeedbackFidelity": 0.33337873738484136,
+      "deterministicTheory": 0.3333787373848416,
+      "maxDirectReducedRelativeResidual": 1.8189894035458565e-12,
+      "minimumGrowth": 8.833724449723455,
+      "coneBound": 3.202358049172632
+    },
+    {
+      "name": "icosa",
+      "eta": 5,
+      "m": 4,
+      "histories": 20736,
+      "returnNumerator": "276",
+      "returnDenominator": "20736",
+      "returnProbability": 0.013310185185185185,
+      "scaledOptimalReversal": 0.013310188266085623,
+      "actualOptimalReversal": 4.579426274754745e-18,
+      "deterministicFeedbackFidelity": 0.33333333797093745,
+      "deterministicTheory": 0.333333337970929,
+      "maxDirectReducedRelativeResidual": 2.8463546186685562e-8,
+      "minimumGrowth": 7.467325490923388,
+      "coneBound": 3.202358049172632
+    },
+    {
+      "name": "dodeca",
+      "eta": 5,
+      "m": 2,
+      "histories": 400,
+      "returnNumerator": "20",
+      "returnDenominator": "400",
+      "returnProbability": 0.05,
+      "scaledOptimalReversal": 0.050000026511483164,
+      "actualOptimalReversal": 9.274354051560661e-10,
+      "deterministicFeedbackFidelity": 0.33337873738484114,
+      "deterministicTheory": 0.3333787373848416,
+      "maxDirectReducedRelativeResidual": 9.094947017729282e-13,
+      "minimumGrowth": 7.278294214438541,
+      "coneBound": 2.17349147685313
+    },
+    {
+      "name": "dodeca",
+      "eta": 5,
+      "m": 4,
+      "histories": 160000,
+      "returnNumerator": "780",
+      "returnDenominator": "160000",
+      "returnProbability": 0.004875,
+      "scaledOptimalReversal": 0.00487500384417249,
+      "actualOptimalReversal": 1.6772655838698618e-18,
+      "deterministicFeedbackFidelity": 0.3333333379709133,
+      "deterministicTheory": 0.333333337970929,
+      "maxDirectReducedRelativeResidual": 4.592038749251515e-8,
+      "minimumGrowth": 5.558296048040402,
+      "coneBound": 2.17349147685313
+    }
+  ],
+  "long": [
+    {
+      "m": 2,
+      "ten": 0.013888888888888888,
+      "icosa": 0.08333333333333333,
+      "dodeca": 0.05,
+      "icosaToTen": 6,
+      "icosaRate": 0.28867513459481287,
+      "dodecaRate": 0.22360679774997896,
+      "tenRate": 0.11785113019775792
+    },
+    {
+      "m": 4,
+      "ten": 0.00028935185185185184,
+      "icosa": 0.013310185185185185,
+      "dodeca": 0.004875,
+      "icosaToTen": 46,
+      "icosaRate": 0.33966126637263505,
+      "dodecaRate": 0.2642370152322432,
+      "tenRate": 0.13042371500610728
+    },
+    {
+      "m": 6,
+      "ten": 0.0000066979595336076815,
+      "icosa": 0.002612204218106996,
+      "dodeca": 0.000588125,
+      "icosaToTen": 390,
+      "icosaRate": 0.3711087444215845,
+      "dodecaRate": 0.289453145524181,
+      "tenRate": 0.1372957477035055
+    },
+    {
+      "m": 8,
+      "ten": 1.627976275529645e-7,
+      "icosa": 0.0005691870195330361,
+      "dodeca": 0.00007905859375,
+      "icosaToTen": 3496.2857142857138,
+      "icosaRate": 0.3930129613605436,
+      "dodecaRate": 0.3070744167529775,
+      "tenRate": 0.14172811433337282
+    },
+    {
+      "m": 10,
+      "ten": 4.069940688824112e-9,
+      "icosa": 0.0001322083409491614,
+      "dodeca": 0.00001135276171875,
+      "icosaToTen": 32484.095238095244,
+      "icosaRate": 0.4093793061073513,
+      "dodecaRate": 0.3202654960444165,
+      "tenRate": 0.14486344469269524
+    },
+    {
+      "m": 12,
+      "ten": 1.0363274902098434e-10,
+      "icosa": 0.000032067393773690104,
+      "dodeca": 0.000001704680654296875,
+      "icosaToTen": 309433.012987013,
+      "icosaRate": 0.4221874365159813,
+      "dodecaRate": 0.3306005608864735,
+      "tenRate": 0.14721704118260065
+    },
+    {
+      "m": 14,
+      "ten": 2.673066939033326e-12,
+      "icosa": 0.000008025618757356718,
+      "dodeca": 2.6435998110351564e-7,
+      "icosaToTen": 3002400.965034965,
+      "icosaRate": 0.4325478726248599,
+      "dodecaRate": 0.33896654488371036,
+      "tenRate": 0.14905887712434776
+    },
+    {
+      "m": 16,
+      "ten": 6.961111820399287e-14,
+      "icosa": 0.000002056914196010062,
+      "dodeca": 4.201047717929077e-8,
+      "icosaToTen": 29548644.657342654,
+      "icosaRate": 0.44113956537337096,
+      "dodecaRate": 0.3459073983504995,
+      "tenRate": 0.1505453733765142
+    },
+    {
+      "m": 18,
+      "ten": 1.8262176072035164e-15,
+      "icosa": 5.37105164185682e-7,
+      "dodeca": 6.80513905795517e-9,
+      "icosaToTen": 294107975.99753195,
+      "icosaRate": 0.448404500338758,
+      "dodecaRate": 0.351778038082001,
+      "tenRate": 0.15177399386213425
+    },
+    {
+      "m": 20,
+      "ten": 4.819185352342613e-17,
+      "icosa": 1.4237698508684992e-7,
+      "dodeca": 1.1194769513594699e-9,
+      "icosaToTen": 2954378690.1169977,
+      "icosaRate": 0.4546445502247789,
+      "dodecaRate": 0.35682128905517313,
+      "tenRate": 0.15280891127955537
+    },
+    {
+      "m": 22,
+      "ten": 1.2778142979696323e-18,
+      "icosa": 3.821260449132479e-8,
+      "dodeca": 1.8651148750444836e-10,
+      "icosaToTen": 29904661852.698196,
+      "icosaRate": 0.46007387678234546,
+      "dodecaRate": 0.361209650409816,
+      "tenRate": 0.15369425166027556
+    },
+    {
+      "m": 24,
+      "ten": 3.4015889876506415e-20,
+      "icosa": 1.0363099957104526e-8,
+      "dodeca": 3.140597913855101e-11,
+      "icosaToTen": 304654677408.92346,
+      "icosaRate": 0.4648491811812305,
+      "dodecaRate": 0.36506946895208975,
+      "tenRate": 0.1544614390079424
+    },
+    {
+      "m": 26,
+      "ten": 9.085440672143808e-22,
+      "icosa": 2.835402684500119e-9,
+      "dodeca": 5.336322540129031e-12,
+      "icosaToTen": 3120820207646.6533,
+      "icosaRate": 0.46908809737676116,
+      "dodecaRate": 0.36849566856421345,
+      "tenRate": 0.15513350873314932
+    },
+    {
+      "m": 28,
+      "ten": 2.4336001800385198e-23,
+      "icosa": 7.817154325495118e-10,
+      "dodeca": 9.13791510039589e-13,
+      "icosaToTen": 32121769178088.184,
+      "icosaRate": 0.47288086284538855,
+      "dodecaRate": 0.3715611122440221,
+      "tenRate": 0.15572776257050996
+    },
+    {
+      "m": 30,
+      "ten": 6.534667150103433e-25,
+      "icosa": 2.1695143826309475e-10,
+      "dodeca": 1.575387038942943e-13,
+      "icosaToTen": 332000748132459.6,
+      "icosaRate": 0.47629799257471594,
+      "dodecaRate": 0.3743227667952925,
+      "tenRate": 0.15625746787885766
+    },
+    {
+      "m": 32,
+      "ten": 1.7584607782396392e-26,
+      "icosa": 6.05627974841303e-11,
+      "dodeca": 2.7321423836151362e-14,
+      "icosaToTen": 3444080086037434.5,
+      "icosaRate": 0.47939548031523394,
+      "dodecaRate": 0.3768258860645289,
+      "tenRate": 0.15673298195794258
+    },
+    {
+      "m": 34,
+      "ten": 4.740948176626478e-28,
+      "icosa": 1.6993739881493977e-11,
+      "dodeca": 4.763195026078956e-15,
+      "icosaToTen": 35844601645880536,
+      "icosaRate": 0.4822184171019209,
+      "dodecaRate": 0.37910692412139646,
+      "tenRate": 0.15716251742316684
+    },
+    {
+      "m": 36,
+      "ten": 1.2803486588111628e-29,
+      "icosa": 4.79036958075556e-12,
+      "dodeca": 8.343035083246774e-16,
+      "icosaToTen": 374145710060222460,
+      "icosaRate": 0.48480356654430834,
+      "dodecaRate": 0.3811956102996617,
+      "tenRate": 0.15755267627971298
+    },
+    {
+      "m": 38,
+      "ten": 3.4629313140360407e-31,
+      "icosa": 1.355941535591606e-12,
+      "dodeca": 1.4674749271767885e-16,
+      "icosaToTen": 3915588883024244000,
+      "icosaRate": 0.48718123464309,
+      "dodecaRate": 0.38311645687509727,
+      "tenRate": 0.15790883076932077
+    },
+    {
+      "m": 40,
+      "ten": 9.37877230884761e-33,
+      "icosa": 3.8523860893762677e-13,
+      "dodeca": 2.5909522974748838e-17,
+      "icosaToTen": 41075590306655170000,
+      "icosaRate": 0.4893766516478186,
+      "dodecaRate": 0.3848898739660926,
+      "tenRate": 0.1582354002121891
+    },
+    {
+      "m": 42,
+      "ten": 2.5431856128488885e-34,
+      "icosa": 1.0982091347826367e-13,
+      "dodeca": 4.590252598674761e-18,
+      "icosaToTen": 431824216539357400000,
+      "icosaRate": 0.4914110095712765,
+      "dodecaRate": 0.3865330070475401,
+      "tenRate": 0.1585360557164252
+    },
+    {
+      "m": 44,
+      "ten": 6.903849832859989e-36,
+      "icosa": 3.140337518775058e-14,
+      "dodeca": 8.1577268436528215e-19,
+      "icosaToTen": 4.54867587621636e+21,
+      "icosaRate": 0.49330225231148106,
+      "dodecaRate": 0.38806037504531177,
+      "tenRate": 0.1588138738881578
+    },
+    {
+      "m": 46,
+      "ten": 1.8760461502336924e-37,
+      "icosa": 9.005129045593159e-15,
+      "dodeca": 1.4539223001944652e-19,
+      "icosaToTen": 4.800057314406376e+22,
+      "icosaRate": 0.4950656851444761,
+      "dodecaRate": 0.38948436274429676,
+      "tenRate": 0.1590714538550763
+    },
+    {
+      "m": 48,
+      "ten": 5.1026718206587696e-39,
+      "icosa": 2.588964786120979e-15,
+      "dodeca": 2.5980711589094537e-20,
+      "icosaToTen": 5.0737434761907464e+23,
+      "icosaRate": 0.49671445039416756,
+      "dodecaRate": 0.39081560520731196,
+      "tenRate": 0.15931100748379967
+    },
+    {
+      "m": 50,
+      "ten": 1.389060662290443e-40,
+      "icosa": 7.46099829372581e-16,
+      "dodeca": 4.6538143974336714e-21,
+      "icosaToTen": 5.371254471653713e+24,
+      "icosaRate": 0.49825990263134623,
+      "dodecaRate": 0.3920632910828988,
+      "tenRate": 0.15953442973060633
+    },
+    {
+      "m": 52,
+      "ten": 3.784299881239989e-42,
+      "icosa": 2.15488605180601e-16,
+      "dodeca": 8.3547953484977485e-22,
+      "icosaToTen": 5.69427931039103e+25,
+      "icosaRate": 0.49971190752126776,
+      "dodecaRate": 0.39323540425004183,
+      "tenRate": 0.1597433540767292
+    },
+    {
+      "m": 54,
+      "ten": 1.0317278482804496e-43,
+      "icosa": 6.236468708816231e-17,
+      "dodeca": 1.5030055673055332e-22,
+      "icosaToTen": 6.044683895283402e+26,
+      "icosaRate": 0.5010790819997981,
+      "dodecaRate": 0.39433891806251453,
+      "tenRate": 0.1599391966318796
+    },
+    {
+      "m": 56,
+      "ten": 2.8147337130667026e-45,
+      "icosa": 1.8083315933454102e-17,
+      "dodeca": 2.7090694058043307e-23,
+      "icosaToTen": 6.424521030002517e+27,
+      "icosaRate": 0.5023689888999187,
+      "dodecaRate": 0.39537995278292554,
+      "tenRate": 0.1601231915342296
+    },
+    {
+      "m": 58,
+      "ten": 7.683899504061402e-47,
+      "icosa": 5.252746226270931e-18,
+      "dodeca": 4.891675697220384e-24,
+      "icosaToTen": 6.836042329151414e+28,
+      "icosaRate": 0.5035882958794764,
+      "dodecaRate": 0.3963639041597641,
+      "tenRate": 0.16029641959789195
+    },
+    {
+      "m": 60,
+      "ten": 2.0988429200908457e-48,
+      "icosa": 1.5283169640469264e-18,
+      "dodeca": 8.847528830918461e-25,
+      "icosaToTen": 7.281711982432565e+29,
+      "icosaRate": 0.5047429061242106,
+      "dodecaRate": 0.39729554918379445,
+      "tenRate": 0.16045983167254427
+    },
+    {
+      "m": 62,
+      "ten": 5.736085041466917e-50,
+      "icosa": 4.453623981045523e-19,
+      "dodeca": 1.6027538718247664e-25,
+      "icosaToTen": 7.764222372663038e+30,
+      "icosaRate": 0.5058380665526675,
+      "dodecaRate": 0.3981791336502735,
+      "tenRate": 0.16061426782618413
+    },
+    {
+      "m": 64,
+      "ten": 1.56846075352611e-51,
+      "icosa": 1.2997068206838345e-19,
+      "dodeca": 2.907704065763926e-26,
+      "icosaToTen": 8.286511586355728e+31,
+      "icosaRate": 0.5068784579510063,
+      "dodecaRate": 0.39901844510529827,
+      "tenRate": 0.1607604732019057
+    },
+    {
+      "m": 66,
+      "ten": 4.29082276848473e-53,
+      "icosa": 3.798143155783419e-20,
+      "dodeca": 5.2824314469982936e-27,
+      "icosaToTen": 8.851782888074642e+32,
+      "icosaRate": 0.5078682704908496,
+      "dodecaRate": 0.3998168739674883,
+      "tenRate": 0.16089911120626946
+    },
+    {
+      "m": 68,
+      "ten": 1.1743673426816864e-54,
+      "icosa": 1.1113656184042236e-20,
+      "dodeca": 9.609105094774713e-28,
+      "icosaToTen": 9.463526258031007e+33,
+      "icosaRate": 0.5088112673446328,
+      "dodecaRate": 0.40057746501958813,
+      "tenRate": 0.16103077454172393
+    },
+    {
+      "m": 70,
+      "ten": 3.2155296287712846e-56,
+      "icosa": 3.2558980687705403e-21,
+      "dodeca": 1.7501105898261302e-28,
+      "icosaToTen": 1.0125542117970412e+35,
+      "icosaRate": 0.5097108385482064,
+      "dodecaRate": 0.40130296100836543,
+      "tenRate": 0.16115599448560083
+    },
+    {
+      "m": 72,
+      "ten": 8.807970819550973e-58,
+      "icosa": 9.549573243680646e-22,
+      "dodeca": 3.191186737167431e-29,
+      "icosaToTen": 1.0841967394446339e+36,
+      "icosaRate": 0.5105700468251951,
+      "dodecaRate": 0.401995839739457,
+      "tenRate": 0.16127524873419377
+    },
+    {
+      "m": 74,
+      "ten": 2.413595607459538e-59,
+      "icosa": 2.803947412680896e-22,
+      "dodeca": 5.825271495572095e-30,
+      "icosaToTen": 1.161730409193207e+37,
+      "icosaRate": 0.5113916667495252,
+      "dodecaRate": 0.402658345780553,
+      "tenRate": 0.16138896806570718
+    },
+    {
+      "m": 76,
+      "ten": 6.616216029220225e-61,
+      "icosa": 8.24145679386744e-23,
+      "dodeca": 1.0644677481834413e-30,
+      "icosaToTen": 1.2456450571549373e+38,
+      "icosaRate": 0.5121782183580035,
+      "dodecaRate": 0.40329251767244834,
+      "tenRate": 0.16149754202561672
+    },
+    {
+      "m": 78,
+      "ten": 1.8142757629984237e-62,
+      "icosa": 2.4247316159198787e-23,
+      "dodeca": 1.9470552510282188e-31,
+      "icosaToTen": 1.3364735755013145e+39,
+      "icosaRate": 0.5129319961164195,
+      "dodecaRate": 0.40390021137897864,
+      "tenRate": 0.16160132379869224
+    },
+    {
+      "m": 80,
+      "ten": 4.9766592110026204e-64,
+      "icosa": 7.140488986554394e-24,
+      "dodeca": 3.564775855695364e-32,
+      "icosaToTen": 1.4347956498142131e+40,
+      "icosaRate": 0.5136550939773843,
+      "dodecaRate": 0.4044831205732069,
+      "tenRate": 0.16170063440100702
+    },
+    {
+      "m": 82,
+      "ten": 1.3655467347263288e-65,
+      "icosa": 2.1046377626289288e-24,
+      "dodeca": 6.532428363618486e-33,
+      "icosaToTen": 1.5412418404344998e+41,
+      "icosaRate": 0.5143494271362654,
+      "dodecaRate": 0.40504279425057854,
+      "tenRate": 0.1617957663007464
+    },
+    {
+      "m": 84,
+      "ten": 3.748028405498852e-67,
+      "icosa": 6.208601698651755e-25,
+      "dodeca": 1.1980839389110093e-33,
+      "icosaToTen": 1.656498037619704e+42,
+      "icosaRate": 0.5150167509857614,
+      "dodecaRate": 0.4055806520741652,
+      "tenRate": 0.16188698655709405
+    },
+    {
+      "m": 86,
+      "ten": 1.0290129666259769e-68,
+      "icosa": 1.8329914202496018e-25,
+      "dodeca": 2.19914036845464e-34,
+      "icosaToTen": 1.7813103232894957e+43,
+      "icosaRate": 0.5156586776842781,
+      "dodecaRate": 0.4060979977880343,
+      "tenRate": 0.16197453955080904
+    },
+    {
+      "m": 88,
+      "ten": 2.8258878818327015e-70,
+      "icosa": 5.415786644711883e-26,
+      "dodeca": 4.039762868229856e-35,
+      "icosaToTen": 1.916490275332342e+44,
+      "icosaRate": 0.5162766906839966,
+      "dodecaRate": 0.4065960309787348,
+      "tenRate": 0.16205864936747855
+    },
+    {
+      "m": 90,
+      "ten": 7.762469798861434e-72,
+      "icosa": 1.601336004958977e-26,
+      "dodeca": 7.426448382997176e-36,
+      "icosaToTen": 2.0629207538995568e+45,
+      "icosaRate": 0.5168721575080545,
+      "dodecaRate": 0.40707585741919267,
+      "tenRate": 0.16213952188419464
+    },
+    {
+      "m": 92,
+      "ten": 2.132804201981855e-73,
+      "icosa": 4.738157222542381e-27,
+      "dodeca": 1.3662020910277569e-36,
+      "icosaToTen": 2.2215622128555294e+46,
+      "icosaRate": 0.5174463410200063,
+      "dodecaRate": 0.4075384981918715,
+      "tenRate": 0.16221734660206943
+    },
+    {
+      "m": 94,
+      "ten": 5.861429987716091e-75,
+      "icosa": 1.4029095777804316e-27,
+      "dodeca": 2.5150359753678646e-37,
+      "icosaToTen": 2.393459583617881e+47,
+      "icosaRate": 0.5180004093906574,
+      "dodecaRate": 0.40798489775724595,
+      "tenRate": 0.16229229826018027
+    },
+    {
+      "m": 96,
+      "ten": 1.611214840373347e-76,
+      "icosa": 4.156531134889171e-28,
+      "dodeca": 4.6329406078604697e-38,
+      "icosaToTen": 2.579749783043228e+48,
+      "icosaRate": 0.5185354449359129,
+      "dodecaRate": 0.4084159311081704,
+      "tenRate": 0.16236453826092934
+    },
+    {
+      "m": 98,
+      "ten": 4.429927423928986e-78,
+      "icosa": 1.2322595782433866e-28,
+      "dodeca": 8.539669794725301e-39,
+      "icosaToTen": 2.7816699018298413e+49,
+      "icosaRate": 0.5190524519731685,
+      "dodecaRate": 0.40883241012959093,
+      "tenRate": 0.16243421593217194
+    },
+    {
+      "m": 100,
+      "ten": 1.2182300415804714e-79,
+      "icosa": 3.6553798075976097e-29,
+      "dodeca": 1.5750213976063288e-39,
+      "icosaToTen": 3.000566135157282e+50,
+      "icosaRate": 0.5195523638220213,
+      "dodecaRate": 0.4092350892654387,
+      "tenRate": 0.16250146964763
+    }
+  ],
+  "fixedStrength": [
+    {
+      "eta": 5,
+      "cases": [
+        {
+          "name": "ten",
+          "eta": 5,
+          "g": 2.0849270462974645,
+          "z": 0.052922036417847734,
+          "rhoOrUpper": 0.21076836368153978
+        },
+        {
+          "name": "icosa",
+          "eta": 5,
+          "g": 3.202358049172632,
+          "z": 0.009508684736403473,
+          "rhoOrUpper": 0.5527707983925666
+        },
+        {
+          "name": "dodeca",
+          "eta": 5,
+          "g": 2.17349147685313,
+          "z": 0.0448093076907809,
+          "rhoOrUpper": 0.4358898943540674
+        }
+      ],
+      "guaranteedIcoTenExponentialRatioBase": 2.622645964210146
+    },
+    {
+      "eta": 6,
+      "cases": [
+        {
+          "name": "ten",
+          "eta": 6,
+          "g": 3.4374635690886204,
+          "z": 0.007162218788067757,
+          "rhoOrUpper": 0.17263518232338979
+        },
+        {
+          "name": "icosa",
+          "eta": 6,
+          "g": 5.279795832068686,
+          "z": 0.0012868605420088193,
+          "rhoOrUpper": 0.5527707983925666
+        },
+        {
+          "name": "dodeca",
+          "eta": 6,
+          "g": 3.583481629573191,
+          "z": 0.006064280347968361,
+          "rhoOrUpper": 0.4358898943540674
+        }
+      ],
+      "guaranteedIcoTenExponentialRatioBase": 3.2019591311178144
+    },
+    {
+      "eta": 8,
+      "cases": [
+        {
+          "name": "ten",
+          "eta": 8,
+          "g": 9.343994755843571,
+          "z": 0.00013118061296435636,
+          "rhoOrUpper": 0.16677598384413694
+        },
+        {
+          "name": "icosa",
+          "eta": 8,
+          "g": 14.351973068286112,
+          "z": 0.00002356967298759429,
+          "rhoOrUpper": 0.5527707983925666
+        },
+        {
+          "name": "dodeca",
+          "eta": 8,
+          "g": 9.740912996285612,
+          "z": 0.00011107116897343576,
+          "rhoOrUpper": 0.4358898943540674
+        }
+      ],
+      "guaranteedIcoTenExponentialRatioBase": 3.3144508318965578
+    }
+  ],
+  "generalDet": [
+    {
+      "name": "anti",
+      "N": 1,
+      "strengths": [
+        0.15,
+        0.35,
+        0.7
+      ],
+      "history": 8,
+      "det": 0.8709587746270633,
+      "target": 0.8709587746270634,
+      "maxMomentResidual": 1.6473878911108001e-16
+    },
+    {
+      "name": "anti",
+      "N": 1,
+      "strengths": [
+        0.2,
+        1,
+        1.4
+      ],
+      "history": 8,
+      "det": 0.6476838071828516,
+      "target": 0.6476838071828515,
+      "maxMomentResidual": 1.3116957047896306e-16
+    },
+    {
+      "name": "anti",
+      "N": 1,
+      "strengths": [
+        1.1,
+        0.25,
+        2,
+        0.05
+      ],
+      "history": 16,
+      "det": 0.5771298163364024,
+      "target": 0.5771298163364025,
+      "maxMomentResidual": 0
+    },
+    {
+      "name": "anti",
+      "N": 1,
+      "strengths": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "history": 16,
+      "det": 0.6562713402840638,
+      "target": 0.6562713402840636,
+      "maxMomentResidual": 1.387968320579202e-16
+    },
+    {
+      "name": "tetra",
+      "N": 2,
+      "strengths": [
+        0.15,
+        0.35,
+        0.7
+      ],
+      "history": 64,
+      "det": 0.7188333021195285,
+      "target": 0.7188333021195286,
+      "maxMomentResidual": 1.6473878911108001e-16
+    },
+    {
+      "name": "tetra",
+      "N": 2,
+      "strengths": [
+        0.2,
+        1,
+        1.4
+      ],
+      "history": 64,
+      "det": 0.4321481454647631,
+      "target": 0.4321481454647629,
+      "maxMomentResidual": 2.623391409579261e-16
+    },
+    {
+      "name": "tetra",
+      "N": 2,
+      "strengths": [
+        1.1,
+        0.25,
+        2,
+        0.05
+      ],
+      "history": 256,
+      "det": 0.37884301726982644,
+      "target": 0.3788430172698265,
+      "maxMomentResidual": 2.740201535417073e-16
+    },
+    {
+      "name": "tetra",
+      "N": 2,
+      "strengths": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "history": 256,
+      "det": 0.4261360640696315,
+      "target": 0.4261360640696316,
+      "maxMomentResidual": 6.683928547095848e-16
+    },
+    {
+      "name": "octa",
+      "N": 3,
+      "strengths": [
+        0.15,
+        0.35,
+        0.7
+      ],
+      "history": 216,
+      "det": 0.5814709821668836,
+      "target": 0.5814709821668836,
+      "maxMomentResidual": 2.886579864025407e-15
+    },
+    {
+      "name": "octa",
+      "N": 3,
+      "strengths": [
+        0.2,
+        1,
+        1.4
+      ],
+      "history": 216,
+      "det": 0.3162187833397769,
+      "target": 0.316218783339777,
+      "maxMomentResidual": 2.886579864025407e-15
+    },
+    {
+      "name": "octa",
+      "N": 3,
+      "strengths": [
+        1.1,
+        0.25,
+        2,
+        0.05
+      ],
+      "history": 1296,
+      "det": 0.2798090323135965,
+      "target": 0.2798090323135964,
+      "maxMomentResidual": 3.175237850427948e-14
+    },
+    {
+      "name": "octa",
+      "N": 3,
+      "strengths": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "history": 1296,
+      "det": 0.30360169744534954,
+      "target": 0.30360169744535037,
+      "maxMomentResidual": 3.175237850427948e-14
+    },
+    {
+      "name": "ten",
+      "N": 4,
+      "strengths": [
+        0.15,
+        0.35,
+        0.7
+      ],
+      "history": 1000,
+      "det": 0.47193763168956016,
+      "target": 0.47193763168955977,
+      "maxMomentResidual": 2.8637181650013666e-15
+    },
+    {
+      "name": "ten",
+      "N": 4,
+      "strengths": [
+        0.2,
+        1,
+        1.4
+      ],
+      "history": 1000,
+      "det": 0.24850745908821956,
+      "target": 0.2485074590882195,
+      "maxMomentResidual": 2.3038969985950975e-15
+    },
+    {
+      "name": "ten",
+      "N": 4,
+      "strengths": [
+        1.1,
+        0.25,
+        2,
+        0.05
+      ],
+      "history": 10000,
+      "det": 0.22180252521499286,
+      "target": 0.22180252521499405,
+      "maxMomentResidual": 7.838174553853605e-14
+    },
+    {
+      "name": "ten",
+      "N": 4,
+      "strengths": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "history": 10000,
+      "det": 0.23507269445586468,
+      "target": 0.23507269445586335,
+      "maxMomentResidual": 7.838174553853605e-14
+    },
+    {
+      "name": "icosa",
+      "N": 5,
+      "strengths": [
+        0.15,
+        0.35,
+        0.7
+      ],
+      "history": 1728,
+      "det": 0.3890594733781754,
+      "target": 0.38905947337817326,
+      "maxMomentResidual": 1.9095836023552692e-14
+    },
+    {
+      "name": "icosa",
+      "N": 5,
+      "strengths": [
+        0.2,
+        1,
+        1.4
+      ],
+      "history": 1728,
+      "det": 0.20467834071345303,
+      "target": 0.20467834071345314,
+      "maxMomentResidual": 1.9095836023552692e-14
+    },
+    {
+      "name": "icosa",
+      "N": 5,
+      "strengths": [
+        1.1,
+        0.25,
+        2,
+        0.05
+      ],
+      "history": 20736,
+      "det": 0.18374315303559113,
+      "target": 0.1837431530355907,
+      "maxMomentResidual": 3.304023721284466e-13
+    },
+    {
+      "name": "icosa",
+      "N": 5,
+      "strengths": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "history": 20736,
+      "det": 0.19217703811387324,
+      "target": 0.19217703811387407,
+      "maxMomentResidual": 3.304023721284466e-13
+    },
+    {
+      "name": "tetra",
+      "N": 1,
+      "strengths": [
+        0.15,
+        0.35,
+        0.7
+      ],
+      "history": 64,
+      "det": 0.8709587746270634,
+      "target": 0.8709587746270634,
+      "maxMomentResidual": 1.6473878911108001e-16
+    },
+    {
+      "name": "tetra",
+      "N": 1,
+      "strengths": [
+        0.2,
+        1,
+        1.4
+      ],
+      "history": 64,
+      "det": 0.6476838071828517,
+      "target": 0.6476838071828515,
+      "maxMomentResidual": 2.623391409579261e-16
+    },
+    {
+      "name": "tetra",
+      "N": 1,
+      "strengths": [
+        1.1,
+        0.25,
+        2,
+        0.05
+      ],
+      "history": 256,
+      "det": 0.5771298163364028,
+      "target": 0.5771298163364025,
+      "maxMomentResidual": 2.740201535417073e-16
+    },
+    {
+      "name": "tetra",
+      "N": 1,
+      "strengths": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "history": 256,
+      "det": 0.6562713402840632,
+      "target": 0.6562713402840636,
+      "maxMomentResidual": 2.775936641158404e-16
+    },
+    {
+      "name": "icosa",
+      "N": 2,
+      "strengths": [
+        0.15,
+        0.35,
+        0.7
+      ],
+      "history": 1728,
+      "det": 0.7188333021195279,
+      "target": 0.7188333021195286,
+      "maxMomentResidual": 1.9095836023552692e-14
+    },
+    {
+      "name": "icosa",
+      "N": 2,
+      "strengths": [
+        0.2,
+        1,
+        1.4
+      ],
+      "history": 1728,
+      "det": 0.432148145464762,
+      "target": 0.4321481454647629,
+      "maxMomentResidual": 1.9095836023552692e-14
+    },
+    {
+      "name": "icosa",
+      "N": 2,
+      "strengths": [
+        1.1,
+        0.25,
+        2,
+        0.05
+      ],
+      "history": 20736,
+      "det": 0.37884301726982966,
+      "target": 0.3788430172698265,
+      "maxMomentResidual": 3.304023721284466e-13
+    },
+    {
+      "name": "icosa",
+      "N": 2,
+      "strengths": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "history": 20736,
+      "det": 0.42613606406963384,
+      "target": 0.4261360640696316,
+      "maxMomentResidual": 3.304023721284466e-13
+    }
+  ],
+  "coherent": [
+    {
+      "eta": 0.05,
+      "name": "ten",
+      "originalLabels": 10,
+      "correctionLabels": 11,
+      "wi": 0.0008312548499896246,
+      "wr": 0.9991687451500102,
+      "theta": 0.04997917967805245,
+      "choiResidual": 1.1102230246251565e-16,
+      "unitResidual": 3.3306690738754696e-16,
+      "measurementResidual": 5.335706598779004e-10,
+      "frameResidual": 3.3801045829842624e-10
+    },
+    {
+      "eta": 0.05,
+      "name": "icosa",
+      "originalLabels": 12,
+      "correctionLabels": 11,
+      "wi": 0.0008312548499896246,
+      "wr": 0.9991687451500102,
+      "theta": 0.04997917967805245,
+      "choiResidual": 1.1102230246251565e-16,
+      "unitResidual": 3.3306690738754696e-16,
+      "measurementResidual": 5.335664132744e-10,
+      "frameResidual": 2.9607866077525363e-10
+    },
+    {
+      "eta": 0.05,
+      "name": "dodeca",
+      "originalLabels": 20,
+      "correctionLabels": 11,
+      "wi": 0.0008312548499896246,
+      "wr": 0.9991687451500102,
+      "theta": 0.04997917967805245,
+      "choiResidual": 5.551115123125783e-17,
+      "unitResidual": 3.3306690738754696e-16,
+      "measurementResidual": 5.335620001378771e-10,
+      "frameResidual": 1.8930929695268355e-10
+    },
+    {
+      "eta": 0.2,
+      "name": "ten",
+      "originalLabels": 10,
+      "correctionLabels": 11,
+      "wi": 0.012819206331488928,
+      "wr": 0.9871807936685112,
+      "theta": 0.19867984700793967,
+      "choiResidual": 5.551115123125783e-17,
+      "unitResidual": 2.220446049250313e-16,
+      "measurementResidual": 1.0620948565303225e-12,
+      "frameResidual": 1.454676660152711e-12
+    },
+    {
+      "eta": 0.2,
+      "name": "icosa",
+      "originalLabels": 12,
+      "correctionLabels": 11,
+      "wi": 0.012819206331488928,
+      "wr": 0.9871807936685112,
+      "theta": 0.19867984700793967,
+      "choiResidual": 2.220446049250313e-16,
+      "unitResidual": 2.220446049250313e-16,
+      "measurementResidual": 1.0631218128110955e-12,
+      "frameResidual": 5.589279101620905e-13
+    },
+    {
+      "eta": 0.2,
+      "name": "dodeca",
+      "originalLabels": 20,
+      "correctionLabels": 11,
+      "wi": 0.012819206331488928,
+      "wr": 0.9871807936685112,
+      "theta": 0.19867984700793967,
+      "choiResidual": 1.1102230246251565e-16,
+      "unitResidual": 2.220446049250313e-16,
+      "measurementResidual": 1.0572653863519597e-12,
+      "frameResidual": 4.2099699386798805e-13
+    },
+    {
+      "eta": 0.6,
+      "name": "ten",
+      "originalLabels": 10,
+      "correctionLabels": 11,
+      "wi": 0.08770839526973222,
+      "wr": 0.9122916047302677,
+      "theta": 0.5669355635975817,
+      "choiResidual": 5.551115123125783e-17,
+      "unitResidual": 3.3306690738754696e-16,
+      "measurementResidual": 7.716054896153067e-15,
+      "frameResidual": 1.1656451646226335e-14
+    },
+    {
+      "eta": 0.6,
+      "name": "icosa",
+      "originalLabels": 12,
+      "correctionLabels": 11,
+      "wi": 0.08770839526973222,
+      "wr": 0.9122916047302677,
+      "theta": 0.5669355635975817,
+      "choiResidual": 5.551115123125783e-17,
+      "unitResidual": 3.3306690738754696e-16,
+      "measurementResidual": 7.605030884235453e-15,
+      "frameResidual": 1.0325074129013956e-14
+    },
+    {
+      "eta": 0.6,
+      "name": "dodeca",
+      "originalLabels": 20,
+      "correctionLabels": 11,
+      "wi": 0.08770839526973222,
+      "wr": 0.9122916047302677,
+      "theta": 0.5669355635975817,
+      "choiResidual": 1.1102230246251565e-16,
+      "unitResidual": 3.3306690738754696e-16,
+      "measurementResidual": 7.632784526345776e-15,
+      "frameResidual": 3.2635234311179465e-15
+    },
+    {
+      "eta": 1,
+      "name": "ten",
+      "originalLabels": 10,
+      "correctionLabels": 11,
+      "wi": 0.1620171791303512,
+      "wr": 0.8379828208696487,
+      "theta": 0.8657694832396585,
+      "choiResidual": 8.326672684688674e-17,
+      "unitResidual": 4.440892098500626e-16,
+      "measurementResidual": 3.913536161803677e-15,
+      "frameResidual": 3.5865155102923934e-15
+    },
+    {
+      "eta": 1,
+      "name": "icosa",
+      "originalLabels": 12,
+      "correctionLabels": 11,
+      "wi": 0.1620171791303512,
+      "wr": 0.8379828208696487,
+      "theta": 0.8657694832396585,
+      "choiResidual": 1.1102230246251565e-16,
+      "unitResidual": 4.440892098500626e-16,
+      "measurementResidual": 3.83026943495679e-15,
+      "frameResidual": 1.706967900361178e-15
+    },
+    {
+      "eta": 1,
+      "name": "dodeca",
+      "originalLabels": 20,
+      "correctionLabels": 11,
+      "wi": 0.1620171791303512,
+      "wr": 0.8379828208696487,
+      "theta": 0.8657694832396585,
+      "choiResidual": 5.551115123125783e-17,
+      "unitResidual": 4.440892098500626e-16,
+      "measurementResidual": 3.969047313034935e-15,
+      "frameResidual": 1.5237096982962237e-15
+    },
+    {
+      "eta": 2,
+      "name": "ten",
+      "originalLabels": 10,
+      "correctionLabels": 11,
+      "wi": 0.23651478494835135,
+      "wr": 0.7634852150516487,
+      "theta": 1.301760336046015,
+      "choiResidual": 1.942890293094024e-16,
+      "unitResidual": 4.440892098500626e-16,
+      "measurementResidual": 3.194906681775283e-16,
+      "frameResidual": 3.9160205798978334e-16
+    },
+    {
+      "eta": 2,
+      "name": "icosa",
+      "originalLabels": 12,
+      "correctionLabels": 11,
+      "wi": 0.23651478494835135,
+      "wr": 0.7634852150516487,
+      "theta": 1.301760336046015,
+      "choiResidual": 1.1102230246251565e-16,
+      "unitResidual": 4.440892098500626e-16,
+      "measurementResidual": 2.498965354837e-16,
+      "frameResidual": 3.3306690738754696e-16
+    },
+    {
+      "eta": 2,
+      "name": "dodeca",
+      "originalLabels": 20,
+      "correctionLabels": 11,
+      "wi": 0.23651478494835135,
+      "wr": 0.7634852150516487,
+      "theta": 1.301760336046015,
+      "choiResidual": 1.3877787807814457e-16,
+      "unitResidual": 4.440892098500626e-16,
+      "measurementResidual": 3.330849769336005e-16,
+      "frameResidual": 2.040568725888929e-16
+    },
+    {
+      "eta": 5,
+      "name": "ten",
+      "originalLabels": 10,
+      "correctionLabels": 11,
+      "wi": 0.24996595159854335,
+      "wr": 0.7500340484014566,
+      "theta": 1.557320636726051,
+      "choiResidual": 5.551115123125783e-17,
+      "unitResidual": 2.220446049250313e-16,
+      "measurementResidual": 4.996003610813204e-16,
+      "frameResidual": 3.337167946540778e-16
+    },
+    {
+      "eta": 5,
+      "name": "icosa",
+      "originalLabels": 12,
+      "correctionLabels": 11,
+      "wi": 0.24996595159854335,
+      "wr": 0.7500340484014566,
+      "theta": 1.557320636726051,
+      "choiResidual": 2.7755575615628914e-17,
+      "unitResidual": 2.220446049250313e-16,
+      "measurementResidual": 4.440892098500626e-16,
+      "frameResidual": 2.086288971910448e-16
+    },
+    {
+      "eta": 5,
+      "name": "dodeca",
+      "originalLabels": 20,
+      "correctionLabels": 11,
+      "wi": 0.24996595159854335,
+      "wr": 0.7500340484014566,
+      "theta": 1.557320636726051,
+      "choiResidual": 5.551115123125783e-17,
+      "unitResidual": 2.220446049250313e-16,
+      "measurementResidual": 3.885780586188048e-16,
+      "frameResidual": 2.220446049250313e-16
+    },
+    {
+      "eta": 8,
+      "name": "ten",
+      "originalLabels": 10,
+      "correctionLabels": 11,
+      "wi": 0.24999991559862847,
+      "wr": 0.7500000844013713,
+      "theta": 1.5701254015642592,
+      "choiResidual": 1.1102230246251565e-16,
+      "unitResidual": 6.661338147750939e-16,
+      "measurementResidual": 1.1102230246251565e-16,
+      "frameResidual": 6.662783593823664e-16
+    },
+    {
+      "eta": 8,
+      "name": "icosa",
+      "originalLabels": 12,
+      "correctionLabels": 11,
+      "wi": 0.24999991559862847,
+      "wr": 0.7500000844013713,
+      "theta": 1.5701254015642592,
+      "choiResidual": 6.938893903907228e-17,
+      "unitResidual": 6.661338147750939e-16,
+      "measurementResidual": 1.1102230246251565e-16,
+      "frameResidual": 6.661338147750939e-16
+    },
+    {
+      "eta": 8,
+      "name": "dodeca",
+      "originalLabels": 20,
+      "correctionLabels": 11,
+      "wi": 0.24999991559862847,
+      "wr": 0.7500000844013713,
+      "theta": 1.5701254015642592,
+      "choiResidual": 1.5265566588595902e-16,
+      "unitResidual": 6.661338147750939e-16,
+      "measurementResidual": 1.1103585416259206e-16,
+      "frameResidual": 4.440892098500626e-16
+    }
+  ]
+}

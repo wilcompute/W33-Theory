@@ -3704,10 +3704,10 @@
  },
  {
   "id": "L530",
-  "claim": "In 3+1 the part of the massive wave inside the light cone is on average exactly a function of the number of events between, and two spin steps on its smooth part approach Dirac's law as events are added",
+  "claim": "In 3+1 the interior massive wave is approximated by a count-only table at large mean count; two spin steps approach Dirac's law as events are added (fractional finite-density bias corrected by L534-L537)",
   "status": "computed",
   "evidence": "analysis/toe_pass13138_electron4.py",
-  "kill": "a ratio of double step to exact value that does not approach one"
+  "kill": "failure of interior wave convergence or ratio of double step to exact value approaching one"
  },
  {
   "id": "L531",
@@ -3729,5 +3729,152 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13138_unseen.py",
   "kill": "deeds failing while liars act on the truth"
+ },
+ {
+  "id": "L534",
+  "claim": "Fractional Poisson gamma ratio has exact incomplete-gamma bias; fixed exposure cannot be exactly unbiased",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/poisson_fractional.md",
+  "kill": "fractional branch admitting an entire count expectation"
+ },
+ {
+  "id": "L535",
+  "claim": "Interior Bessel count approximation has a quantified vanishing scalar boundary contact correction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/poisson_fractional.py",
+  "kill": "failed expectation or moment identity"
+ },
+ {
+  "id": "L536",
+  "claim": "Randomized independent Poisson exposures give exactly unbiased half power at finite mean exposure",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/poisson_fractional.py",
+  "kill": "failed Laplace identity or positive-mean variance bound"
+ },
+ {
+  "id": "L537",
+  "claim": "Entire Bessel interior is unbiased under independent count and randomized half-power estimator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/poisson_fractional.py",
+  "kill": "failed mean factorization or factorial integrability"
+ },
+ {
+  "id": "L538",
+  "claim": "Flat local reciprocal clock constraints compensate original scalar W33-related shift brackets",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/gravity.mjs",
+  "kill": "nonzero compensated bracket or changed invariant matter"
+ },
+ {
+  "id": "L539",
+  "claim": "Supplied embedding frame gives exact finite local constraints and second-order continuum HDA",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/gravity.mjs",
+  "kill": "failed local projection or nonconvergent sampled stencil"
+ },
+ {
+  "id": "L540",
+  "claim": "Flat independent clocks with fixed support force constant-depth transport, not persistent wave propagation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/gravity.md",
+  "kill": "counterexample under fixed-support flat-clock assumptions"
+ },
+ {
+  "id": "L541",
+  "claim": "Pure compact Wilson transverse spectral weight concentrates on two poles along polynomial weak/refinement limit",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/photon.md",
+  "kill": "failure of global barrier or relative pole estimate"
+ },
+ {
+  "id": "L542",
+  "claim": "Native compact triangulated weak sequence recovers acoustic metric and normalized static Coulomb coefficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/photon.md",
+  "kill": "failed native curl estimate or twist comparison"
+ },
+ {
+  "id": "L543",
+  "claim": "Finite common-mode work reservoir recharges coherent anchors with tail-size-independent state bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/prep.md",
+  "kill": "anchor-dependent forward annihilation or failed reverse leakage bound"
+ },
+ {
+  "id": "L544",
+  "claim": "Recharging coherence equals condensate fraction; unbiased local work injection cannot create preferred mode",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/work_replenishment.py",
+  "kill": "failed invariant fraction or recharge fidelity identity"
+ },
+ {
+  "id": "L545",
+  "claim": "Retained boost inverses follow free-return law with fixed-strength exponential discrimination",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/records.mjs",
+  "kill": "nonempty reduced word violating strong expansion bound"
+ },
+ {
+  "id": "L546",
+  "claim": "Optimal classical-record deterministic fidelity is identical across complete directional designs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/records.mjs",
+  "kill": "different exact character moments at equal strengths"
+ },
+ {
+  "id": "L547",
+  "claim": "Covariant spin-one boost channel has deterministic coherent recovery using eleven physical spin rotations",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/records.mjs",
+  "kill": "failed multipole equality or environment measurement frame"
+ },
+ {
+  "id": "L548",
+  "claim": "Reciprocal reflection twist has zero full winding and nonisolated same-quasiphase Fermi shell",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/chiral.py",
+  "kill": "nonhomotopic reflection product or failed radial shell identity"
+ },
+ {
+  "id": "L549",
+  "claim": "Icosahedral local isotropic second design masks form the 63-element dodecahedral face lattice",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/chiral.py",
+  "kill": "missing-port mask outside enumeration or valid bounded-window exact design everywhere"
+ },
+ {
+  "id": "L550",
+  "claim": "Quantum reciprocal Z3 plaquette preserves Gauss and exhibits reciprocal electric response",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/chiral.py",
+  "kill": "Gauss violation or failed unitary checks"
+ },
+ {
+  "id": "L551",
+  "claim": "General deterministic Stinespring chart has exact nine canonical pairs for qutrit plus binary environment",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/novel.py",
+  "kill": "failed curvature rank or dilation"
+ },
+ {
+  "id": "L552",
+  "claim": "Output-only qutrit has at most five commuting independent readouts; retained block has six",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/novel.py",
+  "kill": "failed Poisson rank or nested moment brackets"
+ },
+ {
+  "id": "L553",
+  "claim": "Forgotten-input-frame Grassmann curvature is fractional; determinant restores integral periods",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/novel.py",
+  "kill": "failed embedded sphere flux or frame equivalence"
+ },
+ {
+  "id": "L554",
+  "claim": "Antisymmetric projection of d causal records heralds determinant with probability d to negative d",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_constraints_20261229/novel.py",
+  "kill": "failed contraction, normalization or success rate"
  }
 ]

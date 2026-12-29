@@ -1,0 +1,1167 @@
+{
+  "determinant_cases": [
+    {
+      "d": 2,
+      "r": 2,
+      "determinant_dimension": 6,
+      "antisym_success": 0.24999999999999994,
+      "overlap_residual": 3.3395116535531564e-16
+    },
+    {
+      "d": 2,
+      "r": 2,
+      "determinant_dimension": 6,
+      "antisym_success": 0.24999999999999992,
+      "overlap_residual": 1.1333289307518334e-16
+    },
+    {
+      "d": 2,
+      "r": 2,
+      "determinant_dimension": 6,
+      "antisym_success": 0.24999999999999994,
+      "overlap_residual": 1.1123893155135927e-16
+    },
+    {
+      "d": 2,
+      "r": 3,
+      "determinant_dimension": 15,
+      "antisym_success": 0.25000000000000006,
+      "overlap_residual": 1.1631705747361534e-16
+    },
+    {
+      "d": 2,
+      "r": 3,
+      "determinant_dimension": 15,
+      "antisym_success": 0.2500000000000002,
+      "overlap_residual": 1.1188630228279524e-16
+    },
+    {
+      "d": 2,
+      "r": 3,
+      "determinant_dimension": 15,
+      "antisym_success": 0.24999999999999958,
+      "overlap_residual": 1.179739509965479e-16
+    },
+    {
+      "d": 3,
+      "r": 2,
+      "determinant_dimension": 20,
+      "antisym_success": 0.03703703703703705,
+      "overlap_residual": 1.3877787807814457e-17
+    },
+    {
+      "d": 3,
+      "r": 2,
+      "determinant_dimension": 20,
+      "antisym_success": 0.03703703703703708,
+      "overlap_residual": 2.7755575615628914e-17
+    },
+    {
+      "d": 3,
+      "r": 2,
+      "determinant_dimension": 20,
+      "antisym_success": 0.037037037037037104,
+      "overlap_residual": 2.2591401799415137e-16
+    },
+    {
+      "d": 3,
+      "r": 3,
+      "determinant_dimension": 84,
+      "antisym_success": 0.037037037037037146,
+      "overlap_residual": 4.441434166503682e-16
+    },
+    {
+      "d": 3,
+      "r": 3,
+      "determinant_dimension": 84,
+      "antisym_success": 0.037037037037037014,
+      "overlap_residual": 2.7894008272968645e-16
+    },
+    {
+      "d": 3,
+      "r": 3,
+      "determinant_dimension": 84,
+      "antisym_success": 0.03703703703703699,
+      "overlap_residual": 3.3335590258932494e-16
+    },
+    {
+      "d": 4,
+      "r": 2,
+      "determinant_dimension": 70,
+      "antisym_success": 0.0039062500000000035,
+      "overlap_residual": 1.1150912609939193e-16
+    },
+    {
+      "d": 4,
+      "r": 2,
+      "determinant_dimension": 70,
+      "antisym_success": 0.003906250000000008,
+      "overlap_residual": 5.561946577567963e-17
+    },
+    {
+      "d": 4,
+      "r": 2,
+      "determinant_dimension": 70,
+      "antisym_success": 0.003906250000000003,
+      "overlap_residual": 2.2215299868541707e-16
+    },
+    {
+      "d": 4,
+      "r": 3,
+      "determinant_dimension": 495,
+      "antisym_success": 0.003906249999999982,
+      "overlap_residual": 1.1168440202394181e-16
+    },
+    {
+      "d": 4,
+      "r": 3,
+      "determinant_dimension": 495,
+      "antisym_success": 0.003906249999999994,
+      "overlap_residual": 5.721958498152797e-17
+    },
+    {
+      "d": 4,
+      "r": 3,
+      "determinant_dimension": 495,
+      "antisym_success": 0.003906249999999993,
+      "overlap_residual": 3.122502256758253e-17
+    }
+  ],
+  "chart_checks": 36,
+  "ranks": [
+    {
+      "d": 2,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 2,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 2,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 2,
+      "r": 2,
+      "rank": 8,
+      "canonical_pairs": 4
+    },
+    {
+      "d": 2,
+      "r": 2,
+      "rank": 8,
+      "canonical_pairs": 4
+    },
+    {
+      "d": 2,
+      "r": 2,
+      "rank": 8,
+      "canonical_pairs": 4
+    },
+    {
+      "d": 2,
+      "r": 3,
+      "rank": 16,
+      "canonical_pairs": 8
+    },
+    {
+      "d": 2,
+      "r": 3,
+      "rank": 16,
+      "canonical_pairs": 8
+    },
+    {
+      "d": 2,
+      "r": 3,
+      "rank": 16,
+      "canonical_pairs": 8
+    },
+    {
+      "d": 3,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 3,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 3,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 3,
+      "r": 2,
+      "rank": 18,
+      "canonical_pairs": 9
+    },
+    {
+      "d": 3,
+      "r": 2,
+      "rank": 18,
+      "canonical_pairs": 9
+    },
+    {
+      "d": 3,
+      "r": 2,
+      "rank": 18,
+      "canonical_pairs": 9
+    },
+    {
+      "d": 3,
+      "r": 3,
+      "rank": 36,
+      "canonical_pairs": 18
+    },
+    {
+      "d": 3,
+      "r": 3,
+      "rank": 36,
+      "canonical_pairs": 18
+    },
+    {
+      "d": 3,
+      "r": 3,
+      "rank": 36,
+      "canonical_pairs": 18
+    },
+    {
+      "d": 4,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 4,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 4,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 4,
+      "r": 2,
+      "rank": 32,
+      "canonical_pairs": 16
+    },
+    {
+      "d": 4,
+      "r": 2,
+      "rank": 32,
+      "canonical_pairs": 16
+    },
+    {
+      "d": 4,
+      "r": 2,
+      "rank": 32,
+      "canonical_pairs": 16
+    },
+    {
+      "d": 4,
+      "r": 3,
+      "rank": 64,
+      "canonical_pairs": 32
+    },
+    {
+      "d": 4,
+      "r": 3,
+      "rank": 64,
+      "canonical_pairs": 32
+    },
+    {
+      "d": 4,
+      "r": 3,
+      "rank": 64,
+      "canonical_pairs": 32
+    },
+    {
+      "d": 5,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 5,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 5,
+      "r": 1,
+      "rank": 0,
+      "canonical_pairs": 0
+    },
+    {
+      "d": 5,
+      "r": 2,
+      "rank": 50,
+      "canonical_pairs": 25
+    },
+    {
+      "d": 5,
+      "r": 2,
+      "rank": 50,
+      "canonical_pairs": 25
+    },
+    {
+      "d": 5,
+      "r": 2,
+      "rank": 50,
+      "canonical_pairs": 25
+    },
+    {
+      "d": 5,
+      "r": 3,
+      "rank": 100,
+      "canonical_pairs": 50
+    },
+    {
+      "d": 5,
+      "r": 3,
+      "rank": 100,
+      "canonical_pairs": 50
+    },
+    {
+      "d": 5,
+      "r": 3,
+      "rank": 100,
+      "canonical_pairs": 50
+    }
+  ],
+  "max_exact_form_residual": 2.5724106924796363e-17,
+  "unitary_dilation_residual": 2.1094237467877974e-15,
+  "projector_chart_reconstruction": 5.881301029635769e-16,
+  "hidden_frames_per_d": "d^2 orthogonal lifts",
+  "hidden_frame_projector_residual": 5.551115123125783e-16,
+  "output_moment_checks": 40,
+  "max_moment_bracket_residual": 1.817990202823694e-15,
+  "full_output_rank": 8,
+  "output_lie_poisson_rank": 6,
+  "max_commuting_output_functions": 5,
+  "metric": [
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.5066436754969927
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.6178697723732756
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.2527495165844094
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.16760414005435773
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.2434240156224734
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.5447697983345975
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.06447415822052181
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 2.156443457191917
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.19329018826771124
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.7828732105918105
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.749884589438611
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 2.008515490579917
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.593873595145859
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.32654774592796
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.4574386866474027
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.8921228657254008
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.9247472654598426
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.384202795951661
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.5693696305726175
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 6.95394366183673
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.2670376271597164
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.0862348937015944
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.1320443822933617
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.2849081627054915
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.8464214213630101
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.5102676070027867
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.0149493496422584
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.5658240951333373
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 3.7578779045800728
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.5972032084637413
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.1424381330897577
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 2.302241763399346
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.9660429712690952
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.5450995885630124
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.7020811137762388
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 0.5191682466167934
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.9729432158494469
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.718228670049048
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.9266585822992184
+    },
+    {
+      "jacobian": 6,
+      "poisson_rank": 6,
+      "poisson_norm": 1.8597440321567973
+    }
+  ],
+  "gt_max_bracket_residual": 1.1272087873207823e-15,
+  "exact_rational_output_rank": 8,
+  "exact_rational_gt_rank": 6,
+  "exact_rational_gt_bracket_zero": true,
+  "embedded_spheres": [
+    {
+      "d": 2,
+      "theta": 0.2,
+      "n": 64,
+      "choi_phase": -0.03126182027093357,
+      "det_phase": -0.0625251260254649,
+      "exact_choi": -0.03131134630742965,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 0.2,
+      "n": 256,
+      "choi_phase": -0.031308249614532574,
+      "det_phase": -0.06261659227349979,
+      "exact_choi": -0.03131134630742965,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 0.2,
+      "n": 1024,
+      "choi_phase": -0.03131115275898356,
+      "det_phase": -0.0626223113340329,
+      "exact_choi": -0.03131134630742965,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 1.1,
+      "n": 64,
+      "choi_phase": -0.8574238503000337,
+      "det_phase": -1.7156687390098864,
+      "exact_choi": -0.8582892054111879,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 1.1,
+      "n": 256,
+      "choi_phase": -0.8582351308561131,
+      "det_phase": -1.71652159184909,
+      "exact_choi": -0.8582892054111879,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 1.1,
+      "n": 1024,
+      "choi_phase": -0.858285825791126,
+      "det_phase": -1.7165748597752009,
+      "exact_choi": -0.8582892054111879,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 2.4,
+      "n": 64,
+      "choi_phase": -2.7287657557842335,
+      "det_phase": -5.459032412574069,
+      "exact_choi": -2.7290916665687255,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 2.4,
+      "n": 256,
+      "choi_phase": -2.729071315075398,
+      "det_phase": -5.458236391769558,
+      "exact_choi": -2.7290916665687255,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 2.4,
+      "n": 1024,
+      "choi_phase": -2.7290903946703686,
+      "det_phase": -5.458186649267431,
+      "exact_choi": -2.7290916665687255,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 2,
+      "theta": 3.141592653589793,
+      "n": 64,
+      "choi_phase": -3.1415926535897927,
+      "det_phase": -6.283185307179585,
+      "exact_choi": -3.141592653589793,
+      "projector_closed": true,
+      "south_projector_variation": 6.009057030667717e-18
+    },
+    {
+      "d": 2,
+      "theta": 3.141592653589793,
+      "n": 256,
+      "choi_phase": -3.141592653589794,
+      "det_phase": -6.283185307179586,
+      "exact_choi": -3.141592653589793,
+      "projector_closed": true,
+      "south_projector_variation": 1.5028300082221204e-18
+    },
+    {
+      "d": 2,
+      "theta": 3.141592653589793,
+      "n": 1024,
+      "choi_phase": -3.141592653589793,
+      "det_phase": -6.283185307179586,
+      "exact_choi": -3.141592653589793,
+      "projector_closed": true,
+      "south_projector_variation": 1.1102230246251565e-16
+    },
+    {
+      "d": 3,
+      "theta": 0.2,
+      "n": 64,
+      "choi_phase": -0.02084104772872088,
+      "det_phase": -0.0625251260254649,
+      "exact_choi": -0.020874230871619767,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 0.2,
+      "n": 256,
+      "choi_phase": -0.02087215602518932,
+      "det_phase": -0.06261659227349979,
+      "exact_choi": -0.020874230871619767,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 0.2,
+      "n": 1024,
+      "choi_phase": -0.020874101190201562,
+      "det_phase": -0.0626223113340329,
+      "exact_choi": -0.020874230871619767,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 1.1,
+      "n": 64,
+      "choi_phase": -0.5715095168614954,
+      "det_phase": -1.7156687390098864,
+      "exact_choi": -0.5721928036074586,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 1.1,
+      "n": 256,
+      "choi_phase": -0.5721500980492888,
+      "det_phase": -1.71652159184909,
+      "exact_choi": -0.5721928036074586,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 1.1,
+      "n": 1024,
+      "choi_phase": -0.5721901345095655,
+      "det_phase": -1.7165748597752009,
+      "exact_choi": -0.5721928036074586,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 2.4,
+      "n": 64,
+      "choi_phase": -1.8185199570679633,
+      "det_phase": -5.459032412574069,
+      "exact_choi": -1.8193944443791503,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 2.4,
+      "n": 256,
+      "choi_phase": -1.8193398251843755,
+      "det_phase": -5.458236391769558,
+      "exact_choi": -1.8193944443791503,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 2.4,
+      "n": 1024,
+      "choi_phase": -1.8193910308210404,
+      "det_phase": -5.458186649267431,
+      "exact_choi": -1.8193944443791503,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 3,
+      "theta": 3.141592653589793,
+      "n": 64,
+      "choi_phase": -2.093646857811124,
+      "det_phase": -6.283185307179585,
+      "exact_choi": -2.0943951023931953,
+      "projector_closed": true,
+      "south_projector_variation": 6.009057030667717e-18
+    },
+    {
+      "d": 3,
+      "theta": 3.141592653589793,
+      "n": 256,
+      "choi_phase": -2.094348372320421,
+      "det_phase": -6.283185307179586,
+      "exact_choi": -2.0943951023931953,
+      "projector_closed": true,
+      "south_projector_variation": 1.5028300082221204e-18
+    },
+    {
+      "d": 3,
+      "theta": 3.141592653589793,
+      "n": 1024,
+      "choi_phase": -2.0943921819010978,
+      "det_phase": -6.283185307179586,
+      "exact_choi": -2.0943951023931953,
+      "projector_closed": true,
+      "south_projector_variation": 1.1102230246251565e-16
+    },
+    {
+      "d": 4,
+      "theta": 0.2,
+      "n": 64,
+      "choi_phase": -0.01563072352422124,
+      "det_phase": -0.0625251260254649,
+      "exact_choi": -0.015655673153714824,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 0.2,
+      "n": 256,
+      "choi_phase": -0.015654113118203992,
+      "det_phase": -0.06261659227349978,
+      "exact_choi": -0.015655673153714824,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 0.2,
+      "n": 1024,
+      "choi_phase": -0.01565557564882428,
+      "det_phase": -0.06262231133403287,
+      "exact_choi": -0.015655673153714824,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 1.1,
+      "n": 64,
+      "choi_phase": -0.42859011735093777,
+      "det_phase": -1.7156687390098861,
+      "exact_choi": -0.42914460270559396,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 1.1,
+      "n": 256,
+      "choi_phase": -0.42910994366438737,
+      "det_phase": -1.7165215918490895,
+      "exact_choi": -0.42914460270559396,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 1.1,
+      "n": 1024,
+      "choi_phase": -0.4291424365010591,
+      "det_phase": -1.716574859775201,
+      "exact_choi": -0.42914460270559396,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 2.4,
+      "n": 64,
+      "choi_phase": -1.3635747231689046,
+      "det_phase": -5.459032412574069,
+      "exact_choi": -1.3645458332843627,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 2.4,
+      "n": 256,
+      "choi_phase": -1.364485167417302,
+      "det_phase": -5.458236391769558,
+      "exact_choi": -1.3645458332843627,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 2.4,
+      "n": 1024,
+      "choi_phase": -1.364542041779029,
+      "det_phase": -5.4581866492674305,
+      "exact_choi": -1.3645458332843627,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 4,
+      "theta": 3.141592653589793,
+      "n": 64,
+      "choi_phase": -1.5698495200660285,
+      "det_phase": -6.283185307179585,
+      "exact_choi": -1.5707963267948966,
+      "projector_closed": true,
+      "south_projector_variation": 6.009057030667717e-18
+    },
+    {
+      "d": 4,
+      "theta": 3.141592653589793,
+      "n": 256,
+      "choi_phase": -1.5707371847888139,
+      "det_phase": -6.283185307179587,
+      "exact_choi": -1.5707963267948966,
+      "projector_closed": true,
+      "south_projector_variation": 1.5028300082221204e-18
+    },
+    {
+      "d": 4,
+      "theta": 3.141592653589793,
+      "n": 1024,
+      "choi_phase": -1.570792630549985,
+      "det_phase": -6.283185307179586,
+      "exact_choi": -1.5707963267948966,
+      "projector_closed": true,
+      "south_projector_variation": 1.1102230246251565e-16
+    },
+    {
+      "d": 5,
+      "theta": 0.2,
+      "n": 64,
+      "choi_phase": -0.012504548902333573,
+      "det_phase": -0.0625251260254649,
+      "exact_choi": -0.012524538522971859,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 0.2,
+      "n": 256,
+      "choi_phase": -0.012523288620568741,
+      "det_phase": -0.06261659227349978,
+      "exact_choi": -0.012524538522971859,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 0.2,
+      "n": 1024,
+      "choi_phase": -0.01252446040191843,
+      "det_phase": -0.06262231133403287,
+      "exact_choi": -0.012524538522971859,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 1.1,
+      "n": 64,
+      "choi_phase": -0.34285138030037465,
+      "det_phase": -1.7156687390098861,
+      "exact_choi": -0.34331568216447517,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 1.1,
+      "n": 256,
+      "choi_phase": -0.3432866583095344,
+      "det_phase": -1.7165215918490895,
+      "exact_choi": -0.34331568216447517,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 1.1,
+      "n": 1024,
+      "choi_phase": -0.3433138681540687,
+      "det_phase": -1.716574859775201,
+      "exact_choi": -0.34331568216447517,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 2.4,
+      "n": 64,
+      "choi_phase": -1.0906908878049146,
+      "det_phase": -5.459032412574069,
+      "exact_choi": -1.0916366666274901,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 2.4,
+      "n": 256,
+      "choi_phase": -1.0915775747422067,
+      "det_phase": -5.458236391769558,
+      "exact_choi": -1.0916366666274901,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 2.4,
+      "n": 1024,
+      "choi_phase": -1.0916329734600208,
+      "det_phase": -5.4581866492674305,
+      "exact_choi": -1.0916366666274901,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 5,
+      "theta": 3.141592653589793,
+      "n": 64,
+      "choi_phase": -1.255667685630688,
+      "det_phase": -6.283185307179585,
+      "exact_choi": -1.2566370614359172,
+      "projector_closed": true,
+      "south_projector_variation": 6.009057030667717e-18
+    },
+    {
+      "d": 5,
+      "theta": 3.141592653589793,
+      "n": 256,
+      "choi_phase": -1.256576500623662,
+      "det_phase": -6.283185307179587,
+      "exact_choi": -1.2566370614359172,
+      "projector_closed": true,
+      "south_projector_variation": 1.5028300082221204e-18
+    },
+    {
+      "d": 5,
+      "theta": 3.141592653589793,
+      "n": 1024,
+      "choi_phase": -1.256633276483479,
+      "det_phase": -6.283185307179586,
+      "exact_choi": -1.2566370614359172,
+      "projector_closed": true,
+      "south_projector_variation": 1.1102230246251565e-16
+    },
+    {
+      "d": 7,
+      "theta": 0.2,
+      "n": 64,
+      "choi_phase": -0.00893179620517627,
+      "det_phase": -0.0625251260254649,
+      "exact_choi": -0.0089460989449799,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 0.2,
+      "n": 256,
+      "choi_phase": -0.00894520462666603,
+      "det_phase": -0.06261659227349978,
+      "exact_choi": -0.0089460989449799,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 0.2,
+      "n": 1024,
+      "choi_phase": -0.00894604304853387,
+      "det_phase": -0.06262231133403287,
+      "exact_choi": -0.0089460989449799,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 1.1,
+      "n": 64,
+      "choi_phase": -0.24487657752305125,
+      "det_phase": -1.7156687390098861,
+      "exact_choi": -0.2452254872603394,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 1.1,
+      "n": 256,
+      "choi_phase": -0.2452036749804752,
+      "det_phase": -1.7165215918490895,
+      "exact_choi": -0.2452254872603394,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 1.1,
+      "n": 1024,
+      "choi_phase": -0.24522412397167764,
+      "det_phase": -1.716574859775201,
+      "exact_choi": -0.2452254872603394,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 2.4,
+      "n": 64,
+      "choi_phase": -0.7789155409414892,
+      "det_phase": -5.459032412574069,
+      "exact_choi": -0.779740476162493,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 2.4,
+      "n": 256,
+      "choi_phase": -0.7796889247932546,
+      "det_phase": -5.458236391769558,
+      "exact_choi": -0.779740476162493,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 2.4,
+      "n": 1024,
+      "choi_phase": -0.7797372542296064,
+      "det_phase": -5.4581866492674305,
+      "exact_choi": -0.779740476162493,
+      "projector_closed": true,
+      "south_projector_variation": null
+    },
+    {
+      "d": 7,
+      "theta": 3.141592653589793,
+      "n": 64,
+      "choi_phase": -0.8967149152161098,
+      "det_phase": -6.283185307179585,
+      "exact_choi": -0.8975979010256552,
+      "projector_closed": true,
+      "south_projector_variation": 6.009057030667717e-18
+    },
+    {
+      "d": 7,
+      "theta": 3.141592653589793,
+      "n": 256,
+      "choi_phase": -0.8975427261073892,
+      "det_phase": -6.283185307179587,
+      "exact_choi": -0.8975979010256552,
+      "projector_closed": true,
+      "south_projector_variation": 1.5028300082221204e-18
+    },
+    {
+      "d": 7,
+      "theta": 3.141592653589793,
+      "n": 1024,
+      "choi_phase": -0.8975944526389679,
+      "det_phase": -6.283185307179586,
+      "exact_choi": -0.8975979010256552,
+      "projector_closed": true,
+      "south_projector_variation": 1.1102230246251565e-16
+    }
+  ]
+}

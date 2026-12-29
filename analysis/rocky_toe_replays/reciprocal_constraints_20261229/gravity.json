@@ -1,0 +1,129 @@
+{
+  "finite": {
+    "rodConfigurations": 81,
+    "flatPlaquettes": 486,
+    "clockCycles": 324,
+    "matterBasisCovarianceChecks": 78732,
+    "bareNoncommutingEdgePairs": 3,
+    "logicalDimension": 243,
+    "physicalBasisDimension": 19683
+  },
+  "continuous": {
+    "canonicalConnectionMatrices": 120,
+    "finiteDifferenceCurvatureChecks": 6,
+    "charts": [
+      {
+        "n": 5,
+        "nearestNormalBrackets": 4,
+        "otherNormalBrackets": 6,
+        "symplecticResidual": 2.220446049250313e-16,
+        "inverseResidual": 2.220446049250313e-16,
+        "generatorRadius": 4,
+        "curvatureFiniteDifference": 1.8772707346959017e-11,
+        "trueWaveFirstFarCoefficientOrder": 8,
+        "trueWaveFirstFarDerivative": 1
+      },
+      {
+        "n": 9,
+        "nearestNormalBrackets": 8,
+        "otherNormalBrackets": 28,
+        "symplecticResidual": 6.661338147750939e-16,
+        "inverseResidual": 6.661338147750939e-16,
+        "generatorRadius": 4,
+        "curvatureFiniteDifference": 9.460765504343271e-12,
+        "trueWaveFirstFarCoefficientOrder": 16,
+        "trueWaveFirstFarDerivative": 1
+      },
+      {
+        "n": 17,
+        "nearestNormalBrackets": 16,
+        "otherNormalBrackets": 120,
+        "symplecticResidual": 3.3306690738754696e-16,
+        "inverseResidual": 4.440892098500626e-16,
+        "generatorRadius": 5,
+        "curvatureFiniteDifference": 0,
+        "trueWaveFirstFarCoefficientOrder": 32,
+        "trueWaveFirstFarDerivative": 1
+      },
+      {
+        "n": 31,
+        "nearestNormalBrackets": 30,
+        "otherNormalBrackets": 435,
+        "symplecticResidual": 6.661338147750939e-16,
+        "inverseResidual": 5.551115123125783e-16,
+        "generatorRadius": 5,
+        "curvatureFiniteDifference": 0,
+        "trueWaveFirstFarCoefficientOrder": 60,
+        "trueWaveFirstFarDerivative": 1
+      }
+    ]
+  },
+  "embedding": [
+    {
+      "n": 16,
+      "spacing": 0.39269908169872414,
+      "normalNormal": 0.1375066430545404,
+      "mixed": 0.0382177034356573,
+      "spatialSpatial": 0.029034607588346,
+      "normalNormalNormalPollution": 2.7755575615628914e-17,
+      "mixedTangentialPollution": 0.011705503557627436,
+      "spatialSpatialNormalPollution": 0.0029707799701135865,
+      "exactFrameDecompositionResidual": 2.220446049250313e-16
+    },
+    {
+      "n": 32,
+      "spacing": 0.19634954084936207,
+      "normalNormal": 0.0415908891335417,
+      "mixed": 0.01036076234054483,
+      "spatialSpatial": 0.007844492992192864,
+      "normalNormalNormalPollution": 4.163336342344337e-17,
+      "mixedTangentialPollution": 0.0036552097708294788,
+      "spatialSpatialNormalPollution": 0.0009394121583351997,
+      "exactFrameDecompositionResidual": 4.440892098500626e-16
+    },
+    {
+      "n": 64,
+      "spacing": 0.09817477042468103,
+      "normalNormal": 0.010514963317659332,
+      "mixed": 0.0027885004204355694,
+      "spatialSpatial": 0.002013825360610455,
+      "normalNormalNormalPollution": 5.551115123125783e-17,
+      "mixedTangentialPollution": 0.000965829127414279,
+      "spatialSpatialNormalPollution": 0.0002488426228685614,
+      "exactFrameDecompositionResidual": 4.440892098500626e-16
+    },
+    {
+      "n": 128,
+      "spacing": 0.04908738521234052,
+      "normalNormal": 0.002636118622337369,
+      "mixed": 0.000699782363843807,
+      "spatialSpatial": 0.0005106427233091404,
+      "normalNormalNormalPollution": 5.551115123125783e-17,
+      "mixedTangentialPollution": 0.0002448196556576494,
+      "spatialSpatialNormalPollution": 0.00006368729478859261,
+      "exactFrameDecompositionResidual": 2.220446049250313e-16
+    },
+    {
+      "n": 256,
+      "spacing": 0.02454369260617026,
+      "normalNormal": 0.0006594915358142384,
+      "mixed": 0.0001751120591250658,
+      "spatialSpatial": 0.00012782343632680715,
+      "normalNormalNormalPollution": 5.551115123125783e-17,
+      "mixedTangentialPollution": 0.00006168071333652936,
+      "spatialSpatialNormalPollution": 0.000015996357160184133,
+      "exactFrameDecompositionResidual": 4.440892098500626e-16
+    },
+    {
+      "n": 512,
+      "spacing": 0.01227184630308513,
+      "normalNormal": 0.0001649017633917893,
+      "mixed": 0.000043794178057572804,
+      "spatialSpatial": 0.00003196995928711477,
+      "normalNormalNormalPollution": 8.326672684688674e-17,
+      "mixedTangentialPollution": 0.00001543310677419955,
+      "spatialSpatialNormalPollution": 0.000004005846147393105,
+      "exactFrameDecompositionResidual": 2.220446049250313e-16
+    }
+  ]
+}

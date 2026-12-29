@@ -1,0 +1,556 @@
+{
+  "static_shared_edge_coulomb2": 0.6000000000000002,
+  "ed": [
+    {
+      "h": 1,
+      "cutoff": 8,
+      "E0": 1.5426665412705838,
+      "charged": 1.9493841193356263,
+      "static_over_h": 0.4067175780650425,
+      "longitudinal_floor": 0.3000000000000001,
+      "tail": 2.9028554851918136e-28,
+      "modes": [
+        {
+          "frequency_exact_harmonic": 1.7320508075688772,
+          "actual_pole": 2.039675941993554,
+          "residue": 0.9899892540926145,
+          "sum_low_weights": 0.9999985597442533,
+          "intensity": 0.3062531100388988,
+          "intensity_ratio": 0.35363063104223663,
+          "relative_residual": 0.24989148369994774
+        },
+        {
+          "frequency_exact_harmonic": 2.23606797749979,
+          "actual_pole": 2.2565454154531306,
+          "residue": 0.9971928532974412,
+          "sum_low_weights": 0.9997176614306706,
+          "intensity": 0.4638773898911533,
+          "intensity_ratio": 0.41490455080871697,
+          "relative_residual": 0.11843428603358538
+        }
+      ]
+    },
+    {
+      "h": 0.5,
+      "cutoff": 10,
+      "E0": 1.8470486214707964,
+      "charged": 2.000096028894283,
+      "static_over_h": 0.3060948148469733,
+      "longitudinal_floor": 0.3000000000000001,
+      "tail": 2.6151123202219575e-27,
+      "modes": [
+        {
+          "frequency_exact_harmonic": 1.7320508075688772,
+          "actual_pole": 1.5272537750816657,
+          "residue": 0.9940363041745309,
+          "sum_low_weights": 0.9999779953031853,
+          "intensity": 0.7234810978040649,
+          "intensity_ratio": 0.8354040131415658,
+          "relative_residual": 0.1906264766406015
+        },
+        {
+          "frequency_exact_harmonic": 2.23606797749979,
+          "actual_pole": 1.948496306178013,
+          "residue": 0.991429320048629,
+          "sum_low_weights": 0.99974705260967,
+          "intensity": 0.9451331747598015,
+          "intensity_ratio": 0.8453528106212418,
+          "relative_residual": 0.17500839339893828
+        }
+      ]
+    },
+    {
+      "h": 0.25,
+      "cutoff": 13,
+      "E0": 1.9204460590213301,
+      "charged": 1.9954472915206225,
+      "static_over_h": 0.30000492999716943,
+      "longitudinal_floor": 0.3000000000000001,
+      "tail": 3.3937561645642996e-27,
+      "modes": [
+        {
+          "frequency_exact_harmonic": 1.7320508075688772,
+          "actual_pole": 1.6168409803053767,
+          "residue": 0.9982004902137186,
+          "sum_low_weights": 0.9999828455354846,
+          "intensity": 0.8093776477737744,
+          "intensity_ratio": 0.9345888056365096,
+          "relative_residual": 0.10742354805025905
+        },
+        {
+          "frequency_exact_harmonic": 2.23606797749979,
+          "actual_pole": 2.0868763434212605,
+          "residue": 0.997289144431601,
+          "sum_low_weights": 0.9999692032847396,
+          "intensity": 1.0450842936653135,
+          "intensity_ratio": 0.9347518091411975,
+          "relative_residual": 0.0956399293470695
+        }
+      ]
+    },
+    {
+      "h": 0.125,
+      "cutoff": 18,
+      "E0": 1.9528071628484682,
+      "charged": 1.9903071628485571,
+      "static_over_h": 0.30000000000071125,
+      "longitudinal_floor": 0.3000000000000001,
+      "tail": 5.053265420736074e-29,
+      "modes": [
+        {
+          "frequency_exact_harmonic": 1.7320508075688772,
+          "actual_pole": 1.6765790150474411,
+          "residue": 0.9996439164475516,
+          "sum_low_weights": 0.9999993813172997,
+          "intensity": 0.8384977942028004,
+          "intensity_ratio": 0.9682138543957884,
+          "relative_residual": 0.05294247346499556
+        },
+        {
+          "frequency_exact_harmonic": 2.23606797749979,
+          "actual_pole": 2.1643692212787036,
+          "residue": 0.9994717720694187,
+          "sum_low_weights": 0.9999990361530516,
+          "intensity": 1.0825333758323414,
+          "intensity_ratio": 0.9682472865093773,
+          "relative_residual": 0.04720823622626825
+        }
+      ]
+    },
+    {
+      "h": 0.0625,
+      "cutoff": 24,
+      "E0": 1.9685609292829236,
+      "charged": 1.9873109292829285,
+      "static_over_h": 0.30000000000007887,
+      "longitudinal_floor": 0.3000000000000001,
+      "tail": 3.084949727260374e-28,
+      "modes": [
+        {
+          "frequency_exact_harmonic": 1.7320508075688772,
+          "actual_pole": 1.70477835219025,
+          "residue": 0.9999196537525298,
+          "sum_low_weights": 0.9999999707047506,
+          "intensity": 0.85243734168427,
+          "intensity_ratio": 0.9843098573774046,
+          "relative_residual": 0.026287971138060796
+        },
+        {
+          "frequency_exact_harmonic": 2.23606797749979,
+          "actual_pole": 2.2008402964645226,
+          "residue": 0.9998814927528958,
+          "sum_low_weights": 0.9999999574459122,
+          "intensity": 1.1005006390059666,
+          "intensity_ratio": 0.9843176952397191,
+          "relative_residual": 0.02345680206635423
+        }
+      ]
+    },
+    {
+      "h": 0.03125,
+      "cutoff": 32,
+      "E0": 1.9763409079011207,
+      "charged": 1.9857159079011337,
+      "static_over_h": 0.3000000000004164,
+      "longitudinal_floor": 0.3000000000000001,
+      "tail": 1.1445209346996424e-26,
+      "modes": [
+        {
+          "frequency_exact_harmonic": 1.7320508075688772,
+          "actual_pole": 1.7185229951866903,
+          "residue": 0.999980856082745,
+          "sum_low_weights": 0.9999999983992206,
+          "intensity": 0.859273107311455,
+          "intensity_ratio": 0.9922031196273495,
+          "relative_residual": 0.013099932803030222
+        },
+        {
+          "frequency_exact_harmonic": 2.23606797749979,
+          "actual_pole": 2.2185991038387334,
+          "residue": 0.9999718342374101,
+          "sum_low_weights": 0.9999999977172529,
+          "intensity": 1.1093189366532454,
+          "intensity_ratio": 0.9922050204337759,
+          "relative_residual": 0.011692764532460804
+        }
+      ]
+    }
+  ],
+  "periodic_symbols": [
+    {
+      "L": 3,
+      "momenta": 27,
+      "positive_modes": 52,
+      "minimum_frequency": 1.7320508075688772,
+      "speed": 0.8269933431326881,
+      "maxerr": 3.552713678800501e-15,
+      "projector_error": 3.7128393586845364e-16,
+      "h": 2.8679719907924413e-10,
+      "r": 0.012345679012345678,
+      "barrier_over_E": 896.7731553693017,
+      "harmonic_error_scale": 0.01372946009336899,
+      "exterior_kinetic_scale": 0.10043602319183363
+    },
+    {
+      "L": 4,
+      "momenta": 64,
+      "positive_modes": 126,
+      "minimum_frequency": 1.414213562373095,
+      "speed": 0.9003163161571061,
+      "maxerr": 5.329070518200751e-15,
+      "projector_error": 3.964289135040461e-16,
+      "h": 9.094947017729282e-13,
+      "r": 0.00390625,
+      "barrier_over_E": 7789.130463216081,
+      "harmonic_error_scale": 0.003330113342341286,
+      "exterior_kinetic_scale": 0.0280183862695148
+    },
+    {
+      "L": 5,
+      "momenta": 125,
+      "positive_modes": 248,
+      "minimum_frequency": 1.1755705045849463,
+      "speed": 0.9354892837886392,
+      "maxerr": 8.881784197001252e-15,
+      "projector_error": 6.181214886855166e-16,
+      "h": 1.048576e-14,
+      "r": 0.0016,
+      "barrier_over_E": 39791.963055758795,
+      "harmonic_error_scale": 0.0010996485127093287,
+      "exterior_kinetic_scale": 0.010794862335971052
+    },
+    {
+      "L": 8,
+      "momenta": 512,
+      "positive_modes": 1022,
+      "minimum_frequency": 0.7653668647301795,
+      "speed": 0.9744953584044326,
+      "maxerr": 1.0658141036401503e-14,
+      "projector_error": 4.996888451942448e-16,
+      "h": 8.673617379884035e-19,
+      "r": 0.000244140625,
+      "barrier_over_E": 1152067.4122016113,
+      "harmonic_error_scale": 0.00010550952967858419,
+      "exterior_kinetic_scale": 0.0015365037873238648
+    },
+    {
+      "L": 12,
+      "momenta": 1728,
+      "positive_modes": 3454,
+      "minimum_frequency": 0.5176380902050415,
+      "speed": 0.9886159294653691,
+      "maxerr": 1.2434497875801753e-14,
+      "projector_error": 6.612010501711835e-16,
+      "h": 2.6084053304588827e-22,
+      "r": 4.8225308641975306e-05,
+      "barrier_over_E": 20230876.7080533,
+      "harmonic_error_scale": 1.3913391182047455e-05,
+      "exterior_kinetic_scale": 0.0002957115293590058
+    },
+    {
+      "L": 16,
+      "momenta": 4096,
+      "positive_modes": 8190,
+      "minimum_frequency": 0.39018064403225655,
+      "speed": 0.9935868511442059,
+      "maxerr": 1.2434497875801753e-14,
+      "projector_error": 7.095802523585581e-16,
+      "h": 8.271806125530277e-25,
+      "r": 1.52587890625e-05,
+      "barrier_over_E": 153037183.44689125,
+      "harmonic_error_scale": 3.302818194322263e-06,
+      "exterior_kinetic_scale": 9.269313375370383e-05
+    },
+    {
+      "L": 32,
+      "momenta": 32768,
+      "positive_modes": 65534,
+      "minimum_frequency": 0.19603428065912118,
+      "speed": 0.9983943930356183,
+      "maxerr": 1.2434497875801753e-14,
+      "projector_error": 8.821291005171714e-16,
+      "h": 7.888609052210118e-31,
+      "r": 9.5367431640625e-07,
+      "barrier_over_E": 19774556017.522778,
+      "harmonic_error_scale": 1.0323512253687337e-07,
+      "exterior_kinetic_scale": 5.7401145958803425e-06
+    }
+  ],
+  "coulomb": [
+    {
+      "L": 16,
+      "R": 1,
+      "grad_over_h": 0.16662597656249997,
+      "toron_over_h": 0.0001220703125,
+      "interaction_green_R": 0.0720043420425184,
+      "ratio_to_1_over_4pi": 0.9032992671614843
+    },
+    {
+      "L": 16,
+      "R": 2,
+      "grad_over_h": 0.20967597988938963,
+      "toron_over_h": 0.00048828125,
+      "interaction_green_R": 0.028954338715628754,
+      "ratio_to_1_over_4pi": 0.7154300560854734
+    },
+    {
+      "L": 16,
+      "R": 4,
+      "grad_over_h": 0.23173136467619043,
+      "toron_over_h": 0.001953125,
+      "interaction_green_R": 0.006898953928827958,
+      "ratio_to_1_over_4pi": 0.24860447725948465
+    },
+    {
+      "L": 32,
+      "R": 1,
+      "grad_over_h": 0.16666158040364584,
+      "toron_over_h": 1.52587890625e-05,
+      "interaction_green_R": 0.07901497078286257,
+      "ratio_to_1_over_4pi": 0.992739659341727
+    },
+    {
+      "L": 32,
+      "R": 2,
+      "grad_over_h": 0.20982126086824548,
+      "toron_over_h": 6.103515625e-05,
+      "interaction_green_R": 0.035855290318262914,
+      "ratio_to_1_over_4pi": 0.8996077524615864
+    },
+    {
+      "L": 32,
+      "R": 4,
+      "grad_over_h": 0.2323589703731054,
+      "toron_over_h": 0.000244140625,
+      "interaction_green_R": 0.013317580813403014,
+      "ratio_to_1_over_4pi": 0.6571427784485195
+    },
+    {
+      "L": 32,
+      "R": 8,
+      "grad_over_h": 0.24238697100144632,
+      "toron_over_h": 0.0009765625,
+      "interaction_green_R": 0.003289580185062098,
+      "ratio_to_1_over_4pi": 0.2325298997444594
+    },
+    {
+      "L": 64,
+      "R": 1,
+      "grad_over_h": 0.16666603088378906,
+      "toron_over_h": 1.9073486328125e-06,
+      "interaction_green_R": 0.08253725301001587,
+      "ratio_to_1_over_4pi": 1.037169742365181
+    },
+    {
+      "L": 64,
+      "R": 2,
+      "grad_over_h": 0.20983914941321968,
+      "toron_over_h": 7.62939453125e-06,
+      "interaction_green_R": 0.03936413448058525,
+      "ratio_to_1_over_4pi": 0.9891368579945325
+    },
+    {
+      "L": 64,
+      "R": 4,
+      "grad_over_h": 0.23243191459561602,
+      "toron_over_h": 3.0517578125e-05,
+      "interaction_green_R": 0.016771369298188888,
+      "ratio_to_1_over_4pi": 0.8414869884574202
+    },
+    {
+      "L": 64,
+      "R": 8,
+      "grad_over_h": 0.24270133840397617,
+      "toron_over_h": 0.0001220703125,
+      "interaction_green_R": 0.006501945489828754,
+      "ratio_to_1_over_4pi": 0.6413750076133086
+    },
+    {
+      "L": 64,
+      "R": 16,
+      "grad_over_h": 0.2475744348704367,
+      "toron_over_h": 0.00048828125,
+      "interaction_green_R": 0.0016288490233682118,
+      "ratio_to_1_over_4pi": 0.2293247576150299
+    },
+    {
+      "L": 128,
+      "R": 1,
+      "grad_over_h": 0.16666658719380698,
+      "toron_over_h": 2.384185791015625e-07,
+      "interaction_green_R": 0.08430049813718524,
+      "ratio_to_1_over_4pi": 1.0593483065107383
+    },
+    {
+      "L": 128,
+      "R": 2,
+      "grad_over_h": 0.20984137733841757,
+      "toron_over_h": 9.5367431640625e-07,
+      "interaction_green_R": 0.041125707992574645,
+      "ratio_to_1_over_4pi": 1.0335778083754017
+    },
+    {
+      "L": 128,
+      "R": 4,
+      "grad_over_h": 0.23244086928856236,
+      "toron_over_h": 3.814697265625e-06,
+      "interaction_green_R": 0.018526216042429842,
+      "ratio_to_1_over_4pi": 0.9310374398849537
+    },
+    {
+      "L": 128,
+      "R": 8,
+      "grad_over_h": 0.24273784714805235,
+      "toron_over_h": 1.52587890625e-05,
+      "interaction_green_R": 0.008229238182939864,
+      "ratio_to_1_over_4pi": 0.8257592742573783
+    },
+    {
+      "L": 128,
+      "R": 16,
+      "grad_over_h": 0.2477316879870155,
+      "toron_over_h": 6.103515625e-05,
+      "interaction_green_R": 0.0032353973439767183,
+      "ratio_to_1_over_4pi": 0.6382433874429109
+    },
+    {
+      "L": 128,
+      "R": 4,
+      "relative_to_antipode": 0.01858572260754531,
+      "continuum_reference": 0.018650969893581486,
+      "ratio": 0.9965016679342436
+    },
+    {
+      "L": 128,
+      "R": 8,
+      "relative_to_antipode": 0.008288744748055334,
+      "continuum_reference": 0.008703785950338027,
+      "ratio": 0.9523148656629619
+    },
+    {
+      "L": 128,
+      "R": 16,
+      "relative_to_antipode": 0.0032949039090921874,
+      "continuum_reference": 0.003730193978716297,
+      "ratio": 0.8833063180875356
+    }
+  ],
+  "native_symbols": [
+    {
+      "m": 1,
+      "momenta": 15,
+      "null_max": 3.407727525675015e-15,
+      "min_s": 1.5446791219213107,
+      "min_s_over_axis": 0.5580030854164121,
+      "acoustic_eigs": [
+        2.386033589699594,
+        2.637901240803928
+      ],
+      "target": 3.070543591450022,
+      "ratios": [
+        0.7770720455959468,
+        0.8590991015887892
+      ]
+    },
+    {
+      "m": 2,
+      "momenta": 120,
+      "null_max": 7.216449660063518e-15,
+      "min_s": 0.8523141484941427,
+      "min_s_over_axis": 0.5260005094982039,
+      "acoustic_eigs": [
+        0.726439407723296,
+        0.7397529400584496
+      ],
+      "target": 0.7676358978625055,
+      "ratios": [
+        0.9463332938780978,
+        0.9636768448665618
+      ]
+    },
+    {
+      "m": 4,
+      "momenta": 960,
+      "null_max": 7.216449660063518e-15,
+      "min_s": 0.43514165033901675,
+      "min_s_over_axis": 0.509181714535006,
+      "acoustic_eigs": [
+        0.18934825585976556,
+        0.19014891454481678
+      ],
+      "target": 0.19190897446562638,
+      "ratios": [
+        0.9866565979366458,
+        0.9908286731993097
+      ]
+    },
+    {
+      "m": 8,
+      "momenta": 7680,
+      "null_max": 7.993605777301127e-15,
+      "min_s": 0.21867184931574138,
+      "min_s_over_axis": 0.504464223087855,
+      "acoustic_eigs": [
+        0.047817377683168544,
+        0.04786695860243485
+      ],
+      "target": 0.047977243616406595,
+      "ratios": [
+        0.9966678799950195,
+        0.9977013057512535
+      ]
+    },
+    {
+      "m": 16,
+      "momenta": 54,
+      "null_max": 4.966561690517097e-15,
+      "min_s": 0.10947292782149799,
+      "min_s_over_axis": 0.5016037151919719,
+      "acoustic_eigs": [
+        0.011984321925813763,
+        0.01198741366084749
+      ],
+      "target": 0.011994310904101649,
+      "ratios": [
+        0.9991671903148293,
+        0.9994249571059727
+      ]
+    }
+  ],
+  "S": [
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      2,
+      4
+    ]
+  ],
+  "M": [
+    [
+      1.5,
+      -0.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      1.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      -0.5,
+      1.5
+    ]
+  ],
+  "midpoint_checks": 200,
+  "midpoint_max_residual": 1.4210854715202004e-14
+}

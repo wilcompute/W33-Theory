@@ -1,7 +1,11 @@
 """Pass 13138b: the electron's wave in 3+1 from the number of events between, without links.
 K = wave of mass m = R2 - m^2 R4 + h,  R2, R4: on/at the border of light (plain light waves);  h = sum_{k>=2} (-m^2)^k R_{2k+2},
 R_{2j} = sigma^(j-2) / (2^(2j-1) pi (j-1)! (j-2)!),  sigma = c sqrt(V),  V = mean number of events.
-A power V^s is read without bias by N!/Gamma(N+1-s).  So h, and its spin step 2 x-slash h', are functions of N alone.
+For integer s, N!/Gamma(N+1-s) is unbiased; for noninteger s its expectation is
+V^s [1-Gamma(-s,V)/Gamma(-s)], with exponentially small large-V bias.
+The supplied count table is therefore an asymptotic approximation for fractional
+powers, not exactly unbiased at finite V (see analysis/rocky_toe_replays/reciprocal_constraints_20261229/poisson_fractional.md).
+The interior table and spin step remain functions of N alone.
 Test 1: mean of h(N) at given own time against the exact Bessel function.
 Test 2 (law of motion): two spin steps on h make -m^2 g*h with g = h - m^2 R4, known in closed form as a series in R."""
 import json
@@ -25,7 +29,7 @@ def rg(x):  # 1/Gamma with zeros at poles
 
 
 def table(coef, c, top):
-    """coef[p] of sigma^p -> unbiased function of N=0..top"""
+    """Gamma-ratio count approximation: exact mean for integer p/2 only."""
     n = np.arange(top + 1)
     out = np.zeros(top + 1)
     for p, a in coef.items():
