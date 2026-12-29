@@ -1,0 +1,294 @@
+{
+  "native": {
+    "shape": [
+      324,
+      189
+    ],
+    "tetrahedra": 162,
+    "links_degree_first_cell": [
+      6,
+      6,
+      4,
+      6,
+      4,
+      4,
+      6
+    ],
+    "minimum_random_static_margin": 190.36551208176166,
+    "max_charge": 1.0,
+    "random_static_configurations": 2000,
+    "symbols": [
+      {
+        "L": 4,
+        "lambda_max": 12.000000000000002,
+        "positive_rank": 382,
+        "harmonic_upper_per_cell": 7.086371123201175
+      },
+      {
+        "L": 8,
+        "lambda_max": 12.000000000000002,
+        "positive_rank": 3070,
+        "harmonic_upper_per_cell": 7.090117314484717
+      },
+      {
+        "L": 16,
+        "lambda_max": 12.000000000000002,
+        "positive_rank": 24574,
+        "harmonic_upper_per_cell": 7.090350710655098
+      },
+      {
+        "L": 32,
+        "lambda_max": 12.000000000000002,
+        "positive_rank": 196606,
+        "harmonic_upper_per_cell": 7.090365294563979
+      }
+    ],
+    "action_controls": [
+      {
+        "discrete": 3773.9319705580883,
+        "continuous": 4026.1645237199064,
+        "bound": 1381.0930138724705,
+        "ratio_bound": 0.3430294529038354,
+        "ratio_interpolation": 1.0668354795819273,
+        "eta": 5.342329219213245,
+        "absolute_monopole_duration": 114.66819299658083,
+        "weighted_face_variation": 1870.7690372647937
+      },
+      {
+        "discrete": 3810.805361430845,
+        "continuous": 4060.4122786605967,
+        "bound": 1415.799190658164,
+        "ratio_bound": 0.34868360488880995,
+        "ratio_interpolation": 1.0654997811633264,
+        "eta": 5.342329219213245,
+        "absolute_monopole_duration": 112.02421128446977,
+        "weighted_face_variation": 1942.9031142756885
+      },
+      {
+        "discrete": 3729.798616072232,
+        "continuous": 4005.9331538344236,
+        "bound": 1421.6143824596384,
+        "ratio_bound": 0.3548772103445832,
+        "ratio_interpolation": 1.0740347043329064,
+        "eta": 5.342329219213245,
+        "absolute_monopole_duration": 116.10683426518294,
+        "weighted_face_variation": 1934.4131320508984
+      },
+      {
+        "discrete": 3815.3104118874835,
+        "continuous": 4081.359961907413,
+        "bound": 1386.4357042846002,
+        "ratio_bound": 0.3396994426428031,
+        "ratio_interpolation": 1.069732085020131,
+        "eta": 5.342329219213245,
+        "absolute_monopole_duration": 100.60883672009135,
+        "weighted_face_variation": 1943.9455869132685
+      },
+      {
+        "discrete": 9355.403138022342,
+        "continuous": 9406.486428257367,
+        "bound": 1119.5956691728388,
+        "ratio_bound": 0.11902379041440382,
+        "ratio_interpolation": 1.0054602981273368,
+        "eta": 0.5237049688440288,
+        "absolute_monopole_duration": 22.222996762854624,
+        "weighted_face_variation": 1838.156764280963
+      },
+      {
+        "discrete": 8885.556201405416,
+        "continuous": 8933.882567343582,
+        "bound": 1147.3389873465494,
+        "ratio_bound": 0.12842557294635465,
+        "ratio_interpolation": 1.005438755306114,
+        "eta": 0.5237049688440288,
+        "absolute_monopole_duration": 22.98579705502303,
+        "weighted_face_variation": 1882.7414276654606
+      },
+      {
+        "discrete": 9517.115878454748,
+        "continuous": 9570.857437504412,
+        "bound": 1154.8244329396316,
+        "ratio_bound": 0.12066049886129644,
+        "ratio_interpolation": 1.005646832479084,
+        "eta": 0.5237049688440288,
+        "absolute_monopole_duration": 22.200193325003482,
+        "weighted_face_variation": 1899.2784518843714
+      },
+      {
+        "discrete": 9947.037365764681,
+        "continuous": 9994.633283666899,
+        "bound": 1217.7297990953427,
+        "ratio_bound": 0.12183836710500835,
+        "ratio_interpolation": 1.0047849340614756,
+        "eta": 0.5237049688440288,
+        "absolute_monopole_duration": 23.63851600499558,
+        "weighted_face_variation": 2001.6942162412965
+      },
+      {
+        "discrete": 48150.531848128725,
+        "continuous": 48161.175379715314,
+        "bound": 1134.4842603813715,
+        "ratio_bound": 0.023555991967322238,
+        "ratio_interpolation": 1.0002210470202106,
+        "eta": 0.0885291469402584,
+        "absolute_monopole_duration": 4.886748125912553,
+        "weighted_face_variation": 1942.76612726832
+      },
+      {
+        "discrete": 50013.2540818216,
+        "continuous": 50023.75674568666,
+        "bound": 1182.0712575941914,
+        "ratio_bound": 0.023630197619976163,
+        "ratio_interpolation": 1.0002099976107908,
+        "eta": 0.0885291469402584,
+        "absolute_monopole_duration": 4.751756331487569,
+        "weighted_face_variation": 2025.802982417753
+      },
+      {
+        "discrete": 42459.486610085914,
+        "continuous": 42469.10687316932,
+        "bound": 1071.4744315965922,
+        "ratio_bound": 0.025229502348529886,
+        "ratio_interpolation": 1.0002265751155155,
+        "eta": 0.0885291469402584,
+        "absolute_monopole_duration": 4.349838249131471,
+        "weighted_face_variation": 1836.0710347992508
+      },
+      {
+        "discrete": 45871.77688616426,
+        "continuous": 45882.8373177237,
+        "bound": 1121.4246477056893,
+        "ratio_bound": 0.02444104840204604,
+        "ratio_interpolation": 1.0002411162660405,
+        "eta": 0.0885291469402584,
+        "absolute_monopole_duration": 4.429362206251272,
+        "weighted_face_variation": 1922.2257806721075
+      },
+      {
+        "discrete": 174845.87924137167,
+        "continuous": 174848.48411781504,
+        "bound": 1065.4957766675793,
+        "ratio_bound": 0.006093823358226173,
+        "ratio_interpolation": 1.0000148981288817,
+        "eta": 0.021439396644731615,
+        "absolute_monopole_duration": 1.0293071530722349,
+        "weighted_face_variation": 1840.8129381883068
+      },
+      {
+        "discrete": 187173.5050950917,
+        "continuous": 187175.90000237635,
+        "bound": 1125.0452538980512,
+        "ratio_bound": 0.006010630929963568,
+        "ratio_interpolation": 1.0000127951190712,
+        "eta": 0.021439396644731615,
+        "absolute_monopole_duration": 1.235485406790097,
+        "weighted_face_variation": 1943.0182413871553
+      },
+      {
+        "discrete": 182161.82728499727,
+        "continuous": 182164.3918966758,
+        "bound": 1129.0463662910201,
+        "ratio_bound": 0.006197953148447468,
+        "ratio_interpolation": 1.0000140787546807,
+        "eta": 0.021439396644731615,
+        "absolute_monopole_duration": 1.2025529055853652,
+        "weighted_face_variation": 1950.0981033475014
+      },
+      {
+        "discrete": 181815.62341138985,
+        "continuous": 181818.50126703596,
+        "bound": 1114.3109494594476,
+        "ratio_bound": 0.006128699454093863,
+        "ratio_interpolation": 1.0000158284287792,
+        "eta": 0.021439396644731615,
+        "absolute_monopole_duration": 1.139729914100137,
+        "weighted_face_variation": 1924.861245833994
+      }
+    ],
+    "kinks": [
+      {
+        "discrete": 27.708965712399298,
+        "continuous": 27.71666089524649,
+        "bound": 11.313708498130547,
+        "ratio_bound": 0.4081916122901691,
+        "ratio_interpolation": 1.000277714546514,
+        "eta": 0.10512492197250332,
+        "absolute_monopole_duration": 0.0,
+        "weighted_face_variation": 23.99999999818794,
+        "degree": 6,
+        "optimal_single_link_action": 27.712812921102035
+      },
+      {
+        "discrete": 22.624275765217618,
+        "continuous": 22.630558855701963,
+        "bound": 7.54247233208703,
+        "ratio_bound": 0.333287055798299,
+        "ratio_interpolation": 1.000277714546514,
+        "eta": 0.13020391191808,
+        "absolute_monopole_duration": 0.0,
+        "weighted_face_variation": 15.999999998791957,
+        "degree": 4,
+        "optimal_single_link_action": 22.627416997969522
+      }
+    ]
+  },
+  "tetra_spectrum": [
+    {
+      "U": 1,
+      "K": 0.3,
+      "N": 9,
+      "M": 48,
+      "E": 1.076489400547482,
+      "upper_harmonic": 1.6431676763327847,
+      "mean_absolute_charge": 0.21812473880897737,
+      "mean_charge_bound": 1.0252280005214114,
+      "magnetic_expectation": 3.1576740543559314
+    },
+    {
+      "U": 1,
+      "K": 1,
+      "N": 9,
+      "M": 48,
+      "E": 2.6549282692217626,
+      "upper_harmonic": 3.0000000069693797,
+      "mean_absolute_charge": 0.023213258698736708,
+      "mean_charge_bound": 0.7585509340633607,
+      "magnetic_expectation": 1.6153906115165713
+    },
+    {
+      "U": 1,
+      "K": 3,
+      "N": 9,
+      "M": 48,
+      "E": 4.897988781313116,
+      "upper_harmonic": 5.196152434777951,
+      "mean_absolute_charge": 0.0001682231285380308,
+      "mean_charge_bound": 0.4664751220298206,
+      "magnetic_expectation": 0.8697966470419021
+    },
+    {
+      "U": 1,
+      "K": 10,
+      "N": 9,
+      "M": 48,
+      "E": 9.19716906703672,
+      "upper_harmonic": 9.486833002544252,
+      "mean_absolute_charge": 3.2816100684713767e-08,
+      "mean_charge_bound": 0.262776259058192,
+      "magnetic_expectation": 0.47480170176357783
+    },
+    {
+      "U": 1,
+      "K": 30,
+      "N": 9,
+      "M": 48,
+      "E": 16.145753999372683,
+      "upper_harmonic": 16.43167676332785,
+      "mean_absolute_charge": 5.834003759701661e-10,
+      "mean_charge_bound": 0.15376908570831127,
+      "magnetic_expectation": 0.273944099472399
+    }
+  ],
+  "scope": "Deterministic lifted path and volume-uniform ground-state defect bounds. No Brownian contour or Wilson perimeter theorem."
+}
+

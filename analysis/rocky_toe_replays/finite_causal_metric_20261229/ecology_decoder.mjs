@@ -1,0 +1,5 @@
+// Relational genome acts as a reversible correlation decoder, never copying unknown quantum states.
+function decoder(g,t,n){for(let j=n-1;j>=1;j--)t^=((t>>(j-1))&1)<<j;for(let j=1;j<n;j++)t^=(((g>>j)^(g>>(j-1)))&1)<<j;return t}
+function invDecoder(g,t,n){for(let j=1;j<n;j++)t^=(((g>>j)^(g>>(j-1)))&1)<<j;for(let j=1;j<n;j++)t^=((t>>(j-1))&1)<<j;return t}
+function main(){let checks=0,data=[];for(let n=2;n<9;n++){let N=1<<n,success=0,indep=0,equal=0;for(let g=0;g<N;g++)for(let t=0;t<N;t++){const v=decoder(g,t,n);if(invDecoder(g,v,n)!==t)throw Error('inverse');if((decoder(g^(N-1),t,n))!==v)throw Error('parent orientation dependence');if((decoder(g,t^(N-1),n))!==(v^1))throw Error('target contrast');checks+=3;if(v<2){success++;if(t!==g&&t!==(g^(N-1)))throw Error('wrong blank')};for(let b=0;b<2;b++)if(t===(g^((N-1)*b))&&v<2)equal++}if(success!==2*N||equal!==2*N)throw Error('counts');data.push({n,checks:3*N*N,fullBlankMatched:equal/(2*N),fullBlankIndependent:success/(N*N),cleanBits:n-1,correlationFreeEnergyInUnitsOf_kBT:(n-1)*Math.log(2)});}return {checks,data}}
+console.log(JSON.stringify(main(),null,2));

@@ -1,0 +1,124 @@
+\section{Curvature and canonical momentum from causal records}\label{sec:causalrecordcurvature}
+\emph{A qutrit at its input and output gives a record of a transformation. From nearby transformations we can construct an actual three-dimensional metric and calculate its intrinsic curvature. A single unitary record is not enough for arbitrary normal metric variations, or for a local canonical momentum. Here a finite coherent flag register makes both structures available. This is an operational metric of probe distinguishability; identifying it with spatial geometry and selecting its evolution remain further problems.}
+
+\subsection{One carrier, two ends, three curvature signs}
+For a unitary process $U\in SU(d)$ the normalized Choi record is $\ket{U}=\operatorname{vec}(U)/\sqrt d$. Its input marginal is $I/d$; an ordinary physical implementation of the record could use a reference. In the temporal interpretation the two indices are the input and output of one process. The overlap is $\operatorname{tr}(U^\dagger V)/d$. Put $A_i=-iU^\dagger\partial_iU$. The pure-state quantum tensor is
+\[
+ g_{ij}=d^{-1}\operatorname{tr}(A_iA_j),\qquad
+ i\langle U|dU\rangle=0 .
+\]
+The first equation follows by differentiating the overlap, the second from $\det U=1$. The causal unitary ray manifold is $PU(d)=SU(d)/Z_d$, with a bi-invariant Riemannian metric. Its sectional curvature on orthonormal generator pairs $X,Y$ is $\|[X,Y]\|_{\mathrm{HS}}^2/(4d)$, by the usual bi-invariant connection~\cite{recordmilnor}. But a spatial chart inside the manifold has its own extrinsic second fundamental form. For a qutrit, use $X_i=\sqrt{3/2}\,\sigma_i\oplus0$ and $N=\operatorname{diag}(1,1,-2)/\sqrt2$. Consider
+\[
+ U_a(x)=\exp\left(i\left[\sum_i x_iX_i+\tfrac a2(x_1^2-x_2^2)N\right]\right).
+\]
+At the origin all charts have identical $g=I$, zero first metric derivatives and identical generator commutators. Exponential normal coordinates in the ambient group give $B_{11}=aN,B_{22}=-aN$, with other second fundamental coefficients zero. Gauss' equation yields
+\[
+ K_{12}=3/2-a^2,\quad K_{13}=K_{23}=3/2,\qquad R=9-2a^2.
+\]
+The same local exchange directions can therefore yield either positive or negative intrinsic scalar curvature. A chart $U=e^{i(xA+yB)}e^{izC}$ with orthonormal diagonal $A,B$ and off-diagonal $C$ even gives $g=I$ everywhere despite $[A,C]\ne0$. Noncommutation alone is not spatial curvature. \C{L324}
+
+We reconstructed the curvature from just nineteen Choi record points and their squared pair overlaps, using the projector-cloud Gauss construction of Section~\ref{sec:clouds}. For $a=0,1,3$ and spacing 0.005 the computed scalars are $9.000655,7.000652,-8.999341$, compared with exact $9,7,-9$. The Berry field is zero in all three. There is no physical metric equation selecting the family.
+
+\subsection{The local dimension obstruction, and its finite remedy}
+A three-dimensional chart in $PU(d)$ has normal dimension $d^2-4$. Its purely normal metric variation is $\delta g_{ij}=-2\langle\eta,B_{ij}\rangle$. Independent variation of all six metric components by normal displacements therefore requires $d^2-4\ge6$. A single qutrit unitary channel has only five normal directions. Duplicating identical records does not increase this rank. Four-level unitary channels can attain six: choose three orthonormal tangent Hermitians and six orthonormal normal Hermitians in $\mathfrak{su}(4)$, with the latter as the six exponential Hessian jets. The normal response matrix is $-2I_6$. This is a local free-variation obstruction, not a no-go against all three-dimensional physical qutrit models. \C{L325}
+
+Although the local Berry curvature is zero, $\pi_1(PU(d))=Z_d$. A cyclic channel lift can end at $e^{2\pi ik/d}U(0)$; the oriented cyclic overlap product tends to $e^{-2\pi ik/d}$, as in known fractional topological phases~\cite{recordtopophase}. We verified the diagonal path $U(t)=\exp[it\operatorname{diag}(1,\ldots,1,1-d)/d]$ at $d=2,3,4,7$ through 1024 steps. Such a phase needs coherent control or a reference to be observable. A black-box channel does not reveal an overall unitary phase. \C{L326}
+
+Now retain $r$ coherent flags:
+\[
+ \ket{\Psi}=\sum_{a=0}^{r-1}\sqrt{p_a}e^{i\phi_a}\ket{U_a}\ket a,
+ \qquad p_a>0,\quad \sum_a p_a=1.
+\]
+The input marginal remains $I/d$. The Berry one-form is $-\sum_a p_a d\phi_a$ because each unitary block is traceless. Its curvature has rank $2(r-1)$ after fixing an overall phase. Independent generator variations have metric $p_a g^{(a)}$ in branch $a$, so low-probability branches carry weak distinguishability. Within this ansatz, six local canonical pairs require at least seven flags. Discarding the flag can lose the information. \C{L327}
+
+That bound is attained in a finite probe construction. Let $B_a$, $a=1,\dots,6$, be an orthonormal basis of symmetric $3\times3$ matrices in the trace pairing. Set $G_a=I+\eta B_a$ and $G_0=I-\eta\sum_a B_a$ for small positive $\eta$. They are positive and their uniform barycenter is $I$. Prepare $U_a(y)=\exp(i\sum_i y_i A_{ai})$ with three Hermitian generator combinations whose Gram matrix is $G_a$. At fixed flag parameters, the probe metric at $y=0$ is $g=\sum p_aG_a$. Its affine coordinate Jacobian is $\eta(I_6+\mathbf1\mathbf1^T)$, invertible with determinant $7\eta^6$. Set $\phi_0=0$ and $\phi_a=\operatorname{tr}[P(G_a-G_0)]$. This yields the exact canonical identity
+\[
+ i\langle\Psi|d\Psi\rangle=\operatorname{tr}(P\,dg)-d\sum_a p_a\phi_a .
+\]
+The Gaussian record result of Section~\ref{sec:orientedrecords} thus has a finite causal-channel counterpart. At $\eta=0.12$, all seven metrics are positive, minimum eigenvalue 0.71029. Sixteen random parameter choices verify the input marginal, probe metric to $5.2\times10^{-9}$, and oriented loop phase to $1.3\times10^{-15}$. \C{L328}
+
+The flag phases supply local momenta, not a new set of spacetime directions. They are periodic, so the canonical patch is local. Spatial variation of the flags contributes additional metric terms: identifying this local probe metric with a gluable physical metric requires a dynamical rule or a calibrated frame. None of these results supplies the gravitational Hamiltonian.
+
+\subsection{A solvable finite-copy kinetic evolution}
+The diagonal sector of the previous paired dilation kinetic observable admits an exact quantum evolution. Let $M$ independently prepared three-coordinate chirped Gaussian records interact via
+\[
+ H_M=\frac{1}{2(M-1)}\sum_{a<b}D_a^T C D_b,
+ \qquad C=I-\tfrac12\mathbf1\mathbf1^T .
+\]
+Here the commuting diagonal dilations have mean $\mu_i=-b_i/2$, covariance $\Sigma_{ii}=(1+b_i^2)/2$, $b_i=B_i/A_i$. Their spectral characteristic is $(\cosh s-i b_i\sinh s)^{-1/2}$. On tracing the other records, the first record is exactly a mixture of dilation displacements $u=tC\bar p/2$ where $\bar p$ is the empirical average of $M-1$ independent spectator spectral vectors. Fidelity $F$ to the pure mean-field record and reduced purity $\mathcal P$ obey
+\[
+ 1-F\le\frac{t^2\operatorname{tr}(C\Sigma C\Sigma)}{4(M-1)},\qquad
+ 1-\mathcal P\le\frac{t^2\operatorname{tr}(C\Sigma C\Sigma)}{2(M-1)} .
+\]
+The inequalities follow from $1-\cos x\le x^2/2$ and become sharp to leading order in $1/M$. A finite replica system is actually entangled for nonzero time. The limiting pure metric chart satisfies $\dot{\ln A_i}=2(Cm)_i$, $m_i=b_i/4$. Supplying the null kinetic constraint, $A_i=a_i^2$, and proper time conversion $d\tau=a_1a_2a_3dt$ gives the Bianchi I Kasner exponents $p_i=(Cm)_i/\sum(Cm)_i$ with $\sum p_i=\sum p_i^2=1$. The example $b=(0.4,0.4,1.6)$ yields $(2/3,2/3,-1/3)$. \C{L329}
+
+The quantum constraint is not yet satisfied: even at zero mean energy density,
+\[
+ \operatorname{Var}(H_M/M)=\frac{\mu^TC\Sigma C\mu}{4M}
+ +\frac{\operatorname{tr}(C\Sigma C\Sigma)}{8M(M-1)}>0.
+\]
+In the continuous diagonal dilation representation the exact zero energy level set of the nonzero multiplication polynomial has measure zero. Its normalizable kernel is trivial. A distributional constraint prescription, relational clock or different finite system is needed. Also the exact reduced position moments can diverge at finite time while fidelity and normalization remain regular, because exponential moments of the dilation distribution exist only in a finite strip. These are sharply different tests from a formal classical limit. The supplied replica coupling is indefinite, complete in replica index, and diagonal; this is not full nonlinear gravity or a stable unconstrained energy Hamiltonian. \C{L330}
+
+\subsection{A mass ruler and a graph-theoretic calibration obstruction}
+Consider classical position records of a centered Gaussian with precision $Q_s=K+sW$, $s=m^2$, $W$ positive diagonal. The covariance is $Q_s^{-1}$, with diagonal standard deviations $\sigma_i$. The dimensionless correlation matrix $R_s$ satisfies
+\[
+ R_s^{-1}=\operatorname{diag}(\sigma)Q_s\operatorname{diag}(\sigma).
+\]
+For attractive connected precision matrices, every off-diagonal correlation is positive, hence it can also be recovered from classical pair mutual information $I_{ij}=-\ln(1-R_{ij}^2)/2$. If the off-diagonal kinetic couplings are calibrated independently, every edge gives $a_{ij}=(R_s^{-1})_{ij}/K_{ij}=\sigma_i\sigma_j$. Taking logs gives the unsigned incidence matrix. Its nullspace vanishes precisely for connected nonbipartite graphs: on a triangle $\sigma_i^2=a_{ij}a_{ik}/a_{jk}$. Thus calibrated $K$ and two known distinct mass squares determine
+\[
+ w_i=\frac{(R_{s_2}^{-1})_{ii}/\sigma_{s_2,i}^2-(R_{s_1}^{-1})_{ii}/\sigma_{s_1,i}^2}{s_2-s_1}.
+\]
+Any common diagonal potential, including a curvature counterterm, cancels. The tetrahedral and Cs\'asz\'ar complete graphs permit this ruler while the bipartite Heawood/Szilassi graph admits an alternating gain ambiguity. An exact counterexample on Heawood has $W=2I$ versus the two partition values $1169/400,513/441$ with identical normalized records and off-diagonal couplings. Unknown kinetic couplings leave a further common diagonal rescaling. In 144 numerical tests the nonbipartite recovery residual was below $6.1\times10^{-14}$. \C{L331}
+
+A finite scalar comparator can distinguish the two matter responses: for an edge energy $c_{ij}\Omega_i\Omega_j(\varphi_i-\varphi_j)^2/2$, put $\chi=\Omega\varphi$. The precision is then
+\[ L-\operatorname{diag}[(L\Omega)/\Omega], \]
+with null vector $\Omega$. Define its supplied curvature comparator $r=6(L\Omega)/\Omega$. Adding $r/6$ recovers $L$, and the general mass precision is
+\[
+ Q_{\xi,s}=L+\operatorname{diag}[(\xi-1/6)r+s\Omega^2].
+\]
+On the stated positive mass branch two calibrated masses recover $\Omega$ independently of the unknown common coupling; a calibrated conformal reference can infer $\xi$ where $r\ne0$. Another 144 numerical tests have maximal $\Omega$ error $4.7\times10^{-14}$. This does not derive $\xi=1/6$ or prove that the graph comparator is continuum curvature; the known masses and edge calibration are physical inputs. \C{L332}
+
+\subsection{Exact clocks do not come for free}
+The inverse temporal collision separates data from the tick program $Z^{-r}\ket T$ (ninth-root phases). These three orthogonal states are Galois conjugate over the ternary Clifford coefficient field. In stabilizer-only circuits, including stabilizer ancillas and postselected adaptive measurements, the Galois automorphism fixes the coefficients and permutes the tick hypotheses. Thus a zero overlap with one forces zero with all: no finite number of identical copies permits unambiguous tick identification without an additional nonstabilizer reference. The replay checks 91,836 cyclotomic zero tests through three copies; optimal single-copy stabilizer readout success is 0.712386. \C{L333}
+
+For a decoded tick with three consecutive energy levels and coherent battery on $N$ consecutive levels, optimal energy-invariant unambiguous readout has success
+\[
+ P_{\mathrm{UD}}=\sum_e\min(p_e,p_{e-1},p_{e-2})\le\max(0,1-2/N).
+\]
+Filtering each energy sector and reading its Fourier states attains the first equality; a uniform battery attains the bound, by counting triples of consecutive occupied levels at every probability superlevel. Minimum-error readout instead has optimized error $\Theta(N^{-2})$, with optimal success 0.99960724 at $N=128$ versus 0.984375 for strict readout. Exact accepted clocks and approximations have different resource slopes. The logical clock Hamiltonian, phase calibration, and coherent battery are supplied; an incorrect common offset is a logical phase error and is not removed by syndrome consistency. \C{L334}
+
+\subsection{Relational genomes and their own energetic barriers}
+The earlier copying barrier depended on a fixed distinction between two species. Instead take a ring genome $g_i\in\{0,1\}$ and neighbor weights $w_i=1+(g_i\mathbin{\mathrm{xor}}g_{i+1})$. Target sites allow blank and two active types. A boundary between active and blank costs $w_i$; two active sites with incorrect relative parity also cost $w_i$. This law is invariant under simultaneous bit complement and has degree two. The exact minimum barrier from blank to a complete faithful relative copy is
+\[
+ B(g)=\min_i w_i+\max_i w_i .
+\]
+Necessity follows from activating across each edge and from every nontrivial interval cut having at least two boundary edges. Sufficiency follows by growing a single active interval with a light fixed boundary. The all-equal, mixed and alternating genomes require 2,3,4 units respectively. Two complementary genomes are exactly the complete zero-energy configurations; a single relative tether selects absolute orientation without raising the barrier. The even parity wall enumerator is $[\prod_i(1+z^{w_i})+\prod_i(1-z^{w_i})]/2$. Complete threshold checks cover 508 complement classes through size nine. \C{L335}
+
+Under a supplied open population model with mostly cap-three packets, a rare cap-six resource and checking with probability 0.9, 64 matched seed trajectories produce 80.453 faithful tagged low-cap descendant births per trajectory after hard-to-easy genome changes, where their ancestor cannot activate. Strict-only checking suppresses novelty; the unchecked comparator has many wrong births. The checked model uses roughly twice the packet expenditure of the unfiltered one. Coherent small-system propagation and stochastic population checks are separate experiments, not a closed quantum origin of life. Symmetric relative parity now determines the accessibility of energy and the copying barrier, rather than a fixed preference for an absolute local symbol. \C{L336}
+
+A calibrated inverse-$T$ program is enough to read an unknown tick in a single collision with Clifford feedforward. Another coherent calibration uses a same-$T$ three-level battery: projecting the joint program and reference to total energy $2\Delta$ cancels ninth-root phases up to a common phase, leaving three orthogonal stabilizer Bell states with probability $1/3$. This is an energy-invariant accepted measurement, not a demonstration that its Clifford circuit conserves energy at every gate. If $n$ coherent probes share one tick, one uniform three-level battery gives strict readout probability $1-a_n-a_{n-1}$ where $a_m=3^{-n}[x^m](1+x+x^2)^n$. The failure approaches $\sqrt{3/(\pi n)}$. One- or two-level batteries cannot give unambiguous readout for any $n$ in the supplied sector model. Thus long coherent histories can substitute for energy span; calibration remains necessary. \C{L337}
+
+The native reflection $R(y,e)=(2e-y,e)$ restores arbitrary input while retaining the continuous collision clock phase and Fisher information $8/3$. On the ternary secret-sharing clock, successive reflections from two encoded shares cancel the gauge label and implement logical controlled addition; recursively only $2^\ell$ scatterings are needed at code distance $2^\ell$. Yet intermediate physical error protection is not merely the endpoint code distance: a prefix is safe for a correctable erasure set $E$ exactly when its linear control vanishes on gauge differences supported in $E$. For level two, the grouped four-scatter schedule preserves 256,240,256,240,256 of the original correctable masks at successive slices; a crossed ordering has only 224 at the midpoint. An unsafe erased set can distinguish the payload Fourier label perfectly. The depth-first recursive census through 243 shares gives a dyadic minimum dangerous erasure weight $3\cdot2^{\nu_2(k)}$ for prefix $k$, except protected checkpoints divisible by $2^{\ell-1}$. \C{L338}
+
+The full odd-group linear collision on its complete input-output Hilbert space cannot preserve a nonconstant additive single-carrier Hamiltonian, even allowing different incoming and outgoing energies: off-diagonal matrix units become nonlocal, and averaging the remaining diagonal functional equation forces constants. A controlled reflection can conserve diagonal clock energy with an appropriately degenerate data sector, but the full collision requires an interaction energy or reference. This explicitly joins the clock and energy accounting problems. \C{L339}
+
+The same relational genome also implements useful reversible decoding. On its matching correlated substrate $y=b\oplus g$, a fixed descending nearest-neighbor CNOT ladder and two parent controls per link extract $N-1$ exact blanks and retain the unknown orientation $b$; independently uniform substrate succeeds with probability $2^{-(N-1)}$. Coherent superpositions of the two complementary programs retain their amplitudes on the orientation qubit. The circuit is reversible and local, and 262,128 identities verify it through size eight. The correlation is consumed as an accessible resource, not free energy created from nothing. The gate schedule and substrate are supplied, and this does not establish spontaneous decoding evolution. \C{L340}
+
+\subsection{Compact magnetic excursions in real quantum imaginary time}
+In the native tetrahedral rotor comparator, for a tetrahedron carrying unit integer magnetic charge, the sharp infimum of the sum of four face potentials $1-\cos B$ is $7/2$ (one reduced flux at the branch boundary $\pi$, three at $\pi/3$). Sharing faces gives $V\ge(7K/4)\sum_{\mathrm{tet}}|q_{\mathrm{tet}}|$. A wrapped real Gaussian variational state gives the quantum ground energy bound
+\[
+ E_g\le\tfrac12\sqrt{UK}\operatorname{tr}\sqrt{C^TC},
+\]
+where $C$ is the lattice curl. Wrapping contracts Fisher information and the compact cosine potential is bounded above by the quadratic lifted potential. Hence the volume-uniform mean absolute charge per tetrahedron is at most $(2\sqrt{54}/21)\sqrt{U/K}$. The spectral and stationary imaginary-time tests bound the time-averaged bulk defect density, not connected defect contours. \C{L341}
+
+For lifted smooth paths, a completed low-band-to-low-band plaquette slip costs at least
+\[8\cos(\epsilon/2)\sqrt{(1-f)K/(18U)},\]
+after reserving a fraction $f$ of the magnetic potential to bound persistent monopole charge. A Trotter polygon interpolation gives a ratio tending to one as the time slice shrinks. This avoids a vanishing one-slice action estimate but deterministic path action alone is not a probability estimate for nondifferentiable Brownian histories. A reversible ground-state diffusion gives a genuine normalized probability bound through forward/backward martingale cancellation: for a coarse block of duration $T$, the probability to take a given plaquette from reduced flux magnitude at most $\pi/4$ to at least $\pi/2$ is bounded by
+\[ 4\exp[-1/(192UT)].\] Choosing $T=1/\sqrt{UK}$ makes the cost exponential in $\sqrt{K/U}$, uniformly in volume. The connected contour and Wilson perimeter bounds still require control of persistent charged blocks and their correlations. \C{L342}
+
+The same forward and reversed martingale method controls joint crossings without assuming independent plaquettes. For $m$ distinct specified face/block pairs, the curl norm bound $\|C\|^2\le18$ bounds the sum of stopped martingales' quadratic variation even at overlapping spatial edges. One obtains
+\[
+ \Pr(\hbox{all }m\hbox{ cross})\le
+ 2^{3/2}\exp\left[-m\left(\frac1{2304UT}-\frac32\ln2\right)\right].
+\]
+With bounded-degree crossing-cell adjacency (maximum degree 47), a connected set count at most $47^{2(m-1)}$ then gives an exponential crossing-only cluster tail at sufficiently small fixed $U/K$. This is a probability bound for the normalized stationary quantum path law, not an independent-defect approximation. Persistent high-flux cells need not cross during a block, so the argument still does not establish the full Wilson perimeter law or an interacting photon pole. \C{L343}

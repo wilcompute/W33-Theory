@@ -1,0 +1,55 @@
+{
+  "actual_face_degree_max": 13,
+  "spacetime_degree_bound": 47,
+  "bracket_tests": 500,
+  "maximum_tested_ratio": 2.826430012781803,
+  "conservative_K_over_U_threshold": 405498640.3123014,
+  "cluster_bound_examples": [
+    {
+      "K_over_U": 1000000.0,
+      "alpha": -0.6056929930621402,
+      "cluster_decay_exponent": -8.305988196482257,
+      "log_bounds": {
+        "1": 0,
+        "4": 0,
+        "16": 0,
+        "64": 0
+      }
+    },
+    {
+      "K_over_U": 100000000.0,
+      "alpha": 3.3005570069378596,
+      "cluster_decay_exponent": -4.399738196482257,
+      "log_bounds": {
+        "1": -2.2608362360979415,
+        "4": 0,
+        "16": 0,
+        "64": 0
+      }
+    },
+    {
+      "K_over_U": 1000000000.0,
+      "alpha": 12.685442684752005,
+      "cluster_decay_exponent": 4.985147481331888,
+      "log_bounds": {
+        "1": -11.645721913912087,
+        "4": -26.601164357907752,
+        "16": -86.4229341338904,
+        "64": -325.71001323782104
+      }
+    },
+    {
+      "K_over_U": 10000000000.0,
+      "alpha": 42.36305700693786,
+      "cluster_decay_exponent": 34.66276180351774,
+      "log_bounds": {
+        "1": -41.32333623609794,
+        "4": -145.31162164665116,
+        "16": -561.2647632888641,
+        "64": -2225.0773298577155
+      }
+    }
+  ],
+  "scope": "Checks graph and arithmetic for exact joint martingale inequality; does not simulate rare path events."
+}
+
