@@ -1,0 +1,96 @@
+\section{What changes when a second pointer measures volume?}\label{sec:volume_pointer}
+
+The shape experiment in Section~\ref{sec:recordshape} used two directions of symmetry. Here we let the spatial metric vary in all three directions. This exposes a problem with the sign of the response. If a record changes, its probability of passing the old test can only go down. In gravity a uniform expansion and a distortion at fixed volume enter the kinetic energy with opposite signs. One probability cannot do both jobs.
+
+\subsection{A clock with a cost}
+
+First give the earlier clock an operational realization. Divide a prescribed characteristic into steps of size $\epsilon$. At each step prepare $m$ independent records and test each against its neighbour. The probability that the entire batch passes is $F^m$. Repeat with fresh preparations until it passes. The mean number of attempts is $F^{-m}$. One may also repeat an entire path experiment, accepting only if all links pass. Its log mean attempts are the sum of the link losses. For $F=1-\epsilon^2 I+O(\epsilon^3)$ and $m=\lfloor t/\epsilon\rfloor$, the limit is
+\[
+ \sum_{\rm links}-m\log F\longrightarrow\int t I\,dt.
+\]
+Thus the path waiting factor realizes the gain in $\sqrt t\,\Omega$. The same limit holds for independent Poisson counts of mean $t/\epsilon$, by the generating function. Bounded counts give zero log gain. On $1\le t\le2$ with $G=\mathrm{diag}(e^{0.6t},e^{-0.6t})$ the target is $\log(2)/4+0.135$. At 1024 steps the error was $0.000105$, using 1,572,352 comparisons per full attempt. \C{L281}
+
+This is an ensemble statistic. The protocol prescribes how preparations scale, which path is compared and what counts as a successful clock cycle. It supplies neither an intrinsic proper time nor the geometric dilution factor. Correlated copies need not have the product success probability.
+
+\subsection{The sign as a measurable phase}
+
+Write $g$ for a positive spatial metric. Use the Gaussian pointer of Section~\ref{sec:recordshape} and a one-dimensional pointer of precision $\det g$. Work in a common transported frame, so relative determinant changes compare volumes in the same coordinates. For $g'=g+\epsilon X$ let $f=F(g,g')$, $h=F(\det g,\det g')$. The determinant derivative gives, for $A=g^{-1}X$,
+\[
+ \lim_{\epsilon\to0}\frac{8}{\epsilon^2}\log(h/f)
+ =\mathrm{tr}(A^2)-(\mathrm{tr} A)^2.
+\]
+For $X=g$ the right side is $-6$. For a nonzero trace-free deformation it is positive. With $X$ twice the extrinsic curvature this is four times the gravitational kinetic combination. Choosing the normal derivative, including removal of the shift, is part of that identification. \C{L282}
+
+A reversible interference experiment can read this contrast without waiting for rare successes. In one arm apply opposite partial swaps to the two pointer pairs. Since the swap squares to the identity and its expectation is the squared overlap, the coherence factor for $m$ fresh pairs of each type is
+\[
+ [(\cos a-if\sin a)(\cos a+ih\sin a)]^m,\qquad
+ a=8/(m\epsilon^2).
+\]
+If $m\epsilon^2\to\infty$, its log magnitude is $O(1/(m\epsilon^2))$ and the phase approaches the stated contrast modulo $2\pi$. This follows by expanding around $f=h=1$, where the two factors cancel exactly. At $\epsilon=1/64$ and $m=64^4$ the phase was $-0.540741$ against a finite-step target $-0.540742$, with visibility $0.99406$. The large run evaluates the formula. A separate small-register simulation tests the circuit. The control signs are inputs. \C{L283}
+
+\subsection{Do local time advances agree?}
+
+Allow a relative weight $\lambda$ on the volume loss. For kinetic form $\mathrm{tr}(A^2)-\lambda(\mathrm{tr} A)^2$, inversion gives trace coefficient $b=\lambda/(3\lambda-1)$, excluding the singular case $\lambda=1/3$. Consider the following restricted canonical model with arbitrary three-dimensional data, $v=\sqrt{\det g}$, spatial Ricci scalar $R$, upper momentum density $P$, $\tau=g_{ij}P^{ij}$ and scalar momentum $p$:
+\[
+ H[N]=\int N\left[
+ \frac{P^{ij}P_{ij}-b\tau^2+p^2/2}{v}
+ +v\left(-R+\frac{c^2}{2}|\nabla\phi|^2+V(\phi)\right)\right]d^3x .
+\]
+We supply the curvature potential, the canonical variables and the demand that changing the order of two local advances amount to a spatial relabelling. These are substantial gravitational inputs.
+
+Set $W^i=g^{ij}(N\partial_j M-M\partial_j N)$. The required relabelling generator is $D_g[W]+D_\phi[W]$, where $D_g=\int P^{ij}(\mathcal L_Wg)_{ij}$ and $D_\phi=\int p W^i\partial_i\phi$. In the bracket of two advances, terms containing no derivatives of the smearings cancel. The curvature variation contracts the Hessian minus its trace with $P_{ij}-b\tau g_{ij}$. The scalar gradient variation contributes $c^2 D_\phi$. On a periodic slice the result is
+\[
+ \{H[N],H[M]\}=D_g[W]+c^2D_\phi[W]+2(2b-1)\int\tau\nabla_i W^i\,d^3x .
+\]
+Requiring equality for arbitrary data therefore selects $b=1/2$, $\lambda=1$ and $c^2=1$. This fixes the relative weight of the two pointer rates within the ansatz. It leaves $V$ free. In particular this calculation does not select the nonminimal curvature coupling discussed in Section~\ref{sec:proofreading}. A field-dependent coefficient of $R$ requires revisiting the canonical momenta. For related constraint analyses see \href{https://arxiv.org/abs/1809.03436}{the initial value formulation of the $\lambda$--$R$ model} and the earlier trapped-exchange analysis in this repository. \C{L284}
+
+We tested this identity without substituting the continuum curvature variation. On a periodic cube we varied the discretized curvature functional along the momentum-generated metric velocity using an imaginary step. The imaginary part divided by the step gives the directional derivative. We antisymmetrized and compared with an independent spatial Lie derivative. Four smooth off-shell samples using all three axes determine two unknown coefficients by least squares. \C{L285}
+
+\begin{center}\small
+\begin{tabular}{rrrrr}\toprule
+sites per axis & fitted $b$ & fitted $c^2$ & error at $(1/2,1)$ & without volume\\\midrule
+8 & 0.500141 & 1.151040 & 0.020084 & 0.9671\\
+16 & 0.499730 & 1.017381 & 0.002484 & 1.0583\\
+32 & 0.499978 & 1.001251 & 0.000180 & 1.0656\\
+40 (fresh data) & 0.499968 & 1.000896 & 0.000185 & 0.7277\\\bottomrule
+\end{tabular}
+\end{center}
+
+Errors are maxima of smeared, coordinate-averaged residuals. The last row changes the samples. This tests continuum consistency. It does not establish an exactly closing finite constraint algebra or a microscopic derivation of the spatial curvature term.
+
+\subsection{Quantizing the surviving linear modes}
+
+Linearize at a flat background with vanishing vacuum energy. At each nonzero wavevector $k$ the momentum constraints and spatial gauge remove the longitudinal pairs. The scalar constraint and time gauge remove the transverse trace pair. In transverse traceless gauge the remaining tensors are the kernel of $T\mapsto(Tk,\mathrm{tr}T)$ on symmetric matrices. For $k$ along the third axis this map has rank four. Two oscillators remain. Canonically normalizing the quadratic theory gives $H_k=\sum_s(p_s^2+|k|^2q_s^2)/2$ over independent real modes. With $\hbar=1$ each vacuum coordinate has positive excitation weight $1/(2|k|)$ at energy $|k|$.
+
+For a separate staggered free-field check use $2\sin(k_i/2)$ in a centred Fourier frame. A $24^3$ grid gives 13,823 nonzero momenta and 27,646 real oscillator coordinates after the reality condition. A collocated $\sin k_i$ symbol instead has eight zero momenta including the origin. This is a different discretization from the bracket test. A truncated oscillator verifies the vacuum line but fails the exact canonical commutator at the top state. \C{L286}
+
+Diagonalizing rotations on the six symmetric components over the direction sphere, we multiplied neighbouring eigenvector overlaps around each angular cell. The summed phases divided by $2\pi$ give opposite Chern numbers of magnitude four, consistent with \href{https://arxiv.org/abs/2404.11696}{Palmerduca and Qin}. The physical reduction was imposed before quantization. We have no quantum nonlinear constraint algebra.
+
+\subsection{Why binding energy matters}
+
+In a weak uniform gradient $\gamma$ let a slow composite have Hamiltonian
+$M+P_x^2M^{-1}/2+\gamma XQ$ with positive internal mass matrix $M$ and Hermitian charge $Q$. The acceleration is
+\[
+ -\frac{\gamma}{2}\{M^{-1},Q\}
+ +\frac{i\gamma}{2}\{X,P_x\}[Q,M^{-1}].
+\]
+On initial product states with zero mean symmetrized position--momentum product, universal unit response for every internal state requires $\{M^{-1},Q\}=2I$. In the mass basis every entry is fixed because $m_i^{-1}+m_j^{-1}>0$. Thus $Q=M$, which also removes the second term. In a real four-level model, ten probes recovered the entire charge including binding. Omitting binding at strength $0.9$ gave responses from $0.752$ to $1.461$. A shared readout of bare constituents is insufficient. This diagnostic assumes a massive slow probe. It does not derive the universal coupling or cover all radiative systems. \C{L287}
+
+\subsection{Why eight appears in the exceptional construction}
+
+Section~\ref{sec:recordshape} constructed squared overlaps $F^8$ on the exceptional positive cone. Here is a lower bound when the amplitudes themselves are real nonnegative powers $F^{p/2}$. Allow the two by two block to change determinant and leave a unit spectator. Removing positive factors on each argument reduces the kernel to
+\[
+ K(X,Y)=\Delta(X+Y)^{-\beta},\quad
+ \Delta(t,x)=t^2-|x|^2,\quad x\in\mathbb R^9,\quad \beta=p/2 .
+\]
+If this is a Gram kernel, its mixed derivative Gram matrix at $X=Y=(1/2,0)$ for $1,-\partial_t,\Box$ is positive semidefinite by finite differences. Here $\Box=\partial_t^2-\nabla_x^2$. Write $A=4\beta(\beta-4)$. Differentiating gives $\Box\Delta^{-\beta}=A\Delta^{-\beta-1}$ and the matrix
+\[
+ \begin{pmatrix}
+ 1&2\beta&A\\
+ 2\beta&2\beta(2\beta+1)&(2\beta+2)A\\
+ A&(2\beta+2)A&4(\beta+1)(\beta-3)A
+ \end{pmatrix}.
+\]
+The last Schur complement is $80\beta(\beta-4)$. Thus $p=8$ is the smallest positive power for these amplitudes on the full cone. For unspecified complex phases, applying the test to the squared overlaps themselves only forces $p\ge4$. The variable determinant is essential to this argument. This is a direct special case of the determinant positivity framework of \href{https://arxiv.org/abs/1301.2449}{Scott and Sokal}. \C{L288}
+
+There is also a symmetry check. If $L_z$ is left octonion multiplication and $u,v$ are orthonormal, take $A=uv^T-vu^T$, $B=L_u L_v^T/2$, $C=L_u^TL_v/2$. Polarization of norm composition gives $BL_z-L_zC=L_{Az}$. This keeps the cubic term $x^TL_z y$ fixed under the three simultaneous rotations. We checked all 28 coordinate generators on eight basis elements and one finite rotation each. Triality preserves the determinant construction. Its symmetry alone does not set a physical copy count. \C{L289}

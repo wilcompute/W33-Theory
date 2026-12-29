@@ -1958,5 +1958,68 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13128_higgs.py",
   "kill": "a wave for which the ratio departs from one as the lattice is refined"
+ },
+ {
+  "id": "L281",
+  "claim": "Growing comparison counts give a finite path waiting factor",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_volume_pointer.tex",
+  "kill": "a different product limit"
+ },
+ {
+  "id": "L282",
+  "claim": "A volume pointer supplies the trace subtraction",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_volume_pointer.tex",
+  "kill": "failure of the log determinant expansion"
+ },
+ {
+  "id": "L283",
+  "claim": "Opposite partial swaps approximate the signed contrast",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/volume_pointer_closure/swap.py",
+  "kill": "a persistent phase error in the weak limit"
+ },
+ {
+  "id": "L284",
+  "claim": "Undeformed closure fixes the trace weight and minimal scalar speed in the given family",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_volume_pointer.tex",
+  "kill": "a surviving off-shell bracket term"
+ },
+ {
+  "id": "L285",
+  "claim": "Independent spatial variations recover both bracket coefficients",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/volume_pointer_closure/bracket.py",
+  "kill": "failure of refinement on smooth data"
+ },
+ {
+  "id": "L286",
+  "claim": "The reduced oscillators pass mode and helicity checks",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/volume_pointer_closure/spectrum.py",
+  "kill": "extra nonzero modes or a wrong Chern number"
+ },
+ {
+  "id": "L287",
+  "claim": "Universal slow response requires full mass including binding",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_volume_pointer.tex",
+  "kill": "a second Hermitian solution"
+ },
+ {
+  "id": "L288",
+  "claim": "Power eight is minimal for nonnegative power amplitudes on the full cone",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08_volume_pointer.tex",
+  "kill": "a lower positive power with a Gram realization"
+ },
+ {
+  "id": "L289",
+  "claim": "The cubic passes all coordinate triality checks",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/volume_pointer_closure/triality.py",
+  "kill": "a failed generator"
  }
 ]
