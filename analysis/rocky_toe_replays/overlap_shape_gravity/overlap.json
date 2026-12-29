@@ -1,0 +1,86 @@
+[
+  {
+    "n": 32,
+    "weight": 1.0,
+    "stationarity": 4.215378046623641e-16,
+    "shape_det_error": 4.440892098500626e-16,
+    "lapse_gradient_error": 0.01919541979051718,
+    "log_clock_max": 0.14420389256492847,
+    "ricci": 0.14044275520897098,
+    "no_feedback": 0.36855137372427915,
+    "double_feedback": 0.4577040968628021,
+    "cross_max": 0.13224494983671933
+  },
+  {
+    "n": 64,
+    "weight": 1.0,
+    "stationarity": 4.909267437014364e-16,
+    "shape_det_error": 6.661338147750939e-16,
+    "lapse_gradient_error": 0.00777938494896381,
+    "log_clock_max": 0.16192127689874056,
+    "ricci": 0.052641446140073746,
+    "no_feedback": 0.3804708313205498,
+    "double_feedback": 0.44525227033646364,
+    "cross_max": 0.13105645086499998
+  },
+  {
+    "n": 128,
+    "weight": 1.0,
+    "stationarity": 5.577135975265435e-16,
+    "shape_det_error": 6.661338147750939e-16,
+    "lapse_gradient_error": 0.0018100030647020806,
+    "log_clock_max": 0.1674558953441876,
+    "ricci": 0.013163326592605037,
+    "no_feedback": 0.3833273144778219,
+    "double_feedback": 0.3993061003754332,
+    "cross_max": 0.1307527167248364
+  },
+  {
+    "n": 256,
+    "weight": 1.0,
+    "stationarity": 6.70687463899533e-16,
+    "shape_det_error": 6.661338147750939e-16,
+    "lapse_gradient_error": 0.00038889468179525554,
+    "log_clock_max": 0.16892512049597355,
+    "ricci": 0.002955786117532583,
+    "no_feedback": 0.3840319225407166,
+    "double_feedback": 0.38734532718464654,
+    "cross_max": 0.1306760983463518
+  },
+  {
+    "n": 512,
+    "weight": 1.0,
+    "stationarity": 7.342217112071836e-16,
+    "shape_det_error": 8.881784197001252e-16,
+    "lapse_gradient_error": 8.705291671770067e-05,
+    "log_clock_max": 0.1693139886927676,
+    "ricci": 0.0006783320433811912,
+    "no_feedback": 0.384207454729927,
+    "double_feedback": 0.3849139148670441,
+    "cross_max": 0.13069885592156527
+  },
+  {
+    "n": 1024,
+    "weight": 1.0,
+    "stationarity": 8.688796210298833e-16,
+    "shape_det_error": 8.881784197001252e-16,
+    "lapse_gradient_error": 2.0378515431504485e-05,
+    "log_clock_max": 0.16940915662723124,
+    "ricci": 0.00016103207281237264,
+    "no_feedback": 0.38425129865767144,
+    "double_feedback": 0.384410770646755,
+    "cross_max": 0.13069442119059338
+  },
+  {
+    "n": 256,
+    "weight": 0,
+    "stationarity": 6.897152120266536e-16,
+    "shape_det_error": 6.661338147750939e-16,
+    "lapse_gradient_error": 0.08415955487854287,
+    "log_clock_max": 0.23338617206480972,
+    "ricci": 0.9174281365895045,
+    "no_feedback": 0.6351309314594795,
+    "double_feedback": 1.8286776881466325,
+    "cross_max": 0.13993894868931273
+  }
+]
