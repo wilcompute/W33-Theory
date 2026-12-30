@@ -288,6 +288,8 @@
 | Confirmed waves; massive fermions; learning from dice; static page law; wall (13127) | Split-half confirmation cuts SJ surplus 119->2.8 in 1+1 (still grows; 3+1 untestable at N=1600). Mass energy weight 3/2 (Speranza Delta=3). Dice-born worlds learn 8/8 vs 0/8. Page law injective (8.1M states), fixed order 4/4. CORRECTS 13126: inherited wall holds 62-65% at error 1e-5. |
 | Does the balance rule fix the Higgs curvature coupling? (13128) | yes: xi=1/6 only |
 | Do the record-distance and balance routes to gravity agree? (13129) | yes: one theory, two metrics |
+| Must directions be added to space? (13145) | no, they follow from the partner list |
+| What does gravity still lack here? (13145) | the law by which matter bends the frames |
 | Is there an electron for atoms? (13144) | yes with a frame at each text; origin of frames and handedness open |
 | Can a large round world exist without a long rule book? (13144) | yes for long waves, grown from a large round seed; electrons fail there so far |
 | Can space expand at no cost? (13143) | no; one-step births cost at least 4 |
