@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13140:** random 4-5 letter rules also give CLOSED universes, three-spheres of 5880/6600/12360 texts, each with symmetry order exactly 14400 (600-cell, H4); wrong relations heal, an extra text settles at 11 in A15 and Z; d+d* on simplices of A15 gives Landau zero modes and Dirac levels; equal shares give one speed; nameless marks give Planck.
+
 **Pass 13139:** long waves on the five-letter (A15) floor are round up to 4.3e-4 (ka)^2; hydrogen in that space from sharing ticks (1/r to 2e-4; 1s 1.444/1.156/1.050 -> 1); pairs-only emission rate 0.014 -> 1.02 with absorber depth; random 3-letter rules invent the Zr4Al3 (Z) pattern 30/30, 12 rules, neighbour counts equal to the real crystal.
 
 **Pass 13138:** 3+1 floor hidden exactly by hop counters + lots (round cone supplied); inside part of the massive 3+1 wave = function of N, two Dirac steps .96/1.01/1.02 at 3000 events; pair-of-ticks phase gives zero net push (Wheeler-Feynman); FIVE letters and 32 rules grow flat A15, unique among 4140 (corrects 64 of 13137); deeds beat words for facts nobody can check.

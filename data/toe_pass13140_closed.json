@@ -1,0 +1,232 @@
+[
+ {
+  "letters": 5,
+  "rules": 19,
+  "n": 14000,
+  "how": "flat?",
+  "times": 1
+ },
+ {
+  "letters": 4,
+  "rules": 18,
+  "n": 5880,
+  "how": "closed",
+  "times": 2,
+  "pairs": 38880,
+  "families": 33000,
+  "euler": 0,
+  "per_pair": 5.092592592592593,
+  "sphere": true,
+  "letter_counts": [
+   1320,
+   1440,
+   720,
+   2400
+  ],
+  "partners": {
+   "12": 3960,
+   "15": 1200,
+   "17": 720
+  },
+  "symmetry_candidates": 14400,
+  "symmetry": 14400,
+  "kinds": [
+   120,
+   720,
+   1200,
+   1440,
+   2400
+  ],
+  "centres": {
+   "steps": 4,
+   "partners": [
+    12
+   ],
+   "pairs": 720,
+   "trios": 1200,
+   "families": 600,
+   "per_pair": [
+    5
+   ]
+  }
+ },
+ {
+  "letters": 4,
+  "rules": 20,
+  "n": 6600,
+  "how": "closed",
+  "times": 2,
+  "pairs": 43200,
+  "families": 36600,
+  "euler": 0,
+  "per_pair": 5.083333333333333,
+  "sphere": true,
+  "letter_counts": [
+   1440,
+   2400,
+   1560,
+   1200
+  ],
+  "partners": {
+   "12": 5400,
+   "18": 1200
+  },
+  "symmetry_candidates": 14400,
+  "symmetry": 14400,
+  "kinds": [
+   120,
+   1200,
+   1440,
+   1440,
+   2400
+  ],
+  "centres": {
+   "steps": 5,
+   "partners": [
+    12
+   ],
+   "pairs": 720,
+   "trios": 1200,
+   "families": 600,
+   "per_pair": [
+    5
+   ]
+  }
+ },
+ {
+  "letters": 4,
+  "rules": 18,
+  "n": 5880,
+  "how": "closed",
+  "times": 1,
+  "pairs": 38880,
+  "families": 33000,
+  "euler": 0,
+  "per_pair": 5.092592592592593,
+  "sphere": true,
+  "letter_counts": [
+   0,
+   720,
+   2400,
+   1320,
+   1440
+  ],
+  "partners": {
+   "12": 3960,
+   "15": 1200,
+   "17": 720
+  },
+  "symmetry_candidates": 14400,
+  "symmetry": 14400,
+  "kinds": [
+   120,
+   720,
+   1200,
+   1440,
+   2400
+  ],
+  "centres": {
+   "steps": 4,
+   "partners": [
+    12
+   ],
+   "pairs": 720,
+   "trios": 1200,
+   "families": 600,
+   "per_pair": [
+    5
+   ]
+  }
+ },
+ {
+  "letters": 5,
+  "rules": 20,
+  "n": 6600,
+  "how": "closed",
+  "times": 2,
+  "pairs": 43200,
+  "families": 36600,
+  "euler": 0,
+  "per_pair": 5.083333333333333,
+  "sphere": true,
+  "letter_counts": [
+   1440,
+   2400,
+   1200,
+   120,
+   1440
+  ],
+  "partners": {
+   "12": 5400,
+   "18": 1200
+  },
+  "symmetry_candidates": 14400,
+  "symmetry": 14400,
+  "kinds": [
+   120,
+   1200,
+   1440,
+   1440,
+   2400
+  ],
+  "centres": {
+   "steps": 5,
+   "partners": [
+    12
+   ],
+   "pairs": 720,
+   "trios": 1200,
+   "families": 600,
+   "per_pair": [
+    5
+   ]
+  }
+ },
+ {
+  "letters": 5,
+  "rules": 31,
+  "n": 12360,
+  "how": "closed",
+  "times": 1,
+  "pairs": 81360,
+  "families": 69000,
+  "euler": 0,
+  "per_pair": 5.088495575221239,
+  "sphere": true,
+  "letter_counts": [
+   3600,
+   1320,
+   2400,
+   3600,
+   1440
+  ],
+  "partners": {
+   "12": 7440,
+   "14": 3600,
+   "15": 1200,
+   "42": 120
+  },
+  "symmetry_candidates": 14400,
+  "symmetry": 14400,
+  "kinds": [
+   120,
+   1200,
+   1440,
+   2400,
+   3600,
+   3600
+  ],
+  "centres": {
+   "steps": 3,
+   "partners": [
+    12
+   ],
+   "pairs": 720,
+   "trios": 1200,
+   "families": 600,
+   "per_pair": [
+    5
+   ]
+  }
+ }
+]
