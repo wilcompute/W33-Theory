@@ -141,3 +141,10 @@ a.set_ylim(0, 1.35); a.set_xlabel("time"); a.set_ylabel("size of the orbit"); a.
 for n, c, m, l in (("toe_pass13153_light_120_1_0.05_0_pairs", B, "s", "own light only"), ("toe_pass13154_shared_120_1_0.05_0_shared", A, "o", "shared light")):
     z = np.array(D(n)["history"]); a.semilogy(z[:, 0], z[:, 1], color=c, marker=m, ms=3.5, lw=1.4, label=l)
 a.set_xlabel("round of blind trials"); a.set_ylabel("unrest"); a.legend(frameon=False, loc="center right"); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_letgo")
+z = [D(f"toe_pass13155_near_{n}_{k}_9.0_1.2_0.9") for n, k in ((800, 11), (800, 12), (800, 13), (800, 21), (1200, 31), (1200, 32), (1200, 33), (1200, 34), (3000, 1), (3000, 4))]; f, ax = plt.subplots(1, 2, figsize=(7.2, 2.9)); a = ax[0]
+for k, c, m, n in (("texts", B, "s", "first calculation"), ("texts_clean", A, "o", "idle push removed")):
+    a.plot(range(1, 11), [q[k]["time"] / q["smooth"]["time"] for q in z], color=c, marker=m, ms=5, lw=0, label=n)
+a.axhline(1, color=T1, lw=1); a.set_ylim(0.6, 1.25); a.set_xticks(range(1, 11)); a.set_xlabel("random floor"); a.set_ylabel("time to fall / smooth space"); a.legend(frameon=False, loc="upper left", ncol=2, fontsize=8, columnspacing=1, handletextpad=.2); a = ax[1]
+for n, c, m, l in (("11_6_own", B, "s", "quiet at own place"), ("11_6_deaf10", A, "o", "deaf to long waves"), ("12_0_whole", T1, None, "no births")):
+    r = [q for q in D("toe_pass13155_whole_tidy_1_0.04_" + n)["rows"] if q["t"] < 0.45]; a.plot([q["t"] for q in r], [np.mean(q["power"][:10]) for q in r], color=c, marker=m, ms=4, lw=1.4, label=l)
+a.set_xlabel("time"); a.set_ylabel("strength of ten longest waves"); a.legend(frameon=False, loc="upper left", fontsize=8); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_memory")

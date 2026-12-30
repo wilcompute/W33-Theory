@@ -288,7 +288,10 @@
 | Confirmed waves; massive fermions; learning from dice; static page law; wall (13127) | Split-half confirmation cuts SJ surplus 119->2.8 in 1+1 (still grows; 3+1 untestable at N=1600). Mass energy weight 3/2 (Speranza Delta=3). Dice-born worlds learn 8/8 vs 0/8. Page law injective (8.1M states), fixed order 4/4. CORRECTS 13126: inherited wall holds 62-65% at error 1e-5. |
 | Does the balance rule fix the Higgs curvature coupling? (13128) | yes: xi=1/6 only |
 | Do the record-distance and balance routes to gravity agree? (13129) | yes: one theory, two metrics |
-| Do free bodies spiral in? (13154) | yes; 15 per cent faster than open-space Einstein, cause open |
+| Do free bodies spiral in? (13154, 13155) | yes, at Einstein's rate: .98 +- .05 of the smooth box |
+| Shared light with matter? (13155) | Einstein static weak law if each text holds its bend; strong and moving open |
+| Is information lost when partnerships end? (13155) | yes, ~.08 bit per ending in the test, short waves; no record under the simplest rule |
+| World from few texts? (13155) | fails, constraints break at first births; open |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |
 | Can partnerships end? (13154) | yes, in the quantum state, one wave lost each; globally quiet start open |
 | Density ripples (13154) | P = 2/(horizon entropy per e-fold); target 9.5e8 to be counted |

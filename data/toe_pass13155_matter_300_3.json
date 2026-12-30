@@ -1,0 +1,107 @@
+{
+ "texts": 300,
+ "seed": 3,
+ "pairs": 2310,
+ "possible_gaps": 1407,
+ "rows": [
+  {
+   "matter": "smooth lump and hole",
+   "one": {
+    "gap_match": 0.8114987031216593,
+    "brightness_excess_of_Einstein": 0.518533369105675,
+    "clock_match": 0.9225878678305641,
+    "clock_ratio": 0.41671630342588195,
+    "excess_of_random": 0.7865958835415576,
+    "random_match": 0.6193911917602736
+   },
+   "shared": {
+    "gap_match": 0.7029256358551448,
+    "brightness_excess_of_Einstein": 0.9509815747023651,
+    "clock_match": 0.9082712810689636,
+    "clock_ratio": 2.063844426758949,
+    "excess_of_random": 0.8972800129476115,
+    "random_match": 0.6020746152313302
+   },
+   "smooth": {
+    "gap_match": 0.9643233034621809,
+    "brightness_excess_of_Einstein": 0.13058267809766022,
+    "clock_match": 0.9383536696808867,
+    "clock_ratio": 4.541644917511615,
+    "excess_of_random": 1.5342023566036591,
+    "random_match": 0.5921581453517216
+   },
+   "long_waves": {
+    "Einstein_wave_shapes": 0.005981789386255714,
+    "light_wave_shapes": 0.057894791821726806,
+    "trace_ratio": 1.0030353305851174,
+    "random_wave_shapes": 0.16995743650230807
+   }
+  },
+  {
+   "matter": "single text and hole",
+   "one": {
+    "gap_match": 0.844433046109654,
+    "brightness_excess_of_Einstein": 0.4023924294462291,
+    "clock_match": 0.7369450013998526,
+    "clock_ratio": 1.2363350757400995,
+    "excess_of_random": 0.7987021795182518,
+    "random_match": 0.6303910039571526
+   },
+   "shared": {
+    "gap_match": 0.7720799921367695,
+    "brightness_excess_of_Einstein": 0.6146433134669032,
+    "clock_match": 0.7251415524002738,
+    "clock_ratio": 6.268047510704691,
+    "excess_of_random": 0.9021640967735798,
+    "random_match": 0.6317133346326069
+   },
+   "smooth": {
+    "gap_match": 0.964229113342045,
+    "brightness_excess_of_Einstein": 0.11893198415018125,
+    "clock_match": 0.735185445444484,
+    "clock_ratio": 13.109667331300376,
+    "excess_of_random": 1.2621868518207653,
+    "random_match": 0.6483524148072742
+   },
+   "long_waves": {
+    "Einstein_wave_shapes": 0.017433325638060576,
+    "light_wave_shapes": 0.1476680930969805,
+    "trace_ratio": 1.0042507903599,
+    "random_wave_shapes": 0.922611213114546
+   }
+  },
+  {
+   "matter": "random masses",
+   "one": {
+    "gap_match": 0.8407317912064833,
+    "brightness_excess_of_Einstein": 0.41476745210671595,
+    "clock_match": 0.8084919301763315,
+    "clock_ratio": 1.4001681827583825,
+    "excess_of_random": 0.7740668749510657,
+    "random_match": 0.636065688258916
+   },
+   "shared": {
+    "gap_match": 0.7422871050721334,
+    "brightness_excess_of_Einstein": 0.7589486544382429,
+    "clock_match": 0.7979742694839829,
+    "clock_ratio": 6.931191972287003,
+    "excess_of_random": 0.8969690524810627,
+    "random_match": 0.632573716772953
+   },
+   "smooth": {
+    "gap_match": 0.9625199334952715,
+    "brightness_excess_of_Einstein": 0.12840451082516835,
+    "clock_match": 0.7711128663599401,
+    "clock_ratio": 16.111772816716254,
+    "excess_of_random": 1.1550565970752174,
+    "random_match": 0.6459419217426157
+   },
+   "long_waves": {
+    "Einstein_wave_shapes": 0.01682165733327706,
+    "light_wave_shapes": 0.17655323306116763,
+    "trace_ratio": 1.002455415596319,
+    "random_wave_shapes": 0.6660961667901746
+   }
+  }
+ ]
+}

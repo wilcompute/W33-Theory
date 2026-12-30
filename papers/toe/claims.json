@@ -995,9 +995,9 @@
  },
  {
   "id": "I75",
-  "claim": "Two bodies with Newton attraction and one energy-conserving coupling to the lengths of a random flat list spiral inward, 15 per cent faster than the open-space quadrupole formula for the same soft bodies and 24 per cent faster than smooth theory in the same box, scatter 8 per cent; cause of the excess unknown",
+  "claim": "Two bodies with Newton attraction and one energy-conserving coupling to the lengths of a random flat list spiral inward; with the push restricted to motions that have stiffness the time is 0.98 of smooth theory in the same box, scatter 0.05 on ten lists (first calculation 0.83, corrected in Pass 13155)",
   "status": "computed",
-  "evidence": "analysis/toe_pass13154_spiral.py",
+  "evidence": "analysis/toe_pass13155_near.py",
   "kill": "agreement or growing disagreement on larger lists"
  },
  {
@@ -1016,7 +1016,7 @@
  },
  {
   "id": "I78",
-  "claim": "Partnerships end by one linear condition on the Gaussian state of the list, removing one mode with all norms positive; a locally quiet start of new modes still excites long old modes six to twelve times above the lowest state",
+  "claim": "Partnerships end by one linear condition on the Gaussian state of the list, removing one mode with all norms positive; a locally quiet start of new modes excites the ten longest modes to 1.4 to 1.8 times the expected power (first reading of six to twelve corrected in Pass 13155)",
   "status": "computed",
   "evidence": "analysis/toe_pass13154_ending.py",
   "kill": "a local start without excitation"
@@ -1027,5 +1027,33 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13154_density.py",
   "kill": "a count of partnerships per horizon that gives another number"
+ },
+ {
+  "id": "I80",
+  "claim": "Weak static Einstein gravity is the brightest interference light at fixed bend of every massive text: exact in the smooth limit, likeness 0.96 to 0.98 on random lists; the clock rate is the multiplier",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_matter.py",
+  "kill": "a static weak source where the brightest state is not Einstein's"
+ },
+ {
+  "id": "I81",
+  "claim": "Births of partnerships lose no information shared with outside witnesses; endings lose about 0.08 bits each with 24 of 250 waves entangled, nearly none of it from the longest waves",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_lost.py",
+  "kill": "an exact ending rule without loss"
+ },
+ {
+  "id": "I82",
+  "claim": "New modes without overlap with the ten longest waves reduce their excitation from births; the reduction is four fifths in one world and one fifth in another",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_whole.py",
+  "kill": "a rule quiet for all modes"
+ },
+ {
+  "id": "I83",
+  "claim": "A cut pair of a quiet round list carries about 0.036 natural units of gravity-wave entanglement at 330 texts, still rising slowly",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_count.py",
+  "kill": "no limit in larger lists"
  }
 ]

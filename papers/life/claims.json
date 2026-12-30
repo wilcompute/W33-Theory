@@ -6637,8 +6637,8 @@
  },
  {
   "id": "L949",
-  "claim": "The pair on the floor shrinks from 95 to 75 per cent of its distance in 0.76 of the time of smooth theory in the same box and in 0.85 of the time of the open space formula, scatter 0.08; finer steps do not change this and the cause is not known",
-  "status": "open",
+  "claim": "In the first calculation the pair on the floor shrank from 95 to 75 per cent of its distance in 0.76 of the time of smooth theory in the same box and in 0.85 of the time of the open space formula, scatter 0.08; the cause was found later (L991)",
+  "status": "computed",
   "evidence": "analysis/toe_pass13154_times.py",
   "kill": "a larger floor with agreement, or a derivation of the excess"
  },
@@ -6672,14 +6672,14 @@
  },
  {
   "id": "L954",
-  "claim": "Where the message of a wave goes that disappears with the end of a partnership is not known",
+  "claim": "Whether an ending of a partnership can leave a record of the message of the wave that disappears is not known; the simplest rule leaves none (L997)",
   "status": "open",
   "evidence": "analysis/toe_pass13154_ending.py",
   "kill": "a record that keeps it, or a proof that it is lost"
  },
  {
   "id": "L955",
-  "claim": "A start that is quiet at the place of each new partnership is not quiet for the world: after six births ten long old waves read from old pairs are about six to twelve times as strong as at the start, for widths from 1 to 400",
+  "claim": "A start that is quiet at the place of each new partnership is not quiet for the world; read from old pairs only the ten long old waves seemed six to twelve times as strong after six births, a reading that contained new short waves (corrected in L995)",
   "status": "computed",
   "evidence": "analysis/toe_pass13154_ending.py",
   "kill": "a local start that leaves long waves quiet"
@@ -6928,5 +6928,75 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/lapse.json",
   "kill": "derivative or path discrepancy"
+ },
+ {
+  "id": "L991",
+  "claim": "The fast fall of free bodies on random floors came from parts of their push that meet no stiffness (moving texts, single sizes, shape of the box); with them removed the fall takes 0.98 of the time of smooth theory in the same box, scatter 0.05 on ten floors, where it took 0.83",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_near.py",
+  "kill": "larger floors that move away from one"
+ },
+ {
+  "id": "L992",
+  "claim": "The give of a random floor at the place of a soft body, idle motions removed, equals that of smooth linear Einstein theory in the same box: ratio 1.01, scatter 0.03 on ten floors",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_near.py",
+  "kill": "a floor with another give"
+ },
+ {
+  "id": "L993",
+  "claim": "In smooth weak gravity at rest, the conserved bend with a fixed amount of trace at every place and the least sum of squares is exactly Einstein's static bend, and the price of holding the trace is the clock rate",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13155_matter.py",
+  "kill": "an error in the split into trace part and two wave parts"
+ },
+ {
+  "id": "L994",
+  "claim": "On random flat floors of 150 and 300 texts the brightest shared light with the bend of every massive text held, weighted by length over window area, agrees with Einstein's static bend to a likeness of 0.96 to 0.98; blind trials of single pairs reach that state",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_matter.py",
+  "kill": "a floor or matter pattern with low likeness"
+ },
+ {
+  "id": "L995",
+  "claim": "Read by the exact coordinates of every wave, six locally quiet births leave the ten longest waves 1.80 and 1.37 times as strong as Einstein's equation says in two worlds (1.14 and 1.07 without births); new pairs without overlap with these ten waves give 1.26 and 1.32",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_whole.py",
+  "kill": "a birth rule that leaves all waves quiet"
+ },
+ {
+  "id": "L996",
+  "claim": "A quiet world grown from very few texts is not reached: from five texts the first block is not a piece of space-time, from thirty and sixty the first births break the constraints by several per cent, cause unknown",
+  "status": "open",
+  "evidence": "analysis/toe_pass13155_whole.py",
+  "kill": "a growth from few texts with constraints kept"
+ },
+ {
+  "id": "L997",
+  "claim": "With 24 waves entangled with outside witnesses, beginnings of partnerships cost no shared information and endings cost 0.07 to 0.09 bits each on average; after twelve births the longest waves keep at least 99.8 per cent and shorter ones 94 to 99 per cent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_lost.py",
+  "kill": "an ending rule that leaves a record"
+ },
+ {
+  "id": "L998",
+  "claim": "In quiet round worlds cut in halves every cut pair carries 0.018, 0.025, 0.031, 0.034, 0.036 natural units of gravity-wave entanglement for 60, 100, 160, 240, 330 texts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13155_count.py",
+  "kill": "larger worlds that do not settle"
+ },
+ {
+  "id": "L999",
+  "claim": "If the empty places of a horizon are filled only when p of them meet at random, the gain falls as the steps left to the power -p/(p-1) and the slope of the density pattern is p/((p-1)N) below one; two or three meeting places give 2/N and 3/(2N)",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13155_count.py",
+  "kill": "a measured slope outside both"
+ },
+ {
+  "id": "L1000",
+  "claim": "The number of partnerships a horizon gains per step has not been derived from the rules of the texts, and the density strength needs the speed of density ripples as a second input",
+  "status": "open",
+  "evidence": "analysis/toe_pass13155_count.py",
+  "kill": "a count that gives the measured strength"
  }
 ]
