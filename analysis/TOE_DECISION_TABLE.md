@@ -288,6 +288,9 @@
 | Confirmed waves; massive fermions; learning from dice; static page law; wall (13127) | Split-half confirmation cuts SJ surplus 119->2.8 in 1+1 (still grows; 3+1 untestable at N=1600). Mass energy weight 3/2 (Speranza Delta=3). Dice-born worlds learn 8/8 vs 0/8. Page law injective (8.1M states), fixed order 4/4. CORRECTS 13126: inherited wall holds 62-65% at error 1e-5. |
 | Does the balance rule fix the Higgs curvature coupling? (13128) | yes: xi=1/6 only |
 | Do the record-distance and balance routes to gravity agree? (13129) | yes: one theory, two metrics |
+| Do moving bodies radiate correctly? (13153) | yes, Einstein's strength to a few per cent, in small boxes, bodies held by a rod |
+| Who are partners? (13153) | positive wave inertia selects empty-ball (nearest) partners; 3 of 44 exceptions after a wrong swap open |
+| Clock growth with matter? (13153) | confined to one free clock mark per text; exact blocks with matter still missing |
 | Rest rule without tuning? (13152) | yes, clocks answer first, with the parallel chord ruler on round lists; same push with memory gives gravity waves |
 | Matter in curved blocks? (13152) | waves clean; false growth of clock shifts open |
 | Births while waves pass? (13152) | births harmless; new pairs need an input the law does not give |

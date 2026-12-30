@@ -5958,10 +5958,10 @@
  },
  {
   "id": "L852",
-  "claim": "The false growth of the 120 weakest links, shifts of the clocks of texts with matter, by three to four times in the runs, has no cure yet",
-  "status": "open",
+  "claim": "The false growth by three to four times seen with matter comes from the 120 weakest links alone, clock marks of the texts, and is avoided by leaving these marks where they are (see L946)",
+  "status": "computed",
   "evidence": "analysis/toe_pass13152_mass.py",
-  "kill": "blocks with matter in which these links do not grow"
+  "kill": "false growth in other links"
  },
  {
   "id": "L853",
@@ -5972,7 +5972,7 @@
  },
  {
   "id": "L854",
-  "claim": "Every new partnership between two texts adds exactly one possible wave and one length that the law leaves free, seen for 22, 24 and 48 new pairs; with the straightest choice old waves lose 1.5 per cent, with random choices the disturbance spreads; one world with 12 births blows up for a reason not found, also with ticks of 0.01",
+  "claim": "Every new partnership between two texts adds exactly one possible wave and one length that the law leaves free, seen for 22, 24 and 48 new pairs; with the straightest choice old waves lose 1.5 per cent, with random choices the disturbance spreads; one world with 12 births blows up because two waves have negative inertia, a result of unfinished partner changes (see L944 and L945)",
   "status": "computed",
   "evidence": "analysis/toe_pass13152_tents.py",
   "kill": "a new pair whose length follows from the past"
@@ -6557,5 +6557,75 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/extra.py",
   "kill": "conditional expectation or supermartingale inequality fails"
+ },
+ {
+  "id": "L938",
+  "claim": "Two bodies held on a circle put into the waves of a random flat floor the energy that linear Einstein theory gives for the same bodies in the same periodic box: ratio 1.02 on average (0.93 to 1.07) on twelve floors of 800 texts and 0.99 to 1.03 on four floors of 3000 and 6000 texts, with only the wave speed of the floor calibrated",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13153_orbit.py",
+  "kill": "a ratio that moves away from 1 on larger floors"
+ },
+ {
+  "id": "L939",
+  "claim": "One local rule, keep a blind change if your own interference light gets brighter, brings a bumped round world of 120 texts to rest when pairs and trading texts both use it; pairs alone tear it; the two opposite judges of L850 are this one rule",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13153_light.py",
+  "kill": "a start from which the one rule tears the world"
+ },
+ {
+  "id": "L940",
+  "claim": "If brightness is read with n photons the unrest that remains is about one over the square root of n, for n from a thousand to a hundred thousand",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13153_light.py",
+  "kill": "a lower unrest with the same number of photons and no memory"
+ },
+ {
+  "id": "L941",
+  "claim": "In a steadily growing world waves that are born at a fixed true length and in the same state freeze with equal strength at every size; the quietest state gives the standard quantum value when texts are dense, within one per cent at fifty texts to the horizon",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13153_quiet.py",
+  "kill": "unequal frozen strengths for equal births"
+ },
+ {
+  "id": "L942",
+  "claim": "A grid grown by births in which every newborn has its own random length freezes into a pattern that is even within a factor of about two, with somewhat stronger large waves",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13153_quiet.py",
+  "kill": "a steep spectrum on a larger grid"
+ },
+ {
+  "id": "L943",
+  "claim": "If primordial gravity waves began in the quietest state their strength is sixteen over the horizon entanglement in natural units, so the measured upper limit requires more than two times ten to the eleven",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13153_quiet.py",
+  "kill": "detection of waves above the present limit"
+ },
+ {
+  "id": "L944",
+  "claim": "On 44 random round lists with no text inside the ball of a family no wave has inertia of the wrong sign; after one wrong partnership exactly one wave has it in 41 lists and none in three",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13153_friends.py",
+  "kill": "a list without strangers in balls that has a wave of negative inertia"
+ },
+ {
+  "id": "L945",
+  "claim": "When partnerships are finished after every birth, three growing worlds with 12 births keep their old waves, including the world that blew up in L854; birth places that would end a partnership were passed over, and one world needed ticks of 0.02",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13153_friends.py",
+  "kill": "a blow-up at short ticks with finished partnerships"
+ },
+ {
+  "id": "L946",
+  "claim": "With matter in round blocks all false growth sits in the 120 weakest links, one per text, at least 300 times weaker than the next; the other 600 grow by at most seven per cent for ticks 0.1, 0.05 and 0.025, while the growth of the last 120 varies irregularly and is larger with less matter",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_mass.py",
+  "kill": "growth among the 600 links that depends on the tick"
+ },
+ {
+  "id": "L947",
+  "claim": "Blocks with matter in which moving a clock mark costs exactly nothing are not known, and the three exceptions of L944 are not explained",
+  "status": "open",
+  "evidence": "analysis/toe_pass13153_friends.py",
+  "kill": "an exact block action with matter, or a proof for the exceptions"
  }
 ]

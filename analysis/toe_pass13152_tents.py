@@ -32,6 +32,7 @@ class Front:
         f.b = {tr: np.zeros(nw) for q in f.T for tr in combinations(q, 3)}
         f.worst, f.gap, f.pushes = 0.0, 0.0, set()
         f.free = f.past = 0
+        f.low = 0.1  # swaps of nearly flat double families are refused
 
     def block(f, Zs):
         Zs = np.array(Zs)
@@ -150,7 +151,7 @@ class Front:
         M = np.array([f.Y[u] for u in tr] + [f.Y[d]]).T
         c = np.linalg.solve(M, f.Y[e])
         # e = combination: segment d-e crosses the triangle if e + s d lies in the cone of the triangle
-        if not (c[3] < 0 and (c[:3] > 0.1).all()):
+        if not (c[3] < 0 and (c[:3] > f.low).all()):
             return False
         vs = list(tr) + [d, e]
         G = f.block([f.Z[u] for u in vs]) if np.linalg.det((np.array([f.Z[u] for u in vs]) * ETA) @ np.array([f.Z[u] for u in vs]).T) < -1e-9 else None

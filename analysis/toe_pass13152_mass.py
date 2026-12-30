@@ -89,7 +89,7 @@ def block_data(t1, t2, psi):
     return G, th, dth, dA, B
 
 
-def second_area(G, B, h=1e-3):
+def second_area(G, B, h=3e-5):  # must stay far below cosh(tick) - 1
     out = []
     for k in range(10):
         f = [np.stack([darea(G + s * h * E10[k], z, B) for z in range(10)], -2) for s in (2, 1, -1, -2)]
