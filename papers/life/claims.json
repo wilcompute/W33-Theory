@@ -6403,5 +6403,159 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/extra.py",
   "kill": "coherent Cauchy or serial isometry fails"
+ },
+ {
+  "id": "L916",
+  "claim": "Binary projected lattice simplices are well-centered with explicit block circumcenters",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/dual.py",
+  "kill": "equidistance or barycentric positivity fails"
+ },
+ {
+  "id": "L917",
+  "claim": "Exact primal and permutohedral dual block volume law in arbitrary dimension",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/dual.py",
+  "kill": "Voronoi inequality or zonotope volume fails"
+ },
+ {
+  "id": "L918",
+  "claim": "Circumcentric Hodge harmonic Gram and shared Pascal acoustic cone",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/dual.py",
+  "kill": "integer Gram or differentiated Stokes fails"
+ },
+ {
+  "id": "L919",
+  "claim": "Metric length-only flags reconstruct the positive dual star on affine native cells",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/gram_dual.py",
+  "kill": "length reconstruction or acoustic metric fails"
+ },
+ {
+  "id": "L920",
+  "claim": "Same dual Hodge energy gives exact homogeneous fixed-flux Maxwell stress",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/gram_dual.py",
+  "kill": "harmonic minimizer or metric derivative fails"
+ },
+ {
+  "id": "L921",
+  "claim": "Specified Lüders pointer comparison realizes canonical spin rotor and triangle holonomy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/geometry.py",
+  "kill": "isometry or trace identity fails"
+ },
+ {
+  "id": "L922",
+  "claim": "Comparison loop commutator measures squared rank-four cone-simplex volume",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/geometry.py",
+  "kill": "Gram determinant or commutator identity fails"
+ },
+ {
+  "id": "L923",
+  "claim": "Polar dual reconstructs from comparison Gram; subdivided transport approaches deterministic",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/geometry.py",
+  "kill": "Gram inverse or product-success identity fails"
+ },
+ {
+  "id": "L924",
+  "claim": "Supplied 3+1 charged ADM Gauss closure forces scalar and Maxwell quadratic common cone",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/gravity.py",
+  "kill": "normal bracket or on-shell defect fails"
+ },
+ {
+  "id": "L925",
+  "claim": "Quadratic positive electromagnetic constitutive closure fixes common metric up to impedance and axion",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/gravity.py",
+  "kill": "cross-product classification fails"
+ },
+ {
+  "id": "L926",
+  "claim": "Charged mass must commute with gauge generator; nonlinear Born-Infeld need not share background cone",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/gravity.py",
+  "kill": "gauge bracket or nonlinear counterexample fails"
+ },
+ {
+  "id": "L927",
+  "claim": "Parity even two body parent has exact extremal orientation ground manifold and gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/orientation.py",
+  "kill": "joint Casimir chirality spectrum fails"
+ },
+ {
+  "id": "L928",
+  "claim": "Local vector thermal bath has activated population bottleneck and finite cooling cost",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/orientation.py",
+  "kill": "shell closure or trap bound fails"
+ },
+ {
+  "id": "L929",
+  "claim": "Local bivector and pair bath remove bottleneck with exact cold population gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/orientation.py",
+  "kill": "integer rates or zero-temperature polynomial fails"
+ },
+ {
+  "id": "L930",
+  "claim": "Compact coordinate wrapping with retained frame preserves Gaussian infrared Fisher coefficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/photon.py",
+  "kill": "conditional score or cubic covariance bound fails"
+ },
+ {
+  "id": "L931",
+  "claim": "Broad wrapped Gaussian after gauge and harmonic erasure has only quadratic infrared Fisher",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/photon.py",
+  "kill": "Haar mixture or subcritical cluster bound fails"
+ },
+ {
+  "id": "L932",
+  "claim": "Pati Salam right quartet completes onsite chiral family via exact signed atom permutation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/chiral.py",
+  "kill": "invariant operator correspondence or gap fails"
+ },
+ {
+  "id": "L933",
+  "claim": "Bare gauge hopping creates vacuum fluctuations; weak one-dimensional product-gap stability interval",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/chiral.py",
+  "kill": "edge norm or stability hypotheses fail"
+ },
+ {
+  "id": "L934",
+  "claim": "Odd neighboring zero mode remains paired under supplied particle-hole and mod-four symmetries",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/chiral.py",
+  "kill": "sector symmetry or gap bound fails"
+ },
+ {
+  "id": "L935",
+  "claim": "Sharp occupied-arm Pascal fidelity bound allows unrestricted independent shared entanglement",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/extra.py",
+  "kill": "no-signaling vacuum decoder or teleportation attainment fails"
+ },
+ {
+  "id": "L936",
+  "claim": "Sharp weighted loss and input-dependent occupation histogram fidelity bounds",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/extra.py",
+  "kill": "loss polynomial or nested coupling fails"
+ },
+ {
+  "id": "L937",
+  "claim": "Fresh event-ready threshold remains valid with arbitrary causal memory",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dual_dynamics_20261230/extra.py",
+  "kill": "conditional expectation or supermartingale inequality fails"
  }
 ]

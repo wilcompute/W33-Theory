@@ -1,0 +1,428 @@
+\section{Dual volumes, quantum comparison curvature and common-cone constraints}\label{sec:dualdynamics}
+\emph{In plain words: the geometry of local comparisons can determine
+both a primal length metric and its dual volume weights. These weights
+give a common low-frequency wave cone and the same homogeneous
+electromagnetic stress. A supplied canonical gravity model then
+independently constrains quadratic electromagnetic responses to
+one metric. This is a more tightly connected collection of
+comparators, not yet a derivation of canonical gravity from
+record formation alone.}
+
+\subsection{An exact primal--dual metric and volume law}
+In dimension $d$, put $n=d+1$ and let $P=I-\mathbf1\mathbf1^T/n$.
+The projected integer lattice $P\mathbb Z^n$ in the sum-zero
+subspace has basis $Pe_i$ for $i\le d$, metric
+$g=I_d-\mathbf1\mathbf1^T/n$ and inverse $H=I_d+\mathbf1\mathbf1^T$.
+This is the conventional $A_d^*$ metric; a common scale relates
+it to the previous unweighted scalar graph metric.
+For an ordered binary $k$-simplex, put its $k$ nonempty
+coordinate steps and the leftover coordinates (including $n$)
+into blocks of positive sizes $b_1,\ldots,b_{k+1}$, summing to $n$.
+The circumcenter barycentric coefficients at its vertices are
+$(b_i+b_{i+1})/(2n)$, cyclically indexed. The dot products of the
+projected block steps are $b_i\delta_{ij}-b_i b_j/n$;
+substitution in the equidistance equations proves the formula.
+Every face as well as every full simplex is well-centered.
+
+The Voronoi dual is determined by
+$x(S)\le |S|(n-|S|)/(2n)$ for every nonempty proper subset.
+All other integer-lattice inequalities follow by decomposing
+an integer vector into nested subsets, whose projected pair
+products are nonnegative. Sorting the coordinates maximizes
+any support function by saturating a chain of subset inequalities.
+Thus the dual is the permutohedron of the vector
+$((n+1-2i)/(2n))_{i=1}^n$.
+The dual face of the simplex is an orthogonal product of
+block permutohedra with spacing $1/n$. A size-$b$ block has
+unscaled volume $\sqrt b\,b^{b-2}$: its graphical zonotope volume
+is a sum over spanning trees, each giving determinant
+volume $\sqrt b$, and the tree count is Cayley's formula.
+Together with the primal block Gram determinant this gives
+\[
+ |\sigma|=\frac{\sqrt{\prod_i b_i/n}}{k!},\qquad
+ |*\sigma|=\frac{\prod_i\sqrt{b_i}\,b_i^{b_i-2}}{n^{d-k}},
+\]
+\[
+ W_k(\sigma)=\frac{|*\sigma|}{|\sigma|}
+ =\frac{k!\sqrt n\,\prod_i b_i^{b_i-2}}{n^{d-k}}.
+\]
+Here a size-one block has volume one. These weights are
+positive and require no independent degree fit. In $d=3$ the
+dual is the truncated octahedron; the primal simplex types
+$(1,7,12,6)$ have dual face counts $(1,14,36,24)$ in reversed
+degrees. In general the respective counts are
+$k!\left\{\begin{smallmatrix}n\\k+1\end{smallmatrix}\right\}$
+and $(k+1)!\left\{\begin{smallmatrix}n\\k+1\end{smallmatrix}\right\}$,
+by ordered partitions. \C{L916}\C{L917}
+
+\subsection{A single metric for every Pascal wave sector}
+With $G_k$ the previous determinant cochains and $H^{[k]}$ the
+matrix of $k$-minors, the exact weighted identities become
+\[
+ G_k^T W_k G_k=(k!)^2 H^{[k]}/\sqrt n.
+\]
+The constant integrated forms $G_k/k!$ are harmonic: the
+orthogonal dual integral of their continuum Hodge-star forms
+is precisely $W_k$ times the primal integral, so dual closure
+by Stokes gives primal coclosure. The symmetric block weights
+also retain the previous coface cancellation argument.
+The primal/dual flag sum of $|\sigma||*\sigma|$ is
+$\binom dk$ times cell volume. The permutation group acts
+irreducibly on alternating degree-$k$ forms of its
+sum-zero representation (the hook representation); invariance
+and the flag trace fix the Gram as above. More generally on
+a flat periodic well-centered mesh, pairing the integrated
+primal and dual closed forms computes the cohomological
+continuum pairing, giving exactly the constant-form metric
+without permutation symmetry.
+
+Differentiated Stokes on the harmonic integrated-form bases
+now gives the acoustic squared slopes $q^THq$ in \emph{every}
+degree, with the previous Pascal multiplicity
+$\binom{d-1}{k-1}$. No degree-wise normalization is supplied
+separately. The 3D exact star entries are $W_0=1/2$,
+$W_1=3/8$ or $1/8$ (according to block split), $W_2=1$,
+and $W_3=12$. The verifiers check 1274 exact Gram entries
+and 226258 integer cycle/cocycle equations through dimension
+six; the projected slopes are checked through five.
+
+For length-only reconstruction, a simplex distance-square
+matrix $D$ gives its barycentric center by
+$D\alpha=c\mathbf1$, $\sum\alpha=1$. Centers in the same
+top simplex have squared distance
+$-(\alpha-\beta)^TD(\alpha-\beta)/2$.
+The dual volumes follow by the circumcentric flag products;
+no independent dual coordinates are used. The reconstructed
+weights on the regular 3D lattice and five affine perturbations
+give the continuum constant-form metric to better than
+$10^{-14}$ and a common leading cone. Finite-wavelength
+deviations remain. The cell complex and valid metric length
+records are supplied, and neither DEC nor its use in physical
+time evolution is forced by the statistics alone.
+See \url{https://arxiv.org/abs/1204.0747} for the established
+Delaunay Hodge-star framework. \C{L918}\C{L919}
+
+\subsection{The same geometry determines homogeneous electromagnetic stress}
+Fix electric dual flux periods $j$ and magnetic flux
+pseudovector $b=(B_{23},-B_{13},B_{12})$.
+Within the supplied quadratic Hamiltonian, minimizing the
+electric energy at fixed $G_1^Tp=j$ gives
+$p=W_1G_1(G_1^TW_1G_1)^{-1}j$, which is Gauss-closed.
+The magnetic harmonic minimizer is the integrated
+constant two-form. With $V=\sqrt{\det g}$ the weighted Gram
+identities imply
+\[
+ H_{\mathrm{EM}}=\frac{j^Tgj+b^Tgb}{2V},\qquad
+ \frac{\partial H_{\mathrm{EM}}}{\partial g}
+ =\frac{jj^T+bb^T}{2V}-\frac{H_{\mathrm{EM}}}{2}g^{-1}.
+\]
+Thus a derivative of the very same dual-weight energy
+gives the homogeneous Maxwell stress, in the convention
+$T=-2\partial_g H_{\mathrm{EM}}/V$. Contracting with $g$
+gives $H_{\mathrm{EM}}/V$. This is the fixed-flux
+derivative, not a fixed-electric-field strain prescription.
+The independent length-only calculation checks eight
+affine deformations, energy residual below $10^{-12}$ and
+directional stress residual below $4\,10^{-9}$.
+This is a flat, integrated stress comparator, not a dynamical
+gravitational source or a derivation of its coupling. \C{L920}
+
+\subsection{Quantum comparisons supply a curvature transport if the instrument is fixed}
+For the four Clifford pointers $P_n=(I+\Gamma(n))/2$
+and $p=(1+n\cdot m)/2$, the ideal L\"uders comparison
+satisfies $P_nP_mP_n=pP_n$. The normalized successful
+transport is
+\[
+ W_{mn}=P_mP_n/\sqrt p
+ =\frac{I+\Gamma(m)\Gamma(n)}
+ {\sqrt{2(1+m\cdot n)}}P_n.
+\]
+It is exactly the canonical shortest-geodesic spin rotor
+on the input two-dimensional support. Hence no independent
+edge rotation is required under this supplied instrument.
+For a triangle $A=(0,1,2,0)$ write $g_{ij}=n_i\cdot n_j$ and
+$D_A=(1+g_{01})(1+g_{12})(1+g_{20})$.
+Its logical $SU(2)$ loop has half trace
+$(1+g_{01}+g_{12}+g_{20})/\sqrt{2D_A}$.
+For a second triangle $B=(0,1,3,0)$, the group commutator obeys
+\[
+ 1-\tfrac12\operatorname{Tr}(W_A W_B W_A^*W_B^*)
+ =\frac{\det G_{0123}\,(1-g_{01}^2)}{2D_AD_B}.
+\]
+The loop commutator measures squared local 4-simplex volume,
+since $\det G_{0123}=(24V_4)^2$. In nondegenerate triangles
+the loops commute exactly when the four pointers are linearly
+dependent. With orthogonal pointers the half trace of the
+commutator is $1/2$ and coherent order interference gives
+probability $3/4$. The identities passed 1999 random tests.
+
+The complete polar dual can be reconstructed directly from
+the comparison Gram, including ridge and facet measures:
+solve supporting facet linear systems in Gram coordinates
+and compute complementary volumes. The 40-pointer test
+reaches 193 dual vertices and 233 ridges, residual below
+$4.4\,10^{-13}$. Dividing a geodesic segment into many shorter
+comparisons preserves the holonomy while success approaches
+one (64 subdivisions give probabilities $0.957$--$0.981$
+in the tested paths). The entire ordinary comparison record,
+even with adaptive choices, remains independent of the
+internal logical state. Coherent interference and the supplied
+instrument are indispensable; the scalar effect alone does
+not select L\"uders transport or a physical gravity law.
+\C{L921}\C{L922}\C{L923}
+
+\subsection{A 3+1 constraint classification for quadratic electromagnetic laws}
+On a spacelike torus supply ADM metric $g$ and momentum
+density $\pi$, charged matter and canonical electromagnetic
+fields. Normalize the ADM Einstein kinetic term and curvature
+term to the usual geometric unit cone. Let $a,b$ multiply
+the charged scalar momentum and covariant gradient terms,
+and $\alpha,\beta$ the electric and magnetic quadratics.
+The exact full continuum normal bracket is
+\[
+ \{H[N],H[M]\}=D[s]-G[s\cdot A]
+ +(ab-1)D_{s,c}[s]+(\alpha\beta-1)D_{e,c}[s],
+\]
+where $s^i=g^{ij}(N\partial_jM-M\partial_jN)$,
+$G$ is Gauss and $D_{s,c},D_{e,c}$ are covariant matter
+and electromagnetic shifts. The distinction between
+ordinary and covariant shifts is essential off the Gauss
+surface. The cross matter--metric terms cancel because
+their lapse dependence is algebraic. The standard first-class
+brackets require $ab=\alpha\beta=1$. Exact charged moving
+periodic data satisfying $H=D=G=0$ isolate the two defects
+as $(ab-1)0.02\pi$ and $(\alpha\beta-1)0.06\pi$ per
+transverse area. Thus unequal vacuum cones fail even weak
+closure. Curved tests on $36^3$ nodes agree to $10^{-15}$.
+
+More generally a positive quadratic electromagnetic density
+$h=\tfrac12(E^TCE+2E^TTb+b^TDb)$ in electric and magnetic
+vector densities must satisfy $h_E\times h_b=g^{-1}(E\times b)$
+in the bracket. Setting either field zero and then comparing
+cross terms forces the complete family
+\[
+ C=\alpha g/r,\quad T=t C,\quad
+ D=(\alpha^{-1}+t^2\alpha)g/r,\qquad r=\sqrt{\det g}.
+\]
+This follows from $T=tC$, $D-t^2C=\kappa C$ and
+$\kappa\det(C)C^{-T}=g^{-1}$.
+There is no independently adjustable anisotropic electric or
+magnetic metric, but positive impedance $\alpha$ and
+axion-like coefficient $t$ remain free. The rational
+identity replay checks 1323 cases. The Gauss-normal bracket
+also requires the charged quadratic mass matrix to commute
+with the charge generator; it does not fix its absolute
+mass or charge. An explicit unequal-doublet mass choice
+has on-shell anomaly $0.03015928947$.
+
+A vital qualification: nonlinear Born--Infeld electrodynamics
+satisfies the same bracket identity while its perpendicular
+background speed squared is $1/(1+B^2)$. Hence this classification
+fixes the quadratic vacuum common cone, not all nonlinear
+background propagation. The canonical metric, ADM Hamiltonian,
+gauge group and gravitational coupling are independently
+supplied, not derived from quantum records. \C{L924}\C{L925}\C{L926}
+
+\subsection{A parity-even local parent and the real cost of cooling}
+On the four-pointer singlet sector the previous orientation
+operator obeys $A^2=12K_\Sigma^2$, where
+$K_\Sigma=\sum_i\Gamma_1^{(i)}\Gamma_2^{(i)}
+\Gamma_3^{(i)}\Gamma_4^{(i)}$ is total local chirality.
+Let $C$ be the collective Spin(4) Casimir and
+$D=16-K_\Sigma^2$. Both are positive operators built from at most two-site
+terms after expansion. The supplied parent
+$H=\lambda C+\mu D$ has exactly the four-dimensional extremal
+orientation-glove ground space and gap $16\min(\lambda,\mu)$.
+At equal weights its spectrum is
+$0^{(4)},16^{(24)},24^{(64)},32^{(36)},48^{(128)}$.
+Reflection exchanges the two sign branches; the invariant Gibbs
+ground mixture prefers neither. This is a static two-body
+mechanism for preparing the desired ground manifold rather
+than the earlier timed control sequence. It still requires
+a method of removing entropy. \C{L927}
+
+A supplied Davies-type thermal bath with local vector
+coupling $\Gamma_a$ preserves exactly an eight-shell
+population algebra. At inverse temperature one, Gibbs ground
+probability is $0.999999324$, but at time 16 the population
+from the maximally mixed state is only $0.171557$.
+The exact cold limit of its population relaxation gap is
+$(272-16\sqrt{157})e^{-8\beta}/33$ for equal weights.
+For arbitrary positive $\lambda,\mu$, at least one of the
+two traps has activation barrier at least half the parent gap.
+Cooling from maximally mixed to the ground mixture exports
+heat 36 and removes system entropy $\ln64$ in these units.
+So the closed scalar-exchange unitary did not conceal
+free cooling. \C{L928}
+
+Adding local bivector and scalar pair bath channels, with
+specified covariant bath transformations, preserves the same
+eight-shell algebra but repairs the activation bottleneck
+without changing the parent. The two traps now have direct
+downhill rates $32$ and $16/3$. At $\beta=1$, time four
+gives ground population $0.9999993195$ rather than
+$0.164130225$ with vectors only; the exact zero-temperature
+population relaxation gap is $16/3$. These are population
+gaps, not necessarily the full quantum Lindblad spectrum.
+The bath and its rates are supplied, and no reflection-symmetric
+evolution selects an absolute sign. \C{L929}
+
+\subsection{A compact history lift distinguishes retained and erased gauge information}
+The previous local Gaussian history extension has transverse
+boundary covariance $\Sigma(k)=\alpha P_T(k)/\sqrt{\ell(k)}$
+in its continuous-depth comparator. Write the lift as
+$W=A-d\phi+2\pi n$ with compact coordinate and frame
+variables and integer branches. This is a local Gaussian
+lift with supplied divergence and harmonic constraints,
+not a native compact integer-electric Hamiltonian. Retaining
+the frame but wrapping the coordinates gives the exact
+conditional-score identity
+\[
+ I_Y(f)=f^TQf-\mathbb E\operatorname{Var}(f^TQX\mid Y),
+ \quad Q=\Sigma^+ .
+\]
+The local periodic estimator
+$h_i=e^{\Sigma_{ii}/2}\sin Y_i$ cancels the linear
+Gaussian estimation error: its error covariance is
+$K_{ij}=\sinh\Sigma_{ij}-\Sigma_{ij}$, exactly.
+For translation-invariant transverse covariance,
+Hausdorff--Young bounds the absolute row sums of $K$
+uniformly in volume through the $\ell^{-3/4}$
+integrability in two or more dimensions. On an acoustic
+mode with inverse covariance $q_f$, conditional expectation
+minimizes squared error, hence
+$q_f-Cq_f^2\le I_Y(f)\le q_f$.
+This proves the full infrared coefficient
+$I_Y(f_k)=|k|/\alpha+O(k^2)$ for every fixed finite
+Gaussian scale, not only weak wrapping. \C{L930}
+
+Now erase the frame by averaging over compact vertex
+gauge gradients and harmonic shifts. The same covariance
+has an independent projected white noise component
+$tP_T$, with $t=\alpha/(2\sqrt d)$ in the continuous
+extension comparator. After averaging, this is equivalent
+to convolution with gauge-averaged independent wrapped
+link noise. Such convolution cannot increase Fisher.
+The wrapped Gaussian density has a Haar component of
+weight $1-q$, where $q=4\sum_{m\ge1}e^{-tm^2/2}$,
+and a smooth positive residual of weight $q$.
+Reveal the corresponding independent flags. Conditional
+on them, the Fisher information is bounded by choosing
+a gauge potential that subtracts a locally constant plane
+wave on each finite occupied cluster. The residual is at
+most order $|k|$ times cluster diameter. Tree clusters erase
+exactly. For $q(2d-1)<1$, a path-count tail bound controls
+the second moment of cluster diameter and makes periodic
+wrapping clusters exponentially rare. Thus the frame-erased
+Fisher information is $O(k^2)$.
+A sufficient condition is
+$t>2\ln(1+4(2d-1))$, or $\alpha>4\sqrt3\ln21$ in 3D.
+This is a rigorous difference between two observation
+experiments applied to the same Gaussian lift. A correct
+frame-retained infrared coefficient is therefore not enough
+to establish physical photons after erasing reference
+information. Magnetic monopoles and the full interacting
+compact ground state remain unresolved. \C{L931}
+
+\subsection{Completing the onsite chiral family and testing ordinary hopping}
+The local quartic atom extends from the weak left doublets
+to right singlets by Pati--Salam regrouping. The anticolor
+$(U^c,D^c)$ and lepton $(N^c,E^c)$ form right doublets.
+The transposed color/lepton determinant tensor is invariant
+under $SU(4)\times SU(2)_L\times SU(2)_R$, with 36
+signed operator terms identical to the left atom, including
+the neutral $UUD E$ and $UDD N$ terms. Two copies complete
+all sixteen Weyl fields of a family at the onsite level,
+with strict gap greater than $0.8g_4$. The remaining real
+$10+1$ components of a 27 have supplied invariant
+pairings in this reduced symmetry. This does not give
+full Spin(10) or $E_6$ invariant mirror interactions, and
+the baryon/lepton violating comparator cannot be
+transferred without justification to observed matter.
+\C{L932}
+
+Ordinary unprojected finite-group gauge hopping now gives
+a nonzero matter/link polarization: the ground-to-excited
+norm squared of a unit edge term is 16 for the family.
+Its exact second-order formula uses the normalized local
+addition/removal spectral measure; all 32 signed local
+probes have the same measure, with $0.999848798$ weight
+at energy $1.47141943$. At supplied link gap $J=0.9$,
+the numerical second-order coefficient per edge is
+$-4.16299496t^2$. On an open one-dimensional chain,
+local Jordan--Wigner and grouping the finite-group
+link with its site permit the product-gap stability theorem
+of Yarotsky, \url{https://arxiv.org/abs/math-ph/0411042},
+to give an interval of fixed nonzero unprojected hopping
+with volume-independent gap. No explicit threshold or
+three-dimensional extension is established. \C{L933}
+
+There is a sharp relocation obstruction. Attach a single
+zero-energy neighbor to the 16-mode quartic atom with
+ordinary linear hopping. The total particle number mod four
+is conserved, and particle-hole symmetry sends its sector
+$r$ to $1-r$ mod four, without a fixed sector. Every level
+is exactly paired. For $|t|<0.4$ the ground doublet is
+isolated by gap $>0.8-2|t|$. At $t=.3$ the neighbor has
+zero-frequency pole weight $0.960093884$. Thus a local
+gapped mirror atom can leave an adjacent ordinary mode
+ungapped. The obstruction depends on the supplied odd-mode
+and symmetry assumptions, not a general chiral no-go.
+\C{L934}
+
+\subsection{A sharp Pascal channel bound even with shared entanglement}
+Consider $n$ causally isolated receiving arms, independent
+fresh $d$-level Bell inputs, arbitrary pre-shared entanglement
+independent of those inputs, at most $k$ number-dephased
+occupied arms, and no additional input-dependent signals.
+The exact optimal unconditional joint Bell fidelity is
+\[
+ B_k=d^{-2n}\sum_{j=0}^k\binom nj(d^2-1)^j.
+\]
+In each occupation branch hypothetically apply the vacuum
+decoder everywhere. The actual joint success is bounded
+by Bell success on the unoccupied arms. Summing branches
+of the hypothetical experiment gives the no-signaling
+product of maximally mixed references and the remote state.
+The commuting union of these Bell projectors permits at
+most $k$ failed Bell tests, giving the expression.
+Teleportation attains it by sending nonzero corrections
+in the occupied arms whenever at most $k$ are needed.
+For two qutrits with one occupied arm this is $17/81$.
+Arbitrary coherent arm decoding has a conservative
+upper bound twice this value for the two-arm example.
+\C{L935}
+
+For heterogeneous dimensions and independent survival
+probabilities $s_i$, replace the Pascal sum by the
+truncated coefficients of
+$\prod_i[1+(d_i^2-1)s_i z]$ divided by $\prod_i d_i^2$.
+Correlated loss uses the joint survival probabilities.
+If the observed occupied-arm count $K$ has a known
+possibly input-dependent histogram, the sharp optimum is
+$\min_j(B_j+\Pr(K>j))$, with the sharp construction given
+by optimal coupling of occupation counts to teleportation
+correction supports. Postselection can produce perfect
+conditional fidelity but acceptance times conditional
+fidelity is bounded by $B_k$. \C{L936}
+
+Even arbitrary retained causal memory cannot evade the
+unconditional witness under fresh event-ready inputs:
+conditioned on all previous trials, joint success with
+$K\le j$ has probability at most $B_j$. The moment-generating
+supermartingale gives the binary relative-entropy Chernoff
+bound without an IID assumption. The verifier checked
+541132 Bell-outcome words, 74376 exact correction-mask
+loss cases, 32 histogram coupling optimizations and 96
+random entangled auxiliary protocols. An ideal two-qutrit
+joint-pass rate $0.5$ needs 74 tests for one-sided
+$2.87\,10^{-7}$ under the stated model. This constrains
+a single-excitation communication hypothesis, not an
+unobservable photon ontology that reproduces ordinary
+multi-occupation sectors. \C{L937}
+
+The eight standalone verifiers, source and frozen certificates
+are in \texttt{analysis/rocky\_toe\_replays/}\allowbreak
+\texttt{dual\_dynamics\_20261230}. All new results distinguish
+supplied controls, continuum comparators and exact geometric
+identities from an autonomous microscopic theory.

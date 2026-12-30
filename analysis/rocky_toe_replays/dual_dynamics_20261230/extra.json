@@ -1,0 +1,840 @@
+{
+  "teleportation": [
+    {
+      "d": 2,
+      "outcomes": 4,
+      "corrected_vector_residual": 5.551115123125783e-17,
+      "uniform_probability_residual": 1.1102230246251565e-16,
+      "bell_orthogonality_residual": 4.440892098500626e-16
+    },
+    {
+      "d": 3,
+      "outcomes": 9,
+      "corrected_vector_residual": 5.551115123125783e-17,
+      "uniform_probability_residual": 1.1102230246251565e-16,
+      "bell_orthogonality_residual": 1.1102230246251565e-15
+    },
+    {
+      "d": 4,
+      "outcomes": 16,
+      "corrected_vector_residual": 0.0,
+      "uniform_probability_residual": 0.0,
+      "bell_orthogonality_residual": 1.1704836984704332e-16
+    },
+    {
+      "d": 5,
+      "outcomes": 25,
+      "corrected_vector_residual": 9.714665501911603e-17,
+      "uniform_probability_residual": 2.7755575615628914e-17,
+      "bell_orthogonality_residual": 6.661346966472449e-16
+    },
+    {
+      "d": 6,
+      "outcomes": 36,
+      "corrected_vector_residual": 1.110579855005613e-16,
+      "uniform_probability_residual": 4.5102810375396984e-17,
+      "bell_orthogonality_residual": 1.7763568394002505e-15
+    }
+  ],
+  "census": [
+    {
+      "dimensions": [
+        2,
+        2
+      ],
+      "total_outcomes": 16,
+      "exact_support_counts": [
+        1,
+        6,
+        9
+      ],
+      "bounds": [
+        "1/16",
+        "7/16",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "total_outcomes": 81,
+      "exact_support_counts": [
+        1,
+        16,
+        64
+      ],
+      "bounds": [
+        "1/81",
+        "17/81",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "total_outcomes": 729,
+      "exact_support_counts": [
+        1,
+        24,
+        192,
+        512
+      ],
+      "bounds": [
+        "1/729",
+        "25/729",
+        "217/729",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "total_outcomes": 6561,
+      "exact_support_counts": [
+        1,
+        32,
+        384,
+        2048,
+        4096
+      ],
+      "bounds": [
+        "1/6561",
+        "11/2187",
+        "139/2187",
+        "2465/6561",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "total_outcomes": 2304,
+      "exact_support_counts": [
+        1,
+        29,
+        267,
+        927,
+        1080
+      ],
+      "bounds": [
+        "1/2304",
+        "5/384",
+        "33/256",
+        "17/32",
+        "1"
+      ]
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "total_outcomes": 531441,
+      "exact_support_counts": [
+        1,
+        48,
+        960,
+        10240,
+        61440,
+        196608,
+        262144
+      ],
+      "bounds": [
+        "1/531441",
+        "49/531441",
+        "1009/531441",
+        "11249/531441",
+        "72689/531441",
+        "269297/531441",
+        "1"
+      ]
+    }
+  ],
+  "loss": [
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "independent_survival": [
+        "4/5",
+        "3/4"
+      ],
+      "rows": [
+        {
+          "model": "independent",
+          "success": [
+            "1/81",
+            "67/405",
+            "259/405"
+          ],
+          "correction_mask_checks": 324
+        },
+        {
+          "model": "correlated",
+          "success": [
+            "1/81",
+            "881/6561",
+            "763/2187"
+          ],
+          "correction_mask_checks": 324
+        }
+      ]
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "independent_survival": [
+        "1/2",
+        "4/5",
+        "9/10",
+        "1"
+      ],
+      "rows": [
+        {
+          "model": "independent",
+          "success": [
+            "1/2304",
+            "127/11520",
+            "4117/46080",
+            "3421/11520",
+            "1073/2304"
+          ],
+          "correction_mask_checks": 36864
+        },
+        {
+          "model": "correlated",
+          "success": [
+            "1/2304",
+            "1319/200448",
+            "2393/66816",
+            "5701/66816",
+            "7261/66816"
+          ],
+          "correction_mask_checks": 36864
+        }
+      ]
+    }
+  ],
+  "histogram": [
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "16/43",
+        "14/43",
+        "13/43"
+      ],
+      "sharp_fidelity": "1784/3483",
+      "lp_residual": 1.1102230246251565e-16
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "13/44",
+        "1/2",
+        "9/44"
+      ],
+      "sharp_fidelity": "1477/3564",
+      "lp_residual": 5.551115123125783e-17
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "21/46",
+        "4/23",
+        "17/46"
+      ],
+      "sharp_fidelity": "2071/3726",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "7/40",
+        "7/10",
+        "1/8"
+      ],
+      "sharp_fidelity": "217/648",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "12/41",
+        "14/41",
+        "15/41"
+      ],
+      "sharp_fidelity": "1912/3321",
+      "lp_residual": 1.1102230246251565e-16
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "30/43",
+        "7/43",
+        "6/43"
+      ],
+      "sharp_fidelity": "1096/3483",
+      "lp_residual": 1.1102230246251565e-16
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "22/69",
+        "22/69",
+        "25/69"
+      ],
+      "sharp_fidelity": "1066/1863",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "2/5",
+        "4/7",
+        "1/35"
+      ],
+      "sharp_fidelity": "676/2835",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "7/39",
+        "1/13",
+        "23/39",
+        "2/13"
+      ],
+      "sharp_fidelity": "4279/9477",
+      "lp_residual": 5.551115123125783e-17
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "7/18",
+        "1/3",
+        "7/54",
+        "4/27"
+      ],
+      "sharp_fidelity": "455/1458",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "21/88",
+        "29/88",
+        "1/11",
+        "15/44"
+      ],
+      "sharp_fidelity": "14951/32076",
+      "lp_residual": 1.1102230246251565e-16
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "6/17",
+        "5/34",
+        "9/68",
+        "25/68"
+      ],
+      "sharp_fidelity": "779/1458",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "12/35",
+        "8/35",
+        "0",
+        "3/7"
+      ],
+      "sharp_fidelity": "2362/5103",
+      "lp_residual": 5.551115123125783e-17
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "9/32",
+        "3/32",
+        "21/64",
+        "19/64"
+      ],
+      "sharp_fidelity": "27739/46656",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "28/79",
+        "5/79",
+        "21/79",
+        "25/79"
+      ],
+      "sharp_fidelity": "35368/57591",
+      "lp_residual": 1.1102230246251565e-16
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "9/38",
+        "25/38",
+        "2/19",
+        "0"
+      ],
+      "sharp_fidelity": "1933/13851",
+      "lp_residual": 1.3877787807814457e-16
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "2/7",
+        "1/21",
+        "5/21",
+        "22/63",
+        "5/63"
+      ],
+      "sharp_fidelity": "999/1792",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "8/27",
+        "2/81",
+        "2/81",
+        "29/81",
+        "8/27"
+      ],
+      "sharp_fidelity": "7175/10368",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "5/19",
+        "26/57",
+        "4/57",
+        "4/19",
+        "0"
+      ],
+      "sharp_fidelity": "2143/7296",
+      "lp_residual": 1.1102230246251565e-16
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "7/54",
+        "1/27",
+        "7/54",
+        "1/3",
+        "10/27"
+      ],
+      "sharp_fidelity": "5755/6912",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "10/87",
+        "5/87",
+        "20/87",
+        "25/87",
+        "9/29"
+      ],
+      "sharp_fidelity": "16183/22272",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "6/89",
+        "27/89",
+        "28/89",
+        "26/89",
+        "2/89"
+      ],
+      "sharp_fidelity": "10105/22784",
+      "lp_residual": 5.551115123125783e-17
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "1/58",
+        "17/58",
+        "13/29",
+        "11/58",
+        "3/58"
+      ],
+      "sharp_fidelity": "2749/7424",
+      "lp_residual": 1.1102230246251565e-16
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "observed_occupied_histogram": [
+        "24/89",
+        "9/89",
+        "11/89",
+        "23/89",
+        "22/89"
+      ],
+      "sharp_fidelity": "14457/22784",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "20/107",
+        "21/107",
+        "4/107",
+        "26/107",
+        "23/107",
+        "4/107",
+        "9/107"
+      ],
+      "sharp_fidelity": "14686456/56864187",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "7/39",
+        "4/117",
+        "16/117",
+        "2/13",
+        "10/39",
+        "25/117",
+        "1/39"
+      ],
+      "sharp_fidelity": "2598329/6908733",
+      "lp_residual": 5.551115123125783e-17
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "6/37",
+        "5/111",
+        "11/111",
+        "6/37",
+        "2/37",
+        "26/111",
+        "9/37"
+      ],
+      "sharp_fidelity": "10867886/19663317",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "3/26",
+        "19/104",
+        "1/104",
+        "25/104",
+        "9/52",
+        "5/104",
+        "3/13"
+      ],
+      "sharp_fidelity": "22971445/55269864",
+      "lp_residual": 5.551115123125783e-17
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "13/73",
+        "23/73",
+        "7/73",
+        "7/73",
+        "18/73",
+        "5/73",
+        "0"
+      ],
+      "sharp_fidelity": "7963502/38795193",
+      "lp_residual": 8.326672684688674e-17
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "17/81",
+        "19/81",
+        "2/9",
+        "8/81",
+        "19/81",
+        "0",
+        "0"
+      ],
+      "sharp_fidelity": "72689/531441",
+      "lp_residual": 0.0
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "29/110",
+        "19/110",
+        "1/55",
+        "5/22",
+        "4/55",
+        "19/110",
+        "4/55"
+      ],
+      "sharp_fidelity": "3967565/11691702",
+      "lp_residual": 5.551115123125783e-17
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "observed_occupied_histogram": [
+        "21/136",
+        "3/17",
+        "13/68",
+        "1/68",
+        "1/8",
+        "15/68",
+        "2/17"
+      ],
+      "sharp_fidelity": "17165995/36137988",
+      "lp_residual": 0.0
+    }
+  ],
+  "memory_robust_thresholds": {
+    "two_qutrit_B1": 0.20987654320987653,
+    "one_sided_alpha": 2.87e-07,
+    "examples": [
+      {
+        "observed_joint_pass_rate": 0.4,
+        "bernoulli_KL": 0.09282230002489283,
+        "minimum_trials": 163
+      },
+      {
+        "observed_joint_pass_rate": 0.5,
+        "bernoulli_KL": 0.20525376040454948,
+        "minimum_trials": 74
+      },
+      {
+        "observed_joint_pass_rate": 0.7,
+        "bernoulli_KL": 0.5526705867702923,
+        "minimum_trials": 28
+      },
+      {
+        "observed_joint_pass_rate": 0.9,
+        "bernoulli_KL": 1.1035858632944293,
+        "minimum_trials": 14
+      },
+      {
+        "observed_joint_pass_rate": 1.0,
+        "bernoulli_KL": 1.5612358106162227,
+        "minimum_trials": 10
+      }
+    ],
+    "min_state_dependent_multiarms_at_F_0p9": 0.6901234567901235,
+    "min_independent_multiarms_at_F_0p9": 0.8734375000000002
+  },
+  "entangled_reservoir_random": [
+    {
+      "n": 2,
+      "d": 2,
+      "trials": 32,
+      "max_no_signaling_residual": 1.1102230246251565e-16,
+      "max_joint_fidelity": 0.11361285377921324,
+      "cap": 0.4375,
+      "maximum_bound_violation": 0.0,
+      "maximum_join_violation": 0.0,
+      "coherent_cauchy_violation": 0.0
+    },
+    {
+      "n": 2,
+      "d": 3,
+      "trials": 32,
+      "max_no_signaling_residual": 2.42861286636753e-17,
+      "max_joint_fidelity": 0.01681116946863854,
+      "cap": 0.20987654320987653,
+      "maximum_bound_violation": 0.0,
+      "maximum_join_violation": 0.0,
+      "coherent_cauchy_violation": 0.0
+    },
+    {
+      "n": 3,
+      "d": 2,
+      "trials": 32,
+      "max_no_signaling_residual": 3.469446951953614e-17,
+      "max_joint_fidelity": 0.021542542672803963,
+      "cap": 0.15625,
+      "maximum_bound_violation": 0.0,
+      "maximum_join_violation": 0.0,
+      "coherent_cauchy_violation": 0.0
+    }
+  ],
+  "scope": "Sharp number-dephased occupied-arm witness with arbitrary initial entanglement independent of inputs, no other input-dependent communication. Loss independent of input unless histogram coupling modeled."
+}
+

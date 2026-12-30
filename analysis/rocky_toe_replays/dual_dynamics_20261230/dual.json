@@ -1,0 +1,301 @@
+{
+  "dimensions": [
+    {
+      "d": 1,
+      "types": [
+        1,
+        1
+      ],
+      "gram_checks": 2,
+      "harmonic_checks": 2,
+      "circumcenter_equidistance_max": 0.0,
+      "symbolic_weight_classes": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "slope_checks": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "relative_error": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "types": [
+        1,
+        3,
+        2
+      ],
+      "gram_checks": 6,
+      "harmonic_checks": 12,
+      "circumcenter_equidistance_max": 1.3877787807814457e-16,
+      "symbolic_weight_classes": [
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "slope_checks": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "relative_error": 0.0
+        },
+        {
+          "degree": 2,
+          "multiplicity": 1,
+          "relative_error": 5.551115123125783e-16
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "types": [
+        1,
+        7,
+        12,
+        6
+      ],
+      "gram_checks": 20,
+      "harmonic_checks": 97,
+      "circumcenter_equidistance_max": 0.0,
+      "symbolic_weight_classes": [
+        [
+          16
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ]
+      ],
+      "slope_checks": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "relative_error": 1.1102230246251565e-16
+        },
+        {
+          "degree": 2,
+          "multiplicity": 2,
+          "relative_error": 9.992007221626409e-16
+        },
+        {
+          "degree": 3,
+          "multiplicity": 1,
+          "relative_error": 1.1102230246251565e-16
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "types": [
+        1,
+        15,
+        50,
+        60,
+        24
+      ],
+      "gram_checks": 70,
+      "harmonic_checks": 1025,
+      "circumcenter_equidistance_max": 2.7755575615628914e-16,
+      "symbolic_weight_classes": [
+        [
+          125
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6
+        ],
+        [
+          24
+        ]
+      ],
+      "slope_checks": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "relative_error": 2.220446049250313e-16
+        },
+        {
+          "degree": 2,
+          "multiplicity": 3,
+          "relative_error": 2.220446049250313e-16
+        },
+        {
+          "degree": 3,
+          "multiplicity": 3,
+          "relative_error": 1.1102230246251565e-15
+        },
+        {
+          "degree": 4,
+          "multiplicity": 1,
+          "relative_error": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "types": [
+        1,
+        31,
+        180,
+        390,
+        360,
+        120
+      ],
+      "gram_checks": 252,
+      "harmonic_checks": 13456,
+      "circumcenter_equidistance_max": 8.881784197001252e-16,
+      "symbolic_weight_classes": [
+        [
+          1296
+        ],
+        [
+          9,
+          16,
+          125
+        ],
+        [
+          2,
+          6,
+          32
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          24
+        ],
+        [
+          120
+        ]
+      ],
+      "slope_checks": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "relative_error": 0.0
+        },
+        {
+          "degree": 2,
+          "multiplicity": 4,
+          "relative_error": 7.771561172376096e-16
+        },
+        {
+          "degree": 3,
+          "multiplicity": 6,
+          "relative_error": 4.440892098500626e-16
+        },
+        {
+          "degree": 4,
+          "multiplicity": 4,
+          "relative_error": 1.2212453270876722e-15
+        },
+        {
+          "degree": 5,
+          "multiplicity": 1,
+          "relative_error": 7.771561172376096e-16
+        }
+      ]
+    },
+    {
+      "d": 6,
+      "types": [
+        1,
+        63,
+        602,
+        2100,
+        3360,
+        2520,
+        720
+      ],
+      "gram_checks": 924,
+      "harmonic_checks": 211666,
+      "circumcenter_equidistance_max": 1.1102230246251565e-15,
+      "symbolic_weight_classes": [
+        [
+          16807
+        ],
+        [
+          48,
+          125,
+          1296
+        ],
+        [
+          6,
+          18,
+          32,
+          250
+        ],
+        [
+          6,
+          18,
+          96
+        ],
+        [
+          24,
+          72
+        ],
+        [
+          120
+        ],
+        [
+          720
+        ]
+      ],
+      "slope_checks": []
+    }
+  ],
+  "dual_permutohedra": [
+    [
+      2,
+      1.414213562373095,
+      1.4142135623730951
+    ],
+    [
+      3,
+      5.196152422706631,
+      5.196152422706632
+    ],
+    [
+      4,
+      32.0,
+      32.0
+    ],
+    [
+      5,
+      279.50849718747384,
+      279.5084971874737
+    ],
+    [
+      6,
+      3174.5387066470034,
+      3174.5387066469984
+    ]
+  ]
+}

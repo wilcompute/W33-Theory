@@ -1,0 +1,113 @@
+{
+  "right_terms": {
+    "UUD_E": 18,
+    "UDD_N": 18
+  },
+  "exact_monomial_matches": 36,
+  "exact_inertia_counts": [
+    1,
+    1
+  ],
+  "minimum_dominance_margins": [
+    166150583746,
+    1446769988638
+  ],
+  "atom_ground": -5.8878405775519,
+  "atom_gap": 0.9382213102865329,
+  "charge_probe_measures": 32,
+  "measure_comparison_residual": 8.881784197001252e-15,
+  "elementary_charge_lehmann_measure": [
+    {
+      "omega": 1.4714194288610338,
+      "normalized_probability": 0.9998487981847785
+    },
+    {
+      "omega": 4.455786181604741,
+      "normalized_probability": 0.00011996603484847229
+    },
+    {
+      "omega": 7.319894973499059,
+      "normalized_probability": 3.123203302152239e-05
+    },
+    {
+      "omega": 10.304261726242771,
+      "normalized_probability": 3.7473497679595025e-09
+    }
+  ],
+  "vacuum_pair_excitation_norm_squared": 16,
+  "second_order_response": [
+    {
+      "J": 0.0,
+      "unit_hopping_second_order_coefficient": -5.436044255610861,
+      "lower_abs": 0.7763777951821328,
+      "upper_abs": 5.436926985660693
+    },
+    {
+      "J": 0.2,
+      "unit_hopping_second_order_coefficient": -5.09013693303665,
+      "lower_abs": 0.7689156819096085,
+      "upper_abs": 5.0909387099779
+    },
+    {
+      "J": 0.9,
+      "unit_hopping_second_order_coefficient": -4.162994960390537,
+      "lower_abs": 0.743891138568651,
+      "upper_abs": 4.16358858447798
+    },
+    {
+      "J": 2.0,
+      "unit_hopping_second_order_coefficient": -3.236604222630446,
+      "lower_abs": 0.7076976978892882,
+      "upper_abs": 3.2370061943256796
+    },
+    {
+      "J": 5.0,
+      "unit_hopping_second_order_coefficient": -2.0142077650551258,
+      "lower_abs": 0.6247919771589585,
+      "upper_abs": 2.014393126513541
+    }
+  ],
+  "added_single_probe": [
+    {
+      "t": 0.02,
+      "exact_ground_doublet_split_numerical": 3.552713678800501e-15,
+      "probe_creation_zero_pole_weight": 0.999815308277266,
+      "rigorous_gap_above_doublet": 0.76,
+      "block_sizes": [
+        356,
+        356
+      ]
+    },
+    {
+      "t": 0.1,
+      "exact_ground_doublet_split_numerical": 1.7763568394002505e-15,
+      "probe_creation_zero_pole_weight": 0.9954030651137189,
+      "rigorous_gap_above_doublet": 0.6000000000000001,
+      "block_sizes": [
+        356,
+        356
+      ]
+    },
+    {
+      "t": 0.2,
+      "exact_ground_doublet_split_numerical": 8.881784197001252e-16,
+      "probe_creation_zero_pole_weight": 0.9818621754998769,
+      "rigorous_gap_above_doublet": 0.4,
+      "block_sizes": [
+        356,
+        356
+      ]
+    },
+    {
+      "t": 0.3,
+      "exact_ground_doublet_split_numerical": 8.881784197001252e-16,
+      "probe_creation_zero_pole_weight": 0.9600938841008108,
+      "rigorous_gap_above_doublet": 0.20000000000000007,
+      "block_sizes": [
+        356,
+        356
+      ]
+    }
+  ]
+}
+

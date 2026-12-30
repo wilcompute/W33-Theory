@@ -1,0 +1,174 @@
+{
+  "random_trials": 2000,
+  "checked_trials": 1999,
+  "rank3_trials": 499,
+  "triangle_residual": 1.526597030072113e-14,
+  "commutator_residual": 2.800947127773158e-13,
+  "edge_rotor_residual": 3.620282694915328e-15,
+  "isometry_residual": 6.452801998045017e-14,
+  "success_residual": 3.331798259726381e-16,
+  "orthogonal_triangles": {
+    "triangle_success": 0.125,
+    "commutator_half_trace": 0.4999999999999995,
+    "equal_order_interference_plus_probability": 0.7499999999999998
+  },
+  "geodesic_subdivision": [
+    {
+      "theta": 0.1,
+      "triangle_success": 0.2493755206597532,
+      "refined": [
+        {
+          "subdivisions": 1,
+          "success": 0.2493755206597532
+        },
+        {
+          "subdivisions": 4,
+          "success": 0.7326753633817281
+        },
+        {
+          "subdivisions": 16,
+          "success": 0.9256181262367278
+        },
+        {
+          "subdivisions": 64,
+          "success": 0.9808692433390352
+        }
+      ]
+    },
+    {
+      "theta": 0.5,
+      "triangle_success": 0.2346978202362966,
+      "refined": [
+        {
+          "subdivisions": 1,
+          "success": 0.2346978202362966
+        },
+        {
+          "subdivisions": 4,
+          "success": 0.7217599102523271
+        },
+        {
+          "subdivisions": 16,
+          "success": 0.9221534120407182
+        },
+        {
+          "subdivisions": 64,
+          "success": 0.9799501069049381
+        }
+      ]
+    },
+    {
+      "theta": 1.0,
+      "triangle_success": 0.19253778823351747,
+      "refined": [
+        {
+          "subdivisions": 1,
+          "success": 0.19253778823351747
+        },
+        {
+          "subdivisions": 4,
+          "success": 0.6886025751807318
+        },
+        {
+          "subdivisions": 16,
+          "success": 0.911407825812744
+        },
+        {
+          "subdivisions": 64,
+          "success": 0.977083324312001
+        }
+      ]
+    },
+    {
+      "theta": 2.5,
+      "triangle_success": 0.024857048056633288,
+      "refined": [
+        {
+          "subdivisions": 1,
+          "success": 0.024857048056633288
+        },
+        {
+          "subdivisions": 4,
+          "success": 0.4928349180463721
+        },
+        {
+          "subdivisions": 16,
+          "success": 0.8395468282723654
+        },
+        {
+          "subdivisions": 64,
+          "success": 0.9572481035087267
+        }
+      ]
+    },
+    {
+      "theta": -0.7,
+      "triangle_success": 0.22060527341056108,
+      "refined": [
+        {
+          "subdivisions": 1,
+          "success": 0.22060527341056108
+        },
+        {
+          "subdivisions": 4,
+          "success": 0.7109937033396979
+        },
+        {
+          "subdivisions": 16,
+          "success": 0.9187013975364787
+        },
+        {
+          "subdivisions": 64,
+          "success": 0.9790318272780316
+        }
+      ]
+    }
+  ],
+  "gram_only_geometry": [
+    {
+      "points": 8,
+      "dual_vertices": 16,
+      "ridges": 24,
+      "primal_volume": 0.6666666666666665,
+      "dual_volume": 15.999999999999993,
+      "dual_volume_relative_error": 1.110223024625157e-16,
+      "primal_volume_relative_error": 3.330669073875469e-16,
+      "cell_volume_relative_error": 6.661338147750942e-16,
+      "ridge_pyramid_relative_error": 4.440892098500628e-16
+    },
+    {
+      "points": 12,
+      "dual_vertices": 37,
+      "ridges": 49,
+      "primal_volume": 0.8899643338365711,
+      "dual_volume": 13.738620915244534,
+      "dual_volume_relative_error": 0.0,
+      "primal_volume_relative_error": 0.0,
+      "cell_volume_relative_error": 2.3429103364123754e-15,
+      "ridge_pyramid_relative_error": 5.895667056992367e-16
+    },
+    {
+      "points": 24,
+      "dual_vertices": 100,
+      "ridges": 124,
+      "primal_volume": 1.5648592484544073,
+      "dual_volume": 9.738964625112132,
+      "dual_volume_relative_error": 7.295875517690564e-16,
+      "primal_volume_relative_error": 1.418942982535599e-16,
+      "cell_volume_relative_error": 3.741225917691903e-15,
+      "ridge_pyramid_relative_error": 9.000301848479957e-16
+    },
+    {
+      "points": 40,
+      "dual_vertices": 193,
+      "ridges": 233,
+      "primal_volume": 2.0905188660380616,
+      "dual_volume": 8.064107699047597,
+      "dual_volume_relative_error": 1.9384587570139598e-14,
+      "primal_volume_relative_error": 6.372904120569331e-16,
+      "cell_volume_relative_error": 4.3496867931732245e-13,
+      "ridge_pyramid_relative_error": 2.0028550838480375e-13
+    }
+  ]
+}
+
