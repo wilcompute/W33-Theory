@@ -5906,5 +5906,82 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/record_polar_20261230/spacetime.json",
   "kill": "external residual above tolerance"
+ },
+ {
+  "id": "L845",
+  "claim": "If the clocks of texts answer first, so that the curvature each text feels with clocks included vanishes, the push on the lengths has no growing direction whenever the full push has as many growing directions as its size part; size trading then leads flat floors of 100 texts and the tidy round world to rest at speeds from 0.3 to 50; on untidy round worlds four slow size motions remain with the arc ruler (see L855)",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13152_clocked.py",
+  "kill": "a flat floor with a growing direction once clocks answer first"
+ },
+ {
+  "id": "L846",
+  "claim": "The same push with memory gives no growing motion on flat floors of 100, 300 and 600 texts; the slowest motions are 12 and then 24 waves, two for every direction, with a spread of speed that falls from 3.4 to 1.7 per cent; the tidy round world has exactly 250 waves, as with blocks of space and time",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_clocked.py",
+  "kill": "a third long wave or a growing one"
+ },
+ {
+  "id": "L847",
+  "claim": "By the rule without memory the pull of a heavy text spreads on floors of 3000 and 8000 texts with time growing as distance to the power 1.8 to 1.9, as warmth does, and ends within 1 to 5 per cent of the Newton value; hidden time is therefore not clock time",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_front.py",
+  "kill": "a spread with constant speed"
+ },
+ {
+  "id": "L848",
+  "claim": "In a world growing at a steady rate H the waves much longer than the horizon follow the rule without memory, with hidden step equal to clock step over H a squared; the sizes change only by a push, and the hidden time that is left is finite, so shapes freeze",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13152_time.py",
+  "kill": "an error in the late time expansion"
+ },
+ {
+  "id": "L849",
+  "claim": "If every text shrinks in proportion to the curvature it feels, strongly enough and without trading, exactly one growing motion remains on round worlds of 100 and 120 texts, the change of size of the whole world",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_time.py",
+  "kill": "a second growing motion at large strength"
+ },
+ {
+  "id": "L850",
+  "claim": "Blind trials without any computed push, where pairs keep what raises the sum and trading partners keep what lowers it, reduce the unrest of a tidy round world of 120 texts bumped by 5 per cent by a factor above 700 in two starts; pairs alone, or one judge for both, tear the world",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_blind.py",
+  "kill": "one judge that also finds rest"
+ },
+ {
+  "id": "L851",
+  "claim": "With matter on every text of the tidy round world made of round blocks, the size of the world follows the smooth law, 250 strong links between layers stay as in the empty world without growth, and 470 weak links appear with strength proportional to the matter",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_mass.py",
+  "kill": "a gravity wave that grows falsely with matter"
+ },
+ {
+  "id": "L852",
+  "claim": "The false growth of the 120 weakest links, shifts of the clocks of texts with matter, by three to four times in the runs, has no cure yet",
+  "status": "open",
+  "evidence": "analysis/toe_pass13152_mass.py",
+  "kill": "blocks with matter in which these links do not grow"
+ },
+ {
+  "id": "L853",
+  "claim": "Twenty births among 120 texts, with the world moved on text by text, leave ten passing gravity waves unchanged to nine digits and add no wave",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_tents.py",
+  "kill": "a birth without new partnerships that changes a wave"
+ },
+ {
+  "id": "L854",
+  "claim": "Every new partnership between two texts adds exactly one possible wave and one length that the law leaves free, seen for 22, 24 and 48 new pairs; with the straightest choice old waves lose 1.5 per cent, with random choices the disturbance spreads; one world with 12 births blows up for a reason not found, also with ticks of 0.01",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_tents.py",
+  "kill": "a new pair whose length follows from the past"
+ },
+ {
+  "id": "L855",
+  "claim": "Clocks that answer first, joined with the chord ruler and the weighted trade of L799 to L804, leave no growing motion on untidy round worlds of 60, 100 and 150 texts at trading speeds 0.3, 10 and 100, where the arc ruler leaves four and the unweighted chord ruler one, and give pairs minus 4 N plus 10 waves",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13152_joint.py",
+  "kill": "an untidy round world with a growing motion under the joined rule"
  }
 ]

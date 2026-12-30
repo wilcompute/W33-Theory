@@ -1,0 +1,187 @@
+{
+ "texts": 150,
+ "seed": 5,
+ "pairs": 1024,
+ "rows": [
+  {
+   "ruler": "arc",
+   "trade": "plain",
+   "k": 0.3,
+   "W": [
+    145,
+    5,
+    0
+   ],
+   "K_up": 0,
+   "waves": 430,
+   "least_weight": 0.5199974861923062,
+   "growing": 4,
+   "largest": 0.019319174557579182
+  },
+  {
+   "ruler": "arc",
+   "trade": "plain",
+   "k": 10,
+   "W": [
+    145,
+    5,
+    0
+   ],
+   "K_up": 0,
+   "waves": 430,
+   "least_weight": 0.5199974861923062,
+   "growing": 4,
+   "largest": 0.6439724851772617
+  },
+  {
+   "ruler": "arc",
+   "trade": "plain",
+   "k": 100,
+   "W": [
+    145,
+    5,
+    0
+   ],
+   "K_up": 0,
+   "waves": 430,
+   "least_weight": 0.5199974861923062,
+   "growing": 4,
+   "largest": 6.439724851754226
+  },
+  {
+   "ruler": "arc",
+   "trade": "weighted",
+   "k": 0.3,
+   "W": [
+    145,
+    5,
+    0
+   ],
+   "K_up": 0,
+   "waves": 430,
+   "least_weight": 0.5199974861923062,
+   "growing": 4,
+   "largest": 0.012363876292096222
+  },
+  {
+   "ruler": "arc",
+   "trade": "weighted",
+   "k": 10,
+   "W": [
+    145,
+    5,
+    0
+   ],
+   "K_up": 0,
+   "waves": 430,
+   "least_weight": 0.5199974861923062,
+   "growing": 4,
+   "largest": 0.41212920962100685
+  },
+  {
+   "ruler": "arc",
+   "trade": "weighted",
+   "k": 100,
+   "W": [
+    145,
+    5,
+    0
+   ],
+   "K_up": 0,
+   "waves": 430,
+   "least_weight": 0.5199974861923062,
+   "growing": 4,
+   "largest": 4.121292096169372
+  },
+  {
+   "ruler": "chord",
+   "trade": "plain",
+   "k": 0.3,
+   "W": [
+    145,
+    1,
+    4
+   ],
+   "K_up": 0,
+   "waves": 434,
+   "least_weight": 0.5900558837375456,
+   "growing": 1,
+   "largest": 0.0072650565765243705
+  },
+  {
+   "ruler": "chord",
+   "trade": "plain",
+   "k": 10,
+   "W": [
+    145,
+    1,
+    4
+   ],
+   "K_up": 0,
+   "waves": 434,
+   "least_weight": 0.5900558837375456,
+   "growing": 1,
+   "largest": 0.24216855255284625
+  },
+  {
+   "ruler": "chord",
+   "trade": "plain",
+   "k": 100,
+   "W": [
+    145,
+    1,
+    4
+   ],
+   "K_up": 0,
+   "waves": 434,
+   "least_weight": 0.5900558837375456,
+   "growing": 1,
+   "largest": 2.421685525525163
+  },
+  {
+   "ruler": "chord",
+   "trade": "weighted",
+   "k": 0.3,
+   "W": [
+    145,
+    1,
+    4
+   ],
+   "K_up": 0,
+   "waves": 434,
+   "least_weight": 0.5900558837375456,
+   "growing": 0,
+   "largest": 4.894559152187689e-12
+  },
+  {
+   "ruler": "chord",
+   "trade": "weighted",
+   "k": 10,
+   "W": [
+    145,
+    1,
+    4
+   ],
+   "K_up": 0,
+   "waves": 434,
+   "least_weight": 0.5900558837375456,
+   "growing": 0,
+   "largest": 1.9554391373687714e-12
+  },
+  {
+   "ruler": "chord",
+   "trade": "weighted",
+   "k": 100,
+   "W": [
+    145,
+    1,
+    4
+   ],
+   "K_up": 0,
+   "waves": 434,
+   "least_weight": 0.5900558837375456,
+   "growing": 0,
+   "largest": 7.585313592402343e-12
+  }
+ ]
+}
