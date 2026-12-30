@@ -1,0 +1,109 @@
+\section{Why a faster exchange can make a round world less stable}\label{sec:chords}
+
+In Section~\ref{sec:rest}, exchanging size too quickly brought back a growing disturbance on irregular lists. The regular 600-cell concealed the problem. Here we change two things. We scale the straight chord between partners and let each vertex trade in proportion to the inverse volume of its dual cell. We show why both changes matter, and how a birth can preserve a disturbance already in progress.
+
+\subsection{A comparison that measures a chord}
+
+Let $x_i$ be unit vectors in $\mathbb R^4$ and $l_{ij}$ their shorter spherical distances. Choose four anticommuting Hermitian matrices $\Gamma_a$ of size four squaring to the identity. Use the rank-two test $E_i=(I+x_i\cdot\Gamma)/2$ and state $\rho_i=E_i/2$. The probability of failing a partner's test is
+\[
+ r_{ij}=1-\mathrm{tr}(\rho_iE_j)
+       =\tfrac12(1-x_i\cdot x_j)=\sin^2(l_{ij}/2).
+\]
+If a vertex scales its incident failure rates by $e^{u_i}$, then both endpoints together give $r'_{ij}=e^{u_i+u_j}r_{ij}$. At zero the corresponding length variation is
+\[
+ (Pu)_{ij}=\tan(l_{ij}/2)(u_i+u_j).
+\]
+This is spherical chord scaling as in discrete conformal geometry. Arc scaling used $l_{ij}/2$ in place of the tangent. For $u_i=b\cdot x_i$, displacing $x_i$ by $-b+u_i x_i$ realizes $Pu$ exactly to first order. Thus four size patterns are changes of placement with no change of intrinsic geometry. \C{L799}
+
+The comparison realizes the reference ruler. Independent changes of the rates are additional controls. In general they cannot be obtained by moving those same unit vectors, since such motions preserve all angle sums.
+
+\subsection{The second variation has a dual description}
+
+Take a simplicial convex four-polytope with these $n$ vertices, containing zero in its interior. Project the boundary radially to the unit three-sphere. Denote the number of edges by $m$, the angle deficit by $g_e=2\pi-\sum\theta_e$, and its length derivative by $H$. By the spherical Schl\"afli identity, $H$ is symmetric. Hold the normals fixed in the polar polytope
+\[
+ K(h)=\{y:x_i\cdot y\le h_i\},\qquad W=\left.\nabla_h^2\mathrm{Vol}_4 K(h)\right|_{h=\mathbf1}.
+\]
+Let $V_i$ be the three-volume of its $i$th facet and $A_{ij}$ the two-area of the ridge shared by facets $i,j$, evaluated at unit supports.
+
+\begin{proposition}
+At the round configuration,
+\[
+ C=P^THP=-2W,\qquad C_{ij}=-2A_{ij}/\sin l_{ij}\quad(i\ne j\text{ adjacent}),
+ \qquad -C\mathbf1=6(V_i)_i .
+\]
+The numbers of positive, negative and zero eigenvalues of $C$ are $(n-5,1,4)$. \C{L800}
+\end{proposition}
+
+\begin{proof}
+First we show $(HPu)_{ij}=-dA_{ij}[u]$. Project the normals $x_k$ of the facets around that ridge orthogonally off the span of $x_i,x_j$, giving $y_k$. Let $p_h$ be the point in that span with the two specified supports $h_i,h_j$. In the remaining plane the ridge is a polygon with fixed unit normals $y_k/|y_k|$ and support numbers
+\[
+ d_k=(1-x_k\cdot p_{\mathbf1})/|y_k|,\qquad
+ b_k=(u_k-x_k\cdot p_u)/|y_k|
+\]
+at rest and in first variation, respectively.
+
+In each incident tetrahedron the normal Gram matrix $G$ changes under chord scaling by
+$\dot G=DG+GD-u\mathbf1^T-\mathbf1u^T$, $D=\mathrm{diag}(u)$ restricted to its four vertices. Taking the Schur complement of the $i,j$ block gives the projected Gram matrix. Its derivative is the original variation evaluated on the residual vectors of the projection, since their zeroth-order inner products with $x_i,x_j$ vanish. After normalization the two diagonal scaling terms cancel. For consecutive normals the angle $\theta$ therefore satisfies
+\[
+ \dot\theta=
+ \frac{b_kd_{k+1}+d_kb_{k+1}-\cos\theta\,(b_kd_k+b_{k+1}d_{k+1})}{\sin\theta}.
+\]
+This angle is the interior dihedral angle at the spherical edge. In the sum around the edge the coefficient of $b_k$ is the side length of the polygon on its $k$th line, by intersecting that line with the two adjacent lines. The sum is exactly the area derivative. The deficit has opposite sign.
+
+Within facet $i$ the supports of its faces are $(h_j-h_i\cos l_{ij})/\sin l_{ij}$, equal to $\tan(l_{ij}/2)$ at rest. The volume differential is the sum of face areas times support differentials. Differentiating the cubic Euler identity gives $\sum_j\tan(l_{ij}/2)dA_{ij}=2dV_i$. Finally $V_i=\partial_{h_i}\mathrm{Vol}_4K$, and $W\mathbf1=3V$ by homogeneity. The inertia now follows from \href{https://arxiv.org/abs/0704.0349}{Izmestiev's polar volume theorem} for simple polytopes. The four null directions are translations of the polar.
+\end{proof}
+
+The independent reconstruction intersects four tangent planes per dual vertex and measures each ridge polygon. At 100 vertices the maximum entry error in $C+2W$ was below $4\times10^{-12}$. The arc rule had five negative directions. The chord rule had one. On the 600-cell the arc and chord matrices differ only by an overall factor. \C{L801}
+
+\subsection{Counting all directions of the saddle}
+
+\begin{proposition}
+The full length Hessian has inertia $(n-5,m-4n+11,3n-6)$ in the same order. \C{L802}
+\end{proposition}
+\begin{proof}
+A first-order change with zero linearized deficits develops to first order on the sphere. To see this, place a starting tetrahedron using its nonsingular Gram matrix and continue across each shared face using the length data and orientation. The return around an edge fixes its two endpoints and rotates the orthogonal plane by its deficit up to sign. The dual two-cells around edges generate the relations for continuation, since the three-sphere is simply connected. Their first derivatives vanish. Thus the vertex velocities are consistent globally. A velocity preserving all lengths is a common rotation, since a tetrahedron spans four-space and continuation is unique. This proves nullity $3n-6$ for any such geodesic triangulation.
+
+For generic positions start with five vertices containing zero strictly inside their simplex. The previous proposition supplies one negative direction, exhausting the nonzero rank. Add each remaining vertex radially from the interior to its final position, projecting the hull back to the sphere. The first crossing subdivides one tetrahedron into four. Later crossings trade two for three or three for two tetrahedra. Indeed a generic wall consists of five points in a supporting three-plane. Its two triangulations are given by the signs of their affine dependence. The old unit vertices remain extreme by strict convexity of the ball. Directions stay fixed throughout a trade.
+
+For a two-to-three trade let $de$ be the new internal edge and $abc$ the former common face. Completing the boundary lengths geometrically gives zero internal deficit and unchanged boundary angles. Eliminating $de$ therefore recovers the old Hessian by Schur complement. The added pivot is negative. To check the sign, the five unit directions have a dependence $c$ with $d,e$ of the same sign, opposite to $a,b,c$ (here the letters also label vertices). The zero internal deficit holds on the hypersurface where their five-point Gram determinant vanishes. Its gradient is proportional to $(c_i c_j\sin l_{ij})_{ij}$ by the cofactor formula. The derivative of the deficit with respect to the opposite edge $ab$ is negative since its dihedral angle increases, as is seen by projecting off $d,e$. Hence the $de$ derivative is negative too.
+
+In a one-to-four subdivision let $d$ be the new interior vertex and $e$ an old corner. The same derivative comparison now has opposite signs for $d,e$, so the added pivot is positive. The remaining three new directions are internal placements. Equivalently, the Hessian difference after lifting the old lengths is a rank-one form, since boundary responses agree along every geometric completion and the internal block has three independent placement nulls. This proves the count by induction. Nongeneric inscribed configurations with simplicial hull follow by perturbation preserving the triangulation and the proved nullity. For related spherical move calculus see \href{https://arxiv.org/abs/math/0406228}{Taylor and Woodward}.
+\end{proof}
+
+\subsection{An exchange that stays stable at high rate}
+
+Set $w=-C\mathbf1$, $a$ the mean length, $\bar w$ the mean weight and $D$ the oriented edge by vertex incidence matrix. Trade the size score divided by the local weight. With
+\[
+ B=P\,\mathrm{diag}(\bar w/w_i)D^T/a,\qquad
+ \dot y=a(I-kBB^T)Hy,
+\]
+$y$ denotes a length perturbation. Only the linearization at rest is asserted here. The exchanged size directions are precisely $w^\perp$ before applying $P$. This removes the negative direction in the $C$ form since $w=-C\mathbf1$ and $\mathbf1^TC\mathbf1<0$. It retains all four null directions. An unweighted exchange instead imposes $\sum u_i=0$. If $\sum x_i\ne0$, one can add a null translation to $\mathbf1$ to satisfy that constraint, retaining its negative energy. This explains why chord scaling alone can still fail.
+
+Work on the Euclidean quotient by $\ker H$, projecting $B$ onto the same space. Its range $U$ is a maximal $H$-positive subspace by the two inertia counts. Split the quotient as $U$ and its $H$-orthogonal complement. In these coordinates $H$ is $\mathrm{diag}(H_+,-H_-)$ with both blocks definite positive. Mobility transforms by inverse congruence. Its unchanged identity part becomes a positive matrix $A$ and its subtraction acts in the first block alone. For sufficiently large $k$, $A_{11}-kB_1B_1^T<0$. The energy with matrix $\mathrm{diag}(H_+,H_-)$ then decreases strictly, because the two cross terms cancel. This proves exponential stability on the quotient for all sufficiently high gains on each fixed admissible world. There is no universal step size. \C{L803}
+
+\begin{center}\small
+\begin{tabular}{rrrrr}\toprule
+vertices & arc & chord & weighted chord & sufficient gain above\\\midrule
+24 & 4 & 1 & 0 & 0.090\\
+60 & 2 & 1 & 0 & 0.115\\
+100 & 1 & 1 & 0 & 0.126\\
+120 & 0 & 0 & 0 & 0.085\\
+150 & 1 & 1 & 0 & 0.143\\\bottomrule
+\end{tabular}
+\end{center}
+
+The three middle columns count growing directions at $k=100$. On a separate 200-vertex test the counts were $1,1,0$. For an 18-vertex nonlinear test, we froze weights estimated from the initially perturbed geometry and updated the chord factor with length. At gains $0.5,10,100$ the maximum gap fell from $0.414$ to below $2\times10^{-12}$. Another 24-vertex perturbation failed the positive-weight condition. The local theorem does not promise convergence after large changes. \C{L804}
+
+\subsection{One event at a time}
+
+The continuous equation is not required for the linear stability test. Expand its generator as $L=\sum_j L_j$, one rank-one term per direct edge update and one per size exchange. Select a term independently and uniformly and apply $I+\delta L_j$. With the positive energy matrix $G$ above, put $R=-(GL+L^TG)$ and $S=\sum_jL_j^TGL_j$. The conditional expected energy change from $y$ is
+\[
+ -\delta\, y^T(R-\delta S)y/\#\{j\}.
+\]
+Thus any positive step below $1/\lambda_{\max}(S,R)$ contracts mean square geometrically. At $k=0.5$ the computed limits for 18, 24 and 60 vertices were $0.06450,0.08658,0.04498$. This replaces a synchronized numerical sweep by counted local events. The random selection law is supplied. The energy and threshold use global information in the proof. Relaxation time has not been identified with proper time. \C{L805}
+
+\subsection{A birth while the old world is disturbed}
+
+Let $x$ be old edge lengths, and place an interior point of one valid cell by normalizing a positive linear combination of its four unit corners. The four new lengths $f(x)$ depend only on that cell. Write $J=(I,Df)^T$ in the sense of vertically stacking $I$ and $Df$. The new gaps on the refined geometry are exactly $(g(x),0)$, even when old gaps are nonzero. Differentiating gives $H'J=(H,0)^T$ in the same stacking convention. The old quadratic response is preserved.
+
+Kinetic energy needs a separate check. In coordinates $(x,z)$ use the rate of the displacement from the appointed position, $\dot z-Df\,\dot x$. A kinetic form $|\dot x|^2+|\dot z-Df\,\dot x|^2$ pulls back to precisely $|\dot x|^2$. Giving each new length independent unit inertia instead adds $|Df\,\dot x|^2$. In three disturbed examples the latter changed the mass matrix by $0.785$ to $0.995$ in operator norm. The corrected error was below $10^{-14}$ and the linearized gap error below $10^{-13}$. This is a transfer rule for a spatial cell with a chosen kinetic form. It does not prove absence of scattering in the four-dimensional wave calculation of Section~\ref{sec:rest}. \C{L806}

@@ -5584,5 +5584,61 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/photon_heavy.py",
   "kill": "compact shear projection or Schur lower bound fails"
+ },
+ {
+  "id": "L799",
+  "claim": "Chord scaling realizes four placements in the size variables",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zze_chords.tex",
+  "kill": "a nonzero deficit derivative along a placement"
+ },
+ {
+  "id": "L800",
+  "claim": "The chord Hessian is minus twice the polar volume Hessian",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zze_chords.tex",
+  "kill": "a failed projected angle or area identity"
+ },
+ {
+  "id": "L801",
+  "claim": "Independent dual area measurements recover the chord Hessian",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/chord_exchange_20261230/dual.json",
+  "kill": "a matrix residual above tolerance"
+ },
+ {
+  "id": "L802",
+  "claim": "The round length Hessian has exactly n minus five positive directions",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zze_chords.tex",
+  "kill": "a different pivot sign or an extra infinitesimal motion"
+ },
+ {
+  "id": "L803",
+  "claim": "Polar weights stabilize every sufficiently high linear gain on the quotient",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zze_chords.tex",
+  "kill": "failure of positivity or of the energy bound"
+ },
+ {
+  "id": "L804",
+  "claim": "Weighted chord tests remove growing modes at gain one hundred",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/chord_exchange_20261230/flow.json",
+  "kill": "a growing mode on a tested quotient"
+ },
+ {
+  "id": "L805",
+  "claim": "Small independent local kicks contract mean square under the stated bound",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zze_chords.tex",
+  "kill": "a positive expected energy increment below threshold"
+ },
+ {
+  "id": "L806",
+  "claim": "Geometric insertion preserves disturbed gaps and admits a kinetic lift",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zze_chords.tex",
+  "kill": "a changed old gap or incorrect pullback"
  }
 ]
