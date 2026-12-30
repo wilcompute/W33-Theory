@@ -56,13 +56,15 @@ def inertia(Y, T, t0=0.3, tick=0.01):
     np.add.at(H, (ids[:, :, None].repeat(10, 2), ids[:, None].repeat(10, 1)), h)
     s = slice(2 * m, None)
     Q = H[: 2 * m, : 2 * m] - H[: 2 * m, s] @ np.linalg.pinv((H[s, s] + H[s, s].T) / 2, rcond=1e-11, hermitian=True) @ H[s, : 2 * m]
+    z = np.linalg.eigvalsh((H[s, s] + H[s, s].T) / 2)
+    z = z[abs(z) > 1e-9 * abs(z).max()]
     C = -(Q[:m, m:] + Q[:m, m:].T) / 2 * tick
     e, v = np.linalg.eigh(C)
     n = m - 4 * N + 10
     o = np.argsort(-abs(e))[:n]
     lo = o[np.argmin(e[o])]
     w = np.argsort(-abs(v[:, lo]))[:6]
-    return dict(texts=N, pairs=m, waves=n, wrong_sign=int((e[o] < 0).sum()), least=float(e[o].min()), usual=float(np.median(e[o])), next_after=float(np.sort(-abs(e))[n]), where=[E[k].tolist() for k in w])
+    return dict(inner=[int((z < 0).sum()), int((z > 0).sum())], texts=N, pairs=m, waves=n, wrong_sign=int((e[o] < 0).sum()), least=float(e[o].min()), usual=float(np.median(e[o])), next_after=float(np.sort(-abs(e))[n]), where=[E[k].tolist() for k in w])
 
 
 if __name__ == "__main__":

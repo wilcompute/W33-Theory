@@ -134,3 +134,10 @@ a.set_xlabel("time (light crosses one text spacing in 1)"); a.set_ylabel("energy
 for i, k in enumerate(("800_*", "3000_*[0-9]", "6000_3*")):
     y = [json.load(open(z))["ratio"] for z in sorted(glob.glob(os.path.join(H, "..", "..", "data", "toe_pass13153_orbit_" + k + ".json")))]; a.scatter(i + np.linspace(-.18, .18, len(y)) * (len(y) > 1), y, s=30, color=A, edgecolor="white", lw=.6, zorder=3)
 a.set_xticks(range(3), ["800", "3000", "6000"]); a.set_xlim(-.5, 2.5); a.set_ylim(0, 1.25); a.set_xlabel("texts on the floor"); a.set_ylabel("energy, Einstein = 1"); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_dance")
+q = D("toe_pass13154_spiral_3000_4_9.0_1.2"); f, ax = plt.subplots(1, 2, figsize=(7.2, 2.9)); a = ax[0]
+for k, c, m, n in (("smooth_", T1, None, "smooth space, same box"), ("texts_", A, "o", "space of texts")):
+    z = np.array(q[k + "track"]); r = q["distance"] * z[0, 2] / z[:, 2]; r = np.convolve(np.pad(r, 4, "edge"), np.ones(9) / 9, "valid"); a.plot(z[:, 0], r, color=c, lw=1.4 if m is None else 0, marker=m, ms=3.5, label=n)
+a.set_ylim(0, 1.35); a.set_xlabel("time"); a.set_ylabel("size of the orbit"); a.legend(frameon=False, loc="lower left"); a = ax[1]
+for n, c, m, l in (("toe_pass13153_light_120_1_0.05_0_pairs", B, "s", "own light only"), ("toe_pass13154_shared_120_1_0.05_0_shared", A, "o", "shared light")):
+    z = np.array(D(n)["history"]); a.semilogy(z[:, 0], z[:, 1], color=c, marker=m, ms=3.5, lw=1.4, label=l)
+a.set_xlabel("round of blind trials"); a.set_ylabel("unrest"); a.legend(frameon=False, loc="center right"); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_letgo")
