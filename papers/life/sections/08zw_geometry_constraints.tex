@@ -1,0 +1,138 @@
+\section{Reciprocal geometry, variable lengths and the missing physical normalization}\label{sec:geomconstraints}
+The seven parallel completed passes 13140--13146 and reservation 13147 were reviewed before this investigation. Their new results include graph-recovered compass directions, closed round worlds, induced electric response, and the crucial equal-length curvature obstruction. We test distinct routes beyond these results, while retaining the earlier exact limitations in Section~\ref{sec:reciprocalframes}. In particular, equality of the wave speeds cannot substitute for determining the microscopic energy normalization, and a flat vacuum cannot substitute for a gravitational equation.
+
+\subsection{Isospectral filled seas with a variable Maxwell coefficient}
+Pass 13143 obtains a nonphysical charge normalization from a particular filled fermionic sea. We can give a stronger ambiguity than changing the regulator mass. Consider a strictly local Peierls dimer with staggered energies $\pm\Delta$, hopping $t$ and a link phase $A$:
+\[
+ H=\begin{pmatrix}\Delta&-t e^{iA}\\-t e^{-iA}&-\Delta\end{pmatrix},\qquad E=\sqrt{\Delta^2+t^2}.
+\]
+Its filled negative band has no static link stiffness, since its eigenvalues $\pm E$ do not depend on the link phase. Nevertheless the current interband matrix element has magnitude $t$, and the quadratic imaginary-frequency response of the vector potential in temporal gauge is
+\[
+ K(i\omega)=\frac{\chi_E\omega^2}{1+\omega^2/(4E^2)},\qquad
+ \chi_E=\frac{t^2}{4E^3}.
+\]
+The diamagnetic term cancels the static paramagnetic term exactly. This block induces electric response but no magnetic response. The connection to the interband quantum metric and heavy fermion induction is established \cite{induceducell,capacitancecell}.
+
+A four-site square with staggered mass and a chosen flux $\pi$ has two negative and two positive levels at $\mp E$, where $E^2=\Delta^2+2t^2$. Its filled vacuum energy at flux $\pi+\varphi$ is
+\[
+ -\sqrt{E^2+2t^2\cos((\pi+\varphi)/2)}
+ -\sqrt{E^2-2t^2\cos((\pi+\varphi)/2)} .
+\]
+Thus the magnetic Hessian is $K_B=t^4/(2E^3)$. The uniform electric coefficient along either planar axis is $t^2/(2E^3)$: for diagonal coordinate $X$ and band projectors $P,Q$,
+\[
+ \operatorname{Tr}(PXQX)=\frac{1}{8E^2}\sum_{ij}|H_{ij}|^2(X_i-X_j)^2.
+\]
+The gradient is annihilated by the static stiffness, and the dynamic gradient contraction equals $\omega^2$ times the density susceptibility, checked directly on the complete link matrices.
+
+Place one separate square in each coordinate plane and one dimer along each axis, all sharing the same gauge fields but separate gapped fermionic orbitals. Choose $E=6$ in every block, $u=t_{\rm ring}^2$ and $t_{\rm dimer}^2=2u(u-2)$ with $2<u\le5$. The staggered masses are adjusted to keep the spectra fixed. Exactly,
+\[
+ \chi_E=K_B=\frac{u^2}{2E^3}.
+\]
+Every model has the same filled vacuum energy $-54$, nine levels at each of $\pm6$, and continuum Gaussian light speed one in these units. The Maxwell coefficient nevertheless varies continuously, by factor 6.25 from the inert-dimer endpoint $u=2$ to $u=5$. No propagating light matter species has been added, and the free light-fermion Hamiltonian of any original model is unchanged if these channels are appended. The matching-speed condition can therefore hold while the induced charge normalization changes. The actual microscopic transition elements and their geometric embedding, not just spectra, are required to select it. This is an explicit finite-band counterexample to charge selection from shared speed and energy spectra alone; the added local bands and background flux are supplied, and dynamical screening is not simulated.
+
+\subsection{Local moving matter does not invalidate the compact curvature tail}
+The previous pure Villain result can be made substantially more robust. Add an arbitrary number of compact bosonic charged rotor species with nonnegative nearest-link hopping couplings and integer charges $q_a$. Introduce a real plaquette background $b$. The character expansion has nonnegative coefficients indexed by integer electric sheets $l$ and conserved worldline currents $j_a$ obeying
+\[
+ d_1^Tl+\sum_a q_a j_a=0.
+\]
+The only background dependence of the expansion is $e^{i\langle l,b\rangle}$, hence $0<Z(b)\le Z(0)$. Completing the square in the ordinary Villain curvature $F$ gives the volume-independent bound
+\[
+ \mathbb E e^{t\langle f,F\rangle}\le
+ e^{t^2\|f\|^2/(2\beta)}.
+\]
+In particular the magnetic current still has the curvature tail of the pure theory, for extensive reciprocal charged rotor matter, not merely finitely many insertions. A simple occupied dual path of $N$ edges has signed coboundary norm squared at most $14N$: each edge has six incident squares, successive edges contribute at most $N-1$ adjacent cofacial pairs and opposite sides at most $3N$ further pairs. The sign union and path count improve the rooted-path probability bound to
+\[
+ \frac87\left[14\exp(-\pi^2\beta/7)\right]^N.
+\]
+The sufficient threshold is $7\log14/\pi^2\simeq1.87175$, not a critical coupling. Differentiating the exact Fourier partition representation yields
+$\operatorname{Cov}(l)=\beta I-\beta^2\operatorname{Cov}(F)$ and
+$0\preceq\operatorname{Cov}(\sum_a q_a j_a)\preceq\beta d_1^Td_1$.
+The latter is a screened susceptibility, not the irreducible polarization.
+
+There is a vital counterexample to treating rare monopoles as a photon theorem. In the charge-one rotor Higgs limit, matter fixes the link angle to a pure gauge, the remaining plaquette Villain integers are independent with weights $\exp(-2\pi^2\beta n_p^2)$, every contractible Wilson loop tends to one, and curvature correlations are ultralocal. Thus both a perimeter lower bound for Wilson expectation and exponentially rare monopole paths can coexist with no propagating photon. The matter response must be resolved spectrally, not inferred from the Wilson loop alone. This is Euclidean fixed-step compact rotor matter, not an interacting chiral fermion or continuous-time result.
+
+\subsection{Autonomous progression on a retained quantum tape}
+A finite closed unitary cannot enter a proper absorbing subspace from outside, as proved in the preceding work. A semi-infinite tape with a moving head and the same finite clipped determinant collision at each site avoids an externally scheduled gate sequence. Forward hops execute the reversible collision with the new record; backward hops exactly undo it because the tape retains the discarded registers. In the history gauge the one-head chain is the free half-line adjacency $A$ with hopping $J$. Starting at its end, the head-position probabilities are
+\[
+ p_n(t)=\frac{(n+1)^2J_{n+1}(2Jt)^2}{(Jt)^2},
+\]
+where $J_m$ on the right is the Bessel function. For exponentially decaying failure probability of the clipped determinant after $n$ completed collisions, summing this distribution yields an oscillatory inverse-cube unfinished probability, rather than finite-time absorption. The head can be shaped in a supplied idle prefix by $(I-A^2/4)^r\ket0$, supported from 0 to $2r$, suppressing both band edges to order $r$. A correspondingly padded tape achieves inverse power $2r+3$. Among pure heads supported on positions $0,\ldots,P$, the initial spectral polynomial has degree at most $P$: the smaller of its two edge-zero orders is at most $\lfloor P/2\rfloor$. Thus this reliability exponent is optimal in a robust time-averaged sense in the specified class. The microscopic rule is autonomous and time-independent after preparation, but the head position is reversible net progress, not an absolute cumulative count of exchanges. The tape, initial head pulse, and collision are supplied, and all outgoing information remains part of the joint state.
+
+\subsection{Variable edge lengths give a real Regge Poisson stencil}
+The equal-edge counting result of Section~\ref{sec:bend} is evaded on an actual three-dimensional regular Freudenthal triangulation, by permitting conformal length variables
+$l_{ij}=l^{(0)}_{ij}e^{(u_i+u_j)/2}$.
+Define $S=\sum_e l_e\epsilon_e$ with physical dihedral deficits and $K_v=\partial_v S$. The Schl\ae fli identity gives
+\[
+ K_v=\frac12\sum_{e\ni v}l_e\epsilon_e,\quad \sum_v K_v=S.
+\]
+On a unit tetrahedron with successive axial steps the exact derivative of the dihedral Gram matrix gives Hessian
+\[
+ H_{\rm tetra}=\frac14\begin{pmatrix}
+ 1&-1&0&0\\-1&3&-2&0\\0&-2&3&-1\\0&0&-1&1
+ \end{pmatrix}.
+\]
+It is a weighted path, with all diagonals of the geometric tetrahedron canceling in the conformal Hessian. Summing the six permutations and translated tetrahedra gives exactly $\nabla^2 S(0)=2a L_{\rm cubic}$ at spacing $a$. Consequently $K(u)=2aLu+O(u^2)$. This derives the local scalar curvature stencil from actual variable lengths, rather than a prescribed scalar field or fixed edge-count penalty. General Regge linearization and conformal variation are established \cite{glickensteinbb}.
+
+Now supply a lapse $1+n$ and standard static ADM-type variational coupling to energy density $\rho$ and spatial stress trace $\sigma$. Its quadratic action is
+\[
+ \mathcal L_{\rm stat}=\frac{a}{8\pi G}(u^TLu+2n^TLu)-n^T\rho+u^T\sigma .
+\]
+Independent variation gives $aLu=4\pi G\rho$ and $n=-4\pi G L^+(\rho+\sigma)/a$, in the zero-mean periodic sector. For negligible stress trace the cross energy of two sources is exactly $-4\pi G\rho_1^T L^+\rho_2/a$, which is attractive Newton at long distances in the infinite-volume limit. The sign follows from the supplied lapse constraint, not a passive Gaussian defect force. A genuine microscopic length-and-lapse law has not yet been derived. For a stationary local quantum Hamiltonian $H=\sum_x h_x$ the coupling $H(N)=\sum_x N_x h_x$ also gives total scalar source $\sum_x\langle h_x\rangle=E$, including binding and kinetic energy. Its exact energy current is $J_{xy}=i[h_x,h_y]$. Four distinct particle-number-identical test states have different binding energies and source monopoles; this verifies that complete energy rather than number is the relevant conditional coupling. For a compact supported, static divergence-free stress, discrete summation by parts gives zero total stress trace.
+
+A further exact local obstruction follows on the closed flat conformal torus. Remove the uniform scaling mode and write $u=w+c\mathbf 1$, $\sum_v w_v=0$. For fixed finite connected torus and sufficiently small $w$, the Laplacian gap gives $\|K(w)\|_2\ge c_1\|w\|_2$ whereas $|S(w)|\le c_2\|w\|_2^2$. If all $K_v\ge0$, then $\|K\|_2\le\sum_v K_v=S$, a contradiction for small nonzero $w$. Thus a nearby static closed flat torus in this restricted conformal class cannot support everywhere-positive mass curvature. A compensating background, boundary, nonconformal modes or time-dependent geometry is essential. No global torus rigidity or nonlinear Einstein dynamics follows from this local result.
+
+For small mean-zero sources, the projected nonlinear equation $P K(w)=8\pi G\rho$ has a unique nearby mean-zero solution by the implicit function theorem. Here $P$ projects out the uniform mode. The required extra \emph{total} uniform source in the unprojected equation is
+\[
+ \frac{S(w)}{8\pi G}
+ =\frac{2\pi G}{a}\rho^T L^+\rho+O(\|\rho\|^3).
+\]
+This is the opposite of the quadratic gravitational binding energy. Eight actual curved-dihedral nonlinear solves on periodic sides 3 and 4 verify the correction, with constraint residual below $6.7\times10^{-14}$. This is a precise static nonlinear backreaction relation with supplied compatibility projection, not cosmological evolution.
+
+\subsection{Quantum conjugate frame order and the missing trace degree}
+Take the seven-port lift $\operatorname{Sym}^2\mathbb C^6$ and determinant record in $R_m$ of highest partition $(m,m)$. The conjugate layer is $\overline{R_m}$. Its $U(6)$ Casimir is $C_m=2m^2+8m$, and $SU(6)$ Casimir is $4m^2/3+8m$. On a graph $G$ of $N$ sites with mean degree $z$ use positive intra- and interlayer pair penalties,
+\[
+ H=J\sum_{\rm intra}(2m^2I-Q)+g\sum_{\rm rungs}(C_m I-Q_c),
+\]
+where $Q$ is the generator contraction and $Q_c$ contracts conjugate generators. Aligned coherent product energy bounds the true ground energy by $8gmN$. Applying the graph Poincar\'e inequality to the generator vectors in the Hilbert space of any ground state gives the squared global staggered order
+\[
+ O\ge\frac43+\frac8m-
+ \frac{8(Jz+g)}{m\min(J\lambda_1(G),2g)}.
+\]
+For degree-eight Margulis--Gabber--Galil expanders with gap at least $8-5\sqrt2$, $J=g=1$ and fixed $m=100$, the bound is at least 0.63825 independent of graph size. On cubic tori it instead certifies a double-scaling regime $m\propto L^2$, not fixed representation size. In the separate strong intralayer locking limit at fixed $N$, $m=1$, the exact intralayer kernel is the collective irrep $R_N$. The projected rung Hamiltonian has unique singlet, exact first gap $6g/N$, and squared order $4/3+8/N$. These are quantitative quantum order results rather than assuming aligned products are ground states. The expander/collective rotor is not Euclidean local propagating gravity.
+
+The seven-port tangent $\operatorname{Hom}(\mathbb C^2,\mathbb C^4)$ now decomposes as spin two plus spin one under the specified rotation embedding. But restricting a candidate real metric to its tracefree spin-two part $q$ leads to a new obstruction. A rotation-invariant parity-even quadratic stiffness of derivative order two has form
+\[
+ a|k|^2\|q\|^2+b\|qk\|^2.
+\]
+Annihilating both transverse and longitudinal tracefree momentum gauge directions forces $2a+b=0$ and $2a/3+4b/9=0$, thus $a=b=0$. The polynomial local transverse-traceless projector starts at fourth derivative order, giving quadratic waves with regular constant kinetic term. A tracefree-only linear wave cannot simultaneously implement all three local gauge directions under these assumptions. Restoring the scalar trace gives the full signed quadratic comparison: at unit momentum, the spatial Hessian has eigenvalues $(-1,0,0,0,1,1)$ and the canonical kinetic form $(-1/2,1,1,1,1,1)$. The four supplied linearized constraints close and leave exactly two transverse-traceless canonical pairs. This is the necessary signed conformal sector of the constrained comparator, \emph{not} its derivation from the ordered record Hamiltonian. A spin-two tangent alone is insufficient.
+
+\subsection{Spherical graph Dirac operators sit on the affine exceptional tree}
+The round 120-vertex 600-cell is the exact control at the heart of parallel grown spherical worlds. From only its adjacency matrix $A$, the four-dimensional eigenspace at eigenvalue $6\phi$ reconstructs the unit spherical Gram matrix; its normalized coordinate basis differs only by an orthogonal transform. The short positive quaternion lifts $s_{ij}^{1/2}$ of geodesic transports, for $s_{ij}=q_i^{-1}q_j$, give the exact round spherical triangle holonomy: all 1200 equilateral triangles have area 0.17985349979 and spin halftrace 0.99595931395. The binary triangle-edge matrix has rank 601, so edge signs can be repaired uniquely up to vertex gauge. This is specific to the exact graph, not a general noisy-frame recovery theorem.
+
+Let $K=A\otimes I_2$ and $B=G^\dagger K G$, where $G$ is block diagonal in the recovered spin-quaternions. With scalar sound calibration and geodesic adjacency angle $\theta=\pi/5$, the dimensionless Hermitian centered Dirac comparator is
+\[
+ D=\frac{B-K}{8(1-\phi/2)}.
+\]
+It has the exact sampled Killing quartet at energies $\pm3/2$ in units of inverse scalar-calibrated radius (the continuum comparison is established \cite{baerspherebb}). However it has 160 spurious states below $3/2$ in absolute energy. The much stronger discovery is that $K$ and $B$ commute exactly, with joint spectrum supported on each directed edge of the affine $E_8$ McKay tree. Scalar multiplicities are squares of the nine binary icosahedral irrep dimensions; joint multiplicities are products of adjacent dimensions, exactly. Eighty-one mixed trace moments in $\mathbb Q(\phi)$ and exact commuting matrix arithmetic certify the table. The edge energy is a directed difference of the two adjacency eigenvalues, making an operator-level connection to the established McKay correspondence. This does not identify an $E_8$ physical gauge group.
+
+The other invariant
+\[
+ W=\frac{(12+6\phi)I-K-B}{8(1-\phi/2)}
+\]
+is positive semidefinite and vanishes exactly on the four intended Killing spinors. For the nearest-neighbor Wilson comparator $D+irW$ all spurious lower singular values are lifted for $r>0.085661$; at $r=0.2$ the first singular levels are $1.5^{(4)},2.23823^{(12)},2.78028^{(24)}$. This is the singular spectrum of a regulated comparator (or its doubled Hermitian block), not the full Hermitian continuum Dirac spectrum or a proof of chiral matter. It gives an exact finite spherical graph on which both spin geometry and exceptional representation content can be tested.
+
+\subsection{Finite-strength mirror repair still leaves a spectral obstruction}
+In the previous Wilson slab let $d$ be the surviving plus orbital wave and $b$ the omitted minus orbital. The exact equation of motion $[H,d^\dagger]=\epsilon d^\dagger+g b^\dagger$ now gives a full relation between normalized signed spectral measures at $g\ne0$,
+\[
+ d\nu_b(\omega)=\frac{(\omega-\epsilon)^2}{g^2}d\nu_d(\omega).
+\]
+At a time-reversal-invariant momentum with $\epsilon=0$, if $b$ has a hard gap $\Delta_b>|g|$, the hidden mode $d$ must have an exact zero pole of residue at least $1-g^2/\Delta_b^2$. Thus a hard gap in the original frozen orbital alone can force a residual zero mode. More generally for the actual local five-charge sextic mirror interaction of strength $R$ and atom gap $\delta=2\sqrt2-2$, finite-volume ground excitation density obeys
+\[
+ p_{\rm exc}\le\min\left(1,\left[\frac{2(60+15\sqrt2)}{R\delta-90}\right]^2\right)
+\]
+when $R\delta>90$. A local Liouvillian correction to $d$ yields a uniform $O(R^{-2})$ bound on spectral weight outside any fixed low-frequency window near each of the seven hidden momenta, independent of tangential volume and slab thickness. The result falsifies the maintenance of an order-one mirror gap in the specified strong-coupling limit, but does not exclude fixed finite-coupling nonzero gaps, overlapping interactions, or multilayer gapping. Exact 4096-state local interacting comparators support the algebra; their success does not constitute a full thermodynamic slab simulation or dynamical chiral gauge theory.
+
+\subsection{Additional compact screening and clock-resource tests}
+The positive-character expansion also gives an elementary monotonicity argument: duplicate the compact angles and form products of cosine differences; the exponential cosine series yields nonnegative squares. The Villain heat kernel is a limit of positive cosine convolutions, so the correlation inequality passes to Villain plaquettes. In the boundary and thermodynamic-limit setting of the established pure weak-coupling Wilson lower bound \cite{guthbb}, adding positive rotor hopping increases the Wilson expectation. At charge one the $\beta\to0$ gauge-fixed independent links already give the lower bound $\prod_e I_{|J_e|}(\kappa_e)/I_0(\kappa_e)$ at any positive $\beta$. This is screening, not automatically a Coulomb potential. The actual open-cube sheet computations and 5760 signed-path tests illustrate these inequalities but the proofs are not finite integer truncation estimates.
+
+For the autonomous clock model the exact finite prefix head contains the direct sum over pending shapes and flags, not just the largest irrep. At rank three, ambient dimension nine and cap three its dimension is 9948, requiring nine logical qutrits. For dimensionless time $Jt=100$, the unshaped completion gap is $1.051\times10^{-4}$; shaping with three orders (six idle edges) gives $2.067\times10^{-12}$. The full fixed head protected by ideal level-three recursive H27 flagged erasure requires 243 physical stored qutrits, apart from the tape and work registers. Its eventual correct-herald probability at independent share erasure 0.1 is 0.998635; shaping improves the approach to that probability, not the probability itself. This is a supplied reversible Feynman-type local Hamiltonian \cite{cahabb}, not a proof of autonomous eligibility from the elementary physics law.

@@ -4737,5 +4737,222 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13146_far.py",
   "kill": "a single lowest state for 6 or two for 8 with generic terms"
+ },
+ {
+  "id": "L678",
+  "claim": "Isospectral Peierls dimers have electric susceptibility but zero magnetic stiffness",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/induced_response.py",
+  "kill": "Kubo or static gauge cancellation fails"
+ },
+ {
+  "id": "L679",
+  "claim": "Pi-flux square induces exact planar electric and magnetic response from a fixed gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/induced_response.py",
+  "kill": "spectral or Ward matrix identity fails"
+ },
+ {
+  "id": "L680",
+  "claim": "Matched-speed isospectral gapped spectators vary induced Maxwell normalization at fixed vacuum energy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/induced_response.py",
+  "kill": "equal-speed or fixed-spectrum identity fails"
+ },
+ {
+  "id": "L681",
+  "claim": "Positive character rotor partition retains uniform curvature moment bound with extensive matter",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/photon.py",
+  "kill": "positive sheet expansion or square completion fails"
+ },
+ {
+  "id": "L682",
+  "claim": "Simple-path norm sharpens fixed-step compact monopole sufficient threshold",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/photon.py",
+  "kill": "signed cofacial path bound fails"
+ },
+ {
+  "id": "L683",
+  "claim": "Exact sheet and field dual covariance implies screened current Ward inequality",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/photon.py",
+  "kill": "partition Hessian or Gauss identity fails"
+ },
+ {
+  "id": "L684",
+  "claim": "Positive rotor hopping preserves pure Wilson lower bound and yields screening perimeter comparator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/photon.py",
+  "kill": "positive cosine monotonicity fails"
+ },
+ {
+  "id": "L685",
+  "claim": "Infinite Higgs hopping has unit Wilson loops and ultralocal curvature despite rare monopoles",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/photon.py",
+  "kill": "independent integer limit fails"
+ },
+ {
+  "id": "L686",
+  "claim": "Uniform local reciprocal head collision Hamiltonian implements determinant instrument in history gauge",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/engine.py",
+  "kill": "history conjugacy or inverse recovery fails"
+ },
+ {
+  "id": "L687",
+  "claim": "Boundary pulse shaping yields optimal finite-support completion power 2r+3",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/engine.py",
+  "kill": "asymptotic parity or polynomial-degree argument fails"
+ },
+ {
+  "id": "L688",
+  "claim": "Fixed nine-qutrit head and ideal H27 erasure survival benchmark",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/engine.py",
+  "kill": "direct-sum dimension or Markov replay fails"
+ },
+ {
+  "id": "L689",
+  "claim": "Exact variable-length Freudenthal conformal Regge Hessian is twice axial Laplacian times spacing",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/gravity.py",
+  "kill": "rational dihedral derivatives or assembly fails"
+ },
+ {
+  "id": "L690",
+  "claim": "Supplied static lapse constraint gives attractive Newtonian monopole from Regge geometry",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/gravity.py",
+  "kill": "sourced variational or Green identity fails"
+ },
+ {
+  "id": "L691",
+  "claim": "Nearby closed flat conformal torus cannot have nonnegative vertex curvature everywhere except flat",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/gravity.py",
+  "kill": "local gap or scaling argument fails"
+ },
+ {
+  "id": "L692",
+  "claim": "Projected nonlinear Regge source requires uniform correction opposite quadratic binding energy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/gravity.py",
+  "kill": "IFT or expansion coefficient fails"
+ },
+ {
+  "id": "L693",
+  "claim": "Complete local quantum energy lapse source includes binding and exact energy continuity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/gravity.py",
+  "kill": "Hellmann-Feynman or current identity fails"
+ },
+ {
+  "id": "L694",
+  "claim": "Static compact divergence-free stress has zero trace monopole",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/gravity.py",
+  "kill": "discrete virial identity fails"
+ },
+ {
+  "id": "L695",
+  "claim": "Conjugate SU6 rectangular records have rigorous averaged order bound on duplex graph",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/frame.py",
+  "kill": "Casimir or Poincare bound fails"
+ },
+ {
+  "id": "L696",
+  "claim": "Collective locked conjugate records have exact rotor gap 6g/N and singlet",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/frame.py",
+  "kill": "kernel or representation Casimir gap fails"
+ },
+ {
+  "id": "L697",
+  "claim": "Seven-port equivariant tangent contains spin two and spin one",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/frame.py",
+  "kill": "representation decomposition mismatch"
+ },
+ {
+  "id": "L698",
+  "claim": "Tracefree parity-even order-two local stiffness cannot preserve all momentum gauge directions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/frame.py",
+  "kill": "nonzero coefficients meeting gauge conditions"
+ },
+ {
+  "id": "L699",
+  "claim": "Supplied trace compensator closes four linearized constraints with two physical tensor pairs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/frame.py",
+  "kill": "constraint brackets or signed Hessian fails"
+ },
+ {
+  "id": "L700",
+  "claim": "600-cell adjacency alone reconstructs exact spherical Gram matrix",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/extra.py",
+  "kill": "spectral coordinate projector mismatch"
+ },
+ {
+  "id": "L701",
+  "claim": "Nearest-geodesic spin lift yields correct spherical triangular holonomy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/extra.py",
+  "kill": "triangle halftrace mismatch"
+ },
+ {
+  "id": "L702",
+  "claim": "Binary triangle coboundary repairs spin signs uniquely up to vertex gauge",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/extra.py",
+  "kill": "rank or parity repair fails"
+ },
+ {
+  "id": "L703",
+  "claim": "Centered graph Dirac has exact Killing quartet but 160 spurious lower states",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/extra.py",
+  "kill": "exact spectrum or scalar calibration fails"
+ },
+ {
+  "id": "L704",
+  "claim": "600-cell geometric Dirac adjacency pair joint spectrum follows affine E8 McKay edges",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/extra.py",
+  "kill": "commutation or mixed trace certificate fails"
+ },
+ {
+  "id": "L705",
+  "claim": "Local shifted Wilson comparator preserves quartet and lifts spurious lower singular values",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/extra.py",
+  "kill": "joint positivity or threshold mismatch"
+ },
+ {
+  "id": "L706",
+  "claim": "Exact mirror and hidden-node spectral transfer forces zero pole for sufficiently hard original gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/chiral.py",
+  "kill": "spectral equation or residue inequality fails"
+ },
+ {
+  "id": "L707",
+  "claim": "Local sextic mirror excitation density bounded uniformly in thickness and tangential volume",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/chiral.py",
+  "kill": "local excitation energy estimate fails"
+ },
+ {
+  "id": "L708",
+  "claim": "Finite-strength dressed hidden-node spectral concentration has order R inverse squared tail",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/chiral.py",
+  "kill": "local Liouvillian residual or tail estimate fails"
  }
 ]
