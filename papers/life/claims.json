@@ -5290,5 +5290,54 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13149_grow.py",
   "kill": "a different frozen share from a full block computation"
+ },
+ {
+  "id": "L757",
+  "claim": "If the entropy of small balls of fixed volume is eta times their true surface and added energy counts by the dome rule, then the sum over all places of the balls' entropy, weighted with the clock rates, is a constant minus a multiple of the static Regge action, and balance at every place gives R = 16 pi G rho with G = 1/(4 eta), independent of ball size",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13150_sum.py",
+  "kill": "an error in the expansion of the surface at fixed volume or of the dome integral"
+ },
+ {
+  "id": "L758",
+  "claim": "In bumpy worlds of 16000 texts the bonds cut by balls fall short in proportion to the local curvature, with strength 1.10 to 1.19 for balls of 900 texts in four worlds where smooth space gives .96; the effect is 10 to 20 per cent too strong and only partly explained",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_sum.py",
+  "kill": "a strength that moves away from the smooth value for larger balls"
+ },
+ {
+  "id": "L759",
+  "claim": "Rewarding the surface of small balls without limit crumples a round list of 500 texts (longest way from 7 to 4, one text with 126 partners); total entanglement is therefore not at a maximum under changes of the list",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_greed.py",
+  "kill": "a greedy run that keeps space three dimensional"
+ },
+ {
+  "id": "L760",
+  "claim": "On round worlds straight blocks of space and time do not remove false motions: on the 600-cell at exact rest 690 of 1440 motions grow, where Einstein's theory has one kind; for untidy worlds of 40 and 64 texts no rest state was found",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_round.py",
+  "kill": "a count of growing motions near one with straight blocks"
+ },
+ {
+  "id": "L761",
+  "claim": "A massless field on 5563 texts of a block hole, seen from outside the edge only, answers added energy like heat of Hawking's temperature within 3 to 10 per cent next to the edge, and is hotter farther out",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_glow.py",
+  "kill": "a ratio near the edge that leaves 1 on finer floors"
+ },
+ {
+  "id": "L762",
+  "claim": "A growing 600-cell world of blocks follows the smooth growth law within 3 to 10 per cent for sizes 1.5 to 4 and has no solution once pairs are longer than about twice the horizon, so lasting growth needs new texts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_grow.py",
+  "kill": "a solution of the block law for pairs far longer than the horizon"
+ },
+ {
+  "id": "L763",
+  "claim": "Among flat sets of lengths for a given list of partners the most even one finds hidden lengths to 11 per cent; the ones nearest to entanglement distances reach 14 per cent, and repeating the loop makes it worse",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_both.py",
+  "kill": "a reading of entanglement that beats the most even flat set"
  }
 ]

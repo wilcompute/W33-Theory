@@ -288,6 +288,8 @@
 | Confirmed waves; massive fermions; learning from dice; static page law; wall (13127) | Split-half confirmation cuts SJ surplus 119->2.8 in 1+1 (still grows; 3+1 untestable at N=1600). Mass energy weight 3/2 (Speranza Delta=3). Dice-born worlds learn 8/8 vs 0/8. Page law injective (8.1M states), fixed order 4/4. CORRECTS 13126: inherited wall holds 62-65% at error 1e-5. |
 | Does the balance rule fix the Higgs curvature coupling? (13128) | yes: xi=1/6 only |
 | Do the record-distance and balance routes to gravity agree? (13129) | yes: one theory, two metrics |
+| Can the law of angles be derived? (13150) | for space at rest yes, if total small-ball entanglement is at rest; list test 10 to 20 per cent off; no rule yet that reaches rest |
+| Straight blocks on round worlds? (13150) | no, half of the motions are false; curved blocks needed |
 | Gravity waves without repair by hand? (13149) | yes with time in blocks, on flat tidy and random floors; curved untidy worlds untested |
 | Black hole on the partner list? (13149) | yes at rest: right edge, area and surface gravity; radiation not computed |
 | Do lengths follow from entanglement alone? (13149) | no, the loop forgets them |

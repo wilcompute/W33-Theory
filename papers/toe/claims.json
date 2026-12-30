@@ -901,5 +901,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13149_stretch.py",
   "kill": "an entropy that follows metres at fixed list"
+ },
+ {
+  "id": "I62",
+  "claim": "The clock-weighted sum of the entropy of small balls at fixed volume is a constant minus the static Regge action; its rest, with the dome rule for matter, gives R = 16 pi G rho with G = 1/(4 eta). Assumed: entropy follows the true surface, the dome rule, and that the total is at rest",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13150_sum.py",
+  "kill": "an error in the expansion or in the dome integral"
+ },
+ {
+  "id": "I63",
+  "claim": "On bumpy random lists the shortfall of cut bonds follows curvature with 1.10 to 1.19 of the expected strength (smooth control .96); unlimited search for entanglement crumples the list, so the total is a saddle and not a maximum",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_greed.py",
+  "kill": "a strength leaving the smooth value for larger balls"
+ },
+ {
+  "id": "I64",
+  "claim": "Straight space-time blocks fail on curved worlds: on the 600-cell at rest 690 of 1440 linear motions grow, as expected from the broken push symmetry; a growing block world of fixed list ends when pairs exceed about twice the horizon",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13150_round.py",
+  "kill": "a clean count with straight blocks on a curved list"
  }
 ]
