@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13144:** Electron without a twin: frame per text (Wilson type), levels 2, 4, 2; on the round 5880 world 1.4885 and 2.4598 (exact 1.5, 2.5). The twin was a compass; both twins must have equal charge, so not proton and neutron. Round seed 5880 grows by chance to 13997 and stays round for long waves, seed 120 does not; but the new electron fails on the grown world (lowest .26, not 1.5). Price of space about 6 per text. Gaps clump without a final size.
+
 **Pass 13143:** No free expansion (proof; Zr4Al3 space breathes by 3%). Induced charge on the A15 floor: 1/e^2 = .0793 + ln(1/m)/(3 pi^2); 1/alpha 22.9 electron alone, 35 known matter once, 115 twice, 137 measured. Second wish turns hubs into bushes; a rule-made round world survives shaking to .9, does not return after melting. Shells 4, 8, 4 (nuclei, not atoms); copies cannot be split without a direction. Gaps bind in A15, bounce in Zr4Al3.
 
 **Pass 13142:** CORRECTION: the 13141 search filtered out saddles; fair census 138 closed / 91 fast / 10 flat, so dice do not prefer flat. Flat worlds are deeper and carry 1/r. Light (phase per pair) attracts/repels simplex-wave lumps, balanced, 81-85% of static estimate. Chance worlds are large but not round. Gaps fly as waves; zero-cost removal in the Z space. Only Abelian clocks give one speed; the three lepton flavours are not the kinds.
