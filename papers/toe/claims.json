@@ -789,5 +789,19 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13140_spin.py",
   "kill": "levels that do not approach the Dirac ones"
+ },
+ {
+  "id": "I46",
+  "claim": "A closed simply connected world grown from deterministic letter rules has at most (order of its symmetry group) times (number of rules) families; without an axis this is at most 14400 times the number of rules, while flat worlds need only 12 rules for any size",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13141_symmetry.py",
+  "kill": "a round rule-made universe with more families"
+ },
+ {
+  "id": "I47",
+  "claim": "Kinds that change by adding elements of an Abelian group with nondegenerate rest energies share one long wave speed; Z3 letters need a time-asymmetric or complex amplitude for this",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13141_shares.py",
+  "kill": "unequal long wave speeds under these conditions"
  }
 ]

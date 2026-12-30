@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13141:** THEOREM: round closed universe from letter rules has families <= 14400 x rules (flat: 12 rules, any size). Zoo: closed 120,125,148,168,194,226,268,406,5880,6600,12360; 4 flat; 2 hyperbolic. Notes 1,4,9,16,25,36 exact; 49-text Poincare dodecahedral space. Heavy texts+families leave Maxwell light. Abelian-group mixing with an arrow gives one speed. Gaps wander with births and deaths; extra text min 4, not 11.
+
 **Pass 13140:** random 4-5 letter rules also give CLOSED universes, three-spheres of 5880/6600/12360 texts, each with symmetry order exactly 14400 (600-cell, H4); wrong relations heal, an extra text settles at 11 in A15 and Z; d+d* on simplices of A15 gives Landau zero modes and Dirac levels; equal shares give one speed; nameless marks give Planck.
 
 **Pass 13139:** long waves on the five-letter (A15) floor are round up to 4.3e-4 (ka)^2; hydrogen in that space from sharing ticks (1/r to 2e-4; 1s 1.444/1.156/1.050 -> 1); pairs-only emission rate 0.014 -> 1.02 with absorber depth; random 3-letter rules invent the Zr4Al3 (Z) pattern 30/30, 12 rules, neighbour counts equal to the real crystal.
