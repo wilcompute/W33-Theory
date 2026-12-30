@@ -1,0 +1,27 @@
+# Common local light cones are not enough: two homogenization obstructions
+
+Baseline: the dual_dynamics packet proved the static geometric Hodge metric and the quadratic ADM closure conditional on a common metric. Pass13153/54 reports wave and orbital controls; these do not establish stability of metric universality under refinement. Here we test an independent continuum microstructure comparator, not the native random-text dynamics.
+
+## Impedance disorder causes birefringence despite identical pointwise cones
+Use spatially periodic positive scalar epsilon(x)=exp(delta f), mu(x)=exp(-delta f) in a flat background, f=cos x+cos y+cos(x+y). Locally epsilon*mu=1, so every cell has light speed 1. The standard nonresonant long-wavelength periodic Maxwell cell problems for epsilon and mu separately are the scalar conductivity corrector equation div(a(e_j+grad chi_j))=0; the effective tensor T(a) is the average flux. See Sjöberg et al. / periodic anisotropic Maxwell homogenization (https://doi.org/10.1029/2001RS002573), and Markel & Schotland (https://doi.org/10.1103/PhysRevE.85.066603).
+
+Let P be the orthogonal nonzero-wavevector gradient projector, P(k)=kk^T/|k|², P(0)=0. Writing b=a-1, the corrector gradient solves u=-P b e-P b u. For sufficiently small delta, ||b||∞<1 so the Neumann series converges. The mean flux:
+T(a)=I+<b>I - <b P b> + <b P b P b> + O(delta^4).
+For a=e^(delta f), <f>=0. Exact rational Fourier sums give T=I+delta² A2+delta³ A3+O(delta^4), where
+A2=[[0,-1/4,0],[-1/4,0,0],[0,0,3/4]],
+A3=diag(-1/4,-1/4,1/4).
+Thus epsilon_eff=T(delta), mu_eff=T(-delta) are not proportional at order delta³. Along the (1,1,0) principal axis, transverse polarizations have v_-=(epsilon_- mu_z)^(-1/2), v_z=(epsilon_z mu_-)^(-1/2). Their difference is delta³/2 + O(delta^5) by reversal symmetry. Unlike a finite lattice correction, this remains at leading macroscopic wavelength for a fixed microstructure contrast. Along the invariant z axis the two speeds coincide (the exact two-dimensional reciprocal conductivity duality), so an axis-only test would miss failure.
+
+FFT cell solves on odd 33²/65² meshes confirm v_−−v_z≈7.80847e−6 at delta=.025; split/delta³=.49974228. At delta=.4 the velocities .93968494 and .91154865 converge to displayed precision when refined. These are numerical correctors, while the cubic coefficient is exact. No physical material or observed photon is inferred.
+
+## Constant impedance repairs Maxwell duality, but not scalar-matter universality
+If both constitutive coefficients are proportional to the same A(x)=sqrt(det g)g^-1, the corrector operator is shared and homogenization preserves proportionality. In 3 dimensions any positive A* determines g_eff=(det A*) (A*)^-1, with sqrt(det g_eff)=det A*. The matched Maxwell effective dispersion is omega²=k^T A* k/det A*.
+
+Now take a minimally coupled massless scalar on the same static metric with unit lapse: L=(sqrt(det g) dot(phi)^2 - grad(phi)^T A grad(phi))/2. Its effective inertia is <sqrt(det g)> while the spatial energy uses the same A*. Thus scalar omega²=k^T A* k/<sqrt(det g)>. A second invariant, det A*=<sqrt(det g)>, is required for a universal coarse cone.
+
+Exact counterexample: a conformally flat periodic laminate g=a²I, half a=1 and half a=2. Then A=aI and A*=diag(4/3,3/2,3/2), det A*=3, while <a³>=9/2. Both local sectors use exactly the same metric; the macroscopic scalar-to-Maxwell squared-speed ratio is exactly 2/3 for every direction. This uses ordinary static, nonresonant homogenization and supplied background; it does not claim diffeomorphism-invariant dynamical averaging. It shows why a native TOE must control not only local Ward/constraint closure but also the measure and kinetic terms after elimination of microscopic geometry.
+
+Replay: OPENBLAS_NUM_THREADS=1 python coarse.py. Uses numpy, scipy, sympy. Frozen coarse.json records matrices, velocity tests, and exact laminate values.
+
+## Bonus: conformal coupling repairs a different geometry, with exact gap selection
+For the static conformally flat metric ds²=a(x)²(-dt²+dx²+dy²+dz²) with smooth positive nonconstant periodic a, Maxwell theory is conformally invariant, so its full coordinate cone is flat, independently of a. A scalar with curvature coupling xi obeys (Box_g-xi R)phi=0. For chi=a phi the equation is exactly Minkowski propagation with potential t a''/a, t=1-6xi; curvature sign convention R=-6a''/a³. On a periodic cell H_t=-d²/dx²+t a''/a. H_0 is nonnegative with unique kernel 1 and H_1 factors as (d/dx-a'/a)^dagger(d/dx-a'/a), unique kernel a. For 0<t<1 strict positivity follows from H_t=(1-t)H_0+t H_1 and disjoint kernels plus compact resolvent. For t<0 the trial 1 has energy t< a''/a>=t<(a'/a)²><0. For t>1 trial a gives (1-t)||a'||²/||a||²<0. Thus, for the fixed nonconstant periodic background, exactly xi=0 and xi=1/6 have a stable zero gap, 0<xi<1/6 is gapped, and other xi are unstable. At xi=0 the scalar effective normal speed squared is 1/(<a²><a^-2>)<1; tangential speed is 1. Only conformal xi=1/6 gives both an exact massless mode and the Maxwell coordinate cone. The conformal covariance is standard (see https://doi.org/10.1103/PhysRevD.10.3905 for conformal scalar field use); the endpoint gap/instability test is an independent comparator with no tuned geometric contrast. Fourier Hermitian matrix tests for a=exp(.6 cos x), modes ±16/±32, are in conformal.py/json. The result does not select the Higgs coupling in a generic evolving dynamical geometry and does not derive the metric or a native gravitational action.

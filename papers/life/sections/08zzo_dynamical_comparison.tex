@@ -1,0 +1,70 @@
+\section{Dynamical comparisons: curvature, light and the cost of averaging}\label{sec:dynamical-comparison}
+The preceding sections present radiation on a supplied dynamical floor and the geometric circumcentric Hodge star. Here we make several independent tests of what survives when lengths become coordinates, gauge references are discarded, and fine-scale material responds. Each test has its own assumptions. None is yet a single microscopic law for all matter and geometry.
+
+\subsection{The spatial curvature of the native comparison lattice}
+Take the binary Freudenthal lattice in dimension three with native metric $g=I-J/4$. Its seven positive edge directions per cell and six tetrahedra define a Regge curvature functional $R=2\sum_e \ell_e\delta_e$, where $\delta_e$ is the deficit angle. Expand in the seven squared-length coordinates. The exact Fourier Hessian $H(k)$ annihilates the three vertex displacement columns $G(k)$. Rational Laurent minors certify that at all $k\ne0$ the remaining inertia is one positive and three negative, with no additional zero. At zero momentum the uniform nonmetric mode alone has eigenvalue $-14$. \C{L958}
+
+Allocate each edge curvature to its two incident vertices; the resulting linear scalar constraint is $c^*Hq=0$ with $c_e=\ell_e^2(1+e^{ik\cdot e})$. The exact identity
+\[
+ c^*Hc=\sum_e w_e|1-e^{ik\cdot e}|^2,\qquad
+ w_e=\begin{cases}3/2&|e|_1=1,3,\\1/2&|e|_1=2,\end{cases}
+\]
+is strictly positive off zero. Consequently the constraint removes the positive curvature direction and $-H$ is strictly positive on the constrained configuration quotient. The spatial generators $G^*p$ and this scalar constraint have zero mutual Poisson brackets, but this is only the linearized Abelian algebra. \C{L959}
+
+For midpoint metric strain $q_e=e^{ik\cdot e/2}e^T h e$, all 36 entries of the order-$k^2$ symbol coincide with the continuum Einstein spatial curvature Hessian. Writing $K=g^{-1}k$, $t=\operatorname{tr}(g^{-1}h)$ and $d=k^Tg^{-1}k$, its quadratic form is
+\[
+ \frac{\sqrt{\det g}}2\left[-d\operatorname{tr}(g^{-1}h g^{-1}h)
+ +dt^2+2K^Thg^{-1}hK-2tK^ThK\right].
+\]
+The metric constraints leave two transverse traceless directions and one nonmetric stiff coordinate. Integrating out that coordinate changes the leading metric curvature only at order $k^4$. \C{L960}
+
+A sharp obstruction follows. In the start-anchored coordinates an arbitrary cell-onsite real symmetric kinetic matrix $M$ would have to satisfy $MHc\in\operatorname{im}G$ at every momentum. The Laurent identities give 108 rational equations on 28 independent entries, with exact full column rank certified modulo both 257 and 509. Thus only $M=0$ works. \C{L961} Spatially coupled momenta or additional variables are needed. This is not a derivation of the Regge choice, the Einstein time kinetic term or the nonlinear hypersurface algebra.
+
+\subsection{A common local cone can separate on averaging}
+In an independent continuum periodic medium let $\varepsilon=e^{\delta f}$ and $\mu=e^{-\delta f}$, where $f=\cos x+\cos y+\cos(x+y)$. All local light speeds are one. The static conductivity corrector defines the homogenized electric and magnetic tensors. Projecting on Fourier gradients and expanding its convergent small-contrast resolvent gives
+\[
+ T(\delta)=I+\delta^2\begin{pmatrix}0&-1/4&0\\-1/4&0&0\\0&0&3/4\end{pmatrix}
+ +\delta^3\operatorname{diag}(-1/4,-1/4,1/4)+O(\delta^4).
+\]
+The effective tensors are $T(\delta),T(-\delta)$. For propagation along $(1,1,0)$ the two speeds differ by $\delta^3/2+O(\delta^5)$. At contrast $0.4$ they are $0.939685$ and $0.911549$ on both tested meshes. \C{L962}
+
+Constant impedance repairs electromagnetic proportionality: the two static cell operators are then proportional. Nevertheless, even a common metric for light and a scalar need not give a common averaged metric. With unit lapse let $A=\sqrt{\det g}\,g^{-1}$. The common homogenized tensor is $A_*$. Electromagnetic dispersion uses $A_*/\det A_*$; the minimally coupled scalar uses $A_*/\langle\sqrt{\det g}\rangle$. A laminate with $g=a^2I$, equal layers $a=1,2$, gives $A_*=\operatorname{diag}(4/3,3/2,3/2)$ and volumes $3$ versus $9/2$. Its scalar-to-light squared-speed ratio is exactly $2/3$. \C{L963} This tests static homogenization, not the dynamical averaging of physical gravity.
+
+A related but different conformal spacetime offers a repair. For $ds^2=a(x)^2(-dt^2+d\mathbf{x}^2)$, Maxwell is conformally invariant, and the scalar curvature coupling $\xi$ gives the rescaled field $a\phi$ a periodic spatial operator
+\[
+ H_t=-\partial_x^2+t\frac{a''}{a},\qquad t=1-6\xi.
+\]
+The endpoint operators are positive with distinct ground states $1$ and $a$. Strict positivity for $0<t<1$ follows by convexity and disjoint kernels; outside the interval one of the two endpoint trial states yields negative energy. Only $\xi=0,1/6$ give stable zero energy, and only $1/6$ also preserves the exact Maxwell cone; at $\xi=0$ the normal squared speed is $1/(\langle a^2\rangle\langle a^{-2}\rangle)<1$. \C{L964} This is a selection theorem for a supplied smooth static geometry, not a general derivation of Higgs curvature coupling.
+
+\subsection{Light without a retained reference frame}
+The earlier gauge-erased displacement Fisher obstruction does not exclude all photon observables. In the transverse Gaussian lift set $\omega(k)=c\sqrt{\lambda(k)}$, where $\lambda=4\sum_j\sin^2(k_j/2)$. The strict compact gauge-invariant observable $O=e^{v/2}\sin B$ uses only a plaquette product, where $v=\langle B^2\rangle$. Its exact Euclidean covariance is $\sinh C_\tau(x)$ for Gaussian magnetic covariance $C_\tau$. Its first Wick component is the one-photon pole, and the remaining odd components start at three times the minimum excitation energy at minimum momentum. At time $\tau=\eta L/c$ the remainder Fourier coefficient is $O(L^{-9})$ while the pole is $\Theta(L^{-1})$. \C{L965}
+For the static structure factor $S(k)$, $2[S(k)-S(0)]-[S(2k)-S(0)]/2$ cancels the analytic quadratic background and retains the cusp with relative error $O(k^3)$. \C{L966} At fixed broadening $24$, $L=128$, the filtered ratio is $1.0012198$ and relative multiparticle contamination at $\tau=L/(2c)$ is $1.78\times10^{-15}$. The bare observable's tiny residue is an experimental cost. These results are conditional on a Gaussian lift, not a Wilson vacuum with dynamical monopoles.
+
+\subsection{Orientation and matter need collective transitions}
+Two previous Spin(4) orientation cells linked by matched reflection-even two-body operators have vanishing sign-dependent diagonal product expectations below fourth order. Exact rational path contractions give a fourth-order normalized sign-block trace term $-g^4s_As_B/(768J^3)$. Bare glove privacy remains, but multiplicity interactions and dressing prevent a claim of a many-cell ordered phase. \C{L967}
+
+The earlier single free fermion probe at the determinant atom produced a relocation doublet. Four probes coupled to the four modes of a selected allowed monomial instead acquire an induced quartet term at fourth order. The 24,494-state ground-connected computation yields a numerical gap coefficient $3.25151993t^4$, consistent with direct diagonalizations. At $t=.09$ the gap is $2.1508673\times10^{-4}$, and elementary and complementary composite operators see the same lowest positive pole. \C{L968} Selection of one quartet breaks the full exceptional symmetry; this is not a slab gauge theory.
+
+\subsection{Pascal as a finite communication law}
+For fresh independent Bell inputs of dimensions $d_i$, arbitrary independent shared entanglement, isolated recipients, and occupation-dephased permitted occupied-arm subsets forming a downward-closed family $\mathcal F$, let $M_i$ be the finite occupied mode dimension. The exact maximum all-Bell success is
+\[
+ \frac{1}{\prod_i d_i^2}\sum_{S\in\mathcal F}
+ \prod_{i\in S}\min(M_i^2,d_i^2-1).
+\]
+Operator domination of a transmitted dimension bounds its effect, and no-signaling bounds the tests on silent arms. Teleportation plus dense coding attains the weighted support polynomial. \C{L969} Independent geometric survivals $q^i$ turn the degree-$j$ word count into $q^{j(j-1)/2}{n\brack j}_q$ before the mode weight. Nearest-neighbor exclusion changes it to $q^{j(j-1)}{n-j+1\brack j}_q$. At unit mode weight and $q=1$, the path count is Fibonacci and its growth root is the golden ratio. \C{L970}
+Thus a Pascal generalization is an operational information bound rather than merely a numerical resemblance. Coherent route superpositions and adaptive networks require new arguments.
+
+\subsection{What entropy growth and a quiet beginning cannot fix}
+A covariant scalar action $P(X,\phi)=X-V(\phi)+A(\phi)(X-X_0)^2+B(\phi)(X-X_0)^3$ preserves the same background and tensor history when its background follows $X=X_0(\phi)$. On that trajectory scalar sound speed and cubic response can be altered independently. \C{L971} The previous density-amplitude law therefore needs a scalar susceptibility in addition to entropy growth.
+
+Moreover, minimizing the instantaneous curvature Hamiltonian and minimizing its equivalent time-dependent canonical scalar Hamiltonian at a finite birth define different physical states. For fixed power-law expansion the two Bogoliubov amplitudes decrease as inverse birth scale and inverse birth scale cubed respectively. At scale 1000 their tested values are $5.08750\times10^{-4}$ and $5.13202\times10^{-10}$. \C{L972} A physical native energy and frame-independent vacuum selector must specify which state is meant.
+
+\paragraph{Several carriers.}
+For $m$ bosonic modes and local number $r$, the fixed-number Hilbert dimension is $\binom{m+r-1}{r}$. Squared dimensions give the entanglement-assisted capacity weights. For $n$ receivers and total number budget $K$, the upper bound (capped at one) is the sum of coefficients through degree $K$ of
+\[
+ \frac{1}{\prod_i d_i^2}\left(\frac{\sum_{j=0}^{m-1}\binom{m-1}{j}^2 z^j}{(1-z)^{2m-1}}\right)^n.
+\]
+It is sharp if each receiver has enough Pauli correction labels for all allowed local number sectors. For two four-level targets with two bosonic modes and total number at most two, the answer is $43/256$. \C{L973} This permits interference within each fixed number sector, not coherent superpositions across different local numbers.
+
+\paragraph{Reproducibility.}
+The reports and nine executable certificates are in \texttt{analysis/rocky\_toe\_replays/}\allowbreak\texttt{dynamical\_comparison\_20261230/}. Primary references include Regge calculus, periodic Maxwell homogenization (\href{https://doi.org/10.1029/2001RS002573}{cell problems}), \href{https://arxiv.org/abs/1806.11380}{plaquette spectroscopy}, Bennett--Wiesner dense coding and \href{https://arxiv.org/abs/hep-th/9904176}{scalar sound-speed perturbations}. These are exact conditional results and finite numerical tests. No full interacting compact electromagnetic vacuum, nonlinear gravitational Hamiltonian, realistic mirror removal or physical theory of everything is established.

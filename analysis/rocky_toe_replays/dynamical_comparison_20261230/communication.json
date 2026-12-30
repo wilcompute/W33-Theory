@@ -1,0 +1,26 @@
+{
+  "exact_family_loss_cases": 48,
+  "enumerated_correction_words": 826664,
+  "dense_coding_orthogonality_residual": 8.496932925538487e-16,
+  "path_checks": 16,
+  "weighted_fibonacci_partition": [1, 5, 9, 29, 65, 181, 441, 1165, 2929, 7589, 19305, 49661, 126881, 325525, 833049, 2135149, 5467345],
+  "path16_fidelity": "5467345/1853020188851841",
+  "partition_matroid_fidelity": "169/531441",
+  "two_qutrit_one_carrier": [
+    {"modes": [1, 1], "sharp": "1/27", "decimal": 0.037037037037037035},
+    {"modes": [1, 2], "sharp": "2/27", "decimal": 0.07407407407407407},
+    {"modes": [2, 2], "sharp": "1/9", "decimal": 0.1111111111111111},
+    {"modes": [2, 3], "sharp": "13/81", "decimal": 0.16049382716049382},
+    {"modes": [3, 3], "sharp": "17/81", "decimal": 0.20987654320987653}
+  ],
+  "random_quantum_trials": 96,
+  "max_no_signaling_residual": 1.8041124150158794e-16,
+  "max_operator_domination_violation": 9.132724606238966e-17,
+  "max_fidelity": 0.07970204230481445,
+  "max_bound_violation": 0.0,
+  "limited_quantum_trials": 64,
+  "max_limited_fidelity": 0.16612636787720197,
+  "max_limited_operator_violation": 2.225750249700565e-16,
+  "max_replacement_violation": 6.938893903907228e-17,
+  "exact_q_pascal_checks": 540
+}

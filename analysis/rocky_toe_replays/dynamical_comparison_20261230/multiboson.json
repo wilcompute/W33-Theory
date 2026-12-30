@@ -1,0 +1,65 @@
+{
+  "exact_generating_function_and_pascal_checks": 203,
+  "dense_label_cases": [
+    {
+      "modes": [
+        2,
+        2
+      ],
+      "targets": [
+        4,
+        4
+      ],
+      "K": 2,
+      "words": 256,
+      "successes": 43,
+      "fidelity": "43/256"
+    },
+    {
+      "modes": [
+        1,
+        1,
+        1
+      ],
+      "targets": [
+        2,
+        2,
+        2
+      ],
+      "K": 3,
+      "words": 64,
+      "successes": 20,
+      "fidelity": "5/16"
+    },
+    {
+      "modes": [
+        3,
+        2
+      ],
+      "targets": [
+        5,
+        4
+      ],
+      "K": 1,
+      "words": 400,
+      "successes": 14,
+      "fidelity": "7/200"
+    },
+    {
+      "modes": [
+        2,
+        2,
+        2
+      ],
+      "targets": [
+        4,
+        4,
+        4
+      ],
+      "K": 2,
+      "words": 4096,
+      "successes": 88,
+      "fidelity": "11/512"
+    }
+  ]
+}

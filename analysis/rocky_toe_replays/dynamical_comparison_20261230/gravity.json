@@ -1,0 +1,71 @@
+{
+  "local_tetrahedra": 6,
+  "edge_directions": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "exact_hessian_laurent_terms": 13,
+  "exact_gauge_convolution_terms": 44,
+  "uniform_hessian_spectrum": {
+    "-14": 1,
+    "0": 6
+  },
+  "corner_spectrum": {
+    "-8": 1,
+    "-4": 2,
+    "0": 3,
+    "2": 1
+  },
+  "gauge_fixed_determinants": {
+    "[0, 1, 3]": "(x - 1)**2*(y - 1)**2*(z - 1)**2/(x*y*z)",
+    "[3, 5, 4]": "(x - 1)**2*(x*y - 1)**2*(x*z - 1)**2/(x**3*y*z)",
+    "[0, 3, 5]": "(x - 1)**2*(z - 1)**2*(x*y - 1)**2/(x**2*y*z)"
+  },
+  "scalar_norm_laurent": "-3*x*y*z/2 - x*y/2 - x*z/2 - 3*x/2 - y*z/2 - 3*y/2 - 3*z/2 + 15 - 3/(2*z) - 3/(2*y) - 1/(2*y*z) - 3/(2*x) - 1/(2*x*z) - 1/(2*x*y) - 3/(2*x*y*z)",
+  "midpoint_EH_quadratic_comparison": "exact 36 entries",
+  "momentum_mesh_nonzero_points": 1727,
+  "mesh_reduced_min_eigenvalue": 0.16135463923417545,
+  "mesh_gauge_max_residual": 5.403514111682096e-15,
+  "onsite_kinetic_system_shape": [
+    108,
+    28
+  ],
+  "onsite_kinetic_modular_ranks": {
+    "257": 28,
+    "509": 28
+  },
+  "all_assertions_passed": true
+}
