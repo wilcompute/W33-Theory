@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13143:** No free expansion (proof; Zr4Al3 space breathes by 3%). Induced charge on the A15 floor: 1/e^2 = .0793 + ln(1/m)/(3 pi^2); 1/alpha 22.9 electron alone, 35 known matter once, 115 twice, 137 measured. Second wish turns hubs into bushes; a rule-made round world survives shaking to .9, does not return after melting. Shells 4, 8, 4 (nuclei, not atoms); copies cannot be split without a direction. Gaps bind in A15, bounce in Zr4Al3.
+
 **Pass 13142:** CORRECTION: the 13141 search filtered out saddles; fair census 138 closed / 91 fast / 10 flat, so dice do not prefer flat. Flat worlds are deeper and carry 1/r. Light (phase per pair) attracts/repels simplex-wave lumps, balanced, 81-85% of static estimate. Chance worlds are large but not round. Gaps fly as waves; zero-cost removal in the Z space. Only Abelian clocks give one speed; the three lepton flavours are not the kinds.
 
 **Pass 13141:** THEOREM: round closed universe from letter rules has families <= 14400 x rules (flat: 12 rules, any size). Zoo: closed 120,125,148,168,194,226,268,406,5880,6600,12360; 4 flat; 2 hyperbolic. Notes 1,4,9,16,25,36 exact; 49-text Poincare dodecahedral space. Heavy texts+families leave Maxwell light. Abelian-group mixing with an arrow gives one speed. Gaps wander with births and deaths; extra text min 4, not 11.
