@@ -1,0 +1,123 @@
+\section{Which records become partners?}\label{sec:winners}
+We can now start with exchange histories, run a contest among them and obtain the geometric partner law of Section~\ref{sec:passage}. The contest needs signed comparisons against the candidates. It needs neither a neighbour list nor a list of cells. It remains a global operation. We also found a restriction on which waves can be made by bending records into extra dimensions.
+
+\subsection{A four-coordinate record made by exchanges}
+Use the single-excitation sector of three wires. The symmetric state decouples. On its orthogonal two-dimensional space the adjacent wire swaps $S_1,S_2$ are traceless reflections with $\mathrm{tr}(S_1 S_2)/2=-1/2$. Use a random word in the identity and the four pulses
+\[
+ \exp(\pm i\theta S_a),\qquad \cos\theta=1/3,\quad a=1,2.
+\]
+This choice ensures an irrational multiple of $\pi$, since a rational algebraic integer $2\cos\theta$ would have to be integral for a root of unity. Powers thus fill each of two circles in the closure. Their axes and commutator span the Lie algebra of $SU(2)$, so the closure is the whole group. With equal probabilities the words converge weakly to Haar measure. Indeed in each nontrivial irreducible unitary representation the average is Hermitian, the identity step excludes eigenvalue $-1$, and eigenvalue one would require a common invariant vector. Matrix coefficients suffice by density. This argument gives no short mixing bound. For exchange encoding see \href{https://arxiv.org/abs/quant-ph/0005116}{DiVincenzo et al.} \C{L880}
+
+For records $U_i$, let $G_{ij}=\mathrm{Re}\,\mathrm{tr}(U_i^\dagger U_j)/2$ and $R_{ij}=(1-G_{ij})/2$. These are a quaternion Gram matrix and the failure probabilities of a controlled comparison with a mixed target. A phase reference is essential. Ordinary channel data identify $U$ with $-U$. The choice of sector, pulse law and controlled readout supplies real structure. Other sectors need not give three spatial dimensions.
+
+\subsection{The second contestant has a geometric law}
+More generally suppose the unit records positively span rank $d$ and their hull is simplicial. Use a uniform unit probe $u$ in their span. In the wire experiment another long word supplies the probe. Write $z_i=u\cdot x_i$. Keep the largest score $z_i$ with importance weight $z_i^{-d}$. Find the second contestant by the smallest normalized shortfall
+\[
+ j=\mathop{\rm argmin}_{k\ne i}\frac{z_i-z_k}{1-G_{ik}} .
+\]
+Then, conditional on the first winner, the weighted second contestant has distribution
+\[
+ J_{ij}=\frac{2M_{ij}R_{ij}}{(d-1)V_i},
+ \qquad M_{ij}=\frac{A_{ij}}{\sin l_{ij}} .
+\]
+Here $V_i$ is polar facet volume and $A_{ij}$ the shared ridge measure. In particular $J$ is precisely the conditional failed-edge kernel $F/\eta$ in Section~\ref{sec:recordwaves} for $d=4$. Reweight the second choice by $1/R_{ij}$ and normalize to obtain the attempted-partner law $P_{ij}=M_{ij}/\sum_k M_{ik}$. The first winner before that last reweighting samples dual volumes. \C{L881}
+
+\begin{proof}
+The ray meets the polar at $y=u/z_i$. The solid angle element of the facet at unit support is $|y|^{-d}$ times its area element, by radial projection. Weighting cancels the Jacobian. Conditional on $i$, $y$ is uniform on its facet. The facet is partitioned into pyramids from its interior point $x_i$ to its ridges. Extending the segment from $x_i$ through $y$ meets first the ridge with smallest normalized shortfall, since each normalized slack starts at one and varies linearly. The altitude to ridge $ij$ in the facet plane is $(1-G_{ij})/\sin l_{ij}$. The pyramid volume divided by the facet volume gives the formula. Boundaries have measure zero.
+\end{proof}
+
+The law retains rank. Replacing $3$ by $d-1$ in the support Hessian argument, the first positive level of the failure-normalized generator is still two, with multiplicity $d$. Independent ranks three through six gave multiplicities three through six. No special rank is selected by the contest alone. \C{L882}
+
+At 24, 60 and 100 sites, ten million continuous probes gave total variation errors $0.00190$, $0.00258$ and $0.00480$ for site zero. For 32 actual wire records we compared all sites with 200000 probe histories. Extending each probe from 48 to 256 steps cut mean error from $0.0696$ to $0.0147$. The long run missed four of 360 directed edges and invented none. Finite words can have ties. Zero counts do not prove nonadjacency. \C{L883}
+
+\subsection{An oriented completion for a new spatial pair}
+The question about new partners in Section~\ref{sec:listen} admits an answer for a restricted spatial record. For three independent common anchors $a,b,c$ let $H$ be their Gram block, $g_q$ the vector of overlaps with $q$ and
+\[
+ o_q=\tfrac12\mathrm{Re}\,\mathrm{tr}(U_a^\dagger U_b U_c^\dagger U_q)
+       -G_{ab}G_{cq}+G_{ac}G_{bq}-G_{aq}G_{bc}.
+\]
+Quaternion multiplication gives the oriented four-volume up to a common sign. Equivalently, left translate $a$ to the identity and the remainder is the scalar triple product up to sign. Projection onto the anchors and their one-dimensional normal gives
+\[
+ G_{de}=g_d^TH^{-1}g_e+o_do_e/\det H .
+\]
+Two traces, neither containing both new partners, resolve a missing sign. On the wire data the alternatives were $0.212113$ and $-0.027508$. The first agreed with the withheld comparison within $10^{-14}$. This uses rank four. It cannot prescribe an independent spacetime wave in a Lorentzian tent. \C{L884}
+
+\subsection{Why every positive trade rate works in the linear clock-first rule}
+Use the notation of Section~\ref{sec:chords}, writing $P_c$ for the chord variation, $C=P_c^THP_c$, $B$ for the weighted trade and
+\[
+ K=H-HP_c C^+P_c^TH .
+\]
+On the quotient by placements, $P_c$ has image of dimension $n-4$ because its four null patterns are placements and the remaining form has full rank. This image is nondegenerate for $H$ and contains all its positive index. Subtracting the restriction by congruence gives $K\le0$, with kernel this image on the quotient and rank $m-4n+10$ by the inertia counts. \C{L885}
+
+The image of the projected $B$ is the positive hyperplane in that image orthogonal in $H$ to the size vector $P_c\mathbf1$. Use its Euclidean orthogonal complement for a block decomposition. In $K-kBB^TH$ the first block column of $K$ vanishes and only the first block row of the trade can be nonzero. The upper diagonal block is minus $k$ times a product of two positive definite matrices. The lower diagonal block is negative semidefinite with one zero. Thus for every $k>0$ the nonzero spectrum is strictly negative and the remaining quotient zero is simple. This strengthens the finite gain tests of L855. It concerns continuous linear relaxation, with a residual size freedom. Explicit time steps can still fail. \C{L886}
+
+\subsection{Which tensor disturbances can hidden records excite?}
+Give site $i$ extra components $\epsilon h_i$ and rescale its original vector by $\sqrt{1-\epsilon^2|h_i|^2}$. For $D_{ij}=h_i\cdot h_j$, the coefficient of $\epsilon^2$ in length is
+\[
+ b_{ij}(D)=\frac{G_{ij}(D_{ii}+D_{jj})/2-D_{ij}}{\sin l_{ij}} .
+\]
+We ask for the range of $Kb(D)$. Since $K$ is invertible on its range, it suffices to project $b$ there. For an edge test $z$ in that range define a symmetric stress $F$ with off-diagonal entries $-z_{ij}/(2\sin l_{ij})$ on edges, zero on nonedges, and diagonal $\sum_j z_{ij}\cot l_{ij}/2$. Then
+\[
+ z^Tb(D)=\mathrm{tr}(FD),\qquad FX=0,\qquad F\mathbf1=0.
+\]
+The trace follows by expansion. Pairing $z$ with all tangent placements gives the first balance equation, since $F_iX$ is tangent by construction. Pairing with all chord changes gives the second. Conversely those balances characterize the test space, since placements and chord changes span $\ker K$. Thus a shift of the hidden coordinates by any columns of $(\mathbf1,X)$ is invisible in this quadratic response. Signed symmetric $D$ span all outputs, since the off-diagonal entries recover $z$. Actual extra Euclidean components require $D\ge0$. \C{L887}
+
+Two extremes show why this distinction matters.
+\begin{itemize}
+\item On the regular 600-cell all edge lengths agree. Then $b(I)$ is constant and killed by $K$. Add a sufficiently large multiple of the identity to any signed solution. All 250 response directions are therefore reachable with enough hidden components. One can first compress to the complement of $(\mathbf1,X)$ by the balance equations. This is a leading-order result with no bound on the quantum resources beyond finite dimension.
+\item Take distinct equally spaced $t$ on the circle and $x(t)=(\cos t,\sin t,\cos 2t,\sin 2t)/\sqrt2$, with $n\ge6$. Every pair is an edge since $(1-\cos(t-a))(1-\cos(t-b))$ is a nonnegative affine functional on the curve vanishing only at the chosen pair. Any supporting hyperplane meets at most four sites by the degree-two trigonometric root bound. The mean vanishes and the sites span. Now every symmetric stress annihilating $(\mathbf1,X)$ is allowed. In particular $vv^T$ for any nonzero orthogonal $v$ tests $v^TDv\ge0$. This excludes an entire half-space of signed responses. In fact the projected covariance is determined since the test space is the full symmetric space on $n-5$ coordinates.
+\end{itemize}
+The same hidden mechanism therefore has different attainable sets on different geometries. The tests recover 1, 10 and 28 dimensions on complete examples of size 6, 9 and 12. They also synthesize a specified 250-component output on the regular cell. No claim of a physical graviton source follows solely from spanning a linear response space. \C{L888}\C{L889}
+
+\subsection{Exactly three extra components suffice on the regular 600-cell}
+The identity shift above can use 115 extra components. In fact the minimum for covering the entire quadratic response space is three. Two supply only 240 variables, so their polynomial image has measure zero in 250 dimensions by Sard's theorem. The upper bound uses a small computer-assisted certificate. \C{L893}
+
+On each edge set
+\[
+ (Au)_{ij}=(x_i-x_j)\cdot(u_i-u_j),\qquad
+ q(y)_{ij}=\tfrac12|y_i-y_j|^2,\qquad f=Au+q(y)
+\]
+with $u_i\in\mathbb R^4$, $y_i\in\mathbb R^3$. Tangent $u$ give placement changes times the common edge sine. Radial $u$ give chord changes times that same sine. Hence $\mathrm{im}\,A=\ker K$. Multiplying the hidden length coefficient by the sine gives $q(y)$ plus an $A$ term, by choosing radial coefficients $-|y_i|^2/2$. It suffices to realize all 720 targets of $f$, since $u$ then disappears under $K$.
+
+The fixed witness in \texttt{witness.json} gives a point $p$ with $|f(p)|<1.1\,10^{-8}$. Here and below the vector norm is Euclidean. The script \texttt{certificate.py} checks this by squared integer norms using coordinates at scale $10^{10}$. The golden-ratio entries are truncated with error below $10^{-10}$ by integer square root. Each entry of $u$ has magnitude below $1/5$, so the residual error per edge is at most $3.2\,10^{-10}$, in addition to a checked total norm below $10^{-9}$ on the truncated data.
+
+For $J=f'(p)$, the script constructs rational matrices $D_0,R_0$ at scale $10^6$. It checks $\|D_0R_0-I\|_F<0.001$ and $\|R_0\|_F<460$ by integer products. It verifies the at most 14 supported entries per row of $D_0$ to within $10^{-6}$ of $J$ and zeros elsewhere. Thus $\|JR_0-I\|<0.001+460\sqrt{720\cdot14}\,10^{-6}<0.05$. The exact right inverse $R=R_0(JR_0)^{-1}$ has norm below 500.
+
+On a correction ball of radius $r=2\,10^{-5}$, the remainder $q(\Delta y)$ has norm at most $27r^2$ by bounding each edge by $r^2$. Its Lipschitz constant is at most $54r$. For $|b|\le10^{-8}$ the map
+\[
+ \Delta\longmapsto R\big(b-f(p)-q(\Delta y)\big)
+\]
+takes the ball into itself, since $500(2.1\,10^{-8}+27r^2)<r$, and has Lipschitz constant at most $0.54$. Its fixed point solves $f(p+\Delta)=b$. The scaling $(u,y)\mapsto(c^2u,cy)$ now gives every target. This proves a statement about the coefficient of a small perturbation. It neither introduces three new spacetime dimensions nor proves that physical matter produces these perturbations.
+
+\subsection{Small finite changes of projected curvature}
+There is also a local statement for actual angle deficits. Keep the original cells and the reference matrix $D_*=I-HP_c C^+P_c^T$. Let $Z$ have orthonormal columns spanning $\mathrm{im}\,K$. Use unit records $(x_i\sqrt{1-t^2|y_i|^2},t y_i)$ with three extra components. For their actual length vector $l(t,y)$ form
+\[
+ \Psi(t,y)=t^{-2}Z^T D_* g(l(t,y)).
+\]
+This extends smoothly across zero because all reference gaps vanish, cells are nondegenerate and the Gram entries are even analytic functions of $t$. At zero it equals $Z^TKq(y)/\sin l_0$ for the common reference length $l_0$.
+
+The certificate supplies a nearby exact zero $(u_*,y_*)$ of $f$. The derivative there is still onto since its change times the certified right inverse has norm at most $0.54$. As $KA=0$ and $Z^TK$ has full row rank, the derivative of $\Psi$ in $y$ at $(0,y_*)$ is onto. Restrict to an invertible minor and apply the implicit function theorem with parameters $t$ and the desired output. For every sufficiently small fixed nonzero $t$ the actual projected deficit reaches a neighbourhood of zero. The neighbourhood scales at least as a fixed ball times $t^2$. Two components still cannot cover an open set by dimension. \C{L894}
+
+In a numerical illustration, three target norms from $1.25\,10^{-6}$ through $2\,10^{-5}$ gave relative projected errors below $10^{-7}$. At the largest target the full gap norm was about $0.0112$. The remaining components are unconstrained. The projection is fixed at the reference world. This result does not solve the matter constraints or time evolution. \C{L895}
+
+\subsection{A massive clock on the comparison walk}
+Write $W$ for the arc unitary of Section~\ref{sec:recordwaves}. On two copies use
+\[
+ U_\mu=\begin{pmatrix}\cos\mu\,W&-i\sin\mu\,I\\
+ -i\sin\mu\,I&\cos\mu\,W^\dagger\end{pmatrix},\qquad 0<\mu<\pi/2.
+\]
+Unitarity follows by multiplication. If $W$ has phase $k$, the positive frequency block obeys $\cos\omega=\cos\mu\cos k$. As in Appendix~\ref{app:exchange}, the internal flip expectation is $r=\sin\mu/\sin\omega$. Thus
+\[
+ r^2+(\partial_k\omega)^2=1,\qquad
+ m_{\rm kin}=1/\omega''(0)=\tan\mu .
+\]
+Here $k$ is a spectral phase. Equating it with directional momentum on an irregular complex would require further evidence. The model retains a stationary walk state under any reversible change of attempt rates, so the associated rest phase remains $\mu$. In particular raising one reference failure fraction by 40 percent did not shift the $0.4$ rest phase in three worlds. The bare rule fails this redshift test. \C{L890}
+
+\subsection{An equivalence test with an explicit price}
+Under the trial coupling $\mu\mapsto e^\Phi\mu$ the passive rest response divided by kinetic mass is $\mu/\tan\mu$, only $0.467$ at $\mu=1.2$. Requiring $\partial_\Phi\mu=\tan\mu$ at every rest parameter instead fixes the local flow
+\[
+ \sin\mu(\Phi)=e^\Phi\sin\mu(0)
+\]
+until saturation. This couples the external field to the internal flip amplitude. It is a consequence of imposing the matching requirement. It predicts a different frequency response for large rest phases. \C{L891}
+
+The old active source also fails a universality test on the regular simplex. Consider a different instrument. After a failed reference event, use fresh copies to test the swapped output against its own original projector. The excess probability is $a=tR_{ib}$ by the partial swap trace formula. The average added count per attempt is $h_i a$. Its source density in the units of Section~\ref{sec:passage} divided by $3/2$ is $s_i h_i a/(3V_i/2)=a$. The sign problem disappears even for the simplex. Encoding $\mu=\arctan a$ then matches this density to kinetic mass and passive response at rest. The instrument, encoding and coupling are chosen. An integrated source also contains the cell volume. We have no derivation of free fall for arbitrary extended bodies, a source conservation law or a dynamical metric coupling. \C{L892}
