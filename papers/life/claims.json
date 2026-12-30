@@ -5836,5 +5836,75 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/chord_information_20261230/photon.py",
   "kill": "Gaussian source path or oscillator spectral identity fails"
+ },
+ {
+  "id": "L835",
+  "claim": "Support tests and ridge Gram matrices recover the polar from exact comparisons",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzg_passage.tex",
+  "kill": "wrong facet or area"
+ },
+ {
+  "id": "L836",
+  "claim": "The exchange log determines the Gram matrix under the span condition",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzg_passage.tex",
+  "kill": "a second compatible Gram matrix"
+ },
+ {
+  "id": "L837",
+  "claim": "Stationary failures sample dual volumes",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzg_passage.tex",
+  "kill": "wrong stationary weights"
+ },
+ {
+  "id": "L838",
+  "claim": "Comparison inversion works in the reference sample and finite count tests",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_polar_20261230/anomaly.json",
+  "kill": "large reconstruction error at high counts"
+ },
+ {
+  "id": "L839",
+  "claim": "Partial swap excess factors into local visibility and mismatch",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzg_passage.tex",
+  "kill": "failure of the trace identity"
+ },
+ {
+  "id": "L840",
+  "claim": "A fifth record axis gives local deficits of both signs in the examples",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_polar_20261230/anomaly.json",
+  "kill": "changed remote gaps"
+ },
+ {
+  "id": "L841",
+  "claim": "Expected failures before arrival invert the compact Laplacian",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzg_passage.tex",
+  "kill": "nonzero recursion residual in exact arithmetic"
+ },
+ {
+  "id": "L842",
+  "claim": "Calibrated excess counts converge modulo common drift",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzg_passage.tex",
+  "kill": "wrong stationary compensator"
+ },
+ {
+  "id": "L843",
+  "claim": "Point and extended sources approach the smooth profile in the sample",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_polar_20261230/records.json",
+  "kill": "reported error trend fails"
+ },
+ {
+  "id": "L844",
+  "claim": "Ten spacetime insertions preserve the external Hessian numerically",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_polar_20261230/spacetime.json",
+  "kill": "external residual above tolerance"
  }
 ]
