@@ -1,0 +1,142 @@
+\section{Reciprocal frames and what a defect can gravitate through}\label{sec:reciprocalframes}
+The conjecture that particles are defects in a self-grown space should be subjected to a particularly strong test: a defect must not merely store energy or scatter waves, but generate the correct long-distance gravitational response. The preceding frame and clock models also offer a way to test whether the metric itself can acquire dynamics. This packet advances both tests, alongside independent gauge, matter and information-memory constructions. The results are recorded as limited mathematical models, not as a derivation of physical gravity.
+\subsection{A defect's vacuum force is not a monopole force}
+The cubic A15 scalar acoustic model of Pass 13139 and Section~\ref{sec:frameselection} has eight basis sites, 108 directed near bonds, acoustic coefficient $D=3/4$ and $c=\sqrt D$. For $H=(p^Tp+x^TLx)/2$ and two stable rank-one spring changes $a v_1v_1^T,b v_2v_2^T$, the connected vacuum energy is
+\[
+ E_{12}-E_1-E_2+E_0=
+ \frac1{2\pi}\int_0^\infty\log\left(1-\frac{abG_{12}(\xi)^2}
+ {(1+aG_{11}(\xi))(1+bG_{22}(\xi))}\right)d\xi ,
+\]
+where $G_{ij}=v_i^T(L+\xi^2I)^{-1}v_j$.
+This is an exact determinant-lemma consequence of the integral of $\log(\xi^2+\lambda)$ differences. Positive springs attract in this energy sense, opposite-sign stable changes repel. Four direct 216-coordinate oscillator diagonalizations match the determinant integral to $1.12\times10^{-13}$ or better. This is the native-lattice counterpart to the phonon Casimir mechanism \cite{pavlov2018,fujii2022}.
+For aligned short bonds of displacement $d$, separation $r n$, put $t=(d\cdot n)^2/|d|^2$ and $x=\xi r/c$. In the long-wavelength continuum,
+\[
+ G_{\rm site}\sim \frac{e^{-x}}{32\pi D r},\qquad
+ G_{\rm bond}\sim -\frac{|d|^2e^{-x}}{32\pi D r^3}
+ \{(x^2+3x+3)t-(x+1)\}.
+\]
+The $1/8$ in the site coefficient is the acoustic basis overlap. The direction integral is exactly
+\[
+ I(t)=\int_0^\infty e^{-2x}[(x^2+3x+3)t-(x+1)]^2 dx
+     =\frac{63t^2-35t+5}{4}.
+\]
+For equal finite strength $a$ and same local bond susceptibility $g_b=G_{11}(0)$ this yields the infrared estimate
+\[
+ E_{\rm pair}\sim -\frac{c}{2\pi}
+ \left(\frac{a|d|^2}{32\pi D(1+a g_b)}\right)^2\frac{I(t)}{r^7}.
+\]
+Axis and perpendicular coefficients differ by $33/5$; the minimum $5/144$ at $t=5/18$ is 237.6 times smaller than the axial coefficient. Independent isotropic dipole polarizabilities have average $43/36$, removing angular dependence but not the inverse-seventh power. Full A15 Bloch integration on shifted meshes of sides 24, 48 and 64 tests this model; at separation 10 on mesh 64 the scaled axial and perpendicular bond energies reach 99.54 and 99.51 percent of their continuum estimates. For positive site pins (which break displacement shift), the analogous continuum interaction is proportional to $r^{-3}$, not $r^{-1}$; finite-size image effects are larger for pins.
+
+A static rest-length defect is different again. It supplies a linear but zero-sum source $f$ proportional to a bond difference. Minimizing $x^TLx/2-f^Tx$ gives cross energy $-f_1^TL^+f_2$, with two spatial derivatives of the massless Green function and hence $r^{-3}$ at leading order. Uniform displacement invariance requires $\sum_i f_i=0$ for any finite supported linear source. Thus a spring defect, a local pin, and an explicitly supplied scalar monopole charge do not implement the same physical law. The last yields $r^{-1}$ in three dimensions; the former two do not automatically do so. This is a falsifier for identifying structural mistakes alone with gravitating matter on a scalar harmonic floor. The lattice computations are finite-volume numerical checks of continuum infrared coefficients, not a rigorous thermodynamic asymptotic for arbitrary defects. For physical gravity, new constrained geometric dynamics must create universal stress sources.
+
+\subsection{Mobile clock strain has a nonrelativistic exact pole}
+The legal-cut mobile-rate Hamiltonian of Section~\ref{sec:frameselection} has a rate-label permutation sector. On a periodic ring of $N$ even sites and rate-swap coefficient $g$, centered density labels have exact eigenvalues
+\[
+ E(k)=4g\sin^2(k/2).
+\]
+There are $m-1$ independent rate channels for $m$ different labels. These energies are quadratic in small $k$ even at finite contrast, so this native candidate strain mode is not a relativistic tensor wave. If $g\le w_{\min}$, the anchor-invariant gap equals the lowest nonzero such eigenvalue. The exact prior Poisson corrector $\chi$ gives a distinct winding-ground Fubini--Study metric
+\[
+ G=\frac{v(N+1)}{48(N-1)T^2},\quad
+ v=\operatorname{Var}\left(1-\frac{\operatorname{HM}(w+g)}{w+g}\right).
+\]
+This stays finite in the specified phase gauge while static energy curvature decays as $1/N$.
+
+There is also a nonanalytic thermodynamic response, not visible from a finite-dimensional Taylor expansion. For winding source $B$ and clock Hamiltonian $H$, define $K_L(z)=D_0-2\langle B,(H+z)^{-1}B\rangle$ on the positive-energy subspace. Then
+\[
+ \Delta K_L(z)=2z\langle\chi,H(H+z)^{-1}\chi\rangle .
+\]
+Comparison to independent exclusion generators bounds this response for arbitrary finite contrast between $F_N(z,w_{\min}+g)$ and $F_N(z,w_{\max}+g)$, where
+\[
+ F_N(z,a)=\frac{v}{2(N-1)^2T^2}\sum_{k\ne0}
+ \frac{za}{4a\sin^2(k/2)+z}.
+\]
+These bounds multiplied by $NT^2$ converge to $(v/2)a\sqrt{z/(z+4a)}$. For nonconstant inventory the normalized response is consequently of order $\sqrt z$ at small positive Laplace frequency after the thermodynamic limit. The eigenvalue comparison uses the exclusion gap theorem \cite{aldouslife}. This is not a retarded dissipative response nor a derived Hamiltonian constraint algebra, but it gives a precise response signature that a relativistic replacement must change.
+
+\subsection{Freezing a mirror orbital can move the unwanted chiral particles}
+For the five-charge sextic interaction previously found, consider a spatial Wilson slab of length $L$ and freeze only the undesired chirality orbital in each boundary cell into the invariant product ground state. The first-order low-energy compression leaves a rectangular $L\times(L-1)$ normal block. At mass parameter $m=-1$ the exact null vector is proportional to $M(p)^n$, $M(p)=\sum_{j=1}^3(1-\cos p_j)$. Its surviving branch is $\boldsymbol\sigma\cdot\sin p$ for \emph{all} momenta, rather than just a low energy localized patch. It has eight Weyl nodes, seven of them relocated to the strongly interacting wall. At the seven extra time-reversal-invariant momenta $M=2,4,6$, their limiting weights on that wall are $3/4,15/16,35/36$ respectively; for $L=32$, target-wall weights are smaller than $1.7\times10^{-19}$, $4.5\times10^{-38}$ and $5.6\times10^{-49}$. Measuring only the desired wall would miss them. Total signed chirality remains zero. The massive paired levels are exactly
+\[
+ \pm\sqrt{\sum_j\sin^2p_j + M^2+1-2M\cos(\pi j/L)},\qquad 1\le j<L.
+\]
+More generally any spin-scalar rank-one frozen direction preserving the normal chiral grading leaves an odd normal dimension and a zero doublet at every time-reversal-invariant momentum. Complete boundary-cell freezing simply moves the original opposite-chirality wall inward. A finite-volume large penalty $R$ with atomic gap $\delta$ and perturbation norm $\beta$ gives a low-energy correction bounded by $\beta^2/(R\delta-2\beta)$ when the denominator is positive. This does not rule out a finite-coupling many-body mirror gap, but it rules out reading a single-wall spectral probe or the infinite-penalty compression as a successful chiral theory. The exact formulas were compared with 428 numerical spectra and 192 random projection tests.
+
+\subsection{Exact finite-memory determinant preparation with a controlled tradeoff}
+The all-horizon optimal streaming protocol of the preceding section grows its failure irrep without bound. A distinct finite protocol clips the top Young row at $M$ and covariantly discards an overflow box using an isometric Pieri map. For uniform unknown rank $d$, the classical path is a finite absorbing Markov chain, with failure tail root
+\[
+ q_* = \frac{(d-1)(M+d)}{d(M+d-1)}.
+\]
+The optimal infinite-memory root $(d-1)/d$ is approached as $M\to\infty$. A rank-growth hazard bound yields $\mathbb E T\le d(d+1)H_d-d^2=A_d$ and excess $\mathbb ET-d^2\le A_d\Pr(T_{\rm opt}>M)$. For ambient dimension 9, rank 3 and $M=3$ the coherent memory is at most 4950 dimensions (eight qutrits), mean 9.5128356 inputs against optimum 9, and probability by sample 22 of 0.97536876. $M=12$ gives mean 9.00098289, using 19 qutrits of memory. Entropy leaves in the path tape, final irrep and conditional overflow discards:
+\[
+ H(\mathrm{path})+\mathbb E S(\mathrm{residual})
+ +\mathbb E\sum S(\mathrm{overflow}\mid\mathrm{memory})
+ =\mathbb E T\log_2 d .
+\]
+At $M=3$ these three terms are 9.11437, 2.51083, 3.45229 bits. An ideal recursive H27 flagged memory protection calculation at level three and per-share erasure probability $0.1$ has correct-herald probability 0.999167258 and restart consumption 9.515876924; the 216 stored physical qutrits exclude working and input/output registers. This is not a fault-tolerant implementation of the Clebsch--Gordan circuits. A strictly finite closed unitary cannot have a proper absorbing halt subspace entered from outside: invariant finite-dimensional subspaces of a unitary are reducing. Our clipped engine preserves quantum information only when the outgoing legs and fresh input supply are included.
+
+\subsection{Temporal protection costs persistent coherent memory}
+For the concatenated three-qutrit code $[[3^\ell,1,2^\ell]]_3$, treat the output shares as a serial causal stream of one logical input. The normalized Choi state has an AME$(4,3)$ tensor tree. Across a cut, its Schmidt rank is $3^{m}$ where $m$ is the corresponding tree cut capacity. In any ordering the cut after $(3^\ell-1)/2$ physical outputs has capacity at least $\ell+1$: the complementary count $(3^\ell+1)/2=3^\ell-\sum_{j=0}^{\ell-1}3^j$ needs $\ell+1$ nonzero balanced ternary digits, and each cut edge contributes precisely one signed subtree power. Depth-first generation saturates this memory bound. Thus the exact persistent cost is $\ell+1$ qutrits, not one. Classical side storage cannot replace their coherence; with dimension $M$ at that cut, Choi fidelity is bounded above by $M/3^{\ell+1}$. One missing qutrit limits fidelity to $1/3$. This is a concrete distinction between a single carrier serialized through externally retained memory and a truly single persistent qutrit. Stabilizer-product tests can distinguish the ideal code from one-qutrit-short encoders, with 67 independent ideal trials sufficient by a conservative Hoeffding estimate using threshold $2/3$. No claim of experimentally measured temporal entanglement or a new theory of physical time follows.
+
+\subsection{Reciprocal quantum frame selection and its exact quadratic mode}
+To replace the supplied plane selector, introduce a determinant record $F=\Lambda^2\mathbb C^5$ and carrier $B=\operatorname{Sym}^2\mathbb C^5$ with generators $E^{ab}=c_a^\dagger c_b$. The reciprocal Hamiltonian is
+\[
+ H=J\sum_{\langle ij\rangle}(2I-Q_{FF}(ij))
+   +\kappa\sum_i(2I-Q_{FB}(i)),\qquad
+ Q_{RS}=\sum_{ab} E_R^{ab}\otimes E_S^{ba}.
+\]
+The pair penalties have exact spectra $0^{(50)},2^{(45)},6^{(5)}$ and $0^{(105)},4^{(45)}$ respectively. They are positive. For coherent determinant records $f_i$ with two-plane projectors $P_i$, the bond symbol is $2-\operatorname{Tr}(P_iP_j)$, the sum of squared sines of principal angles. Onsite lock expectation equals the carrier number outside that plane. Consequently every common determinant-plane product with arbitrary carrier in its lifted three-dimensional subspace is an exact zero-energy state, without prescribing the absolute plane. This selects relative alignment in the coherent product class, not a unique finite-volume vacuum. In the full quantum one-defect sector there is an exact graph-Laplacian mode $E(k)=2J(1-\cos k)$, even with additional carrier exchange. A seven-site physical reciprocal transfer sends an initial record hole into high carrier modes with probability 0.18338 and correlated record--carrier modes with probability 0.57387 at time 1. This reciprocal selector does not by itself provide a relativistic gravitational field.
+
+A separate representation obstruction applies if rotations act as $SU(2)$ on the selected spin-half plane and complementary modes. The five-dimensional base has tangent $\operatorname{Hom}(\mathbb C^2,\mathbb C^3)$; its complement can be spin 1, spin half plus trivial, or three trivial representations. Tensoring each with spin half never contains spin two. Within this recipe, a four-dimensional spin-$3/2$ complement is the smallest one that does; hence a six-dimensional base and symmetric-square carrier of dimension 21 (qutrit times seven-state port) are necessary. This is a restriction on the specified equivariant linear order parameter, not all possible composite gravities.
+
+Conjugate record layers admit a harmonic escape: $F$ and $F^*$ have opposite Berry forms. Use onsite coupling $g(8I-\sum E_F^{ab}\otimes\overline{E_F^{ab}})$, with spectrum $0^{(1)},(5g)^{(24)},(8g)^{(75)}$. At common coherent plane, the quadratic action with $\varepsilon=J\lambda_{\rm graph}$ yields
+\[
+ i\dot z=(\varepsilon+g)z-gy,\quad
+ -i\dot y=(\varepsilon+g)y-gz,\qquad
+ \omega^2=\varepsilon(\varepsilon+2g).
+\]
+This gives a linear small-momentum cone in the supplied coherent harmonic model, unlike isolated Berry layers, and is suggestive of spin-nematic analogues \cite{spinanaloguelife}. But the onsite exact singlet competes with the coherent aligned state (whose product energy is $6g$); there is no verified ordered ground phase here. The effective kinetic form is positive and twelve real configuration directions remain before gauge constraints. Neither a true quantum pole nor a physical graviton has been certified.
+
+\subsection{Fixed elementary coupling controls spacetime monopole paths in a Villain comparator}
+For the unrestricted four-dimensional Euclidean cubic Villain action at fixed step and coupling $\beta$, Hodge unfolding gives curvature $F=X+2\pi y$, where $X$ is an independent centered Gaussian in the exact real subspace and $y$ a centered discrete Gaussian on the projected integer two-form lattice. Poisson summation and maximal theta at the origin imply
+\[
+ \mathbb E e^{\langle f,d n\rangle}
+ \le \exp\left(\frac{\|d^Tf\|^2}{8\pi^2\beta}\right).
+\]
+The cubic coboundary norm bound $\|d\|^2\le16$ and sign union give for any $N$ predetermined dual links probability at most $[2e^{-\pi^2\beta/8}]^N$ that they all carry nonzero current. A rooted occupied simple path has probability bounded by $(8/7)[14e^{-\pi^2\beta/8}]^N$. Thus $\beta>8\log14/\pi^2\simeq2.13914$ suffices for an exponential volume-uniform spatial-temporal path tail, not a claimed critical coupling. Directed paths have the stronger sufficient threshold $8\log7/\pi^2$. Winding loops are exponentially suppressed at fixed lattice step. The anisotropic bound degrades in the continuous-time limit; it is not a fixed-Hamiltonian-coupling photon proof.
+
+If we impose the separate local no-monopole constraint and zero harmonic flux, the resulting modified Villain Gaussian theory has
+\[
+ W(J)=e^{-J^T(d_1^Td_1)^+J/(2\beta)},\quad
+ \log\frac{W(J+K)}{W(J)W(K)}=-\frac{J^T(d_1^Td_1)^+K}{\beta}
+\]
+for contractible conserved electric currents $J,K$. This gives reciprocal current response and the static inverse-distance cross energy in the chosen sector. At finite $\beta$ both transverse propagator poles have $\varepsilon(k)=2\operatorname{asinh}(\omega_s/2)$, $\omega_s^2=4\sum_i\sin^2(k_i/2)$; their velocities approach unity. The constrained sector is supplied, while the spacetime monopole bound is derived for the unrestricted pure Euclidean model. Neither establishes an interacting finite-density chiral Coulomb phase; extensive matter reweighting and temporal refinement also require separate control.
+
+\subsection{Additional response and spectral certificates}
+For the mobile clock, the usual even imaginary-frequency kernel
+$K_M(\Omega)=D_0-2\langle B,H(H^2+\Omega^2)^{-1}B\rangle$
+also has normalized order $\sqrt\Omega$ at finite nonzero rate contrast. Scalar spectral comparison gives
+\[
+ \frac{b\Delta K_L(\Omega/b)-\Delta K_L(\Omega)}{b-1}
+ \le\Delta K_M(\Omega)\le 2\Delta K_L(\Omega),\qquad b>1.
+\]
+Choosing $b>(w_{\max}+g)/(w_{\min}+g)$ makes the limiting lower coefficient positive. Seventy resolvent tests on seven joint graphs support these identities.
+
+For the interacting five-charge slab, locality of the mirror interactions gives a complementary, nonperturbative \emph{positive} result. Let $d^\dagger$ create the normalized plus normal mode and $b^\dagger$ the omitted minus-layer mode, so
+\[
+ [H,d^\dagger]=\epsilon d^\dagger+g b^\dagger,
+ \quad g=M^L\sqrt{\frac{1-M^2}{1-M^{2L}}}\quad (|M|<1).
+\]
+Every even mirror-only interaction commutes with $d^\dagger$, for any coupling. Canonical anticommutation implies that its normalized signed addition/removal spectral measure has exact second moment about $\epsilon$ of $|g|^2$. The weight outside a window of radius $\eta$ is at most $|g|^2/\eta^2$. At $p=(1,0,0)$ and $L=32$, outside a radius 0.01 the weight is bounded by $1.974\times10^{-18}$, independent of mirror interaction strength. Hence the desired wall can have a rigorously sharp spectral probe while still concealing other gapless nodes. A full chiral result must address both. This is a statement about global charge and background-free hopping, not dynamical quantum gauge fields.
+
+\subsection{Nonuniform temporal inputs and complete compact Wilson partition}
+The clipped determinant engine also works for arbitrary unknown rank-$d$ positive spectrum $(p_i)$, with $p_{\min}>0$, although overflow no longer restores an invariant irrep. Covariance of the new-row projector gives a uniform growth hazard at least $p_{\min}(d-\ell)/(\ell+1)$ at row count $\ell$. Consequently the capped expected sample excess over the exact optimum $\sum_i1/p_i$ is bounded by
+\[
+ \frac{(d+1)H_d-d}{p_{\min}}\Pr(T_{\rm opt}>M).
+\]
+For rank two and uniform input the exact mean simplifies to $4+2^{1-M}/M$. For nonuniform rank two at $p=0.1$ and $M=12$ the exact transfer gives mean 11.18734 (optimum 11.11111), tail root 0.904118 (optimum 0.9). This replaces an infinite coherent memory demand with finite memory and a controlled asymptotic delay without assuming the spectrum is known. The balanced-cut proof also extends to polynomial threshold codes with $2t+1$ children and field alphabet at least $2t+1$: persistent memory is $t\ell+1$ qudits, under the stated perfect-tensor and serial emission assumptions. This is an exact cost of protected temporal encoding, not a count of physical photon internal modes.
+
+In the ordinary unrestricted Villain model the complete Wilson expectation has an additional exact representation. For integer surface $\Sigma$ with boundary current $J=d_1^T\Sigma$, let $Q$ be the exact real projector and $P=I-Q$, $\Lambda=P\mathbb Z^F$. Then
+\[
+ W(J)=e^{-\|Q\Sigma\|^2/(2\beta)}
+ \frac{\Theta_{\Lambda^*}(P\Sigma)}{\Theta_{\Lambda^*}(0)},
+ \qquad \Theta_{\Lambda^*}(z)=\sum_{w\in\Lambda^*}e^{-\|w-z\|^2/(2\beta)}.
+\]
+The shifted theta ratio is strictly positive, at most one, and surface-choice independent. This explicitly separates the Gaussian contribution from the compact correction. It gives a free-energy lower bound, not the complementary area/perimeter control required to prove nonconfinement. One hundred twenty finite-cube face checks verify the formula numerically. The remaining objective is to control the theta ratio for large physical Wilson loops at fixed elementary coupling, including reciprocal mobile matter.

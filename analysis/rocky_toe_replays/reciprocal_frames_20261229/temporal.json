@@ -1,0 +1,288 @@
+{
+  "profiles": [
+    {
+      "level": 0,
+      "emitted": 1,
+      "distance": 1,
+      "optimal_memory_qutrits": 1,
+      "memory_dimension": 3,
+      "balanced_cut": 0,
+      "balanced_digits": [
+        1
+      ],
+      "DFS_profile": [
+        1,
+        0
+      ],
+      "DFS_profile_max": 1,
+      "DFS_profile_balanced": 1
+    },
+    {
+      "level": 1,
+      "emitted": 3,
+      "distance": 2,
+      "optimal_memory_qutrits": 2,
+      "memory_dimension": 9,
+      "balanced_cut": 1,
+      "balanced_digits": [
+        -1,
+        1
+      ],
+      "DFS_profile": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "DFS_profile_max": 2,
+      "DFS_profile_balanced": 2
+    },
+    {
+      "level": 2,
+      "emitted": 9,
+      "distance": 4,
+      "optimal_memory_qutrits": 3,
+      "memory_dimension": 27,
+      "balanced_cut": 4,
+      "balanced_digits": [
+        -1,
+        -1,
+        1
+      ],
+      "DFS_profile": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "DFS_profile_max": 3,
+      "DFS_profile_balanced": 3
+    },
+    {
+      "level": 3,
+      "emitted": 27,
+      "distance": 8,
+      "optimal_memory_qutrits": 4,
+      "memory_dimension": 81,
+      "balanced_cut": 13,
+      "balanced_digits": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "DFS_profile": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        4,
+        3,
+        4,
+        3,
+        2,
+        3,
+        4,
+        3,
+        4,
+        3,
+        2,
+        3,
+        2,
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "DFS_profile_max": 4,
+      "DFS_profile_balanced": 4
+    },
+    {
+      "level": 4,
+      "emitted": 81,
+      "distance": 16,
+      "optimal_memory_qutrits": 5,
+      "memory_dimension": 243,
+      "balanced_cut": 40,
+      "balanced_digits": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "DFS_profile_max": 5,
+      "DFS_profile_balanced": 5
+    },
+    {
+      "level": 5,
+      "emitted": 243,
+      "distance": 32,
+      "optimal_memory_qutrits": 6,
+      "memory_dimension": 729,
+      "balanced_cut": 121,
+      "balanced_digits": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "DFS_profile_max": 6,
+      "DFS_profile_balanced": 6
+    },
+    {
+      "level": 6,
+      "emitted": 729,
+      "distance": 64,
+      "optimal_memory_qutrits": 7,
+      "memory_dimension": 2187,
+      "balanced_cut": 364,
+      "balanced_digits": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "DFS_profile_max": 7,
+      "DFS_profile_balanced": 7
+    }
+  ],
+  "rank_audits": [
+    {
+      "level": 0,
+      "checked": 2,
+      "balanced_checked": 1,
+      "minimum_balanced_seen": 1
+    },
+    {
+      "level": 1,
+      "checked": 8,
+      "balanced_checked": 3,
+      "minimum_balanced_seen": 2
+    },
+    {
+      "level": 2,
+      "checked": 512,
+      "balanced_checked": 126,
+      "minimum_balanced_seen": 3
+    },
+    {
+      "level": 3,
+      "checked": 200,
+      "balanced_checked": 103,
+      "minimum_balanced_seen": 6
+    },
+    {
+      "level": 4,
+      "checked": 200,
+      "balanced_checked": 102,
+      "minimum_balanced_seen": 27
+    }
+  ],
+  "encoder": [
+    {
+      "level": 1,
+      "codewords": 9,
+      "CSS_X": 2,
+      "CSS_Z": 2,
+      "checks": 4
+    },
+    {
+      "level": 2,
+      "codewords": 243,
+      "CSS_X": 5,
+      "CSS_Z": 5,
+      "checks": 10
+    }
+  ],
+  "local_routing": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      1
+    ],
+    [
+      2,
+      2,
+      1,
+      0
+    ]
+  ],
+  "Schmidt_spectra": [
+    {
+      "level": 1,
+      "Schmidt_rank": 9,
+      "nonzero_squared": 0.1111111111111111,
+      "max_residual": 0.0
+    },
+    {
+      "level": 2,
+      "Schmidt_rank": 27,
+      "nonzero_squared": 0.037037037037037035,
+      "max_residual": 9.020562075079397e-17
+    }
+  ],
+  "fidelity_bound_missing_one_qutrit": 0.3333333333333333,
+  "witness_sample_bound_5percent_error_gap_1over3": 67
+}

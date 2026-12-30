@@ -4205,5 +4205,194 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/frame_selection_20261229/chiral.py",
   "kill": "effective perturbative replay mismatch"
+ },
+ {
+  "id": "L602",
+  "claim": "Exact rank-one A15 oscillator vacuum-pair determinant and sign criterion",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/defect.py",
+  "kill": "determinant or direct diagonalization mismatch"
+ },
+ {
+  "id": "L603",
+  "claim": "Acoustic continuum defect coefficients give inverse-seventh-power bond and inverse-cube pin energies",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/defect.py",
+  "kill": "infrared expansion or lattice replay mismatch"
+ },
+ {
+  "id": "L604",
+  "claim": "Shift-invariant compact linear source has no scalar monopole",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/defect.py",
+  "kill": "nonzero sum invariant source"
+ },
+ {
+  "id": "L605",
+  "claim": "Positive reciprocal determinant-carrier exchanges select common relative plane in product class",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/frame.py",
+  "kill": "pair spectrum or common kernel identity fails"
+ },
+ {
+  "id": "L606",
+  "claim": "Reciprocal frame carries exact quadratic branch even with carrier backreaction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/frame.py",
+  "kill": "invariant-sector or symmetry mismatch"
+ },
+ {
+  "id": "L607",
+  "claim": "Spin-two linear equivariant tangent requires at least seven-state port in symmetric-square recipe",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/frame.py",
+  "kill": "five-base equivariant spin-two counterexample"
+ },
+ {
+  "id": "L608",
+  "claim": "Conjugate Berry duplex has linear harmonic cone but exact onsite singlet competitor",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/frame.py",
+  "kill": "harmonic spectrum or singlet energy fails"
+ },
+ {
+  "id": "L609",
+  "claim": "Centered mobile rate density has exact quadratic modes at arbitrary contrast",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/clock.py",
+  "kill": "rate-only subspace not invariant"
+ },
+ {
+  "id": "L610",
+  "claim": "Exact mobile winding fidelity metric has finite thermodynamic limit",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/clock.py",
+  "kill": "Poisson corrector variance mismatch"
+ },
+ {
+  "id": "L611",
+  "claim": "Mobile winding Laplace and imaginary-frequency responses have square-root thermodynamic bounds",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/clock.py",
+  "kill": "comparison or thermodynamic limit fails"
+ },
+ {
+  "id": "L612",
+  "claim": "Ordinary four-dimensional Villain Hodge unfolding and current moment bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/photon.py",
+  "kill": "Poisson theta or covariance bound fails"
+ },
+ {
+  "id": "L613",
+  "claim": "Fixed-step weak Villain coupling exponentially suppresses spacetime monopole paths",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/photon.py",
+  "kill": "path or sign counting inequality fails"
+ },
+ {
+  "id": "L614",
+  "claim": "Modified monopole-free Villain sector has exact transverse poles and reciprocal conserved currents",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/photon.py",
+  "kill": "Gaussian sector propagation mismatch"
+ },
+ {
+  "id": "L615",
+  "claim": "Ordinary Villain Wilson expectation factors into Gaussian and shifted dual theta terms",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/photon.py",
+  "kill": "surface invariance or theta ratio fails"
+ },
+ {
+  "id": "L616",
+  "claim": "Strong mirror-only orbital freeze relocates seven hidden Wilson nodes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/chiral.py",
+  "kill": "clipped null branch or spectral count fails"
+ },
+ {
+  "id": "L617",
+  "claim": "Grading-preserving removal of one spin-scalar orbital forces zero doublet at every TRIM",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/chiral.py",
+  "kill": "odd graded matrix invertible"
+ },
+ {
+  "id": "L618",
+  "claim": "Mirror-only interaction leaves physical-wall signed spectral variance exactly controlled",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/chiral.py",
+  "kill": "commutator or CAR moment mismatch"
+ },
+ {
+  "id": "L619",
+  "claim": "Finite Young-row clipping exactly interpolates time and coherent memory cost",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/processor.py",
+  "kill": "hazard bound or determinant failure"
+ },
+ {
+  "id": "L620",
+  "claim": "Uniform capped determinant absorbs with exact Perron survival root",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/processor.py",
+  "kill": "transition eigenvalue mismatch"
+ },
+ {
+  "id": "L621",
+  "claim": "Capped determinant entropy balance includes outgoing memory and discarded boxes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/processor.py",
+  "kill": "entropy accounting fails"
+ },
+ {
+  "id": "L622",
+  "claim": "Flagged H27 memory survival and restart benchmark for capped extractor",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/processor.py",
+  "kill": "independent-erasure recursion or cost mismatch"
+ },
+ {
+  "id": "L623",
+  "claim": "Proper absorbing halt impossible in finite closed unitary with no outgoing resource",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/processor.py",
+  "kill": "nonreducing invariant finite-dimensional unitary subspace"
+ },
+ {
+  "id": "L624",
+  "claim": "Clipped determinant exact for arbitrary fixed positive input spectrum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/processor_nonuniform.py",
+  "kill": "rank growth or support argument fails"
+ },
+ {
+  "id": "L625",
+  "claim": "Rank-two capped extraction has exact occupation transfer and uniform mean",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/processor_nonuniform.py",
+  "kill": "rational occupation replay or uniform formula fails"
+ },
+ {
+  "id": "L626",
+  "claim": "Serial concatenated H27 Choi encoding has exact peak coherent memory of ell plus one qutrits",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/temporal.py",
+  "kill": "alternative order with smaller exact peak memory"
+ },
+ {
+  "id": "L627",
+  "claim": "Short-memory serial encoder Choi fidelity bounded by memory divided by required rank",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/temporal.py",
+  "kill": "Schmidt-number fidelity counterexample"
+ },
+ {
+  "id": "L628",
+  "claim": "Polynomial threshold tree generalizes exact persistent-memory scaling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_frames_20261229/temporal.py",
+  "kill": "tensor cut recurrence or balanced-digit bound fails"
  }
 ]
