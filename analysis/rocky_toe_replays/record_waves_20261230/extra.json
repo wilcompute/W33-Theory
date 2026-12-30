@@ -1,0 +1,153 @@
+{
+  "rows": [
+    {
+      "label": "random16",
+      "n": 16,
+      "edges": 76,
+      "eta": 0.01,
+      "min_volume": 1.2053154304432876,
+      "metric_residual": 1.0658141036401503e-14,
+      "failure_word_residual": 1.734723475976807e-18,
+      "marked_reversibility_residual": 1.1102230246251565e-16,
+      "post_event_flux_asymmetry": 0.0022807593949685867,
+      "post_event_apparent_entropy_per_event": 0.01248230924569246,
+      "post_event_max_eigen_imag": 0.0,
+      "tilt_eigenvalue_residual": 1.5543122344752192e-15,
+      "occupation_inst_variance": 0.009379209955597087,
+      "occupation_CLT_variance": 0.5624318662851685,
+      "green_prediction": 0.5718110762407653,
+      "green_residual": 2.220446049250313e-16,
+      "marked_pair_residual": 1.1102230246251565e-16,
+      "marked_Q_reconstruction_residual": 3.3306690738754696e-16,
+      "marked_Green_reconstruction_residual": 2.948752353404416e-13,
+      "marked_edge_gram_residual": 1.9984014443252818e-15,
+      "full_embedding_gram_residual": 8.021361352916756e-15,
+      "event_green_factorization_residual": 5.3290705182007514e-14,
+      "finite_variance_ratios": {
+        "64": 0.547213766735687,
+        "256": 0.8562959586504899,
+        "1024": 0.9639278758911689,
+        "4096": 0.9909819689661401
+      },
+      "binary_count_variance_per_tick": 0.0099,
+      "generator_lowest_nonzero_eigenvalues": [
+        0.019999999999999574,
+        0.020000000000000018,
+        0.02000000000000013,
+        0.020000000000000573
+      ]
+    },
+    {
+      "label": "random32",
+      "n": 32,
+      "edges": 180,
+      "eta": 0.01,
+      "min_volume": 0.42012296807709454,
+      "metric_residual": 4.440892098500626e-15,
+      "failure_word_residual": 2.220446049250313e-16,
+      "marked_reversibility_residual": 1.1102230246251565e-16,
+      "post_event_flux_asymmetry": 0.0011255599219388043,
+      "post_event_apparent_entropy_per_event": 0.020418477807635733,
+      "post_event_max_eigen_imag": 0.0,
+      "tilt_eigenvalue_residual": 2.4424906541753444e-15,
+      "occupation_inst_variance": 0.08088952371814563,
+      "occupation_CLT_variance": 2.3601698483501328,
+      "green_prediction": 2.4410593720682794,
+      "green_residual": 8.881784197001252e-16,
+      "marked_pair_residual": 6.245004513516506e-17,
+      "marked_Q_reconstruction_residual": 2.220446049250313e-16,
+      "marked_Green_reconstruction_residual": 1.6697754290362354e-13,
+      "marked_edge_gram_residual": 1.609823385706477e-15,
+      "full_embedding_gram_residual": 4.884981308350689e-15,
+      "event_green_factorization_residual": 2.842170943040401e-14,
+      "finite_variance_ratios": {
+        "64": 0.7128716371911522,
+        "256": 0.9182523834029348,
+        "1024": 0.9795197355354852,
+        "4096": 0.9948799338819035
+      },
+      "binary_count_variance_per_tick": 0.0099,
+      "generator_lowest_nonzero_eigenvalues": [
+        0.01999999999999935,
+        0.019999999999999796,
+        0.020000000000000018,
+        0.02000000000000035
+      ]
+    },
+    {
+      "label": "random64",
+      "n": 64,
+      "edges": 409,
+      "eta": 0.01,
+      "min_volume": 0.09962388996627912,
+      "metric_residual": 1.7763568394002505e-15,
+      "failure_word_residual": 6.661338147750939e-16,
+      "marked_reversibility_residual": 1.1102230246251565e-16,
+      "post_event_flux_asymmetry": 0.00035735374438347167,
+      "post_event_apparent_entropy_per_event": 0.015563121531792578,
+      "post_event_max_eigen_imag": 0.0,
+      "tilt_eigenvalue_residual": 5.10702591327572e-15,
+      "occupation_inst_variance": 0.13511156879247918,
+      "occupation_CLT_variance": 4.03907210004102,
+      "green_prediction": 4.174183668833493,
+      "green_residual": 6.217248937900877e-15,
+      "marked_pair_residual": 4.163336342344337e-17,
+      "marked_Q_reconstruction_residual": 3.0531133177191805e-16,
+      "marked_Green_reconstruction_residual": 7.105427357601002e-14,
+      "marked_edge_gram_residual": 2.1649348980190553e-15,
+      "full_embedding_gram_residual": 3.4111602431607935e-14,
+      "event_green_factorization_residual": 2.4868995751603507e-14,
+      "finite_variance_ratios": {
+        "64": 0.7042481558423146,
+        "256": 0.9145823491055732,
+        "1024": 0.9785940522574509,
+        "4096": 0.9946485130620141
+      },
+      "binary_count_variance_per_tick": 0.0099,
+      "generator_lowest_nonzero_eigenvalues": [
+        0.019999999999999907,
+        0.019999999999999907,
+        0.019999999999999907,
+        0.02000000000000035
+      ]
+    },
+    {
+      "label": "regular600cell",
+      "n": 120,
+      "edges": 720,
+      "eta": 0.01,
+      "min_volume": 0.19038988498023135,
+      "metric_residual": 9.992007221626409e-16,
+      "failure_word_residual": 4.440892098500626e-16,
+      "marked_reversibility_residual": 3.469446951953614e-18,
+      "post_event_flux_asymmetry": 3.2526065174565133e-19,
+      "post_event_apparent_entropy_per_event": 6.5290545575955406e-18,
+      "post_event_max_eigen_imag": 1.1356904318483895e-17,
+      "tilt_eigenvalue_residual": 1.9984014443252818e-15,
+      "occupation_inst_variance": 0.45979157227003054,
+      "occupation_CLT_variance": 10.477030835398153,
+      "green_prediction": 10.936822407668192,
+      "green_residual": 7.105427357601002e-15,
+      "marked_pair_residual": 1.5612511283791264e-17,
+      "marked_Q_reconstruction_residual": 1.1102230246251565e-16,
+      "marked_Green_reconstruction_residual": 2.1316282072803006e-14,
+      "marked_edge_gram_residual": 3.3306690738754696e-16,
+      "full_embedding_gram_residual": 5.899150525717061e-15,
+      "event_green_factorization_residual": 1.7763568394002505e-14,
+      "finite_variance_ratios": {
+        "64": 0.7495488816984516,
+        "256": 0.9256191222663652,
+        "1024": 0.9813451971724277,
+        "4096": 0.9953362992903818
+      },
+      "binary_count_variance_per_tick": 0.0099,
+      "generator_lowest_nonzero_eigenvalues": [
+        0.01999999999999913,
+        0.02000000000000024,
+        0.020000000000000462,
+        0.020000000000001128
+      ]
+    }
+  ],
+  "scope": "Finite calibrated polar comparison process; no Lorentzian or quantum propagation claimed."
+}

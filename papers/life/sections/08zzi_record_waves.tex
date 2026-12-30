@@ -1,0 +1,320 @@
+\section{From marked records to coherent waves and quantum constraints}\label{sec:recordwaves}
+\emph{In plain words: the same rate of comparisons can conceal
+completely different shapes. Recording their endpoints recovers
+geometry, and using the same rates coherently instead of
+classically gives a wave. Oriented quantum records add a sign that
+scalar observations miss. We now have quantitative tests for when
+these records also carry a photon-like pole or a protected
+continuous gauge frame.}
+
+\subsection{Counting alone does not recover time or geometry}
+Use the calibrated polar comparison dynamics of
+Section~\ref{sec:passage}, with volume matrix $D$ and
+$Q=I-(2\eta/3)D^{-1}L$. Split $Q=F+S$ into failed and
+nonfailed comparison transition matrices. The exact polar identity
+gives $F\mathbf1=\eta\mathbf1$ and
+$S\mathbf1=(1-\eta)\mathbf1$. Therefore from any starting
+distribution, each binary word with $m$ failures in $N$
+attempts has probability $\eta^m(1-\eta)^{N-m}$.
+The complete unlabelled record is IID, not just a calibrated
+mean. All geometries using a common admissible $\eta$ are
+indistinguishable by this bare clock count. The calibration
+does not itself give gravitational redshift. \C{L856}
+
+There is a constructive inverse. At stationarity
+$\pi_i=V_i/\sum V$, observe only failures with their timestamps
+and pre/post endpoints. For separation $k\ge1$,
+\[
+ \Pr(X_{t+1}=i,X_{t+k}=j\mid b_t=b_{t+k}=1)
+ =\pi_i(Q^{k-1})_{ij}.
+\]
+Lag one gives the volume ratios, lag two the complete transition,
+and the marked single-edge frequencies further give $F_{ij}$.
+The native chord metric follows from
+$R_{ij}=F_{ij}/Q_{ij}$ for off-diagonal edges.
+Given the labeled simplicial facet complex of an
+origin-containing spherical convex polytope, reconstruct a seed
+facet from its Gram matrix, and propagate each adjacent
+fourth vector choosing the opposite side of the shared three-plane.
+The full embedding is unique up to $O(4)$ under these hypotheses.
+The actual 16,32,64-site controls and regular 600-cell reconstruct
+all nonedge Gram entries with worst residual $3.42\,10^{-14}$.
+No absolute physical scale is inferred. \C{L857}
+
+For any mean-zero stationary observable $f$, its asymptotic
+count-record variance obeys
+$\sigma_f^2+\langle f,f\rangle_\pi
+=2\langle f,(I-Q)^+ f\rangle_\pi$ on the weighted mean-zero
+space. For $f=D^{-1}q_c$ and compensated load $q_c$ this
+equals $3q_c^{\mathsf T}L^+q_c/(\eta\sum V)$.
+Thus equilibrium fluctuations provide the same
+Green operator. Sampling only the post-failure endpoints
+can produce an apparently irreversible chain:
+its kernel $(I-S)^{-1}F$ is generally not reversible,
+while its stationary reverse is $F(I-S)^{-1}$,
+the pre-failure convention. Underlying marked paths are
+exactly reversible. Apparent time direction here is an
+observational boundary effect, not thermodynamic irreversibility.
+\C{L858}\C{L859}
+
+\subsection{The same comparisons admit a genuinely reversible scalar wave}
+The parallel Pass 13152 distinguishes diffusive relaxation
+from wave propagation with retained memory. In the scalar
+polar comparator there is an exact coherent lift. Let
+$T=\operatorname{diag}(\sqrt\pi)Q\operatorname{diag}(1/\sqrt\pi)$
+be the symmetric version of the calibrated transition.
+Introduce arc states, the isometry
+$\mathcal V|i\rangle=\sum_j\sqrt{Q_{ij}}|i,j\rangle$,
+and the arc flip $S_a$. The local quantum walk
+\[
+ U=S_a(2\mathcal V\mathcal V^\dagger-I),\qquad
+ T=\mathcal V^\dagger S_a\mathcal V
+\]
+is exactly reversible (the established Szegedy spectral lift).
+If $b$ is an eigenvalue of the failure-calibrated generator,
+the inherited eigenphases are $\pm\arccos(1-\eta b)$, whereas
+classical relaxation has multiplier $1-\eta b$. A suitable
+scaled tick $\tau=\sqrt{4\eta/3}$ gives the polar spatial
+wave operator in the small-step comparator. Neither this
+coherent amplitude preparation nor physical time units follow
+from scalar counts. The model is scalar, not Maxwell or spin two.
+\C{L860}
+
+Exactly $\mathcal V^\dagger U^n\mathcal V=T_n(T)$, with
+Chebyshev polynomials of the first kind. The Abel return resolvent
+$R(z)=\mathcal V^\dagger(I-zU)^{-1}\mathcal V$ satisfies
+\[
+ \frac{2R(z)-I}{1-z^2}=(I-2zT+z^2I)^{-1}.
+\]
+At $z\to1$ on the mean-zero space this recovers the same
+compensated Green operator as the scalar count model, with the
+known normalization. The raw integrated return by itself
+does not give the Green function. The 24- and 60-site
+actual arc unitaries agree with the Chebyshev prediction
+through 25 ticks to $2.1\,10^{-15}$.
+The 24-site model has 107 invisible positive and
+130 invisible negative flat modes, plus the injected stationary
+mode. At 800 vertices the coordinate quartet frequency
+$1.733486$ and next nine mean $2.791216$ approach the smooth
+values $\sqrt3$ and $\sqrt8$ in the supplied step convention.
+These are numerical refinements, not a convergence theorem.
+\C{L861}
+
+Insert a reciprocal link phase in the arc flip, preserving
+its unitary involution property. The scalar attempt probabilities
+are unchanged but the discriminant gains a magnetic connection.
+Its zero-energy covariant mode exists iff all loop holonomies
+are trivial, by the positive covariant Dirichlet form.
+The actual $0.8$ test phase yields gaps $.02521,.02908$ on
+the two injected walk sectors. Opposite fluxes remain
+indistinguishable by real vertex-readout histories
+(complex conjugation), so even these coherent scalar
+returns cannot select an orientation. \C{L862}
+
+\subsection{Mixed record geometry closes exactly under quantum exchange}
+The vector plus bivector pointer components of
+Section~\ref{sec:chordinfo} form an exact ten-coordinate
+space, identified with a real skew $5\times5$ matrix $J$.
+The corresponding Clifford generator $H(J)$ satisfies
+$[H(J),H(K)]=2iH([J,K])$. A record
+$\rho(J)=(I+H(J))/4$ is physical precisely when the two
+nonnegative skew radii obey $\lambda_1+\lambda_2\le1$:
+the eigenvalues are $(1\pm\lambda_1\pm\lambda_2)/4$.
+This is an adjoint Spin(5) representation, not five
+physical spatial dimensions. Actual partial swaps close
+inside it by the exact affine bracket law
+\[
+ J'=(1-t)J+tK-\tfrac12\sqrt{t(1-t)}[K,J].
+\]
+Two successive clean half-strength collisions generate
+rank-four skew geometry with exact radii
+$(\sqrt{35}\pm\sqrt{19})/16$. Unlike pure spherical
+averaging, no nonlinear projection is needed. \C{L863}\C{L864}
+
+Four ordinary comparison settings plus six calibrated
+exchange/readout settings recover all ten coordinates.
+Opposite hidden bivector orientations give the same passive
+comparison but a second exchange distinguishes them by
+probabilities $21/32$ and $19/32$.
+Five other Clifford grades in the full four-level density
+matrix remain invisible to every sequence of fresh vector
+pointer swaps followed by vector readout. The sharp collision
+memory contraction on the ten-dimensional sector is
+$\sqrt{(1-t)(1-3t/4)}$, not the previously assumed
+$1-t$ for unstructured records. One thousand explicit
+two-ququart swaps and one thousand active reconstruction
+controls agree to numerical precision. \C{L865}\C{L866}
+
+\subsection{A perfect relative chirality record, but not autonomous absolute orientation}
+For four supplied Clifford pointers, form the rotational
+pseudoscalar
+$A=\sum_{\pi\in S_4}\operatorname{sgn}(\pi)
+\Gamma_{\pi(1)}\otimes\cdots\otimes\Gamma_{\pi(4)}$.
+Its product expectation is $\det X$. With a common
+unknown proper frame, the mirror density difference is
+$\det(X)A/3072$. No three or fewer pointers can distinguish
+mirror branches. Exact integer moments give spectrum
+$0^{152},(\pm4\sqrt3)^{32},(\pm8)^{18},(\pm8\sqrt3)^2$,
+where each nonzero sign has the indicated multiplicity.
+Hence optimal binary discrimination is
+$1/2+3(1+\sqrt3)|\det X|/128$. On a nearest
+600-cell tetrahedron, success is only $.509894$ per
+independent quadruple. A supplied local sign-controlled
+order-three exchange gives the earlier signed clock phase
+with this weak bias. \C{L867}
+
+There is a more powerful correlated encoding:
+$\rho_\pm=P_{A\gtrless0}/52$ have orthogonal support
+and identical every proper marginal. Their difference
+is an odd polynomial in $A$, and tracing any pointer
+kills every term. Thus handedness is perfectly accessible
+only jointly; their orientation signal $7.565679$ exceeds
+the separable bound one. A parity-even ternary record
+unitary $\sum_s P_s\otimes X^s$, $s=0,\pm1$, transfers
+this sign to a blank clock, with parity inverting the
+clock shift. The correlated geometry, blank clock
+and coherent four-site interaction are supplied.
+A symmetric finite equilibrium cannot choose absolute
+handedness: $-A^2$ has two ground states for each sign.
+This solves relative sign encoding and recording, not
+autonomous symmetry breaking. \C{L868}
+
+\subsection{Local oriented matter energy is not the gravity constraint algebra}
+Using the actual harmonic stress of
+Section~\ref{sec:chordinfo}, let $H[N]=\sum_iN_i h_i$.
+On any nearest-edge weighted graph the exact
+normal-normal Poisson bracket produces a bond shift,
+with coefficient $w_{ij}(N_iM_j-M_iN_j)/2$
+multiplying $(p_i+p_j)(q_j-q_i)$. This resembles the
+desired continuum bracket, but adjacent bond shifts
+generate next-nearest-neighbor products and mixed
+shift--lapse brackets generate off-diagonal $p_i p_j$
+outside the original nearest-neighbor span.
+The continuum mixed-bracket discrepancy is exactly the
+missing spatial Lie derivative of the metric-dependent
+matter Hamiltonian; adding a canonical metric shift
+supplies this term. This is a necessary coupling test,
+not the full gravitational normal-normal identity.
+\C{L869}\C{L870}
+
+The exact shift closure on odd cycles is all matrices
+$SJ$ with $S$ symmetric and $J$ a fixed skew form of
+rank $n-1$. Its rank is $n(n+1)/2-1$, i.e. an
+inhomogeneous symplectic algebra, and commutators
+construct all chords. Ranks 14,27,44,65 are certified
+for sizes 5,7,9,11. More strikingly, only the positive
+individual matter energies already generate the full
+$\mathfrak{sp}(2n,\mathbb R)$ algebra on the 14
+tested massive cycles $n=3,\ldots,9$ with two masses,
+and at zero mass the entire constant-coordinate-shift
+invariant quadratic algebra of rank $n(2n-1)$.
+These are exact finite rank tests over a prime field with
+matching real upper bounds. Imposing each positive
+matter-energy generator as a zero constraint would
+freeze the classical massive matter. Thus the metric
+must participate as a dynamical canonical variable
+with compensating constraints; more matter brackets
+alone cannot give Einstein gravity. \C{L871}\C{L872}
+
+\subsection{A sharp compact photon can be certified by equal-time information}
+In the full compact finite-mass dielectric model of the
+previous section, retain the exact magnetic--electric Ward
+identity. Let $m_j=\sum_{n>0}\Delta_n^j
+|\langle n|E_f|0\rangle|^2$ on a finite unique-vacuum
+system, with $m_1=K\lambda\bar c/2$ and
+$m_{-1}\le\epsilon_{\rm eff}/2$.
+Put $\rho=2m_0/\sqrt{K\lambda\bar c\epsilon_{\rm eff}}$;
+Cauchy--Schwarz gives $0\le\rho\le1$.
+Cauchy applied to the spectral response, and Jensen
+applied to the magnetic static measure, give the
+entire-frequency envelope
+\[
+ \rho^2 L(\nu)\le\chi_E(i\nu)\le L(\nu),\qquad
+ L(\nu)=\frac{K\lambda\bar c\epsilon_{\rm eff}}
+ {K\lambda\bar c+\nu^2\epsilon_{\rm eff}} .
+\]
+Also $\chi_E(i\nu)\le m_0/\nu$ for $\nu>0$.
+For $\nu=s\sqrt\lambda$, $s>0$, and $\bar c$ bounded
+above and bounded away from zero, nonvanishing scaled
+response is equivalent to a positive lower limit of
+$m_0/\sqrt\lambda$. This is a visible soft-weight criterion,
+not a statement about invisible gapless excitations.
+\C{L873}
+
+If $\rho\to1$, the complete magnetic static probability
+concentrates at speed $v=\sqrt{K\bar c/\epsilon_{\rm eff}}$:
+for $x=\Delta/\sqrt\lambda$ the outlier mass at
+$|x/v-1|\ge a$ is bounded by
+$2((1+a)/a)^2(1-\rho)$.
+Using the actual measured static susceptibility in place
+of its upper bound gives a corresponding criterion for
+a renormalized sharp speed. This statement controls the
+whole spectral probability, not merely its first moment.
+\C{L874}
+
+An important link to our information approach is that in
+the sheared representation using compact rotor position
+and oscillator momentum the real positive ground vector $\psi$
+has directional classical Fisher information
+$I_f(\psi^2)=4\operatorname{Var}(E_f)=4m_0$.
+Thus the dynamical infrared criterion is precisely an
+equal-time Fisher scaling law, and saturation certifies
+the pole without frequency fitting. A real periodic
+witness obeys $I_f\operatorname{Var}(\phi)
+\ge|\langle\partial_f\phi\rangle|^2$,
+providing a concrete lower-bound approach. Eight compact
+square diagonalizations passed 48 frequency and 40
+spectral-tail inequalities. The square's $\lambda$ is
+fixed; the needed infrared Fisher lower bound at fixed
+finite parameters has not been proved. \C{L875}
+
+\subsection{Winding index, a neutral pump and continuous protected frames}
+For arbitrary gauge isospin $I$ on the supplied round
+sphere winding comparator, the angular momentum
+endpoint decomposition gives net downward spectral flow
+\[
+ \nu(I)=\binom{2I+2}{3}.
+\]
+This is an actual tetrahedral Pascal number from an
+operator index: $I=1$ gives four and $I=5/2$ gives 35.
+All 286 endpoint spectrum comparisons passed. In the
+$E_6$ 27 restriction, the weak doublets have six
+same-direction unit flows; the hypercharge-weighted sum
+vanishes and the number is even, but unweighted flow is
+six. Thus anomaly cancellation does not by itself
+remove finite gauge-equivalent quadratic compensating
+spectral flow. No identification of these Pascal
+numbers with observed masses or polyhedral counts.
+\C{L876}\C{L877}
+
+The six projected crossing modes admit a supplied
+interaction conserving color and hypercharge, transferring
+occupation using a $QQQL$ quartic and a vectorlike
+quadratic pair. The exact spectrum has gap at least
+$\min(\sqrt3 g_4/2,g_2)$, equal to $.606218$ at
+$g_4=.7,g_2=.9$; 401 full 64-dimensional Fock
+comparisons verify this. This is an interacting neutral
+projected-mode comparator, not a complete regulator with
+gauge-equivalent many-body endpoints or a justified
+physical baryon-violating interaction.
+\C{L878}
+
+Finally there is a way to escape continuous transversal
+leakage in the perfect five-qubit frame. Let $P$ project to
+the code, $L_i$ be a logical Pauli, and $E$ run over the
+identity and fifteen distinct single-site Pauli errors.
+The error-transparent generators
+$M_i=\sum_E E L_i P E$ obey the full Pauli algebra on
+all sixteen orthogonal syndrome subspaces. A single-site
+fault at any time during the continuous logical rotation
+commutes through the evolution in its appropriate syndrome;
+ideal recovery restores the intended gate.
+In the Pauli expansion each axis has ten weight-three
+and six weight-five terms with coefficient magnitude
+$1/4$. The weight-five terms cannot be discarded under
+the demanded identical logical action in every syndrome.
+All 1200 interrupted-rotation tests pass. Thus continuous
+protected orientation is possible with explicitly
+supplied multibody controls, not with only the original
+transversal one-body process. No synthesis-level or
+multi-fault threshold follows. \C{L879}

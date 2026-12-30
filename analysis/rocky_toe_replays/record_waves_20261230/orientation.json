@@ -1,0 +1,78 @@
+{
+  "A_squared_moments": [
+    256,
+    6144,
+    442368,
+    44826624
+  ],
+  "spectrum_squared_multiplicities": [
+    [
+      0,
+      152
+    ],
+    [
+      48,
+      64
+    ],
+    [
+      64,
+      36
+    ],
+    [
+      192,
+      4
+    ]
+  ],
+  "trace_norm": 786.8306325798369,
+  "tetrahedron": {
+    "determinant": 0.1545084971874737,
+    "positive_negative_zero": [
+      0.21301855619962407,
+      0.19323144380037588,
+      0.5937499999999997
+    ],
+    "mirror": [
+      0.193231443800376,
+      0.213018556199624,
+      0.5937499999999998
+    ],
+    "helstrom": 0.5098935561996238,
+    "phase_W0_convention": -0.006426053251982619,
+    "active_exchange_probability": 0.30468749999999994
+  },
+  "orthonormal": {
+    "determinant": 1.0,
+    "positive_negative_zero": [
+      0.2671574408023955,
+      0.13909255919760444,
+      0.59375
+    ],
+    "mirror": [
+      0.13909255919760447,
+      0.26715744080239556,
+      0.5937499999999998
+    ],
+    "helstrom": 0.5640324408023956,
+    "phase_W0_convention": -0.04159029030089832,
+    "active_exchange_probability": 0.30468749999999994
+  },
+  "independent_majority_success": {
+    "101": 0.5790134841164207,
+    "1001": 0.7344257913793041,
+    "10001": 0.9760950015548142,
+    "30001": 0.9996955846573354
+  },
+  "hoeffding_99percent_copy_sufficiency": 23524,
+  "random_quadruple_checks": 32,
+  "rotation_checks": 6,
+  "quantum_gloves": {
+    "proper_marginal_max_residual": 2.8189256484623115e-17,
+    "sign_support_rank_each": 52,
+    "trace_overlap": 1.74285232196924e-19,
+    "A_entanglement_witness": 7.5656791594215065,
+    "fully_separable_A_bound": 1,
+    "extremal_proper_marginal_max_residual": 2.3592239273284576e-16,
+    "extremal_support_rank_each": 2,
+    "parity_even_clock_transfer_order": 3
+  }
+}

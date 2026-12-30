@@ -1,0 +1,339 @@
+{
+  "spectral_flow": {
+    "rows": [
+      {
+        "two_isospin": 0,
+        "downward_net": 0,
+        "nonzero_orbital_contributions": []
+      },
+      {
+        "two_isospin": 1,
+        "downward_net": 1,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "two_isospin": 2,
+        "downward_net": 4,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "two_isospin": 3,
+        "downward_net": 10,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "two_isospin": 4,
+        "downward_net": 20,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "two_isospin": 5,
+        "downward_net": 35,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "two_isospin": 6,
+        "downward_net": 56,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "two_isospin": 7,
+        "downward_net": 84,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      {
+        "two_isospin": 8,
+        "downward_net": 120,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      },
+      {
+        "two_isospin": 9,
+        "downward_net": 165,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            8,
+            9
+          ]
+        ]
+      },
+      {
+        "two_isospin": 10,
+        "downward_net": 220,
+        "nonzero_orbital_contributions": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            9,
+            10
+          ]
+        ]
+      }
+    ],
+    "endpoint_spectra_checked": 286,
+    "max_endpoint_eigenvalue_residual": 1.1546319456101628e-13
+  },
+  "E6_crossing_pump": {
+    "charges_6Y": [
+      1,
+      1,
+      1,
+      -3,
+      3,
+      -3
+    ],
+    "signed_fermion_flow": 6,
+    "weighted_hypercharge_flow": 0,
+    "parity": 0,
+    "scan_count": 401,
+    "g4": 0.7,
+    "g2": 0.9,
+    "rigorous_gap_lower_bound": 0.606217782649107,
+    "minimum_sampled_gap": 0.6062257748298545,
+    "max_spectrum_residual": 7.549516567451064e-15,
+    "max_ground_charge_leakage": 4.473341533138448e-16,
+    "max_ground_parity_leakage": 6.871413110017592e-16,
+    "exact_color_generators_checked": 8,
+    "minimum_maximal_fermion_degree": 4
+  },
+  "protected_frame": {
+    "syndrome_sectors": 16,
+    "weight_multiplicities": [
+      {
+        "3": 10,
+        "5": 6
+      },
+      {
+        "3": 10,
+        "5": 6
+      },
+      {
+        "3": 10,
+        "5": 6
+      }
+    ],
+    "nonzero_absolute_coefficients": 0.25,
+    "weight5_terms_per_axis": 6,
+    "interrupted_rotation_cases": 1200,
+    "max_recovery_residual": 4.906538933386797e-17,
+    "max_generator_reconstruction_residual": 0.0,
+    "max_sector_action_residual": 0.0
+  }
+}

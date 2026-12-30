@@ -1,0 +1,70 @@
+{
+  "lie_brackets": 100,
+  "max_lie_residual": 0.0,
+  "max_orthogonality_residual": 0.0,
+  "samples": 1000,
+  "positivity_census": {
+    "positive": 590,
+    "nonpositive": 410
+  },
+  "max_eigenvalue_residual": 7.771561172376096e-16,
+  "max_exchange_residual": 1.1102230246251565e-16,
+  "max_fullswap_residual": 1.1123893155135927e-16,
+  "min_output_eigenvalue": 0.001081312772805817,
+  "max_reconstruction_residual": 4.440892098500626e-15,
+  "blind_sequences": 1000,
+  "blind_sequence_depth": 4,
+  "max_blind_contrast": 2.220446049250313e-16,
+  "max_contraction_residual": 5.551115123125783e-16,
+  "sample_t_0p75_contraction": 0.33071891388307384,
+  "orientation_witness": {
+    "passive_contrast": 0,
+    "active_contrast": 0.0625,
+    "active_plus": 0.65625,
+    "active_minus": 0.59375
+  },
+  "rank_four_witness": {
+    "skew_matrix": [
+      [
+        0.0,
+        -0.125,
+        -0.125,
+        0.0,
+        -0.25
+      ],
+      [
+        0.125,
+        0.0,
+        -0.125,
+        0.0,
+        -0.25
+      ],
+      [
+        0.125,
+        0.125,
+        0.0,
+        0.0,
+        -0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.25,
+        0.5,
+        0.0,
+        0.0
+      ]
+    ],
+    "radii": [
+      0.6421861704150182,
+      0.09732380247243391
+    ],
+    "radius_product": 0.06250000000000001
+  }
+}
