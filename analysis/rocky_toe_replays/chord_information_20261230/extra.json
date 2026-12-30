@@ -1,0 +1,284 @@
+{
+  "edge_checks": 920,
+  "edge_max_residual": 9.547918017688442e-14,
+  "orientation_checks": 700,
+  "reflected_residual": 4.163336342344337e-17,
+  "orientation_residual": 4.336808689942018e-17,
+  "untagged_trace_reflection": 4.440892098500626e-16,
+  "birth_child_checks": 2800,
+  "birth_residual": 5.811323644522304e-17,
+  "hadamard_controls": 40,
+  "hadamard_residual": 2.220446049250313e-16,
+  "cell600": {
+    "vertices": 120,
+    "edges": 720,
+    "cells": 600,
+    "adjacent_inner_product": 0.8090169943749475,
+    "failure_probability": 0.09549150281252627,
+    "one_step_spin_factor": 0.872677996249965,
+    "history_entropy_bits": 0.45453885147150686,
+    "chirality_signal_abs_min": 0.009656781074217104,
+    "chirality_signal_abs_max": 0.00965678107421711
+  },
+  "classical_record_products": 1024,
+  "minimum_projective_product_separation": 0.04668270797423945,
+  "random_walk_rows": [
+    {
+      "angle": 0.23,
+      "steps": 18,
+      "samples": 12000,
+      "spin_observed": 0.7269394552072126,
+      "spin_predicted": 0.727013673894388,
+      "position_observed": 0.622249098006123,
+      "position_predicted": 0.6185620326428882
+    },
+    {
+      "angle": 0.42,
+      "steps": 12,
+      "samples": 12000,
+      "spin_observed": 0.4883274961972516,
+      "spin_predicted": 0.4885835712270887,
+      "position_observed": 0.3366286800694523,
+      "position_predicted": 0.33585899927948537
+    },
+    {
+      "angle": 0.68,
+      "steps": 8,
+      "samples": 12000,
+      "spin_observed": 0.27694542802112243,
+      "spin_predicted": 0.2769204075498331,
+      "position_observed": 0.13557179564399754,
+      "position_predicted": 0.13363743127624758
+    }
+  ],
+  "brownian_limit_rows": [
+    {
+      "angle": 0.4,
+      "steps": 37,
+      "spin": 0.13529882139416094,
+      "position": 0.0477167062872187,
+      "exponent_ratio": 0.6574483950677849,
+      "expected_failure_count": 1.4603716109466258,
+      "history_bits": 8.874619128605584,
+      "entropy_minus_divergent": 4.908834843943497
+    },
+    {
+      "angle": 0.2,
+      "steps": 149,
+      "spin": 0.13624133945466257,
+      "position": 0.04978302657830373,
+      "exponent_ratio": 0.6644244899731103,
+      "expected_failure_count": 1.4850399508274985,
+      "history_bits": 12.005283269621287,
+      "entropy_minus_divergent": 5.0394989849592005
+    },
+    {
+      "angle": 0.1,
+      "steps": 599,
+      "spin": 0.13556108031238695,
+      "position": 0.0497868185211536,
+      "exponent_ratio": 0.6661098734225356,
+      "expected_failure_count": 1.4962524992312831,
+      "history_bits": 15.091128205929639,
+      "entropy_minus_divergent": 5.125343921267552
+    },
+    {
+      "angle": 0.05,
+      "steps": 2399,
+      "spin": 0.13539168782139324,
+      "position": 0.049787052795199245,
+      "exponent_ratio": 0.6665277005686531,
+      "expected_failure_count": 1.4990626562379874,
+      "history_bits": 18.118272321749714,
+      "entropy_minus_divergent": 5.152488037087625
+    },
+    {
+      "angle": 0.025,
+      "steps": 9599,
+      "spin": 0.13534938159201843,
+      "position": 0.04978706739525718,
+      "exponent_ratio": 0.6666319396212721,
+      "expected_failure_count": 1.4997656347654373,
+      "history_bits": 21.12646910222901,
+      "entropy_minus_divergent": 5.160684817566921
+    },
+    {
+      "angle": 0.0125,
+      "steps": 38399,
+      "spin": 0.1353388076506764,
+      "position": 0.04978706830718365,
+      "exponent_ratio": 0.6666579858111121,
+      "expected_failure_count": 1.4999414068603487,
+      "history_bits": 24.12887019622269,
+      "entropy_minus_divergent": 5.1630859115606
+    },
+    {
+      "angle": 0.00625,
+      "steps": 153599,
+      "spin": 0.13533616432640516,
+      "position": 0.049787068363725415,
+      "exponent_ratio": 0.6666644965146239,
+      "expected_failure_count": 1.4999853516006472,
+      "history_bits": 27.12955838479481,
+      "entropy_minus_divergent": 5.16377410013272
+    }
+  ],
+  "pascal_spin_spectra": [
+    {
+      "sphere_dimension": 3,
+      "logical_dimension": 2,
+      "ambient_dimension": 4,
+      "grades": [
+        {
+          "grade": 0,
+          "multiplicity": 1,
+          "eigenvalue": 1.0,
+          "brownian_decay_rate": 0.0
+        },
+        {
+          "grade": 1,
+          "multiplicity": 3,
+          "eigenvalue": 0.9393104997832568,
+          "brownian_decay_rate": 2.0
+        }
+      ],
+      "orthogonality_error": 4.440892098500626e-16,
+      "clifford_error": 8.881784197001252e-16,
+      "eigenspace_error": 0.0,
+      "minimal_dilation_dimension": 4,
+      "kraus_orthogonality_error": 4.440892098500626e-16,
+      "folded_cube_vertices": 4,
+      "projective_group_test_count": 12,
+      "projective_group_error": 8.881784197001252e-16,
+      "folded_spectrum_error": 4.440892098500626e-16,
+      "seven_step_return_fidelity": 0.7338664410376373,
+      "seven_step_superoperator_trace_fidelity": 0.7338664410376378
+    },
+    {
+      "sphere_dimension": 5,
+      "logical_dimension": 4,
+      "ambient_dimension": 8,
+      "grades": [
+        {
+          "grade": 0,
+          "multiplicity": 1,
+          "eigenvalue": 1.0,
+          "brownian_decay_rate": 0.0
+        },
+        {
+          "grade": 1,
+          "multiplicity": 5,
+          "eigenvalue": 0.9271725997399081,
+          "brownian_decay_rate": 4.0
+        },
+        {
+          "grade": 2,
+          "multiplicity": 10,
+          "eigenvalue": 0.963586299869954,
+          "brownian_decay_rate": 2.0
+        }
+      ],
+      "orthogonality_error": 8.881784197001252e-16,
+      "clifford_error": 8.881784197001252e-16,
+      "eigenspace_error": 0.0,
+      "minimal_dilation_dimension": 6,
+      "kraus_orthogonality_error": 4.440892098500626e-16,
+      "folded_cube_vertices": 16,
+      "projective_group_test_count": 80,
+      "projective_group_error": 1.7763568394002505e-15,
+      "folded_spectrum_error": 1.4432899320127035e-15,
+      "seven_step_return_fidelity": 0.7286409340826182,
+      "seven_step_superoperator_trace_fidelity": 0.7286409340826193
+    },
+    {
+      "sphere_dimension": 7,
+      "logical_dimension": 8,
+      "ambient_dimension": 16,
+      "grades": [
+        {
+          "grade": 0,
+          "multiplicity": 1,
+          "eigenvalue": 1.0,
+          "brownian_decay_rate": 0.0
+        },
+        {
+          "grade": 1,
+          "multiplicity": 7,
+          "eigenvalue": 0.9219706425784729,
+          "brownian_decay_rate": 6.0
+        },
+        {
+          "grade": 2,
+          "multiplicity": 21,
+          "eigenvalue": 0.9739902141928243,
+          "brownian_decay_rate": 2.0
+        },
+        {
+          "grade": 3,
+          "multiplicity": 35,
+          "eigenvalue": 0.9479804283856487,
+          "brownian_decay_rate": 4.0
+        }
+      ],
+      "orthogonality_error": 1.5543122344752192e-15,
+      "clifford_error": 8.881784197001252e-16,
+      "eigenspace_error": 0.0,
+      "minimal_dilation_dimension": 8,
+      "kraus_orthogonality_error": 6.661338147750939e-16,
+      "folded_cube_vertices": 64,
+      "projective_group_test_count": 448,
+      "projective_group_error": 2.6645352591003757e-15,
+      "folded_spectrum_error": 1.3322676295501878e-15,
+      "seven_step_return_fidelity": 0.7266648671720234,
+      "seven_step_superoperator_trace_fidelity": 0.726664867172022
+    },
+    {
+      "sphere_dimension": 9,
+      "logical_dimension": 16,
+      "ambient_dimension": 32,
+      "grades": [
+        {
+          "grade": 0,
+          "multiplicity": 1,
+          "eigenvalue": 1.0,
+          "brownian_decay_rate": 0.0
+        },
+        {
+          "grade": 1,
+          "multiplicity": 9,
+          "eigenvalue": 0.9190806663776756,
+          "brownian_decay_rate": 8.0
+        },
+        {
+          "grade": 2,
+          "multiplicity": 36,
+          "eigenvalue": 0.979770166594419,
+          "brownian_decay_rate": 2.0
+        },
+        {
+          "grade": 3,
+          "multiplicity": 84,
+          "eigenvalue": 0.9393104997832568,
+          "brownian_decay_rate": 6.000000000000001
+        },
+        {
+          "grade": 4,
+          "multiplicity": 126,
+          "eigenvalue": 0.9595403331888378,
+          "brownian_decay_rate": 4.0
+        }
+      ],
+      "orthogonality_error": 1.7763568394002505e-15,
+      "clifford_error": 8.881784197001252e-16,
+      "eigenspace_error": 1.1102230246251565e-16,
+      "minimal_dilation_dimension": 10,
+      "kraus_orthogonality_error": 2.220446049250313e-16,
+      "folded_cube_vertices": 256,
+      "projective_group_test_count": 2304,
+      "projective_group_error": 3.552713678800501e-15,
+      "folded_spectrum_error": 2.220446049250313e-15,
+      "seven_step_return_fidelity": 0.7255679037390812,
+      "seven_step_superoperator_trace_fidelity": 0.7255679037390876
+    }
+  ]
+}

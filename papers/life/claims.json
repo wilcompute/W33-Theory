@@ -5640,5 +5640,201 @@
   "status": "theorem",
   "evidence": "papers/life/sections/08zze_chords.tex",
   "kill": "a changed old gap or incorrect pullback"
+ },
+ {
+  "id": "L807",
+  "claim": "Partial SWAP of distinct rank-two Clifford sphere pointers produces exact full-rank marginal",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/midpoint.py",
+  "kill": "Clifford marginal or spectrum identity fails"
+ },
+ {
+  "id": "L808",
+  "claim": "One-copy deterministic covariant midpoint optimum equals half of one plus normalized sum radius",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/midpoint.py",
+  "kill": "covariant vector or fidelity bound fails"
+ },
+ {
+  "id": "L809",
+  "claim": "Any finite-copy fixed quantum instrument cannot exactly produce unknown geodesic midpoint even heralded",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/midpoint.py",
+  "kill": "rational Laurent pole obstruction fails"
+ },
+ {
+  "id": "L810",
+  "claim": "Near-antipodal midpoint tomography has diverging copy sensitivity and approximate controller control",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/midpoint.py",
+  "kill": "fidelity monotonicity or direction error bound fails"
+ },
+ {
+  "id": "L811",
+  "claim": "Binary chord-record Fisher form is one unit tangent-direction projector",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/fisher.py",
+  "kill": "binary comparison derivative fails"
+ },
+ {
+  "id": "L812",
+  "claim": "Perturbed spherical hull admits all local Fisher frames but no exact positive reciprocal tight frame in LP controls",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/fisher.py",
+  "kill": "primal dual feasibility replay fails"
+ },
+ {
+  "id": "L813",
+  "claim": "Diagonal qutrit Clifford symmetry and projective order three fix partial SWAP strength",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/exchange.py",
+  "kill": "two-design commutant or order constraint fails"
+ },
+ {
+  "id": "L814",
+  "claim": "600-cell order-three chord magnitude selects three-quarter exchange but requires long link and orientation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/exchange.py",
+  "kill": "quaternion census or chord identity fails"
+ },
+ {
+  "id": "L815",
+  "claim": "Homogeneous order-three exchange fails braid and predicts exact dark-port comparison",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/exchange.py",
+  "kill": "braid or normalized probability identity fails"
+ },
+ {
+  "id": "L816",
+  "claim": "Retained ternary clock has calibrated lag ratio and reversible mobile-head realization",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/exchange.py",
+  "kill": "Fourier branch transfer or head conjugacy fails"
+ },
+ {
+  "id": "L817",
+  "claim": "All spatial scalar relative records are invariant under reference time reversal and miss momentum sign",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/gravity.py",
+  "kill": "antiunitary spectral invariance fails"
+ },
+ {
+  "id": "L818",
+  "claim": "Reference pair modular commutator recovers exact oriented canonical lattice momentum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/gravity.py",
+  "kill": "CCR commutator or telescoping identity fails"
+ },
+ {
+  "id": "L819",
+  "claim": "Connected calibrated modular algebra generates all canonical quadratics under cross nondegeneracy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/gravity.py",
+  "kill": "nested bracket generation fails"
+ },
+ {
+  "id": "L820",
+  "claim": "Modular-generated energy and momentum currents satisfy exact local harmonic continuity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/gravity.py",
+  "kill": "finite-range flux divergence fails"
+ },
+ {
+  "id": "L821",
+  "claim": "Clifford chord measurement branches implement spin isometry and exact erased-record contraction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/extra.py",
+  "kill": "projector pullback or branch dephasing fails"
+ },
+ {
+  "id": "L822",
+  "claim": "Generic delayed classical correction record cost diverges in Brownian refinement",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/extra.py",
+  "kill": "projective product distinction or entropy asymptotic fails"
+ },
+ {
+  "id": "L823",
+  "claim": "Odd-sphere Clifford erased-record generator has even Pascal spectrum and folded-cube action",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/extra.py",
+  "kill": "grade multiplicity or projective walk identity fails"
+ },
+ {
+  "id": "L824",
+  "claim": "Chirality-tagged four-point comparison detects signed determinant and preserves child orientation under barycentric insertion",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/extra.py",
+  "kill": "Clifford trace or determinant identity fails"
+ },
+ {
+  "id": "L825",
+  "claim": "Concatenated perfect-code transversal finite tetrahedral covariance coexists with worsening continuous leakage",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/gauge.py",
+  "kill": "encoded intertwiner or survival recursion fails"
+ },
+ {
+  "id": "L826",
+  "claim": "Static overlapping-cycle root dynamics distinguishes quaternion orientation invisible at articulation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/gauge.py",
+  "kill": "return moment or phase contrast fails"
+ },
+ {
+  "id": "L827",
+  "claim": "Time-independent binary tetrahedral quantum gauge model has exact Gauss sector and reciprocal matter response",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/gauge.py",
+  "kill": "gauge projection or coupled evolution replay fails"
+ },
+ {
+  "id": "L828",
+  "claim": "Growing-degree scalar Wilson wall repairs one-copy free spherical Dirac spectrum at superpolynomial cost",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/chiral.py",
+  "kill": "spectral wall bound fails"
+ },
+ {
+  "id": "L829",
+  "claim": "Growing-degree sphere repair preserves convergence under shrinking-range kernel truncation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/chiral.py",
+  "kill": "power telescoping or range estimate fails"
+ },
+ {
+  "id": "L830",
+  "claim": "Exact gauge-equivalent endpoint winding path forces compensating finite spectral flow",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/chiral.py",
+  "kill": "singlet branch or endpoint inertia fails"
+ },
+ {
+  "id": "L831",
+  "claim": "Full compact finite-mass Ward identity connects magnetic spectral weight to electric response",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/photon.py",
+  "kill": "compact commutator or f-sum identity fails"
+ },
+ {
+  "id": "L832",
+  "claim": "Neutral oscillator path integration gives compact twist curvature dielectric upper bound and charge decomposition",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/photon.py",
+  "kill": "positive path or twist bound fails"
+ },
+ {
+  "id": "L833",
+  "claim": "Fixed finite-mass transverse response controls visible soft spectral weight and sharp acoustic speed bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/photon.py",
+  "kill": "spectral measure concentration bound fails"
+ },
+ {
+  "id": "L834",
+  "claim": "Full-frequency compact dielectric bound and coupled oscillator electric susceptibility identities",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/chord_information_20261230/photon.py",
+  "kill": "Gaussian source path or oscillator spectral identity fails"
  }
 ]

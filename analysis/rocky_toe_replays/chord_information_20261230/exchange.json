@@ -1,0 +1,115 @@
+{
+  "clifford_commutant_rank": 79,
+  "clifford_commutant_dimension": 2,
+  "swap_covariance_residual": 2.1035250317325577e-17,
+  "pauli_conjugation_two_column_probabilities": [
+    0.2500000000000001,
+    0.7499999999999999
+  ],
+  "homogeneous_braid_frobenius": 1.5000000000000002,
+  "homogeneous_braid_operator": 0.37500000000000033,
+  "dark_port_avg": 0.020833333333333343,
+  "dark_port_max": 0.03515625000000006,
+  "additive_braid_tests": 49,
+  "additive_braid_residual": 8.599839718013935e-16,
+  "cyclic_clock_branch_residual": 2.0861771138213807e-15,
+  "clock_density_tests": 130,
+  "clock_model_residual": 4.744575956579722e-16,
+  "clock_rows": [
+    {
+      "clock": 1,
+      "lag": 0,
+      "reset": false,
+      "T": 0.7500000000000002,
+      "lambda_": 0.5625000000000001,
+      "F": 0.6111111111111112,
+      "phase": -0.32475952641916456
+    },
+    {
+      "clock": 1,
+      "lag": 0,
+      "reset": true,
+      "T": 0.7500000000000002,
+      "lambda_": 0.5625000000000003,
+      "F": 0.6111111111111114,
+      "phase": -0.3247595264191646
+    },
+    {
+      "clock": 1,
+      "lag": 1,
+      "reset": false,
+      "T": 0.7500000000000002,
+      "lambda_": 0.14062500000000003,
+      "F": 0.2361111111111111,
+      "phase": -0.08118988160479114
+    },
+    {
+      "clock": 1,
+      "lag": 1,
+      "reset": true,
+      "T": 0.7500000000000002,
+      "lambda_": 0.14062499999999994,
+      "F": 0.23611111111111105,
+      "phase": -0.08118988160479108
+    },
+    {
+      "clock": 3,
+      "lag": 0,
+      "reset": false,
+      "T": 0.5,
+      "lambda_": 0.37500000000000006,
+      "F": 0.4444444444444444,
+      "phase": -1.8027775184845912e-17
+    },
+    {
+      "clock": 3,
+      "lag": 0,
+      "reset": true,
+      "T": 0.5,
+      "lambda_": 0.25,
+      "F": 0.3333333333333333,
+      "phase": -1.2018516789897277e-17
+    },
+    {
+      "clock": 3,
+      "lag": 1,
+      "reset": false,
+      "T": 0.5,
+      "lambda_": 0.09375000000000001,
+      "F": 0.19444444444444445,
+      "phase": -4.506943796211478e-18
+    },
+    {
+      "clock": 3,
+      "lag": 1,
+      "reset": true,
+      "T": 0.5,
+      "lambda_": 0.125,
+      "F": 0.2222222222222222,
+      "phase": -6.0092583949486385e-18
+    }
+  ],
+  "autonomous_head_space": 972,
+  "head_trials": 15,
+  "head_residual": 7.403338226821388e-15,
+  "geometric_2I": {
+    "order_counts": {
+      "2": 1,
+      "3": 20,
+      "5": 24,
+      "4": 30,
+      "10": 24,
+      "6": 20,
+      "1": 1
+    },
+    "exact_products": 14400,
+    "nearest_edges": 720,
+    "order_three_edges": 1200,
+    "order_three_triangles": 400,
+    "order_three_nearest_hop_distance": [
+      4
+    ],
+    "nearest_chord_rate": 0.09549150281252627,
+    "order_three_chord_rate": 0.75
+  }
+}

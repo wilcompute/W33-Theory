@@ -1,0 +1,185 @@
+{
+  "analytic": {
+    "cases": 640,
+    "marginal_residual": 1.1102230246251565e-16,
+    "purity_residual": 2.220446049250313e-16,
+    "spectrum_residual": 5.551115123125783e-16,
+    "midpoint_bound_residual": 2.220446049250313e-16,
+    "fidelity_residual": 2.2322461545876138e-08,
+    "symmetrization_residual": 1.1102230246251565e-16,
+    "chord_residual": 2.220446049250313e-16,
+    "laurent_valuation": -1,
+    "examples": [
+      {
+        "dot": 0.7923253930622824,
+        "best_one_copy_midpoint_fidelity": 0.9733293505929939,
+        "sym_projection_probability": 0.7240406741327854,
+        "sym_projection_radius": 0.9805996420572383
+      },
+      {
+        "dot": -0.5043834712503239,
+        "best_one_copy_midpoint_fidelity": 0.7489017197483969,
+        "sym_projection_probability": 0.5619520660937095,
+        "sym_projection_radius": 0.6643850999923829
+      },
+      {
+        "dot": 0.5105419849926917,
+        "best_one_copy_midpoint_fidelity": 0.9345316422587502,
+        "sym_projection_probability": 0.6888177481240865,
+        "sym_projection_radius": 0.9462553268454805
+      },
+      {
+        "dot": -0.5718843040812798,
+        "best_one_copy_midpoint_fidelity": 0.7313319303292134,
+        "sym_projection_probability": 0.55351446198984,
+        "sym_projection_radius": 0.626899420561462
+      }
+    ]
+  },
+  "tomographic_escape": [
+    {
+      "angular_distance_to_antipode": 1.2,
+      "sum_norm": 1.1292849467900707,
+      "copies_each": 512,
+      "mean_direction_error": 0.15956432256360897,
+      "rms_direction_error": 0.17431528834490537,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 0.7841387604261374
+    },
+    {
+      "angular_distance_to_antipode": 1.2,
+      "sum_norm": 1.1292849467900707,
+      "copies_each": 2048,
+      "mean_direction_error": 0.0803856411023911,
+      "rms_direction_error": 0.08761747241483908,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 0.7841387604261374
+    },
+    {
+      "angular_distance_to_antipode": 1.2,
+      "sum_norm": 1.1292849467900707,
+      "copies_each": 8192,
+      "mean_direction_error": 0.04150391955771621,
+      "rms_direction_error": 0.045339666745217076,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 0.7841387604261374
+    },
+    {
+      "angular_distance_to_antipode": 1.2,
+      "sum_norm": 1.1292849467900707,
+      "copies_each": 32768,
+      "mean_direction_error": 0.019893502476594407,
+      "rms_direction_error": 0.021703215740996894,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 0.7841387604261374
+    },
+    {
+      "angular_distance_to_antipode": 0.6,
+      "sum_norm": 0.5910404133226791,
+      "copies_each": 512,
+      "mean_direction_error": 0.2829544984443154,
+      "rms_direction_error": 0.3128656315546798,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 2.8626328128739136
+    },
+    {
+      "angular_distance_to_antipode": 0.6,
+      "sum_norm": 0.5910404133226791,
+      "copies_each": 2048,
+      "mean_direction_error": 0.14255155941671907,
+      "rms_direction_error": 0.15828782341713218,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 2.8626328128739136
+    },
+    {
+      "angular_distance_to_antipode": 0.6,
+      "sum_norm": 0.5910404133226791,
+      "copies_each": 8192,
+      "mean_direction_error": 0.07175054181701326,
+      "rms_direction_error": 0.07895595085857307,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 2.8626328128739136
+    },
+    {
+      "angular_distance_to_antipode": 0.6,
+      "sum_norm": 0.5910404133226791,
+      "copies_each": 32768,
+      "mean_direction_error": 0.03637290367102929,
+      "rms_direction_error": 0.03996961097741078,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 2.8626328128739136
+    },
+    {
+      "angular_distance_to_antipode": 0.3,
+      "sum_norm": 0.29887626494719843,
+      "copies_each": 512,
+      "mean_direction_error": 0.5060924270634948,
+      "rms_direction_error": 0.5761174230680057,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 11.194820787961271
+    },
+    {
+      "angular_distance_to_antipode": 0.3,
+      "sum_norm": 0.29887626494719843,
+      "copies_each": 2048,
+      "mean_direction_error": 0.268066720842842,
+      "rms_direction_error": 0.29931986824370266,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 11.194820787961271
+    },
+    {
+      "angular_distance_to_antipode": 0.3,
+      "sum_norm": 0.29887626494719843,
+      "copies_each": 8192,
+      "mean_direction_error": 0.13493391515045672,
+      "rms_direction_error": 0.15098727884572763,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 11.194820787961271
+    },
+    {
+      "angular_distance_to_antipode": 0.3,
+      "sum_norm": 0.29887626494719843,
+      "copies_each": 32768,
+      "mean_direction_error": 0.06781692100446003,
+      "rms_direction_error": 0.07586955826218522,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 11.194820787961271
+    },
+    {
+      "angular_distance_to_antipode": 0.15,
+      "sum_norm": 0.14985941454548468,
+      "copies_each": 512,
+      "mean_direction_error": 0.820943074109945,
+      "rms_direction_error": 0.9276145591468897,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 44.5278716115491
+    },
+    {
+      "angular_distance_to_antipode": 0.15,
+      "sum_norm": 0.14985941454548468,
+      "copies_each": 2048,
+      "mean_direction_error": 0.4932923592495122,
+      "rms_direction_error": 0.5712766540080778,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 44.5278716115491
+    },
+    {
+      "angular_distance_to_antipode": 0.15,
+      "sum_norm": 0.14985941454548468,
+      "copies_each": 8192,
+      "mean_direction_error": 0.26203056252223844,
+      "rms_direction_error": 0.2959900408646194,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 44.5278716115491
+    },
+    {
+      "angular_distance_to_antipode": 0.15,
+      "sum_norm": 0.14985941454548468,
+      "copies_each": 32768,
+      "mean_direction_error": 0.13463261178109204,
+      "rms_direction_error": 0.15159475736618652,
+      "failure_fraction": 0.0,
+      "local_qfi_lower_bound_copies": 44.5278716115491
+    }
+  ]
+}

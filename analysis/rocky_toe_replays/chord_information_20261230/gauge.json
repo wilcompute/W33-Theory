@@ -1,0 +1,440 @@
+{
+  "code": {
+    "group_size": 24,
+    "intertwiner_residual": 0.0,
+    "kl_checks": 256,
+    "kl_residual_max": 0.0,
+    "pauli_weight_sums": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -10,
+        -10,
+        -10
+      ],
+      [
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        6,
+        6
+      ]
+    ],
+    "continuation_checks": 121,
+    "survival_identity_residual": 2.4468620014269793e-15,
+    "max_leakage": 0.5555555555555555,
+    "concatenated_controls": [
+      {
+        "theta": 0.5235987755982988,
+        "level": 1,
+        "physical_qubits": 5,
+        "distance": 3,
+        "log10_survival": -0.14132915279646915,
+        "normalized_axis_ratio": 0.037235063502218176
+      },
+      {
+        "theta": 0.5235987755982988,
+        "level": 2,
+        "physical_qubits": 25,
+        "distance": 9,
+        "log10_survival": -0.7156335539085046,
+        "normalized_axis_ratio": 0.0005166600727540121
+      },
+      {
+        "theta": 0.5235987755982988,
+        "level": 3,
+        "physical_qubits": 125,
+        "distance": 27,
+        "log10_survival": -3.5781695084839993,
+        "normalized_axis_ratio": 1.3791603782747592e-09
+      },
+      {
+        "theta": 0.5235987755982988,
+        "level": 4,
+        "physical_qubits": 625,
+        "distance": 81,
+        "log10_survival": -17.890847542419994,
+        "normalized_axis_ratio": 2.6232779911210664e-26
+      },
+      {
+        "theta": 0.5235987755982988,
+        "level": 5,
+        "physical_qubits": 3125,
+        "distance": 243,
+        "log10_survival": -89.45423771209998,
+        "normalized_axis_ratio": 1.8052316819451806e-76
+      },
+      {
+        "theta": 0.5235987755982988,
+        "level": 6,
+        "physical_qubits": 15625,
+        "distance": 729,
+        "log10_survival": -447.27118856049987,
+        "normalized_axis_ratio": 5.882999892379153e-227
+      },
+      {
+        "theta": 1.0471975511965976,
+        "level": 1,
+        "physical_qubits": 5,
+        "distance": 3,
+        "log10_survival": -0.35218251811136225,
+        "normalized_axis_ratio": 0.33333333333333315
+      },
+      {
+        "theta": 1.0471975511965976,
+        "level": 2,
+        "physical_qubits": 25,
+        "distance": 9,
+        "log10_survival": -2.113095108668174,
+        "normalized_axis_ratio": 0.3333333333333329
+      },
+      {
+        "theta": 1.0471975511965976,
+        "level": 3,
+        "physical_qubits": 125,
+        "distance": 27,
+        "log10_survival": -10.917658061452231,
+        "normalized_axis_ratio": 0.3333333333333323
+      },
+      {
+        "theta": 1.0471975511965976,
+        "level": 4,
+        "physical_qubits": 625,
+        "distance": 81,
+        "log10_survival": -54.940472825372524,
+        "normalized_axis_ratio": 0.3333333333333308
+      },
+      {
+        "theta": 1.0471975511965976,
+        "level": 5,
+        "physical_qubits": 3125,
+        "distance": 243,
+        "log10_survival": -275.054546644974,
+        "normalized_axis_ratio": 0.3333333333333271
+      },
+      {
+        "theta": 1.0471975511965976,
+        "level": 6,
+        "physical_qubits": 15625,
+        "distance": 729,
+        "log10_survival": -1375.6249157429816,
+        "normalized_axis_ratio": 0.33333333333331766
+      },
+      {
+        "theta": 1.5707963267948966,
+        "level": 1,
+        "physical_qubits": 5,
+        "distance": 3,
+        "log10_survival": -0.14132915279646915,
+        "normalized_axis_ratio": 0.8660254037844386
+      },
+      {
+        "theta": 1.5707963267948966,
+        "level": 2,
+        "physical_qubits": 25,
+        "distance": 9,
+        "log10_survival": -0.7156335539085044,
+        "normalized_axis_ratio": 0.9979365580032605
+      },
+      {
+        "theta": 1.5707963267948966,
+        "level": 3,
+        "physical_qubits": 125,
+        "distance": 27,
+        "log10_survival": -3.5781695084839975,
+        "normalized_axis_ratio": 0.9999999944833584
+      },
+      {
+        "theta": 1.5707963267948966,
+        "level": 4,
+        "physical_qubits": 625,
+        "distance": 81,
+        "log10_survival": -17.890847542419987,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 1.5707963267948966,
+        "level": 5,
+        "physical_qubits": 3125,
+        "distance": 243,
+        "log10_survival": -89.45423771209992,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 1.5707963267948966,
+        "level": 6,
+        "physical_qubits": 15625,
+        "distance": 729,
+        "log10_survival": -447.27118856049964,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 2.0943951023931953,
+        "level": 1,
+        "physical_qubits": 5,
+        "distance": 3,
+        "log10_survival": 1.9286549331065737e-16,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 2.0943951023931953,
+        "level": 2,
+        "physical_qubits": 25,
+        "distance": 9,
+        "log10_survival": 9.64327466553287e-16,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 2.0943951023931953,
+        "level": 3,
+        "physical_qubits": 125,
+        "distance": 27,
+        "log10_survival": 4.821637332766435e-15,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 2.0943951023931953,
+        "level": 4,
+        "physical_qubits": 625,
+        "distance": 81,
+        "log10_survival": 2.4108186663832172e-14,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 2.0943951023931953,
+        "level": 5,
+        "physical_qubits": 3125,
+        "distance": 243,
+        "log10_survival": 1.2054093331916087e-13,
+        "normalized_axis_ratio": 1.0
+      },
+      {
+        "theta": 2.0943951023931953,
+        "level": 6,
+        "physical_qubits": 15625,
+        "distance": 729,
+        "log10_survival": 6.027046665958043e-13,
+        "normalized_axis_ratio": 1.0
+      }
+    ]
+  },
+  "autonomous": {
+    "petal_spectrum_residual": 6.661338147750939e-16,
+    "petal_root_propagator_residual": 4.922078809294008e-15,
+    "triple_half_traces": [
+      1.0,
+      -1.0
+    ],
+    "K4_populations": [
+      {
+        "onsite": 0.0,
+        "root_moments_difference": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.0,
+          0.0
+        ],
+        "predicted_t6_contrast": 0.0,
+        "tests": [
+          [
+            0.1,
+            3.885780586188048e-16,
+            3.8857805861880463e-10
+          ],
+          [
+            0.07,
+            3.3306690738754696e-16,
+            2.8310220009311322e-09
+          ],
+          [
+            0.04,
+            4.440892098500626e-16,
+            1.0842021724855043e-07
+          ],
+          [
+            0.02,
+            4.440892098500626e-16,
+            6.9388939039072275e-06
+          ]
+        ]
+      },
+      {
+        "onsite": 0.4,
+        "root_moments_difference": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.0,
+          9.599999999999994
+        ],
+        "predicted_t6_contrast": 0.053333333333333344,
+        "tests": [
+          [
+            0.1,
+            5.2785103177299675e-08,
+            0.052785103177299654
+          ],
+          [
+            0.07,
+            6.242942718337474e-09,
+            0.053064137547598964
+          ],
+          [
+            0.04,
+            2.18092988113483e-10,
+            0.0532453584261433
+          ],
+          [
+            0.02,
+            3.4118263769755686e-12,
+            0.05330978714024325
+          ]
+        ]
+      },
+      {
+        "onsite": 1.0,
+        "root_moments_difference": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.0,
+          24.0
+        ],
+        "predicted_t6_contrast": 0.13333333333333333,
+        "tests": [
+          [
+            0.1,
+            1.3186354330674277e-07,
+            0.13186354330674271
+          ],
+          [
+            0.07,
+            1.5601614888893778e-08,
+            0.13261153846521237
+          ],
+          [
+            0.04,
+            5.451664675248935e-10,
+            0.13309728211056968
+          ],
+          [
+            0.02,
+            8.529288386682765e-12,
+            0.13327013104191818
+          ]
+        ]
+      }
+    ],
+    "gauge_residual": 2.55351295663786e-15
+  },
+  "dynamical": {
+    "full_hilbert_dimension": 4608,
+    "gauss_dimension": 24,
+    "burnside_dim_per_head_position": 12.0,
+    "gauge_basis_residual": 2.8122725309889328e-15,
+    "hamiltonian_closure": 6.366735518000926e-15,
+    "full_commutator_residual": 0.0,
+    "electric_matter_commutator": 2.8284271247461925,
+    "real_time": [
+      {
+        "time": 0.25,
+        "frozen_head": [
+          0.9949351476654359,
+          2.6204496211928165e-21,
+          1.3416666666666672
+        ],
+        "mobile_head": [
+          0.9951888651383314,
+          0.22965803338896665,
+          1.3416666666666703
+        ],
+        "wilson_difference": 0.0002537174728954872
+      },
+      {
+        "time": 0.5,
+        "frozen_head": [
+          0.9802015215266016,
+          9.089438508578245e-21,
+          1.3416666666666672
+        ],
+        "mobile_head": [
+          0.9837280423943402,
+          0.7059190923503154,
+          1.3416666666666703
+        ],
+        "wilson_difference": 0.003526520867738636
+      },
+      {
+        "time": 1.0,
+        "frozen_head": [
+          0.9275723460634994,
+          2.9786661614237874e-20,
+          1.3416666666666668
+        ],
+        "mobile_head": [
+          0.9594409584097715,
+          0.8234582384736157,
+          1.3416666666666714
+        ],
+        "wilson_difference": 0.03186861234627214
+      },
+      {
+        "time": 2.0,
+        "frozen_head": [
+          0.7883326099380761,
+          7.62701712366399e-20,
+          1.3416666666666675
+        ],
+        "mobile_head": [
+          0.8547427026099457,
+          0.5392417926881846,
+          1.34166666666667
+        ],
+        "wilson_difference": 0.06641009267186959
+      },
+      {
+        "time": 3.0,
+        "frozen_head": [
+          0.67758083667187,
+          7.519924974872332e-20,
+          1.3416666666666677
+        ],
+        "mobile_head": [
+          0.768959499675741,
+          0.2059407558421784,
+          1.3416666666666703
+        ],
+        "wilson_difference": 0.09137866300387099
+      }
+    ]
+  }
+}

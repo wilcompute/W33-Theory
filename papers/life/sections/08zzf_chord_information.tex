@@ -1,0 +1,398 @@
+\section{From geometric chords to quantum records and currents}\label{sec:chordinfo}
+\emph{In plain words: knowing how two records compare is not the same
+as knowing how they can change. The chord law provides an exact
+quantum comparison. We find what an actual exchange does to the
+records, what it cannot do, and how its lost orientation information
+affects a spinor. We also derive tests for the stress carried by
+coherent matter and for finite-mass compact photons.}
+
+\subsection{A comparison does not automatically implement a geometric update}
+The spherical pointer of Section~\ref{sec:chords} uses
+four anticommuting Hermitian Clifford matrices,
+$\rho_n=(I+n\cdot\Gamma)/4$ for unit $n\in S^3$.
+With $d=n\cdot m$, the chord acceptance is $(1+d)/2$.
+Under the actual coherent partial-SWAP exchange
+$U=\sqrt{1-t}\,I+i\sqrt t\,S$, its first marginal is
+\[
+ (1-t)\rho_n+t\rho_m+i\sqrt{t(1-t)}[\rho_m,\rho_n].
+\]
+It has a bivector term as well as a vector, and eigenvalues
+$(1\pm R)/4$ each twice, where
+\[
+ 1-R^2=t(1-t)(1-d)(7-d)/4.
+\]
+It is full rank for distinct pointers and interior exchange
+strength. Thus a reversible exchange of the pair does not
+preserve the rank-two spherical pointer at either site.
+The result was checked through 640 actual 16-dimensional
+unitaries. \C{L807}
+
+For any one-copy deterministic Spin(4)-covariant channel,
+the output four-vector is affine in each input. The central
+rotation $-I$ excludes its constant and bilinear parts;
+covariance leaves $a n+b m$. If the channel must preserve
+the spherical-pointer manifold for every input, unit norm
+forces $ab=0$, $a^2+b^2=1$. Even without manifold
+preservation, a channel symmetric between inputs has
+$a=b$ and $|a|\leq1/2$ by testing $n=m$. Its fidelity to
+the geodesic midpoint pointer is at most
+\[
+ F_{\max}(d)=\tfrac12(1+\sqrt{(1+d)/2}).
+\]
+Equal random routing to one of the inputs attains this
+bound. The symmetric-projection heralding comparator has
+probability $(5+d)/8$ and radius $3\sqrt{2+2d}/(5+d)<1$
+for distinct inputs. Neither implements exact geodesic averaging.
+\C{L808}
+
+A stronger finite-copy no-go does not need covariance.
+For $n=e_1$, $m=e_1\cos\theta+e_2\sin\theta$,
+$0<\theta<\pi$, the first component of the desired unit
+midpoint is $\cos(\theta/2)$. From any fixed finite copies
+of each input, an arbitrary fixed quantum instrument gives
+an output expectation and a success probability that are
+trigonometric polynomials. Their ratio is rational in
+$z=e^{i\theta}$. If it equals the desired component on
+any open interval of nonzero success, its square is
+$(z+1)^2/(4z)$, which has a simple pole at zero.
+A rational square has only even pole orders.
+Thus no fixed finite-copy heralded instrument gives the
+exact midpoint universally on this interval. This is a
+normalization obstruction in the rank-two pointer encoding,
+not the global-phase ambiguity of unknown pure-state addition.
+\C{L809}
+
+Approximate classical tomography is possible but has a
+resource cost that grows near opposite pointers. Varying
+one input orthogonally to their span gives midpoint
+derivative norm $1/\|n+m\|$; fidelity monotonicity would
+require at least $1/\|n+m\|^2$ copies of that varied input
+for an exact deterministic transformation. Measuring the
+four separate observables on many copies and normalizing
+the estimated sum at the controller yields an approximate
+escape. At 2048 copies per input, the tested RMS direction
+error grows from $.08762$ to $.57128$ as angular distance
+from the antipode shrinks from $1.2$ to $.15$.
+Copies and classical control are supplied.
+\C{L810}
+
+\subsection{Fisher geometry supplies a stricter reciprocal exchange test}
+For one spherical comparison against $m$, the binary
+Fisher form for tangent $dn$ is exactly
+$(v_{nm}\cdot dn)^2$, where
+$v_{nm}=(m-(n\cdot m)n)/\sqrt{1-(n\cdot m)^2}$.
+It is the unit rank-one directional projector, and saturates
+the round pointer quantum Fisher metric along that direction.
+A normalized isotropic exchange schedule would require
+$\sum_j w_{ij}v_{ij}v_{ij}^{\mathsf T}=I_3$ at every
+vertex, with nonnegative rates. Reciprocity further requires
+$w_{ij}=w_{ji}$. At the regular 600-cell the twelve tangent
+directions give exact isotropy with weight $1/4$.
+\C{L811}
+
+Local positivity is not global reciprocity. In three
+numerically perturbed 600-cell hulls, each of all 120
+vertices admitted local nonnegative isotropy weights. Yet
+the joint reciprocal linear programs had minimum maximum
+coordinate errors $.000263386,.003629041,.021386446$.
+Positive dual lower-bound controls agree to within $4\,10^{-8}$.
+These are floating certificates, not interval-certified
+algebraic infeasibility. The zero feasibility condition
+is independent of tangent basis. The test concerns a
+proposed normalization of precision per exchange, not an
+assumed law of nature. A varying local mass or an anisotropic
+response could change it. \C{L812}
+
+\subsection{The exact ternary exchange and its limitations}
+A diagonal qutrit Clifford covariance condition gives
+$U=aI+bS$: the Clifford two-design commutant has just
+the symmetric and antisymmetric sectors. Requiring nontrivial
+projective order three fixes the partial-SWAP strength
+$t=3/4$ (two phase signs). Neither condition alone selects
+it. The spherical chord comparison gives that very value
+for order-three relative unit quaternions with dot product
+$-1/2$. In the actual 600-cell, these are 1200 links in
+400 equilateral great-circle triangles; all are four
+nearest-neighbor graph hops apart. The nearest-neighbor
+chord instead gives $(3-\sqrt5)/8$. The scalar chord does
+not distinguish inverse quaternion orientation. A reversal
+law using only that symmetric scalar cannot select the
+nontrivial oriented exchange phase. \C{L813}\C{L814}
+
+The order-three partial SWAP also fails the constant
+path-independent braid relation. In an equal-arm comparison
+of the two three-wire braid words, it gives nonzero
+average dark-port probability $1/48$ and maximum $9/256$.
+An additive spectral-parameter braid can restore consistency
+at the cost of retained labels. The primitive cannot be
+assumed to have all desirable algebraic properties for free.
+\C{L815}
+
+A supplied reusable ternary clock can generate the selected
+exchange without a new external angle for every step:
+$V=P_{\rm sym}\otimes X+P_{\rm anti}\otimes X^\dagger$,
+with $X$ the cyclic qutrit shift. In its Fourier branches
+the controlled gates are the identity or the two order-three
+partial SWAPs. For clock branch probabilities $p_\pm$ the
+retained-clock delayed transfer is
+\[
+ \lambda_m=\tfrac9{16}(p_++p_-)(1/4)^m,\quad
+ W_m=-\tfrac{3\sqrt3}{16}(p_+-p_-)(1/4)^m .
+\]
+The clock Fourier populations are conserved by this primitive; an unbiased clock cannot autonomously select a phase orientation.
+The direct exchange calibrates $\bar t=3(p_++p_-)/4$;
+the lag ratio is exactly $1/4$ rather than $1-\bar t$
+as in freshly reset clocks. At the unbiased clock,
+$\bar t=.5$ and the retained reference fidelity is $4/9$,
+instead of $1/3$ with reset. 130 density protocols and an
+actual 972-dimensional reversible autonomous head test
+verify these histories. Initial clock and head preparations
+and the local controlled interaction are supplied. No
+absolute physical tick or non-QED effect is inferred.
+\C{L816}
+
+\subsection{Oriented reference modular records reconstruct stress operators}
+The entropy counterexample of Section~\ref{sec:discriminators}
+extends even to relative entropy. In a time-reversal-invariant
+reference harmonic vacuum or Gibbs state, every spatial
+entropy, relative entropy to the reference, and reference
+modular energy is equal for a state and its time reverse.
+Momentum changes sign. Thus even the full family of scalar
+relative records on one foliation cannot determine oriented
+matter current. \C{L817}
+
+But there is an exact constructive repair. On a calibrated
+translation-invariant harmonic lattice, let one-site modular
+Hamiltonian be $(a q_i^2+b p_i^2)/2$, and pair cross
+coefficients be $a_o q_iq_j+b_o p_i p_j$.
+The oriented modular commutator $[K_i-K_j,K_{ij}]/i$
+equals a difference of on-site dilation terms plus
+$(a b_o+b a_o)(q_i p_j-q_j p_i)$.
+Summing along an oriented periodic axis cancels the
+on-site terms and yields exactly $-2(a b_o+b a_o)$ times
+the conserved central-difference momentum. This is a
+coherent reference-operator observable, not a scalar
+entropy formula. \C{L818}
+
+More generally, rescale to local canonical pairs $Q_i,P_i$
+so the one-site modular generates rotations.
+Repeated commutators isolate the two edge bilinears from
+the pair modular Hamiltonian whenever its rescaled cross
+coefficients $A,B$ satisfy $A^2\ne B^2$. Onsite
+commutators recover squares, and brackets along any connected
+path generate nonedge bilinears. All $N(2N+1)$ canonical
+quadratics are recovered, i.e. the full real
+$\mathfrak{sp}(2N,\mathbb R)$ Lie algebra.
+Twelve direct algebra tests yield ranks 55,105,171 on
+5,7,9 sites. On thirty 1D--3D vacuum and thermal controls,
+up to 343 sites, the exact operator energy and momentum
+continuity equations with explicit nearest-range fluxes
+are verified. This supplies the desired oriented current
+algebra with a single calibrated reference; it is not yet
+the spacetime hypersurface-deformation algebra or Einstein
+constraint closure. \C{L819}\C{L820}
+
+\subsection{A geometric record channel with a Pascal spectrum}
+There is a different quantum update that does preserve spinor
+information in the moving pointer fiber if its measurement
+record is kept. The rank-half Clifford projectors satisfy
+$P_xP_yP_x=aP_x$, $a=(1+x\cdot y)/2$.
+Either projection result, with the failed branch mapped by
+chirality, is an exact isometry on the input spinor fiber;
+their relative gate is a traceless $SU(2)$ half-turn
+about the tangent direction. Forgetting the outcome
+dephases with contraction $\cos\ell$ for chord angle $\ell$.
+For independent isotropic tangent steps on $S^3$ the
+averaged spin contraction after $N$ steps is
+$[(1+2\cos\ell)/3]^N$, while position correlation is
+$\cos^N\ell$. Their Brownian decay-exponent ratio is $2/3$.
+Exact delayed all-payload classical correction of a generic
+known continuously random axis path must distinguish $2^N$
+projective errors. Its binary outcome entropy grows as
+$(3\tau/2)\log_2(1/\ell^2)+O(1)$ under
+$N=6\tau/\ell^2$. Active or coherent feedback need not
+have this same storage cost. \C{L821}\C{L822}
+
+The construction generalizes to odd sphere dimension
+$d=2m-1$. The tangent Clifford products on the rank
+$2^{m-1}$ fiber have projective labels
+$\mathbb F_2^d/\langle 11\cdots1\rangle$.
+The isotropic erased-record channel is exactly a folded-cube
+lazy random-walk representation. Reindexed by even $r$,
+its multiplier is
+\[
+ 1-(1-\cos\ell)r/d,\qquad
+ r\in\{0,2,\ldots,d-1\},\quad \text{multiplicity }\binom dr .
+\]
+In Brownian scaling $\tau=N\ell^2/(2d)$, the entanglement
+fidelity is the even-parity Pascal partition
+\[
+ F_e(\tau)=2^{-d}\big[(1+e^{-\tau})^d+(1-e^{-\tau})^d\big].
+\]
+For row seven the actual coherence-sector multiplicities
+are $1,21,35,7$ at rates $0,2,4,6$.
+Direct matrix and folded-cube checks for $d=3,5,7,9$
+verify this. This is an operative appearance of Pascal
+coefficients, not a claim equating them to polyhedral
+face counts or physical families. \C{L823}
+
+Chirality-tagged interference supplies a complementary
+four-point orientation observable:
+\[
+\operatorname{Tr}(\Gamma_5P_4P_3P_2P_1)/4=\det[x_i]/16.
+\]
+This uses the specified Clifford orientation.
+Reflection reverses it even when untagged comparison
+traces agree. A normalized positive barycentric insertion
+has each child determinant proportional to the parent
+with a positive coefficient. All 600 spherical cells,
+100 random tetrahedra and 2800 child formulas were tested.
+This certifies orientation, not an equality with Regge
+volume or an autonomous birth law. \C{L824}
+
+\subsection{Protected finite frames and autonomous gauge response}
+The five-qubit distance-three code exactly intertwines
+the binary tetrahedral subgroup $2T\subset SU(2)$ through
+the fivefold transversal action; all 24 elements were
+verified. But the uniform cyclic-axis continuous rotation
+has code survival
+$1-5z(4z-3)^2/9$, $z=\sin^2(\theta/2)$.
+At halfway to its order-three rotation, only $4/9$
+survives. Any less-than-three-body spin generator has
+scalar protected projection. This makes a finite gauge
+frame exactly error protected but does not supply protected
+continuous autonomous $SU(2)$. Concatenating to $[[5^\ell,1,3^\ell]]$ retains exact discrete covariance. At the halfway rotation, survival becomes $(4/9)^{(5^\ell-1)/4}$, so increased protection worsens the uncorrected continuous interpolation. \C{L825}
+
+Orientation can also appear in a time-independent walk
+rather than an externally applied sequence of phase tags.
+Three isolated petals at an articulation cannot distinguish
+the opposite quaternion orientations in their scalar
+root return. On a $K_4$ with overlapping cycles the fifth
+return moment differs by 12; adding a known static onsite
+reference $\epsilon$ exposes a population contrast
+$2\epsilon t^6/15$ to leading order. The reference,
+orientation and geometry are supplied. \C{L826}
+
+An actual finite $2T$ gauge-invariant two-vertex two-link
+Hamiltonian includes quantum electric transitions and
+fundamental doublet matter. The full Hilbert dimension is
+4608 and the Gauss-invariant sector exactly 24 by the
+finite-group projection. Electric and transport generators
+do not commute in that sector. With moving rather than
+frozen links, the Wilson observable changes from $.67758$
+to $.76896$ at the tested time three, while energy
+and Gauss constraints are preserved. The central
+$-I$ forbids a single uncompensated fundamental on a
+closed graph; the neutral pair is explicitly included.
+This is a reciprocal autonomous finite gauge model,
+not a continuum non-Abelian gauge theory. \C{L827}
+
+\subsection{Single-copy free refinement and its gauge-winding obstruction}
+The prior sphere regulator doubled the spectrum to obtain
+a shrinking-range limit. A new single-copy mathematical
+repair permits a growing-degree scalar wall. With the
+previous commuting Dirac and Wilson operators $D_p,W_p$,
+let $w_l$ be the Wilson eigenvalues, choose
+$L=\lfloor p^{1/8}\rfloor$ and $T=\sqrt{w_Lw_{L+1}}$.
+The scalar positive repair $(W_p/T)^m$, with
+$m=\lceil6\log(p+3)/\log(w_{L+1}/w_L)\rceil$,
+is at most $(p+3)^{-3}$ on low edges and at least
+$(p+3)^3$ on high edges. The large positive wall lifts
+all ultraviolet pollution and joint-null modes while
+leaving every fixed low signed multiplet. By cutting the
+original kernel sufficiently accurately at shrinking
+range and using the power telescoping norm bound,
+the repaired physical interaction range is
+$O(p^{-5/16}\log^2 p)\to0$. This is costly: its norm
+grows superpolynomially and does not have a bounded
+primitive coupling or a controlled causal speed.
+It does not show a realistic single chiral particle.
+\C{L828}\C{L829}
+
+The free repair also fails a crucial gauge check.
+Add fundamental isospin and interpolate between the
+repaired operator and its winding-one pure-gauge conjugate.
+The constant spin-isospin singlet is an exact eigenbranch
+$E(s)=3/2-3s$. Finite gauge-equivalent endpoints have
+the same number of negative levels, so its downward
+crossing requires compensating upward crossing elsewhere.
+The intended continuum operator
+$3/2+2\sigma\cdot J+s\sigma\cdot\tau$ has precisely
+one downward crossing: for orbital $j>0$ its two-copy
+total-$j$ block determinant is
+$-3(s-1/2)^2-4j(j+1)<0$ and the other sectors keep
+their signs. Thus uniform one-copy agreement cannot
+hold over this winding path. Actual 512- and 1200-mode
+matrices and 221 continuum angular spectra verify the
+comparator. This is a single fundamental Weyl
+fermion-number spectral-flow obstruction, not a general
+anomaly-free no-go or a derivation of the $\pi_4$ Witten
+global gauge anomaly. \C{L830}
+
+\subsection{A fixed-finite-mass compact Ward criterion for a visible photon}
+In the genuine compact neutral dielectric Hamiltonian
+of Section~\ref{sec:discriminators}, including all compact
+flux sectors, take a singular curl pair $Cf=\sqrt\lambda b$,
+and define $E_f=f\cdot E$, $B_b=b\cdot\sin(CA)$.
+The exact commutator
+$[H,E_f]=iK\sqrt\lambda B_b$ implies the spectral
+sum rule
+\[
+ S_B(i\nu)=\bar c/K-\frac{\nu^2}{K^2\lambda}\chi_E(i\nu),
+ \qquad \bar c=\sum_p|b_p|^2\langle\cos(CA)_p\rangle .
+\]
+Moreover $(\Omega_L^2-\Delta^2)X_f=(g/\epsilon)E_f$
+on every transition of energy $\Delta$. At soft energy
+the physical field is correspondingly $E_f/\epsilon_{\rm eff}$,
+including neutral polarization. No expansion of the compact
+sine or monopole exclusion is used. A positive finite
+scaled-frequency electric susceptibility as $\nu\sim\sqrt\lambda$
+forces visible soft magnetic spectral weight, whereas
+a fixed magnetic gap forces the response to vanish with
+$\lambda$. \C{L831}
+
+There is a nonperturbative finite-volume bound at arbitrary
+fixed finite matter mass. Integrating the neutral oscillator
+in the compact winding-path partition sum yields a positive
+Gaussian factor; the remaining constant transverse twist
+is only a phase. The free-energy difference is nonnegative
+and bounded above by $\|\theta\|^2/(2\epsilon_{\rm eff})$.
+Curvature of the twist free energy gives
+$0\le\chi_E(0)\le\epsilon_{\rm eff}$.
+A sharp acoustic magnetic pole of unit normalized static
+weight must therefore obey
+$v^2\ge K\bar c/\epsilon_{\rm eff}$
+in the infrared (with a positive limit of $\bar c$).
+There is also a charge-energy decomposition into an exact
+Coulomb lower bound plus a potentially confining transverse
+twist remainder. Actual compact square calculations at positive
+finite couplings verify fifty frequency comparisons and
+forty twists; for $K=1.8,6,20$ the ratios
+$\chi_E(0)/\epsilon_{\rm eff}$ are $.878688,.998633,.999999803$.
+No fixed-coupling volume-uniform infrared lower bound is
+yet proved. This is a substantially sharper compact photon
+test than the old perimeter or rare-monopole diagnostics.
+\C{L832}\C{L833}
+
+The same positive path integral works for an arbitrary real
+periodic imaginary-time electric source $h(t)$: completing the
+rotor square and integrating the Gaussian oscillator yields the
+factor $\exp[(h,(\epsilon+g^2(-\partial_t^2+\Omega^2)^{-1})h)/2]$
+and an additional unit phase on each lifted compact gauge path.
+The triangle bound gives the stronger frequency-dependent inequality
+\[
+ \chi_E(i\nu)\leq\epsilon+\frac{g^2}{\Omega^2+\nu^2}.
+\]
+The oscillator spectral identities also give
+$\chi_{XE}=(g/\epsilon)\chi_E/(\Omega_L^2+\nu^2)$ and
+\[
+ \chi_{XX}=\frac{1}{\Omega_L^2+\nu^2}
+ +\frac{(g/\epsilon)^2\chi_E}{(\Omega_L^2+\nu^2)^2}.
+\]
+Thus the conditional neutral susceptibility obtained by subtracting
+the electric-correlated contribution is exactly the bare shifted
+oscillator response. Fifty frequency tests verify these
+identities and the bound. This supplies paired dynamical matter
+and field response at fixed finite parameters; it is an upper
+bound, not the missing transverse susceptibility lower bound.
+\C{L834}
