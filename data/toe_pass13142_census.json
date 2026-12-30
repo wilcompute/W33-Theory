@@ -1,0 +1,78 @@
+{
+ "counts": {
+  "K2 p6=0.3 closed": 1280,
+  "K2 p6=0.3 ragged": 13714,
+  "K3 p6=0.3 closed": 2,
+  "K3 p6=0.3 fast": 19,
+  "K3 p6=0.3 flat": 2,
+  "K3 p6=0.3 ragged": 137,
+  "K4 p6=0.3 closed": 3,
+  "K4 p6=0.3 fast": 7,
+  "K4 p6=0.3 ragged": 29,
+  "K5 p6=0.1 closed": 86,
+  "K5 p6=0.1 fast": 23,
+  "K5 p6=0.1 ragged": 45,
+  "K5 p6=0.3 closed": 14,
+  "K5 p6=0.3 fast": 11,
+  "K5 p6=0.3 flat": 4,
+  "K5 p6=0.3 ragged": 102,
+  "K5 p6=0.6 closed": 8,
+  "K5 p6=0.6 fast": 10,
+  "K5 p6=0.6 flat": 1,
+  "K5 p6=0.6 ragged": 819,
+  "K6 p6=0.3 closed": 13,
+  "K6 p6=0.3 fast": 14,
+  "K6 p6=0.3 flat": 3,
+  "K6 p6=0.3 ragged": 129,
+  "K8 p6=0.3 closed": 12,
+  "K8 p6=0.3 fast": 7,
+  "K8 p6=0.3 ragged": 71
+ },
+ "total_K3up": {
+  "ragged": 1332,
+  "fast": 91,
+  "closed": 138,
+  "flat": 10
+ },
+ "by_rules": {
+  "15-29 closed": 89,
+  "15-29 fast": 35,
+  "15-29 flat": 2,
+  "15-29 ragged": 305,
+  "30+ closed": 36,
+  "30+ fast": 4,
+  "30+ ragged": 105,
+  "<15 closed": 13,
+  "<15 fast": 52,
+  "<15 flat": 8,
+  "<15 ragged": 922
+ },
+ "fewest_rules": {
+  "ragged": 1,
+  "fast": 10,
+  "closed": 1,
+  "flat": 12
+ },
+ "radius": {
+  "ragged": [
+   0,
+   0.18093093093093093,
+   3
+  ],
+  "fast": [
+   1,
+   3.1758241758241756,
+   5
+  ],
+  "closed": [
+   0,
+   0.0,
+   0
+  ],
+  "flat": [
+   12,
+   17.2,
+   19
+  ]
+ }
+}

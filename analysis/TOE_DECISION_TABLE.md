@@ -288,6 +288,8 @@
 | Confirmed waves; massive fermions; learning from dice; static page law; wall (13127) | Split-half confirmation cuts SJ surplus 119->2.8 in 1+1 (still grows; 3+1 untestable at N=1600). Mass energy weight 3/2 (Speranza Delta=3). Dice-born worlds learn 8/8 vs 0/8. Page law injective (8.1M states), fixed order 4/4. CORRECTS 13126: inherited wall holds 62-65% at error 1e-5. |
 | Does the balance rule fix the Higgs curvature coupling? (13128) | yes: xi=1/6 only |
 | Do the record-distance and balance routes to gravity agree? (13129) | yes: one theory, two metrics |
+| Why flat and not saddle? (13142) | not by rule length (census 10 flat : 91 fast); only selection: depth and far forces |
+| Does light push electrons on the floor? (13142) | yes, local phase choice; coupling strength is input |
 | Can short rules make a large round universe? (13141) | no: families <= 14400 x rules; flat 12 rules; escapes: axis, chance, counting, growing memory |
 | Why one speed? (13141) | Abelian-group mixing with an arrow; which group is open |
 | What are the other invented spaces? (13140) | closed three-spheres with 600-cell symmetry (5880, 6600, 12360 texts); one runaway |

@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13142:** CORRECTION: the 13141 search filtered out saddles; fair census 138 closed / 91 fast / 10 flat, so dice do not prefer flat. Flat worlds are deeper and carry 1/r. Light (phase per pair) attracts/repels simplex-wave lumps, balanced, 81-85% of static estimate. Chance worlds are large but not round. Gaps fly as waves; zero-cost removal in the Z space. Only Abelian clocks give one speed; the three lepton flavours are not the kinds.
+
 **Pass 13141:** THEOREM: round closed universe from letter rules has families <= 14400 x rules (flat: 12 rules, any size). Zoo: closed 120,125,148,168,194,226,268,406,5880,6600,12360; 4 flat; 2 hyperbolic. Notes 1,4,9,16,25,36 exact; 49-text Poincare dodecahedral space. Heavy texts+families leave Maxwell light. Abelian-group mixing with an arrow gives one speed. Gaps wander with births and deaths; extra text min 4, not 11.
 
 **Pass 13140:** random 4-5 letter rules also give CLOSED universes, three-spheres of 5880/6600/12360 texts, each with symmetry order exactly 14400 (600-cell, H4); wrong relations heal, an extra text settles at 11 in A15 and Z; d+d* on simplices of A15 gives Landau zero modes and Dirac levels; equal shares give one speed; nameless marks give Planck.
