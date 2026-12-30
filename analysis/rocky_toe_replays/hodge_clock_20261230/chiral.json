@@ -1,0 +1,181 @@
+{
+  "local_atom": {
+    "terms": 36,
+    "states": 65536,
+    "nonzero_matrix_entries": 294912,
+    "components": 7825,
+    "max_component": 214,
+    "spin_weak_generator_tests": 6,
+    "exact_integer_inertia_counts": [
+      1,
+      1
+    ],
+    "minimum_exact_dominance_margins": [
+      166150583746,
+      1446769988638
+    ],
+    "max_arithmetic_bound": 41251493010110556,
+    "certified_gap_lower_bound": 0.8,
+    "ground": -5.8878405775519,
+    "first_excited": -4.949619267265367,
+    "gap": 0.9382213102865329,
+    "ground_component_size": 214,
+    "ground_charge": 0,
+    "ground_parity": 1,
+    "occupations": [
+      0.5000000000000006,
+      0.5000000000000006,
+      0.5000000000000003,
+      0.5000000000000004,
+      0.5000000000000003,
+      0.5000000000000003,
+      0.5000000000000006,
+      0.5000000000000006,
+      0.5000000000000004,
+      0.5000000000000004,
+      0.5000000000000006,
+      0.5000000000000004,
+      0.5000000000000006,
+      0.5000000000000004,
+      0.5000000000000004,
+      0.5000000000000004
+    ],
+    "one_excitation_hopping_matrix_element_magnitude": 0.5,
+    "crossing_amplitude": 1
+  },
+  "projection": [
+    {
+      "layers": 4,
+      "volume": 40,
+      "quartic_projection": 0.014173010380622832,
+      "pair_projection": 0.7529411764705882,
+      "one_remote_ratio": 0.125,
+      "four_remote_ratio": 0.000244140625
+    },
+    {
+      "layers": 4,
+      "volume": 364,
+      "quartic_projection": 0.001557473668200312,
+      "pair_projection": 0.7529411764705882,
+      "one_remote_ratio": 0.125,
+      "four_remote_ratio": 0.000244140625
+    },
+    {
+      "layers": 4,
+      "volume": 3280,
+      "quartic_projection": 0.0001728415900075956,
+      "pair_projection": 0.7529411764705882,
+      "one_remote_ratio": 0.12499999999999999,
+      "four_remote_ratio": 0.000244140625
+    },
+    {
+      "layers": 8,
+      "volume": 40,
+      "quartic_projection": 0.014062929163265129,
+      "pair_projection": 0.7500114442664226,
+      "one_remote_ratio": 0.0078125,
+      "four_remote_ratio": 3.725290298461914e-09
+    },
+    {
+      "layers": 8,
+      "volume": 364,
+      "quartic_projection": 0.0015453768311280368,
+      "pair_projection": 0.7500114442664226,
+      "one_remote_ratio": 0.0078125,
+      "four_remote_ratio": 3.725290298461914e-09
+    },
+    {
+      "layers": 8,
+      "volume": 3280,
+      "quartic_projection": 0.0001714991361373796,
+      "pair_projection": 0.7500114442664226,
+      "one_remote_ratio": 0.0078125,
+      "four_remote_ratio": 3.725290298461914e-09
+    },
+    {
+      "layers": 16,
+      "volume": 40,
+      "quartic_projection": 0.014062500006548349,
+      "pair_projection": 0.7500000001746228,
+      "one_remote_ratio": 3.0517578125e-05,
+      "four_remote_ratio": 8.673617379884035e-19
+    },
+    {
+      "layers": 16,
+      "volume": 364,
+      "quartic_projection": 0.00154532967104927,
+      "pair_projection": 0.7500000001746228,
+      "one_remote_ratio": 3.051757812500001e-05,
+      "four_remote_ratio": 8.673617379884035e-19
+    },
+    {
+      "layers": 16,
+      "volume": 3280,
+      "quartic_projection": 0.00017149390251888238,
+      "pair_projection": 0.7500000001746228,
+      "one_remote_ratio": 3.0517578125e-05,
+      "four_remote_ratio": 8.673617379884035e-19
+    },
+    {
+      "layers": 32,
+      "volume": 40,
+      "quartic_projection": 0.014062499999999995,
+      "pair_projection": 0.7500000000000001,
+      "one_remote_ratio": 4.656612873077394e-10,
+      "four_remote_ratio": 4.70197740328915e-38
+    },
+    {
+      "layers": 32,
+      "volume": 364,
+      "quartic_projection": 0.0015453296703296716,
+      "pair_projection": 0.7500000000000001,
+      "one_remote_ratio": 4.656612873077393e-10,
+      "four_remote_ratio": 4.70197740328915e-38
+    },
+    {
+      "layers": 32,
+      "volume": 3280,
+      "quartic_projection": 0.00017149390243902443,
+      "pair_projection": 0.7500000000000001,
+      "one_remote_ratio": 4.656612873077394e-10,
+      "four_remote_ratio": 4.70197740328915e-38
+    }
+  ],
+  "pair_graph": {
+    "pair_gap": 1.0,
+    "pair_ground": -4.0,
+    "bounded_degree_graph": [
+      {
+        "degree": 2,
+        "hop": 0.001,
+        "link_gap": 0.9,
+        "certified_gap": 0.752
+      },
+      {
+        "degree": 4,
+        "hop": 0.001,
+        "link_gap": 0.9,
+        "certified_gap": 0.7040000000000001
+      },
+      {
+        "degree": 6,
+        "hop": 0.001,
+        "link_gap": 0.9,
+        "certified_gap": 0.656
+      },
+      {
+        "degree": 8,
+        "hop": 0.001,
+        "link_gap": 0.9,
+        "certified_gap": 0.6080000000000001
+      },
+      {
+        "degree": 12,
+        "hop": 0.001,
+        "link_gap": 0.9,
+        "certified_gap": 0.512
+      }
+    ]
+  }
+}
+

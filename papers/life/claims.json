@@ -6263,5 +6263,145 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/winner_exchange_20261230/finite.json",
   "kill": "relative residual above tolerance"
+ },
+ {
+  "id": "L896",
+  "claim": "Binary simplex cell census and twisted character acyclicity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/hodge_dimension.py",
+  "kill": "ordered-partition count or chain contraction fails"
+ },
+ {
+  "id": "L897",
+  "claim": "Harmonic determinant Gram identity in arbitrary dimension",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/hodge_dimension.py",
+  "kill": "minor Gram or harmonic proof fails"
+ },
+ {
+  "id": "L898",
+  "claim": "Pascal acoustic multiplicities and all-degree cone normalization",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/hodge_dimension.py",
+  "kill": "projected Stokes or singular slope fails"
+ },
+ {
+  "id": "L899",
+  "claim": "Full native Hodge complex removes nonharmonic flat bands",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/hodge.py",
+  "kill": "chain identity or twisted acyclicity fails"
+ },
+ {
+  "id": "L900",
+  "claim": "Local reversible Hodge shears conserve modified energy and both Maxwell constraints",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/hodge.py",
+  "kill": "quadratic preservation or chain identity fails"
+ },
+ {
+  "id": "L901",
+  "claim": "Anisotropic face reweighting splits the common transverse cone without changing scalar graph",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/hodge_dimension.py",
+  "kill": "weighted transverse slope ratio fails"
+ },
+ {
+  "id": "L902",
+  "claim": "Parity-even pair controls generate exact two su5 algebras on Spin4 singlets",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/orientation.py",
+  "kill": "integer projector or modular Lie rank fails"
+ },
+ {
+  "id": "L903",
+  "claim": "Compiled local orientation preparation and sign-clock write",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/orientation.py",
+  "kill": "joint target record fidelity fails"
+ },
+ {
+  "id": "L904",
+  "claim": "Independent Clifford pointers have immutable singlet probability 5/128 under scalar exchange",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/orientation.py",
+  "kill": "locally even projector or parity control fails"
+ },
+ {
+  "id": "L905",
+  "claim": "Covariant mixed record wave splits scalar and three tangent copies with hidden holonomy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/geometry.py",
+  "kill": "transport decomposition or active loop witness fails"
+ },
+ {
+  "id": "L906",
+  "claim": "Polar coordinate-gradient connection identity has trace-fixed Ricci comparator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/geometry.py",
+  "kill": "polar balance or tangent trace fails"
+ },
+ {
+  "id": "L907",
+  "claim": "Supplied dilaton gravity and material first-class algebra force common cone even on shell",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/gravity.py",
+  "kill": "cross brackets or on-shell example fails"
+ },
+ {
+  "id": "L908",
+  "claim": "Moving matter and metric constrained evolution verifies curvature in smooth comparator",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/gravity.py",
+  "kill": "constraint or metric curvature residual fails"
+ },
+ {
+  "id": "L909",
+  "claim": "Bounded-range contractible-loop log-density obstructs infrared Fisher photon scaling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/photon.py",
+  "kill": "periodic integration by parts or loop derivative bound fails"
+ },
+ {
+  "id": "L910",
+  "claim": "Summable dyadic compact loop trial has rigorous linear Fisher lower bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/photon.py",
+  "kill": "positive character or dyadic estimate fails"
+ },
+ {
+  "id": "L911",
+  "claim": "Local Gaussian history extension crossover gives tanh depth law",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/photon.py",
+  "kill": "Möbius recursion limit fails"
+ },
+ {
+  "id": "L912",
+  "claim": "Local invariant QQQL atom has exact neutral unique ground and strict gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/chiral.py",
+  "kill": "integer congruence inertia fails"
+ },
+ {
+  "id": "L913",
+  "claim": "Projected gauge network retains uniform gap; isolated crossing quartic scales inversely with volume",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/chiral.py",
+  "kill": "relative form or normalization bound fails"
+ },
+ {
+  "id": "L914",
+  "claim": "Sharp occupation-dephased joint channel bound for a single excitation in independent arms",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/extra.py",
+  "kill": "branch instrument bound or attained channel fails"
+ },
+ {
+  "id": "L915",
+  "claim": "Serial transfer uses full preload dimension while coherent parallel fidelity remains bounded",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/hodge_clock_20261230/extra.py",
+  "kill": "coherent Cauchy or serial isometry fails"
  }
 ]

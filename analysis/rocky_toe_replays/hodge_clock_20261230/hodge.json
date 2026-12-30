@@ -1,0 +1,79 @@
+{
+  "types": [
+    1,
+    7,
+    12,
+    6
+  ],
+  "symbolic": [
+    {
+      "degree": 1,
+      "rank_at_0": 0,
+      "acoustic_multiplicity": 1,
+      "squared_speed_ratio": "1/1"
+    },
+    {
+      "degree": 2,
+      "rank_at_0": 4,
+      "acoustic_multiplicity": 2,
+      "squared_speed_ratio": "1/8"
+    },
+    {
+      "degree": 3,
+      "rank_at_0": 5,
+      "acoustic_multiplicity": 1,
+      "squared_speed_ratio": "1/24"
+    }
+  ],
+  "zero_q_betti": [
+    1,
+    3,
+    3,
+    1
+  ],
+  "generic_hodge_nullity": 0,
+  "generic_graph_nullity": 6,
+  "zero_q_hodge_nullity": 8,
+  "max_norm_bounds": [
+    5.291502622129181,
+    12.0,
+    13.856406460551018
+  ],
+  "tau": 0.05,
+  "random_momenta": 101,
+  "max_residuals": {
+    "chain_identity": 1.4064177873321946e-14,
+    "hodge_block": 4.741443839811676e-14,
+    "energy": 6.554309861203e-16,
+    "inverse": 4.8614293941014475e-16,
+    "phase_mapping": 2.1094237467877974e-15,
+    "gauss_and_bianchi": 2.5001569442724194e-14
+  },
+  "cone_refinement": [
+    {
+      "q_norm": 0.25,
+      "max_cone_error": 0.009400117712994982,
+      "max_branch_mismatch": 0.007842757445194248
+    },
+    {
+      "q_norm": 0.125,
+      "max_cone_error": 0.0023583351518099427,
+      "max_branch_mismatch": 0.0019550134496022498
+    },
+    {
+      "q_norm": 0.0625,
+      "max_cone_error": 0.0005901041936742235,
+      "max_branch_mismatch": 0.000488399236810988
+    },
+    {
+      "q_norm": 0.03125,
+      "max_cone_error": 0.00014755859408366323,
+      "max_branch_mismatch": 0.00012207768603023084
+    },
+    {
+      "q_norm": 0.015625,
+      "max_cone_error": 3.689168294240819e-05,
+      "max_branch_mismatch": 3.051803896125804e-05
+    }
+  ]
+}

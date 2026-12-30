@@ -1,0 +1,304 @@
+\section{Pascal wave degrees, local orientation and dynamical constraints}\label{sec:hodgeclock}
+\emph{In plain words: comparison geometry can support waves in several
+different kinds of record. The number of low-frequency waves follows
+Pascal's triangle, but a common signal cone requires a particular
+relative normalization. Local exchange can also prepare an oriented
+collective record, while a closed gravitational constraint algebra
+can force matter and geometry to share a signal cone. These are
+precise, separately tested comparators, not a unified physical law.}
+
+\subsection{The all-dimensional binary simplex spectrum}
+On the periodic Freudenthal triangulation, a $k$-simplex type
+is a sequence of $k$ nonempty disjoint coordinate subsets, with
+unused directions allowed. Vertices are cumulative sums of their
+indicator vectors. The number of types is
+$k!\left\{\begin{smallmatrix}d+1\\k+1\end{smallmatrix}\right\}$
+(the Stirling number of the second kind); the first examples are
+$(1,7,12,6)$ in $d=3$ and $(1,15,50,60,24)$ in $d=4$.
+The boundary symbols $B_k(q)$ have alternating face-deletion
+signs and the phase of each face's origin translation.
+The exact identities $B_kB_{k+1}=0$ hold. At $q=0$ the Betti
+numbers are $\binom dk$. At any nontrivial character the complex
+is acyclic: translation by a coordinate vector is chain homotopic
+to identity on the universal cover, while its difference from
+identity on the character complex is invertible if its phase is
+not one. \C{L896}
+
+Here is an exact normalization for the low-frequency sectors.
+For each increasing $k$-subset $I$, let $G_k(\sigma,I)$ be
+the determinant of the step vectors of simplex $\sigma$ restricted
+to $I$. Write $H=I_d+\mathbf1\mathbf1^T$ and let $H^{[k]}$
+be its matrix of $k$-minors. Then
+\[
+ G_k^T G_k=k!(k+1)^{d-k-1}H^{[k]}.
+\]
+Indeed the diagonal counts the assignments of $k$ distinct
+step labels to the selected coordinates, with all other coordinates
+free. Subsets differing in one coordinate require those two
+coordinates to share a step label; subsets differing in at least
+two give pairwise cancellation. The corresponding minors are
+$k+1,\pm1,0$, respectively. The columns are cocycles by the alternating
+simplex determinant identity and cycles because inserting a vertex
+before or after the simplex cancels, while splitting an interior
+step into two cancels under reversal of the split. Thus they form
+a harmonic basis, with independent columns counted by the Betti
+numbers. The verifier checks integer Gram and cycle identities
+through $d=5$. \C{L897}
+
+To obtain the acoustic symbol, integrate a constant
+alternating form times $e^{iq\cdot x}$ over the oriented
+simplices. Stokes' identity, differentiated at $q=0$ and projected
+to harmonic cochains, induces alternating multiplication by
+$q$ with factor $1/k$ in the determinant coordinates. Derivatives
+of the cochain basis in the image of $B_k(0)^*$ disappear in
+that projection. Orthogonalization in the minor metric gives
+rank $\binom{d-1}{k-1}$ and equal nonzero singular slopes.
+Combining the two adjacent Gram factors yields
+\[
+ \sigma_k(q)^2=r_{d,k}\,q^T S_d q+o(|q|^2),\qquad
+ S_d=2^{d-2}H,
+\]
+\[
+ r_{d,k}=\frac{(k+1)^{d-k-1}}
+ {2^{d-2}k^{d-k+1}},\qquad
+ \text{multiplicity}=\binom{d-1}{k-1}.
+\]
+The acoustic count in all degrees is $2^{d-1}$.
+Here $d=3$ has multiplicities $(1,2,1)$ and coefficients
+$(1,1/8,1/24)$; $d=5$ has multiplicities $(1,4,6,4,1)$
+and coefficients $(1,9/128,1/54,1/128,1/240)$.
+Thus the Pascal pattern arises from operator content and
+not just polyhedron counts. It does not imply that all form
+degrees describe observed particles. \C{L898}
+
+\subsection{One calibrated tick and two exact Gauss constraints}
+Multiplying each $B_k$ by $r_{d,k}^{-1/2}$ gives the common
+leading cone. In $d=3$, write the normalized boundaries
+as $a,b,c$ and define the even/odd matrix
+$C=\left(\begin{smallmatrix}a&0\\b^*&c\end{smallmatrix}\right)$.
+The Hermitian Hodge matrix has off-diagonal block $C$ and its
+square is degree-diagonal by the chain identities. At nonzero
+momentum it has no kernel, in contrast to the graph truncation's
+six flat branches per momentum. At zero momentum the eight
+harmonic states remain. Higher cells are supplied; this does
+not derive them from the scalar transition probabilities. \C{L899}
+
+An exactly local reversible update is
+$x'=x+\tau Cy$, $y'=y-\tau C^*x'$.
+It preserves the quadratic form
+$\|x\|^2+\|y\|^2+\tau\operatorname{Re}\langle x,Cy\rangle$,
+positive for $\tau\|C\|<2$. Each singular value $\sigma$ gives
+$\cos\theta=1-\tau^2\sigma^2/2$, the same spectral map as
+the scalar reflection wave. The finite-range shears are not
+Euclidean-unitary; in the supplied noncompact bosonic Maxwell
+representation the separate commuting electric and magnetic
+quadratic exponentials realize the corresponding Heisenberg
+update. Restrict to electric edges $E$ and magnetic faces $B$,
+with $E'=E+\tau bB$, $B'=B-\tau b^*E'$:
+$aE$ and $c^*B$ are both exactly conserved. The transverse
+sector has two acoustic and four optical branches at nonzero
+momentum, not four acoustic photon polarizations. All 101
+symbol tests passed, with residuals below $5\,10^{-14}$.
+Refinement reduces common-cone relative error from $0.00940$
+to $0.0000369$ on the tested directions. \C{L900}
+
+The shared cone is not forced by the graph or the chain identity.
+A doubled weight on one face type, compensated inversely in the
+top boundary, retains the exact complex and the scalar graph.
+On direction $(1,2,3)$ the two squared transverse slopes split
+in ratio $1.19125$. No common time rescaling repairs that
+anisotropy. Shared-cone normalization is a consistency condition,
+not yet native dynamics. The construction extends the established
+Yee and finite-element exterior-calculus methods to this record
+comparator; see \url{https://arxiv.org/abs/0906.4325}. \C{L901}
+
+\subsection{A local exchange path to collective orientation}
+The four-pointer Spin(4) singlet space has dimension ten, split
+equally by parity. The six scalar pair controls
+$C_{ij}=\sum_a\Gamma_a^{(i)}\Gamma_a^{(j)}$ generate exactly
+$\mathfrak{su}(5)\oplus\mathfrak{su}(5)$ on that space:
+the Casimir spectral projector is rational, and bracket rank
+48 over both primes 257 and 509 gives the exact real lower bound;
+parity and tracelessness give the upper bound. The maximal
+orientation subspace of $A^2$ has rank four and eigenvalue 192.
+The native pair control can prepare extremal correlated
+orientation starting from two cooled pair singlets. Conjugating
+the local chirality into the selected two-state subspace permits
+a parity-even two-body clock coupling; uncompute the conjugation.
+A 145-pulse supplied sequence has correct joint record
+probability $0.9999999999999716$ in the ideal calculation.
+No explicit four-pointer sign interaction is required for this
+controlled protocol. Conditioning yields opposite signs with
+equal probability. A mixture over the two extremal branch
+directions is needed for the previous perfect proper-marginal
+privacy claim; one prepared pure branch is not automatically
+a perfect glove. \C{L902}\C{L903}
+
+There is a preparation cost. Every original independent
+Clifford pointer product has singlet probability exactly
+$5/128$. The projector is built from locally even Clifford
+products and these have the same expectation as in the
+maximally mixed product. The scalar exchanges preserve this
+probability, so they cannot prepare the singlet unconditionally
+from those pointers. The actual nearest-neighbor 600-cell
+tetrahedron gives an optimized extremal population $0.0345863$.
+Cooling, heralding or another information resource is necessary.
+The clock and orientation are correlated but absolute parity
+does not select a sign. \C{L904}
+
+\subsection{Curved connections of mixed records}
+Shortest-geodesic transport rotates the previous mixed Spin(5)
+record by its induced orthogonal action. The ten-component wave
+splits exactly into one scalar and three copies of the tangent
+connection. Flat transport and curved transport retain the same
+scalar comparison histories, yet have ten versus one stationary
+injected modes, respectively, on the regular 16-cell. The tangent
+spectrum there is $1^{(4)},2^{(6)},4^{(14)}$. Two coordinate-triangle
+loops give order-24 octahedral holonomy; their ordering is visible
+in an active hidden-record contrast of $1/32$ while every passive
+vector comparison is unchanged. The actual lifted walks up to
+8100 dimensions pass the covariant Chebyshev replay. \C{L905}
+
+The polar balance further gives an exact connection-Laplacian
+identity. For tangent gradient $v_i=P_i a$ of a scalar coordinate,
+$(L_{\rm cov}v)_i=B_i a$, where
+\[
+ B_i=\sum_j M_{ij}\frac{w_{ij}w_{ij}^T}{1+c_{ij}},
+ \quad w_{ij}=n_j-c_{ij}n_i,\quad c_{ij}=n_i^T n_j .
+\]
+Its trace is $3V_i$. The normalized comparator
+$3P_i-B_i/V_i$ has tangent trace six, and is $2P_i$ on isotropic
+stars, as in the unit $S^3$ Ricci term of a Bochner identity.
+Irregular stars need not be isotropic; at 200 sites the first
+tangent quartet is near one but local anisotropy persists.
+This is a restricted coordinate-gradient identity, not an
+independent metric field equation. \C{L906}
+
+\subsection{An interacting gravity comparator with a forced cone}
+The earlier positive matter-only lapse brackets could not close
+into a geometric first-class algebra. Supply canonical
+log-length $\lambda,P$ and dilaton $\Phi,\Pi$ in $1+1$ dimensions.
+A local dilaton Hamiltonian and momentum constraint are
+\[
+ H_g[N]=\int(-Ne^{-\lambda}P\Pi-N'e^{-\lambda}\Phi'
+                  +Ne^\lambda V(\Phi))\,dx,
+\]
+\[
+ D_g[v]=\int v(P\lambda'+\Pi\Phi'-P')\,dx .
+\]
+For material canonical fields $(q,\pi)$, add
+$H_m[N]=\int N[e^{-\lambda}(A\pi^2+Bq'^2)/2+
+e^\lambda W(q)]\,dx$ and $D_m[v]=\int v\pi q'\,dx$.
+Cross terms cancel in the normal bracket, giving
+\[
+ \{H[N],H[M]\}=D_g[s]+AB D_m[s],
+ \quad s=e^{-2\lambda}(NM'-MN').
+\]
+The first-class total brackets therefore force $AB=1$ for
+arbitrary moving matter. An explicit periodic on-shell datum
+with $H=D=0$ gives bracket $(AB-1)0.03\pi$ against lapses
+$1,\sin x$; hence unequal cones fail even weak closure.
+For several fields the corresponding metric condition is $AB=I$.
+The signed gravitational kinetic term and metric-dependent
+structure function are essential supplied ingredients. \C{L907}
+
+Actual constrained spectral evolution to $t=0.2$ gives
+nonzero matter and metric changes, with final constraints
+$2.11\,10^{-13}$ and $5.89\,10^{-14}$ and the reconstructed
+curvature equation accurate to about $10^{-16}$.
+Local finite differences have $O(a^2)$ smooth closure defects;
+high-frequency finite spectral modes also fail exact closure.
+This is full continuum first-class closure of the specified
+dilaton model, not $3+1$ Einstein gravity or a propagating spin-two
+derivation. \C{L908}
+
+\subsection{A photon vacuum needs scale-distributed information}
+Periodic integration by parts in the positive compact gauge
+ground density $\pi$ gives directional Fisher
+$I_f=\langle \partial_f^2(-\log\pi)\rangle$.
+For a gauge-invariant log-density that is a uniformly bounded
+finite-range sum of contractible loop potentials, a normalized
+long-wave transverse perturbation has loop displacement
+$O(|k|)$, as a constant field has zero circulation. Thus
+$I_f=O(k^2)$ without a clustering assumption. The prior response
+envelope requires $I_f$ of order $|k|$ for a visible infrared
+photon. A local parent Hamiltonian need not have a local
+log-density; the result excludes the supplied wavefunction
+ansatz, not locality of physical interactions. \C{L909}
+
+An explicit compact trial escape uses dyadic rectangle lengths
+$r_j=2^j$, coefficients $J_j=J_0 2^{-j/2}$. The coefficients
+sum per cell. Positive character expansion gives loop expectation
+$c_j\ge I_1(J_j)/I_0(J_j)\ge J_j/(2e)$ for $J_j\le1$.
+In the Fisher sum $\sum_j2J_jc_j(1-\cos kr_j)$,
+select a scale with $1\le |k|r_j\le2$ to get a rigorous linear
+lower bound. Independent auxiliary compact record angles
+achieve matching order; the interacting loop trial has only a
+weaker upper bound. These nonlocal log-density constructions
+are not solutions of the native compact Hamiltonian. \C{L910}
+
+A local Gaussian extension gives another route: boundary
+stiffness across $D$ history layers obeys
+$q_D=F_\ell^{D+1}(0)$, $F_\ell(q)=\ell+q/(1+q)$.
+It tends to $(\ell+\sqrt{\ell(\ell+4)})/2\sim\sqrt\ell$,
+but fixed $D$ gives at most $(D+1)\ell$.
+For $D\sqrt\ell\to c$, the normalized stiffness tends to
+$\tanh c$. Thus a diverging depth is required to build
+the nonlocal boundary response from supplied local springs;
+this is exact in the Gaussian comparator, not proof at fixed
+coupling in the compact gauge vacuum. \C{L911}
+
+\subsection{A local interaction beyond a selected chiral crossing}
+The previous neutral crossing pump can be extended to all
+16 local fermionic modes of three colors of weak quark doublets
+and one lepton doublet, each with spin. The onsite invariant
+quartic tensor pairs weak and spin epsilon tensors and contracts
+the three colors antisymmetrically. Its 65536 Fock states split
+into 7825 connected blocks. Integer congruences with strict
+diagonal dominance certify unique neutral even ground below
+$-5.8g_4$ and every excited level above $-5g_4$; numerical gap
+$0.93822131g_4$. Adding the vectorlike pairing gives a supplied
+24-mode six-doublet atom with gap at least
+$\min(0.8g_4,g_2)$. On a bounded-degree graph a projected
+gauge-covariant hopping comparator retains a uniform lower bound
+$\min(\min(0.8g_4,g_2)-24d|t|,J)$.
+The projection excludes vacuum pair creation; this is not a
+local interacting chiral slab. Moreover a uniform single
+crossing mode has an onsite projected quartic matrix element
+scaling inversely with tangential volume, even if opposite-wall
+mixing is exponentially small. Thickening the slab alone is
+therefore not a mirror mass mechanism. \C{L912}\C{L913}
+
+\subsection{One carrier versus simultaneous quantum availability}
+One excitation with arbitrary internal modes in $n$ disjoint
+output arms, independent local decoders, no other input-dependent
+channel or pre-shared entanglement, cannot emulate $n$ simultaneous
+independent $d$-dimensional channels perfectly. Under local
+number dephasing the sharp joint Choi-fidelity bound is
+\[
+ F_{\max}=\frac{n(d-1+1/\sqrt n)^2}{d^{2n}}.
+\]
+Even allowing coherent decoders gives an upper bound of $nF_{\max}$
+in this model. For two qutrits the sharp occupation-dephased
+bound is $0.1809488$, and the coherent upper bound is $0.3618976$.
+By contrast, a supplied serial $d^n$-mode carrier with local
+memory swaps transfers $n$ preloaded qudits exactly and needs
+at least that mode dimension for arbitrary simultaneous preload.
+240 random protocols, eight sharp channels and 145 serial basis
+checks passed. This is an operational test of particular resource
+claims, not a refutation of unobservable photon identity or
+quantum field theory. \C{L914}\C{L915}
+
+All eight standalone programs and frozen certificates are in
+\texttt{analysis/rocky\_toe\_replays/}\allowbreak
+\texttt{hodge\_clock\_20261230}.
+The parallel winner-exchange packet was reviewed and retained:
+swap-word scores recover partner information, clock-first linear
+stability holds in its specified setting, and an integer
+contraction certificate proves three hidden height coordinates
+suffice for the regular 600-cell's 250 projected quadratic
+responses, while two cannot cover them. Its separate nonlinear
+finite projected tests do not impose the remaining constraints.
+Those are complementary to the full supplied continuum
+constraint closure studied here, and no number of hidden
+response components is identified as a physical spatial dimension.

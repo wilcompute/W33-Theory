@@ -1,0 +1,159 @@
+{
+  "sharp": [
+    {
+      "n": 2,
+      "d": 2,
+      "D": 4,
+      "sharp_ssr_fidelity": 0.36427669529663687,
+      "coherent_upper_bound": 0.7285533905932737,
+      "trace_preservation": 2.220446049250313e-16,
+      "one_photon_encoding_modes": 4,
+      "explicit_choi_residual": 0.0
+    },
+    {
+      "n": 2,
+      "d": 3,
+      "D": 9,
+      "sharp_ssr_fidelity": 0.18094881789496764,
+      "coherent_upper_bound": 0.3618976357899353,
+      "trace_preservation": 2.220446049250313e-16,
+      "one_photon_encoding_modes": 6,
+      "explicit_choi_residual": 0.0
+    },
+    {
+      "n": 2,
+      "d": 4,
+      "D": 16,
+      "sharp_ssr_fidelity": 0.1073643803681194,
+      "coherent_upper_bound": 0.2147287607362388,
+      "trace_preservation": 2.220446049250313e-16,
+      "one_photon_encoding_modes": 8,
+      "explicit_choi_residual": 1.3877787807814457e-17
+    },
+    {
+      "n": 2,
+      "d": 5,
+      "D": 25,
+      "sharp_ssr_fidelity": 0.07090193359837563,
+      "coherent_upper_bound": 0.14180386719675125,
+      "trace_preservation": 2.220446049250313e-16,
+      "one_photon_encoding_modes": 10,
+      "explicit_choi_residual": 0.0
+    },
+    {
+      "n": 3,
+      "d": 2,
+      "D": 8,
+      "sharp_ssr_fidelity": 0.11662658773652743,
+      "coherent_upper_bound": 0.34987976320958225,
+      "trace_preservation": 2.220446049250313e-16,
+      "one_photon_encoding_modes": 6,
+      "explicit_choi_residual": 0.0
+    },
+    {
+      "n": 3,
+      "d": 3,
+      "D": 27,
+      "sharp_ssr_fidelity": 0.027336355597085745,
+      "coherent_upper_bound": 0.08200906679125723,
+      "trace_preservation": 2.220446049250313e-16,
+      "one_photon_encoding_modes": 9,
+      "explicit_choi_residual": 1.0408340855860843e-17
+    },
+    {
+      "n": 4,
+      "d": 2,
+      "D": 16,
+      "sharp_ssr_fidelity": 0.03515625,
+      "coherent_upper_bound": 0.140625,
+      "trace_preservation": 0.0,
+      "one_photon_encoding_modes": 8,
+      "explicit_choi_residual": 0.0
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "D": 81,
+      "sharp_ssr_fidelity": 0.0038103947568968147,
+      "coherent_upper_bound": 0.015241579027587259,
+      "trace_preservation": 0.0,
+      "one_photon_encoding_modes": 12,
+      "explicit_choi_residual": null
+    }
+  ],
+  "random": [
+    {
+      "n": 2,
+      "d": 2,
+      "trials": 80,
+      "random_max_ssr": 0.1154509464173752,
+      "random_max_coherent": 0.13189038249815535,
+      "max_trace_residual": 1.7763568394002505e-15,
+      "max_Cauchy_ratio": 0.7270838969982635
+    },
+    {
+      "n": 2,
+      "d": 3,
+      "trials": 80,
+      "random_max_ssr": 0.020036185522237075,
+      "random_max_coherent": 0.024056547537092438,
+      "max_trace_residual": 1.3322676295501878e-15,
+      "max_Cauchy_ratio": 0.6856778798829932
+    },
+    {
+      "n": 3,
+      "d": 2,
+      "trials": 80,
+      "random_max_ssr": 0.02377297593719694,
+      "random_max_coherent": 0.029650968572675355,
+      "max_trace_residual": 1.5543122344752192e-15,
+      "max_Cauchy_ratio": 0.5138409973514617
+    }
+  ],
+  "serial": [
+    {
+      "n": 2,
+      "d": 2,
+      "carrier_modes": 4,
+      "basis_checks": 4,
+      "exact_entanglement_fidelity": 1.0
+    },
+    {
+      "n": 2,
+      "d": 3,
+      "carrier_modes": 9,
+      "basis_checks": 9,
+      "exact_entanglement_fidelity": 1.0
+    },
+    {
+      "n": 3,
+      "d": 2,
+      "carrier_modes": 8,
+      "basis_checks": 8,
+      "exact_entanglement_fidelity": 1.0
+    },
+    {
+      "n": 3,
+      "d": 3,
+      "carrier_modes": 27,
+      "basis_checks": 27,
+      "exact_entanglement_fidelity": 1.0
+    },
+    {
+      "n": 4,
+      "d": 2,
+      "carrier_modes": 16,
+      "basis_checks": 16,
+      "exact_entanglement_fidelity": 1.0
+    },
+    {
+      "n": 4,
+      "d": 3,
+      "carrier_modes": 81,
+      "basis_checks": 81,
+      "exact_entanglement_fidelity": 1.0
+    }
+  ],
+  "scope": "One excitation in independent, spacelike output arms, no additional input-dependent channels, no shared entangled auxiliaries. Exact sharp SSR bound; coherent bound conservative."
+}
+
