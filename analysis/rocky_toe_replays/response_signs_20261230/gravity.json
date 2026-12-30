@@ -1,0 +1,207 @@
+{
+  "description": "Compact static scale obstruction; arbitrary second-order trial increments and infinitesimal vertex displacement tested.",
+  "geometries": [
+    {
+      "n": 3,
+      "vertices": 27,
+      "edges": 189,
+      "tetrahedra": 162,
+      "C": 27.203356590381212,
+      "checks": {
+        "flat": 2.6645352591003757e-15,
+        "Q_symmetry": 4.440892098500626e-16,
+        "Q_kernel": 2.3163777165850677e-15,
+        "first_length_equation": 2.5304936831657035e-15,
+        "source_sum": 2.6645352591003757e-14,
+        "curvature_hessian_identity": 0.0,
+        "H_min_eigenvalue": 5.329070518200748e-15
+      },
+      "rows": [
+        {
+          "t": 0.01,
+          "curvature_total_over_Ct2": 0.9965378826511112,
+          "dust_scale_residual_over_Ct2": -1.0002114416285357,
+          "radiation_scale_residual_over_Ct2": -0.00020832269486014465,
+          "first_constraint_residual": 0.0006444510583495586,
+          "scale_identity_error": 3.884045862712071e-15
+        },
+        {
+          "t": 0.003,
+          "curvature_total_over_Ct2": 0.9989688029293214,
+          "dust_scale_residual_over_Ct2": -1.0000263482727088,
+          "radiation_scale_residual_over_Ct2": -2.6067568638558857e-05,
+          "first_constraint_residual": 5.754020065002353e-05,
+          "scale_identity_error": 4.907532713538387e-15
+        },
+        {
+          "t": 0.001,
+          "curvature_total_over_Ct2": 0.9996569762008446,
+          "dust_scale_residual_over_Ct2": -1.0000052553140981,
+          "radiation_scale_residual_over_Ct2": -5.224124806507529e-06,
+          "first_constraint_residual": 6.37905203401028e-06,
+          "scale_identity_error": 5.2648857495896095e-15
+        },
+        {
+          "t": 0.0003,
+          "curvature_total_over_Ct2": 0.9998971536990021,
+          "dust_scale_residual_over_Ct2": -1.0000012198952684,
+          "radiation_scale_residual_over_Ct2": -1.217087850072291e-06,
+          "first_constraint_residual": 5.7366701960407e-07,
+          "scale_identity_error": 4.982451083657136e-15
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "vertices": 64,
+      "edges": 448,
+      "tetrahedra": 384,
+      "C": 54.05915314666136,
+      "checks": {
+        "flat": 2.6645352591003757e-15,
+        "Q_symmetry": 4.440892098500626e-16,
+        "Q_kernel": 4.6629367034256575e-15,
+        "first_length_equation": 5.133751613155028e-15,
+        "source_sum": 7.815970093361102e-14,
+        "curvature_hessian_identity": 1.4210854715202004e-14,
+        "H_min_eigenvalue": 3.885780586188048e-15
+      },
+      "rows": [
+        {
+          "t": 0.01,
+          "curvature_total_over_Ct2": 0.9984791727694576,
+          "dust_scale_residual_over_Ct2": -1.0005802597360178,
+          "radiation_scale_residual_over_Ct2": -0.0005817091567043028,
+          "first_constraint_residual": 0.0009932210395778712,
+          "scale_identity_error": 6.9735883734267645e-15
+        },
+        {
+          "t": 0.003,
+          "curvature_total_over_Ct2": 0.9995525709191989,
+          "dust_scale_residual_over_Ct2": -1.0001158183003993,
+          "radiation_scale_residual_over_Ct2": -0.00011594874826260128,
+          "first_constraint_residual": 9.082994244966058e-05,
+          "scale_identity_error": 5.505144951012397e-15
+        },
+        {
+          "t": 0.001,
+          "curvature_total_over_Ct2": 0.9998516904930537,
+          "dust_scale_residual_over_Ct2": -1.000033055884982,
+          "radiation_scale_residual_over_Ct2": -3.3070379243698626e-05,
+          "first_constraint_residual": 1.0138603838971694e-05,
+          "scale_identity_error": 6.570265165262157e-15
+        },
+        {
+          "t": 0.0003,
+          "curvature_total_over_Ct2": 0.9999555739249059,
+          "dust_scale_residual_over_Ct2": -1.0000093544414588,
+          "radiation_scale_residual_over_Ct2": -9.355746402620488e-06,
+          "first_constraint_residual": 9.139420819779219e-07,
+          "scale_identity_error": 5.354657689471409e-15
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "vertices": 27,
+      "edges": 189,
+      "tetrahedra": 162,
+      "C": 38.45386448971407,
+      "checks": {
+        "flat": 3.552713678800501e-15,
+        "Q_symmetry": 2.6645352591003757e-15,
+        "Q_kernel": 3.552713678800501e-15,
+        "first_length_equation": 4.3298697960381105e-15,
+        "source_sum": 1.7763568394002505e-15,
+        "curvature_hessian_identity": 7.105427357601002e-15,
+        "H_min_eigenvalue": 1.2215248228553345e-14
+      },
+      "rows": [
+        {
+          "t": 0.01,
+          "curvature_total_over_Ct2": 0.9945180001625623,
+          "dust_scale_residual_over_Ct2": -0.9996048232021594,
+          "radiation_scale_residual_over_Ct2": 0.00038986127638767476,
+          "first_constraint_residual": 0.001211547625312795,
+          "scale_identity_error": 6.925016116099414e-15
+        },
+        {
+          "t": 0.003,
+          "curvature_total_over_Ct2": 0.9983450435341454,
+          "dust_scale_residual_over_Ct2": -0.999811016933646,
+          "radiation_scale_residual_over_Ct2": 0.00018850466955541617,
+          "first_constraint_residual": 0.00011021444674310168,
+          "scale_identity_error": 1.0193235144839718e-14
+        },
+        {
+          "t": 0.001,
+          "curvature_total_over_Ct2": 0.9994473494428329,
+          "dust_scale_residual_over_Ct2": -0.9999302760560606,
+          "radiation_scale_residual_over_Ct2": 6.967078897071127e-05,
+          "first_constraint_residual": 1.2284421020176614e-05,
+          "scale_identity_error": 7.044712035941814e-15
+        },
+        {
+          "t": 0.0003,
+          "curvature_total_over_Ct2": 0.9998340785730556,
+          "dust_scale_residual_over_Ct2": -0.9999783964609452,
+          "radiation_scale_residual_over_Ct2": 2.159875527581493e-05,
+          "first_constraint_residual": 1.1068167967997512e-06,
+          "scale_identity_error": 7.75334657587834e-15
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "vertices": 64,
+      "edges": 448,
+      "tetrahedra": 384,
+      "C": 68.61160396898805,
+      "checks": {
+        "flat": 8.881784197001252e-16,
+        "Q_symmetry": 1.9984014443252818e-15,
+        "Q_kernel": 1.5543122344752192e-15,
+        "first_length_equation": 2.1094237467877974e-15,
+        "source_sum": -4.618527782440651e-14,
+        "curvature_hessian_identity": 1.4210854715202004e-14,
+        "H_min_eigenvalue": -1.4822452062205223e-14
+      },
+      "rows": [
+        {
+          "t": 0.01,
+          "curvature_total_over_Ct2": 0.9980635613995124,
+          "dust_scale_residual_over_Ct2": -0.999621227804019,
+          "radiation_scale_residual_over_Ct2": 0.0003806474802216016,
+          "first_constraint_residual": 0.0010246609537242074,
+          "scale_identity_error": 6.4254157550180935e-15
+        },
+        {
+          "t": 0.003,
+          "curvature_total_over_Ct2": 0.9994221611164438,
+          "dust_scale_residual_over_Ct2": -0.9998471499439786,
+          "radiation_scale_residual_over_Ct2": 0.00015301883155179608,
+          "first_constraint_residual": 9.298137253700017e-05,
+          "scale_identity_error": 5.605758912619052e-15
+        },
+        {
+          "t": 0.001,
+          "curvature_total_over_Ct2": 0.9998076716648497,
+          "dust_scale_residual_over_Ct2": -0.9999452997197298,
+          "radiation_scale_residual_over_Ct2": 5.471903306474369e-05,
+          "first_constraint_residual": 1.0355844560553523e-05,
+          "scale_identity_error": 4.1494585545365226e-15
+        },
+        {
+          "t": 0.0003,
+          "curvature_total_over_Ct2": 0.9999423114745521,
+          "dust_scale_residual_over_Ct2": -0.9999832152292476,
+          "radiation_scale_residual_over_Ct2": 1.6786458502204294e-05,
+          "first_constraint_residual": 9.328041098775712e-07,
+          "scale_identity_error": 5.895891413976173e-15
+        }
+      ]
+    }
+  ],
+  "total_meshes": 4,
+  "total_trials": 16
+}

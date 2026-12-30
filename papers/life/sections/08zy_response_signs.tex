@@ -1,0 +1,257 @@
+\section{Response signs, nonlinear closure, and active records}\label{sec:responsesigns}
+\emph{In plain words: a world can have the right waves without the right
+response to a disturbance. We can now prove why a proposed electron sea
+has the wrong sign for static gravity, why a different local oscillator
+has the opposite sign, and why even the new static Newton law needs a
+physical pressure response at the next order. We also learn how to
+distinguish hidden exchange laws by actively writing a record.}
+
+\subsection{A sign theorem for the sea}
+The finding in Section~\ref{sec:clock} that the filled electron band
+responds with the wrong gradient sign is general for its supplied
+conformal congruence law. Let $H=H_++H_-$ be Hermitian, with the positive
+and negative spectral parts, and $N>0$ a scale matrix. Write
+$H(N)=N^{1/2}HN^{1/2}$. For the occupied negative levels,
+\[
+ E_f(N)=\min_{0\preceq R\preceq N}\operatorname{Tr}(HR)
+ \geq\operatorname{Tr}(H_-N).
+\]
+The inequality follows because $\operatorname{Tr}(H_+R)\geq0$
+and $\operatorname{Tr}[H_-(R-N)]\geq0$. The subtracted energy
+$C(N)=E_f(N)-\operatorname{Tr}(H_-N)$ is also convex: a convex combination
+of two minimizers is feasible at the convex combination of their scale
+matrices. For invertible $H$, equality holds precisely when the two sign
+subspaces remain orthogonal under $N$, or $[N,P_-]=0$. This makes the
+obstruction nonperturbative in the amplitude of the conformal deformation.
+\C{L717}
+
+Let the flat occupied and empty eigenvalues be $-a,b$, with $a,b>0$.
+For $N=I+\epsilon F$ or $\exp(\epsilon F)$, after the local subtraction,
+ordinary Hermitian perturbation theory gives
+\[
+ C''(0)=\sum_{a,b}\frac{2ab}{a+b}
+ |\langle b|F|-a\rangle|^2 .
+\]
+For the affine path, $H'=\{F,H\}/2$ and
+$H''=FHF/2-\{F^2,H\}/4$; direct and virtual terms combine to
+$(a+b)/2-(a-b)^2/[2(a+b)]$. Transitions within the occupied
+space cancel. If $m\leq|H|\leq M$, the same transitions in the static
+density susceptibility $\chi_F=2\sum |\langle b|F|-a\rangle|^2/(a+b)$
+give
+\[
+ m^2\chi_F\leq C''(0)\leq M^2\chi_F.
+\]
+The static filled-band conformal gradient cannot have the desired negative
+sign. This conclusion is restricted to the congruence form, not all
+possible gravitational couplings or the relativistic heat kernel
+reviewed by Visser \cite{visser}. \C{L718}
+
+There is an explicit escape from the sign obstruction. For a real
+matrix use canonical oscillators with
+$H_b=(P^{\mathsf T}P+X^{\mathsf T}H(N)^2X)/2$ (for complex matrices use
+realification and count the doubled modes appropriately). Then
+\[
+ E_b(N)=\tfrac12\operatorname{Tr}|H(N)|,\qquad
+ E_f(N)+E_b(N)=\tfrac12\operatorname{Tr}(HN).
+\]
+Its locally subtracted response is exactly $-C(N)$. The oscillator
+stiffness has at most twice the original interaction range and every
+frequency is nonnegative. This can cancel or reverse the gradient
+sign by choosing the species content, but does not select that content,
+remove the cosmological term, or supply the signed dynamical gravity
+constraints. \C{L719}
+
+In 120 random gapped Hermitian examples the Hessian residual is below
+$5.60\,10^{-7}$. On the actual A15 108 directed bonds, 20 Bloch response
+tests give (at side 32, lowest nonzero momentum) $C_2/q^2=0.00832818$
+and $0.01143337$ for Wilson coefficients 1 and $1/2$, matching the
+sign and magnitude found in the parallel work. Four direct supercell
+Hessian comparisons have residual below $2.20\,10^{-8}$ per site.
+The oscillator has the opposite sign in both cases. \C{L720}
+
+\subsection{Compact gravity needs a physical stress response}
+For the supplied static Regge action of Section~\ref{sec:clock},
+$\mathcal A=\sum_i N_i(K_i-cM_i)$, $c=8\pi G$, consider simultaneous
+stationarity in lengths and lapse. Under a uniform scale $l\mapsto e^s l$,
+$K_i\mapsto e^sK_i$. The exact scale identity is therefore
+\[
+ \sum_iN_i(M_i-\partial_sM_i)=0 .
+\]
+For positive lapse on a closed geometry, nonzero nonnegative
+length-independent mass is impossible. This is not a claim about
+noncompact or dynamical gravity. \C{L721}
+
+More sharply, expand about a flat background with arbitrary
+signed source $tm+t^2m_2$, lapse $1+tu+O(t^2)$ and infinitesimal
+length change $tx$. With the parallel incidence matrix $B$ and
+symmetric deficit derivative $Q$, the linear equations imply
+$x=-B^{\mathsf T}u+z$, $Qz=0$, and $BQx=cm$. Schlaefli stationarity
+gives $S=\sum_iK_i=\tfrac12t^2x^{\mathsf T}Qx+O(t^3)$.
+Hence integrated lapse stationarity requires
+$\sum_i(m_2)_i=-u^{\mathsf T}m/2$, but scale stationarity of
+length-independent sources requires $-u^{\mathsf T}m$. Neither
+arbitrary second-order length changes nor uniform mass compensation
+can remove the factor of two. On the positive scalar Hessian
+branch, every nonzero first-order source has $u^{\mathsf T}m<0$.
+\C{L722}
+
+If $C=-u^{\mathsf T}m/2$, a single homogeneous second-order
+compensator must supply energy $Ct^2$ with scale derivative $-Ct^2$.
+Its required scale law is $E\propto L^{-1}$, namely radiation-like
+$p=\rho/3$ under isotropic three-dimensional scaling. This is a
+necessary integrated consistency condition, not a solution of the
+local equations. Four periodic Freudenthal examples, including
+anisotropic and sheared metrics, independently verify the quadratic
+factor and radiation-compensated residual. Real dynamical stress,
+extrinsic curvature, a physical volume constraint or boundary
+terms are still needed. \C{L723}
+
+\subsection{Dirac--McKay beyond the 600-cell}
+For any inverse-symmetric central convolution $A$ of a finite
+$G\subset SU(2)$, define $K=A\otimes I_2$ and $B=U^\dagger KU$,
+where $U$ multiplies by the defining representation on the group sites.
+Even when scalar adjacency eigenvalues coincide, the individual
+central-irrep joint eigenspaces have dimensions $d_iN_{ij}d_j$,
+where $N_{ij}$ is the McKay adjacency. Thus the centered Dirac operator
+$(B-K)/s$ has signed differences of the scalar character eigenvalues
+on the directed edges of affine ADE. Fourteen explicit groups across
+cyclic, binary dihedral and binary tetrahedral, octahedral and
+icosahedral cases verify the overlap formula below $3.20\,10^{-13}$.
+\C{L724}
+
+A Hermitian local polynomial regulator $D(I+rW)$ preserves the exact
+signed Killing quartet on suitable connected shells without the doubled
+space of the previous singular-value regulator. The binary octahedral
+nearest shell has 16 zeros; a second shell of weight $1/8$ removes
+all of them. Odd cyclic groups retain the two directed zero channels
+between consecutive conjugate irreps under every real symmetric
+central convolution. A nearest-shell binary dihedral graph can
+disconnect, requiring an additional connecting shell. These are
+exact representation tests and finite comparisons, not a continuum
+Dirac theorem. \C{L725}
+
+There is also a refinement obstruction. The only finite subgroups
+of $SU(2)$ of unbounded order are cyclic and binary dihedral. Their
+points lie respectively on one and two orthogonal great circles,
+so their covering radius in $S^3$ is at least $\pi/2$ and $\pi/4$.
+One must refine a mesh not confined to one finite group orbit.
+For several orbits with matrix-valued central kernels, let
+$A_i=\sum_c\lambda_{ic}R_c$ be the orbital block. McKay labels survive,
+but $[K,B]=0$ iff $[A_i,A_j]=0$ on every McKay edge; the squared
+commutator norm is $\sum_{ij}d_iN_{ij}d_j\|[A_i,A_j]\|_{HS}^2$.
+Four 192-dimensional two-orbit E7 computations verify this criterion.
+\C{L726}\C{L727}
+
+\subsection{Compact matter: why perimeter and rare monopoles do not certify light}
+In the charge-one double-Villain model, fixing the matter phase and
+unwrapping $X=A+2\pi m$ gives exactly
+\[
+ S=\tfrac\kappa2\|X\|^2+\tfrac\beta2\|DX+2\pi n\|^2 .
+\]
+For $M=\kappa I+\beta D^{\mathsf T}D$ and
+$B=(I+(\beta/\kappa)DD^{\mathsf T})^{-1}$, square completion gives
+the independent Gaussian $\eta$ with covariance $M^{-1}$ and
+integer $n$ of weight $\exp[-2\pi^2\beta n^{\mathsf T}Bn]$.
+The curvature is $F=D\eta+2\pi Bn$; monopoles remain exactly
+$d_2n$ since $d_2B=d_2$. No sector was discarded. \C{L728}
+
+A conditional discrete-Gaussian transport estimate gives a uniform
+weighted Dobrushin contraction for $\beta\geq2$,
+$\kappa\geq1000\beta^2$ on the fixed-step four-dimensional cubical
+lattice. With co-edge plaquette distance $d$ the explicit bound is
+$|\operatorname{Cov}(F_p,F_q)|\leq19\,2^{-d(p,q)}$. Weighted row
+summability and positive transfer imply no magnetic-visible transfer
+spectral weight below $\log2$ per tick. This does not assert a gap in
+all other sectors. \C{L729}
+At the finite point $(\beta,\kappa)=(6,36000)$ the cube-monopole bound
+is $5.35\,10^{-9}$ and each unit Wilson perimeter link contributes
+at least $0.9999861$, yet the visible photon is gapped. Thus the
+previous infinite-Higgs-limit counterexample extends to finite compact
+coupling. The calculation uses positive Villain scalar matter, not
+a Hamiltonian refinement or chiral dynamical fermions. \C{L730}
+
+\subsection{Why deleting more mirror layers cannot solve chirality}
+For any fixed-rank chirality-preserving projection of the free
+Wilson slab, let $a,b$ be the numbers of retained plus and minus
+orbitals. The rectangular boundary matrix at every TRIM has net
+kernel chirality $n_+-n_-=a-b$. Choosing the target-only kernel
+at the origin therefore leaves at least one unwanted zero at each
+of the seven other TRIM. Balanced clipping instead leaves a mirror
+at the origin. For coordinate masks, maximal matching on the
+alternating path makes the counting exact: at variable depth $w$,
+$2^{w-1}$ masks retain only the target at the origin, while
+$F_{2w+1}$ eliminate high-TRIM zeros. Their intersection is empty.
+At $w=8$ these counts are 128 and 1597 among 65536.
+Across depths one through eight, 87380 masks and 12800 independent
+rank checks pass. \C{L731}\C{L732}
+
+For arbitrary even overlapping interactions confined to the
+complementary boundary, the coupled free creation probes obey
+$[H,d^\dagger]=g^\dagger=C^{\mathsf T}b^\dagger$ in a fixed
+matrix convention. Positive signed Lehmann measures obey
+$M_g(d\omega)=\omega^2M_d(d\omega)$,
+$\int M_d=I$, $\int M_g=C^\dagger C$. A hard boundary gap
+$\Delta$ forces the exact zero residue
+$Z_d\succeq I-C^\dagger C/\Delta^2$; for a soft gap,
+\[
+ M_d(|\omega|<\eta)\succeq I-C^\dagger C/\Delta^2
+                         -M_g(|\omega|<\Delta)/\eta^2 .
+\]
+Boundary interactions must reach the relocated kernels or change
+the assumptions behind this commutator. A supplied noncommuting
+two-layer sextic atom with ten internal modes and two mobile probes
+has 4096 Fock states; seven coupling strengths verify the measure
+identity. At strength 1000 every free-probe combination has at
+least $0.9999997831$ weight inside $|\omega|<0.01$. This is a
+finite spectral comparator, not an interacting chiral phase.
+\C{L733}\C{L734}
+
+\subsection{A clock cannot tell its own microscopic law from passive depth alone}
+For an equitable graded history graph with uniform root and
+fixed normalized radial adjacency, the entire depth-controlled
+clock and arbitrary reference/matter process factors through the
+same quotient. Even adaptive depth-controlled interventions do
+not resolve the hidden eligible edges. The root--4--4--sink
+examples with middle $C_8$ or two $K_{2,2}$ have identical sizes,
+degrees and every depth-and-matter experiment, but a local return
+fourth moment of 22 or 24. A complex circulant row
+$(1,1,z,-z)$, $|z|=1$, has fixed radial hopping while hidden
+singular squares are $4,4,4\pm4\sin\arg z$. Opposite phases even
+give identical full spectra. The measured radial coefficient
+recovers a product of primitive rate and branch degrees, not the
+primitive rate alone. \C{L735}
+
+There is an active escape: controlled local edge phase tests
+change a marked fourth moment. In the explicit family
+$\mu_4(\phi)=28+|2+(e^{i\phi}-1)b|^2$. Three source phases
+recover any $|b|\leq1$ including zero, so they reveal eligibility
+and its complex coupling in this calibrated setting.
+The verifier executes 456 depth comparisons, 114 coherent branch
+comparisons and 304 coupling reconstructions. The record access
+and phase source are supplied. \C{L736}
+
+\subsection{Active temporal records reconstruct oriented Wilson curvature}
+An independent test on the Heawood graph starts from a zero-onsite
+bipartite hopping Hamiltonian. Every passive sequence of complete
+site measurements is blind to $H$ versus $H^*$: the bipartite
+sign sends $H$ to $-H$. Coherent intermediate phase tags instead
+give the complex Fourier coefficient $A_kA_l^*$ from nine
+population settings. On any girth-six face, selecting opposite
+ends and the two first-hop neighbors gives this coefficient
+divided by $4t^6$ tending to the oriented Wilson product.
+All 28 Heawood hexagons generate the full integral cycle lattice,
+with eight unit Smith invariants; eight chosen cycles therefore
+suffice for full Abelian connection reconstruction (72 probability
+settings per time), alongside edge magnitude measurements.
+\C{L737}\C{L738}
+
+The executable computes 18900 probability settings, including
+dephasing and general tagged simple cycles of lengths three to seven.
+Intermediate dephasing fraction $\delta$ multiplies the coherent
+coefficient by $1-\delta$ exactly. Even-time Richardson extrapolation
+reduces the maximum relative Wilson-product error at the shortest
+tested time to $1.41918\,10^{-4}$. This is a concrete operational
+distinction between passive classical exchange histories and
+phase-coherent temporal records. It needs a calibrated phase
+reference and does not itself produce a gauge field or gravity.
+\C{L739}

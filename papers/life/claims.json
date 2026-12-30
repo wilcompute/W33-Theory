@@ -5010,5 +5010,166 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13147_twist.py",
   "kill": "a ring length with lower energy than all shorter ones"
+ },
+ {
+  "id": "L717",
+  "claim": "Conformal filled-band congruence response is nonnegative and convex at arbitrary amplitude",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/sea.py",
+  "kill": "variational or convexity inequality fails"
+ },
+ {
+  "id": "L718",
+  "claim": "Conformal Hessian and density susceptibility obey exact common-transition gap bounds",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/sea.py",
+  "kill": "spectral derivative or inequality fails"
+ },
+ {
+  "id": "L719",
+  "claim": "Matched positive oscillator frequencies yield opposite subtracted conformal response",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/sea.py",
+  "kill": "ground energy or trace identity fails"
+ },
+ {
+  "id": "L720",
+  "claim": "Native A15 occupied-band conformal gradient has the wrong static sign in both Wilson versions",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/sea.py",
+  "kill": "Bloch or supercell replay fails"
+ },
+ {
+  "id": "L721",
+  "claim": "Free compact Regge scale stationarity excludes nonzero positive stress-free masses",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/gravity.py",
+  "kill": "scale or lapse stationarity identity fails"
+ },
+ {
+  "id": "L722",
+  "claim": "Second-order signed-source Regge scale constraints disagree by factor two for dust",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/gravity.py",
+  "kill": "quadratic Schlaefli or scale coefficient fails"
+ },
+ {
+  "id": "L723",
+  "claim": "Single homogeneous quadratic compensator requires inverse-length radiation scaling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/gravity.py",
+  "kill": "integrated scale derivative mismatch"
+ },
+ {
+  "id": "L724",
+  "claim": "Joint central convolution sector dimension equals directed McKay edge multiplicity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/mckay.py",
+  "kill": "character projector dimension identity fails"
+ },
+ {
+  "id": "L725",
+  "claim": "Original-space Hermitian regulator and exact binary octahedral second-shell repair",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/mckay.py",
+  "kill": "Killing spectrum or shell gap fails"
+ },
+ {
+  "id": "L726",
+  "claim": "Unbounded finite SU2 groups cannot give dense three-sphere refinement",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/mckay.py",
+  "kill": "finite subgroup classification or covering radius fails"
+ },
+ {
+  "id": "L727",
+  "claim": "Multi-orbit McKay central blocks commute precisely on commuting orbital edges",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/mckay_orbits.py",
+  "kill": "joint block or commutator norm identity fails"
+ },
+ {
+  "id": "L728",
+  "claim": "Charge-one double Villain matter unwraps exactly into independent Gaussian and integer fields",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/photon.py",
+  "kill": "Schur complement or integer flux correspondence fails"
+ },
+ {
+  "id": "L729",
+  "claim": "Finite double Villain high matter stiffness has uniform magnetic-visible transfer gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/photon.py",
+  "kill": "conditional contraction or positivity transfer bound fails"
+ },
+ {
+  "id": "L730",
+  "claim": "Finite-coupling perimeter and rare-monopole bounds coexist with magnetic transfer gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/photon.py",
+  "kill": "simultaneous bounds fail"
+ },
+ {
+  "id": "L731",
+  "claim": "Fixed-rank chirality-preserving multilayer clipping retains identical net TRIM chirality",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/chiral.py",
+  "kill": "rectangular rank index fails"
+ },
+ {
+  "id": "L732",
+  "claim": "Exact Fibonacci high-node-free and power-two target-only mask counts are disjoint",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/chiral.py",
+  "kill": "alternating path matching or mask census fails"
+ },
+ {
+  "id": "L733",
+  "claim": "Matrix Lehmann hard-gap and soft-gap bounds force retained free spectral weight",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/chiral.py",
+  "kill": "positive matrix spectral measure identity fails"
+ },
+ {
+  "id": "L734",
+  "claim": "Overlapping noncommuting two-layer sextic atom retains near-zero free spectral modes",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/chiral.py",
+  "kill": "12-mode Fock spectral replay fails"
+ },
+ {
+  "id": "L735",
+  "claim": "Equitable depth quotient hides microscopic eligibility and phase response even adaptively",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/engine.py",
+  "kill": "history instrument or local witness identity fails"
+ },
+ {
+  "id": "L736",
+  "claim": "Three calibrated local phase interventions identify eligible complex couplings in the comparator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/engine.py",
+  "kill": "fourth moment inversion fails"
+ },
+ {
+  "id": "L737",
+  "claim": "Passive bipartite site-measurement histories cannot distinguish opposite Wilson orientation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/extra.py",
+  "kill": "bipartite conjugacy or history identity fails"
+ },
+ {
+  "id": "L738",
+  "claim": "Eight Heawood hexagons give active coherent tomography of full integral cycle flux",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/extra.py",
+  "kill": "Fourier extraction or unimodular lattice rank fails"
+ },
+ {
+  "id": "L739",
+  "claim": "Tagged Heawood Wilson tomography shows exact dephasing law and extrapolated convergence",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/response_signs_20261230/extra.py",
+  "kill": "probability or Richardson replay fails"
  }
 ]
