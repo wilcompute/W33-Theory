@@ -6809,5 +6809,124 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/dynamical_comparison_20261230/multiboson.py",
   "kill": "a violation of the dimension bound or no-saturation dense coding construction"
+ },
+ {
+  "id": "L974",
+  "claim": "Seven and five real dimensions respectively fail full edge coverage on the 600 and 24 cells",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "a larger image than the orbit bound"
+ },
+ {
+  "id": "L975",
+  "claim": "The normalized augmented edge coefficient contains no free radial size",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "failed expansion"
+ },
+ {
+  "id": "L976",
+  "claim": "Regular zeros lift all sufficiently small finite edge changes locally",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "a singular implicit minor"
+ },
+ {
+  "id": "L977",
+  "claim": "Two integer certificates establish regular zeros in eight and six dimensions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/certificate.py",
+  "kill": "failed integer enclosure"
+ },
+ {
+  "id": "L978",
+  "claim": "Complete spatial deficit tests agree for six prescribed edge targets",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/full.json",
+  "kill": "failed unprojected gap test"
+ },
+ {
+  "id": "L979",
+  "claim": "Spatial variation through regular record lifts is equivalent to direct length variation",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "a nontrivial left null vector"
+ },
+ {
+  "id": "L980",
+  "claim": "Two mixed spatial gradient reconstructions attain the stated tolerance",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/variational.json",
+  "kill": "large recovery residual"
+ },
+ {
+  "id": "L981",
+  "claim": "Regular spanning eight component lifts have 92 residual dimensions up to rotation",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "wrong rank count"
+ },
+ {
+  "id": "L982",
+  "claim": "Imaginary octonion multiplication passes the real Clifford checks",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/hopf.json",
+  "kill": "a failed anticommutator"
+ },
+ {
+  "id": "L983",
+  "claim": "A common coordinate interchange preserves overlaps and changes quaternionic loop data",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/hopf.json",
+  "kill": "unchanged loop data"
+ },
+ {
+  "id": "L984",
+  "claim": "Uniform positive edge values admit nearby full rank completions",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "a failed eigenvalue bound"
+ },
+ {
+  "id": "L985",
+  "claim": "Five comparison graphs meet the stated dimension counts",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/families.json",
+  "kill": "incorrect rank or adjacency"
+ },
+ {
+  "id": "L986",
+  "claim": "Greedy routing with visible facet insertion recovers generic incremental hulls",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "a missed visible component"
+ },
+ {
+  "id": "L987",
+  "claim": "The local insertion experiment matches independent global hulls",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/routing.json",
+  "kill": "a different facet set"
+ },
+ {
+  "id": "L988",
+  "claim": "An affine cosine fails the full band mass and lapse test",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "a bounded cosine with both derivatives"
+ },
+ {
+  "id": "L989",
+  "claim": "Reversed paths of lengths up to two implement the specified lapse law",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzp_full.tex",
+  "kill": "negative spare weight or wrong compression"
+ },
+ {
+  "id": "L990",
+  "claim": "Local phase derivatives and path compression pass the reported tests",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/flat_lifts_20261230/lapse.json",
+  "kill": "derivative or path discrepancy"
  }
 ]

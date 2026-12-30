@@ -1,0 +1,109 @@
+\section{All the edge data, without projecting out the clocks}\label{sec:fulllift}
+Section~\ref{sec:winners} reached 250 projected responses on the 600-cell with three extra numbers per record. Can we prescribe every edge instead? Yes, locally, with four extra numbers and a small readjustment of the original four. We use the old spatial cells throughout. This gives a change of variables for any differentiable spatial action on their lengths. It does not tell us which action to choose.
+
+\subsection{Eight real components are necessary and sufficient}
+Let the reference vectors $x_i$ be the unit vertices of the regular 600-cell in $\mathbb R^4$. There are $n=120$ vertices and $m=720$ edges. We study the map taking unit records $z_i\in\mathbb R^d$ to the $m$ signed inner products on these edges. Real amplitudes and controlled interference suffice for such comparisons. Identifying each state with its negative would lose information.
+
+At full span, rotations leave the data unchanged, so the image has dimension at most
+\[
+ n(d-1)-d(d-1)/2 .
+\]
+Stratifying by the actual span gives the same bound for smaller ranks when $d\le n$. The bound is 699 at seven and 812 at eight. Thus seven cannot cover a neighbourhood, even allowing the original entries to move. The same argument for the 24-cell ($n=24,m=96$) gives 86 at five and 105 at six. \C{L974}
+
+Write $g$ for the common edge inner product. For $u_i\in\mathbb R^4$ and $y_i\in\mathbb R^{d-4}$ define
+\[
+ z_i(t)=\frac{(x_i+t^2 u_i,t y_i)}
+ {|(x_i+t^2 u_i,t y_i)|}.
+\]
+The scaled edge discrepancy $(g-z_i(t)\cdot z_j(t))/t^2$ extends analytically to $t=0$ with value
+\[
+ f_{ij}=(g x_i-x_j)\cdot u_i+(g x_j-x_i)\cdot u_j
+ +\tfrac g2(|y_i|^2+|y_j|^2)-y_i\cdot y_j .
+\]
+The first two terms see only tangent displacements. The last two terms are denoted $q_{ij}(y)$. No independent size change is available, in contrast to L893. \C{L975}
+
+\begin{proposition}
+For the 600-cell at $d=8$ and the 24-cell at $d=6$, the complete edge map covers an open neighbourhood of the reference data with records arbitrarily close to the embedded reference configuration. The size of this neighbourhood may shrink with the allowed displacement.
+\end{proposition}
+\begin{proof}
+The two certificates below give $f(p_*)=0$ with surjective derivative. Select an invertible minor. The implicit function theorem applied to the scaled discrepancies with parameters $t$ and target $b$ gives records realizing all edge values $g-t^2 b_{ij}$ for sufficiently small $t$ and $b$. The minor stays invertible. At any fixed such $t\ne0$ the unscaled edge map is also a submersion there. This proves the upper bounds and, together with dimension, minimality. \C{L976}
+\end{proof}
+
+\subsection{How to check the two regular zeros}
+The files \texttt{certificate.py} and \texttt{small.py} use fixed integer witnesses at scale $10^{12}$. The former uses $g=(1+\sqrt5)/4$ and the latter $g=1/2$. Integer square roots enclose the reference coordinates and $g$ to within $10^{-12}$. Both scripts verify the edge sets independently by thresholding the dot products at $0.8$ and $0.4$ respectively. The next smaller inner products are at most $1/2$ and $0$. The scripts verify the following bounds using squared integer norms. Floating point only proposes an approximate right inverse. \C{L977}
+\begin{center}
+\begin{tabular}{lrr}\toprule
+ & 600-cell & 24-cell\\\midrule
+rows of derivative &720&96\\
+columns &960&144\\
+witness residual on truncated input & $<10^{-10}$ & $<10^{-9}$\\
+$\|R_0\|_F$ & $<1000$ & $<100$\\
+$\|D_0R_0-I\|_F$ & $<0.01$ & $<0.01$\\\bottomrule
+\end{tabular}
+\end{center}
+Here $D_0,R_0$ are rational matrices at scale $10^6$. Put $J=f'(p)$ at the witness. In the first check the components of $u,y$ are below $1/5$ in magnitude, and the error per coefficient $gx_i-x_j$ is below $3\,10^{-12}$. The resulting error in one row of $f$ is below $5\,10^{-12}$, including the quadratic term. For the second check $g$ is exact and the components are below one, giving at most $12\,10^{-12}$ per row. In either case $|f(p)|<1.2\,10^{-9}$. The rounded derivative has at most 16 supported entries per row with errors below $10^{-6}$. Hence
+\[
+ \|JR_0-I\|<0.01+1000\sqrt{720\cdot16}\,10^{-6}<0.12 .
+\]
+There is a right inverse $R=R_0(JR_0)^{-1}$ of norm below 1250.
+
+The remainder is exactly $q(\Delta y)$. Each edge term has absolute value at most $|\Delta y|^2$. Thus on a ball of radius $r=5\,10^{-6}$ the remainder norm is at most $27r^2$ with Lipschitz constant at most $54r$ by polarization. The map $\Delta\mapsto-R(f(p)+q(\Delta y))$ has Lipschitz constant at most $0.3375$ and image radius at most $1250(1.2\,10^{-9}+27r^2)<r$. At its fixed point $f$ vanishes and the derivative remains onto by the same perturbation bound. This establishes the required zeros. These radii certify the auxiliary problem, not the size of the finite comparison neighbourhood.
+
+\subsection{What this buys for gravity}
+For the 600-cell the original spherical tetrahedra stay nondegenerate for sufficiently small changes. Feed the prescribed lengths to the old angle routine. All deficits then agree with those of the prescribed lengths. They cannot independently be set to arbitrary numbers. In six numerical trials the maximum error in the 720 comparisons was below $2\,10^{-13}$ and the maximum gap discrepancy below $2\,10^{-12}$. These tests included an unchanged reference, random changes and uniform changes. \C{L978}
+
+Let $J_l$ be the derivative of the full length map on the new records. It is onto at these regular lifts since the arccosine derivatives are nonzero. For any spatial action $S(l,\phi)$, including matter variables $\phi$, the record derivative is $J_l^T S_l$. Its vanishing is equivalent to $S_l=0$ because the transpose is injective. Independent variations of $\phi$ are unchanged. The argument works layer by layer in a discrete coupled action if the other variables, including lapse and connecting links, are varied independently. It gives no equation for selecting that action or those variables. \C{L979}
+
+We tested the transpose with $S_l$ equal to the spherical deficit minus $10^{-5}(\phi_i-\phi_j)^2/l_{ij}^2$ on each edge. The recovered derivative had relative error below $6\,10^{-13}$ in the two primary tests. The derivative itself was nonzero. Halving the lift parameter approximately halved the smallest singular value, so inversion becomes sensitive near the original rank-four realization. \C{L980}
+
+For fixed edge values at a regular spanning lift, there remain $840-720-28=92$ dimensions after quotienting by common rotations. These are ambiguities of edge data. No gauge dynamics has been established for them. \C{L981}
+
+\subsection{The algebra that comparisons cannot choose}
+Eight real components fit in the real amplitudes of three qubits, or in a pair of quaternions $(a,b)$. Left multiplication by the seven imaginary octonion units gives real matrices with anticommutators $-2\delta_{ij}I$. We checked all 49 products. The map
+\[
+ (a,b)\longmapsto(2a\bar b,|a|^2-|b|^2)
+\]
+takes the unit seven-sphere to the four-sphere and is unchanged under common right multiplication by a unit quaternion at each site. The normalized quaternionic inner products give links whose loop products transform by conjugation. \C{L982}
+
+On the unchanged-edge lift, independent right rotations preserved this map and loop norms within $10^{-12}$ but changed some scalar overlaps by more than one. Conversely, interchanging two real columns everywhere left every scalar overlap unchanged while the norm of a loop minus identity changed by $0.365$ on one tested triangle to rounding. The scalar geometry cannot specify the quaternionic splitting. One must supply an additional instrument or law. \C{L983}
+
+\subsection{Comparison across geometries}
+A simple unlimited-dimension control applies whenever a unit Gram matrix $G$ has a common positive edge value $c<1$. For $0<\alpha<1$,
+\[
+ (1-\alpha)G+\alpha((1-c)I+c\mathbf1\mathbf1^T)
+\]
+preserves the edges and has smallest eigenvalue at least $\alpha(1-c)$. Small arbitrary symmetric edge changes with zero diagonal thus remain attainable. Only the low-dimensional version is difficult. \C{L984}
+
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+graph & sites & edges & starting rank & lower bound on $d$\\\midrule
+24-cell &24&96&4&6\\
+600-cell &120&720&4&8\\
+120-cell &600&1200&4&4\\
+$E_8$ nearest roots &240&6720&8&31\\
+$W(3,3)$ point graph &40&240&24&8\\\bottomrule
+\end{tabular}
+\end{center}
+The last column concerns open coverage without fixing nonedges. Only the first two lower bounds are proved sharp here. The last example uses the normalized projector onto adjacency eigenvalue two. In a separate search on irregular spheres of sizes 12 through 60 the same short numerical iteration failed to find regular zeros with four or five extra components. This does not prove impossibility. \C{L985}
+
+\subsection{Local discovery with a growing list}
+A new rank-four unit record can enter through an existing contact instead of competing against the entire population. Start with five affinely independent records. Forward the entrant along edges of increasing overlap with it, taking the best adjacent vertex until no improvement is possible. A linear functional has no nonglobal strict local maximum on a convex polytope graph because incident edges generate the tangent cone. At the maximum at least one incident facet is visible from the entrant. Indeed the maximizing normal is in the cone of the incident outer normals, and the entrant has a strictly larger self score.
+
+Flood only the visible facets, testing their immediate neighbours. The visible region is connected across ridges by projection from the outside point onto a separating hyperplane. Keep the frontier ridges and join them to the entrant, removing the visible region. This is incremental convex hull construction using signed record tests. Each facet test compares the entrant and an interior witness against its supporting plane by the Gram solve of Section~\ref{sec:passage}. We assume generic positions, including invertible facet blocks. Once the hull encloses zero this gives the desired spherical neighbourhoods. It does not join isolated components or prove that the same hull rule works after lifting to eight dimensions. \C{L986}
+
+In the 1600-site simulation the resulting 10602 facets matched a separate full hull calculation. In the last quarter of arrivals the mean number of sites queried for scores was 80.76. The longest greedy route took eleven moves. Storage used a comparison table as an oracle. The communication pattern was simulated. \C{L987}
+
+\subsection{One step fails a mass test that two steps can pass}
+Seek a reversible scalar wave whose uniform lapse $N$ gives rest phase $N\mu$ and whose low spectral momentum dispersion is $N(\mu+k^2/(2\mu))+O(k^4)$. If at $N=1$ the cosine is affine in $\cos k$, the unique candidate is $\cos\mu-(\sin\mu/\mu)(1-\cos k)$. At $k=\pi$ it falls below $-1$ for $0<\mu<\pi/2$ since $2\tan(\mu/2)>\mu$. Hence this one-step prescription fails over the full band. \C{L988}
+
+For $0<N_i\le1$ let $D$ be the symmetric version of a reversible stochastic comparison kernel $T$, and put $B_i=N_i\sin(N_i\mu)/\mu$. Use diagonal matrices for site fields. The two-step alternative is
+\[
+ W=\cos(N\mu)-\sqrt B\, (2I-D-D^2)\sqrt B/3.
+\]
+For constant lapse substitute $D=\cos k$. Expansion gives the requested dispersion. To realize it locally, site $i$ takes paths of lengths one and two with probability $B_i/3$ each using $T$. Reserve weight $|a_i|$ for a stay with sign of $a_i=\cos(N_i\mu)-2B_i/3$, splitting the rest equally between two stays of opposite signs. These weights fit since
+\[
+ B_i/(1+\cos(N_i\mu))=N_i^2\tan(N_i\mu/2)/(N_i\mu)\le2/\pi<3/4.
+\]
+Superpose square roots of those probabilities in orthogonal path labels. Reverse each path and apply the indicated signs to the stays. By detailed balance the compression of this involution to the site states is $W$. Multiplying by the reflection about the site states gives the walk with cosine $W$ as in Section~\ref{sec:recordwaves}. \C{L989}
+
+At constant lapse the stationary eigenvector is $\sqrt{\pi_i}$ with normalized stationary weights $\pi_i$. Its phase derivative with respect to $N_i$ equals $\mu\pi_i$, since the polynomial in $D$ annihilates the stationary vector on both sides in the differentiated expectation. The sum is $\mu$, equal to the inverse spectral curvature at unit lapse. The same coefficient enters a source if the phase is varied as an action. On the 24-site test the largest local derivative error was below $2\,10^{-10}$ and the path compression agreed within $10^{-14}$. At $\mu=0.8$, reducing one lapse from $0.86$ to $0.65$ moved the lowest phase from $0.688$ to $0.67524$. These are designed spectral properties. The lapse is supplied, the momentum variable is spectral and no interacting equivalence principle has been proved. \C{L990}
