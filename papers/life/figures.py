@@ -131,7 +131,7 @@ save(f, "fig_motion")
 q = D("toe_pass13153_orbit_6000_3_9.0"); f, ax = plt.subplots(1, 2, figsize=(7.2, 2.9)); a = ax[0]; t = np.array(q["track"])[:, 0]
 a.plot(t, 1000 * np.array(q["track_smooth"]), color=T1, lw=1.4, label="Einstein, smooth space"); a.scatter(t[::2], 1000 * np.array(q["track"])[::2, 1], s=22, color=A, edgecolor="white", lw=.6, zorder=3, label="space of texts")
 a.set_xlabel("time (light crosses one text spacing in 1)"); a.set_ylabel("energy in the ripples (thousandths)"); a.legend(frameon=False, loc="upper left"); a = ax[1]; a.axhline(1, color=T1, lw=1.2)
-for i, k in enumerate(("800_*", "3000_*[0-9]", "6000_3*")):
+for i, k in enumerate(("800_*_7.0", "3000_[124]_[71][.0]*[0-9]", "6000_3*")):
     y = [json.load(open(z))["ratio"] for z in sorted(glob.glob(os.path.join(H, "..", "..", "data", "toe_pass13153_orbit_" + k + ".json")))]; a.scatter(i + np.linspace(-.18, .18, len(y)) * (len(y) > 1), y, s=30, color=A, edgecolor="white", lw=.6, zorder=3)
 a.set_xticks(range(3), ["800", "3000", "6000"]); a.set_xlim(-.5, 2.5); a.set_ylim(0, 1.25); a.set_xlabel("texts on the floor"); a.set_ylabel("energy, Einstein = 1"); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_dance")
 q = D("toe_pass13154_spiral_3000_4_9.0_1.2"); f, ax = plt.subplots(1, 2, figsize=(7.2, 2.9)); a = ax[0]
