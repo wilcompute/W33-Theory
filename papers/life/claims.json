@@ -5227,5 +5227,68 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13148_mix.py",
   "kill": "a single kind of matter with ratio -4 of the two terms"
+ },
+ {
+  "id": "L748",
+  "claim": "With time also cut into blocks (four 4-simplices per family and tick, all lengths free, linear Regge law on a flat background) the A15 floor has 116 lengths, 32 pushes and 44 solutions per wave number; exactly two pairs are slow, with speed .9993 to .9997 at wave number .2, and none grows; no repair is needed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_blocks.py",
+  "kill": "a further slow or growing solution"
+ },
+ {
+  "id": "L749",
+  "claim": "The same count on two evened random flat floors of 40 texts gives exactly two slow waves with speed .9965 to .9969 at wave number 1 and no growing motion",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_untidy.py",
+  "kill": "a growing solution on a random flat floor"
+ },
+ {
+  "id": "L750",
+  "claim": "The full static Regge law around an empty inner room makes clocks stop on a sphere at the Schwarzschild place to .4 per cent, with the area of the edge right to .7 to 2.3 per cent, for three holes; for a mass too small for the room no such sphere exists outside",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_hole.py",
+  "kill": "an edge that moves away from the smooth place for finer floors"
+ },
+ {
+  "id": "L751",
+  "claim": "The growth of the clock rate at the edge of the block holes gives Hawking's temperature 1/(8 pi m) to .1 to 1.4 per cent; the radiation itself is not computed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_heat.py",
+  "kill": "a ratio that leaves 1 for larger holes"
+ },
+ {
+  "id": "L752",
+  "claim": "Stretching lengths at a fixed list of partners changes the surface of balls by up to 76 per cent and their entropy in the electron sea by less than .3 per cent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_stretch.py",
+  "kill": "an entropy that follows the surface in metres at fixed list"
+ },
+ {
+  "id": "L753",
+  "claim": "On the grown round world of 5880 texts, with an electron built from the list alone, the entropy of balls of 33 to 1300 texts per true surface of a sphere is constant (.222 to .227), while per flat surface it falls from .218 to .172; mean over three centres",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_cap.py",
+  "kill": "an entropy that follows the flat surface on a larger round world"
+ },
+ {
+  "id": "L754",
+  "claim": "Among all states with the same modular energy the undisturbed sea has the largest entropy (positivity of relative entropy); twelve tried changes obey it",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13149_stretch.py",
+  "kill": "a change with entropy growth above its modular energy growth"
+ },
+ {
+  "id": "L755",
+  "claim": "Lengths read from entanglement and fed back into the sea do not settle at a flat set: with direct reading they end nearly equal from equal and from true starts alike (error 23 per cent), with local drawing they do not settle; a single reading lowers the mean gap from 84 to 27 degrees",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_self.py",
+  "kill": "a reading rule whose fixed point is flat"
+ },
+ {
+  "id": "L756",
+  "claim": "Dents of a round world that grows from Einstein's balance fade like one over the size at first and then freeze, at .20 and .15 of their first strength for pitch squared 8 and 15",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13149_grow.py",
+  "kill": "a different frozen share from a full block computation"
  }
 ]
