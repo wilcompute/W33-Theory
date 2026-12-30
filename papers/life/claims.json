@@ -4954,5 +4954,61 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/constrained_geometry_20261230/chiral.py",
   "kill": "local Liouvillian residual or tail estimate fails"
+ },
+ {
+  "id": "L709",
+  "claim": "In Regge's law for a world at rest, to first order around any flat floor, every pair is stretched by minus the mean change of the two clocks: space stretches exactly as much as clocks slow, so light bends twice as much as by Newton's force alone",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13147_light.py",
+  "kill": "a flat floor where the length equation is not solved by this stretch"
+ },
+ {
+  "id": "L710",
+  "claim": "The equation left for the clocks is a walk on the partner list whose weights are twice wall area over distance, the weights of heat and of the usual wave equation; checked to 1e-13 on three A15 and four random floors",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13147_clock.py",
+  "kill": "a flat floor where the weights differ"
+ },
+ {
+  "id": "L711",
+  "claim": "With free lengths and clocks a lump gives the Newtonian potential of the closed box: slope -1.0003 on 8000 tidy texts and between -.998 and -1.007 on four random floors, nothing adjusted; Einstein's law itself is put in",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13147_clock.py",
+  "kill": "a slope that does not approach -1 in larger boxes"
+ },
+ {
+  "id": "L712",
+  "claim": "The filled sea of the single electron reacts to a conformal wave with a constant plus .008 or .011 times q squared: the sign is opposite to attraction and the size depends on the recipe",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13147_sea.py",
+  "kill": "a negative q squared term for finer momentum grids"
+ },
+ {
+  "id": "L713",
+  "claim": "A wish for 12 to 16 partners per text does not keep a grown world round: the spread of the four lowest notes is .16 and .20 without it, .71 and .37 with strength .5",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13147_keep.cpp",
+  "kill": "a repeat with more seeds where the wish helps"
+ },
+ {
+  "id": "L714",
+  "claim": "Faded worlds of about 9000 texts can be drawn on a perfect three-sphere with unequal lengths so that 98 to 99 of 100 families are unfolded; a rest of 700 to 1000 families stays folded",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13147_sphere.py",
+  "kill": "a drawing without folds, or a proof that none exists"
+ },
+ {
+  "id": "L715",
+  "claim": "Two hydrogen nuclei on the A15 partner list bind: one electron .097 to .099 at distance 2.0 (exact .1026 at 2.0), two electrons .155 to .159 at 1.4 (exact .1745 at 1.40), after the width of the nucleus was set once by the single atom",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13147_molecule.py",
+  "kill": "a best distance or energy moving away from the exact one on finer floors"
+ },
+ {
+  "id": "L716",
+  "claim": "Rings around which an electron gets a minus sign cost sea energy growing with their length, .14 for 5 trios to 2.32 for 52, so they shrink",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13147_twist.py",
+  "kill": "a ring length with lower energy than all shorter ones"
  }
 ]

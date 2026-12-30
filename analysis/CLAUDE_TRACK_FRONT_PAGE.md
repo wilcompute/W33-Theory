@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13147:** With free lengths and clocks and Regge's static law put in, Newton's law comes out on tidy and random flat floors (slope -1.0003 on 8000 texts); proved: space stretches exactly as much as clocks slow, and the clock equation is the walk with weights wall area / distance. H2+ and H2 bind at the right distances. NEGATIVE: electron sea has the wrong sign for gravity; a wish for 12 to 16 partners does not keep worlds round; sign rings shrink. Faded worlds fit a perfect sphere up to 1 to 2 per cent folded families if lengths vary.
+
 **Pass 13146:** NEGATIVE: a lump leaves no lasting curvature outside; the wish is too stiff for gravity, and an Einstein term with equal lengths only counts. Memory of shape fades (8996 texts, 1000 rounds). Gaps are exactly neutral. Positive: hydrogen from the partner list, six levels in order with 2, 2, 2, 4, 2, 4 places, non-s levels within .3 per cent. Fidkowski-Kitaev count 8 reproduced.
 
 **Pass 13145:** Directions from the partner list alone (local maps, comparison, spin signs): electron on the round 5880 world 1.5001 (4) and 2.4977 (12), exact 1.5 and 2.5, nothing adjusted; untidy grown world repaired with three-step maps. Curvature from turning agrees with that from sound to seven per cent with three-step maps. Shape is remembered from about 3000 texts. Charged gaps: clumps of five. Left-handed wave on one face of a stack.

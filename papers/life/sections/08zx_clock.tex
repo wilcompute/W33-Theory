@@ -1,0 +1,116 @@
+\section{Newton's law on a list of partners}\label{sec:clock}
+
+\emph{In plain words: until now all pairs of partners were equally long, and matter could not bend space. In this section lengths may vary, and so may the speed of clocks. We borrow one sentence from Einstein: the curvature at a text equals the matter there. Then gravity appears, with Newton's law far away and with the right bending of light. We did not find this sentence in our world, we put it in. New for us is how little it needs: gravity turns out to use the very same walk along partners as sound and electricity. We also build a molecule, and we report three failures.}
+
+\subsection{Rulers and clocks set free}
+
+Tullio Regge showed in 1961 how to do Einstein's geometry without any smooth space \cite{regge}. Take blocks with straight edges, here our families of four. Around each edge add up the angles of the blocks that share it. If the sum is a full turn, space is flat there. If something is missing, space is curved, like a paper cone from which a slice was cut. Curvature lives on the edges, and everything follows from their lengths.
+
+We need one more thing. Near a heavy body clocks run slower. So every text $i$ gets its own clock speed $N_i$, normally 1. The law, for a world at rest, is one line. Make
+\[ \sum_{\text{texts}} N_i\,(K_i-8\pi M_i) \]
+stationary: no small change of any clock or any length may alter it. Here $M_i$ is the matter at text $i$, and $K_i$ its curvature, half the sum of length times missing angle over its pairs. The first half of the law is easy to read. Changing a clock gives $K_i=8\pi M_i$: \emph{the curvature at a text is the matter there.} The second half, from changing lengths, tells clocks how to run.
+
+This is Einstein's law for things at rest, written for blocks. The number $8\pi$ is his. So we do not claim to have derived gravity. The question is what this law does on \emph{our} floor.
+
+\subsection{The answer needs no computer}
+
+We put a little matter on one text and ask for the first small change. Call the change of clock speed $u_i$. We let a computer solve for all lengths and clocks at once. Then we looked for the pattern, and it was exact: every pair is stretched by the fraction
+\[ \frac{\text{change of length}}{\text{length}}=-\,\frac{u_i+u_j}{2}, \]
+the average slowing of the clocks at its two ends. (Moving texts about without changing the shape of space is not counted.) Nothing was left over at any pair, not even next to the matter. Such a thing calls for a proof, and it is short.
+
+\begin{quote}\small\emph{Proof.} Let $x$ be the list of changes of length, and let $Q$ be the table saying how each length changes each missing angle. Schl\"afli knew in 1858 that $Q$ is symmetric, and that no correction to $K$ arises from the angles alone. Let $M$ be the table with half the length of a pair at each of its two ends. On a flat floor $K$ changes by $MQx$. Changing lengths in the law gives $Qx+QM^{\mathsf T}u=0$. This holds if $x=-M^{\mathsf T}u$, and that is the formula above. Put it into the other half of the law, and only the clocks are left: $-(MQM^{\mathsf T})\,u=8\pi m$.\end{quote}
+
+The proof uses only that the floor is flat. It does not matter how the texts are arranged. \C{L709}
+
+This formula has a famous consequence. In Newton's theory a ray of light passing the Sun would bend by a certain small angle. In Einstein's it bends by twice as much, because not only clocks but also lengths change, by the same amount. That factor of two was measured in the eclipse of 1919 and made Einstein famous. In our world the two changes are equal, exactly, so light bends twice.
+
+\subsection{One walk for three things}
+
+What is the table $MQM^{\mathsf T}$ that is left over? It connects only partners, and it does nothing if all clocks change alike. So it is a walk on the list of partners. We compared the weight it gives to each pair with an old acquaintance:
+\[ \text{weight}=2\times\frac{\text{area of the wall between two texts}}{\text{distance between them}} . \]
+They agree to about fourteen digits, on our tidy floor and on floors with texts thrown in at random. \C{L710} (For changes of this kind the mathematics is known, see Glickenstein \cite{glick}; we found it by looking at numbers.) For a floor of cubes cut into families, our colleague on the other track proved the same weights and Newton's law a few minutes before us, in Section~\ref{sec:geomconstraints} (L689, L690). The two results were found independently and agree. What this section adds: any flat floor will do, and every length may change by itself, yet the exact partnership of lengths and clocks comes out.
+
+These are the weights by which heat flows from cell to cell. They are also the weights of sound and of the electric field, if one builds a wave equation in the usual careful way. So the clocks obey: \emph{your clock runs at the average speed of your partners' clocks, unless there is matter at your place.} Three things that look so different, sound, electricity and gravity, use one and the same walk.
+
+Such a walk must give the law of $1/r$ from afar. Here is the comparison with Newton's exact solution in a closed box. A slope of $-1$ means perfect agreement.
+
+\begin{center}\small\begin{tabular}{lrrc}\toprule
+floor & texts & slope & largest error \\\midrule
+tidy, box 4 & 512 & $-1.0070$ & 3 \% \\
+tidy, box 6 & 1728 & $-1.0014$ & 2 \% \\
+tidy, box 10 & 8000 & $-1.0003$ & 2 \% \\
+random texts & 3000 & $-1.007$ and $-0.998$ & 9 and 5 \% \\
+random, evened out & 3000 & $-1.005$ and $-1.002$ & 4 and 3 \% \\\bottomrule
+\end{tabular}\end{center}
+
+(In a closed box all matter must add up to zero, compare L691, so an even background is taken away. Texts closer than two and a half steps are left out. The error is measured against the whole range of $u$.) Nothing was adjusted. \C{L711} That blocks can reproduce Newton's law was expected, others have shown it for other floors \cite{hamber}. For our story it matters because Section~\ref{sec:bend} ended with ``matter does not gravitate''. With free lengths it does.
+
+What is missing? The law is put in by hand. It holds here for weak gravity and for things at rest. Waves of gravity, black holes and a growing universe are not covered. And we do not know how lengths, which are real numbers, would come out of a world made of texts.
+
+\subsection{Can the electrons do it themselves?}
+
+In 1967 Andrei Sakharov had a beautiful idea: perhaps gravity is no law of its own. The sea of electrons fills all of space. If space is bent, the sea has to change, and that costs or saves energy. This cost would \emph{be} gravity \cite{visser}. We tested it. We stretched and squeezed our floor in waves and added up the energy of the whole sea.
+
+The sea does react. Per text and per squared strength of the wave its energy changes by
+\[ -2.72+0.008\,q^2 \quad\text{or}\quad -1.51+0.011\,q^2, \]
+depending on which of two equally good recipes for the electron we use ($q$ says how short the wave is). Gravity sits in the second term, and for attraction it would have to be \emph{negative}. It is positive. \C{L712} So this electron alone would push things apart. Moreover the first term, a constant push on all of space, is a hundred times larger, and the result depends on details of the recipe. All this is a known weakness of Sakharov's idea: strength and even sign depend on the smallest details and on which particles exist. The dream is not dead, since we have only one kind of particle, but it does not work here.
+
+\subsection{What keeps a world round?}
+
+Section~\ref{sec:bend} showed that a round world forgets its shape. We tried to help it with a second wish: 12 to 16 partners for each text, since with equal lengths the curvature at a text depends only on its number of partners. We grew six worlds, each 1000 rounds.
+
+\begin{center}\small\begin{tabular}{lcc}\toprule
+second wish & how unequal are the four lowest notes & fifth to first group \\\midrule
+none & 16 and 20 \% & 2.3 and 2.1 \\
+weak & 19 and 25 \% & 1.7 and 1.8 \\
+strong & \textbf{71 and 37 \%} & 1.7 and 1.6 \\\midrule
+a perfect ball & 0 \% & 2.67 \\\bottomrule
+\end{tabular}\end{center}
+
+It made things worse. \C{L713} The strong wish even tears the world into rooms with narrow doors. Every text wants to be flat, and a world in which each place wants to be flat has no reason to be a ball.
+
+But is the roundness lost at all? We asked differently. Keep the list of partners exactly as it is, but let lengths vary. Can the faded world then be drawn on a perfect round ball (the surface of a ball in four dimensions), with every family the right way out? Such a drawing would be a solution of Einstein's law with evenly spread matter and a constant push, his own world model of 1917.
+
+\begin{center}\small\begin{tabular}{lrrr}\toprule
+world & families & folded at the start & folded at the end \\\midrule
+round seed & 33000 & 0 & 0 \\
+grown, no second wish & 51855 & 5889 & 973 \\
+grown, no second wish & 51847 & 5501 & 820 \\
+grown, weak wish & 50830 & 5324 & 873 \\
+grown, weak wish & 50876 & 5501 & 718 \\
+grown, strong wish & 51662 & 26318 & 24062 \\
+grown, strong wish & 51526 & 19025 & 1945 \\\bottomrule
+\end{tabular}\end{center}
+
+Of the four worlds with no or a weak second wish, 98 to 99 of 100 families fit. Pairs then differ in length by about 44 per cent. The four lowest notes agree again to about one per cent. (That the notes return is no surprise once the drawing covers the ball once; the news is that the drawing nearly works.) \C{L714} A small rest stays folded. Either our search is too weak, or these places really do not fit. We cannot tell.
+
+So a good part of the ``fading'' was our own doing. We had insisted that all pairs are equally long. The list says who is near whom, but the shape is made by list \emph{and} lengths together. Still, one thing remains open. The round ball is \emph{a} solution. That a disturbed world returns to it, we have not shown, and Einstein's world of 1917 is known to be unstable in its size.
+
+\subsection{Two atoms become a molecule}
+
+In Section~\ref{sec:bend} we built one atom. Now two. We take slow electrons on the tidy floor. Waves and electric field both come from the list of partners. The unit of length is the size of a hydrogen atom, about 0.05 millionths of a millimetre.
+
+Our first attempt was wrong. A nucleus that sits on a single text pulls too hard, the electron falls into this one text, and the molecule came out far too strong and too small. The cure: a nucleus is a small cloud, about a quarter of an atom wide. We chose its width once, so that a \emph{single} atom has its known energy. After that nothing was chosen any more.
+
+\begin{center}\small\begin{tabular}{lcccc}\toprule
+ & grain 2.0 & grain 2.6 & measured or exact \\\midrule
+two nuclei, one electron: best distance & 2.05 & 2.00 & 2.00 \\
+\quad energy gained & 0.0992 & 0.0972 & 0.1026 \\
+two nuclei, two electrons: best distance & 1.41 & 1.39 & 1.40 \\
+\quad energy gained & 0.159 & 0.155 & 0.1745 \\\bottomrule
+\end{tabular}\end{center}
+
+(Energies in units of 27.2 electronvolts. Grain: steps of the floor per atom size. Distances are the best among those the floor offers.) So two hydrogen atoms do bind, at the right distance, with about nine tenths of the right strength. Most of the missing tenth probably comes from our simple description of how two electrons avoid each other, which can only give too little. \C{L715} Chemistry begins here: from texts and partners to a molecule.
+
+This is ordinary quantum mechanics on an unusual floor. The strength of the electric force was put in, and the nucleus is only a fixed charge. A real proton, made of three quarks, is far away.
+
+\subsection{A twist that shrinks}
+
+Gaps have no charge and do not make good particles. Could a particle be a knot in the directions? Turning a compass is a free choice and costs nothing. But one thing is real: a \emph{sign}. We can arrange it so that an electron that goes around a certain ring comes home with a minus. We made such rings and measured what the sea of electrons pays for them.
+
+\begin{center}\small\begin{tabular}{lccccccc}\toprule
+length of the ring & 5 & 15 & 18 & 28 & 34 & 41 & 52 \\
+energy & 0.14 & 0.55 & 0.71 & 1.15 & 1.44 & 1.76 & 2.32 \\\bottomrule
+\end{tabular}\end{center}
+
+The energy grows with the length, like a stretched rubber band. So a ring pulls itself together, down to a single pair, and then it can vanish. \C{L716} By itself it is no lasting particle. Something would have to hold it open. One hint: the larger the ring, the lower the lowest energy of an electron near it, from $0.57$ without a ring to $0.37$ with the longest. An electron would like to sit on a ring and might hold it open. Nature knows such things: rings of whirl in superfluid helium live on because something flows in them. That is our next attempt.
