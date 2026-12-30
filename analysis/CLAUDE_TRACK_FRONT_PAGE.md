@@ -1,5 +1,7 @@
 # Claude track — front page (as of Pass 13127, 2026-12-28)
 
+**Pass 13146:** NEGATIVE: a lump leaves no lasting curvature outside; the wish is too stiff for gravity, and an Einstein term with equal lengths only counts. Memory of shape fades (8996 texts, 1000 rounds). Gaps are exactly neutral. Positive: hydrogen from the partner list, six levels in order with 2, 2, 2, 4, 2, 4 places, non-s levels within .3 per cent. Fidkowski-Kitaev count 8 reproduced.
+
 **Pass 13145:** Directions from the partner list alone (local maps, comparison, spin signs): electron on the round 5880 world 1.5001 (4) and 2.4977 (12), exact 1.5 and 2.5, nothing adjusted; untidy grown world repaired with three-step maps. Curvature from turning agrees with that from sound to seven per cent with three-step maps. Shape is remembered from about 3000 texts. Charged gaps: clumps of five. Left-handed wave on one face of a stack.
 
 **Pass 13144:** Electron without a twin: frame per text (Wilson type), levels 2, 4, 2; on the round 5880 world 1.4885 and 2.4598 (exact 1.5, 2.5). The twin was a compass; both twins must have equal charge, so not proton and neutron. Round seed 5880 grows by chance to 13997 and stays round for long waves, seed 120 does not; but the new electron fails on the grown world (lowest .26, not 1.5). Price of space about 6 per text. Gaps clump without a final size.
