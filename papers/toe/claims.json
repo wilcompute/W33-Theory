@@ -911,7 +911,7 @@
  },
  {
   "id": "I63",
-  "claim": "On bumpy random lists the shortfall of cut bonds follows curvature with 1.10 to 1.19 of the expected strength (smooth control .96); unlimited search for entanglement crumples the list, so the total is a saddle and not a maximum",
+  "claim": "On bumpy random lists the shortfall of cut bonds follows curvature: eight thrown lists give 1.09 plus or minus .03 of the simple law at 900 texts where the directly measured smooth value is 1.08 (the earlier control of .96 was wrong); unlimited search for entanglement crumples the list, so the total is a saddle and not a maximum",
   "status": "computed",
   "evidence": "analysis/toe_pass13150_greed.py",
   "kill": "a strength leaving the smooth value for larger balls"
@@ -922,5 +922,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13150_round.py",
   "kill": "a clean count with straight blocks on a curved list"
+ },
+ {
+  "id": "I65",
+  "claim": "A local two-speed rule (shape slowly along the gaps, size swaps quickly the opposite way, clocks compared with partners) has no growing direction on the lists tested and ends in the static law with matter",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_matter.py",
+  "kill": "a growing direction at moderate swap speed"
+ },
+ {
+  "id": "I66",
+  "claim": "Blocks of constant curvature restore exact pushes in de Sitter space in real time, with the right number of waves and no false growth until partners are no longer joined by a geodesic; adding points costs no action, so lasting growth needs births and allows them",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_curved.py",
+  "kill": "a false growing wave with short ticks before that moment"
+ },
+ {
+  "id": "I67",
+  "claim": "At fixed content the surface of a D-ball is flat times 1 - R r squared / (2D(D+2)); its sum over Euclidean space-time is a constant minus the Einstein-Hilbert action, while the sum over the balls of one family of observers is the energy constraint; the cosmological constant stays free",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13151_four.py",
+  "kill": "an error in the expansion"
  }
 ]

@@ -5300,7 +5300,7 @@
  },
  {
   "id": "L758",
-  "claim": "In bumpy worlds of 16000 texts the bonds cut by balls fall short in proportion to the local curvature, with strength 1.10 to 1.19 for balls of 900 texts in four worlds where smooth space gives .96; the effect is 10 to 20 per cent too strong and only partly explained",
+  "claim": "In bumpy worlds of 16000 evened texts the bonds cut by balls fall short in proportion to the local curvature, with strength 1.10 to 1.19 for balls of 900 texts in four worlds; the yardstick of .96 first given was wrong, the right one is 1.08 (see L772), and evening the texts adds a few per cent",
   "status": "computed",
   "evidence": "analysis/toe_pass13150_sum.py",
   "kill": "a strength that moves away from the smooth value for larger balls"
@@ -5339,5 +5339,68 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13150_both.py",
   "kill": "a reading of entanglement that beats the most even flat set"
+ },
+ {
+  "id": "L764",
+  "claim": "A local rule with two speeds (pairs change slowly by their missing angle, partners swap size quickly in the opposite sense) has no growing direction on round lists of 100, 120 and 150 texts, where the slow part alone has 95, 115 and 145; it restores a tidy world bumped by 8 per cent to exact rest, while greed in either sense tears it",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_settle.py",
+  "kill": "a growing direction at swap speed 1 to 3 on a list without broken families"
+ },
+ {
+  "id": "L765",
+  "claim": "With clocks and matter the same rule, plus clocks that compare with partners and are held back by matter, has no growing direction on flat random floors of 150 and 200 texts and ends in the static law of gravity",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_matter.py",
+  "kill": "a floor on which the rule runs away or ends elsewhere"
+ },
+ {
+  "id": "L766",
+  "claim": "Blocks that are pieces of de Sitter's world make pushes in space and time free to rounding, give the right number of waves, and show no false growing wave in real time on the tidy world and on untidy worlds of 60 texts if ticks are short; straight blocks gave 690 false ones on the tidy world",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_curved.py",
+  "kill": "a wave that grows with short ticks before any pair reaches the limit"
+ },
+ {
+  "id": "L767",
+  "claim": "In a growing world with a fixed list all waves blow up at the tick in which partners become too distant for any straight line to join them; on the tidy world this is at time 1.843 and is seen in the tick from 1.75 to 1.85",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_curved.py",
+  "kill": "a fixed list that carries waves far beyond this moment"
+ },
+ {
+  "id": "L768",
+  "claim": "With blocks of the same even curvature as the world, adding a text at any place leaves all gaps zero and the action unchanged",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13151_curved.py",
+  "kill": "a gap after an exact insertion"
+ },
+ {
+  "id": "L769",
+  "claim": "Births in the family with most room, rough lengths, the rule of rest and trading of pairs grow a round world from 5 to 100 texts in three runs, exactly at rest after every birth, with 13 partners on average and at most 18; 3, 7 and 18 births had to be repeated, and one run started from 30 scattered texts got stuck",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_birth.py",
+  "kill": "a run from 5 texts that crumples"
+ },
+ {
+  "id": "L770",
+  "claim": "A ball of fixed content in D dimensions has the flat surface times 1 - R r squared / (2 D (D + 2)); summed over space-time with time as a fourth direction this is a constant minus the full Einstein-Hilbert action; for one family of observers in real time the sum over space gives the energy constraint instead",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13151_four.py",
+  "kill": "an error in the expansion"
+ },
+ {
+  "id": "L771",
+  "claim": "For 4000 texts thrown on a round four-dimensional world the bonds cut per true surface are constant to about 1 per cent from 480 to 2000 texts, while per flat surface they fall by 38 per cent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_four.py",
+  "kill": "a drift that does not fade on finer lists"
+ },
+ {
+  "id": "L772",
+  "claim": "The excess reported in L758 came mainly from a wrong yardstick: measured directly, the smooth strength is 1.02 to 1.08 for balls of 120 to 900 texts, and eight thrown worlds give 1.09 plus or minus .03 at 900, in agreement",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13151_area.py",
+  "kill": "more worlds that leave the directly measured value"
  }
 ]
