@@ -1,0 +1,576 @@
+{
+  "exact_PH_SU2": true,
+  "volume_uniform_analytic_bounds": [
+    {
+      "B": 2,
+      "R": 100000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 6.714348047707609e-05,
+      "minimum_lowpass_spectral_mass": 0
+    },
+    {
+      "B": 2,
+      "R": 1000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 6.714348047707609e-07,
+      "minimum_lowpass_spectral_mass": 0.9854962960440535
+    },
+    {
+      "B": 2,
+      "R": 10000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 6.714348047707609e-09,
+      "minimum_lowpass_spectral_mass": 0.9998549629604405
+    },
+    {
+      "B": 2,
+      "R": 100000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 6.714348047707608e-11,
+      "minimum_lowpass_spectral_mass": 0.9999985496296044
+    },
+    {
+      "B": 4,
+      "R": 100000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 0.0042971827505328694,
+      "minimum_lowpass_spectral_mass": 0
+    },
+    {
+      "B": 4,
+      "R": 1000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 4.29718275053287e-05,
+      "minimum_lowpass_spectral_mass": 0.5359014142814573
+    },
+    {
+      "B": 4,
+      "R": 10000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 4.2971827505328695e-07,
+      "minimum_lowpass_spectral_mass": 0.9953590141428146
+    },
+    {
+      "B": 4,
+      "R": 100000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 4.297182750532869e-09,
+      "minimum_lowpass_spectral_mass": 0.9999535901414282
+    },
+    {
+      "B": 8,
+      "R": 100000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 0.27501969603410364,
+      "minimum_lowpass_spectral_mass": 0
+    },
+    {
+      "B": 8,
+      "R": 1000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 0.0027501969603410366,
+      "minimum_lowpass_spectral_mass": 0
+    },
+    {
+      "B": 8,
+      "R": 10000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 2.7501969603410365e-05,
+      "minimum_lowpass_spectral_mass": 0.8514892501952973
+    },
+    {
+      "B": 8,
+      "R": 100000000.0,
+      "eta": 0.1,
+      "excited_atom_sum_upper": 2.750196960341036e-07,
+      "minimum_lowpass_spectral_mass": 0.998514892501953
+    }
+  ],
+  "block_checks": 160,
+  "block_maxres": 4.602741507868935e-16,
+  "block_results": [
+    {
+      "B": 2,
+      "lowpass_velocity_supercell": 0.5,
+      "velocity_original_position": 1,
+      "minimal_doubler_momentum": 1.5707963267948966,
+      "nodes": [
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.0
+        },
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.9999999999999999
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.9999999999999999
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.9999999999999998
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.9999999999999999
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.9999999999999998
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.9999999999999998
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 2.9999999999999996
+        }
+      ]
+    },
+    {
+      "B": 3,
+      "lowpass_velocity_supercell": 0.3333333333333333,
+      "velocity_original_position": 1,
+      "minimal_doubler_momentum": 1.0471975511965976,
+      "nodes": [
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.0
+        },
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.666666666666667
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.666666666666667
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.3333333333333335
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.666666666666667
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.3333333333333335
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.3333333333333335
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 1.9999999999999991
+        }
+      ]
+    },
+    {
+      "B": 4,
+      "lowpass_velocity_supercell": 0.25,
+      "velocity_original_position": 1,
+      "minimal_doubler_momentum": 0.7853981633974483,
+      "nodes": [
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.0
+        },
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.5
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.5
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.0
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.5
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.0
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 1.0
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 1.5
+        }
+      ]
+    },
+    {
+      "B": 8,
+      "lowpass_velocity_supercell": 0.125,
+      "velocity_original_position": 1,
+      "minimal_doubler_momentum": 0.39269908169872414,
+      "nodes": [
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.0
+        },
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.24999999999999997
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.24999999999999997
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.49999999999999994
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.24999999999999997
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.4999999999999999
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.4999999999999999
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.7499999999999999
+        }
+      ]
+    },
+    {
+      "B": 16,
+      "lowpass_velocity_supercell": 0.0625,
+      "velocity_original_position": 1,
+      "minimal_doubler_momentum": 0.19634954084936207,
+      "nodes": [
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.0
+        },
+        {
+          "Kpi": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.125
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.125
+        },
+        {
+          "Kpi": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.25
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.125
+        },
+        {
+          "Kpi": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.25
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "chirality": 1,
+          "coupling_gram": 0.25
+        },
+        {
+          "Kpi": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "chirality": -1,
+          "coupling_gram": 0.375
+        }
+      ]
+    }
+  ],
+  "atom_gap": 0.8284271247461903,
+  "atom_charge_moments": [
+    0,
+    220,
+    0,
+    13684
+  ],
+  "atom_composite_checks": 30,
+  "atom": [
+    {
+      "charge": -9,
+      "pole_min_abs": 162.54813048323746,
+      "elementary_G0_eigenvalues": [
+        6.013663801787847e-18,
+        8.133721583210247e-18
+      ],
+      "nullity": 2,
+      "completed_G0_min_singular_value": 0.9999999999998805,
+      "first_moment": [
+        -1.4291596126739737e-13,
+        -1.8727989401638757e-13
+      ]
+    },
+    {
+      "charge": -5,
+      "pole_min_abs": 50.63631465423602,
+      "elementary_G0_eigenvalues": [
+        -4.572214923771517e-18,
+        4.917001349913049e-18
+      ],
+      "nullity": 2,
+      "completed_G0_min_singular_value": 0.9999999999999878,
+      "first_moment": [
+        -5.400551119567404e-15,
+        3.93941137771019e-14
+      ]
+    },
+    {
+      "charge": -1,
+      "pole_min_abs": 2.5923591472464005,
+      "elementary_G0_eigenvalues": [
+        -2.7604301993554237e-16,
+        4.5855436611944325e-17
+      ],
+      "nullity": 2,
+      "completed_G0_min_singular_value": 0.9999999999999981,
+      "first_moment": [
+        -2.589928831934615e-16,
+        -1.7400971800689088e-16
+      ]
+    },
+    {
+      "charge": 7,
+      "pole_min_abs": 98.3204784886942,
+      "elementary_G0_eigenvalues": [
+        3.61623392465287e-18,
+        7.419635224363768e-18
+      ],
+      "nullity": 2,
+      "completed_G0_min_singular_value": 0.9999999999999659,
+      "first_moment": [
+        -7.388701130877216e-14,
+        -8.868520540552398e-14
+      ]
+    },
+    {
+      "charge": 8,
+      "pole_min_abs": 129.2668743119373,
+      "elementary_G0_eigenvalues": [
+        3.675374753371285e-18,
+        5.292677413748001e-18
+      ],
+      "nullity": 2,
+      "completed_G0_min_singular_value": 0.999999999999959,
+      "first_moment": [
+        -2.2833460247020724e-14,
+        -6.317099954184304e-14
+      ]
+    }
+  ],
+  "max_resolvent_completion_error": 1.1035671120730942e-13,
+  "max_local_dressing_error": 1.169528783502207e-15
+}
+

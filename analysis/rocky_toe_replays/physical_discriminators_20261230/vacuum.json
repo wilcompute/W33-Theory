@@ -1,0 +1,46 @@
+{
+  "observer": {
+    "tensors": 96,
+    "max_reconstruction": 1.0810796702287462e-14,
+    "max_fraction_of_noise_bound": 0.9963794145393945,
+    "calibration_speed": 0.4,
+    "verification_speed": 0.7,
+    "hidden_quartic_max_second_shell_residual": 0.1455300000000026
+  },
+  "supercharge": {
+    "cases": 8,
+    "max_anticommutator": 1.7763568394002505e-15,
+    "max_nilpotence": 1.3322676295501878e-15,
+    "scope": "exclude top two truncated levels of each oscillator to retain exact CCR on tested input columns"
+  },
+  "random_cases": 32,
+  "frequency_checks": 128,
+  "max_direct_Fock_sum_residual": 3.552713678800501e-15,
+  "max_mixed_kernel": 2.220446049250313e-16,
+  "max_sign_free_strain_residual": 3.552713678800501e-15,
+  "max_frozen_cancellation_residual": 3.1086244689504383e-15,
+  "minimum_sampled_strain_kernel": 0.00022910155576923093,
+  "rotation": {
+    "T": 3.0,
+    "theta_peak": 0.3,
+    "fermion_no_shift": 0.11525578063195319,
+    "fermion_with_shift": 1.7685852782278744e-12,
+    "boson_cutoff": [
+      {
+        "cutoff": 6,
+        "without_shift": 0.009225834655926092,
+        "with_shift": 1.5405714296737695e-08
+      },
+      {
+        "cutoff": 8,
+        "without_shift": 0.009226095126782512,
+        "with_shift": 8.47956427430775e-12
+      },
+      {
+        "cutoff": 10,
+        "without_shift": 0.009226095142424152,
+        "with_shift": 4.40883575963073e-15
+      }
+    ]
+  }
+}

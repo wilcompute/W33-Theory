@@ -1,0 +1,189 @@
+{
+  "counts": {
+    "bell_density_comparisons": 315,
+    "calibration_tests": 84,
+    "causality_tests": 315,
+    "phase_contrasts": 630
+  },
+  "description": "Restricted common-memory partial-SWAP collision comparator, not a cosmological photon identification.",
+  "incoherent_shared_swap_null": {
+    "may_carry_quantum_memory": true,
+    "phase": 0.0,
+    "same_lag_channel": true
+  },
+  "independent_null": {
+    "F_qutrit": 0.1111111111111111,
+    "lambda_lag": 0.0,
+    "phase": 0.0
+  },
+  "lag_optima": [
+    {
+      "first_dimension": 6,
+      "lambda_max": 0.14814814814814814,
+      "m": 1,
+      "t_opt": 0.6666666666666666
+    },
+    {
+      "first_dimension": 16,
+      "lambda_max": 0.0625,
+      "m": 2,
+      "t_opt": 0.5
+    },
+    {
+      "first_dimension": 28,
+      "lambda_max": 0.03456,
+      "m": 3,
+      "t_opt": 0.4
+    },
+    {
+      "first_dimension": 45,
+      "lambda_max": 0.02194787379972565,
+      "m": 4,
+      "t_opt": 0.3333333333333333
+    },
+    {
+      "first_dimension": 65,
+      "lambda_max": 0.015178320986275156,
+      "m": 5,
+      "t_opt": 0.2857142857142857
+    },
+    {
+      "first_dimension": 89,
+      "lambda_max": 0.0111236572265625,
+      "m": 6,
+      "t_opt": 0.25
+    },
+    {
+      "first_dimension": 117,
+      "lambda_max": 0.008502833725967445,
+      "m": 7,
+      "t_opt": 0.2222222222222222
+    },
+    {
+      "first_dimension": 149,
+      "lambda_max": 0.0067108864,
+      "m": 8,
+      "t_opt": 0.2
+    },
+    {
+      "first_dimension": 184,
+      "lambda_max": 0.0054315407171439175,
+      "m": 9,
+      "t_opt": 0.18181818181818182
+    },
+    {
+      "first_dimension": 222,
+      "lambda_max": 0.0044862661913846035,
+      "m": 10,
+      "t_opt": 0.16666666666666666
+    },
+    {
+      "first_dimension": 265,
+      "lambda_max": 0.003768043849111735,
+      "m": 11,
+      "t_opt": 0.15384615384615385
+    },
+    {
+      "first_dimension": 311,
+      "lambda_max": 0.0032095374267584673,
+      "m": 12,
+      "t_opt": 0.14285714285714285
+    }
+  ],
+  "max_budget_residual": 2.220446049250313e-16,
+  "max_residuals": {
+    "causal": 1.6667795129466247e-16,
+    "direct": 2.220446049250313e-16,
+    "late": 6.661338147750939e-16,
+    "marginals": 4.996003610813204e-16,
+    "negativity": 1.1102230246251565e-15,
+    "phase": 2.7755575615628914e-16,
+    "positivity": 1.225589145537017e-16,
+    "trace": 9.992007221626409e-16,
+    "unitary": 2.2610626239330836e-16
+  },
+  "phase_ideal_iid_trials_at_t075_99pct": 402,
+  "representative_rows": [
+    {
+      "F_bell": 0.43111111111111133,
+      "d": 3,
+      "lambda_lag": 0.36,
+      "negativity": 0.14666666666666675,
+      "null_F": 0.1111111111111111,
+      "phase": -0.2939387691339813,
+      "spacers": 0,
+      "t": 0.6
+    },
+    {
+      "F_bell": 0.23911111111111125,
+      "d": 3,
+      "lambda_lag": 0.144,
+      "negativity": -0.0,
+      "null_F": 0.1111111111111111,
+      "phase": -0.11757550765359252,
+      "spacers": 1,
+      "t": 0.6
+    },
+    {
+      "F_bell": 0.16231111111111116,
+      "d": 3,
+      "lambda_lag": 0.05760000000000001,
+      "negativity": -0.0,
+      "null_F": 0.1111111111111111,
+      "phase": -0.047030203061437,
+      "spacers": 2,
+      "t": 0.6
+    },
+    {
+      "F_bell": 0.11930311111111114,
+      "d": 3,
+      "lambda_lag": 0.009216000000000002,
+      "negativity": -0.0,
+      "null_F": 0.1111111111111111,
+      "phase": -0.007524832489829922,
+      "spacers": 4,
+      "t": 0.6
+    },
+    {
+      "F_bell": 0.6111111111111112,
+      "d": 3,
+      "lambda_lag": 0.5625,
+      "negativity": 0.4166666666666666,
+      "null_F": 0.1111111111111111,
+      "phase": -0.3247595264191644,
+      "spacers": 0,
+      "t": 0.75
+    },
+    {
+      "F_bell": 0.2361111111111111,
+      "d": 3,
+      "lambda_lag": 0.140625,
+      "negativity": -0.0,
+      "null_F": 0.1111111111111111,
+      "phase": -0.08118988160479111,
+      "spacers": 1,
+      "t": 0.75
+    },
+    {
+      "F_bell": 0.14236111111111108,
+      "d": 3,
+      "lambda_lag": 0.03515625,
+      "negativity": -0.0,
+      "null_F": 0.1111111111111111,
+      "phase": -0.02029747040119778,
+      "spacers": 2,
+      "t": 0.75
+    },
+    {
+      "F_bell": 0.11306423611111105,
+      "d": 3,
+      "lambda_lag": 0.002197265625,
+      "negativity": -0.0,
+      "null_F": 0.1111111111111111,
+      "phase": -0.0012685919000748613,
+      "spacers": 4,
+      "t": 0.75
+    }
+  ],
+  "threshold_abs_phase": 0.16237976320958225
+}

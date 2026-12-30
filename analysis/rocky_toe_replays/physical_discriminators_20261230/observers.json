@@ -1,0 +1,303 @@
+{
+  "observer": {
+    "target_G": [
+      [
+        0.3,
+        0.07,
+        -0.046,
+        0.021
+      ],
+      [
+        0.07,
+        0.09,
+        0.031,
+        -0.025
+      ],
+      [
+        -0.046,
+        0.031,
+        -0.05,
+        0.017
+      ],
+      [
+        0.021,
+        -0.025,
+        0.017,
+        0.02
+      ]
+    ],
+    "tensor_checks": 60,
+    "two_speed_tests": [
+      {
+        "speed": 0.35,
+        "radius": 0.08,
+        "condition": 55.46226057127916,
+        "tensor_error": 0.0001559663172428698,
+        "heldout_speed": 0.53,
+        "heldout_error": 2.3814967005986176e-05,
+        "max_single_error": 9.476233703470394e-05
+      },
+      {
+        "speed": 0.35,
+        "radius": 0.04,
+        "condition": 55.46226057127916,
+        "tensor_error": 3.897666267304703e-05,
+        "heldout_speed": 0.53,
+        "heldout_error": 5.948950830947375e-06,
+        "max_single_error": 2.368444043387985e-05
+      },
+      {
+        "speed": 0.35,
+        "radius": 0.02,
+        "condition": 55.46226057127916,
+        "tensor_error": 9.743129375107903e-06,
+        "heldout_speed": 0.53,
+        "heldout_error": 1.4869633607750288e-06,
+        "max_single_error": 5.920721907026749e-06
+      },
+      {
+        "speed": 0.7,
+        "radius": 0.08,
+        "condition": 26.21898306869229,
+        "tensor_error": 0.00028012294858313413,
+        "heldout_speed": 0.53,
+        "heldout_error": 5.41148910263578e-05,
+        "max_single_error": 0.0004477715034425511
+      },
+      {
+        "speed": 0.7,
+        "radius": 0.04,
+        "condition": 26.21898306869229,
+        "tensor_error": 6.998466786728424e-05,
+        "heldout_speed": 0.53,
+        "heldout_error": 1.3513377586593656e-05,
+        "max_single_error": 0.00011187765402143057
+      },
+      {
+        "speed": 0.7,
+        "radius": 0.02,
+        "condition": 26.21898306869229,
+        "tensor_error": 1.7493265266861445e-05,
+        "heldout_speed": 0.53,
+        "heldout_error": 3.377400236481698e-06,
+        "max_single_error": 2.7965346200753416e-05
+      }
+    ],
+    "signed_trace_checks": 4
+  },
+  "coherent": {
+    "lattice_sites": 343,
+    "rows": [
+      {
+        "radius": 1.0,
+        "sites": 7,
+        "amplitude": 0.125,
+        "entropy": 0.5174474756521156,
+        "entropy_change": 0.0,
+        "modular_energy": 0.1690180290343235,
+        "relative_entropy": 0.1690180290343235,
+        "energy": 0.10441713844106974,
+        "momentum_plus": -0.05304659452305686,
+        "momentum_minus": 0.05304659452305686,
+        "min_symplectic_eigenvalue": 0.5000521145309776
+      },
+      {
+        "radius": 1.0,
+        "sites": 7,
+        "amplitude": 0.5,
+        "entropy": 0.5174474756521156,
+        "entropy_change": 0.0,
+        "modular_energy": 2.704288464549176,
+        "relative_entropy": 2.704288464549176,
+        "energy": 1.6706742150571159,
+        "momentum_plus": -0.8487455123689097,
+        "momentum_minus": 0.8487455123689097,
+        "min_symplectic_eigenvalue": 0.5000521145309776
+      },
+      {
+        "radius": 1.0,
+        "sites": 7,
+        "amplitude": 1.0,
+        "entropy": 0.5174474756521156,
+        "entropy_change": 0.0,
+        "modular_energy": 10.817153858196704,
+        "relative_entropy": 10.817153858196704,
+        "energy": 6.6826968602284635,
+        "momentum_plus": -3.394982049475639,
+        "momentum_minus": 3.394982049475639,
+        "min_symplectic_eigenvalue": 0.5000521145309776
+      },
+      {
+        "radius": 1.0,
+        "sites": 7,
+        "amplitude": 2.0,
+        "entropy": 0.5174474756521156,
+        "entropy_change": 0.0,
+        "modular_energy": 43.26861543278682,
+        "relative_entropy": 43.26861543278682,
+        "energy": 26.730787440913854,
+        "momentum_plus": -13.579928197902555,
+        "momentum_minus": 13.579928197902555,
+        "min_symplectic_eigenvalue": 0.5000521145309776
+      },
+      {
+        "radius": 1.45,
+        "sites": 19,
+        "amplitude": 0.125,
+        "entropy": 0.9929581318999374,
+        "entropy_change": 0.0,
+        "modular_energy": 0.23867405929161903,
+        "relative_entropy": 0.23867405929161903,
+        "energy": 0.10441713844106974,
+        "momentum_plus": -0.05304659452305686,
+        "momentum_minus": 0.05304659452305686,
+        "min_symplectic_eigenvalue": 0.5000138851312667
+      },
+      {
+        "radius": 1.45,
+        "sites": 19,
+        "amplitude": 0.5,
+        "entropy": 0.9929581318999374,
+        "entropy_change": 0.0,
+        "modular_energy": 3.8187849486659045,
+        "relative_entropy": 3.8187849486659045,
+        "energy": 1.6706742150571159,
+        "momentum_plus": -0.8487455123689097,
+        "momentum_minus": 0.8487455123689097,
+        "min_symplectic_eigenvalue": 0.5000138851312667
+      },
+      {
+        "radius": 1.45,
+        "sites": 19,
+        "amplitude": 1.0,
+        "entropy": 0.9929581318999374,
+        "entropy_change": 0.0,
+        "modular_energy": 15.275139794663618,
+        "relative_entropy": 15.275139794663618,
+        "energy": 6.6826968602284635,
+        "momentum_plus": -3.394982049475639,
+        "momentum_minus": 3.394982049475639,
+        "min_symplectic_eigenvalue": 0.5000138851312667
+      },
+      {
+        "radius": 1.45,
+        "sites": 19,
+        "amplitude": 2.0,
+        "entropy": 0.9929581318999374,
+        "entropy_change": 0.0,
+        "modular_energy": 61.10055917865447,
+        "relative_entropy": 61.10055917865447,
+        "energy": 26.730787440913854,
+        "momentum_plus": -13.579928197902555,
+        "momentum_minus": 13.579928197902555,
+        "min_symplectic_eigenvalue": 0.5000138851312667
+      },
+      {
+        "radius": 1.75,
+        "sites": 27,
+        "amplitude": 0.125,
+        "entropy": 1.1373717559885943,
+        "entropy_change": 0.0,
+        "modular_energy": 0.2702307625556666,
+        "relative_entropy": 0.2702307625556666,
+        "energy": 0.10441713844106974,
+        "momentum_plus": -0.05304659452305686,
+        "momentum_minus": 0.05304659452305686,
+        "min_symplectic_eigenvalue": 0.5000062073671275
+      },
+      {
+        "radius": 1.75,
+        "sites": 27,
+        "amplitude": 0.5,
+        "entropy": 1.1373717559885943,
+        "entropy_change": 0.0,
+        "modular_energy": 4.323692200890665,
+        "relative_entropy": 4.323692200890665,
+        "energy": 1.6706742150571159,
+        "momentum_plus": -0.8487455123689097,
+        "momentum_minus": 0.8487455123689097,
+        "min_symplectic_eigenvalue": 0.5000062073671275
+      },
+      {
+        "radius": 1.75,
+        "sites": 27,
+        "amplitude": 1.0,
+        "entropy": 1.1373717559885943,
+        "entropy_change": 0.0,
+        "modular_energy": 17.29476880356266,
+        "relative_entropy": 17.29476880356266,
+        "energy": 6.6826968602284635,
+        "momentum_plus": -3.394982049475639,
+        "momentum_minus": 3.394982049475639,
+        "min_symplectic_eigenvalue": 0.5000062073671275
+      },
+      {
+        "radius": 1.75,
+        "sites": 27,
+        "amplitude": 2.0,
+        "entropy": 1.1373717559885943,
+        "entropy_change": 0.0,
+        "modular_energy": 69.17907521425064,
+        "relative_entropy": 69.17907521425064,
+        "energy": 26.730787440913854,
+        "momentum_plus": -13.579928197902555,
+        "momentum_minus": 13.579928197902555,
+        "min_symplectic_eigenvalue": 0.5000062073671275
+      },
+      {
+        "radius": 2.01,
+        "sites": 33,
+        "amplitude": 0.125,
+        "entropy": 1.454961040864648,
+        "entropy_change": 0.0,
+        "modular_energy": 0.36750287810249277,
+        "relative_entropy": 0.36750287810249277,
+        "energy": 0.10441713844106974,
+        "momentum_plus": -0.05304659452305686,
+        "momentum_minus": 0.05304659452305686,
+        "min_symplectic_eigenvalue": 0.5000000142648438
+      },
+      {
+        "radius": 2.01,
+        "sites": 33,
+        "amplitude": 0.5,
+        "entropy": 1.454961040864648,
+        "entropy_change": 0.0,
+        "modular_energy": 5.880046049639884,
+        "relative_entropy": 5.880046049639884,
+        "energy": 1.6706742150571159,
+        "momentum_plus": -0.8487455123689097,
+        "momentum_minus": 0.8487455123689097,
+        "min_symplectic_eigenvalue": 0.5000000142648438
+      },
+      {
+        "radius": 2.01,
+        "sites": 33,
+        "amplitude": 1.0,
+        "entropy": 1.454961040864648,
+        "entropy_change": 0.0,
+        "modular_energy": 23.520184198559537,
+        "relative_entropy": 23.520184198559537,
+        "energy": 6.6826968602284635,
+        "momentum_plus": -3.394982049475639,
+        "momentum_minus": 3.394982049475639,
+        "min_symplectic_eigenvalue": 0.5000000142648438
+      },
+      {
+        "radius": 2.01,
+        "sites": 33,
+        "amplitude": 2.0,
+        "entropy": 1.454961040864648,
+        "entropy_change": 0.0,
+        "modular_energy": 94.08073679423815,
+        "relative_entropy": 94.08073679423815,
+        "energy": 26.730787440913854,
+        "momentum_plus": -13.579928197902555,
+        "momentum_minus": 13.579928197902555,
+        "min_symplectic_eigenvalue": 0.5000000142648438
+      }
+    ],
+    "global_energy": 6.6826968602284635,
+    "momentum_proxy": -3.394982049475639
+  }
+}

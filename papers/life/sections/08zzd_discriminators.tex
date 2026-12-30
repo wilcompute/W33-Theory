@@ -1,0 +1,399 @@
+\section{Discriminating physical responses and temporal exchange}\label{sec:discriminators}
+\emph{In plain words: two models can have the same energies and still
+respond differently to a moving clock. Two states can have identical
+entanglement in every region and still carry different energy. Two
+apparently separate photons can share correlations without having
+a common coherent memory. This section gives explicit tests that
+tell these cases apart.}
+
+\subsection{An exact supersymmetric parent, and its gravitational limit}
+Section~\ref{sec:responsesigns} proved that the subtracted filled-sea
+conformal response is positive, and that a canonical oscillator can
+cancel it. A dynamically different positive oscillator has kinetic
+matrix $N$ and stiffness $HNH$:
+\[
+ H_b=\tfrac12(p^{\mathsf T}Np+x^{\mathsf T}HNHx),
+ \qquad H_f=c^\dagger\sqrt N H\sqrt N c .
+\]
+For finite real symmetric invertible $H$ and positive diagonal $N$,
+both have the same absolute one-particle frequencies. Remarkably,
+the cancellation comes from a local supersymmetric quantum-mechanical
+parent. Put $D=p-iHx$ and $Q=c^\dagger\sqrt N D$. Since the components
+of $D$ commute, $Q^2=0$ and the canonical algebras give
+\[
+ \tfrac12\{Q,Q^\dagger\}=H_b+H_f-\tfrac12\operatorname{Tr}(NH).
+\]
+The exact oscillator plus filled-negative-level ground is unique, with
+zero energy and gap $\min|\operatorname{eig}(\sqrt N H\sqrt N)|$.
+Eight direct truncated-Fock comparisons away from the truncation
+boundary verify the algebra. Locality follows from that of $H$ and
+on-site $N$. This is quadratic supersymmetry, not a derivation of
+physical superpartners or gravity. \C{L773}
+
+For a lapse perturbation $F=\delta N$ and strain $G=\delta H$ at
+$N=I$, the opposite-sign pair of energies $-a,b$ has vertices
+$(b-a)F_{ba}/2+G_{ba}$ for the fermions and
+$-\sqrt{ab}F_{ba}+(b-a)G_{ba}/(2\sqrt{ab})$ for the oscillators.
+Their mixed products cancel at each transition. Writing
+$\omega_i=|\lambda_i|$, the subtracted Euclidean response is
+\[
+ \begin{split}
+ K_{FF}(i\nu)&=\nu^2\chi_F(i\nu)/4,\\
+ K_{FG}(i\nu)&=0,\\
+ K_{GG}(i\nu)&=\frac{\nu^2}{4}\sum_{ij}
+ \frac{(\omega_i+\omega_j)|G_{ij}|^2}
+ {\omega_i\omega_j[(\omega_i+\omega_j)^2+\nu^2]} .
+ \end{split}
+\]
+Here $\chi_F(i\nu)=2\sum_{a,b}(a+b)|F_{ba}|^2/[(a+b)^2+\nu^2]$.
+The strain inertia is strictly positive on every nonzero real
+symmetric strain and the static stiffness vanishes. There is no
+Einstein lapse--strain mixed constraint from this sector alone.
+This extends the frozen-spectrum sign result to all frequencies,
+verified by 128 independent spectral evaluations with direct Fock
+vertices. Positive $N$ variations commuting with the sign projector
+preserve the vacuum exactly, even at finite amplitude and during
+nonuniform time variation. \C{L774}\C{L775}
+
+A time-dependent orthogonal frame $O(t)$ requires a shift. With
+$K=\dot O O^{\mathsf T}$, add $iK$ to the fermion one-particle
+generator and $p^{\mathsf T}Kx$ to the oscillator generator.
+The resulting evolution is exactly the transported static evolution.
+Omitting these inertial terms in a closed rotation creates spurious
+excitations: probability $0.115256$ for the two-level fermion and
+$0.0092261$ for its oscillator in the numerical control. Adding the
+shift reduces them to numerical zero. This is a frame-motion Ward
+identity, not closure of the gravitational constraints. \C{L776}
+
+\subsection{Ten real-time observer tests and a counterexample to entropy-only sources}
+The Euclidean four-ball result in Section~\ref{sec:rest} is not a
+Lorentzian average. There is no finite invariant probability on the
+future timelike unit hyperboloid, and positive averages of
+$u^a u^b$ are positive semidefinite as coordinate matrices, not
+proportional to an indefinite metric. A signed algebraic quadrature
+can reconstruct the trace of a symmetric residual $S$ using the rest
+observer and six axial boosts $u_{i\pm}=\gamma(e_0\pm v e_i)$:
+\[
+ \operatorname{tr}_g S=
+ \frac{\sum_{i,\pm} S(u_{i\pm},u_{i\pm})}{2\gamma^2 v^2}
+ -(1+3/v^2)S_{00}.
+\]
+Its negative coefficient cannot be interpreted as a positive
+entropy average. \C{L777}
+
+Three additional mixed probes
+$\gamma(e_0+v(e_i+e_j)/\sqrt2)$ reconstruct all ten components;
+if every contraction is $C$, then $S=-Cg$. Fit at one speed and
+test another: a non-tensor response can fit ten fixed-speed readings
+perfectly. The actual geometry comparator starts from an algebraic
+Riemann tensor with nonzero momentum and off-diagonal stresses,
+plus a Ricci-free Weyl component. For arbitrary observer $u$ the
+spacelike geodesic-ball curvature trace is $2G(u,u)$. Jacobson's
+fixed-volume small-ball area relation \cite{jacobson} is
+\[
+ \delta A=-\frac{4\pi r^4}{15}G(u,u)+O(r^6).
+\]
+Integrating a supplied quadratic Riemann normal metric, solving the
+volume and reconstructing at speeds $.35,.70$ and radius $.02$
+gives tensor errors $9.74\,10^{-6}$ and $1.75\,10^{-5}$.
+Held-out speed $.53$ errors are $1.49\,10^{-6}$ and
+$3.38\,10^{-6}$. Halving radius reduces these errors by four.
+This is a moving-source local metric replay, not a simulation of
+a native Lorentzian ball entropy operator. \C{L778}
+
+There is also an exact limitation to the use of entropy alone as
+a matter source beyond first order. In a finite harmonic lattice
+$H=(p^{\mathsf T}p+x^{\mathsf T}Kx)/2$, an arbitrary coherent
+displacement factors into local Weyl unitaries. For every region
+its reduced density matrix is unitarily conjugate to its vacuum
+reduction; \emph{every} subsystem entropy is unchanged, also at
+every time under free evolution. Yet the energy increases by
+$(p_0^{\mathsf T}p_0+q^{\mathsf T}Kq)/2$.
+The exact relative entropy to the regional vacuum is
+\[
+ D(\rho_A\Vert\sigma_A)=\delta\langle -\log\sigma_A\rangle-\delta S_A
+ =\delta\langle -\log\sigma_A\rangle>0
+\]
+for a nonzero regional displacement in a faithful reduction.
+On a $7^3$ periodic scalar lattice, two opposite momentum
+packets give identical entropies and energy $6.68270$, with
+opposite central-difference momentum proxies $\mp3.39498$.
+In a 27-site region, the actual Gaussian modular energy and
+relative entropy are both $17.29477$ at unit amplitude.
+This does not contradict the first-order entropy law: energy is
+quadratic in coherent amplitude. It is a reason not to extend
+an entropy-only balance to finite matter perturbations without
+the relative-entropy contribution or another physical source law.
+\C{L779}\C{L780}
+
+\subsection{Non-Abelian curvature from coherently tagged records}
+The 28 hexagons of Heawood have graph cycle rank eight. More
+strongly, eight explicitly selected hexagons form a free-group
+basis after collapsing a rooted spanning tree. Their chord words
+are $1,-2,3,(4,1),5,6,7,8$, with the signs denoting inverse
+edges. Elementary Nielsen moves invert this list. Thus eight based
+matrix Wilson measurements reconstruct arbitrary compact-group
+link data up to gauge and common root conjugation. The 20
+remaining hexagons give word consistency checks, not a three-cell
+Bianchi identity. \C{L781}
+
+Two coherent intermediate site phase tags yield the complex
+Fourier coefficient $\operatorname{Tr}(\rho A_l^\dagger A_k)$.
+In the opposite-vertex short-time hexagon experiment, division by
+the known $4t^6$ hopping product gives the based Wilson matrix
+expectation. Four independent spin preparations for $SU(2)$ and
+nine tag settings per hexagon require 288 conditional settings
+per time. A tree-transported common reference is necessary.
+The actual 28-mode simulation checked 10368 probability settings;
+Richardson extrapolation gives worst matrix error $1.50\,10^{-4}$.
+Gauge and dephasing identities hold to numerical precision.
+\C{L782}
+
+One can even eliminate the trusted spin basis given an additional
+controlled-loop rail. Write the eight $SU(2)$ elements as unit
+quaternions $a_i I-i\mathbf v_i\cdot\boldsymbol\sigma$.
+Single traces give scalars; pair traces determine dot products;
+triple traces extract oriented triple products. Two nonparallel
+anchor vectors specify a frame, so at most 27 traces reconstruct
+the whole tuple up to simultaneous conjugation, including
+rank-deficient cases with fewer queries. Opposite quaternion
+triads have identical single and pair traces but triple half
+traces $-1$ and $+1$. These are explicit higher-order orientation
+records, not a claim that the exchange autonomously supplies the
+phase control or a spacetime spin connection. \C{L783}
+
+For a supplied cubical cell, the exact rooted oriented Bianchi
+product of the six face words freely reduces to the identity.
+Sixty random $SU(2)$, $SU(3)$ and $SU(4)$ link data verify it.
+Independently conjugating one face preserves each individual
+scalar face trace, yet violates the matrix identity with residual
+at least $0.6505$ in the tested controls. Scalar face records
+are insufficient to check this actual three-cell consistency.
+This is a kinematic identity, not dynamical Yang--Mills or
+Einstein closure. \C{L784}
+
+\subsection{A restricted shared-process photon hypothesis can fail quantitatively}
+Consider independently prepared $d$-level optical signals interacting
+with one retained memory, initially $I/d$. Each acts by the same
+coherent partial SWAP with strength $t=\sin^2\theta$, and each
+intervening signal is replaced by $I/d$ and discarded.
+The direct one-use depolarizing contraction $r=1-t$ calibrates
+the shared exchange strength. After destroying the first signal
+and inserting $m$ such spacers, the later signal has reference
+transfer contraction
+\[
+ \lambda_m=t^2(1-t)^m,\qquad
+ F_m=\frac{1+(d^2-1)\lambda_m}{d^2}.
+\]
+The full sum of direct and delayed contractions is one. The
+ordinary independent fresh-memory comparator has $\lambda_m=0$
+despite identical direct contraction. For $m\geq1$, maximization
+over $t$ yields $4m^m/(m+2)^{m+2}$; in particular the qutrit
+retrieval is entanglement-breaking after one unobserved spacer,
+even though history correlations survive. \C{L785}
+
+Moreover, a stochastic SWAP mixture can mimic all these passive
+marginals. Prepare the first input $|0\rangle$ and read a later
+signal initialized in $(|0\rangle+|1\rangle)/\sqrt2$ with the
+imaginary Pauli quadrature $Y_{01}$. The coherent controlled
+comparison yields
+\[
+ W_m=-t\sqrt{t(1-t)}(1-t)^m,\qquad
+ \frac{W_m}{\lambda_m}=-\sqrt{\frac{1-t}{t}} .
+\]
+Both the stochastic and independent nulls have zero quadrature.
+The sign assumes the specified exchange and readout conventions.
+This is a calibrated prediction without additional lag-dependent
+fit parameters, not a claim that the real electromagnetic vacuum
+contains this retained memory. Physical source independence,
+loss and all conventional memory channels must be assessed.
+\C{L786}
+
+A different falsifier does not require partial SWAP. Suppose
+the only persistent memory has dimension $D$, and every identical
+spacer induces the same channel $T$. After two differing writes
+the read response has the form $h_m=\operatorname{Tr}(O T^m\Delta\rho)$
+with traceless $\Delta\rho$. Its Hankel matrix $h_{i+j}$ has rank
+at most $D^2-1$. A four-level rotating control with Singer phases
+$\{0,1,3,9\}$ modulo 13 gives exact response $3/4$ at multiples
+of 13 and $-1/16$ otherwise. The 13-square Hankel matrix is
+$(13P-J)/16$ with singular values $13/16$ twelve times and zero
+once. A simultaneous entry error smaller than $1/16$ suffices
+to exclude a qutrit-only stationary memory in this control.
+In general a Singer difference set at prime power $q$ gives
+a rank-$q(q+1)$ history in dimension $q+1$; the count is
+verified through 133 lag coordinates, with the dimension lower
+bound attained by the supplied rotation.
+Uncounted classical controller memory or a changing spacer law
+would invalidate the inference. This test does not prove or
+refute the unconstrained metaphysical identity of all photons.
+\C{L787}
+
+\subsection{A refinable sphere beyond the finite-subgroup obstruction}
+Sample $S^3$ with positive Hopf quadrature of sufficient polynomial
+degree. The normalized kernel $((1+x\cdot y)/2)^p$ has exact scalar
+harmonic eigenvalues
+\[
+ \lambda_l=\frac{p!(p+2)!}{(p-l)!(p+l+2)!},\quad 0\le l\le p ,
+\]
+and zero above the band. Spin-twisted convolution gives commuting
+adjacency operators $K,B$. The Dirac differences
+$(p+3)(B-K)/2$ yield the invariant-frame sphere Dirac branches
+at fixed angular rank, with signed multiplets $(l+1)(l+2)$
+and exact Killing quartet. Five actual quadrature matrices,
+72 to 784 sites, verify their spectra; icosahedrally symmetrized
+node lists are additional moment tests. This is a geometric
+refinement, not a larger single group orbit. \C{L788}
+
+However, the last scalar eigenvalue decays exponentially.
+At $p=64$ the high edge gives $3.58\,10^{-37}$ with 8580 states,
+in addition to ambient joint-null modes. Polynomial
+antisymmetric corrections of fixed degree and polynomially
+growing coefficients cannot fix this. A nonlocal exact spectral
+repair needs an exponentially steep inverse eigenvalue map.
+Truncation at shrinking range
+$\sqrt{24\log p/p}$ changes the raw Dirac by $O(p^{-7/2})$,
+so local-range truncation preserves both its good infrared and
+bad ultraviolet behavior. \C{L789}
+
+A constructive repair with intentional doubling avoids the high-mode
+pollution locally. Define $D_p=(p+3)(B-K)/2$ and
+$W_p=(p+3)[(1+\lambda_1)I-K-B]/2$, and use the Hermitian
+$D_p\otimes\sigma_z+p^{-1/2}W_p\otimes\sigma_x$.
+At fixed $l$, the Wilson term divided by $\sqrt p$ tends to zero.
+For $l\to\infty$, either $\lambda_l\ge1/2$ and the Dirac
+magnitude is at least $(l+3/2)/4$, or $\lambda_l<1/2$
+and the Wilson mass is at least $\sqrt p/2$. Joint-null modes
+also escape to infinity. Shrinking-range perturbations preserve
+the low-spectrum convergence, with two copies of the sphere
+Dirac spectrum. This gives a supplied local-range spectral
+limit, explicitly not a single chiral species or autonomous world.
+\C{L790}
+
+\subsection{Three-frequency photon discrimination and a dielectric escape}
+A positive transfer spectral measure gives a useful sharp-pole
+test. Include nonnegative contact weight, and put
+$a=4\sinh^2(E/2)$ and $x=4\sin^2(\omega/2)$.
+The static-susceptibility normalized response at frequency
+$\omega$ is $R_1=\mathbb E[z]$, $z=a/(a+x)$.
+At a second frequency with $x_2=\rho x$ ($\rho>1$),
+$R_2=\mathbb E[f_\rho(z)]$ where
+$f_\rho(z)=z/[\rho-(\rho-1)z]$. Strict convexity gives
+\[
+ J=R_2-f_\rho(R_1)\ge
+ \frac{\rho-1}{\rho^2}\operatorname{Var}(z).
+\]
+As $\omega=O(k)\to0$, $R_1\to r\in(0,1)$ and $J\to0$
+certify concentration of the susceptibility-weighted rescaled
+energy at $E/\omega=\sqrt{r/(1-r)}$.
+A uniform gap instead makes the deficit $1-R_1=O(\omega^2)$.
+This is a two-nonzero-frequency plus static diagnostic, conditional
+on positivity of transfer weights; it does not identify a pole
+from Wilson perimeter data alone. \C{L791}
+
+There is a finite-coupling compact control: on each link couple
+a neutral oscillator through the exact on-link unitary
+$U=\exp(i g\sum_e E_e x_e)$. Conjugation preserves Gauss and
+all compact flux sectors, while changing the magnetic term
+to $1-\cos(CA+gCx)$ and oscillator momentum to $p-gE$.
+Below the oscillator gap $\Omega$, the original magnetic
+spectral measure is precisely the pure-gauge one multiplied by
+$\exp[-g^2\|C_p\|^2/(2\Omega)]$. This inherits a pure-gauge
+pole if one exists, but is unitary-removable, so mixed
+spectral weight alone does not establish reciprocal scattering.
+\C{L792}
+
+A genuinely reciprocal supplied neutral polarization model in
+the unwrapped hard-no-monopole sector has
+\[
+ H=\frac{\|E-gX\|^2}{2\epsilon}
+ +\frac K2\|CA\|^2+\tfrac12\bigl(\|p\|^2+
+ \Omega^2\|X\|^2+v^2\|CX\|^2\bigr).
+\]
+For a transverse eigenvalue $\lambda$ of $C^\dagger C$, the
+squared frequencies solve
+\[
+(\omega^2-K\lambda/\epsilon)(\omega^2-\Omega^2-v^2\lambda)
+-(g^2/\epsilon)\omega^2=0.
+\]
+The low branch remains massless with visible magnetic residue
+and speed $\sqrt{K/(\epsilon+g^2/\Omega^2)}$; the same
+dielectric coefficient gives the exact static charge energy
+$q^\dagger(DD^\dagger)^+q/[2(\epsilon+g^2/\Omega^2)]$.
+On the seven-edge native Freudenthal symbol, 1200 random
+momenta and 48 deterministic modes verify this. At refinement
+128 the measured speeds $.9786623,.9786643$ converge to
+$.97867695$, lower pole susceptibility weight $.999972$,
+and the above Jensen excess is $6.38\,10^{-6}$. There is
+partial screening without a Higgs mass, but genuine finite
+monopole compact dynamics is still missing. \C{L793}\C{L794}
+
+\subsection{Moving the chiral kernels and diagnosing composite zeros}
+Block the cubic eight-cone Weyl walk into $B^3$ sites. The retained
+uniform orbital and its orthogonal high-pass partners are
+canonical CAR degrees of freedom. Put the actual five-charge
+sextic atom on every high-pass orbital; for $B=2$ this directly
+interacts with all seven unwanted old TRIM. Nonetheless, projecting
+the high-pass atom to its ground gives exactly
+\[
+ H_{\rm low}(K)=\frac{t}{B}\sum_j\sigma_j\sin K_j.
+\]
+There are seven new nodes in the reduced zone, separated by
+$\pi/B$ in physical momentum and retaining the original
+physical velocity. The coupling to high modes at a corner with
+$r$ nonzero components obeys $C^\dagger C=2rt^2/B$.
+A volume-uniform local Liouvillian bound also forces the low-pass
+near-zero spectral mass to approach one at strong finite coupling,
+while the original high-pass probes lose that weight. At $B=2$,
+$R=10^8$ and window $.1$, the bound gives low mass at least
+$.99999855$, high mass at most $4.84\,10^{-9}$.
+This is not a proof of exact zero at finite $R$ or the full slab;
+it demonstrates relocation despite directly interacting with
+the original unwanted modes. \C{L795}\C{L796}
+
+Finally, a zero in an elementary Green function need not mean
+a low-energy pole. For gapped signed spectral measure, introduce
+charged derivative composites from the commutator with the
+Hamiltonian for an orthonormal basis $U$ of $\ker G(0)$.
+The completed zero-frequency matrix has block form
+\[
+ \begin{pmatrix}G(0)&-U\\-U^\dagger&-U^\dagger M_1 U\end{pmatrix},
+\]
+which is invertible since the off-diagonal block pairs the
+null directions. No new spectral pole is created by multiplying
+Lehmann amplitudes by frequency. For the actual five-charge
+atom, unitary particle-hole and spin symmetry force
+$G(0)=M_1=0$, while the completed matrix has unit singular
+values. This explains why elementary Green zeros alone cannot
+certify removal of a mirror species. \C{L797}
+
+
+\subsection{A controlled compact heavy-polarization limit}
+The genuine neutral polarization model can be retained with
+integer compact electric links and cosine magnetic potential.
+Complete the square with $\Omega_L^2=\Omega^2+g^2/\epsilon$,
+$c=g/(\epsilon\Omega_L^2)$ and $\epsilon_{\rm eff}=\epsilon+g^2/\Omega^2$.
+The on-link shear $\exp(i c\sum E p)$ leaves a residual
+cosine $1-\cos(CA+c Cp)$, so unlike the earlier compact
+dressing it is not simply decoupled. The oscillator-vacuum
+projection is exactly a pure compact Wilson operator with
+magnetic coefficient $K\alpha_p$,
+$\alpha_p=\exp(-c^2\Omega_L\|C_p\|^2/4)$, and an explicit
+constant. The complementary block is bounded below by
+$\Omega_L$ after subtracting oscillator vacuum energy.
+With $b=K\sum_p\sqrt{1-\alpha_p^2}$, each ascending
+projected energy $f_j<\Omega_L$ and corresponding full energy
+$E_j$ satisfy
+\[
+ 0\leq f_j-E_j\leq \frac{b^2}{\Omega_L-f_j}.
+\]
+This follows from the Schur complement and min--max principle.
+For bounded-degree spatial volume $O(L^3)$, fixed $g/\Omega$
+and $\Omega\gg L^4$, the low-spectrum comparison error is
+$o(1/L)$ while the dielectric shift stays finite. Twenty-seven
+compact level comparisons support the exact bound; at $\Omega=192$
+the first excited error is $1.927\,10^{-5}$ versus bound
+$2.730\,10^{-5}$. This controlled growing-mass limit preserves
+all compact sectors and finite elementary gauge coupling,
+but it does not yet prove a fixed finite-mass thermodynamic
+photon pole or its residue. \C{L798}

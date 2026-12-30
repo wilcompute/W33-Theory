@@ -5402,5 +5402,187 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13151_area.py",
   "kill": "more worlds that leave the directly measured value"
+ },
+ {
+  "id": "L773",
+  "claim": "Paired oscillator and filled sea with local trace subtraction form exact supersymmetric parent",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/vacuum.py",
+  "kill": "CAR CCR anticommutator or ground gap fails"
+ },
+ {
+  "id": "L774",
+  "claim": "Paired lapse and strain mixed response vanishes at all frequencies while strain inertia is positive",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/vacuum.py",
+  "kill": "spectral vertex or positivity identity fails"
+ },
+ {
+  "id": "L775",
+  "claim": "Sign-preserving positive lapse has common vacuum and full-frequency dielectric proportionality",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/vacuum.py",
+  "kill": "pair vertex or frequency identity fails"
+ },
+ {
+  "id": "L776",
+  "claim": "Time-dependent orthogonal frame requires inertial shift for pure-frame vacuum transport",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/vacuum.py",
+  "kill": "moving frame covariance fails"
+ },
+ {
+  "id": "L777",
+  "claim": "Positive timelike observer average cannot yield Lorentz metric; signed trace quadrature exists",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/observers.py",
+  "kill": "quadrature or positivity identity fails"
+ },
+ {
+  "id": "L778",
+  "claim": "Ten-boost fixed-volume ball reconstruction on off-diagonal curved comparator passes held-out speeds",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/observers.py",
+  "kill": "RNC area or held-out contraction fails"
+ },
+ {
+  "id": "L779",
+  "claim": "Coherent lattice displacement preserves all subsystem entropies but changes energy and momentum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/observers.py",
+  "kill": "local Weyl factorization or energy identity fails"
+ },
+ {
+  "id": "L780",
+  "claim": "343-site coherent packet modular energy equals positive relative entropy despite no entropy change",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/observers.py",
+  "kill": "Gaussian modular weights or replay fail"
+ },
+ {
+  "id": "L781",
+  "claim": "Eight Heawood hexagons freely generate graph fundamental group and reconstruct matrix link data",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/records.py",
+  "kill": "free-word inverse fails"
+ },
+ {
+  "id": "L782",
+  "claim": "Active matrix phase tags and rooted reference recover SU2 Wilson holonomies",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/records.py",
+  "kill": "gauge covariance or Fourier reconstruction fails"
+ },
+ {
+  "id": "L783",
+  "claim": "At most 27 scalar traces reconstruct eight SU2 generators up to common conjugation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/records.py",
+  "kill": "anchor or oriented product inversion fails"
+ },
+ {
+  "id": "L784",
+  "claim": "Rooted cubical Bianchi closure not determined by individual scalar face traces",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/records.py",
+  "kill": "free word closure or conjugation counterexample fails"
+ },
+ {
+  "id": "L785",
+  "claim": "Shared partial SWAP memory has calibrated transfer law and one-spacer qutrit entanglement-breaking bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/onephoton.py",
+  "kill": "lag channel or optimum transfer fails"
+ },
+ {
+  "id": "L786",
+  "claim": "Phase quadrature distinguishes coherent and stochastic exchanges with fixed ratio to passive lag",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/onephoton.py",
+  "kill": "quadrature or lag sum identity fails"
+ },
+ {
+  "id": "L787",
+  "claim": "Homogeneous fully counted memory obeys Hankel rank bound with exact Singer controls",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/onephoton_hankel.py",
+  "kill": "rank bound or Singer difference spectrum fails"
+ },
+ {
+  "id": "L788",
+  "claim": "Positive spherical quadrature kernel gives exact McKay scalar ladder and infrared Dirac limit",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/sphere.py",
+  "kill": "quadrature spectrum or fixed-band limit fails"
+ },
+ {
+  "id": "L789",
+  "claim": "Bare spherical kernel has exponential ultraviolet pollution resistant to bounded polynomial repair",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/sphere.py",
+  "kill": "high edge or polynomial estimate fails"
+ },
+ {
+  "id": "L790",
+  "claim": "Doubled Hermitian Wilson repair yields shrinking-range sphere Dirac convergence without spurious low modes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/sphere.py",
+  "kill": "high mode bound or local range convergence fails"
+ },
+ {
+  "id": "L791",
+  "claim": "Positive transfer three-frequency Jensen excess bounds rescaled spectral variance",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/photon.py",
+  "kill": "convexity or moment identity fails"
+ },
+ {
+  "id": "L792",
+  "claim": "Full compact local neutral dressing preserves subgap magnetic measure with explicit Gaussian weight",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/photon.py",
+  "kill": "unitary Gauss or oscillator projection fails"
+ },
+ {
+  "id": "L793",
+  "claim": "Reciprocal unwrapped polariton has two visible acoustic branches and dielectric static Green energy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/photon.py",
+  "kill": "canonical dispersion or charge completion fails"
+ },
+ {
+  "id": "L794",
+  "claim": "Native Freudenthal polariton velocities and response ratios pass numerical refinement control",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/photon.py",
+  "kill": "symbol or spectral ratio replay fails"
+ },
+ {
+  "id": "L795",
+  "claim": "Local direct high-pass mirror interactions relocate seven Weyl nodes under uniform block compression",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/chiral.py",
+  "kill": "block compression or coupling identity fails"
+ },
+ {
+  "id": "L796",
+  "claim": "Volume-uniform strong interaction spectral bounds transfer high-pass weight into low-pass near-zero modes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/chiral.py",
+  "kill": "energy comparison or Liouvillian bound fails"
+ },
+ {
+  "id": "L797",
+  "claim": "Derivative composite Green completion removes kinematic zeros without adding poles",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/chiral.py",
+  "kill": "Lehmann or block invertibility identity fails"
+ },
+ {
+  "id": "L798",
+  "claim": "Full compact heavy neutral polarization projects to dielectric Wilson model with explicit Schur level bounds",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/physical_discriminators_20261230/photon_heavy.py",
+  "kill": "compact shear projection or Schur lower bound fails"
  }
 ]

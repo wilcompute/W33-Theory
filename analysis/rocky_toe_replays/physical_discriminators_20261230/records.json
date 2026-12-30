@@ -1,0 +1,411 @@
+{
+  "chords": [
+    7,
+    10,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+  ],
+  "cycle_count": 28,
+  "free_basis_indices": [
+    8,
+    9,
+    0,
+    2,
+    12,
+    11,
+    4,
+    6
+  ],
+  "free_basis_cycles": [
+    [
+      0,
+      8,
+      1,
+      9,
+      2,
+      10
+    ],
+    [
+      0,
+      8,
+      1,
+      11,
+      3,
+      10
+    ],
+    [
+      0,
+      7,
+      4,
+      11,
+      1,
+      8
+    ],
+    [
+      0,
+      7,
+      4,
+      12,
+      2,
+      10
+    ],
+    [
+      1,
+      8,
+      5,
+      12,
+      2,
+      9
+    ],
+    [
+      0,
+      8,
+      5,
+      13,
+      3,
+      10
+    ],
+    [
+      0,
+      7,
+      6,
+      9,
+      1,
+      8
+    ],
+    [
+      0,
+      7,
+      6,
+      13,
+      3,
+      10
+    ]
+  ],
+  "free_basis_words": [
+    [
+      1
+    ],
+    [
+      -2
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ]
+  ],
+  "root_tree_paths": {
+    "0": [
+      0
+    ],
+    "1": [
+      0,
+      8,
+      1
+    ],
+    "2": [
+      0,
+      8,
+      1,
+      9,
+      2
+    ],
+    "3": [
+      0,
+      10,
+      3
+    ],
+    "4": [
+      0,
+      7,
+      4
+    ],
+    "5": [
+      0,
+      8,
+      5
+    ],
+    "6": [
+      0,
+      7,
+      6
+    ],
+    "7": [
+      0,
+      7
+    ],
+    "8": [
+      0,
+      8
+    ],
+    "9": [
+      0,
+      8,
+      1,
+      9
+    ],
+    "10": [
+      0,
+      10
+    ],
+    "11": [
+      0,
+      8,
+      1,
+      11
+    ],
+    "12": [
+      0,
+      8,
+      1,
+      9,
+      2,
+      12
+    ],
+    "13": [
+      0,
+      10,
+      3,
+      13
+    ]
+  },
+  "measurements": 10368,
+  "gauge_residual": 3.0639911570389365e-15,
+  "dephase_residual": 1.2957112580117057e-20,
+  "max_scalar_trace_residual": 7.216449660063518e-15,
+  "scalar_probes_max": 27,
+  "handedness_triple": [
+    -1,
+    1
+  ],
+  "rows": [
+    {
+      "seed": 0,
+      "t": 0.12,
+      "wilson_error": 0.1640262352319146,
+      "chord_error": 0.03281075986434678
+    },
+    {
+      "seed": 0,
+      "t": 0.06,
+      "wilson_error": 0.04273479225623503,
+      "chord_error": 0.008098615412681063,
+      "extrapolated_max_wilson_error": 0.0023243275342473848,
+      "extrapolated_chord_error": 0.0007425304035961265
+    },
+    {
+      "seed": 0,
+      "t": 0.03,
+      "wilson_error": 0.010795207361502128,
+      "chord_error": 0.0020182512682457086,
+      "extrapolated_max_wilson_error": 0.00014996935486524083,
+      "extrapolated_chord_error": 0.00004833767057960865
+    },
+    {
+      "seed": 1,
+      "t": 0.12,
+      "wilson_error": 0.12459540572341965,
+      "chord_error": 0.013720546081336632
+    },
+    {
+      "seed": 1,
+      "t": 0.06,
+      "wilson_error": 0.032147224064017405,
+      "chord_error": 0.003410828981061688,
+      "extrapolated_max_wilson_error": 0.0013350551951261855,
+      "extrapolated_chord_error": 0.00026039845916199755
+    },
+    {
+      "seed": 1,
+      "t": 0.03,
+      "wilson_error": 0.008100744180376216,
+      "chord_error": 0.0008515045728394198,
+      "extrapolated_max_wilson_error": 0.00008550102348567538,
+      "extrapolated_chord_error": 0.000016828677530223615
+    },
+    {
+      "seed": 2,
+      "t": 0.12,
+      "wilson_error": 0.1477581877669256,
+      "chord_error": 0.03189282595924017
+    },
+    {
+      "seed": 2,
+      "t": 0.06,
+      "wilson_error": 0.03833121605993166,
+      "chord_error": 0.007945164135830156,
+      "extrapolated_max_wilson_error": 0.0018772818143092957,
+      "extrapolated_chord_error": 0.0006341591772395078
+    },
+    {
+      "seed": 2,
+      "t": 0.03,
+      "wilson_error": 0.009673066581565413,
+      "chord_error": 0.001984532316248569,
+      "extrapolated_max_wilson_error": 0.00012073847106073196,
+      "extrapolated_chord_error": 0.00004113855464038694
+    },
+    {
+      "seed": 3,
+      "t": 0.12,
+      "wilson_error": 0.15476191444211623,
+      "chord_error": 0.048837881748713924
+    },
+    {
+      "seed": 3,
+      "t": 0.06,
+      "wilson_error": 0.04021731942824454,
+      "chord_error": 0.01215916238749788,
+      "extrapolated_max_wilson_error": 0.002068219841640309,
+      "extrapolated_chord_error": 0.0009482945949241412
+    },
+    {
+      "seed": 3,
+      "t": 0.03,
+      "wilson_error": 0.010152647184669954,
+      "chord_error": 0.003036528084053648,
+      "extrapolated_max_wilson_error": 0.00013317630095262942,
+      "extrapolated_chord_error": 0.00006151643664113462
+    }
+  ],
+  "cube_bianchi": {
+    "chords": [
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "faces": [
+      [
+        0,
+        2,
+        6,
+        4
+      ],
+      [
+        1,
+        3,
+        7,
+        5
+      ],
+      [
+        0,
+        1,
+        5,
+        4
+      ],
+      [
+        2,
+        3,
+        7,
+        6
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        4,
+        5,
+        7,
+        6
+      ]
+    ],
+    "words": [
+      [
+        -3
+      ],
+      [
+        -4
+      ],
+      [
+        -2
+      ],
+      [
+        1,
+        -5
+      ],
+      [
+        -1
+      ],
+      [
+        2,
+        4,
+        -5,
+        -3
+      ]
+    ],
+    "face_order_and_orientation": [
+      1,
+      -6,
+      -3,
+      -2,
+      5,
+      4
+    ],
+    "free_word": [],
+    "groups": [
+      {
+        "SU_n": 2,
+        "examples": 20,
+        "closure_residual": 2.1608075062511186e-15,
+        "unchanged_trace_residual": 4.440892098500626e-16,
+        "minimum_false_closure_error": 0.6505053901262735,
+        "maximum_false_closure_error": 2.783875940586985
+      },
+      {
+        "SU_n": 3,
+        "examples": 20,
+        "closure_residual": 3.1529057625551585e-15,
+        "unchanged_trace_residual": 1.5543122344752192e-15,
+        "minimum_false_closure_error": 1.4747201442831943,
+        "maximum_false_closure_error": 2.7942971058482056
+      },
+      {
+        "SU_n": 4,
+        "examples": 20,
+        "closure_residual": 4.335255487351125e-15,
+        "unchanged_trace_residual": 1.728884979889926e-15,
+        "minimum_false_closure_error": 2.1001709664304182,
+        "maximum_false_closure_error": 3.1015499334836036
+      }
+    ]
+  }
+}
