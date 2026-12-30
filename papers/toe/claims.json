@@ -866,5 +866,19 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13147_sea.py",
   "kill": "a negative term on finer momentum grids"
+ },
+ {
+  "id": "I57",
+  "claim": "With Einstein's kinetic term put in, the free lengths of the A15 partner list carry exactly two long waves at the speed of light, after the kinetic cost of the gradient push is set to its smooth value zero; without this repair a third wave grows",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_soft.py",
+  "kill": "a third long wave or a speed not approaching 1"
+ },
+ {
+  "id": "I58",
+  "claim": "The filled electron sea fulfils both conditions of Jacobson's entanglement route to Einstein's equation within the grain: entropy per surface constant to a few per cent and the local first law to 5 to 7 per cent; the resulting sign of gravity is attractive. The maximality of entanglement itself is assumed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_entangle.py",
+  "kill": "violation of either condition growing with ball size"
  }
 ]

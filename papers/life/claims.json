@@ -5171,5 +5171,61 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/response_signs_20261230/extra.py",
   "kill": "probability or Richardson replay fails"
+ },
+ {
+  "id": "L740",
+  "claim": "With Einstein's energy of motion in every family, long waves of pair lengths on the A15 floor are exactly two, with speed .9996 to .9997 at wave number .2 and closer to 1 for longer ones; their speeds differ by 1e-4, about thirty times less than on the Kuhn floor",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_waves.py",
+  "kill": "a third long wave after the repair of L741, or a speed not approaching 1"
+ },
+ {
+  "id": "L741",
+  "claim": "Without repair there is a third, growing long wave; it lives on the kinetic cost of a gradient push, which is zero in smooth space and of order k to the fourth here; setting this cost to zero removes it, and no wave grows in eight directions and floors at four wave numbers",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_soft.py",
+  "kill": "a growing wave after the repair"
+ },
+ {
+  "id": "L742",
+  "claim": "In the filled sea of the single massless electron the entropy of balls grows with their surface (.70 to .74 per area, second recipe 1.32 to 1.38), and the first law with Jacobson's local dome weight holds to 5 to 7 per cent for balls of 263 to 485 texts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_entangle.py",
+  "kill": "a deviation of the dome rule that does not stay small for larger balls"
+ },
+ {
+  "id": "L743",
+  "claim": "Distances of texts can be read from their mutual information in the electron sea to 1.7 per cent on the A15 floor (1.3 to 3 cells) and 5.5 to 9 per cent on a random flat floor of 700 texts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_ruler.py",
+  "kill": "errors that grow with finer floors"
+ },
+ {
+  "id": "L744",
+  "claim": "Electrons do not hold a sign ring at a finite length: on 512 texts the best ring is none for up to 100 electrons and the longest one tried for 150 or more",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_ring.py",
+  "kill": "a number of electrons with a best ring of middle length in a larger box"
+ },
+ {
+  "id": "L745",
+  "claim": "Dents of a resting round world ring in groups of 10, 24 and 42 (18+24) kinds on the 600-cell, none growing; pitch squared of the first two groups goes to 7.9 and 14.7 with finer worlds, Einstein 8 and 15",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_pitch.py",
+  "kill": "a limit away from 8 or 15 on finer tidy worlds"
+ },
+ {
+  "id": "L746",
+  "claim": "On untidy round worlds of 300, 600 and 1200 texts the same law has many false growing motions",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_bell.py",
+  "kill": "a form of the kinetic term without them, which would lift this limit"
+ },
+ {
+  "id": "L747",
+  "claim": "On a cubic grid with smooth time neither scalar, photon nor Wilson electron zero-point energies have both signs of Einstein's gradient terms, and the known matter content gives the wrong sign for conformal waves",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13148_mix.py",
+  "kill": "a single kind of matter with ratio -4 of the two terms"
  }
 ]
