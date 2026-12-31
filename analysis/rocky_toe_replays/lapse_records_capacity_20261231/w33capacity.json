@@ -1,0 +1,167 @@
+[
+  {
+    "q": 2,
+    "n": 15,
+    "rank": 5,
+    "checks": 1575,
+    "one_loss_eta": 0.3333333333333333,
+    "single_channel_Q_bits": 1.0,
+    "strict_max": 2,
+    "proven_max_weak": 6,
+    "proven_max_patterns": 15,
+    "half_transmission_modes": 4,
+    "perfect_modes": 1,
+    "cliques": 75,
+    "max_weak_erasures": 6,
+    "max_weak_patterns": 15,
+    "max_examples": [
+      {
+        "cliques": 3,
+        "count": 15,
+        "sites": [
+          0,
+          3,
+          9,
+          10,
+          13,
+          14
+        ]
+      }
+    ],
+    "histogram": {
+      "0,0": 1,
+      "1,1": 15,
+      "2,1": 45,
+      "2,2": 60,
+      "3,1": 15,
+      "3,2": 180,
+      "3,3": 80,
+      "4,2": 45,
+      "4,3": 180,
+      "5,3": 90,
+      "6,3": 15
+    },
+    "finite_squeeze": {
+      "r": 1.0,
+      "mean_photons": 1.3810978455418155,
+      "one_end_uncorrected_bell_fidelity": 0.6364958108549588,
+      "one_end_coherent_information_bits": 9.952949842517818,
+      "max_weak_uncorrected_joint_fidelity": 0.0660375482523591,
+      "max_weak_coherent_information_bits": 2.336909300545897
+    }
+  },
+  {
+    "q": 3,
+    "n": 40,
+    "rank": 15,
+    "checks": 11700,
+    "one_loss_eta": 0.375,
+    "single_channel_Q_bits": 0.7369655941662062,
+    "strict_max": 3,
+    "proven_max_weak": 12,
+    "proven_max_patterns": 40,
+    "half_transmission_modes": 9,
+    "perfect_modes": 6,
+    "cliques": 480,
+    "max_weak_erasures": 12,
+    "max_weak_patterns": 40,
+    "max_examples": [
+      {
+        "cliques": 4,
+        "count": 40,
+        "sites": [
+          0,
+          4,
+          5,
+          16,
+          17,
+          18,
+          25,
+          26,
+          27,
+          34,
+          35,
+          36
+        ]
+      }
+    ],
+    "histogram": {
+      "0,0": 1,
+      "1,1": 40,
+      "2,1": 240,
+      "2,2": 540,
+      "3,1": 160,
+      "3,2": 4320,
+      "3,3": 3240,
+      "4,1": 40,
+      "4,2": 6840,
+      "4,3": 25920,
+      "4,4": 9450,
+      "5,2": 1440,
+      "5,3": 49680,
+      "5,4": 64800,
+      "6,2": 240,
+      "6,3": 30240,
+      "6,4": 108000,
+      "7,3": 5760,
+      "7,4": 64800,
+      "8,3": 1440,
+      "8,4": 23760,
+      "9,3": 160,
+      "9,4": 8640,
+      "10,4": 2640,
+      "11,4": 480,
+      "12,4": 40
+    },
+    "finite_squeeze": {
+      "r": 1.0,
+      "mean_photons": 1.3810978455418155,
+      "one_end_uncorrected_bell_fidelity": 0.6016302642742016,
+      "one_end_coherent_information_bits": 33.16713364008,
+      "max_weak_uncorrected_joint_fidelity": 0.0022106990128098287,
+      "max_weak_coherent_information_bits": 14.021455803275382
+    }
+  },
+  {
+    "q": 5,
+    "n": 156,
+    "rank": 65,
+    "checks": 1000,
+    "one_loss_eta": 0.4166666666666667,
+    "single_channel_Q_bits": 0.48542682717024166,
+    "strict_max": 5,
+    "proven_max_weak": 30,
+    "proven_max_patterns": 156,
+    "half_transmission_modes": 25,
+    "perfect_modes": 40,
+    "finite_squeeze": {
+      "r": 1.0,
+      "mean_photons": 1.3810978455418155,
+      "one_end_uncorrected_bell_fidelity": 0.5685100027623139,
+      "one_end_coherent_information_bits": 149.8608106405125,
+      "max_weak_uncorrected_joint_fidelity": 4.204296937409855e-08,
+      "max_weak_coherent_information_bits": 93.47637202183589
+    }
+  },
+  {
+    "q": 7,
+    "n": 400,
+    "rank": 175,
+    "checks": 1000,
+    "one_loss_eta": 0.4375,
+    "single_channel_Q_bits": 0.36257007938470837,
+    "strict_max": 7,
+    "proven_max_weak": 56,
+    "proven_max_patterns": 400,
+    "half_transmission_modes": 49,
+    "perfect_modes": 126,
+    "finite_squeeze": {
+      "r": 1.0,
+      "mean_photons": 1.3810978455418155,
+      "one_end_uncorrected_bell_fidelity": 0.5525584244932117,
+      "one_end_coherent_information_bits": 406.8457530617529,
+      "max_weak_uncorrected_joint_fidelity": 3.4868962669024475e-15,
+      "max_weak_coherent_information_bits": 294.450571868783
+    }
+  }
+]

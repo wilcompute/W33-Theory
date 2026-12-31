@@ -1,0 +1,85 @@
+{
+  "endpoint_family_size": 19,
+  "all_family_bivariate_closure": true,
+  "stable_selected_solution_closure": true,
+  "shift_laurent_support_size": 14,
+  "shift_coefficients_positive_edges": [
+    [
+      "85/784",
+      "85/784",
+      "111/392",
+      "-255/784",
+      "-111/392",
+      "-111/392",
+      "-85/784"
+    ],
+    [
+      "85/784",
+      "-255/784",
+      "-111/392",
+      "85/784",
+      "111/392",
+      "-111/392",
+      "-85/784"
+    ],
+    [
+      "-255/784",
+      "85/784",
+      "-111/392",
+      "85/784",
+      "-111/392",
+      "111/392",
+      "-85/784"
+    ]
+  ],
+  "continuum_shift_jacobian": "-2 I for W; shared metric",
+  "native_scalar_gradient_tensor": "g^-1/2",
+  "opposite_lapse_matter_rank": 7,
+  "gravity_shift_rank": 3,
+  "zero_shift_real_lapse_witness": [
+    {
+      "quarter_turn_wavevector": [
+        0,
+        0,
+        1
+      ],
+      "coefficient": "85/137"
+    },
+    {
+      "quarter_turn_wavevector": [
+        0,
+        1,
+        0
+      ],
+      "coefficient": "85/137"
+    },
+    {
+      "quarter_turn_wavevector": [
+        0,
+        1,
+        1
+      ],
+      "coefficient": "-392/137"
+    },
+    {
+      "quarter_turn_wavevector": [
+        1,
+        0,
+        0
+      ],
+      "coefficient": "1"
+    }
+  ],
+  "witness_directional_coefficients": [
+    "-307/137",
+    "-307/137",
+    "170/137",
+    "1",
+    "-170/137",
+    "-170/137",
+    "307/137"
+  ],
+  "exact_zero_shift_matter_bracket": "-921/1096",
+  "direct_bracket": -0.8403284671532848,
+  "all_assertions_passed": true
+}

@@ -1,0 +1,49 @@
+# Finite-patch quiet birth and reversible endings: a volume-uniform Gaussian approximation
+
+Baseline f32b92d (Life v0.84, prior quiet-birth no-go); newest parallel reservation fe1b69f (Pass13156 moving matter, endings handing on messages, births deaf to all smooth waves). The preceding harmonic graph comparator showed that adding one local positive spring changes every old ground-state site variance, so an operation on a proper finite patch cannot prepare the *exact* new vacuum. We now give a concrete reversible local approximation, with an explicit analytic error bound independent of the total number of oscillators. Neither the harmonic stiffness nor the timing of a birth is derived from a fundamental information law.
+
+## 1. Exact global and finite-patch canonical maps
+
+Use the quadratic oscillator Hamiltonian (p^T p+q^T K q)/2, hbar=1. Let K0 retain the connected graph and a new decoupled oscillator of frequency omega. Let K1=K0+kappa uu^T, u=e_0-e_new, kappa>0. Assume both real symmetric matrices have spectra in [a,b], 0<a<b. For a graph with mass mu>0 and maximum weighted degree D one may take a=min(mu^2,omega^2), b=max(mu^2+2D,omega^2)+2 kappa. A matrix entry is nonzero only on a graph edge or diagonal, using the graph including the new spring.
+
+Set alpha=1/4. The exact global transformation q->Aq, p->A^(-T)p with A=K1^(-alpha)K0^alpha is symplectic and maps the old oscillator ground-state covariance to the new one. It acts unitarily (metaplectic representation) on arbitrary states and their reference entanglement. It is generally dense.
+
+Let P_R be the projector onto all sites within graph distance R of the support of u (both spring endpoints), and K_{i,R} be the corresponding **principal submatrix**, retaining the original diagonal, including boundary spring contributions. Define the local map on this patch by A_R=K_{1,R}^(-alpha) K_{0,R}^alpha, and extend it by the identity outside. Its p map is exactly A_R^(-T). It is computable from the patch's stiffness entries alone, with no global matrix-power oracle or optimization. Its inverse is precisely the same construction with K0 and K1 exchanged. The local map can be compiled, without affecting outside sites, into nearest-neighbor Gaussian gates: singular value decomposition gives two real orthogonal matrices and single-mode squeezes, Givens rotations give two-mode passive gates, and path SWAPs route those rotations inside the connected patch. With N_R modes and diameter O(R+1), O(N_R^2(R+1)) such gates suffice (not an optimal depth or hardware fault certificate). It prepares the patch's isolated Dirichlet covariance exactly, but we will bound its action on the *actual full entangled vacuum*, not assume the outside state factors.
+
+## 2. Explicit dimension-independent nuclear norm bound
+
+Write R_i(t)=(K_i+tI)^(-1). For 0<alpha<1 the integral representation of the negative fractional power and rank-one resolvent identity give
+
+A-I = -kappa (sin(pi alpha)/pi) integral_0^infty t^(-alpha) [R_1(t)u] [K_0^alpha R_0(t)u]^T dt.
+
+Exactly the same expression holds for the embedded patch map A_R-I, with all matrices restricted. Its rank-one anchored integrand is the essential reason a global-error bound can avoid a volume prefactor.
+
+Define q=(sqrt(b)-sqrt(a))/(sqrt(b)+sqrt(a))<1. For a fixed t>=0 map the spectral interval to [-1,1] and expand (x+t)^(-1) in Chebyshev polynomials. With D_t=sqrt((a+t)(b+t)) and q_t=(sqrt(b+t)-sqrt(a+t))/(sqrt(b+t)+sqrt(a+t)), the coefficients are 1/D_t at degree zero and 2(-q_t)^j/D_t at degree j>=1. This follows from the Poisson kernel identity. Since q_t<=q, the degree-R tail has uniform operator norm at most 2 q^(R+1)/(a+t). Polynomials of degree <=R applied to u agree exactly between the full and patch matrices (embedded by zero outside): each power of a nearest-neighbor matrix grows support by at most one step, so no intermediate path can exit. Consequently the anchored full-to-patch resolvent vector discrepancy is bounded by 4||u|| q^(R+1)/(a+t).
+
+The coefficients of x^alpha have |c_0|<=b^alpha and |c_j|<=C q^(j-1) for j>=1, where C=alpha (b-a) a^(alpha-1)/2. To see this, use x^alpha=(sin(pi alpha)/pi) integral_0^infty y^(alpha-1) x/(x+y) dy, the resolvent Chebyshev coefficients for j>=1, and q_y<=(b-a)/(4(a+y)). The coefficient bound follows from integrating y^alpha/(a+y)^2, whose integral is alpha*pi*a^(alpha-1)/sin(pi alpha). Absolute convergence justifies the expansion. In the product x^alpha/(x+t), retain all products of Chebyshev factors whose combined degrees are <=R. Its remainder is at most 2 U_R/(a+t), where
+
+U_R=b^alpha q^(R+1)/(1-q)+C[(R+1)q^R/(1-q)+q^(R+1)/(1-q)^2].
+
+This uses the geometric sum and its derivative, and the fact that each polynomial has norm <=1 on the interval. Therefore the discrepancy of the anchored vectors K^alpha R(t)u between full and patch is at most 4||u|| U_R/(a+t). Each full or patch vector has norm <=b^alpha||u||/(a+t), and each corresponding R(t)u has norm <=||u||/(a+t). The trace/nuclear norm of a rank-one outer product is the product of vector norms. Subtracting the two rank-one integrands and integrating gives the exact uniform bound
+
+||A-A_R||_1 <= E_R = 4 kappa ||u||^2 alpha a^(-1-alpha) [b^alpha q^(R+1)+U_R].
+
+In the final integral we used (sin(pi alpha)/pi) integral_0^infty t^(-alpha)/(a+t)^2 dt=alpha a^(-1-alpha). Thus E_R=O((R+1)q^R), including the constants, independent of the graph size or dimension. The bound can be pessimistic for small mass, but improves exponentially at the physically relevant sqrt-condition-number scale. It applies to weighted graphs of bounded weighted degree and controlled frequencies. If a approaches zero, no massless uniform certificate follows. For a continuous interpolation K_s=K0+s*kappa uu^T one also obtains a fully local time-dependent symplectic generator from G_{s,R}=(d/ds K_{s,R}^(-alpha)) K_{s,R}^alpha. Use the same integral with both resolvents at s and a positive rank-one derivative. The identical E_R bounds ||G_s-G_{s,R}||_1 uniformly; this is not an assumption that an intrinsic exchange clock generates G.
+
+## 3. Whole-world fidelity and excess-energy certificates
+
+Put C_R=K1^alpha A_R K0^(-alpha). The corresponding exact global C is I. Hence ||C_R-I||_1 <= eps_R=(b/a)^alpha E_R. Let sigma_j be its singular values. The exact squared overlap F with the new full vacuum is product_j 2 sigma_j/(1+sigma_j^2); equivalently -ln F=sum_j ln cosh(ln sigma_j). This follows by integration of the two normalized Gaussian position wavefunctions and includes outside entanglement. By the singular-value perturbation inequality sum_j |sigma_j-1|<=||C_R-I||_1. If eps_R<1, |ln sigma_j|<=|sigma_j-1|/(1-eps_R) and ln cosh x<=x^2/2. Therefore
+
+-ln F <= eps_R^2/[2(1-eps_R)^2].
+
+For X=C_R C_R^T, the excitation energy over the exact new ground state is E_ex=(1/4) Tr[K1^(1/2)(X+X^(-1)-2I)]. This is nonnegative and bounded by sqrt(b)/4 times sum_j (sigma_j-sigma_j^(-1))^2, so
+
+E_ex <= sqrt(b)/4 [(2-eps_R)/(1-eps_R)]^2 eps_R^2.
+
+Both bounds are global, independent of total number of modes. Thus at fixed positive frequency gap, preparation can achieve arbitrarily high fidelity with finite patch, and required radius grows logarithmically with desired inverse error (up to logarithmic corrections); the fidelity infidelity and excitation energy have squared-exponential leading bounds. The earlier strict obstruction rules out exact quiet birth before the patch covers the entire finite connected graph. In the inverse local procedure arbitrary quantum information remains in the world plus coherent detached oscillator; reversibility here is exact regardless of preparation error. Discarding that oscillator can destroy reference entanglement. A record is not free and the map does not derive an autonomous birth or select the event time.
+
+## 4. Numerical experiments
+
+birth.py tests nine periodic graphs, with 60 finite-patch cases: rings of 51 and 101 vertices at masses .2,.7,1.4, square tori 7x7 and 11x11 and cubic 5x5x5 at mass .7. Frequency omega=1.1, new spring kappa=.8. The whole-world Gaussian fidelity, exact preparation-energy defect, singular-value/nuclear bound, reversal and canonical commutation residual are checked. In the 101-ring at mass .7, radius 8 (18 modes out of 102) gives -ln F=1.9993e-9 and excitation energy 4.9514e-9. At mass 1.4, radius 8 gives -ln F=1.5928e-14. At mass .2 radius 8 gives -ln F=1.4053e-4, demonstrating slower convergence towards criticality. All numerical cases satisfy the analytic upper bounds. The bound alone certifies -ln F<1e-6 at radius 125 for mass .2, radius 22 for mass .7, radius 13 for mass 1.4, independent of the ring size (if the entire ring is smaller, the global map is exact). The controls are numerical double precision, not interval arithmetic; the inequalities and spectral estimates are analytic. A separate fidelity lower bound on unavoidable error from an untouched q marginal is also evaluated.
+
+Prior art and scope: quasi-adiabatic continuation for gapped phases was developed by Hastings and Wen (https://arxiv.org/abs/cond-mat/0503554); exponential matrix-function decay and harmonic-lattice graph correlation bounds are established by Benzi and Razouk (https://etna.ricam.oeaw.ac.at/volumes/2001-2010/vol28/abstract.php?pages=16-39) and Cramer and Eisert (https://arxiv.org/abs/quant-ph/0509167). Here the project-specific advance is an explicit spring-insertion local **canonical map**, exact reverse and a dimension-independent preparation certificate from the rank-one resolvent difference. This does not by itself solve the gapless gravitational wave vacuum, local physical energy conservation during the control pulses, or the native theory's message-transfer mechanism. It specifies a practical criterion to test any proposed birth mechanism: full state fidelity and excess energy, not selected-mode overlap alone.

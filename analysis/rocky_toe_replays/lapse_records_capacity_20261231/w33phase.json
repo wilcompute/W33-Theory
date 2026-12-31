@@ -1,0 +1,110 @@
+[
+  {
+    "q": 2,
+    "n": 15,
+    "quotient": [
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        2,
+        2,
+        8
+      ],
+      [
+        0,
+        6,
+        6
+      ]
+    ],
+    "charpoly": "lambda**3 - 8*lambda**2 - 48*lambda + 72",
+    "perron": 11.602256958331555,
+    "numerator_one": 17.0,
+    "numerator_two": 18.86741898611052,
+    "state_count": 120,
+    "full_perron": 11.602256958331559,
+    "equitable_rows_checked": 120
+  },
+  {
+    "q": 3,
+    "n": 40,
+    "quotient": [
+      [
+        0,
+        12,
+        0
+      ],
+      [
+        2,
+        4,
+        18
+      ],
+      [
+        0,
+        8,
+        16
+      ]
+    ],
+    "charpoly": "lambda**3 - 20*lambda**2 - 104*lambda + 384",
+    "perron": 23.70402194597566,
+    "numerator_one": 43.0,
+    "numerator_two": 45.926005486493914,
+    "state_count": 820,
+    "full_perron": 23.704021945975686,
+    "equitable_rows_checked": 820
+  },
+  {
+    "q": 5,
+    "n": 156,
+    "quotient": [
+      [
+        0,
+        30,
+        0
+      ],
+      [
+        2,
+        8,
+        50
+      ],
+      [
+        0,
+        12,
+        48
+      ]
+    ],
+    "charpoly": "lambda**3 - 56*lambda**2 - 276*lambda + 2880",
+    "perron": 59.80954496356641,
+    "numerator_one": 161.0,
+    "numerator_two": 165.96825749392772,
+    "state_count": 12246
+  },
+  {
+    "q": 7,
+    "n": 400,
+    "quotient": [
+      [
+        0,
+        56,
+        0
+      ],
+      [
+        2,
+        12,
+        98
+      ],
+      [
+        0,
+        16,
+        96
+      ]
+    ],
+    "charpoly": "lambda**3 - 108*lambda**2 - 528*lambda + 10752",
+    "perron": 111.86087278795706,
+    "numerator_one": 407.0,
+    "numerator_two": 413.9826090984946,
+    "state_count": 80200
+  }
+]

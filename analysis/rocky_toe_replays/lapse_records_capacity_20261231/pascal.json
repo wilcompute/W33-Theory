@@ -1,0 +1,525 @@
+{
+  "exact_path_triangle": [
+    {
+      "n": 2,
+      "N": 0,
+      "vertices": 1,
+      "adjacency": 1.2246467991473532e-16,
+      "fidelity_for_qubits": 0.125,
+      "direct_reference_fidelity": 0.125,
+      "offdiagonal": 0.0,
+      "entropy_bits": -0.0,
+      "residual": 1.2246467991473532e-16
+    },
+    {
+      "n": 2,
+      "N": 1,
+      "vertices": 2,
+      "adjacency": 1.0000000000000002,
+      "fidelity_for_qubits": 0.1875,
+      "direct_reference_fidelity": 0.18750000000000006,
+      "offdiagonal": 0.5000000000000001,
+      "entropy_bits": 0.9999999999999998,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "n": 2,
+      "N": 2,
+      "vertices": 3,
+      "adjacency": 1.4142135623730951,
+      "fidelity_for_qubits": 0.21338834764831843,
+      "direct_reference_fidelity": 0.2133883476483184,
+      "offdiagonal": 0.7071067811865475,
+      "entropy_bits": 1.5,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "n": 2,
+      "N": 4,
+      "vertices": 5,
+      "adjacency": 1.7320508075688774,
+      "fidelity_for_qubits": 0.23325317547305485,
+      "direct_reference_fidelity": 0.23325317547305485,
+      "offdiagonal": 0.8660254037844387,
+      "entropy_bits": 2.1258145836939115,
+      "residual": 3.3306690738754696e-16
+    },
+    {
+      "n": 2,
+      "N": 8,
+      "vertices": 9,
+      "adjacency": 1.902113032590307,
+      "fidelity_for_qubits": 0.2438820645368942,
+      "direct_reference_fidelity": 0.24388206453689418,
+      "offdiagonal": 0.9510565162951534,
+      "entropy_bits": 2.8757344376532425,
+      "residual": 2.830524433501838e-16
+    },
+    {
+      "n": 2,
+      "N": 16,
+      "vertices": 17,
+      "adjacency": 1.969615506024416,
+      "fidelity_for_qubits": 0.24810096912652602,
+      "direct_reference_fidelity": 0.24810096912652602,
+      "offdiagonal": 0.9848077530122081,
+      "entropy_bits": 3.7266336530682596,
+      "residual": 3.0054303251241967e-16
+    },
+    {
+      "n": 2,
+      "N": 32,
+      "vertices": 33,
+      "adjacency": 1.991468352590069,
+      "fidelity_for_qubits": 0.2494667720368793,
+      "direct_reference_fidelity": 0.24946677203687934,
+      "offdiagonal": 0.9957341762950346,
+      "entropy_bits": 4.644679488906321,
+      "residual": 3.187362617689219e-16
+    },
+    {
+      "n": 3,
+      "N": 0,
+      "vertices": 1,
+      "adjacency": 8.881784197001252e-16,
+      "fidelity_for_qubits": 0.046875000000000014,
+      "direct_reference_fidelity": 0.046875,
+      "offdiagonal": 0.0,
+      "entropy_bits": -0.0,
+      "residual": 8.881784197001252e-16
+    },
+    {
+      "n": 3,
+      "N": 1,
+      "vertices": 3,
+      "adjacency": 2.0000000000000004,
+      "fidelity_for_qubits": 0.078125,
+      "direct_reference_fidelity": 0.078125,
+      "offdiagonal": 0.3333333333333333,
+      "entropy_bits": 1.584962500721156,
+      "residual": 3.8459253727671276e-16
+    },
+    {
+      "n": 3,
+      "N": 2,
+      "vertices": 6,
+      "adjacency": 3.23606797749979,
+      "fidelity_for_qubits": 0.09743856214843422,
+      "direct_reference_fidelity": 0.09743856214843419,
+      "offdiagonal": 0.5393446629166315,
+      "entropy_bits": 2.4354521258233177,
+      "residual": 7.195067539997724e-16
+    },
+    {
+      "n": 3,
+      "N": 4,
+      "vertices": 15,
+      "adjacency": 4.493959207434934,
+      "fidelity_for_qubits": 0.11709311261617085,
+      "direct_reference_fidelity": 0.11709311261617088,
+      "offdiagonal": 0.7489932012391559,
+      "entropy_bits": 3.5288053670327764,
+      "residual": 5.551115123125783e-16
+    },
+    {
+      "n": 3,
+      "N": 8,
+      "vertices": 45,
+      "adjacency": 5.365014131324725,
+      "fidelity_for_qubits": 0.1307033458019488,
+      "direct_reference_fidelity": 0.13070334580194884,
+      "offdiagonal": 0.8941690218874543,
+      "entropy_bits": 4.881108382580853,
+      "residual": 4.718447854656915e-16
+    },
+    {
+      "n": 3,
+      "N": 16,
+      "vertices": 153,
+      "adjacency": 5.783268966802538,
+      "fidelity_for_qubits": 0.13723857760628966,
+      "direct_reference_fidelity": 0.13723857760628963,
+      "offdiagonal": 0.9638781611337564,
+      "entropy_bits": 6.471023927344253,
+      "residual": 9.479656702914321e-16
+    },
+    {
+      "n": 3,
+      "N": 32,
+      "vertices": 561,
+      "adjacency": 5.935718354394519,
+      "fidelity_for_qubits": 0.13962059928741435,
+      "direct_reference_fidelity": 0.13962059928741438,
+      "offdiagonal": 0.9892863923990873,
+      "entropy_bits": 8.236304529823474,
+      "residual": 8.891683407238184e-16
+    }
+  ],
+  "slack_triangle": [
+    {
+      "N": 0,
+      "vertices": 1,
+      "joint_fidelity": 0.18750000000000006,
+      "independent_budget_fidelity": 0.18750000000000003,
+      "advantage": 2.7755575615628914e-17
+    },
+    {
+      "N": 1,
+      "vertices": 3,
+      "joint_fidelity": 0.3125,
+      "independent_budget_fidelity": 0.25,
+      "advantage": 0.0625
+    },
+    {
+      "N": 2,
+      "vertices": 6,
+      "joint_fidelity": 0.38975424859373686,
+      "independent_budget_fidelity": 0.34375,
+      "advantage": 0.04600424859373686
+    },
+    {
+      "N": 4,
+      "vertices": 15,
+      "joint_fidelity": 0.4683724504646834,
+      "independent_budget_fidelity": 0.42677669529663687,
+      "advantage": 0.04159575516804653
+    },
+    {
+      "N": 8,
+      "vertices": 45,
+      "joint_fidelity": 0.5228133832077952,
+      "independent_budget_fidelity": 0.4977563509461097,
+      "advantage": 0.02505703226168554
+    },
+    {
+      "N": 16,
+      "vertices": 153,
+      "joint_fidelity": 0.5489543104251586,
+      "independent_budget_fidelity": 0.5383276912222226,
+      "advantage": 0.01062661920293606
+    },
+    {
+      "N": 32,
+      "vertices": 561,
+      "joint_fidelity": 0.5584823971496574,
+      "independent_budget_fidelity": 0.5549327270521713,
+      "advantage": 0.0035496700974860795
+    }
+  ],
+  "complete_graph_bounds": [
+    {
+      "n": 4,
+      "N": 0,
+      "vertices": 1,
+      "lambda_max": 0.0,
+      "lower": 3.6739403974420594e-16,
+      "upper": 7.347880794884119e-16
+    },
+    {
+      "n": 4,
+      "N": 1,
+      "vertices": 4,
+      "lambda_max": 3.0,
+      "lower": 3.6739403974420594e-16,
+      "upper": 6.000000000000002
+    },
+    {
+      "n": 4,
+      "N": 2,
+      "vertices": 10,
+      "lambda_max": 5.16227766016838,
+      "lower": 3.6739403974420594e-16,
+      "upper": 8.485281374238571
+    },
+    {
+      "n": 4,
+      "N": 4,
+      "vertices": 35,
+      "lambda_max": 7.792753859861768,
+      "lower": 4.500000000000002,
+      "upper": 10.392304845413264
+    },
+    {
+      "n": 4,
+      "N": 8,
+      "vertices": 165,
+      "lambda_max": 10.00687608944692,
+      "lower": 7.242640687119286,
+      "upper": 11.412678195541842
+    },
+    {
+      "n": 4,
+      "N": 12,
+      "vertices": 455,
+      "lambda_max": 10.853656539364213,
+      "lower": 9.696152422706632,
+      "upper": 11.699134946181884
+    },
+    {
+      "n": 5,
+      "N": 0,
+      "vertices": 1,
+      "lambda_max": 0.0,
+      "lower": 4.898587196589413e-16,
+      "upper": 1.2246467991473533e-15
+    },
+    {
+      "n": 5,
+      "N": 1,
+      "vertices": 5,
+      "lambda_max": 4.0,
+      "lower": 4.898587196589413e-16,
+      "upper": 10.000000000000002
+    },
+    {
+      "n": 5,
+      "N": 2,
+      "vertices": 15,
+      "lambda_max": 7.12310562561766,
+      "lower": 4.898587196589413e-16,
+      "upper": 14.142135623730951
+    },
+    {
+      "n": 5,
+      "N": 4,
+      "vertices": 70,
+      "lambda_max": 11.369863217222564,
+      "lower": 7.000000000000003,
+      "upper": 17.320508075688775
+    },
+    {
+      "n": 5,
+      "N": 8,
+      "vertices": 495,
+      "lambda_max": 15.507998423804263,
+      "lower": 11.656854249492381,
+      "upper": 19.02113032590307
+    },
+    {
+      "n": 5,
+      "N": 12,
+      "vertices": 1820,
+      "lambda_max": 17.289014159210776,
+      "lower": 14.326237921249264,
+      "upper": 19.498558243636474
+    }
+  ],
+  "cyclic": [
+    {
+      "n": 3,
+      "N": 0,
+      "vertices": 1,
+      "q": 1.0,
+      "cycle_eigenvalue": 2.828200636599752e-16,
+      "fidelity": 0.04687500000000001,
+      "residual": 4.440892098500626e-16
+    },
+    {
+      "n": 3,
+      "N": 1,
+      "vertices": 3,
+      "q": 1.0,
+      "cycle_eigenvalue": 2.0000000000000004,
+      "fidelity": 0.078125,
+      "residual": 0.0
+    },
+    {
+      "n": 3,
+      "N": 2,
+      "vertices": 6,
+      "q": 1.0,
+      "cycle_eigenvalue": 3.23606797749979,
+      "fidelity": 0.09743856214843422,
+      "residual": 5.874748045952207e-16
+    },
+    {
+      "n": 3,
+      "N": 4,
+      "vertices": 15,
+      "q": 1.0,
+      "cycle_eigenvalue": 4.493959207434934,
+      "fidelity": 0.11709311261617085,
+      "residual": 6.377745716588144e-16
+    },
+    {
+      "n": 3,
+      "N": 8,
+      "vertices": 45,
+      "q": 1.0,
+      "cycle_eigenvalue": 5.365014131324725,
+      "fidelity": 0.1307033458019488,
+      "residual": 1.5676372695997352e-15
+    },
+    {
+      "n": 4,
+      "N": 0,
+      "vertices": 1,
+      "q": 0.5,
+      "cycle_eigenvalue": 3.4638242249419736e-16,
+      "fidelity": 0.015625,
+      "residual": 0.0
+    },
+    {
+      "n": 4,
+      "N": 1,
+      "vertices": 4,
+      "q": 0.5,
+      "cycle_eigenvalue": 2.0000000000000004,
+      "fidelity": 0.01953125,
+      "residual": 4.440892098500626e-16
+    },
+    {
+      "n": 4,
+      "N": 2,
+      "vertices": 10,
+      "q": 0.5,
+      "cycle_eigenvalue": 3.4641016151377553,
+      "fidelity": 0.02239082346706593,
+      "residual": 4.440892098500626e-16
+    },
+    {
+      "n": 4,
+      "N": 4,
+      "vertices": 35,
+      "q": 0.5,
+      "cycle_eigenvalue": 5.226251859505506,
+      "fidelity": 0.025832523163096692,
+      "residual": 9.1761460956444e-16
+    },
+    {
+      "n": 4,
+      "N": 8,
+      "vertices": 165,
+      "q": 0.5,
+      "cycle_eigenvalue": 6.6921304299024635,
+      "fidelity": 0.028695567245903247,
+      "residual": 1.199295024834462e-15
+    },
+    {
+      "n": 5,
+      "N": 0,
+      "vertices": 1,
+      "q": 0.5,
+      "cycle_eigenvalue": 4.166987158561737e-16,
+      "fidelity": 0.0048828125,
+      "residual": 0.0
+    },
+    {
+      "n": 5,
+      "N": 1,
+      "vertices": 5,
+      "q": 0.5,
+      "cycle_eigenvalue": 2.0,
+      "fidelity": 0.005859375,
+      "residual": 0.0
+    },
+    {
+      "n": 5,
+      "N": 2,
+      "vertices": 15,
+      "q": 0.5,
+      "cycle_eigenvalue": 3.603875471609677,
+      "fidelity": 0.006642517320121912,
+      "residual": 1.0532500405730103e-15
+    },
+    {
+      "n": 5,
+      "N": 4,
+      "vertices": 70,
+      "q": 0.5,
+      "cycle_eigenvalue": 5.758770483143634,
+      "fidelity": 0.007694712149972477,
+      "residual": 9.127745033368966e-16
+    },
+    {
+      "n": 5,
+      "N": 8,
+      "vertices": 495,
+      "q": 0.5,
+      "cycle_eigenvalue": 7.814083089537464,
+      "fidelity": 0.008698282758563214,
+      "residual": 1.8353018266278753e-15
+    },
+    {
+      "n": 6,
+      "N": 0,
+      "vertices": 1,
+      "q": 0.5,
+      "cycle_eigenvalue": 4.898587196589414e-16,
+      "fidelity": 0.00146484375,
+      "residual": 0.0
+    },
+    {
+      "n": 6,
+      "N": 1,
+      "vertices": 6,
+      "q": 0.5,
+      "cycle_eigenvalue": 2.0000000000000004,
+      "fidelity": 0.001708984375,
+      "residual": 0.0
+    },
+    {
+      "n": 6,
+      "N": 2,
+      "vertices": 21,
+      "q": 0.5,
+      "cycle_eigenvalue": 3.6955181300451474,
+      "fidelity": 0.0019159568029840268,
+      "residual": 8.527784864785346e-16
+    },
+    {
+      "n": 6,
+      "N": 4,
+      "vertices": 126,
+      "q": 0.5,
+      "cycle_eigenvalue": 6.155367074350508,
+      "fidelity": 0.0022162313323181772,
+      "residual": 1.464682001341227e-15
+    },
+    {
+      "n": 6,
+      "N": 8,
+      "vertices": 1287,
+      "q": 0.5,
+      "cycle_eigenvalue": 8.762572535069646,
+      "fidelity": 0.0025344937176598687,
+      "residual": 2.1895079198241384e-15
+    }
+  ],
+  "multiboson_controls": [
+    {
+      "n": 2,
+      "N": 4,
+      "K": 2,
+      "patterns": 5,
+      "support": 15,
+      "random_gram_fidelity": 0.053582867382896526,
+      "optimum": 0.06122225449301924,
+      "row_sum_limit": 0.0933641975308642
+    },
+    {
+      "n": 3,
+      "N": 3,
+      "K": 2,
+      "patterns": 8,
+      "support": 20,
+      "random_gram_fidelity": 0.002579432188620874,
+      "optimum": 0.0038460084264267955,
+      "row_sum_limit": 0.008573388203017833
+    },
+    {
+      "n": 3,
+      "N": 4,
+      "K": 1,
+      "patterns": 4,
+      "support": 35,
+      "random_gram_fidelity": 0.03998628315818486,
+      "optimum": 0.05017420037488327,
+      "row_sum_limit": 0.06721536351165981
+    }
+  ],
+  "charge_conservation_map_checks": 40785,
+  "max_eigenvector_residual": 2.2170696758773877e-15,
+  "fixed_sender_total_G": "vacuum-to-one entries exactly zero",
+  "all_assertions_passed": true
+}
