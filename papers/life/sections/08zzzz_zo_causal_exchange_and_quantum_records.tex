@@ -1,0 +1,558 @@
+\section{Causal exchange, transferred charge and quantum records}
+\label{sec:causalexcquantrecords}
+The dated \texttt{causal\_exchange\_and\_quantum\_records}
+packet develops eight independent investigations. The
+comparators explicitly distinguish the physical registers,
+supplied dynamics and mathematical consequences.
+They do not establish a complete physical theory.
+
+\subsection{A sharp causal access bound on a shared memory}
+Let two ports $A,B$ access shared memory $M$, with
+$\dim A=\dim M=d$ and $\dim B=b$. The first uses
+$U=\sqrt{1-t}I-i\sqrt t S_{AM}$. For arbitrary second
+unitary $V_{BM}$ set $W=\operatorname{Tr}_M V/d$.
+Use normalized Hilbert--Schmidt norm and define
+$\epsilon^2=\|[U,V]\|_n^2$. Swap conjugates $V_{BM}$
+to $V_{BA}$; the normalized cross inner product is
+$\|W\|_n^2$, hence
+\[
+\epsilon^2=2t(1-\|W\|_n^2).
+\]
+For $t>0$ exact commutation forces $V=W\otimes I_M$.
+Polar decomposition of the contraction $W$ also gives
+$\min_Q \|V-Q\otimes I\|_n^2\le\epsilon^2/t$,
+where $Q$ ranges over unitary $B$ operators.
+The bound controls normalized Hilbert--Schmidt
+distance, not dimension-free diamond distance.
+120 random unitary cases agree to $9\cdot10^{-16}$.
+\C{L1872}
+
+For $b=d$, prepare the second port maximally mixed.
+Let $K$ denote memory retention and $F$ memory-to-port
+transfer, each measured by entanglement fidelity to
+an external reference. Kraus expansion gives
+$K=\|W\|_n^2$ and
+$F=\|\operatorname{Tr}_M(S_{BM}V)/d\|_n^2$.
+For any pure memory input $\psi$, the joint output
+is a rank-$d$ projector divided by $d$. The sum of
+the two overlaps with $\psi$ is the expectation of
+$P_\psi\otimes I+I\otimes P_\psi$; its largest $d$
+eigenvalues are $2,1,\ldots,1$.
+The Ky Fan bound yields $1+1/d$ for the sum.
+Pure-state averaging and the standard average
+fidelity relation give $K+F\le1+1/d^2$. Thus
+\[
+ \boxed{F\le\frac{1}{d^2}+\frac{\epsilon^2}{2t}} .
+\]
+Every point of this frontier is attained by a
+second partial SWAP, with strength
+$u\in[0,1]$: $K=1-u+u/d^2$,
+$F=u+(1-u)/d^2$. The result relies on a mixed
+blank and unitary access, not arbitrary resources.
+With memory initially maximally mixed as well, the first
+write is depolarizing with parameter $t$, while the
+read is unital. End-to-end fidelity consequently obeys
+$F_{AB}=1/d^2+t(F-1/d^2)\le1/d^2+\epsilon^2/2$,
+also sharp. This is a transfer fidelity bound rather
+than a bound on every possible signalling observable.
+Explicit Kraus tests through dimension five match
+to $2.3\cdot10^{-16}$. \C{L1873}
+
+When both ports use partial swaps, the operator norm
+of their commutator is $\sqrt{3tu}$ because opposite
+products of the swaps are inverse three-cycles. With
+memory and receiver initially maximally mixed, two
+orthogonal sender inputs give receiver trace distance
+$tu$ if the sender acts first and zero in the
+opposite order. Order-three qutrit exchanges
+$t=u=3/4$ thus predict normalized commutator squared
+one, operator norm $3\sqrt3/4$, and forward
+binary discrimination $25/32$. One hundred
+full-register tests verify the formulas. A spacelike
+unconditional universal shared memory of this
+specific kind would violate causal locality;
+ordinary timelike collisions are allowed and a
+null experiment cannot establish the ontology.
+\C{L1874}
+
+More generally, coefficients of commuting overlapping
+unitaries in matrix units on their two ports generate
+commuting memory $*$-algebras (commutation with
+adjoints follows from unitarity). The finite-dimensional
+algebra decomposition has blocks
+$\mathbb C^{l_q}\otimes\mathbb C^{r_q}$, with the
+two commuting actions on complementary factors.
+Two simultaneous full independent qutrit algebras in
+one active block require $l_q,r_q\ge3$, hence nine
+dimensions, not three. Classical labels can be shared
+as direct-sum sectors. All integer factor layouts
+through dimension 12 were enumerated. This requires
+microscopic commutation, not merely a no-signal
+test on one supplied initial state. \C{L1875}
+
+\subsection{Finite quantum polarization retains the acoustic bound}
+Physical polarization need not be an unbounded integer.
+Use a spin-one record $r=-1,0,1$ with qutrit projectors
+$P_j$, cyclic $X$ and noncyclic raising
+$S^+=\sqrt2 X(I-P_2)$ in increasing $r$ order.
+Then $[r,S^+]=S^+$, $r=-P_0+P_2$, $r^2=I-P_1$;
+elementary changes create the permitted opposite
+magnetic charge pair without a wrap from $+1$ to $-1$.
+The triplet of two spin halves realizes the link
+exactly. \C{L1876}
+The important nonperturbative fact is that a
+single half-spin periodic Trotter path has a
+globally sign-symmetric positive distribution.
+Two independent copies add; their joint record
+path characteristic function is the square of the
+real single-copy characteristic function, hence
+nonnegative. The finite-support summed path weight
+is positive definite on the integer path lattice.
+The earlier Poisson Gaussian domination argument
+therefore applies without an infinite record space.
+For nonzero transverse mixing the full positive
+unique double-spin ground is symmetric at each
+face; symmetric observables remain in the triplet.
+Eight path controls, 200 Fourier and 64 Wilson
+source checks verify the construction. The naive
+spin-one trace without the double-copy argument
+need not have a positive-definite kernel.
+\C{L1877}
+
+With the finite local record and positive electric
+penalty $\mu$, the lifted continuous photon obeys
+the exact, all-frequency electric susceptibility
+sandwich
+\[
+\frac{K_{\rm eff}\lambda}{\nu^2+UK_{\rm eff}\lambda}
+\le\chi_E(i\nu)\le
+\frac{K\lambda}{\nu^2+UK\lambda},
+\qquad K_{\rm eff}=\frac{K\mu}{\mu+4\pi^2K}.
+\]
+The same argument controls arbitrary current Wilson
+influence. Eight finite grid controls through 9,369
+states and 32 frequency tests check the result.
+At $\lambda=.25$, length three and hopping two,
+the measured $\chi_E(.25)=.77268$ is between
+.134798 and .8. The record is finite; the photon
+field itself remains a continuous lift, not a
+purely qutrit compact Coulomb phase. \C{L1878}
+
+Quantized spin-one capacitor ladders inherit the
+classical Schur lower penalty
+$\mu=UF_{2\ell}/F_{2\ell-1}$, and quantum
+susceptibility matrix $\chi\le(UQ)^{-1}$
+in the stated model. Twenty-four actual
+diagonalizations through $3^8=6561$ states show the
+length-eight susceptibility .0711, .3871, .3176,
+.1426 at hopping .1, .5, 1, 3, respectively,
+distinct from its relaxed classical .618 limit.
+The finite record saturates at large hopping.
+\C{L1879}
+For the local static relaxation let
+$a=(\mu+4\pi^2K)/2$ and $d_a=\sqrt{a^2+16h^2}$.
+The exact record susceptibility
+$2(d_a-a)/[d_a(a+d_a)]$ has maximum
+$2(3-2\sqrt2)/a$ at $d_a/a=1+\sqrt2$.
+The onsite relaxed stiffness remains at least
+$[1-4(3-2\sqrt2)]K$ even as $\mu\to0$.
+This last statement is static and onsite only;
+it is not a zero-penalty interacting photon theorem.
+\C{L1880}
+
+\subsection{A reversible tape and a healthy gravitating-clock comparator}
+A translation-covariant independent position record
+has overlap $f(d)$ and positive momentum-kick
+measure. For adjacent record overlap $\eta=|f(1)|$,
+the optimal binary read error is
+$(1-\sqrt{1-\eta^2})/2$. For any momentum distribution,
+the post-copy probability in the isolated positive
+clock arc of width $\pi/8$ is bounded above by
+$(1+\eta)/(1+\cos(\pi/16))$.
+One-percent adjacent error thus bounds survival by
+.605314; perfect independent all-position copying
+makes the continuum momentum uniform and the
+forward safe fraction $1/16$. \C{L1881}
+An autonomous local reversible prefix tape is
+different. Joint record hops update or erase the
+mark and are unitarily equivalent to the unmarked
+walk on the consistent tape sector. There are 8,848
+exact forward/reverse native checks. A degenerate
+free tape advances from mean128 to134.963 over
+proper parameter100. With positive mark energy
+.02, energy conservation bounds mean position
+by128.352501; it reaches128.34952 then reverses.
+An independent external copy incurs the preceding
+tradeoff; an irreversible forever-readable history
+does not follow from a closed reversible walk.
+\C{L1882}
+
+Replace the earlier mass-linear density response
+with a shared-resource saturation $f(n)=n/(1+n/n_c)$.
+On the supplied covariant ground-band current
+action $L=X^2-m_0 n-f(n)\delta m$, the actual
+proper record rate is $f(n)\delta m_P/n$.
+For the native negative two-level band shift
+$\delta m=\Delta-\sqrt{\Delta^2+B(P)^2}$,
+$\Delta=\Delta_0+\beta T^4$, the uniform
+stability bounds now survive arbitrary positive
+density and temperature for the specified parameters.
+The coupled longitudinal symbol has
+$(K c^2-G)(\rho_v c^2-D)-C^2c^2=0$.
+At $m_0=3.2$ and $\beta n_c=.05$, analytic
+bounds give positive subluminal branches and
+dominant rest-stress energy; 24,543 grid configurations
+confirm. This evades the mass-linear no-go in
+the earlier restricted model. \C{L1883}
+
+The saturation itself admits a quantum parent:
+$N$ carrier slots and $N_c$ neutral slots, with
+lock Hamiltonian $\Lambda(I-|u\rangle\langle u|)$
+onto the uniform state, and carrier energy
+$\delta\Pi_c$. With $a=N/(N+N_c)$ its exact lowest
+eigenenergy is
+\[
+ E_-=(\Lambda+\delta-
+  \sqrt{(\Lambda+\delta)^2-4\Lambda\delta a})/2 .
+\]
+For $\Lambda>|\delta|$ the projection error is
+bounded by $\delta^2/(\Lambda-|\delta|)$.
+The finite lock at $\Lambda=100$ also satisfies
+all-density principal longitudinal health in the
+stated continuum interpolation, with rigorous
+light-cone margin2.70755 and positive dominant
+energy margin. Twenty-four actual lock diagonalizations
+and 24,543 finite-lock mode tests independently
+check the result. The lock and density interpolation
+are supplied, not derived from spacetime.
+\C{L1884}
+For a general scalar $L(X,n,P)$ on the regular
+covariant current branch, eliminate velocity with
+$w=-\mu\gamma v$, $\mu=-L_n>0$.
+The envelope product of clock momentum and
+gradient derivatives yields $p_\theta w^i$; the
+scalar product yields its canonical momentum
+flux. Thus the exact classical local hypersurface
+deformation bracket extends to the finite lock
+energy rather than requiring a mass-linear
+ansatz. These are comoving fixed-$P$ ground-band
+principal longitudinal tests, not full nonlinear
+matter stability, arbitrary counterflow, or quantum
+gravity. \C{L1885}
+
+\subsection{A deterministic reversible repair comparator}
+The previous conditional neighbor-copying distribution
+can be produced without discarded samples, at a
+quantified coherent query cost. For its success
+$p\in[1/6,1]$, use a controlled flag with success
+factor $p_*/p$, $p_*=\sin^2(\pi/10)$.
+Two Grover rotations then give exact unit success
+with five uses of the preparation/inverse.
+The old law and count-dependent flag control are
+retained; a fixed phase sequence cannot do this
+for a continuum of uncalibrated success probabilities.
+All 203 neighbor partitions and five overlaps give
+1,015 controlled tests to $2.89\cdot10^{-15}$,
+including inverse recovery. \C{L1886}
+
+A finite reversible feedback clock couples a
+law register to a positive-work battery and retains
+its attempt history, including failures and the
+overwritten law. The separate coherent 250-dimensional
+three-attempt retry circuit and inverse have residual
+$1.11\cdot10^{-15}$; a 1,000-dimensional internal
+clock implements the controlled schedule. The 81 basis-state battery swap
+is exactly involutive; a 23,328-state clock has
+648 three-attempt histories that invert exactly.
+A specified Gibbs reset has net extractable work
+$-kT\log(1+(d-1)e^{-\beta\Delta})$ when the
+energy release is credited. Erasing only selected
+records or supplying coherent ancillas changes
+the accounting. This is not a perpetual autonomous
+error-correcting bath. \C{L1887}
+
+A nonperturbative recursive syndrome distribution
+for the actual concatenated-Steane resource
+calculates verification acceptance at finite fault
+probability. In the full joint schedule at $p=.001$,
+acceptance .575802 implies 1.7367 attempts and
+1,106.28 mean offline locations. At $p=.01$,
+acceptance .00403691 implies 247.714 attempts
+and 157,793.84 mean locations. Separate full
+verification accepts .0122498 and partial
+verification .0958986 at .01; the earlier
+leading-order logical-error ordering cannot
+substitute for acceptance economics. \C{L1888}
+
+For independent repeats with acceptance $a$, the
+geometric attempt-count entropy is $h(a)/a$.
+A retained first-failure diagnostic has a different,
+larger entropy determined by its complete outcome
+distribution. For the joint schedule at .001 these
+are 1.18376 and 5.78542 nats respectively; at .01
+they are 6.510 and 1,667.708 nats. The source of
+reset energy and the chosen log must therefore
+be specified before calling a repair mechanism
+an energetically self-sustaining force. A closed finite
+unitary preserving a finished subspace also preserves
+its orthogonal complement, so cannot produce an
+absorbing finished state from outside without records
+or export. These are
+specified diagnostic records rather than
+universal microscopic erasure costs. \C{L1889}
+
+\subsection{Physical charge now transports the complete affine payload}
+Let adjacent nine-flavor fermionic affine memories
+interact through the gauge-dressed orbital exchange
+$T=\sum_i c_{B,i}^\dagger U c_{A,i}$, where the link
+shift obeys Gauss, and define
+$R=\exp[(\pi/4)(T-T^\dagger)]$.
+On the full occupation basis the corresponding
+one-body rotation conjugates parity to physical
+interchange:
+\[
+ R(-1)^{N_B}R^\dagger=S_g .
+\]
+The graded site swap has sign $(-1)^{N_A N_B}$
+and electric shift $E\mapsto E+N_B-N_A$.
+For native neutral and unit charged defect, one
+occupation is odd and one even, giving positive
+sign. Thus the actual defect, tag, and complete
+four-dimensional affine payload interchange.
+105,774 determinants and 3,869,574 exact integer
+coefficient identities check the conjugation across
+five total-number sectors. \C{L1890}
+
+The positive addressed local charge cost
+$(N_B-3)^2$, held at action $\pi/2$, gives
+phase one on even defect charge and $-i$ on
+odd. Conjugating with $R$ therefore implements,
+up to global phase,
+$G=(I-iS_g)/\sqrt2$. A bare link electric
+square alone works with fixed exterior parity;
+on the lattice the local divergence square
+equals the addressed charge square and removes
+this parity ambiguity. Define
+$Z_\phi=e^{-i\phi(N_B-3)^2}$. The compensated
+sequence
+\[
+e^{i\theta[(N_A-3)^2+(N_B-3)^2]}
+ Z_{\pi/2}GZ_{2\theta}G^\dagger Z_{-\pi/2}
+\]
+implements arbitrary charge-and-payload hopping
+$e^{-i\theta X}$ in every single-defect orbit and
+identity on zero- and two-defect bonds.
+The full physical CAR evolution of 437 native
+input columns verifies arbitrary-angle hopping
+to $8.35\cdot10^{-16}$. These are supplied local
+switched orbital and quadratic controls; they are
+not a spontaneous always-on parent gate.
+\C{L1891}
+
+Two staggered layers of these gates have
+exact free Bloch dispersion
+$\cos\varepsilon=\cos\theta_1\cos\theta_2-
+\sin\theta_1\sin\theta_2\cos k$.
+With $\theta_{1,2}=\theta\pm M\delta t/2$ and
+$k=\pi+p\delta t$ the continuum comparator obeys
+$E^2=M^2+\sin^2\theta\,p^2$. Refinement128
+gives energy error below $10^{-5}$.
+Unlike the previous neutral comparator this
+moves the full native charged payload, and both
+signs now have the same controlled hopping despite
+the unequal bare projected amplitudes.
+On a 24-site two-opposite-charge hard-core lattice,
+the actual electric phase uses
+$\sum E_\ell^2=|x_+-x_-|$.
+After 30 steps, varying electric phase from zero
+to1.1 reduces mean separation 8.436 to1.371.
+1,012 Gauss and 16,192 payload checks pass.
+Fixed finite physical pulse strengths are insufficient
+for a nonzero unchanged speed as lattice spacing
+shrinks: the revival already costs a finite time
+$\pi/(2\mu)$, and orbital rotations take finite
+time as well. Free quasienergy mass and timing remain controlled
+parameters; this is not physical interacting
+three-dimensional QED. \C{L1892}
+
+Endpoint protection is not continuous protection.
+The intermediate native-manifold probability can
+drop to .078125, and the charged sector does not
+correct a second arbitrary loss: at fixed hole tag,
+a second loss distinguishes the logical direction
+according to whether its site lies on the same
+affine line. Retained global scalar charge
+reservoir transfer can commute with the common
+orbital schedule, but individually tagged loss
+need not. Thus the constructive gate solves
+whole-payload charge transport, not continuous
+fault-tolerant motion. \C{L1893}
+
+\subsection{An exceptional quartic interaction gaps the onsite mirror}
+An actual singlet coordinate in the $E_6$ cubic
+selects five signed pairs of the ten vector
+coordinates and the remaining sixteen spinor
+coordinates. The cubic supplies ten symmetric
+rank-eight pairing matrices. Signed sum and
+imaginary difference of each vector pair gives
+the ten full Clifford pairing matrices, with
+100 exact Clifford checks. Particle-hole
+transformation of the second set of sixteen
+fermions then maps the pair operators into
+32-mode number-preserving Clifford bilinears.
+Writing these generators as $J_{a,11}$ extends
+the $\operatorname{Spin}(10)$ algebra to
+$\operatorname{Spin}(11)$ on the Nambu spinor.
+The supplied real vector mediator therefore
+couples via the actual exceptional cubic rather
+than an independently chosen Clifford tensor.
+\C{L1894}
+
+The local quartic Hamiltonian in the stated
+normalization is
+$H=-\sum_{a=1}^{10}J_{a,11}^2
+=-(C_{11}-C_{10})$.
+The entire exterior Fock space has dimension
+$2^{32}$, but its weight and branching bounds
+give its exact ground and gap. For any number
+sector $k$, the largest first highest-weight
+coordinate is bounded by
+$\min(k,32-k)/2\le8$. Equality is unique at
+half filling with highest weight $8e_1$.
+The $B_5$ to $D_5$ interlacing gives unique
+singlet ground energy $-136$ and next vector
+energy $-127$, hence gap nine; all other
+highest weights have smaller maximal
+Casimir difference (at most 123.75).
+The lowest odd sector energy is $-243/2$,
+so the single-fermion parity gap is $29/2$, and the
+normalized singlet one-particle pole weight is $1/2$.
+This replaces the previous highly engineered
+high-body onsite projector with a quartic
+interaction, preserving $\operatorname{Spin}(10)$.
+\C{L1895}
+
+With ten actual real gapped harmonic mediators,
+$H=\Delta N+g\sum_a x_aJ_{a,11}$,
+the second-order interaction is
+$-g^2(C_{11}-C_{10})/(2\Delta)$.
+A parity-sensitive weighted resolvent bound gives
+a controlled finite-coupling error at most
+$(404/207)g^2/\Delta$ at $g/\Delta\le1/120$,
+hence a unique invariant ground and gap at
+least $(247/414)g^2/\Delta$ in that range.
+The oscillator/vector and coupling are supplied;
+this is an actual low-body microscopic
+comparator rather than a continuum chiral proof.
+\C{L1896}
+
+For a finite graph of such quartic mirror cells
+with microscopic hopping strength $t$ and
+number of edges $N_e$, a spectral norm bound
+gives finite-size many-body gap at least
+$9J-64|t|N_e$. A one-excitation Feshbach
+estimate has first-order hopping $t/2$ and
+error bound $v^2/(9J-2v)$ for
+$v=32|t|N_e$ in its stated regime.
+However deleting a strongly gapped boundary
+layer does not delete the bulk topology: the
+free shorter Wilson wall relocates its boundary
+state. Slab sizes 4, 8, 16 and 32 explicitly
+exhibit this warning. Pinning only the mirror
+chiral orbital instead removes the first column of
+the normal Wilson block, leaving an exact null
+vector $f_j=M(p)^{-j}$ at all tangential momenta.
+At $m=-.5$ the eight corners consist of the
+far physical node and seven near-wall regulator
+nodes of balancing chirality. This is a stronger
+projected mirror obstruction. The interaction preserves
+the original $\mathbb Z_4$ rather than its
+continuous particle number; independent
+$\mathbb Z_4$ anomaly arithmetic distinguishes
+15, 16 and 27 odd Weyl multiplets. No
+thermodynamic mirror-deletion theorem follows
+from the finite spectral bound. \C{L1897}
+
+\subsection{Native triality supplies the matched companion count}
+The eight-torus Heawood geometry has eight
+Majorana generators. The ordinary and projective
+$K_5$ lifts considered earlier act in the vector
+space of eight real directions. Lift the four
+projective generating involutions to the full
+16-dimensional Majorana spinor through products
+of four Clifford generators. Their three disjoint
+commutators are precisely the total parity
+$\Omega$ (all seven selected projective assignments);
+adjacent signs can be rephased. The full lifted
+group has order240. Its two parity blocks each
+have eight states, and for that central relator
+one block is periodic and the other antiperiodic.
+The required matched 8+8 count is now obtained
+inside one native representation rather than
+two independently chosen eight-color multiplets.
+\C{L1898}
+
+The whole actual Heawood automorphism action
+on the eight tori has 168 even and 168 odd
+permutations, the latter exchanging the two
+parities. The commutant of all 28 Majorana
+bilinears is spanned by $I,\Omega$; imposing
+that full native orientation-exchanging symmetry
+therefore forces an invariant mass operator to
+be scalar on both chiral blocks. An extra
+Majorana can compensate the parity change
+when treating the physical parity as conserved.
+The shared mass follows from supplied symmetry,
+not yet from an actual Dirac matter mechanism.
+\C{L1899}
+
+An explicit real form on the even spin block
+and inversion of its 28-generator map gives
+physical triality lifts of the active ordinary
+vector action, retaining its two identical
+standard factors, and the companion. The two
+real-form orientation conventions are not
+physically equivalent for the fixed projective
+relators: one gives both half-spins antiperiodic,
+the other gives one periodic and one antiperiodic.
+Thus the useful matched-mass Casimir
+selection requires a specified orientation or
+superselection; it is not a theorem over free
+triality choices. \C{L1900}
+
+In fact any pair of distinct nontrivial
+$\operatorname{Spin}(8)$ central characters
+has one central element on which both are odd.
+An entire triality triplet has eight periodic
+and sixteen twisted colors at every nontrivial
+central element. The thin-cycle collapse
+criterion of the previous comparator then
+requires at least seven additional center-neutral
+colors at positive equal mass. This is an exact
+sector-count obstruction to restoring unrestricted
+triality by merely summing the three multiplets.
+It does not derive global geometric uniqueness
+or identify real fermionic matter. \C{L1901}
+
+\subsection{Recursively encoding a mobile charged logical payload}
+Three collocated affine ququart cores can be
+encoded over $\mathbb F_4$ as
+$|j_L\rangle=\frac12\sum_a|a,a+j,a+\alpha j\rangle$
+for $\alpha\notin\{0,1\}$. A single charged native
+defect still carries the outer logical state.
+The same whole-node orbital swap with total
+quadratic defect charge (background nine) moves
+that recursively encoded payload and actual
+charge. At endpoints, even if an extra flagged
+loss falls in the initially damaged inner core,
+the outer erasure recovery discards that core.
+The exact certificate checks 48 one-share
+support identities, three two-share witnesses
+and all 64 first-layer loss-count patterns.
+Recursive levels zero through three guarantee
+1,3,7,15 pure flagged losses with matching
+malignant support at the next weight; mixed
+gain/loss cancellations and arbitrary
+site-tagged splitter faults are not included.
+Whole-node support and control cost grow with
+the code. \C{L1902}

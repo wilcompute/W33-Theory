@@ -1,0 +1,803 @@
+{
+  "native": {
+    "tori": 8,
+    "tori_faces": [
+      [
+        [
+          0,
+          7,
+          1,
+          8,
+          2,
+          13
+        ],
+        [
+          0,
+          7,
+          3,
+          9,
+          5,
+          11
+        ],
+        [
+          0,
+          11,
+          4,
+          10,
+          6,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          10,
+          6,
+          12
+        ],
+        [
+          1,
+          8,
+          4,
+          11,
+          5,
+          12
+        ],
+        [
+          2,
+          8,
+          4,
+          10,
+          3,
+          9
+        ],
+        [
+          2,
+          9,
+          5,
+          12,
+          6,
+          13
+        ]
+      ],
+      [
+        [
+          0,
+          7,
+          1,
+          8,
+          2,
+          13
+        ],
+        [
+          0,
+          7,
+          3,
+          10,
+          4,
+          11
+        ],
+        [
+          0,
+          11,
+          5,
+          12,
+          6,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          9,
+          5,
+          12
+        ],
+        [
+          1,
+          8,
+          4,
+          10,
+          6,
+          12
+        ],
+        [
+          2,
+          8,
+          4,
+          11,
+          5,
+          9
+        ],
+        [
+          2,
+          9,
+          3,
+          10,
+          6,
+          13
+        ]
+      ],
+      [
+        [
+          0,
+          7,
+          1,
+          8,
+          4,
+          11
+        ],
+        [
+          0,
+          7,
+          3,
+          9,
+          2,
+          13
+        ],
+        [
+          0,
+          11,
+          5,
+          12,
+          6,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          10,
+          6,
+          12
+        ],
+        [
+          1,
+          8,
+          2,
+          9,
+          5,
+          12
+        ],
+        [
+          2,
+          8,
+          4,
+          10,
+          6,
+          13
+        ],
+        [
+          3,
+          9,
+          5,
+          11,
+          4,
+          10
+        ]
+      ],
+      [
+        [
+          0,
+          7,
+          1,
+          8,
+          4,
+          11
+        ],
+        [
+          0,
+          7,
+          3,
+          10,
+          6,
+          13
+        ],
+        [
+          0,
+          11,
+          5,
+          9,
+          2,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          9,
+          5,
+          12
+        ],
+        [
+          1,
+          8,
+          2,
+          13,
+          6,
+          12
+        ],
+        [
+          2,
+          8,
+          4,
+          10,
+          3,
+          9
+        ],
+        [
+          4,
+          10,
+          6,
+          12,
+          5,
+          11
+        ]
+      ],
+      [
+        [
+          0,
+          7,
+          1,
+          12,
+          5,
+          11
+        ],
+        [
+          0,
+          7,
+          3,
+          9,
+          2,
+          13
+        ],
+        [
+          0,
+          11,
+          4,
+          10,
+          6,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          10,
+          4,
+          8
+        ],
+        [
+          1,
+          8,
+          2,
+          13,
+          6,
+          12
+        ],
+        [
+          2,
+          8,
+          4,
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          9,
+          5,
+          12,
+          6,
+          10
+        ]
+      ],
+      [
+        [
+          0,
+          7,
+          1,
+          12,
+          5,
+          11
+        ],
+        [
+          0,
+          7,
+          3,
+          10,
+          6,
+          13
+        ],
+        [
+          0,
+          11,
+          4,
+          8,
+          2,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          9,
+          2,
+          8
+        ],
+        [
+          1,
+          8,
+          4,
+          10,
+          6,
+          12
+        ],
+        [
+          2,
+          9,
+          5,
+          12,
+          6,
+          13
+        ],
+        [
+          3,
+          9,
+          5,
+          11,
+          4,
+          10
+        ]
+      ],
+      [
+        [
+          0,
+          7,
+          1,
+          12,
+          6,
+          13
+        ],
+        [
+          0,
+          7,
+          3,
+          9,
+          5,
+          11
+        ],
+        [
+          0,
+          11,
+          4,
+          8,
+          2,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          10,
+          4,
+          8
+        ],
+        [
+          1,
+          8,
+          2,
+          9,
+          5,
+          12
+        ],
+        [
+          2,
+          9,
+          3,
+          10,
+          6,
+          13
+        ],
+        [
+          4,
+          10,
+          6,
+          12,
+          5,
+          11
+        ]
+      ],
+      [
+        [
+          0,
+          7,
+          1,
+          12,
+          6,
+          13
+        ],
+        [
+          0,
+          7,
+          3,
+          10,
+          4,
+          11
+        ],
+        [
+          0,
+          11,
+          5,
+          9,
+          2,
+          13
+        ],
+        [
+          1,
+          7,
+          3,
+          9,
+          2,
+          8
+        ],
+        [
+          1,
+          8,
+          4,
+          11,
+          5,
+          12
+        ],
+        [
+          2,
+          8,
+          4,
+          10,
+          6,
+          13
+        ],
+        [
+          3,
+          9,
+          5,
+          12,
+          6,
+          10
+        ]
+      ]
+    ],
+    "native_context_parity_products": 28,
+    "label_permutations": 336,
+    "orientation_preserving_even": 168,
+    "orientation_dual_odd": 168,
+    "bilinear_commutant_monomial_masks": [
+      0,
+      255
+    ],
+    "quadratic_casimir": 7,
+    "ancillary_transposition_checks": 224,
+    "odd_example": [
+      5,
+      7,
+      1,
+      0,
+      3,
+      2,
+      4,
+      6
+    ]
+  },
+  "vector_triality": {
+    "projective_cases": [
+      {
+        "options": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "disjoint_relators": [
+          "Omega",
+          "Omega",
+          "Omega"
+        ],
+        "adjacent_rephasing": [
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "options": [
+          0,
+          3,
+          0,
+          6
+        ],
+        "disjoint_relators": [
+          "Omega",
+          "Omega",
+          "Omega"
+        ],
+        "adjacent_rephasing": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "options": [
+          3,
+          0,
+          3,
+          3
+        ],
+        "disjoint_relators": [
+          "Omega",
+          "Omega",
+          "Omega"
+        ],
+        "adjacent_rephasing": [
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "options": [
+          3,
+          3,
+          0,
+          0
+        ],
+        "disjoint_relators": [
+          "Omega",
+          "Omega",
+          "Omega"
+        ],
+        "adjacent_rephasing": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "options": [
+          5,
+          3,
+          6,
+          0
+        ],
+        "disjoint_relators": [
+          "Omega",
+          "Omega",
+          "Omega"
+        ],
+        "adjacent_rephasing": [
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "options": [
+          5,
+          5,
+          5,
+          0
+        ],
+        "disjoint_relators": [
+          "Omega",
+          "Omega",
+          "Omega"
+        ],
+        "adjacent_rephasing": [
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "options": [
+          6,
+          6,
+          6,
+          5
+        ],
+        "disjoint_relators": [
+          "Omega",
+          "Omega",
+          "Omega"
+        ],
+        "adjacent_rephasing": [
+          1,
+          -1,
+          1
+        ]
+      }
+    ],
+    "periodic_companion": {
+      "character": {
+        "(1, 1, 1, 1, 1)": 8,
+        "(1, 1, 1, 2)": 0,
+        "(1, 1, 3)": 2,
+        "(1, 2, 2)": 4,
+        "(1, 4)": -2,
+        "(2, 3)": 0,
+        "(5,)": 3
+      },
+      "commutant": 6
+    },
+    "full_projective_group": 240,
+    "projective_parity_commutants": {
+      "+": 6,
+      "-": 2
+    },
+    "ordinary_vector_choice": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "ordinary_vector_lift_spinor_even": {
+      "character": {
+        "(1, 1, 1, 1, 1)": 8,
+        "(1, 1, 1, 2)": 0,
+        "(1, 1, 3)": 2,
+        "(1, 2, 2)": 0,
+        "(1, 4)": 0,
+        "(2, 3)": 0,
+        "(5,)": 3
+      },
+      "commutant": 3
+    },
+    "ordinary_vector_lift_spinor_odd": {
+      "character": {
+        "(1, 1, 1, 1, 1)": 8,
+        "(1, 1, 1, 2)": 0,
+        "(1, 1, 3)": 2,
+        "(1, 2, 2)": 0,
+        "(1, 4)": 0,
+        "(2, 3)": 0,
+        "(5,)": -2
+      },
+      "commutant": 2
+    },
+    "ordinary_disjoint_relators": [
+      "I",
+      "I",
+      "I"
+    ]
+  },
+  "physical_triality": [
+    {
+      "real_form_orientation": 0,
+      "projective_active_relator_sign": -1,
+      "projective_companion_relator_signs": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "real_form_orientation": 1,
+      "projective_active_relator_sign": -1,
+      "projective_companion_relator_signs": [
+        1,
+        1,
+        1
+      ],
+      "ordinary_native_active": {
+        "character": {
+          "(1, 1, 1, 1, 1)": 8,
+          "(1, 1, 1, 2)": 4,
+          "(1, 1, 3)": 2,
+          "(1, 2, 2)": 0,
+          "(1, 4)": 0,
+          "(2, 3)": -2,
+          "(5,)": -2
+        },
+        "commutant": 4
+      },
+      "ordinary_native_companion": {
+        "character": {
+          "(1, 1, 1, 1, 1)": 8,
+          "(1, 1, 1, 2)": 0,
+          "(1, 1, 3)": 2,
+          "(1, 2, 2)": 0,
+          "(1, 4)": 0,
+          "(2, 3)": 0,
+          "(5,)": 3
+        },
+        "commutant": 3
+      }
+    }
+  ],
+  "central_sector_counts": {
+    "pairs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "sectors": [
+          {
+            "center": 0,
+            "periodic_colors": 8,
+            "twisted_colors": 8,
+            "collapse": false
+          },
+          {
+            "center": 1,
+            "periodic_colors": 8,
+            "twisted_colors": 8,
+            "collapse": false
+          },
+          {
+            "center": 2,
+            "periodic_colors": 0,
+            "twisted_colors": 16,
+            "collapse": true
+          }
+        ]
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "sectors": [
+          {
+            "center": 0,
+            "periodic_colors": 8,
+            "twisted_colors": 8,
+            "collapse": false
+          },
+          {
+            "center": 1,
+            "periodic_colors": 0,
+            "twisted_colors": 16,
+            "collapse": true
+          },
+          {
+            "center": 2,
+            "periodic_colors": 8,
+            "twisted_colors": 8,
+            "collapse": false
+          }
+        ]
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "sectors": [
+          {
+            "center": 0,
+            "periodic_colors": 0,
+            "twisted_colors": 16,
+            "collapse": true
+          },
+          {
+            "center": 1,
+            "periodic_colors": 8,
+            "twisted_colors": 8,
+            "collapse": false
+          },
+          {
+            "center": 2,
+            "periodic_colors": 8,
+            "twisted_colors": 8,
+            "collapse": false
+          }
+        ]
+      }
+    ],
+    "triality_triplet_periodic_colors": 8,
+    "triality_triplet_twisted_colors": 16,
+    "full_triality_collapse": true,
+    "min_additional_center_neutral_colors": 7
+  }
+}

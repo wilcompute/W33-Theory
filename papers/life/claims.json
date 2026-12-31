@@ -13095,5 +13095,222 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/derived_exchange_and_record_tradeoffs_20261231/control.py",
   "kill": "an accepted excessive-spread fault"
+ },
+ {
+  "id": "L1872",
+  "claim": "Any nontrivial partial-SWAP port gives the exact normalized commutator versus other-port memory-access identity and a polar-distance bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/causality.py",
+  "kill": "a counterexample to the trace identity"
+ },
+ {
+  "id": "L1873",
+  "claim": "With a maximally mixed blank the transfer entanglement fidelity is sharply upper bounded by inverse squared dimension plus normalized squared commutator divided by twice swap strength",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/causality.py",
+  "kill": "an allowed unitary above the sharp frontier"
+ },
+ {
+  "id": "L1874",
+  "claim": "Two shared-memory partial swaps have commutator norm and order-dependent operational signal given by their strengths; a spacelike interpretation would violate the no-signal requirement",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/causality.py",
+  "kill": "a trace distance or norm mismatch"
+ },
+ {
+  "id": "L1875",
+  "claim": "Two independent full qutrit algebras acting together in a finite commuting memory block require at least nine dimensions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/causality.py",
+  "kill": "a smaller faithful commuting active block"
+ },
+ {
+  "id": "L1876",
+  "claim": "Finite spin-one qutrit polarization supplies noncyclic raising and the correct gauge elementary dipole transitions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/photon.py",
+  "kill": "a forbidden wrap or commutator mismatch"
+ },
+ {
+  "id": "L1877",
+  "claim": "Two symmetric half-spin path distributions give a positive-definite finite record weight and the symmetric ground is a triplet",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/photon.py",
+  "kill": "a sign or positive-definiteness counterexample"
+ },
+ {
+  "id": "L1878",
+  "claim": "The finite-record lifted photon retains the all-frequency Gaussian susceptibility and Wilson bounds for positive penalty",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/photon.py",
+  "kill": "a violation of the stated spectral sandwich"
+ },
+ {
+  "id": "L1879",
+  "claim": "Quantized Fibonacci capacitor obeys the matrix susceptibility bound and differs from classical relaxed stiffness",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/photon.py",
+  "kill": "a quantum chain mismatch"
+ },
+ {
+  "id": "L1880",
+  "claim": "Onsite spin-one magnetic susceptibility has the stated finite maximum and leaves positive static relaxed stiffness even at zero penalty",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/photon.py",
+  "kill": "a lower static stiffness in the exact cell"
+ },
+ {
+  "id": "L1881",
+  "claim": "Independent position readout imposes a sharp allowed momentum-arc probability bound in terms of adjacent marker overlap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/clock.py",
+  "kill": "a violating momentum distribution"
+ },
+ {
+  "id": "L1882",
+  "claim": "Reversible native prefix tape retains coherent motion and erases on reverse hops; positive storage energy bounds its advance",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/clock.py",
+  "kill": "a failed tape inverse or energy bound"
+ },
+ {
+  "id": "L1883",
+  "claim": "Saturating shared-density response produces all-density stable subluminal comoving longitudinal modes for the specified band comparator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/clock.py",
+  "kill": "a violating principal mode"
+ },
+ {
+  "id": "L1884",
+  "claim": "Finite shared-resource lock yields exact saturating eigenenergy and stable positive-energy comoving principal symbol at the stated parameters",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/clock.py",
+  "kill": "a failed finite-lock bound"
+ },
+ {
+  "id": "L1885",
+  "claim": "The regular covariant current Legendre branch with general scalar density energy has the standard classical hypersurface deformation bracket",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/clock.py",
+  "kill": "a flux identity failure"
+ },
+ {
+  "id": "L1886",
+  "claim": "Five controlled preparation and inverse queries implement the exact calibrated conditional neighbor copier at unit success",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/repair.py",
+  "kill": "a partition with wrong amplitude"
+ },
+ {
+  "id": "L1887",
+  "claim": "Coherent retries and a reversible energy-conserving controller retain all failures and old law histories; Gibbs reset has nonzero work cost",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/repair.py",
+  "kill": "a failed inverse or energy balance"
+ },
+ {
+  "id": "L1888",
+  "claim": "Nonperturbative acceptance economics of the actual encoded Choi checks depend strongly on the supplied independent fault rate",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/repair.py",
+  "kill": "a different acceptance distribution under the identical model"
+ },
+ {
+  "id": "L1889",
+  "claim": "Geometric retry counts and retained diagnostic histories have calculable distinct entropy costs; finite closed reversible completion cannot be absorbing",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/repair.py",
+  "kill": "a reversible counterexample or entropy mismatch"
+ },
+ {
+  "id": "L1890",
+  "claim": "Gauge-dressed orbital rotation conjugates local fermion parity to the exact physical graded full-site swap transporting the native payload",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/exchange.py",
+  "kill": "a determinant coefficient sign mismatch"
+ },
+ {
+  "id": "L1891",
+  "claim": "Addressed quadratic charge revival and orbital controls synthesize arbitrary native single-defect charge-and-payload hopping",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/exchange.py",
+  "kill": "a physical matrix mismatch"
+ },
+ {
+  "id": "L1892",
+  "claim": "Compiled opposite charge signs share the free split-step cone and exhibit reciprocal Gauss electric-string dynamics",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/exchange.py",
+  "kill": "a failed dispersion or Gauss check"
+ },
+ {
+  "id": "L1893",
+  "claim": "Exact endpoint transport does not imply intermediate protection and a second loss can reveal the native charged logical direction",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/exchange.py",
+  "kill": "a second-loss or leakage mismatch"
+ },
+ {
+  "id": "L1894",
+  "claim": "The actual exceptional cubic constructs symmetric Clifford pairings and the extended Spin11 Nambu algebra",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/arithmetic.py",
+  "kill": "a Clifford or commutator identity failure"
+ },
+ {
+  "id": "L1895",
+  "claim": "The Spin11 minus Spin10 quartic Casimir has unique symmetric Fock ground and exact many-body gap nine",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/arithmetic.py",
+  "kill": "an exterior irrep below the certified energy"
+ },
+ {
+  "id": "L1896",
+  "claim": "The finite oscillator mediator retains a unique invariant ground and positive gap at the certified weak-coupling ratio",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/arithmetic.py",
+  "kill": "a resolvent gap violation"
+ },
+ {
+  "id": "L1897",
+  "claim": "Finite coupled quartic mirror cells admit a hopping gap bound but strong boundary projection alone allows Wilson mirror relocation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/arithmetic.py",
+  "kill": "a spectral bound failure or shortened-wall counterexample"
+ },
+ {
+  "id": "L1898",
+  "claim": "Native eight-Majorana projective lifts give opposite eight-dimensional parity sectors for the common central relator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/space.py",
+  "kill": "a failed exact rotor identity"
+ },
+ {
+  "id": "L1899",
+  "claim": "Full bilinear symmetry plus native orientation exchange forces equal mass of the two eight-dimensional parity multiplets",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/space.py",
+  "kill": "a nonscalar invariant mass"
+ },
+ {
+  "id": "L1900",
+  "claim": "Explicit triality lift preserves the ordinary active vector representation but choice of orientation changes companion central signs",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/space.py",
+  "kill": "a triality matrix mismatch"
+ },
+ {
+  "id": "L1901",
+  "claim": "Unrestricted central choices and triality triplet alone retain thin-cycle collapse in the matched-mass comparator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/space.py",
+  "kill": "a central character or collapse count mismatch"
+ },
+ {
+  "id": "L1902",
+  "claim": "Recursive affine ququart payloads admit whole-node charged swapping and the stated endpoint pure flagged loss support hierarchy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_and_quantum_records_20261231/exchange_outer.py",
+  "kill": "a recursive erasure or whole-node exchange counterexample"
  }
 ]

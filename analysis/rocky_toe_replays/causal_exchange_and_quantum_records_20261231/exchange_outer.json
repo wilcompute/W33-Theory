@@ -1,0 +1,80 @@
+{
+  "GF4_share_erasure_support_checks": 48,
+  "two_share_zero_projection_pairs": 3,
+  "first_outer_loss_count_patterns": {
+    "0": [
+      0,
+      1
+    ],
+    "1": [
+      0,
+      3
+    ],
+    "2": [
+      0,
+      6
+    ],
+    "3": [
+      0,
+      10
+    ],
+    "4": [
+      3,
+      9
+    ],
+    "5": [
+      9,
+      3
+    ],
+    "6": [
+      10,
+      0
+    ],
+    "7": [
+      6,
+      0
+    ],
+    "8": [
+      3,
+      0
+    ],
+    "9": [
+      1,
+      0
+    ]
+  },
+  "levels": [
+    {
+      "outer_depth": 0,
+      "neutral_particles": 3,
+      "active_modes": 9,
+      "guaranteed_pure_loss_count": 1,
+      "minimum_malignant_support": 2,
+      "parity_count_checks": 9
+    },
+    {
+      "outer_depth": 1,
+      "neutral_particles": 9,
+      "active_modes": 27,
+      "guaranteed_pure_loss_count": 3,
+      "minimum_malignant_support": 4,
+      "parity_count_checks": 9
+    },
+    {
+      "outer_depth": 2,
+      "neutral_particles": 27,
+      "active_modes": 81,
+      "guaranteed_pure_loss_count": 7,
+      "minimum_malignant_support": 8,
+      "parity_count_checks": 9
+    },
+    {
+      "outer_depth": 3,
+      "neutral_particles": 81,
+      "active_modes": 243,
+      "guaranteed_pure_loss_count": 15,
+      "minimum_malignant_support": 16,
+      "parity_count_checks": 9
+    }
+  ]
+}

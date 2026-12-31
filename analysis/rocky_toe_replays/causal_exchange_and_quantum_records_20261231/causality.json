@@ -1,0 +1,143 @@
+{
+  "random_matrix_tests": [
+    {
+      "d": 2,
+      "b": 2,
+      "tests": 20
+    },
+    {
+      "d": 3,
+      "b": 2,
+      "tests": 20
+    },
+    {
+      "d": 3,
+      "b": 3,
+      "tests": 20
+    },
+    {
+      "d": 3,
+      "b": 4,
+      "tests": 20
+    },
+    {
+      "d": 4,
+      "b": 3,
+      "tests": 20
+    },
+    {
+      "d": 5,
+      "b": 2,
+      "tests": 20
+    }
+  ],
+  "max_HS_identity_error": 8.881784197001252e-16,
+  "max_polar_error": 1.1102230246251565e-15,
+  "max_distance_to_bound": 0.9174051316137656,
+  "partial_swap_grid_cases": 100,
+  "max_operator_norm_error": 1.1102230246251565e-15,
+  "max_signalling_error": 6.661338147750939e-16,
+  "qutrit_order_three": {
+    "t": 0.75,
+    "normalized_commutator_squared": 1.0,
+    "operator_norm": 1.299038105676658,
+    "forward_trace_distance": 0.5625,
+    "optimal_binary_success": 0.78125
+  },
+  "layouts": {
+    "1": {
+      "layouts": 1,
+      "same_block_two_qubits": 0,
+      "same_block_two_qutrits": 0
+    },
+    "2": {
+      "layouts": 3,
+      "same_block_two_qubits": 0,
+      "same_block_two_qutrits": 0
+    },
+    "3": {
+      "layouts": 5,
+      "same_block_two_qubits": 0,
+      "same_block_two_qutrits": 0
+    },
+    "4": {
+      "layouts": 11,
+      "same_block_two_qubits": 1,
+      "same_block_two_qutrits": 0
+    },
+    "5": {
+      "layouts": 17,
+      "same_block_two_qubits": 1,
+      "same_block_two_qutrits": 0
+    },
+    "6": {
+      "layouts": 34,
+      "same_block_two_qubits": 5,
+      "same_block_two_qutrits": 0
+    },
+    "7": {
+      "layouts": 52,
+      "same_block_two_qubits": 7,
+      "same_block_two_qutrits": 0
+    },
+    "8": {
+      "layouts": 94,
+      "same_block_two_qubits": 19,
+      "same_block_two_qutrits": 0
+    },
+    "9": {
+      "layouts": 145,
+      "same_block_two_qubits": 30,
+      "same_block_two_qutrits": 1
+    },
+    "10": {
+      "layouts": 244,
+      "same_block_two_qubits": 63,
+      "same_block_two_qutrits": 1
+    },
+    "11": {
+      "layouts": 370,
+      "same_block_two_qubits": 99,
+      "same_block_two_qutrits": 3
+    },
+    "12": {
+      "layouts": 603,
+      "same_block_two_qubits": 190,
+      "same_block_two_qutrits": 7
+    }
+  },
+  "transfer_checks": [
+    {
+      "d": 2,
+      "samples": 35,
+      "max_K_plus_F": 1.2500000000000002,
+      "universal_subspace_bound": 1.5,
+      "sharp_mixed_blank_bound": 1.25
+    },
+    {
+      "d": 3,
+      "samples": 35,
+      "max_K_plus_F": 1.1111111111111114,
+      "universal_subspace_bound": 1.3333333333333333,
+      "sharp_mixed_blank_bound": 1.1111111111111112
+    },
+    {
+      "d": 4,
+      "samples": 35,
+      "max_K_plus_F": 1.0625000000000002,
+      "universal_subspace_bound": 1.25,
+      "sharp_mixed_blank_bound": 1.0625
+    },
+    {
+      "d": 5,
+      "samples": 35,
+      "max_K_plus_F": 1.0400000000000003,
+      "universal_subspace_bound": 1.2,
+      "sharp_mixed_blank_bound": 1.04
+    }
+  ],
+  "max_explicit_kraus_error": 2.220446049250313e-16,
+  "max_pointwise_Ky_Fan_violation": 8.881784197001252e-16,
+  "partial_swap_frontier_error": 2.220446049250313e-16,
+  "max_end_to_end_error": 3.3306690738754696e-16
+}
