@@ -1,0 +1,44 @@
+{
+  "comb_rank": 4,
+  "comb_kraus_gram": [
+    [
+      5.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "comb_prefix_rank": 2,
+  "comb_causality_residual": 0.0,
+  "partial_transpose_9J_charpoly": "lambda**74*(lambda - 4)*(lambda - 2)*(lambda - 1)**2*(lambda**3 - lambda**2 - 4*lambda + 2)",
+  "comb_temporal_negativity": 0.2015118336275923,
+  "comb_log_negativity": 0.4885393456247373,
+  "identity_intervention_fidelity": 1.0,
+  "parity_dephase_fidelity": 0.5555555555555556,
+  "causal_break_retained_choi_negativity": 0.3333333333333333,
+  "causal_break_odd_replacement_fidelity": 0.4444444444444444,
+  "causal_break_even_replacement_fidelity": 0.1111111111111111,
+  "memoryless_saturator_fidelity": 0.4444444444444444,
+  "max_random_memoryless_fidelity": 0.30744402196505694,
+  "random_tests": 160,
+  "retained_memory_dimension": 2,
+  "final_environment_dimension": 4
+}

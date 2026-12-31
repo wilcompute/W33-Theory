@@ -98,10 +98,10 @@ The same relation holds for an adiabatically carried mixture with fixed spectral
 
 The bosonic transverse zero-point proof is especially significant for TOE because adding fermionic partners can cancel it. Consider a two-component supplied Dirac/supercharge model
 
-    Q=σ1 p_x+σ2 p_y+g x y σ3,
-    H_s=Q²/2=H + (g/2)(x σ1−y σ2) >=0.
+    Q=σ1 p_x+σ2 p_y+sqrt(2) g x y σ3,
+    H_s=Q²/2=H + (g/sqrt(2))(x σ1−y σ2) >=0.
 
-This follows exactly by Pauli anticommutation; H is the earlier bosonic crossed-quartic operator. Use the nonnegative closed quadratic form of Q†Q/2 initially on smooth compact-supported spinors. For x>0 let phi_x(y)=(g x/pi)^(1/4) exp(−g x y²/2), and choose fixed spinor s with σ1 s=−s, hence <σ2>=0. Its transverse oscillator energy g x/2 cancels the diagonal spin term −g x/2 at every x. Choose normalized f_R(x)=sqrt(2/R) sin(pi(x−R)/R) supported on [R,2R], zero outside, and trial Psi_R=f_R phi_x s (in the quadratic form domain, smooth approximations equivalent). Since <phi_x,partial_x phi_x>=0 and ||partial_x phi_x||²=1/(8x²),
+This follows exactly by Pauli anticommutation; H is the earlier bosonic crossed-quartic operator. Use the nonnegative closed quadratic form of Q†Q/2 initially on smooth compact-supported spinors. For x>0 let phi_x(y)=(sqrt(2)g x/pi)^(1/4) exp(−sqrt(2)g x y²/2), and choose fixed spinor s with σ1 s=−s, hence <σ2>=0. Its transverse oscillator energy g x/sqrt(2) cancels the diagonal spin term −g x/sqrt(2) at every x. Choose normalized f_R(x)=sqrt(2/R) sin(pi(x−R)/R) supported on [R,2R], zero outside, and trial Psi_R=f_R phi_x s (in the quadratic form domain, smooth approximations equivalent). Since <phi_x,partial_x phi_x>=0 and ||partial_x phi_x||²=1/(8x²),
 
     <Psi_R,H_s Psi_R> = pi²/(2R²) + integral |f_R|²/(16x²) dx
                        <= (pi²/2+1/16)/R² -> 0.
@@ -109,3 +109,5 @@ This follows exactly by Pauli anticommutation; H is the earlier bosonic crossed-
 Trials on disjoint intervals R_j=3^j are orthogonal and do not cross-couple in the local quadratic form. Thus arbitrarily large subspaces have energy form below every positive threshold. By minmax, the spectral projection near zero has infinite rank; zero is in essential spectrum and there is no positive uniform gap above zero. This is a simple modeled fermionic cancellation, reminiscent of the supermembrane continuum spectrum (de Wit, Lüscher, Nicolai, Nucl. Phys. B 320 (1989), https://doi.org/10.1016/0550-3213(89)90214-9), not a realistic chiral theory. It provides a rigorous warning that the successful bosonic mass selection may fail when attempting to complete the model with fermionic exchange. The verification evaluates the exact trial formula on R=1,3,9,27,81; the energy falls as R^-2, independently of g, in contrast with the bosonic gap.
 
 Replay refinement: the initial 15-state projection cut through a degenerate local doublet, making its finite-coupling results slightly dependent on an eigensolver's arbitrary basis. The final certificate includes the entire doublet (16 states, 256 two-cell states) and fixed starting vectors; both independent replays match exactly. The predicted first-order coefficient and observed value at J=.005 remain unchanged at displayed precision.
+
+Normalization corrigendum (v0.88): the supercharge coefficient sqrt(2) is necessary to match the stated g²x²y² bosonic potential. This has been corrected above; the trial energy bound and frozen envelope calculations are unchanged. See analysis/rocky_toe_replays/causal_memory_embedding_20261231/corrigendum.md.

@@ -1,0 +1,177 @@
+{
+  "exact_commutant_rank": 15,
+  "projective_multiplet_dimension": 4,
+  "certified_interpolation_gap": "31943/12000000",
+  "rational_anchors": [
+    {
+      "s": "0",
+      "low_upper": "-9109/500000",
+      "high_lower": "-3333/500000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "1/16",
+      "low_upper": "-69/4000",
+      "high_lower": "-1301/200000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "1/8",
+      "low_upper": "-1019/62500",
+      "high_lower": "-1299/200000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "3/16",
+      "low_upper": "-15389/1000000",
+      "high_lower": "-417/62500",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "1/4",
+      "low_upper": "-14519/1000000",
+      "high_lower": "-3507/500000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "5/16",
+      "low_upper": "-13719/1000000",
+      "high_lower": "-7453/1000000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "3/8",
+      "low_upper": "-3259/250000",
+      "high_lower": "-1581/200000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "7/16",
+      "low_upper": "-12549/1000000",
+      "high_lower": "-4131/500000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "1/2",
+      "low_upper": "-6183/500000",
+      "high_lower": "-4201/500000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "9/16",
+      "low_upper": "-12549/1000000",
+      "high_lower": "-4131/500000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "5/8",
+      "low_upper": "-3259/250000",
+      "high_lower": "-1581/200000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "11/16",
+      "low_upper": "-13719/1000000",
+      "high_lower": "-7453/1000000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "3/4",
+      "low_upper": "-14519/1000000",
+      "high_lower": "-3507/500000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "13/16",
+      "low_upper": "-15389/1000000",
+      "high_lower": "-417/62500",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "7/8",
+      "low_upper": "-1019/62500",
+      "high_lower": "-1299/200000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "15/16",
+      "low_upper": "-69/4000",
+      "high_lower": "-1301/200000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    },
+    {
+      "s": "1",
+      "low_upper": "-9109/500000",
+      "high_lower": "-3333/500000",
+      "inertia_low": 4,
+      "inertia_high": 4
+    }
+  ],
+  "numerical_201_point_minimum_gap": 0.004565139326441276,
+  "kato_transfer_scalar_residual": 5.37453371214848e-15,
+  "kato_transfer_absolute_amplitude": 1.0000000000000007,
+  "finite_time_transfer": [
+    {
+      "duration": 100,
+      "success_probability": 0.073754180985,
+      "scalar_residual": 1.3268210292143717e-14
+    },
+    {
+      "duration": 500,
+      "success_probability": 0.335002197197,
+      "scalar_residual": 1.7657804029963144e-14
+    },
+    {
+      "duration": 1000,
+      "success_probability": 0.708519967477,
+      "scalar_residual": 2.3305760374548302e-14
+    },
+    {
+      "duration": 2000,
+      "success_probability": 0.883790246992,
+      "scalar_residual": 2.4214127060322206e-14
+    },
+    {
+      "duration": 4000,
+      "success_probability": 0.99155052983,
+      "scalar_residual": 2.8188516682073006e-14
+    }
+  ],
+  "higher_dimensional_twist_controls": [
+    {
+      "dimension": 1,
+      "geometry_count": 6,
+      "edge_identities": 33,
+      "odd_transverse_count": 6
+    },
+    {
+      "dimension": 2,
+      "geometry_count": 36,
+      "edge_identities": 2178,
+      "odd_transverse_count": 18
+    },
+    {
+      "dimension": 3,
+      "geometry_count": 216,
+      "edge_identities": 107811,
+      "odd_transverse_count": 54
+    }
+  ],
+  "all_assertions_passed": true
+}

@@ -1,0 +1,211 @@
+{
+  "embedding_tests": [
+    {
+      "L": 6,
+      "curved": false,
+      "normal_normal_tangential_residual": 3.3306690738754696e-16,
+      "normal_normal_normal_component": 0,
+      "displacement_normal_tangent_deformation": 0,
+      "displacement_normal_normal_drift": 1.3877787807814457e-17,
+      "displacement_displacement_normal_deformation": 0,
+      "displacement_displacement_tangent_drift": 5.551115123125783e-17,
+      "bracket_reconstruction_residual": 2.7755575615628914e-16,
+      "directional_derivative_residual": 7.652711797589973e-12,
+      "min_spatial_metric_eig": 0.24999999999999978
+    },
+    {
+      "L": 6,
+      "curved": true,
+      "normal_normal_tangential_residual": 3.3306690738754696e-16,
+      "normal_normal_normal_component": 2.7755575615628914e-17,
+      "displacement_normal_tangent_deformation": 0.039391014256123874,
+      "displacement_normal_normal_drift": 0.003399876352470816,
+      "displacement_displacement_normal_deformation": 0.00688982348974927,
+      "displacement_displacement_tangent_drift": 0.0028287067348297438,
+      "bracket_reconstruction_residual": 2.7755575615628914e-16,
+      "directional_derivative_residual": 1.8736293766474788e-11,
+      "min_spatial_metric_eig": 0.20314925202920794
+    },
+    {
+      "L": 12,
+      "curved": false,
+      "normal_normal_tangential_residual": 4.440892098500626e-16,
+      "normal_normal_normal_component": 0,
+      "displacement_normal_tangent_deformation": 0,
+      "displacement_normal_normal_drift": 1.3877787807814457e-17,
+      "displacement_displacement_normal_deformation": 0,
+      "displacement_displacement_tangent_drift": 7.632783294297951e-17,
+      "bracket_reconstruction_residual": 2.7755575615628914e-16,
+      "directional_derivative_residual": 1.1970258118054744e-11,
+      "min_spatial_metric_eig": 0.24999999999999978
+    },
+    {
+      "L": 12,
+      "curved": true,
+      "normal_normal_tangential_residual": 5.551115123125783e-16,
+      "normal_normal_normal_component": 6.938893903907228e-17,
+      "displacement_normal_tangent_deformation": 0.01536638349793183,
+      "displacement_normal_normal_drift": 0.0018737240255953073,
+      "displacement_displacement_normal_deformation": 0.003811709678371438,
+      "displacement_displacement_tangent_drift": 0.001508803367695738,
+      "bracket_reconstruction_residual": 3.3306690738754696e-16,
+      "directional_derivative_residual": 3.4791738934281113e-11,
+      "min_spatial_metric_eig": 0.19083801175395246
+    },
+    {
+      "L": 24,
+      "curved": false,
+      "normal_normal_tangential_residual": 5.551115123125783e-16,
+      "normal_normal_normal_component": 0,
+      "displacement_normal_tangent_deformation": 0,
+      "displacement_normal_normal_drift": 2.7755575615628914e-17,
+      "displacement_displacement_normal_deformation": 0,
+      "displacement_displacement_tangent_drift": 1.0408340855860843e-16,
+      "bracket_reconstruction_residual": 3.3306690738754696e-16,
+      "directional_derivative_residual": 1.328259724431291e-11,
+      "min_spatial_metric_eig": 0.24999999999999978
+    },
+    {
+      "L": 24,
+      "curved": true,
+      "normal_normal_tangential_residual": 7.771561172376096e-16,
+      "normal_normal_normal_component": 1.1102230246251565e-16,
+      "displacement_normal_tangent_deformation": 0.0042970977423544545,
+      "displacement_normal_normal_drift": 0.000621589839263078,
+      "displacement_displacement_normal_deformation": 0.0010390468617317472,
+      "displacement_displacement_tangent_drift": 0.000434548658199585,
+      "bracket_reconstruction_residual": 3.3306690738754696e-16,
+      "directional_derivative_residual": 3.84353521232228e-11,
+      "min_spatial_metric_eig": 0.18733943518738042
+    }
+  ],
+  "circle_geometry_tests": [
+    {
+      "L": 6,
+      "curved": false,
+      "native_chord_metric_residual": 1.9984014443252818e-15,
+      "extra_normal_bracket_component": 3.352282987084999e-16
+    },
+    {
+      "L": 6,
+      "curved": true,
+      "native_chord_metric_residual": 1.9984014443252818e-15,
+      "extra_normal_bracket_component": 0.0035519323572152915
+    },
+    {
+      "L": 12,
+      "curved": false,
+      "native_chord_metric_residual": 3.1086244689504383e-15,
+      "extra_normal_bracket_component": 2.9537201370600734e-16
+    },
+    {
+      "L": 12,
+      "curved": true,
+      "native_chord_metric_residual": 3.1086244689504383e-15,
+      "extra_normal_bracket_component": 0.002142432858989022
+    },
+    {
+      "L": 24,
+      "curved": false,
+      "native_chord_metric_residual": 8.215650382226158e-15,
+      "extra_normal_bracket_component": 3.9742965360433057e-16
+    },
+    {
+      "L": 24,
+      "curved": true,
+      "native_chord_metric_residual": 8.215650382226158e-15,
+      "extra_normal_bracket_component": 0.000617911311371843
+    }
+  ],
+  "circle_radial_metric_rank": 6,
+  "circle_angular_displacement_rank": 3,
+  "circle_second_fundamental_determinant": -1,
+  "clock_connection_curvature": "exact zero",
+  "clock_nonzero_matter_Poisson": "q1*(p1 - p2 + q1*t1)",
+  "clock_K1": "q1**2/2",
+  "clock_K2": "(p1 - p2 + q1*t1)**2/2",
+  "initial_matter_observables": "four exact for each clock constraint",
+  "spectral": [
+    {
+      "K": 4,
+      "k": 1,
+      "l": 2,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 0,
+      "boundary_vector_count": 0
+    },
+    {
+      "K": 4,
+      "k": 2,
+      "l": -1,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 20,
+      "boundary_vector_count": 2
+    },
+    {
+      "K": 4,
+      "k": 1,
+      "l": -1,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 20,
+      "boundary_vector_count": 2
+    },
+    {
+      "K": 8,
+      "k": 1,
+      "l": 2,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 0,
+      "boundary_vector_count": 0
+    },
+    {
+      "K": 8,
+      "k": 2,
+      "l": -1,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 72,
+      "boundary_vector_count": 2
+    },
+    {
+      "K": 8,
+      "k": 1,
+      "l": -1,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 72,
+      "boundary_vector_count": 2
+    },
+    {
+      "K": 16,
+      "k": 1,
+      "l": 2,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 0,
+      "boundary_vector_count": 0
+    },
+    {
+      "K": 16,
+      "k": 2,
+      "l": -1,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 272,
+      "boundary_vector_count": 2
+    },
+    {
+      "K": 16,
+      "k": 1,
+      "l": -1,
+      "constant_derivative_residual": 0,
+      "normal_bracket_interior_residual": 0,
+      "normal_bracket_full_residual": 272,
+      "boundary_vector_count": 2
+    }
+  ]
+}
