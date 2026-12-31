@@ -1,0 +1,91 @@
+\section{Sourced stationary curvature, ordinary exchange decoding and mass response}\label{sec:sourced-curvature-exchange-mass}
+The objective is to replace supplied operations where possible, obtain stationary rather than off-shell geometry, extend nonperturbative compact response, and impose exact constraints on the relation between microscopic exchanges and physical energy. The parallel pass 13159 reservation is retained.
+
+\subsection{The invariant temporal decoder from ordinary fixed exchanges}
+Encode the conjugate fundamental as $\bigwedge^2 3$, so the previous fresh fundamental--conjugate singlet is the determinant of three ordinary fundamentals. The decoder now uses only the fixed pair exchange $U_{ij}=P_++\omega P_-$, $\omega=e^{2\pi i/3}$, on these three physical constituents. On the standard $S_3$ multiplicity plane distinct normalized products have trace $5/4$, so their eigenangle is irrational in units of $\pi$ by the algebraic-integer criterion. The zero-exponent-sum words generate dense $SU(2)$ on the multiplicity plane (two distinct circle axes), while acting trivially on the determinant singlet. Yet no finite leakage-free word on these three constituents realizes a nontrivial phase relative to the encoded exterior line. In the integral standard basis reduce the numerator of each nontrivial gate power mod the inert prime two of the Eisenstein integers: each $I+S_{ij}$ is a rank-one endomorphism with kernel equal to image, and the three lines are distinct. After stripping a possible rightmost exchange on the encoded pair, any reduced nonempty word has nonzero numerator on the code vector mod two. Its denominator valuation is strictly positive. Returning the line exactly would require a norm-one eigenvalue in $\mathbb Z[\omega,1/2]$, which must be integral, contradiction. Powers of the encoded-pair exchange preserve the line but give the same determinant phase. The result is specific to this fixed-angle three-constituent gate set. \C{L1333}
+
+An actual eight-primitive-contact word (five reduced letters) removes the separately supplied Casimir phase from the preceding decoder. Exact Eisenstein amplitudes give retrieval fidelity $2107/2304$ and capture-to-final Bell fidelity
+\[
+ F_e=6577/9216\simeq .71365>2/3 .
+\]
+The discarded conjugate pair has final leakage $21/2048$ for Bell input to retrieval, already counted in the observable fidelity; no extra pair-irrep postselection is used. The occupation herald gives event-ready Bell violation $p_{\rm click}\,433/9216$ against two coherent levels. This works with both nonzero retained clock signs without selecting either. Additional prepared determinant constituents, independent ports and a supplied sequence of pair contacts remain. \C{L1334}
+
+A fully screened clock faces a distinct exact barrier. For any total $SU(d)$ singlet multiplicity subspace $P_C$ and one external fundamental $D$, Schur invariance forces $P_C S_{iD}P_C=(1/d)P_C\otimes I_D$. Thus a single ordinary partial exchange of strength $t$ has scalar screened compression and leak probability $t(1-1/d^2)$ on every clock/data input. At native $d=3,t=3/4$ this is $2/3$. All six physical cross contacts were checked in the actual five-dimensional six-fundamental singlet multiplicity. A protected multiplicity clock does not directly control data through one ordinary constituent exchange while remaining screened; virtual or controlled excursions are necessary. \C{L1335}
+
+\subsection{Matter-sourced 4D Regge stationarity and the precise lifted gauge block}
+On the actual regular Euclidean 4-simplex 5--1 refinement, take four massless affine P1 scalar fields with specified boundary values equal to the centered boundary coordinate vectors $v_i$. For given inner squared lengths $s_i=|x-v_i|^2+c$, minimize the scalar gradient energy over the four interior nodal values using the actual simplex Gram inverse. The matter stiffness is computed from the geometry, not supplied as a targeted curvature force. At flat $c=0$ the scalar minimizer is $\phi=x$ and matter energy $M=2V_0$ independent of subdivision position. Its transverse derivative is exactly
+\[
+ M_c(x,0)=\frac45 V_0\sum_i\lambda_i^{-1},\qquad M_c(0,0)=5\sqrt5/24.
+\]
+For supplied $S_{\rm tot}=\sigma S_{\rm Regge}+kM$, $\sigma=-1$ conventional Euclidean gravity sign in the stated deficit convention, symmetry and local implicit stationarity give a centered solution
+\[
+ c(k)=-\sigma k/600+O(k^2).
+\]
+This solves all five independent metric equations and all four matter equations, not merely a constrained curvature fit. At $k=1,\sigma=-1$ the solution has $c=.00172875755$, maximum deficit .07246706 radians, and identical ten fixed-matter boundary squared-edge momenta $-.7848902713$, checked by independent Schlaefli and matter derivatives and the Euler scaling identity. Metric/matter stationarity residual below $10^{-10}$. Boundary fields, coupling and geometry are supplied; no native matter content or gravity coupling is inferred. \C{L1336}
+
+Eliminating the transverse stationary response gives the exact leading action
+\[
+ S_{\rm eff}(x)=\sigma S_0+2kV_0
+ -\sigma k^2\frac{M_c(x,0)^2}{2H_{cc}(x,0)}+O(k^3).
+\]
+Using the regular Hessian and barycentric expansion, the four shape Hessian eigenvalues at the stationary center are $\sigma k^2[5M_c(0,0)^2/(2H_{cc}(0,0))]+O(k^3)$, exact leading coefficient .00194103123047. Thus curvature itself is first order in source coupling while the former displacement nulls lift at second order. This is a computable breaking of the prospective gauge symmetry, not an exact constrained Lorentzian trajectory. The conventional Euclidean gravity sign makes this a stationary point, not a stable positive minimum. \C{L1337}
+
+\subsection{Nonperturbative compact Villain block comparison}
+Use the established affine lattice Gaussian covariance inequality (Regev--Stephens-Davidowitz, Corollary 3.2): centered lattice Gaussian covariance is no greater than any affine coset covariance. Condition on the full exterior of disjoint open cubical blocks of side $R$ (nodes $[0,R]^4$). Given that exterior, the conditional surface constraints factor into affine lattices on the blocks. The law of total covariance and the preceding inequality therefore dominate the direct sum of centered block covariances by the true compact global covariance $K$. No magnetic orientation independence is assumed. On a contractible block the defect-free dual field vanishes, hence the previous shifted-theta and defect union bound yields
+\[
+ K_B\succeq\beta\kappa_R P_B,\quad
+ \kappa_R=\max(0,1-4\sqrt{\min(1,8(R+1)^4e^{-\pi^2\beta/3})}).
+\]
+\C{L1338}
+
+For every nonzero normalized coexact Fourier mode, use a compact block sine window times its magnetic derivative to test the closed-surface projection. With $\lambda=4\sum_i\sin^2(k_i/2)$, $\delta_w=4\sin^2(\pi/[2(R-1)])$, and window ratio $A_R=(\sum w)^2/[(R+1)^4\|w\|^2]$, the exact block product-rule estimate and Cauchy--Schwarz yield
+\[
+ \frac{\langle f,Kf\rangle}{\beta}\ge
+ \mathrm{coverage}\,\kappa_R A_R\frac{\lambda}{(\sqrt\lambda+\sqrt{6\delta_w})^2}.
+\]
+Here $A_R\to(8/\pi^2)^4$, and tile coverage tends to one for large total volume. The comparison is nonperturbative and valid for each coexact polarization. At $\beta=8$ take $R=150$: small-$\lambda$ lower coefficient 77.1366 and guaranteed normalized response .065325 at $\sqrt\lambda=10/R$. At $\beta=16$, $R=109084$ gives coefficient $4.3368\times10^7$. These are analytic bounds, with 36 direct finite open-block projection checks, not simulations on the quoted enormous boxes. The crossover scale grows exponentially in coupling, and a lower bound at a given $k$ no longer needs coupling to grow with the entire universe size. But for fixed finite $\beta$ it still vanishes as $k^2$ in the strict infrared; an acoustic constant and a native real-time photon pole remain unproved. \C{L1339}
+
+\subsection{Uniform topological mirror stability under actual charge transfer}
+The engineered physical Wen-plaquette mirror parent is a commuting positive frustration-free Hamiltonian with onsite flags fixed into neutral doublets. Its even-even torus doublet restriction is locally Clifford equivalent to toric-code order. Buffered disk operators have exact local topological quantum order, and local restrictions have size-independent gap at least $\min(d_0,K)$, $d_0=3-\sqrt3$. Apply the established local-gap/LTQO stability theorem of Michalakis--Zwolak to actual intercell pair hopping (local norm $\le5|t|$ per bond). Thus a volume-independent sufficiently small nonzero coupling preserves the isolated low four-dimensional band and positive gap. To include elementary transfer, adjoin local gapped normal-link fermionic dimers with unique half-filled bonding vacuum, gap $m$, and couple them by actual elementary mirror--dimer hopping of norm at most $10|h|$. The enlarged local gap is at least $\min(d_0,K,m)$ and the stability framework remains applicable for weak fixed $t,h$. These are gapped onsite Wilson-dimer comparators; a full gapless Wilson surface does not satisfy the supplied bath hypothesis. No numerical stability threshold is claimed. \C{L1340}
+
+The continued topological band remains exactly in total charge zero by continuity of discrete charge-sector multiplicities along a gapped charge-conserving perturbation. With a sufficiently small uniform chemical potential included as a local perturbation, its energies are independent of that potential, yielding zero zero-temperature global charge compressibility despite positive local virtual response. For pair hopping the outward and returning atomic resolvents contribute denominators $e_i^++e_j^-+6K$, and for an elementary normal dimer transfer the denominator is $e_i+m+4K$. Their true finite-volume second-order coefficients distinguish local voltage susceptibility from global compressibility; the low-band compressed second-order term is scalar by local indistinguishability. At $K=1$ the per-bond pair energy coefficient is $-.00158162$, variance coefficient $1.93435\times10^{-5}$ and local susceptibility $1.14154\times10^{-7}$. At $K=m=1$ the normal coefficients are $-.0153749,.000227388,4.68990\times10^{-6}$, each multiplying its corresponding perturbation squared. These are exact-form atomic response calculations, not a uniform perturbative remainder theorem or proof of gapless-mirror decoupling and anomaly inflow. \C{L1341}
+
+\subsection{Protected reference entanglement from positive cross-exchange}
+For two six-qutrit screened singlet ground codes, each constituent operator compresses to a scalar. Every two-body interaction crossing the blocks therefore restricts to a scalar in the fixed product code, and within-block terms are local logical operations. Continuous exact retention of the bare code by a pairwise Hamiltonian cannot generate an entangler. Virtual excursions can evade this. Keep both parent Hamiltonians and apply the four positive cross swaps between the selected data pairs. Subtract their common scalar $4/3$ and call the remainder $V$. Then $PVP=0$, $H_0VP=6VP$, and the pair total color Casimir compresses to $7/3+Z$ on each block. Consequently the leading effective Hamiltonian is
+\[
+ H_{\rm eff}=-\frac{g^2}{12}(7/3+Z_A)(7/3+Z_B)+O(g^3),
+\]
+with actual logical ZZ generated at second order, not supplied as a separate interaction. \C{L1342}
+
+The full interblock shift $V$ has minimum eigenvalue $-10/3$, and the parent gap is $3/2$. Minmax therefore guarantees separation of the dressed four-dimensional band by at least $3/2-(10/3)g$, positive throughout $0\le g\le .4$. Actual twelve-fundamental exchanges in the 462-dimensional global singlet Young representation reduce by exact auxiliary/pair symmetries to four sectors of sizes 13,15,15,18. Integrating the supplied smooth $g(t)=.4\sin^2(\pi t/T)$ pulse with $T=265.50183$ gives conditional phase $\pi$ to error $1.25\times10^{-5}$ and numerical final bare-code leakage $4.56\times10^{-12}$; smaller $g$ controls improve these values at longer time. Intermediate virtual population is not zero. This constructs a protected neutral entangling mechanism, not autonomous pulse generation or complete fault tolerance. \C{L1343}
+
+\subsection{Nonlinear causal local energy versus canonical gluing}
+The previous signed null-triangle mass correction extended directly to quartic potential produces an unbounded negative staggered potential, with exact outward-diverging symplectic trajectories on that invariant subspace. A separate established discrete-gradient endpoint update at $h=a$,
+\[
+ q_{n+1,j}+q_{n-1,j}-q_{n,j-1}-q_{n,j+1}
+ +a^2\frac{V(q_{n+1,j})-V(q_{n-1,j})}{q_{n+1,j}-q_{n-1,j}}=0,
+\]
+has a unique local pointwise solve for convex $V$ and an exact positive coercive half-step energy (rewrite the cross-gradient term as average and difference squares). A bounded local divergence gives a manifestly nonnegative onsite density while retaining exact local energy continuity; eighteen actual 100-update nonlinear simulations have total energy drift below $3.27\times10^{-13}$, with 1800 local Ward controls and strict field-history causality. In contrast the directly extended signed action fails globally for the supplied quartic. This is a fixed-lattice interacting field, not yet reciprocal metric dynamics. \C{L1344}
+
+In the entire stated endpoint-force update family, conservation of that particular half-step energy on homogeneous histories forces the divided-difference force $F(x,z)=[V(z)-V(x)]/(z-x)$. Standard constant history symplecticity requires $F_x=F_z$, which makes the force depend only on the midpoint. The divided difference is midpoint-only for all endpoints iff $V'''=0$ everywhere. Thus exact preservation of this physical energy and standard canonical history symplecticity are incompatible for genuinely nonlinear smooth potentials within the endpoint family. The raw residual also fails the unweighted discrete Helmholtz integrability condition; the calibrated sine momentum generally changes. These do not rule out extended phase spaces, variable integration times, other conservation laws or nonconstant symplectic structure. They do rule out merely upgrading the free null-step comparator by a convenient nonlinear endpoint force while assuming it remains the same canonical reciprocal source. \C{L1345}
+
+\subsection{Protected geometric mass is sensitive along an entire bridge}
+Take a chiral dimer chain with positive bidiagonal off-diagonal block $Q_{ii}=h_i$, $Q_{i,i+1}=J_i$. The smallest positive energy $m=\sigma_{\min}(Q)$ is a finite-cluster gap. Set $A=\prod h_i/\prod J_i$. If all adjoining weak/strong ratios are at most $r<1$, exact inverse entries imply $(1-r^2)A\le m\le A$, including disordered cases. Let $M=A|Q^{-1}|$, and $w_{ij}=u_iM_{ij}v_j/\|M\|$ for the leading positive singular vectors, a normalized probability on intervals $i\le j$. Exact logarithmic responses are
+\[
+ \frac{\partial\log m}{\partial\log h_k}=\sum_{i\le k\le j}w_{ij},
+ \qquad
+ -\frac{\partial\log m}{\partial\log J_k}=\sum_{i\le k<j}w_{ij}.
+\]
+The omitted tails give lower sensitivity bounds $1-(r^k+r^{n-k+1})/(1-r^2)$ for $h_k$ and $1-(r^k+r^{n-k})/(1-r^2)$ for the positive $J_k$ sensitivity. Thus interior logarithmic strain response tends to unity despite exponentially localized endpoint mode density. For $n=64,r=.5$, middle probability is about $1.02\times10^{-19}$ but the two middle bond responses are essentially $+1,-1$. Changing all weak bonds together has logarithmic response $63.3333$ and all strong bonds $-62.3333$; scaling all microscopic energies equally gives exactly one by the interval sum rule. This is a concrete distinction between universal lapse rescaling and generic bond-ratio strain in a hierarchy. Absolute responses remain small; no physical redshift violation or measured particle mass asserted. Forty-eight uniform/disordered controls through $n=128$ pass finite-difference log tests. \C{L1346}
+
+\subsection{An exactly Lorentz-invariant unconditioned event successor is trivial}
+If a probability law for the displacement from a selected event to one next event is normalized and invariant under all boosts, it must be concentrated at zero. A single nonzero boost scales the null coordinate $u=t+x$ by a fixed positive factor different from one. Disjoint geometric annuli in $|u|$ all receive equal probability, hence each has zero measure. Repeating for $v=t-x$ and the other spatial axes gives only the origin. The result does not assume finite valence: it also applies to averaged normalized Born displacement laws of equivariant single-excitation updates, without relational conditioning. A finite rapidity probability reference supported on $N$ consecutive shift labels has total variation at least $1/N$ from its one-step boosted translate by the triangle inequality and disjoint supports after $N$ shifts, attained by uniform weights. This does not forbid conditioned evolution, covariant field equations or emergent Lorentz invariance. \C{L1347}
+
+With a supplied incoming unit timelike velocity $U$, a covariant conditional event comparator is possible: choose isotropic unit spacelike $E$ orthogonal to $U$, update $U'=\cosh\eta\,U+\sinh\eta\,E$. It remains on the mass shell. But its conditional mean energy--momentum grows by $\cosh\eta$. For fixed rest mass $m$ and initial rest state, independent kicks yield
+\[
+ \mathbb E[E_n]/m=\cosh^n\eta,\qquad
+ \mathbb E[E_n^2]/m^2=\tfrac14+\tfrac34(1+\tfrac43\sinh^2\eta)^n.
+\]
+A finite closed energy budget requires reciprocal backreaction or modification of this rule; an isotropic nonzero swerve is not a free clock tick. 100 exact conditional tensor controls and 120000 trajectories per kick strength verify the moment laws; no physical swerve rate, proper-time calibration or reservoir mechanism is predicted. \C{L1348}
+
+\paragraph{Evidence.} Eight standalone verifiers, derivations, primary literature and assumptions are linked from the claim ledger. Physical energy, constraint symmetry, matter content and a unique microscopic event law are still to be derived jointly.

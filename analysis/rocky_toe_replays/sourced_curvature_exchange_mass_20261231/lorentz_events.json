@@ -1,0 +1,129 @@
+{
+  "status": "pass",
+  "conditional_tensor_controls": 100,
+  "simulation": [
+    {
+      "kick_rapidity": 0.05,
+      "ticks": 10,
+      "mean_energy_over_rest": 1.0125772335319623,
+      "exact_energy_ratio": 1.01257318122148,
+      "second_moment": 1.0254083123609141,
+      "exact_second_moment": 1.0253998270120588,
+      "z1": 0.143525727720521,
+      "z2": 0.14741022535198545
+    },
+    {
+      "kick_rapidity": 0.05,
+      "ticks": 40,
+      "mean_energy_over_rest": 1.051278012254475,
+      "exact_energy_ratio": 1.0512492097126016,
+      "second_moment": 1.106934769840761,
+      "exact_second_moment": 1.1068780321939362,
+      "z1": 0.2385536921018677,
+      "z2": 0.2162257267372437
+    },
+    {
+      "kick_rapidity": 0.05,
+      "ticks": 80,
+      "mean_energy_over_rest": 1.1055378508369456,
+      "exact_energy_ratio": 1.1051249009213695,
+      "second_moment": 1.2299208221579867,
+      "exact_second_moment": 1.228986616075403,
+      "z1": 1.6294717125092475,
+      "z2": 1.5571222551475856
+    },
+    {
+      "kick_rapidity": 0.1,
+      "ticks": 10,
+      "mean_energy_over_rest": 1.0511703279714308,
+      "exact_energy_ratio": 1.0511837269909878,
+      "second_moment": 1.1065694065919753,
+      "exact_second_moment": 1.1065945014251461,
+      "z1": 0.11566499422063754,
+      "z2": 0.1002750929573537
+    },
+    {
+      "kick_rapidity": 0.1,
+      "ticks": 40,
+      "mean_energy_over_rest": 1.2209279474933354,
+      "exact_energy_ratio": 1.220996773801493,
+      "second_moment": 1.5259456560190252,
+      "exact_second_moment": 1.5261958821428088,
+      "z1": 0.12693321734336496,
+      "z2": 0.16382323303874366
+    },
+    {
+      "kick_rapidity": 0.1,
+      "ticks": 80,
+      "mean_energy_over_rest": 1.4911012689207952,
+      "exact_energy_ratio": 1.4908331216336546,
+      "second_moment": 2.4239777077244207,
+      "exact_second_moment": 2.421567906131016,
+      "z1": 0.2073970044094766,
+      "z2": 0.45246450309425956
+    },
+    {
+      "kick_rapidity": 0.2,
+      "ticks": 10,
+      "mean_energy_over_rest": 1.219630080440952,
+      "exact_energy_ratio": 1.2197924464361065,
+      "second_moment": 1.5191910666478905,
+      "exact_second_moment": 1.5195978263476337,
+      "z1": 0.3159355969836848,
+      "z2": 0.2893460905619657
+    },
+    {
+      "kick_rapidity": 0.2,
+      "ticks": 40,
+      "mean_energy_over_rest": 2.2078567371595854,
+      "exact_energy_ratio": 2.213827401768888,
+      "second_moment": 6.350253094229486,
+      "exact_second_moment": 6.408584301599583,
+      "z1": 1.7026444604850568,
+      "z2": 1.9717544896836798
+    },
+    {
+      "kick_rapidity": 0.2,
+      "ticks": 80,
+      "mean_energy_over_rest": 4.8718466364875805,
+      "exact_energy_ratio": 4.901031764822785,
+      "second_moment": 49.362437480758395,
+      "exact_second_moment": 50.820880799878424,
+      "z1": 1.9970865851848751,
+      "z2": 2.319934160487583
+    }
+  ],
+  "max_mass_shell_residual": 2.7284841053187847e-11,
+  "finite_reference_bound": [
+    {
+      "steps": 3,
+      "uniform_tv": 0.3333333333333333,
+      "universal_lower": 0.3333333333333333
+    },
+    {
+      "steps": 9,
+      "uniform_tv": 0.1111111111111111,
+      "universal_lower": 0.1111111111111111
+    },
+    {
+      "steps": 27,
+      "uniform_tv": 0.037037037037037035,
+      "universal_lower": 0.037037037037037035
+    },
+    {
+      "steps": 81,
+      "uniform_tv": 0.012345679012345678,
+      "universal_lower": 0.012345679012345678
+    },
+    {
+      "steps": 243,
+      "uniform_tv": 0.00411522633744856,
+      "universal_lower": 0.00411522633744856
+    },
+    {
+      "steps": 729,
+      "uniform_tv": 0.0013717421124828531,
+      "universal_lower": 0.0013717421124828531
+    }
+  ]
+}

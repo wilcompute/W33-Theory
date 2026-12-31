@@ -1,0 +1,90 @@
+{
+  "chronological_pair_word": [
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "primitive_contacts": 8,
+  "exact_retrieval_fidelity": "2107/2304",
+  "exact_total_fidelity": "6577/9216",
+  "exact_leakage_retrieval": "21/2048",
+  "standard_target_squared_error": 0.015625,
+  "mod2_reduced_word_checks": 1022,
+  "closed_cases": [
+    {
+      "clock_populations": [
+        0,
+        0.5,
+        0.5
+      ],
+      "dimension": 104976,
+      "click": 0.75,
+      "Bell_conditional": 0.7136501736111112,
+      "joint_Bell": 0.5352376302083334,
+      "D2_margin": 0.03523763020833337
+    },
+    {
+      "clock_populations": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "dimension": 104976,
+      "click": 0.4999999999999999,
+      "Bell_conditional": 0.713650173611111,
+      "joint_Bell": 0.35682508680555547,
+      "D2_margin": 0.02349175347222221
+    },
+    {
+      "clock_populations": [
+        0.6,
+        0.4,
+        0
+      ],
+      "dimension": 104976,
+      "click": 0.29999999999999993,
+      "Bell_conditional": 0.7136501736111108,
+      "joint_Bell": 0.2140950520833332,
+      "D2_margin": 0.014095052083333254
+    },
+    {
+      "clock_populations": [
+        0.3,
+        0.1,
+        0.6
+      ],
+      "dimension": 104976,
+      "click": 0.5249999999999999,
+      "Bell_conditional": 0.7136501736111113,
+      "joint_Bell": 0.37466634114583336,
+      "D2_margin": 0.024666341145833437
+    }
+  ],
+  "six_fundamental_singlet_dimension": 5,
+  "cross_exchange_leakage": 0.6666666666666666,
+  "compression_residuals": [
+    2.7755575615628914e-16,
+    2.7755575615628914e-16,
+    2.220446049250313e-16,
+    2.220446049250313e-16,
+    2.220446049250313e-16,
+    1.6653345369377348e-16
+  ]
+}
