@@ -1,0 +1,3 @@
+# Reciprocal lapse, clocks and geometry (2026-12-31 UTC)
+
+Base master dc0c819 (parallel Pass13159, Life 0.109). Preserve its phase-kickback, binding, squeeze and growth analysis. This packet provides eight investigations, each with standalone Python and JSON evidence: gravity, temporal, photon, chiral, source, clock, lapse_bracket, birth_locality. Reproduce with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python NAME.py. All eight independently replayed, matching JSON. The detailed companion reports contain proofs, literature links, and restrictions. In particular, none of these supplied comparators establishes a complete physical TOE, observed constants, or physical hardware performance.
