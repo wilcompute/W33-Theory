@@ -154,3 +154,12 @@ for a, z in zip(ax, ((("0_1_0.01_32_6_own", B, "six births, own place", 9),), ((
         q = D("toe_pass13156_grow_" + n + "_1000")["rows"][-1]; a.scatter(q["pitch"], q["power"], s=m, color=c, label=l, lw=0)
     a.set_yscale("log"); a.set_xscale("log"); a.set_xlabel("pitch of the wave"); a.legend(frameon=False, loc="upper left", fontsize=8); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
 ax[0].set_ylim(.2, 3e4); ax[0].set_ylabel("strength (1 = Einstein)"); f.tight_layout(w_pad=2); save(f, "fig_heir")
+f, ax = plt.subplots(1, 2, figsize=(7.2, 2.9)); a = ax[0]
+for n, c, m, l in (("120_140", T1, "o", "120 texts"), ("240_1", A, "s", "240 texts, first"), ("240_2", B, "^", "240 texts, second")):
+    r = [q for q in D("toe_pass13157_near_" + n)["rows"] if q["total"] < 1e9]; a.plot([q["R"] for q in r], [q["total"] for q in r], color=c, marker=m, ms=5, lw=1.4, label=l)
+a.set_yscale("log"); a.set_xlabel("newborn knows texts within"); a.set_ylabel("disturbance of the world"); a.legend(frameon=False, fontsize=8); a = ax[1]; q = D("toe_pass13157_strong")["rows"]
+z = np.linspace(0, .85, 99); a.plot(z, np.sqrt(1 - z), color=T1, lw=1.2, label="Einstein")
+for n, c, m, l in (("match", A, "o", "matter turns the light"), ("hold", B, "^", "matter holds the bend")):
+    r = [k for k in q if k["rule"] == n]; a.scatter([k["strength"] for k in r], [k["surface_clock"] for k in r], s=26, color=c, marker=m, label=l, zorder=3)
+a.set_xlabel("strength of the star (1 = black hole)"); a.set_ylabel("clock on the surface"); a.legend(frameon=False, fontsize=8, loc=(.42, .16)); a.set_ylim(-.05, 1.05)
+[b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_neighbours")

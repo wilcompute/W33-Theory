@@ -1030,7 +1030,7 @@
  },
  {
   "id": "I80",
-  "claim": "Weak static Einstein gravity is the brightest interference light at fixed bend of every massive text: exact in the smooth limit, likeness 0.96 to 0.98 on random lists; the clock rate is the multiplier",
+  "claim": "Weak static Einstein gravity is the brightest interference light at fixed bend of every massive text: exact in the smooth limit, likeness 0.96 to 0.98 on random lists; the clock rate is the multiplier; only in the limit of infinitely weak gravity (I90)",
   "status": "computed",
   "evidence": "analysis/toe_pass13155_matter.py",
   "kill": "a static weak source where the brightest state is not Einstein's"
@@ -1058,7 +1058,7 @@
  },
  {
   "id": "I84",
-  "claim": "Weak Einstein gravity with moving matter is the state of rest of interference light that is added over all windows of a pair before squaring, with the bend along each grain's own clock held fixed; unique up to free gravity waves; judging windows separately fails by 44 to 71 per cent",
+  "claim": "In the limit of infinitely weak gravity (see I90) Einstein's equation with moving matter is the state of rest of interference light that is added over all windows of a pair before squaring, with the bend along each grain's own clock held fixed; unique up to free gravity waves; judging windows separately fails by 44 to 71 per cent",
   "status": "theorem",
   "evidence": "analysis/toe_pass13156_moving.py",
   "kill": "a counterexample at some wave vector"
@@ -1072,7 +1072,7 @@
  },
  {
   "id": "I86",
-  "claim": "Partnership endings can be reversible: the ended pair becomes an idle mode that a later partnership inherits, and no information shared with outside witnesses is lost; the inherited modes are loud",
+  "claim": "Partnership endings can be reversible: the ended pair becomes an idle mode that a later partnership inherits, and no information shared with outside witnesses is lost; the inherited modes were loud in the first rule and are quiet in the canonical one (I88)",
   "status": "theorem",
   "evidence": "analysis/toe_pass13156_grow.py",
   "kill": "a loss under this rule"
@@ -1083,5 +1083,33 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13156_meeting.py",
   "kill": "power two or three in larger lists"
+ },
+ {
+  "id": "I88",
+  "claim": "Births and endings of partnerships can be canonical steps that keep the whole world at the quiet strength, keep all information shared with witnesses, and let an ended mode be inherited at the least possible noise",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_calm.py",
+  "kill": "a loss or a loud heir under this rule"
+ },
+ {
+  "id": "I89",
+  "claim": "The data a newborn partnership needs for a quiet start are fixed by its neighbourhood: the disturbance of the whole world falls from about 0.2 to 0.0005 quanta as the known ball grows from radius 1.0 to 2.2, whatever lies outside",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_near.py",
+  "kill": "dependence on the far outside"
+ },
+ {
+  "id": "I90",
+  "claim": "Interference light with the bend held by matter is excluded beyond infinitely weak gravity: extra pull 0.8 times 2M/R times the square of r/R; darkness given by the square of bend minus matter is exact at all strengths but puts the coupling of matter in by hand",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_strong.py",
+  "kill": "an error in the static star equation"
+ },
+ {
+  "id": "I91",
+  "claim": "A horizon gain that is a power of the horizon entropy alone is excluded by the slope and the limit on primordial gravity waves from the background light with 50 to 60 steps left",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_sky.py",
+  "kill": "a different link between gain and ripples"
  }
 ]

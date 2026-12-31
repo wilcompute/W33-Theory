@@ -1,6 +1,11 @@
 """Build papers/life:  py -3 papers/life/build.py [--check].  Every claim needs an evidence file and must be cited in a section."""
 import glob, json, os, shutil, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, "..", "..")
+def safe(t):
+    """underscores outside formulas would stop TeX"""
+    return "$".join(q if k % 2 else q.replace("\\_", "_").replace("_", "\\_") for k, q in enumerate(t.split("$")))
+
+
 def load(): return json.load(open(os.path.join(H, "claims.json"), encoding="utf-8"))
 def check():
     tex = "".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(H, "sections", "*.tex"))); ids = [c["id"] for c in load()]
@@ -11,5 +16,5 @@ if __name__ == "__main__":
     if b: sys.exit(1)
     if "--check" in sys.argv: sys.exit(0)
     row = " & ".join(["%s"] * 4) + chr(92) * 2 + "\n"
-    open(os.path.join(H, "claims_table.tex"), "w", encoding="utf-8", newline="\n").write("".join(row % (c["id"], c["claim"], c["status"], c["kill"]) for c in load()))
+    open(os.path.join(H, "claims_table.tex"), "w", encoding="utf-8", newline="\n").write("".join(row % (c["id"], safe(c["claim"]), c["status"], safe(c["kill"])) for c in load()))
     subprocess.check_call([sys.executable, os.path.join(H, "figures.py")]); t = shutil.which("tectonic") or os.path.expanduser("~/tools/tectonic/tectonic.exe"); sys.exit(subprocess.call([t, "life.tex"], cwd=H))

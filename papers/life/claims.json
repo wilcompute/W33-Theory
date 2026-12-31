@@ -7344,7 +7344,7 @@
  },
  {
   "id": "L1050",
-  "claim": "In weak gravity, if the light of all windows of a pair is added before it is squared and every grain of matter holds the bend its own clock sees, the bend table equal to mass times direction of motion twice is a state of rest for matter at any speed, and the only one up to free gravity waves; it exists only for matter that is conserved and moves straight",
+  "claim": "In the limit of infinitely weak gravity (not beyond it, see L1130), if the light of all windows of a pair is added before it is squared and every grain of matter holds the bend its own clock sees, the bend table equal to mass times direction of motion twice is a state of rest for matter at any speed, and the only one up to free gravity waves; it exists only for matter that is conserved and moves straight",
   "status": "theorem",
   "evidence": "analysis/toe_pass13156_moving.py",
   "kill": "a held bend with another state of rest"
@@ -7365,7 +7365,7 @@
  },
  {
   "id": "L1053",
-  "claim": "Long growth from few texts is not reached: newborns nearly on the ball of a neighbour family give waves almost without inertia, whose pitch exceeds the limit of any stepwise calculation; five texts are still too few to begin",
+  "claim": "Long growth from few texts was not reached in this attempt: newborns nearly on the ball of a neighbour family give waves almost without inertia, whose pitch exceeds the limit of a fixed tick; ticks that follow the fastest wave help (L1132), long growth is still open (L1133)",
   "status": "open",
   "evidence": "analysis/toe_pass13156_grow.py",
   "kill": "a long growth from few texts"
@@ -7393,8 +7393,8 @@
  },
  {
   "id": "L1057",
-  "claim": "Heirs of ended partnerships are not quiet: single new short waves reach more than a hundred thousand times the quiet strength; a rule with quiet heirs is open",
-  "status": "open",
+  "claim": "In this first rule heirs of ended partnerships are not quiet: single new short waves reach more than a hundred thousand times the quiet strength; a rule with quiet heirs was found later (L1128)",
+  "status": "computed",
   "evidence": "analysis/toe_pass13156_grow.py",
   "kill": "a rule with both properties"
  },
@@ -7873,5 +7873,75 @@
   "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/tomography.py",
   "kill": "a singular restricted derivative",
   "id": "L1125"
+ },
+ {
+  "id": "L1126",
+  "claim": "A birth in which old lengths stay, the new length is a fixed mixture of old lengths plus one free wave, and the old pushes take the matching share, is a canonical step for any choice of the numbers and therefore loses no shared information; an ending is the same step backwards",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13157_calm.py",
+  "kill": "a choice of the numbers that breaks the commutation rules"
+ },
+ {
+  "id": "L1127",
+  "claim": "With the numbers read off the quiet state of the finished world, six reversible births leave the ten longest, middle and loudest waves at 1.09, 1.17 and 1.4 to 1.5 at time 0.32 in three of four worlds, as without births (1.09, 1.17, 1.2); in the fourth, with half the tick, two of 278 waves stay loud, up to 22",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_calm.py",
+  "kill": "a finished list with short ticks where many waves are loud"
+ },
+ {
+  "id": "L1128",
+  "claim": "Memories of ended pairs, set free with the least tie to the rest, have the lowest possible noise 1 to eight digits in quiet worlds; with 24 waves tied to witnesses they have at most 1.03 and heirs at most 1.12, and all 56.0858232 bits are kept in three worlds",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_calm.py",
+  "kill": "a loud memory in a quiet world, or a lost bit"
+ },
+ {
+  "id": "L1129",
+  "claim": "A newborn that knows only the texts within a ball and invents all others disturbs a round world of 120 or 240 texts by 0.18 to 1.9 quiet-wave energies at radius 1.0 and by 0.0004 to 0.002 at radius 2.2; an invented outside that shares 11 per cent of the partnerships gives the same disturbance as the true one to three digits",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_near.py",
+  "kill": "a case where the far outside changes the advice"
+ },
+ {
+  "id": "L1130",
+  "claim": "If matter only holds the bend its own clock sees, shared light around a star at rest gives an extra pull of about 0.8 times twice mass over radius times the square of distance over radius, about 15 per cent for Sun and Earth; the rule of L994 and L1050 is therefore excluded beyond infinitely weak gravity",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_strong.py",
+  "kill": "an error in the clock equation of the star"
+ },
+ {
+  "id": "L1131",
+  "claim": "If matter turns the light by its own table, the darkness is the square of bend minus matter and vanishes exactly for Einstein's equation at any strength; the clock on a star of even density agrees to better than one per cent up to twice mass over radius 0.8",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13157_strong.py",
+  "kill": "a bright state that is not a solution"
+ },
+ {
+  "id": "L1132",
+  "claim": "With ticks that follow the fastest wave and a choice among birth places, worlds grow quietly from 30 to between 34 and 40 texts, and for the first time from five texts to between 12 and 22, with ended pairs inherited, before the repair of rounding errors exceeds one thousandth",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_small.py",
+  "kill": "loud waves in these runs before the stop"
+ },
+ {
+  "id": "L1133",
+  "claim": "Longer growth from five texts is open: rounding errors grow about tenfold with every birth",
+  "status": "open",
+  "evidence": "analysis/toe_pass13157_small.py",
+  "kill": "a long run with more digits"
+ },
+ {
+  "id": "L1134",
+  "claim": "If the gain of a horizon per step is a power of its own size alone, the slope and the strength of primordial gravity waves fix each other, and 50 to 60 steps need waves of 0.09 to 0.12 at the slope of the background light alone, above the limit 0.034; with galaxy maps and 50 steps the law survives only at the edge of two standard errors",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_sky.py",
+  "kill": "a different link between gain, slope and gravity waves"
+ },
+ {
+  "id": "L1135",
+  "claim": "Extra strength of waves from births that are quiet only at their own place grows about as the power 2.3 of the pitch, so noise of births cannot make the large spots of the sky stronger than the small ones",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13157_sky.py",
+  "kill": "larger worlds with noise that grows towards long waves"
  }
 ]
