@@ -1,0 +1,453 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "a": 0.35,
+      "b": 1.05,
+      "half": 8,
+      "decay": 0.3052529125539751,
+      "compensated_chiral_residual": 6.40966519166669e-17,
+      "bare_chiral_residual": 1.2544050372113753,
+      "bare_interface_diagonal_imaginary": 0.5868158963203474,
+      "predicted_mode_residual": 1.53345796734661e-16,
+      "bare_residual_same_mode": 0.5984946085462605,
+      "compensated_min_abs_phases": [
+        2.235617955738787e-16,
+        4.711238545484598e-16
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.09044172011140507,
+          "IPR": 0.4158365285875627,
+          "overlap_with_compensated": 1.053688022161409e-13
+        },
+        {
+          "phase": 0.5054262880672459,
+          "IPR": 0.3902583577614792,
+          "overlap_with_compensated": 0.8678610943889971
+        }
+      ],
+      "bare_min_abs_phase": 0.09044172011140507
+    },
+    {
+      "a": 0.35,
+      "b": 1.05,
+      "half": 16,
+      "decay": 0.3052529125539751,
+      "compensated_chiral_residual": 6.409875589238994e-17,
+      "bare_chiral_residual": 1.2544050372113746,
+      "bare_interface_diagonal_imaginary": 0.5868158963203474,
+      "predicted_mode_residual": 1.5804702992374872e-16,
+      "bare_residual_same_mode": 0.5984946055200945,
+      "compensated_min_abs_phases": [
+        3.901173347583212e-16,
+        8.073078688132193e-16
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.0904417201114038,
+          "IPR": 0.4158365231028583,
+          "overlap_with_compensated": 2.5837658991894337e-21
+        },
+        {
+          "phase": 0.5054262880672479,
+          "IPR": 0.3902571457956063,
+          "overlap_with_compensated": 0.8678599049101754
+        }
+      ],
+      "bare_min_abs_phase": 0.0904417201114038
+    },
+    {
+      "a": 0.35,
+      "b": 1.05,
+      "half": 32,
+      "decay": 0.3052529125539751,
+      "compensated_chiral_residual": 6.409875621278546e-17,
+      "bare_chiral_residual": 1.2544050372113749,
+      "bare_interface_diagonal_imaginary": 0.5868158963203474,
+      "predicted_mode_residual": 1.580470299237458e-16,
+      "bare_residual_same_mode": 0.5984946055200944,
+      "compensated_min_abs_phases": [
+        5.551117463629357e-16,
+        8.795048023202438e-16
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.09044172011140623,
+          "IPR": 0.41583652310285835,
+          "overlap_with_compensated": 1.293235662465066e-33
+        },
+        {
+          "phase": 0.5054262880672452,
+          "IPR": 0.3902571457937228,
+          "overlap_with_compensated": 0.8678599049080965
+        }
+      ],
+      "bare_min_abs_phase": 0.09044172011140623
+    },
+    {
+      "a": 0.35,
+      "b": 1.05,
+      "half": 64,
+      "decay": 0.3052529125539751,
+      "compensated_chiral_residual": 6.409875621278547e-17,
+      "bare_chiral_residual": 1.2544050372113755,
+      "bare_interface_diagonal_imaginary": 0.5868158963203474,
+      "predicted_mode_residual": 1.580470299237458e-16,
+      "bare_residual_same_mode": 0.5984946055200944,
+      "compensated_min_abs_phases": [
+        4.855057328390091e-16,
+        2.1094237467878037e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.09044172011140522,
+          "IPR": 0.41583652310286034,
+          "overlap_with_compensated": 7.074836671955836e-50
+        },
+        {
+          "phase": 0.5054262880672477,
+          "IPR": 0.39025714579371945,
+          "overlap_with_compensated": 0.8678599049080932
+        }
+      ],
+      "bare_min_abs_phase": 0.09044172011140522
+    },
+    {
+      "a": 0.5,
+      "b": 0.8,
+      "half": 8,
+      "decay": 0.6039404368478554,
+      "compensated_chiral_residual": 5.551115123125783e-17,
+      "bare_chiral_residual": 0.5556383373797357,
+      "bare_interface_diagonal_imaginary": 0.24346930396388802,
+      "predicted_mode_residual": 9.488629284967983e-17,
+      "bare_residual_same_mode": 0.1888506167443115,
+      "compensated_min_abs_phases": [
+        1.1833991486741783e-16,
+        1.90087745891021e-16
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.015199673424593042,
+          "IPR": 0.23291672875566022,
+          "overlap_with_compensated": 9.97729018941769e-13
+        },
+        {
+          "phase": 0.1228144751364446,
+          "IPR": 0.23024603936889643,
+          "overlap_with_compensated": 0.9593580423409652
+        }
+      ],
+      "bare_min_abs_phase": 0.015199673424593042
+    },
+    {
+      "a": 0.5,
+      "b": 0.8,
+      "half": 16,
+      "decay": 0.6039404368478554,
+      "compensated_chiral_residual": 5.551115123125783e-17,
+      "bare_chiral_residual": 0.5556383373797356,
+      "bare_interface_diagonal_imaginary": 0.24346930396388802,
+      "predicted_mode_residual": 1.0253319589295917e-16,
+      "bare_residual_same_mode": 0.1887943148988878,
+      "compensated_min_abs_phases": [
+        3.147235618818078e-16,
+        1.5543121870559595e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.01519967342459248,
+          "IPR": 0.23276939499412339,
+          "overlap_with_compensated": 1.255821960382908e-15
+        },
+        {
+          "phase": 0.122814475136445,
+          "IPR": 0.2299562433728247,
+          "overlap_with_compensated": 0.9593055169607743
+        }
+      ],
+      "bare_min_abs_phase": 0.01519967342459248
+    },
+    {
+      "a": 0.5,
+      "b": 0.8,
+      "half": 32,
+      "decay": 0.6039404368478554,
+      "compensated_chiral_residual": 5.551115123125783e-17,
+      "bare_chiral_residual": 0.5556383373797359,
+      "bare_interface_diagonal_imaginary": 0.24346930396388802,
+      "predicted_mode_residual": 1.0500458179867994e-16,
+      "bare_residual_same_mode": 0.1887942972591104,
+      "compensated_min_abs_phases": [
+        3.330669073870347e-16,
+        1.412858354279424e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.015199673424591473,
+          "IPR": 0.23276934836591423,
+          "overlap_with_compensated": 4.980039800489972e-22
+        },
+        {
+          "phase": 0.12281447513644486,
+          "IPR": 0.2299560607691314,
+          "overlap_with_compensated": 0.9593054206518679
+        }
+      ],
+      "bare_min_abs_phase": 0.015199673424591473
+    },
+    {
+      "a": 0.5,
+      "b": 0.8,
+      "half": 64,
+      "decay": 0.6039404368478554,
+      "compensated_chiral_residual": 5.551115123125783e-17,
+      "bare_chiral_residual": 0.5556383373797352,
+      "bare_interface_diagonal_imaginary": 0.24346930396388802,
+      "predicted_mode_residual": 9.516743149053607e-17,
+      "bare_residual_same_mode": 0.18879429725910865,
+      "compensated_min_abs_phases": [
+        3.3766240808032844e-16,
+        2.9976021664879175e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.015199673424593373,
+          "IPR": 0.2327693483659104,
+          "overlap_with_compensated": 1.459510038069064e-29
+        },
+        {
+          "phase": 0.12281447513644599,
+          "IPR": 0.22995606076905825,
+          "overlap_with_compensated": 0.9593054206517806
+        }
+      ],
+      "bare_min_abs_phase": 0.015199673424593373
+    },
+    {
+      "a": 0.6,
+      "b": 1.2,
+      "half": 8,
+      "decay": 0.45215554233872635,
+      "compensated_chiral_residual": 1.3102963366198859e-16,
+      "bare_chiral_residual": 1.0392102661854103,
+      "bare_interface_diagonal_imaginary": 0.42532103452596043,
+      "predicted_mode_residual": 1.33183158688369e-16,
+      "bare_residual_same_mode": 0.4267454714602487,
+      "compensated_min_abs_phases": [
+        3.0347686024023475e-16,
+        9.145556685085202e-16
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.08729248475637598,
+          "IPR": 0.3309210058426816,
+          "overlap_with_compensated": 2.6581712781600867e-11
+        },
+        {
+          "phase": 0.32319028633657026,
+          "IPR": 0.3224362305152113,
+          "overlap_with_compensated": 0.9299158138839221
+        }
+      ],
+      "bare_min_abs_phase": 0.08729248475637598
+    },
+    {
+      "a": 0.6,
+      "b": 1.2,
+      "half": 16,
+      "decay": 0.45215554233872635,
+      "compensated_chiral_residual": 1.310320729108478e-16,
+      "bare_chiral_residual": 1.03921026618541,
+      "bare_interface_diagonal_imaginary": 0.42532103452596043,
+      "predicted_mode_residual": 1.5571431239007552e-16,
+      "bare_residual_same_mode": 0.42674433003074913,
+      "compensated_min_abs_phases": [
+        8.863236107168486e-16,
+        1.0581181386363045e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.08729248475637777,
+          "IPR": 0.3309186998206234,
+          "overlap_with_compensated": 3.4711620256959903e-16
+        },
+        {
+          "phase": 0.3231902863365707,
+          "IPR": 0.32242215047571515,
+          "overlap_with_compensated": 0.9299078540939976
+        }
+      ],
+      "bare_min_abs_phase": 0.08729248475637777
+    },
+    {
+      "a": 0.6,
+      "b": 1.2,
+      "half": 32,
+      "decay": 0.45215554233872635,
+      "compensated_chiral_residual": 1.3103207309937861e-16,
+      "bare_chiral_residual": 1.03921026618541,
+      "bare_interface_diagonal_imaginary": 0.42532103452596043,
+      "predicted_mode_residual": 1.3361118450877533e-16,
+      "bare_residual_same_mode": 0.42674433002726536,
+      "compensated_min_abs_phases": [
+        0.0,
+        1.151703190944906e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.08729248475637674,
+          "IPR": 0.33091869981259003,
+          "overlap_with_compensated": 1.4785570218537924e-26
+        },
+        {
+          "phase": 0.32319028633657026,
+          "IPR": 0.3224221501682839,
+          "overlap_with_compensated": 0.9299078537659428
+        }
+      ],
+      "bare_min_abs_phase": 0.08729248475637674
+    },
+    {
+      "a": 0.6,
+      "b": 1.2,
+      "half": 64,
+      "decay": 0.45215554233872635,
+      "compensated_chiral_residual": 1.3103207309937856e-16,
+      "bare_chiral_residual": 1.0392102661854095,
+      "bare_interface_diagonal_imaginary": 0.42532103452596043,
+      "predicted_mode_residual": 1.3361118450877533e-16,
+      "bare_residual_same_mode": 0.42674433002726536,
+      "compensated_min_abs_phases": [
+        2.2204460492503215e-16,
+        1.2229312402900576e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.08729248475637737,
+          "IPR": 0.3309186998125896,
+          "overlap_with_compensated": 7.2296910441050044e-37
+        },
+        {
+          "phase": 0.32319028633657076,
+          "IPR": 0.3224221501682814,
+          "overlap_with_compensated": 0.9299078537659382
+        }
+      ],
+      "bare_min_abs_phase": 0.08729248475637737
+    },
+    {
+      "a": 0.2,
+      "b": 1.35,
+      "half": 8,
+      "decay": 0.12535175594431175,
+      "compensated_chiral_residual": 1.1102230246251565e-16,
+      "bare_chiral_residual": 1.8148671444868354,
+      "bare_interface_diagonal_imaginary": 0.885653516245725,
+      "predicted_mode_residual": 1.534806225558815e-16,
+      "bare_residual_same_mode": 1.055421538105567,
+      "compensated_min_abs_phases": [
+        2.255693737163524e-17,
+        9.929652322742188e-17
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.275344682727614,
+          "IPR": 0.4887489601376893,
+          "overlap_with_compensated": 1.7393410809279214e-17
+        },
+        {
+          "phase": 1.0218559312866968,
+          "IPR": 0.45066480115876395,
+          "overlap_with_compensated": 0.7741751591031732
+        }
+      ],
+      "bare_min_abs_phase": 0.275344682727614
+    },
+    {
+      "a": 0.2,
+      "b": 1.35,
+      "half": 16,
+      "decay": 0.12535175594431175,
+      "compensated_chiral_residual": 1.1102230246251565e-16,
+      "bare_chiral_residual": 1.8148671444868358,
+      "bare_interface_diagonal_imaginary": 0.885653516245725,
+      "predicted_mode_residual": 1.4768150426186817e-16,
+      "bare_residual_same_mode": 1.0554215381055638,
+      "compensated_min_abs_phases": [
+        7.771561172376125e-16,
+        1.6702134467139174e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.27534468272761387,
+          "IPR": 0.4887489601376786,
+          "overlap_with_compensated": 3.2656393431418754e-31
+        },
+        {
+          "phase": 1.0218559312866968,
+          "IPR": 0.450664742688224,
+          "overlap_with_compensated": 0.7741751089053579
+        }
+      ],
+      "bare_min_abs_phase": 0.27534468272761387
+    },
+    {
+      "a": 0.2,
+      "b": 1.35,
+      "half": 32,
+      "decay": 0.12535175594431175,
+      "compensated_chiral_residual": 1.1102230246251565e-16,
+      "bare_chiral_residual": 1.8148671444868345,
+      "bare_interface_diagonal_imaginary": 0.885653516245725,
+      "predicted_mode_residual": 1.4768150426186817e-16,
+      "bare_residual_same_mode": 1.0554215381055638,
+      "compensated_min_abs_phases": [
+        0.0,
+        1.1906452615682367e-15
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.27534468272761536,
+          "IPR": 0.4887489601376773,
+          "overlap_with_compensated": 1.870383907423184e-40
+        },
+        {
+          "phase": 1.0218559312866964,
+          "IPR": 0.4506647426882197,
+          "overlap_with_compensated": 0.774175108905355
+        }
+      ],
+      "bare_min_abs_phase": 0.27534468272761536
+    },
+    {
+      "a": 0.2,
+      "b": 1.35,
+      "half": 64,
+      "decay": 0.12535175594431175,
+      "compensated_chiral_residual": 1.1102230246251565e-16,
+      "bare_chiral_residual": 1.8148671444868352,
+      "bare_interface_diagonal_imaginary": 0.885653516245725,
+      "predicted_mode_residual": 1.4768150426186817e-16,
+      "bare_residual_same_mode": 1.0554215381055638,
+      "compensated_min_abs_phases": [
+        0.0,
+        2.6988637535324348e-17
+      ],
+      "bare_gap_eigenstates": [
+        {
+          "phase": -0.2753446827276145,
+          "IPR": 0.48874896013768154,
+          "overlap_with_compensated": 2.1885750073519306e-113
+        },
+        {
+          "phase": 1.0218559312866946,
+          "IPR": 0.4506647426882138,
+          "overlap_with_compensated": 0.7741751089053497
+        }
+      ],
+      "bare_min_abs_phase": 0.2753446827276145
+    }
+  ]
+}

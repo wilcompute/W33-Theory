@@ -1,0 +1,97 @@
+{
+  "autonomous_head": {
+    "dimension": 729,
+    "unitarity_residual": 6.206335383118183e-17,
+    "success": 0.8333333333333335,
+    "joint_bell_success": 0.6944444444444448,
+    "conditional_bell_fidelity": 0.8333333333333336,
+    "per_sign_joint_success": [
+      0.6944444444444448,
+      0.6944444444444448
+    ],
+    "two_dimensional_memory_joint_bound": 0.5555555555555557,
+    "witness_violation": 0.13888888888888906
+  },
+  "choi_prefixes": [
+    {
+      "slots": 1,
+      "rank": 3,
+      "nonzero_eigenvalues": [
+        0.25,
+        0.25,
+        0.5000000000000002
+      ],
+      "causal_residual": 1.1102230246251565e-16,
+      "temporal_cuts": []
+    },
+    {
+      "slots": 2,
+      "rank": 3,
+      "nonzero_eigenvalues": [
+        0.31250000000000017,
+        0.31250000000000017,
+        0.37500000000000033
+      ],
+      "causal_residual": 4.163336342344337e-17,
+      "temporal_cuts": [
+        {
+          "cut": 1,
+          "operator_schmidt_rank": 9,
+          "least_nonzero_singular_value": 0.13975424859373684
+        }
+      ]
+    },
+    {
+      "slots": 3,
+      "rank": 3,
+      "nonzero_eigenvalues": [
+        0.3281250000000002,
+        0.3281250000000002,
+        0.3437500000000004
+      ],
+      "causal_residual": 1.741563220500113e-17,
+      "temporal_cuts": [
+        {
+          "cut": 1,
+          "operator_schmidt_rank": 9,
+          "least_nonzero_singular_value": 0.14405538214520144
+        },
+        {
+          "cut": 2,
+          "operator_schmidt_rank": 9,
+          "least_nonzero_singular_value": 0.17469281074217116
+        }
+      ]
+    }
+  ],
+  "noncausal_comparator": [
+    {
+      "epsilon": 0,
+      "choi_min_eigenvalue": 0.012345679012345678,
+      "causal_residual": 0.0,
+      "trace_norm_distance_to_causal": 0.0,
+      "diamond_norm_distance_to_causal": 0.0
+    },
+    {
+      "epsilon": 0.1,
+      "choi_min_eigenvalue": 0.01111111111111111,
+      "causal_residual": 0.003703703703703709,
+      "trace_norm_distance_to_causal": 0.04444444444444447,
+      "diamond_norm_distance_to_causal": 0.06666666666666654
+    },
+    {
+      "epsilon": 0.5,
+      "choi_min_eigenvalue": 0.006172839506172839,
+      "causal_residual": 0.018518518518518517,
+      "trace_norm_distance_to_causal": 0.2222222222222222,
+      "diamond_norm_distance_to_causal": 0.33333333333333337
+    },
+    {
+      "epsilon": 1,
+      "choi_min_eigenvalue": 0.0,
+      "causal_residual": 0.037037037037037035,
+      "trace_norm_distance_to_causal": 0.4444444444444444,
+      "diamond_norm_distance_to_causal": 0.6666666666666666
+    }
+  ]
+}

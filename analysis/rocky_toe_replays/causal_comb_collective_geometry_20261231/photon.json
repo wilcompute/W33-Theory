@@ -1,0 +1,344 @@
+{
+  "exact_two_cube": {
+    "0.5": {
+      "normalized_primal_K_eigenvalues": [
+        0.0508818460246322,
+        0.06876348231674875
+      ],
+      "poisson_covariance_error": 2.220446049250313e-16,
+      "defect_probability": 0.27937256143572475,
+      "defect_second_moment": 0.28532669436113123,
+      "two_defects_probability": 0.08450962896689959
+    },
+    "1": {
+      "normalized_primal_K_eigenvalues": [
+        0.5212753647055199,
+        0.5952601656659993
+      ],
+      "poisson_covariance_error": 3.885780586188048e-16,
+      "defect_probability": 0.06618900528227313,
+      "defect_second_moment": 0.06619822087592354,
+      "two_defects_probability": 0.006868043836276181
+    },
+    "2": {
+      "normalized_primal_K_eigenvalues": [
+        0.9638288413880132,
+        0.9736025298873351
+      ],
+      "poisson_covariance_error": 2.498001805406602e-16,
+      "defect_probability": 0.0023154302034634035,
+      "defect_second_moment": 0.0023154302150159467,
+      "two_defects_probability": 2.5416852634127204e-05
+    },
+    "4": {
+      "normalized_primal_K_eigenvalues": [
+        0.9999164198884541,
+        0.9999402855311383
+      ],
+      "poisson_covariance_error": 3.996965518976436e-15,
+      "defect_probability": 2.646705119182377e-06,
+      "defect_second_moment": 2.646705119182377e-06,
+      "two_defects_probability": 3.189989301494126e-10
+    },
+    "8": {
+      "normalized_primal_K_eigenvalues": [
+        0.9999999997788122,
+        0.9999999998420085
+      ],
+      "poisson_covariance_error": 7.212966842770938e-15,
+      "defect_probability": 3.5017168692908523e-12,
+      "defect_second_moment": 3.5017168692908523e-12,
+      "two_defects_probability": 5.086843532812333e-20
+    },
+    "16": {
+      "normalized_primal_K_eigenvalues": [
+        0.9999999999999987,
+        0.9999999999999988
+      ],
+      "poisson_covariance_error": 2.131627115552977e-14,
+      "defect_probability": 6.131010338297082e-24,
+      "defect_second_moment": 6.131010338297082e-24,
+      "two_defects_probability": 1.293798818794567e-39
+    }
+  },
+  "exact_one_cube": {
+    "0.5": {
+      "normalized_primal_K_eigenvalues": [
+        0.05919658851438979
+      ],
+      "poisson_covariance_error": 5.551115123125783e-17,
+      "defect_probability": 0.27996830575485443,
+      "defect_second_moment": 0.28596994567941403,
+      "two_defects_probability": null
+    },
+    "1": {
+      "normalized_primal_K_eigenvalues": [
+        0.5436041489154069
+      ],
+      "poisson_covariance_error": 2.220446049250313e-16,
+      "defect_probability": 0.06935309082805176,
+      "defect_second_moment": 0.06936385176201461,
+      "two_defects_probability": null
+    },
+    "2": {
+      "normalized_primal_K_eigenvalues": [
+        0.9635647955150083
+      ],
+      "poisson_covariance_error": 3.469446951953614e-16,
+      "defect_probability": 0.002768743511280908,
+      "defect_second_moment": 0.0027687435335024663,
+      "two_defects_probability": null
+    },
+    "4": {
+      "normalized_primal_K_eigenvalues": [
+        0.9998985597074987
+      ],
+      "poisson_covariance_error": 1.0024533286800974e-15,
+      "defect_probability": 3.854268939459969e-06,
+      "defect_second_moment": 3.854268939459969e-06,
+      "two_defects_probability": null
+    },
+    "8": {
+      "normalized_primal_K_eigenvalues": [
+        0.9999999996090186
+      ],
+      "poisson_covariance_error": 1.40735454599055e-15,
+      "defect_probability": 7.427751785783416e-12,
+      "defect_second_moment": 7.427751785783416e-12,
+      "two_defects_probability": null
+    },
+    "16": {
+      "normalized_primal_K_eigenvalues": [
+        1.0
+      ],
+      "poisson_covariance_error": 4.646577882277289e-20,
+      "defect_probability": 2.758574829601418e-23,
+      "defect_second_moment": 2.758574829601418e-23,
+      "two_defects_probability": null
+    }
+  },
+  "large_volume_analytic_bounds": {
+    "2": {
+      "16": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 2.3745392291911864,
+        "expected_defect_norm_squared_bound_per_cube": 0.0027764307507208647,
+        "bad_mode_fraction_upper": 1.0,
+        "optimized_cut": 1e-14
+      },
+      "64": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 2.3745392291911864,
+        "expected_defect_norm_squared_bound_per_cube": 0.0027764307507208647,
+        "bad_mode_fraction_upper": 1.0,
+        "optimized_cut": 1e-14
+      },
+      "256": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 2.3745392291911864,
+        "expected_defect_norm_squared_bound_per_cube": 0.0027764307507208647,
+        "bad_mode_fraction_upper": 1.0,
+        "optimized_cut": 1e-14
+      },
+      "1024": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 2.3745392291911864,
+        "expected_defect_norm_squared_bound_per_cube": 0.0027764307507208647,
+        "bad_mode_fraction_upper": 1.0,
+        "optimized_cut": 1e-14
+      },
+      "4096": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 2.3745392291911864,
+        "expected_defect_norm_squared_bound_per_cube": 0.0027764307507208647,
+        "bad_mode_fraction_upper": 1.0,
+        "optimized_cut": 1e-14
+      }
+    },
+    "4": {
+      "16": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.20137273396313832,
+        "expected_defect_norm_squared_bound_per_cube": 3.854283794906296e-06,
+        "bad_mode_fraction_upper": 0.024160733088560666,
+        "optimized_cut": 0.5543630831538371
+      },
+      "64": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.20137273396313832,
+        "expected_defect_norm_squared_bound_per_cube": 3.854283794906296e-06,
+        "bad_mode_fraction_upper": 0.028546701381027797,
+        "optimized_cut": 0.39055036050397535
+      },
+      "256": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.20137273396313832,
+        "expected_defect_norm_squared_bound_per_cube": 3.854283794906296e-06,
+        "bad_mode_fraction_upper": 0.029847794576102094,
+        "optimized_cut": 0.39055036050397535
+      },
+      "1024": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.20137273396313832,
+        "expected_defect_norm_squared_bound_per_cube": 3.854283794906296e-06,
+        "bad_mode_fraction_upper": 0.03019711387631363,
+        "optimized_cut": 0.39055036050397535
+      },
+      "4096": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.20137273396313832,
+        "expected_defect_norm_squared_bound_per_cube": 3.854283794906296e-06,
+        "bad_mode_fraction_upper": 0.030274398167948698,
+        "optimized_cut": 0.4116182593594669
+      }
+    },
+    "8": {
+      "16": {
+        "whole_nonzero_momentum_normalized_lower": 0.9944184008540249,
+        "joint_path_branching_factor": 0.0014482492137067454,
+        "expected_defect_norm_squared_bound_per_cube": 7.427751785838642e-12,
+        "bad_mode_fraction_upper": 5.037221327397401e-07,
+        "optimized_cut": 0.0620956869768892
+      },
+      "64": {
+        "whole_nonzero_momentum_normalized_lower": 0.9106944136643982,
+        "joint_path_branching_factor": 0.0014482492137067454,
+        "expected_defect_norm_squared_bound_per_cube": 7.427751785838642e-12,
+        "bad_mode_fraction_upper": 6.777684909380991e-06,
+        "optimized_cut": 0.015566761271943341
+      },
+      "256": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.0014482492137067454,
+        "expected_defect_norm_squared_bound_per_cube": 7.427751785838642e-12,
+        "bad_mode_fraction_upper": 6.700627468564859e-06,
+        "optimized_cut": 0.006046188284124788
+      },
+      "1024": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.0014482492137067454,
+        "expected_defect_norm_squared_bound_per_cube": 7.427751785838642e-12,
+        "bad_mode_fraction_upper": 7.227257812241062e-06,
+        "optimized_cut": 0.00671609522080769
+      },
+      "4096": {
+        "whole_nonzero_momentum_normalized_lower": 0.0,
+        "joint_path_branching_factor": 0.0014482492137067454,
+        "expected_defect_norm_squared_bound_per_cube": 7.427751785838642e-12,
+        "bad_mode_fraction_upper": 7.416377402032932e-06,
+        "optimized_cut": 0.006372344642210885
+      }
+    },
+    "16": {
+      "16": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999892434664,
+        "joint_path_branching_factor": 7.49080637500788e-08,
+        "expected_defect_norm_squared_bound_per_cube": 2.758574829601457e-23,
+        "bad_mode_fraction_upper": 3.7415229710240535e-18,
+        "optimized_cut": 0.0620956869768892
+      },
+      "64": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999998278954629,
+        "joint_path_branching_factor": 7.49080637500788e-08,
+        "expected_defect_norm_squared_bound_per_cube": 2.758574829601457e-23,
+        "bad_mode_fraction_upper": 5.953442408064722e-17,
+        "optimized_cut": 0.003902429754708461
+      },
+      "256": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999972463274064,
+        "joint_path_branching_factor": 7.49080637500788e-08,
+        "expected_defect_norm_squared_bound_per_cube": 2.758574829601457e-23,
+        "bad_mode_fraction_upper": 9.640517241535004e-16,
+        "optimized_cut": 0.0002409921463207388
+      },
+      "1024": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999559412385014,
+        "joint_path_branching_factor": 7.49080637500788e-08,
+        "expected_defect_norm_squared_bound_per_cube": 2.758574829601457e-23,
+        "bad_mode_fraction_upper": 1.5340046545733332e-14,
+        "optimized_cut": 1.5145253531104747e-05
+      },
+      "4096": {
+        "whole_nonzero_momentum_normalized_lower": 0.9992950598160222,
+        "joint_path_branching_factor": 7.49080637500788e-08,
+        "expected_defect_norm_squared_bound_per_cube": 2.758574829601457e-23,
+        "bad_mode_fraction_upper": 2.4409170398637113e-13,
+        "optimized_cut": 9.518098744021244e-07
+      }
+    },
+    "24": {
+      "16": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999999999792,
+        "joint_path_branching_factor": 3.874483729512372e-12,
+        "expected_defect_norm_squared_bound_per_cube": 1.0245004558470913e-34,
+        "bad_mode_fraction_upper": 2.0843327947335245e-29,
+        "optimized_cut": 0.0620956869768892
+      },
+      "64": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999999996684,
+        "joint_path_branching_factor": 3.874483729512372e-12,
+        "expected_defect_norm_squared_bound_per_cube": 1.0245004558470913e-34,
+        "bad_mode_fraction_upper": 3.316551935879282e-28,
+        "optimized_cut": 0.003902429754708461
+      },
+      "256": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999999946932,
+        "joint_path_branching_factor": 3.874483729512372e-12,
+        "expected_defect_norm_squared_bound_per_cube": 1.0245004558470913e-34,
+        "bad_mode_fraction_upper": 5.370552686791509e-27,
+        "optimized_cut": 0.0002409921463207388
+      },
+      "1024": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999999150925,
+        "joint_path_branching_factor": 3.874483729512372e-12,
+        "expected_defect_norm_squared_bound_per_cube": 1.0245004558470913e-34,
+        "bad_mode_fraction_upper": 8.545654359368933e-26,
+        "optimized_cut": 1.5145253531104747e-05
+      },
+      "4096": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999986414803,
+        "joint_path_branching_factor": 3.874483729512372e-12,
+        "expected_defect_norm_squared_bound_per_cube": 1.0245004558470913e-34,
+        "bad_mode_fraction_upper": 1.3597894426448794e-24,
+        "optimized_cut": 9.518098744021244e-07
+      }
+    },
+    "32": {
+      "16": {
+        "whole_nonzero_momentum_normalized_lower": 1.0,
+        "joint_path_branching_factor": 2.0040064338520963e-16,
+        "expected_defect_norm_squared_bound_per_cube": 3.804867545255354e-46,
+        "bad_mode_fraction_upper": 1.0321271092242619e-40,
+        "optimized_cut": 0.0620956869768892
+      },
+      "64": {
+        "whole_nonzero_momentum_normalized_lower": 1.0,
+        "joint_path_branching_factor": 2.0040064338520963e-16,
+        "expected_defect_norm_squared_bound_per_cube": 3.804867545255354e-46,
+        "bad_mode_fraction_upper": 1.6423016376369234e-39,
+        "optimized_cut": 0.003902429754708461
+      },
+      "256": {
+        "whole_nonzero_momentum_normalized_lower": 1.0,
+        "joint_path_branching_factor": 2.0040064338520963e-16,
+        "expected_defect_norm_squared_bound_per_cube": 3.804867545255354e-46,
+        "bad_mode_fraction_upper": 2.659408820683734e-38,
+        "optimized_cut": 0.0002409921463207388
+      },
+      "1024": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999999999999,
+        "joint_path_branching_factor": 2.0040064338520963e-16,
+        "expected_defect_norm_squared_bound_per_cube": 3.804867545255354e-46,
+        "bad_mode_fraction_upper": 4.231666628597475e-37,
+        "optimized_cut": 1.5145253531104747e-05
+      },
+      "4096": {
+        "whole_nonzero_momentum_normalized_lower": 0.9999999999999973,
+        "joint_path_branching_factor": 2.0040064338520963e-16,
+        "expected_defect_norm_squared_bound_per_cube": 3.804867545255354e-46,
+        "bad_mode_fraction_upper": 6.73345230731333e-36,
+        "optimized_cut": 9.518098744021244e-07
+      }
+    }
+  }
+}
