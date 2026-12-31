@@ -1,0 +1,1169 @@
+{
+  "toroidal_face_systems": 8,
+  "optical_contexts": 28,
+  "rank_census": {
+    "7": 21,
+    "8": 14
+  },
+  "checks": {
+    "Hermitian_complete_pairs": 147420,
+    "Hermitian_complete_triples": 18900,
+    "affine_null_pairs": 50400,
+    "integer_tick_intertwiners": 107520,
+    "mixing_probabilities": 215040,
+    "all_cut_quadric_types": 560,
+    "charts": 420,
+    "cuts": 210,
+    "rank7_chart_families": 21
+  },
+  "chart_census": [
+    {
+      "half": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "winding_rank": 7,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "native_context_cuts": 2
+    },
+    {
+      "half": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    },
+    {
+      "half": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "winding_rank": 8,
+      "optical_probes": 12,
+      "distinct_cuts": 6,
+      "native_context_labels": [],
+      "native_context_cuts": 0
+    }
+  ],
+  "native_cut_census": {
+    "(7, 2)": 21,
+    "(8, 0)": 14
+  },
+  "general_q_null_walks": [
+    {
+      "q": 2,
+      "type": 1,
+      "spectrum": [
+        [
+          -3,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.375,
+      "uniform_amplitude": 0.25,
+      "all_time_uniform_mixing_excluded": false,
+      "max_sampled_amplitude": 0.3232906061982782,
+      "formula_residual": 5.551115123125783e-17
+    },
+    {
+      "q": 2,
+      "type": -1,
+      "spectrum": [
+        [
+          -3,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.25,
+      "uniform_amplitude": 0.25,
+      "all_time_uniform_mixing_excluded": false,
+      "max_sampled_amplitude": 0.25000000000000006,
+      "formula_residual": 5.594315114139762e-17
+    },
+    {
+      "q": 3,
+      "type": 1,
+      "spectrum": [
+        [
+          -4,
+          48
+        ],
+        [
+          5,
+          32
+        ],
+        [
+          32,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.09876543209876543,
+      "uniform_amplitude": 0.1111111111111111,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.09863467170300826,
+      "formula_residual": 1.7185367120706948e-16
+    },
+    {
+      "q": 3,
+      "type": -1,
+      "spectrum": [
+        [
+          -7,
+          20
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          20,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.07407407407407407,
+      "uniform_amplitude": 0.1111111111111111,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.06340306565652974,
+      "formula_residual": 4.5310831082338075e-17
+    },
+    {
+      "q": 5,
+      "type": 1,
+      "spectrum": [
+        [
+          -6,
+          480
+        ],
+        [
+          19,
+          144
+        ],
+        [
+          144,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.0192,
+      "uniform_amplitude": 0.04,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.015220883208357447,
+      "formula_residual": 7.822383928753409e-17
+    },
+    {
+      "q": 5,
+      "type": -1,
+      "spectrum": [
+        [
+          -21,
+          104
+        ],
+        [
+          4,
+          520
+        ],
+        [
+          104,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.016,
+      "uniform_amplitude": 0.04,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.015214211978736883,
+      "formula_residual": 8.916831661338156e-17
+    },
+    {
+      "q": 7,
+      "type": 1,
+      "spectrum": [
+        [
+          -8,
+          2016
+        ],
+        [
+          41,
+          384
+        ],
+        [
+          384,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.006663890045814244,
+      "uniform_amplitude": 0.02040816326530612,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.006072232293772998,
+      "formula_residual": 4.536679111374229e-16
+    },
+    {
+      "q": 7,
+      "type": -1,
+      "spectrum": [
+        [
+          -43,
+          300
+        ],
+        [
+          6,
+          2100
+        ],
+        [
+          300,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.0058309037900874635,
+      "uniform_amplitude": 0.02040816326530612,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.005462955158128727,
+      "formula_residual": 4.797263215714839e-16
+    },
+    {
+      "q": 11,
+      "type": 1,
+      "spectrum": [
+        [
+          -12,
+          13200
+        ],
+        [
+          109,
+          1440
+        ],
+        [
+          1440,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.0016392322928761697,
+      "uniform_amplitude": 0.008264462809917356,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.0016001578928408818,
+      "formula_residual": 3.1239296515945057e-16
+    },
+    {
+      "q": 11,
+      "type": -1,
+      "spectrum": [
+        [
+          -111,
+          1220
+        ],
+        [
+          10,
+          13420
+        ],
+        [
+          1220,
+          1
+        ]
+      ],
+      "nonneighbor_amplitude_bound": 0.0015026296018031556,
+      "uniform_amplitude": 0.008264462809917356,
+      "all_time_uniform_mixing_excluded": true,
+      "max_sampled_amplitude": 0.0013980992250573674,
+      "formula_residual": 4.236834035270204e-16
+    }
+  ],
+  "GF4_Hermitian_points": 45,
+  "GF4_Hermitian_lines": 27,
+  "GF4_affine_chart_lines": 16,
+  "elliptic_null_increments": [
+    2,
+    1,
+    7,
+    11,
+    15
+  ],
+  "zero_sum_five_cycle": true,
+  "translation_orientation_obstruction": true,
+  "sample": {
+    "infinity": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "probe": [
+      0,
+      1
+    ],
+    "split_spectrum": [
+      [
+        -3,
+        6
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "elliptic_spectrum": [
+      [
+        -3,
+        5
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "signed_spectrum": [
+      [
+        -3,
+        10
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "walk": [
+      {
+        "t": 0.05,
+        "split_return": 0.9778527956164921,
+        "elliptic_return": 0.9875726534413186,
+        "signed_max_probability_difference": 0.0,
+        "unsigned_event_distribution_total_variation": 0.014702718341250321
+      },
+      {
+        "t": 0.15,
+        "split_return": 0.8239541439629224,
+        "elliptic_return": 0.8932181692731556,
+        "signed_max_probability_difference": 0.0,
+        "unsigned_event_distribution_total_variation": 0.11259708411550187
+      },
+      {
+        "t": 0.25,
+        "split_return": 0.6132113125652541,
+        "elliptic_return": 0.7291984700730672,
+        "signed_max_probability_difference": 0.0,
+        "unsigned_event_distribution_total_variation": 0.22484006714553598
+      },
+      {
+        "t": 0.7853981633974483,
+        "split_return": 0.06249999999999982,
+        "elliptic_return": 0.06249999999999961,
+        "signed_max_probability_difference": 0.0,
+        "unsigned_event_distribution_total_variation": 5.620504062164855e-16
+      }
+    ]
+  }
+}

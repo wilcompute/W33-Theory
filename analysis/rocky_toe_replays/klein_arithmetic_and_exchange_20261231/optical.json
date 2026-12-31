@@ -1,0 +1,207 @@
+{
+  "native_contexts": 28,
+  "extra_contexts": 77,
+  "native_bilinear_axes": 28,
+  "native_quartic_axes": 21,
+  "all_quartic_axes": 35,
+  "bilinear_lie_closure": 28,
+  "native_total_lie_closure": 63,
+  "discrete_order3_axis_count": 49,
+  "su2_trace_residual": 0.0,
+  "Choi_Schmidt_coefficients": [
+    0.707106781187,
+    0.707106781187,
+    0.0,
+    0.0
+  ],
+  "hybrid_stabilizer_fidelity": 0.5,
+  "magic_bloch": [
+    -0.5,
+    0.866025403784,
+    0.0
+  ],
+  "magic_stabilizer_fidelity": 0.933012701892,
+  "depolarization_magic_threshold": 0.267949192431,
+  "injection_matrix_residual": 0.0,
+  "injection_outcomes": [
+    {
+      "rounds": 1,
+      "not_completed": 0.5
+    },
+    {
+      "rounds": 2,
+      "not_completed": 0.25
+    },
+    {
+      "rounds": 3,
+      "not_completed": 0.125
+    },
+    {
+      "rounds": 4,
+      "not_completed": 0.0625
+    },
+    {
+      "rounds": 5,
+      "not_completed": 0.03125
+    },
+    {
+      "rounds": 6,
+      "not_completed": 0.015625
+    },
+    {
+      "rounds": 7,
+      "not_completed": 0.0078125
+    },
+    {
+      "rounds": 8,
+      "not_completed": 0.00390625
+    }
+  ],
+  "injection_expected_resources": 2,
+  "three_marker_projective_phases": 729,
+  "four_marker_projective_phases": 2187,
+  "individual_measurement_efidelity": 0.25,
+  "product_measurement_efidelity": 0.5,
+  "optical_codeword_terms": 81,
+  "logical_X_representatives": 81,
+  "representative_census": {
+    "(4, 2, 1)": 27,
+    "(7, 3, 1)": 54
+  },
+  "optimal_representation": [
+    1,
+    2,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "optimal_sequential_order": [
+    4,
+    3,
+    1,
+    0
+  ],
+  "minimum_leak_union": 2,
+  "minimum_peak_leaks": 1,
+  "unsafe_erasure_weight": 3,
+  "optimal_unsafe_erasure_supports": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "complete_block_shift_boundaries": 3,
+  "continuous_synchronized_inner_erasure_trace_distances": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.125,
+      0.444444444444
+    ],
+    [
+      0.25,
+      0.628539361055
+    ],
+    [
+      0.375,
+      0.444444444444
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      0.625,
+      0.444444444444
+    ],
+    [
+      0.75,
+      0.628539361055
+    ],
+    [
+      0.875,
+      0.444444444444
+    ],
+    [
+      1.0,
+      0.0
+    ]
+  ],
+  "physical_pulse_count": 12,
+  "fault_locations": 117,
+  "single_marker_fault_cases": 936,
+  "single_marker_faults_induced_data_rotation": 192,
+  "distinct_single_syndrome_count": 72,
+  "ambiguous_data_phase_syndromes": 24,
+  "two_marker_fault_cases": 434304,
+  "final_check_accepted": 5616,
+  "final_check_malignant": 840,
+  "mid_and_pre_uncompute_check_accepted": 1584,
+  "mid_and_pre_uncompute_check_malignant": 180,
+  "exact_malignant_example": [
+    0,
+    4,
+    0,
+    0,
+    1,
+    2
+  ],
+  "example_branch_extra_phases": [
+    2,
+    1
+  ],
+  "ideal_checks_needed_to_remove_all_two_fault_cases": 8,
+  "necessary_check_gaps": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    9,
+    10,
+    11
+  ],
+  "remaining_two_fault_malignant": 0,
+  "intermediate_checks_require_joint_transport": true,
+  "bare_check_branch_exponents": [
+    1,
+    2
+  ],
+  "undetected_three_fault_gap": 1,
+  "undetected_three_fault_support": [
+    3,
+    4,
+    5
+  ],
+  "undetected_three_fault_extra_phases": [
+    1,
+    2
+  ],
+  "accepted_two_fault_resource_noise": [
+    {
+      "conditional_malignant_fraction": 0.149572649573,
+      "bloch_contraction": 0.775641025641,
+      "stabilizer_octahedron_witness": 1.059545345243,
+      "accepted_bad_p2_coefficient": 13.125
+    },
+    {
+      "conditional_malignant_fraction": 0.113636363636,
+      "bloch_contraction": 0.829545454545,
+      "stabilizer_octahedron_witness": 1.133180164503,
+      "accepted_bad_p2_coefficient": 2.8125
+    }
+  ],
+  "scope": "Marker-only Pauli faults and ideal transported joint syndrome checkpoints at partial shifts; no faulty shared control or hardware threshold."
+}

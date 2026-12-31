@@ -1,0 +1,347 @@
+\section{Klein arithmetic, dual tori, and a microscopic exchange revival}
+\label{sec:kleinexchange}
+The Klein quadric, the Conwell heptads, two finite twistor transforms,
+Grassmann codes, E8 Hamming lifts and the ternary Gaussian Pascal code
+were already extensively investigated in October and December.
+We do not repeat those discoveries or identify the Klein quadric
+with the Klein quartic curve. Instead the actual toroidal winding
+parameters now connect both objects. The eight executable studies
+below are in the dated \texttt{klein\_arithmetic\_and\_exchange} packet.
+
+\subsection{The Klein quartic meets our actual toroidal winding labels}
+The eight toroidal parameters are the eight rational Weierstrass
+points of the genus-three hyperelliptic curve
+\[
+ C:\quad y^2=x^7-x
+\]
+over $\mathbb F_7$, an equation for a potential good reduction of the
+Klein quartic at seven up to twist. This relation is established in
+the number-theoretic literature (Elkies; Poonen, Schaefer and Stoll,
+\emph{Twists of X(7) and primitive solutions to $x^2+y^3=z^7$},
+Proposition 11.1). The project connection, not the classical
+reduction theorem, is new here. The even subsets of the eight
+branch points modulo complement give the $2$-torsion of the
+Jacobian, with pairing given by overlap parity. Consequently the
+same eight actual toroidal tags carry the binary Klein space
+and the characteristic-seven extended Reed--Solomon evaluation
+code of the preceding section. More precisely evaluation of $L(8\infty)$ on the eight branch points has kernel spanned by $y$ and image the quartic evaluation code, using the line-bundle trivialization at infinity. These are distinct coefficient
+fields, not an identification of their operations. \C{L1673}
+
+Counting points gives 92 over $\mathbb F_{49}$ (the genus-three
+Hasse upper bound). Exact reduced Mumford divisor enumeration
+gives 512 rational Jacobian elements over $\mathbb F_7$, with
+63 nonidentity order-two and 448 order-four elements.
+Thus $J(\mathbb F_7)\simeq (\mathbb Z/4)^3\times(\mathbb Z/2)^3$
+and $2J(\mathbb F_7)$ is an eight-element isotropic subgroup.
+The quadratic twist gives a complementary eight-element subgroup.
+Their seven nonzero elements are precisely the seven Fano point
+labels and seven Fano line labels from the previous actual Heawood
+torus dictionary. The Weil pairing between these two subgroups
+recovers all 49 incidences/nonincidences. The 21 orthogonal
+mixed pairs and 28 nonorthogonal mixed pairs reconstruct the
+edge and optical pair split. \C{L1674}
+
+At the curve level, the 336 projective transformations of the
+eight points lift over $\mathbb F_{49}$ to a 672-element central
+extension, nonsplit by an explicit involution lifting to order
+four. The hyperelliptic involution is invisible on $J[2]$ but
+not on higher two-power torsion. This supplies a genuine
+arithmetic orientation reference; no quantum phase gate follows
+without a physical implementation. \C{L1675}
+
+\subsection{A local exchange conserves the entire five-dimensional charge}
+The neutral translations preserving all five bicycle charges form
+the three-dimensional image of the Heawood Gram matrix modulo
+seven. The eight toroidal planes intersect it in a rational
+normal conic over $\mathbb F_7$ with the same tags, giving the canonical curve image from the three differentials $dx/y,x\,dx/y,x^2\,dx/y$. The 28
+hexagonal loop shifts give exactly the exterior conic points
+indexed by tangent intersections of the eight points. In the
+actual graph, the complement of each hexagon contains exactly
+the three length-three paths of its associated optical antiflag.
+Every root belongs to twelve hexagons and their translations
+span the neutral space. \C{L1676}
+
+For a local realization, write each of the five charge normals
+as a difference of harmonic vertex potentials $\Phi$. A mobile
+token at $v$ carries $\Phi(v)$. A hop $u\to v$ and a unit
+shift of the traversed link therefore conserve the total
+five-component charge exactly. Pinning a token at a root yields
+a sixth-order effective neutral hexagonal exchange; shorter
+closed walks only retrace. The exact fixed-total-charge quantum
+model has 4,802 states, reducible to 343 Fourier blocks of size
+14. At step-to-gap ratio 0.025 the relative sixth-order band
+residual is 0.00495. The token and pinning energy are supplied;
+a global nonlocal projection onto neutral shifts is not needed
+for this comparator. \C{L1677}
+
+\subsection{A second code from the same branch quartic factorizations}
+Let $V=\operatorname{Sym}^4\mathbb F_7^2$. Multiply the four
+homogeneous linear factors at each half $S$ of the eight points
+to form $f_S$. Then $f_S f_{S^c}=F=X^7Y-XY^7$ as binary forms.
+Before multiplication into degree eight, the symbolic symmetric
+product $w_S=f_S\odot f_{S^c}\in\operatorname{Sym}^2 V$
+defines 35 tensors. Their span has dimension seven; the affine
+fiber over $F$ has dimension six. Determinant-normalized
+substitution implements all 336 projective-line permutations.
+No fixed origin exists even under the unit translation:
+the fixed-lift coefficient and augmented ranks are 13 and 14.
+\C{L1678}
+
+The tensors recover the Heawood graph itself. Among all 595
+pairs their symmetric-matrix difference has rank three in 63
+cases, rank four in 532. Rank three means exactly adjacent
+vertices or a vertex incident to an edge. In fact every one
+of the 21 harmonic edge tensors is the literal midpoint of
+its two equianharmonic vertex tensors:
+\[
+ 2 w_e=w_u+w_v.
+\]
+Of all $\binom{35}{3}=6545$ triples precisely these 21 are
+collinear. This is an additive characteristic-seven realization
+of the actual graph, not merely the earlier 35-point binary
+Klein label system. \C{L1679}
+
+Linear evaluation on the tensors gives a $[35,7,14]_7$ code,
+verified by enumerating all $7^7=823543$ words. The six minimum
+words have support precisely the 14 vertices. The edge
+restriction is $[21,6,12]_7$ and the vertex restriction
+$[14,7,6]_7$. The dual has distance three from the midpoint
+relations, with no shorter relations. The Gram matrix of the
+seven check rows has rank five, and a nonsingular five-by-five
+minor of the negative Gram has nonsquare determinant 3.
+Thus at least six extra columns are needed to make the same
+rows self-orthogonal over $\mathbb F_7$. \C{L1680}
+
+Explicit Gram completions give three exact septit CSS codes:
+\[
+ \boxed{[[41,27,3]]_7,\quad [[42,28,3]]_7,\quad [[49,35,3]]_7.}
+\]
+The six-column completion minimizes the length. Seven columns
+are necessary and sufficient to retain the order-seven translation
+as a signed-permutation symmetry. Fourteen additional columns
+are necessary and sufficient to retain the full $PGL(2,7)$
+signed-permutation action in this extension model: the entire
+new orbit is identified equivariantly with the 14 Heawood vertices.
+The 137,257 projective points of the seven-dimensional check
+representation have just one fixed projective line and one
+eight-point orbit below size 14; the eight-point orbit has 24
+points modulo sign, so cannot supply a shorter signed completion.
+Distinct projective columns exclude dual errors of weight one and
+two; a midpoint word of weight three cannot be a check row
+because the original code distance is 14. This certifies all
+three quantum distances. No physical septit device or threshold
+is claimed. \C{L1681}
+
+\subsection{Finite twistor geometry and a signature ambiguity}
+Choose any of the 35 binary Klein charts $u$. The sixteen
+Klein points with nonzero polar pairing with $u$ form a
+$4\times4$ grid from the two tetrahedral halves. Its unsigned
+null graph is the complement of the rook graph, of degree nine.
+Actual optical pair labels that lie wholly in one half give
+six distinct switching cuts. They turn this split chart into
+the degree-five Clebsch graph; the switched geometry is the
+Hermitian $2\times2$ determinant chart over $\mathbb F_4$.
+The full incidence extension identifies all 27 elliptic points
+with the maximal totally isotropic lines of a Hermitian
+four-dimensional twistor space, with 45 isotropic points.
+All 147,420 pair incidence and 18,900 line concurrency checks
+were verified across 420 choices. This is a finite analogue,
+not a physical Lorentz reality condition. \C{L1682}
+
+The optical cuts are dynamically restricted: on the 21
+rank-seven winding charts the actual native contexts realize
+two cuts, one per half; on the 14 index-seven charts none
+is realized by its own native matching. For the two unsigned
+null-supported adjacency Hamiltonians one has at tick $\pi/4$
+\[
+ e^{-i\pi A/4}={e^{-i\pi/4}\over4}(I-S),
+\]
+where $S$ is the relevant Seidel matrix. Switching conjugates
+$S$ by a diagonal sign unitary. Thus two distinct null
+geometries give exactly gauge-equivalent tick evolution despite
+different degrees and unequal sub-tick transition probabilities.
+At $t=.25$ the tested distribution has total variation distance
+0.22484. Equal null hopping on four-dimensional split or elliptic
+quadratic graphs over any prime power $q\ge3$ cannot mix
+uniformly at an instant (the off-diagonal nonneighbor
+amplitude is bounded strictly below $1/q^2$).
+A finite translation also cycles, so an acyclic causal order
+does not follow from these charts alone. \C{L1683}
+
+\subsection{Where optical magic really resides}
+All 105 Majorana parity contexts are stabilizer measurements;
+state-independent contextuality alone supplies no binary magic.
+A coherent binary-parity-controlled ternary marker with a
+ternary phase and its inverse, however, implements
+$\exp(2\pi i B/3)$ for a binary Pauli $B$. The inter-prime
+interface is itself a non-Clifford resource (its hybrid Choi
+stabilizer fidelity is one-half). The 28 pair and 21
+native quartic axes give dense $SU(8)$ even for these fixed
+order-three rotations. Two anticommuting axes give an
+infinite-order product and dense $SU(2)$ on their span;
+the Lie closure of the native axes is full. An offline
+binary magic state can then inject the rotation using online
+Clifford operations: outcome probabilities are one-half, and
+adaptive order-three retries use two resources on average
+with failure $2^{-n}$ after $n$ attempts. \C{L1684}
+In a separate exhaustive quartic-only Lie closure test, none of the 378 pairs of native contexts suffices, but 504 of the 3,276 triples generate all 63 nontrivial Pauli directions. The actual antiflag endpoints $(0,12),(1,13),(2,7)$ are an explicit minimal example in this context resource model. \C{L1695}
+
+The recursively protected $[[9,1,4]]_3$ marker does not retain
+its nominal distance during intermediate controlled shifts.
+All 81 logical shift representatives and their pulse orderings
+were examined; some triples of erased shares acquire information
+about data parity. In a 434,304 two-location marker-fault
+census, final verification accepts 5,616 combinations including
+840 malignant, and two extra checkpoints lower these to
+1,584 and 180. Eight ideal transported \emph{joint} checks
+before controlled pulses eliminate the tested malignant
+two-fault events. Bare intermediate optical checks would
+instead measure the data. A specific triple-Z marker stabilizer
+at a partial shift is still undetected by the ideal transported
+checks while rotating the data. These are precise circuit
+limits, not full fault tolerance. \C{L1685}
+
+\subsection{A three-dimensional composite band and a native exchange rule}
+Three unit $\mathbb Z_3$ charges can bind to a center-neutral
+composite. With elementary hopping and pair attraction $J$,
+virtual splits still shift the electric field. For the
+neutral vacuum $g$ and resolvents
+$R_j=[2J+H_{\rm field}(E+j e_\ell)-\epsilon_0]^{-1}$,
+the leading hopping coefficient is $6\langle g|R_2R_1|g\rangle$.
+Positivity gives uniform bounds independent of graph size and
+magnetic coefficient,
+\[
+ {6\over(2J+e/2)^2}\le {h_{\rm eff}\over t^3}
+ \le {6\over(2J-e/2)^2},\qquad 2J>e/2 .
+\]
+The actual cubic six-plaquette three-object symmetric sector
+has 29,160 states; the observed isolated band agrees with
+the third-order coefficient through the tested weak hopping.
+Adjacent identical fixed-species composites block constituent
+hops and repel already at second order. Two affine orbitally
+encoded composites need additional overcrowding control because
+unmodified attraction can favor six constituents on one cell.
+This is a supplied discrete gauge and binding model, not a
+continuum photon or realistic particle mass. \C{L1686}
+
+Most importantly, the actual affine-code collision leads to
+the earlier native order-three partial SWAP. Let
+$T=\sum_i c^\dagger_{B,i}c_{A,i}$ and
+$F=T^\dagger T+TT^\dagger$ in the three-fermion-per-cell space.
+The logical compression is $4I$ and the leakage Gram is
+\[
+ L^\dagger L=16(I+\operatorname{SWAP}).
+\]
+Site pseudospin has $F=2S(S+1)$. Logical antisymmetric states
+are pure $S=1$, while logical symmetric states have weights
+$2/3,1/3$ in $S=0,2$. Hence at effective angle $\pi/6$
+the code revives with symmetric phase one and antisymmetric
+phase $e^{2\pi i/3}$. This is precisely the earlier partial
+exchange with swap probability $3/4$, generated here from
+elementary CAR tunnelling and binding rather than inserted
+as a primitive. \C{L1687}
+
+A finite nonzero static microscopic pulse cannot implement
+this exact revival in the supplied model: the required
+fractional $S=1$ phase and integer $S=2$ eigenphase constraints
+contradict the latter block's determinant. Nevertheless the
+actual microscopic two-site pseudospin evolution at
+$t=.0125$ reaches worst-case joint logical fidelity 0.999902
+with supplied long duration. The effective exchange law
+therefore has a controlled route from a microscopic
+Hamiltonian but not instantaneous protection or a naturally
+selected dwell time. \C{L1688}
+
+\subsection{Moving winding and a nonlinear Einstein symmetry reduction}
+A fixed matrix winding bundle has a new limitation: an
+arbitrary $x$-dependent tangent field cannot extend to a
+derivation of the full matrix algebra, because derivations
+preserve the center. Only deck-invariant fields do. Allowing
+the covering map $p$ itself to change under a spatial
+diffeomorphism $f$ by $p'=p\circ f^{-1}$ repairs the spatial
+action. The convolution groupoid arrows $(x,y)$ with
+$p(x)=p(y)$ map to $(f(x),f(y))$ exactly, preserving products
+and composition; 60,600 matrix product entries verified.
+Normal dynamics still requires energy. \C{L1689}
+
+A constructive nonlinear control uses the unreduced
+$T^2$-symmetric Einstein reduction, two shape fields and a
+scalar. The full metric-dependent canonical normal and
+tangential brackets close symbolically. On the areal clock
+slice $T=t$, the momentum conjugate to $\lambda$ is $-c$
+and the lapse is $N=e^\lambda/c$. The global flux $c$ is
+a genuine geometric winding period, not gauge-settable to
+one at fixed spatial period. A nonzero cosmological term
+changes $c$ and requires a reciprocal nonuniform shift.
+Four inhomogeneous integrations produced momentum-constraint
+residual below $10^{-12}$ and independent Ricci-source
+residual below $1.7\cdot10^{-8}$. This derives the
+lapse in a supplied symmetry-reduced Einstein model, not
+general 3+1 gravitational dynamics from exchange. \C{L1690}
+
+A propagating moving-cover field cannot be dynamically free: adding its momentum but no normal energy
+gives an explicit nonzero on-shell normal bracket
+$-n\pi$. Giving it positive compact scalar winding energy
+with the common cone repairs this comparator, and produces
+actual winding stress $R_{xx}=\kappa n^2/2$ in the homogeneous
+solution. The corresponding lapse changes with winding:
+for the tested parameters the enhancement is 1.0555,
+1.3419, 2.3731 at $n=3,7,12$. The kinetic field and
+coupling are supplied. \C{L1691}
+
+\subsection{A local clock record and collective protected storage}
+For identical centered tetrahedral cells with space
+$\mathbb C^3\oplus\mathbb C^2$, collective full-glue operations
+and a branch clock share exact noiseless multiplicity spaces.
+For $k$ color positions and partitions $\lambda\vdash k$,
+$\mu\vdash n-k$ of at most three and two rows respectively,
+the multiplicity is
+$\binom nk f^\lambda f^\mu$.
+The largest multiplicity is $\Theta(5^n n^{-4})$;
+for 40 cells the exact maximum retains 75.8267 binary
+logical bits. An actual 125-dimensional three-cell
+embedding admits noncommuting exchange gates while
+protecting a logical two-dimensional factor from the
+supplied collective group and branch-clock errors.
+\C{L1692}
+
+Independently driven overlapping noncommuting gates can
+give an endpoint map proportional to identity instead of
+the intended ordered product, with process fidelity $1/4$,
+despite perfect gauge consistency. A constructive repair:
+for a supplied event partial order with event bits $x_u$
+and edge slack $s_e$, local positive port energy
+$K\sum_e(x_u-x_v-s_e)^2$ selects precisely the legal
+order ideals. Reversible local event/slack flips provide
+autonomous constrained evolution. An $r$ by $c$ grid
+has $\binom{r+c}{r}$ legal clocks, connecting Pascal to
+event eligibility rather than merely capacity.
+For a 2-by-3 grid full simulation in 16,384 states with
+wrong flips, at $K/g=16$ the conditional gate fidelity
+is 0.999999104 and maximum defect density 0.0006265;
+the all-time rigorous bound is 0.0669643.
+The partial order and initial clock remain supplied.
+\C{L1693}
+
+The slack gradient of a nonconstant legal clock uniquely
+determines all event bits on a connected graph; the
+all-zero and all-one configurations have the same zero
+slack. One anchor bit and spanning-tree slacks suffice to
+recover the entire clock. Classical legal-record Hamming
+distance for a symmetric-difference vertex set $S$ is
+$|S|+|\partial S|$, giving distance three on the tested
+connected two-dimensional grids. This protects classical
+clock labels against one error, not an arbitrary coherent
+clock against quantum erasure. Furthermore the support of measured edge-imbalance syndromes alone identifies a single slipped event or slack bit: a vertex flip changes all its incident edges and a slack flip changes a singleton. All 4,413 such injected faults were identified and restored. \C{L1694}
+
+\paragraph{Parallel reconciliation and limits.}
+The incoming exchange-volume packet relates each forward
+three-dimensional bistellar move to one independent
+framework stress and one independent binary record. It
+carefully distinguishes capacity, signed activity and
+physical volume. Its curvature-limited scheduler and
+nonlinear conformal response are separate supplied models.
+We preserve it. The new arithmetic, exchange and symmetry
+reduced gravity results do not yet select a single
+primitive physical Hamiltonian, a fully local quantum
+clock, the observed constants or a complete TOE.

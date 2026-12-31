@@ -11702,5 +11702,166 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/photon_binding.py",
   "kill": "failed split-history intertwiner"
+ },
+ {
+  "id": "L1673",
+  "claim": "The actual eight toroidal tags are the branch points of the characteristic-seven Klein-quartic reduction model, giving its Jacobian two-torsion Klein pairing and the prior extended Reed--Solomon code.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/winding.py",
+  "kill": "failed branch label or pairing"
+ },
+ {
+  "id": "L1674",
+  "claim": "The reduced Jacobian over F7 has 512 elements and its doubled subgroup and quadratic-twist counterpart reproduce complementary Fano point and line spaces.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/winding.py",
+  "kill": "failed divisor or pairing calculation"
+ },
+ {
+  "id": "L1675",
+  "claim": "The PGL torus action lifts to a nonsplit 672-element central extension over F49, with involution trivial on two-torsion but not higher torsion.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/winding.py",
+  "kill": "a contrary lift relation"
+ },
+ {
+  "id": "L1676",
+  "claim": "The 28 neutral Heawood hexagonal shifts are the exterior points of the conic of eight winding directions; complement optical paths and all root spans verified.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/winding.py",
+  "kill": "a failed conic or path incidence"
+ },
+ {
+  "id": "L1677",
+  "claim": "A local mobile token with harmonic vertex charge conserves all five total bicycle charges; sixth-order neutral band is verified on 4802 states.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/winding.py",
+  "kill": "a failed local conservation or band test"
+ },
+ {
+  "id": "L1678",
+  "claim": "Complementary quartic tensors of the eight actual winding tags have affine dimension six and no fixed origin under unit translation.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/klein.py",
+  "kill": "a consistent invariant lift"
+ },
+ {
+  "id": "L1679",
+  "claim": "All 21 harmonic tensor points are literal edge midpoints, with matrix difference rank three exactly on 63 Heawood adjacency/incidence pairs.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/klein.py",
+  "kill": "a contrary rank or midpoint"
+ },
+ {
+  "id": "L1680",
+  "claim": "Factorization tensor evaluation gives [35,7,14] over F7 and punctures [21,6,12] and [14,7,6]; negative Gram has nonsquare rank-five determinant class.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/klein.py",
+  "kill": "a contrary word weight or Gram"
+ },
+ {
+  "id": "L1681",
+  "claim": "Exact CSS septit codes [[41,27,3]], [[42,28,3]], [[49,35,3]] minimally complete the specified matrix with no symmetry, cyclic symmetry, and full PGL signed-coordinate symmetry, respectively.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/klein.py",
+  "kill": "a shorter compatible completion or weight-two logical"
+ },
+ {
+  "id": "L1682",
+  "claim": "All 35 split Klein charts switch via actual optical pair labels to elliptic Hermitian charts; full incidence and concurrency correspondences checked.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/twistor.py",
+  "kill": "failed incidence under the explicit map"
+ },
+ {
+  "id": "L1683",
+  "claim": "Split and elliptic unsigned null Hamiltonians have gauge-equivalent pi/4 ticks despite distinct null geometry; exact uniform mixing fails for equal null hopping over q>=3.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/twistor.py",
+  "kill": "a contrary stroboscopic or amplitude identity"
+ },
+ {
+  "id": "L1684",
+  "claim": "A coherent parity-controlled ternary phase gives the binary order-three non-Clifford rotation; the native 49 axes generate dense SU(8), with offline adaptive injection.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/optical.py",
+  "kill": "failed group closure or injection"
+ },
+ {
+  "id": "L1685",
+  "claim": "The recursive marker exposes data during intermediate shifts; joint transported checks repair the enumerated two-fault events but an undetected triple-Z witness remains.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/optical.py",
+  "kill": "a contrary fault census"
+ },
+ {
+  "id": "L1686",
+  "claim": "Center-neutral three-constituent gauge hopping has positive uniformly bounded third-order coefficient and an isolated cubic band; Pauli blocking causes second-order repulsion.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/matter.py",
+  "kill": "a violated resolvent or band control"
+ },
+ {
+  "id": "L1687",
+  "claim": "Affine encoded fermionic collision leakage Gram is 16(I+SWAP); pseudospin sectors revive the exact effective order-three partial exchange.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/matter.py",
+  "kill": "failed collision or revival identity"
+ },
+ {
+  "id": "L1688",
+  "claim": "Exact finite-coupling static pulse cannot implement the specified order-three revival, but weak elementary hopping approximates it with worst-case fidelity 0.999902 in the tested control.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/matter.py",
+  "kill": "a consistent spectrum or contrary fidelity"
+ },
+ {
+  "id": "L1689",
+  "claim": "Fixed winding bundle arbitrary tangent extension is obstructed by the center; moving covering groupoid restores exact spatial gauge action.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/gravity.py",
+  "kill": "a failed center or groupoid identity"
+ },
+ {
+  "id": "L1690",
+  "claim": "The supplied nonlinear T2 Einstein reduction closes canonical brackets; areal lapse uses surviving global winding flux and reciprocal cosmological shift.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/gravity.py",
+  "kill": "a bracket or Ricci mismatch"
+ },
+ {
+  "id": "L1691",
+  "claim": "Moving-cover momentum without normal energy violates on-shell closure; positive scalar winding energy supplies reciprocal stress and lapse response.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/gravity.py",
+  "kill": "a contrary normal bracket or Ricci identity"
+ },
+ {
+  "id": "L1692",
+  "claim": "Combined collective full-glue and branch-clock noiseless subsystem capacity equals maximal binomial times two Specht multiplicities, asymptotically five to the n divided by n to the fourth.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/charge.py",
+  "kill": "a contrary representation multiplicity"
+ },
+ {
+  "id": "L1693",
+  "claim": "Positive local port slack costs select event order ideals and support reversible partial-order clocks with Pascal counts; 16384-state noisy comparator verified.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/charge.py",
+  "kill": "failed eligibility or fidelity"
+ },
+ {
+  "id": "L1694",
+  "claim": "Connected slack-gradient record determines nonconstant event bits with one anchor; legal binary record distance is size plus edge boundary of the difference set. Local edge imbalance support identifies all 4413 tested single record-bit errors.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/charge.py",
+  "kill": "a failed recovery or distance"
+ },
+ {
+  "id": "L1695",
+  "claim": "Three native optical contexts suffice for full quartic-only coherent controllability: 504 triples and no pairs generate all 63 Pauli directions.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/klein_arithmetic_and_exchange_20261231/context_min.py",
+  "kill": "a contrary Lie closure census"
  }
 ]

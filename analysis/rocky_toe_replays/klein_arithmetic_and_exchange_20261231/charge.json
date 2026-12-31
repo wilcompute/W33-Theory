@@ -1,0 +1,331 @@
+{
+  "capacity": [
+    {
+      "color_count": 2,
+      "color_partition": [
+        2,
+        0,
+        0
+      ],
+      "irrep_dimension": 12,
+      "max_multiplicity": 3,
+      "n": 3,
+      "overhead": 5.380821783940931,
+      "protected_qubits": 1.584962500721156,
+      "sectors": 9,
+      "weak_partition": [
+        1,
+        0
+      ]
+    },
+    {
+      "color_count": 3,
+      "color_partition": [
+        2,
+        1,
+        0
+      ],
+      "irrep_dimension": 16,
+      "max_multiplicity": 8,
+      "n": 4,
+      "overhead": 6.287712379549449,
+      "protected_qubits": 3.0,
+      "sectors": 16,
+      "weak_partition": [
+        1,
+        0
+      ]
+    },
+    {
+      "color_count": 4,
+      "color_partition": [
+        3,
+        1,
+        0
+      ],
+      "irrep_dimension": 30,
+      "max_multiplicity": 210,
+      "n": 7,
+      "overhead": 8.539251146545414,
+      "protected_qubits": 7.714245517666122,
+      "sectors": 56,
+      "weak_partition": [
+        2,
+        1
+      ]
+    },
+    {
+      "color_count": 7,
+      "color_partition": [
+        4,
+        2,
+        1
+      ],
+      "irrep_dimension": 30,
+      "max_multiplicity": 138600,
+      "n": 12,
+      "overhead": 10.78256940673641,
+      "protected_qubits": 17.080567731911938,
+      "sectors": 249,
+      "weak_partition": [
+        3,
+        2
+      ]
+    },
+    {
+      "color_count": 12,
+      "color_partition": [
+        6,
+        4,
+        2
+      ],
+      "irrep_dimension": 81,
+      "max_multiplicity": 9428098680,
+      "n": 20,
+      "overhead": 13.304242185003027,
+      "protected_qubits": 33.134319712744215,
+      "sectors": 1232,
+      "weak_partition": [
+        5,
+        3
+      ]
+    },
+    {
+      "color_count": 24,
+      "color_partition": [
+        11,
+        8,
+        5
+      ],
+      "irrep_dimension": 320,
+      "max_multiplicity": 67005774642115685376000,
+      "n": 40,
+      "overhead": 17.05042027376713,
+      "protected_qubits": 75.82670352172735,
+      "sectors": 13552,
+      "weak_partition": [
+        10,
+        6
+      ]
+    },
+    {
+      "color_count": 48,
+      "color_partition": [
+        20,
+        16,
+        12
+      ],
+      "irrep_dimension": 625,
+      "max_multiplicity": 44051701786633634278356183488357177301505500000000,
+      "n": 80,
+      "overhead": 20.840573187703882,
+      "protected_qubits": 164.91367440328509,
+      "sectors": 176792,
+      "weak_partition": [
+        18,
+        14
+      ]
+    }
+  ],
+  "glue_embedding": {
+    "clock_charge": -1,
+    "full_multiplicity": 3,
+    "gauge_dimension": 6,
+    "glue_checks": 20,
+    "glue_residual": 2.221817818891996e-16,
+    "isometry_rank": 12,
+    "physical_dimension": 125,
+    "standard_logical_dimension": 2,
+    "swap_anticommutator_residual": 8.881784197001252e-16
+  },
+  "ordered_port_clocks": [
+    {
+      "K": 2.0,
+      "cells": 4,
+      "clock_space": 256,
+      "cols": 2,
+      "conditioned_entanglement_fidelity": 0.9974560114792757,
+      "edges": 4,
+      "endpoint_peak": 0.7564908508436309,
+      "eps": 0.25,
+      "history_residual": 2.9976021664879227e-15,
+      "ideal_peak_probability": 0.9728713008410365,
+      "ideal_peak_time": 2.975,
+      "legal_edge_checks": 12,
+      "logical_success_min": 0.7542614509293651,
+      "max_defect_density": 0.06611655972880287,
+      "max_logical_input_leak": 0.16823624737826667,
+      "norm_residual": 2.353672812205332e-14,
+      "physical_clocks": 6,
+      "port_identity_checks": 1024,
+      "rigorous_density_bound": 0.625,
+      "rows": 2
+    },
+    {
+      "K": 8.0,
+      "cells": 4,
+      "clock_space": 256,
+      "cols": 2,
+      "conditioned_entanglement_fidelity": 0.9999964304307284,
+      "edges": 4,
+      "endpoint_peak": 0.9632615279840355,
+      "eps": 0.25,
+      "history_residual": 2.9976021664879227e-15,
+      "ideal_peak_probability": 0.9728713008410365,
+      "ideal_peak_time": 2.975,
+      "legal_edge_checks": 12,
+      "logical_success_min": 0.9622760318666247,
+      "max_defect_density": 0.003020629312932289,
+      "max_logical_input_leak": 0.009170633317578503,
+      "norm_residual": 1.1668443988810395e-13,
+      "physical_clocks": 6,
+      "port_identity_checks": 1024,
+      "rigorous_density_bound": 0.15625,
+      "rows": 2
+    },
+    {
+      "K": 32.0,
+      "cells": 4,
+      "clock_space": 256,
+      "cols": 2,
+      "conditioned_entanglement_fidelity": 0.9999999649813789,
+      "edges": 4,
+      "endpoint_peak": 0.9717939169484147,
+      "eps": 0.25,
+      "history_residual": 2.9976021664879227e-15,
+      "ideal_peak_probability": 0.9728713008410365,
+      "ideal_peak_time": 2.975,
+      "legal_edge_checks": 12,
+      "logical_success_min": 0.9715449459411212,
+      "max_defect_density": 0.0001918812432493502,
+      "max_logical_input_leak": 0.0005996486138418559,
+      "norm_residual": 1.3433698597964394e-13,
+      "physical_clocks": 6,
+      "port_identity_checks": 1024,
+      "rigorous_density_bound": 0.0390625,
+      "rows": 2
+    },
+    {
+      "K": 8.0,
+      "cells": 6,
+      "clock_space": 8192,
+      "cols": 3,
+      "conditioned_entanglement_fidelity": 0.9999862109350048,
+      "edges": 7,
+      "endpoint_peak": 0.8753428428023595,
+      "eps": 0.25,
+      "history_residual": 4.440892098500626e-15,
+      "ideal_peak_probability": 0.8875524380401432,
+      "ideal_peak_time": 3.63,
+      "legal_edge_checks": 24,
+      "logical_success_min": 0.8753140630711439,
+      "max_defect_density": 0.0024476882035761706,
+      "max_logical_input_leak": 0.013871209827205267,
+      "norm_residual": 2.660094367001875e-13,
+      "physical_clocks": 10,
+      "port_identity_checks": 57344,
+      "rigorous_density_bound": 0.13392857142857142,
+      "rows": 2
+    },
+    {
+      "K": 16.0,
+      "cells": 6,
+      "clock_space": 8192,
+      "cols": 3,
+      "conditioned_entanglement_fidelity": 0.9999991037798222,
+      "edges": 7,
+      "endpoint_peak": 0.8846847196631608,
+      "eps": 0.25,
+      "history_residual": 4.440892098500626e-15,
+      "ideal_peak_probability": 0.8875524380401432,
+      "ideal_peak_time": 3.63,
+      "legal_edge_checks": 24,
+      "logical_success_min": 0.8846742132511308,
+      "max_defect_density": 0.0006264550024000019,
+      "max_logical_input_leak": 0.003129128960011164,
+      "norm_residual": 1.4632739464559563e-13,
+      "physical_clocks": 10,
+      "port_identity_checks": 57344,
+      "rigorous_density_bound": 0.06696428571428571,
+      "rows": 2
+    }
+  ],
+  "pascal_clock_census": [
+    {
+      "anchor_tree_tests": 5,
+      "c": 5,
+      "correctable_flagged_erasures": 1,
+      "directed_edges": 10,
+      "distinct_slack_only_records": 5,
+      "ideals": 6,
+      "minimum_classical_record_distance": 2,
+      "r": 1,
+      "record_pair_checks": 15,
+      "single_fault_syndrome_checks": 0
+    },
+    {
+      "anchor_tree_tests": 4,
+      "c": 2,
+      "correctable_flagged_erasures": 2,
+      "directed_edges": 12,
+      "distinct_slack_only_records": 5,
+      "ideals": 6,
+      "minimum_classical_record_distance": 3,
+      "r": 2,
+      "record_pair_checks": 15,
+      "single_fault_syndrome_checks": 48
+    },
+    {
+      "anchor_tree_tests": 6,
+      "c": 3,
+      "correctable_flagged_erasures": 2,
+      "directed_edges": 24,
+      "distinct_slack_only_records": 9,
+      "ideals": 10,
+      "minimum_classical_record_distance": 3,
+      "r": 2,
+      "record_pair_checks": 45,
+      "single_fault_syndrome_checks": 130
+    },
+    {
+      "anchor_tree_tests": 9,
+      "c": 3,
+      "correctable_flagged_erasures": 2,
+      "directed_edges": 60,
+      "distinct_slack_only_records": 19,
+      "ideals": 20,
+      "minimum_classical_record_distance": 3,
+      "r": 3,
+      "record_pair_checks": 190,
+      "single_fault_syndrome_checks": 420
+    },
+    {
+      "anchor_tree_tests": 12,
+      "c": 4,
+      "correctable_flagged_erasures": 2,
+      "directed_edges": 120,
+      "distinct_slack_only_records": 34,
+      "ideals": 35,
+      "minimum_classical_record_distance": 3,
+      "r": 3,
+      "record_pair_checks": 595,
+      "single_fault_syndrome_checks": 1015
+    },
+    {
+      "anchor_tree_tests": 16,
+      "c": 4,
+      "correctable_flagged_erasures": 2,
+      "directed_edges": 280,
+      "distinct_slack_only_records": 69,
+      "ideals": 70,
+      "minimum_classical_record_distance": 3,
+      "r": 4,
+      "record_pair_checks": 2415,
+      "single_fault_syndrome_checks": 2800
+    }
+  ],
+  "unregulated_clock": {
+    "conditional_scalar_identity_residual": 2.55351295663786e-15,
+    "desired_gate_fidelity": 0.24999999999999967
+  }
+}

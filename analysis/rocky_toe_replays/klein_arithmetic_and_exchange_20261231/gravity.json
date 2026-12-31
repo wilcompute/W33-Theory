@@ -1,0 +1,612 @@
+{
+  "cover": [
+    {
+      "changed_fibres_trials": 12,
+      "cosine_offcentral_HS_norm": 2.1213203435596424,
+      "finite_product_entries": 2700,
+      "fixed_cover_fail_residual": 1.1203732040463206,
+      "moving_cover_residual": 7.993605777301127e-15,
+      "n": 3,
+      "smooth_points": 39
+    },
+    {
+      "changed_fibres_trials": 12,
+      "cosine_offcentral_HS_norm": 4.949747468305833,
+      "finite_product_entries": 14700,
+      "fixed_cover_fail_residual": 1.9311991723988444,
+      "moving_cover_residual": 3.197442310920451e-14,
+      "n": 7,
+      "smooth_points": 91
+    },
+    {
+      "changed_fibres_trials": 12,
+      "cosine_offcentral_HS_norm": 8.48528137423857,
+      "finite_product_entries": 43200,
+      "fixed_cover_fail_residual": 1.999698060092584,
+      "moving_cover_residual": 4.263256414560601e-14,
+      "n": 12,
+      "smooth_points": 156
+    }
+  ],
+  "evolution": [
+    {
+      "Lambda": 0.0,
+      "c_initial": 0.9,
+      "cases": [
+        {
+          "Pi_full_equation_max": 8.503804214618493e-15,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 4.912791094074942e-20,
+          "momentum_constraint_max": 2.677979366039196e-16,
+          "proper_lapse_range": [
+            1.189240829677709,
+            1.194960694768712
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.0
+        },
+        {
+          "Pi_full_equation_max": 3.5421145183622826e-13,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 6.515377430280078e-17,
+          "momentum_constraint_max": 5.009707926273421e-14,
+          "proper_lapse_range": [
+            1.1766444491802086,
+            1.1831118665432048
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.0471428571428572
+        },
+        {
+          "Pi_full_equation_max": 3.903821710338207e-14,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 1.5646392601681436e-17,
+          "momentum_constraint_max": 2.2861487009029346e-15,
+          "proper_lapse_range": [
+            1.164417485395593,
+            1.1732556003270305
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.0942857142857143
+        },
+        {
+          "Pi_full_equation_max": 1.094402346524248e-12,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 3.0186898987427657e-16,
+          "momentum_constraint_max": 1.6302237337839642e-13,
+          "proper_lapse_range": [
+            1.1530541185254968,
+            1.1651642300428244
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.1414285714285715
+        },
+        {
+          "Pi_full_equation_max": 2.1254872861753427e-12,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 2.795208725939191e-16,
+          "momentum_constraint_max": 2.665472009777403e-13,
+          "proper_lapse_range": [
+            1.142566801421324,
+            1.1574594219448486
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.1885714285714286
+        },
+        {
+          "Pi_full_equation_max": 6.245559625028818e-13,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 3.7174581989096733e-17,
+          "momentum_constraint_max": 7.79966369268692e-14,
+          "proper_lapse_range": [
+            1.1329531276170952,
+            1.1499866306405002
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.2357142857142858
+        },
+        {
+          "Pi_full_equation_max": 7.353610775862052e-12,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 2.61374038731943e-16,
+          "momentum_constraint_max": 9.892520830279139e-13,
+          "proper_lapse_range": [
+            1.124190701033549,
+            1.1426243969074596
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.282857142857143
+        },
+        {
+          "Pi_full_equation_max": 2.8110846983508964e-13,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 3.6686691011478256e-17,
+          "momentum_constraint_max": 2.8668040163992714e-14,
+          "proper_lapse_range": [
+            1.1162343846774165,
+            1.1352889625489508
+          ],
+          "shift_derivative_max": 0.0,
+          "t": 1.33
+        }
+      ],
+      "n": 64,
+      "ricci_component_max": [
+        [
+          9.576383661752397e-09,
+          3.124504474594225e-11,
+          0.0,
+          0.0
+        ],
+        [
+          4.547596414022914e-11,
+          4.099085588321616e-09,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.464575542069028e-09,
+          1.7836030968138017e-09
+        ],
+        [
+          0.0,
+          0.0,
+          1.7836030916096313e-09,
+          8.08754321846017e-09
+        ]
+      ],
+      "ricci_max_residual": 9.576383661752397e-09
+    },
+    {
+      "Lambda": 0.15,
+      "c_initial": 0.9,
+      "cases": [
+        {
+          "Pi_full_equation_max": 8.520961713998076e-15,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 4.912791094074942e-20,
+          "momentum_constraint_max": 2.677979366039196e-16,
+          "proper_lapse_range": [
+            1.189240829677709,
+            1.194960694768712
+          ],
+          "shift_derivative_max": 0.002350156863780089,
+          "t": 1.0
+        },
+        {
+          "Pi_full_equation_max": 1.6217582832211974e-12,
+          "clock_flux": 0.9183167272097087,
+          "global_momentum_abs": 3.837398064240882e-17,
+          "momentum_constraint_max": 2.1010884004857289e-13,
+          "proper_lapse_range": [
+            1.164891119118566,
+            1.1711536303954235
+          ],
+          "shift_derivative_max": 0.0023532690239244417,
+          "t": 1.0471428571428572
+        },
+        {
+          "Pi_full_equation_max": 1.5860923685551143e-13,
+          "clock_flux": 0.9371109578398299,
+          "global_momentum_abs": 4.336808689942018e-19,
+          "momentum_constraint_max": 2.0190446536894058e-14,
+          "proper_lapse_range": [
+            1.1412021904490386,
+            1.149390342643716
+          ],
+          "shift_derivative_max": 0.003235828083004105,
+          "t": 1.0942857142857143
+        },
+        {
+          "Pi_full_equation_max": 6.812744812734195e-13,
+          "clock_flux": 0.9563764094479226,
+          "global_momentum_abs": 1.904875454421251e-16,
+          "momentum_constraint_max": 8.136373519374018e-14,
+          "proper_lapse_range": [
+            1.118628854237246,
+            1.1294323284958685
+          ],
+          "shift_derivative_max": 0.004326050207764551,
+          "t": 1.1414285714285715
+        },
+        {
+          "Pi_full_equation_max": 9.640621634332547e-13,
+          "clock_flux": 0.9761069385948525,
+          "global_momentum_abs": 5.1384406712234876e-17,
+          "momentum_constraint_max": 1.35978034387918e-13,
+          "proper_lapse_range": [
+            1.0971336575431212,
+            1.109963458292405
+          ],
+          "shift_derivative_max": 0.005522729436051902,
+          "t": 1.1885714285714286
+        },
+        {
+          "Pi_full_equation_max": 3.9133973839255987e-13,
+          "clock_flux": 0.9962963980355153,
+          "global_momentum_abs": 5.194683658921173e-17,
+          "momentum_constraint_max": 5.582340145693365e-14,
+          "proper_lapse_range": [
+            1.0766622547361888,
+            1.0908916496499053
+          ],
+          "shift_derivative_max": 0.006471788096084852,
+          "t": 1.2357142857142858
+        },
+        {
+          "Pi_full_equation_max": 1.142193978287409e-13,
+          "clock_flux": 1.0169385481051787,
+          "global_momentum_abs": 6.776263578034403e-18,
+          "momentum_constraint_max": 1.2198575483068907e-14,
+          "proper_lapse_range": [
+            1.0571465246611247,
+            1.0721599233263466
+          ],
+          "shift_derivative_max": 0.007155861390729078,
+          "t": 1.282857142857143
+        },
+        {
+          "Pi_full_equation_max": 1.2078185673836117e-13,
+          "clock_flux": 1.0380270161000311,
+          "global_momentum_abs": 6.207057437479513e-18,
+          "momentum_constraint_max": 1.240327285323417e-14,
+          "proper_lapse_range": [
+            1.0385087201485121,
+            1.053740682668649
+          ],
+          "shift_derivative_max": 0.0075776181711225184,
+          "t": 1.33
+        }
+      ],
+      "n": 64,
+      "ricci_component_max": [
+        [
+          8.572208402314596e-09,
+          3.543632227931415e-11,
+          0.0,
+          0.0
+        ],
+        [
+          2.8743010575815742e-11,
+          4.46787008019818e-09,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.25305549059496e-09,
+          9.119955693415172e-10
+        ],
+        [
+          0.0,
+          0.0,
+          9.119955693415172e-10,
+          5.597621560715638e-09
+        ]
+      ],
+      "ricci_max_residual": 8.572208402314596e-09
+    },
+    {
+      "Lambda": 0.15,
+      "c_initial": 0.9,
+      "cases": [
+        {
+          "Pi_full_equation_max": 3.6193270602780103e-14,
+          "clock_flux": 0.9,
+          "global_momentum_abs": 1.3552527156068805e-20,
+          "momentum_constraint_max": 7.105861038469996e-16,
+          "proper_lapse_range": [
+            1.189240829677709,
+            1.1950078525298948
+          ],
+          "shift_derivative_max": 0.0023839685335767338,
+          "t": 1.0
+        },
+        {
+          "Pi_full_equation_max": 2.000843934979457e-12,
+          "clock_flux": 0.9183167272097086,
+          "global_momentum_abs": 3.857049228617182e-17,
+          "momentum_constraint_max": 2.167953316867255e-13,
+          "proper_lapse_range": [
+            1.1648911191185665,
+            1.171153630395424
+          ],
+          "shift_derivative_max": 0.0023532690239242,
+          "t": 1.0471428571428572
+        },
+        {
+          "Pi_full_equation_max": 3.3191505099949836e-13,
+          "clock_flux": 0.9371109578398298,
+          "global_momentum_abs": 1.1350241493207625e-18,
+          "momentum_constraint_max": 2.009677146919131e-14,
+          "proper_lapse_range": [
+            1.1412021904490386,
+            1.1493903426437162
+          ],
+          "shift_derivative_max": 0.003235828083004165,
+          "t": 1.0942857142857143
+        },
+        {
+          "Pi_full_equation_max": 2.2192248039232254e-12,
+          "clock_flux": 0.9563764094479225,
+          "global_momentum_abs": 1.9158868827355569e-16,
+          "momentum_constraint_max": 9.571857195744826e-14,
+          "proper_lapse_range": [
+            1.1186172517501831,
+            1.12943232849587
+          ],
+          "shift_derivative_max": 0.00432605020776548,
+          "t": 1.1414285714285715
+        },
+        {
+          "Pi_full_equation_max": 1.520894521434002e-12,
+          "clock_flux": 0.9761069385948523,
+          "global_momentum_abs": 4.916518039042861e-17,
+          "momentum_constraint_max": 1.4504022982642084e-13,
+          "proper_lapse_range": [
+            1.09711490639008,
+            1.1099634582924052
+          ],
+          "shift_derivative_max": 0.005522729436051675,
+          "t": 1.1885714285714286
+        },
+        {
+          "Pi_full_equation_max": 5.879741138414829e-13,
+          "clock_flux": 0.996296398035515,
+          "global_momentum_abs": 5.2062033070038316e-17,
+          "momentum_constraint_max": 5.916794831861694e-14,
+          "proper_lapse_range": [
+            1.076642848980932,
+            1.0908916496499053
+          ],
+          "shift_derivative_max": 0.006471788096084632,
+          "t": 1.2357142857142858
+        },
+        {
+          "Pi_full_equation_max": 3.0189392652424374e-13,
+          "clock_flux": 1.0169385481051785,
+          "global_momentum_abs": 1.1607739509172932e-17,
+          "momentum_constraint_max": 1.4606371667724716e-14,
+          "proper_lapse_range": [
+            1.0571335034638454,
+            1.0721599233263468
+          ],
+          "shift_derivative_max": 0.00715586139072908,
+          "t": 1.282857142857143
+        },
+        {
+          "Pi_full_equation_max": 2.19973345094715e-13,
+          "clock_flux": 1.038027016100031,
+          "global_momentum_abs": 1.0699720189716322e-17,
+          "momentum_constraint_max": 1.5189238755652923e-14,
+          "proper_lapse_range": [
+            1.038508642996056,
+            1.0537406826686493
+          ],
+          "shift_derivative_max": 0.00757761817112236,
+          "t": 1.33
+        }
+      ],
+      "n": 128,
+      "ricci_component_max": [
+        [
+          8.149558412709978e-09,
+          4.6909254258764577e-11,
+          0.0,
+          0.0
+        ],
+        [
+          7.365969292849606e-11,
+          6.185580540829516e-09,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          6.272235814064331e-09,
+          7.294800787732703e-10
+        ],
+        [
+          0.0,
+          0.0,
+          7.294800805079937e-10,
+          8.291182823638721e-09
+        ]
+      ],
+      "ricci_max_residual": 8.291182823638721e-09
+    },
+    {
+      "Lambda": -0.08,
+      "c_initial": 1.4,
+      "cases": [
+        {
+          "Pi_full_equation_max": 5.474787290182803e-15,
+          "clock_flux": 1.4,
+          "global_momentum_abs": 4.912791094074942e-20,
+          "momentum_constraint_max": 3.8369914884262e-16,
+          "proper_lapse_range": [
+            0.7650706338609123,
+            0.7674341557428482
+          ],
+          "shift_derivative_max": 0.0003327608328686227,
+          "t": 1.0
+        },
+        {
+          "Pi_full_equation_max": 8.603534551454572e-14,
+          "clock_flux": 1.3937258683934064,
+          "global_momentum_abs": 9.385125055577648e-18,
+          "momentum_constraint_max": 2.6032127842245956e-14,
+          "proper_lapse_range": [
+            0.7583461164733193,
+            0.7608513494098705
+          ],
+          "shift_derivative_max": 0.00033764688600844775,
+          "t": 1.0471428571428572
+        },
+        {
+          "Pi_full_equation_max": 1.860768483741282e-13,
+          "clock_flux": 1.387299888918237,
+          "global_momentum_abs": 5.612101495328092e-17,
+          "momentum_constraint_max": 6.005482569571008e-14,
+          "proper_lapse_range": [
+            0.751932497431364,
+            0.7547718561912519
+          ],
+          "shift_derivative_max": 0.00040997819937185916,
+          "t": 1.0942857142857143
+        },
+        {
+          "Pi_full_equation_max": 6.095926714799749e-14,
+          "clock_flux": 1.3807242938816613,
+          "global_momentum_abs": 1.2536087619363645e-17,
+          "momentum_constraint_max": 1.8143472835241425e-14,
+          "proper_lapse_range": [
+            0.7459936545633638,
+            0.7496672028564709
+          ],
+          "shift_derivative_max": 0.0005258047927680977,
+          "t": 1.1414285714285715
+        },
+        {
+          "Pi_full_equation_max": 7.546047120499111e-14,
+          "clock_flux": 1.3740011052904797,
+          "global_momentum_abs": 9.135080929548178e-17,
+          "momentum_constraint_max": 2.8847367203321816e-14,
+          "proper_lapse_range": [
+            0.7405028597589725,
+            0.7451642163189224
+          ],
+          "shift_derivative_max": 0.0006728164198485325,
+          "t": 1.1885714285714286
+        },
+        {
+          "Pi_full_equation_max": 6.060429935672573e-14,
+          "clock_flux": 1.3671321649041928,
+          "global_momentum_abs": 1.6534083130403943e-17,
+          "momentum_constraint_max": 1.5057399771478686e-14,
+          "proper_lapse_range": [
+            0.7354375806563609,
+            0.741038042927883
+          ],
+          "shift_derivative_max": 0.000873526918661789,
+          "t": 1.2357142857142858
+        },
+        {
+          "Pi_full_equation_max": 1.403981098047069e-13,
+          "clock_flux": 1.360119161621517,
+          "global_momentum_abs": 1.0890133196259089e-16,
+          "momentum_constraint_max": 3.919781166317193e-14,
+          "proper_lapse_range": [
+            0.7307783873696707,
+            0.7372449651239399
+          ],
+          "shift_derivative_max": 0.001075052436692472,
+          "t": 1.282857142857143
+        },
+        {
+          "Pi_full_equation_max": 4.088396288182139e-14,
+          "clock_flux": 1.3529636562235783,
+          "global_momentum_abs": 1.6168164897190085e-17,
+          "momentum_constraint_max": 9.010153734223536e-15,
+          "proper_lapse_range": [
+            0.7265080041117093,
+            0.7337453311999581
+          ],
+          "shift_derivative_max": 0.0012724650385678115,
+          "t": 1.33
+        }
+      ],
+      "n": 64,
+      "ricci_component_max": [
+        [
+          8.074014314985237e-09,
+          2.14756580574349e-11,
+          0.0,
+          0.0
+        ],
+        [
+          2.5157028370192958e-11,
+          1.4834931373608473e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.6306330785642587e-08,
+          6.0055773873878004e-09
+        ],
+        [
+          0.0,
+          0.0,
+          6.005577361366948e-09,
+          1.352431638901308e-08
+        ]
+      ],
+      "ricci_max_residual": 1.6306330785642587e-08
+    }
+  ],
+  "symbolic": {
+    "hamiltonian_density_weight": 1,
+    "metric_structure": "exp(-2 l)",
+    "momentum_density_weight": 2,
+    "normal_bracket_residual": "0",
+    "normal_total_derivative": "d_x(p exp(-2l)(N M'-M N'))",
+    "shape_fields": 3
+  },
+  "winding_backreaction": {
+    "R_ab": [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "k*n**2/2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "controls": [
+      {
+        "lapse_ratio": 1.0554976329096173,
+        "log_lapse_ratio": "35/648",
+        "n": 3,
+        "scalar_Rxx": "9/40"
+      },
+      {
+        "lapse_ratio": 1.3418740951909045,
+        "log_lapse_ratio": "1715/5832",
+        "n": 7,
+        "scalar_Rxx": "49/40"
+      },
+      {
+        "lapse_ratio": 2.373100981391821,
+        "log_lapse_ratio": "70/81",
+        "n": 12,
+        "scalar_Rxx": "18/5"
+      }
+    ],
+    "gauge_witness_H_M_zero": true,
+    "missing_normal_bracket": "-pi*n",
+    "positive_winding_energy_integral_floor": "2*pi*k*T*n**2/4"
+  }
+}
