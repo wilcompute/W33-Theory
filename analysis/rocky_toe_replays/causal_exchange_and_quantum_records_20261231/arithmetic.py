@@ -161,9 +161,9 @@ def branch_cert():
 def bounds():
     # Finite mediator bound, g/Delta <= 1/120.
     eps=Q(1,120);r=18*eps;e=80*eps**2
-    err=68*(e+r*r)/(1-r*r)
-    gap=Q(9,2)-2*err
-    assert err<2 and gap>Q(1,2)
+    mediator_err=68*(e+r*r)/(1-r*r)
+    gap=Q(9,2)-2*mediator_err
+    assert mediator_err<2 and gap>Q(1,2)
     # Z4 anomaly arithmetic in Spin×_{Z2} Z4 with odd charge1.
     # Full 27 uniform charge1 is not an anomaly-free independent Z4.
     z4={str(n):n%16 for n in (15,16,27)}
@@ -230,7 +230,7 @@ def bounds():
     fesh=v*v/(9*J-2*v)
     assert fesh<t/2
     t40=Q(1,10000);v40=32*120*t40
-    return dict(mediator_g_over_Delta_max=str(eps),mediator_error_in_g2_over_Delta=str(err),
+    return dict(mediator_g_over_Delta_max=str(eps),mediator_error_in_g2_over_Delta=str(mediator_err),
         mediator_gap_lower_bound_in_g2_over_Delta=str(gap),
         independent_Z4_mod16_anomaly=z4,
         quartic_lattice_finite_gap_bound="9 J - 64 |t| #edges",

@@ -5,3 +5,5 @@ arithmetic, repair, exchange_outer. Read the Markdown reports for proofs, exact 
 references and open issues. Run `python verify.py` using NumPy, SciPy,
 SymPy and mpmath. All simulations are finite mathematical comparators, not
 an experimentally validated theory of everything.
+
+Cross-platform validation: all eight experiments agree on Windows and Linux (exact or numerical tolerance). A local variable in the arithmetic verifier had accidentally overwritten the serialized mediator error bound with a floating-point Wilson residual; the analytic bound and proof were unchanged. The field now preserves the exact rational 404/207, and the corrected arithmetic replay passes on Windows. The replay runner also closes all subprocess streams before comparison to prevent Windows cleanup errors.

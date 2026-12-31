@@ -30,8 +30,13 @@ with tempfile.TemporaryDirectory() as t:
     for n in names:
         f=(tmp/f"{n}.out").open("w");g=(tmp/f"{n}.err").open("w")
         jobs[n]=(subprocess.Popen([sys.executable,"-B",str(tmp/f"{n}.py")],cwd=tmp,env=env,stdout=f,stderr=g),f,g)
+    # Finish and close every child before comparing any output; Windows
+    # cannot remove the replay directory while a child holds its streams.
+    statuses={}
     for n,(p,f,g) in jobs.items():
-        rc=p.wait();f.close();g.close()
+        statuses[n]=p.wait();f.close();g.close()
+    for n in names:
+        rc=statuses[n]
         if rc:raise RuntimeError((n,rc,(tmp/f"{n}.err").read_text()))
         j=tmp/f"{n}.json"
         got=json.loads(j.read_text() if j.exists() else (tmp/f"{n}.out").read_text())
