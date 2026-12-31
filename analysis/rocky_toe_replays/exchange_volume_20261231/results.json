@@ -1,0 +1,379 @@
+{
+  "growth": {
+    "slope": 1.5407354558377804,
+    "initial": {
+      "diameter": 2,
+      "mean_distance": 1.2380952380952381,
+      "vertices": 21,
+      "tetra": 126,
+      "edges": 147,
+      "max_degree": 6,
+      "rms_deficit_pi": 0.3881018842339944,
+      "deficit_pi": -2.2208733351391174
+    },
+    "diamonds": 504,
+    "histories": {
+      "pinned": {
+        "1": {
+          "diameter": 2,
+          "mean_distance": 1.2768595041322315,
+          "vertices": 22,
+          "tetra": 131,
+          "edges": 153,
+          "max_degree": 7,
+          "rms_deficit_pi": 0.4084822016209744,
+          "deficit_pi": -1.9756698960573544,
+          "ticks": 3,
+          "delta_per_tick": 1.6666666666666667,
+          "residual_pi": 0.24520343908178077
+        },
+        "10": {
+          "diameter": 2,
+          "mean_distance": 1.4921956295525494,
+          "vertices": 31,
+          "tetra": 182,
+          "edges": 213,
+          "max_degree": 16,
+          "rms_deficit_pi": 0.7222354872025337,
+          "deficit_pi": -1.8745948174232012,
+          "ticks": 36,
+          "delta_per_tick": 1.5555555555555556,
+          "residual_pi": 0.34627851771594464
+        },
+        "100": {
+          "diameter": 2,
+          "mean_distance": 1.8720032784645857,
+          "vertices": 121,
+          "tetra": 695,
+          "edges": 816,
+          "max_degree": 106,
+          "rms_deficit_pi": 2.8368687144661866,
+          "deficit_pi": -1.916721967632384,
+          "ticks": 369,
+          "delta_per_tick": 1.5420054200542006,
+          "residual_pi": 0.30415136750665184
+        },
+        "1000": {
+          "diameter": 2,
+          "mean_distance": 1.9849084984186156,
+          "vertices": 1021,
+          "tetra": 5824,
+          "edges": 6845,
+          "max_degree": 1006,
+          "rms_deficit_pi": 9.598986747565975,
+          "deficit_pi": -1.987034157542439,
+          "ticks": 3698,
+          "delta_per_tick": 1.5408328826392645,
+          "residual_pi": 0.2338391775973676
+        }
+      },
+      "rotate": {
+        "1": {
+          "diameter": 2,
+          "mean_distance": 1.2768595041322315,
+          "vertices": 22,
+          "tetra": 131,
+          "edges": 153,
+          "max_degree": 7,
+          "rms_deficit_pi": 0.4084822016209744,
+          "deficit_pi": -1.9756698960573544,
+          "ticks": 3,
+          "delta_per_tick": 1.6666666666666667,
+          "residual_pi": 0.24520343908178077
+        },
+        "10": {
+          "diameter": 3,
+          "mean_distance": 1.5067637877211237,
+          "vertices": 31,
+          "tetra": 182,
+          "edges": 213,
+          "max_degree": 9,
+          "rms_deficit_pi": 0.47852250132224794,
+          "deficit_pi": -1.8745948174232012,
+          "ticks": 36,
+          "delta_per_tick": 1.5555555555555556,
+          "residual_pi": 0.34627851771594464
+        },
+        "100": {
+          "diameter": 8,
+          "mean_distance": 3.268902397377228,
+          "vertices": 121,
+          "tetra": 695,
+          "edges": 816,
+          "max_degree": 9,
+          "rms_deficit_pi": 0.5066083481178709,
+          "deficit_pi": -1.916721967632384,
+          "ticks": 369,
+          "delta_per_tick": 1.5420054200542006,
+          "residual_pi": 0.30415136750665184
+        },
+        "1000": {
+          "diameter": 56,
+          "mean_distance": 19.297602454239616,
+          "vertices": 1021,
+          "tetra": 5824,
+          "edges": 6845,
+          "max_degree": 9,
+          "rms_deficit_pi": 0.5158813049488895,
+          "deficit_pi": -1.987034157542439,
+          "ticks": 3698,
+          "delta_per_tick": 1.5408328826392645,
+          "residual_pi": 0.2338391775973676
+        }
+      },
+      "spread": {
+        "1": {
+          "diameter": 2,
+          "mean_distance": 1.2768595041322315,
+          "vertices": 22,
+          "tetra": 131,
+          "edges": 153,
+          "max_degree": 7,
+          "rms_deficit_pi": 0.4084822016209744,
+          "deficit_pi": -1.9756698960573544,
+          "ticks": 3,
+          "delta_per_tick": 1.6666666666666667,
+          "residual_pi": 0.24520343908178077
+        },
+        "10": {
+          "diameter": 3,
+          "mean_distance": 1.5150884495317378,
+          "vertices": 31,
+          "tetra": 182,
+          "edges": 213,
+          "max_degree": 9,
+          "rms_deficit_pi": 0.47852250132224794,
+          "deficit_pi": -1.8745948174232012,
+          "ticks": 36,
+          "delta_per_tick": 1.5555555555555556,
+          "residual_pi": 0.34627851771594464
+        },
+        "100": {
+          "diameter": 8,
+          "mean_distance": 3.265760535482549,
+          "vertices": 121,
+          "tetra": 695,
+          "edges": 816,
+          "max_degree": 9,
+          "rms_deficit_pi": 0.5066083481178709,
+          "deficit_pi": -1.916721967632384,
+          "ticks": 369,
+          "delta_per_tick": 1.5420054200542006,
+          "residual_pi": 0.30415136750665184
+        },
+        "1000": {
+          "diameter": 56,
+          "mean_distance": 19.297709894372918,
+          "vertices": 1021,
+          "tetra": 5824,
+          "edges": 6845,
+          "max_degree": 9,
+          "rms_deficit_pi": 0.5175308125273437,
+          "deficit_pi": -1.987034157542439,
+          "ticks": 3698,
+          "delta_per_tick": 1.5408328826392645,
+          "residual_pi": 0.2338391775973676
+        }
+      }
+    }
+  },
+  "stress": {
+    "initial": 90,
+    "dimensions": [
+      94,
+      98,
+      102,
+      106,
+      110,
+      114,
+      118,
+      122
+    ],
+    "correlation": 0.993430887476664,
+    "order_overlap": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.98665,
+        0.15909,
+        0.03493
+      ],
+      [
+        0.0,
+        0.15797,
+        0.9869,
+        0.03273
+      ],
+      [
+        0.0,
+        0.03968,
+        0.02678,
+        0.99885
+      ]
+    ]
+  },
+  "conformal": {
+    "scale_free_dimensions": [
+      73,
+      75,
+      78,
+      80,
+      83,
+      85,
+      88
+    ]
+  },
+  "winding": {
+    "periods": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 11648,
+    "edges": 6845
+  },
+  "records": {
+    "bits": 3698,
+    "edge_qubits": 6845,
+    "distinct_first_12": 4096,
+    "minimum_first_12": 4
+  },
+  "embedding": {
+    "-0.01": {
+      "14": {
+        "length": 0.6122448446128739,
+        "delta_volume": -0.0002211787657228903,
+        "deficit": -0.004337365024519535
+      },
+      "23": {
+        "length": 1.6322016733225637,
+        "delta_volume": 0.0007972630244787449,
+        "deficit": 0.010042393819578166
+      }
+    },
+    "0": {
+      "14": {
+        "length": 0.6123724356957945,
+        "delta_volume": -6.938893903907228e-17,
+        "deficit": -8.881784197001252e-16
+      },
+      "23": {
+        "length": 1.6329931618554507,
+        "delta_volume": 1.27675647831893e-15,
+        "deficit": 1.509903313490213e-14
+      }
+    },
+    "0.01": {
+      "14": {
+        "length": 0.612500000198637,
+        "delta_volume": 0.00022076443992607997,
+        "deficit": 0.004322931112426431
+      },
+      "23": {
+        "length": 1.6337893364261635,
+        "delta_volume": -0.0008068994678143704,
+        "deficit": -0.01016589324036854
+      }
+    }
+  },
+  "rate": {
+    "flat": {
+      "coefficients": [
+        1.389552443432649
+      ],
+      "chi2": 5.476118026950131,
+      "heldout": 9.557714221169707
+    },
+    "root": {
+      "coefficients": [
+        1.7988661032415219
+      ],
+      "chi2": 3.4807142344559927,
+      "heldout": 6.314846781245213
+    },
+    "curved": {
+      "coefficients": [
+        1.6258644903136918,
+        -0.06297805092501672
+      ],
+      "chi2": 1.0585531909341757,
+      "heldout": 3.1662881510745686,
+      "block_limit_z": 0.3966573777884046,
+      "forward_limit_z": 2.543675557126767,
+      "deficit_today": 0.07542200054166864,
+      "max_deficit": 0.39069923707793885,
+      "all_forward": true
+    }
+  },
+  "quantum": {
+    "matter": [
+      {
+        "n": 6,
+        "samples": 9,
+        "conditional_phase": -0.00042963321710587365,
+        "concurrence": 0.0002148166069008018
+      },
+      {
+        "n": 8,
+        "samples": 17,
+        "conditional_phase": -0.00042963050139199765,
+        "concurrence": 0.00021481524904387754
+      },
+      {
+        "n": 10,
+        "samples": 33,
+        "conditional_phase": -0.00042963032707277193,
+        "concurrence": 0.00021481516188428517
+      }
+    ],
+    "tensor": [
+      {
+        "dim": 4,
+        "steps": 32,
+        "shared_linear_entropy": 5.101824900211049e-06,
+        "additive_linear_entropy": -2.6645352591003757e-15
+      },
+      {
+        "dim": 6,
+        "steps": 64,
+        "shared_linear_entropy": 5.20613936438874e-06,
+        "additive_linear_entropy": -5.329070518200751e-15
+      },
+      {
+        "dim": 8,
+        "steps": 128,
+        "shared_linear_entropy": 5.207924687722354e-06,
+        "additive_linear_entropy": 4.440892098500626e-15
+      },
+      {
+        "dim": 10,
+        "steps": 256,
+        "shared_linear_entropy": 5.208091804487225e-06,
+        "additive_linear_entropy": -3.730349362740526e-14
+      }
+    ],
+    "max_rate_error": {
+      "1": 0.07555872649733175,
+      "10": 0.009527206961426948,
+      "100": 0.0008235796060792611,
+      "500": 0.0001265239648748917
+    }
+  }
+}
