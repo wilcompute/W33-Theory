@@ -1,0 +1,5 @@
+# Pass 13173 (Claude track)
+
+Three families: each E6 of 4+k places (k=5,6,7) has its own 27 weights in C6, disjoint (81 lines), identical to the common A2^3; phase turn (1,w,w2) of the three A2 planes fixes the 9 common mirrors and permutes the copies cyclically; bound n<=7 (other track) gives at most 3; A2^3 is the intersection of three E6. Yukawa-type meetings (three kinds) only within one copy: no mixing at this level (fair for quarks, wrong for neutrinos). The 3x12 mirrors mix carriers in equal thirds, map no matter weight to a matter weight. Second split: vacuum energy leaves one A2 whole and two 2+1 for gauge weight up to 0.5, only one split at weight 1. Repair by price (sum of loop errors)^2 forms Z2, Z3 laws from hot starts at L=6 (an L=8 run near the border did not order). Partners removed only if the way fermion acts alone, which charge forbids. Masses, 11 extras per family open.
+
+Builds on Pass 13172 and on L1957-L1959 of the other track. Scripts: toe_pass13173_{matter,mix,second,thresh,repair,break}.py; data/toe_pass13173_*.json; tests/test_toe_pass13173.py.

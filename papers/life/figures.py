@@ -293,3 +293,17 @@ q = {r["L"]: r["per_place"] for r in O("partners")["ring"]}; q.update({n: O(f"ri
 for k, c, m, l in ((2, A, "o", "5, 8, 11, 14"), (0, B, "s", "3, 6, 9, 12, 15"), (1, "0.4", "^", "7, 10, 13, 16")): z = [(n, e) for n, e in sorted(q.items()) if n % 3 == k and e > 1e-9]; ax[2].loglog(*zip(*z), m + "-", color=c, ms=5, label=l)
 ax[2].loglog([4, 16], [.19, .19 / 16], color="0.7", ls="--", lw=1); ax[2].set_xlabel("places on the ring"); ax[2].set_ylabel("lowest energy per place"); ax[2].set_xticks([3, 5, 8, 16]); ax[2].set_xticklabels(["3", "5", "8", "16"]); ax[2].minorticks_off(); ax[2].legend(frameon=False, fontsize=7.5, loc="lower left")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_sixteen.pdf")); f.savefig(os.path.join(H, "fig_sixteen.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); G = lambda n: [json.load(open(p)) for p in sorted(glob.glob(os.path.join(H, "..", "..", "data", "toe_pass13173_" + n + ".json")))]
+for st, mk, fc in (("cold", "o-", A), ("hot", "o", "none")):
+    q = {}
+    for r in G("repair_square_2_6_*_" + st + "_*"): q.setdefault(r["T"], []).append(100 * r["closed"])
+    ax[0].plot(*zip(*sorted((t, np.mean(v)) for t, v in q.items())), mk, color=A, mfc=fc, ms=7 if st == "hot" else 4, label="start with law" if st == "cold" else "start without law")
+ax[0].set_xlabel("heat"); ax[0].set_ylabel("loops closed (%)"); ax[0].legend(frameon=False, fontsize=8)
+R = G("break")[0]
+for g, c, l in ((0.1, "0.5", "way alone: 0.1"), (1.0, B, "way alone: 1"), (2.0, A, "way alone: 2")): ax[1].plot(*zip(*[(r["L"], r["per_place"]) for r in R if r["kind"] == "alone" and r["g"] == g]), "o-", color=c, ms=5, label=l)
+ax[1].set_xlabel("places on the ring"); ax[1].set_ylabel("lowest energy per place"); ax[1].set_ylim(-.1, 2.9); ax[1].legend(frameon=False, fontsize=8, loc=(.35, .3))
+h = sorted(next(r for r in G("second")[0] if r["copies"] == 3 and r["carriers"] == 0 and r["size"] == 1.0)["heights"], key=lambda v: max(v) - min(v))
+for i, v in enumerate(h):
+    for o, q in enumerate(v): ax[2].plot([i - .3, i + .3], [q + .018 * (o - 1)] * 2, color=(A, B, B)[i], lw=2.2)
+ax[2].set_xticks(range(3)); ax[2].set_xticklabels(["whole", "2+1", "2+1"]); ax[2].set_ylabel("height"); ax[2].set_xlabel("the three parts of $SU(3)^3$")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_families.pdf")); f.savefig(os.path.join(H, "fig_families.png"), dpi=110)

@@ -1419,5 +1419,26 @@
   "status": "theorem",
   "evidence": "analysis/toe_pass13172_partners.py",
   "kill": "near exchanges that disturb each other"
+ },
+ {
+  "id": "I136",
+  "claim": "Seven places give three disjoint sets of 27 matter vectors, alike to the common SU(3)xSU(3)xSU(3) and moved in a circle by a phase that this law cannot see",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_matter.py",
+  "kill": "a charge vector that belongs to two of the sets"
+ },
+ {
+  "id": "I137",
+  "claim": "The vacuum energy of three such families splits SU(3)xSU(3)xSU(3) into one whole SU(3) and two 2+1 if the carriers have at most half their simplest weight",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_thresh.py",
+  "kill": "a lower energy for another pattern"
+ },
+ {
+  "id": "I138",
+  "claim": "The square of summed errors alone forms and keeps link laws with two and three values from a hot start",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_repair.py",
+  "kill": "hot starts at these temperatures that stay without law"
  }
 ]

@@ -13935,5 +13935,54 @@
   "status": "theorem",
   "evidence": "analysis/toe_pass13172_partners.py",
   "kill": "near exchanges that disturb each other"
+ },
+ {
+  "id": "L1992",
+  "claim": "Each of the three E6 that share SU(3)xSU(3)xSU(3) in seven places has its own set of 27 matter charge vectors; the three sets are disjoint, 81 in all, and have equal products with all common mirrors",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_matter.py",
+  "kill": "a charge vector that belongs to two of the sets"
+ },
+ {
+  "id": "L1993",
+  "claim": "Among turns of the three planes by sixths of a full phase only a turn by one third and two thirds and its double, besides no turn, keep the 126 mirrors; they fix the nine common mirrors and move the three copies in a circle",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_matter.py",
+  "kill": "another turn of the planes that keeps the 126 mirrors"
+ },
+ {
+  "id": "L1994",
+  "claim": "Three matter vectors of three different kinds, as a mass needs, add up to zero only within one copy; two from one copy and one from another never do",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_mix.py",
+  "kill": "a meeting of quark, antiquark and Higgs from different copies"
+ },
+ {
+  "id": "L1995",
+  "claim": "The three sets of 12 mirrors move the carriers of each copy in equal thirds to all copies but send no matter vector to another matter vector",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_mix.py",
+  "kill": "a matter vector sent to another one by such a mirror"
+ },
+ {
+  "id": "L1996",
+  "claim": "With heights in SU(3)xSU(3)xSU(3) and three copies the vacuum energy of matter keeps one SU(3) whole and splits the two others into 2+1 as long as the carriers have at most half their simplest weight; at full weight only one splits",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_thresh.py",
+  "kill": "a lower energy for another pattern"
+ },
+ {
+  "id": "L1997",
+  "claim": "Driven only by the square of the summed loop errors, links with two and three values on a four dimensional grid of six places form a law from a hot start at middle temperatures, with 92 to 99 per cent of loops closed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_repair.py",
+  "kill": "hot starts at these temperatures that stay without law"
+ },
+ {
+  "id": "L1998",
+  "claim": "If the fermion on the way may act alone with the strength of the exchange or twice that, the lowest energy per place of rings up to 12 places settles near 0.36 and 2.3, so partners differ in mass; charge forbids this for the ways of a family",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13173_break.py",
+  "kill": "longer rings where the energy per place falls to zero"
  }
 ]
