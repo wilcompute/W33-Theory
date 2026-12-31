@@ -10113,5 +10113,117 @@
   "status": "conditional theorem",
   "evidence": "analysis/toe_pass13161_pace.py",
   "kill": "a different balance of births and dilution"
+ },
+ {
+  "id": "L1446",
+  "claim": "The stated chiral family admits the common center kernel for odd color number",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/family.py",
+  "kill": "a failed anomaly or center equation"
+ },
+ {
+  "id": "L1447",
+  "claim": "Pentad actions intertwine the six port color and weak singlet representations",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/physical.py",
+  "kill": "incorrect swap action"
+ },
+ {
+  "id": "L1448",
+  "claim": "The joint singlet code corrects one unknown port fault and has distance three",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/singlet.py",
+  "kill": "a nonscalar pair or no triple witness"
+ },
+ {
+  "id": "L1449",
+  "claim": "Physical marginals and coherent decoding pass for the six port code",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/physical.json",
+  "kill": "failed trace or recovery"
+ },
+ {
+  "id": "L1450",
+  "claim": "The one port error span has exactly 200 syndrome dimensions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/response.py",
+  "kill": "wrong Gram rank"
+ },
+ {
+  "id": "L1451",
+  "claim": "The mobile compensator gives 831 syndrome dimensions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/hypercharge.py",
+  "kill": "failed charge block identity"
+ },
+ {
+  "id": "L1452",
+  "claim": "Two port terms cannot isolate this ground space",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/certificate.py",
+  "kill": "trace row increases rank"
+ },
+ {
+  "id": "L1453",
+  "claim": "Three port terms suffice to isolate the code in the singlets",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/certificate.py",
+  "kill": "failed kernel or positive minor"
+ },
+ {
+  "id": "L1454",
+  "claim": "Two individually invisible exchanges split the flat penalty doublet at second order",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/force.py",
+  "kill": "wrong mixed compression"
+ },
+ {
+  "id": "L1455",
+  "claim": "Ancilla and reflection controls recover two encoded operations",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/gates.json",
+  "kill": "residual above tolerance"
+ },
+ {
+  "id": "L1456",
+  "claim": "The radial exchange network gives an inverse maximum kernel",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/capacity.py",
+  "kill": "incorrect terminal admittance or inverse"
+ },
+ {
+  "id": "L1457",
+  "claim": "The cubic oscillator overlap slope recovers the static coupling in the box test",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/capacity.json",
+  "kill": "failed slope estimate"
+ },
+ {
+  "id": "L1458",
+  "claim": "Integer rotor quantization gives the indicated collective wall levels under the assumptions",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/capacity.py",
+  "kill": "a different rotor shift"
+ },
+ {
+  "id": "L1459",
+  "claim": "The conformal mass adjoint predicts cloud translation work on four grids",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/cloud.json",
+  "kill": "failed derivative replay"
+ },
+ {
+  "id": "L1460",
+  "claim": "Tuned auxiliaries cancel nine flat circuit Hessian jumps exactly",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/circuit.py",
+  "kill": "a nonzero residual"
+ },
+ {
+  "id": "L1461",
+  "claim": "Even block flips isolate the three body shell term on Shor memory",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/parity.py",
+  "kill": "a surviving one or two site term"
  }
 ]
