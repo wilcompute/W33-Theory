@@ -1,0 +1,1405 @@
+{
+  "cases": [
+    {
+      "N": 101,
+      "J": 1.0,
+      "rate": 0.0,
+      "c1": 0.0,
+      "adjacent_record_helstrom": 0.0,
+      "sigma": 0.0,
+      "gamma1": 0.0,
+      "asymptotic_diffusion": null,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": 0.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 2.0,
+          "exact_infinite": 2.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 2.0,
+          "msd": 8.0,
+          "exact_infinite": 8.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0000000000000007,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 3.0,
+          "msd": 17.999999999999986,
+          "exact_infinite": 18.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0000000000000009,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 4.0,
+          "msd": 31.999999999999947,
+          "exact_infinite": 32.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.9999999999999978,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 5.0,
+          "msd": 49.99999999999984,
+          "exact_infinite": 50.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.999999999999998,
+          "edge_probability": 5.644097732906741e-60
+        },
+        {
+          "t": 6.0,
+          "msd": 71.99999999999969,
+          "exact_infinite": 72.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.9999999999999969,
+          "edge_probability": 3.492070932380611e-52
+        },
+        {
+          "t": 7.0,
+          "msd": 97.99999999999952,
+          "exact_infinite": 98.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.9999999999999969,
+          "edge_probability": 1.044095420986907e-45
+        },
+        {
+          "t": 8.0,
+          "msd": 127.99999999999929,
+          "exact_infinite": 128.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.9999999999999953,
+          "edge_probability": 3.6478733809584918e-40
+        },
+        {
+          "t": 9.0,
+          "msd": 161.99999999999898,
+          "exact_infinite": 162.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.9999999999999953,
+          "edge_probability": 2.42910382805173e-35
+        },
+        {
+          "t": 10.0,
+          "msd": 199.9999999999987,
+          "exact_infinite": 200.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.9999999999999942,
+          "edge_probability": 4.292112035058974e-31
+        }
+      ]
+    },
+    {
+      "N": 101,
+      "J": 1.0,
+      "rate": 0.25,
+      "c1": 0.0,
+      "adjacent_record_helstrom": 0.0,
+      "sigma": 0.0,
+      "gamma1": 0.25,
+      "asymptotic_diffusion": 8.0,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": 0.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.843250116569912,
+          "exact_infinite": 1.8432501165699122,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.7998463177124429,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 2.0,
+          "msd": 6.81796222160855,
+          "exact_infinite": 6.817962221608539,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.5501447312514097,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 3.0,
+          "msd": 14.231459375424944,
+          "exact_infinite": 14.23145937542494,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.37255428927735207,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 4.0,
+          "msd": 23.54428423497232,
+          "exact_infinite": 23.54428423497231,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.253540651062812,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 5.0,
+          "msd": 34.336306999052184,
+          "exact_infinite": 34.33630699905217,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.1752345584131486,
+          "edge_probability": 1.8894917543898774e-60
+        },
+        {
+          "t": 6.0,
+          "msd": 46.28033024949953,
+          "exact_infinite": 46.28033024949951,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.12392263038538207,
+          "edge_probability": 9.45538746289053e-53
+        },
+        {
+          "t": 7.0,
+          "msd": 59.121532380828526,
+          "exact_infinite": 59.12153238082849,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.09023921505868691,
+          "edge_probability": 2.2791466399128255e-46
+        },
+        {
+          "t": 8.0,
+          "msd": 72.66145812714325,
+          "exact_infinite": 72.66145812714322,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.06801583543094336,
+          "edge_probability": 6.423511738709636e-41
+        },
+        {
+          "t": 9.0,
+          "msd": 86.74555037195935,
+          "exact_infinite": 86.74555037195933,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.05321974846781385,
+          "edge_probability": 3.453801580085079e-36
+        },
+        {
+          "t": 10.0,
+          "msd": 101.25343991192959,
+          "exact_infinite": 101.25343991192952,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.04323487108564638,
+          "edge_probability": 4.933145369556643e-32
+        }
+      ]
+    },
+    {
+      "N": 101,
+      "J": 1.0,
+      "rate": 1.0,
+      "c1": 0.0,
+      "adjacent_record_helstrom": 0.0,
+      "sigma": 0.0,
+      "gamma1": 1.0,
+      "asymptotic_diffusion": 2.0,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": 0.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.4715177646857696,
+          "exact_infinite": 1.4715177646857693,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.4920161672368561,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 2.0,
+          "msd": 4.5413411329464495,
+          "exact_infinite": 4.541341132946451,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.20057430889578653,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 3.0,
+          "msd": 8.199148273471454,
+          "exact_infinite": 8.199148273471456,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.11706346106825823,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 4.0,
+          "msd": 12.073262555554933,
+          "exact_infinite": 12.073262555554937,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.08761459502606503,
+          "edge_probability": 4.21572030994318e-71
+        },
+        {
+          "t": 5.0,
+          "msd": 16.026951787996346,
+          "exact_infinite": 16.026951787996342,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.07345925428012691,
+          "edge_probability": 8.516793774963715e-62
+        },
+        {
+          "t": 6.0,
+          "msd": 20.009915008706663,
+          "exact_infinite": 20.009915008706667,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.06481967765828055,
+          "edge_probability": 2.006413732867662e-54
+        },
+        {
+          "t": 7.0,
+          "msd": 24.003647527862213,
+          "exact_infinite": 24.003647527862217,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.058766186360836026,
+          "edge_probability": 2.5877950156990484e-48
+        },
+        {
+          "t": 8.0,
+          "msd": 28.001341850511608,
+          "exact_infinite": 28.00134185051161,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.054184008213439924,
+          "edge_probability": 3.9446761446312674e-43
+        },
+        {
+          "t": 9.0,
+          "msd": 32.000493639216344,
+          "exact_infinite": 32.000493639216344,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.050546339541956815,
+          "edge_probability": 1.1568916136734456e-38
+        },
+        {
+          "t": 10.0,
+          "msd": 36.000181599719056,
+          "exact_infinite": 36.00018159971905,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.04756276945108422,
+          "edge_probability": 9.099153565067459e-35
+        }
+      ]
+    },
+    {
+      "N": 101,
+      "J": 1.0,
+      "rate": 1.0,
+      "c1": 0.5,
+      "adjacent_record_helstrom": 0.0669872981077807,
+      "sigma": 0.0,
+      "gamma1": 0.5,
+      "asymptotic_diffusion": 4.0,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": 0.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.7044905554021348,
+          "exact_infinite": 1.7044905554021348,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.5997488711553619,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 2.0,
+          "msd": 5.886071058743077,
+          "exact_infinite": 5.886071058743077,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.2613104259195892,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 3.0,
+          "msd": 11.570082562374875,
+          "exact_infinite": 11.570082562374877,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.13827423705582537,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 4.0,
+          "msd": 18.165364531785805,
+          "exact_infinite": 18.165364531785805,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.09000032850255354,
+          "edge_probability": 7.237783760976229e-71
+        },
+        {
+          "t": 5.0,
+          "msd": 25.313359977982383,
+          "exact_infinite": 25.31335997798238,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.06764398254689699,
+          "edge_probability": 1.6665113408678628e-61
+        },
+        {
+          "t": 6.0,
+          "msd": 32.796593093885825,
+          "exact_infinite": 32.796593093885825,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.05546463401232955,
+          "edge_probability": 4.5966822763825006e-54
+        },
+        {
+          "t": 7.0,
+          "msd": 40.4831581347571,
+          "exact_infinite": 40.4831581347571,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.04791509857444342,
+          "edge_probability": 7.002874211109383e-48
+        },
+        {
+          "t": 8.0,
+          "msd": 48.29305022221975,
+          "exact_infinite": 48.29305022221975,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.04277182766130047,
+          "edge_probability": 1.271716717484847e-42
+        },
+        {
+          "t": 9.0,
+          "msd": 56.17774394461189,
+          "exact_infinite": 56.177743944611876,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.0390198197754883,
+          "edge_probability": 4.4821551555778605e-38
+        },
+        {
+          "t": 10.0,
+          "msd": 64.10780715198538,
+          "exact_infinite": 64.10780715198537,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.036140549645676256,
+          "edge_probability": 4.273707189837258e-34
+        }
+      ]
+    },
+    {
+      "N": 101,
+      "J": 1.0,
+      "rate": 1.0,
+      "c1": 0.9,
+      "adjacent_record_helstrom": 0.2820550528229664,
+      "sigma": 0.0,
+      "gamma1": 0.09999999999999998,
+      "asymptotic_diffusion": 20.000000000000004,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": 0.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.934967214383829,
+          "exact_infinite": 1.9349672143838252,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.8295414084697335,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 2.0,
+          "msd": 7.492301231192741,
+          "exact_infinite": 7.492301231192747,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.4860027839121949,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 3.0,
+          "msd": 16.32728827268714,
+          "exact_infinite": 16.327288272687145,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.2962776421758934,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 4.0,
+          "msd": 28.128018414255713,
+          "exact_infinite": 28.128018414255735,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.19873566245096902,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 5.0,
+          "msd": 42.61226388505334,
+          "exact_infinite": 42.61226388505336,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.14290848155052174,
+          "edge_probability": 4.465811842529429e-61
+        },
+        {
+          "t": 6.0,
+          "msd": 59.524654437610515,
+          "exact_infinite": 59.52465443761057,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.1079699702657024,
+          "edge_probability": 2.707417088811334e-53
+        },
+        {
+          "t": 7.0,
+          "msd": 78.63412151656374,
+          "exact_infinite": 78.63412151656381,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.08474836229935462,
+          "edge_probability": 5.921584270348638e-47
+        },
+        {
+          "t": 8.0,
+          "msd": 99.73158564688856,
+          "exact_infinite": 99.73158564688865,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.06862215998793819,
+          "edge_probability": 1.5001527724918626e-41
+        },
+        {
+          "t": 9.0,
+          "msd": 122.62786389623953,
+          "exact_infinite": 122.62786389623967,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.05701609620690447,
+          "edge_probability": 7.380460916745749e-37
+        },
+        {
+          "t": 10.0,
+          "msd": 147.15177646857677,
+          "exact_infinite": 147.15177646857697,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.04840171207393348,
+          "edge_probability": 9.8232237714138e-33
+        }
+      ]
+    },
+    {
+      "N": 101,
+      "J": 1.0,
+      "rate": 4.0,
+      "c1": 0.9,
+      "adjacent_record_helstrom": 0.2820550528229664,
+      "sigma": 0.0,
+      "gamma1": 0.3999999999999999,
+      "asymptotic_diffusion": 5.000000000000001,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": 0.0,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.758001150890983,
+          "exact_infinite": 1.7580011508909834,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.5824005759066244,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 2.0,
+          "msd": 6.233224102930539,
+          "exact_infinite": 6.23322410293054,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.26036605243625655,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 3.0,
+          "msd": 12.529855297805051,
+          "exact_infinite": 12.529855297805053,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.14992154719027814,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 4.0,
+          "msd": 20.047412949866384,
+          "exact_infinite": 20.047412949866388,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.09956730203283078,
+          "edge_probability": 4.4303781486563956e-72
+        },
+        {
+          "t": 5.0,
+          "msd": 28.38338208091531,
+          "exact_infinite": 28.383382080915318,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.07337326579146694,
+          "edge_probability": 8.967807542835807e-63
+        },
+        {
+          "t": 6.0,
+          "msd": 37.267948832235305,
+          "exact_infinite": 37.26794883223531,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.058255290649095515,
+          "edge_probability": 2.089473480131368e-55
+        },
+        {
+          "t": 7.0,
+          "msd": 46.520251565630446,
+          "exact_infinite": 46.52025156563045,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.04875541328704514,
+          "edge_probability": 2.8183630806142913e-49
+        },
+        {
+          "t": 8.0,
+          "msd": 56.01905509945914,
+          "exact_infinite": 56.01905509945916,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.04236387971078866,
+          "edge_probability": 4.754510300264545e-44
+        },
+        {
+          "t": 9.0,
+          "msd": 65.6830930611823,
+          "exact_infinite": 65.68309306118232,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.03782128054217256,
+          "edge_probability": 1.62272465039571e-39
+        },
+        {
+          "t": 10.0,
+          "msd": 75.45789097221834,
+          "exact_infinite": 75.45789097221837,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 0.03444532390633641,
+          "edge_probability": 1.5527046689794036e-35
+        }
+      ]
+    },
+    {
+      "N": 61,
+      "J": 1.0,
+      "rate": 0.0,
+      "c1": 0.0,
+      "adjacent_record_helstrom": 0.0,
+      "sigma": 1.5,
+      "gamma1": 0.0,
+      "asymptotic_diffusion": null,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": null,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.5144189357057418,
+          "exact_infinite": null,
+          "energy": -1.1102230246251565e-16,
+          "power": 5.551115123125783e-17,
+          "expected_power": 0.0,
+          "purity": 0.9999999999999998,
+          "edge_probability": 8.713476898212085e-68
+        },
+        {
+          "t": 2.0,
+          "msd": 1.626741560227282,
+          "exact_infinite": null,
+          "energy": -1.0547118733938987e-15,
+          "power": -2.0816681711721685e-16,
+          "expected_power": 0.0,
+          "purity": 1.0000000000000007,
+          "edge_probability": 6.816924580816412e-58
+        },
+        {
+          "t": 3.0,
+          "msd": 1.447523696105816,
+          "exact_infinite": null,
+          "energy": -1.1657341758564144e-15,
+          "power": 6.938893903907228e-17,
+          "expected_power": 0.0,
+          "purity": 1.0000000000000004,
+          "edge_probability": -1.1381230654720864e-59
+        },
+        {
+          "t": 4.0,
+          "msd": 0.9098355735756729,
+          "exact_infinite": null,
+          "energy": -1.8318679906315083e-15,
+          "power": -5.551115123125783e-17,
+          "expected_power": 0.0,
+          "purity": 0.9999999999999991,
+          "edge_probability": 2.155511674953785e-57
+        },
+        {
+          "t": 5.0,
+          "msd": 0.19675881852178098,
+          "exact_infinite": null,
+          "energy": -1.7208456881689926e-15,
+          "power": -6.067660385767396e-56,
+          "expected_power": 0.0,
+          "purity": 0.9999999999999999,
+          "edge_probability": -1.144279257273279e-57
+        },
+        {
+          "t": 6.0,
+          "msd": 2.264301305051184,
+          "exact_infinite": null,
+          "energy": -1.3877787807814457e-15,
+          "power": 2.7755575615628914e-17,
+          "expected_power": 0.0,
+          "purity": 1.0000000000000002,
+          "edge_probability": 2.035074094174259e-58
+        },
+        {
+          "t": 7.0,
+          "msd": 1.298129791570258,
+          "exact_infinite": null,
+          "energy": -1.887379141862766e-15,
+          "power": 4.163336342344337e-17,
+          "expected_power": 0.0,
+          "purity": 0.9999999999999998,
+          "edge_probability": 2.789827750540247e-60
+        },
+        {
+          "t": 8.0,
+          "msd": 1.0626842869183974,
+          "exact_infinite": null,
+          "energy": -1.8318679906315083e-15,
+          "power": -2.220446049250313e-16,
+          "expected_power": 0.0,
+          "purity": 1.0,
+          "edge_probability": -6.833388260861808e-57
+        }
+      ]
+    },
+    {
+      "N": 61,
+      "J": 1.0,
+      "rate": 0.25,
+      "c1": 0.0,
+      "adjacent_record_helstrom": 0.0,
+      "sigma": 1.5,
+      "gamma1": 0.25,
+      "asymptotic_diffusion": 8.0,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": null,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.4269108474840344,
+          "exact_infinite": null,
+          "energy": 0.15114638631812083,
+          "power": 0.32854746771211246,
+          "expected_power": 0.3285474677121126,
+          "purity": 0.8029903615055675,
+          "edge_probability": 1.3183239075508649e-67
+        },
+        {
+          "t": 2.0,
+          "msd": 2.008767836760078,
+          "exact_infinite": null,
+          "energy": 0.45707535397468946,
+          "power": 0.22218158749272376,
+          "expected_power": 0.2221815874927237,
+          "purity": 0.5783529145636315,
+          "edge_probability": 1.0416969287558605e-51
+        },
+        {
+          "t": 3.0,
+          "msd": 2.4493879121989224,
+          "exact_infinite": null,
+          "energy": 0.6490915467264031,
+          "power": 0.218568888545104,
+          "expected_power": 0.21856888854510406,
+          "purity": 0.48026156632153394,
+          "edge_probability": 5.73294489878785e-43
+        },
+        {
+          "t": 4.0,
+          "msd": 2.613905869240006,
+          "exact_infinite": null,
+          "energy": 0.9002259956281335,
+          "power": 0.2200614044686018,
+          "expected_power": 0.22006140446860178,
+          "purity": 0.36920892080270185,
+          "edge_probability": 4.618407722763749e-37
+        },
+        {
+          "t": 5.0,
+          "msd": 2.6294586192757206,
+          "exact_infinite": null,
+          "energy": 1.035134617531404,
+          "power": 0.11024307868871096,
+          "expected_power": 0.11024307868871103,
+          "purity": 0.33045306586235784,
+          "edge_probability": 1.0853309450045563e-32
+        },
+        {
+          "t": 6.0,
+          "msd": 3.626319794315087,
+          "exact_infinite": null,
+          "energy": 1.217747484380895,
+          "power": 0.23325554039329713,
+          "expected_power": 0.23325554039329713,
+          "purity": 0.27676577915446543,
+          "edge_probability": 2.691591046623159e-29
+        },
+        {
+          "t": 7.0,
+          "msd": 3.7904940714052664,
+          "exact_infinite": null,
+          "energy": 1.41906111640855,
+          "power": 0.1540763159765166,
+          "expected_power": 0.1540763159765166,
+          "purity": 0.23188747764653195,
+          "edge_probability": 1.4443851286583084e-26
+        },
+        {
+          "t": 8.0,
+          "msd": 4.248662845797856,
+          "exact_infinite": null,
+          "energy": 1.5632883934105295,
+          "power": 0.16236578950299932,
+          "expected_power": 0.1623657895029993,
+          "purity": 0.21214543693929713,
+          "edge_probability": 2.525780130036105e-24
+        }
+      ]
+    },
+    {
+      "N": 61,
+      "J": 1.0,
+      "rate": 1.0,
+      "c1": 0.0,
+      "adjacent_record_helstrom": 0.0,
+      "sigma": 1.5,
+      "gamma1": 1.0,
+      "asymptotic_diffusion": 2.0,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": null,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.2051674625722202,
+          "exact_infinite": null,
+          "energy": 0.4368924498951048,
+          "power": 0.8411600484742685,
+          "expected_power": 0.8411600484742684,
+          "purity": 0.5049067595796533,
+          "edge_probability": 1.758435851776645e-67
+        },
+        {
+          "t": 2.0,
+          "msd": 2.3573698180762994,
+          "exact_infinite": null,
+          "energy": 1.1548408062414002,
+          "power": 0.5339569406816317,
+          "expected_power": 0.5339569406816316,
+          "purity": 0.24520798700310026,
+          "edge_probability": 2.97973301307923e-51
+        },
+        {
+          "t": 3.0,
+          "msd": 3.5663993546877375,
+          "exact_infinite": null,
+          "energy": 1.6378161209911675,
+          "power": 0.4827944136758038,
+          "expected_power": 0.48279441367580384,
+          "purity": 0.1843886955473577,
+          "edge_probability": 3.4110855386733207e-42
+        },
+        {
+          "t": 4.0,
+          "msd": 4.754625400107972,
+          "exact_infinite": null,
+          "energy": 2.10320708288451,
+          "power": 0.4165480627440518,
+          "expected_power": 0.4165480627440519,
+          "purity": 0.1445631093925593,
+          "edge_probability": 5.0527280854552054e-36
+        },
+        {
+          "t": 5.0,
+          "msd": 5.9187413097808825,
+          "exact_infinite": null,
+          "energy": 2.467281138131886,
+          "power": 0.33496814807422154,
+          "expected_power": 0.3349681480742216,
+          "purity": 0.12658121640502573,
+          "edge_probability": 2.017540080812066e-31
+        },
+        {
+          "t": 6.0,
+          "msd": 7.1416003224142335,
+          "exact_infinite": null,
+          "energy": 2.797092057797769,
+          "power": 0.3204149220478133,
+          "expected_power": 0.32041492204781324,
+          "purity": 0.11306840518802211,
+          "edge_probability": 8.246019110600806e-28
+        },
+        {
+          "t": 7.0,
+          "msd": 8.34641089858163,
+          "exact_infinite": null,
+          "energy": 3.098899324426373,
+          "power": 0.28390228492066205,
+          "expected_power": 0.28390228492066216,
+          "purity": 0.10308725142443788,
+          "edge_probability": 7.014554878550784e-25
+        },
+        {
+          "t": 8.0,
+          "msd": 9.563831142119753,
+          "exact_infinite": null,
+          "energy": 3.3710791303621463,
+          "power": 0.2626963776179918,
+          "expected_power": 0.26269637761799186,
+          "purity": 0.09553651607472062,
+          "edge_probability": 1.8936629829391736e-22
+        }
+      ]
+    },
+    {
+      "N": 61,
+      "J": 1.0,
+      "rate": 1.0,
+      "c1": 0.9,
+      "adjacent_record_helstrom": 0.2820550528229664,
+      "sigma": 1.5,
+      "gamma1": 0.09999999999999998,
+      "asymptotic_diffusion": 20.000000000000004,
+      "rows": [
+        {
+          "t": 0.0,
+          "msd": 0.0,
+          "exact_infinite": null,
+          "energy": 0.0,
+          "power": 0.0,
+          "expected_power": -0.0,
+          "purity": 1.0,
+          "edge_probability": 0.0
+        },
+        {
+          "t": 1.0,
+          "msd": 1.4873493791078216,
+          "exact_infinite": null,
+          "energy": 0.06493865770669538,
+          "power": 0.14534154787288106,
+          "expected_power": 0.14534154787288106,
+          "purity": 0.8453470394038609,
+          "edge_probability": 4.6919845700040176e-67
+        },
+        {
+          "t": 2.0,
+          "msd": 1.9348560395946115,
+          "exact_infinite": null,
+          "energy": 0.20594428248929617,
+          "power": 0.10574695523050964,
+          "expected_power": 0.10574695523050984,
+          "purity": 0.5992741091366848,
+          "edge_probability": 5.74553353241267e-51
+        },
+        {
+          "t": 3.0,
+          "msd": 1.6808018739791422,
+          "exact_infinite": null,
+          "energy": 0.2944780199295767,
+          "power": 0.09572990148901023,
+          "expected_power": 0.09572990148901031,
+          "purity": 0.5001705733672661,
+          "edge_probability": 2.8471631650815213e-42
+        },
+        {
+          "t": 4.0,
+          "msd": 1.6583985691657737,
+          "exact_infinite": null,
+          "energy": 0.40460523906326096,
+          "power": 0.10323661839176887,
+          "expected_power": 0.10323661839176886,
+          "purity": 0.4083719305080465,
+          "edge_probability": 1.300617586930986e-36
+        },
+        {
+          "t": 5.0,
+          "msd": 1.6209361420897057,
+          "exact_infinite": null,
+          "energy": 0.4814134652396176,
+          "power": 0.06971067119293624,
+          "expected_power": 0.06971067119293622,
+          "purity": 0.38067173753998346,
+          "edge_probability": 1.2546693264841686e-32
+        },
+        {
+          "t": 6.0,
+          "msd": 2.46573133610026,
+          "exact_infinite": null,
+          "energy": 0.5784329663083511,
+          "power": 0.11709421275506895,
+          "expected_power": 0.117094212755069,
+          "purity": 0.34145523547828904,
+          "edge_probability": 1.0277518845875422e-29
+        },
+        {
+          "t": 7.0,
+          "msd": 2.291969818754933,
+          "exact_infinite": null,
+          "energy": 0.6819601988237091,
+          "power": 0.08308465635838323,
+          "expected_power": 0.08308465635838325,
+          "purity": 0.3059057907240623,
+          "edge_probability": 1.4994260844475365e-27
+        },
+        {
+          "t": 8.0,
+          "msd": 2.258271009575682,
+          "exact_infinite": null,
+          "energy": 0.759979464428554,
+          "power": 0.08396154201199926,
+          "expected_power": 0.08396154201199925,
+          "purity": 0.2896543114581238,
+          "edge_probability": 6.061600804029523e-26
+        }
+      ]
+    }
+  ],
+  "readout": {
+    "binary": [
+      {
+        "overlap": 0.0,
+        "basis_angle": 0.0,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 1.0000000000000002,
+        "optimal_entanglement_fidelity": 1.0000000000000002,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 0.0,
+        "basis_angle": 0.15,
+        "classical_TV": 0.2955202066613396,
+        "classical_Bhattacharyya": 0.955336489125606,
+        "optimal_entanglement_fidelity": 0.977668244562803,
+        "decision_error": 0.3522398966693302
+      },
+      {
+        "overlap": 0.0,
+        "basis_angle": 0.39269908169872414,
+        "classical_TV": 0.7071067811865477,
+        "classical_Bhattacharyya": 0.7071067811865476,
+        "optimal_entanglement_fidelity": 0.8535533905932738,
+        "decision_error": 0.14644660940672616
+      },
+      {
+        "overlap": 0.0,
+        "basis_angle": 0.7853981633974483,
+        "classical_TV": 1.0,
+        "classical_Bhattacharyya": 1.895269253967044e-16,
+        "optimal_entanglement_fidelity": 0.5000000000000001,
+        "decision_error": 0.0
+      },
+      {
+        "overlap": 0.25,
+        "basis_angle": 0.0,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 1.0,
+        "optimal_entanglement_fidelity": 1.0,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 0.25,
+        "basis_angle": 0.15,
+        "classical_TV": 0.28613620971678555,
+        "classical_Bhattacharyya": 0.9553364891256059,
+        "optimal_entanglement_fidelity": 0.9776682445628029,
+        "decision_error": 0.3569318951416072
+      },
+      {
+        "overlap": 0.25,
+        "basis_angle": 0.39269908169872414,
+        "classical_TV": 0.6846531968814578,
+        "classical_Bhattacharyya": 0.7071067811865476,
+        "optimal_entanglement_fidelity": 0.8535533905932737,
+        "decision_error": 0.15767340155927112
+      },
+      {
+        "overlap": 0.25,
+        "basis_angle": 0.7853981633974483,
+        "classical_TV": 0.9682458365518543,
+        "classical_Bhattacharyya": 0.2500000000000001,
+        "optimal_entanglement_fidelity": 0.6250000000000001,
+        "decision_error": 0.015877081724072872
+      },
+      {
+        "overlap": 0.5,
+        "basis_angle": 0.0,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 0.9999999999999999,
+        "optimal_entanglement_fidelity": 0.9999999999999999,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 0.5,
+        "basis_angle": 0.15,
+        "classical_TV": 0.2559280063003473,
+        "classical_Bhattacharyya": 0.9553364891256058,
+        "optimal_entanglement_fidelity": 0.9776682445628028,
+        "decision_error": 0.37203599684982636
+      },
+      {
+        "overlap": 0.5,
+        "basis_angle": 0.39269908169872414,
+        "classical_TV": 0.6123724356957945,
+        "classical_Bhattacharyya": 0.7071067811865474,
+        "optimal_entanglement_fidelity": 0.8535533905932737,
+        "decision_error": 0.19381378215210276
+      },
+      {
+        "overlap": 0.5,
+        "basis_angle": 0.7853981633974483,
+        "classical_TV": 0.8660254037844386,
+        "classical_Bhattacharyya": 0.49999999999999994,
+        "optimal_entanglement_fidelity": 0.75,
+        "decision_error": 0.0669872981077807
+      },
+      {
+        "overlap": 0.75,
+        "basis_angle": 0.0,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 1.0,
+        "optimal_entanglement_fidelity": 1.0,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 0.75,
+        "basis_angle": 0.15,
+        "classical_TV": 0.19546824355507958,
+        "classical_Bhattacharyya": 0.9553364891256059,
+        "optimal_entanglement_fidelity": 0.9776682445628029,
+        "decision_error": 0.4022658782224602
+      },
+      {
+        "overlap": 0.75,
+        "basis_angle": 0.39269908169872414,
+        "classical_TV": 0.46770717334674267,
+        "classical_Bhattacharyya": 0.75,
+        "optimal_entanglement_fidelity": 0.875,
+        "decision_error": 0.2661464133266287
+      },
+      {
+        "overlap": 0.75,
+        "basis_angle": 0.7853981633974483,
+        "classical_TV": 0.6614378277661477,
+        "classical_Bhattacharyya": 0.7499999999999998,
+        "optimal_entanglement_fidelity": 0.875,
+        "decision_error": 0.16928108611692616
+      },
+      {
+        "overlap": 0.95,
+        "basis_angle": 0.0,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 1.0,
+        "optimal_entanglement_fidelity": 1.0,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 0.95,
+        "basis_angle": 0.15,
+        "classical_TV": 0.09227615495431737,
+        "classical_Bhattacharyya": 0.9553364891256059,
+        "optimal_entanglement_fidelity": 0.9776682445628029,
+        "decision_error": 0.4538619225228413
+      },
+      {
+        "overlap": 0.95,
+        "basis_angle": 0.39269908169872414,
+        "classical_TV": 0.22079402165819623,
+        "classical_Bhattacharyya": 0.9499999999999998,
+        "optimal_entanglement_fidelity": 0.9749999999999999,
+        "decision_error": 0.38960298917090186
+      },
+      {
+        "overlap": 0.95,
+        "basis_angle": 0.7853981633974483,
+        "classical_TV": 0.31224989991991997,
+        "classical_Bhattacharyya": 0.95,
+        "optimal_entanglement_fidelity": 0.975,
+        "decision_error": 0.34387505004004004
+      },
+      {
+        "overlap": 1.0,
+        "basis_angle": 0.0,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 1.0,
+        "optimal_entanglement_fidelity": 1.0,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 1.0,
+        "basis_angle": 0.15,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 0.9999999999999999,
+        "optimal_entanglement_fidelity": 0.9999999999999999,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 1.0,
+        "basis_angle": 0.39269908169872414,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 1.0,
+        "optimal_entanglement_fidelity": 1.0,
+        "decision_error": 0.5
+      },
+      {
+        "overlap": 1.0,
+        "basis_angle": 0.7853981633974483,
+        "classical_TV": 0.0,
+        "classical_Bhattacharyya": 1.0,
+        "optimal_entanglement_fidelity": 1.0,
+        "decision_error": 0.5
+      }
+    ],
+    "cyclic": [
+      {
+        "d": 3,
+        "strength": 0.25,
+        "record_erase_fidelity": 1.0,
+        "position_basis_corrected_fidelity": 0.3909913151594319,
+        "position_guess_success": 0.9964010610344243
+      },
+      {
+        "d": 3,
+        "strength": 1.0,
+        "record_erase_fidelity": 1.0,
+        "position_basis_corrected_fidelity": 0.5761168847658292,
+        "position_guess_success": 0.940537777329531
+      },
+      {
+        "d": 3,
+        "strength": 4.0,
+        "record_erase_fidelity": 0.9999999999999998,
+        "position_basis_corrected_fidelity": 0.9646631559719041,
+        "position_guess_success": 0.5191828965978752
+      },
+      {
+        "d": 7,
+        "strength": 0.25,
+        "record_erase_fidelity": 1.0,
+        "position_basis_corrected_fidelity": 0.3123507689682213,
+        "position_guess_success": 0.8729407273787063
+      },
+      {
+        "d": 7,
+        "strength": 1.0,
+        "record_erase_fidelity": 0.9999999999999997,
+        "position_basis_corrected_fidelity": 0.5641312978549881,
+        "position_guess_success": 0.5060890210258091
+      },
+      {
+        "d": 7,
+        "strength": 4.0,
+        "record_erase_fidelity": 0.9999999999999999,
+        "position_basis_corrected_fidelity": 0.9646629465271073,
+        "position_guess_success": 0.22274195129699517
+      },
+      {
+        "d": 9,
+        "strength": 0.25,
+        "record_erase_fidelity": 1.0,
+        "position_basis_corrected_fidelity": 0.28416871110684083,
+        "position_guess_success": 0.7528358493375737
+      },
+      {
+        "d": 9,
+        "strength": 1.0,
+        "record_erase_fidelity": 1.0,
+        "position_basis_corrected_fidelity": 0.5641312262276817,
+        "position_guess_success": 0.39383554496548734
+      },
+      {
+        "d": 9,
+        "strength": 4.0,
+        "record_erase_fidelity": 1.0,
+        "position_basis_corrected_fidelity": 0.9646629465271078,
+        "position_guess_success": 0.1732437398976699
+      }
+    ]
+  }
+}

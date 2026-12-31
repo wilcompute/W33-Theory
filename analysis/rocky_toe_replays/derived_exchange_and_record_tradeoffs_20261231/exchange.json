@@ -1,0 +1,337 @@
+{
+  "local_parent": [
+    {
+      "active_count": 0,
+      "dimension": 1,
+      "three_body_spectrum_numerator": [
+        0,
+        0
+      ],
+      "lower_multiplicity": 1,
+      "number_shift_numerator": 546,
+      "final_gap_min": 182.0
+    },
+    {
+      "active_count": 1,
+      "dimension": 9,
+      "three_body_spectrum_numerator": [
+        0,
+        0
+      ],
+      "lower_multiplicity": 9,
+      "number_shift_numerator": 98,
+      "final_gap_min": 32.666666666666664
+    },
+    {
+      "active_count": 2,
+      "dimension": 36,
+      "three_body_spectrum_numerator": [
+        0,
+        0
+      ],
+      "lower_multiplicity": 36,
+      "number_shift_numerator": 0,
+      "final_gap_min": 0.0
+    },
+    {
+      "active_count": 3,
+      "dimension": 84,
+      "three_body_spectrum_numerator": [
+        0,
+        3
+      ],
+      "lower_multiplicity": 4,
+      "number_shift_numerator": 0,
+      "final_gap_min": 0.0
+    },
+    {
+      "active_count": 4,
+      "dimension": 126,
+      "three_body_spectrum_numerator": [
+        10,
+        12
+      ],
+      "lower_multiplicity": 36,
+      "number_shift_numerator": -10,
+      "final_gap_min": 0.0
+    },
+    {
+      "active_count": 5,
+      "dimension": 126,
+      "three_body_spectrum_numerator": [
+        28,
+        30
+      ],
+      "lower_multiplicity": 90,
+      "number_shift_numerator": 6,
+      "final_gap_min": 11.333333333333334
+    },
+    {
+      "active_count": 6,
+      "dimension": 84,
+      "three_body_spectrum_numerator": [
+        57,
+        60
+      ],
+      "lower_multiplicity": 80,
+      "number_shift_numerator": 228,
+      "final_gap_min": 95.0
+    },
+    {
+      "active_count": 7,
+      "dimension": 36,
+      "three_body_spectrum_numerator": [
+        100,
+        100
+      ],
+      "lower_multiplicity": 36,
+      "number_shift_numerator": 980,
+      "final_gap_min": 360.0
+    },
+    {
+      "active_count": 8,
+      "dimension": 9,
+      "three_body_spectrum_numerator": [
+        160,
+        160
+      ],
+      "lower_multiplicity": 9,
+      "number_shift_numerator": 2730,
+      "final_gap_min": 963.3333333333334
+    },
+    {
+      "active_count": 9,
+      "dimension": 1,
+      "three_body_spectrum_numerator": [
+        240,
+        240
+      ],
+      "lower_multiplicity": 1,
+      "number_shift_numerator": 6090,
+      "final_gap_min": 2110.0
+    }
+  ],
+  "good_local_dimension": 76,
+  "good_local_gap": 0.6666666666666666,
+  "projected_particle_hole_algebra": {
+    "nu": 0.3333333333333333,
+    "hole_hop": 0.3333333333333333,
+    "particle_hop": 0.6666666666666667,
+    "pair_coefficient": 0.47140452079103173,
+    "bright_pair_coupling": 2,
+    "full_local_charge_tag_dimension": 19
+  },
+  "full_ED": [
+    {
+      "total_particles": 5,
+      "dimension": 8568,
+      "good_subspace_dimension": 288,
+      "oriented_bare_hops": 16380,
+      "bare_initial_leakage_generator_squared": 3.5555555555555554,
+      "time": 4.0408402138856205,
+      "ideal_probability": 0.7352941176470588,
+      "rows": [
+        {
+          "parent_strength": 10,
+          "projected_fidelity": 0.9506838935557881,
+          "code_leakage": 0.04318303267632917,
+          "Krylov_replay_residual": 0.0,
+          "Krylov_dimension": 60,
+          "defect_transfer_or_pair_probability": 0.6930991420732417
+        },
+        {
+          "parent_strength": 20,
+          "projected_fidelity": 0.9958667773285362,
+          "code_leakage": 0.0037839393205902905,
+          "Krylov_replay_residual": 0.0,
+          "Krylov_dimension": 60,
+          "defect_transfer_or_pair_probability": 0.7329718828605006
+        },
+        {
+          "parent_strength": 40,
+          "projected_fidelity": 0.9979707143627857,
+          "code_leakage": 0.0020039006284722216,
+          "Krylov_replay_residual": 0.0,
+          "Krylov_dimension": 60,
+          "defect_transfer_or_pair_probability": 0.7335205292970746
+        },
+        {
+          "parent_strength": 80,
+          "projected_fidelity": 0.9988568847548094,
+          "code_leakage": 0.0011418721262609344,
+          "Krylov_replay_residual": 0.0,
+          "Krylov_dimension": 60,
+          "defect_transfer_or_pair_probability": 0.7344534706392788
+        }
+      ]
+    },
+    {
+      "total_particles": 6,
+      "dimension": 18564,
+      "good_subspace_dimension": 2608,
+      "oriented_bare_hops": 39312,
+      "bare_initial_leakage_generator_squared": 0,
+      "time": 0.7413046195972043,
+      "ideal_probability": 0.8908685968819599,
+      "rows": [
+        {
+          "parent_strength": 10,
+          "projected_fidelity": 0.9715778317511343,
+          "code_leakage": 0.016742825065639177,
+          "Krylov_replay_residual": 0.0,
+          "Krylov_dimension": 4,
+          "defect_transfer_or_pair_probability": 0.9226794260411899
+        },
+        {
+          "parent_strength": 20,
+          "projected_fidelity": 0.9920238505634811,
+          "code_leakage": 0.0051882287140536665,
+          "Krylov_replay_residual": 0.0,
+          "Krylov_dimension": 4,
+          "defect_transfer_or_pair_probability": 0.9124127509519233
+        },
+        {
+          "parent_strength": 40,
+          "projected_fidelity": 0.9982108733429262,
+          "code_leakage": 0.0011083230024433455,
+          "Krylov_replay_residual": 3.5352519572585293e-16,
+          "Krylov_dimension": 140,
+          "defect_transfer_or_pair_probability": 0.9036014369431028
+        },
+        {
+          "parent_strength": 80,
+          "projected_fidelity": 0.9995421503916075,
+          "code_leakage": 0.00029039121681495583,
+          "Krylov_replay_residual": 4.705125148016206e-16,
+          "Krylov_dimension": 140,
+          "defect_transfer_or_pair_probability": 0.8975962003447832
+        }
+      ]
+    }
+  ],
+  "projected_chain": [
+    {
+      "total_defect_charge": 0,
+      "basis": 487,
+      "oriented_mode_hops": 720,
+      "time": 3,
+      "rows": [
+        {
+          "rest_cost": 0.5,
+          "mean_defects": 0.7073297990830901,
+          "extra_pair_probability": 0.353664899541545,
+          "hole_density": [
+            0.11834323901183695,
+            0.11697842151787123,
+            0.11834323901183698
+          ],
+          "electric_energy": 0.14931685644353457,
+          "norm_residual": 3.1086244689504383e-15
+        },
+        {
+          "rest_cost": 2,
+          "mean_defects": 1.143743936969003,
+          "extra_pair_probability": 0.5718719684845017,
+          "hole_density": [
+            0.1879222919907871,
+            0.19602738450292745,
+            0.18792229199078717
+          ],
+          "electric_energy": 0.2360385271327756,
+          "norm_residual": 2.715605518233133e-13
+        },
+        {
+          "rest_cost": 8,
+          "mean_defects": 0.12362812453317237,
+          "extra_pair_probability": 0.061814062266586214,
+          "hole_density": [
+            0.013074922489993741,
+            0.03566421728659668,
+            0.013074922489995767
+          ],
+          "electric_energy": 0.025609217388554935,
+          "norm_residual": 1.6493473253831326e-12
+        }
+      ]
+    },
+    {
+      "total_defect_charge": -1,
+      "basis": 2214,
+      "oriented_mode_hops": 684,
+      "time": 3,
+      "rows": [
+        {
+          "rest_cost": 0.5,
+          "mean_defects": 1.0508681744385604,
+          "extra_pair_probability": 0.025434087219281486,
+          "hole_density": [
+            0.9973551224266707,
+            0.014041472958006939,
+            0.014037491834602324
+          ],
+          "electric_energy": 0.013673309297396883,
+          "norm_residual": 1.9984014443252818e-15
+        },
+        {
+          "rest_cost": 2,
+          "mean_defects": 1.1187027080827903,
+          "extra_pair_probability": 0.059351354041388964,
+          "hole_density": [
+            0.8640197879790616,
+            0.12765628758391367,
+            0.0676752784784254
+          ],
+          "electric_energy": 0.09358826276754206,
+          "norm_residual": 1.199040866595169e-14
+        },
+        {
+          "rest_cost": 8,
+          "mean_defects": 1.013604067548513,
+          "extra_pair_probability": 0.006802033775253006,
+          "hole_density": [
+            0.5231123429947011,
+            0.35624921346347305,
+            0.12744047731508654
+          ],
+          "electric_energy": 0.24385921573738295,
+          "norm_residual": 1.9922952176898434e-12
+        }
+      ]
+    }
+  ],
+  "complement": [
+    {
+      "q": 3,
+      "native_hole_amplitude": 0.3333333333333333,
+      "native_interstitial_amplitude": 0.6666666666666667,
+      "complement_hole_amplitude": 0.6666666666666667,
+      "complement_interstitial_amplitude": 0.3333333333333333,
+      "mixed_bond_hole_amplitude": 0.4714045207910317,
+      "mixed_bond_interstitial_amplitude": 0.4714045207910317,
+      "forward_pair_coefficient": 0.3333333333333333,
+      "reverse_pair_coefficient": 0.6666666666666667
+    },
+    {
+      "q": 5,
+      "native_hole_amplitude": 0.2,
+      "native_interstitial_amplitude": 0.8,
+      "complement_hole_amplitude": 0.8,
+      "complement_interstitial_amplitude": 0.2,
+      "mixed_bond_hole_amplitude": 0.4,
+      "mixed_bond_interstitial_amplitude": 0.4,
+      "forward_pair_coefficient": 0.2,
+      "reverse_pair_coefficient": 0.8
+    },
+    {
+      "q": 7,
+      "native_hole_amplitude": 0.14285714285714285,
+      "native_interstitial_amplitude": 0.8571428571428572,
+      "complement_hole_amplitude": 0.8571428571428572,
+      "complement_interstitial_amplitude": 0.14285714285714285,
+      "mixed_bond_hole_amplitude": 0.3499271061118826,
+      "mixed_bond_interstitial_amplitude": 0.3499271061118826,
+      "forward_pair_coefficient": 0.14285714285714285,
+      "reverse_pair_coefficient": 0.8571428571428572
+    }
+  ]
+}

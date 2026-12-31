@@ -1,0 +1,538 @@
+{
+  "global_certificate": {
+    "numerical_precision": 45,
+    "FCC_q_shells": 286,
+    "FCC_finite_upper": 5.719583706152465,
+    "FCC_analytic_shell_tail": 4.404773601903515e-06,
+    "certified_FCC_energy_upper": 5.72,
+    "twisted_bound": [
+      {
+        "charge": 11,
+        "global_lower_bound_round_down": 5.972901,
+        "minimizing_interval": [
+          0.73,
+          0.731
+        ],
+        "tails": [
+          577.1465014611516,
+          15.6085821104588
+        ]
+      },
+      {
+        "charge": 12,
+        "global_lower_bound_round_down": 6.278218,
+        "minimizing_interval": [
+          0.713,
+          0.714
+        ],
+        "tails": [
+          577.1465014611516,
+          17.027544120500508
+        ]
+      },
+      {
+        "charge": 16,
+        "global_lower_bound_round_down": 7.393941,
+        "minimizing_interval": [
+          0.659,
+          0.66
+        ],
+        "tails": [
+          577.1465014611516,
+          22.703392160667345
+        ]
+      }
+    ],
+    "global_sector_margin_at_N11": 0.25,
+    "optional_local_exchange_amplitude": 0.005,
+    "optional_exchange_max_adverse_difference": 0.1030969097075427,
+    "optional_global_sector_margin_at_N11_lower": 0.14
+  },
+  "metric_and_stress": {
+    "candidates": [
+      {
+        "name": "FCC",
+        "periodic_energy_over_rest": 5.497466400265518,
+        "estimated_tail_bound": 2.6395621537048363e-09,
+        "hessian_eigenvalues": [
+          2.3207377558039384,
+          2.3207377558041453,
+          12.265066046561973,
+          12.265066046562035,
+          12.265066046805167
+        ],
+        "hessian_tail_bound": 1.0302309908160387e-05,
+        "gradient_norm": 1.127141474893501e-11,
+        "positive_central_twists": [
+          {
+            "theta": [
+              0,
+              0,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.303488470488638,
+            "vacuum": 2.610693726256536,
+            "charge11_energy_over_rest": 11.185795732582452
+          },
+          {
+            "theta": [
+              0,
+              0.5,
+              0
+            ],
+            "shifted_momentum_sample": 1.303488470488638,
+            "vacuum": 2.610693726256536,
+            "charge11_energy_over_rest": 11.185795732582452
+          },
+          {
+            "theta": [
+              0,
+              0.5,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.5051388386443774,
+            "vacuum": 2.12062998548713,
+            "charge11_energy_over_rest": 12.680109544200874
+          },
+          {
+            "theta": [
+              0.5,
+              0,
+              0
+            ],
+            "shifted_momentum_sample": 1.303488470488638,
+            "vacuum": 2.6106937262565366,
+            "charge11_energy_over_rest": 11.185795732582454
+          },
+          {
+            "theta": [
+              0.5,
+              0,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.5051388386443774,
+            "vacuum": 2.12062998548713,
+            "charge11_energy_over_rest": 12.680109544200874
+          },
+          {
+            "theta": [
+              0.5,
+              0.5,
+              0
+            ],
+            "shifted_momentum_sample": 1.5051388386443774,
+            "vacuum": 2.12062998548713,
+            "charge11_energy_over_rest": 12.680109544200874
+          },
+          {
+            "theta": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.303488470488638,
+            "vacuum": 2.6106937262567125,
+            "charge11_energy_over_rest": 11.18579573258263
+          }
+        ]
+      },
+      {
+        "name": "BCC",
+        "periodic_energy_over_rest": 5.508704167765661,
+        "estimated_tail_bound": 6.579389126707819e-07,
+        "hessian_eigenvalues": [
+          0.7771668444755856,
+          0.7771668444767126,
+          13.305150021549982,
+          13.305150021588197,
+          13.305150021588231
+        ],
+        "hessian_tail_bound": 0.001772905218987449,
+        "gradient_norm": 3.56040811909017e-11,
+        "positive_central_twists": [
+          {
+            "theta": [
+              0,
+              0,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.3409262619715148,
+            "vacuum": 2.523034524615375,
+            "charge11_energy_over_rest": 11.462087143242218
+          },
+          {
+            "theta": [
+              0,
+              0.5,
+              0
+            ],
+            "shifted_momentum_sample": 1.3409262619715148,
+            "vacuum": 2.523034524615375,
+            "charge11_energy_over_rest": 11.462087143242218
+          },
+          {
+            "theta": [
+              0,
+              0.5,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.3409262619715148,
+            "vacuum": 2.5230345246157513,
+            "charge11_energy_over_rest": 11.462087143242595
+          },
+          {
+            "theta": [
+              0.5,
+              0,
+              0
+            ],
+            "shifted_momentum_sample": 1.3409262619715148,
+            "vacuum": 2.523034524615375,
+            "charge11_energy_over_rest": 11.462087143242218
+          },
+          {
+            "theta": [
+              0.5,
+              0,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.3409262619715148,
+            "vacuum": 2.5230345246157513,
+            "charge11_energy_over_rest": 11.462087143242595
+          },
+          {
+            "theta": [
+              0.5,
+              0.5,
+              0
+            ],
+            "shifted_momentum_sample": 1.3409262619715148,
+            "vacuum": 2.5230345246157513,
+            "charge11_energy_over_rest": 11.462087143242595
+          },
+          {
+            "theta": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.896356105822374,
+            "vacuum": 1.7021991564554713,
+            "charge11_energy_over_rest": 16.237894425343868
+          }
+        ]
+      },
+      {
+        "name": "cubic",
+        "periodic_energy_over_rest": 6.053619835994012,
+        "estimated_tail_bound": 3.0723328999669788e-12,
+        "hessian_eigenvalues": [
+          -7.158324051609074,
+          -7.158324051609057,
+          -7.158324051609054,
+          32.498546343639305,
+          32.49854634363986
+        ],
+        "hessian_tail_bound": 1.7683518125980874e-08,
+        "gradient_norm": 1.3982365978704068e-14,
+        "positive_central_twists": [
+          {
+            "theta": [
+              0,
+              0,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.1946294879111394,
+            "vacuum": 3.4132396938021676,
+            "charge11_energy_over_rest": 10.943928884374163
+          },
+          {
+            "theta": [
+              0,
+              0.5,
+              0
+            ],
+            "shifted_momentum_sample": 1.1946294879111394,
+            "vacuum": 3.4132396938021676,
+            "charge11_energy_over_rest": 10.943928884374163
+          },
+          {
+            "theta": [
+              0,
+              0.5,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.6894612238147588,
+            "vacuum": 2.265483515713109,
+            "charge11_energy_over_rest": 14.681591152122623
+          },
+          {
+            "theta": [
+              0.5,
+              0,
+              0
+            ],
+            "shifted_momentum_sample": 1.1946294879111394,
+            "vacuum": 3.413239693802167,
+            "charge11_energy_over_rest": 10.943928884374163
+          },
+          {
+            "theta": [
+              0.5,
+              0,
+              0.5
+            ],
+            "shifted_momentum_sample": 1.6894612238147588,
+            "vacuum": 2.265483515713109,
+            "charge11_energy_over_rest": 14.681591152122623
+          },
+          {
+            "theta": [
+              0.5,
+              0.5,
+              0
+            ],
+            "shifted_momentum_sample": 1.6894612238147588,
+            "vacuum": 2.265483515713109,
+            "charge11_energy_over_rest": 14.681591152122623
+          },
+          {
+            "theta": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "shifted_momentum_sample": 2.0691589692820833,
+            "vacuum": 1.5091039765714025,
+            "charge11_energy_over_rest": 17.83703937808728
+          }
+        ]
+      }
+    ],
+    "root_exchange_local_metric_gradient": [
+      -1.1102230246251566e-18,
+      2.7755575615628915e-18,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "root_exchange_hessian": [
+      [
+        0.06,
+        5.647668021078167e-19,
+        0.0,
+        -3.1895350996153384e-19,
+        3.1895350996153384e-19
+      ],
+      [
+        5.647668021078167e-19,
+        0.060000000000000046,
+        3.8621159180954186e-20,
+        -1.9310579590477093e-20,
+        -1.9310579590477093e-20
+      ],
+      [
+        0.0,
+        3.8621159180954186e-20,
+        0.04,
+        0.0,
+        0.0
+      ],
+      [
+        -3.1895350996153384e-19,
+        -1.9310579590477093e-20,
+        0.0,
+        0.04,
+        0.0
+      ],
+      [
+        3.1895350996153384e-19,
+        -1.9310579590477093e-20,
+        0.0,
+        0.0,
+        0.04000000000000001
+      ]
+    ],
+    "root_exchange_hessian_eigenvalues": [
+      0.039999999999999994,
+      0.04000000000000001,
+      0.040000000000000015,
+      0.06,
+      0.060000000000000046
+    ],
+    "combined_FCC_hessian_eigenvalues": [
+      2.380737755803939,
+      2.3807377558041454,
+      12.30506604656197,
+      12.305066046562038,
+      12.305066046805166
+    ]
+  },
+  "collapse": {
+    "samples": [
+      {
+        "neutral_ratio": 0.0,
+        "ell": 0.5,
+        "parallel_vacuum": -870.7662561463941,
+        "leading": -893.4807012174041,
+        "subleading": 23.763737079844994,
+        "parallel_plus_charge_over_rest": -808.9236179297773
+      },
+      {
+        "neutral_ratio": 0.0,
+        "ell": 0.25,
+        "parallel_vacuum": -14201.990794725725,
+        "leading": -14295.691219478465,
+        "subleading": 95.05494831937997,
+        "parallel_plus_charge_over_rest": -14071.246422790608
+      },
+      {
+        "neutral_ratio": 0.0,
+        "ell": 0.125,
+        "parallel_vacuum": -228352.5005489929,
+        "leading": -228731.05951165545,
+        "subleading": 380.2197932775199,
+        "parallel_plus_charge_over_rest": -228083.6331856218
+      },
+      {
+        "neutral_ratio": 0.0,
+        "ell": 0.0625,
+        "parallel_vacuum": -3658178.0404213103,
+        "leading": -3659696.952186487,
+        "subleading": 1520.8791731100796,
+        "parallel_plus_charge_over_rest": -3657632.766501556
+      },
+      {
+        "neutral_ratio": 0.0,
+        "ell": 0.03125,
+        "parallel_vacuum": -58549069.99234425,
+        "leading": -58555151.234983794,
+        "subleading": 6083.516692440318,
+        "parallel_plus_charge_over_rest": -58547971.82492285
+      },
+      {
+        "neutral_ratio": 0.5,
+        "ell": 0.5,
+        "parallel_vacuum": -379.5051223597091,
+        "leading": -382.9203005217446,
+        "subleading": -0.0,
+        "parallel_plus_charge_over_rest": -317.66248414309234
+      },
+      {
+        "neutral_ratio": 0.5,
+        "ell": 0.25,
+        "parallel_vacuum": -6118.473129789493,
+        "leading": -6126.7248083479135,
+        "subleading": -0.0,
+        "parallel_plus_charge_over_rest": -5987.728757854376
+      },
+      {
+        "neutral_ratio": 0.5,
+        "ell": 0.125,
+        "parallel_vacuum": -98009.214944624,
+        "leading": -98027.59693356662,
+        "subleading": -0.0,
+        "parallel_plus_charge_over_rest": -97740.3475812529
+      },
+      {
+        "neutral_ratio": 0.5,
+        "ell": 0.0625,
+        "parallel_vacuum": -1568402.4490019174,
+        "leading": -1568441.5509370659,
+        "subleading": -0.0,
+        "parallel_plus_charge_over_rest": -1567857.1750821634
+      },
+      {
+        "neutral_ratio": 0.5,
+        "ell": 0.03125,
+        "parallel_vacuum": -25094983.813333347,
+        "leading": -25095064.814993054,
+        "subleading": -0.0,
+        "parallel_plus_charge_over_rest": -25093885.645911947
+      },
+      {
+        "neutral_ratio": 0.875,
+        "ell": 0.5,
+        "parallel_vacuum": -11.059272019695486,
+        "leading": 0.0,
+        "subleading": -17.822802809883747,
+        "parallel_plus_charge_over_rest": 50.78336619692131
+      },
+      {
+        "neutral_ratio": 0.875,
+        "ell": 0.25,
+        "parallel_vacuum": -55.83488108731882,
+        "leading": 0.0,
+        "subleading": -71.29121123953499,
+        "parallel_plus_charge_over_rest": 74.90949084779814
+      },
+      {
+        "neutral_ratio": 0.875,
+        "ell": 0.125,
+        "parallel_vacuum": -251.75074134729633,
+        "leading": 0.0,
+        "subleading": -285.16484495813995,
+        "parallel_plus_charge_over_rest": 17.1166220237927
+      },
+      {
+        "neutral_ratio": 0.875,
+        "ell": 0.0625,
+        "parallel_vacuum": -1070.755437372524,
+        "leading": 0.0,
+        "subleading": -1140.6593798325598,
+        "parallel_plus_charge_over_rest": -525.4815176184873
+      },
+      {
+        "neutral_ratio": 0.875,
+        "ell": 0.03125,
+        "parallel_vacuum": -4419.179075156456,
+        "leading": 0.0,
+        "subleading": -4562.637519330239,
+        "parallel_plus_charge_over_rest": -3321.011653757048
+      },
+      {
+        "neutral_ratio": 1.0,
+        "ell": 0.5,
+        "parallel_vacuum": 111.75601142697576,
+        "leading": 127.64010017391487,
+        "subleading": -23.763737079844994,
+        "parallel_plus_charge_over_rest": 173.59864964359255
+      },
+      {
+        "neutral_ratio": 1.0,
+        "ell": 0.25,
+        "parallel_vacuum": 1965.04453514674,
+        "leading": 2042.241602782638,
+        "subleading": -95.05494831937997,
+        "parallel_plus_charge_over_rest": 2095.788907081857
+      },
+      {
+        "neutral_ratio": 1.0,
+        "ell": 0.125,
+        "parallel_vacuum": 32334.070659744924,
+        "leading": 32675.865644522208,
+        "subleading": -380.2197932775199,
+        "parallel_plus_charge_over_rest": 32602.938023116014
+      },
+      {
+        "neutral_ratio": 1.0,
+        "ell": 0.0625,
+        "parallel_vacuum": 521373.1424174757,
+        "leading": 522813.8503123553,
+        "subleading": -1520.8791731100796,
+        "parallel_plus_charge_over_rest": 521918.4163372297
+      },
+      {
+        "neutral_ratio": 1.0,
+        "ell": 0.03125,
+        "parallel_vacuum": 8359102.365677574,
+        "leading": 8365021.604997685,
+        "subleading": -6083.516692440318,
+        "parallel_plus_charge_over_rest": 8360200.533098973
+      }
+    ],
+    "minimum_neutral_colors": 8,
+    "threshold_ratio": 0.875,
+    "threshold_leading_cancels": true
+  }
+}
