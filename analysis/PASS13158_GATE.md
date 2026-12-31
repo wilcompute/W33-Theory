@@ -1,0 +1,5 @@
+# Pass 13158 (Claude track)
+
+births fixed by the list alone (numbers from a quiet twin) keep a world on neighbours only from running away (the ten longest waves are at 2.9 in one world and 1.28 in another (whole world asked: 1.09), the middle one at 1.49 and 1.19 (1.17), the loudest at 13 and 1.9; most of the noise in the first world comes from local endings); old recipe that read the state: 38 / 1895. Correction of 13157: five-text worlds stopped by piled-up moves of places, not by digits; repair now one ten-millionth while the world is quiet, three such worlds reach 38, 40 and 43 texts, typical waves near quiet up to 28 to 35. Matter turns light by its mass because light carries its clock phase (theorem; G not derived). Births free in any bend, stiffness ~ bend^2 after joining. Ageing excluded as origin of the slope.
+
+Scripts: toe_pass13158_{local,exact,rules,turn,bent,age}.py; data/toe_pass13158_*.json; tests/test_toe_pass13158.py. Parallel L1141 (squared action as a law in time has extra solutions) is respected: darkness must be exact.

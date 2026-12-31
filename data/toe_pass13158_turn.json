@@ -1,0 +1,53 @@
+{
+ "smooth_error": 3.046350773846947e-06,
+ "lengths_only_error": 5.237346702192499e-14,
+ "reactions": [
+  {
+   "reactions": 1,
+   "kinds_that_meet": 3,
+   "free_numbers": 4,
+   "kinds_never_met": 3,
+   "spread_among_met": 5.648964369192599e-16
+  },
+  {
+   "reactions": 2,
+   "kinds_that_meet": 5,
+   "free_numbers": 2,
+   "kinds_never_met": 1,
+   "spread_among_met": 1.1102230246251565e-15
+  },
+  {
+   "reactions": 3,
+   "kinds_that_meet": 5,
+   "free_numbers": 2,
+   "kinds_never_met": 1,
+   "spread_among_met": 4.996003610813204e-16
+  },
+  {
+   "reactions": 4,
+   "kinds_that_meet": 6,
+   "free_numbers": 1,
+   "kinds_never_met": 0,
+   "spread_among_met": 8.326672684688674e-16
+  }
+ ],
+ "cone_error": 8.298917109073045e-14,
+ "two_moving_grains_turn_over_total_energy": [
+  [
+   0.001,
+   1.0000000137921998
+  ],
+  [
+   0.01,
+   1.0000013889068091
+  ],
+  [
+   0.1,
+   1.000139080151963
+  ],
+  [
+   0.5,
+   1.0035963108583348
+  ]
+ ]
+}

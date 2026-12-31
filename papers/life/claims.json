@@ -7918,15 +7918,15 @@
  },
  {
   "id": "L1132",
-  "claim": "With ticks that follow the fastest wave and a choice among birth places, worlds grow quietly from 30 to between 34 and 40 texts, and for the first time from five texts to between 12 and 22, with ended pairs inherited, before the repair of rounding errors exceeds one thousandth",
+  "claim": "With ticks that follow the fastest wave and a choice among birth places, worlds grow quietly from 30 to between 34 and 40 texts, and for the first time from five texts to between 12 and 22, with ended pairs inherited, before the repair of errors exceeds one thousandth (cause: L1241)",
   "status": "computed",
   "evidence": "analysis/toe_pass13157_small.py",
   "kill": "loud waves in these runs before the stop"
  },
  {
   "id": "L1133",
-  "claim": "Longer growth from five texts is open: rounding errors grow about tenfold with every birth",
-  "status": "open",
+  "claim": "Longer growth from five texts was open at this stage; the explanation by rounding errors given first was wrong, the cause were piled-up moves of places (L1241)",
+  "status": "computed",
   "evidence": "analysis/toe_pass13157_small.py",
   "kill": "a long run with more digits"
  },
@@ -8664,5 +8664,75 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/winding_causal_response_20261231/protected.py",
   "kill": "failure of history gauge or accepted diagonal fault"
+ },
+ {
+  "id": "L1239",
+  "claim": "A birth or ending whose numbers are read from the present state of the world feeds small errors back and made a world on local advice loud (first attempt, printed log only: middle wave 38, loudest 1895); with all numbers taken from the list and from a quiet twin the same births are quiet when the whole world is asked and moderate on local advice",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13158_local.py",
+  "kill": "a loud world under numbers fixed by the list"
+ },
+ {
+  "id": "L1240",
+  "claim": "A moving world of 120 to 126 texts in which every newborn, and every ending, looks only at pairs inside a ball of 1.4 (about 50 texts) does not become loud without bound, but is quiet only in one of two worlds, through six births: the ten longest waves are at 2.9 in one world and 1.28 in another (whole world asked: 1.09), the middle one at 1.49 and 1.19 (1.17), the loudest at 13 and 1.9; most of the noise in the first world comes from local endings",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13158_local.py",
+  "kill": "a world where local births make long waves loud"
+ },
+ {
+  "id": "L1241",
+  "claim": "The five-text worlds of L1132 stopped because meaningless moves of places had piled up in the lengths, not because of rounding by itself; with these moves taken out the largest repair is below one ten-millionth while the world is quiet and three such worlds reach 38, 40 and 43 texts, typical waves near quiet up to 28 to 35",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13158_local.py",
+  "kill": "a stop by rounding after the moves are taken out"
+ },
+ {
+  "id": "L1242",
+  "claim": "Growth from five texts to hundreds of texts is open; what stops it now is that no quiet place for a newborn is found, or that forced changes of a small list leave loud waves",
+  "status": "open",
+  "evidence": "analysis/toe_pass13158_local.py",
+  "kill": "a long quiet run"
+ },
+ {
+  "id": "L1243",
+  "claim": "The clock phase of a grain changes with a length by its own table of energy and motion; light that compares two histories and carries this phase is therefore turned by exactly the matter term of Einstein's equation, and darkness is the square of the change of phase",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13158_turn.py",
+  "kill": "a phase change that differs from the table"
+ },
+ {
+  "id": "L1244",
+  "claim": "If bend is conserved, kinds of matter that can turn into each other must turn light with the same strength; the number of free strengths is the number of groups of kinds that never meet",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13158_turn.py",
+  "kill": "two linked kinds with different strengths"
+ },
+ {
+  "id": "L1245",
+  "claim": "In two directions of space light around a grain is turned by 8 pi G m, the angle its inner clock turns in the time 8 pi G, at any speed of the grain",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13158_turn.py",
+  "kill": "a different angle for a moving grain"
+ },
+ {
+  "id": "L1246",
+  "claim": "A newborn inside one block has four exactly free moves whatever the ten outer lengths are, so a birth alone does not notice bend",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13158_bent.py",
+  "kill": "a stiff move of a text inside one block"
+ },
+ {
+  "id": "L1247",
+  "claim": "After the newborn has joined sixteen blocks in a vacuum tide its four moves have a stiffness that grows as the square of the tide, about 0.07 times the square of the largest bend compared with an ordinary length",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13158_bent.py",
+  "kill": "a stiffness that is linear in the tide"
+ },
+ {
+  "id": "L1248",
+  "claim": "Memories waiting for an heir do not pile up in grown worlds and noise with fixed rates settles within one or two factors e, so ageing cannot make the slope of the sky",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13158_age.py",
+  "kill": "a slow pile-up of waiting memories"
  }
 ]

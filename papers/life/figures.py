@@ -163,3 +163,9 @@ for n, c, m, l in (("match", A, "o", "matter turns the light"), ("hold", B, "^",
     r = [k for k in q if k["rule"] == n]; a.scatter([k["strength"] for k in r], [k["surface_clock"] for k in r], s=26, color=c, marker=m, label=l, zorder=3)
 a.set_xlabel("strength of the star (1 = black hole)"); a.set_ylabel("clock on the surface"); a.legend(frameon=False, fontsize=8, loc=(.42, .16)); a.set_ylim(-.05, 1.05)
 [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_neighbours")
+f, ax = plt.subplots(1, 2, figsize=(7.2, 2.7), sharey=True)
+for a, r, n in ((ax[0], "None", "knows everything"), (ax[1], "1.4", "knows its neighbours")):
+    for w, c, m in ((1, A, "o"), (3, B, "^")):
+        q = D(f"toe_pass13158_world_{w}_{r}_0.01_32_6")["rows"][-1]; a.scatter(q["pitch"], q["power"], s=7, color=c, marker=m, lw=0, label=f"world {w}")
+    a.axhline(1, color=T1, lw=1); a.set_xscale("log"); a.set_yscale("log"); a.set_ylim(.5, 20); a.set_xlabel("pitch of the wave"); a.set_title(n, fontsize=9, loc="left"); a.legend(frameon=False, fontsize=8, loc="upper left"); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+ax[0].set_ylabel("loudness (1 = quiet)"); f.tight_layout(w_pad=2); save(f, "fig_gate")
