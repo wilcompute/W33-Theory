@@ -1,0 +1,77 @@
+\section{Protected relational histories, flux capacity and directional stress}\label{sec:clock_flux_stress}
+The previous pass established a protected ternary clock but supplied the joint history, and exposed a scalar-stress blind spot of the small Regge star. The following eight investigations address those two deficits and several independent continuum tests. Parallel 13160 was reserved for a runaway-wave and light-on-curved-star study at the start of this pass; its prior phase-kickback and silent-birth results are preserved. All comparators below have explicit supplied ingredients.
+
+\subsection{A stationary microscopic exchange parent for the two clock history}
+Let $P$ be the product of the two protected six-qutrit singlet codes, with the first pair of each block antisymmetric. Keep both physical parents on and add four positive matching swaps between the two sets of four residual constituents, subtracting their scalar compression. This directly couples twelve fundamental qutrits rather than supplying a logical Bell gate. The virtual excitation energy is exactly six. The leading effective Hamiltonian in the nine-dimensional product code is
+\[
+ H_2=-\frac{73}{108}I-\frac1{24}\sum_{i<j}S_{A,ij}S_{B,ij}.
+\]
+The four residual constituents of each block carry the real sign-standard representation of $S_4$. Its tensor square contains a unique singlet; the simultaneous class sum gives a unique correlated history $\sum_n|n,n\rangle/\sqrt3$ and leading gap $g^2/6$. Reverse the energy order of the second clock by a small term without making any net physical exchange coupling negative. The matched history then has fixed total bare clock energy $4\varepsilon$. Matching preserves aligned pair parities so the corresponding energy difference constraint holds through the virtual sectors. Interaction energy must be included in the full conserved preparation energy. \C{L1370}
+
+The 462-dimensional global singlet sector (98 after fixing pair antisymmetry) can be diagonalized directly. At $g=.05$ the physical gap is $.0004197925$, rigorous lower $.000199379$, bare code weight $.9996131$, and conditional history fidelity one. Diagonal permutation symmetry fixes the bare projected history exactly. Conjugating the microscopic exchange parent by the native relative clock evolution yields three phase-selective spectral filters. At $g=.05$ the bare history acceptance is $.9996131$ for the matching offset and below $4\,10^{-24}$ for the other offsets in the numerical test. Preparation by cooling under the static parent is now energetically specified, not dependent on a repeated pulse train. A physical bath, exact readout circuit, initialization and switching work remain explicit requirements. \C{L1371}
+
+\subsection{Recurrent exchange scheduling from physical eligibility}
+On a compact spatial cylinder of length $L$, equal-mass relativistic hard points travel inertially until their next nearest-neighbor encounter. Swap their velocities at each collision. Their actual eligibility and positions select the next event; no preprogrammed pulse list is needed. The ghost-line mapping gives the exact cumulative count as a sum of absolute integer floor differences over pairs:
+\[
+ |C(t)-Rt|<\binom N2,\qquad
+ R=L^{-1}\sum_{i<j}|v_i-v_j|.
+\]
+The calibrated time error is uniformly bounded, not a random-walk error growing with total time. Distributed odd-modulus counters increment on both participants; half their sum modulo the counter size recovers the event count, reversible with finite alias capacity. Forty-eight event histories containing 31,702 actual collisions matched the independent floor count, and reversed records returned to zero. Position reversal error was $1.05\,10^{-13}$. This is a classical supplied cylindrical spacetime and record law, not geometry-free quantum scheduling. \C{L1372}
+
+Equal energy, momentum, size and particle count do not select a unique collision-clock rate. At $N=4,E/m=6,P=0,L=1$ two examples give $5.96285$ and $5.19615$. The maximum is $6.1305335$, optimized by a mirrored velocity allocation: for sorted coefficients $c_i=2i-N-1$, the Lorentz factors satisfy $\gamma_i^2\sqrt{\gamma_i^2-1}=|c_i|/\lambda$. At high energy the maximal rate approaches $\lfloor N^2/2\rfloor/L$. A clock calibrated by actual exchanges therefore also needs its distribution of moving carriers. \C{L1373}
+
+\subsection{Local budgets force clock phase onto geometry; a capacity theorem}
+As a distinct model, impose two local integer energy budgets on equal clock ladders with fixed sum $q=d-1$. A chain from $A$ to $B$ carries flux $E_j=q-n$ for clocks $|n,q-n\rangle$. The relative phase histories now involve every link:
+\[
+ |k\rangle=\frac1{\sqrt d}\sum_n e^{2\pi i kn/d}|n,q-n,E_j=q-n\rangle .
+\]
+An undressed relative shift violates the local budget. Every phase-changing matrix element requires both endpoints and the entire flux path, and erasing any register makes the phase histories identical. This is a supplied integer constraint, not a derived gravitational law. \C{L1374}
+
+Two parallel paths allow approximate protection. Split the flux as $E_1=t+\lfloor(q-n)/2\rfloor$, $E_2=-t+\lceil(q-n)/2\rceil$, and encode a coherent reference wave over $L$ consecutive values of $t$. For one-path erasure, lost-flux probabilities $p_n(e)$ determine the exact optimal maximally-entangled-state fidelity via
+\[
+ F_e=d^{-2}\sum_{n,m,e}\sqrt{p_n(e)p_m(e)}.
+\]
+For ternary clocks the uniform and sine-shaped reference amplitudes give respectively $1-4/(9L)$ and $(5+4\cos(\pi/(L+1)))/9$. At $L=257$ these are $.998270644$ and $.999967051$. Any bounded incident flux reference, even a different encoding, must reveal at least part of an endpoint's energy change: for $p$ incident links of capacity $\pm M$, some link has total variation distance at least $(d-1)/(2Mp)$ for the two extreme energy labels. Its best entanglement infidelity is at least $[(d-1)/(2Mp)]^2/d^2$. Exact protection against every link loss is impossible in this model; a coherent reference can approach it quadratically with capacity. The construction still needs a physical energetic flux law and recovery circuit. \C{L1375}
+
+\subsection{Full constant-stress sensitivity by physical Regge refinement}
+For a simplex of volume $V$, barycentric gradients $g_i$ and interior weights $\lambda_i$, the actual relaxed scalar radial metric derivative for constant gradient covariance $T$ is
+\[
+ M_c=\operatorname{tr}(BT),\quad
+ Q=\frac V2\sum_i g_i g_i^T/\lambda_i,\quad B=\tfrac12\operatorname{tr}Q\,I-Q.
+\]
+Subdivide the regular simplex into five cells, subdivide those at their centroids, then select one grandchild adjacent to each of ten original internal tetrahedral faces. Insert ten additional vertices, with weight $1/20$ at the second-level center and $19/80$ at the remaining four vertices. The resulting actual mesh has 21 vertices and 65 four-simplices. The ten new radial directions independently measure all ten constant stress components. In the near-face limit their normalized responses are trace reversals of the ten regular-simplex edge projectors, which span $\mathrm{Sym}(4)$. At the chosen finite insertion the rational coefficient determinant is nonzero, and physical singular values range $.683309$ to $1.71340$. Direct relaxed scalar FE derivatives agree to $2.20\,10^{-12}$. The original blind point also becomes detectable in the literal enlarged mesh (singular values $.242836$ to $1.74428$). \C{L1376}
+
+This repairs observability, not the complete equations of motion. In a separate symmetric 25-cell nested mesh, both sourced radial equations solve below $3.1\,10^{-13}$, yet the third shape derivative divided by coupling squared remains positive in all 20 tested configurations. At coupling $.01$ it ranges $.00221331$ to $.207349$. A larger geometry that detects all stress is therefore necessary but not sufficient for exact sourced displacement symmetry. \C{L1377}
+
+\subsection{Three-dimensional lapse order forces an oriented spin response}
+For $H=\alpha\cdot p+m\beta$ and $H[N]=\{N,H\}/2$ in the flat continuum comparator, direct multiplication gives
+\[
+ i[H[N],H[M]]=\tfrac12\{w,p\}I
+   -\tfrac i4[\alpha\cdot\nabla N,\alpha\cdot\nabla M]
+ =D_w I+\tfrac14\boldsymbol\Sigma\cdot\nabla\times w,
+ \quad w=N\nabla M-M\nabla N .
+\]
+The second term is a spin-frame turn, identically invisible to the former one-dimensional test. For $N=\cos x,M=\cos y$ at $x=y=\pi/2$ it is $\Sigma_z/2$. The exact Fourier identities were checked on 150 integer triples and masses (residual $1.13\,10^{-14}$). With three-dimensional central differences, the supplied squared Wilson mass $(\sum_i(1-\cos ak_i))^2/a$ removes all seven extra corner zeros and changes fixed smooth-mode matrix elements at order $a^3$, preserving quadratic bracket convergence. At 384 sites the ordinary/squared Wilson errors are $.00947109$ and $.000703748$; ignoring spin leaves a continuum error $.0650481$. \C{L1378}
+
+Two symmetric tracefree affine strains individually have no first-order polar rotation, but their order commutator has rotation $I+t^2[A,B]+O(t^3)$. For orthogonal traceless shear matrices in the $xy$ plane and $t=.0125$, the actual polar angle is $-.000312565$, with spin half-angle $-.000156283$. This is why a spinorial lift on a fixed metric cannot represent arbitrary deformation brackets by ignoring the symmetric frame response. A dynamical frame and a stress-complete geometry must enter the mixed constraints together. This is a calibration condition, not a full gravitational field equation. \C{L1379}
+
+\subsection{A scale-flow photon diagnostic that cannot counterfeit light}
+Previous integer flux decimation had an exact coarse covariance transfer. In the separate limit of increasing block factor $b$ at fixed nonzero coarse momentum, sharp integer floor-map flux variances are instead ultraviolet-boundary dominated. For plaquette orientation $I$ and transverse $j$ with $K_j\ne0$, the actual pure Villain high-momentum lower yields
+\[
+ (K_c)_{II}\ge \beta c_\beta b\sin^2(K_j/2)/(8\pi^2),\qquad b\ge4
+\]
+at sufficiently weak coupling with the earlier positive $c_\beta$. Even the Gaussian sharp block variance is proportional to $b$, with coefficient set by a three-dimensional lattice Green function. It is not evidence of an acoustic pole. \C{L1380}
+
+Average all translated block maps instead. This rational, chain-respecting probe has an extra product of Dirichlet-kernel factors; Parseval bounds its covariance uniformly by $\beta I$ for all $b$. Its alias weights are summable, so if fine infrared response tends to zero, the smoothed probe also tends to zero; a nonzero fine lower transfers to the low alias near zero coarse momentum. At $b=512$ the sharp Gaussian value is $86.50495$ versus smoothed $.5347937$. This gives a scale-clean observable but not a new integer Villain action or the missing positive fixed-coupling infrared floor. \C{L1381}
+
+\subsection{Physical topological syndromes mediate charged interactions}
+Rather than average the previous virtual logical coupling, retain the actual detectable Wen syndromes of two selected sites. The 16 Pauli-orbit states have distinct syndromes. Couple them to a genuine spinful hopping bath with 16 fermionic Fock states; exact coherent dynamics takes place in a 256-dimensional sector. Integrating out the virtual syndrome excitations gives an attractive five-flavor density Gram of rank two, with nonzero eigenvalues $2.8022855\,10^{-7}$ and $4.1535321\,10^{-10}$ in the tested $g=10,K=1$ comparator. At effective coupling scale 100, a charge-minus-one pair has binding $-.003461614$, spin gap $.009059975$, retained Wen vacuum $.998990$ and coherence $.72161$. Thirty-six dynamic cases were checked; larger coupling scales are effective-model extrapolations. \C{L1382}
+
+The fourth-order cross-syndrome coefficient is $2/E^3-4/(E^2 E_{ij})$ for the specified pair of couplings, negative when the excitations share a plaquette, zero if disjoint. The diagonal-neighbor case gives a stronger attraction than axial neighbors. Twelve static comparisons verify this coefficient against the exact effective Hamiltonian. This suggests a pairing channel from native topological excitation costs, not a demonstrated gauge-symmetric chiral mass or condensation. \C{L1383}
+
+\subsection{A causal birth with reciprocal recoil, and the self-redshift danger}
+Append one decoupled oscillator vacuum at the end of a chain and join it via a local spring $g(x)=x^2$ controlled by a canonical massive coordinate $x$. The full Gaussian covariance evolves under its instantaneous nearest-neighbor Hamiltonian while the geometry receives the reciprocal force $-x\langle(q_{\rm new}-q_{\rm end})^2\rangle$. Total energy $P_x^2/(2I)+\tfrac12\operatorname{tr}(P_{\rm cov}+K(x)Q_{\rm cov})$ is exactly conserved. Joining to $x=1$ requires initial geometry kinetic energy at least the vacuum energy increase. Subthreshold drives turn around. For $m=.3$, drive 2.5 times threshold, increasing inertia from $.05$ to 500 reduces excitation/threshold from $1.32630$ to $.0113903$ while crossing time increases from $.18885$ to $15.45566$. Maximum energy drift $6.95\,10^{-11}$. Exact quiet global squeeze is replaced by local dynamics and recoverable energy accounting, but finite closed motion does not automatically dissipate all excitation. \C{L1384}
+
+External lapse multiplying both matter and geometry energies restores the integrated energy-source identity including binding. Promoting the same field to its own lapse gives a new obstruction: along a uniform negative log-lapse $-R$, every positive local stiffness and matter term vanishes, including a fixed Dirichlet boundary cost proportional to $R^2e^{-R/2}$. The naive fully self-redshifted positive Hamiltonian has infimum zero unattained, rather than a stable positive vacuum. At length 32 and $R=64$ total energy is $5.19\,10^{-11}$. A genuine gravitational constraint must distinguish external calibration from an active lapse; universal matter redshift alone cannot select it. \C{L1385}
+
+Evidence: each claim links its derivation, limitations, literature and standalone executable evidence in the ledger.

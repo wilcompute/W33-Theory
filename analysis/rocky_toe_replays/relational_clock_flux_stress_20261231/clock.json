@@ -1,0 +1,129 @@
+{
+  "global_singlet_dimension": 462,
+  "anti_pair_selected_dimension": 98,
+  "logical_rank": 9,
+  "alignment_dimension": 26,
+  "second_order_spectrum": [
+    -0.9259259259259255,
+    -0.7592592592592592,
+    -0.7592592592592587,
+    -0.7592592592592582,
+    -0.6759259259259259,
+    -0.6759259259259256,
+    -0.5925925925925927,
+    -0.5925925925925922,
+    -0.5925925925925919
+  ],
+  "matched_second_order_spectrum": [
+    -0.9259259259259258,
+    -0.7592592592592585,
+    -0.6759259259259258
+  ],
+  "second_order_relative_offset_energies": [
+    -0.9259259259259257,
+    -0.7175925925925923,
+    -0.7175925925925923
+  ],
+  "rotated_microscopic_conjugation_checks": 6,
+  "max_conjugation_residual": 3.510833468576701e-16,
+  "native_ground_test_g": 0.05,
+  "native_ground_filter_acceptance": [
+    [
+      0.9996130965887451,
+      3.771994981614169e-24,
+      3.771370208234204e-24
+    ],
+    [
+      3.773861806636697e-24,
+      0.9996130965887449,
+      3.773143379403654e-24
+    ],
+    [
+      3.773105611924148e-24,
+      3.7735162624601306e-24,
+      0.9996130965887453
+    ]
+  ],
+  "surveys": [
+    {
+      "g": 0.001,
+      "ground_energy": -9.25960796437415e-07,
+      "nearest_gap": 1.6669438642124536e-07,
+      "rigorous_perturbative_gap_lower_bound": 1.6501882534999108e-07,
+      "all_other_irrep_band_gap_lower_bound": 0.9946666666666667,
+      "bare_code_probability": 0.9999998456674088,
+      "conditional_history_fidelity": 1.0000000000000004,
+      "relative_energy_residual": 6.62955479749372e-09
+    },
+    {
+      "g": 0.003,
+      "ground_energy": -8.334268925844674e-06,
+      "nearest_gap": 1.5007455536334234e-06,
+      "rigorous_perturbative_gap_lower_bound": 1.4554134480420752e-06,
+      "all_other_irrep_band_gap_lower_bound": 0.984,
+      "bare_code_probability": 0.9999986108008985,
+      "conditional_history_fidelity": 1.0,
+      "relative_energy_residual": 5.551945233424322e-10
+    },
+    {
+      "g": 0.005,
+      "ground_energy": -2.3152452265350544e-05,
+      "nearest_gap": 4.1701045707046e-06,
+      "rigorous_perturbative_gap_lower_bound": 3.959806561920558e-06,
+      "all_other_irrep_band_gap_lower_bound": 0.9733333333333334,
+      "bare_code_probability": 0.9999961405533494,
+      "conditional_history_fidelity": 1.0,
+      "relative_energy_residual": 5.249801149353995e-10
+    },
+    {
+      "g": 0.01,
+      "ground_energy": -9.262647864993629e-05,
+      "nearest_gap": 1.6693894747353517e-05,
+      "rigorous_perturbative_gap_lower_bound": 1.5002903701022505e-05,
+      "all_other_irrep_band_gap_lower_bound": 0.9466666666666667,
+      "bare_code_probability": 0.9999845568099907,
+      "conditional_history_fidelity": 1.0,
+      "relative_energy_residual": 1.477711911168668e-10
+    },
+    {
+      "g": 0.025,
+      "ground_energy": -0.0005792075032495939,
+      "nearest_gap": 0.00010457915366724965,
+      "rigorous_perturbative_gap_lower_bound": 7.774518832979418e-05,
+      "all_other_irrep_band_gap_lower_bound": 0.8666666666666667,
+      "bare_code_probability": 0.9999033894390302,
+      "conditional_history_fidelity": 1.0000000000000004,
+      "relative_energy_residual": 3.637401491237972e-11
+    },
+    {
+      "g": 0.05,
+      "ground_energy": -0.002318502171548343,
+      "nearest_gap": 0.0004197925341590425,
+      "rigorous_perturbative_gap_lower_bound": 0.00019937891853454335,
+      "all_other_irrep_band_gap_lower_bound": 0.7333333333333334,
+      "bare_code_probability": 0.9996130965887455,
+      "conditional_history_fidelity": 1.0,
+      "relative_energy_residual": 8.136158418436749e-12
+    },
+    {
+      "g": 0.1,
+      "ground_energy": -0.009283255919066757,
+      "nearest_gap": 0.0016888555417591822,
+      "rigorous_perturbative_gap_lower_bound": 0,
+      "all_other_irrep_band_gap_lower_bound": 0.4666666666666667,
+      "bare_code_probability": 0.9984508474068742,
+      "conditional_history_fidelity": 1.0000000000000004,
+      "relative_energy_residual": 2.38209454080383e-12
+    },
+    {
+      "g": 0.15,
+      "ground_energy": -0.02089575092708911,
+      "nearest_gap": 0.0038152666935733284,
+      "rigorous_perturbative_gap_lower_bound": 0,
+      "all_other_irrep_band_gap_lower_bound": 0.20000000000000007,
+      "bare_code_probability": 0.9965173700075315,
+      "conditional_history_fidelity": 1.0,
+      "relative_energy_residual": 9.256970194143239e-13
+    }
+  ]
+}

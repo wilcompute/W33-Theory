@@ -1,0 +1,726 @@
+{
+  "codes": [
+    {
+      "d": 3,
+      "L": 5,
+      "capacity": 3,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.911111111111111,
+        0.911111111111111
+      ],
+      "extreme_clock_distinguishability": [
+        0.19999999999999998,
+        0.19999999999999998
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0030864197530864196
+    },
+    {
+      "d": 3,
+      "L": 5,
+      "capacity": 3,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.940455735015306,
+        0.940455735015306
+      ],
+      "extreme_clock_distinguishability": [
+        0.33333333333333326,
+        0.3333333333333333
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0030864197530864196
+    },
+    {
+      "d": 3,
+      "L": 9,
+      "capacity": 5,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9506172839506175,
+        0.9506172839506175
+      ],
+      "extreme_clock_distinguishability": [
+        0.1111111111111111,
+        0.1111111111111111
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0011111111111111113
+    },
+    {
+      "d": 3,
+      "L": 9,
+      "capacity": 5,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9782473405756238,
+        0.9782473405756238
+      ],
+      "extreme_clock_distinguishability": [
+        0.2,
+        0.19999999999999998
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0011111111111111113
+    },
+    {
+      "d": 3,
+      "L": 17,
+      "capacity": 9,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9738562091503269,
+        0.9738562091503269
+      ],
+      "extreme_clock_distinguishability": [
+        0.058823529411764705,
+        0.058823529411764705
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0003429355281207133
+    },
+    {
+      "d": 3,
+      "L": 17,
+      "capacity": 9,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9932478902276478,
+        0.993247890227648
+      ],
+      "extreme_clock_distinguishability": [
+        0.1111111111111111,
+        0.11111111111111112
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0003429355281207133
+    },
+    {
+      "d": 3,
+      "L": 33,
+      "capacity": 17,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9865319865319864,
+        0.9865319865319864
+      ],
+      "extreme_clock_distinguishability": [
+        0.030303030303030307,
+        0.030303030303030307
+      ],
+      "universal_worst_erasure_infidelity_lower": 9.611687812379854e-05
+    },
+    {
+      "d": 3,
+      "L": 33,
+      "capacity": 17,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9981040783533488,
+        0.9981040783533486
+      ],
+      "extreme_clock_distinguishability": [
+        0.05882352941176472,
+        0.058823529411764705
+      ],
+      "universal_worst_erasure_infidelity_lower": 9.611687812379854e-05
+    },
+    {
+      "d": 3,
+      "L": 65,
+      "capacity": 33,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.993162393162395,
+        0.993162393162395
+      ],
+      "extreme_clock_distinguishability": [
+        0.015384615384615387,
+        0.015384615384615387
+      ],
+      "universal_worst_erasure_infidelity_lower": 2.5507601265177026e-05
+    },
+    {
+      "d": 3,
+      "L": 65,
+      "capacity": 33,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.999496595192448,
+        0.999496595192448
+      ],
+      "extreme_clock_distinguishability": [
+        0.03030303030303031,
+        0.03030303030303031
+      ],
+      "universal_worst_erasure_infidelity_lower": 2.5507601265177026e-05
+    },
+    {
+      "d": 3,
+      "L": 129,
+      "capacity": 65,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9965546942291144,
+        0.9965546942291144
+      ],
+      "extreme_clock_distinguishability": [
+        0.007751937984496125,
+        0.007751937984496125
+      ],
+      "universal_worst_erasure_infidelity_lower": 6.574621959237345e-06
+    },
+    {
+      "d": 3,
+      "L": 129,
+      "capacity": 65,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.999870228480085,
+        0.9998702284800852
+      ],
+      "extreme_clock_distinguishability": [
+        0.015384615384615382,
+        0.01538461538461538
+      ],
+      "universal_worst_erasure_infidelity_lower": 6.574621959237345e-06
+    },
+    {
+      "d": 3,
+      "L": 257,
+      "capacity": 129,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.998270644185038,
+        0.998270644185038
+      ],
+      "extreme_clock_distinguishability": [
+        0.003891050583657587,
+        0.003891050583657587
+      ],
+      "universal_worst_erasure_infidelity_lower": 1.6692372920964953e-06
+    },
+    {
+      "d": 3,
+      "L": 257,
+      "capacity": 129,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9999670509836734,
+        0.9999670509836736
+      ],
+      "extreme_clock_distinguishability": [
+        0.007751937984496127,
+        0.007751937984496129
+      ],
+      "universal_worst_erasure_infidelity_lower": 1.6692372920964953e-06
+    },
+    {
+      "d": 5,
+      "L": 5,
+      "capacity": 4,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.84,
+        0.84
+      ],
+      "extreme_clock_distinguishability": [
+        0.39999999999999997,
+        0.39999999999999997
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0025
+    },
+    {
+      "d": 5,
+      "L": 5,
+      "capacity": 4,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.8690255271498637,
+        0.8690255271498637
+      ],
+      "extreme_clock_distinguishability": [
+        0.5833333333333333,
+        0.5833333333333333
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0025
+    },
+    {
+      "d": 5,
+      "L": 9,
+      "capacity": 6,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9111111111111114,
+        0.9111111111111114
+      ],
+      "extreme_clock_distinguishability": [
+        0.2222222222222222,
+        0.2222222222222222
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0011111111111111111
+    },
+    {
+      "d": 5,
+      "L": 9,
+      "capacity": 6,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.949005575011666,
+        0.949005575011666
+      ],
+      "extreme_clock_distinguishability": [
+        0.3809016994374947,
+        0.3809016994374948
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0011111111111111111
+    },
+    {
+      "d": 5,
+      "L": 17,
+      "capacity": 10,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9529411764705884,
+        0.9529411764705884
+      ],
+      "extreme_clock_distinguishability": [
+        0.11764705882352941,
+        0.11764705882352941
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0004000000000000001
+    },
+    {
+      "d": 5,
+      "L": 17,
+      "capacity": 10,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9835946063646194,
+        0.9835946063646195
+      ],
+      "extreme_clock_distinguishability": [
+        0.21887181226588376,
+        0.2188718122658838
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0004000000000000001
+    },
+    {
+      "d": 5,
+      "L": 33,
+      "capacity": 18,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9757575757575755,
+        0.9757575757575755
+      ],
+      "extreme_clock_distinguishability": [
+        0.060606060606060615,
+        0.060606060606060615
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0001234567901234568
+    },
+    {
+      "d": 5,
+      "L": 33,
+      "capacity": 18,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9953082271607636,
+        0.9953082271607636
+      ],
+      "extreme_clock_distinguishability": [
+        0.11714626763776183,
+        0.11714626763776181
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0001234567901234568
+    },
+    {
+      "d": 5,
+      "L": 65,
+      "capacity": 34,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9876923076923094,
+        0.9876923076923094
+      ],
+      "extreme_clock_distinguishability": [
+        0.030769230769230774,
+        0.030769230769230774
+      ],
+      "universal_worst_erasure_infidelity_lower": 3.460207612456748e-05
+    },
+    {
+      "d": 5,
+      "L": 65,
+      "capacity": 34,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.998742807576936,
+        0.998742807576936
+      ],
+      "extreme_clock_distinguishability": [
+        0.06053745337231947,
+        0.060537453372319465
+      ],
+      "universal_worst_erasure_infidelity_lower": 3.460207612456748e-05
+    },
+    {
+      "d": 5,
+      "L": 129,
+      "capacity": 66,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9937984496124045,
+        0.9937984496124045
+      ],
+      "extreme_clock_distinguishability": [
+        0.01550387596899225,
+        0.01550387596899225
+      ],
+      "universal_worst_erasure_infidelity_lower": 9.182736455463728e-06
+    },
+    {
+      "d": 5,
+      "L": 129,
+      "capacity": 66,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9996744403109478,
+        0.9996744403109478
+      ],
+      "extreme_clock_distinguishability": [
+        0.030760247898710198,
+        0.030760247898710208
+      ],
+      "universal_worst_erasure_infidelity_lower": 9.182736455463728e-06
+    },
+    {
+      "d": 5,
+      "L": 257,
+      "capacity": 130,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9968871595330708,
+        0.9968871595330708
+      ],
+      "extreme_clock_distinguishability": [
+        0.007782101167315174,
+        0.007782101167315174
+      ],
+      "universal_worst_erasure_infidelity_lower": 2.366863905325444e-06
+    },
+    {
+      "d": 5,
+      "L": 257,
+      "capacity": 130,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9999171541322596,
+        0.9999171541322596
+      ],
+      "extreme_clock_distinguishability": [
+        0.015502726627306746,
+        0.01550272662730675
+      ],
+      "universal_worst_erasure_infidelity_lower": 2.366863905325444e-06
+    },
+    {
+      "d": 9,
+      "L": 5,
+      "capacity": 6,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.7037037037037036,
+        0.7037037037037036
+      ],
+      "extreme_clock_distinguishability": [
+        0.7999999999999999,
+        0.7999999999999999
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0013717421124828531
+    },
+    {
+      "d": 9,
+      "L": 5,
+      "capacity": 6,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.7001581842111362,
+        0.7001581842111362
+      ],
+      "extreme_clock_distinguishability": [
+        0.9166666666666665,
+        0.9166666666666665
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0013717421124828531
+    },
+    {
+      "d": 9,
+      "L": 9,
+      "capacity": 8,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.8353909465020578,
+        0.8353909465020578
+      ],
+      "extreme_clock_distinguishability": [
+        0.44444444444444453,
+        0.44444444444444453
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0007716049382716049
+    },
+    {
+      "d": 9,
+      "L": 9,
+      "capacity": 8,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.8645632542701143,
+        0.8645632542701145
+      ],
+      "extreme_clock_distinguishability": [
+        0.6927050983124842,
+        0.6927050983124841
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0007716049382716049
+    },
+    {
+      "d": 9,
+      "L": 17,
+      "capacity": 12,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9128540305010893,
+        0.9128540305010895
+      ],
+      "extreme_clock_distinguishability": [
+        0.23529411764705885,
+        0.23529411764705885
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0003429355281207133
+    },
+    {
+      "d": 9,
+      "L": 17,
+      "capacity": 12,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9528333811643982,
+        0.9528333811643984
+      ],
+      "extreme_clock_distinguishability": [
+        0.4247460935939329,
+        0.424746093593933
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.0003429355281207133
+    },
+    {
+      "d": 9,
+      "L": 33,
+      "capacity": 20,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9551066217732882,
+        0.9551066217732882
+      ],
+      "extreme_clock_distinguishability": [
+        0.12121212121212123,
+        0.12121212121212123
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.00012345679012345682
+    },
+    {
+      "d": 9,
+      "L": 33,
+      "capacity": 20,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.985994985503741,
+        0.985994985503741
+      ],
+      "extreme_clock_distinguishability": [
+        0.23230642437565174,
+        0.23230642437565177
+      ],
+      "universal_worst_erasure_infidelity_lower": 0.00012345679012345682
+    },
+    {
+      "d": 9,
+      "L": 65,
+      "capacity": 36,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.977207977207979,
+        0.977207977207979
+      ],
+      "extreme_clock_distinguishability": [
+        0.06153846153846155,
+        0.06153846153846155
+      ],
+      "universal_worst_erasure_infidelity_lower": 3.8103947568968146e-05
+    },
+    {
+      "d": 9,
+      "L": 65,
+      "capacity": 36,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9961814127854367,
+        0.9961814127854367
+      ],
+      "extreme_clock_distinguishability": [
+        0.1208010991274072,
+        0.1208010991274072
+      ],
+      "universal_worst_erasure_infidelity_lower": 3.8103947568968146e-05
+    },
+    {
+      "d": 9,
+      "L": 129,
+      "capacity": 68,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9885156474303777,
+        0.9885156474303777
+      ],
+      "extreme_clock_distinguishability": [
+        0.0310077519379845,
+        0.0310077519379845
+      ],
+      "universal_worst_erasure_infidelity_lower": 1.0679653124866504e-05
+    },
+    {
+      "d": 9,
+      "L": 129,
+      "capacity": 68,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.999003000474319,
+        0.999003000474319
+      ],
+      "extreme_clock_distinguishability": [
+        0.06148458529524848,
+        0.0614845852952485
+      ],
+      "universal_worst_erasure_infidelity_lower": 1.0679653124866504e-05
+    },
+    {
+      "d": 9,
+      "L": 257,
+      "capacity": 132,
+      "smooth": false,
+      "entanglement_fidelity": [
+        0.9942354806168002,
+        0.9942354806168002
+      ],
+      "extreme_clock_distinguishability": [
+        0.015564202334630349,
+        0.015564202334630349
+      ],
+      "universal_worst_erasure_infidelity_lower": 2.8341779183530027e-06
+    },
+    {
+      "d": 9,
+      "L": 257,
+      "capacity": 132,
+      "smooth": true,
+      "entanglement_fidelity": [
+        0.9997452855174439,
+        0.9997452855174439
+      ],
+      "extreme_clock_distinguishability": [
+        0.03100085656950039,
+        0.031000856569500412
+      ],
+      "universal_worst_erasure_infidelity_lower": 2.8341779183530027e-06
+    }
+  ],
+  "chains": [
+    {
+      "d": 3,
+      "ell": 1,
+      "minimum_phase_operator_support": 3,
+      "phase_marginal_residual": 1.5730253331496306e-16
+    },
+    {
+      "d": 3,
+      "ell": 2,
+      "minimum_phase_operator_support": 4,
+      "phase_marginal_residual": 1.5730253331496306e-16
+    },
+    {
+      "d": 3,
+      "ell": 4,
+      "minimum_phase_operator_support": 6,
+      "phase_marginal_residual": 1.5730253331496306e-16
+    },
+    {
+      "d": 3,
+      "ell": 8,
+      "minimum_phase_operator_support": 10,
+      "phase_marginal_residual": 1.5730253331496306e-16
+    },
+    {
+      "d": 3,
+      "ell": 16,
+      "minimum_phase_operator_support": 18,
+      "phase_marginal_residual": 1.5730253331496306e-16
+    },
+    {
+      "d": 5,
+      "ell": 1,
+      "minimum_phase_operator_support": 3,
+      "phase_marginal_residual": 2.0602650460422272e-16
+    },
+    {
+      "d": 5,
+      "ell": 2,
+      "minimum_phase_operator_support": 4,
+      "phase_marginal_residual": 2.0602650460422272e-16
+    },
+    {
+      "d": 5,
+      "ell": 4,
+      "minimum_phase_operator_support": 6,
+      "phase_marginal_residual": 2.0602650460422272e-16
+    },
+    {
+      "d": 5,
+      "ell": 8,
+      "minimum_phase_operator_support": 10,
+      "phase_marginal_residual": 2.0602650460422272e-16
+    },
+    {
+      "d": 5,
+      "ell": 16,
+      "minimum_phase_operator_support": 18,
+      "phase_marginal_residual": 2.0602650460422272e-16
+    },
+    {
+      "d": 9,
+      "ell": 1,
+      "minimum_phase_operator_support": 3,
+      "phase_marginal_residual": 1.5456815569734693e-15
+    },
+    {
+      "d": 9,
+      "ell": 2,
+      "minimum_phase_operator_support": 4,
+      "phase_marginal_residual": 1.5456815569734693e-15
+    },
+    {
+      "d": 9,
+      "ell": 4,
+      "minimum_phase_operator_support": 6,
+      "phase_marginal_residual": 1.5456815569734693e-15
+    },
+    {
+      "d": 9,
+      "ell": 8,
+      "minimum_phase_operator_support": 10,
+      "phase_marginal_residual": 1.5456815569734693e-15
+    },
+    {
+      "d": 9,
+      "ell": 16,
+      "minimum_phase_operator_support": 18,
+      "phase_marginal_residual": 1.5456815569734693e-15
+    }
+  ]
+}
