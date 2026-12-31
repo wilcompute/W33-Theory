@@ -1,0 +1,82 @@
+\section{Tetrahedral projective geometry from winding exchange}\label{sec:tetra-winding}
+The earlier BT805 construction represents the 15 points of $PG(3,2)$ by nonempty subsets of the four tetrahedral vertices, with symmetric difference as binary addition. The two Steiner systems of the Cs\'asz\'ar map are Fano systems. Pass295 identifies the self-dual tetrahedron as the strict polyhedral hinge between the vertex-complete and face-complete toroidal maps. The new step below is to obtain the 35 projective lines and their full incidence from the actual winding lattices of the eight Heawood torus embeddings, rather than from their cell counts alone.
+
+\subsection{Four winding modules reveal the prime seven}
+Use a spanning tree of the Heawood graph to identify the integer link coefficient lattice with $\mathbb Z^8$. The eight unoriented torus face systems have integral face matrices $F_i$ and primitive rank-two flat winding lattices $L_i=\ker_{\mathbb Z} F_i$. Each face matrix has Smith invariants $1^6$. The complete integer computation of $L(S)=\sum_{i\in S} L_i$ over all 255 nonempty subsets is
+\[
+\begin{array}{c|r|l}
+|S|&\text{number}&\text{nonzero Smith factors}\\\hline
+1&8&1^2\\
+2&28&1^4\\
+3&56&1^6\\
+4&42&1^7\\
+4&28&1^7,7\\
+5,6,7,8&56,28,8,1&1^8
+\end{array}
+\]
+Thus any three modules are independent; any five generate the whole lattice. Four is the only anomalous grouping. Complementing four chosen tori preserves their type, so there are exactly 21 rank-seven partitions and 14 full-rank partitions of index seven. Reduction over every field except characteristic seven preserves these ranks; in characteristic seven all 70 halves instead have rank seven, with 70 distinct annihilator lines. The integral free-quotient versus torsion-quotient distinction is $\mathbb Z$ versus $\mathbb Z/7$. This seven is a torsion invariant of the computed winding generators, not a fitted radix. \C{L1615}
+
+For each of the 42 rank-seven halves the primitive integer normal lifts to a divergence-free cycle chain on the 21 physical links, with 16 nonzero coefficients of absolute magnitude one or two. The two normals of a complementary rank-seven partition both vanish on a distinguished edge and have twelve overlapping nonzero coordinates. The induced labels of these edge partitions are derived by symmetry below. This is a constraint on combinations of windings, not physical energy of a gravitational field. \C{L1616}
+
+\subsection{Exact Klein incidence and two tetrahedral packets}
+Construct all 336 graph automorphisms, including 168 Fano collineations. Their action on the 35 four-versus-four partitions has orbits 21 and 14 (collineation orbits 21,7,7). Exact equality of stabilizers yields equivariant maps to the graph edges and the graph vertices, respectively; all 11760 identities pass. The Smith-defective rank-seven halves label the 21 edges, and the index-seven halves label 14 vertices. Fix a Fano plane $H\subset\mathbb F_2^4$ and a point $r$ outside it. The projective lines divide into seven in $H$, seven through $r$, and 21 remaining flag lines $\{p,r+x,r+x+p\}$, with $p$ in the Fano line spanned by $p,x$. This gives an actual bijection from the 35 winding partitions to all lines of $PG(3,2)$, via the two sublattices and incidence flags of Heawood. For all 595 distinct pairs, their projective lines meet precisely when their chosen half-subsets overlap in an even number of tori. This property is invariant under complementation. \C{L1617}
+
+In particular, the correspondence extends to a linear isometry of the six-dimensional even-subset quotient $\mathbb F_2^{8,\mathrm{even}}/\langle\mathbf1\rangle$ to the six coordinate pairs of the tetrahedron. The Pl\"ucker image of $\{a,b,a+b\}$ is $p_{ij}=a_i b_j+a_j b_i$, and
+\[
+q=p_{12}p_{34}+p_{13}p_{24}+p_{14}p_{23}=\tfrac12|S|\pmod2.
+\]
+All 4096 polar comparisons agree. The Klein and Fano/Pauli correspondence itself is established (\href{https://arxiv.org/abs/0808.3849}{primary reference}); here the integral winding lattices realize the graph-type classification. In particular it is the index-seven winding obstruction that selects the two seven-vertex families, not a postulated numerical identification. \C{L1618}
+
+At a chosen Heawood vertex, the graph stabilizer is $S_4$ of order 24. Its associated four-versus-four partition splits the eight torus realizations into two four-element packets: the index-two even subgroup $A_4$ acts transitively on both halves. Matching the common order-three member stabilizers identifies four paired labels; the full stabilizer induces all 24 permutations of them, preserving the halves for even permutations and exchanging them for odd ones. This realizes the tetrahedral orientation pair inside the torus face-system space, not merely a count $4+4=8$. It is the graph vertex-stabilizer action; one should not conflate it with arbitrary permutation of the four projective coordinate axes. \C{L1619}
+
+\subsection{All 63 Pauli directions and the winding update spectrum}
+The 28 pairs of torus realizations correspond equivariantly to all 28 Fano antiflags (the three-path interference tests of Section~\ref{sec:toroidal-phase-reciprocity}); 9408 tests pass. In the even-subset quotient these pairs are nonsingular and the 35 partitions are singular. Together with the identity they form the complete binary label space of three-qubit Pauli operators. In a supplied physical implementation assign eight Majorana modes $\gamma_i$ to the torus labels, with fixed even fermion parity. The dimension-eight sector has 64 orthogonal Hermitian even products modulo the total parity and their signs. Their exact commutation is $(-1)^{|S\cap T|}$. The 28 bilinears generate the 28-dimensional spin(8) algebra; adding one quartic to all bilinear directions produces all 63 directions of $\mathfrak{su}(8)$. Full Jordan--Wigner matrix checks and label Lie closure verify this. An actual optical interface mapping the three-path measurements into the Majorana operators is still needed. \C{L1620}
+
+For the cyclic flux register $(\mathbb Z/N)^8$, supply translation shifts over each of four winding modules with equal strength, using positive terms $I-T_a$ and their inverses. The Fourier energy is $N^2$ per active module. The full spectrum follows by binomial inversion of the number of characters annihilating any subset: for $k\le3$ it is $N^{8-2k}$; for all four it is $N$ on edge type and $\gcd(N,7)$ on vertex type. At $N=3$, direct Fourier comparison over all 6561 characters yields
+\[
+\begin{array}{c|rrrrr}
+E&0&9&18&27&36\\\hline
+\text{edge}&3&24&396&2040&4098\\
+\text{vertex}&1&32&384&2048&4096
+\end{array}
+\]
+At $N=7$ both types keep a seven-valued residue; for general $N$, the two conserved label groups are $\mathbb Z/N$ and $\mathbb Z/\gcd(N,7)$. The whole family of uniform winding-shift controls is supplied and generally nonlocal. It is a quantum update comparator of the exact integer obstruction. \C{L1621}
+
+\subsection{Can a winding autonomously select a torus?}
+Quantize the fourteen orientation bits and eight ternary gauge coordinates simultaneously. The resulting gauge-invariant sector has 107495424 basis states and 144 static minima of the previous dart-matter energy. Supply local orientation reversals and all 42 signed distinct single-link electric translations; they generate an irreducible stoquastic Hamiltonian. Exact shortest-history census gives winding changes at order three (432 pairs), geometry changes through zero winding at order six (56 pairs), and direct joint nonzero winding--geometry changes at order eight (672 pairs). Each of the last has precisely $8!=40320$ shortest histories. Numerical actual energy denominators give normalized eighth-order coefficients 2911.53--3136.46 in the specified comparator; a 256-state Feshbach corridor independently tests the first coefficient within relative error $.001101$ at $t/\delta=.005$. These are irreducible shortest histories, not a full eighth-order effective Hamiltonian. \C{L1622}
+
+All 168 collineations and overall orientation reversal act transitively on the 16 flat charts. At positive local couplings the unique positive ground state is symmetry-invariant, hence exactly uniform on flat chart labels conditional on flat geometry, despite the earlier unique conditional phase-to-geometry map for any nonzero static winding. Equal weak couplings give a leading winding block $K_{3,3,3}$, with eigenvalues $-3^{(2)},0^{(6)},6^{(1)}$; the detailed short-order coefficients and fourth-order diagonal are symmetry-consistent. Thus the unconditioned ground does not pin an absolute geometry. The individual flux and geometry must be jointly dynamical, or a symmetry-selecting preparation must be supplied. \C{L1623}
+
+\subsection{Physically interacting exceptional moving memory}
+For the nine-orbital three-fermion affine Vinberg code $C$, the complete one-loss syndrome map $D$ identifies the 36-dimensional two-fermion sector with $\mathbb C^9\otimes\mathbb C^4$. Any Hermitian logical $h$ has a physical number-conserving two-body representative $H_2=D(I_9\otimes h)D^\dagger/3$, lifting to the three-particle sector by $\sum_a c_a^\dagger H_2 c_a$. It acts exactly as $h$ on $C$ with no leakage. All 16 directions pass; a single loss slows the logical Hamiltonian to $h/3$. In this fixed-code architecture, the mean energy over the code equals the entire three-fermion sector's mean for every two-body Hamiltonian, forbidding isolation as its lowest gapped band. An explicit positive three-body affine-Weyl parent instead has spectrum $0^{(4)},3^{(8)},6^{(24)},9^{(32)},12^{(16)}$. \C{L1624}
+
+Multiplying the pair operator by $(7-2N)$, with $N$ the fermion number, makes the evolution exactly transparent to one loss. Three-body support is necessary for nontrivial continuous error-transparent gates under the fixed-code number-conserving assumptions. A four-body two-cell product gives entangling control; multiplying by $(13-2(N_A+N_B))$ (on the intended six-particle and one-loss sectors) restores one-loss transparency with five-body support; four-body or lower is insufficient for entangling in this separately number-conserving no-ancilla architecture. Actual simulations of the full 7056-, 3024- and 3024-dimensional sectors, plus simultaneous moving-frame transport, give 189 loss-time/mode tests with maximum residual $1.7\,10^{-16}$. These are explicit interacting code controls, not proof of naturally occurring chiral matter or hardware tolerance. \C{L1625}
+
+\subsection{A sharper test of nonlinear gravity}
+Promote all actual pairwise local Hamiltonian brackets to additional oriented link constraints in the previous nonlinear reciprocal ADM comparator. At seven sites set $\phi=0$, $\pi_0=\pi_2=1$, $q=1$, $p_{xx}=1$, and $p_{yy}=p_{zz}=(\pi^2+1)/4$. Every Hamiltonian, pointwise momentum and all 49 pairwise bracket constraints vanish exactly. Nonetheless,
+\[
+\{\{H_0,H_1\},H_2\}=1/2
+\]
+for centered gradient energy, and $1/4$ for positive shared-edge energy. In the latter, the defect is entirely gravitational. Exact full nonlinear Hessian calculations establish this tertiary obstruction: adding the true link currents does not by itself close the constraint algebra. \C{L1626}
+
+In the frozen flat odd-cycle scalar model, nested brackets of the site Hamiltonians generate at least $n(n+1)/2$ independent constant-coefficient quadratic functions, including all pair separations, by chiral combinations $\pi\pm D\phi$ and signed shortest-path bracket histories. Integer matrix rank tests through $n=27$ give $15,28,45,153,378$ for sizes $5,7,9,17,27$. The bound does not classify nonlinear variable-structure-function gravity; it shows why naive recursive constraint promotion can proliferate rather than yield two physical tensor modes. \C{L1627}
+
+\subsection{Charge transport selected by energy, and real orientation tunneling}
+Two local nine-dimensional dressed oscillator cells and a bounded link battery are coupled by ordinary unprojected hopping, including a supplied 35 percent miswired link transport. Choose two detuned cells with relative factor $s=\sqrt{101}$. Their harmonic energy is $\omega\cdot(n_A-e)+s\omega\cdot(n_B+e)$; the four frequencies are rationally independent, and energy shells distinguish both endpoint branch-Gauss vectors. The full 729-dimensional Hamiltonian gives equal-cell maximum gauge leakage $.208818$, compared with $7.823\,10^{-6}$ in the detuned case at coupling $.003$, target transfer $.999995607$. An all-time isolated-cluster bound for $2\epsilon<\delta$ is $\min(1,[4\epsilon/(\delta-2\epsilon)]^2)$; an explicitly certified smaller-coupling case realizes leakage $1.254\,10^{-9}$. The energy protection does not require an explicit hopping projector or repeated measurements, but battery, detuning and finite shell are supplied, without a uniform large-network gap. \C{L1628}
+
+An ordinary spin-half antiferromagnetic triangle has degenerate clock chirality eigenphases $\pm2\pi/3$. A real mixed exchange built from cyclic spin permutation and matter hopping introduces the corresponding signed phase with no programmed moving loop. Four such links yield an order-three Wilson flux for uniform signs, but the reciprocal one-particle energy prefers balanced signs and zero flux. This rejects automatic uniform chirality in the model. Separately, a physically real local clock bias mixes the actual dressed spin-one selector states. Its projected three-sector loop has Bargmann phase $-.0043201647$. The full 27-dimensional evolution can show transient population orientation asymmetry from a time-even preparation (maximum $.00376591$ in the stated control), while time reversal flips its sign. In the three-cell frustrated orientation triangle, coherent tunneling removes the six-state degeneracy but yields a unique conjugate-symmetric ground. Absolute equilibrium sign and physical flavor remain open. \C{L1629}
+
+\subsection{Reciprocal compact gauge--matter information flow}
+On any finite connected graph with a genuine compact $U(1)$ rotor, electric energy coefficient $e/2>0$ and any real magnetic potential, separation into the real longitudinal Coulomb minimizer and the cycle lattice yields a twisted rotor. The diamagnetic inequality and an integer-string variational shift give the nonperturbative sandwich
+\[
+\frac e2 q^T(GG^T)^+q\le V_q\le \frac e2\min_{GE=q,\ E\in\mathbb Z^{|E|}}\|E\|^2.
+\]
+For a unit charge pair the upper bound is the shortest string. This constrains a real quantum source cost, not merely a classical repair free energy. In the compact three-dimensional cube, opposite charge energy at cutoff two, magnetic coupling two is $.449298$ versus Coulomb $.416667$, bare string $1.5$. This is a finite regulator rather than confinement or deconfinement proof. \C{L1630}
+
+For $U(1)$ or $SU(N)$ gauge hopping, an actual mobile particle at graph distance $d$ has leading probability
+\[
+(hs)^{2d}/(d!)^2\sum_{P,Q\ \text{shortest}}\langle W_{Q^{-1}P}\rangle
+\]
+with normalized color trace for the singlet comparator. The successful displacement changes the quantum gauge state by the same open-path amplitude sum. On the nearest-neighbor cube there are six shortest arms; its normalized leading coefficient is $1/6+W_4/3+W_6/2$. Actual compact cube diagonalization gives $1/6$ at zero magnetic coupling, $.64173681$ at coupling two and $.81481465$ at coupling eight (different stated electric cutoffs); the scaled early-time exact probability at coupling two equals $.64168712$ and the conditional field fidelity $.999897$. This directly unites the three-path toroidal interference with reciprocal dynamical gauge-field transport: coherence, not merely the repair cost, governs the local transfer time. It still does not certify a fixed-coupling infrared photon pole. \C{L1631}
+
+\paragraph{Reproducibility.} The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231}{seven exact/numerical investigation packets} retain explicit assumptions and replay instructions. The known Fano/Pauli and tetrahedral constructions are credited; the new integer winding classification and its operator dictionaries are project-specific. Neither the protected control nor the compact finite dynamics derives the full physical standard model or gravity.

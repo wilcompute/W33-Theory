@@ -11296,5 +11296,124 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/toroidal_phase_and_reciprocity_20261231/process.py",
   "kill": "failure of the annihilator intertwining identity"
+ },
+ {
+  "id": "L1615",
+  "claim": "Eight integral torus winding modules have rank seven or index seven exactly at four modules",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/tetra.py",
+  "kill": "a Smith invariant or subset-rank mismatch"
+ },
+ {
+  "id": "L1616",
+  "claim": "Rank seven half-partitions have explicit primitive cycle normals and shared distinguished edge",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/tetra.py",
+  "kill": "a failed cycle lift or support count"
+ },
+ {
+  "id": "L1617",
+  "claim": "Winding partition orbits identify Heawood edges and vertices and every PG(3,2) line incidence",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/tetra.py",
+  "kill": "a failed equivariance or 595-line comparison"
+ },
+ {
+  "id": "L1618",
+  "claim": "Winding partition quotient realizes full six-dimensional Klein polar isometry",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/tetra.py",
+  "kill": "a quadratic or polar mismatch"
+ },
+ {
+  "id": "L1619",
+  "claim": "A vertex S4 stabilizer acts as two tetrahedral packets of torus embeddings with parity exchanging sheets",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/tetra.py",
+  "kill": "a packet stabilizer or parity mismatch"
+ },
+ {
+  "id": "L1620",
+  "claim": "All 63 Pauli classes arise from toroidal pairs and partitions with a supplied Majorana operator realization",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/tetra.py",
+  "kill": "a commutator or Lie closure failure"
+ },
+ {
+  "id": "L1621",
+  "claim": "Four-module winding shift Hamiltonian has exact charge quotient and Fourier spectrum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/tetra.py",
+  "kill": "a Smith or Fourier counting mismatch"
+ },
+ {
+  "id": "L1622",
+  "claim": "Joint quantized toroidal geometry has minimum transition orders three six and eight",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/toroid_dynamic.py",
+  "kill": "a shorter path or incorrect virtual history"
+ },
+ {
+  "id": "L1623",
+  "claim": "Symmetric irreducible local toroidal Hamiltonian has no uniquely pinned absolute chart",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/toroid_dynamic.py",
+  "kill": "a failed covariance or Perron argument"
+ },
+ {
+  "id": "L1624",
+  "claim": "Affine Vinberg code supports arbitrary two-body logical controls but no two-body gapped ground isolation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/matter.py",
+  "kill": "a packing trace or control counterexample"
+ },
+ {
+  "id": "L1625",
+  "claim": "Fixed-code number-conserving single-loss transparent continuous gates require three and entangling five body support",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/matter.py",
+  "kill": "a lower interaction support counterexample in the stated scope"
+ },
+ {
+  "id": "L1626",
+  "claim": "All local pairwise normal brackets can vanish despite a nonzero tertiary nonlinear ADM bracket",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/gravity.py",
+  "kill": "a failed exact nonlinear fixture calculation"
+ },
+ {
+  "id": "L1627",
+  "claim": "Frozen scalar nested constraint brackets generate quadratic functions at all pair distances",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/gravity.py",
+  "kill": "a failed shortest bracket or independence bound"
+ },
+ {
+  "id": "L1628",
+  "claim": "Detuned matter link battery suppresses charge leakage under unprojected microscopic hopping",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/charge.py",
+  "kill": "a failed finite gap or transfer test"
+ },
+ {
+  "id": "L1629",
+  "claim": "Real local clock exchange supports signed transient orientation without unique equilibrium sign",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/flavor.py",
+  "kill": "a failed real-sector tunneling or orientation test"
+ },
+ {
+  "id": "L1630",
+  "claim": "Compact graph U1 source energy lies between Coulomb and integer path costs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/photon.py",
+  "kill": "a violated diamagnetic or variational bound"
+ },
+ {
+  "id": "L1631",
+  "claim": "Gauge Wilson interference governs leading reciprocal quantum matter transfer on shortest paths",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_winding_and_exchange_20261231/photon.py",
+  "kill": "a failed matrix element or cube control"
  }
 ]

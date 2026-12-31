@@ -1,0 +1,53 @@
+{
+  "code_dimension": 4,
+  "syndrome_dimension": 9,
+  "perfect_pair_space": 36,
+  "controls_tested": 16,
+  "control_residual": 1.1102230246251565e-16,
+  "pair_matrix_nonzeros": [
+    9,
+    9,
+    9,
+    9,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18
+  ],
+  "energy_trace_tests": 50,
+  "energy_trace_residual": 8.881784197001252e-16,
+  "parent_spectrum": {
+    "0": 4,
+    "3": 8,
+    "6": 24,
+    "9": 32,
+    "12": 16
+  },
+  "single_loss_checks": 54,
+  "single_ET_residual": 1.6653345369377348e-16,
+  "pair_unrepaired_residual": 0.2969175533214221,
+  "interaction_sector_dims": [
+    7056,
+    3024,
+    3024
+  ],
+  "interaction_loss_checks": 90,
+  "interaction_ET_residual": 6.206335383118183e-17,
+  "interaction_unrepaired_residual": 0.15414787042286573,
+  "entangled_Schmidt": [
+    0.7071067811865479,
+    0.7071067811865479,
+    0.0,
+    0.0
+  ],
+  "moving_frame_checks": 45,
+  "moving_frame_residual": 1.6653345369377348e-16
+}
