@@ -1,0 +1,252 @@
+{
+  "block_spin_multiplicities": [
+    3,
+    6,
+    6,
+    3,
+    1
+  ],
+  "global_singlet_dim": 91,
+  "logical_dim": 9,
+  "differential_volume_excitation_gap": 1.3333333333333333,
+  "differential_volume_response_weight": 2.6666666666666248,
+  "differential_volume_susceptibility": 1.9999999999999687,
+  "common_volume_bias": [
+    {
+      "omega": 0.02,
+      "actual_gap": 0.3270742124854058,
+      "proved_gap": 0.29333333333333333
+    },
+    {
+      "omega": 0.08,
+      "actual_gap": 0.3024410854554871,
+      "proved_gap": 0.1733333333333333
+    },
+    {
+      "omega": 0.15,
+      "actual_gap": 0.2647534821819084,
+      "proved_gap": 0.033333333333333326
+    }
+  ],
+  "differential_volume_bias": [
+    {
+      "delta": 0.005,
+      "energy": -4.999850009435036e-05,
+      "normalized_energy": -1.9999400037740145,
+      "clock_anticorrelation_fidelity": 0.9999625035433704,
+      "volume_difference": -0.01999880011473735,
+      "geometric_mismatch": 4.999550047659595e-05
+    },
+    {
+      "delta": 0.01,
+      "energy": -0.00019997600611665334,
+      "normalized_energy": -1.9997600611665334,
+      "clock_anticorrelation_fidelity": 0.9998500566756843,
+      "volume_difference": -0.03999040367041903,
+      "geometric_mismatch": 0.0001999280305845665
+    },
+    {
+      "delta": 0.02,
+      "energy": -0.00079961639117343,
+      "normalized_energy": -1.999040977933575,
+      "clock_anticorrelation_fidelity": 0.9994009056458896,
+      "volume_difference": -0.07992331730198221,
+      "geometric_mismatch": 0.0007988499548634067
+    },
+    {
+      "delta": 0.05,
+      "energy": -0.004985094859909278,
+      "normalized_energy": -1.9940379439637108,
+      "clock_anticorrelation_fidelity": 0.9962850616475224,
+      "volume_difference": -0.19881135286048485,
+      "geometric_mismatch": 0.004955472783113148
+    },
+    {
+      "delta": 0.1,
+      "energy": -0.019765929267925753,
+      "normalized_energy": -1.9765929267925748,
+      "clock_anticorrelation_fidelity": 0.9855437263240611,
+      "volume_difference": -0.39075207442941384,
+      "geometric_mismatch": 0.019309278175014523
+    }
+  ],
+  "relative_phase_metric_readout": [
+    {
+      "k": 0,
+      "matching_energy": -1.474271392894067e-15,
+      "fidelity": 1.0000000000000004
+    },
+    {
+      "k": 1,
+      "matching_energy": 2.333333333333331,
+      "fidelity": 9.876027042029609e-29
+    },
+    {
+      "k": 2,
+      "matching_energy": 2.3333333333333903,
+      "fidelity": 3.955906102916448e-28
+    }
+  ],
+  "covariance_checks": 144,
+  "contact_amplitude_spectrum": [
+    -3.4056635220094584,
+    -3.078689325833428,
+    -3.078689325833122,
+    -1.6666666666666377,
+    -1.587977340833461,
+    -1.5879773408333049,
+    -0.6666666666666853,
+    -0.6666666666666596,
+    -0.2610031446572352
+  ],
+  "geometric_match_spectrum": [
+    4.440892098500626e-16,
+    0.3333333333332722,
+    0.333333333333401,
+    1.3333333333333361,
+    1.4999999999999871,
+    1.5000000000000084,
+    2.8333333333333184,
+    2.833333333333373,
+    3.3333333333333672
+  ],
+  "geometric_match_gap": 0.3333333333332722,
+  "exact_characteristic": "x*(2*x - 3)**2*(3*x - 10)*(3*x - 4)*(3*x - 1)**2*(6*x - 17)**2/11664",
+  "exact_pairing_matrices": [
+    "Matrix([[-2, -1, -1], [0, 0, 1], [0, 1, 0]])",
+    "Matrix([[0, 0, 1], [-1, -2, -1], [1, 0, 0]])",
+    "Matrix([[0, 1, 0], [1, 0, 0], [-1, -1, -2]])"
+  ],
+  "exact_commutant_dimension": 1,
+  "separable_energy_lower_bound": 0.22222222222218146,
+  "repaired_parent_scan": [
+    {
+      "g": 0.005,
+      "ground_energy": -1.7658013441058156e-07,
+      "gap_over_g2": 0.3372696527411356,
+      "bare_probability": 0.9999790801832241,
+      "conditional_gluing_fidelity": 0.9999999279213402,
+      "mismatch_expectation": 2.4026219883746925e-07
+    },
+    {
+      "g": 0.01,
+      "ground_energy": -1.408540029599433e-06,
+      "gap_over_g2": 0.3412210772091436,
+      "bare_probability": 0.9999159788504828,
+      "conditional_gluing_fidelity": 0.9999997045365215,
+      "mismatch_expectation": 9.84878260434709e-07
+    },
+    {
+      "g": 0.025,
+      "ground_energy": -2.1809146649943685e-05,
+      "gap_over_g2": 0.3531599488775772,
+      "bare_probability": 0.9994686174321339,
+      "conditional_gluing_fidelity": 0.9999980162320448,
+      "mismatch_expectation": 6.612559850461106e-06
+    },
+    {
+      "g": 0.05,
+      "ground_energy": -0.00017162917988341057,
+      "gap_over_g2": 0.3733019681284778,
+      "bare_probability": 0.997835121777159,
+      "conditional_gluing_fidelity": 0.9999911118153367,
+      "mismatch_expectation": 2.9627282210337638e-05
+    },
+    {
+      "g": 0.1,
+      "ground_energy": -0.001322065547418141,
+      "gap_over_g2": 0.4141910384401528,
+      "bare_probability": 0.9910659490696039,
+      "conditional_gluing_fidelity": 0.9999563135663376,
+      "mismatch_expectation": 0.00014562144554015188
+    }
+  ],
+  "ground_phi_fidelity": 0.976999046002858,
+  "matched_volume_H_real": [
+    [
+      -1.7777777777777501,
+      -1.1111111111111214,
+      -0.11111111111110981
+    ],
+    [
+      -1.1111111111111216,
+      -1.7777777777778383,
+      -1.1111111111111207
+    ],
+    [
+      -0.11111111111110994,
+      -1.111111111111121,
+      -1.7777777777777477
+    ]
+  ],
+  "matched_volume_H_imag": [
+    [
+      -1.3175298340174577e-17,
+      -4.453467268932394e-18,
+      2.1937017417006575e-17
+    ],
+    [
+      1.2085712957009226e-17,
+      3.7932032057141575e-33,
+      -1.148350961055135e-17
+    ],
+    [
+      -1.8446386008883315e-17,
+      3.390799233113773e-18,
+      1.458671226565401e-17
+    ]
+  ],
+  "random_contact_residuals": [
+    6.661338147750939e-16,
+    5.551115123125783e-16,
+    6.106226635438361e-16,
+    7.771561172376096e-16
+  ],
+  "scan": [
+    {
+      "coupling": 0.005,
+      "ground_energy": -8.530736964845421e-05,
+      "dressed_ground_gap": 8.250266334129051e-06,
+      "syndrome_probability": 2.1368037755268563e-05,
+      "energy_over_syndrome": -3.992288418126769,
+      "force_derivative": -0.03415595839974623,
+      "derivative_over_repair": 1.000967400017741
+    },
+    {
+      "coupling": 0.01,
+      "ground_energy": -0.0003418867304102613,
+      "dressed_ground_gap": 3.3305607531501256e-05,
+      "syndrome_probability": 8.579772598852238e-05,
+      "energy_over_syndrome": -3.984799439276483,
+      "force_derivative": -0.06850820031249881,
+      "derivative_over_repair": 1.0019137073598838
+    },
+    {
+      "coupling": 0.025,
+      "ground_energy": -0.0021488871311010813,
+      "dressed_ground_gap": 0.00021390014724777771,
+      "syndrome_probability": 0.0005421445468893646,
+      "energy_over_syndrome": -3.9636793239563923,
+      "force_derivative": -0.17270556534636042,
+      "derivative_over_repair": 1.0046221300247327
+    },
+    {
+      "coupling": 0.05,
+      "ground_energy": -0.008672944697200558,
+      "dressed_ground_gap": 0.000894174425219268,
+      "syndrome_probability": 0.0022051544846983955,
+      "energy_over_syndrome": -3.933032700149703,
+      "force_derivative": -0.3499284848326208,
+      "derivative_over_repair": 1.0086784161830593
+    },
+    {
+      "coupling": 0.1,
+      "ground_energy": -0.035256828672392534,
+      "dressed_ground_gap": 0.0038868968648381394,
+      "syndrome_probability": 0.009065200746521784,
+      "energy_over_syndrome": -3.889249632548974,
+      "force_derivative": -0.7156571926112228,
+      "derivative_over_repair": 1.0149199737462635
+    }
+  ]
+}

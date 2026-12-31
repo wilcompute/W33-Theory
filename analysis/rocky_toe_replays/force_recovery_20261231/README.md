@@ -1,0 +1,3 @@
+# Force as physical recovery: energy sign, virtual syndromes and reciprocal clocks (2026-12-31 UTC)
+
+Base master 745f8f97 (Life 0.114, parallel Pass13161 reservation). Eight investigations: identical field/opposite force theorem; actual syndrome graph force and uniform reset infrared obstruction; reciprocal code-protected mechanics; coupled tetrahedral matching; exact Lorentzian shell clock recovery; dark-process energy-conserving battery recovery; gauge work and compact force; full neutral conversion resonance scan. Each verifier generates JSON and each report supplies proof, scope and literature. Replay OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python NAME.py. The supplied comparators do not constitute a full experimentally validated TOE.

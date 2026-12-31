@@ -1,0 +1,82 @@
+\section{Force, coherent recovery and the physical cost of correcting geometry}\label{sec:force_recovery}
+
+The hypothesis that forces are error correction is testable only after distinguishing a syndrome relation, the energy assigned to its solution, and the dynamics actually returning information to a code space. Eight independent investigations develop this distinction. Parallel 13161 was reserved at the start of this pass for residual-law syndromes and minimum-energy repairs; the present tests are independent of that forthcoming calculation.
+
+\subsection{The same repaired field has two opposite forces}
+For incidence matrix $B$, let $L=BB^T$, and let $q$ be a neutral source. Compare the actual positive quadratic repair and the physical scalar-source energy,
+\[
+ \min_E\left[\tfrac12\|E\|^2+\tfrac\kappa2\|BE-q\|^2\right],
+ \qquad
+ \min_\phi\left[\tfrac12\phi^T(L+\kappa^{-1}I)\phi-q^T\phi\right].
+\]
+Both produce $\phi=(L+\kappa^{-1}I)^{-1}q=G_\kappa q$ and $E=B^T\phi$. Yet their minimized energies are $+q^TG_\kappa q/2$ and $-q^TG_\kappa q/2$. The same recovered field and the same limiting divergence law have opposite forces, because the second model includes source work. The positive quadratic electric repair gives like-source repulsion, while the scalar field contribution including work gives attraction. Positive oscillator quantization of the scalar field produces the same static displacement energy. Twelve direct link-space solves verify identical fields and opposite energy to $2.82\,10^{-14}$. Fourier tests on lattices through $128^3$ confirm axial monotonicity of the screened or unscreened Green function (by the heat-kernel difference maximum principle, with constant neutralizing zero mode immaterial). This is a sign theorem for these specific models, not a proof excluding arbitrary positive interactions or a spin-two gravity solution. \C{L1424}
+
+\subsection{Coherent syndrome propagation can mediate a force}
+For the perfect five-qubit stabilizer code the 16 operators consisting of identity and its 15 single-site Pauli errors give an exact syndrome-times-logical factorization $V=[E_a B_c]$, with $B_c$ the code embedding. A flat penalty on its distinct syndromes has no leading cross-binding term between sources on different syndrome labels, even though both errors are perfectly correctable. Conversely a supplied positive connected graph Hamiltonian $D$ on the syndromes gives the leading scalar binding $-s^TD^{-1}s$, so actual syndrome transport matters.
+
+The conditional physical couplings $E_aP+P E_a^\dagger$ act only on the syndrome register, protecting the logical factor exactly. At source strength $.001$, the 32-state flat penalty has cross energy $2.00\,10^{-12}$ (leading zero), while the connected syndrome graph gives $-4.81156\,10^{-8}$ versus predicted $-4.81453\,10^{-8}$. The logical splitting is zero for the conditional operators, whereas merely using bare local Pauli couplings with the same graph produces splitting $1.49891\,10^{-8}$. Correctability of an individual error on code does not control its action throughout virtual error sectors. The graph and syndrome projectors are supplied and need not be microscopic local interactions. \C{L1425}
+
+Uniform absorbing repair of a physical mediator gives a second distinction. With syndrome propagation $D(k)=\lambda(k)$ and reset rate $\gamma(k)$, standard weak open-system elimination yields coherent response $\operatorname{Re}(\lambda-i\gamma/2)^{-1}$ and corresponding loss $2\operatorname{Im}(\lambda-i\gamma/2)^{-1}$. Retaining the full massless infrared coefficient $\lambda\operatorname{Re}R\to1$ with vanishing relative loss requires $\gamma=o(\lambda)$. A finite uniform reset rate screens the coherent force; it cannot repair the very massless physical carrier at fixed positive rate and retain its conservative force. At the first momentum of a $128^3$ graph, constant rate $.2$ gives normalized response $.000580034$ and relative loss $41.50949$; $.2\lambda^2$ gives $.999999942$ and $.000240909$. This is a specified weak-response proxy rather than a universal gap/noise theorem. \C{L1426}
+
+\subsection{A protected force from actual reversible error excursions}
+In a three-qubit repetition code with stabilizers $Z_1Z_2,Z_2Z_3$, restricting to the appropriate two-syndrome subspace gives an exact logical-times-syndrome factorization. Couple a mechanical coordinate $x$ to $\Delta Q_s+g(x)X_1$, which acts as identity on the logical register. Its lower adiabatic energy and force are
+\[
+ E_-=(\Delta-\sqrt{\Delta^2+4g^2})/2,\qquad
+ |F|=2|g'|\sqrt{p_s(1-p_s)} .
+\]
+Here $p_s$ is the ground state's error-syndrome population. Reversible virtual error excursions make a genuine source-dependent potential while preserving all encoded information in this restricted bit-flip model. Full reciprocal coordinate/quantum trajectories conserve energy to $2.47\,10^{-11}$. An exactly satisfied moving fixed-spectrum penalty has zero force on its kernel; away from it $|F|\le2\Delta\|Q'\|\sqrt{p(1-p)}$. Dissipative reset instead puts energy into an explicit sink. \C{L1427}
+
+A rotating code projector can have zero static potential yet change inertial dispersion via virtual transitions: a unitary coframe transformation produces $(P-kX_1/2)^2/(2M)+\Delta Q$. Its lower dispersion can even have negative curvature at zero momentum although the total Hamiltonian is positive, with minima displaced when $k^2>2M\Delta$. Increasing repetition distance protects the common mechanical response: uniform single flips yield common force at order $g$ but logical force splitting first at order $g^{n-1}$. At $g=.04$, the measured splitting for $n=3,5,7$ is $.0379905,.00040593,3.63982\,10^{-6}$ respectively. This is protection within the supplied logical family, not universal equivalence between different matter codes. \C{L1428}
+
+\subsection{Matching quantum tetrahedra is a coherent geometric recovery interaction}
+Two spin-one tetrahedral intertwiners each with native parent $J_{\rm tot}^2$ have rank-three protected shape codes. Four positive matching spin exchanges across corresponding faces excite a joint syndrome of exact energy four. The resulting second-order shape coupling is
+\[
+ K=-\tfrac43I-\tfrac13\sum_{i=1}^3 A_i\otimes A_i,
+\]
+where $A_i$ are the three distinct native pair metrics of a tetrahedron. Local positive biquadratic terms can complete the leading interaction into the exact metric-mismatch penalty $\tfrac16\sum_i(A_i\otimes I-I\otimes A_i)^2$. Its unique ground is a maximally entangled matched-shape history, with opposite oriented volumes forced by the commutator. The rational characteristic polynomial gives gap $1/3$, and separable energy at least $2/9$. An actual eight-spin global singlet calculation in dimension 91 at coupling $.025$ has conditional matching fidelity $.9999980$, bare code probability $.9994686$. The local completion terms and geometry are supplied, so matching is a constructed physical interaction, not a proof that arbitrary error correction produces geometry. \C{L1429}
+
+The energy force is tied to virtual syndrome occupancy: at leading order $\Delta E=-4p$ and $g\partial_g E=2\Delta E$ for the selected virtual process, with correction at higher order. One-face contact alone gives only scalar compression, and total-charge all-face contact vanishes. The pattern of physical exchanges is what selects the new geometric entanglement. A common oriented-volume clock bias annihilates the matched state, but a differential bias $\delta(Y_A-Y_B)$ accesses a geometric syndrome with gap $4/3$ and squared matrix element $8/3$ in the dimensionless gluing Hamiltonian. Its exact leading energy change is $-2\delta^2$, volume mismatch response $-4\delta$ and positive mismatch cost $2\delta^2$. The numerical energy ratio at $.005$ is $-1.99994$. This links a differential relational clock source to the geometric restoring energy via the actual noncommuting shape operators. \C{L1430}
+
+\subsection{Exact nonlinear gravitating recovery from local clock records}
+In supplied Lorentzian Einstein gravity, take nested static spherical Israel shells with local proper energy $m_i$ and radius $R_i$. On the ordinary exterior branch,
+\[
+ M_i=M_{i-1}+m_i a_i-Gm_i^2/(2R_i),\quad
+ a_i=\sqrt{1-2GM_{i-1}/R_i},\quad b_i=a_i-Gm_i/R_i>0.
+\]
+The physical redshift measured from infinity is
+\[
+ N_i=b_i\prod_{j>i}(b_j/a_j)=\partial M_n/\partial m_i.
+\]
+Hence binding, local energy and measured clock rate enter the same nonlinear differentiable response. The negative ADM Hessian $K$ is positive definite on this branch, dense and symmetric. Its inverse is exactly tridiagonal for every number of shells, demonstrated by an induction using the last-column identity and rank-one Schur complement with ordered radii.
+
+Even the finite inverse requires only adjacent clock ratios $r_i=(N_i/N_{i+1})^2$:
+\[
+ M_i=\frac{1-r_i}{2G(1/R_i-r_i/R_{i+1})},\quad
+ M_n=R_n(1-N_n^2)/(2G).
+\]
+Proper energy $m_i=(R_i/G)(a_i-b_i)$ then follows from three neighboring clocks. This is a literal local gravitational source-recovery theorem despite dense forward field response. Tests through 30 shells have inverse off-band residual below $2.88\,10^{-11}$ and finite source recovery residual $2.49\,10^{-13}$. Static pressure follows from the actual Israel junction balance; $\partial_{R_i}M_i=8\pi R_i b_i p_i$ gives variational equilibrium with the material energy change. This exact spherical supported comparator is not a general 3D inverse law or microscopic derivation of GR. \C{L1431}
+
+\subsection{Quantum process recovery cannot be both free and recordless}
+For an accessible dark memory with rank-three projector, change its bright direction by a geometric angle $\theta$. The actual Hamiltonian $H_\theta=\Delta|b_\theta\rangle\langle b_\theta|$ yields injected work $W=\Delta\sin^2\theta\,\rho_{vv}$ and force $-\Delta\sin2\theta\,\rho_{vv}$. Coherent polar recovery and active reset can both restore the dark energy, yet the latter leaves input-dependent syndrome energy records and dephases the logical state when those records are discarded. Its Bell fidelity is $1-2(d-1)(1-\cos\theta)/d^2$ in the supplied reset. An energy-conserving exact coherent recovery of all logical inputs to the zero-energy dark sector with an initially independent finite-mean battery is impossible if their required battery energy changes differ: perfect recovery forces the complementary output to be input-independent. \C{L1432}
+
+A reversible battery rotation on equal-total-energy pairs gives an explicit finite repair. For a sine-shaped coherent battery on $L$ interior levels, adjacent-shift overlap $\cos(\pi/(L+1))$ is optimal by the path adjacency spectrum. Writing $s=\sin\theta,c=\cos\theta$, residual bright population for the bright-coupled logical input is $2c^2s^2(1-\operatorname{Re}\langle B|S|B\rangle)$ and full Bell fidelity is $1-2s^2(d-s^2)(1-\operatorname{Re}\langle B|S|B\rangle)/d^2$. The required inverse-square battery-width scaling is also necessary up to constants for bounded-energy total width: energy conservation plus Choi purification bounds the recovery infidelity. Thus the physical cost of preserving coherent information in a correcting geometric process is not merely an informational metaphor. The battery and recovery generator remain supplied. \C{L1433}
+
+\subsection{Actual charged electric correction and the price of reversible work}
+A gauge-preserving charge hop $T_l$ raises the link field and obeys the actual electric-work identity
+\[
+ [H_E,T_l]=T_l e(E_l+1/2).
+\]
+A closed charge path inserts a Wilson loop; a two-plaquette, 150-state microscopic charged evolution verifies reciprocal electric current and power. Adjacent neutral loop response has the leading matrix element $\langle11|[n_2(t),S_1]|00\rangle=eKt^2/4+O(t^3)$. To enforce energy conservation locally, introduce signed integer battery energy in units $e/2$: an elementary move changes $b$ by $-(2E_l+1)$ while changing $E_l$ by one. It is a reversible swap, exactly preserving combined electric and battery energy and Gauss. Finite capacity actually blocks some otherwise eligible moves. But the work record distinguishes adjacent flux histories by two levels; a battery energy eigenstate destroys their coherence. On $L$ consecutive work-compatible levels the sine packet's maximum overlap is $\cos(\pi/(L+1))$; at $L=33$ the loop fidelity is $.997867$. This does not derive the battery or the complete matter kinetic source. \C{L1434}
+
+A separate compact static source comparator on an $N$-cycle gives exact all-coupling potential bounds
+\[
+ er(N-r)/(2N)\le V_r\le e\min(r,N-r)/2 .
+\]
+The offset rotor diamagnetic and trial-state inequalities prove the bounds. At $N=8$ the maximum twist correction drops from one at $K=0$ to $.00042748$ at $K=20$ and $2.42\,10^{-10}$ at $K=100$. The Gauss syndrome stays identical while the physical force changes substantially with magnetic dynamics. Solving Gauss alone is therefore insufficient to derive the force, and fast recovery need not erase the propagating physical loop. \C{L1435}
+
+\subsection{Recovering neutral matter resonance with the actual Hamiltonian}
+The previous complete fourth-order local CAR plus gauge Hamiltonian showed that the diagonal and folded terms severely detuned the earlier conversion-only mechanism. Now scan physical positive atom, Wen and electric strengths rather than add a cancelling diagonal term. In the supplied particle-hole-symmetric exterior, vacuum and full occupation are Kramers partners. Every spectral projector of a particle-hole-even Hamiltonian has zero matrix element between those partners, so exact vacuum-to-full amplitude is zero at all times even when their diagonal energies agree. This rules out naive symmetry-enforced resonance. Neutral quartet targets are distinct from that prohibited transition. \C{L1436}
+
+There is nevertheless a genuine conversion regime at strong physical Wen stiffness. On the broad branch $K\gg g$, the entire leading fourth-order Hamiltonian (including diagonal and folded contributions) sustains high quartet probability without an added counterterm. For $g=10,K=1000$, the measured probabilities are $.843877,.835413,.728652$ at positive electric stiffness $10,100,1000$. In the limiting projector model $g/K\to0$ the sampled probability is $.8006798$ with all-time spectral upper $.802296$. Absolute conversion energy still falls as $h^4/K^3$, and a full interacting gapless Wilson bath is not yet included. The model also has a separate narrow near-crossing at lower positive $K$. This establishes a physical parameter regime repairing the previous isolated-term error rather than a symmetry-protected universal chiral mass. \C{L1437}
+
+Evidence: eight standalone reports and executable replay certificates linked in the ledger.
