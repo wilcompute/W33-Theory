@@ -13886,5 +13886,54 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13171_onefield.py",
   "kill": "larger grids where the long waves of 6 or 12 values die out"
+ },
+ {
+  "id": "L1985",
+  "claim": "The three-fermion composite of two places and their exchange has no colour, weak or electric charge and B-L minus one; its charge and the cube of its charge equal the sums over all places and exchanges for five places and for no other number from three to eight",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13172_sixteenth.py",
+  "kill": "another number of places above two where both sums agree"
+ },
+ {
+  "id": "L1986",
+  "claim": "In the energy built from the exchange of three fermions B-L is conserved while quark number and lepton number separately are not, so protons can decay and the bricks must act above about ten to the sixteen GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13172_sixteenth.py",
+  "kill": "a conserved quark number in the same energy"
+ },
+ {
+  "id": "L1987",
+  "claim": "Of the 126 mirrors of seven places the first four places build nine, SU(3)xSU(3)xSU(3), and each of the three spare places builds with them a different E6 with 27 mirrors of its own, any two sharing exactly the nine",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13172_three.py",
+  "kill": "two of the three E6 that share more than nine mirrors"
+ },
+ {
+  "id": "L1988",
+  "claim": "Seen from five places the 90 mirrors outside E6 form one single set, so no three equal copies appear there",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13172_copies.py",
+  "kill": "a splitting of the 90 under the mirrors of E6"
+ },
+ {
+  "id": "L1989",
+  "claim": "For heights on five places with fixed sum of squares the vacuum energy of matter, of carriers and of both is lowest for the split 4+1 at all four sizes tried and never for 3+2",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13172_split.py",
+  "kill": "a lower energy for another split"
+ },
+ {
+  "id": "L1990",
+  "claim": "The lowest energy per place of the square on rings of 3 to 16 places is not negative and falls towards zero with length, so partners are not removed by this brick",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13172_grid.py",
+  "kill": "longer rings with an energy per place that stops falling"
+ },
+ {
+  "id": "L1991",
+  "claim": "If n exchanges meet at one place the largest energy is n squared, if they are far apart it is n; checked for n = 2, 3, 4",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13172_partners.py",
+  "kill": "near exchanges that disturb each other"
  }
 ]

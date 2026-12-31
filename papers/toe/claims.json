@@ -1398,5 +1398,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13171_onefield.py",
   "kill": "larger grids where the long waves die out"
+ },
+ {
+  "id": "I133",
+  "claim": "The three-fermion exchange of the square energy has the charges of the right-handed neutrino and carries both anomaly sums of the fifteen particles, for five places only",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13172_sixteenth.py",
+  "kill": "another number of places above two where both sums agree"
+ },
+ {
+  "id": "I134",
+  "claim": "Seven places seen from four are one common SU(3)xSU(3)xSU(3) and three different E6 with 27 mirrors of their own; that these are the three families is not shown",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13172_three.py",
+  "kill": "two of the three E6 that share more than nine mirrors"
+ },
+ {
+  "id": "I135",
+  "claim": "The square energy gives n squared for n exchanges at one place and n for n far ones, which is the counting rule of repair",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13172_partners.py",
+  "kill": "near exchanges that disturb each other"
  }
 ]

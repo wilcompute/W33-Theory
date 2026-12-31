@@ -283,3 +283,13 @@ for N, b, c, m, l in ((4, 1.2, "0.6", "^", "4 values"), (5, 1.2, "0.25", "v", "5
     r = O(f"onefield_quantum_{N}_{b:g}_8_1"); ax[2].errorbar(range(1, 5), r["difference"], r["difference_err"], fmt=m + ("--" if b < 1 else "-"), color=c, ms=5, lw=1.4, label=l)
 ax[2].set_xlabel("waves around the grid"); ax[2].set_ylabel("across minus along"); ax[2].set_ylim(-.03, 1.02); ax[2].set_xticks(range(1, 5)); ax[2].legend(frameon=False, fontsize=7.5, ncol=2, loc="upper center")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_square.pdf")); f.savefig(os.path.join(H, "fig_square.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); O = lambda n: json.load(open(os.path.join(H, "..", "..", "data", "toe_pass13172_" + n + ".json")))
+R = O("sixteenth")["rows"]; x = [r["places"] for r in R]
+ax[0].plot(x, [np.log10(1 + abs(int(r["linear"]) - int(r["composite"]))) for r in R], "o-", color=A, label="sums"); ax[0].plot(x, [np.log10(1 + abs(int(r["cubic"]) - int(r["composite"]) ** 3)) for r in R], "s-", color=B, label="sums of cubes"); ax[0].set_xlabel("places"); ax[0].set_ylabel("family minus composite (log)"); ax[0].legend(frameon=False, fontsize=8, loc="upper center"); ax[0].set_ylim(-.1, 3.4)
+b = 0
+for w, c, l in ((9, "0.35", "common law 9"), (27, A, "copy 27"), (27, A, "copy 27"), (27, A, "copy 27"), (12, B, "12"), (12, B, "12"), (12, B, "12")): ax[1].barh(b, w, color=c, height=.75); ax[1].text(w + .6, b, l, va="center", fontsize=8); b -= 1
+ax[1].set_yticks([]); ax[1].set_xlim(0, 38); ax[1].set_xlabel("mirrors")
+q = {r["L"]: r["per_place"] for r in O("partners")["ring"]}; q.update({n: O(f"ring_{n}")["per_place"] for n in (13, 14, 15, 16)})
+for k, c, m, l in ((2, A, "o", "5, 8, 11, 14"), (0, B, "s", "3, 6, 9, 12, 15"), (1, "0.4", "^", "7, 10, 13, 16")): z = [(n, e) for n, e in sorted(q.items()) if n % 3 == k and e > 1e-9]; ax[2].loglog(*zip(*z), m + "-", color=c, ms=5, label=l)
+ax[2].loglog([4, 16], [.19, .19 / 16], color="0.7", ls="--", lw=1); ax[2].set_xlabel("places on the ring"); ax[2].set_ylabel("lowest energy per place"); ax[2].set_xticks([3, 5, 8, 16]); ax[2].set_xticklabels(["3", "5", "8", "16"]); ax[2].minorticks_off(); ax[2].legend(frameon=False, fontsize=7.5, loc="lower left")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_sixteen.pdf")); f.savefig(os.path.join(H, "fig_sixteen.png"), dpi=110)
