@@ -1,0 +1,164 @@
+{
+  "blocks": [
+    [
+      0,
+      2,
+      9,
+      10,
+      14,
+      15,
+      20,
+      21,
+      22
+    ],
+    [
+      1,
+      5,
+      6,
+      8,
+      12,
+      16,
+      17,
+      23,
+      24
+    ],
+    [
+      3,
+      4,
+      7,
+      11,
+      13,
+      18,
+      19,
+      25,
+      26
+    ]
+  ],
+  "long_group": 16,
+  "long_normalizer": [
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "block_first_numerator": [
+    [
+      20,
+      8,
+      8
+    ],
+    [
+      8,
+      20,
+      8
+    ],
+    [
+      8,
+      8,
+      20
+    ]
+  ],
+  "memory_variance_integer": [
+    [
+      120,
+      -60,
+      -60
+    ],
+    [
+      -60,
+      120,
+      -60
+    ],
+    [
+      -60,
+      -60,
+      120
+    ]
+  ],
+  "cubic": "-72*x**2 - 240*x + z**3 - z**2*(6*x + 18) + z*(8*x**2 + 84*x + 72)",
+  "krylov_gram": "41472*x**4*(x - 2)**2",
+  "moments": [
+    "1",
+    "4*(x + 9)/3",
+    "4*(x**2 + 8*x + 36)",
+    "8*(x + 6)*(5*x**2 + 18*x + 108)/3"
+  ],
+  "characteristic": "-(2*x - z + 4)**3*(2*x - z + 6)*(2*x - z + 8)**3*(2*x - z + 10)**3*(4*x - z + 6)**2*(4*x - z + 12)*(4*x*z - 12*x - z**2 + 6*z)*(4*x*z - 28*x - z**2 + 14*z - 40)**3*(8*x**2*z - 72*x**2 - 6*x*z**2 + 84*x*z - 240*x + z**3 - 18*z**2 + 72*z)**2",
+  "partition_orbit": 240,
+  "return_bridges": [
+    {
+      "steps": 1,
+      "return_probability": 0.75,
+      "conditional_ticks": 6.0,
+      "conditional_bits": 2.584962500721156,
+      "conditional_bits_per_tick": 0.430827083453526,
+      "midpoint_not_original_partition": 0.0
+    },
+    {
+      "steps": 2,
+      "return_probability": 0.578125,
+      "conditional_ticks": 12.108108108108109,
+      "conditional_bits": 5.2635074196830045,
+      "conditional_bits_per_tick": 0.4347093181434624,
+      "midpoint_not_original_partition": 0.027027027027026973
+    },
+    {
+      "steps": 4,
+      "return_probability": 0.3551025390625,
+      "conditional_ticks": 24.44276383636989,
+      "conditional_bits": 10.727689499285251,
+      "conditional_bits_per_tick": 0.4388901996149414,
+      "midpoint_not_original_partition": 0.058783086971467835
+    },
+    {
+      "steps": 8,
+      "return_probability": 0.14359739422798157,
+      "conditional_ticks": 49.36326597872416,
+      "conditional_bits": 21.881734464189456,
+      "conditional_bits_per_tick": 0.4432797147907638,
+      "midpoint_not_original_partition": 0.12186558867192343
+    },
+    {
+      "steps": 16,
+      "return_probability": 0.02966136763272842,
+      "conditional_ticks": 100.08371964871927,
+      "conditional_bits": 44.96658875400479,
+      "conditional_bits_per_tick": 0.44928974374485303,
+      "midpoint_not_original_partition": 0.30481251288244826
+    },
+    {
+      "steps": 32,
+      "return_probability": 0.005488528487726434,
+      "conditional_ticks": 206.20219797075774,
+      "conditional_bits": 95.59173410531663,
+      "conditional_bits_per_tick": 0.46358251777157505,
+      "midpoint_not_original_partition": 0.839702621237862
+    },
+    {
+      "steps": 64,
+      "return_probability": 0.004173805688281147,
+      "conditional_ticks": 415.97695146375213,
+      "conditional_bits": 200.08405488454005,
+      "conditional_bits_per_tick": 0.48099793553579906,
+      "midpoint_not_original_partition": 0.9927826192184356
+    },
+    {
+      "steps": 128,
+      "return_probability": 0.004166666967854202,
+      "conditional_ticks": 831.9999980899478,
+      "conditional_bits": 408.0931085536506,
+      "conditional_bits_per_tick": 0.49049652582995745,
+      "midpoint_not_original_partition": 0.9958190433605737
+    },
+    {
+      "steps": 200,
+      "return_probability": 0.004166666666670407,
+      "conditional_ticks": 1299.9999999999632,
+      "conditional_bits": 642.0931094043743,
+      "conditional_bits_per_tick": 0.4939177764649173,
+      "midpoint_not_original_partition": 0.9958332844409606
+    }
+  ]
+}

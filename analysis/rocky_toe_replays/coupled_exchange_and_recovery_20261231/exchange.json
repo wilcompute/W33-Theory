@@ -1,0 +1,302 @@
+{
+  "geometry": [
+    {
+      "q": 3,
+      "physical_modes_per_block": 9,
+      "physical_particles": 3,
+      "directions": 4,
+      "selected_logical_dimension": 3,
+      "line_pairs": 144,
+      "intersection_hist": {
+        "0": 24,
+        "1": 108,
+        "3": 12
+      },
+      "exact_one_loss_basis_checks": 36,
+      "one_loss_gram_denominator": 3,
+      "exact_two_loss_direction_witnesses": 36,
+      "contact_mean": 1,
+      "variance_equal": 2,
+      "variance_unequal": 0,
+      "two_tagged_transfer_CAR_checks": 729,
+      "unknown_time_transfer_phase_residual": 1.2412670766236366e-16,
+      "X_conjugation_difference_mod_q": [
+        1,
+        0,
+        2
+      ],
+      "Clifford": true,
+      "entangling": true
+    },
+    {
+      "q": 5,
+      "physical_modes_per_block": 25,
+      "physical_particles": 5,
+      "directions": 6,
+      "selected_logical_dimension": 5,
+      "line_pairs": 900,
+      "intersection_hist": {
+        "0": 120,
+        "1": 750,
+        "5": 30
+      },
+      "exact_one_loss_basis_checks": 150,
+      "one_loss_gram_denominator": 5,
+      "exact_two_loss_direction_witnesses": 300,
+      "contact_mean": 1,
+      "variance_equal": 4,
+      "variance_unequal": 0,
+      "two_tagged_transfer_CAR_checks": 15625,
+      "unknown_time_transfer_phase_residual": 2.0014830212433605e-16,
+      "X_conjugation_difference_mod_q": [
+        1,
+        0,
+        0,
+        0,
+        4
+      ],
+      "Clifford": false,
+      "entangling": true
+    },
+    {
+      "q": 7,
+      "physical_modes_per_block": 49,
+      "physical_particles": 7,
+      "directions": 8,
+      "selected_logical_dimension": 7,
+      "line_pairs": 3136,
+      "intersection_hist": {
+        "0": 336,
+        "1": 2744,
+        "7": 56
+      },
+      "exact_one_loss_basis_checks": 392,
+      "one_loss_gram_denominator": 7,
+      "exact_two_loss_direction_witnesses": 1176,
+      "contact_mean": 1,
+      "variance_equal": 6,
+      "variance_unequal": 0,
+      "two_tagged_transfer_CAR_checks": 117649,
+      "unknown_time_transfer_phase_residual": 1.1589312317370523e-16,
+      "X_conjugation_difference_mod_q": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "Clifford": false,
+      "entangling": true
+    }
+  ],
+  "outer": [
+    {
+      "q": 3,
+      "one_erasure_KL_support_checks": 27,
+      "two_share_zero_projection_pairs": 3,
+      "transversal_component_phase_checks": 81,
+      "transversal_sign": -1,
+      "levels": [
+        {
+          "outer_layers": 0,
+          "particles": 3,
+          "active_modes": 9,
+          "guaranteed_losses": 1,
+          "malignant_support": 2,
+          "malignant_gram_coefficient": "1/3",
+          "physical_gate_sign_for_positive_logical_gate": 1
+        },
+        {
+          "outer_layers": 1,
+          "particles": 9,
+          "active_modes": 27,
+          "guaranteed_losses": 3,
+          "malignant_support": 4,
+          "malignant_gram_coefficient": "1/27",
+          "physical_gate_sign_for_positive_logical_gate": -1
+        },
+        {
+          "outer_layers": 2,
+          "particles": 27,
+          "active_modes": 81,
+          "guaranteed_losses": 7,
+          "malignant_support": 8,
+          "malignant_gram_coefficient": "1/2187",
+          "physical_gate_sign_for_positive_logical_gate": 1
+        },
+        {
+          "outer_layers": 3,
+          "particles": 81,
+          "active_modes": 243,
+          "guaranteed_losses": 15,
+          "malignant_support": 16,
+          "malignant_gram_coefficient": "1/14348907",
+          "physical_gate_sign_for_positive_logical_gate": -1
+        }
+      ],
+      "ideal_independent_particle_loss_threshold": 0.4999999999999998,
+      "ideal_independent_particle_loss_rates_10_percent": [
+        0.02799999999999986,
+        0.002308095999999857,
+        1.5957329562905215e-05,
+        7.639010748966427e-10
+      ]
+    },
+    {
+      "q": 5,
+      "one_erasure_KL_support_checks": 125,
+      "two_share_zero_projection_pairs": 10,
+      "transversal_component_phase_checks": 625,
+      "transversal_sign": -1,
+      "levels": [
+        {
+          "outer_layers": 0,
+          "particles": 5,
+          "active_modes": 25,
+          "guaranteed_losses": 1,
+          "malignant_support": 2,
+          "malignant_gram_coefficient": "1/5",
+          "physical_gate_sign_for_positive_logical_gate": 1
+        },
+        {
+          "outer_layers": 1,
+          "particles": 25,
+          "active_modes": 125,
+          "guaranteed_losses": 3,
+          "malignant_support": 4,
+          "malignant_gram_coefficient": "1/125",
+          "physical_gate_sign_for_positive_logical_gate": -1
+        },
+        {
+          "outer_layers": 2,
+          "particles": 125,
+          "active_modes": 625,
+          "guaranteed_losses": 7,
+          "malignant_support": 8,
+          "malignant_gram_coefficient": "1/78125",
+          "physical_gate_sign_for_positive_logical_gate": 1
+        },
+        {
+          "outer_layers": 3,
+          "particles": 625,
+          "active_modes": 3125,
+          "guaranteed_losses": 15,
+          "malignant_support": 16,
+          "malignant_gram_coefficient": "1/30517578125",
+          "physical_gate_sign_for_positive_logical_gate": -1
+        }
+      ],
+      "ideal_independent_particle_loss_threshold": 0.13112314790418084,
+      "ideal_independent_particle_loss_rates_10_percent": [
+        0.08145999999999992,
+        0.05619252839411687,
+        0.028174647175186168,
+        0.007500181699117786
+      ]
+    },
+    {
+      "q": 7,
+      "one_erasure_KL_support_checks": 343,
+      "two_share_zero_projection_pairs": 21,
+      "transversal_component_phase_checks": 2401,
+      "transversal_sign": -1,
+      "levels": [
+        {
+          "outer_layers": 0,
+          "particles": 7,
+          "active_modes": 49,
+          "guaranteed_losses": 1,
+          "malignant_support": 2,
+          "malignant_gram_coefficient": "1/7",
+          "physical_gate_sign_for_positive_logical_gate": 1
+        },
+        {
+          "outer_layers": 1,
+          "particles": 49,
+          "active_modes": 343,
+          "guaranteed_losses": 3,
+          "malignant_support": 4,
+          "malignant_gram_coefficient": "1/343",
+          "physical_gate_sign_for_positive_logical_gate": -1
+        },
+        {
+          "outer_layers": 2,
+          "particles": 343,
+          "active_modes": 2401,
+          "guaranteed_losses": 7,
+          "malignant_support": 8,
+          "malignant_gram_coefficient": "1/823543",
+          "physical_gate_sign_for_positive_logical_gate": 1
+        },
+        {
+          "outer_layers": 3,
+          "particles": 2401,
+          "active_modes": 16807,
+          "guaranteed_losses": 15,
+          "malignant_support": 16,
+          "malignant_gram_coefficient": "1/4747561509943",
+          "physical_gate_sign_for_positive_logical_gate": -1
+        }
+      ],
+      "ideal_independent_particle_loss_threshold": 0.05785026571365768,
+      "ideal_independent_particle_loss_rates_10_percent": [
+        0.14969439999999978,
+        0.2825617664005511,
+        0.6324422447552802,
+        0.9881774606718945
+      ]
+    }
+  ],
+  "force_mediators": [
+    {
+      "q": 3,
+      "g_over_omega_squared": "1/6",
+      "oscillators_per_pair": 9,
+      "period_over_omega_inverse": 6.283185307179586,
+      "oscillator_numerical_replays": [
+        {
+          "truncation": 24,
+          "return_vector_max_abs_first_six": 0.0003277375638098241
+        },
+        {
+          "truncation": 40,
+          "return_vector_max_abs_first_six": 1.0338251471934819e-12
+        }
+      ]
+    },
+    {
+      "q": 5,
+      "g_over_omega_squared": "1/10",
+      "oscillators_per_pair": 25,
+      "period_over_omega_inverse": 6.283185307179586,
+      "oscillator_numerical_replays": [
+        {
+          "truncation": 24,
+          "return_vector_max_abs_first_six": 2.7879887671701124e-06
+        },
+        {
+          "truncation": 40,
+          "return_vector_max_abs_first_six": 3.925231146709438e-15
+        }
+      ]
+    },
+    {
+      "q": 7,
+      "g_over_omega_squared": "1/14",
+      "oscillators_per_pair": 49,
+      "period_over_omega_inverse": 6.283185307179586,
+      "oscillator_numerical_replays": [
+        {
+          "truncation": 24,
+          "return_vector_max_abs_first_six": 9.653805440566737e-08
+        },
+        {
+          "truncation": 40,
+          "return_vector_max_abs_first_six": 5.056087786996821e-15
+        }
+      ]
+    }
+  ]
+}

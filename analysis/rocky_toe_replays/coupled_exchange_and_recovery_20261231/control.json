@@ -1,0 +1,1212 @@
+{
+  "cats": {
+    "13": {
+      "adversarial_idle_gap_safe_by_order": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "independent_full_pauli_replay": {
+        "accepted_by_order": [
+          1,
+          168,
+          15801,
+          1089938
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "distinct_single_fault_signatures": 47
+      },
+      "locally_irreducible": true,
+      "optimised": {
+        "accepted_by_order": [
+          1,
+          168,
+          15801,
+          1089938
+        ],
+        "all_faults_by_order": [
+          1,
+          457,
+          101406,
+          14557310
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 7,
+        "locations": 53,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            9
+          ]
+        ]
+      },
+      "repeated_path": {
+        "accepted_by_order": [
+          1,
+          359,
+          67850,
+          8966742
+        ],
+        "all_faults_by_order": [
+          1,
+          1443,
+          1031436,
+          486895332
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 36,
+        "locations": 169,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ]
+      }
+    },
+    "14": {
+      "adversarial_idle_gap_safe_by_order": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "independent_full_pauli_replay": {
+        "accepted_by_order": [
+          1,
+          176,
+          17332,
+          1249660
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "distinct_single_fault_signatures": 49
+      },
+      "locally_irreducible": true,
+      "optimised": {
+        "accepted_by_order": [
+          1,
+          176,
+          17332,
+          1249660
+        ],
+        "all_faults_by_order": [
+          1,
+          475,
+          109677,
+          16403183
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 7,
+        "locations": 55,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            10
+          ]
+        ]
+      },
+      "repeated_path": {
+        "accepted_by_order": [
+          1,
+          388,
+          78954,
+          11197670
+        ],
+        "all_faults_by_order": [
+          1,
+          1563,
+          1210989,
+          620091823
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 39,
+        "locations": 183,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ]
+        ]
+      }
+    },
+    "16": {
+      "adversarial_idle_gap_safe_by_order": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "independent_full_pauli_replay": {
+        "accepted_by_order": [
+          1,
+          193,
+          21015,
+          1679559
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "distinct_single_fault_signatures": 56
+      },
+      "locally_irreducible": true,
+      "optimised": {
+        "accepted_by_order": [
+          1,
+          193,
+          21015,
+          1679559
+        ],
+        "all_faults_by_order": [
+          1,
+          545,
+          144913,
+          25053137
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 8,
+        "locations": 63,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            7,
+            14
+          ]
+        ]
+      },
+      "repeated_path": {
+        "accepted_by_order": [
+          1,
+          446,
+          103685,
+          16710254
+        ],
+        "all_faults_by_order": [
+          1,
+          1803,
+          1613295,
+          955153365
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 45,
+        "locations": 211,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ]
+      }
+    },
+    "8": {
+      "adversarial_idle_gap_safe_by_order": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "independent_full_pauli_replay": {
+        "accepted_by_order": [
+          1,
+          108,
+          6941,
+          338650
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "distinct_single_fault_signatures": 31
+      },
+      "locally_irreducible": true,
+      "optimised": {
+        "accepted_by_order": [
+          1,
+          108,
+          6941,
+          338650
+        ],
+        "all_faults_by_order": [
+          1,
+          299,
+          42727,
+          3884317
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 5,
+        "locations": 35,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "repeated_path": {
+        "accepted_by_order": [
+          1,
+          214,
+          24945,
+          2090182
+        ],
+        "all_faults_by_order": [
+          1,
+          843,
+          349671,
+          95135677
+        ],
+        "bad_by_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "checks": 21,
+        "locations": 99,
+        "max_spread_by_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sequence": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "golay": {
+    "classical_weight_enumerator": {
+      "0": 1,
+      "7": 253,
+      "8": 506,
+      "11": 1288,
+      "12": 1288,
+      "15": 506,
+      "16": 253,
+      "23": 1
+    },
+    "encoded_full_verification": {
+      "cat_data_controlled_Paulis": 1140,
+      "cat_pair_checks": 702,
+      "cat_prep_CNOTs": 1002,
+      "max_ancilla_qubits_reused": 15,
+      "max_cat_width": 14,
+      "stabilizer_checks": 138,
+      "syndrome_rounds": 3
+    },
+    "encoded_golay_bell_masks": [
+      7973,
+      8559,
+      17118,
+      34236,
+      68472,
+      133589,
+      265359,
+      525883,
+      1051766,
+      2099145,
+      4198290,
+      66882371584,
+      71798095872,
+      143596191744,
+      287192383488,
+      574384766976,
+      1120625754112,
+      2225992630272,
+      4411426340864,
+      8822852681728,
+      17608904540160,
+      35217809080320,
+      23379053283
+    ],
+    "encoded_measurement_weights": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      14,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      14
+    ],
+    "generator_masks": [
+      7973,
+      8559,
+      17118,
+      34236,
+      68472,
+      133589,
+      265359,
+      525883,
+      1051766,
+      2099145,
+      4198290
+    ],
+    "logical_mask": 2787,
+    "perfect_single_polarization_decoder_syndromes": 2048,
+    "quantum_logical_min_weight": 7,
+    "quantum_stabilizer_min_weight": 8,
+    "raw_full_verification": {
+      "cat_data_controlled_Paulis": 576,
+      "cat_pair_checks": 360,
+      "cat_prep_CNOTs": 504,
+      "max_ancilla_qubits_reused": 9,
+      "max_cat_width": 8,
+      "stabilizer_checks": 72,
+      "syndrome_rounds": 3
+    },
+    "raw_golay_bell_masks": [
+      15946,
+      17118,
+      34236,
+      68472,
+      136944,
+      267178,
+      530718,
+      1051766,
+      2103532,
+      4198290,
+      8396580,
+      5575
+    ],
+    "raw_measurement_weights": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "nested_distillation": {
+    "accepted_small_weight": [
+      1,
+      0,
+      0,
+      0,
+      1575,
+      0,
+      4200,
+      0,
+      1164150,
+      1500625,
+      6176520,
+      21609000,
+      702109275
+    ],
+    "all_3_raw_fault_masks": 1873200,
+    "inner_masks": 32768,
+    "malignant_3_raw_fault_masks": 0,
+    "malignant_small_weight": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1500625,
+      0,
+      21609000,
+      0
+    ],
+    "minimum_malignant": 9,
+    "number_minimum_malignant": 1500625,
+    "outer_input_resources": 225,
+    "random_weight9_malignant_fraction": 4.3328289010673543e-10,
+    "total_weight9_masks": 3463383932908900
+  }
+}
