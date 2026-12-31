@@ -1,0 +1,164 @@
+\section{How much does a record weigh?}\label{sec:record-mass}
+Consider two memories that agree on every pair of bits. Can a distant observer distinguish their mean gravitational masses? In the shell model below the answer is yes. The difference comes from the ordering of the shells in space. A second test replaces the bits by a smooth field of qubit directions. Its radial profile and conjugate momenta suffice to calculate the mass even if the metric solution is withheld.
+
+The starting assumptions matter. We supply an areal radius, a pair binding law, a relation between energy redshift and radial distance, and a relativistic kinetic term for the records. The derivation concerns the spherical sector outside trapped regions. It explains which extra laws are sufficient and where they enter. A count of memory cells alone carries no energy scale.
+
+\subsection{Associative addition of energy}
+In units with light speed one, let $F_r(m,e)$ be the mass after adding a thin shell of local rest energy $e$ at radius $r$ to interior mass $m$. At the same radius it should make no difference whether we split the addition into two. Suppose the exact binding cost at fixed interior mass is pairwise in the new energy,
+\[
+ F_r(m,e)=m+W_r(m)e-Ge^2/(2r),\qquad W_r(0)=1.
+\]
+This uses the Newtonian shell self-energy as an exact quadratic term. It is a restrictive hypothesis. Expanding $F_r(F_r(m,e),b)=F_r(m,e+b)$ in $b$ gives $W_r(F_r(m,e))=W_r(m)-Ge/r$. Differentiating at zero gives $W W_m=-G/r$, hence
+\[
+ W_r(m)=\sqrt{1-2Gm/r}.
+\]
+Conversely this solves the finite addition rule while the remaining square root is positive. Composition alone would allow every smooth positive generator $W$ through $F_r(m,e)=J^{-1}(J(m)+e)$ with $J'=1/W$. For example $W=\exp(-Gm/r)$ has the same weak-field slope but a different higher order law. \C{L1180}
+
+\paragraph{A three-record witness.}
+Use three commuting excitation projectors with proper energies $e$ times their eigenvalues. Define the exterior mass operator by applying the shell rule in radial order on each joint eigenspace. Compare uniform diagonal mixtures on even and odd parity strings. Tracing out any one qubit gives $I_4/4$ for either mixture. Nevertheless, in units $G=1$ with the second and third shells at $r<s$,
+\[
+ \langle M\rangle_{\rm odd}-\langle M\rangle_{\rm even}
+ =\frac{e^3}{4}\frac{s-r}{rs^2}+O(e^4).
+\]
+Indeed four times the difference is the third mixed forward difference. At zero energies the first two additions have unit first derivatives and mixed derivative $-1/r$. The outer square root has derivatives $-1/s,-1/s^2$, giving the coefficient above. At radii $(2,4,8)$ and $e=0.1$ the difference is $4.0030\,10^{-6}$. With all shells at radius 2 it vanishes exactly by quadratic composition. Even classical correlations suffice. This test concerns a diagonal mass observable, not a witness of entanglement. \C{L1181}
+
+\subsection{Eliminating the metric from the spherical Hamiltonian}
+Write a pure record as $(\cos(\theta/2),e^{i\varphi}\sin(\theta/2))$ and $V=\sin^2\theta$. Four times the infinitesimal loss of squared overlap gives $d\theta^2+Vd\varphi^2$. We use that metric for a classical field of local records. The potential $V/2$ is half the variance of the Pauli $Z$ reading. Its coefficient fixes the inverse width to one. We choose $4\pi G$ times the field stiffness equal to one and use geometric masses. The independent canonical momentum densities per unit areal radius are $p,q$. Define
+\[
+ A=\frac{1}{2}\left[\frac{p^2+q^2/V}{r^2}+r^2(\theta_r^2+V\varphi_r^2)\right],
+ \qquad B=\frac{r^2 V}{2}.
+\]
+At polar coordinate singularities use regular target charts or continuous limits.
+
+Assume proper radial thickness $dr/W$ for a layer at rest in polar areal slicing. Proper gradients and momenta per proper length then each gain a factor $W$. Thus the local energy is $(W A+B/W)\,dr$. Applying the addition rule and writing $N=W^2$ gives
+\[
+ m_r=NA+B,\qquad N=1-2m/r,\qquad m(0)=0 .
+\]
+This is the spherical Einstein energy constraint in these units. Its linearity in $m$ yields the reduced Hamiltonian
+\[
+ \boxed{M=\int_0^\infty (A+B)(r)
+ \exp\!\left[-\int_r^\infty\frac{2A(s)}s\,ds\right]dr.}
+\]
+Only canonical record data and the radial chart appear on the right. Denote the exponential by $\sigma$. The response of the exterior mass to a local change is
+\[
+ \delta M=\int_0^\infty\sigma\,[N\delta A+\delta B]\,dr .
+\]
+Indeed $(\sigma\delta m)_r=\sigma(N\delta A+\delta B)$. The factor $N$ accounts for the change to all exterior layers. Simply summing proper energies omits that response. \C{L1182}
+
+\paragraph{Nonstationary test.}
+Take $M$ to generate time translations at infinity. Hamilton's equations give
+\begin{align*}
+ \theta_t&=C p/r^2,&\varphi_t&=C q/(r^2V),\qquad C=\sigma N,\\
+ p_t&=(C r^2\theta_r)_r-\sigma(N A_\theta+B_\theta),&
+ q_t&=(C r^2 V\varphi_r)_r .
+\end{align*}
+The partial derivatives hold the radial gradients fixed. The principal radial speed is $C$, so together with the proper radial length this gives lapse $\alpha=\sigma\sqrt N$. Inserting these equations into the variation up to a finite upper radius leaves just the endpoint term,
+\[
+ \sigma m_t=C^2(p\theta_r+q\varphi_r),\qquad
+ \frac{\sigma_r}{\sigma}=\frac{2A}{r}.
+\]
+These are the radial flux and slicing equations for
+$ds^2=-\sigma^2Ndt^2+dr^2/N+r^2d\Omega^2$.
+In particular $\rho=(NA+B)/r^2$, $P_r=(NA-B)/r^2$ in the scaled stress convention. The angular Einstein equation follows in this regular chart from the contracted Bianchi identity and matter conservation once the temporal and radial components hold. This reproduces spherical evolution with the stated inputs. There are no free tensor radiation modes in spherical symmetry. \C{L1183}
+
+For a nonstationary initial profile the largest interior flux discrepancy was $1.31\,10^{-5}$ at 256 cells and $2.04\,10^{-7}$ at 2048. At the finer resolution direct finite shell addition yielded $0.25029362$ and the reduced constraint $0.25029144$. This compares instantaneous derivatives and two discretizations. \C{L1184}
+
+\subsection{Mass, phase charge and pressure}
+Set $\varphi=\omega t$, $p=0$, $\theta=\theta(r)$, and $Q=\int q\,dr$. Then $q=r^2\omega V/(N\sigma)$. Stationarity is criticality of $M-\omega Q$, giving $dM=\omega\,dQ$ along a smooth family. This local differential identity allows different branches with the same total charge. Self-gravitating fields with a spherical target have precedent in \href{https://arxiv.org/abs/1811.11799}{the four-dimensional O(3) sigma model literature}. Here the potential is tied to the record variance.
+
+Let $T=\omega^2 V/\alpha^2$ and $D=N\theta_r^2$. The scaled density and principal stresses are
+\[
+ \rho=(T+D+V)/2,\quad P_r=(T+D-V)/2,\quad P_t=(T-D-V)/2 .
+\]
+The static Komar integral gives a second expression for mass,
+\[
+ M_K=\int_0^\infty \sigma r^2(\rho+P_r+2P_t)\,dr
+ =2\omega Q-\int_0^\infty\sigma r^2 V\,dr
+ =Q\left(2\omega-\frac{\langle\alpha^2\rangle_q}{\omega}\right),
+\]
+where the average uses $q\,dr/Q$ and $\omega Q\ne0$. The radial gradient cancels in the active integrand. Its influence remains through the solution. One can verify the equality to $M$ by differentiating $r^2\sqrt N\,\alpha_r$ with the field equations and using regularity and asymptotic flatness. \C{L1185}
+
+\begin{center}
+\begin{tabular}{rrrrr}\toprule
+$\theta(0)$ & $\omega$ & $Q$ & $M$ & $\alpha(0)$\\\midrule
+0.187951 & 0.889084 & 0.640000 & 0.621831 & 0.771457\\
+0.424123 & 0.794762 & 0.640000 & 0.623558 & 0.535201\\\bottomrule
+\end{tabular}
+\end{center}
+The two nodeless solutions have different mass even when matched to within $10^{-12}$ in charge. A charge is not a bit count. We have not established dynamical stability of either branch. Four finite-difference tests of $M'-\omega Q'$ along the family gave absolute residuals below $2\,10^{-9}$ with the central angle as parameter. \C{L1186}
+
+\paragraph{Three probes and their dependence.}
+At central angle $0.5$ the matter response to a fractional lapse variation at fixed geometry is $0.46725829$. Including the pressure contribution $0.13040893$ gives $0.59766722$. The reduced Hamiltonian, recomputed from the canonical data after withholding the metric, gives $0.59766722$ as well. Replacing the radial derivative by a neighbouring record chord yields $0.59766719$. An unweighted integral of $A+B$ gives $0.75685887$.
+
+For an external shell at large $R$, the interaction linear in its energy $e$ is $e(W_R(M)-1)$. The coefficient of $-e/R$ tends to $M$ in geometric units. This checks passive interaction energy within the supplied composition law. For inertia we also take the leading asymptotic isotropic metric and boost it. On the laboratory time slice its spatial perturbation is
+\[
+ \frac{2M\,\mathrm{diag}(1,1,2\gamma^2-1)}
+ {\sqrt{x^2+y^2+\gamma^2 z^2}} .
+\]
+The ADM energy surface integral yields $\gamma M$, consistent with \href{https://arxiv.org/abs/1909.06135}{the asymptotic boost law}. Numerical quadrature and a speed step of $0.001$ gave the second derivative $0.59766767$. All three probes share the same underlying gravitational model. A shell interaction is not a direct free-fall experiment. \C{L1187}
+
+\paragraph{A separate fall test.}
+Under the canonical bracket assumption of L1167, a packet has local energy $\sqrt{\mu^2+Np_r^2}$ with canonical momentum $p_r$. Its exterior mass increment is
+$H_{\rm test}=\sqrt{N\mu^2+N^2p_r^2}$ in vacuum. The canonical equations for $(r,p_r/\mu)$ are independent of $\mu$. Proper time satisfies $d\tau/dt=N\mu/H_{\rm test}$. Replacing the compact branch's tail by vacuum, release the packet at rest at $R=80M$ and stop at $R/2$. Three masses from $10^{-7}$ to $10^{-3}$ gave proper time $405.540583$, matching $\sqrt{R^3/(2M)}(\pi/4+1/2)$ within relative error $10^{-10}$. This checks the monopole test limit with universal local energy and no self-force. \C{L1188}
+
+\subsection{The wall, its memory and the price of reversibility}
+In one flat spatial dimension the same record action admits
+$\cos\theta=\tanh(kx)$, $\varphi=\omega t$, $k=\sqrt{1-\omega^2}$. At rest $\theta_x=-k\sin\theta$ and the longitudinal pressure vanishes. With unit stiffness,
+\[
+ E_0=2/k,\qquad Q=2\omega/k,\qquad E^2-P^2=4+Q^2 .
+\]
+The last equality follows by boosting, and was checked by integrating the moving fields at twelve frequency and velocity pairs. The stationary wall of Section~\ref{sec:optical-star} has exactly the sampled shape for matching dimensionless spacing times $k$. Its discrete link weight is the integral of $\partial_x\cos\theta/2$ over a link. The continuum action is an additional choice. In three dimensions an infinite planar wall also has two transverse tensions. The integrated static active stress per area becomes $2/k-4k$, negative at zero frequency. Identifying it with a compact particle mass would fail. \C{L1189}
+
+Can a quantum exchange implement the state-dependent rotation of that earlier wall? Supply $n$ extra copies and, coherently in the link basis, count how many lie at or to the left of each site. Use the empirical signed field $\hat m$ to control the target rotation, and uncompute the counts while retaining the copies. This is a direct sum of unitary walks and has an inverse. Discarding the controls gives the multinomial mixture. For an incident normalized target the one-step infidelity obeys
+\[
+ 1-F\le \frac{g^2}{(1-g^2)n}.
+\]
+Indeed $\arcsin(gm)$ is Lipschitz with constant $g/\sqrt{1-g^2}$ and the signed empirical variance at a site is $(1-m^2)/n$. Sum the squared rotation errors weighted by incident pair probabilities. At $g=0.8$ a four-link trial gave infidelities $0.4541$ and $0.01541$ for one and 32 controls. The controls can remain correlated with the output. No free copies or exact closed single-copy nonlinear evolution are implied. \C{L1190}
+
+\paragraph{The copy rate cannot be improved in order.}
+L1179 excludes exact deterministic finite-copy implementation. In fact for fixed $0<g<1$ the optimal worst-case pure-target infidelity with $n$ identical inputs is of order $1/n$. The preceding control uses $n-1$ copies and one target. Here is a lower bound even allowing an arbitrary joint channel on all inputs.
+
+Restrict to the two modes of L1179 and absorb the fixed output permutation into the basis. Use $\psi=(1,z)^T/\sqrt{1+|z|^2}$ and let $\phi=R(\beta)\psi$ with $\sin\beta=g(1-|z|^2)/(1+|z|^2)$ and $R$ the real planar rotation. Choose a smooth unit perpendicular $\phi_\perp$ locally. Write $\tau=\phi\phi^\dagger$ and $\rho$ for the actual output. Near $z=1$ the target has a nonzero antiholomorphic tangent,
+\[
+ \phi_\perp^\dagger(\partial_{\bar z}\tau)\phi
+ =(\partial_{\bar z}\beta)\,\phi_\perp^\dagger R'(0)\phi .
+\]
+Indeed the normalized input's antiholomorphic derivative is parallel to itself, and the right side at 1 is $-g/2$ for $\phi_\perp=R'(0)\phi$ there.
+
+In contrast $\partial_{\bar z}(\psi\psi^\dagger)^{\otimes n}$ is a rank-one operator with ket $\psi^{\otimes n}$ and perpendicular bra of norm $\sqrt n/(1+|z|^2)$. This follows by differentiating the normalized projector and adding the $n$ orthogonal one-slot variations. Apply a Stinespring isometry and trace the environment. Cauchy--Schwarz on the two projected environment vectors gives
+\[
+ |\phi_\perp^\dagger(\partial_{\bar z}\rho)\phi|
+ \le \sqrt{n\epsilon}/(1+|z|^2)
+\]
+if the worst infidelity is $\epsilon$. The first projection has squared norm at most $\epsilon$. To compare derivatives without assuming derivative convergence, integrate against a smooth nonnegative bump of unit integral in a small disk about 1 where the real part of the target tangent is below $-g/4$. Integrating by parts moves the derivative of $\rho-\tau$ onto the fixed smooth test matrix. Since $\|\rho-\tau\|_1\le2\sqrt\epsilon$, its integrated contribution is bounded by $C_g\sqrt\epsilon$ independent of $n$. Thus $g/4\le(\sqrt n+C_g)\sqrt\epsilon$. The conclusion uses infidelity, not trace distance, and concerns one application. \C{L1194}
+
+\subsection{How to rescale all the clocks}
+Section~\ref{sec:optical-star} rejected a single straight scaling prescription. Let $R$ stack the derivatives of the normalization and edge constraints with the 28 rotation gauge rows. For an orthonormal kernel frame $W$ choose $dW=-R^+(dR)W$ at the point. This satisfies both differentiated constraints and frame orthonormality. Write $D=SS^T$ and diagonalize $S^TKS$ with orthogonal $Y$ as in Section~\ref{sec:quantized-fibre}. For column $j$ put $u=SY_j/\omega_j$, $v=S^{-T}Y_j$. The simple-frequency derivative is
+\[
+ d\log\omega_j=(Au)^T(dA)u+(Lv)^T(dL)v/3600 ,
+\]
+where $A,L$ here are the two-step and bracket maps. This follows by differentiating the generalized eigenproblem with stiffness $K$ and inertia $D^{-1}$.
+
+On three lifts at $t=0.10,0.20,0.35$ the smallest singular values of the resulting square Jacobian were $0.2950,0.1447,0.07644$. These numerical ranks suggest local independent spectral control. A second test solves for finite changes. Start near the goal using the old scaling, solve the log-frequency Newton system, then restore the 720 overlaps and 120 norms by normal corrections.
+\begin{center}
+\begin{tabular}{rrrr}\toprule
+initial $t$ & target factor & initial worst log error & final error below\\\midrule
+0.35 & 0.99 & $6.58\,10^{-5}$ & $10^{-12}$\\
+0.035 & 0.80 & $1.33\,10^{-5}$ & $10^{-12}$\\
+0.035 & 0.50 & $3.32\,10^{-5}$ & $2\,10^{-12}$\\\bottomrule
+\end{tabular}
+\end{center}
+The larger changes failed in six iterations at $t=0.35$. These are separate controlled solutions. The calculation supplies neither an autonomous path nor a source that chooses it. \C{L1191}
+
+\subsection{A limit on extrapolation to four dimensions}
+The earlier refinement theorem covers one-to-five insertions. A three-to-three move gives a different test. Use the six Lorentzian points in \texttt{moves.json}, with the first triple summing to the same vector as the second. The two triangulations omit vertices from opposite triples. At the flat circuit the area second derivative terms cancel for matching boundary branches and zero internal turns. Sum $dA_h\otimes d\delta_h$ on the two sides using Section~\ref{sec:quantized-fibre}. Exact rational arithmetic gives their difference, up to ordering of the sides,
+\[
+ \Delta H=\frac{3}{178}nn^T,
+ \qquad n_{ij}=\begin{cases}1& i,j\text{ in the same triple},\\-1&\text{otherwise}.\end{cases}
+\]
+The vector annihilates variations induced by moving the six points in flat space by the affine relation. The unrestricted length Hessian nevertheless changes in one direction. This exemplifies the \href{https://arxiv.org/abs/1110.6866}{known three-to-three obstruction}. It precludes exact move independence for this bare action. \C{L1192}
+
+There is a useful conditional extension of L170. Restrict the matter Lagrangian to a real analytic function of the two target coordinates and their symmetric spacetime gradient Gram matrix, with no curvature or higher derivatives. Spherical time and radial jets alone realize every indefinite two by two Gram matrix by congruence with the Lorentzian two-plane. Thus matching the local Lagrangian on all these off-shell jets fixes it by analytic continuation on a connected domain, including nonspherical first derivatives. Matching a few static stars would not suffice. With L170's additional hypersurface algebra and metric assumptions this supplies a conditional continuum completion. Higher curvature terms remain unconstrained by this argument. In particular the square of the parity-odd curvature Pontryagin scalar has zero first variation on spherical backgrounds where the scalar vanishes. \C{L1193}
+
+\paragraph{Reproducibility and scope.}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/record_mass_20261231}{eleven replays} run with \texttt{python -B verify.py}. Pair binding, reciprocal radial calibration, the target action and the generator of asymptotic time are inputs. Neither universal quantum gravitational dynamics nor the value of $G$ follows from the number of records.

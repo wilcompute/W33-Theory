@@ -8251,5 +8251,110 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/coupled_exchange_20261231/selfwall_channel.py",
   "kill": "a polynomial representation or finite-copy counterexample"
+ },
+ {
+  "id": "L1180",
+  "claim": "Associative quadratic shell addition fixes the local square root",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/shells.py",
+  "kill": "a different positive generator satisfying the rule"
+ },
+ {
+  "id": "L1181",
+  "claim": "Three diagonal records can agree pairwise and differ in mean mass",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/shells.py",
+  "kill": "zero third mixed derivative for distinct outer radii"
+ },
+ {
+  "id": "L1182",
+  "claim": "The reduced radial mass functional gives the stated record variation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/mass.py",
+  "kill": "a missing exterior response"
+ },
+ {
+  "id": "L1183",
+  "claim": "The spherical record Hamiltonian gives the local mass flux",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/radial.py",
+  "kill": "a residual bulk term"
+ },
+ {
+  "id": "L1184",
+  "claim": "The nonstationary flux discrepancy decreases on refinement",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/radial.json",
+  "kill": "failed grid replay"
+ },
+ {
+  "id": "L1185",
+  "claim": "Stationary active mass reduces to a charge weighted clock moment",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/star.py",
+  "kill": "a missing pressure term"
+ },
+ {
+  "id": "L1186",
+  "claim": "Two charge matched profiles carry different masses",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/family.json",
+  "kill": "failed branch match"
+ },
+ {
+  "id": "L1187",
+  "claim": "Canonical reconstruction agrees with the active stress integral on four profiles",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/mass.json",
+  "kill": "a mass discrepancy above tolerance"
+ },
+ {
+  "id": "L1188",
+  "claim": "Three ideal exterior test packets have the same fall time",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/fall.json",
+  "kill": "failed trajectory replay"
+ },
+ {
+  "id": "L1189",
+  "claim": "The boosted flat record kink has invariant squared mass four plus charge squared",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/wallmass.py",
+  "kill": "failed stress integral"
+ },
+ {
+  "id": "L1190",
+  "claim": "Coherent sample controls bound one step infidelity by inverse copy count times the angular factor",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/dilation.py",
+  "kill": "a larger expected rotation error"
+ },
+ {
+  "id": "L1191",
+  "claim": "Three finite common spectral shifts preserve the edge readings numerically",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/path.json",
+  "kill": "failed spectral or edge correction"
+ },
+ {
+  "id": "L1192",
+  "claim": "The specified flat Lorentzian three to three circuit has a rank one Hessian jump",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/record_mass_20261231/moves.py",
+  "kill": "incorrect rational coefficient"
+ },
+ {
+  "id": "L1193",
+  "claim": "Spherical jets determine analytic first derivative two field Gram actions under the stated hypotheses",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzze_record_mass.tex",
+  "kill": "an inaccessible open indefinite Gram set"
+ },
+ {
+  "claim": "Optimal worst case infidelity for a single wall update scales inversely with the copy count",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzze_record_mass.tex",
+  "kill": "failed tangent bound or a better deterministic uniform rate",
+  "id": "L1194"
  }
 ]
