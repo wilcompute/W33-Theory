@@ -1,0 +1,89 @@
+{
+ "mean_cost": 6.5,
+ "noise_factor": 1.0088366960464616,
+ "constant": {
+  "h": 0.6848,
+  "chi2": 15.103330967764826,
+  "chi2_bao": 12.527660293240599,
+  "evidence": 0.007575135166133713
+ },
+ "rows": [
+  {
+   "alpha": 0.001,
+   "events_per_planck_volume": 4.071005917159764e-06,
+   "histories": 16000,
+   "alive": 1.0,
+   "share_like_ours": 0.0,
+   "median_abs_vacuum_share": 0.03144551404679419,
+   "best_chi2": 15717.989586433596,
+   "within_10": 0,
+   "evidence_ratio": 0.0
+  },
+  {
+   "alpha": 0.002,
+   "events_per_planck_volume": 1.6284023668639055e-05,
+   "histories": 16000,
+   "alive": 1.0,
+   "share_like_ours": 0.0,
+   "median_abs_vacuum_share": 0.06232908152459382,
+   "best_chi2": 5948.964089360511,
+   "within_10": 0,
+   "evidence_ratio": 0.0
+  },
+  {
+   "alpha": 0.003,
+   "events_per_planck_volume": 3.663905325443787e-05,
+   "histories": 16000,
+   "alive": 1.0,
+   "share_like_ours": 0.0,
+   "median_abs_vacuum_share": 0.09441493552909042,
+   "best_chi2": 1114.5636673944875,
+   "within_10": 0,
+   "evidence_ratio": 1.4849472964422913e-241
+  },
+  {
+   "alpha": 0.005,
+   "events_per_planck_volume": 0.0001017751479289941,
+   "histories": 16000,
+   "alive": 0.9924375,
+   "share_like_ours": 0.000125,
+   "median_abs_vacuum_share": 0.1531106692391606,
+   "best_chi2": 324.6844590515964,
+   "within_10": 0,
+   "evidence_ratio": 4.9181505259723644e-70
+  },
+  {
+   "alpha": 0.0075,
+   "events_per_planck_volume": 0.0002289940828402367,
+   "histories": 16000,
+   "alive": 0.70675,
+   "share_like_ours": 0.0035625,
+   "median_abs_vacuum_share": 0.22009601514407906,
+   "best_chi2": 104.40314397290844,
+   "within_10": 0,
+   "evidence_ratio": 3.3553505916990285e-22
+  },
+  {
+   "alpha": 0.01,
+   "events_per_planck_volume": 0.0004071005917159764,
+   "histories": 16000,
+   "alive": 0.1505,
+   "share_like_ours": 0.004125,
+   "median_abs_vacuum_share": 0.29112159941116617,
+   "best_chi2": 445.5464608589222,
+   "within_10": 0,
+   "evidence_ratio": 2.798669333605097e-96
+  },
+  {
+   "alpha": 0.015,
+   "events_per_planck_volume": 0.0009159763313609468,
+   "histories": 16000,
+   "alive": 0.000125,
+   "share_like_ours": 0.0,
+   "median_abs_vacuum_share": 0.3456379410864661,
+   "best_chi2": 13057.169414157619,
+   "within_10": 0,
+   "evidence_ratio": 0.0
+  }
+ ]
+}
