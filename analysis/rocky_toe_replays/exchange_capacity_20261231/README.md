@@ -1,6 +1,6 @@
 # Joint color and weak error correction
 
-Run `python -B verify.py` from here or by its full repository path with Python 3.11+, NumPy, SciPy and SymPy. The eleven replays compare against the JSON fixtures. See the Life section “What do the gauge groups protect?” for definitions and proofs. Basis labels start at zero.
+Run `python -B verify.py` from here or by its full repository path with Python 3.11+, NumPy, SciPy and SymPy. The twelve replays compare against the JSON fixtures. See the Life section “What do the gauge groups protect?” for definitions and proofs. Basis labels start at zero.
 
 * singlet.py uses the outer permutation action on six pentads. A and B, normalized by 12 and sqrt(48), are the codewords. Rows of each pair result give numerators for color swap, weak swap and joint swap over 144.
 * physical.py independently contracts epsilon tensors, checks all two-site marginals and builds a syndrome decoder in the full 46,656-dimensional space. The sites are distinguishable and use one common frame. This is a collective singlet model, not six independent local gauge transformations.
@@ -8,6 +8,7 @@ Run `python -B verify.py` from here or by its full repository path with Python 3
 * certificate.py checks the rank obstruction and the sign of 23 leading principal minors of a selected block exactly. In parent_terms.json each key is the zero-based enumeration index of a term from terms(). Z acts as six times identity on the standard space. Replace each outer transposition by a physical color swap or minus a physical weak swap. The certificate applies in the singlet sector. The ratio of gap to width is floating point.
 * hunt.py, parent.py, triples.py and search_parent.py retain exploratory numerical searches. For example seed 3 of hunt.search led to the integer code after rotating the two resulting basis vectors. The certificate generator uses floating point proposals and need not reproduce identical coefficients across machines. The verifier uses the stored integers.
 * family.py checks hypercharge and the center kernel for an assumed chiral family. No claim selects a unique number of colors or a unique global quotient.
+* hypercharge.py adds one mobile compensating charge and verifies the 831 syndrome dimensions by exact Gram blocks. The charge rail is an additional distinguishable register. Changing total charge would require an external reservoir.
 * capacity.py compares the static binding coefficient with an infrared overlap slope and gives illustrative collective-coordinate masses. cloud.py tests a different nonlinear model of momentarily static conformal initial data. Neither script derives a measured gravitational constant.
 * circuit.py checks a tuned auxiliary cancellation on nine Lorentzian circuits. parity.py simulates a diagonal four-frame echo for the earlier shell model within the nine-qubit Shor code. The toggling controls and times are supplied.
 
