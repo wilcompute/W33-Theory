@@ -1,0 +1,688 @@
+{
+  "stellar_cost_recurrence": [
+    [
+      0,
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      4,
+      8,
+      4,
+      0
+    ],
+    [
+      0,
+      13,
+      26,
+      13,
+      0
+    ],
+    [
+      0,
+      40,
+      80,
+      40,
+      0
+    ],
+    [
+      0,
+      121,
+      242,
+      121,
+      0
+    ],
+    [
+      0,
+      364,
+      728,
+      364,
+      0
+    ],
+    [
+      0,
+      1093,
+      2186,
+      1093,
+      0
+    ],
+    [
+      0,
+      3280,
+      6560,
+      3280,
+      0
+    ],
+    [
+      0,
+      9841,
+      19682,
+      9841,
+      0
+    ],
+    [
+      0,
+      29524,
+      59048,
+      29524,
+      0
+    ],
+    [
+      0,
+      88573,
+      177146,
+      88573,
+      0
+    ],
+    [
+      0,
+      265720,
+      531440,
+      265720,
+      0
+    ]
+  ],
+  "seed": {
+    "edges": 147,
+    "vertices": 21,
+    "boundary_rank": 124,
+    "Z_class_distances": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    "X_class_distances": [
+      36,
+      36,
+      36,
+      28,
+      40,
+      42,
+      40
+    ]
+  },
+  "histories": [
+    {
+      "mode": "pinned",
+      "rows": [
+        {
+          "block": 1,
+          "vertices": 22,
+          "edges": 153,
+          "tetrahedra": 131,
+          "ticks": 3,
+          "rank_boundaries": 129,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 6,
+          "CNOT_count": 10,
+          "new_cycle_record_flux_min": 30,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 3,
+          "vertices": 24,
+          "edges": 167,
+          "tetrahedra": 143,
+          "ticks": 11,
+          "rank_boundaries": 141,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 7,
+          "CNOT_count": 34,
+          "new_cycle_record_flux_min": 28,
+          "new_cycle_record_flux_max": 34
+        },
+        {
+          "block": 10,
+          "vertices": 31,
+          "edges": 213,
+          "tetrahedra": 182,
+          "ticks": 36,
+          "rank_boundaries": 180,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 7,
+          "CNOT_count": 112,
+          "new_cycle_record_flux_min": 28,
+          "new_cycle_record_flux_max": 48
+        },
+        {
+          "block": 30,
+          "vertices": 51,
+          "edges": 347,
+          "tetrahedra": 296,
+          "ticks": 110,
+          "rank_boundaries": 294,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 7,
+          "CNOT_count": 340,
+          "new_cycle_record_flux_min": 28,
+          "new_cycle_record_flux_max": 88
+        },
+        {
+          "block": 100,
+          "vertices": 121,
+          "edges": 816,
+          "tetrahedra": 695,
+          "ticks": 369,
+          "rank_boundaries": 693,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 7,
+          "CNOT_count": 1138,
+          "new_cycle_record_flux_min": 28,
+          "new_cycle_record_flux_max": 228
+        }
+      ]
+    },
+    {
+      "mode": "rotate",
+      "rows": [
+        {
+          "block": 1,
+          "vertices": 22,
+          "edges": 153,
+          "tetrahedra": 131,
+          "ticks": 3,
+          "rank_boundaries": 129,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 6,
+          "CNOT_count": 10,
+          "new_cycle_record_flux_min": 30,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 3,
+          "vertices": 24,
+          "edges": 167,
+          "tetrahedra": 143,
+          "ticks": 11,
+          "rank_boundaries": 141,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 34,
+          "new_cycle_record_flux_min": 28,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 10,
+          "vertices": 31,
+          "edges": 213,
+          "tetrahedra": 182,
+          "ticks": 36,
+          "rank_boundaries": 180,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 112,
+          "new_cycle_record_flux_min": 26,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 30,
+          "vertices": 51,
+          "edges": 347,
+          "tetrahedra": 296,
+          "ticks": 110,
+          "rank_boundaries": 294,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 340,
+          "new_cycle_record_flux_min": 26,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 100,
+          "vertices": 121,
+          "edges": 816,
+          "tetrahedra": 695,
+          "ticks": 369,
+          "rank_boundaries": 693,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 1138,
+          "new_cycle_record_flux_min": 26,
+          "new_cycle_record_flux_max": 33
+        }
+      ]
+    },
+    {
+      "mode": "spread",
+      "rows": [
+        {
+          "block": 1,
+          "vertices": 22,
+          "edges": 153,
+          "tetrahedra": 131,
+          "ticks": 3,
+          "rank_boundaries": 129,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 6,
+          "CNOT_count": 10,
+          "new_cycle_record_flux_min": 30,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 3,
+          "vertices": 24,
+          "edges": 167,
+          "tetrahedra": 143,
+          "ticks": 11,
+          "rank_boundaries": 141,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 34,
+          "new_cycle_record_flux_min": 28,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 10,
+          "vertices": 31,
+          "edges": 213,
+          "tetrahedra": 182,
+          "ticks": 36,
+          "rank_boundaries": 180,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 112,
+          "new_cycle_record_flux_min": 26,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 30,
+          "vertices": 51,
+          "edges": 347,
+          "tetrahedra": 296,
+          "ticks": 110,
+          "rank_boundaries": 294,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 340,
+          "new_cycle_record_flux_min": 26,
+          "new_cycle_record_flux_max": 33
+        },
+        {
+          "block": 100,
+          "vertices": 121,
+          "edges": 816,
+          "tetrahedra": 695,
+          "ticks": 369,
+          "rank_boundaries": 693,
+          "logical_qubits": 3,
+          "record_rank_in_homology": 0,
+          "Z_class_distances": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "X_class_distances": [
+            36,
+            36,
+            36,
+            28,
+            40,
+            42,
+            40
+          ],
+          "elimination_width": 8,
+          "CNOT_count": 1138,
+          "new_cycle_record_flux_min": 26,
+          "new_cycle_record_flux_max": 33
+        }
+      ]
+    }
+  ],
+  "uniform_stellar": [
+    {
+      "depth": 1,
+      "vertices": 147,
+      "edges": 651,
+      "tetrahedra": 504,
+      "ticks": 126,
+      "rank_boundaries": 502,
+      "Z_class_distances": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "X_class_distances": [
+        108,
+        108,
+        108,
+        84,
+        120,
+        126,
+        120
+      ],
+      "minimum_added_cost": [
+        72,
+        72,
+        72,
+        56,
+        80,
+        84,
+        80
+      ],
+      "elimination_width": 4
+    },
+    {
+      "depth": 2,
+      "vertices": 651,
+      "edges": 2667,
+      "tetrahedra": 2016,
+      "ticks": 630,
+      "rank_boundaries": 2014,
+      "Z_class_distances": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "X_class_distances": [
+        324,
+        324,
+        324,
+        252,
+        360,
+        378,
+        360
+      ],
+      "minimum_added_cost": [
+        288,
+        288,
+        288,
+        224,
+        320,
+        336,
+        320
+      ],
+      "elimination_width": 4
+    }
+  ],
+  "local_isometries": {
+    "A_flat_basis_checks": 16,
+    "B_flat_basis_checks": 16,
+    "A_CNOTs": 6,
+    "B_CNOTs": 2
+  }
+}

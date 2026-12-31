@@ -1,0 +1,157 @@
+{
+  "flat_growth": {
+    "seed": {
+      "all_seed_two_face_choices": 1512,
+      "all_seed_three_face_choices": 504,
+      "centroid_failure_two_face_choices": 264,
+      "centroid_failure_three_face_choices": 120,
+      "opposite_barycentric_census": {
+        "(-1, 1, -1, 2)": 8,
+        "(-1, 1, 0, 1)": 94,
+        "(-1, 1, 1, 0)": 16,
+        "(-1, 2, -1, 1)": 16,
+        "(0, -1, 1, 1)": 8,
+        "(0, 1, -1, 1)": 110,
+        "(0, 1, 1, -1)": 16,
+        "(1, -1, 1, 0)": 110,
+        "(1, -1, 2, -1)": 16,
+        "(1, 0, 1, -1)": 94,
+        "(1, 1, -1, 0)": 8,
+        "(2, -1, 1, -1)": 8
+      },
+      "selected_seed": [
+        0,
+        1,
+        3,
+        10
+      ]
+    },
+    "period_matrix": [
+      [
+        7,
+        0,
+        0
+      ],
+      [
+        -2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ],
+    "flat_checks": [
+      {
+        "blocks": 0,
+        "vertices": 21,
+        "edges": 147,
+        "tetrahedra": 126,
+        "signed_ticks": 0,
+        "face_flips": 0,
+        "normalized_coordinate_volume": "21",
+        "physical_volume_units_sqrt3_over2": "21",
+        "rigidity_rank": 60,
+        "stress_dimension": 87,
+        "active_tetra_det": "1",
+        "max_ratio_perturbation_halvings": 0,
+        "max_winding_cocycle_numerator_bits": 1,
+        "max_winding_cocycle_denominator_bits": 1
+      },
+      {
+        "blocks": 1,
+        "vertices": 22,
+        "edges": 153,
+        "tetrahedra": 131,
+        "signed_ticks": 3,
+        "face_flips": 2,
+        "normalized_coordinate_volume": "21",
+        "physical_volume_units_sqrt3_over2": "21",
+        "rigidity_rank": 63,
+        "stress_dimension": 90,
+        "active_tetra_det": "1/2",
+        "max_ratio_perturbation_halvings": 1,
+        "max_winding_cocycle_numerator_bits": 3,
+        "max_winding_cocycle_denominator_bits": 3
+      },
+      {
+        "blocks": 8,
+        "vertices": 29,
+        "edges": 200,
+        "tetrahedra": 171,
+        "signed_ticks": 29,
+        "face_flips": 21,
+        "normalized_coordinate_volume": "21",
+        "physical_volume_units_sqrt3_over2": "21",
+        "rigidity_rank": 84,
+        "stress_dimension": 116,
+        "active_tetra_det": "1/256",
+        "max_ratio_perturbation_halvings": 8,
+        "max_winding_cocycle_numerator_bits": 33,
+        "max_winding_cocycle_denominator_bits": 33
+      },
+      {
+        "blocks": 32,
+        "vertices": 53,
+        "edges": 361,
+        "tetrahedra": 308,
+        "signed_ticks": 118,
+        "face_flips": 86,
+        "normalized_coordinate_volume": "21",
+        "physical_volume_units_sqrt3_over2": "21",
+        "rigidity_rank": 156,
+        "stress_dimension": 205,
+        "active_tetra_det": "1/4294967296",
+        "max_ratio_perturbation_halvings": 50,
+        "max_winding_cocycle_numerator_bits": 863,
+        "max_winding_cocycle_denominator_bits": 863
+      },
+      {
+        "blocks": 64,
+        "vertices": 85,
+        "edges": 575,
+        "tetrahedra": 490,
+        "signed_ticks": 236,
+        "face_flips": 172,
+        "normalized_coordinate_volume": "21",
+        "physical_volume_units_sqrt3_over2": "21",
+        "rigidity_rank": 252,
+        "stress_dimension": 323,
+        "active_tetra_det": "1/18446744073709551616",
+        "max_ratio_perturbation_halvings": 106,
+        "max_winding_cocycle_numerator_bits": 6166,
+        "max_winding_cocycle_denominator_bits": 6167
+      }
+    ],
+    "end_carry_equilateral_count_only": 0.2508103651536402,
+    "all_moves_keep_metric": true
+  },
+  "normal_clock": {
+    "good_symbolic_normal_and_mixed": true,
+    "bad_symbolic_mixed": "2*gamma*u*w*(gamma*w**2 + 1)/sqrt(X + (gamma*w**2 + 1)**2)",
+    "copy_hamiltonian_and_geometry_derivatives_zero": true,
+    "on_shell_bad_rate_H_and_D_zero": true,
+    "positive_lapse_bad_rate_normal_bracket": 2.115554846797094,
+    "quadrature_error": 5.115050872824597e-14,
+    "sampled_cross_checks": [
+      {
+        "grid": 32,
+        "bracket": 2.1155548467970937,
+        "error": 4.440892098500626e-16
+      },
+      {
+        "grid": 64,
+        "bracket": 2.1155548467970937,
+        "error": 4.440892098500626e-16
+      },
+      {
+        "grid": 128,
+        "bracket": 2.115554846797094,
+        "error": 0.0
+      }
+    ],
+    "areal_copy_clock_c_dot_and_lambda_dot_zero": true
+  }
+}

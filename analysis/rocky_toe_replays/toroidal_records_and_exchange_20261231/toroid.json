@@ -1,0 +1,887 @@
+{
+  "scope": "actual periodic flat 3D torus Regge Hessian and 2D primal-dual metric response; supplied comparator",
+  "local_regge_factors": {
+    "1": {
+      "cases": 504,
+      "max_relative_factorization_err": 1.6702304476016968e-14
+    },
+    "2": {
+      "cases": 1512,
+      "max_relative_factorization_err": 2.1607108003363942e-14
+    }
+  },
+  "global_growth": {
+    "moves": [
+      {
+        "vertices": 21,
+        "edges": 147,
+        "tetra": 126,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.14433756729740643,
+        "inertia": [
+          61,
+          66,
+          20
+        ],
+        "flat_null_jacobian_rank": 66,
+        "min_nonzero_abs": 1.6484665444796314,
+        "max_nonzero_abs": 23.855347809942252,
+        "asymmetry": 1.3877787807814457e-15,
+        "max_deficit": 1.7763568394002505e-15,
+        "null_residual": 4.440892098500626e-15
+      },
+      {
+        "vertices": 22,
+        "edges": 151,
+        "tetra": 129,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.03608439182435161,
+        "inertia": [
+          61,
+          69,
+          21
+        ],
+        "flat_null_jacobian_rank": 69,
+        "min_nonzero_abs": 1.6359504639001765,
+        "max_nonzero_abs": 46.12022875827921,
+        "asymmetry": 1.1546319456101628e-14,
+        "max_deficit": 2.220446049250313e-15,
+        "null_residual": 1.1197882758461773e-14
+      },
+      {
+        "vertices": 22,
+        "edges": 152,
+        "tetra": 130,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.03608439182435161,
+        "inertia": [
+          62,
+          69,
+          21
+        ],
+        "flat_null_jacobian_rank": 69,
+        "min_nonzero_abs": 1.6220462885738347,
+        "max_nonzero_abs": 39.011885954295366,
+        "asymmetry": 1.1546319456101628e-14,
+        "max_deficit": 1.7763568394002505e-15,
+        "null_residual": 1.1130382744596465e-14
+      },
+      {
+        "vertices": 22,
+        "edges": 153,
+        "tetra": 131,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.03608439182435161,
+        "inertia": [
+          63,
+          69,
+          21
+        ],
+        "flat_null_jacobian_rank": 69,
+        "min_nonzero_abs": 1.6215864739222463,
+        "max_nonzero_abs": 31.279304683704943,
+        "asymmetry": 1.5987211554602254e-14,
+        "max_deficit": 2.4424906541753444e-15,
+        "null_residual": 2.0657547005596034e-14
+      },
+      {
+        "vertices": 23,
+        "edges": 157,
+        "tetra": 134,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.009021097956087902,
+        "inertia": [
+          63,
+          72,
+          22
+        ],
+        "flat_null_jacobian_rank": 72,
+        "min_nonzero_abs": 1.61906136105534,
+        "max_nonzero_abs": 126.96863304438628,
+        "asymmetry": 6.448175327022909e-13,
+        "max_deficit": 3.1086244689504383e-15,
+        "null_residual": 3.6932267578991e-13
+      },
+      {
+        "vertices": 23,
+        "edges": 158,
+        "tetra": 135,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.009021097956087902,
+        "inertia": [
+          64,
+          72,
+          22
+        ],
+        "flat_null_jacobian_rank": 72,
+        "min_nonzero_abs": 1.619020833128254,
+        "max_nonzero_abs": 54.342253102522584,
+        "asymmetry": 3.375077994860476e-14,
+        "max_deficit": 3.3306690738754696e-15,
+        "null_residual": 3.823717545716729e-14
+      },
+      {
+        "vertices": 23,
+        "edges": 159,
+        "tetra": 136,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.009021097956087899,
+        "inertia": [
+          65,
+          72,
+          22
+        ],
+        "flat_null_jacobian_rank": 72,
+        "min_nonzero_abs": 1.6153146177708528,
+        "max_nonzero_abs": 83.43887176766506,
+        "asymmetry": 7.815970093361102e-14,
+        "max_deficit": 4.440892098500626e-15,
+        "null_residual": 1.0078092513764073e-13
+      },
+      {
+        "vertices": 23,
+        "edges": 160,
+        "tetra": 137,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.009021097956087899,
+        "inertia": [
+          66,
+          72,
+          22
+        ],
+        "flat_null_jacobian_rank": 72,
+        "min_nonzero_abs": 1.6149115470026834,
+        "max_nonzero_abs": 154.6353482598172,
+        "asymmetry": 1.3642420526593924e-12,
+        "max_deficit": 1.021405182655144e-14,
+        "null_residual": 1.1950127256296453e-12
+      },
+      {
+        "vertices": 24,
+        "edges": 164,
+        "tetra": 140,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.001127637244510987,
+        "inertia": [
+          66,
+          75,
+          23
+        ],
+        "flat_null_jacobian_rank": 75,
+        "min_nonzero_abs": 1.6146940794052898,
+        "max_nonzero_abs": 305.4423843013798,
+        "asymmetry": 1.5631940186722204e-12,
+        "max_deficit": 1.3322676295501878e-14,
+        "null_residual": 1.1950127256296453e-12
+      },
+      {
+        "vertices": 24,
+        "edges": 165,
+        "tetra": 141,
+        "volume": 18.18653347947316,
+        "min_tetra_volume": 0.001127637244510987,
+        "inertia": [
+          67,
+          75,
+          23
+        ],
+        "flat_null_jacobian_rank": 75,
+        "min_nonzero_abs": 1.6127190060615133,
+        "max_nonzero_abs": 284.0079468389314,
+        "asymmetry": 1.5631940186722204e-12,
+        "max_deficit": 1.2878587085651816e-14,
+        "null_residual": 1.1950127256296453e-12
+      },
+      {
+        "vertices": 24,
+        "edges": 166,
+        "tetra": 142,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.001127637244510988,
+        "inertia": [
+          68,
+          75,
+          23
+        ],
+        "flat_null_jacobian_rank": 75,
+        "min_nonzero_abs": 1.6113442958897561,
+        "max_nonzero_abs": 188.0690835271089,
+        "asymmetry": 1.3642420526593924e-12,
+        "max_deficit": 1.1962653090336062e-14,
+        "null_residual": 1.9888454828091223e-12
+      },
+      {
+        "vertices": 24,
+        "edges": 167,
+        "tetra": 143,
+        "volume": 18.186533479473162,
+        "min_tetra_volume": 0.001127637244510988,
+        "inertia": [
+          69,
+          75,
+          23
+        ],
+        "flat_null_jacobian_rank": 75,
+        "min_nonzero_abs": 1.6083027337146387,
+        "max_nonzero_abs": 714.0167748815279,
+        "asymmetry": 3.6429526062420337e-11,
+        "max_deficit": 6.794564910705958e-14,
+        "null_residual": 2.7432518294229206e-11
+      },
+      {
+        "vertices": 25,
+        "edges": 171,
+        "tetra": 146,
+        "volume": 18.18653347947316,
+        "min_tetra_volume": 0.0002819093111277467,
+        "inertia": [
+          69,
+          78,
+          24
+        ],
+        "flat_null_jacobian_rank": 78,
+        "min_nonzero_abs": 1.6082201306273693,
+        "max_nonzero_abs": 1418.997350083047,
+        "asymmetry": 3.6429526062420337e-11,
+        "max_deficit": 9.681144774731365e-14,
+        "null_residual": 2.7432518294229206e-11
+      },
+      {
+        "vertices": 25,
+        "edges": 172,
+        "tetra": 147,
+        "volume": 18.18653347947316,
+        "min_tetra_volume": 0.0002819093111277467,
+        "inertia": [
+          70,
+          78,
+          24
+        ],
+        "flat_null_jacobian_rank": 78,
+        "min_nonzero_abs": 1.6075926859755971,
+        "max_nonzero_abs": 727.4056684889197,
+        "asymmetry": 3.6429526062420337e-11,
+        "max_deficit": 8.615330671091215e-14,
+        "null_residual": 2.7432518294229206e-11
+      },
+      {
+        "vertices": 25,
+        "edges": 173,
+        "tetra": 148,
+        "volume": 18.18653347947316,
+        "min_tetra_volume": 0.0002819093111277467,
+        "inertia": [
+          71,
+          78,
+          24
+        ],
+        "flat_null_jacobian_rank": 78,
+        "min_nonzero_abs": 1.6074868725282088,
+        "max_nonzero_abs": 820.4315914130423,
+        "asymmetry": 3.6429526062420337e-11,
+        "max_deficit": 6.794564910705958e-14,
+        "null_residual": 2.7432518294229206e-11
+      }
+    ],
+    "blocks": [
+      {
+        "block": 1,
+        "legal": true,
+        "margin": 0.25,
+        "T": [
+          0,
+          1,
+          3,
+          10
+        ],
+        "omit": 0,
+        "k": 2,
+        "curvature_carry": 0.24520343908178077
+      },
+      {
+        "block": 2,
+        "legal": true,
+        "margin": 0.25,
+        "T": [
+          1,
+          3,
+          10,
+          21
+        ],
+        "omit": 1,
+        "k": 3,
+        "curvature_carry": 0.1394475659799177
+      },
+      {
+        "block": 3,
+        "legal": true,
+        "margin": 0.125,
+        "T": [
+          3,
+          10,
+          21,
+          22
+        ],
+        "omit": 3,
+        "k": 3,
+        "curvature_carry": 0.033691692878054624
+      },
+      {
+        "block": 4,
+        "legal": true,
+        "margin": 0.25,
+        "T": [
+          10,
+          21,
+          22,
+          23
+        ],
+        "omit": 10,
+        "k": 2,
+        "curvature_carry": 0.2788951319598354
+      }
+    ],
+    "As": 4,
+    "Bs": 10
+  },
+  "dual_metric": {
+    "vertices": 7,
+    "edges": 21,
+    "faces": 14,
+    "dual_direction_shifts": [
+      0,
+      3,
+      2
+    ],
+    "blocked_2_2_flips": 21,
+    "exact_seam_nonneighbor_pairs": 70,
+    "exact_seam_period_K": [
+      [
+        "5/7",
+        "2"
+      ],
+      [
+        "2",
+        "7"
+      ]
+    ],
+    "integer_star_candidates": [
+      [
+        7,
+        2
+      ]
+    ],
+    "results": [
+      {
+        "harmonic_period_energy": [
+          [
+            2.818536158981188,
+            6.653056282246293
+          ],
+          [
+            6.653056282246294,
+            16.05910137093933
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            6.6530562822462915,
+            16.059101370939327
+          ],
+          [
+            -2.8185361589811877,
+            -6.653056282246293
+          ]
+        ],
+        "harmonic_star_square_residual": 3.4411042969874586e-14,
+        "harmonic_star_dual_residual": 1.3322676295501878e-15,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.6117752903214985,
+        "b": -0.9,
+        "area": 6.999999999999999,
+        "primal_gap": 2.9879479517552006,
+        "whitney_Hodge_min": 0.2294157338705612,
+        "whitney_dual_gap": 2.1945374901583246,
+        "cotan_identity_residual": 8.881784197001252e-16,
+        "harmonic_gram_residual": 5.329070518200751e-15,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 6.661338147750939e-16,
+        "cotan_dual_inertia": [
+          0,
+          1,
+          13
+        ],
+        "cotan_dual_min": -2.3601330054390983e-15,
+        "cotan_dual_spectral_fourier_residual": 7.105427357601002e-15
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            1.1547005383792517,
+            2.886751345948129
+          ],
+          [
+            2.886751345948128,
+            8.08290376865476
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            2.886751345948128,
+            8.08290376865476
+          ],
+          [
+            -1.1547005383792512,
+            -2.886751345948128
+          ]
+        ],
+        "harmonic_star_square_residual": 1.2212453270876722e-15,
+        "harmonic_star_dual_residual": 4.440892098500626e-16,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 1.1102230246251565e-16,
+        "b": -0.5,
+        "area": 7.000000000000001,
+        "primal_gap": 4.041451884327378,
+        "whitney_Hodge_min": 0.28867513459481303,
+        "whitney_dual_gap": 3.16490073510369,
+        "cotan_identity_residual": 4.440892098500626e-16,
+        "harmonic_gram_residual": 0.0,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 1.1102230246251565e-16,
+        "cotan_dual_inertia": [
+          0,
+          1,
+          13
+        ],
+        "cotan_dual_min": 4.440892098500626e-16,
+        "cotan_dual_spectral_fourier_residual": 5.329070518200751e-15
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.8456571731037161,
+            2.2453655975512463
+          ],
+          [
+            2.245365597551246,
+            7.144345083117601
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            2.245365597551246,
+            7.144345083117599
+          ],
+          [
+            -0.845657173103716,
+            -2.2453655975512454
+          ]
+        ],
+        "harmonic_star_square_residual": 2.8371168461944123e-15,
+        "harmonic_star_dual_residual": 8.881784197001252e-16,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.20412414523193168,
+        "b": -0.2,
+        "area": 7.0,
+        "primal_gap": 3.3872741948555185,
+        "whitney_Hodge_min": 0.3061862178478969,
+        "whitney_dual_gap": 2.538735954946028,
+        "cotan_identity_residual": 4.440892098500626e-16,
+        "harmonic_gram_residual": 4.440892098500626e-16,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 1.1102230246251565e-16,
+        "cotan_dual_inertia": [
+          0,
+          1,
+          13
+        ],
+        "cotan_dual_min": -3.009135367097737e-16,
+        "cotan_dual_spectral_fourier_residual": 8.881784197001252e-15
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.7437874589923275,
+            2.0525673147192114
+          ],
+          [
+            2.0525673147192114,
+            7.008766440504624
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            2.052567314719211,
+            7.008766440504623
+          ],
+          [
+            -0.7437874589923275,
+            -2.0525673147192114
+          ]
+        ],
+        "harmonic_star_square_residual": 3.715535366646296e-15,
+        "harmonic_star_dual_residual": 2.220446049250313e-15,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.30037570459305535,
+        "b": -0.05,
+        "area": 6.999999999999999,
+        "primal_gap": 3.2322989398454816,
+        "whitney_Hodge_min": 0.32540701330914357,
+        "whitney_dual_gap": 2.2624788166231373,
+        "cotan_identity_residual": 8.881784197001252e-16,
+        "harmonic_gram_residual": 8.881784197001252e-16,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 2.220446049250313e-16,
+        "cotan_dual_inertia": [
+          0,
+          1,
+          13
+        ],
+        "cotan_dual_min": -4.073130721593543e-15,
+        "cotan_dual_spectral_fourier_residual": 2.842170943040401e-14
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.7148575002859823,
+            2.00100100050075
+          ],
+          [
+            2.00100100050075,
+            7.000003500002625
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            2.0010010005007497,
+            7.000003500002625
+          ],
+          [
+            -0.7148575002859823,
+            -2.00100100050075
+          ]
+        ],
+        "harmonic_star_square_residual": 2.8909420160499826e-15,
+        "harmonic_star_dual_residual": 5.551115123125783e-16,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.3326668330001248,
+        "b": -0.001,
+        "area": 6.999999999999999,
+        "primal_gap": 3.198667739001039,
+        "whitney_Hodge_min": 0.3331668332501249,
+        "whitney_dual_gap": 2.176409200029229,
+        "cotan_identity_residual": 4.440892098500626e-16,
+        "harmonic_gram_residual": 4.466912950640278e-16,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 2.220446049250313e-16,
+        "cotan_dual_inertia": [
+          0,
+          1,
+          13
+        ],
+        "cotan_dual_min": -5.995204332975845e-13,
+        "cotan_dual_spectral_fourier_residual": 1.1368683772161603e-12
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.7142857142857142,
+            2.0
+          ],
+          [
+            1.9999999999999996,
+            6.999999999999999
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            1.9999999999999993,
+            6.999999999999997
+          ],
+          [
+            -0.7142857142857141,
+            -1.9999999999999991
+          ]
+        ],
+        "harmonic_star_square_residual": 8.881784197001229e-16,
+        "harmonic_star_dual_residual": 8.881784197001252e-16,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.33333333333333337,
+        "b": 0,
+        "area": 7.0,
+        "primal_gap": 3.19806226419516,
+        "whitney_Hodge_min": 0.33333333333333315,
+        "whitney_dual_gap": 2.1746709954114567,
+        "cotan_identity_residual": 8.881784197001252e-16,
+        "harmonic_gram_residual": 8.881784197001252e-16,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 1.1102230246251565e-16,
+        "cotan_dual_singularity_count": 7
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.7137146425716963,
+            1.9990009995007498
+          ],
+          [
+            1.99900099950075,
+            7.000003500002627
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            1.9990009995007498,
+            7.000003500002625
+          ],
+          [
+            -0.7137146425716963,
+            -1.9990009995007494
+          ]
+        ],
+        "harmonic_star_square_residual": 3.5027485272242586e-15,
+        "harmonic_star_dual_residual": 8.881784197001252e-16,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.3340001670001253,
+        "b": 0.001,
+        "area": 6.999999999999999,
+        "primal_gap": 3.1974599874539464,
+        "whitney_Hodge_min": 0.333000166500125,
+        "whitney_dual_gap": 2.172933491487193,
+        "cotan_identity_residual": 8.881784197001252e-16,
+        "harmonic_gram_residual": 2.6645352591003757e-15,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 2.220446049250313e-16,
+        "cotan_dual_inertia": [
+          7,
+          1,
+          6
+        ],
+        "cotan_dual_min": -1999.1243551560249,
+        "cotan_dual_spectral_fourier_residual": 6.821210263296962e-13
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.6865730390698407,
+            1.9524420798548596
+          ],
+          [
+            1.9524420798548596,
+            7.008766440504624
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            1.9524420798548592,
+            7.008766440504623
+          ],
+          [
+            -0.6865730390698407,
+            -1.9524420798548594
+          ]
+        ],
+        "harmonic_star_square_residual": 1.0141273882230863e-15,
+        "harmonic_star_dual_residual": 1.7763568394002505e-15,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.36712586116929,
+        "b": 0.05,
+        "area": 6.999999999999999,
+        "primal_gap": 3.171835766421741,
+        "whitney_Hodge_min": 0.3170632437371147,
+        "whitney_dual_gap": 2.088614704862658,
+        "cotan_identity_residual": 8.881784197001252e-16,
+        "harmonic_gram_residual": 8.881784197001252e-16,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 1.1102230246251565e-16,
+        "cotan_dual_inertia": [
+          7,
+          1,
+          6
+        ],
+        "cotan_dual_min": -39.15886477763267,
+        "cotan_dual_spectral_fourier_residual": 2.842170943040401e-14
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.6123724356957944,
+            1.8371173070873832
+          ],
+          [
+            1.837117307087383,
+            7.144345083117601
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            1.8371173070873827,
+            7.144345083117599
+          ],
+          [
+            -0.6123724356957942,
+            -1.8371173070873823
+          ]
+        ],
+        "harmonic_star_square_residual": 2.852358080473632e-15,
+        "harmonic_star_dual_residual": 8.881784197001252e-16,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.47628967220784046,
+        "b": 0.2,
+        "area": 7.0,
+        "primal_gap": 3.1407430659178104,
+        "whitney_Hodge_min": 0.2721655269759083,
+        "whitney_dual_gap": 1.8385636728089751,
+        "cotan_identity_residual": 8.881784197001252e-16,
+        "harmonic_gram_residual": 4.440892098500626e-16,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 2.220446049250313e-16,
+        "cotan_dual_inertia": [
+          7,
+          1,
+          6
+        ],
+        "cotan_dual_min": -9.194946728707285,
+        "cotan_dual_spectral_fourier_residual": 3.552713678800501e-15
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.49487165930539345,
+            1.7320508075688772
+          ],
+          [
+            1.7320508075688779,
+            8.082903768654763
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            1.7320508075688767,
+            8.082903768654758
+          ],
+          [
+            -0.49487165930539345,
+            -1.7320508075688765
+          ]
+        ],
+        "harmonic_star_square_residual": 9.63517334297246e-16,
+        "harmonic_star_dual_residual": 1.7763568394002505e-15,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 0.7698003589195012,
+        "b": 0.5,
+        "area": 7.000000000000001,
+        "primal_gap": 3.344156552145661,
+        "whitney_Hodge_min": 0.19245008972987507,
+        "whitney_dual_gap": 1.3513003877619572,
+        "cotan_identity_residual": 8.881784197001252e-16,
+        "harmonic_gram_residual": 3.552713678800501e-15,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 2.220446049250313e-16,
+        "cotan_dual_inertia": [
+          7,
+          1,
+          6
+        ],
+        "cotan_dual_min": -3.09316149785722,
+        "cotan_dual_spectral_fourier_residual": 2.6367796834847468e-15
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            0.4588314677411231,
+            2.5235730725761787
+          ],
+          [
+            2.5235730725761787,
+            16.059101370939324
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            2.523573072576178,
+            16.05910137093932
+          ],
+          [
+            -0.4588314677411228,
+            -2.5235730725761774
+          ]
+        ],
+        "harmonic_star_square_residual": 7.007961726784828e-15,
+        "harmonic_star_dual_residual": 1.7763568394002505e-15,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 2.141213516125244,
+        "b": 0.9,
+        "area": 6.999999999999999,
+        "primal_gap": 6.090011202668942,
+        "whitney_Hodge_min": 0.07647191129018806,
+        "whitney_dual_gap": 0.5577157724493828,
+        "cotan_identity_residual": 3.552713678800501e-15,
+        "harmonic_gram_residual": 3.552713678800501e-15,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 2.220446049250313e-16,
+        "cotan_dual_inertia": [
+          7,
+          1,
+          6
+        ],
+        "cotan_dual_min": -0.8348891576051191,
+        "cotan_dual_spectral_fourier_residual": 9.992007221626409e-16
+      },
+      {
+        "harmonic_period_energy": [
+          [
+            1.0531949331552406,
+            7.159700170584189
+          ],
+          [
+            7.159700170584189,
+            49.62168435058351
+          ]
+        ],
+        "harmonic_period_star": [
+          [
+            7.159700170584187,
+            49.62168435058351
+          ],
+          [
+            -1.0531949331552397,
+            -7.159700170584189
+          ]
+        ],
+        "harmonic_star_square_residual": 1.2758827677796977e-13,
+        "harmonic_star_dual_residual": 7.105427357601002e-15,
+        "harmonic_star_period": 6.283185307179586,
+        "whitney_vs_circumcentric_harmonic_residual": 7.041553303082804,
+        "b": 0.99,
+        "area": 6.9999999999999964,
+        "primal_gap": 18.432510192646046,
+        "whitney_Hodge_min": 0.023629373500278165,
+        "whitney_dual_gap": 0.17358504193723898,
+        "cotan_identity_residual": 2.842170943040401e-14,
+        "harmonic_gram_residual": 1.4210854715202004e-14,
+        "reciprocal_dense_nonneighbor_pairs": 70,
+        "harmonic_closed_residual": 0.0,
+        "harmonic_coclosed_residual": 1.7763568394002505e-15,
+        "cotan_dual_inertia": [
+          7,
+          1,
+          6
+        ],
+        "cotan_dual_min": -0.2442674626839719,
+        "cotan_dual_spectral_fourier_residual": 1.942890293094024e-16
+      }
+    ]
+  }
+}

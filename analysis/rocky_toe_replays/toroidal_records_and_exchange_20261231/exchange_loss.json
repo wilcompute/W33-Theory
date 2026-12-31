@@ -1,0 +1,49 @@
+{
+  "fock_six_states": 18564,
+  "fock_five_states": 8568,
+  "beam_splitter_terms": 9216,
+  "surviving_terms": 5088,
+  "rotated_integer_denominator": 24,
+  "exact_KL_numerator": 192,
+  "individual_error_operator_blocks": 324,
+  "adjacent_occupancy_cross_coefficients": [
+    {
+      "from_m": -3,
+      "to_m": -2,
+      "entries": 20736,
+      "residual": 0
+    },
+    {
+      "from_m": -2,
+      "to_m": -1,
+      "entries": 20736,
+      "residual": 0
+    },
+    {
+      "from_m": -1,
+      "to_m": 0,
+      "entries": 20736,
+      "residual": 0
+    },
+    {
+      "from_m": 0,
+      "to_m": 1,
+      "entries": 20736,
+      "residual": 0
+    },
+    {
+      "from_m": 1,
+      "to_m": 2,
+      "entries": 20736,
+      "residual": 0
+    },
+    {
+      "from_m": 2,
+      "to_m": 3,
+      "entries": 20736,
+      "residual": 0
+    }
+  ],
+  "exact_initial_KL_numerator": 3,
+  "conclusion": "All diagonal occupancy phases preserve the dressed one-mode-loss KL condition on the rotating code. No true charge escape or continued error-transparent evolution assumed."
+}

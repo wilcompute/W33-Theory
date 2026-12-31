@@ -1,0 +1,773 @@
+{
+  "chart": {
+    "adjacency_degrees": [
+      9,
+      5
+    ],
+    "hidden_rank": 2,
+    "exceptional_eigenvalues": [
+      [
+        9,
+        -3
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "rabi": [
+      {
+        "coupling": 0.1,
+        "nominal_tick": 0.7853981633974483,
+        "hidden_mode_chart_flip": 6.018283363604126e-10,
+        "other_mode_chart_flip": 0.0061558297024311365,
+        "localized_chart_flip": 0.005386351064855787,
+        "relative_chart_matter_linear_entropy": 0.003075996309356621
+      },
+      {
+        "coupling": 0.3,
+        "nominal_tick": 0.7853981633974483,
+        "hidden_mode_chart_flip": 4.354528306907208e-07,
+        "other_mode_chart_flip": 0.05449673790581606,
+        "localized_chart_flip": 0.04768470009919287,
+        "relative_chart_matter_linear_entropy": 0.02709877722461962
+      },
+      {
+        "coupling": 1,
+        "nominal_tick": 0.7853981633974483,
+        "hidden_mode_chart_flip": 0.0005481922662800597,
+        "other_mode_chart_flip": 0.4999999999999999,
+        "localized_chart_flip": 0.43756852403328483,
+        "relative_chart_matter_linear_entropy": 0.23834792384007986
+      },
+      {
+        "coupling": 2,
+        "nominal_tick": 0.7853981633974483,
+        "hidden_mode_chart_flip": 0.026263112192168037,
+        "other_mode_chart_flip": 1.0,
+        "localized_chart_flip": 0.8782828890240215,
+        "relative_chart_matter_linear_entropy": 0.48686844390391615
+      }
+    ],
+    "fermionic_free_energy": [
+      {
+        "beta": 0.1,
+        "elliptic_minus_split_free_energy": [
+          0.0,
+          0.26856009418858323,
+          0.4734675479327703,
+          0.6250612082401108,
+          0.7314091738046843,
+          0.7989263279249271,
+          0.8327988183796969,
+          0.837283359039209,
+          0.815922926071683,
+          0.771705139785055,
+          0.7071804288449562,
+          0.6245513722225569,
+          0.5257409853317776,
+          0.4124453548145572,
+          0.28617445946997067,
+          0.1482839579587642,
+          0.0
+        ]
+      },
+      {
+        "beta": 0.3,
+        "elliptic_minus_split_free_energy": [
+          0.0,
+          1.28970830158553,
+          1.8501859864460732,
+          2.112456213426887,
+          2.21489627636205,
+          2.2177803708144856,
+          2.152136841615069,
+          2.0359097970231677,
+          1.880584187118225,
+          1.6943352361835355,
+          1.4836838768468932,
+          1.2543823393741806,
+          1.0118002770137602,
+          0.7609465247742533,
+          0.5063044409805921,
+          0.25165705405809496,
+          -1.4802973661668758e-15
+        ]
+      },
+      {
+        "beta": 1.0,
+        "elliptic_minus_split_free_energy": [
+          0.0,
+          3.833448939864048,
+          3.818971737559972,
+          3.736339463889589,
+          3.624240659694963,
+          3.487630481112483,
+          3.323724901300438,
+          3.124785102296342,
+          2.8764728725043063,
+          2.552278189826958,
+          2.100403682166642,
+          1.4351381731963433,
+          0.9722417591404732,
+          0.6380438357588681,
+          0.3809104969685407,
+          0.17338436985465264,
+          0.0
+        ]
+      }
+    ]
+  },
+  "compact_coulomb_bound": [
+    {
+      "chart": "split",
+      "resistance": {
+        "edge": "5/24",
+        "nonedge": "11/48"
+      },
+      "r": 57,
+      "trace_metric": 211,
+      "metric_largest": 38.83744680293716,
+      "vacuum_bound_constant": 171.6651954550248,
+      "twist_bound_constant": 4.052847345693511,
+      "sufficient_K_over_e": 94345166.96411815
+    },
+    {
+      "chart": "elliptic",
+      "resistance": {
+        "edge": "3/8",
+        "nonedge": "7/16"
+      },
+      "r": 25,
+      "trace_metric": 115,
+      "metric_largest": 28.95051030123404,
+      "vacuum_bound_constant": 84.10203701870338,
+      "twist_bound_constant": 4.052847345693511,
+      "sufficient_K_over_e": 22644784.00186076
+    }
+  ],
+  "rotor_controls": [
+    {
+      "graph": "C3",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 0,
+      "coulomb_energy": 0.3333333333333333,
+      "source_energy": 0.5,
+      "twist_excess": 0.16666666666666666,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 0.0
+    },
+    {
+      "graph": "C3",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 1,
+      "coulomb_energy": 0.3333333333333333,
+      "source_energy": 0.398006611386237,
+      "twist_excess": 0.06467327805290368,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 8.451440032764404e-33
+    },
+    {
+      "graph": "C3",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 4,
+      "coulomb_energy": 0.3333333333333333,
+      "source_energy": 0.33553421538494815,
+      "twist_excess": 0.0022008820516148386,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 4.72970834371469e-32
+    },
+    {
+      "graph": "C3",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 16,
+      "coulomb_energy": 0.3333333333333333,
+      "source_energy": 0.3333339753306149,
+      "twist_excess": 6.419972815585595e-07,
+      "rigorous_twist_upper_bound": 5.1715327235489585,
+      "neutral_boundary_probability": 1.7795598771029143e-31
+    },
+    {
+      "graph": "C3",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 64,
+      "coulomb_energy": 0.3333333333333333,
+      "source_energy": 0.33333333333412113,
+      "twist_excess": 7.878142582740111e-13,
+      "rigorous_twist_upper_bound": 1.253186132624062,
+      "neutral_boundary_probability": 7.515327396747989e-32
+    },
+    {
+      "graph": "C3",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 256,
+      "coulomb_energy": 0.3333333333333333,
+      "source_energy": 0.33333333333369036,
+      "twist_excess": 3.5704772471945034e-13,
+      "rigorous_twist_upper_bound": 0.498214986478161,
+      "neutral_boundary_probability": 2.915334238724056e-30
+    },
+    {
+      "graph": "C3",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 1024,
+      "coulomb_energy": 0.3333333333333333,
+      "source_energy": 0.3333333333340723,
+      "twist_excess": 7.389644451905042e-13,
+      "rigorous_twist_upper_bound": 0.2259598600231284,
+      "neutral_boundary_probability": 4.926204884931609e-30
+    },
+    {
+      "graph": "C4",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 0,
+      "coulomb_energy": 0.5,
+      "source_energy": 1.0,
+      "twist_excess": 0.5,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 0.0
+    },
+    {
+      "graph": "C4",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 1,
+      "coulomb_energy": 0.5,
+      "source_energy": 0.6724448935567572,
+      "twist_excess": 0.17244489355675718,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 4.2270331771066167e-32
+    },
+    {
+      "graph": "C4",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 4,
+      "coulomb_energy": 0.5,
+      "source_energy": 0.5106679588706673,
+      "twist_excess": 0.010667958870667293,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 9.309846242350845e-33
+    },
+    {
+      "graph": "C4",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 16,
+      "coulomb_energy": 0.5,
+      "source_energy": 0.500010840940317,
+      "twist_excess": 1.084094031700289e-05,
+      "rigorous_twist_upper_bound": 11.8660638221213,
+      "neutral_boundary_probability": 3.342883152526662e-32
+    },
+    {
+      "graph": "C4",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 64,
+      "coulomb_energy": 0.5,
+      "source_energy": 0.5000000000032001,
+      "twist_excess": 3.2001068461795512e-12,
+      "rigorous_twist_upper_bound": 2.096554617925872,
+      "neutral_boundary_probability": 2.7373466626451627e-32
+    },
+    {
+      "graph": "C4",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 256,
+      "coulomb_energy": 0.5,
+      "source_energy": 0.49999999999986855,
+      "twist_excess": -1.3145040611561853e-13,
+      "rigorous_twist_upper_bound": 0.7921600306685721,
+      "neutral_boundary_probability": 1.912218831645133e-31
+    },
+    {
+      "graph": "C4",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 1024,
+      "coulomb_energy": 0.5,
+      "source_energy": 0.49999999999974776,
+      "twist_excess": -2.5224267119483557e-13,
+      "rigorous_twist_upper_bound": 0.3529618331189147,
+      "neutral_boundary_probability": 4.145049209695619e-31
+    },
+    {
+      "graph": "C6",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 0,
+      "coulomb_energy": 0.75,
+      "source_energy": 1.5,
+      "twist_excess": 0.75,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 0.0
+    },
+    {
+      "graph": "C6",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 1,
+      "coulomb_energy": 0.75,
+      "source_energy": 1.1209851768526011,
+      "twist_excess": 0.37098517685260124,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 1.4126698739505116e-35
+    },
+    {
+      "graph": "C6",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 4,
+      "coulomb_energy": 0.75,
+      "source_energy": 0.7994346934414067,
+      "twist_excess": 0.04943469344140672,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 8.111382188898637e-35
+    },
+    {
+      "graph": "C6",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 16,
+      "coulomb_energy": 0.75,
+      "source_energy": 0.750222829825475,
+      "twist_excess": 0.00022282982547494612,
+      "rigorous_twist_upper_bound": 122.82678469046087,
+      "neutral_boundary_probability": 1.9482284370110017e-31
+    },
+    {
+      "graph": "C6",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 64,
+      "coulomb_energy": 0.75,
+      "source_energy": 0.7500000013887771,
+      "twist_excess": 1.3887770933251886e-09,
+      "rigorous_twist_upper_bound": 4.5065374868357555,
+      "neutral_boundary_probability": 2.790118696274303e-31
+    },
+    {
+      "graph": "C6",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 256,
+      "coulomb_energy": 0.75,
+      "source_energy": 0.7500000000004832,
+      "twist_excess": 4.831690603168681e-13,
+      "rigorous_twist_upper_bound": 1.5398439351265851,
+      "neutral_boundary_probability": 1.9247800165884377e-31
+    },
+    {
+      "graph": "C6",
+      "rank": 1,
+      "cutoff": 60,
+      "K": 1024,
+      "coulomb_energy": 0.75,
+      "source_energy": 0.7500000000005613,
+      "twist_excess": 5.613287612504791e-13,
+      "rigorous_twist_upper_bound": 0.6646948795015907,
+      "neutral_boundary_probability": 1.1222978093413084e-31
+    },
+    {
+      "graph": "ladder2x3",
+      "rank": 2,
+      "cutoff": 30,
+      "K": 0,
+      "coulomb_energy": 0.7,
+      "source_energy": 1.5,
+      "twist_excess": 0.8,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 0.0
+    },
+    {
+      "graph": "ladder2x3",
+      "rank": 2,
+      "cutoff": 30,
+      "K": 1,
+      "coulomb_energy": 0.7,
+      "source_energy": 0.983619381988672,
+      "twist_excess": 0.2836193819886721,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 2.781602265565534e-30
+    },
+    {
+      "graph": "ladder2x3",
+      "rank": 2,
+      "cutoff": 30,
+      "K": 4,
+      "coulomb_energy": 0.7,
+      "source_energy": 0.7158168583155795,
+      "twist_excess": 0.01581685831557955,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 2.2085870647209453e-29
+    },
+    {
+      "graph": "ladder2x3",
+      "rank": 2,
+      "cutoff": 30,
+      "K": 16,
+      "coulomb_energy": 0.7,
+      "source_energy": 0.7000129064391831,
+      "twist_excess": 1.2906439183169027e-05,
+      "rigorous_twist_upper_bound": null,
+      "neutral_boundary_probability": 2.6378570239506147e-29
+    },
+    {
+      "graph": "ladder2x3",
+      "rank": 2,
+      "cutoff": 30,
+      "K": 64,
+      "coulomb_energy": 0.7,
+      "source_energy": 0.7000000000026858,
+      "twist_excess": 2.6858515411731787e-12,
+      "rigorous_twist_upper_bound": 11.8660638221213,
+      "neutral_boundary_probability": 1.087070396829251e-29
+    },
+    {
+      "graph": "ladder2x3",
+      "rank": 2,
+      "cutoff": 30,
+      "K": 256,
+      "coulomb_energy": 0.7,
+      "source_energy": 0.7000000000000035,
+      "twist_excess": 3.552713678800501e-15,
+      "rigorous_twist_upper_bound": 2.096554617925872,
+      "neutral_boundary_probability": 5.720689787913625e-29
+    },
+    {
+      "graph": "ladder2x3",
+      "rank": 2,
+      "cutoff": 30,
+      "K": 1024,
+      "coulomb_energy": 0.7,
+      "source_energy": 0.7000000000016626,
+      "twist_excess": 1.6626700016786344e-12,
+      "rigorous_twist_upper_bound": 0.7921600306685721,
+      "neutral_boundary_probability": 1.0105002946946984e-23
+    }
+  ],
+  "matter_induced_flux": {
+    "split_root_shortest_cycles": 18,
+    "elliptic_root_shortest_cycles": 10,
+    "split_first_flux_order": 3,
+    "elliptic_first_flux_order": 4,
+    "ring_controls": [
+      {
+        "cycle_length": 3,
+        "h": 0.1,
+        "leading_effective_coefficient": -0.13333333333333333,
+        "exact_resolvent_coefficient": -0.1335113484646195,
+        "relative_error": 0.0013351134846463497,
+        "root_flux_plus_probability": 6.131353181827144e-09
+      },
+      {
+        "cycle_length": 3,
+        "h": 0.05,
+        "leading_effective_coefficient": -0.13333333333333333,
+        "exact_resolvent_coefficient": -0.13337779259753252,
+        "relative_error": 0.0003334444814939025,
+        "root_flux_plus_probability": 9.603490146508566e-11
+      },
+      {
+        "cycle_length": 3,
+        "h": 0.025,
+        "leading_effective_coefficient": -0.13333333333333333,
+        "exact_resolvent_coefficient": -0.13334444537044754,
+        "relative_error": 8.334027835656121e-05,
+        "root_flux_plus_probability": 1.5014542873512051e-12
+      },
+      {
+        "cycle_length": 4,
+        "h": 0.1,
+        "leading_effective_coefficient": -0.0380952380952381,
+        "exact_resolvent_coefficient": -0.03818251240931654,
+        "relative_error": 0.0022909507445591053,
+        "root_flux_plus_probability": 2.487462724941113e-12
+      },
+      {
+        "cycle_length": 4,
+        "h": 0.05,
+        "leading_effective_coefficient": -0.0380952380952381,
+        "exact_resolvent_coefficient": -0.038117019249094726,
+        "relative_error": 0.0005717552887364672,
+        "root_flux_plus_probability": 9.73538693375865e-15
+      },
+      {
+        "cycle_length": 4,
+        "h": 0.025,
+        "leading_effective_coefficient": -0.0380952380952381,
+        "exact_resolvent_coefficient": -0.03810068104967377,
+        "relative_error": 0.00014287755393635644,
+        "root_flux_plus_probability": 3.8047172254391597e-17
+      },
+      {
+        "cycle_length": 5,
+        "h": 0.1,
+        "leading_effective_coefficient": -0.009523809523809525,
+        "exact_resolvent_coefficient": -0.009552457799629557,
+        "relative_error": 0.003008068961103428,
+        "root_flux_plus_probability": 6.424524956768897e-16
+      },
+      {
+        "cycle_length": 5,
+        "h": 0.05,
+        "leading_effective_coefficient": -0.009523809523809525,
+        "exact_resolvent_coefficient": -0.009530957174371423,
+        "relative_error": 0.000750503308999343,
+        "root_flux_plus_probability": 6.283987655446113e-19
+      },
+      {
+        "cycle_length": 5,
+        "h": 0.025,
+        "leading_effective_coefficient": -0.009523809523809525,
+        "exact_resolvent_coefficient": -0.009525595537535328,
+        "relative_error": 0.00018753144120938096,
+        "root_flux_plus_probability": 6.139159531528709e-22
+      },
+      {
+        "cycle_length": 6,
+        "h": 0.1,
+        "leading_effective_coefficient": -0.0021164021164021165,
+        "exact_resolvent_coefficient": -0.002123949215949457,
+        "relative_error": 0.003566004536118401,
+        "root_flux_plus_probability": 1.1457670754245848e-19
+      },
+      {
+        "cycle_length": 6,
+        "h": 0.05,
+        "leading_effective_coefficient": -0.0021164021164021165,
+        "exact_resolvent_coefficient": -0.0021182847419665396,
+        "relative_error": 0.0008895405791899167,
+        "root_flux_plus_probability": 2.801107340375862e-23
+      },
+      {
+        "cycle_length": 6,
+        "h": 0.025,
+        "leading_effective_coefficient": -0.0021164021164021165,
+        "exact_resolvent_coefficient": -0.0021168725141407405,
+        "relative_error": 0.0002222629314998234,
+        "root_flux_plus_probability": 6.840977091186025e-27
+      }
+    ]
+  },
+  "causal_lift": {
+    "no_time_functional_prime_checks": [
+      {
+        "prime": 2,
+        "type": "split",
+        "directions": 9,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 2,
+        "type": "elliptic",
+        "directions": 5,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 3,
+        "type": "split",
+        "directions": 32,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 3,
+        "type": "elliptic",
+        "directions": 20,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 5,
+        "type": "split",
+        "directions": 144,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 5,
+        "type": "elliptic",
+        "directions": 104,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 7,
+        "type": "split",
+        "directions": 384,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 7,
+        "type": "elliptic",
+        "directions": 300,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 11,
+        "type": "split",
+        "directions": 1440,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      },
+      {
+        "prime": 11,
+        "type": "elliptic",
+        "directions": 1220,
+        "time_functional_ranks": [
+          4,
+          5
+        ]
+      }
+    ],
+    "histories_checked": 7776,
+    "distinct_spacetime_records": 7200,
+    "two_label_records": 576,
+    "lift_step_matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ]
+    ],
+    "primitive_kernel": [
+      -2,
+      -2,
+      -2,
+      3,
+      3
+    ],
+    "two_histories": [
+      [
+        0,
+        0,
+        0,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        0,
+        0
+      ]
+    ],
+    "shared_spacetime_coord": [
+      6,
+      0,
+      0,
+      0
+    ],
+    "different_chart_label": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "unweighted_covariance": [
+      [
+        0.3,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.29999999999999993,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.4
+      ]
+    ],
+    "isotropic_weighted_covariance": [
+      [
+        0.33333333333333337,
+        -7.156337484606361e-19,
+        0.0
+      ],
+      [
+        0.0,
+        0.33333333333333326,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.3333333333333333
+      ]
+    ],
+    "weights": [
+      0.2222222222222222,
+      0.2222222222222222,
+      0.2222222222222222,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "hidden_parity_pattern": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+}

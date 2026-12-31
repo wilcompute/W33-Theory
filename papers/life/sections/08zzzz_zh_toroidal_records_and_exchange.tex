@@ -1,0 +1,339 @@
+\section{Toroidal records, signed arithmetic, and reciprocal exchange}
+\label{sec:toroidrecord}
+We return to the actual Cs\'asz\'ar and Szilassi polyhedra, not just
+their counts. The incoming exchange-volume packet (commit
+\texttt{fa32c7a}) constructs a Cs\'asz\'ar surface times a
+three-edge circle and an indefinitely eligible forward bistellar
+scheduler. Its distinction between an independent record, a
+rigidity stress and physical volume is important. The eight
+independent executable investigations below are in the dated
+\texttt{toroidal\_records\_and\_exchange} replay packet.
+
+\subsection{What the growing torus can and cannot remember}
+On the actual 21-vertex, 147-edge, 126-tetrahedron seed, put a
+qubit on every edge, X stars at vertices and Z plaquette
+operators on triangle boundaries. The code is the usual
+homological CSS code and has three logical winding qubits.
+Both forward moves admit exact local endpoint isometries.
+For a 1-to-4 insertion choose an anchor edge into the new
+vertex in the plus state and three new edges in zero states.
+Six CNOTs copy the anchor and the old corresponding edge into
+each new edge. The new gauge potential is independent, while
+the three periods are unchanged. For a 2-to-3 move the new
+diagonal is prepared in zero and two CNOTs compute the
+two-edge path sum through a shared-face vertex. In both cases
+all sixteen flat local potential assignments obey the required
+relations, proving the map on their superpositions. This is
+not a noisy-gate fault-tolerance theorem. \C{L1696}
+
+Each parallel ten-edge K5 record is exactly the sum of the
+six triangles connecting a suitable new root to the other
+four vertices in pairs. In the loop basis the corresponding
+toggle is therefore a stabilizer, not additional protected
+winding information. In the connection basis an X toggle
+of the same edges excites plaquette flux. Across the three
+100-block growth sequences, the 369 independent masks have
+rank precisely zero in first homology: the 816-edge code
+still contains three logical qubits, and the endpoint extension
+uses 1,138 CNOTs. The two kinds of record encoding must be
+distinguished. The parallel record-capacity theorem on
+unrestricted bits is not contradicted. \C{L1697}
+
+Exact breadth-first search on the eightfold parity cover and
+exact min-sum elimination of the new vertex potentials followed
+by enumeration of $2^{20}$ seed potentials give the winding-class
+distances
+\[
+\begin{split}
+ d_Z&=(3,3,3,3,4,4,4),\\
+ d_X&=(36,36,36,28,40,42,40).
+\end{split}
+\]
+At all fifteen sampled pinned, rotating and spread growth
+checkpoints (through 100 blocks) the entire distance vector
+is unchanged. Old edges persist in forward moves, so Z
+distances cannot increase and X distances cannot decrease
+in this construction; equality does not follow in general.
+Graph size, degree, diameter and tick count are not code
+distance. \C{L1698}
+
+In contrast, uniform stellar subdivision of every tetrahedron
+does increase X distance exactly by a factor of three per
+round on this seed, with no Z-distance gain. For a tetrahedron
+with $r$ of its four vertex potentials equal to one, let
+$F_l(r)$ be the minimum added edge cost at uniform depth $l$.
+The inserted vertex has bit zero or one, and its four children
+have counts $r+b$ or $r-1+b$. Minimization and induction give
+\[
+ F_l(0)=F_l(4)=0,\quad
+ F_l(1)=F_l(3)=\tfrac12(3^l-1),\quad F_l(2)=3^l-1.
+\]
+Exact seed enumeration shows that the minimum sum of tetrahedral
+minority counts is twice the minimum original X edge cost,
+attained simultaneously in every class. Consequently
+$d_X(l)=3^l d_X(0)$. A cycle using a newly inserted vertex can
+shortcut along old tetrahedron edges without changing its
+winding, so $d_Z(l)=d_Z(0)$ exactly. At depth two there are
+2,667 physical edges, $d_X=252$ and $d_Z=3$. This is an
+asymmetric protection mechanism, not a thermal memory claim.
+\C{L1699}
+
+\subsection{A signed higher-torsion arithmetic interface}
+The Klein special-fiber Jacobian has three octit pairs at its
+eight-torsion level. Six explicit rational degree-one divisor
+classes over $\mathbb F_{49}$ give a $\mathbb Z_8$ basis;
+the actual lifted M\"obius maps are generated as six-by-six
+matrices with order-672 image. The invariant alternating
+pairing is unique up to odd unit multiples. On three octits
+the commuting $4J[8]$ stabilizers encode an eight-dimensional
+logical space with binary Pauli labels $2J[8]/4J[8]$.
+The Frobenius plus and minus fixed summands each contain 512 elements and are isotropic for the lifted pairing (524,288 checks). Their intersection is exactly the 64-element stabilizer and their sum is the full 4,096-element even Weyl subgroup. They give the two complementary Fano logical Pauli halves after quotienting. This is the higher-torsion realization of the prior Klein branch labels, rather than a direct identification of F7 symbols with Pauli matrices. \C{L1700}
+
+The descended 336 signed Clifford actions have unsigned
+singular labels, whereas the 28 nonsingular optical labels
+acquire a sign. A single rephasing of the 64 operator basis
+makes the sign exactly the nonsquare-determinant character
+on optical labels and trivial on the other labels. All
+21,504 group/label identities hold. The signed action and
+the unsigned F7-address permutation action are not even
+unitarily equivalent: there are 56 elements with traces
+zero versus two and 28 with zero versus eight. Ordinary
+orientation of a pair of winding directions alone does not
+repair this mismatch; a duality sign must be retained. The explicit 512-dimensional octit Clifford matrices have logical Pauli residual below $5\cdot10^{-14}$. Frobenius fixes every binary label but changes the sign of precisely those 28 optical axes and is realized by an antiunitary, not by ordinary physical time evolution. Central inversion is identity in the binary code sector and has trace zero (four plus and four minus eigenvalues) in each of the other 63 eight-dimensional stabilizer-syndrome sectors. These orientation sectors are not just address permutations. A tagged septit-address register realizes the rephased signed action on operator labels, with 192 generator/address checks, but the corresponding Frobenius data transpose is not a completely positive physical channel. \C{L1701}
+
+\subsection{Exact shaped microscopic exchange and an autonomous comparator}
+The previous affine-fermion static-pulse no-go does not apply
+to a sequence of controls. A site-pseudospin rotation through
+$\pi/2$ sends the odd spin sector to odd imbalance states,
+whereas the even spin sectors have only even imbalance.
+Hold them with different phases and apply the same rotation
+again. In the actual CAR model choose $e=t=1$, splitter
+$J=2,W=1.5$ for duration $\pi/4$, hold $t=0,J=3,W=3.5$
+for duration $\pi/3$, and repeat the splitter. Then the
+ideal total duration is $5\pi/6$. The exact full 18,564-state
+fermion dynamics (39,312 oriented gauge hops) agrees with
+the target order-three partial exchange on all sixteen
+logical dimensions to operator-norm error
+$7.71\cdot10^{-16}$. Positive couplings and forward hopping
+suffice; the binding gap is intentionally closed in the
+splitter. Intermediate code leakage is $3/4$ for symmetric
+and one for antisymmetric states, so the gate is emphatically
+not passive protection. \C{L1702}
+
+A first-order compensated splitter improves the demonstrated
+one-percent common hopping-error fidelity from 0.999260
+to 0.999999764 at increased duration 15.184. A separate
+time-independent clock model with supplied smooth spatial
+coupling profiles replaces externally timed pulses by a
+propagating packet. Its continuum chiral comparator is
+exact by characteristics; finite nearest-neighbor
+transport has a controlled approximation (joint norm
+error of order $v^{-2}$). At $v=256$ and 4,096 clock
+positions the worst reduced fidelity is 0.9999997918,
+with joint translated-clock fidelity 0.9999972781.
+The programmed profile and moving clock state are still
+inputs, and a calibrated phase is not a unique selection
+of order three. \C{L1703}
+
+\paragraph{Intermediate moving-code protection.}
+The large leakage from the \emph{static} code does not necessarily
+destroy the moving code. An additional Gaussian-integer certificate
+checks the actual six-fermion splitter into common dressed
+five-fermion loss coordinates. The splitter coefficients have
+denominator 24 and the Gram matrix of all eighteen dressed mode
+losses is exactly $192I/576$. Each adjacent occupancy transition
+contributes identically zero to the cross-site loss coefficients:
+124,416 integer entries tested in six blocks. Thus arbitrary
+occupancy-diagonal hold phases retain the instantaneous one-loss
+Knill--Laflamme condition; orbital splitters preserve it by
+covariance of the loss family. This requires supplied charge
+compensation and a time-dependent recovery on the moving code,
+not protection of a genuinely escaped charge or proof that
+continued evolution after loss is automatically transparent.
+\C{L1715}
+
+\subsection{A reciprocal discriminator for the two finite null charts}
+Under the diagonal Seidel switching of the previous split
+and elliptic charts, the two adjacency Hamiltonians differ
+only by a rank-two operator:
+\[
+ D A_e D-A_s=(dd^{\mathsf T}-11^{\mathsf T})/2 .
+\]
+The two exceptional eigenvalue pairs are $(9,1)$ and
+$(-3,5)$; all remaining modes agree after the switching.
+A dynamical chart qubit coupled by the same $D$ has
+nontrivial reciprocal Rabi response already at the nominal
+tick where the bare matter channels were gauge equivalent.
+For coupling one the localized input chart-flip probability
+is 0.43757 and the relative linear entropy 0.23835.
+A frozen signed graph is therefore not the same as a
+dynamical shape degree of freedom. The two exceptional free-fermion energies have the same sum but larger spread for the split chart; the supplied canonical fermion free energy prefers split at every nontrivial filling and positive inverse temperature. \C{L1704}
+
+There is also a controlled compact U(1) field discriminator.
+On a fixed connected graph the neutral and source
+cycle-coordinate Hamiltonians differ by a rotor twist. At
+strong supplied magnetic stiffness, a localized cutoff
+trial state gives an upper bound on twist energy above the
+Coulomb minimum that tends to zero as $O(\sqrt{e/K})$
+for fixed graph and electric scale $e$. This complements
+the earlier diamagnetic lower bound. Actual compact rotor
+controls on cycles and a ladder check the estimate. The
+effective resistance values are $5/24,11/48$ on split
+edges/nonedges, and $3/8,7/16$ on elliptic edges/nonedges,
+so all distinct pair Coulomb costs differ between the
+two graphs. The coarse sufficient bound for strict ordering is $K/e>9.435\cdot10^7$, not a practical threshold. Twenty-eight actual rotor controls reach the Coulomb values to about $10^{-9}$ at $K=64$. This finite-graph limit does not certify a
+volume-uniform photon pole or a continuum limit at fixed
+coupling. \C{L1705}
+
+The elliptic chart's five null steps have only the binary
+relation all-five. Any lift by five integer 3+1 step vectors,
+each of time-one, has a primitive integer kernel relation;
+its even parity is nonzero and not the all-five relation.
+Thus different chart labels can produce identical lifted
+spacetime coordinates. Five equal-weight centered isotropic
+unit directions in three space dimensions are also impossible
+by the projection Gram matrix (a one-dimensional residual
+would require five equal-magnitude signs summing to zero).
+A supplied weighted triangular bipyramid evades the isotropy
+obstruction but not the hidden-address obstruction. These
+are exact limits of a specified discrete spacetime lift. For odd characteristic the opposite null pair rules out a nonzero time functional taking value one on every null step; for binary split or elliptic charts the respective odd relations do too. One additional binary address bit repairs the tested weighted bipyramid lift, with 7,776 exact checks and 576 ambiguous spacetime records without that bit.
+\C{L1706}
+
+A complementary control uses the same massive $mathbb Z_3$
+matter hopping around the two graph charts. The split graph
+has 18 triangles through each vertex; the elliptic graph
+has no triangles and ten squares through each vertex.
+The leading matter-induced loop response is consequently
+third versus fourth order in the supplied hopping. Twelve
+finite ring Schur-complement tests agree with their leading
+coefficients with maximum relative discrepancy 0.00357.
+This gives a geometry-sensitive reciprocal gauge diagnostic
+that is invisible in their matched bare ticks. \C{L1707}
+
+\subsection{Triangulation time versus physical metric time}
+The actual parallel Cs\'asz\'ar times circle torus admits
+flat geometric realizations of all 504 marked triple-flip
+blocks and all 1,512 two-face choices; positive barycentric
+placement is essential since the naive centroid fails in
+some cases. The insertion and flip sequence can be chosen
+indefinitely inside the same flat torus, including the
+published two/three-flip scheduler. With the underlying
+piecewise Euclidean metric unchanged, winding periods,
+physical volume and zero Regge deficits are unchanged
+while the forward exchange count grows without bound. In the exact 64-block replay 236 forward exchanges preserve volume $21\sqrt3/2$ and the period matrix; the rational coordinates require up to 6,167-bit denominators, so this is not shape-regular or bounded-precision refinement.
+On the fixed-period periodic framework the rigidity rank
+is $3U-3$, since a periodic rigid motion cannot rotate
+the fixed period vectors. Independent stress dimension is
+$E-3U+3$ and grows by one at each move nonetheless.
+Hence neither forward count nor independent stress count
+is a metric-invariant local proper time. \C{L1708}
+
+A local continuous clock can instead be included in the
+nonlinear toroidal Einstein symmetry reduction. On the
+area-clock comparator with area variable $T$, define
+$X=e^{-2\lambda}\tau'^2$ and
+$Y=e^{-2\lambda}(T'^2-p^2)$.
+A clock with momentum $P$ and constraint contribution
+$NPF(X,Y)$, spatial momentum $P\tau'$, closes its normal
+bracket when $2FF_X=1$ and its mixed bracket when
+$T'F_p+pF_{T'}=0$. Thus $F^2=X+a(\tau,T,q,Y)^2$
+is compatible; a rate depending on spatial gradient only
+generically fails; a positive-lapse on-shell example has nonzero normal bracket 2.11555. Choosing $a=\sqrt{-Y}$ on timelike
+area slices permits a synchronized copy of $T$ without
+independent clock backreaction after the canonical change
+to $R=\tau-T$. This is an exact synchronized comparator,
+not an independent physical exchange count; the metric
+does not register arbitrary flat subdivision. \C{L1709}
+
+\subsection{Signed curvature modes and the actual Szilassi dual}
+The Regge deficit Hessian of the embedded periodic seed
+for action $+\sum\ell\epsilon$ has inertia
+$(61,66,20)$ (negative, zero, positive). The zero modes
+are the periodic vertex shifts and six global period
+strains. A flat 1-to-4 step adds three gauge zero modes
+and one positive curvature mode; a flat 2-to-3 step adds
+one negative curvature mode. One full valid triple-flip
+block gives $(64,69,21)$ even though the physical volume
+is unchanged. In the local five-point affine dependence with signed tetrahedral volumes $u_i$, new minus old Hessian is the rank-one form $\pm nn^{\mathsf T}/(6\prod_i|u_i|)$ with $n_{ij}=u_i u_j\ell_{ij}$. This was tested on all 504 insertions and 1,512 flips, residual below $2.2\cdot10^{-14}$. Stress count and signed curvature dynamics
+therefore have distinct information. These are Hessian
+indices of the supplied Euclidean Regge action, not
+identified physical propagating graviton modes. \C{L1710}
+
+For the actual primal K7 torus and its Szilassi dual,
+a uniform affine metric $G=\left(\begin{smallmatrix}1&b\\b&1\end{smallmatrix}\right)$
+with $-1<b<1$ has circumcentric primal edge weights
+$(1+b,1+b,-b)/\sqrt{1-b^2}$. The flat torus remains
+nonsingular; at $b=0$ seven circumcentric dual edges
+have zero length. Beyond this seam the signed reciprocal
+dual Laplacian has seven negative, six positive and one
+zero eigenvalue. No simplicial diagonal flip repairs
+the minimal primal mesh because all its replacement
+diagonals already exist. A positive Whitney mass matrix
+repairs the metric while its exact reciprocal dual becomes
+nonlocal: all 70 dual nonneighbor pairs acquire couplings.
+\C{L1711}
+
+The harmonic period energy of the repaired primal-dual system
+has positive two-by-two matrix $K$, $\det K=1$.
+The actual dual Hodge operation is $-JK$, with $J$ the
+oriented two-dimensional symplectic matrix, giving
+$*^2=-I$ exactly across the full shear family. If used as
+a supplied continuous oscillator generator, this gives
+a metric-independent period $2\pi$. The continuous star
+does not preserve the integer winding lattice anywhere
+in the tested equal-diagonal unit-area shear family
+(the integer reduction leads to
+$n^2-(2n-7m)^2=49$ and no allowed solution).
+Therefore the dual oscillator is a concrete real harmonic
+response, not automatically a quantum winding gate or a
+dynamical photon. \C{L1712}
+
+\subsection{A protected optical marker with the correct coefficient field}
+The intermediate leakage mechanism in the concatenated
+ternary marker can be removed by explicit error-transparent
+many-body generators. Weight the 27 minimal weight-four
+logical representatives by $7/81$ and the 54 weight-seven
+representatives by $-2/81$, then combine a logical shift
+and its adjoint into a Hermitian phase generator. It acts
+as the desired logical generator on every single-site
+Pauli error sector. A weight-four-only system is inconsistent
+(rank 15, augmented 16); the minimum total absolute
+coefficient is $11/3$ in the specified coset ansatz.
+This fixes the ideal one-fault intermediate transparency
+problem using supplied higher-body control, not an
+unprotected native optical pulse. A nine-term sparse optimum has the same absolute coefficient $11/3$. The full 19,683-dimensional marker tests give residual below $1.1\cdot 10^{-15}$ in 648 timed fault tests and all 130 erasures of at most three shares satisfy KL. The accepted two- and three-fault cases of the specified checkpoint model were all ideal; an explicit four-fault logical Z witness remains. \C{L1713}
+
+The septit $[[49,35,3]]_7$ code also gives a geometric
+interface to the optical contexts. Its 21 Heawood midpoint
+vectors are independent modulo stabilizer with invertible
+Gram. Each native optical context selects three disjoint
+middle edges, hence three disjoint weight-three marker pairs.
+The nine distinct edges of the winning triple of contexts
+have an invertible nine-by-nine Gram as well; Gram dualization
+gives nine simultaneous marker pairs without separate
+encoded marker blocks. This is a geometric wiring theorem
+in the supplied code, not equality of binary and septit
+Pauli algebras. Septit marker phase kickback yields
+$\exp(2\pi i B/7)$, and the same three quartic contexts
+generate dense $SU(8)$ at the fixed seventh-root phase.
+An exact locality census gives an important cost: the selected weight-three septit marker logical has no representative of weights four through 24, and the complete rational error-transparency linear system remains inconsistent through body order 32. A weight-33 solution with 293 nonzero terms is certified, while the ternary comparator needs order seven. This is for exact Pauli-Hamiltonian transparency without ancillas, not a lower bound on every imaginable gadget.
+Finite exact circuits made solely of binary/septit
+Cliffords, stabilizer inputs, the supplied permutation
+controlled shifts and postselected measurements cannot
+implement the projective third-root phase: unnormalized
+branch matrices lie in $\mathbb Q(\zeta_{56})$, which
+excludes the primitive third root. The field resources
+remain mathematically distinct. \C{L1714}
+
+\paragraph{Scope.}
+This pass gives new explicit algebraic, geometric, coding and
+dynamical comparators. The forward topology-preserving birth
+clock is not a unique proper-time observable; reversible
+local code transport does not by itself preserve all
+classical or quantum records. Controlled fermionic and
+marker exchange, nonlinear symmetry-reduced gravity and
+compact finite-graph fields do not yet establish a
+single microscopic theory of physical time, motion,
+matter and gravitation. We preserve the parallel growth result
+and distinguish its supplied scheduler from the new
+metric-invariant and information-theoretic obstructions.
