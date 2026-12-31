@@ -296,6 +296,7 @@
 | Other forces from the same rule? (13161-13163) | price lists follow from summing all repairs, also with time; numbers free (ceiling .2), turns tied, both on one link; colours narrowed to 3 or 5; strengths open |
 | Sum over repairs of space? (13163-13165) | size as clock: healthy; with many grains the odd direction gives Newton's attraction; torus worlds never stop; no tie between far things for a good local watch; waves and grains together open |
 | Border law = weak gravity of galaxies? (13162-13164) | slope .55+-.06 in 149 galaxies; reason: only price without a ruler; clusters need 18x the unit: excluded there without unseen matter |
+| Law of forces selected by repair? (13166) | a law survives and is selected by copying below a sharp rate; SU(3)^3 wins inside its family, loses to SU(6)xSU(2) and SO(10): fitness beyond copying needed |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

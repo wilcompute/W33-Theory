@@ -12535,5 +12535,54 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/coupled_exchange_and_recovery_20261231/space.py",
   "kill": "a downhill single or pair correction"
+ },
+ {
+  "id": "L1792",
+  "claim": "Of the 40 ways to hold SU(3)xSU(3)xSU(3) in the group E6 the tetrahedron of the short exchanges is changed least often by an exchange, with chance 0.25; the next four have 0.4375; inheritance alone would need more than 1.5 children per exchange",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13166_law.py",
+  "kill": "another of the 40 with a chance of 0.25 or less"
+ },
+ {
+  "id": "L1793",
+  "claim": "In a cubic world where places take the law of most neighbours, one law fills the world below an exchange rate near 0.8; of 22 random starts at rates 0.2 to 0.5, 20 ended with the most faithful of the 40 laws in the lead and 2 with another tetrahedron",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13166_law.py",
+  "kill": "larger worlds that settle on a less faithful law"
+ },
+ {
+  "id": "L1794",
+  "claim": "When the 36 laws SU(6)xSU(2) and the 27 laws SO(10) compete as well, SU(3)xSU(3)xSU(3) wins only 1 of 16 worlds against 10 and 5: repair alone does not select the three forces",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13166_rivals.py",
+  "kill": "many worlds in which the tetrahedron wins most often"
+ },
+ {
+  "id": "L1795",
+  "claim": "Exactly 60 sets of three exchange mirrors give colour and weak force, and they are the 60 three-step paths through the corners of a tetrahedron; the charge blind to them, to one mirror of the third force and to its lonely pair is hypercharge, with mixing 3/8",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13166_path.py",
+  "kill": "a set of three outside the paths, or another charge pattern"
+ },
+ {
+  "id": "L1796",
+  "claim": "A record in a spring at temperature T that is misread with chance P must hold at least half of kT times ln of one over 4P(1-P) of energy",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13166_record.py",
+  "kill": "a displaced thermal state read better at lower energy"
+ },
+ {
+  "id": "L1797",
+  "claim": "With gravity of the watch included a good watch leaves J(AB) minus J(AC)J(BC)/J(CC) of the tie between two things; nothing is left for a watch of equal size at the place of one of them, and 8 per cent at a quarter of the box",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13166_watch.py",
+  "kill": "a tie seen by a watch at the same place"
+ },
+ {
+  "id": "L1798",
+  "claim": "If galaxies and clusters share one border law, clusters hold 4 to 7 times their seen weight; the three known neutrinos are too light to be packed that densely, a new kind would need about 5 eV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13166_clusters.py",
+  "kill": "neutrinos heavier than 3.6 eV or faster than 2500 km/s"
  }
 ]
