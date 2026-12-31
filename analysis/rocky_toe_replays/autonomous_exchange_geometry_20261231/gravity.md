@@ -1,0 +1,64 @@
+# A hard direct-embedding no-go and a radial-preserving material deformation algebra
+
+## Scope and prior baseline
+
+The preceding six-circle embedding has exact native spatial metric I−J/4, six independent normal metric directions, and a concrete extra-normal leakage witness when one keeps just the four direct ambient deformation constraints. A 1+3 embedding projection closed exactly but had no independent linear metric perturbations. This pass strengthens the leakage to a **choice-independent obstruction to any local normal selection with the same direct tangent generator**, then constructs a different exact material-coordinate first-class algebra with all six radial canonical metric pairs retained. It recovers the physical spatial metric in the static normal-normal structure coefficient, without deriving Einstein dynamics. The distinction between an exact coordinate gauge extension and a physical gravitational constraint algebra is essential.
+
+## 1. Local-generator theorem: adjacent deformation planes must agree
+
+Let X_x be any real ambient vector at vertex x, with E_i(x)=Σ_y D_i(x,y)X_y for fixed linear difference stencils. Select any differentiable normal n_x such that the local four-plane P_x=span(E_1(x),E_2(x),E_3(x),n_x) has dimension four. Take exactly the direct site-local deformation vector fields V_x=N_x n_x+ξ_x^i E_i(x). We make no assumption about how n_x is chosen; it may depend on all X, not only local values. Suppose their full D-D and D-H brackets close within these same four deformation directions.
+
+Choose distinct x,y and an i with D_i(x,y)≠0. Let V be a tangential field supported only at x with unit i component. Let U be a tangential field supported only at y with unit j component, or a normal field supported only at y. The bracket vector at x equals δ_U E_i(x), since the second variation δ_V U has zero x support regardless of X. It therefore equals D_i(x,y) E_j(y) or D_i(x,y)n_y. Closure at x requires E_j(y) and n_y to belong to P_x. Since their span P_y has dimension four, P_y=P_x.
+
+On a connected stencil graph, all P_x must be identical at each admissible configuration. This is a stringent necessary condition for a closed direct local four-direction algebra, independent of the normal selector. It applies equally to nonlocal difference stencils if the deformation smearing still acts separately at each vertex. In odd periodic centered-difference systems the only common kernel is the constant function; hence all D_i X in a common fixed plane also force X to lie in a common affine plane (plus any compatible affine spatial winding). On even centered lattices alternating-kernel exceptional modes must be treated separately. More generally, no such conclusion about the complete X image is needed to rule out a configuration with neighboring tangent spans already larger than four.
+
+The six-circle embedding is an exact counterexample to the necessary condition. Use six directions a=(e1,e2,e3,e1−e2,e1−e3,e2−e3), and phases at quarter-turn spacing h=π/2. The centered tangent for each direction is proportional to a_ji(-sin(a_j·x),cos(a_j·x)) in the jth circle plane. At x=0 and neighboring y=e_i in lattice coordinates, build the two 12-by-3 tangent matrices using exact integer sin/cos values. Their combined rank is six in ALL THREE axial directions. No four-plane can contain them. This proves the direct ambient D-D/D-H system fails already at the static clock slice for any normal choice, not merely the curved-clock normal-normal leakage tested previously. Changing the normal projection or adding a Dirac correction while leaving the resulting direct site-local vector fields unchanged cannot fix this distribution obstruction; the action of at least some deformation generators must change.
+
+## 2. Exact canonical separation of material clocks from radial geometry
+
+In a local chart of each circle with R_j>0, write its plane coordinates as (R_j cos θ_j,R_j sin θ_j). The canonical ambient one-form is
+
+ Σ P_X·dX = Σ_j [p_Rj dR_j+p_θj dθ_j].
+
+Use first three angles as material coordinates y_i, and θ_j=a_j·y+χ_j for the last three. Thus θ=(a,B)(y,χ), with B=[0;I3] and determinant one. Define p_y=a^T p_θ, p_χ=(last three p_θ). The canonical chart consists of time T, material y_i, six radial variables R_j and three relative angular variables χ_j: thirteen canonical pairs. Instead of gauging all ambient normals or imposing the direct tangent four constraints, use only four commuting material embedding constraints C_A=P_(T,y), optionally dressed with an integrable clock connection as in the previous pass. With K=0 all R,p_R,χ,pχ are exact independent Dirac observables; four first-class constraints remove only the four material coordinate pairs. This is a different representation of deformation generators, not a claimed rewriting of the obstructed direct ambient fields.
+
+If the physical model chooses χ=pχ=0, these six conditions are second-class with invertible canonical symplectic matrix; the radial Dirac bracket is exactly unchanged. Six physical radial canonical pairs remain, and the verifier computes their full reduced 12-by-12 symplectic matrix exactly. This is a consistent kinematic truncation if one separately chooses a Hamiltonian preserving that surface. It is not automatic under arbitrary dynamics or arbitrary ambient chord forces.
+
+For homogeneous radii (or the local coordinate metric g_R) the map g_R=Σ R_j² a_j a_j^T is invertible on the open region R_j>0. In the order g=(g11,g22,g33,g12,g13,g23), its exact inverse is
+
+ R1²=g11+g12+g13, R2²=g22+g12+g23, R3²=g33+g13+g23,
+ R4²=−g12, R5²=−g13, R6²=−g23.
+
+All values are 1/4 at the native g0=I−J/4. The Jacobian determinant is −64 Π R_j, so every nearby symmetric metric direction is independent and no radial channel must be gauged away for coordinate closure. Canonical metric momenta are p_g=J_R^-T p_R. All 36 position-momentum and all 15 distinct momentum-momentum Poisson identities are certified symbolically. The supplied continuum ADM inverse DeWitt kinetic 4 B_g^-1 at g0, with B_g(h,k)=Tr(g^-1 h g^-1 k)−Tr(g^-1 h)Tr(g^-1 k), pulls back by this canonical map to radial kinetic with exact (5 positive,1 negative) inertia and reproduces the original metric tensor on pushforward. This just parameterizes the supplied ADM tensor, not an origin for it; to get two actual gravitational polarizations the independent metric sector would still need its four physical first-class GR constraints and dynamics. The material gauge constraints do not by themselves provide the latter.
+
+## 3. Material four-plane closure using the actual measured spatial chord metric
+
+One can preserve a physically relevant spatial metric in the structure coefficient without projecting onto the 13D ambient tangents. At each site let the six-circle spatial chord geometry be calculated from R_j,θ_j on the actual neighboring material points. Define g_phys(x) by a least-squares fit of the seven endpoint-averaged squared spatial chords per unit h² to e^T g_phys e (the known 7×6 native lift), and retain the residual optical coordinate as a separate diagnostic. In the tested open patch g_phys is positive definite; homogeneous R with θ_j=a_j y gives exactly Σ (4 sin²(h/2)/h²)R_j² a_j a_j^T and residual zero. Inhomogeneous geometry need not sit exactly in the six-metric subspace, so the optical residual is not discarded as an identity.
+
+Let material embedding E_i=(D_i T,D_i y), J=D y invertible. Use the supplied material four-dimensional metric
+
+ η_eff(x)=diag(-1,J^-T g_phys J^-1).
+
+Select its future unit normal n orthogonal to the material tangents. Define H(N)=Σ N_x n_x^A C_A,x and D(ξ)=Σ ξ_x^i E_i^A C_A,x. The fields X_mat=(T,y),R,χ are coordinate variables, so their frame-dependent coefficients Poisson commute with one another. Since the four commuting C form an independent basis, the exact algebra is a first-class field-dependent rebasing. Every bracket vector decomposes entirely within this four-dimensional *material* space, while radial coordinates are independent physical variables. No extra-normal leakage, no need to impose momentum-zero constraints on the six metric-changing radii. If a flat-clock dressing is added, constraint commutativity still implies closure; the tests below take K=0 to isolate the geometry. In the static slice the normal formula is additionally insensitive to variations of g_phys from K as noted below.
+
+On every slice T=0 (or constant), n=(1,0), independently of g_phys. A normal variation δ_M T=M, δ_M y=0 implies by differentiating n·η_eff·E_i=0 and n·η_eff·n=−1,
+
+ δ_M n=(0,J g_phys^-1 D M).
+
+Variations of the spatial metric do not enter because n is purely temporal and η_eff has fixed time component −1 with no cross components. The exact normal-normal bracket is therefore pure material tangent with shift
+
+ ξ^i=g_phys^ij(N D_j M−M D_j N),
+
+the **actual spatial metric structure coefficient** of the chord geometry in this static sector. This holds for arbitrary inhomogeneous radii, arbitrary finite lapse variations, and variable material coordinate J, not just the native flat background. No small-amplitude expansion was used. For curved clocks the normal choice has spatial components, and η_eff varies; the resulting first-class material algebra generally contains normal deformations not present in the standard continuum normal-normal bracket. The basis closes, but its generic curved coefficients are not yet the Einstein hypersurface-deformation law.
+
+Independent finite differences of the full frame-dependent vector fields on L=4,8,12 periodic lattices (affine winding plus periodic material displacements, heterogeneous radial amplitudes and relative phases) confirm static shift residual <1.64e−11, normal coefficient zero, and curved vector decompositions <5.56e−16. The curved normal-normal normal components at the three sizes are .00011986,.00087178,.00066880, genuine nonstandard terms; shift drift from the static formula .00587,.025696,.021755. Positive metric eigenvalues remain >.23. The spatial chord optical residual decreases .006487,.004265,.002152, while homogeneous metric reconstruction residual <2.2e−15. Under a 15% uniform radial rescaling all chord length squares and g_phys scale by 1.15²; static lapse-generated shift scales by its inverse exactly (<4e−12 numerical residual). This verifies the structure function is responsive to the physical radial geometry rather than a frozen reference metric.
+
+## 4. What this does and does not solve
+
+Direct finite-site ambient tangent deformation closure forces a common four-plane, excluding the six-circle metric geometry by exact neighbor rank. The alternative material coordinate split retains an independent six-component canonical metric sector, and the clock deformation algebra closes at finite amplitude with a physically responsive metric structure coefficient in the static clock sector. It is a valid relational compensator construction, not an Einstein action derivation. Indeed bare C=P_(T,y) produce no intrinsic evolution of radial observables; any clock generator must be supplied by a physical Hamiltonian or derived exchange law. Additional dynamics must recover the physical metric Hamiltonian/diffeomorphism constraints, two propagating polarizations, gravitational stress response, and the curved-slice structure coefficients; with dependent clock and physical constraints one must also avoid counting gauge degrees twice.
+
+Relevant continuum embedding gravity work: Paston/Franke, https://arxiv.org/abs/0711.0576, imposes additional Einstein constraints to recover GR in an embedding theory; https://arxiv.org/abs/1003.0172 describes additional ideal constraints and the reduction to ADM. These are not the same as direct P_A gauge translations or the material coordinate clock constraints constructed here, and motivate distinguishing gauge embedding, metric physical dynamics, and their constraint interplay. The site-local common-plane theorem and six-circle polar reduction are project-specific results.
+
+Parallel master 49bbb38 (Life v0.88) published the previous moving embeddings, chiral zero modes, causal memory and conserving heirs. Pass13156 (9c701d2) claimed a weak linear moving-matter common-light comparison, with nonlinear order rho² still uncomputed, and the reservations for Pass13157 remained visible. Neither supplies the direct ambient tangent fix or physical radial ADM Hamiltonian described as missing here. These results are complementary to the prior native reciprocal bracket and exact kinetic certificates, not replacements.
+
+Replay OPENBLAS_NUM_THREADS=1 python gravity.py. NumPy/SymPy; exact neighbor rank, polar and metric Jacobians, explicit second-class radial Dirac form, canonical momentum brackets, supplied DeWitt transformation, and six real-space material frame checks. All assertions pass. No independent physical gravity, field hardware or full CI test is claimed.

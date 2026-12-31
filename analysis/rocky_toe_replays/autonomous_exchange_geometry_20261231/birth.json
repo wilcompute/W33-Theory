@@ -1,0 +1,772 @@
+{
+  "trials": [
+    {
+      "label": "1D radius1",
+      "M": 3,
+      "tree_height": 1,
+      "L": 8,
+      "clock_local_states_max": 6,
+      "readout_T_times_J": 7.024814731040727,
+      "alpha_clock": 0.22360679774997896,
+      "plateau_lower_bound": 0.6321205588285577,
+      "max_clock_probability_residual": 3.0531133177191805e-15,
+      "direct_H_residual": 1.9390700439742447e-15,
+      "times": [
+        {
+          "t_over_T": 0.0,
+          "clock_done": 1.2463042497248608e-31,
+          "record_packet_fidelity": 0.3333333333333334,
+          "endpoint_probability": 1.1105882547472841e-32
+        },
+        {
+          "t_over_T": 0.25,
+          "clock_done": 0.019646873945238424,
+          "record_packet_fidelity": 0.5940657194599352,
+          "endpoint_probability": 2.1156049248550222e-07
+        },
+        {
+          "t_over_T": 0.5,
+          "clock_done": 0.6367187499999982,
+          "record_packet_fidelity": 0.9478400071574923,
+          "endpoint_probability": 0.0039062499999999428
+        },
+        {
+          "t_over_T": 0.6666666666666666,
+          "clock_done": 0.972702026367187,
+          "record_packet_fidelity": 0.9985057337212963,
+          "endpoint_probability": 0.10011291503906138
+        },
+        {
+          "t_over_T": 0.8,
+          "clock_done": 0.9996530596012732,
+          "record_packet_fidelity": 0.9999936900275046,
+          "endpoint_probability": 0.44802392734286806
+        },
+        {
+          "t_over_T": 1.0,
+          "clock_done": 1.0,
+          "record_packet_fidelity": 1.0,
+          "endpoint_probability": 1.0
+        },
+        {
+          "t_over_T": 1.2,
+          "clock_done": 0.9996530596012735,
+          "record_packet_fidelity": 0.999993690027505,
+          "endpoint_probability": 0.448023927342874
+        },
+        {
+          "t_over_T": 1.3333333333333333,
+          "clock_done": 0.972702026367188,
+          "record_packet_fidelity": 0.9985057337212964,
+          "endpoint_probability": 0.10011291503906351
+        },
+        {
+          "t_over_T": 1.5,
+          "clock_done": 0.6367187500000049,
+          "record_packet_fidelity": 0.9478400071574935,
+          "endpoint_probability": 0.003906249999999947
+        },
+        {
+          "t_over_T": 2.0,
+          "clock_done": 1.0795911809122397e-28,
+          "record_packet_fidelity": 0.3333333333333334,
+          "endpoint_probability": 1.9169878471280187e-29
+        }
+      ]
+    },
+    {
+      "label": "1D radius2",
+      "M": 5,
+      "tree_height": 2,
+      "L": 16,
+      "clock_local_states_max": 6,
+      "readout_T_times_J": 13.328648814475097,
+      "alpha_clock": 0.11785113019775793,
+      "plateau_lower_bound": 0.8646647167633873,
+      "max_clock_probability_residual": 1.734723475976807e-15,
+      "direct_H_residual": 6.935100679475464e-14,
+      "times": [
+        {
+          "t_over_T": 0.0,
+          "clock_done": 2.661785505406661e-30,
+          "record_packet_fidelity": 0.19999999999999984,
+          "endpoint_probability": 1.2336486323431333e-32
+        },
+        {
+          "t_over_T": 0.25,
+          "clock_done": 0.0008995683125840363,
+          "record_packet_fidelity": 0.5144595639736754,
+          "endpoint_probability": 4.475784198081978e-14
+        },
+        {
+          "t_over_T": 0.5,
+          "clock_done": 0.5981903076171877,
+          "record_packet_fidelity": 0.9682437748963203,
+          "endpoint_probability": 1.5258789062501498e-05
+        },
+        {
+          "t_over_T": 0.6666666666666666,
+          "clock_done": 0.992530279560014,
+          "record_packet_fidelity": 0.9999286069819784,
+          "endpoint_probability": 0.010022595757618633
+        },
+        {
+          "t_over_T": 0.8,
+          "clock_done": 0.9999959658051367,
+          "record_packet_fidelity": 0.9999999961676463,
+          "endpoint_probability": 0.2007254394717304
+        },
+        {
+          "t_over_T": 1.0,
+          "clock_done": 1.0000000000000013,
+          "record_packet_fidelity": 1.0000000000000013,
+          "endpoint_probability": 1.0000000000000013
+        },
+        {
+          "t_over_T": 1.2,
+          "clock_done": 0.9999959658051369,
+          "record_packet_fidelity": 0.9999999961676465,
+          "endpoint_probability": 0.20072543947173044
+        },
+        {
+          "t_over_T": 1.3333333333333333,
+          "clock_done": 0.9925302795600138,
+          "record_packet_fidelity": 0.9999286069819783,
+          "endpoint_probability": 0.010022595757618696
+        },
+        {
+          "t_over_T": 1.5,
+          "clock_done": 0.5981903076171873,
+          "record_packet_fidelity": 0.9682437748963203,
+          "endpoint_probability": 1.525878906250387e-05
+        },
+        {
+          "t_over_T": 2.0,
+          "clock_done": 7.658804872202185e-29,
+          "record_packet_fidelity": 0.19999999999999984,
+          "endpoint_probability": 1.731626034646865e-30
+        }
+      ]
+    },
+    {
+      "label": "2D radius2",
+      "M": 13,
+      "tree_height": 2,
+      "L": 48,
+      "clock_local_states_max": 10,
+      "readout_T_times_J": 38.47649490485592,
+      "alpha_clock": 0.040824829046386304,
+      "plateau_lower_bound": 0.9975212478233336,
+      "max_clock_probability_residual": 8.992806499463768e-15,
+      "direct_H_residual": null,
+      "times": [
+        {
+          "t_over_T": 0.0,
+          "clock_done": 3.023873391167846e-29,
+          "record_packet_fidelity": 0.0769230769230773,
+          "endpoint_probability": 5.697671147475146e-30
+        },
+        {
+          "t_over_T": 0.25,
+          "clock_done": 8.151504146013394e-09,
+          "record_packet_fidelity": 0.3154023263838425,
+          "endpoint_probability": 3.2094228101715475e-30
+        },
+        {
+          "t_over_T": 0.5,
+          "clock_done": 0.5572832513567428,
+          "record_packet_fidelity": 0.9607649272185175,
+          "endpoint_probability": 3.5527136678216342e-15
+        },
+        {
+          "t_over_T": 0.6666666666666666,
+          "clock_done": 0.9999484712790836,
+          "record_packet_fidelity": 0.9999995635157524,
+          "endpoint_probability": 1.0067940558675082e-06
+        },
+        {
+          "t_over_T": 0.8,
+          "clock_done": 0.999999999999895,
+          "record_packet_fidelity": 1.0000000000000024,
+          "endpoint_probability": 0.008087368875834928
+        },
+        {
+          "t_over_T": 1.0,
+          "clock_done": 0.999999999999996,
+          "record_packet_fidelity": 0.9999999999999964,
+          "endpoint_probability": 0.999999999999996
+        },
+        {
+          "t_over_T": 1.2,
+          "clock_done": 0.9999999999998949,
+          "record_packet_fidelity": 1.0000000000000024,
+          "endpoint_probability": 0.00808736887583653
+        },
+        {
+          "t_over_T": 1.3333333333333333,
+          "clock_done": 0.9999484712790834,
+          "record_packet_fidelity": 0.9999995635157524,
+          "endpoint_probability": 1.00679405589113e-06
+        },
+        {
+          "t_over_T": 1.5,
+          "clock_done": 0.5572832513567506,
+          "record_packet_fidelity": 0.9607649272185187,
+          "endpoint_probability": 3.552713366305559e-15
+        },
+        {
+          "t_over_T": 2.0,
+          "clock_done": 3.2087587822309402e-28,
+          "record_packet_fidelity": 0.0769230769230773,
+          "endpoint_probability": 6.248090701791364e-30
+        }
+      ]
+    },
+    {
+      "label": "3D radius2",
+      "M": 25,
+      "tree_height": 2,
+      "L": 96,
+      "clock_local_states_max": 14,
+      "readout_T_times_J": 76.17957329783715,
+      "alpha_clock": 0.020619652471058063,
+      "plateau_lower_bound": 0.9999938557876467,
+      "max_clock_probability_residual": 2.4147350785597155e-15,
+      "direct_H_residual": null,
+      "times": [
+        {
+          "t_over_T": 0.0,
+          "clock_done": 1.801934822554403e-29,
+          "record_packet_fidelity": 0.039999999999999945,
+          "endpoint_probability": 1.774937036747243e-30
+        },
+        {
+          "t_over_T": 0.25,
+          "clock_done": 3.4629824828017747e-16,
+          "record_packet_fidelity": 0.24211800665784478,
+          "endpoint_probability": 1.5414928343799046e-30
+        },
+        {
+          "t_over_T": 0.5,
+          "clock_done": 0.5406109823177296,
+          "record_packet_fidelity": 0.9651459108597116,
+          "endpoint_probability": 5.536955567683169e-30
+        },
+        {
+          "t_over_T": 0.6666666666666666,
+          "clock_done": 0.9999999614188451,
+          "record_packet_fidelity": 0.9999999997840254,
+          "endpoint_probability": 1.0136342679464954e-12
+        },
+        {
+          "t_over_T": 0.8,
+          "clock_done": 0.9999999999999989,
+          "record_packet_fidelity": 0.9999999999999983,
+          "endpoint_probability": 6.540553533383766e-05
+        },
+        {
+          "t_over_T": 1.0,
+          "clock_done": 0.9999999999999991,
+          "record_packet_fidelity": 0.9999999999999987,
+          "endpoint_probability": 0.9999999999999991
+        },
+        {
+          "t_over_T": 1.2,
+          "clock_done": 0.999999999999999,
+          "record_packet_fidelity": 0.9999999999999986,
+          "endpoint_probability": 6.540553533380524e-05
+        },
+        {
+          "t_over_T": 1.3333333333333333,
+          "clock_done": 0.9999999614188453,
+          "record_packet_fidelity": 0.9999999997840254,
+          "endpoint_probability": 1.0136342693943158e-12
+        },
+        {
+          "t_over_T": 1.5,
+          "clock_done": 0.5406109823177294,
+          "record_packet_fidelity": 0.9651459108597117,
+          "endpoint_probability": 1.266060173467528e-28
+        },
+        {
+          "t_over_T": 2.0,
+          "clock_done": 1.7011924368595678e-27,
+          "record_packet_fidelity": 0.039999999999999945,
+          "endpoint_probability": 2.3746336084529346e-28
+        }
+      ]
+    },
+    {
+      "label": "3D radius4",
+      "M": 129,
+      "tree_height": 4,
+      "L": 512,
+      "clock_local_states_max": 14,
+      "readout_T_times_J": 402.9084923268778,
+      "alpha_clock": 0.0038986428846987833,
+      "plateau_lower_bound": 1.0,
+      "max_clock_probability_residual": 5.240252676230739e-14,
+      "direct_H_residual": null,
+      "times": [
+        {
+          "t_over_T": 0.0,
+          "clock_done": 1.2242508345537781e-27,
+          "record_packet_fidelity": 0.007751937984495719,
+          "endpoint_probability": 2.0217642184199447e-29
+        },
+        {
+          "t_over_T": 0.25,
+          "clock_done": 2.471809814275996e-27,
+          "record_packet_fidelity": 0.14998251437007237,
+          "endpoint_probability": 4.260942315522723e-29
+        },
+        {
+          "t_over_T": 0.5,
+          "clock_done": 0.5176223177428886,
+          "record_packet_fidelity": 0.9821817930950689,
+          "endpoint_probability": 9.806392910851232e-29
+        },
+        {
+          "t_over_T": 0.6666666666666667,
+          "clock_done": 0.9999999999999751,
+          "record_packet_fidelity": 0.9999999999999765,
+          "endpoint_probability": 6.891720068007925e-28
+        },
+        {
+          "t_over_T": 0.8,
+          "clock_done": 0.9999999999999748,
+          "record_packet_fidelity": 0.999999999999976,
+          "endpoint_probability": 4.8109918753527097e-23
+        },
+        {
+          "t_over_T": 1.0,
+          "clock_done": 0.9999999999999711,
+          "record_packet_fidelity": 0.9999999999999725,
+          "endpoint_probability": 0.9999999999999711
+        },
+        {
+          "t_over_T": 1.2,
+          "clock_done": 0.9999999999999747,
+          "record_packet_fidelity": 0.999999999999976,
+          "endpoint_probability": 4.8405924316225727e-23
+        },
+        {
+          "t_over_T": 1.3333333333333335,
+          "clock_done": 0.9999999999999754,
+          "record_packet_fidelity": 0.9999999999999767,
+          "endpoint_probability": 2.459440581876985e-27
+        },
+        {
+          "t_over_T": 1.5,
+          "clock_done": 0.5176223177429544,
+          "record_packet_fidelity": 0.9821817930950735,
+          "endpoint_probability": 1.360000180839693e-27
+        },
+        {
+          "t_over_T": 2.0,
+          "clock_done": 2.0819383207707238e-26,
+          "record_packet_fidelity": 0.007751937984495719,
+          "endpoint_probability": 8.238567580229084e-28
+        }
+      ]
+    },
+    {
+      "label": "W33 incidence",
+      "M": 80,
+      "tree_height": 4,
+      "L": 316,
+      "clock_local_states_max": 10,
+      "readout_T_times_J": 248.96997899554418,
+      "alpha_clock": 0.006309179657451829,
+      "plateau_lower_bound": 1.0,
+      "max_clock_probability_residual": 4.6629367034256575e-15,
+      "direct_H_residual": null,
+      "times": [
+        {
+          "t_over_T": 0.0,
+          "clock_done": 1.4998963647851123e-28,
+          "record_packet_fidelity": 0.01250000000000001,
+          "endpoint_probability": 6.933347799794049e-31
+        },
+        {
+          "t_over_T": 0.25,
+          "clock_done": 1.9536746549532708e-28,
+          "record_packet_fidelity": 0.187885191094461,
+          "endpoint_probability": 2.4548083329526774e-30
+        },
+        {
+          "t_over_T": 0.5,
+          "clock_done": 0.5224245087435734,
+          "record_packet_fidelity": 0.9791539038145054,
+          "endpoint_probability": 1.4364704965167847e-29
+        },
+        {
+          "t_over_T": 0.6666666666666666,
+          "clock_done": 1.0000000000000004,
+          "record_packet_fidelity": 1.0000000000000013,
+          "endpoint_probability": 1.224012564437626e-30
+        },
+        {
+          "t_over_T": 0.8,
+          "clock_done": 1.0000000000000009,
+          "record_packet_fidelity": 1.0000000000000018,
+          "endpoint_probability": 1.684215918497724e-14
+        },
+        {
+          "t_over_T": 1.0,
+          "clock_done": 0.9999999999999982,
+          "record_packet_fidelity": 0.9999999999999991,
+          "endpoint_probability": 0.9999999999999982
+        },
+        {
+          "t_over_T": 1.2,
+          "clock_done": 1.0000000000000009,
+          "record_packet_fidelity": 1.0000000000000016,
+          "endpoint_probability": 1.684215875072729e-14
+        },
+        {
+          "t_over_T": 1.3333333333333333,
+          "clock_done": 1.0000000000000004,
+          "record_packet_fidelity": 1.000000000000001,
+          "endpoint_probability": 1.5980241033231893e-29
+        },
+        {
+          "t_over_T": 1.5000000000000002,
+          "clock_done": 0.5224245087435759,
+          "record_packet_fidelity": 0.9791539038145061,
+          "endpoint_probability": 3.3133271295574978e-28
+        },
+        {
+          "t_over_T": 2.0,
+          "clock_done": 3.021546282842162e-27,
+          "record_packet_fidelity": 0.01250000000000001,
+          "endpoint_probability": 6.43828564210342e-29
+        }
+      ]
+    }
+  ],
+  "memory": {
+    "fixed_number": [
+      {
+        "D": 2,
+        "n": 1,
+        "k": 1,
+        "N": 1,
+        "minimum_storage_modes": 2,
+        "ratio": 2.0,
+        "capacity": 2
+      },
+      {
+        "D": 2,
+        "n": 1,
+        "k": 2,
+        "N": 2,
+        "minimum_storage_modes": 3,
+        "ratio": 1.5,
+        "capacity": 6
+      },
+      {
+        "D": 2,
+        "n": 1,
+        "k": 4,
+        "N": 4,
+        "minimum_storage_modes": 4,
+        "ratio": 1.0,
+        "capacity": 35
+      },
+      {
+        "D": 2,
+        "n": 1,
+        "k": 8,
+        "N": 8,
+        "minimum_storage_modes": 5,
+        "ratio": 0.625,
+        "capacity": 495
+      },
+      {
+        "D": 2,
+        "n": 1,
+        "k": 16,
+        "N": 16,
+        "minimum_storage_modes": 7,
+        "ratio": 0.4375,
+        "capacity": 74613
+      },
+      {
+        "D": 2,
+        "n": 1,
+        "k": 32,
+        "N": 32,
+        "minimum_storage_modes": 12,
+        "ratio": 0.375,
+        "capacity": 5752004349
+      },
+      {
+        "D": 2,
+        "n": 1,
+        "k": 64,
+        "N": 64,
+        "minimum_storage_modes": 22,
+        "ratio": 0.34375,
+        "capacity": 43455233608636031325
+      },
+      {
+        "D": 2,
+        "n": 1,
+        "k": 128,
+        "N": 128,
+        "minimum_storage_modes": 41,
+        "ratio": 0.3203125,
+        "capacity": 802862562338521854530275213554847489821
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 1,
+        "N": 1,
+        "minimum_storage_modes": 3,
+        "ratio": 3.0,
+        "capacity": 3
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 2,
+        "N": 2,
+        "minimum_storage_modes": 4,
+        "ratio": 2.0,
+        "capacity": 10
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 4,
+        "N": 4,
+        "minimum_storage_modes": 6,
+        "ratio": 1.5,
+        "capacity": 126
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 8,
+        "N": 8,
+        "minimum_storage_modes": 9,
+        "ratio": 1.125,
+        "capacity": 12870
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 16,
+        "N": 16,
+        "minimum_storage_modes": 14,
+        "ratio": 0.875,
+        "capacity": 67863915
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 32,
+        "N": 32,
+        "minimum_storage_modes": 24,
+        "ratio": 0.75,
+        "capacity": 1866442158555975
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 64,
+        "N": 64,
+        "minimum_storage_modes": 45,
+        "ratio": 0.703125,
+        "capacity": 3927192747782241611458841012775
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "k": 128,
+        "N": 128,
+        "minimum_storage_modes": 87,
+        "ratio": 0.6796875,
+        "capacity": 23095792297981000947809724793110237231390203625800551018390359
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 1,
+        "N": 2,
+        "minimum_storage_modes": 3,
+        "ratio": 3.0,
+        "capacity": 6
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 2,
+        "N": 4,
+        "minimum_storage_modes": 4,
+        "ratio": 2.0,
+        "capacity": 35
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 4,
+        "N": 8,
+        "minimum_storage_modes": 6,
+        "ratio": 1.5,
+        "capacity": 1287
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 8,
+        "N": 16,
+        "minimum_storage_modes": 9,
+        "ratio": 1.125,
+        "capacity": 735471
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 16,
+        "N": 32,
+        "minimum_storage_modes": 15,
+        "ratio": 0.9375,
+        "capacity": 239877544005
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 32,
+        "N": 64,
+        "minimum_storage_modes": 27,
+        "ratio": 0.84375,
+        "capacity": 29033531588150684937045
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 64,
+        "N": 128,
+        "minimum_storage_modes": 52,
+        "ratio": 0.8125,
+        "capacity": 1865923256006025810419478365210747616518803509
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "k": 128,
+        "N": 256,
+        "minimum_storage_modes": 100,
+        "ratio": 0.78125,
+        "capacity": 846119337471716396774943135693031235997069630798632989865753414610464643876890594698084725
+      }
+    ],
+    "asymptotic": [
+      {
+        "D": 2,
+        "n": 1,
+        "asymptotic_min_mode_ratio": 0.29381537334041574
+      },
+      {
+        "D": 3,
+        "n": 1,
+        "asymptotic_min_mode_ratio": 0.6417941207724807
+      },
+      {
+        "D": 5,
+        "n": 2,
+        "asymptotic_min_mode_ratio": 0.7485140139576891
+      }
+    ],
+    "single_excitation": [
+      {
+        "K": 4,
+        "M": 1,
+        "one_excitation_dimension": 4,
+        "storage_dimension": 1,
+        "fidelity_upper_without_side_channel": 0.0625
+      },
+      {
+        "K": 4,
+        "M": 2,
+        "one_excitation_dimension": 4,
+        "storage_dimension": 2,
+        "fidelity_upper_without_side_channel": 0.25
+      },
+      {
+        "K": 4,
+        "M": 4,
+        "one_excitation_dimension": 4,
+        "storage_dimension": 4,
+        "fidelity_upper_without_side_channel": 1
+      },
+      {
+        "K": 10,
+        "M": 1,
+        "one_excitation_dimension": 10,
+        "storage_dimension": 1,
+        "fidelity_upper_without_side_channel": 0.010000000000000002
+      },
+      {
+        "K": 10,
+        "M": 5,
+        "one_excitation_dimension": 10,
+        "storage_dimension": 5,
+        "fidelity_upper_without_side_channel": 0.25
+      },
+      {
+        "K": 10,
+        "M": 10,
+        "one_excitation_dimension": 10,
+        "storage_dimension": 10,
+        "fidelity_upper_without_side_channel": 1
+      },
+      {
+        "K": 32,
+        "M": 1,
+        "one_excitation_dimension": 32,
+        "storage_dimension": 1,
+        "fidelity_upper_without_side_channel": 0.0009765625
+      },
+      {
+        "K": 32,
+        "M": 16,
+        "one_excitation_dimension": 32,
+        "storage_dimension": 16,
+        "fidelity_upper_without_side_channel": 0.25
+      },
+      {
+        "K": 32,
+        "M": 32,
+        "one_excitation_dimension": 32,
+        "storage_dimension": 32,
+        "fidelity_upper_without_side_channel": 1
+      },
+      {
+        "K": 80,
+        "M": 1,
+        "one_excitation_dimension": 80,
+        "storage_dimension": 1,
+        "fidelity_upper_without_side_channel": 0.00015625000000000003
+      },
+      {
+        "K": 80,
+        "M": 40,
+        "one_excitation_dimension": 80,
+        "storage_dimension": 40,
+        "fidelity_upper_without_side_channel": 0.25
+      },
+      {
+        "K": 80,
+        "M": 80,
+        "one_excitation_dimension": 80,
+        "storage_dimension": 80,
+        "fidelity_upper_without_side_channel": 1
+      }
+    ]
+  },
+  "assertions_passed": true
+}

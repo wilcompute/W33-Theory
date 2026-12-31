@@ -1,0 +1,151 @@
+{
+  "star_exchange": [
+    {
+      "m": 2,
+      "labeled_states": 6,
+      "closed_logical_permutations": 2
+    },
+    {
+      "m": 3,
+      "labeled_states": 24,
+      "closed_logical_permutations": 6
+    },
+    {
+      "m": 4,
+      "labeled_states": 120,
+      "closed_logical_permutations": 24
+    },
+    {
+      "m": 5,
+      "labeled_states": 720,
+      "closed_logical_permutations": 120
+    },
+    {
+      "m": 6,
+      "labeled_states": 5040,
+      "closed_logical_permutations": 720
+    },
+    {
+      "m": 7,
+      "labeled_states": 40320,
+      "closed_logical_permutations": 5040
+    }
+  ],
+  "move_postselected_amplitude": "1/4",
+  "three_move_exchange_postselected_probability": "1/4096",
+  "pulse_dimensionless_time": "3456*pi",
+  "pulse_minus_eigenspace_dimension": 4,
+  "pulse_involution": true,
+  "product_basis_entanglement_checks": [
+    {
+      "i": 0,
+      "j": 0,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 2,
+      "j": 0,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 2,
+      "j": 1,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 2,
+      "j": 2,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 3,
+      "j": 0,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 3,
+      "j": 1,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    },
+    {
+      "i": 3,
+      "j": 3,
+      "purity": "1/4",
+      "schmidt_rank": 4
+    }
+  ],
+  "pulse_operator_Schmidt_squared_spectrum": {
+    "4": 4,
+    "0": 12
+  },
+  "dual_unitary": false,
+  "partial_transpose_unitary": true,
+  "commutative_unital_adjoint_closed_Schmidt_algebras": true,
+  "three_defect_lie_dimension_lower_bound": 136,
+  "modular_ranks": {
+    "257": 136,
+    "509": 136
+  },
+  "continuous_multiplicity_rotation_symmetry": true,
+  "all_assertions_passed": true
+}

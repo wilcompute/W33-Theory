@@ -1,0 +1,92 @@
+{
+  "neighbor_tangent_union_ranks": [
+    6,
+    6,
+    6
+  ],
+  "polar_transform_determinant": 1,
+  "radial_metric_jacobian_determinant": "-64*r0*r1*r2*r3*r4*r5",
+  "relative_phase_dirac_radial_form": "six exact canonical pairs",
+  "metric_momentum_canonical_bracket": "exact 36 delta entries and all 15 momentum brackets",
+  "inverse_metric_radius_squared": [
+    "g11 + g12 + g13",
+    "g12 + g22 + g23",
+    "g13 + g23 + g33",
+    "-g12",
+    "-g13",
+    "-g23"
+  ],
+  "supplied_DeWitt_radial_kinetic_signature": [
+    5,
+    1
+  ],
+  "material_rebase": [
+    {
+      "L": 4,
+      "curved": false,
+      "NN_normal_component": 0,
+      "NN_shift_drift_from_static_metric": 5.041356221369142e-12,
+      "decomposition_error": 3.3306690738754696e-16,
+      "minimum_physical_metric_eigenvalue": 0.24055616551519643,
+      "chord_fit_optical_residual": 0.006486993978291555,
+      "homogeneous_radial_chord_metric_residual": 6.661338147750939e-16,
+      "scaling_of_structure_coefficient_residual": 1.229794044377286e-12
+    },
+    {
+      "L": 4,
+      "curved": true,
+      "NN_normal_component": 0.00011986046518187854,
+      "NN_shift_drift_from_static_metric": 0.005870560873306507,
+      "decomposition_error": 2.7755575615628914e-16,
+      "minimum_physical_metric_eigenvalue": 0.24055616551519643,
+      "chord_fit_optical_residual": 0.006486993978291555,
+      "homogeneous_radial_chord_metric_residual": 6.661338147750939e-16,
+      "scaling_of_structure_coefficient_residual": 1.229794044377286e-12
+    },
+    {
+      "L": 8,
+      "curved": false,
+      "NN_normal_component": 0,
+      "NN_shift_drift_from_static_metric": 1.3819168032114248e-11,
+      "decomposition_error": 5.551115123125783e-16,
+      "minimum_physical_metric_eigenvalue": 0.23258405284824168,
+      "chord_fit_optical_residual": 0.004265145717888497,
+      "homogeneous_radial_chord_metric_residual": 7.771561172376096e-16,
+      "scaling_of_structure_coefficient_residual": 3.3700819912496627e-12
+    },
+    {
+      "L": 8,
+      "curved": true,
+      "NN_normal_component": 0.0008717800960869257,
+      "NN_shift_drift_from_static_metric": 0.025696046954382767,
+      "decomposition_error": 3.885780586188048e-16,
+      "minimum_physical_metric_eigenvalue": 0.23258405284824168,
+      "chord_fit_optical_residual": 0.004265145717888497,
+      "homogeneous_radial_chord_metric_residual": 7.771561172376096e-16,
+      "scaling_of_structure_coefficient_residual": 3.3700819912496627e-12
+    },
+    {
+      "L": 12,
+      "curved": false,
+      "NN_normal_component": 0,
+      "NN_shift_drift_from_static_metric": 1.6312617923119888e-11,
+      "decomposition_error": 4.440892098500626e-16,
+      "minimum_physical_metric_eigenvalue": 0.2301925049897595,
+      "chord_fit_optical_residual": 0.0021516729462189854,
+      "homogeneous_radial_chord_metric_residual": 2.1094237467877974e-15,
+      "scaling_of_structure_coefficient_residual": 3.977596030324548e-12
+    },
+    {
+      "L": 12,
+      "curved": true,
+      "NN_normal_component": 0.0006688030173437054,
+      "NN_shift_drift_from_static_metric": 0.02175524766058512,
+      "decomposition_error": 5.551115123125783e-16,
+      "minimum_physical_metric_eigenvalue": 0.2301925049897595,
+      "chord_fit_optical_residual": 0.0021516729462189854,
+      "homogeneous_radial_chord_metric_residual": 2.1094237467877974e-15,
+      "scaling_of_structure_coefficient_residual": 3.977596030324548e-12
+    }
+  ],
+  "all_assertions_passed": true
+}

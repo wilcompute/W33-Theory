@@ -1,0 +1,154 @@
+{
+  "cube": [
+    {
+      "K": 0.1,
+      "R": 3,
+      "N": 3367,
+      "cos": 0.04992573534966205,
+      "cos_var": 0.49797522662941485,
+      "mminus_max": 0.2496286767487854,
+      "exact_upper": 0.24962867674831024,
+      "min_frustration_hessian": -9.503824862929779e-15,
+      "longitudinal_m0": 0.49816484949976714,
+      "longitudinal_mminus": 0.24958068012149645,
+      "longitudinal_cov_bound": 0.8636280340873866,
+      "frustration_fd": 9.658836230830303e-07,
+      "moment_cutoff_res": 4.536293563006666e-10,
+      "longitudinal_curvature": 9.599325362772862e-07
+    },
+    {
+      "K": 1,
+      "R": 4,
+      "N": 11529,
+      "cos": 0.46588010653205253,
+      "cos_var": 0.32679237054272653,
+      "mminus_max": 0.23294005326621323,
+      "exact_upper": 0.23294005326602626,
+      "min_frustration_hessian": -3.7399201475713603e-13,
+      "longitudinal_m0": 0.23998003417620564,
+      "longitudinal_mminus": 0.10217686053572173,
+      "longitudinal_cov_bound": 0.675824084512325,
+      "frustration_fd": 0.26152628462838834,
+      "moment_cutoff_res": 1.5693725159415806e-06,
+      "longitudinal_curvature": 0.2615263854606092
+    },
+    {
+      "K": 10,
+      "R": 5,
+      "N": 31031,
+      "cos": 0.8559554372425562,
+      "cos_var": 0.03657194326005453,
+      "mminus_max": 0.04279777186212916,
+      "exact_upper": 0.04279777186212781,
+      "min_frustration_hessian": -2.686388229795362e-13,
+      "longitudinal_m0": 0.0038029247739953527,
+      "longitudinal_mminus": 0.0002120932465123684,
+      "longitudinal_cov_bound": 0.09690813229647438,
+      "frustration_fd": null,
+      "moment_cutoff_res": 0.00759708279961413,
+      "longitudinal_curvature": 8.517135723123092
+    },
+    {
+      "K": 10,
+      "R": 6,
+      "N": 70993,
+      "cos": 0.8561675244221947,
+      "cos_var": 0.036597369379007184,
+      "mminus_max": 0.04280837622113133,
+      "exact_upper": 0.04280837622110974,
+      "min_frustration_hessian": -4.324515800611129e-12,
+      "longitudinal_m0": 0.0038405214586677387,
+      "longitudinal_mminus": 0.00021456650061155565,
+      "longitudinal_cov_bound": 0.09695382273266363,
+      "frustration_fd": null,
+      "moment_cutoff_res": 0.0003203710314616526,
+      "longitudinal_curvature": 8.518761944099637
+    }
+  ],
+  "flows": {
+    "cases": [
+      {
+        "L": 3,
+        "scale": 0.3,
+        "charges": 0,
+        "raw_flux_l1": 5.4893157072589895,
+        "corrected_flux_l1": 0.6139507441343898,
+        "integer_l1": 0,
+        "fixed_sector_l1": 0
+      },
+      {
+        "L": 3,
+        "scale": 0.9,
+        "charges": 14,
+        "raw_flux_l1": 19.097053639546285,
+        "corrected_flux_l1": 14.755322529716446,
+        "integer_l1": 10,
+        "fixed_sector_l1": 10
+      },
+      {
+        "L": 3,
+        "scale": 2.0,
+        "charges": 16,
+        "raw_flux_l1": 21.83280979647501,
+        "corrected_flux_l1": 18.22505980249633,
+        "integer_l1": 9,
+        "fixed_sector_l1": 12
+      },
+      {
+        "L": 4,
+        "scale": 0.3,
+        "charges": 0,
+        "raw_flux_l1": 14.34422410568747,
+        "corrected_flux_l1": 1.6766873658345833,
+        "integer_l1": 0,
+        "fixed_sector_l1": 0
+      },
+      {
+        "L": 4,
+        "scale": 0.9,
+        "charges": 20,
+        "raw_flux_l1": 45.305687779225806,
+        "corrected_flux_l1": 33.20879744529634,
+        "integer_l1": 15,
+        "fixed_sector_l1": 19
+      },
+      {
+        "L": 4,
+        "scale": 2.0,
+        "charges": 30,
+        "raw_flux_l1": 46.58027434074363,
+        "corrected_flux_l1": 33.903538613700505,
+        "integer_l1": 18,
+        "fixed_sector_l1": 26
+      },
+      {
+        "L": 6,
+        "scale": 0.3,
+        "charges": 0,
+        "raw_flux_l1": 49.43229570285785,
+        "corrected_flux_l1": 7.060822937822324,
+        "integer_l1": 0,
+        "fixed_sector_l1": 0
+      },
+      {
+        "L": 6,
+        "scale": 0.9,
+        "charges": 54,
+        "raw_flux_l1": 134.80823316352752,
+        "corrected_flux_l1": 85.49720692111416,
+        "integer_l1": 37,
+        "fixed_sector_l1": 41
+      },
+      {
+        "L": 6,
+        "scale": 2.0,
+        "charges": 110,
+        "raw_flux_l1": 163.14108063964562,
+        "corrected_flux_l1": 123.97797533556242,
+        "integer_l1": 75,
+        "fixed_sector_l1": 99
+      }
+    ],
+    "rounding_mean_res": 0.0011999999999999789
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "gauge": {
+    "L": 3,
+    "dimension": 378,
+    "zero_flavor_sector_dimension": 162,
+    "square_residual": 4.440892098500626e-16,
+    "massive_gap": 1.6153607428100036,
+    "massive_spectral_residual": 7.105427357601002e-14,
+    "covariance_residual": 1.2412670766236366e-16
+  },
+  "wilson": {
+    "corners": [
+      {
+        "bits": [
+          0,
+          0,
+          0
+        ],
+        "Wilson_r": 0.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": -1
+      },
+      {
+        "bits": [
+          0,
+          0,
+          1
+        ],
+        "Wilson_r": 2.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": 1
+      },
+      {
+        "bits": [
+          0,
+          1,
+          0
+        ],
+        "Wilson_r": 2.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": 1
+      },
+      {
+        "bits": [
+          0,
+          1,
+          1
+        ],
+        "Wilson_r": 4.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": -1
+      },
+      {
+        "bits": [
+          1,
+          0,
+          0
+        ],
+        "Wilson_r": 2.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": 1
+      },
+      {
+        "bits": [
+          1,
+          0,
+          1
+        ],
+        "Wilson_r": 4.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": -1
+      },
+      {
+        "bits": [
+          1,
+          1,
+          0
+        ],
+        "Wilson_r": 4.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": -1
+      },
+      {
+        "bits": [
+          1,
+          1,
+          1
+        ],
+        "Wilson_r": 6.0,
+        "internal_nullity": 3,
+        "physical_zero_dimension": 6,
+        "node_chirality": 1
+      }
+    ],
+    "unweighted_node_chirality_sum": 0,
+    "Tr_T8_cubed": -0.14433756729740652
+  },
+  "procrustes": [
+    {
+      "n": 3,
+      "nr": 1024,
+      "ntheta": 128,
+      "mode_norm_sum": 2.9999999999997957,
+      "targets": {
+        "identity": {
+          "overlap": 0.9999999999999319,
+          "entanglement_fidelity_upper": 0.9999999999998639,
+          "summed_HS_error": 4.083400284571326e-13
+        },
+        "cyclic_shift": {
+          "overlap": 0.7535433085034123,
+          "entanglement_fidelity_upper": 0.5678275177902689,
+          "summed_HS_error": 1.478740148979526
+        },
+        "clock": {
+          "overlap": 0.31226227943005735,
+          "entanglement_fidelity_upper": 0.09750773115485523,
+          "summed_HS_error": 4.126426323419656
+        },
+        "fourier": {
+          "overlap": 0.5586130542533273,
+          "entanglement_fidelity_upper": 0.3120485443822308,
+          "summed_HS_error": 2.6483216744800364
+        },
+        "SU3_diag": {
+          "overlap": 0.43765581606679405,
+          "entanglement_fidelity_upper": 0.19154261333709147,
+          "summed_HS_error": 3.3740651035992357
+        }
+      }
+    },
+    {
+      "n": 3,
+      "nr": 2048,
+      "ntheta": 256,
+      "mode_norm_sum": 2.9999999999996416,
+      "targets": {
+        "identity": {
+          "overlap": 0.9999999999998805,
+          "entanglement_fidelity_upper": 0.9999999999997611,
+          "summed_HS_error": 7.167599846980011e-13
+        },
+        "cyclic_shift": {
+          "overlap": 0.7535433085033733,
+          "entanglement_fidelity_upper": 0.56782751779021,
+          "summed_HS_error": 1.4787401489797605
+        },
+        "clock": {
+          "overlap": 0.31226227943004126,
+          "entanglement_fidelity_upper": 0.09750773115484516,
+          "summed_HS_error": 4.126426323419753
+        },
+        "fourier": {
+          "overlap": 0.5586130542532958,
+          "entanglement_fidelity_upper": 0.3120485443821956,
+          "summed_HS_error": 2.6483216744802256
+        },
+        "SU3_diag": {
+          "overlap": 0.43765581606677134,
+          "entanglement_fidelity_upper": 0.1915426133370716,
+          "summed_HS_error": 3.3740651035993716
+        }
+      }
+    }
+  ],
+  "quadrature_overlap_convergence": 5.140332604014475e-14,
+  "gram_commutants": [
+    {
+      "n": 2,
+      "rank": 3,
+      "nullity": 1,
+      "min_nonzero": 1.49652072807663
+    },
+    {
+      "n": 3,
+      "rank": 8,
+      "nullity": 1,
+      "min_nonzero": 1.697793886429525
+    },
+    {
+      "n": 4,
+      "rank": 15,
+      "nullity": 1,
+      "min_nonzero": 1.8132894813043563
+    },
+    {
+      "n": 5,
+      "rank": 24,
+      "nullity": 1,
+      "min_nonzero": 1.892383246580712
+    },
+    {
+      "n": 6,
+      "rank": 35,
+      "nullity": 1,
+      "min_nonzero": 1.9522039677657383
+    }
+  ],
+  "metric_dispersion": {
+    "metric": [
+      [
+        1.4,
+        0.2,
+        0.1
+      ],
+      [
+        0.2,
+        1.2,
+        -0.15
+      ],
+      [
+        0.1,
+        -0.15,
+        0.9
+      ]
+    ],
+    "momenta": 48,
+    "max_dispersion_residual": 5.773159728050814e-15,
+    "selected_alias_period": 3.889648386681515,
+    "alias_residual": 2.4492935982947064e-16
+  },
+  "geometric_u1": {
+    "angular_intertwining_identities": 672,
+    "charge_anomalies": [
+      {
+        "n": 1,
+        "twice_charge": [
+          0
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      },
+      {
+        "n": 2,
+        "twice_charge": [
+          -1,
+          1
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      },
+      {
+        "n": 3,
+        "twice_charge": [
+          -2,
+          0,
+          2
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      },
+      {
+        "n": 4,
+        "twice_charge": [
+          -3,
+          -1,
+          1,
+          3
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      },
+      {
+        "n": 5,
+        "twice_charge": [
+          -4,
+          -2,
+          0,
+          2,
+          4
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      },
+      {
+        "n": 6,
+        "twice_charge": [
+          -5,
+          -3,
+          -1,
+          1,
+          3,
+          5
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      },
+      {
+        "n": 7,
+        "twice_charge": [
+          -6,
+          -4,
+          -2,
+          0,
+          2,
+          4,
+          6
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      },
+      {
+        "n": 8,
+        "twice_charge": [
+          -7,
+          -5,
+          -3,
+          -1,
+          1,
+          3,
+          5,
+          7
+        ],
+        "mixed_sum": 0,
+        "cubic_sum": 0
+      }
+    ],
+    "ring_dimension": 112,
+    "square_residual": 1.7763568394002505e-15,
+    "massive_gap": 1.6554198213985865
+  }
+}
