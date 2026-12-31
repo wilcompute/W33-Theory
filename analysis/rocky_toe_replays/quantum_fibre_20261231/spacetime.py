@@ -57,6 +57,7 @@ def test(seed):
     cols=[k for k,h in enumerate(triangles) if 5 in h]
     flat=A.extract([k for k,(a,b) in enumerate(subsets(range(15),2)) if a in ix5 and b in ix5],cols).rank()
     assert flat==4
+    assert all(s.Matrix.vstack(areas[k],angles[k])[:,ix5].rank()==2 for k in cols)
     # Signed area Schlaefli gradient for every edge
     assert sum(angles,s.zeros(1,15))==s.zeros(1,15)
     return dict(seed=seed,vertices=X.tolist(),negative_edges=sum(int(d<0) for d in map(int,lengths)),

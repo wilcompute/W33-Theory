@@ -15,7 +15,7 @@ def compare(a,b):
     else:assert a==b,(a,b)
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('assertions required')
-    for name in ['fixed','spacetime','scalar','bank','wall','memory']:
+    for name in ['fixed','spacetime','scalar','bank','wall','memory','tomography']:
         f=Path(__file__).with_name(name+'.py')
         a=json.loads(subprocess.check_output([sys.executable,'-B',str(f)]))
         b=json.loads(f.with_suffix('.json').read_text())
