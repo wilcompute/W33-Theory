@@ -8902,5 +8902,89 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/exchange_causality_20261231/front.py",
   "kill": "a support transition or tilted transfer discrepancy"
+ },
+ {
+  "id": "L1273",
+  "claim": "Native order-three partial exchange and finite local Clifford controls generate dense projective two-qudit unitary control at every odd prime",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/temporal.py",
+  "kill": "an invariant omitted Lie module or a failed commutator order test"
+ },
+ {
+  "id": "L1274",
+  "claim": "Unknown retained nonzero exchange sign permits full independent joint projective control; arbitrary finite readouts with independent references enforce complete positivity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/temporal.py",
+  "kill": "a nontrivial automorphism fixing the local Clifford controls or a non-CP Choi matrix positive under all allowed witnesses"
+ },
+ {
+  "id": "L1275",
+  "claim": "Ordinary unitary conjugation preserving every deterministic Choi channel state is local; preserving every bistochastic channel adds only input-output interchange",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/process.py",
+  "kill": "a nonlocal unitary preserving the full specified affine channel set"
+ },
+ {
+  "id": "L1276",
+  "claim": "Only one ninetieth of two-qutrit projective Clifford actions preserve all deterministic Choi processes; the native exchange gives an explicit non-TP shift Choi witness",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/process.py",
+  "kill": "a failed symplectic census or marginal eigenvalue identity"
+ },
+ {
+  "id": "L1277",
+  "claim": "Coherent alternating partial swaps have exact maximal one-excitation group speed equal to the smaller sine of their angles, distinct from causal and twirled-front speeds",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/walk.py",
+  "kill": "a band spectrum or group velocity violating the exact bound"
+ },
+ {
+  "id": "L1278",
+  "claim": "A positive mass-lumped moving-mesh scalar Lagrangian has a finite-range Hamiltonian and exactly conserved mixed matter-geometry Noether momentum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/source.py",
+  "kill": "a failed velocity Hessian or local conservation identity"
+ },
+ {
+  "id": "L1279",
+  "claim": "Local mesh recoil has an exact effective inertia and energy continuity; coordinate pullback alone decouples on shell in the smooth continuum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/source.py",
+  "kill": "a failed square completion or coordinate transformation of the scalar action"
+ },
+ {
+  "id": "L1280",
+  "claim": "Odd balanced finite winding spatial Witt generators have a rank-two endpoint anomaly and close into the orthogonal Lie algebra globally",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/gravity.py",
+  "kill": "a failed endpoint anomaly or generated-root closure"
+ },
+ {
+  "id": "L1281",
+  "claim": "Compatible compact extended conditional surface fibers exhibit exponential freezing or area-proportional normalized variance; resonance probabilities are bounded by the contact upper bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/photon.py",
+  "kill": "a failed closed flux fiber construction or conditional variance estimate"
+ },
+ {
+  "id": "L1282",
+  "claim": "Identical Gaussian current-sector laws can coexist with distinct transverse contact-subtracted infrared covariances",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/photon.py",
+  "kill": "a failed current projection or positive covariance identity"
+ },
+ {
+  "id": "L1283",
+  "claim": "For the supplied interacting finite Wilson normal cell the scaled strong-corner levels and strict atom moment inequalities force a finite-coupling ground charge-sector crossing",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/chiral.py",
+  "kill": "a failed atom inequality or resolvent control at the specified endpoints"
+ },
+ {
+  "id": "L1284",
+  "claim": "Exact invariant clock-only phase readout is blind for irrational ladder ratios; rational resonant chains have exact contrast and Fisher optima with finite auxiliary phase-resource costs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_process_recoil_20261231/clock.py",
+  "kill": "a failed resonance or invariant measurement bound"
  }
 ]

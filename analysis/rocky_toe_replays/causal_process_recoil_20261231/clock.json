@@ -1,0 +1,1191 @@
+{
+  "rational_reference_cases": [
+    {
+      "p": 1,
+      "q": 1,
+      "NA": 1,
+      "NB": 1,
+      "max_sector_dimension": 1,
+      "optimal_first_harmonic": 6.123233995736766e-17,
+      "max_relative_phase_QFI": 0
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "NA": 2,
+      "NB": 2,
+      "max_sector_dimension": 2,
+      "optimal_first_harmonic": 0.5000000000000001,
+      "max_relative_phase_QFI": 1
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "NA": 3,
+      "NB": 3,
+      "max_sector_dimension": 3,
+      "optimal_first_harmonic": 0.7071067811865476,
+      "max_relative_phase_QFI": 4
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "NA": 5,
+      "NB": 5,
+      "max_sector_dimension": 5,
+      "optimal_first_harmonic": 0.8660254037844387,
+      "max_relative_phase_QFI": 16
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "NA": 2,
+      "NB": 1,
+      "max_sector_dimension": 1,
+      "optimal_first_harmonic": 6.123233995736766e-17,
+      "max_relative_phase_QFI": 0
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "NA": 3,
+      "NB": 2,
+      "max_sector_dimension": 2,
+      "optimal_first_harmonic": 0.5000000000000001,
+      "max_relative_phase_QFI": 1
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "NA": 5,
+      "NB": 3,
+      "max_sector_dimension": 3,
+      "optimal_first_harmonic": 0.7071067811865476,
+      "max_relative_phase_QFI": 4
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "NA": 8,
+      "NB": 5,
+      "max_sector_dimension": 4,
+      "optimal_first_harmonic": 0.8090169943749475,
+      "max_relative_phase_QFI": 9
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "NA": 3,
+      "NB": 2,
+      "max_sector_dimension": 1,
+      "optimal_first_harmonic": 6.123233995736766e-17,
+      "max_relative_phase_QFI": 0
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "NA": 4,
+      "NB": 3,
+      "max_sector_dimension": 2,
+      "optimal_first_harmonic": 0.5000000000000001,
+      "max_relative_phase_QFI": 1
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "NA": 7,
+      "NB": 5,
+      "max_sector_dimension": 3,
+      "optimal_first_harmonic": 0.7071067811865476,
+      "max_relative_phase_QFI": 4
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "NA": 11,
+      "NB": 9,
+      "max_sector_dimension": 4,
+      "optimal_first_harmonic": 0.8090169943749475,
+      "max_relative_phase_QFI": 9
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "NA": 5,
+      "NB": 3,
+      "max_sector_dimension": 1,
+      "optimal_first_harmonic": 6.123233995736766e-17,
+      "max_relative_phase_QFI": 0
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "NA": 6,
+      "NB": 4,
+      "max_sector_dimension": 2,
+      "optimal_first_harmonic": 0.5000000000000001,
+      "max_relative_phase_QFI": 1
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "NA": 11,
+      "NB": 7,
+      "max_sector_dimension": 3,
+      "optimal_first_harmonic": 0.7071067811865476,
+      "max_relative_phase_QFI": 4
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "NA": 17,
+      "NB": 13,
+      "max_sector_dimension": 4,
+      "optimal_first_harmonic": 0.8090169943749475,
+      "max_relative_phase_QFI": 9
+    },
+    {
+      "p": 8,
+      "q": 5,
+      "NA": 8,
+      "NB": 5,
+      "max_sector_dimension": 1,
+      "optimal_first_harmonic": 6.123233995736766e-17,
+      "max_relative_phase_QFI": 0
+    },
+    {
+      "p": 8,
+      "q": 5,
+      "NA": 9,
+      "NB": 6,
+      "max_sector_dimension": 2,
+      "optimal_first_harmonic": 0.5000000000000001,
+      "max_relative_phase_QFI": 1
+    },
+    {
+      "p": 8,
+      "q": 5,
+      "NA": 17,
+      "NB": 11,
+      "max_sector_dimension": 3,
+      "optimal_first_harmonic": 0.7071067811865476,
+      "max_relative_phase_QFI": 4
+    },
+    {
+      "p": 8,
+      "q": 5,
+      "NA": 26,
+      "NB": 21,
+      "max_sector_dimension": 4,
+      "optimal_first_harmonic": 0.8090169943749475,
+      "max_relative_phase_QFI": 9
+    },
+    {
+      "p": 13,
+      "q": 8,
+      "NA": 13,
+      "NB": 8,
+      "max_sector_dimension": 1,
+      "optimal_first_harmonic": 6.123233995736766e-17,
+      "max_relative_phase_QFI": 0
+    },
+    {
+      "p": 13,
+      "q": 8,
+      "NA": 14,
+      "NB": 9,
+      "max_sector_dimension": 2,
+      "optimal_first_harmonic": 0.5000000000000001,
+      "max_relative_phase_QFI": 1
+    },
+    {
+      "p": 13,
+      "q": 8,
+      "NA": 27,
+      "NB": 17,
+      "max_sector_dimension": 3,
+      "optimal_first_harmonic": 0.7071067811865476,
+      "max_relative_phase_QFI": 4
+    },
+    {
+      "p": 13,
+      "q": 8,
+      "NA": 41,
+      "NB": 33,
+      "max_sector_dimension": 4,
+      "optimal_first_harmonic": 0.8090169943749475,
+      "max_relative_phase_QFI": 9
+    }
+  ],
+  "golden_best_approximation_cases": [
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "min_detuning": 0.38196601125010515,
+      "sigma": 2.618033988749895,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "min_detuning": 0.38196601125010515,
+      "sigma": 7.854101966249685,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "min_detuning": 0.38196601125010515,
+      "sigma": 26.18033988749895,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 3,
+      "p": 3,
+      "q": 2,
+      "min_detuning": 0.2360679774997897,
+      "sigma": 4.23606797749979,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 3,
+      "p": 3,
+      "q": 2,
+      "min_detuning": 0.2360679774997897,
+      "sigma": 12.70820393249937,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 3,
+      "p": 3,
+      "q": 2,
+      "min_detuning": 0.2360679774997897,
+      "sigma": 42.3606797749979,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "min_detuning": 0.14589803375031546,
+      "sigma": 6.854101966249685,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "min_detuning": 0.14589803375031546,
+      "sigma": 20.562305898749052,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "min_detuning": 0.14589803375031546,
+      "sigma": 68.54101966249685,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 5,
+      "p": 8,
+      "q": 5,
+      "min_detuning": 0.09016994374947424,
+      "sigma": 11.090169943749475,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 5,
+      "p": 8,
+      "q": 5,
+      "min_detuning": 0.09016994374947424,
+      "sigma": 33.270509831248425,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 5,
+      "p": 8,
+      "q": 5,
+      "min_detuning": 0.09016994374947424,
+      "sigma": 110.90169943749474,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 6,
+      "p": 13,
+      "q": 8,
+      "min_detuning": 0.05572809000084122,
+      "sigma": 17.94427190999916,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 6,
+      "p": 13,
+      "q": 8,
+      "min_detuning": 0.05572809000084122,
+      "sigma": 53.83281572999748,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 6,
+      "p": 13,
+      "q": 8,
+      "min_detuning": 0.05572809000084122,
+      "sigma": 179.4427190999916,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 7,
+      "p": 21,
+      "q": 13,
+      "min_detuning": 0.034441853748633025,
+      "sigma": 29.034441853748632,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 7,
+      "p": 21,
+      "q": 13,
+      "min_detuning": 0.034441853748633025,
+      "sigma": 87.1033255612459,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 7,
+      "p": 21,
+      "q": 13,
+      "min_detuning": 0.034441853748633025,
+      "sigma": 290.3444185374863,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "min_detuning": 0.02128623625220819,
+      "sigma": 46.97871376374779,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "min_detuning": 0.02128623625220819,
+      "sigma": 140.9361412912434,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "min_detuning": 0.02128623625220819,
+      "sigma": 469.78713763747794,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 9,
+      "p": 55,
+      "q": 34,
+      "min_detuning": 0.013155617496424838,
+      "sigma": 76.01315561749642,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 9,
+      "p": 55,
+      "q": 34,
+      "min_detuning": 0.013155617496424838,
+      "sigma": 228.03946685248928,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 9,
+      "p": 55,
+      "q": 34,
+      "min_detuning": 0.013155617496424838,
+      "sigma": 760.1315561749642,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 10,
+      "p": 89,
+      "q": 55,
+      "min_detuning": 0.008130618755783348,
+      "sigma": 122.99186938124421,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 10,
+      "p": 89,
+      "q": 55,
+      "min_detuning": 0.008130618755783348,
+      "sigma": 368.97560814373264,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 10,
+      "p": 89,
+      "q": 55,
+      "min_detuning": 0.008130618755783348,
+      "sigma": 1229.9186938124421,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 11,
+      "p": 144,
+      "q": 89,
+      "min_detuning": 0.00502499874064149,
+      "sigma": 199.00502499874065,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 11,
+      "p": 144,
+      "q": 89,
+      "min_detuning": 0.00502499874064149,
+      "sigma": 597.0150749962219,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 11,
+      "p": 144,
+      "q": 89,
+      "min_detuning": 0.00502499874064149,
+      "sigma": 1990.0502499874065,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 12,
+      "p": 233,
+      "q": 144,
+      "min_detuning": 0.0031056200151418586,
+      "sigma": 321.99689437998484,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 12,
+      "p": 233,
+      "q": 144,
+      "min_detuning": 0.0031056200151418586,
+      "sigma": 965.9906831399546,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 12,
+      "p": 233,
+      "q": 144,
+      "min_detuning": 0.0031056200151418586,
+      "sigma": 3219.9689437998486,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 13,
+      "p": 377,
+      "q": 233,
+      "min_detuning": 0.0019193787254996317,
+      "sigma": 521.0019193787255,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 13,
+      "p": 377,
+      "q": 233,
+      "min_detuning": 0.0019193787254996317,
+      "sigma": 1563.0057581361766,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 13,
+      "p": 377,
+      "q": 233,
+      "min_detuning": 0.0019193787254996317,
+      "sigma": 5210.019193787255,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    },
+    {
+      "k": 14,
+      "p": 610,
+      "q": 377,
+      "min_detuning": 0.0011862412896422269,
+      "sigma": 842.9988137587104,
+      "near_resonant_cat_visibility": 0.6065306597126334,
+      "universal_phase_distinguishability_bound": 1.0
+    },
+    {
+      "k": 14,
+      "p": 610,
+      "q": 377,
+      "min_detuning": 0.0011862412896422269,
+      "sigma": 2528.996441276131,
+      "near_resonant_cat_visibility": 0.011108996538242306,
+      "universal_phase_distinguishability_bound": 0.022218023536444108
+    },
+    {
+      "k": 14,
+      "p": 610,
+      "q": 377,
+      "min_detuning": 0.0011862412896422269,
+      "sigma": 8429.988137587103,
+      "near_resonant_cat_visibility": 1.9287498479639178e-22,
+      "universal_phase_distinguishability_bound": 3.8574996959278356e-22
+    }
+  ],
+  "finite_time_random_state_bounds": [
+    {
+      "NA": 4,
+      "NB": 3,
+      "delta": 0.2360679774997898,
+      "ratio": 0.5,
+      "trace_distance": 0.09730249120477104,
+      "bound": 1.0
+    },
+    {
+      "NA": 4,
+      "NB": 3,
+      "delta": 0.2360679774997898,
+      "ratio": 1,
+      "trace_distance": 0.03020906667225138,
+      "bound": 1.0
+    },
+    {
+      "NA": 4,
+      "NB": 3,
+      "delta": 0.2360679774997898,
+      "ratio": 2,
+      "trace_distance": 0.004519394219459271,
+      "bound": 0.27134152218901525
+    },
+    {
+      "NA": 4,
+      "NB": 3,
+      "delta": 0.2360679774997898,
+      "ratio": 4,
+      "trace_distance": 1.0821707079606766e-05,
+      "bound": 0.0006709252558303521
+    },
+    {
+      "NA": 8,
+      "NB": 5,
+      "delta": 0.1458980337503153,
+      "ratio": 0.5,
+      "trace_distance": 0.15939647262218642,
+      "bound": 1.0
+    },
+    {
+      "NA": 8,
+      "NB": 5,
+      "delta": 0.1458980337503153,
+      "ratio": 1,
+      "trace_distance": 0.08260221379159874,
+      "bound": 1.0
+    },
+    {
+      "NA": 8,
+      "NB": 5,
+      "delta": 0.1458980337503153,
+      "ratio": 2,
+      "trace_distance": 0.014613626374506389,
+      "bound": 0.27134152218901525
+    },
+    {
+      "NA": 8,
+      "NB": 5,
+      "delta": 0.1458980337503153,
+      "ratio": 4,
+      "trace_distance": 3.569874844746221e-05,
+      "bound": 0.0006709252558303521
+    },
+    {
+      "NA": 14,
+      "NB": 9,
+      "delta": 0.05572809000084078,
+      "ratio": 0.5,
+      "trace_distance": 0.20114465324088782,
+      "bound": 1.0
+    },
+    {
+      "NA": 14,
+      "NB": 9,
+      "delta": 0.05572809000084078,
+      "ratio": 1,
+      "trace_distance": 0.06207435314816779,
+      "bound": 1.0
+    },
+    {
+      "NA": 14,
+      "NB": 9,
+      "delta": 0.05572809000084078,
+      "ratio": 2,
+      "trace_distance": 0.004042342375599195,
+      "bound": 0.27134152218901525
+    },
+    {
+      "NA": 14,
+      "NB": 9,
+      "delta": 0.05572809000084078,
+      "ratio": 4,
+      "trace_distance": 7.883066946107052e-06,
+      "bound": 0.0006709252558303521
+    },
+    {
+      "NA": 22,
+      "NB": 14,
+      "delta": 0.034441853748631956,
+      "ratio": 0.5,
+      "trace_distance": 0.2584263814639013,
+      "bound": 1.0
+    },
+    {
+      "NA": 22,
+      "NB": 14,
+      "delta": 0.034441853748631956,
+      "ratio": 1,
+      "trace_distance": 0.06854845961852798,
+      "bound": 1.0
+    },
+    {
+      "NA": 22,
+      "NB": 14,
+      "delta": 0.034441853748631956,
+      "ratio": 2,
+      "trace_distance": 0.0015899199868874112,
+      "bound": 0.27134152218901525
+    },
+    {
+      "NA": 22,
+      "NB": 14,
+      "delta": 0.034441853748631956,
+      "ratio": 4,
+      "trace_distance": 9.96981741087285e-07,
+      "bound": 0.0006709252558303521
+    }
+  ],
+  "near_resonant_pair_controls": [
+    {
+      "k": 3,
+      "p": 3,
+      "q": 2,
+      "dimension_A": 4,
+      "dimension_B": 3,
+      "gaussian_contrast": 0.9801986733067553,
+      "box_contrast": 0.9983341664682814,
+      "commutator_norm": 0.2360679774997897,
+      "sigma": 0.847213595499958
+    },
+    {
+      "k": 3,
+      "p": 3,
+      "q": 2,
+      "dimension_A": 4,
+      "dimension_B": 3,
+      "gaussian_contrast": 0.6065306597126334,
+      "box_contrast": 0.958851077208406,
+      "commutator_norm": 0.2360679774997897,
+      "sigma": 4.23606797749979
+    },
+    {
+      "k": 3,
+      "p": 3,
+      "q": 2,
+      "dimension_A": 4,
+      "dimension_B": 3,
+      "gaussian_contrast": 0.011108996538242306,
+      "box_contrast": 0.6649966577360363,
+      "commutator_norm": 0.2360679774997897,
+      "sigma": 12.70820393249937
+    },
+    {
+      "k": 3,
+      "p": 3,
+      "q": 2,
+      "dimension_A": 4,
+      "dimension_B": 3,
+      "gaussian_contrast": 1.9287498479639178e-22,
+      "box_contrast": -0.1917848549326277,
+      "commutator_norm": 0.2360679774997897,
+      "sigma": 42.3606797749979
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "dimension_A": 6,
+      "dimension_B": 4,
+      "gaussian_contrast": 0.9801986733067553,
+      "box_contrast": 0.9983341664682814,
+      "commutator_norm": 0.14589803375031546,
+      "sigma": 1.370820393249937
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "dimension_A": 6,
+      "dimension_B": 4,
+      "gaussian_contrast": 0.6065306597126334,
+      "box_contrast": 0.958851077208406,
+      "commutator_norm": 0.14589803375031546,
+      "sigma": 6.854101966249685
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "dimension_A": 6,
+      "dimension_B": 4,
+      "gaussian_contrast": 0.011108996538242306,
+      "box_contrast": 0.6649966577360363,
+      "commutator_norm": 0.14589803375031546,
+      "sigma": 20.562305898749052
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "dimension_A": 6,
+      "dimension_B": 4,
+      "gaussian_contrast": 1.9287498479639178e-22,
+      "box_contrast": -0.1917848549326277,
+      "commutator_norm": 0.14589803375031546,
+      "sigma": 68.54101966249685
+    },
+    {
+      "k": 7,
+      "p": 21,
+      "q": 13,
+      "dimension_A": 22,
+      "dimension_B": 14,
+      "gaussian_contrast": 0.9801986733067553,
+      "box_contrast": 0.9983341664682814,
+      "commutator_norm": 0.034441853748633025,
+      "sigma": 5.806888370749728
+    },
+    {
+      "k": 7,
+      "p": 21,
+      "q": 13,
+      "dimension_A": 22,
+      "dimension_B": 14,
+      "gaussian_contrast": 0.6065306597126334,
+      "box_contrast": 0.958851077208406,
+      "commutator_norm": 0.034441853748633025,
+      "sigma": 29.034441853748636
+    },
+    {
+      "k": 7,
+      "p": 21,
+      "q": 13,
+      "dimension_A": 22,
+      "dimension_B": 14,
+      "gaussian_contrast": 0.011108996538242306,
+      "box_contrast": 0.6649966577360363,
+      "commutator_norm": 0.034441853748633025,
+      "sigma": 87.10332556124591
+    },
+    {
+      "k": 7,
+      "p": 21,
+      "q": 13,
+      "dimension_A": 22,
+      "dimension_B": 14,
+      "gaussian_contrast": 1.9287498479639178e-22,
+      "box_contrast": -0.1917848549326277,
+      "commutator_norm": 0.034441853748633025,
+      "sigma": 290.3444185374863
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "dimension_A": 35,
+      "dimension_B": 22,
+      "gaussian_contrast": 0.9801986733067553,
+      "box_contrast": 0.9983341664682814,
+      "commutator_norm": 0.02128623625220819,
+      "sigma": 9.395742752749559
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "dimension_A": 35,
+      "dimension_B": 22,
+      "gaussian_contrast": 0.6065306597126334,
+      "box_contrast": 0.958851077208406,
+      "commutator_norm": 0.02128623625220819,
+      "sigma": 46.97871376374779
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "dimension_A": 35,
+      "dimension_B": 22,
+      "gaussian_contrast": 0.011108996538242306,
+      "box_contrast": 0.6649966577360363,
+      "commutator_norm": 0.02128623625220819,
+      "sigma": 140.93614129124336
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "dimension_A": 35,
+      "dimension_B": 22,
+      "gaussian_contrast": 1.9287498479639178e-22,
+      "box_contrast": -0.1917848549326277,
+      "commutator_norm": 0.02128623625220819,
+      "sigma": 469.7871376374779
+    },
+    {
+      "k": 11,
+      "p": 144,
+      "q": 89,
+      "dimension_A": 145,
+      "dimension_B": 90,
+      "gaussian_contrast": 0.9801986733067553,
+      "box_contrast": 0.9983341664682814,
+      "commutator_norm": 0.00502499874064149,
+      "sigma": 39.80100499974813
+    },
+    {
+      "k": 11,
+      "p": 144,
+      "q": 89,
+      "dimension_A": 145,
+      "dimension_B": 90,
+      "gaussian_contrast": 0.6065306597126334,
+      "box_contrast": 0.958851077208406,
+      "commutator_norm": 0.00502499874064149,
+      "sigma": 199.00502499874065
+    },
+    {
+      "k": 11,
+      "p": 144,
+      "q": 89,
+      "dimension_A": 145,
+      "dimension_B": 90,
+      "gaussian_contrast": 0.011108996538242306,
+      "box_contrast": 0.6649966577360363,
+      "commutator_norm": 0.00502499874064149,
+      "sigma": 597.015074996222
+    },
+    {
+      "k": 11,
+      "p": 144,
+      "q": 89,
+      "dimension_A": 145,
+      "dimension_B": 90,
+      "gaussian_contrast": 1.9287498479639178e-22,
+      "box_contrast": -0.1917848549326277,
+      "commutator_norm": 0.00502499874064149,
+      "sigma": 1990.0502499874065
+    },
+    {
+      "k": 12,
+      "p": 233,
+      "q": 144,
+      "dimension_A": 234,
+      "dimension_B": 145,
+      "gaussian_contrast": 0.9801986733067553,
+      "box_contrast": 0.9983341664682814,
+      "commutator_norm": 0.0031056200151418586,
+      "sigma": 64.39937887599697
+    },
+    {
+      "k": 12,
+      "p": 233,
+      "q": 144,
+      "dimension_A": 234,
+      "dimension_B": 145,
+      "gaussian_contrast": 0.6065306597126334,
+      "box_contrast": 0.958851077208406,
+      "commutator_norm": 0.0031056200151418586,
+      "sigma": 321.99689437998484
+    },
+    {
+      "k": 12,
+      "p": 233,
+      "q": 144,
+      "dimension_A": 234,
+      "dimension_B": 145,
+      "gaussian_contrast": 0.011108996538242306,
+      "box_contrast": 0.6649966577360363,
+      "commutator_norm": 0.0031056200151418586,
+      "sigma": 965.9906831399545
+    },
+    {
+      "k": 12,
+      "p": 233,
+      "q": 144,
+      "dimension_A": 234,
+      "dimension_B": 145,
+      "gaussian_contrast": 1.9287498479639178e-22,
+      "box_contrast": -0.1917848549326277,
+      "commutator_norm": 0.0031056200151418586,
+      "sigma": 3219.9689437998486
+    }
+  ],
+  "gap_matched_reference_cases": [
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "battery_levels": 2,
+      "gap": 0.38196601125010515,
+      "energy_width": 0.38196601125010515,
+      "max_phase_contrast": 0.5000000000000001
+    },
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "battery_levels": 3,
+      "gap": 0.38196601125010515,
+      "energy_width": 0.7639320225002103,
+      "max_phase_contrast": 0.7071067811865476
+    },
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "battery_levels": 7,
+      "gap": 0.38196601125010515,
+      "energy_width": 2.291796067500631,
+      "max_phase_contrast": 0.9238795325112867
+    },
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "battery_levels": 15,
+      "gap": 0.38196601125010515,
+      "energy_width": 5.347524157501472,
+      "max_phase_contrast": 0.9807852804032304
+    },
+    {
+      "k": 2,
+      "p": 2,
+      "q": 1,
+      "battery_levels": 31,
+      "gap": 0.38196601125010515,
+      "energy_width": 11.458980337503155,
+      "max_phase_contrast": 0.9951847266721969
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "battery_levels": 2,
+      "gap": 0.14589803375031546,
+      "energy_width": 0.14589803375031546,
+      "max_phase_contrast": 0.5000000000000001
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "battery_levels": 3,
+      "gap": 0.14589803375031546,
+      "energy_width": 0.2917960675006309,
+      "max_phase_contrast": 0.7071067811865476
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "battery_levels": 7,
+      "gap": 0.14589803375031546,
+      "energy_width": 0.8753882025018928,
+      "max_phase_contrast": 0.9238795325112867
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "battery_levels": 15,
+      "gap": 0.14589803375031546,
+      "energy_width": 2.0425724725044163,
+      "max_phase_contrast": 0.9807852804032304
+    },
+    {
+      "k": 4,
+      "p": 5,
+      "q": 3,
+      "battery_levels": 31,
+      "gap": 0.14589803375031546,
+      "energy_width": 4.376941012509464,
+      "max_phase_contrast": 0.9951847266721969
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "battery_levels": 2,
+      "gap": 0.02128623625220819,
+      "energy_width": 0.02128623625220819,
+      "max_phase_contrast": 0.5000000000000001
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "battery_levels": 3,
+      "gap": 0.02128623625220819,
+      "energy_width": 0.04257247250441638,
+      "max_phase_contrast": 0.7071067811865476
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "battery_levels": 7,
+      "gap": 0.02128623625220819,
+      "energy_width": 0.12771741751324914,
+      "max_phase_contrast": 0.9238795325112867
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "battery_levels": 15,
+      "gap": 0.02128623625220819,
+      "energy_width": 0.29800730753091464,
+      "max_phase_contrast": 0.9807852804032304
+    },
+    {
+      "k": 8,
+      "p": 34,
+      "q": 21,
+      "battery_levels": 31,
+      "gap": 0.02128623625220819,
+      "energy_width": 0.6385870875662456,
+      "max_phase_contrast": 0.9951847266721969
+    }
+  ],
+  "finite_battery_return_obstruction_samples": [
+    {
+      "levels": 3,
+      "one_gap_energy_shift": 1,
+      "trace_distance": 0.8660254037844386,
+      "universal_lower_bound": 0.5,
+      "coherent_overlap": 0.5
+    },
+    {
+      "levels": 7,
+      "one_gap_energy_shift": 1,
+      "trace_distance": 0.43388373911755784,
+      "universal_lower_bound": 0.16666666666666666,
+      "coherent_overlap": 0.9009688679024193
+    },
+    {
+      "levels": 15,
+      "one_gap_energy_shift": 1,
+      "trace_distance": 0.2079116908177595,
+      "universal_lower_bound": 0.07142857142857142,
+      "coherent_overlap": 0.9781476007338056
+    },
+    {
+      "levels": 31,
+      "one_gap_energy_shift": 1,
+      "trace_distance": 0.1011683219874311,
+      "universal_lower_bound": 0.03333333333333333,
+      "coherent_overlap": 0.9948693233918953
+    },
+    {
+      "levels": 63,
+      "one_gap_energy_shift": 1,
+      "trace_distance": 0.04984588566069772,
+      "universal_lower_bound": 0.016129032258064516,
+      "coherent_overlap": 0.9987569212189223
+    }
+  ],
+  "energy_conserving_relational_chain_comparators": [
+    {
+      "sector_dimension": 2,
+      "perfect_transfer_probability": 1.0,
+      "phase_score": 0.49999999999999994
+    },
+    {
+      "sector_dimension": 3,
+      "perfect_transfer_probability": 0.9999999999999998,
+      "phase_score": 0.7071067811865476
+    },
+    {
+      "sector_dimension": 4,
+      "perfect_transfer_probability": 1.0,
+      "phase_score": 0.8090169943749473
+    },
+    {
+      "sector_dimension": 5,
+      "perfect_transfer_probability": 1.0,
+      "phase_score": 0.8660254037844384
+    },
+    {
+      "sector_dimension": 6,
+      "perfect_transfer_probability": 0.9999999999999996,
+      "phase_score": 0.9009688679024193
+    },
+    {
+      "sector_dimension": 7,
+      "perfect_transfer_probability": 0.9999999999999996,
+      "phase_score": 0.9238795325112865
+    },
+    {
+      "sector_dimension": 8,
+      "perfect_transfer_probability": 1.0000000000000009,
+      "phase_score": 0.9396926207859081
+    },
+    {
+      "sector_dimension": 9,
+      "perfect_transfer_probability": 1.0,
+      "phase_score": 0.9510565162951532
+    },
+    {
+      "sector_dimension": 10,
+      "perfect_transfer_probability": 1.0,
+      "phase_score": 0.9594929736144971
+    }
+  ],
+  "all_assertions_passed": true
+}

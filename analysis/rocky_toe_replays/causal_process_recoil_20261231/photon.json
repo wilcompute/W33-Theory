@@ -1,0 +1,288 @@
+{
+  "surfaces": {
+    "1": {
+      "faces": 6,
+      "nonzero_faces_in_extruded_closed_n": 14
+    },
+    "2": {
+      "faces": 24,
+      "nonzero_faces_in_extruded_closed_n": 32
+    },
+    "4": {
+      "faces": 96,
+      "nonzero_faces_in_extruded_closed_n": 112
+    },
+    "6": {
+      "faces": 216,
+      "nonzero_faces_in_extruded_closed_n": 240
+    }
+  },
+  "laws": {
+    "2": {
+      "6": {
+        "zero": {
+          "log_normalized_variance": 0.14292908963051976,
+          "log_asymptotic_normalized_variance": 0.32575224216722143
+        },
+        "half": {
+          "normalized_variance": 1.8246593964224052,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "24": {
+        "zero": {
+          "log_normalized_variance": -4.765771521411862,
+          "log_asymptotic_normalized_variance": -4.765416619575225
+        },
+        "half": {
+          "normalized_variance": 6.000027874784483,
+          "probability_upper_bound": 0.3333333333333333
+        }
+      },
+      "96": {
+        "zero": {
+          "log_normalized_variance": -29.288975149904708,
+          "log_asymptotic_normalized_variance": -29.28897514990468
+        },
+        "half": {
+          "normalized_variance": 24.0,
+          "probability_upper_bound": 0.08333333333333333
+        }
+      },
+      "216": {
+        "zero": {
+          "log_normalized_variance": -71.66113308610397,
+          "log_asymptotic_normalized_variance": -71.66113308610392
+        },
+        "half": {
+          "normalized_variance": 54.0,
+          "probability_upper_bound": 0.037037037037037035
+        }
+      },
+      "600": {
+        "zero": {
+          "log_normalized_variance": -208.8253639263019,
+          "log_asymptotic_normalized_variance": -208.82536392630178
+        },
+        "half": {
+          "normalized_variance": 150.0,
+          "probability_upper_bound": 0.013333333333333334
+        }
+      },
+      "2400": {
+        "zero": {
+          "log_normalized_variance": -855.1853918514161,
+          "log_asymptotic_normalized_variance": -855.1853918514156
+        },
+        "half": {
+          "normalized_variance": 600.0,
+          "probability_upper_bound": 0.0033333333333333335
+        }
+      }
+    },
+    "6": {
+      "6": {
+        "zero": {
+          "log_normalized_variance": 1.7130184785590552,
+          "log_asymptotic_normalized_variance": 1.9345782952437995
+        },
+        "half": {
+          "normalized_variance": 5.574359451289046,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "24": {
+        "zero": {
+          "log_normalized_variance": 1.4756796240625194,
+          "log_asymptotic_normalized_variance": 1.6698875927310883
+        },
+        "half": {
+          "normalized_variance": 6.611432835290307,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "96": {
+        "zero": {
+          "log_normalized_variance": -3.5480581422008957,
+          "log_asymptotic_normalized_variance": -3.5477583006794298
+        },
+        "half": {
+          "normalized_variance": 24.000005308321196,
+          "probability_upper_bound": 0.25
+        }
+      },
+      "216": {
+        "zero": {
+          "log_normalized_variance": -13.743395180322965,
+          "log_asymptotic_normalized_variance": -13.743395175347116
+        },
+        "half": {
+          "normalized_variance": 54.0,
+          "probability_upper_bound": 0.1111111111111111
+        }
+      },
+      "600": {
+        "zero": {
+          "log_normalized_variance": -47.94275861864404,
+          "log_asymptotic_normalized_variance": -47.94275861864397
+        },
+        "half": {
+          "normalized_variance": 150.0,
+          "probability_upper_bound": 0.04
+        }
+      },
+      "2400": {
+        "zero": {
+          "log_normalized_variance": -211.65497062078455,
+          "log_asymptotic_normalized_variance": -211.65497062078427
+        },
+        "half": {
+          "normalized_variance": 600.0,
+          "probability_upper_bound": 0.01
+        }
+      }
+    },
+    "20": {
+      "6": {
+        "zero": {
+          "log_normalized_variance": 2.9741930464667803,
+          "log_asymptotic_normalized_variance": 2.330971815438421
+        },
+        "half": {
+          "normalized_variance": 19.580588895556907,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "24": {
+        "zero": {
+          "log_normalized_variance": 2.970751047181937,
+          "log_asymptotic_normalized_variance": 3.2554616735095743
+        },
+        "half": {
+          "normalized_variance": 19.513773479142184,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "96": {
+        "zero": {
+          "log_normalized_variance": 2.639618197799818,
+          "log_asymptotic_normalized_variance": 2.794538022434515
+        },
+        "half": {
+          "normalized_variance": 25.388185053843117,
+          "probability_upper_bound": 0.8333333333333334
+        }
+      },
+      "216": {
+        "zero": {
+          "log_normalized_variance": 0.5189622944905619,
+          "log_asymptotic_normalized_variance": 0.5267715516592606
+        },
+        "half": {
+          "normalized_variance": 54.00669095538935,
+          "probability_upper_bound": 0.37037037037037035
+        }
+      },
+      "600": {
+        "zero": {
+          "log_normalized_variance": -8.303407011967883,
+          "log_asymptotic_normalized_variance": -8.303406599181827
+        },
+        "half": {
+          "normalized_variance": 150.00000000005227,
+          "probability_upper_bound": 0.13333333333333333
+        }
+      },
+      "2400": {
+        "zero": {
+          "log_normalized_variance": -53.09756254293579,
+          "log_asymptotic_normalized_variance": -53.09756254293569
+        },
+        "half": {
+          "normalized_variance": 600.0,
+          "probability_upper_bound": 0.03333333333333333
+        }
+      }
+    },
+    "100": {
+      "6": {
+        "zero": {
+          "log_normalized_variance": 4.6009765958950375,
+          "log_asymptotic_normalized_variance": 2.4547552556811896
+        },
+        "half": {
+          "normalized_variance": 99.5827881763766,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "24": {
+        "zero": {
+          "log_normalized_variance": 4.600340365239816,
+          "log_asymptotic_normalized_variance": 3.750595434480649
+        },
+        "half": {
+          "normalized_variance": 99.51945642933086,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "96": {
+        "zero": {
+          "log_normalized_variance": 4.600180898721803,
+          "log_asymptotic_normalized_variance": 4.775073066318813
+        },
+        "half": {
+          "normalized_variance": 99.50361044625888,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "216": {
+        "zero": {
+          "log_normalized_variance": 4.59605155890378,
+          "log_asymptotic_normalized_variance": 4.9829754003989315
+        },
+        "half": {
+          "normalized_variance": 99.90791326617934,
+          "probability_upper_bound": 1.0
+        }
+      },
+      "600": {
+        "zero": {
+          "log_normalized_variance": 3.981837268040847,
+          "log_asymptotic_normalized_variance": 4.074937425095038
+        },
+        "half": {
+          "normalized_variance": 152.87935890846478,
+          "probability_upper_bound": 0.6666666666666666
+        }
+      },
+      "2400": {
+        "zero": {
+          "log_normalized_variance": -3.5841980121122337,
+          "log_asymptotic_normalized_variance": -3.5841864458282338
+        },
+        "half": {
+          "normalized_variance": 600.0000001606359,
+          "probability_upper_bound": 0.16666666666666666
+        }
+      }
+    }
+  },
+  "current_sector": {
+    "0.4": [
+      0.0,
+      0.16666666666666655
+    ],
+    "0.1": [
+      0.0,
+      0.012345679012345623
+    ],
+    "0.01": [
+      3.8332335417084355e-20,
+      0.00012498437695277845
+    ],
+    "0.001": [
+      2.6469779601696886e-22,
+      1.249998437424793e-06
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "random_block_checks": 400,
+  "unitarity_trace_residual": 4.447344032612196e-16,
+  "ring_power_residual": 9.992007221626409e-16,
+  "group_speed_residual": 5.392353230604385e-13,
+  "derivative_residual": 8.485980806938187e-10,
+  "cases": [
+    {
+      "t": 0.2,
+      "coherent_cone_speed": 0.4472135954999579,
+      "causal_support_speed": 1,
+      "twirled_product_shock_speed": 0.2
+    },
+    {
+      "t": 0.75,
+      "coherent_cone_speed": 0.8660254037844386,
+      "causal_support_speed": 1,
+      "twirled_product_shock_speed": null
+    }
+  ],
+  "packets": [
+    {
+      "a": 0.3,
+      "b": 0.3,
+      "steps": 100,
+      "second_moment_per_step2": 0.04466399748847872,
+      "predicted": 0.04466348230874074,
+      "outside": 0.0
+    },
+    {
+      "a": 0.3,
+      "b": 0.3,
+      "steps": 400,
+      "second_moment_per_step2": 0.044663546914505116,
+      "predicted": 0.04466348230874074,
+      "outside": 0.0
+    },
+    {
+      "a": 0.3,
+      "b": 0.7,
+      "steps": 100,
+      "second_moment_per_step2": 0.04468017414734935,
+      "predicted": 0.04466351087439395,
+      "outside": 0.0
+    },
+    {
+      "a": 0.3,
+      "b": 0.7,
+      "steps": 400,
+      "second_moment_per_step2": 0.044664568369323705,
+      "predicted": 0.04466351087439395,
+      "outside": 0.0
+    },
+    {
+      "a": 1.0471975511965976,
+      "b": 1.0471975511965976,
+      "steps": 100,
+      "second_moment_per_step2": 0.5000104704256886,
+      "predicted": 0.4999997609345505,
+      "outside": 0.0
+    },
+    {
+      "a": 1.0471975511965976,
+      "b": 1.0471975511965976,
+      "steps": 400,
+      "second_moment_per_step2": 0.5000006202308533,
+      "predicted": 0.4999997609345505,
+      "outside": 0.0
+    },
+    {
+      "a": 0.4636476090008061,
+      "b": 0.4636476090008061,
+      "steps": 100,
+      "second_moment_per_step2": 0.10557434430392693,
+      "predicted": 0.10557274391508951,
+      "outside": 0.0
+    },
+    {
+      "a": 0.4636476090008061,
+      "b": 0.4636476090008061,
+      "steps": 400,
+      "second_moment_per_step2": 0.10557289119681951,
+      "predicted": 0.10557274391508951,
+      "outside": 0.0
+    }
+  ]
+}
