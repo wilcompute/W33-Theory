@@ -1,0 +1,22 @@
+{
+  "all_symbolic_laurent_identities": true,
+  "arbitrary_lapse_tests": 36,
+  "real_space_bracket_closure_max_residual": 1.687538997430238e-14,
+  "raw_independent_gradient_max_residual": 2.1316282072803006e-14,
+  "mix_inversion_max_residual": 3.552713678800501e-15,
+  "mix_time_reversal_max_residual": 0,
+  "mixed_bracket_fd_max_residual": 5.5564441936439835e-12,
+  "previous_zero_shift_witness_before": -0.8403284671532848,
+  "previous_zero_shift_witness_correction": 0.8403284671532847,
+  "previous_zero_shift_witness_after": 0,
+  "previous_zero_shift_max_residual": 2.886579864025407e-15,
+  "next_bracket_opposite_sign_pi_values": [
+    -0.5625,
+    0.5625
+  ],
+  "normalized_constant_shift_lambda_derivative_at_zero": "1",
+  "normalized_constant_shift_lambda_derivative_at_pi": "-1",
+  "r_and_first_derivatives_at_zero": "exact zero",
+  "difference_of_pi_pair_coefficients_linear_order": "2 (formal Laurent derivative); finite-range cubic correction O(k^2)",
+  "all_assertions_passed": true
+}

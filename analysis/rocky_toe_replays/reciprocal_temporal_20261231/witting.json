@@ -1,0 +1,89 @@
+{
+  "gram_residual": 5.551115123125783e-16,
+  "minimal_blind_supports": 45,
+  "max_involution_residual": 9.992007221626409e-16,
+  "neighborhoods": 40,
+  "frame_eigenvalues": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "full_fisher": 0.26666666666666666,
+  "optimal_28_setting_fisher_min": 0.19047619047619047,
+  "optimal_28_setting_fisher_max": 0.38095238095238093,
+  "partial_trace_squared_norm_histogram": {
+    "0.0": 12,
+    "1.5": 32,
+    "6.0": 1
+  },
+  "tp_blind_minimal_support_count": 12,
+  "tp_blind_anticommutators": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "tp_blind_commutators": [
+    3.9999999999999982,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998,
+    3.999999999999998
+  ],
+  "tp_blind_baseline_max_epsilon": [
+    0.2357022603955158,
+    0.2357022603955158,
+    0.2357022603955158,
+    0.23570226039551576,
+    0.23570226039551587,
+    0.23570226039551587,
+    0.23570226039551567,
+    0.23570226039551576,
+    0.2357022603955158,
+    0.23570226039551567,
+    0.2357022603955158,
+    0.23570226039551576
+  ],
+  "tp_blind_maximum_choi_trace_distance": 0.9428090415820635,
+  "tp_affine_dimension": 11,
+  "odd_CPTP_optimal_unitary_process_fidelity": 0.4444444444444444,
+  "exact_orthogonal_pure_pair_support": 12,
+  "pure_pair_search_count": 4182,
+  "pure_pair_best_support": 12,
+  "pure_pair_example_indices": [
+    44,
+    48
+  ],
+  "orthogonal_pair_best_support": 12,
+  "orthogonal_pair_example_indices": [
+    46,
+    47
+  ]
+}

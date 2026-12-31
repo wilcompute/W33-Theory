@@ -7229,5 +7229,117 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/lapse_records_capacity_20261231/universality.py",
   "kill": "failure of the stress or integrated trace equation"
+ },
+ {
+  "id": "L1034",
+  "claim": "An explicit inversion- and time-reversal-even cubic gravity-matter momentum interaction cancels the seven-current anomaly in the leading normal-normal bracket for arbitrary lapses at scalar-quadratic order",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/gravity.py",
+  "kill": "a failure of the exact two-lapse identity or real-space witness"
+ },
+ {
+  "id": "L1035",
+  "claim": "The repaired constant-shift spatial-normal bracket fails for the supplied scalar representation: its first-order lapse momentum mismatch cannot be removed by bounded finite-range cubic curvature-momentum shift corrections starting at second order",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/gravity.py",
+  "kill": "a finite-range correction meeting all stated symbol conditions"
+ },
+ {
+  "id": "L1036",
+  "claim": "In three-dimensional massless Dirichlet harmonic boxes the normalized quiet-birth local patch map has a volume-independent nuclear error of order radius to minus two gamma for each gamma below one quarter, giving whole-world fidelity and energy convergence",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/birth.py",
+  "kill": "failure of the killed heat-kernel or fractional resolvent bound"
+ },
+ {
+  "id": "L1037",
+  "claim": "The compact coexact heat kernel is exactly an auxiliary frustrated Villain partition function; for each fixed finite Wilson coupling sufficiently broad auxiliary width makes its full variational phase gain vanish at least quadratically in small momentum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/photon.py",
+  "kill": "a failure of the uniform convergent current cluster bounds"
+ },
+ {
+  "id": "L1038",
+  "claim": "Reusing a finite conserving reference for multiple rounds creates a cumulative rather than factorized phase Gram, with history-level optimum the Perron eigenvalue of a polynomial autocorrelation in the specified interface",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/pascal.py",
+  "kill": "a failure of the cumulative charge-shift overlap or sharpness construction"
+ },
+ {
+  "id": "L1039",
+  "claim": "Two one-mode arms with a reused conserving reference need extra width of order the square root of rounds over tolerated error to retain joint coherent fidelity; neutral calibration probes can build conditional relative coherence",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/pascal.py",
+  "kill": "a failure of the finite Toeplitz upper or lower spectral bound"
+ },
+ {
+  "id": "L1040",
+  "claim": "Two supplied W33 route Grams with matched one- and two-use support weights yield different exact three-use weights 67630 and 67780 under number-eigenstate reference reuse",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/pascal.py",
+  "kill": "a different exact triangle trace or history enumeration"
+ },
+ {
+  "id": "L1041",
+  "claim": "The uniform microscopic orientation chain carries a projective two-involution symmetry per cell and therefore the generalized one-dimensional Lieb-Schultz-Mattis obstruction to a unique symmetric gapped translation-invariant vacuum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/collective.py",
+  "kill": "a failure of the local projective symmetry algebra or stated theorem hypotheses"
+ },
+ {
+  "id": "L1042",
+  "claim": "The supplied weak orientation dimer model separates nine symmetric mobile operator modes from six antisymmetric dark modes, with unequal leading relativistic squared-speed coefficients",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/collective.py",
+  "kill": "a failure of the operator Schmidt or dispersion coefficient identities"
+ },
+ {
+  "id": "L1043",
+  "claim": "The neutral crossed quartic quantum cell has compact resolvent, unique ground and explicit rigorous positive gap at least 0.30735736 times the microscopic coupling to the two thirds power",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/universality.py",
+  "kill": "a failure of the Airy comparison or Gaussian variational bound"
+ },
+ {
+  "id": "L1044",
+  "claim": "Anharmonic oscillator strength suppresses the first probe gradient coefficient relative to its bare value, and fixed dimensionless crossed-quartic cell gaps scale with inverse lattice length, so the supplied mass scale is not a continuum prediction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/universality.py",
+  "kill": "a failure of the sum rule or canonical dilation"
+ },
+ {
+  "id": "L1045",
+  "claim": "The centered Witting tomography Gram equals twice the least point-graph projector; minimum eight-setting erasures give 45 rank-four blind directions and the largest retained 28-setting Fisher minimum occurs exactly at the 40 point neighborhoods",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/witting.py",
+  "kill": "a failure of the centered frame or erased principal spectrum identities"
+ },
+ {
+  "id": "L1046",
+  "claim": "Imposing single-qutrit trace-preserving Choi causality within the odd Witting sector reduces its affine dimension to eleven and keeps exactly twelve of the forty-five eight-setting blind directions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/witting.py",
+  "kill": "a failure of the partial trace or symplectic graph count"
+ },
+ {
+  "id": "L1047",
+  "claim": "For each of the twelve odd-channel blind directions two rank-two deterministic Choi states with identical retained 32 Witting probabilities attain the optimal Choi trace distance two square root two over three",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/witting.py",
+  "kill": "a violation of positivity, trace preservation or anticommuting parity bound"
+ },
+ {
+  "id": "L1048",
+  "claim": "Every deterministic single-qutrit channel strictly supported on odd total Choi parity has entanglement fidelity to any unitary at most four ninths, with an explicit two-Kraus saturator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/witting.py",
+  "kill": "a channel exceeding the Kraus block norm bound"
+ },
+ {
+  "id": "L1049",
+  "claim": "A supplied fermionic supercharge for the neutral crossed-quartic oscillator cancels the transverse bosonic zero-point confinement, yielding arbitrarily low-energy orthogonal trial states and zero in the essential spectrum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/universality.py",
+  "kill": "a failure of the exact supercharge square or trial energy estimate"
  }
 ]

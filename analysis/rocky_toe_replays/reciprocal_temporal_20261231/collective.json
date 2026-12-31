@@ -1,0 +1,109 @@
+{
+  "microscopic_symmetry_checks": 37,
+  "ring_tests": [
+    {
+      "n": 3,
+      "twisted": false,
+      "symmetry_residual": 0.0,
+      "lowest_eigenvalues": [
+        -0.034938111804,
+        -0.034938111804,
+        -0.034938111804,
+        -0.034938111804,
+        -0.015392405215,
+        -0.015392405215
+      ]
+    },
+    {
+      "n": 4,
+      "twisted": true,
+      "symmetry_residual": 0.0,
+      "lowest_eigenvalues": [
+        -0.046797854357,
+        -0.046797854357,
+        -0.038771924789,
+        -0.038771924789,
+        -0.038771924789,
+        -0.031328486859
+      ]
+    },
+    {
+      "n": 5,
+      "twisted": false,
+      "symmetry_residual": 0.0,
+      "lowest_eigenvalues": [
+        -0.057180650359,
+        -0.057180650359,
+        -0.057180650359,
+        -0.057180650359,
+        -0.044197228366,
+        -0.044197228366
+      ]
+    },
+    {
+      "n": 6,
+      "twisted": true,
+      "symmetry_residual": 0.0,
+      "lowest_eigenvalues": [
+        -0.069484749745,
+        -0.069484749745,
+        -0.063576192151,
+        -0.063576192151,
+        -0.063576192151,
+        -0.058110437389
+      ]
+    }
+  ],
+  "operator_Schmidt_rank": 10,
+  "symmetric_excitation_count_including_vacuum": 10,
+  "antisymmetric_excitation_count": 6,
+  "light_projection_constant": "-5/1728",
+  "light_projection_XX": "-5/2304",
+  "light_projection_invariant": false,
+  "formal_Ising_critical_eta": "14/5",
+  "squared_cone_coefficients": [
+    {
+      "Delta": "7/576",
+      "h": "-5/2304",
+      "multiplicity": 1,
+      "first_squared_cone": "35/663552",
+      "relative_to_lightest": "1"
+    },
+    {
+      "Delta": "5/384",
+      "h": "-1/512",
+      "multiplicity": 2,
+      "first_squared_cone": "5/98304",
+      "relative_to_lightest": "27/28"
+    },
+    {
+      "Delta": "1/72",
+      "h": "-1/576",
+      "multiplicity": 3,
+      "first_squared_cone": "1/20736",
+      "relative_to_lightest": "32/35"
+    },
+    {
+      "Delta": "17/1152",
+      "h": "-7/4608",
+      "multiplicity": 2,
+      "first_squared_cone": "119/2654208",
+      "relative_to_lightest": "17/20"
+    },
+    {
+      "Delta": "1/64",
+      "h": "-1/768",
+      "multiplicity": 1,
+      "first_squared_cone": "1/24576",
+      "relative_to_lightest": "27/35"
+    },
+    {
+      "Delta": "1/48",
+      "h": "0",
+      "multiplicity": 6,
+      "first_squared_cone": "0",
+      "relative_to_lightest": "0"
+    }
+  ],
+  "all_assertions_passed": true
+}
