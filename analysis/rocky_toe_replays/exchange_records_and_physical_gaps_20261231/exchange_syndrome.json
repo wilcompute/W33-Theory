@@ -1,0 +1,22 @@
+{
+  "witnesses": 3456,
+  "flavor_ratio_bins": 72,
+  "each_flavor_sign_counts": [
+    24,
+    72,
+    72,
+    24
+  ],
+  "each_flavor_sign_integer_weights": [
+    48,
+    144,
+    144,
+    48
+  ],
+  "all_rows_only_matching_pair": true,
+  "ratios": [
+    "-i",
+    "+i"
+  ],
+  "minimum_mean_squared_generator_mismatch": "7/8"
+}

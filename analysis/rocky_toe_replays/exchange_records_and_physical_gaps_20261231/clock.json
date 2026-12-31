@@ -1,0 +1,370 @@
+{
+  "covariance_rate": {
+    "candidate_couplings": 27,
+    "clock_rate": "(B*I*Wp + 4*B*Up + 4*B*Vp + 2*B*X*Zp - 8*Bp*U - 8*Bp*V - 2*Bp*X*Z)/(4*B)",
+    "coefficient_solution": {
+      "Wprime": "0",
+      "Zprime": "Bprime*Z/B"
+    },
+    "universally_positive": 3,
+    "witnesses": [
+      {
+        "Bprime": -1,
+        "I": 100,
+        "Wprime": -1,
+        "X": 0,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-119/5"
+      },
+      {
+        "Bprime": -1,
+        "I": 0,
+        "Wprime": 0,
+        "X": 0,
+        "Zprime": -1,
+        "globally_positive": true,
+        "worst_rate": "6/5"
+      },
+      {
+        "Bprime": -1,
+        "I": -100,
+        "Wprime": 1,
+        "X": 0,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-119/5"
+      },
+      {
+        "Bprime": -1,
+        "I": 0,
+        "Wprime": -1,
+        "X": -100,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-244/5"
+      },
+      {
+        "Bprime": -1,
+        "I": 0,
+        "Wprime": 0,
+        "X": -100,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-244/5"
+      },
+      {
+        "Bprime": -1,
+        "I": 0,
+        "Wprime": 1,
+        "X": -100,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-244/5"
+      },
+      {
+        "Bprime": -1,
+        "I": 0,
+        "Wprime": -1,
+        "X": -100,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-494/5"
+      },
+      {
+        "Bprime": -1,
+        "I": 0,
+        "Wprime": 0,
+        "X": -100,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-494/5"
+      },
+      {
+        "Bprime": -1,
+        "I": 0,
+        "Wprime": 1,
+        "X": -100,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-494/5"
+      },
+      {
+        "Bprime": 0,
+        "I": 0,
+        "Wprime": -1,
+        "X": 100,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-49"
+      },
+      {
+        "Bprime": 0,
+        "I": 0,
+        "Wprime": 0,
+        "X": 100,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-49"
+      },
+      {
+        "Bprime": 0,
+        "I": 0,
+        "Wprime": 1,
+        "X": 100,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-49"
+      },
+      {
+        "Bprime": 0,
+        "I": 100,
+        "Wprime": -1,
+        "X": 0,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-24"
+      },
+      {
+        "Bprime": 0,
+        "I": 0,
+        "Wprime": 0,
+        "X": 0,
+        "Zprime": 0,
+        "globally_positive": true,
+        "worst_rate": "1"
+      },
+      {
+        "Bprime": 0,
+        "I": -100,
+        "Wprime": 1,
+        "X": 0,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-24"
+      },
+      {
+        "Bprime": 0,
+        "I": 0,
+        "Wprime": -1,
+        "X": -100,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-49"
+      },
+      {
+        "Bprime": 0,
+        "I": 0,
+        "Wprime": 0,
+        "X": -100,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-49"
+      },
+      {
+        "Bprime": 0,
+        "I": 0,
+        "Wprime": 1,
+        "X": -100,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-49"
+      },
+      {
+        "Bprime": 1,
+        "I": 0,
+        "Wprime": -1,
+        "X": 100,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-496/5"
+      },
+      {
+        "Bprime": 1,
+        "I": 0,
+        "Wprime": 0,
+        "X": 100,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-496/5"
+      },
+      {
+        "Bprime": 1,
+        "I": 0,
+        "Wprime": 1,
+        "X": 100,
+        "Zprime": -1,
+        "globally_positive": false,
+        "worst_rate": "-496/5"
+      },
+      {
+        "Bprime": 1,
+        "I": 0,
+        "Wprime": -1,
+        "X": 100,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-246/5"
+      },
+      {
+        "Bprime": 1,
+        "I": 0,
+        "Wprime": 0,
+        "X": 100,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-246/5"
+      },
+      {
+        "Bprime": 1,
+        "I": 0,
+        "Wprime": 1,
+        "X": 100,
+        "Zprime": 0,
+        "globally_positive": false,
+        "worst_rate": "-246/5"
+      },
+      {
+        "Bprime": 1,
+        "I": 100,
+        "Wprime": -1,
+        "X": 0,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-121/5"
+      },
+      {
+        "Bprime": 1,
+        "I": 0,
+        "Wprime": 0,
+        "X": 0,
+        "Zprime": 1,
+        "globally_positive": true,
+        "worst_rate": "4/5"
+      },
+      {
+        "Bprime": 1,
+        "I": -100,
+        "Wprime": 1,
+        "X": 0,
+        "Zprime": 1,
+        "globally_positive": false,
+        "worst_rate": "-121/5"
+      }
+    ]
+  },
+  "curvature_repair": {
+    "Einstein_slice_ambiguity": "P=0, arbitrary invariant I replaced by R^2 in explicit test",
+    "examples": [
+      {
+        "P": 0,
+        "effective_planck_factor": 1.0,
+        "rate": 1.0,
+        "scalaron_mass_squared": 0.8333333333333334,
+        "vacuum_R": 0
+      },
+      {
+        "P": 0.1,
+        "effective_planck_factor": 1.1447739868857536,
+        "rate": 1.0144773986885753,
+        "scalaron_mass_squared": 0.9209757650630398,
+        "vacuum_R": 0.4
+      },
+      {
+        "P": 0.5,
+        "effective_planck_factor": 1.4852245277701068,
+        "rate": 1.2426122638850534,
+        "scalaron_mass_squared": 1.3739343922501068,
+        "vacuum_R": 2.0
+      },
+      {
+        "P": 1.0,
+        "effective_planck_factor": 1.5886071058743076,
+        "rate": 1.5886071058743076,
+        "scalaron_mass_squared": 2.2652348570492045,
+        "vacuum_R": 4.0
+      },
+      {
+        "P": 2.0,
+        "effective_planck_factor": 1.4330729063571606,
+        "rate": 1.8661458127143213,
+        "scalaron_mass_squared": 6.157546749108875,
+        "vacuum_R": 8.0
+      }
+    ],
+    "positive_rate": "R**2*exp(-P)/10 + 1",
+    "scalaron_mass_squared": "5*exp(P)/6",
+    "trace_equation": "4*P - R"
+  },
+  "grand_canonical": {
+    "lower_bound_slack": "lam*exp(-8*P)/2",
+    "numeric_partition_checks": [
+      {
+        "P": -0.15,
+        "event_density": 2.6747315640518488,
+        "finite_sum_residual": 5.684341886080802e-14,
+        "mean_tick_density": 17.708447845679366,
+        "potential": -1.6747315640518488,
+        "variance_tick_density": 119.53115476502239
+      },
+      {
+        "P": 0,
+        "event_density": 1.0,
+        "finite_sum_residual": 0.0,
+        "mean_tick_density": 6.5,
+        "potential": 0.0,
+        "variance_tick_density": 43.0
+      },
+      {
+        "P": 0.1,
+        "event_density": 0.5239409680998252,
+        "finite_sum_residual": 2.1316282072803006e-14,
+        "mean_tick_density": 3.3683102906575617,
+        "potential": 0.47605903190017484,
+        "variance_tick_density": 22.007177600414256
+      },
+      {
+        "P": 0.25,
+        "event_density": 0.20118144092047563,
+        "finite_sum_residual": 4.440892098500626e-16,
+        "mean_tick_density": 1.2747562871411595,
+        "potential": 0.7988185590795244,
+        "variance_tick_density": 8.189878855793408
+      },
+      {
+        "P": 0.5,
+        "event_density": 0.04191921099808149,
+        "finite_sum_residual": 8.881784197001252e-16,
+        "mean_tick_density": 0.2606730854328561,
+        "potential": 0.9580807890019185,
+        "variance_tick_density": 1.6373010681520734
+      },
+      {
+        "P": 1.0,
+        "event_density": 0.0019429297894754116,
+        "finite_sum_residual": 2.220446049250313e-16,
+        "mean_tick_density": 0.011825310050803638,
+        "potential": 0.9980570702105246,
+        "variance_tick_density": 0.07229371081643188
+      }
+    ],
+    "potential": "lam*(1 - 3*exp(-6*P)/4 - exp(-8*P)/4)",
+    "rate": "lam*(9*exp(-6*P)/2 + 2*exp(-8*P))",
+    "upper_bound_slack": "3*lam*exp(-6*P)/2",
+    "variance": "lam*(27 + 16*exp(-2*P))*exp(-6*P)"
+  },
+  "whole_constraint": {
+    "compact_phase_max": 1.0,
+    "compact_phase_min": -1.0,
+    "compact_phase_sum": 2.886579864025407e-15,
+    "entropy_branches": [
+      "-sqrt(1 - 4*P)/2 - 1/2",
+      "sqrt(1 - 4*P)/2 - 1/2"
+    ],
+    "entropy_rate": [
+      "-1/sqrt(1 - 4*P)",
+      "1/sqrt(1 - 4*P)"
+    ],
+    "regular_family_symbolic_checks": 5
+  }
+}

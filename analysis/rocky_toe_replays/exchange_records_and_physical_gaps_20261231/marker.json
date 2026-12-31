@@ -1,0 +1,161 @@
+{
+  "distillation": {
+    "accepted_masks_by_weight": {
+      "0": 1,
+      "3": 35,
+      "4": 105,
+      "5": 168,
+      "6": 280,
+      "7": 435,
+      "8": 435,
+      "9": 280,
+      "10": 168,
+      "11": 105,
+      "12": 35,
+      "15": 1
+    },
+    "all_masks": 32768,
+    "bloch": [
+      0.6234898018587334,
+      0.7818314824680299,
+      0.0
+    ],
+    "contrast": 0.9937122098932425,
+    "equal_three_location_raw_channel_threshold": 0.09194510128138406,
+    "extra_depolarization_threshold": 0.2784234635048922,
+    "hybrid_fault_each_qubit_nonidentity": 49,
+    "hybrid_fault_qubit_identity": 48,
+    "hybrid_pauli_faults": 195,
+    "kickback_residual": 4.588073047822199e-16,
+    "logical_threshold": 0.14148029265616724,
+    "malignant_masks_by_weight": {
+      "3": 35,
+      "5": 168,
+      "7": 435,
+      "9": 280,
+      "11": 105,
+      "15": 1
+    },
+    "phase_exponent_candidates": [
+      {
+        "bloch": [
+          -0.22252093395631434,
+          -0.9749279121818236,
+          0.0
+        ],
+        "exponent": 1,
+        "twirled_error": 0.076637900385858
+      },
+      {
+        "bloch": [
+          -0.9009688679024191,
+          0.433883739117558,
+          0.0
+        ],
+        "exponent": 2,
+        "twirled_error": 0.028058334845816324
+      },
+      {
+        "bloch": [
+          0.6234898018587334,
+          0.7818314824680299,
+          0.0
+        ],
+        "exponent": 3,
+        "twirled_error": 0.0031438950533787535
+      }
+    ],
+    "rounds": [
+      {
+        "acceptance": 0.9538664529666948,
+        "expected_raw_inputs": 15.725471792563125,
+        "input": 0.0031438950533787535,
+        "level": 1,
+        "output": 1.0979814428354412e-06
+      },
+      {
+        "acceptance": 0.9999835304049404,
+        "expected_raw_inputs": 235.88596183471856,
+        "input": 1.0979814428354412e-06,
+        "level": 2,
+        "output": 4.6329165243352467e-17
+      },
+      {
+        "acceptance": 1.0,
+        "expected_raw_inputs": 3538.289427520778,
+        "input": 4.6329165243352467e-17,
+        "level": 3,
+        "output": 3.4804185113705434e-48
+      },
+      {
+        "acceptance": 1.0,
+        "expected_raw_inputs": 53074.34141281167,
+        "input": 3.4804185113705434e-48,
+        "level": 4,
+        "output": 1.4755789597137136e-141
+      }
+    ],
+    "triple_malignant": 35,
+    "triple_witness": [
+      1,
+      2,
+      3
+    ],
+    "twirled_phase_error": 0.0031438950533787535
+  },
+  "encoded_bell": {
+    "correctable_resource_state_cosets": 43,
+    "distinct_fault_signatures": 657,
+    "gate_counts": {
+      "C": 150,
+      "H": 28,
+      "I": 56,
+      "MX": 14,
+      "MZ": 28
+    },
+    "locations": 276,
+    "n": 14,
+    "pair_accepted": 76821,
+    "pair_accepted_not_single_site": 10372,
+    "pair_cases": 3218694,
+    "resource_qubits": 56,
+    "single_accepted": 330,
+    "single_accepted_bare_interface_errors": 0,
+    "single_accepted_not_single_site": 0,
+    "single_faults": 2544,
+    "stabilizer_min_weight": 4,
+    "triple_accepted": 15052108,
+    "triple_accepted_not_single_site": 4798011,
+    "triple_cases": 2700325328
+  },
+  "odd_transversal": {
+    "aggregate_coefficient_cases": 343,
+    "exact_angle_field": "Q(zeta_8) cannot contain zeta_7: phi(56)=24=phi(8)*phi(7)",
+    "invariant_cases": 7
+  },
+  "raw_to_encoded_bell": {
+    "correctable_resource_state_cosets": 25,
+    "distinct_fault_signatures": 283,
+    "gate_counts": {
+      "C": 72,
+      "H": 16,
+      "I": 32,
+      "MX": 8,
+      "MZ": 16
+    },
+    "locations": 144,
+    "n": 8,
+    "pair_accepted": 28880,
+    "pair_accepted_not_single_site": 3244,
+    "pair_cases": 770424,
+    "resource_qubits": 32,
+    "single_accepted": 188,
+    "single_accepted_bare_interface_errors": 10,
+    "single_accepted_not_single_site": 0,
+    "single_faults": 1248,
+    "stabilizer_min_weight": 4,
+    "triple_accepted": 3976812,
+    "triple_accepted_not_single_site": 1155038,
+    "triple_cases": 313648928
+  }
+}
