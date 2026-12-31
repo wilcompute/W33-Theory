@@ -1,0 +1,5 @@
+# Pass 13175 (Claude track)
+
+Equal family heights (13174) plus a law blind to families give the democratic mass matrix: one heavy family, two massless. Z3 lattice gauge theory with 3 matter families: relative family phase breaks spontaneously for hopping between 0.25 and 0.30 (L=6), links stay ordered; L=8 hot starts stay in domains. NEGATIVE: one small random number per sector fails for m1 and Vcb, a stepwise second try fails for md and Vcb; s13 not explained. CORRECTS 13174: SM from two heights needs two different families (all generators counted; same family leaves left-right group). SM is second lowest of 7 arrangements, left-right lowest. Couplings meet with left-right step 1e10 to 1e12 GeV, MU 2e15 to 2e16, no partners, 18 of 18 contents (3 inputs, 3 unknowns). CONFIRMS correction of 13173 by other track (452ce11cf): 6 of 36 family phases allow 27 inter-family mass meetings.
+
+Builds on Pass 13174 and on the other track's packets interacting_slices_20261231 and phase_dynamics_20261231. Scripts: toe_pass13175_{masses,steps,moving,stabil,strength,meet6}.py; data/toe_pass13175_*.json; tests/test_toe_pass13175.py.

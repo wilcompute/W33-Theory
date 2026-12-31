@@ -314,3 +314,12 @@ ax[1].set_yscale("log"); ax[1].set_ylim(.004, 200); ax[1].set_xticks(range(3)); 
 for (s, r), c in zip(O("height")["sea"].items(), ("0.7", "0.45", B, A)): ax[2].plot(range(3), [100 * (1 - r[k] / r["equal"]) for k in ("equal", "two", "one")], "o-", color=c, ms=5, label="size " + s)
 ax[2].set_xticks(range(3)); ax[2].set_xticklabels(["three equal", "two", "one"], fontsize=8); ax[2].set_ylabel("energy above equal case (%)"); ax[2].legend(frameon=False, fontsize=8)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_heights.pdf")); f.savefig(os.path.join(H, "fig_heights.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); D5 = os.path.join(H, "..", "..", "data"); O = lambda n: json.load(open(os.path.join(D5, "toe_pass13175_" + n + ".json"))); R = [json.load(open(p)) for p in glob.glob(os.path.join(D5, "toe_pass13175_moving_1.2_*_6_*.json"))]
+z = sorted((r["K"], r["family_order"], r["closed"]) for r in R if r["start"] == "cold"); ax[0].plot([q[0] for q in z], [q[1] for q in z], "o-", color=A, ms=5, label="families locked"); ax[0].plot([q[0] for q in z], [q[2] for q in z], "s--", color=B, ms=4, label="loops closed"); z = sorted((r["K"], r["family_order"]) for r in R if r["start"] == "hot"); ax[0].plot(*zip(*z), "o", color=A, mfc="none", ms=8, label="locked, hot start"); ax[0].set_xlabel("strength of hopping"); ax[0].set_ylim(-.03, 1.08); ax[0].legend(frameon=False, fontsize=7.5, loc="center left")
+q = O("masses")["equal"]; n = ["ct", "ut", "sb", "db", "etau", "us", "cb", "ub"]
+for i, k in enumerate(n): ax[1].plot([i, i], [q[k]["range"][0], q[k]["range"][2]], color="0.7", lw=6, solid_capstyle="butt"); ax[1].plot(i, q[k]["measured"], "o", color=B if k in ("ut", "etau", "cb", "db") else A, ms=5)
+ax[1].set_yscale("log"); ax[1].set_xticks(range(8)); ax[1].set_xticklabels(["c/t", "u/t", "s/b", "d/b", r"e/$\tau$", "1-2", "2-3", "1-3"], fontsize=7.5); ax[1].set_ylabel("mass ratio or mixing")
+q = O("stabil")["three"]; e0 = q[0]["energy"]["1.0"]
+for i, r in enumerate(q): ax[2].bar(i, 100 * (r["energy"]["1.0"] / e0 - 1) + .06, color=A if r["left"] == 12 else "0.65", width=.65)
+ax[2].set_xticks(range(7)); ax[2].set_xticklabels(["left-\nright", "ours"] + ["no\nweak" if r["left"] in (10, 9) else "no\nlight" for r in q[2:]], fontsize=7); ax[2].set_ylabel("energy above lowest (%)")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_heavy.pdf")); f.savefig(os.path.join(H, "fig_heavy.png"), dpi=110)

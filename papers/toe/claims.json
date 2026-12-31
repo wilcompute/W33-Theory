@@ -1443,7 +1443,7 @@
  },
  {
   "id": "I139",
-  "claim": "A height in one matter arrow leaves SU(3)xSU(2)xSU(2)xU(1) for all 27 arrows, two of one kind leave exactly SU(3)xSU(2)xU(1) in 18 of 36 pairs, and ten extra particles of each 27 become heavy",
+  "claim": "A height in one matter arrow leaves SU(3)xSU(2)xSU(2)xU(1) for all 27 arrows, two of one kind in different families leave exactly SU(3)xSU(2)xU(1) in 18 of 36 pairs, and ten extra particles of each 27 become heavy",
   "status": "theorem",
   "evidence": "analysis/toe_pass13174_rank.py",
   "kill": "an arrow that touches all three groups"
@@ -1461,5 +1461,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13174_wilson.py",
   "kill": "a lower energy with a split group"
+ },
+ {
+  "id": "I142",
+  "claim": "Equal heights and families that no force can tell apart give a mass table of equal entries, so one heavy family; the first family and the 2-3 quark mixing are not explained by one small number",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_masses.py",
+  "kill": "a refit in which all values are typical"
+ },
+ {
+  "id": "I143",
+  "claim": "The relative phase of the families breaks by itself when matter hops strongly while the link law stays closed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_moving.py",
+  "kill": "larger grids where the locked state decays"
+ },
+ {
+  "id": "I144",
+  "claim": "Two heights in different families lead to SU(3)xSU(2)xU(1) at the lowest cost after the left-right law, and with that step the strengths meet without partner particles",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_stabil.py",
+  "kill": "a size where the order changes"
  }
 ]

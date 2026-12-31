@@ -13952,7 +13952,7 @@
  },
  {
   "id": "L1994",
-  "claim": "Three matter vectors of three different kinds, as a mass needs, add up to zero only within one copy; two from one copy and one from another never do",
+  "claim": "Three matter vectors of three different kinds, as a mass needs, add up to zero only within one copy for the relative phases with most meetings (six other choices allow it, see Pass 13175); two from one copy and one from another never do",
   "status": "computed",
   "evidence": "analysis/toe_pass13173_mix.py",
   "kill": "a meeting of quark, antiquark and Higgs from different copies"
@@ -13994,7 +13994,7 @@
  },
  {
   "id": "L2000",
-  "claim": "A height in any one of the 27 matter arrows leaves SU(3)xSU(2)xSU(2) and one free charge; of 36 pairs of arrows of one kind 18 leave exactly SU(3)xSU(2)xU(1) and 18 leave SU(3) and two charges",
+  "claim": "A height in any one of the 27 matter arrows leaves SU(3)xSU(2)xSU(2) and one free charge; of 36 pairs of arrows of one kind, filled in two different families, 18 leave exactly SU(3)xSU(2)xU(1) and 18 leave SU(3) and two charges",
   "status": "theorem",
   "evidence": "analysis/toe_pass13174_rank.py",
   "kill": "an arrow that touches all three groups"
@@ -14040,5 +14040,61 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13174_frame.py",
   "kill": "a common mirror that joins two families"
+ },
+ {
+  "id": "L2007",
+  "claim": "If all three heights are equal and no force tells the families apart the mass table has nine equal entries, so one family is heavy and two are massless",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13175_masses.py",
+  "kill": "a table of equal entries with two masses"
+ },
+ {
+  "id": "L2008",
+  "claim": "With links and three families of matter moving together on a four dimensional grid the relative family phase is kept for weak hopping and broken by itself between strength 0.25 and 0.30 on six places, while more than nine of ten link loops stay closed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_moving.py",
+  "kill": "larger grids where the locked state decays above this strength"
+ },
+ {
+  "id": "L2009",
+  "claim": "The equal table with one small random number for each kind of particle fails for the first family and for the mixing of second and third quark family; a form in steps, tried second, fails for the down quark and the same mixing",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_masses.py",
+  "kill": "a refit in which all six values are typical"
+ },
+ {
+  "id": "L2010",
+  "claim": "With the equal table for charged particles the third neutrino angle is as small as measured in three to four per cent of random tables, no better than before",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_masses.py",
+  "kill": "a natural draw with a small third angle in most cases"
+ },
+ {
+  "id": "L2011",
+  "claim": "Counting all generators, two heights in one row leave SU(3)xSU(2)xU(1) only if they belong to different families; in one family they act as one height and SU(3)xSU(2)xSU(2)xU(1) stays",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13175_stabil.py",
+  "kill": "another dimension of the group left"
+ },
+ {
+  "id": "L2012",
+  "claim": "Among the seven ways to give three families one height each, the carriers of force make the left-right law lowest and SU(3)xSU(2)xU(1) second lowest at three sizes; arrangements without weak force lie higher",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_stabil.py",
+  "kill": "a size where the order changes"
+ },
+ {
+  "id": "L2013",
+  "claim": "With a left-right step and no partner particles the measured strengths meet for all 18 Higgs contents tried, the step between about 1.4 times ten to the 10 and 4 times ten to the 11 GeV and the meeting between about 2 times ten to the 15 and 2 times ten to the 16 GeV; three inputs fix three unknowns",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_strength.py",
+  "kill": "second order terms that spoil the order of the steps"
+ },
+ {
+  "id": "L2014",
+  "claim": "Of 36 relative phases of the three families three allow 45 meetings with no mass meeting among them and six allow 27 that are all mass meetings, which confirms a correction of L1994 by the parallel track",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13175_meet6.py",
+  "kill": "another count for these phases"
  }
 ]

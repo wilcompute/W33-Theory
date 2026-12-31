@@ -305,6 +305,7 @@
 | Three families? (13172) | three spare places give three E6 copies over one SU(3)^3; not shown to be families; 3+2 not preferred; partners not removed |
 | Three families? (13173) | three disjoint 27s over one SU(3)^3, told apart by a phase the forces cannot see; put in: four shared places, all seven filled; masses, neutrino mixing, partners open |
 | Our forces? (13174) | two heights in matter arrows of one kind leave the standard model group in 18 of 36 pairs; neutrinos mix because neutral pairs cross families; masses unexplained, vacuum split of 13173 withdrawn |
+| Masses? (13175) | equal treatment gives one heavy family; family phase lost by itself on a small grid; first family, Vcb, third neutrino angle open; couplings meet with a left-right step |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |
