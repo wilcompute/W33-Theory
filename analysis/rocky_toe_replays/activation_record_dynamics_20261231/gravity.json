@@ -1,0 +1,145 @@
+{
+  "auxiliary_constraint_matrix_rank_even": "2(N-1)",
+  "auxiliary_constraint_matrix_rank_odd": "2N",
+  "homogeneous_radius_shift_strain": [
+    "0",
+    "3/4",
+    "-1/4",
+    "-3/4",
+    "1/4",
+    "0"
+  ],
+  "exact_nonlinear_alternating_chord_identity": true,
+  "exact_null_tangent_along_equal_chord_family": true,
+  "cycle_jacobian": [
+    {
+      "N": 5,
+      "rank": 5,
+      "nullity": 0,
+      "dense_inverse_entries": 25,
+      "alpha": 0.23387232094715976,
+      "inverse_norm": 11.19428745628006,
+      "inverse_norm_over_N_squared": 0.4477714982512024,
+      "positive_unit_metric_kinetic_pullback_max": 125.3120716538291,
+      "kinetic_max_over_N_fourth": 0.20049931464612655
+    },
+    {
+      "N": 7,
+      "rank": 7,
+      "nullity": 0,
+      "dense_inverse_entries": 49,
+      "alpha": 0.24169159632713802,
+      "inverse_norm": 20.88991680409285,
+      "inverse_norm_over_N_squared": 0.4263248327365887,
+      "positive_unit_metric_kinetic_pullback_max": 436.3886240819208,
+      "kinetic_max_over_N_fourth": 0.18175286300788038
+    },
+    {
+      "N": 8,
+      "rank": 7,
+      "nullity": 1
+    },
+    {
+      "N": 15,
+      "rank": 15,
+      "nullity": 0,
+      "dense_inverse_entries": 225,
+      "alpha": 0.24817629990180182,
+      "inverse_norm": 92.19568005082297,
+      "inverse_norm_over_N_squared": 0.40975857800365767,
+      "positive_unit_metric_kinetic_pullback_max": 8500.043420033717,
+      "kinetic_max_over_N_fourth": 0.1679020922475796
+    },
+    {
+      "N": 16,
+      "rank": 15,
+      "nullity": 1
+    },
+    {
+      "N": 31,
+      "rank": 31,
+      "nullity": 0,
+      "dense_inverse_entries": 961,
+      "alpha": 0.24957229719349097,
+      "inverse_norm": 390.4801723556728,
+      "inverse_norm_over_N_squared": 0.4063269223264025,
+      "positive_unit_metric_kinetic_pullback_max": 152474.76500291593,
+      "kinetic_max_over_N_fourth": 0.16510156780724633
+    },
+    {
+      "N": 63,
+      "rank": 63,
+      "nullity": 0,
+      "dense_inverse_entries": 3969,
+      "alpha": 0.24989640151434148,
+      "inverse_norm": 1609.5754846187303,
+      "inverse_norm_over_N_squared": 0.40553678120905273,
+      "positive_unit_metric_kinetic_pullback_max": 2590733.240685621,
+      "kinetic_max_over_N_fourth": 0.16446008091339911
+    }
+  ],
+  "alternating_native_chord_tests": [
+    {
+      "N": 4,
+      "native_radius": 0.5553603672697958,
+      "alternating_amplitude": 0.08330405509046934,
+      "all_chord_residual": 3.3306690738754696e-16,
+      "native_metric_residual": 4.440892098500626e-16,
+      "nonneighbor_squared_chord_difference": 0.14830289949963893
+    },
+    {
+      "N": 8,
+      "native_radius": 0.5130860764885155,
+      "alternating_amplitude": 0.03187908173195134,
+      "all_chord_residual": 0,
+      "native_metric_residual": 8.881784197001252e-16,
+      "nonneighbor_squared_chord_difference": 0.12077588848251919
+    },
+    {
+      "N": 16,
+      "native_radius": 0.503227271399782,
+      "alternating_amplitude": 0.015014719182620444,
+      "all_chord_residual": 4.440892098500626e-16,
+      "native_metric_residual": 4.551914400963142e-15,
+      "nonneighbor_squared_chord_difference": 0.0775403520917215
+    }
+  ],
+  "continuum_curvature": [
+    {
+      "epsilon": 0.1,
+      "actual_curvature": 0.19504322938234805,
+      "pointwise_curvature": 0.1989755150850242,
+      "difference": -0.003932285702676147,
+      "difference_over_epsilon_cubed": -3.932285702676146
+    },
+    {
+      "epsilon": 0.05,
+      "actual_curvature": 0.10205077130812915,
+      "pointwise_curvature": 0.10256311393822455,
+      "difference": -0.0005123426300954054,
+      "difference_over_epsilon_cubed": -4.098741040763242
+    },
+    {
+      "epsilon": 0.025,
+      "actual_curvature": 0.0520622881635885,
+      "pointwise_curvature": 0.05212750338909546,
+      "difference": -0.00006521522550696074,
+      "difference_over_epsilon_cubed": -4.173774432445486
+    },
+    {
+      "epsilon": 0.0125,
+      "actual_curvature": 0.02627797918912586,
+      "pointwise_curvature": 0.026286199908903546,
+      "difference": -0.000008220719777685126,
+      "difference_over_epsilon_cubed": -4.209008526174784
+    }
+  ],
+  "exact_curvature_difference_cubic_coefficient": "-3 sqrt(2)",
+  "canonical_density_pullback_lhs": 0.19892851582096233,
+  "canonical_density_pullback_rhs": 0.19892851582096244,
+  "scalar_stress_functional_derivative": 0.22761617366949302,
+  "scalar_stress_finite_difference": 0.22761617357314187,
+  "scalar_stress_local_only": 0.27804570440768167,
+  "scalar_stress_gradient_omission_error": 0.0504295308345398,
+  "all_assertions_passed": true
+}

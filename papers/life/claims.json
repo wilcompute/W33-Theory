@@ -7691,5 +7691,103 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/orbit.json",
   "kill": "failed residual or timing check"
+ },
+ {
+  "id": "L1100",
+  "claim": "The nine-row conserving causal tick has no exact time-independent energy-preserving nearest-neighbor generator on its original system-bus-bit path, even allowing arbitrary phases and unspecified unitary rows",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/static_tick.py",
+  "kill": "a counterexample satisfying both required energy-three transfers"
+ },
+ {
+  "id": "L1101",
+  "claim": "At centered norm B and duration T the maximum phase-optimized vector error on those two transfers is at least sqrt(4(TB) squared+2)-2TB; a supplied three-body involution Hamiltonian attains the exact tick",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/static_tick.py",
+  "kill": "failed commutation/Duhamel bounds or exact transfer"
+ },
+ {
+  "id": "L1102",
+  "claim": "Fixed active-token number on a path induces exact order-preserving data permutation transport and a hard-core hopping history Hamiltonian with determinantal amplitudes, with supplied local interactions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/manycell.py",
+  "kill": "a failed encoded conservation or determinant identity"
+ },
+ {
+  "id": "L1103",
+  "claim": "Degenerate activation births and deaths admit nontrivial closed histories already from all-blank stage labels, with adjacent three-cycle permutation at fourth order and exact even phase distribution in the separate commuting control",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/manycell.py",
+  "kill": "failed cycle parity, fourth-order coefficient or born-phase distribution"
+ },
+ {
+  "id": "L1104",
+  "claim": "Actual varying six-circle radius metric includes radius-gradient squares; its ADM canonical pullback momentum and matter stress include a derivative adjoint not present in the earlier local comparator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/gravity.py",
+  "kill": "a failed variation identity or independent curvature control"
+ },
+ {
+  "id": "L1105",
+  "claim": "Alternating radii have identical seven native chord readings to a distinct homogeneous radius; finite endpoint-averaged Jacobian loses even Nyquist modes and has dense odd-cycle inverse",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/gravity.py",
+  "kill": "a differing native chord or inverse/rank failure"
+ },
+ {
+  "id": "L1106",
+  "claim": "Dependent cycle rounding and unbiased harmonic restoration produce exact integer compact flux lifts with conditional transverse sine mean and volume-uniform quadratic edge noise of order h, not a soft-mode bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/photon.py",
+  "kill": "failure of flow rounding, winding restoration or covariance estimate"
+ },
+ {
+  "id": "L1107",
+  "claim": "For open tuned Wilson slab with real geometric charge triplet and finite positive mirror-only opposite-charge pairing, the exact zero-energy Hamiltonian node remains on the physical boundary with no other exact zero",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/chiral.py",
+  "kill": "an extra zero or failure of the paired-block kernel argument"
+ },
+ {
+  "id": "L1108",
+  "claim": "The paired Wilson normal-block inverse yields low-momentum induced mass asymptotic to M to the power 2L divided by Delta and a large-pairing corner seesaw; fixed finite pairing permits the specified free refinement",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/chiral.py",
+  "kill": "a failed inverse identity or singular value asymptotic"
+ },
+ {
+  "id": "L1109",
+  "claim": "Composite reflection, pointer exchange and chirality-conditioned pointer exchange plus native contact generate su(16) in the two-monomer effective space, with menu deletion symmetry witnesses",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/processor.py",
+  "kill": "a lower modular rank or missing deletion symmetry"
+ },
+ {
+  "id": "L1110",
+  "claim": "The native orientation parent rejects 56 of 60 one-pointer Paulis but four exact logical chirality faults pass undetected and propagate across contact, so arbitrary-Pauli distance is one",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/processor.py",
+  "kill": "failed exact projected Pauli census or contact propagation"
+ },
+ {
+  "id": "L1111",
+  "claim": "Independent labeled Bell references under supplied Poisson SWAP rates reconstruct the entire exchange Laplacian at one calibrated time; resistance and earliest transport distance differ",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/records.py",
+  "kill": "a failed Bell/heat kernel or resistance inversion identity"
+ },
+ {
+  "id": "L1112",
+  "claim": "Bare weighted coherent SWAP Hamiltonian has linear Laplacian one-excitation energies and hence quadratic long-wave dispersion on ordinary symmetric finite-range lattices, while recorded swaps diffuse",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/records.py",
+  "kill": "a failed one-excitation restriction or transfer power"
+ },
+ {
+  "id": "L1113",
+  "claim": "Under local active-blank birth-hop-death transitions, reachable closed-history permutations on any connected bipartite graph are exactly A_n and on nonbipartite graphs exactly S_n",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/activation_topology.py",
+  "kill": "a violated parity argument, three-cycle generation, or odd-cycle witness"
  }
 ]

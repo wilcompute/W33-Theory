@@ -1,0 +1,165 @@
+{
+  "single_pointer_field_fourth_order_R_coefficient": "-1/576",
+  "two_ququart_lie_modular_ranks": {
+    "R": [
+      17,
+      17
+    ],
+    "R+P23": [
+      54,
+      54
+    ],
+    "R+CP": [
+      38,
+      38
+    ],
+    "P23+CP": [
+      127,
+      127
+    ],
+    "R+P23+CP": [
+      255,
+      255
+    ]
+  },
+  "universal_su16_dimension": 255,
+  "fault_census_ideal_projection": {
+    "1": {
+      "detected": 56,
+      "accepted_scalar": 0,
+      "non_scalar": 4,
+      "histogram": {
+        "detected:0": 56,
+        "logical_non_scalar:1": 4
+      },
+      "examples": [
+        {
+          "positions": [
+            0
+          ],
+          "labels": [
+            14
+          ],
+          "projection_success": "1"
+        },
+        {
+          "positions": [
+            1
+          ],
+          "labels": [
+            14
+          ],
+          "projection_success": "1"
+        },
+        {
+          "positions": [
+            2
+          ],
+          "labels": [
+            14
+          ],
+          "projection_success": "1"
+        }
+      ]
+    },
+    "2": {
+      "detected": 1272,
+      "accepted_scalar": 6,
+      "non_scalar": 72,
+      "histogram": {
+        "detected:0": 1272,
+        "logical_non_scalar:5/9": 72,
+        "scalar:1": 6
+      },
+      "examples": [
+        {
+          "positions": [
+            0,
+            1
+          ],
+          "labels": [
+            2,
+            2
+          ],
+          "projection_success": "5/9"
+        },
+        {
+          "positions": [
+            0,
+            1
+          ],
+          "labels": [
+            2,
+            11
+          ],
+          "projection_success": "5/9"
+        },
+        {
+          "positions": [
+            0,
+            1
+          ],
+          "labels": [
+            4,
+            4
+          ],
+          "projection_success": "5/9"
+        }
+      ]
+    }
+  },
+  "finite_mixer_checks": [
+    {
+      "t": 0.2,
+      "gap_over_t4": 0.003471015652167287,
+      "predicted": "1/288",
+      "leakage_gap": 15.976785843155186
+    },
+    {
+      "t": 0.4,
+      "gap_over_t4": 0.0034673846877185,
+      "predicted": "1/288",
+      "leakage_gap": 15.908534285452797
+    },
+    {
+      "t": 0.6,
+      "gap_over_t4": 0.0034612955738581373,
+      "predicted": "1/288",
+      "leakage_gap": 15.799146191835728
+    },
+    {
+      "t": 0.8,
+      "gap_over_t4": 0.0034526920957104195,
+      "predicted": "1/288",
+      "leakage_gap": 15.654335417909914
+    }
+  ],
+  "contact_fault_propagation": [
+    {
+      "fault": "chirality_U",
+      "operator_schmidt_rank": 1,
+      "local_only": false
+    },
+    {
+      "fault": "reflection_R",
+      "operator_schmidt_rank": 1,
+      "local_only": true
+    },
+    {
+      "fault": "pointer_swap12",
+      "operator_schmidt_rank": 1,
+      "local_only": false
+    },
+    {
+      "fault": "pointer_swap23",
+      "operator_schmidt_rank": 1,
+      "local_only": false
+    },
+    {
+      "fault": "conditional_swap",
+      "operator_schmidt_rank": 1,
+      "local_only": false
+    }
+  ],
+  "all_assertions_passed": true
+}
