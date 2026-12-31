@@ -1,0 +1,202 @@
+{
+  "native_actions": 48,
+  "exact_covariance_checks": 240,
+  "exact_clifford_checks": 25,
+  "translation_checks": 9,
+  "commutant_dimension": 1,
+  "transposition_square": 1,
+  "disjoint_anticommute": true,
+  "gamma_numerators": [
+    [
+      [
+        -1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        0,
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        -1
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        -1,
+        -2
+      ],
+      [
+        -1,
+        0,
+        -2,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        -1,
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        1,
+        0
+      ]
+    ]
+  ],
+  "gamma_denominators": [
+    "sqrt(3)",
+    "sqrt(3)",
+    "sqrt(3)",
+    "sqrt(6)/i",
+    "sqrt(2)/i"
+  ],
+  "physical_pair_lift": [
+    {
+      "pair_matrix_nonzeros": 108,
+      "three_particle_nonzeros": 444
+    },
+    {
+      "pair_matrix_nonzeros": 108,
+      "three_particle_nonzeros": 444
+    },
+    {
+      "pair_matrix_nonzeros": 108,
+      "three_particle_nonzeros": 444
+    },
+    {
+      "pair_matrix_nonzeros": 108,
+      "three_particle_nonzeros": 540
+    },
+    {
+      "pair_matrix_nonzeros": 72,
+      "three_particle_nonzeros": 360
+    }
+  ],
+  "real_and_skew_shape_multiplicities": [
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "native_real_pulse": [
+    {
+      "target": 4,
+      "conjugation_residual": 1.1434627378042997e-16,
+      "reverse_residual": 1.6825923505856186e-16,
+      "finite_dwell_residual": 2.4527100028410476e-16
+    },
+    {
+      "target": 5,
+      "conjugation_residual": 1.116233293740768e-16,
+      "reverse_residual": 6.373140075285335e-17,
+      "finite_dwell_residual": 1.749580602791262e-16
+    }
+  ],
+  "complex_conjugation_signs": [
+    1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "volume_element": -1
+}

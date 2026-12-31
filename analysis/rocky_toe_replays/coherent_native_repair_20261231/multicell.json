@@ -1,0 +1,466 @@
+{
+  "local": {
+    "physical_modes": 9,
+    "encoded_modes": 2,
+    "physical_dimension": 512,
+    "car_residual": 2.220446049250313e-16,
+    "charge_commutator_residual": 1.1102230246251565e-16,
+    "parity_residual": 0.0,
+    "quintic_terms": 3357,
+    "quintic_matrix_residual": 4.5351612226225774e-15,
+    "coefficient_l1": [
+      5.692339913669308,
+      5.692339913669306
+    ]
+  },
+  "chain": [
+    {
+      "cells": 4,
+      "gauss_sector_dimension": 70,
+      "gauss_hopping_checks": 480,
+      "runs": [
+        {
+          "time": 0.5,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.07007067279439744,
+          "electric_length_energy": 0.30245396296176336,
+          "normalization_error": 2.4424906541753444e-15,
+          "slater_defect_error": 2.498001805406602e-16
+        },
+        {
+          "time": 0.5,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.061569120247199995,
+          "electric_length_energy": 0.2642889468306243,
+          "normalization_error": 1.1102230246251565e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 0.5,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.03022998171081971,
+          "electric_length_energy": 0.12626560446202234,
+          "normalization_error": 4.440892098500626e-16,
+          "slater_defect_error": null
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.1240832767160099,
+          "electric_length_energy": 0.7958161262020952,
+          "normalization_error": 1.9984014443252818e-15,
+          "slater_defect_error": 3.7470027081099033e-16
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.03715150819610916,
+          "electric_length_energy": 0.21303266193171974,
+          "normalization_error": 3.2307490016592055e-14,
+          "slater_defect_error": null
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.017173635670565707,
+          "electric_length_energy": 0.07050533870785673,
+          "normalization_error": 1.1435297153639112e-14,
+          "slater_defect_error": null
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.08805679018339493,
+          "electric_length_energy": 0.6407712980671466,
+          "normalization_error": 1.0436096431476471e-14,
+          "slater_defect_error": 1.1934897514720433e-15
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.07399352546642952,
+          "electric_length_energy": 0.3430373472415474,
+          "normalization_error": 6.361577931102147e-14,
+          "slater_defect_error": null
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.024410829742500487,
+          "electric_length_energy": 0.09863802267268128,
+          "normalization_error": 1.6209256159527285e-14,
+          "slater_defect_error": null
+        }
+      ]
+    },
+    {
+      "cells": 6,
+      "gauss_sector_dimension": 924,
+      "gauss_hopping_checks": 10080,
+      "runs": [
+        {
+          "time": 0.5,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.07668231851743867,
+          "electric_length_energy": 0.5044664431152679,
+          "normalization_error": 5.551115123125783e-16,
+          "slater_defect_error": 3.885780586188048e-16
+        },
+        {
+          "time": 0.5,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.06749898338038852,
+          "electric_length_energy": 0.4410807195057186,
+          "normalization_error": 2.886579864025407e-14,
+          "slater_defect_error": null
+        },
+        {
+          "time": 0.5,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.033398996666954985,
+          "electric_length_energy": 0.2111359285931884,
+          "normalization_error": 1.7763568394002505e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.13167218808232953,
+          "electric_length_energy": 1.4036701250984034,
+          "normalization_error": 1.787459069646502e-14,
+          "slater_defect_error": 4.08006961549745e-15
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.04458912622045852,
+          "electric_length_energy": 0.4083059580701101,
+          "normalization_error": 8.215650382226158e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.01916592008259203,
+          "electric_length_energy": 0.11867692674367375,
+          "normalization_error": 4.218847493575595e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.10717498847940406,
+          "electric_length_energy": 1.6475463574196627,
+          "normalization_error": 4.063416270128073e-14,
+          "slater_defect_error": 3.469446951953614e-15
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.07722179250552051,
+          "electric_length_energy": 0.5622973228988871,
+          "normalization_error": 1.1324274851176597e-14,
+          "slater_defect_error": null
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.026330308719084216,
+          "electric_length_energy": 0.15990393942042597,
+          "normalization_error": 1.1102230246251565e-15,
+          "slater_defect_error": null
+        }
+      ]
+    },
+    {
+      "cells": 8,
+      "gauss_sector_dimension": 12870,
+      "gauss_hopping_checks": 192192,
+      "runs": [
+        {
+          "time": 0.5,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.07998814137543878,
+          "electric_length_energy": 0.7064789232645361,
+          "normalization_error": 1.84297022087776e-14,
+          "slater_defect_error": 1.5681900222830336e-15
+        },
+        {
+          "time": 0.5,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.07046391491457203,
+          "electric_length_energy": 0.6178724921609122,
+          "normalization_error": 1.7763568394002505e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 0.5,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.03498350398796474,
+          "electric_length_energy": 0.29600625270341346,
+          "normalization_error": 3.774758283725532e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.13544862504840094,
+          "electric_length_energy": 2.011492949054193,
+          "normalization_error": 2.8976820942716586e-14,
+          "slater_defect_error": 4.85722573273506e-15
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.04828231424467974,
+          "electric_length_energy": 0.6035404341057405,
+          "normalization_error": 6.217248937900877e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 1.5,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.020162040008557737,
+          "electric_length_energy": 0.16684833215530848,
+          "normalization_error": 3.3306690738754696e-15,
+          "slater_defect_error": null
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 0.0,
+          "native_pair_density": 0.11353760029951401,
+          "electric_length_energy": 2.631189906163828,
+          "normalization_error": 1.9206858326015208e-14,
+          "slater_defect_error": 4.3021142204224816e-15
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 1.0,
+          "native_pair_density": 0.07927585199990568,
+          "electric_length_energy": 0.785031169678929,
+          "normalization_error": 1.199040866595169e-14,
+          "slater_defect_error": null
+        },
+        {
+          "time": 3.0,
+          "electric_coefficient": 4.0,
+          "native_pair_density": 0.027289962132729103,
+          "electric_length_energy": 0.22117002074422043,
+          "normalization_error": 5.551115123125783e-16,
+          "slater_defect_error": null
+        }
+      ]
+    }
+  ],
+  "wilson3": {
+    "coarse_cells": 13824,
+    "physical_affine_subcells": 27648,
+    "corner_gaps": [
+      0.3,
+      2.3,
+      2.3,
+      2.3,
+      4.3,
+      4.3,
+      4.3,
+      6.3
+    ],
+    "dispersion_residual": 7.105427357601002e-15,
+    "runs": [
+      {
+        "time": 1.0,
+        "positive_charge_excess_mean_squared_radius": 1.4500401546704005,
+        "negative_charge_excess_mean_squared_radius": 1.4500401546704,
+        "bare_conduction_occupation_per_coarse_cell": 0.16843593720921646
+      },
+      {
+        "time": 2.0,
+        "positive_charge_excess_mean_squared_radius": 5.444068350776398,
+        "negative_charge_excess_mean_squared_radius": 5.444068350776398,
+        "bare_conduction_occupation_per_coarse_cell": 0.1664097383917479
+      },
+      {
+        "time": 4.0,
+        "positive_charge_excess_mean_squared_radius": 21.372684073174916,
+        "negative_charge_excess_mean_squared_radius": 21.372684073174916,
+        "bare_conduction_occupation_per_coarse_cell": 0.16542506999827486
+      },
+      {
+        "time": 6.0,
+        "positive_charge_excess_mean_squared_radius": 47.94410710628036,
+        "negative_charge_excess_mean_squared_radius": 47.94410710628036,
+        "bare_conduction_occupation_per_coarse_cell": 0.16576451371549517
+      }
+    ]
+  },
+  "averaging": [
+    {
+      "region_cells": 2,
+      "delta": 10,
+      "time": 0.2,
+      "error": 0.06957079954243005,
+      "finite_region_bound": 0.446746042705571
+    },
+    {
+      "region_cells": 2,
+      "delta": 10,
+      "time": 1.0,
+      "error": 0.072510748159037,
+      "finite_region_bound": 0.7927950614530462
+    },
+    {
+      "region_cells": 2,
+      "delta": 40,
+      "time": 0.2,
+      "error": 0.01588284734456344,
+      "finite_region_bound": 0.11168651067639275
+    },
+    {
+      "region_cells": 2,
+      "delta": 40,
+      "time": 1.0,
+      "error": 0.017427518469965132,
+      "finite_region_bound": 0.19819876536326156
+    },
+    {
+      "region_cells": 2,
+      "delta": 160,
+      "time": 0.2,
+      "error": 0.0015642696043958522,
+      "finite_region_bound": 0.027921627669098188
+    },
+    {
+      "region_cells": 2,
+      "delta": 160,
+      "time": 1.0,
+      "error": 0.004463709262467978,
+      "finite_region_bound": 0.04954969134081539
+    },
+    {
+      "region_cells": 3,
+      "delta": 10,
+      "time": 0.2,
+      "error": 0.10998352953328357,
+      "finite_region_bound": 0.850488895614423
+    },
+    {
+      "region_cells": 3,
+      "delta": 10,
+      "time": 1.0,
+      "error": 0.11080784390254365,
+      "finite_region_bound": 1.829185910131052
+    },
+    {
+      "region_cells": 3,
+      "delta": 40,
+      "time": 0.2,
+      "error": 0.02530091486193139,
+      "finite_region_bound": 0.21262222390360574
+    },
+    {
+      "region_cells": 3,
+      "delta": 40,
+      "time": 1.0,
+      "error": 0.02732255364587282,
+      "finite_region_bound": 0.457296477532763
+    },
+    {
+      "region_cells": 3,
+      "delta": 160,
+      "time": 0.2,
+      "error": 0.002532614881472868,
+      "finite_region_bound": 0.053155555975901436
+    },
+    {
+      "region_cells": 3,
+      "delta": 160,
+      "time": 1.0,
+      "error": 0.0068592694847579155,
+      "finite_region_bound": 0.11432411938319074
+    },
+    {
+      "region_cells": 4,
+      "delta": 10,
+      "time": 0.2,
+      "error": 0.15038931075426443,
+      "finite_region_bound": 1.3350341803802335
+    },
+    {
+      "region_cells": 4,
+      "delta": 10,
+      "time": 1.0,
+      "error": 0.14902662698944782,
+      "finite_region_bound": 3.2688599252839996
+    },
+    {
+      "region_cells": 4,
+      "delta": 40,
+      "time": 0.2,
+      "error": 0.03473544497011543,
+      "finite_region_bound": 0.33375854509505837
+    },
+    {
+      "region_cells": 4,
+      "delta": 40,
+      "time": 1.0,
+      "error": 0.037218100054084276,
+      "finite_region_bound": 0.8172149813209999
+    },
+    {
+      "region_cells": 4,
+      "delta": 160,
+      "time": 0.2,
+      "error": 0.003506113160334487,
+      "finite_region_bound": 0.08343963627376459
+    },
+    {
+      "region_cells": 4,
+      "delta": 160,
+      "time": 1.0,
+      "error": 0.009252068843591279,
+      "finite_region_bound": 0.20430374533024998
+    },
+    {
+      "region_cells": 5,
+      "delta": 10,
+      "time": 0.2,
+      "error": 0.1907332720449555,
+      "finite_region_bound": 1.9001239791815172
+    },
+    {
+      "region_cells": 5,
+      "delta": 10,
+      "time": 1.0,
+      "error": 0.1871949317654376,
+      "finite_region_bound": 5.111237276205422
+    },
+    {
+      "region_cells": 5,
+      "delta": 40,
+      "time": 0.2,
+      "error": 0.04416889911659526,
+      "finite_region_bound": 0.4750309947953793
+    },
+    {
+      "region_cells": 5,
+      "delta": 40,
+      "time": 1.0,
+      "error": 0.04711374559964525,
+      "finite_region_bound": 1.2778093190513555
+    },
+    {
+      "region_cells": 5,
+      "delta": 160,
+      "time": 0.2,
+      "error": 0.004479432190302229,
+      "finite_region_bound": 0.11875774869884483
+    },
+    {
+      "region_cells": 5,
+      "delta": 160,
+      "time": 1.0,
+      "error": 0.011645199910826175,
+      "finite_region_bound": 0.3194523297628389
+    }
+  ]
+}

@@ -13529,5 +13529,131 @@
   "status": "theorem",
   "evidence": "analysis/toe_pass13169_inside.py",
   "kill": "an error in the count of mirror sets"
+ },
+ {
+  "id": "L1934",
+  "claim": "Local coherent Gibbs syndrome parent has zero static sector energy and mobile source probability proportional to syndrome weight",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/forcequant.py",
+  "kill": "a parent or ground-state identity failure"
+ },
+ {
+  "id": "L1935",
+  "claim": "Native Heawood coherent source projection obeys weighted-conductance hopping and reciprocal transition probabilities",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/forcequant.py",
+  "kill": "a shift or projected matrix mismatch"
+ },
+ {
+  "id": "L1936",
+  "claim": "Diffusive Hermitian similarity of supplied Coulomb-like syndrome potential yields inverse-fourth-power scalar term not Coulomb",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/forcequant.py",
+  "kill": "a differential identity or path spectrum failure"
+ },
+ {
+  "id": "L1937",
+  "claim": "Eight-flavor BDI interacting comparator has at least eight zero-frequency Green zeros on unique gapped active ground",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/mirrorint.py",
+  "kill": "an antiunitary or resolvent counterexample"
+ },
+ {
+  "id": "L1938",
+  "claim": "True spatial quartic Majorana dynamics preserves finite active gap while Green zeros shift their localization",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/mirrorint.py",
+  "kill": "a many-body Lehmann spectrum mismatch"
+ },
+ {
+  "id": "L1939",
+  "claim": "Matched qutrit Wilson terms compress exactly to collective spin link with explicit inverse-root bundle leakage bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/photonfixed.py",
+  "kill": "a compression or leakage violation"
+ },
+ {
+  "id": "L1940",
+  "claim": "Local ferromagnetic bundle gap closes and full electric bandwidth obstructs bounded-degree bounded-strength implementation in specified scaling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/photonfixed.py",
+  "kill": "a gap or bandwidth counterexample"
+ },
+ {
+  "id": "L1941",
+  "claim": "Finite electric variance and quadratic first moment preclude dominant linear-frequency pole in the given small-momentum regime",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/photonfixed.py",
+  "kill": "a spectral moment counterexample"
+ },
+ {
+  "id": "L1942",
+  "claim": "The 350-dimensional center-neutral triality kernel survives constituent transport and third-order bound-composite hopping has stated coefficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/composite.py",
+  "kill": "a pair-projector or hopping mismatch"
+ },
+ {
+  "id": "L1943",
+  "claim": "Virtual constituent plaquette histories give positive center-flux cost of fourth order while direct composite transport is neutral",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/composite.py",
+  "kill": "a path coefficient or ED mismatch"
+ },
+ {
+  "id": "L1944",
+  "claim": "Supplied independent shear spinors with pair antisymmetry parent form commuting 1400-dimensional spinorial composite payload",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/composite.py",
+  "kill": "a tensor kernel or center mismatch"
+ },
+ {
+  "id": "L1945",
+  "claim": "Positive derivative entrainment family has common positive principal frame for future-timelike gradients and is not linearly separable",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/entrain.py",
+  "kill": "a characteristic or quartic invariant failure"
+ },
+ {
+  "id": "L1946",
+  "claim": "Occupation-controlled local resource dressing conserves sectors with volume-independent separation of sector ground minima",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/entrain.py",
+  "kill": "a sector or min-max violation"
+ },
+ {
+  "id": "L1947",
+  "claim": "Two effective fermionic modes embed into native 2,3,3,4 particle states with parity and charge-preserving projected CAR",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/multicell.py",
+  "kill": "a CAR or physical parity mismatch"
+ },
+ {
+  "id": "L1948",
+  "claim": "Stationary protected projection admits multicell Wilson chains and reciprocal pair dynamics with local averaging control",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/multicell.py",
+  "kill": "a Gauss or dynamics counterexample"
+ },
+ {
+  "id": "L1949",
+  "claim": "Native affine fermion GL(2,3) action conjugates exact Clifford shear generators according to actual centered tetrahedral edge action",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/nativeframe.py",
+  "kill": "a symbolic covariance failure"
+ },
+ {
+  "id": "L1950",
+  "claim": "Real symmetric native operators contain no shape doublet, while real skew operators contain exactly one",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/nativeframe.py",
+  "kill": "a character inner-product failure"
+ },
+ {
+  "id": "L1951",
+  "claim": "Ordered real native pair Hamiltonians synthesize both time-odd shear controls exactly on the protected register",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/nativeframe.py",
+  "kill": "a pair-lift or conjugation mismatch"
  }
 ]
