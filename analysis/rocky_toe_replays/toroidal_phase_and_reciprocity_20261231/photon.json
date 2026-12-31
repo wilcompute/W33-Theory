@@ -1,0 +1,148 @@
+[
+  {
+    "N": 2,
+    "links": 1,
+    "source_singlet_dimension": 4,
+    "neutral_singlet_dimension": 3,
+    "m_cross_bare": 0.1875,
+    "scans": [
+      {
+        "h": 0.2,
+        "crossing_mass": 0.1739729841115647,
+        "gap": 0.29140222690116885,
+        "scaled_gap": 1.457011134505844,
+        "source_energy": 0.2818295330238234,
+        "screening_probability": 0.8952760746674184,
+        "half_period": 10.78094936678465
+      },
+      {
+        "h": 0.1,
+        "crossing_mass": 0.1835432657297548,
+        "gap": 0.14254442215894453,
+        "scaled_gap": 1.4254442215894452,
+        "source_energy": 0.31586309768047954,
+        "screening_probability": 0.9687659838339528,
+        "half_period": 22.03939379744198
+      },
+      {
+        "h": 0.05,
+        "crossing_mass": 0.1864716219612705,
+        "gap": 0.0708525887256376,
+        "scaled_gap": 1.417051774512752,
+        "source_energy": 0.34252122934191787,
+        "screening_probability": 0.9936926708838689,
+        "half_period": 44.33984290616365
+      },
+      {
+        "h": 0.025,
+        "crossing_mass": 0.18724041625875118,
+        "gap": 0.03537312419075339,
+        "scaled_gap": 1.4149249676301356,
+        "source_energy": 0.3580445570323311,
+        "screening_probability": 0.9987288147619672,
+        "half_period": 88.81298232659393
+      },
+      {
+        "h": 0.0125,
+        "crossing_mass": 0.18743494791844914,
+        "gap": 0.017679894106244376,
+        "scaled_gap": 1.41439152849955,
+        "source_energy": 0.3663424670039075,
+        "screening_probability": 0.9996216140115954,
+        "half_period": 177.6929564572568
+      }
+    ],
+    "static": [
+      {
+        "m": 0.09375,
+        "potential": 0.18749999999999994
+      },
+      {
+        "m": 0.375,
+        "potential": 0.375
+      }
+    ],
+    "offdiag_perturbation": [
+      0.7071067811865476
+    ],
+    "predicted_gap_coeff": 1.4142135623730951,
+    "exact_scaled_numerators": [
+      "2"
+    ]
+  },
+  {
+    "N": 4,
+    "links": 3,
+    "source_singlet_dimension": 35,
+    "neutral_singlet_dimension": 20,
+    "m_cross_bare": 0.5625,
+    "scans": [
+      {
+        "h": 0.2,
+        "crossing_mass": 0.5251456824886103,
+        "gap": 0.020398011402299687,
+        "scaled_gap": 2.5497514252874605,
+        "source_energy": 1.0916980269212813,
+        "screening_probability": 0.8090646833628081,
+        "half_period": 154.01465327328955
+      },
+      {
+        "h": 0.1,
+        "crossing_mass": 0.5529970516337747,
+        "gap": 0.002527767311216955,
+        "scaled_gap": 2.5277673112169547,
+        "source_energy": 1.11797146021241,
+        "screening_probability": 0.9382149289713884,
+        "half_period": 1242.833009054667
+      },
+      {
+        "h": 0.05,
+        "crossing_mass": 0.5601200039525455,
+        "gap": 0.0003147289520546437,
+        "scaled_gap": 2.517831616437149,
+        "source_energy": 1.123410438638864,
+        "screening_probability": 0.985658922483669,
+        "half_period": 9981.899132826984
+      },
+      {
+        "h": 0.025,
+        "crossing_mass": 0.5619048161988556,
+        "gap": 3.9298321991010354e-05,
+        "scaled_gap": 2.5150926074246622,
+        "source_energy": 1.1246229739617386,
+        "screening_probability": 0.9964350914473128,
+        "half_period": 79942.15769081553
+      },
+      {
+        "h": 0.0125,
+        "crossing_mass": 0.5623511926969869,
+        "gap": 4.910922893675007e-06,
+        "scaled_gap": 2.514392521561603,
+        "source_energy": 1.1249082429951232,
+        "screening_probability": 0.9990665169456988,
+        "half_period": 639715.3287900301
+      }
+    ],
+    "static": [
+      {
+        "m": 0.28125,
+        "potential": 0.5625000000000013
+      },
+      {
+        "m": 1.125,
+        "potential": 1.1250000000000009
+      }
+    ],
+    "offdiag_perturbation": [
+      6.164324625290533e-17,
+      5.783812014395484e-15,
+      1.2570787221094175
+    ],
+    "predicted_gap_coeff": 2.514157444218835,
+    "exact_scaled_numerators": [
+      "0",
+      "0",
+      "32/9"
+    ]
+  }
+]

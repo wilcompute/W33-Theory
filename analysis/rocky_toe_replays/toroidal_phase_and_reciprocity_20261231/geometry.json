@@ -1,0 +1,326 @@
+{
+  "quotients": [
+    {
+      "n": 3,
+      "m": 3,
+      "twist": false,
+      "vertices": 54,
+      "frame_cover_components": {
+        "54": 24
+      },
+      "route_starts": 648,
+      "defects": 0,
+      "energy_per_site": -41.95201449877167,
+      "winding_frame": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "spectra": {
+        "scalar": {
+          "nullity": 1,
+          "gap": 1.3542486889354073
+        },
+        "vector": {
+          "nullity": 3,
+          "gap": 1.3542486889354033
+        },
+        "sign": {
+          "nullity": 1,
+          "gap": 1.3542486889354073
+        }
+      },
+      "ball_sizes_cover_base": [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          27,
+          27
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "m": 3,
+      "twist": true,
+      "vertices": 54,
+      "frame_cover_components": {
+        "108": 12
+      },
+      "route_starts": 648,
+      "defects": 0,
+      "energy_per_site": -41.95201449877167,
+      "winding_frame": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "spectra": {
+        "scalar": {
+          "nullity": 1,
+          "gap": 1.354248688935408
+        },
+        "vector": {
+          "nullity": 2,
+          "gap": 0.39444872453600865
+        },
+        "sign": {
+          "nullity": 0,
+          "gap": 0.3944487245360071,
+          "antiperiodic_uniform_exact_eigenvalue": 0.3944487245360109
+        }
+      },
+      "ball_sizes_cover_base": [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          39,
+          27
+        ],
+        [
+          54,
+          27
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "m": 5,
+      "twist": false,
+      "vertices": 160,
+      "frame_cover_components": {
+        "160": 24
+      },
+      "route_starts": 1920,
+      "defects": 0,
+      "energy_per_site": -41.95201449877167,
+      "winding_frame": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "spectra": {
+        "scalar": {
+          "nullity": 1,
+          "gap": 0.5570213526294217
+        },
+        "vector": {
+          "nullity": 3,
+          "gap": 0.5570213526294268
+        },
+        "sign": {
+          "nullity": 1,
+          "gap": 0.5570213526294217
+        }
+      },
+      "ball_sizes_cover_base": [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          78,
+          78
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "m": 5,
+      "twist": true,
+      "vertices": 160,
+      "frame_cover_components": {
+        "320": 12
+      },
+      "route_starts": 1920,
+      "defects": 0,
+      "energy_per_site": -41.95201449877167,
+      "winding_frame": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "spectra": {
+        "scalar": {
+          "nullity": 1,
+          "gap": 0.5570213526294294
+        },
+        "vector": {
+          "nullity": 2,
+          "gap": 0.14589803375030003
+        },
+        "sign": {
+          "nullity": 0,
+          "gap": 0.1458980337503108,
+          "antiperiodic_uniform_exact_eigenvalue": 0.1458980337503153
+        }
+      },
+      "ball_sizes_cover_base": [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          98,
+          78
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "m": 6,
+      "twist": false,
+      "vertices": 300,
+      "frame_cover_components": {
+        "300": 24
+      },
+      "route_starts": 3600,
+      "defects": 0,
+      "energy_per_site": -41.95201449877167,
+      "winding_frame": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "spectra": {
+        "scalar": {
+          "nullity": 1,
+          "gap": 0.39444872453600066
+        },
+        "vector": {
+          "nullity": 3,
+          "gap": 0.3944487245359871
+        },
+        "sign": {
+          "nullity": 1,
+          "gap": 0.39444872453600066
+        }
+      },
+      "ball_sizes_cover_base": [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          124,
+          124
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "m": 6,
+      "twist": true,
+      "vertices": 300,
+      "frame_cover_components": {
+        "600": 12
+      },
+      "route_starts": 3600,
+      "defects": 0,
+      "energy_per_site": -41.95201449877167,
+      "winding_frame": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "spectra": {
+        "scalar": {
+          "nullity": 1,
+          "gap": 0.39444872453600854
+        },
+        "vector": {
+          "nullity": 2,
+          "gap": 0.10177573468294454
+        },
+        "sign": {
+          "nullity": 0,
+          "gap": 0.1017757346829467,
+          "antiperiodic_uniform_exact_eigenvalue": 0.10177573468295265
+        }
+      },
+      "ball_sizes_cover_base": [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          129,
+          124
+        ]
+      ]
+    }
+  ],
+  "gauge_covariance_exact_entries": 296064,
+  "one_link_defects": {
+    "cases": 540,
+    "route_defects": {
+      "36": 540
+    },
+    "cycle_types": {
+      "[(2, 18)]": 324,
+      "[(3, 12)]": 216
+    },
+    "gap_min": 0.040447721053624264,
+    "gap_max": 0.04048227449084152,
+    "class_gaps": {
+      "2": 0.04048227449084152,
+      "3": 0.040447721053624264
+    }
+  },
+  "dense_energy_checks": 20,
+  "dense_max_residual": 1.4210854715202004e-14
+}

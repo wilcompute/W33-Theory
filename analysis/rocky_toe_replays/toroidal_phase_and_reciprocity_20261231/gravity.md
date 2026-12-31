@@ -1,0 +1,26 @@
+# Nonlinear sourced ADM: exact on-shell lattice failure and link-current target
+
+The preceding 09a37f8 (Life v0.126) provides the staggered linear ADM tensor spectrum and independent diamond cover, after eabe97f finite-divergence-penalty and 8bcb7c74 repair universality/current results. We test a nonlinear *plane-symmetric, diagonal, fixed-coordinate* 3+1 ADM comparator, not a native diamond metric. All three momentum directions are represented by symmetry: transverse generators vanish on the fixture. In units absorbing gravitational prefactors and transverse area, use periodic sites x_i, canonical metric components q=(a,b,c)>0, conjugate p=(p_a,p_b,p_c), scalar φ and π. Set A=√a,B=√b,C=√c,v=ABC. The spatial metric is A²dx²+B²dy²+C²dz². Replace ∂x by centered antisymmetric D and ∂x² by nearest-neighbor symmetric L in the exact continuum scalar-curvature expression
+R=-2[(LB)/(A²B)-(DA)(DB)/(A³B)+(LC)/(A²C)-(DA)(DC)/(A³C)+(DB)(DC)/(A²BC)].
+The nonlinear density is
+H=(Σ(q_i p_i)²−(Σq_i p_i)²/2)/v−vR+π²/(2v)+v(Dφ)²/(2a).
+At flat q the longitudinal momentum is M=−2Dp_a+πDφ. The matter coupling truly varies with the metric: e.g. at q=1, ∂ρ/∂a=−(π²+f²)/4, ∂ρ/∂b=∂ρ/∂c=(−π²+f²)/4, f=Dφ. Thus geometry feels scalar stress and scalar Hamiltonian feels geometry; no source fixed externally. The curvature derivative at flat metric is δR=−L(δb+δc).
+
+## Exact weak-closure counterexample
+For arbitrary positive constant P choose p_a=P, p_b=p_c=u_i=(ρ_i+P²/2)/(2P), where ρ=(π²+f²)/2. Then local H=0 exactly, because kinetic density is P²/2−2Pu. If π_i f_i=0 then M=0 exactly as well. This is a bona fide constraint-surface test, not a comparison to a potentially wrong off-shell structure coefficient.
+
+For gravity-gravity H-H, ultralocal kinetic contributions cancel by antisymmetry. The curvature gradient acts only on b,c; ∂K/∂p_b=∂K/∂p_c=−P is spatially constant, hence the remaining term is proportional to (LN)·M_lapse−(LM_lapse)·N=0 by symmetry of L. The matter-geometry cross terms cancel because metric differentiation of scalar density and momentum differentiation of kinetic density are both site local. Meanwhile the scalar bracket is exactly
+{H[N],H[M]}_matter = Σ_i π_i [N_i D(Mf)_i−M_i D(Nf)_i].
+For n=7, h=1, P=1, φ=(0,1,2,0,0,0,1), π=(1,0,...), the gradients are (0,1,−1/2,−1,0,1/2,0). Thus πf=0, p_b=p_c=(1/2,1/2,5/16,1/2,1/4,5/16,1/4). With lapses N=δ0,M=δ1, exact total bracket=1/2 despite every H and momentum constraint vanishing. No redefinition of the HDA structure functions alone can repair weak closure. Complex-step differentiation of the complete nonlinear density (not merely the reduced bracket formula) confirms this at n=7,9,17 with exact-zero initial constraints. Replacing the central squared gradient by positive average of adjacent edge gradients yields the same 1/2 obstruction and gravity contribution 4.44e−16. This rules out these two naive nonlinear discretizations, not every lattice, staggered discretization, Regge construction or diamond geometry. The nonlinear extension does not reuse the exact linear staggered tensor stencil; it is an independent comparator establishing a concrete target for such an extension.
+
+## Link-current repair target
+For any real skew D the matter bracket above is exactly N^T J M with
+J_ij=D_ij(π_i f_j+π_j f_i).
+The current is on oriented links, rather than the same-site product π_i f_i. Endpoint-lapse differences are explicit. For nearest-neighbor D, the link flux samples a cross-product of phase momentum and field gradient; it need not vanish when every same-site momentum vanishes. Equality tested over 128 random cases through n=27: max residual 3.55e−15. A finite HDA candidate therefore requires either link-aware geometric momentum constraints, modified matter transport, or a more general exact geometric gauge action; the scalar link rewrite alone is NOT a first-class coupled closure. A lattice derivation satisfying the ordinary pointwise Leibniz law cannot rescue it: each site idempotent e gives D(e²)=2eDe, hence (1−2e)De=0 and De=0; spanning idempotents force D=0. Shifted products or genuinely different geometry are required.
+
+For smooth periodic profiles at fixed physical length, the naive pointwise smeared HDA defect is .6911395 (17), .1876479 (33), .04849689 (65), .01231827 (129), .003103869 (257); last observed convergence order 1.999865. Continuum recovery on sampled smooth profiles does not imply exact first-class constraints at finite resolution.
+
+## Context and replay
+Primary literature: [Lang and Schander, Quantum Geometrodynamics Revived I](https://arxiv.org/abs/2305.10097) analyzes lattice corrections to classical algebra; [Bonzom and Dittrich, Dirac's discrete hypersurface deformation algebras](https://arxiv.org/abs/1304.5983) develops exact discrete algebras in constrained flat/homogeneously curved sectors. The present fixture specifically demonstrates weak nonclosure even with reciprocal metric/matter coupling and flat intrinsic geometry but nontrivial extrinsic momentum.
+
+Run OPENBLAS_NUM_THREADS=1 python gravity.py; JSON contains exact rational data and independent complete nonlinear derivatives. No native exchange derivation, dynamical diamond closure, nonlinear 2-helicity proof, or quantum anomaly cancellation established. 

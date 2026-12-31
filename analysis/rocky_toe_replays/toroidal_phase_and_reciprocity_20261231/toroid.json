@@ -1,0 +1,529 @@
+{
+  "vertices_edges_faces": [
+    14,
+    21,
+    7
+  ],
+  "star_replacement_isomorphic_to_dual": true,
+  "nonincident_pairs": 28,
+  "three_path_pairs": 84,
+  "distinct_hexagons": 28,
+  "facial_opposite_pair_histogram": {
+    "0": 7,
+    "1": 21
+  },
+  "gauge_sectors": 6561,
+  "flat_torus_sectors": 9,
+  "full_intensity_signatures": 3281,
+  "intensity_collision_sizes": {
+    "1": 1,
+    "2": 3280
+  },
+  "flat_intensity_signatures": 5,
+  "flat_nonflat_signature_overlap": 0,
+  "phase_sensitive_signatures": 6561,
+  "minimum_interferometer_count": 27,
+  "selected_pairs": [
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "exact_two_coordinate_distinguishing_witnesses": 378,
+  "flat_rotation_systems": 16,
+  "unoriented_torus_face_systems": 8,
+  "flux_flat_membership_histogram": {
+    "8": 1,
+    "0": 6496,
+    "1": 64
+  },
+  "pairwise_flat_sector_intersections": [
+    [
+      9,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      9,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      9,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      9,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      9,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      9,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      9,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      9
+    ]
+  ],
+  "minimum_phase_sensitive_interferometers": 4,
+  "four_phase_sensitive_pairs": [
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      12
+    ]
+  ],
+  "darkless_flux_sectors": 399,
+  "darkless_nonflat_flux_sectors": 392,
+  "serial_marker_state_max_offdiagonal_overlap_squared": 1.8816764231589163e-06,
+  "serial_marker_gram_eigenvalue_range": [
+    0.9732300167531921,
+    1.0315544591654267
+  ],
+  "serial_marker_optimal_equal_prior_discrimination": 0.9999801822250931,
+  "serial_marker_flat_nontrivial_overlap_squared": [
+    0.0,
+    9.559906635974796e-11
+  ],
+  "average_shortest_path_intensity_histogram": {
+    "0": 40824,
+    "3": 122472,
+    "9": 20412
+  },
+  "flat_intensity_patterns": [
+    {
+      "flux": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counts": {
+        "9": 28
+      }
+    },
+    {
+      "flux": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "counts": {
+        "3": 21,
+        "9": 7
+      }
+    },
+    {
+      "flux": [
+        0,
+        2,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "counts": {
+        "3": 21,
+        "9": 7
+      }
+    },
+    {
+      "flux": [
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "counts": {
+        "3": 21,
+        "9": 7
+      }
+    },
+    {
+      "flux": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "counts": {
+        "3": 21,
+        "9": 7
+      }
+    },
+    {
+      "flux": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "counts": {
+        "0": 7,
+        "3": 21
+      }
+    },
+    {
+      "flux": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "counts": {
+        "3": 21,
+        "9": 7
+      }
+    },
+    {
+      "flux": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "counts": {
+        "0": 7,
+        "3": 21
+      }
+    },
+    {
+      "flux": [
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2
+      ],
+      "counts": {
+        "3": 21,
+        "9": 7
+      }
+    }
+  ],
+  "square_residual": 4.448358674152993e-16,
+  "three_hop_residual": 4.444671626985276e-16,
+  "fano_incidence_state_purity_expected": 0.23809523809523808,
+  "purity_range": [
+    0.23809523809523792,
+    0.23809523809523825
+  ],
+  "sample_entropy_range_nats": [
+    1.5243097473293077,
+    1.651565660185903
+  ],
+  "short_time_max_scaled_error": {
+    "0.02": 0.0035993520705535076,
+    "0.01": 0.0008999595011012218
+  },
+  "uniform_intensity_signature_no_phase": 1,
+  "tree_chords": [
+    [
+      2,
+      8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      6,
+      12
+    ]
+  ],
+  "face_chains": [
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      -1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ]
+}
