@@ -6672,9 +6672,9 @@
  },
  {
   "id": "L954",
-  "claim": "Whether an ending of a partnership can leave a record of the message of the wave that disappears is not known; the simplest rule leaves none (L997)",
-  "status": "open",
-  "evidence": "analysis/toe_pass13154_ending.py",
+  "claim": "The simplest rule for ending a partnership leaves no record of the message of the wave that disappears (L997); a rule that hands it on exists (L1056)",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13156_grow.py",
   "kill": "a record that keeps it, or a proof that it is lost"
  },
  {
@@ -6966,7 +6966,7 @@
  },
  {
   "id": "L996",
-  "claim": "A quiet world grown from very few texts is not reached: from five texts the first block is not a piece of space-time, from thirty and sixty the first births break the constraints by several per cent, cause unknown",
+  "claim": "In the first attempt a quiet world grown from very few texts was not reached: from thirty and sixty the first births broke the constraints by several per cent; the cause was found later (L1052), long growth is still open (L1053)",
   "status": "open",
   "evidence": "analysis/toe_pass13155_whole.py",
   "kill": "a growth from few texts with constraints kept"
@@ -7341,5 +7341,68 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/reciprocal_temporal_20261231/universality.py",
   "kill": "a failure of the exact supercharge square or trial energy estimate"
+ },
+ {
+  "id": "L1050",
+  "claim": "In weak gravity, if the light of all windows of a pair is added before it is squared and every grain of matter holds the bend its own clock sees, the bend table equal to mass times direction of motion twice is a state of rest for matter at any speed, and the only one up to free gravity waves; it exists only for matter that is conserved and moves straight",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13156_moving.py",
+  "kill": "a held bend with another state of rest"
+ },
+ {
+  "id": "L1051",
+  "claim": "If each window of space-time is judged alone, the state of rest differs from Einstein's by 71, 63, 48 and 44 per cent on average for matter at 0, 0.3, 0.6 and 0.9 of the speed of light; the picture of one moment misses 0, 4, 12 and 22 per cent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13156_moving.py",
+  "kill": "an error in the two darkness sums"
+ },
+ {
+  "id": "L1052",
+  "claim": "The breaking of the constraints in small growing worlds came from moving a newborn back in time, since it is born later than its partners on a large flat family; if it waits, constraints hold to nine digits or better, also from 30 texts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13156_grow.py",
+  "kill": "a break with waiting newborns and ticks short enough"
+ },
+ {
+  "id": "L1053",
+  "claim": "Long growth from few texts is not reached: newborns nearly on the ball of a neighbour family give waves almost without inertia, whose pitch exceeds the limit of any stepwise calculation; five texts are still too few to begin",
+  "status": "open",
+  "evidence": "analysis/toe_pass13156_grow.py",
+  "kill": "a long growth from few texts"
+ },
+ {
+  "id": "L1054",
+  "claim": "If the directions left free by all partner changes of a birth receive the row of the quiet state of the finished world, spread and speed, six births leave all waves as without births: ten longest 1.09, middle 1.17, loudest 1.8 against 1.09, 1.17, 1.2 at time 0.32, where locally quiet births give 2.15, 3.84 and 2130; a second world agrees",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13156_grow.py",
+  "kill": "a world with finished lists and short ticks where a wave is left loud"
+ },
+ {
+  "id": "L1055",
+  "claim": "Two of four worlds with this birth rule failed: in one a wave had pitch times tick 2.6, above the limit 2, in the other three partner lists could not be finished",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13156_grow.py",
+  "kill": "another cause of the failures"
+ },
+ {
+  "id": "L1056",
+  "claim": "An ending that gives its left-over push to the neighbours and keeps the pair of numbers that takes part in nothing as a memory for the next newborn is reversible; witnesses entangled with 24 waves keep all 56.085823 bits to ten digits in two worlds",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13156_grow.py",
+  "kill": "a loss of shared information under this rule"
+ },
+ {
+  "id": "L1057",
+  "claim": "Heirs of ended partnerships are not quiet: single new short waves reach more than a hundred thousand times the quiet strength; a rule with quiet heirs is open",
+  "status": "open",
+  "evidence": "analysis/toe_pass13156_grow.py",
+  "kill": "a rule with both properties"
+ },
+ {
+  "id": "L1058",
+  "claim": "In round worlds with missing partnerships and all local repairs equally likely, the speed of repair goes as the missing number to a power of 0.67 to 0.93 early and -0.05 to 0.71 late, so neither two nor three places have to meet, against the guess of L999",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13156_meeting.py",
+  "kill": "larger worlds with power two or three"
  }
 ]

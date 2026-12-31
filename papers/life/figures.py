@@ -148,3 +148,9 @@ a.axhline(1, color=T1, lw=1); a.set_ylim(0.6, 1.25); a.set_xticks(range(1, 11));
 for n, c, m, l in (("11_6_own", B, "s", "quiet at own place"), ("11_6_deaf10", A, "o", "deaf to long waves"), ("12_0_whole", T1, None, "no births")):
     r = [q for q in D("toe_pass13155_whole_tidy_1_0.04_" + n)["rows"] if q["t"] < 0.45]; a.plot([q["t"] for q in r], [np.mean(q["power"][:10]) for q in r], color=c, marker=m, ms=4, lw=1.4, label=l)
 a.set_xlabel("time"); a.set_ylabel("strength of ten longest waves"); a.legend(frameon=False, loc="upper left", fontsize=8); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_memory")
+f, ax = plt.subplots(1, 2, figsize=(7.2, 2.9), sharey=True)
+for a, z in zip(ax, ((("0_1_0.01_32_6_own", B, "six births, own place", 9),), (("0_1_0.01_32_6_best", A, "six births, whole asked", 9), ("0_1_0.01_32_0_best", T1, "no births", 5)))):
+    for n, c, l, m in z:
+        q = D("toe_pass13156_grow_" + n + "_1000")["rows"][-1]; a.scatter(q["pitch"], q["power"], s=m, color=c, label=l, lw=0)
+    a.set_yscale("log"); a.set_xscale("log"); a.set_xlabel("pitch of the wave"); a.legend(frameon=False, loc="upper left", fontsize=8); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
+ax[0].set_ylim(.2, 3e4); ax[0].set_ylabel("strength (1 = Einstein)"); f.tight_layout(w_pad=2); save(f, "fig_heir")

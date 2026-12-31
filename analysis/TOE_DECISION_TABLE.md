@@ -291,7 +291,10 @@
 | Do free bodies spiral in? (13154, 13155) | yes, at Einstein's rate: .98 +- .05 of the smooth box |
 | Shared light with matter? (13155) | Einstein static weak law if each text holds its bend; strong and moving open |
 | Is information lost when partnerships end? (13155) | yes, ~.08 bit per ending in the test, short waves; no record under the simplest rule |
-| World from few texts? (13155) | fails, constraints break at first births; open |
+| World from few texts? (13155, 13156) | break fixed (newborns wait); long growth open, near-ball newborns give waves too fast for the tick |
+| Light rule for moving matter? (13156) | yes in weak gravity if windows are added before squaring |
+| Birth quiet for all waves? (13156) | yes with the row of the quiet finished world; local version open (other track: L1021, L1036) |
+| Ending without loss? (13156) | yes with an heir; quiet heirs open |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |
 | Can partnerships end? (13154) | yes, in the quantum state, one wave lost each; globally quiet start open |
 | Density ripples (13154) | P = 2/(horizon entropy per e-fold); target 9.5e8 to be counted |
