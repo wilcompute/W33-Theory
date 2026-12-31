@@ -1,0 +1,70 @@
+\section{What a closed sequence of comparisons can remember}\label{sec:fibre}
+On the regular eight-component realization of Section~\ref{sec:fulllift}, one can change all 92 internal directions locally by taking the edge readings round closed paths. A neighbour of a neighbour can detect these changes. This gives a test of whether the information should count as physical. We also ask when a measured phase can supply the derivative of a spatial action.
+
+\subsection{What can be seen from two steps away?}
+Write $z_i\in S^7$ and $g_{ij}=z_i\cdot z_j$. The map $p$ reports the 720 edge overlaps of the 600-cell. At a regular spanning realization its level surface has dimension $120\cdot7-720=120$. Common rotations account for 28. Call a vertex and its neighbours a star. We use two rank conditions. Each star spans eight dimensions, and adjacent stars share seven independent records.
+
+These ranks hold on the sufficiently small regular lifts constructed in L960. To see this, multiply the last four columns by $1/t$ and remove the nonzero row normalizations. The limiting matrix has rows $(x_i,y_{*,i})$ at the auxiliary zero of L961. The additional check \texttt{stars.py} forms 120 star matrices of size $13\times8$ and the transposes of all 720 overlap matrices of size $7\times8$. At the original rationally truncated witness it verifies by integer products a left inverse candidate of norm below 5000 and residual below $0.01$ in each case. The change to the exact zero has Frobenius norm below $5.1\,10^{-6}$ by L961 and the coordinate truncation bounds. Thus the residual stays below one. Rank persists for sufficiently small nonzero $t$. \C{L1087}
+
+Two-step measurements include the full Gram matrix of each star. Any infinitesimal motion preserving those readings must be a rotation on that star. Indeed, choose eight independent rows. Their preserved inner products determine a skew generator, and the other rows are fixed relative to that basis. The generators on adjacent stars agree on a seven-plane. A skew matrix vanishing there must be zero. Connectedness gives a single global rotation. Thus the extra measurements have rank exactly 92 on the fixed-edge surface. Locally the surface modulo rotations is a smooth 92-dimensional manifold. This does not identify its global topology. \C{L1088}
+
+\subsection{Triangle exchanges generate the missing directions}
+Allow pulses of both signs along the gradient $X_{ij}$ of $g_{ij}$ in the product sphere metric. At $i$ the velocity is $z_j-g_{ij}z_i$, with the symmetric expression at $j$. Other records stay still. For pulse duration $s$ the two rows become the normalized rows of
+\[
+ \begin{pmatrix}\cosh s&\sinh s\\ \sinh s&\cosh s\end{pmatrix}
+ \binom{z_i}{z_j}.
+\]
+In particular $\mathrm{arctanh}(g_{ij})$ increases by $2s$ during an isolated pulse. Other incident pulses generally change this reading.
+
+\begin{proposition}
+At the regular equal-edge lifts above, edge gradients and brackets of adjacent edges in triangles span the entire 840-dimensional tangent space.
+\end{proposition}
+\begin{proof}
+Suppose $v$ is perpendicular to them all. Put $w_{ij}=v_i\cdot z_j$. Perpendicularity to the gradients gives $w_{ij}=-w_{ji}$ on each edge. Differentiating the two fields and pairing with $v$ gives, up to bracket convention,
+\[
+ \langle v,[X_{ij},X_{jk}]\rangle
+ =2\left[w_{ki}+c(w_{ij}+w_{jk})\right]
+\]
+on each triangle, with common edge overlap $c=(1+\sqrt5)/4$. The three cyclic equations have eigenvalues $1+2c,1-c,1-c$ and force the three entries to vanish. Every edge lies in a triangle. Each $v_i$ is now perpendicular to its whole star, including itself by tangency. The star rank condition finishes the proof. \C{L1089}
+\end{proof}
+
+The rank persists on an open neighbourhood. By local bracket-generating controllability (Chow--Rashevskii), with reversible, individually addressable pulses and adjustable durations, every sufficiently close endpoint is reachable. In particular one can choose endpoints with identical edge readings. Their projected paths close. This is a statement of control, not a probability for spontaneous motion. \C{L1090}
+
+At lift parameters $0.1$ and $0.05$, the 3600 triangle brackets projected onto the 120-dimensional kernel had rank 120. The 1920 additional two-step pairs had rank 92 there. Four pulses of magnitude $0.02$ on an ordered triangle followed by a global minimum-norm correction closed the edge readings to within $5\,10^{-16}$ while a two-step overlap changed by $9.19\,10^{-9}$. Halving the duration reduced this to $2.30\,10^{-9}$. The numerical correction uses a global inverse, whereas the reachability proof gives no efficient synthesis algorithm. \C{L1091}
+
+\subsection{A distinction for moving-frame constraints}
+In local submersion coordinates $(g,y)$ for the 720 edges and 120 remaining variables, the momenta $p_y=0$ generate vertical motions. The resulting local cotangent reduction retains every edge and its conjugate momentum. In contrast, setting the generators of every horizontal edge exchange to zero as first-class constraints also forces their brackets to vanish. For the linear momentum functions $J_X=p\cdot X$, the canonical bracket is $\pm J_{[X,Y]}$. The proposition then forces the entire momentum to vanish. \C{L1092}
+
+Consequently a prescription that declares all these local exchanges gauge loses the metric dynamics. Declaring just the vertical motions gauge also discards the two-step information. The choice depends on what may be measured. As in Section~\ref{sec:causal-memory-embedding}, this kinematic reduction does not produce the gravitational constraint algebra.
+
+\subsection{Which local light response has an action?}
+On the fixed spherical complex multiply the phases $e^{-i\theta_{eT}}$ contributed by incident tetrahedra. Near the reference world the principal argument is the signed deficit $\delta_e$. Suppose the work form is
+\[
+ \alpha=\sum_e f_e(\ell_e,\delta_e)\,d\ell_e
+\]
+with $C^1$ responses. Assume independent lengths near the regular point and require an action, so this form is closed. Symmetry of $H_{ej}=\partial_j\delta_e$ from the spherical Schläfli identity gives
+\[
+ (\partial_2 f_e-\partial_2 f_j)H_{ej}=0\qquad(e\ne j).
+\]
+For opposite edges of a tetrahedron the mixed derivative is nonzero. Projecting the other two vertices off the hinge, their projected inner product varies with the opposite length while the projected norms stay fixed. For each opposite pair $e,j$ there are four other edges opposite $e$ that share no tetrahedron with $j$, and conversely. The incidence check in \texttt{action.py} also finds that the graph of opposite edges is connected. Thus we can independently vary the two deficits with both central lengths held fixed. The two auxiliary controls and the two lengths give a locally invertible four-variable map. The equality of partial derivatives on an open product forces a common constant $a$ throughout. \C{L1093}
+
+It follows that $f_e=a\delta_e+b_e(\ell_e)$. Requiring zero response at zero deficit for every nearby length removes $b_e$. The unit-curvature Schläfli identity now gives, up to scale and an additive constant,
+\[
+ S=\sum_e\ell_e\delta_e+2\sum_T\mathrm{Vol}(T).
+\]
+This selects the spherical Regge action within the stated local class. See \href{https://arxiv.org/abs/0907.4325}{Bahr and Dittrich} for curved simplices. Locality here is a strong assumption. The comparison instrument, spherical cells and requirement of conservative work were supplied. In particular a periodic response agreeing with the angle on this patch can differ elsewhere. \C{L1094}
+
+At the largest tested length noise, the maximum antisymmetric derivative entry was $2.3\,10^{-15}$ or smaller for the angle, $0.0324$ for the sine and $0.441$ for one minus the cosine. These tests concern a force per edge. Squaring a collective signal as an energy, as in Section~\ref{sec:heir}, is a different operation. \C{L1095}
+
+\subsection{A gate test and a growing causal graph}
+For a unit record $x$, left multiplication by the seven imaginary octonion units gives an orthonormal tangent frame $L_a x$. To rotate toward $y$, take coefficients proportional to $y\cdot L_a x$. The normalized combination of $L_a$ squares to $-I$. This implements the pair pulse above by rotating each row towards its partner with half-angle changing as $\tan(\theta'/2)=e^{-2s}\tan(\theta/2)$ for separation $\theta$. Each generator is a signed XOR permutation of the eight real amplitudes. The state-dependent rotation uses classical knowledge of the records. It is not a fixed unitary on two unknown states. \C{L1096}
+
+In a feedback test a random neighbour comparison activated a positive pulse on failure. Partners then compared candidates from the union of their neighbourhoods. A link began above overlap $0.73$ and ended below $0.70$. Each comparison updated both local event labels to one plus their previous maximum. Across three 3000-attempt trials there were 185 to 227 births and 347 to 406 endings. This gives a causal order on the simulated messages. The input schedule and thresholds were chosen. The updated graphs need not triangulate space, and no physical lapse follows from the event labels. Unlike the autonomous stage register of Section~\ref{sec:autonomous-exchange-geometry}, this simulation uses an external scheduler. \C{L1097}
+
+\subsection{Rechecking the corrected fall}
+The ten stored ratios of fall time to the smooth-box time had mean $0.8320$ before and $0.9779$ after the correction in L991, with population standard deviations $0.0793$ and $0.0451$. Fresh 800-site runs at seeds 11 and 12 reproduced the corrected times within $10^{-7}$. Halving the integration-step factor at seed 11 changed the corrected time from $16.0812$ to $16.0582$. This tests the implementation on the same floors. \C{L1098}
+
+The old two passes still left a normalized force residual of $0.000303$ at seed 11. Twenty passes gave $0.000235$. A joint least-squares removal of displacement, size and box strain reduced the reported displacement and size residual to $4.21\,10^{-12}$. Those last two runs differed in corrected time by less than $2\,10^{-7}$. On this floor the small remaining leakage does not explain the scatter. This compares with the supplied smooth box, not a new derivation of binary radiation. \C{L1099}
+
+\paragraph{Reproducibility.}
+The code, integer rank checks and run summaries are in the \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/fibre_exchange_20261230}{closed exchange directory}.

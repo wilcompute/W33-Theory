@@ -7600,5 +7600,96 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/autonomous_exchange_geometry_20261231/extra.py",
   "kill": "failure of the rational Schmidt algebra or exact continuous symmetry identity"
+ },
+ {
+  "id": "L1087",
+  "claim": "Local star and adjacent overlap ranks persist near the certified witness",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/stars.py",
+  "kill": "a failed rank enclosure"
+ },
+ {
+  "id": "L1088",
+  "claim": "Two step data resolve all 92 local fixed edge directions modulo rotations",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzx_fibre.tex",
+  "kill": "a different invisible motion"
+ },
+ {
+  "id": "L1089",
+  "claim": "Signed triangle exchanges generate the full tangent at regular equal edge lifts",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzx_fibre.tex",
+  "kill": "a surviving annihilator"
+ },
+ {
+  "id": "L1090",
+  "claim": "Closed edge paths access the local fibre under reversible controls",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzx_fibre.tex",
+  "kill": "failure of the bracket rank conditions"
+ },
+ {
+  "id": "L1091",
+  "claim": "Numerical brackets and closed loops pass the rank and memory tests",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/loop.json",
+  "kill": "a missing rank or loop response"
+ },
+ {
+  "id": "L1092",
+  "claim": "First class constraints on all edge gradient momenta kill all momentum here",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzx_fibre.tex",
+  "kill": "a nonzero admissible covector"
+ },
+ {
+  "id": "L1093",
+  "claim": "Conservative local work has a common constant slope in the signed deficit",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/action.py",
+  "kill": "missing private edge or broken connectivity"
+ },
+ {
+  "id": "L1094",
+  "claim": "Zero response at zero deficit then selects the spherical Regge action up to scale",
+  "status": "theorem",
+  "evidence": "papers/life/sections/08zzx_fibre.tex",
+  "kill": "a different smooth local force in this class"
+ },
+ {
+  "id": "L1095",
+  "claim": "Sine and intensity responses have nonzero curl in the sample",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/action.json",
+  "kill": "symmetric derivative for either control"
+ },
+ {
+  "id": "L1096",
+  "claim": "Imaginary octonion rotations implement the controlled pair pulse on known rows",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/exchange.py",
+  "kill": "wrong rotation or signed permutation"
+ },
+ {
+  "id": "L1097",
+  "claim": "Feedback trials generate and retire links with increasing causal labels",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/exchange.json",
+  "kill": "incorrect link counts"
+ },
+ {
+  "id": "L1098",
+  "claim": "Two orbital replays and a step control support the corrected fall times",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/windows_replays.json",
+  "kill": "replay discrepancy beyond tolerance"
+ },
+ {
+  "id": "L1099",
+  "claim": "Joint removal reduces force residual with little timing effect on one floor",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/fibre_exchange_20261230/orbit.json",
+  "kill": "failed residual or timing check"
  }
 ]
