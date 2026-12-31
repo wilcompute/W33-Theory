@@ -1,0 +1,716 @@
+{
+  "even_spin_singlet_counts": [
+    32,
+    80,
+    20
+  ],
+  "local_dim": 132,
+  "canonical_PH_square": -1,
+  "odd_cylinder_widths": [
+    {
+      "Ly": 1,
+      "Lz": 1,
+      "supersite_dim": "132",
+      "PH_square": -1
+    },
+    {
+      "Ly": 2,
+      "Lz": 3,
+      "supersite_dim": "5289852801024",
+      "PH_square": 1
+    },
+    {
+      "Ly": 3,
+      "Lz": 3,
+      "supersite_dim": "12166492167065567232",
+      "PH_square": -1
+    },
+    {
+      "Ly": 3,
+      "Lz": 5,
+      "supersite_dim": "64358952668588346584858590445568",
+      "PH_square": -1
+    },
+    {
+      "Ly": 5,
+      "Lz": 5,
+      "supersite_dim": "103358995545025928935004130235303072443368747336466432",
+      "PH_square": -1
+    }
+  ],
+  "full_Fock_dimension": 1048576,
+  "neutral_even_sector_dim": 2518,
+  "controls": [
+    {
+      "J": 0.002,
+      "t": 0.0,
+      "neutral_even_sector_gap": 0.0008882628488384725,
+      "ground_energy": -4.000889745319257,
+      "residual": 6.278362799678056e-10,
+      "local_charge_mean": -1.047530405197755e-24,
+      "local_charge_variance": 7.182673101025957e-24,
+      "pair_hopping_expectation": 3.404507013904898e-14,
+      "bell_fidelity": 0.9999995936247841,
+      "rigorous_global_gap_lb": 0.0005
+    },
+    {
+      "J": 0.002,
+      "t": 1e-05,
+      "neutral_even_sector_gap": 0.0008882628489956801,
+      "ground_energy": -4.000889745319505,
+      "residual": 6.501399746198511e-10,
+      "local_charge_mean": -8.220311556841951e-21,
+      "local_charge_variance": 3.115832993224007e-15,
+      "pair_hopping_expectation": -4.998091691196932e-08,
+      "bell_fidelity": 0.9999995936247836,
+      "rigorous_global_gap_lb": 0.0004
+    },
+    {
+      "J": 0.002,
+      "t": 0.001,
+      "neutral_even_sector_gap": 0.000888264129150329,
+      "ground_energy": -4.000889747818304,
+      "residual": 7.8894651415852e-10,
+      "local_charge_mean": 6.455754330891026e-19,
+      "local_charge_variance": 3.115839521217003e-11,
+      "pair_hopping_expectation": -4.998097009435102e-06,
+      "bell_fidelity": 0.9999995936176469,
+      "rigorous_global_gap_lb": null
+    },
+    {
+      "J": 0.01,
+      "t": 0.01,
+      "neutral_even_sector_gap": 0.0044288766829758686,
+      "ground_energy": -4.004466151333932,
+      "residual": 9.387499895794594e-10,
+      "local_charge_mean": -4.8621425408249845e-18,
+      "local_charge_variance": 3.1148629009477958e-09,
+      "pair_hopping_expectation": -4.996566593880931e-05,
+      "bell_fidelity": 0.9999898062366872,
+      "rigorous_global_gap_lb": null
+    },
+    {
+      "J": 0.05,
+      "t": 0.1,
+      "neutral_even_sector_gap": 0.02183652648668044,
+      "ground_energy": -4.0227893637523255,
+      "residual": 6.732064002052401e-10,
+      "local_charge_mean": 1.0562841650673497e-17,
+      "local_charge_variance": 3.1101689329949353e-07,
+      "pair_hopping_expectation": -0.0004989214474737985,
+      "bell_fidelity": 0.9997410442270183,
+      "rigorous_global_gap_lb": null
+    },
+    {
+      "J": 0.05,
+      "t": 0.5,
+      "neutral_even_sector_gap": 0.021850891569014763,
+      "ground_energy": -4.02338812041479,
+      "residual": 6.18993124748034e-10,
+      "local_charge_mean": 1.06737903936185e-16,
+      "local_charge_variance": 7.77676522567667e-06,
+      "pair_hopping_expectation": -0.002495012841120493,
+      "bell_fidelity": 0.9997417133248166,
+      "rigorous_global_gap_lb": null
+    }
+  ],
+  "pair_response_controls": [
+    {
+      "J": 0.002,
+      "t": 1e-05,
+      "flavor_charge": -9,
+      "pair_response": [
+        [
+          5.145923303242899e-05,
+          -2.6484510368365024e-14
+        ],
+        [
+          -2.6484510368365027e-14,
+          5.145923303249862e-05
+        ]
+      ],
+      "cross": -2.6484510368365024e-14
+    },
+    {
+      "J": 0.002,
+      "t": 1e-05,
+      "flavor_charge": -5,
+      "pair_response": [
+        [
+          8.332869207627105e-05,
+          -6.950874472358762e-14
+        ],
+        [
+          -6.950874472358764e-14,
+          8.332869207627042e-05
+        ]
+      ],
+      "cross": -6.950874472358762e-14
+    },
+    {
+      "J": 0.002,
+      "t": 1e-05,
+      "flavor_charge": -1,
+      "pair_response": [
+        [
+          0.006224497082363905,
+          -3.8744332601801644e-10
+        ],
+        [
+          -3.874433260180161e-10,
+          0.006224497082363868
+        ]
+      ],
+      "cross": -3.8744332601801644e-10
+    },
+    {
+      "J": 0.002,
+      "t": 1e-05,
+      "flavor_charge": 7,
+      "pair_response": [
+        [
+          8.499342363848808e-05,
+          -7.225752253697878e-14
+        ],
+        [
+          -7.225752253697878e-14,
+          8.499342363837268e-05
+        ]
+      ],
+      "cross": -7.225752253697878e-14
+    },
+    {
+      "J": 0.002,
+      "t": 1e-05,
+      "flavor_charge": 8,
+      "pair_response": [
+        [
+          9.764989420815274e-05,
+          -9.535503721467903e-14
+        ],
+        [
+          -9.535503721467904e-14,
+          9.764989420815273e-05
+        ]
+      ],
+      "cross": -9.535503721467903e-14
+    },
+    {
+      "J": 0.01,
+      "t": 0.01,
+      "flavor_charge": -9,
+      "pair_response": [
+        [
+          5.155099028432443e-05,
+          -2.6595763761831684e-11
+        ],
+        [
+          -2.6595763761831684e-11,
+          5.155099028432066e-05
+        ]
+      ],
+      "cross": -2.6595763761831684e-11
+    },
+    {
+      "J": 0.01,
+      "t": 0.01,
+      "flavor_charge": -5,
+      "pair_response": [
+        [
+          8.347710289389378e-05,
+          -7.004610913756025e-11
+        ],
+        [
+          -7.004610913756027e-11,
+          8.347710288868988e-05
+        ]
+      ],
+      "cross": -7.004610913756025e-11
+    },
+    {
+      "J": 0.01,
+      "t": 0.01,
+      "flavor_charge": -1,
+      "pair_response": [
+        [
+          0.006224428674256344,
+          -3.8743535278836253e-07
+        ],
+        [
+          -3.8743535278943434e-07,
+          0.006224428674254993
+        ]
+      ],
+      "cross": -3.8743535278836253e-07
+    },
+    {
+      "J": 0.01,
+      "t": 0.01,
+      "flavor_charge": 7,
+      "pair_response": [
+        [
+          8.491758145609467e-05,
+          -7.22058349627947e-11
+        ],
+        [
+          -7.22058349627947e-11,
+          8.491758145344513e-05
+        ]
+      ],
+      "cross": -7.22058349627947e-11
+    },
+    {
+      "J": 0.01,
+      "t": 0.01,
+      "flavor_charge": 8,
+      "pair_response": [
+        [
+          9.764989995252814e-05,
+          -9.535788946788261e-11
+        ],
+        [
+          -9.535788946788261e-11,
+          9.764989995252795e-05
+        ]
+      ],
+      "cross": -9.535788946788261e-11
+    },
+    {
+      "J": 0.05,
+      "t": 0.1,
+      "flavor_charge": -9,
+      "pair_response": [
+        [
+          5.2015964261451715e-05,
+          -2.716562936086942e-10
+        ],
+        [
+          -2.716562936086942e-10,
+          5.201596426258119e-05
+        ]
+      ],
+      "cross": -2.716562936086942e-10
+    },
+    {
+      "J": 0.05,
+      "t": 0.1,
+      "flavor_charge": -5,
+      "pair_response": [
+        [
+          8.42292137297226e-05,
+          -7.278430418967777e-10
+        ],
+        [
+          -7.278430418967776e-10,
+          8.422921373397465e-05
+        ]
+      ],
+      "cross": -7.278430418967777e-10
+    },
+    {
+      "J": 0.05,
+      "t": 0.1,
+      "flavor_charge": -1,
+      "pair_response": [
+        [
+          0.006224082057825048,
+          -3.873939698389074e-06
+        ],
+        [
+          -3.873939698389638e-06,
+          0.006224082057824781
+        ]
+      ],
+      "cross": -3.873939698389074e-06
+    },
+    {
+      "J": 0.05,
+      "t": 0.1,
+      "flavor_charge": 7,
+      "pair_response": [
+        [
+          8.453327241479779e-05,
+          -7.1954247904936e-10
+        ],
+        [
+          -7.195424790493599e-10,
+          8.453327241510124e-05
+        ]
+      ],
+      "cross": -7.1954247904936e-10
+    },
+    {
+      "J": 0.05,
+      "t": 0.1,
+      "flavor_charge": 8,
+      "pair_response": [
+        [
+          9.764993132505298e-05,
+          -9.53837014107856e-10
+        ],
+        [
+          -9.53837014107856e-10,
+          9.764993132505316e-05
+        ]
+      ],
+      "cross": -9.53837014107856e-10
+    }
+  ],
+  "single_electron_green": [
+    {
+      "J": 0.002,
+      "t": 1e-05,
+      "normal_diagonal": 1.7444379274422772e-14,
+      "normal_cross_exact": 0.0
+    },
+    {
+      "J": 0.01,
+      "t": 0.01,
+      "normal_diagonal": -1.3854542513236368e-13,
+      "normal_cross_exact": 0.0
+    },
+    {
+      "J": 0.05,
+      "t": 0.1,
+      "normal_diagonal": 8.930356454328603e-14,
+      "normal_cross_exact": 0.0
+    }
+  ],
+  "charge_variance_t_squared_ratio": 1.000002095103624,
+  "wen_plaquette": [
+    {
+      "Lx": 3,
+      "Ly": 3,
+      "stabilizer_rank": 8,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        9
+      ]
+    },
+    {
+      "Lx": 3,
+      "Ly": 4,
+      "stabilizer_rank": 11,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        12
+      ]
+    },
+    {
+      "Lx": 3,
+      "Ly": 5,
+      "stabilizer_rank": 14,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        15
+      ]
+    },
+    {
+      "Lx": 3,
+      "Ly": 6,
+      "stabilizer_rank": 17,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        18
+      ]
+    },
+    {
+      "Lx": 3,
+      "Ly": 7,
+      "stabilizer_rank": 20,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        21
+      ]
+    },
+    {
+      "Lx": 3,
+      "Ly": 8,
+      "stabilizer_rank": 23,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        24
+      ]
+    },
+    {
+      "Lx": 4,
+      "Ly": 3,
+      "stabilizer_rank": 11,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        12
+      ]
+    },
+    {
+      "Lx": 4,
+      "Ly": 4,
+      "stabilizer_rank": 14,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        8,
+        8
+      ]
+    },
+    {
+      "Lx": 4,
+      "Ly": 5,
+      "stabilizer_rank": 19,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        20
+      ]
+    },
+    {
+      "Lx": 4,
+      "Ly": 6,
+      "stabilizer_rank": 22,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        12,
+        12
+      ]
+    },
+    {
+      "Lx": 4,
+      "Ly": 7,
+      "stabilizer_rank": 27,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        28
+      ]
+    },
+    {
+      "Lx": 4,
+      "Ly": 8,
+      "stabilizer_rank": 30,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        16,
+        16
+      ]
+    },
+    {
+      "Lx": 5,
+      "Ly": 3,
+      "stabilizer_rank": 14,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        15
+      ]
+    },
+    {
+      "Lx": 5,
+      "Ly": 4,
+      "stabilizer_rank": 19,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        20
+      ]
+    },
+    {
+      "Lx": 5,
+      "Ly": 5,
+      "stabilizer_rank": 24,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        25
+      ]
+    },
+    {
+      "Lx": 5,
+      "Ly": 6,
+      "stabilizer_rank": 29,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        30
+      ]
+    },
+    {
+      "Lx": 5,
+      "Ly": 7,
+      "stabilizer_rank": 34,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        35
+      ]
+    },
+    {
+      "Lx": 5,
+      "Ly": 8,
+      "stabilizer_rank": 39,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        40
+      ]
+    },
+    {
+      "Lx": 6,
+      "Ly": 3,
+      "stabilizer_rank": 17,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        18
+      ]
+    },
+    {
+      "Lx": 6,
+      "Ly": 4,
+      "stabilizer_rank": 22,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        12,
+        12
+      ]
+    },
+    {
+      "Lx": 6,
+      "Ly": 5,
+      "stabilizer_rank": 29,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        30
+      ]
+    },
+    {
+      "Lx": 6,
+      "Ly": 6,
+      "stabilizer_rank": 34,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        18,
+        18
+      ]
+    },
+    {
+      "Lx": 6,
+      "Ly": 7,
+      "stabilizer_rank": 41,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        42
+      ]
+    },
+    {
+      "Lx": 6,
+      "Ly": 8,
+      "stabilizer_rank": 46,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        24,
+        24
+      ]
+    },
+    {
+      "Lx": 7,
+      "Ly": 3,
+      "stabilizer_rank": 20,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        21
+      ]
+    },
+    {
+      "Lx": 7,
+      "Ly": 4,
+      "stabilizer_rank": 27,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        28
+      ]
+    },
+    {
+      "Lx": 7,
+      "Ly": 5,
+      "stabilizer_rank": 34,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        35
+      ]
+    },
+    {
+      "Lx": 7,
+      "Ly": 6,
+      "stabilizer_rank": 41,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        42
+      ]
+    },
+    {
+      "Lx": 7,
+      "Ly": 7,
+      "stabilizer_rank": 48,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        49
+      ]
+    },
+    {
+      "Lx": 7,
+      "Ly": 8,
+      "stabilizer_rank": 55,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        56
+      ]
+    },
+    {
+      "Lx": 8,
+      "Ly": 3,
+      "stabilizer_rank": 23,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        24
+      ]
+    },
+    {
+      "Lx": 8,
+      "Ly": 4,
+      "stabilizer_rank": 30,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        16,
+        16
+      ]
+    },
+    {
+      "Lx": 8,
+      "Ly": 5,
+      "stabilizer_rank": 39,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        40
+      ]
+    },
+    {
+      "Lx": 8,
+      "Ly": 6,
+      "stabilizer_rank": 46,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        24,
+        24
+      ]
+    },
+    {
+      "Lx": 8,
+      "Ly": 7,
+      "stabilizer_rank": 55,
+      "ground_deg": 2,
+      "positive_relation_weights": [
+        56
+      ]
+    },
+    {
+      "Lx": 8,
+      "Ly": 8,
+      "stabilizer_rank": 62,
+      "ground_deg": 4,
+      "positive_relation_weights": [
+        32,
+        32
+      ]
+    }
+  ],
+  "scope": "full interacting two-cell pair transfer; odd-cylinder exact LSM for density and pair hopping, not full Wilson surface"
+}

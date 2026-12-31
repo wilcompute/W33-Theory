@@ -1,0 +1,200 @@
+{
+  "casimir_eigenvalues": [
+    -1.1102230246251565e-16,
+    2.999999999999999,
+    2.999999999999999,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0000000000000004,
+    3.0000000000000004
+  ],
+  "symmetry_residual": 0.0,
+  "closed_cases": [
+    {
+      "clock_populations": [
+        0,
+        0.5,
+        0.5
+      ],
+      "detector_ports": 1,
+      "closed_dimension": 34992,
+      "click": 0.75,
+      "bell_without_decoder": 0.6111111111111113,
+      "joint_bell": 0.5416666666666669,
+      "conditional_bell": 0.7222222222222224,
+      "D2_joint_bound": 0.5,
+      "margin": 0.04166666666666685
+    },
+    {
+      "clock_populations": [
+        0,
+        0.5,
+        0.5
+      ],
+      "detector_ports": 2,
+      "closed_dimension": 419904,
+      "click": 0.9375,
+      "bell_without_decoder": 0.6111111111111112,
+      "joint_bell": 0.6770833333333335,
+      "conditional_bell": 0.7222222222222224,
+      "D2_joint_bound": 0.625,
+      "margin": 0.05208333333333348
+    },
+    {
+      "clock_populations": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "detector_ports": 1,
+      "closed_dimension": 34992,
+      "click": 0.5000000000000001,
+      "bell_without_decoder": 0.611111111111111,
+      "joint_bell": 0.36111111111111116,
+      "conditional_bell": 0.7222222222222222,
+      "D2_joint_bound": 0.3333333333333334,
+      "margin": 0.027777777777777735
+    },
+    {
+      "clock_populations": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "detector_ports": 2,
+      "closed_dimension": 419904,
+      "click": 0.625,
+      "bell_without_decoder": 0.6111111111111112,
+      "joint_bell": 0.4513888888888889,
+      "conditional_bell": 0.7222222222222222,
+      "D2_joint_bound": 0.4166666666666667,
+      "margin": 0.03472222222222221
+    },
+    {
+      "clock_populations": [
+        0.6,
+        0.4,
+        0
+      ],
+      "detector_ports": 1,
+      "closed_dimension": 34992,
+      "click": 0.29999999999999993,
+      "bell_without_decoder": 0.6111111111111114,
+      "joint_bell": 0.2166666666666667,
+      "conditional_bell": 0.7222222222222225,
+      "D2_joint_bound": 0.19999999999999996,
+      "margin": 0.016666666666666746
+    },
+    {
+      "clock_populations": [
+        0.6,
+        0.4,
+        0
+      ],
+      "detector_ports": 2,
+      "closed_dimension": 419904,
+      "click": 0.375,
+      "bell_without_decoder": 0.6111111111111114,
+      "joint_bell": 0.2708333333333334,
+      "conditional_bell": 0.7222222222222224,
+      "D2_joint_bound": 0.25,
+      "margin": 0.020833333333333426
+    },
+    {
+      "clock_populations": [
+        0.3,
+        0.1,
+        0.6
+      ],
+      "detector_ports": 1,
+      "closed_dimension": 34992,
+      "click": 0.5250000000000001,
+      "bell_without_decoder": 0.6111111111111113,
+      "joint_bell": 0.379166666666667,
+      "conditional_bell": 0.7222222222222227,
+      "D2_joint_bound": 0.3500000000000001,
+      "margin": 0.029166666666666896
+    },
+    {
+      "clock_populations": [
+        0.3,
+        0.1,
+        0.6
+      ],
+      "detector_ports": 2,
+      "closed_dimension": 419904,
+      "click": 0.6562500000000002,
+      "bell_without_decoder": 0.6111111111111112,
+      "joint_bell": 0.4739583333333337,
+      "conditional_bell": 0.7222222222222225,
+      "D2_joint_bound": 0.43750000000000017,
+      "margin": 0.03645833333333354
+    }
+  ],
+  "optimal_retrieval_controls": [
+    {
+      "d": 2,
+      "pairs": 1,
+      "optimal_retrieval_fidelity": 0.9608664714021095,
+      "capture_plus_retrieval": 0.7831498535515821
+    },
+    {
+      "d": 2,
+      "pairs": 2,
+      "optimal_retrieval_fidelity": 0.9972330394406433,
+      "capture_plus_retrieval": 0.8104247795804825
+    },
+    {
+      "d": 2,
+      "pairs": 3,
+      "optimal_retrieval_fidelity": 0.9998196688464241,
+      "capture_plus_retrieval": 0.8123647516348181
+    },
+    {
+      "d": 3,
+      "pairs": 1,
+      "optimal_retrieval_fidelity": 0.9259259259259262,
+      "capture_plus_retrieval": 0.7222222222222224
+    },
+    {
+      "d": 3,
+      "pairs": 2,
+      "optimal_retrieval_fidelity": 0.9935020489013624,
+      "capture_plus_retrieval": 0.7729043144537996
+    },
+    {
+      "d": 3,
+      "pairs": 3,
+      "optimal_retrieval_fidelity": 0.9995365214874423,
+      "capture_plus_retrieval": 0.7774301688933595
+    },
+    {
+      "d": 5,
+      "pairs": 1,
+      "optimal_retrieval_fidelity": 0.878370906686304,
+      "capture_plus_retrieval": 0.668778180014728
+    },
+    {
+      "d": 5,
+      "pairs": 2,
+      "optimal_retrieval_fidelity": 0.9855755076535919,
+      "capture_plus_retrieval": 0.749181630740194
+    },
+    {
+      "d": 7,
+      "pairs": 1,
+      "optimal_retrieval_fidelity": 0.849962475603133,
+      "capture_plus_retrieval": 0.6425738975186762
+    },
+    {
+      "d": 7,
+      "pairs": 2,
+      "optimal_retrieval_fidelity": 0.9787185342015637,
+      "capture_plus_retrieval": 0.7391409414674993
+    }
+  ],
+  "idle_noise_lambda_threshold_full_qutrit": 0.9090909090909091,
+  "idle_noise_lambda_threshold_coherent": 0.36363636363636365
+}

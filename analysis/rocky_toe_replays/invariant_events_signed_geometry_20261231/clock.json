@@ -1,0 +1,102 @@
+{
+  "six_qutrit_ground_rank": 2,
+  "ground_gap": 1.4999999999999996,
+  "preparation_gap": 0.499999999999998,
+  "phase_y": 1.0,
+  "pair_coefficients": {
+    "01": 1,
+    "02": 1,
+    "03": 1,
+    "04": 1,
+    "05": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "23": 1,
+    "24": 1,
+    "25": 1,
+    "34": 1.5,
+    "35": 0.5,
+    "45": 0.5
+  },
+  "single_site_error_cases": 48,
+  "single_site_compression_residual": 5.135706690665855e-16,
+  "two_site_KL_violation": 0.3746696564286821,
+  "data_local_error_gap": 3,
+  "single_data_site_second_order": -0.2222222222222222,
+  "two_data_fields_second_order_split": 0.3333333333333333,
+  "two_data_fields_numerical_coeffs": [
+    0.33326004105906026,
+    0.33331500835387345,
+    0.3333287519592227
+  ],
+  "two_body_spectrum_tests": 100,
+  "max_spectrum_residual": 5.329070518200751e-15,
+  "positive_rail_cases": [
+    {
+      "theta": 0.1,
+      "vacuum_gap": 6.183185307179585,
+      "positive_sector_gap": 5.983185307179587,
+      "one_excitation_thermal_symmetric_probability_beta2": 4.2594314296890696e-06,
+      "gate_residual": 1.4802379678693361e-15
+    },
+    {
+      "theta": 0.35,
+      "vacuum_gap": 5.933185307179587,
+      "positive_sector_gap": 5.233185307179587,
+      "one_excitation_thermal_symmetric_probability_beta2": 7.022595794494307e-06,
+      "gate_residual": 1.6330793325129762e-15
+    },
+    {
+      "theta": 1.05,
+      "vacuum_gap": 5.233185307179586,
+      "positive_sector_gap": 3.1331853071795868,
+      "one_excitation_thermal_symmetric_probability_beta2": 2.8477419237595447e-05,
+      "gate_residual": 8.389902925415636e-16
+    },
+    {
+      "theta": 1.35,
+      "vacuum_gap": 4.933185307179586,
+      "positive_sector_gap": 2.2331853071795873,
+      "one_excitation_thermal_symmetric_probability_beta2": 5.188802618620539e-05,
+      "gate_residual": 7.345261795009242e-16
+    },
+    {
+      "theta": 1.5707963267948966,
+      "vacuum_gap": 4.712388980384689,
+      "positive_sector_gap": 1.5707963267948966,
+      "one_excitation_thermal_symmetric_probability_beta2": 8.069300568367465e-05,
+      "gate_residual": 1.8019252100089667e-15
+    }
+  ],
+  "protected_propagation": [
+    {
+      "cells": 8,
+      "layer_gaps": [
+        4.708185307179587,
+        3.1331853071795868
+      ],
+      "leakage": 2.5339783572352846e-16,
+      "chiral_residual": 9.507229853642428e-15
+    },
+    {
+      "cells": 16,
+      "layer_gaps": [
+        4.708185307179587,
+        3.1331853071795868
+      ],
+      "leakage": 2.5339783572352846e-16,
+      "chiral_residual": 9.507229853642428e-15
+    },
+    {
+      "cells": 32,
+      "layer_gaps": [
+        4.708185307179587,
+        3.1331853071795868
+      ],
+      "leakage": 2.5339783572352846e-16,
+      "chiral_residual": 9.507229853642428e-15
+    }
+  ]
+}
