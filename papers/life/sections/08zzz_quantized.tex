@@ -1,0 +1,97 @@
+\section{Can a local phase select a gravitational action?}\label{sec:quantized-fibre}
+Hold the boundary of a four-dimensional simplex still and change its interior. Suppose each internal triangle contributes work proportional to the change of its area. Allow the coefficient to be a different smooth function of area and signed turn at each triangle. Can the total work be path independent? On the patch below, the answer forces the same linear dependence on turn everywhere. The decisive information comes from leaving flat space, even when the desired law is evaluated at flat space.
+
+\subsection{One fixed boundary, five internal lengths}
+Take vertices $0,\ldots,4$ in Minkowski space with signature $(-+++)$ and insert their centroid 5. Join it to each boundary tetrahedron. The rows of the initial boundary data are
+\[
+ \begin{pmatrix}20&-25&-30&25\\-10&-15&-15&-20\\25&-25&20&25\\
+ 10&-25&15&0\\-30&-30&-25&-15\end{pmatrix}.
+\]
+Vary the five internal signed squared lengths independently. The five simplices retain their separate Minkowski metrics, with induced metrics agreeing across shared faces. A single flat embedding is no longer required.
+
+For one simplex write $G$ for its edge Gram matrix based at its first vertex, $T=\det G<0$, $B=(-{\bf1}\mid I_4)$ and $C=B^TG^{-1}B$. For the triangle $h$ opposite the pair $i,j$, let $D_h$ be its two-dimensional Gram determinant. Then $C_{ii}C_{jj}-C_{ij}^2=D_h/T$. Use positive areas and signed turns with local branches fixed away from null faces,
+\[
+ A_h=\tfrac12\sqrt{|D_h|},\quad
+ U_{ij}=dC_{ij}-\tfrac{C_{ij}}2
+ \left(\frac{dC_{ii}}{C_{ii}}+\frac{dC_{jj}}{C_{jj}}\right),\qquad
+ d\theta_h=\frac{\sqrt{-T}}{\sqrt{|D_h|}}U_{ij}.
+\]
+This fixes the relative signs of boosts and rotations. Indeed the normalized inner product $C_{ij}/\sqrt{|C_{ii}C_{jj}|}$ has differential $U_{ij}/\sqrt{|C_{ii}C_{jj}|}$. Integrating its inverse circular or hyperbolic angle with the indicated sign gives the stated differential. For the distinction between angle branches and light cone crossings see R.~Sorkin, \href{https://arxiv.org/abs/1908.10022}{Lorentzian angles}. Since $C{\bf1}=0$, summing $U_{ij}$ over unordered pairs gives zero. This proves the simplex identity $\sum_h A_h d\theta_h=0$. Set $\delta_h$ equal to a constant minus the incident turns, with internal gaps zero at the flat seed. Include exterior turns for boundary triangles in the action. \C{L1114}
+
+\begin{proposition}
+On a sufficiently small neighbourhood of this flat seed at fixed boundary, closed work
+$\alpha=\sum_{h\ {\rm internal}} f_h(A_h,\delta_h)\,dA_h$
+with smooth coefficients has $f_h=a\delta_h+b_h(A_h)$ on the attained local data, with one constant $a$. If the force vanishes at zero gap for every nearby area, only the common slope remains.
+\end{proposition}
+\begin{proof}
+Write $M_h=dA_h\wedge d\delta_h$. The simplex identity and constant boundary areas give $\sum M_h=0$. Thus $d\alpha=0$ says the ten slopes $\partial_\delta f_h$ are in the kernel of a matrix with ten columns in the ten-dimensional space of two-forms. At flatness the gap derivative has rank one and the matrix has rank four. With all fifteen lengths variable and all twenty triangles included the flat rank is nineteen. \C{L1115}
+
+Add $1/100$ to each internal squared length. At this point the fixed-boundary rank is nine. Moreover the area and gap of triangle $(0,1,5)$ together with those of each other internal triangle have joint rank four. Here is a reproducible nonvanishing test. Form each column as
+\[
+ M_h=\frac{dD_h\wedge(-\sum_{\sigma\supset h}\sqrt{-T_\sigma}\,U_{ij}^{\sigma})}{4D_h}.
+\]
+The five positive radicands in order of omitted vertex have independent square classes, checked by all 31 nonempty products. Thus after clearing rational denominators each root may independently be sent to a modular root. Modulo 10159 use $(1054,4435,3529,3515,4265)$. The leading nine by nine minor in lexicographic order is 3633 modulo this prime. For joint ranks one can drop the nonzero separate area and angle normalizations. The nine nonzero minors are recorded in \texttt{fixed.json}. This certifies lower bounds over the reals regardless of the root signs chosen for reduction. \C{L1116}
+
+All face determinants stay nonzero on the connecting segment. The replay checks signs by substituting $x/(100(1+x))$ for the offset and checking polynomial coefficients for $x\ge0$ and the endpoint separately. The minors are real analytic on a connected open tube, so their simultaneous nonvanishing holds on a dense open subset of any small ball at the seed. There all slopes agree by the kernel dimension. Their differentials belong to both spans of each independent pair of area and gap covectors, so vanish. Continuity extends both conclusions throughout the ball. Each individual area and gap pair has rank two even at the seed by direct evaluation of its two rows. Shrinking the ball gives the stated local integration in gap. \C{L1117}
+\end{proof}
+Consequently a primitive is
+\[
+ a\sum_{\text{all }h} A_h\delta_h+\sum_{\text{internal }h} B_h(A_h),
+ \qquad B'_h=b_h.
+\]
+This is a conditional selection of the Regge term. The assumptions exclude forces depending on neighbouring turns or simplex volumes. No microscopic argument here fixes the overall coupling, the zero-gap condition, or the map from exchange histories to Lorentzian lengths.
+
+\paragraph{A matter check.}
+Integrate the Minkowski gradient pairing of piecewise affine scalar fields. Write $J_0$ for the coarse stiffness extended by a zero row and column and $w$ for the barycentric coordinates of the inserted point. The deviation from the affine extension is the central hat function times $b^T\phi$ with $b=(-w,1)$. Its gradient integrates to zero by the boundary trace, so $J=J_0+J_{55}bb^T$. For relative weights $(1,1,1,1,1)$, $(2,1,1,1,1)$ and $(1,2,3,4,5)$ the pivots are $871475/288$, $7185/2$ and $7164635/2304$. Eliminating the central field restores precisely the same boundary form despite the different interior costs. This tests flat subdivision, leaving backreaction open. \C{L1118}
+
+\subsection{A clock invisible to the spatial edges}
+Return to the fixed-edge 600-cell of Section~\ref{sec:fibre}. Use an orthonormal basis perpendicular to common rotations in its 92-dimensional quotient tangent. Let $A$ differentiate the 1920 extra two-step overlaps and $L$ pair the tangent vectors with the 3600 cyclic triangle brackets. Choose the harmonic model
+\[
+ K=A^TA,\qquad D=L^TL/3600,\qquad H=(p^TDp+q^TKq)/2 .
+\]
+Both matrices are positive by L1088 and L1089. In units $\hbar=1$, if $Y$ diagonalizes $D^{1/2}KD^{1/2}$ with eigenvalues $\omega_j^2$, the canonical substitution $q=D^{1/2}YQ$, $p=D^{-1/2}YP$ gives 92 independent oscillators. Uniformly choose a row of $L$ and either sign as a translation of $q$. The mean gain per kick is $\mathrm{tr}(KD)/2=\sum_j\omega_j^2/2$. A momentum coherence of separation $v$ is multiplied by the mean of $\cos((Lv)_i)$, hence loses magnitude in every sufficiently small nonzero direction. This is a frozen linear noise model. \C{L1119}
+
+\paragraph{Why the frequencies collapse.}
+Write the normalized regular lift as $Z_t=[X,tY_0]$ with smooth blocks and put $\bar Z_t=[X,Y_0]$. On the auxiliary rows impose infinitesimal preservation of norms and edge inner products. At zero these constraints have rank 840. Eliminating the radial component of $U_i$ in a variation $[U,V]$ sets it to $-(y_i\cdot V_i)x_i$. Negative edge variations then give exactly the surjective derivative in L976. Take a smooth complement to rotations in this auxiliary kernel. The map $[U,V]\mapsto[tU,V]$ scales every Gram differential by $t$ and carries rotations onto rotations for $t>0$.
+
+The quotient norm squared is the minimum over skew $a,c$ and arbitrary $b$ of
+\[
+ t^2\|U+Xa-Y_0b^T\|^2+\|V+Xb+Y_0c\|^2 .
+\]
+Eliminate $a$ first by least squares. The remaining minimum has a smooth limit since $[X,Y_0]$ has full column rank. If the limit vanishes, remove the last block by a rotation. The first block then preserves the original unit norms and edge products and is a rotation too. Indeed each tetrahedron spans four dimensions and adjacent generators agree on three independent rows. Thus the limiting quotient metric is positive.
+
+For these minimizing representatives $A/t$ has full limiting rank by the star argument of L1088. For $L/t$ the bracket equations of L1089 use the same fixed coefficient $g$, with each pairing divided by $t$ now equal to the auxiliary row pairing. Vanishing forces every such pairing on every star to vanish, so the limiting representative is zero. Hence every $\omega_j=\Theta(t^2)$ and heating is $\Theta(t^4)$. The formal oscillator entropy at fixed positive temperature grows as $-184\log t+O(1)$. Large fluctuations may leave the tangent approximation. \C{L1120}
+
+\begin{center}
+\begin{tabular}{rrr}\toprule
+$t$ & first frequency & mean gain per kick\\\midrule
+0.1000 & $3.146\,10^{-6}$ & $3.776\,10^{-9}$\\
+0.0500 & $7.865\,10^{-7}$ & $2.361\,10^{-10}$\\
+0.0250 & $1.966\,10^{-7}$ & $1.476\,10^{-11}$\\
+0.0125 & $4.916\,10^{-8}$ & $9.223\,10^{-13}$\\\bottomrule
+\end{tabular}
+\end{center}
+The 720 edge readings are unchanged. At $t=0.1$ the zero point energy is $0.0003810$. Splitting squared normal mode signals equally between their two endpoints gives inverse participation counts from 27.31 to 100.55 sites. An edge-only clock cannot reproduce these frequencies for all these lifts with this Hamiltonian. \C{L1121}
+
+\paragraph{How could an observer read the clock?}
+Combine L1111 with the two-step test. On exactly those extra pairs supply symmetric swap rates $(1+z_i\cdot z_j)/2$ in chosen units. Let $H_s$ be their graph Laplacian. Calibrated labeled Bell probabilities yield $P=\exp(-\tau H_s)$ for $\tau>0$. For a hidden displacement $v$, the two off-diagonal copies of each rate give $\|dH_s\|_F\ge\|Av\|/\sqrt2$. In an eigenbasis the exponential derivative multiplies entries by divided differences of $e^{-\tau x}$. Their magnitudes are at least $\tau e^{-\tau\lambda_{\max}(H_s)}$. Consequently
+\[
+ \|dP[v]\|_F\ge
+ \tau e^{-\tau\lambda_{\max}(H_s)}\sigma_{\min}(A)\|v\|/\sqrt2 .
+\]
+All 92 directions survive. At $t=0.1$ the smallest singular values in units of $10^{-4}$ were $0.831,1.674,1.119,0.147$ at times $0.01,0.04,0.10,0.25$. The best of these four times was $0.04$. Halving $t$ approximately halves the sensitivity there, whereas it quarters the first frequency. With fixed positive observation time the sensitivity is of order $t$ by the same upper and lower derivative bounds. Edge-only rates instead give zero sensitivity exactly. This distinguishes local observability from autonomous clock calibration. The rates and probe time are supplied. \C{L1125}
+
+\subsection{A reversible carrier and a localized cycle}
+Take the bank of Section~\ref{sec:autonomous-exchange-geometry}. With blank 2 its three inputs $(s,2)$ swap with $(1,1),(0,4),(1,4)$ respectively. Let $P$ alternate signs starting positive on the eight octonion coordinates. For $s=0,1,2$ let $J_s$ be left multiplication by the imaginary unit of index $1,3,5$ respectively. Then $PJ_s=-J_sP$. Put $R_s=\cos\mu\,I+\sin\mu\,J_s$. One fixed tick applies $P$ on blank inputs, $R_sP$ on their partners and identity elsewhere, then the bank permutation, then shifts returning blank states right on even coordinates and left on odd ones. Both conditional factors are reflections. This is a discrete gate. The static path obstruction in L1100 still applies to its prescribed bank transitions when the bank is isolated. Two ticks restore the basis label and blank and implement a rotation followed by a shift. This conserves the assigned bank plus label energy with degenerate transport states. The equal superposition acquires 0.514 bits of label entropy in the first cycle at $\mu=0.37$. Eight cycles on 17 sites agree with direct propagation. \C{L1122}
+
+Each pair $(e,J_se)$ for an even basis vector $e$ gives $\cos\omega=\cos\mu\cos k$ by its two by two characteristic polynomial. At $0<\mu<\pi/2$ the inverse curvature at zero momentum is $\tan\mu$. The group velocity $v=\partial_k\omega$ satisfies $v^2+(\sin\mu/\sin\omega)^2=1$ in sites per cycle. Identifying a cycle with physical time would require a calibration. \C{L1123}
+
+Impose negative angles to the left of zero and positive angles to the right with magnitudes in $[0.25,0.7]$. Set
+\[
+ p_0=1,\qquad p_{n+1}=\frac{\cos\mu_n}{1+\sin\mu_n}p_n,\qquad
+ z_n=p_n e+p_{n+1}J_se .
+\]
+The rotation interchanges the two coefficients and the shift restores the vector. The tails decay geometrically in both directions. Staggering by $(-1)^n$ yields eigenvalue $-1$ instead of $+1$. For two disordered 160-site rings the largest residual over all tested branches and signs was below $9\,10^{-17}$. These are bound modes of a prescribed wall. The formation of that wall, particle statistics and the coupling of these modes to the simplex action remain unresolved. \C{L1124}
+
+\paragraph{Reproducibility.}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/quantum_fibre_20261231}{seven replays and certificates} run with \texttt{python -B verify.py}.

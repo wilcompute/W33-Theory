@@ -7789,5 +7789,89 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/activation_record_dynamics_20261231/activation_topology.py",
   "kill": "a violated parity argument, three-cycle generation, or odd-cycle witness"
+ },
+ {
+  "id": "L1114",
+  "claim": "Signed simplex turns satisfy the area identity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/spacetime.py",
+  "kill": "nonzero weighted sum"
+ },
+ {
+  "id": "L1115",
+  "claim": "Flat curl ranks are nineteen free and four fixed",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/spacetime.json",
+  "kill": "failed minor or rank"
+ },
+ {
+  "id": "L1116",
+  "claim": "Fixed boundary curl reaches nine off flatness",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/fixed.json",
+  "kill": "invalid modular reduction"
+ },
+ {
+  "id": "L1117",
+  "claim": "Conservative separable area work forces one common turn slope locally",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/fixed.py",
+  "kill": "a varying slope under the hypotheses"
+ },
+ {
+  "id": "L1118",
+  "claim": "Three flat scalar subdivisions recover the coarse form",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/scalar.json",
+  "kill": "failed elimination"
+ },
+ {
+  "id": "L1119",
+  "claim": "Signed row kicks heat all tangent modes in the harmonic model",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/memory.py",
+  "kill": "zero mobility direction"
+ },
+ {
+  "id": "L1120",
+  "claim": "All harmonic frequencies scale quadratically along the regular lift",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/memory.py",
+  "kill": "singular limiting quotient form"
+ },
+ {
+  "id": "L1121",
+  "claim": "Four equal edge lifts have different oscillator gaps",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/memory.json",
+  "kill": "failed spectral replay"
+ },
+ {
+  "id": "L1122",
+  "claim": "The fixed bank tick reproduces eight controlled walk cycles",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/bank.json",
+  "kill": "incorrect cycle or energy"
+ },
+ {
+  "id": "L1123",
+  "claim": "Uniform cycle inverse curvature is tangent of the angle",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/bank.py",
+  "kill": "incorrect dispersion"
+ },
+ {
+  "id": "L1124",
+  "claim": "Disordered imposed walls support paired localized cycle modes",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/wall.json",
+  "kill": "failed recurrence or excessive residual"
+ },
+ {
+  "claim": "Labeled transfer at positive calibrated time detects all hidden tangent directions for the chosen rates",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_fibre_20261231/tomography.py",
+  "kill": "a singular restricted derivative",
+  "id": "L1125"
  }
 ]
