@@ -183,3 +183,10 @@ a.axvline(.7, color=T1, ls=":", lw=1.2); a.set_yscale("symlog", linthresh=10); a
 q = D("toe_pass13160_balance_600_1"); w = {round(x, 12): y for x, y in q["smooth"]}; r = [(w[round(x, 12)], y) for x, y in q["curve"] if round(x, 12) in w]; r = np.array(r)
 z = [r.min(), r.max()]; a.plot(z, z, color=T1, lw=1.2, label="equal"); a.scatter(r[:, 0], r[:, 1], s=9, color=A, lw=0, label="600 texts"); a.set_xlabel("stretch, Einstein"); a.set_ylabel("stretch, world of texts"); a.legend(frameon=False, fontsize=8)
 [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_partner")
+q = D("toe_pass13161_price"); f, ax = plt.subplots(1, 2, figsize=(7.2, 2.9)); a = ax[0]
+for p, c, m in (("1.1", T2, "s"), ("1.3", B, "^"), ("1.5", "#7a4fb0", "D"), ("2.0", A, "o")):
+    r = np.array([x[0] for x in q[p]["price"]], float); r = np.sqrt(r[1:] * r[:-1]); y = np.array(q[p]["pull"]); e = 2 - 2 * float(p)
+    a.scatter(r, y, s=26, color=c, marker=m, lw=0, zorder=3); a.plot(r, y[1] * (r / r[1]) ** e, color=c, lw=1.1); a.text(10.6, y[-1], f"p = {float(p):g}", color=T1, fontsize=8, va="center")
+a.set_xscale("log"); a.set_yscale("log"); a.set_xlim(2.4, 17); a.set_xticks([3, 5, 10], ["3", "5", "10"]); a.minorticks_off(); a.set_xlabel("distance of the two errors"); a.set_ylabel("pull between them"); a = ax[1]
+r = np.array(D("toe_pass13161_decode_500_1")["curve"]); a.plot(r[:, 0], r[:, 5], color=T1, lw=1.2, label="Einstein, smooth closed world"); a.scatter(r[:, 0], r[:, 2], s=26, color=A, lw=0, zorder=3, label="cheapest repair, 500 texts"); a.set_xlabel("distance of the two weights"); a.set_ylabel("price"); a.set_ylim(-1.7, 1.1); a.legend(frameon=False, fontsize=8, loc="upper left")
+[b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_repair")

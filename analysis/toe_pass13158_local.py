@@ -256,7 +256,7 @@ class Local(C.Calm):
             S = np.linalg.solve(h.T, (U * z**-0.5) @ U.T @ h.T)
             Si = np.linalg.inv(S)
             W = W + Bo - Si.T @ Bo @ Si
-            f.squeezed.append([float(z[0]), float(z[-1]), float(np.linalg.norm(S - np.eye(len(S)))), part])
+            f.squeezed.append([float(z.min(initial=1.0)), float(z.max(initial=1.0)), float(np.linalg.norm(S - np.eye(len(S)))), part])
             f.S = (S, qo, names, real)
         # now the world itself
         xi, eta = clean(f)
