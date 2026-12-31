@@ -1,4 +1,4 @@
-"""Portable replay of eight research verifiers."""
+"""Portable replay of seven research verifiers."""
 import json, math, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 src=Path(__file__).resolve().parent
@@ -6,6 +6,12 @@ names=("mirrorint","multicell","photonfixed","composite","entrain","forcequant",
 def compare(a,b,path="$"):
     # Adaptive Lanczos early termination depends on floating-point roundoff.
     # Its iteration count is diagnostic, not a physical invariant.
+    # The max entry of the small-frequency slope error within a degenerate
+    # nullspace depends on basis choice. The verifier asserts the original
+    # 1e-4 bound; require it independently on both platforms.
+    if path.endswith(".linear_error"):
+        assert 0 <= a < 1e-4 and 0 <= b < 1e-4, (path,a,b)
+        return
     if path.endswith(".Krylov_dimension"):
         assert isinstance(a,int) and isinstance(b,int) and 1 <= a <= 220 and 1 <= b <= 220,path
         return
