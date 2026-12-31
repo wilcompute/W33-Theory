@@ -1,0 +1,196 @@
+{
+  "faults": {
+    "deterministic_four_fault_logical_signatures": {
+      "1": 1115597175,
+      "2": 701183175,
+      "3": 36128400,
+      "4": 53705575,
+      "5": 2125200,
+      "6": 2125200,
+      "7": 141680
+    },
+    "deterministic_four_fault_malignant": 1911006405,
+    "deterministic_four_fault_malignant_fraction": 0.1072411654920432,
+    "deterministic_minimum_malignant_order": 4,
+    "equal_location_depolarizing_leading": {
+      "coefficient_exact": {
+        "deterministic_p4": "7127444401/10125",
+        "joint_ml_p4": "5146743833/10125",
+        "strict_postselected_p7": "167116741693/3796875",
+        "union3_postselected_p4": "2130277457/10125"
+      },
+      "coefficient_float": {
+        "deterministic_p4": 703945.1260246914,
+        "joint_ml_p4": 508320.3785679012,
+        "strict_postselected_p7": 44014.285877991766,
+        "union3_postselected_p4": 210397.7735308642
+      },
+      "joint_reduction_fraction": 0.277897722740861,
+      "scaled_by_15_column_signatures": {
+        "0": 9,
+        "1": 31,
+        "2": 21,
+        "3": 6,
+        "4": 17,
+        "5": 2,
+        "6": 2,
+        "7": 2
+      },
+      "uniform_location_model": "independent equal p at each of 138 locations, uniform nonidentity gate Pauli"
+    },
+    "heptads": 253,
+    "joint_decoder": {
+      "identical_signature_unavoidable_four_faults": 91976885,
+      "joint_ml_four_fault_malignant": 567525805,
+      "joint_ml_reduction_fraction": 0.7030225521405304,
+      "per_heptad_ambiguous_groups": 2940,
+      "per_heptad_changed_decision_groups": 22050,
+      "per_heptad_group_size_histogram": {
+        "1": 20790,
+        "2": 2940
+      },
+      "per_heptad_groups_with_good_candidate": 1680,
+      "per_heptad_mixed_syndrome_groups": 23730,
+      "per_heptad_uniquely_recoverable_groups": 20790,
+      "triple_complement_partitions": 1771,
+      "union3_four_fault_acceptance_fraction": 0.5462439152294769,
+      "union3_four_fault_accepted": 9733907832,
+      "union3_postselected_four_fault_malignant": 91976885,
+      "union3_reduction_fraction": 0.9518699232198544
+    },
+    "local_faults_per_column": 36,
+    "local_single_signatures": {
+      "0": 5,
+      "1": 9,
+      "2": 7,
+      "3": 6,
+      "4": 3,
+      "5": 2,
+      "6": 2,
+      "7": 2
+    },
+    "location_types": {
+      "C": 2,
+      "H": 1,
+      "M": 3
+    },
+    "locations_per_column": 6,
+    "online_locations": 138,
+    "single_location_signatures": [
+      {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2
+      },
+      {
+        "4": 1
+      },
+      {
+        "0": 3,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      {
+        "0": 1,
+        "1": 2
+      },
+      {
+        "1": 1
+      },
+      {
+        "2": 1
+      }
+    ],
+    "steiner_four_subsets": 8855,
+    "strict_accepted_by_order": [
+      1,
+      115,
+      7682,
+      375452,
+      14788931,
+      493781043,
+      14420526936,
+      377717830809
+    ],
+    "strict_accepted_malignant": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1489921807
+    ],
+    "strict_seven_fault_logical_signatures": {
+      "1": 1210091157,
+      "2": 208356379,
+      "3": 70823808,
+      "4": 553311,
+      "5": 32384,
+      "6": 32384,
+      "7": 32384
+    },
+    "total_distinct_location_faults_by_order": [
+      1,
+      828,
+      337479,
+      90263408,
+      17819709402,
+      2769262403784,
+      352819093602430,
+      37898260265194032
+    ]
+  },
+  "gate": {
+    "ideal_outcomes": 8,
+    "max_residual": 3.925231146709438e-17,
+    "min_projective_trace_overlap_deficit": 0.2928932188134524,
+    "wrong_frame_tests": 56
+  },
+  "golay_decoder_residual_histogram": {
+    "4": {
+      "7": 8855
+    },
+    "5": {
+      "7": 5313,
+      "8": 28336
+    },
+    "6": {
+      "7": 86779,
+      "8": 14168
+    },
+    "7": {
+      "7": 28589,
+      "8": 216568
+    }
+  },
+  "golay_examples": {
+    "4": [
+      15,
+      2101760,
+      2101775
+    ],
+    "5": [
+      527,
+      2101248,
+      2101775
+    ],
+    "6": [
+      63,
+      18434,
+      18493
+    ],
+    "7": [
+      2111,
+      16386,
+      18493
+    ]
+  }
+}

@@ -1,0 +1,442 @@
+\section{Reversible clock resources, thermodynamic frames and protected dynamics}
+\label{sec:reversibleclockprotected}
+We search for physically discriminating mechanisms rather than
+identifying mathematical symmetries with measured laws.
+The dated \texttt{reversible\_clock\_and\_protected\_dynamics}
+packet contains eight standalone investigations. Spatial
+metrics, regulators, rates and control Hamiltonians are still
+specified comparator inputs unless explicitly derived.
+
+\subsection{Flat winding slabs distinguish global shape from curvature}
+On the native $C\text{s}$\'asz\'ar-times-circle torus with
+physical volume $21\sqrt3/2$, quantize the mass-.7 finite-element
+scalar and its 147- and 651-node refinements in the actual
+nodal canonical coordinates.
+A constant inverse metric
+$G^{-1/2}\exp[-s\,\mathrm{diag}(1,-1,0)/\sqrt2]G^{-1/2}$
+leaves the $xy$ determinant, total volume, planar cut area
+and intrinsic curvature unchanged. Two disjoint winding slabs
+of width .5 (also .6) have centers $z=0,1$ on the period-three
+circle. The exact Gaussian formula uses the reduced principal
+covariance submatrices and symplectic eigenvalues; mass
+whitening is only used to diagonalize, not redefine the cut.
+
+Across 21 strain and mesh controls, narrow-slab vacuum
+entropy on 651 nodes changes from 2.0686503 nats at $s=0$
+to 2.0891718 at $s=.6$. Its separated-slab mutual information
+changes from .1629138 to .1669127, and the wider cut changes
+from .3450923 to .3516647. The same physical curvature,
+area and volume therefore do not determine even this
+separated-region information for the supplied model.
+No continuum cutoff independence follows from these finite meshes.
+This does not contradict Jacobson's conditional small-ball
+entanglement equilibrium argument
+(\href{https://arxiv.org/abs/1505.04753}{arXiv:1505.04753}),
+whose local and state-variation assumptions differ.
+\C{L1799}
+
+For the faithful narrow-region baseline $X,Y$ covariances,
+$R=X^{1/2}$, $RYR=O\operatorname{diag}(\nu_j^2)O^{\mathsf T}$,
+the Gaussian modular Hamiltonian has quadratic matrices
+\[
+ h_q=R^{-1}O\operatorname{diag}(\nu\epsilon)O^{\mathsf T}R^{-1},
+ \quad
+ h_p=RO\operatorname{diag}(\epsilon/\nu)O^{\mathsf T}R,
+\]
+where $\epsilon=\log[(\nu+1/2)/(\nu-1/2)]$.
+Relative entropy is exactly $\Delta K-\Delta S$, with
+$\Delta K=\operatorname{tr}(h_q\Delta X+h_p\Delta Y)/2$.
+At strain .6 the three mesh relative entropies are
+.0562105, .0386265 and .0270693 nats despite constant metric
+curvature. Wider-cut pure modes are not assigned finite
+modular energies. \C{L1800}
+
+An actual local coherent displacement preserves all reduced
+spectra but contributes positive physical and modular
+energies. Both are explicit quadratic forms; the
+generalized ratio eigenvalues on the 651-node $q$-displacement
+subspace run from .0368752 to .2238791.
+Equally energetic local displacements therefore differ by
+over a factor six in modular response. Twelve extremal
+controls pass. This is a supplied global slab, not a local
+Rindler weighted stress generator. Entropy alone cannot
+measure physical energy or universally determine curvature.
+\C{L1801}
+
+\subsection{Which variable is geometry? Opposite force Hessians}
+Use the actual signed ten Pauli edge labels of the ordinary
+$S_5$ lift. With $v=(1,\ldots,1)/\sqrt{10}$ and
+$L=\sum_i v_i P_i=X_L$, Pauli multiplication gives
+\[
+ C_{ij}=\operatorname{tr}(P_iLP_jL)/8=(2I+A)_{ij}/5,
+ \qquad\operatorname{tr}(LP_iP_j)=0 .
+\]
+Here $A$ is the Petersen disjoint-edge adjacency. Its
+$1+4+5$ eigenspace decomposition gives $C$ eigenvalues
+$1,0,3/5$ with respective multiplicities. Use supplied
+Gibbs Hamiltonian $-\sum_i h_iP_i$ at $\boldsymbol h=hv$.
+Let $r=\tanh(\beta h)$ and
+$t=\tanh(\beta h)/(\beta h)$ (with $t(0)=1$).
+Commuting and anticommuting parts relative to $L$
+have Kubo--Mori weights 1 and $t$. Subtract the
+mean product to obtain the exact full susceptibility
+\[
+ J=\beta[(I+C)/2+t(I-C)/2-r^2 vv^{\mathsf T}].
+\]
+Its eigenvalues are $\beta(1-r^2)$, $\beta(1+t)/2$,
+$\beta(4+t)/5$ with multiplicities one, four, five.
+Twelve actual five-frame Gibbs matrix comparisons agree
+within $1.56\cdot10^{-15}$. The internal five
+directions are not identified with spatial spin two.
+\C{L1802}
+
+For pressure $p=\beta^{-1}\log\operatorname{tr}
+\exp(\beta\sum_i h_iP_i)$, $m=\nabla p$, the physical
+free energy at fixed external affine couplings is $-p$,
+with concave Hessian $-J$. At fixed controlled record
+expectations the constrained entropy potential is instead
+$U(m)=\sup_h(h\cdot m-p(h))$, Hessian $J^{-1}$.
+On the polarized uniform line it is
+$\beta^{-1}[r\operatorname{artanh}r+\frac12\log(1-r^2)-\log8]$.
+The source scalar susceptibility .0026819 at $\beta=h=2$
+becomes a constrained scalar stiffness 372.86979;
+the other dual stiffnesses are .800107 and .588259.
+The exact Gibbs relative entropy is the pressure Bregman
+divergence, and finite constrained-moment controls confirm
+local inverse response. Thus a positive information metric
+does not choose whether geometry has a stable force
+potential; the source versus record constraint and its
+physical dynamics matter. \C{L1803}
+
+\subsection{Which direction can a finite-energy clock count?}
+To reproduce the native six short and four long named
+paths, build a physical 104-microstate clock: a
+16-fold degenerate hub, five intermediate layers of
+two states on each short path, seven intermediate
+layers of one on each long path. Uniform incoming
+and outgoing forward rate $k$ and reverse rate
+$kb$ with $b=e^{-A}$ give the exact $1/8,1/16$
+branch weights. The 632 directed microedges and
+2,704 quotient identities verify the 13-state
+aggregate and uniform stationary measure. Work
+$\epsilon=TA$ is supplied per forward primitive edge,
+returned on reverse edges.
+For signed primitive records
+\[
+ j=k(1-b),\quad v=k(1+b),\quad
+ \sigma=Aj,\qquad
+ \frac{v\sigma}{j^2}=A\coth(A/2)\geq2 .
+\]
+The completion rate is $2j/13$; seven finite bias
+covariance matrices recover the previous renewal
+Fano $29/169$ in the forward limit. At equilibrium
+gross activity is nonzero but directed drift vanishes.
+This is a thermodynamic precision constraint on
+the supplied Markov clock, not a general quantum clock
+bound. \C{L1804}
+
+Replace the maintained drive by a finite battery
+and $L$ initially unexcited bath bits. Symmetric
+forward/reverse microedge transitions exchange a
+fixed quantum of energy with one bath bit. The
+aggregate bath count is exactly Ehrenfest:
+birth $k(L-n)/L$, death $kn/L$.
+From zero, $n$ is binomial with probability
+$(1-e^{-2k\tau/L})/2$. Clock Fisher information
+decays to zero while gross activity remains.
+Fifteen full sparse exponential comparisons
+through 6,656 joint states agree within
+$7.8\cdot10^{-16}$. At $L=6$, $\tau=30$,
+mean signed count 2.999864 and Fisher
+$1.37\cdot10^{-9}$ illustrate fatigue.
+Persistent readable time therefore requires further
+physical storage/drive resources in this model.
+\C{L1805}
+
+Couple the working clock to cosmological dust fuel
+and radiation through balanced exchange
+$\nabla_\mu T^{\mu\nu}_{\rm clock}=-Q u^\nu$ and
+$\nabla_\mu T^{\mu\nu}_{\rm rad}=+Q u^\nu$ with
+supplied local heat-production law.
+Six backreacting FLRW integrations preserve total
+stress conservation to $1.78\cdot10^{-15}$.
+An exterior Schwarzschild Tolman-bath example gives
+identical uncalibrated coordinate tick rates at lapses
+.2 and .604935 despite proper-duration ratio 3.02468.
+This is distinct from the parallel conditioned watch
+Schur complement and its displaced-record energy
+floor; a thermodynamic timing resource doesn't by itself
+specify metric lapse or relational entanglement.
+\C{L1806}
+
+\subsection{Matter selects a lift, but occupancy matters}
+The prior exact 120-element ordinary and order-240
+projective frame lifts can be compared dynamically.
+For each of the six Coxeter relators, supply a finite
+hopping loop of length four or six, with actual
+face-compatible Clifford gates on its links.
+After gauge transformation, each Wilson eigenphase
+becomes the corresponding boundary twist of an
+eight-channel cyclic hopping problem.
+The positive one-particle heat trace at every
+$\beta h>0$ is strictly maximized at zero twists,
+by the positive closed-walk expansion.
+Across all 4,096 choices and 384 relator spectra,
+the sum of one-particle loop free energies therefore
+selects exactly the nine strict positive-sign
+Coxeter assignments, all with character
+twice the four-dimensional standard and a
+protected $M_2$ commutant. At $\beta h=1$ the minimal
+positive gap in units $h$ is .00140293.
+But a filled massive fermion square favors the
+opposite flux by concavity. Thus the chosen particle
+statistics and occupancy are essential; the native
+permutation record alone does not select the physical
+phase lift. \C{L1807}
+
+The prior 504 frame defects occur exactly on old
+vertex--tetrahedron-center incidence edges. In
+canonical rank-frame coordinates a fully corrected
+old tetrahedron changes 24 active faces.
+For a subset $S$ of 126 original tetrahedra, its
+exact supplied frame syndrome energy is
+\[
+ E(S)/J=504-4|S|+6|\partial S|,
+\]
+with boundary edges in the original dual graph.
+A block with $k$ already corrected neighbors
+therefore changes energy by $20-12k$.
+The finite connected-subset census through size eight
+bounds the nucleation barrier for full-block paths.
+Exact within-block subset schedules have barriers
+21, 9, 0, 0, 0 in units $J$ for zero through four
+corrected neighbors. For the sequential full-block
+class the global barrier lies between $53J$ and $77J$
+including the within-block steps; this is not an
+unrestricted microscopic lower bound.
+This gives a constructive cooperative repair model
+and a finite obstacle to greedy force selection.
+The parallel majority-mutation law competition likewise
+requires specified dynamical rules; neither model
+derives physical gravity or selects the observed gauge
+group among all competing families. \C{L1808}
+
+\subsection{Exact acoustic support with restricted dynamical records}
+In the lifted Villain model, an actual local hop
+$n\mapsto n+D^{\mathsf T}e_c$ creates center charge
+$+6$ and six neighbors $-1$, but leaves the transverse
+oscillator exactly untouched: $C^+D^{\mathsf T}=0$.
+This is an all-orders factorization for arbitrary
+coexact cluster hopping. A two-cube 121-state
+comparison at hopping strength five gives probability
+.8636214 of nonzero magnetic charge at time one.
+Conversely a bounded-support transparent shift has
+$C^{\mathsf T}\delta n=0$ and is a dual gradient
+$D^{\mathsf T}\phi$ in a contractible patch.
+Its charge $DD^{\mathsf T}\phi$ has zero moment
+against every discrete harmonic function, including
+dipole moment. A local elementary unit dipole
+therefore cannot be transparent. The 729 and
+177,147 ternary shift enumerations give exactly
+3 and 7 transparent choices. \C{L1809}
+
+Now also allow closed-sheet hops $\delta n=Ce_l$.
+In the lifted photon coordinate these are translations,
+giving the nonquadratic electric potential contribution
+$-2h_c\sum_l\cos(2\pi E_l)$.
+If $8\pi^2|h_c|<U$, its full electric Hessian is
+bounded by $u_\pm=U\pm8\pi^2|h_c|$.
+For normalized transverse electric probe $f$
+of eigenvalue $\lambda$, the exact moments obey
+$m_1=K\lambda/2$, $m_3\leq K^2\lambda^2u_+/2$.
+Uniform convexity, via Trotter and Pr\'ekopa, gives
+$m_{-1}\leq1/(2u_-)$; the translated trial ground
+gives $m_{-1}\geq1/(2u_+)$.
+Thus the volume-uniform all-orders Fisher band bound is
+\[
+ \frac12\sqrt{K\lambda/u_+}\leq
+ \mathrm{Var}(E_f)\leq\frac12\sqrt{K\lambda/u_-}.
+\]
+There is genuine acoustic-scale spectral support
+at fixed nonzero closed-sheet coupling in this restricted
+model with arbitrary coexact charge hopping.
+It neither proves a single sharp pole nor includes
+unrestricted elementary dipole hopping or ordinary
+compact cosine dynamics. Thirty-one oscillator
+controls check the moment bounds. \C{L1810}
+
+For integer Wilson charge $q$, the closed-sheet term
+commutes with each $e^{iqa_l}$ by the Weyl phase
+$e^{2\pi iq}=1$. The first-order photon correction is
+$\delta c/c=(4\pi^2h_c/U)e^{-2\pi^2\sigma_E^2}$.
+The small static-source curvature changes $U$ by
+$\delta U/U=(8\pi^2h_c/U)e^{-2\pi^2\sigma_E^2}$,
+exactly the same relative squared-speed correction.
+Ten source controls check the common linear electric
+and transverse response. Equal bare cone still does
+not establish a common dressed charged-matter dispersion;
+coupling constants and self-energies are unresolved.
+\C{L1811}
+
+\subsection{From protected local forces to propagating excitations}
+Shift the native affine contact by the actual shear
+$(x,y)\mapsto(x,y+ r x)$. This reads the direction
+difference and supplies diagonal logical comparators.
+Together with the positive force-mediated oscillator
+revival from the previous section, the commuting
+shifted contacts synthesize quadratic controlled phase.
+The identity
+\[
+ \mathbf1[a=x,b=y]=
+ \frac{\sum_{r\in\mathbb F_q}
+  \mathbf1[a+rb=x+ry]+\mathbf1[b=y]-1}{q}
+\]
+then synthesizes arbitrary pair-selective logical
+phase from one-register phases conjugated by SUM.
+A supplied physical local error-transparent lift uses
+the exact affine loss syndrome basis. On $q$-fermion
+parent, the canonical $(q-1)$-body lift and a
+linear active-number correction give a $q$-body
+generator intertwining the desired logical action
+both before and after one retained loss.
+Actual $q=5$ CAR parent and daughter dimensions
+53,130 and 12,650 with 265,650 annihilator entries
+verify zero local intertwining residual.
+At most $q-2$ body leakage-free generators cannot
+connect distinct line directions since the lines
+intersect in one point. \C{L1812}
+
+Protected SUM and conditional rotations now implement
+spatial hopping. Alternate actual logical two-site
+hops with angles $\theta_1,\theta_2$ in a dimerized
+one-dimensional array. The exact Bloch update obeys
+\[
+ \cos\epsilon(k)=\cos\theta_1\cos\theta_2
+ -\sin\theta_1\sin\theta_2\cos k,
+\]
+with gap $m=|\theta_1-\theta_2|$ at $k=\pi$,
+and exact maximal group velocity
+$\min(\sin\theta_1,\sin\theta_2)$ for positive
+angles below $\pi/2$. A controlled continuum yields
+two-component Dirac generator
+$M\sigma_x+p(\sin^2\theta\sigma_z-
+\sin\theta\cos\theta\sigma_y)$, exactly anticommuting
+mass and momentum parts. Numerical energy error
+decreases from .00255349 to $9.9644\cdot10^{-6}$
+over refinements 8 to 128. The retained site-tagged
+loss intertwines the supplied macro without
+intermediate correction. Crucially the logical
+excitations have zero excess microscopic Gauss charge;
+they are neutral protected information waves, not
+yet physically charged particles. \C{L1813}
+
+The same compiled contact gives a reciprocal
+density--density phase. On 24 sites after 32 macrosteps,
+the attractive comparator increases adjacency probability
+from .203078 to .818380 and reduces mean separation
+5.67268 to 1.54233. In a separate continuous force-compiled
+hard-core two-particle comparator with hopping $t$
+and contact attraction $V$, the exact bound band is
+\[
+ E_b(K)=V+4t^2\cos^2(K/2)/V,\qquad
+ |V|>2|t\cos(K/2)|.
+\]
+For $V=-3,t=1$ the minimum gap from continuum is
+$1/3$ and nonrelativistic inertial mass 1.5 in
+supplied units. The relative-chain eigenspectrum,
+wavefunction and symmetric Trotter converge as
+certified. This is actual propagating protected
+composite motion in a comparator, not an
+identification with measured rest masses or a
+universal three-dimensional Lorentz limit. \C{L1814}
+
+\subsection{When finite Klein symmetry differs from continuous matter symmetry}
+Use actual Klein triplets on the three factors of the
+standard 27 register
+$R=(3,\bar3,1)\oplus(1,3,\bar3)\oplus(\bar3,1,3)$,
+represented by $3\times3$ matrices $X,Y,Z$.
+Independent finite Klein PSL factors admit holomorphic
+invariant dimensions $(1,0,0,4,3,0)$ through degree five,
+versus $(1,0,0,4,0,0)$ for continuous $SU(3)^3$.
+The four cubic invariants are the three determinants and
+$\operatorname{tr}(XYZ)$. Verify the full 78-generator
+exceptional cubic stabilizer on actual 27 matrices:
+3,003 exact commutator closure checks and a modular
+derivative rank 651 of 729, giving nullity 78 with
+the independent exhibited generators.
+Their interblock action fixes the cubic combination
+$\det X+\det Y+\det Z-\operatorname{tr}(XYZ)$.
+Independent lifted central signs kill the determinant
+terms while leaving the triangle; a correlated center or
+charged spurions is needed for the full cubic.
+The E6 subgroup and standard invariant are established;
+the exact finite versus continuous comparison is the
+present calculation. This complements the parallel
+three-edge color/weak path, not a proof that its source
+dynamics selects that path. \C{L1815}
+
+For balanced number-conserving invariants, the dimensions
+of $\mathrm{End}(\mathrm{Sym}^n R)$ commuting with
+the finite factors are $(1,3,18,98,711)$ for
+$n=0,\ldots,4$, compared with $(1,3,18,83,363)$
+for continuous factors. Thus every one- and two-copy
+invariant Hamiltonian lies in precisely the same space,
+with the first finite-specific balanced possibilities
+at three copies. The actual Klein quartic tensor
+from the 21 frame directions supplies such a contraction
+channel. Its symmetric marginals give normalized
+one- and two-body states $I/3$ and $\Pi_{\rm sym}/6$,
+but its encoded single-share channel is
+$(\rho^{\mathsf T}+\operatorname{tr}(\rho)I)/4$,
+not exact erasure protection. The channel's Choi trace
+distance from the perfect-erasure condition is $1/3$;
+the product edge encoder gives $5/9$.
+\C{L1816}
+
+Exact E6 generator norms coincide in the indicated
+normalization, and normalized cubic tensor weights
+are $2/15$ per determinant and $3/5$ on the triangle.
+The normalized identity versus rank-one frame quartic
+test gives ratio $4/3$.
+Across all 9,261 ordered frame triple loops the
+imaginary responses are $\pm\sqrt7/16$ each 1,176
+times, 6,909 zero. No absolute orientation selection
+or measured physical coupling ratio follows.
+\C{L1817}
+
+\subsection{A noisy encoded non-Clifford gate, not just a resource}
+Use four Golay $[[23,1,7]]_2$ blocks: data, encoded
+magic and encoded Bell halves. The actual online
+138-location circuit uses two transversal CNOTs, a
+transversal $H$, three destructive classical Golay
+readout words and a tracked conditional Clifford frame.
+All eight ideal outcome gates agree with target;
+all 56 wrong frame combinations are nontrivial.
+With ideal resources, every assignment through
+three modeled online faults decodes correctly.
+There are 17,819,709,402 distinct-location
+four-fault assignments, of which independent
+decoding fails on 1,911,006,405. Joint decoding
+uses the heptad ambiguity geometry, retaining all
+three-fault correctness and reducing the exact
+uniform-assignment four-fault malignant count
+to 567,525,805. Heralding union support at most three
+reduces accepted malignant count to 91,976,885
+but rejects other patterns. No blanket correction
+of all mixed four-column patterns is claimed.
+\C{L1818}
+
+Strict zero-syndrome acceptance instead lifts the
+first accepted malignant order to seven, with
+1,489,921,807 modeled malignant assignments at that
+order. Under independent equal-location noise with
+uniform nonidentity Pauli variants, the leading
+failure coefficients for baseline and deterministic
+joint decoding are $703945.126p^4$ and
+$508320.379p^4$; this differs from uniform
+assignment weighting.
+The prior verified Bell resource certificate can compose
+with the online circuit's low-order bound, but noisy
+output recovery, raw logical magic errors and failed
+online rejection rollback remain separate.
+No full noisy device threshold follows. \C{L1819}

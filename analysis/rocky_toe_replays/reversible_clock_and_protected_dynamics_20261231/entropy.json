@@ -1,0 +1,377 @@
+[
+  {
+    "layer": 0,
+    "n": 21,
+    "volume": 18.18653347947316,
+    "slab_boundary_area": 12.124355652982105,
+    "slab_volume": 3.0310889132455263,
+    "count_A": 7,
+    "count_B": 7,
+    "wide_count_A": 7,
+    "wide_count_B": 7,
+    "nu_min": 0.5013406991361914,
+    "min_q_beta": 1.1225887480437584,
+    "max_q_beta": 1.6974588328072884,
+    "min_p_beta": 1.102946763865877,
+    "max_p_beta": 2.028054046242578,
+    "coherent_comparators": [
+      {
+        "field": "q",
+        "index": 0,
+        "physical_energy": 0.5000000000000004,
+        "modular_energy": 0.5612943740218798,
+        "effective_beta": 1.1225887480437586
+      },
+      {
+        "field": "q",
+        "index": 6,
+        "physical_energy": 0.5000000000000003,
+        "modular_energy": 0.8487294164036447,
+        "effective_beta": 1.6974588328072884
+      },
+      {
+        "field": "p",
+        "index": 0,
+        "physical_energy": 0.5000000000000001,
+        "modular_energy": 0.5514733819329385,
+        "effective_beta": 1.1029467638658768
+      },
+      {
+        "field": "p",
+        "index": 6,
+        "physical_energy": 0.49999999999999983,
+        "modular_energy": 1.0140270231212887,
+        "effective_beta": 2.0280540462425782
+      }
+    ],
+    "samples": [
+      {
+        "s": -0.6,
+        "entropy_A": 0.22792869514175934,
+        "entropy_B": 0.2279286951417597,
+        "entropy_union": 0.22792869514189346,
+        "mutual": 0.22792869514162556,
+        "modular_energy_change": 0.04487494989513657,
+        "relative_entropy": 0.046843049820143146,
+        "wide_entropy": 0.22792869514175934,
+        "wide_mutual": 0.22792869514162556
+      },
+      {
+        "s": -0.3,
+        "entropy_A": 0.22845665225860212,
+        "entropy_B": 0.22845665225860204,
+        "entropy_union": 0.2284566522586914,
+        "mutual": 0.22845665225851272,
+        "modular_energy_change": 0.009979760358161381,
+        "relative_entropy": 0.011419903166325173,
+        "wide_entropy": 0.22845665225860212,
+        "wide_mutual": 0.22845665225851272
+      },
+      {
+        "s": -0.1,
+        "entropy_A": 0.22924228042382302,
+        "entropy_B": 0.22924228042383077,
+        "entropy_union": 0.22924228042395423,
+        "mutual": 0.22924228042369954,
+        "modular_energy_change": 0.0006343120933996111,
+        "relative_entropy": 0.0012888267363424994,
+        "wide_entropy": 0.22924228042382302,
+        "wide_mutual": 0.22924228042369954
+      },
+      {
+        "s": 0,
+        "entropy_A": 0.2298967950667659,
+        "entropy_B": 0.2298967950667748,
+        "entropy_union": 0.22989679506680316,
+        "mutual": 0.22989679506673755,
+        "modular_energy_change": 0.0,
+        "relative_entropy": 0.0,
+        "wide_entropy": 0.2298967950667659,
+        "wide_mutual": 0.22989679506673755
+      },
+      {
+        "s": 0.1,
+        "entropy_A": 0.23078292115203608,
+        "entropy_B": 0.2307829211520342,
+        "entropy_union": 0.23078292115220705,
+        "mutual": 0.23078292115186322,
+        "modular_energy_change": 0.0022240086154093836,
+        "relative_entropy": 0.0013378825301392167,
+        "wide_entropy": 0.23078292115203608,
+        "wide_mutual": 0.23078292115186322
+      },
+      {
+        "s": 0.3,
+        "entropy_A": 0.23338777684796463,
+        "entropy_B": 0.23338777684795842,
+        "entropy_union": 0.23338777684810236,
+        "mutual": 0.2333877768478207,
+        "modular_energy_change": 0.01619855704274864,
+        "relative_entropy": 0.01270757526154992,
+        "wide_entropy": 0.23338777684796463,
+        "wide_mutual": 0.2333877768478207
+      },
+      {
+        "s": 0.6,
+        "entropy_A": 0.23963306876520152,
+        "entropy_B": 0.23963306876520118,
+        "entropy_union": 0.23963306876530124,
+        "mutual": 0.23963306876510146,
+        "modular_energy_change": 0.0659467729592236,
+        "relative_entropy": 0.056210499260788,
+        "wide_entropy": 0.23963306876520152,
+        "wide_mutual": 0.23963306876510146
+      }
+    ]
+  },
+  {
+    "layer": 1,
+    "n": 147,
+    "volume": 18.186533479473233,
+    "slab_boundary_area": 12.124355652982155,
+    "slab_volume": 3.0310889132455388,
+    "count_A": 7,
+    "count_B": 7,
+    "wide_count_A": 35,
+    "wide_count_B": 35,
+    "nu_min": 0.5072920773880809,
+    "min_q_beta": 0.15550519325305454,
+    "max_q_beta": 0.6044627534103916,
+    "min_p_beta": 0.6281206785143497,
+    "max_p_beta": 0.7663852455235437,
+    "coherent_comparators": [
+      {
+        "field": "q",
+        "index": 0,
+        "physical_energy": 0.4999999999999995,
+        "modular_energy": 0.07775259662652731,
+        "effective_beta": 0.15550519325305479
+      },
+      {
+        "field": "q",
+        "index": 6,
+        "physical_energy": 0.4999999999999999,
+        "modular_energy": 0.3022313767051959,
+        "effective_beta": 0.6044627534103919
+      },
+      {
+        "field": "p",
+        "index": 0,
+        "physical_energy": 0.5000000000000004,
+        "modular_energy": 0.31406033925717514,
+        "effective_beta": 0.6281206785143497
+      },
+      {
+        "field": "p",
+        "index": 6,
+        "physical_energy": 0.5000000000000004,
+        "modular_energy": 0.3831926227617723,
+        "effective_beta": 0.7663852455235439
+      }
+    ],
+    "samples": [
+      {
+        "s": -0.6,
+        "entropy_A": 0.6680564019683961,
+        "entropy_B": 0.6680564019683936,
+        "entropy_union": 1.1907530800621497,
+        "mutual": 0.1453597238746398,
+        "modular_energy_change": 0.03892527911515063,
+        "relative_entropy": 0.030656106064970365,
+        "wide_entropy": 0.7259123311711476,
+        "wide_mutual": 0.41733545155868
+      },
+      {
+        "s": -0.3,
+        "entropy_A": 0.6608245994660071,
+        "entropy_B": 0.6608245994659965,
+        "entropy_union": 1.1751939085900538,
+        "mutual": 0.14645529034194982,
+        "modular_energy_change": 0.00841713153553485,
+        "relative_entropy": 0.007379760987743556,
+        "wide_entropy": 0.7202096004671317,
+        "wide_mutual": 0.41562140393852576
+      },
+      {
+        "s": -0.1,
+        "entropy_A": 0.6593464971835579,
+        "entropy_B": 0.6593464971835612,
+        "entropy_union": 1.1714542385119855,
+        "mutual": 0.14723875585513357,
+        "modular_energy_change": 0.00039410290386962055,
+        "relative_entropy": 0.0008348346385275937,
+        "wide_entropy": 0.7193437901528593,
+        "wide_mutual": 0.41543115861293023
+      },
+      {
+        "s": 0,
+        "entropy_A": 0.6597872289182158,
+        "entropy_B": 0.6597872289182949,
+        "entropy_union": 1.1718356634855371,
+        "mutual": 0.1477387943509736,
+        "modular_energy_change": 0.0,
+        "relative_entropy": 0.0,
+        "wide_entropy": 0.7199718687465306,
+        "wide_mutual": 0.4157626724453114
+      },
+      {
+        "s": 0.1,
+        "entropy_A": 0.6610833147094364,
+        "entropy_B": 0.6610833147094697,
+        "entropy_union": 1.1738138110339298,
+        "mutual": 0.14835281838497627,
+        "modular_energy_change": 0.0021718925949780984,
+        "relative_entropy": 0.0008758068037575625,
+        "wide_entropy": 0.7213787511271619,
+        "wide_mutual": 0.4164388369710681
+      },
+      {
+        "s": 0.3,
+        "entropy_A": 0.6663901013213314,
+        "entropy_B": 0.6663901013213109,
+        "entropy_union": 1.1827532814520725,
+        "mutual": 0.15002692119056982,
+        "modular_energy_change": 0.01506247002470119,
+        "relative_entropy": 0.008459597621585668,
+        "wide_entropy": 0.7266869593342942,
+        "wide_mutual": 0.4189699950713899
+      },
+      {
+        "s": 0.6,
+        "entropy_A": 0.6813344565783748,
+        "entropy_B": 0.6813344565783714,
+        "entropy_union": 1.2088012408576738,
+        "mutual": 0.1538676722990724,
+        "modular_energy_change": 0.06017368565636713,
+        "relative_entropy": 0.0386264579962082,
+        "wide_entropy": 0.7411199109309233,
+        "wide_mutual": 0.4259921743089923
+      }
+    ]
+  },
+  {
+    "layer": 2,
+    "n": 651,
+    "volume": 18.186533479473383,
+    "slab_boundary_area": 12.124355652982254,
+    "slab_volume": 3.0310889132455636,
+    "count_A": 35,
+    "count_B": 35,
+    "wide_count_A": 63,
+    "wide_count_B": 63,
+    "nu_min": 0.5004663413800134,
+    "min_q_beta": 0.03687515455747559,
+    "max_q_beta": 0.22387906333961802,
+    "min_p_beta": 0.16760192665330345,
+    "max_p_beta": 0.377176482292686,
+    "coherent_comparators": [
+      {
+        "field": "q",
+        "index": 0,
+        "physical_energy": 0.4999999999999997,
+        "modular_energy": 0.01843757727873782,
+        "effective_beta": 0.03687515455747566
+      },
+      {
+        "field": "q",
+        "index": 34,
+        "physical_energy": 0.5000000000000001,
+        "modular_energy": 0.11193953166980905,
+        "effective_beta": 0.22387906333961805
+      },
+      {
+        "field": "p",
+        "index": 0,
+        "physical_energy": 0.5,
+        "modular_energy": 0.08380096332665175,
+        "effective_beta": 0.1676019266533035
+      },
+      {
+        "field": "p",
+        "index": 34,
+        "physical_energy": 0.5000000000000006,
+        "modular_energy": 0.18858824114634323,
+        "effective_beta": 0.377176482292686
+      }
+    ],
+    "samples": [
+      {
+        "s": -0.6,
+        "entropy_A": 2.0773338278596176,
+        "entropy_B": 2.077333827859654,
+        "entropy_union": 3.991183973800899,
+        "mutual": 0.1634836819183727,
+        "modular_energy_change": 0.030596372011283332,
+        "relative_entropy": 0.02191286039125477,
+        "wide_entropy": 2.4459472769749437,
+        "wide_mutual": 0.34832088032973907
+      },
+      {
+        "s": -0.3,
+        "entropy_A": 2.0699333067593315,
+        "entropy_B": 2.069933306759167,
+        "entropy_union": 3.976955466965042,
+        "mutual": 0.16291114655345673,
+        "modular_energy_change": 0.005936722084438377,
+        "relative_entropy": 0.0046537315646959215,
+        "wide_entropy": 2.4217448866270295,
+        "wide_mutual": 0.3458848023690919
+      },
+      {
+        "s": -0.1,
+        "entropy_A": 2.0683213686892348,
+        "entropy_B": 2.068321368689319,
+        "entropy_union": 3.9738345584351036,
+        "mutual": 0.16280817894345034,
+        "modular_energy_change": 0.00017658504206295516,
+        "relative_entropy": 0.0005055325924172412,
+        "wide_entropy": 2.4152366946926977,
+        "wide_mutual": 0.3451102328809492
+      },
+      {
+        "s": 0,
+        "entropy_A": 2.068650316239589,
+        "entropy_B": 2.0686503162396663,
+        "entropy_union": 3.9743868602095045,
+        "mutual": 0.1629137722697509,
+        "modular_energy_change": 0.0,
+        "relative_entropy": 0.0,
+        "wide_entropy": 2.4152078501327607,
+        "wide_mutual": 0.3450922558043663
+      },
+      {
+        "s": 0.1,
+        "entropy_A": 2.069800500905396,
+        "entropy_B": 2.069800500905174,
+        "entropy_union": 3.9764454766831676,
+        "mutual": 0.1631555251274026,
+        "modular_energy_change": 0.0016820567656889553,
+        "relative_entropy": 0.0005318720998818806,
+        "wide_entropy": 2.4174212749519146,
+        "wide_mutual": 0.34536454437993136
+      },
+      {
+        "s": 0.3,
+        "entropy_A": 2.0747372145066274,
+        "entropy_B": 2.0747372145074072,
+        "entropy_union": 3.985352499052114,
+        "mutual": 0.16412192996192054,
+        "modular_energy_change": 0.011435799773225326,
+        "relative_entropy": 0.005348901506186983,
+        "wide_entropy": 2.4286602243570337,
+        "wide_mutual": 0.3468741133444393
+      },
+      {
+        "s": 0.6,
+        "entropy_A": 2.0891718251628473,
+        "entropy_B": 2.089171825163027,
+        "entropy_union": 4.011430993735086,
+        "mutual": 0.1669126565907888,
+        "modular_energy_change": 0.047590825419314225,
+        "relative_entropy": 0.027069316496056012,
+        "wide_entropy": 2.4619653204941483,
+        "wide_mutual": 0.3516647364136052
+      }
+    ]
+  }
+]

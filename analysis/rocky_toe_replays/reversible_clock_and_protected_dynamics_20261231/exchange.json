@@ -1,0 +1,201 @@
+{
+  "affine_control": [
+    {
+      "q": 3,
+      "parent_determinants": 84,
+      "daughter_determinants": 36,
+      "syndrome_dimension": 27,
+      "physical_loss_matrix_entries": 252,
+      "logical_control_exact_residual": 0,
+      "ET_daughter_residual": 0,
+      "different_direction_pairs": 27,
+      "offdiagonal_body_lower": 2,
+      "ET_body_upper": 3
+    },
+    {
+      "q": 5,
+      "parent_determinants": 53130,
+      "daughter_determinants": 12650,
+      "syndrome_dimension": 125,
+      "physical_loss_matrix_entries": 265650,
+      "logical_control_exact_residual": 0,
+      "ET_daughter_residual": 0,
+      "different_direction_pairs": 250,
+      "offdiagonal_body_lower": 4,
+      "ET_body_upper": 5
+    }
+  ],
+  "gate_synthesis": [
+    {
+      "q": 3,
+      "shifted_contact_weights": [
+        0,
+        2,
+        2
+      ],
+      "CZ_residual": 5.978733960281817e-16,
+      "SUM_residual": 5.957484954004987e-16,
+      "Radon_projector_checks": 9,
+      "projector_residual": 1.5700924586837752e-16,
+      "logical_hopping_residual": 5.0689055658873405e-16,
+      "reciprocal_pair_phase_mod_q": 1
+    },
+    {
+      "q": 5,
+      "shifted_contact_weights": [
+        0,
+        4,
+        1,
+        1,
+        4
+      ],
+      "CZ_residual": 3.376611507232129e-16,
+      "SUM_residual": 5.719540679433609e-16,
+      "Radon_projector_checks": 25,
+      "projector_residual": 4.710277376051326e-16,
+      "logical_hopping_residual": 1.1102230246251565e-15,
+      "reciprocal_pair_phase_mod_q": 3
+    }
+  ],
+  "dispersion": {
+    "Bloch_checks": 771,
+    "residual": 3.330961559535311e-16,
+    "velocity_identity_checks": 771,
+    "branches": [
+      {
+        "theta1": 0.37,
+        "theta2": 0.44,
+        "gap": 0.07,
+        "velocity_squared": 0.15415214372846792,
+        "zone_edge_gap": 2.331592653589793,
+        "exact_max_group_velocity": 0.361615431964962
+      },
+      {
+        "theta1": 0.6,
+        "theta2": 0.6,
+        "gap": 0.0,
+        "velocity_squared": 0.31882112276166324,
+        "zone_edge_gap": 1.9415926535897932,
+        "exact_max_group_velocity": 0.5646424733950354
+      },
+      {
+        "theta1": 0.6,
+        "theta2": 0.3,
+        "gap": 0.3,
+        "velocity_squared": 0.1693927420185106,
+        "zone_edge_gap": 2.241592653589793,
+        "exact_max_group_velocity": 0.29552020666133955
+      }
+    ],
+    "continuum_mass": 0.35,
+    "continuum_speed": 0.5646424733950354,
+    "refinement": [
+      {
+        "refinement": 8,
+        "max_energy_error": 0.002553489405891396,
+        "max_generator_comparison": 0.12213408123983333
+      },
+      {
+        "refinement": 16,
+        "max_energy_error": 0.0006378827884969684,
+        "max_generator_comparison": 0.061708060631352486
+      },
+      {
+        "refinement": 32,
+        "max_energy_error": 0.00015943999686807153,
+        "max_generator_comparison": 0.030990990242887158
+      },
+      {
+        "refinement": 64,
+        "max_energy_error": 3.9858078969112753e-05,
+        "max_generator_comparison": 0.015526777881400384
+      },
+      {
+        "refinement": 128,
+        "max_energy_error": 9.964399381834355e-06,
+        "max_generator_comparison": 0.0077708373801882455
+      }
+    ]
+  },
+  "interacting": {
+    "bound_band": [
+      {
+        "K": 0,
+        "energy": -4.333333333333333,
+        "finite_chain_energy": -4.333333333333336,
+        "prob_residual": 2.498001805406602e-16,
+        "localization_ratio": 0.6666666666666666,
+        "gap_to_scattering": 0.3333333333333333
+      },
+      {
+        "K": 1.0471975511965976,
+        "energy": -4.0,
+        "finite_chain_energy": -3.9999999999999982,
+        "prob_residual": 7.771561172376096e-16,
+        "localization_ratio": 0.5773502691896258,
+        "gap_to_scattering": 0.5358983848622453
+      },
+      {
+        "K": 1.5707963267948966,
+        "energy": -3.666666666666667,
+        "finite_chain_energy": -3.6666666666666683,
+        "prob_residual": 1.1102230246251565e-16,
+        "localization_ratio": 0.47140452079103173,
+        "gap_to_scattering": 0.8382395419204766
+      },
+      {
+        "K": 2.0943951023931953,
+        "energy": -3.3333333333333335,
+        "finite_chain_energy": -3.333333333333335,
+        "prob_residual": 5.551115123125783e-16,
+        "localization_ratio": 0.3333333333333334,
+        "gap_to_scattering": 1.333333333333333
+      },
+      {
+        "K": 3.141592653589793,
+        "energy": -3.0,
+        "finite_chain_energy": -3.0,
+        "prob_residual": 5.271098971615262e-82,
+        "localization_ratio": 4.082155997157844e-17,
+        "gap_to_scattering": 3.0
+      }
+    ],
+    "bound_inertial_mass": 1.5,
+    "bare_hopping": 1.0,
+    "attraction": -3.0,
+    "Floquet_two_particle_sites": 24,
+    "Floquet_steps": 32,
+    "Floquet": [
+      {
+        "contact_phase": 0,
+        "adjacent_probability": 0.2030779347189622,
+        "mean_separation": 5.67267763186005,
+        "norm_residual": 1.9984014443252818e-15
+      },
+      {
+        "contact_phase": 2.5132741228718345,
+        "adjacent_probability": 0.8183801181024357,
+        "mean_separation": 1.5423335654110957,
+        "norm_residual": 1.1102230246251565e-15
+      }
+    ],
+    "Trotter": [
+      {
+        "steps": 4,
+        "operator_norm_error": 0.06371829323093157
+      },
+      {
+        "steps": 8,
+        "operator_norm_error": 0.015659561965920884
+      },
+      {
+        "steps": 16,
+        "operator_norm_error": 0.0038983198266409097
+      },
+      {
+        "steps": 32,
+        "operator_norm_error": 0.0009735488357314517
+      }
+    ]
+  }
+}
