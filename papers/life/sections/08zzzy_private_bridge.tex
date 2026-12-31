@@ -1,0 +1,88 @@
+\section{The capacity and price of a private bridge}\label{sec:private-bridge}
+Can a choice of geometry itself carry a protected message? Section~\ref{sec:flux-code} used a coherent route register to hide a qubit from a gauge link. Here we let that register carry unknown amplitudes. There are two answers, depending on whether the old qubit must remain separately addressable.
+
+\subsection{A sharp one-use bound}
+Keep the bare two-hub isometry, the route register on the receiver side and only the bridge on the environment side. We consider subspace dimension for one use, with coherent control of the ten port permutations. Write $S$ for the safe route and $A,B,C$ for the three rows of the earlier trine table in order. The link has fixed interiors in its representation sectors, so privacy means scalar compression of four effects. This is the \href{https://arxiv.org/abs/1407.1350}{private subspace} formulation of erasure recovery. In route coordinates all effects are block diagonal because the register is retained. Within each row they are identical including the scalar parts. Write $P_D$ for the route class projectors, $R,T$ for octet and high-spin effects and $M$ for their joint effect. Suppressing identity factors,
+\[
+ 10I-12R=P_S+P_A,\qquad 12T-2I=P_S+P_B .
+\]
+On $S$, $M=I/4$. Within $A,B,C$ respectively it is
+\[
+ M_D=m_D I+H_D/18,\qquad
+ (m_A,m_B,m_C)=(1/9,7/36,1/9),
+\]
+where $H_D=n_z Z+n_x X$ is the corresponding trine reflection. \C{L1510}
+
+First retain the original qubit unchanged. For a route isometry $V$ require privacy on $V\otimes I_2$. Independence of the two trine coordinates forces the three compressed row projectors to agree. The first marginal then forces the safe compression to be scalar. Its rank is at most one, so for more than one route state it vanishes. The three remaining compressions must each be $I/3$. Each row has only three slots. The maximum is therefore a qutrit together with the old qubit, and every maximizer up to input basis is
+\[
+ V=\frac1{\sqrt3}\begin{pmatrix}I_3\\U\\W\end{pmatrix},\qquad U,W\in U(3).
+\]
+Its bridge probabilities in order $00,01,10,11$ are $(10,4,48,10)/72$. \C{L1511}
+
+Now allow arbitrary joint encoding in the twenty-dimensional input. Both marginal combinations above have rank eight. On any private subspace of dimension greater than eight their compressions would have to vanish, leaving only the six dimensions of $C$. Eight is attainable. Pair each of the three $A$ slots with a distinct $B$ slot. For each sign take the equal superposition of the corresponding $H_A$ eigenvector with the opposite-sign $H_B$ eigenvector. This gives six columns. Pair the two orthogonal qubit states in $S$ with the negative eigenstate in two distinct $C$ slots, again with equal amplitudes. The eight orthogonal columns give marginal combinations $I/2$ and joint effect $11I/72$. All off-diagonal terms vanish in these paired eigenbases. Without $S$ the same rank argument gives a maximum of six. \C{L1512}
+
+\paragraph{An invariant price for the extra dimensions.}
+In fact every eight-dimensional solution has the same probabilities. Write $D$ for the compressed safe projector, $p,q$ for the two scalar marginal combinations. The other three compressions are $pI-D,qI-D,(1-p-q)I+D$. The first two have rank at most six, forcing $p=q=\lambda_{\max}(D)$ by positivity. On $\ker D$ the third has eigenvalue $1-2p$. If positive it is positive definite on the entire space, impossible. Thus $p=q=1/2$ and $D$ has rank two. On its six-dimensional kernel the two occupied rows are scaled unitaries. Taking their normalized traces fixes $M$ there and hence everywhere. The probabilities are $(11,4,46,11)/72$. \C{L1513}
+
+Subtract the factor-preserving optimum from the unrestricted one for $E=b+3uc+3vw$. Then
+\[
+ \Delta\langle E\rangle=(v-u)/24,\qquad
+ \left.\Delta\langle E^2\rangle\right|_{u=v}=u^2/4 .
+\]
+Equal stiffness makes the mean cost identical, yet sector-wise evaluation of the earlier shell model shifts the larger code's mean mass by $-G_{\rm N}u^2/(8r)$ in its physical domain. This compares architectures. No link measurement distinguishes messages within either code. \C{L1514}
+
+\subsection{Which frames, and which mixing?}
+On the factor-preserving optimum suppose the algebra of route-only operations $M_3\otimes I_2$ is physically distinguished. Every unitary normalizing it implements an inner automorphism on the first factor. Removing this leaves its commutant. Thus the group is precisely the tensor image of $U(3)\times U(2)$. Each pair has a unique representative with $\det A\det B=1$, since $(zA,z^{-1}B)$ changes the determinant product by $z$. Equivalently the map $(a,b,t)\mapsto(t^{-2}a,t^3b)$ from $SU(3)\times SU(2)\times U(1)$ onto this subgroup has six-element kernel. Direct linear elimination gives normalizer dimension 12. Without the distinguished algebra every $U(6)$ frame is allowed. The bridge was itself built with gauge representations. This recovers the global group form under a structural assumption, with no independent derivation of the particle content. \C{L1515}
+
+Alternatively interpret the three slots as a mixing space. These interpretations compete. The same qutrit cannot independently supply color and generation. For the degenerate ground space of $3(I-VV^\dagger)$ the \href{https://arxiv.org/abs/quant-ph/9904011}{geometric connection} is
+\[
+ \mathcal A=(U^\dagger dU+W^\dagger dW)/3 .
+\]
+Cross curvature on independent row tangents $X,Y$ at the identity is $[X,Y]/9$, spanning $\mathfrak{su}(3)$. The trace is closed, giving determinant holonomy restricted to cube roots of unity. Set $W=I$, $U=\exp(i\theta P)$ with $P$ the projector on the uniform three-vector. One positive winding gives
+\[
+ B=I+(e^{-2\pi i/3}-1)P,\qquad
+ |B_{ij}|^2=1/3,\qquad
+ \mathrm{Im}(B_{11}B_{22}\overline{B_{12}B_{21}})=-1/(6\sqrt3).
+\]
+Reversal conjugates the result. A constant-speed rotating-frame computation at duration 1000 gives worst leakage $1.36\,10^{-6}$ and gate norm error $0.00293$ or less. Unlike the overlap searches in the repository's CKM scripts this gives a specified path with no fit. The drive supplies orientation. This is neither spontaneous CP violation nor a fit to quark mixing. \C{L1516}
+
+\subsection{Can occupation select a protected geometry?}
+Following the autonomous attachment question of Section~\ref{sec:autonomous-attachment}, make the three matchings between rows into quantum variables. Each edge of a triangle carries a permutation of three slots. Use the \href{https://arxiv.org/abs/1204.3873}{connection Laplacian} with quadratic form $\sum_{ij}\|x_i-P_{ij}x_j\|^2$ over undirected edges counted once. Gauge-fixing two edges leaves one loop permutation. Its invariant space is precisely the zero-mode space, with equal norms at all three vertices. Identity holonomy therefore supplies a maximal private route factor. One particle always has zero energy because every permutation fixes the uniform vector.
+
+For three spinless fermions Pauli exclusion sums the three lowest levels. For a loop eigenphase $\phi$ the levels are $2-2\cos((2\pi k+\phi)/3)$ for $k=0,1,2$. The resulting census is
+\[
+\begin{array}{c|r|r|c}
+\text{loop type}&\text{assignments}&\text{zero modes}&\text{filled energy}\\\hline
+\text{identity}&36&3&0\\
+\text{transposition}&108&2&1\\
+\text{three-cycle}&72&1&4(1-\cos(2\pi/9))
+\end{array}
+\]
+Thus filling favors a full private frame even though the single-particle ground energy cannot distinguish the choices. Filling all modes consumes them. The fermions here probe geometry, and are not simultaneously a free logical register. \C{L1517}
+
+Add $t$ times the sum of the three edge transposition graph Laplacians, acting trivially on fermions in the fixed slot basis. This defines a time-independent model on $216\binom93=18144$ states. A localized flat trial state gives $E_{\min}\leq9t$, while the filled energy bounds the nonflat weight from above by $E_{\min}$. Sparse diagonalization at $t=0.05,0.2,0.6$ gives respective flat probabilities $0.971919,0.584657,0.232126$ in the returned lowest states, against a uniform fraction $1/6$. This is a selection mechanism on a supplied graph, with no claim to have derived spatial dimension. \C{L1518}
+
+\subsection{Stiffness from a closed chain of exchanges}
+As a test of L1491 take the familiar \href{https://math.ucr.edu/~huerta/guts/guts.html}{five-mode exterior construction} with mode hypercharges $(-2,-2,-2,3,3)/6$. The mixed two-occupation sector carries the tensor action above. On the even degrees $0,2,4$ the three charge traces per normalized generator are respectively zero, $(3/2,3/2,5/2)$ and $(1/2,1/2,5/6)$. The two nontrivial degrees have the same ratios. \C{L1519}
+
+Supply a complex Gaussian cyclic exchange field with positive kernel $K=(1+x^2)I-x(D+D^\dagger)$, where $0<x<1$ and $D$ shifts around $L$ links with total phase $\phi$. Factoring $K$ gives $\det K=|1-x^L e^{i\phi}|^2$. Eliminating alternate sites for even $L$ gives $K_{L/2}(x^2)/(1+x^2)$ with the same loop phase. The curvature of the log determinant at zero phase is
+\[
+ \chi_L(x)=2x^L/(1-x^L)^2 .
+\]
+This gives an absolute dimensionless response for a specified exchange kernel. Arbitrarily different parameters between complete degrees preserve $1:1:5/3$ and the conditional $3/8$ angle at every blocking. Adding unit trace weight only on the mixed six states changes the unit-weight indices to $(3,7/2,7/2)$ and the angle's squared sine to $1/2$. The extra weight respects the subgroup. The calculation isolates which degeneracies matter and does not compute physical four-dimensional running. \C{L1520}
+
+\subsection{A force between two individually blind readouts}
+Replace the shell prescription by an independent scalar mediator test. Couple commuting binary octet and high-spin projectors $\widehat R,\widehat T$ to two points a distance $r$ apart with source $J=a\widehat R\,e_x+b\widehat T\,e_y$. This assumes coherent access to the two labels at separate locations. Minimizing $\kappa\phi^T L\phi/2-J^T\phi$ on the mean-zero cubic lattice gives $-J^TL^+J/(2\kappa)$. The self terms compress to scalars. The cross term on any leaky route has expectation gap
+\[
+ \frac{|ab|}{9\kappa}|L^+_{xy}|.
+\]
+Replacing the source projectors by their logical means before elimination gives zero contrast. Both private codes also give zero contrast internally. The inverse-distance tail comes from the supplied three-dimensional massless propagator. On a periodic side-256 grid the forward force at separation 12 divided by $1/(4\pi r(r+1))$ after removing the prefactor is $1.00449$. A scalar static response does not establish tensor gravity, universal coupling or a quantum mediator. \C{L1521}
+
+Finally a compressed energy need not generate closed logical motion. For a total pair phase $\pi$ on route $013$, insert $m$ successful code projections. The return block is
+\[
+ [I+(e^{i\pi/m}-1)M_A]^m\longrightarrow e^{i\pi M_A}.
+\]
+At $m=1024$ the phase separation is $0.34906562$ radians and worst rejection probability $0.001338$. One projection instead gives zero separation with worst rejection $5/9$. Frequent projection is an additional control resource. \C{L1522}
+
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/route_dynamics_20261231}{seven executable checks and reference tables} distinguish exact subspace results from numerical ground states and supplied physical models.
+

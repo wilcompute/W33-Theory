@@ -10561,5 +10561,96 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/force_moments.py",
   "kill": "a failed interpolation or positivity identity"
+ },
+ {
+  "id": "L1510",
+  "claim": "Ten bare bridge channels collapse to four exact effect classes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/routes.py",
+  "kill": "a different effect within one class"
+ },
+ {
+  "id": "L1511",
+  "claim": "A separately retained qubit admits exactly three private route slots at maximum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/routes.py",
+  "kill": "a fourth private slot"
+ },
+ {
+  "id": "L1512",
+  "claim": "The unrestricted one-use private dimension is eight",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/capacity.py",
+  "kill": "a ninth private column"
+ },
+ {
+  "id": "L1513",
+  "claim": "All eight-dimensional encoders give identical bridge probabilities",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/capacity.py",
+  "kill": "a distinct private distribution"
+ },
+ {
+  "id": "L1514",
+  "claim": "At equal stiffness the two optimal architectures agree in mean but differ in variance",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/capacity.py",
+  "kill": "a different second moment"
+ },
+ {
+  "id": "L1515",
+  "claim": "The route algebra normalizer on six levels has the determinant-one block group form",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/frames.py",
+  "kill": "an additional normalizing generator"
+ },
+ {
+  "id": "L1516",
+  "claim": "One uniform projector winding yields flat mixing and signed geometric invariant",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/mixing.py",
+  "kill": "wrong holonomy or modulus"
+ },
+ {
+  "id": "L1517",
+  "claim": "Filling three permutation network modes selects identity holonomy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/geometry.py",
+  "kill": "an equal nonflat minimum"
+ },
+ {
+  "id": "L1518",
+  "claim": "Transposition hopping changes flat weight in the finite filled network",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/geometry.py",
+  "kill": "failed sparse replay"
+ },
+ {
+  "id": "L1519",
+  "claim": "Even exterior degrees separately preserve normalized trace ratios",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/frames.py",
+  "kill": "a different degree trace"
+ },
+ {
+  "id": "L1520",
+  "claim": "Exact Gaussian ring blocking preserves the response ratio under complete degree weights",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/ring.py",
+  "kill": "incompatible Schur complement"
+ },
+ {
+  "id": "L1521",
+  "claim": "A supplied scalar field mediates a correlation force invisible to separate means",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/gravity.py",
+  "kill": "a nonscalar marginal"
+ },
+ {
+  "id": "L1522",
+  "claim": "Repeated projections recover the joint logical phase with vanishing rejection",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/route_dynamics_20261231/gravity.py",
+  "kill": "failure of the matrix limit"
  }
 ]
