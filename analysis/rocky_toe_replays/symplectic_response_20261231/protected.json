@@ -1,0 +1,36 @@
+{
+  "cyclotomic_reflection_checks": 3,
+  "logical_dimensions": 64,
+  "rus_first_success_history_counts": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "mean_rounds": 3,
+  "offline_gamma_amplitudes": [
+    1,
+    -2,
+    -2
+  ],
+  "gamma_prep_success": "9/64",
+  "gamma_prep_T_count_upper_per_attempt": 147,
+  "controlled_cycle_Fredkins": 8,
+  "controlled_cycle_Toffolis": 8,
+  "controlled_cycle_T_count_upper": 56,
+  "cat_native_patterns_corrected": 128,
+  "cat_adjacent_compare_checks": 6,
+  "cat_noisy_compare_edges": 11,
+  "cat_noisy_compare_min_cut": 3,
+  "cat_noisy_compare_distance": 3,
+  "cat_shift_and_one_wrong_outcome_cases": 2944,
+  "known_time_branch_inverse_checks": 2688,
+  "cat_phase_fault_wrong_reflection": true,
+  "cat_phase_fault_equal_spectral_input_fidelity": "1/9",
+  "all_assertions_passed": true
+}

@@ -1,0 +1,109 @@
+{
+  "graph_clocks": [
+    {
+      "n": 2,
+      "w": 1.0,
+      "gap": 2.0
+    },
+    {
+      "n": 4,
+      "w": 1.6180339887498951,
+      "gap": 3.2360679774997902
+    }
+  ],
+  "rectangle_optima": [
+    {
+      "d1": 1,
+      "d2": 1,
+      "D": 1,
+      "success": 0.25,
+      "D_times_error": 0.75
+    },
+    {
+      "d1": 1,
+      "d2": 3,
+      "D": 3,
+      "success": 0.4267766952966369,
+      "D_times_error": 1.719669914110089
+    },
+    {
+      "d1": 2,
+      "d2": 2,
+      "D": 4,
+      "success": 0.5625,
+      "D_times_error": 1.75
+    },
+    {
+      "d1": 2,
+      "d2": 5,
+      "D": 10,
+      "success": 0.6997595264191642,
+      "D_times_error": 3.0024047358083585
+    },
+    {
+      "d1": 3,
+      "d2": 3,
+      "D": 9,
+      "success": 0.728553390593274,
+      "D_times_error": 2.4430194846605344
+    },
+    {
+      "d1": 4,
+      "d2": 4,
+      "D": 16,
+      "success": 0.8181356214843423,
+      "D_times_error": 2.9098300562505237
+    },
+    {
+      "d1": 5,
+      "d2": 8,
+      "D": 40,
+      "success": 0.90487892647993,
+      "D_times_error": 3.8048429408028017
+    },
+    {
+      "d1": 8,
+      "d2": 8,
+      "D": 64,
+      "success": 0.9406018657828267,
+      "D_times_error": 3.801480589899093
+    },
+    {
+      "d1": 16,
+      "d2": 16,
+      "D": 256,
+      "success": 0.9830455785174967,
+      "D_times_error": 4.340331899520834
+    },
+    {
+      "d1": 32,
+      "d2": 32,
+      "D": 1024,
+      "success": 0.9954770484443797,
+      "D_times_error": 4.631502392955213
+    },
+    {
+      "d1": 64,
+      "d2": 64,
+      "D": 4096,
+      "success": 0.9988325677558675,
+      "D_times_error": 4.781802471966785
+    }
+  ],
+  "irregular_controls": 200,
+  "minimum_sampled_D_times_error": 0.75,
+  "stationary_twirl_checks": 4,
+  "matched_bank_four_signs": true,
+  "matched_bank_qfi": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "native_triangle_pointer_max_residual": 5.156303655746982e-16,
+  "coherent_pointer_checks": 20
+}

@@ -8356,5 +8356,117 @@
   "evidence": "papers/life/sections/08zzze_record_mass.tex",
   "kill": "failed tangent bound or a better deterministic uniform rate",
   "id": "L1194"
+ },
+ {
+  "id": "L1195",
+  "claim": "Exactly conserving independent irrational-clock sign discrimination has the specified convolution optimum, product sine envelope on rectangular reference, and universal finite reference dimension D error at least 1/(4D)",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/clock.py",
+  "kill": "failed covariant POVM optimum or finite-support gradient bound"
+ },
+ {
+  "id": "L1196",
+  "claim": "A four-level complementary stationary correlated clock-bank history has two independent relational phase coordinates and exactly distinguishable sign states; a supplied triangle pointer records the signs conserving energy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/clock.py",
+  "kill": "failed energy, QFI or pointer revival"
+ },
+ {
+  "id": "L1197",
+  "claim": "Raw pure-record overlaps obey nonzero Berry Poisson brackets given by oriented triple invariants; complete spanning Bloch Gram records have the stated ranks for nonzero and zero total spin",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/gravity.py",
+  "kill": "failed bracket or quotient-rank calculation"
+ },
+ {
+  "id": "L1198",
+  "claim": "One additional complex reference mode gives six local commuting positive metric action coordinates and six relative phase momenta via the invertible six-circle radius metric map",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/gravity.py",
+  "kill": "failed Berry pullback or metric-chart rank"
+ },
+ {
+  "id": "L1199",
+  "claim": "Actual doubled radii chord measurements retain three hidden phase directions at checkerboards, and positive ordinary squared-chord exchange has a positive semidefinite gradient kinetic Hessian that cannot equal the ultralocal raw DeWitt form",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/gravity.py",
+  "kill": "failed native chord bracket, rank or kinetic congruence"
+ },
+ {
+  "id": "L1200",
+  "claim": "Initially zero auxiliary record dimensions reach affine-circuit curvature normal directions only quadratically; arbitrary symmetric normal on k affine-null directions requires k positive and k negative auxiliary signature directions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/gravity.py",
+  "kill": "failed affine-null Gram identity or inertia bound"
+ },
+ {
+  "id": "L1201",
+  "claim": "Actual compact ground reversible diffusion displacement variance exactly determines electric spectral correlations; finite-time deficit and Ward-moment Jensen inequality bound susceptibility and low acoustic-frequency inverse weight",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/photon.py",
+  "kill": "failed diffusion correlation or moment inequality"
+ },
+ {
+  "id": "L1202",
+  "claim": "Conditional mean continuous path displacement is a smooth periodic phase corrector with Hodge gain at least the slope deficit, approaching the finite-volume electric susceptibility optimum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/photon.py",
+  "kill": "failed semigroup or variational phase identity"
+ },
+ {
+  "id": "L1203",
+  "claim": "Exact truncated Wilson normal projection has uniform exponential locality in small Wilson norm, but at simple unit-mass crossover its derivative norm grows linearly in thickness and rules out uniform exponential tangential projection locality there",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/chiral.py",
+  "kill": "failed analytic bound or crossover derivative"
+ },
+ {
+  "id": "L1204",
+  "claim": "Interacting five-charge atoms on a finite tangential surface admit the specified small-global-norm separated band; two-cell complete CAR control validates perturbative gap, but the small Wilson-norm regime retains free doublers",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/chiral.py",
+  "kill": "failed many-site bath bound or two-cell verification"
+ },
+ {
+  "id": "L1205",
+  "claim": "Resource-controlled order-three whole-block permutation and qutrit Fourier readout inject activation reflections with input-independent probability and repeat-until-target mean three rounds, conditional on supplied protected resources",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/protected.py",
+  "kill": "failed all-branch unitarity or byproduct walk"
+ },
+ {
+  "id": "L1206",
+  "claim": "Varying native label shifts and adjacent shared-cat XOR differences distinguish all 128 allowed native shift patterns before branch use, while phase faults remain an obstruction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/protected.py",
+  "kill": "a syndrome collision or failed coherent branch correction"
+ },
+ {
+  "id": "L1207",
+  "claim": "Adaptive trace-word Gram expansion reconstructs any finite joint unitary tuple up to simultaneous conjugation with at most m d-to-the-fourth ordered character queries under supplied oracle access including reducible cases",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/novel.py",
+  "kill": "failed algebra closure or trace-representation equivalence"
+ },
+ {
+  "id": "L1208",
+  "claim": "Native H27 Weyl conjugate orientations have identical traces through word length three but distinct commutator traces at length four; signed detuning supplies the calibrated population discriminator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/novel.py",
+  "kill": "a shorter distinguishing word or failed fourth-word contrast"
+ },
+ {
+  "id": "L1209",
+  "claim": "Arbitrary signed weighted qudit-swap Hamiltonians have exact centered moments through order four determined by edge weights, triangles, touching pairs and four-cycles, with inverse unweighted graph counts from two probe dimensions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/redshift_moments.py",
+  "kill": "a permutation-word moment or graph inverse mismatch"
+ },
+ {
+  "id": "L1210",
+  "claim": "Uniform-coupling triangle-free swap networks cannot achieve nontrivial positive all-state spectral rescaling by geometry-only rewiring or changing edge count; complete W33 point and incidence spectra even have opposite skewness signs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/redshift_moments.py",
+  "kill": "a failed centered second/third moment rescaling condition"
  }
 ]

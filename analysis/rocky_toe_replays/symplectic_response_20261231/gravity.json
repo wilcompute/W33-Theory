@@ -1,0 +1,416 @@
+{
+  "bloch_rank_cases": [
+    {
+      "n": 3,
+      "total_spin_nonzero": true,
+      "record_rank": 3,
+      "poisson_rank": 2
+    },
+    {
+      "n": 4,
+      "total_spin_nonzero": true,
+      "record_rank": 5,
+      "poisson_rank": 4
+    },
+    {
+      "n": 5,
+      "total_spin_nonzero": true,
+      "record_rank": 7,
+      "poisson_rank": 6
+    },
+    {
+      "n": 6,
+      "total_spin_nonzero": true,
+      "record_rank": 9,
+      "poisson_rank": 8
+    },
+    {
+      "n": 7,
+      "total_spin_nonzero": true,
+      "record_rank": 11,
+      "poisson_rank": 10
+    },
+    {
+      "n": 8,
+      "total_spin_nonzero": true,
+      "record_rank": 13,
+      "poisson_rank": 12
+    },
+    {
+      "n": 9,
+      "total_spin_nonzero": true,
+      "record_rank": 15,
+      "poisson_rank": 14
+    },
+    {
+      "n": 6,
+      "total_spin_nonzero": false,
+      "record_rank": 9,
+      "poisson_rank": 6
+    },
+    {
+      "n": 8,
+      "total_spin_nonzero": false,
+      "record_rank": 13,
+      "poisson_rank": 10
+    },
+    {
+      "n": 10,
+      "total_spin_nonzero": false,
+      "record_rank": 17,
+      "poisson_rank": 14
+    }
+  ],
+  "bargmann_identity": "1/2 for orthonormal Bloch triple",
+  "canonical_metric_brackets": 108,
+  "metric_action_matrix_determinant": -1,
+  "shared_native_chord_poisson": "2*r^2*(2*sin(h)-sin(2*h))",
+  "checkerboard_fourier_cases": 196,
+  "generic_fourier_cases": 560,
+  "discrete_fourier_rank_histograms": [
+    {
+      "N": 4,
+      "histogram": {
+        "(6, 0, 6, 0)": 1,
+        "(6, 3, 6, 5)": 8,
+        "(6, 3, 9, 6)": 15,
+        "(6, 3, 6, 6)": 4,
+        "(6, 3, 8, 6)": 30,
+        "(6, 3, 7, 6)": 4,
+        "(6, 3, 7, 4)": 2
+      }
+    },
+    {
+      "N": 6,
+      "histogram": {
+        "(6, 0, 6, 0)": 1,
+        "(6, 3, 6, 5)": 8,
+        "(6, 3, 9, 6)": 173,
+        "(6, 3, 6, 6)": 4,
+        "(6, 3, 8, 6)": 24,
+        "(6, 3, 7, 6)": 4,
+        "(6, 3, 7, 4)": 2
+      }
+    },
+    {
+      "N": 8,
+      "histogram": {
+        "(6, 0, 6, 0)": 1,
+        "(6, 3, 6, 5)": 8,
+        "(6, 3, 9, 6)": 469,
+        "(6, 3, 6, 6)": 4,
+        "(6, 3, 8, 6)": 24,
+        "(6, 3, 7, 6)": 4,
+        "(6, 3, 7, 4)": 2
+      }
+    },
+    {
+      "N": 12,
+      "histogram": {
+        "(6, 0, 6, 0)": 1,
+        "(6, 3, 6, 5)": 8,
+        "(6, 3, 9, 6)": 1685,
+        "(6, 3, 6, 6)": 4,
+        "(6, 3, 8, 6)": 24,
+        "(6, 3, 7, 6)": 4,
+        "(6, 3, 7, 4)": 2
+      }
+    }
+  ],
+  "pachner_flat_distance_jacobian_rank": 14,
+  "pachner_normal_quartic_coefficient": "3/356",
+  "affine_normal_cone_cases": [
+    {
+      "added_spacelike": 1,
+      "added_timelike": 0,
+      "positive_normal": 0,
+      "negative_normal": 1,
+      "rank": 1
+    },
+    {
+      "added_spacelike": 1,
+      "added_timelike": 0,
+      "positive_normal": 0,
+      "negative_normal": 1,
+      "rank": 1
+    },
+    {
+      "added_spacelike": 0,
+      "added_timelike": 1,
+      "positive_normal": 1,
+      "negative_normal": 0,
+      "rank": 1
+    },
+    {
+      "added_spacelike": 2,
+      "added_timelike": 0,
+      "positive_normal": 0,
+      "negative_normal": 2,
+      "rank": 2
+    },
+    {
+      "added_spacelike": 1,
+      "added_timelike": 1,
+      "positive_normal": 1,
+      "negative_normal": 1,
+      "rank": 2
+    },
+    {
+      "added_spacelike": 0,
+      "added_timelike": 2,
+      "positive_normal": 2,
+      "negative_normal": 0,
+      "rank": 2
+    },
+    {
+      "added_spacelike": 3,
+      "added_timelike": 0,
+      "positive_normal": 0,
+      "negative_normal": 3,
+      "rank": 3
+    },
+    {
+      "added_spacelike": 2,
+      "added_timelike": 1,
+      "positive_normal": 1,
+      "negative_normal": 2,
+      "rank": 3
+    },
+    {
+      "added_spacelike": 0,
+      "added_timelike": 3,
+      "positive_normal": 3,
+      "negative_normal": 0,
+      "rank": 3
+    },
+    {
+      "added_spacelike": 5,
+      "added_timelike": 0,
+      "positive_normal": 0,
+      "negative_normal": 3,
+      "rank": 3
+    },
+    {
+      "added_spacelike": 3,
+      "added_timelike": 2,
+      "positive_normal": 1,
+      "negative_normal": 2,
+      "rank": 3
+    },
+    {
+      "added_spacelike": 0,
+      "added_timelike": 5,
+      "positive_normal": 3,
+      "negative_normal": 0,
+      "rank": 3
+    }
+  ],
+  "mixed_signature_surjectivity_controls": 10,
+  "phase_kinetic_mesh": [
+    {
+      "N": 4,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        9.797174393178824e-16,
+        7.999999999999998,
+        7.999999999999998,
+        7.999999999999998,
+        7.999999999999999,
+        7.999999999999999
+      ],
+      "max_per_k2": 3.2422778765548084
+    },
+    {
+      "N": 4,
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        8.0,
+        8.0,
+        15.999999999999998,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "max_per_k2": 3.242277876554809
+    },
+    {
+      "N": 4,
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "phase_kinetic_eigenvalues": [
+        15.999999999999998,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "max_per_k2": 2.1615185843698725
+    },
+    {
+      "N": 8,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        3.3137084989847607,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "max_per_k2": 6.484555753109618
+    },
+    {
+      "N": 8,
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        9.65685424949238,
+        9.65685424949238,
+        10.828427124746188,
+        11.31370849898476,
+        10.828427124746188,
+        10.828427124746188
+      ],
+      "max_per_k2": 9.1705466920121
+    },
+    {
+      "N": 8,
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "phase_kinetic_eigenvalues": [
+        17.656854249492376,
+        17.65685424949238,
+        17.656854249492376,
+        19.31370849898476,
+        19.31370849898476,
+        19.31370849898476
+      ],
+      "max_per_k2": 10.436734963414478
+    },
+    {
+      "N": 16,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        1.125218270688208,
+        1.17157287525381,
+        1.17157287525381,
+        1.17157287525381,
+        1.17157287525381,
+        1.17157287525381
+      ],
+      "max_per_k2": 7.59712962841427
+    },
+    {
+      "N": 16,
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        3.3363572758385978,
+        3.3363572758385978,
+        3.425537950800014,
+        3.4683640211958275,
+        3.425537950800014,
+        3.425537950800014
+      ],
+      "max_per_k2": 11.245399933761906
+    },
+    {
+      "N": 16,
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "phase_kinetic_eigenvalues": [
+        6.507930151092408,
+        6.507930151092408,
+        6.507930151092408,
+        6.6727145516771955,
+        6.6727145516771955,
+        6.6727145516771955
+      ],
+      "max_per_k2": 14.423196511645541
+    },
+    {
+      "N": 32,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        0.30152822636139304,
+        0.3044818699548529,
+        0.3044818699548529,
+        0.3044818699548529,
+        0.3044818699548529,
+        0.3044818699548529
+      ],
+      "max_per_k2": 7.897718646133263
+    },
+    {
+      "N": 32,
+      "direction": [
+        1,
+        1,
+        0
+      ],
+      "phase_kinetic_eigenvalues": [
+        0.9017445423575938,
+        0.9017445423575938,
+        0.9075950761110763,
+        0.9104919662710991,
+        0.9075950761110763,
+        0.9075950761110763
+      ],
+      "max_per_k2": 11.808271836086687
+    },
+    {
+      "N": 32,
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "phase_kinetic_eigenvalues": [
+        1.7920128499393515,
+        1.7920128499393515,
+        1.7920128499393515,
+        1.8034890847151874,
+        1.8034890847151874,
+        1.8034890847151874
+      ],
+      "max_per_k2": 15.593100693280357
+    }
+  ],
+  "phase_hessian_relative_control": 1.2719792552573495e-08
+}

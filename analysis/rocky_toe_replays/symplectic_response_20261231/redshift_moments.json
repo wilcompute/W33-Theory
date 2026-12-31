@@ -1,0 +1,167 @@
+{
+  "exact_graph_dimension_weight_cases": 3522,
+  "matrix_controls": [
+    {
+      "name": "P4",
+      "n": 4,
+      "edges": 3,
+      "triangles": 0,
+      "four_cycles": 0,
+      "centered_moments": [
+        "8/3",
+        "-16/9",
+        "128/9"
+      ],
+      "std": 1.632993161855452,
+      "skew": -0.40824829046386224
+    },
+    {
+      "name": "star",
+      "n": 4,
+      "edges": 3,
+      "triangles": 0,
+      "four_cycles": 0,
+      "centered_moments": [
+        "8/3",
+        "-16/9",
+        "112/9"
+      ],
+      "std": 1.632993161855452,
+      "skew": -0.4082482904638631
+    },
+    {
+      "name": "triangle_tail",
+      "n": 4,
+      "edges": 4,
+      "triangles": 1,
+      "four_cycles": 0,
+      "centered_moments": [
+        "32/9",
+        "-16/27",
+        "752/27"
+      ],
+      "std": 1.8856180831641272,
+      "skew": -0.08838834764831836
+    },
+    {
+      "name": "square",
+      "n": 4,
+      "edges": 4,
+      "triangles": 0,
+      "four_cycles": 1,
+      "centered_moments": [
+        "32/9",
+        "-64/27",
+        "256/9"
+      ],
+      "std": 1.885618083164127,
+      "skew": -0.35355339059327356
+    },
+    {
+      "name": "P5",
+      "n": 5,
+      "edges": 4,
+      "triangles": 0,
+      "four_cycles": 0,
+      "centered_moments": [
+        "32/9",
+        "-64/27",
+        "752/27"
+      ],
+      "std": 1.8856180831641267,
+      "skew": -0.35355339059327373
+    },
+    {
+      "name": "K23",
+      "n": 5,
+      "edges": 6,
+      "triangles": 0,
+      "four_cycles": 3,
+      "centered_moments": [
+        "16/3",
+        "-32/9",
+        "208/3"
+      ],
+      "std": 2.309401076758503,
+      "skew": -0.2886751345948119
+    }
+  ],
+  "W33_point": {
+    "n": 40,
+    "M": 240,
+    "T": 160,
+    "Q": 1740,
+    "adjacent_pairs": 2640,
+    "moments": [
+      "640/3",
+      "1280/9",
+      "1226240/9"
+    ],
+    "skew": 0.04564354645876384,
+    "kurtosis": 2.99375
+  },
+  "W33_incidence": {
+    "n": 80,
+    "M": 160,
+    "T": 0,
+    "Q": 0,
+    "adjacent_pairs": 480,
+    "moments": [
+      "1280/9",
+      "-2560/27",
+      "1610240/27"
+    ],
+    "skew": -0.05590169943749474,
+    "kurtosis": 2.9484375
+  },
+  "two_dimension_moment_recovery": {
+    "P4": {
+      "M": 3,
+      "T": 0,
+      "A": 2,
+      "Q": 0
+    },
+    "star": {
+      "M": 3,
+      "T": 0,
+      "A": 3,
+      "Q": 0
+    },
+    "triangle_tail": {
+      "M": 4,
+      "T": 1,
+      "A": 5,
+      "Q": 0
+    },
+    "square": {
+      "M": 4,
+      "T": 0,
+      "A": 4,
+      "Q": 1
+    },
+    "P5": {
+      "M": 4,
+      "T": 0,
+      "A": 3,
+      "Q": 0
+    },
+    "K23": {
+      "M": 6,
+      "T": 0,
+      "A": 9,
+      "Q": 3
+    },
+    "W33_point": {
+      "M": 240,
+      "T": 160,
+      "A": 2640,
+      "Q": 1740
+    },
+    "W33_incidence": {
+      "M": 160,
+      "T": 0,
+      "A": 480,
+      "Q": 0
+    }
+  }
+}

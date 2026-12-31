@@ -1,0 +1,83 @@
+\section{Symplectic record geometry and observable dynamical response}\label{sec:symplectic-response}
+The prior spherical mass derivation uses explicit canonical variables and a supplied radial calibration, and therefore does not by itself provide the non-spherical gravitational phase space. This pass asks what can be reconstructed directly from quantum comparison geometry, and what extra resources must be physically supplied. It also replaces auxiliary static flux lifts by a dynamical test of the actual compact ground state.
+\subsection{The cost of reading independent irrational clocks}
+The two geometry clocks of Section~\ref{sec:coupled-exchange} have gaps $2J,2\varphi J$. Consider four equiprobable independent sign states $(|0\rangle\pm|1\rangle)^{\otimes2}/2$, and a finite independent reference with energy levels $2J(n+\varphi m)$. Exact energy conservation fixes the two integer occupation sums separately. In each total-energy sector the covariant sign-Fourier POVM is optimal by positivity of its seed and its fixed diagonal. For normalized reference amplitudes $c_{nm}$,
+\[
+ P_{\mathrm{opt}}=\frac1{16}\sum_{x,y}\left(\sum_{a,b=0,1}|c_{x-a,y-b}|\right)^2.
+\]
+On a $d_1\times d_2$ rectangle the optimizing envelopes are products of discrete sine vectors and
+\[
+ P_{\mathrm{opt}}=\cos^2\frac{\pi}{2(d_1+1)}\cos^2\frac{\pi}{2(d_2+1)}.
+\]
+The spectrum splits into cosets of $2J(\mathbb Z+\varphi\mathbb Z)$ for an arbitrary finite reference; cross-coset coherence cannot help. A discrete two-direction gradient inequality then gives error at least $1/(4D)$ for reference dimension $D$, with square sine rectangles attaining order $D^{-1}$. This quantifies independent reference resources for this four-hypothesis measurement, not arbitrary clock estimation. \C{L1195}
+
+The bound changes if the reference is already coherently matched to both clocks. A four-level complementary bank gives a stationary correlated history in one total-energy eigenspace,
+\[
+ |\Psi(\alpha,\beta)\rangle=\tfrac12\sum_{a,b=0,1}e^{i(a\alpha+b\beta)}
+ |a,b\rangle|r_{1-a,1-b}\rangle .
+\]
+Its reduced clocks are phase blind but the joint relational states have quantum Fisher matrix $I_2$ for the two phase parameters. The four sign states are orthogonal and distinguishable by conserving projectors. The prior static triangle bank can record such a sign coherently into an orthogonal equal-energy data pointer and returns its phase bank at the calculated revival time. The conditional block projectors and final readout duration are supplied; an absorbing autonomous trigger is not established. \C{L1196}
+\subsection{Raw comparisons are not canonical gravitational positions}
+For independent normalized complex records $P_i=|z_i\rangle\langle z_i|$ with pure-state Berry symplectic structure, the comparison observables $f_{ij}=\operatorname{tr}(P_iP_j)$ satisfy
+\[
+ \{f_{ij},f_{ik}\}=-i\operatorname{tr}(P_i[P_j,P_k])
+\]
+(up to the common Berry normalization). The right side is an oriented triple Bargmann invariant, generically nonzero. For spanning Bloch records the complete Gram map has rank $2n-3$; the induced comparison Poisson rank is $2n-4$ when total spin is nonzero and $2n-6$ at zero total spin. Thus a full set of ordinary lengths cannot simply be identified with mutually commuting ADM coordinate fields. The comparison algebra records orientation in addition to its symmetric overlap data. \C{L1197}
+
+A normalized six-component pure record has only five independent action--phase pairs. Adding exactly one additional reference mode to make $\mathbb{CP}^6$ produces six local commuting actions $I_j$ and six relative phases $\theta_j-\theta_0$; fixed phases alone have zero Berry pullback. The six-radius pointwise metric $g=\sum_j I_j a_j a_j^T$ gives an invertible linear coordinate map in the six-action domain. Cotangent congruence therefore constructs six exact local metric-momentum pairs from the reference-extended record symplectic structure. Momenta are compact phases and the chart only covers its positive action domain. Neither Einstein dynamics nor an unconstrained global ADM chart follows. \C{L1198}
+For actual chords $q_{xy}=\sum_j|z_x^j-z_y^j|^2$ the bracket on this chart is still nonzero for lengths sharing a vertex: at the homogeneous six-circle background, the unscaled bracket of the $e_1,e_2$ edges is $2r^2(2\sin h-\sin2h)$. The six doubled types repair the static radius-injectivity theorem, but their differential at each nonzero checkerboard has six action directions and just three phase directions, rank nine, with three linearly hidden momentum combinations. The comparison Poisson rank is six there. Moreover the homogeneous phase Hessian of a natural positive nearest-link squared-chord exchange is positive semidefinite, with a vanishing uniform phase mode. Congruence into metric momenta preserves inertia; it cannot become the ultralocal nondegenerate signature $(5,1)$ of the raw DeWitt kinetic term. Even projected positive tensor kinetic coefficients would have different small-momentum scaling. This pinpoints a missing saddle/constraint or different interaction in the native model. \C{L1199}
+
+The Lorentzian three-to-three defect of Section~\ref{sec:record-mass} is annihilated by flat-point tangent displacements. An affine circuit with weights $w_i$ satisfying $\sum w_i=0$ has, after adding extrinsic coordinates $y_i$, the exact normal relation
+\[
+ \sum_{i<j} w_iw_j\,\delta q_{ij}=-\left\|\sum_i w_i y_i\right\|^2.
+\]
+Thus the rank-one Hessian defect enters only at fourth order in initially zero auxiliary coordinates under the stated flat matching; purely spacelike lifts access only one sign of the missing Gram normal. More generally for affine-null frame $W$, $W^T\delta D W=-2(Y^TW)^T\eta(Y^TW)$; arbitrary symmetric normal matrices on a $k$-dimensional null space require at least $k$ positive and $k$ negative auxiliary signature directions, and that number suffices. Flat-embedding Pachner agreement cannot be extrapolated to first-order dynamical curvature. \C{L1200}
+\subsection{A direct compact photon observable from continuous paths}
+For the actual finite-volume compact Wilson ground $\Omega$, its ground-state conjugate reversible diffusion has drift $U\nabla\log\Omega$ and diffusion coefficient $\sqrt U$ in link-angle coordinates. Follow a real continuous displacement of a transverse normalized link probe $f$ over time $t$, including winding rather than resetting to a fundamental chart. Its stationary variance $V_f(t)$ satisfies the exact spectral identity
+\[
+ V_f(t)=Ut-2U^2\int_0^t(t-s)
+ \langle E_f\Omega,e^{-s(H-E_0)}E_f\Omega\rangle ds .
+\]
+In particular $V_f''(t)=-2U^2 C_E(t)$. This accesses electric spectral information through actual positive path probabilities, not derivatives of independently rounded integer representatives. For the inverse spectral measure $d\nu=2U\sum|\langle n|E_f|0\rangle|^2\omega_n^{-1}\delta_{\omega_n}$, its mass $S=2U\chi_E\le1$; the Ward second moment is $UK\bar c\lambda$ for the stated curl eigenvalue. With $F(x)=1-(1-e^{-x})/x$,
+\[
+ d(t)=1-\frac{V_f(t)}{Ut}=\int F(t\omega)d\nu.
+\]
+Concavity of $F(\sqrt x)$ bounds $d(t)\le S F(t\sqrt{UK\bar c\lambda/S})$. Inverting gives an explicit susceptibility lower bound from a finite path test. A positive uniform deficit at acoustic time $t=\tau/\sqrt\lambda$ forces low-frequency inverse spectral weight; a uniform nonzero gap instead gives deficit $O(\lambda)$. Neither assumption has yet been established for the actual fixed-coupling three-dimensional ground. \C{L1201}
+
+The conditional mean continuous displacement $m_t(A)=\mathbb E_A[f\cdot(A_t-A_0)]$ is itself a smooth periodic scalar corrector, even when static lifts cannot be differentiated. Its variational Hodge gain equals $(\int q\,d\nu)^2/(\int q^2\,d\nu)$, $q=1-e^{-t\omega}$, and is at least $\int q\,d\nu=1-V_f'(t)/U$. This is a constructive route to an admissible soft phase from actual dynamics, conditional on a nonvanishing path suppression. Finite Wilson rotor spectral and trajectory simulations verify the identity. They do not prove the infrared bound in three dimensions. \C{L1202}
+\subsection{Why the exact projected wall loses uniform locality at a crossover}
+For a finite-range self-adjoint tangential Wilson operator $r=M/J$, the truncated normal chain's exact zero-mode isometry has components
+\[
+ Z_j=r^j\left(\sum_{a=0}^{L-1}r^{2a}\right)^{-1/2}.
+\]
+For $\|r\|\le\rho<1$ the massive gap is uniformly at least $J(1-\rho)$; a complex-analytic power series proves uniform exponential tangential locality of $Z_j$ even with static noncommuting gauge links. A commutator norm bound controls compression of a tangential kinetic operator. But a translation-invariant Wilson crossover $r(k)=1$ with nonzero derivative has
+\[
+ \|\partial_k P_L(k)\|=|r'|\sqrt{(L^2-1)/12},
+ \qquad P_L=ZZ^* .
+\]
+Hence the first absolute Fourier moment of the exact all-momentum projection grows at least linearly in thickness, ruling out a uniform exponential locality bound of this projection across the crossover. Keeping the norm uniformly small everywhere makes the unwanted eight corner Weyl nodes localize on the same side as the physical one. This obstruction concerns exact projection, not general local interacting boundary dynamics. \C{L1203}
+
+The projected sextic mirror atoms can be put at every tangential site of a finite surface. A many-site perturbation theorem separates a physical Fock band of dimension $2^{10N}$ in a controlled small global Wilson norm regime, with thickness suppression of the residual mirror coupling. The extensive bath estimate requires coupling to scale with finite size and does not remove the unwanted modes. An actual two-cell calculation includes all ten CAR hopping channels in a 20-mode system (full dimension $1,048,576$); at coupling $0.04$ the computed neutral spin-zero-weight sector gap is approximately $0.934726$, with a rigorous full-gap lower bound $0.13432$. The many-site construction and its locality limitation identify a more precise target than an isolated onsite gap, but not a fixed-speed interacting chiral continuum. \C{L1204}
+\subsection{A protected coherent activation reflection}
+Let $C$ be an order-three cyclic permutation of complete encoded data blocks. Prepare a control qutrit with amplitudes $(1,-2,-2)/3$, apply controlled $C^r$ and Fourier-measure. All outcomes produce a unitary $G_m=I-2P_{C=\omega^m}$ with probability $1/3$ independent of the input; $G_0$ is the desired triangle activation reflection, and $G_0G_1G_2=-I$. Tracking the projective two-bit reflection product and repeating until the required element gives a mean of three rounds, with no destructive unsuccessful outcome. The magic resource and protected controlled permutation must be supplied; a bare cat phase fault can silently substitute one reflection for another. \C{L1205}
+For a seven-ququart shared control cat with the native varying binary label frames, adjacent label XOR checks distinguish all $2^7=128$ native chirality shift patterns, because any two equal-syndrome patterns differ by a constant translation and the allowed nonzero shifts vary across columns. This protects arbitrary native shifts occurring before branch use or between checks without resolving the coherent branch label. General phase errors remain logical. Faults occurring during a controlled operation may imprint branch-dependent data syndromes, requiring genuinely coherent verification and fault timing control rather than simply recovering the data afterward. \C{L1206}
+\subsection{General non-Abelian connection records}
+Given a tuple of $m$ unitary holonomies on a $d$-dimensional color space and an oracle for ordered traces of their words, adaptive Hilbert--Schmidt Gram expansion of the unital generated matrix algebra stops in rank $r\le d^2$. Gram entries determine left-multiplication matrices and the normalized trace, and together with the adjoint identify the finite-dimensional matrix $*$-representation up to simultaneous unitary conjugation (including multiplicities and reducible blocks). At most $m r^2\le m d^4$ character queries suffice in the given expansion scheme, with bounded word length. This is a constructive finite oracle protocol within established trace-invariant theory, not a claim of new trace-completeness theory. The 81-loop generic SU(3) experiment uses 6461 cached raw word queries; a separate regular-anchor compiler uses 996. \C{L1207}
+
+A native $H_{27}$ Weyl pair and its complex conjugate have identical mixed-word traces of lengths up to three. At length four, their commutator traces are $3\omega$ and $3\bar\omega$. This is the first orientation witness in the specified word alphabet; conjugate orientations are genuinely different even if their individual loop and short mixed traces coincide. An isolated detuned square population readout has a calibrated fifth-order contrast of $\sqrt3/6$ in the chosen normalization. It reads non-Abelian information orientation, not an explanation of observed particle chirality. \C{L1208}
+\subsection{Exchange spectral moments constrain universal redshift}
+For an arbitrary simple graph of identical $d$-level registers, consider the supplied Hamiltonian $H=J\sum_e w_e S_e$ with pair swaps. Let $m=1/d, v=1-m^2$ and $\mu_k$ denote normalized full-space centered spectral moments divided by $J^k$. The normalized trace of a permutation is $d^{c(\pi)-N}$. Counting all two-, three- and four-exchange words yields
+\[
+ \mu_2=v\sum_e w_e^2,\qquad
+ \mu_3=2mv\left(3\sum_{\triangle}w_aw_bw_c-\sum_e w_e^3\right).
+\]
+Writing $W_4=\sum w_e^4$, $P=\sum_{e<f}w_e^2w_f^2$, $A$ for the same sum over touching edges, $T_4=\sum_\triangle w_aw_bw_c(w_a+w_b+w_c)$, and $Q_4$ for the weighted unoriented square sum, the fourth moment is
+\[
+ \mu_4=(1+2m^2-3m^4)W_4+6v^2P-2vA+
+ 4v(1-6m^2)T_4+24m^2vQ_4.
+\]
+These are exact for arbitrary signs, weights, and graph size. At known unweighted coupling, moments measured in dimensions two and three reconstruct the edge, triangle, touching-pair and square counts. Exact word-count controls cover 3522 graph/dimension/weight combinations. \C{L1209}
+A universal positive scaling $u$ of the complete centered spectral distribution must obey $u^2=\sum (w'_e)^2/\sum w_e^2$ at fixed $J$. Unweighted fixed-edge rewiring can produce no nontrivial universal scale. Even varying edge counts between triangle-free graphs at equal $J$ cannot: their standardized skewness is $-2m/\sqrt{vM}$, which forces $M'=M$. For arbitrary relabeling, reverse Hilbert--Schmidt triangle inequality gives a lower residual of the difference of the two rescaled centered RMS energies. This is an all-state microscopic comparator, not a claim of failure of gravitational redshift for a selected low-energy observer. The W33 point and Levi graphs even have opposite skewness signs, so their entire normalized exchange spectra cannot be related by a positive rescaling. It identifies a necessary replacement for geometry-only uniform clock dilation with fixed swap weights. \C{L1210}
+
+\paragraph{Reproducibility and limitations.}
+The seven independent reports and executable certificates are in the \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/symplectic_response_20261231}{symplectic response packet}. No full Einstein dynamics from microscopic records, fixed-coupling compact continuum pole, localized doubler-free interacting chiral surface, or fully fault-tolerant autonomous computation is claimed.
