@@ -1,0 +1,93 @@
+\section{The energy and statistical price of choosing an exchange}\label{sec:exchange-thermodynamics}
+A candidate graph, an availability cost and the sign of hopping were supplied in Section~\ref{sec:autonomous-attachment}. Here we realize some of these quantities through physical spin interactions and ask whether the resulting coordination survives both dynamical and thermal variation. We also test the distinct gauge responses and the directional record needed for tensor gravity. The parallel private-bridge results demonstrate a different occupation mechanism for selecting protected geometry. The constructions below retain their separate assumptions.
+
+\subsection{Native availability, and the sign trap}
+Two spin-half constituents at candidate $i$ form total $T_i$ and triplet projector $P_i$. Antiferromagnetic energy $c_0(s_{i1}\cdot s_{i2}+3/4)=c_0 P_i$ makes the singlet inactive and a triplet ready. The spin deviation $N_i=P_i-T_i^z$ defines a marker. In the one-marker sector it is the only $t_0$ triplet among polarized $t_+$ triplets. Transverse exchange $J(T_i^+T_j^-+T_i^-T_j^+)/2$ has positive hopping $J$, annihilates a singlet, and has no polarized-spectator diagonal energy. The exact local operator $A^+=-[D^++\{T^z,D^+\}]/(2\sqrt2)=\ket{t_+}\!\langle s|$, with $D^+=s_1^+-s_2^+$, creates readiness by absorbing a finite reservoir quantum. The total triplet-plus-reservoir budget and marker count are conserved. The cost at fixed budget is $c=c_0-\omega_R$, not an independent graph penalty. Complete physical dimer-reservoir matrices through dimension 1280 verify these identities. The controlled screened data contact is still supplied. \C{L1523}
+
+After projecting onto the native Bell attachment bands, positive transverse exchange gives vacancy hopping $J/d$ and the prior coordination theorem. Including all ready subsets, the autonomous projected dimension is $M2^{M-1}d^{M-1}$. For $M=6,d=3,J=1,c=.15$ this is 46,656. At reservoir coupling $\gamma=.001,.01,.04$ the probability of four ready candidates is $0.999466,0.949905,0.583184$. Reversing the hopping sign selects all five candidates with probability $.987994$ at $M=5,\gamma=.01$. But ordinary isotropic Heisenberg adds the exact non-removable diagonal $J(m-1)(m-2)/2$; at $c\geq0,d\geq2$ no optimal count exceeds two. Positive direct hopping, negative second-order virtual hopping and positive third-order relay hopping are physically different. \C{L1524}
+
+An explicit two-level polarizable mediator on each edge with energy $\Delta\ket1\!\langle1|+b(T_i^z+T_j^z)X$ responds with $f(s)=(\Delta-\sqrt{\Delta^2+4b^2 s^2})/2$. For $J=1,\Delta>2$ choose $b$ so that $1+f(2)-2f(1)=0$, and add its linear counterterm. This cancels the isotropic static diagonal exactly on binary polarized values. However marker motion changes the mediator records:
+\[
+J_{\rm eff}/J=r_{21}^{2(m-2)}r_{10}^{2(M-m)}
+\leq\max(r_{21},r_{10})^{2(M-2)} .
+\]
+Here $r_{ab}$ are positive overlaps of the two corresponding mediator ground states, strictly below one at finite parameters. Thus static energetic repair can freeze the dynamics exponentially with candidate capacity. At $\Delta=5,M=500$ the bound is $2.03\,10^{-6}$. The full small mediator models corroborate the formula. The compensation and anisotropy remain supplied choices. \C{L1525}
+
+\subsection{Outside-box: the thermal obstruction}
+Take a pool of $M$ labeled possible neighbors with no preferred adjacency. For a chosen nonempty subset of $m$ ready candidates, the unused ports still carry $M-m$ data registers. Every subset therefore has $m d^{M-1}$ states. For the actual vacancy operator $T_m$ the dimension-normalized trace is
+\[
+a_m=\frac{\mathrm{Tr}\exp[-\beta tT_m/d]}{md^{m-1}},\qquad 1\leq a_m\leq e^{\beta t},
+\]
+by zero mean of the spectrum and lower energy $-t$. The annealed weight at linear cost $c(m-1)$ is proportional to $\binom Mm m e^{-\beta c(m-1)}a_m$. Ignoring $a_m$ gives exactly $1+\mathrm{Binomial}(M-1,p)$ with $p=(1+e^{\beta c})^{-1}$. The actual probability of any event lies between $e^{-\beta t}$ and $e^{\beta t}$ times this reference probability. Therefore for fixed finite temperature and finite cost $m/M\to p$ in probability, despite the exact cold optimum $d+1$. \C{L1526}
+
+The exact hook-content spectrum was evaluated at 121 parameter pairs. For $d=3,M=50,t=1,c=.2$, as $\beta$ increases through $1,3,10,30,80$ the most likely counts are $23,19,8,4,4$. At $\beta=3,M=1000$ the probability of fewer than 178 candidates is bounded by $10^{-32.3856}$. Keeping degree finite in this all-labeled-pool model at fixed temperature requires $c\geq\log M/\beta+O(1)$, incompatible at large $M$ with the cold interval $c<t/d$. This obstruction is about the chosen ensemble, not a statement that every physical geometry is thermally dense. It clarifies why a genuinely local pool or exact exclusion is essential. \C{L1527}
+
+\subsection{Outside-box: an exchange symmetry shell without linear cost}
+Retain one vacancy and $m-1$ $d$-color data labels on available slots. Instead of a chemical readiness penalty, supply positive pair permutation exchange $S_m=\sum_{i<j}(I+P_{ij})/2$. It is a central class sum and commutes with vacancy interchange. On the previous branching $\lambda\vdash m-1\to\mu$ with $\lambda$ of at most $d$ rows, the two eigenvalues are the added box content $k$ and
+\[
+s_\mu=\frac12\left[\binom m2+\sum_{\square\in\mu}\mathrm{content}(\square)\right].
+\]
+The zero-penalty subspace is the totally alternating slot representation, of dimension $\binom d{m-1}$. On it $T_m=-(m-1)I$. Its capacity is exactly $m\leq d+1$. For $m\geq d+2$, take any subset of $d+2$ slots. The local internal dimension is $d+1$ including the vacancy; the totally alternating component is absent, and the most column-like remaining shape $(2,1^d)$ gives a minimum penalty $(d+2)/2$. All other pair terms are positive. Thus with $H=tT_m/d+J S_m$, every $t,J>0$ selects exactly $m=d+1$ at zero temperature even with zero linear availability cost. The separation to other counts is at least $\min(t/d,J(d+2)/2)$. Two hundred forty spectral controls and twenty direct matrix checks agree. For $d=3,J=.05,t=1$ the $m=4$ ground is $-1$ versus $-.875$ at $m=5$. This is a new supplied exchange architecture, not an assertion that site relabeling is fermionic particle exchange. \C{L1528}
+
+If candidate permutations are gauge, imposing the trivial representation without a reference gives positive kinetic eigenvalue $m-1$ and loses the negative gain. A compensating one-dimensional sign representation permits the alternating shell and exactly caps available candidates at $d+1$. Accessing the saturated negative content for higher $m$ instead needs a larger irrep reference: at $d=3,m=4,5,6,7,8,9,10$ the minimum dimensions are $1,4,9,14,35,56,84$. Thus an orientation resource can have a concrete information capacity. A hard alternating constraint gives a finite candidate shell even at nonzero temperature; finite energetic penalties alone cannot keep $m$ bounded in the unlimited labeled pool, since the weight at $K+1$ eventually dominates all fixed $m\leq K$. The sign reference or the local pool has to be physically generated. \C{L1529}
+
+\subsection{Directional memory and gravitational inversion}
+The previous mixed TT-radiation inverse needs lapse and all five signed components of normal shear. A supplied pure three-mode Gaussian record
+\[
+\Psi(q)\propto\exp[-q^2/(4s)+i q^TCq/2],
+\quad C=C^T,\quad\mathrm{tr}C=0
+\]
+has position variance $sI$ and position-momentum covariance $sC$. Both position and momentum marginal distributions agree under $C\to-C$, while the mixed covariance changes sign. Free readout $q\pm t p$ along $n$ has variance difference $4ts\,n^TCn$. Hence the same record can encode a scalar clock ($s=\alpha$ in the supplied calibration) and oriented shear ($C=-B$). The full pure-state quantum Fisher matrix in an orthonormal traceless shear basis is $\mathrm{diag}(3/(2s^2),2s^2 I_5)$. Six antipodal icosahedral axes have traceless dyad frame eigenvalues $4/5$ on the entire five-dimensional space, so $C=(5/4)\sum_i r_i(n_i n_i^T-I/3)$ with $r_i=n_i^TCn_i$. The frame is tight and minimizes equal-weight worst-direction variance. \C{L1530}
+
+Insert this reconstructed shear and scalar lapse into the actual previous nonlinear mixed Einstein data inverse on a $21^3$ grid. Without noise the signed-shear error is below $1.7\,10^{-16}$. Independent finite-copy Gaussian statistics reveal a severe differentiation bottleneck: at $10^4,10^6,10^8$ shots per setting per node, the relative radiation errors are $12.10,1.211,.1227$ respectively; negative density fractions are $.466,.228,0$. Signed TT errors fall to $.002421$ at the largest count. This is not a feasible experimental specification; it is a quantitative condition on what native records must supply. Constraint-aware reconstruction and a physical map to $s,C$ are not yet derived. \C{L1531}
+
+\subsection{One microscopic matter loop couples two gauge faces}
+Use massive bipartite hopping on two incident hexagonal faces sharing an edge, with matrices in a supplied matter representation. Let $X,Y$ be based loop holonomies, $Z=\Re\mathrm{Tr}X+\Re\mathrm{Tr}Y$, $B=\Re\mathrm{Tr}(XY^\dagger)$. Squaring the hopping to $K$ on one bipartition, exact closed-walk moments through order five are
+\[
+11d,\quad39d,\quad161d+6Z,\quad719d+64Z,\quad3361d+480Z+10B.
+\]
+Filling the massive negative band induces a new relative-holonomy term $-35h^{10}B/(128\Delta^9)$, invisible to separate face spectra. The moment and covariance tests include 450 matrix checks. A common mass and hopping for the supplied Standard Model 15-dimensional family gives group quadratic trace weights $2:2:10/3$ and mixed quartic traces $1/4,11/36,1/6$ for color--weak, color--hypercharge, and weak--hypercharge. This confirms the ratio independently of the parallel Gaussian decimation, but common mass, representations and kinetic normalization are assumptions. \C{L1532}
+
+Quantize the shared electric link through its actual tensor intertwiners. In the orthonormal product/crossed loop basis for $SU(N)$ with $C_f=(N^2-1)/(2N)$ and $s^2=1-1/N^2$, the same-oriented shared-link Casimir and opposite-oriented one are respectively
+\[
+\begin{pmatrix}2C_f&s\\s&N-3/N\end{pmatrix},
+\quad N\begin{pmatrix}s^2&-s/N\\-s/N&1/N^2\end{pmatrix}.
+\]
+The $SU(2)$ and $SU(3)$ same-orientation conversion maxima are $3/4$ and $8/9$; the latter opposite case is $32/81$. The outside-loop Wilson operator at tenth order creates a pure shared-link singlet where the two-face product overlaps with magnitude $1/N$. Thus the interaction is not two independent group rotors. These are actual finite intertwiner matrices and supplied electric coefficient, not a four-dimensional running-coupling or confinement theorem. \C{L1533}
+
+\subsection{A protected acoustic pole with fixed local rates}
+On a noncompact cubic Maxwell lattice let $C$ denote curl. Supply local gauge-neutral linear jumps $\sqrt g[(CA)_p+i\eta(CE)_p]$ on plaquettes and symmetric neutral Wilson kicks. For a transverse mode with curl-Laplacian eigenvalue $\lambda$, exact drift poles are $-g\eta\lambda\pm iv\sqrt\lambda$. Symmetric Weyl kicks contribute diffusion but no first-moment damping. The normalized magnetic static response is
+\[
+\chi_B(0)=\frac1{v^2+g^2\eta^2\lambda}\geq\frac1{v^2+12g^2\eta^2}.
+\]
+At fixed $g,\eta$ the linewidth/frequency ratio tends to zero. The side-1024 example has $\omega=.00797669,\Gamma=1.05418\,10^{-5},\chi_B=.59171494$. This is a volume-uniform lower response and sharp retarded acoustic pole in a supplied local Gaussian open model, not a compact interacting vacuum. \C{L1534}
+
+Its stationary energy per mode is $(g\eta^2\omega^2+g+r a^2)/(4g\eta)$ for kick rate and strength $r,a$. The infrared occupation diverges as $1/\omega$ although energy density is finite. Moreover a nonzero finite-range linear jump cannot annihilate the exact Maxwell vacuum on an interval of momenta along an axis while cooling those modes on both sides: the required annihilation ratio involves $|\sin(k/2)|$, nonanalytic at zero, whereas local Fourier symbols are analytic. This restricted no-go separates protecting a retarded pole from preparing a zero-temperature quantum field. \C{L1535}
+
+\subsection{Work can move before recovery finishes}
+Distribute the work ledger across four links with local three-level batteries $b_i$. Completed states reserve one unit per link, with available slack $x_i=b_i-1\in\{0,1\}$. An electric step changes energy by $\delta\in\{-1,0,1\}$ and local slack by $-\delta$. If neighboring slack tokens can swap, all allocations with fixed total are connected. Thus the quotient permissible gauge graph is exactly the window $0\leq M-e(g)\leq L$ on a bank network with $L$ slots. For $M=4,L=4$ stationary banks produce 19 components, mobile local tokens one component covering all 18 gauge states. Each quotient cycle lifts to a local token-routed cycle returning its bank allocation. \C{L1536}
+
+During unfinished recovery the active battery's logical slack is $x_i=b_i+Q_i-1$, including its bright-energy record. Testing eligibility coherently and shifting both branches allows neighboring work traffic to commute exactly with polar recovery in shell coordinates. Thirty-two coherent squares with active lenders and 40 raw energy tests pass. In the actual 360-dimensional invariant bundle the autonomous evolution reaches all 18 gauge states at time three, with electric $1.831808$, battery $6.093804$ and bright $.074389$ summing to eight. The four reserved work units, lattice and projector couplings remain supplied. \C{L1537}
+
+\subsection{Neutral odd composites, with all anomaly-compatible charges retained}
+Restore all five charges $(-9,-5,-1,7,8)$ and both spin projections in the previous fourth-order matter model. Locally neutral sectors have 50 states, including odd fermion parity. The three-cell zero-flux sector at total $S_z=0$ has 14,560 states, versus more than three million before local flux reduction. With compact electric $D=\sum E_i^2$ and genuine hopping $V$, strong electric scaling $J=t^2/\kappa$ fixed gives the complete second- and third-order effective bond operators
+\[
+M_2=-PVQ D^{-1}QVP,\quad
+M_3=-PVQ D^{-1}QVQ D^{-1}QVP .
+\]
+All 20,052 two-hop and 12,288 three-hop returning histories are enumerated. Both preserve spin covariance; $M_2$ preserves each cell's parity and $M_3$ can exchange it. The far-end occupation signal reaches $.123839$ without deleting a flavor, while the uncoupled null is below $4\,10^{-14}$. This is a strong-electric finite gauge comparator, not a chiral boundary. \C{L1538}
+
+A genuine odd neutral particle-hole composite exists: three signed charge changes $(-9,8,1)$ or $(8,-7,-1)$ sum to zero with no neutral proper subset. All six ordered transfer histories contribute the same CAR sign. The direct coefficient is
+\[
+ \frac{t^3}{\kappa^2}\,2\sum_{i<j}\frac1{q_i^2q_j^2},
+\]
+giving exact constants $73/1296$ and $57/784$. The latter also equals the largest magnitude entry in the complete third-order bond matrix. Including actual local diagonal detunings in a separate fixed-three-excitation ring gives $J_3/t^3=.00056499035,.00072478024$ at $\kappa=10$; the leading coherent bandwidth is $4|J_3|$. Unlike neutral quartets this transports odd parity at third order. It does not establish relativistic fermions or full chiral dynamics. \C{L1539}
+
+There is a direct energy-accounting identity in this limit. In the dressed low-energy manifold, with $J=t^2/\kappa$ and $t/\kappa\to0$ at finite volume,
+\[
+ \kappa\langle D\rangle=-J\langle M_2\rangle+o(1).
+\]
+The electric flux excitation probability vanishes but its energy and the coherent induced interaction remain finite. Gauss's law is exact throughout; nonzero flux is not a Gauss fault. Recoverable virtual excursions, rather than dissipation, mediate the interaction. \C{L1540}
+
+\paragraph{Reproducibility.}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/exchange_thermodynamics_20261231}{eight executable reports and frozen certificates} distinguish this pass's native spin readiness, supplied relative gauge dynamics, statistical obstructions and oriented readout from the complete underlying physical questions. None fixes the gravitational coupling, establishes a compact interacting Maxwell vacuum, or removes physical mirror matter.

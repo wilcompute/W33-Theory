@@ -1,0 +1,305 @@
+{
+  "shells": [
+    {
+      "M": 0,
+      "complete_states": 1,
+      "attached_states": 2,
+      "static_components": 1,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 1,
+      "largest_mobile_gauge_count": 1,
+      "quotient_components": [
+        [
+          12
+        ]
+      ],
+      "links": 2
+    },
+    {
+      "M": 1,
+      "complete_states": 8,
+      "attached_states": 12,
+      "static_components": 4,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 2,
+      "largest_mobile_gauge_count": 5,
+      "quotient_components": [
+        [
+          0,
+          8,
+          9,
+          12,
+          15
+        ]
+      ],
+      "links": 28
+    },
+    {
+      "M": 2,
+      "complete_states": 24,
+      "attached_states": 32,
+      "static_components": 10,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 4,
+      "largest_mobile_gauge_count": 7,
+      "quotient_components": [
+        [
+          0,
+          3,
+          5,
+          8,
+          9,
+          12,
+          15
+        ]
+      ],
+      "links": 104
+    },
+    {
+      "M": 3,
+      "complete_states": 40,
+      "attached_states": 52,
+      "static_components": 16,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 6,
+      "largest_mobile_gauge_count": 11,
+      "quotient_components": [
+        [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          15,
+          17
+        ]
+      ],
+      "links": 180
+    },
+    {
+      "M": 4,
+      "complete_states": 52,
+      "attached_states": 68,
+      "static_components": 19,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 18,
+      "largest_mobile_gauge_count": 18,
+      "quotient_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "links": 220
+    },
+    {
+      "M": 5,
+      "complete_states": 64,
+      "attached_states": 84,
+      "static_components": 16,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 12,
+      "largest_mobile_gauge_count": 17,
+      "quotient_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      ],
+      "links": 300
+    },
+    {
+      "M": 6,
+      "complete_states": 60,
+      "attached_states": 80,
+      "static_components": 10,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 10,
+      "largest_mobile_gauge_count": 13,
+      "quotient_components": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17
+        ]
+      ],
+      "links": 312
+    },
+    {
+      "M": 7,
+      "complete_states": 32,
+      "attached_states": 44,
+      "static_components": 4,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 8,
+      "largest_mobile_gauge_count": 11,
+      "quotient_components": [
+        [
+          1,
+          2,
+          4,
+          6,
+          7,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17
+        ]
+      ],
+      "links": 148
+    },
+    {
+      "M": 8,
+      "complete_states": 7,
+      "attached_states": 10,
+      "static_components": 1,
+      "mobile_components": 1,
+      "largest_static_gauge_count": 7,
+      "largest_mobile_gauge_count": 7,
+      "quotient_components": [
+        [
+          1,
+          4,
+          7,
+          11,
+          13,
+          14,
+          16
+        ]
+      ],
+      "links": 18
+    }
+  ],
+  "activation_example": [
+    2,
+    [
+      0,
+      0,
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    24,
+    7
+  ],
+  "local_work_recovery_commuting_squares": 32,
+  "raw_energy_checks": 40,
+  "dynamics_M": 4,
+  "bundle_dim": 360,
+  "dynamics": [
+    {
+      "t": 0.2,
+      "completed_prob": 0.9606660102882901,
+      "electric": 1.0000060819303542,
+      "battery": 6.996077877537053,
+      "bright": 0.003916040532594985,
+      "support_gauge": 4
+    },
+    {
+      "t": 0.7,
+      "completed_prob": 0.6068219740401855,
+      "electric": 1.0086926898117168,
+      "battery": 6.951571690006088,
+      "bright": 0.039735620182191546,
+      "support_gauge": 9
+    },
+    {
+      "t": 1.5,
+      "completed_prob": 0.2542448452812677,
+      "electric": 1.3119362908291154,
+      "battery": 6.607933412107513,
+      "bright": 0.08013029706336387,
+      "support_gauge": 14
+    },
+    {
+      "t": 3,
+      "completed_prob": 0.44739765476454985,
+      "electric": 1.8318083376015817,
+      "battery": 6.093803543124797,
+      "bright": 0.07438811927360885,
+      "support_gauge": 18
+    },
+    {
+      "t": 6,
+      "completed_prob": 0.37833994981155145,
+      "electric": 1.8762786368153868,
+      "battery": 6.0414308572384705,
+      "bright": 0.08229050594611549,
+      "support_gauge": 18
+    }
+  ],
+  "activation_path": [
+    [
+      0,
+      0,
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      0,
+      0,
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  ],
+  "quotient_cycle_rank_M4": 7,
+  "quotient_max_commutator": 0.7080013580529707
+}

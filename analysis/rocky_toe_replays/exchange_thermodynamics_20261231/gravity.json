@@ -1,0 +1,48 @@
+[
+  {
+    "n": 21,
+    "frame_gram_eigen": [
+      -2.4372864837483187e-16,
+      0.7999999999999989,
+      0.7999999999999997,
+      0.8,
+      0.8000000000000002,
+      0.8000000000000002
+    ],
+    "state_fidelity_opposite": 0.7502876968927836,
+    "exact_tensor_error": 1.6653345369377348e-16,
+    "max_exact_shear": 0.5510443182677566,
+    "shot_runs": [
+      {
+        "shots_per_setting": 10000,
+        "lapse_relative": 0.005745148997751964,
+        "shear_relative": 0.2803863080070123,
+        "psi_max": 0.006274251553000543,
+        "TT_relative": 0.24404847275281183,
+        "radiation_relative": 12.101449812990884,
+        "negative_radiation_fraction": 0.46647230320699706,
+        "TT_divergence_l2": 0.9407122654352215
+      },
+      {
+        "shots_per_setting": 1000000,
+        "lapse_relative": 0.0005726901295047576,
+        "shear_relative": 0.02795454744230674,
+        "psi_max": 0.0006851376444469981,
+        "TT_relative": 0.02426197625335554,
+        "radiation_relative": 1.2112617987852157,
+        "negative_radiation_fraction": 0.22772918691286037,
+        "TT_divergence_l2": 0.09662017390097004
+      },
+      {
+        "shots_per_setting": 100000000,
+        "lapse_relative": 5.811511515593496e-05,
+        "shear_relative": 0.0027902782215432874,
+        "psi_max": 6.116071592332517e-05,
+        "TT_relative": 0.0024205630666031207,
+        "radiation_relative": 0.1226655635980129,
+        "negative_radiation_fraction": 0.0,
+        "TT_divergence_l2": 0.009554305133619751
+      }
+    ]
+  }
+]

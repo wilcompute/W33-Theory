@@ -1,0 +1,194 @@
+{
+  "word_counts": [
+    {
+      "()": 11
+    },
+    {
+      "()": 39
+    },
+    {
+      "()": 161,
+      "(1,)": 3,
+      "(2,)": 3,
+      "(-1,)": 3,
+      "(-2,)": 3
+    },
+    {
+      "()": 719,
+      "(1,)": 32,
+      "(2,)": 32,
+      "(-1,)": 32,
+      "(-2,)": 32
+    },
+    {
+      "()": 3361,
+      "(1,)": 240,
+      "(2,)": 240,
+      "(-1,)": 240,
+      "(-2,)": 240,
+      "(-1, 2)": 5,
+      "(-2, 1)": 5
+    }
+  ],
+  "trace_trials": 450,
+  "max_trace_residual": 8.417015594721766e-16,
+  "gauge_rotation_energy_error": 3.552713678800501e-15,
+  "quadratic_indices": [
+    "2",
+    "2",
+    "10/3"
+  ],
+  "mixed_fourth_indices": [
+    "1/4",
+    "11/36",
+    "1/6"
+  ],
+  "relative_holonomy": [
+    {
+      "h": 0.08,
+      "energy_difference": -4.504840944719035e-12,
+      "leading_order10": -4.8026889382520306e-12,
+      "individual_traces_equal": true
+    },
+    {
+      "h": 0.12,
+      "energy_difference": -2.4064128467671253e-10,
+      "leading_order10": -2.769472452293398e-10,
+      "individual_traces_equal": true
+    },
+    {
+      "h": 0.2,
+      "energy_difference": -3.148237581740432e-08,
+      "leading_order10": -4.5802010900993656e-08,
+      "individual_traces_equal": true
+    },
+    {
+      "h": 0.3,
+      "energy_difference": -1.2029957652259782e-06,
+      "leading_order10": -2.6411747477468474e-06,
+      "individual_traces_equal": true
+    }
+  ],
+  "quantum_shared_link_recoupling": [
+    {
+      "N": 2,
+      "orientation": "same",
+      "shared_Casimir_matrix": [
+        [
+          1.5,
+          0.8660254037844386
+        ],
+        [
+          0.8660254037844386,
+          0.5
+        ]
+      ],
+      "eigenvalues": [
+        5.551115123125783e-17,
+        2.0
+      ],
+      "max_conversion": 0.7499999999999999,
+      "time_of_max_conversion": 1.5707963267948966
+    },
+    {
+      "N": 2,
+      "orientation": "opposite",
+      "shared_Casimir_matrix": [
+        [
+          1.4999999999999998,
+          -0.8660254037844386
+        ],
+        [
+          -0.8660254037844386,
+          0.5
+        ]
+      ],
+      "eigenvalues": [
+        0.0,
+        1.9999999999999998
+      ],
+      "max_conversion": 0.7499999999999999,
+      "time_of_max_conversion": 1.5707963267948966
+    },
+    {
+      "N": 3,
+      "orientation": "same",
+      "shared_Casimir_matrix": [
+        [
+          2.6666666666666665,
+          0.9428090415820634
+        ],
+        [
+          0.9428090415820634,
+          2.0
+        ]
+      ],
+      "eigenvalues": [
+        1.3333333333333335,
+        3.333333333333333
+      ],
+      "max_conversion": 0.8888888888888888,
+      "time_of_max_conversion": 1.5707963267948961
+    },
+    {
+      "N": 3,
+      "orientation": "opposite",
+      "shared_Casimir_matrix": [
+        [
+          2.6666666666666665,
+          -0.9428090415820634
+        ],
+        [
+          -0.9428090415820634,
+          0.3333333333333333
+        ]
+      ],
+      "eigenvalues": [
+        0.0,
+        3.0
+      ],
+      "max_conversion": 0.3950617283950617,
+      "time_of_max_conversion": 1.0471975511965976
+    },
+    {
+      "N": 4,
+      "orientation": "same",
+      "shared_Casimir_matrix": [
+        [
+          3.75,
+          0.9682458365518543
+        ],
+        [
+          0.9682458365518543,
+          3.25
+        ]
+      ],
+      "eigenvalues": [
+        2.5,
+        4.5
+      ],
+      "max_conversion": 0.9375000000000001,
+      "time_of_max_conversion": 1.570796326794896
+    },
+    {
+      "N": 4,
+      "orientation": "opposite",
+      "shared_Casimir_matrix": [
+        [
+          3.7500000000000004,
+          -0.9682458365518543
+        ],
+        [
+          -0.9682458365518543,
+          0.25
+        ]
+      ],
+      "eigenvalues": [
+        0.0,
+        4.0
+      ],
+      "max_conversion": 0.23437500000000003,
+      "time_of_max_conversion": 0.7853981633974476
+    }
+  ]
+}
