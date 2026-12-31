@@ -1,0 +1,150 @@
+{
+  "quadratic_controls": 150,
+  "max_symplectic_residual": 1.1463902685458996e-15,
+  "max_fidelity_error": 5.551115123125783e-17,
+  "cubic_phase": [
+    {
+      "t": 0.05,
+      "fidelity": 0.9864262512866686,
+      "infidelity_over_t2": 5.429499485332555
+    },
+    {
+      "t": 0.02,
+      "fidelity": 0.9976440927840933,
+      "infidelity_over_t2": 5.889768039766818
+    },
+    {
+      "t": 0.01,
+      "fidelity": 0.9994028474564418,
+      "infidelity_over_t2": 5.971525435581881
+    },
+    {
+      "t": 0.005,
+      "fidelity": 0.9998501794852073,
+      "infidelity_over_t2": 5.992820591709247
+    },
+    {
+      "t": 0.002,
+      "fidelity": 0.9999760046058832,
+      "infidelity_over_t2": 5.998848529198408
+    },
+    {
+      "t": 0.001,
+      "fidelity": 0.999994000287966,
+      "infidelity_over_t2": 5.999712033966098
+    },
+    {
+      "t": 0.0002,
+      "fidelity": 0.99999976000046,
+      "infidelity_over_t2": 5.999988500482445
+    }
+  ],
+  "qp2_normal_leakage": 0.7499999999999997,
+  "weyl_leading_terms": [
+    {
+      "step": 1,
+      "q_degree": 2,
+      "p_degree": 2,
+      "total_degree": 4,
+      "coefficient": 9
+    },
+    {
+      "step": 2,
+      "q_degree": 1,
+      "p_degree": 4,
+      "total_degree": 5,
+      "coefficient": 54
+    },
+    {
+      "step": 3,
+      "q_degree": 3,
+      "p_degree": 3,
+      "total_degree": 6,
+      "coefficient": -648
+    },
+    {
+      "step": 4,
+      "q_degree": 2,
+      "p_degree": 5,
+      "total_degree": 7,
+      "coefficient": -5832
+    },
+    {
+      "step": 5,
+      "q_degree": 4,
+      "p_degree": 4,
+      "total_degree": 8,
+      "coefficient": 87480
+    },
+    {
+      "step": 6,
+      "q_degree": 3,
+      "p_degree": 6,
+      "total_degree": 9,
+      "coefficient": 1049760
+    },
+    {
+      "step": 7,
+      "q_degree": 5,
+      "p_degree": 5,
+      "total_degree": 10,
+      "coefficient": -18895680
+    },
+    {
+      "step": 8,
+      "q_degree": 4,
+      "p_degree": 7,
+      "total_degree": 11,
+      "coefficient": -283435200
+    },
+    {
+      "step": 9,
+      "q_degree": 6,
+      "p_degree": 6,
+      "total_degree": 12,
+      "coefficient": 5952139200
+    },
+    {
+      "step": 10,
+      "q_degree": 5,
+      "p_degree": 8,
+      "total_degree": 13,
+      "coefficient": 107138505600
+    },
+    {
+      "step": 11,
+      "q_degree": 7,
+      "p_degree": 7,
+      "total_degree": 14,
+      "coefficient": -2571324134400
+    },
+    {
+      "step": 12,
+      "q_degree": 6,
+      "p_degree": 9,
+      "total_degree": 15,
+      "coefficient": -53997806822400
+    },
+    {
+      "step": 13,
+      "q_degree": 8,
+      "p_degree": 8,
+      "total_degree": 16,
+      "coefficient": 1457940784204800
+    },
+    {
+      "step": 14,
+      "q_degree": 7,
+      "p_degree": 10,
+      "total_degree": 17,
+      "coefficient": 34990578820915200
+    },
+    {
+      "step": 15,
+      "q_degree": 9,
+      "p_degree": 9,
+      "total_degree": 18,
+      "coefficient": -1049717364627456000
+    }
+  ]
+}

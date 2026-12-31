@@ -1,0 +1,96 @@
+{
+  "rotor_dimension": 10,
+  "rotor_noncommuting_coupling_norm": 0.16200569298773554,
+  "full_operator_factorization_residual": 1.4763250591423735e-15,
+  "success_lower_bound_Duhamel": 0.3845192841485014,
+  "actual_min_success": 0.5459398141440467,
+  "resource_prior_fault_acceptance_fraction": "302/1760",
+  "supplied_resource_noise_mixture_ready_probability": 0.9917159090909091,
+  "combined_success_lower_bound": 0.38133389144231666,
+  "explicit_coherent_history_checks": [
+    {
+      "rounds": 1,
+      "record_branches": 5,
+      "max_failure_probability": 0.4585828009072146,
+      "reversible_reset_isometry_error": 1.3543748386723886,
+      "uniform_bound": 1.5731066188376213
+    },
+    {
+      "rounds": 2,
+      "record_branches": 21,
+      "max_failure_probability": 0.2102538177749853,
+      "reversible_reset_isometry_error": 0.9170688475245146,
+      "uniform_bound": 1.2373322171153667
+    },
+    {
+      "rounds": 3,
+      "record_branches": 85,
+      "max_failure_probability": 0.09633081648639577,
+      "reversible_reset_isometry_error": 0.6207441227636257,
+      "uniform_bound": 0.973227750222606
+    },
+    {
+      "rounds": 4,
+      "record_branches": 341,
+      "max_failure_probability": 0.044081971877697995,
+      "reversible_reset_isometry_error": 0.41991414302306124,
+      "uniform_bound": 0.7654955077558144
+    }
+  ],
+  "exact_heralded_filter_checks": [
+    {
+      "rounds": 1,
+      "heralded_exact_success_probability": 0.14541553676254054,
+      "filter_operator_norm": 0.7043254113118145,
+      "restoration_residual": 5.551115123539373e-16
+    },
+    {
+      "rounds": 2,
+      "heralded_exact_success_probability": 0.38100033534276867,
+      "filter_operator_norm": 0.7815830706304385,
+      "restoration_residual": 8.881784197414032e-16
+    },
+    {
+      "rounds": 3,
+      "heralded_exact_success_probability": 0.5824848279967553,
+      "filter_operator_norm": 0.8445645270116391,
+      "restoration_residual": 1.3322936282307309e-15
+    },
+    {
+      "rounds": 4,
+      "heralded_exact_success_probability": 0.7284693458479987,
+      "filter_operator_norm": 0.8928633332482961,
+      "restoration_residual": 1.8873795436992027e-15
+    }
+  ],
+  "long_horizon_checks": [
+    {
+      "rounds": 8,
+      "max_failure_probability": 0.0019081117127194747,
+      "reset_isometry_error": 0.08736387612095688,
+      "uniform_bound": 0.2929916861971661
+    },
+    {
+      "rounds": 16,
+      "max_failure_probability": 3.531514166360952e-06,
+      "reset_isometry_error": 0.003758464668643808,
+      "uniform_bound": 0.04292206409032932
+    },
+    {
+      "rounds": 32,
+      "max_failure_probability": 1.1675582727551766e-11,
+      "reset_isometry_error": 6.83391036744023e-06,
+      "uniform_bound": 0.0009211517928871689
+    },
+    {
+      "rounds": 64,
+      "max_failure_probability": 1.2376497747249168e-22,
+      "reset_isometry_error": 2.224994179520402e-11,
+      "uniform_bound": 4.242603127696229e-07
+    }
+  ],
+  "retained_record_overlap": "9/25",
+  "retained_record_discrimination": 0.9329523031752481,
+  "two_copy_cursor_macro_endpoint_residual": 1.122437674180778e-14,
+  "all_assertions_passed": true
+}
