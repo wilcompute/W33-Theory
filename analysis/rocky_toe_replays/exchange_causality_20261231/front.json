@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "d": 2,
+      "t": "2/5",
+      "advance": "16/25",
+      "retreat": "4/25",
+      "asymptotic_drift": "2/5",
+      "asymptotic_variance_per_layer": "14/25",
+      "finite_drift": 0.4001999999999967,
+      "finite_variance_per_layer": 0.5597866666666621,
+      "normalization": 0.999999999999992,
+      "full_support_error": 2.7755575615628914e-17
+    },
+    {
+      "d": 3,
+      "t": "1/5",
+      "advance": "9/25",
+      "retreat": "1/25",
+      "asymptotic_drift": "1/5",
+      "asymptotic_variance_per_layer": "6/25",
+      "finite_drift": 0.20009999999999736,
+      "finite_variance_per_layer": 0.2400299999999968,
+      "normalization": 0.9999999999999865,
+      "full_support_error": 1.1102230246251565e-16
+    },
+    {
+      "d": 4,
+      "t": "2/17",
+      "advance": "64/289",
+      "retreat": "4/289",
+      "asymptotic_drift": "2/17",
+      "asymptotic_variance_per_layer": "38/289",
+      "finite_drift": 0.11770588235293807,
+      "finite_variance_per_layer": 0.13152572087658246,
+      "normalization": 0.9999999999999735,
+      "full_support_error": 5.551115123125783e-17
+    },
+    {
+      "d": 5,
+      "t": "1/13",
+      "advance": "25/169",
+      "retreat": "1/169",
+      "asymptotic_drift": "1/13",
+      "asymptotic_variance_per_layer": "14/169",
+      "finite_drift": 0.07696153846153854,
+      "finite_variance_per_layer": 0.08287031558185416,
+      "normalization": 1.0000000000000009,
+      "full_support_error": 4.440892098500626e-16
+    },
+    {
+      "d": 7,
+      "t": "1/25",
+      "advance": "49/625",
+      "retreat": "1/625",
+      "asymptotic_drift": "1/25",
+      "asymptotic_variance_per_layer": "26/625",
+      "finite_drift": 0.04001999999999854,
+      "finite_variance_per_layer": 0.041617866666665164,
+      "normalization": 0.9999999999999636,
+      "full_support_error": 1.1102230246251565e-16
+    }
+  ],
+  "matrix_error": 2.9976021664879227e-15,
+  "native_qutrit_behind_after_advance": "2/5",
+  "stationary_qutrit_density": "8/9",
+  "scope": "ensemble-averaged locally twirled partial SWAP; equilibrium half-space input, not microscopic light speed"
+}
