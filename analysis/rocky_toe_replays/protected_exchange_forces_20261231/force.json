@@ -1,0 +1,145 @@
+[
+  {
+    "name": "tetrahedron K4",
+    "n": 4,
+    "edges": 6,
+    "kernel_states": 27,
+    "pair_tests": 6,
+    "triple_tests": 4,
+    "pair_census": {
+      "(1, 1)": 6
+    },
+    "triple_census": {
+      "(2, 3)": 4
+    },
+    "random_cluster_exact_checks": 30,
+    "rates": [
+      {
+        "p": 0.05,
+        "J_over_kT": 3.6375861597263857,
+        "pair_potential_by_distance": {
+          "1": 3.583620425167442
+        },
+        "triple_nonadditive_excess_min": 0.7403303008679769,
+        "triple_nonadditive_excess_max": 0.7403303008679769,
+        "min_attractive_rate_ratio": null,
+        "max_detailed_balance_residual": 1.501501066401143e-16,
+        "minimum_FKG_margin": 1.0514799117157443
+      },
+      {
+        "p": 0.2,
+        "J_over_kT": 2.0794415416798357,
+        "pair_potential_by_distance": {
+          "1": 1.8072507677996799
+        },
+        "triple_nonadditive_excess_min": 0.08231936032059028,
+        "triple_nonadditive_excess_max": 0.08231936032059028,
+        "min_attractive_rate_ratio": null,
+        "max_detailed_balance_residual": 0,
+        "minimum_FKG_margin": 0.8213060235792495
+      },
+      {
+        "p": 0.4,
+        "J_over_kT": 1.0986122886681096,
+        "pair_potential_by_distance": {
+          "1": 0.48853170680677765
+        },
+        "triple_nonadditive_excess_min": -0.034807755174433574,
+        "triple_nonadditive_excess_max": -0.034807755174433574,
+        "min_attractive_rate_ratio": null,
+        "max_detailed_balance_residual": 2.2670940754950664e-16,
+        "minimum_FKG_margin": 0.20945809822895534
+      },
+      {
+        "p": 0.6,
+        "J_over_kT": 0.28768207245178107,
+        "pair_potential_by_distance": {
+          "1": 0.006714138288135421
+        },
+        "triple_nonadditive_excess_min": -0.00011819991592408596,
+        "triple_nonadditive_excess_max": -0.00011819991592408596,
+        "min_attractive_rate_ratio": null,
+        "max_detailed_balance_residual": 0,
+        "minimum_FKG_margin": 0.0032388692281436248
+      }
+    ]
+  },
+  {
+    "name": "Heawood incidence",
+    "n": 14,
+    "edges": 21,
+    "kernel_states": 6561,
+    "pair_tests": 91,
+    "triple_tests": 364,
+    "pair_census": {
+      "(1, 1)": 21,
+      "(2, 1)": 42,
+      "(3, 3)": 28
+    },
+    "triple_census": {
+      "(2, 1)": 42,
+      "(3, 1)": 182,
+      "(4, 1)": 84,
+      "(4, 3)": 56
+    },
+    "random_cluster_exact_checks": 0,
+    "rates": [
+      {
+        "p": 0.05,
+        "J_over_kT": 3.6375861597263857,
+        "pair_potential_by_distance": {
+          "1": 3.6375822245525464,
+          "2": 7.272398252200679,
+          "3": 9.812737986809484
+        },
+        "triple_nonadditive_excess_min": 0.0012410947490533175,
+        "triple_nonadditive_excess_max": 2.5141569691096297,
+        "min_attractive_rate_ratio": 12.683979425715112,
+        "max_detailed_balance_residual": 8.818310313256066e-16,
+        "minimum_FKG_margin": 0.0001420037031527599
+      },
+      {
+        "p": 0.2,
+        "J_over_kT": 2.0794415416798357,
+        "pair_potential_by_distance": {
+          "1": 2.0772623705596,
+          "2": 4.0941036952631675,
+          "3": 5.103804431326177
+        },
+        "triple_nonadditive_excess_min": 0.016468519131052517,
+        "triple_nonadditive_excess_max": 0.8893776479799511,
+        "min_attractive_rate_ratio": 2.7447794785819988,
+        "max_detailed_balance_residual": 0,
+        "minimum_FKG_margin": 0.013742003796962443
+      },
+      {
+        "p": 0.4,
+        "J_over_kT": 1.0986122886681096,
+        "pair_potential_by_distance": {
+          "1": 0.9680410833577424,
+          "2": 1.6364859323412286,
+          "3": 1.8193170003582841
+        },
+        "triple_nonadditive_excess_min": -0.07542257781788075,
+        "triple_nonadditive_excess_max": -0.01685209632273832,
+        "min_attractive_rate_ratio": 1.2006115692551906,
+        "max_detailed_balance_residual": 2.704425040650145e-16,
+        "minimum_FKG_margin": 0.13294602086438956
+      },
+      {
+        "p": 0.6,
+        "J_over_kT": 0.28768207245178107,
+        "pair_potential_by_distance": {
+          "1": 0.007870471803927054,
+          "2": 0.008821046625371977,
+          "3": 0.008915125595999563
+        },
+        "triple_nonadditive_excess_min": -0.0001211057993793195,
+        "triple_nonadditive_excess_max": -3.88766748177765e-05,
+        "min_attractive_rate_ratio": 1.0000940833961927,
+        "max_detailed_balance_residual": 2.1624078246611933e-16,
+        "minimum_FKG_margin": 0.003338842691861745
+      }
+    ]
+  }
+]

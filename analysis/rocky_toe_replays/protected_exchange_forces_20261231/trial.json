@@ -1,0 +1,92 @@
+{
+  "native_unoriented_tori": 8,
+  "native_clifford_checks": 64,
+  "trilinear_generator_checks": 28,
+  "Casimir_eigenvalue_to_multiplicity": {
+    "0": 1,
+    "12": 56,
+    "16": 105,
+    "24": 350
+  },
+  "Casimir_polynomial_residual_nnz": 0,
+  "maximum_exact_product_bound": 58095304704,
+  "derivative_overlap_blocks": 9,
+  "adjoint_band_derivative_rank": 56,
+  "pair_casimir_eigenvalues": [
+    7,
+    15
+  ],
+  "pair_projector_sum_eigenvalues": [
+    3,
+    1.5,
+    1,
+    0
+  ],
+  "frustration_free_neutral_pair_parent_ground_dim": 350,
+  "frustration_free_neutral_pair_parent_gap": 1,
+  "leading_C_with_pair_parent_band": 2752,
+  "adjoint_band_parent_energies": [
+    144,
+    0,
+    16,
+    144
+  ],
+  "adjoint_band_gap": 16,
+  "neutral_odd_fermion_dim": 512,
+  "leading_C_original_all_triality": -48,
+  "leading_C_with_one_neutral_adjoint": 176,
+  "leading_C_with_full_adjoint_band": 400,
+  "center_relation": [
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ]
+  ],
+  "balanced_frame_sectors": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "selector_laplacian_spectrum": [
+    0,
+    1,
+    1,
+    3,
+    3,
+    4
+  ],
+  "equivariance_checks": 6,
+  "limitations": "Exact internal composite representation and hard center-flag constraint, not derivation of their spatial binding or Casimir UV validity."
+}

@@ -1,0 +1,127 @@
+{
+  "spin_lift_order": 48,
+  "vector_image_order": 24,
+  "generator_residual": 6.661338147750939e-16,
+  "disjoint_lifts_anticommute": true,
+  "shape_tests": 160,
+  "metric_stiffness_residual": 1.7763568394002505e-15,
+  "finite_difference_residual": 1.0538427108741644e-07,
+  "curvature_area_residual": 8.881784197001252e-16,
+  "chern_density_range": [
+    2.9999999999999973,
+    3.000000000000001
+  ],
+  "chern_density_residual": 2.6645352591003757e-15,
+  "second_chern_magnitude": 1,
+  "holonomy": [
+    {
+      "steps": 64,
+      "trace": 0.747431489173598,
+      "commutator_norm": 2.433399212504411
+    },
+    {
+      "steps": 128,
+      "trace": 0.7460915626215989,
+      "commutator_norm": 2.4348142825096697
+    },
+    {
+      "steps": 256,
+      "trace": 0.7457566473790813,
+      "commutator_norm": 2.4351675832545823
+    }
+  ],
+  "matched_elastic_shells": [
+    {
+      "kappa": 0.3,
+      "radius": 3.3333333333333335,
+      "gap": 6.666666666666667,
+      "energy": -1.6666666666666667
+    },
+    {
+      "kappa": 1,
+      "radius": 1.0,
+      "gap": 2.0,
+      "energy": -0.5
+    },
+    {
+      "kappa": 2.5,
+      "radius": 0.4,
+      "gap": 0.8,
+      "energy": -0.2
+    }
+  ],
+  "quantized_vibronic": [
+    {
+      "N": 3,
+      "dimension": 224,
+      "coupling": 0.3,
+      "ground": -0.35406103030858105,
+      "ground_spread": 9.43689570931383e-16,
+      "gap": 0.898339537618799
+    },
+    {
+      "N": 3,
+      "dimension": 224,
+      "coupling": 0.8,
+      "ground": -1.55525345031918,
+      "ground_spread": 3.552713678800501e-15,
+      "gap": 0.7448070192064357
+    },
+    {
+      "N": 3,
+      "dimension": 224,
+      "coupling": 1.4,
+      "ground": -3.269565347773446,
+      "ground_spread": 2.1316282072803006e-14,
+      "gap": 0.7100321655048725
+    },
+    {
+      "N": 5,
+      "dimension": 1008,
+      "coupling": 0.3,
+      "ground": -0.3541019054903356,
+      "ground_spread": 2.6645352591003757e-15,
+      "gap": 0.8964247443821227
+    },
+    {
+      "N": 5,
+      "dimension": 1008,
+      "coupling": 0.8,
+      "ground": -1.5658204651059298,
+      "ground_spread": 1.554312234475219e-14,
+      "gap": 0.6864853481653138
+    },
+    {
+      "N": 5,
+      "dimension": 1008,
+      "coupling": 1.4,
+      "ground": -3.394151936438057,
+      "ground_spread": 1.021405182655144e-14,
+      "gap": 0.5081238526619245
+    },
+    {
+      "N": 7,
+      "dimension": 3168,
+      "coupling": 0.3,
+      "ground": -0.3541019304515365,
+      "ground_spread": 2.6645352591003757e-15,
+      "gap": 0.8964225306626925
+    },
+    {
+      "N": 7,
+      "dimension": 3168,
+      "coupling": 0.8,
+      "ground": -1.5660467966390685,
+      "ground_spread": 1.3322676295501878e-14,
+      "gap": 0.6844148331252479
+    },
+    {
+      "N": 7,
+      "dimension": 3168,
+      "coupling": 1.4,
+      "ground": -3.4120988772564407,
+      "ground_spread": 3.197442310920451e-14,
+      "gap": 0.4714992200732264
+    }
+  ]
+}

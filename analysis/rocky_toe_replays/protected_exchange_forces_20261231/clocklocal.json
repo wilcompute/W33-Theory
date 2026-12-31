@@ -1,0 +1,164 @@
+{
+  "counterflow": {
+    "complex_pairs": 150,
+    "crossing_cases": 150,
+    "max_growth_per_k": 0.013800527091284952,
+    "max_scaled_polynomial_residual": 8.796588283958338e-16,
+    "sample": [
+      {
+        "crossing_velocity": 0.7145668937444204,
+        "first_last_unstable_grid": [
+          0.70582941,
+          0.72372762
+        ],
+        "fluid_diagonal_speed": 0.236096686877285,
+        "lock": null,
+        "rest_roots": [
+          -0.576119584239284,
+          -0.2360590522425452,
+          0.23605905224254456,
+          0.5761195842392836
+        ],
+        "roots": [
+          [
+            -0.5760602527771224,
+            0.0
+          ],
+          [
+            0.5757172951306331,
+            -0.00615977370851353
+          ],
+          [
+            0.5757172951306331,
+            0.00615977370851353
+          ],
+          [
+            0.8135658280801719,
+            0.0
+          ]
+        ],
+        "scalar_diagonal_speed": 0.5755733966136465
+      },
+      {
+        "crossing_velocity": 0.7147615903028899,
+        "first_last_unstable_grid": [
+          0.70602939,
+          0.7239276
+        ],
+        "fluid_diagonal_speed": 0.23649237957957178,
+        "lock": 100.0,
+        "rest_roots": [
+          -0.5761040882249333,
+          -0.2364546462615572,
+          0.2364546462615576,
+          0.576104088224933
+        ],
+        "roots": [
+          [
+            -0.5760446812876887,
+            0.0
+          ],
+          [
+            0.5757026567896966,
+            -0.006155870173676226
+          ],
+          [
+            0.5757026567896966,
+            0.006155870173676226
+          ],
+          [
+            0.8138416258428851,
+            0.0
+          ]
+        ],
+        "scalar_diagonal_speed": 0.5755592545513413
+      }
+    ]
+  },
+  "local_lock": [
+    {
+      "L": 8,
+      "gap": 0.585786437626905,
+      "settings": {
+        "alternating": {
+          "energy": -0.2655644370746374,
+          "second_order_susceptibility": 0.0625
+        },
+        "slab": {
+          "energy": -0.33276088521111513,
+          "second_order_susceptibility": 0.37499999999999994
+        }
+      }
+    },
+    {
+      "L": 16,
+      "gap": 0.15224093497742647,
+      "settings": {
+        "alternating": {
+          "energy": -0.26556443707463756,
+          "second_order_susceptibility": 0.0625
+        },
+        "slab": {
+          "energy": -0.42030161498743535,
+          "second_order_susceptibility": 1.374999999999998
+        }
+      }
+    },
+    {
+      "L": 32,
+      "gap": 0.038429439193539104,
+      "settings": {
+        "alternating": {
+          "energy": -0.26556443707463717,
+          "second_order_susceptibility": 0.0625
+        },
+        "slab": {
+          "energy": -0.47277640653009845,
+          "second_order_susceptibility": 5.374999999999987
+        }
+      }
+    },
+    {
+      "L": 64,
+      "gap": 0.009630546655606228,
+      "settings": {
+        "alternating": {
+          "energy": -0.2655644370746352,
+          "second_order_susceptibility": 0.0625
+        },
+        "slab": {
+          "energy": -0.4919510757001293,
+          "second_order_susceptibility": 21.375000000000014
+        }
+      }
+    },
+    {
+      "L": 128,
+      "gap": 0.0024090875896552147,
+      "settings": {
+        "alternating": {
+          "energy": -0.2655644370746377,
+          "second_order_susceptibility": 0.0625
+        },
+        "slab": {
+          "energy": -0.49780187933245296,
+          "second_order_susceptibility": 85.3749999999999
+        }
+      }
+    },
+    {
+      "L": 256,
+      "gap": 0.0006023626075915597,
+      "settings": {
+        "alternating": {
+          "energy": -0.26556443707463717,
+          "second_order_susceptibility": 0.0625
+        },
+        "slab": {
+          "energy": -0.49942491267436456,
+          "second_order_susceptibility": 341.37499999999767
+        }
+      }
+    }
+  ]
+}

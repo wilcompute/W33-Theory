@@ -1,0 +1,125 @@
+{
+  "transition_rank": [
+    {
+      "charged_count": 2,
+      "max_odd_degree": 1,
+      "monomials": 9,
+      "rank_mod257": 9,
+      "rank_mod509": 9,
+      "numerical_rank": 9,
+      "full_transition_dimension": 144
+    },
+    {
+      "charged_count": 2,
+      "max_odd_degree": 3,
+      "monomials": 333,
+      "rank_mod257": 144,
+      "rank_mod509": 144,
+      "numerical_rank": 144,
+      "full_transition_dimension": 144,
+      "reachable_individual_matrix_units": 144,
+      "maximum_matrix_unit_residual": 1.4129649893731783e-15
+    },
+    {
+      "charged_count": 4,
+      "max_odd_degree": 1,
+      "monomials": 9,
+      "rank_mod257": 9,
+      "rank_mod509": 9,
+      "numerical_rank": 9,
+      "full_transition_dimension": 144
+    },
+    {
+      "charged_count": 4,
+      "max_odd_degree": 3,
+      "monomials": 333,
+      "rank_mod257": 144,
+      "rank_mod509": 144,
+      "numerical_rank": 144,
+      "full_transition_dimension": 144,
+      "reachable_individual_matrix_units": 144,
+      "maximum_matrix_unit_residual": 1.2822192966127183e-15
+    }
+  ],
+  "joint": [
+    {
+      "max_degree": 1,
+      "monomials": 9,
+      "joint_rank": 9,
+      "independent_matrix_units": 0,
+      "max_residual": 1.0
+    },
+    {
+      "max_degree": 3,
+      "monomials": 333,
+      "joint_rank": 153,
+      "independent_matrix_units": 0,
+      "max_residual": 0.7071067811865478,
+      "exact_scalar_anticommutator_identities": 47952
+    },
+    {
+      "max_degree": 5,
+      "monomials": 3357,
+      "joint_rank": 288,
+      "independent_matrix_units": 288,
+      "max_residual": 2.6671899384099963e-15
+    }
+  ],
+  "synthesis": {
+    "max_residual": 2.4458766336804984e-15,
+    "coefficient_l1": [
+      2.954674907029278,
+      2.954674907029278,
+      2.7376650066400448
+    ],
+    "gauge_hop_matrix_entries": 4,
+    "unit_transfer_probabilities": [
+      1.0000000000000004,
+      1.0000000000000004
+    ]
+  },
+  "finite_parent": [
+    {
+      "N": 5,
+      "dimension": 8568,
+      "parent_gap": 10,
+      "target_probability": 0.9998558271149851,
+      "off_native_probability": 0.00014417125607790737
+    },
+    {
+      "N": 5,
+      "dimension": 8568,
+      "parent_gap": 40,
+      "target_probability": 0.9999914280546626,
+      "off_native_probability": 8.571822436409526e-06
+    },
+    {
+      "N": 5,
+      "dimension": 8568,
+      "parent_gap": 160,
+      "target_probability": 0.9999994651564561,
+      "off_native_probability": 5.348430650586877e-07
+    },
+    {
+      "N": 6,
+      "dimension": 18564,
+      "parent_gap": 10,
+      "target_probability": 0.9996396042905102,
+      "off_native_probability": 0.00035737627186172016
+    },
+    {
+      "N": 6,
+      "dimension": 18564,
+      "parent_gap": 40,
+      "target_probability": 0.9999781181648167,
+      "off_native_probability": 2.1693673332157104e-05
+    },
+    {
+      "N": 6,
+      "dimension": 18564,
+      "parent_gap": 160,
+      "target_probability": 0.9999986345841496,
+      "off_native_probability": 1.3536584309026267e-06
+    }
+  ]
+}
