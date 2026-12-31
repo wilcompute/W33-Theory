@@ -1,0 +1,5 @@
+# Pass 13168 (Claude track)
+
+what is recorded decides which law wins: Kraus sums of sqrt(w) over exchanges with the same end law, coherent within equal length: change 1/19 (A2^3 K4), 2/29 (A5A1), 1/7 (D5); 103-law contest: K4 law 18/20 at rates .95-.98, 10/12 cooled; no record 11/20 and 3/12, full record 0/20 and 1/12; winner is the closure of the short exchanges when closed (5 K4, 15 D5, 190 A5A1 of 210 choices), so why K4 is open; count-squared repair needs heralded retries (other track L1848), our 13167 wording corrected; gauge version: Z2, Z3, Z5 link fields, odds (loops asking + own)^2, ordered in 4D at eps .003, lost in 3D at .0005, plain square needs 5D, critical exponent about 2.2 in 4D and 3 in 3D; critical patch of living law about 400, 40, 15 places at s=.5,1,2, heat .4 suffices, .2 not; families with measured couplings: healthy to Planck up to 4 or 5; bits per carrier alone selects SU(2)xU(1), not ours.
+
+Builds on Pass 13167 and on L1836, L1848, L1849 of the other track. Scripts: toe_pass13168_{erase,controls,gauge,seed,families,store}.py; data/toe_pass13168_*.json; tests/test_toe_pass13168.py.

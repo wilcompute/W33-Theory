@@ -1314,5 +1314,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13167_families.py",
   "kill": "a lattice study placing the borders elsewhere"
+ },
+ {
+  "id": "I121",
+  "claim": "If only the length of an exchange is noted, the law built by the short exchanges is the most faithful one: SU(3)xSU(3)xSU(3) for a tetrahedron, and it wins 18 of 20 busy worlds and 10 of 12 cooled ones against all rivals",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13168_erase.py",
+  "kill": "busy worlds with only the length noted that settle on another law"
+ },
+ {
+  "id": "I122",
+  "claim": "Repair by the square of the number of loops, with the old value of the link as one more, keeps discrete force fields in four dimensions and not in three",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13168_gauge.py",
+  "kill": "a three-dimensional field kept by the same rule"
+ },
+ {
+  "id": "I123",
+  "claim": "With measured strengths and heavy extra particles four or five families stay healthy up to the Planck scale, so three is not forced from above",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13168_families.py",
+  "kill": "a second-order calculation that excludes four"
  }
 ]

@@ -238,3 +238,12 @@ S = J("families")["second_order"]
 for k, c, m, l in (("SU2", B, "s", "weak force"), ("SU3", A, "o", "colour")): q = [(n, S[f"{k}, {n} families"]["resting_strength"] / S[f"{k}, {n} families"]["needed_to_tie"]) for n in range(1, 6) if S[f"{k}, {n} families"]["resting_strength"]]; ax[2].semilogy(*zip(*q), m + "-", color=c, ms=6, lw=1.5, label=l)
 ax[2].axhline(1, color="0.4", ls="--", lw=1); ax[2].set_xticks([1, 2, 3, 4, 5]); ax[2].set_xlim(.7, 5.3); ax[2].set_xlabel("families"); ax[2].set_ylabel("resting strength / tying strength"); ax[2].legend(frameon=False, fontsize=8)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_alive.pdf")); f.savefig(os.path.join(H, "fig_alive.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); G = lambda n: [r for p in glob.glob(os.path.join(H, "..", "..", "data", "toe_pass13168_" + n + ".json")) for r in json.load(open(p))]
+for k, c, m, l in (("length", A, "o", "only the length"), ("all", B, "s", "which exchange"), ("none", "0.4", "x", "nothing")):
+    q = [r for r in G(f"erase_{k}_*") if r.get("cooled_to") is None]; e = sorted({r["eps"] for r in q}); ax[0].plot(e, [100 * np.mean([r["tetrahedron"] for r in q if r["eps"] == v]) for v in e], m + "-", color=c, ms=6, lw=1.5, label=l)
+ax[0].set_xlabel("exchanges per step"); ax[0].set_ylabel("worlds won by the tetrahedron (%)"); ax[0].set_ylim(-4, 104); ax[0].legend(frameon=False, fontsize=8, title="noted:", title_fontsize=8)
+for d, c, m in ((3, B, "s"), (4, A, "o")): q = sorted((r["a"], r["round_the_world"]) for r in G(f"scan_2_{d}_1_0.003")); ax[1].plot(*zip(*q), m + "-", color=c, ms=6, lw=1.5, label=f"{d} dimensions")
+ax[1].axvline(2, color="0.4", ls=":", lw=1); ax[1].set_xlabel("sharpness a of the rule"); ax[1].set_ylabel("order around the world"); ax[1].legend(frameon=False, fontsize=8)
+for s, c, m in ((.5, "0.4", "x"), (1, A, "o"), (2, B, "s")): q = sorted((r["places"], 100 * r["grew"] / r["tries"]) for r in G("seed_*") if r["s"] == s); ax[2].semilogx(*zip(*q), m + "-", color=c, ms=6, lw=1.5, label=f"+{100 * s:g} %")
+ax[2].set_xlabel("places in the first patch"); ax[2].set_ylabel("patches that grew (%)"); ax[2].legend(frameon=False, fontsize=8, title="advantage", title_fontsize=8)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_forget.pdf")); f.savefig(os.path.join(H, "fig_forget.png"), dpi=110)
