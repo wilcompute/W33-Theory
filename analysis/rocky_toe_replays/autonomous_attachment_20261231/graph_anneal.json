@@ -1,0 +1,839 @@
+{
+  "atlas": [
+    {
+      "n": 2,
+      "topologies": 2,
+      "minimum_by_edges": [
+        {
+          "nodes": 2,
+          "edges": 0,
+          "mask": 0,
+          "degree": [
+            0,
+            0
+          ],
+          "components": 2,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 2,
+          "edges": 1,
+          "mask": 1,
+          "degree": [
+            1,
+            1
+          ],
+          "components": 1,
+          "glue_energy": 0.0
+        }
+      ],
+      "envelope": [
+        {
+          "lower": 0.0,
+          "upper": 1.0,
+          "nodes": 2,
+          "edges": 1,
+          "mask": 1,
+          "degree": [
+            1,
+            1
+          ],
+          "components": 1,
+          "glue_energy": 0.0
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "topologies": 4,
+      "minimum_by_edges": [
+        {
+          "nodes": 3,
+          "edges": 0,
+          "mask": 0,
+          "degree": [
+            0,
+            0,
+            0
+          ],
+          "components": 3,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 3,
+          "edges": 1,
+          "mask": 1,
+          "degree": [
+            0,
+            1,
+            1
+          ],
+          "components": 2,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 3,
+          "edges": 2,
+          "mask": 3,
+          "degree": [
+            1,
+            1,
+            2
+          ],
+          "components": 1,
+          "glue_energy": 0.4045950444936058
+        },
+        {
+          "nodes": 3,
+          "edges": 3,
+          "mask": 7,
+          "degree": [
+            2,
+            2,
+            2
+          ],
+          "components": 1,
+          "glue_energy": 0.6214904247799857
+        }
+      ],
+      "envelope": [
+        {
+          "lower": 0.0,
+          "upper": 0.31074521238999286,
+          "nodes": 3,
+          "edges": 1,
+          "mask": 1,
+          "degree": [
+            0,
+            1,
+            1
+          ],
+          "components": 2,
+          "glue_energy": 0.0
+        },
+        {
+          "lower": 0.31074521238999286,
+          "upper": 1.0,
+          "nodes": 3,
+          "edges": 3,
+          "mask": 7,
+          "degree": [
+            2,
+            2,
+            2
+          ],
+          "components": 1,
+          "glue_energy": 0.6214904247799857
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "topologies": 11,
+      "minimum_by_edges": [
+        {
+          "nodes": 4,
+          "edges": 0,
+          "mask": 0,
+          "degree": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "components": 4,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 4,
+          "edges": 1,
+          "mask": 1,
+          "degree": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "components": 3,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 4,
+          "edges": 2,
+          "mask": 12,
+          "degree": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "components": 2,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 4,
+          "edges": 3,
+          "mask": 13,
+          "degree": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "components": 1,
+          "glue_energy": 0.5981012405624748
+        },
+        {
+          "nodes": 4,
+          "edges": 4,
+          "mask": 30,
+          "degree": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "components": 1,
+          "glue_energy": 0.8316214988596125
+        },
+        {
+          "nodes": 4,
+          "edges": 5,
+          "mask": 31,
+          "degree": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "components": 1,
+          "glue_energy": 1.0785883925875361
+        },
+        {
+          "nodes": 4,
+          "edges": 6,
+          "mask": 63,
+          "degree": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "components": 1,
+          "glue_energy": 1.3043950127442416
+        }
+      ],
+      "envelope": [
+        {
+          "lower": 0.0,
+          "upper": 0.3260987531860604,
+          "nodes": 4,
+          "edges": 2,
+          "mask": 12,
+          "degree": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "components": 2,
+          "glue_energy": 0.0
+        },
+        {
+          "lower": 0.3260987531860604,
+          "upper": 1.0,
+          "nodes": 4,
+          "edges": 6,
+          "mask": 63,
+          "degree": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "components": 1,
+          "glue_energy": 1.3043950127442416
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "topologies": 34,
+      "minimum_by_edges": [
+        {
+          "nodes": 5,
+          "edges": 0,
+          "mask": 0,
+          "degree": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "components": 5,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 5,
+          "edges": 1,
+          "mask": 1,
+          "degree": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "components": 4,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 5,
+          "edges": 2,
+          "mask": 20,
+          "degree": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "components": 3,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 5,
+          "edges": 3,
+          "mask": 28,
+          "degree": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "components": 2,
+          "glue_energy": 0.40459504449360684
+        },
+        {
+          "nodes": 5,
+          "edges": 4,
+          "mask": 184,
+          "degree": [
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "components": 2,
+          "glue_energy": 0.6214904247799851
+        },
+        {
+          "nodes": 5,
+          "edges": 5,
+          "mask": 55,
+          "degree": [
+            0,
+            2,
+            2,
+            3,
+            3
+          ],
+          "components": 2,
+          "glue_energy": 1.0785883925875361
+        },
+        {
+          "nodes": 5,
+          "edges": 6,
+          "mask": 183,
+          "degree": [
+            0,
+            3,
+            3,
+            3,
+            3
+          ],
+          "components": 2,
+          "glue_energy": 1.3043950127442403
+        },
+        {
+          "nodes": 5,
+          "edges": 7,
+          "mask": 254,
+          "degree": [
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "components": 1,
+          "glue_energy": 1.553566812911186
+        },
+        {
+          "nodes": 5,
+          "edges": 8,
+          "mask": 495,
+          "degree": [
+            3,
+            3,
+            3,
+            3,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 1.7840883298522185
+        },
+        {
+          "nodes": 5,
+          "edges": 9,
+          "mask": 511,
+          "degree": [
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 2.0146668011623703
+        },
+        {
+          "nodes": 5,
+          "edges": 10,
+          "mask": 1023,
+          "degree": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 2.2433987552800234
+        }
+      ],
+      "envelope": [
+        {
+          "lower": 0.0,
+          "upper": 0.2804248444100029,
+          "nodes": 5,
+          "edges": 2,
+          "mask": 20,
+          "degree": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "components": 3,
+          "glue_energy": 0.0
+        },
+        {
+          "lower": 0.2804248444100029,
+          "upper": 1.0,
+          "nodes": 5,
+          "edges": 10,
+          "mask": 1023,
+          "degree": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 2.2433987552800234
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "topologies": 156,
+      "minimum_by_edges": [
+        {
+          "nodes": 6,
+          "edges": 0,
+          "mask": 0,
+          "degree": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "components": 6,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 6,
+          "edges": 1,
+          "mask": 1,
+          "degree": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "components": 5,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 6,
+          "edges": 2,
+          "mask": 36,
+          "degree": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "components": 4,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 6,
+          "edges": 3,
+          "mask": 656,
+          "degree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "components": 3,
+          "glue_energy": 0.0
+        },
+        {
+          "nodes": 6,
+          "edges": 4,
+          "mask": 657,
+          "degree": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "components": 2,
+          "glue_energy": 0.5981012405624745
+        },
+        {
+          "nodes": 6,
+          "edges": 5,
+          "mask": 920,
+          "degree": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "components": 2,
+          "glue_energy": 0.8316214988596136
+        },
+        {
+          "nodes": 6,
+          "edges": 6,
+          "mask": 921,
+          "degree": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3
+          ],
+          "components": 2,
+          "glue_energy": 1.0785883925875397
+        },
+        {
+          "nodes": 6,
+          "edges": 7,
+          "mask": 5872,
+          "degree": [
+            1,
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          "components": 2,
+          "glue_energy": 1.3043950127442425
+        },
+        {
+          "nodes": 6,
+          "edges": 8,
+          "mask": 5873,
+          "degree": [
+            1,
+            2,
+            3,
+            3,
+            3,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 1.7691217984651573
+        },
+        {
+          "nodes": 6,
+          "edges": 9,
+          "mask": 7100,
+          "degree": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "components": 1,
+          "glue_energy": 2.0073175781977923
+        },
+        {
+          "nodes": 6,
+          "edges": 10,
+          "mask": 7101,
+          "degree": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 2.2389927058089114
+        },
+        {
+          "nodes": 6,
+          "edges": 11,
+          "mask": 8157,
+          "degree": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 2.4691647417105926
+        },
+        {
+          "nodes": 6,
+          "edges": 12,
+          "mask": 15870,
+          "degree": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "components": 1,
+          "glue_energy": 2.699141786858924
+        },
+        {
+          "nodes": 6,
+          "edges": 13,
+          "mask": 15871,
+          "degree": [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "components": 1,
+          "glue_energy": 2.929298716981002
+        },
+        {
+          "nodes": 6,
+          "edges": 14,
+          "mask": 16383,
+          "degree": [
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "components": 1,
+          "glue_energy": 3.1590368947506846
+        },
+        {
+          "nodes": 6,
+          "edges": 15,
+          "mask": 32767,
+          "degree": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "components": 1,
+          "glue_energy": 3.3881706448356255
+        }
+      ],
+      "envelope": [
+        {
+          "lower": 0.0,
+          "upper": 0.2823475537363021,
+          "nodes": 6,
+          "edges": 3,
+          "mask": 656,
+          "degree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "components": 3,
+          "glue_energy": 0.0
+        },
+        {
+          "lower": 0.2823475537363021,
+          "upper": 1.0,
+          "nodes": 6,
+          "edges": 15,
+          "mask": 32767,
+          "degree": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "components": 1,
+          "glue_energy": 3.3881706448356255
+        }
+      ]
+    }
+  ],
+  "quantum": {
+    "dimension": 5184,
+    "reward": 0.15,
+    "matching_states": [
+      12,
+      18,
+      33
+    ],
+    "absolute_rest_gap": 0.14999999999999905,
+    "fourth_order_offdiag": [
+      -544.8932244439918,
+      -544.8932244439918,
+      -544.8932244439918
+    ],
+    "symmetric_dimension": 357,
+    "odd_dimension": 2376,
+    "tests": [
+      {
+        "eps": 0.001,
+        "symmetric_energy": -0.30001885086218316,
+        "odd_energy": -0.30001884922766103,
+        "gap": 1.6345221287572542e-09,
+        "leading_gap": 1.6346796733319757e-09,
+        "ratio": 0.999903623580025,
+        "match_weight": 0.9999002511218871,
+        "match_probabilities": [
+          0.3333000837072957,
+          0.3333000837072957,
+          0.3333000837072957
+        ]
+      },
+      {
+        "eps": 0.002,
+        "symmetric_energy": -0.30007541211619787,
+        "odd_energy": -0.3000753859713868,
+        "gap": 2.6144811093864462e-08,
+        "leading_gap": 2.615487477331161e-08,
+        "ratio": 0.999615227389373,
+        "match_weight": 0.9996009600903634,
+        "match_probabilities": [
+          0.33320032003012107,
+          0.33320032003012107,
+          0.33320032003012123
+        ]
+      },
+      {
+        "eps": 0.004,
+        "symmetric_energy": -0.3003017870424925,
+        "odd_energy": -0.30030136920776573,
+        "gap": 4.1783472676248934e-07,
+        "leading_gap": 4.184779963729858e-07,
+        "ratio": 0.9984628352838817,
+        "match_weight": 0.9984031345296842,
+        "match_probabilities": [
+          0.33280104484322814,
+          0.332801044843228,
+          0.33280104484322814
+        ]
+      },
+      {
+        "eps": 0.008,
+        "symmetric_energy": -0.3012093588670585,
+        "odd_energy": -0.30120270416298817,
+        "gap": 6.654704070352402e-06,
+        "leading_gap": 6.6956479419677725e-06,
+        "ratio": 0.9938850023223685,
+        "match_weight": 0.9936015337718577,
+        "match_probabilities": [
+          0.3312005112572859,
+          0.3312005112572859,
+          0.3312005112572859
+        ]
+      },
+      {
+        "eps": 0.016,
+        "symmetric_energy": -0.30487238036135317,
+        "odd_energy": -0.30476781533012776,
+        "gap": 0.00010456503122541205,
+        "leading_gap": 0.00010713036707148436,
+        "ratio": 0.9760540739642892,
+        "match_weight": 0.9742484061185803,
+        "match_probabilities": [
+          0.3247494687061934,
+          0.3247494687061934,
+          0.3247494687061934
+        ]
+      },
+      {
+        "eps": 0.032,
+        "symmetric_energy": -0.320019762351816,
+        "odd_energy": -0.31845793608270734,
+        "gap": 0.0015618262691086682,
+        "leading_gap": 0.0017140858731437498,
+        "ratio": 0.9111715425576508,
+        "match_weight": 0.8955888705549921,
+        "match_probabilities": [
+          0.29852962351833073,
+          0.29852962351833073,
+          0.29852962351833073
+        ]
+      }
+    ]
+  }
+}

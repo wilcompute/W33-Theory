@@ -1,0 +1,94 @@
+\section{When the permitted exchanges change their own geometry}\label{sec:autonomous-attachment}
+The previous section demonstrates that a conserved center charge and an exact gauge constraint do not reveal all logical information. We now make the choice of connections quantum, and investigate how actual conserved energy changes the graph of allowed exchanges. Each construction is a finite or controlled model; none is a declaration that the corresponding microscopic laws of nature have been found.
+
+\subsection{An attachment is a quantum event, not a fixed edge}
+The previously derived matching of two spin-one triad ports has unique Bell ground and effective gap $0.14346949$. Place one conserved excitation on a selector with an idle site and candidate neighbors $j$. The occupied selector site controls the actual matching contact and its local self term. In the effective units, the Hamiltonian is $\sum_{j>0}\ket j\!\langle j|\otimes(K_{Aj}-bI)+tT\otimes I$, where $T$ is selector hopping. The binding reference $b$ and controlled interaction are supplied. The graph can be in a superposition of contacts or idle. Two selectors on a two-port cell are allowed to compete for the same external port; the full 3888-dimensional effective model at $t=0.025$ gives distinct attachments with probability $0.992041$, shared-port collision $0.000676$ and idle probability $0.007283$. This is energetic selection, not an imposed exclusion. \C{L1492}
+
+An ordinary selector hop can itself carry information. If $E_j$ inserts the Bell state at anchor $A$ and port $j$, its exact compressed overlap is
+\[
+E_k^\dagger E_j=\frac1d T_{k\leftarrow j},
+\]
+where $T$ moves the displaced free data from port $k$ to $j$. Hence the closed route $A-B\to A-C\to A-D\to A-B$ returns the geometry but exchanges the two free qutrits. This is a SWAP with path amplitude $1/27$ from recoupling, not a deterministic bare gate. A positive hopping triangle selects antisymmetric data at leading order. The full 243-dimensional active model at $t=.01$ has antisymmetric ground weight $0.99891$. \C{L1493}
+
+There is an all-dimensional result. With $m$ candidate neighbors one occupied bond is a vacancy in the free data. Normalized hopping is the permutation action of exchanging this vacancy with one of $m-1$ colored slots. On a Schur--Weyl component indexed by $\lambda\vdash m-1$ with at most $d$ rows, adding a box to form $\mu$ gives eigenvalue equal to the content (column minus row) of that box. This is the difference of the sums of transpositions of $S_m$ and $S_{m-1}$. Thus
+\[
+\lambda_{\min}=-\min(d,m-1),\qquad\lambda_{\max}=m-1 .
+\]
+The physical compressed hopping is $t/d$ times this operator. Positive hopping gains only up to $-t$, saturating at $m=d+1$; negative hopping gains without saturation. With a supplied cost $0<c<t/d$ per available neighbor, positive hopping selects precisely $m=d+1$, four candidates for a qutrit. Fourteen spectral controls agree. This counts candidate, not simultaneously occupied, edges; it does not assert that physical space has degree four. \C{L1494}
+
+\subsection{A whole-cell graph fails to select extended geometry}
+For contrast, let every unordered pair of $N$ shape qutrits be a candidate binary edge, with the actual whole-shape matching term $H_{ij}$ from L1464. Include the scalar virtual energy and an edge chemical cost, defining reward $x=4/3-\mu$. A graph with $e$ edges has energy $\lambda_{\min}(\sum H_{ij})-xe$. The monogamy bound gives $\sum H_{ij}\succeq (2e-v_{\rm active})/9$. For even $N$ and $0<x<2/9$, every perfect matching has energy $-xN/2$ and every other graph costs more. The odd-$N$ argument gives the corresponding maximal matching for $0<x<1/9$. This is an exact frustration-driven selection of disconnected pairs. \C{L1495}
+
+All unlabeled graphs up to six cells were enumerated: $2,4,11,34,156$ at $N=2,3,4,5,6$. In the numerical ground-energy envelope at each $N=3,4,5,6$, the only phases in $0<x<1$ are the maximal matching and the complete graph, with crossing at respectively $0.310745,0.326099,0.280425,0.282348$. In particular there is no intermediate connected low-degree phase in this finite test. This is related to the disconnected-geometry problem of \href{https://arxiv.org/abs/1506.07588}{quantum graphity}, here arising from spin shape matching rather than a degree penalty. \C{L1496}
+
+On four vertices now add actual uniform edge-bit hopping $-\epsilon\sum_l X_l$. The full model has $64\cdot81=5184$ states. At $x=.15$ the three perfect-match graphs are lowest and separated from all other states by $.15$. Four flips are required to change a matching. Summing all 24 shortest virtual histories with the actual intermediate shape resolvents gives identical off-diagonal coefficient $-544.89322444$ in fourth order; lower-order and folded terms cannot split these symmetry-related matchings. Thus their symmetric combination is selected and the leading splitting is $3(544.89322444)\epsilon^4$. The full symmetry-resolved spectrum at $\epsilon=.002$ gives $2.6144811\,10^{-8}$ versus leading $2.6154875\,10^{-8}$. The edge-bit hopping and available pairs are supplied; this is coherent graph dynamics rather than a derivation of spatial locality. \C{L1497}
+
+\subsection{A coherent force between gauge rotors}
+Let $U$ be one $SU(3)\times SU(2)\times U(1)$ link and $g_l,g_r$ two matter rotors at its ends. The relative group element $B=g_l^{-1}Ug_r$ is gauge invariant. Class functions of $B$ have orthonormal character basis $\chi_S$, and multiplication by a character has exact tensor-fusion coefficients $N_{sR}^{S}$. Thus the gauge-group fusion graph supplies legitimate matrix elements rather than arbitrary hopping rates. With $W$ the sum of the six supplied matter characters and conjugates, $\|W\|\leq34$. Use the one-bond Hamiltonian
+\[
+H(L)=2d(R_0,S)+L C(S)-g W .
+\]
+The endpoint spectral pinning and Casimir weights are supplied. Gauge invariance and the conserved combined center are exact. For $g>0$ irreducible nonpositive off-diagonal entries give a unique positive ground state. Its force magnitude and differential response are
+\[
+f(L)=\langle C\rangle,\qquad f'(L)=-2\sum_{n>0}\frac{|\langle n|C|0\rangle|^2}{E_n-E_0}.
+\]
+The coherence rounds the classical force steps but does not erase the center charge. If $C_{\min}$ is the sector minimum, the infinite rotor satisfies
+\[
+0<f(L)-C_{\min}\leq (2d_{\min}+34g)/L.
+\]
+The 72 sparse spectral configurations at two cutoffs agree in energy within $2.98\,10^{-8}$. For $g=.05$, the quark-like force at $L=8$ is $.000466$, while a pure color source tends toward the nonzero $1/6$ residual. These are within the supplied comparator. \C{L1498}
+
+Let separation and momentum move by Hamilton's equations while the rotor itself evolves unitarily, $\dot L=P/M,\ \dot P=-\langle C\rangle,\ i\dot\psi=H(L)\psi$. Then $P^2/(2M)+\langle H\rangle$ is exactly constant. In the 257-dimensional example, the bond moves from $1.25$ to $1.126488$ while momentum changes from $-.3$ to $-.406188$, energy drift below $7.1\,10^{-10}$. Static gauge consistency alone determines no such energy. \C{L1499}
+
+\subsection{Protection of a genuinely evolving compact field}
+Gauss-only correction leaves neutral loop errors. Encode each independent compact plaquette coordinate in three identical cyclic shift-code registers, with a majority syndrome section and unique logical flux. Set the electric and magnetic Hamiltonian in decoded coordinates to $H_{\rm log}\otimes I_{\rm synd}$, so it is exactly error-transparent; supply syndrome resets at rate $\gamma$. For independent physical shift faults at rate $\kappa$ per copy the first fault changes only syndrome; logical errors require another fault before reset. For $M$ blocks the trajectory-coupling upper bound on diamond distance from ideal at time $T$ is
+\[
+2\min(1,9M\kappa^2 T/(\gamma+3\kappa)).
+\]
+This is independent of the logical Hamiltonian, not an arbitrary Pauli or phase-noise threshold. \C{L1500}
+
+In the three-level compact rotor the operator perturbation at an isolated Bohr line has leading decay proportional to $\kappa^2/\gamma$. The exact ordered-pair counts give decoded shift coefficients $4,2.5,2.5$; the zero shift is harmless. The electric line at $2.579795897$ has nonzero weight, width coefficient $6.13531\kappa^2/\gamma$. At $\kappa=.003,\gamma=16$ the full encoded Liouvillian yields width $3.44706\,10^{-6}$ versus bare $0.00368119$, over 1067-fold suppression with essentially unchanged frequency. Twelve full line scans and 36 characteristic-rate tests pass. This is finite compact-mode protection, not a fixed-resource gapless infrared theorem. \C{L1501}
+
+\subsection{More energy can close a route}
+A four-site cyclic system has two hard-core charges and $\mathbb Z_3$ electric links. Local hopping $10\leftrightarrow01$ shifts the adjacent flux, preserving Gauss exactly; a conserved excitation latch stores the origin of the unfinished event. Let the integer centered electric energy be $e_g$ and bright projector $Q_g$. The finite four-level battery supports the interior shell embedding
+\[
+F_{g,N}\psi=(I-Q_g)\psi\otimes\ket{N-e_g}
++Q_g\psi\otimes\ket{N-e_g-1}.
+\]
+Both terms fit precisely when $N-3\leq e_g\leq N-1$. Thus whether a local event is enabled depends on charge occupation and local electric work plus battery capacity, not on an externally chosen path. The full 672-dimensional autonomous Hamiltonian commutes with the conserved energy; its shell-five dark/ledger invariant dimension is 87. Completed transitions refund temporary bright energy but exchange actual electric work. \C{L1502}
+
+The resulting permitted graph is nonmonotonic in total energy: shell three has seven connected nodes and two cycles, shell four splits into two five-node trees with no cycles, shell five reconnects 13 nodes and four cycles, allowing all three winding sectors. Same final charge occupancy forces the signed link currents all equal to an integer winding $w$; the electric flux shift is $-w\bmod3$. Full returned flux needs $w=0\bmod3$. Eighteen shortest winding paths and 56 local work tests agree. The finite battery window, not a new conservation force, is responsible for the lost and reopened routes. The spatial ring and polar memory coupling remain supplied. \C{L1503}
+
+\subsection{An actual three-cell matter signal and composite band}
+Project the previous local operator to three complete spinful flavors of charges $-5,-1,+7$, retaining every entry of the projected fourth-order operator. This restriction is not an anomaly-free matter spectrum by itself. On an open three-cell chain impose integer Gauss links $E_{12}=Q_1$, $E_{23}=Q_1+Q_2$ and actual CAR hopping. In the 2946-state neutral sector, compare right-end occupation distributions under left quartet or left vacuum preparation. At zero hopping their total variation is below $5\,10^{-14}$; at hopping one and electric penalty $.1$ it reaches $.47838$. At hopping $.4$, increasing electric penalty from zero to $.5$ changes the maximal remote electric variance from $6.7506$ to $.14646$, without eliminating the information signal. This is finite-range intercell dynamics beyond independent local conversion. \C{L1504}
+
+A separate fixed-four-particle ring comparator freezes local conversion but retains generated diagonal detunings of the separated quartet configurations. On even rings of size at least six, translation of the neutral quartet retains its fourth-order minimum transfer and produces a cosine band, with second-order common shift. The separated states of the number-conserving comparator have gap at least the electric penalty and hopping norm at most $8t$, independent of ring length. Actual onsite detunings remain positive through the intermediate partitions; at electric coefficient ten the two direct amplitudes divided by $t^4$ are $1.99156\,10^{-6}$ and $1.74589\,10^{-4}$, about 87.7-fold apart. The isolated composite band is not the full interacting chiral model. \C{L1505}
+
+\subsection{What additional information really determines gravitational mass?}
+Add positive rest-frame radiation to maximal conformal TT initial data. Write $u=-\Delta\psi=u_T+u_R$ and $v=\Delta(\alpha\psi)/\alpha=7u_T+3u_R$. Both clock and metric determine these two scalar sources independently, but lapse alone no longer determines even the total mass. With two anisotropic TT packets in a finite $31^3$ box, changing TT amplitude factors $.99,1,1.01$ while adjusting positive radiation gives lapse agreement $3.3\,10^{-12}$ but conformal mass flux $.6073064,.6054029,.6034717$. \C{L1506}
+
+The missing observable can be stated exactly: the signed normal shear $B=-K^i{}_j=-\psi^{-6}A^i{}_j$. With a realized positive lapse $\alpha$, positive Dirichlet Laplacian $L$, $b=L\mathbf 1$, their inverse solves
+\[
+(L\,\mathrm{diag}\alpha+3\,\mathrm{diag}\alpha L)\psi
++\frac12\alpha(B:B)\psi^5=(1+3\alpha)b .
+\]
+If two positive solutions exist, their difference solves a linear equation with nonpositive off-diagonal entries, whose matrix sends one positive solution to a nonnegative vector strictly positive on boundary-adjacent nodes. Irreducible diagonal-dominance gives uniqueness. Recover signed tensor $A=-\psi^6B$ and radiation from the constraints. The numerical reconstruction recovers signed TT data to relative $2.29\,10^{-12}$ and positive radiation to $1.04\,10^{-10}$. This is a nonlinear inverse for supplied Einstein initial data and oriented geometric time derivative, not a quantum derivation of that shear. \C{L1507}
+
+\subsection{How much information about the response is sufficient?}
+For a gapped quantum ground state, let $D$ be the positive excited-state energy difference operator and $V$ the matrix of source-induced excitation columns. The static susceptibility is $\chi=V^\dagger D^{-1}V$, and the quantum metric tensor is $V^\dagger D^{-2}V$. If $D\succeq aI>0$, use the Krylov span of $V,DV,\ldots,D^{r-1}V$, solve the reduced positive system to obtain $X$, and set $R=V-DX$. Galerkin orthogonality leads to the exact identity and bounds
+\[
+\chi - V^\dagger X=R^\dagger D^{-1}R,\qquad
+V^\dagger X\preceq \chi\preceq V^\dagger X+R^\dagger R/a .
+\]
+Only the finite matrix moments through degree $2r$ and a justified spectral floor are required. In the 81-state four-cell shape chain, 14 rounds and rank 56 give susceptibility error $2.40\,10^{-10}$ and certified width $2.20\,10^{-8}$. This is a matrix-force certificate rather than a fit to the spectrum. \C{L1508}
+
+The floor cannot be dropped. Take interpolation nodes $1,\ldots,7$ and Lagrange polynomials $\ell_i(z)$. Let $b_i=1+|\ell_i(0)|$, sum 134. For $0<\eta<1$ the two positive spectral distributions
+\[
+\mu=\frac1{134}\sum b_i\delta_i,\qquad
+\mu_\eta=\frac1{134}\left[\delta_\eta+
+\sum(b_i-\ell_i(\eta))\delta_i\right]
+\]
+have exactly identical moments of order zero through six. Both have maximum energy at most seven, yet susceptibility of the second is at least $1/(134\eta)$ and its metric at least $1/(134\eta^2)$. With $\eta=10^{-6}$ its static susceptibility is more than 21731 times the first. Each is realized by a finite Hermitian source-coupled Hamiltonian. Interpolation extends this to any finite moment order. Local short-time algebra alone cannot fix the infrared force. The full dynamical record or a scaling theorem can make the difference. \C{L1509}
+
+\paragraph{Reproducibility.}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/autonomous_attachment_20261231}{eight new executable verifiers and reports} extend the parallel gauge-link erasure results. Geometry and charge now alter the next permitted exchanges in these explicit models. They retain supplied selector interactions, representation lists, and canonical energy rules. The full microscopic force, physical gravitational evolution and interacting anomaly-free gapless continuum remain open.

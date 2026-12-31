@@ -1,0 +1,671 @@
+{
+  "physical_charge_configurations": 18,
+  "eligible_oriented_edges": 24,
+  "full_dimension": 672,
+  "energy_commutator_residual": 1.7798229048217483e-15,
+  "shell_connectivity": [
+    {
+      "N": 0,
+      "nodes": 0,
+      "edges": 0,
+      "component_sizes": [],
+      "cycle_rank": 0,
+      "max_commutator": 0.0,
+      "max_flux_sectors_same_occupation": 0
+    },
+    {
+      "N": 1,
+      "nodes": 1,
+      "edges": 0,
+      "component_sizes": [
+        1
+      ],
+      "cycle_rank": 0,
+      "max_commutator": 0.0,
+      "max_flux_sectors_same_occupation": 1
+    },
+    {
+      "N": 2,
+      "nodes": 5,
+      "edges": 4,
+      "component_sizes": [
+        5
+      ],
+      "cycle_rank": 0,
+      "max_commutator": 0.0,
+      "max_flux_sectors_same_occupation": 1
+    },
+    {
+      "N": 3,
+      "nodes": 7,
+      "edges": 8,
+      "component_sizes": [
+        7
+      ],
+      "cycle_rank": 2,
+      "max_commutator": 0.3751658688963158,
+      "max_flux_sectors_same_occupation": 2
+    },
+    {
+      "N": 4,
+      "nodes": 10,
+      "edges": 8,
+      "component_sizes": [
+        5,
+        5
+      ],
+      "cycle_rank": 0,
+      "max_commutator": 0.0,
+      "max_flux_sectors_same_occupation": 1
+    },
+    {
+      "N": 5,
+      "nodes": 13,
+      "edges": 16,
+      "component_sizes": [
+        13
+      ],
+      "cycle_rank": 4,
+      "max_commutator": 0.4237385108712041,
+      "max_flux_sectors_same_occupation": 3
+    },
+    {
+      "N": 6,
+      "nodes": 11,
+      "edges": 12,
+      "component_sizes": [
+        11
+      ],
+      "cycle_rank": 2,
+      "max_commutator": 0.4237385108712041,
+      "max_flux_sectors_same_occupation": 2
+    },
+    {
+      "N": 7,
+      "nodes": 7,
+      "edges": 8,
+      "component_sizes": [
+        7
+      ],
+      "cycle_rank": 2,
+      "max_commutator": 0.4237385108712041,
+      "max_flux_sectors_same_occupation": 2
+    },
+    {
+      "N": 8,
+      "nodes": 0,
+      "edges": 0,
+      "component_sizes": [],
+      "cycle_rank": 0,
+      "max_commutator": 0.0,
+      "max_flux_sectors_same_occupation": 0
+    }
+  ],
+  "local_work_tests": [
+    {
+      "energy_shell": 2,
+      "electric_work": -1,
+      "transient_bright_debit": 0.1177740581979494
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": -1,
+      "transient_bright_debit": 0.1177740581979494
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.12039202952059208
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.12039202952059208
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.12039202952059208
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 1,
+      "transient_bright_debit": 0.11729921939388921
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 1,
+      "transient_bright_debit": 0.11729921939388921
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": -1,
+      "transient_bright_debit": 0.09937986994822157
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": -1,
+      "transient_bright_debit": 0.09937986994822157
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": -1,
+      "transient_bright_debit": 0.11015011347101937
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": -1,
+      "transient_bright_debit": 0.11015011347101937
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.10685272511845649
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.10685272511845649
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.10685272511845649
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.1338643534427964
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.1338643534427964
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.1338643534427964
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": 1,
+      "transient_bright_debit": 0.10373633741388688
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 1,
+      "transient_bright_debit": 0.10373633741388688
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": 1,
+      "transient_bright_debit": 0.10287780374880624
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 1,
+      "transient_bright_debit": 0.10287780374880624
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": -1,
+      "transient_bright_debit": 0.1969247231012349
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": -1,
+      "transient_bright_debit": 0.1969247231012349
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.16544111196268005
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.16544111196268005
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.16544111196268005
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": 1,
+      "transient_bright_debit": 0.19913726347460328
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": 1,
+      "transient_bright_debit": 0.19913726347460328
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": 1,
+      "transient_bright_debit": 0.0622853407425156
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": 1,
+      "transient_bright_debit": 0.0622853407425156
+    },
+    {
+      "energy_shell": 4,
+      "electric_work": -1,
+      "transient_bright_debit": 0.06281733063723846
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": -1,
+      "transient_bright_debit": 0.06281733063723846
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.08654681899620868
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.08654681899620868
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.08654681899620868
+    },
+    {
+      "energy_shell": 2,
+      "electric_work": 1,
+      "transient_bright_debit": 0.07874313326421965
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": 1,
+      "transient_bright_debit": 0.07874313326421965
+    },
+    {
+      "energy_shell": 2,
+      "electric_work": 1,
+      "transient_bright_debit": 0.17584280965663115
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": 1,
+      "transient_bright_debit": 0.17584280965663115
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": -1,
+      "transient_bright_debit": 0.07337157677488412
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": -1,
+      "transient_bright_debit": 0.07337157677488412
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": -1,
+      "transient_bright_debit": 0.16754562078683563
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": -1,
+      "transient_bright_debit": 0.16754562078683563
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.0650832078914312
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.0650832078914312
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.0650832078914312
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.2179234463676315
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.2179234463676315
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.2179234463676315
+    },
+    {
+      "energy_shell": 2,
+      "electric_work": -1,
+      "transient_bright_debit": 0.11009562844918046
+    },
+    {
+      "energy_shell": 3,
+      "electric_work": -1,
+      "transient_bright_debit": 0.11009562844918046
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 0,
+      "transient_bright_debit": 0.12683305886316054
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 0,
+      "transient_bright_debit": 0.12683305886316054
+    },
+    {
+      "energy_shell": 7,
+      "electric_work": 0,
+      "transient_bright_debit": 0.12683305886316054
+    },
+    {
+      "energy_shell": 5,
+      "electric_work": 1,
+      "transient_bright_debit": 0.09857854205485635
+    },
+    {
+      "energy_shell": 6,
+      "electric_work": 1,
+      "transient_bright_debit": 0.09857854205485635
+    }
+  ],
+  "dynamic_shell": 5,
+  "dark_ledger_dimension": 87,
+  "evolution": [
+    {
+      "t": 0.2,
+      "completed_probability": 0.923132666273833,
+      "attached_probability": 0.07686733372616668,
+      "electric_mean": 3.9999965340156534,
+      "battery_mean": 0.9912694927111061,
+      "bright_mean": 0.008733973273238304,
+      "support_completed": 8
+    },
+    {
+      "t": 0.7,
+      "completed_probability": 0.3936556476107204,
+      "attached_probability": 0.6063443523892794,
+      "electric_mean": 3.9952276998418275,
+      "battery_mean": 0.9357148783824588,
+      "bright_mean": 0.0690574217757137,
+      "support_completed": 10
+    },
+    {
+      "t": 1.5,
+      "completed_probability": 0.35850355378523585,
+      "attached_probability": 0.6414964462147641,
+      "electric_mean": 3.8544311731919505,
+      "battery_mean": 1.0688564796484998,
+      "bright_mean": 0.07671234715954983,
+      "support_completed": 13
+    },
+    {
+      "t": 3,
+      "completed_probability": 0.4301725314745406,
+      "attached_probability": 0.5698274685254594,
+      "electric_mean": 3.622262134201331,
+      "battery_mean": 1.3042483718818045,
+      "bright_mean": 0.07348949391686244,
+      "support_completed": 13
+    },
+    {
+      "t": 6,
+      "completed_probability": 0.34251491226477176,
+      "attached_probability": 0.6574850877352283,
+      "electric_mean": 3.674937405538534,
+      "battery_mean": 1.2474784834322072,
+      "bright_mean": 0.07758411102925881,
+      "support_completed": 13
+    }
+  ],
+  "winding_paths": [
+    {
+      "N": 3,
+      "start": 3,
+      "end": 5,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 3,
+      "start": 5,
+      "end": 3,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 1,
+      "end": 2,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 2,
+      "end": 1,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 5,
+      "start": 3,
+      "end": 4,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 3,
+      "end": 5,
+      "hops": 8,
+      "current": -2,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 5,
+      "start": 4,
+      "end": 3,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 5,
+      "start": 4,
+      "end": 5,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 5,
+      "end": 4,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 5,
+      "start": 5,
+      "end": 3,
+      "hops": 8,
+      "current": 2,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 6,
+      "end": 7,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 7,
+      "end": 6,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 5,
+      "start": 10,
+      "end": 11,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 11,
+      "end": 10,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 5,
+      "start": 13,
+      "end": 14,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 14,
+      "end": 13,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "N": 5,
+      "start": 16,
+      "end": 17,
+      "hops": 4,
+      "current": -1,
+      "flux_shift": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 5,
+      "start": 17,
+      "end": 16,
+      "hops": 4,
+      "current": 1,
+      "flux_shift": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}

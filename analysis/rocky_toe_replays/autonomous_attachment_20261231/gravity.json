@@ -1,0 +1,70 @@
+[
+  {
+    "n": 21,
+    "min_lapse": 0.7324538081465222,
+    "TT_divergence": 1.5026434471351945e-16,
+    "source_separation_error": 1.3593334791117684e-11,
+    "recovered_psi_error": 1.1044498648971057e-12,
+    "recovered_TT_error": 2.4070171929237853e-12,
+    "recovered_rho_error": 1.0303853517157219e-10,
+    "alternatives": [
+      {
+        "TT_scale": 0.99,
+        "min_radiation_density": 0.00044207151714912386,
+        "metric_difference": 0.000592330817264175,
+        "lapse_error": 3.1926683519145627e-12,
+        "mass_flux": 0.5884461340534823
+      },
+      {
+        "TT_scale": 1.0,
+        "min_radiation_density": 0.0004418973960212159,
+        "metric_difference": 1.1506351427215122e-12,
+        "lapse_error": 3.244404744862095e-12,
+        "mass_flux": 0.5865410835539338
+      },
+      {
+        "TT_scale": 1.01,
+        "min_radiation_density": 0.00044172197176890965,
+        "metric_difference": 0.0006020272768791912,
+        "lapse_error": 3.3034686097721533e-12,
+        "mass_flux": 0.5846082964485768
+      }
+    ],
+    "oriented_reverse_lapse_difference": 0.0,
+    "oriented_reverse_shear_difference": 12.700849771760929
+  },
+  {
+    "n": 31,
+    "min_lapse": 0.7341753406159934,
+    "TT_divergence": 1.6454326588788677e-16,
+    "source_separation_error": 1.3549807109658474e-11,
+    "recovered_psi_error": 1.0949019468853294e-12,
+    "recovered_TT_error": 2.2935939790787464e-12,
+    "recovered_rho_error": 1.0436680118481706e-10,
+    "alternatives": [
+      {
+        "TT_scale": 0.99,
+        "min_radiation_density": 0.00044194131646709185,
+        "metric_difference": 0.0005867511793662405,
+        "lapse_error": 3.1715741144466847e-12,
+        "mass_flux": 0.6073064241332977
+      },
+      {
+        "TT_scale": 1.0,
+        "min_radiation_density": 0.0004417847061119633,
+        "metric_difference": 1.1390888232654106e-12,
+        "lapse_error": 3.2253089088385423e-12,
+        "mass_flux": 0.6054029162503528
+      },
+      {
+        "TT_scale": 1.01,
+        "min_radiation_density": 0.00044162700762295017,
+        "metric_difference": 0.0005963205840120445,
+        "lapse_error": 3.2795988147427124e-12,
+        "mass_flux": 0.6034717347417303
+      }
+    ],
+    "oriented_reverse_lapse_difference": 0.0,
+    "oriented_reverse_shear_difference": 22.293808735066218
+  }
+]

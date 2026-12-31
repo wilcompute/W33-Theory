@@ -10435,5 +10435,131 @@
   "status": "conditional theorem",
   "evidence": "analysis/rocky_toe_replays/local_color_20261231/higgs.py",
   "kill": "another equal-index family size"
+ },
+ {
+  "id": "L1492",
+  "claim": "Conserved quantum selectors with independent ports favor distinct competing attachments in the stated model",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/geometry.py",
+  "kill": "failed contact or collision replay"
+ },
+ {
+  "id": "L1493",
+  "claim": "A closed three-reattachment route exchanges two free qutrits through bare Bell recoupling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/geometry.py",
+  "kill": "incorrect overlap or loop product"
+ },
+ {
+  "id": "L1494",
+  "claim": "Positive vacancy interchange hopping saturates at candidate count d plus one with the stated cost condition",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/geometry.py",
+  "kill": "an incorrect content spectrum or cost minimum"
+ },
+ {
+  "id": "L1495",
+  "claim": "Whole-cell graph matching has a provable disconnected matching phase at low edge reward",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/graph_anneal.py",
+  "kill": "a connected lower-energy graph in the interval"
+ },
+ {
+  "id": "L1496",
+  "claim": "All graph orbits through six vertices give only matching and clique phases in the tested envelope",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/graph_anneal.py",
+  "kill": "a lower intermediate graph"
+ },
+ {
+  "id": "L1497",
+  "claim": "Uniform edge flips select a coherent matching branch via four-step virtual exchange",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/graph_anneal.py",
+  "kill": "incorrect resolvent coefficient or small-coupling spectrum"
+ },
+ {
+  "id": "L1498",
+  "claim": "Quantum character rotor rounds the static screening staircase without erasing the center minimum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/gauge.py",
+  "kill": "violation of curvature or asymptotic bound"
+ },
+ {
+  "id": "L1499",
+  "claim": "Reciprocal mechanical separation and gauge rotor conserve their combined energy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/gauge.py",
+  "kill": "nonzero exact energy derivative"
+ },
+ {
+  "id": "L1500",
+  "claim": "Independent compact cyclic repetition with error-transparent field dynamics has quadratic finite-time logical fault bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/photon.py",
+  "kill": "a single shift generating logical fault"
+ },
+ {
+  "id": "L1501",
+  "claim": "Encoded finite compact electric line has second-order noise width and strong numerical suppression",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/photon.py",
+  "kill": "incorrect perturbative line comparison"
+ },
+ {
+  "id": "L1502",
+  "claim": "Finite battery and local Gauss occupation generate energy-conserving allowed charge exchange windows",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/process.py",
+  "kill": "an interior shell violating energy or charge"
+ },
+ {
+  "id": "L1503",
+  "claim": "Finite-ledger shell topology is nonmonotonic and winding follows the link continuity equation",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/process.py",
+  "kill": "failed window connectivity or current identity"
+ },
+ {
+  "id": "L1504",
+  "claim": "Three moving gauge-coupled cells transmit an occupation signal beyond local creation",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/chiral.py",
+  "kill": "failed null or far-cell signal"
+ },
+ {
+  "id": "L1505",
+  "claim": "Fixed-particle neutral quartet ring has a fourth-order dispersing band with the stated detunings",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/chiral.py",
+  "kill": "a shorter hopping history or unaccounted detuning"
+ },
+ {
+  "id": "L1506",
+  "claim": "Positive radiation mixed with TT data can hold maximal lapse fixed while mass changes",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/gravity.py",
+  "kill": "failure of nonlinear same-clock test"
+ },
+ {
+  "id": "L1507",
+  "claim": "A realized maximal lapse and oriented normal shear uniquely determine the positive mixed conformal data",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/gravity.py",
+  "kill": "two distinct positive solutions"
+ },
+ {
+  "id": "L1508",
+  "claim": "Finite block Krylov moments and a spectral floor certify a matrix static susceptibility interval",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/force_moments.py",
+  "kill": "a violation of Galerkin residual identity"
+ },
+ {
+  "id": "L1509",
+  "claim": "Identical finite positive spectral moments do not bound the infrared static susceptibility",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/autonomous_attachment_20261231/force_moments.py",
+  "kill": "a failed interpolation or positivity identity"
  }
 ]
