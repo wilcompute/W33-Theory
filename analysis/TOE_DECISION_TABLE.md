@@ -291,9 +291,9 @@
 | Do free bodies spiral in? (13154, 13155) | yes, at Einstein's rate: .98 +- .05 of the smooth box |
 | Shared light with matter? (13155) | Einstein static weak law if each text holds its bend; strong and moving open |
 | Is information lost when partnerships end? (13155) | yes, ~.08 bit per ending in the test, short waves; no record under the simplest rule |
-| World from few texts? (13155-13161) | births check masses, asked early: 35 texts, mean 1.01, loudest 1.52; 32 texts, mean 1.01, loudest 1.50; 42 texts, mean 1.01, loudest 1.60; 30 texts, mean 1.00, loudest 1.01 |
+| World from few texts? (13155-13162) | births check masses, asked early, compiled geometry: 41 texts, mean 1.01, loudest 1.18; 37 texts, mean 1.01, loudest 1.68; 51 texts, mean 1.01, loudest 1.82; 42 texts, mean 1.00, loudest 1.64 |
 | Light rule with matter? (13156-13160) | grains in closed random worlds: balance forced, Einstein's bend, weights conserved; free fall forced; only G is an input; grains that meet open |
-| Other forces from the same rule? (13161) | charge as second phase: Lorentz law exact (uniform field, small charge); price list decides electric / tied; origin of price lists, spin, colour open |
+| Other forces from the same rule? (13161-13162) | charge as second phase; price lists follow from summing all repairs (three survive); numbers on links free, turns tied; why these link groups and strengths: open |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

@@ -10995,5 +10995,61 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/networks.py",
   "kill": "a winning grid in the census"
+ },
+ {
+  "id": "L1572",
+  "claim": "Summing over all whole-number repair flows with weight exp(-t sum of the p-th power), p = 1, 2, 4 give the same three laws of distance: a constant pull at t = 1.75, 1/r at the border near t = 1.5, and the electric law at t = 1.35 (misfit 3 to 6 per cent, others 27 to 47)",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13162_noise.py",
+  "kill": "a price list whose far law is a fourth kind"
+ },
+ {
+  "id": "L1573",
+  "claim": "At the border a scale-free price must be the power D/(D-1), 3/2 in three dimensions; messages of 1, 2, 3 units cost 0.50, 1.24, 2.16 per unit logarithm of distance on average over three price lists (known 0.519, 1.236, 2.109)",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13162_border.py",
+  "kill": "a border price list with clearly different charges"
+ },
+ {
+  "id": "L1574",
+  "claim": "At the border the pull of two strong messages is the noise times 0.337 times the difference of 3/2 powers over r, the same function as the two-body law of the weak limit of modified gravity; equating both with de Sitter noise gives a unit weight of 20 MeV (a relation between two known coincidences, not an explanation)",
+  "status": "conditional theorem",
+  "evidence": "analysis/toe_pass13162_border.py",
+  "kill": "a scale-free border with another dependence on the two charges"
+ },
+ {
+  "id": "L1575",
+  "claim": "In worlds of 8 x 8 x 8 x 8 places the ratio of loop tensions at sizes 3 and 2 is 0.31 to 0.32 for phases at strengths 1.05, 1.2 and 2.0 (free) but 0.74 to 0.49 for SU(2) turns at strengths 2.2 to 2.5 (a string remains)",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13162_colour.py",
+  "kill": "a strength at which turns show the free ratio"
+ },
+ {
+  "id": "L1576",
+  "claim": "The gravity form on stretches of a round closed world is minus Laplace minus 3: values -3, 0, 5, 12, 21 with 1, 4, 9, 16, 25 directions; the shift 3 is fixed by free motion; random worlds of 500 texts give -3, 0, 4.7, 10.4, 16.7 and the odd direction is the size of the world to 99.97 per cent",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13162_shape.py",
+  "kill": "a random world whose odd direction is not its size"
+ },
+ {
+  "id": "L1577",
+  "claim": "In a random closed world of 300 texts all 957 wave directions of the lengths share one sign, all 295 local stretches the other, 894 are free moves, and only the size goes with the waves; so positive wave energy fixes attraction",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13162_shape.py",
+  "kill": "a wave direction of the other sign"
+ },
+ {
+  "id": "L1578",
+  "claim": "Two charged grains with their own light and no outside field: one phase gives the flow and the push, the message rule holds to 1e-14, equal charges repel and opposite attract within 2 per cent of the closed-world law, and an opposite pair stays bound for a full turn",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13162_own.py",
+  "kill": "a leftover of the message rule"
+ },
+ {
+  "id": "L1579",
+  "claim": "With the innermost geometry compiled the four worlds from five texts reach: 41 texts, mean 1.01, loudest 1.18; 37 texts, mean 1.01, loudest 1.68; 51 texts, mean 1.01, loudest 1.82; 42 texts, mean 1.00, loudest 1.64",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13162_births.py",
+  "kill": "a world that runs away with these births"
  }
 ]

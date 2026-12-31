@@ -1,0 +1,138 @@
+\section{Only three price lists survive}\label{sec:three}
+Section~\ref{sec:repair} ended with a debt. If a force is the repair of an error, then the \emph{price list} for repairs decides which force we get. But we had put the price lists in by hand. Why should nature use the square for light and something else for the strong force? And why has gravity one odd sign? In this section we pay part of this debt. The surprise is that hardly anything has to be chosen.
+
+\subsection{Do not take one repair, take them all}
+So far we took the cheapest repair. Nature does not work like that. In quantum theory, and also in a warm body, \emph{all} ways happen together, the cheap ones with more weight. So let us count all repairs at once. Take a block of places. On each link between neighbours flows a whole number of units, forwards or backwards. At one place there is a message $+1$, at another $-1$; everywhere else what flows in must flow out. Each pattern of flows gets the weight
+\[
+e^{-t\,\sum |e|^p}.
+\]
+Here $p$ is the price list as before and $t$ says how much a price matters. Large $t$: little noise, only the cheapest repairs count. Small $t$: much noise, almost anything goes. The \emph{total} price of having the two messages at distance $r$ is then minus the logarithm of the sum over all patterns. (There is a clever way to compute such sums: one lets the end of an open flow walk about at random and notes where it is \cite{worm}.)
+
+We expected each price list to give its own force, as in the last section. It does not.
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+ & little noise & at the border & much noise\\\midrule
+total price of distance $r$ & grows as $r$ & grows as $\log r$ & levels off, as $-1/r$\\
+pull & constant: tied & $1/r$ & $1/r^2$: free\\
+the same as the price list & $|e|$ & $|e|^{3/2}$ & $e^2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+We tried $p=1$, 2 and 4. With much noise ($t=1.35$) the law $1/r$ fits all three to 3 to 6 per cent, and the other two laws miss by 27 to 47 per cent. With little noise ($t=1.75$) each further step costs the same, about one unit, for all three. In between, at $t\approx1.5$, the change happens. \C{L1572}
+
+So the price written on each link hardly matters. Seen from far away only three price lists are left, for every list we tried: the amount, the power $\frac32$, and the square. These are just the three special points of the dial of Section~\ref{sec:repair}, but now the dial turns \emph{itself}. The reason is an old one. If you add up very many small independent errors, you always get the same bell curve, no matter what the single errors look like, and the bell curve is a square. The flows on large scales are sums of very many small ones. So the square price of light is the bell curve of repairs. It fails only if the noise is so small that the flow stays together in one string.
+
+Mathematicians and physicists have known these two phases for a long time, in magnets and in liquid helium; the word for ``it does not matter what you start with'' is \emph{universality}. New for us is only what it says about our question: we need not ask who wrote the price lists.
+
+\subsection{The border has no number to choose}
+At the border the world has no length of its own: a photograph of the flows looks the same at every enlargement. That alone fixes the power. A flow of $Q$ units thins out as $Q/r^2$. Its price per shell of space must be the same for each doubling of the distance, and this happens only for $p=\frac32$ (in a space with $D$ directions, for $p=D/(D-1)$).
+
+Even the factor in front is fixed. From a theory of such borders, and from large computations by others \cite{largecharge}, one can read off
+\[
+\hbox{price}=1.195\,|e|^{3/2}\ \times\ \hbox{noise},
+\]
+for strong flows. Nothing can be adjusted. We tested the beginning of this law with one, two and three units of flow:
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+price per factor $e$ in distance & 1 unit & 2 units & 3 units\\\midrule
+$p=1$ & 0.46 & 1.17 & 2.08\\
+$p=2$ & 0.54 & 1.28 & 2.24\\
+$p=4$ & 0.51 & 1.26 & 2.15\\
+mean & 0.50 & 1.24 & 2.16\\
+best known values & 0.519 & 1.236 & 2.109\\
+\bottomrule
+\end{tabular}
+\end{center}
+The three lists differ among each other by more than chance, because we know the place of the border only to about three digits. Within that they agree. \C{L1573} Two units cost more than twice as much as one: at the border equal messages repel, and the price of $Q$ units grows as $Q^{3/2}$.
+
+\subsection{A strange meeting with the galaxies}
+Now comes something we did not look for. Put $Q_1$ units at one place and $Q_2$ at another, at the border. A world without a length of its own leaves only one possibility for the pull:
+\[
+\hbox{noise}\times\frac{D(Q_1+Q_2)-D(Q_1)-D(Q_2)}{r},\qquad D(Q)\approx0.337\,Q^{3/2}.
+\]
+In 1983 Mordehai Milgrom proposed that gravity changes when it is very weak, in order to explain without dark matter why the outer stars of galaxies move so fast. In the limit of very weak pulls, his law for two bodies is \cite{mondlimit}
+\[
+\tfrac23\sqrt{Ga_0}\;\frac{(M+m)^{3/2}-M^{3/2}-m^{3/2}}{r}.
+\]
+It is the same function. Milgrom himself derived it from the demand that the law has no scale of its own. What we add is the other side: this is the law of \emph{any} world of repairs exactly at the border between free and tied, if the flows are strong. We found no paper that says so, but we may have missed it. \C{L1574}
+
+May one go one step further? We do so once, as a game with open cards. Suppose the noise is that of the growing universe: a growing world has a tiny temperature, given by its rate of growth $H$. And take Milgrom's measured constant $a_0$. Then the two formulas tell how much weight belongs to one unit of flow. The answer is
+\[
+20\ \hbox{MeV}/c^2,
+\]
+a weight from the world of atomic nuclei, though only $\hbar$, $c$, $G$, $H$ and $a_0$ went in. This is not magic. Steven Weinberg noticed long ago that $(\hbar^2H/Gc)^{1/3}$, 60 MeV, is close to the weight of the pion; and $a_0$ is about one fifth of $cH$. Our formula ties these two old coincidences together: if one is given, the other follows. But it explains neither.
+
+Reasons for caution: in our flows equal messages repel, while weights attract, so the sign must come from the odd nature of gravity below. Milgrom's law fails in clusters of galaxies unless something is added. And we know no reason why the universe should sit exactly at a border.
+
+\subsection{Colour: when the number becomes a turn}
+In four dimensions, with time, the repairs of light are not lines but sheets, and there the same thing happens: tied for little noise, free for much. What about the strong force? In our language light is a \emph{number} on each pair of texts. Numbers add up in any order. Now put a \emph{turn} on each pair, like the turns of a ball. Two turns done in the other order give another result. This small change has a large effect: the carrier of the message now carries a message itself.
+
+We filled a small world of $8^4$ places with numbers, and another with turns, in all ways at once, and measured how the price of a closed loop grows. To tell a string from a free force we compared loops of size 3 with loops of size 2. A pure string gives 1. Free light gives a fixed smaller number.
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+numbers (light) & strength & 0.9 & 1.05 & 1.2 & 2.0 &\\
+ & ratio & $0.6\pm0.2$ & 0.314 & 0.324 & 0.315 &\\\midrule
+turns (smallest colour) & strength & 2.0 & 2.2 & 2.3 & 2.4 & 2.5\\
+ & ratio & $0.8\pm0.1$ & 0.74 & 0.68 & 0.57 & 0.49\\
+\bottomrule
+\end{tabular}
+\end{center}
+Numbers jump at a strength of about 1, and from then on the ratio stays at 0.31 to 0.32: light is free, whatever its strength. Turns do not jump. The ratio glides down slowly, because at short distance even turned messages are almost free, but the string never goes away. \C{L1575}
+
+So for colour noise does not help: there is no free side. That this is so for \emph{every} strength is believed by everybody and proved by nobody (there is a prize of a million dollars for a closely related proof). Our little computation repeats, with less precision, what has been known since 1980 \cite{creutz}. It is here because it completes the answer: which of the three price lists we see is decided by \emph{what sits on the links}. Numbers: the square. Turns: the string.
+
+A warning from the other research line: a string can end if there are light particles that carry the same kind of message, since then a pair of them is born and the string breaks (\C{L1476}, \C{L1478}). This happens in nature.
+
+\subsection{Gravity's odd sign is the size of the world}
+In Section~\ref{sec:repair} we looked at gravity's price in all its independent directions and found 495 of one sign, one of the opposite sign, and four that cost nothing. What is the odd one? We looked. It is the direction in which \emph{all lengths grow together}: the size of the whole world (99.97 per cent agreement).
+
+And there is a pattern behind it. Order the ways of stretching a round world by how wavy they are.
+\begin{center}
+\begin{tabular}{lccccc}
+\toprule
+waviness & 0 & 1 & 2 & 3 & 4\\\midrule
+number of directions & 1 & 4 & 9 & 16 & 25\\
+electric price, smooth world & 0 & 3 & 8 & 15 & 24\\
+electric price, 500 texts & 0 & 2.8 & 7.2 & 13.0 & 19.5\\
+gravity, smooth world & $-3$ & 0 & 5 & 12 & 21\\
+gravity, 500 texts & $-3$ & 0 & 4.7 & 10.4 & 16.7\\
+\bottomrule
+\end{tabular}
+\end{center}
+(For gravity we chose the unit so that the first number is $-3$; everything else is then measured.) Look at the third and the fifth line: gravity is the electric price \emph{minus three}. \C{L1576}
+
+Why three? The four directions of waviness 1 are not real changes of the world. They are what happens to the lengths if the whole world is set in motion, and motion must cost nothing. The electric price of these four is 3. So 3 has to be taken away. But then the direction before it, the size, falls from 0 to $-3$. \emph{The odd sign is the price of relativity.} Once one demands that motion be free, one cannot avoid a world whose size has the wrong sign.
+
+What about the overall sign, which makes weights attract? We counted the signs of \emph{all} changes of length in a world of 300 texts: 2147 lengths. Of these, 894 combinations cost nothing (moving the places). All 957 waves of space have one and the same sign. All 295 local stretchings have the opposite sign, and the size alone goes with the waves. \C{L1577} So there is only one overall sign to choose, and the waves choose it: a wave must cost energy, otherwise the world would fall apart in waves. Then every local stretching has the opposite sign, and equal weights attract. \emph{Gravity attracts because its waves cost something.}
+
+And the size? In mechanics a thing whose price has the normal sign swings to and fro, and a thing with the wrong sign runs away. In 1917 Einstein built a world at rest. In 1930 Arthur Eddington found that it cannot stay so: the smallest push makes it grow for ever or collapse. That is our one odd direction. A world with free motion and healthy waves is not able to stand still. It must grow or shrink. For a book about a world that evolves this is a pleasant result, even though its parts are old.
+
+\subsection{Two grains and their own light}
+So far a charge felt a field that we had put in. Now two grains and nothing else: each drops flow on the links along its way, exactly as much as its own second phase demands, and each feels the flow of both. The world has $24^3$ places and time runs in small steps, made such that the message rule can never be broken (the method is from plasma physics \cite{splitting}).
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+distance & 4 & 6 & 8\\\midrule
+equal charges & $+0.00496$ & $+0.00206$ & $+0.00099$\\
+opposite charges & $-0.00496$ & $-0.00206$ & $-0.00099$\\
+law of the closed world & $\phantom{+}0.00502$ & $\phantom{+}0.00209$ & $\phantom{+}0.00100$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Equal charges push each other away, opposite ones pull. During all this no text ever found a wrong sum: the largest leftover is $0.000000000000002$. Sent off sideways, the opposite pair stays together and runs once around, on a stretched path (distance between 3.9 and 9.1; the roughness of the grid disturbs the round path). \C{L1578} One phase thus does both things: it tells the grain how to move and it tells light what to carry.
+
+We also ran into something nice. A single charge sent through a closed world is slowly pulled back. At first we took it for a mistake. But in a world without edge its flow has nowhere to end; the charge draws an even field behind it, all around the world. A closed world does not like single charges. It was in the rules all along that their sum must be zero.
+
+\subsection{Faster births}
+Our growing worlds from five texts were stopped by the clock on the wall. So we looked where the time goes, and rewrote the innermost piece, the bending of one block of space-time, in a form the machine likes. It is now 25 times faster, with the same numbers. In about 20 to 25 minutes the four worlds now reach 41, 37, 51 and 42 texts (before, in 14 minutes: 35, 32, 42 and 30). They are quiet as a whole (mean noise at most 1.01), but single waves still grow, up to 1.8 times the quiet value. No world ran away. A new limit shows: at this size a single step of time can take many minutes, because hundreds of births are tried and refused. Two of the worlds were cut off in the middle of such a step. Next we must learn to see beforehand which births will fail. \C{L1579}
+
+\begin{figure}[tb]\centering\includegraphics[width=\linewidth]{fig_three.pdf}
+\caption{Three price lists on the links ($p=1,2,4$) and three amounts of noise. Total price of the distance between two opposite messages, summed over all repairs. Left: little noise, a straight line, tied. Middle: at the border, a straight line against the \emph{logarithm} of the distance. Right: much noise, a straight line against the smooth electric law (which behaves as $-1/r$). In each picture the price list hardly matters.}\label{fig:three}\end{figure}
+
+\subsection{What we know now}
+\emph{Derived, within our worlds:} the price lists. Sum over all repairs, and only three are left; the square is a bell curve, and what sits on the links decides whether the free side exists. Gravity's form is the electric one minus what free motion demands, and its sign follows from its waves.
+
+\emph{Not derived:} why the links of our world carry numbers and turns, and just the turns they do carry (the other line of this book works on that, Section~\ref{sec:gauge-code}); how strong the charges are; the strength of gravity; the sum over all repairs for gravity itself, where the odd sign makes the sum run away, a problem that has been known for fifty years. The most speculative remark, on galaxies, can be wrong without touching the rest.

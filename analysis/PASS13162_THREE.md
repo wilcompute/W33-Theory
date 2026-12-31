@@ -1,0 +1,5 @@
+# Pass 13162 (Claude track)
+
+price lists derived: sum over all repairs exp(-t sum |e|^p) leaves only string / border / Coulomb for p=1,2,4 (universality); border price 1.195 |e|^(3/2) x noise, D(1,2,3)=.50,1.24,2.16 (known .519,1.236,2.109); same two-body function as deep MOND, unit weight 20 MeV with de Sitter noise (links a0~cH and Weinberg's pion coincidence, speculative); SU(2) keeps string, U(1) free; gravity form = -Laplace-3, odd direction = size of world, all 957 waves one sign so gravity attracts; two charges with own light, message rule 1e-15; compiled geometry (25x), births: 41 texts, mean 1.01, loudest 1.18; 37 texts, mean 1.01, loudest 1.68; 51 texts, mean 1.01, loudest 1.82; 42 texts, mean 1.00, loudest 1.64.
+
+Scripts: toe_pass13162_{noise,border,colour,shape,own,births}.py; data/toe_pass13162_*.json; tests/test_toe_pass13162.py. Prior art: worm 2001, large charge 1707.00711, Milgrom 0810.4065, Creutz 1980, GEMPIC 2017. Parallel v0.117-v0.119 (L1446-L1491) read by claim list, L1476 and L1478 cited.

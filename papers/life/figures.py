@@ -190,3 +190,14 @@ for p, c, m in (("1.1", T2, "s"), ("1.3", B, "^"), ("1.5", "#7a4fb0", "D"), ("2.
 a.set_xscale("log"); a.set_yscale("log"); a.set_xlim(2.4, 17); a.set_xticks([3, 5, 10], ["3", "5", "10"]); a.minorticks_off(); a.set_xlabel("distance of the two errors"); a.set_ylabel("pull between them"); a = ax[1]
 r = np.array(D("toe_pass13161_decode_500_1")["curve"]); a.plot(r[:, 0], r[:, 5], color=T1, lw=1.2, label="Einstein, smooth closed world"); a.scatter(r[:, 0], r[:, 2], s=26, color=A, lw=0, zorder=3, label="repair, 500 texts"); a.set_xlabel("distance of the two weights"); a.set_ylabel("price"); a.set_ylim(-1.7, 1.1); a.legend(frameon=False, fontsize=8, loc="upper left")
 [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_repair")
+f, ax = plt.subplots(1, 3, figsize=(7.4, 2.7))
+for a, ts, L, how, title in ((ax[0], ("1.75",) * 3, 16, "line", "little noise: tied"), (ax[1], ("1.5146", "1.50128", "1.5011"), 24, "log", "at the border"), (ax[2], ("1.35",) * 3, 16, "law", "much noise: free")):
+    for p, t, c, m in zip("124", ts, (B, A, "#7a4fb0"), ("^", "o", "D")):
+        q = D(f"toe_pass13162_pull_{p}_{L}_{t}"); F = np.array(q["F"]); g = np.array(q["green"]); k = np.arange(1 if how == "law" else 2, 7 if L == 16 else 9)
+        x = dict(line=k, log=np.log(k), law=-g[k])[how]; s = 1 if how != "law" else np.polyfit(x[1:], F[k][1:], 1)[0]; y = (F[k] - F[k[1]]) / s
+        a.scatter(x, y, s=24, color=c, marker=m, lw=0, zorder=3, label=f"p = {p}"); u = np.polyfit(x[1:], y[1:], 1)
+        if p == "2": a.plot(x, np.polyval(u, x), color=T1, lw=1)
+    a.set_title(title, fontsize=9, color=T1); a.set_xlabel(dict(line="distance", log="distance (log scale)", law="smooth electric law")[how]); a.set_yticks([])
+    if how == "log": a.set_xticks(np.log([2, 4, 8]), ["2", "4", "8"])
+    if how == "law": a.set_xticks([])
+ax[0].set_ylabel("total price"); ax[0].legend(frameon=False, fontsize=8, loc="upper left"); f.tight_layout(w_pad=1.5); save(f, "fig_three")
