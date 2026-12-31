@@ -7,7 +7,7 @@ D = lambda n: json.load(open(os.path.join(R, "data", f"toe_pass13166_{n}.json"))
 
 def test_table():
     t = D("law_table"); m = sorted(t["mutation"]); z = t["short_tetrahedron"][0]
-    assert t["most_faithful"] == [z] and m[0] == .25 and m[1:5] == [.4375] * 4 and m[5] >= .6 and abs(t["second_eigenvalue"] ** 2 - 2 / 3) < 1e-9
+    assert t["most_faithful"] == [z] and m[0] == .25 and m[1:5] == [.4375] * 4 and m[5] >= .6 and abs(np.polyval([1, -20, 44, 800, -2496], 16 * t["second_eigenvalue"])) < 1e-6  # close to, but not, sqrt(2/3)
 
 
 def test_selection_counts():
