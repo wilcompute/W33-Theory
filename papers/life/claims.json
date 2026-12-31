@@ -8468,5 +8468,103 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/symplectic_response_20261231/redshift_moments.py",
   "kill": "a failed centered second/third moment rescaling condition"
+ },
+ {
+  "id": "L1211",
+  "claim": "The negative affine Hessian of physical volume along the reciprocal Gaussian momentum direction is exactly the inverse DeWitt kinetic in three dimensions, with conditional dimension selection under the untuned pairing",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/gravity.py",
+  "kill": "failed Hessian identity or dimension coefficient"
+ },
+ {
+  "id": "L1212",
+  "claim": "The canonical volume and tracefree shape split gives a negative volume momentum and exact vacuum Kasner solutions with the supplied local scalar constraint",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/gravity.py",
+  "kill": "failed symplectic split or homogeneous constraint dynamics"
+ },
+ {
+  "id": "L1213",
+  "claim": "In the supplied curvature plus arbitrary smooth ultralocal kinetic ansatz the strong hypersurface deformation algebra forces the quadratic DeWitt kinetic modulo indicated lower terms; compact CP6 momentum phases cannot realize its nonzero response globally",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/gravity.py",
+  "kill": "a nonquadratic ultralocal first-class comparator or periodic solution"
+ },
+ {
+  "id": "L1214",
+  "claim": "Established coherent-state Rindler relative-entropy formula gives observer energy by cut slope and invariant special-relativistic mass from calibrated boosted slopes; the curvature coupling and vacuum algebra remain supplied",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/modular_mass.py",
+  "kill": "failed wedge energy differentiation or four-momentum reconstruction"
+ },
+ {
+  "id": "L1215",
+  "claim": "Twice differentiating coherent wedge entropy gives Radon slices of stress energy and ten calibrated timelike observations reconstruct every component of the local symmetric tensor in supplied flat spacetime",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/modular_mass.py",
+  "kill": "failed Radon identity or ten-normal inversion"
+ },
+ {
+  "id": "L1216",
+  "claim": "Actual finite-volume dual electric-current Perron jump process and angular Doob diffusion have exact covariance complement for arbitrary deterministic transverse temporal drives",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/photon.py",
+  "kill": "failed time-ordered variance identity"
+ },
+ {
+  "id": "L1217",
+  "claim": "Positive conditional spacetime Wilson bridge variance gives monotone susceptibility lower certificate and a rigorous fixed-coupling volume-uniform lower proportional to curl eigenvalue; fixed blocks cannot certify constant infrared response",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/photon.py",
+  "kill": "failed conditional independence or microscopic bridge estimate"
+ },
+ {
+  "id": "L1218",
+  "claim": "Original full-Wilson finite tangential slab with real-space local projected-chirality sextic atoms yields exact compressed grade-two-r collective coefficient V to the minus r before summing sites without inserted nonlocal projection",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/chiral.py",
+  "kill": "failed high-mode covariance or CAR compression"
+ },
+ {
+  "id": "L1219",
+  "claim": "Explicit weak-coupling finite-volume full-Wilson construction has unique mirror ground and no extra zero modes with gap at least .25g/V squared in the stated shrinking window",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/chiral.py",
+  "kill": "failed rank-two or full spectral perturbation bound"
+ },
+ {
+  "id": "L1220",
+  "claim": "Rational zero-energy projector couplings prepare matched graph clocks by fixed conserving evolution; exact heralded independent clock sign readout has rectangle success (d1-1)(d2-1)/(d1 d2) and near-square support scaling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/clock.py",
+  "kill": "failed projector, preparation, or Ferrers layer-cake optimum"
+ },
+ {
+  "id": "L1221",
+  "claim": "Decorated path autonomous gates trigger at individual flips, but nontrivial square holonomy of two simultaneous matter triggers necessarily destroys the exact independent irrational-clock spectrum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/clock.py",
+  "kill": "an unchanged-spectrum noncommuting trigger counterexample"
+ },
+ {
+  "id": "L1222",
+  "claim": "Binary-flag Clifford-T-ring involution injects an exact activation reflection with success 9/16 and identity failures; separated three-flag success makes conditional gate exact at arbitrary dwell time for supplied static generator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/protected.py",
+  "kill": "failed involution, branch or timing identity"
+ },
+ {
+  "id": "L1223",
+  "claim": "Orthogonal coherent D-dimensional N-tick clock-data codes have equal Fourier phase weights, capacity given by minimum root-phase rank and sharp average energy given by ordered lowest levels in those sectors",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/novel.py",
+  "kill": "failed Fourier isometry or Ky Fan energy optimum"
+ },
+ {
+  "id": "L1224",
+  "claim": "Fixed-total-energy complementary qudit banks can carry coherent relative clocked data with unchanged local marginals, while positive grounded Hamiltonian aliases preserve every discrete tick yet change mean excitation energy without bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/volume_mass_response_20261231/novel.py",
+  "kill": "failed fixed-total conditional code or discrete alias"
  }
 ]

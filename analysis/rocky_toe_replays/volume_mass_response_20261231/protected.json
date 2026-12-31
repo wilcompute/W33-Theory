@@ -1,0 +1,175 @@
+{
+  "activation_success": "9/16",
+  "identity_failure_probabilities": [
+    "5/16",
+    "2/16"
+  ],
+  "mean_attempts": "16/9",
+  "high_success_family": [
+    {
+      "k": 2,
+      "a": 1,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "success": "9/16",
+      "mean_attempts": "16/9"
+    },
+    {
+      "k": 3,
+      "a": 2,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "success": "9/16",
+      "mean_attempts": "16/9"
+    },
+    {
+      "k": 4,
+      "a": 5,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        2,
+        5
+      ],
+      "success": "225/256",
+      "mean_attempts": "256/225"
+    },
+    {
+      "k": 5,
+      "a": 10,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        1,
+        11
+      ],
+      "success": "225/256",
+      "mean_attempts": "256/225"
+    },
+    {
+      "k": 6,
+      "a": 21,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        5,
+        10
+      ],
+      "success": "3969/4096",
+      "mean_attempts": "4096/3969"
+    },
+    {
+      "k": 7,
+      "a": 42,
+      "flags_failure_coefficients": [
+        1,
+        5,
+        11,
+        19
+      ],
+      "success": "3969/4096",
+      "mean_attempts": "4096/3969"
+    },
+    {
+      "k": 8,
+      "a": 85,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        5,
+        22
+      ],
+      "success": "65025/65536",
+      "mean_attempts": "65536/65025"
+    },
+    {
+      "k": 9,
+      "a": 170,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        19,
+        41
+      ],
+      "success": "65025/65536",
+      "mean_attempts": "65536/65025"
+    },
+    {
+      "k": 10,
+      "a": 341,
+      "flags_failure_coefficients": [
+        1,
+        1,
+        26,
+        37
+      ],
+      "success": "1046529/1048576",
+      "mean_attempts": "1048576/1046529"
+    }
+  ],
+  "mod7_cases": 2401,
+  "orbits": {
+    "1": 4,
+    "3": 20
+  },
+  "compressed_position_flag_dimension": 16,
+  "realification_dimension": 32,
+  "exact_synthesis_ops": {
+    "h4": 124,
+    "sign": 244,
+    "swap": 12
+  },
+  "peak_denominator_exponent": 12,
+  "orbit_permutation_swaps": 62,
+  "conservative_T_bound_per_attempt": 432060,
+  "decoded_both_flag_readout_cases": 16384,
+  "timing_dilation_flag_bits": 3,
+  "timing_success_formula": "9/16 sin(theta)^2",
+  "exact_timing_samples": [
+    {
+      "cos": "1",
+      "sin": "0",
+      "success": "0"
+    },
+    {
+      "cos": "0",
+      "sin": "1",
+      "success": "9/16"
+    },
+    {
+      "cos": "3/5",
+      "sin": "4/5",
+      "success": "9/25"
+    },
+    {
+      "cos": "-3/5",
+      "sin": "4/5",
+      "success": "9/25"
+    },
+    {
+      "cos": "4/5",
+      "sin": "-3/5",
+      "success": "81/400"
+    },
+    {
+      "cos": "5/13",
+      "sin": "12/13",
+      "success": "81/169"
+    },
+    {
+      "cos": "8/17",
+      "sin": "15/17",
+      "success": "2025/4624"
+    }
+  ],
+  "mixed_three_flag_single_column_pauli_readout_cases": 1835008,
+  "all_assertions_passed": true
+}

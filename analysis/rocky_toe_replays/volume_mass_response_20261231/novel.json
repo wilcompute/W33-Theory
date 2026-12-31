@@ -1,0 +1,5794 @@
+{
+  "clock_capacity_table_cases": 160,
+  "clock_tables": [
+    {
+      "M": 1,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        1,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 3,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "M": 1,
+      "N": 4,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 1,
+      "N": 5,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 1,
+      "N": 7,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 2,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        2,
+        2
+      ],
+      "capacity": 2,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 3,
+      "q": 2,
+      "residue_dims": [
+        1,
+        2,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 4,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "M": 2,
+      "N": 5,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 2,
+      "N": 7,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 3,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        4,
+        4
+      ],
+      "capacity": 4,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 4,
+          "energy_sum": 12,
+          "mean_energy": 1.5
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "q": 2,
+      "residue_dims": [
+        2,
+        3,
+        3
+      ],
+      "capacity": 2,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 4,
+      "q": 2,
+      "residue_dims": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 5,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        3,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "M": 3,
+      "N": 7,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        3,
+        3,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 4,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        8,
+        8
+      ],
+      "capacity": 8,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 8,
+          "energy_sum": 32,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 3,
+      "q": 2,
+      "residue_dims": [
+        5,
+        5,
+        6
+      ],
+      "capacity": 5,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 5,
+          "energy_sum": 30,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 4,
+      "q": 2,
+      "residue_dims": [
+        2,
+        4,
+        6,
+        4
+      ],
+      "capacity": 2,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 5,
+      "q": 2,
+      "residue_dims": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 7,
+      "q": 2,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        4,
+        6,
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 6,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        32,
+        32
+      ],
+      "capacity": 32,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 31,
+          "mean_energy": 1.7222222222222223
+        },
+        {
+          "D": 32,
+          "energy_sum": 192,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 3,
+      "q": 2,
+      "residue_dims": [
+        22,
+        21,
+        21
+      ],
+      "capacity": 21,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 60,
+          "mean_energy": 2.2222222222222223
+        },
+        {
+          "D": 21,
+          "energy_sum": 186,
+          "mean_energy": 2.9523809523809526
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 4,
+      "q": 2,
+      "residue_dims": [
+        16,
+        12,
+        16,
+        20
+      ],
+      "capacity": 12,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 98,
+          "mean_energy": 2.7222222222222223
+        },
+        {
+          "D": 12,
+          "energy_sum": 140,
+          "mean_energy": 2.9166666666666665
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 5,
+      "q": 2,
+      "residue_dims": [
+        7,
+        7,
+        15,
+        20,
+        15
+      ],
+      "capacity": 7,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 7,
+          "energy_sum": 105,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 7,
+      "q": 2,
+      "residue_dims": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        128,
+        128
+      ],
+      "capacity": 128,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 27,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 128,
+          "energy_sum": 1024,
+          "mean_energy": 4.0
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 3,
+      "q": 2,
+      "residue_dims": [
+        85,
+        86,
+        85
+      ],
+      "capacity": 85,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 54,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 85,
+          "energy_sum": 1017,
+          "mean_energy": 3.988235294117647
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 4,
+      "q": 2,
+      "residue_dims": [
+        72,
+        64,
+        56,
+        64
+      ],
+      "capacity": 56,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 90,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 56,
+          "energy_sum": 860,
+          "mean_energy": 3.8392857142857144
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 5,
+      "q": 2,
+      "residue_dims": [
+        57,
+        36,
+        36,
+        57,
+        70
+      ],
+      "capacity": 36,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 135,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 36,
+          "energy_sum": 715,
+          "mean_energy": 3.9722222222222223
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 7,
+      "q": 2,
+      "residue_dims": [
+        9,
+        9,
+        28,
+        56,
+        70,
+        56,
+        28
+      ],
+      "capacity": 9,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 252,
+          "mean_energy": 4.0
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        2048,
+        2048
+      ],
+      "capacity": 2048,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 2048,
+          "energy_sum": 24576,
+          "mean_energy": 6.0
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 3,
+      "q": 2,
+      "residue_dims": [
+        1366,
+        1365,
+        1365
+      ],
+      "capacity": 1365,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 1365,
+          "energy_sum": 24564,
+          "mean_energy": 5.9985347985347985
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 4,
+      "q": 2,
+      "residue_dims": [
+        992,
+        1024,
+        1056,
+        1024
+      ],
+      "capacity": 992,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 992,
+          "energy_sum": 23376,
+          "mean_energy": 5.891129032258065
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 5,
+      "q": 2,
+      "residue_dims": [
+        859,
+        948,
+        859,
+        715,
+        715
+      ],
+      "capacity": 715,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 715,
+          "energy_sum": 21055,
+          "mean_energy": 5.8895104895104895
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 7,
+      "q": 2,
+      "residue_dims": [
+        793,
+        507,
+        286,
+        286,
+        507,
+        793,
+        924
+      ],
+      "capacity": 286,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 286,
+          "energy_sum": 11921,
+          "mean_energy": 5.954545454545454
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 2,
+      "q": 2,
+      "residue_dims": [
+        524288,
+        524288
+      ],
+      "capacity": 524288,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 524288,
+          "energy_sum": 10485760,
+          "mean_energy": 10.0
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 3,
+      "q": 2,
+      "residue_dims": [
+        349525,
+        349526,
+        349525
+      ],
+      "capacity": 349525,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 349525,
+          "energy_sum": 10485741,
+          "mean_energy": 9.999991416922967
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 4,
+      "q": 2,
+      "residue_dims": [
+        261632,
+        262144,
+        262656,
+        262144
+      ],
+      "capacity": 261632,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 261632,
+          "energy_sum": 10454200,
+          "mean_energy": 9.989412610078277
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 5,
+      "q": 2,
+      "residue_dims": [
+        215766,
+        211585,
+        204820,
+        204820,
+        211585
+      ],
+      "capacity": 204820,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 204820,
+          "energy_sum": 10128115,
+          "mean_energy": 9.8897715066888
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 7,
+      "q": 2,
+      "residue_dims": [
+        116281,
+        141494,
+        172995,
+        187036,
+        172995,
+        141494,
+        116281
+      ],
+      "capacity": 116281,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 116281,
+          "energy_sum": 7987777,
+          "mean_energy": 9.813391697697819
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        2,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        1,
+        1,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 4,
+      "q": 3,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "M": 1,
+      "N": 5,
+      "q": 3,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 1,
+      "N": 7,
+      "q": 3,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 2,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        5,
+        4
+      ],
+      "capacity": 4,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 4,
+          "energy_sum": 14,
+          "mean_energy": 1.75
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        3,
+        3,
+        3
+      ],
+      "capacity": 3,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 18,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 4,
+      "q": 3,
+      "residue_dims": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "capacity": 2,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 5,
+      "q": 3,
+      "residue_dims": [
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 7,
+      "q": 3,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        2,
+        3,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 3,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        14,
+        13
+      ],
+      "capacity": 13,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 41,
+          "mean_energy": 2.2777777777777777
+        },
+        {
+          "D": 13,
+          "energy_sum": 75,
+          "mean_energy": 2.8846153846153846
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        9,
+        9,
+        9
+      ],
+      "capacity": 9,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 81,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 4,
+      "q": 3,
+      "residue_dims": [
+        7,
+        6,
+        7,
+        7
+      ],
+      "capacity": 6,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 6,
+          "energy_sum": 68,
+          "mean_energy": 2.8333333333333335
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 5,
+      "q": 3,
+      "residue_dims": [
+        4,
+        4,
+        6,
+        7,
+        6
+      ],
+      "capacity": 4,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 4,
+          "energy_sum": 60,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 7,
+      "q": 3,
+      "residue_dims": [
+        1,
+        3,
+        6,
+        7,
+        6,
+        3,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        41,
+        40
+      ],
+      "capacity": 40,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 35,
+          "mean_energy": 1.9444444444444444
+        },
+        {
+          "D": 40,
+          "energy_sum": 316,
+          "mean_energy": 3.95
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        27,
+        27,
+        27
+      ],
+      "capacity": 27,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 66,
+          "mean_energy": 2.4444444444444446
+        },
+        {
+          "D": 27,
+          "energy_sum": 324,
+          "mean_energy": 4.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 4,
+      "q": 3,
+      "residue_dims": [
+        21,
+        20,
+        20,
+        20
+      ],
+      "capacity": 20,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 106,
+          "mean_energy": 2.9444444444444446
+        },
+        {
+          "D": 20,
+          "energy_sum": 316,
+          "mean_energy": 3.95
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 5,
+      "q": 3,
+      "residue_dims": [
+        17,
+        14,
+        14,
+        17,
+        19
+      ],
+      "capacity": 14,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 155,
+          "mean_energy": 3.4444444444444446
+        },
+        {
+          "D": 14,
+          "energy_sum": 275,
+          "mean_energy": 3.9285714285714284
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 7,
+      "q": 3,
+      "residue_dims": [
+        5,
+        5,
+        10,
+        16,
+        19,
+        16,
+        10
+      ],
+      "capacity": 5,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 5,
+          "energy_sum": 140,
+          "mean_energy": 4.0
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        365,
+        364
+      ],
+      "capacity": 364,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 31,
+          "mean_energy": 1.7222222222222223
+        },
+        {
+          "D": 364,
+          "energy_sum": 4362,
+          "mean_energy": 5.991758241758242
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        243,
+        243,
+        243
+      ],
+      "capacity": 243,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 60,
+          "mean_energy": 2.2222222222222223
+        },
+        {
+          "D": 243,
+          "energy_sum": 4374,
+          "mean_energy": 6.0
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 4,
+      "q": 3,
+      "residue_dims": [
+        182,
+        182,
+        183,
+        182
+      ],
+      "capacity": 182,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 98,
+          "mean_energy": 2.7222222222222223
+        },
+        {
+          "D": 182,
+          "energy_sum": 4364,
+          "mean_energy": 5.9945054945054945
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 5,
+      "q": 3,
+      "residue_dims": [
+        148,
+        153,
+        148,
+        140,
+        140
+      ],
+      "capacity": 140,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 145,
+          "mean_energy": 3.2222222222222223
+        },
+        {
+          "D": 140,
+          "energy_sum": 4125,
+          "mean_energy": 5.892857142857143
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 7,
+      "q": 3,
+      "residue_dims": [
+        127,
+        96,
+        71,
+        71,
+        96,
+        127,
+        141
+      ],
+      "capacity": 71,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 266,
+          "mean_energy": 4.222222222222222
+        },
+        {
+          "D": 71,
+          "energy_sum": 2933,
+          "mean_energy": 5.901408450704225
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        3281,
+        3280
+      ],
+      "capacity": 3280,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 27,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3280,
+          "energy_sum": 52472,
+          "mean_energy": 7.998780487804878
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        2187,
+        2187,
+        2187
+      ],
+      "capacity": 2187,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 54,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2187,
+          "energy_sum": 52488,
+          "mean_energy": 8.0
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 4,
+      "q": 3,
+      "residue_dims": [
+        1641,
+        1640,
+        1640,
+        1640
+      ],
+      "capacity": 1640,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 90,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 1640,
+          "energy_sum": 52472,
+          "mean_energy": 7.998780487804878
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 5,
+      "q": 3,
+      "residue_dims": [
+        1297,
+        1297,
+        1318,
+        1331,
+        1318
+      ],
+      "capacity": 1297,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 135,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 1297,
+          "energy_sum": 51500,
+          "mean_energy": 7.941403238242097
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 7,
+      "q": 3,
+      "residue_dims": [
+        1053,
+        1123,
+        1053,
+        896,
+        770,
+        770,
+        896
+      ],
+      "capacity": 770,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 252,
+          "mean_energy": 4.0
+        },
+        {
+          "D": 770,
+          "energy_sum": 42021,
+          "mean_energy": 7.796103896103896
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        265721,
+        265720
+      ],
+      "capacity": 265720,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 265720,
+          "energy_sum": 6377268,
+          "mean_energy": 11.999977419840434
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        177147,
+        177147,
+        177147
+      ],
+      "capacity": 177147,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 177147,
+          "energy_sum": 6377292,
+          "mean_energy": 12.0
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 4,
+      "q": 3,
+      "residue_dims": [
+        132861,
+        132860,
+        132860,
+        132860
+      ],
+      "capacity": 132860,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 132860,
+          "energy_sum": 6377268,
+          "mean_energy": 11.999977419840434
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 5,
+      "q": 3,
+      "residue_dims": [
+        106184,
+        106328,
+        106417,
+        106328,
+        106184
+      ],
+      "capacity": 106184,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 106184,
+          "energy_sum": 6367265,
+          "mean_energy": 11.992889700896557
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 7,
+      "q": 3,
+      "residue_dims": [
+        74867,
+        71656,
+        71656,
+        74867,
+        78871,
+        80653,
+        78871
+      ],
+      "capacity": 71656,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 71656,
+          "energy_sum": 5911080,
+          "mean_energy": 11.784637713520151
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 2,
+      "q": 3,
+      "residue_dims": [
+        1743392201,
+        1743392200
+      ],
+      "capacity": 1743392200,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 1743392200,
+          "energy_sum": 69735687980,
+          "mean_energy": 19.999999994264055
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 3,
+      "q": 3,
+      "residue_dims": [
+        1162261467,
+        1162261467,
+        1162261467
+      ],
+      "capacity": 1162261467,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 1162261467,
+          "energy_sum": 69735688020,
+          "mean_energy": 20.0
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 4,
+      "q": 3,
+      "residue_dims": [
+        871696101,
+        871696100,
+        871696100,
+        871696100
+      ],
+      "capacity": 871696100,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 871696100,
+          "energy_sum": 69735687980,
+          "mean_energy": 19.999999994264055
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 5,
+      "q": 3,
+      "residue_dims": [
+        697362931,
+        697358750,
+        697351985,
+        697351985,
+        697358750
+      ],
+      "capacity": 697351985,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 697351985,
+          "energy_sum": 69734831255,
+          "mean_energy": 19.999894674423274
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 7,
+      "q": 3,
+      "residue_dims": [
+        500029595,
+        497427696,
+        495341135,
+        495341135,
+        497427696,
+        500029595,
+        501187549
+      ],
+      "capacity": 495341135,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 495341135,
+          "energy_sum": 69197369906,
+          "mean_energy": 19.956627583533923
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        2,
+        2
+      ],
+      "capacity": 2,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        2,
+        1,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 5,
+      "q": 4,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "M": 1,
+      "N": 7,
+      "q": 4,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 2,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        8,
+        8
+      ],
+      "capacity": 8,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 8,
+          "energy_sum": 48,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        6,
+        5,
+        5
+      ],
+      "capacity": 5,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 18,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 5,
+          "energy_sum": 42,
+          "mean_energy": 2.8
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "capacity": 4,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 30,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 4,
+          "energy_sum": 48,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 5,
+      "q": 4,
+      "residue_dims": [
+        3,
+        3,
+        3,
+        4,
+        3
+      ],
+      "capacity": 3,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 45,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 7,
+      "q": 4,
+      "residue_dims": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        32,
+        32
+      ],
+      "capacity": 32,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 41,
+          "mean_energy": 2.2777777777777777
+        },
+        {
+          "D": 32,
+          "energy_sum": 288,
+          "mean_energy": 4.5
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        22,
+        21,
+        21
+      ],
+      "capacity": 21,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 78,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 21,
+          "energy_sum": 279,
+          "mean_energy": 4.428571428571429
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "capacity": 16,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 122,
+          "mean_energy": 3.388888888888889
+        },
+        {
+          "D": 16,
+          "energy_sum": 288,
+          "mean_energy": 4.5
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 5,
+      "q": 4,
+      "residue_dims": [
+        13,
+        13,
+        12,
+        13,
+        13
+      ],
+      "capacity": 12,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 175,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 12,
+          "energy_sum": 260,
+          "mean_energy": 4.333333333333333
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 7,
+      "q": 4,
+      "residue_dims": [
+        7,
+        6,
+        7,
+        10,
+        12,
+        12,
+        10
+      ],
+      "capacity": 6,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 6,
+          "energy_sum": 182,
+          "mean_energy": 4.333333333333333
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        128,
+        128
+      ],
+      "capacity": 128,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 35,
+          "mean_energy": 1.9444444444444444
+        },
+        {
+          "D": 128,
+          "energy_sum": 1536,
+          "mean_energy": 6.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        86,
+        85,
+        85
+      ],
+      "capacity": 85,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 66,
+          "mean_energy": 2.4444444444444446
+        },
+        {
+          "D": 85,
+          "energy_sum": 1524,
+          "mean_energy": 5.976470588235294
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "capacity": 64,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 106,
+          "mean_energy": 2.9444444444444446
+        },
+        {
+          "D": 64,
+          "energy_sum": 1536,
+          "mean_energy": 6.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 5,
+      "q": 4,
+      "residue_dims": [
+        51,
+        52,
+        51,
+        51,
+        51
+      ],
+      "capacity": 51,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 155,
+          "mean_energy": 3.4444444444444446
+        },
+        {
+          "D": 51,
+          "energy_sum": 1525,
+          "mean_energy": 5.980392156862745
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 7,
+      "q": 4,
+      "residue_dims": [
+        41,
+        35,
+        30,
+        30,
+        35,
+        41,
+        44
+      ],
+      "capacity": 30,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 280,
+          "mean_energy": 4.444444444444445
+        },
+        {
+          "D": 30,
+          "energy_sum": 1225,
+          "mean_energy": 5.833333333333333
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        2048,
+        2048
+      ],
+      "capacity": 2048,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 31,
+          "mean_energy": 1.7222222222222223
+        },
+        {
+          "D": 2048,
+          "energy_sum": 36864,
+          "mean_energy": 9.0
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        1366,
+        1365,
+        1365
+      ],
+      "capacity": 1365,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 60,
+          "mean_energy": 2.2222222222222223
+        },
+        {
+          "D": 1365,
+          "energy_sum": 36846,
+          "mean_energy": 8.997802197802198
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "capacity": 1024,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 98,
+          "mean_energy": 2.7222222222222223
+        },
+        {
+          "D": 1024,
+          "energy_sum": 36864,
+          "mean_energy": 9.0
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 5,
+      "q": 4,
+      "residue_dims": [
+        819,
+        819,
+        819,
+        819,
+        820
+      ],
+      "capacity": 819,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 145,
+          "mean_energy": 3.2222222222222223
+        },
+        {
+          "D": 819,
+          "energy_sum": 36850,
+          "mean_energy": 8.998778998778999
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 7,
+      "q": 4,
+      "residue_dims": [
+        577,
+        608,
+        622,
+        608,
+        577,
+        552,
+        552
+      ],
+      "capacity": 552,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 266,
+          "mean_energy": 4.222222222222222
+        },
+        {
+          "D": 552,
+          "energy_sum": 34013,
+          "mean_energy": 8.802536231884059
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        32768,
+        32768
+      ],
+      "capacity": 32768,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 27,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 32768,
+          "energy_sum": 786432,
+          "mean_energy": 12.0
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        21846,
+        21845,
+        21845
+      ],
+      "capacity": 21845,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 54,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 21845,
+          "energy_sum": 786408,
+          "mean_energy": 11.99981689173724
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "capacity": 16384,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 90,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 16384,
+          "energy_sum": 786432,
+          "mean_energy": 12.0
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 5,
+      "q": 4,
+      "residue_dims": [
+        13107,
+        13107,
+        13108,
+        13107,
+        13107
+      ],
+      "capacity": 13107,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 135,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 13107,
+          "energy_sum": 786410,
+          "mean_energy": 11.999847409781033
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 7,
+      "q": 4,
+      "residue_dims": [
+        9321,
+        9195,
+        9195,
+        9321,
+        9478,
+        9548,
+        9478
+      ],
+      "capacity": 9195,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 252,
+          "mean_energy": 4.0
+        },
+        {
+          "D": 9195,
+          "energy_sum": 764218,
+          "mean_energy": 11.873191952147906
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        8388608,
+        8388608
+      ],
+      "capacity": 8388608,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 8388608,
+          "energy_sum": 301989888,
+          "mean_energy": 18.0
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        5592406,
+        5592405,
+        5592405
+      ],
+      "capacity": 5592405,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 5592405,
+          "energy_sum": 301989852,
+          "mean_energy": 17.99999892711633
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        4194304,
+        4194304,
+        4194304,
+        4194304
+      ],
+      "capacity": 4194304,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 4194304,
+          "energy_sum": 301989888,
+          "mean_energy": 18.0
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 5,
+      "q": 4,
+      "residue_dims": [
+        3355443,
+        3355443,
+        3355443,
+        3355444,
+        3355443
+      ],
+      "capacity": 3355443,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 3355443,
+          "energy_sum": 301989855,
+          "mean_energy": 17.999999105930275
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 7,
+      "q": 4,
+      "residue_dims": [
+        2392481,
+        2392481,
+        2395692,
+        2399696,
+        2401478,
+        2399696,
+        2395692
+      ],
+      "capacity": 2392481,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 2392481,
+          "energy_sum": 301179053,
+          "mean_energy": 17.983665909990506
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 2,
+      "q": 4,
+      "residue_dims": [
+        549755813888,
+        549755813888
+      ],
+      "capacity": 549755813888,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 549755813888,
+          "energy_sum": 32985348833280,
+          "mean_energy": 30.0
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 3,
+      "q": 4,
+      "residue_dims": [
+        366503875926,
+        366503875925,
+        366503875925
+      ],
+      "capacity": 366503875925,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 366503875925,
+          "energy_sum": 32985348833220,
+          "mean_energy": 29.999999999972715
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 4,
+      "q": 4,
+      "residue_dims": [
+        274877906944,
+        274877906944,
+        274877906944,
+        274877906944
+      ],
+      "capacity": 274877906944,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 274877906944,
+          "energy_sum": 32985348833280,
+          "mean_energy": 30.0
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 5,
+      "q": 4,
+      "residue_dims": [
+        219902325556,
+        219902325555,
+        219902325555,
+        219902325555,
+        219902325555
+      ],
+      "capacity": 219902325555,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 219902325555,
+          "energy_sum": 32985348833220,
+          "mean_energy": 29.999999999972715
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 7,
+      "q": 4,
+      "residue_dims": [
+        157072405321,
+        157075007220,
+        157076165174,
+        157075007220,
+        157072405321,
+        157070318760,
+        157070318760
+      ],
+      "capacity": 157070318760,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 157070318760,
+          "energy_sum": 32984388273627,
+          "mean_energy": 29.999655599228248
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        3,
+        2
+      ],
+      "capacity": 2,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        2,
+        2,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "capacity": 1,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "N": 7,
+      "q": 5,
+      "capacity": 0,
+      "residue_dims": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "M": 2,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        13,
+        12
+      ],
+      "capacity": 12,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 9,
+          "energy_sum": 55,
+          "mean_energy": 3.0555555555555554
+        },
+        {
+          "D": 12,
+          "energy_sum": 92,
+          "mean_energy": 3.8333333333333335
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        8,
+        9,
+        8
+      ],
+      "capacity": 8,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 18,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 8,
+          "energy_sum": 93,
+          "mean_energy": 3.875
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        7,
+        6,
+        6,
+        6
+      ],
+      "capacity": 6,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 30,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 6,
+          "energy_sum": 92,
+          "mean_energy": 3.8333333333333335
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "capacity": 5,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 45,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 5,
+          "energy_sum": 100,
+          "mean_energy": 4.0
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "N": 7,
+      "q": 5,
+      "residue_dims": [
+        3,
+        3,
+        3,
+        4,
+        5,
+        4,
+        3
+      ],
+      "capacity": 3,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 84,
+          "mean_energy": 4.0
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        63,
+        62
+      ],
+      "capacity": 62,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 41,
+          "mean_energy": 2.2777777777777777
+        },
+        {
+          "D": 62,
+          "energy_sum": 738,
+          "mean_energy": 5.951612903225806
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        41,
+        42,
+        42
+      ],
+      "capacity": 41,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 78,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 41,
+          "energy_sum": 729,
+          "mean_energy": 5.926829268292683
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        32,
+        31,
+        31,
+        31
+      ],
+      "capacity": 31,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 122,
+          "mean_energy": 3.388888888888889
+        },
+        {
+          "D": 31,
+          "energy_sum": 738,
+          "mean_energy": 5.951612903225806
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "capacity": 25,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 175,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 25,
+          "energy_sum": 750,
+          "mean_energy": 6.0
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "N": 7,
+      "q": 5,
+      "residue_dims": [
+        19,
+        18,
+        16,
+        16,
+        18,
+        19,
+        19
+      ],
+      "capacity": 16,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 308,
+          "mean_energy": 4.888888888888889
+        },
+        {
+          "D": 16,
+          "energy_sum": 651,
+          "mean_energy": 5.8125
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        313,
+        312
+      ],
+      "capacity": 312,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 35,
+          "mean_energy": 1.9444444444444444
+        },
+        {
+          "D": 312,
+          "energy_sum": 4984,
+          "mean_energy": 7.987179487179487
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        208,
+        208,
+        209
+      ],
+      "capacity": 208,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 66,
+          "mean_energy": 2.4444444444444446
+        },
+        {
+          "D": 208,
+          "energy_sum": 4986,
+          "mean_energy": 7.990384615384615
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        157,
+        156,
+        156,
+        156
+      ],
+      "capacity": 156,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 106,
+          "mean_energy": 2.9444444444444446
+        },
+        {
+          "D": 156,
+          "energy_sum": 4984,
+          "mean_energy": 7.987179487179487
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "capacity": 125,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 155,
+          "mean_energy": 3.4444444444444446
+        },
+        {
+          "D": 125,
+          "energy_sum": 5000,
+          "mean_energy": 8.0
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "N": 7,
+      "q": 5,
+      "residue_dims": [
+        91,
+        93,
+        91,
+        88,
+        87,
+        87,
+        88
+      ],
+      "capacity": 87,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 280,
+          "mean_energy": 4.444444444444445
+        },
+        {
+          "D": 87,
+          "energy_sum": 4802,
+          "mean_energy": 7.885057471264368
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        7813,
+        7812
+      ],
+      "capacity": 7812,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 31,
+          "mean_energy": 1.7222222222222223
+        },
+        {
+          "D": 7812,
+          "energy_sum": 187476,
+          "mean_energy": 11.999231950844854
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        5209,
+        5208,
+        5208
+      ],
+      "capacity": 5208,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 60,
+          "mean_energy": 2.2222222222222223
+        },
+        {
+          "D": 5208,
+          "energy_sum": 187476,
+          "mean_energy": 11.999231950844854
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        3907,
+        3906,
+        3906,
+        3906
+      ],
+      "capacity": 3906,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 98,
+          "mean_energy": 2.7222222222222223
+        },
+        {
+          "D": 3906,
+          "energy_sum": 187476,
+          "mean_energy": 11.999231950844854
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        3125,
+        3125,
+        3125,
+        3125,
+        3125
+      ],
+      "capacity": 3125,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 145,
+          "mean_energy": 3.2222222222222223
+        },
+        {
+          "D": 3125,
+          "energy_sum": 187500,
+          "mean_energy": 12.0
+        }
+      ]
+    },
+    {
+      "M": 6,
+      "N": 7,
+      "q": 5,
+      "residue_dims": [
+        2229,
+        2224,
+        2224,
+        2229,
+        2238,
+        2243,
+        2238
+      ],
+      "capacity": 2224,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 266,
+          "mean_energy": 4.222222222222222
+        },
+        {
+          "D": 2224,
+          "energy_sum": 186410,
+          "mean_energy": 11.973920863309353
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        195313,
+        195312
+      ],
+      "capacity": 195312,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 27,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 195312,
+          "energy_sum": 6249968,
+          "mean_energy": 15.999959039895142
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        130208,
+        130209,
+        130208
+      ],
+      "capacity": 130208,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 54,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 130208,
+          "energy_sum": 6249969,
+          "mean_energy": 15.999961599901695
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        97657,
+        97656,
+        97656,
+        97656
+      ],
+      "capacity": 97656,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 90,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 97656,
+          "energy_sum": 6249968,
+          "mean_energy": 15.999959039895142
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        78125,
+        78125,
+        78125,
+        78125,
+        78125
+      ],
+      "capacity": 78125,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 135,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 78125,
+          "energy_sum": 6250000,
+          "mean_energy": 16.0
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "N": 7,
+      "q": 5,
+      "residue_dims": [
+        55795,
+        55823,
+        55837,
+        55823,
+        55795,
+        55776,
+        55776
+      ],
+      "capacity": 55776,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 252,
+          "mean_energy": 4.0
+        },
+        {
+          "D": 55776,
+          "energy_sum": 6244784,
+          "mean_energy": 15.994549627079747
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        122070313,
+        122070312
+      ],
+      "capacity": 122070312,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 122070312,
+          "energy_sum": 5859374952,
+          "mean_energy": 23.999999901696
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        81380209,
+        81380208,
+        81380208
+      ],
+      "capacity": 81380208,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 81380208,
+          "energy_sum": 5859374952,
+          "mean_energy": 23.999999901696
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        61035157,
+        61035156,
+        61035156,
+        61035156
+      ],
+      "capacity": 61035156,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 61035156,
+          "energy_sum": 5859374952,
+          "mean_energy": 23.999999901696
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        48828125,
+        48828125,
+        48828125,
+        48828125,
+        48828125
+      ],
+      "capacity": 48828125,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 48828125,
+          "energy_sum": 5859375000,
+          "mean_energy": 24.0
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "N": 7,
+      "q": 5,
+      "residue_dims": [
+        34876933,
+        34877154,
+        34877440,
+        34877571,
+        34877440,
+        34877154,
+        34876933
+      ],
+      "capacity": 34876933,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 34876933,
+          "energy_sum": 5859287154,
+          "mean_energy": 23.999846030039397
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 2,
+      "q": 5,
+      "residue_dims": [
+        47683715820313,
+        47683715820312
+      ],
+      "capacity": 47683715820312,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 1,
+          "mean_energy": 0.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 4,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 7,
+          "mean_energy": 1.1666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 25,
+          "mean_energy": 1.3888888888888888
+        },
+        {
+          "D": 47683715820312,
+          "energy_sum": 3814697265624920,
+          "mean_energy": 39.99999999999958
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 3,
+      "q": 5,
+      "residue_dims": [
+        31789143880208,
+        31789143880209,
+        31789143880208
+      ],
+      "capacity": 31789143880208,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 3,
+          "mean_energy": 1.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 9,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 15,
+          "mean_energy": 1.6666666666666667
+        },
+        {
+          "D": 9,
+          "energy_sum": 51,
+          "mean_energy": 1.8888888888888888
+        },
+        {
+          "D": 31789143880208,
+          "energy_sum": 3814697265624921,
+          "mean_energy": 39.99999999999959
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 4,
+      "q": 5,
+      "residue_dims": [
+        23841857910157,
+        23841857910156,
+        23841857910156,
+        23841857910156
+      ],
+      "capacity": 23841857910156,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 6,
+          "mean_energy": 1.5
+        },
+        {
+          "D": 2,
+          "energy_sum": 16,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 3,
+          "energy_sum": 26,
+          "mean_energy": 2.1666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 86,
+          "mean_energy": 2.388888888888889
+        },
+        {
+          "D": 23841857910156,
+          "energy_sum": 3814697265624920,
+          "mean_energy": 39.99999999999958
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 5,
+      "q": 5,
+      "residue_dims": [
+        19073486328125,
+        19073486328125,
+        19073486328125,
+        19073486328125,
+        19073486328125
+      ],
+      "capacity": 19073486328125,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 10,
+          "mean_energy": 2.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 25,
+          "mean_energy": 2.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 40,
+          "mean_energy": 2.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 130,
+          "mean_energy": 2.888888888888889
+        },
+        {
+          "D": 19073486328125,
+          "energy_sum": 3814697265625000,
+          "mean_energy": 40.0
+        }
+      ]
+    },
+    {
+      "M": 20,
+      "N": 7,
+      "q": 5,
+      "residue_dims": [
+        13623918797501,
+        13623918772288,
+        13623918772288,
+        13623918797501,
+        13623918829002,
+        13623918843043,
+        13623918829002
+      ],
+      "capacity": 13623918772288,
+      "energies": [
+        {
+          "D": 1,
+          "energy_sum": 21,
+          "mean_energy": 3.0
+        },
+        {
+          "D": 2,
+          "energy_sum": 49,
+          "mean_energy": 3.5
+        },
+        {
+          "D": 3,
+          "energy_sum": 77,
+          "mean_energy": 3.6666666666666665
+        },
+        {
+          "D": 9,
+          "energy_sum": 245,
+          "mean_energy": 3.888888888888889
+        },
+        {
+          "D": 13623918772288,
+          "energy_sum": 3814697248727939,
+          "mean_energy": 39.99999992122362
+        }
+      ]
+    }
+  ],
+  "explicit_capacity_energy_checks": [
+    {
+      "M": 2,
+      "N": 2,
+      "D": 1,
+      "q": 3,
+      "max_orthogonality_error": 2.220446049250313e-16,
+      "sharp_mean_energy": 0.4999999999999999,
+      "min_random_mean_energy": 1.5323440993274424,
+      "full_capacity": 4
+    },
+    {
+      "M": 2,
+      "N": 2,
+      "D": 3,
+      "q": 3,
+      "max_orthogonality_error": 2.220446049250313e-16,
+      "sharp_mean_energy": 1.4999999999999998,
+      "min_random_mean_energy": 1.711623928735558,
+      "full_capacity": 4
+    },
+    {
+      "M": 2,
+      "N": 2,
+      "D": 4,
+      "q": 3,
+      "max_orthogonality_error": 2.220446049250313e-16,
+      "sharp_mean_energy": 1.7499999999999996,
+      "min_random_mean_energy": 1.9423248574893486,
+      "full_capacity": 4
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "D": 1,
+      "q": 3,
+      "max_orthogonality_error": 2.9504581591051765e-16,
+      "sharp_mean_energy": 1.0000000000000002,
+      "min_random_mean_energy": 2.747130122698919,
+      "full_capacity": 9
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "D": 3,
+      "q": 3,
+      "max_orthogonality_error": 3.22665532979032e-16,
+      "sharp_mean_energy": 1.6666666666666672,
+      "min_random_mean_energy": 2.756181838513935,
+      "full_capacity": 9
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "D": 9,
+      "q": 3,
+      "max_orthogonality_error": 6.813127204409357e-16,
+      "sharp_mean_energy": 3.000000000000001,
+      "min_random_mean_energy": 3.0000000000000004,
+      "full_capacity": 9
+    },
+    {
+      "M": 4,
+      "N": 4,
+      "D": 1,
+      "q": 3,
+      "max_orthogonality_error": 1.2989340843532398e-16,
+      "sharp_mean_energy": 1.5,
+      "min_random_mean_energy": 3.9059090908057836,
+      "full_capacity": 20
+    },
+    {
+      "M": 4,
+      "N": 4,
+      "D": 3,
+      "q": 3,
+      "max_orthogonality_error": 1.3045915666186429e-16,
+      "sharp_mean_energy": 2.1666666666666665,
+      "min_random_mean_energy": 3.7770513826813397,
+      "full_capacity": 20
+    },
+    {
+      "M": 4,
+      "N": 4,
+      "D": 20,
+      "q": 3,
+      "max_orthogonality_error": 1.5106293937812872e-16,
+      "sharp_mean_energy": 3.95,
+      "min_random_mean_energy": 3.997351577791531,
+      "full_capacity": 20
+    },
+    {
+      "M": 4,
+      "N": 5,
+      "D": 1,
+      "q": 3,
+      "max_orthogonality_error": 2.470869871868516e-16,
+      "sharp_mean_energy": 2.0,
+      "min_random_mean_energy": 3.786046194051038,
+      "full_capacity": 14
+    },
+    {
+      "M": 4,
+      "N": 5,
+      "D": 3,
+      "q": 3,
+      "max_orthogonality_error": 2.3149712127054543e-16,
+      "sharp_mean_energy": 2.6666666666666665,
+      "min_random_mean_energy": 3.847487428671826,
+      "full_capacity": 14
+    },
+    {
+      "M": 4,
+      "N": 5,
+      "D": 14,
+      "q": 3,
+      "max_orthogonality_error": 2.3149712127054543e-16,
+      "sharp_mean_energy": 3.9285714285714284,
+      "min_random_mean_energy": 3.982652095763074,
+      "full_capacity": 14
+    },
+    {
+      "M": 4,
+      "N": 7,
+      "D": 1,
+      "q": 3,
+      "max_orthogonality_error": 3.4756863460572697e-16,
+      "sharp_mean_energy": 2.999999999999999,
+      "min_random_mean_energy": 3.647960194923251,
+      "full_capacity": 5
+    },
+    {
+      "M": 4,
+      "N": 7,
+      "D": 3,
+      "q": 3,
+      "max_orthogonality_error": 3.699392466285168e-16,
+      "sharp_mean_energy": 3.666666666666666,
+      "min_random_mean_energy": 3.8731379729860493,
+      "full_capacity": 5
+    },
+    {
+      "M": 4,
+      "N": 7,
+      "D": 5,
+      "q": 3,
+      "max_orthogonality_error": 3.5551651141083695e-16,
+      "sharp_mean_energy": 3.999999999999999,
+      "min_random_mean_energy": 3.9999999999999987,
+      "full_capacity": 5
+    },
+    {
+      "M": 3,
+      "N": 4,
+      "D": 1,
+      "q": 4,
+      "max_orthogonality_error": 1.2989340843532398e-16,
+      "sharp_mean_energy": 1.5,
+      "min_random_mean_energy": 4.138739878732162,
+      "full_capacity": 16
+    },
+    {
+      "M": 3,
+      "N": 4,
+      "D": 3,
+      "q": 4,
+      "max_orthogonality_error": 1.3045915666186429e-16,
+      "sharp_mean_energy": 2.1666666666666665,
+      "min_random_mean_energy": 4.238369731730803,
+      "full_capacity": 16
+    },
+    {
+      "M": 3,
+      "N": 4,
+      "D": 16,
+      "q": 4,
+      "max_orthogonality_error": 1.5106293937812872e-16,
+      "sharp_mean_energy": 4.5,
+      "min_random_mean_energy": 4.5,
+      "full_capacity": 16
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "D": 1,
+      "q": 2,
+      "max_orthogonality_error": 2.7755575615628914e-16,
+      "sharp_mean_energy": 1.0000000000000002,
+      "min_random_mean_energy": 1.1486364499917348,
+      "full_capacity": 2
+    },
+    {
+      "M": 3,
+      "N": 3,
+      "D": 2,
+      "q": 2,
+      "max_orthogonality_error": 3.22665532979032e-16,
+      "sharp_mean_energy": 1.5000000000000004,
+      "min_random_mean_energy": 1.5000000000000002,
+      "full_capacity": 2
+    }
+  ],
+  "static_shell_controls": [
+    {
+      "qutrits": 3,
+      "energy": 3,
+      "static_memory_dimension": 7,
+      "entropy_capacity_bits": 2.807354922057604,
+      "autonomous_ticks_on_shell": 1
+    },
+    {
+      "qutrits": 6,
+      "energy": 6,
+      "static_memory_dimension": 141,
+      "entropy_capacity_bits": 7.139551352398794,
+      "autonomous_ticks_on_shell": 1
+    },
+    {
+      "qutrits": 12,
+      "energy": 12,
+      "static_memory_dimension": 73789,
+      "entropy_capacity_bits": 16.171118143961618,
+      "autonomous_ticks_on_shell": 1
+    },
+    {
+      "qutrits": 20,
+      "energy": 20,
+      "static_memory_dimension": 377379369,
+      "entropy_capacity_bits": 28.491440313317156,
+      "autonomous_ticks_on_shell": 1
+    },
+    {
+      "qutrits": 40,
+      "energy": 40,
+      "static_memory_dimension": 934837217271732457,
+      "entropy_capacity_bits": 59.69749278420263,
+      "autonomous_ticks_on_shell": 1
+    }
+  ],
+  "energy_alias_controls": [
+    {
+      "N": 2,
+      "K": 0,
+      "tick_unitary_residual": 0.0,
+      "mean_excitation": 0.4999999999999999,
+      "energy_variance": 0.25,
+      "off_tick_echo_prob": 0.963132875509533,
+      "small_fractional_echo_curvature": 2.4674011002723395
+    },
+    {
+      "N": 2,
+      "K": 1,
+      "tick_unitary_residual": 2.449293598294706e-16,
+      "mean_excitation": 1.4999999999999996,
+      "energy_variance": 2.2500000000000004,
+      "off_tick_echo_prob": 0.700014568618632,
+      "small_fractional_echo_curvature": 22.20660990245106
+    },
+    {
+      "N": 2,
+      "K": 7,
+      "tick_unitary_residual": 5.267219197606795e-15,
+      "mean_excitation": 7.499999999999998,
+      "energy_variance": 56.25,
+      "off_tick_echo_prob": 0.9418828150443461,
+      "small_fractional_echo_curvature": 555.1652475612764
+    },
+    {
+      "N": 2,
+      "K": 50,
+      "tick_unitary_residual": 8.693754312673031e-15,
+      "mean_excitation": 50.499999999999986,
+      "energy_variance": 2550.2500000000005,
+      "off_tick_echo_prob": 0.6197751480209611,
+      "small_fractional_echo_curvature": 25169.95862387814
+    },
+    {
+      "N": 3,
+      "K": 0,
+      "tick_unitary_residual": 0.0,
+      "mean_excitation": 1.0000000000000002,
+      "energy_variance": 0.6666666666666667,
+      "off_tick_echo_prob": 0.9564859400431998,
+      "small_fractional_echo_curvature": 2.9243272299524024
+    },
+    {
+      "N": 3,
+      "K": 1,
+      "tick_unitary_residual": 1.047382306668854e-15,
+      "mean_excitation": 3.000000000000001,
+      "energy_variance": 4.666666666666664,
+      "off_tick_echo_prob": 0.7245404727962608,
+      "small_fractional_echo_curvature": 20.470290609666804
+    },
+    {
+      "N": 3,
+      "K": 7,
+      "tick_unitary_residual": 1.1044347761176256e-14,
+      "mean_excitation": 15.000000000000005,
+      "energy_variance": 112.66666666666657,
+      "off_tick_echo_prob": 0.9377534722728471,
+      "small_fractional_echo_curvature": 494.2113018619555
+    },
+    {
+      "N": 3,
+      "K": 50,
+      "tick_unitary_residual": 4.293079695300757e-14,
+      "mean_excitation": 101.00000000000003,
+      "energy_variance": 5100.666666666666,
+      "off_tick_echo_prob": 0.6538073865201063,
+      "small_fractional_echo_curvature": 22374.027636365823
+    },
+    {
+      "N": 5,
+      "K": 0,
+      "tick_unitary_residual": 0.0,
+      "mean_excitation": 2.0,
+      "energy_variance": 2.0,
+      "off_tick_echo_prob": 0.9531040245883442,
+      "small_fractional_echo_curvature": 3.1582734083485944
+    },
+    {
+      "N": 5,
+      "K": 1,
+      "tick_unitary_residual": 2.7755575615628914e-16,
+      "mean_excitation": 5.999999999999999,
+      "energy_variance": 10.0,
+      "off_tick_echo_prob": 0.7872125025203282,
+      "small_fractional_echo_curvature": 15.791367041742973
+    },
+    {
+      "N": 5,
+      "K": 7,
+      "tick_unitary_residual": 5.485220867312013e-15,
+      "mean_excitation": 29.999999999999996,
+      "energy_variance": 226.00000000000023,
+      "off_tick_echo_prob": 0.9397062305835782,
+      "small_fractional_echo_curvature": 356.88489514339153
+    },
+    {
+      "N": 5,
+      "K": 50,
+      "tick_unitary_residual": 3.042198482485209e-14,
+      "mean_excitation": 201.99999999999997,
+      "energy_variance": 10202.000000000007,
+      "off_tick_echo_prob": 0.7366229416110497,
+      "small_fractional_echo_curvature": 16110.352655986191
+    },
+    {
+      "N": 8,
+      "K": 0,
+      "tick_unitary_residual": 0.0,
+      "mean_excitation": 3.499999999999999,
+      "energy_variance": 5.250000000000002,
+      "off_tick_echo_prob": 0.9519480975465894,
+      "small_fractional_echo_curvature": 3.2384639441074468
+    },
+    {
+      "N": 8,
+      "K": 1,
+      "tick_unitary_residual": 1.0990647210786425e-15,
+      "mean_excitation": 10.499999999999998,
+      "energy_variance": 19.250000000000014,
+      "off_tick_echo_prob": 0.8389707392266815,
+      "small_fractional_echo_curvature": 11.874367795060643
+    },
+    {
+      "N": 8,
+      "K": 7,
+      "tick_unitary_residual": 5.267219197606795e-15,
+      "mean_excitation": 52.49999999999999,
+      "energy_variance": 397.25000000000045,
+      "off_tick_echo_prob": 0.9428237772974075,
+      "small_fractional_echo_curvature": 245.043771770797
+    },
+    {
+      "N": 8,
+      "K": 50,
+      "tick_unitary_residual": 3.980192124829108e-14,
+      "mean_excitation": 353.49999999999994,
+      "energy_variance": 17855.250000000015,
+      "off_tick_echo_prob": 0.8045176527829339,
+      "small_fractional_echo_curvature": 11014.015873909431
+    }
+  ],
+  "relative_clock_data_checks": [
+    {
+      "MA": 2,
+      "MB": 2,
+      "N": 3,
+      "K": 2,
+      "data": 3,
+      "residue_dims": [
+        3,
+        4,
+        3
+      ],
+      "stationary_local_error": 5.551115123125783e-17,
+      "relative_tick_error": 3.22665532979032e-16
+    },
+    {
+      "MA": 3,
+      "MB": 3,
+      "N": 3,
+      "K": 2,
+      "data": 6,
+      "residue_dims": [
+        6,
+        9,
+        6
+      ],
+      "stationary_local_error": 5.551115123125783e-17,
+      "relative_tick_error": 3.22665532979032e-16
+    },
+    {
+      "MA": 3,
+      "MB": 3,
+      "N": 3,
+      "K": 3,
+      "data": 14,
+      "residue_dims": [
+        14,
+        18,
+        18
+      ],
+      "stationary_local_error": 2.7755575615628914e-17,
+      "relative_tick_error": 3.22665532979032e-16
+    },
+    {
+      "MA": 3,
+      "MB": 3,
+      "N": 4,
+      "K": 3,
+      "data": 7,
+      "residue_dims": [
+        7,
+        18,
+        18,
+        7
+      ],
+      "stationary_local_error": 2.7755575615628914e-17,
+      "relative_tick_error": 1.1704836984704332e-16
+    },
+    {
+      "MA": 3,
+      "MB": 2,
+      "N": 5,
+      "K": 4,
+      "data": 1,
+      "residue_dims": [
+        1,
+        6,
+        18,
+        14,
+        6
+      ],
+      "stationary_local_error": 8.326672684688674e-17,
+      "relative_tick_error": 2.5589376332604516e-16
+    },
+    {
+      "MA": 4,
+      "MB": 3,
+      "N": 3,
+      "K": 5,
+      "data": 81,
+      "residue_dims": [
+        99,
+        81,
+        86
+      ],
+      "stationary_local_error": 2.7755575615628914e-17,
+      "relative_tick_error": 8.455206652451151e-16
+    }
+  ],
+  "conditional_local_data_clock": {
+    "total_excitation": 3,
+    "data": 3,
+    "clock": 3,
+    "each_outcome_probability": 0.3333333333333333,
+    "conditional_KL_error": 2.2204889251083656e-16
+  }
+}
