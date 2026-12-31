@@ -1,0 +1,693 @@
+{
+  "native": {
+    "rows": 627,
+    "quintic_monomials": 3357,
+    "rank_mod257": 623,
+    "rank_mod509": 623,
+    "integer_adjoint_constraints": 2508,
+    "cubic_rank_numerical": 314,
+    "cubic_max_fit_residual": 0.8164965809277259,
+    "unprojected_quintic_max_fit_residual": 3.885780586188048e-16,
+    "numerical_l1": [
+      4.18154055035206,
+      4.18154055035206
+    ],
+    "exact_rational_synthesis": {
+      "denominators": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "nonzero_coefficients": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "verified_integer_equalities": 2508,
+      "l1_radical_bound": [
+        4.1815405503520555,
+        4.1815405503520555
+      ],
+      "terms": [
+        {
+          "annihilate": [
+            1,
+            4
+          ],
+          "create": [
+            5
+          ],
+          "numerators": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            1,
+            6
+          ],
+          "create": [
+            7
+          ],
+          "numerators": [
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            2,
+            3
+          ],
+          "create": [
+            5
+          ],
+          "numerators": [
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            2,
+            8
+          ],
+          "create": [
+            7
+          ],
+          "numerators": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            3,
+            5
+          ],
+          "create": [
+            8
+          ],
+          "numerators": [
+            0,
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            4,
+            5
+          ],
+          "create": [
+            6
+          ],
+          "numerators": [
+            0,
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "annihilate": [
+            6,
+            7
+          ],
+          "create": [
+            4
+          ],
+          "numerators": [
+            0,
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            7,
+            8
+          ],
+          "create": [
+            3
+          ],
+          "numerators": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "annihilate": [
+            0,
+            3,
+            4
+          ],
+          "create": [
+            1,
+            6
+          ],
+          "numerators": [
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            0,
+            3,
+            5
+          ],
+          "create": [
+            1,
+            7
+          ],
+          "numerators": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "annihilate": [
+            0,
+            3,
+            6
+          ],
+          "create": [
+            5,
+            7
+          ],
+          "numerators": [
+            -2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            0,
+            4,
+            8
+          ],
+          "create": [
+            5,
+            7
+          ],
+          "numerators": [
+            0,
+            0,
+            -2,
+            0
+          ]
+        },
+        {
+          "annihilate": [
+            0,
+            6,
+            7
+          ],
+          "create": [
+            2,
+            5
+          ],
+          "numerators": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "annihilate": [
+            0,
+            6,
+            8
+          ],
+          "create": [
+            2,
+            3
+          ],
+          "numerators": [
+            0,
+            2,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "tetra": [
+    {
+      "cutoff": 1,
+      "gauss_sector_dimension": 876,
+      "gauss_matter_updates": 9792,
+      "gauss_plaquette_updates": 3328,
+      "blocked_matter": 2112,
+      "blocked_plaquette": 3680,
+      "runs": [
+        {
+          "electric": 0.0,
+          "magnetic": 0.0,
+          "time": 0.5,
+          "defect_pair_density": 0.12350708137318957,
+          "electric_energy": 0.5768684684763147,
+          "mean_plaquette_cos": 0.00010979188113064092,
+          "norm_residual": 2.6645352591003757e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 0.0,
+          "magnetic": 0.0,
+          "time": 1.5,
+          "defect_pair_density": 0.12781757345323996,
+          "electric_energy": 1.1793124298781197,
+          "mean_plaquette_cos": 0.0074228124455722674,
+          "norm_residual": 4.440892098500626e-16,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 0.0,
+          "magnetic": 0.0,
+          "time": 3.0,
+          "defect_pair_density": 0.12256894620772645,
+          "electric_energy": 1.522943929657755,
+          "mean_plaquette_cos": 0.033678956161497735,
+          "norm_residual": 4.6629367034256575e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 0.0,
+          "time": 0.5,
+          "defect_pair_density": 0.10949510382477978,
+          "electric_energy": 0.5034788433263961,
+          "mean_plaquette_cos": 0.0015215289593737721,
+          "norm_residual": 2.1094237467877974e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 0.0,
+          "time": 1.5,
+          "defect_pair_density": 0.03959273341230242,
+          "electric_energy": 0.3417642217850997,
+          "mean_plaquette_cos": 0.08623213030058624,
+          "norm_residual": 7.549516567451064e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 0.0,
+          "time": 3.0,
+          "defect_pair_density": 0.05702215314735089,
+          "electric_energy": 0.5283454905295057,
+          "mean_plaquette_cos": 0.07925247668965939,
+          "norm_residual": 2.0872192862952943e-14,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 1.0,
+          "time": 0.5,
+          "defect_pair_density": 0.10757921718077715,
+          "electric_energy": 1.4050768576378967,
+          "mean_plaquette_cos": 0.24483770673175437,
+          "norm_residual": 1.0880185641326534e-14,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 1.0,
+          "time": 1.5,
+          "defect_pair_density": 0.11442552857102904,
+          "electric_energy": 1.8123608341544923,
+          "mean_plaquette_cos": 0.35447521944803495,
+          "norm_residual": 1.587618925213974e-14,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 1.0,
+          "time": 3.0,
+          "defect_pair_density": 0.11742987041666851,
+          "electric_energy": 1.5468527521654227,
+          "mean_plaquette_cos": 0.284681523355083,
+          "norm_residual": 4.3076653355456074e-14,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 4.0,
+          "magnetic": 1.0,
+          "time": 0.5,
+          "defect_pair_density": 0.05748936241517958,
+          "electric_energy": 0.2774155980061344,
+          "mean_plaquette_cos": 0.04276988272968349,
+          "norm_residual": 9.769962616701378e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 4.0,
+          "magnetic": 1.0,
+          "time": 1.5,
+          "defect_pair_density": 0.04196056346442563,
+          "electric_energy": 0.22604555861804215,
+          "mean_plaquette_cos": 0.06371089448778977,
+          "norm_residual": 7.993605777301127e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 4.0,
+          "magnetic": 1.0,
+          "time": 3.0,
+          "defect_pair_density": 0.030068689923905344,
+          "electric_energy": 0.15148058239497092,
+          "mean_plaquette_cos": 0.035975783025611364,
+          "norm_residual": 1.268984917146554e-13,
+          "native_pair_balance": 0.0
+        }
+      ]
+    },
+    {
+      "cutoff": 2,
+      "gauss_sector_dimension": 4256,
+      "gauss_matter_updates": 52224,
+      "gauss_plaquette_updates": 23648,
+      "blocked_matter": 5952,
+      "blocked_plaquette": 10400,
+      "runs": [
+        {
+          "electric": 0.0,
+          "magnetic": 0.0,
+          "time": 0.5,
+          "defect_pair_density": 0.12351678938150654,
+          "electric_energy": 0.5769536931942538,
+          "mean_plaquette_cos": -2.2591864469131452e-09,
+          "norm_residual": 2.6645352591003757e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 0.0,
+          "magnetic": 0.0,
+          "time": 1.5,
+          "defect_pair_density": 0.13115608015460967,
+          "electric_energy": 1.2486846262472735,
+          "mean_plaquette_cos": -9.629274000270971e-05,
+          "norm_residual": 1.2212453270876722e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 0.0,
+          "magnetic": 0.0,
+          "time": 3.0,
+          "defect_pair_density": 0.12493327696649284,
+          "electric_energy": 2.176644340307792,
+          "mean_plaquette_cos": -0.0005103573210253134,
+          "norm_residual": 2.4424906541753444e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 0.0,
+          "time": 0.5,
+          "defect_pair_density": 0.10950116879729402,
+          "electric_energy": 0.5035382581011979,
+          "mean_plaquette_cos": 0.0012420034752024843,
+          "norm_residual": 3.6637359812630166e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 0.0,
+          "time": 1.5,
+          "defect_pair_density": 0.039936976175259944,
+          "electric_energy": 0.35032488067791756,
+          "mean_plaquette_cos": 0.08577603827754006,
+          "norm_residual": 3.3306690738754696e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 0.0,
+          "time": 3.0,
+          "defect_pair_density": 0.05769212841617678,
+          "electric_energy": 0.5413137140663977,
+          "mean_plaquette_cos": 0.061064276117401846,
+          "norm_residual": 7.80486786311485e-14,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 1.0,
+          "time": 0.5,
+          "defect_pair_density": 0.11032773204282618,
+          "electric_energy": 1.6200046861052098,
+          "mean_plaquette_cos": 0.28586149285175744,
+          "norm_residual": 2.886579864025407e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 1.0,
+          "time": 1.5,
+          "defect_pair_density": 0.11871284900724169,
+          "electric_energy": 2.4216523425113445,
+          "mean_plaquette_cos": 0.4838880316865969,
+          "norm_residual": 3.4416913763379853e-15,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 1.0,
+          "magnetic": 1.0,
+          "time": 3.0,
+          "defect_pair_density": 0.1021316342929742,
+          "electric_energy": 1.5611653727403116,
+          "mean_plaquette_cos": 0.27071611429756715,
+          "norm_residual": 1.4921397450962104e-13,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 4.0,
+          "magnetic": 1.0,
+          "time": 0.5,
+          "defect_pair_density": 0.05833888242216511,
+          "electric_energy": 0.28457160052118413,
+          "mean_plaquette_cos": 0.04921157503421904,
+          "norm_residual": 1.3167245072054357e-13,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 4.0,
+          "magnetic": 1.0,
+          "time": 1.5,
+          "defect_pair_density": 0.042783179567386094,
+          "electric_energy": 0.23686637566303026,
+          "mean_plaquette_cos": 0.07226765976087057,
+          "norm_residual": 7.096545573404001e-13,
+          "native_pair_balance": 0.0
+        },
+        {
+          "electric": 4.0,
+          "magnetic": 1.0,
+          "time": 3.0,
+          "defect_pair_density": 0.028764811948146188,
+          "electric_energy": 0.15341355539480242,
+          "mean_plaquette_cos": 0.045112435337840595,
+          "norm_residual": 1.6727730312027234e-12,
+          "native_pair_balance": 0.0
+        }
+      ]
+    }
+  ],
+  "cutoff_compare": [
+    {
+      "electric": 0.0,
+      "magnetic": 0.0,
+      "state_error_at_t1_5": 0.15661423294529803,
+      "out_of_M1_probability": 0.021167320058941508
+    },
+    {
+      "electric": 1.0,
+      "magnetic": 0.0,
+      "state_error_at_t1_5": 0.05289735809493113,
+      "out_of_M1_probability": 0.0021785300441179434
+    },
+    {
+      "electric": 1.0,
+      "magnetic": 1.0,
+      "state_error_at_t1_5": 0.3937228423119615,
+      "out_of_M1_probability": 0.044540051752484655
+    },
+    {
+      "electric": 4.0,
+      "magnetic": 1.0,
+      "state_error_at_t1_5": 0.02871308595629616,
+      "out_of_M1_probability": 0.0001792892539805857
+    }
+  ],
+  "rotor_tail": [
+    {
+      "electric": 0.0,
+      "time": 0.5,
+      "cutoff": 2,
+      "tail_amplitude": 0.015810741859038514,
+      "tail_bound": 0.04985880757600311,
+      "cutoff_error": 0.0007921456394722172,
+      "cutoff_bound": 0.029915284545601866
+    },
+    {
+      "electric": 0.0,
+      "time": 0.5,
+      "cutoff": 4,
+      "tail_amplitude": 2.9710468082253044e-05,
+      "tail_bound": 0.0003588075760031041,
+      "cutoff_error": 8.921393313999801e-07,
+      "cutoff_bound": 0.00021528454560186246
+    },
+    {
+      "electric": 0.0,
+      "time": 0.5,
+      "cutoff": 6,
+      "tail_amplitude": 2.230661293522071e-08,
+      "tail_bound": 1.057576003103983e-06,
+      "cutoff_error": 4.782493601290227e-10,
+      "cutoff_bound": 6.345456018623897e-07
+    },
+    {
+      "electric": 0.0,
+      "time": 0.5,
+      "cutoff": 8,
+      "tail_amplitude": 8.968070826274218e-12,
+      "tail_bound": 1.6831459611265949e-09,
+      "cutoff_error": 1.4951776118834376e-13,
+      "cutoff_bound": 1.0098875766759568e-09
+    },
+    {
+      "electric": 0.0,
+      "time": 2.0,
+      "cutoff": 2,
+      "tail_amplitude": 0.23021049019047332,
+      "tail_bound": 1.120116922736547,
+      "cutoff_error": 0.04758003392520788,
+      "cutoff_bound": 2.688280614567713
+    },
+    {
+      "electric": 0.0,
+      "time": 2.0,
+      "cutoff": 4,
+      "tail_amplitude": 0.007155867557052305,
+      "tail_bound": 0.11211692273654753,
+      "cutoff_error": 0.0008716185055462147,
+      "cutoff_bound": 0.26908061456771404
+    },
+    {
+      "electric": 0.0,
+      "time": 2.0,
+      "cutoff": 6,
+      "tail_amplitude": 8.735783663901925e-05,
+      "tail_bound": 0.004980922736547488,
+      "cutoff_error": 7.551191500027043e-06,
+      "cutoff_bound": 0.011954214567713973
+    },
+    {
+      "electric": 0.0,
+      "time": 2.0,
+      "cutoff": 8,
+      "tail_amplitude": 5.672467605307281e-07,
+      "tail_bound": 0.00012277416511891792,
+      "cutoff_error": 3.80211906675094e-08,
+      "cutoff_bound": 0.000294657996285403
+    },
+    {
+      "electric": 2.0,
+      "time": 0.5,
+      "cutoff": 2,
+      "tail_amplitude": 0.010881916709187305,
+      "tail_bound": 0.04985880757600311,
+      "cutoff_error": 0.0002328029012788685,
+      "cutoff_bound": 0.029915284545601866
+    },
+    {
+      "electric": 2.0,
+      "time": 0.5,
+      "cutoff": 4,
+      "tail_amplitude": 2.556108081456869e-06,
+      "tail_bound": 0.0003588075760031041,
+      "cutoff_error": 1.7162954258615403e-08,
+      "cutoff_bound": 0.00021528454560186246
+    },
+    {
+      "electric": 2.0,
+      "time": 0.5,
+      "cutoff": 6,
+      "tail_amplitude": 7.78894129062742e-11,
+      "tail_bound": 1.057576003103983e-06,
+      "cutoff_error": 2.9787923654924525e-13,
+      "cutoff_bound": 6.345456018623897e-07
+    },
+    {
+      "electric": 2.0,
+      "time": 0.5,
+      "cutoff": 8,
+      "tail_amplitude": 6.336531284257385e-16,
+      "tail_bound": 1.6831459611265949e-09,
+      "cutoff_error": 1.649014171496108e-13,
+      "cutoff_bound": 1.0098875766759568e-09
+    },
+    {
+      "electric": 2.0,
+      "time": 2.0,
+      "cutoff": 2,
+      "tail_amplitude": 0.011827849086443801,
+      "tail_bound": 1.120116922736547,
+      "cutoff_error": 0.0001994895176811142,
+      "cutoff_bound": 2.688280614567713
+    },
+    {
+      "electric": 2.0,
+      "time": 2.0,
+      "cutoff": 4,
+      "tail_amplitude": 1.8605625687813536e-06,
+      "tail_bound": 0.11211692273654753,
+      "cutoff_error": 1.1899224345227399e-08,
+      "cutoff_bound": 0.26908061456771404
+    },
+    {
+      "electric": 2.0,
+      "time": 2.0,
+      "cutoff": 6,
+      "tail_amplitude": 5.349261349393832e-11,
+      "tail_bound": 0.004980922736547488,
+      "cutoff_error": 4.1220736027264915e-13,
+      "cutoff_bound": 0.011954214567713973
+    },
+    {
+      "electric": 2.0,
+      "time": 2.0,
+      "cutoff": 8,
+      "tail_amplitude": 4.456744915706997e-16,
+      "tail_bound": 0.00012277416511891792,
+      "cutoff_error": 3.709451409011947e-13,
+      "cutoff_bound": 0.000294657996285403
+    }
+  ]
+}

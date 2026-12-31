@@ -13690,5 +13690,145 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13170_pieces.py",
   "kill": "a field with two witnesses that is ordered and not frozen"
+ },
+ {
+  "id": "L1957",
+  "claim": "Unit-modulus far-exchange pair Gram has at most seven labels by Bessel and equality rank six",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/context.py",
+  "kill": "a Bessel counterexample"
+ },
+ {
+  "id": "L1958",
+  "claim": "Known seven-context quantum Gram extends all 21 real Petersen charts but all seven six-label restrictions are not real-switchable",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/context.py",
+  "kill": "a phase-switching or Gram mismatch"
+ },
+ {
+  "id": "L1959",
+  "claim": "All even K7 permutations are unitary projectively and all odd are antiunitary on the given contextual ray carrier",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/context.py",
+  "kill": "a phase-switching counterexample"
+ },
+ {
+  "id": "L1960",
+  "claim": "The cyclic two-Fano-system torus has seven disjoint isoclinic face pairs with order-six reflection products",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/context.py",
+  "kill": "a face or reflection identity failure"
+ },
+ {
+  "id": "L1961",
+  "claim": "Seven actual toroidal face-pair control axes generate compact usp(6) by exact skew form and modular commutator ranks",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/context.py",
+  "kill": "a form or rank counterexample"
+ },
+ {
+  "id": "L1962",
+  "claim": "The 21 centered contextual edge projectors yield 35-dimensional continuous Lie closure",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/context.py",
+  "kill": "a closure mismatch"
+ },
+ {
+  "id": "L1963",
+  "claim": "Time-independent real native pair interaction with virtual mediator generates exact signed relational shear and catalytic revivals",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/autoshear.py",
+  "kill": "a dressed or revival identity failure"
+ },
+ {
+  "id": "L1964",
+  "claim": "Exact virtual shear leakage-speed tradeoff and reversible relative orientation prohibit a free absolute equilibrium arrow",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/autoshear.py",
+  "kill": "a speed or symmetry counterexample"
+ },
+ {
+  "id": "L1965",
+  "claim": "Local finite ternary record central limit gives inverse-Laplacian source free energy with temperature-varying coefficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/meanforce.py",
+  "kill": "a Laplace or finite-flow mismatch"
+ },
+ {
+  "id": "L1966",
+  "claim": "Finite static source spectra must be translates for exact temperature-independent free-energy difference",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/meanforce.py",
+  "kill": "a finite partition counterexample"
+ },
+ {
+  "id": "L1967",
+  "claim": "Finite compact cube gives reciprocal Kubo charge-field response but different mobile mean force and ground contrast",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/meanforce.py",
+  "kill": "a response or energy mismatch"
+ },
+ {
+  "id": "L1968",
+  "claim": "Uniform analytic exact-Gauss electric covariance is quadratic at small momentum and cannot produce Maxwell cusp",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/vacuumpole.py",
+  "kill": "a positive transverse analytic linear tensor"
+ },
+ {
+  "id": "L1969",
+  "claim": "Maxwell strip variance grows logarithmically unlike constant RK and finite-range gauge vacua; local sharp pole is insufficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/vacuumpole.py",
+  "kill": "a Fourier or plaquette counterexample"
+ },
+ {
+  "id": "L1970",
+  "claim": "Actual collective E6 quartic Spin10 cluster has unique invariant ground, gap nine and exact local fermion Green zeros",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/exceptionmirror.py",
+  "kill": "a representation or excitation mismatch"
+ },
+ {
+  "id": "L1971",
+  "claim": "Two-cell Spin10 cross-quartic interpolation retains unique singlet by exact inertia and positive semigroup",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/exceptionmirror.py",
+  "kill": "an irrep or uniqueness mismatch"
+ },
+ {
+  "id": "L1972",
+  "claim": "Local Nambu particle-hole symmetry enforces linear Green zeros while separate conserved counts prevent intersite propagation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/exceptionmirror.py",
+  "kill": "a Green slope or transport counterexample"
+ },
+ {
+  "id": "L1973",
+  "claim": "Supplied pi-flux odd triality trion has exact eightfold magnetic node and doubled Dirac velocity algebra in isolated weak hopping band",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/trionrel.py",
+  "kill": "a symmetry or velocity algebra failure"
+ },
+ {
+  "id": "L1974",
+  "claim": "Finite-density hard-core two-trion repulsion exceeds hopping in weak binding scale and cross-shear penalty spoils product protection",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/trionrel.py",
+  "kill": "a finite-density spectrum mismatch"
+ },
+ {
+  "id": "L1975",
+  "claim": "Seven unprojected ordinary CAR monomials per annihilator realize both exact action and adjoint on selected native Fock subspace",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/nativegauge.py",
+  "kill": "an integer synthesis or leakage failure"
+ },
+ {
+  "id": "L1976",
+  "claim": "Actual tetrahedral compact gauge loop and matter hopping preserve Gauss and show reciprocal field-charge response",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/nativegauge.py",
+  "kill": "a Gauss or observable mismatch"
  }
 ]

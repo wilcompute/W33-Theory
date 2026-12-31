@@ -1,0 +1,150 @@
+{
+  "exact_gram_entries": 441,
+  "toroidal_euler": 0,
+  "vertex_links_six_cycles": 7,
+  "rank": 6,
+  "gram_nonzero_eigenvalue": 7,
+  "phase_triangle_census": {
+    "0": 105
+  },
+  "unitary_symmetries": 2520,
+  "antiunitary_symmetries": 2520,
+  "paired_fano_geom_symmetries": 42,
+  "paired_fano_unitary_overlap": 21,
+  "paired_fano_anti_overlap": 21,
+  "pentads": [
+    {
+      "all_positive_switchable": 21,
+      "real_switchable": 21
+    },
+    {
+      "6": 21
+    },
+    -1.9102352611775726e-15
+  ],
+  "hexads": [
+    {
+      "all_positive_switchable": 0,
+      "real_switchable": 0
+    },
+    {
+      "6": 7
+    },
+    -2.7469133069205995e-15
+  ],
+  "face_principal_angles": {
+    "0,0": [
+      {
+        "shared_vertices": 1,
+        "squared_cosines": [
+          0.0,
+          0.25,
+          1.0
+        ],
+        "count": 42
+      }
+    ],
+    "0,1": [
+      {
+        "shared_vertices": 0,
+        "squared_cosines": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "count": 7
+      },
+      {
+        "shared_vertices": 1,
+        "squared_cosines": [
+          0.0,
+          0.25,
+          1.0
+        ],
+        "count": 21
+      },
+      {
+        "shared_vertices": 2,
+        "squared_cosines": [
+          0.25,
+          0.25,
+          1.0
+        ],
+        "count": 21
+      }
+    ],
+    "1,0": [
+      {
+        "shared_vertices": 0,
+        "squared_cosines": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "count": 7
+      },
+      {
+        "shared_vertices": 1,
+        "squared_cosines": [
+          0.0,
+          0.25,
+          1.0
+        ],
+        "count": 21
+      },
+      {
+        "shared_vertices": 2,
+        "squared_cosines": [
+          0.25,
+          0.25,
+          1.0
+        ],
+        "count": 21
+      }
+    ],
+    "1,1": [
+      {
+        "shared_vertices": 1,
+        "squared_cosines": [
+          0.0,
+          0.25,
+          1.0
+        ],
+        "count": 42
+      }
+    ]
+  },
+  "projector_traceless_span": 14,
+  "lie_dimension": 35,
+  "face_pair_symplectic_rank_mod": {
+    "31": 21,
+    "37": 21,
+    "61": 21
+  },
+  "face_pair_order": 6,
+  "face_pair_cube_minus_identity": true,
+  "face_pair_trace_offdiag": "-1/9",
+  "transition_eig": [
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    0.357142857,
+    1.0
+  ]
+}
