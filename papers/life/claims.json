@@ -10911,5 +10911,89 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/affine_parent.py",
   "kill": "failed turn counts or logical compression"
+ },
+ {
+  "id": "L1560",
+  "claim": "Compensated antisymmetric affine directions give the ordinary six-edge action",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/lift.py",
+  "kill": "wrong relabeling sign"
+ },
+ {
+  "id": "L1561",
+  "claim": "Centered label swaps close in dimension twelve and a single edge probe extends it to twenty-four",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/exchange.py",
+  "kill": "a rank mismatch"
+ },
+ {
+  "id": "L1562",
+  "claim": "The chosen central lift reproduces the stated even-degree charge weights",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/exchange.py",
+  "kill": "a different weight"
+ },
+ {
+  "id": "L1563",
+  "claim": "Normalized angular stiffness is affine in the primitive charge on centered pairs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/lift.py",
+  "kill": "a nonzero operator residual"
+ },
+ {
+  "id": "L1564",
+  "claim": "Volume and biquadratic exchange give the stated cubic mixing invariant",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/flavor.py",
+  "kill": "a different triangle product"
+ },
+ {
+  "id": "L1565",
+  "claim": "A spatial 45 degree rotation mixes the two charge sectors with commutator norm five",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/shear.py",
+  "kill": "a smaller norm"
+ },
+ {
+  "id": "L1566",
+  "claim": "The weighted orbit passes angular moments through degree nine and fails at ten",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/shear.py",
+  "kill": "failed moment replay"
+ },
+ {
+  "id": "L1567",
+  "claim": "Any nonzero heralded safe-route disclosure reduces exact private dimension to six",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/feedback.py",
+  "kill": "a seven-dimensional private encoding"
+ },
+ {
+  "id": "L1568",
+  "claim": "Equal mean energy permits opposite five-component strain stability in the supplied cell",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/feedback.py",
+  "kill": "a wrong Hessian sign"
+ },
+ {
+  "id": "L1569",
+  "claim": "Positive fourth cumulants force a finite strain coexistence point on the tested ray",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/feedback.py",
+  "kill": "no nonzero maximum"
+ },
+ {
+  "id": "L1570",
+  "claim": "Finite divergence stiffness leaves five acoustic branches at zero mass",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/feedback.py",
+  "kill": "a gap in the specified symbol"
+ },
+ {
+  "id": "L1571",
+  "claim": "Cubic connectivity loses the sampled equal-degree occupation comparisons",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_selection_20261231/networks.py",
+  "kill": "a winning grid in the census"
  }
 ]

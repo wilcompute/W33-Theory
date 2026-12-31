@@ -1,0 +1,64 @@
+\section{What do four exchangeable labels generate?}\label{sec:exchange-selection}
+The two tetrahedra in Section~\ref{sec:affine-loss-shell} meet at the level of operators. The first is an occupied orbital geometry. The second consists of four protected directions for nine fermion modes. Here we build a common space for their exchanges without postulating continuous color or weak rotations. We then ask whether its five amplitudes can also be the five components of spatial shear.
+
+\subsection{The orientation needed to turn two memories into an edge}
+Use two independently protected copies of the four-direction memory of L1555. Choose representatives $d_i=(1,0),(0,1),(1,1),(1,2)$ over the three-element field. An invertible matrix $g$ sends $d_i$ to $s_i d_{p(i)}$ with $s_i=\pm1$. In the antisymmetric subspace of two copies use
+\[
+ e_{ij}=\det(d_i,d_j)\,|i\wedge j\rangle,\quad i\ne j,
+\]
+where the determinant is read as a real sign and the antisymmetric ket is normalized. Both factors change sign on reversing the indices. The transformation of $e_{ij}$ is precisely $\det(g)e_{p(i)p(j)}$ by the two-column determinant identity. The 48 matrices induce all 24 permutations twice, with $\det(g)=\mathrm{sgn}(p)$. Tensoring with a compensating orientation line gives the ordinary six unordered pairs. The determinant transfer of L1542 is a candidate sign resource provided its relabeling is synchronized with the logical one. Checking every element gives invariant dimensions zero for the symmetric off-diagonal sector of the signed action, zero for the bare exterior sector, and one for the compensated exterior sector. \C{L1560}
+
+Removing the uniform line leaves five states. They still correct one fermion loss in the two-block code, since compressing scalar error products to a subspace preserves scalarity. Cross-block loss alternatives enter orthogonal particle-number sectors. The sign reference is held fixed and protected separately. A finite relabeling alone has no continuous control parameter.
+
+\subsection{From discrete swaps to a continuous algebra}
+For each transposition of labels let $T_{ij}$ permute the six pairs, restricted to their sum-zero space. Supply independently switchable Hermitian exchange generators $H_{ij}=T_{ij}-I/5$. The subtraction fixes a common phase convention on the five modes since $\mathrm{tr}(T_{ij})=1$. For related Lie algebra theory see \href{https://arxiv.org/abs/math/0502119}{Marin on transpositions}.
+
+The three differences of opposite pairs and the two centered sums are invariant. The class sum $S=\sum T_{ij}$ equals $2I+A$, with $A$ adjacency for pairs sharing one label. It acts by 2 and 0 on the two spaces respectively. Consequently the primitive integral traceless center up to sign is
+\[
+ Y_6=-\tfrac52\sum H_{ij}=3I-\tfrac52 S,
+ \qquad \operatorname{spec}Y_6=(-2,-2,-2,3,3).
+\]
+The generated compact algebra is contained in $\mathfrak{s}(\mathfrak u(3)\oplus\mathfrak u(2))$. Exact rational bracket elimination gives dimension 12, proving equality. Its connected group is $S(U(3)\times U(2))$, the quotient in L1515. All sixteen spanning trees of three switches suffice, while the four triangles give dimension four. Indeed conjugation by a swap pulse at $\pi/2$ supplies the corresponding permutation conjugation, and a connected switch graph generates all permutations. A single extra centered projector probe of one edge raises the closure to dimension 24. \C{L1561}
+
+This is controllability on amplitudes. To interpret the group as a local gauge redundancy would require a local constraint and field dynamics. Uncentered swaps have a different central lift, invisible on rays but relevant between particle-number sectors. With the traceless convention and a supplied even exterior algebra, degree zero gives charge zero, degree two gives $-4,1,6$ with multiplicities $3,6,1$, and degree four gives $-3,2$ with multiplicities $2,3$. The assignment $Y=Y_6/6$ is conventional. Neither chirality nor an absolute coupling follows from the rank calculation. \C{L1562}
+
+\subsection{The class sum is also an orbital stiffness}
+At the optimal regular tetrahedron with hybrid weight $1/4$, let $J$ map tangent displacements of the four unit directions to variations of the six off-diagonal hybrid Gram entries $G_{ij}=(1+3n_i\cdot n_j)/4$. For each endpoint the derivative is $3/4$ times the tangent projection of the other vector. Thus $JJ^T=I-A/4$, using $n_i\cdot n_j=-1/3$ for distinct vertices. Expanding the filled energy of L1541 at $G=I$ gives angular Hessian $4t^4 J^TJ/(\Delta^2+4t^2)^{3/2}$. Transfer its nonzero spectrum to edge space and remove the common factor $t^4/(\Delta^2+4t^2)^{3/2}$. The resulting operator satisfies
+\[
+ K=4JJ^T=4I-A,\qquad
+ \boxed{Y_6=\tfrac52 K-12I}
+\]
+on the centered modes. Its eigenvalues 4 and 6 are precisely the two stiffnesses seen in L1542. The equality fixes the traceless ratio through a mechanical calculation. A real restoring force does not by itself generate a phase rotation. \C{L1563}
+
+\subsection{A separate ternary register with an orientation test}
+Keep the spin-one tetrahedral singlet of L1410 on a separate factor from the three opposite-pair differences. All color matrices commute with the second factor. In the intermediate spin $0,1,2$ basis let $D=\mathrm{diag}(-2,-1,1)$, $B=FDF^T$ with $F_{ij}=\sqrt{(2i+1)(2j+1)}\left\{\begin{smallmatrix}1&1&i\\1&1&j\end{smallmatrix}\right\}$ the recoupling matrix. The signed volume $i[D,B]$ has eigenvalues $0,\pm\sqrt3$. Compare $D$ to a second Hermitian operator
+\[
+ H=B+aB^2+bi[D,B],\qquad
+ \mathrm{Im}(H_{01}H_{12}H_{20})=\tfrac53 ab(a-1).
+\]
+The equality follows by direct multiplication. The oriented term alone leaves a rephasable chain. The biquadratic term closes the triangle, with an additional exact cancellation at $a=1$. At $a=-1,b=\pm1$ the ordered eigenbasis mixing invariant is $\pm0.03959286$. These are supplied comparisons, not particle mass matrices. Equal weights of the conjugate sectors cancel the signed signal. \C{L1564}
+
+\subsection{Where the identification with spatial spin two fails}
+For a real symmetric traceless shear $h$ set $(Rh)_n=n^Thn$ on six unoriented tetrahedral edges $n=(e_i\pm e_j)/\sqrt2$, $i<j$. The sum vanishes and $R^TR$ has eigenvalues 1 on off-diagonal tensors and $1/2$ on traceless diagonals in Frobenius units. These correspond to opposite-pair differences and sums. Thus $R^{-1}Y_6R=8I-10R^TR$. The same two subspaces occur in ordinary tetrahedral crystal-field splitting. A rotation by $\pi/4$ about the third axis interchanges a normalized diagonal shear and an off-diagonal shear up to sign. Its spin-two matrix has commutator norm 5 with the pulled-back charge. The two transverse polarizations along a coordinate axis have readout eigenvalues $1/2,1$, while along a body diagonal both are $5/6$. Thus interpreting these very same degrees of freedom as a rotationally invariant internal charge and a physical spin-two tensor fails. \C{L1565}
+
+One can improve the directional measurement without making that identification. Take the five distinct edge frames in the rotational icosahedral orbit. Their uniform average is exact at quadratic order in $h$ but fails at cubic order, with cubic moment tensor residual $0.088651$ in Frobenius norm. Mix that average with the order-three axes of the same group using respective total weights $128/245,117/245$. On antipodal directions the numerical monomial test now agrees with the sphere through degree nine, hence through quartic order in shear. The maximum degree-ten discrepancy is $0.000537$. The comparison uses zero for odd exponents and $\prod_i(a_i-1)!!/(1+\sum_i a_i)!!$ otherwise. This tests nonlinear response beyond the linear directional reconstructions of L1530 and L1548. \C{L1566}
+
+\subsection{A discontinuity of exact recovery and a separate mechanical transition}
+In the private bridge of Section~\ref{sec:private-bridge}, let a memoryless environment additionally learn whether the safe route was used with probability $\epsilon$, with a separate erasure flag otherwise. The two-outcome record leaves the original bridge statistics intact. For any $\epsilon>0$ a private compression of the safe projector must be scalar. Its rank is only two, hence it vanishes on any larger private code. The remaining nine routes allow exactly six dimensions by L1512. Conversely those six never occupy the flagged route. On every former optimum of dimension eight the safe compression has spectrum $1/2$ twice and zero six times by L1513, giving record-only total variation $\epsilon/2$ for the extremal inputs. Exact dimension jumps while the observed distinction can be arbitrarily small. \C{L1567}
+
+For an independent mechanical test use the L1511 and L1513 probabilities $p$ as reference weights of a strain-sensitive cell. In units of equal stiffness and unit inverse temperature take $E=(0,3,3,6)$, $x=n^Thn$ and
+\[
+ \mathcal F_p(h)=\tfrac12 K_0\|h\|^2-
+ \left\langle\log\sum_j p_j\exp[-(E_j-3)x]\right\rangle_n .
+\]
+The weighted directions above give $\langle x^2\rangle=2\|h\|^2/15$. The means are both three, but variances are $5/2,11/4$. At $K_0=7/20$ the five Hessian eigenvalues are all $+1/60$ for the six-state design and all $-1/60$ for the eight-state design. The same bare stiffness stabilizes one undeformed configuration and destabilizes the other. The response weights are assumptions about equilibration, not a thermodynamic law implied by privacy. \C{L1568}
+
+There is also a finite jump along $h=s\,\mathrm{diag}(1,-1,0)/\sqrt2$. Write $L(s)$ for the averaged logarithm. Both centered energy distributions have positive fourth cumulant, respectively $15/4,33/16$. Thus $2L(s)/s^2$ increases near zero and tends to zero at infinity by bounded energies. Its positive maximum is attained away from zero, proving coexistence on this ray at a stiffness above the linear instability. Scanning and refining the maximum gives $(K_0,|s|)$ about $(0.340902,1.21366)$ and $(0.368757,0.83173)$ respectively. At $7/20$ the latter lowers the free energy by about $0.01412$ at $|s|=1.44985$. No claim of global minimization over all tensor directions is needed. \C{L1569}
+
+A local divergence penalty alone does not yield just two propagating modes. With ordinary kinetic term and symbol $h\mapsto hk$ on the five components, the penalty spectrum divided by $|k|^2$ is $0,0,1/2,1/2,2/3$. At zero mass with positive gradient stiffness all five branches remain acoustic for finite penalty. Removing three requires an actual constraint or another mechanism. Neither the free energy nor this spectrum supplies the nonlinear Einstein constraints. \C{L1570}
+
+\subsection{Does filling favor a three-dimensional lattice?}
+Test spinless hopping $-A_G$ on a variable simple graph with edge price $c$. Sum the lowest $f$ levels and add $c|E(G)|$. Among all 32768 labeled six-vertex graphs at $f=3,c=1/4$, all 60 minima are connected with six edges. At $c=1/2$ all fifteen minima are disconnected with three edges. For larger systems fix degree six to remove edge-price bias. Compare the periodic cubic grid, a ring with hops of lengths one through three and eight degree-preserving rewires of the grid. At 64, 216 and 512 vertices the ring wins for three particles, one-eighth filling and quarter filling. A rewired competitor wins at half filling. At 512 vertices and half filling the best sampled energy per site is $-1.05744$ versus $-0.98937$ for the grid. The occupation preference for flat transport in L1517 does not suffice to select cubic connectivity in this test. \C{L1571}
+
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/exchange_selection_20261231}{six replays and numerical tables} include negative controls for the algebra, mixing, tensor response and graph competition.
+
