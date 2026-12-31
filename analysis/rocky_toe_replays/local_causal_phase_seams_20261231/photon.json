@@ -1,0 +1,458 @@
+{
+  "tiny_second_order_check_errors": [
+    0.3138509622138299,
+    0.0315689588461221,
+    0.003158732656080687,
+    0.0003158916314749405
+  ],
+  "gauge_stars": {
+    "disjoint_stars": 16,
+    "log_gauge_multiplicity_lower": 17.577796618689757
+  },
+  "torus": {
+    "4": {
+      "offdiagonal_abs_row_sum": 5.52204241071429,
+      "offdiagonal_squared_row_sum": 0.24999618530273515,
+      "max_offdiag": 0.10728236607142859,
+      "self_overlap": 0.501953125,
+      "r": {
+        "1": {
+          "coefficient_norm": 2358.9360361777717,
+          "uniform_projection_bound_for_this_amax": 5630.741948725662,
+          "physical_activity": 4.976704483535499e-05,
+          "ratio_bound_second_term_to_2z": 0.05869863773809687,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            2318.062630527344,
+            2318.062630527345,
+            2318.062630527346
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            3.268496584496461e-13,
+            2126.9020145209615,
+            2126.902014520962,
+            2278.851374507891
+          ]
+        },
+        "4": {
+          "coefficient_norm": 729783454.1653993,
+          "uniform_projection_bound_for_this_amax": 1979120286.9401221,
+          "physical_activity": 6.134333913846306e-18,
+          "ratio_bound_second_term_to_2z": 2.2383676963253553e-09,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            729570266.710347,
+            729570266.7103474,
+            729570266.7103478
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -7.802349265676416e-08,
+            -1.1383474506321795e-08,
+            0.0,
+            638849331.995201,
+            638849331.995201,
+            729357243.3465523
+          ]
+        },
+        "8": {
+          "coefficient_norm": 1.6604381999709656e+16,
+          "uniform_projection_bound_for_this_amax": 4.5082525547988744e+16,
+          "physical_activity": 3.7630052566564937e-35,
+          "ratio_bound_second_term_to_2z": 3.124118837421995e-19,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            1.6604370651820808e+16,
+            1.6604370651820822e+16,
+            1.6604370651820836e+16
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            2.0579960206430137,
+            1.4528867543469366e+16,
+            1.452886754346938e+16,
+            1.660435930393708e+16
+          ]
+        }
+      }
+    },
+    "6": {
+      "offdiagonal_abs_row_sum": 7.054158572908589,
+      "offdiagonal_squared_row_sum": 0.2499998511564549,
+      "max_offdiag": 0.10775195740473517,
+      "self_overlap": 0.5003858024691357,
+      "r": {
+        "1": {
+          "coefficient_norm": 2398.2472396270937,
+          "uniform_projection_bound_for_this_amax": 5692.069473485126,
+          "physical_activity": 5.133078765503982e-05,
+          "ratio_bound_second_term_to_2z": 0.061551959900791875,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            2378.3200866498396,
+            2378.320086649841,
+            2378.320086649841
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -6.542330835369179e-13,
+            0.0,
+            2.563291515112609e-13,
+            2274.6965812141757,
+            2274.696581214176,
+            2358.7647358508016
+          ]
+        },
+        "4": {
+          "coefficient_norm": 785851014.2087938,
+          "uniform_projection_bound_for_this_amax": 2112953731.3077438,
+          "physical_activity": 6.942433264553045e-18,
+          "ratio_bound_second_term_to_2z": 2.7278591110129386e-09,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            785749555.1388067,
+            785749555.1388078,
+            785749555.1388079
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -2.071369125762753e-07,
+            0.0,
+            1.2261938892991965e-07,
+            736799286.514615,
+            736799286.514616,
+            785648131.6981772
+          ]
+        },
+        "8": {
+          "coefficient_norm": 1.925894871760747e+16,
+          "uniform_projection_bound_for_this_amax": 5.183595158615199e+16,
+          "physical_activity": 4.819737963277266e-35,
+          "ratio_bound_second_term_to_2z": 4.641154313353138e-19,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            1.9258943574545996e+16,
+            1.9258943574546028e+16,
+            1.9258943574546056e+16
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -4.994736973662686,
+            0.0,
+            7.8697369736626746,
+            1.805526841353408e+16,
+            1.8055268413534104e+16,
+            1.92589384314857e+16
+          ]
+        }
+      }
+    },
+    "8": {
+      "offdiagonal_abs_row_sum": 8.117774403892719,
+      "offdiagonal_squared_row_sum": 0.24999998509883847,
+      "max_offdiag": 0.1077773319472777,
+      "self_overlap": 0.5001220703125,
+      "r": {
+        "1": {
+          "coefficient_norm": 2401.966684596433,
+          "uniform_projection_bound_for_this_amax": 5695.376106073765,
+          "physical_activity": 5.15987055270587e-05,
+          "ratio_bound_second_term_to_2z": 0.061969185822148415,
+          "first_momentum_coeff_eigenvalues": [
+            -1.0231815394945443e-12,
+            1.268025963201309e-28,
+            7.786306321921899e-14,
+            2390.17527235531,
+            2390.17527235531,
+            2390.175272355311
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            1.2738619970588599e-28,
+            1.3365369766027626e-14,
+            6.187362847339431e-13,
+            2329.019770959804,
+            2329.019770959804,
+            2378.5148540924592
+          ]
+        },
+        "4": {
+          "coefficient_norm": 789024034.4537351,
+          "uniform_projection_bound_for_this_amax": 2120439632.7635293,
+          "physical_activity": 7.088514399677914e-18,
+          "ratio_bound_second_term_to_2z": 2.7965041149586317e-09,
+          "first_momentum_coeff_eigenvalues": [
+            -1.1920928955078125e-07,
+            -1.1920928955078125e-07,
+            3.8905044207103434e-23,
+            788963057.7683381,
+            788963057.7683382,
+            788963057.7683408
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -2.3855967542153757e-07,
+            3.8908168214548465e-23,
+            1.7522974034768476e-07,
+            760169482.4569178,
+            760169482.4569184,
+            788902093.6415366
+          ]
+        },
+        "8": {
+          "coefficient_norm": 1.9413911366300172e+16,
+          "uniform_projection_bound_for_this_amax": 5.2228459082260056e+16,
+          "physical_activity": 5.024703639444114e-35,
+          "ratio_bound_second_term_to_2z": 4.877457554904696e-19,
+          "first_momentum_coeff_eigenvalues": [
+            -8.431648934631863e-05,
+            9.571798997747584e-16,
+            4.000084316489346,
+            1.941390819517506e+16,
+            1.9413908195175068e+16,
+            1.941390819517509e+16
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -3.377865056611555,
+            9.57180068655684e-16,
+            0.6278650566115549,
+            1.870313783232026e+16,
+            1.8703137832320268e+16,
+            1.9413905024050404e+16
+          ]
+        }
+      }
+    },
+    "12": {
+      "offdiagonal_abs_row_sum": 9.57845230223595,
+      "offdiagonal_squared_row_sum": 0.2499999994185818,
+      "max_offdiag": 0.10778102042257688,
+      "self_overlap": 0.5000241126543208,
+      "r": {
+        "1": {
+          "coefficient_norm": 2403.0360920183043,
+          "uniform_projection_bound_for_this_amax": 5695.847424442024,
+          "physical_activity": 5.16985736498737e-05,
+          "ratio_bound_second_term_to_2z": 0.06211676919325649,
+          "first_momentum_coeff_eigenvalues": [
+            -4.975706978636596e-13,
+            -2.4139374732684457e-13,
+            5.06131993917761e-28,
+            2397.6090263133306,
+            2397.609026313332,
+            2397.609026313333
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -4.0871049683095946e-13,
+            -5.692318107550038e-14,
+            6.536535282688465e-14,
+            2369.5661914850302,
+            2369.5661914850307,
+            2392.210216322223
+          ]
+        },
+        "4": {
+          "coefficient_norm": 789494273.6207573,
+          "uniform_projection_bound_for_this_amax": 2121529974.18893,
+          "physical_activity": 7.143552564485618e-18,
+          "ratio_bound_second_term_to_2z": 2.819896921485136e-09,
+          "first_momentum_coeff_eigenvalues": [
+            -2.8313301870734335e-07,
+            1.5570603264448875e-22,
+            1.0431908438117069e-07,
+            789466012.2224578,
+            789466012.2224581,
+            789466012.2224591
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            1.5571164833467674e-22,
+            1.0564217753162462e-07,
+            2.221833687330238e-07,
+            776287111.5629131,
+            776287111.5629134,
+            789437753.5239718
+          ]
+        },
+        "8": {
+          "coefficient_norm": 1.9436541326553132e+16,
+          "uniform_projection_bound_for_this_amax": 5.228576075229092e+16,
+          "physical_activity": 5.103034324156906e-35,
+          "ratio_bound_second_term_to_2z": 4.959266876614742e-19,
+          "first_momentum_coeff_eigenvalues": [
+            3.833182194498476e-15,
+            0.49218749391329364,
+            8.492187506086697,
+            1.943653983740149e+16,
+            1.9436539837401496e+16,
+            1.9436539837401536e+16
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -4.00003032577102,
+            3.8331824926891164e-15,
+            1.5,
+            1.9111041746976756e+16,
+            1.9111041746976796e+16,
+            1.943653834825002e+16
+          ]
+        }
+      }
+    },
+    "16": {
+      "offdiagonal_abs_row_sum": 10.604892915616448,
+      "offdiagonal_squared_row_sum": 0.24999999994178312,
+      "max_offdiag": 0.10778126401602421,
+      "self_overlap": 0.5000076293945312,
+      "r": {
+        "1": {
+          "coefficient_norm": 2403.195750555648,
+          "uniform_projection_bound_for_this_amax": 5695.876962037208,
+          "physical_activity": 5.171539737097421e-05,
+          "ratio_bound_second_term_to_2z": 0.062141111600110974,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            2400.107852646126,
+            2400.107852646127,
+            2400.1078526461283
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -3.26057715102886e-13,
+            -7.184621692277028e-14,
+            0.0,
+            2384.1664396084166,
+            2384.1664396084184,
+            2397.0291740292814
+          ]
+        },
+        "4": {
+          "coefficient_norm": 789526680.211542,
+          "uniform_projection_bound_for_this_amax": 2121601998.5855815,
+          "physical_activity": 7.152855708009208e-18,
+          "ratio_bound_second_term_to_2z": 2.8236852105883444e-09,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            789510583.4003879,
+            789510583.4003879,
+            789510583.4003974
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -1.051782172966665e-07,
+            0.0,
+            3.067241132742803e-08,
+            782022381.8783098,
+            782022381.8783101,
+            789494487.4683042
+          ]
+        },
+        "8": {
+          "coefficient_norm": 1.9438036919545668e+16,
+          "uniform_projection_bound_for_this_amax": 5.228954718439059e+16,
+          "physical_activity": 5.11633447795999e-35,
+          "ratio_bound_second_term_to_2z": 4.972574923766535e-19,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            1.943803606929861e+16,
+            1.9438036069298612e+16,
+            1.9438036069298636e+16
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -3.0,
+            0.0,
+            0.0,
+            1.925308329160403e+16,
+            1.9253083291604044e+16,
+            1.9438035219051616e+16
+          ]
+        }
+      }
+    },
+    "24": {
+      "offdiagonal_abs_row_sum": 12.047040247718268,
+      "offdiagonal_squared_row_sum": 0.24999999999773692,
+      "max_offdiag": 0.10778130934252403,
+      "self_overlap": 0.500001507040895,
+      "r": {
+        "1": {
+          "coefficient_norm": 2403.252637073875,
+          "uniform_projection_bound_for_this_amax": 5695.881974856588,
+          "physical_activity": 5.172164757596311e-05,
+          "ratio_bound_second_term_to_2z": 0.062150092965369476,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            2401.869403173001,
+            2401.8694031730033,
+            2401.869403173004
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            6.737083164322088e-13,
+            2394.7314176696,
+            2394.7314176696,
+            2400.4880296963393
+          ]
+        },
+        "4": {
+          "coefficient_norm": 789533119.350904,
+          "uniform_projection_bound_for_this_amax": 2121615400.3995082,
+          "physical_activity": 7.156314246247546e-18,
+          "ratio_bound_second_term_to_2z": 2.8250735549475694e-09,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            789525907.054917,
+            789525907.0549264,
+            789525907.0549268
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            3.246267166190364e-08,
+            786173895.7682638,
+            786173895.768264,
+            789518694.9360309
+          ]
+        },
+        "8": {
+          "coefficient_norm": 1.9438315267070944e+16,
+          "uniform_projection_bound_for_this_amax": 5.2290251764055224e+16,
+          "physical_activity": 5.121283359104557e-35,
+          "ratio_bound_second_term_to_2z": 4.977456025313925e-19,
+          "first_momentum_coeff_eigenvalues": [
+            0.0,
+            0.0,
+            0.0,
+            1.9438314885755904e+16,
+            1.943831488575593e+16,
+            1.9438314885755936e+16
+          ],
+          "second_momentum_coeff_eigenvalues": [
+            -1.3625935837626457,
+            0.0,
+            0.0,
+            1.935552239170926e+16,
+            1.935552239170927e+16,
+            1.9438314504440916e+16
+          ]
+        }
+      }
+    }
+  }
+}

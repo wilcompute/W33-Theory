@@ -1,0 +1,123 @@
+{
+  "octet_rank": 16,
+  "singlet_rank": 1,
+  "decuplet_rank": 10,
+  "pair_exterior_overlap": 0.25,
+  "neutral_phase_expectation": [
+    -9.775738802027121e-19,
+    1.0000000000000002,
+    -6.938893903907228e-17
+  ],
+  "positive_neutral_pulse_coefficients": [
+    2.0943951023931953,
+    2.5478449434517496,
+    1.640945261334641
+  ],
+  "neutral_pulse_residual": 5.551115123125783e-16,
+  "physical_four_qutrit_checks": 8,
+  "rail_residual": 3.554447978966673e-16,
+  "dual_pair_residual": 0.0,
+  "interface": [
+    {
+      "ncell": 8,
+      "A": 0.35,
+      "B": 1.05,
+      "lowest_abs_phases": [
+        4.2413988987632943e-16,
+        4.790708084415833e-16
+      ],
+      "leak": 3.3823782868205595e-16,
+      "chiral_residual": 1.7499828211206053e-15
+    },
+    {
+      "ncell": 8,
+      "A": 0.2,
+      "B": 1.35,
+      "lowest_abs_phases": [
+        1.9013953320701834e-16,
+        2.6250302518102176e-16
+      ],
+      "leak": 3.429613136474415e-16,
+      "chiral_residual": 8.391030288057814e-16
+    },
+    {
+      "ncell": 16,
+      "A": 0.35,
+      "B": 1.05,
+      "lowest_abs_phases": [
+        3.9619636756084753e-16,
+        6.210960054298688e-16
+      ],
+      "leak": 3.3823782868205595e-16,
+      "chiral_residual": 1.7499828211206053e-15
+    },
+    {
+      "ncell": 16,
+      "A": 0.2,
+      "B": 1.35,
+      "lowest_abs_phases": [
+        1.8327291463113896e-16,
+        2.6111698215068844e-16
+      ],
+      "leak": 3.429613136474415e-16,
+      "chiral_residual": 8.391030288057814e-16
+    },
+    {
+      "ncell": 32,
+      "A": 0.35,
+      "B": 1.05,
+      "lowest_abs_phases": [
+        8.38873604604852e-17,
+        1.110223024625154e-15
+      ],
+      "leak": 3.3823782868205595e-16,
+      "chiral_residual": 1.7499828211206053e-15
+    },
+    {
+      "ncell": 32,
+      "A": 0.2,
+      "B": 1.35,
+      "lowest_abs_phases": [
+        4.181874885465732e-16,
+        1.7763568394002603e-15
+      ],
+      "leak": 3.429613136474415e-16,
+      "chiral_residual": 8.391030288057814e-16
+    },
+    {
+      "ncell": 64,
+      "A": 0.35,
+      "B": 1.05,
+      "lowest_abs_phases": [
+        3.330029746013961e-16,
+        3.330669073875474e-16
+      ],
+      "leak": 3.3823782868205595e-16,
+      "chiral_residual": 1.793438679348549e-15
+    },
+    {
+      "ncell": 64,
+      "A": 0.2,
+      "B": 1.35,
+      "lowest_abs_phases": [
+        1.5601444846940364e-16,
+        9.99200722162639e-16
+      ],
+      "leak": 3.429613136474415e-16,
+      "chiral_residual": 1.3404763665126608e-15
+    }
+  ],
+  "timing": [
+    {
+      "e": 0.03,
+      "centered_chiral_residual": 4.590937333587367e-15,
+      "raw_chiral_residual": 0.9543514097160007
+    },
+    {
+      "e": 0.03,
+      "centered_chiral_residual": 2.104670628883689e-15,
+      "raw_chiral_residual": 1.0431373386020575
+    }
+  ],
+  "center_mixing_commutator": 1.7320508075688774
+}

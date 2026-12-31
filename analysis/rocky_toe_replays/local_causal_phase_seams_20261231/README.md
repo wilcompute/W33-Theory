@@ -1,0 +1,7 @@
+# Local causal routing, phase restoration, and coupled geometry (2026-12-31 UTC)
+
+Base master bbf464b3bc53a5b4d7d937c48056ba8222fd5bd1 (Life 0.105). Checked recent parallel lineage: pass 13159 reservation and completed pass 13158 preserved, no new substantive result at initial review.
+
+Eight independent investigations: temporal (headless vacuum-gap causal routing and clock/data tomography), gravity (coupled actual Regge stars), photon (oriented Villain dipoles and gauge redundancy), chiral (translation-invariant pure quartic mirror chain), clock (exchange phase compensation and SU3-neutral multiplicity), source (finite material stress improvement obstruction and Lorentz-invariant spacetime simplex), dual_gap (local exterior charge selection and exact graph gap), count (nonunique monitored exchange counts of a fixed dilation).
+
+All verifiers output JSON. Replay with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python NAME.py. NumPy/SciPy/SymPy dependencies where applicable. Every report distinguishes known mathematical input, exact identities, numerical controls and model assumptions. The new causal process is a resource-explicit discrete circuit, not a derived physical clock. The Regge and material tests do not establish full gravitational closure, compact response is not a physical fixed-coupling photon pole, and the mirror chain is not a full interacting three-dimensional chiral surface. No experimentally validated TOE is claimed.
