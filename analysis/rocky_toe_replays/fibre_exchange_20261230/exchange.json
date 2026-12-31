@@ -1,0 +1,102 @@
+{
+  "gates": [
+    {
+      "xor": 1,
+      "negative_inputs": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "xor": 2,
+      "negative_inputs": [
+        1,
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "xor": 3,
+      "negative_inputs": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "xor": 4,
+      "negative_inputs": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "xor": 5,
+      "negative_inputs": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "xor": 6,
+      "negative_inputs": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "xor": 7,
+      "negative_inputs": [
+        1,
+        4,
+        5,
+        7
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "seed": 0,
+      "attempts": 3000,
+      "acted": 297,
+      "births": 227,
+      "ends": 406,
+      "max_depth": 3670,
+      "longest_new_edge_in_original_hops": 2.0,
+      "final_edges": 541,
+      "pulse_error": 5.441031200377545e-16
+    },
+    {
+      "seed": 1,
+      "attempts": 3000,
+      "acted": 285,
+      "births": 193,
+      "ends": 347,
+      "max_depth": 3637,
+      "longest_new_edge_in_original_hops": 2.0,
+      "final_edges": 566,
+      "pulse_error": 4.743075125189083e-16
+    },
+    {
+      "seed": 2,
+      "attempts": 3000,
+      "acted": 261,
+      "births": 185,
+      "ends": 351,
+      "max_depth": 3389,
+      "longest_new_edge_in_original_hops": 2.0,
+      "final_edges": 554,
+      "pulse_error": 4.811753888870691e-16
+    }
+  ]
+}
