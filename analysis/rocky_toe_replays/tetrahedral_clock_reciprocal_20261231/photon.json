@@ -1,0 +1,362 @@
+[
+  {
+    "N": 2,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 0.0,
+    "clock_vertices": 5,
+    "edges": 4,
+    "legal_squares": 0,
+    "gauge_dim": 9,
+    "flat_residual": 0.0,
+    "endpoint_residual": 0.0,
+    "forbidden_adjacent_commutator": 0.020991398110333504,
+    "kernel_residual": 7.151033255758217e-16,
+    "clock_gap": 0.3819660112501052,
+    "actual_gap": 0.3819660112501045,
+    "lower_gap": 0.38196601125010476,
+    "upper_gap": 0.3819660112501059,
+    "min_max_conductance": [
+      0.9999999999999989,
+      1.0000000000000018
+    ],
+    "clock_rates": [
+      0.9999999924999976,
+      0.9999999925000024
+    ],
+    "contrast": 2.886579864025405e-15,
+    "hop_fidelity": 1.0000000000000002,
+    "expected_fidelity": 1.0000000000000002
+  },
+  {
+    "N": 2,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 1.0,
+    "clock_vertices": 5,
+    "edges": 4,
+    "legal_squares": 0,
+    "gauge_dim": 9,
+    "flat_residual": 0.0,
+    "endpoint_residual": 0.0,
+    "forbidden_adjacent_commutator": 0.020991398110333504,
+    "kernel_residual": 1.2560121266508874e-15,
+    "clock_gap": 0.3819660112501052,
+    "actual_gap": 0.5318526453146424,
+    "lower_gap": 0.530037098878883,
+    "upper_gap": 0.6765971319252909,
+    "min_max_conductance": [
+      1.3876551401633066,
+      1.771354288071108
+    ],
+    "clock_rates": [
+      1.925586759384579,
+      3.137695940482477
+    ],
+    "contrast": 0.23939196629386628,
+    "hop_fidelity": 0.9854614968151852,
+    "expected_fidelity": 0.9854615037451362
+  },
+  {
+    "N": 2,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 4.0,
+    "clock_vertices": 5,
+    "edges": 4,
+    "legal_squares": 0,
+    "gauge_dim": 9,
+    "flat_residual": 0.0,
+    "endpoint_residual": 0.0,
+    "forbidden_adjacent_commutator": 0.020991398110333504,
+    "kernel_residual": 2.5244534404292658e-15,
+    "clock_gap": 0.3819660112501052,
+    "actual_gap": 0.9808194792720656,
+    "lower_gap": 0.9742503617652174,
+    "upper_gap": 1.5604904939508475,
+    "min_max_conductance": [
+      2.550620560653223,
+      4.085417152284431
+    ],
+    "clock_rates": [
+      6.505664904083713,
+      16.690631239951458
+    ],
+    "contrast": 0.4390772967788124,
+    "hop_fidelity": 0.9492245904983538,
+    "expected_fidelity": 0.9492246452092233
+  },
+  {
+    "N": 3,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 0.0,
+    "clock_vertices": 9,
+    "edges": 10,
+    "legal_squares": 2,
+    "gauge_dim": 27,
+    "flat_residual": 7.239220202571149e-16,
+    "endpoint_residual": 7.565902903199373e-16,
+    "forbidden_adjacent_commutator": 0.036372325428415994,
+    "kernel_residual": 1.7457428031534866e-15,
+    "clock_gap": 0.23669369717848115,
+    "actual_gap": 0.23669369717847635,
+    "lower_gap": 0.23669369717848068,
+    "upper_gap": 0.23669369717848193,
+    "min_max_conductance": [
+      0.9999999999999982,
+      1.0000000000000029
+    ],
+    "clock_rates": [
+      0.9999999866666647,
+      0.9999999866666712
+    ],
+    "contrast": 4.662936703425652e-15,
+    "hop_fidelity": 0.9999999999999989,
+    "expected_fidelity": 0.9999999999999998
+  },
+  {
+    "N": 3,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 1.0,
+    "clock_vertices": 9,
+    "edges": 10,
+    "legal_squares": 2,
+    "gauge_dim": 27,
+    "flat_residual": 7.239220202571149e-16,
+    "endpoint_residual": 7.565902903199373e-16,
+    "forbidden_adjacent_commutator": 0.036372325428415994,
+    "kernel_residual": 2.8317900063682885e-15,
+    "clock_gap": 0.23669369717848115,
+    "actual_gap": 0.3290180921764693,
+    "lower_gap": 0.32642610093509217,
+    "upper_gap": 0.4247284289722794,
+    "min_max_conductance": [
+      1.3876551401633048,
+      1.7713542880711077
+    ],
+    "clock_rates": [
+      1.9255867370129962,
+      3.1376958994035102
+    ],
+    "contrast": 0.23939196629386744,
+    "hop_fidelity": 0.9854615033963489,
+    "expected_fidelity": 0.9854615037451362
+  },
+  {
+    "N": 3,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 4.0,
+    "clock_vertices": 9,
+    "edges": 10,
+    "legal_squares": 2,
+    "gauge_dim": 27,
+    "flat_residual": 7.239220202571149e-16,
+    "endpoint_residual": 7.565902903199373e-16,
+    "forbidden_adjacent_commutator": 0.036372325428415994,
+    "kernel_residual": 6.258217919351159e-15,
+    "clock_gap": 0.23669369717848115,
+    "actual_gap": 0.6052854369656936,
+    "lower_gap": 0.5956233122049255,
+    "upper_gap": 0.9888326243536741,
+    "min_max_conductance": [
+      2.550620560653221,
+      4.085417152284427
+    ],
+    "clock_rates": [
+      6.505664137702146,
+      16.69063087540644
+    ],
+    "contrast": 0.43907729677881224,
+    "hop_fidelity": 0.9492246408182946,
+    "expected_fidelity": 0.9492246452092232
+  },
+  {
+    "N": 4,
+    "T": 1,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 0.0,
+    "clock_vertices": 8,
+    "edges": 10,
+    "legal_squares": 3,
+    "gauge_dim": 81,
+    "flat_residual": 1.2331544174766256e-15,
+    "endpoint_residual": 1.2330561133035689e-15,
+    "forbidden_adjacent_commutator": 0.06299871563144592,
+    "kernel_residual": 3.285079309091445e-15,
+    "clock_gap": 0.7530203962825323,
+    "actual_gap": 0.7530203962825252,
+    "lower_gap": 0.75302039628253,
+    "upper_gap": 0.7530203962825343,
+    "min_max_conductance": [
+      0.9999999999999974,
+      1.0000000000000027
+    ],
+    "clock_rates": [
+      0.9999999866666635,
+      0.9999999866666721
+    ],
+    "contrast": 5.218048215738236e-15,
+    "hop_fidelity": 1.0000000000000002,
+    "expected_fidelity": 1.0
+  },
+  {
+    "N": 4,
+    "T": 1,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 1.0,
+    "clock_vertices": 8,
+    "edges": 10,
+    "legal_squares": 3,
+    "gauge_dim": 81,
+    "flat_residual": 1.2331544174766256e-15,
+    "endpoint_residual": 1.2330561133035689e-15,
+    "forbidden_adjacent_commutator": 0.06299871563144592,
+    "kernel_residual": 5.386546331866437e-15,
+    "clock_gap": 0.7530203962825323,
+    "actual_gap": 1.046428913645618,
+    "lower_gap": 1.0384962287261605,
+    "upper_gap": 1.3512365293613764,
+    "min_max_conductance": [
+      1.3876551401633042,
+      1.7713542880711097
+    ],
+    "clock_rates": [
+      1.925586728102953,
+      3.137695893381115
+    ],
+    "contrast": 0.23939196629386894,
+    "hop_fidelity": 0.9854615035047789,
+    "expected_fidelity": 0.9854615037451361
+  },
+  {
+    "N": 4,
+    "T": 1,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 4.0,
+    "clock_vertices": 8,
+    "edges": 10,
+    "legal_squares": 3,
+    "gauge_dim": 81,
+    "flat_residual": 1.2331544174766256e-15,
+    "endpoint_residual": 1.2330561133035689e-15,
+    "forbidden_adjacent_commutator": 0.06299871563144592,
+    "kernel_residual": 1.1627389221006526e-14,
+    "clock_gap": 0.7530203962825323,
+    "actual_gap": 1.9234734432694616,
+    "lower_gap": 1.8949237260570477,
+    "upper_gap": 3.1458849285979067,
+    "min_max_conductance": [
+      2.5506205606532197,
+      4.085417152284433
+    ],
+    "clock_rates": [
+      6.505664446812475,
+      16.690630478184936
+    ],
+    "contrast": 0.43907729677881374,
+    "hop_fidelity": 0.9492246403859771,
+    "expected_fidelity": 0.9492246452092229
+  },
+  {
+    "N": 4,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 0.0,
+    "clock_vertices": 16,
+    "edges": 22,
+    "legal_squares": 7,
+    "gauge_dim": 81,
+    "flat_residual": 1.6392357247292745e-15,
+    "endpoint_residual": 2.3120977769856515e-15,
+    "forbidden_adjacent_commutator": 0.06299871563144592,
+    "kernel_residual": 3.2868346829037234e-15,
+    "clock_gap": 0.19911119825417692,
+    "actual_gap": null,
+    "lower_gap": 0.1991111982541763,
+    "upper_gap": 0.19911119825417745,
+    "min_max_conductance": [
+      0.9999999999999974,
+      1.0000000000000027
+    ],
+    "clock_rates": [
+      0.9999999866666633,
+      0.9999999866666719
+    ],
+    "contrast": 5.218048215738236e-15,
+    "hop_fidelity": 0.9999999999999996,
+    "expected_fidelity": 1.0
+  },
+  {
+    "N": 4,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 1.0,
+    "clock_vertices": 16,
+    "edges": 22,
+    "legal_squares": 7,
+    "gauge_dim": 81,
+    "flat_residual": 1.6392357247292745e-15,
+    "endpoint_residual": 2.3120977769856515e-15,
+    "forbidden_adjacent_commutator": 0.06299871563144592,
+    "kernel_residual": 6.041815080615631e-15,
+    "clock_gap": 0.19911119825417692,
+    "actual_gap": null,
+    "lower_gap": 0.2745957871857264,
+    "upper_gap": 0.3572895579112749,
+    "min_max_conductance": [
+      1.3876551401633042,
+      1.7713542880711097
+    ],
+    "clock_rates": [
+      1.925586728102953,
+      3.137695893381115
+    ],
+    "contrast": 0.23939196629386894,
+    "hop_fidelity": 0.985461503504779,
+    "expected_fidelity": 0.9854615037451361
+  },
+  {
+    "N": 4,
+    "T": 2,
+    "M": 1,
+    "dt": 0.15,
+    "alpha": 4.0,
+    "clock_vertices": 16,
+    "edges": 22,
+    "legal_squares": 7,
+    "gauge_dim": 81,
+    "flat_residual": 1.6392357247292745e-15,
+    "endpoint_residual": 2.3120977769856515e-15,
+    "forbidden_adjacent_commutator": 0.06299871563144592,
+    "kernel_residual": 1.275212816496111e-14,
+    "clock_gap": 0.19911119825417692,
+    "actual_gap": null,
+    "lower_gap": 0.5010495539803755,
+    "upper_gap": 0.8318246368825681,
+    "min_max_conductance": [
+      2.5506205606532197,
+      4.085417152284433
+    ],
+    "clock_rates": [
+      6.505664446812475,
+      16.690630478184936
+    ],
+    "contrast": 0.43907729677881374,
+    "hop_fidelity": 0.9492246403859772,
+    "expected_fidelity": 0.9492246452092229
+  }
+]

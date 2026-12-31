@@ -1,0 +1,46 @@
+{
+  "loop_phase": [
+    0.0,
+    1.0000000000000004
+  ],
+  "commutator_eigenvalues": [
+    [
+      0.499999999999999,
+      0.8660254037844373
+    ],
+    [
+      0.49999999999999883,
+      -0.8660254037844368
+    ],
+    [
+      1.0,
+      -8.758115402030107e-47
+    ]
+  ],
+  "visible_channel_residual": 1.776356945693123e-15,
+  "record_resources": [
+    {
+      "outcomes": 1,
+      "optimal_deterministic_recovery_fidelity": 0.3333333333333335
+    },
+    {
+      "outcomes": 2,
+      "optimal_deterministic_recovery_fidelity": 0.6666666666666667
+    },
+    {
+      "outcomes": 3,
+      "optimal_deterministic_recovery_fidelity": 1.0000000000000002
+    }
+  ],
+  "random_povm_recovery_bound_checks": 330,
+  "largest_branch_fidelity": 0.21557463246418995,
+  "order_discrimination": {
+    "visible_only": 0.5,
+    "retained_memory_no_classical": 0.8535533905932731,
+    "all_records_optimal": 0.9330127018922187,
+    "Bell_overlap": 0.44444444444444353,
+    "Bell_input_Helstrom": 0.8726779962499653
+  },
+  "W33_nonidentity_Pauli_count": 80,
+  "W33_maximal_context_count": 40
+}
