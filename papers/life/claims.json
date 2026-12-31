@@ -13984,5 +13984,61 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13173_break.py",
   "kill": "longer rings where the energy per place falls to zero"
+ },
+ {
+  "id": "L1999",
+  "claim": "If heights are phases around a small closed direction, so that matter and carriers have no free relative weight, the lowest energy leaves all three SU(3) whole for one, two and three families in all twelve cases tried",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_wilson.py",
+  "kill": "a lower energy with a split group"
+ },
+ {
+  "id": "L2000",
+  "claim": "A height in any one of the 27 matter arrows leaves SU(3)xSU(2)xSU(2) and one free charge; of 36 pairs of arrows of one kind 18 leave exactly SU(3)xSU(2)xU(1) and 18 leave SU(3) and two charges",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13174_rank.py",
+  "kill": "an arrow that touches all three groups"
+ },
+ {
+  "id": "L2001",
+  "claim": "A height in one arrow of the 27 gives partners to ten particles, six quark kind and four lepton kind; the sixteen of a family and one neutral particle stay without",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13174_meet.py",
+  "kill": "another number of partners"
+ },
+ {
+  "id": "L2002",
+  "claim": "With the phases of the three families conserved, mass meetings of three arrows exist only within one family while neutral particles of any two families can pair with two heights",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_meet.py",
+  "kill": "a mass meeting between families in the full space"
+ },
+ {
+  "id": "L2003",
+  "claim": "If both kinds of heights follow the family the seesaw hierarchy cancels; 36 per cent of 200000 random tables have two large neutrino angles against less than one in ten thousand otherwise; the small third angle has four per cent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_neutrino.py",
+  "kill": "a measured pattern far outside this range"
+ },
+ {
+  "id": "L2004",
+  "claim": "If only the charges of the common law are conserved, mass meetings between three different families are allowed, 27 for each choice; absence of quark mixing needs the family phase to be conserved",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_rank.py",
+  "kill": "a common charge that forbids them"
+ },
+ {
+  "id": "L2005",
+  "claim": "The vacuum energy of matter prefers three equal family heights to two or one at every size tried, so it does not explain different masses",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_height.py",
+  "kill": "a size where one large height wins"
+ },
+ {
+  "id": "L2006",
+  "claim": "Under links made of common mirrors the three families hop separately with equal spectra; mirrors of the first E6 keep the first family and send all matter of the others out of the 81",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_frame.py",
+  "kill": "a common mirror that joins two families"
  }
 ]

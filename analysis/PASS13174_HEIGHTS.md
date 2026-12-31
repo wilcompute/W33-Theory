@@ -1,0 +1,5 @@
+# Pass 13174 (Claude track)
+
+Height in one weight of the 27 leaves A2 A1 A1 + U(1) for all 27; two of one kind: 18 of 36 exactly SM group (rank 4), 18 A2 + 2 U(1). Ten of 27 get mass, 16+1 left. Family phase conserved: Dirac meetings only within a family (none at next order either), neutral pairs allowed for all family pairs; seesaw with heights that follow the family gives anarchy (both large angles 36 per cent of draws, s13 small only 4 per cent). CORRECTS 13173: vacuum-energy second split vanishes when matter and gauge weights are fixed (Wilson line, 12 of 12 unsplit), and absence of mixing needs the family phase as conserved charge (the common law alone allows 27 meetings between families). NEGATIVE: vacuum prefers equal family heights, masses unexplained. Meetings of three families leave no U(1) in 36 of 45. Sum of exchange arrows isotropic for n=6 and 7.
+
+Builds on Pass 13173. Scripts: toe_pass13174_{wilson,rank,height,meet,neutrino,frame}.py; data/toe_pass13174_*.json; tests/test_toe_pass13174.py.

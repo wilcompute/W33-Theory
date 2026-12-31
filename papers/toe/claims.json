@@ -1440,5 +1440,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13173_repair.py",
   "kill": "hot starts at these temperatures that stay without law"
+ },
+ {
+  "id": "I139",
+  "claim": "A height in one matter arrow leaves SU(3)xSU(2)xSU(2)xU(1) for all 27 arrows, two of one kind leave exactly SU(3)xSU(2)xU(1) in 18 of 36 pairs, and ten extra particles of each 27 become heavy",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13174_rank.py",
+  "kill": "an arrow that touches all three groups"
+ },
+ {
+  "id": "I140",
+  "claim": "If the family phase is conserved quarks do not mix while neutral particles pair across families; with heights that follow the family the hierarchy cancels for neutrinos",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_meet.py",
+  "kill": "a mass meeting between families in the full space"
+ },
+ {
+  "id": "I141",
+  "claim": "With no free weight between matter and carriers the three SU(3) stay whole, and equal family heights are preferred, so neither the second split of Pass 13173 nor the masses are explained",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13174_wilson.py",
+  "kill": "a lower energy with a split group"
  }
 ]
