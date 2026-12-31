@@ -14,7 +14,7 @@ def compare(a,b,tol):
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('enable assertions')
     os.environ['OPENBLAS_NUM_THREADS']='1'
-    for name,tol in dict(shells=1e-10,radial=1e-8,moves=0,dilation=1e-10,wallmass=1e-10,star=2e-7,family=2e-7,mass=2e-7,spectral=1e-7,path=1e-9).items():
+    for name,tol in dict(fall=1e-8,shells=1e-10,radial=1e-8,moves=0,dilation=1e-10,wallmass=1e-10,star=2e-7,family=2e-7,mass=2e-7,spectral=1e-7,path=1e-9).items():
         f=Path(__file__).with_name(name+'.py')
         data=json.loads(subprocess.check_output([sys.executable,'-B',str(f)]))
         compare(data,json.loads(f.with_suffix('.json').read_text()),tol)
