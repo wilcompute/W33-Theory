@@ -1,0 +1,317 @@
+{
+  "general_SPD_exact_cases": 300,
+  "binary_exact_cases": 19683,
+  "binary_equal_cones": 5103,
+  "isotropic_lapse_sweep": [
+    {
+      "lapse": [
+        "1",
+        "1"
+      ],
+      "ratio": "2/3"
+    },
+    {
+      "lapse": [
+        "1",
+        "2"
+      ],
+      "ratio": "16/25"
+    },
+    {
+      "lapse": [
+        "1",
+        "5"
+      ],
+      "ratio": "98/143"
+    },
+    {
+      "lapse": [
+        "1",
+        "10"
+      ],
+      "ratio": "16/21"
+    },
+    {
+      "lapse": [
+        "2",
+        "1"
+      ],
+      "ratio": "25/34"
+    },
+    {
+      "lapse": [
+        "2",
+        "2"
+      ],
+      "ratio": "2/3"
+    },
+    {
+      "lapse": [
+        "2",
+        "5"
+      ],
+      "ratio": "9/14"
+    },
+    {
+      "lapse": [
+        "2",
+        "10"
+      ],
+      "ratio": "98/143"
+    },
+    {
+      "lapse": [
+        "5",
+        "1"
+      ],
+      "ratio": "242/287"
+    },
+    {
+      "lapse": [
+        "5",
+        "2"
+      ],
+      "ratio": "16/21"
+    },
+    {
+      "lapse": [
+        "5",
+        "5"
+      ],
+      "ratio": "2/3"
+    },
+    {
+      "lapse": [
+        "5",
+        "10"
+      ],
+      "ratio": "16/25"
+    },
+    {
+      "lapse": [
+        "10",
+        "1"
+      ],
+      "ratio": "49/54"
+    },
+    {
+      "lapse": [
+        "10",
+        "2"
+      ],
+      "ratio": "242/287"
+    },
+    {
+      "lapse": [
+        "10",
+        "5"
+      ],
+      "ratio": "25/34"
+    },
+    {
+      "lapse": [
+        "10",
+        "10"
+      ],
+      "ratio": "2/3"
+    }
+  ],
+  "curved_multilayer": [
+    [
+      "1/4",
+      "1",
+      "2",
+      "1",
+      "1"
+    ],
+    [
+      "1/4",
+      "1/2",
+      "8",
+      "2",
+      "2"
+    ],
+    [
+      "1/4",
+      "1/2",
+      "4",
+      "6",
+      "2"
+    ],
+    [
+      "1/4",
+      "1",
+      "4",
+      "3",
+      "1"
+    ]
+  ],
+  "multilayer_result": {
+    "scalar": [
+      "1/6",
+      "5/4",
+      "5/6"
+    ],
+    "maxwell": [
+      "1/6",
+      "5/4",
+      "5/6"
+    ],
+    "ratios": [
+      "1",
+      "1",
+      "1"
+    ],
+    "covariances": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "anti_correlated": {
+    "scalar": [
+      "1/4",
+      "5/8",
+      "5/8"
+    ],
+    "maxwell": [
+      "4/25",
+      "2/5",
+      "2/5"
+    ],
+    "ratios": [
+      "25/16",
+      "25/16",
+      "25/16"
+    ],
+    "covariances": [
+      "-9/4",
+      "0",
+      "0"
+    ]
+  },
+  "constant_y_all_frequency_trace_residual": 2.220446049250313e-16,
+  "smooth_curved_result": {
+    "scalar": [
+      0.16666666666666666,
+      2.0,
+      1.3333333333333333
+    ],
+    "maxwell": [
+      0.16666666666666666,
+      2.0,
+      1.3333333333333333
+    ],
+    "max_curvature": 0.005395631415416083
+  },
+  "dynamic": {
+    "isotropic": {
+      "roots": [
+        {
+          "k": 0.1,
+          "scalar_speed": 0.7998799285682484,
+          "maxwell_speed": 0.9999999999999992,
+          "ratio": 0.6398079001263473
+        },
+        {
+          "k": 0.05,
+          "scalar_speed": 0.7999699955369833,
+          "maxwell_speed": 1.000000000000004,
+          "ratio": 0.639951993759436
+        },
+        {
+          "k": 0.02,
+          "scalar_speed": 0.7999951998856175,
+          "maxwell_speed": 1.0000000000001124,
+          "ratio": 0.6399923198398852
+        },
+        {
+          "k": 0.01,
+          "scalar_speed": 0.7999987999931006,
+          "maxwell_speed": 1.0000000000005453,
+          "ratio": 0.6399980799897029
+        }
+      ],
+      "exact_scalar": {
+        "speed_squared": "16/25",
+        "k4_coefficient": "-12/625"
+      },
+      "exact_maxwell": {
+        "speed_squared": "1",
+        "k4_coefficient": "0"
+      }
+    },
+    "multilayer": {
+      "roots": [
+        {
+          "k": 0.1,
+          "scalar_speed": 0.4082352851149227,
+          "maxwell_speed": 0.4082364678123999,
+          "ratio": 0.9999942058299182
+        },
+        {
+          "k": 0.05,
+          "scalar_speed": 0.40824504125242056,
+          "maxwell_speed": 0.40824533665976703,
+          "ratio": 0.9999985527955222
+        },
+        {
+          "k": 0.02,
+          "scalar_speed": 0.4082477706852646,
+          "maxwell_speed": 0.40824781793837056,
+          "ratio": 0.999999768507749
+        },
+        {
+          "k": 0.01,
+          "scalar_speed": 0.40824816052309126,
+          "maxwell_speed": 0.4082481723353193,
+          "ratio": 0.9999999421321215
+        }
+      ],
+      "exact_scalar": {
+        "speed_squared": "1/6",
+        "k4_coefficient": "-11/10368"
+      },
+      "exact_maxwell": {
+        "speed_squared": "1/6",
+        "k4_coefficient": "-5/5184"
+      }
+    },
+    "anticorrelated": {
+      "roots": [
+        {
+          "k": 0.1,
+          "scalar_speed": 0.4999999999999996,
+          "maxwell_speed": 0.39993996428411516,
+          "ratio": 1.5629691346458343
+        },
+        {
+          "k": 0.05,
+          "scalar_speed": 0.500000000000002,
+          "maxwell_speed": 0.39998499776849167,
+          "ratio": 1.5626172115277597
+        },
+        {
+          "k": 0.02,
+          "scalar_speed": 0.5000000000000562,
+          "maxwell_speed": 0.3999975999429146,
+          "ratio": 1.5625187506150902
+        },
+        {
+          "k": 0.01,
+          "scalar_speed": 0.5000000000002727,
+          "maxwell_speed": 0.3999993999969944,
+          "ratio": 1.5625046875357325
+        }
+      ],
+      "exact_scalar": {
+        "speed_squared": "1/4",
+        "k4_coefficient": "0"
+      },
+      "exact_maxwell": {
+        "speed_squared": "4/25",
+        "k4_coefficient": "-3/625"
+      }
+    }
+  }
+}

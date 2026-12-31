@@ -6998,5 +6998,131 @@
   "status": "open",
   "evidence": "analysis/toe_pass13155_count.py",
   "kill": "a count that gives the measured strength"
+ },
+ {
+  "id": "L1001",
+  "claim": "The native endpoint-sharing momentum symbol space contains an exact nonzero constraint-preserving kinetic operator, despite the cell-onsite obstruction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/kinetic.py",
+  "kill": "a failed Laurent identity or rank certificate"
+ },
+ {
+  "id": "L1002",
+  "claim": "A normalized finite-range kinetic form is strictly positive on the physical quotient at all nonzero momentum and has the leading ADM DeWitt metric kinetic coefficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/kinetic.py",
+  "kill": "failure of a restricted Sylvester minor or homogeneous metric identity"
+ },
+ {
+  "id": "L1003",
+  "claim": "The resulting supplied linear gravity comparator has two unit-speed acoustic metric polarizations and one optical mode with zero-momentum gap squared 64/3",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/kinetic.py",
+  "kill": "a discrepancy in the leading projected curvature and kinetic coefficients"
+ },
+ {
+  "id": "L1004",
+  "claim": "For static stratified metrics with arbitrary positive lapse, common homogenized scalar and Maxwell cones are equivalent to two specified covariance conditions on the tangent metric and lapse",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/universality.py",
+  "kill": "a violation of either cell problem identity"
+ },
+ {
+  "id": "L1005",
+  "claim": "No positive bounded lapse restores the common scalar-Maxwell normal cone in a nonconstant isotropic conformal laminate; nonflat orthogonal-harmonic profiles can restore all leading directions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/universality.py",
+  "kill": "a clock profile satisfying the strict variance equality"
+ },
+ {
+  "id": "L1006",
+  "claim": "A four-phase common-cone laminate has scalar-minus-Maxwell squared-frequency correction minus k to the fourth over 10368; constant transverse metric restores the normal all-band equality",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/universality.py",
+  "kill": "a disagreement in the transfer matrix coefficient or constant metric equation"
+ },
+ {
+  "id": "L1007",
+  "claim": "In the compact rotor comparator the linked electric and sine-plaquette spectral moments obey the exact Ward relation, with volume-independent positive susceptibility lower bound at sufficiently weak coupling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/photon.py",
+  "kill": "a failure of the commutator or variational inequality"
+ },
+ {
+  "id": "L1008",
+  "claim": "A nonzero wrapped monopole on a cube costs at least 7 minus 5 cosine of pi over 5 in the Wilson plaquette energy, bounding local defect probability by the static susceptibility",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/photon.py",
+  "kill": "a configuration with lower nonzero-charge cost"
+ },
+ {
+  "id": "L1009",
+  "claim": "At fixed finite compact coupling, the zero-wrapped-monopole probability on increasing periodic volumes tends exponentially to zero using a uniform one-link Haar floor",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/photon.py",
+  "kill": "a failure of the uniform conditional floor or the five-link Haar count"
+ },
+ {
+  "id": "L1010",
+  "claim": "The two-cell matched Spin-four orientation interaction has a unique aligned fourth-order ground, with gap 7 over 576 times the fourth power of coupling divided by the cube of the local scale",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/collective.py",
+  "kill": "a different rational low-energy eigenvalue"
+ },
+ {
+  "id": "L1011",
+  "claim": "The matched orientation bond ground is maximally entangled, so adjacent bonds cannot simultaneously attain their minimum; finite paths exhibit alternating alignment",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/collective.py",
+  "kill": "a failure of the maximal entanglement or adjacent-projector identity"
+ },
+ {
+  "id": "L1012",
+  "claim": "For isolated quantum receivers with local signal dimension no larger than the target dimension, a nonnegative occupation-phase Gram gives sharp joint Bell fidelity as its quadratic form in the sector dimensions divided by the square of the target dimension",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/pascal.py",
+  "kill": "a channel exceeding the Gram bound or a failed dense coding construction"
+ },
+ {
+  "id": "L1013",
+  "claim": "The coherent support law gives a two-replica Pascal polynomial and a nearest-neighbor exclusion growth crossover from the golden ratio to its square",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/pascal.py",
+  "kill": "a failure of the path transfer characteristic polynomial"
+ },
+ {
+  "id": "L1014",
+  "claim": "Adding a positive spring to a connected gapped oscillator network strictly changes every old site variance, forbidding exact quiet birth by a deterministic channel omitting any old site",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/extra.py",
+  "kill": "a vanishing old variance change in a connected positive graph"
+ },
+ {
+  "id": "L1015",
+  "claim": "A supplied global canonical transformation prepares the new harmonic vacuum exactly and reversibly, retaining arbitrary coherent records",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/extra.py",
+  "kill": "a failure of the symplectic or vacuum covariance identity"
+ },
+ {
+  "id": "L1016",
+  "claim": "For equal-squeezing witnesses and passive real mixing, multiple homodyne endings lose conditional entanglement by an exact sum over squared principal-angle overlaps, with sharp dimension bounds",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/ending.py",
+  "kill": "a failure of the Schur complement or extremal dimension bounds"
+ },
+ {
+  "id": "L1017",
+  "claim": "Zero averaged witness entropy loss of a rank-one ending is equivalent to flagged branch isometries on the logical register; unrecorded recovery needs the stronger cross-outcome identities",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/ending.py",
+  "kill": "a counterexample to the reference density matrix test"
+ },
+ {
+  "id": "L1018",
+  "claim": "For the W(3,q) least point-adjacency eigenspace, a complete Gaussian witness loss needs at least twice q plus two ended sites, with exactly q squared times q squared plus one over two minimal supports",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/constraint_records_20261231/w33ending.py",
+  "kill": "a smaller supported least eigenvector or a failed count of complementary planes"
  }
 ]

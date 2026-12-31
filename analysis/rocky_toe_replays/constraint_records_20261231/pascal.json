@@ -1,0 +1,552 @@
+{
+  "cases": [
+    {
+      "local": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "0",
+        "0"
+      ],
+      "dimension": 4,
+      "valid_dimension": 3,
+      "local_targets": [
+        2,
+        2
+      ],
+      "fidelity": "3/16",
+      "residual": 0.0,
+      "checks": 64
+    },
+    {
+      "local": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1/2",
+        "1/2"
+      ],
+      "dimension": 4,
+      "valid_dimension": 3,
+      "local_targets": [
+        2,
+        2
+      ],
+      "fidelity": "11/32",
+      "residual": 0.0,
+      "checks": 64
+    },
+    {
+      "local": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1",
+        "1"
+      ],
+      "dimension": 4,
+      "valid_dimension": 3,
+      "local_targets": [
+        2,
+        2
+      ],
+      "fidelity": "9/16",
+      "residual": 0.0,
+      "checks": 64
+    },
+    {
+      "local": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "0",
+        "0"
+      ],
+      "dimension": 9,
+      "valid_dimension": 5,
+      "local_targets": [
+        3,
+        3
+      ],
+      "fidelity": "1/9",
+      "residual": 8.326672684688674e-17,
+      "checks": 567
+    },
+    {
+      "local": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1/2",
+        "1/2"
+      ],
+      "dimension": 9,
+      "valid_dimension": 5,
+      "local_targets": [
+        3,
+        3
+      ],
+      "fidelity": "5/27",
+      "residual": 1.1102230246251565e-16,
+      "checks": 567
+    },
+    {
+      "local": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1",
+        "1"
+      ],
+      "dimension": 9,
+      "valid_dimension": 5,
+      "local_targets": [
+        3,
+        3
+      ],
+      "fidelity": "25/81",
+      "residual": 2.220446049250313e-16,
+      "checks": 567
+    },
+    {
+      "local": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "0",
+        "0"
+      ],
+      "dimension": 6,
+      "valid_dimension": 4,
+      "local_targets": [
+        4,
+        3
+      ],
+      "fidelity": "1/24",
+      "residual": 1.6653345369377348e-16,
+      "checks": 180
+    },
+    {
+      "local": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1/2",
+        "1/2"
+      ],
+      "dimension": 6,
+      "valid_dimension": 4,
+      "local_targets": [
+        4,
+        3
+      ],
+      "fidelity": "5/72",
+      "residual": 2.220446049250313e-16,
+      "checks": 180
+    },
+    {
+      "local": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1",
+        "1"
+      ],
+      "dimension": 6,
+      "valid_dimension": 4,
+      "local_targets": [
+        4,
+        3
+      ],
+      "fidelity": "1/9",
+      "residual": 3.3306690738754696e-16,
+      "checks": 180
+    },
+    {
+      "local": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "allowed": 6,
+      "eta": [
+        "0",
+        "0"
+      ],
+      "dimension": 9,
+      "valid_dimension": 6,
+      "local_targets": [
+        3,
+        3
+      ],
+      "fidelity": "2/27",
+      "residual": 5.551115123125783e-17,
+      "checks": 729
+    },
+    {
+      "local": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "allowed": 6,
+      "eta": [
+        "1/2",
+        "1/2"
+      ],
+      "dimension": 9,
+      "valid_dimension": 6,
+      "local_targets": [
+        3,
+        3
+      ],
+      "fidelity": "125/648",
+      "residual": 1.6653345369377348e-16,
+      "checks": 729
+    },
+    {
+      "local": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "allowed": 6,
+      "eta": [
+        "1",
+        "1"
+      ],
+      "dimension": 9,
+      "valid_dimension": 6,
+      "local_targets": [
+        3,
+        3
+      ],
+      "fidelity": "4/9",
+      "residual": 1.1102230246251565e-16,
+      "checks": 729
+    },
+    {
+      "local": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "0"
+      ],
+      "dimension": 6,
+      "valid_dimension": 6,
+      "local_targets": [
+        6
+      ],
+      "fidelity": "7/18",
+      "residual": 2.7755575615628914e-16,
+      "checks": 108
+    },
+    {
+      "local": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1/2"
+      ],
+      "dimension": 6,
+      "valid_dimension": 6,
+      "local_targets": [
+        6
+      ],
+      "fidelity": "47/72",
+      "residual": 4.440892098500626e-16,
+      "checks": 108
+    },
+    {
+      "local": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "allowed": 3,
+      "eta": [
+        "1"
+      ],
+      "dimension": 6,
+      "valid_dimension": 6,
+      "local_targets": [
+        6
+      ],
+      "fidelity": "1",
+      "residual": 6.661338147750939e-16,
+      "checks": 108
+    },
+    {
+      "local": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 4,
+      "eta": [
+        "0",
+        "0",
+        "0"
+      ],
+      "dimension": 8,
+      "valid_dimension": 4,
+      "local_targets": [
+        2,
+        2,
+        2
+      ],
+      "fidelity": "1/16",
+      "residual": 2.7755575615628914e-17,
+      "checks": 512
+    },
+    {
+      "local": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 4,
+      "eta": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "dimension": 8,
+      "valid_dimension": 4,
+      "local_targets": [
+        2,
+        2,
+        2
+      ],
+      "fidelity": "17/128",
+      "residual": 2.7755575615628914e-17,
+      "checks": 512
+    },
+    {
+      "local": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "allowed": 4,
+      "eta": [
+        "1",
+        "1",
+        "1"
+      ],
+      "dimension": 8,
+      "valid_dimension": 4,
+      "local_targets": [
+        2,
+        2,
+        2
+      ],
+      "fidelity": "1/4",
+      "residual": 2.7755575615628914e-17,
+      "checks": 512
+    },
+    {
+      "local": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "allowed": 2,
+      "eta": [
+        "2/3",
+        "2/3"
+      ],
+      "dimension": 9,
+      "valid_dimension": 4,
+      "local_targets": [
+        3,
+        3
+      ],
+      "fidelity": "104/729",
+      "residual": 8.326672684688674e-17,
+      "checks": 567
+    }
+  ],
+  "total_projector_checks": 7047,
+  "controls": {
+    "ncases": 64,
+    "max_diagonal_excess": 0.0,
+    "min_slack": 0.14623619710272268,
+    "gram_error": 6.177495400893175e-19
+  },
+  "path": {
+    "exact_checks": 50,
+    "rows": [
+      [
+        "0",
+        "144",
+        144
+      ],
+      [
+        "1/4",
+        "310170105/524288",
+        144
+      ],
+      [
+        "1/2",
+        "1113441/512",
+        144
+      ],
+      [
+        "3/4",
+        "3721028913/524288",
+        144
+      ],
+      [
+        "1",
+        "20736",
+        144
+      ]
+    ],
+    "matrix_characteristic": "e + x**3 - x**2*(e + 1) - x*(e + 1)",
+    "growth": [
+      1.618033988749895,
+      1.8520448517584844,
+      2.1007361691096196,
+      2.357388737411988,
+      2.618033988749896
+    ]
+  }
+}

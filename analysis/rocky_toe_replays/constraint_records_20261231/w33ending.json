@@ -1,0 +1,66 @@
+[
+  {
+    "q": 2,
+    "points": 15,
+    "rank": 5,
+    "min_complete_loss": 6,
+    "minimal_support_count": 10,
+    "nondegenerate_planes": 20,
+    "pair_projector_eigs_adjacency": [
+      0.16666666666666666,
+      0.5
+    ],
+    "pair_projector_eigs_nonadjacency": [
+      0.25,
+      0.4166666666666667
+    ]
+  },
+  {
+    "q": 3,
+    "points": 40,
+    "rank": 15,
+    "min_complete_loss": 8,
+    "minimal_support_count": 45,
+    "nondegenerate_planes": 90,
+    "pair_projector_eigs_adjacency": [
+      0.25,
+      0.5
+    ],
+    "pair_projector_eigs_nonadjacency": [
+      0.3333333333333333,
+      0.4166666666666667
+    ]
+  },
+  {
+    "q": 5,
+    "points": 156,
+    "rank": 65,
+    "min_complete_loss": 12,
+    "minimal_support_count": 325,
+    "nondegenerate_planes": 650,
+    "pair_projector_eigs_adjacency": [
+      0.3333333333333333,
+      0.5
+    ],
+    "pair_projector_eigs_nonadjacency": [
+      0.4,
+      0.43333333333333335
+    ]
+  },
+  {
+    "q": 7,
+    "points": 400,
+    "rank": 175,
+    "min_complete_loss": 16,
+    "minimal_support_count": 1225,
+    "nondegenerate_planes": 2450,
+    "pair_projector_eigs_adjacency": [
+      0.375,
+      0.5
+    ],
+    "pair_projector_eigs_nonadjacency": [
+      0.42857142857142855,
+      0.44642857142857145
+    ]
+  }
+]
