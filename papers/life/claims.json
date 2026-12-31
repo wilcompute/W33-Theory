@@ -11051,5 +11051,138 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13162_births.py",
   "kill": "a world that runs away with these births"
+ },
+ {
+  "id": "L1580",
+  "claim": "Centered unordered-pair exchange admits exact two-block Lie rank certificates and primitive affine central charge through eight labels",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/exchange_rank.py",
+  "kill": "a failed modular rank or class-sum identity"
+ },
+ {
+  "id": "L1581",
+  "claim": "Even exterior charge traces cancel at every tested rank by low-order parity independence",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/exchange_rank.py",
+  "kill": "nonzero traceless Cartan cubic"
+ },
+ {
+  "id": "L1582",
+  "claim": "Actual deformed orbital horizontal stiffness splits and fails any affine integer-charge identification",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/stiffness_strain.py",
+  "kill": "a failed Hessian or residual comparison"
+ },
+ {
+  "id": "L1583",
+  "claim": "Real gapped shape projectors admit orthogonal geometric transport but not arbitrary complex central phase",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/stiffness_strain.py",
+  "kill": "a complex continuous holonomy of the real projector family"
+ },
+ {
+  "id": "L1584",
+  "claim": "Bare harmonic action charge is not conserved by the actual nonlinear orbital potential and formal resonances conserve branch actions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/charge.py",
+  "kill": "an incorrect Poisson or resonance identity"
+ },
+ {
+  "id": "L1585",
+  "claim": "Real filled band has zero determinant Berry and supplied momentum shear generates signed harmonic charge phase",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/charge.py",
+  "kill": "a failed graph frame or Berry integral"
+ },
+ {
+  "id": "L1586",
+  "claim": "Five shared physical spins encode independent external spin and exact internal 3 plus 2 exchange algebra",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/internal.py",
+  "kill": "a failed band decomposition or modular bracket certificate"
+ },
+ {
+  "id": "L1587",
+  "claim": "All 600-cell binary rotations act externally and local field can mix the separate sectors",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/internal.py",
+  "kill": "incorrect physical rotation or projected field"
+ },
+ {
+  "id": "L1588",
+  "claim": "Local fifth-spin virtual response splits the internal triplet and exact singlet screening removes external spin",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/internal.py",
+  "kill": "failed syndrome or erasure compression"
+ },
+ {
+  "id": "L1589",
+  "claim": "Staggered local linear tensor lattice has four commuting first-class constraints and two nonzero-mode oscillator pairs",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/gravity.py",
+  "kill": "failed constraint propagation or rank"
+ },
+ {
+  "id": "L1590",
+  "claim": "Sourced tensor constraints require both continuity relations and TT shear readout is gauge invariant",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/gravity.py",
+  "kill": "a failed sourced Ward identity"
+ },
+ {
+  "id": "L1591",
+  "claim": "Real virtual spin channels induce linked biquadratic and signed-volume flavor coefficients",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/flavor.py",
+  "kill": "incorrect Schur coefficients"
+ },
+ {
+  "id": "L1592",
+  "claim": "Oriented sectors are strictly energetically preferred but conjugate signs degenerate in the real parent",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/flavor.py",
+  "kill": "an unoriented lower eigenvalue or sign splitting"
+ },
+ {
+  "id": "L1593",
+  "claim": "Closing relative three-color six-step routes selects a diamond abelian quotient of rank three",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/space.py",
+  "kill": "a nonabelian flat matching graph"
+ },
+ {
+  "id": "L1594",
+  "claim": "Supplied staggered routed matter exactly minimizes energy on flat graphs at every positive coupling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/space.py",
+  "kill": "a lower nonflat matter vacuum"
+ },
+ {
+  "id": "L1595",
+  "claim": "Uniform simple flat prime quotients have growing three-dimensional local balls with stated probability bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/space.py",
+  "kill": "a failed quotient count or spectral discriminator"
+ },
+ {
+  "id": "L1596",
+  "claim": "Independent repair aggregation produces square entropic price while some dual Fourier link weights are negative",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/photon.py",
+  "kill": "failed local central-limit curvature or kernel sign"
+ },
+ {
+  "id": "L1597",
+  "claim": "Local compact RK repair completion has zero quantum ground energy in each static charge sector despite free-energy price",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/photon.py",
+  "kill": "a failed detailed-balance ground identity"
+ },
+ {
+  "id": "L1598",
+  "claim": "Bounded-rate compact RK transverse spectral moment excludes acoustic weight at a variance floor",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231/photon.py",
+  "kill": "a violation of the Dirichlet moment bound"
  }
 ]

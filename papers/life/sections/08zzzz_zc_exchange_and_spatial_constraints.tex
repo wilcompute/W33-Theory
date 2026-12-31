@@ -1,0 +1,101 @@
+\section{Charge, directional geometry and the price of a constraint}\label{sec:exchange-spatial-constraints}
+Two parallel results provide the starting point. Section~\ref{sec:exchange-selection} identifies the traceless charge with an affine function of the regular tetrahedral Hessian; Section~\ref{sec:three} finds classical repair-price scaling and reciprocal fields. Below we distinguish four different requirements: quantized phase transport, independent rotations, genuinely constrained tensor evolution, and a quantum time law. These are not automatically consequences of a static spectrum.
+
+\subsection{Outside-box: is the tetrahedral exchange group unique?}
+For $n$ exchangeable labels, take the sum-zero space of unordered pairs. Its two blocks have dimensions $a=n-1$ and $b=n(n-3)/2$. The complete-graph unsigned incidence matrix satisfies $BB^T=(n-2)I+J$. Its edge adjacency is $A=B^TB-2I$ and the class sum of transpositions satisfies
+\[
+S=\left(\binom n2-2(n-2)\right)I+A.
+\]
+On the two centered blocks the eigenvalues are $\binom n2-n$ and $\binom n2-2n+2$. Thus the primitive traceless charge is $(-b/g,a/g)$ with $g=\gcd(a,b)$, affine in $S$, with slope $-(a+b)/(g(n-2))$. This reproduces the prior tetrahedral $-2,3$ and slope $-5/2$.
+
+For the actual independently controlled traceless swaps along a spanning path, exact modular bracket ranks at prime 1009 certify the analytic block upper bound $a^2+b^2-1$ for five ranks:
+\[
+\begin{array}{c|ccccc}
+n&4&5&6&7&8\\\hline
+(a,b)&(3,2)&(4,5)&(5,9)&(6,14)&(7,20)\\
+\dim&12&40&105&231&448
+\end{array}
+\]
+A nonzero modular minor certifies a nonzero rational minor. The compact connected group at each tested rank is $S(U(a)\times U(b))$ with central quotient order $\mathrm{lcm}(a,b)$. This extends the exchange algebra calculation within the established \href{https://arxiv.org/abs/math/0502119}{infinitesimal transposition framework}. The observed gauge block sizes select four labels within this family, but the algebra construction alone allows all the other ranks. \C{L1580}
+
+In the supplied even exterior representation the charge of each occupation block is $-ib/g+ja/g$ with $i+j$ even. The dimensions are $16,256,8192,524288,67108864$ across the five ranks. Both the normalized central linear and cubic traces vanish. In fact for any traceless Cartan element of the full centered pair space, occupation bits on the uniform even-parity cube are independent through degree three provided the total mode dimension is at least four; their centered odd moments vanish. Conjugation to a Cartan and polarization give vanishing perturbative symmetric cubic gauge traces. Even total mode dimensions admit complement into the same parity representation, showing a vectorlike comparator in those cases. Thus anomaly cancellation and this exterior construction alone do not select the four-label physical world. No global anomaly or chiral spectrum is implied. \C{L1581}
+
+\subsection{Outside-box: quantized charge is not a generic orbital restoring spectrum}
+In the actual filled $s+p$ orbital tetrahedron of L1541, deform all direction vectors by $n_i\mapsto e^S n_i/\|e^S n_i\|$ for real traceless symmetric strain $S$. Use local sphere geodesic tangent coordinates and project away the instantaneous three global rotation directions. The horizontal Hessian of $-\mathrm{Tr}f(G)$, with $G=V^TV$, uses the exact divided difference of $f'(x)=t^2/\sqrt{\Delta^2+4t^2 x}$:
+\[
+f'^{[1]}(x,y)=-\frac{4t^4}{a_x a_y(a_x+a_y)},
+\qquad a_x=\sqrt{\Delta^2+4t^2x}.
+\]
+The analytic Hessian agrees with 36 directional finite differences to $4.97\,10^{-8}$. At the tetrahedron the eigenvalues are exactly proportional to $(4,4,4,6,6)$. Under generic strain both blocks split: at amplitude $.1$, the spreads are $.0378385$ and $.0235029$ and inter-cluster gap $.143196$. Even the best arbitrary common affine rescaling to integer $(-2,-2,-2,3,3)$ has Euclidean residual $.915512$ (at $.05$, $.468752$). This directly falsifies continued affine equality with physical stiffness away from the regular shape. The horizontal Hessian is the specified comparison; the nonstationary full tensor need not be rotation-flat. \C{L1582}
+
+The gapped projector prescription $Y(S)=-2P_3(S)+3P_2(S)$ maintains integer charge and instantaneous commutation by definition, but no longer preserves its affine relation to the restoring Hessian. In the actual real strain loop (amplitude $.15$), Kato overlap transport has triplet holonomy deviation $.0219016$ and determinant $+1$. A continuous real-projector geometric holonomy belongs at most to $SO(3)\times SO(2)$, not the full complex gauge group with freely tunable central phase. Dynamical phases between split modes are a different operation. The following phase-space calculation supplies one missing resource. \C{L1583}
+
+\subsection{A dynamical charge can be dressed, not inferred from the spectrum alone}
+Quantize the five harmonic orbital modes with supplied canonical kinetic energy $p^2/2$. Their frequency ratio is $\sqrt{3/2}$, not the affine integer charge ratio. With $y=(-2,-2,-2,3,3)$ one can form
+\[
+Q=\sum_i y_i(p_i^2+\omega_i^2x_i^2)/(2\omega_i),
+\]
+whose quantum zero-point trace cancels. Under the full natural Hamiltonian $H=p^2/2+V(x)$,
+\[
+\{Q,H\}=-\sum_i\frac{y_i}{\omega_i}p_i(\partial_iV-\omega_i^2x_i).
+\]
+With all $y_i\ne0$, exact bare action charge conservation for every phase-space point forces the harmonic potential in this chart. The actual orbital cubic coefficient $-.0224410$ produces a changing charge while energy is conserved. The irrational ratio nonetheless implies every formal resonant monomial preserves both total branch actions. A finite-order Birkhoff dressed action is possible to arbitrary formal order; convergence is not proved. In the 243-state finite oscillator control, 3616 cubic matrix elements change the bare charge, while all 2679 resonant pairs have equal charge; the first-order dressed homological equation holds to $2.22\,10^{-16}$. \C{L1584}
+
+The real filled-band negative subspace has a global real graph frame, so its filled determinant Berry connection has zero trace. Angular stiffness alone produces no continuous filled-state Berry phase. Supply instead a canonical momentum shear $H(s,\omega)=((p-sx)^2+\omega^2 x^2)/2$. A rectangle in $(s,\omega)$ gives
+\[
+\gamma_n=-\frac{n+1/2}{2}s(1/\omega_1-1/\omega_2).
+\]
+Orienting and weighting separate loops in the $-2:3$ ratio yields a relative $e^{i\theta Q}$ up to the common phase, provided dynamical phases are calibrated away. Eight overlap tests agree within $2.73\,10^{-6}$. This is a conditional phase generator, not spontaneous charge or a derived coupling sign. The phase-space operation and orientation are indispensable inputs. \C{L1585}
+
+\subsection{External and internal symmetry in one physical spin register}
+Five spin-halves with parent $J_{\rm total}^2-3/4$ give ground rank ten and gap three. In the first four-spin tetrahedron, spin one has multiplicity three and spin zero multiplicity two. Coupling either to the auxiliary spin gives the same external total spin-$1/2$. Thus the physical band factors abstractly as $\mathbb C^2_{\rm ext}\otimes(\mathbb C^3\oplus\mathbb C^2)_{\rm int}$ without supplying two separate carrier registers. Native swaps of the tetrahedron generate the exact twelve-dimensional block algebra, with $Y=3I-5J_A^2/2$. An additional physical cross swap gives internal $SU(5)$ with rank-24 Lie algebra, still commuting with external spin. The highest-weight incidence kernel supplies exact rational/modular rank certificates. A separate doubled-tetrahedron eight-spin parent gives external spin one times internal five, ground rank 15 and gap one. These are spatial rotation comparators, not Lorentz spacetime. \C{L1586}
+
+All 120 binary icosahedral quaternions associated with the 600-cell close under 14,400 checked products. Their physical five-spin tensor actions compress to $u\otimes I_5$ to $2.11\,10^{-15}$, independent of internal charge. This provides an explicit shared physical register in which rotations do not have to rotate the hypercharge subspaces. Conversely a field on the fifth spin compresses to $\sigma_a/2\otimes\mathrm{diag}(-1/3\ I_3,I_2)$; adding that projected field to external and internal controls gives $\mathfrak{su}(10)$ instead of separate algebras. Such projected operations require control of leakage. \C{L1587}
+
+For the actual local fifth-spin z field its virtual syndrome compression is $P FQFP=I_{\rm ext}\otimes\mathrm{diag}(2/9\ I_3,0_2)$. The gap-three excitation induces the leading internal energy shift $-2h^2P_3/27$ while the uniform spatial field has no such split. Adding a sixth screening spin produces a rank-five global singlet, exactly correctable under one known-site erasure, at the expense of nontrivial external spin. Exact protection of each local spin and a nontrivial externally accessible rotation cannot simply be conflated. \C{L1588}
+
+\subsection{Two tensor polarizations from first-class constraints}
+A finite divergence penalty leaves longitudinal acoustic modes, as L1570 shows. Construct instead a local staggered linear ADM tensor model: component $h_{ij},p_{ij}$ lies at offset $(e_i+e_j)/2$ and the derivative has rephased symbol $id_i=2i\sin(k_i/2)$. The staggered differences commute and have no nonzero-momentum zeros. With the supplied ADM quadratic form the actual constraints are
+\[
+C_0=d^2\operatorname{tr}h-d^Thd,\qquad M_i=-2id_jp_{ij}.
+\]
+All four are first class, commute, and are propagated exactly, $\dot C_0=-id\cdot M$, $\dot M=0$. At nonzero $d$ their independent ranks one and three remove eight of twelve canonical phase-space components, leaving precisely two oscillator pairs of frequency $|d|$. The site-staggered Hamiltonian uses finite differences; the TT projection is only the physical readout. On side 27 every one of 19682 nonzero Fourier modes passes rank and wave tests, residual below $2.8\,10^{-14}$. Homogeneous modes are not eliminated by this linear argument. Nonlinear hypersurface-deformation closure is not supplied by the Abelian algebra. \C{L1589}
+
+With symmetric stress source $S$ adding $S/2$ to $\dot p$, density and current must obey $\dot\rho=-id\cdot j,\ \dot j=-iSd$. Then sourced constraints $C_0-\rho,M-j$ propagate by the same homogeneous law. Direct time-dependent integration gives maximum defect $3.34\,10^{-15}$, versus $5.61769$ when a single required current term is omitted. The finite-spin signed traceless shear of L1548 suffices for the gauge-invariant TT momentum readout, because the TT projector kills trace and gauge directions, but its calibrated record does not generate the constraints. This is a local linear tensor model with a supplied conserved source, not a universal self-consistent stress-energy derivation. \C{L1590}
+
+\subsection{Flavor from a real oriented spin parent}
+Take the four spin-one singlet recouplings $D,B$ of L1564. Introduce two real virtual channels coupled to a ternary orientation clock $X$ via $M_1=gB+hXD$, $M_2=gB-hX^\dagger D$. In Fourier sector $\omega^k$, second-order elimination with gap $\Delta$ yields coefficients of $B^2,D^2,i[D,B]$
+\[
+a=-2g^2/\Delta,\quad z=-2h^2/\Delta,\quad b=2gh\Im\omega^k/\Delta.
+\]
+The real anticommutator cancels exactly. In oriented sectors $b^2=3az/4$, linking nonlinear exchange to actual signed-volume coupling rather than fitting independent complex entries. The full 729-dimensional real spin-selector-clock model implements this virtual mechanism; its clock and couplings are supplied. \C{L1591}
+
+An exact Schur variational test at finite coupling ($\Delta>1,gh\ne0$) shows both oriented sectors are strictly preferred over the unoriented one: the unoriented real ground vector cannot lie in the kernel of the volume commutator at the actual negative biquadratic coefficient. The conjugate orientations are still exactly degenerate under the real parent, so an unbiased state has no signed mixing signal. At $\Delta=1000$ and the unit normalized couplings, the finite-model Jarlskog comparator is $.042244$ with energetic gain $.205130$. In the small normalized first-coupling limit the invariant scales cubically while the energetic bias is quadratic. This is a parametric hierarchy of the comparator, not observed flavor or mass ratios. \C{L1592}
+
+\subsection{A conditional extended spatial cover from relative exchanges}
+Take arbitrary connected bipartite simple matching graph with four globally distinguished exchange species $P_i:A\to B$. Relabel $P_0=I$, and set $T_i=P_0^{-1}P_i$, $i=1,2,3$. The local six-step word of three distinct labels has closure
+\[
+R_{ijk}=P_k^{-1}P_jP_i^{-1}P_kP_j^{-1}P_i=I .
+\]
+Words containing zero enforce pairwise commutation of the $T_i$; the others then close as well. Connectedness means their commuting joint action is transitive, hence the sublattice is exactly a finite quotient of $\mathbb Z^3$, with two-sublattice diamond abelian cover. Three relative translation generators arise from four supplied species, rather than preassigned vertex coordinates. Thin quotients can still occur. \C{L1593}
+
+Let four massive staggered matter bands route in six internal stages for the four distinct unordered triples of species. Filled negative-band energy on a route of length $6m$ is
+\[
+E_{6m}=-\sum_{k=0}^{3m-1}\sqrt{\Delta^2+2h^2+2h^2\cos(2\pi k/(3m))}.
+\]
+Factoring the determinant in its integral square-root representation gives $E_{6m}>mE_6$ for $m>1$ at arbitrary positive $h,\Delta$. Thus flat commuting graphs minimize the supplied matter energy exactly whenever available; the leading defect cost is $3h^6D/(8\Delta^5)$ where $D$ counts failed local routes. All 1344 five-site-per-sublattice graphs give 144 flat minima, 960 with 14 defects, and 240 with 20. Actual 180 dense controls agree with the determinant spectrum. In contrast to adjacency filling, oriented local exchange-word closure selects the flat family. The four species, bipartite graph and stage registers remain supplied. \C{L1594}
+
+For prime sublattice size $p$, simple flat marked quotients have exactly $(p-2)(p-3)$ types; conditional equal weight on labeled flat minima gives equal quotient weights. The two-hop root-lattice ball is
+\[
+B(R)=1+\sum_{j=1}^R(10j^2+2),
+\]
+with probability of collision at most $(B(2R)-1)(p+1)/[2(p-2)(p-3)]$ for $2R<p$. Hence balls with $R=o(p^{1/3})$ embed into typical quotients with probability tending to one. At $p=1601$, exact enumeration of 2555202 sectors finds 92.937 percent retaining radius-two ball of 55 sites. The matching Laplacian spectrum $4\pm|1+e^{ik_1}+e^{ik_2}+e^{ik_3}|$ gives typical gap scale $p^{-2/3}$ by elementary lattice counting, whereas a thin flat choice has gap asymptotic $10\pi^2/p^2$. This is conditional selection of increasingly large local three-dimensional neighborhoods, not a proof of graph birth kinetics, uniform equilibration or unique macroscopic spacetime. \C{L1595}
+
+\subsection{Classical repair prices are not a quantum time law}
+Independent integer repair weights $\exp(-t|e|^p)$ are symmetric with span one and finite variance $\sigma^2$ for every $p>0$. The local central limit theorem gives the aggregated price $-\log[P_N(Q)/P_N(0)]=Q^2/(2N\sigma^2)+o(1)$ for bounded $Q/\sqrt N$, with exact asymptotic single-unit curvature $2N\sigma^2 F_N(1)\to1$. This is one rigorous version of the square-price aggregation in Section~\ref{sec:three}; it does not control spatially correlated repair fields. Furthermore the Fourier-dual link weight $F_p(\theta)=\sum_ne^{-t|n|^p}e^{in\theta}$ is not always nonnegative (at $p=4,t=.2,\theta=\pi$ it is less than $-.55$). Thus a positive constrained flux distribution need not be a positive classical dual spin-bond distribution. \C{L1596}
+
+Supply actual local compact plaquette Metropolis transitions $L$ with this repair Gibbs measure $\pi_q$ in every allowed static-charge and winding sector. The detailed-balance quantum Hamiltonian $H_{\rm RK}=-D^{1/2}LD^{-1/2}$, $D=\mathrm{diag}\,\pi_q$, is positive and its normalized ground $\sqrt{\pi_q}$ has energy exactly zero for every charge sector. The classical cost $-\log Z_q/Z_0$ is generally nonzero and is therefore not its quantum static force. Thirty-six compact strip controls reproduce this distinction. Projected charge hops instead contain a Bhattacharyya overlap of normalized repair distributions, equal at $p=2$ to an explicitly shifted midpoint partition ratio. The quantum times and force law require an independent selection principle. \C{L1597}
+
+An additional exact spectral discriminator follows for the normalized electric Fourier probe $f$ at transverse momentum. With update rate bounded by $\gamma$, its first spectral moment in the compact RK ground obeys $m_1=\langle f\psi,H_{\rm RK}f\psi\rangle\leq\gamma\lambda(k)$ from the local plaquette Dirichlet form. If the normalized variance $m_0\geq c>0$ uniformly in the infrared, the fraction of weight above $a\sqrt\lambda$ is at most $\gamma\sqrt\lambda/(ac)\to0$. Thus a classical Coulomb variance floor is insufficient for a Maxwell acoustic quantum pole in this natural locally reversible completion. The floor itself in the actual compact ensemble is not proved here. In the supplied continuous Gaussian example the exact pole is $2t\lambda$, not $v\sqrt\lambda$. This complements the parallel repair universality tests rather than disproving their static statistics. \C{L1598}
+
+\paragraph{Reproducibility.} The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/exchange_charge_and_spatial_cover_20261231}{eight independent reports and executable certificates} retain the parallel results on stiffness and repair free energy. They clarify which choices of physical interaction carry those statistics into a phase or a time evolution. No local non-Abelian gauge dynamics, nonlinear gravitating source closure, measured flavor spectrum or full theory of everything is established.

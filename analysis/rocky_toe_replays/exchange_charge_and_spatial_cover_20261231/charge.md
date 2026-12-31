@@ -1,0 +1,37 @@
+# Does orbital stiffness generate hypercharge? Bare failure, dressed action and a geometric phase repair
+
+Parallel Life v0.124 eabe97f establishes centered tetrahedral edge stiffness K=4I-A, eigenvalues 4 (3 modes), 6 (2 modes), and Y6=(5/2)K-12I=(-2,-2,-2,3,3), plus the obstruction to interpreting the same modes as literal rotationally invariant spatial shear. The companion 8bcb7c74 Pass13162 has separate reciprocal gauge transport and electric/shape responses; it does not derive the charge from the angular potential. We test the actual internal phase-space dynamics instead of assuming the spectral identity supplies a gauge charge.
+
+## Canonical oscillator lift and its exact nonlinear obstruction
+
+Use n_i=(±1,±1,±1)/sqrt3 tetrahedral directions. Each has two orthonormal tangent coordinates; J differentiates the six hybrid Gram entries (1+3 n_i dot n_j)/4. Independently reconstruct 4 JJ^T=4I-A. Removing the three rotational zero modes leaves five normal coordinates x_i. Take a supplied local canonical chart with constant kinetic metric p²/2. Let each direction move by its individual unit-sphere exponential map along the chosen tangent, and L have row (1/2,sqrt3 n_i/2). Adopt the filled-band normalization V(x)=-1/2 Tr sqrt(Delta²+4t² LL^T), matching the prior Hessian. H2=p²/2 + 1/2 sum omega_i² x_i², omega_i²=t^4/(Delta²+4t²)^(3/2) K_i. Thus stiffness eigenvalues determine oscillator frequencies in ratio sqrt(3/2), not affine charge energies.
+
+Define harmonic action I_i=(p_i²+omega_i² x_i²)/(2 omega_i), Q=sum y_i I_i with y_i=(-2,-2,-2,3,3). Harmonic Hamiltonian preserves both group sums and hence Q. Oscillator quantization gives Q=sum y_i(N_i+1/2)=sum y_i N_i (trace y=0). It generates exact period2pi independent phase rotations weighted by integer y; classical actions yield the analogous transformations. These are bosonic oscillator excitations with supplied canonical kinetic structure, not the earlier even fermionic exterior algebra. A generic harmonic invariant can weight the two frequency sectors differently; tracelessness on the five-mode single-excitation space and integral primitivity fixes the -2:3 ratio **up to sign**. Neither the sign nor electric coupling nor the supplied choice of fermionic exterior representation is selected by stiffness alone.
+
+For the full nonlinear natural Hamiltonian H=p²/2+V(x),
+ {Q,H}=-sum (y_i/omega_i) p_i [∂_iV-omega_i² x_i].
+Since all y_i nonzero, exact conservation on all phase space is equivalent to V being precisely the quadratic potential plus a constant. This is a general no-go in the specified constant-mass canonical chart. It need not hold for a different nonlinear kinetic term or deformed charge. The actual spherical orbital V is not quadratic: along tangent v_i, expand G=I+epsilon G1+epsilon² G2, G1=(3/4)(n v^T+v n^T), G2=(3/4)(v v^T - (r_i+r_j)n_i dot n_j /2), r_i=||v_i||². Its exact cubic coefficient is
+ 2t^4 tr(G1G2)/(Delta²+4t²)^(3/2) -2t^6 tr(G1³)/(Delta²+4t²)^(5/2).
+At t=.6,Delta=1 a tested unit tangent gives -.0224410453; direct odd finite difference at epsilon=.0125 is -.0224400209. Thus the physical orbital nonlinearity violates bare oscillator hypercharge. In an actual constant-kinetic comparator trajectory integrated for time30, energy drift1.3e-10, Q varies from -.00741 to .01170, initial .00915. This is not a numerical violation due to integration errors. The kinetic chart is a modeling choice, not the full symplectic structure of a rotating molecular system.
+
+## A possible repair: dressed internal charge through nonresonant normalization
+
+The two frequency branches have irrational ratio sqrt(3/2). Every resonant oscillator monomial satisfies omega_4 Delta N_3 + omega_6 Delta N_2=0, hence separately Delta N_3=Delta N_2=0. Therefore at *every finite formal order* Birkhoff (classical) or block-diagonal perturbative (quantum) normalization can make resonant terms commute with both total branch actions. A transformed/dressed charge exists formally to arbitrary perturbative order; this is not convergence, an exact global U1, or a spatial gauge connection.
+
+Compute the actual cubic polynomial by polarization and quantize it in a 243-dimensional cutoff (three levels each). With H=H2+lambda V3 and Q'=Q0+lambda Q1, in harmonic number basis
+ (Q1)_ab=(Q_a-Q_b)(V3)_ab/(E_a-E_b) for nondegenerate energies and zero otherwise.
+All 2679 resonant ordered pairs share Q, 3616 cubic matrix entries change bare charge, ||[V3,Q0]||=3.62988. Dressed first-order residual max2.22e-16, ||Q1||=10.5212. Charge dressing is significant but concrete. A finite-order canonical/effective description can therefore recover approximate internal U1 while the literal nonlinear displacement charge fails. The bosonic cutoff and expansion are supplied controls, not a fermionic protected-memory realization.
+
+## Can Berry transport supply the missing sign?
+
+Actual orbital filled-negative-band H=[Delta I,2tL;2tL^T,-Delta I] is real, with Delta>0. The negative space is globally the graph over the lower block of
+ T=-2t L [Delta I+sqrt(Delta² I+4t² L^T L)]^-1,
+ ||T||<1. It has an explicit normalized real frame F=(T,I)^T (I+T^T T)^-1/2, globally defined even at degenerate eigenvalues. Its determinant line connection has zero trace, so filled Slater ground Berry phase is identically zero for every closed orbital loop; no sign from the real determinant. More generally real isolated mode bundles have orthogonal rather than arbitrary unitary holonomies. Three actual orbital loops of radii .1,.4,.8 minimum overlap determinants .999998,.999971,.999835 and Berry signs all +1. Thus angular stiffness changes alone cannot generate a continuous signed U1 Berry phase in this real parent.
+
+A precise **conditional phase-space control repair** uses the oscillator H(s,omega)=1/2[(p-s x)²+omega² x²]. It contains an explicitly supplied momentum shear, not a literal spatial strain. The eigenstates are exp(i s x²/2)|n,omega>. Their Berry 1-form A_s=-(n+1/2)/(2omega), A_omega=0. A rectangle (0,omega1)->(s,omega1)->(s,omega2)->(0,omega2) gives
+ gamma_n=-(n+1/2) s/2 (1/omega1-1/omega2).
+Reverse the rectangle to reverse sign without changing stiffness spectrum. Using loop areas on the three and two modes in ratio -2:3 produces exactly a geometric relative e^{i theta Q} on the harmonic Fock space up to a common phase (indeed trace y cancels the zero-point term). Dynamic phases must be separately removed/calibrated. Independent overlaps in 38-level oscillator basis, 400 path steps, eight cases n=0..3 with opposite orientation, maximum phase discrepancy2.73e-6. This proves a possible signed holonomy prescription but **orientation and shear momentum operation are additional supplied controls**, not consequences of the original static parent. It pinpoints the missing physical resource.
+
+## References and scope
+
+Primary adiabatic geometric framework: Berry, Proc Royal Soc A 392 (1984), https://doi.org/10.1098/rspa.1984.0023; Simon, Phys Rev Lett 51 (1983), https://doi.org/10.1103/PhysRevLett.51.2167. Finite-order formal Birkhoff normalization uses the elementary homological equation given above, and its resonant-denominator structure. Earlier repo centered exchange and filled-band geometric work eabe97f (L1560–L1565), plus parallel 8bcb7c74 reciprocal field/shape. No actual local gauge field from harmonic actions, physical charge assignment sign, chirality, coupling normalization, or exact nonlinear U1 established. Reproduce OPENBLAS_NUM_THREADS=1 python charge.py > charge.json (NumPy/SciPy).

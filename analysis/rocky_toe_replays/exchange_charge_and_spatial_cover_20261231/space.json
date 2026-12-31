@@ -1,0 +1,140 @@
+{
+  "small_census": [
+    {
+      "n": 4,
+      "graphs": 24,
+      "flat": 24,
+      "defects": {
+        "0": 24
+      },
+      "first_excited_energy": null
+    },
+    {
+      "n": 5,
+      "graphs": 1344,
+      "flat": 144,
+      "defects": {
+        "0": 144,
+        "14": 960,
+        "20": 240
+      },
+      "first_excited_energy": 0.015729676
+    }
+  ],
+  "prime_census": [
+    {
+      "prime": 31,
+      "flat_sectors": 812,
+      "shortest_relation_hist": {
+        "2": 372,
+        "3": 440
+      },
+      "median_relation": 3.0,
+      "radius_sample": 1,
+      "ball_injective_fraction": 0.541871921182266,
+      "union_lower_bound": 0
+    },
+    {
+      "prime": 101,
+      "flat_sectors": 9702,
+      "shortest_relation_hist": {
+        "2": 1422,
+        "3": 3240,
+        "4": 3312,
+        "5": 1728
+      },
+      "median_relation": 4.0,
+      "radius_sample": 1,
+      "ball_injective_fraction": 0.8534322820037106,
+      "union_lower_bound": 0.7161410018552876
+    },
+    {
+      "prime": 401,
+      "flat_sectors": 158802,
+      "shortest_relation_hist": {
+        "2": 5922,
+        "3": 15240,
+        "4": 21312,
+        "5": 37224,
+        "6": 29736,
+        "7": 37608,
+        "8": 11040,
+        "9": 720
+      },
+      "median_relation": 5.0,
+      "radius_sample": 1,
+      "ball_injective_fraction": 0.9627082782332717,
+      "union_lower_bound": 0.9316507348773945
+    },
+    {
+      "prime": 1601,
+      "flat_sectors": 2555202,
+      "shortest_relation_hist": {
+        "2": 23922,
+        "3": 63240,
+        "4": 93312,
+        "5": 181224,
+        "6": 173736,
+        "7": 325608,
+        "8": 296376,
+        "9": 389472,
+        "10": 322656,
+        "11": 392328,
+        "12": 181608,
+        "13": 104016,
+        "14": 7704
+      },
+      "median_relation": 9.0,
+      "radius_sample": 2,
+      "ball_injective_fraction": 0.9293699676189984,
+      "union_lower_bound": 0.9034487292981142
+    }
+  ],
+  "spectra": [
+    {
+      "prime": 101,
+      "thin_gap": 0.009668739477986854,
+      "thin_gap_times_p2": 98.63081141494389,
+      "median_gap": 0.26943388175519045,
+      "median_gap_times_p_2_3": 5.843411316140371,
+      "random_samples": 150
+    },
+    {
+      "prime": 401,
+      "thin_gap": 0.0006137518089404104,
+      "thin_gap_times_p2": 98.69190462942693,
+      "median_gap": 0.11227311408876384,
+      "median_gap_times_p_2_3": 6.105276684314265,
+      "random_samples": 150
+    },
+    {
+      "prime": 1601,
+      "thin_gap": 3.85048945927835e-05,
+      "thin_gap_times_p2": 98.69578432511726,
+      "median_gap": 0.04264862101348377,
+      "median_gap_times_p_2_3": 5.83667997140976,
+      "random_samples": 150
+    },
+    {
+      "prime": 6421,
+      "thin_gap": 2.3938356732422506e-06,
+      "thin_gap_times_p2": 98.696027886502,
+      "median_gap": 0.016716526756646033,
+      "median_gap_times_p_2_3": 5.774944672019499,
+      "random_samples": 150
+    }
+  ],
+  "one_switch": {
+    "legal_one_switches": 4941,
+    "defects": {
+      "11": 549,
+      "12": 4392
+    }
+  },
+  "dense_replay": {
+    "cases": 180,
+    "max_residual": 2.842170943040401e-14
+  },
+  "fcc_ball_checks": 8,
+  "all_coupling_energy_samples": 174
+}

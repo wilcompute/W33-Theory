@@ -1,0 +1,139 @@
+{
+  "stiffness": [
+    4.000000000000002,
+    4.000000000000002,
+    4.000000000000002,
+    6.0000000000000036,
+    6.000000000000005
+  ],
+  "charge": [
+    -2,
+    -2,
+    -2,
+    3,
+    3
+  ],
+  "frequency": [
+    0.36879933278565186,
+    0.36879933278565186,
+    0.36879933278565186,
+    0.4516850914018671,
+    0.4516850914018672
+  ],
+  "cubic_direction": [
+    -0.19260571099952067,
+    0.770359184381596,
+    -0.4957760530084106,
+    0.2964625068159426,
+    0.1891186253257462
+  ],
+  "nonlinear_charge": [
+    {
+      "epsilon": 0.1,
+      "cubic_finite_difference": -0.02237545831906828,
+      "cubic_exact": -0.022441045299517015,
+      "charge_drift": -0.00014746459599961973
+    },
+    {
+      "epsilon": 0.05,
+      "cubic_finite_difference": -0.022424652522445847,
+      "cubic_exact": -0.022441045299517015,
+      "charge_drift": 8.072886732011077e-05
+    },
+    {
+      "epsilon": 0.025,
+      "cubic_finite_difference": -0.022436947361370578,
+      "cubic_exact": -0.022441045299517015,
+      "charge_drift": -5.123266838226242e-06
+    },
+    {
+      "epsilon": 0.0125,
+      "cubic_finite_difference": -0.022440020870817527,
+      "cubic_exact": -0.022441045299517015,
+      "charge_drift": -8.254075837571486e-07
+    }
+  ],
+  "trajectory": {
+    "energy_drift": 1.3034018309099338e-10,
+    "charge_range": [
+      -0.007412556933049222,
+      0.011698985672959052
+    ],
+    "charge_initial": 0.009146655548379755
+  },
+  "quantum_dressing": {
+    "dimension": 243,
+    "resonant_pairs": 2679,
+    "charge_changing_cubic_elements": 3616,
+    "bare_commutator_norm": 3.629884319870253,
+    "dressed_first_order_residual": 2.220446049250313e-16,
+    "dressing_norm": 10.52119307332904
+  },
+  "orbital_Berry": [
+    {
+      "radius": 0.1,
+      "min_overlap_det": 0.9999983552008797,
+      "Berry_sign": 1
+    },
+    {
+      "radius": 0.4,
+      "min_overlap_det": 0.9999705381180853,
+      "Berry_sign": 1
+    },
+    {
+      "radius": 0.8,
+      "min_overlap_det": 0.9998354384644697,
+      "Berry_sign": 1
+    }
+  ],
+  "controlled_shear_Berry": [
+    {
+      "n": 0,
+      "sign": -1,
+      "numerical_phase": 0.0600957637554166,
+      "exact_phase": 0.060096153846153855
+    },
+    {
+      "n": 0,
+      "sign": 1,
+      "numerical_phase": -0.0600957637554166,
+      "exact_phase": -0.060096153846153855
+    },
+    {
+      "n": 1,
+      "sign": -1,
+      "numerical_phase": 0.1802872912662512,
+      "exact_phase": 0.18028846153846156
+    },
+    {
+      "n": 1,
+      "sign": 1,
+      "numerical_phase": -0.1802872912662512,
+      "exact_phase": -0.18028846153846156
+    },
+    {
+      "n": 2,
+      "sign": -1,
+      "numerical_phase": 0.3004788187770866,
+      "exact_phase": 0.3004807692307693
+    },
+    {
+      "n": 2,
+      "sign": 1,
+      "numerical_phase": -0.3004788187770866,
+      "exact_phase": -0.3004807692307693
+    },
+    {
+      "n": 3,
+      "sign": -1,
+      "numerical_phase": 0.4206703462879325,
+      "exact_phase": 0.420673076923077
+    },
+    {
+      "n": 3,
+      "sign": 1,
+      "numerical_phase": -0.4206703462879325,
+      "exact_phase": -0.420673076923077
+    }
+  ]
+}
