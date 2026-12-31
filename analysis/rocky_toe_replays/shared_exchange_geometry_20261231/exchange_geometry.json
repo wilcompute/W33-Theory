@@ -1,0 +1,88 @@
+{
+  "binary_colors": [
+    {
+      "n": 1,
+      "matter_dim": 56,
+      "fixed_geometry_dim": 8,
+      "pair_identity_residual": 8.881784197001252e-16,
+      "u3_commutator_residual": 2.175583928816829e-15,
+      "loop_identity_residual": 6.4047456679787536e-15,
+      "loop_chirality_sign": -1,
+      "chirality_norm": 0.4330127018922193,
+      "ring_norm": 18.000000000000004,
+      "gauge_dim": 220,
+      "gauge_low_dim": 40,
+      "h2_residual": 2.5121479338940403e-15,
+      "h3_residual": 3.76822190084106e-15,
+      "low_band": [
+        {
+          "t": 0.01,
+          "K": 1.0000000000000002e-06,
+          "max_low_energy_error": 1.9139510976876745e-07,
+          "scaled_error": 19.139510976876743,
+          "low_energy": -0.0012247848729566115,
+          "loop_split": 0.0
+        },
+        {
+          "t": 0.02,
+          "K": 8.000000000000001e-06,
+          "max_low_energy_error": 4.020664322447291e-06,
+          "scaled_error": 25.12915201529557,
+          "low_energy": -0.004997549868416662,
+          "loop_split": 5.169475958410885e-16
+        },
+        {
+          "t": 0.04,
+          "K": 6.400000000000001e-05,
+          "max_low_energy_error": 0.00010336899534398383,
+          "scaled_error": 40.37851380624368,
+          "low_energy": -0.020734923443555653,
+          "loop_split": 5.342948306008566e-16
+        },
+        {
+          "t": 0.08,
+          "K": 0.0005120000000000001,
+          "max_low_energy_error": 0.0029717315518112686,
+          "scaled_error": 72.5520398391423,
+          "low_energy": -0.08725700950417059,
+          "loop_split": 0.0
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "matter_dim": 462,
+      "fixed_geometry_dim": 27,
+      "pair_identity_residual": 3.4399002279594067e-15,
+      "u3_commutator_residual": 1.5383701491068513e-14,
+      "loop_identity_residual": 4.0272795049939114e-14,
+      "loop_chirality_sign": -1,
+      "chirality_norm": 1.732050807568878,
+      "ring_norm": 90.00000000000003,
+      "gauge_dim": 1470,
+      "gauge_low_dim": 135,
+      "h2_residual": 1.2932072993408848e-14,
+      "h3_residual": 1.3293037379376718e-14,
+      "low_band": []
+    }
+  ],
+  "ternary_colors": {
+    "matter_dim": 165,
+    "fixed_color_dim": 27,
+    "gauge_dim": 657,
+    "loop_identity_residual": 9.230220894641107e-15,
+    "actual_gauge_loop_residual": 6.526751786450488e-15,
+    "ring_eigenvalues": [
+      "18",
+      "0",
+      "+3i sqrt(3)",
+      "-3i sqrt(3)"
+    ],
+    "multiplicities": [
+      10,
+      1,
+      8,
+      8
+    ]
+  }
+}

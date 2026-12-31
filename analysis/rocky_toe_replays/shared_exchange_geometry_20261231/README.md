@@ -1,0 +1,3 @@
+# Shared exchange geometry, clock flux and dynamical coframe (2026-12-31 UTC)
+
+Base master 27f07baf (Life 0.111, Pass13160 reservation preserved). Eight independent investigations: Schwinger color exchange and actual constrained flux loop; pointwise quantum metric-curvature dimension law and Choi identifiability; screened ternary clock/flux interactions; dynamic canonical coframe; conformal material binding benchmark; compact energy-current local-clock order; coherent recurrent collision timing; microscopic neutral flavor conversions. Each script outputs JSON, each report gives proofs, literature and limitations. Replay with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python NAME.py. These supplied comparators do not constitute a physical TOE.

@@ -1,0 +1,87 @@
+\section{Common exchanges, quantum record dimension and dynamical frames}\label{sec:shared_exchange_geometry}
+
+This pass tests a more ambitious unification route than attaching clocks to prescribed fields. The clocks, gauge transport and orientation response should be permitted and constrained by the same microscopic operators. Eight independent comparators make this requirement quantitative. The parallel 13160 reservation and previous phase-kickback and growth results are preserved. None of the comparators supplies the complete microscopic law of the universe.
+
+\subsection{One color-blind exchange gives charge, metric-like scalars and orientation}
+Take a bosonic multiplet in each of three cells and $E_{ij}=\sum_a b_{ia}^\dagger b_{ja}$. Then
+\[
+[E_{ij},E_{kl}]=\delta_{jk}E_{il}-\delta_{il}E_{kj},\qquad
+[n_k,E_{ij}]=(\delta_{ki}-\delta_{kj})E_{ij}.
+\]
+For two colors define $J_i=b_i^\dagger\boldsymbol\sigma b_i/2$. The return of a microscopic hop is exactly
+\[
+ E_{ij}E_{ji}=n_i+n_i n_j/2+2J_i\cdot J_j.
+\]
+The single exchange algebra therefore supplies both number-current transport and spin-frame metric-like information. The scalar product is not yet a physical edge length; the Schwinger representation and lattice are supplied. \C{L1386}
+
+Make the oriented triangle links genuine finite signed integer flux registers. Every forward hop raises its link flux by one; all three constraints $n_i+E_i-E_{i-1}=n$ hold exactly. With occupation penalty $U\sum_i(n_i-n)^2/2$ and hopping coefficient $t$, the virtual energy of a one-hop state or a two-hop directed intermediate is $U$. At zero electric stiffness (or to leading order with parametrically small stiffness), second order gives for interior circulation
+\[
+ -\frac{t^2}{U}\sum_{\langle i,j\rangle}
+       [(2n+n^2)I+4J_i\cdot J_j].
+\]
+Third order changes the actual common link circulation by one. Its forward operator is $-t^3 S/U^2$, with
+\[
+ S=(3n^3/2+9n^2/2+3n)I+(6n+6)\sum_{i<j}J_i\cdot J_j
+       -12i J_0\cdot(J_1\times J_2).
+\]
+All six time orders of the same three elementary hops enter this formula. Actual Gauss-constrained Fock calculations at two colors and occupations one and two (220 and 1470 states) verify the operator identities below $4.1\,10^{-14}$. The opposite loop has $S^\dagger$. The spin orientation and dynamical quantum flux are coupled by the same elementary exchange; no separate chiral three-spin coefficient was assigned. Electric stiffness and the constraint remain supplied. In the rigid integer-occupation subspace the local clock phase is frozen, so recovering a protected coherent clock still requires occupation bandwidth or a collective record. \C{L1387}
+
+For ternary color and one boson per cell, the exact forward operator is $S=6C+3(P_{12}+P_{23}+P_{31})+3I$, with $C$ a directed cycle. In the full 27-dimensional color tensor space its eigenvalues are $18,0,+3i\sqrt3,-3i\sqrt3$, with multiplicities $10,1,8,8$. The antisymmetric color singlet is dark to the leading loop, while the two oriented octets give opposite imaginary amplitudes. The actual 657-state constrained flux model verifies the forward matrix to $6.6\,10^{-15}$. This is a precise color-dependent loop phase from one exchange, not a derivation of particle masses or an individually observable phase on an isolated open flux ladder. \C{L1388}
+
+\subsection{How much quantum record is needed to support metric and curvature?}
+For a pure state ray of dimension $D$ and $m$ real coordinates, let $J$ be its horizontal derivative. The quantum geometric tensor is $Q=J^\dagger J=g+iF/2$, with positive real metric $g$. In a $g$-orthonormal basis the antisymmetric matrix $B=g^{-1/2}Fg^{-1/2}/2$ has skew-block singular values $\lambda_j$. Positivity of $I+iB$ forces $0\le\lambda_j\le1$; each saturated block has exactly one complex null. Consequently the pointwise minimum pure-state dimension is
+\[
+ \boxed{D_{\min}=1+m-\#\{j:\lambda_j=1\}.}
+\]
+This is also sufficient: factor $Q=J^\dagger J$ and use the local normalized ray $(1,Jx)/\sqrt{1+\|Jx\|^2}$. A pure qubit cannot supply a full positive 3D metric. A pure qutrit can, but then its curvature has a saturated skew block: it cannot represent a full positive 3D metric with zero or arbitrarily weak normalized Abelian curvature. Four levels are necessary and sufficient pointwise for an arbitrary positive 3D metric with any allowed curvature, including zero. Five are needed for a full positive 4D metric with zero curvature. The test identifies a dimensional obstruction for using a single qutrit ray as both unconstrained spatial metric and gauge potential. It does not choose a physical Lorentzian metric. Five hundred twelve random tangent tests and 120 explicit factors verify the rank rule. \C{L1389}
+
+The input/output interpretation changes the question. A pure Choi state of a trace-preserving qutrit-to-qutrit channel is unitary. Its tangent is an Hermitian generator, with $Q_{ab}=\operatorname{tr}(H_aH_b)/3$ for traceless $H_a,H_b$; the Abelian Berry curvature is identically zero. Conversely an unobserved environment can have arbitrary admissible local ray geometry while the reduced channel is exactly the identity: use the isometry $V(x)=|e(x)\rangle\otimes I$. Thus a single-qutrit process with hidden records cannot have its purification metric or curvature inferred from its input/output behavior alone. A physically accessible retained frame or an invariant observable is required. Sixty-four unitary tangent controls and fifteen same-channel environments confirm the contrast. This does not exclude non-Abelian channel holonomies. \C{L1390}
+
+\subsection{The same screened block can generate a clock and a flux constraint}
+The six-qutrit screened ternary clock can itself serve as a link. A weighted residual charge $Q_u=Q_{23}-2Q_{45}$ has squared compression $28/3+6n$ on its code. Actual positive contact patterns give a second-order screened interaction $-(28/3+6n_i)(28/3+6E)/12$, with native local swap terms available to complete the quadratic effective penalty
+\[
+ H_{\rm Gauss}^{(2)}=\tfrac32[(n_A'-E)^2+(n_B-E)^2],
+ \qquad n_A'=2-n_A .
+\]
+Three blocks have a rank-three aligned ground band with leading gap $3g^2/2$. The link and clocks use the same six-qutrit degrees and positive primitive physical swaps, not separate chosen logical interactions. A link-local flux cost $(E-1)^2$ is itself a pair-swap expression. This is a supplied contact pattern and effective Gauss law, not a spontaneous derivation of the spatial graph or exact full physical constraint. \C{L1391}
+
+Add two specified weak contact patterns and a direct weak cross contact. The complete leading 27-state operator including mixed terms has an aligned low band and a second virtual elimination produces connected history transfer at scale $g^2\eta^2$. At $\eta=.05$, band gap $1.443804g^2$, rigorous lower $1.00472g^2$, minimum bare alignment $.9972656$. Evolution at a small native flux cost moves population to the middle history with probability $.990405$ and maximum alignment leakage $.00411$. This is not an 18-qutrit full simulation; exact six-qutrit covariance data and the perturbatively reduced evolution are used. Long times of order $(g^2\eta^2)^{-1}$ require $g\ll\eta^2$ for neglected terms. The construction gives native virtual transfer and energetic flux cost, without yet producing a protected arbitrary network or fault-tolerant recovery. \C{L1392}
+
+\subsection{Moving coframe repairs the finite spinorial lift}
+Introduce an actual invertible coframe $E$ and canonical conjugate $P$, a particle position and momentum $(x,k)$, and spinor $\psi$. The supplied Hamiltonian
+\[
+ H=\tfrac12\|PE^T\|^2+\psi^\dagger\boldsymbol\sigma\cdot E^{-T}k\psi
+\]
+produces the coframe source by differentiation of the same matter energy that propagates the spinor. The finite rotation generator $G_w=P:\Omega_w E+s\cdot w/2$ and affine generator $D_A=P:EA-k\cdot Ax$ obey
+\[
+ \{G_w,G_v\}=G_{w\times v},\quad
+ \{D_A,D_B\}=-D_{[A,B]},\quad \{G,D\}=0,
+ \qquad \{G,H\}=\{D,H\}=0.
+\]
+Actual coupled trajectories maintain the gauge-zero charges to $2.69\,10^{-14}$. A nonzero affine-charge trajectory transfers spin energy $-.12126366$ into the coframe with total energy and charge residuals near $10^{-13}$. A dynamic polar gauge $SA=RS'$ induces $\psi\mapsto\operatorname{spin}(R)^{-1}\psi$. Its local rotation solves the unique Sylvester equation $S\Omega+\Omega S=SA-A^TS$. One hundred finite composition trials agree within $3.03\,10^{-14}$. Six independent aligned spin probes detect all symmetric spatial stress components. This repairs the finite coframe response, not the inhomogeneous normal deformation algebra or Einstein inertia. \C{L1393}
+
+\subsection{A constrained scalar comparator in which binding energy weighs correctly}
+To avoid collapsing the positive energy by its own lapse, use a covariant conformal scalar comparator: matter sees $A(\phi)^2\eta$ and the scalar field has a canonical gradient energy. The static source $\sigma=-\delta S_m/\delta\phi$ obeys $\Delta\phi=4\pi G\sigma$. The conserved total stress and virial identity imply
+\[
+ E=\int [A/A'+\phi_\infty-\phi]\sigma\,d^3x.
+\]
+For affine $A$ this gives binding-independent $E=(A_\infty/A'_\infty)Q$, $Q=\int\sigma$. With $A=\phi$ and asymptotic value one, active scalar charge equals the entire dressed inertial energy, including binding, and the fixed-baryon boundary energy derivative equals $Q$. Fifteen genuine hydrostatic stellar solutions were tested with $A=\phi^\gamma$, $\gamma=.5,1,2$. At $\gamma=1$, central density $.6$, $E=Q=43.954525$, bare mass $60.428742$, binding $-16.474217$, equality to relative $1.63\,10^{-13}$. Nonaffine choices fail the universal identity as predicted. This is the established Nordstr\"om-type scalar equivalence mechanism, not an Einstein theory; it fails observed light bending. \C{L1394}
+
+For the specified positive polytropic energy with fixed number $N$, $E=\int[(\nabla\phi)^2/(8\pi G)+m\phi\nu+\kappa\nu^2/(2\phi^2)]$, $\phi_\infty=1$, split the region at $\phi=1/2$. Sobolev bounds the small-$\phi$ region volume by a constant times $E^3$, and pressure controls its number-density square integral by a constant times $E$. Hence $N\le2E/m+C E^2$. This excludes a zero-energy collapse at fixed nonzero $N$ for the stated matter law. Restricted fixed-number radial Hessians are positive (minimum $.049663$ in the tested discretizations). It is not a proof of general dynamical stability, but demonstrates why the former positive self-redshift ansatz was not the only option. \C{L1395}
+
+\subsection{Compact flux energy current is a local-clock order curvature}
+For actual compact gauge plaquette energy densities $H_i$, independent scalar clocks with naive constraints $C_i=p_i+H_i$ satisfy $[C_j,C_i]=-iJ_{j\to i}$, where $J_{j\to i}$ is the bond energy-current operator in the chosen partition. On a two-plaquette physical state $(|00\rangle+i|01\rangle)/\sqrt2$, the current is $eK/8$. A directly calculated small Ramsey clock-order rectangle measures the current coefficient; the tested normalized imaginary fringe approaches $.1$ (numerical $.0999993811$). Compatible unrestricted flat independent local clocks would therefore suppress genuine energy flow in this comparator. Curvature of local time-ordering is actual transport, not an externally assigned phase. \C{L1396}
+
+Moreover on an $N$-plaquette chain, $Q_2=[H_2,H_1]$, $Q_r=\operatorname{ad}(H_r)^2Q_{r-1}$ has a simultaneous-shift matrix element
+\[
+ \langle0,1,\ldots,1|Q_N|0,\ldots,0\rangle
+ =(eK/8)(-eK/4)^{N-2}.
+\]
+Sixteen chains up to six plaquettes confirm this exact nonzero long-support term. Flattening chronological constraints solely by such nested matter conjugations generates unbounded support with perturbative order. A local geometry must accommodate the current through additional degrees and constraints rather than demand each scalar clock be flat independently. This is not full inhomogeneous gravitational closure. \C{L1397}
+
+\subsection{Coherent collision routes and charged conversions}
+A reversible local two-dimensional torus automaton mixes the two opposing horizontal and vertical particle pairs by the same order-three gate. Their number, energy and momentum match. The chosen route determines the next eligible encounter after $L_x$ or $L_y$ discrete steps. The arrival polynomial after $n$ events is exactly $(\operatorname{diag}(z^{L_x},z^{L_y})U)^n$. Coherent timing has ballistic variance, in contrast to dephased diffusive event histories. A cumulative route count $k$ suffices to reconstruct $T=nL_x+(L_y-L_x)k$ at returns, retaining interference of histories with equal $n,T$ without storing $2^n$ individual route choices. Six actual closed torus runs and up to 2000 coherent events verify the difference and reversible recovery. Discrete transport scaffold and the primitive gate remain supplied. \C{L1398}
+
+Finally, ordinary elementary fermion hopping in the five-charge atom generates all five minimal charge-neutral flavor changes at fourth order, rather than just density interactions. All ten spin-resolved patterns and 1920 shortest forward/reverse CAR histories pass, with a microscopic coefficient hierarchy of about 10,294. The generated occupation-change lattice has rank four and Smith invariants $(1,1,1,2,0)$: only total charge remains as a continuous flavor symmetry, with parity torsion. Particle-hole symmetry forces the tested coefficients scalar on the protected doublet. The induced conversion-only quartic Hamiltonian produces charged-neutral four-fermion configurations with probability $.999599$ at scaled time 11 in its neutral sector. The full bath, diagonal terms and a true symmetry-preserving chiral gap remain unresolved. \C{L1399}
+
+Evidence: eight independent reports and exact executable calculations in the claim ledger.
