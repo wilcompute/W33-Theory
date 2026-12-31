@@ -1,0 +1,712 @@
+{
+  "finite_translation_obstruction": [
+    {
+      "cyclic_shift_derivative_defect_normalized_HS_squared": 3,
+      "cyclic_shift_derivative_defect_operator_norm": 3,
+      "n": 3,
+      "open_shift_product_defect_normalized_HS_squared": "1/3",
+      "open_shift_product_defect_rank": 1,
+      "unitary_trace_checks": 3
+    },
+    {
+      "cyclic_shift_derivative_defect_normalized_HS_squared": 4,
+      "cyclic_shift_derivative_defect_operator_norm": 4,
+      "n": 4,
+      "open_shift_product_defect_normalized_HS_squared": "1/4",
+      "open_shift_product_defect_rank": 1,
+      "unitary_trace_checks": 4
+    },
+    {
+      "cyclic_shift_derivative_defect_normalized_HS_squared": 8,
+      "cyclic_shift_derivative_defect_operator_norm": 8,
+      "n": 8,
+      "open_shift_product_defect_normalized_HS_squared": "1/8",
+      "open_shift_product_defect_rank": 1,
+      "unitary_trace_checks": 8
+    },
+    {
+      "cyclic_shift_derivative_defect_normalized_HS_squared": 16,
+      "cyclic_shift_derivative_defect_operator_norm": 16,
+      "n": 16,
+      "open_shift_product_defect_normalized_HS_squared": "1/16",
+      "open_shift_product_defect_rank": 1,
+      "unitary_trace_checks": 16
+    },
+    {
+      "cyclic_shift_derivative_defect_normalized_HS_squared": 32,
+      "cyclic_shift_derivative_defect_operator_norm": 32,
+      "n": 32,
+      "open_shift_product_defect_normalized_HS_squared": "1/32",
+      "open_shift_product_defect_rank": 1,
+      "unitary_trace_checks": 32
+    },
+    {
+      "cyclic_shift_derivative_defect_normalized_HS_squared": 64,
+      "cyclic_shift_derivative_defect_operator_norm": 64,
+      "n": 64,
+      "open_shift_product_defect_normalized_HS_squared": "1/64",
+      "open_shift_product_defect_rank": 1,
+      "unitary_trace_checks": 64
+    },
+    {
+      "cyclic_shift_derivative_defect_normalized_HS_squared": 128,
+      "cyclic_shift_derivative_defect_operator_norm": 128,
+      "n": 128,
+      "open_shift_product_defect_normalized_HS_squared": "1/128",
+      "open_shift_product_defect_rank": 1,
+      "unitary_trace_checks": 128
+    }
+  ],
+  "matrix_normal_bracket": {
+    "all_H_M_G_zero": true,
+    "bracket_formula": "-2*a - 2*b + 2*c + 2*d",
+    "bracket_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "bracket_matrix_rank": 8,
+    "example": 10,
+    "lapse_eigenvalues": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "nonzero_unordered_pairs": 4,
+    "unordered_lapse_pairs": 120
+  },
+  "retained_winding_bundle": [
+    {
+      "monomial_derivative_tests": 11,
+      "monomial_product_tests": 121,
+      "n": 3,
+      "normal_bracket_and_tangent_tests": 12,
+      "unitarity": true,
+      "winding_central_identity": true
+    },
+    {
+      "monomial_derivative_tests": 19,
+      "monomial_product_tests": 361,
+      "n": 7,
+      "normal_bracket_and_tangent_tests": 12,
+      "unitarity": true,
+      "winding_central_identity": true
+    },
+    {
+      "monomial_derivative_tests": 29,
+      "monomial_product_tests": 841,
+      "n": 12,
+      "normal_bracket_and_tangent_tests": 12,
+      "unitarity": true,
+      "winding_central_identity": true
+    }
+  ],
+  "tangent_derivation_classification": [
+    {
+      "constraints_rank": 2,
+      "distinct_nonzero_test_rows": 2,
+      "n": 2,
+      "nonaffine_doubled_defect_max": 0,
+      "product_checks": 32,
+      "solution_dimension": 2
+    },
+    {
+      "constraints_rank": 7,
+      "distinct_nonzero_test_rows": 19,
+      "n": 3,
+      "nonaffine_doubled_defect_max": 48,
+      "product_checks": 162,
+      "solution_dimension": 2
+    },
+    {
+      "constraints_rank": 14,
+      "distinct_nonzero_test_rows": 62,
+      "n": 4,
+      "nonaffine_doubled_defect_max": 432,
+      "product_checks": 512,
+      "solution_dimension": 2
+    },
+    {
+      "constraints_rank": 23,
+      "distinct_nonzero_test_rows": 148,
+      "n": 5,
+      "nonaffine_doubled_defect_max": 1920,
+      "product_checks": 1250,
+      "solution_dimension": 2
+    },
+    {
+      "constraints_rank": 34,
+      "distinct_nonzero_test_rows": 280,
+      "n": 6,
+      "nonaffine_doubled_defect_max": 6480,
+      "product_checks": 2592,
+      "solution_dimension": 2
+    },
+    {
+      "constraints_rank": 47,
+      "distinct_nonzero_test_rows": 479,
+      "n": 7,
+      "nonaffine_doubled_defect_max": 18480,
+      "product_checks": 4802,
+      "solution_dimension": 2
+    }
+  ],
+  "toeplitz_boundary_controls": {
+    "bandwidth": 2,
+    "cases": [
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "17/2",
+          "unnormalized_defect_times4": 816
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "17/4",
+          "unnormalized_defect_times4": 816
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "17/8",
+          "unnormalized_defect_times4": 816
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 10,
+          "normalized_defect": "4/3",
+          "unnormalized_defect_times4": 128
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 10,
+          "normalized_defect": "2/3",
+          "unnormalized_defect_times4": 128
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 10,
+          "normalized_defect": "1/3",
+          "unnormalized_defect_times4": 128
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "19/2",
+          "unnormalized_defect_times4": 912
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "19/4",
+          "unnormalized_defect_times4": 912
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "19/8",
+          "unnormalized_defect_times4": 912
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "157/12",
+          "unnormalized_defect_times4": 1256
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "157/24",
+          "unnormalized_defect_times4": 1256
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "157/48",
+          "unnormalized_defect_times4": 1256
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "-11/4",
+          "unnormalized_defect_times4": -264
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "-11/8",
+          "unnormalized_defect_times4": -264
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "-11/16",
+          "unnormalized_defect_times4": -264
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "-46/3",
+          "unnormalized_defect_times4": -1472
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "-23/3",
+          "unnormalized_defect_times4": -1472
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "-23/6",
+          "unnormalized_defect_times4": -1472
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "15/2",
+          "unnormalized_defect_times4": 720
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "15/4",
+          "unnormalized_defect_times4": 720
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "15/8",
+          "unnormalized_defect_times4": 720
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "-25/12",
+          "unnormalized_defect_times4": -200
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "-25/24",
+          "unnormalized_defect_times4": -200
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "-25/48",
+          "unnormalized_defect_times4": -200
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "-11/6",
+          "unnormalized_defect_times4": -176
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "-11/12",
+          "unnormalized_defect_times4": -176
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "-11/24",
+          "unnormalized_defect_times4": -176
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "40/3",
+          "unnormalized_defect_times4": 1280
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "20/3",
+          "unnormalized_defect_times4": 1280
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "10/3",
+          "unnormalized_defect_times4": 1280
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "-95/12",
+          "unnormalized_defect_times4": -760
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "-95/24",
+          "unnormalized_defect_times4": -760
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "-95/48",
+          "unnormalized_defect_times4": -760
+        }
+      ],
+      [
+        {
+          "n": 24,
+          "nonzero_rows": 12,
+          "normalized_defect": "35/12",
+          "unnormalized_defect_times4": 280
+        },
+        {
+          "n": 48,
+          "nonzero_rows": 12,
+          "normalized_defect": "35/24",
+          "unnormalized_defect_times4": 280
+        },
+        {
+          "n": 96,
+          "nonzero_rows": 12,
+          "normalized_defect": "35/48",
+          "unnormalized_defect_times4": 280
+        }
+      ]
+    ],
+    "finite_bracket_nonzero_cases": 12,
+    "first_case": [
+      {
+        "n": 24,
+        "nonzero_rows": 12,
+        "normalized_defect": "17/2",
+        "unnormalized_defect_times4": 816
+      },
+      {
+        "n": 48,
+        "nonzero_rows": 12,
+        "normalized_defect": "17/4",
+        "unnormalized_defect_times4": 816
+      },
+      {
+        "n": 96,
+        "nonzero_rows": 12,
+        "normalized_defect": "17/8",
+        "unnormalized_defect_times4": 816
+      }
+    ]
+  }
+}

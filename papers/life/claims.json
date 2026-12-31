@@ -11555,5 +11555,152 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13164_together.py",
   "kill": "more worlds with a clear gain"
+ },
+ {
+  "id": "L1652",
+  "claim": "All 70 four-torus normal lines lie in the five-dimensional mod-seven Heawood cycle-cut bicycle radical; graph critical group invariants are 7,7,7,7,21.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/winding.py",
+  "kill": "a nonradical normal"
+ },
+ {
+  "id": "L1653",
+  "claim": "The eight projected winding points form an explicit extended $[8,5,4]_7$ Reed--Solomon code; its 70 projective minimum words are the four-torus normals.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/winding.py",
+  "kill": "an inconsistent quotient or minimum word"
+ },
+ {
+  "id": "L1654",
+  "claim": "Harmonic cross-ratio halves give 42 saturated rank-seven sums; equianharmonic halves give 28 index-seven sums.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/winding.py",
+  "kill": "a discrepant half"
+ },
+ {
+  "id": "L1655",
+  "claim": "The native local neutral-shift ranks distinguish the two winding classes, and all 280 fifth-chart charge-breaking paths first occur at three electric shifts.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/winding.py",
+  "kill": "a shorter path or rank mismatch"
+ },
+ {
+  "id": "L1656",
+  "claim": "The 28 native optical contexts map to perfect matchings on eight tori, with a nonconstant fourth parity obstructing three bare relative arm operators.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/majorana.py",
+  "kill": "a failed matching or parity product"
+ },
+ {
+  "id": "L1657",
+  "claim": "Native 28 Majorana matching equations have rank 21 and 128 signed valuations; adding any one of the 77 nonnative matchings creates a parity contradiction.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/majorana.py",
+  "kill": "a compatible outside matching"
+ },
+ {
+  "id": "L1658",
+  "claim": "A supplied parity-controlled optical interface resolves all 28 contexts; a vector-spinor exchange comparator has bright rank eight, dark rank 56.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/majorana.py",
+  "kill": "an interface or rank mismatch"
+ },
+ {
+  "id": "L1659",
+  "claim": "Preserving logical direction after loss of a charged constituent does not preserve Wilson transport; charges two and three distinguish opposite-arm phase pi.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/photon.py",
+  "kill": "an identical charged Wilson power"
+ },
+ {
+  "id": "L1660",
+  "claim": "A supplied co-moving charge record restores the composite motion intertwiner for spatially coherent loss, with 27 finite loss replays.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/photon.py",
+  "kill": "nonzero intertwining defect"
+ },
+ {
+  "id": "L1661",
+  "claim": "Compact ladder propagation with affine protected internal directions yields charge-dependent reciprocal path amplitudes, electric response and conditional Wilson expectation.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/photon.py",
+  "kill": "failed coupled evolution or cutoff convergence"
+ },
+ {
+  "id": "L1662",
+  "claim": "Exact inner matrix derivatives and Gauss transformations do not ensure normal closure; a four by four opposite-sign fixture has zero constraints and bracket 10.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/gravity.py",
+  "kill": "a nonzero initial constraint or zero bracket"
+ },
+ {
+  "id": "L1663",
+  "claim": "A finite unitary periodic coordinate cannot be a nonzero-frequency exact eigenvector of an inner derivation; an open shift sacrifices rank-one unitarity.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/gravity.py",
+  "kill": "a contrary trace identity"
+ },
+ {
+  "id": "L1664",
+  "claim": "Periodic detuning permits a second-order wrong-path resonance; even concave annealed linear-tag energy cannot strictly favor zero defects.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/charge.py",
+  "kill": "a violated effective limit or concavity"
+ },
+ {
+  "id": "L1665",
+  "claim": "Identical positive binary-port pair energy gives a length-independent all-time quadratic leakage bound 0.029062 in the supplied prefix transport model.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/charge.py",
+  "kill": "violation of the energy bound"
+ },
+ {
+  "id": "L1666",
+  "claim": "A common positive-root clock generator induces a distance-independent conditional mixed phase for otherwise disconnected energy bits, with exact concurrence and trace-distance formulas.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/clock.py",
+  "kill": "failure of the conditional phase identity"
+ },
+ {
+  "id": "L1667",
+  "claim": "The calibrated square-root energy has nonzero alternating connected coefficients and an extensive remote energy can retain conditional clock response at large reservoir size.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/clock.py",
+  "kill": "a contrary finite difference or limit"
+ },
+ {
+  "id": "L1668",
+  "claim": "The maximum exactly clock-duration-robust code dimension equals the largest energy degeneracy, a central Pascal or multinomial coefficient for identical equal-gap cells.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/clock.py",
+  "kill": "a larger exact KL code"
+ },
+ {
+  "id": "L1669",
+  "claim": "In a planar single-price full glue comparator the determinant Wilson transfer crosses the two fundamentals near 1.34345 and 2.61450, with finite-coupling area law.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/glue.py",
+  "kill": "a quadrature or character-expansion failure"
+ },
+ {
+  "id": "L1670",
+  "claim": "The same group density defines a random-unitary channel with fixed block label, distinct within-block entanglement-breaking crossings and a joint NPT Choi state for positive coupling.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/glue.py",
+  "kill": "a contrary Choi spectrum"
+ },
+ {
+  "id": "L1671",
+  "claim": "One retained continuous central winding variable restores exact unitary periodic differentiation and the scalar Laurent normal bracket; finite winding samples do not.",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/gravity.py",
+  "kill": "a failed winding differential identity"
+ },
+ {
+  "id": "L1672",
+  "claim": "With elementary species-blind gauge hops and pair attraction, coherent charged replacement preserves affine logical direction even through split virtual histories; two-site transfer has geometrical order N.",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/torus_code_and_local_clocks_20261231/photon_binding.py",
+  "kill": "failed split-history intertwiner"
  }
 ]

@@ -1,0 +1,113 @@
+{
+  "bound_ladder_control": [
+    {
+      "N": 2,
+      "h": 0.08,
+      "gap": 0.024976189936267712,
+      "expected_coefficient": 4.0,
+      "ratio": 0.9756324193854574
+    },
+    {
+      "N": 2,
+      "h": 0.04,
+      "gap": 0.006359556046886317,
+      "expected_coefficient": 4.0,
+      "ratio": 0.9936806323259869
+    },
+    {
+      "N": 2,
+      "h": 0.02,
+      "gap": 0.0015974481593783452,
+      "expected_coefficient": 4.0,
+      "ratio": 0.9984050996114657
+    },
+    {
+      "N": 3,
+      "h": 0.08,
+      "gap": 0.001523660863744336,
+      "expected_coefficient": 3.0,
+      "ratio": 0.9919667081668853
+    },
+    {
+      "N": 3,
+      "h": 0.04,
+      "gap": 0.00019161557764668657,
+      "expected_coefficient": 3.0,
+      "ratio": 0.9979978002431591
+    },
+    {
+      "N": 3,
+      "h": 0.02,
+      "gap": 2.3987996654817323e-05,
+      "expected_coefficient": 3.0,
+      "ratio": 0.9994998606173883
+    },
+    {
+      "N": 4,
+      "h": 0.08,
+      "gap": 5.438034083926624e-05,
+      "expected_coefficient": 1.3333333333333333,
+      "ratio": 0.9957337800158613
+    },
+    {
+      "N": 4,
+      "h": 0.04,
+      "gap": 3.409692549638521e-06,
+      "expected_coefficient": 1.3333333333333333,
+      "ratio": 0.9989333641519105
+    },
+    {
+      "N": 4,
+      "h": 0.02,
+      "gap": 2.1327644450508387e-07,
+      "expected_coefficient": 1.3333333333333333,
+      "ratio": 0.9997333336175807
+    },
+    {
+      "N": 5,
+      "h": 0.08,
+      "gap": 1.3615125773469572e-06,
+      "expected_coefficient": 0.4166666666666667,
+      "ratio": 0.9972015947365407
+    },
+    {
+      "N": 5,
+      "h": 0.04,
+      "gap": 4.263680253302482e-08,
+      "expected_coefficient": 0.4166666666666667,
+      "ratio": 0.999300059367769
+    },
+    {
+      "N": 5,
+      "h": 0.02,
+      "gap": 1.3330989645510272e-09,
+      "expected_coefficient": 0.4166666666666667,
+      "ratio": 0.9998242234132702
+    }
+  ],
+  "quantum_triangle": {
+    "M": 7,
+    "J": 2.0,
+    "t": 0.65,
+    "physical_dims": [
+      34020,
+      14580
+    ],
+    "car_hop_checks": 19440,
+    "permutation_checks": 6,
+    "physical_no_loss_residual": 1.2807957655891317e-14,
+    "loss_checks": 27,
+    "loss_intertwining_residual": 5.150050608132564e-14,
+    "loss_norm_residual": 7.327471962526033e-15,
+    "worst_decoded_fidelity": 0.9999999999999991,
+    "max_split_probability_at_loss": 0.46636727250648136,
+    "final_bound_position_probabilities": [
+      0.6817010123988099,
+      0.09404951948503938,
+      0.08488445773703561
+    ],
+    "final_split_probability": 0.13936501037911508,
+    "neutral_wilson": 0.8051805843459447,
+    "conditional_bound_target_wilson": 0.8263744772238723
+  }
+}

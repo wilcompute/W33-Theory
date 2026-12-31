@@ -1,0 +1,290 @@
+\section{Torus winding codes, optical parity and local clocks}
+\label{sec:toruscode}
+The tetrahedron--Fano--toroidal correspondence now has an arithmetic
+and operational extension. We also test the single-price gauge model
+and the common volume clock of the preceding sections. These are seven
+separate finite models or algebraic calculations, not a claim of a
+derived physical theory; their code and certificates are in the
+\texttt{torus\_code\_and\_local\_clocks} replay directory (31 December 2026).
+
+\subsection{An extended Reed--Solomon code from actual torus windings}
+The Heawood graph has an integral cycle basis $C$ with eight columns.
+For its cycle Gram matrix $G=C^{\mathsf T}C$, the Smith invariants are
+$(1,1,1,7,7,7,7,21)$. The determinant $3\cdot7^5$ is the number of
+spanning trees; the cut-flow discriminant (classical graph Jacobian)
+has these same nontrivial invariants. Every one of the seventy
+four-torus normal lines from the previous section lies in
+$\ker(G\bmod7)$, the five-dimensional cycle/cut bicycle space.
+In physical edge coordinates the vectors can also be written as gradients
+of Laplacian-null potentials modulo seven. \C{L1652}
+
+In the dual quotient $\mathbb F_7^8/\operatorname{im}G$ each two-dimensional
+flat winding plane projects to one projective point. All eight points
+are explicitly projectively equivalent to the rational normal quartic
+$(1,t,t^2,t^3,t^4)$ for $t\in\mathbb P^1(\mathbb F_7)$, in the
+order $0,1,\infty,2,6,4,3,5$ of the enumerated torus charts.
+Every subset of $k$ points spans $\min(k,5)$ dimensions. Thus evaluations
+of the five-dimensional dual space give the extended $[8,5,4]_7$
+Reed--Solomon code with exact weight enumerator
+\[
+1+420z^4+1008z^5+4032z^6+6432z^7+4914z^8.
+\]
+The 70 projective minimum words are the 70 four-torus normals.
+This identifies the prime in the earlier Smith census rather than
+merely observing its repetition. All 336 graph automorphisms act as exactly the 336 M\"obius transformations of the projective line. \C{L1653}
+
+For four distinct points of the projective line the harmonic cross-ratio
+orbit $\{2,4,6\}$ gives exactly the 42 saturated integer rank-seven
+halves; the equianharmonic orbit $\{3,5\}$ gives the 28 full-rank
+index-seven halves. This was checked in all 70 cases. The former
+normals have 16 nonzero physical edge entries and the latter 21.
+\C{L1654}
+
+This is not passive protection against unconstrained electric hopping.
+A single-link shift can break the index-seven label at first order.
+The ranks of charge-neutral local shift generators (single, adjacent
+unit pairs, arbitrary weighted adjacent pairs) are $(5,7,7)$ and
+$(0,6,7)$ for the two respective classes. In each of the 280 tests of
+a fifth chart outside a half, a charge-breaking winding appears at
+exactly three elementary electric shifts; not at one or two. Thus
+keeping this charge requires an actual dynamical restriction, not a
+numerical coincidence. \C{L1655}
+
+\subsection{Optical contexts meet Majorana parity}
+The earlier 28 three-path probes are now operator contexts. Each
+nonincident point--block pair gives a distinguished pair of tori and
+three hexagons from the three optical path pairs. Each hexagon belongs
+to exactly two torus charts; these four torus pairs are disjoint and
+exhaust all eight charts. The 28 resulting perfect matchings are distinct
+and each of the 28 torus-pair labels occurs in four contexts. In an
+eight-Majorana fixed-even-parity sector the four associated Hermitian
+bilinears $B_{ij}=i\gamma_i\gamma_j$ commute and their product is a fixed
+sign. Three relative optical arm transformations, however, multiply
+to the identity in a shared path frame. They cannot all be the three
+bare Majorana parities when their product is a nonconstant fourth
+parity. A context-fixed record or explicit controlled interface is
+needed. \C{L1656}
+
+The native signed matching equations have binary rank 21 and admit
+128 deterministic valuations. The full 105-matching family has the
+same coefficient rank but augmented rank 22. Adding \emph{any one}
+of the 77 nonnative matchings to the native family gives an inconsistent
+state-independent parity system. This is a concrete boundary between
+the toroidal observation contexts and the full quantum parity algebra,
+not merely a matching count. The executable verifier includes
+explicit witness subsets and signs. The 105 matchings split into 28 native, 14 vertex, 21 edge and 42 directed-edge orbits. The shortest contradiction uses eight contexts for the vertex orbit and ten for the other two. The three quartic labels in a native matching are precisely the rank-seven partitions of the three middle path edges. \C{L1657}
+
+Supplied coherent qutrit-path controlled parity operations yield exact
+readout for all 28 native contexts; two-path products also access
+quartic directions. A parity-preserving vector--spinor comparator uses
+the eight optical torus modes, eight Majorana couplings and an ancillary
+Majorana to preserve total parity. The $8\times8$ incoming space has
+an eight-dimensional bright part and a 56-dimensional dark part.
+The real-input transfer success is $1/8$ and arbitrary complex product
+input has upper bound $1/4$. Spin(8) triality maps the 24-root system,
+but cannot turn every vector operation into an identical spinor
+operation by a unitary in one fixed representation (the tested
+generator ranks differ). Thus an information interface needs an actual
+coupling, resource and readout; it is not an identity between a physical
+photon and a Majorana particle. \C{L1658}
+
+\subsection{A protected moving excitation must retain its gauge charge}
+The affine E8 loss code protects its internal logical direction when
+one fermion is erased. Its motion by a compact U(1) link is a different
+matter. For charge $Q$, an open path carries the Wilson factor $U^Q$.
+Loss of a unit charged constituent changes $Q=3$ to $Q=2$:
+$\|W^3-W^2\|=2$ in the unrestricted rotor representation. In a two-arm
+interferometer with phase $\pi$ the even charge transmits perfectly
+while the odd charge cancels. Recovering the internal logical state
+alone therefore cannot recover the full motion. \C{L1659}
+
+An explicit supplied co-moving charged record and CAR composite transfer
+restore the exact charge-preserving intertwiner after spatially
+coherent loss. In the compact ladder simulation the full sectors have
+60,984 and 26,136 states, 720 fermionic sign checks, and 27 loss-replay
+tests with residual below $8\cdot10^{-16}$. Site-resolved loss instead
+leaves a position record and fails correction of an arbitrary
+position superposition; the tested unrecorded position measurement
+has fidelity 0.371. \C{L1660}
+
+On a genuine 3-by-2 compact ladder the shortest-path coefficient is
+0.177335 for $Q=2$ and 0.131146 for $Q=3$, reproduced by short-time
+evolution to within $4\cdot10^{-5}$. Subsequent propagation creates
+internal--position--field correlations and changes the electric energy
+and conditional Wilson expectation. This is reciprocal dynamical
+transport, including curvature fluctuations, in a finite supplied
+model; neither a natural charged-record mechanism nor a 3D photon
+pole follows. \C{L1661}
+
+\paragraph{Replacing the collective spatial hop.}
+A further supplied model uses elementary one-fermion gauge hops and
+species-independent pair attraction $-J$ per colocated pair. With
+distinct species and an equal-charge, equal-mobility replacement
+record, the three-object spatial/field wavefunction factors from the
+affine logical code even through split virtual histories; spatially
+coherent loss simply relabels one slot of the symmetric spatial
+wavefunction. The compact triangle has full sectors 34,020 and
+14,580; 19,440 CAR hop checks and 27 loss-replay tests give residual
+$5.15\cdot10^{-14}$, decoded fidelity above $1-10^{-14}$ despite a
+split probability 0.466367 at loss. The two-site all-$N$ attraction
+model has leading transfer splitting
+$2N J(t/J)^N/(N-1)!$ (checked for $N=2,3,4,5$).
+This removes the engineered many-body \emph{spatial} hop, but the
+attraction and charge record, and high-body internal controls, are
+still supplied. \C{L1672}
+
+\subsection{A matrix geometry restores Leibniz but not normal closure}
+Changing the finite spatial algebra from commuting point values to full
+matrices allows an exact derivative $\delta=i[D,\cdot]$ and exact
+unitary Gauss transformations. This evades the pointwise Leibniz
+obstruction. But a four-dimensional matrix normal-constraint comparator
+with two opposite-sign fields has a configuration on the full
+$H=M=G=0$ surface at which the normal bracket is
+$2(c+d-a-b)$ for $D=\operatorname{diag}(a,b,c,d)$; for
+$(0,1,2,4)$ it is 10 even with positive lapse matrices.
+The supplied matrix product is not enough to close nonlinear gravity.
+\C{L1662}
+Furthermore, a finite unitary periodic coordinate $U$ and inner
+derivative obey
+$\|\delta U-ikU\|_{2,\rm normalized}\ge |k|$,
+by the trace of $U^\dagger\delta U$.
+An open unilateral shift can satisfy the exact derivative equation
+but loses a rank-one projector in its product. This cleanly separates
+a matrix Leibniz identity, Fourier locality and an exact nondegenerate
+periodic coordinate. \C{L1663}
+
+\paragraph{A winding repair.}
+There is an exact escape if the central winding angle is retained as a
+continuous variable rather than thrown away. With open shift $S$,
+$z=e^{i\theta}$, $D=\operatorname{diag}(0,\ldots,n-1)$, define
+\[
+ U(\theta)=S+z E_{0,n-1},\qquad
+ \delta=i[D,\cdot]+n\partial_\theta .
+\]
+Then $U^n=zI$, $U$ is unitary and $\delta U=iU$ exactly. The
+automorphism is $X(\theta)\mapsto e^{itD}X(\theta+nt)e^{-itD}$.
+On the commutative Laurent subalgebra in $U$, arbitrary scalar
+tangent lapses multiply a derivation into a derivation, and the
+scalar 1+1 normal bracket closes exactly with the integrated trace
+pairing. With a finite number of winding values this escape fails
+by the trace theorem on each block. The retained continuous
+central variable is supplied, not a derived finite quantum geometry.
+\C{L1671}
+
+\subsection{Collective protection: detuning versus a positive local price}
+Repeating a two-cell detuning protection law fails in a longer network:
+two successive wrong hops can have cancelling detunings. In the
+seven-state three-cell prefix model, the degenerate effective wrong
+path yields probability tending to $4/9$ at a time of order
+$\Delta/g^2$, even as $g$ tends to zero. Full evolution at $g=.005$
+gives 0.44458. Annealing an auxiliary orientation tag does not fix
+this generally: the minimum energy and free energy of a linearly
+defect-coupled auxiliary are concave in the defect; if conjugation
+makes the response even, the value at zero is a maximum, not a
+strict minimum. Quantum antiferromagnetic chains illustrate the
+negative relaxation energy. \C{L1664}
+
+A different supplied microscopic interaction repairs this comparator.
+For $2m$ binary ports the identical centered pair energy is
+\[
+ J\sum_{i<j}(n_i-1/2)(n_j-1/2)=\frac J2(N-m)^2-\frac{Jm}4.
+\]
+The same repulsion favors opposite occupancies on two ports, and
+penalizes oriented Gauss imbalance. A prefix-chain quantum transport
+model has a uniform all-time leakage bound from the conserved second
+moment of the Hamiltonian: at $g=.1$, wrong-to-right amplitude 0.35
+and unit penalty it is 0.029062, independent of length. Explicit
+simulations from 7 to 2047 states give maximal leakage approximately
+0.00122--0.00124 over the tested interval. This does not bound global
+fidelity at finite density; an energy argument only controls average
+defect density there. The port encoding and local repulsion remain
+supplied. \C{L1665}
+
+\subsection{The volume clock can entangle disconnected energy registers}
+Pass 13164 obtains a Newtonian comparator from a supplied conformal
+constraint with the size of space as clock. To test what the clock
+alone does, turn off direct interaction and consider the calibrated
+positive-root generator $f_M(E)=2\sqrt M(\sqrt{M+E}-\sqrt M)$.
+For two separated, otherwise uncoupled energy bits with gaps $A,B$,
+\[
+ \eta=f_M(A+B)-f_M(A)-f_M(B)<0 ,
+ \qquad
+ \frac{AB\sqrt M}{2(M+A+B)^{3/2}}\le|\eta|\le\frac{AB}{2M}.
+\]
+Removing the local phases leaves a controlled phase. The concurrence
+of an initial product of two plus states and the conditional receiver
+trace distance both equal $|\sin(T\eta/2)|$; the norm of the
+cross-commutator of a time-evolved Pauli X and the other X equals
+twice that value. The coefficient is independent of location. For
+$A=B=T=1,M=8$ it gives 0.026288. This is a conditional common-clock
+nonfactorization, not evidence of observable superluminal signalling.
+\C{L1666}
+
+Every order of the finite difference expansion of the square root
+is nonzero and alternating in sign. At fixed finite pair energy the
+coupling vanishes as the clock reservoir grows, but a remote
+extensive register with energy $n/2$ and clock mass $M=\mu n$ leaves
+$\eta\to(1+1/(2\mu))^{-1/2}-1$ for a unit receiver gap.
+At $\mu=1$ the ideal conditional trace distance tends to 0.091623.
+A static quadratic-clock constraint can instead be written with
+additive-energy conjugate time by a canonical change. The two
+different clock readouts were implemented in a finite history state;
+only the nonlinear readout gives conditional entanglement, and their
+unconditioned matter marginals agree. Local operational access and
+time-dependent metric constraints must be derived, not assumed.
+\C{L1667}
+
+Uncertain duration of that same strictly monotonic energy update is
+exactly correctable precisely when the total-energy spectral
+projectors satisfy the Knill--Laflamme conditions. The maximum code
+dimension is the largest energy degeneracy. Identical equally-spaced
+$q$-level cells therefore have exact capacity equal to the central
+coefficient of $(1+x+\cdots+x^{q-1})^n$: for 40 qubits the dimension
+is 137846528820, and for 40 qutrits 934837217271732457.
+The capacity deficit is $\frac12\log_2 n+O(1)$ bits. This recovers
+Pascal (and its trinomial analogue) from perfect clock-noise correction,
+but correcting arbitrary duration of an evolution eliminates that
+same evolution as a decoded logical gate. \C{L1668}
+
+\subsection{One gauge price, different quantum information thresholds}
+We independently examine the preceding single-price full glue in the
+exactly soluble planar pure $1+1$ dimensional comparator. Parametrize
+$S(U(3)\times U(2))$ by $(A,B)=(z^{-2}U,z^3V)$, with
+$U\in SU(3)$, $V\in SU(2)$ and $|z|=1$. The positive Wilson density
+$w\propto\exp(\beta\operatorname{ReTr}(A+B))$ gives central
+convolution eigenvalues $\lambda_r=\mathbb E_w[\chi_r/d_r]$.
+On a simply connected planar lattice every tested nontrivial
+representation has $0<\lambda_r<1$ at finite positive coupling
+and its rectangular Wilson loop is $\lambda_r^{\rm area}$.
+No four-dimensional confinement or photon assertion follows.
+The strong coupling coefficients of the fundamental A, fundamental B
+and determinant B are respectively $\beta/6$, $\beta/4$ and
+$\beta^2/8$ to leading order. The determinant crosses the two
+fundamental transfer eigenvalues numerically at 1.34345 and 2.61450
+in the tested brackets. The large-coupling trace-metric Casimirs
+are $14/5,9/5,6/5$, respectively, and the numerical Weyl integration
+recovers these limits. \C{L1669}
+
+On the centered tetrahedral space $\mathbb C^3\oplus\mathbb C^2$
+the same weight defines a random-unitary information channel.
+Its block label is exactly retained at every coupling.
+If $a,b$ are the two adjoint convolution eigenvalues, the separate
+depolarizing blocks are entanglement breaking at $a\le1/4$ and
+$b\le1/3$. Numerical crossing parameters 2.76025 and 2.30467
+differ from the Wilson crossings. The full channel, though, has
+cross-block Choi partial-transpose eigenvalues $\pm c/5$ with
+multiplicity six, where $c=\lambda_{A\otimes B^*}>0$ at every
+positive coupling. Thus the joint channel is NPT even when both
+blocks separately break entanglement. All fourteen Choi matrices
+were explicitly reconstructed. A conserved label, quantum
+entanglement preservation and Wilson tension are distinct tests;
+none alone derives the others or physical quantum capacity.
+\C{L1670}
+
+\paragraph{Status.}
+The project-specific arithmetic torus code and optical context parity
+identities are exact. The gauge, gravity, clock and protected transport
+comparators expose additional necessary conditions for a common
+microscopic exchange law. The 3D dynamical Coulomb phase, physical
+relational locality, nonlinear gravitational constraint algebra,
+chiral matter and measured physical constants are not yet obtained.

@@ -1,0 +1,108 @@
+{
+  "annealed_quantum_tags": [
+    {
+      "AF_neighbor": -0.9783109311868085,
+      "conjugacy": 8.881784197001252e-16,
+      "defect_shift": -0.033714418290085924,
+      "n": 4
+    },
+    {
+      "AF_neighbor": -0.9837865212821862,
+      "conjugacy": 7.105427357601002e-15,
+      "defect_shift": -0.036269971768073006,
+      "n": 6
+    },
+    {
+      "AF_neighbor": -0.9855807216443516,
+      "conjugacy": 3.552713678800501e-15,
+      "defect_shift": -0.036387204461808764,
+      "n": 8
+    },
+    {
+      "AF_neighbor": -0.9865476241174448,
+      "conjugacy": 1.0658141036401503e-14,
+      "defect_shift": -0.03639192180463979,
+      "n": 10
+    }
+  ],
+  "microscopic_port_identity_checks": 5456,
+  "positive_port_transport": [
+    {
+      "all_time_bound_energy": 0.11750000000000001,
+      "all_time_bound_second_moment": 0.02906140180899504,
+      "max_correct_end_probability": 0.9995208488553966,
+      "max_norm_error": 3.921307722976053e-13,
+      "n": 3,
+      "observed_max_leakage": 0.0012368959576084559,
+      "states": 7
+    },
+    {
+      "all_time_bound_energy": 0.11750000000000001,
+      "all_time_bound_second_moment": 0.02906140180899504,
+      "max_correct_end_probability": 0.9417695509224183,
+      "max_norm_error": 1.538325022920617e-12,
+      "n": 5,
+      "observed_max_leakage": 0.0012196903920342766,
+      "states": 31
+    },
+    {
+      "all_time_bound_energy": 0.11750000000000001,
+      "all_time_bound_second_moment": 0.02906140180899504,
+      "max_correct_end_probability": 0.8816459109739615,
+      "max_norm_error": 5.023759186428833e-12,
+      "n": 7,
+      "observed_max_leakage": 0.0012196903920620355,
+      "states": 127
+    },
+    {
+      "all_time_bound_energy": 0.11750000000000001,
+      "all_time_bound_second_moment": 0.02906140180899504,
+      "max_correct_end_probability": 0.8275907085680713,
+      "max_norm_error": 1.5643042416968456e-12,
+      "n": 9,
+      "observed_max_leakage": 0.0012196903920620487,
+      "states": 511
+    },
+    {
+      "all_time_bound_energy": 0.11750000000000001,
+      "all_time_bound_second_moment": 0.02906140180899504,
+      "max_correct_end_probability": 0.7808317197600992,
+      "max_norm_error": 1.2636558466283532e-12,
+      "n": 11,
+      "observed_max_leakage": 0.001219690392061947,
+      "states": 2047
+    }
+  ],
+  "resonant_7_state": [
+    {
+      "at_tstar": 0.44243164011655983,
+      "g": 0.1,
+      "peak_WW": 0.4478500365815601,
+      "tstar": 1709.7102876679148
+    },
+    {
+      "at_tstar": 0.44487749548882183,
+      "g": 0.05,
+      "peak_WW": 0.44595042975743454,
+      "tstar": 6838.841150671659
+    },
+    {
+      "at_tstar": 0.4439974706613192,
+      "g": 0.02,
+      "peak_WW": 0.4449762965623822,
+      "tstar": 42742.75719169788
+    },
+    {
+      "at_tstar": 0.44469842366428963,
+      "g": 0.01,
+      "peak_WW": 0.4447195566595685,
+      "tstar": 170971.0287667915
+    },
+    {
+      "at_tstar": 0.4445508553833353,
+      "g": 0.005,
+      "peak_WW": 0.444580313177528,
+      "tstar": 683884.115067166
+    }
+  ]
+}
