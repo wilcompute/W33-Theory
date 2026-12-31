@@ -18,6 +18,7 @@ from toe_pass13158_rules import Put, top
 
 CHOOSE = os.environ.get("CHOOSE", "calm")  # calm: the birth that disturbs least; slow: the one whose fastest wave is slowest
 TRIES = int(os.environ.get("TRIES", 5))
+ORDER = os.environ.get("ORDER", "late")  # late: most overdue family first; ages: most even ages first
 THICK = float(os.environ.get("THICK", 0.02))
 PASS = 13158
 STEPS = int(os.environ.get("STEPS", 40))
@@ -407,6 +408,8 @@ def small(N0, seed, tmax, limit, lag=0.1, pick=8, hold=0.7, big=0.02):
             flat = [q for q in sorted(late, key=late.get, reverse=True) if late[q] > lag]
             if not flat:
                 break
+            if ORDER == "ages":  # families of like age first (13164)
+                flat.sort(key=lambda q: np.ptp([f.t[u] for u in q]))
             best = None
             for k in range(TRIES * pick):
                 if k >= pick and best is not None:
