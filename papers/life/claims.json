@@ -13658,7 +13658,7 @@
  },
  {
   "id": "L1952",
-  "claim": "If each pair of n places has one mirror and mirrors of pairs without a common place have product plus or minus one, those with one product zero, then four places build SU(3)xSU(3)xSU(3), five build E6 and six or more build no compact group for any choice of signs; five sits exactly on the border",
+  "claim": "If each pair of n places has one mirror and mirrors of pairs without a common place have product plus or minus one, those with one product zero, then four places build SU(3)xSU(3)xSU(3), five build E6 and six or more build no compact group for any choice of the signs plus and minus; five sits exactly on the border",
   "status": "theorem",
   "evidence": "analysis/toe_pass13170_signs.py",
   "kill": "a choice of signs for six places without a direction of negative length"
@@ -13830,5 +13830,61 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/complex_completion_autonomy_20261231/nativegauge.py",
   "kill": "a Gauss or observable mismatch"
+ },
+ {
+  "id": "L1977",
+  "claim": "If the energy is the square of a sum of exchanges, one for each pair of places, then for all strengths no energy joins exchanges without a common place exactly when these disturb each other; with all places alike and some motion left, only the far-pair rule remains; three fermions per exchange realise it",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13171_square.py",
+  "kill": "a local square with motion in which far exchanges commute"
+ },
+ {
+  "id": "L1978",
+  "claim": "Places with charges a and exchanges with minus the sum of their ends leave n-5 times the sum of cubes, the lowest number of the mirror table is 5-n, and two exchanges and one place fill all places only for n=5; with a split 3+2 the fifteen charges are those of one family",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13171_square.py",
+  "kill": "another number of places that passes all three tests"
+ },
+ {
+  "id": "L1979",
+  "claim": "With complex phases six and seven places both build a finite set of 126 mirrors; it contains a triple with a product that is not real, so it belongs to no continuous group; five is the last number of places that builds a force",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13171_seven.py",
+  "kill": "a continuous group from six places"
+ },
+ {
+  "id": "L1980",
+  "claim": "The brick of n places and their exchanges has 6, 36 and 420 states of energy zero for n=2,3,4 as the self-conjugate shapes demand, and 9800 of 32768 for n=5 by the formula; no three families are among them",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13171_family.py",
+  "kill": "a different count for five places"
+ },
+ {
+  "id": "L1981",
+  "claim": "The four-state tetrahedral spinor of L1949 cannot carry colour if any turn of the tetrahedron is kept: for all 29 nontrivial groups of turns the commutant is too small for a set of three",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13171_spinor.py",
+  "kill": "a kept turn that commutes with colour"
+ },
+ {
+  "id": "L1982",
+  "claim": "With partners for all particles at one common mass the three forces meet at colour strength 0.118 for a mass near 2900 GeV, and 1600 to 5400 for 0.120 to 0.116; the mass is fitted, not predicted",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13171_strength.py",
+  "kill": "partners excluded far above this range or an error of the running"
+ },
+ {
+  "id": "L1983",
+  "claim": "If only pairs of exchanges with a common place act, the parent law wins 79 instead of 53 per cent of the 4+1 trees at the middle price and 42 instead of 9 at the gentle price",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13171_steep.py",
+  "kill": "trees where pairs do worse"
+ },
+ {
+  "id": "L1984",
+  "claim": "At one sharpness link fields with 2 to 5 values are frozen while those with 6, 12 and 24 values carry long transverse waves of undiminished strength on grids of up to 10 places; a disordered control does not",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13171_onefield.py",
+  "kill": "larger grids where the long waves of 6 or 12 values die out"
  }
 ]

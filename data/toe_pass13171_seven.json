@@ -1,0 +1,69 @@
+{
+ "rows": [
+  {
+   "places": 3,
+   "exchanges": 3,
+   "dimension": 3,
+   "mirrors": 3,
+   "angles": {
+    "2.0": 1,
+    "0.0": 2
+   },
+   "largest_imaginary_triangle": 0.0,
+   "force_possible": true
+  },
+  {
+   "places": 4,
+   "exchanges": 6,
+   "dimension": 6,
+   "mirrors": 9,
+   "angles": {
+    "2.0": 1,
+    "0.0": 6,
+    "1.0": 2
+   },
+   "largest_imaginary_triangle": 2.863140649720392e-16,
+   "force_possible": true
+  },
+  {
+   "places": 5,
+   "exchanges": 10,
+   "dimension": 6,
+   "mirrors": 36,
+   "angles": {
+    "2.0": 1,
+    "0.0": 15,
+    "1.0": 20
+   },
+   "largest_imaginary_triangle": 3.6591316682080963e-16,
+   "force_possible": true
+  },
+  {
+   "places": 6,
+   "exchanges": 15,
+   "dimension": 6,
+   "mirrors": 126,
+   "angles": {
+    "2.0": 1,
+    "0.0": 45,
+    "1.0": 80
+   },
+   "largest_imaginary_triangle": 0.8660254037844392,
+   "force_possible": false
+  },
+  {
+   "places": 7,
+   "exchanges": 21,
+   "dimension": 6,
+   "mirrors": 126,
+   "angles": {
+    "2.0": 1,
+    "0.0": 45,
+    "1.0": 80
+   },
+   "largest_imaginary_triangle": 0.8660254037844392,
+   "force_possible": false
+  }
+ ],
+ "projector": 3.5528070882289765e-15
+}

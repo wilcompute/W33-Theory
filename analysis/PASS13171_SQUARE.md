@@ -1,0 +1,5 @@
+# Pass 13171 (Claude track)
+
+Far-pair rule derived: H=Q^2 with Q a sum of one involution per pair of places is local for all couplings iff far pairs anticommute, and alive only if near pairs do not (three fermions per exchange realise it). Places + pairs = 5bar+10: anomaly n-5, lowest mirror eigenvalue 5-n, 10 10 5 mass term only for n=5. CORRECTS 13170: with complex phases (other track L1957-L1959) tables exist to n=7; n=6 and 7 both generate the 126 reflections of the Mitchell group G34, no continuous group, so five is the last n that gives a force. Zero-energy states 6, 36, 420, (9800); no three families. NEGATIVE: tetrahedral spinor L1949 cannot carry colour. H=Q^2 with superpartners at one mass: couplings meet for M near 2.9 TeV (fit). Pairs steepen the price of long ways. One Z_N link rule at one sharpness: N 2 to 5 frozen, N 6, 12, 24 long transverse waves on L=8, 10.
+
+Builds on Pass 13170 and on L1949, L1957-L1959 of the other track. Scripts: toe_pass13171_{square,family,seven,spinor,strength,steep,onefield}.py; data/toe_pass13171_*.json; tests/test_toe_pass13171.py.

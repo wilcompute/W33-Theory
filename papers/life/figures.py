@@ -275,3 +275,11 @@ t = np.linspace(0, 14.2, 50); L = lambda a, b: a - b * t * np.log(10) / 2 / np.p
 for y, c, l, ls in (((5 * a1 - a2) / 4, "0.4", "third force", "-"), (a2, B, "weak force", "-"), (a3, A, "colour", "-")): ax[2].plot(t + 1.96, y, ls, color=c, lw=1.8, label=l)
 ax[2].set_xlabel("energy, log$_{10}$ (GeV)"); ax[2].set_ylabel("1 / strength"); ax[2].legend(frameon=False, fontsize=8)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_five.pdf")); f.savefig(os.path.join(H, "fig_five.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); O = lambda n: json.load(open(os.path.join(H, "..", "..", "data", "toe_pass13171_" + n + ".json")))
+R = O("square")["five"]; x = [r["places"] for r in R]
+ax[0].plot(x, [r["lowest_of_mirrors"] for r in R], "o-", color=A, label="lowest number of mirrors"); ax[0].plot(x, [r["anomaly_places_plus_pairs"] for r in R], "s-", color=B, label="cubes left over"); ax[0].axhline(0, color="0.4", ls="--", lw=1); ax[0].set_xlabel("places"); ax[0].legend(frameon=False, fontsize=8, loc="upper center"); ax[0].set_ylim(-3.3, 5.2)
+R = [r for r in O("strength")["rows"] if r["kind"] == "partners"]; ax[1].plot([r["log10_MS"] for r in R], [r["colour"] for r in R], "o-", color=A); ax[1].axhspan(.116, .120, color=B, alpha=.3, lw=0); ax[1].text(6.2, .1225, "measured", fontsize=9); ax[1].set_xlabel("mass of the partners, log$_{10}$ (GeV)"); ax[1].set_ylabel("colour strength needed")
+for N, b, c, m, l in ((4, 1.2, "0.6", "^", "4 values"), (5, 1.2, "0.25", "v", "5 values"), (6, 1.2, B, "s", "6 values"), (12, 1.2, A, "o", "12 values"), (12, .8, A, "x", "12, disordered")):
+    r = O(f"onefield_quantum_{N}_{b:g}_8_1"); ax[2].errorbar(range(1, 5), r["difference"], r["difference_err"], fmt=m + ("--" if b < 1 else "-"), color=c, ms=5, lw=1.4, label=l)
+ax[2].set_xlabel("waves around the grid"); ax[2].set_ylabel("across minus along"); ax[2].set_ylim(-.03, 1.02); ax[2].set_xticks(range(1, 5)); ax[2].legend(frameon=False, fontsize=7.5, ncol=2, loc="upper center")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_square.pdf")); f.savefig(os.path.join(H, "fig_square.png"), dpi=110)

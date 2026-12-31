@@ -1359,7 +1359,7 @@
  },
  {
   "id": "I127",
-  "claim": "One mirror for each pair of n places, with far pairs disturbing each other, gives SU(3)xSU(3)xSU(3) for four places, E6 for five and no compact group for six or more",
+  "claim": "One mirror for each pair of n places, with far pairs disturbing each other, gives SU(3)xSU(3)xSU(3) for four places, E6 for five and no compact group for six or more with real signs",
   "status": "theorem",
   "evidence": "analysis/toe_pass13170_signs.py",
   "kill": "a choice of signs for six places without a direction of negative length"
@@ -1377,5 +1377,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13170_pieces.py",
   "kill": "a field with two witnesses that is ordered and not frozen"
+ },
+ {
+  "id": "I130",
+  "claim": "If energy is the square of a sum of exchanges and far exchanges share no energy, far exchanges must anticommute; this is the rule that gives E6 for five places",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13171_square.py",
+  "kill": "a local square with motion in which far exchanges commute"
+ },
+ {
+  "id": "I131",
+  "claim": "Places and exchanges of five places carry the charges of one family, and five is the only number free of anomalies; six and seven places build 126 complex mirrors and no continuous group",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13171_seven.py",
+  "kill": "a continuous group from six places"
+ },
+ {
+  "id": "I132",
+  "claim": "One link rule at one sharpness freezes fields with 2 to 5 values and lets fields with 6, 12 and 24 values carry light on the grids tried",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13171_onefield.py",
+  "kill": "larger grids where the long waves die out"
  }
 ]
