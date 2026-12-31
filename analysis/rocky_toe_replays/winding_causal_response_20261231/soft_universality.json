@@ -1,0 +1,121 @@
+{
+  "controls": [
+    {
+      "name": "W33 point",
+      "n": 40,
+      "edges": 240,
+      "rank": 39,
+      "gap": 9.999999999999984,
+      "ward_identity_error": 2.2737367544323206e-13,
+      "max_bound_ratio": 0.883621721730678,
+      "extremal_ratio": 0.9999999999999984,
+      "spectrum": {
+        "-0.0": 1,
+        "10.0": 24,
+        "16.0": 15
+      }
+    },
+    {
+      "name": "W33 Levi",
+      "n": 80,
+      "edges": 160,
+      "rank": 79,
+      "gap": 1.5505102572168152,
+      "ward_identity_error": 1.1368683772161603e-13,
+      "max_bound_ratio": 0.45415598462557233,
+      "extremal_ratio": 0.9999999999999956,
+      "spectrum": {
+        "-0.0": 1,
+        "1.55051026": 24,
+        "4.0": 30,
+        "6.44948974": 24,
+        "8.0": 1
+      }
+    },
+    {
+      "name": "two K4 bridge 0.0",
+      "n": 8,
+      "edges": 13,
+      "rank": 6,
+      "gap": 3.9999999999999982,
+      "ward_identity_error": 1.4210854715202004e-14,
+      "max_bound_ratio": 0.9999999999999999,
+      "extremal_ratio": 0.9999999999999997,
+      "spectrum": {
+        "0.0": 2,
+        "4.0": 6
+      },
+      "sector_split_ward_sq": 0.0
+    },
+    {
+      "name": "two K4 bridge 0.0001",
+      "n": 8,
+      "edges": 13,
+      "rank": 7,
+      "gap": 4.9998125047220596e-05,
+      "ward_identity_error": 2.842170943040401e-14,
+      "max_bound_ratio": 4.534523403963393e-05,
+      "extremal_ratio": 1.0000000000069178,
+      "spectrum": {
+        "0.0": 1,
+        "5e-05": 1,
+        "4.0": 5,
+        "4.00015": 1
+      },
+      "sector_split_ward_sq": 0.0004
+    },
+    {
+      "name": "two K4 bridge 0.01",
+      "n": 8,
+      "edges": 13,
+      "rank": 7,
+      "gap": 0.004981296845339607,
+      "ward_identity_error": 1.4210854715202004e-14,
+      "max_bound_ratio": 0.0042245159659970765,
+      "extremal_ratio": 1.0000000000001918,
+      "spectrum": {
+        "0.0": 1,
+        "0.0049813": 1,
+        "4.0": 5,
+        "4.0150187": 1
+      },
+      "sector_split_ward_sq": 0.04
+    },
+    {
+      "name": "two K4 bridge 0.1",
+      "n": 8,
+      "edges": 13,
+      "rank": 7,
+      "gap": 0.04817154713168088,
+      "ward_identity_error": 1.4210854715202004e-14,
+      "max_bound_ratio": 0.042703447145990454,
+      "extremal_ratio": 0.9999999999999997,
+      "spectrum": {
+        "0.0": 1,
+        "0.04817155": 1,
+        "4.0": 5,
+        "4.15182845": 1
+      },
+      "sector_split_ward_sq": 0.4
+    },
+    {
+      "name": "two K4 bridge 1.0",
+      "n": 8,
+      "edges": 13,
+      "rank": 7,
+      "gap": 0.3542486889354107,
+      "ward_identity_error": 1.4210854715202004e-14,
+      "max_bound_ratio": 0.28099321020986473,
+      "extremal_ratio": 1.0000000000000036,
+      "spectrum": {
+        "0.0": 1,
+        "0.35424869": 1,
+        "4.0": 5,
+        "5.64575131": 1
+      },
+      "sector_split_ward_sq": 4.0
+    }
+  ],
+  "random_coupling_vectors": 420,
+  "conditional_soft_Ward": true
+}

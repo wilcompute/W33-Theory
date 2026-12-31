@@ -1,0 +1,91 @@
+{
+  "path_edges": 4,
+  "clock_dimension": 25,
+  "scalar_gauge_exact": true,
+  "environment_gauge_endpoint_residuals": [
+    3.301800496804865e-23,
+    1.2686280267157888e-19,
+    1.444228920946768e-17
+  ],
+  "second_order_transfer_time_formula": "pi Delta/(4J0\u00b2)",
+  "aligned_clock_samples": [
+    {
+      "delta": 12,
+      "T": 9.42477796076938,
+      "arrival_probability": 0.9522739475585125,
+      "max_sampled_leakage_norm": 0.5950753978778273,
+      "analytic_leakage_bound": 1,
+      "max_accepted_jump_norm": 0.3142833278831248,
+      "analytic_accepted_jump_bound": 1,
+      "max_diagonal_fault_nonscalar_residual": 0.0
+    },
+    {
+      "delta": 24,
+      "T": 18.84955592153876,
+      "arrival_probability": 0.9913040505147404,
+      "max_sampled_leakage_norm": 0.3072353146931985,
+      "analytic_leakage_bound": 0.5748704131771633,
+      "max_accepted_jump_norm": 0.17220922138305347,
+      "analytic_accepted_jump_bound": 1,
+      "max_diagonal_fault_nonscalar_residual": 0.0
+    },
+    {
+      "delta": 48,
+      "T": 37.69911184307752,
+      "arrival_probability": 0.9975863785887276,
+      "max_sampled_leakage_norm": 0.1581634803323441,
+      "analytic_leakage_bound": 0.24847152599790398,
+      "max_accepted_jump_norm": 0.0907666610970614,
+      "analytic_accepted_jump_bound": 0.558681151227535,
+      "max_diagonal_fault_nonscalar_residual": 0.0
+    },
+    {
+      "delta": 96,
+      "T": 75.39822368615503,
+      "arrival_probability": 0.9992037886479384,
+      "max_sampled_leakage_norm": 0.07906994333724823,
+      "analytic_leakage_bound": 0.1163650622163499,
+      "max_accepted_jump_norm": 0.04628461818988146,
+      "analytic_accepted_jump_bound": 0.24627095213731479,
+      "max_diagonal_fault_nonscalar_residual": 0.0
+    },
+    {
+      "delta": 192,
+      "T": 150.79644737231007,
+      "arrival_probability": 0.9997850417975395,
+      "max_sampled_leakage_norm": 0.04013000948111915,
+      "analytic_leakage_bound": 0.05639790817371808,
+      "max_accepted_jump_norm": 0.022048975398075314,
+      "analytic_accepted_jump_bound": 0.1159765403938073,
+      "max_diagonal_fault_nonscalar_residual": 0.0
+    }
+  ],
+  "transversal_suffix_faults_corrected": 5733,
+  "resource_factory_locations": 234,
+  "resource_factory_physical_qubits": 54,
+  "resource_factory_fault_histogram": {
+    "raw_rejected": 147,
+    "raw_accepted_mod_stabilizer_weight_0": 18,
+    "verification_rejected": 1311,
+    "verification_accepted_mod_stabilizer_weight_0": 182,
+    "verification_accepted_mod_stabilizer_weight_1": 102
+  },
+  "verified_resource_bell_contact_fault_cases": 210,
+  "distillation_accepted_weight_counts": {
+    "(0, 0)": 1,
+    "(3, 1)": 35,
+    "(4, 0)": 105,
+    "(5, 1)": 168,
+    "(6, 0)": 280,
+    "(7, 1)": 435,
+    "(8, 0)": 435,
+    "(9, 1)": 280,
+    "(10, 0)": 168,
+    "(11, 1)": 105,
+    "(12, 0)": 35,
+    "(15, 1)": 1
+  },
+  "distillation_accepted_malignant_triples": 35,
+  "distillation_redundant_syndrome_cases": 262144,
+  "all_assertions_passed": true
+}
