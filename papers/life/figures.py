@@ -227,3 +227,14 @@ q = [r for p in glob.glob(os.path.join(H, "..", "..", "data", "toe_pass13166_riv
 ax[1].barh([2, 1, 0], v, color=[T2, T2, A], height=.55); ax[1].set_yticks([2, 1, 0], ["SU(6)×SU(2)", "SO(10)", "SU(3)³"]); [ax[1].text(a + .2, y, str(a), va="center", color=T1) for a, y in zip(v, (2, 1, 0))]; ax[1].set_xlabel("worlds won, of %d" % len(q)); ax[1].set_title("all 103 laws compete", fontsize=9.5, color=T1)
 x = [r["watch_distance"] for r in w["rows"]]; ax[2].plot(x, [abs(r["left"]) * w["T"] / 2 for r in w["rows"]], color=T2, lw=1.4, label="formula"); ax[2].plot(x, [r["entangled_with_watch"] for r in w["rows"]], "o", color=A, ms=5, label="computed"); ax[2].legend(frameon=False, fontsize=8, loc="upper left"); ax[2].set_ylim(0, .03); ax[2].set_xlabel("distance of the watch (box = 1)"); ax[2].set_ylabel("entanglement left"); ax[2].set_title("a watch in place sees no tie", fontsize=9.5, color=T1)
 f.tight_layout(); save(f, "fig_law")
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); J = lambda n: json.load(open(os.path.join(H, "..", "..", "data", "toe_pass13167_" + n + ".json")))
+for s in ("0", "0.25", "0.5", "1", "2"):
+    for r in J(f"mirrors_{s}_0.05"): ax[0].plot(100 * r["s"], 100 * r["alive"], "o", color=B, ms=6, mfc="none")
+ax[0].set_xlabel("advantage of living places (%)"); ax[0].set_ylabel("places that allow atoms (%)"); ax[0].set_ylim(-4, 104)
+R = [r for n in ("0-0.1", "0.3", "1") for r in J("repair_faithful_" + n)]
+for g, c, m in ((0, "0.5", "x"), (.1, A, "o"), (.3, B, "s"), (1, "k", "^")): q = sorted((r["eps"], r["share"]) for r in R if r["g"] == g); ax[1].plot(*zip(*q), m + "-", color=c, ms=5, lw=1.5, label=f"g = {g:g}")
+ax[1].set_xlabel("exchanges per step"); ax[1].set_ylabel("share of leading law"); ax[1].legend(frameon=False, fontsize=8, loc=(.7, .15))
+S = J("families")["second_order"]
+for k, c, m, l in (("SU2", B, "s", "weak force"), ("SU3", A, "o", "colour")): q = [(n, S[f"{k}, {n} families"]["resting_strength"] / S[f"{k}, {n} families"]["needed_to_tie"]) for n in range(1, 6) if S[f"{k}, {n} families"]["resting_strength"]]; ax[2].semilogy(*zip(*q), m + "-", color=c, ms=6, lw=1.5, label=l)
+ax[2].axhline(1, color="0.4", ls="--", lw=1); ax[2].set_xticks([1, 2, 3, 4, 5]); ax[2].set_xlim(.7, 5.3); ax[2].set_xlabel("families"); ax[2].set_ylabel("resting strength / tying strength"); ax[2].legend(frameon=False, fontsize=8)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_alive.pdf")); f.savefig(os.path.join(H, "fig_alive.png"), dpi=110)

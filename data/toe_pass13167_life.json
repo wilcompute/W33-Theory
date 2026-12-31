@@ -1,0 +1,367 @@
+[
+ {
+  "law": "A1+A1",
+  "rank": 2,
+  "dim": 7,
+  "light_charges": 266,
+  "different": 20,
+  "counts": {
+   "shield": 18,
+   "passes0": 68,
+   "passes2": 28,
+   "no shield": 2
+  },
+  "alive": []
+ },
+ {
+  "law": "A2",
+  "rank": 2,
+  "dim": 9,
+  "light_charges": 228,
+  "different": 11,
+  "counts": {
+   "shield": 9,
+   "passes0": 27,
+   "passes2": 12,
+   "no shield": 2
+  },
+  "alive": []
+ },
+ {
+  "law": "A1+A1+A1",
+  "rank": 3,
+  "dim": 10,
+  "light_charges": 49,
+  "different": 9,
+  "counts": {
+   "shield": 8,
+   "passes0": 37,
+   "passes1": 5,
+   "no shield": 1
+  },
+  "alive": []
+ },
+ {
+  "law": "A2+A1",
+  "rank": 3,
+  "dim": 12,
+  "light_charges": 49,
+  "different": 13,
+  "counts": {
+   "shield": 13,
+   "passes0": 54,
+   "passes3": 11,
+   "passes5": 8
+  },
+  "alive": [
+   {
+    "law": "A2+A1",
+    "Y": [
+     0,
+     3,
+     0,
+     0,
+     -4,
+     -2
+    ],
+    "dim": 12,
+    "left": "A1+A1",
+    "all_get_mass": true,
+    "electron": true,
+    "charged_nucleus": true,
+    "neutral_nucleus": true,
+    "change": true,
+    "charges": [
+     "0",
+     "1",
+     "1/2",
+     "2",
+     "3/2"
+    ],
+    "nuclei": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "light": 16
+   },
+   {
+    "law": "A2+A1",
+    "Y": [
+     0,
+     3,
+     0,
+     0,
+     -4,
+     -2
+    ],
+    "dim": 12,
+    "left": "A2",
+    "all_get_mass": true,
+    "electron": true,
+    "charged_nucleus": true,
+    "neutral_nucleus": true,
+    "change": true,
+    "charges": [
+     "0",
+     "1",
+     "2"
+    ],
+    "nuclei": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "light": 16
+   },
+   {
+    "law": "A2+A1",
+    "Y": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     -2
+    ],
+    "dim": 12,
+    "left": "A1+A1",
+    "all_get_mass": true,
+    "electron": true,
+    "charged_nucleus": true,
+    "neutral_nucleus": true,
+    "change": true,
+    "charges": [
+     "0",
+     "1",
+     "1/2"
+    ],
+    "nuclei": [
+     "0",
+     "1",
+     "2"
+    ],
+    "light": 15
+   },
+   {
+    "law": "A2+A1",
+    "Y": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     -2
+    ],
+    "dim": 12,
+    "left": "A2",
+    "all_get_mass": true,
+    "electron": true,
+    "charged_nucleus": true,
+    "neutral_nucleus": true,
+    "change": true,
+    "charges": [
+     "0",
+     "1",
+     "1/3",
+     "2/3"
+    ],
+    "nuclei": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "light": 15
+   }
+  ]
+ },
+ {
+  "law": "A1+A1+A1+A1",
+  "rank": 4,
+  "dim": 13,
+  "light_charges": 6,
+  "different": 2,
+  "counts": {
+   "shield": 2
+  },
+  "alive": []
+ },
+ {
+  "law": "A2+A1+A1",
+  "rank": 4,
+  "dim": 15,
+  "light_charges": 8,
+  "different": 5,
+  "counts": {
+   "shield": 5,
+   "passes0": 18,
+   "passes1": 2
+  },
+  "alive": []
+ },
+ {
+  "law": "A3",
+  "rank": 3,
+  "dim": 16,
+  "light_charges": 41,
+  "different": 10,
+  "counts": {
+   "shield": 9,
+   "passes3": 6,
+   "passes0": 30,
+   "passes1": 1,
+   "passes5": 2,
+   "no shield": 1
+  },
+  "alive": [
+   {
+    "law": "A3",
+    "Y": [
+     0,
+     3,
+     0,
+     -3,
+     -4,
+     -2
+    ],
+    "dim": 16,
+    "left": "A2",
+    "all_get_mass": true,
+    "electron": true,
+    "charged_nucleus": true,
+    "neutral_nucleus": true,
+    "change": true,
+    "charges": [
+     "0",
+     "1",
+     "1/3",
+     "2/3"
+    ],
+    "nuclei": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "light": 15
+   }
+  ]
+ },
+ {
+  "law": "A2+A2",
+  "rank": 4,
+  "dim": 17,
+  "light_charges": 6,
+  "different": 2,
+  "counts": {
+   "shield": 2,
+   "passes0": 10
+  },
+  "alive": []
+ },
+ {
+  "law": "A3+A1",
+  "rank": 4,
+  "dim": 19,
+  "light_charges": 8,
+  "different": 5,
+  "counts": {
+   "shield": 5,
+   "passes0": 20,
+   "passes1": 3
+  },
+  "alive": []
+ },
+ {
+  "law": "A2+A2+A1",
+  "rank": 5,
+  "dim": 20,
+  "light_charges": 1,
+  "different": 1,
+  "counts": {
+   "shield": 1,
+   "passes0": 2
+  },
+  "alive": []
+ },
+ {
+  "law": "A3+A1+A1",
+  "rank": 5,
+  "dim": 22,
+  "light_charges": 1,
+  "different": 1,
+  "counts": {
+   "shield": 1,
+   "passes0": 1
+  },
+  "alive": []
+ },
+ {
+  "law": "A4",
+  "rank": 4,
+  "dim": 25,
+  "light_charges": 8,
+  "different": 5,
+  "counts": {
+   "shield": 5,
+   "passes0": 17,
+   "passes3": 2
+  },
+  "alive": []
+ },
+ {
+  "law": "A4+A1",
+  "rank": 5,
+  "dim": 28,
+  "light_charges": 1,
+  "different": 1,
+  "counts": {
+   "shield": 1,
+   "passes0": 3
+  },
+  "alive": []
+ },
+ {
+  "law": "D4",
+  "rank": 4,
+  "dim": 29,
+  "light_charges": 6,
+  "different": 2,
+  "counts": {
+   "shield": 2,
+   "passes1": 1,
+   "passes0": 5
+  },
+  "alive": []
+ },
+ {
+  "law": "A5",
+  "rank": 5,
+  "dim": 36,
+  "light_charges": 1,
+  "different": 1,
+  "counts": {
+   "shield": 1,
+   "passes0": 3
+  },
+  "alive": []
+ },
+ {
+  "law": "D5",
+  "rank": 5,
+  "dim": 46,
+  "light_charges": 1,
+  "different": 1,
+  "counts": {
+   "shield": 1,
+   "passes0": 2
+  },
+  "alive": []
+ }
+]

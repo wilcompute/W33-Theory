@@ -1,0 +1,75 @@
+{
+ "rows": [
+  {
+   "kpc": 14.0,
+   "hidden_density": 1.4618989628669081e-24,
+   "column_no_hits": 65.24832245373095,
+   "column_no_drag": 11.330363288139106,
+   "column_hides_tenth": 1.7615992052334473,
+   "column_needed": 65.24832245373095,
+   "heaviest_cloud_suns": 0.0017731823553288895,
+   "cloud_radius_au": 8.768047361445948,
+   "clouds_per_hit_fraction_seen": 0.0026998383084601706
+  },
+  {
+   "kpc": 100.0,
+   "hidden_density": 1.5734939498944838e-25,
+   "column_no_hits": 9.832073250022528,
+   "column_no_drag": 0.9748875008058577,
+   "column_hides_tenth": 2.0241156902368425,
+   "column_needed": 9.832073250022528,
+   "heaviest_cloud_suns": 0.011767322226723687,
+   "cloud_radius_au": 58.18715615527978,
+   "clouds_per_hit_fraction_seen": 0.020586865442974653
+  },
+  {
+   "kpc": 200.0,
+   "hidden_density": 4.947930438517189e-26,
+   "column_no_hits": 3.0917446178156194,
+   "column_no_drag": 0.2980247382127711,
+   "column_hides_tenth": 1.8929342374340565,
+   "column_needed": 3.0917446178156194,
+   "heaviest_cloud_suns": 0.03742132303654106,
+   "cloud_radius_au": 185.04128000501237,
+   "clouds_per_hit_fraction_seen": 0.061225439725078365
+  },
+  {
+   "kpc": 400.0,
+   "hidden_density": 1.2834386914155195e-26,
+   "column_no_hits": 0.8019645214877787,
+   "column_no_drag": 0.10307010982777286,
+   "column_hides_tenth": 1.408109073813642,
+   "column_needed": 1.408109073813642,
+   "heaviest_cloud_suns": 0.08216492332970904,
+   "cloud_radius_au": 406.2898195661549,
+   "clouds_per_hit_fraction_seen": 0.1
+  },
+  {
+   "kpc": 600.0,
+   "hidden_density": 5.462937317707225e-27,
+   "column_no_hits": 0.3413549818325064,
+   "column_no_drag": 0.050609911576497406,
+   "column_hides_tenth": 0.8990392363332899,
+   "column_needed": 0.8990392363332899,
+   "heaviest_cloud_suns": 0.1286897939645367,
+   "cloud_radius_au": 636.3464000331153,
+   "clouds_per_hit_fraction_seen": 0.09999999999999999
+  }
+ ],
+ "follows": {
+  "hidden_over_seen_total": {
+   "14.0": 3.07,
+   "100.0": 6.13,
+   "200.0": 6.34,
+   "400.0": 4.5,
+   "600.0": 3.77
+  },
+  "change_14_to_200": 2.062356113896577
+ },
+ "ration": {
+  "ordinary": 0.0493,
+  "seen_in_clusters": 0.004725,
+  "with_hidden": 0.025996161835019637,
+  "share_of_ration": 0.5273055138949216
+ }
+}

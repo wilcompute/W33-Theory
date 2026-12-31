@@ -1,0 +1,224 @@
+{
+ "forces": {
+  "SU2": {
+   "most_families": 3,
+   "b": {
+    "1": "16/3",
+    "2": "10/3",
+    "3": "4/3",
+    "4": "-2/3",
+    "5": "-8/3"
+   }
+  },
+  "SU3": {
+   "most_families": 5,
+   "b": {
+    "1": "9",
+    "2": "7",
+    "3": "5",
+    "4": "3",
+    "5": "1"
+   }
+  },
+  "SU4": {
+   "most_families": 7,
+   "b": {
+    "1": "38/3",
+    "2": "32/3",
+    "3": "26/3",
+    "4": "20/3",
+    "5": "14/3"
+   }
+  },
+  "SU5": {
+   "most_families": 9,
+   "b": {
+    "1": "49/3",
+    "2": "43/3",
+    "3": "37/3",
+    "4": "31/3",
+    "5": "25/3"
+   }
+  },
+  "SU6": {
+   "most_families": 10,
+   "b": {
+    "1": "20",
+    "2": "18",
+    "3": "16",
+    "4": "14",
+    "5": "12"
+   }
+  },
+  "SO8": {
+   "most_families": 10,
+   "b": {
+    "1": "20",
+    "2": "18",
+    "3": "16",
+    "4": "14",
+    "5": "12"
+   }
+  },
+  "SO10": {
+   "most_families": 14,
+   "b": {
+    "1": "82/3",
+    "2": "76/3",
+    "3": "70/3",
+    "4": "64/3",
+    "5": "58/3"
+   }
+  },
+  "E6": {
+   "most_families": 21,
+   "b": {
+    "1": "42",
+    "2": "40",
+    "3": "38",
+    "4": "36",
+    "5": "34"
+   }
+  }
+ },
+ "second_order": {
+  "SU2, 1 families": {
+   "flavours": 3,
+   "b0": "16/3",
+   "b1": "125/6",
+   "resting_strength": null,
+   "needed_to_tie": 1.3962634015954636,
+   "ties": true
+  },
+  "SU2, 2 families": {
+   "flavours": 6,
+   "b0": "10/3",
+   "b1": "-11/3",
+   "resting_strength": 11.423973285781067,
+   "needed_to_tie": 1.3962634015954636,
+   "ties": true
+  },
+  "SU2, 3 families": {
+   "flavours": 9,
+   "b0": "4/3",
+   "b1": "-169/6",
+   "resting_strength": 0.5948577805613808,
+   "needed_to_tie": 1.3962634015954636,
+   "ties": false
+  },
+  "SU2, 4 families": {
+   "flavours": 12,
+   "b0": "-2/3",
+   "b1": "-158/3",
+   "resting_strength": null,
+   "needed_to_tie": 1.3962634015954636,
+   "ties": null
+  },
+  "SU2, 5 families": {
+   "flavours": 15,
+   "b0": "-8/3",
+   "b1": "-463/6",
+   "resting_strength": null,
+   "needed_to_tie": 1.3962634015954636,
+   "ties": null
+  },
+  "SU2, 6 families": {
+   "flavours": 18,
+   "b0": "-14/3",
+   "b1": "-305/3",
+   "resting_strength": null,
+   "needed_to_tie": 1.3962634015954636,
+   "ties": null
+  },
+  "SU3, 1 families": {
+   "flavours": 3,
+   "b0": "9",
+   "b1": "64",
+   "resting_strength": null,
+   "needed_to_tie": 0.7853981633974483,
+   "ties": true
+  },
+  "SU3, 2 families": {
+   "flavours": 6,
+   "b0": "7",
+   "b1": "26",
+   "resting_strength": null,
+   "needed_to_tie": 0.7853981633974483,
+   "ties": true
+  },
+  "SU3, 3 families": {
+   "flavours": 9,
+   "b0": "5",
+   "b1": "-12",
+   "resting_strength": 5.235987755982989,
+   "needed_to_tie": 0.7853981633974483,
+   "ties": true
+  },
+  "SU3, 4 families": {
+   "flavours": 12,
+   "b0": "3",
+   "b1": "-50",
+   "resting_strength": 0.7539822368615503,
+   "needed_to_tie": 0.7853981633974483,
+   "ties": false
+  },
+  "SU3, 5 families": {
+   "flavours": 15,
+   "b0": "1",
+   "b1": "-88",
+   "resting_strength": 0.14279966607226333,
+   "needed_to_tie": 0.7853981633974483,
+   "ties": false
+  },
+  "SU3, 6 families": {
+   "flavours": 18,
+   "b0": "-1",
+   "b1": "-126",
+   "resting_strength": null,
+   "needed_to_tie": 0.7853981633974483,
+   "ties": null
+  }
+ },
+ "ladder": {
+  "SO(10)": {
+   "tens": 1,
+   "ten": 1,
+   "tenbar": 0,
+   "five": 0,
+   "fivebar": 0,
+   "singles": 0,
+   "roots": 40,
+   "roots_blind_to_SU5": 0
+  },
+  "E6": {
+   "tens": 2,
+   "ten": 2,
+   "tenbar": 0,
+   "five": 0,
+   "fivebar": 1,
+   "singles": 1,
+   "roots": 72,
+   "roots_blind_to_SU5": 2
+  },
+  "E7": {
+   "tens": 3,
+   "ten": 3,
+   "tenbar": 0,
+   "five": 1,
+   "fivebar": 3,
+   "singles": 3,
+   "roots": 126,
+   "roots_blind_to_SU5": 6
+  },
+  "E8": {
+   "tens": 5,
+   "ten": 4,
+   "tenbar": 1,
+   "five": 4,
+   "fivebar": 6,
+   "singles": 10,
+   "roots": 240,
+   "roots_blind_to_SU5": 20
+  }
+ }
+}

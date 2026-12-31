@@ -1293,5 +1293,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13166_path.py",
   "kill": "a set of three mirrors outside the paths"
+ },
+ {
+  "id": "I118",
+  "claim": "The smallest laws in E6 that allow atoms with one family and one Higgs field have 12 carriers, and the Standard Model group with its charges is one of two",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13167_life.py",
+  "kill": "a smaller law that passes the five tests"
+ },
+ {
+  "id": "I119",
+  "claim": "Repair of a law follows from interference: same laws from neighbours that cannot be told apart add before squaring, and any such part suffices",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13167_repair.py",
+  "kill": "a law lost at arbitrarily low rate of exchanges"
+ },
+ {
+  "id": "I120",
+  "claim": "With complete light 27s only three families keep the weak force free and colour tied, by the second-order estimate",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13167_families.py",
+  "kill": "a lattice study placing the borders elsewhere"
  }
 ]

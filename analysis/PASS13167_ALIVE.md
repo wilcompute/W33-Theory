@@ -1,0 +1,5 @@
+# Pass 13167 (Claude track)
+
+laws judged by life: of closed root sets of E6 (rank 2 to 5) x one U(1), one 27, one Higgs, five tests (chiral shield, all massive after, lepton, charged and neutral odd composites, charge-changing carrier) three pass: SM (12 carriers), its integer-charge twin (12), SU(4)xU(1) (16); ten mirrors as switches: cold E6 start frozen, cooled worlds 12/12 end with three mirrors when atom laws copy 25+ per cent better (10 paths A2A1, 2 A3), 0/3 without, random favoured sets win equally so the content is the atom list; repair = interference, weight (1-g)n+g n^2, offspring of an error 6/(6+20g); complete light 27s: SU(2) asymptotically free only to n=3, two-loop + ladder estimate gives weak free and colour tied only at n=3; E7 only rung with equal tens and fivebars (3,3,+5); cold gas in clusters: clouds below .002 to .13 suns, half the baryon ration, open.
+
+Builds on Pass 13166 and on L1808 of the other track (repair alone does not select the observed group). Scripts: toe_pass13167_{life,mirrors,repair,families,gas}.py; data/toe_pass13167_*.json; tests/test_toe_pass13167.py.

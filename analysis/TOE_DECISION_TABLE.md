@@ -297,6 +297,7 @@
 | Sum over repairs of space? (13163-13165) | size as clock: healthy; with many grains the odd direction gives Newton's attraction; torus worlds never stop; no tie between far things for a good local watch; waves and grains together open |
 | Border law = weak gravity of galaxies? (13162-13164) | slope .55+-.06 in 149 galaxies; reason: only price without a ruler; clusters need 18x the unit: excluded there without unseen matter |
 | Law of forces selected by repair? (13166) | a law survives and is selected by copying below a sharp rate; SU(3)^3 wins inside its family, loses to SU(6)xSU(2) and SO(10): fitness beyond copying needed |
+| Law of forces selected by life? (13167) | smallest E6 laws with atoms have 12 carriers, SM one of two; cooled worlds find them if atoms help copying; tests chosen with hindsight |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |
