@@ -1,6 +1,6 @@
 # Clocks, optical records, subdivision and self-localization
 
-Run `python -B verify.py` in this folder with Python 3.11+, NumPy, SciPy 1.12+ and SymPy in the full repository. See Life v0.94 for proofs and assumptions. JSON outputs are reproducible fixtures. All data are simulated.
+Run `python -B verify.py` in this folder with Python 3.11+, NumPy, SciPy 1.12+ and SymPy in the full repository. See Life v0.95 for proofs and assumptions. JSON outputs are reproducible fixtures. All data are simulated.
 
 * refine.py evaluates the mixed coefficient exactly at a regular specialization and stress tests nested Lorentzian refinements. Each numerical row lists simplex count, free edges, internal triangles, expected rank, and the two smallest normalized singular values in descending order. The assertion checks their separation. The proof also uses the earlier quantum_fibre_20261231/fixed.py certificate.
 * optics.py recovers spherical geometry from optical travel records and a vacuum matching condition. The two synthetic families are the constant-density and Tolman VII interiors. Radius 0.05 through 1 is sampled. The noise test perturbs angular readings only. The critical compactness marks a zero of the central lapse, not a stability criterion.

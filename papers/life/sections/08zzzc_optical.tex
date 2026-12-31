@@ -1,0 +1,113 @@
+\section{What light records fix, and what a clock must supply}\label{sec:optical-star}
+How much of a star can we recover if its pressure is hidden? Section~\ref{sec:neighbours} showed the cost of the wrong response to matter. Here we turn the problem around. We give the observer light travel times, spherical symmetry and a vacuum matching rule. One extra condition on stress then suffices to recover a clock profile. We also test a proposed clock against the requirement that all its transitions redshift together.
+
+\subsection{From optical records to a metric}
+Assume a static spherical region with signals normalized to time at infinity. Use half of radial round-trip time differences as the radial coordinate $T$. Call the travel time per radian along a guided circle $B(T)$. Both readings are needed. In units with light speed one the metric has the form
+\[
+ ds^2=u(T)^2[-dt^2+dT^2+B(T)^2d\Omega^2],\qquad r=uB .
+\]
+A positive common rescaling preserves every null path and the specified optical readings. Even a factor $1+0.08(1-r^2)^2$ inside a unit star matches value and first derivative at the surface while changing the clock at radius $0.05$ by $7.96$ per cent. The interior clocks have not been read directly. \C{L1152}
+
+Assume equality of the radial and angular spatial Ricci eigenvalues, as for isotropic stress in Einstein gravity. This is the physical input. Pressure isotropy in spherical models is standard, for example in the \href{https://homepages.ecs.vuw.ac.nz/~visser/Articles/ijmpd-17-2008-135-163}{fluid sphere constructions of Boonserm and Visser}. Set $y=1/u$ and use primes for $T$ derivatives. In the metric inside the brackets the two eigenvalues are $-2B''/B$ and $(1-B'^2-BB'')/B^2$. Conformal rescaling adds the difference of the corresponding Hessian entries of $2y$ divided by $y$, apart from a common scale. Thus
+\[
+ 2(y''-B'y'/B)=\left[B''/B+(1-B'^2)/B^2\right]y .
+\]
+For measured data avoid second derivatives. With $z=y'-B'y/(2B)$ this becomes
+\[
+ y'=z+\frac{B'}{2B}y,\qquad z'=\frac{B'}{2B}z+
+ \frac{2+B'^2}{4B^2}y .
+\]
+At a smooth match to a Schwarzschild exterior with positive surface lapse $U$, $dr/dT=U^2$ there. Hence $B'=(3U^2-1)/(2U)$ and the surface data are
+\[
+ U=\frac{B'+\sqrt{B'^2+3}}3,\quad
+ y=1/U,\quad y'=-\frac{1-U^2}{2BU^2}.
+\]
+This fixes a unique solution on any compact interval with $B>0$. A physical areal chart requires $y>0$ and increasing $r$. The recovered radial coefficient in $ds^2=-u^2dt^2+dr^2/h+r^2d\Omega^2$ is $h=(B'/2-Bz/y)^2$. The optical data do not select the isotropy or exterior assumptions. \C{L1153}
+
+\paragraph{Withholding the pressure.}
+For synthetic stars set $R=1$, $x=r^2$, $h=1-Cx(1+a-ax)$ with $C=2GM/R$. The two profiles $a=0,3/2$ give the constant-density and Tolman VII interiors. For generating data, isotropy reduces to
+$4h u_{xx}+2h_xu_x+Ca u=0$ with $u(1)=\sqrt{1-C}$ and $\sqrt h\,u_x(1)=C/4$. In the variable $\int dx/\sqrt h$ this is a constant-coefficient oscillator. Its first central lapse zeros as compactness increases occur at $0.888889$ and $0.772390$. These are mathematical limits of the profiles.
+
+The inverse routine receives only the two optical arrays. Over radii $0.05$ to 1, with 512 intervals and $C=0.1,0.5,0.7$, the largest relative lapse error across both families was $6.60\,10^{-8}$ or less. For $a=3/2$, $C=0.5$, 128 intervals, a single seeded angular noise trial of relative standard deviation $10^{-5}$ gave maximum relative lapse error $0.00336$. Estimating the boundary derivative is a vulnerability. \C{L1154}
+
+Under the Einstein interpretation one may now evaluate, with radial derivatives,
+\[
+ 8\pi G\rho=(1-h)/r^2-h_r/r,\qquad
+ 8\pi Gp=2h u_r/(ru)+(h-1)/r^2 .
+\]
+No pressure table entered the inversion. The largest absolute surface value of $8\pi Gp$ was below $3.1\,10^{-7}$ in the six fine runs. Conservation is a consistency test of the recovered functions, not an independent field equation here. \C{L1155}
+
+\paragraph{What would fix the coupling?}
+The simultaneous replacement $(G,\rho,p)\mapsto(\lambda G,\rho/\lambda,p/\lambda)$ preserves this geometry. All probes depending only on it inherit the ambiguity. One independent areal mass integral $E=4\pi\int_{r_1}^{r_2}\rho r^2\,dr$ breaks it for $E\ne0$,
+\[
+ G=\frac{[r(1-h)]_{r_1}^{r_2}}{2E}.
+\]
+This uses the areal measure, without a proper-volume factor. Supplying synthetic $E$ recovered the input $0.37$ within $1.2\,10^{-8}$ in all six runs. The value is a calibration check. To predict it the record theory must independently normalize the source energy. \C{L1156}
+
+\subsection{Can one hidden scale redshift all 92 modes?}
+L1151 concerns resolving the spectrum given two calibrated clocks. Here we test the response of the resolved spectrum. In Section~\ref{sec:quantized-fibre} the leading clock law suggests $t\mapsto t\sqrt u$. Let $r_j$ be the ratio of the new to the old ordered frequency. A common post-calibration cannot remove a spread. Indeed the least possible $\max_j|b r_j-1|$ over $b>0$ equals $(r_{\max}-r_{\min})/(r_{\max}+r_{\min})$ by balancing the two extremes.
+\begin{center}
+\begin{tabular}{rrr}\toprule
+$t$ & $u$ & $r_{\max}/r_{\min}-1$\\\midrule
+0.3500 & 0.50 & 0.0027224\\
+0.1750 & 0.50 & 0.0006847\\
+0.0875 & 0.50 & 0.0001714\\
+0.3500 & 0.99 & 0.0000542\\\bottomrule
+\end{tabular}
+\end{center}
+Even the weak change splits the clocks. These examples reject exact universality for this prescription at finite displacement. They leave open motion on a different path through the hidden coordinates. \C{L1157}
+
+\subsection{A common response through repeated refinement}
+The fixed-boundary test of Section~\ref{sec:quantized-fibre} can be extended without forming an enormous exact matrix. Start with a four-simplex and repeat the operation of inserting an interior vertex into any one simplex and joining it to its five facets. Each insertion creates five internal edges and ten internal triangles. Allow independent signed squared lengths with nondegenerate Lorentzian cells and no null faces. Use the same signed turns as before.
+
+\begin{proposition}
+For each finite sequence of $k\ge1$ such refinements, generically in boundary and interior lengths, the internal columns $M_h=dA_h\wedge d\delta_h$ with boundary lengths held fixed have rank $10k-1$. Locally any smooth conservative response separable by triangle as in Section~\ref{sec:quantized-fibre} has one common constant slope in turn.
+\end{proposition}
+\begin{proof}
+The one-insertion assertion follows from L1116 and L1117. Here generic means off proper algebraic exceptional sets, permitting the boundary to be chosen generically before it is frozen. To justify genericity, clear denominators in the columns using the formula in Section~\ref{sec:quantized-fibre}. Each remaining square root comes from a simplex Gram determinant. The ten squared edge lengths of one simplex are invertible linear coordinates on symmetric four by four Gram matrices. Their determinant polynomial is irreducible over the complex numbers. Indeed the rank at most three locus is the closure of the image of $V\mapsto VV^T$ for four by three matrices and has smooth rank-three points. Different cells have distinct edge sets, hence distinct prime factors. Their square classes are independent in the rational function field. A minor nonzero at one regular specialization has nonzero field norm, obtained by multiplying over all signs. Away from its zeros the minor survives every branch. Joint rank tests use the same argument after stripping nonzero row factors.
+
+Suppose the result holds before one insertion. Restrict a column relation to variations of the five new lengths alone. Old areas are constant and the ten new columns have rank nine by the single-cell test. The new coefficients are equal. Subtract this multiple of the all-ones relation from the full relation. It suffices to show the old columns are now independent.
+
+Temporarily place the new point at the affine centroid with a flat subdivision of its parent. Pulling the old columns back along this placement gives the old coarse columns, because subdividing a flat dihedral sector adds its angles up to constant branch offsets. Equivalently the differential identity follows from Euclidean angle addition by clearing the common parent volume factor, since each child volume is one fifth of it. Thus any residual old relation has constant coefficients. Their sum as columns, however, has a nonzero mixed component generically.
+
+To check this last point choose an old internal edge of the parent, which exists after the first insertion. Vary its squared length and independently vary all five new squared lengths at unit rate. Only the three parent triangles containing that edge contribute to the old sum on this pair. At the centroid the mixed entry divided by $\sqrt{-T_{\rm parent}}$ is rational in parent lengths. Specialize algebraically to unit squared parent edges and new squares $2/5$. Here $dD/(4D)=1/6$ along the chosen edge for each triangle. Each has two incident children. Using the turn formula with the child volume factor $1/5$ gives total $-15$, verified exactly in \texttt{refine.py}. This Euclidean substitution tests a rational identity and is not a Lorentzian sample. Hence the old sum is generically nonzero at the placement. The old full-rank minor persists off the placement, where it can be combined with the generic new rank-nine condition. The simplex identity gives the matching upper bound. \C{L1158}
+
+Finally the original reference pair of triangles retains joint area and turn rank four by pulling back along successive flat placements. The common slope must depend on each of these independent coordinate pairs separately, hence is locally constant. Each individual pair has rank two generically by the same argument from its creation. Integration gives the stated form.
+\end{proof}
+
+Three numerical sequences through six insertions gave the expected ranks $9,19,29,39,49,59$. The replay separates the final two singular values after normalizing the columns. This is a test of conservative work. It does not prove a first-class constraint algebra or two propagating polarizations. See \href{https://arxiv.org/abs/0905.1670}{Bahr and Dittrich} for the distinct gauge problem. \C{L1159}
+
+\subsection{When a carrier supplies its own wall}
+The earlier walk localized at a prescribed change of sign. Can the density itself produce that sign? Work in one real rotation plane of the octonion walk, allowing complex amplitudes. Put $(a_n,b_n)$ on link $n$ so that the incident pair at site $n$ is $(a_n,b_{n+1})$. Take a normalized state and a real field
+\[
+ m_n=2\sum_{j\le n}(|a_j|^2+|b_j|^2)-1,\qquad
+ s_n=g m_n,\qquad c_n=\sqrt{1-s_n^2},\quad 0<g<1.
+\]
+The asymptotic values $-1,+1$ are a boundary choice. At each site rotate the incident pair to give
+\[
+ \binom{a'_{n+1}}{b'_n}=
+ \begin{pmatrix}c_n&-s_n\\s_n&c_n\end{pmatrix}
+ \binom{a_n}{b_{n+1}},\qquad
+ m'_n=m_n+2(|b'_n|^2-|a_n|^2).
+\]
+The latter follows by telescoping probability conservation. After consistent initialization the field update uses only local flux. The state-dependent law is a mean-field model.
+
+There is an exact family with arbitrary real centre $d$. Write $k=\operatorname{arctanh}g$, $x_n=k(n+1/2-d)$ and take
+\[
+ m_n=\tanh x_n,\qquad a_n=b_n=p_n=\tfrac12\sqrt{m_n-m_{n-1}}.
+\]
+The telescoping sum normalizes it. The ratio $p_{n+1}^2/p_n^2=\cosh(x_n-k)/\cosh(x_n+k)=(1-s_n)/(1+s_n)$ ensures that the rotation interchanges the incident amplitudes. Thus the state and field are stationary. Multiplication by $(-1)^n$ gives a sign change per cycle with identical densities. This derives the wall shape conditional on the flux rule and total charge. \C{L1160}
+
+After 256 cycles from equal components proportional to $\exp(-n^2/32)$ the weights on links $-10$ through 10 were $0,0.9403,0.9809,0.9917$ for couplings $0,0.2,0.5,0.8$. At $0.5$ the root mean square distance was still 14.28 links. The escaping tail matters. These are finite-time capture tests. \C{L1161}
+
+\paragraph{A test for missing degrees of freedom.}
+On real inputs order the incident pairs from left to right. The cumulative field at $n$ includes the complete squared norms of earlier pairs and only $a_n^2$ from the present pair. Before the output permutation the derivative is block triangular. Each pair keeps its radius and adds $\arcsin(gm_n)$ to its angle. Its angular derivative at fixed radius is $1-4g a_n b_{n+1}/c_n$. At the stationary profile this equals
+\[
+ \frac{\cosh^2 x_n}{\cosh(x_n-k)\cosh(x_n+k)} .
+\]
+The product over successively longer intervals telescopes to $\exp(-2k)=(1-g)/(1+g)$. This is a limit of local Jacobian products. For a finite normalized map the radial coordinate is preserved, so the tangent volume factor equals the absolute full determinant. A reflecting truncation with 161 links reproduced the limiting log factors within $10^{-9}$ for the three nonzero couplings. The numerical test projects the output tangent back onto the input tangent at the truncated profile. \C{L1162}
+
+This rules out a fixed linear unitary on these amplitudes implementing the update for every input. It leaves open a reversible enlarged model in which the missing information flows into other records. No statistics of multiple carriers have been derived. For background on linear walk boundaries see \href{https://arxiv.org/abs/1112.1882}{Kitagawa}.
+
+\paragraph{Reproducibility.}
+Run \texttt{python -B verify.py} in the \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/clock_star_20261231}{clock and subdivision directory}. The six replays separate optical inversion, stress recovery, spectral tests, refinement, localization and the tangent derivative.

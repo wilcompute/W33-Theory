@@ -8055,5 +8055,82 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/clock_spectrum.py",
   "kill": "failure of overlap identity, quadratic irrational norm, or Fibonacci witness"
+ },
+ {
+  "id": "L1152",
+  "claim": "Conformal changes can hide clock changes from optical times",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/optics.py",
+  "kill": "a changed null travel time"
+ },
+ {
+  "id": "L1153",
+  "claim": "Isotropy and vacuum matching give a unique regular optical inverse on the chart",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/optics.py",
+  "kill": "a second solution with identical data"
+ },
+ {
+  "id": "L1154",
+  "claim": "Two synthetic star families pass the optical reconstruction test",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/optics.json",
+  "kill": "failed fine grid check"
+ },
+ {
+  "id": "L1155",
+  "claim": "Pressure recovered without an input table vanishes to numerical accuracy at the surface",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/stress.json",
+  "kill": "large boundary residual"
+ },
+ {
+  "id": "L1156",
+  "claim": "One independently calibrated areal mass difference fixes the coupling in this class",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/stress.py",
+  "kill": "a remaining scale ambiguity"
+ },
+ {
+  "id": "L1157",
+  "claim": "Finite hidden scaling splits the proposed clocks",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/clocks.json",
+  "kill": "identical ordered frequency ratios"
+ },
+ {
+  "id": "L1158",
+  "claim": "Generic repeated one to five subdivisions retain one relation among internal curl columns",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/refine.py",
+  "kill": "failed mixed minor or induction"
+ },
+ {
+  "id": "L1159",
+  "claim": "Three numerical sequences reach rank fifty nine",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/refine.json",
+  "kill": "no singular value separation"
+ },
+ {
+  "id": "L1160",
+  "claim": "Local flux feedback admits exact translated stationary wall profiles",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/selfwall.py",
+  "kill": "failed recurrence or normalization"
+ },
+ {
+  "id": "L1161",
+  "claim": "Broad packets retain a central component for 256 cycles in the tested coupled walks",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/selfwall.json",
+  "kill": "failed replay"
+ },
+ {
+  "id": "L1162",
+  "claim": "The stationary real angular Jacobian product tends to one minus coupling over one plus coupling",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/clock_star_20261231/stability.py",
+  "kill": "failed telescoping identity"
  }
 ]
