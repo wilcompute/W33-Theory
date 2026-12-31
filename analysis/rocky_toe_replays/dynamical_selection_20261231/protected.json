@@ -1,0 +1,49 @@
+{
+  "native_contact_signs": [
+    [
+      -1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      -1
+    ]
+  ],
+  "native_chirality": "XX up to global sign in diagonal basis",
+  "physical_cells_per_block": 7,
+  "pointers_per_block": 28,
+  "code_dimension": 4,
+  "code_distance_ququarts": 3,
+  "transversal_basis_phase_checks": 65536,
+  "pauli_conjugation_checks": 256,
+  "KL_error_basis_size": 106,
+  "KL_pairs": 11236,
+  "arbitrary_single_column_contact_faults_corrected": 1785,
+  "accepted_single_pointer_chirality_faults_corrected": 56,
+  "other_single_pointer_faults_rejected_by_inner_checks": 784,
+  "magic_injection_branch_checks": 2,
+  "corrected_destructive_readout_cases": 128,
+  "two_distinct_column_chirality_fault_cases": 84,
+  "two_column_logical_residual_histogram": {
+    "11001111": 21,
+    "00001111": 42,
+    "00111111": 21
+  },
+  "all_assertions_passed": true
+}

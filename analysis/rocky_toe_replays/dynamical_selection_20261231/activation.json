@@ -1,0 +1,219 @@
+{
+  "triangle_exact_krylov_checks": 21,
+  "triangle_data_irrep_dimensions": [
+    10,
+    1,
+    16
+  ],
+  "revivals": [
+    {
+      "h": 1.0,
+      "J": 1.0,
+      "T": 3.141592653589793,
+      "phase": 3.141592653589793,
+      "residual": 6.123019250777575e-16
+    },
+    {
+      "h": 2.23606797749979,
+      "J": 1.0,
+      "T": 1.5707963267948966,
+      "phase": 1.5707963267948966,
+      "residual": 7.947987303456223e-16
+    },
+    {
+      "h": 1.0,
+      "J": 0.23,
+      "T": 3.5960322581547226,
+      "phase": 0.8270874193755863,
+      "residual": 1.2291051413029514e-15
+    },
+    {
+      "h": 0.1,
+      "J": 1.0,
+      "T": 6.191006443295755,
+      "phase": 6.191006443295755,
+      "residual": 2.2422936607558627e-16
+    },
+    {
+      "h": 2.0,
+      "J": -3.0,
+      "T": 1.3711034416945151,
+      "phase": -4.113310325083545,
+      "residual": 7.108895957933346e-16
+    },
+    {
+      "h": 3.0,
+      "J": 0.0,
+      "T": 1.2091995761561452,
+      "phase": 0.0,
+      "residual": 1.7631711934353917e-16
+    }
+  ],
+  "triangle_h_equal_J_one_vs_rest_entropy_bits": 0.9910760598382222,
+  "motzkin_cycle_formula_verified": true,
+  "timing_controls": [
+    {
+      "offset": 0.02,
+      "residual": 1.399928764180327e-07,
+      "residual_over_fourth": 0.8749554776127044
+    },
+    {
+      "offset": 0.01,
+      "residual": 8.749888670708027e-09,
+      "residual_over_fourth": 0.8749888670708027
+    },
+    {
+      "offset": 0.005,
+      "residual": 5.468733360869256e-10,
+      "residual_over_fourth": 0.874997337739081
+    }
+  ],
+  "odd_cycle_counts": [
+    {
+      "n": 3,
+      "hops_count": {
+        "1": 6
+      },
+      "weighted_by_energy_denominator": {
+        "1": "3/2"
+      },
+      "distinct_permutations": 3
+    },
+    {
+      "n": 4,
+      "hops_count": {
+        "0": 8,
+        "2": 16
+      },
+      "weighted_by_energy_denominator": {
+        "0": "1/2",
+        "2": "2"
+      },
+      "distinct_permutations": 11
+    },
+    {
+      "n": 5,
+      "hops_count": {
+        "1": 80,
+        "3": 40
+      },
+      "weighted_by_energy_denominator": {
+        "1": "15/8",
+        "3": "5/2"
+      },
+      "distinct_permutations": 25
+    },
+    {
+      "n": 6,
+      "hops_count": {
+        "0": 96,
+        "2": 528,
+        "4": 96
+      },
+      "weighted_by_energy_denominator": {
+        "0": "3/8",
+        "2": "9/2",
+        "4": "3"
+      },
+      "distinct_permutations": 52
+    },
+    {
+      "n": 7,
+      "hops_count": {
+        "1": 1904,
+        "3": 2912,
+        "5": 224
+      },
+      "weighted_by_energy_denominator": {
+        "1": "35/16",
+        "3": "35/4",
+        "5": "7/2"
+      },
+      "distinct_permutations": 112
+    },
+    {
+      "n": 8,
+      "hops_count": {
+        "0": 2176,
+        "2": 23040,
+        "4": 14592,
+        "6": 512
+      },
+      "weighted_by_energy_denominator": {
+        "0": "5/16",
+        "2": "15/2",
+        "4": "15",
+        "6": "4"
+      },
+      "distinct_permutations": 231
+    },
+    {
+      "n": 9,
+      "hops_count": {
+        "1": 71424,
+        "3": 221184,
+        "5": 69120,
+        "7": 1152
+      },
+      "weighted_by_energy_denominator": {
+        "1": "315/128",
+        "3": "315/16",
+        "5": "189/8",
+        "7": "9/2"
+      },
+      "distinct_permutations": 471
+    }
+  ],
+  "odd_moment_checks": [
+    {
+      "n": 3,
+      "odd_girth": 3,
+      "first_moment_total": 216,
+      "first_offdiag": 24
+    },
+    {
+      "n": 5,
+      "odd_girth": 5,
+      "first_moment_total": 40800,
+      "first_offdiag": 2388
+    },
+    {
+      "n": 7,
+      "odd_girth": 7,
+      "first_moment_total": 12888960,
+      "first_offdiag": 543084
+    },
+    {
+      "n": 6,
+      "odd_girth": 5,
+      "first_moment_total": 48960,
+      "first_offdiag": 2388
+    }
+  ],
+  "four_cycle_hop_coefficient_histogram": {
+    "1": 8,
+    "4": 2
+  },
+  "wedge_dispersion": [
+    {
+      "n": 5,
+      "gap": 6.381966011250104,
+      "ratio_gap_k2": 4.041427188906436
+    },
+    {
+      "n": 6,
+      "gap": 5.0,
+      "ratio_gap_k2": 4.5594532639052
+    },
+    {
+      "n": 9,
+      "gap": 2.588525872190226,
+      "ratio_gap_k2": 5.311018231497352
+    },
+    {
+      "n": 32,
+      "gap": 0.22909981336450577,
+      "ratio_gap_k2": 5.942442051156583
+    }
+  ]
+}

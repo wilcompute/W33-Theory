@@ -1,0 +1,60 @@
+{
+  "geometry": [
+    {
+      "q": 2,
+      "points": 15,
+      "edges": 45,
+      "cycle_rank": 31,
+      "triangle_coordinates": 15,
+      "quadrangle_coordinates": 16,
+      "incidence_tree_depth": 4
+    },
+    {
+      "q": 3,
+      "points": 40,
+      "edges": 240,
+      "cycle_rank": 201,
+      "triangle_coordinates": 120,
+      "quadrangle_coordinates": 81,
+      "incidence_tree_depth": 4
+    },
+    {
+      "q": 5,
+      "points": 156,
+      "edges": 2340,
+      "cycle_rank": 2185,
+      "triangle_coordinates": 1560,
+      "quadrangle_coordinates": 625,
+      "incidence_tree_depth": 4
+    },
+    {
+      "q": 7,
+      "points": 400,
+      "edges": 11200,
+      "cycle_rank": 10801,
+      "triangle_coordinates": 8400,
+      "quadrangle_coordinates": 2401,
+      "incidence_tree_depth": 4
+    }
+  ],
+  "random_cycle_controls": 320,
+  "random_cycle_max_residual": {
+    "3": 7.947987303456224e-16,
+    "4": 2.010699415441723e-15,
+    "5": 6.5505510578078555e-15,
+    "6": 1.9310941734573817e-14,
+    "7": 7.532895947818254e-14,
+    "8": 3.4908829970777165e-13,
+    "9": 1.4849233618420085e-12,
+    "10": 1.0139123448415412e-11
+  },
+  "W33_loop_reads": 201,
+  "W33_max_loop_error": 9.43689570931383e-16,
+  "incidence_conjugate_passive_probability_residual": 1.3322676295501878e-15,
+  "nonreal_W33_incidence_flux": [
+    0.6335507430267955,
+    -0.7737011412749728
+  ],
+  "detuned_eight_cycle_flux_error": 5.002266277759561e-14,
+  "universal_antiunitary_probability_residual": 2.3314683517128287e-15
+}

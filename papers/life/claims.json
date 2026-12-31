@@ -7943,5 +7943,117 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13157_sky.py",
   "kill": "larger worlds with noise that grows towards long waves"
+ },
+ {
+  "id": "L1136",
+  "claim": "A supplied autonomous activation triangle at zero activation penalty has exact universal blank-bank revival at T=2pi/sqrt(J squared+3h squared), giving a deterministic entangling three-qutrit exchange phase",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/activation.py",
+  "kill": "failure of the irrep Krylov blocks or revival"
+ },
+ {
+  "id": "L1137",
+  "claim": "For positive activation exchange weights the first odd-permutation vacuum history occurs at odd girth; weighted shortest irreducible cycle histories satisfy a Motzkin recurrence with the central binomial coefficient at equal amplitudes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/activation.py",
+  "kill": "a shorter odd history or a failed exact weighted recurrence"
+ },
+ {
+  "id": "L1138",
+  "claim": "On even periodic six-circle radial lattices of side at least four exactly six added translation-invariant two-hop chord types are necessary and sufficient for local nonlinear radius injectivity near homogeneous radii",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/gravity.py",
+  "kill": "a five-type injective map or failure of doubled chord spectral bound"
+ },
+ {
+  "id": "L1139",
+  "claim": "Actual central-difference spatial metric is locally reconstructible with six alternate added chord types, but has exact nonlinear hidden radial configurations for periods divisible by four",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/gravity.py",
+  "kill": "failure of polarization or sign-pair degeneracy"
+ },
+ {
+  "id": "L1140",
+  "claim": "Enlarged chord-radius holonomic constraints commute and reduce canonically with invariant momentum p+J transpose pi; six additional comparison types enable quasi-local metric-momentum gauge and reciprocal gradient forces",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/gravity.py",
+  "kill": "failed Poisson identity or normal-matrix inversion"
+ },
+ {
+  "id": "L1141",
+  "claim": "Promoting the supplied static brightness residual directly to a TT spacetime squared-residual action yields a fourth-order defective normal generator with additional non-Einstein solutions unless residual initial constraints are supplied",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/bright_residual.py",
+  "kill": "a failed TT variation or secular-mode identity"
+ },
+ {
+  "id": "L1142",
+  "claim": "Passive positive auxiliary quadratic relaxation cannot convert bounded local squared-Laplacian stiffness of order k to the fourth into positive ordinary order k squared stiffness",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/bright_residual.py",
+  "kill": "a violated Schur complement bound"
+ },
+ {
+  "id": "L1143",
+  "claim": "Independent integer link rounding constructs exact compact lifts with transverse sine mean and uniformly subgaussian soft noise; gauge-averaged covariance is exactly two pi squared over three times curl times curl transpose",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/photon.py",
+  "kill": "incorrect wrapping or conditional covariance"
+ },
+ {
+  "id": "L1144",
+  "claim": "Any exact stochastic compact lift family with smooth periodic mean has a strictly positive averaged linear small-link-displacement variance lower bound at fixed Wilson coupling, excluding globally mean-square differentiable lifts under arbitrary couplings",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/photon.py",
+  "kill": "a failure of the integer variance or periodicity/Haar floor argument"
+ },
+ {
+  "id": "L1145",
+  "claim": "Canonical antiunitary fixing 20 Majoranas has square minus one, forcing Kramers doublets for any pure Hermitian quartic Majorana Hamiltonian in the supplied ten-complex-mode chiral atom",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/chiral.py",
+  "kill": "failed antiunitary transformation or invariant quartic"
+ },
+ {
+  "id": "L1146",
+  "claim": "A gauge, spin and parity invariant grade-six repair of the five-charge atom has unique neutral even singlet ground with certified gap greater than 1010/1081 and exactly zero grade-two traces",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/chiral.py",
+  "kill": "failed rational characteristic root bounds or a hidden bilinear"
+ },
+ {
+  "id": "L1147",
+  "claim": "Native equality-phase contact is exactly transversal on two Steane lanes in seven ququarts and all 1785 single-column Pauli contact faults correct under ideal outer recovery, including previously undetected chirality",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/protected.py",
+  "kill": "a failed transversal phase or a malignant single column"
+ },
+ {
+  "id": "L1148",
+  "claim": "The W(3,q) point graph admits integral loop basis of rooted line triangles and q to the fourth chordless quadrangles via an incidence spanning tree",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/novel.py",
+  "kill": "a failed integral generation/recovery"
+ },
+ {
+  "id": "L1149",
+  "claim": "Calibrated population Taylor coefficients of isolated weighted cycles with signed scalar detuning recover both Wilson flux quadratures without complex phase readout, while undetuned bipartite histories hide conjugate flux",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/novel.py",
+  "kill": "failure of the coefficient identity or passive conjugation invariance"
+ },
+ {
+  "id": "L1150",
+  "claim": "Two exact calibrated incommensurate continuous-time unitary samples determine arbitrary finite Hermitian generator including noncommuting alternatives; adjoint process samples determine it modulo additive scalar",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/clock_spectrum.py",
+  "kill": "a nontrivial two-sample alias at irrational ratio"
+ },
+ {
+  "id": "L1151",
+  "claim": "Golden-ratio calibrated clock durations yield explicit inverse Lipschitz spectral bound with sharp inverse-bandwidth-squared scaling from Fibonacci near aliases",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/dynamical_selection_20261231/clock_spectrum.py",
+  "kill": "failure of overlap identity, quadratic irrational norm, or Fibonacci witness"
  }
 ]
