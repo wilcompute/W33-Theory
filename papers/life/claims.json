@@ -10358,5 +10358,82 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/chiral.py",
   "kill": "incorrect charge history denominator or sign"
+ },
+ {
+  "id": "L1481",
+  "claim": "The paired singlet family tiles six-site qubits from three colors onward",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/colors.py",
+  "kill": "a nonscalar pair"
+ },
+ {
+  "id": "L1482",
+  "claim": "Block penalties preserve minimum parent locality three for this construction",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/colors.py",
+  "kill": "a two-local selector"
+ },
+ {
+  "id": "L1483",
+  "claim": "One balanced two-hub tree passes the unknown link test",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/cuts.py",
+  "kill": "a second passing split"
+ },
+ {
+  "id": "L1484",
+  "claim": "Nine balanced cuts expose a joint electric gap of one ninth",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/bridge.py",
+  "kill": "different joint spectrum"
+ },
+ {
+  "id": "L1485",
+  "claim": "Bare bridge loss has two distinct imperfect optimal fidelities",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/trine.py",
+  "kill": "a better recovery"
+ },
+ {
+  "id": "L1486",
+  "claim": "Twenty-seven coherent three-route choices repair the bridge",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/trine.py",
+  "kill": "a surviving bridge signal"
+ },
+ {
+  "id": "L1487",
+  "claim": "Electric variance gap on a leaky cut equals twice the stiffness product",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/response.py",
+  "kill": "a different mixed difference"
+ },
+ {
+  "id": "L1488",
+  "claim": "Sector shell assignment gives a conditional inverse radius mass gap",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/response.py",
+  "kill": "failed sector compression"
+ },
+ {
+  "id": "L1489",
+  "claim": "Color with electric charge retains total variation one over eighteen",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/response.py",
+  "kill": "different charge weights"
+ },
+ {
+  "id": "L1490",
+  "claim": "Two tilted doublets lift the aligned null direction",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/higgs.py",
+  "kill": "a surviving null vector"
+ },
+ {
+  "id": "L1491",
+  "claim": "Universal trace weighting selects equal non-Abelian indices only at three colors",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/local_color_20261231/higgs.py",
+  "kill": "another equal-index family size"
  }
 ]

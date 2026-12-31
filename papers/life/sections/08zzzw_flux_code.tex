@@ -1,0 +1,70 @@
+\section{Which gauge links can forget a qubit?}\label{sec:flux-code}
+A test of the force-as-correction idea is to give the field itself to an adversary. Can a flux measurement read the memory? In the six-port example the answer changes when we move one wire. Even a perfect measurement of either non-Abelian representation alone misses the effect.
+
+\subsection{Three colors minimize the port count in a specified family}
+Take $2N$ distinguishable fundamentals of $SU(N)$, each also a weak doublet. By Schur--Weyl duality the color singlet multiplicity carries the symmetric-group diagram $[2^N]$, the sign twist of $[N,N]$. Thus one can calculate color permutations on an auxiliary spin-half singlet, multiplying each transposition by minus one. Weak permutations act on a second spin-half singlet without the sign. These auxiliary spins describe multiplicities, not extra particles.
+
+Tile the two spin systems in parallel with six-site blocks carrying Section~\ref{sec:gauge-code}'s qubit, using singlet pairs for the remainder in each system. This encodes $\lfloor N/3\rfloor$ qubits. Indeed, averaging any two-site operator over the two global groups leaves a linear combination of identity, color swap, weak swap and their product. Inside a block use the original test. Across blocks the compression of every one-leg observable in a block is its normalized trace times identity by independent spin rotations. Expanding the swaps in one-leg matrix units therefore proves the cross-block test, including their product. A three-leg logical witness in one block survives. A common uniform rail carrying one compensator of charge $-2N$ also preserves the test. Four sites cannot correct one unknown fault, since losing either half would permit cloning. Thus three colors are minimal here, while larger color counts work too. A direct single-block embedding through $N=8$ gives maximum scalarity residual below $2\,10^{-15}$. \C{L1481}
+
+The three-body parent also extends. In the global singlet sector penalize nonzero spin on each block and spectator pair in each spin description by the block spin squared, translating auxiliary swaps with the sign above. These two-body penalties commute with within-block permutations. Apply the earlier three-body certificate per block, then take sufficiently large block and global Casimir penalties in that order. If needed, the rail is selected by a squared excitation-number penalty about one plus exchange symmetry penalties. Conversely a positive shifted two-local parent, globally averaged and compressed with all other blocks and the rail fixed, would select the original two vectors inside their 25-dimensional multiplicity by pair terms, contradicting L1452. \C{L1482}
+
+\subsection{From a common frame to independent local frames}
+For the six ports with the 831-dimensional syndrome span of L1451 take a tree of links with normalized Haar measure on $G=SU(3)\times SU(2)\times U(1)$. The encoded wavefunction is
+\[
+ \Psi_b(U)=\bigotimes_{i=0}^5 D_i(U_{r\to i})\,\psi_b ,
+\]
+where the tensor product acts on the collective codeword and each path product transports from root to leaf. This is an isometry. Under $U_{pc}\mapsto h_cU_{pc}h_p^{-1}$ the root rotation cancels on the singlet and the leaf rotations are precisely the matter action. Rerooting leaves the state unchanged. For background on gauging maps see \href{https://arxiv.org/abs/2108.11402}{Gauging the bulk}.
+
+Consider two hubs connected by a bridge, each other edge ending at a port. For one unknown link fault Knill--Laflamme requires scalar compression of products of errors on any two links. For finite-rank kernels fix all unchanged links. Cutting the two changed edges leaves at most three components. Root in the middle one. Relative transports in the matter inner product reduce to one common rotation per outer component because downstream paths cancel. This suffices also for bounded faults by strong approximation. The rail contributes a common scalar factor. For adjacent edges independent right translations at the shared root realize arbitrary rotations on the two outer components, so the test is necessary there too. Pure non-Abelian translations leave the rail untouched.
+
+Here is the finite test. Independent collective rotations per component span the commutant of the within-component permutations, separately for color and weak. A common rotation is redundant on singlets. Twirl the logical diagonal difference and cross term over those permutations. Both must vanish by orthogonal projection onto that commutant. In the pentad coordinates the permutation signs cancel in conjugation, so the sums are integral after clearing normalizations. All leaf pairs pass. Each of the fifteen two-against-four bridges passes a known erasure, but each fails in combination with at least one adjacent outside leaf. Of ten balanced splits only $012|345$ passes even a known bridge erasure, and it passes with every leaf. This classification concerns these two-hub trees. \C{L1483}
+
+Add chords while retaining tree transport and multiply the state by any normalized logical-independent scalar gauge-invariant function of the links. The same sufficient test works pointwise in the kernels, since the additional factors merely reweight scalar inner products. This includes multiplication by Wilson-loop phases on nonflat connections. It does not cover general electric evolution interleaved with matter hopping.
+
+\subsection{A joint electric measurement and a coherent repair}
+On a balanced cut, color can be singlet or octet (the opposite triple cannot supply a conjugate decuplet), and weak spin can be $1/2$ or $3/2$. Label the higher choices $c,w=1$. The rail gives independent $Y=\pm1/2$ with equal weights. Independent gauge actions at the two bridge ends force the reduced link operator to be scalar within each Peter--Weyl block by Schur's lemma. Its weights are the triple representation probabilities, by expanding the path rotation in representation matrix coefficients. Thus these probabilities exhaust what the bare bridge can read.
+
+Let $M_{cw}$ denote the four effects compressed to the qubit. If $a,b,d$ are the three pentad transpositions of the triple, $F=(I-a-b-d+ab+ba)/6$ selects color singlet in the first factor and high weak spin in the second. Compress the four products of $F,I-F$ with the two code matrices. On $012$ the probabilities in binary order are $(1/4,0,1/2,1/4)$. On the other nine cuts both marginals remain scalar, but
+\[
+ M_{cw}-\tfrac12\mathrm{tr}(M_{cw})I
+ =(-1)^{c+w}(n_z Z+n_x X)/18 .
+\]
+The joint probability gap is $1/9$. In particular all these sectors obey the same center constraint of L1477, which cannot detect this leakage. \C{L1484}
+\[
+\begin{array}{c|c|c}
+\text{triples containing port zero}&(n_z,n_x)&F_{\rm opt}\\\hline
+013,025,035&(1/2,\sqrt3/2)&0.959516\\
+014,023,034&(1/2,-\sqrt3/2)&0.959516\\
+015,024,045&(-1,0)&0.956266
+\end{array}
+\]
+Here $F_{\rm opt}$ is optimal entanglement fidelity for a maximally mixed logical input after known bridge loss. Indeed the reference and bridge have classical sector blocks $M_{cw}^T/2$ tensored with fixed internal states. By purification overlap, maximize squared fidelity with a product of the maximally mixed reference and an arbitrary bridge state. Dephasing and replacing sector interiors cannot decrease fidelity. Optimizing the sector weights by Cauchy--Schwarz gives
+\[
+ F_{\rm opt}=\tfrac14\sum_{cw}(\mathrm{tr}\sqrt{M_{cw}})^2
+ =\tfrac12(1+\sum_{cw}\sqrt{\det M_{cw}}).
+\]
+See also \href{https://arxiv.org/abs/0907.5391}{B\'eny and Oreshkov} on environment criteria. \C{L1485}
+
+Choose one route from each row. On a common fixed graph permute the input ports accordingly under the coherent control of a retained three-state register initially uniform. The complementary channel of bridge loss averages the three reduced links because the register is traced out on the environment side. The three vectors sum to zero. All 27 choices therefore correct bridge erasure exactly. Equal total weights per direction are necessary within these nine routes, so two cannot suffice. Giving the environment the route label restores the leak. This construction requires coherent access to the register for recovery and makes no claim about unknown faults on that register. \C{L1486}
+
+\subsection{When flux fluctuations weigh differently}
+Supply electric energy $E_{cw}=3uc+v(3/4+3w)+E_0$ with positive stiffnesses, using quadratic Casimirs and absorbing the common hypercharge energy into $E_0$. On each leaky cut the eigenvalue separation of the compressed observable $f(E)$ is
+\[
+ \frac{|f(E_{11})-f(E_{10})-f(E_{01})+f(E_{00})|}{9}.
+\]
+The mean energy is blind, but the variance differs by $2uv$ between the two axis states. Their characteristic functions differ in magnitude by $4|\sin(3ut/2)\sin(3vt/2)|/9$. Thus sector revivals can hide the contrast at a chosen time. On the safe bridge the three occupied levels have successive gaps $3u,3v$, so spectroscopy can calibrate both without learning the qubit. \C{L1487}
+
+As a conditional test assign the static shell relation of L1180 to each energy sector before compression, $M=E-G_{\rm N}E^2/(2r)$ with $0<G_{\rm N}E/r<1$. The compressed mass gap is $G_{\rm N}uv/r$, and the magnitude of its radial derivative at fixed stiffnesses is $G_{\rm N}uv/r^2$. Applying the relation to the mean instead gives zero gap. Both prescriptions give zero on the protected cut and the balanced coherent repair. This is a distinction between source prescriptions, not a derivation of gravity or a claim that a link is a spherical shell. \C{L1488}
+
+\subsection{Changing the observer and testing the coupling assumption}
+An observer retaining color and only $Q=T_3+Y$ sees weak-sector distributions $(1,2,1)/4$ on $-1,\ldots,1$ and $(1,2,2,2,1)/8$ on $-2,\ldots,2$. This follows from uniform magnetic weights and the rail. The octet with $|Q|=2$ retains gap $1/36$. Total variation between the axis states drops from $2/9$ to $1/18$. Electric charge alone is blind. Coarse observation reduces leakage without restoring exact erasure correction. \C{L1489}
+
+For two unit Higgs doublets $(0,1)$ and $(\sin(\theta/2),\cos(\theta/2))$, form the real Gram matrix of their stacked responses to $g\sigma_i/2,g'I/2$. Its determinant is $g^6g'^2\sin^2(\theta/2)/16$. Alignment leaves the null direction $(0,0,g',g)$, while misalignment in $0<\theta\leq\pi$ leaves none. This identifies the stabilizer for supplied condensates. It does not select a vacuum or physically discard the massive fields. \C{L1490}
+
+Tracing the L1446 family with $Y=y/(2N)$ and fundamental index $1/2$ gives
+\[
+ I_c=2,\qquad I_w=(N+1)/2,\qquad I_Y=(N+1)(N+2)/(2N).
+\]
+Equal non-Abelian indices select three. If inverse squared couplings are proportional to these traces with one universal coefficient then $\sin^2\theta_W=N/[2(N+1)]$, giving the familiar $3/8$ at three. Doubling the response weight of leptons without changing any anomaly count gives $15/44$ instead. The correction conditions do not imply the common coefficient or a low-energy prediction. \C{L1491}
+
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/local_color_20261231}{executable tests and exact sector tables} separate the code identities from the supplied dynamics.
