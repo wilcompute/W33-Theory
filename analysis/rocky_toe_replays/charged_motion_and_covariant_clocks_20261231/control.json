@@ -1,0 +1,839 @@
+{
+  "cats": {
+    "10": {
+      "accepted": [
+        1,
+        146,
+        11874,
+        705900,
+        34329738
+      ],
+      "all_fault_cases": [
+        1,
+        403,
+        78537,
+        9859499,
+        896172029
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": 7,
+      "distinct_single_signatures": 41,
+      "idle_gap_reachability_safe": true,
+      "locations": 47,
+      "max_spread": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeated_path_checks": 36,
+      "sequence": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "width": 10
+    },
+    "12": {
+      "accepted": [
+        1,
+        176,
+        17035,
+        1195258,
+        67824134
+      ],
+      "all_fault_cases": [
+        1,
+        507,
+        125163,
+        20049177,
+        2342976678
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": 9,
+      "distinct_single_signatures": 51,
+      "idle_gap_reachability_safe": true,
+      "locations": 59,
+      "max_spread": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeated_path_checks": 44,
+      "sequence": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "width": 12
+    },
+    "18": {
+      "accepted": [
+        1,
+        258,
+        35473,
+        3450168,
+        266111678
+      ],
+      "all_fault_cases": [
+        1,
+        751,
+        277017,
+        66900175,
+        11897112703
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": 13,
+      "distinct_single_signatures": 75,
+      "idle_gap_reachability_safe": true,
+      "locations": 87,
+      "max_spread": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "repeated_path_checks": 68,
+      "sequence": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "width": 18
+    },
+    "4": {
+      "accepted": [
+        1,
+        46,
+        1769,
+        38996,
+        528578
+      ],
+      "all_fault_cases": [
+        1,
+        91,
+        3555,
+        77985,
+        1057050
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checks": 1,
+      "distinct_single_signatures": 11,
+      "idle_gap_reachability_safe": true,
+      "locations": 11,
+      "max_spread": [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "repeated_path_checks": 12,
+      "sequence": [
+        [
+          0,
+          1
+        ]
+      ],
+      "width": 4
+    }
+  },
+  "choi_gate": {
+    "branches": 4,
+    "clifford_corrections_verified": 4,
+    "residual": 1.115843566803606e-16
+  },
+  "code": {
+    "bad5_orbit_shared_support": [
+      {
+        "canonical": [
+          0,
+          1,
+          2,
+          7,
+          14
+        ],
+        "complement_subword_masks": [
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ]
+        ],
+        "multiplicity": 7203,
+        "type": [
+          1,
+          1,
+          3
+        ]
+      },
+      {
+        "canonical": [
+          0,
+          1,
+          7,
+          8,
+          14
+        ],
+        "complement_subword_masks": [
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ]
+        ],
+        "multiplicity": 64827,
+        "type": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "canonical": [
+          0,
+          1,
+          2,
+          7,
+          8
+        ],
+        "complement_subword_masks": [
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            0,
+            31
+          ]
+        ],
+        "multiplicity": 6174,
+        "type": [
+          2,
+          3
+        ]
+      }
+    ],
+    "d": 9,
+    "degenerate_low_weight_patterns": 94955,
+    "full_bell_masks": [
+      85,
+      102,
+      120,
+      10880,
+      13056,
+      15360,
+      1392640,
+      1671168,
+      1966080,
+      178257920,
+      213909504,
+      251658240,
+      22817013760,
+      27380416512,
+      32212254720,
+      2920577761280,
+      3504693313536,
+      4123168604160,
+      373833953443840,
+      448600744132608,
+      527765581332480,
+      30788204740615,
+      31026843861888,
+      31028737474560,
+      47850746040811520,
+      57420895248973824,
+      67553994410557440,
+      6124895493223874560,
+      7349874591868649472,
+      8646911284551352320,
+      783986623132655943680,
+      940783947759187132416,
+      1106804644422573096960,
+      100350287760979960791040,
+      120420345313175952949248,
+      141670994486089356410880,
+      12844836833405434981253120,
+      15413804200086521977503744,
+      18133887294219437620592640,
+      1644139114675895677600399360,
+      1972966937611074813120479232,
+      2321137573660088015435857920,
+      210449806678514646732851118080,
+      252539768014217576079421341696,
+      297105609428491265975789813760,
+      17332218424655031556772986880,
+      17466560306860169732403757056,
+      17467626316025670138561822720,
+      65071948065922990983
+    ],
+    "full_bell_weights": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12,
+      12,
+      12,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12,
+      12,
+      12,
+      18,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12,
+      12,
+      12,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12,
+      12,
+      12,
+      18
+    ],
+    "full_verification": {
+      "cat_data_controlled_Paulis": 2064,
+      "cat_pair_checks": 872,
+      "cat_prep_CNOTs": 1672,
+      "max_cat_width": 18,
+      "stabilizer_measurements": 392,
+      "syndrome_rounds": 4
+    },
+    "generator_masks": [
+      85,
+      102,
+      120,
+      10880,
+      13056,
+      15360,
+      1392640,
+      1671168,
+      1966080,
+      178257920,
+      213909504,
+      251658240,
+      22817013760,
+      27380416512,
+      32212254720,
+      2920577761280,
+      3504693313536,
+      4123168604160,
+      373833953443840,
+      448600744132608,
+      527765581332480,
+      30788204740615,
+      31026843861888,
+      31028737474560
+    ],
+    "k": 1,
+    "logical_mask": 115591,
+    "n": 49,
+    "new_syndromes_by_weight": {
+      "0": 1,
+      "1": 49,
+      "2": 1078,
+      "3": 14070,
+      "4": 121373
+    },
+    "raw_bell_masks": [
+      170,
+      204,
+      240,
+      21760,
+      26112,
+      30720,
+      2785280,
+      3342336,
+      3932160,
+      356515840,
+      427819008,
+      503316480,
+      45634027520,
+      54760833024,
+      64424509440,
+      5841155522560,
+      7009386627072,
+      8246337208320,
+      747667906887680,
+      897201488265216,
+      1055531162664960,
+      61576409481230,
+      62053687723776,
+      62057474949120,
+      231183
+    ],
+    "raw_bell_weights": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12,
+      12,
+      12,
+      10,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      12,
+      12,
+      12,
+      10
+    ],
+    "raw_verification": {
+      "cat_data_controlled_Paulis": 1040,
+      "cat_pair_checks": 440,
+      "cat_prep_CNOTs": 840,
+      "max_cat_width": 12,
+      "stabilizer_measurements": 200,
+      "syndrome_rounds": 4
+    },
+    "syndrome_table_size": 136571,
+    "total_weight5": 1906884,
+    "weight5_known_odd": 179193,
+    "weight5_logical_cover_multiplicity": {
+      "3": 64827,
+      "7": 6174,
+      "9": 7203
+    },
+    "weight5_malignant": 78204,
+    "weight5_new_syndrome": 1649487,
+    "weight5_witness": [
+      0,
+      1,
+      2,
+      7,
+      8
+    ],
+    "weight9_logical_supports": 2401
+  },
+  "offline_T_choi_preparation": {
+    "deterministic_five_fault_malignant": 306576963084,
+    "deterministic_minimum_malignant_order": 5,
+    "equal_location_det_p5_coefficient": "1311106665316/84375",
+    "equal_location_det_p5_float": 15539041.959300742,
+    "equal_location_joint_shared_support_p5_coefficient": "296662364236/84375",
+    "equal_location_joint_shared_support_p5_float": 3515998.390945185,
+    "equal_location_strict_p9_coefficient": "21891117630439127/12814453125",
+    "equal_location_strict_p9_float": 1708314.620756719,
+    "joint_shared_support_breakdown": [
+      {
+        "accepted_signature_patterns": 7,
+        "type": [
+          1,
+          1,
+          3
+        ],
+        "weighted_per_support": 83971
+      },
+      {
+        "accepted_signature_patterns": 7,
+        "type": [
+          1,
+          2,
+          2
+        ],
+        "weighted_per_support": 83971
+      },
+      {
+        "accepted_signature_patterns": 7,
+        "type": [
+          2,
+          3
+        ],
+        "weighted_per_support": 83971
+      }
+    ],
+    "joint_shared_support_heralded_five_fault_malignant": 6566868084,
+    "joint_shared_support_reduction": 0.9785800341358306,
+    "local_signature_weights": {
+      "0": 5,
+      "1": 9,
+      "2": 7,
+      "3": 6,
+      "4": 3,
+      "5": 2,
+      "6": 2,
+      "7": 2
+    },
+    "online_locations": 294,
+    "strict_minimum_malignant_order": 9,
+    "strict_nine_fault_malignant": 1051333099411,
+    "total_fault_assignments_by_order": [
+      1,
+      1764,
+      1544529,
+      894982648,
+      386091353571,
+      132261793892676,
+      37476543421282875,
+      9034059495167025984,
+      1891221850896307977348,
+      349269310955405170637776
+    ]
+  },
+  "online_choi_transmission": {
+    "deterministic_five_fault_malignant": 17132619504,
+    "deterministic_minimum_malignant_order": 5,
+    "equal_location_det_p5_coefficient": "1187937320416/253125",
+    "equal_location_det_p5_float": 4693085.710285432,
+    "equal_location_joint_shared_support_p5_coefficient": "599258274496/253125",
+    "equal_location_joint_shared_support_p5_float": 2367440.096774321,
+    "equal_location_strict_p9_coefficient": "35606431279836592/38443359375",
+    "equal_location_strict_p9_float": 926204.9898529866,
+    "joint_shared_support_breakdown": [
+      {
+        "accepted_signature_patterns": 3,
+        "type": [
+          1,
+          1,
+          3
+        ],
+        "weighted_per_support": 20956
+      },
+      {
+        "accepted_signature_patterns": 3,
+        "type": [
+          1,
+          2,
+          2
+        ],
+        "weighted_per_support": 20956
+      },
+      {
+        "accepted_signature_patterns": 3,
+        "type": [
+          2,
+          3
+        ],
+        "weighted_per_support": 20956
+      }
+    ],
+    "joint_shared_support_heralded_five_fault_malignant": 1638843024,
+    "joint_shared_support_reduction": 0.9043436980773796,
+    "local_signature_weights": {
+      "0": 4,
+      "1": 7,
+      "2": 5,
+      "3": 4
+    },
+    "online_locations": 196,
+    "strict_minimum_malignant_order": 9,
+    "strict_nine_fault_malignant": 102207871276,
+    "total_fault_assignments_by_order": [
+      1,
+      980,
+      474418,
+      151254572,
+      35726071549,
+      6667835099072,
+      1024237983242656,
+      133178091878452544,
+      14962376889477535672,
+      1475397597446676424864
+    ]
+  }
+}

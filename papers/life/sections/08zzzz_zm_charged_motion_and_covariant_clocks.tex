@@ -1,0 +1,432 @@
+\section{Charged protected motion, covariant clocks and physical shape selection}
+\label{sec:chargedmotioncovariant}
+The dated \texttt{charged\_motion\_and\_covariant\_clocks}
+packet develops seven distinct comparators and mathematical
+constraints. These are tests of supplied local dynamics,
+not assertions that the physical laws have all been derived.
+
+\subsection{Finite vacuum shape stress without a volume cutoff}
+The flat native Cs\'asz\'ar-times-circle period Gram is
+\[
+ B^{\mathsf T}B=\begin{pmatrix}7&3.5&0\\3.5&7&0\\0&0&9\end{pmatrix},
+ \quad V=21\sqrt3/2.
+\]
+For a supplied massive scalar on these physical periods,
+Poisson summation of the vacuum proper-time integral,
+subtracting the zero-winding infinite-space term, gives
+finite shape-dependent energy per real oscillator degree
+\[
+ E(B,\theta)=-\frac{V}{4\pi^2}
+ \sum_{n\ne0}\cos(2\pi\theta\cdot n)\,
+ f_m(|Bn|^2),\qquad
+ f_m(x)=\frac{m^2 K_2(m\sqrt x)}x .
+\]
+Here $\theta$ is a supplied flat character (two real
+degrees for an ordinary charged complex field).
+At fixed flat physical volume local volume counterterms
+do not change this comparison. It is a continuum spectral
+comparator, not a bare native quantum-cell sum.
+Four proper-time integrals independently test the Bessel
+formula, and exponential winding tail bounds control the
+positive-mass numerical sums. \C{L1820}
+
+For the five orthonormal symmetric traceless strain
+directions $H_a$, deform physical periods by $e^{sH_a}$.
+Writing $x=|Bn|^2=r^2$ gives
+$\sum_a(x'_a)^2=8x^2/3$, $\sum_a x''_a=20x/3$.
+The Bessel recurrence yields
+\[
+ \frac83x^2 f_m''+\frac{20}3xf_m'
+ =\frac23\left(m^4K_2(mr)+\frac{m^3}{r}K_3(mr)\right)>0.
+\]
+The periodic boson energy has a negative overall sign:
+its five-shape Hessian trace is strictly negative at
+every flat shape of fixed volume. Thus no stationary
+shape can be a local minimum for a positive sum of
+periodic scalar species. At mass .7 the native axial
+stationary strain is $-.14988036$, with negative
+Hessian eigenvalues $-.484444,-.192024,-.192024$
+and positive $.101712,.101712$. It is a saddle.
+\C{L1821}
+
+A freely minimized bosonic holonomy prefers the trivial
+character term by term. Even with a single ternary
+character fixed, a primitive integral period in its
+kernel can collapse by $\ell$ while perpendicular
+lengths scale as $\ell^{-1/2}$. Its parallel contribution
+diverges as $-V\zeta(4)/(\pi^2\ell^4|Bn|^4)$;
+nonparallel contributions are exponentially suppressed
+at positive mass apart from polynomial longitudinal
+density. Thus each such fixed-character energy has a
+negative unbounded degeneration, not a global stable
+shape. All 27 sectors and 81 collapse controls are tested.
+This does not exclude metastable twisted extrema or
+more general species mixtures. \C{L1822}
+
+Periodic fermionic sign reverses the vacuum energy;
+positive summands diverge on lattice degeneration, so
+Mahler compactness at fixed covolume gives a minimizer
+modulo basis changes. An equal-count mixture with
+lighter periodic fermionic degrees and heavier bosonic
+degrees likewise has positive kernel differences
+and a residual positive $1/r^2$ degeneration.
+At equal native volume and mass .7, FCC and BCC
+fermionic shape Hessians are both positive in all five
+directions with respective smallest .0362615 and
+.0121432 (operator tail less than $1.61\cdot10^{-7}$
+and $2.78\cdot10^{-5}$); simple cubic is a saddle.
+FCC has lower energy among these three tested shapes.
+The equal-count .7-fermion/2-boson example also has
+positive FCC/BCC Hessians. This is a concrete
+constructive energetic alternative, not unique global
+lattice selection or a derivation of matter content.
+\C{L1823}
+
+Under $B\mapsto aB$, energy scales as
+$E(aB,m)=E(B,am)/a$, so periodic mean pressure obeys
+$p=(E-m\partial_mE)/(3V)$ and $p/\rho>1/3$ for positive
+mass (opposite statistics flips both signs).
+Positive fermionic energy in this model is not
+vacuum-like dark energy. Independently summing all
+27 ternary characters filters windings to $3\mathbb Z^3$:
+$\sum_\theta E(B,\theta)=E(3B,0)$.
+At mass .7 the sum is $-.0018763171$ versus
+$-.0957436384$ for the original trivial sector, despite
+the cover volume being 27 times larger.
+This Bloch cover identity is not an absolute energy law
+for event counts. \C{L1824}
+
+\subsection{Covariant record fluid closes the local nonlinear brackets}
+Consider the worldline mass $m(P,X)$ from a supplied
+conservative kinetic-temperature scalar $X=-(\nabla\phi)^2/2$,
+$T=\sqrt{2X}$, and use the earlier bidirectional
+primitive count generating function as a mass shift.
+An Eulerian current-density action is
+\[
+ S_m=\int [\sqrt{-g}(X^2-nm(P,X))
+       +J^\mu(\partial_\mu\vartheta+P\partial_\mu R)]d^4x ,
+ \quad n=\sqrt{-g_{\mu\nu}J^\mu J^\nu}/\sqrt{-g}.
+\]
+This gives proper-time record rate $u^\mu\partial_\mu R=m_P$,
+conserved $P$ along the fluid and mandatory interaction
+stress $-nm_X\partial_\mu\phi\partial_\nu\phi$.
+The bath is a scalar proxy, not automatic thermodynamics.
+\C{L1825}
+
+With $w_i=\partial_i\vartheta+P\partial_iR$,
+$j=p_\vartheta/\sqrt h$, $P=p_R/p_\vartheta$,
+$D=\sqrt{m^2+h^{ij}w_iw_j}$, scalar normal derivative
+$Y$ and $X=(Y^2-|\nabla\phi|^2)/2$, eliminate the
+spatial current. The Hamiltonian density is
+\[
+ \mathcal H_m=\sqrt h[(p_\phi/\sqrt h)Y-X^2+jD],\quad
+ p_\phi/\sqrt h=(2X-j m m_X/D)Y .
+\]
+On a regular Legendre branch the envelope derivatives
+obey exactly
+$\sum_A\mathcal H_{p_A}\mathcal H_{\partial_i q_A}
+=h^{ij}(p_\phi\phi_j+p_\vartheta\vartheta_j+p_RR_j)$.
+The resulting local matter normal bracket is the
+standard momentum constraint; normal cross-gravity
+lapse terms cancel ultralocally, giving full Einstein
+hypersurface-deformation closure for arbitrary gradients.
+This is an explicit interacting classical matter-clock
+realization of closure, with supplied covariant action,
+not a proof that native quantum exchange generates
+Einstein gravity. Eight independent nonzero-$P$ FLRW
+integrations conserve stress to $5.33\cdot10^{-15}$;
+omitting interaction stress fails.
+Positive rate/mass alone do not ensure stability:
+explicit kinetic and gradient-sign witnesses survive.
+A $P$-independent addition to $m(P,X)$ leaves record
+rate unchanged while altering stress. \C{L1826}
+
+With calibrated microscopic tick parameters, forward
+and reverse counts separately have Poisson mean
+pair sufficient to infer temperature and duration.
+Signed mean alone aliases both Schwarzschild positions
+from the preceding pass; separate means recover durations
+200 and 604.935 in the prescribed units. Four hundred
+thousand samples show large finite-record uncertainty
+and high-count RMS .030131 versus local Fisher bound
+.030072. A calibrated clock needs the joint count,
+not just its net signed value. \C{L1827}
+
+\subsection{Actual Gauss charge carrying protected information}
+Supply positive/negative unit mobile fermionic carriers
+and compact integer electric links with
+$\mathrm{div}E=n_+-n_-$. Each vertex has the two
+neutralized fixed-charge affine memories. On the
+code-plus-one-retained-loss space define normalized basis
+$V_{d,0}=C\ket d$, $V_{d,i}=\sqrt q F_i C\ket d$.
+The extended swap acts by
+$V_{a,i}\otimes V_{b,j}\mapsto V_{b,i}\otimes V_{a,j}$,
+leaving physical loss syndromes fixed.
+For link $x\to y$, dress the charge hop
+$f^\dagger_{y,s}U_{xy}^s f_{x,s}$ with that swap.
+It preserves Gauss exactly. With payload isometry
+$J$ placing logical information at the occupied node,
+\[
+ H_{\rm dressed}J=J(H_{\rm gauge}\otimes I_{\rm logical}).
+\]
+Thus the charge and its quantum label actually propagate
+together, with fixed final retained-memory-loss recovery.
+For $q=5$ the certificate checks 16,900 swap and 32,500
+loss intertwining basis identities. Explicit controlled
+swap decompositions conjugate bare-link hopping;
+a charge-conditioned phase follows from the oscillator
+of the previous pass coupled to bounded memory-direction
+pair density plus local charge occupation.
+These controls are supplied and the direct local hop
+may have high body order. \C{L1828}
+
+On a 17-site open neutral pair the full Gauss basis has
+289 states, 1,088 oriented charge hops and 9,792
+payload-isometry checks. Field energy $\sigma|x-y|$
+creates a confined but propagating composite; increasing
+$\sigma$ from zero to six at time six lowers mean
+separation from 7.006 to .132534 while center variance
+remains nonzero (5.733). In relative coordinate the
+continuous lattice comparator has hopping
+$J_K=2t\cos(K/2)$ and potential $\sigma|r|$.
+Strong-coupling band shift is
+$-2J_K^2/\sigma+3J_K^4/\sigma^3+\cdots$,
+with finite-resolvent bounds; at $\sigma=32,K=0,t=1$
+energy $-.2485533$ agrees with fourth-order
+approximation $-.2485352$.
+A separate actual compact plaquette comparator has
+144 cutoff-four Gauss states, 560 matter and 256 loop
+hops; magnetic coupling changes both electric energy
+and loop expectation, with matter-field entanglement
+about 1.67 nats in the checked control. \C{L1829}
+
+Loss of the mobile charge itself into independent
+site-tagged retained modes preserves the internal payload
+but exposes its position to the reservoir. The resulting
+dephasing has maximum system-only entangled-state recovery fidelity
+$1/L$ for an $L$-site spatial maximally entangled input;
+a coherent all-site scalar transfer instead commutes
+with the matched hopping. This is a crucial distinction
+between error correction of internal memory and that
+of physical position. Supplied charged carriers and
+gauge couplings remain separate primitives; these
+results do not derive elementary charges. \C{L1830}
+
+\subsection{Nonperturbative acoustic bounds with elementary magnetic dipoles}
+To go beyond the coexact/closed-sheet restricted model,
+retain a different, explicitly physical integer face
+polarization register $r$, in addition to the gauge
+Dirac-sheet record. On the lifted transverse coordinate
+$x$, supply
+$H=U\|E\|^2/2+K\|Cx+2\pi r\|^2/2
++\mu\|r\|^2/2-h\sum_p(T_p+T_p^\dagger)$,
+where $T_p$ shifts one physical $r_p$ and creates an
+elementary unit monopole pair. The $\mu>0$ polarization
+energy is physical, not gauge-equivalent to arbitrary
+choice of Dirac sheet; it supplies a string cost.
+Hopping is actual and arbitrary in strength.
+
+The finite-time Trotter path integral has Gaussian
+$x$ and positive-definite Bessel increment weights for
+integer $r$. Integrating $x$ and applying Poisson
+summation to the positive dual weight gives
+Gaussian domination for arbitrary temporal sources.
+With $K_{\rm eff}=K\mu/(\mu+4\pi^2K)>0$,
+the exact all-frequency transverse susceptibility obeys
+\[
+ \frac{K_{\rm eff}\lambda}{\nu^2+UK_{\rm eff}\lambda}
+ \leq\chi_E(i\nu)\leq
+ \frac{K\lambda}{\nu^2+UK\lambda}.
+\]
+The canonical commutator relates electric and coordinate
+response; integrating the sandwich gives
+$\tfrac12\sqrt{K_{\rm eff}/U}\sqrt\lambda\leq
+\mathrm{Var}(E_f)\leq
+\tfrac12\sqrt{K/U}\sqrt\lambda$.
+This is genuine volume-uniform acoustic-band support
+for elementary dipole hopping nonperturbatively in $h$
+in this physical polarization model. The lower bound
+collapses as $\mu\to0$; it is not a solution of the
+pure Dirac-sheet compact cosine theory. Six Trotter
+controls and nine grid Hamiltonian responses check
+the domination bounds. \C{L1831}
+
+The same positive Fourier measure gives the exact
+Euclidean Wilson influence functional bounds for any
+spacetime transverse conserved current $J$:
+\[
+ e^{-JG_{\rm eff}J/2}\leq
+ \langle e^{iJx}\rangle\leq e^{-JG_0J/2}.
+\]
+This yields uniform positive leading projected charged
+hopping in three dimensions. Fifteen full Fourier controls
+through $L=64$ give for one example $U=.5,K=2,\mu=15$
+scaled susceptibility at least .27533845 and
+link overlap at least .909423.
+A supplied small charged-motion comparator gives
+projected overlap .9402941 and second-order self-energy
+.2260485, matched by finite hopping extrapolation.
+These are Wilson-current and leading charge response
+bounds, not a nonperturbative on-shell dressed matter
+cone or a sharp-pole mass proof. \C{L1832}
+
+\subsection{Selecting the ordinary lift by occupancy and repairing cooperatively}
+The previous six relator-loop carrier model can select
+a lift at zero temperature using genuine fermionic
+occupancy. Fill the lowest eight one-particle orbitals
+of a relator ring. For arbitrary positive local hoppings,
+a Perron bound says the scalar ground energy at a flux
+is no smaller than at zero, strictly larger for nontrivial
+flux. Eightfold internal degeneracy saturates this bound
+precisely at trivial relator Wilson operator. For common
+uniform hopping, a global total charge of 45--48 across
+the six rings selects the nine strict ordinary lifts,
+whereas half-filling 120 selects seven projective-sign
+assignments. Thus occupancy, not simply bare statistics,
+decides the energetic preference. An actual metric-dependent
+triangular-bipyramid link comparison has projective
+square penalty stiffness eigenvalues $8-4\sqrt2$ and
+$8-8\sqrt2$ in the common and differential strain
+directions respectively. This local comparator exposes
+anisotropic softening but does not derive the physical
+carrier filling or Einstein stress tensor. \C{L1833}
+
+Neutral-pair defect moves in the previous frame energy
+have leading two-step amplitude $-2h^2/J$ and connect
+to a larger resonant manifold: all 756 pair-resonant
+states allow four neutral single moves.
+A much better cooperative repair acts on both sides
+of an original shared face, not all faces in an old
+tetrahedron as one block. Each shared block contains
+twelve elementary bit corrections; the coarse old
+tetrahedron energy for $r$ selected incident faces
+is $J(4,4,6,6,0)_r$, with the boundary defects canceled
+by paired sides. Exact 12-bit subset dynamic programs
+for all 64 local contexts and full native 3,024-flip
+replay give a schedule with peak only $3J$ above
+the initial 504-defect energy and final zero. This
+is also the exact minimum within the sequential
+complete-shared-face-block class. The unrestricted
+barrier is bounded between $J$ and $3J$, not the
+previous 53--77$J$ restricted complete-tetrahedron
+barrier. The physical metric remains flat.
+Cooperation can drastically change a supplied frame
+syndrome force, not prove physical gravity. \C{L1834}
+
+\subsection{Conditional matter coherence can distinguish rival gauge laws}
+Reconstruct the ten native root mirrors, 40
+$A_2^3$, 36 $A_5A_1$ and 27 $D_5$ laws and the 27
+matter weights. The minimum mutation probabilities are
+$4/16$ (one tetrahedral law), $4/16$ (six $A_5A_1$
+rivals), and $6/16$ respectively. The earlier parallel
+majority repair cannot select the observed family
+among these rivals.
+The actual normalized subgroup Casimir on the 27 has
+equal mean but spectra:
+$A_2^3:1^{27}$,
+$A_5A_1:(21/19)^{15},(33/38)^{12}$,
+$D_5:(9/8)^{16},(9/10)^{10},0^1$.
+At any fixed positive inverse temperature, thermal
+free energy necessarily favors nonconstant energy
+over the uniform law with equal mean by strict Jensen.
+A physical carrier or scoring protocol must be
+specified to drive a different selection.
+\C{L1835}
+
+A coherent retained-clock Bell protocol supplies
+such a conditional alternative. After correcting
+the common six-tick phase, score
+$S=p_{\rm ret,6}+p_{\rm ret,8}
+|\operatorname{tr} e^{-2igH}|^2/27^2$.
+The tetrahedral law retains $(12,0)/16$ short/long
+weights; each equally faithful $A_5A_1$ rival retains
+$(10,2)/16$. Consequently the tetrahedron score
+is .75, other tied rivals strictly lower except at
+discrete revivals; there is no fit to a differential
+coherence parameter. One can replace the full Casimir
+by sum of squares of actual Hermitian root-exchange
+operators, normalized by common mean: the spectra
+are again scalar on $A_2^3$ but nonconstant on its
+rivals, giving the same generic selection.
+The operation needs a relative reference/uncompute
+and erasure of branch timing. Recovering the
+erased information or canceling the phase removes
+the preference. It is not yet autonomous selection.
+\C{L1836}
+
+The 60 actual Standard Model color/weak paths and
+120 candidate extra-neutral hypercharges from the
+parallel work are audited with 7,200 continuous
+root transition identities. All give the indicated
+$\sin^2\theta_W=3/8$ normalization and the rank-three
+blind charge sector obeys $M_3=0$, $M_4=M_2^2/12$,
+where $M_k=\operatorname{tr}Y^k$.
+All candidate standard hypercharges have $M_2=5$,
+$M_6=1775/1296$, but none is stationary for the
+sixth moment at fixed norm. Thus this coherence
+selection does not derive observed hypercharge
+by anomaly cancellation or low moment constraints
+alone. The correction to the parallel law's
+fading factor is also independently checked by
+its exact quartic spectral polynomial. \C{L1837}
+
+\subsection{Rejection offline, not on unknown data}
+Reconstruct concatenated Steane $[[49,1,9]]_2$.
+Among 1,906,884 five-error supports, 78,204 yield
+leading malignant minimum-distance decoding,
+precisely the five-subsets of 2,401 weight-nine
+logical supports. Shared-support heralding removes
+all mixed-signature leading errors: on a minimum
+logical support no proper nonzero normalizer
+subset is possible, since subtracting a stabilizer
+or a smaller logical would contradict minimality.
+The exact direct injection leading count drops
+from 306,576,963,084 to 6,566,868,084.
+Four-fault cat schedules at widths 4, 10, 12, 18
+use 1, 7, 9, 13 pair checks rather than
+12, 36, 44, 68; more than 15 billion modeled
+four-fault assignments are checked. Accepted full
+Bell preparation has residual at most four sites
+under the specified four-round and ideal recovery
+model. \C{L1838}
+
+Perform strict T injection offline on one half of
+the verified encoded Bell pair, rejecting a bad
+resource before touching unknown data.
+Strict accepted wrong frame first occurs at order
+nine, with 1,051,333,099,411 weighted assignments
+in the stated census. Online T-Choi transmission
+has 196 locations and deterministic Clifford frame;
+the four ideal branches agree to $1.12\cdot10^{-16}$.
+Under equal-location independent Pauli noise, the
+leading deterministic online failure coefficient
+drops by about 69.8 percent relative to direct
+injection, while offline strict logical failures
+start at order nine. The composed accepted resource,
+offline injection and online transmission correct
+up to four total modeled physical faults with ideal
+final recovery, excluding independent logical raw
+magic errors and unmodeled noise. This avoids
+destroying unknown data by online strict rejection,
+not a full fault-tolerance threshold. \C{L1839}
+
+The active-root energy used in the law comparator
+also admits a more physical supplied interaction.
+Let $V=h\operatorname{stack}_\alpha X_\alpha$ be
+the amplitudes for each actual positive-root address
+reservoir, and $H=\left(\begin{smallmatrix}
+0&V^\dagger\\V&\Delta I\end{smallmatrix}\right)$.
+Then the exact lower band on eigenvalue $k$ of
+$\sum_\alpha X_\alpha^2$ is
+$E(k)=(\Delta-\sqrt{\Delta^2+4h^2k})/2$.
+The three spectra of $k$ are
+$4^{27}$, $8^{15},6^{12}$, and $10^{16},8^{10},0$.
+Actual 270-, 459- and 567-dimensional diagonalizations
+agree below $1.6\cdot10^{-15}$.
+This derives scalar versus differential matter response
+from a single supplied primitive transition amplitude,
+not merely an assigned Casimir eigenvalue.
+It still supplies law-dependent address reservoirs
+and the conditional coherence protocol, so is not
+a complete vacuum selection or unique coupling prediction.
+\C{L1840}

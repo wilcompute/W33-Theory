@@ -1,0 +1,253 @@
+{
+  "calibration": {
+    "Fisher_det": "A*B*e**2",
+    "finite_sample": [
+      {
+        "CR_bound": 0.9509497065905728,
+        "relative_RMS": 2.1896403242728075,
+        "scale": 1.0,
+        "valid_fraction": 0.86622
+      },
+      {
+        "CR_bound": 0.30071670130950434,
+        "relative_RMS": 0.32561518127857036,
+        "scale": 10.0,
+        "valid_fraction": 0.99987
+      },
+      {
+        "CR_bound": 0.09509497065905727,
+        "relative_RMS": 0.09582329337009039,
+        "scale": 100.0,
+        "valid_fraction": 1.0
+      },
+      {
+        "CR_bound": 0.030071670130950433,
+        "relative_RMS": 0.030131334313521094,
+        "scale": 1000.0,
+        "valid_fraction": 1.0
+      }
+    ],
+    "inverse_log_time_information": "(A*E**2 + B*E**2 + 2*B*E*e + B*e**2)/(A*B*e**2)",
+    "same_signed_rate_cases": [
+      {
+        "forward_mean": 73.57588823428847,
+        "inferred_proper_time": 200.0,
+        "inferred_temperature": 5.0,
+        "lapse": 0.2,
+        "relative_uncertainty_lower_bound": 0.9509497065905728,
+        "reverse_mean": 60.238842382440424,
+        "signed_mean": 13.337045851848046
+      },
+      {
+        "forward_mean": 29.38386381296519,
+        "inferred_proper_time": 604.935101726113,
+        "inferred_temperature": 1.6530698865822344,
+        "lapse": 0.6049351017261146,
+        "relative_uncertainty_lower_bound": 1.6682636179457262,
+        "reverse_mean": 16.046817961119157,
+        "signed_mean": 13.337045851846032
+      }
+    ]
+  },
+  "homogeneous": [
+    {
+      "P": 0.08,
+      "T_initial": 0.7,
+      "clock_rate_range": [
+        0.0120793071316336,
+        0.013513243347218547
+      ],
+      "comoving_count": 0.5,
+      "conditional_variance": 0.054938532931705295,
+      "conservation_residual": 2.220446049250313e-16,
+      "final_T": 0.372749268446284,
+      "final_u": 6.642136294476379,
+      "fixed_current_acoustic_range": [
+        0.3317041500683083,
+        0.33324041053524334
+      ],
+      "lapse_reparameterization_residual": 2.091660178393795e-12,
+      "omitting_interaction_stress_residual": 0.0002968124637956482,
+      "record": 0.026151219286776283,
+      "shift_charge_residual": 1.3898882045282335e-11
+    },
+    {
+      "P": 0.08,
+      "T_initial": 0.7,
+      "clock_rate_range": [
+        0.011141502266666475,
+        0.013513154564751951
+      ],
+      "comoving_count": 1.0,
+      "conditional_variance": 0.050343796079663154,
+      "conservation_residual": 4.440892098500626e-16,
+      "final_T": 0.330885430134253,
+      "final_u": 9.539977314051459,
+      "fixed_current_acoustic_range": [
+        0.3294204047296185,
+        0.333147611090922
+      ],
+      "lapse_reparameterization_residual": 1.2434497875801753e-12,
+      "omitting_interaction_stress_residual": 0.0007827252774386118,
+      "record": 0.025454665566760196,
+      "shift_charge_residual": 1.7853940548206992e-11
+    },
+    {
+      "P": 0.08,
+      "T_initial": 1.4,
+      "clock_rate_range": [
+        0.00816934121449962,
+        0.013498127672000414
+      ],
+      "comoving_count": 0.5,
+      "conditional_variance": 0.08759541049647268,
+      "conservation_residual": 1.7763568394002505e-15,
+      "final_T": 0.5812915852250329,
+      "final_u": 13.9715320738705,
+      "fixed_current_acoustic_range": [
+        0.33328020345117954,
+        0.33336759191706494
+      ],
+      "lapse_reparameterization_residual": 1.4461321029557439e-11,
+      "omitting_interaction_stress_residual": 9.781271906206257e-05,
+      "record": 0.024218969068200168,
+      "shift_charge_residual": 5.978062489475633e-11
+    },
+    {
+      "P": 0.08,
+      "T_initial": 1.4,
+      "clock_rate_range": [
+        0.00816934121449962,
+        0.013513243057750033
+      ],
+      "comoving_count": 1.0,
+      "conditional_variance": 0.08533534780285539,
+      "conservation_residual": 5.329070518200751e-15,
+      "final_T": 0.5522064048571427,
+      "final_u": 16.299882293657152,
+      "fixed_current_acoustic_range": [
+        0.3331986516939801,
+        0.3334018568863746
+      ],
+      "lapse_reparameterization_residual": 1.5706547173977015e-11,
+      "omitting_interaction_stress_residual": 0.0002124817482336283,
+      "record": 0.024477624211936746,
+      "shift_charge_residual": 7.889600084354242e-11
+    },
+    {
+      "P": 0.2,
+      "T_initial": 0.7,
+      "clock_rate_range": [
+        0.0084820828201134,
+        0.010213035647378223
+      ],
+      "comoving_count": 0.5,
+      "conditional_variance": 0.05221450176444914,
+      "conservation_residual": 2.220446049250313e-16,
+      "final_T": 0.3731472051428408,
+      "final_u": 6.646875557446314,
+      "fixed_current_acoustic_range": [
+        0.32975633326264536,
+        0.33346807153739516
+      ],
+      "lapse_reparameterization_residual": 2.063238468963391e-12,
+      "omitting_interaction_stress_residual": 0.0007474145054167103,
+      "record": 0.019732294428131174,
+      "shift_charge_residual": 1.3873902027228269e-11
+    },
+    {
+      "P": 0.2,
+      "T_initial": 0.7,
+      "clock_rate_range": [
+        0.0084820828201134,
+        0.010213065484189411
+      ],
+      "comoving_count": 1.0,
+      "conditional_variance": 0.047721978440327883,
+      "conservation_residual": 4.440892098500626e-16,
+      "final_T": 0.3319188549758456,
+      "final_u": 9.54829670102392,
+      "fixed_current_acoustic_range": [
+        0.3246548456344776,
+        0.33360243433232306
+      ],
+      "lapse_reparameterization_residual": 1.234568003383174e-12,
+      "omitting_interaction_stress_residual": 0.001969749172784141,
+      "record": 0.019590254315507153,
+      "shift_charge_residual": 1.825056772375433e-11
+    },
+    {
+      "P": 0.2,
+      "T_initial": 1.4,
+      "clock_rate_range": [
+        0.0008665018431681312,
+        0.009639440021853449
+      ],
+      "comoving_count": 0.5,
+      "conditional_variance": 0.08530945532807735,
+      "conservation_residual": 5.329070518200751e-15,
+      "final_T": 0.5812528895741821,
+      "final_u": 13.975267334630713,
+      "fixed_current_acoustic_range": [
+        0.33325207181699634,
+        0.33344474215844805
+      ],
+      "lapse_reparameterization_residual": 1.4530598946294049e-11,
+      "omitting_interaction_stress_residual": 0.00019837823447055314,
+      "record": 0.013857891850719695,
+      "shift_charge_residual": 6.06585892626299e-11
+    },
+    {
+      "P": 0.2,
+      "T_initial": 1.4,
+      "clock_rate_range": [
+        0.0008665018431681312,
+        0.009854225249730807
+      ],
+      "comoving_count": 1.0,
+      "conditional_variance": 0.08299933046798257,
+      "conservation_residual": 5.329070518200751e-15,
+      "final_T": 0.5521593727563104,
+      "final_u": 16.307255992359266,
+      "fixed_current_acoustic_range": [
+        0.3331024465127651,
+        0.33355615740872524
+      ],
+      "lapse_reparameterization_residual": 1.5724310742371017e-11,
+      "omitting_interaction_stress_residual": 0.00043262521169040724,
+      "record": 0.014390879351875583,
+      "shift_charge_residual": 7.790523781636693e-11
+    }
+  ],
+  "local_bracket": {
+    "explicit_elimination_derivatives": 2,
+    "homogeneous_conservation": "0",
+    "proper_clock_identity": true,
+    "spatial_bracket_components": 3,
+    "uncorrected_stress_residual": "3*H*T**3*n*(T*mtt + mt)/(-3*T**2 + mtt*n)"
+  },
+  "regularity_failure": [
+    {
+      "Legendre_fold_density": 0.12848315712911335,
+      "P": 0.2,
+      "T": 0.05,
+      "density": 0.2,
+      "gradient_G": 0.0005541466538359358,
+      "gradient_zero_density": 0.2569566719843864,
+      "kinetic_K": -0.004174681985691268,
+      "positive_clock_rate": 1.3732552623671147e-05,
+      "positive_mass": 1.2000030404300792
+    },
+    {
+      "Legendre_fold_density": 0.23295214492867958,
+      "P": 0.2,
+      "T": 0.1,
+      "density": 0.2,
+      "gradient_G": -0.003179731576328974,
+      "gradient_zero_density": 0.15174815878587655,
+      "kinetic_K": 0.004243637027523596,
+      "positive_clock_rate": 0.0007470062610522764,
+      "positive_mass": 1.2001655005199292
+    }
+  ]
+}
