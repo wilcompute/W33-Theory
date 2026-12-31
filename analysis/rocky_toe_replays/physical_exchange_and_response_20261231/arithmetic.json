@@ -1,0 +1,544 @@
+{
+  "PGL_invariant_Frobenius_odd_hamiltonian_rank": 2,
+  "accepted_single_marker_faults": 0,
+  "accepted_two_fault_witnesses": [
+    {
+      "b": 1,
+      "phase_by_negative_count": [
+        0,
+        5,
+        3,
+        1
+      ],
+      "site": 0
+    },
+    {
+      "b": 2,
+      "phase_by_negative_count": [
+        0,
+        3,
+        6,
+        2
+      ],
+      "site": 0
+    },
+    {
+      "b": 3,
+      "phase_by_negative_count": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "site": 0
+    },
+    {
+      "b": 4,
+      "phase_by_negative_count": [
+        0,
+        6,
+        5,
+        4
+      ],
+      "site": 0
+    },
+    {
+      "b": 5,
+      "phase_by_negative_count": [
+        0,
+        4,
+        1,
+        5
+      ],
+      "site": 0
+    },
+    {
+      "b": 6,
+      "phase_by_negative_count": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "site": 0
+    },
+    {
+      "b": 1,
+      "phase_by_negative_count": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "site": 10
+    },
+    {
+      "b": 2,
+      "phase_by_negative_count": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "site": 10
+    },
+    {
+      "b": 3,
+      "phase_by_negative_count": [
+        0,
+        3,
+        6,
+        2
+      ],
+      "site": 10
+    },
+    {
+      "b": 4,
+      "phase_by_negative_count": [
+        0,
+        4,
+        1,
+        5
+      ],
+      "site": 10
+    },
+    {
+      "b": 5,
+      "phase_by_negative_count": [
+        0,
+        5,
+        3,
+        1
+      ],
+      "site": 10
+    },
+    {
+      "b": 6,
+      "phase_by_negative_count": [
+        0,
+        6,
+        5,
+        4
+      ],
+      "site": 10
+    },
+    {
+      "b": 1,
+      "phase_by_negative_count": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "site": 13
+    },
+    {
+      "b": 2,
+      "phase_by_negative_count": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "site": 13
+    },
+    {
+      "b": 3,
+      "phase_by_negative_count": [
+        0,
+        3,
+        6,
+        2
+      ],
+      "site": 13
+    },
+    {
+      "b": 4,
+      "phase_by_negative_count": [
+        0,
+        4,
+        1,
+        5
+      ],
+      "site": 13
+    },
+    {
+      "b": 5,
+      "phase_by_negative_count": [
+        0,
+        5,
+        3,
+        1
+      ],
+      "site": 13
+    },
+    {
+      "b": 6,
+      "phase_by_negative_count": [
+        0,
+        6,
+        5,
+        4
+      ],
+      "site": 13
+    }
+  ],
+  "ambiguous_marker_syndromes": 144,
+  "cubic_coefficients": [
+    1,
+    5,
+    6,
+    1
+  ],
+  "determinant_character_multiplicity": [
+    1,
+    1
+  ],
+  "determinant_eigenvector_support": [
+    14,
+    28
+  ],
+  "determinant_eigenvectors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1,
+    -1,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    1,
+    1
+  ],
+  "diagonal_physical_basis_checks": 343,
+  "doubled_chiral_census": {
+    "-1": 28,
+    "1": 36
+  },
+  "energy_pauli_coefficient": -0.06250000000000008,
+  "final_ideal_marker_reset": true,
+  "frobenius_matrix": [
+    [
+      7,
+      6,
+      2,
+      4,
+      2,
+      2
+    ],
+    [
+      6,
+      7,
+      6,
+      2,
+      2,
+      4
+    ],
+    [
+      0,
+      0,
+      5,
+      2,
+      4,
+      2
+    ],
+    [
+      4,
+      2,
+      0,
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      4,
+      6,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      6,
+      4,
+      6,
+      2,
+      3
+    ]
+  ],
+  "frobenius_sector_commutant": [
+    [
+      19,
+      5
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "gate_count": 19,
+  "local_antiunitary": "X\u2082 X\u2083 K",
+  "marker_code": [
+    49,
+    35,
+    3
+  ],
+  "marker_edge": [
+    3,
+    9
+  ],
+  "marker_logical_count_range": [
+    0,
+    3
+  ],
+  "marker_phase": [
+    2,
+    6,
+    6
+  ],
+  "marker_shift": [
+    5,
+    1,
+    1
+  ],
+  "marker_support": [
+    0,
+    10,
+    13
+  ],
+  "max_gate_body": 3,
+  "minimum_direct_exact_energy_body": 6,
+  "physical_pair_swap_max_support": 2,
+  "point_group_order": 336,
+  "single_fault_timing_census": [
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2220,
+      "data_corrupting_after_marker_recovery": 132,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2214,
+      "data_corrupting_after_marker_recovery": 138,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2208,
+      "data_corrupting_after_marker_recovery": 144,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2208,
+      "data_corrupting_after_marker_recovery": 144,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2208,
+      "data_corrupting_after_marker_recovery": 144,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2208,
+      "data_corrupting_after_marker_recovery": 144,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2208,
+      "data_corrupting_after_marker_recovery": 144,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2208,
+      "data_corrupting_after_marker_recovery": 144,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2208,
+      "data_corrupting_after_marker_recovery": 144,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2226,
+      "data_corrupting_after_marker_recovery": 126,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2268,
+      "data_corrupting_after_marker_recovery": 84,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2310,
+      "data_corrupting_after_marker_recovery": 42,
+      "faults": 2352
+    },
+    {
+      "benign_after_marker_recovery": 2352,
+      "faults": 2352
+    }
+  ],
+  "single_marker_fault_census": {
+    "benign_after_marker_recovery": 44628,
+    "data_corrupting_after_marker_recovery": 2412,
+    "faults": 47040
+  },
+  "syndromes": 2352,
+  "trivial_multiplicity": [
+    3,
+    0
+  ],
+  "verified_pauli_chi": 64
+}

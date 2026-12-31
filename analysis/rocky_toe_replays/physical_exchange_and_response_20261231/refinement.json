@@ -1,0 +1,307 @@
+{
+  "local": {
+    "cases": 3024,
+    "max_static_formula_residual": 6.217248937900877e-15,
+    "max_dynamic_formula_residual": 7.771561172376096e-16
+  },
+  "flip": {
+    "apex_K_change_formula": "k*(12*h*k - 1)/(6*h*(h + k))",
+    "cases": [
+      {
+        "h": "1/5",
+        "k": "1/5",
+        "K_difference_rank": 1,
+        "M_difference_rank": 2,
+        "apex_K_change": "-13/60",
+        "apex_M_change": "1/300",
+        "mass_matrix_difference": [
+          [
+            "-1/450",
+            "-1/450",
+            "-1/450",
+            "1/1800",
+            "1/1800"
+          ],
+          [
+            "-1/450",
+            "-1/450",
+            "-1/450",
+            "1/1800",
+            "1/1800"
+          ],
+          [
+            "-1/450",
+            "-1/450",
+            "-1/450",
+            "1/1800",
+            "1/1800"
+          ],
+          [
+            "1/1800",
+            "1/1800",
+            "1/1800",
+            "1/300",
+            "1/300"
+          ],
+          [
+            "1/1800",
+            "1/1800",
+            "1/1800",
+            "1/300",
+            "1/300"
+          ]
+        ]
+      },
+      {
+        "h": "1/3",
+        "k": "1/4",
+        "K_difference_rank": 0,
+        "M_difference_rank": 2,
+        "apex_K_change": "0",
+        "apex_M_change": "1/240",
+        "mass_matrix_difference": [
+          [
+            "-7/2160",
+            "-7/2160",
+            "-7/2160",
+            "1/2160",
+            "1/864"
+          ],
+          [
+            "-7/2160",
+            "-7/2160",
+            "-7/2160",
+            "1/2160",
+            "1/864"
+          ],
+          [
+            "-7/2160",
+            "-7/2160",
+            "-7/2160",
+            "1/2160",
+            "1/864"
+          ],
+          [
+            "1/2160",
+            "1/2160",
+            "1/2160",
+            "1/240",
+            "7/1440"
+          ],
+          [
+            "1/864",
+            "1/864",
+            "1/864",
+            "7/1440",
+            "1/180"
+          ]
+        ]
+      },
+      {
+        "h": "1",
+        "k": "1",
+        "K_difference_rank": 1,
+        "M_difference_rank": 2,
+        "apex_K_change": "11/12",
+        "apex_M_change": "1/60",
+        "mass_matrix_difference": [
+          [
+            "-1/90",
+            "-1/90",
+            "-1/90",
+            "1/360",
+            "1/360"
+          ],
+          [
+            "-1/90",
+            "-1/90",
+            "-1/90",
+            "1/360",
+            "1/360"
+          ],
+          [
+            "-1/90",
+            "-1/90",
+            "-1/90",
+            "1/360",
+            "1/360"
+          ],
+          [
+            "1/360",
+            "1/360",
+            "1/360",
+            "1/60",
+            "1/60"
+          ],
+          [
+            "1/360",
+            "1/360",
+            "1/360",
+            "1/60",
+            "1/60"
+          ]
+        ]
+      }
+    ]
+  },
+  "actual_torus_flips": {
+    "cases": 1512,
+    "stiffness_difference_signs": {
+      "positive": 1336,
+      "negative": 176
+    },
+    "mass_difference_ranks": {
+      "2": 1512
+    },
+    "volume_residual": 2.7755575615628914e-17,
+    "affine_match_residual": 2.858824288409778e-15
+  },
+  "torus": {
+    "seed_volume": 18.186533479473162,
+    "seed_eigenvalues": [
+      1.81033759895843e-14,
+      5.726111135734438,
+      5.726111135734443,
+      11.199999999999985,
+      11.199999999999987,
+      11.199999999999998,
+      11.200000000000001,
+      11.200000000000003,
+      11.200000000000012
+    ],
+    "refinements": [
+      {
+        "layer": 1,
+        "vertices": 147,
+        "cells": 504,
+        "volume": 18.186533479473233,
+        "lowest_eigenvalues": [
+          3.446041143790066e-14,
+          5.661721292198209,
+          5.661721292198209,
+          10.990569432286119,
+          10.992273340205728,
+          10.99827009771365,
+          10.998498673246036,
+          11.005952680726246,
+          11.007892691969378
+        ],
+        "lowest_bubble_eigenvalue": 239.99999999999997,
+        "bubble_modes": 126,
+        "visible_modes": 126,
+        "constant_static_susceptibility": 0.04449041491979716,
+        "constant_total_spectral_weight": 11.36658342467076,
+        "volume_bound": 18.186533479473162,
+        "euclidean_response": [
+          {
+            "nu": 0.1,
+            "correction_norm": 2.1189413736199014e-07,
+            "constant_response": 4.4488659075152e-06,
+            "upper_bound": 7.5774065578405765e-06,
+            "uniform_depth_upper_bound": 0.000184081596196988
+          },
+          {
+            "nu": 0.5,
+            "correction_norm": 0.00013230847006101605,
+            "constant_response": 0.002777910041026565,
+            "upper_bound": 0.004731148147625693,
+            "uniform_depth_upper_bound": 0.11232240880332371
+          },
+          {
+            "nu": 1.0,
+            "correction_norm": 0.0021106918232195603,
+            "constant_response": 0.04431551896042431,
+            "upper_bound": 0.07546279452063553,
+            "uniform_depth_upper_bound": 1.6731550485545268
+          },
+          {
+            "nu": 2.0,
+            "correction_norm": 0.033377340370514534,
+            "constant_response": 0.7007847263219297,
+            "upper_bound": 1.1925595724244697,
+            "uniform_depth_upper_bound": 20.98001696780305
+          }
+        ]
+      },
+      {
+        "layer": 2,
+        "vertices": 651,
+        "cells": 2016,
+        "volume": 18.186533479473383,
+        "lowest_eigenvalues": [
+          1.771591553690836e-14,
+          5.64913479823937,
+          5.64913479823937,
+          10.948647124700313,
+          10.950456114414584,
+          10.956890450203394,
+          10.957138664014533,
+          10.9651241930745,
+          10.96719000395168
+        ],
+        "lowest_bubble_eigenvalue": 222.58665737407836,
+        "bubble_modes": 630,
+        "visible_modes": 630,
+        "constant_static_susceptibility": 0.052380891267991454,
+        "constant_total_spectral_weight": 13.98964113805632,
+        "volume_bound": 18.186533479473162,
+        "euclidean_response": [
+          {
+            "nu": 0.1,
+            "correction_norm": 2.4946550623334215e-07,
+            "constant_response": 5.237868770433199e-06,
+            "upper_bound": 8.17017366478703e-06,
+            "uniform_depth_upper_bound": 0.000184081596196988
+          },
+          {
+            "nu": 0.5,
+            "correction_norm": 0.00015575862929869872,
+            "constant_response": 0.0032703661711782155,
+            "upper_bound": 0.005100858879600548,
+            "uniform_depth_upper_bound": 0.11232240880332371
+          },
+          {
+            "nu": 1.0,
+            "correction_norm": 0.00248430568612085,
+            "constant_response": 0.0521614651726318,
+            "upper_bound": 0.08133997660265406,
+            "uniform_depth_upper_bound": 1.6731550485545268
+          },
+          {
+            "nu": 2.0,
+            "correction_norm": 0.039255535942084155,
+            "constant_response": 0.8242283523121308,
+            "upper_bound": 1.2842086071783827,
+            "uniform_depth_upper_bound": 20.98001696780305
+          }
+        ]
+      }
+    ]
+  },
+  "retarded_memory": [
+    {
+      "boundary_frequency": 0.5,
+      "hidden_frequency": 17.159383568311664,
+      "max_error": 3.696198671432468e-12,
+      "hidden_oscillation_amplitude": 9.77244830516475e-05
+    },
+    {
+      "boundary_frequency": 1.0,
+      "hidden_frequency": 17.159383568311664,
+      "max_error": 3.897000343949797e-12,
+      "hidden_oscillation_amplitude": 0.0003918970087088219
+    },
+    {
+      "boundary_frequency": 3.0,
+      "hidden_frequency": 17.159383568311664,
+      "max_error": 5.185098878035532e-12,
+      "hidden_oscillation_amplitude": 0.0036259244842351064
+    },
+    {
+      "boundary_frequency": 7.0,
+      "hidden_frequency": 17.159383568311664,
+      "max_error": 1.0205061459506864e-11,
+      "hidden_oscillation_amplitude": 0.022958352195563577
+    }
+  ]
+}

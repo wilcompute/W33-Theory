@@ -1,0 +1,173 @@
+{
+  "four_volume": [
+    {
+      "block": 0,
+      "fourvolume": "21",
+      "stokes_checks": 1512,
+      "tetra": 126,
+      "ticks": 0,
+      "tilted_slabs": [
+        "199/20",
+        "221/20"
+      ]
+    },
+    {
+      "block": 1,
+      "fourvolume": "21",
+      "stokes_checks": 1584,
+      "tetra": 132,
+      "ticks": 4,
+      "tilted_slabs": [
+        "3833/384",
+        "4231/384"
+      ]
+    },
+    {
+      "block": 4,
+      "fourvolume": "21",
+      "stokes_checks": 1776,
+      "tetra": 148,
+      "ticks": 14,
+      "tilted_slabs": [
+        "214775477/21542400",
+        "237614923/21542400"
+      ]
+    },
+    {
+      "block": 8,
+      "fourvolume": "21",
+      "stokes_checks": 2028,
+      "tetra": 169,
+      "ticks": 27,
+      "tilted_slabs": [
+        "2580747798590118071/258991313482598400",
+        "2858069784544448329/258991313482598400"
+      ]
+    },
+    {
+      "block": 16,
+      "fourvolume": "21",
+      "stokes_checks": 2544,
+      "tetra": 212,
+      "ticks": 54,
+      "tilted_slabs": [
+        "498455173551712589357091456133279875643827994402911695474742125546960680595915113213082570760851866833889033487674088262010081555938304158262663784916768644303928901238317201/50016364311967462113577494280929452403324570841623165830498416992743032120041081635545648750986677847105753715712076950994796040986668178861812489927920349460402522155909120",
+        "551888476999604115028035923766238624825987993271174786965724631300642993924947601133376053009868367955331794542279527708880635304781727597835398503569558694364524064035774319/50016364311967462113577494280929452403324570841623165830498416992743032120041081635545648750986677847105753715712076950994796040986668178861812489927920349460402522155909120"
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "depth": 1,
+      "failed_extensions": 0,
+      "ticks_max": 4,
+      "ticks_min": 4,
+      "valid": 4
+    },
+    {
+      "depth": 2,
+      "failed_extensions": 0,
+      "ticks_max": 8,
+      "ticks_min": 7,
+      "valid": 16
+    },
+    {
+      "depth": 3,
+      "failed_extensions": 0,
+      "ticks_max": 12,
+      "ticks_min": 10,
+      "valid": 40
+    },
+    {
+      "depth": 4,
+      "failed_extensions": 0,
+      "ticks_max": 16,
+      "ticks_min": 13,
+      "valid": 160
+    },
+    {
+      "depth": 5,
+      "failed_extensions": 0,
+      "ticks_max": 20,
+      "ticks_min": 16,
+      "valid": 400
+    }
+  ],
+  "homogeneous_reduced": [
+    {
+      "Lambda": 0.0,
+      "energy_residual": 5.528754537520442e-13,
+      "final_u": 1.8640667561491695,
+      "p_phi": 0.25,
+      "volume_error": 1.0920175874673532e-10
+    },
+    {
+      "Lambda": 0.0,
+      "energy_residual": 7.688905068192753e-12,
+      "final_u": 2.6737575592252383,
+      "p_phi": 1.0,
+      "volume_error": 1.358668733075774e-10
+    },
+    {
+      "Lambda": 0.0,
+      "energy_residual": 2.0973223158193832e-11,
+      "final_u": 3.4710169937641884,
+      "p_phi": 2.0,
+      "volume_error": 1.3881074067967347e-10
+    },
+    {
+      "Lambda": 0.02,
+      "energy_residual": 4.311585810601315e-13,
+      "final_u": 2.098359513279177,
+      "p_phi": 0.25,
+      "volume_error": 1.7601253787802307e-11
+    },
+    {
+      "Lambda": 0.02,
+      "energy_residual": 6.571809069155776e-12,
+      "final_u": 2.757659286602482,
+      "p_phi": 1.0,
+      "volume_error": 7.745670771441837e-11
+    },
+    {
+      "Lambda": 0.02,
+      "energy_residual": 2.634135617962663e-11,
+      "final_u": 3.521018724898429,
+      "p_phi": 2.0,
+      "volume_error": 1.237761004801996e-10
+    },
+    {
+      "Lambda": 0.3,
+      "energy_residual": 2.927269537877919e-12,
+      "final_u": 3.4164851311249604,
+      "p_phi": 0.25,
+      "volume_error": 2.4499069439798404e-11
+    },
+    {
+      "Lambda": 0.3,
+      "energy_residual": 6.983247313741003e-12,
+      "final_u": 3.655132465751109,
+      "p_phi": 1.0,
+      "volume_error": 3.497246936490228e-11
+    },
+    {
+      "Lambda": 0.3,
+      "energy_residual": 1.665212412405026e-11,
+      "final_u": 4.145041903203271,
+      "p_phi": 2.0,
+      "volume_error": 5.114575429843171e-11
+    }
+  ],
+  "marked_process": {
+    "conditional_mark_bits": "13/4",
+    "disjoint_unitary_commutator": 0.0,
+    "expected_total_ticks_per_fourvolume": "13/2",
+    "mark_mean_ticks": "13/2",
+    "mark_second_moment": "43",
+    "offdiagonal_retention": 0.7670422710164697,
+    "overlapping_unitary_commutator": 0.5996073743676065,
+    "phase_channel_subdivision_residual": 1.3877787807814457e-16,
+    "poisson_subdivision_residual": 1.1102230246251565e-16,
+    "variance_total_ticks_per_fourvolume": "43"
+  }
+}

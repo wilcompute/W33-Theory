@@ -1,0 +1,649 @@
+{
+  "whitney": [
+    {
+      "b": -0.9,
+      "electric_min_price": 0.2185679838026654,
+      "source_derivative": 0.47341881692699483,
+      "face_probe_derivative": 53.005904157699405,
+      "source_derivative_error": 2.7179369865848457e-11,
+      "face_derivative_error": 2.897962758652284e-09,
+      "lambda_min": 0.2294157338705612,
+      "lambda_max": 1.4529663145135583,
+      "reciprocal_gap": 2.1945374901583246,
+      "dual_mode_error": 8.881784197001252e-15,
+      "gauss_residual": 1.5543122344752192e-15,
+      "mean_flux_residual": 6.661338147750939e-16,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.727272727272728,
+          "relative_spectral_error": 0.5455782962873019,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.5289256198347118,
+          "relative_spectral_error": 0.3387484377252009,
+          "max_range_entries": 105
+        },
+        {
+          "degree": 2,
+          "bound": 0.3846731780616089,
+          "relative_spectral_error": 0.17775241073921966,
+          "max_range_entries": 273
+        },
+        {
+          "degree": 4,
+          "bound": 0.20346349914002493,
+          "relative_spectral_error": 0.07711050308949019,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 8,
+          "bound": 0.056921418788166464,
+          "relative_spectral_error": 0.020956717334854047,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 16,
+          "bound": 0.004455065885679513,
+          "relative_spectral_error": 0.001368152795291122,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 32,
+          "bound": 2.7290466562899875e-05,
+          "relative_spectral_error": 5.741036738449168e-06,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 40,
+          "bound": 2.1359416047080047e-06,
+          "relative_spectral_error": 3.719091350440351e-07,
+          "max_range_entries": 441
+        }
+      ]
+    },
+    {
+      "b": -0.5,
+      "electric_min_price": 0.24743582965269678,
+      "source_derivative": -0.04713063418321912,
+      "face_probe_derivative": 0.31971199309346904,
+      "source_derivative_error": 4.545679804790481e-11,
+      "face_derivative_error": 2.4510114493558888e-09,
+      "lambda_min": 0.2886751345948128,
+      "lambda_max": 0.5773502691896261,
+      "reciprocal_gap": 3.1649007351036893,
+      "dual_mode_error": 1.4210854715202004e-14,
+      "gauss_residual": 1.5543122344752192e-15,
+      "mean_flux_residual": 1.609823385706477e-15,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.3333333333333337,
+          "relative_spectral_error": 0.33333333333333404,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.11111111111111135,
+          "relative_spectral_error": 0.11111111111111183,
+          "max_range_entries": 105
+        },
+        {
+          "degree": 2,
+          "bound": 0.03703703703703716,
+          "relative_spectral_error": 0.03703703703703787,
+          "max_range_entries": 273
+        },
+        {
+          "degree": 4,
+          "bound": 0.004115226337448583,
+          "relative_spectral_error": 0.004115226337448985,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 8,
+          "bound": 5.0805263425291365e-05,
+          "relative_spectral_error": 5.080526342593483e-05,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 16,
+          "bound": 7.743524375139737e-09,
+          "relative_spectral_error": 7.743525154424447e-09,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 32,
+          "bound": 1.798865092451496e-16,
+          "relative_spectral_error": 1.1102230246251565e-15,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 40,
+          "bound": 2.7417544466567777e-20,
+          "relative_spectral_error": 6.661338147750939e-16,
+          "max_range_entries": 441
+        }
+      ]
+    },
+    {
+      "b": -0.2,
+      "electric_min_price": 0.2269947444881204,
+      "source_derivative": -0.08360521667030285,
+      "face_probe_derivative": -5.603886050582666,
+      "source_derivative_error": 3.772415713143573e-11,
+      "face_derivative_error": 2.049652891855658e-09,
+      "lambda_min": 0.3061862178478969,
+      "lambda_max": 0.8164965809277259,
+      "reciprocal_gap": 2.538735954946028,
+      "dual_mode_error": 8.881784197001252e-15,
+      "gauss_residual": 2.4424906541753444e-15,
+      "mean_flux_residual": 3.469446951953614e-15,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.45454545454545503,
+          "relative_spectral_error": 0.4545454545454545,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.20661157024793433,
+          "relative_spectral_error": 0.20661157024793386,
+          "max_range_entries": 105
+        },
+        {
+          "degree": 2,
+          "bound": 0.09391435011269753,
+          "relative_spectral_error": 0.09391435011269733,
+          "max_range_entries": 273
+        },
+        {
+          "degree": 4,
+          "bound": 0.019403791345598703,
+          "relative_spectral_error": 0.019403791345598997,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 8,
+          "bound": 0.0008283156608837676,
+          "relative_spectral_error": 0.000828315660883594,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 16,
+          "bound": 1.5094350349436861e-06,
+          "relative_spectral_error": 1.509435034963147e-06,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 32,
+          "bound": 5.0124670743739784e-12,
+          "relative_spectral_error": 5.012879000787507e-12,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 40,
+          "bound": 9.134190950210045e-15,
+          "relative_spectral_error": 9.2148511043888e-15,
+          "max_range_entries": 441
+        }
+      ]
+    },
+    {
+      "b": 0,
+      "electric_min_price": 0.20879120879120885,
+      "source_derivative": -0.09805579036481187,
+      "face_probe_derivative": -7.726196054720551,
+      "source_derivative_error": 7.18283627021421e-11,
+      "face_derivative_error": 1.5474581616103933e-09,
+      "lambda_min": 0.33333333333333315,
+      "lambda_max": 0.9999999999999999,
+      "reciprocal_gap": 2.1746709954114567,
+      "dual_mode_error": 1.5987211554602254e-14,
+      "gauss_residual": 1.5543122344752192e-15,
+      "mean_flux_residual": 8.604228440844963e-16,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.5000000000000002,
+          "relative_spectral_error": 0.49999999999999956,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.2500000000000002,
+          "relative_spectral_error": 0.24999999999999978,
+          "max_range_entries": 49
+        },
+        {
+          "degree": 2,
+          "bound": 0.12500000000000017,
+          "relative_spectral_error": 0.12499999999999911,
+          "max_range_entries": 77
+        },
+        {
+          "degree": 4,
+          "bound": 0.03125000000000007,
+          "relative_spectral_error": 0.031249999999999223,
+          "max_range_entries": 133
+        },
+        {
+          "degree": 8,
+          "bound": 0.001953125000000008,
+          "relative_spectral_error": 0.0019531249999987788,
+          "max_range_entries": 203
+        },
+        {
+          "degree": 16,
+          "bound": 7.629394531250058e-06,
+          "relative_spectral_error": 7.629394531027955e-06,
+          "max_range_entries": 203
+        },
+        {
+          "degree": 32,
+          "bound": 1.1641532182693652e-10,
+          "relative_spectral_error": 1.1641509978232989e-10,
+          "max_range_entries": 203
+        },
+        {
+          "degree": 40,
+          "bound": 4.547473508864724e-13,
+          "relative_spectral_error": 4.547473508864641e-13,
+          "max_range_entries": 203
+        }
+      ]
+    },
+    {
+      "b": 0.2,
+      "electric_min_price": 0.18776576425515645,
+      "source_derivative": -0.1125707401627384,
+      "face_probe_derivative": -9.511487749673304,
+      "source_derivative_error": 8.055121847316826e-11,
+      "face_derivative_error": 6.288907172802283e-10,
+      "lambda_min": 0.2721655269759083,
+      "lambda_max": 1.224744871391589,
+      "reciprocal_gap": 1.8385636728089751,
+      "dual_mode_error": 1.7763568394002505e-14,
+      "gauss_residual": 2.6645352591003757e-15,
+      "mean_flux_residual": 3.795574965437254e-15,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.6363636363636368,
+          "relative_spectral_error": 0.5503680267753275,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.40495867768595095,
+          "relative_spectral_error": 0.3483787531264225,
+          "max_range_entries": 105
+        },
+        {
+          "degree": 2,
+          "bound": 0.2577009767092417,
+          "relative_spectral_error": 0.19255957361976228,
+          "max_range_entries": 273
+        },
+        {
+          "degree": 4,
+          "bound": 0.10435824676655256,
+          "relative_spectral_error": 0.06764298362402521,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 8,
+          "bound": 0.017113868621439342,
+          "relative_spectral_error": 0.008481361327888348,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 16,
+          "bound": 0.00046024707015867786,
+          "relative_spectral_error": 0.00013744937795179268,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 32,
+          "bound": 3.3287157449801634e-07,
+          "relative_spectral_error": 3.673466264508818e-08,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 40,
+          "bound": 8.95198919021111e-09,
+          "relative_spectral_error": 6.002706109953238e-10,
+          "max_range_entries": 441
+        }
+      ]
+    },
+    {
+      "b": 0.5,
+      "electric_min_price": 0.14964681913127192,
+      "source_derivative": -0.1451368015876946,
+      "face_probe_derivative": -12.952370848704131,
+      "source_derivative_error": 2.4555246724844437e-11,
+      "face_derivative_error": 8.411937812979886e-10,
+      "lambda_min": 0.19245008972987532,
+      "lambda_max": 1.7320508075688765,
+      "reciprocal_gap": 1.3513003877619614,
+      "dual_mode_error": 1.0658141036401503e-14,
+      "gauss_residual": 1.7763568394002505e-15,
+      "mean_flux_residual": 3.1329105976141136e-15,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.7999999999999998,
+          "relative_spectral_error": 0.6778224039722904,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.6399999999999997,
+          "relative_spectral_error": 0.5068207716554975,
+          "max_range_entries": 105
+        },
+        {
+          "degree": 2,
+          "bound": 0.5119999999999997,
+          "relative_spectral_error": 0.34260383684599094,
+          "max_range_entries": 273
+        },
+        {
+          "degree": 4,
+          "bound": 0.32767999999999964,
+          "relative_spectral_error": 0.1734922686865099,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 8,
+          "bound": 0.13421772799999973,
+          "relative_spectral_error": 0.04520883503307216,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 16,
+          "bound": 0.022517998136852395,
+          "relative_spectral_error": 0.0031956937248597272,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 32,
+          "bound": 0.0006338253001141101,
+          "relative_spectral_error": 1.6311702758842195e-05,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 40,
+          "bound": 0.00010633823966279231,
+          "relative_spectral_error": 1.164700706768329e-06,
+          "max_range_entries": 441
+        }
+      ]
+    },
+    {
+      "b": 0.9,
+      "electric_min_price": 0.06795114632148762,
+      "source_derivative": -0.33652633553849837,
+      "face_probe_derivative": -34.87825963372157,
+      "source_derivative_error": 4.227673766621365e-12,
+      "face_derivative_error": 1.7230377125088125e-09,
+      "lambda_min": 0.07647191129018806,
+      "lambda_max": 4.358898943540673,
+      "reciprocal_gap": 0.5577157724493828,
+      "dual_mode_error": 2.6645352591003757e-15,
+      "gauss_residual": 1.9984014443252818e-15,
+      "mean_flux_residual": 5.134781488891349e-16,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.96551724137931,
+          "relative_spectral_error": 0.800429143382437,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.9322235434007129,
+          "relative_spectral_error": 0.6780440716248302,
+          "max_range_entries": 105
+        },
+        {
+          "degree": 2,
+          "bound": 0.9000779039731018,
+          "relative_spectral_error": 0.5370054819368896,
+          "max_range_entries": 273
+        },
+        {
+          "degree": 4,
+          "bound": 0.8390738129784916,
+          "relative_spectral_error": 0.3558132878946939,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 8,
+          "bound": 0.7291893230414885,
+          "relative_spectral_error": 0.15401259309353665,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 16,
+          "bound": 0.5507069641533369,
+          "relative_spectral_error": 0.04013782916071973,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 32,
+          "bound": 0.3141095232372342,
+          "relative_spectral_error": 0.0027247202401237125,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 40,
+          "bound": 0.23722550027489514,
+          "relative_spectral_error": 0.0007098883385752153,
+          "max_range_entries": 441
+        }
+      ]
+    },
+    {
+      "b": 0.99,
+      "electric_min_price": 0.021584959360806663,
+      "source_derivative": -1.07811396186995,
+      "face_probe_derivative": -122.26396131152937,
+      "source_derivative_error": 5.385233592392069e-09,
+      "face_derivative_error": 6.113874775337536e-07,
+      "lambda_min": 0.023629373500277766,
+      "lambda_max": 14.106735979665892,
+      "reciprocal_gap": 0.17358504193723895,
+      "dual_mode_error": 2.220446049250313e-15,
+      "gauss_residual": 1.9984014443252818e-15,
+      "mean_flux_residual": 1.1726730697603216e-15,
+      "polynomial": [
+        {
+          "degree": 0,
+          "bound": 0.9966555183946488,
+          "relative_spectral_error": 0.8156927921930799,
+          "max_range_entries": 21
+        },
+        {
+          "degree": 1,
+          "bound": 0.9933222223465062,
+          "relative_spectral_error": 0.6998084186961946,
+          "max_range_entries": 105
+        },
+        {
+          "degree": 2,
+          "bound": 0.9900000744456817,
+          "relative_spectral_error": 0.5620734961180899,
+          "max_range_entries": 273
+        },
+        {
+          "degree": 4,
+          "bound": 0.9833890740715912,
+          "relative_spectral_error": 0.3782599957409748,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 8,
+          "bound": 0.9702992188926546,
+          "relative_spectral_error": 0.2074385375358696,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 16,
+          "bound": 0.9446399049695469,
+          "relative_spectral_error": 0.06775172218922376,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 32,
+          "bound": 0.8953389948597366,
+          "relative_spectral_error": 0.007223532159136958,
+          "max_range_entries": 441
+        },
+        {
+          "degree": 40,
+          "bound": 0.8716619848308876,
+          "relative_spectral_error": 0.0023585467332984944,
+          "max_range_entries": 441
+        }
+      ]
+    }
+  ],
+  "compact": [
+    {
+      "K": 0.0025,
+      "mean_cos": 0.0012499988118663931,
+      "electric_variance": 3.906244083410105e-06,
+      "perturbative_ratio": 0.999998485352987,
+      "ward_residual": 1.6601845766184287e-19,
+      "moment_lower": 3.9062413941356405e-06,
+      "magnetic_inverse_moment": 1.2499988118665184,
+      "mean_electric_frequency": 2.0000011282821646,
+      "cubic_uniform_cos_bound": 4.807688551540405e-05
+    },
+    {
+      "K": 0.005,
+      "mean_cos": 0.0024999904953500636,
+      "electric_variance": 1.5624905338890063e-05,
+      "perturbative_ratio": 0.999993941688964,
+      "ward_residual": 6.640738306473715e-19,
+      "moment_lower": 1.5624862310610542e-05,
+      "magnetic_inverse_moment": 1.24999524767605,
+      "mean_electric_frequency": 2.000004512931093,
+      "cubic_uniform_cos_bound": 9.615354567603052e-05
+    },
+    {
+      "K": 0.01,
+      "mean_cos": 0.004999923976202557,
+      "electric_variance": 6.249848569938894e-05,
+      "perturbative_ratio": 0.999975771190223,
+      "ward_residual": 2.710505431213761e-18,
+      "moment_lower": 6.249779725408155e-05,
+      "magnetic_inverse_moment": 1.2499809940672775,
+      "mean_electric_frequency": 2.000018048564493,
+      "cubic_uniform_cos_bound": 0.00019230528852238064
+    },
+    {
+      "K": 0.025,
+      "mean_cos": 0.012498813592526864,
+      "electric_variance": 0.00039056592333437955,
+      "perturbative_ratio": 0.9998487637360115,
+      "ward_residual": 1.0842021724855044e-17,
+      "moment_lower": 0.00039053903289633455,
+      "magnetic_inverse_moment": 1.2498813599007557,
+      "mean_electric_frequency": 2.0001126654082815,
+      "cubic_uniform_cos_bound": 0.00048073167654034857
+    },
+    {
+      "K": 0.05,
+      "mean_cos": 0.02499055041822471,
+      "electric_variance": 0.0015615590817707992,
+      "perturbative_ratio": 0.9993978123333114,
+      "ward_residual": 6.678685382510707e-17,
+      "moment_lower": 0.0015611289460432031,
+      "magnetic_inverse_moment": 1.2495275312639476,
+      "mean_electric_frequency": 2.000448695554623,
+      "cubic_uniform_cos_bound": 0.0009612381684231098
+    },
+    {
+      "K": 0.1,
+      "mean_cos": 0.04992571712190108,
+      "electric_variance": 0.00623521673788632,
+      "perturbative_ratio": 0.9976346780618109,
+      "ward_residual": 3.469446951953614e-18,
+      "moment_lower": 0.006228341562645434,
+      "magnetic_inverse_moment": 1.2481430926746155,
+      "mean_electric_frequency": 2.001763764025506,
+      "cubic_uniform_cos_bound": 0.0019206790678238939
+    },
+    {
+      "K": 0.5,
+      "mean_cos": 0.24427529815688973,
+      "electric_variance": 0.1506220154092215,
+      "perturbative_ratio": 0.9639808986190175,
+      "ward_residual": 2.4980018054066022e-15,
+      "moment_lower": 0.1464713302417854,
+      "magnetic_inverse_moment": 1.2214629465566824,
+      "mean_electric_frequency": 2.0273645642672453,
+      "cubic_uniform_cos_bound": 0.009332334119972491
+    },
+    {
+      "K": 1,
+      "mean_cos": 0.4647285093686108,
+      "electric_variance": 0.5526029679459376,
+      "perturbative_ratio": 0.8841647487135,
+      "ward_residual": 9.547918011776346e-15,
+      "moment_lower": 0.5053971403630917,
+      "magnetic_inverse_moment": 1.1626778879805528,
+      "mean_electric_frequency": 2.1040022501187514,
+      "cubic_uniform_cos_bound": 0.017288067030122225
+    },
+    {
+      "K": 2,
+      "mean_cos": 0.6608198408299568,
+      "electric_variance": 1.2209925896394023,
+      "perturbative_ratio": 0.4883970358557609,
+      "ward_residual": 1.6298074001497298e-13,
+      "moment_lower": 1.0936226689531268,
+      "magnetic_inverse_moment": 0.8291101724797266,
+      "mean_electric_frequency": 2.716184125980942,
+      "cubic_uniform_cos_bound": 0.02815580029111066
+    }
+  ],
+  "plaquette_packing": [
+    {
+      "L": 3,
+      "plaquettes": 81,
+      "packing": 14,
+      "maximum_overlap_degree": 12
+    },
+    {
+      "L": 4,
+      "plaquettes": 192,
+      "packing": 44,
+      "maximum_overlap_degree": 12
+    },
+    {
+      "L": 5,
+      "plaquettes": 375,
+      "packing": 69,
+      "maximum_overlap_degree": 12
+    },
+    {
+      "L": 6,
+      "plaquettes": 648,
+      "packing": 138,
+      "maximum_overlap_degree": 12
+    },
+    {
+      "L": 8,
+      "plaquettes": 1536,
+      "packing": 312,
+      "maximum_overlap_degree": 12
+    }
+  ]
+}

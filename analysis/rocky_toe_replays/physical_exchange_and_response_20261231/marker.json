@@ -1,0 +1,237 @@
+{
+  "blocks": 4,
+  "code": "[[49,35,3]]_7",
+  "collinear_triples": 42,
+  "correctable_whole_column_erasure_patterns": 1226,
+  "distinct_nonzero_single_syndromes": 294,
+  "local_counts": {
+    "False": {
+      "invisible": 150,
+      "total": 7260
+    },
+    "True": {
+      "invisible": 156,
+      "total": 7308
+    }
+  },
+  "marker_dual": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pair_accepted_correct": 44325438,
+  "pair_accepted_same_column": 17735730,
+  "pair_distinct_location_cases": 62903289060,
+  "sample_relations": [
+    [
+      [
+        0,
+        10,
+        13
+      ],
+      [
+        1,
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        37,
+        40
+      ],
+      [
+        1,
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        1,
+        8,
+        12
+      ],
+      [
+        1,
+        1,
+        5
+      ]
+    ],
+    [
+      [
+        1,
+        16,
+        24
+      ],
+      [
+        1,
+        5,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        26,
+        32
+      ],
+      [
+        1,
+        5,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        7,
+        11
+      ],
+      [
+        1,
+        1,
+        5
+      ]
+    ],
+    [
+      [
+        2,
+        18,
+        20
+      ],
+      [
+        1,
+        1,
+        5
+      ]
+    ],
+    [
+      [
+        2,
+        25,
+        34
+      ],
+      [
+        1,
+        1,
+        5
+      ]
+    ]
+  ],
+  "single_fault_cases": 355884,
+  "single_faults_corrected": 355884,
+  "single_faults_rejected_strict_postselection": 348516,
+  "stabilizer_minimum_weight": 26,
+  "teleportation_outcome_tests": 49,
+  "teleportation_residual": 7.000544815921814e-17,
+  "transversal_gate_count": {
+    "Bell_inverse_F": 49,
+    "Bell_inverse_SUM": 49,
+    "SUM": 98,
+    "Z": 3,
+    "measurements": 98
+  },
+  "triple_accepted": 69205063644,
+  "triple_accepted_full_logical_failure": 6566462028,
+  "triple_accepted_selected_mode_failure": 945104148,
+  "triple_distinct_column_cases": 7058639570130432,
+  "weight3_marker": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
