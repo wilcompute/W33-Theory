@@ -265,3 +265,13 @@ for i, (l, q) in enumerate(W):
 ax[2].set_xticks(range(3)); ax[2].set_xticklabels([l for l, _ in W], fontsize=8); ax[2].set_ylabel("worlds"); ax[2].set_ylim(0, 17)
 ax[2].legend(handles=[plt.Rectangle((0, 0), 1, 1, color=c, label=l) for l, c in (("$SU(3)^3$", A), ("$SU(6)xSU(2)$", B), ("$SO(10)$", "0.7"))], frameon=False, fontsize=7.5, ncol=2)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_tree.pdf")); f.savefig(os.path.join(H, "fig_tree.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); G = lambda n: [r for p in sorted(glob.glob(os.path.join(H, "..", "..", "data", "toe_pass13170_" + n + ".json"))) for r in json.load(open(p))]
+R = json.load(open(os.path.join(H, "..", "..", "data", "toe_pass13170_five.json")))["rows"]
+for k, c, m, l in (("far", A, "o", "pentagram's rule"), ("near", B, "s", "ordinary swaps")): q = [(r["places"], r["lowest"]) for r in R if r["rule"] == k]; ax[0].plot(*zip(*q), m + "-", color=c, ms=6, lw=1.5, label=l)
+ax[0].axhline(0, color="0.4", ls="--", lw=1); ax[0].annotate("$E_6$", (5, 0), (5.1, .25), fontsize=9); ax[0].annotate("$SU(3)^3$", (4, 1), (4.1, 1.1), fontsize=9); ax[0].set_xlabel("places"); ax[0].set_ylabel("lowest number of the table"); ax[0].legend(frameon=False, fontsize=8, loc="lower left")
+for w, c, m in ((2, B, "s"), (4, A, "o")): q = [(100 * r["exactly_closed"], r["around"]) for r in G("pieces_*") if r["witnesses"] == w and (w == 2 or r["N"] >= 12)]; ax[1].plot(*zip(*q), m, color=c, ms=6, mfc="none", label=f"{w} witnesses")
+ax[1].set_xlabel("loops exactly closed (%)"); ax[1].set_ylabel("order around the world"); ax[1].set_ylim(-.03, 1.08); ax[1].text(20, .83, "alive", fontsize=9); ax[1].text(76, .9, "frozen", fontsize=9); ax[1].text(52, .06, "lost", fontsize=9); ax[1].legend(frameon=False, fontsize=8, loc="center right")
+t = np.linspace(0, 14.2, 50); L = lambda a, b: a - b * t * np.log(10) / 2 / np.pi; a1, a2, a3 = L(59.02, 4.1), L(29.57, -19 / 6), L(8.475, -7)
+for y, c, l, ls in (((5 * a1 - a2) / 4, "0.4", "third force", "-"), (a2, B, "weak force", "-"), (a3, A, "colour", "-")): ax[2].plot(t + 1.96, y, ls, color=c, lw=1.8, label=l)
+ax[2].set_xlabel("energy, log$_{10}$ (GeV)"); ax[2].set_ylabel("1 / strength"); ax[2].legend(frameon=False, fontsize=8)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_five.pdf")); f.savefig(os.path.join(H, "fig_five.png"), dpi=110)

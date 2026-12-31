@@ -300,6 +300,7 @@
 | Law of forces selected by life? (13167) | smallest E6 laws with atoms have 12 carriers, SM one of two; cooled worlds find them if atoms help copying; tests chosen with hindsight |
 | What chooses a law? (13168) | length noted, way forgotten: closure of the short exchanges wins; why they form a tetrahedron is open; retries assumed |
 | Why a tetrahedron? (13169) | splitting tree of five, first split 4+1; then colour+weak is the only law with atoms inside; E6, cooling, advantage of life put in |
+| Why E6? (13170) | five is the last number of places whose far-pair mirrors close; rule itself put in; equal strengths of SU(3)^3 excluded (0.074) |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

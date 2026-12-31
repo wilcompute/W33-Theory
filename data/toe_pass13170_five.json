@@ -1,0 +1,158 @@
+{
+ "rows": [
+  {
+   "rule": "far",
+   "places": 2,
+   "mirrors": 1,
+   "lowest": 2.0,
+   "below_zero": 0,
+   "roots": 2,
+   "rank": 1,
+   "group": "SU(2)"
+  },
+  {
+   "rule": "far",
+   "places": 3,
+   "mirrors": 3,
+   "lowest": 2.0,
+   "below_zero": 0,
+   "roots": 6,
+   "rank": 3,
+   "group": "SU(2)^3"
+  },
+  {
+   "rule": "far",
+   "places": 4,
+   "mirrors": 6,
+   "lowest": 1.0,
+   "below_zero": 0,
+   "roots": 18,
+   "rank": 6,
+   "group": "SU(3)^3"
+  },
+  {
+   "rule": "far",
+   "places": 5,
+   "mirrors": 10,
+   "lowest": -6.907466668049777e-16,
+   "below_zero": 0,
+   "roots": 72,
+   "rank": 6,
+   "group": "E6"
+  },
+  {
+   "rule": "far",
+   "places": 6,
+   "mirrors": 15,
+   "lowest": -1.0000000000000013,
+   "below_zero": 5,
+   "roots": null,
+   "rank": 15,
+   "group": "endless"
+  },
+  {
+   "rule": "far",
+   "places": 7,
+   "mirrors": 21,
+   "lowest": -2.0000000000000013,
+   "below_zero": 6,
+   "roots": null,
+   "rank": 21,
+   "group": "endless"
+  },
+  {
+   "rule": "near",
+   "places": 2,
+   "mirrors": 1,
+   "lowest": 2.0,
+   "below_zero": 0,
+   "roots": 2,
+   "rank": 1,
+   "group": "SU(2)"
+  },
+  {
+   "rule": "near",
+   "places": 3,
+   "mirrors": 3,
+   "lowest": -1.1102230246251565e-16,
+   "below_zero": 0,
+   "roots": 6,
+   "rank": 2,
+   "group": "SU(3)"
+  },
+  {
+   "rule": "near",
+   "places": 4,
+   "mirrors": 6,
+   "lowest": -7.67730784270587e-16,
+   "below_zero": 0,
+   "roots": 12,
+   "rank": 3,
+   "group": "SU(4)"
+  },
+  {
+   "rule": "near",
+   "places": 5,
+   "mirrors": 10,
+   "lowest": -3.1298220406219487e-16,
+   "below_zero": 0,
+   "roots": 20,
+   "rank": 4,
+   "group": "SU(5)"
+  },
+  {
+   "rule": "near",
+   "places": 6,
+   "mirrors": 15,
+   "lowest": -1.0294392285652168e-15,
+   "below_zero": 0,
+   "roots": 30,
+   "rank": 5,
+   "group": "SU(6)"
+  },
+  {
+   "rule": "near",
+   "places": 7,
+   "mirrors": 21,
+   "lowest": -1.7503740771480108e-15,
+   "below_zero": 0,
+   "roots": 42,
+   "rank": 6,
+   "group": "SU(7)"
+  }
+ ],
+ "six_best": -0.8759272909531215,
+ "six_group": null,
+ "five_signs": [
+  [
+   -1.0,
+   -1,
+   89
+  ],
+  [
+   -0.778,
+   -1,
+   1088
+  ],
+  [
+   -0.562,
+   -1,
+   2174
+  ],
+  [
+   -0.489,
+   -1,
+   1088
+  ],
+  [
+   -0.236,
+   -1,
+   154
+  ],
+  [
+   -0.0,
+   6,
+   89
+  ]
+ ]
+}

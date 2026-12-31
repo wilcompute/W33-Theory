@@ -1,0 +1,5 @@
+# Pass 13170 (Claude track)
+
+E6 from a rule: one root per pair of n places, product +-1 for disjoint pairs, 0 for pairs sharing a place: n=4 A2^3, n=5 E6 (lowest eigenvalue exactly 0), n=6 indefinite for every sign choice (512 good signings of n=5 are one switching class, 32 classes left for n=6, best lowest -1); opposite rule gives SU(n) without a last n; grown from one place 12/16 end with tree 4+1 (7 of 11 switch to it, 0 away), 8/16 A2^3, all of these colour+weak; NEGATIVE: blurred clock does not make only the first split count (max 42 per cent), steep odds do; NEGATIVE: equal A2^3 strengths predict alpha_s .074, repairs need 5 or more Higgs-kind fields or doublet extras near 1e8 GeV; Z_N link fields: two witnesses lose or freeze (N 4 to 16), four witnesses ordered with under 40 per cent closed loops.
+
+Builds on Pass 13169 and on L1913, L1914 of the other track. Scripts: toe_pass13170_{five,signs,grow,blur,strength,pieces}.py; data/toe_pass13170_*.json; tests/test_toe_pass13170.py.

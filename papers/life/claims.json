@@ -13655,5 +13655,40 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/coherent_native_repair_20261231/nativeframe.py",
   "kill": "a pair-lift or conjugation mismatch"
+ },
+ {
+  "id": "L1952",
+  "claim": "If each pair of n places has one mirror and mirrors of pairs without a common place have product plus or minus one, those with one product zero, then four places build SU(3)xSU(3)xSU(3), five build E6 and six or more build no compact group for any choice of signs; five sits exactly on the border",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13170_signs.py",
+  "kill": "a choice of signs for six places without a direction of negative length"
+ },
+ {
+  "id": "L1953",
+  "claim": "Of 16 worlds grown from one place, 12 end with the family tree 4+1; of 11 that begin with 3+2 seven change to 4+1 and none changes the other way; 8 have SU(3)xSU(3)xSU(3) as big law and all of these end with colour and weak force",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13170_grow.py",
+  "kill": "many grown worlds that prefer the tree 3+2"
+ },
+ {
+  "id": "L1954",
+  "claim": "With random times in the family tree SU(3)xSU(3)xSU(3) is the most faithful law in at most 42 per cent of trees at every blur of the clock tried; with a steep price for long ways it wins 80 per cent of the 4+1 trees",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13170_blur.py",
+  "kill": "a blur that makes only the first split count"
+ },
+ {
+  "id": "L1955",
+  "claim": "If the three parts of SU(3)xSU(3)xSU(3) have equal strength where weak force and light meet its condition, colour today should be 0.074 against 0.118 measured: the simplest version is excluded",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13170_strength.py",
+  "kill": "an error of the running of the strengths"
+ },
+ {
+  "id": "L1956",
+  "claim": "Fields with 4 to 16 angles on links in four dimensions are either lost or frozen if two witnesses are asked; with four witnesses and 12 or 24 angles the order stays while fewer than 40 per cent of loops are exactly closed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13170_pieces.py",
+  "kill": "a field with two witnesses that is ordered and not frozen"
  }
 ]
