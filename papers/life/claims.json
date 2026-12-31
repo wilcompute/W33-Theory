@@ -9791,5 +9791,68 @@
   "status": "theorem and computed",
   "evidence": "analysis/rocky_toe_replays/shared_exchange_geometry_20261231/chiral.py",
   "kill": "failed CAR path coefficients or Smith invariants"
+ },
+ {
+  "id": "L1400",
+  "claim": "In a stored front of 21 texts the runaway wave has a mass of the wrong sign: on a level front all 34 masses agree, and at slopes of the steepest family of 0.76 to 0.92 and 1.15 to 1.49 of light one or two masses are negative with growth 12 to 328 per unit time that survives small ticks; the wave sits on the steepest family up to 0.9 of the true unevenness",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_runaway.py",
+  "kill": "a growing wave on this front with all masses positive"
+ },
+ {
+  "id": "L1401",
+  "claim": "With births refused when the list and the times would give any wave a mass of the wrong sign, now or while the other texts catch up, four worlds grown from five texts give: 32 texts, mean 1.01, loudest 1.37; 31 texts, mean 1.01, loudest 1.59; 30 texts, mean 1.00, loudest 1.06; 19 texts, mean 1.00, loudest 1.13; a slope limit of 0.7 alone was not enough, world 1 ran away at 26 texts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_level.py",
+  "kill": "a wrong count in these four runs"
+ },
+ {
+  "id": "L1402",
+  "claim": "On random closed round worlds at rest the darkness rules with a clock phase at grains have exactly four empty directions, the coordinates of the texts, so a single grain has no solution and weights must balance, sum m Y = 0",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_balance.py",
+  "kill": "a solution with unbalanced weights"
+ },
+ {
+  "id": "L1403",
+  "claim": "With balanced grains the bend has 0.903, 0.941 and 0.961 of Einstein's strength for 150, 300 and 600 texts, with only G put in",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_balance.py",
+  "kill": "a strength that does not approach 1 for larger worlds"
+ },
+ {
+  "id": "L1404",
+  "claim": "In four-dimensional growing blocks the rule for grains at rest holds with 8 pi G to one part in a million, and the moves have a solution to 1e-10 only if every weight stays what it was; removed, doubled, reversed or one per cent changed weights leave the law unsatisfied",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_live.py",
+  "kill": "a history with a changed weight and a satisfied law"
+ },
+ {
+  "id": "L1405",
+  "claim": "In the same blocks a moving grain that adds only mass times own time to the light has a solution to 1e-10 only in free fall; braking, turning aside or stopping leave 5e-4 to 7e-3 of the law unsatisfied, for speeds 0.5 and 0.3",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_moving.py",
+  "kill": "a history of dark light with a grain that does not fall freely"
+ },
+ {
+  "id": "L1406",
+  "claim": "Ordinary light of N photons leaves exp(-N(1-cos p)) of the fringes of a grain at two places; the phase per photon is about 1e-34 for proposed grains, and one flash at the black hole limit, just fine enough, needs a grain of about half a Planck mass at equal distances; the last part is an estimate",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_places.py",
+  "kill": "a gravity-only light reading of a much lighter grain with one such flash"
+ },
+ {
+  "id": "L1407",
+  "claim": "The curved star with four scalar fields of L1336 has zero brightness exactly at the parallel solution, and its load is limited by 16 sqrt(2) (2 pi - 3 arccos(1/3)) = 58.61, reached for an endlessly long star; monotonic growth of the load up to there is numerical",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_star.py",
+  "kill": "a symmetric dark star with a larger load"
+ },
+ {
+  "id": "L1408",
+  "claim": "On a cubic grid an electron wave has edge entanglement 0.220 per squared spacing, 2.28 times four scalars; with all known particles matter gives 87 per cent and the text spacing would be 4.8 Planck lengths if edge entropy is all entanglement; interpretation, edge part of light left out",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13160_count.py",
+  "kill": "a very different value on irregular worlds"
  }
 ]

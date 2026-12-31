@@ -176,3 +176,10 @@ a.set_xlabel("Einstein's table"); a.set_ylabel("turn of the light"); a.legend(fr
 for n, c, m, l in (("58", B, "^", "older recipe"), ("59", A, "o", "silent births")):
     r = D(f"toe_pass131{n}_small_5_1_0.1_slow")["rows"]; r = [x for x in r if x["texts"] <= 34]; a.plot([x["texts"] for x in r], [x["loudest"] for x in r], color=c, marker=m, ms=4, lw=1.2, label=l)
 a.set_yscale("log"); a.set_xlabel("texts in the world"); a.set_ylabel("loudest wave (1 = quiet)"); a.legend(frameon=False, fontsize=8); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_weighs")
+q = D("toe_pass13160_runaway"); f, ax = plt.subplots(1, 2, figsize=(7.2, 2.8)); a = ax[0]
+for b, fc, n in ((True, A, "a wave with wrong mass"), (False, "white", "all masses right")):
+    r = [x for x in q if (x["wrong_mass"] > 0) == b]; a.scatter([x["steepest"] for x in r], [max(x["growth"], 0) for x in r], s=30, color=fc, edgecolor=A, lw=1, zorder=3, label=n)
+a.axvline(.7, color=T1, ls=":", lw=1.2); a.set_yscale("symlog", linthresh=10); a.set_yticks([0, 10, 100], ["0", "10", "100"]); a.set_ylim(-1, 1500); a.set_xlabel("steepest slope of now (1 = light)"); a.set_ylabel("growth per unit of time"); a.legend(frameon=False, fontsize=8, loc="upper right"); a = ax[1]
+q = D("toe_pass13160_balance_600_1"); w = {round(x, 12): y for x, y in q["smooth"]}; r = [(w[round(x, 12)], y) for x, y in q["curve"] if round(x, 12) in w]; r = np.array(r)
+z = [r.min(), r.max()]; a.plot(z, z, color=T1, lw=1.2, label="equal"); a.scatter(r[:, 0], r[:, 1], s=9, color=A, lw=0, label="600 texts"); a.set_xlabel("stretch, Einstein"); a.set_ylabel("stretch, world of texts"); a.legend(frameon=False, fontsize=8)
+[b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_partner")
