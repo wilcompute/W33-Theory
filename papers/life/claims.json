@@ -13480,5 +13480,54 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/protected_exchange_forces_20261231/shear.py",
   "kill": "a ground spectrum mismatch"
+ },
+ {
+  "id": "L1927",
+  "claim": "If five places descend from one by splitting and an exchange across the first split is long, the split 4+1 gives six short exchanges and SU(3)xSU(3)xSU(3) as most faithful law with chance of change 1/19, the split 3+2 gives four short ones and SO(10) with 1/10; under equal splitting each has chance one half",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13169_tree.py",
+  "kill": "an error in the count of trees or of kept laws"
+ },
+ {
+  "id": "L1928",
+  "claim": "The odds given by the square of the number of hands are the odds that two hands drawn independently agree",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13169_once.py",
+  "kill": "none, it is a count"
+ },
+ {
+  "id": "L1929",
+  "claim": "Asked once per step without retry, two witnesses keep fields with 2 or 3 values in four dimensions at 1 fault in 1000 link steps; in three dimensions two witnesses lose the field at 0.3 in 1000 and three keep it at 1 in 1000",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13169_once.py",
+  "kill": "a longer or larger run that reverses one of these cases"
+ },
+ {
+  "id": "L1930",
+  "claim": "For a field of angles in four dimensions two witnesses lose the order at every sharpness tried from 1 to 1000, four witnesses keep it from sharpness 5 on, with 3 at the border",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13169_light.py",
+  "kill": "an ordered field of angles with two witnesses, or loss of order with four in a longer run"
+ },
+ {
+  "id": "L1931",
+  "claim": "With the drop energies of our nuclei and carriers that change charge, parts of three quarks settle on 111 elements and parts of two quarks on drops without charge",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13169_hold.py",
+  "kill": "a drop of parts that do not shun each other whose cheapest form is charged"
+ },
+ {
+  "id": "L1932",
+  "claim": "Of 12 worlds that begin hot with 103 big laws and ten switches, note only lengths and ask separately for big law and switches, all 12 end with colour and weak force and 7 of them inside SU(3)xSU(3)xSU(3); asked as one package all come alive but only 1 has that big law",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13169_world.py",
+  "kill": "many such worlds that end with another living law"
+ },
+ {
+  "id": "L1933",
+  "claim": "Inside the tetrahedron law all 12 sets of exchange mirrors that allow atoms are colour and weak force; every other big law kept by five or more exchanges also holds sets of SU(4) type",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13169_inside.py",
+  "kill": "an error in the count of mirror sets"
  }
 ]

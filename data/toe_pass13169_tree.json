@@ -1,0 +1,139 @@
+{
+ "oldest_split_only": [
+  {
+   "short_long": [
+    4,
+    6
+   ],
+   "law_of_short": "D4",
+   "winner": "SO(10)",
+   "change": 0.1,
+   "chance": 0.5
+  },
+  {
+   "short_long": [
+    6,
+    4
+   ],
+   "law_of_short": "A2+A2+A2",
+   "winner": "SU(3)^3",
+   "change": 0.05263,
+   "chance": 0.5
+  }
+ ],
+ "all_levels_x_half": {
+  "SU(6)xSU(2)": 0.5,
+  "SU(3)^3": 0.5
+ },
+ "all_levels_x_0.7": {
+  "SU(6)xSU(2)": 1.0
+ },
+ "all_levels_x_0.3": {
+  "SO(10)": 0.5,
+  "SU(3)^3": 0.5
+ },
+ "all_levels_x_0.1": {
+  "SO(10)": 0.5,
+  "SU(3)^3": 0.5
+ },
+ "six_shortest_are_tetrahedron": {
+  "1": 0.29835,
+  "2": 0.2162,
+  "3": 0.1789,
+  "4": 0.1599,
+  "8": 0.1341
+ },
+ "by_chance": 0.023809523809523808,
+ "feedback": [
+  {
+   "family": "SO(10)",
+   "exchanges_that_keep_it": 5,
+   "laws": 12,
+   "change": [
+    0.0909
+   ],
+   "rules_itself": 0
+  },
+  {
+   "family": "SO(10)",
+   "exchanges_that_keep_it": 6,
+   "laws": 15,
+   "change": [
+    0.0526
+   ],
+   "rules_itself": 15
+  },
+  {
+   "family": "SU(3)^3",
+   "exchanges_that_keep_it": 0,
+   "laws": 5,
+   "change": [
+    1.0
+   ],
+   "rules_itself": 0
+  },
+  {
+   "family": "SU(3)^3",
+   "exchanges_that_keep_it": 1,
+   "laws": 10,
+   "change": [
+    0.8182
+   ],
+   "rules_itself": 0
+  },
+  {
+   "family": "SU(3)^3",
+   "exchanges_that_keep_it": 3,
+   "laws": 20,
+   "change": [
+    0.28
+   ],
+   "rules_itself": 0
+  },
+  {
+   "family": "SU(3)^3",
+   "exchanges_that_keep_it": 6,
+   "laws": 5,
+   "change": [
+    0.0526
+   ],
+   "rules_itself": 5
+  },
+  {
+   "family": "SU(6)xSU(2)",
+   "exchanges_that_keep_it": 0,
+   "laws": 1,
+   "change": [
+    1.0
+   ],
+   "rules_itself": 0
+  },
+  {
+   "family": "SU(6)xSU(2)",
+   "exchanges_that_keep_it": 3,
+   "laws": 10,
+   "change": [
+    0.28
+   ],
+   "rules_itself": 0
+  },
+  {
+   "family": "SU(6)xSU(2)",
+   "exchanges_that_keep_it": 4,
+   "laws": 15,
+   "change": [
+    0.1579
+   ],
+   "rules_itself": 0
+  },
+  {
+   "family": "SU(6)xSU(2)",
+   "exchanges_that_keep_it": 7,
+   "laws": 10,
+   "change": [
+    0.0297
+   ],
+   "rules_itself": 10
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "odd": {
+  "300": {
+   "kinds": 5711,
+   "elements": 119,
+   "heaviest_Z": 120
+  },
+  "400": {
+   "kinds": 8248,
+   "elements": 140,
+   "heaviest_Z": 141
+  }
+ },
+ "even": {
+  "300": {
+   "kinds": 14789,
+   "elements": 68,
+   "heaviest_Z": 69
+  },
+  "400": {
+   "kinds": 21953,
+   "elements": 75,
+   "heaviest_Z": 76
+  }
+ },
+ "laws": [
+  {
+   "law": "SU(2)xU(1), nothing ties",
+   "carriers": 4,
+   "signs": 5,
+   "bits": 2.321928094887362,
+   "per_carrier": 0.5804820237218405,
+   "settled_signs": 5,
+   "settled_bits": 2.321928094887362,
+   "settled_per_carrier": 0.5804820237218405
+  },
+  {
+   "law": "SU(2)xSU(2)xU(1), two colours",
+   "carriers": 7,
+   "signs": 14789,
+   "bits": 13.85223688338496,
+   "per_carrier": 1.9788909833407085,
+   "settled_signs": 0,
+   "settled_bits": 0.0,
+   "settled_per_carrier": 0.0
+  },
+  {
+   "law": "SU(3)xSU(2)xU(1), three colours",
+   "carriers": 12,
+   "signs": 5711,
+   "bits": 12.479527669256347,
+   "per_carrier": 1.0399606391046956,
+   "settled_signs": 111,
+   "settled_bits": 6.794415866350106,
+   "settled_per_carrier": 0.5662013221958422
+  },
+  {
+   "law": "SU(4)xU(1) to three colours",
+   "carriers": 16,
+   "signs": 5711,
+   "bits": 12.479527669256347,
+   "per_carrier": 0.7799704793285217,
+   "settled_signs": 111,
+   "settled_bits": 6.794415866350106,
+   "settled_per_carrier": 0.42465099164688164
+  }
+ ],
+ "preferred_charge": {
+  "16": {
+   "odd": 8,
+   "even": 1
+  },
+  "60": {
+   "odd": 26,
+   "even": 1
+  },
+  "200": {
+   "odd": 80,
+   "even": 1
+  }
+ },
+ "elements_that_stay": {
+  "odd": 111,
+  "odd_max": 112,
+  "even": 1,
+  "even_list": [
+   0
+  ]
+ }
+}

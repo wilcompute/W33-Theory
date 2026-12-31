@@ -1,0 +1,102 @@
+[
+ {
+  "s": 0.5,
+  "record": "length",
+  "seed": 1,
+  "big_law": "SU(3)^3",
+  "tetrahedron": true,
+  "small_law": "A2+A1",
+  "alive": 0.9833984375,
+  "share": 0.971435546875,
+  "big_share": 0.9970703125,
+  "mirrors": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ },
+ {
+  "s": 0.5,
+  "record": "length",
+  "seed": 2,
+  "big_law": "SO(10)",
+  "tetrahedron": false,
+  "small_law": "A3",
+  "alive": 0.978759765625,
+  "share": 0.968505859375,
+  "big_share": 0.990478515625,
+  "mirrors": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ]
+ },
+ {
+  "s": 0.5,
+  "record": "length",
+  "seed": 3,
+  "big_law": "SO(10)",
+  "tetrahedron": false,
+  "small_law": "A3",
+  "alive": 0.9755859375,
+  "share": 0.96142578125,
+  "big_share": 0.989990234375,
+  "mirrors": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    3,
+    4
+   ]
+  ]
+ },
+ {
+  "s": 0.5,
+  "record": "length",
+  "seed": 4,
+  "big_law": "SU(6)xSU(2)",
+  "tetrahedron": false,
+  "small_law": "A2+A1",
+  "alive": 0.98046875,
+  "share": 0.6162109375,
+  "big_share": 0.62890625,
+  "mirrors": [
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    4
+   ]
+  ]
+ }
+]

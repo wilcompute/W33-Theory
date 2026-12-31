@@ -247,3 +247,21 @@ ax[1].axvline(2, color="0.4", ls=":", lw=1); ax[1].set_xlabel("sharpness a of th
 for s, c, m in ((.5, "0.4", "x"), (1, A, "o"), (2, B, "s")): q = sorted((r["places"], 100 * r["grew"] / r["tries"]) for r in G("seed_*") if r["s"] == s); ax[2].semilogx(*zip(*q), m + "-", color=c, ms=6, lw=1.5, label=f"+{100 * s:g} %")
 ax[2].set_xlabel("places in the first patch"); ax[2].set_ylabel("patches that grew (%)"); ax[2].legend(frameon=False, fontsize=8, title="advantage", title_fontsize=8)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_forget.pdf")); f.savefig(os.path.join(H, "fig_forget.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.6, 2.9)); G = lambda n: [r for p in sorted(glob.glob(os.path.join(H, "..", "..", "data", "toe_pass13169_" + n + ".json"))) for r in json.load(open(p))]
+for n, c, m, l in (("once_2_4_*_w2", A, "o", "4 dim., 2 witnesses"), ("once_2_3_*_w2", B, "s", "3 dim., 2 witnesses"), ("once_2_3_*_w3", "0.3", "^", "3 dim., 3 witnesses")): q = sorted((1000 * r["eps"], r["around"]) for r in G(n)); ax[0].semilogx(*zip(*q), m + "-", color=c, ms=6, lw=1.5, label=l)
+ax[0].set_xlabel("faults per 1000 steps"); ax[0].set_ylabel("order around the world"); ax[0].set_ylim(-.03, 1.05); ax[0].legend(frameon=False, fontsize=7.5, loc=(.02, .28))
+for w, c, m in ((2, B, "s"), (3, "0.3", "^"), (4, A, "o")):
+    q = {}
+    for r in G(f"light_U1_4_*_w{w}"): q.setdefault(r["sharp"], []).append(r["around"])
+    ax[1].semilogx(*zip(*sorted((k, np.mean(v)) for k, v in q.items())), m + "-", color=c, ms=6, lw=1.5, label=f"{w} witnesses")
+ax[1].set_xlabel("sharpness of a witness"); ax[1].set_ylabel("order of the field of light"); ax[1].set_ylim(-.03, 1.05); ax[1].legend(frameon=False, fontsize=7.5, loc=(.6, .22))
+W = [("one\npackage", [r for r in G("world_0.5_length_*") if not r.get("apart")]), ("asked\napart", G("world_0.5_length_*_apart")), ("apart, way\nnoted", G("world_0.5_all_*_apart"))]
+for i, (l, q) in enumerate(W):
+    b = 0
+    for F, c in (("SU(3)^3", A), ("SU(6)xSU(2)", B), ("SO(10)", "0.7")):
+        for t, h in (("A2+A1", None), ("A3", "////")):
+            k = sum(r["big_law"] == F and r["small_law"] == t for r in q)
+            if k: ax[2].bar(i, k, bottom=b, color=c, hatch=h, edgecolor="white", width=.65); b += k
+ax[2].set_xticks(range(3)); ax[2].set_xticklabels([l for l, _ in W], fontsize=8); ax[2].set_ylabel("worlds"); ax[2].set_ylim(0, 17)
+ax[2].legend(handles=[plt.Rectangle((0, 0), 1, 1, color=c, label=l) for l, c in (("$SU(3)^3$", A), ("$SU(6)xSU(2)$", B), ("$SO(10)$", "0.7"))], frameon=False, fontsize=7.5, ncol=2)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_tree.pdf")); f.savefig(os.path.join(H, "fig_tree.png"), dpi=110)

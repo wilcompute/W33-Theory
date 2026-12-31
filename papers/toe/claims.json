@@ -1335,5 +1335,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13168_families.py",
   "kill": "a second-order calculation that excludes four"
+ },
+ {
+  "id": "I124",
+  "claim": "Five places that descend by splitting have only two first splits: 4+1, whose six short exchanges give SU(3)xSU(3)xSU(3), and 3+2, which gives SO(10); the first is the more faithful",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13169_tree.py",
+  "kill": "an error in the count of trees or of kept laws"
+ },
+ {
+  "id": "I125",
+  "claim": "Repair by two witnesses asked once, without retry, keeps fields of 2 or 3 values in four dimensions and not in three; a field of angles needs more witnesses",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13169_once.py",
+  "kill": "a longer or larger run that reverses one of these cases"
+ },
+ {
+  "id": "I126",
+  "claim": "Inside the tetrahedron law colour and weak force is the only law of exchange mirrors that allows atoms, and 12 of 12 hot mixed worlds end with it if big law and switches are copied apart",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13169_world.py",
+  "kill": "many such worlds that end with another living law"
  }
 ]
