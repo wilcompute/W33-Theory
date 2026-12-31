@@ -19,6 +19,7 @@ from toe_pass13158_rules import Put, top
 CHOOSE = os.environ.get("CHOOSE", "calm")  # calm: the birth that disturbs least; slow: the one whose fastest wave is slowest
 TRIES = int(os.environ.get("TRIES", 5))
 THICK = float(os.environ.get("THICK", 0.02))
+PASS = 13158
 STEPS = int(os.environ.get("STEPS", 40))
 os.environ["STEPS"] = str(STEPS)
 if int(os.environ.get("EXACT", 1)):
@@ -28,6 +29,7 @@ if int(os.environ.get("EXACT", 1)):
 class Local(C.Calm):
     R, repairs, on, follow, told, geo = None, None, True, (), (), ()
     block = EX.block
+    squeeze, centre = False, "newborn"  # both used only by pass 13159
 
     def tidy(f):
         if not f.on or not f.nw or f.base is None:
@@ -87,7 +89,8 @@ class Local(C.Calm):
                     ins = np.arange(len(every))
                 else:  # an ending, too, looks only at pairs inside the ball around the newborn
                     Y = np.array(f.Y)
-                    d = np.arccos(np.clip(Y @ Y[-1], -1, 1))
+                    o = Y[-1] if f.centre == "newborn" else Y[list(e)].sum(0) / np.linalg.norm(Y[list(e)].sum(0))
+                    d = np.arccos(np.clip(Y @ o, -1, 1))
                     ins = np.array([z for z, (a, b) in enumerate(every) if d[a] < f.R and d[b] < f.R])
                 Cx, X1, at1 = Cx[np.ix_(ins, ins)], X[ins], list(ins).index(at)
                 u1, N = f.flat([every[z] for z in ins], at1, Cx)
@@ -232,12 +235,29 @@ class Local(C.Calm):
             V = P.T @ (K.T @ (nn.T @ G["V"] @ nn) @ K) @ P
             # change of the quiet speeds of old pairs, imagined after minus imagined before, on moves in which the newborn's own directions stay still
             f.known.append([int((d < f.R).sum()), len(inside), len(f.x)])
-            W = f.old_kick(F, Fo, G, Gb, q, qo, inside, K, P, V, Bo, pair, before, at)
+            W, Sq = f.old_kick(F, Fo, G, Gb, q, qo, inside, K, P, V, Bo, pair, before, at)
         A, B = V.imag * f.sign, V.real
         Aaa, Baa, Bab = q.T @ A @ q, q.T @ B @ q, q.T @ B @ qo
         l = -np.linalg.solve(Aaa, q.T @ A @ qo)
         e, v = np.linalg.eigh((Aaa + Aaa.T) / 2)
         s, si = v @ np.diag(e**-0.5) @ v.T, v @ np.diag(e**0.5) @ v.T
+        S = np.eye(len(Cb))
+        if f.squeeze:  # pass 13159: the old lengths too are squeezed to the spreads which the new list wants; fixed by list and twin alone
+            after = qo.T @ A @ qo - (qo.T @ A @ q) @ np.linalg.solve(Aaa, q.T @ A @ qo)
+            now = np.linalg.inv(2 * Cb)
+            goal = after if f.R is None else now + after - Sq
+            goal, part = (goal + goal.T) / 2, 0
+            for part in range(12 if f.R is not None else 0):  # local advice only: keep it positive
+                if np.linalg.eigvalsh(goal)[0] > 0.05 * np.linalg.eigvalsh(now)[0]:
+                    break
+                goal = (goal + now) / 2
+            h = np.linalg.cholesky(goal)
+            z, U = np.linalg.eigh(2 * h.T @ Cb @ h)
+            S = np.linalg.solve(h.T, (U * z**-0.5) @ U.T @ h.T)
+            Si = np.linalg.inv(S)
+            W = W + Bo - Si.T @ Bo @ Si
+            f.squeezed.append([float(z[0]), float(z[-1]), float(np.linalg.norm(S - np.eye(len(S)))), part])
+            f.S = (S, qo, names, real)
         # now the world itself
         xi, eta = clean(f)
         a0, b, al, beta = q.T @ xi, qo.T @ xi, q.T @ eta, qo.T @ eta
@@ -245,6 +265,8 @@ class Local(C.Calm):
         pi, beta = al - B1 @ b, beta - B1.T @ y
         pi = pi - B0 @ y
         y, pi = Ty @ y, Tp @ pi
+        if f.squeeze:
+            b, beta = S @ b, np.linalg.solve(S.T, beta)
         a = l @ b + s @ y
         alpha = si @ pi + Baa @ a + Bab @ b
         beta = beta - l.T @ si @ pi + Bab.T @ a + W @ b
@@ -267,22 +289,23 @@ class Local(C.Calm):
 
         def reduced(g, keep, lost):
             if not lost:
-                return g[np.ix_(keep, keep)].real
+                return g[np.ix_(keep, keep)]
             A, B = g.imag * f.sign, g.real
             m = -np.linalg.solve(A[np.ix_(lost, lost)], A[np.ix_(lost, keep)])
-            return B[np.ix_(keep, keep)] + B[np.ix_(keep, lost)] @ m + m.T @ B[np.ix_(lost, keep)] + m.T @ B[np.ix_(lost, lost)] @ m
+            B2 = B[np.ix_(keep, keep)] + B[np.ix_(keep, lost)] @ m + m.T @ B[np.ix_(lost, keep)] + m.T @ B[np.ix_(lost, lost)] @ m
+            return B2 + 1j * f.sign * (A[np.ix_(keep, keep)] + A[np.ix_(keep, lost)] @ m)
 
-        gt = reduced(table(Fo, 0), [where[names[z]] for z in old], gone)
+        gt = reduced(table(Fo, 0), [where[names[z]] for z in old], gone).real
         Xo = F["real"][old] @ qo
         geo = Bo - Xo.T @ gt @ Xo
         f.geo.append([float(np.linalg.norm(geo)), float(np.linalg.norm(Xo.T @ gt @ Xo))])
         ins = [z for z in inside if names[z] in before]
         gb = reduced(table(Gb, 0), [before[names[z]] for z in ins], [before[Fo["names"][z]] for z in gone])
-        M = np.zeros((len(inside), len(inside)))
+        M = np.zeros((len(inside), len(inside)), complex)
         pos = [inside.index(z) for z in ins]
         M[np.ix_(pos, pos)] = gb
         S = P.T @ (K.T @ M @ K) @ P
-        return qo.T @ (V.real - S) @ qo - geo
+        return qo.T @ (V.real - S.real) @ qo - geo, qo.T @ (S.imag * f.sign) @ qo
 
     def settle(f):
         """first wave of the world only: no twin yet"""
@@ -300,7 +323,7 @@ def make(seed, dt, N0, R):
     finally:
         C.Calm = keep
     f.R, f.repairs, f.asked, f.known, f.mended = R, [], 0, [], []
-    f.follow, f.told, f.geo, f.pushed, f.last = [], [], [], [], (1.0, 1.0, 1.0)
+    f.follow, f.told, f.geo, f.pushed, f.squeezed, f.last = [], [], [], [], [], (1.0, 1.0, 1.0)
     f.base = np.diag(f.norm() * -f.sign).real.copy() if f.nw else np.zeros(0)
     return f
 
@@ -325,9 +348,9 @@ def world(seed, R, dt, rounds, births, tail=6):
             stuck += not f.grow(q, rng.dirichlet(np.full(4, 6.0)))
             made += 1
             jumps.append(f.last)
-    out = dict(seed=seed, R=R, tick=dt, births=made, ended=f.ended, inherited=f.inherited, unfinished=int(stuck), known=f.known, geometric_kick=f.geo, after_births=jumps, largest_repair=max(f.repairs), rows=rows)
+    out = dict(seed=seed, R=R, tick=dt, births=made, ended=f.ended, inherited=f.inherited, unfinished=int(stuck), known=f.known, geometric_kick=f.geo, after_births=jumps, largest_repair=max(f.repairs), squeezed=f.squeezed, nu_memories=f.nus, rows=rows)
     print({k: v for k, v in out.items() if k not in ("rows", "after_births")}, "after births", np.round(jumps, 2).tolist())
-    json.dump(out, open(f"../data/toe_pass13158_world_{seed}_{R}_{dt}_{rounds}_{births}.json", "w"), indent=1)
+    json.dump(out, open(f"../data/toe_pass{PASS}_world_{seed}_{R}_{dt}_{rounds}_{births}.json", "w"), indent=1)
 
 
 if __name__ == "__main__" and sys.argv[1] == "world":
@@ -350,9 +373,31 @@ def small(N0, seed, tmax, limit, lag=0.1, pick=8, hold=0.7, big=0.02):
         dt = min(big, hold / max(fast, 1e-9))
         f.dt = dt
         t += dt
-        for u in rng.permutation(len(f.Y)):
-            f.tent(int(u), t - f.t[u])
-            f.tidy()
+        if not f.squeeze:
+            for u in rng.permutation(len(f.Y)):
+                f.tent(int(u), t - f.t[u])
+                f.tidy()
+        else:  # pass 13159: a tick that spoils the rules is taken back and done again in smaller steps, in another order
+            safe, start_t = copy.deepcopy(f), t - dt
+            for parts in (1, 3, 7, 15):
+                n = len(f.repairs)
+                try:
+                    for z in range(parts):
+                        f.dt = dt / parts
+                        for u in rng.permutation(len(f.Y)):
+                            f.tent(int(u), start_t + dt * (z + 1) / parts - f.t[u])
+                            f.tidy()
+                    good = all(v < 1e-7 for v in f.repairs[n:])
+                except (ValueError, np.linalg.LinAlgError):
+                    good = False
+                if good:
+                    break
+                f, safe = safe, copy.deepcopy(safe)
+                f.again = getattr(f, "again", 0) + 1
+                safe.again = f.again
+            else:
+                why = "no good tick"
+                break
         f.comb()
         for _ in range(3):
             late = {}
@@ -399,7 +444,7 @@ def small(N0, seed, tmax, limit, lag=0.1, pick=8, hold=0.7, big=0.02):
                     why = "loud"
                     break
     print("N0", N0, "seed", seed, "reached", round(t, 3), "texts", len(f.Y), "births", births, "refused", refused, "ended", f.ended, "inherited", f.inherited, why, "largest repair %.0e" % max(f.repairs, default=0), "seconds", round(time.time() - start))
-    json.dump(dict(N0=N0, seed=seed, lag=lag, reached=t, texts=len(f.Y), births=births, refused=refused, ended=f.ended, inherited=f.inherited, why=why, largest_repair=max(f.repairs, default=0), largest_push=max(f.pushed, default=0), sum_of_repairs=float(sum(f.repairs)), rows=rows), open(f"../data/toe_pass13158_small_{N0}_{seed}_{lag:g}{"_slow" if CHOOSE == "slow" else ""}.json", "w"), indent=1)
+    json.dump(dict(N0=N0, seed=seed, lag=lag, reached=t, texts=len(f.Y), births=births, refused=refused, ended=f.ended, inherited=f.inherited, why=why, largest_repair=max(f.repairs, default=0), largest_push=max(f.pushed, default=0), ticks_again=getattr(f, "again", 0), lifted=getattr(f, "lifted", 0), lift_error=getattr(f, "lift_error", 0.0), sum_of_repairs=float(sum(f.repairs)), rows=rows), open(f"../data/toe_pass{PASS}_small_{N0}_{seed}_{lag:g}{"_slow" if CHOOSE == "slow" else ""}.json", "w"), indent=1)
 
 
 if __name__ == "__main__" and sys.argv[1] == "small":

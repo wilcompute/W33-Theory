@@ -1,0 +1,79 @@
+{
+ "runs": [
+  {
+   "N": 300,
+   "seed": 0,
+   "volume": 0.9999999999999997,
+   "per_flat_area": 0.02192174282481074,
+   "per_true_area": 0.01458579944686171,
+   "cut_pairs": 390,
+   "per_pair": 0.005037959094764733
+  },
+  {
+   "N": 300,
+   "seed": 1,
+   "volume": 0.9999999999999997,
+   "per_flat_area": 0.021632133792647116,
+   "per_true_area": 0.014913719134804717,
+   "cut_pairs": 379,
+   "per_pair": 0.005115691137547672
+  },
+  {
+   "N": 600,
+   "seed": 0,
+   "volume": 0.9999999999999997,
+   "per_flat_area": 0.02236265267974291,
+   "per_true_area": 0.015443869293026866,
+   "cut_pairs": 611,
+   "per_pair": 0.005207304064629414
+  },
+  {
+   "N": 600,
+   "seed": 1,
+   "volume": 0.9999999999999997,
+   "per_flat_area": 0.022562823081925653,
+   "per_true_area": 0.015347119357580794,
+   "cut_pairs": 617,
+   "per_pair": 0.005202823620777645
+  },
+  {
+   "N": 1000,
+   "seed": 0,
+   "volume": 0.9999999999999996,
+   "per_flat_area": 0.023674633564044114,
+   "per_true_area": 0.015898285759600176,
+   "cut_pairs": 894,
+   "per_pair": 0.005296338604931568
+  },
+  {
+   "N": 1000,
+   "seed": 1,
+   "volume": 0.9999999999999996,
+   "per_flat_area": 0.023547262152788358,
+   "per_true_area": 0.015405939505289764,
+   "cut_pairs": 882,
+   "per_pair": 0.005339515227389648
+  }
+ ],
+ "s": 0.023610947858416234,
+ "table": [
+  {
+   "name": "gravity waves alone",
+   "fields": 2,
+   "spacing_in_planck_lengths": 0.43461199116836374,
+   "tremble": 2.3009029210439143
+  },
+  {
+   "name": "light and gravity waves",
+   "fields": 4,
+   "spacing_in_planck_lengths": 0.6146341722802758,
+   "tremble": 1.6269840583220871
+  },
+  {
+   "name": "all known kinds, 126 ways to swing",
+   "fields": 126,
+   "spacing_in_planck_lengths": 3.4496257363142715,
+   "tremble": 0.2898865199992516
+  }
+ ]
+}

@@ -87,7 +87,8 @@ class Front:
         u, s, w = np.linalg.svd(A)
         # the pushes of the moving text (four, three at the narrowest moment) cost nothing: cut at the widest gap near the end
         q = np.maximum(s, 1e-15 * s[0])
-        k = d - 5 + int(np.argmin(q[d - 5 + 1 :] / q[d - 5 : -1])) + 1
+        lo = max(d - 5, 0)  # a text with only four partners: its strut alone is fixed (13159)
+        k = lo + int(np.argmin(q[lo + 1 :] / q[lo:-1])) + 1
         f.gap = max(f.gap, q[k] / q[k - 1] if k < len(q) else 0)
         f.pushes.add(len(q) - k)
         y = w[:k].T @ ((u[:, :k].T @ rhs) / s[:k, None])

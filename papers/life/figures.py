@@ -169,3 +169,10 @@ for a, r, n in ((ax[0], "None", "knows everything"), (ax[1], "1.4", "knows its n
         q = D(f"toe_pass13158_world_{w}_{r}_0.01_32_6")["rows"][-1]; a.scatter(q["pitch"], q["power"], s=7, color=c, marker=m, lw=0, label=f"world {w}")
     a.axhline(1, color=T1, lw=1); a.set_xscale("log"); a.set_yscale("log"); a.set_ylim(.5, 20); a.set_xlabel("pitch of the wave"); a.set_title(n, fontsize=9, loc="left"); a.legend(frameon=False, fontsize=8, loc="upper left"); a.grid(axis="y", color=G, lw=.7); a.set_axisbelow(True)
 ax[0].set_ylabel("loudness (1 = quiet)"); f.tight_layout(w_pad=2); save(f, "fig_gate")
+q = D("toe_pass13159_probe")["one_walker"]; f, ax = plt.subplots(1, 2, figsize=(7.2, 2.8)); a = ax[0]; a.plot([-.33, .21], [-.33, .21], color=T1, lw=1)
+for k, c, m in (("clock", A, "o"), ("length", B, "^")):
+    a.scatter([r["table"] for r in q if r["kind"] == k], [r["phase"] for r in q if r["kind"] == k], s=26, color=c, marker=m, lw=0, zorder=3, label=k + " changed")
+a.set_xlabel("Einstein's table"); a.set_ylabel("turn of the light"); a.legend(frameon=False, fontsize=8); a = ax[1]
+for n, c, m, l in (("58", B, "^", "older recipe"), ("59", A, "o", "silent births")):
+    r = D(f"toe_pass131{n}_small_5_1_0.1_slow")["rows"]; r = [x for x in r if x["texts"] <= 34]; a.plot([x["texts"] for x in r], [x["loudest"] for x in r], color=c, marker=m, ms=4, lw=1.2, label=l)
+a.set_yscale("log"); a.set_xlabel("texts in the world"); a.set_ylabel("loudest wave (1 = quiet)"); a.legend(frameon=False, fontsize=8); [b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_weighs")

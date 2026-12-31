@@ -1,0 +1,5 @@
+# Pass 13159 (Claude track)
+
+light need not be told to carry the clock: phase kickback of a Dirac walker gives Einstein's table, bound pairs weigh with binding, no net push. Births with a list-fixed squeeze of old lengths are exactly silent; endings judged from the pair's place cut local noise (world 1 loudest 13 -> 3.4). Five texts: with all waves below loudness 1.5 up to 31, 21, 20 and 20 texts in four worlds (before: 25, 21 and 8 in the first three), while typical waves stay below 1.1; then one runaway or loud wave appears between births and ends the quiet growth. Edge entropy as entanglement: s = .0236 per spacing^2 per scalar; gravitons alone would give spacing .43 Planck lengths (no lengths), 126 kinds 3.4; not a derivation of G.
+
+Scripts: toe_pass13159_{probe,squeeze,size,reach}.py (squeeze uses toe_pass13158_local.py); data/toe_pass13159*.json; tests/test_toe_pass13159.py. Parallel: L1257 (exact local birth impossible) respected; L1185-L1187 stress split .4673 + .1304 = .5977 compared.
