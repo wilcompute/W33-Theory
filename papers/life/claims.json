@@ -10225,5 +10225,138 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/exchange_capacity_20261231/parity.py",
   "kill": "a surviving one or two site term"
+ },
+ {
+  "id": "L1462",
+  "claim": "In conformally flat maximal TT initial data the lapse gives the exact conformal mass derivative",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/gravity.py",
+  "kill": "failure of the adjoint identity"
+ },
+ {
+  "id": "L1463",
+  "claim": "The realized maximal lapse uniquely recovers scalar conformal geometry but misses signed TT momentum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/gravity.py",
+  "kill": "different positive solutions or a sign-sensitive lapse"
+ },
+ {
+  "id": "L1464",
+  "claim": "Whole tetrahedral shape matching obeys a graph monogamy energy bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/monogamy.py",
+  "kill": "a violation of the weighted star Gram bound"
+ },
+ {
+  "id": "L1465",
+  "claim": "In the completed leading contact model a weak additional bond costs energy and changes sign at the isolated root",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/monogamy.py",
+  "kill": "wrong kernel compression or determinant root"
+ },
+ {
+  "id": "L1466",
+  "claim": "A six-spin singlet has two native shape qutrit ports and corrects one known-spin erasure",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/clock.py",
+  "kill": "nonscalar single-site compression"
+ },
+ {
+  "id": "L1467",
+  "claim": "Three matched physical port contacts generate a positive completed intercell gluing penalty and coherent propagation",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/clock.py",
+  "kill": "failure of the virtual sector or propagation replay"
+ },
+ {
+  "id": "L1468",
+  "claim": "Noncommuting scalar wedge matching imposes a positive extensive alternating-ring cost",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/clock.py",
+  "kill": "a failure of the exact wedge inequality"
+ },
+ {
+  "id": "L1469",
+  "claim": "Local isolated Gauss shift recovery is dark on all physical gauge states and has an explicit latency bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/photon.py",
+  "kill": "physical-sector action or excess conditional error"
+ },
+ {
+  "id": "L1470",
+  "claim": "Optimal Gauss-only recovery has trace-orthogonal cycle ambiguity with an extensive fidelity bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/photon.py",
+  "kill": "a recovery above the maximum-probability bound"
+ },
+ {
+  "id": "L1471",
+  "claim": "Finite-range positive Hermitian single-field transverse-dark linear damping vanishes quadratically at zero momentum",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/repair_speed.py",
+  "kill": "a bounded analytic positive counterexample"
+ },
+ {
+  "id": "L1472",
+  "claim": "Chebyshev local affine Gauss repair attains interval-minimax contraction without changing curl",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/repair_speed.py",
+  "kill": "a better polynomial or changed transverse mode"
+ },
+ {
+  "id": "L1473",
+  "claim": "A coherent divergence record cannot swap all lattice wavelengths at one time and damped cleaning admits a ballistic bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/repair_speed.py",
+  "kill": "common cosine zero or excess residual"
+ },
+ {
+  "id": "L1474",
+  "claim": "Correlated finite work ledger allows exact number-state battery restoration on completed dark-shell geometry edges",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/process.py",
+  "kill": "failed shell composition or changed battery"
+ },
+ {
+  "id": "L1475",
+  "claim": "Two equal separate loop spectra can have unequal autonomous trace moments first at order twelve",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/process.py",
+  "kill": "incorrect closed-walk count"
+ },
+ {
+  "id": "L1476",
+  "claim": "Adjoint representation screening distance equals the stated color and weak linear forms",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/gauge.py",
+  "kill": "shorter permitted fusion path"
+ },
+ {
+  "id": "L1477",
+  "claim": "Combined central charge completely classifies connectivity in the supplied matter fusion graph",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/gauge.py",
+  "kill": "a cross-sector edge or unreachable equal-charge pair"
+ },
+ {
+  "id": "L1478",
+  "claim": "Endpoint-cloud Casimir electric model gives exact piecewise force staircases and flux redistribution",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/gauge.py",
+  "kill": "a lower omitted envelope line"
+ },
+ {
+  "id": "L1479",
+  "claim": "Complete fourth-order slow moving two-cell dynamics distinguishes intercell influence from local quartet creation",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/chiral.py",
+  "kill": "nonzero uncoupled signal or failed coupled replay"
+ },
+ {
+  "id": "L1480",
+  "claim": "Neutral direct quartet transfer has an exact electric-history coefficient and about 89-fold disparity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/coherent_recovery_networks_20261231/chiral.py",
+  "kill": "incorrect charge history denominator or sign"
  }
 ]

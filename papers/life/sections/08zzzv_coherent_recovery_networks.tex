@@ -1,0 +1,114 @@
+\section{When correction must propagate, and when geometry cannot be copied}\label{sec:coherent-recovery-networks}
+A common gauge rotation is a change of frame, not a fault. The useful analogy between forces and correction is more precise: a local mismatch can create an exchange channel, with a real energy budget, through which information and conserved charges travel. The energy cost of that channel, whether its record survives, and which degrees of freedom it must leave untouched are distinct questions. We test all three.
+
+\subsection{The clocks can recover a nonlinear gravitational source, but not its direction}
+In maximal vacuum Einstein initial data, take $G=c=1$, $\gamma_{ij}=\psi^4\delta_{ij}$, $K^{ij}=\psi^{-10}A^{ij}$ with $A$ transverse and trace-free, and $S=A:A/8$. The Hamiltonian constraint is $\Delta\psi=-S\psi^{-7}$; the maximal-slicing lapse $\alpha$ gives $w=\alpha\psi$ satisfying $\Delta w=7S\psi^{-8}w$. Both boundary values are one. The conformal mass flux $M=(2\pi)^{-1}\int S\psi^{-7}$ equals the ADM mass for the asymptotically flat problem. Varying the TT data and using the self-adjoint linearization of the constraint gives exactly
+\[
+\delta M=\frac1{8\pi}\int \alpha\psi^{-6} A:\delta A .
+\]
+Thus the lapse is the adjoint response of the actual tensor energy, not an added diagnostic. On a finite box two nonspherical TT packets give a reciprocal Hessian cross derivative $-0.031469802$ in both directions; the adjoint gradient agrees with the nonlinear finite difference to $3.2\,10^{-10}$. \C{L1462}
+
+Eliminate $S$ to obtain a linear inverse for $\psi$ from a known lapse,
+\[
+8\alpha\Delta\psi+2\nabla\alpha\cdot\nabla\psi+\psi\Delta\alpha=0.
+\]
+Dividing a difference solution by a positive realized solution reduces uniqueness to the maximum principle. On a Dirichlet lattice with positive Laplacian $L$ and $b=L\mathbf1$, the exact elimination, without a lattice product rule, is
+\[
+(L\,\mathrm{diag}\,\alpha+7\,\mathrm{diag}\,\alpha\,L)\psi=(1+7\alpha)b .
+\]
+A positive realized solution certifies a nonsingular irreducible M-matrix. In a $31^3$ box the inverse recovers $\psi$ within $7.46\,10^{-12}$ and $S$ to relative $8.16\,10^{-10}$. However $A$ and $-A$ have identical lapse, metric and mass while their canonical momenta are opposite. Scalar clock recovery is incomplete, even with exact nonspherical nonlinear data. This is a supplied Einstein initial-data model, not a derived dynamical constraint algebra. \C{L1463}
+
+\subsection{Quantum matching has a finite capacity}
+For the spin-one tetrahedral singlet qutrit let $A_i$ be its three opposite-pair metric operators. The preceding virtual contact and local self-energy gave $H_{uv}=\frac16\sum_i(A_i^u-A_i^v)^2$. Its unique zero is the qutrit Bell state $\Phi_{uv}$, and its next eigenvalue is $1/3$. Write $P_{uv}=|\Phi_{uv}\rangle\!\langle\Phi_{uv}|$. Then $H_{uv}\succeq (I-P_{uv})/3$. At a star with $z$ incident equal-weight bonds, the Bell isometries overlap pairwise in operator norm $1/3$. The block Gram norm is bounded by $1+(z-1)/3$; this bound is attained for the Bell-projector sum by summing the bond states with all other leaves in the same basis state. Consequently every state obeys
+\[
+\sum_{v\sim u}\langle H_{uv}\rangle\geq\frac{2(z-1)}9 .
+\]
+For arbitrary positive weights, replace the Gram matrix by the $z$-dimensional matrix with diagonal $w_v$ and off-diagonal $\sqrt{w_vw_{v'}}/3$. The graph bound follows by summing stars and dividing by two. Even a bipartite chain cannot perfectly match whole shapes across both edges. Direct effective diagonalization gives ground energies $0.404595$ for two bonds meeting at one cell and $2.682693$ for the twelve bonds of a cube. This is an application of \href{https://arxiv.org/abs/0901.3626}{singlet monogamy} to the actual shape operators. \C{L1464}
+
+A crucial further fact is the sign of attachment. The microscopic effective bond includes the scalar $-4g_{uv}^2/3$, which must not be dropped when contacts change. At second order distinct edge contacts have zero mixed return term, because an unpaired excited spin remains. With one matched bond of squared weight one and a new bond of squared weight $w$, the relative energy is
+\[
+ f(w)=\lambda_{\min}(H_{01}+wH_{02})-4w/3 .
+\]
+The compression of the new bond in the old matched sector has exact eigenvalues $17/9,25/18,25/18$; thus $f'(0^+)=1/18>0$. But $f(1)=-0.928738$. Concavity guarantees a sign reversal. A rational determinant and exact isolating intervals find the first positive zero at $0.0207797422509$ (coupling ratio $\sqrt w\simeq0.14415$). The numerically located barrier is $0.000287796$ at $w\simeq0.0103741$. Weak attachment is costly and strong attachment favorable in this particular leading effective model. This offers an energetic selection mechanism rather than an imposed exclusion rule. The contact strength as a function of position and local compensating terms are still supplied. \C{L1465}
+
+\paragraph{A multiport repair.}
+Rather than duplicate one shape, combine two triples of spin one with each triple in total spin one, then impose a common total singlet. The parent is
+\[
+C_{\rm tot}+(C_L-2)^2/4+(C_R-2)^2/4 .
+\]
+Each triple has three multiplicities of spin one. The joint code therefore has nine states, two independent tetrahedral shape qutrit ports; the parent gap is two. The full 729-dimensional calculation verifies single known-spin erasure for all 54 matrix units. Metric spectra are $-2,-1,1$ at each port. Inter-port native Heisenberg contacts induce nontrivial dynamics; an exact no-leak contact matrix has additive rows and columns, for which it induces only local port terms. Its leakage Gram is $\frac{207}{20}(I-J/3)\otimes(I-J/3)$, $J$ all ones, of rank four. Hence a generic inter-port entangling contact needs virtual excursions. \C{L1466}
+
+Between facing triad ports use three positive matching spin contacts. The intermediate spin sectors $0,1,2$ have costs $\Delta_r=3,2,6$. The exact returned second-order term is
+\[
+K=-\sum_{ikrs}\frac{M^r_{ik}\otimes M^s_{ik}}{3(\Delta_r+\Delta_s)} .
+\]
+The positive Gram kernel $1/(\Delta_r+\Delta_s)=\int_0^\infty e^{-(\Delta_r+\Delta_s)t}dt$ makes local self-energy completion possible; the resulting pair has unique Bell ground and gap $0.14346949$ in the perturbative units. Disjoint port bonds in an open chain avoid whole-cell monogamy. An additional central contact gives end-to-end operator propagation at third nested-commutator order; at $t=4$ the commutator norm is $0.028429$ in the supplied effective comparator. This neither fixes all face geometry nor proves macroscopic spacetime propagation. \C{L1467} In contrast, even matching just one scalar per edge can be frustrated when two different noncommuting scalars meet: the three-site unscaled wedge has gap $0.445784$, with an exact rational lower bound $2/5$. Hence the alternating ring has mismatch energy at least $N/60$ under the report's normalization. \C{L1468}
+
+\subsection{A corrected gauge constraint is not a corrected quantum field}
+On compact $\mathbb Z_q$ links an isolated unit shift creates two opposite adjacent Gauss violations. Let $P_{uv,a}$ select that syndrome and $X_l$ be the link shift. The local jump $\sqrt\gamma X_l^{-a}P_{uv,a}$ repairs it at exponential hazard $\gamma$ and annihilates every state in the entire physical sector. A Gauss penalty $2\Delta$ for an isolated shift also vanishes on this sector. Any Hamiltonian commuting with all Gauss projectors retains exactly its physical spectrum, including any transverse photon pole it actually has. The latency infidelity is bounded by $2\|X_l^{-a}HX_l^a-H\|^2/\gamma^2$ on a finite cutoff, while the unbounded compact rotor requires energy-moment control. For a five-level square, increasing $\gamma=4,16,64$ gives mean losses $0.0960181,0.00735472,0.000462595$. No gapless pole has been generated by this repair. \C{L1469}
+
+Two errors taking different paths around a square can have identical Gauss syndrome and differ by a physical Wilson shift. Under independent $0,\pm1$ shifts with probabilities $1-p,p/2,p/2$, conditional cycle translations are trace-orthogonal on the full physical cycle space. Bessel's inequality for recovery Kraus operators certifies the exact optimum
+\[
+ F_{\rm opt}=\sum_s\max_{x:Gx=s}\Pr(x).
+\]
+On a square the first loss is $3p^2/2+O(p^3)$; for $q=3$ it is exactly $3p^2/2+p^3-3p^4/2$. For $M$ edge-disjoint squares, even an oracle revealing individual syndromes and all other errors cannot beat
+\[
+F_{\rm opt}\leq [1-3p^2(1-p)^2/2]^M .
+\]
+This full-Hilbert-space fidelity bound does not imply a linewidth for any particular physical pole. It shows why gauge consistency alone is not quantum error correction for all physical field information. \C{L1470}
+
+\paragraph{Selective recovery speed.}
+Let $B$ be cubic-lattice divergence and $s=BE-q$ the error of a noncompact field relative to static neutral charge $q$. A bounded fixed-range translation-invariant Hermitian positive damping symbol $D(k)$ annihilating all transverse polarizations must have $D(0)=0$: distinct limiting transverse planes span all directions. Positivity then gives zero first derivative of every quadratic form at the origin, so $\|D(k)\|=O(|k|^2)$. Uniform longitudinal damping with exact transverse preservation is nonlocal in this single-field memoryless model. \C{L1471}
+
+An explicit local accelerated correction of the affine Gauss condition uses the extremal Chebyshev residual on $[a,b]=[4\sin^2(\pi/N),12]$,
+\[
+p_r(\lambda)=
+\frac{T_r((b+a-2\lambda)/(b-a))}
+{T_r((b+a)/(b-a))}.
+\]
+It is interval-minimax among degree $r$ polynomials with $p_r(0)=1$ by alternation. The two-iterate recursion preserves curl and harmonics exactly while reducing worst Gauss residual below $10^{-3}$ at $N=256$ in 537 rounds, instead of 68807 optimal stationary-gradient rounds. Six actual three-dimensional random-field tests preserve curl to $10^{-10}$ or better. The spectrum bounds and conservative correction schedule are supplied. \C{L1472}
+
+A reversible alternative retains a scalar vertex record $u$: $\dot E=-B^Tu,\ \dot u=BE-q$. Relative to the minimum correction $E_*$, $(\|E-E_*\|^2+\|u\|^2)/2$ is conserved; mode $\lambda$ exchanges at $\sqrt\lambda$. Since the modes at $\lambda=2,4$ cannot have simultaneous cosine zeros, there is no exact single recovery time for all modes on a side divisible by four. With damping $-2\sqrt a u$, the syndrome residual is bounded at time $t$ by $(1+\sqrt a t)e^{-\sqrt a t}$. At $t=10/\sqrt a$ this is $0.000499399$. This supplied linear cleaning law separates the reversible record from dissipative erasure and leaves transverse dynamics untouched. \C{L1473}
+
+\subsection{The work ledger, not just the battery, is quantum}
+The previous battery obstruction assumed an independent battery after a geometry quench. Let geometry itself be a register $g$, with rank-one bright projector $Q_g$ and rank-three dark $P_g$. In the interior total-energy shell $n$ the embedding
+\[
+F_{g,n}\psi=P_g\psi\otimes\ket n+Q_g\psi\otimes\ket{n-1}
+\]
+accounts for the bright cost in the battery. Lift every geometry edge with memory operation $V$ by $F_{h,n}VF_{g,n}^\dagger$. These maps compose exactly. A raw switch can debit a battery number state while a subsequent polar recovery returns the dark state and original battery number with Bell fidelity one. Dephasing the intermediate ledger at deformation $\pi/4$ instead gives fidelity $13/18$ and mean residual bright energy $\Delta/6$. This avoids the former independent-battery obstruction precisely by retaining correlations. Twenty-eight cases verify the shell construction. \C{L1474}
+
+A closed time-independent 132-dimensional figure-eight graph implements the geometry and eligibility edges with uniform hopping, all commuting with the abstract conserved energy operator. On its invariant dimension-33 bundle completion restores the battery at every completed vertex, regardless of path; there is no absorbing halt. Two loops with equal individual trace $2+e^{i\pi/4}$ can have different relative projector overlaps, commuting or noncommuting. The two actual invariant-bundle spectra differ; their first distinct trace moment is order 12, with exact difference $-24(1-\cos(\pi/4))^2$. Thus joint holonomy can be observed in autonomous energy, without choosing the loop order externally. The graph, couplings, and energy-shell transitions remain supplied. \C{L1475}
+
+\subsection{What color, weak isospin and hypercharge can repair}
+Use representation labels $(p,q,j,y)$ with color Dynkin labels $p,q$, twice weak spin $j$, and integer hypercharge $y=6Y$. Gauge frame transformations are not errors. What can actually be exchanged is a representation charge together with compensating matter and flux. Under adjoint insertions, a singlet can be reached only if $p-q=0\bmod3$, $j=0\bmod2$, $y=0$. In that case the exact minimal insertion count is
+\[
+ n_{\rm adj}=\frac{\max(2p+q,p+2q)}3+\frac j2 .
+\]
+Each adjoint changes the relevant linear forms by at most three, or the weak label by at most two. Subtracting $(1,1)$ until an axis is reached, then removing axis blocks of three in two adjoint steps, attains the bound. 516 finite BFS checks agree. \C{L1476}
+
+With the supplied Standard Model left-handed matter multiplets, Higgs, and their conjugates, the combined invariant is $z=2(p-q)+3j+y\bmod6$. It is the complete connectivity obstruction in this representation fusion graph: construct any neutral $R$ with $p$ conjugate down antiquarks, $q$ down antiquarks and $j$ Higgs doublets in their highest-weight product, then correct the remaining multiple of six using charged singlets. For arbitrary equal-$z$ labels use an irrep of $R^*\otimes S$ and Frobenius reciprocity. 13,013 reachable labels, 284,516 directed edge instances and 730 constructive distance checks confirm the finite census. This neither selects the global gauge quotient nor derives the particle list. \C{L1477}
+
+Supply positive Casimir energy per unit length $C(S)=a C_2^{(3)}+b C_2^{(2)}+c y^2$ and independent unit costs of endpoint screening excitations. In the static interval model
+\[
+ V_R(\ell)=\min_{S\ \mathrm{reachable}}[2d(R,S)+\ell C(S)] .
+\]
+The slope is a nonincreasing force staircase. For $a=b=1,c=1/24$, a source $(3,0,2,0)$ has slopes $8,33/8,3/2,0$ with crossings $16/31,16/21,4/3$. A purely color source instead can leave a purely Abelian residual $y=2$, and for another weight assignment a pure hypercharge source can transfer residual tension to color and weak flux. A common conserved syndrome ties the groups together, but the energy weights decide how it is repaired. This is an endpoint-cloud model, not a dynamical 3+1-dimensional confinement or Higgs theorem. \C{L1478}
+
+\subsection{Actual moving matter and the energy of intermediate charges}
+At the strong-Wen endpoint of the earlier neutral-quartet model, the complete fourth-order CAR operator on the exterior has 1024 states. With the joint Bell embedding $W$, hop $V$, $Z=V^2W$ and $C_0=W^\dagger Z=5I$, and $C_8$ the eight-energy Bell row, it is
+\[
+ H_4=-Z^\dagger Z/64+2C_0^\dagger C_0/64+C_8^\dagger C_8/128.
+\]
+All charged sectors and folded diagonal terms are retained. Couple two cells by real link-dressed fermion hopping and impose $E=Q_L=-Q_R$. The full slow-scale Hamiltonian is $H_{4,L}+H_{4,R}-tV_{LR}+\kappa Q_L^2$ on 5026 neutral total-spin-projection states. Independent local creation already mimics apparent quartet transfer at $t=0$, so instead compare right occupation distributions under distinct left preparations. Their total-variation distance is below $1.1\,10^{-13}$ without hopping and reaches $0.371945$ at hopping $0.2$ of the local scale. With electric penalty $0.1$ of this scale the maximum electric variance falls from $23.9285$ to $0.95646$. The channel is genuinely reciprocal but not a continuum chiral proof. \C{L1479}
+
+For direct neutral quartet transfer with no neutral proper subset, the minimum four single-charge hops traverse real virtual electric flux. For dominating $\kappa E^2$, the leading direct coefficient has magnitude
+\[
+\frac{t^4}{\kappa^3}
+\sum_{\pi\in S_4}
+\frac{1}{q_{\pi_1}^2(q_{\pi_1}+q_{\pi_2})^2
+(q_{\pi_1}+q_{\pi_2}+q_{\pi_3})^2}.
+\]
+Distinct hopping bilinears commute, so all 24 histories have identical overall fermionic sign. The two specified quartets $(-9,-5,7,7)$ and $(-5,-1,-1,7)$ have exact coefficients $3242/1620675$ and $1966/11025$, an approximately 89-fold disparity from the same elementary hopping and electric penalty. This is direct virtual transport, not the full interacting endpoint amplitude, and not a physical mass prediction. \C{L1480}
+
+\paragraph{Reproducibility and interpretation.}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/coherent_recovery_networks_20261231}{eight executable verifiers, reports and certificates} distinguish calculated models from physical hypotheses. The emerging formulation is coherent, energy-accounted restoration of relational constraints, rather than mandatory erasure of every nonzero code syndrome. A complete theory would still need to derive the local dynamics, the actual gauge couplings and matter list, tensor gravitational constraints and a fixed-coupling compact photon rather than assuming them.

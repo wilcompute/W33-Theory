@@ -1,0 +1,176 @@
+{
+  "rates": [
+    {
+      "N": 8,
+      "gap": 0.585786437626905,
+      "degree": 17,
+      "stationary_steps": 71,
+      "max_residual": 0.0009635956720036056,
+      "slowest_photon_period": 8.209377223816247,
+      "stationary_first_step": 0.9069130180255375
+    },
+    {
+      "N": 16,
+      "gap": 0.15224093497742647,
+      "degree": 34,
+      "stationary_steps": 273,
+      "max_residual": 0.0009130658230250965,
+      "slowest_photon_period": 16.103272684793023,
+      "stationary_first_step": 0.9749443850246194
+    },
+    {
+      "N": 32,
+      "gap": 0.038429439193539104,
+      "degree": 68,
+      "stationary_steps": 1079,
+      "max_residual": 0.0009015863511849596,
+      "slowest_photon_period": 32.05146205068719,
+      "stationary_first_step": 0.9936155394044303
+    },
+    {
+      "N": 64,
+      "gap": 0.009630546655606208,
+      "degree": 135,
+      "stationary_steps": 4304,
+      "max_residual": 0.000951192904985748,
+      "slowest_photon_period": 64.02570932191784,
+      "stationary_first_step": 0.9983961960164898
+    },
+    {
+      "N": 128,
+      "gap": 0.0024090875896552147,
+      "degree": 269,
+      "stationary_steps": 17205,
+      "max_residual": 0.0009777824975702174,
+      "slowest_photon_period": 128.0128519506155,
+      "stationary_first_step": 0.9995985659925313
+    },
+    {
+      "N": 256,
+      "gap": 0.0006023626075915597,
+      "degree": 537,
+      "stationary_steps": 68807,
+      "max_residual": 0.0009915466698594286,
+      "slowest_photon_period": 256.0064256365955,
+      "stationary_first_step": 0.9998996112712695
+    }
+  ],
+  "direct": [
+    {
+      "N": 4,
+      "gap": 1.9999999999999996,
+      "degree": 9,
+      "stationary_steps": 21,
+      "max_residual": 0.0008169068169993773,
+      "slowest_photon_period": 4.442882938158366,
+      "stationary_first_step": 0.7142857142857144,
+      "relative_gauss_residual": 0.0007303326999273054,
+      "relative_projection_error": 0.0007553609399326989,
+      "curl_residual": 2.6645352591003757e-15,
+      "harmonic_change": 9.020562075079397e-17
+    },
+    {
+      "N": 8,
+      "gap": 0.585786437626905,
+      "degree": 17,
+      "stationary_steps": 71,
+      "max_residual": 0.0009635956720036056,
+      "slowest_photon_period": 8.209377223816247,
+      "stationary_first_step": 0.9069130180255375,
+      "relative_gauss_residual": 0.0006233644217505972,
+      "relative_projection_error": 0.0006223740880463045,
+      "curl_residual": 7.993605777301127e-15,
+      "harmonic_change": 3.469446951953614e-17
+    },
+    {
+      "N": 12,
+      "gap": 0.26794919243112264,
+      "degree": 26,
+      "stationary_steps": 155,
+      "max_residual": 0.0007960919155024809,
+      "slowest_photon_period": 12.13818191912955,
+      "stationary_first_step": 0.9563171988686687,
+      "relative_gauss_residual": 0.0005568336463682677,
+      "relative_projection_error": 0.0005596982556516056,
+      "curl_residual": 1.687538997430238e-14,
+      "harmonic_change": 3.199601077912777e-17
+    },
+    {
+      "N": 16,
+      "gap": 0.15224093497742647,
+      "degree": 34,
+      "stationary_steps": 273,
+      "max_residual": 0.0009130658230250965,
+      "slowest_photon_period": 16.103272684793023,
+      "stationary_first_step": 0.9749443850246194,
+      "relative_gauss_residual": 0.0006237216598255745,
+      "relative_projection_error": 0.0006272128227374988,
+      "curl_residual": 2.7533531010703882e-14,
+      "harmonic_change": 2.42861286636753e-17
+    },
+    {
+      "N": 24,
+      "gap": 0.0681483474218634,
+      "degree": 51,
+      "stationary_steps": 609,
+      "max_residual": 0.0009045204908106375,
+      "slowest_photon_period": 24.06867618028298,
+      "stationary_first_step": 0.9887060805916557,
+      "relative_gauss_residual": 0.0006486255493056029,
+      "relative_projection_error": 0.000640393695798359,
+      "curl_residual": 5.1514348342607263e-14,
+      "harmonic_change": 5.962308835949915e-17
+    },
+    {
+      "N": 32,
+      "gap": 0.038429439193539104,
+      "degree": 68,
+      "stationary_steps": 1079,
+      "max_residual": 0.0009015863511849596,
+      "slowest_photon_period": 32.05146205068719,
+      "stationary_first_step": 0.9936155394044303,
+      "relative_gauss_residual": 0.0006473101760203409,
+      "relative_projection_error": 0.000646111710652698,
+      "curl_residual": 1.1723955140041653e-13,
+      "harmonic_change": 1.0568430082891905e-16
+    }
+  ],
+  "wave": [
+    {
+      "N": 8,
+      "one_mode_swap_time": 2.052344305954062,
+      "worst_remaining_amplitude": 0.9999028582926536,
+      "energy_residual": 2.220446049250313e-16,
+      "damped_time": 13.065629648763766,
+      "damped_bound": 0.0004993992273873334,
+      "damped_worst": 0.0004993992273873334
+    },
+    {
+      "N": 16,
+      "one_mode_swap_time": 4.025818171198256,
+      "worst_remaining_amplitude": 0.9995217622725492,
+      "energy_residual": 2.220446049250313e-16,
+      "damped_time": 25.629154477415064,
+      "damped_bound": 0.0004993992273873334,
+      "damped_worst": 0.0004993992273873334
+    },
+    {
+      "N": 32,
+      "one_mode_swap_time": 8.012865512671798,
+      "worst_remaining_amplitude": 0.9999999836757291,
+      "energy_residual": 2.220446049250313e-16,
+      "damped_time": 51.01148618689164,
+      "damped_bound": 0.0004993992273873334,
+      "damped_worst": 0.0004993992273873334
+    },
+    {
+      "N": 64,
+      "one_mode_swap_time": 16.00642733047946,
+      "worst_remaining_amplitude": 0.9999999996931305,
+      "energy_residual": 2.220446049250313e-16,
+      "damped_time": 101.90008123548067,
+      "damped_bound": 0.0004993992273873334,
+      "damped_worst": 0.0004993992273873334
+    }
+  ]
+}
