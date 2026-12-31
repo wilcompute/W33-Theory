@@ -1,0 +1,55 @@
+{
+  "particle_bracket_identity": true,
+  "general_quartic_energy_squared_coefficients": 35,
+  "fixed_nonconstant_coefficients": 34,
+  "metric_congruence_rank": 6,
+  "gravity_contraction_identities": 40,
+  "gravity_direct_bracket_tests": 48,
+  "gravity_bracket_residual": 2.842170943040401e-14,
+  "divergence_free_trace_witness_per_transverse_volume": "2*pi*a*b*(1-2*lambda)",
+  "newtonian_ricci_identity": true,
+  "weak_bending": [
+    {
+      "GM_over_rmin": 1e-05,
+      "angle": 4.00007781147238e-05,
+      "weak_angle": 3.999959999799998e-05,
+      "ratio": 1.000029453212629
+    },
+    {
+      "GM_over_rmin": 3e-05,
+      "angle": 0.00012000700333780756,
+      "weak_angle": 0.00011999639994599839,
+      "ratio": 1.000088364249377
+    },
+    {
+      "GM_over_rmin": 0.0001,
+      "angle": 0.0004000778268333782,
+      "weak_angle": 0.0003999599979998,
+      "ratio": 1.0002946015455731
+    },
+    {
+      "GM_over_rmin": 0.001,
+      "angle": 0.004007798117358963,
+      "weak_angle": 0.0039959979979974965,
+      "ratio": 1.0029529843026397
+    },
+    {
+      "GM_over_rmin": 0.003,
+      "angle": 0.012070493850640407,
+      "weak_angle": 0.011963945837389937,
+      "ratio": 1.0089057585765295
+    },
+    {
+      "GM_over_rmin": 0.01,
+      "angle": 0.04079561289280331,
+      "weak_angle": 0.03959797974644667,
+      "ratio": 1.030244804255806
+    }
+  ],
+  "optical_gradient_probes": 160,
+  "optical_full_acceleration_recovery_residual": 9.658940314238862e-15,
+  "optical_two_turn_recovery_residual": 3.9745984281580604e-14,
+  "exact_loop_difference": 0.0,
+  "nonintegrable_loop_difference": 0.13999999999999999,
+  "conformal_mass_clock_invariance": true
+}

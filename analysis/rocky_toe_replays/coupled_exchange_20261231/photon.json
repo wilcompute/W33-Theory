@@ -1,0 +1,107 @@
+{
+  "spline_exact_identities": 3,
+  "sqrt_amplitude_metric_max": 0.7842047682727922,
+  "bound": 1.7083333333333333,
+  "characteristic_bound_ratios": [
+    0.9999999335263966,
+    0.0018160978079815298,
+    0.0010244342470548645
+  ],
+  "phase_trials": [
+    {
+      "L": 8,
+      "phase_correction": -3.198973469297603e-05,
+      "magnitude": 0.001379712615127779,
+      "gradient_correction": 3.0025249845062267e-05,
+      "gradient_scaled": 0.001921615990083985,
+      "max_theta": 0.39269908169872414,
+      "berry_Haar_cost": 18.31370849898476,
+      "mean_phase_grad": 1.084208912056775,
+      "full_phase_grad": 1.084207608214102,
+      "mean_directional": 0.7336000188357701,
+      "full_directional": 0.733600847763813,
+      "finite_difference_error": 1.065185226236041e-11,
+      "periodicity_error": 6.372599439108525e-20
+    },
+    {
+      "L": 16,
+      "phase_correction": 7.4050816264881e-07,
+      "magnitude": 0.001387112455139896,
+      "gradient_correction": 4.642636402507237e-07,
+      "gradient_scaled": 0.00011885149190418526,
+      "max_theta": 0.13884009181744894,
+      "berry_Haar_cost": 55.87785353934593,
+      "mean_phase_grad": 1.841791918743355,
+      "full_phase_grad": 1.8417919186019267,
+      "mean_directional": 0.7211375023903794,
+      "full_directional": 0.7211375015679721,
+      "finite_difference_error": 1.9820719647023774e-11,
+      "periodicity_error": 4.44042901414896e-19
+    },
+    {
+      "L": 32,
+      "phase_correction": -5.640777510082632e-09,
+      "magnitude": 0.0013880781313094597,
+      "gradient_correction": 7.038685331602923e-09,
+      "gradient_scaled": 7.2076137795613935e-06,
+      "max_theta": 0.049087385212340504,
+      "berry_Haar_cost": 161.45072620174176,
+      "mean_phase_grad": 3.3461903603594467,
+      "full_phase_grad": 3.3461903602519527,
+      "mean_directional": 0.7302554046493154,
+      "full_directional": 0.7302554046589684
+    },
+    {
+      "L": 64,
+      "phase_correction": 2.5122626497474626e-10,
+      "magnitude": 0.001388198139660549,
+      "gradient_correction": 1.1058667913271877e-10,
+      "gradient_scaled": 4.529630377276161e-07,
+      "max_theta": 0.017355011477181208,
+      "berry_Haar_cost": 459.59165413925575,
+      "mean_phase_grad": 6.638600484748813,
+      "full_phase_grad": 6.638600484752843,
+      "mean_directional": 0.726922456482329,
+      "full_directional": 0.7269224564821591
+    }
+  ],
+  "berry_saturation": [
+    {
+      "berry": -2.75,
+      "metric": 0.1875
+    },
+    {
+      "berry": -0.9,
+      "metric": 0.08999999999999997
+    },
+    {
+      "berry": -0.13,
+      "metric": 0.1131
+    },
+    {
+      "berry": 0.0,
+      "metric": 0.0
+    },
+    {
+      "berry": 0.01,
+      "metric": 0.0099
+    },
+    {
+      "berry": 0.3,
+      "metric": 0.21
+    },
+    {
+      "berry": 0.7,
+      "metric": 0.21000000000000002
+    },
+    {
+      "berry": 1.3,
+      "metric": 0.20999999999999996
+    },
+    {
+      "berry": 4.6,
+      "metric": 0.240000000000002
+    }
+  ],
+  "random_fourier_tests": 100
+}

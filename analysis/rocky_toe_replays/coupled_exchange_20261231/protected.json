@@ -1,0 +1,93 @@
+{
+  "frame_search_histogram": {
+    "3": 1305,
+    "4": 126,
+    "5": 756
+  },
+  "chosen_frame_shifts": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    3,
+    2
+  ],
+  "syndrome_columns": [
+    1,
+    2,
+    24,
+    4,
+    40,
+    54,
+    56
+  ],
+  "kernel": [
+    62
+  ],
+  "kernel_lane_masks": [
+    42,
+    52
+  ],
+  "common_frame_checks": 112,
+  "arbitrary_cell_KL_pairs": 11236,
+  "correctable_chirality_patterns_per_block": 29,
+  "joint_two_per_block_cases": 841,
+  "prior_two_column_faults_corrected": 84,
+  "coherent_chirality_samples": [
+    {
+      "epsilon": 0.001,
+      "logical_pauli_probability": 9.999975000030674e-18,
+      "coherent_commutator_coefficient": 5.9999800000306734e-15
+    },
+    {
+      "epsilon": 0.02,
+      "logical_pauli_probability": 6.393603139282985e-10,
+      "coherent_commutator_coefficient": 1.9174415695431434e-08
+    },
+    {
+      "epsilon": 0.1,
+      "logical_pauli_probability": 9.75304277849065e-06,
+      "coherent_commutator_coefficient": 5.803038027342044e-05
+    },
+    {
+      "epsilon": 0.3,
+      "logical_pauli_probability": 0.0058186831485250645,
+      "coherent_commutator_coefficient": 0.010761405323663013
+    },
+    {
+      "epsilon": 0.7,
+      "logical_pauli_probability": 0.3436980518297515,
+      "coherent_commutator_coefficient": 0.17425034485161708
+    }
+  ],
+  "ambiguous_triple": 56,
+  "ambiguous_double": 6,
+  "propagated_readout_code": [
+    25,
+    12,
+    3
+  ],
+  "readout_distance_without_extra": 2,
+  "readout_error_patterns_corrected": 106496,
+  "joint_data_and_readout_cases": 21866,
+  "independent_triangle_patterns": 2187,
+  "independent_revival_denominator": 573308928,
+  "independent_revival_code_return_probabilities": {
+    "0": "1849/82944",
+    "1": "27299/2239488",
+    "2": "27299/2239488",
+    "3": "27299/2239488",
+    "9": "27299/2239488",
+    "10": "27299/2239488",
+    "63": "1849/82944"
+  },
+  "independent_revival_not_logical_rev": true,
+  "shared_control_LCU_initial_success": "1/4",
+  "one_oblivious_amplification_exact": true,
+  "local_cat_phase_fault_accepted_probabilities": [
+    "1/36",
+    "13/36"
+  ],
+  "all_assertions_passed": true
+}

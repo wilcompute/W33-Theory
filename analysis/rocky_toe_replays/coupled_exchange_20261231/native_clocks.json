@@ -1,0 +1,168 @@
+{
+  "graph_clock_controls": [
+    {
+      "n": 2,
+      "frequency": 1.0,
+      "tick_time": 1.5707963267948966,
+      "transfer_residual": 0.0,
+      "return_error": 2.694802432582324e-16
+    },
+    {
+      "n": 3,
+      "frequency": 1.414213562373095,
+      "tick_time": 1.1107207345395915,
+      "transfer_residual": 1.5700924586837752e-16,
+      "return_error": 4.965068306494544e-16
+    },
+    {
+      "n": 4,
+      "frequency": 1.6180339887498942,
+      "tick_time": 0.9708055193627336,
+      "transfer_residual": 5.298853958683364e-16,
+      "return_error": 1.128217189849657e-15
+    },
+    {
+      "n": 5,
+      "frequency": 1.7320508075688772,
+      "tick_time": 0.9068996821171089,
+      "transfer_residual": 4.930522358029409e-16,
+      "return_error": 3.7238012298709097e-16
+    },
+    {
+      "n": 8,
+      "frequency": 1.879385241571817,
+      "tick_time": 0.8358032680309688,
+      "transfer_residual": 5.65172073166396e-16,
+      "return_error": 8.610135062419853e-16
+    },
+    {
+      "n": 13,
+      "frequency": 1.9498558243636477,
+      "tick_time": 0.8055961405800552,
+      "transfer_residual": 8.983560057288327e-16,
+      "return_error": 1.5242407507596223e-15
+    }
+  ],
+  "graph_catalog": [
+    {
+      "n": 2,
+      "graphs": 1,
+      "golden": 0
+    },
+    {
+      "n": 3,
+      "graphs": 3,
+      "golden": 0
+    },
+    {
+      "n": 4,
+      "graphs": 19,
+      "golden": 12
+    }
+  ],
+  "active_clock_energy_sectors": 4,
+  "full_clock_pair_energy_sectors": 8,
+  "stationary_phase_checks": 400,
+  "max_stationary_probability_error": 1.6711069443220838e-16,
+  "minimum_relational_state_fidelity": 1.0,
+  "stationary_matter_dimension_bound": [
+    {
+      "matter_levels": 1,
+      "max_populated_clock_sectors": 1
+    },
+    {
+      "matter_levels": 2,
+      "max_populated_clock_sectors": 2
+    },
+    {
+      "matter_levels": 3,
+      "max_populated_clock_sectors": 3
+    },
+    {
+      "matter_levels": 4,
+      "max_populated_clock_sectors": 4
+    }
+  ],
+  "fibonacci_near_return": [
+    {
+      "q": 1,
+      "p": 2,
+      "second_clock_return_failure": 0.8686844390391599
+    },
+    {
+      "q": 2,
+      "p": 3,
+      "second_clock_return_failure": 0.4562871376415198
+    },
+    {
+      "q": 3,
+      "p": 5,
+      "second_clock_return_failure": 0.19578056951056907
+    },
+    {
+      "q": 5,
+      "p": 8,
+      "second_clock_return_failure": 0.07812235259380111
+    },
+    {
+      "q": 8,
+      "p": 13,
+      "second_clock_return_failure": 0.03033935183794132
+    },
+    {
+      "q": 13,
+      "p": 21,
+      "second_clock_return_failure": 0.011662113185911633
+    },
+    {
+      "q": 21,
+      "p": 34,
+      "second_clock_return_failure": 0.004465293633419737
+    },
+    {
+      "q": 34,
+      "p": 55,
+      "second_clock_return_failure": 0.0017071627616763267
+    },
+    {
+      "q": 55,
+      "p": 89,
+      "second_clock_return_failure": 0.0006523076722367956
+    },
+    {
+      "q": 89,
+      "p": 144,
+      "second_clock_return_failure": 0.0002491928529377155
+    },
+    {
+      "q": 144,
+      "p": 233,
+      "second_clock_return_failure": 9.518808703334391e-05
+    },
+    {
+      "q": 233,
+      "p": 377,
+      "second_clock_return_failure": 3.635932694142923e-05
+    },
+    {
+      "q": 377,
+      "p": 610,
+      "second_clock_return_failure": 1.3888131112721215e-05
+    },
+    {
+      "q": 610,
+      "p": 987,
+      "second_clock_return_failure": 5.3048092225580814e-06
+    },
+    {
+      "q": 987,
+      "p": 1597,
+      "second_clock_return_failure": 2.026259033585336e-06
+    },
+    {
+      "q": 1597,
+      "p": 2584,
+      "second_clock_return_failure": 7.739624038951847e-07
+    }
+  ]
+}
