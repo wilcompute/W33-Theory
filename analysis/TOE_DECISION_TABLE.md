@@ -293,7 +293,9 @@
 | Is information lost when partnerships end? (13155) | yes, ~.08 bit per ending in the test, short waves; no record under the simplest rule |
 | World from few texts? (13155-13162) | births check masses, asked early, compiled geometry: 41 texts, mean 1.01, loudest 1.18; 37 texts, mean 1.01, loudest 1.68; 51 texts, mean 1.01, loudest 1.82; 42 texts, mean 1.00, loudest 1.64 |
 | Light rule with matter? (13156-13160) | grains in closed random worlds: balance forced, Einstein's bend, weights conserved; free fall forced; only G is an input; grains that meet open |
-| Other forces from the same rule? (13161-13162) | charge as second phase; price lists follow from summing all repairs (three survive); numbers on links free, turns tied; why these link groups and strengths: open |
+| Other forces from the same rule? (13161-13163) | price lists follow from summing all repairs, also with time; numbers free (ceiling .2), turns tied, both on one link; colours narrowed to 3 or 5; strengths open |
+| Sum over repairs of space? (13163) | small example works with the size as clock while the world grows; many waves and grains open |
+| Border law = weak gravity of galaxies? (13162-13163) | same two-body function, weak slope .55+-.06 in 149 galaxies, prefactor tested; why a border: open; may be a likeness |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

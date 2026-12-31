@@ -201,3 +201,10 @@ for a, ts, L, how, title in ((ax[0], ("1.75",) * 3, 16, "line", "little noise: t
     if how == "log": a.set_xticks(np.log([2, 4, 8]), ["2", "4", "8"])
     if how == "law": a.set_xticks([])
 ax[0].set_ylabel("total price"); ax[0].legend(frameon=False, fontsize=8, loc="upper left"); f.tight_layout(w_pad=1.5); save(f, "fig_three")
+f, ax = plt.subplots(1, 2, figsize=(7.2, 3)); a = ax[0]; q = D("toe_pass13163_galaxies"); r = np.array(q["curve"]); x = np.array([-12.3, -8.6])
+a.plot(x, x, color=T2, lw=1, ls="--"); a.plot([-12.3, -9.9], (np.array([-12.3, -9.9]) + np.log10(1.2e-10)) / 2, color=B, lw=1.6); a.errorbar(r[:, 0], r[:, 1], yerr=r[:, 2], fmt="o", ms=4, color=A, lw=1); a.set_xlabel("pull of visible matter (log, m/s²)"); a.set_ylabel("pull felt by the stars (log)")
+a.text(-9.55, -9.95, "Newton", color=T1, fontsize=8); a.text(-11.75, -11.25, "border law", color=T1, fontsize=8); a = ax[1]
+for p, c, m in (("1", B, "^"), ("2", A, "o")):
+    r = np.array([[u["flow"], u["push"]] for n in glob.glob(os.path.join(H, "..", "..", "data", f"toe_pass13163_flow_{p}_*.json")) for u in json.load(open(n))["rows"]]); r = r[r[:, 0] < 1.4]; a.scatter(r[:, 0], r[:, 1], s=24, color=c, marker=m, lw=0, zorder=3, label=f"p = {p}")
+x = np.geomspace(.005, .6, 50); a.plot(x, 1.7925 * np.sqrt(x), color=T1, lw=1.1, label="border theory"); a.set_xscale("log"); a.set_yscale("log"); a.set_xticks([.01, .1, 1], ["0.01", "0.1", "1"]); a.set_yticks([.2, .5, 1, 2], ["0.2", "0.5", "1", "2"]); a.minorticks_off(); a.set_xlabel("flow per link"); a.set_ylabel("push needed"); a.legend(frameon=False, fontsize=8)
+[b.grid(axis="y", color=G, lw=.7) or b.set_axisbelow(True) for b in ax]; f.tight_layout(w_pad=2); save(f, "fig_size")
