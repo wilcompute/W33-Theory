@@ -4,6 +4,11 @@ from pathlib import Path
 src=Path(__file__).resolve().parent
 names=("clock","exchange","space","photon","arithmetic","control","monitor","repair")
 def compare(a,b,path="$"):
+    # Adaptive Lanczos early termination depends on floating-point roundoff.
+    # Its iteration count is diagnostic, not a physical invariant.
+    if path.endswith(".Krylov_dimension"):
+        assert isinstance(a,int) and isinstance(b,int) and 1 <= a <= 220 and 1 <= b <= 220,path
+        return
     if isinstance(a,bool) or isinstance(b,bool): assert a==b,path
     elif isinstance(a,(int,float)) and isinstance(b,(int,float)):
         if isinstance(a,int) and isinstance(b,int): assert a==b,path
@@ -31,5 +36,7 @@ with tempfile.TemporaryDirectory() as t:
         j=tmp/f"{n}.json"
         got=json.loads(j.read_text() if j.exists() else (tmp/f"{n}.out").read_text())
         expected=json.loads((src/f"{n}.json").read_text())
+        if n=="exchange":
+            assert all(row["Krylov_replay_residual"] < 1e-7 for run in got["full_ED"] for row in run["rows"])
         compare(expected,got)
         print(n,"PASS","exact JSON" if expected==got else "numeric tolerance",flush=True)

@@ -7,3 +7,9 @@ Run `python verify.py` using NumPy, SciPy and SymPy. Replays use isolated
 temporary directories and compare exact integers and floating-point tolerance.
 These are finite models, mathematical theorems and conditional mechanisms,
 not an experimentally validated theory of everything.
+
+Cross-platform replay: adaptive Lanczos termination counts are diagnostic;
+all physical observables and the nested convergence residual are checked.
+Windows and Linux agree on all compared results except one iteration
+count (54 versus 60 at parent strength 20), with the physical results
+within the stated numerical tolerance.
