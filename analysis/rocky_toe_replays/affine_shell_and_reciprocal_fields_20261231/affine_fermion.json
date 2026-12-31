@@ -1,0 +1,55 @@
+{
+  "codes": [
+    {
+      "n": 1,
+      "orbitals": 3,
+      "physical_three_sector": 1,
+      "logical_dimension": 1,
+      "lines_per_direction": 1,
+      "decoder_dimension": 3,
+      "max_loss_isometry_residual": 0.0,
+      "affine_sign_checks": 2,
+      "w33": null
+    },
+    {
+      "n": 2,
+      "orbitals": 9,
+      "physical_three_sector": 84,
+      "logical_dimension": 4,
+      "lines_per_direction": 3,
+      "decoder_dimension": 36,
+      "max_loss_isometry_residual": 0.0,
+      "affine_sign_checks": 72,
+      "w33": null
+    },
+    {
+      "n": 3,
+      "orbitals": 27,
+      "physical_three_sector": 2925,
+      "logical_dimension": 13,
+      "lines_per_direction": 9,
+      "decoder_dimension": 351,
+      "max_loss_isometry_residual": 0.0,
+      "affine_sign_checks": 1404,
+      "w33": null
+    },
+    {
+      "n": 4,
+      "orbitals": 81,
+      "physical_three_sector": 85320,
+      "logical_dimension": 40,
+      "lines_per_direction": 27,
+      "decoder_dimension": 3240,
+      "max_loss_isometry_residual": 0.0,
+      "affine_sign_checks": 21600,
+      "w33": {
+        "points": 40,
+        "isotropic_lines": 40,
+        "degree": 12,
+        "lambda_adjacent": 2,
+        "mu_nonadjacent": 4
+      }
+    }
+  ],
+  "bound": "K s <= binom(s,2), s rank common one-body matrix; optimum floor((v-1)/2)"
+}

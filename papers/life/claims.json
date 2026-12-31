@@ -10778,5 +10778,138 @@
   "status": "conditional theorem",
   "evidence": "analysis/rocky_toe_replays/exchange_thermodynamics_20261231/chiral.py",
   "kill": "incorrect electric resolvent identity"
+ },
+ {
+  "id": "L1541",
+  "claim": "Filled spinless scalar-vector orbital shell uniquely favors tetrahedral four-direction geometry",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/geometry.py",
+  "kill": "a violation of the Gram pinching bound"
+ },
+ {
+  "id": "L1542",
+  "claim": "Actual occupied orbital energy selects four contacts in the derived activation interval and gives determinant orientation response",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/geometry.py",
+  "kill": "lower different count or determinant mismatch"
+ },
+ {
+  "id": "L1543",
+  "claim": "Coherent ligand reservoir selects tetrahedral occupation but an actual bonding hole destroys the preference",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/geometry.py",
+  "kill": "failed finite Fock replay"
+ },
+ {
+  "id": "L1544",
+  "claim": "Common matter band has exact retarded electric and magnetic response with a shared trace coefficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/gauge.py",
+  "kill": "failed Ward identity or kernel derivation"
+ },
+ {
+  "id": "L1545",
+  "claim": "Fixed-copy weak-hopping compact induced rotor exceeds the matter threshold despite a small classical pole",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/gauge.py",
+  "kill": "violation of compact gap and localization bounds"
+ },
+ {
+  "id": "L1546",
+  "claim": "Vacuum-matched mode linewidth and occupation obey exact noise multipole product identity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/photon.py",
+  "kill": "failed oscillator energy or drift identity"
+ },
+ {
+  "id": "L1547",
+  "claim": "Quasi-local matched bath with dipolar noise attains simultaneously sharp acoustic response and infrared mode vacuum",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/photon.py",
+  "kill": "failure of coefficient summability or steady bounds"
+ },
+ {
+  "id": "L1548",
+  "claim": "Finite directional spin exchange relative singlet and triplet phases encode scalar clock and full signed traceless shear",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/gravity.py",
+  "kill": "a failed spin projection or phase inverse"
+ },
+ {
+  "id": "L1549",
+  "claim": "A matched constraint-aware source prior improves noisy finite spin record gravitational reconstruction",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/gravity.py",
+  "kill": "failed nonlinear fit"
+ },
+ {
+  "id": "L1550",
+  "claim": "Neutral particle-hole triple satisfies composite CAR and physical exchange sign in the isolated cubic comparator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/chiral.py",
+  "kill": "incorrect microscopic transfer sign"
+ },
+ {
+  "id": "L1551",
+  "claim": "Second-order virtual returns generate repulsive composite interaction and isolated high adjacency band",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/chiral.py",
+  "kill": "failed contact or leading spectrum replay"
+ },
+ {
+  "id": "L1552",
+  "claim": "Fixed few-particle composite breakup gap has a uniform bound in the supplied frozen comparator",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/chiral.py",
+  "kill": "violation of electric gap estimate"
+ },
+ {
+  "id": "L1553",
+  "claim": "Two independently carried dark memories permit concurrent local work and recovery with endpoint locks",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/process.py",
+  "kill": "failed charge or active-active work commutation"
+ },
+ {
+  "id": "L1554",
+  "claim": "Closed triple gauge windings return flux and bank slack while memory holonomies do not commute",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/process.py",
+  "kill": "failed winding or holonomy replay"
+ },
+ {
+  "id": "L1555",
+  "claim": "Affine parallel triples attain the optimal one-unknown-particle-loss code dimension in the three-fermion sector",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/affine_fermion.py",
+  "kill": "a failed residue bijection or syndrome bound"
+ },
+ {
+  "id": "L1556",
+  "claim": "Affine mode permutations act by oriented projective directions and W33 is the induced symplectic incidence at rank four",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/affine_fermion.py",
+  "kill": "failed signed permutation or incidence"
+ },
+ {
+  "id": "L1557",
+  "claim": "Full optimal affine fermion loss code cannot be isolated as ground space by a nonconstant two-body Hamiltonian",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/affine_parent.py",
+  "kill": "different reduced pair ensembles or a nonconstant parent"
+ },
+ {
+  "id": "L1558",
+  "claim": "Three-particle line translation parent has exact Pascal-type Fourier multiplicities and uniform supplied gap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/affine_parent.py",
+  "kill": "incorrect quotient character count"
+ },
+ {
+  "id": "L1559",
+  "claim": "Elementary CAR virtual direction turns generate an odd-coordinate Pascal logical spectrum in the projected affine code",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231/affine_parent.py",
+  "kill": "failed turn counts or logical compression"
  }
 ]

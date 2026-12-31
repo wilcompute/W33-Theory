@@ -1,0 +1,95 @@
+\section{An occupied shell, an oriented record and a protected direction}\label{sec:affine-loss-shell}
+The previous section gave a finite coordination shell under a supplied positive exchange penalty. Here an actual orbital Hamiltonian selects a tetrahedron, and a distinct three-fermion information architecture leads to projective directions in a way that saturates an exact loss-correction bound. We also test whether the same matter response provides magnetic and electric dynamics, and examine the limits of using those responses as a physical vacuum.
+
+\subsection{Actual occupied orbitals can select a tetrahedron}
+Use a spinless central scalar orbital and three vector orbitals, at energy $\Delta>0$. A ligand along unit $n_i$ couples at strength $t$ via its normalized hybrid row $v_i=(\sqrt p,\sqrt{1-p}\,n_i)$, $0<p<1$. With row matrix $V$ and $m$ filled ligand modes the number-conserving bonding matrix is
+\[
+\begin{pmatrix}\Delta I_4&tV^T\\tV&0_m\end{pmatrix},\qquad
+E_{\rm bind}=-\sum_x f(x),\quad f(x)=\frac{\sqrt{\Delta^2+4t^2x}-\Delta}{2},
+\]
+where $x$ are eigenvalues of $V^TV$. Concavity and pinching for four directions give $\sum f(x)\leq f(4p)+3f(4(1-p)/3)$, with equality precisely when the directions have zero mean and isotropic second moment. The resulting Gram matrix has every distinct pair dot product $-1/3$: an actual regular tetrahedron for every $p\in(0,1)$, not merely the choice $p=1/4$. Six weights and 900 random configurations verify the bound. \C{L1541}
+
+At $p=1/4$ add a physical ligand activation cost $c$. Jensen's inequality counts the rank-four orbital capacity and proves global optimal count four in the interval
+\[
+\frac{t^2}{\sqrt{\Delta^2+4t^2}}<c<
+\frac{\sqrt{\Delta^2+4t^2}-\Delta}{2}.
+\]
+At $\Delta=t=1,c=.52$ tetrahedral energy is $-.392136$, square energy $-.183785$. The tangent angular Hessian has three rotational zeros and five positive eigenvalues $4/5^{3/2}$ (three) and $6/5^{3/2}$ (two). At the optimum, occupied-shell CAR transfer to a fixed central frame has determinant amplitude; physical reflection reverses its sign while a proper rotation retains it. The full 70-state four-fermion calculation gives transfer probability $.4096$, with determinant residual below $2\,10^{-15}$. This sign requires a coherent physical comparison rather than arbitrary labels. \C{L1542}
+
+Actual number-conserving reservoir dynamics on six candidates selects four-ready weight $.962202$ and tetrahedral subset $.961475$ at creation coupling $.01$. But a real bonding hole reverses the shape selection: the four-ligand tetrahedron with three electrons costs $+.225898$ and square still $-.183785$. In the reservoir model one missing electron favors five-ready weight $.979444$. A marked graph vacancy is not automatically a removed physical electron. These statements concern a supplied directional orbital frame and finite catalogue; the Pauli occupancy cap does not imply that the entire candidate graph is finite. \C{L1543}
+
+\subsection{A common matter kernel gives magnetic and electric response, but compact quantization can fail}
+Take three adjacent hexagons (14 sites, 16 links) with massive bipartite filled lower band. Let $C$ be face-cycle incidence, $B$ vertex-edge incidence, $d$ an occupied-to-empty excitation difference, and $J$ its current vector. The exact subgap symmetric retarded kernel is
+\[
+K(\omega)=K(0)-\omega^2M(\omega),\qquad
+M(\omega)=2\sum_{uo}\frac{\Re(JJ^\dagger)}{d(d^2-\omega^2)}.
+\]
+The density-current Ward relation $BJ=-id\rho$ and $K(0)B^T=0$ hold to numerical precision. After longitudinal Schur elimination the weak hopping response is $M(0)\sim h^2 I/(4\Delta^3),\ K(0)\sim3h^6 CC^T/(8\Delta^5)$. Thus the classical roots begin at $\omega_j=(h^2/\Delta)\sqrt{3\lambda_j(C^TC)/2}$, with cycle eigenvalues $6-\sqrt2,6,6+\sqrt2$. At $h=.04$ the full frequency-dependent roots are $.00418197,.00478662,.00531961$, below matter threshold $2.00027$. At flat gauge field and equal matter mass and hopping, the same trace index multiplies both responses, yielding identical linear cycle modes in the twelve gauge-generator directions of the supplied family. This is more than an assumed independent bare electric coefficient, but not a propagating compact quantum photon. \C{L1544}
+
+Quantize the candidate compact induced cycle rotor. For $N$ identical matter copies, free kinetic gap $g_0\geq\lambda_{\min}(M_\phi^{-1})/(2N)$ scales $\Delta^3/(Nh^2)$, whereas summed magnetic strength $NJ$ has $J=3h^6/(8\Delta^5)$. The operator-norm perturbation gives full gap $\geq g_0-6NJ$ and nonuniform angle-Fourier weight amplitude $\leq3NJ/g_0$. Thus at fixed $N$ and weak coupling the candidate compact rotor leaves its own adiabatic regime, despite the small classical root: $h=.08,N=1$ gives harmonic root $.01656$ but compact gap about 1913 (rigorous lower bound 1462), far above matter threshold 2.001. Localization requires parametrically $N(h/\Delta)^4$ large. A numerical large-copy comparator $h=.15,N=10000$ gives compact gap $.062411$ vs harmonic $.056348$. This identifies a possible scaling repair, not a physical new particle. \C{L1545}
+
+\subsection{Vacuum occupation and sharp acoustic poles need shaped noise}
+For a vacuum-matched mode of frequency $\omega=v\sqrt\lambda$ and linewidth $\Gamma=g\lambda^b\omega$, add symmetric local Wilson kicks giving momentum diffusion $D_p=ra^2\lambda^s$. Their adjoint drift vanishes exactly and the energy injection is $D_p/2$. The steady occupation obeys
+\[
+n_{\rm ss}=\frac{ra^2\lambda^{s-b-1}}{4gv^2},\qquad
+n_{\rm ss}\frac\Gamma\omega=\frac{ra^2\lambda^{s-1}}{4v^2}.
+\]
+With ordinary isolated plaquette shifts ($s=1$), the product cannot vanish at fixed nonzero rate. A sharp infrared pole and vacuum occupation are then mutually incompatible within this passive vacuum-matched Markov model. \C{L1546}
+
+There is a constructive escape in the noncompact comparator. Use dipolar neutral faults $\exp[\pm ia(B_p-B_{p+e_j})]$ and the quasi-local vacuum bath
+\[
+L_p=\sqrt g\,[v\mathcal L^{1/4}B_p+i\mathcal L^{-1/4}(CE)_p],
+\]
+where $\mathcal L$ is scalar cubic Laplacian and $C$ curl, omitting harmonic/longitudinal parts. Then $s=2,b=1/2$, relative width $g\sqrt\lambda$ and occupation $ra^2\sqrt\lambda/(4gv^2)$ both vanish. At side 2048 with fixed rates, width ratio $.00214757$, occupation $3.2417\,10^{-5}$, and $\chi_B=.59171325$; mode vacuum fidelity is at least $.99996758$ even for non-Gaussian kick statistics. The coefficient kernels are absolutely summable uniformly (heat derivative integral for $\mathcal L^{-1/4}C$). A random-walk expansion of $\sqrt{\mathcal L}$ has tail $O(1/R)$, but finite range $R$ with $R|k|\to0$ fails vacuum symbol matching. Thus finite total coupling need not mean fixed interaction range. Fault shaping and quasi-local reservoir are supplied, no compact or globally pure vacuum demonstrated. \C{L1547}
+
+\subsection{A finite spin phase carries the scalar clock and signed normal shear}
+Instead of an externally prescribed oscillator phase, use two spin-halves with actual directional exchange along the six icosahedral axes $n_r$. Let supplied $b=b_0+\alpha/8$ and $w_r=b+(5/4)n_r^TCn_r>0$, with signed traceless $C=-B$ from the previous shear inverse. Then
+\[
+H=\sum w_r(n_r\cdot\sigma)\otimes(n_r\cdot\sigma),\quad
+H_s=-6b,\quad H_t=2bI-2C.
+\]
+The relative singlet--triplet phase is $\exp[-it((8b_0+\alpha)I-2C)]$. Ramsey X and Y on a coherent singlet reference and Cartesian triplet components determine its principal logarithm on a calibrated branch. Under spatial rotation it transforms by conjugation; isotropic exchange alone cannot carry the signed tensor. One hundred tests give triplet, rotational and phase inverse residuals below $1.4\,10^{-14}$. This is a real finite exchange recorder, but actual calibration and direction selection remain supplied. \C{L1548}
+
+A constraint-aware fit now replaces direct differentiation of noisy measured fields. In a 15 cubed mixed Einstein initial-data mesh, fit unknown amplitudes of two known TT templates and a known constant-plus-Gaussian positive radiation profile, solving nonlinear constraints at each trial. With $10^4$ independent copies per setting per node, raw shear relative error $.46891$ becomes tensor error $.010019$, radiation error $.013786$, recovered lapse error $.000262727$. At $10^6$ the tensor error is $.00016996$. This dramatically improves a correctly specified four-parameter prior, not arbitrary-field recovery. The quantum calibration, 18 settings and known spatial templates remain resources. \C{L1549}
+
+\subsection{Neutral odd composite statistics and interactions in three dimensions}
+The prior neutral three-hop composite has odd local parity. On a two-state space of neutral configurations $B,C$ with $C$ obtained from $B$ by two particles and one hole, the corresponding three-operator local creation maps satisfy canonical CAR exactly, including between distinct sites. On a 64-site cubic lattice, 2400 microscopic transfer-sign comparisons agree; two composites exchanging round a square acquire phase $-1$. This is physical CAR algebra in a supplied frozen occupation-sector comparator, not a derivation of elementary spin-statistics from information. \C{L1550}
+
+Second-order virtual electric recovery gives a nearest-neighbor repulsion: identical neighboring backgrounds or composites are Pauli-blocked, whereas an unlike bond gains the two-hop virtual energy. The effective $W$ is order $t^2/\kappa$ while odd hopping $J_3$ is order $t^3/\kappa^2$. At $\kappa=10,t=.1$ the ratios $W/J_3$ are about 3650 and 2850 for the two channels. Diagonalizing 2016 two-composite states gives ground adjacency probabilities $1.55\,10^{-7},2.54\,10^{-7}$ versus free $.03125$. A separated high, repulsively-bound adjacency band with 192 edge states has gap at least $W-24|J_3|$, with tested adjacency probability above .9999975. On the triangle-free cubic graph its leading pair dispersion is higher order $J_3^2/W$; microscopic omitted fourth-order terms are of the same order, so only band separation, not detailed pair dispersion, is certified in the leading model. \C{L1551}
+
+The fixed few-particle electric breakup gap is bounded uniformly in lattice volume of this isolated comparator (at the tested parameters at least 9.5 or 9.875 before hopping). The one-composite cubic dispersion remains scalar cosine with zero Berry curvature. Neither genuine fermionic parity nor this binding implies a Weyl node. Additional physical spin-orbit and chirality dynamics are needed. \C{L1552}
+
+\subsection{Independent work events can occur together}
+The last work ledger used one active latch. Attach a rank-three dark memory to each of two distinguishable charge carriers, reserve and debit local battery energy, and lock only endpoints of an active bond. Disjoint hops now act on distinct memory factors. The generated connected history has 168 states, 434 undirected edges, 20 simultaneous attachments and a 1512-dimensional invariant logical bundle. A shared work chord transfers between two active banks with both bright projectors in its eligibility rule, and the two recovery orders commute exactly. Uniform autonomous evolution gives simultaneous attachment probability $.33844$ at time one and conserves electric plus battery plus bright energy at nine. A single shared memory instead has nonprojective square-order commutator norm $.867144$ in the specified comparison. Thus causal independence is not automatic from disjoint spatial support when data fibers are shared. \C{L1553}
+
+On a figure-eight, three windings of either charge route restore all $\mathbb Z_3$ electric flux and local bank slack. The associated memory holonomies remain noncommuting, with commutator Frobenius norm $1+\sqrt2$. Four full nine-hop winding paths verify this separation of closed physical gauge configuration from internal record order. Graph, locks and controlled shell maps are supplied rather than derived from a microscopic clock-free rule. \C{L1554}
+
+\subsection{Outside-box: a globally optimal three-fermion code of projective directions}
+Let $v=3^n$ orbitals be the affine points of $\mathbb F_3^n$. A projective direction $D=\langle d\rangle$ indexes a parallel class of disjoint affine triples. Orient each triple $(x,x+d,x+2d)$; changing origin is an even cyclic permutation. In $\Lambda^3\mathbb C^v$ encode
+\[
+\ket D=\sqrt{3/v}\sum_{L\parallel D}\ket{L}_{\rm oriented}.
+\]
+A one-particle loss $c_a/\sqrt3$ leaves precisely one pair from the line through missing point $a$ parallel to $D$. Conversely every unordered pair determines its unique affine line and the missing point. Its orientation-corrected identification with $(D,a)$ gives a unitary decoder on the entire two-particle sector, independent of the unknown logical amplitudes. There are $K=(v-1)/2$ directions.
+
+This is optimal among every fixed three-particle code correcting loss of one unknown orbital. If the common one-body Gram matrix has rank $s$, rotate the orbitals to its range. All code states occupy only those $s$ modes. The $Ks$ whitened particle-loss syndromes are orthogonal in $\Lambda^2\mathbb C^s$, so $Ks\leq\binom s2$ and $K\leq(v-1)/2$. The affine code attains equality. Dimensions at $v=3,9,27,81$ are $K=1,4,13,40$ and the full remaining pair Hilbert space has dimensions $3,36,351,3240$. \C{L1555}
+
+Affine translations are exact logical identity: changing a line origin preserves its three-fermion orientation. Linear maps act as signed permutations of projective directions, with $-I$ giving global $-1$. At $n=4$ impose the standard symplectic pairing. The 40 logical directions yield exactly the generalized quadrangle $W(3,3)$ with 40 isotropic lines and collinearity graph parameters $(40,12,2,4)$. Across four ranks, 23,078 affine signed-permutation identities and full residue partitions agree. This code connects W33 to a 40-level protected logical system, not forty logical qutrits, a single photon, or a derivation of a physical particle. \C{L1556}
+
+\subsection{Outside-box: a two-body obstruction and exact Pascal-type dynamics}
+The maximum affine code's uniform mixed ensemble has exactly maximally mixed two-body reduced density: the unitary loss decoder exhausts $\Lambda^2$. So does the maximally mixed state of the entire three-fermion sector, by orbital unitary invariance. Every one- and two-body number-preserving Hamiltonian has exactly the same mean in the two ensembles. If the full code were in its ground eigenspace, ground energy would equal the normalized full trace, which forces every eigenvalue equal. A nonconstant one- or two-body Hamiltonian therefore cannot select this complete optimal code as its ground space in the same three-fermion Hilbert space. Extra mediators or higher-body terms can evade the obstruction. \C{L1557}
+
+Supply three-particle line-binding penalty $\Delta$ outside affine triples and coherent whole-triple translations by each Cartesian unit, with three-body oriented hopping. The latter is a quotient graph Laplacian on each class, strength $J$, whose characters are $q\cdot d=0$, with energy $3J\,\mathrm{wt}(q)$. Summing over directions gives the exact multiplicities
+\[
+g_0=\frac{3^n-1}2,\qquad
+g_w=\binom nw 2^w\frac{3^{n-1}-1}2\quad (1\leq w\leq n).
+\]
+At $n=4$ the 1080 affine triples have spectrum $0^{40},(3J)^{104},(6J)^{312},(9J)^{416},(12J)^{208}$; the remaining 84240 fermionic states cost $\Delta$. Gap $\min(3J,\Delta)$ for $n\geq2$. This is an actual Pascal-type excitation spectrum on a protected projective-direction construction, with the parent supplied. \C{L1558}
+
+If instead the fermions hop one at a time with elementary CAR hopping $-hV$, binding the affine lines by a supplied three-body penalty gives zero first-order compression. A turn from direction $d$ to $d\pm e_j$ fixes one point and moves the others in opposite directions, giving six two-hop histories with oriented sign. The resulting second-order logical hopping on odd direction functions $f(d)=-f(-d)$ is exactly
+\[
+K_2=6L_{\rm odd}-18nI
+\]
+in units $h^2/\Delta$, with $L_{\rm odd}$ the ordinary coordinate Laplacian restricted to the odd subspace. Its energy values are $-18(n-w)$ with multiplicities $\binom nw2^{w-1}$ for $w=1,\ldots,n$. At $n=4$ they are $-54$ (4), $-36$ (12), $-18$ (16), 0 (8). The exact integer history matrices through $n=4$ also give third-order compressed $K_3=3K_2$ in its own $h^3/\Delta^2$ units for the tested ranks. This is not asserted for all ranks. The effective code is translation-invariant and therefore protected under the projected logical interaction, but the actual undressed code at finite hopping is not a degenerate ground space. \C{L1559}
+
+\paragraph{Reproducibility.}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/affine_shell_and_reciprocal_fields_20261231}{eight executable reports and certificates} include physical orbital Hamiltonians, finite spin records, gauge-response spectra and exact information-code claims. Distinguish constructed and verified mathematical mechanisms from the remaining physical microscopic questions.

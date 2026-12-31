@@ -1,0 +1,228 @@
+{
+  "states": 168,
+  "undirected_edges": 434,
+  "two_active_states": 20,
+  "logical_bundle_dimension": 1512,
+  "raw_edges": 90,
+  "recovery_edges": 124,
+  "active_active_work_tests": 3,
+  "concurrent_path": [
+    [
+      [
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "dynamics": [
+    {
+      "t": 0.3,
+      "double_attachment_probability": 0.013941687227657467,
+      "electric": 3.9963602233376356,
+      "battery": 4.903790544600652,
+      "bright": 0.09984923206170981
+    },
+    {
+      "t": 1,
+      "double_attachment_probability": 0.33844002340332685,
+      "electric": 3.795014930016123,
+      "battery": 4.847681615459289,
+      "bright": 0.3573034545245877
+    },
+    {
+      "t": 2,
+      "double_attachment_probability": 0.16966462774813723,
+      "electric": 3.262477658684765,
+      "battery": 5.483108684925655,
+      "bright": 0.2544136563895698
+    },
+    {
+      "t": 3,
+      "double_attachment_probability": 0.199237558308036,
+      "electric": 3.0380237334543603,
+      "battery": 5.640128059828587,
+      "bright": 0.3218482067170561
+    },
+    {
+      "t": 5,
+      "double_attachment_probability": 0.17021801982871723,
+      "electric": 3.0314986795042667,
+      "battery": 5.734365606186414,
+      "bright": 0.2341357143092808
+    }
+  ],
+  "three_winding_loop_commutator": 2.414213562373092,
+  "gauge_winding_tests": [
+    {
+      "hops": 9,
+      "electric_flux_return": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slack_return": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "hops": 9,
+      "electric_flux_return": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slack_return": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "hops": 9,
+      "electric_flux_return": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slack_return": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "hops": 9,
+      "electric_flux_return": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slack_return": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "shared_memory_square_eigenvalues": [
+    [
+      0.5420318166211977,
+      -0.8403579652566662
+    ],
+    [
+      0.9774971890088299,
+      0.21094844270540633
+    ],
+    [
+      0.9999999999999998,
+      0.0
+    ]
+  ],
+  "shared_memory_projective_order_obstruction": 0.8671442099810082
+}
