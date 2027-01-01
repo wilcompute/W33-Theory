@@ -32,7 +32,22 @@ assert abs(rows[-1]['graded_vector_t']/expected['vector']-1)<.02
 assert abs(rows[-1]['conformal_chiral_t']/expected['conformal_chiral']-1)<.01
 assert abs(rows[-1]['combined_t'])<.005
 # With zero modes removed, the combined heat constant is -1/12.
-log_slope=(rows[-1]['combined_t']/rows[-1]['t']-rows[-2]['combined_t']/rows[-2]['t'])/np.log(rows[-2]['t']/rows[-1]['t'])
+import mpmath as mp
+def combined_high_precision(tstr):
+    # The individual determinants scale as t^-2.  Re-evaluate the
+    # small remainder with 40-digit arithmetic rather than subtract
+    # two double-precision quantities of size millions.
+    with mp.workdps(40):
+        t=mp.mpf(tstr)
+        # x>100 omitted, with an exponentially negligible polynomial tail.
+        nmax=int(mp.ceil(mp.sqrt(100/t)))+2
+        term=lambda x:mp.log(-mp.expm1(-t*x))
+        l=mp.fsum((n+1)*(n+2)*(2*n+3)*term(n*(n+3))/6 for n in range(1,nmax))
+        v=mp.fsum(n*(n+3)*(2*n+3)*term((n+1)*(n+2))/2 for n in range(1,nmax))
+        f=mp.fsum(4*(n+1)*(n+2)*(n+3)*term((n+2)**2)/6 for n in range(nmax))
+        return (l+v)/2-f
+with mp.workdps(40):
+    log_slope=float((combined_high_precision('0.0001')-combined_high_precision('0.0002'))/mp.log(2))
 assert abs(log_slope-1/12)<1e-4
 mass=[]
 for delta in [.01,.1,1,3]:

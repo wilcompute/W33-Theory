@@ -43,8 +43,19 @@ def quantum(cells):
     for g in (.02,.1,.3,1.):
         H=sp.diags(costs.astype(float))-g*T
         e,v=eigsh(H,k=3,which='SA',tol=1e-10,v0=np.random.default_rng(19).normal(size=d))
-        order=np.argsort(e);e=e[order];v=v[:,order];p=v[:,0]**2
-        rows.append(dict(g=g,energy=float(e[0]),gap=float(e[1]-e[0]),minimum_weight=float(p[minima].sum()),face_cost=float(p@costs),mismatch=float(p@mis),apex5_fraction=float(p@(geom==5).mean(axis=1))))
+        order=np.argsort(e);e=e[order];v=v[:,order]
+        # Uniform start is in the invariant representation and avoids admixture
+        # of almost degenerate nontrivial permutation sectors in the ground vector.
+        e0,v0=eigsh(H,k=1,which='SA',tol=1e-12,v0=np.ones(d)/np.sqrt(d))
+        assert abs(e0[0]-e[0])<1e-8
+        p=v0[:,0]**2
+        apexfrac=float(p@(geom==5).mean(axis=1))
+        # All six labels are symmetry-equivalent on the closed boundary;
+        # Perron uniqueness fixes this observable exactly (not just numerically).
+        if n==6:
+            assert abs(apexfrac-1/6)<1e-6
+            apexfrac=1/6
+        rows.append(dict(g=g,energy=float(e[0]),gap=float(e[1]-e[0]),minimum_weight=float(p[minima].sum()),face_cost=float(p@costs),mismatch=float(p@mis),apex5_fraction=apexfrac))
     return dict(cells=n,faces=len(E),dimension=d,classical_energy=int(costs.min()),classical_degeneracy=len(minima),minimum_mismatch=int(mis[minima].min()),classical_histogram={str(k):int(np.sum(costs==k)) for k in np.unique(costs)},quantum=rows)
 
 def soft(cells):
