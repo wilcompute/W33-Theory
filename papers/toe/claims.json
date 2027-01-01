@@ -1482,5 +1482,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13175_stabil.py",
   "kill": "a size where the order changes"
+ },
+ {
+  "id": "I145",
+  "claim": "With family depths 2,1,0 and the spare set of the 27 two fitted numbers give natural sizes for 14 of 15 mass ratios and mixings; this excludes the far separated heights that equal strengths without partners need",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_depth2.py",
+  "kill": "a depth list that fits with far separated heights"
+ },
+ {
+  "id": "I146",
+  "claim": "Carriers and matter in the vacuum energy never prefer SU(3)xSU(2)xU(1) when all directions of the heights are free",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_sea.py",
+  "kill": "a lower state with that law"
+ },
+ {
+  "id": "I147",
+  "claim": "Under SU(3) links three families order by themselves with one dominant mixture",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_su3.py",
+  "kill": "a larger grid on which the order falls"
  }
 ]

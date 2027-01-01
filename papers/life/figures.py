@@ -323,3 +323,11 @@ q = O("stabil")["three"]; e0 = q[0]["energy"]["1.0"]
 for i, r in enumerate(q): ax[2].bar(i, 100 * (r["energy"]["1.0"] / e0 - 1) + .06, color=A if r["left"] == 12 else "0.65", width=.65)
 ax[2].set_xticks(range(7)); ax[2].set_xticklabels(["left-\nright", "ours"] + ["no\nweak" if r["left"] in (10, 9) else "no\nlight" for r in q[2:]], fontsize=7); ax[2].set_ylabel("energy above lowest (%)")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_heavy.pdf")); f.savefig(os.path.join(H, "fig_heavy.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(10.4, 3.1), gridspec_kw=dict(width_ratios=[1.7, 1, 1])); D6 = os.path.join(H, "..", "..", "data"); q = json.load(open(os.path.join(D6, "toe_pass13176_depth2.json"))); t = q["best"]["table"]; n = ["ut", "ct", "db", "sb", "bt", "etau", "mutau", "taub", "us", "cb", "ub", "t12", "t23", "s13", "gap"]
+for i, k in enumerate(n): ax[0].plot([i, i], [t[k][0], t[k][2]], color="0.7", lw=6, solid_capstyle="butt"); ax[0].plot(i, t[k][3], "o", color=A, ms=5)
+ax[0].set_yscale("log"); ax[0].set_xticks(range(15)); ax[0].set_xticklabels(["u/t", "c/t", "d/b", "s/b", "b/t", r"e/$\tau$", r"$\mu/\tau$", r"$\tau$/b", "q12", "q23", "q13", r"$\nu$12", r"$\nu$23", r"$\nu$13", "gaps"], fontsize=7, rotation=45); ax[0].set_ylabel("ratio or mixing")
+g = [r for r in q["grid"] if r["n"] == [2, 1, 0]]; ax[1].axvspan(3.8, 5.1, color="0.9", lw=0); ax[1].plot([r["s"] for r in g], [r["chi2"] for r in g], "o-", color=A, ms=5); ax[1].set_xlabel("distance of heights (steps)"); ax[1].set_ylabel("misfit"); ax[1].set_ylim(0, 68); ax[1].text(4.45, 8, "needed without\npartners", ha="center", fontsize=7)
+R = [json.load(open(p)) for p in glob.glob(os.path.join(D6, "toe_pass13176_su3_5.7_*.json"))]
+for L, c in ((4, B), (6, A)): z = sorted((r["K"], r["order"]) for r in R if r["L"] == L and r["start"] == "cold" and r["K"] <= 2); ax[2].plot(*zip(*z), "o-", color=c, ms=5, label="side %d" % L)
+ax[2].plot(*zip(*[(r["K"], r["order"]) for r in R if r["start"] == "hot"]), "o", color=A, mfc="none", ms=10, label="side 6, disordered start"); ax[2].set_xlabel("strength of hopping"); ax[2].set_ylabel("order between families"); ax[2].legend(frameon=False, fontsize=7.5)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_depth.pdf")); f.savefig(os.path.join(H, "fig_depth.png"), dpi=110)

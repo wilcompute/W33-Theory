@@ -1,0 +1,5 @@
+# Pass 13176 (Claude track)
+
+Family depths (2,1,0) for whole 27s with E6 twisting (two 5bar per 27; Bando-Kugo) fit 15 flavour observables with q=0.061 and height ratio q to the 0.75: chi2 14.3/13, 14 of 15 in the 90 per cent range; best of 8 lists, same list as the reset clock of vacuum_flags_20261231. CONFLICT: heights separated by 1e5 (unification without partners, 13175) give chi2 about 60. Two-loop left-right: 8 of 18 contents survive the proton limit 2.4e34 y; m3 about mb^2/MR = 0.006 to 0.06 eV. The six family phases allowing inter-family masses (13175 meet6) equal the six vacuum rays of vacuum_flags. CORRECTS 13175: with all directions free the vacuum energy prefers SU(3)c x SU(3) joint, left-right only for small heights; SM never lowest (42 runs). SU(3) lattice gauge theory with 3 families: U(3) family symmetry breaks spontaneously between K=1 and 1.5, hot=cold, one dominant eigenvalue.
+
+Builds on Pass 13175 and on the other track's packets vacuum_flags_20261231 and phase_dynamics_20261231; exchange_arrow_20261231 was read. Scripts: toe_pass13176_{depth,depth2,six,sea,gens,scales,su3}.py; data/toe_pass13176_*.json; tests/test_toe_pass13176.py.

@@ -14096,5 +14096,61 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13175_meet6.py",
   "kill": "another count for these phases"
+ },
+ {
+  "id": "L2015",
+  "claim": "Of eight lists of family depths, each with and without the spare set of the 27, the list 2,1,0 with the spare set fits 15 measured mass ratios and mixings best, with misfit 21 at step 0.061; without the spare set it is 63 and without depth above 1000",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_depth.py",
+  "kill": "a list outside the eight with fewer numbers and a smaller misfit"
+ },
+ {
+  "id": "L2016",
+  "claim": "With the second height lower by the 0.75th power of the step the misfit is 14.3 for 13 comparisons and 14 of 15 values lie in the central 90 per cent range, bottom over top just below it",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_depth2.py",
+  "kill": "a draw with other random numbers of order one that moves several values out"
+ },
+ {
+  "id": "L2017",
+  "claim": "If the second height lies two or more steps below the first the misfit rises to about 40 to 60, so the mechanism excludes the far lower height that equal strengths without partners need",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_depth2.py",
+  "kill": "a depth list that fits with far separated heights"
+ },
+ {
+  "id": "L2018",
+  "claim": "To second order 8 of 18 Higgs contents with a left-right step give a proton lifetime above the measured limit of 2.4 times ten to the 34 years and 10 are excluded",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_scales.py",
+  "kill": "threshold corrections that move the meeting point by more than a factor of two"
+ },
+ {
+  "id": "L2019",
+  "claim": "If the right-handed depth cancels and heavy neutrinos sit at the left-right scale the eight surviving contents give a heaviest neutrino of about 0.006 to 0.06 electron volts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_scales.py",
+  "kill": "a neutral mass far below the left-right scale"
+ },
+ {
+  "id": "L2020",
+  "claim": "The six relative family phases that allow mass meetings between families are exactly the six vacuum rays found independently by the parallel track, and the three with most meetings are the three waves of a three-step clock",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13176_six.py",
+  "kill": "a phase in one list and not in the other"
+ },
+ {
+  "id": "L2021",
+  "claim": "With all 54 directions of three heights free and carriers and matter in the energy, the lowest state is a joint SU(3) of left and right except for small heights and weak matter, where it is the left-right law; SU(3)xSU(2)xU(1) is never lowest in 42 runs",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_sea.py",
+  "kill": "a lower state with that law"
+ },
+ {
+  "id": "L2022",
+  "claim": "With SU(3) links and three families of matter on a four dimensional grid the order between families vanishes at strength 1 and stays at 1.5 and 2 when the side grows from four to six, equal from ordered and disordered start, with one family mixture dominant",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13176_su3.py",
+  "kill": "a larger grid on which the order at strength 2 falls"
  }
 ]
