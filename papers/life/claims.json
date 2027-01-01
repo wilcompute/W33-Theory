@@ -14936,5 +14936,201 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/heightbranches.py",
   "kill": "a rank-qualified matching candidate in the deterministic census"
+ },
+ {
+  "id": "L2135",
+  "claim": "Regular full-null star in d spacetime dimensions has timelike hinge angle cosine 1/(d-2); finite exact flat hinge valence for d>=4 exists only at d=4, valence six",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/hingeclosure.py",
+  "kill": "a different regular hinge angle or allowed integer winding"
+ },
+ {
+  "id": "L2136",
+  "claim": "Exact integral Lorentz reflections construct 677 matching simplices and 132 complete six-cell flat hinges",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/hingeclosure.py",
+  "kill": "a mismatched frame, facet or complete hinge"
+ },
+ {
+  "id": "L2137",
+  "claim": "Finite closed triangulated common-apex link has positive total deficit by Euler identity even when uniform null geometry is locally flat-capable",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/hingeclosure.py",
+  "kill": "a closed link violating incidence or deficit identity"
+ },
+ {
+  "id": "L2138",
+  "claim": "All five nonlinear transported Bianchi products in curved five-cell cone close exactly with noncommuting hinge matrices",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/hingeclosure.py",
+  "kill": "a failing ordered Bianchi product"
+ },
+ {
+  "id": "L2139",
+  "claim": "Explicit algebraic SU2 background spinor and lifted spin-one characteristic polynomials are coprime certified in two prime fields",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/gaugeclock.py",
+  "kill": "a common root in the certified algebraic example"
+ },
+ {
+  "id": "L2140",
+  "claim": "All scalar link phases and spin-one reflection coin admit only scalar onsite common commutant; fixed local spectator projector unavailable",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/gaugeclock.py",
+  "kill": "a nontrivial common onsite projector"
+ },
+ {
+  "id": "L2141",
+  "claim": "Dynamical Z3 four-link quantum clock preserves exact Gauss law but interacting spinor and spin-one spectra and flux responses differ",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/gaugeclock.py",
+  "kill": "a failing Gauss shift or equal certified spectrum"
+ },
+ {
+  "id": "L2142",
+  "claim": "Coherent symmetric flat-sector echo reduces electric leakage amplitude order from g to g cubed; exact ternary twirl cancels electric energy without postselection",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/gaugeclock.py",
+  "kill": "a different perturbative order or nonconstant twirled energy"
+ },
+ {
+  "id": "L2143",
+  "claim": "Finite strict forward transfer is block nilpotent so det(I-W)=1, including local second-order recurrences",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/causalaction.py",
+  "kill": "a nontrivial determinant of strict forward transfer"
+ },
+ {
+  "id": "L2144",
+  "claim": "Regulated real proper-time log determinant on positive spatial Laplacian has differently phased volume and curvature limits",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/causalaction.py",
+  "kill": "a short-step coefficient violating Gaussian heat continuation"
+ },
+ {
+  "id": "L2145",
+  "claim": "Relativistic thermal free energy curvature coefficient is -R/(144 beta squared), distinct from four-dimensional diffusion comparator",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/causalaction.py",
+  "kill": "a different high-temperature spectral coefficient"
+ },
+ {
+  "id": "L2146",
+  "claim": "Normalized two-history oscillator influence amplitude gives exact retarded source response and later common source cancels; 24 Fock checks",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/causalaction.py",
+  "kill": "an advanced common-source response or failed oscillator phase"
+ },
+ {
+  "id": "L2147",
+  "claim": "Two spin-half electric records per link give all-volume relative defect energy at least J per singlet; diagonal gauge spectrum independent of J in triplet sector",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/unlockphoton.py",
+  "kill": "a defect-sector compression violating bound"
+ },
+ {
+  "id": "L2148",
+  "claim": "Gauge-invariant finite relative mixing obeys local low-frequency relative spectral weight bound of order J^-2",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/unlockphoton.py",
+  "kill": "a local probe exceeding the commutator bound"
+ },
+ {
+  "id": "L2149",
+  "claim": "Physical 9600 neutral and 48096 mobile-charge states separate relative and diagonal spectral means under actual mixing",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/unlockphoton.py",
+  "kill": "a different converged spectral moment or Gauss residual"
+ },
+ {
+  "id": "L2150",
+  "claim": "Common incidence supercharge pairs every nonzero even and odd spectrum including arbitrary common family mass matrix; graded trace retains index only",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/gradedprotect.py",
+  "kill": "a paired singular-value or tensor-mass mismatch"
+ },
+ {
+  "id": "L2151",
+  "claim": "Exact metric-independent pairing cancels local graded determinant curvature response; deleting curvature offdiagonal produces positive holonomy-squared bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/gradedprotect.py",
+  "kill": "a violated majorization response bound"
+ },
+ {
+  "id": "L2152",
+  "claim": "Weighted K5 and periodic triangulated gauge examples verify paired and curvature-breaking determinant identities in 960 checks",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/gradedprotect.py",
+  "kill": "a failed finite determinant or covariance identity"
+ },
+ {
+  "id": "L2153",
+  "claim": "Non-Abelian polar overlap transport of actual rank-three E6 spare nullspaces gives noncommuting gauge-covariant Wilson loops",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/atmospheric.py",
+  "kill": "a failing frame covariance or commuting controls"
+ },
+ {
+  "id": "L2154",
+  "claim": "Common charged and neutral family transport cancels from mixing; relative neutrino route changes mixing without mass or quark change",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/atmospheric.py",
+  "kill": "a common basis transport changing mixing"
+ },
+ {
+  "id": "L2155",
+  "claim": "Fixed discrete loop words produce 387 sixteen-target factor-three compatibility cases among 8753589 identifiable lepton comparisons, identity gives none",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/atmospheric.py",
+  "kill": "a rank-qualified census mismatch or passing identity"
+ },
+ {
+  "id": "L2156",
+  "claim": "Six-mode principal geodesic control implements selected nullspace holonomies exactly, finite-time gapped controls approach them",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/atmospheric.py",
+  "kill": "a failing endpoint or convergence residual"
+ },
+ {
+  "id": "L2157",
+  "claim": "Marginal occupation or Schmidt cap of one half does not imply exact erasure recovery; single excitation direct-sum family code cannot correct arbitrary one-family deletion",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/familycode.py",
+  "kill": "a nontrivial single excitation family-loss code"
+ },
+ {
+  "id": "L2158",
+  "claim": "Two-particle three-family orientation qubit achieves exact correction of any single site erasure, optimal logical dimension two for given local alphabet and occupation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/familycode.py",
+  "kill": "a KL failure or larger fixed-occupation three-site code"
+ },
+ {
+  "id": "L2159",
+  "claim": "Odd site permutations exchange orientation; positive three-site cyclic parent isolates doublet, any exact two-local ground parent also contains six product words",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/familycode.py",
+  "kill": "an isolated two-local ground doublet of these cats"
+ },
+ {
+  "id": "L2160",
+  "claim": "Six entangled contexts of a W33 spread leave sixteen unital Choi directions blind; 864 classical channels yield identical statistics and span missing directions",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/skytomography.py",
+  "kill": "a differing Choi expectation or blind rank"
+ },
+ {
+  "id": "L2161",
+  "claim": "432 pairs of deterministic classical channels are perfectly distinguishable yet blind to six entangled sky contexts",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/skytomography.py",
+  "kill": "a nonunit trace distance or unequal sky probability"
+ },
+ {
+  "id": "L2162",
+  "claim": "Of 36 Kramers skies exactly twelve require two additional mixed contexts and twenty-four require four; two-context completion iff reversal interchanges factor planes",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_exchange_closure_20270101/skytomography.py",
+  "kill": "a different optimal supplemental cover or Kramers relation"
  }
 ]
