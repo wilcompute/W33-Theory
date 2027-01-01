@@ -1,0 +1,52 @@
+{
+ "terms": [
+  16,
+  12
+ ],
+ "full_class_explained": [
+  false,
+  false
+ ],
+ "both": {
+  "closed_sets": 170,
+  "maximal": 39,
+  "smooth": 0,
+  "higgs": [],
+  "sizes": []
+ },
+ "first only": {
+  "closed_sets": 220,
+  "maximal": 49,
+  "smooth": 0,
+  "higgs": [],
+  "sizes": []
+ },
+ "second only": {
+  "closed_sets": 322,
+  "maximal": 65,
+  "smooth": 1,
+  "higgs": [
+   [
+    1,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "sizes": [
+   14
+  ]
+ },
+ "control": {
+  "paired_class_smooth": true,
+  "higgs": [
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "everything_smooth": true
+ }
+}

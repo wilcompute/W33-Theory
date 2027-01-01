@@ -1965,5 +1965,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13198_both.py",
   "kill": "an aligned case with both tables nonzero and both couplings zero"
+ },
+ {
+  "id": "I214",
+  "claim": "In all 1114 sampled aligned cases both fourth order proton couplings vanish on the massless quarks and leptons",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13199_lightlaw.py",
+  "kill": "an aligned case with a nonzero coupling of massless particles"
+ },
+ {
+  "id": "I215",
+  "claim": "No diagonal symmetry forbids the first missing term of the aligned class without a singular space or field",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13199_symm.py",
+  "kill": "a diagonal symmetry with a smooth generic member"
+ },
+ {
+  "id": "I216",
+  "claim": "With fitted metrics the top coupling of the aligned class stays near the gauge coupling",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13199_metric.py",
+  "kill": "a converged field metric that gives another size"
  }
 ]

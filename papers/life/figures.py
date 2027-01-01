@@ -517,3 +517,13 @@ m28 = np.logspace(3, 8.5, 80)
 for tb, cl, n in ((5, A, "ratio of Higgs fields 5"), (50, "0.5", "ratio of Higgs fields 50")): ax[1].plot(m28, [L28.kappa(x, 1e3, tb) for x in m28], color=cl, lw=2, label=n)
 ax[1].axhline(1, color="0.3", lw=1, ls="--"); ax[1].set_xscale("log"); ax[1].set_yscale("log"); ax[1].set_ylim(1e-12, 1e3); ax[1].set_xlabel("mass of the scalar partners (GeV)"); ax[1].set_ylabel("largest allowed proton coupling"); ax[1].legend(frameon=False, fontsize=8.5, loc="lower right")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_sizes.pdf")); f.savefig(os.path.join(H, "fig_sizes.png"), dpi=110)
+
+d29 = json.load(open(os.path.join(D8, "toe_pass13199_sizes.json")))["runs"]; f, ax = plt.subplots(1, 2, figsize=(9.6, 3.6), gridspec_kw=dict(width_ratios=[1, 1.45])); ax[0].axhspan(.74, 1.1, color="0.9", lw=0)
+for r in d29: ax[0].plot([0, 1], [r["level_0"]["up"], r["level_2"]["up"]], color="0.65", lw=1, zorder=2); ax[0].scatter([0, 1], [r["level_0"]["up"], r["level_2"]["up"]], s=30, color=["0.5", A], edgecolor="white", lw=.5, zorder=3)
+ax[0].set_xticks([0, 1]); ax[0].set_xticklabels(["trial shapes", "fitted shapes"]); ax[0].set_xlim(-.3, 1.3); ax[0].set_ylim(0, None); ax[0].set_ylabel("top coupling / force strength")
+import toe_pass13199_loops as L29
+n29 = ["charm", "up", "strange", "down", "muon", "electron", "$V_{us}$", "$V_{cb}$", "$V_{ub}$", "$V_{td}$"]
+for off, cl, sp, lb in ((-.14, "0.5", .5, "partners of similar mass"), (.14, A, 2.5, "partners of very different mass")):
+    z29 = L29.sample(np.random.default_rng(0), 20000, .8, sp) / np.array(list(L29.DATA.values())); p29 = np.percentile(z29, [10, 50, 90], axis=0); ax[1].vlines(np.arange(10) + off, p29[0], p29[2], color=cl, lw=2); ax[1].scatter(np.arange(10) + off, p29[1], s=28, color=cl, edgecolor="white", lw=.5, zorder=3, label=lb)
+ax[1].axhline(1, color="0.3", lw=1, ls="--"); ax[1].set_yscale("log"); ax[1].set_ylim(1e-8, 1e3); ax[1].set_xticks(range(10)); ax[1].set_xticklabels(n29, rotation=40, ha="right"); ax[1].set_ylabel("loop result / measured"); ax[1].legend(frameon=False, fontsize=8.5, loc="upper left", ncol=2)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_quiet.pdf")); f.savefig(os.path.join(H, "fig_quiet.png"), dpi=110)
