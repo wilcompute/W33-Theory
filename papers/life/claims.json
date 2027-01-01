@@ -16504,5 +16504,236 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13187_two.py",
   "kill": "a fit without such an adjustment"
+ },
+ {
+  "id": "L2359",
+  "claim": "Diagonal A11 invariants of one two three four 12-spin singlet replicas have dimensions 0,1,1,32; entire one-replica loss is correctable on invariant code",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/pachnerrepair.py",
+  "kill": "a different exact character sum or nonscalar erased-replica compression"
+ },
+ {
+  "id": "L2360",
+  "claim": "Common odd permutation splits 32-dimensional A11 fixed space into 27 even and five odd dimensions; S11 invariant code dimension27",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/pachnerrepair.py",
+  "kill": "a different symmetric group character invariant count"
+ },
+ {
+  "id": "L2361",
+  "claim": "Tietze elimination of actual Pachner square relations yields free group F2 and two supplied copy swaps give noncommuting S3 transport with all 150 squares closed",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/pachnerrepair.py",
+  "kill": "a residual defining relation or failed square-cochain identity"
+ },
+ {
+  "id": "L2362",
+  "claim": "Positive average diagonal three-cycle gauge penalty has exact gap 3/10 on four replicas and commutes with all transport",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/pachnerrepair.py",
+  "kill": "a smaller gauge-penalty eigenvalue or noncommuting copy swap"
+ },
+ {
+  "id": "L2363",
+  "claim": "Exact full move graph first-return count gives leading nontrivial swap holonomy order20 and 7168 histories per generator, logical splitting 14336 t^20 over Delta^19",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/pachnerrepair.py",
+  "kill": "a lower nontrivial first-return order or failed path count"
+ },
+ {
+  "id": "L2364",
+  "claim": "Isotropic rational Lorentz lattice Haar orbit with null pairs has positive light-cone spectral covariance; explicit smoothed variance contribution scales as R^-2 rather than Poisson R^-4",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/markedvac.py",
+  "kill": "a missing invariant null shell spectral coefficient or wrong Gaussian integral"
+ },
+ {
+  "id": "L2365",
+  "claim": "Pell rational anisotropic lattices converge locally to isotropic form with vanishing dual gap and diverging uniform suppression scale",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/markedvac.py",
+  "kill": "a failed Pell identity or positive uniform dual invariant gap"
+ },
+ {
+  "id": "L2366",
+  "claim": "Finite invariant periodic motifs on the anisotropic lattice cannot introduce null point pairs under stated arithmetic torus measure assumptions",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/markedvac.py",
+  "kill": "a finite invariant motif with positive null-pair probability"
+ },
+ {
+  "id": "L2367",
+  "claim": "Conditional timelike-pair null relay has exact maximum oriented volume tau^4/(48 sqrt3), attained uniquely by regular equal-duration tetrahedral directions",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/markedvac.py",
+  "kill": "a larger closed four-null relay determinant"
+ },
+ {
+  "id": "L2368",
+  "claim": "Sign-tag polynomial selector places both central chiral branches below dark and high bands, preserves exact gap 2 absolute b r",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/centralclock.py",
+  "kill": "a lower competing tagged band under stated spectral inequalities"
+ },
+ {
+  "id": "L2369",
+  "claim": "Tag-free fixed analytic spectral filter cannot keep both arbitrarily small opposite branches below dark while retaining linear splitting",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/centralclock.py",
+  "kill": "a fixed analytic filter with linear odd part and both signs lower arbitrarily near zero"
+ },
+ {
+  "id": "L2370",
+  "claim": "Tagged selector gives true ground geometry preference and exact grading Ramsey; loss of tag alone destroys coherence",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/centralclock.py",
+  "kill": "a different full Hamiltonian ground or retained phase after tag erasure"
+ },
+ {
+  "id": "L2371",
+  "claim": "Prime-13 three-share encoding with occupancy-conditioned two-share lifts realizes exact protected clock evolution and flagged erasure transparency",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/centralclock.py",
+  "kill": "a failed pair-lift identity or arbitrary located-loss conditional evolution"
+ },
+ {
+  "id": "L2372",
+  "claim": "Actual E8 root lattice correlates center characters of E6 and family A2 for all representations; elementary family-singlet 27 and 351prime forbidden before family symmetry breaking",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/e8parent.py",
+  "kill": "an E8 lattice weight violating center congruence"
+ },
+ {
+  "id": "L2373",
+  "claim": "Exact integer E8 adjoint-pair exchange spectrum on 61504 tensor states gives symmetric channels 1,3875,27000 and antisymmetric 248,30380 with normalized Casimirs",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/e8parent.py",
+  "kill": "a failed root commutator, weight orbit or polynomial spectrum"
+ },
+ {
+  "id": "L2374",
+  "claim": "Pure conjugate 351prime family sextet lies entirely in 27000; neutral family decuplet from antisymmetric family adjoint pair belongs to 30380",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/e8parent.py",
+  "kill": "a nonzero projection to another allowed parent sector"
+ },
+ {
+  "id": "L2375",
+  "claim": "Native parent exchange on identical symmetric grade-plus states equals family swap minus half cubic pair norm, fixing relative family coefficient but not independent interaction ratio",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/e8parent.py",
+  "kill": "a failed full parent exchange compression"
+ },
+ {
+  "id": "L2376",
+  "claim": "Single identical adjoint Weyl Lorentz scalar cannot use antisymmetric E8 Lie bracket Yukawa; large elementary parent reps give Dynkin indices 6750 and 7350",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/e8parent.py",
+  "kill": "a nonzero identical-species antisymmetric internal scalar or different exact index"
+ },
+ {
+  "id": "L2377",
+  "claim": "Actual periodic isotropic length-two spin-one torus has 5756661 neutral states and exact winding decomposition, including frozen zero-sector components",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/isophoton.py",
+  "kill": "a different exact flow count or omitted component"
+ },
+ {
+  "id": "L2378",
+  "claim": "Certified electric winding-sector energy differences are not exactly quadratic on periodic length-two box",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/isophoton.py",
+  "kill": "a matched quadratic Maxwell winding spectrum within certified intervals"
+ },
+ {
+  "id": "L2379",
+  "claim": "Actual periodic transverse response has positive scaled spectral width and certified band residue with rational response and moment bounds",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/isophoton.py",
+  "kill": "a violated posterior or spectral band certificate"
+ },
+ {
+  "id": "L2380",
+  "claim": "Actual magnetic twist curvature and electric harmonic winding give a Maxwell speed interval disjoint from single-pole transverse surrogate on same finite torus",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/isophoton.py",
+  "kill": "a common speed in the independently certified intervals"
+ },
+ {
+  "id": "L2381",
+  "claim": "Supplied protected orientation-controlled Rice-Mele loops have exact opposite Chern winding one and minus one and same initial dimerized vacuum",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/orientedmatter.py",
+  "kill": "a gap closure, differing initial vacuum or wrong winding"
+ },
+ {
+  "id": "L2382",
+  "claim": "Filled ring holonomy converges exponentially to opposite flux translations; binary flux exactly aliases orientation signs while ternary resolves them asymptotically",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/orientedmatter.py",
+  "kill": "a nonzero binary adiabatic distinction or failed analytic bound"
+ },
+ {
+  "id": "L2383",
+  "claim": "Actual finite-time filled fermion pump nearly restores matter vacuum while recording orientation in quantum flux, unlike fixed classical flux",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/orientedmatter.py",
+  "kill": "a differing converged matter return or flux trace-distance score"
+ },
+ {
+  "id": "L2384",
+  "claim": "All 20 aligned E6 order-three twists give connected trinification Z3 center kernel and exact SM generator map onto its fundamental group",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/monopolemap.py",
+  "kill": "a trivial induced center class or differing exact cocharacter endpoint"
+ },
+ {
+  "id": "L2385",
+  "claim": "Connected two-stage E6 breaking has first monopole Z3, final integer monopoles, second-stage subgroup 3Z and no topologically mandatory stable second-stage strings",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/monopolemap.py",
+  "kill": "a failed exact homotopy sequence for the specified connected subgroup embedding"
+ },
+ {
+  "id": "L2386",
+  "claim": "Symmetrized negative quantum Gram determinant of four null spinors equals minus240 singlet projector plus 32/3 spin-one projector, not oriented-volume square",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/quantumgram.py",
+  "kill": "a failed 216-term integer operator identity"
+ },
+ {
+  "id": "L2387",
+  "claim": "Squared classical four-volume cannot have a nonnegative unbiased fixed finite-copy measurement for all pure records, because coplanar coherent products span every symmetric copy space",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/quantumgram.py",
+  "kill": "a nonzero positive observable annihilating the specified spanning set"
+ },
+ {
+  "id": "L2388",
+  "claim": "Exact singlet projection of regular tetrahedral null spinors heralds pure protected volume sign with optimal probability 2/9 among product preparations",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/quantumgram.py",
+  "kill": "a larger perfect sign product-heralding probability or failed projection"
+ },
+ {
+  "id": "L2389",
+  "claim": "Pure nonzero product-to-protected sign condition is equianharmonic spinor cross ratio exp plus/minus i pi/3, preserved under common determinant-one filters",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/quantumgram.py",
+  "kill": "a failed valence-bond ratio identity or determinant-one covariance"
+ },
+ {
+  "id": "L2390",
+  "claim": "Actual grade-plus E8 bracket contraction equals negative compressed M times I minus swap, rank81, vanishes on symmetric internal pairs; full distinct-plane ratio-one pair cost spectrum exact",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/e8parent.py",
+  "kill": "a failed signed bracket contraction or nonzero symmetric bracket action"
+ },
+ {
+  "id": "L2391",
+  "claim": "Periodic wrapping sheet cycles certify positive twist stiffness; actual coherent Wilson winding loop trials give controlled upper excitation bounds but not exact eigenmode",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/isophoton.py",
+  "kill": "a failed weighted cycle inequality or Ritz upper bound"
  }
 ]
