@@ -14152,5 +14152,138 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13176_su3.py",
   "kill": "a larger grid on which the order at strength 2 falls"
+ },
+ {
+  "id": "L2023",
+  "claim": "Exact occupation-controlled Weyl ordering interferometer produces relative pair phase and returns the bus",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/action.py",
+  "kill": "a modular occupation case failing the relative phase identity"
+ },
+ {
+  "id": "L2024",
+  "claim": "Weighted tree mean pair generator is minus twice the ADM kinetic form; finite phase estimator has explicit cubic-moment error bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/action.py",
+  "kill": "a fractional rate tangent violating the trace formula"
+ },
+ {
+  "id": "L2025",
+  "claim": "Incidence-local ten-mode CAR transfer has exactly the conditional weighted tree distribution at all nonzero-probability pulse times",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/clock.py",
+  "kill": "a transferred occupation amplitude not proportional to its weighted tree determinant"
+ },
+ {
+  "id": "L2026",
+  "claim": "Transfer probability measures determinant at short time; joint rescaling of rates and inverse square-root time leaves the experiment unchanged",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/clock.py",
+  "kill": "a scale-time equivalent setting with different probabilities"
+ },
+ {
+  "id": "L2027",
+  "claim": "Nine-mode fixed-number forest reference recovers determinant and each of six edge rates by occupation ratios",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/forest.py",
+  "kill": "a positive weight setting failing the forest generating polynomial"
+ },
+ {
+  "id": "L2028",
+  "claim": "Forest reference quantum geometric tensor yields full-rank twelve-dimensional Berry symplectic form",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/forest.py",
+  "kill": "a nonzero linear occupation combination constant on empty and singleton support"
+ },
+ {
+  "id": "L2029",
+  "claim": "At symmetric half activity four equally spaced clock phases have optimal discrimination (2+sqrt(3))/4",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/forest.py",
+  "kill": "a better equiprobable cyclic discrimination"
+ },
+ {
+  "id": "L2030",
+  "claim": "Two independent record comparisons and the supplied reset produce q=1/16 for conditioned trees; retaining transfer success gives pulse-dependent attenuation",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/clock.py",
+  "kill": "a different conditional collision probability at uniform weights"
+ },
+ {
+  "id": "L2031",
+  "claim": "Fixed collision q=1/16 and height ratio 1/16 yield 14 of 15 targets in modeled central ranges with misfit 15.23",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/flavor.py",
+  "kill": "independent replay of the same coefficient ensemble failing"
+ },
+ {
+  "id": "L2032",
+  "claim": "Conjugate complex ensembles reverse J while real coefficient control has zero CP despite good magnitude fit",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/flavor.py",
+  "kill": "a conjugate pair violating CP sign reversal"
+ },
+ {
+  "id": "L2033",
+  "claim": "Real local tree-cell quench generates a time-odd Bargmann phase with leading cubic coefficient -362.038672",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/flavor.py",
+  "kill": "a determinant return amplitude disagreeing with the spectral cumulant"
+ },
+ {
+  "id": "L2034",
+  "claim": "Supplied replica-antisymmetry score has exact global pure-tensor maxima with one pure and one equal rank-two weak marginal and six family rays",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/vacuum.py",
+  "kill": "a state exceeding score 1/4 or a missing equality branch"
+ },
+ {
+  "id": "L2035",
+  "claim": "Twelve selector representatives have stabilizer dimension twelve and both handednesses; representative sea crossings exist at finite score weights",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/vacuum.py",
+  "kill": "a different stabilizer count or representative energy ordering"
+ },
+ {
+  "id": "L2036",
+  "claim": "Complementary cut/cycle Slaters give exact flagged-loss qubit with two-body parent gap two; unflagged loss dephases",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/treecode.py",
+  "kill": "unequal flagged logical norms at equal weights"
+ },
+ {
+  "id": "L2037",
+  "claim": "Geometry-adapted balanced loss detection restores exact recovery; fixed-detector leading shape damage is tree Fisher covariance squared over six",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/treecode.py",
+  "kill": "a positive weight setting or small deformation violating the fidelity formula"
+ },
+ {
+  "id": "L2038",
+  "claim": "All fifteen pair occupations compress to logical scalars on uniform tree/cotree code, so ADM order generator acts as a common phase to first order",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/repairphase.py",
+  "kill": "a non-scalar compressed pair occupation"
+ },
+ {
+  "id": "L2039",
+  "claim": "Finite penalty suppresses but does not eliminate leakage of the gravitational phase; exact dilation is leakage-free",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/repairphase.py",
+  "kill": "a pair-generator leakage or penalty simulation violating the reported matrix"
+ },
+ {
+  "id": "L2040",
+  "claim": "Face-overlapping tetrahedral parents produce new nested-bracket directions beyond supplied local lapse and shift span",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/closure.py",
+  "kill": "dependent exact nested matrices for the tested pair"
+ },
+ {
+  "id": "L2041",
+  "claim": "Single-edge-sharing chains have a nonzero nested-commutator endpoint for arbitrary length, ruling out fixed-support linear closure of bare generators",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_records_20261231/closure.py",
+  "kill": "a vanishing endpoint unique ordered path"
  }
 ]

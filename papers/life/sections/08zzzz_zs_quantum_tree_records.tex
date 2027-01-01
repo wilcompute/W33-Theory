@@ -1,0 +1,61 @@
+\section{Quantum tree records: the phase of gravity, the depth of matter}
+\label{sec:quantumtree}
+The tree polynomial was a count of independent triples of tetrahedral exchanges. It now has a local quantum realization, a way to retain the absolute scale of the count, and a controlled way to measure a signed kinetic response. These are constructed comparators, not yet a single autonomous law. The reproducible packet \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/quantum_tree_records_20261231}{quantum tree records} includes eight verifiers and their limits.
+
+\subsection{An order phase, not a distance}
+Let $D$ be the $3$ by $6$ tetrahedral difference matrix, $A=DZD^T$ with $Z=\operatorname{diag}z_e>0$, and $T$ the weighted tree polynomial. Thus $\det A=256T$. Three fermions filling the negative orbitals of $-\sqrt Z D^TD\sqrt Z$ give tree probabilities $p_S=\prod_{e\in S} z_e/T$. Compare two histories of one finite Weyl bus $(X,Z_b)$, using the same occupation-controlled $X^{u_e n_e}$ and $Z_b^{u_e n_e}$ operations, once interleaved and once grouped by type. The relative operator on the record is
+\[
+ B^\dagger I=\exp(-i\theta P),\qquad
+ P=\sum_{e<f}u_eu_f n_e n_f,\quad\theta=2\pi/Q .
+\]
+The bus disentangles exactly. For the affine fractional rate change $z_e(s)=z_e(1+s u_e)$, $\langle P\rangle=T''/(2T)$. With $g=A^{-1}$, $K=g^{-1}\dot g/2$ in a unit lapse rest chart,
+\[
+ \boxed{\operatorname{tr}K^2-(\operatorname{tr}K)^2=-\tfrac12\langle P\rangle.}
+\]
+Dilation gives $-3/2$, opposite and adjacent pair shear give $1/8$ and $3/32$. A positive quantum Fisher distance could not have given all these signs. The measured $\Im\langle e^{-i\theta P}\rangle/(2\theta)$ differs from this target by at most $\theta^2\langle|P|^3\rangle/12$. There were 5,920 modular order checks and 140 finite phase tests. \C{L2023}\C{L2024}
+The bus, conditional controls and history comparison are supplied; no stationary-action law or relative curvature coefficient follows yet.
+
+\subsection{Local transfer and the missing scale}
+Put three centered vertex fermions next to six edge modes with incidence hopping $B=2\,\mathrm{incidence}(K_4)\sqrt Z$. The block offdiagonal Hamiltonian has ten modes. At any time with nonzero transfer probability, full transfer into the edge modes has exactly the weighted tree distribution. Writing $\lambda_i$ for the three eigenvalues of $A$, its unconditional probability is
+\[
+ p_{\rm move}=\prod_{i=1}^3\sin^2(t\sqrt{\lambda_i})
+ \sim 256t^6 T.
+\]
+The 120-state CAR replay agrees to $4.86\cdot10^{-17}$. Normalized trees measure shape, whereas success including failures carries absolute activity relative to a pulse. A reversible counter can retain the transfer flags. The alias $z\mapsto sz,\ t\mapsto t/\sqrt s$ is exact: no absolute lapse or Newton calibration follows from these experiments. \C{L2025}\C{L2026}
+
+A second realization keeps three reference modes with the edge modes, in the fixed three-fermion state of the row space of $[I_3,D\sqrt Z e^{-i\theta}]$. This has a unique gapped fixed-number ground state, and its 84 basis configurations have 68 nonzero amplitudes. For the number $N$ in edge modes,
+\[
+ \mathbb E(t^N)=\frac{\det(I+tA)}{\det(I+A)},\qquad
+ \frac{p_3}{p_0}=\det A,\qquad
+ \frac{p(\{e\})}{p(\emptyset)}=8z_e.
+\]
+Here the latter event means exactly one occupied edge. This recovers all six inverse metric weights, not merely their ratios. \C{L2027}
+Set $x_e=\log z_e$, $\mu_e=\langle n_e\rangle$, $F=\operatorname{Cov}(n)$. The quantum geometric tensor is
+\[
+ Q=\begin{pmatrix}F/4&iF/2\\-iF/2&F\end{pmatrix},\qquad
+ \Omega=-\sum_e d\mu_e\wedge d\theta_e.
+\]
+Empty and all singleton events have positive probability, so $F$ is positive definite. The symplectic form has rank twelve, six conjugate metric/phase pairs. At $z=1/16$, $A=I$, $N$ is binomial with three trials of probability $1/2$. Four equally spaced phase ticks have optimal discrimination $(2+\sqrt3)/4$, not one; a two-tick pair is perfectly distinguishable. Reference and coupling scales are supplied. The metric remains positive and does not replace the indefinite ADM form. \C{L2028}\C{L2029}
+
+\subsection{A fixed attenuation confronts the family data}
+Two independent tree measurements agree with probability $C(z)=T(z^2)/T(z)^2\ge 1/16$. Two such comparisons to trigger advance, followed by the earlier square-root reset prescription, give relative family amplitudes $(1,C,C^2)$, so $q=1/16$ at equal weights. If the transfer flags also have to agree on success the unconditional collision is $p_{\rm move}^2 C$, giving a smaller but pulse-dependent $q$. No fit selects the pulse or the two comparisons. \C{L2030}
+In the actual spare-set flavor ensemble of Section~\ref{sec:depth}, fixing $q=1/16$ and the second-height ratio to $1/16$ gives misfit 15.23 and 14 of 15 targets in their modeled central 90 percent ranges; with ratio $1/8$, the misfit is 14.21. This is close to the earlier fitted attenuation but retains random coefficients and wide ranges. Untwisted and extremely separated heights fail. Sharing the light subspace across down and lepton sectors retains 14 of 15. \C{L2031}
+A real coefficient control gives a magnitude misfit 5.993 but zero CP violation. Complex coefficients give median $|J|\sim 1.54\cdot10^{-5}$ and exactly conjugation-symmetric signs. In a real local tree-cell quench, a three-time Bargmann phase nevertheless starts as $-362.038672t^3$ and reverses under time reversal. It supplies an orientation probe, not an identification with physical CKM phases. \C{L2032}\C{L2033}
+
+\subsection{Selecting the six rays with record interactions}
+Let the three height matrices be a pure tensor $H\in\mathbb C^3_F\otimes\mathbb C^3_L\otimes\mathbb C^3_R$. For a marginal $\rho$, define $e_2,e_3$ as its two- and three-replica antisymmetric projection probabilities, and $f=e_2-3e_3$. A supplied record score is
+\[
+ f(L)+f(R)-5e_2(L)e_2(R)
+ -\sum_j(\rho_{F,jj}-1/3)^2-|\operatorname{tr}(X\rho_F)|^2 .
+\]
+The bound $0\le f\le1/4$, the equality cases, and a bilinear corner bound force one pure marginal and one equal rank-two marginal at the global product-state score maximum. Then $\rho_F=(I-|h\rangle\langle h|)/2$, and the last two terms require constant-modulus $h$ with $\langle h|X|h\rangle=0$, precisely the six earlier rays. All twelve representatives (two handedness choices) have stabilizer dimension twelve including color. Both handednesses survive; the coefficients, replica interaction and family shift are supplied. The sea-energy comparison for these representatives has a finite crossing, not a global proof of the combined sea vacuum. \C{L2034}\C{L2035}
+
+\subsection{Protection and the gravitational phase}
+The cut and complementary cycle Slaters at equal weights encode a qubit. The two-body parent $N_P(3-N_P)$ in the three-particle sector has spectrum $0^{(2)},2^{(18)}$. Single flagged loss in any physical edge mode gives equal norm and orthogonal survivor states for the logical alternatives; unflagged loss completely dephases them. For arbitrary positive metric weights a balanced loss basis always exists, whereas fidelity in the fixed edge basis becomes $1/2+\sum_e\sqrt{p_e(1-p_e)}/6$. Its leading damage under log-rate deformation $\varepsilon u$ at uniform weights is $\varepsilon^2\|Fu\|^2/6$ (here $F$ is the tree-only covariance). Signed opposite-edge exchange at uniform weights coherently interchanges the two words while retaining flagged-loss correction throughout. \C{L2036}\C{L2037}
+
+For the actual code isometry $C_0$, all pair occupation operators have $C_0^\dagger n_e n_f C_0=p_{ef}I$. Their offdiagonal entry vanishes because they cannot change three occupied cut orbitals into the three cycle orbitals; the diagonal pair probabilities agree. Consequently the same order-phase generator of the ADM response compresses to a logical scalar. This makes the signed gravitational phase compatible with this exact protected qubit at first order, not an exact finite gate: the leakage matrix $C_0^\dagger P^2 C_0-(C_0^\dagger PC_0)^2$ is generally nonzero, even logical-dependent. In a twenty-state simulation, increasing the penalty of the supplied parent from 10 to 1000 reduces the phase error from .446 to .00572 and leakage to $9.50\cdot10^{-6}$. \C{L2038}\C{L2039}
+
+\subsection{Why the bare constraints fail}
+Overlapping tree cells must still generate spacetime constraints. For face-sharing cells their cut projectors have squared nontrivial principal cosines $9/16$ twice, but the first shift bracket and next nested bracket already enlarge the control span. An explicit chain of edge-sharing cells has a unique ordered path for the far-end matrix element of the nested lapse commutator. Its magnitude is exactly one at every length, checked through twenty cells. Therefore a fixed-radius linear span of these bare local parent operators cannot close. This does not exclude dressed constraints, link fields, physical-subspace closure or structure functions. \C{L2040}\C{L2041}
+
+The common record now has a local unitary transfer, a determinant and phase response, a protected logical sector and a controlled flavor-depth model. None fixes Newton's constant, the cosmological term, the Lorentzian continuation, the actual spatial gluing, the causal microscopic schedule or the full particle spectrum. These are precise targets for a future unified law, rather than derived physical constants.
