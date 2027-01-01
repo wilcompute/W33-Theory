@@ -81,4 +81,4 @@ for m in range(5):
 counts=Counter((r['visible_nonzero'],r['hidden_nonzero']) for r in out)
 assert len(out)==375 and all(n%5==0 for n in counts.values())
 data=dict(ambient_chart_ideals_t0=charts,fat_point_basis=['1','d','d²','d³','c'],fat_point_character_weights=[0,3,1,4,2],generic_orbit_equations='a=1, b=-2d²/3, c=-4d⁴/(3t), d⁵=-9t²/8 plus d-axis',base_orbit_quintic_value=str(qeval),generic_joint_Pfaffian_screen_quotient={str(k):v//5 for k,v in counts.items()},quotient_transition_counts={str(k):v//5 for k,v in changes.items()},new_joint_first_derivative=new_joint,rows=out)
-(P/'deform.json').write_text(json.dumps(data,indent=2)+'\n');print({k:v for k,v in data.items() if k!='rows'})
+(P/'deform.json').write_text(json.dumps(data,indent=2)+'\n',encoding='utf-8');print({k:v for k,v in data.items() if k!='rows'})

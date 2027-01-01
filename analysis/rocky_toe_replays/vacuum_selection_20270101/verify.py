@@ -48,7 +48,7 @@ def compare(a,b,path=''):
   return [] if isinstance(b,(int,float)) and math.isclose(a,b,rel_tol=2e-6,abs_tol=2e-8) else [f'{path}: {a} vs {b}']
  return [] if a==b else [f'{path}: {a} vs {b}']
 def main():
- env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1')
+ env=dict(os.environ,PYTHONUTF8='1',OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1')
  with tempfile.TemporaryDirectory() as temp:
   base=Path(temp)
   for d in {a[0]for a in cases}:shutil.copytree(ROOT/d,base/d)
