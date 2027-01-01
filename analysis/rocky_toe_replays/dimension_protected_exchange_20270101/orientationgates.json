@@ -1,0 +1,116 @@
+{
+  "single_block_phase_counts": {
+    "0": 243,
+    "2": 243,
+    "1": 243
+  },
+  "two_block_kl_checks": 243,
+  "two_block_kl_residual": 5.551115123125783e-17,
+  "logical_two_block_phase_exponents": [
+    2,
+    1,
+    1,
+    2
+  ],
+  "logical_trine_real": [
+    [
+      [
+        0.3333333333333337,
+        0.3333333333333337
+      ],
+      [
+        0.3333333333333337,
+        0.3333333333333337
+      ]
+    ],
+    [
+      [
+        0.3333333333333337,
+        -0.16666666666666688
+      ],
+      [
+        -0.16666666666666688,
+        0.3333333333333337
+      ]
+    ],
+    [
+      [
+        0.3333333333333337,
+        -0.16666666666666688
+      ],
+      [
+        -0.16666666666666688,
+        0.3333333333333337
+      ]
+    ]
+  ],
+  "logical_trine_imag": [
+    [
+      [
+        1.1788061041601583e-32,
+        -9.54178331280845e-19
+      ],
+      [
+        9.5417833128086e-19,
+        2.988117031406847e-33
+      ]
+    ],
+    [
+      [
+        7.271020682414868e-18,
+        -0.2886751345948132
+      ],
+      [
+        0.2886751345948132,
+        -1.5414057433597556e-19
+      ]
+    ],
+    [
+      [
+        -1.5414057433597556e-19,
+        0.2886751345948132
+      ],
+      [
+        -0.2886751345948132,
+        9.583985317050609e-18
+      ]
+    ]
+  ],
+  "multi_block": [
+    {
+      "n": 1,
+      "physical_function_variables": 9,
+      "constraint_rank": 3,
+      "logical_phase_dimension": 2,
+      "quadratic_dimension": 2
+    },
+    {
+      "n": 2,
+      "physical_function_variables": 27,
+      "constraint_rank": 17,
+      "logical_phase_dimension": 4,
+      "quadratic_dimension": 4
+    },
+    {
+      "n": 3,
+      "physical_function_variables": 81,
+      "constraint_rank": 66,
+      "logical_phase_dimension": 7,
+      "quadratic_dimension": 7
+    },
+    {
+      "n": 4,
+      "physical_function_variables": 243,
+      "constraint_rank": 222,
+      "logical_phase_dimension": 11,
+      "quadratic_dimension": 11
+    },
+    {
+      "n": 5,
+      "physical_function_variables": 729,
+      "constraint_rank": 701,
+      "logical_phase_dimension": 16,
+      "quadratic_dimension": 16
+    }
+  ]
+}

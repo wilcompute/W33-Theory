@@ -1,0 +1,43 @@
+# A two-site mediated orientation-code parent with exact moving erasure protection
+
+Continue the two-particle three-family code in causal_exchange_closure_20270101/familycode.py (ea1d6748). The bare three-qutrit parent with cyclic ring exchange has a protected two-dimensional ground. Any at-most-two-site Hamiltonian acting on those THREE sites cannot isolate these two exact cats: each cat's constituent words differ in all three slots, so their averaged diagonal energy equals the minimum and every word must individually minimize. Here a local mediator with internal clock solves that precise no-go without approximation of the dressed ground and while preserving exact one-family erasure protection throughout coherent clock evolution. The clock/gate itinerary is supplied, as in the Feynman history constructions and two-site gadgets, e.g. https://doi.org/10.1088/1367-2630/18/2/023042 and https://doi.org/10.1007/s00023-019-00871-7 .
+
+## 1. Autonomous static two-site Hamiltonian
+
+Use family qutrits F1,F2,F3 (0 vacuum, 1,2 occupied symbols) and a mediator site M with Hilbert C4_clock⊗C3_carrier. Its combined internal dimension is 12. At home clock flag 0 the carrier is penalized if nonzero. Other clock flags j=1,2,3 cost Delta>0. Impose label counts N0=2,N1=N2=1 over carrier and families by lambda sum_r(N_r-target_r)^2, lambda>0. This count penalty expands into onsite and two-site diagonal terms. All interactions preserve total label populations, in particular total particle number two in the selected sector (temporary mediator population is allowed).
+
+The only offdiagonal terms hop the clock around its four-cycle and swap its carrier with ONE family site. Itinerary on edges 0→1,1→2,2→3,3→0 is respectively F1,F2,F3,F1. A forward term is -t |j+1><j|⊗Swap(M_carrier,F_i), together with its adjoint. It acts on only two local sites M and F_i, as the flag and carrier are internal states of the same physical mediator. If the two internal registers are counted as separate sites instead, the locality count changes; no claim about bare standard two-mode kinetic hopping or external pulse-free route generation is made. The total static Hamiltonian has dimension 324 and requires no subsequent timed control.
+
+For initial carrier m and family labels a,b,c, the four swaps act as
+
+    (m;a,b,c) → (a;m,b,c) → (b;m,a,c) → (c;m,a,b) → (m;c,a,b).
+
+The full loop is identity on carrier and the cyclic permutation C on families. It is not an inserted three-family operation. The carrier and clock are supplied local auxiliaries, permitting us to evade the no-ancilla theorem.
+
+Let U_0=I, U_j be the partial swap product through step j. Conjugation by diag_clock(U_j) removes the first three clock-edge swaps and leaves exactly C on the closing edge. Counts commute with all routes and the home penalty is unaffected. In this history frame each eigenspace of C of angle phi sees a four-site clock with an ordinary twist phi on the final hopping and onsite energies (0,Delta,Delta,Delta), plus its count and home-carrier penalties.
+
+## 2. Exact protected doublet, not only perturbation theory
+
+For t>0, the positive untwisted clock graph has a unique strictly positive ground vector v (Perron-Frobenius). The triangle/diamagnetic inequality on its hopping terms implies any twisted sector has energy no lower; equality at the untwisted energy requires all phases align around the entire nonzero-support loop, hence phi=0 mod 2pi. Count mismatch adds positive energy, and a nonzero carrier at flag0 also strictly raises the minimum, as the untwisted ground has positive weight at 0. Thus the exact ground sector is counts (2,1,1), carrier=0 at home, family C=1. It is exactly two-dimensional for arbitrary positive t,Delta,lambda,home penalty. The ground is the dressed cat pair
+
+    |j̃_L>=sum_f v_f |f> U_f (|0>_carrier |j_L>_families), j=1,2.
+
+This is a statement about the supplied enlarged comparator; original families alone at nonhome flags need not have two particles. The full Hamiltonian restricted to the isometric image of C4_clock⊗C2_logical acts as H_clock(phi=0)⊗I_logical, at all times, not just the ground. Therefore a clock initialized at any state evolves autonomously without changing the logical information.
+
+Integrating out the high three-site chain for the low home state gives a self-energy equation for energy z. Write a=Delta-z. The resolvent has G11=(a²-t²)/[a(a²-2t²)] and G13=t²/[a(a²-2t²)]. Thus
+
+    z=-2t²[(a²-t²)+t² cos(phi)]/[a(a²-2t²)].
+
+The leading cyclic effective hopping is -t⁴/Delta³ times (C+C†), yielding gap 3t⁴/Delta³ to the nontrivial C branches as t/Delta→0. The count and carrier penalty gaps must also be respected; here they are 3 each and the first gap measured in the entire 324-space is the twist gap in all six tested parameters. At Delta=1,t=.02 the actual gap is 4.78850e-7 versus 4.8e-7; at Delta=100,t=1 it is 2.99820e-6 versus 3e-6. Strong t gives much larger mediator dressing and does not obey leading weak-t formula. Exact ground and dressed protection nonetheless persist.
+
+## 3. Loss correctability during autonomous routing, and its boundary
+
+For any normalized coherent clock amplitudes v, one-family erasure satisfies Knill-Laflamme exactly. For a one-family matrix unit E, tracing out clock in its compression kills cross-f terms, leaving sum_f |v_f|² V_f† E V_f. At each flag the partial swaps are a permutation of the three information shares and the initialized vacuum carrier, so a local erased operator pulls back to either a single original correctable share or the independent vacuum, in either case scalar. Therefore the fully dressed ground code and arbitrary time-dependent clock states preserve exact recovery of either logical orientation from loss of any one family. A recovery can measure the flag (distribution independent of the logical state), undo surviving routing, then apply the known two-survivor recovery. This is not a claim that continued unmodified dynamics after a destructive loss remains error transparent; actual recovery operations may need a reservoir and the damaged Hamiltonian would need its own verified dynamics. Error-transparent gate precedent https://arxiv.org/abs/1909.06803.
+
+The mediator itself is not correctable as one combined 12-dimensional erasure. A witness is the matrix unit from (flag2,carrier0) to (flag0,carrier0): its logical compression is v0* v2 X_logical/3. At flag2, if the second original family was vacuum then swapping the first two non-home labels reverses orientation; averaging over the single such word yields 1/3. The opposite clock-history overlaps thus disclose logical information to the mediator environment. Ground amplitudes v0,v2 are positive for all finite t>0, so this violates exact KL. In the weak regime v0≈1,v2≈2t²/Delta², making the witness of order 2t²/(3Delta²); actual maximum local-matrix-unit errors .00026624, .00640306 at t/Delta=.02,.1. This is a nontrivial vulnerability acquired by adding the two-site parent. One may trade it against the still smaller fourth-order storing gap, but a protected mediator or alternative schedule is needed to eliminate it rather than merely slow the motion.
+
+## 4. Gauge-compatibility obstruction
+
+The swap terms commute with simultaneous identical qutrit basis transformations, but the fixed occupation and label-count penalty do not generally. Even the occupied SU(2) acting on symbols 1,2 (vacuum singlet) cannot be identified as a physical internal gauge symmetry of this two-dimensional code. Its total Casimir compressed to the bare home logical space has eigenvalues 0,2: the two logical combinations are one true spin singlet and one m=0 member of a triplet. The triplet m=±1 leaves the code (both occupied symbols become identical); the code does not carry an SU2 representation. Actual full parent commutators with the occupied-spin x,y generators have nonzero norms, z commutes. Thus a local singlet Gauss constraint on just these modes would at best retain one logical direction, not the qubit. Gauge singlet multiplicity, additional gauge carriers or an independent gauge representation are necessary. Family SU3 acting on spatial labels or the physical E6 assignment is a separate question; this diagnostic does not prove a no-go for all family gauge embeddings.
+
+Replay python orientationcode.py. Six full 324D eigensolves and exact twist clock replays, direct parent eigenvector identities, 2700 random coherent clock KL checks for all family-site errors, explicit mediator-erasure failure and occupied-spin commutators. No native physical gauge family assignment, continuum interaction, protected auxiliary or fault-tolerance threshold has been established.

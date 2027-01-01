@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "delta": 1,
+      "t": 0.02,
+      "ground_energy": -0.0007999994888188144,
+      "gap": 4.788499174956939e-07,
+      "leading_gap": 4.800000000000001e-07,
+      "relative_error": 0.0023960052173044137,
+      "clock_home_weight": 0.9992000025542684,
+      "family_KL_verified": true,
+      "mediator_KL_error": 0.00026624017175576873
+    },
+    {
+      "delta": 1,
+      "t": 0.1,
+      "ground_energy": -0.01999231644101407,
+      "gap": 0.000282726662745425,
+      "leading_gap": 0.00030000000000000003,
+      "relative_error": 0.05757779084858337,
+      "clock_home_weight": 0.9800377927000258,
+      "family_KL_verified": true,
+      "mediator_KL_error": 0.006403063160376632
+    },
+    {
+      "delta": 1,
+      "t": 0.5,
+      "ground_energy": -0.45160596295577604,
+      "gap": 0.060779236690176264,
+      "leading_gap": 0.1875,
+      "relative_error": 0.6758440709857266,
+      "clock_home_weight": 0.6645913845255546,
+      "family_KL_verified": true,
+      "mediator_KL_error": 0.06891985838214663
+    },
+    {
+      "delta": 1,
+      "t": 1,
+      "ground_energy": -1.3429230827771685,
+      "gap": 0.21616602315995426,
+      "leading_gap": 3.0,
+      "relative_error": 0.9279446589466819,
+      "clock_home_weight": 0.4483782839977228,
+      "family_KL_verified": true,
+      "mediator_KL_error": 0.08566756513446401
+    },
+    {
+      "delta": 10,
+      "t": 1,
+      "ground_energy": -0.1999231644101389,
+      "gap": 0.0028272666274560265,
+      "leading_gap": 0.003,
+      "relative_error": 0.057577790847991174,
+      "clock_home_weight": 0.9800377927000258,
+      "family_KL_verified": true,
+      "mediator_KL_error": 0.006403063160376638
+    },
+    {
+      "delta": 100,
+      "t": 1,
+      "ground_energy": -0.019999999200322804,
+      "gap": 2.998200784531946e-06,
+      "leading_gap": 3e-06,
+      "relative_error": 0.0005997384893514159,
+      "clock_home_weight": 0.9998000000399777,
+      "family_KL_verified": true,
+      "mediator_KL_error": 6.664000267093021e-05
+    }
+  ],
+  "random_clock_KL_checks": 2700,
+  "occupied_SU2_casimir": [
+    0.0,
+    2.0000000000000004
+  ],
+  "SU2_parent_commutator_norm": [
+    124.70765814495917,
+    124.70765814495917,
+    0.0
+  ]
+}

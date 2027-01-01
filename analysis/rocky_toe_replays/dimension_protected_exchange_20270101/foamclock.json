@@ -1,0 +1,242 @@
+{
+  "status": "PASS",
+  "reflection_gamma": 1.25,
+  "relative_boost": 0.6,
+  "balls": [
+    {
+      "radius": 0,
+      "frames": 1,
+      "rays": 4,
+      "height_max": 1,
+      "max_frame_gamma": 1.0,
+      "inradius": 0.33333333333333337
+    },
+    {
+      "radius": 1,
+      "frames": 5,
+      "rays": 8,
+      "height_max": 2,
+      "max_frame_gamma": 1.25,
+      "inradius": 0.5773502691896258
+    },
+    {
+      "radius": 2,
+      "frames": 17,
+      "rays": 20,
+      "height_max": 3,
+      "max_frame_gamma": 1.75,
+      "inradius": 0.816496580927726
+    },
+    {
+      "radius": 3,
+      "frames": 47,
+      "rays": 44,
+      "height_max": 5,
+      "max_frame_gamma": 2.75,
+      "inradius": 0.8703882797784892
+    },
+    {
+      "radius": 4,
+      "frames": 119,
+      "rays": 104,
+      "height_max": 9,
+      "max_frame_gamma": 4.75,
+      "inradius": 0.9271726499455307
+    },
+    {
+      "radius": 5,
+      "frames": 287,
+      "rays": 236,
+      "height_max": 15,
+      "max_frame_gamma": 8.0,
+      "inradius": 0.9428090415820635
+    },
+    {
+      "radius": 6,
+      "frames": 677,
+      "rays": 548,
+      "height_max": 26,
+      "max_frame_gamma": 13.75,
+      "inradius": 0.9622504486493764
+    }
+  ],
+  "parabolic_heights": [
+    {
+      "m": 1,
+      "heights": [
+        7,
+        10,
+        13,
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "heights": [
+        31,
+        37,
+        43,
+        1
+      ]
+    },
+    {
+      "m": 3,
+      "heights": [
+        73,
+        82,
+        91,
+        1
+      ]
+    },
+    {
+      "m": 5,
+      "heights": [
+        211,
+        226,
+        241,
+        1
+      ]
+    },
+    {
+      "m": 10,
+      "heights": [
+        871,
+        901,
+        931,
+        1
+      ]
+    },
+    {
+      "m": 100,
+      "heights": [
+        89701,
+        90001,
+        90301,
+        1
+      ]
+    },
+    {
+      "m": 1000,
+      "heights": [
+        8997001,
+        9000001,
+        9003001,
+        1
+      ]
+    }
+  ],
+  "async_walk": [
+    {
+      "heights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "spinor_dim": 4,
+      "spinone_dim": 8,
+      "poly_residual": 2.995985834649964e-14,
+      "unitary_residual": 1.591060153343664e-15,
+      "velocities_along_old_ray": [
+        -0.3333333333333334,
+        0.3333333333333334
+      ],
+      "slope_errors": [
+        1.7763568394002505e-15,
+        1.2656542480726785e-14,
+        6.8833827526759706e-15,
+        2.942091015256665e-14
+      ]
+    },
+    {
+      "heights": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "spinor_dim": 5,
+      "spinone_dim": 10,
+      "poly_residual": 5.2950286100728276e-14,
+      "unitary_residual": 1.6621590885522441e-15,
+      "velocities_along_old_ray": [
+        -0.7777777777777781,
+        -0.33333333333333337
+      ],
+      "slope_errors": [
+        2.55351295663786e-15,
+        3.2751579226442118e-15,
+        3.3084646133829665e-14,
+        9.547918011776346e-15
+      ]
+    },
+    {
+      "heights": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "spinor_dim": 7,
+      "spinone_dim": 14,
+      "poly_residual": 2.090884032225634e-13,
+      "unitary_residual": 1.6719458420004129e-15,
+      "velocities_along_old_ray": [
+        -0.8276686774691763,
+        -0.5448803421386671
+      ],
+      "slope_errors": [
+        9.639086463342217e-06,
+        2.4097826580860016e-06,
+        6.024463554687998e-07,
+        1.50611618621177e-07
+      ]
+    },
+    {
+      "heights": [
+        2,
+        3,
+        5,
+        1
+      ],
+      "spinor_dim": 11,
+      "spinone_dim": 22,
+      "poly_residual": 1.4846118481864745e-11,
+      "unitary_residual": 1.7237868223824626e-15,
+      "velocities_along_old_ray": [
+        -0.8793914747147294,
+        -0.7303646228462467
+      ],
+      "slope_errors": [
+        1.6155524470429228e-06,
+        4.038830893060563e-07,
+        1.0097045410883965e-07,
+        2.5242631096489276e-08
+      ]
+    }
+  ],
+  "cube_effect_residuals": [
+    2.3571821926947387e-16,
+    3.474647225097461e-16
+  ],
+  "cube_walk": [
+    {
+      "speed": 0.3333333333333333,
+      "slope_errors": [
+        7.087138511594794e-05,
+        1.8086852124040223e-05,
+        4.543243402365185e-06,
+        1.229273380830287e-06
+      ]
+    },
+    {
+      "speed": 0.5,
+      "slope_errors": [
+        4.3574685529377405e-05,
+        1.050323311041837e-05,
+        2.6861266951179463e-06,
+        6.272260840919919e-07
+      ]
+    }
+  ]
+}
