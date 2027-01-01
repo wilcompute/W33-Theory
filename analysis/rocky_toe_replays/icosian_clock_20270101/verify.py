@@ -24,6 +24,9 @@ def compare(a,b,path=''):
   try:
    return [] if abs(complex(a)-complex(b))<=2e-8+2e-6*abs(complex(a)) else [path+' complex difference']
   except (ValueError,TypeError):pass
+ if isinstance(a,float) and path.endswith('/magnetic_finite_coefficient'):
+  # Subtracted finite part is a cancellation-sensitive diagnostic after removing IR logarithm.
+  return [] if isinstance(b,(int,float)) and math.isclose(a,b,rel_tol=1e-5,abs_tol=3e-6) else [path+' finite-part difference']
  if isinstance(a,float) and path.endswith('/stiffness_fd_relative_error'):
   return [] if 0<=a<1e-4 and 0<=b<1e-4 else [path+' finite difference threshold']
  if isinstance(a,float) and path.endswith('/fd_hessian_residual'):
@@ -38,7 +41,7 @@ def main():
   for d in {a[0]for a in cases}:shutil.copytree(ROOT/d,base/d)
   fail=[]
   for d,s,j,stdout in cases:
-   if len(sys.argv)>1 and d not in sys.argv[1:]:continue
+   if len(sys.argv)>1 and d not in sys.argv[1:] and s not in sys.argv[1:]:continue
    run=subprocess.run([sys.executable,s],cwd=base/d,env=env,capture_output=True,text=True,encoding='utf-8',errors='replace')
    if run.returncode:
     print(d,s,'FAILED',run.stderr[-1500:],flush=True);fail.append(s);continue

@@ -26,7 +26,7 @@ def create(phases,vecs,randomize=False):
   B=s.zeros(len(target),1)
   for n,a in s.Poly(-sum(N[i]*Z[t]for N,t in zip(new,ts)),*Z).terms():
    if a:B[idx[n]]=a
-  sol=A.gauss_jordan_solve(B)[0];sol=sol.subs({x:rng.randint(-3,3)if randomize else 0 for x in sol.free_symbols})
+  sol=A.gauss_jordan_solve(B)[0];sol=sol.subs({x:rng.randint(-3,3)if randomize else 0 for x in sorted(sol.free_symbols,key=s.default_sort_key)})
   for (j,m),a in zip(source,sol):cor[i,j]+=a*math.prod(z**d for z,d in zip(Z,m))
  FF=(F0+cor).row_join(new[0]).row_join(new[1])
  assert all(s.expand(x)==0 for x in FF*G)
