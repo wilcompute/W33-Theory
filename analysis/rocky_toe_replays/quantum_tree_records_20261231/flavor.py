@@ -27,7 +27,11 @@ def cloud(n,q,s,T,seed,shared=False,mode="complex",twist=True):
     N=light()
     if shared:N=L # same light subspace, independent Yukawa coefficients
     lep=(six()@N).transpose(0,2,1);di=(six()@N).transpose(0,2,1);M=sym(g(3,3))*D
-    w=lambda m:np.linalg.eigh(m@m.conj().transpose(0,2,1))
+    # Work directly on the mass matrix, rather than its squared Gram,
+    # to avoid catastrophic cancellation in highly localized light masses.
+    def w(m):
+        U,s,_=np.linalg.svd(m,full_matrices=False)
+        return s[:,::-1]**2,U[:,:,::-1]
     eu,Uu=w(up);ed,Ud=w(down);el,Ul=w(lep)
     eu,ed,el=(np.sqrt(np.maximum(e,1e-60)) for e in (eu,ed,el))
     V=Uu.conj().transpose(0,2,1)@Ud
