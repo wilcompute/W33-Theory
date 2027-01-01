@@ -1,0 +1,371 @@
+[
+  {
+    "keep_two_zeros": true,
+    "parameters": 26,
+    "constraint_rank": 33,
+    "tangent_dimension": 26,
+    "dNeutrino_span_rank": 0,
+    "dUpLight_span_rank": 0,
+    "dUpLight_rank_when_dNeutrino_zero": 0,
+    "combined_rank": 0,
+    "nontrivial_basis_witnesses": [],
+    "second_order": [],
+    "base_stability": {
+      "cubic_rank": 5,
+      "skew_quadratic_constraint_rank": 20,
+      "projective_base_locus_empty": true
+    }
+  },
+  {
+    "keep_two_zeros": false,
+    "parameters": 28,
+    "constraint_rank": 34,
+    "tangent_dimension": 27,
+    "dNeutrino_span_rank": 1,
+    "dUpLight_span_rank": 0,
+    "dUpLight_rank_when_dNeutrino_zero": 0,
+    "combined_rank": 1,
+    "nontrivial_basis_witnesses": [
+      {
+        "map_variation": {
+          "A12:x4**2": "-2",
+          "A13:x1**2": "-3/2",
+          "A14:x3**2": "4/3",
+          "f4:x1**2*x4": "5"
+        },
+        "dNeutrino": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-3/2",
+            "1"
+          ]
+        ],
+        "dUpLight": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "second_order": [
+      {
+        "exact_polynomial_path": true,
+        "exact_path_generic_ranks": {
+          "up": 1,
+          "neutrino": 1,
+          "down": 1,
+          "lepton": 1
+        },
+        "exact_path_tables": {
+          "up": [
+            [
+              "t**4/6",
+              "-t**3/2",
+              "t**2/2"
+            ],
+            [
+              "-t**3/2",
+              "3*t**2/2",
+              "-3*t/2"
+            ],
+            [
+              "-t**2/3",
+              "t",
+              "-1"
+            ]
+          ],
+          "neutrino": [
+            [
+              "3*t**3/4",
+              "-3*t**2/4",
+              "t**2/2"
+            ],
+            [
+              "-t**3/2",
+              "t**2/2",
+              "-t**2/3"
+            ],
+            [
+              "3*t**2/2",
+              "-3*t/2",
+              "t"
+            ]
+          ],
+          "down": [
+            [
+              "-t**2/2",
+              "t**2",
+              "t**2/3"
+            ],
+            [
+              "3*t/2",
+              "-3*t",
+              "-t"
+            ],
+            [
+              "1",
+              "-2",
+              "-2/3"
+            ]
+          ],
+          "lepton": [
+            [
+              "-t**2/2",
+              "t**2/3",
+              "-t"
+            ],
+            [
+              "t**2/3",
+              "-2*t**2/9",
+              "2*t/3"
+            ],
+            [
+              "-t",
+              "2*t/3",
+              "-2"
+            ]
+          ]
+        },
+        "integrable_to_second_order": true,
+        "formal_map_coefficients": [
+          {
+            "A12:x4**2": "-2",
+            "A13:x1**2": "-3/2",
+            "A14:x3**2": "4/3",
+            "f4:x1**2*x4": "5"
+          },
+          {
+            "A13:x1**2": "-1",
+            "f4:x1**2*x4": "-1"
+          },
+          {
+            "f5:x4**5": "-27/4"
+          },
+          {
+            "f5:x4**5": "-1/6"
+          },
+          {},
+          {}
+        ],
+        "formal_neutrino_orders": [
+          [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-3/2",
+              "1"
+            ]
+          ],
+          [
+            [
+              "0",
+              "-3/4",
+              "1/2"
+            ],
+            [
+              "0",
+              "1/2",
+              "-1/3"
+            ],
+            [
+              "3/2",
+              "0",
+              "0"
+            ]
+          ],
+          [
+            [
+              "3/4",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        ],
+        "formal_order_reached": 6,
+        "obstruction_order": null,
+        "formal_effective_light_orders": [
+          {
+            "order": 1,
+            "rank": 0,
+            "matrix": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          },
+          {
+            "order": 2,
+            "rank": 0,
+            "matrix": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          },
+          {
+            "order": 3,
+            "rank": 0,
+            "matrix": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          },
+          {
+            "order": 4,
+            "rank": 0,
+            "matrix": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          },
+          {
+            "order": 5,
+            "rank": 0,
+            "matrix": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          },
+          {
+            "order": 6,
+            "rank": 0,
+            "matrix": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          }
+        ],
+        "dUpLight_effective_second_order": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "dUpLight_effective_second_order_rank": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "parity_graphs": [
+    {
+      "graph_vertices": 4,
+      "graph_edges": 4,
+      "parity_states": 16,
+      "components": 3,
+      "matter_shifts": 16,
+      "magnetic_shifts": 16,
+      "closed_edge_word_phase_checks": 64,
+      "phase_inconsistencies": 0
+    },
+    {
+      "graph_vertices": 6,
+      "graph_edges": 7,
+      "parity_states": 128,
+      "components": 4,
+      "matter_shifts": 224,
+      "magnetic_shifts": 256,
+      "closed_edge_word_phase_checks": 960,
+      "phase_inconsistencies": 0
+    },
+    {
+      "graph_vertices": 8,
+      "graph_edges": 12,
+      "parity_states": 4096,
+      "components": 5,
+      "matter_shifts": 12288,
+      "magnetic_shifts": 24576,
+      "closed_edge_word_phase_checks": 73728,
+      "phase_inconsistencies": 0
+    }
+  ],
+  "actual_SU2_ladder": {
+    "full_gauge_invariant_spin_matter_states": 71,
+    "nonzero_actual_hopping_and_magnetic_entries": [
+      139,
+      76
+    ],
+    "intertwiner_changing_entries": 49,
+    "max_local_Gauss_residual": 4.807608820461522e-16,
+    "phase_intertwiner_residual": 0.0,
+    "spectrum_residual": 5.773159728050814e-15
+  }
+}

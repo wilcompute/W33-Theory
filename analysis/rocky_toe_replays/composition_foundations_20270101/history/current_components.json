@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "label": "ring",
+      "size": 7,
+      "N": 7,
+      "component_count": 7,
+      "component_sizes": {
+        "2": 7
+      },
+      "independent_phase_directions": 7,
+      "unsolved_phase_directions": 0,
+      "repeated_consistency_rows": null,
+      "exact_U1_obstruction": null
+    },
+    {
+      "label": "ring",
+      "size": 9,
+      "N": 9,
+      "component_count": 9,
+      "component_sizes": {
+        "2": 9
+      },
+      "independent_phase_directions": 9,
+      "unsolved_phase_directions": 0,
+      "repeated_consistency_rows": null,
+      "exact_U1_obstruction": null
+    },
+    {
+      "label": "ring",
+      "size": 15,
+      "N": 15,
+      "component_count": 15,
+      "component_sizes": {
+        "2": 15
+      },
+      "independent_phase_directions": 15,
+      "unsolved_phase_directions": 0,
+      "repeated_consistency_rows": null,
+      "exact_U1_obstruction": null
+    },
+    {
+      "label": "coordinate torus comparator",
+      "size": [
+        3,
+        3
+      ],
+      "N": 9,
+      "component_count": 3,
+      "component_sizes": {
+        "6": 3
+      },
+      "independent_phase_directions": 3,
+      "unsolved_phase_directions": 6,
+      "repeated_consistency_rows": [
+        1,
+        3
+      ],
+      "exact_U1_obstruction": {
+        "nonzero_coherence_rows": 2,
+        "witness_row": 1,
+        "coefficient": -1,
+        "phase_at_witness_in_units_pi": "1/2",
+        "resulting_forbidden_cycle_phase_in_units_pi": "-.5",
+        "integer_cycle": [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "label": "coordinate torus comparator",
+      "size": [
+        3,
+        5
+      ],
+      "N": 15,
+      "component_count": 1,
+      "component_sizes": {
+        "30": 1
+      },
+      "independent_phase_directions": 1,
+      "unsolved_phase_directions": 14,
+      "repeated_consistency_rows": [
+        0,
+        1
+      ],
+      "exact_U1_obstruction": {
+        "nonzero_coherence_rows": 2,
+        "witness_row": 0,
+        "coefficient": 1,
+        "phase_at_witness_in_units_pi": "1/2",
+        "resulting_forbidden_cycle_phase_in_units_pi": ".5",
+        "integer_cycle": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "label": "coordinate torus comparator",
+      "size": [
+        4,
+        4
+      ],
+      "N": 16,
+      "component_count": 4,
+      "component_sizes": {
+        "8": 4
+      },
+      "independent_phase_directions": 4,
+      "unsolved_phase_directions": 12,
+      "repeated_consistency_rows": [
+        1,
+        4
+      ],
+      "exact_U1_obstruction": {
+        "nonzero_coherence_rows": 2,
+        "witness_row": 1,
+        "coefficient": -1,
+        "phase_at_witness_in_units_pi": "1/2",
+        "resulting_forbidden_cycle_phase_in_units_pi": "-.5",
+        "integer_cycle": [
+          [
+            1,
+            -1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "label": "quantum Gauss torus comparator",
+      "size": [
+        2,
+        2
+      ],
+      "q": 2,
+      "N": 128,
+      "component_count": 32,
+      "component_sizes": {
+        "8": 32
+      },
+      "independent_phase_directions": 32,
+      "unsolved_phase_directions": 96,
+      "repeated_consistency_rows": null,
+      "exact_U1_obstruction": {
+        "nonzero_coherence_rows": 4,
+        "witness_row": 13,
+        "coefficient": 1,
+        "phase_at_witness_in_units_pi": "1/2",
+        "resulting_forbidden_cycle_phase_in_units_pi": ".5",
+        "integer_cycle": [
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ],
+          [
+            17,
+            -1
+          ],
+          [
+            18,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "label": "quantum Gauss torus comparator",
+      "size": [
+        2,
+        2
+      ],
+      "q": 3,
+      "N": 972,
+      "component_count": 162,
+      "component_sizes": {
+        "12": 162
+      },
+      "independent_phase_directions": 162,
+      "unsolved_phase_directions": 810,
+      "repeated_consistency_rows": null,
+      "exact_U1_obstruction": {
+        "nonzero_coherence_rows": 4,
+        "witness_row": 46,
+        "coefficient": 1,
+        "phase_at_witness_in_units_pi": "1/2",
+        "resulting_forbidden_cycle_phase_in_units_pi": ".5",
+        "integer_cycle": [
+          [
+            46,
+            1
+          ],
+          [
+            48,
+            -1
+          ],
+          [
+            82,
+            -1
+          ],
+          [
+            84,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "label": "quantum Gauss torus comparator",
+      "size": [
+        2,
+        3
+      ],
+      "q": 2,
+      "N": 768,
+      "component_count": 64,
+      "component_sizes": {
+        "24": 64
+      },
+      "independent_phase_directions": 64,
+      "unsolved_phase_directions": 704,
+      "repeated_consistency_rows": [
+        63,
+        64
+      ],
+      "exact_U1_obstruction": {
+        "nonzero_coherence_rows": 4,
+        "witness_row": 18,
+        "coefficient": -2,
+        "phase_at_witness_in_units_pi": "1/4",
+        "resulting_forbidden_cycle_phase_in_units_pi": "-.5",
+        "integer_cycle": [
+          [
+            18,
+            -2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            32,
+            2
+          ],
+          [
+            33,
+            -2
+          ]
+        ]
+      }
+    }
+  ]
+}

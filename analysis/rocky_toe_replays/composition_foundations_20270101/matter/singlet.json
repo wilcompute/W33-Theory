@@ -1,0 +1,263 @@
+{
+  "root_count": 240,
+  "root_branches": {
+    "D5": 40,
+    "cross": 60,
+    "D3": 12,
+    "spinor": 128
+  },
+  "singlet_roots": {
+    "D3:0": 12,
+    "spinor:3": 4,
+    "spinor:-3": 4
+  },
+  "trace_checks": [
+    [
+      "X",
+      [
+        5
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        6
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        7
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        5,
+        5,
+        5
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        5,
+        5,
+        6
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        5,
+        5,
+        7
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        5,
+        6,
+        6
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        5,
+        6,
+        7
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        5,
+        7,
+        7
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        6,
+        6,
+        6
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        6,
+        6,
+        7
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        6,
+        7,
+        7
+      ],
+      0
+    ],
+    [
+      "X",
+      [
+        7,
+        7,
+        7
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        5
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        6
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        7
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        5,
+        5,
+        5
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        5,
+        5,
+        6
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        5,
+        5,
+        7
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        5,
+        6,
+        6
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        5,
+        6,
+        7
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        5,
+        7,
+        7
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        6,
+        6,
+        6
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        6,
+        6,
+        7
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        6,
+        7,
+        7
+      ],
+      0
+    ],
+    [
+      "Y12",
+      [
+        7,
+        7,
+        7
+      ],
+      0
+    ]
+  ],
+  "visible_adj_singlet_charges": [
+    -3,
+    0,
+    3
+  ],
+  "no_charge_six": true,
+  "odd_vev_gcd": 3,
+  "exact_neutrino_det": "-56219863068800/249210580551411",
+  "raw_neutrino_singular_ratios": [
+    1.0000000000000002,
+    0.06793453675347161,
+    0.0024023018895200114
+  ],
+  "illustration_normalization": "scale holomorphic table to top singular .6; not HYM normalized",
+  "takagi_controls": 800,
+  "min_sixth_over_dirac_min": 0.9999999999999951,
+  "maximum_light_modes_below_dirac_min": 1,
+  "schur_controls": 640,
+  "min_fourth_over_dirac_min": 1.0012188335333967,
+  "vector_mass_relation": "m_vector^2 <= 2 m_soft,max^2 in canonical D-term-only comparator",
+  "holomorphic_extension": {
+    "rank4": "slope 0",
+    "trivial_line": "slope 0",
+    "nontrivial_extension": "strictly semistable; cannot be polystable"
+  }
+}

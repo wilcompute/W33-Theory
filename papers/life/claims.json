@@ -18499,5 +18499,194 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13199_loops.py",
   "kill": "a partner pattern that gives all ten numbers"
+ },
+ {
+  "id": "L2644",
+  "claim": "Marked connected SWAP operations, diagonal occupation projectors and the blank leave exactly a histogram phase torus of dimension binomial(n+d-1,d-1)-1; nonproduct quotient dimension binomial(n+d-1,d-1)-d",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/factor/factor.py",
+  "kill": "Distinct observation-preserving unitary outside histogram phases or wrong dimension"
+ },
+ {
+  "id": "L2645",
+  "claim": "Exchange-invisible complete graph phase turns each single site shift into all-site support and changes relative product entanglement; one calibrated transverse shift eliminates residual phase freedom",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/factor/factor.py",
+  "kill": "Nonproduct centralizer commuting with transverse anchor"
+ },
+ {
+  "id": "L2646",
+  "claim": "Average single-site calibration of histogram phases has size-dependent Poincare bound; quadratic twists have vanishing average error but nonvanishing worst-case nonlocality and balanced bipartition entanglement",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/factor/factor.py",
+  "kill": "Violated Fourier bound or wrong binomial purity limit"
+ },
+ {
+  "id": "L2647",
+  "claim": "Independent composition of real source phase references requires at least k-1 hidden correlation bits for perfect synchronization; sharp relative entropy and robustness bounds for imperfect alignment despite identical local real measurement transcripts",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/outside/composition.py",
+  "kill": "Perfect aligned real sources with lower total correlation or bound violation"
+ },
+ {
+  "id": "L2648",
+  "claim": "Pairwise real phase alignment has sharp interaction-count and causal packing depth bounds, attained by explicit real orthogonal tree exchange",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/outside/composition.py",
+  "kill": "Alignment exceeds independent-packing bound or forest gate fails"
+ },
+ {
+  "id": "L2649",
+  "claim": "Binary exchange chronological Hasse in/out degrees at most two; persistent B blank carriers give causal width at most B, inconsistent with direct faithful growing-volume Minkowski sprinkling",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/geometry/causal_foundation.py",
+  "kill": "Binary event degree exceeds two or blank width counterexample"
+ },
+ {
+  "id": "L2650",
+  "claim": "Anonymous endpoint-only finite-alphabet symmetric eligibility at bounded degree has bounded connected component size and diameter; relational Bell-port states bypass incidence bound but overlap",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/geometry/causal_foundation.py",
+  "kill": "Unbounded bounded-degree connected endpoint-only alphabet graph"
+ },
+ {
+  "id": "L2651",
+  "claim": "Every finite causal poset admits exact induced-order binary exchange realization with auxiliary merge/split events and explicit helper cost",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/geometry/causal_repair.py",
+  "kill": "Unembeddable finite poset or violated helper bound"
+ },
+ {
+  "id": "L2652",
+  "claim": "Distinct overlapping Bell matching programs cannot implement different exact matter unitaries via deterministic fixed processor; a four-port rewire has finite approximation lower bound",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/geometry/relational_program.py",
+  "kill": "Deterministic programming with overlapping programs and distinct data unitary"
+ },
+ {
+  "id": "L2653",
+  "claim": "Pointwise coframe-to-projector Berry transport cannot give general Levi-Civita curvature; finite neighbor Cartan torsion equation has local near-continuum solution for nondegenerate coframe",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gravity/cartans.py",
+  "kill": "Pointwise projector curvature reproduces missing transverse/second-derivative Levi-Civita components"
+ },
+ {
+  "id": "L2654",
+  "claim": "Finite Cartan torsion closure implies exact transported first Bianchi identity by telescoping six exchange permutations, while individual path mismatch survives",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gravity/cartans.py",
+  "kill": "Nonzero cyclic transported curvature sum under exact torsion"
+ },
+ {
+  "id": "L2655",
+  "claim": "Local symmetrized spinor comparison on discrete torsion-free links gives Hermiticity and frame covariance; density-only unsymmetrized operator generically fails",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gravity/cartans.py",
+  "kill": "Symmetrized operator violates frame covariance or Hermiticity"
+ },
+ {
+  "id": "L2656",
+  "claim": "Multivalent SU2 Wilson multiplication reproduced by directed Clebsch-Gordan corners including changing four-valent intertwiner labels; naive independent Hermitian corners have sign obstruction",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gauge/multivalent.py",
+  "kill": "Corner product differs from Wilson multiplication"
+ },
+ {
+  "id": "L2657",
+  "claim": "Local directed flag relay generates adjacent shared-plaquette Wilson terms at fourth order with exact Gauss symmetry; local flag-only term selects positive logical flag sector within controlled leading effective model",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gauge/multivalent.py",
+  "kill": "Mixed corner histories generate unwanted flag flips or selected sector inequality fails"
+ },
+ {
+  "id": "L2658",
+  "claim": "Minimal full-rank neutrino Dirac table plus one B-L gaugino and sneutrino direction has at most one light Takagi mode; large singlet VEV also creates heavy up-Higgs bilinear",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/matter/singlet.py",
+  "kill": "Minimal seven-mode matrix has three sub-minimum-Dirac Takagi modes"
+ },
+ {
+  "id": "L2659",
+  "claim": "Rank-four visible bundle has no opposite dual singlet extension and nontrivial slope-zero extension cannot be polystable; conventional B-L curvature trace Stückelberg route absent within specified visible background",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/matter/singlet.py",
+  "kill": "Nontrivial polystable extension or nonzero trace in stated background"
+ },
+ {
+  "id": "L2660",
+  "claim": "Exact projected first light-up tangent vanishes even allowing neutrino lift while maintaining both Higgs outputs at aligned rational point; selected allowed second-order path also gives no light-up contribution",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/matter/tangent.py",
+  "kill": "Nonzero first projected light-up derivative or selected second-order block"
+ },
+ {
+  "id": "L2661",
+  "claim": "Stationary two-clock QFI deficit equals complementary imaginary-time gauge QFI; local electric-diagonal phase recovery restores maximal readout-accessible clock norm at conserved energy/current and quantifies remaining directional information",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/history/clock_recovery.py",
+  "kill": "QFI identity failure or local recovery changes specified current"
+ },
+ {
+  "id": "L2662",
+  "claim": "State-specific diagonal phase recovery preserves transport statistics under conjugated evolution but cannot be universally fixed for all eigenstates; simultaneous calibration inequality yields nonzero loss",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/history/clock_recovery.py",
+  "kill": "Fixed phase calibration saturates incompatible optimal rates"
+ },
+ {
+  "id": "L2663",
+  "claim": "Diagonal recovery commuting with multiple currents is constant on joint coupling components; exact phase-cycle consistency characterizes attainable alignment",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/history/current_components.py",
+  "kill": "Phase aligner exists despite a nontrivial component-cycle obstruction"
+ },
+ {
+  "id": "L2664",
+  "claim": "Four-dimensional near-flat local Lorentzian Cartan solve preserves split six-area pairing and Hodge complex structure on curved coframes; exact finite Bianchi transport identities",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gravity/lorentz.py",
+  "kill": "Lorentz metric or six-area Hodge pairing fails under solved torsion constraints"
+ },
+ {
+  "id": "L2665",
+  "claim": "Signed spatial curvature from actual torsion-free plaquette spin holonomy requires phase-sensitive interference; scalar return fidelity loses sign to leading order",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gravity/cartans.py",
+  "kill": "Phase curvature differs from rotational scalar or fidelity distinguishes sign at leading order"
+ },
+ {
+  "id": "L2666",
+  "claim": "Actual aligned rank-four slice admits exact polynomial equivariant deformation preserving both Higgs outputs and rank-one charged tables while generating rank-one neutrino table",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/matter/tangent.py",
+  "kill": "Polynomial Higgs relations fail or charged rank changes"
+ },
+ {
+  "id": "L2667",
+  "claim": "For center-odd hard-core SU2 matter, Gauss law identifies occupation parity with existing link representation parity 2j mod 2, giving exact local string equivalence to CAR including multivalent hopping/magnetic entries",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gauge/center_car.py",
+  "kill": "Nonzero phase-loop discrepancy or full SU2 ladder CAR intertwinement fails"
+ },
+ {
+  "id": "L2668",
+  "claim": "Visible E8 adjoint branching in the SU4 monad has no elementary charge-six SM singlet that preserves the odd-matter parity under B-L breaking",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/matter/singlet.py",
+  "kill": "Charge-six SM singlet in the specified E8 branching"
+ },
+ {
+  "id": "L2669",
+  "claim": "Local positive Cartan torsion energy has nonzero restoring Hessian but minimized energy vanishes for all sufficiently smooth coframes, so torsion recovery alone cannot be the gravitational action",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/gravity/cartans.py",
+  "kill": "Nonzero minimized torsion energy on solvable coframe or inconsistent Hessian"
+ },
+ {
+  "id": "L2670",
+  "claim": "Uniform anonymous all-pair exchange reaches every operand in approximately two log N sweeps of N/2 steps, not growing three-dimensional acoustic crossing scale",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/geometry/causal_foundation.py",
+  "kill": "Geometric waiting-time cover law fails"
  }
 ]

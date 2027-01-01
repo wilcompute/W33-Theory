@@ -1,0 +1,2456 @@
+{
+  "cases": [
+    {
+      "L": 3,
+      "q": 3,
+      "electric_kick": 0.0,
+      "dimension": 18,
+      "eigenstates": 18,
+      "minimum_quasiphase_gap": 0.05051971779227904,
+      "worst_defect": {
+        "z": 0.6436853866955535,
+        "ideal": 0.7652902213896344,
+        "clock_before": 0.7652902213896348,
+        "aligned": 0.7652902213896347,
+        "global_phase_qfi": 0.5856691229545957,
+        "local_clock_qfi": 0.5856691229545956,
+        "gauge_complementary_qfi": 4.2455651525743144e-29,
+        "defect": -4.440892098500626e-16,
+        "electric_fisher": 5.551115123125783e-17,
+        "conditional_rate_variance": -2.220446049250313e-16,
+        "recoverable_phase_squared_gain": -1.1102230246251565e-16,
+        "information_identity_residual": 8.881784197001252e-16,
+        "clock_after": 0.7652902213896347,
+        "directional_current": 0.6436853866955536,
+        "quasiphase_residual": 6.99627184312238e-29,
+        "quasiphase_lower_bound": -1.1334230824163176e-18,
+        "return_infidelity": 0.0,
+        "fidelity": 1.0000000000000004,
+        "same_outgoing_field_clock": 0.7652902213896347,
+        "both_adjacent_field_clock": 0.7652902213896347,
+        "position_only_clock": 0.7652902213896348,
+        "quasiphase": -2.676995776978535
+      },
+      "summary": {
+        "defect": {
+          "min": -8.465450562766819e-16,
+          "mean": -2.0508286427103587e-16,
+          "max": 3.885780586188048e-16
+        },
+        "clock_before": {
+          "min": 0.34577737959941596,
+          "mean": 0.5464818366989409,
+          "max": 0.994904434852541
+        },
+        "aligned": {
+          "min": 0.34577737959941596,
+          "mean": 0.5464818366989409,
+          "max": 0.9949044348525409
+        },
+        "clock_after": {
+          "min": 0.3457773795994159,
+          "mean": 0.5464818366989409,
+          "max": 0.9949044348525409
+        },
+        "electric_fisher": {
+          "min": -4.440892098500626e-16,
+          "mean": -3.739292825994451e-17,
+          "max": 3.3306690738754696e-16
+        },
+        "conditional_rate_variance": {
+          "min": -4.440892098500626e-16,
+          "mean": -5.705312765434832e-17,
+          "max": 1.1102230246251565e-16
+        },
+        "recoverable_phase_squared_gain": {
+          "min": -2.220446049250313e-16,
+          "mean": -1.61907524424502e-17,
+          "max": 4.163336342344337e-17
+        },
+        "return_infidelity": {
+          "min": -8.881784197001252e-16,
+          "mean": -6.167905692361981e-17,
+          "max": 4.440892098500626e-16
+        },
+        "fidelity": {
+          "min": 0.9999999999999998,
+          "mean": 1.0000000000000002,
+          "max": 1.0000000000000009
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.34577737959941596,
+          "mean": 0.5464818366989408,
+          "max": 0.9949044348525409
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.34577737959941596,
+          "mean": 0.5464818366989408,
+          "max": 0.9949044348525409
+        },
+        "position_only_clock": {
+          "min": 0.34577737959941596,
+          "mean": 0.5464818366989408,
+          "max": 0.9949044348525409
+        }
+      },
+      "fixed_calibration_worst_gain": -5.551115123125783e-17,
+      "fixed_calibration_mean_gain": 6.1679056923619804e-18,
+      "universal_pair_recovery_upper": 0.9999999999999999,
+      "max_identity_residual": 1.0269562977782698e-15
+    },
+    {
+      "L": 3,
+      "q": 3,
+      "electric_kick": 0.02,
+      "dimension": 18,
+      "eigenstates": 18,
+      "minimum_quasiphase_gap": 0.05157353263137984,
+      "worst_defect": {
+        "z": -0.6296785598996671,
+        "ideal": 0.776855785331281,
+        "clock_before": 0.7631573807051621,
+        "aligned": 0.770805156906633,
+        "global_phase_qfi": 0.6035049112026813,
+        "local_clock_qfi": 0.582409187724764,
+        "gauge_complementary_qfi": 0.02109572347791777,
+        "defect": 0.02109572347791755,
+        "electric_fisher": 0.00546102652558117,
+        "conditional_rate_variance": 0.0039032947632412496,
+        "recoverable_phase_squared_gain": 0.011731402189095297,
+        "information_identity_residual": 5.551115123125783e-16,
+        "clock_after": 0.770805156906633,
+        "directional_current": -0.629678559899667,
+        "quasiphase_residual": 0.019998911543542452,
+        "quasiphase_lower_bound": 0.00011162669203438155,
+        "return_infidelity": 0.01989892242781055,
+        "fidelity": 0.958064028118421,
+        "same_outgoing_field_clock": 0.7684501249534854,
+        "both_adjacent_field_clock": 0.7701058143274276,
+        "position_only_clock": 0.7631575072613485,
+        "quasiphase": 2.657592458559714
+      },
+      "summary": {
+        "defect": {
+          "min": 1.3815366759262204e-05,
+          "mean": 0.0045296227040729315,
+          "max": 0.02109572347791755
+        },
+        "clock_before": {
+          "min": 0.3457981304138956,
+          "mean": 0.5464437682867282,
+          "max": 0.9945123512263521
+        },
+        "aligned": {
+          "min": 0.345858655623606,
+          "mean": 0.5480719038998194,
+          "max": 0.9949045055894264
+        },
+        "clock_after": {
+          "min": 0.34585865562360607,
+          "mean": 0.5480719038998194,
+          "max": 0.9949045055894262
+        },
+        "electric_fisher": {
+          "min": 1.178129059309363e-06,
+          "mean": 0.0011145515278674922,
+          "max": 0.00546102652558117
+        },
+        "conditional_rate_variance": {
+          "min": 1.0505266012650338e-07,
+          "mean": 0.001041892290953322,
+          "max": 0.004770259850840564
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 5.688929681835209e-06,
+          "mean": 0.0023731788852522848,
+          "max": 0.011731402189095297
+        },
+        "return_infidelity": {
+          "min": 3.9098595599362795e-05,
+          "mean": 0.004564813248740061,
+          "max": 0.01989892242781055
+        },
+        "fidelity": {
+          "min": 0.958064028118421,
+          "mean": 0.991078978266799,
+          "max": 0.9999408143929787
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.345807457983763,
+          "mean": 0.547550497672599,
+          "max": 0.9948077487287728
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.34582039756390864,
+          "mean": 0.5479205958033754,
+          "max": 0.9948877191123524
+        },
+        "position_only_clock": {
+          "min": 0.34579815369885203,
+          "mean": 0.5464438661486116,
+          "max": 0.9945123552046293
+        }
+      },
+      "fixed_calibration_worst_gain": -0.019943939534777133,
+      "fixed_calibration_mean_gain": -0.0051189381695098644,
+      "universal_pair_recovery_upper": 0.9909632223667652,
+      "max_identity_residual": 1.776370391875708e-15
+    },
+    {
+      "L": 3,
+      "q": 3,
+      "electric_kick": 0.1,
+      "dimension": 18,
+      "eigenstates": 18,
+      "minimum_quasiphase_gap": 0.06436635754675059,
+      "worst_defect": {
+        "z": -0.4349576102300351,
+        "ideal": 0.9004509299806275,
+        "clock_before": 0.7276836803448264,
+        "aligned": 0.8548765956656903,
+        "global_phase_qfi": 0.8108118773029769,
+        "local_clock_qfi": 0.5295235386401917,
+        "gauge_complementary_qfi": 0.28128833866278535,
+        "defect": 0.28128833866278535,
+        "electric_fisher": 0.045367941970464815,
+        "conditional_rate_variance": 0.03462994151555199,
+        "recoverable_phase_squared_gain": 0.20129045517676858,
+        "information_identity_residual": 2.220446049250313e-16,
+        "clock_after": 0.8548765956656903,
+        "directional_current": -0.43495761023003465,
+        "quasiphase_residual": 0.37297231083809285,
+        "quasiphase_lower_bound": 0.002504824487084325,
+        "return_infidelity": 0.33819522467511665,
+        "fidelity": 0.5338879920257634,
+        "same_outgoing_field_clock": 0.8068393602794346,
+        "both_adjacent_field_clock": 0.8282582925053704,
+        "position_only_clock": 0.7277562404462062,
+        "quasiphase": 2.5898826112709
+      },
+      "summary": {
+        "defect": {
+          "min": 0.0003809832938220792,
+          "mean": 0.06138435509589514,
+          "max": 0.28128833866278535
+        },
+        "clock_before": {
+          "min": 0.3462924415185854,
+          "mean": 0.5455274993299148,
+          "max": 0.9856116106020288
+        },
+        "aligned": {
+          "min": 0.3477093289049617,
+          "mean": 0.5726953394563029,
+          "max": 0.9949073429151318
+        },
+        "clock_after": {
+          "min": 0.34770932890496165,
+          "mean": 0.5726953394563028,
+          "max": 0.994907342915132
+        },
+        "electric_fisher": {
+          "min": 3.1807762274072005e-05,
+          "mean": 0.009256248991510105,
+          "max": 0.045367941970464815
+        },
+        "conditional_rate_variance": {
+          "min": 2.637133994620733e-06,
+          "mean": 0.010911084353038558,
+          "max": 0.04919764502814605
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.00015700226652703986,
+          "mean": 0.04121702175134665,
+          "max": 0.20129045517676858
+        },
+        "return_infidelity": {
+          "min": 0.0010689547520300602,
+          "mean": 0.0916697568152281,
+          "max": 0.46208901937743607
+        },
+        "fidelity": {
+          "min": 0.45237323133899665,
+          "mean": 0.8881058176226895,
+          "max": 0.9985277529642286
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.34651315072639455,
+          "mean": 0.5625506522096426,
+          "max": 0.9926470604218263
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3467923515017222,
+          "mean": 0.5672970062922567,
+          "max": 0.9945179822070087
+        },
+        "position_only_clock": {
+          "min": 0.3463109145746368,
+          "mean": 0.5455857703369027,
+          "max": 0.9856131503084018
+        }
+      },
+      "fixed_calibration_worst_gain": -0.47112752830879107,
+      "fixed_calibration_mean_gain": -0.1438448528395939,
+      "universal_pair_recovery_upper": 0.8767102988969014,
+      "max_identity_residual": 2.442575702502843e-15
+    },
+    {
+      "L": 3,
+      "q": 3,
+      "electric_kick": 0.4,
+      "dimension": 18,
+      "eigenstates": 18,
+      "minimum_quasiphase_gap": 0.06552972155523308,
+      "worst_defect": {
+        "z": -0.13729156060352682,
+        "ideal": 0.9905306796798613,
+        "clock_before": 0.5461837813057889,
+        "aligned": 0.982831259211623,
+        "global_phase_qfi": 0.981151027387048,
+        "local_clock_qfi": 0.29831672296148964,
+        "gauge_complementary_qfi": 0.6828343044255591,
+        "defect": 0.682834304425558,
+        "electric_fisher": 0.014027567134028269,
+        "conditional_rate_variance": 0.0011661761695159756,
+        "recoverable_phase_squared_gain": 0.6676405611220144,
+        "information_identity_residual": 1.1102230246251565e-15,
+        "clock_after": 0.9828312592116228,
+        "directional_current": -0.13729156060352624,
+        "quasiphase_residual": 0.9199986100642561,
+        "quasiphase_lower_bound": 0.028273632788898995,
+        "return_infidelity": 0.7083992494342162,
+        "fidelity": 0.41827068736305106,
+        "same_outgoing_field_clock": 0.8658824183174767,
+        "both_adjacent_field_clock": 0.9530963811714004,
+        "position_only_clock": 0.5548453962736524,
+        "quasiphase": 2.385394886376319
+      },
+      "summary": {
+        "defect": {
+          "min": 0.005136784305179637,
+          "mean": 0.2242954510607662,
+          "max": 0.682834304425558
+        },
+        "clock_before": {
+          "min": 0.3540633867900507,
+          "mean": 0.5305173739658383,
+          "max": 0.8863685934707851
+        },
+        "aligned": {
+          "min": 0.37700723770659916,
+          "mean": 0.6683999882696219,
+          "max": 0.9946677579768749
+        },
+        "clock_after": {
+          "min": 0.37700723770659905,
+          "mean": 0.668399988269622,
+          "max": 0.9946677579768747
+        },
+        "electric_fisher": {
+          "min": 0.00043283421868822725,
+          "mean": 0.008189035225003107,
+          "max": 0.027563942709536632
+        },
+        "conditional_rate_variance": {
+          "min": 4.8383829029940983e-05,
+          "mean": 0.0130982991516798,
+          "max": 0.035774160985235226
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.0019485540603542129,
+          "mean": 0.2030081166840833,
+          "max": 0.6676405611220144
+        },
+        "return_infidelity": {
+          "min": 0.013589613814727564,
+          "mean": 0.3371326985462384,
+          "max": 0.8139682380850148
+        },
+        "fidelity": {
+          "min": 0.29278753793141005,
+          "mean": 0.6777364038608931,
+          "max": 0.9778707565651572
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3562004812081761,
+          "mean": 0.5915517193855087,
+          "max": 0.9684393773003159
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3570807100753435,
+          "mean": 0.6372467506618449,
+          "max": 0.9900679551230687
+        },
+        "position_only_clock": {
+          "min": 0.35656781762858614,
+          "mean": 0.5417626074732919,
+          "max": 0.8863833856418595
+        }
+      },
+      "fixed_calibration_worst_gain": -0.7901196530848889,
+      "fixed_calibration_mean_gain": -0.35488216701190145,
+      "universal_pair_recovery_upper": 0.7930764231769478,
+      "max_identity_residual": 2.9090438593526763e-15
+    },
+    {
+      "L": 3,
+      "q": 3,
+      "electric_kick": 1.0,
+      "dimension": 18,
+      "eigenstates": 18,
+      "minimum_quasiphase_gap": 0.0827908274342595,
+      "worst_defect": {
+        "z": 0.1677440009107852,
+        "ideal": 0.985830588974821,
+        "clock_before": 0.004553553589709463,
+        "aligned": 0.9837511708378628,
+        "global_phase_qfi": 0.9718619501584425,
+        "local_clock_qfi": 2.0734850294356126e-05,
+        "gauge_complementary_qfi": 0.9718412153081486,
+        "defect": 0.9718412153081482,
+        "electric_fisher": 0.003957013844383347,
+        "conditional_rate_variance": 0.0001385701891933877,
+        "recoverable_phase_squared_gain": 0.9677456312745716,
+        "information_identity_residual": 4.440892098500626e-16,
+        "clock_after": 0.9837511708378628,
+        "directional_current": 0.16774400091078467,
+        "quasiphase_residual": 2.024241323197392,
+        "quasiphase_lower_bound": 0.06268181178745225,
+        "return_infidelity": 0.9995799037931872,
+        "fidelity": 0.19609167668218513,
+        "same_outgoing_field_clock": 0.7742473016261677,
+        "both_adjacent_field_clock": 0.9424698094448019,
+        "position_only_clock": 0.1610824434468441,
+        "quasiphase": 2.372948589482599
+      },
+      "summary": {
+        "defect": {
+          "min": 0.2787762490945125,
+          "mean": 0.5985337457986483,
+          "max": 0.9718412153081482
+        },
+        "clock_before": {
+          "min": 0.004553553589709463,
+          "mean": 0.4329965552190507,
+          "max": 0.7117893177918307
+        },
+        "aligned": {
+          "min": 0.6592734773594463,
+          "mean": 0.8832743225604506,
+          "max": 0.991947401522574
+        },
+        "clock_after": {
+          "min": 0.6592734773594463,
+          "mean": 0.8832743225604507,
+          "max": 0.9919474015225739
+        },
+        "electric_fisher": {
+          "min": 0.0018281587212352762,
+          "mean": 0.01351957990457768,
+          "max": 0.034835818389284734
+        },
+        "conditional_rate_variance": {
+          "min": 2.948070845187889e-05,
+          "mean": 0.009538205241481214,
+          "max": 0.030528453225438568
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.23439928052442915,
+          "mean": 0.5754759606525894,
+          "max": 0.9677456312745716
+        },
+        "return_infidelity": {
+          "min": 0.48049337745479914,
+          "mean": 0.803721293618482,
+          "max": 0.9995799037931872
+        },
+        "fidelity": {
+          "min": 0.17126718373801747,
+          "mean": 0.3472644440706324,
+          "max": 0.7165687314324783
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3752282579305246,
+          "mean": 0.5995506722913025,
+          "max": 0.8667212562951104
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.45123781983454025,
+          "mean": 0.7422043971061147,
+          "max": 0.9438974492157556
+        },
+        "position_only_clock": {
+          "min": 0.1610824434468441,
+          "mean": 0.5533274538355906,
+          "max": 0.753743201295551
+        }
+      },
+      "fixed_calibration_worst_gain": -0.6701488589382877,
+      "fixed_calibration_mean_gain": -0.15032249108942786,
+      "universal_pair_recovery_upper": 0.7295115856614365,
+      "max_identity_residual": 9.992007221626409e-16
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "electric_kick": 0.0,
+      "dimension": 24,
+      "eigenstates": 24,
+      "minimum_quasiphase_gap": 0.05972570894105431,
+      "worst_defect": {
+        "z": -0.100822445470969,
+        "ideal": 0.9949044348525408,
+        "clock_before": 0.9949044348525413,
+        "aligned": 0.9949044348525412,
+        "global_phase_qfi": 0.9898348344892536,
+        "local_clock_qfi": 0.9898348344892534,
+        "gauge_complementary_qfi": 4.076513619806898e-30,
+        "defect": -1.1102230246251565e-15,
+        "electric_fisher": -1.734723475976807e-18,
+        "conditional_rate_variance": -6.661338147750939e-16,
+        "recoverable_phase_squared_gain": -2.220446049250313e-16,
+        "information_identity_residual": 1.3322676295501878e-15,
+        "clock_after": 0.9949044348525412,
+        "directional_current": -0.10082244547096895,
+        "quasiphase_residual": 3.6319186891254494e-30,
+        "quasiphase_lower_bound": -5.058166376544468e-17,
+        "return_infidelity": -8.881784197001252e-16,
+        "fidelity": 1.0000000000000009,
+        "same_outgoing_field_clock": 0.9949044348525411,
+        "both_adjacent_field_clock": 0.9949044348525412,
+        "position_only_clock": 0.9949044348525412,
+        "quasiphase": -2.7897224612296814
+      },
+      "summary": {
+        "defect": {
+          "min": -1.1102230246251565e-15,
+          "mean": -1.8098948266024687e-16,
+          "max": 1.1102230246251565e-15
+        },
+        "clock_before": {
+          "min": 0.34310501681573913,
+          "mean": 0.5494709877442755,
+          "max": 0.9949044348525413
+        },
+        "aligned": {
+          "min": 0.34310501681573913,
+          "mean": 0.5494709877442755,
+          "max": 0.9949044348525412
+        },
+        "clock_after": {
+          "min": 0.34310501681573913,
+          "mean": 0.5494709877442755,
+          "max": 0.9949044348525412
+        },
+        "electric_fisher": {
+          "min": -5.551115123125783e-16,
+          "mean": -2.3201926491189795e-17,
+          "max": 2.220446049250313e-16
+        },
+        "conditional_rate_variance": {
+          "min": -6.661338147750939e-16,
+          "mean": -7.054542135639015e-17,
+          "max": 6.661338147750939e-16
+        },
+        "recoverable_phase_squared_gain": {
+          "min": -2.220446049250313e-16,
+          "mean": -8.0953762212251e-18,
+          "max": 2.220446049250313e-16
+        },
+        "return_infidelity": {
+          "min": -8.881784197001252e-16,
+          "mean": 0.0,
+          "max": 1.5543122344752192e-15
+        },
+        "fidelity": {
+          "min": 0.9999999999999982,
+          "mean": 1.0000000000000002,
+          "max": 1.0000000000000009
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.34310501681573913,
+          "mean": 0.5494709877442755,
+          "max": 0.9949044348525411
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.34310501681573913,
+          "mean": 0.5494709877442755,
+          "max": 0.9949044348525412
+        },
+        "position_only_clock": {
+          "min": 0.34310501681573913,
+          "mean": 0.5494709877442755,
+          "max": 0.9949044348525412
+        }
+      },
+      "fixed_calibration_worst_gain": -2.220446049250313e-16,
+      "fixed_calibration_mean_gain": -2.544261098099317e-17,
+      "universal_pair_recovery_upper": 0.9999999999999999,
+      "max_identity_residual": 1.7763568394002505e-15
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "electric_kick": 0.02,
+      "dimension": 24,
+      "eigenstates": 24,
+      "minimum_quasiphase_gap": 0.05973312135281597,
+      "worst_defect": {
+        "z": 0.7861674293634165,
+        "ideal": 0.6180135702459271,
+        "clock_before": 0.61559741854304,
+        "aligned": 0.616752709544592,
+        "global_phase_qfi": 0.3819407730081174,
+        "local_clock_qfi": 0.37896018171685436,
+        "gauge_complementary_qfi": 0.0029805912912624546,
+        "defect": 0.002980591291262713,
+        "electric_fisher": 0.0005730350179137256,
+        "conditional_rate_variance": 0.0009838332596077692,
+        "recoverable_phase_squared_gain": 0.0014237230137412182,
+        "information_identity_residual": 3.3306690738754696e-16,
+        "clock_after": 0.616752709544592,
+        "directional_current": 0.7861674293634162,
+        "quasiphase_residual": 0.0037970583580246306,
+        "quasiphase_lower_bound": 1.703869997050792e-05,
+        "return_infidelity": 0.0037934539449815396,
+        "fidelity": 0.9952322991600898,
+        "same_outgoing_field_clock": 0.6156980447684081,
+        "both_adjacent_field_clock": 0.6161323212046041,
+        "position_only_clock": 0.6155985401511348,
+        "quasiphase": -2.577119339637678
+      },
+      "summary": {
+        "defect": {
+          "min": 4.026508726634459e-06,
+          "mean": 0.0011681004868405083,
+          "max": 0.002980591291262713
+        },
+        "clock_before": {
+          "min": 0.34313750212390826,
+          "mean": 0.549420475051052,
+          "max": 0.993669924958174
+        },
+        "aligned": {
+          "min": 0.343143279313839,
+          "mean": 0.5499179990234014,
+          "max": 0.9949168206727773
+        },
+        "clock_after": {
+          "min": 0.343143279313839,
+          "mean": 0.5499179990234013,
+          "max": 0.9949168206727775
+        },
+        "electric_fisher": {
+          "min": 7.263811330204817e-09,
+          "mean": 0.0001488660703696092,
+          "max": 0.0005730350179137256
+        },
+        "conditional_rate_variance": {
+          "min": 5.447049512830038e-08,
+          "mean": 0.00026639918797245407,
+          "max": 0.0009838332596077692
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 3.964774420175954e-06,
+          "mean": 0.0007528352284985872,
+          "max": 0.0025790963205717388
+        },
+        "return_infidelity": {
+          "min": 3.3665175602437536e-05,
+          "mean": 0.0014263226507545135,
+          "max": 0.0037934539449815396
+        },
+        "fidelity": {
+          "min": 0.9904018689190778,
+          "mean": 0.9971528538171439,
+          "max": 0.9999442839663133
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.343140369802638,
+          "mean": 0.5496422943799927,
+          "max": 0.9946186820259197
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3431413360681599,
+          "mean": 0.5497783985786296,
+          "max": 0.9948217980396303
+        },
+        "position_only_clock": {
+          "min": 0.3431375021379418,
+          "mean": 0.5494209701829037,
+          "max": 0.9936699932313446
+        }
+      },
+      "fixed_calibration_worst_gain": -0.0026906692673202004,
+      "fixed_calibration_mean_gain": -0.001062221912833378,
+      "universal_pair_recovery_upper": 0.9984602095535553,
+      "max_identity_residual": 3.1387298681296168e-15
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "electric_kick": 0.1,
+      "dimension": 24,
+      "eigenstates": 24,
+      "minimum_quasiphase_gap": 0.05871608042689878,
+      "worst_defect": {
+        "z": 0.7074683570001111,
+        "ideal": 0.7067450203882326,
+        "clock_before": 0.6128694986530212,
+        "aligned": 0.6671778179322025,
+        "global_phase_qfi": 0.49948852384356335,
+        "local_clock_qfi": 0.37560902237920557,
+        "gauge_complementary_qfi": 0.1238795014643576,
+        "defect": 0.12387950146435778,
+        "electric_fisher": 0.017792877314113276,
+        "conditional_rate_variance": 0.03656940578867468,
+        "recoverable_phase_squared_gain": 0.06951721836156965,
+        "information_identity_residual": 5.551115123125783e-16,
+        "clock_after": 0.6671778179322025,
+        "directional_current": 0.7074683570001108,
+        "quasiphase_residual": 0.17070231077368328,
+        "quasiphase_lower_bound": 0.0006312309744095278,
+        "return_infidelity": 0.16341749104781533,
+        "fidelity": 0.8460192097795909,
+        "same_outgoing_field_clock": 0.6216865968040965,
+        "both_adjacent_field_clock": 0.6340911772531213,
+        "position_only_clock": 0.6145565966447335,
+        "quasiphase": -2.684286913218512
+      },
+      "summary": {
+        "defect": {
+          "min": 0.00010055621802579351,
+          "mean": 0.03104342984098893,
+          "max": 0.12387950146435778
+        },
+        "clock_before": {
+          "min": 0.3439188824576789,
+          "mean": 0.5482020802387235,
+          "max": 0.9685112631602841
+        },
+        "aligned": {
+          "min": 0.34406216339724655,
+          "mean": 0.5621175490413167,
+          "max": 0.9951964373039652
+        },
+        "clock_after": {
+          "min": 0.3440621633972465,
+          "mean": 0.5621175490413167,
+          "max": 0.9951964373039651
+        },
+        "electric_fisher": {
+          "min": 2.329821452429215e-07,
+          "mean": 0.0035932085729848636,
+          "max": 0.017792877314113276
+        },
+        "conditional_rate_variance": {
+          "min": 1.7486652259257607e-06,
+          "mean": 0.006869663321046452,
+          "max": 0.03656940578867468
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 9.579890780125888e-05,
+          "mean": 0.020580557946957696,
+          "max": 0.06951721836156988
+        },
+        "return_infidelity": {
+          "min": 0.0008018225660292311,
+          "mean": 0.04097713229770721,
+          "max": 0.16341749104781533
+        },
+        "fidelity": {
+          "min": 0.7914488402532601,
+          "mean": 0.9344756454738555,
+          "max": 0.9986253307455653
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.34399083901483896,
+          "mean": 0.5541982236044392,
+          "max": 0.9890019179758687
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3440148875784095,
+          "mean": 0.5574286952050392,
+          "max": 0.9932222092216576
+        },
+        "position_only_clock": {
+          "min": 0.343918882480352,
+          "mean": 0.5485894333442723,
+          "max": 0.9685256550443302
+        }
+      },
+      "fixed_calibration_worst_gain": -0.12891076910644633,
+      "fixed_calibration_mean_gain": -0.048568134328566194,
+      "universal_pair_recovery_upper": 0.9310939094954589,
+      "max_identity_residual": 4.229385331904434e-15
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "electric_kick": 0.4,
+      "dimension": 24,
+      "eigenstates": 24,
+      "minimum_quasiphase_gap": 0.06935449971202738,
+      "worst_defect": {
+        "z": 0.21393272162799754,
+        "ideal": 0.9768483969464442,
+        "clock_before": 0.48815040260660186,
+        "aligned": 0.9661677130845638,
+        "global_phase_qfi": 0.9542327906168379,
+        "local_clock_qfi": 0.23829081556498752,
+        "gauge_complementary_qfi": 0.7159419750518502,
+        "defect": 0.7159419750518503,
+        "electric_fisher": 0.017855015194588847,
+        "conditional_rate_variance": 0.0028977256151928588,
+        "recoverable_phase_squared_gain": 0.6951892342420687,
+        "information_identity_residual": 4.440892098500626e-16,
+        "clock_after": 0.9661677130845635,
+        "directional_current": 0.2139327216279975,
+        "quasiphase_residual": 1.1692584411420304,
+        "quasiphase_lower_bound": 0.017329008898528137,
+        "return_infidelity": 0.8271920740579619,
+        "fidelity": 0.34218524862324773,
+        "same_outgoing_field_clock": 0.6182832888574559,
+        "both_adjacent_field_clock": 0.6966859346001515,
+        "position_only_clock": 0.6542389400894305,
+        "quasiphase": -3.1371645345191297
+      },
+      "summary": {
+        "defect": {
+          "min": 0.010239978728924043,
+          "mean": 0.28263058632535304,
+          "max": 0.7159419750518503
+        },
+        "clock_before": {
+          "min": 0.35664430969214433,
+          "mean": 0.5274111269832933,
+          "max": 0.7968997318126552
+        },
+        "aligned": {
+          "min": 0.3650072439650769,
+          "mean": 0.6989986607538953,
+          "max": 0.9952887377528693
+        },
+        "clock_after": {
+          "min": 0.3650072439650768,
+          "mean": 0.6989986607538953,
+          "max": 0.9952887377528693
+        },
+        "electric_fisher": {
+          "min": 0.000311036766286632,
+          "mean": 0.010515128424076037,
+          "max": 0.03262960814600331
+        },
+        "conditional_rate_variance": {
+          "min": 0.00024161539495393125,
+          "mean": 0.014491304873603889,
+          "max": 0.03775917452429914
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.006035124511195006,
+          "mean": 0.2576241530276732,
+          "max": 0.6951892342420687
+        },
+        "return_infidelity": {
+          "min": 0.05121477374714212,
+          "mean": 0.41159630296858324,
+          "max": 0.8271920740579626
+        },
+        "fidelity": {
+          "min": 0.33429891232541104,
+          "mean": 0.6123701684019358,
+          "max": 0.9644279830891249
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3579966775341778,
+          "mean": 0.5761408302558814,
+          "max": 0.9455920261078976
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3603309854873192,
+          "mean": 0.6186765361573973,
+          "max": 0.9782731626602962
+        },
+        "position_only_clock": {
+          "min": 0.35664501811907856,
+          "mean": 0.56631917775125,
+          "max": 0.7970541327629295
+        }
+      },
+      "fixed_calibration_worst_gain": -0.653016535972855,
+      "fixed_calibration_mean_gain": -0.3411929392340792,
+      "universal_pair_recovery_upper": 0.8012169236709155,
+      "max_identity_residual": 4.441355909522109e-15
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "electric_kick": 1.0,
+      "dimension": 24,
+      "eigenstates": 24,
+      "minimum_quasiphase_gap": 0.08470850363753787,
+      "worst_defect": {
+        "z": -0.11088333640785618,
+        "ideal": 0.9938334295580231,
+        "clock_before": 0.08326793253970334,
+        "aligned": 0.991660820329566,
+        "global_phase_qfi": 0.987704885707062,
+        "local_clock_qfi": 0.006933548589436595,
+        "gauge_complementary_qfi": 0.9807713371176259,
+        "defect": 0.9807713371176254,
+        "electric_fisher": 0.004229440368395522,
+        "conditional_rate_variance": 8.4262761958942e-05,
+        "recoverable_phase_squared_gain": 0.9764576339872713,
+        "information_identity_residual": 6.661338147750939e-16,
+        "clock_after": 0.9916608203295662,
+        "directional_current": -0.11088333640785653,
+        "quasiphase_residual": 1.9224097476816955,
+        "quasiphase_lower_bound": 0.0715484038360988,
+        "return_infidelity": 0.9972930737726589,
+        "fidelity": 0.22876448964147889,
+        "same_outgoing_field_clock": 0.4747055270008561,
+        "both_adjacent_field_clock": 0.7103037159440506,
+        "position_only_clock": 0.5029574040134587,
+        "quasiphase": -1.7147952598819605
+      },
+      "summary": {
+        "defect": {
+          "min": 0.30797178047204427,
+          "mean": 0.7027610734259083,
+          "max": 0.9807713371176254
+        },
+        "clock_before": {
+          "min": 0.08326793253970334,
+          "mean": 0.3999149465302809,
+          "max": 0.629036623562232
+        },
+        "aligned": {
+          "min": 0.8157859204483511,
+          "mean": 0.9282564249361224,
+          "max": 0.991660820329566
+        },
+        "clock_after": {
+          "min": 0.8157859204483515,
+          "mean": 0.9282564249361224,
+          "max": 0.9916608203295662
+        },
+        "electric_fisher": {
+          "min": 0.004229440368395419,
+          "mean": 0.014246736771632235,
+          "max": 0.030749527173593888
+        },
+        "conditional_rate_variance": {
+          "min": 8.4262761958942e-05,
+          "mean": 0.0067655877036247826,
+          "max": 0.03722885492775352
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.26981959421919205,
+          "mean": 0.6817487489506515,
+          "max": 0.9764576339872713
+        },
+        "return_infidelity": {
+          "min": 0.4805876268183752,
+          "mean": 0.8275528822104817,
+          "max": 0.9997615414573959
+        },
+        "fidelity": {
+          "min": 0.19497356274327082,
+          "mean": 0.32066771334438054,
+          "max": 0.6886805508140416
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.336191774906079,
+          "mean": 0.5360869984784455,
+          "max": 0.7886322019078382
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.4583446302481591,
+          "mean": 0.6718884148278778,
+          "max": 0.9185666262751335
+        },
+        "position_only_clock": {
+          "min": 0.38481481837775466,
+          "mean": 0.5601759810806108,
+          "max": 0.7504603222129087
+        }
+      },
+      "fixed_calibration_worst_gain": -0.4844970055896756,
+      "fixed_calibration_mean_gain": -0.1254327781375449,
+      "universal_pair_recovery_upper": 0.7349648307865966,
+      "max_identity_residual": 2.9996574304705472e-15
+    },
+    {
+      "L": 3,
+      "q": 5,
+      "electric_kick": 0.0,
+      "dimension": 30,
+      "eigenstates": 30,
+      "minimum_quasiphase_gap": 0.03651377550238763,
+      "worst_defect": {
+        "z": 0.4254074283805742,
+        "ideal": 0.9050019446822347,
+        "clock_before": 0.9050019446822353,
+        "aligned": 0.9050019446822353,
+        "global_phase_qfi": 0.8190285198786266,
+        "local_clock_qfi": 0.8190285198786282,
+        "gauge_complementary_qfi": 4.238511329570522e-28,
+        "defect": -1.1102230246251565e-15,
+        "electric_fisher": -8.326672684688674e-17,
+        "conditional_rate_variance": -6.661338147750939e-16,
+        "recoverable_phase_squared_gain": 0.0,
+        "information_identity_residual": 1.1102230246255804e-15,
+        "clock_after": 0.9050019446822353,
+        "directional_current": 0.4254074283805741,
+        "quasiphase_residual": 3.1712885324167467e-28,
+        "quasiphase_lower_bound": -1.1841690307779045e-18,
+        "return_infidelity": -8.881784197001252e-16,
+        "fidelity": 1.0000000000000009,
+        "same_outgoing_field_clock": 0.9050019446822353,
+        "both_adjacent_field_clock": 0.9050019446822353,
+        "position_only_clock": 0.9050019446822353,
+        "quasiphase": -2.7529941442578947
+      },
+      "summary": {
+        "defect": {
+          "min": -1.27675647831893e-15,
+          "mean": -4.380755018000097e-16,
+          "max": 3.885780586188048e-16
+        },
+        "clock_before": {
+          "min": 0.34359266520456194,
+          "mean": 0.54621083739759,
+          "max": 0.994904434852541
+        },
+        "aligned": {
+          "min": 0.34359266520456194,
+          "mean": 0.54621083739759,
+          "max": 0.9949044348525411
+        },
+        "clock_after": {
+          "min": 0.34359266520456194,
+          "mean": 0.54621083739759,
+          "max": 0.994904434852541
+        },
+        "electric_fisher": {
+          "min": -5.551115123125783e-16,
+          "mean": -1.7034984534092246e-16,
+          "max": 2.220446049250313e-16
+        },
+        "conditional_rate_variance": {
+          "min": -6.661338147750939e-16,
+          "mean": -1.0593378026631703e-16,
+          "max": 2.220446049250313e-16
+        },
+        "recoverable_phase_squared_gain": {
+          "min": -1.6653345369377348e-16,
+          "mean": 3.793262000802618e-17,
+          "max": 3.3306690738754696e-16
+        },
+        "return_infidelity": {
+          "min": -8.881784197001252e-16,
+          "mean": -1.4802973661668753e-16,
+          "max": 4.440892098500626e-16
+        },
+        "fidelity": {
+          "min": 0.9999999999999996,
+          "mean": 1.0000000000000002,
+          "max": 1.0000000000000013
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3435926652045619,
+          "mean": 0.54621083739759,
+          "max": 0.9949044348525412
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3435926652045619,
+          "mean": 0.54621083739759,
+          "max": 0.9949044348525411
+        },
+        "position_only_clock": {
+          "min": 0.3435926652045619,
+          "mean": 0.5462108373975899,
+          "max": 0.9949044348525412
+        }
+      },
+      "fixed_calibration_worst_gain": -1.1102230246251565e-16,
+      "fixed_calibration_mean_gain": -7.401486830834377e-18,
+      "universal_pair_recovery_upper": 0.9999999999999999,
+      "max_identity_residual": 2.6702570093349e-15
+    },
+    {
+      "L": 3,
+      "q": 5,
+      "electric_kick": 0.02,
+      "dimension": 30,
+      "eigenstates": 30,
+      "minimum_quasiphase_gap": 0.05419376888174644,
+      "worst_defect": {
+        "z": 0.2126743723764981,
+        "ideal": 0.977123130078427,
+        "clock_before": 0.8685806280762999,
+        "aligned": 0.953512559059915,
+        "global_phase_qfi": 0.9547696113342625,
+        "local_clock_qfi": 0.7544323074694186,
+        "gauge_complementary_qfi": 0.20033730386484416,
+        "defect": 0.20033730386484294,
+        "electric_fisher": 0.0326516485682063,
+        "conditional_rate_variance": 0.012931762481068532,
+        "recoverable_phase_squared_gain": 0.1547538928155684,
+        "information_identity_residual": 1.2212453270876722e-15,
+        "clock_after": 0.9535125590599149,
+        "directional_current": 0.2126743723764979,
+        "quasiphase_residual": 0.18925885322116848,
+        "quasiphase_lower_bound": 0.0021122630885455156,
+        "return_infidelity": 0.18030412484051994,
+        "fidelity": 0.5114314503754566,
+        "same_outgoing_field_clock": 0.945341842071826,
+        "both_adjacent_field_clock": 0.9518072102086049,
+        "position_only_clock": 0.868582987474782,
+        "quasiphase": -2.8303337582687393
+      },
+      "summary": {
+        "defect": {
+          "min": 2.4802556607875226e-05,
+          "mean": 0.029794382284711728,
+          "max": 0.20033730386484294
+        },
+        "clock_before": {
+          "min": 0.3439371913425493,
+          "mean": 0.5457358208133158,
+          "max": 0.9752724794771206
+        },
+        "aligned": {
+          "min": 0.3439714824043688,
+          "mean": 0.5575855708763879,
+          "max": 0.9953430719651324
+        },
+        "clock_after": {
+          "min": 0.343971482404369,
+          "mean": 0.5575855708763878,
+          "max": 0.9953430719651319
+        },
+        "electric_fisher": {
+          "min": 1.4385398250382764e-07,
+          "mean": 0.005110615714060435,
+          "max": 0.0326516485682063
+        },
+        "conditional_rate_variance": {
+          "min": 1.069583767887572e-06,
+          "mean": 0.0037102833186934236,
+          "max": 0.026166682445639466
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 2.3201197031391674e-05,
+          "mean": 0.020973483251958084,
+          "max": 0.1547538928155684
+        },
+        "return_infidelity": {
+          "min": 0.0001937482402909474,
+          "mean": 0.032620181997460224,
+          "max": 0.24832632995389836
+        },
+        "fidelity": {
+          "min": 0.49625663802347,
+          "mean": 0.9181267849612013,
+          "max": 0.9994478612411345
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3439564382944118,
+          "mean": 0.5554322488215242,
+          "max": 0.9931103900355287
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.343960137254141,
+          "mean": 0.5566417701835401,
+          "max": 0.994801336173823
+        },
+        "position_only_clock": {
+          "min": 0.3439371977329453,
+          "mean": 0.5457388392903835,
+          "max": 0.9752728996969378
+        }
+      },
+      "fixed_calibration_worst_gain": -0.2824029116869614,
+      "fixed_calibration_mean_gain": -0.08253062306748325,
+      "universal_pair_recovery_upper": 0.9271748670200479,
+      "max_identity_residual": 1.1123893155135925e-14
+    },
+    {
+      "L": 3,
+      "q": 5,
+      "electric_kick": 0.1,
+      "dimension": 30,
+      "eigenstates": 30,
+      "minimum_quasiphase_gap": 0.061992893377056324,
+      "worst_defect": {
+        "z": -0.16749721779795945,
+        "ideal": 0.9858725485730612,
+        "clock_before": 0.6037175058485059,
+        "aligned": 0.9734459059657508,
+        "global_phase_qfi": 0.9719446820299429,
+        "local_clock_qfi": 0.36447482686794086,
+        "gauge_complementary_qfi": 0.6074698551620021,
+        "defect": 0.6074698551620021,
+        "electric_fisher": 0.019741918708010092,
+        "conditional_rate_variance": 0.004605831480451905,
+        "recoverable_phase_squared_gain": 0.5831221049735404,
+        "information_identity_residual": 1.3322676295501878e-15,
+        "clock_after": 0.9734459059657512,
+        "directional_current": -0.1674972177979598,
+        "quasiphase_residual": 1.03165793000538,
+        "quasiphase_lower_bound": 0.01186537886294624,
+        "return_infidelity": 0.7648649881443089,
+        "fidelity": 0.3771652320940129,
+        "same_outgoing_field_clock": 0.8044124842584262,
+        "both_adjacent_field_clock": 0.9275298911660517,
+        "position_only_clock": 0.6038734809379156,
+        "quasiphase": -0.7733126043606985
+      },
+      "summary": {
+        "defect": {
+          "min": 0.0037257172189612553,
+          "mean": 0.1916044748020442,
+          "max": 0.6074698551620021
+        },
+        "clock_before": {
+          "min": 0.352507496468785,
+          "mean": 0.5330920009835861,
+          "max": 0.8074934786857375
+        },
+        "aligned": {
+          "min": 0.3563155700845665,
+          "mean": 0.6426677535352708,
+          "max": 0.996980330444429
+        },
+        "clock_after": {
+          "min": 0.35631557008456655,
+          "mean": 0.642667753535271,
+          "max": 0.9969803304444294
+        },
+        "electric_fisher": {
+          "min": 0.0001874555823809798,
+          "mean": 0.007395095043964327,
+          "max": 0.03427611481935572
+        },
+        "conditional_rate_variance": {
+          "min": 8.618604256116491e-05,
+          "mean": 0.007691719120374185,
+          "max": 0.04158287674338118
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.0009862613119171748,
+          "mean": 0.17651766063770583,
+          "max": 0.5831221049735404
+        },
+        "return_infidelity": {
+          "min": 0.006664130227233334,
+          "mean": 0.23947222498837917,
+          "max": 0.7648649881443089
+        },
+        "fidelity": {
+          "min": 0.30947474177584117,
+          "mean": 0.7325680649950914,
+          "max": 0.9854299075660629
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.35341082117071576,
+          "mean": 0.586374733620553,
+          "max": 0.9696882150498429
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3540916523417546,
+          "mean": 0.6218526426134664,
+          "max": 0.9900358287150623
+        },
+        "position_only_clock": {
+          "min": 0.3527861926881831,
+          "mean": 0.5350999094419934,
+          "max": 0.8075419025615197
+        }
+      },
+      "fixed_calibration_worst_gain": -0.6459080944726193,
+      "fixed_calibration_mean_gain": -0.3566600501370464,
+      "universal_pair_recovery_upper": 0.7892827103927349,
+      "max_identity_residual": 1.287975535396922e-14
+    },
+    {
+      "L": 3,
+      "q": 5,
+      "electric_kick": 0.4,
+      "dimension": 30,
+      "eigenstates": 30,
+      "minimum_quasiphase_gap": 0.05321423967914924,
+      "worst_defect": {
+        "z": 0.1233480952783251,
+        "ideal": 0.9923634653649888,
+        "clock_before": 0.16742006135095136,
+        "aligned": 0.9894910644804427,
+        "global_phase_qfi": 0.9847852473912092,
+        "local_clock_qfi": 0.028029476942756284,
+        "gauge_complementary_qfi": 0.9567557704484524,
+        "defect": 0.9567557704484528,
+        "electric_fisher": 0.0055204217099817324,
+        "conditional_rate_variance": 0.00017225899458839233,
+        "recoverable_phase_squared_gain": 0.9510630897438832,
+        "information_identity_residual": 8.881784197001252e-16,
+        "clock_after": 0.9894910644804427,
+        "directional_current": 0.12334809527832552,
+        "quasiphase_residual": 1.8387914239164111,
+        "quasiphase_lower_bound": 0.04197524857809002,
+        "return_infidelity": 0.992875788782644,
+        "fidelity": 0.19721715441118262,
+        "same_outgoing_field_clock": 0.537926443986167,
+        "both_adjacent_field_clock": 0.8063611306210278,
+        "position_only_clock": 0.527915899000672,
+        "quasiphase": -0.48004031597522057
+      },
+      "summary": {
+        "defect": {
+          "min": 0.15958404186013386,
+          "mean": 0.7230633537391833,
+          "max": 0.9567557704484528
+        },
+        "clock_before": {
+          "min": 0.0397046738907707,
+          "mean": 0.3730282974081828,
+          "max": 0.663165454811096
+        },
+        "aligned": {
+          "min": 0.6918530254418762,
+          "mean": 0.9202249542182617,
+          "max": 0.9894910644804427
+        },
+        "clock_after": {
+          "min": 0.6918530254418765,
+          "mean": 0.9202249542182617,
+          "max": 0.9894910644804427
+        },
+        "electric_fisher": {
+          "min": 0.004577645156211924,
+          "mean": 0.02529692762381232,
+          "max": 0.08973200978881513
+        },
+        "conditional_rate_variance": {
+          "min": 0.00017225899458839233,
+          "mean": 0.012451552305386583,
+          "max": 0.056286218533031396
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.12395801225379965,
+          "mean": 0.6853148738099845,
+          "max": 0.9510630897438832
+        },
+        "return_infidelity": {
+          "min": 0.4809215684794137,
+          "mean": 0.84586365207105,
+          "max": 0.9986072490261693
+        },
+        "fidelity": {
+          "min": 0.14533304450728482,
+          "mean": 0.2902393148523318,
+          "max": 0.6772735209634267
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.45794136557817877,
+          "mean": 0.5935497306673909,
+          "max": 0.7649938598402484
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.5960577398006722,
+          "mean": 0.7502902083937866,
+          "max": 0.8527557433423183
+        },
+        "position_only_clock": {
+          "min": 0.10769245330722152,
+          "mean": 0.5059421099819061,
+          "max": 0.7285591733433967
+        }
+      },
+      "fixed_calibration_worst_gain": -0.517381997726253,
+      "fixed_calibration_mean_gain": -0.1505586319349088,
+      "universal_pair_recovery_upper": 0.7284184919839938,
+      "max_identity_residual": 8.95090418262362e-15
+    },
+    {
+      "L": 3,
+      "q": 5,
+      "electric_kick": 1.0,
+      "dimension": 30,
+      "eigenstates": 30,
+      "minimum_quasiphase_gap": 0.048499679273070265,
+      "worst_defect": {
+        "z": -0.1879739834703888,
+        "ideal": 0.9821740077696386,
+        "clock_before": 0.02250003226699923,
+        "aligned": 0.9792511679419281,
+        "global_phase_qfi": 0.9646657815382741,
+        "local_clock_qfi": 0.0005062514520160056,
+        "gauge_complementary_qfi": 0.964159530086258,
+        "defect": 0.9641595300862581,
+        "electric_fisher": 0.005437795286849963,
+        "conditional_rate_variance": 0.0002951363357941439,
+        "recoverable_phase_squared_gain": 0.9584265984636143,
+        "information_identity_residual": 1.4432899320127035e-15,
+        "clock_after": 0.9792511679419285,
+        "directional_current": -0.18797398347038874,
+        "quasiphase_residual": 1.945903766172048,
+        "quasiphase_lower_bound": 0.02479614044947922,
+        "return_infidelity": 0.9992683993714079,
+        "fidelity": 0.2720149690700442,
+        "same_outgoing_field_clock": 0.7138174311834102,
+        "both_adjacent_field_clock": 0.8798249853169849,
+        "position_only_clock": 0.1220892502671647,
+        "quasiphase": 0.09407532508526419
+      },
+      "summary": {
+        "defect": {
+          "min": 0.4361530005981637,
+          "mean": 0.7509356466323608,
+          "max": 0.9641595300862581
+        },
+        "clock_before": {
+          "min": 0.02250003226699923,
+          "mean": 0.27662575961740593,
+          "max": 0.5139368273875019
+        },
+        "aligned": {
+          "min": 0.6929680693981664,
+          "mean": 0.894247380184224,
+          "max": 0.98958516568379
+        },
+        "clock_after": {
+          "min": 0.6929680693981665,
+          "mean": 0.8942473801842239,
+          "max": 0.9895851656837898
+        },
+        "electric_fisher": {
+          "min": 0.003963856222032873,
+          "mean": 0.024896334308742496,
+          "max": 0.08692638840723796
+        },
+        "conditional_rate_variance": {
+          "min": 0.00014554929826582352,
+          "mean": 0.014051098946825826,
+          "max": 0.05655157324127613
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.3595083841215094,
+          "mean": 0.7119882133767927,
+          "max": 0.9584265984636143
+        },
+        "return_infidelity": {
+          "min": 0.7087200399460816,
+          "mean": 0.9045260195338104,
+          "max": 0.9992683993714079
+        },
+        "fidelity": {
+          "min": 0.14947077536138478,
+          "mean": 0.25715994750557886,
+          "max": 0.43691848303696074
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.309006695385892,
+          "mean": 0.5544196338259455,
+          "max": 0.7138174311834102
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.38434580110925165,
+          "mean": 0.723727001092849,
+          "max": 0.950815781348628
+        },
+        "position_only_clock": {
+          "min": 0.1220892502671647,
+          "mean": 0.4070804304752461,
+          "max": 0.7595385641962438
+        }
+      },
+      "fixed_calibration_worst_gain": -0.3721826818564111,
+      "fixed_calibration_mean_gain": 0.036871931370152884,
+      "universal_pair_recovery_upper": 0.726792436426993,
+      "max_identity_residual": 5.329359630937609e-15
+    },
+    {
+      "L": 5,
+      "q": 5,
+      "electric_kick": 0.0,
+      "dimension": 50,
+      "eigenstates": 50,
+      "minimum_quasiphase_gap": 0.023928815135799864,
+      "worst_defect": {
+        "z": 0.23574040279745037,
+        "ideal": 0.9718160641237085,
+        "clock_before": 0.9718160641237088,
+        "aligned": 0.9718160641237088,
+        "global_phase_qfi": 0.9444264624888958,
+        "local_clock_qfi": 0.944426462488895,
+        "gauge_complementary_qfi": 1.4085658729215451e-29,
+        "defect": -6.661338147750939e-16,
+        "electric_fisher": 0.0,
+        "conditional_rate_variance": -4.440892098500626e-16,
+        "recoverable_phase_squared_gain": 0.0,
+        "information_identity_residual": 1.5543122344752192e-15,
+        "clock_after": 0.9718160641237087,
+        "directional_current": 0.23574040279745012,
+        "quasiphase_residual": 1.1183974680898532e-29,
+        "quasiphase_lower_bound": -2.542802385555811e-19,
+        "return_infidelity": 0.0,
+        "fidelity": 1.0000000000000004,
+        "same_outgoing_field_clock": 0.9718160641237088,
+        "both_adjacent_field_clock": 0.9718160641237088,
+        "position_only_clock": 0.9718160641237088,
+        "quasiphase": -2.780985616961323
+      },
+      "summary": {
+        "defect": {
+          "min": -1.1102230246251565e-15,
+          "mean": -2.4369395390522184e-16,
+          "max": 7.216449660063518e-16
+        },
+        "clock_before": {
+          "min": 0.34299878316595284,
+          "mean": 0.5462091842583497,
+          "max": 0.9949044348525412
+        },
+        "aligned": {
+          "min": 0.34299878316595284,
+          "mean": 0.5462091842583497,
+          "max": 0.9949044348525411
+        },
+        "clock_after": {
+          "min": 0.34299878316595284,
+          "mean": 0.5462091842583499,
+          "max": 0.9949044348525411
+        },
+        "electric_fisher": {
+          "min": -3.3306690738754696e-16,
+          "mean": -7.504413757075667e-17,
+          "max": 3.3306690738754696e-16
+        },
+        "conditional_rate_variance": {
+          "min": -4.440892098500626e-16,
+          "mean": -3.3861802251067274e-17,
+          "max": 2.220446049250313e-16
+        },
+        "recoverable_phase_squared_gain": {
+          "min": -3.3306690738754696e-16,
+          "mean": -2.7200464103316335e-17,
+          "max": 1.6653345369377348e-16
+        },
+        "return_infidelity": {
+          "min": -8.881784197001252e-16,
+          "mean": -5.329070518200751e-17,
+          "max": 8.881784197001252e-16
+        },
+        "fidelity": {
+          "min": 0.9999999999999991,
+          "mean": 1.0000000000000002,
+          "max": 1.0000000000000018
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.34299878316595284,
+          "mean": 0.5462091842583497,
+          "max": 0.9949044348525412
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3429987831659528,
+          "mean": 0.5462091842583497,
+          "max": 0.994904434852541
+        },
+        "position_only_clock": {
+          "min": 0.3429987831659529,
+          "mean": 0.5462091842583497,
+          "max": 0.9949044348525411
+        }
+      },
+      "fixed_calibration_worst_gain": -1.1102230246251565e-16,
+      "fixed_calibration_mean_gain": 1.1102230246251566e-17,
+      "universal_pair_recovery_upper": 0.9999999999999999,
+      "max_identity_residual": 5.346970449393586e-15
+    },
+    {
+      "L": 5,
+      "q": 5,
+      "electric_kick": 0.02,
+      "dimension": 50,
+      "eigenstates": 50,
+      "minimum_quasiphase_gap": 0.0490059154401175,
+      "worst_defect": {
+        "z": -0.20011941946848114,
+        "ideal": 0.979771513135383,
+        "clock_before": 0.8320823622412903,
+        "aligned": 0.9662097748852677,
+        "global_phase_qfi": 0.959952217951598,
+        "local_clock_qfi": 0.6923610575530448,
+        "gauge_complementary_qfi": 0.2675911603985535,
+        "defect": 0.26759116039855224,
+        "electric_fisher": 0.022034309534081323,
+        "conditional_rate_variance": 0.004356579333677724,
+        "recoverable_phase_squared_gain": 0.24120027153079393,
+        "information_identity_residual": 1.27675647831893e-15,
+        "clock_after": 0.9662097748852673,
+        "directional_current": -0.20011941946848102,
+        "quasiphase_residual": 0.41271216555689666,
+        "quasiphase_lower_bound": 0.002184186643095223,
+        "return_infidelity": 0.3671416221818168,
+        "fidelity": 0.3724353873929202,
+        "same_outgoing_field_clock": 0.8964555675169811,
+        "both_adjacent_field_clock": 0.9285059360688842,
+        "position_only_clock": 0.8320833506924303,
+        "quasiphase": -0.5057521596734119
+      },
+      "summary": {
+        "defect": {
+          "min": 3.222711631158115e-05,
+          "mean": 0.041864449474827446,
+          "max": 0.26759116039855224
+        },
+        "clock_before": {
+          "min": 0.34392888846105896,
+          "mean": 0.5455673283496819,
+          "max": 0.9356388035292001
+        },
+        "aligned": {
+          "min": 0.3439648945492859,
+          "mean": 0.5641481667374788,
+          "max": 0.9987611277394653
+        },
+        "clock_after": {
+          "min": 0.34396489454928597,
+          "mean": 0.5641481667374788,
+          "max": 0.9987611277394647
+        },
+        "electric_fisher": {
+          "min": 8.459277149874822e-07,
+          "mean": 0.004597993155152112,
+          "max": 0.03979957090282202
+        },
+        "conditional_rate_variance": {
+          "min": 6.219411282190612e-06,
+          "mean": 0.0034760403386213208,
+          "max": 0.02883304663165598
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 2.080079433473825e-05,
+          "mean": 0.03379041598105409,
+          "max": 0.24120027153079393
+        },
+        "return_infidelity": {
+          "min": 0.0001720523612459557,
+          "mean": 0.04316462846656158,
+          "max": 0.3671416221818168
+        },
+        "fidelity": {
+          "min": 0.2966233349220898,
+          "mean": 0.8883966349334698,
+          "max": 0.9986013141550176
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3439469088657667,
+          "mean": 0.5547413678770376,
+          "max": 0.9894763914285407
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3439497692808508,
+          "mean": 0.5578044555841536,
+          "max": 0.994047107682714
+        },
+        "position_only_clock": {
+          "min": 0.3439289268120033,
+          "mean": 0.5456122172164934,
+          "max": 0.9356559249752349
+        }
+      },
+      "fixed_calibration_worst_gain": -0.5658942765647128,
+      "fixed_calibration_mean_gain": -0.13879025377818677,
+      "universal_pair_recovery_upper": 0.9095595734151223,
+      "max_identity_residual": 2.5757601203805274e-14
+    },
+    {
+      "L": 5,
+      "q": 5,
+      "electric_kick": 0.1,
+      "dimension": 50,
+      "eigenstates": 50,
+      "minimum_quasiphase_gap": 0.020969996457542765,
+      "worst_defect": {
+        "z": -0.08981842519618992,
+        "ideal": 0.9959581570002208,
+        "clock_before": 0.43993729883040444,
+        "aligned": 0.9887940753782343,
+        "global_phase_qfi": 0.9919326504952766,
+        "local_clock_qfi": 0.19354482690219263,
+        "gauge_complementary_qfi": 0.7983878235930835,
+        "defect": 0.798387823593084,
+        "electric_fisher": 0.01277963613735438,
+        "conditional_rate_variance": 0.0014392908548251926,
+        "recoverable_phase_squared_gain": 0.7841688966009047,
+        "information_identity_residual": 1.2212453270876722e-15,
+        "clock_after": 0.9887940753782344,
+        "directional_current": -0.08981842519618978,
+        "quasiphase_residual": 1.1190486573915523,
+        "quasiphase_lower_bound": 0.0008164612535668846,
+        "return_infidelity": 0.8059756602603669,
+        "fidelity": 0.28587207817696375,
+        "same_outgoing_field_clock": 0.9278488641014282,
+        "both_adjacent_field_clock": 0.9604257102895923,
+        "position_only_clock": 0.4399491019602301,
+        "quasiphase": 2.6035809406289316
+      },
+      "summary": {
+        "defect": {
+          "min": 0.0023229475887545925,
+          "mean": 0.32593937857731703,
+          "max": 0.798387823593084
+        },
+        "clock_before": {
+          "min": 0.36832065674978404,
+          "mean": 0.506704410684382,
+          "max": 0.6941273290228861
+        },
+        "aligned": {
+          "min": 0.36991143848567326,
+          "mean": 0.7074832589276088,
+          "max": 0.9990909169558378
+        },
+        "clock_after": {
+          "min": 0.36991143848567337,
+          "mean": 0.7074832589276088,
+          "max": 0.9990909169558377
+        },
+        "electric_fisher": {
+          "min": 0.00016398027183994746,
+          "mean": 0.008783683796505827,
+          "max": 0.03465993129790934
+        },
+        "conditional_rate_variance": {
+          "min": 4.9068426821841093e-05,
+          "mean": 0.009172329379908436,
+          "max": 0.06120551311526262
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.0008379884095448265,
+          "mean": 0.3079833654009028,
+          "max": 0.7841688966009047
+        },
+        "return_infidelity": {
+          "min": 0.0059985046348128845,
+          "mean": 0.37232178151684664,
+          "max": 0.8336456595238879
+        },
+        "fidelity": {
+          "min": 0.19278328617127038,
+          "mean": 0.585697671127559,
+          "max": 0.9608645822845946
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3688577703316409,
+          "mean": 0.5658909086600303,
+          "max": 0.9278488641014282
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3691804910189356,
+          "mean": 0.600240261177013,
+          "max": 0.9604257102895923
+        },
+        "position_only_clock": {
+          "min": 0.36856258707666434,
+          "mean": 0.536292254497766,
+          "max": 0.7966658582583153
+        }
+      },
+      "fixed_calibration_worst_gain": -0.6463986528697321,
+      "fixed_calibration_mean_gain": -0.29497872221439364,
+      "universal_pair_recovery_upper": 0.7475026456383556,
+      "max_identity_residual": 3.0682969722551874e-14
+    },
+    {
+      "L": 5,
+      "q": 5,
+      "electric_kick": 0.4,
+      "dimension": 50,
+      "eigenstates": 50,
+      "minimum_quasiphase_gap": 0.018523080342435876,
+      "worst_defect": {
+        "z": 0.1058389623820604,
+        "ideal": 0.9943832832675179,
+        "clock_before": 0.14019516341695198,
+        "aligned": 0.9899619638158461,
+        "global_phase_qfi": 0.9887981140418888,
+        "local_clock_qfi": 0.019654683845505862,
+        "gauge_complementary_qfi": 0.9691434301963835,
+        "defect": 0.9691434301963829,
+        "electric_fisher": 0.00804316134853191,
+        "conditional_rate_variance": 0.0007302628912305709,
+        "recoverable_phase_squared_gain": 0.9603700059566208,
+        "information_identity_residual": 9.992007221626409e-16,
+        "clock_after": 0.9899619638158463,
+        "directional_current": 0.10583896238206096,
+        "quasiphase_residual": 1.773598105684467,
+        "quasiphase_lower_bound": 0.0011948188157670544,
+        "return_infidelity": 0.987140159264763,
+        "fidelity": 0.14424675083945315,
+        "same_outgoing_field_clock": 0.610639310002705,
+        "both_adjacent_field_clock": 0.711866108294162,
+        "position_only_clock": 0.3935476390558694,
+        "quasiphase": -0.6280839287448484
+      },
+      "summary": {
+        "defect": {
+          "min": 0.5414363582864161,
+          "mean": 0.7828263347012598,
+          "max": 0.9691434301963829
+        },
+        "clock_before": {
+          "min": 0.06693039960722906,
+          "mean": 0.2455729901517784,
+          "max": 0.48987849327970623
+        },
+        "aligned": {
+          "min": 0.6805644681149388,
+          "mean": 0.8902230283512301,
+          "max": 0.9967689185076279
+        },
+        "clock_after": {
+          "min": 0.6805644681149384,
+          "mean": 0.8902230283512301,
+          "max": 0.9967689185076278
+        },
+        "electric_fisher": {
+          "min": 0.00345756676884236,
+          "mean": 0.034847907755884054,
+          "max": 0.08413338263050954
+        },
+        "conditional_rate_variance": {
+          "min": 9.68561445140459e-05,
+          "mean": 0.021213876255136245,
+          "max": 0.06475346054367792
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.4495683348221039,
+          "mean": 0.7267645506902398,
+          "max": 0.9603929436700978
+        },
+        "return_infidelity": {
+          "min": 0.7687460228896166,
+          "mean": 0.944078765850949,
+          "max": 0.9986912885401362
+        },
+        "fidelity": {
+          "min": 0.10179614602504733,
+          "mean": 0.19832349460125356,
+          "max": 0.5028951144518248
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3346909772470373,
+          "mean": 0.516539844610912,
+          "max": 0.8063278011458872
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.4317346719342435,
+          "mean": 0.6128836121360914,
+          "max": 0.8760068439735809
+        },
+        "position_only_clock": {
+          "min": 0.2223688249118326,
+          "mean": 0.4381206093464535,
+          "max": 0.6572819713145589
+        }
+      },
+      "fixed_calibration_worst_gain": -0.2322856966721332,
+      "fixed_calibration_mean_gain": 0.026074714380660235,
+      "universal_pair_recovery_upper": 0.7317946082372433,
+      "max_identity_residual": 2.0428782446663687e-14
+    },
+    {
+      "L": 5,
+      "q": 5,
+      "electric_kick": 1.0,
+      "dimension": 50,
+      "eigenstates": 50,
+      "minimum_quasiphase_gap": 0.027581330867215134,
+      "worst_defect": {
+        "z": 0.10839359420107045,
+        "ideal": 0.9941080568711701,
+        "clock_before": 0.05925843698507367,
+        "aligned": 0.9781839195350254,
+        "global_phase_qfi": 0.9882508287361735,
+        "local_clock_qfi": 0.003511562353913946,
+        "gauge_complementary_qfi": 0.9847392663822606,
+        "defect": 0.9847392663822596,
+        "electric_fisher": 0.02371133782816199,
+        "conditional_rate_variance": 0.0076957104711067315,
+        "recoverable_phase_squared_gain": 0.9533322180829911,
+        "information_identity_residual": 9.992007221626409e-16,
+        "clock_after": 0.9781839195350257,
+        "directional_current": 0.10839359420107021,
+        "quasiphase_residual": 2.0770579352173053,
+        "quasiphase_lower_bound": 0.0189870850012783,
+        "return_infidelity": 0.9983409840300876,
+        "fidelity": 0.15260463056622414,
+        "same_outgoing_field_clock": 0.30857153150105493,
+        "both_adjacent_field_clock": 0.5152836462930733,
+        "position_only_clock": 0.6981190046617765,
+        "quasiphase": -1.840976056445061
+      },
+      "summary": {
+        "defect": {
+          "min": 0.3359166283111512,
+          "mean": 0.7985179386561171,
+          "max": 0.9847392663822596
+        },
+        "clock_before": {
+          "min": 0.015336228854451382,
+          "mean": 0.20943361013860606,
+          "max": 0.5329051655967222
+        },
+        "aligned": {
+          "min": 0.5397789794118759,
+          "mean": 0.8899137918755897,
+          "max": 0.9894061144282881
+        },
+        "clock_after": {
+          "min": 0.5397789794118757,
+          "mean": 0.8899137918755897,
+          "max": 0.9894061144282879
+        },
+        "electric_fisher": {
+          "min": 0.005230306073872024,
+          "mean": 0.03244161565362093,
+          "max": 0.07114259538246616
+        },
+        "conditional_rate_variance": {
+          "min": 0.00023557785677763565,
+          "mean": 0.017952143359184172,
+          "max": 0.056680623828330334
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.2782845879395105,
+          "mean": 0.7481241796433123,
+          "max": 0.9624998244931425
+        },
+        "return_infidelity": {
+          "min": 0.7315130277400479,
+          "mean": 0.9561800595049664,
+          "max": 0.9999437692041401
+        },
+        "fidelity": {
+          "min": 0.08668768276479623,
+          "mean": 0.1788150794001438,
+          "max": 0.401432250720159
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.21902742048487517,
+          "mean": 0.4370526131328056,
+          "max": 0.6732912233400249
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3015267727545957,
+          "mean": 0.5523198270347082,
+          "max": 0.8912174452661208
+        },
+        "position_only_clock": {
+          "min": 0.2165796722329343,
+          "mean": 0.4154786373240153,
+          "max": 0.7875543338536559
+        }
+      },
+      "fixed_calibration_worst_gain": -0.5210165714303766,
+      "fixed_calibration_mean_gain": -0.008637392788361625,
+      "universal_pair_recovery_upper": 0.7283778454679501,
+      "max_identity_residual": 2.1797794967928332e-14
+    },
+    {
+      "L": 4,
+      "q": 7,
+      "electric_kick": 0.0,
+      "dimension": 56,
+      "eigenstates": 56,
+      "minimum_quasiphase_gap": 0.03840917601246904,
+      "worst_defect": {
+        "z": -0.10082244547096937,
+        "ideal": 0.9949044348525407,
+        "clock_before": 0.9949044348525405,
+        "aligned": 0.9949044348525404,
+        "global_phase_qfi": 0.9898348344892534,
+        "local_clock_qfi": 0.9898348344892528,
+        "gauge_complementary_qfi": 2.809936068727957e-29,
+        "defect": 2.220446049250313e-16,
+        "electric_fisher": 1.734723475976807e-18,
+        "conditional_rate_variance": 3.3306690738754696e-16,
+        "recoverable_phase_squared_gain": -2.220446049250313e-16,
+        "information_identity_residual": 1.1102230246251565e-15,
+        "clock_after": 0.9949044348525404,
+        "directional_current": -0.10082244547096968,
+        "quasiphase_residual": 2.283902543150491e-29,
+        "quasiphase_lower_bound": 8.329718383127706e-19,
+        "return_infidelity": 6.661338147750939e-16,
+        "fidelity": 0.9999999999999996,
+        "same_outgoing_field_clock": 0.9949044348525404,
+        "both_adjacent_field_clock": 0.9949044348525405,
+        "position_only_clock": 0.9949044348525404,
+        "quasiphase": -2.7897224612296814
+      },
+      "summary": {
+        "defect": {
+          "min": -1.7763568394002505e-15,
+          "mean": -2.309660399443406e-16,
+          "max": 1.0824674490095276e-15
+        },
+        "clock_before": {
+          "min": 0.3431050168157392,
+          "mean": 0.5462131879493164,
+          "max": 0.9949044348525411
+        },
+        "aligned": {
+          "min": 0.3431050168157392,
+          "mean": 0.5462131879493164,
+          "max": 0.9949044348525411
+        },
+        "clock_after": {
+          "min": 0.3431050168157392,
+          "mean": 0.5462131879493164,
+          "max": 0.9949044348525411
+        },
+        "electric_fisher": {
+          "min": -7.771561172376096e-16,
+          "mean": -8.035486958363995e-17,
+          "max": 5.551115123125783e-16
+        },
+        "conditional_rate_variance": {
+          "min": -4.440892098500626e-16,
+          "mean": -9.41707029815981e-18,
+          "max": 6.661338147750939e-16
+        },
+        "recoverable_phase_squared_gain": {
+          "min": -3.3306690738754696e-16,
+          "mean": -3.023375200988149e-17,
+          "max": 1.6653345369377348e-16
+        },
+        "return_infidelity": {
+          "min": -1.3322676295501878e-15,
+          "mean": -5.15460690004537e-17,
+          "max": 1.3322676295501878e-15
+        },
+        "fidelity": {
+          "min": 0.9999999999999991,
+          "mean": 1.0000000000000002,
+          "max": 1.0000000000000018
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3431050168157392,
+          "mean": 0.5462131879493164,
+          "max": 0.9949044348525409
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.3431050168157392,
+          "mean": 0.5462131879493164,
+          "max": 0.9949044348525411
+        },
+        "position_only_clock": {
+          "min": 0.3431050168157392,
+          "mean": 0.5462131879493164,
+          "max": 0.9949044348525411
+        }
+      },
+      "fixed_calibration_worst_gain": -1.1102230246251565e-16,
+      "fixed_calibration_mean_gain": -9.912705577010326e-19,
+      "universal_pair_recovery_upper": 0.9999999999999999,
+      "max_identity_residual": 5.346268312493367e-15
+    },
+    {
+      "L": 4,
+      "q": 7,
+      "electric_kick": 0.02,
+      "dimension": 56,
+      "eigenstates": 56,
+      "minimum_quasiphase_gap": 0.05194017279282981,
+      "worst_defect": {
+        "z": 0.039419984335851664,
+        "ideal": 0.9992227303434211,
+        "clock_before": 0.7979107910440408,
+        "aligned": 0.9956544369597461,
+        "global_phase_qfi": 0.9984460648349613,
+        "local_clock_qfi": 0.6366616304645268,
+        "gauge_complementary_qfi": 0.36178443437043467,
+        "defect": 0.3617844343704344,
+        "electric_fisher": 0.005707506616732911,
+        "conditional_rate_variance": 0.0014108003805992642,
+        "recoverable_phase_squared_gain": 0.3546661273731021,
+        "information_identity_residual": 4.440892098500626e-16,
+        "clock_after": 0.9956544369597464,
+        "directional_current": 0.03941998433585164,
+        "quasiphase_residual": 0.4882816795094121,
+        "quasiphase_lower_bound": 0.004771269422538066,
+        "return_infidelity": 0.4286027294714966,
+        "fidelity": 0.4244383207281323,
+        "same_outgoing_field_clock": 0.8704360763143482,
+        "both_adjacent_field_clock": 0.9150630852473675,
+        "position_only_clock": 0.7981107084109,
+        "quasiphase": -2.926374415542723
+      },
+      "summary": {
+        "defect": {
+          "min": 6.549202123014297e-05,
+          "mean": 0.08423322482444309,
+          "max": 0.3617844343704344
+        },
+        "clock_before": {
+          "min": 0.3460037821587489,
+          "mean": 0.5445008434998808,
+          "max": 0.9154386306837246
+        },
+        "aligned": {
+          "min": 0.34607507885896044,
+          "mean": 0.5866297823308665,
+          "max": 0.999767484945192
+        },
+        "clock_after": {
+          "min": 0.3460750788589604,
+          "mean": 0.5866297823308665,
+          "max": 0.9997674849451922
+        },
+        "electric_fisher": {
+          "min": 1.9106703387228308e-06,
+          "mean": 0.005221657952313665,
+          "max": 0.03607160119544539
+        },
+        "conditional_rate_variance": {
+          "min": 1.4238411814984642e-05,
+          "mean": 0.005407823720804963,
+          "max": 0.043153128455018286
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 3.952829610309738e-05,
+          "mean": 0.07360374315132456,
+          "max": 0.3546661273731023
+        },
+        "return_infidelity": {
+          "min": 0.00033108072613530215,
+          "mean": 0.09535333319250845,
+          "max": 0.43855434242923186
+        },
+        "fidelity": {
+          "min": 0.29179854747441153,
+          "mean": 0.8259201625643584,
+          "max": 0.9957194960879799
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3460474503238295,
+          "mean": 0.5633862947571734,
+          "max": 0.9913590344460808
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.34605705785851787,
+          "mean": 0.5746097964286473,
+          "max": 0.9962696661922508
+        },
+        "position_only_clock": {
+          "min": 0.34600378302315293,
+          "mean": 0.5446142740060477,
+          "max": 0.9154449714068669
+        }
+      },
+      "fixed_calibration_worst_gain": -0.6357927392629379,
+      "fixed_calibration_mean_gain": -0.17911478266449693,
+      "universal_pair_recovery_upper": 0.8665103483955215,
+      "max_identity_residual": 3.997150781940204e-14
+    },
+    {
+      "L": 4,
+      "q": 7,
+      "electric_kick": 0.1,
+      "dimension": 56,
+      "eigenstates": 56,
+      "minimum_quasiphase_gap": 0.03570932888236455,
+      "worst_defect": {
+        "z": 0.12797490444793838,
+        "ideal": 0.9917774063929573,
+        "clock_before": 0.1687441286041977,
+        "aligned": 0.9851883338134175,
+        "global_phase_qfi": 0.9836224238315412,
+        "local_clock_qfi": 0.028474580938390004,
+        "gauge_complementary_qfi": 0.955147842893151,
+        "defect": 0.9551478428931511,
+        "electric_fisher": 0.012111329457238453,
+        "conditional_rate_variance": 0.0009150412922449558,
+        "recoverable_phase_squared_gain": 0.9421214721436677,
+        "information_identity_residual": 5.551115123125783e-16,
+        "clock_after": 0.985188333813418,
+        "directional_current": 0.12797490444793835,
+        "quasiphase_residual": 1.67473839798875,
+        "quasiphase_lower_bound": 0.0021474587847661983,
+        "return_infidelity": 0.9735512225642685,
+        "fidelity": 0.2966971789764885,
+        "same_outgoing_field_clock": 0.6214596712727032,
+        "both_adjacent_field_clock": 0.7726867805164345,
+        "position_only_clock": 0.4146984436576058,
+        "quasiphase": -0.688766821249778
+      },
+      "summary": {
+        "defect": {
+          "min": 0.02248440002831198,
+          "mean": 0.6033515301550293,
+          "max": 0.9551478428931511
+        },
+        "clock_before": {
+          "min": 0.1687441286041977,
+          "mean": 0.4378598814126123,
+          "max": 0.6227435135421874
+        },
+        "aligned": {
+          "min": 0.45771549884968976,
+          "mean": 0.8632508719638505,
+          "max": 0.997907480204235
+        },
+        "clock_after": {
+          "min": 0.45771549884968965,
+          "mean": 0.8632508719638506,
+          "max": 0.9979074802042358
+        },
+        "electric_fisher": {
+          "min": 0.0030151579823882815,
+          "mean": 0.016217715383922738,
+          "max": 0.08195863882986934
+        },
+        "conditional_rate_variance": {
+          "min": 0.00010343530769640896,
+          "mean": 0.010502516873428435,
+          "max": 0.051050184384331676
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.005546755272393983,
+          "mean": 0.5766312978976783,
+          "max": 0.9421214721436681
+        },
+        "return_infidelity": {
+          "min": 0.027184770695831473,
+          "mean": 0.7027375023142655,
+          "max": 0.9999969123303034
+        },
+        "fidelity": {
+          "min": 0.1049949239676148,
+          "mean": 0.2978100614689333,
+          "max": 0.8354737756423921
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.45464672651888816,
+          "mean": 0.576464975025299,
+          "max": 0.896921875647837
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.4556447818508595,
+          "mean": 0.6625802569936919,
+          "max": 0.9426047188864795
+        },
+        "position_only_clock": {
+          "min": 0.23088815247654557,
+          "mean": 0.48753760357618947,
+          "max": 0.6308541190245859
+        }
+      },
+      "fixed_calibration_worst_gain": -0.5422611163089455,
+      "fixed_calibration_mean_gain": -0.22025365476546013,
+      "universal_pair_recovery_upper": 0.7341163236708034,
+      "max_identity_residual": 3.552926176071294e-14
+    },
+    {
+      "L": 4,
+      "q": 7,
+      "electric_kick": 0.4,
+      "dimension": 56,
+      "eigenstates": 56,
+      "minimum_quasiphase_gap": 0.03157408447371488,
+      "worst_defect": {
+        "z": -0.1189524961493422,
+        "ideal": 0.9928999464497119,
+        "clock_before": 0.03917855427743649,
+        "aligned": 0.982726116698042,
+        "global_phase_qfi": 0.9858503036598408,
+        "local_clock_qfi": 0.001534959115270035,
+        "gauge_complementary_qfi": 0.9843153445445706,
+        "defect": 0.9843153445445708,
+        "electric_fisher": 0.015978671304209914,
+        "conditional_rate_variance": 0.00412101191521741,
+        "recoverable_phase_squared_gain": 0.9642156613251437,
+        "information_identity_residual": 1.2212453270876722e-15,
+        "clock_after": 0.9827261166980416,
+        "directional_current": -0.11895249614934209,
+        "quasiphase_residual": 2.057022874993403,
+        "quasiphase_lower_bound": 0.001982563937923488,
+        "return_infidelity": 0.9991846416065946,
+        "fidelity": 0.14520181091325532,
+        "same_outgoing_field_clock": 0.5780052251163377,
+        "both_adjacent_field_clock": 0.7135263549017209,
+        "position_only_clock": 0.23787017296718257,
+        "quasiphase": -0.6187801084594982
+      },
+      "summary": {
+        "defect": {
+          "min": 0.3901971154323938,
+          "mean": 0.7727310098863654,
+          "max": 0.9843153445445708
+        },
+        "clock_before": {
+          "min": 0.022378708106202842,
+          "mean": 0.25841638155537955,
+          "max": 0.5886997244986333
+        },
+        "aligned": {
+          "min": 0.6179211211940526,
+          "mean": 0.8974229504183256,
+          "max": 0.9965933456431614
+        },
+        "clock_after": {
+          "min": 0.6179211211940528,
+          "mean": 0.8974229504183256,
+          "max": 0.996593345643161
+        },
+        "electric_fisher": {
+          "min": 0.0047683339253359,
+          "mean": 0.03021106554461911,
+          "max": 0.06259769058442266
+        },
+        "conditional_rate_variance": {
+          "min": 0.0005500367373473258,
+          "mean": 0.016546985054958486,
+          "max": 0.06903871629985925
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.32946296641652406,
+          "mean": 0.725972959286788,
+          "max": 0.9668154707814047
+        },
+        "return_infidelity": {
+          "min": 0.6120590387411402,
+          "mean": 0.9074894533288423,
+          "max": 0.9991846416065946
+        },
+        "fidelity": {
+          "min": 0.07454257474752445,
+          "mean": 0.2088592715071566,
+          "max": 0.5255319822946495
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.3130655417594466,
+          "mean": 0.5089071494782971,
+          "max": 0.8060110704055243
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.42015405275592194,
+          "mean": 0.6446164353918836,
+          "max": 0.9028502323346741
+        },
+        "position_only_clock": {
+          "min": 0.13215542660019597,
+          "mean": 0.40152815308325884,
+          "max": 0.7070194676054626
+        }
+      },
+      "fixed_calibration_worst_gain": -0.4197494420825464,
+      "fixed_calibration_mean_gain": -0.04157564229050966,
+      "universal_pair_recovery_upper": 0.7268896476165337,
+      "max_identity_residual": 3.378404285792738e-14
+    },
+    {
+      "L": 4,
+      "q": 7,
+      "electric_kick": 1.0,
+      "dimension": 56,
+      "eigenstates": 56,
+      "minimum_quasiphase_gap": 0.03405431806252606,
+      "worst_defect": {
+        "z": -0.05373198640896489,
+        "ideal": 0.9985553933741216,
+        "clock_before": 0.05377071519727169,
+        "aligned": 0.994739569965001,
+        "global_phase_qfi": 0.9971128736365467,
+        "local_clock_qfi": 0.0028912898128261003,
+        "gauge_complementary_qfi": 0.9942215838237216,
+        "defect": 0.9942215838237205,
+        "electric_fisher": 0.00725663467240438,
+        "conditional_rate_variance": 0.00034942690998784887,
+        "recoverable_phase_squared_gain": 0.986615522241329,
+        "information_identity_residual": 1.1102230246251565e-15,
+        "clock_after": 0.9947395699650012,
+        "directional_current": -0.053731986408964885,
+        "quasiphase_residual": 1.917758860297078,
+        "quasiphase_lower_bound": 0.006905722080706511,
+        "return_infidelity": 0.9983086781607867,
+        "fidelity": 0.17498473437448964,
+        "same_outgoing_field_clock": 0.4350558095247076,
+        "both_adjacent_field_clock": 0.5147557922561171,
+        "position_only_clock": 0.6821943829107046,
+        "quasiphase": -1.1931027924185367
+      },
+      "summary": {
+        "defect": {
+          "min": 0.5332994698171605,
+          "mean": 0.8429215285367003,
+          "max": 0.9942215838237205
+        },
+        "clock_before": {
+          "min": 0.004699884047813027,
+          "mean": 0.17885837802856594,
+          "max": 0.4569876123333876
+        },
+        "aligned": {
+          "min": 0.729440409021856,
+          "mean": 0.9153461011115416,
+          "max": 0.9968304783914699
+        },
+        "clock_after": {
+          "min": 0.7294404090218559,
+          "mean": 0.9153461011115416,
+          "max": 0.9968304783914697
+        },
+        "electric_fisher": {
+          "min": 0.004526573574245704,
+          "mean": 0.030947891537714173,
+          "max": 0.0664748012380571
+        },
+        "conditional_rate_variance": {
+          "min": 0.00031344457535165127,
+          "mean": 0.0151782081723172,
+          "max": 0.05254177155622608
+        },
+        "recoverable_phase_squared_gain": {
+          "min": 0.4142828970228792,
+          "mean": 0.796795428826669,
+          "max": 0.986615522241329
+        },
+        "return_infidelity": {
+          "min": 0.8290166165979802,
+          "mean": 0.9642532555354201,
+          "max": 0.9999700158704868
+        },
+        "fidelity": {
+          "min": 0.08229017253523184,
+          "mean": 0.15969305757015584,
+          "max": 0.2841227510669514
+        },
+        "same_outgoing_field_clock": {
+          "min": 0.32154590897863466,
+          "mean": 0.46915707732395984,
+          "max": 0.6082592084363078
+        },
+        "both_adjacent_field_clock": {
+          "min": 0.4731649302560084,
+          "mean": 0.6182931391654934,
+          "max": 0.8459590232000643
+        },
+        "position_only_clock": {
+          "min": 0.16013138934516546,
+          "mean": 0.3776059662085029,
+          "max": 0.6821943829107046
+        }
+      },
+      "fixed_calibration_worst_gain": -0.3724768127702314,
+      "fixed_calibration_mean_gain": -0.01421997882797526,
+      "universal_pair_recovery_upper": 0.7325198546069172,
+      "max_identity_residual": 2.1820865332515667e-14
+    }
+  ],
+  "total_eigenstates": 890,
+  "max_replay_residual": 3.997150781940204e-14
+}

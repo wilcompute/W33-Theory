@@ -1,0 +1,255 @@
+{
+  "CG_and_Wilson": [
+    {
+      "graph": "adjacent_shared_link",
+      "spin_network_dimension": 11,
+      "fundamental_inputs": 4,
+      "max_vertex_singlet_multiplicity": 1,
+      "max_pointwise_Wilson_residual": 4.444068157628823e-15,
+      "intertwiner_label_changing_entries": 0,
+      "sign_flipped_entries": 16,
+      "naive_hermitian_corner_difference_norms": [
+        2.748737083745106,
+        2.7487370837451066
+      ],
+      "max_local_Gauss_residual": 5.956150475101895e-16,
+      "max_adjoint_sign_residual": 6.080941944488118e-16
+    },
+    {
+      "graph": "shared_four_valent_vertex",
+      "spin_network_dimension": 14,
+      "fundamental_inputs": 5,
+      "max_vertex_singlet_multiplicity": 3,
+      "max_pointwise_Wilson_residual": 4.8864412335446956e-15,
+      "intertwiner_label_changing_entries": 16,
+      "sign_flipped_entries": 0,
+      "naive_hermitian_corner_difference_norms": [
+        0.0,
+        0.0
+      ],
+      "max_local_Gauss_residual": 4.311992291188759e-15,
+      "max_adjoint_sign_residual": 9.710485573708405e-16
+    }
+  ],
+  "directed_flag_relays": [
+    {
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_dim": 256,
+      "ground_dim": 4,
+      "fourth_order_offdiag_error": 2.220446049250313e-15,
+      "diagonal_counterterm": [
+        -0.9166666666666661,
+        -0.5625,
+        -0.5625,
+        -0.29166666666666696
+      ],
+      "disconnected_pair_cancel_max": 0.0,
+      "disconnected_pair_controls": 48,
+      "cluster_decomposition_error": 4.440892098500626e-16,
+      "nonzero_cluster_count": 80,
+      "physical_effective_spectrum": [
+        -3.952847075210474,
+        -3.185748414187046e-16,
+        2.0061364505228142e-16,
+        3.952847075210474
+      ],
+      "finite_h_ED": [
+        {
+          "h": 0.06,
+          "max_scaled_error": 0.03232882203377896
+        },
+        {
+          "h": 0.035,
+          "max_scaled_error": 0.011079803711641745
+        },
+        {
+          "h": 0.02,
+          "max_scaled_error": 0.0036269594158220286
+        }
+      ]
+    },
+    {
+      "base": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "ambient_dim": 256,
+      "ground_dim": 4,
+      "fourth_order_offdiag_error": 2.220446049250313e-15,
+      "diagonal_counterterm": [
+        -0.8958333333333366,
+        -0.6250000000000009,
+        -1.2500000000000009,
+        -0.895833333333333
+      ],
+      "disconnected_pair_cancel_max": 6.938893903907228e-18,
+      "disconnected_pair_controls": 48,
+      "cluster_decomposition_error": 2.7755575615628914e-15,
+      "nonzero_cluster_count": 80,
+      "physical_effective_spectrum": [
+        -3.952847075210476,
+        -9.70505842100954e-16,
+        1.8118467279496805e-15,
+        3.9528470752104754
+      ],
+      "finite_h_ED": [
+        {
+          "h": 0.06,
+          "max_scaled_error": 0.02507459767506548
+        },
+        {
+          "h": 0.035,
+          "max_scaled_error": 0.008580377274339135
+        },
+        {
+          "h": 0.02,
+          "max_scaled_error": 0.002807273376395081
+        }
+      ]
+    },
+    {
+      "base": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "ambient_dim": 256,
+      "ground_dim": 4,
+      "fourth_order_offdiag_error": 2.220446049250313e-15,
+      "diagonal_counterterm": [
+        -0.8958333333333339,
+        -1.25,
+        -0.6250000000000009,
+        -0.8958333333333357
+      ],
+      "disconnected_pair_cancel_max": 6.938893903907228e-18,
+      "disconnected_pair_controls": 48,
+      "cluster_decomposition_error": 2.220446049250313e-15,
+      "nonzero_cluster_count": 80,
+      "physical_effective_spectrum": [
+        -3.952847075210476,
+        -5.771386479085452e-16,
+        1.4098059163774086e-15,
+        3.9528470752104754
+      ],
+      "finite_h_ED": [
+        {
+          "h": 0.06,
+          "max_scaled_error": 0.025074597714819902
+        },
+        {
+          "h": 0.035,
+          "max_scaled_error": 0.008580377245054116
+        },
+        {
+          "h": 0.02,
+          "max_scaled_error": 0.0028072540755714748
+        }
+      ]
+    },
+    {
+      "base": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ambient_dim": 256,
+      "ground_dim": 4,
+      "fourth_order_offdiag_error": 2.220446049250313e-15,
+      "diagonal_counterterm": [
+        -0.29166666666666785,
+        -0.5625000000000018,
+        -0.5625000000000018,
+        -0.9166666666666696
+      ],
+      "disconnected_pair_cancel_max": 6.938893903907228e-18,
+      "disconnected_pair_controls": 48,
+      "cluster_decomposition_error": 1.887379141862766e-15,
+      "nonzero_cluster_count": 80,
+      "physical_effective_spectrum": [
+        -3.952847075210477,
+        -7.160470889384489e-17,
+        3.9533700016002406e-16,
+        3.952847075210477
+      ],
+      "finite_h_ED": [
+        {
+          "h": 0.06,
+          "max_scaled_error": 0.03232882196779441
+        },
+        {
+          "h": 0.035,
+          "max_scaled_error": 0.011079804555266914
+        },
+        {
+          "h": 0.02,
+          "max_scaled_error": 0.0036269583773855807
+        }
+      ]
+    }
+  ],
+  "biased_flag_relay": {
+    "ambient_dimension": 65536,
+    "ground_dimension": 16,
+    "mixed_forward_histories": 0,
+    "CG_uniform_histories": 768,
+    "flag_uniform_histories": 768,
+    "wrong_plaquette_histories": 0,
+    "fourth_order_offdiag_error": 2.220446049250313e-15,
+    "a": 8.192000000000002,
+    "b": 2.5,
+    "flag_sector_spectra": {
+      "(1, 1)": [
+        -20.33684707521048,
+        -16.384000000000004,
+        -16.384000000000004,
+        -12.431152924789533
+      ],
+      "(1, -1)": [
+        -3.952847075210474,
+        -3.185748414187046e-16,
+        2.0061364505228142e-16,
+        3.952847075210474
+      ],
+      "(-1, 1)": [
+        -3.952847075210474,
+        -3.185748414187046e-16,
+        2.0061364505228142e-16,
+        3.952847075210474
+      ],
+      "(-1, -1)": [
+        12.431152924789528,
+        16.384000000000004,
+        16.384000000000007,
+        20.33684707521048
+      ]
+    },
+    "flag_sector_gap": 16.384000000000004,
+    "rigorous_gap_lower": 6.384000000000004,
+    "shared_plaquette_commutator_norm": 1.060660171779822,
+    "disconnected_pair_cancel_max": 3.0531133177191805e-16,
+    "disconnected_pair_controls": 192,
+    "cluster_decomposition_error": 2.4868995751603507e-14
+  }
+}

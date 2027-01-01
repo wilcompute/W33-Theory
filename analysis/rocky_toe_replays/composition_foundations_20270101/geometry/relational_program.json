@@ -1,0 +1,109 @@
+{
+  "exact_matching_overlap_controls": [
+    {
+      "ports": 4,
+      "dimension": 2,
+      "matchings": 3,
+      "overlap_checks": 3,
+      "local_rewires": 3,
+      "maximum_distinct_overlap": 0.5,
+      "max_overlap_error": 0.0,
+      "gram_rank_numeric": 3,
+      "minimum_approximate_max_output_trace_error": 0.0669872981077807
+    },
+    {
+      "ports": 6,
+      "dimension": 2,
+      "matchings": 15,
+      "overlap_checks": 105,
+      "local_rewires": 45,
+      "maximum_distinct_overlap": 0.5000000000000001,
+      "max_overlap_error": 1.1102230246251565e-16,
+      "gram_rank_numeric": 10,
+      "minimum_approximate_max_output_trace_error": 0.0669872981077807
+    },
+    {
+      "ports": 8,
+      "dimension": 2,
+      "matchings": 105,
+      "overlap_checks": 5460,
+      "local_rewires": 630,
+      "maximum_distinct_overlap": 0.5,
+      "max_overlap_error": 0.0,
+      "gram_rank_numeric": 35,
+      "minimum_approximate_max_output_trace_error": 0.0669872981077807
+    },
+    {
+      "ports": 4,
+      "dimension": 3,
+      "matchings": 3,
+      "overlap_checks": 3,
+      "local_rewires": 3,
+      "maximum_distinct_overlap": 0.3333333333333333,
+      "max_overlap_error": 0.0,
+      "gram_rank_numeric": 3,
+      "minimum_approximate_max_output_trace_error": 0.028595479208968322
+    },
+    {
+      "ports": 6,
+      "dimension": 3,
+      "matchings": 15,
+      "overlap_checks": 105,
+      "local_rewires": 45,
+      "maximum_distinct_overlap": 0.33333333333333337,
+      "max_overlap_error": 5.551115123125783e-17,
+      "gram_rank_numeric": 15,
+      "minimum_approximate_max_output_trace_error": 0.028595479208968322
+    }
+  ],
+  "orthogonal_labeled_matching_program_capacity": [
+    {
+      "ports": 4,
+      "orthogonal_program_bits": 1.584962500721156,
+      "bits_per_port": 0.396240625180289,
+      "ceil_global_qubits": 2
+    },
+    {
+      "ports": 8,
+      "orthogonal_program_bits": 6.714245517666122,
+      "bits_per_port": 0.8392806897082653,
+      "ceil_global_qubits": 7
+    },
+    {
+      "ports": 16,
+      "orthogonal_program_bits": 20.950932451495344,
+      "bits_per_port": 1.309433278218459,
+      "ceil_global_qubits": 21
+    },
+    {
+      "ports": 32,
+      "orthogonal_program_bits": 57.41312318247768,
+      "bits_per_port": 1.7941600994524276,
+      "ceil_global_qubits": 58
+    },
+    {
+      "ports": 64,
+      "orthogonal_program_bits": 146.33188028936374,
+      "bits_per_port": 2.2864356295213084,
+      "ceil_global_qubits": 147
+    },
+    {
+      "ports": 128,
+      "orthogonal_program_bits": 356.16657814189784,
+      "bits_per_port": 2.782551391733577,
+      "ceil_global_qubits": 357
+    },
+    {
+      "ports": 256,
+      "orthogonal_program_bits": 839.8345651405928,
+      "bits_per_port": 3.2806037700804405,
+      "ceil_global_qubits": 840
+    },
+    {
+      "ports": 1024,
+      "orthogonal_program_bits": 4381.840021658054,
+      "bits_per_port": 4.279140646150443,
+      "ceil_global_qubits": 4382
+    }
+  ]
+}

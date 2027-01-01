@@ -1,0 +1,83 @@
+\section{The missing composition law: reference, locality and reciprocal geometry}
+\label{sec:compositionlaw}
+The previous sections construct many controlled exchange models. Here we examine what all such models must additionally specify. The results are conditional on their declared observation and composition rules; they are not a derivation of an observed theory of everything. Replays are in \texttt{analysis/rocky\_toe\_replays/composition\_foundations\_20270101}.
+
+\subsection{Exchange does not determine the quantum subsystem}
+Grant the observer the entire connected marked tensor-SWAP alphabet, every diagonal occupation projector, and the all-zero blank. Even these data do not determine the transverse observable algebras. Every unitary commuting with the diagonal projectors has form $W|x\rangle=w(x)|x\rangle$. Connected swaps generate all permutations, so $w$ depends only on the occupation histogram $h=(n_0,\ldots,n_{d-1})$. Conversely every such phase commutes with every swap, including coherent products of partial swaps. Up to scalar the invisible group is the torus of dimension
+\[
+\binom{n+d-1}{d-1}-1 .
+\]
+Identical local diagonal basis changes remove $d-1$ dimensions; the rest are nonproduct. The alternative site algebras $W\mathcal A_iW^\dagger$ have precisely the same marked swaps, diagonal projectors and blank. This is a stronger observational ambiguity than minimizing information export of an individual Clifford tick over the finite stabilizer decompositions. \C{L2644}
+
+For the explicit phase $w(x)=\exp(2\pi i\sum_{i<j}x_ix_j/d)$, the transverse shift becomes $WX_iW^\dagger=X_i\prod_{j\ne i}Z_j$. The product $|+\rangle^{\otimes n}$ becomes a graph state with Schmidt rank $d$ and equal Schmidt values across every nontrivial bipartition. For qubits $W=(-1)^{N(N-1)/2}$ commutes even with every number-conserving operator. A single independently calibrated actual cyclic shift on one marked site kills the histogram phase freedom: commuting with that shift links every adjacent histogram, and the histogram graph is connected. It is sufficient to transport that reference by the primitive swaps to recover all site matrix units. This requires a physical reference, not a passive change of basis in which all observables are conjugated together. \C{L2645}
+
+There is no uniform approximate version from a single mean calibration. With normalized Hilbert--Schmidt norm, Fourier analysis on $\mathbb Z_d^n$ gives
+\[
+\|[W,X_1]\|_{\rm HS}^2\geq
+\frac{4\sin^2(\pi/d)}{n}(1-|\operatorname{Tr}W/d^n|^2).
+\]
+The qubit phase $w(x)=\exp[i a(N-n/2)^2/n]$ has mean-square anchor error $2[1-\cos(a/n)^{n-1}]$, tending to zero, although its operator-norm commutator tends to two for $a=\pi$. The conditional shift matrices force its distance to any one-site operator to remain at least one in the limit. On a $k$ versus $n-k$ cut the transformed uniform product state has exact purity
+\[
+\mathbb E_{J\sim\operatorname{Bin}(2k,1/2)}
+ \cos^{2(n-k)}(a(J-k)/n).
+\]
+For $k/n\to\eta\in(0,1)$ this tends to $[1+a^2\eta(1-\eta)]^{-1/2}$, although single-site purity tends to one. For $n=16384$, $a=\pi$, the single-site purity is $.999699$, the balanced purity $.537021$. Requiring composition of independently prepared blocks to factorize forces histogram phases to be linear, or equivalently one independently trusted coherent product preparation selects the factorization up to local phases. Such preparation independence is an additional axiom. \C{L2646}
+
+\subsection{A common complex phase is a compositional resource}
+In the realification architecture used earlier, each source carries a real complex structure $J$ with $J^2=-I$. Perfect common orientation among $k$ source blocks has probability $2^{1-k}$ in the product mixed reference, and requires at least $k-1$ bits of hidden total correlation. More generally if the aligned-sector weight is $p$, total correlation bounds the binary relative entropy $D_{\rm bin}(p\Vert 2^{1-k})$, with generalized real entanglement robustness at least $\max(0,2^{k-1}p-1)$. Uniform syndrome mixtures attain both bounds while every source-local real measurement transcript agrees with product sources. This distinction between source independence and its marginal appearance is essential. These are results within the explicit phase-reference code architecture, not an alternative to all complex quantum theories. \C{L2647}
+
+An orthogonal two-source gate $(I-J_{\rm parent}\otimes X_{\rm child})/\sqrt2$ establishes their orientation relation along a tree. After $m$ pair interactions the success bound is $p\leq\min(1,2^{1-k+m})$. With independent real preparations and depth-$t$ local gates, a packing of $r$ sites with separations greater than $2t$ has disjoint past cones, yielding $p\leq2^{1-r}$. Perfect alignment needs depth at least half the graph diameter; fixed-depth circuits on growing paths have exponentially small acceptance. This quantifies a real preparation cost of shared phase. \C{L2648}
+
+\subsection{Causality cannot be just the moving blank}
+Give each elementary binary exchange two persistent operands. In their chronological partial order a Hasse cover must be the next event along one operand, hence every event has in- and out-degree at most two. If every exchange uses a single persistent blank, its entire event order is a chain. With $B$ blank tokens, the events partition into at most $B$ chains, hence width at most $B$. A faithful growing-volume Minkowski sprinkling has growing spacelike width, and near-null link degree grows rather than staying bounded (in dimension four expected tip degree grows as $3\sqrt\pi\sqrt N$ in the stated volume normalization). Literal identification of a single serial carrier history with all physical events therefore fails under these assumptions. \C{L2649}
+
+Another obstruction precedes quantum dynamics. An anonymous endpoint-only eligibility function on $K$ finite record states creates a blow-up of a $K$-type graph. A connected graph with bounded degree $\Delta$ has $N\leq K\Delta$ and bounded diameter, so it cannot give unbounded extended space. Relational state, not merely endpoint labels, is necessary for this architecture. Bell ports can encode arbitrary finite-degree graphs with identical one-vertex marginals; those edge and nonedge states overlap. \C{L2650}
+
+There is a constructive causal repair. Split any finite poset's high-in/out Hasse vertices into binary merge/split events. With at most $\sum_v[(d_{\rm in}(v)-2)_++(d_{\rm out}(v)-2)_+]$ helpers, decompose edges into nonbranching tracks, use a tensor label per track, and execute in topological order. The original events have exactly their original induced order, including incomparability. Large causal valency costs unresolved microscopic events rather than requiring a many-operand primitive. This does not select which poset occurs. \C{L2651} Uniform anonymous all-pair exchange gives an exact geometric waiting-time sum and reaches all operands in about two $\log N$ sweeps of $N/2$ exchanges, rather than a three-dimensional crossing time. \C{L2670}
+
+Two distinct nonorthogonal Bell-port graph programs cannot deterministically implement different exact arbitrary-state matter unitaries using one fixed processor (unitarity gives the no-programming inner-product condition). A local four-port rewire has overlap $1/d$; when the desired matter outputs are orthogonal, at least one output trace-distance error is $[1-\sqrt{1-d^{-2}}]/2$. For qubits this is $.0669873$ independent of the total graph size. Exact arbitrary labeled perfect-matching programming requires orthogonal program capacity $\log_2((N-1)!!)$ bits. This does not prohibit coherent reciprocal matter-geometry interaction in which the geometry changes and entangles. \C{L2652}
+
+\subsection{Curvature requires transported neighbors}
+An algebraic map from a pointwise metric to a band projector only has a pulled-back curvature built from first derivatives of that map. It cannot give generic Levi-Civita curvature: if a conformal coframe varies along one direction only, the pointwise band map has zero orthogonal-plane curvature while the actual Levi-Civita connection does not, and other curvature components contain second derivatives. A finite Cartan alternative, as in the established lattice tetrad approach, imposes the local neighbor torsion condition
+\[
+e_i(x)+R_i(x)e_j(x+i)=e_j(x)+R_j(x)e_i(x+j).
+\]
+The linearization in the rotation generators at a nondegenerate smooth coframe is invertible (the difference tensor is symmetric in the transported pair and antisymmetric in the frame pair, hence zero). The local nonlinear solve converges within an explicit contraction ball. \C{L2653} The positive torsion-correction penalty has Hessian eigenvalues $1$ (eight) and $4$ at the orthonormal cell, yet its minimized energy is zero for every sufficiently smooth coframe whose constraints are solvable. It selects the connection, not an action or metric. \C{L2669}
+
+Torsion closure has an exact finite first Bianchi identity. Put
+\[
+A_{ij,k}=(R_i(x)R_j(x+i)-R_j(x)R_i(x+j))e_k(x+i+j).
+\]
+Comparing six permutations of a three-step path, swaps in the final two positions vanish by the torsion constraint and swaps in the first two give $A_{12,3},A_{23,1},A_{31,2}$. Telescoping yields $A_{12,3}+A_{23,1}+A_{31,2}=0$. Individual mismatches need not vanish. Thus identifying all chronological histories with a common transported displacement would remove genuine curvature. \C{L2654}
+
+A local Hermitian symmetrization of the spinor links is exactly frame covariant; a density-only unsymmetrized operator generically fails because transported inverse coframes need not stay collinear. This supplies finite spinor transport with the tested continuum derivative, not an action for the coframe. \C{L2655} Four-dimensional Lorentzian solutions of the same local torsion equation preserve the six-area signature $(3,3)$ and the Lorentzian Hodge complex structure $J^2=-I$ even on curved profiles. \C{L2664}
+
+The signed spatial scalar can also be reconstructed from the phase-sensitive spin holonomy along small coframe-normal plaquettes. The tested finite estimator is
+\[
+R_h=\frac4{h^2}\sum_{i<j}\|b_i\times b_j\|
+\operatorname{Re}\langle\psi_n|U_{ij}|\psi_n\rangle
+\operatorname{Im}\langle\psi_n|U_{ij}|\psi_n\rangle .
+\]
+This agrees with the corresponding rotational scalar estimator. Return fidelity without phase is even to leading order and loses the sign. The local Cartan geometry, its continuum benchmark and this signed observable do not specify Einstein's dynamics, metric conjugate momentum, lapse or its coupling normalization. \C{L2665}
+
+\subsection{Two plaquettes can share a link}
+The single-square endpoint relay is extended using actual SU(2) Clebsch--Gordan corner operations on invariant multivalent tensors. Their ordered product gives Wilson multiplication, including transitions changing a four-valent intertwiner. Independent Hermitian corner choices can give the wrong signs on mixed up/down spin changes. Directed flag transitions repair this, with exact Gauss invariance throughout. \C{L2656}
+
+Give each plaquette four locally coupled flags. At leading fourth order, all four directed corner operations or all four flag-only flips can return to the matched-label subspace; a mixed history leaves an unmatched boundary. The resulting operator is $-h^4[aI+b\operatorname{Tr}U_p]X_p$, where $a=5\lambda^4/(2J_{\rm flag}^3)$ and $b=5/[2(J_{\rm link}+J_{\rm flag})^3]$ in units of the common primitive amplitude. With $a>2b$, using $\|\operatorname{Tr}U_p\|\leq2$, positive flag sectors minimize the leading effective Hamiltonian even when neighboring truncated Wilson operators do not commute. Disconnected fourth-order diagonal contributions cancel after the second-order insertions; remaining local counterterms are needed. This is a finite controlled leading-order relay and not a continuum Yang--Mills mass-gap or chiral theory. \C{L2657}
+
+For fundamental hard-core SU(2) matter the exact center Gauss constraint is $(-1)^{n_v}=\prod_{e\ni v}(-1)^{2j_e}$. A fundamental link change flips the existing spin parity and implements the local CAR sign strings; the ordered magnetic product retains the same phase intertwiner. All $71$ invariant spin-matter states of the shared-link ladder, $139$ hopping and $76$ magnetic entries including $49$ intertwiner changes agree. This applies to center-odd matter, not every Standard Model representation. \C{L2667}
+
+\subsection{The no-leftover matter branch still needs a mass mechanism}
+The incoming Pass 13199 finds the aligned quartic vanishing on the tested massless external generations, while the heavy-generation obstruction survives. Its updated loop mass calculation does not reproduce the full light spectrum, and improved trial metrics do not select a stable vacuum. Independently of those parallel results, the minimalist singlet-breaking model has three active, three sterile neutrinos and one $B-L$ gaugino. The six-dimensional Dirac principal matrix has six singular values at least $\sigma_{\min}(D)$; singular-value compression implies at most one Takagi mass below this threshold in the full seven-dimensional matrix. A single high-scale sneutrino vacuum cannot rescue a full-rank large Dirac matrix, and its Yukawa bilinear also lifts the light up-Higgs unless $Y_\nu v$ is small. \C{L2658} A nontrivial slope-zero extension of the stable SU(4) monad by a trivial line is not polystable; the opposite extension group vanishes. In the supplied pure bundle curvature/flat Wilson-line background the conventional $B-L$ Stueckelberg trace vanishes. Other sectors and supersymmetry breaking are not excluded. \C{L2659} The E8 adjoint branching has no charge-six elementary Standard Model singlet in the specified model, so breaking with its odd-charge sneutrino does not preserve the requested matter parity. \C{L2668}
+
+At the actual aligned rational monad, varying the full equivariant map coefficients and two Higgs functionals gives a 27-dimensional tangent when the two texture zeros are released. Projected light-up derivatives span zero, while the neutrino derivative has rank one. Keeping both zeros kills both derivatives. A selected second-order lift still gives zero light-up coefficient. \C{L2660} More strongly, this tangent integrates to an explicit polynomial path preserving both Higgs equations; the up/down/lepton tables remain rank one with aligned heavy left direction, while a neutrino table of rank one becomes nonzero continuously. This provides a candidate hierarchy control separate from the proton issue, not a selected vacuum or a measured neutrino spectrum. \C{L2666}
+
+\subsection{Recovering a clock without changing its current}
+For a pure stationary directional-plus-field state in the tested ring model, local phase Fisher information is $c_1^2+c_2^2$ and total is $1-v^2$. The difference equals the complementary imaginary-time gauge Fisher information. The classical electric configuration record resolves conditional relative phases. A chirality-conditioned phase table aligns them while preserving every electric outcome, directional occupation and the actual twist current operator. The ring's Gauss constraint makes this table implementable by local occupation and incident-link diagonal gates. Its maximum rate $R=\sum_g p_g\sqrt{1-z_g^2}$ satisfies
+\[
+(1-v^2)-R^2=\operatorname{Var}_p(z_g)+
+\operatorname{Var}_p(\sqrt{1-z_g^2}).
+\]
+The original deficit has also a phase-recoverable contribution $R^2-|c|^2$. This separates inaccessible directional information from misaligned but recoverable phase. \C{L2661} The recovery is state-specific and generally not stationary under the original update. A conjugated update with the same transport and energy observables can have different fixed clock readouts, underscoring the missing calibration. Two actual eigenstates cannot in general use one fixed diagonal profile to recover both individual maxima. \C{L2662}
+
+For several Hermitian currents, a diagonal phase unitary commutes with all of them precisely when its phase is constant on each connected component of the union coupling graph in the physical configuration basis. Desired clock alignment gives linear phase-difference constraints on this component graph; cycle sums must vanish modulo a turn. The exact multi-current examples, including a compact Gauss torus, have far fewer independently alignable phases than record configurations. This is the obstacle to scaling the one-dimensional repair to higher-dimensional physics, not a proof against all quantum recovery. \C{L2663}
