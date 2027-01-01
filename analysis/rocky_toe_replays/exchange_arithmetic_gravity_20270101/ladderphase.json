@@ -1,0 +1,454 @@
+{
+  "exact_shape_checks": 3186,
+  "strict_threshold_checks": 2965,
+  "rows": [
+    {
+      "N": 10,
+      "lower_critical_price": "8/9",
+      "upper_critical_price": "20/9",
+      "lower": 0.8888888888888888,
+      "upper": 2.2222222222222223,
+      "tests": [
+        {
+          "x": "3/4",
+          "occupations": [
+            6,
+            3,
+            1
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": null,
+          "extensive_gap_upper": null
+        },
+        {
+          "x": "1",
+          "occupations": [
+            7,
+            3,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.011111111111111112,
+          "extensive_gap_upper": 0.1111111111111111
+        },
+        {
+          "x": "10/9",
+          "occupations": [
+            7,
+            3,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.022222222222222223,
+          "extensive_gap_upper": 0.2222222222222222
+        },
+        {
+          "x": "3/2",
+          "occupations": [
+            8,
+            2,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.016666666666666666,
+          "extensive_gap_upper": 0.16666666666666666
+        },
+        {
+          "x": "510/257",
+          "occupations": [
+            9,
+            1,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.020665801988759187,
+          "extensive_gap_upper": 0.20665801988759186
+        }
+      ]
+    },
+    {
+      "N": 20,
+      "lower_critical_price": "14/19",
+      "upper_critical_price": "40/19",
+      "lower": 0.7368421052631579,
+      "upper": 2.1052631578947367,
+      "tests": [
+        {
+          "x": "3/4",
+          "occupations": [
+            13,
+            7,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.004605263157894736,
+          "extensive_gap_upper": 0.09210526315789473
+        },
+        {
+          "x": "1",
+          "occupations": [
+            14,
+            6,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.002631578947368421,
+          "extensive_gap_upper": 0.05263157894736842
+        },
+        {
+          "x": "10/9",
+          "occupations": [
+            15,
+            5,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.0029239766081871343,
+          "extensive_gap_upper": 0.05847953216374269
+        },
+        {
+          "x": "3/2",
+          "occupations": [
+            17,
+            3,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.0013157894736842105,
+          "extensive_gap_upper": 0.02631578947368421
+        },
+        {
+          "x": "510/257",
+          "occupations": [
+            19,
+            1,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.004484947778005325,
+          "extensive_gap_upper": 0.08969895556010649
+        }
+      ]
+    },
+    {
+      "N": 60,
+      "lower_critical_price": "41/59",
+      "upper_critical_price": "120/59",
+      "lower": 0.6949152542372882,
+      "upper": 2.0338983050847457,
+      "tests": [
+        {
+          "x": "3/4",
+          "occupations": [
+            41,
+            19,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 7.062146892655367e-05,
+          "extensive_gap_upper": 0.00423728813559322
+        },
+        {
+          "x": "1",
+          "occupations": [
+            44,
+            16,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.0002824858757062147,
+          "extensive_gap_upper": 0.01694915254237288
+        },
+        {
+          "x": "10/9",
+          "occupations": [
+            46,
+            14,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.0004394224733207784,
+          "extensive_gap_upper": 0.026365348399246705
+        },
+        {
+          "x": "3/2",
+          "occupations": [
+            52,
+            8,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.00014124293785310735,
+          "extensive_gap_upper": 0.00847457627118644
+        },
+        {
+          "x": "510/257",
+          "occupations": [
+            59,
+            1,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.00030556837916859023,
+          "extensive_gap_upper": 0.018334102750115412
+        }
+      ]
+    },
+    {
+      "N": 100,
+      "lower_critical_price": "68/99",
+      "upper_critical_price": "200/99",
+      "lower": 0.6868686868686869,
+      "upper": 2.0202020202020203,
+      "tests": [
+        {
+          "x": "3/4",
+          "occupations": [
+            68,
+            32,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.00017676767676767677,
+          "extensive_gap_upper": 0.017676767676767676
+        },
+        {
+          "x": "1",
+          "occupations": [
+            74,
+            26,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.00010101010101010101,
+          "extensive_gap_upper": 0.010101010101010102
+        },
+        {
+          "x": "10/9",
+          "occupations": [
+            77,
+            23,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 0.00020202020202020202,
+          "extensive_gap_upper": 0.020202020202020204
+        },
+        {
+          "x": "3/2",
+          "occupations": [
+            87,
+            13,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 5.0505050505050505e-05,
+          "extensive_gap_upper": 0.005050505050505051
+        },
+        {
+          "x": "510/257",
+          "occupations": [
+            99,
+            1,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 4.637817867389852e-05,
+          "extensive_gap_upper": 0.004637817867389852
+        }
+      ]
+    },
+    {
+      "N": 256,
+      "lower_critical_price": "172/255",
+      "upper_critical_price": "512/255",
+      "lower": 0.6745098039215687,
+      "upper": 2.007843137254902,
+      "tests": [
+        {
+          "x": "3/4",
+          "occupations": [
+            175,
+            81,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.1488970588235294e-05,
+          "extensive_gap_upper": 0.0029411764705882353
+        },
+        {
+          "x": "1",
+          "occupations": [
+            191,
+            65,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.5318627450980392e-05,
+          "extensive_gap_upper": 0.00392156862745098
+        },
+        {
+          "x": "10/9",
+          "occupations": [
+            198,
+            58,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.0212418300653594e-05,
+          "extensive_gap_upper": 0.00261437908496732
+        },
+        {
+          "x": "3/2",
+          "occupations": [
+            223,
+            33,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 2.2977941176470588e-05,
+          "extensive_gap_upper": 0.0058823529411764705
+        },
+        {
+          "x": "510/257",
+          "occupations": [
+            254,
+            2,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 3.0160410467689022e-05,
+          "extensive_gap_upper": 0.00772106507972839
+        }
+      ]
+    },
+    {
+      "N": 1000,
+      "lower_critical_price": "668/999",
+      "upper_critical_price": "2000/999",
+      "lower": 0.6686686686686687,
+      "upper": 2.002002002002002,
+      "tests": [
+        {
+          "x": "3/4",
+          "occupations": [
+            687,
+            313,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.2512512512512512e-06,
+          "extensive_gap_upper": 0.0012512512512512512
+        },
+        {
+          "x": "1",
+          "occupations": [
+            749,
+            251,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.001001001001001e-06,
+          "extensive_gap_upper": 0.001001001001001001
+        },
+        {
+          "x": "10/9",
+          "occupations": [
+            777,
+            223,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 2.002002002002002e-06,
+          "extensive_gap_upper": 0.002002002002002002
+        },
+        {
+          "x": "3/2",
+          "occupations": [
+            874,
+            126,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.5015015015015015e-06,
+          "extensive_gap_upper": 0.0015015015015015015
+        },
+        {
+          "x": "510/257",
+          "occupations": [
+            995,
+            5,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.550188320616336e-06,
+          "extensive_gap_upper": 0.001550188320616336
+        }
+      ]
+    },
+    {
+      "N": 10000,
+      "lower_critical_price": "6668/9999",
+      "upper_critical_price": "20000/9999",
+      "lower": 0.6668666866686669,
+      "upper": 2.000200020002,
+      "tests": [
+        {
+          "x": "3/4",
+          "occupations": [
+            6874,
+            3126,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 7.5007500750075e-09,
+          "extensive_gap_upper": 7.500750075007501e-05
+        },
+        {
+          "x": "1",
+          "occupations": [
+            7499,
+            2501,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.000100010001e-08,
+          "extensive_gap_upper": 0.00010001000100010001
+        },
+        {
+          "x": "10/9",
+          "occupations": [
+            7777,
+            2223,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 2.000200020002e-08,
+          "extensive_gap_upper": 0.00020002000200020003
+        },
+        {
+          "x": "3/2",
+          "occupations": [
+            8749,
+            1251,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.5001500150015e-08,
+          "extensive_gap_upper": 0.00015001500150015003
+        },
+        {
+          "x": "510/257",
+          "occupations": [
+            9960,
+            40,
+            0
+          ],
+          "ground_shape_count": 1,
+          "gap_upper": 1.6266218061494865e-08,
+          "extensive_gap_upper": 0.00016266218061494867
+        }
+      ]
+    }
+  ]
+}

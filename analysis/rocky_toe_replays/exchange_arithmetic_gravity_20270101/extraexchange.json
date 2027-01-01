@@ -1,0 +1,1055 @@
+{
+  "base_compressions": 256,
+  "span_certificate": {
+    "patterns": 1296,
+    "type_counts": [
+      21,
+      50,
+      50,
+      50,
+      560,
+      565
+    ],
+    "maximum_projector_residual": 1.3322676295501878e-15
+  },
+  "depth_distances": [
+    {
+      "level": 1,
+      "physical": 4,
+      "coherent_distance": 2,
+      "orientation_privacy_through": 2,
+      "orientation_distinguishing_support": 3,
+      "minimum_perfect_read_support": 3,
+      "minimum_direct_projected_parity_support": 6,
+      "minimum_exact_code_preserving_parity_support": 6,
+      "minimum_real_line_subset_count": "2",
+      "minimum_orientation_leak_subset_count": "4",
+      "minimum_perfect_read_subset_count_power_of_four": 1
+    },
+    {
+      "level": 2,
+      "physical": 16,
+      "coherent_distance": 4,
+      "orientation_privacy_through": 6,
+      "orientation_distinguishing_support": 7,
+      "minimum_perfect_read_support": 9,
+      "minimum_direct_projected_parity_support": 14,
+      "minimum_exact_code_preserving_parity_support": 18,
+      "minimum_real_line_subset_count": "72",
+      "minimum_orientation_leak_subset_count": "1152",
+      "minimum_perfect_read_subset_count_power_of_four": 4
+    },
+    {
+      "level": 3,
+      "physical": 64,
+      "coherent_distance": 8,
+      "orientation_privacy_through": 14,
+      "orientation_distinguishing_support": 15,
+      "minimum_perfect_read_support": 27,
+      "minimum_direct_projected_parity_support": 30,
+      "minimum_exact_code_preserving_parity_support": 54,
+      "minimum_real_line_subset_count": "93312",
+      "minimum_orientation_leak_subset_count": "429981696",
+      "minimum_perfect_read_subset_count_power_of_four": 13
+    },
+    {
+      "level": 4,
+      "physical": 256,
+      "coherent_distance": 16,
+      "orientation_privacy_through": 30,
+      "orientation_distinguishing_support": 31,
+      "minimum_perfect_read_support": 81,
+      "minimum_direct_projected_parity_support": 62,
+      "minimum_exact_code_preserving_parity_support": 162,
+      "minimum_real_line_subset_count": "156728328192",
+      "minimum_orientation_leak_subset_count": "269561249468963094528",
+      "minimum_perfect_read_subset_count_power_of_four": 40
+    },
+    {
+      "level": 5,
+      "physical": 1024,
+      "coherent_distance": 32,
+      "orientation_privacy_through": 62,
+      "orientation_distinguishing_support": 63,
+      "minimum_perfect_read_support": 243,
+      "minimum_direct_projected_parity_support": 126,
+      "minimum_exact_code_preserving_parity_support": 486,
+      "minimum_real_line_subset_count": "442147839441466715799552",
+      "minimum_orientation_leak_subset_count": "476743696199376997304779171699676062704205824",
+      "minimum_perfect_read_subset_count_power_of_four": 121
+    },
+    {
+      "level": 6,
+      "physical": 4096,
+      "coherent_distance": 64,
+      "orientation_privacy_through": 126,
+      "orientation_distinguishing_support": 127,
+      "minimum_perfect_read_support": 729,
+      "minimum_direct_projected_parity_support": 254,
+      "minimum_exact_code_preserving_parity_support": 1458,
+      "minimum_real_line_subset_count": "3518904814609626539231238163711771478327581212672",
+      "minimum_orientation_leak_subset_count": "6710462751563107316923949768777416391685419642471966221743409372137608624699607709842420006912",
+      "minimum_perfect_read_subset_count_power_of_four": 364
+    },
+    {
+      "level": 7,
+      "physical": 16384,
+      "coherent_distance": 128,
+      "orientation_privacy_through": 254,
+      "orientation_distinguishing_support": 255,
+      "minimum_perfect_read_support": 2187,
+      "minimum_direct_projected_parity_support": 510,
+      "minimum_exact_code_preserving_parity_support": 4374,
+      "minimum_real_line_subset_count": "222888439697090582225836299316802434038355693763434012553096201258636429069936513807897845680832512",
+      "minimum_orientation_leak_subset_count": "5982738289365384745402285637905773706657717685056173052482503822119887891167509761924969777538249054926035884321266053239621369038988440457613486358561255748749451068147014126687368419817291776",
+      "minimum_perfect_read_subset_count_power_of_four": 1093
+    },
+    {
+      "level": 8,
+      "physical": 65536,
+      "coherent_distance": 256,
+      "orientation_privacy_through": 510,
+      "orientation_distinguishing_support": 511,
+      "minimum_perfect_read_support": 6561,
+      "minimum_direct_projected_parity_support": 1022,
+      "minimum_exact_code_preserving_parity_support": 13122,
+      "minimum_real_line_subset_count": "894226617910864528447875772976516892498717415574232467770599650736904314591549156202640961621948173249703966487381299168670580620345046939597222476091292838979387913311376750328367370111409132142592",
+      "minimum_orientation_leak_subset_count": "21399695305380156674217377286308584600210211242295067704119795014930869886729855604648737733629393423999006488811237938284964307420923709922739697897023895413058743238871796157254919750604607366661945679452009891867807268093930331385621895390308345629722648467121674771586807607022851946785868785530093239316188976069616164182274604091076318613381509046555176817059081505641732293942803693568",
+      "minimum_perfect_read_subset_count_power_of_four": 3280
+    },
+    {
+      "level": 9,
+      "physical": 262144,
+      "coherent_distance": 512,
+      "orientation_privacy_through": 1022,
+      "orientation_distinguishing_support": 1023,
+      "minimum_perfect_read_support": 19683,
+      "minimum_direct_projected_parity_support": 2046,
+      "minimum_exact_code_preserving_parity_support": 39366,
+      "minimum_real_line_subset_count": "14393542395245459426426927084304105643596023510908424673989927602889374848458776509118758065964325251908124009391359081155751203695417695364517302046835536815298741825224227561722260255963533041050648077820720354757401067990806574509287642849340460285847502436644756358519313036565474193399970943020668137137972150564756931197571375432719076204020948226344323555462661282650305875219466571168612352",
+      "minimum_orientation_leak_subset_count": "1232069686493298054469838563627833359349922970251312401260273276772911937475778152734571020079809599896714478560904513948869383052843199146903722135304774349714244462875709914433790104859928370190228785001973725749701651834774993127918918904109267324984154080994124374581598822249484412020533987140369438372142032476233799007881626059777842315845974653902770978311261978749412288603175082563620966498758104875167206985427453587193014978986558240509644958398220054670102873976748102656494025074581764399129458310712424072404790601578451013558921653858609039406757458569371263328631839064437574342817154448183885473886249625626433015333079032279485098263472473644398334570522674956408497322886293862220979027248490100073679027806446686495129191324414900246607147010060240758220798299151007744",
+      "minimum_perfect_read_subset_count_power_of_four": 9841
+    },
+    {
+      "level": 10,
+      "physical": 1048576,
+      "coherent_distance": 1024,
+      "orientation_privacy_through": 2046,
+      "orientation_distinguishing_support": 2047,
+      "minimum_perfect_read_support": 59049,
+      "minimum_direct_projected_parity_support": 4094,
+      "minimum_exact_code_preserving_parity_support": 118098,
+      "minimum_real_line_subset_count": "3729133128307111152230105406810568860077030306617936745218900696570264724771901543655813998473036361084995881073794086534205448277037695732951741137342967520319918750569139697438180629282771294406808272713597865586728949671377148770234274329541847316227210088360072432243923329044682272678693401086262808240551798432784213202821987673392772666952655852317322584940293046985975916509775136245417253528136585026957525680144687052930640629244508734103330148429867736796078039971696285632821204843536942453074421195635322441456526412547872371371430136332742585209267535182367619229111834307138340327094340733624422439164121565127028204110046691885663292480059035760565741328886716540623700910842178589838674381213705930329716132670454473706036307977182642909584074105722081203184628492401966445494272",
+      "minimum_orientation_leak_subset_count": "18378207537140457063792659866614362000656898078725722802076083553295268090958286433550050285213074461095599172416912757120189869250812031665474206654314115999113135572716861915647922254796609670164196012644308179882659052186968093477289189587575626038341193949921637916367267814613662952144921657706554861904344841628632821196232739171653989868137039899095706297171636353321014542855500144645002636489721657798463997047725007715080925787175705758937171319005465471185235382909445741455178725523297038184621550012671101126738589411934466980253932944851552548369502824597777151896622313453960242293514731729502936566513740323125575019110559465802825303947728043910569549329919266494428333945781884202485825888634217311434808983607127151933818279620425223283194697265644146595881519232416158614373772380107551930096240083297474966100100252317376371867238194951998041349126579185874398755345879563071461613681930756511617531693531169164150763424675103653075605781199758500381372703498949128136278265574110792401480951293324240235842935609078067729084793889664804803659842754498318757138351288558648341706627377161684743435146513759783754578853685938739518719928152300194512488011882018026104393769987731448576374063533432086968592311957731523468353735769927371132230532368493870249652697434364302135599527719893460583285787499584459561637958999251262535139821079641323791813345025862971908685672633407373387799014317149543115313877884137754699230916018743628483634034899724477581631519187304877164590678255917618170174829878660925206210244491085718642908975363462437896518263764467918569472",
+      "minimum_perfect_read_subset_count_power_of_four": 29524
+    }
+  ],
+  "leaf_erasure_threshold": 0.2324081207560017,
+  "orientation_critical_contraction": 0.43269382434061165,
+  "independent_erasures": [
+    {
+      "p": 0.01,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.9994079700000001,
+          "orientation_leak": 3.970000000000002e-06,
+          "real_only": 0.0005880600000000002
+        },
+        {
+          "level": 2,
+          "no_leak": 0.9999978986625558,
+          "orientation_leak": 1.109087616495838e-11,
+          "real_only": 2.1013263532227103e-06
+        },
+        {
+          "level": 3,
+          "no_leak": 0.9999999999735065,
+          "orientation_leak": 3.9193576862179865e-22,
+          "real_only": 2.6493640093853303e-11
+        },
+        {
+          "level": 4,
+          "no_leak": 1.0,
+          "orientation_leak": 2.2008414639897668e-42,
+          "real_only": 4.211477792511625e-21
+        },
+        {
+          "level": 6,
+          "no_leak": 1.0,
+          "orientation_leak": 2.829295599617991e-161,
+          "real_only": 6.795036767205838e-80
+        },
+        {
+          "level": 8,
+          "no_leak": 1.0,
+          "orientation_leak": 0.0,
+          "real_only": 4.60490839e-315
+        },
+        {
+          "level": 12,
+          "no_leak": 1.0,
+          "orientation_leak": 0.0,
+          "real_only": 0.0
+        },
+        {
+          "level": 16,
+          "no_leak": 1.0,
+          "orientation_leak": 0.0,
+          "real_only": 0.0
+        }
+      ]
+    },
+    {
+      "p": 0.1,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.9477,
+          "orientation_leak": 0.0037000000000000006,
+          "real_only": 0.04860000000000002
+        },
+        {
+          "level": 2,
+          "no_leak": 0.9847102599018479,
+          "orientation_leak": 7.573016123650007e-05,
+          "real_only": 0.015214009936915799
+        },
+        {
+          "level": 3,
+          "no_leak": 0.9986257741453924,
+          "orientation_leak": 1.4432288222895916e-07,
+          "real_only": 0.0013740815317254379
+        },
+        {
+          "level": 4,
+          "no_leak": 0.9999886897708716,
+          "orientation_leak": 2.2007026091430555e-12,
+          "real_only": 1.1310226927463715e-05
+        },
+        {
+          "level": 6,
+          "no_leak": 1.0,
+          "orientation_leak": 1.0623250064747015e-38,
+          "real_only": 3.53448599157084e-18
+        },
+        {
+          "level": 8,
+          "no_leak": 1.0,
+          "orientation_leak": 4.7719673990975365e-140,
+          "real_only": 3.371000446912649e-68
+        },
+        {
+          "level": 12,
+          "no_leak": 1.0,
+          "orientation_leak": 0.0,
+          "real_only": 0.0
+        },
+        {
+          "level": 16,
+          "no_leak": 1.0,
+          "orientation_leak": 0.0,
+          "real_only": 0.0
+        }
+      ]
+    },
+    {
+      "p": 0.2,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.8191999999999999,
+          "orientation_leak": 0.0272,
+          "real_only": 0.1536
+        },
+        {
+          "level": 2,
+          "no_leak": 0.8479433673408514,
+          "orientation_leak": 0.005856804896767982,
+          "real_only": 0.14619982776238077
+        },
+        {
+          "level": 3,
+          "no_leak": 0.8877947886922166,
+          "orientation_leak": 0.0010531582567256915,
+          "real_only": 0.11115205305105774
+        },
+        {
+          "level": 4,
+          "no_leak": 0.9352857356796153,
+          "orientation_leak": 0.00010812989570694624,
+          "real_only": 0.06460613442467775
+        },
+        {
+          "level": 6,
+          "no_leak": 0.9969193134993352,
+          "orientation_leak": 1.6348082055377553e-08,
+          "real_only": 0.003080670152582768
+        },
+        {
+          "level": 8,
+          "no_leak": 0.9999999807052158,
+          "orientation_leak": 3.2436779902627146e-20,
+          "real_only": 1.929478416751501e-08
+        },
+        {
+          "level": 12,
+          "no_leak": 1.0,
+          "orientation_leak": 6.396452819818415e-231,
+          "real_only": 1.7350319024482397e-112
+        },
+        {
+          "level": 16,
+          "no_leak": 1.0,
+          "orientation_leak": 0.0,
+          "real_only": 0.0
+        }
+      ]
+    },
+    {
+      "p": 0.23,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.77154077,
+          "orientation_leak": 0.040272770000000006,
+          "real_only": 0.18818646
+        },
+        {
+          "level": 2,
+          "no_leak": 0.7740586730046136,
+          "orientation_leak": 0.013181303435686843,
+          "real_only": 0.2127600235596997
+        },
+        {
+          "level": 3,
+          "no_leak": 0.7781584552082244,
+          "orientation_leak": 0.004993527362611643,
+          "real_only": 0.21684801742916393
+        },
+        {
+          "level": 4,
+          "no_leak": 0.784793112176109,
+          "orientation_leak": 0.0019171201620115442,
+          "real_only": 0.21328976766187951
+        },
+        {
+          "level": 6,
+          "no_leak": 0.8121218931468859,
+          "orientation_leak": 0.00023805713818713238,
+          "real_only": 0.18764004971492695
+        },
+        {
+          "level": 8,
+          "no_leak": 0.8738357682668118,
+          "orientation_leak": 1.4702730944647048e-05,
+          "real_only": 0.1261495290022436
+        },
+        {
+          "level": 12,
+          "no_leak": 0.9997209080711427,
+          "orientation_leak": 3.8940252838267083e-13,
+          "real_only": 0.00027909192846810554
+        },
+        {
+          "level": 16,
+          "no_leak": 1.0,
+          "orientation_leak": 4.9457946098161576e-99,
+          "real_only": 6.352301706994451e-46
+        }
+      ]
+    },
+    {
+      "p": 0.2324081207560017,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.7675918792439983,
+          "orientation_leak": 0.04146035052310969,
+          "real_only": 0.190947770232892
+        },
+        {
+          "level": 2,
+          "no_leak": 0.7675918792439984,
+          "orientation_leak": 0.013984835480642669,
+          "real_only": 0.21842328527535887
+        },
+        {
+          "level": 3,
+          "no_leak": 0.7675918792439985,
+          "orientation_leak": 0.005579996095688242,
+          "real_only": 0.22682812466031335
+        },
+        {
+          "level": 4,
+          "no_leak": 0.7675918792439984,
+          "orientation_leak": 0.0023383784469405634,
+          "real_only": 0.230069742309061
+        },
+        {
+          "level": 6,
+          "no_leak": 0.767591879243999,
+          "orientation_leak": 0.00042953802648043284,
+          "real_only": 0.2319785827295208
+        },
+        {
+          "level": 8,
+          "no_leak": 0.7675918792439996,
+          "orientation_leak": 8.013846522746412e-05,
+          "real_only": 0.23232798229077295
+        },
+        {
+          "level": 12,
+          "no_leak": 0.7675918792440094,
+          "orientation_leak": 2.8068980424066216e-06,
+          "real_only": 0.23240531385794794
+        },
+        {
+          "level": 16,
+          "no_leak": 0.7675918792440805,
+          "orientation_leak": 9.838697619626231e-08,
+          "real_only": 0.23240802236894337
+        }
+      ]
+    },
+    {
+      "p": 0.235,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.7633235981249998,
+          "orientation_leak": 0.04276209812499999,
+          "real_only": 0.19391430374999996
+        },
+        {
+          "level": 2,
+          "no_leak": 0.7605531933371146,
+          "orientation_leak": 0.014891204848470514,
+          "real_only": 0.224555601814415
+        },
+        {
+          "level": 3,
+          "no_leak": 0.7559585588809268,
+          "orientation_leak": 0.006275190161910661,
+          "real_only": 0.23776625095716242
+        },
+        {
+          "level": 4,
+          "no_leak": 0.748295314076939,
+          "orientation_leak": 0.002881496589784915,
+          "real_only": 0.24882318933327613
+        },
+        {
+          "level": 6,
+          "no_leak": 0.7134216842244168,
+          "orientation_leak": 0.0007875300636057889,
+          "real_only": 0.2857907857119775
+        },
+        {
+          "level": 8,
+          "no_leak": 0.6079194144206997,
+          "orientation_leak": 0.00041121051993697137,
+          "real_only": 0.3916693750593634
+        },
+        {
+          "level": 12,
+          "no_leak": 0.001979749527827825,
+          "orientation_leak": 0.009870871475866958,
+          "real_only": 0.9881493789963051
+        },
+        {
+          "level": 16,
+          "no_leak": 1.2314190895037825e-195,
+          "orientation_leak": 0.9210902404232606,
+          "real_only": 0.07890975957673936
+        }
+      ]
+    },
+    {
+      "p": 0.25,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.73828125,
+          "orientation_leak": 0.05078125,
+          "real_only": 0.2109375
+        },
+        {
+          "level": 2,
+          "no_leak": 0.7183593541849405,
+          "orientation_leak": 0.02105111931450665,
+          "real_only": 0.2605895265005529
+        },
+        {
+          "level": 3,
+          "no_leak": 0.6839167636971032,
+          "orientation_leak": 0.01188520282459276,
+          "real_only": 0.30419803347830415
+        },
+        {
+          "level": 4,
+          "no_leak": 0.6232386339625381,
+          "orientation_leak": 0.008762719232147213,
+          "real_only": 0.3679986468053146
+        },
+        {
+          "level": 6,
+          "no_leak": 0.3364182274701192,
+          "orientation_leak": 0.01477216566727435,
+          "real_only": 0.6488096068626064
+        },
+        {
+          "level": 8,
+          "no_leak": 0.005401857841467589,
+          "orientation_leak": 0.14040370479613673,
+          "real_only": 0.8541944373623958
+        },
+        {
+          "level": 12,
+          "no_leak": 2.348497467921868e-160,
+          "orientation_leak": 1.0,
+          "real_only": 1.5241214147511755e-17
+        },
+        {
+          "level": 16,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        }
+      ]
+    },
+    {
+      "p": 0.3,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.6517,
+          "orientation_leak": 0.08370000000000001,
+          "real_only": 0.2646
+        },
+        {
+          "level": 2,
+          "no_leak": 0.5659984448555438,
+          "orientation_leak": 0.05570333659742844,
+          "real_only": 0.3782982185470276
+        },
+        {
+          "level": 3,
+          "no_leak": 0.4173994891696233,
+          "orientation_leak": 0.06472189345021111,
+          "real_only": 0.5178786173801656
+        },
+        {
+          "level": 4,
+          "no_leak": 0.1998209875856737,
+          "orientation_leak": 0.1260112692842926,
+          "real_only": 0.6741677431300336
+        },
+        {
+          "level": 6,
+          "no_leak": 7.826075685896309e-05,
+          "orientation_leak": 0.8205859381065247,
+          "real_only": 0.17933580113661635
+        },
+        {
+          "level": 8,
+          "no_leak": 2.8187715686470306e-35,
+          "orientation_leak": 0.999999999998847,
+          "real_only": 1.1529632574288382e-12
+        },
+        {
+          "level": 12,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        },
+        {
+          "level": 16,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        }
+      ]
+    },
+    {
+      "p": 0.5,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.3125,
+          "orientation_leak": 0.3125,
+          "real_only": 0.375
+        },
+        {
+          "level": 2,
+          "no_leak": 0.0934600830078125,
+          "orientation_leak": 0.4816436767578125,
+          "real_only": 0.424896240234375
+        },
+        {
+          "level": 3,
+          "no_leak": 0.0030365261977266687,
+          "orientation_leak": 0.8742651428540599,
+          "real_only": 0.12269833094821356
+        },
+        {
+          "level": 4,
+          "no_leak": 1.1173800177225968e-07,
+          "orientation_leak": 0.9996450712888445,
+          "real_only": 0.0003548169731537754
+        },
+        {
+          "level": 6,
+          "no_leak": 6.951010763035782e-61,
+          "orientation_leak": 1.0,
+          "real_only": 3.7368580043055835e-40
+        },
+        {
+          "level": 8,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        },
+        {
+          "level": 12,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        },
+        {
+          "level": 16,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        }
+      ]
+    },
+    {
+      "p": 0.75,
+      "steps": [
+        {
+          "level": 1,
+          "no_leak": 0.05078125,
+          "orientation_leak": 0.73828125,
+          "real_only": 0.2109375
+        },
+        {
+          "level": 2,
+          "no_leak": 0.0005038559902459383,
+          "orientation_leak": 0.9719168201554567,
+          "real_only": 0.0275793238542974
+        },
+        {
+          "level": 3,
+          "no_leak": 5.114640607971129e-10,
+          "orientation_leak": 0.999996305926207,
+          "real_only": 3.693562328949056e-06
+        },
+        {
+          "level": 4,
+          "no_leak": 5.351867569683453e-28,
+          "orientation_leak": 1.0,
+          "real_only": 3.140507794253258e-18
+        },
+        {
+          "level": 6,
+          "no_leak": 9.221215911575443e-244,
+          "orientation_leak": 1.0,
+          "real_only": 4.511628995777212e-162
+        },
+        {
+          "level": 8,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        },
+        {
+          "level": 12,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        },
+        {
+          "level": 16,
+          "no_leak": 0.0,
+          "orientation_leak": 1.0,
+          "real_only": 0.0
+        }
+      ]
+    }
+  ],
+  "level2_exact": {
+    "dense_checks": [
+      {
+        "types": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "kept": 0,
+        "channel_bin": 0.0,
+        "dense_trace_distance": 0.0
+      },
+      {
+        "types": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "kept": 7,
+        "channel_bin": 0.5,
+        "dense_trace_distance": 0.49999999999999994
+      },
+      {
+        "types": [
+          0,
+          1,
+          5,
+          5
+        ],
+        "kept": 8,
+        "channel_bin": 0.57735026919,
+        "dense_trace_distance": 0.577350269189626
+      },
+      {
+        "types": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "kept": 9,
+        "channel_bin": 0.75,
+        "dense_trace_distance": 0.7499999999999993
+      },
+      {
+        "types": [
+          1,
+          2,
+          5,
+          5
+        ],
+        "kept": 10,
+        "channel_bin": 0.940898302288,
+        "dense_trace_distance": 0.9408983022879339
+      },
+      {
+        "types": [
+          0,
+          5,
+          5,
+          5
+        ],
+        "kept": 9,
+        "channel_bin": 1.0,
+        "dense_trace_distance": 1.0000000000000004
+      }
+    ],
+    "access_counts": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        120,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        560,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1604,
+        72,
+        72,
+        72,
+        0,
+        0
+      ],
+      [
+        2352,
+        672,
+        672,
+        672,
+        0,
+        0
+      ],
+      [
+        1216,
+        1976,
+        1976,
+        1976,
+        864,
+        0
+      ],
+      [
+        256,
+        2000,
+        2000,
+        2000,
+        4032,
+        1152
+      ],
+      [
+        0,
+        1026,
+        1026,
+        1026,
+        3744,
+        6048
+      ],
+      [
+        0,
+        272,
+        272,
+        272,
+        960,
+        9664
+      ],
+      [
+        0,
+        32,
+        32,
+        32,
+        96,
+        7816
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4368
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1820
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        560
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        120
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "readout_distance_counts": {
+      "0.0": [
+        1,
+        16,
+        120,
+        560,
+        1820,
+        4368,
+        8008,
+        10288,
+        6822,
+        1776,
+        192,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "0.5": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1152,
+        4896,
+        3456,
+        576,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "0.57735026919": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1152,
+        5184,
+        3528,
+        864,
+        72,
+        0,
+        0,
+        0,
+        0
+      ],
+      "0.75": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        768,
+        192,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "0.940898302288": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2304,
+        1152,
+        144,
+        0,
+        0,
+        0,
+        0
+      ],
+      "1.0": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        256,
+        1216,
+        2352,
+        1604,
+        560,
+        120,
+        16,
+        1
+      ]
+    },
+    "averages": [
+      {
+        "p": 0.1,
+        "expected_trace_distance": 3.870778439956586e-05,
+        "orientation_access_probability": 7.573016123650006e-05,
+        "full_quantum_correction_for_loss": 0.9847102599018481
+      },
+      {
+        "p": 0.2,
+        "expected_trace_distance": 0.003109626489482261,
+        "orientation_access_probability": 0.0058568048967680055,
+        "full_quantum_correction_for_loss": 0.8479433673408519
+      },
+      {
+        "p": 0.23,
+        "expected_trace_distance": 0.007105750555335996,
+        "orientation_access_probability": 0.013181303435686822,
+        "full_quantum_correction_for_loss": 0.7740586730046138
+      },
+      {
+        "p": 0.25,
+        "expected_trace_distance": 0.011476262881977235,
+        "orientation_access_probability": 0.02105111931450665,
+        "full_quantum_correction_for_loss": 0.7183593541849405
+      },
+      {
+        "p": 0.3,
+        "expected_trace_distance": 0.03135760520593929,
+        "orientation_access_probability": 0.05570333659742845,
+        "full_quantum_correction_for_loss": 0.5659984448555432
+      },
+      {
+        "p": 0.5,
+        "expected_trace_distance": 0.3281801879194458,
+        "orientation_access_probability": 0.4816436767578125,
+        "full_quantum_correction_for_loss": 0.0934600830078125
+      },
+      {
+        "p": 0.75,
+        "expected_trace_distance": 0.8986200761780753,
+        "orientation_access_probability": 0.9719168201554567,
+        "full_quantum_correction_for_loss": 0.0005038559902459383
+      },
+      {
+        "p": 0.9,
+        "expected_trace_distance": 0.9965133572509708,
+        "orientation_access_probability": 0.9998295080626125,
+        "full_quantum_correction_for_loss": 2.020497516999996e-07
+      }
+    ]
+  }
+}

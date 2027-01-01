@@ -1,0 +1,264 @@
+{
+  "geometry": {
+    "ray_count": 11,
+    "rays": [
+      [
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        -1,
+        2
+      ],
+      [
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        2,
+        2,
+        -1,
+        0
+      ]
+    ],
+    "births": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "initial_pair_intersections": 36,
+    "initial_cells": 9,
+    "boundary_triangles": 18,
+    "common_affine_determinant_volume": "65/18",
+    "circuit_count": 231,
+    "moves": 255,
+    "triangulations": 135,
+    "cycle_rank": 121,
+    "squares": 150,
+    "square_rank": 119,
+    "mod_square_rank": 2,
+    "unique_tetrahedra": 109,
+    "strict_tetrahedra": 9,
+    "strict_states": [
+      0
+    ],
+    "square_holonomy_types": {
+      "(2, 2)": 79,
+      "(3,)": 71
+    },
+    "root_based_square_group_order": 19958400,
+    "singlet_dim_with_spectator": 132,
+    "square_invariant_singlet_dim": 0,
+    "shortest_nonsquare_cycle": [
+      14,
+      38,
+      63,
+      85,
+      94,
+      98,
+      105,
+      117,
+      127,
+      121,
+      109,
+      100,
+      95,
+      87,
+      67,
+      41,
+      14
+    ],
+    "shortest_nonsquare_holonomy": [
+      [
+        1,
+        3,
+        5,
+        2,
+        6,
+        4,
+        7
+      ]
+    ],
+    "root_square": [
+      0,
+      1,
+      11,
+      5,
+      0
+    ],
+    "root_square_holonomy": [
+      [
+        0,
+        2,
+        3
+      ]
+    ]
+  },
+  "virtual": {
+    "fourth_order_coefficient": 3,
+    "leading_source_slope_coefficient": 1.7320508075688772,
+    "rings": [
+      {
+        "t": 0.1,
+        "energy_phase_zero": -0.019992316441014294,
+        "energy_phase_plus": -0.019709589778269015,
+        "energy_phase_minus": -0.019709589778269015,
+        "splitting_over_t4": 2.8272666274527927,
+        "source_slope_plus": 0.00016336902252215863,
+        "source_slope_minus": -0.00016336902252215863,
+        "source_slope_over_t4": 1.633690225221586
+      },
+      {
+        "t": 0.05,
+        "energy_phase_zero": -0.004999876246782806,
+        "energy_phase_plus": -0.004981404590365573,
+        "energy_phase_minus": -0.004981404590365573,
+        "splitting_over_t4": 2.9554650267572806,
+        "source_slope_plus": 1.0665204843320238e-05,
+        "source_slope_minus": -1.0665204843320238e-05,
+        "source_slope_over_t4": 1.7064327749312378
+      },
+      {
+        "t": 0.02,
+        "energy_phase_zero": -0.0007999994888188719,
+        "energy_phase_plus": -0.0007995206389013255,
+        "energy_phase_minus": -0.0007995206389013255,
+        "splitting_over_t4": 2.992811984665216,
+        "source_slope_plus": 2.764645257393621e-07,
+        "source_slope_minus": -2.764645257393621e-07,
+        "source_slope_over_t4": 1.7279032858710133
+      },
+      {
+        "t": 0.01,
+        "energy_phase_zero": -0.0001999999920031999,
+        "energy_phase_plus": -0.0001999700099957021,
+        "energy_phase_minus": -0.0001999700099957021,
+        "splitting_over_t4": 2.9982007497802305,
+        "source_slope_plus": 1.731012165633153e-08,
+        "source_slope_minus": -1.731012165633153e-08,
+        "source_slope_over_t4": 1.731012165633153
+      }
+    ],
+    "dynamical_flux": [
+      {
+        "electric_hopping": 1e-06,
+        "ground_energy": -0.01999232333492094,
+        "positive_orientation_flux": [
+          1.2233751612044885e-05,
+          1.2233751607082341e-05,
+          0.9999755324967815
+        ],
+        "negative_orientation_flux": [
+          1.2233751612033094e-05,
+          0.9999755324967768,
+          1.2233751612013567e-05
+        ]
+      },
+      {
+        "electric_hopping": 2e-05,
+        "ground_energy": -0.019995237874039666,
+        "positive_orientation_flux": [
+          0.005432853276869031,
+          0.005432853276797917,
+          0.9891342934463335
+        ],
+        "negative_orientation_flux": [
+          0.005432853276874189,
+          0.9891342934462516,
+          0.005432853276873997
+        ]
+      },
+      {
+        "electric_hopping": 0.0002,
+        "ground_energy": -0.020231494695141208,
+        "positive_orientation_flux": [
+          0.21203577636307488,
+          0.21203577636317297,
+          0.5759284472737523
+        ],
+        "negative_orientation_flux": [
+          0.21203577636298288,
+          0.5759284472739035,
+          0.2120357763631144
+        ]
+      }
+    ]
+  }
+}
