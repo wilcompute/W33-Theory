@@ -331,3 +331,13 @@ R = [json.load(open(p)) for p in glob.glob(os.path.join(D6, "toe_pass13176_su3_5
 for L, c in ((4, B), (6, A)): z = sorted((r["K"], r["order"]) for r in R if r["L"] == L and r["start"] == "cold" and r["K"] <= 2); ax[2].plot(*zip(*z), "o-", color=c, ms=5, label="side %d" % L)
 ax[2].plot(*zip(*[(r["K"], r["order"]) for r in R if r["start"] == "hot"]), "o", color=A, mfc="none", ms=10, label="side 6, disordered start"); ax[2].set_xlabel("strength of hopping"); ax[2].set_ylabel("order between families"); ax[2].legend(frameon=False, fontsize=7.5)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_depth.pdf")); f.savefig(os.path.join(H, "fig_depth.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.8, 3.1)); D7 = os.path.join(H, "..", "..", "data"); J7 = lambda n: json.load(open(os.path.join(D7, "toe_pass13177_" + n + ".json"))); P = [(0, 1), (-1.05, -.35), (.95, -.5), (.25, .05)]; h = (0, -1.25)
+for i in range(4):
+    for j in range(i): ax[0].plot(*zip(P[i], P[j]), color=A, lw=2)
+    ax[0].plot(*zip(P[i], h), color=B, lw=1.6, ls="--")
+ax[0].plot(*zip(*P), "o", color="k", ms=7); ax[0].plot(*h, "o", color=B, ms=10); ax[0].text(.12, -1.33, "centre, one tick later", fontsize=8); ax[0].axis("off"); ax[0].set_xlim(-1.2, 1.5)
+q = J7("history"); r = J7("regulated"); v = [q["five places, equal L18"]["explained"], q["unequal L18"]["explained"], r[2]["explained"]]; ax[1].bar(range(3), [100 * x for x in v], color=[A, A, "0.65"], width=.6); ax[1].set_xticks(range(3)); ax[1].set_xticklabels(["trees,\nequal", "trees,\nunequal", "test with\nknown answer"], fontsize=8); ax[1].set_ylabel("share of Einstein's table (%)"); ax[1].set_ylim(0, 105)
+for o in J7("split")["runs"]:
+    if o["sea"] == 0 and o["al"] > 0: ax[2].plot(o["x"], o["al"], "o" if o["left"] == [12] else "x", color=A if o["left"] == [12] else "0.5", ms=8)
+ax[2].set_yscale("log"); ax[2].set_xlabel("weight of family sharing"); ax[2].set_ylabel("weight of a side standing alone"); ax[2].plot([], [], "o", color=A, label="our law"); ax[2].plot([], [], "x", color="0.5", label="other law"); ax[2].set_ylim(.03, 2.6); ax[2].legend(frameon=False, fontsize=8, loc="upper left", ncol=2)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_fiveplaces.pdf")); f.savefig(os.path.join(H, "fig_fiveplaces.png"), dpi=110)
