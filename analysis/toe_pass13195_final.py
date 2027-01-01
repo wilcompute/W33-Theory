@@ -4,8 +4,8 @@ import numpy as np
 import toe_pass13194_four as F
 import toe_pass13195_five as G
 import toe_pass13195_judge as J
-CASE = dict(T=((0, 1, 1, 3, 3), (2, 3, 4), ((3, 2),)), T0=((0, 1, 1, 3, 3), (2, 3, 4), ()), B=((1, 1, 2, 2, 3), (0, 2, 3), ()), C=((0, 1, 1, 2, 2), (0, 3, 4), ()))
-make = lambda k, s: G.W(CASE[k][0], (0, 4, 2, 3), CASE[k][1], np.random.default_rng(s), CASE[k][2])
+CASE = dict(T=((0, 1, 1, 3, 3), (2, 3, 4), ((3, 2),)), T0=((0, 1, 1, 3, 3), (2, 3, 4), ()), B=((1, 1, 2, 2, 3), (0, 2, 3), ()), C=((0, 1, 1, 2, 2), (0, 3, 4), ()), A=((0, 1, 2, 3, 3), (3, 3, 4), ()), S=((0, 0, 0, 1, 3), (0, 2, 4), ()))
+make = lambda k, s: G.W(CASE[k][0], (4, 3, 2, 1) if k == "S" else (0, 4, 2, 3), CASE[k][1], np.random.default_rng(s), CASE[k][2])
 def stable(b): return dict(V=b.ten()[0], Vdual=b.ten()[3], two=max(max(b.two(c)[0][:2]) for c in range(5)), three=max(b.low(c)[0] for c in range(5)))
 def table(b): return dict(h1V=[b.ten(c)[1] for c in range(5)], h1Vd=[b.ten(c)[2] for c in range(5)], fivebar=[b.two(c)[0][2] + b.low(-c % 5)[2] for c in range(5)], five=[b.two(c)[0][3] + b.low(-c % 5)[1] for c in range(5)])
 if __name__ == "__main__":
