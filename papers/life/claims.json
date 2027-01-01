@@ -14495,5 +14495,194 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/replicavac.py",
   "kill": "a failed eigenvalue residual or incompatible limiting fixed-order score"
+ },
+ {
+  "id": "L2072",
+  "claim": "Continuous phase energy rounds to binary Lorentz minima for lock K>8g/5 by exact rounding bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/binary.py",
+  "kill": "a lower nonbinary phase under certified lock"
+ },
+ {
+  "id": "L2073",
+  "claim": "Two-route coherent pair-transfer mediator supplies positive binary locking energy",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/binary.py",
+  "kill": "a phase energy violating its locking lower bound"
+ },
+ {
+  "id": "L2074",
+  "claim": "All 4^10 angle assignments yield discrete critical lock K/g=34/625, distinct from continuous necessary bound",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/binary.py",
+  "kill": "a lower discrete competitor above threshold"
+ },
+ {
+  "id": "L2075",
+  "claim": "Projected dynamical clock on 2798 symmetry orbits can preserve or destroy Lorentz selection depending on flip strength",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/binary.py",
+  "kill": "a differing ground distribution under same lock and flip"
+ },
+ {
+  "id": "L2076",
+  "claim": "Gauge-invariant relational Z4 reference isometry preserves physical link shifts, repairing bare vertex-sign ambiguity",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/binary.py",
+  "kill": "a gauge-dependent relative link state or failed shift relation"
+ },
+ {
+  "id": "L2077",
+  "claim": "Full signed-star K5 minima have four exact null spokes, six spatial intervals 2/3 and other minima one null edge; general Kn full star also null",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/nullglue.py",
+  "kill": "an interval violating the signed inverse metric formula"
+ },
+ {
+  "id": "L2078",
+  "claim": "All fifty minimum metric patterns are distinguished by any common tetrahedral face; equal-face matching is unique label transport",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/nullglue.py",
+  "kill": "two equal face restrictions among distinct minima"
+ },
+ {
+  "id": "L2079",
+  "claim": "Cone over boundary four-simplex has S4 facet holonomy and selects only the two global-sign full-null metrics; boundary five-simplex has none",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/nullglue.py",
+  "kill": "a different holonomy or compatible minimum census"
+ },
+ {
+  "id": "L2080",
+  "claim": "Freudenthal four-tori L3 and L5 have C5 and trivial facet holonomy respectively, giving zero and fifty rigid minima",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/nullglue.py",
+  "kill": "a mismatched periodic facet permutation or count"
+ },
+ {
+  "id": "L2081",
+  "claim": "For side not divisible by five, L cubed edge-disjoint dual winding cycles force at least L cubed mismatched faces, squared separation at least 4/27",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/nullglue.py",
+  "kill": "a simultaneous rigid matching violating winding obstruction"
+ },
+ {
+  "id": "L2082",
+  "claim": "One-tick four forward tetrahedral null directions limit isotropic Weyl speed to one third via positive effect operators and distinct shift differences",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/nullwalk.py",
+  "kill": "a positive rank-two effect decomposition exceeding bound"
+ },
+ {
+  "id": "L2083",
+  "claim": "Four-channel tetra SIC reflection walk attains limiting slope 1/3, opposite-frame alternating budget inradius 1/sqrt3",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/nullwalk.py",
+  "kill": "a violated unitary or small-momentum cone check"
+ },
+ {
+  "id": "L2084",
+  "claim": "Raw signed K5 scalar stencil has 39621/64000 sampled primitive momenta with no real frequency",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/cone.py",
+  "kill": "a different real-root census"
+ },
+ {
+  "id": "L2085",
+  "claim": "Strict finite-range 128-dimensional reflection unitary has chosen exterior spinor and four-dimensional transverse Maxwell branch with common exact dispersion",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/cone.py",
+  "kill": "a failing reflection intertwiner or transverse invariance"
+ },
+ {
+  "id": "L2086",
+  "claim": "Both selected signed star metrics are recovered in leading shifted cone under supplied coframe calibration, with quadratic slope error",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/cone.py",
+  "kill": "a mode disagreement in the full shifted null tensor"
+ },
+ {
+  "id": "L2087",
+  "claim": "All Lorentzian K5 minima have null exchange planes and naive omitted sectional-curvature terms lose finite scalar contributions",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/orientaction.py",
+  "kill": "a vanishing omitted scalar functional on a selected pattern"
+ },
+ {
+  "id": "L2088",
+  "claim": "Unsigned tree occupation pair phase weighted by unnormalized curvature numerator over pair probability gives full Lorentzian scalar contraction without dividing by plane area",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/orientaction.py",
+  "kill": "a curvature tensor failing the exact scalar expectation"
+ },
+ {
+  "id": "L2089",
+  "claim": "Local frame boost invariance forces opposite temporal and spatial linear curvature weights in supplied Lorentz metric",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/orientaction.py",
+  "kill": "a boost-invariant independent linear contraction"
+ },
+ {
+  "id": "L2090",
+  "claim": "Actual two-clock fermion mediator favors relative orientation sign of local phase product and can reverse with geometry or wrapping",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/orientaction.py",
+  "kill": "a tested phase case inconsistent with mediator spectrum"
+ },
+ {
+  "id": "L2091",
+  "claim": "Gauge-covariant disjoint tree/cotree hopping induces second-order virtual Ising link energy; full 8000-state triangle agrees with flux cost",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/glue.py",
+  "kill": "a failing Gauss covariance or triangle energy comparison"
+ },
+ {
+  "id": "L2092",
+  "claim": "Planar bipartite ground defect energy is exactly minimum syndrome repair chain cost, checked all 512 syndromes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/glue.py",
+  "kill": "a different independently computed minimum correction length"
+ },
+ {
+  "id": "L2093",
+  "claim": "Exact three-dimensional cube short-time trion amplitude is the symmetric cube of the sum of two ordered one-body paths with coefficient 90",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/reciprocal.py",
+  "kill": "a physical CAR transfer coefficient violating the path identity"
+ },
+ {
+  "id": "L2094",
+  "claim": "Negative Z2 flux cancels scalar leading transfer but noncommuting link rotations restore pure opposite-payload amplitude -90; reciprocal quantum fields evolve",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/reciprocal.py",
+  "kill": "a nonzero scalar leading amplitude or missing opposite-payload channel"
+ },
+ {
+  "id": "L2095",
+  "claim": "Finite continuously covariant Hamiltonian with exact balanced Schmidt product ground necessarily has both extreme rank-one products as ground",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/quantumflavor.py",
+  "kill": "a counterexample to orbit Fourier projection"
+ },
+ {
+  "id": "L2096",
+  "claim": "Local discrete swap and ternary replacement parent exactly selects three or nine balanced phase branch spans and penalizes rank-one products extensively",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/quantumflavor.py",
+  "kill": "an unaccounted ground vector in specified chain length range"
+ },
+ {
+  "id": "L2097",
+  "claim": "Local discrete parent finite gaps match the constructed ground kernels; uniform positivity via supplied block-injective parent comparison",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/quantumflavor.py",
+  "kill": "a finite spectrum failing kernel or claimed comparison"
+ },
+ {
+  "id": "L2098",
+  "claim": "Ground superpositions have exponentially bounded local distance to classical phase-branch mixtures, six records discriminate branches above .9978 success",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/quantumflavor.py",
+  "kill": "a branch overlap or trace-distance bound violating formula"
  }
 ]
