@@ -3,6 +3,9 @@ import json, math, os, shutil, subprocess,sys,tempfile
 from pathlib import Path
 src=Path(__file__).resolve().parent
 jobs=[('torus_hodge','run.py','results.json'),('discriminant','run.py','results.json'),('arrow','arrow.py','arrow.json'),('clock','clock.py','clock.json'),('force','mobileforce.py','mobileforce.json'),('h27','h27.py','h27.json'),('h27','spectral_cert.py','spectral_cert.json'),('tree','tree.py','tree.json'),('family','familylock.py','familylock.json'),('family','familycontact.py','familycontact.json')]
+if len(sys.argv)>1:
+ jobs=[j for j in jobs if j[0] in sys.argv[1:] or j[1] in sys.argv[1:]]
+ assert jobs, 'no requested verifier'
 def compare(a,b,p='$'):
  if isinstance(a,bool) or isinstance(b,bool):assert a==b,p
  elif isinstance(a,(int,float)) and isinstance(b,(int,float)):
@@ -27,6 +30,21 @@ def audit(folder,script,a,b):
     assert low([0,0,0]) < low([0,2,3])-.004
     assert low([0,1,4]) < low([0,2,3])-.0003
    assert all(r['gradient']<1e-6 for r in x)
+ elif folder=='force':
+  for x in (a,b):
+   assert x['physical_states']==908648 and x['forward_gauge_hops']==1275192 and x['forward_plaquette_moves']==4275845
+   for z in x['cases']:
+    for q in z.get('full_evolutions',[]):
+     assert q['energy_conservation_residual']<1e-8 and q['gauss_expectation_residual']<1e-8 and q['spectral_residual']<1e-7
+     if q['feshbach_bound'] is not None:assert q['projected_error']<=q['feshbach_bound']+1e-9
+  compare(a['periodic_radiative_residue'],b['periodic_radiative_residue'])
+  for i,(x,y) in enumerate(zip(a['cases'],b['cases'])):
+   for k in x:
+    if k=='full_evolutions':
+     for j,(u,v) in enumerate(zip(x[k],y[k])):
+      for key in ('h','feshbach_bound','moved_prob'):compare(u[key],v[key],f'case{i}.evolution{j}.{key}')
+      if u['feshbach_bound'] is not None:compare(u['projected_error'],v['projected_error'],f'case{i}.evolution{j}.projected_error')
+    else:compare(x[k],y[k],f'case{i}.{k}')
  elif script=='h27.py':
   compare(a['exact'],b['exact'])
   # branch-cut argument of negative real eigenvalue may display ±pi

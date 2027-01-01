@@ -54,6 +54,7 @@ def sector(B,C,P,tree,ch,S,R,Q,v,U,K):
     M=sparse.coo_matrix((np.ones(len(rr)),(rr,cc)),shape=(m,m)).tocsr()
     H=sparse.diags(U*np.sum(E.astype(float)**2,axis=1)/(2*S)+K*S*P.shape[1])-(K*S/2)*(M+M.T)
     vals,vec=eigsh(H,k=2,which='SA',tol=1e-12,v0=np.ones(m))
+    order=np.argsort(vals); vals,vec=vals[order],vec[:,order]
     vec0=vec[:,0];vec0*=np.sign(vec0[np.argmax(abs(vec0))])
     return dict(idx=idx,n=n,E=E,lookup=lookup,powers=powers,H=H,evals=vals,ground=vec0,plaquette=len(rr),v=v,q=q)
 
@@ -111,7 +112,10 @@ def run_case(shape,S,Q,U=1.,K=1.,coupled=True):
       d0=float(min(s['evals'][1] for s in ss)-max(es));degmax=max(np.count_nonzero(B,axis=1));couples=[]
       for h in [.025,.10,.25]:
         H=H0-h*M
-        e,W=eigsh(H,k=n,which='SA',tol=2e-11,v0=np.ones(offsets[-1]))
+        e,W=eigsh(H,k=n,which='SA',tol=2e-11,v0=np.random.default_rng(20270101).normal(size=offsets[-1]))
+        order=np.argsort(e);e,W=e[order],W[:,order]
+        spectral_residual=float(np.max(np.linalg.norm(H@W-W*e,axis=0)))
+        assert spectral_residual<1e-7
         model=np.diag(es)-h*proj
         evals=np.linalg.eigvalsh(model); err=float(max(abs(e-evals)))
         bo=np.array([ss[i]['ground']@W[offsets[i]:offsets[i+1],:] for i in range(n)])
@@ -126,7 +130,7 @@ def run_case(shape,S,Q,U=1.,K=1.,coupled=True):
         for i in range(n):eobs+=(abs(psi[offsets[i]:offsets[i+1]])**2)@ss[i]['E']
         qobs=sum(p*s['q'] for p,s in zip(prob,ss));res=float(max(abs(B@eobs-qobs)))
         enerr=float(abs(np.vdot(psi,H@psi).real-np.vdot(init,H@init).real))
-        couples.append(dict(h=h,projected_error=err,feshbach_bound=bound,max_excited_leakage=float(max(leakage)),
+        couples.append(dict(h=h,spectral_residual=spectral_residual,projected_error=err,feshbach_bound=bound,max_excited_leakage=float(max(leakage)),
                             moved_prob=1-prob[0],gauss_expectation_residual=res,energy_conservation_residual=enerr))
       d['isolated_field_band_gap']=d0; d['full_evolutions']=couples
     return d
