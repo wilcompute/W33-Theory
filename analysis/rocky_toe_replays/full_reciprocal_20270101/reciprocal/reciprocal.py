@@ -134,10 +134,22 @@ for d0 in [.4,1.,2.7]:
     diff=(la-lm)/beta
     assert diff+1e-10>=lower>0
     min_margin=min(min_margin,diff-lower)
-   h0=.001;em=np.linalg.eigvalsh(hq(north,np.cos(h0)*north+np.sin(h0)*east))
-   stiffness=2*(la-logsumexp(-beta*em))/(beta*h0*h0)
+   # Use the exact finite-temperature spectral susceptibility instead of subtracting nearly
+   # equal partition logarithms at tiny angle (platform-dependent cancellation).
+   ev, Uv=np.linalg.eigh(hq(north,north)); prob=np.exp(-beta*ev-la)
+   Hprime=-d0/2*np.kron(eye,G[0].conj())
+   Hsecond=d0/2*np.kron(eye,G[4].conj())
+   hp=Uv.conj().T@Hprime@Uv
+   hpp=Uv.conj().T@Hsecond@Uv
+   diff=ev[None,:]-ev[:,None]
+   close=abs(diff)<1e-7
+   coef=np.empty_like(diff)
+   coef[close]=beta*np.broadcast_to(prob[:,None],diff.shape)[close]
+   ii,jj=np.where(~close)
+   coef[ii,jj]=(prob[ii]-prob[jj])/diff[ii,jj]
+   stiffness=float(np.dot(prob,hpp.diagonal().real)-np.sum(coef*abs(hp)**2)+beta*float(np.dot(prob,hp.diagonal().real))**2)
    klower=4*j0*(1-np.exp(-beta*d0))**2*np.exp(-la)
-   assert stiffness+1e-8>=klower>0
+   assert stiffness+1e-10>=klower>0
    thermal.append(dict(delta=d0,J=j0,beta=beta,free_energy_stiffness=stiffness,analytic_lower_bound=klower,minimum_margin=min_margin))
 # Uniform aligned-record network: physical time reversal makes conjugate bond equivalent
 # to the same ordinary quadrupole contraction. Distinct edges cannot cancel two flips.
