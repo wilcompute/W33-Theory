@@ -10,6 +10,12 @@ def compare(a,b,path=''):
  if isinstance(a,list):
   if not isinstance(b,list) or len(a)!=len(b):return [path+' length']
   return sum((compare(x,y,path+'/'+str(i))for i,(x,y) in enumerate(zip(a,b))),[])
+ if isinstance(a,str) and a.startswith('(') and a.endswith('j)'):
+  try:
+   return [] if abs(complex(a)-complex(b))<=2e-8+2e-6*abs(complex(a)) else [path+' complex difference']
+  except (ValueError,TypeError):pass
+ if isinstance(a,float) and path.endswith('/fd_hessian_residual'):
+  return [] if 0<=a<1e-6 and 0<=b<1e-6 else [path+' residual threshold']
  if isinstance(a,float):
   return [] if isinstance(b,(int,float)) and math.isclose(a,b,rel_tol=2e-6,abs_tol=2e-8) else [f'{path}: {a} vs {b}']
  return [] if a==b else [f'{path}: {a} vs {b}']

@@ -96,7 +96,8 @@ def compact_case(S,Q,R,h):
     bound=2*(R+Q); width=2*bound+1;dim=width**3;powers=width**np.arange(3,dtype=np.int64)
     idx=np.arange(dim,dtype=np.int64);n=idx[:,None]//powers[None,:]%width-bound
     ene=n@C.T;sectors=[]
-    vals,V=np.linalg.eigh(F.T@F);g=V[:,np.flatnonzero(vals>1e-9)[0]];w=math.sqrt(vals[vals>1e-9][0])
+    g=np.array([1.,1.,-1.,-1.])/2; w=2.
+    assert np.array_equal(F.T@F@g,4*g) and np.linalg.norm(g)==1
     for v in range(4):
       e=ene+Q*ev[v];mask=np.max(abs(e),axis=1)<=R;I=idx[mask];nn=n[mask];ee=e[mask];mm=len(I)
       ell=np.zeros(4,int);ell[0]+=Q;ell[v]-=Q
