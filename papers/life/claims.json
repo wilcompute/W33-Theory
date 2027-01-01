@@ -16777,5 +16777,54 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13188_low.py",
   "kill": "a low top without such a large direction"
+ },
+ {
+  "id": "L2398",
+  "claim": "Without contact the turn to three SU(3) is the lowest of all turns for net matter between zero and the number of net carriers, shown by a branch and bound over the whole cell of turns in ordinary computer arithmetic",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_proof.py",
+  "kill": "a turn of lower energy in this range"
+ },
+ {
+  "id": "L2399",
+  "claim": "One E8 with the labels of the two heights turned by plus and minus x and the third label not turned keeps exactly our twelve carriers and only the quark group light for x from 0.39 to 0.42, after a test of all mirror images of the best turn",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_orbit.py",
+  "kill": "a state of lower energy for x in this range"
+ },
+ {
+  "id": "L2400",
+  "claim": "In the world with one E8 the three strengths miss by 2.0 to 2.6 units when all copies on the circle are counted",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_rescue.py",
+  "kill": "a correction of this size that is left out here"
+ },
+ {
+  "id": "L2401",
+  "claim": "Counting all copies on the circle moves the ratios that work for four sets to 1.03 to 1.40 for five and 1.25 to 1.86 for six sets of carrier type when the lightest turned carrier has 1e17 GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_stress.py",
+  "kill": "a second order running that moves the ranges again"
+ },
+ {
+  "id": "L2402",
+  "claim": "Spreading a height over two or three directions does not stop its carriers from merging because the lowest energy of the E8 cost is zero in a state that merges",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_merge.py",
+  "kill": "a restriction on the heights that forbids this state"
+ },
+ {
+  "id": "L2403",
+  "claim": "Among the exceptional parents the cubic cost at ratio one needs at least three family labels so E8 is the smallest",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_other.py",
+  "kill": "a smaller parent with the same cubic cost"
+ },
+ {
+  "id": "L2404",
+  "claim": "If the energy of empty space is the partner of four-volume then a pattern of events more even than chance makes its spread 1e31 times too large while chance gives about ten times the seen value",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_other.py",
+  "kill": "an origin of this energy that does not use the partner relation"
  }
 ]

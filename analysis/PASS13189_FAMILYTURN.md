@@ -1,0 +1,5 @@
+# Pass 13189 (Claude track)
+
+Counting rule: border at q/u = 1.0202 (rival with 22 forces), parity of u and q hides it below u = 49; branch and bound over the alcove proves the trinification turn global minimum for q/u in [0, 1] (floating point). REOPENS one E8 (13188 said closed): family phases (x, -x, 0), 0 on the label without height, ns = 1, mixed carriers stopped at the point: x = .39 to .42 gives 12 forces and only the quark nine light, all Weyl images tested, three contact strengths; x = 2/5 lies inside. Strengths miss 2.0 to 2.6 with all KK towers. LOOSENS 13186 to 13188: with towers windows at 1.04e17 are 1.03 to 1.40 (a = 20), 1.25 to 1.86 (a = 24). Merging not stopped by E8 cost in 1, 2, 3 directions (energy 0). E8 smallest parent with the cubic. Even event pattern: vacuum energy spread 1e31 too large if conjugate to volume; graininess irrelevant at the start.
+
+Builds on Passes 13186 to 13188. Scripts: toe_pass13189_{proof,label,rescue,stress,orbit,merge,other}.py; data/toe_pass13189_*.json; tests/test_toe_pass13189.py.

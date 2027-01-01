@@ -1755,5 +1755,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13188_meet.py",
   "kill": "a second order running that changes this list"
+ },
+ {
+  "id": "I184",
+  "claim": "The trinification turn is the global minimum for net fundamental over net adjoint states from 0 to 1, by branch and bound over the full cell, with the true border at 1.02",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_proof.py",
+  "kill": "a turn of lower energy in this range"
+ },
+ {
+  "id": "I185",
+  "claim": "A single E8 with family phases plus and minus x and zero keeps the twelve carriers and only the quark nonets light for x from 0.39 to 0.42",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_orbit.py",
+  "kill": "a state of lower energy for x in this range"
+ },
+ {
+  "id": "I186",
+  "claim": "In that world the couplings miss by 2.0 to 2.6 units with all towers included",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13189_rescue.py",
+  "kill": "a correction of this size that is left out here"
  }
 ]

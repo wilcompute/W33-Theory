@@ -1,0 +1,79 @@
+{
+ "chain": {
+  "E7": {
+   "labels": 2,
+   "sets27": 2,
+   "sets27bar": 1,
+   "sets78": 1,
+   "cubic": false,
+   "rule": "1 > 10",
+   "works": false
+  },
+  "E8": {
+   "labels": 3,
+   "sets27": 3,
+   "sets27bar": 3,
+   "sets78": 2,
+   "cubic": true,
+   "rule": "5 > 22",
+   "works": false
+  },
+  "E9": {
+   "labels": 4,
+   "sets27": 4,
+   "sets27bar": 6,
+   "sets78": 5,
+   "cubic": true,
+   "rule": "17 > 38",
+   "works": false
+  },
+  "E10": {
+   "labels": 5,
+   "sets27": 5,
+   "sets27bar": 10,
+   "sets78": 11,
+   "cubic": true,
+   "rule": "41 > 58",
+   "works": false
+  },
+  "E11": {
+   "labels": 6,
+   "sets27": 6,
+   "sets27bar": 15,
+   "sets78": 21,
+   "cubic": true,
+   "rule": "81 > 82",
+   "works": false
+  }
+ },
+ "rest": {
+  "0,0": 1.0666666666666667,
+  "1,0": 1.2666666666666666,
+  "3,0": 1.6666666666666667,
+  "0,1": 1.8666666666666667,
+  "4,0": 1.8666666666666667,
+  "4,5": 5.866666666666666
+ },
+ "even": {
+  "chance": {
+   "spread": 7.061648188687239e+121,
+   "energy_over_seen": 12.313913043478262,
+   "start": {
+    "1e+13": 1.68656105983497e-11,
+    "3e+14": 1.5179049538514728e-08,
+    "1e+17": 0.0016865610598349697
+   }
+  },
+  "even": {
+   "spread": 2.43601275484222e+91,
+   "energy_over_seen": 3.5696250590757925e+31,
+   "start": {
+    "1e+13": 3.417846752146255e-14,
+    "3e+14": 1.684828587821645e-10,
+    "1e+17": 0.00034178467521462546
+   }
+  },
+  "share_kept_to_match_seen": null,
+  "needed_evenness_for_ripples": 4.6e-05
+ }
+}
