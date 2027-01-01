@@ -14,10 +14,13 @@ target=np.array([7e-6,.0036,9.5e-4,.019,.013,.225,.041,.0037,3.e-5])
 keys=['ut','ct','db','sb','bt','us','cb','ub','absJ']
 def calc(up,down):
     U,s,_=np.linalg.svd(up);V,t,_=np.linalg.svd(down)
-    assert min(s)>0 and min(t)>0
+    if s[-1]<=1e-10*s[0] or t[-1]<=1e-10*t[0]:return None
     if min(np.abs(np.diff(s))/s[0])<1e-9 or min(np.abs(np.diff(t))/t[0])<1e-9:return None
     C=U[:,::-1].conj().T@V[:,::-1];J=np.imag(C[0,0]*C[1,1]*C[0,1].conj()*C[1,0].conj())
-    return np.array([s[2]/s[0],s[1]/s[0],t[2]/t[0],t[1]/t[0],t[0]/s[0],abs(C[0,1]),abs(C[1,2]),abs(C[0,2]),abs(J)]),J
+    row=np.array([s[2]/s[0],s[1]/s[0],t[2]/t[0],t[1]/t[0],t[0]/s[0],abs(C[0,1]),abs(C[1,2]),abs(C[0,2]),abs(J)])
+    row[row<1e-12]=0.
+    if abs(J)<1e-12:J=0.
+    return row,J
 def summary(arr):
     arr=np.array(arr)
     inside=(arr>=target/3)&(arr<=target*3)
@@ -41,7 +44,8 @@ def ray_scan(coeff0,coeff1,label,allrays=rays,rhos=(1.,1/16,1/8)):
                 down=D@np.concatenate([A[k]@D,B[l]@D],axis=1)@Q/np.sqrt(2)
                 if np.linalg.norm(down)<1e-12:
                     degenerate+=len(allrays);continue
-                if np.linalg.matrix_rank(down)<3:
+                sv=np.linalg.svd(down,compute_uv=False)
+                if sv[-1]<=1e-10*sv[0]:
                     degenerate+=len(allrays);continue
                 for m,up in enumerate(U):
                     rez=calc(up,down)
@@ -50,7 +54,7 @@ def ray_scan(coeff0,coeff1,label,allrays=rays,rhos=(1.,1/16,1/8)):
         ar=np.array(vals);base=summary(ar);base.update(rho=rho,zero_rank_deficient_or_degenerate=degenerate,sign_pos=int((np.array(js)>1e-10).sum()),sign_neg=int((np.array(js)<-1e-10).sum()))
         # nearest only diagnostic after enumeration, not proposed model
         d=np.linalg.norm(np.log(np.maximum(ar,1e-50)/target),axis=1)
-        ix=np.flatnonzero(d<=d.min()+1e-9)[0]
+        ix=np.flatnonzero(d<=d.min()+1e-7)[0]
         base.update(all9_indices=[ind[v] for v in np.flatnonzero(((ar>=target/3)&(ar<=target*3)).all(1))],all9_values=[dict(zip(keys,ar[v].tolist())) for v in np.flatnonzero(((ar>=target/3)&(ar<=target*3)).all(1))],nearest_indices=ind[ix],nearest_values=dict(zip(keys,ar[ix].tolist())),nearest_log_distance=float(d[ix]))
         rows.append(base)
     return dict(label=label,rows=rows)
@@ -111,7 +115,7 @@ def lepton_escape(A,B,allrays,choices,rho):
         good=np.argwhere(valid&(matches==7))
         d=np.linalg.norm(np.log(np.maximum(rr,1e-50)/targetl),axis=-1)
         d[~valid]=np.inf
-        t,p=np.argwhere(d<=d.min()+1e-8)[0]
+        t,p=np.argwhere(d<=d.min()+1e-7)[0]
         out.append(dict(quark_indices=[i,j,k,l,m],cases=int(valid.sum()),all7=len(good),best_factor3=int(matches[valid].max()),nearest_indices=[pairs[t],ind[p]],nearest_values=dict(zip(keyl,rr[t,p].tolist())),nearest_distance=float(d[t,p]),all7_indices=[[pairs[t],ind[p]] for t,p in good]))
     return out
 def main():
