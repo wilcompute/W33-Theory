@@ -1,0 +1,101 @@
+\section{Reciprocal exchange geometry: harmonic duality, quadratic phases and the volume principle}
+\label{sec:exchangehistory}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/reciprocal_exchange_history_20270101}{exchange-history packet} continues Section~\ref{sec:exchangegeometry}. It puts the determinant bridge to a sharper test: an exact relation to native geometry should control both the variational response and the arithmetic phases, not merely a count.
+
+\subsection{The actual toroidal duals have reciprocal winding metrics}
+Construct the Cs\'asz\'ar triangulated torus with edges of $K_7$ and the fourteen oriented triangles $(i,i+1,i+3)$ and $(i,i+3,i+2)$ modulo seven. Its graph dual is the Szilassi (Heawood) graph. For the common 21 oriented edges let $B$ be primal incidence and $F$ the face boundary matrix, so $BF=0$ and $F^T$ is dual incidence. Choose two integral homology representatives $X,Y$ on the primal and dual, completing the respective face boundaries to integral cycle bases. The intersection pairing $Q=X^TY$ is unimodular, with matrix $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ in the constructed basis.
+
+For arbitrary positive diagonal edge metric $G=\operatorname{diag}(r_e)$, minimizing the primal cycle norm over face boundaries gives
+\[
+ H=X^TGX-X^TGF_0(F_0^TGF_0)^{-1}F_0^TGX.
+\]
+The dual metric $H^*$ is defined similarly with $Y,B^T,G^{-1}$. The map $G$ carries primal harmonic representatives to dual harmonic representatives, and their constant cross-pairing is $Q$. Consequently
+\[
+ \boxed{H^*=Q^TH^{-1}Q},\qquad
+ \boxed{\det H=\frac{\prod_e r_e\;\tau_{\rm primal}(1/r)}{\tau_{\rm dual}(r)}}.
+\]
+The determinant follows by Cauchy--Binet on the integral cycle Gram matrix, then Schur complementation by the face Gram determinant. This is the higher-genus counterpart of usual planar spanning-tree duality and related to the surface matrix-tree framework of \href{https://arxiv.org/abs/1001.4028}{Kenyon}. Both identities pass exactly for 25 rational weight configurations. At equal weights,
+\[
+ H=\begin{pmatrix}2/3&1/3\\1/3&2/3\end{pmatrix},\qquad
+ H^*=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
+\]
+The observed tree counts 16807 and 50421 therefore differ by three because of the harmonic determinant, not independent numerical coincidences. This is exact reciprocal harmonic correction response on the two actual toroidal polyhedra. \C{L2430}
+
+\subsection{Orientation phases cancel only with the harmonic sector}
+The two native displacement coframes form a primitive integral harmonic basis with Gram $\begin{pmatrix}14&7\\7&14\end{pmatrix}$. Its discriminant is 147. The orthogonal sum of the primal cut, dual cut, and integer harmonic lattices has ranks $6+13+2=21$ and index 352947 in the common unit integer edge lattice. Their discriminant groups are respectively $C_7^5$, $C_7^4\times C_{21}$ and $C_7\times C_{21}$. The lattice gluing quotient is $C_7^5\times C_{21}$. All integers arise from the actual oriented triangles. \C{L2431}
+
+By the previous quantum correction construction, reduced graph Laplacians determine transverse twist classes. The natural nondegenerate monodromy phase pairing is $b(Q,Q')=Q^TL_{\rm red}^{-1}Q'\pmod1$. On the odd-order groups its unique homogeneous quadratic refinement is $q=2^{-1}b(Q,Q)$ using inverse two in the appropriate finite group. We enumerate every one of the three constituent groups and calculate their exact cyclotomic Gauss sums; normalized results are
+\[
+ \boxed{\gamma_{\rm Cs\'asz\'ar}=-i,\quad\gamma_{\rm Szilassi}=1,\quad\gamma_{\rm harm}=i}.
+\]
+The unnormalized product is exactly 352947 in the conductor-21 cyclotomic ring. This cancellation is structural: if $Z$ concatenates the three integral bases and $G_0=Z^TZ$, the integer ambient edge vectors map to the discriminant group by $Z^T$. The induced pairings are integral since $ZG_0^{-1}Z^T=I$. Their subgroup is maximal isotropic by its index, and odd order implies isotropy also for the quadratic form. Sum over its cosets to get unit normalized total Gauss phase. Thus the winding sector provides precisely the missing arithmetic phase in the primal and dual correction forms. We checked all 441 pairings and 21 generator quadratic values exactly. These are finite quadratic forms, not a derived physical topological order. \C{L2432}
+
+The self-dual tetrahedral hinge has 16 correction twists, $C_4^2$. For even exponent a reference is necessary: if $Lw\equiv\operatorname{diag}L\pmod2$, then $q_w(Q)=(Q^TL^{-1}Q-w^TQ)/2\pmod1$ descends to the graph Jacobian. Without such a correction the half Coulomb quadratic energy need not be a phase on classes. K4 has four binary characteristic choices; all four yield normalized Gauss phase one, with their exact phase histograms supplied. Physical realization of the coherent phase has not yet been derived. \C{L2433}
+
+\subsection{The quantum recoil of moving a correction is a tree probability}
+The previous static force comparator decomposed the local integer Gauss source Hamiltonian into the optimal longitudinal flow and transverse loop fluctuations. Couple a mobile unit source with charge $Q$ to a fixed opposite charge by simultaneous matter hop and link shift by $Q$, preserving Gauss exactly. In the finite-record Gaussian scaling $Q/\sqrt S\to q$, this produces a transverse displacement by $qP_Te_l$, where $P_T=I-B^TL^+B$. Its Coulomb-subtracted energy input for a sudden hop is
+\[
+ \boxed{\Delta E_T=\frac{Uq^2}{2}\|P_Te_l\|^2
+ =\frac{Uq^2}{2}(1-R_{\rm eff}(l)).}
+\]
+For unit links the transfer-current spanning-tree theorem identifies $1-R_{\rm eff}(l)$ with the probability that the edge is absent from a uniform spanning tree. Thus the same tree structure determining the orbital metric also measures the coherent recoil of a charge correction. On a bridge the recoil is zero; on a tetrahedral edge it is $Uq^2/4$, on the cube $5Uq^2/24$, and on the Heawood graph $4Uq^2/21$. This is energy injected by a sudden operation, not spontaneous radiation. \C{L2434}
+
+If integer $Q$ annihilates the graph Jacobian (for example a multiple of 4 on the tetrahedron, 24 on the cube or 21 on the Heawood graph), every optimal longitudinal flow is integral. The source-sector transverse Hamiltonians on the infinite compact rotor are then exactly translations of one another at any mixer strength. The neutral ground has zero mean transverse electric flow by reflection. Translating it by $QP_Te_l$ commutes with loop shifts, so the recoil identity holds without a Gaussian approximation. Finite hard cutoffs break exact translation; the supplied finite approximants converge. The numerical census checks 908648 states, 1275192 charge shifts and 4275845 plaquette shifts. \C{L2435}
+
+In the supplied Gaussian limit the vacuum hopping amplitude is $\exp(-N_l/2)$ with mean coherent photon count
+\[
+ N_l=\frac{Uq^2}{2\sqrt{UK}}[(FF^T)^{-1/2}]_{ll}
+\]
+on the nonharmonic transverse subspace. The static longitudinal potential uses the inverse vertex Laplacian, while mobility uses the inverse square root of the curl Laplacian. A finite-volume photon comparator gives a volume-uniform Gaussian radiative overlap bound $\exp[-13Uq^2/(48\sqrt{UK})]$, with harmonic records separated. Eighteen full finite-state evolutions conserve energy to $3.1\cdot10^{-13}$. This advances genuine reciprocal matter--field motion, but assumes the quadratic record cost and controlled harmonic scaling, and does not establish fixed-coupling compact continuum radiation. \C{L2436}
+
+\subsection{Fuel-free autonomous winding records at fixed energy}
+The preceding resonant field clock consumed a local fuel register to create electric marks. Instead, use two parallel binary compact gauge rings. A simultaneous aligned hop of opposite unit charges transfers a winding mark from one ring to another, $(1,0)\leftrightarrow(0,1)$, conserving electric energy and each Gauss constraint on the full proper sector. On a fixed initial winding pair the reachable exchange history is the same perfect-transfer path. For length $N$ divisible by four, the complete four-column endpoint operation is a winding-bit SWAP (in the fixed electric-energy interaction picture); it acts on coherent inputs. A protected sign controlling which of two receiver rings takes a unit winding writes its orientation into a dual-rail record even with binary flux, which could not distinguish $+1$ and $-1$ in one ring. \C{L2437}
+
+Remove the control by allowing both receiver exchanges. The exact reachable graph comprises two length-$N$ paths sharing a root. The normalized first-edge weights $\lambda_A,\lambda_B$ select the bright radial chain; equal weights give equal coherent output branches, not a spontaneously selected direction. The path is reversible, and the fixed-energy one-winding record is merely redistributed. More generally $R$ identical binary rings with $M$ windings supply exactly $\binom RM$ basis records, connected by adjacent swaps. At most $\log_2\binom RM$ independent classical bits can be retained without more capacity. This gives an autonomous fuel-free mechanism but an exact memory resource obstruction to irreversible record creation. Sixty branch settings, eighteen logical swaps and 88 capacity sectors are tested. \C{L2438}
+
+\subsection{Clock reweighting has a sharp information-precision threshold}
+The causal relay of the preceding version generates a singular count-time measure. A positive additive functional of future vectors cannot be a nonzero Lorentz-invariant scalar without a reference. Conditional on the initial pair velocity $u$, its unique normalized little-group-invariant additive functional is $T_u(v)=-\eta(u,v)$. On the two child paths its exact local fractions are $f_{\pm}=(1\pm\beta X/\sqrt3)/2$; the current observer record $e_0=-\eta(u,u_{\rm parent})$ transfers locally by $e_0'=\sqrt{3/2}\,e_0(1\pm\beta X/\sqrt3)$. The time measure is therefore locally generated in the new address measure by exact reweighting, with constant lapse and invariant null cone relative to the supplied observer. This does not establish a reference-free scalar clock. \C{L2439}
+
+For implemented fractions $w_n=f_n^{p_n}/(f_n^{p_n}+(1-f_n)^{p_n})$ with bounded deterministic $p_n\ge0$, the physical time measure and reweighted count measure are equivalent almost surely if $\sum_n(p_n-1)^2<\infty$, and mutually singular if it diverges. The likelihood martingale gives the finite-budget result and the Hellinger affinity $\sqrt{fw}+\sqrt{(1-f)(1-w)}$ bounds the divergence. Absolute summability additionally bounds the lapse; equivalence alone gives a positive finite almost-everywhere lapse, not smoothness. Thus even vanishing local errors $p_n-1\sim n^{-1/2}$ are insufficient. \C{L2440}
+
+For $M_n$ equiprobable digital labels at level $n$, the nearest allocation approximates $f$ with squared error at most $1/(4M_n^2)$. In the random relay the orientation spread and asymptotic boost give a matching conditional lower bound for every grid allocation, including adaptive choices. The exact threshold is $\sum_nM_n^{-2}<\infty$ for possible equivalence. With $b_n\sim\alpha\log_2n$ bits, the threshold is $\alpha>1/2$. The high-resolution KL coefficient is approximately 0.1900864991. The verifier checks 512 Lorentz transformations, 524288 terminal intervals and 22 depth-4096 path ensembles. These are resource requirements for this supplied relational geometry, not a general theorem about quantum gravitational time. \C{L2441}
+
+\subsection{An intrinsic exchange-selected ternary clock on the protected 27-space}
+On the actual four-replica $S_{11}$ protected space the cyclic replica permutation $R$ fixing replica zero permutes the three native paired exchange sums. Its three eigenvalues $1,\omega,\omega^2$ have multiplicity nine each. Use the Fourier exchange operator
+\[
+ T=C_{01}+\omega^{-1} C_{02}+\omega^{-2} C_{03}.
+\]
+Then $RTR^\dagger=\omega T$. Every one of its three nine-dimensional sector transitions is invertible, certified at prime moduli 271 and 277. Exact reconstruction of the characteristic polynomial of $T^\dagger T$ using seventeen primes and Sturm root isolation places its minimum eigenvalue in $[53494/60741,18631/21155]$, strictly positive. The determinant modulus is 37817341438226537793715200000000 in the stated integral normalization. This is not an assumed qutrit factor. \C{L2442}
+
+Polar flattening $U=T(T^\dagger T)^{-1/2}$ is unitary and shifts the balanced eigensectors of $R$. The uncorrected $U^3$ is a nontrivial operator on the nine-dimensional multiplicity fiber. Let $P_1$ project onto the $\omega$ eigensector and correct that wrap by
+\[
+ X=U(I-P_1)+U^{-2}P_1.
+\]
+Then $X^3=R^3=I$ and $RX=\omega XR$. Their generated matrix algebra selects an intrinsic $M_3\otimes I_9$ clock factor. All 27 Weyl elements are verified distinct. A unitary reflection reverses both generators, leaving the central phase unchanged; antiunitary conjugation exchanges the central phases. The chosen polar functional and cyclic replica operation are supplied collective controls, and raw exchange sums have more than half their tested Frobenius norm outside the isolated clock-only algebra. Hence this does not give an autonomously decoupled local clock Hamiltonian. \C{L2443}
+
+\subsection{The magnetic history integral and volume determinant have a precise dual-convex relation}
+Let $b_e$ denote reduced incidence columns, $w_e>0$ exchange weights, $d=|V|-1$, and set $K=\sum_e[-w_eb_e,w_eb_e]$, the weighted graphical zonotope. The exchange-time integral $Z=\int\exp(-\sum_e w_e|b_e^Tt|)dt$ integrates the exponential of its support function. By radial integration $Z=d!\operatorname{Vol}(K^\circ)$. The graphic minors are unimodular, giving $\operatorname{Vol}K=2^d T_G(w)$, the weighted tree polynomial. Consequently
+\[
+ \boxed{Z T_G=\frac{d!}{2^d}\operatorname{Vol}K\operatorname{Vol}K^\circ}.
+\]
+This is precisely a Mahler volume product, not an equality of $Z^{-1}$ and $T_G$. The sharp zonoid inequalities bound the product between $2^d$ and $d!\kappa_d^2/2^d$. The lower equality is attained by tree-shaped simple graphs (parallel edges can be combined). \C{L2444}
+
+On the weighted tetrahedron the product has the stronger exact global maximum
+\[
+ \boxed{ZT\le32/3},
+\]
+with equality only all six positive weights equal up to common scale. To verify, sum the 24 ordered exchange histories, clear the product of the four one-vertex cuts and three unique pair cuts, and use ordered edge differences in the thirty symmetry-inequivalent weight-order chambers. All coefficients of the resulting degree-seven inequality are nonnegative (22650 positive coefficients), with strictness away from the equal weight ray. Thus a supplied energy proportional to $-ZT$ selects a regular tetrahedron globally, derived from a joint arithmetic volume and gauge-history functional. It is not claimed nature selects this energy. \C{L2445}
+
+The actual metric response also exhibits a necessary distinction. At equal weights $Z=2/3$, and the ordinary weight Hessian of $1/Z$ divided by $1/Z$ has spectrum $(1,-5/27^{(3)},-1/12^{(2)})$, versus $(1,-1/4^{(3)},-1/8^{(2)})$ for $T$. The two Lorentzian-signature forms have different relative shear responses: $20/9$ versus two in weight coordinates. Any scalar function of $Z$ preserves the ratio on the traceless tangent, so mere reparameterization cannot fix the gravitational kinetic coefficient. The weighted tree-mixture stress instead satisfies $w_e\mathbb E|t_i-t_j|=\mathbb E_\nu p_e$, with conditional tree marginals $p_e$; the log-weight Hessian contains $-2\mathbb E_\nu\operatorname{Cov}_{T}(e,f)+\operatorname{Cov}_\nu(p_e,p_f)$. These are explicit new response terms. For complete graphs of increasing order, two normalized shear ratios converge to $4-\pi^2/3$ and $2\pi^2/3-6$, remaining unequal. Simply increasing simplex size therefore does not recover ADM covariance. The tree-history bridge is exact, but a relative kinetic and magnetic normalization and dynamical metric law are still missing. \C{L2446}
+
+\subsection{A fifth-turn topology can select the desired family twist, but only conditionally}
+For an independently constrained family holonomy of order dividing five, there are seven conjugacy classes of $SU(3)$ family turns. At the ideal trinification E6 phase histogram, the supplied winding potential with coefficients $q=14,u=5$ uniquely selects $(0,2,3)/5$ rather than $(0,1,4)/5$. The closest rival changes at $u/q\simeq0.2142511$. This demonstrates a discrete holonomy selection mechanism for the otherwise externally fixed $\pm2/5$. However an unrestricted order-five E8 holonomy has a different centralizer, and the combined order-fifteen candidate does not minimize the full parent winding sum: the exact affine-alcove census contains 670 classes, with the desired class ranked fourth. The separate torsion projection reduces the grade-plus sector and changes Kaluza--Klein towers, so previous coupling and mass accounting cannot simply be carried over. Further, letting the E6 angles relax with the supplied contact potential already gives lower-energy competitors at zero family turn. The discrete family restriction by itself does not derive the desired vacuum. \C{L2447}
+
+A stronger symmetry obstruction follows directly from the actual earlier family forces. At all twelve sampled opposite family turns the normal derivative $g_x+g_y$ is nonzero, from $-2.4600\cdot10^{-5}$ to $-4.0018\cdot10^{-6}$. Any differentiable family-only addition invariant under both family permutation and charge conjugation is invariant under $(x,y)\mapsto(-y,-x)$, fixes the line $x+y=0$, and has zero normal derivative there. Therefore such terms, regardless of chosen coefficients, cannot make those exact constrained branches stationary without also altering the E6 or height sector. This is a model-specific derivative certificate with a general symmetry argument, not an exclusion of other vacua or all chiral compactification. \C{L2448}
+
+Independent twirling of exchange powers into the residual nine-dimensional factor gives a nontrivial control obstruction: the reflection-even projected directions generate a restricted Lie algebra of numerical dimension 52, whereas adjoining the oriented commutator reaches dimension 80, consistent with full $\mathfrak{su}(9)$. This is a numerical controllability experiment, not an exact classification of microscopic couplings or a claim that the additional control is selected by physical time orientation. \C{L2449}
+
+A central-limit Gaussianization of independent replicas of the actual absolute-difference exchange-time measure provides a further negative control. The resulting covariance-volume Hessian still has distinct traceless eigenvalues $-4588/21609$ and $-3737/38416$ in the two shear sectors. On the other hand replacing the primitive waiting action by a quadratic $\sum_e w_e(b_e^Tt)^2$ gives $Z_2\propto T^{-1/2}$, hence $Z_2^{-2}\propto T$ exactly. The latter is a distinct supplied microscopic law, not a consequence of the original compact winding histories. \C{L2450}
+
+\paragraph{Parallel reconciliation.}
+The arriving Pass13190 (Section~\ref{sec:recount}) independently confirms the absence of a freely settled two-fifths family turn, and corrects the previous threshold counts for height-massive vector carriers and adjoint fermion towers. With these corrections and three adjustable scales, the supplied fixed-turn one-parent model admits two-loop inverse-strength spread below 0.5 and compatible neutrino scale near $1.5\cdot10^{16}$ GeV. This removes an earlier numerical objection, not the vacuum-selection or chirality obstruction. The present exact finite-class census and symmetry-normal derivative explain why the turn cannot be inferred from that improved fit.
