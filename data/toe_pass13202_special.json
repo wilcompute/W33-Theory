@@ -1,0 +1,148 @@
+{
+ "(0, 1, 1)": {
+  "total": 640,
+  "seen": 640,
+  "result": {
+   "not smooth": 379,
+   "no root in 8 draws": 96,
+   "one up quark": 106,
+   "a cubic is zero": 40,
+   "extra pairs": 19
+  },
+  "ok": []
+ },
+ "(1, 2, 3)": {
+  "total": 2048,
+  "seen": 2048,
+  "result": {
+   "not smooth": 672,
+   "a cubic is zero": 584,
+   "no root in 8 draws": 676,
+   "one up quark": 116
+  },
+  "ok": []
+ },
+ "(0, 1, 4)": {
+  "total": 2048,
+  "seen": 2048,
+  "result": {
+   "no root in 8 draws": 676,
+   "a cubic is zero": 342,
+   "not smooth": 924,
+   "one up quark": 96,
+   "extra pairs": 10
+  },
+  "ok": []
+ },
+ "(1, 3, 2)": {
+  "total": 1024,
+  "seen": 1024,
+  "result": {
+   "not smooth": 383,
+   "a cubic is zero": 431,
+   "no root in 8 draws": 155,
+   "one up quark": 55
+  },
+  "ok": []
+ },
+ "(1, 1, 1)": {
+  "total": 640,
+  "seen": 640,
+  "result": {
+   "one up quark": 106,
+   "not smooth": 508,
+   "extra pairs": 22,
+   "a cubic is zero": 4
+  },
+  "ok": []
+ },
+ "(1, 3, 3)": {
+  "total": 328,
+  "seen": 328,
+  "result": {
+   "not smooth": 225,
+   "one up quark": 71,
+   "no root in 8 draws": 31,
+   "a cubic is zero": 1
+  },
+  "ok": []
+ },
+ "(1, 1, 4)": {
+  "total": 2048,
+  "seen": 2048,
+  "result": {
+   "a cubic is zero": 568,
+   "not smooth": 682,
+   "no root in 8 draws": 676,
+   "one up quark": 116,
+   "extra pairs": 6
+  },
+  "ok": []
+ },
+ "(1, 4, 1)": {
+  "total": 2048,
+  "seen": 2048,
+  "result": {
+   "no root in 8 draws": 676,
+   "not smooth": 726,
+   "a cubic is zero": 534,
+   "one up quark": 96,
+   "extra pairs": 15,
+   "ok": 1
+  },
+  "ok": [
+   {
+    "support": [
+     [
+      0,
+      2,
+      4,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      5
+     ],
+     [
+      1,
+      0,
+      5,
+      0
+     ]
+    ],
+    "solved": 0,
+    "tables": [
+     2,
+     1,
+     1,
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ "(1, 2, 2)": {
+  "total": 640,
+  "seen": 640,
+  "result": {
+   "not smooth": 530,
+   "one up quark": 106,
+   "a cubic is zero": 4
+  },
+  "ok": []
+ },
+ "(1, 4, 4)": {
+  "total": 640,
+  "seen": 640,
+  "result": {
+   "not smooth": 404,
+   "one up quark": 106,
+   "a cubic is zero": 14,
+   "no root in 8 draws": 96,
+   "extra pairs": 20
+  },
+  "ok": []
+ }
+}

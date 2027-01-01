@@ -19165,179 +19165,228 @@
   "evidence": "analysis/toe_pass13201_ring.py",
   "kill": "a return at an odd tick"
  },
-{
+ {
   "id": "L2739",
   "claim": "The shortest apartment flux metric and the acoustic graph-cover metric are the same cycle-space projection up to the exact edge and vertex normalization",
   "status": "conditional theorem and exact checks",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/geometry/cover.py",
   "kill": "A voltage direction violating the two quadratic forms"
-},
-{
+ },
+ {
   "id": "L2740",
   "claim": "Massive projective-plane filled-band twist stiffness is positive and scalar on the cycle space with an exact spectral derivative coefficient",
   "status": "conditional theorem and numerical controls",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/geometry/cover.py",
   "kill": "A non-exact twist with zero or negative quadratic stiffness"
-},
-{
+ },
+ {
   "id": "L2741",
   "claim": "Coherent degree-preserving two-sheet graph switching overcomes fragmentation while retaining the massive matter vacuum, with conditional full-space probability bounds",
   "status": "conditional bounds and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/geometry/quantum_lift.py",
   "kill": "A ground-state weight contradicting the Schur bound in the specified Hamiltonian"
-},
-{
+ },
+ {
   "id": "L2742",
   "claim": "All 417199 Heawood binary deck subspaces are ranked by rational spectral intervals; rank minimizers are local edge and star paths or annihilators of theta networks and hexagons",
   "status": "exact finite certificate",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/geometry/rank_selection.py",
   "kill": "A different lower-energy subspace at the specified couplings"
-},
-{
+ },
+ {
   "id": "L2743",
   "claim": "Static positive cover cost per sheet strictly increases in optimized binary deck rank",
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/geometry/rank_selection.py",
   "kill": "A nonzero-character positive cost with an optimized rank decrease"
-},
-{
+ },
+ {
   "id": "L2744",
   "claim": "A time-homogeneous real coined walk generates coherent Bernoulli transcripts whose parsed blocks give q-Pascal waiting statistics",
   "status": "conditional construction and checks",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/clock/quantum_clock.py",
   "kill": "A transcript violating its product amplitude or block law"
-},
-{
+ },
+ {
   "id": "L2745",
   "claim": "Elementary probe exchange counts produce a weighted partition law with independent geometric occupation numbers and capped memory normalizers",
   "status": "conditional theorem and exact checks",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/clock/partition_cost.py",
   "kill": "A weighted history coefficient violating the partition law"
-},
-{
+ },
+ {
   "id": "L2746",
   "claim": "Adjacent cooldown histories obey the finite Rogers–Ramanujan polynomial and Fibonacci counts with the stated thermodynamic limit",
   "status": "conditional theorem and exact checks",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/clock/cooldown.py",
   "kill": "A cooldown count violating the q-binomial recurrence"
-},
-{
+ },
+ {
   "id": "L2747",
   "claim": "Cooldown paths carry unitary Temperley–Lieb braids with loop parameter phi under supplied recoupling",
   "status": "conditional construction and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/clock/cooldown.py",
   "kill": "A violation of the local braid relation"
-},
-{
+ },
+ {
   "id": "L2748",
   "claim": "Moving symplectic frames repair finite reduced embedding constraint brackets with no loss of retained physical modes",
   "status": "conditional construction and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/gravity/moving.py",
   "kill": "Nonzero corrected embedding curvature in the stated local chart"
-},
-{
+ },
+ {
   "id": "L2749",
   "claim": "Finite smooth canonical readout cannot have an exactly local nonzero equal-time field-momentum bracket and spacelike commutativity",
   "status": "obstruction theorem",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/gravity/moving.py",
   "kill": "A smooth finite-rank bracket supported only at coincidence but nonzero there"
-},
-{
+ },
+ {
   "id": "L2750",
   "claim": "Nonlinear Gowdy Ernst transformation preserves symplectic flux on arbitrary admissible spacelike embeddings and modifies the on-shell action by an explicit boundary functional",
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/gravity/endpoint.py",
   "kill": "An admissible zero-charge embedding violating the canonical pullback"
-},
-{
+ },
+ {
   "id": "L2751",
   "claim": "Full smooth embedding deformation algebra distinguishes true HDA closure from a finite embedding-band projection",
   "status": "conditional computation and obstruction",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/gravity/normal.py",
   "kill": "A finite-band projected generic deformation algebra closing without discarded terms"
-},
-{
+ },
+ {
   "id": "L2752",
   "claim": "Heavy charged scalar and vectorlike Wilson determinants admit volume-uniform field Hessian bounds in the specified Villain branch",
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/gauge/heavy_matter.py",
   "kill": "A loop Hessian violating the stated uniform convergent bound"
-},
-{
+ },
+ {
   "id": "L2753",
   "claim": "Bounded sine plaquette observables retain a positive acoustic spectral band at fixed heavy-matter couplings without using only an unwrapped angle observable",
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/gauge/heavy_matter.py",
   "kill": "A physical transverse sine spectral measure violating the band bound"
-},
-{
+ },
+ {
   "id": "L2754",
   "claim": "The ordinary Villain monopole-current density is exponentially bounded at sufficiently large fixed stiffness with heavy matter, not proven massless",
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/gauge/monopole_cost.py",
   "kill": "A density above the uniform bound under its hypotheses"
-},
-{
+ },
+ {
   "id": "L2755",
   "claim": "Visible and hidden line restriction determinants are explicit Pluecker sections of degrees three and seven",
   "status": "exact algebra and checks",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/matter/residue.py",
   "kill": "A determinant restriction inconsistent with the displayed tensor polynomials"
-},
-{
+ },
+ {
   "id": "L2756",
   "claim": "The determinant-Jacobian comparator has a zero global line residue and vanishes on tested deck orbits, not an identification with the physical Pfaffian",
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/matter/residue.py",
   "kill": "A transverse quintic violating the algebraic residue trace"
-},
-{
+ },
+ {
   "id": "L2757",
   "claim": "The hidden maximally degenerate Grassmannian line section is a degree-five genus-one union and the continued conic-line determinant opens at order twenty-one",
   "status": "exact algebra and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/matter/elliptic.py",
   "kill": "A retained conic line with a lower determinant vanishing order"
-},
-{
+ },
+ {
   "id": "L2758",
   "claim": "The two index-seven toroidal Steiner systems admit opposite-Hodge signed Cayley forms with exact order-168 stabilizers and an unordered order-336 action",
   "status": "exact finite certificate",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/outside/cayley_winding.py",
   "kill": "A sign-preserving permutation outside the computed stabilizers"
-},
-{
+ },
+ {
   "id": "L2759",
   "claim": "The Cayley pair yields a common G2 Lie algebra fixing the uniform chart direction and two opposite parity rank-one Majorana projectors",
   "status": "exact algebra and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/outside/cayley_winding.py",
   "kill": "An incorrect common stabilizer dimension or projector rank"
-},
-{
+ },
+ {
   "id": "L2760",
   "claim": "The combined Majorana Hamiltonian has an exact strong zero mode and a flagged single-Majorana two-block correction with an unflagged cross-block obstruction",
   "status": "exact algebra and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/outside/cayley_winding.py",
   "kill": "A commutator or flagged Knill-Laflamme identity failing"
-},
-{
+ },
+ {
   "id": "L2761",
   "claim": "Matched chart bilinears produce an exact four-dimensional invariant reciprocal Majorana sector with a cubic G2-mediated splitting correction",
   "status": "exact algebra and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/outside/cayley_winding.py",
   "kill": "A mismatch of the invariant two-by-two spectral formula"
-},
-{
+ },
+ {
   "id": "L2762",
   "claim": "The free orthogonal-vector representation determinant sections are squares of the corresponding reduced fundamental Pluecker sections up to overall factors",
   "status": "conditional algebraic theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/matter/pfaffian.py",
   "kill": "A different divisor or determinant-line degree on the locally free line family"
-},
-{
+ },
+ {
   "id": "L2763",
   "claim": "The common Cayley Majorana channel propagates exactly on arbitrary supplied matched-cell graphs and is invariant precisely under balanced row and column sums of link couplings",
   "status": "exact algebra and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_cover_20270101/outside/majorana_network.py",
   "kill": "A transverse interaction failing the exact strong-mode commutation or a balanced coupling leaking"
-}
+ },
+ {
+  "id": "L2764",
+  "claim": "In the sampled members of the best class exactly one of 27 small changes that keep the Higgs gives charm a mass and it always brings a fixed neutrino table",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_tangent.py",
+  "kill": "a member with a direction that gives charm alone"
+ },
+ {
+  "id": "L2765",
+  "claim": "Of 3615 sextic supports with two or more heavy up-type quarks and at most one neutrino coupling exactly one admits a smooth member with one Higgs pair and it is the class excluded by top and bottom",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_fields.py",
+  "kill": "a second smooth member with one Higgs pair"
+ },
+ {
+  "id": "L2766",
+  "claim": "Special coefficients of these two kinds add no class in 12104 cases",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_special.py",
+  "kill": "a special value with a smooth member and one Higgs pair"
+ },
+ {
+  "id": "L2767",
+  "claim": "When random partner loops give the right charm mass in the best class the proton typically needs partners of one to fifty billion GeV for a coupling of one tenth",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_joint.py",
+  "kill": "a partner pattern with right charm and a much weaker limit"
+ },
+ {
+  "id": "L2768",
+  "claim": "One partner scale near ten to the ten GeV suits charm loops and proton and Higgs mass but the forces miss by two units and bottom and tau stay heavy in all 52 versions",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_onescale.py",
+  "kill": "a version with light bottom and tau and meeting forces"
+ },
+ {
+  "id": "L2769",
+  "claim": "Neutrino masses from a tiny step along the one direction have a ratio near 0.02 and almost no mixing with trial metrics and do not fit",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_neutrino.py",
+  "kill": "true metrics that give the measured ratio and angles"
+ },
+ {
+  "id": "L2770",
+  "claim": "With every blank cell equally likely at each tick the mean return chance of the closed puzzle with eight bits stays near one in ten thousand after twenty ticks against one in ten for a fixed order",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_histories.py",
+  "kill": "a replay with another return chance"
+ }
 ]

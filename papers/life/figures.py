@@ -545,3 +545,12 @@ for par, cl, lb in ((0, A, "even ring"), (1, "0.5", "odd ring")): z31 = [r for r
 ax[1].set_yscale("log"); ax[1].set_xticks(range(1, 11)); ax[1].set_xlabel("blank bits in the ring"); ax[1].set_ylabel("best chance to be back at the start"); ax[1].legend(frameon=False, fontsize=9)
 for z in ax: z.spines[["top", "right"]].set_visible(False)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_charmnu.pdf")); f.savefig(os.path.join(H, "fig_charmnu.png"), dpi=110)
+
+h32 = json.load(open(os.path.join(D8, "toe_pass13202_histories.json"))); f, ax = plt.subplots(1, 2, figsize=(9.6, 3.8), gridspec_kw=dict(width_ratios=[1.25, 1]))
+b32 = [("forces meet", 1e3, 9e4, "0.55"), ("Higgs mass,\nratio 50", 1.1e4, 1.8e4, A), ("Higgs mass,\nratio 1 to 1.5", 1e8, 3e12, A), ("proton, with\ncharm from loops", 1e9, 5e10, A)]
+for i, (nm, lo, hi, cl) in enumerate(b32[::-1]): ax[0].barh(i, np.log10(hi) - np.log10(lo), left=np.log10(lo), height=.42, color=cl, lw=0)
+ax[0].set_yticks(range(4)); ax[0].set_yticklabels([b[0] for b in b32[::-1]], fontsize=9); ax[0].set_xticks(range(3, 14, 2)); ax[0].set_xticklabels(["$10^{%d}$" % k for k in range(3, 14, 2)]); ax[0].set_xlim(2.7, 13); ax[0].set_xlabel("partner mass in GeV")
+for k, cl, lb in (("ring_best_after_20", "0.5", "fixed order"), ("mean_best_after_20", A, "every cell equally likely")): ax[1].plot([r["M"] for r in h32], [r[k] for r in h32], "o-", color=cl, lw=2, ms=7, mec="white", mew=.5, label=lb)
+ax[1].set_yscale("log"); ax[1].set_xticks(range(1, 9)); ax[1].set_xlabel("blank bits"); ax[1].set_ylabel("best chance to be back at the start"); ax[1].legend(frameon=False, fontsize=9, loc="lower left")
+for z in ax: z.spines[["top", "right"]].set_visible(False)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_allroads.pdf")); f.savefig(os.path.join(H, "fig_allroads.png"), dpi=110)

@@ -2028,5 +2028,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13201_base2.py",
   "kill": "a list of zeros with many different ranks"
+ },
+ {
+  "id": "I223",
+  "claim": "A search over all sextic supports with general and special coefficients finds no smooth class with heavy charm and at most one neutrino coupling except the excluded one",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_special.py",
+  "kill": "another smooth class with one Higgs pair"
+ },
+ {
+  "id": "I224",
+  "claim": "Charm from partner loops in the best class needs partners near ten to the ten GeV once the proton is included",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_joint.py",
+  "kill": "a partner pattern with right charm and a much weaker limit"
+ },
+ {
+  "id": "I225",
+  "claim": "That scale suits the Higgs mass for nearly equal Higgs values but not the meeting of the forces nor bottom and tau",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13202_onescale.py",
+  "kill": "a version with light bottom and tau and meeting forces"
  }
 ]
