@@ -325,6 +325,7 @@
 | Loop mass zero, narrow door, corner, balance, gravity (13192) | k = 0 by two symmetries, plain one E8 model excluded; boundary mass leaves h 1.6 to 1.8e16; order three corner gives u at most 0; contact alone gives SU(5); gravity loops with all E8 states uncontrolled; two cost clocks fail |
 | Exact zero withdrawn, circle world closed, three orbits (13193) | k small, not zero; loop and flux masses miss by 5.6 and 1.8; quintic / Z5: order five turn plus heights gives 12 forces, cubics diagonal in three orbits, two heights leave one Higgs pair and a light triplet |
 | Twin explained and removed: rank four, fat point (13194) | no mirrors means equal characters; rank four monad on quintic / Z5, one entry zero: no triplets, two doublet pairs, only the top couples; entry, extra pairs, parity, sizes open |
+| Full height, exact families, proton rule (13195) | rank five monad; 13194 case given up (extra Q pair); new case: three families, no triplet, no extra quarks, 10 5bar 5bar zero, top only; three doublet pairs, one unexplained zero, no bottom or tau mass |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

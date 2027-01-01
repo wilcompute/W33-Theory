@@ -18030,5 +18030,47 @@
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/equal_cost_links_20270101/history/history.py",
   "kill": "counterexample to algebraic obstruction, Laurent support theorem or ramp timing control"
+ },
+ {
+  "id": "L2577",
+  "claim": "A full height of the neutral pair turns the rank four bundle into a rank five bundle given by the same recipe with one more O and the five step turn then leaves exactly our twelve carriers",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13195_five.py",
+  "kill": "a carrier beyond the twelve"
+ },
+ {
+  "id": "L2578",
+  "claim": "For the special case used before the full height leaves one quark pair and two Higgs pairs massless",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_five.py",
+  "kill": "a case of this recipe with the same charges and no extra quark pair"
+ },
+ {
+  "id": "L2579",
+  "claim": "Among 14112 cases with another coordinate left out 19 have no coloured twin and four charge assignments give exactly three families without twin and without extra quarks for generic numbers",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_exact.py",
+  "kill": "a triplet zero mode in one of these cases"
+ },
+ {
+  "id": "L2580",
+  "claim": "One case has exactly three families and no twin and no extra quark and three Higgs pairs and an up quark table of rank one and its bundle passes the stability test",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_final.py",
+  "kill": "a section of an exterior power of the bundle"
+ },
+ {
+  "id": "L2581",
+  "claim": "In this case all cubic couplings of one ten and two five bars vanish at full height so proton decay by renormalizable couplings is absent and the down quark and lepton tables vanish too",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_judge.py",
+  "kill": "a nonzero product of a ten and a five bar"
+ },
+ {
+  "id": "L2582",
+  "claim": "With two extra Higgs pairs above about 3e13 GeV the strengths meet at first order and the measured top mass needs a coupling of 0.75 to 1.0 times the strength at the meeting point",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_run.py",
+  "kill": "other particles below the meeting point"
  }
 ]

@@ -1881,5 +1881,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13194_top.py",
   "kill": "a triplet zero mode or a down quark coupling"
+ },
+ {
+  "id": "I202",
+  "claim": "At full singlet height the rank four model becomes a rank five monad with one more trivial summand and the earlier special case keeps one quark pair and two doublet pairs",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_five.py",
+  "kill": "the same charges without the extra quark pair"
+ },
+ {
+  "id": "I203",
+  "claim": "There are rank five monads on the quintic with exactly three families and no triplet and no extra quark pair for generic maps and one vanishing coefficient gives an up quark table of rank one",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_final.py",
+  "kill": "a triplet zero mode"
+ },
+ {
+  "id": "I204",
+  "claim": "In that case every cubic coupling of one ten and two five bars vanishes so renormalizable proton decay and the down quark and lepton masses are absent together",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13195_judge.py",
+  "kill": "a nonzero product of a ten and a five bar"
  }
 ]

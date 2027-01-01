@@ -487,3 +487,11 @@ for k, (n, v, cl) in enumerate((("generic numbers", [0, 0, 1, 1, 0], "0.75"), ("
 ax[0].set_xticks(x24); ax[0].set_xticklabels(["0\nlost", "1\ntwin", "2\nHiggs", "3\nHiggs", "4\ntwin"]); ax[0].set_yticks([0, 1, 2]); ax[0].set_ylim(0, 3.1); ax[0].set_xlabel("clock charge"); ax[0].set_ylabel("number of modes"); ax[0].legend(frameon=False, fontsize=8.5, loc="upper left")
 h24 = np.logspace(3, 16, 27); y24 = [min(np.ptp(M24.miss(m, s, max(h, s), q * m)) for m in np.logspace(15, 17, 21) for s in np.logspace(3, 5, 7) for q in (.01, .03, .1, .3, 1.)) for h in h24]; ax[1].plot(h24, y24, "o-", color=A, lw=2, ms=4); ax[1].axhline(.5, color="0.3", lw=1, ls="--"); ax[1].set_xscale("log"); ax[1].set_ylim(0, None); ax[1].set_xlabel("mass of the second Higgs pair (GeV)"); ax[1].set_ylabel("best miss (partners below $10^5$ GeV)")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_fatpoint.pdf")); f.savefig(os.path.join(H, "fig_fatpoint.png"), dpi=110)
+
+import sys; sys.path.insert(0, os.path.join(D8, "..", "analysis")); import toe_pass13195_run as R25
+f, ax = plt.subplots(1, 2, figsize=(9.6, 3.6)); y25 = np.arange(3); q25, h25 = [1, 0, 0], [1, 1, 2]
+ax[0].barh(y25 - .17, q25, height=.3, color="0.45", label="extra quark pairs"); ax[0].barh(y25 + .17, h25, height=.3, color=A, label="extra Higgs pairs"); ax[0].set_yticks(y25); ax[0].set_yticklabels(["last section\n(given up)", "new, generic\n(no top mass)", "new, one zero\n(top is heavy)"]); ax[0].invert_yaxis(); ax[0].set_xticks([0, 1, 2]); ax[0].set_xlim(0, 3.2); ax[0].set_xlabel("number of extra massless pairs"); ax[0].legend(frameon=False, fontsize=8.5, loc="upper right")
+b25 = json.load(open(os.path.join(D8, "toe_pass13195_run.json"))); g25 = b25["g"]; k25 = np.linspace(.2, 2, 25)
+for tb, cl in ((2, "0.55"), (10, A)): ax[1].plot(k25, [R25.top(k * g25, *b25["best"][1:4], tb) for k in k25], color=cl, lw=2, label="ratio of Higgs fields %d" % tb)
+ax[1].axhline(163, color="0.3", lw=1, ls="--"); ax[1].text(1.35, 155, "measured", fontsize=9, va="top"); ax[1].set_xlabel("coupling / strength at the meeting point"); ax[1].set_ylabel("running top mass (GeV)"); ax[1].set_ylim(0, 210); ax[1].legend(frameon=False, fontsize=8.5, loc="lower right")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_fullheight.pdf")); f.savefig(os.path.join(H, "fig_fullheight.png"), dpi=110)
