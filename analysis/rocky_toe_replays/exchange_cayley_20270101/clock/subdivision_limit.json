@@ -1,0 +1,468 @@
+{
+  "theta": [
+    {
+      "paths": 2,
+      "serial_edges": 1,
+      "coefficient": "1",
+      "treepoly": 2,
+      "normalized_mahler_ratio": 1.2533141373155001
+    },
+    {
+      "paths": 2,
+      "serial_edges": 2,
+      "coefficient": "5/2",
+      "treepoly": 4,
+      "normalized_mahler_ratio": 1.1077836568159476
+    },
+    {
+      "paths": 2,
+      "serial_edges": 3,
+      "coefficient": "63/8",
+      "treepoly": 6,
+      "normalized_mahler_ratio": 1.068442477433692
+    },
+    {
+      "paths": 2,
+      "serial_edges": 4,
+      "coefficient": "429/16",
+      "treepoly": 8,
+      "normalized_mahler_ratio": 1.0501401658366203
+    },
+    {
+      "paths": 2,
+      "serial_edges": 8,
+      "coefficient": null,
+      "treepoly": 16,
+      "normalized_mahler_ratio": 1.0242262693752102
+    },
+    {
+      "paths": 2,
+      "serial_edges": 16,
+      "coefficient": null,
+      "treepoly": 32,
+      "normalized_mahler_ratio": 1.0119126631109367
+    },
+    {
+      "paths": 2,
+      "serial_edges": 32,
+      "coefficient": null,
+      "treepoly": 64,
+      "normalized_mahler_ratio": 1.005907452911341
+    },
+    {
+      "paths": 3,
+      "serial_edges": 1,
+      "coefficient": "2/3",
+      "treepoly": 3,
+      "normalized_mahler_ratio": 1.8137993642342178
+    },
+    {
+      "paths": 3,
+      "serial_edges": 2,
+      "coefficient": "52/27",
+      "treepoly": 12,
+      "normalized_mahler_ratio": 1.3099662075024905
+    },
+    {
+      "paths": 3,
+      "serial_edges": 3,
+      "coefficient": "2270/243",
+      "treepoly": 27,
+      "normalized_mahler_ratio": 1.1913554851885633
+    },
+    {
+      "paths": 3,
+      "serial_edges": 4,
+      "coefficient": "1054180/19683",
+      "treepoly": 48,
+      "normalized_mahler_ratio": 1.1383977133990315
+    },
+    {
+      "paths": 3,
+      "serial_edges": 8,
+      "coefficient": null,
+      "treepoly": 192,
+      "normalized_mahler_ratio": 1.0656836414285105
+    },
+    {
+      "paths": 3,
+      "serial_edges": 16,
+      "coefficient": null,
+      "treepoly": 768,
+      "normalized_mahler_ratio": 1.0320271102351837
+    },
+    {
+      "paths": 3,
+      "serial_edges": 32,
+      "coefficient": null,
+      "treepoly": 3072,
+      "normalized_mahler_ratio": 1.015817044186184
+    },
+    {
+      "paths": 4,
+      "serial_edges": 1,
+      "coefficient": "1/2",
+      "treepoly": 4,
+      "normalized_mahler_ratio": 2.7841639984158535
+    },
+    {
+      "paths": 4,
+      "serial_edges": 2,
+      "coefficient": "103/64",
+      "treepoly": 32,
+      "normalized_mahler_ratio": 1.5841892816498133
+    },
+    {
+      "paths": 4,
+      "serial_edges": 3,
+      "coefficient": "195201/16384",
+      "treepoly": 108,
+      "normalized_mahler_ratio": 1.3465696590566352
+    },
+    {
+      "paths": 4,
+      "serial_edges": 4,
+      "coefficient": "60068375/524288",
+      "treepoly": 256,
+      "normalized_mahler_ratio": 1.246036642181448
+    },
+    {
+      "paths": 4,
+      "serial_edges": 8,
+      "coefficient": null,
+      "treepoly": 2048,
+      "normalized_mahler_ratio": 1.1136992652642819
+    },
+    {
+      "paths": 4,
+      "serial_edges": 16,
+      "coefficient": null,
+      "treepoly": 16384,
+      "normalized_mahler_ratio": 1.054731038399005
+    },
+    {
+      "paths": 4,
+      "serial_edges": 32,
+      "coefficient": null,
+      "treepoly": 131072,
+      "normalized_mahler_ratio": 1.0268591225233745
+    }
+  ],
+  "tetra": [
+    {
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serial_edges": 4,
+      "ratio": 1.1541396324673623,
+      "reconstructed_tree_over_exact": 0.750729169410872,
+      "treepoly_squared_weights": 16.000000000000007,
+      "quadrature_comparison": 0.00015290435963577487
+    },
+    {
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serial_edges": 8,
+      "ratio": 1.0735558971240378,
+      "reconstructed_tree_over_exact": 0.8676621970951011,
+      "treepoly_squared_weights": 16.000000000000007,
+      "quadrature_comparison": 1.4295698804733803e-06
+    },
+    {
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serial_edges": 16,
+      "ratio": 1.0359503918729582,
+      "reconstructed_tree_over_exact": 0.9317986608206668,
+      "treepoly_squared_weights": 16.000000000000007,
+      "quadrature_comparison": 7.354350239907603e-09
+    },
+    {
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serial_edges": 32,
+      "ratio": 1.0177746433165233,
+      "reconstructed_tree_over_exact": 0.965376553119944,
+      "treepoly_squared_weights": 16.000000000000007,
+      "quadrature_comparison": 4.1525893834659655e-11
+    },
+    {
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serial_edges": 64,
+      "ratio": 1.0088379444744904,
+      "reconstructed_tree_over_exact": 0.982555707722383,
+      "treepoly_squared_weights": 16.000000000000007,
+      "quadrature_comparison": 3.239630785856207e-13
+    },
+    {
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serial_edges": 128,
+      "ratio": 1.004406721077327,
+      "reconstructed_tree_over_exact": 0.9912444749930839,
+      "treepoly_squared_weights": 16.000000000000007,
+      "quadrature_comparison": 3.552713678800501e-15
+    },
+    {
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "serial_edges": 256,
+      "ratio": 1.0022003092660525,
+      "reconstructed_tree_over_exact": 0.9956138630574143,
+      "treepoly_squared_weights": 16.000000000000007,
+      "quadrature_comparison": 9.103828801926284e-15
+    },
+    {
+      "weights": [
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5,
+        1.8
+      ],
+      "serial_edges": 4,
+      "ratio": 1.167299370084598,
+      "reconstructed_tree_over_exact": 0.7338976510449159,
+      "treepoly_squared_weights": 51.029751999999995,
+      "quadrature_comparison": 0.00027938147639572364
+    },
+    {
+      "weights": [
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5,
+        1.8
+      ],
+      "serial_edges": 8,
+      "ratio": 1.0795303602955102,
+      "reconstructed_tree_over_exact": 0.8580849372198571,
+      "treepoly_squared_weights": 51.029751999999995,
+      "quadrature_comparison": 3.278824039387729e-06
+    },
+    {
+      "weights": [
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5,
+        1.8
+      ],
+      "serial_edges": 16,
+      "ratio": 1.0387856967534552,
+      "reconstructed_tree_over_exact": 0.9267190225514559,
+      "treepoly_squared_weights": 51.029751999999995,
+      "quadrature_comparison": 2.15822242299879e-08
+    },
+    {
+      "weights": [
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5,
+        1.8
+      ],
+      "serial_edges": 32,
+      "ratio": 1.0191544989654926,
+      "reconstructed_tree_over_exact": 0.9627642337411203,
+      "treepoly_squared_weights": 51.029751999999995,
+      "quadrature_comparison": 1.4230927547487227e-10
+    },
+    {
+      "weights": [
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5,
+        1.8
+      ],
+      "serial_edges": 64,
+      "ratio": 1.0095184436655986,
+      "reconstructed_tree_over_exact": 0.9812315060438086,
+      "treepoly_squared_weights": 51.029751999999995,
+      "quadrature_comparison": 1.1750600492632657e-12
+    },
+    {
+      "weights": [
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5,
+        1.8
+      ],
+      "serial_edges": 128,
+      "ratio": 1.0047446159537736,
+      "reconstructed_tree_over_exact": 0.9905778775221423,
+      "treepoly_squared_weights": 51.029751999999995,
+      "quadrature_comparison": 2.220446049250313e-15
+    },
+    {
+      "weights": [
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5,
+        1.8
+      ],
+      "serial_edges": 256,
+      "ratio": 1.002368668324967,
+      "reconstructed_tree_over_exact": 0.9952794421174106,
+      "treepoly_squared_weights": 51.029751999999995,
+      "quadrature_comparison": 1.9095836023552692e-14
+    },
+    {
+      "weights": [
+        0.5,
+        2.0,
+        1.0,
+        0.75,
+        1.25,
+        2.5
+      ],
+      "serial_edges": 4,
+      "ratio": 1.2054295128503143,
+      "reconstructed_tree_over_exact": 0.6882026801006855,
+      "treepoly_squared_weights": 93.35644531250003,
+      "quadrature_comparison": 0.00024566279146087666
+    },
+    {
+      "weights": [
+        0.5,
+        2.0,
+        1.0,
+        0.75,
+        1.25,
+        2.5
+      ],
+      "serial_edges": 8,
+      "ratio": 1.0969830320552116,
+      "reconstructed_tree_over_exact": 0.8309983853329378,
+      "treepoly_squared_weights": 93.35644531250003,
+      "quadrature_comparison": 3.8765472720747596e-06
+    },
+    {
+      "weights": [
+        0.5,
+        2.0,
+        1.0,
+        0.75,
+        1.25,
+        2.5
+      ],
+      "serial_edges": 16,
+      "ratio": 1.0471207031668388,
+      "reconstructed_tree_over_exact": 0.9120245047262456,
+      "treepoly_squared_weights": 93.35644531250003,
+      "quadrature_comparison": 3.4505925450289965e-08
+    },
+    {
+      "weights": [
+        0.5,
+        2.0,
+        1.0,
+        0.75,
+        1.25,
+        2.5
+      ],
+      "serial_edges": 32,
+      "ratio": 1.0232254231288236,
+      "reconstructed_tree_over_exact": 0.9551187169174201,
+      "treepoly_squared_weights": 93.35644531250003,
+      "quadrature_comparison": 2.721471936695252e-10
+    },
+    {
+      "weights": [
+        0.5,
+        2.0,
+        1.0,
+        0.75,
+        1.25,
+        2.5
+      ],
+      "serial_edges": 64,
+      "ratio": 1.0115299211296094,
+      "reconstructed_tree_over_exact": 0.9773329310336912,
+      "treepoly_squared_weights": 93.35644531250003,
+      "quadrature_comparison": 2.4491519923230953e-12
+    },
+    {
+      "weights": [
+        0.5,
+        2.0,
+        1.0,
+        0.75,
+        1.25,
+        2.5
+      ],
+      "serial_edges": 128,
+      "ratio": 1.0057443789694949,
+      "reconstructed_tree_over_exact": 0.9886094829277348,
+      "treepoly_squared_weights": 93.35644531250003,
+      "quadrature_comparison": 3.397282455352979e-14
+    },
+    {
+      "weights": [
+        0.5,
+        2.0,
+        1.0,
+        0.75,
+        1.25,
+        2.5
+      ],
+      "serial_edges": 256,
+      "ratio": 1.0028670584920008,
+      "reconstructed_tree_over_exact": 0.9942904491567107,
+      "treepoly_squared_weights": 93.35644531250003,
+      "quadrature_comparison": 1.7763568394002505e-15
+    }
+  ]
+}

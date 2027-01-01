@@ -1,0 +1,824 @@
+{
+  "physical": {
+    "exact_coefficientwise_checks": 315,
+    "finite": [
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 0.35,
+        "r": 0.01,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 0.35,
+        "r": 0.2,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 0.35,
+        "r": 1.0,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 0.75,
+        "r": 0.01,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 0.75,
+        "r": 0.2,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 0.75,
+        "r": 1.0,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 1.0,
+        "r": 0.01,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 1.0,
+        "r": 0.2,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 1,
+        "cells": 1,
+        "q": 1.0,
+        "r": 1.0,
+        "legal_probability": 1.0
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 0.35,
+        "r": 0.01,
+        "legal_probability": 0.9941492040730074
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 0.35,
+        "r": 0.2,
+        "legal_probability": 0.8921674063527167
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 0.35,
+        "r": 1.0,
+        "legal_probability": 0.5984860031499264
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 0.75,
+        "r": 0.01,
+        "legal_probability": 0.9893471378454692
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 0.75,
+        "r": 0.2,
+        "legal_probability": 0.8165967777532553
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 0.75,
+        "r": 1.0,
+        "legal_probability": 0.4314868804664723
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 1.0,
+        "r": 0.01,
+        "legal_probability": 0.9868096444195915
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 1.0,
+        "r": 0.2,
+        "legal_probability": 0.78125
+      },
+      {
+        "stages": 2,
+        "cells": 3,
+        "q": 1.0,
+        "r": 1.0,
+        "legal_probability": 0.375
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 0.35,
+        "r": 0.01,
+        "legal_probability": 0.9856125832311502
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 0.35,
+        "r": 0.2,
+        "legal_probability": 0.7506660176413815
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 0.35,
+        "r": 1.0,
+        "legal_probability": 0.25281161626947407
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 0.75,
+        "r": 0.01,
+        "legal_probability": 0.973008043757783
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 0.75,
+        "r": 0.2,
+        "legal_probability": 0.5926461041486365
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 0.75,
+        "r": 1.0,
+        "legal_probability": 0.10621424746491683
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 1.0,
+        "r": 0.01,
+        "legal_probability": 0.9685762764617339
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 1.0,
+        "r": 0.2,
+        "legal_probability": 0.5425347222222222
+      },
+      {
+        "stages": 3,
+        "cells": 6,
+        "q": 1.0,
+        "r": 1.0,
+        "legal_probability": 0.078125
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 0.35,
+        "r": 0.01,
+        "legal_probability": 0.9758575512078216
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 0.35,
+        "r": 0.2,
+        "legal_probability": 0.6077263702540766
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 0.35,
+        "r": 1.0,
+        "legal_probability": 0.07721252527132598
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 0.75,
+        "r": 0.01,
+        "legal_probability": 0.950071034455042
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 0.75,
+        "r": 0.2,
+        "legal_probability": 0.37316872706195603
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 0.75,
+        "r": 1.0,
+        "legal_probability": 0.014040904518328259
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 1.0,
+        "r": 0.01,
+        "legal_probability": 0.9396018327897764
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 1.0,
+        "r": 0.2,
+        "legal_probability": 0.3071414867652979
+      },
+      {
+        "stages": 4,
+        "cells": 10,
+        "q": 1.0,
+        "r": 1.0,
+        "legal_probability": 0.0078125
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 0.35,
+        "r": 0.01,
+        "legal_probability": 0.965634017619252
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 0.35,
+        "r": 0.2,
+        "legal_probability": 0.47848852040357465
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 0.35,
+        "r": 1.0,
+        "legal_probability": 0.017308588119173143
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 0.75,
+        "r": 0.01,
+        "legal_probability": 0.9222493928872278
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 0.75,
+        "r": 0.2,
+        "legal_probability": 0.20739347321706275
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 0.75,
+        "r": 1.0,
+        "legal_probability": 0.001019207049738276
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 1.0,
+        "r": 0.01,
+        "legal_probability": 0.9050329048301914
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 1.0,
+        "r": 0.2,
+        "legal_probability": 0.14799160823861654
+      },
+      {
+        "stages": 5,
+        "cells": 15,
+        "q": 1.0,
+        "r": 1.0,
+        "legal_probability": 0.000396728515625
+      }
+    ],
+    "asymptotic": [
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 0.5,
+        "betaJ": 2.0,
+        "legal_probability": 0.09828055384457643,
+        "legal_lower": 7.13619171906534e-11,
+        "legal_upper": 0.9953624064952602,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 0.5,
+        "betaJ": 2.0,
+        "legal_probability": 1.9122592938138076e-06,
+        "legal_lower": 6.530876724386313e-88,
+        "legal_upper": 0.9560602500223294,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 0.5,
+        "betaJ": 2.0,
+        "legal_probability": 6.36081943401001e-47,
+        "legal_lower": 0.0,
+        "legal_upper": 0.5997023347978064,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 0.5,
+        "betaJ": 4.0,
+        "legal_probability": 0.754917863264868,
+        "legal_lower": 0.021972385008744398,
+        "legal_upper": 0.9999884796637731,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 0.5,
+        "betaJ": 4.0,
+        "legal_probability": 0.3271017650125278,
+        "legal_lower": 5.654918024544031e-15,
+        "legal_upper": 0.9998886423090587,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 0.5,
+        "betaJ": 4.0,
+        "legal_probability": 0.006090402962329119,
+        "legal_lower": 9.236729545121607e-156,
+        "legal_upper": 0.9987335583304535,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 0.5,
+        "betaJ": 8.0,
+        "legal_probability": 0.9949591842627701,
+        "legal_lower": 0.9301481951766849,
+        "legal_upper": 0.9999999999292162,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 0.5,
+        "betaJ": 8.0,
+        "legal_probability": 0.9816661371376112,
+        "legal_lower": 0.5367615735778863,
+        "legal_upper": 0.9999999993157569,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 0.5,
+        "betaJ": 8.0,
+        "legal_probability": 0.9361820118179626,
+        "legal_lower": 0.0011471647970928572,
+        "legal_upper": 0.999999992213785,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 0.9,
+        "betaJ": 2.0,
+        "legal_probability": 0.0058074024650147165,
+        "legal_lower": 7.13619171906534e-11,
+        "legal_upper": 0.9916667929315075,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 0.9,
+        "betaJ": 2.0,
+        "legal_probability": 2.3141368758431484e-20,
+        "legal_lower": 6.530876724386313e-88,
+        "legal_upper": 0.9222934327022969,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 0.9,
+        "betaJ": 2.0,
+        "legal_probability": 1.4720375387385814e-199,
+        "legal_lower": 0.0,
+        "legal_upper": 0.398322437223329,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 0.9,
+        "betaJ": 4.0,
+        "legal_probability": 0.49688355776518545,
+        "legal_lower": 0.021972385008744398,
+        "legal_upper": 0.9999792634839784,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 0.9,
+        "betaJ": 4.0,
+        "legal_probability": 0.004404000228868171,
+        "legal_lower": 5.654918024544031e-15,
+        "legal_upper": 0.9997995650231878,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 0.9,
+        "betaJ": 4.0,
+        "legal_probability": 2.5834572427510243e-16,
+        "legal_lower": 9.236729545121607e-156,
+        "legal_upper": 0.9977215591828296,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 0.9,
+        "betaJ": 8.0,
+        "legal_probability": 0.9872547314145987,
+        "legal_lower": 0.9301481951766849,
+        "legal_upper": 0.9999999998725893,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 0.9,
+        "betaJ": 8.0,
+        "legal_probability": 0.907468567744621,
+        "legal_lower": 0.5367615735778863,
+        "legal_upper": 0.9999999987683623,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 0.9,
+        "betaJ": 8.0,
+        "legal_probability": 0.5972038034212686,
+        "legal_lower": 0.0011471647970928572,
+        "legal_upper": 0.9999999859848131,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 1.0,
+        "betaJ": 2.0,
+        "legal_probability": 0.0034477531933914713,
+        "legal_lower": 7.13619171906534e-11,
+        "legal_upper": 0.9907448926564498,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 1.0,
+        "betaJ": 2.0,
+        "legal_probability": 2.0053430144694674e-24,
+        "legal_lower": 6.530876724386313e-88,
+        "legal_upper": 0.9140384698397331,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 1.0,
+        "betaJ": 2.0,
+        "legal_probability": 2.387942318222674e-272,
+        "legal_lower": 0.0,
+        "legal_upper": 0.3595858901542383,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 1.0,
+        "betaJ": 4.0,
+        "legal_probability": 0.45908904193717676,
+        "legal_lower": 0.021972385008744398,
+        "legal_upper": 0.9999769594514166,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 1.0,
+        "betaJ": 4.0,
+        "legal_probability": 0.0006501163553053915,
+        "legal_lower": 5.654918024544031e-15,
+        "legal_upper": 0.9997772969331413,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 1.0,
+        "betaJ": 4.0,
+        "legal_probability": 9.290687769577425e-38,
+        "legal_lower": 9.236729545121607e-156,
+        "legal_upper": 0.9974687195645946,
+        "disjoint_pairs": 1650
+      },
+      {
+        "stages": 10,
+        "cells": 55,
+        "q": 1.0,
+        "betaJ": 8.0,
+        "legal_probability": 0.985821427141279,
+        "legal_lower": 0.9301481951766849,
+        "legal_upper": 0.9999999998584325,
+        "disjoint_pairs": 15
+      },
+      {
+        "stages": 30,
+        "cells": 465,
+        "q": 1.0,
+        "betaJ": 8.0,
+        "legal_probability": 0.8754800547346104,
+        "legal_lower": 0.5367615735778863,
+        "legal_upper": 0.9999999986315137,
+        "disjoint_pairs": 145
+      },
+      {
+        "stages": 100,
+        "cells": 5050,
+        "q": 1.0,
+        "betaJ": 8.0,
+        "legal_probability": 0.22426176116949867,
+        "legal_lower": 0.0011471647970928572,
+        "legal_upper": 0.9999999844275701,
+        "disjoint_pairs": 1650
+      }
+    ]
+  },
+  "coupling": {
+    "boundary_cases": 441,
+    "max_expected_disagreement": 0.5358550039401103,
+    "proved_upper": 0.6666666666666666,
+    "proved_block_gap": 0.3333333333333333,
+    "proved_single_site_gap": 0.08333333333333333
+  },
+  "rk": [
+    {
+      "stages": 2,
+      "q": 0.3,
+      "dimension": 3,
+      "gap": 0.8619625407533968,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 6.206335383118183e-17,
+      "generator_rowsum": 1.1102230246251565e-16
+    },
+    {
+      "stages": 2,
+      "q": 0.8,
+      "dimension": 3,
+      "gap": 0.5835366349637172,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 1.1443916996305594e-16,
+      "generator_rowsum": 1.6653345369377348e-16
+    },
+    {
+      "stages": 2,
+      "q": 1.0,
+      "dimension": 3,
+      "gap": 0.5000000000000002,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 0.0,
+      "generator_rowsum": 0.0
+    },
+    {
+      "stages": 5,
+      "q": 0.3,
+      "dimension": 13,
+      "gap": 0.8573313190456316,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 8.937515900264037e-17,
+      "generator_rowsum": 5.551115123125783e-16
+    },
+    {
+      "stages": 5,
+      "q": 0.8,
+      "dimension": 13,
+      "gap": 0.5045125879257699,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 2.1138016631127878e-16,
+      "generator_rowsum": 4.440892098500626e-16
+    },
+    {
+      "stages": 5,
+      "q": 1.0,
+      "dimension": 13,
+      "gap": 0.35355636053731465,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 0.0,
+      "generator_rowsum": 0.0
+    },
+    {
+      "stages": 10,
+      "q": 0.3,
+      "dimension": 144,
+      "gap": 0.8573313190421218,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 6.211832900178859e-17,
+      "generator_rowsum": 1.4710455076283324e-15
+    },
+    {
+      "stages": 10,
+      "q": 0.8,
+      "dimension": 144,
+      "gap": 0.5036534902985583,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 3.6937951753211767e-16,
+      "generator_rowsum": 1.3322676295501878e-15
+    },
+    {
+      "stages": 10,
+      "q": 1.0,
+      "dimension": 144,
+      "gap": 0.31315715442949915,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 2.2463161964190524e-16,
+      "generator_rowsum": 0.0
+    },
+    {
+      "stages": 15,
+      "q": 0.3,
+      "dimension": 1597,
+      "gap": 0.8573313190421223,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 6.91269189126493e-17,
+      "generator_rowsum": 2.82193764633755e-15
+    },
+    {
+      "stages": 15,
+      "q": 0.8,
+      "dimension": 1597,
+      "gap": 0.5036534898660627,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 4.54827420041595e-16,
+      "generator_rowsum": 2.3175905639050143e-15
+    },
+    {
+      "stages": 15,
+      "q": 1.0,
+      "dimension": 1597,
+      "gap": 0.30292237034042074,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 4.2086264929649386e-16,
+      "generator_rowsum": 8.881784197001252e-16
+    },
+    {
+      "stages": 18,
+      "q": 0.3,
+      "dimension": 6765,
+      "gap": 0.8573313190421206,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 1.2229630013598006e-16,
+      "generator_rowsum": 3.28884041662492e-15
+    },
+    {
+      "stages": 18,
+      "q": 0.8,
+      "dimension": 6765,
+      "gap": 0.5036534898660623,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 6.74131584269697e-16,
+      "generator_rowsum": 3.309852392163748e-15
+    },
+    {
+      "stages": 18,
+      "q": 1.0,
+      "dimension": 6765,
+      "gap": 0.30012162273640464,
+      "universal_lower": 0.08333333333333333,
+      "ground_residual": 6.31177176019203e-16,
+      "generator_rowsum": 1.7763568394002505e-15
+    }
+  ],
+  "full": [
+    {
+      "stages": 3,
+      "q": 0.5,
+      "penalty": 0.05,
+      "illegal_gap": 0.05,
+      "full_gap": 0.05000000000000037
+    },
+    {
+      "stages": 3,
+      "q": 0.5,
+      "penalty": 1.0,
+      "illegal_gap": 1.0,
+      "full_gap": 0.7219767767485827
+    },
+    {
+      "stages": 3,
+      "q": 1.0,
+      "penalty": 0.05,
+      "illegal_gap": 0.05,
+      "full_gap": 0.05000000000000015
+    },
+    {
+      "stages": 3,
+      "q": 1.0,
+      "penalty": 1.0,
+      "illegal_gap": 1.0,
+      "full_gap": 0.4149567566869832
+    },
+    {
+      "stages": 5,
+      "q": 0.5,
+      "penalty": 0.05,
+      "illegal_gap": 0.04999999999999953,
+      "full_gap": 0.049999999999998754
+    },
+    {
+      "stages": 5,
+      "q": 0.5,
+      "penalty": 1.0,
+      "illegal_gap": 0.9999999999999994,
+      "full_gap": 0.7210080338509892
+    },
+    {
+      "stages": 5,
+      "q": 1.0,
+      "penalty": 0.05,
+      "illegal_gap": 0.04999999999999963,
+      "full_gap": 0.05000000000000002
+    },
+    {
+      "stages": 5,
+      "q": 1.0,
+      "penalty": 1.0,
+      "illegal_gap": 0.9999999999999993,
+      "full_gap": 0.3535563605373165
+    },
+    {
+      "stages": 7,
+      "q": 0.5,
+      "penalty": 0.05,
+      "illegal_gap": 0.04999999999999909,
+      "full_gap": 0.049999999999998976
+    },
+    {
+      "stages": 7,
+      "q": 0.5,
+      "penalty": 1.0,
+      "illegal_gap": 0.999999999999999,
+      "full_gap": 0.7210079972978174
+    },
+    {
+      "stages": 7,
+      "q": 1.0,
+      "penalty": 0.05,
+      "illegal_gap": 0.0499999999999997,
+      "full_gap": 0.05000000000000101
+    },
+    {
+      "stages": 7,
+      "q": 1.0,
+      "penalty": 1.0,
+      "illegal_gap": 0.9999999999999959,
+      "full_gap": 0.3292074898420681
+    }
+  ]
+}

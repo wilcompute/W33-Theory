@@ -1,0 +1,158 @@
+{
+  "modes": 8,
+  "old_charge_commutator_squared": 57344,
+  "twirled_charge_commutator_zero": true,
+  "exact_uniform_CAR_and_U1_covariance": true,
+  "spectrum": [
+    {
+      "energy": -24,
+      "multiplicity": 4,
+      "charge_occupancy_counts": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "energy": -12,
+      "multiplicity": 28,
+      "charge_occupancy_counts": [
+        [
+          3,
+          7,
+          0
+        ],
+        [
+          4,
+          7,
+          7
+        ],
+        [
+          5,
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "energy": -8,
+      "multiplicity": 28,
+      "charge_occupancy_counts": [
+        [
+          2,
+          7,
+          0
+        ],
+        [
+          3,
+          0,
+          7
+        ],
+        [
+          5,
+          7,
+          0
+        ],
+        [
+          6,
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "energy": 0,
+      "multiplicity": 32,
+      "charge_occupancy_counts": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          2,
+          0,
+          7
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          7,
+          1,
+          7
+        ],
+        [
+          8,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "energy": 4,
+      "multiplicity": 164,
+      "charge_occupancy_counts": [
+        [
+          2,
+          14,
+          0
+        ],
+        [
+          3,
+          27,
+          14
+        ],
+        [
+          4,
+          27,
+          27
+        ],
+        [
+          5,
+          14,
+          27
+        ],
+        [
+          6,
+          0,
+          14
+        ]
+      ]
+    }
+  ],
+  "ground_degeneracy": 4,
+  "environment_charges": [
+    3,
+    4
+  ],
+  "gap": 12,
+  "quartic_terms_before": 56,
+  "quartic_terms_after": 224,
+  "physical_two_particle_transfer_terms": 168,
+  "hermitian_transfer_pairs": 84,
+  "twirl_coefficients": {
+    "pure": "3/4",
+    "mixed": "1/4"
+  },
+  "exact_charge_split": "Q = c0^dagger c0 + Q_perp"
+}

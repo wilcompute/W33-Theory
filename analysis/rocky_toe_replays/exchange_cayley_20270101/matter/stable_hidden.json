@@ -1,0 +1,144 @@
+{
+  "k": 7,
+  "J_det": 1,
+  "J_clock_invariant": true,
+  "composition": true,
+  "rank_everywhere_proof": "nonzero banded convolution x or y",
+  "row": [
+    {
+      "char": 0,
+      "h0": 0,
+      "h1": 3,
+      "wedge2_row0": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "char": 1,
+      "h0": 0,
+      "h1": 4,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "char": 2,
+      "h0": 0,
+      "h1": 3,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "char": 3,
+      "h0": 0,
+      "h1": 3,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "char": 4,
+      "h0": 0,
+      "h1": 4,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    }
+  ],
+  "hidden_beta_upper_before_flat_wilson": 12,
+  "spinor": 3,
+  "vector_lower": 3,
+  "hidden_flat_wilson": [
+    {
+      "visible_wilson_pure": 0,
+      "q": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "wilson_c2": 4,
+      "centralizer_rank": 5,
+      "centralizer_root_count": 20,
+      "centralizer_dimension": 25,
+      "invariant_spinor_weight_components": 112,
+      "invariant_vector_weight_components_lower": 33
+    },
+    {
+      "visible_wilson_pure": 1,
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "wilson_c2": 3,
+      "centralizer_rank": 5,
+      "centralizer_root_count": 32,
+      "centralizer_dimension": 37,
+      "invariant_spinor_weight_components": 128,
+      "invariant_vector_weight_components_lower": 33
+    },
+    {
+      "visible_wilson_pure": 2,
+      "q": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "wilson_c2": 2,
+      "centralizer_rank": 5,
+      "centralizer_root_count": 10,
+      "centralizer_dimension": 15,
+      "invariant_spinor_weight_components": 112,
+      "invariant_vector_weight_components_lower": 33
+    },
+    {
+      "visible_wilson_pure": 3,
+      "q": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "wilson_c2": 1,
+      "centralizer_rank": 5,
+      "centralizer_root_count": 20,
+      "centralizer_dimension": 25,
+      "invariant_spinor_weight_components": 96,
+      "invariant_vector_weight_components_lower": 33
+    },
+    {
+      "visible_wilson_pure": 4,
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wilson_c2": 0,
+      "centralizer_rank": 5,
+      "centralizer_root_count": 50,
+      "centralizer_dimension": 55,
+      "invariant_spinor_weight_components": 96,
+      "invariant_vector_weight_components_lower": 33
+    }
+  ]
+}

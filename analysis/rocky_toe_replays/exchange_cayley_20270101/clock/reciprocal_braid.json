@@ -1,0 +1,268 @@
+{
+  "dual_rail": [
+    {
+      "stages": 3,
+      "physical_pairs": 6,
+      "paths": 5,
+      "swaps": 2,
+      "cost_changing_transitions": 2,
+      "max_clock_only_commutator": 0.9717365435132913,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 0.0
+    },
+    {
+      "stages": 4,
+      "physical_pairs": 10,
+      "paths": 8,
+      "swaps": 8,
+      "cost_changing_transitions": 8,
+      "max_clock_only_commutator": 1.457604815269937,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 2.3714374201337736e-16
+    },
+    {
+      "stages": 5,
+      "physical_pairs": 15,
+      "paths": 13,
+      "swaps": 20,
+      "cost_changing_transitions": 20,
+      "max_clock_only_commutator": 1.9434730870265828,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 2.3714374201337736e-16
+    },
+    {
+      "stages": 6,
+      "physical_pairs": 21,
+      "paths": 21,
+      "swaps": 44,
+      "cost_changing_transitions": 44,
+      "max_clock_only_commutator": 2.429341358783229,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 2.3714374201337736e-16
+    },
+    {
+      "stages": 7,
+      "physical_pairs": 28,
+      "paths": 34,
+      "swaps": 90,
+      "cost_changing_transitions": 90,
+      "max_clock_only_commutator": 2.9152096305398745,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 2.3714374201337736e-16
+    },
+    {
+      "stages": 8,
+      "physical_pairs": 36,
+      "paths": 55,
+      "swaps": 176,
+      "cost_changing_transitions": 176,
+      "max_clock_only_commutator": 3.40107790229652,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 2.3714374201337736e-16
+    },
+    {
+      "stages": 9,
+      "physical_pairs": 45,
+      "paths": 89,
+      "swaps": 334,
+      "cost_changing_transitions": 334,
+      "max_clock_only_commutator": 3.8869461740531657,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 2.3714374201337736e-16
+    },
+    {
+      "stages": 10,
+      "physical_pairs": 55,
+      "paths": 144,
+      "swaps": 620,
+      "cost_changing_transitions": 620,
+      "max_clock_only_commutator": 4.372814445809812,
+      "macro_projector_residual": 0.0,
+      "braid_residual": 2.3714374201337736e-16
+    }
+  ],
+  "traceout": [
+    {
+      "stages": 3,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 5
+    },
+    {
+      "stages": 4,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 8
+    },
+    {
+      "stages": 5,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 13
+    },
+    {
+      "stages": 6,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 21
+    },
+    {
+      "stages": 7,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 34
+    },
+    {
+      "stages": 8,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 55
+    },
+    {
+      "stages": 9,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 89
+    },
+    {
+      "stages": 10,
+      "input": 0,
+      "probe_coherence_loss_trace_distance": 0.4858682717566457,
+      "battery_distinct_paths": 144
+    }
+  ],
+  "common_ladder": {
+    "stages": 8,
+    "maximum_cost": 20,
+    "capacity": 42,
+    "complete_sectors": 23,
+    "smallest_complete": 20,
+    "largest_complete": 42,
+    "edge_dimensions": [
+      54,
+      54
+    ],
+    "shift_controls": [
+      {
+        "levels": 4,
+        "shift": 1,
+        "max_overlap": 0.8090169943749476,
+        "coherence_loss": 0.19098300562505244
+      },
+      {
+        "levels": 4,
+        "shift": 2,
+        "max_overlap": 0.5,
+        "coherence_loss": 0.5
+      },
+      {
+        "levels": 4,
+        "shift": 3,
+        "max_overlap": 0.5,
+        "coherence_loss": 0.5
+      },
+      {
+        "levels": 4,
+        "shift": 5,
+        "max_overlap": 0.0,
+        "coherence_loss": 1.0
+      },
+      {
+        "levels": 8,
+        "shift": 1,
+        "max_overlap": 0.9396926207859083,
+        "coherence_loss": 0.06030737921409168
+      },
+      {
+        "levels": 8,
+        "shift": 2,
+        "max_overlap": 0.8090169943749476,
+        "coherence_loss": 0.19098300562505244
+      },
+      {
+        "levels": 8,
+        "shift": 3,
+        "max_overlap": 0.7071067811865477,
+        "coherence_loss": 0.2928932188134523
+      },
+      {
+        "levels": 8,
+        "shift": 5,
+        "max_overlap": 0.5,
+        "coherence_loss": 0.5
+      },
+      {
+        "levels": 16,
+        "shift": 1,
+        "max_overlap": 0.9829730996839016,
+        "coherence_loss": 0.017026900316098437
+      },
+      {
+        "levels": 16,
+        "shift": 2,
+        "max_overlap": 0.9396926207859083,
+        "coherence_loss": 0.06030737921409168
+      },
+      {
+        "levels": 16,
+        "shift": 3,
+        "max_overlap": 0.9009688679024198,
+        "coherence_loss": 0.09903113209758019
+      },
+      {
+        "levels": 16,
+        "shift": 5,
+        "max_overlap": 0.8090169943749476,
+        "coherence_loss": 0.19098300562505244
+      },
+      {
+        "levels": 32,
+        "shift": 1,
+        "max_overlap": 0.9954719225730845,
+        "coherence_loss": 0.004528077426915522
+      },
+      {
+        "levels": 32,
+        "shift": 2,
+        "max_overlap": 0.9829730996839016,
+        "coherence_loss": 0.017026900316098437
+      },
+      {
+        "levels": 32,
+        "shift": 3,
+        "max_overlap": 0.965925826289069,
+        "coherence_loss": 0.03407417371093102
+      },
+      {
+        "levels": 32,
+        "shift": 5,
+        "max_overlap": 0.923879532511287,
+        "coherence_loss": 0.07612046748871304
+      },
+      {
+        "levels": 64,
+        "shift": 1,
+        "max_overlap": 0.9988322268323268,
+        "coherence_loss": 0.0011677731676732472
+      },
+      {
+        "levels": 64,
+        "shift": 2,
+        "max_overlap": 0.9954719225730845,
+        "coherence_loss": 0.004528077426915522
+      },
+      {
+        "levels": 64,
+        "shift": 3,
+        "max_overlap": 0.9906859460363306,
+        "coherence_loss": 0.009314053963669355
+      },
+      {
+        "levels": 64,
+        "shift": 5,
+        "max_overlap": 0.9749279121818237,
+        "coherence_loss": 0.02507208781817627
+      }
+    ]
+  }
+}

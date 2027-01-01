@@ -1,0 +1,71 @@
+{
+  "casimir": {
+    "quadratic_ground_obstruction": true,
+    "projector_scaled_denominator": 192,
+    "common_rank": 14,
+    "spin7_rank": 21,
+    "cayley_casimir_identity": "C_G2=14I+HA+HB; C_Spin7=21I+3HA/2 (or HB)",
+    "spectrum": {
+      "0": 2,
+      "16": 14
+    },
+    "annihilating_quadratic_generators": 28
+  },
+  "group": {
+    "actual_flag_subgroups": 21,
+    "subgroup_order": 8,
+    "each_action_regular": true,
+    "spin_lift_group_products": 28224,
+    "common_integer_scale": 16,
+    "exact_projection_average_all_groups": true,
+    "spin_lift_sign_fixed_by_group_relations_not_spinor": true,
+    "length_histogram": {
+      "8": 21
+    },
+    "selected_flag": [
+      0,
+      7
+    ],
+    "loop_length": 8,
+    "loop_count": 7
+  },
+  "clock": {
+    "clock_vertices": 50,
+    "clock_edges": 56,
+    "total_dimension": 800,
+    "conditional_pair_quarter_turns_only": true,
+    "exact_zero_modes": 2,
+    "full_gap": 0.051002961056317755,
+    "even_parity_gap": 0.05100296105631184,
+    "lowest8": [
+      -1.1622647289044608e-16,
+      -9.540979117872439e-17,
+      0.051002961056317755,
+      0.05100296105631777,
+      0.05100296105631778,
+      0.051002961056317846,
+      0.05100296105631786,
+      0.05100296105631786
+    ],
+    "schur_identity": "(14I+HA+HB)/loop_length",
+    "gap_rational_certificate": [
+      "3589014318875/70368744177664",
+      "897253579719/17592186044416"
+    ],
+    "first_positive_multiplicity": 14,
+    "unconditioned_matched_hopping_compression": 0.25599999999999945,
+    "chart_readout_coefficients": [
+      0.3252691193458115,
+      0.25455844122715676,
+      0.19798989873223313,
+      0.11313708498984752,
+      0.08485281374238561,
+      0.07071067811865472,
+      0.12727922061357838,
+      0.07071067811865472
+    ],
+    "dressed_strong_zero_edge_residual": 7.065416064076989e-16,
+    "bare_uniform_readout_projection": 0.43999999999999984,
+    "anchor_probability": 0.02
+  }
+}

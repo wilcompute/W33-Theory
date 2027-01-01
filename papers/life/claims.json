@@ -19388,5 +19388,236 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13202_histories.py",
   "kill": "a replay with another return chance"
- }
+ },
+{
+  "id": "L2771",
+  "claim": "Native common G2 and individual Spin7 Casimirs are exact positive sums of quadratic exchange generators with the Cayley quartet coefficients",
+  "status": "exact operator theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/cayley/exchange.py",
+  "kill": "A failure of the projected quadratic square identity"
+},
+{
+  "id": "L2772",
+  "claim": "Data-only quadratic Majorana Hamiltonians cannot select either Cayley spinor as a gapped ground state within its parity sector",
+  "status": "obstruction theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/cayley/exchange.py",
+  "kill": "A nonscalar quadratic operator with a Cayley spinor ground state"
+},
+{
+  "id": "L2773",
+  "claim": "Each of the 21 actual Heawood flag stabilizers is regular on eight toroidal charts and its relation-fixed spin lift averages to the common Cayley projector",
+  "status": "exact finite certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/cayley/exchange.py",
+  "kill": "A flag stabilizer or spin-lift product violating the projector average"
+},
+{
+  "id": "L2774",
+  "claim": "Seven eight-exchange clock loops dynamically generate the positive Cayley Schur response and an exact gapped history-state doublet without bare data quartets",
+  "status": "conditional construction and exact certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/cayley/exchange.py",
+  "kill": "A different Schur operator or additional zero mode"
+},
+{
+  "id": "L2775",
+  "claim": "The relationally dressed uniform Majorana is an exact strong mode of the history parent but bare matched transport is attenuated",
+  "status": "conditional operator theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/cayley/exchange.py",
+  "kill": "A clock edge not commuting with the transported strong mode"
+},
+{
+  "id": "L2776",
+  "claim": "The charged orbital exterior lift has eight invariant states in four uniform-mode charge doublets; a single regular flag subgroup does not suffice",
+  "status": "exact finite certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/cayley/charged_exterior.py",
+  "kill": "A contrary charge-graded invariant multiplicity"
+},
+{
+  "id": "L2777",
+  "claim": "Additional identity clock capacity improves bare reference-aligned readout while the gap obeys an inverse-capacity variational upper bound",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/cayley/idling.py",
+  "kill": "A gap exceeding the stated trial-energy bound"
+},
+{
+  "id": "L2778",
+  "claim": "Actual cover rank-changing edge translations admit an exact automorphism quotient of all 417199 subspaces to 1761 states",
+  "status": "exact finite certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/dimension/rank_dynamics.py",
+  "kill": "A violation of the quotient multiplicities or detailed balance"
+},
+{
+  "id": "L2779",
+  "claim": "The normalized large-deck kinetic drives a direct rank-zero to rank-eight transition in the undressed projected vacuum model",
+  "status": "conditional theorem and algebraic interval certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/dimension/rank_limit.py",
+  "kill": "A proper nonzero subspace below the certified energy line"
+},
+{
+  "id": "L2780",
+  "claim": "The finite one-state-per-subspace thermal quotient has rank three modal at the stated density inverse-temperature interval",
+  "status": "conditional finite exact interval certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/dimension/rank_limit.py",
+  "kill": "An alternative rank above the certified rank-three partition weight"
+},
+{
+  "id": "L2781",
+  "claim": "Simultaneous multi-sheet switches suffer exponentially vanishing filled-band Slater overlap with the number of sheets",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/dimension/vacuum_dressing.py",
+  "kill": "An overlap above the uniform bound for a nonzero translation"
+},
+{
+  "id": "L2782",
+  "claim": "Exact Fourier expansion of the static matter cost gives signed native cycle terms including disconnected two-hexagon terms",
+  "status": "exact algebraic interval certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/dimension/rank_limit.py",
+  "kill": "A cycle coefficient with opposite certified sign"
+},
+{
+  "id": "L2783",
+  "claim": "Replicated local stage charge and cooldown penalties generate the weighted partition model; fixed finite penalties cannot maintain global legality",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/clock/cooldown_parent.py",
+  "kill": "A legal partition weight or penalty bound violating the stated model"
+},
+{
+  "id": "L2784",
+  "claim": "The weighted hard-core Rokhsar-Kivelson parent selects the coherent cooldown histories with uniform positive gap bound",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/clock/cooldown_parent.py",
+  "kill": "A legal-sector gap below the size-uniform lower bound"
+},
+{
+  "id": "L2785",
+  "claim": "Dual-rail battery records make the supplied cooldown braid and its microscopic virtual mixing exchange-count conserving",
+  "status": "conditional construction and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/clock/reciprocal_braid.py",
+  "kill": "A rail transfer violating total charge or compressed braid relations"
+},
+{
+  "id": "L2786",
+  "claim": "Virtual history tree and cactus coefficients factorize; actual 28 Heawood theta networks have exact coefficients and independent tree counts",
+  "status": "conditional theorem and exact finite checks",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/clock/tree_tunnel.py",
+  "kill": "A shortest-history coefficient differing from the graph integral"
+},
+{
+  "id": "L2787",
+  "claim": "The actual Gowdy wave has a causal periodic Peierls kernel and finite selected probe brackets compress exactly through their symplectic Gram rank",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gravity/peierls.py",
+  "kill": "A spacelike bracket or finite Gram compression violating the constructed kernel"
+},
+{
+  "id": "L2788",
+  "claim": "Rank bounds force commutator leakage when too many independent canonical probes share insufficient physical records; apartment frames attain the stated bound",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gravity/capacity.py",
+  "kill": "A smaller leakage than the rank lower bound"
+},
+{
+  "id": "L2789",
+  "claim": "Intrinsic phase-reference reduction introduces a rank-two nonlocal correction even to a continuum causal bracket",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gravity/relational.py",
+  "kill": "A fixed intrinsic-phase readout failing the derived bracket"
+},
+{
+  "id": "L2790",
+  "claim": "Two nonlinear relational Ernst probes generate unbounded independent bracket gradients, obstructing an exact closed finite symplectic realization",
+  "status": "obstruction theorem and exact checks",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gravity/nonlinear_rank.py",
+  "kill": "A finite realization preserving arbitrarily many independent gradients"
+},
+{
+  "id": "L2791",
+  "claim": "The charged Cayley pair-transfer Hamiltonian conserves physical U1 charge, retains its uniform complex strong mode and has gap twelve",
+  "status": "exact operator certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gauge/cayley_u1.py",
+  "kill": "A nonzero charge commutator or incorrect spectral multiplicity"
+},
+{
+  "id": "L2792",
+  "claim": "The two-cell compact matching model preserves Gauss constraints and has exact virtual leakage norm into the gapped transverse sector",
+  "status": "conditional construction and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gauge/quantum_link.py",
+  "kill": "A failed Gauss identity or leakage compression"
+},
+{
+  "id": "L2793",
+  "claim": "The virtual transverse shell produces a nonzero reciprocal electric-step susceptibility in the charged Cayley link model",
+  "status": "conditional perturbative theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gauge/quantum_link.py",
+  "kill": "A fixed-link susceptibility disagreeing with the derived leading coefficient"
+},
+{
+  "id": "L2794",
+  "claim": "A one-dimensional compact charged path gives an all-time string-distance bound and the cycle admits exact winding-charge unfolding",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/gauge/loop_transport.py",
+  "kill": "A state exceeding the energy-conservation bound under the supplied initial conditions"
+},
+{
+  "id": "L2795",
+  "claim": "The previous ambient equivariant mixed Chern residual transgresses to the observed Pfaffian deck character",
+  "status": "exact algebraic computation",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/matter/equivariance.py",
+  "kill": "A contradictory equivariant Chern or line-transgression coefficient"
+},
+{
+  "id": "L2796",
+  "claim": "A stable reconstructed symplectic hidden band with explicit visible and hidden Wilson cocharacters cancels the full ambient equivariant degree-four Chern anomaly",
+  "status": "conditional construction and exact algebraic checks",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/matter/stable_hidden.py",
+  "kill": "A nonzero residual coefficient or failed stability condition"
+},
+{
+  "id": "L2797",
+  "claim": "The repaired hidden determinant yields a nonzero exact deck-scalar partial trace over the isolated Dwork line orbits",
+  "status": "exact algebraic partial calculation",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/matter/scalar_lines.py",
+  "kill": "A mismatch in a deck-lift scalar trace or evaluated rational function"
+},
+{
+  "id": "L2798",
+  "claim": "The unused paired chart differences of the two Cayley affine systems are precisely actual Fano incidence flags",
+  "status": "exact finite certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/outside/optical_codes.py",
+  "kill": "A paired difference incidence violating the actual Heawood mapping"
+},
+{
+  "id": "L2799",
+  "claim": "The 28 native theta networks select all two-dimensional parity-compatible stabilizer omissions correcting an arbitrary unknown one-cell error",
+  "status": "exact finite certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/outside/optical_codes.py",
+  "kill": "An additional correctable omission or failure of the local compression condition"
+},
+{
+  "id": "L2800",
+  "claim": "Free-winding quartets pair under complement and yield all-order scalar uniform parity-field moments in the specified protected codes",
+  "status": "exact operator certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/outside/parity_clock.py",
+  "kill": "A nonscalar compressed uniform-field power"
+},
+{
+  "id": "L2801",
+  "claim": "A flat-projector parent gives an exact four-dimensional parity-clock factor independent of logical state, whereas ordinary independent stabilizer penalties split it",
+  "status": "conditional operator theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/outside/parity_clock.py",
+  "kill": "A flat-parent logical splitting or absent independent-penalty splitting"
+},
+{
+  "id": "L2802",
+  "claim": "Serial subdivision of elementary exchange paths gives a local central-limit determinant of the core spanning-tree metric in the stated refinement limit",
+  "status": "conditional asymptotic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/clock/subdivision_limit.py",
+  "kill": "A rescaled subdivided history coefficient violating the limit"
+},
+{
+  "id": "L2803",
+  "claim": "A bounded-support transposition of two sheets avoids the extensive synchronized-translation overlap catastrophe, with a sheet-count-independent filled-vacuum overlap lower bound",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_cayley_20270101/dimension/local_sheet_switch.py",
+  "kill": "A regular permutation lift with a single transposition overlap below the bound"
+}
 ]

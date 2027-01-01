@@ -1,0 +1,82 @@
+{
+  "heawood": {
+    "physical_pairs": 8,
+    "apartment_probes": 28,
+    "cycle_length": 6,
+    "frame_constant": 21,
+    "all_offsite_squared": "140",
+    "sharp_lower_bound": "140",
+    "mean_mixed_offsite_squared": "5/54",
+    "max_mixed_overlap": "1/2",
+    "pair_abs_integer_overlap_hist": {
+      "0": 42,
+      "1": 168,
+      "2": 84,
+      "3": 84
+    },
+    "finite_Pauli_prime": 5,
+    "modular_cycle_rank": 8,
+    "full_probe_symplectic_rank": 16,
+    "irreducible_Hilbert_dimension": "390625",
+    "noncommuting_mod_p_pairs": 336,
+    "commuting_mod_p_pairs": 42
+  },
+  "W33": {
+    "physical_pairs": 81,
+    "apartment_probes": 1620,
+    "cycle_length": 8,
+    "frame_constant": 160,
+    "all_offsite_squared": "61560",
+    "sharp_lower_bound": "61560",
+    "mean_mixed_offsite_squared": "19/1619",
+    "max_mixed_overlap": "1/2",
+    "pair_abs_integer_overlap_hist": {
+      "0": 961470,
+      "1": 233280,
+      "2": 77760,
+      "3": 25920,
+      "4": 12960
+    },
+    "finite_Pauli_prime": 3,
+    "modular_cycle_rank": 81,
+    "full_probe_symplectic_rank": 162,
+    "irreducible_Hilbert_dimension": "443426488243037769948249630619149892803",
+    "noncommuting_mod_p_pairs": 324000,
+    "commuting_mod_p_pairs": 987390
+  },
+  "general_controls": [
+    {
+      "n": 2,
+      "m": 5,
+      "random_trials": 16,
+      "minimum_ratio": 6.56651621860127,
+      "duplicate_frame_pairs": 6,
+      "saturation": true
+    },
+    {
+      "n": 3,
+      "m": 7,
+      "random_trials": 16,
+      "minimum_ratio": 26.4854624759915,
+      "duplicate_frame_pairs": 9,
+      "saturation": true
+    },
+    {
+      "n": 4,
+      "m": 10,
+      "random_trials": 16,
+      "minimum_ratio": 42.112210506590365,
+      "duplicate_frame_pairs": 12,
+      "saturation": true
+    },
+    {
+      "n": 6,
+      "m": 14,
+      "random_trials": 16,
+      "minimum_ratio": 127.30606648370316,
+      "duplicate_frame_pairs": 18,
+      "saturation": true
+    }
+  ],
+  "theorem": "For M disjoint probe pairs with local canonical brackets 1 in N continuous canonical pairs, total squared offsite Poisson entries >= 2M(M/N-1)."
+}

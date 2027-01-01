@@ -1,0 +1,5681 @@
+{
+  "geometry": {
+    "automorphisms": 168,
+    "affine_code_intersection": [
+      0,
+      255
+    ],
+    "quartet_orbits": [
+      [
+        42,
+        false
+      ],
+      [
+        14,
+        true
+      ],
+      [
+        14,
+        true
+      ]
+    ],
+    "point_difference_labels": [
+      4,
+      7,
+      2,
+      3,
+      5,
+      1,
+      6
+    ],
+    "line_difference_labels": [
+      7,
+      4,
+      5,
+      2,
+      6,
+      3,
+      1
+    ],
+    "bilinear_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "incidence_flags": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        7
+      ]
+    ],
+    "optical_antiflags": [
+      {
+        "point": 0,
+        "line": 1,
+        "central_chart_pair": [
+          0,
+          3
+        ],
+        "arm_chart_pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      {
+        "point": 0,
+        "line": 2,
+        "central_chart_pair": [
+          2,
+          6
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      {
+        "point": 0,
+        "line": 3,
+        "central_chart_pair": [
+          1,
+          4
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            6
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      {
+        "point": 0,
+        "line": 5,
+        "central_chart_pair": [
+          5,
+          7
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            6
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      {
+        "point": 1,
+        "line": 2,
+        "central_chart_pair": [
+          0,
+          5
+        ],
+        "arm_chart_pairs": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      {
+        "point": 1,
+        "line": 3,
+        "central_chart_pair": [
+          3,
+          7
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "middle_flags": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      {
+        "point": 1,
+        "line": 4,
+        "central_chart_pair": [
+          1,
+          6
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 1,
+        "line": 6,
+        "central_chart_pair": [
+          2,
+          4
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 2,
+        "line": 0,
+        "central_chart_pair": [
+          1,
+          7
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      {
+        "point": 2,
+        "line": 3,
+        "central_chart_pair": [
+          0,
+          2
+        ],
+        "arm_chart_pairs": [
+          [
+            1,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      {
+        "point": 2,
+        "line": 4,
+        "central_chart_pair": [
+          4,
+          5
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            6
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "point": 2,
+        "line": 5,
+        "central_chart_pair": [
+          3,
+          6
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "point": 3,
+        "line": 1,
+        "central_chart_pair": [
+          4,
+          6
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            5
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      {
+        "point": 3,
+        "line": 4,
+        "central_chart_pair": [
+          0,
+          7
+        ],
+        "arm_chart_pairs": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 3,
+        "line": 5,
+        "central_chart_pair": [
+          1,
+          2
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      {
+        "point": 3,
+        "line": 6,
+        "central_chart_pair": [
+          3,
+          5
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 4,
+        "line": 0,
+        "central_chart_pair": [
+          2,
+          5
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 4,
+        "line": 2,
+        "central_chart_pair": [
+          1,
+          3
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "point": 4,
+        "line": 5,
+        "central_chart_pair": [
+          0,
+          4
+        ],
+        "arm_chart_pairs": [
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "point": 4,
+        "line": 6,
+        "central_chart_pair": [
+          6,
+          7
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 5,
+        "line": 0,
+        "central_chart_pair": [
+          3,
+          4
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 5,
+        "line": 1,
+        "central_chart_pair": [
+          2,
+          7
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      },
+      {
+        "point": 5,
+        "line": 3,
+        "central_chart_pair": [
+          5,
+          6
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "middle_flags": [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      },
+      {
+        "point": 5,
+        "line": 6,
+        "central_chart_pair": [
+          0,
+          1
+        ],
+        "arm_chart_pairs": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      },
+      {
+        "point": 6,
+        "line": 0,
+        "central_chart_pair": [
+          0,
+          6
+        ],
+        "arm_chart_pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      },
+      {
+        "point": 6,
+        "line": 1,
+        "central_chart_pair": [
+          1,
+          5
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "middle_flags": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      },
+      {
+        "point": 6,
+        "line": 2,
+        "central_chart_pair": [
+          4,
+          7
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "middle_flags": [
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "point": 6,
+        "line": 4,
+        "central_chart_pair": [
+          2,
+          3
+        ],
+        "arm_chart_pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "middle_flags": [
+          [
+            0,
+            6
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "middle_differences": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    ],
+    "alternating_cycles": [
+      {
+        "line_difference": 1,
+        "point_difference": 2,
+        "alternating_cycle": [
+          0,
+          1,
+          7,
+          6,
+          3,
+          5,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "line_difference": 1,
+        "point_difference": 4,
+        "alternating_cycle": [
+          0,
+          1,
+          4,
+          2,
+          6,
+          7,
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "line_difference": 1,
+        "point_difference": 6,
+        "alternating_cycle": [
+          0,
+          1,
+          5,
+          3,
+          2,
+          4,
+          7,
+          6,
+          0
+        ]
+      },
+      {
+        "line_difference": 2,
+        "point_difference": 3,
+        "alternating_cycle": [
+          0,
+          2,
+          1,
+          4,
+          6,
+          5,
+          3,
+          7,
+          0
+        ]
+      },
+      {
+        "line_difference": 2,
+        "point_difference": 5,
+        "alternating_cycle": [
+          0,
+          2,
+          5,
+          6,
+          7,
+          3,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "line_difference": 2,
+        "point_difference": 6,
+        "alternating_cycle": [
+          0,
+          2,
+          3,
+          7,
+          4,
+          1,
+          5,
+          6,
+          0
+        ]
+      },
+      {
+        "line_difference": 3,
+        "point_difference": 1,
+        "alternating_cycle": [
+          0,
+          4,
+          3,
+          6,
+          5,
+          7,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "line_difference": 3,
+        "point_difference": 6,
+        "alternating_cycle": [
+          0,
+          4,
+          7,
+          5,
+          1,
+          2,
+          3,
+          6,
+          0
+        ]
+      },
+      {
+        "line_difference": 3,
+        "point_difference": 7,
+        "alternating_cycle": [
+          0,
+          4,
+          2,
+          1,
+          6,
+          3,
+          7,
+          5,
+          0
+        ]
+      },
+      {
+        "line_difference": 4,
+        "point_difference": 2,
+        "alternating_cycle": [
+          0,
+          3,
+          6,
+          4,
+          5,
+          1,
+          7,
+          2,
+          0
+        ]
+      },
+      {
+        "line_difference": 4,
+        "point_difference": 5,
+        "alternating_cycle": [
+          0,
+          3,
+          1,
+          5,
+          2,
+          7,
+          6,
+          4,
+          0
+        ]
+      },
+      {
+        "line_difference": 4,
+        "point_difference": 7,
+        "alternating_cycle": [
+          0,
+          3,
+          7,
+          2,
+          4,
+          6,
+          1,
+          5,
+          0
+        ]
+      },
+      {
+        "line_difference": 5,
+        "point_difference": 1,
+        "alternating_cycle": [
+          0,
+          5,
+          6,
+          2,
+          7,
+          4,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "line_difference": 5,
+        "point_difference": 2,
+        "alternating_cycle": [
+          0,
+          5,
+          4,
+          7,
+          1,
+          3,
+          6,
+          2,
+          0
+        ]
+      },
+      {
+        "line_difference": 5,
+        "point_difference": 3,
+        "alternating_cycle": [
+          0,
+          5,
+          3,
+          1,
+          2,
+          6,
+          4,
+          7,
+          0
+        ]
+      },
+      {
+        "line_difference": 6,
+        "point_difference": 1,
+        "alternating_cycle": [
+          0,
+          7,
+          2,
+          3,
+          4,
+          5,
+          6,
+          1,
+          0
+        ]
+      },
+      {
+        "line_difference": 6,
+        "point_difference": 4,
+        "alternating_cycle": [
+          0,
+          7,
+          5,
+          4,
+          1,
+          6,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "line_difference": 6,
+        "point_difference": 5,
+        "alternating_cycle": [
+          0,
+          7,
+          6,
+          1,
+          3,
+          2,
+          5,
+          4,
+          0
+        ]
+      },
+      {
+        "line_difference": 7,
+        "point_difference": 3,
+        "alternating_cycle": [
+          0,
+          6,
+          4,
+          3,
+          5,
+          2,
+          1,
+          7,
+          0
+        ]
+      },
+      {
+        "line_difference": 7,
+        "point_difference": 4,
+        "alternating_cycle": [
+          0,
+          6,
+          2,
+          5,
+          7,
+          1,
+          4,
+          3,
+          0
+        ]
+      },
+      {
+        "line_difference": 7,
+        "point_difference": 7,
+        "alternating_cycle": [
+          0,
+          6,
+          1,
+          7,
+          3,
+          4,
+          2,
+          5,
+          0
+        ]
+      }
+    ],
+    "pointed_triples": 168,
+    "different_unpointed_triples": 56
+  },
+  "physical_cell": {
+    "local_H_spectrum": {
+      "-14": 2,
+      "2": 14
+    },
+    "effective_CAR_operators": [
+      "sum(gamma)/sqrt8",
+      "i sum(gamma) P /sqrt8"
+    ],
+    "rank_two_projector_trace": 2,
+    "exact_local_operator_basis_trace_gram": [
+      2,
+      16,
+      16,
+      2
+    ]
+  },
+  "codes": {
+    "parent_code_dimension": 8,
+    "parity_compatible_omissions": 127,
+    "all_single_cell_basis_errors": 25,
+    "exact_error_pair_checks": 625,
+    "nontrivial_product_masks": 276,
+    "good_one_dimensional_omissions": 21,
+    "good_two_dimensional_omissions": 28,
+    "three_dimensional_extension_attempts": 504,
+    "max_protected_logical_qubits": 2,
+    "exact_signed_projector_checks": 50,
+    "signed_parent_product_checks": 65536,
+    "natural_total_parity": -1,
+    "one_dimensional_controls": [
+      {
+        "omitted_syndrome": [
+          1,
+          0
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 3
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          0
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 5
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          0
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 6
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          0
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 9
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          0
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 10
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          0
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 12
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          0
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 24
+      },
+      {
+        "omitted_syndrome": [
+          0,
+          1
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 768
+      },
+      {
+        "omitted_syndrome": [
+          1,
+          1
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 771
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          1
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 24672
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          1
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          1
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 33924
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          1
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          1
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          1
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 6168
+      },
+      {
+        "omitted_syndrome": [
+          0,
+          2
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 1280
+      },
+      {
+        "omitted_syndrome": [
+          1,
+          2
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          2
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1285
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          2
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 18504
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          2
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          2
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          2
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 12336
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          2
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 33410
+      },
+      {
+        "omitted_syndrome": [
+          0,
+          3
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 1536
+      },
+      {
+        "omitted_syndrome": [
+          1,
+          3
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 10280
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          3
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          3
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1542
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          3
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 20560
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          3
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          3
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 33153
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          3
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          0,
+          4
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 2304
+      },
+      {
+        "omitted_syndrome": [
+          1,
+          4
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          4
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4626
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          4
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 41120
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          4
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2313
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          4
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 17476
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          4
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          4
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          0,
+          5
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 2560
+      },
+      {
+        "omitted_syndrome": [
+          1,
+          5
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 49344
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          5
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          5
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4369
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          5
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          5
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2570
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          5
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          5
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 9252
+      },
+      {
+        "omitted_syndrome": [
+          0,
+          6
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 3072
+      },
+      {
+        "omitted_syndrome": [
+          1,
+          6
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          6
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          6
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          6
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8738
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          6
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 37008
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          6
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 3084
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          6
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16705
+      },
+      {
+        "omitted_syndrome": [
+          0,
+          7
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 4,
+        "first_witness": 5120
+      },
+      {
+        "omitted_syndrome": [
+          1,
+          7
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 5140
+      },
+      {
+        "omitted_syndrome": [
+          2,
+          7
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 34952
+      },
+      {
+        "omitted_syndrome": [
+          3,
+          7
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          4,
+          7
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          5,
+          7
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8481
+      },
+      {
+        "omitted_syndrome": [
+          6,
+          7
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16962
+      },
+      {
+        "omitted_syndrome": [
+          7,
+          7
+        ],
+        "corrects_unknown_cell": true,
+        "nontrivial_two_cell_witness_count": 0,
+        "first_witness": null
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 257
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 258
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 260
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 272
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 264
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 288
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 384
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          8
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 320
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 513
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 514
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 516
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 528
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 520
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 544
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 640
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          9
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 576
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1025
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1026
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1028
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1040
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1032
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1056
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1152
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          10
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 1088
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32769
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32770
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32772
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32784
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32776
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32800
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32896
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          11
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 32832
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2049
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2050
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2052
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2064
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2056
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2080
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2176
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          12
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 2112
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4097
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4098
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4100
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4112
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4104
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4128
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4224
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          13
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 4160
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16385
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16386
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16388
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16400
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16392
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16416
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16512
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          14
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 16448
+      },
+      {
+        "omitted_syndrome": [
+          8,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8193
+      },
+      {
+        "omitted_syndrome": [
+          9,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8194
+      },
+      {
+        "omitted_syndrome": [
+          10,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8196
+      },
+      {
+        "omitted_syndrome": [
+          11,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8208
+      },
+      {
+        "omitted_syndrome": [
+          12,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8200
+      },
+      {
+        "omitted_syndrome": [
+          13,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8224
+      },
+      {
+        "omitted_syndrome": [
+          14,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8320
+      },
+      {
+        "omitted_syndrome": [
+          15,
+          15
+        ],
+        "corrects_unknown_cell": false,
+        "nontrivial_two_cell_witness_count": 1,
+        "first_witness": 8256
+      }
+    ],
+    "all_protected_codes": [
+      {
+        "syndrome_space": [
+          [
+            3,
+            1
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          78,
+          166,
+          6912,
+          25344,
+          34560,
+          11819
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            1
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          43,
+          78,
+          154,
+          6912,
+          25344,
+          34560,
+          11836
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            6,
+            1
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          60,
+          78,
+          141,
+          6912,
+          25344,
+          34560,
+          11819
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            1,
+            2
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          43,
+          195,
+          13568,
+          19712,
+          34560,
+          7001
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            4,
+            2
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          43,
+          89,
+          141,
+          13568,
+          19712,
+          34560,
+          6935
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            2
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          43,
+          78,
+          154,
+          13568,
+          19712,
+          34560,
+          6935
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            2,
+            3
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          101,
+          141,
+          11776,
+          22016,
+          34560,
+          6955
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            3
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          43,
+          78,
+          154,
+          11776,
+          22016,
+          34560,
+          6935
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            7,
+            3
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          60,
+          89,
+          154,
+          11776,
+          22016,
+          34560,
+          6935
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            1,
+            4
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          43,
+          195,
+          6912,
+          19712,
+          43264,
+          11854
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            6,
+            4
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          60,
+          78,
+          141,
+          6912,
+          19712,
+          43264,
+          11819
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            7,
+            4
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          60,
+          89,
+          154,
+          6912,
+          19712,
+          43264,
+          11819
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            2,
+            5
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          101,
+          141,
+          6912,
+          11776,
+          51712,
+          19790
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            4,
+            5
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          43,
+          89,
+          141,
+          6912,
+          11776,
+          51712,
+          19790
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            6,
+            5
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          60,
+          78,
+          141,
+          6912,
+          11776,
+          51712,
+          19801
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            1,
+            6
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          43,
+          195,
+          11776,
+          19712,
+          39936,
+          7001
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            2,
+            6
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          101,
+          141,
+          11776,
+          19712,
+          39936,
+          6955
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            3,
+            6
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          78,
+          166,
+          11776,
+          19712,
+          39936,
+          6955
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            3,
+            7
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          23,
+          78,
+          166,
+          13568,
+          22016,
+          39936,
+          6955
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            4,
+            7
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          43,
+          89,
+          141,
+          13568,
+          22016,
+          39936,
+          6935
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            7,
+            7
+          ]
+        ],
+        "encoded_qubits": 1,
+        "stabilizer_rank": 7,
+        "logical_monomials": 384,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 8,
+        "min_cell_weight_check_basis": [
+          60,
+          89,
+          154,
+          13568,
+          22016,
+          39936,
+          6935
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          23,
+          232,
+          30720,
+          34560,
+          7001,
+          13628
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          89,
+          166,
+          30720,
+          34560,
+          6935,
+          11836
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          23,
+          232,
+          6912,
+          58368,
+          13669,
+          22228
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          89,
+          166,
+          6912,
+          58368,
+          11819,
+          19813
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          43,
+          212,
+          6912,
+          58368,
+          11942,
+          22039
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          101,
+          154,
+          6912,
+          58368,
+          13591,
+          19801
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          43,
+          212,
+          25344,
+          39936,
+          7066,
+          11836
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          101,
+          154,
+          25344,
+          39936,
+          6955,
+          13628
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          60,
+          195,
+          30720,
+          34560,
+          11942,
+          13591
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          114,
+          141,
+          30720,
+          34560,
+          19801,
+          22039
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          60,
+          195,
+          25344,
+          39936,
+          11819,
+          13669
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          114,
+          141,
+          25344,
+          39936,
+          19813,
+          22228
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          23,
+          232,
+          13568,
+          51712,
+          7066,
+          22094
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          60,
+          195,
+          13568,
+          51712,
+          11854,
+          25445
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          114,
+          141,
+          19712,
+          45568,
+          22094,
+          25445
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          89,
+          166,
+          19712,
+          45568,
+          7066,
+          11854
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          78,
+          177,
+          19712,
+          45568,
+          11942,
+          13669
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            2
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          101,
+          154,
+          19712,
+          45568,
+          7001,
+          13745
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          101,
+          154,
+          13568,
+          51712,
+          6935,
+          19790
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          78,
+          177,
+          13568,
+          51712,
+          11836,
+          19813
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          23,
+          232,
+          22016,
+          43264,
+          6955,
+          13745
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            2,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          114,
+          141,
+          22016,
+          43264,
+          19790,
+          25387
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          43,
+          212,
+          22016,
+          43264,
+          6935,
+          11854
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          78,
+          177,
+          22016,
+          43264,
+          11819,
+          13591
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          43,
+          212,
+          11776,
+          53504,
+          7001,
+          22094
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          78,
+          177,
+          11776,
+          53504,
+          13628,
+          19801
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            7,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          89,
+          166,
+          11776,
+          53504,
+          6955,
+          19790
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      },
+      {
+        "syndrome_space": [
+          [
+            7,
+            3
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        "encoded_qubits": 2,
+        "stabilizer_rank": 6,
+        "logical_monomials": 960,
+        "minimum_cell_distance": 3,
+        "minimum_effective_majorana_distance": 4,
+        "malignant_three_cell_sets": 20,
+        "min_cell_weight_check_basis": [
+          60,
+          195,
+          11776,
+          53504,
+          13745,
+          25387
+        ],
+        "min_cell_weight_check_sizes": [
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        }
+      }
+    ],
+    "summary": {
+      "1": {
+        "codes": 21,
+        "logical_weight_enumerator": {
+          "(3, 4)": 8,
+          "(4, 4)": 24,
+          "(4, 6)": 16,
+          "(4, 8)": 2,
+          "(5, 6)": 32,
+          "(5, 8)": 40,
+          "(6, 6)": 16,
+          "(6, 8)": 92,
+          "(6, 10)": 16,
+          "(7, 8)": 56,
+          "(7, 10)": 32,
+          "(7, 12)": 8,
+          "(8, 8)": 2,
+          "(8, 10)": 16,
+          "(8, 12)": 24
+        },
+        "malignant_three_cell_sets": [
+          8
+        ],
+        "minimum_check_weight_patterns": [
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ]
+        ]
+      },
+      "2": {
+        "codes": 28,
+        "logical_weight_enumerator": {
+          "(3, 4)": 24,
+          "(4, 4)": 48,
+          "(4, 6)": 48,
+          "(4, 8)": 6,
+          "(5, 6)": 96,
+          "(5, 8)": 72,
+          "(6, 6)": 48,
+          "(6, 8)": 228,
+          "(6, 10)": 48,
+          "(7, 8)": 120,
+          "(7, 10)": 96,
+          "(7, 12)": 24,
+          "(8, 8)": 6,
+          "(8, 10)": 48,
+          "(8, 12)": 48
+        },
+        "malignant_three_cell_sets": [
+          20
+        ],
+        "minimum_check_weight_patterns": [
+          [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ]
+        ]
+      }
+    }
+  }
+}

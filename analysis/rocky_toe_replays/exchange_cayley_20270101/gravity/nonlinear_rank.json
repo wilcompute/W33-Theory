@@ -1,0 +1,120 @@
+{
+  "exact": {
+    "first_even_derivatives": {
+      "2": -1,
+      "4": 2,
+      "6": -16,
+      "8": 272,
+      "10": -7936,
+      "12": 353792,
+      "14": -22368256
+    },
+    "prime": "170141183460469231731687303715884105727",
+    "rows": [
+      {
+        "independent_commuting_gradients": 1,
+        "largest_bracket_depth": 1,
+        "minimum_continuous_canonical_pairs": 1,
+        "exact_determinant_bit_length": 1,
+        "det_mod_prime": 170141183460469231731687303715884105726
+      },
+      {
+        "independent_commuting_gradients": 2,
+        "largest_bracket_depth": 3,
+        "minimum_continuous_canonical_pairs": 2,
+        "exact_determinant_bit_length": 7,
+        "det_mod_prime": 170141183460469231731687303715884105607
+      },
+      {
+        "independent_commuting_gradients": 4,
+        "largest_bracket_depth": 7,
+        "minimum_continuous_canonical_pairs": 4,
+        "exact_determinant_bit_length": 62,
+        "det_mod_prime": 4188180971520000000
+      },
+      {
+        "independent_commuting_gradients": 8,
+        "largest_bracket_depth": 15,
+        "minimum_continuous_canonical_pairs": 8,
+        "exact_determinant_bit_length": 404,
+        "det_mod_prime": 85029743424854180268649890879708276449
+      },
+      {
+        "independent_commuting_gradients": 16,
+        "largest_bracket_depth": 31,
+        "minimum_continuous_canonical_pairs": 16,
+        "exact_determinant_bit_length": 2295,
+        "det_mod_prime": 160245035527691729622349005409073164306
+      },
+      {
+        "independent_commuting_gradients": 32,
+        "largest_bracket_depth": 63,
+        "minimum_continuous_canonical_pairs": 32,
+        "exact_determinant_bit_length": 12042,
+        "det_mod_prime": 52754482802487567260008199320504251675
+      },
+      {
+        "independent_commuting_gradients": 64,
+        "largest_bracket_depth": 127,
+        "minimum_continuous_canonical_pairs": 64,
+        "exact_determinant_bit_length": 59968,
+        "det_mod_prime": 25630884279158355615752719940618687124
+      }
+    ]
+  },
+  "smooth_relational_trajectory": [
+    {
+      "tau": -1.0,
+      "phase": 0.0,
+      "zero_mode_residual": 0.0,
+      "A": -0.6983885444298251,
+      "Taylor_residual": 1.1102230246251565e-16
+    },
+    {
+      "tau": -0.3,
+      "phase": 0.0,
+      "zero_mode_residual": 0.0,
+      "A": -0.6976012864385736,
+      "Taylor_residual": 0.0
+    },
+    {
+      "tau": -0.1,
+      "phase": 1.6910503222459415e-15,
+      "zero_mode_residual": 0.0,
+      "A": -0.6975320145643766,
+      "Taylor_residual": 0.0
+    },
+    {
+      "tau": 0.0,
+      "phase": 0.0,
+      "zero_mode_residual": 0.0,
+      "A": -0.6975233548700286,
+      "Taylor_residual": 0.0
+    },
+    {
+      "tau": 0.1,
+      "phase": 1.654948892793267e-15,
+      "zero_mode_residual": 0.0,
+      "A": -0.6975320145643766,
+      "Taylor_residual": 0.0
+    },
+    {
+      "tau": 0.3,
+      "phase": 1.6203566685476613e-15,
+      "zero_mode_residual": 0.0,
+      "A": -0.6976012864385736,
+      "Taylor_residual": 0.0
+    },
+    {
+      "tau": 1.0,
+      "phase": 0.0,
+      "zero_mode_residual": 0.0,
+      "A": -0.6983885444298251,
+      "Taylor_residual": 1.1102230246251565e-16
+    }
+  ],
+  "constraints": "p=0, zero integrated p, even q and nonzero first cosine mode; phase/translation and zero mean q displacement preserved",
+  "probe_A": "integral of true local Ernst field Ptilde times f",
+  "probe_B": "integral of seed canonical momentum times g = - integral Qtilde_x*g/(2c), so both actual metric-polarization readouts",
+  "scope": "No finite smooth factorization of entire Poisson word algebra on arbitrary nearby physical continuum data. Not an obstruction to finite selected coarse probes."
+}

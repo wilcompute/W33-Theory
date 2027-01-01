@@ -1,0 +1,618 @@
+{
+  "fourier": [
+    {
+      "s": 0.31,
+      "t": 0.75,
+      "wraps": 0,
+      "modes": 81,
+      "residual": 1.5928230956419043e-14,
+      "zero_mode_exact": 0.8835009090511642,
+      "periodic_spacelike_check": 0.0
+    },
+    {
+      "s": 0.7,
+      "t": 1.9,
+      "wraps": 0,
+      "modes": 81,
+      "residual": 1.923504758249983e-14,
+      "zero_mode_exact": 0.9985288301111273,
+      "periodic_spacelike_check": 0.0
+    },
+    {
+      "s": 1.2,
+      "t": 4.7,
+      "wraps": 0,
+      "modes": 81,
+      "residual": 2.6962590146673016e-14,
+      "zero_mode_exact": 1.3652409519220583,
+      "periodic_spacelike_check": null
+    },
+    {
+      "s": 0.5,
+      "t": 7.15,
+      "wraps": 1,
+      "modes": 81,
+      "residual": 6.146992637123816e-14,
+      "zero_mode_exact": 2.6602595372658615,
+      "periodic_spacelike_check": null
+    },
+    {
+      "s": 1.4,
+      "t": 8.3,
+      "wraps": 1,
+      "modes": 81,
+      "residual": 3.5209682391901254e-14,
+      "zero_mode_exact": 1.7797832781813394,
+      "periodic_spacelike_check": null
+    }
+  ],
+  "layouts": [
+    {
+      "events": [
+        [
+          1.0,
+          0.31999999999999995,
+          0.1
+        ],
+        [
+          1.0,
+          2.3200000000000003,
+          0.1
+        ],
+        [
+          1.0,
+          4.319999999999999,
+          0.1
+        ],
+        [
+          1.45,
+          0.35,
+          0.09
+        ],
+        [
+          1.45,
+          2.35,
+          0.09
+        ],
+        [
+          1.45,
+          4.35,
+          0.09
+        ],
+        [
+          1.96,
+          0.38,
+          0.11
+        ],
+        [
+          1.96,
+          2.38,
+          0.11
+        ],
+        [
+          1.96,
+          4.38,
+          0.11
+        ]
+      ],
+      "zero_mean_smears": false,
+      "zero_mode_coefficient_max": 0.12808313767813903,
+      "minimal_pairs": 9,
+      "probe_rank": 18,
+      "spacelike_pairs": 27,
+      "timelike_pairs": 9,
+      "direct_Bessel_agreement": 3.919473205232825e-14,
+      "compressed_bracket_residual": 1.734723475976807e-18,
+      "full_solution_lift_residual": 3.824225043514999e-14,
+      "symplectic_lift_residual": 3.7526268847364637e-14,
+      "compressed_spacelike_leak": 0.0,
+      "nonlinear_probe_spacelike_bracket": 0.0,
+      "Weyl_associativity": 1.0235750533041806e-15,
+      "truncations": [
+        {
+          "K": 2,
+          "canonical_pairs": 5,
+          "spacelike_leak": 0.0791958835492538,
+          "all_bracket_error": 0.9329598683246707
+        },
+        {
+          "K": 4,
+          "canonical_pairs": 9,
+          "spacelike_leak": 0.10862918965897565,
+          "all_bracket_error": 0.87963099698953
+        },
+        {
+          "K": 8,
+          "canonical_pairs": 17,
+          "spacelike_leak": 0.2478377123102351,
+          "all_bracket_error": 0.7747425228088334
+        },
+        {
+          "K": 16,
+          "canonical_pairs": 33,
+          "spacelike_leak": 0.33579652965633866,
+          "all_bracket_error": 0.6900277916615228
+        },
+        {
+          "K": 32,
+          "canonical_pairs": 65,
+          "spacelike_leak": 0.3766888881726236,
+          "all_bracket_error": 0.6490609824131727
+        },
+        {
+          "K": 64,
+          "canonical_pairs": 129,
+          "spacelike_leak": 0.08968242668881893,
+          "all_bracket_error": 0.08968242668881893
+        },
+        {
+          "K": 128,
+          "canonical_pairs": 257,
+          "spacelike_leak": 2.426335756468292e-05,
+          "all_bracket_error": 3.932221343502622e-05
+        }
+      ],
+      "extensions": [
+        {
+          "old_pairs": 1,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 2,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 3,
+          "added_rank": 2,
+          "Schur_residual": 5.927943808404848e-20
+        },
+        {
+          "old_pairs": 4,
+          "added_rank": 2,
+          "Schur_residual": 5.927943808404848e-20
+        },
+        {
+          "old_pairs": 5,
+          "added_rank": 2,
+          "Schur_residual": 5.927943808404848e-20
+        },
+        {
+          "old_pairs": 6,
+          "added_rank": 2,
+          "Schur_residual": 3.469446951953614e-18
+        },
+        {
+          "old_pairs": 7,
+          "added_rank": 2,
+          "Schur_residual": 3.469446951953614e-18
+        },
+        {
+          "old_pairs": 8,
+          "added_rank": 2,
+          "Schur_residual": 1.1102230246251565e-16
+        }
+      ],
+      "maximum_timelike_response": 0.036600128348490586
+    },
+    {
+      "events": [
+        [
+          1.0,
+          0.1,
+          0.05
+        ],
+        [
+          1.0,
+          2.0,
+          0.05
+        ],
+        [
+          1.0,
+          4.8,
+          0.05
+        ],
+        [
+          1.5,
+          0.4,
+          0.05
+        ],
+        [
+          1.5,
+          2.35,
+          0.05
+        ],
+        [
+          1.5,
+          5.05,
+          0.05
+        ],
+        [
+          2.15,
+          0.72,
+          0.05
+        ],
+        [
+          2.15,
+          2.61,
+          0.05
+        ],
+        [
+          2.15,
+          5.4,
+          0.05
+        ]
+      ],
+      "zero_mean_smears": false,
+      "zero_mode_coefficient_max": 0.08635363380646184,
+      "minimal_pairs": 9,
+      "probe_rank": 18,
+      "spacelike_pairs": 26,
+      "timelike_pairs": 10,
+      "direct_Bessel_agreement": 1.3350433313425055e-13,
+      "compressed_bracket_residual": 2.220446049250313e-16,
+      "full_solution_lift_residual": 1.3468945370754482e-13,
+      "symplectic_lift_residual": 1.332711652615319e-13,
+      "compressed_spacelike_leak": 1.341554824322885e-20,
+      "nonlinear_probe_spacelike_bracket": 2.7890035666811283e-22,
+      "Weyl_associativity": 2.132668787380004e-15,
+      "truncations": [
+        {
+          "K": 2,
+          "canonical_pairs": 5,
+          "spacelike_leak": 0.053136441441481996,
+          "all_bracket_error": 0.962727674578642
+        },
+        {
+          "K": 4,
+          "canonical_pairs": 9,
+          "spacelike_leak": 0.07397133710697253,
+          "all_bracket_error": 0.9329619498901639
+        },
+        {
+          "K": 8,
+          "canonical_pairs": 17,
+          "spacelike_leak": 0.2570173641284931,
+          "all_bracket_error": 0.8737372155520013
+        },
+        {
+          "K": 16,
+          "canonical_pairs": 33,
+          "spacelike_leak": 1.2130892282836867,
+          "all_bracket_error": 1.2130892282836867
+        },
+        {
+          "K": 32,
+          "canonical_pairs": 65,
+          "spacelike_leak": 0.6605047603395169,
+          "all_bracket_error": 1.524656957919129
+        },
+        {
+          "K": 64,
+          "canonical_pairs": 129,
+          "spacelike_leak": 1.438957934897652,
+          "all_bracket_error": 2.007374173598079
+        },
+        {
+          "K": 128,
+          "canonical_pairs": 257,
+          "spacelike_leak": 0.3954971174243941,
+          "all_bracket_error": 0.3954971174243941
+        }
+      ],
+      "extensions": [
+        {
+          "old_pairs": 1,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 2,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 3,
+          "added_rank": 2,
+          "Schur_residual": 1.2964969298636686e-20
+        },
+        {
+          "old_pairs": 4,
+          "added_rank": 2,
+          "Schur_residual": 7.67375362553642e-21
+        },
+        {
+          "old_pairs": 5,
+          "added_rank": 2,
+          "Schur_residual": 6.907350069015451e-21
+        },
+        {
+          "old_pairs": 6,
+          "added_rank": 2,
+          "Schur_residual": 1.734723475976807e-18
+        },
+        {
+          "old_pairs": 7,
+          "added_rank": 2,
+          "Schur_residual": 3.469446951953614e-18
+        },
+        {
+          "old_pairs": 8,
+          "added_rank": 2,
+          "Schur_residual": 2.220446049250313e-16
+        }
+      ],
+      "maximum_timelike_response": 0.019027671706789283
+    },
+    {
+      "events": [
+        [
+          1.0,
+          0.4,
+          0.06
+        ],
+        [
+          1.0,
+          2.1,
+          0.06
+        ],
+        [
+          1.6,
+          0.32,
+          0.06
+        ],
+        [
+          1.6,
+          1.3,
+          0.06
+        ],
+        [
+          2.3,
+          0.44,
+          0.06
+        ],
+        [
+          2.3,
+          1.22,
+          0.06
+        ]
+      ],
+      "zero_mean_smears": false,
+      "zero_mode_coefficient_max": 0.09459566631667968,
+      "minimal_pairs": 6,
+      "probe_rank": 12,
+      "spacelike_pairs": 9,
+      "timelike_pairs": 6,
+      "direct_Bessel_agreement": 4.341058762458161e-14,
+      "compressed_bracket_residual": 2.220446049250313e-16,
+      "full_solution_lift_residual": 4.0127938074502795e-14,
+      "symplectic_lift_residual": 4.011960035021911e-14,
+      "compressed_spacelike_leak": 1.3129344306556692e-20,
+      "nonlinear_probe_spacelike_bracket": 1.1636158178066992e-19,
+      "Weyl_associativity": 1.6699540590904642e-15,
+      "truncations": [
+        {
+          "K": 2,
+          "canonical_pairs": 5,
+          "spacelike_leak": 0.04243763043275093,
+          "all_bracket_error": 0.9552797673421729
+        },
+        {
+          "K": 4,
+          "canonical_pairs": 9,
+          "spacelike_leak": 0.14280387526893307,
+          "all_bracket_error": 0.9195936237653117
+        },
+        {
+          "K": 8,
+          "canonical_pairs": 17,
+          "spacelike_leak": 0.567065646573494,
+          "all_bracket_error": 0.8487502000203684
+        },
+        {
+          "K": 16,
+          "canonical_pairs": 33,
+          "spacelike_leak": 1.9746513206914849,
+          "all_bracket_error": 1.9746513206914849
+        },
+        {
+          "K": 32,
+          "canonical_pairs": 65,
+          "spacelike_leak": 2.196949173913625,
+          "all_bracket_error": 2.196949173913625
+        },
+        {
+          "K": 64,
+          "canonical_pairs": 129,
+          "spacelike_leak": 2.1982789740743285,
+          "all_bracket_error": 2.1982789740743285
+        },
+        {
+          "K": 128,
+          "canonical_pairs": 257,
+          "spacelike_leak": 0.10424033645369946,
+          "all_bracket_error": 0.10424033645369946
+        }
+      ],
+      "extensions": [
+        {
+          "old_pairs": 1,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 2,
+          "added_rank": 2,
+          "Schur_residual": 1.3340374419439699e-20
+        },
+        {
+          "old_pairs": 3,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 4,
+          "added_rank": 2,
+          "Schur_residual": 3.469446951953614e-18
+        },
+        {
+          "old_pairs": 5,
+          "added_rank": 2,
+          "Schur_residual": 1.734723475976807e-18
+        }
+      ],
+      "maximum_timelike_response": 0.021927124567815405
+    },
+    {
+      "events": [
+        [
+          1.0,
+          0.31999999999999995,
+          0.1
+        ],
+        [
+          1.0,
+          2.3200000000000003,
+          0.1
+        ],
+        [
+          1.0,
+          4.319999999999999,
+          0.1
+        ],
+        [
+          1.45,
+          0.35,
+          0.09
+        ],
+        [
+          1.45,
+          2.35,
+          0.09
+        ],
+        [
+          1.45,
+          4.35,
+          0.09
+        ],
+        [
+          1.96,
+          0.38,
+          0.11
+        ],
+        [
+          1.96,
+          2.38,
+          0.11
+        ],
+        [
+          1.96,
+          4.38,
+          0.11
+        ]
+      ],
+      "zero_mean_smears": true,
+      "zero_mode_coefficient_max": 0.0,
+      "minimal_pairs": 9,
+      "probe_rank": 18,
+      "spacelike_pairs": 27,
+      "timelike_pairs": 9,
+      "direct_Bessel_agreement": 1.1876843120374297e-13,
+      "compressed_bracket_residual": 2.2798572044723392e-27,
+      "full_solution_lift_residual": 1.1995634891195095e-13,
+      "symplectic_lift_residual": 1.1765806489551613e-13,
+      "compressed_spacelike_leak": 0.0,
+      "nonlinear_probe_spacelike_bracket": 0.0,
+      "Weyl_associativity": 1.900395703982448e-15,
+      "truncations": [
+        {
+          "K": 2,
+          "canonical_pairs": 5,
+          "spacelike_leak": 0.00036391888049335105,
+          "all_bracket_error": 0.9998697443754726
+        },
+        {
+          "K": 4,
+          "canonical_pairs": 9,
+          "spacelike_leak": 0.00257566760325975,
+          "all_bracket_error": 0.9992215866991238
+        },
+        {
+          "K": 8,
+          "canonical_pairs": 17,
+          "spacelike_leak": 0.022835018663547882,
+          "all_bracket_error": 0.994784770075406
+        },
+        {
+          "K": 16,
+          "canonical_pairs": 33,
+          "spacelike_leak": 0.10961216050411718,
+          "all_bracket_error": 0.9638673190169025
+        },
+        {
+          "K": 32,
+          "canonical_pairs": 65,
+          "spacelike_leak": 0.5143961554526624,
+          "all_bracket_error": 0.7829869374411095
+        },
+        {
+          "K": 64,
+          "canonical_pairs": 129,
+          "spacelike_leak": 0.6896825214822591,
+          "all_bracket_error": 0.6896825214822591
+        },
+        {
+          "K": 128,
+          "canonical_pairs": 257,
+          "spacelike_leak": 0.0002318946320542701,
+          "all_bracket_error": 0.00039044996785216274
+        }
+      ],
+      "extensions": [
+        {
+          "old_pairs": 1,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 2,
+          "added_rank": 2,
+          "Schur_residual": 0.0
+        },
+        {
+          "old_pairs": 3,
+          "added_rank": 2,
+          "Schur_residual": 5.964755474455916e-27
+        },
+        {
+          "old_pairs": 4,
+          "added_rank": 2,
+          "Schur_residual": 5.167655728728041e-27
+        },
+        {
+          "old_pairs": 5,
+          "added_rank": 2,
+          "Schur_residual": 5.964755474455916e-27
+        },
+        {
+          "old_pairs": 6,
+          "added_rank": 2,
+          "Schur_residual": 1.6940658945086007e-21
+        },
+        {
+          "old_pairs": 7,
+          "added_rank": 2,
+          "Schur_residual": 8.470329472543003e-22
+        },
+        {
+          "old_pairs": 8,
+          "added_rank": 2,
+          "Schur_residual": 1.1102230246251565e-16
+        }
+      ],
+      "maximum_timelike_response": 9.129039249756128e-06
+    }
+  ],
+  "certificate": "Legendre kernel with exact lightcone support; finite selected smeared canonical probe algebras. Not all point fields or gauge-dressed metric observables."
+}

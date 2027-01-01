@@ -1,0 +1,186 @@
+{
+  "sectors": [
+    {
+      "charge": 0,
+      "dimension": 1,
+      "full_group_invariants": 1,
+      "subgroup_invariants": 1,
+      "orientable_orbit_sizes": [
+        1
+      ]
+    },
+    {
+      "charge": 1,
+      "dimension": 8,
+      "full_group_invariants": 1,
+      "subgroup_invariants": 1,
+      "orientable_orbit_sizes": [
+        8
+      ]
+    },
+    {
+      "charge": 2,
+      "dimension": 28,
+      "full_group_invariants": 0,
+      "subgroup_invariants": 1,
+      "orientable_orbit_sizes": []
+    },
+    {
+      "charge": 3,
+      "dimension": 56,
+      "full_group_invariants": 1,
+      "subgroup_invariants": 7,
+      "orientable_orbit_sizes": [
+        56
+      ]
+    },
+    {
+      "charge": 4,
+      "dimension": 70,
+      "full_group_invariants": 2,
+      "subgroup_invariants": 12,
+      "orientable_orbit_sizes": [
+        14,
+        14
+      ]
+    },
+    {
+      "charge": 5,
+      "dimension": 56,
+      "full_group_invariants": 1,
+      "subgroup_invariants": 7,
+      "orientable_orbit_sizes": [
+        56
+      ]
+    },
+    {
+      "charge": 6,
+      "dimension": 28,
+      "full_group_invariants": 0,
+      "subgroup_invariants": 1,
+      "orientable_orbit_sizes": []
+    },
+    {
+      "charge": 7,
+      "dimension": 8,
+      "full_group_invariants": 1,
+      "subgroup_invariants": 1,
+      "orientable_orbit_sizes": [
+        8
+      ]
+    },
+    {
+      "charge": 8,
+      "dimension": 1,
+      "full_group_invariants": 1,
+      "subgroup_invariants": 1,
+      "orientable_orbit_sizes": [
+        1
+      ]
+    }
+  ],
+  "full_group_invariant_dimensions": [
+    1,
+    1,
+    0,
+    1,
+    2,
+    1,
+    0,
+    1,
+    1
+  ],
+  "regular_flag_subgroup_invariant_dimensions": [
+    1,
+    1,
+    1,
+    7,
+    12,
+    7,
+    1,
+    1,
+    1
+  ],
+  "transverse_invariants": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "charge_doublets": [
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "exact_phi_psi_span": true,
+  "clock_vertices": 13,
+  "loop_lengths": [
+    8,
+    6
+  ],
+  "clock_charge_spectra": [
+    {
+      "charge": 0,
+      "gap": 0.19948012461902334,
+      "nullity": 1
+    },
+    {
+      "charge": 1,
+      "gap": 0.007600129551351066,
+      "nullity": 1
+    },
+    {
+      "charge": 2,
+      "gap": 0.0031016007873223683,
+      "nullity": 0
+    },
+    {
+      "charge": 3,
+      "gap": 0.0031016007873243545,
+      "nullity": 1
+    },
+    {
+      "charge": 4,
+      "gap": 0.0031016007873210026,
+      "nullity": 2
+    },
+    {
+      "charge": 5,
+      "gap": 0.003101600787326325,
+      "nullity": 1
+    },
+    {
+      "charge": 6,
+      "gap": 0.0031016007873229732,
+      "nullity": 0
+    },
+    {
+      "charge": 7,
+      "gap": 0.007600129551348775,
+      "nullity": 1
+    },
+    {
+      "charge": 8,
+      "gap": 0.19948012461902334,
+      "nullity": 1
+    }
+  ]
+}
