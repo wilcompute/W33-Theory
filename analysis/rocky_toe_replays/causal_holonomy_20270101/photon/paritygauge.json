@@ -1,0 +1,978 @@
+{
+  "gauge_parity_controls": [
+    {
+      "graph": "tree",
+      "R": 2,
+      "particles": 2,
+      "vertices": 4,
+      "links": 3,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 6,
+      "matter_forward_transitions": 6,
+      "negative_CAR_labels": 3,
+      "magnetic_forward_transitions": 0,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 0,
+      "magnetic_commutation_checks": 0,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 6.661338147750939e-16,
+      "low_levels": [
+        -0.04601682023923473,
+        0.5305575697100021,
+        0.7982513819869933,
+        0.9617486180130063,
+        1.2294424302899982,
+        1.806016820239235
+      ],
+      "colored_site_order_CAR_checks": 54
+    },
+    {
+      "graph": "tree",
+      "R": 2,
+      "particles": 1,
+      "vertices": 4,
+      "links": 3,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 4,
+      "matter_forward_transitions": 3,
+      "negative_CAR_labels": 0,
+      "magnetic_forward_transitions": 0,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 0,
+      "magnetic_commutation_checks": 0,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 2.220446049250313e-16,
+      "low_levels": [
+        -0.2677145424639041,
+        0.4839964379215197,
+        0.5868541096991516,
+        0.846863994843233
+      ],
+      "colored_site_order_CAR_checks": 9
+    },
+    {
+      "graph": "square",
+      "R": 2,
+      "particles": 2,
+      "vertices": 4,
+      "links": 4,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 24,
+      "matter_forward_transitions": 30,
+      "negative_CAR_labels": 7,
+      "magnetic_forward_transitions": 18,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 7,
+      "magnetic_commutation_checks": 0,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 6.217248937900877e-15,
+      "low_levels": [
+        -0.24866507577153904,
+        -0.039432955209340564,
+        0.4544409663983596,
+        0.7039591602252385,
+        0.8822679089310238,
+        1.0516363975417082
+      ],
+      "colored_site_order_CAR_checks": 270
+    },
+    {
+      "graph": "square",
+      "R": 2,
+      "particles": 1,
+      "vertices": 4,
+      "links": 4,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 17,
+      "matter_forward_transitions": 16,
+      "negative_CAR_labels": 0,
+      "magnetic_forward_transitions": 13,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 4,
+      "magnetic_commutation_checks": 0,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 5.329070518200751e-15,
+      "low_levels": [
+        -0.4048946769258372,
+        0.17008215518616962,
+        0.2607720300482966,
+        0.8636880858913574,
+        0.9065026258449287,
+        1.245229147856801
+      ],
+      "colored_site_order_CAR_checks": 48
+    },
+    {
+      "graph": "square",
+      "R": 2,
+      "particles": 3,
+      "vertices": 4,
+      "links": 4,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 17,
+      "matter_forward_transitions": 16,
+      "negative_CAR_labels": 8,
+      "magnetic_forward_transitions": 13,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 4,
+      "magnetic_commutation_checks": 0,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 5.329070518200751e-15,
+      "low_levels": [
+        0.007712294088470192,
+        0.7637726165864,
+        0.8022722734886053,
+        1.3535843668052596,
+        1.3801744375993585,
+        1.6367045099841595
+      ],
+      "colored_site_order_CAR_checks": 432
+    },
+    {
+      "graph": "ladder",
+      "R": 2,
+      "particles": 2,
+      "vertices": 6,
+      "links": 7,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 222,
+      "matter_forward_transitions": 390,
+      "negative_CAR_labels": 80,
+      "magnetic_forward_transitions": 315,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 137,
+      "magnetic_commutation_checks": 108,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 4.440892098500626e-14,
+      "low_levels": [
+        -0.7102533297133835,
+        -0.33862645546911746,
+        -0.14124851500836924,
+        0.09159165722889165,
+        0.19385213882896496,
+        0.36175453928635193
+      ],
+      "colored_site_order_CAR_checks": 3510
+    },
+    {
+      "graph": "ladder",
+      "R": 2,
+      "particles": 3,
+      "vertices": 6,
+      "links": 7,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 290,
+      "matter_forward_transitions": 574,
+      "negative_CAR_labels": 156,
+      "magnetic_forward_transitions": 408,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 201,
+      "magnetic_commutation_checks": 138,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 4.263256414560601e-14,
+      "low_levels": [
+        -0.6041091101995324,
+        -0.1368469023954922,
+        0.07314971983987238,
+        0.26302355940350475,
+        0.36897436780145876,
+        0.4733495094994832
+      ],
+      "colored_site_order_CAR_checks": 15498
+    },
+    {
+      "graph": "cube",
+      "R": 1,
+      "particles": 2,
+      "vertices": 8,
+      "links": 12,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 1217,
+      "matter_forward_transitions": 2660,
+      "negative_CAR_labels": 572,
+      "magnetic_forward_transitions": 3010,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 1371,
+      "magnetic_commutation_checks": 2741,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 9.992007221626409e-15,
+      "low_levels": [
+        -1.5936992978637023,
+        -1.319361527888195,
+        -1.1577996912069854,
+        -1.0037816425713655,
+        -0.8442330607152948,
+        -0.7435903151302233
+      ],
+      "colored_site_order_CAR_checks": 0
+    },
+    {
+      "graph": "cube",
+      "R": 1,
+      "particles": 3,
+      "vertices": 8,
+      "links": 12,
+      "independent_extra_edge_parity_qubits": 0,
+      "physical_states": 2168,
+      "matter_forward_transitions": 5914,
+      "negative_CAR_labels": 1818,
+      "magnetic_forward_transitions": 5155,
+      "connected_components": 1,
+      "encoded_holonomy_inconsistencies": 0,
+      "bare_magnetic_holonomy_inconsistencies": 2924,
+      "magnetic_commutation_checks": 4413,
+      "magnetic_commutation_failures": 0,
+      "exact_phase_intertwiner_residual": 0.0,
+      "spectrum_residual": 5.551115123125783e-15,
+      "low_levels": [
+        -1.6526128842801846,
+        -1.4123520728319714,
+        -1.0990782773854437,
+        -0.9864845186372896,
+        -0.9169323692425939,
+        -0.7984092709049037
+      ],
+      "colored_site_order_CAR_checks": 0
+    }
+  ],
+  "normalized_vacuum_tradeoff": [
+    {
+      "log_scale": 10,
+      "charge_policy": "fixed bare charge",
+      "bare_q_squared": 1.0,
+      "canonical_charge_squared": 0.8555281289007663,
+      "positive_bare_upper": 5.921762640653615,
+      "cone_speed": 1.888540279343361,
+      "raw_magnetic_weight_per_k": 0.22650513157130822,
+      "canonically_normalized_weight_per_k": 0.2647547449577556
+    },
+    {
+      "log_scale": 10,
+      "charge_policy": "inverse log charge",
+      "bare_q_squared": 0.1,
+      "canonical_charge_squared": 0.0983393566640291,
+      "positive_bare_upper": 5.921762640653615,
+      "cone_speed": 1.9875061509139722,
+      "raw_magnetic_weight_per_k": 0.2473938423254863,
+      "canonically_normalized_weight_per_k": 0.25157154848052704
+    },
+    {
+      "log_scale": 10,
+      "charge_policy": "inverse sqrt log charge",
+      "bare_q_squared": 0.31622776601683794,
+      "canonical_charge_squared": 0.30019696226743375,
+      "positive_bare_upper": 5.921762640653615,
+      "cone_speed": 1.9616111852979803,
+      "raw_magnetic_weight_per_k": 0.24197102732275422,
+      "canonically_normalized_weight_per_k": 0.2548925106807275
+    },
+    {
+      "log_scale": 100,
+      "charge_policy": "fixed bare charge",
+      "bare_q_squared": 1.0,
+      "canonical_charge_squared": 0.37192883566379537,
+      "positive_bare_upper": 0.5921762640653615,
+      "cone_speed": 1.4545743387642263,
+      "raw_magnetic_weight_per_k": 0.12784799846660905,
+      "canonically_normalized_weight_per_k": 0.343743173982286
+    },
+    {
+      "log_scale": 100,
+      "charge_policy": "inverse log charge",
+      "bare_q_squared": 0.01,
+      "canonical_charge_squared": 0.009833935666402909,
+      "positive_bare_upper": 0.5921762640653615,
+      "cone_speed": 1.9875061509139722,
+      "raw_magnetic_weight_per_k": 0.2473938423254863,
+      "canonically_normalized_weight_per_k": 0.25157154848052704
+    },
+    {
+      "log_scale": 100,
+      "charge_policy": "inverse sqrt log charge",
+      "bare_q_squared": 0.1,
+      "canonical_charge_squared": 0.08555281289007664,
+      "positive_bare_upper": 0.5921762640653615,
+      "cone_speed": 1.888540279343361,
+      "raw_magnetic_weight_per_k": 0.22650513157130822,
+      "canonically_normalized_weight_per_k": 0.2647547449577556
+    },
+    {
+      "log_scale": 1000,
+      "charge_policy": "fixed bare charge",
+      "bare_q_squared": 1.0,
+      "canonical_charge_squared": 0.05590694955430051,
+      "positive_bare_upper": 0.05921762640653614,
+      "cone_speed": 1.0806113309895014,
+      "raw_magnetic_weight_per_k": 0.02586820439089199,
+      "canonically_normalized_weight_per_k": 0.46270105232207465
+    },
+    {
+      "log_scale": 1000,
+      "charge_policy": "inverse log charge",
+      "bare_q_squared": 0.001,
+      "canonical_charge_squared": 0.000983393566640291,
+      "positive_bare_upper": 0.05921762640653614,
+      "cone_speed": 1.9875061509139722,
+      "raw_magnetic_weight_per_k": 0.2473938423254863,
+      "canonically_normalized_weight_per_k": 0.25157154848052704
+    },
+    {
+      "log_scale": 1000,
+      "charge_policy": "inverse sqrt log charge",
+      "bare_q_squared": 0.03162277660168379,
+      "canonical_charge_squared": 0.020614459081235187,
+      "positive_bare_upper": 0.05921762640653614,
+      "cone_speed": 1.7192031011114877,
+      "raw_magnetic_weight_per_k": 0.1895897098687755,
+      "canonically_normalized_weight_per_k": 0.2908324209494174
+    },
+    {
+      "log_scale": 10000,
+      "charge_policy": "fixed bare charge",
+      "bare_q_squared": 1.0,
+      "canonical_charge_squared": 0.005886901805472769,
+      "positive_bare_upper": 0.005921762640653614,
+      "cone_speed": 1.0087917056639684,
+      "raw_magnetic_weight_per_k": 0.002917798477336864,
+      "canonically_normalized_weight_per_k": 0.4956424573999735
+    },
+    {
+      "log_scale": 10000,
+      "charge_policy": "inverse log charge",
+      "bare_q_squared": 0.0001,
+      "canonical_charge_squared": 9.83393566640291e-05,
+      "positive_bare_upper": 0.005921762640653614,
+      "cone_speed": 1.9875061509139722,
+      "raw_magnetic_weight_per_k": 0.2473938423254863,
+      "canonically_normalized_weight_per_k": 0.25157154848052704
+    },
+    {
+      "log_scale": 10000,
+      "charge_policy": "inverse sqrt log charge",
+      "bare_q_squared": 0.01,
+      "canonical_charge_squared": 0.003719288356637954,
+      "positive_bare_upper": 0.005921762640653614,
+      "cone_speed": 1.4545743387642263,
+      "raw_magnetic_weight_per_k": 0.12784799846660905,
+      "canonically_normalized_weight_per_k": 0.343743173982286
+    },
+    {
+      "log_scale": 1000000,
+      "charge_policy": "fixed bare charge",
+      "bare_q_squared": 1.0,
+      "canonical_charge_squared": 5.921411988690669e-05,
+      "positive_bare_upper": 5.9217626406536145e-05,
+      "cone_speed": 1.0000888172355797,
+      "raw_magnetic_weight_per_k": 2.960443055977012e-05,
+      "canonically_normalized_weight_per_k": 0.4999555953261105
+    },
+    {
+      "log_scale": 1000000,
+      "charge_policy": "inverse log charge",
+      "bare_q_squared": 1e-06,
+      "canonical_charge_squared": 9.83393566640291e-07,
+      "positive_bare_upper": 5.9217626406536145e-05,
+      "cone_speed": 1.9875061509139722,
+      "raw_magnetic_weight_per_k": 0.2473938423254863,
+      "canonically_normalized_weight_per_k": 0.25157154848052704
+    },
+    {
+      "log_scale": 1000000,
+      "charge_policy": "inverse sqrt log charge",
+      "bare_q_squared": 0.001,
+      "canonical_charge_squared": 5.5906949554300515e-05,
+      "positive_bare_upper": 5.9217626406536145e-05,
+      "cone_speed": 1.0806113309895014,
+      "raw_magnetic_weight_per_k": 0.02586820439089199,
+      "canonically_normalized_weight_per_k": 0.46270105232207465
+    }
+  ],
+  "total_physical_states": 3965,
+  "total_matter_forward": 9609,
+  "total_magnetic_forward": 8932,
+  "total_colored_checks": 19821,
+  "center_parity_analysis": {
+    "center_candidates": [
+      {
+        "color_center": 0,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 1,
+        "phases_mod12": {
+          "Q": 1,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 3,
+        "phases_mod12": {
+          "Q": 3,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 5,
+        "phases_mod12": {
+          "Q": 5,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 7,
+        "phases_mod12": {
+          "Q": 7,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 9,
+        "phases_mod12": {
+          "Q": 9,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 11,
+        "phases_mod12": {
+          "Q": 11,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 1,
+        "phases_mod12": {
+          "Q": 7,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 3,
+        "phases_mod12": {
+          "Q": 9,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 5,
+        "phases_mod12": {
+          "Q": 11,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 7,
+        "phases_mod12": {
+          "Q": 1,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 9,
+        "phases_mod12": {
+          "Q": 3,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 0,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 11,
+        "phases_mod12": {
+          "Q": 5,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 1,
+        "phases_mod12": {
+          "Q": 5,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 3,
+        "phases_mod12": {
+          "Q": 7,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 5,
+        "phases_mod12": {
+          "Q": 9,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 7,
+        "phases_mod12": {
+          "Q": 11,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 9,
+        "phases_mod12": {
+          "Q": 1,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 11,
+        "phases_mod12": {
+          "Q": 3,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 1,
+        "phases_mod12": {
+          "Q": 11,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 3,
+        "phases_mod12": {
+          "Q": 1,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 5,
+        "phases_mod12": {
+          "Q": 3,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 7,
+        "phases_mod12": {
+          "Q": 5,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 9,
+        "phases_mod12": {
+          "Q": 7,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 1,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 11,
+        "phases_mod12": {
+          "Q": 9,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 1,
+        "phases_mod12": {
+          "Q": 9,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 3,
+        "phases_mod12": {
+          "Q": 11,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 5,
+        "phases_mod12": {
+          "Q": 1,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 7,
+        "phases_mod12": {
+          "Q": 3,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 9,
+        "phases_mod12": {
+          "Q": 5,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 0,
+        "hypercharge_angle_units_2pi_over_12": 11,
+        "phases_mod12": {
+          "Q": 7,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 1,
+        "phases_mod12": {
+          "Q": 3,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 3,
+        "phases_mod12": {
+          "Q": 5,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 5,
+        "phases_mod12": {
+          "Q": 7,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 7,
+        "phases_mod12": {
+          "Q": 9,
+          "u^c": 0,
+          "d^c": 6,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 9,
+        "phases_mod12": {
+          "Q": 11,
+          "u^c": 4,
+          "d^c": 10,
+          "L": 3,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      },
+      {
+        "color_center": 2,
+        "weak_center": 1,
+        "hypercharge_angle_units_2pi_over_12": 11,
+        "phases_mod12": {
+          "Q": 1,
+          "u^c": 8,
+          "d^c": 2,
+          "L": 9,
+          "e^c": 6,
+          "nu^c": 0
+        },
+        "all_five_charged_types_odd": false
+      }
+    ],
+    "SM_center_parity_candidates": 0,
+    "fermion_types": [
+      [
+        "Q",
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      [
+        "u^c",
+        -1,
+        0,
+        -4,
+        -1,
+        3
+      ],
+      [
+        "d^c",
+        -1,
+        0,
+        2,
+        -1,
+        3
+      ],
+      [
+        "L",
+        0,
+        1,
+        -3,
+        -3,
+        2
+      ],
+      [
+        "e^c",
+        0,
+        0,
+        6,
+        3,
+        1
+      ],
+      [
+        "nu^c",
+        0,
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    "BminusL_anomalies": {
+      "B_linear": 0,
+      "B_cubic": 0,
+      "Y_squared_B": 0,
+      "Y_B_squared": 0,
+      "SU3_squared_B_twice_index": 0,
+      "SU2_squared_B_twice_index": 0
+    },
+    "total_odd_Weyl_modes": 16
+  }
+}

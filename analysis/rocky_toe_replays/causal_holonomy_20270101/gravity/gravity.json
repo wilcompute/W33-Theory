@@ -1,0 +1,917 @@
+{
+  "voltage_diameter_certificates": [
+    {
+      "kind": "rank3_odd_wheel",
+      "vertices": 4,
+      "source_rank": 3,
+      "conductance_budget": 6,
+      "active_edges": 6,
+      "diameter_squared": 1.0000000000000002,
+      "primal_cost": 5.999999999999999,
+      "certified_dual_cost": 5.999999999999998,
+      "dual_residual": 8.881784197001252e-16,
+      "fixed_voltage_stress_rank": 6,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        3,
+        3
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 1,
+      "numerical_optimal_cost": 6.0,
+      "optimization_relative_gap": 1.4802973661668756e-16,
+      "numerical_weights_off_diameter": 0.0,
+      "weight_max_discrepancy": 0.0
+    },
+    {
+      "kind": "rank3_odd_wheel",
+      "vertices": 6,
+      "source_rank": 3,
+      "conductance_budget": 10,
+      "active_edges": 10,
+      "diameter_squared": 1.0,
+      "primal_cost": 10.0,
+      "certified_dual_cost": 10.0,
+      "dual_residual": 0.0,
+      "fixed_voltage_stress_rank": 10,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        3,
+        5
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 6,
+      "numerical_optimal_cost": 10.000000000000002,
+      "optimization_relative_gap": 1.7763568394002506e-16,
+      "numerical_weights_off_diameter": 9.593073941610542e-16,
+      "weight_max_discrepancy": 2.5456514674004893e-10
+    },
+    {
+      "kind": "rank3_odd_wheel",
+      "vertices": 8,
+      "source_rank": 3,
+      "conductance_budget": 14,
+      "active_edges": 14,
+      "diameter_squared": 1.0000000000000002,
+      "primal_cost": 14.000000000000002,
+      "certified_dual_cost": 13.999999999999996,
+      "dual_residual": 5.329070518200751e-15,
+      "fixed_voltage_stress_rank": 14,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        3,
+        7
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 7,
+      "numerical_optimal_cost": 14.00000000000097,
+      "optimization_relative_gap": 6.915103410522403e-14,
+      "numerical_weights_off_diameter": 1.3984281903545512e-15,
+      "weight_max_discrepancy": 3.4409639892984956e-07
+    },
+    {
+      "kind": "rank3_odd_wheel",
+      "vertices": 10,
+      "source_rank": 3,
+      "conductance_budget": 18,
+      "active_edges": 18,
+      "diameter_squared": 1.0000000000000004,
+      "primal_cost": 18.0,
+      "certified_dual_cost": 17.999999999999993,
+      "dual_residual": 7.105427357601002e-15,
+      "fixed_voltage_stress_rank": 18,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        3,
+        9
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 8,
+      "numerical_optimal_cost": 18.000000000000018,
+      "optimization_relative_gap": 9.86864910777917e-16,
+      "numerical_weights_off_diameter": 3.44548542800652e-15,
+      "weight_max_discrepancy": 3.95784844897662e-08
+    },
+    {
+      "kind": "rank3_odd_wheel",
+      "vertices": 12,
+      "source_rank": 3,
+      "conductance_budget": 22,
+      "active_edges": 22,
+      "diameter_squared": 1.0,
+      "primal_cost": 22.0,
+      "certified_dual_cost": 22.0,
+      "dual_residual": 0.0,
+      "fixed_voltage_stress_rank": 22,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        3,
+        11
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 8,
+      "numerical_optimal_cost": 22.000000000003265,
+      "optimization_relative_gap": 1.4840653958262093e-13,
+      "numerical_weights_off_diameter": 5.6521772889197e-15,
+      "weight_max_discrepancy": 5.006455002787291e-07
+    },
+    {
+      "kind": "rank2_odd_polygon",
+      "vertices": 5,
+      "source_rank": 2,
+      "conductance_budget": 5,
+      "active_edges": 5,
+      "diameter_squared": 1.0,
+      "primal_cost": 4.999999999999998,
+      "certified_dual_cost": 5.0,
+      "dual_residual": 1.7763568394002505e-15,
+      "fixed_voltage_stress_rank": 5,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        2,
+        2
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 2,
+      "numerical_optimal_cost": 4.999999999999999,
+      "optimization_relative_gap": 1.776356839400251e-16,
+      "numerical_weights_off_diameter": 4.440892098500626e-16,
+      "weight_max_discrepancy": 4.440892098500626e-16
+    },
+    {
+      "kind": "rank2_odd_polygon",
+      "vertices": 7,
+      "source_rank": 2,
+      "conductance_budget": 7,
+      "active_edges": 7,
+      "diameter_squared": 1.0000000000000002,
+      "primal_cost": 7.000000000000002,
+      "certified_dual_cost": 6.999999999999998,
+      "dual_residual": 3.552713678800501e-15,
+      "fixed_voltage_stress_rank": 7,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        2,
+        2
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 3,
+      "numerical_optimal_cost": 7.000000000000003,
+      "optimization_relative_gap": 1.2688263138573214e-16,
+      "numerical_weights_off_diameter": 1.1778581035457658e-15,
+      "weight_max_discrepancy": 1.887379141862766e-15
+    },
+    {
+      "kind": "rank2_odd_polygon",
+      "vertices": 9,
+      "source_rank": 2,
+      "conductance_budget": 9,
+      "active_edges": 9,
+      "diameter_squared": 1.0000000000000004,
+      "primal_cost": 9.000000000000002,
+      "certified_dual_cost": 9.0,
+      "dual_residual": 1.7763568394002505e-15,
+      "fixed_voltage_stress_rank": 9,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        2,
+        2
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 3,
+      "numerical_optimal_cost": 9.000000000000002,
+      "optimization_relative_gap": 0.0,
+      "numerical_weights_off_diameter": 2.45519499232322e-15,
+      "weight_max_discrepancy": 3.1086244689504383e-15
+    },
+    {
+      "kind": "rank4_two_orthogonal_short_arcs",
+      "vertices": 6,
+      "source_rank": 4,
+      "conductance_budget": 9,
+      "active_edges": 9,
+      "diameter_squared": 1.0,
+      "primal_cost": 8.999999999999998,
+      "certified_dual_cost": 8.999999999999996,
+      "dual_residual": 1.7763568394002505e-15,
+      "fixed_voltage_stress_rank": 9,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        3,
+        3
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 11,
+      "numerical_optimal_cost": 8.999999999999995,
+      "optimization_relative_gap": -3.9474596431116685e-16,
+      "numerical_weights_off_diameter": 5.192710358629082e-16,
+      "weight_max_discrepancy": 2.5956387039727247e-08
+    },
+    {
+      "kind": "rank4_two_orthogonal_short_arcs",
+      "vertices": 8,
+      "source_rank": 4,
+      "conductance_budget": 15,
+      "active_edges": 15,
+      "diameter_squared": 1.0,
+      "primal_cost": 14.999999999999998,
+      "certified_dual_cost": 14.999999999999996,
+      "dual_residual": 1.7763568394002505e-15,
+      "fixed_voltage_stress_rank": 15,
+      "unique_optimal_weights_certificate": true,
+      "diameter_graph_degree_range": [
+        3,
+        5
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 15,
+      "numerical_optimal_cost": 15.000000000155374,
+      "optimization_relative_gap": 1.0358410425700035e-11,
+      "numerical_weights_off_diameter": 1.3453817802652078e-15,
+      "weight_max_discrepancy": 0.00016574540308311736
+    },
+    {
+      "kind": "rank4_two_orthogonal_short_arcs",
+      "vertices": 8,
+      "source_rank": 4,
+      "conductance_budget": 16,
+      "active_edges": 16,
+      "diameter_squared": 1.0,
+      "primal_cost": 16.0,
+      "certified_dual_cost": 16.0,
+      "dual_residual": 0.0,
+      "fixed_voltage_stress_rank": 15,
+      "unique_optimal_weights_certificate": false,
+      "diameter_graph_degree_range": [
+        4,
+        4
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 13,
+      "numerical_optimal_cost": 16.00000000000004,
+      "optimization_relative_gap": 2.4424906541753444e-15,
+      "numerical_weights_off_diameter": 1.4277232947668938e-15,
+      "weight_max_discrepancy": 8.591306112082364e-07
+    },
+    {
+      "kind": "rank4_two_orthogonal_short_arcs",
+      "vertices": 12,
+      "source_rank": 4,
+      "conductance_budget": 36,
+      "active_edges": 36,
+      "diameter_squared": 1.0,
+      "primal_cost": 35.999999999999986,
+      "certified_dual_cost": 35.999999999999986,
+      "dual_residual": 0.0,
+      "fixed_voltage_stress_rank": 27,
+      "unique_optimal_weights_certificate": false,
+      "diameter_graph_degree_range": [
+        6,
+        6
+      ],
+      "optimization_status": "Optimization terminated successfully",
+      "optimization_iterations": 13,
+      "numerical_optimal_cost": 36.0000000000672,
+      "optimization_relative_gap": 1.8671484111918196e-12,
+      "numerical_weights_off_diameter": 8.438817092968263e-15,
+      "weight_max_discrepancy": 5.7443860026373805e-05
+    }
+  ],
+  "vacuum_plus_current_spectral_cases": [
+    {
+      "n": 5,
+      "b_over_a": 0.1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 4.4,
+      "uniform_energy": 4.4,
+      "representative_min_pair_conductance": 0.2,
+      "random_spectral_optimizer_best": 4.400000000000102,
+      "candidate_minima": 1
+    },
+    {
+      "n": 5,
+      "b_over_a": 1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 8.0,
+      "uniform_energy": 8.0,
+      "representative_min_pair_conductance": 0.2,
+      "random_spectral_optimizer_best": 8.000000000000474,
+      "candidate_minima": 1
+    },
+    {
+      "n": 5,
+      "b_over_a": 4,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 20.0,
+      "uniform_energy": 20.0,
+      "representative_min_pair_conductance": 0.2,
+      "random_spectral_optimizer_best": 20.00000000000092,
+      "candidate_minima": 1
+    },
+    {
+      "n": 5,
+      "b_over_a": 8,
+      "alpha": 0.6334623374203288,
+      "beta": 2.0996129877390137,
+      "optimal_energy": 35.905872132123335,
+      "uniform_energy": 36.0,
+      "representative_min_pair_conductance": 0.12669246748406576,
+      "random_spectral_optimizer_best": 35.905872132124045,
+      "candidate_minima": 2
+    },
+    {
+      "n": 5,
+      "b_over_a": 12,
+      "alpha": 0.41339934471042894,
+      "beta": 2.7598019658687134,
+      "optimal_energy": 50.70104235378377,
+      "uniform_energy": 52.0,
+      "representative_min_pair_conductance": 0.08267986894208579,
+      "random_spectral_optimizer_best": 50.70104235378464,
+      "candidate_minima": 2
+    },
+    {
+      "n": 5,
+      "b_over_a": 20,
+      "alpha": 0.269577345199101,
+      "beta": 3.191267964402697,
+      "optimal_energy": 78.32263037793857,
+      "uniform_energy": 84.0,
+      "representative_min_pair_conductance": 0.053915469039820196,
+      "random_spectral_optimizer_best": 78.32263037793858,
+      "candidate_minima": 2
+    },
+    {
+      "n": 5,
+      "b_over_a": 50,
+      "alpha": 0.13488541669112103,
+      "beta": 3.595343749926637,
+      "optimal_energy": 172.4163207165089,
+      "uniform_energy": 204.0,
+      "representative_min_pair_conductance": 0.026977083338224208,
+      "random_spectral_optimizer_best": 172.41632071650892,
+      "candidate_minima": 2
+    },
+    {
+      "n": 5,
+      "b_over_a": 100,
+      "alpha": 0.0819407607453675,
+      "beta": 3.7541777177638975,
+      "optimal_energy": 316.5110806388089,
+      "uniform_energy": 404.0,
+      "representative_min_pair_conductance": 0.016388152149073503,
+      "random_spectral_optimizer_best": 316.51108063880895,
+      "candidate_minima": 2
+    },
+    {
+      "n": 9,
+      "b_over_a": 0.1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 8.8,
+      "uniform_energy": 8.8,
+      "representative_min_pair_conductance": 0.1111111111111111,
+      "random_spectral_optimizer_best": 8.800000000002592,
+      "candidate_minima": 1
+    },
+    {
+      "n": 9,
+      "b_over_a": 1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 16.0,
+      "uniform_energy": 16.0,
+      "representative_min_pair_conductance": 0.1111111111111111,
+      "random_spectral_optimizer_best": 16.000000000000803,
+      "candidate_minima": 1
+    },
+    {
+      "n": 9,
+      "b_over_a": 4,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 40.0,
+      "uniform_energy": 40.0,
+      "representative_min_pair_conductance": 0.1111111111111111,
+      "random_spectral_optimizer_best": 40.00000000000207,
+      "candidate_minima": 1
+    },
+    {
+      "n": 9,
+      "b_over_a": 8,
+      "alpha": 0.5219141609439072,
+      "beta": 4.346600873392649,
+      "optimal_energy": 70.7774656352071,
+      "uniform_energy": 72.0,
+      "representative_min_pair_conductance": 0.0579904623271008,
+      "random_spectral_optimizer_best": 70.77746563520745,
+      "candidate_minima": 2
+    },
+    {
+      "n": 9,
+      "b_over_a": 12,
+      "alpha": 0.36943599487300577,
+      "beta": 5.41394803588896,
+      "optimal_energy": 98.11022762376413,
+      "uniform_energy": 104.0,
+      "representative_min_pair_conductance": 0.04104844387477841,
+      "random_spectral_optimizer_best": 98.11022762376456,
+      "candidate_minima": 2
+    },
+    {
+      "n": 9,
+      "b_over_a": 20,
+      "alpha": 0.24970236043868374,
+      "beta": 6.252083476929213,
+      "optimal_energy": 148.15997331176624,
+      "uniform_energy": 168.0,
+      "representative_min_pair_conductance": 0.027744706715409302,
+      "random_spectral_optimizer_best": 148.15997331176635,
+      "candidate_minima": 2
+    },
+    {
+      "n": 9,
+      "b_over_a": 50,
+      "alpha": 0.1287744062345734,
+      "beta": 7.098579156357986,
+      "optimal_energy": 313.31332386921736,
+      "uniform_energy": 408.0,
+      "representative_min_pair_conductance": 0.014308267359397043,
+      "random_spectral_optimizer_best": 313.3133238692182,
+      "candidate_minima": 2
+    },
+    {
+      "n": 9,
+      "b_over_a": 100,
+      "alpha": 0.07922114335305536,
+      "beta": 7.445451996528613,
+      "optimal_energy": 558.3818708892613,
+      "uniform_energy": 808.0,
+      "representative_min_pair_conductance": 0.008802349261450595,
+      "random_spectral_optimizer_best": 558.3818708892667,
+      "candidate_minima": 2
+    },
+    {
+      "n": 17,
+      "b_over_a": 0.1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 17.6,
+      "uniform_energy": 17.6,
+      "representative_min_pair_conductance": 0.058823529411764705,
+      "random_spectral_optimizer_best": 17.600000000013235,
+      "candidate_minima": 1
+    },
+    {
+      "n": 17,
+      "b_over_a": 1,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 32.0,
+      "uniform_energy": 32.0,
+      "representative_min_pair_conductance": 0.058823529411764705,
+      "random_spectral_optimizer_best": 32.0000000000005,
+      "candidate_minima": 1
+    },
+    {
+      "n": 17,
+      "b_over_a": 4,
+      "alpha": 1.0,
+      "beta": 1.0,
+      "optimal_energy": 80.0,
+      "uniform_energy": 80.0,
+      "representative_min_pair_conductance": 0.058823529411764705,
+      "random_spectral_optimizer_best": 80.00000000000385,
+      "candidate_minima": 1
+    },
+    {
+      "n": 17,
+      "b_over_a": 8,
+      "alpha": 0.47142013108987685,
+      "beta": 8.928698033651848,
+      "optimal_energy": 138.22754147763266,
+      "uniform_energy": 144.0,
+      "representative_min_pair_conductance": 0.027730595946463342,
+      "random_spectral_optimizer_best": 138.22754147763834,
+      "candidate_minima": 2
+    },
+    {
+      "n": 17,
+      "b_over_a": 12,
+      "alpha": 0.3450495081199599,
+      "beta": 10.824257378200603,
+      "optimal_energy": 188.77834144580189,
+      "uniform_energy": 208.0,
+      "representative_min_pair_conductance": 0.020297029889409405,
+      "random_spectral_optimizer_best": 188.77834144580376,
+      "candidate_minima": 2
+    },
+    {
+      "n": 17,
+      "b_over_a": 20,
+      "alpha": 0.2378652527736497,
+      "beta": 12.432021208395255,
+      "optimal_energy": 279.9737877481833,
+      "uniform_energy": 336.0,
+      "representative_min_pair_conductance": 0.013992073692567629,
+      "random_spectral_optimizer_best": 279.97378774818867,
+      "candidate_minima": 2
+    },
+    {
+      "n": 17,
+      "b_over_a": 50,
+      "alpha": 0.12491362913934884,
+      "beta": 14.126295562909768,
+      "optimal_energy": 573.1520027963389,
+      "uniform_energy": 816.0,
+      "representative_min_pair_conductance": 0.007347860537608755,
+      "random_spectral_optimizer_best": 573.1520027963451,
+      "candidate_minima": 2
+    },
+    {
+      "n": 17,
+      "b_over_a": 100,
+      "alpha": 0.07745656160263258,
+      "beta": 14.838151575960511,
+      "optimal_energy": 996.392822666184,
+      "uniform_energy": 1616.0,
+      "representative_min_pair_conductance": 0.004556268329566622,
+      "random_spectral_optimizer_best": 996.3928226661856,
+      "candidate_minima": 2
+    }
+  ],
+  "six_regular_equal_budget_controls": [
+    {
+      "n_side": 4,
+      "N": 64,
+      "torus_current_per_site": 0.19752604166666662,
+      "nonlocal_regular_current_per_site": 0.19611945837121494,
+      "torus_gap": 2.0,
+      "nonlocal_regular_gap": 1.868356886620785,
+      "torus_current_excess_ratio": 1.0071720741385555,
+      "same_edge_budget": 192
+    },
+    {
+      "n_side": 5,
+      "N": 125,
+      "torus_current_per_site": 0.20809696969696967,
+      "nonlocal_regular_current_per_site": 0.2026042837554276,
+      "torus_gap": 1.381966011250105,
+      "nonlocal_regular_gap": 1.6965130804882569,
+      "torus_current_excess_ratio": 1.027110413658245,
+      "same_edge_budget": 375
+    },
+    {
+      "n_side": 6,
+      "N": 216,
+      "torus_current_per_site": 0.21536512612901498,
+      "nonlocal_regular_current_per_site": 0.2049389534282536,
+      "torus_gap": 1.0,
+      "nonlocal_regular_gap": 1.5385146335305855,
+      "torus_current_excess_ratio": 1.0508745288601828,
+      "same_edge_budget": 648
+    },
+    {
+      "n_side": 8,
+      "N": 512,
+      "torus_current_per_site": 0.22460562539027706,
+      "nonlocal_regular_current_per_site": 0.20662229080464267,
+      "torus_gap": 0.5857864376269051,
+      "nonlocal_regular_gap": 1.5821904777040527,
+      "torus_current_excess_ratio": 1.0870348233755538,
+      "same_edge_budget": 1536
+    }
+  ],
+  "vacuum_first_order_thresholds": [
+    {
+      "n": 4,
+      "threshold": 7.668210183985309,
+      "alpha_at_coexistence": 0.8209757883834192,
+      "beta_at_coexistence": 1.3580484232331616,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 5,
+      "threshold": 7.225701060089314,
+      "alpha_at_coexistence": 0.7667934529581638,
+      "beta_at_coexistence": 1.6996196411255085,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 9,
+      "threshold": 6.061720510098987,
+      "alpha_at_coexistence": 0.7235645500011696,
+      "beta_at_coexistence": 2.935048149991813,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 17,
+      "threshold": 5.066286316517207,
+      "alpha_at_coexistence": 0.7298366065360339,
+      "beta_at_coexistence": 5.052450901959492,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 33,
+      "threshold": 4.303604069764608,
+      "alpha_at_coexistence": 0.7540500729483818,
+      "beta_at_coexistence": 8.624447738600164,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 65,
+      "threshold": 3.7370108796163284,
+      "alpha_at_coexistence": 0.784478501445304,
+      "beta_at_coexistence": 14.577854408945853,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 129,
+      "threshold": 3.3183204094995586,
+      "alpha_at_coexistence": 0.8157226369793553,
+      "beta_at_coexistence": 24.403225103621878,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 257,
+      "threshold": 3.007570750213189,
+      "alpha_at_coexistence": 0.8451388905302027,
+      "beta_at_coexistence": 40.48958291479829,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 1025,
+      "threshold": 2.59970467845632,
+      "alpha_at_coexistence": 0.8944216768241641,
+      "beta_at_coexistence": 109.0066246088802,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 4097,
+      "threshold": 2.3639422303058124,
+      "alpha_at_coexistence": 0.930176414034615,
+      "beta_at_coexistence": 286.9275845282514,
+      "uniform_local_stability_limit": 8
+    },
+    {
+      "n": 65537,
+      "threshold": 2.1388429297971134,
+      "alpha_at_coexistence": 0.9708959534127645,
+      "beta_at_coexistence": 1908.3336930944788,
+      "uniform_local_stability_limit": 8
+    }
+  ],
+  "dynamic_conductance_flow": [
+    {
+      "kind": "rank3_wheel_6",
+      "samples": [
+        {
+          "time": 0.0,
+          "energy": 12.795084971874736,
+          "off_diameter_conductance": 3.333333333333333,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 3.7015043597654844
+        },
+        {
+          "time": 1.0,
+          "energy": 11.167662642212278,
+          "off_diameter_conductance": 1.691320041573113,
+          "budget_residual": 0.0,
+          "energy_dissipation": 0.8252531315754424
+        },
+        {
+          "time": 2.0,
+          "energy": 10.595244870637623,
+          "off_diameter_conductance": 0.9046623188885696,
+          "budget_residual": 0.0,
+          "energy_dissipation": 0.3893522855666178
+        },
+        {
+          "time": 5.0,
+          "energy": 10.088670370744564,
+          "off_diameter_conductance": 0.1418813690615711,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 0.055341780095144365
+        },
+        {
+          "time": 10.0,
+          "energy": 10.003995437072312,
+          "off_diameter_conductance": 0.006461375606945993,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 0.0024704706607224063
+        },
+        {
+          "time": 20.0,
+          "energy": 10.000008265590148,
+          "off_diameter_conductance": 1.3373991306594891e-05,
+          "budget_residual": 0.0,
+          "energy_dissipation": 5.1084206057191e-06
+        },
+        {
+          "time": 50.0,
+          "energy": 10.000000000000071,
+          "off_diameter_conductance": 1.1857648095153366e-13,
+          "budget_residual": 0.0,
+          "energy_dissipation": 4.529218545713217e-14
+        },
+        {
+          "time": 100.0,
+          "energy": 10.0,
+          "off_diameter_conductance": 4.5036124423362914e-27,
+          "budget_residual": 0.0,
+          "energy_dissipation": 1.7204733998484198e-27
+        }
+      ],
+      "active_weight_error": 7.771561172376096e-16
+    },
+    {
+      "kind": "rank3_wheel_10",
+      "samples": [
+        {
+          "time": 0.0,
+          "energy": 30.508717572649914,
+          "off_diameter_conductance": 10.800000000000002,
+          "budget_residual": 7.105427357601002e-15,
+          "energy_dissipation": 53.40226310312443
+        },
+        {
+          "time": 1.0,
+          "energy": 21.25051833642751,
+          "off_diameter_conductance": 6.023484773247136,
+          "budget_residual": 7.105427357601002e-15,
+          "energy_dissipation": 2.3357164231027667
+        },
+        {
+          "time": 2.0,
+          "energy": 19.780967517613213,
+          "off_diameter_conductance": 4.227278860714165,
+          "budget_residual": 3.552713678800501e-15,
+          "energy_dissipation": 0.9242844443196501
+        },
+        {
+          "time": 5.0,
+          "energy": 18.544062305787172,
+          "off_diameter_conductance": 1.9304785457772264,
+          "budget_residual": 0.0,
+          "energy_dissipation": 0.16979000459683047
+        },
+        {
+          "time": 10.0,
+          "energy": 18.147306253234806,
+          "off_diameter_conductance": 0.6245211726040298,
+          "budget_residual": 0.0,
+          "energy_dissipation": 0.03470493294190574
+        },
+        {
+          "time": 20.0,
+          "energy": 18.01505158205303,
+          "off_diameter_conductance": 0.06626717922374048,
+          "budget_residual": 0.0,
+          "energy_dissipation": 0.0034069002868048668
+        },
+        {
+          "time": 50.0,
+          "energy": 18.00001679361632,
+          "off_diameter_conductance": 7.40845061158757e-05,
+          "budget_residual": 0.0,
+          "energy_dissipation": 3.80678877258361e-06
+        },
+        {
+          "time": 100.0,
+          "energy": 18.000000000200828,
+          "off_diameter_conductance": 8.859339585277018e-10,
+          "budget_residual": 3.552713678800501e-15,
+          "energy_dissipation": 4.552331457630821e-11
+        }
+      ],
+      "active_weight_error": 9.843710650308075e-11
+    },
+    {
+      "kind": "rank2_polygon_7",
+      "samples": [
+        {
+          "time": 0.0,
+          "energy": 11.405813207414516,
+          "off_diameter_conductance": 4.666666666666666,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 5.3099010172420975
+        },
+        {
+          "time": 1.0,
+          "energy": 8.766465286089984,
+          "off_diameter_conductance": 2.890655377679456,
+          "budget_residual": 0.0,
+          "energy_dissipation": 1.286501348312883
+        },
+        {
+          "time": 2.0,
+          "energy": 7.935277422709066,
+          "off_diameter_conductance": 1.8828209954159243,
+          "budget_residual": 0.0,
+          "energy_dissipation": 0.5283967093632628
+        },
+        {
+          "time": 5.0,
+          "energy": 7.231385543847265,
+          "off_diameter_conductance": 0.5933520600123656,
+          "budget_residual": 0.0,
+          "energy_dissipation": 0.09403911789612812
+        },
+        {
+          "time": 10.0,
+          "energy": 7.035213743144606,
+          "off_diameter_conductance": 0.09757861001809168,
+          "budget_residual": 8.881784197001252e-16,
+          "energy_dissipation": 0.012752855993713364
+        },
+        {
+          "time": 20.0,
+          "energy": 7.000980863396233,
+          "off_diameter_conductance": 0.0027477391920688933,
+          "budget_residual": 8.881784197001252e-16,
+          "energy_dissipation": 0.0003501313237918805
+        },
+        {
+          "time": 50.0,
+          "energy": 7.000000021958569,
+          "off_diameter_conductance": 6.152654823756993e-08,
+          "budget_residual": 8.881784197001252e-16,
+          "energy_dissipation": 7.836923226946821e-09
+        },
+        {
+          "time": 100.0,
+          "energy": 7.0,
+          "off_diameter_conductance": 1.0943777381813094e-15,
+          "budget_residual": 0.0,
+          "energy_dissipation": 1.393959928798856e-16
+        }
+      ],
+      "active_weight_error": 2.220446049250313e-16
+    },
+    {
+      "kind": "rank4_two_arcs_6",
+      "samples": [
+        {
+          "time": 0.0,
+          "energy": 13.355048307160049,
+          "off_diameter_conductance": 3.6,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 9.566869553072147
+        },
+        {
+          "time": 1.0,
+          "energy": 10.069758748015168,
+          "off_diameter_conductance": 1.3645114792809911,
+          "budget_residual": 0.0,
+          "energy_dissipation": 1.1162447538976343
+        },
+        {
+          "time": 2.0,
+          "energy": 9.428100837285484,
+          "off_diameter_conductance": 0.6511589938682473,
+          "budget_residual": 3.552713678800501e-15,
+          "energy_dissipation": 0.35218479407867226
+        },
+        {
+          "time": 5.0,
+          "energy": 9.0560758510873,
+          "off_diameter_conductance": 0.11873453603364598,
+          "budget_residual": 3.552713678800501e-15,
+          "energy_dissipation": 0.03176648456976577
+        },
+        {
+          "time": 10.0,
+          "energy": 9.005613202138974,
+          "off_diameter_conductance": 0.01491137148889227,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 0.002214020049250633
+        },
+        {
+          "time": 20.0,
+          "energy": 9.000140209275823,
+          "off_diameter_conductance": 0.00038433497383544497,
+          "budget_residual": 3.552713678800501e-15,
+          "energy_dissipation": 5.051094743987246e-05
+        },
+        {
+          "time": 50.0,
+          "energy": 9.000000607147287,
+          "off_diameter_conductance": 7.339076201860737e-09,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 1.0050993222683368e-08
+        },
+        {
+          "time": 100.0,
+          "energy": 9.000000284707845,
+          "off_diameter_conductance": 9.999078552639627e-17,
+          "budget_residual": 1.7763568394002505e-15,
+          "energy_dissipation": 4.293254676548684e-09
+        }
+      ],
+      "active_weight_error": 0.005437937774760759
+    }
+  ]
+}

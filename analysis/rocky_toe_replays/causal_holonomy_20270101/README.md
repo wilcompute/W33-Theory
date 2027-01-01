@@ -1,0 +1,5 @@
+# Exchange-ledger, causal geometry and complementary holonomy research pass (2027-01-01)
+
+Independent extensions of previous exchange, gauge, clock and matter investigations. Each subdirectory contains executable checks, frozen output, proofs and assumptions. The characteristic-zero matter replay independently addresses parallel Pass 13196 (5c2c6fd); the other modules address distinct geometric and physical questions. No full theory of everything or experimental validation claimed.
+
+Run `python verify.py` (Python 3.12 or compatible, NumPy, SciPy, SymPy). Select one or more directory names to replay subsets. Geometry, gauge, gravity, complementary transport, photon and history modules are self-contained. Matter modules include snapshots of two previously published source dependencies (Passes 13194 and 13195) for reproducibility; all new work is distinguished in matter/matter.md. The verifier runs on disposable copies and compares frozen JSON, permitting documented numerical tolerances for optimization diagnostics only. 

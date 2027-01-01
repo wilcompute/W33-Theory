@@ -1,0 +1,134 @@
+{
+  "tetrahedron": {
+    "equal": {
+      "nodes": 4,
+      "edges": 6,
+      "cut": 3,
+      "cycle": 3,
+      "real_rank": 6,
+      "real_upper": 6,
+      "mixed_rank": 9,
+      "mixed_upper": 11
+    },
+    "heterogeneous": {
+      "nodes": 4,
+      "edges": 6,
+      "cut": 3,
+      "cycle": 3,
+      "real_rank": 6,
+      "real_upper": 6,
+      "mixed_rank": 11,
+      "mixed_upper": 11
+    }
+  },
+  "cube": {
+    "equal": {
+      "nodes": 8,
+      "edges": 12,
+      "cut": 7,
+      "cycle": 5,
+      "real_rank": 31,
+      "real_upper": 31,
+      "mixed_rank": 42,
+      "mixed_upper": 42
+    },
+    "heterogeneous": {
+      "nodes": 8,
+      "edges": 12,
+      "cut": 7,
+      "cycle": 5,
+      "real_rank": 31,
+      "real_upper": 31,
+      "mixed_rank": 42,
+      "mixed_upper": 42
+    }
+  },
+  "octahedron": {
+    "equal": {
+      "nodes": 6,
+      "edges": 12,
+      "cut": 5,
+      "cycle": 7,
+      "real_rank": 31,
+      "real_upper": 31,
+      "mixed_rank": 42,
+      "mixed_upper": 42
+    },
+    "heterogeneous": {
+      "nodes": 6,
+      "edges": 12,
+      "cut": 5,
+      "cycle": 7,
+      "real_rank": 31,
+      "real_upper": 31,
+      "mixed_rank": 42,
+      "mixed_upper": 42
+    }
+  },
+  "heawood": {
+    "equal": {
+      "nodes": 14,
+      "edges": 21,
+      "cut": 13,
+      "cycle": 8,
+      "real_rank": 106,
+      "real_upper": 106,
+      "mixed_rank": 126,
+      "mixed_upper": 126
+    },
+    "heterogeneous": {
+      "nodes": 14,
+      "edges": 21,
+      "cut": 13,
+      "cycle": 8,
+      "real_rank": 106,
+      "real_upper": 106,
+      "mixed_rank": 126,
+      "mixed_upper": 126
+    }
+  },
+  "petersen": {
+    "equal": {
+      "nodes": 10,
+      "edges": 15,
+      "cut": 9,
+      "cycle": 6,
+      "real_rank": 51,
+      "real_upper": 51,
+      "mixed_rank": 65,
+      "mixed_upper": 65
+    },
+    "heterogeneous": {
+      "nodes": 10,
+      "edges": 15,
+      "cut": 9,
+      "cycle": 6,
+      "real_rank": 51,
+      "real_upper": 51,
+      "mixed_rank": 65,
+      "mixed_upper": 65
+    }
+  },
+  "K7": {
+    "equal": {
+      "nodes": 7,
+      "edges": 21,
+      "cut": 6,
+      "cycle": 15,
+      "real_rank": 85,
+      "real_upper": 120,
+      "mixed_rank": 90,
+      "mixed_upper": 140
+    },
+    "heterogeneous": {
+      "nodes": 7,
+      "edges": 21,
+      "cut": 6,
+      "cycle": 15,
+      "real_rank": 120,
+      "real_upper": 120,
+      "mixed_rank": 140,
+      "mixed_upper": 140
+    }
+  }
+}

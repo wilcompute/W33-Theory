@@ -1,0 +1,88 @@
+{
+  "reconstruction": {
+    "2": 2,
+    "3": 8,
+    "4": 64,
+    "5": 1024,
+    "6": 32768
+  },
+  "forest": [
+    33866,
+    69559,
+    {
+      "2": 1,
+      "3": 3,
+      "4": 16,
+      "5": 125,
+      "6": 1296
+    }
+  ],
+  "word_metric": [
+    1223,
+    10771,
+    9
+  ],
+  "cospectral_pair": {
+    "rook": {
+      "edges": 48,
+      "triangles": 32,
+      "4cliques": 8,
+      "local_component_sizes_per_node": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "common_neighbors": 2,
+      "spectrum": {
+        "6": 1,
+        "2": 6,
+        "-2": 9
+      }
+    },
+    "shrikhande": {
+      "edges": 48,
+      "triangles": 32,
+      "4cliques": 0,
+      "local_component_sizes_per_node": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "common_neighbors": 2,
+      "spectrum": {
+        "6": 1,
+        "2": 6,
+        "-2": 9
+      }
+    }
+  },
+  "partial_exchange": {
+    "tests": 160,
+    "maximum_residual": 3.174543961037557e-16,
+    "examples": [
+      [
+        true,
+        0.06443430159559654
+      ],
+      [
+        false,
+        0.0
+      ]
+    ]
+  },
+  "temporal": {
+    "reachable": 19638,
+    "max_shortest_history_count": 12,
+    "unreachable": 74,
+    "orders": 1232,
+    "distinct_swap_endpoints": 12,
+    "distinct_causal_records": 426,
+    "max_records_same_endpoint": 39
+  }
+}
