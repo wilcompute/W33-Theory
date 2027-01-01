@@ -17862,5 +17862,47 @@
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/gravity/gravity.py",
   "kill": "wrong regulated spectral coefficients or sign-control comparator"
+ },
+ {
+  "id": "L2553",
+  "claim": "In a three family space with a freely acting five step clock and no mirror modes every clock charge appears equally often so light coloured twins always come with light Higgs pairs",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13194_four.py",
+  "kill": "mirror modes in the second cohomology"
+ },
+ {
+  "id": "L2554",
+  "claim": "Five steps is the smallest clock whose turn breaks SO10 to our forces times one extra carrier",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13194_clock.py",
+  "kill": "a turn with two or three or four steps that does it"
+ },
+ {
+  "id": "L2555",
+  "claim": "The three step recipe O(-1) to five O(1) plus three O to three O(2) gives a stable rank four bundle on the quintic with index 15 and three families of SO10 after the five step fold and one charge assignment is a bundle on all of projective space for generic numbers",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13194_four.py",
+  "kill": "a nonzero section of the bundle or its dual or its second exterior power"
+ },
+ {
+  "id": "L2556",
+  "claim": "One vanishing entry moves the failure of the maps to a fat point of length three at a fixed point of the clock outside the quintic and leaves two doublet pairs and no triplet",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13194_top.py",
+  "kill": "a zero mode of clock charge 1 or 4"
+ },
+ {
+  "id": "L2557",
+  "claim": "In this case one doublet pair couples and the up quark table has rank one while the down quark and lepton tables vanish at cubic order",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13194_top.py",
+  "kill": "a nonzero cubic coupling for down quarks or leptons"
+ },
+ {
+  "id": "L2558",
+  "claim": "In the rank four space the strengths meet within 0.5 at first order with one light doublet pair and partners near 1e3 GeV or with a second pair of intermediate mass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13194_meet.py",
+  "kill": "other particles below the top scale"
  }
 ]

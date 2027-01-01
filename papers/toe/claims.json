@@ -1860,5 +1860,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13193_third.py",
   "kill": "a cubic that mixes orbits"
+ },
+ {
+  "id": "I199",
+  "claim": "Without classes in the second cohomology a free cyclic quotient gives every character equally often in the 27 so doublets and triplets are equally many",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13194_four.py",
+  "kill": "a nonzero second cohomology"
+ },
+ {
+  "id": "I200",
+  "claim": "The monad O(-1) to five O(1) plus three O to three O(2) is a stable rank four bundle on the quintic with three SO10 families after the order five quotient",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13194_four.py",
+  "kill": "a nonzero section of an exterior power"
+ },
+ {
+  "id": "I201",
+  "claim": "With one entry set to zero the tens contain two doublet pairs and no triplet and the only cubic coupling is an up quark table of rank one",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13194_top.py",
+  "kill": "a triplet zero mode or a down quark coupling"
  }
 ]
