@@ -1,0 +1,914 @@
+{
+  "scan": [
+    {
+      "x": 0.39,
+      "cost": 0.0018,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 2.6020852139652106e-18,
+      "family_gradient": [
+        -0.00345957780550288,
+        0.003455576017018839
+      ],
+      "line_derivative": -0.006915153822521719,
+      "fd": -0.0069151538186840505,
+      "relaxed_family": [
+        0.6666614059562727,
+        0.6666684650618577,
+        0.6666701289818697
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.008027717375690255,
+      "gradient_after": 1.5403932001223644e-11
+    },
+    {
+      "x": 0.39,
+      "cost": 0.0018,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.0022087898826343945,
+        0.0022047880941503564
+      ],
+      "line_derivative": -0.00441357797678475,
+      "fd": -0.004413577986786023,
+      "relaxed_family": [
+        0.3333401855919017,
+        0.33333040699114824,
+        0.33332940741694994
+      ],
+      "forces": 24,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.00584314316675728,
+      "gradient_after": 5.581681654215229e-10
+    },
+    {
+      "x": 0.39,
+      "cost": 0.0045,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 5.204170427930421e-18,
+      "family_gradient": [
+        -0.0034672414803069156,
+        0.0034572421316536647
+      ],
+      "line_derivative": -0.00692448361196058,
+      "fd": -0.006924483608142413,
+      "relaxed_family": [
+        0.6666526324694432,
+        0.6666726323885768,
+        0.66667473514198
+      ],
+      "forces": 24,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.008030102576686798,
+      "gradient_after": 1.4104691970568921e-13
+    },
+    {
+      "x": 0.39,
+      "cost": 0.0045,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.00221645355743843,
+        0.002206454208785182
+      ],
+      "line_derivative": -0.004422907766223612,
+      "fd": -0.004422907776244385,
+      "relaxed_family": [
+        0.33333709129168765,
+        0.33333539814543645,
+        0.3333275105628759
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005845403090766988,
+      "gradient_after": 3.098129688857186e-10
+    },
+    {
+      "x": 0.39,
+      "cost": 0.01,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 8.673617379884035e-19,
+      "family_gradient": [
+        -0.0034826647653019883,
+        0.003460484441423683
+      ],
+      "line_derivative": -0.006943149206725671,
+      "fd": -0.0069431492029717315,
+      "relaxed_family": [
+        0.6666352818282376,
+        0.6666799280004041,
+        0.6666847901713584
+      ],
+      "forces": 24,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.008034951851319036,
+      "gradient_after": 3.0391513164118894e-11
+    },
+    {
+      "x": 0.39,
+      "cost": 0.01,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.002231876842433503,
+        0.0022096965185552002
+      ],
+      "line_derivative": -0.004441573360988703,
+      "fd": -0.004441573371073704,
+      "relaxed_family": [
+        0.33335926840403657,
+        0.3333289949294742,
+        0.3333117366664892
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.0058504284992788765,
+      "gradient_after": 3.691814222594614e-11
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0018,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 2.7321894746634712e-17,
+      "family_gradient": [
+        -0.004466528470685577,
+        0.004462333409408466
+      ],
+      "line_derivative": -0.008928861880094043,
+      "fd": -0.00892886187770902,
+      "relaxed_family": [
+        0.33333859399954235,
+        0.33333153497884127,
+        0.3333298710216166
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.00794889752789768,
+      "gradient_after": 3.6527335908061805e-11
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0018,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.0031197375011846554,
+        0.0031155424399075477
+      ],
+      "line_derivative": -0.006235279941092203,
+      "fd": -0.006235279953188503,
+      "relaxed_family": [
+        0.6666605514920857,
+        0.6666682064347478,
+        0.6666712420731666
+      ],
+      "forces": 16,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005790393814702945,
+      "gradient_after": 8.625032129896445e-12
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0045,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 8.673617379884035e-19,
+      "family_gradient": [
+        -0.0044749470333477455,
+        0.00446446792233571
+      ],
+      "line_derivative": -0.008939414955683456,
+      "fd": -0.008939414953548427,
+      "relaxed_family": [
+        0.6666595480329225,
+        0.6666695402741065,
+        0.666670911692971
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.00795094360036589,
+      "gradient_after": 1.187641543190733e-10
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0045,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.0031281560638468237,
+        0.0031176769528347918
+      ],
+      "line_derivative": -0.006245833016681615,
+      "fd": -0.00624583302902791,
+      "relaxed_family": [
+        0.6666620948523052,
+        0.6666660689295426,
+        0.6666718362181521
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005792518279593047,
+      "gradient_after": 9.841160256062963e-12
+    },
+    {
+      "x": 0.4,
+      "cost": 0.01,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 5.204170427930421e-18,
+      "family_gradient": [
+        -0.004491930841387911,
+        0.004468697710064879
+      ],
+      "line_derivative": -0.00896062855145279,
+      "fd": -0.00896062854925054,
+      "relaxed_family": [
+        0.6666352818708979,
+        0.6666799299866419,
+        0.66668478814246
+      ],
+      "forces": 24,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.007955834784648992,
+      "gradient_after": 1.4728136098017672e-11
+    },
+    {
+      "x": 0.4,
+      "cost": 0.01,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.0031451398718869887,
+        0.0031219067405639607
+      ],
+      "line_derivative": -0.006267046612450949,
+      "fd": -0.006267046624730022,
+      "relaxed_family": [
+        0.666632356077854,
+        0.6666753579144402,
+        0.6666922860077058
+      ],
+      "forces": 16,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005797447927849218,
+      "gradient_after": 1.4506837151680303e-10
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0018,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 1.3444106938820255e-17,
+      "family_gradient": [
+        -0.005794015413981991,
+        0.005789656490365123
+      ],
+      "line_derivative": -0.011583671904347115,
+      "fd": -0.011583671902714794,
+      "relaxed_family": [
+        0.6666610944271449,
+        0.6666690459071811,
+        0.6666698596656739
+      ],
+      "forces": 24,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.007846979397147352,
+      "gradient_after": 8.018064103724494e-12
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0018,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.004394532721342314,
+        0.00439017379772545
+      ],
+      "line_derivative": -0.008784706519067764,
+      "fd": -0.008784706532214206,
+      "relaxed_family": [
+        0.3333350535458788,
+        0.33333354609178534,
+        0.333331400362336
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005715938760122099,
+      "gradient_after": 5.418542190477378e-11
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0045,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 2.6020852139652106e-18,
+      "family_gradient": [
+        -0.0058034646886074995,
+        0.005792581301723173
+      ],
+      "line_derivative": -0.011596045990330673,
+      "fd": -0.011596045988845545,
+      "relaxed_family": [
+        0.6666578125174633,
+        0.6666679444686905,
+        0.6666742430138463
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.00784917735566748,
+      "gradient_after": 1.0011142121840982e-09
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0045,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.004403981995967822,
+        0.0043930986090835
+      ],
+      "line_derivative": -0.00879708060505132,
+      "fd": -0.008797080618344957,
+      "relaxed_family": [
+        0.3333379060546118,
+        0.333333930700039,
+        0.3333281632453491
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005718038268579757,
+      "gradient_after": 4.3452644884795553e-10
+    },
+    {
+      "x": 0.41,
+      "cost": 0.01,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 4.7704895589362195e-18,
+      "family_gradient": [
+        -0.005822554477250601,
+        0.0057984469204411405
+      ],
+      "line_derivative": -0.011621001397691741,
+      "fd": -0.011621001396334289,
+      "relaxed_family": [
+        0.6666373676542493,
+        0.6666762281496651,
+        0.6666864041960856
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.007853680800198583,
+      "gradient_after": 2.208929393843874e-10
+    },
+    {
+      "x": 0.41,
+      "cost": 0.01,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.004423071784610924,
+        0.004398964227801467
+      ],
+      "line_derivative": -0.00882203601241239,
+      "fd": -0.008822036025833702,
+      "relaxed_family": [
+        0.6666306409559332,
+        0.6666784226670849,
+        0.666690936376982
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005722705866258694,
+      "gradient_after": 4.0481667889550085e-12
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0018,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 1.3444106938820255e-17,
+      "family_gradient": [
+        -0.007536420972334379,
+        0.007531958223247807
+      ],
+      "line_derivative": -0.015068379195582186,
+      "fd": -0.015068379193624441,
+      "relaxed_family": [
+        0.6666610944504673,
+        0.666669045848553,
+        0.6666698597009797
+      ],
+      "forces": 24,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.00771441043851574,
+      "gradient_after": 2.8526506718730197e-11
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0018,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.006128499657124133,
+        0.006124036908037563
+      ],
+      "line_derivative": -0.012252536565161697,
+      "fd": -0.012252536578079632,
+      "relaxed_family": [
+        0.3333347011406027,
+        0.3333342058005191,
+        0.3333310930588782
+      ],
+      "forces": 24,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005611524740136072,
+      "gradient_after": 5.758397650050083e-11
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0045,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 6.5052130349130266e-18,
+      "family_gradient": [
+        -0.007546778665864468,
+        0.007535648131563926
+      ],
+      "line_derivative": -0.015082426797428394,
+      "fd": -0.015082426795573303,
+      "relaxed_family": [
+        0.6666534802512056,
+        0.6666710696066491,
+        0.6666754501421452
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.007716508262668315,
+      "gradient_after": 2.0154696775254212e-10
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0045,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.006138857350654222,
+        0.006127726816353683
+      ],
+      "line_derivative": -0.012266584167007905,
+      "fd": -0.012266584180028494,
+      "relaxed_family": [
+        0.6666506961014806,
+        0.6666706582308772,
+        0.6666786456676421
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005613628855005809,
+      "gradient_after": 1.7807572931543207e-11
+    },
+    {
+      "x": 0.42,
+      "cost": 0.01,
+      "family_root_coefficient": 0,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": 9.540979117872439e-18,
+      "family_gradient": [
+        -0.007567740939676504,
+        0.007543140609907762
+      ],
+      "line_derivative": -0.015110881549584267,
+      "fd": -0.015110881547626165,
+      "relaxed_family": [
+        0.6666373687366625,
+        0.6666762284355005,
+        0.6666864028278371
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.007720712389782673,
+      "gradient_after": 8.951494834201524e-10
+    },
+    {
+      "x": 0.42,
+      "cost": 0.01,
+      "family_root_coefficient": 5,
+      "reported_forces": 12,
+      "reported_light": [
+        0,
+        0,
+        9
+      ],
+      "replayed_forces": 12,
+      "replayed_light": [
+        0,
+        0,
+        9
+      ],
+      "energy_reconstruction_error": null,
+      "family_gradient": [
+        -0.006159819624466258,
+        0.006135219294697519
+      ],
+      "line_derivative": -0.012295038919163778,
+      "fd": -0.012295038932081356,
+      "relaxed_family": [
+        0.6666306409559433,
+        0.6666784226729935,
+        0.6666909363710634
+      ],
+      "forces": 12,
+      "light": [
+        0,
+        0,
+        0
+      ],
+      "energy_drop": 0.005617885609173468,
+      "gradient_after": 4.754388185959041e-13
+    }
+  ],
+  "ideal_trinification": [
+    {
+      "x": 0.39,
+      "free_family_single_label": 0.051199040825387954,
+      "derivative": -1.9352550675645197
+    },
+    {
+      "x": 0.4,
+      "free_family_single_label": 0.031223095462303174,
+      "derivative": -2.047422820485609
+    },
+    {
+      "x": 0.41,
+      "free_family_single_label": 0.010497674823079839,
+      "derivative": -2.0855242533445444
+    },
+    {
+      "x": 0.42,
+      "free_family_single_label": -0.010250652931343196,
+      "derivative": -2.0526547653499754
+    }
+  ]
+}

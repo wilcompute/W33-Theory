@@ -1,0 +1,183 @@
+{
+  "unwrapping": [
+    {
+      "B": 1,
+      "pell": [
+        1,
+        0
+      ],
+      "delta": 0.4082482904638631,
+      "n": 0,
+      "amplification": 4.898979485566356,
+      "amplification_over_B2": 4.898979485566356,
+      "max_bound_ratio": 0.24010914232978034,
+      "combination_residual": 0
+    },
+    {
+      "B": 2,
+      "pell": [
+        5,
+        2
+      ],
+      "delta": 0.041241452319315086,
+      "n": 1,
+      "amplification": 339.46428199482244,
+      "amplification_over_B2": 84.86607049870561,
+      "max_bound_ratio": 0.005113853320101732,
+      "combination_residual": 1.4519032428954625e-15
+    },
+    {
+      "B": 5,
+      "pell": [
+        5,
+        2
+      ],
+      "delta": 0.041241452319315086,
+      "n": 1,
+      "amplification": 339.46428199482244,
+      "amplification_over_B2": 13.578571279792898,
+      "max_bound_ratio": 0.012371726596069032,
+      "combination_residual": 4.700987259568766e-15
+    },
+    {
+      "B": 10,
+      "pell": [
+        5,
+        2
+      ],
+      "delta": 0.041241452319315086,
+      "n": 1,
+      "amplification": 339.46428199482244,
+      "amplification_over_B2": 3.3946428199482246,
+      "max_bound_ratio": 0.027713409911609335,
+      "combination_residual": 6.37790386867477e-15
+    },
+    {
+      "B": 25,
+      "pell": [
+        49,
+        20
+      ],
+      "delta": 0.004166232729287803,
+      "n": 2,
+      "amplification": 33123.449640699844,
+      "amplification_over_B2": 52.99751942511975,
+      "max_bound_ratio": 0.0007013461152540029,
+      "combination_residual": 1.570202247097449e-13
+    },
+    {
+      "B": 50,
+      "pell": [
+        49,
+        20
+      ],
+      "delta": 0.004166232729287803,
+      "n": 2,
+      "amplification": 33123.449640699844,
+      "amplification_over_B2": 13.249379856279937,
+      "max_bound_ratio": 0.001300832647468874,
+      "combination_residual": 3.3181754294313094e-13
+    },
+    {
+      "B": 100,
+      "pell": [
+        49,
+        20
+      ],
+      "delta": 0.004166232729287803,
+      "n": 2,
+      "amplification": 33123.449640699844,
+      "amplification_over_B2": 3.3123449640699842,
+      "max_bound_ratio": 0.0028683395871559243,
+      "combination_residual": 5.741108945114173e-13
+    },
+    {
+      "B": 250,
+      "pell": [
+        485,
+        198
+      ],
+      "delta": 0.00042087497356293763,
+      "n": 3,
+      "amplification": 3245619.4494912834,
+      "amplification_over_B2": 51.92991119186053,
+      "max_bound_ratio": 6.966855754902386e-05,
+      "combination_residual": 1.6886964077334306e-11
+    },
+    {
+      "B": 1000,
+      "pell": [
+        485,
+        198
+      ],
+      "delta": 0.00042087497356293763,
+      "n": 3,
+      "amplification": 3245619.4494912834,
+      "amplification_over_B2": 3.2456194494912833,
+      "max_bound_ratio": 0.0002688291666264272,
+      "combination_residual": 5.309657083468184e-11
+    }
+  ],
+  "near_aliases": [
+    {
+      "n": 1,
+      "integer": 5,
+      "B": 15.707963267948966,
+      "generator_difference": 31.41592653589793,
+      "tick1_error": 0,
+      "tick2_error": 0.2584033085332889,
+      "condition": 121.57710640090647,
+      "condition_over_B2": 0.4927334529740114
+    },
+    {
+      "n": 2,
+      "integer": 49,
+      "B": 153.93804002589985,
+      "generator_difference": 307.8760800517997,
+      "tick1_error": 0,
+      "tick2_error": 0.026176464867288078,
+      "condition": 11761.560684863254,
+      "condition_over_B2": 0.4963328821622366
+    },
+    {
+      "n": 3,
+      "integer": 485,
+      "B": 1523.6724369910496,
+      "generator_difference": 3047.344873982099,
+      "tick1_error": 0,
+      "tick2_error": 0.002644434679523654,
+      "condition": 1152361.5605173586,
+      "condition_over_B2": 0.49637001719864066
+    },
+    {
+      "n": 4,
+      "integer": 4801,
+      "B": 15082.786329884597,
+      "generator_difference": 30165.572659769194,
+      "tick1_error": 0,
+      "tick2_error": 0.0002671422287562821,
+      "condition": 112919521.56051563,
+      "condition_over_B2": 0.4963703962093714
+    },
+    {
+      "n": 5,
+      "integer": 47525,
+      "B": 149304.1908618549,
+      "generator_difference": 298608.3817237098,
+      "tick1_error": 0,
+      "tick2_error": 2.6986845455337313e-05,
+      "condition": 11064960601.560514,
+      "condition_over_B2": 0.4963704000772352
+    },
+    {
+      "n": 6,
+      "integer": 470449,
+      "B": 1477959.1222886646,
+      "generator_difference": 2955918.244577329,
+      "tick1_error": 0,
+      "tick2_error": 2.726225010921302e-06,
+      "condition": 1084253219281.5604,
+      "condition_over_B2": 0.49637040011670724
+    }
+  ]
+}
