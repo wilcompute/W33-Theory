@@ -65,7 +65,9 @@ def cycle(L,cut,kappa,t,m):
     H2=diags([np.full(n-1,-t),np.full(n-1,-t),np.full(n-L,-m),np.full(n-L,-m),V],
              [-1,1,-L,L,0],format='csr')
     R=H-H2;R.eliminate_zeros();assert R.nnz==0
-    E,U=eigsh(H,k=2,which='SA',v0=np.ones(n),tol=1e-12);j=np.argsort(E);E,U=E[j],U[:,j]
+    # A symmetric Krylov seed can miss odd excitations on reflection-symmetric
+    # rings; diagonalize the complete modest finite sector instead.
+    E,U=np.linalg.eigh(H.toarray());E=E[:2];U=U[:,:2]
     normH=2*(t+m);delta=kappa*L*cut*cut-normH
     state=ids[(0,0)];ini=np.eye(1,n,state).ravel()
     psi=expm_multiply(-1j*H,ini,start=0.,stop=4.,num=9)
