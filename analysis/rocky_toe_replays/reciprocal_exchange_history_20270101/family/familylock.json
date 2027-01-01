@@ -1,0 +1,718 @@
+{
+  "E8_marks": [
+    4,
+    6,
+    5,
+    4,
+    3,
+    2,
+    2,
+    3
+  ],
+  "full_E8_alcove": [
+    {
+      "order": 3,
+      "classes": 5,
+      "best_labels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "best_energy": -11.3678005749051,
+      "best_centralizer": 80,
+      "best_gap": 9.29394506461835,
+      "certified_gap_lower": 9.293944478683363
+    },
+    {
+      "order": 5,
+      "classes": 15,
+      "best_labels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "best_energy": -11.147405639567102,
+      "best_centralizer": 64,
+      "best_gap": 0.8610823085448587,
+      "certified_gap_lower": 0.8610817491051806
+    },
+    {
+      "order": 15,
+      "classes": 670,
+      "best_labels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "best_energy": -11.367800574905097,
+      "best_centralizer": 80,
+      "best_gap": 0.07465772732980369,
+      "certified_gap_lower": 0.07465718460067787,
+      "candidate_histogram": [
+        36,
+        18,
+        0,
+        1,
+        18,
+        45,
+        20,
+        0,
+        0,
+        20,
+        45,
+        18,
+        1,
+        0,
+        18
+      ],
+      "candidate_labels": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "candidate_energy": -11.263939499153171,
+      "candidate_rank": 4,
+      "candidate_centralizer": 44,
+      "lowest_classes": [
+        {
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "energy": -11.367800574905097,
+          "centralizer": 80
+        },
+        {
+          "labels": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "energy": -11.293142847575293,
+          "centralizer": 50
+        },
+        {
+          "labels": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "energy": -11.266011469009472,
+          "centralizer": 52
+        },
+        {
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "energy": -11.263939499153171,
+          "centralizer": 44
+        },
+        {
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          "energy": -11.147405639567102,
+          "centralizer": 64
+        },
+        {
+          "labels": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "energy": -11.122906125973909,
+          "centralizer": 38
+        },
+        {
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          "energy": -11.087207487450433,
+          "centralizer": 50
+        },
+        {
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            4
+          ],
+          "energy": -11.068788343980525,
+          "centralizer": 44
+        },
+        {
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            2
+          ],
+          "energy": -11.061080606675972,
+          "centralizer": 34
+        },
+        {
+          "labels": [
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "energy": -11.055329983194259,
+          "centralizer": 34
+        }
+      ]
+    }
+  ],
+  "ideal_family_classes": [
+    {
+      "phases": [
+        0,
+        0,
+        0
+      ],
+      "matter_histogram": [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_root_histogram": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ideal_energy": 35.946828844970156,
+      "centralizer": 248,
+      "grade_plus_invariant": 81
+    },
+    {
+      "phases": [
+        0,
+        1,
+        4
+      ],
+      "matter_histogram": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "family_root_histogram": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "ideal_energy": -3.237930637044762,
+      "centralizer": 134,
+      "grade_plus_invariant": 27
+    },
+    {
+      "phases": [
+        0,
+        2,
+        3
+      ],
+      "matter_histogram": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "family_root_histogram": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "ideal_energy": -10.675519895790977,
+      "centralizer": 134,
+      "grade_plus_invariant": 27
+    },
+    {
+      "phases": [
+        1,
+        1,
+        3
+      ],
+      "matter_histogram": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "family_root_histogram": [
+        2,
+        0,
+        2,
+        2,
+        0
+      ],
+      "ideal_energy": -7.65110760785853,
+      "centralizer": 82,
+      "grade_plus_invariant": 0
+    },
+    {
+      "phases": [
+        1,
+        2,
+        2
+      ],
+      "matter_histogram": [
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "family_root_histogram": [
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "ideal_energy": 15.621349104992527,
+      "centralizer": 82,
+      "grade_plus_invariant": 0
+    },
+    {
+      "phases": [
+        2,
+        4,
+        4
+      ],
+      "matter_histogram": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "family_root_histogram": [
+        2,
+        0,
+        2,
+        2,
+        0
+      ],
+      "ideal_energy": -7.651107607858529,
+      "centralizer": 82,
+      "grade_plus_invariant": 0
+    },
+    {
+      "phases": [
+        3,
+        3,
+        4
+      ],
+      "matter_histogram": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "family_root_histogram": [
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "ideal_energy": 15.621349104992525,
+      "centralizer": 82,
+      "grade_plus_invariant": 0
+    }
+  ],
+  "ideal_family_best": {
+    "phases": [
+      0,
+      2,
+      3
+    ],
+    "matter_histogram": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "family_root_histogram": [
+      0,
+      1,
+      2,
+      2,
+      1
+    ],
+    "ideal_energy": -10.675519895790977,
+    "centralizer": 134,
+    "grade_plus_invariant": 27
+  },
+  "ideal_family_runnerup_gap": 3.0244122879324467,
+  "critical_u_over_q": 0.21425109686103502,
+  "separate_holonomies": {
+    "centralizer_8_cartans": 44,
+    "mixed_grade_plus": 9,
+    "centralizer_torsion_only": 134
+  },
+  "joint_order3_order5": {
+    "classes": 56,
+    "best": [
+      {
+        "E6_labels": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_phases": [
+          0,
+          0,
+          0
+        ],
+        "E6_root_histogram": [
+          72,
+          0,
+          0
+        ],
+        "E6_27_histogram": [
+          0,
+          0,
+          27
+        ],
+        "weighted_energy": -176.27771837437328,
+        "weighted_energy_interval": [
+          -176.2777206520179,
+          -176.27771697724938
+        ]
+      },
+      {
+        "E6_labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "family_phases": [
+          0,
+          0,
+          0
+        ],
+        "E6_root_histogram": [
+          72,
+          0,
+          0
+        ],
+        "E6_27_histogram": [
+          0,
+          27,
+          0
+        ],
+        "weighted_energy": -176.27771837437263,
+        "weighted_energy_interval": [
+          -176.2777206520179,
+          -176.27771697724938
+        ]
+      },
+      {
+        "E6_labels": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_phases": [
+          0,
+          0,
+          0
+        ],
+        "E6_root_histogram": [
+          30,
+          21,
+          21
+        ],
+        "E6_27_histogram": [
+          6,
+          6,
+          15
+        ],
+        "weighted_energy": -111.22010292204459,
+        "weighted_energy_interval": [
+          -111.22010525030844,
+          -111.22010157553991
+        ]
+      }
+    ],
+    "target": {
+      "E6_labels": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "family_phases": [
+        0,
+        2,
+        3
+      ],
+      "E6_root_histogram": [
+        18,
+        27,
+        27
+      ],
+      "E6_27_histogram": [
+        9,
+        9,
+        9
+      ],
+      "weighted_energy": -55.609055952003764,
+      "weighted_energy_interval": [
+        -55.60905802223323,
+        -55.609054347464706
+      ]
+    },
+    "target_rank": 17,
+    "target_rank_noncentral": 11
+  },
+  "normal_force_range": [
+    -2.4600329768742317e-05,
+    -4.001788484038048e-06
+  ],
+  "transverse": [
+    {
+      "x": 0.39,
+      "cost": 0.0018,
+      "normal_force": -4.0017884840406505e-06,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.39,
+      "cost": 0.0018,
+      "normal_force": -4.001788484038048e-06,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.39,
+      "cost": 0.0045,
+      "normal_force": -9.99934865325092e-06,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.39,
+      "cost": 0.0045,
+      "normal_force": -9.999348653247885e-06,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.39,
+      "cost": 0.01,
+      "normal_force": -2.2180323878305368e-05,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.39,
+      "cost": 0.01,
+      "normal_force": -2.2180323878302766e-05,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0018,
+      "normal_force": -4.19506127711123e-06,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0018,
+      "normal_force": -4.19506127710776e-06,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0045,
+      "normal_force": -1.0479111012035372e-05,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.4,
+      "cost": 0.0045,
+      "normal_force": -1.0479111012031903e-05,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.4,
+      "cost": 0.01,
+      "normal_force": -2.323313132303155e-05,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.4,
+      "cost": 0.01,
+      "normal_force": -2.323313132302808e-05,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0018,
+      "normal_force": -4.358923616867329e-06,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0018,
+      "normal_force": -4.358923616863859e-06,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0045,
+      "normal_force": -1.0883386884326385e-05,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.41,
+      "cost": 0.0045,
+      "normal_force": -1.0883386884322048e-05,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.41,
+      "cost": 0.01,
+      "normal_force": -2.4107556809460293e-05,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.41,
+      "cost": 0.01,
+      "normal_force": -2.4107556809456823e-05,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0018,
+      "normal_force": -4.462749086572501e-06,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0018,
+      "normal_force": -4.462749086569899e-06,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0045,
+      "normal_force": -1.1130534300541998e-05,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.42,
+      "cost": 0.0045,
+      "normal_force": -1.1130534300539396e-05,
+      "root_coefficient": 5
+    },
+    {
+      "x": 0.42,
+      "cost": 0.01,
+      "normal_force": -2.4600329768742317e-05,
+      "root_coefficient": 0
+    },
+    {
+      "x": 0.42,
+      "cost": 0.01,
+      "normal_force": -2.4600329768738848e-05,
+      "root_coefficient": 5
+    }
+  ]
+}

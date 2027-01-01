@@ -1,0 +1,1550 @@
+{
+  "cases": [
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "S": 1,
+      "R": 8,
+      "Q": 1,
+      "U": 1,
+      "K": 1,
+      "states": 65,
+      "gauss_hops": 64,
+      "plaquette_moves": 61,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            2
+          ],
+          "actual_amp": 0.9845779284101082,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 0.9999999999999998,
+          "actual_recoil": 0.051073373262275235,
+          "harmonic_recoil": 0.12499999999999978,
+          "resistance": 0.7500000000000004,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9845779284101075,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 0.9999999999999998,
+          "actual_recoil": 0.05107337326228012,
+          "harmonic_recoil": 0.12499999999999983,
+          "resistance": 0.7500000000000003,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            3
+          ],
+          "actual_amp": 0.9185004240414048,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 1.0,
+          "actual_recoil": 0.15751419115474996,
+          "harmonic_recoil": 0.125,
+          "resistance": 0.75,
+          "harmonic_photon_mean": 0.06250000000000003
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            2,
+            3
+          ],
+          "actual_amp": 0.9185004240414034,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 1.0000000000000004,
+          "actual_recoil": 0.15751419115475174,
+          "harmonic_recoil": 0.12499999999999989,
+          "resistance": 0.7500000000000002,
+          "harmonic_photon_mean": 0.06250000000000003
+        }
+      ],
+      "max_recoil_error": 0.07392662673772454,
+      "max_hopping_error": 0.0507328104349406,
+      "max_cutoff_probability": 2.220446049250313e-16,
+      "charge_ground_coulomb_error": 0.17244489355765136,
+      "two_path_overlap": 0.4179990381937358,
+      "two_path_theory": 0.6065306597126333,
+      "isolated_field_band_gap": 0.9846784447532291,
+      "full_evolutions": [
+        {
+          "h": 0.025,
+          "projected_error": 0.00018004899866386204,
+          "feshbach_bound": 0.002825885512218337,
+          "max_excited_leakage": 0.00014417094948093734,
+          "moved_prob": 0.004556309397846459,
+          "gauss_expectation_residual": 8.673617379884035e-19,
+          "energy_conservation_residual": 4.107825191113079e-14
+        },
+        {
+          "h": 0.1,
+          "projected_error": 0.0028893878167144393,
+          "feshbach_bound": 0.068413673120586,
+          "max_excited_leakage": 0.0023283862268419497,
+          "moved_prob": 0.07080223454478152,
+          "gauss_expectation_residual": 1.3877787807814457e-17,
+          "energy_conservation_residual": 1.4432899320127035e-15
+        },
+        {
+          "h": 0.25,
+          "projected_error": 0.018377232492657436,
+          "feshbach_bound": null,
+          "max_excited_leakage": 0.015379019515967984,
+          "moved_prob": 0.37616450298041204,
+          "gauss_expectation_residual": 2.7755575615628914e-17,
+          "energy_conservation_residual": 3.241851231905457e-14
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "S": 4,
+      "R": 16,
+      "Q": 2,
+      "U": 1,
+      "K": 1,
+      "states": 126,
+      "gauss_hops": 124,
+      "plaquette_moves": 122,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            2
+          ],
+          "actual_amp": 0.967083578499605,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 0.9999999999999997,
+          "actual_recoil": 0.12499728976483504,
+          "harmonic_recoil": 0.12499999999999978,
+          "resistance": 0.7500000000000004,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9670835784996048,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 0.9999999999999997,
+          "actual_recoil": 0.12499728976483859,
+          "harmonic_recoil": 0.12499999999999983,
+          "resistance": 0.7500000000000003,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            3
+          ],
+          "actual_amp": 0.9670835784996052,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 0.9999999999999991,
+          "actual_recoil": 0.12500271023515386,
+          "harmonic_recoil": 0.125,
+          "resistance": 0.75,
+          "harmonic_photon_mean": 0.06250000000000003
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            2,
+            3
+          ],
+          "actual_amp": 0.9670835784996054,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 0.9999999999999994,
+          "actual_recoil": 0.1250027102351534,
+          "harmonic_recoil": 0.12499999999999989,
+          "resistance": 0.7500000000000002,
+          "harmonic_photon_mean": 0.06250000000000003
+        }
+      ],
+      "max_recoil_error": 2.7102351647378953e-06,
+      "max_hopping_error": 0.0021496559767393286,
+      "max_cutoff_probability": 8.881784197001252e-16,
+      "charge_ground_coulomb_error": 2.7102351610741593e-06,
+      "two_path_overlap": 0.5873943030846934,
+      "two_path_theory": 0.6065306597126333,
+      "isolated_field_band_gap": 1.740426550522652,
+      "full_evolutions": [
+        {
+          "h": 0.025,
+          "projected_error": 9.164077264700587e-05,
+          "feshbach_bound": 0.0015239938656220128,
+          "max_excited_leakage": 5.484208427075643e-05,
+          "moved_prob": 0.004490931337773896,
+          "gauss_expectation_residual": 1.734723475976807e-18,
+          "energy_conservation_residual": 4.8183679268731794e-14
+        },
+        {
+          "h": 0.1,
+          "projected_error": 0.0014664247085247606,
+          "feshbach_bound": 0.029841247164496574,
+          "max_excited_leakage": 0.0008777403116453364,
+          "moved_prob": 0.06977804866927673,
+          "gauss_expectation_residual": 1.3877787807814457e-17,
+          "energy_conservation_residual": 4.263256414560601e-14
+        },
+        {
+          "h": 0.25,
+          "projected_error": 0.009171655396176703,
+          "feshbach_bound": 0.337643213663165,
+          "max_excited_leakage": 0.005497120266330757,
+          "moved_prob": 0.3706625834060133,
+          "gauss_expectation_residual": 5.551115123125783e-17,
+          "energy_conservation_residual": 4.296563105299356e-14
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "S": 16,
+      "R": 32,
+      "Q": 4,
+      "U": 1,
+      "K": 1,
+      "states": 248,
+      "gauss_hops": 244,
+      "plaquette_moves": 244,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            2
+          ],
+          "actual_amp": 0.9687479983278082,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 1.0000000000000007,
+          "actual_recoil": 0.12500000000000266,
+          "harmonic_recoil": 0.12499999999999978,
+          "resistance": 0.7500000000000004,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9687479983278084,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 1.0000000000000009,
+          "actual_recoil": 0.124999999999994,
+          "harmonic_recoil": 0.12499999999999983,
+          "resistance": 0.7500000000000003,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            3
+          ],
+          "actual_amp": 0.9687479983278087,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 1.0000000000000007,
+          "actual_recoil": 0.12500000000000933,
+          "harmonic_recoil": 0.125,
+          "resistance": 0.75,
+          "harmonic_photon_mean": 0.06250000000000003
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            2,
+            3
+          ],
+          "actual_amp": 0.9687479983278087,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 0.9999999999999999,
+          "actual_recoil": 0.12500000000001,
+          "harmonic_recoil": 0.12499999999999989,
+          "resistance": 0.7500000000000002,
+          "harmonic_photon_mean": 0.06250000000000003
+        }
+      ],
+      "max_recoil_error": 1.0103029524088925e-14,
+      "max_hopping_error": 0.0004852361485359058,
+      "max_cutoff_probability": 1.1102230246251565e-16,
+      "charge_ground_coulomb_error": 2.3092638912203256e-14,
+      "two_path_overlap": 0.6020881066399748,
+      "two_path_theory": 0.6065306597126333,
+      "isolated_field_band_gap": 1.9682404750727465,
+      "full_evolutions": [
+        {
+          "h": 0.025,
+          "projected_error": 8.232931660967502e-05,
+          "feshbach_bound": 0.0013381574981147192,
+          "max_excited_leakage": 4.633091547334711e-05,
+          "moved_prob": 0.004495915699443742,
+          "gauss_expectation_residual": 3.469446951953614e-18,
+          "energy_conservation_residual": 8.182343691487404e-14
+        },
+        {
+          "h": 0.1,
+          "projected_error": 0.0013173410295093113,
+          "feshbach_bound": 0.025506292329398345,
+          "max_excited_leakage": 0.0007413862429568319,
+          "moved_prob": 0.06985153141197409,
+          "gauss_expectation_residual": 2.7755575615628914e-17,
+          "energy_conservation_residual": 9.248157795127554e-14
+        },
+        {
+          "h": 0.25,
+          "projected_error": 0.00823621857400747,
+          "feshbach_bound": 0.2582003194828401,
+          "max_excited_leakage": 0.0046380953777069855,
+          "moved_prob": 0.37095661722563744,
+          "gauss_expectation_residual": 1.1102230246251565e-16,
+          "energy_conservation_residual": 9.181544413650045e-14
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "S": 64,
+      "R": 64,
+      "Q": 8,
+      "U": 1,
+      "K": 1,
+      "states": 492,
+      "gauss_hops": 484,
+      "plaquette_moves": 488,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            2
+          ],
+          "actual_amp": 0.9691146612122463,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 0.9999999999999976,
+          "actual_recoil": 0.12499999999998779,
+          "harmonic_recoil": 0.12499999999999978,
+          "resistance": 0.7500000000000004,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9691146612122465,
+          "harmonic_amp": 0.9692332344763441,
+          "norm": 0.9999999999999976,
+          "actual_recoil": 0.1249999999999829,
+          "harmonic_recoil": 0.12499999999999983,
+          "resistance": 0.7500000000000003,
+          "harmonic_photon_mean": 0.0625
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            3
+          ],
+          "actual_amp": 0.9691146612122462,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 1.0000000000000024,
+          "actual_recoil": 0.12499999999998357,
+          "harmonic_recoil": 0.125,
+          "resistance": 0.75,
+          "harmonic_photon_mean": 0.06250000000000003
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            2,
+            3
+          ],
+          "actual_amp": 0.9691146612122454,
+          "harmonic_amp": 0.969233234476344,
+          "norm": 1.0000000000000004,
+          "actual_recoil": 0.1249999999999849,
+          "harmonic_recoil": 0.12499999999999989,
+          "resistance": 0.7500000000000002,
+          "harmonic_photon_mean": 0.06250000000000003
+        }
+      ],
+      "max_recoil_error": 1.6930901125533637e-14,
+      "max_hopping_error": 0.00011857326409858704,
+      "max_cutoff_probability": 2.4424906541753444e-15,
+      "charge_ground_coulomb_error": 4.746203430272544e-14,
+      "two_path_overlap": 0.605438713385942,
+      "two_path_theory": 0.6065306597126333,
+      "isolated_field_band_gap": 3.4764309312419686,
+      "full_evolutions": [
+        {
+          "h": 0.025,
+          "projected_error": 8.03516967984308e-05,
+          "feshbach_bound": 0.0007404268148557725,
+          "max_excited_leakage": 4.459873099105227e-05,
+          "moved_prob": 0.004497186039970957,
+          "gauss_expectation_residual": 6.938893903907228e-18,
+          "energy_conservation_residual": 1.0436096431476471e-13
+        },
+        {
+          "h": 0.1,
+          "projected_error": 0.0012856839252046726,
+          "feshbach_bound": 0.013002079648136886,
+          "max_excited_leakage": 0.0007136465429335992,
+          "moved_prob": 0.06987041534186322,
+          "gauss_expectation_residual": 5.551115123125783e-17,
+          "energy_conservation_residual": 1.2922996006636822e-13
+        },
+        {
+          "h": 0.25,
+          "projected_error": 0.008037803534612253,
+          "feshbach_bound": 0.1009517353567463,
+          "max_excited_leakage": 0.004463739885412377,
+          "moved_prob": 0.3710360914095735,
+          "gauss_expectation_residual": 4.440892098500626e-16,
+          "energy_conservation_residual": 9.681144774731365e-14
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "S": 4,
+      "R": 16,
+      "Q": 2,
+      "U": 1,
+      "K": 1,
+      "states": 4665,
+      "gauss_hops": 5350,
+      "plaquette_moves": 8948,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            3
+          ],
+          "actual_amp": 0.96298604121833,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.0000000000000047,
+          "actual_recoil": 0.13333127408299816,
+          "harmonic_recoil": 0.1333333333333332,
+          "resistance": 0.7333333333333336,
+          "harmonic_photon_mean": 0.07047320220746667
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9629860412183301,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.0000000000000049,
+          "actual_recoil": 0.13333127408299417,
+          "harmonic_recoil": 0.13333333333333308,
+          "resistance": 0.7333333333333338,
+          "harmonic_photon_mean": 0.07047320220746663
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            4
+          ],
+          "actual_amp": 0.9532572170030622,
+          "harmonic_amp": 0.9562638985171494,
+          "norm": 0.9999999999999979,
+          "actual_recoil": 0.19999886554259216,
+          "harmonic_recoil": 0.19999999999999984,
+          "resistance": 0.6000000000000003,
+          "harmonic_photon_mean": 0.08944271909999162
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            1,
+            2
+          ],
+          "actual_amp": 0.9629845929064085,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.999999999999998,
+          "actual_recoil": 0.13333478265560217,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.0704732022074667
+        },
+        {
+          "edge": 4,
+          "vertices": [
+            2,
+            5
+          ],
+          "actual_amp": 0.9629874808677308,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.9999999999999998,
+          "actual_recoil": 0.1333315411177738,
+          "harmonic_recoil": 0.13333333333333341,
+          "resistance": 0.7333333333333332,
+          "harmonic_photon_mean": 0.0704732022074667
+        },
+        {
+          "edge": 5,
+          "vertices": [
+            3,
+            4
+          ],
+          "actual_amp": 0.9629865903994248,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.9999999999999992,
+          "actual_recoil": 0.13333426436499707,
+          "harmonic_recoil": 0.13333333333333297,
+          "resistance": 0.7333333333333341,
+          "harmonic_photon_mean": 0.07047320220746671
+        },
+        {
+          "edge": 6,
+          "vertices": [
+            4,
+            5
+          ],
+          "actual_amp": 0.9629845975477945,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.9999999999999993,
+          "actual_recoil": 0.13333643903034442,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.0704732022074667
+        }
+      ],
+      "max_recoil_error": 3.1056970111187354e-06,
+      "max_hopping_error": 0.0030066815140872283,
+      "max_cutoff_probability": 2.1094237467877974e-15,
+      "charge_ground_coulomb_error": 2.675417180464379e-06,
+      "two_path_overlap": 0.5900232835799448,
+      "two_path_theory": 0.6089525991962308,
+      "isolated_field_band_gap": 0.9168397478060393,
+      "full_evolutions": [
+        {
+          "h": 0.025,
+          "projected_error": 0.00010816825701631672,
+          "feshbach_bound": 0.007335300518906802,
+          "max_excited_leakage": 6.900038381152385e-05,
+          "moved_prob": 0.00448206529474926,
+          "gauss_expectation_residual": 1.2193081627373016e-16,
+          "energy_conservation_residual": 2.886579864025407e-13
+        },
+        {
+          "h": 0.1,
+          "projected_error": 0.0017038904552086898,
+          "feshbach_bound": 0.28405526965352723,
+          "max_excited_leakage": 0.0010833027514639548,
+          "moved_prob": 0.06956514228321187,
+          "gauss_expectation_residual": 9.584347204771859e-17,
+          "energy_conservation_residual": 2.8266278206956486e-13
+        },
+        {
+          "h": 0.25,
+          "projected_error": 0.010609017388933939,
+          "feshbach_bound": null,
+          "max_excited_leakage": 0.006630190515043322,
+          "moved_prob": 0.3677933439874186,
+          "gauss_expectation_residual": 1.1102230246251565e-16,
+          "energy_conservation_residual": 3.055333763768431e-13
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "S": 16,
+      "R": 32,
+      "Q": 4,
+      "U": 1,
+      "K": 1,
+      "states": 18080,
+      "gauss_hops": 20729,
+      "plaquette_moves": 35408,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            3
+          ],
+          "actual_amp": 0.9648365799101533,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.9999999999999998,
+          "actual_recoil": 0.13333333333333774,
+          "harmonic_recoil": 0.1333333333333332,
+          "resistance": 0.7333333333333336,
+          "harmonic_photon_mean": 0.07047320220746667
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9648365799101527,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.9999999999999999,
+          "actual_recoil": 0.1333333333333666,
+          "harmonic_recoil": 0.13333333333333308,
+          "resistance": 0.7333333333333338,
+          "harmonic_photon_mean": 0.07047320220746663
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            4
+          ],
+          "actual_amp": 0.9555838532678681,
+          "harmonic_amp": 0.9562638985171494,
+          "norm": 1.0000000000000018,
+          "actual_recoil": 0.20000000000001794,
+          "harmonic_recoil": 0.19999999999999984,
+          "resistance": 0.6000000000000003,
+          "harmonic_photon_mean": 0.08944271909999162
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            1,
+            2
+          ],
+          "actual_amp": 0.9648365799101524,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.0000000000000018,
+          "actual_recoil": 0.13333333333335817,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.0704732022074667
+        },
+        {
+          "edge": 4,
+          "vertices": [
+            2,
+            5
+          ],
+          "actual_amp": 0.9648365799101524,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.9999999999999989,
+          "actual_recoil": 0.13333333333334174,
+          "harmonic_recoil": 0.13333333333333341,
+          "resistance": 0.7333333333333332,
+          "harmonic_photon_mean": 0.0704732022074667
+        },
+        {
+          "edge": 5,
+          "vertices": [
+            3,
+            4
+          ],
+          "actual_amp": 0.9648365799101541,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.0000000000000036,
+          "actual_recoil": 0.13333333333335062,
+          "harmonic_recoil": 0.13333333333333297,
+          "resistance": 0.7333333333333341,
+          "harmonic_photon_mean": 0.07047320220746671
+        },
+        {
+          "edge": 6,
+          "vertices": [
+            4,
+            5
+          ],
+          "actual_amp": 0.9648365799101537,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.000000000000001,
+          "actual_recoil": 0.13333333333334085,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.0704732022074667
+        }
+      ],
+      "max_recoil_error": 3.352873534367973e-14,
+      "max_hopping_error": 0.0006800452492813358,
+      "max_cutoff_probability": 1.1102230246251565e-15,
+      "charge_ground_coulomb_error": 5.5067062021407764e-14,
+      "two_path_overlap": 0.6045558019116055,
+      "two_path_theory": 0.6089525991962308,
+      "isolated_field_band_gap": 1.0047783521902556,
+      "full_evolutions": [
+        {
+          "h": 0.025,
+          "projected_error": 9.721847317489818e-05,
+          "feshbach_bound": 0.006580653318590356,
+          "max_excited_leakage": 5.824014628419416e-05,
+          "moved_prob": 0.004486447678985317,
+          "gauss_expectation_residual": 6.122269439459357e-17,
+          "energy_conservation_residual": 2.5757174171303632e-14
+        },
+        {
+          "h": 0.1,
+          "projected_error": 0.001531901113681844,
+          "feshbach_bound": 0.2223439062711977,
+          "max_excited_leakage": 0.0009148015142184107,
+          "moved_prob": 0.06962897959790504,
+          "gauss_expectation_residual": 4.202367620553815e-16,
+          "energy_conservation_residual": 5.306866057708248e-14
+        },
+        {
+          "h": 0.25,
+          "projected_error": 0.009552215033783007,
+          "feshbach_bound": null,
+          "max_excited_leakage": 0.005607248152217692,
+          "moved_prob": 0.3680296541242496,
+          "gauss_expectation_residual": 4.440892098500626e-16,
+          "energy_conservation_residual": 4.463096558993129e-14
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "S": 64,
+      "R": 64,
+      "Q": 8,
+      "U": 1,
+      "K": 1,
+      "states": 71178,
+      "gauss_hops": 81595,
+      "plaquette_moves": 140864,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            3
+          ],
+          "actual_amp": 0.9652448937778839,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.000000000000004,
+          "actual_recoil": 0.13333333333329955,
+          "harmonic_recoil": 0.1333333333333332,
+          "resistance": 0.7333333333333336,
+          "harmonic_photon_mean": 0.07047320220746667
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9652448937778852,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.000000000000004,
+          "actual_recoil": 0.13333333333328223,
+          "harmonic_recoil": 0.13333333333333308,
+          "resistance": 0.7333333333333338,
+          "harmonic_photon_mean": 0.07047320220746663
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            4
+          ],
+          "actual_amp": 0.9560976647534289,
+          "harmonic_amp": 0.9562638985171494,
+          "norm": 1.0,
+          "actual_recoil": 0.19999999999996287,
+          "harmonic_recoil": 0.19999999999999984,
+          "resistance": 0.6000000000000003,
+          "harmonic_photon_mean": 0.08944271909999162
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            1,
+            2
+          ],
+          "actual_amp": 0.9652448937778824,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.0,
+          "actual_recoil": 0.13333333333328312,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.0704732022074667
+        },
+        {
+          "edge": 4,
+          "vertices": [
+            2,
+            5
+          ],
+          "actual_amp": 0.9652448937778824,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.0000000000000018,
+          "actual_recoil": 0.13333333333335595,
+          "harmonic_recoil": 0.13333333333333341,
+          "resistance": 0.7333333333333332,
+          "harmonic_photon_mean": 0.0704732022074667
+        },
+        {
+          "edge": 5,
+          "vertices": [
+            3,
+            4
+          ],
+          "actual_amp": 0.965244893777882,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 0.9999999999999982,
+          "actual_recoil": 0.133333333333296,
+          "harmonic_recoil": 0.13333333333333297,
+          "resistance": 0.7333333333333341,
+          "harmonic_photon_mean": 0.07047320220746671
+        },
+        {
+          "edge": 6,
+          "vertices": [
+            4,
+            5
+          ],
+          "actual_amp": 0.9652448937778815,
+          "harmonic_amp": 0.965376979975513,
+          "norm": 1.0000000000000013,
+          "actual_recoil": 0.1333333333333533,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.0704732022074667
+        }
+      ],
+      "max_recoil_error": 5.084821452783217e-14,
+      "max_hopping_error": 0.00016623376372049137,
+      "max_cutoff_probability": 1.7763568394002505e-15,
+      "charge_ground_coulomb_error": 1.254552017826427e-13,
+      "two_path_overlap": 0.607871792532543,
+      "two_path_theory": 0.6089525991962308
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "S": 16,
+      "R": 32,
+      "Q": 4,
+      "U": 1,
+      "K": 4,
+      "states": 18080,
+      "gauss_hops": 20729,
+      "plaquette_moves": 35408,
+      "g": 1.0,
+      "c": 2.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            3
+          ],
+          "actual_amp": 0.9824001803238085,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.0000000000000009,
+          "actual_recoil": 0.13333333333328756,
+          "harmonic_recoil": 0.1333333333333332,
+          "resistance": 0.7333333333333336,
+          "harmonic_photon_mean": 0.035236601103733334
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.982400180323809,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.0000000000000009,
+          "actual_recoil": 0.13333333333331687,
+          "harmonic_recoil": 0.13333333333333308,
+          "resistance": 0.7333333333333338,
+          "harmonic_photon_mean": 0.03523660110373331
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            4
+          ],
+          "actual_amp": 0.9777158276791478,
+          "harmonic_amp": 0.9778874672052759,
+          "norm": 0.999999999999996,
+          "actual_recoil": 0.20000000000084928,
+          "harmonic_recoil": 0.19999999999999984,
+          "resistance": 0.6000000000000003,
+          "harmonic_photon_mean": 0.04472135954999581
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            1,
+            2
+          ],
+          "actual_amp": 0.9824001803238089,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.000000000000002,
+          "actual_recoil": 0.1333333333332858,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.03523660110373335
+        },
+        {
+          "edge": 4,
+          "vertices": [
+            2,
+            5
+          ],
+          "actual_amp": 0.9824001803238087,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.0000000000000009,
+          "actual_recoil": 0.13333333333337194,
+          "harmonic_recoil": 0.13333333333333341,
+          "resistance": 0.7333333333333332,
+          "harmonic_photon_mean": 0.03523660110373335
+        },
+        {
+          "edge": 5,
+          "vertices": [
+            3,
+            4
+          ],
+          "actual_amp": 0.98240018032381,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.0000000000000013,
+          "actual_recoil": 0.13333333333333552,
+          "harmonic_recoil": 0.13333333333333297,
+          "resistance": 0.7333333333333341,
+          "harmonic_photon_mean": 0.035236601103733355
+        },
+        {
+          "edge": 6,
+          "vertices": [
+            4,
+            5
+          ],
+          "actual_amp": 0.9824001803238105,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.0,
+          "actual_recoil": 0.13333333333334885,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.03523660110373335
+        }
+      ],
+      "max_recoil_error": 8.494316361407073e-13,
+      "max_hopping_error": 0.00017163952612808675,
+      "max_cutoff_probability": 3.9968028886505635e-15,
+      "charge_ground_coulomb_error": 1.1179945857975326e-13,
+      "two_path_overlap": 0.7788966599302134,
+      "two_path_theory": 0.7803541498551992
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "S": 16,
+      "R": 36,
+      "Q": 8,
+      "U": 0.25,
+      "K": 16,
+      "states": 21842,
+      "gauss_hops": 24671,
+      "plaquette_moves": 42864,
+      "g": 1.0,
+      "c": 2.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            3
+          ],
+          "actual_amp": 0.9825104075342735,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 0.9999997094835732,
+          "actual_recoil": 0.13331184263774176,
+          "harmonic_recoil": 0.1333333333333332,
+          "resistance": 0.7333333333333336,
+          "harmonic_photon_mean": 0.035236601103733334
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.982510407534273,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 0.9999997094835731,
+          "actual_recoil": 0.13331184263776574,
+          "harmonic_recoil": 0.13333333333333308,
+          "resistance": 0.7333333333333338,
+          "harmonic_photon_mean": 0.03523660110373331
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            1,
+            4
+          ],
+          "actual_amp": 0.9777135232551781,
+          "harmonic_amp": 0.9778874672052759,
+          "norm": 0.9999682492459362,
+          "actual_recoil": 0.20469512371739285,
+          "harmonic_recoil": 0.19999999999999984,
+          "resistance": 0.6000000000000003,
+          "harmonic_photon_mean": 0.04472135954999581
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            1,
+            2
+          ],
+          "actual_amp": 0.9825109477075169,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 0.9999998343479249,
+          "actual_recoil": 0.1332925573788044,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.03523660110373335
+        },
+        {
+          "edge": 4,
+          "vertices": [
+            2,
+            5
+          ],
+          "actual_amp": 0.9825119798573445,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.0000000000000002,
+          "actual_recoil": 0.1332780280487773,
+          "harmonic_recoil": 0.13333333333333341,
+          "resistance": 0.7333333333333332,
+          "harmonic_photon_mean": 0.03523660110373335
+        },
+        {
+          "edge": 5,
+          "vertices": [
+            3,
+            4
+          ],
+          "actual_amp": 0.9825186320834134,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 1.0000000000000027,
+          "actual_recoil": 0.13324445734510526,
+          "harmonic_recoil": 0.13333333333333297,
+          "resistance": 0.7333333333333341,
+          "harmonic_photon_mean": 0.035236601103733355
+        },
+        {
+          "edge": 6,
+          "vertices": [
+            4,
+            5
+          ],
+          "actual_amp": 0.9825177974259345,
+          "harmonic_amp": 0.982535994239149,
+          "norm": 0.9999999106366325,
+          "actual_recoil": 0.133236412777058,
+          "harmonic_recoil": 0.1333333333333333,
+          "resistance": 0.7333333333333334,
+          "harmonic_photon_mean": 0.03523660110373335
+        }
+      ],
+      "max_recoil_error": 0.004695123717393002,
+      "max_hopping_error": 0.00017394395009773245,
+      "max_cutoff_probability": 3.175075406380845e-05,
+      "charge_ground_coulomb_error": 0.00024987936395948207,
+      "two_path_overlap": 0.7799176838863504,
+      "two_path_theory": 0.7803541498551992
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "S": 1,
+      "R": 4,
+      "Q": 1,
+      "U": 1,
+      "K": 1,
+      "states": 106101,
+      "gauss_hops": 151740,
+      "plaquette_moves": 518643,
+      "g": 1.0,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            4
+          ],
+          "actual_amp": 0.9607541364183572,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999787903521,
+          "actual_recoil": 0.12634343634728396,
+          "harmonic_recoil": 0.20833333333333326,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.09652069087198849
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            2
+          ],
+          "actual_amp": 0.9607541364183556,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999787903523,
+          "actual_recoil": 0.12634343634729284,
+          "harmonic_recoil": 0.20833333333333337,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.0965206908719886
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9607541364183598,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999787903523,
+          "actual_recoil": 0.12634343634727419,
+          "harmonic_recoil": 0.20833333333333326,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.09652069087198852
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            1,
+            5
+          ],
+          "actual_amp": 0.9190712768090691,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999934798809,
+          "actual_recoil": 0.2054561120158933,
+          "harmonic_recoil": 0.20833333333333326,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.09652069087198858
+        },
+        {
+          "edge": 4,
+          "vertices": [
+            1,
+            3
+          ],
+          "actual_amp": 0.9190712768090685,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999934798808,
+          "actual_recoil": 0.20545611201588265,
+          "harmonic_recoil": 0.20833333333333337,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.09652069087198857
+        },
+        {
+          "edge": 5,
+          "vertices": [
+            2,
+            6
+          ],
+          "actual_amp": 0.9190712768090719,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999934798817,
+          "actual_recoil": 0.20545611201588088,
+          "harmonic_recoil": 0.20833333333333337,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.09652069087198861
+        },
+        {
+          "edge": 6,
+          "vertices": [
+            2,
+            3
+          ],
+          "actual_amp": 0.9190712768090714,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999934798817,
+          "actual_recoil": 0.20545611201588265,
+          "harmonic_recoil": 0.20833333333333337,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.09652069087198853
+        },
+        {
+          "edge": 7,
+          "vertices": [
+            3,
+            7
+          ],
+          "actual_amp": 0.9079200167542032,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999945348963,
+          "actual_recoil": 0.22862445257266373,
+          "harmonic_recoil": 0.20833333333333326,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.09652069087198852
+        },
+        {
+          "edge": 8,
+          "vertices": [
+            4,
+            6
+          ],
+          "actual_amp": 0.9190712768090705,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999934798817,
+          "actual_recoil": 0.20545611201588,
+          "harmonic_recoil": 0.20833333333333326,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.09652069087198857
+        },
+        {
+          "edge": 9,
+          "vertices": [
+            4,
+            5
+          ],
+          "actual_amp": 0.9190712768090717,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999934798813,
+          "actual_recoil": 0.20545611201589153,
+          "harmonic_recoil": 0.20833333333333326,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.09652069087198857
+        },
+        {
+          "edge": 10,
+          "vertices": [
+            5,
+            7
+          ],
+          "actual_amp": 0.9079200167542009,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999945348932,
+          "actual_recoil": 0.22862445257266106,
+          "harmonic_recoil": 0.2083333333333332,
+          "resistance": 0.5833333333333336,
+          "harmonic_photon_mean": 0.09652069087198858
+        },
+        {
+          "edge": 11,
+          "vertices": [
+            6,
+            7
+          ],
+          "actual_amp": 0.9079200167541988,
+          "harmonic_amp": 0.9528856753449272,
+          "norm": 0.9999999945348949,
+          "actual_recoil": 0.22862445257266373,
+          "harmonic_recoil": 0.20833333333333331,
+          "resistance": 0.5833333333333334,
+          "harmonic_photon_mean": 0.09652069087198857
+        }
+      ],
+      "max_recoil_error": 0.08198989698605907,
+      "max_hopping_error": 0.04496565859072843,
+      "max_cutoff_probability": 2.120964792684532e-08,
+      "charge_ground_coulomb_error": 0.1981254296034728
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "S": 2,
+      "R": 6,
+      "Q": 1,
+      "U": 1,
+      "K": 1,
+      "states": 667771,
+      "gauss_hops": 969462,
+      "plaquette_moves": 3492795,
+      "g": 0.5,
+      "c": 1.0,
+      "edge_results": [
+        {
+          "edge": 0,
+          "vertices": [
+            0,
+            4
+          ],
+          "actual_amp": 0.9727370156510357,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999972223135,
+          "actual_recoil": 0.10406803774842377,
+          "harmonic_recoil": 0.10416666666666663,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.048260345435994244
+        },
+        {
+          "edge": 1,
+          "vertices": [
+            0,
+            2
+          ],
+          "actual_amp": 0.9727370156510342,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999972223128,
+          "actual_recoil": 0.10406803774842377,
+          "harmonic_recoil": 0.10416666666666669,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.0482603454359943
+        },
+        {
+          "edge": 2,
+          "vertices": [
+            0,
+            1
+          ],
+          "actual_amp": 0.9727370156510378,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999972223135,
+          "actual_recoil": 0.104068037748406,
+          "harmonic_recoil": 0.10416666666666663,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.04826034543599426
+        },
+        {
+          "edge": 3,
+          "vertices": [
+            1,
+            5
+          ],
+          "actual_amp": 0.9726962294218298,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.999999999115571,
+          "actual_recoil": 0.10417151090948806,
+          "harmonic_recoil": 0.10416666666666663,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.04826034543599429
+        },
+        {
+          "edge": 4,
+          "vertices": [
+            1,
+            3
+          ],
+          "actual_amp": 0.9726962294218355,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999991155719,
+          "actual_recoil": 0.10417151090949872,
+          "harmonic_recoil": 0.10416666666666669,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.048260345435994285
+        },
+        {
+          "edge": 5,
+          "vertices": [
+            2,
+            6
+          ],
+          "actual_amp": 0.9726962294218344,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999991155708,
+          "actual_recoil": 0.1041715109095076,
+          "harmonic_recoil": 0.10416666666666669,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.048260345435994306
+        },
+        {
+          "edge": 6,
+          "vertices": [
+            2,
+            3
+          ],
+          "actual_amp": 0.9726962294218297,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.999999999115571,
+          "actual_recoil": 0.10417151090950316,
+          "harmonic_recoil": 0.10416666666666669,
+          "resistance": 0.5833333333333333,
+          "harmonic_photon_mean": 0.048260345435994265
+        },
+        {
+          "edge": 7,
+          "vertices": [
+            3,
+            7
+          ],
+          "actual_amp": 0.9726905377167498,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999992980817,
+          "actual_recoil": 0.10418854423292423,
+          "harmonic_recoil": 0.10416666666666663,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.04826034543599426
+        },
+        {
+          "edge": 8,
+          "vertices": [
+            4,
+            6
+          ],
+          "actual_amp": 0.9726962294218366,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999991155696,
+          "actual_recoil": 0.10417151090951116,
+          "harmonic_recoil": 0.10416666666666663,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.048260345435994285
+        },
+        {
+          "edge": 9,
+          "vertices": [
+            4,
+            5
+          ],
+          "actual_amp": 0.9726962294218293,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999991155698,
+          "actual_recoil": 0.10417151090948007,
+          "harmonic_recoil": 0.10416666666666663,
+          "resistance": 0.5833333333333335,
+          "harmonic_photon_mean": 0.048260345435994285
+        },
+        {
+          "edge": 10,
+          "vertices": [
+            5,
+            7
+          ],
+          "actual_amp": 0.9726905377167588,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999992980809,
+          "actual_recoil": 0.10418854423292068,
+          "harmonic_recoil": 0.1041666666666666,
+          "resistance": 0.5833333333333336,
+          "harmonic_photon_mean": 0.04826034543599429
+        },
+        {
+          "edge": 11,
+          "vertices": [
+            6,
+            7
+          ],
+          "actual_amp": 0.9726905377167543,
+          "harmonic_amp": 0.9761586322647191,
+          "norm": 0.9999999992980809,
+          "actual_recoil": 0.10418854423292245,
+          "harmonic_recoil": 0.10416666666666666,
+          "resistance": 0.5833333333333334,
+          "harmonic_photon_mean": 0.048260345435994285
+        }
+      ],
+      "max_recoil_error": 9.86289182606237e-05,
+      "max_hopping_error": 0.003468094547969258,
+      "max_cutoff_probability": 2.7776871913687273e-09,
+      "charge_ground_coulomb_error": 0.00020328467913482973
+    }
+  ],
+  "periodic_radiative_residue": [
+    {
+      "L": 2,
+      "radial_inverse_sqrt_curl_diag": 0.23744460886455282,
+      "vacuum_hopping": 0.9423663699899069,
+      "probability_zero_radiative_quanta": 0.8880543752879541,
+      "analytic_upper": 1.0833333333333333
+    },
+    {
+      "L": 4,
+      "radial_inverse_sqrt_curl_diag": 0.2853848863124114,
+      "vacuum_hopping": 0.931139455741795,
+      "probability_zero_radiative_quanta": 0.8670206860391263,
+      "analytic_upper": 0.7916666666666666
+    },
+    {
+      "L": 8,
+      "radial_inverse_sqrt_curl_diag": 0.2988880192007114,
+      "vacuum_hopping": 0.9280014304163664,
+      "probability_zero_radiative_quanta": 0.8611866548548222,
+      "analytic_upper": 0.6458333333333333
+    },
+    {
+      "L": 16,
+      "radial_inverse_sqrt_curl_diag": 0.3023884304748429,
+      "vacuum_hopping": 0.9271896889794192,
+      "probability_zero_radiative_quanta": 0.8596807193497521,
+      "analytic_upper": 0.5729166666666666
+    },
+    {
+      "L": 32,
+      "radial_inverse_sqrt_curl_diag": 0.3032688143034452,
+      "vacuum_hopping": 0.9269856407332838,
+      "probability_zero_radiative_quanta": 0.8593023781256968,
+      "analytic_upper": 0.5364583333333333
+    },
+    {
+      "L": 64,
+      "radial_inverse_sqrt_curl_diag": 0.303489209863971,
+      "vacuum_hopping": 0.9269345662603979,
+      "probability_zero_radiative_quanta": 0.8592076901283521,
+      "analytic_upper": 0.5182291666666666
+    },
+    {
+      "L": 128,
+      "radial_inverse_sqrt_curl_diag": 0.303544327073575,
+      "vacuum_hopping": 0.9269217938367013,
+      "probability_zero_radiative_quanta": 0.8591840118894482,
+      "analytic_upper": 0.5091145833333333
+    }
+  ],
+  "physical_states": 908648,
+  "forward_gauge_hops": 1275192,
+  "forward_plaquette_moves": 4275845
+}

@@ -1,0 +1,241 @@
+{
+  "forms": [
+    {
+      "name": "Csaszar",
+      "order": 16807,
+      "exponent": 7,
+      "smith": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "refinements": [
+        {
+          "characteristic": null,
+          "denominator": 7,
+          "histogram": [
+            2401,
+            2352,
+            2352,
+            2450,
+            2352,
+            2450,
+            2450
+          ],
+          "gauss_phase": [
+            0.0,
+            -0.9999999999999959
+          ],
+          "exact_squared_sum": "-16807"
+        }
+      ]
+    },
+    {
+      "name": "Szilassi",
+      "order": 50421,
+      "exponent": 21,
+      "smith": [
+        7,
+        7,
+        7,
+        7,
+        21
+      ],
+      "refinements": [
+        {
+          "characteristic": null,
+          "denominator": 21,
+          "histogram": [
+            2401,
+            0,
+            4704,
+            2450,
+            0,
+            4900,
+            2450,
+            0,
+            4704,
+            2352,
+            0,
+            4704,
+            2450,
+            0,
+            4802,
+            2352,
+            0,
+            4900,
+            2352,
+            0,
+            4900
+          ],
+          "gauss_phase": [
+            0.9999999999999883,
+            5.56925552300693e-15
+          ],
+          "exact_squared_sum": "50421"
+        }
+      ]
+    },
+    {
+      "name": "harmonic",
+      "order": 147,
+      "exponent": 21,
+      "smith": [
+        7,
+        21
+      ],
+      "refinements": [
+        {
+          "characteristic": null,
+          "denominator": 21,
+          "histogram": [
+            13,
+            12,
+            0,
+            6,
+            12,
+            0,
+            6,
+            26,
+            0,
+            6,
+            12,
+            0,
+            6,
+            12,
+            0,
+            6,
+            12,
+            0,
+            6,
+            12,
+            0
+          ],
+          "gauss_phase": [
+            2.930228855441621e-16,
+            0.9999999999999996
+          ],
+          "exact_squared_sum": "-147"
+        }
+      ]
+    },
+    {
+      "name": "tetrahedron",
+      "order": 16,
+      "exponent": 4,
+      "smith": [
+        4,
+        4
+      ],
+      "refinements": [
+        {
+          "characteristic": [
+            0,
+            0,
+            1
+          ],
+          "denominator": 8,
+          "histogram": [
+            4,
+            0,
+            6,
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "gauss_phase": [
+            0.9999999999999998,
+            0.0
+          ],
+          "exact_squared_sum": "16"
+        },
+        {
+          "characteristic": [
+            0,
+            1,
+            0
+          ],
+          "denominator": 8,
+          "histogram": [
+            4,
+            0,
+            6,
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "gauss_phase": [
+            0.9999999999999998,
+            0.0
+          ],
+          "exact_squared_sum": "16"
+        },
+        {
+          "characteristic": [
+            1,
+            0,
+            0
+          ],
+          "denominator": 8,
+          "histogram": [
+            4,
+            0,
+            6,
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "gauss_phase": [
+            0.9999999999999999,
+            0.0
+          ],
+          "exact_squared_sum": "16"
+        },
+        {
+          "characteristic": [
+            1,
+            1,
+            1
+          ],
+          "denominator": 8,
+          "histogram": [
+            4,
+            0,
+            6,
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "gauss_phase": [
+            0.9999999999999999,
+            0.0
+          ],
+          "exact_squared_sum": "16"
+        }
+      ]
+    }
+  ],
+  "gluing_index": 352947,
+  "gluing_smith": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    21
+  ],
+  "ambient_pairing_checks": 441,
+  "gluing_generator_quadratic_checks": 21,
+  "gauss_product_exact": "352947",
+  "common_conductor": 21
+}

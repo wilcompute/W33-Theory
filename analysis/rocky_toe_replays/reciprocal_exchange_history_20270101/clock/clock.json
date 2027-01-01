@@ -1,0 +1,2128 @@
+{
+  "covariance": {
+    "tests": 512,
+    "max_residuals": [
+      5.551115123125783e-16,
+      1.887379141862766e-15,
+      9.381384558082573e-15,
+      8.881784197001252e-16
+    ],
+    "max_null_speed_residual": 2.353672812205332e-14
+  },
+  "asymptotic_fisher": 0.10272529932365457,
+  "KL_coefficient": 0.051362649661827284,
+  "asymptotic_power_KL": [
+    {
+      "p": 0,
+      "kl_true_to_implemented": 0.05761344225003229,
+      "kl_implemented_to_true": 0.06221355960682935
+    },
+    {
+      "p": 0.5,
+      "kl_true_to_implemented": 0.013709039289774905,
+      "kl_implemented_to_true": 0.014507534024130984
+    },
+    {
+      "p": 0.75,
+      "kl_true_to_implemented": 0.0033225262134235056,
+      "kl_implemented_to_true": 0.003431624389443636
+    },
+    {
+      "p": 0.99,
+      "kl_true_to_implemented": 5.1436249320574504e-06,
+      "kl_implemented_to_true": 5.1509791459108115e-06
+    },
+    {
+      "p": 1,
+      "kl_true_to_implemented": 4.742321160065876e-18,
+      "kl_implemented_to_true": 5.259030435313739e-18
+    },
+    {
+      "p": 1.01,
+      "kl_true_to_implemented": 5.128893704149999e-06,
+      "kl_implemented_to_true": 5.121516897709297e-06
+    },
+    {
+      "p": 1.25,
+      "kl_true_to_implemented": 0.0030933597230751453,
+      "kl_implemented_to_true": 0.0029753061858894423
+    },
+    {
+      "p": 1.5,
+      "kl_true_to_implemented": 0.011899655267474536,
+      "kl_implemented_to_true": 0.010952014482563652
+    },
+    {
+      "p": 2,
+      "kl_true_to_implemented": 0.04386799444013319,
+      "kl_implemented_to_true": 0.03659056166467635
+    }
+  ],
+  "asymptotic_digit_KL": [
+    {
+      "M": 3,
+      "mean_sq_error": 0.007443033124475631,
+      "scaled_mean_sq_error": 0.06698729812028067,
+      "mean_kl": 0.016457782257145316,
+      "scaled_mean_kl": 0.14812004031430784,
+      "max_error": 0.16666666666666663
+    },
+    {
+      "M": 4,
+      "mean_sq_error": 0.004577347194908517,
+      "scaled_mean_sq_error": 0.07323755511853627,
+      "mean_kl": 0.010330509828742836,
+      "scaled_mean_kl": 0.16528815725988538,
+      "max_error": 0.12499922003090003
+    },
+    {
+      "M": 5,
+      "mean_sq_error": 0.00346242447944029,
+      "scaled_mean_sq_error": 0.08656061198600726,
+      "mean_kl": 0.00815921761204699,
+      "scaled_mean_kl": 0.20398044030117474,
+      "max_error": 0.09999999999999998
+    },
+    {
+      "M": 8,
+      "mean_sq_error": 0.0011944354616529695,
+      "scaled_mean_sq_error": 0.07644386954579005,
+      "mean_kl": 0.0026768686963602774,
+      "scaled_mean_kl": 0.17131959656705775,
+      "max_error": 0.06249972657797709
+    },
+    {
+      "M": 16,
+      "mean_sq_error": 0.00033677096478703164,
+      "scaled_mean_sq_error": 0.0862133669854801,
+      "mean_kl": 0.0007786317820397909,
+      "scaled_mean_kl": 0.19932973620218647,
+      "max_error": 0.0312498632889886
+    },
+    {
+      "M": 32,
+      "mean_sq_error": 7.97596903021585e-05,
+      "scaled_mean_sq_error": 0.0816739228694103,
+      "mean_kl": 0.0001809101258451929,
+      "scaled_mean_kl": 0.18525196886547754,
+      "max_error": 0.0156249316444943
+    },
+    {
+      "M": 64,
+      "mean_sq_error": 2.029444494355365e-05,
+      "scaled_mean_sq_error": 0.08312604648879575,
+      "mean_kl": 4.625471319752417e-05,
+      "scaled_mean_kl": 0.189459305257059,
+      "max_error": 0.00781246582224715
+    },
+    {
+      "M": 128,
+      "mean_sq_error": 5.093021019534036e-06,
+      "scaled_mean_sq_error": 0.08344405638404565,
+      "mean_kl": 1.1622609025067275e-05,
+      "scaled_mean_kl": 0.19042482626670224,
+      "max_error": 0.0039061847041022
+    },
+    {
+      "M": 256,
+      "mean_sq_error": 1.2732049095257104e-06,
+      "scaled_mean_sq_error": 0.08344075695067696,
+      "mean_kl": 2.9054342154448036e-06,
+      "scaled_mean_kl": 0.19041053674339065,
+      "max_error": 0.0019531094409275251
+    },
+    {
+      "M": 512,
+      "mean_sq_error": 3.182508922159164e-07,
+      "scaled_mean_sq_error": 0.08342756188904919,
+      "mean_kl": 7.262029946364908e-07,
+      "scaled_mean_kl": 0.19036975782598825,
+      "max_error": 0.0009765547204638736
+    }
+  ],
+  "likelihood_tree_checks": [
+    {
+      "exponent": 0.25,
+      "depth": 13,
+      "trees": 16,
+      "leaves": 131072,
+      "likelihood_mean": 1.0,
+      "L2": 1.3716964728451746,
+      "L2_cert_upper": 2.070333295959964,
+      "inverse_L2": 1.44662088027758,
+      "inverse_L2_cert_upper": 3.2364585829755725
+    },
+    {
+      "exponent": 0.5,
+      "depth": 13,
+      "trees": 16,
+      "leaves": 131072,
+      "likelihood_mean": 1.0,
+      "L2": 1.14811658744882,
+      "L2_cert_upper": 1.4395839597854487,
+      "inverse_L2": 1.1619754888757379,
+      "inverse_L2_cert_upper": 1.6306814743966438
+    },
+    {
+      "exponent": 0.75,
+      "depth": 13,
+      "trees": 16,
+      "leaves": 131072,
+      "likelihood_mean": 1.0,
+      "L2": 1.0688147695606431,
+      "L2_cert_upper": 1.1979919453038472,
+      "inverse_L2": 1.0714363312375137,
+      "inverse_L2_cert_upper": 1.246555150556831
+    },
+    {
+      "exponent": 1.25,
+      "depth": 13,
+      "trees": 16,
+      "leaves": 131072,
+      "likelihood_mean": 1.0,
+      "L2": 1.0165454633574156,
+      "L2_cert_upper": 1.0494536173148363,
+      "inverse_L2": 1.0169049675653026,
+      "inverse_L2_cert_upper": 1.0548823045637858
+    }
+  ],
+  "cases": [
+    {
+      "mode": "power",
+      "parameter": 0,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 16.0,
+          "mean_sq_error_accum": 0.35478789734082816,
+          "mean_KL_accum": 0.7331964711924633,
+          "mean_log_likelihood": -0.7411929439255706,
+          "sem_log_likelihood": 0.026480997328289287,
+          "log_likelihood_quantiles": [
+            -2.6206512410905294,
+            -0.7659793110672524,
+            1.2671265624413286
+          ],
+          "mean_normalized_log_likelihood": -0.04632455899534816,
+          "mean_log_u0_rate": 0.24905711304943023,
+          "martingale_variance_accum": 1.3205296822666084
+        },
+        {
+          "depth": 64,
+          "budget": 64.0,
+          "mean_sq_error_accum": 1.6903391957118366,
+          "mean_KL_accum": 3.5032972979442865,
+          "mean_log_likelihood": -3.573270716386295,
+          "sem_log_likelihood": 0.05655989430945595,
+          "log_likelihood_quantiles": [
+            -7.794594590022665,
+            -3.5715803080332735,
+            0.6707604857585591
+          ],
+          "mean_normalized_log_likelihood": -0.05583235494353586,
+          "mean_log_u0_rate": 0.25856490899761797,
+          "martingale_variance_accum": 6.234185243121791
+        },
+        {
+          "depth": 256,
+          "budget": 256.0,
+          "mean_sq_error_accum": 7.015947425389245,
+          "mean_KL_accum": 14.549243507856255,
+          "mean_log_likelihood": -14.601145152231595,
+          "sem_log_likelihood": 0.11258311605470751,
+          "log_likelihood_quantiles": [
+            -22.96190731768673,
+            -14.641474464914193,
+            -6.33883715844478
+          ],
+          "mean_normalized_log_likelihood": -0.05703572325090467,
+          "mean_log_u0_rate": 0.25976827730498675,
+          "martingale_variance_accum": 25.923964853505286
+        },
+        {
+          "depth": 1024,
+          "budget": 1024.0,
+          "mean_sq_error_accum": 28.351025884148935,
+          "mean_KL_accum": 58.80038290646427,
+          "mean_log_likelihood": -58.77574795097125,
+          "sem_log_likelihood": 0.23380709365607644,
+          "log_likelihood_quantiles": [
+            -76.12359300498551,
+            -58.783791138651594,
+            -41.60854908355733
+          ],
+          "mean_normalized_log_likelihood": -0.05739819135837036,
+          "mean_log_u0_rate": 0.2601307454124525,
+          "martingale_variance_accum": 104.8834821278355
+        },
+        {
+          "depth": 4096,
+          "budget": 4096.0,
+          "mean_sq_error_accum": 113.65520314292874,
+          "mean_KL_accum": 235.72738034883372,
+          "mean_log_likelihood": -236.27698624854568,
+          "sem_log_likelihood": 0.4634331057620077,
+          "log_likelihood_quantiles": [
+            -269.98001550272636,
+            -236.35358257726534,
+            -200.85278416147477
+          ],
+          "mean_normalized_log_likelihood": -0.05768481109583635,
+          "mean_log_u0_rate": 0.2604173651499184,
+          "martingale_variance_accum": 420.0921988502433
+        }
+      ]
+    },
+    {
+      "mode": "power",
+      "parameter": 0,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 16.0,
+          "mean_sq_error_accum": 0.3288029022908831,
+          "mean_KL_accum": 0.7240471744583639,
+          "mean_log_likelihood": 0.6884404937369841,
+          "sem_log_likelihood": 0.02582220427705066,
+          "log_likelihood_quantiles": [
+            -1.3234919865710677,
+            0.7595258071714288,
+            2.5507068608678463
+          ],
+          "mean_normalized_log_likelihood": 0.04302753085856151,
+          "mean_log_u0_rate": 0.1597050231955206,
+          "martingale_variance_accum": 1.496957391788716
+        },
+        {
+          "depth": 64,
+          "budget": 64.0,
+          "mean_sq_error_accum": 1.6461366107667474,
+          "mean_KL_accum": 3.6715956623163004,
+          "mean_log_likelihood": 3.5994049069637284,
+          "sem_log_likelihood": 0.061086332317131835,
+          "log_likelihood_quantiles": [
+            -0.8604147446839862,
+            3.4955369906324467,
+            8.25530574280384
+          ],
+          "mean_normalized_log_likelihood": 0.056240701671308256,
+          "mean_log_u0_rate": 0.14649185238277385,
+          "martingale_variance_accum": 7.624790223946032
+        },
+        {
+          "depth": 256,
+          "budget": 256.0,
+          "mean_sq_error_accum": 6.9881092768547175,
+          "mean_KL_accum": 15.63762250544724,
+          "mean_log_likelihood": 15.676183990515174,
+          "sem_log_likelihood": 0.13144354954360177,
+          "log_likelihood_quantiles": [
+            5.953508167801789,
+            15.620974174196679,
+            25.68186801937421
+          ],
+          "mean_normalized_log_likelihood": 0.0612350937129499,
+          "mean_log_u0_rate": 0.14149746034113223,
+          "martingale_variance_accum": 32.51135703274495
+        },
+        {
+          "depth": 1024,
+          "budget": 1024.0,
+          "mean_sq_error_accum": 28.344890365982568,
+          "mean_KL_accum": 63.47362885318532,
+          "mean_log_likelihood": 63.90078852221428,
+          "sem_log_likelihood": 0.25620987204139983,
+          "log_likelihood_quantiles": [
+            45.20950547159144,
+            63.79792306137825,
+            82.82974934667324
+          ],
+          "mean_normalized_log_likelihood": 0.06240311379122488,
+          "mean_log_u0_rate": 0.14032944026285724,
+          "martingale_variance_accum": 131.9967268356055
+        },
+        {
+          "depth": 4096,
+          "budget": 4096.0,
+          "mean_sq_error_accum": 113.62084606666689,
+          "mean_KL_accum": 254.45511103289638,
+          "mean_log_likelihood": 254.55476521028075,
+          "sem_log_likelihood": 0.5127306644562816,
+          "log_likelihood_quantiles": [
+            216.52618756537504,
+            254.42202248764593,
+            293.30675210276314
+          ],
+          "mean_normalized_log_likelihood": 0.0621471594751662,
+          "mean_log_u0_rate": 0.14058539457891592,
+          "martingale_variance_accum": 529.1673246185684
+        }
+      ]
+    },
+    {
+      "mode": "power",
+      "parameter": 0.75,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.0,
+          "mean_sq_error_accum": 0.018377377358212574,
+          "mean_KL_accum": 0.042320826934279694,
+          "mean_log_likelihood": -0.038439893851149036,
+          "sem_log_likelihood": 0.0063656977825289895,
+          "log_likelihood_quantiles": [
+            -0.49158331942330175,
+            -0.05112856595884484,
+            0.4421353397203828
+          ],
+          "mean_normalized_log_likelihood": -0.038439893851149036,
+          "mean_log_u0_rate": 0.2472639723919083,
+          "martingale_variance_accum": 0.08247906351670972
+        },
+        {
+          "depth": 64,
+          "budget": 4.0,
+          "mean_sq_error_accum": 0.08628834071183668,
+          "mean_KL_accum": 0.2011618587796347,
+          "mean_log_likelihood": -0.19744795685577154,
+          "sem_log_likelihood": 0.013638623389795438,
+          "log_likelihood_quantiles": [
+            -1.2079475416156848,
+            -0.20382150771048416,
+            0.8095236654720083
+          ],
+          "mean_normalized_log_likelihood": -0.049361989213942886,
+          "mean_log_u0_rate": 0.2569105650423428,
+          "martingale_variance_accum": 0.3902814851133956
+        },
+        {
+          "depth": 256,
+          "budget": 16.0,
+          "mean_sq_error_accum": 0.35911961981122914,
+          "mean_KL_accum": 0.8394350944665374,
+          "mean_log_likelihood": -0.8693195671164247,
+          "sem_log_likelihood": 0.028813754331464183,
+          "log_likelihood_quantiles": [
+            -2.966984586458093,
+            -0.8813813798654808,
+            1.3683957807276217
+          ],
+          "mean_normalized_log_likelihood": -0.05433247294477654,
+          "mean_log_u0_rate": 0.2600382791085507,
+          "martingale_variance_accum": 1.620214153502414
+        },
+        {
+          "depth": 1024,
+          "budget": 64.0,
+          "mean_sq_error_accum": 1.4492070866892914,
+          "mean_KL_accum": 3.3892518405125402,
+          "mean_log_likelihood": -3.3458535889626773,
+          "sem_log_likelihood": 0.055822109370670545,
+          "log_likelihood_quantiles": [
+            -7.441895865493448,
+            -3.2718371415224423,
+            0.7273633940205577
+          ],
+          "mean_normalized_log_likelihood": -0.05227896232754183,
+          "mean_log_u0_rate": 0.2599499819944623,
+          "martingale_variance_accum": 6.5576440052442075
+        },
+        {
+          "depth": 4096,
+          "budget": 256.0,
+          "mean_sq_error_accum": 5.810242800494172,
+          "mean_KL_accum": 13.590067814893336,
+          "mean_log_likelihood": -13.389697495587015,
+          "sem_log_likelihood": 0.11501730978975705,
+          "log_likelihood_quantiles": [
+            -21.932083265324728,
+            -13.436414327863872,
+            -5.025026850946167
+          ],
+          "mean_normalized_log_likelihood": -0.05230350584213678,
+          "mean_log_u0_rate": 0.2600673294553905,
+          "martingale_variance_accum": 26.289378702418293
+        }
+      ]
+    },
+    {
+      "mode": "power",
+      "parameter": 0.75,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.0,
+          "mean_sq_error_accum": 0.018297457145557357,
+          "mean_KL_accum": 0.043239365552865144,
+          "mean_log_likelihood": 0.048386935875413394,
+          "sem_log_likelihood": 0.00658485718250458,
+          "log_likelihood_quantiles": [
+            -0.420614974627951,
+            0.03741073952563592,
+            0.556834146658245
+          ],
+          "mean_normalized_log_likelihood": 0.048386935875413394,
+          "mean_log_u0_rate": 0.22524249283846842,
+          "martingale_variance_accum": 0.08915041656262872
+        },
+        {
+          "depth": 64,
+          "budget": 4.0,
+          "mean_sq_error_accum": 0.08613478039006436,
+          "mean_KL_accum": 0.2070338668696366,
+          "mean_log_likelihood": 0.1968069223455965,
+          "sem_log_likelihood": 0.014511949287346218,
+          "log_likelihood_quantiles": [
+            -0.8644319561853463,
+            0.1910108029368307,
+            1.2651866315030116
+          ],
+          "mean_normalized_log_likelihood": 0.04920173058639912,
+          "mean_log_u0_rate": 0.23213203459727033,
+          "martingale_variance_accum": 0.42633392413839394
+        },
+        {
+          "depth": 256,
+          "budget": 16.0,
+          "mean_sq_error_accum": 0.35903555897823414,
+          "mean_KL_accum": 0.866492172209587,
+          "mean_log_likelihood": 0.8985726796599596,
+          "sem_log_likelihood": 0.02898339455978713,
+          "log_likelihood_quantiles": [
+            -1.241074761166186,
+            0.8888041929292405,
+            3.0717411640769128
+          ],
+          "mean_normalized_log_likelihood": 0.05616079247874747,
+          "mean_log_u0_rate": 0.23239202824763974,
+          "martingale_variance_accum": 1.789177523410415
+        },
+        {
+          "depth": 1024,
+          "budget": 64.0,
+          "mean_sq_error_accum": 1.4508969566844314,
+          "mean_KL_accum": 3.5046957441677167,
+          "mean_log_likelihood": 3.5543780811898946,
+          "sem_log_likelihood": 0.05994901140642239,
+          "log_likelihood_quantiles": [
+            -0.9332754310402754,
+            3.53782338209491,
+            7.980236498511543
+          ],
+          "mean_normalized_log_likelihood": 0.055537157518592103,
+          "mean_log_u0_rate": 0.23305126599277917,
+          "martingale_variance_accum": 7.227515332454028
+        },
+        {
+          "depth": 4096,
+          "budget": 256.0,
+          "mean_sq_error_accum": 5.816533489163889,
+          "mean_KL_accum": 14.05276329554275,
+          "mean_log_likelihood": 14.06693459064509,
+          "sem_log_likelihood": 0.12014518948348586,
+          "log_likelihood_quantiles": [
+            5.32171121030071,
+            14.04546109682992,
+            22.944044931250378
+          ],
+          "mean_normalized_log_likelihood": 0.05494896324470738,
+          "mean_log_u0_rate": 0.2333087588904299,
+          "martingale_variance_accum": 28.966113341455607
+        }
+      ]
+    },
+    {
+      "mode": "power",
+      "parameter": 1,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 0.0,
+          "mean_sq_error_accum": 1.9270960347832516e-32,
+          "mean_KL_accum": 6.621050084525667e-17,
+          "mean_log_likelihood": 7.605678239985811e-17,
+          "sem_log_likelihood": 7.539553867250948e-18,
+          "log_likelihood_quantiles": [
+            -4.440892098500627e-16,
+            0.0,
+            6.661338147750938e-16
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.24800141147040664,
+          "martingale_variance_accum": 1.1216568529228601e-31
+        },
+        {
+          "depth": 64,
+          "budget": 0.0,
+          "mean_sq_error_accum": 8.206906591339335e-32,
+          "mean_KL_accum": 2.924407261733933e-16,
+          "mean_log_likelihood": 3.297058806528418e-16,
+          "sem_log_likelihood": 1.5413564814314126e-17,
+          "log_likelihood_quantiles": [
+            -8.881784197001252e-16,
+            3.3306690738754676e-16,
+            1.4432899320127033e-15
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.25678478964228435,
+          "martingale_variance_accum": 4.7863841410059475e-31
+        },
+        {
+          "depth": 256,
+          "budget": 0.0,
+          "mean_sq_error_accum": 3.338419002662987e-31,
+          "mean_KL_accum": 1.1785645144711594e-15,
+          "mean_log_likelihood": 1.3921155894713873e-15,
+          "sem_log_likelihood": 3.1675573869893434e-17,
+          "log_likelihood_quantiles": [
+            -9.992007221626409e-16,
+            1.4432899320127027e-15,
+            3.663735981263016e-15
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.2588824725749702,
+          "martingale_variance_accum": 1.9559696291813138e-30
+        },
+        {
+          "depth": 1024,
+          "budget": 0.0,
+          "mean_sq_error_accum": 1.340621402536534e-30,
+          "mean_KL_accum": 4.783185954401382e-15,
+          "mean_log_likelihood": 5.550627232148163e-15,
+          "sem_log_likelihood": 6.608749529540373e-17,
+          "log_likelihood_quantiles": [
+            6.661338147750927e-16,
+            5.551115123125782e-15,
+            1.0547118733938986e-14
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.2596164233392493,
+          "martingale_variance_accum": 7.846619340754087e-30
+        },
+        {
+          "depth": 4096,
+          "budget": 0.0,
+          "mean_sq_error_accum": 5.366704224272367e-30,
+          "mean_KL_accum": 1.9153674483105667e-14,
+          "mean_log_likelihood": 2.21204348241355e-14,
+          "sem_log_likelihood": 1.2419953409195216e-16,
+          "log_likelihood_quantiles": [
+            1.2917444891513696e-14,
+            2.2093438190040612e-14,
+            3.138045379103003e-14
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.2600756463701906,
+          "martingale_variance_accum": 3.1356804066085153e-29
+        }
+      ]
+    },
+    {
+      "mode": "power",
+      "parameter": 1,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 0.0,
+          "mean_sq_error_accum": 1.9310456958020144e-32,
+          "mean_KL_accum": 7.825036640767917e-17,
+          "mean_log_likelihood": 7.231628490478311e-17,
+          "sem_log_likelihood": 7.564706340119836e-18,
+          "log_likelihood_quantiles": [
+            -4.440892098500627e-16,
+            1.1102230246251547e-16,
+            6.661338147750938e-16
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.24954020981070404,
+          "martingale_variance_accum": 1.0032754807708519e-31
+        },
+        {
+          "depth": 64,
+          "budget": 0.0,
+          "mean_sq_error_accum": 8.188587687376121e-32,
+          "mean_KL_accum": 3.3284692834703174e-16,
+          "mean_log_likelihood": 3.1165391448095815e-16,
+          "sem_log_likelihood": 1.5671468500904185e-17,
+          "log_likelihood_quantiles": [
+            -7.771561172376098e-16,
+            3.3306690738754676e-16,
+            1.4432899320127033e-15
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.2570416362332589,
+          "martingale_variance_accum": 4.304146185735667e-31
+        },
+        {
+          "depth": 256,
+          "budget": 0.0,
+          "mean_sq_error_accum": 3.3372604354308166e-31,
+          "mean_KL_accum": 1.3629205926762782e-15,
+          "mean_log_likelihood": 1.3091741232762462e-15,
+          "sem_log_likelihood": 3.1827368293225953e-17,
+          "log_likelihood_quantiles": [
+            -9.99200722162641e-16,
+            1.3322676295501873e-15,
+            3.5527136788005005e-15
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.25965478174281076,
+          "martingale_variance_accum": 1.7707870827357613e-30
+        },
+        {
+          "depth": 1024,
+          "budget": 0.0,
+          "mean_sq_error_accum": 1.3453109667194785e-30,
+          "mean_KL_accum": 5.5259181509388715e-15,
+          "mean_log_likelihood": 5.486225623102524e-15,
+          "sem_log_likelihood": 6.061523769936122e-17,
+          "log_likelihood_quantiles": [
+            1.1102230246251554e-15,
+            5.440092820663266e-15,
+            1.0103029524088923e-14
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.26002700585362865,
+          "martingale_variance_accum": 7.122645664627289e-30
+        },
+        {
+          "depth": 4096,
+          "budget": 0.0,
+          "mean_sq_error_accum": 5.379890449702151e-30,
+          "mean_KL_accum": 2.2038850272521522e-14,
+          "mean_log_likelihood": 2.2165646054728147e-14,
+          "sem_log_likelihood": 1.2352585370407596e-16,
+          "log_likelihood_quantiles": [
+            1.298960938811433e-14,
+            2.214894934127187e-14,
+            3.130828929442941e-14
+          ],
+          "mean_normalized_log_likelihood": 0.0,
+          "mean_log_u0_rate": 0.2602427241502493,
+          "martingale_variance_accum": 2.8477833083016803e-29
+        }
+      ]
+    },
+    {
+      "mode": "power",
+      "parameter": 1.25,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.0,
+          "mean_sq_error_accum": 0.015289741959069108,
+          "mean_KL_accum": 0.039557330329592764,
+          "mean_log_likelihood": -0.02079495631814628,
+          "sem_log_likelihood": 0.006230723341705048,
+          "log_likelihood_quantiles": [
+            -0.4962367206009744,
+            -0.0067710676153952005,
+            0.421892739182307
+          ],
+          "mean_normalized_log_likelihood": -0.02079495631814628,
+          "mean_log_u0_rate": 0.25274609904557677,
+          "martingale_variance_accum": 0.08001245494305712
+        },
+        {
+          "depth": 64,
+          "budget": 4.0,
+          "mean_sq_error_accum": 0.07086695255629817,
+          "mean_KL_accum": 0.1879002536958624,
+          "mean_log_likelihood": -0.17380544659028563,
+          "sem_log_likelihood": 0.013675277617220899,
+          "log_likelihood_quantiles": [
+            -1.2258515618617227,
+            -0.1315987137304527,
+            0.8060816939125195
+          ],
+          "mean_normalized_log_likelihood": -0.04345136164757141,
+          "mean_log_u0_rate": 0.2581253743081918,
+          "martingale_variance_accum": 0.38804670638835403
+        },
+        {
+          "depth": 256,
+          "budget": 16.0,
+          "mean_sq_error_accum": 0.293272777913149,
+          "mean_KL_accum": 0.7810840906163269,
+          "mean_log_likelihood": -0.7681124624993476,
+          "sem_log_likelihood": 0.0281310118883358,
+          "log_likelihood_quantiles": [
+            -2.847690860927757,
+            -0.7435628577804596,
+            1.2426280128125697
+          ],
+          "mean_normalized_log_likelihood": -0.048007028906209226,
+          "mean_log_u0_rate": 0.2597129814596608,
+          "martingale_variance_accum": 1.6200865955590555
+        },
+        {
+          "depth": 1024,
+          "budget": 64.0,
+          "mean_sq_error_accum": 1.1840050866205276,
+          "mean_KL_accum": 3.157540909774698,
+          "mean_log_likelihood": -3.1372819149809446,
+          "sem_log_likelihood": 0.05741266472492877,
+          "log_likelihood_quantiles": [
+            -7.488549425081212,
+            -3.0288573389218048,
+            1.0660540841444583
+          ],
+          "mean_normalized_log_likelihood": -0.04902002992157726,
+          "mean_log_u0_rate": 0.26023072540006986,
+          "martingale_variance_accum": 6.550969944440735
+        },
+        {
+          "depth": 4096,
+          "budget": 256.0,
+          "mean_sq_error_accum": 4.747843396176679,
+          "mean_KL_accum": 12.664712553355109,
+          "mean_log_likelihood": -12.763900190931844,
+          "sem_log_likelihood": 0.112944369993378,
+          "log_likelihood_quantiles": [
+            -21.56174472350486,
+            -12.699547935250436,
+            -4.3845430440587485
+          ],
+          "mean_normalized_log_likelihood": -0.049858985120827516,
+          "mean_log_u0_rate": 0.2602183752667834,
+          "martingale_variance_accum": 26.300608974056026
+        }
+      ]
+    },
+    {
+      "mode": "power",
+      "parameter": 1.25,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.0,
+          "mean_sq_error_accum": 0.015462080421723062,
+          "mean_KL_accum": 0.03871016708809475,
+          "mean_log_likelihood": 0.03550758592495894,
+          "sem_log_likelihood": 0.006120376275802927,
+          "log_likelihood_quantiles": [
+            -0.44849953448914337,
+            0.05576012084447646,
+            0.45732239281781684
+          ],
+          "mean_normalized_log_likelihood": 0.03550758592495894,
+          "mean_log_u0_rate": 0.26763858794016665,
+          "martingale_variance_accum": 0.0750459291840525
+        },
+        {
+          "depth": 64,
+          "budget": 4.0,
+          "mean_sq_error_accum": 0.07093986980417724,
+          "mean_KL_accum": 0.1811258375964577,
+          "mean_log_likelihood": 0.20818737565405182,
+          "sem_log_likelihood": 0.013130566610806799,
+          "log_likelihood_quantiles": [
+            -0.7983917990297279,
+            0.23698839691188875,
+            1.1318918946139156
+          ],
+          "mean_normalized_log_likelihood": 0.052046843913512955,
+          "mean_log_u0_rate": 0.28210654400142327,
+          "martingale_variance_accum": 0.34508362943399695
+        },
+        {
+          "depth": 256,
+          "budget": 16.0,
+          "mean_sq_error_accum": 0.2941886594312896,
+          "mean_KL_accum": 0.7540745547028408,
+          "mean_log_likelihood": 0.7765321623947596,
+          "sem_log_likelihood": 0.02648599682501584,
+          "log_likelihood_quantiles": [
+            -1.1854143750504273,
+            0.8129802944909477,
+            2.646450193194732
+          ],
+          "mean_normalized_log_likelihood": 0.04853326014967248,
+          "mean_log_u0_rate": 0.28410572376497034,
+          "martingale_variance_accum": 1.4429658161282013
+        },
+        {
+          "depth": 1024,
+          "budget": 64.0,
+          "mean_sq_error_accum": 1.1843672664501195,
+          "mean_KL_accum": 3.038426398949058,
+          "mean_log_likelihood": 3.043652951744111,
+          "sem_log_likelihood": 0.05210901074692585,
+          "log_likelihood_quantiles": [
+            -0.7489174896802457,
+            3.0478084389981936,
+            6.953880200165257
+          ],
+          "mean_normalized_log_likelihood": 0.04755707737100173,
+          "mean_log_u0_rate": 0.28440741963697835,
+          "martingale_variance_accum": 5.830222468631273
+        },
+        {
+          "depth": 4096,
+          "budget": 256.0,
+          "mean_sq_error_accum": 4.74700163399493,
+          "mean_KL_accum": 12.18094942050746,
+          "mean_log_likelihood": 12.259155718844777,
+          "sem_log_likelihood": 0.10909740446112731,
+          "log_likelihood_quantiles": [
+            3.881868195712231,
+            12.304875829376568,
+            20.27307541894421
+          ],
+          "mean_normalized_log_likelihood": 0.04788732702673741,
+          "mean_log_u0_rate": 0.2846566723985776,
+          "martingale_variance_accum": 23.38853417413539
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 0.25,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 6.663994608237442,
+          "mean_sq_error_accum": 0.07648149560477904,
+          "mean_KL_accum": 0.2141530125367829,
+          "mean_log_likelihood": -0.19194973259422501,
+          "sem_log_likelihood": 0.014576079307561452,
+          "log_likelihood_quantiles": [
+            -1.3382818896866284,
+            -0.1447537698210059,
+            0.8310790027090224
+          ],
+          "mean_normalized_log_likelihood": -0.02880400478670161,
+          "mean_log_u0_rate": 0.2509194001982255,
+          "martingale_variance_accum": 0.4574083392643482
+        },
+        {
+          "depth": 64,
+          "budget": 14.60206411222372,
+          "mean_sq_error_accum": 0.21317281164283838,
+          "mean_KL_accum": 0.5958670944511122,
+          "mean_log_likelihood": -0.5865613734669277,
+          "sem_log_likelihood": 0.024242438845752765,
+          "log_likelihood_quantiles": [
+            -2.4128259225265043,
+            -0.5715423710471261,
+            1.1797620836359546
+          ],
+          "mean_normalized_log_likelihood": -0.04016975743695741,
+          "mean_log_u0_rate": 0.25731630436933367,
+          "martingale_variance_accum": 1.2708863639495651
+        },
+        {
+          "depth": 256,
+          "budget": 30.57088531867406,
+          "mean_sq_error_accum": 0.5041029345051741,
+          "mean_KL_accum": 1.381370351306772,
+          "mean_log_likelihood": -1.4102949265009117,
+          "sem_log_likelihood": 0.03764413682973611,
+          "log_likelihood_quantiles": [
+            -4.286792195256622,
+            -1.3537760618950792,
+            1.2898207748797383
+          ],
+          "mean_normalized_log_likelihood": -0.04613196221829535,
+          "mean_log_u0_rate": 0.2590692083878783,
+          "martingale_variance_accum": 2.916933565375745
+        },
+        {
+          "depth": 1024,
+          "budget": 62.55526921962469,
+          "mean_sq_error_accum": 1.1094104612820679,
+          "mean_KL_accum": 2.9769376852043083,
+          "mean_log_likelihood": -3.0596185273380785,
+          "sem_log_likelihood": 0.05625936104126172,
+          "log_likelihood_quantiles": [
+            -7.234500649589465,
+            -3.0253217982082115,
+            1.0581734755419951
+          ],
+          "mean_normalized_log_likelihood": -0.04891064438706343,
+          "mean_log_u0_rate": 0.25985081282238637,
+          "martingale_variance_accum": 6.212606425247007
+        },
+        {
+          "depth": 4096,
+          "budget": 126.54745783224482,
+          "mean_sq_error_accum": 2.3516400855868334,
+          "mean_KL_accum": 6.195584714730512,
+          "mean_log_likelihood": -6.311890210331232,
+          "sem_log_likelihood": 0.08031932541783833,
+          "log_likelihood_quantiles": [
+            -12.289587097898885,
+            -6.313073513150392,
+            -0.278323605556325
+          ],
+          "mean_normalized_log_likelihood": -0.04987765316232956,
+          "mean_log_u0_rate": 0.26019075457238294,
+          "martingale_variance_accum": 12.791518559778597
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 0.25,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 6.663994608237442,
+          "mean_sq_error_accum": 0.07761238053151688,
+          "mean_KL_accum": 0.2001621870683066,
+          "mean_log_likelihood": 0.20837997042870382,
+          "sem_log_likelihood": 0.013544150972491552,
+          "log_likelihood_quantiles": [
+            -0.8508534614790474,
+            0.2468029729874761,
+            1.140161614414678
+          ],
+          "mean_normalized_log_likelihood": 0.03126952866545283,
+          "mean_log_u0_rate": 0.2941790414224018,
+          "martingale_variance_accum": 0.3594445515636458
+        },
+        {
+          "depth": 64,
+          "budget": 14.60206411222372,
+          "mean_sq_error_accum": 0.21465797979741633,
+          "mean_KL_accum": 0.5586871708301597,
+          "mean_log_likelihood": 0.588485739009629,
+          "sem_log_likelihood": 0.022242445003049643,
+          "log_likelihood_quantiles": [
+            -1.1804853995434093,
+            0.6208002378017421,
+            2.1527394966161584
+          ],
+          "mean_normalized_log_likelihood": 0.040301544664291276,
+          "mean_log_u0_rate": 0.29808496136030427,
+          "martingale_variance_accum": 1.0238076416883162
+        },
+        {
+          "depth": 256,
+          "budget": 30.57088531867406,
+          "mean_sq_error_accum": 0.5055884753799347,
+          "mean_KL_accum": 1.3091139589035878,
+          "mean_log_likelihood": 1.3585394954524133,
+          "sem_log_likelihood": 0.03365298496740994,
+          "log_likelihood_quantiles": [
+            -1.205230610298084,
+            1.4235732442900493,
+            3.792141824554271
+          ],
+          "mean_normalized_log_likelihood": 0.044438997473931735,
+          "mean_log_u0_rate": 0.29078322402548396,
+          "martingale_variance_accum": 2.452349736769723
+        },
+        {
+          "depth": 1024,
+          "budget": 62.55526921962469,
+          "mean_sq_error_accum": 1.1100492182083515,
+          "mean_KL_accum": 2.851851696761191,
+          "mean_log_likelihood": 2.923273829605334,
+          "sem_log_likelihood": 0.0506448658685459,
+          "log_likelihood_quantiles": [
+            -0.9005876767019969,
+            2.9530619075940763,
+            6.543267991683781
+          ],
+          "mean_normalized_log_likelihood": 0.04673105664915357,
+          "mean_log_u0_rate": 0.2829923600043338,
+          "martingale_variance_accum": 5.439515145392183
+        },
+        {
+          "depth": 4096,
+          "budget": 126.54745783224482,
+          "mean_sq_error_accum": 2.351816560782713,
+          "mean_KL_accum": 5.998850312751556,
+          "mean_log_likelihood": 6.083573610449439,
+          "sem_log_likelihood": 0.07509390055498698,
+          "log_likelihood_quantiles": [
+            0.49190096426144303,
+            6.1201235054792305,
+            11.60499312233437
+          ],
+          "mean_normalized_log_likelihood": 0.04807345571899208,
+          "mean_log_u0_rate": 0.2767361085257012,
+          "martingale_variance_accum": 11.588882607348028
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 0.5,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 3.3807289932289932,
+          "mean_sq_error_accum": 0.03202423558380169,
+          "mean_KL_accum": 0.08341139052715618,
+          "mean_log_likelihood": -0.09066080023803372,
+          "sem_log_likelihood": 0.009209665700481436,
+          "log_likelihood_quantiles": [
+            -0.8104161262300253,
+            -0.07726656235617943,
+            0.5709176333690704
+          ],
+          "mean_normalized_log_likelihood": -0.02681693812772671,
+          "mean_log_u0_rate": 0.24671119798683294,
+          "martingale_variance_accum": 0.17585757187134696
+        },
+        {
+          "depth": 64,
+          "budget": 4.7438909037057675,
+          "mean_sq_error_accum": 0.05807760508472793,
+          "mean_KL_accum": 0.15148060138700067,
+          "mean_log_likelihood": -0.15225788335347873,
+          "sem_log_likelihood": 0.01246472814683216,
+          "log_likelihood_quantiles": [
+            -1.0778517895016158,
+            -0.13971955411233872,
+            0.7568368102963419
+          ],
+          "mean_normalized_log_likelihood": -0.03209557016468064,
+          "mean_log_u0_rate": 0.25751187456298363,
+          "martingale_variance_accum": 0.31510138108825814
+        },
+        {
+          "depth": 256,
+          "budget": 6.124344962817281,
+          "mean_sq_error_accum": 0.08557223912413355,
+          "mean_KL_accum": 0.22162524307022502,
+          "mean_log_likelihood": -0.23068012207815186,
+          "sem_log_likelihood": 0.014824919917320555,
+          "log_likelihood_quantiles": [
+            -1.3669960616004757,
+            -0.21897267848792565,
+            0.8258711425324466
+          ],
+          "mean_normalized_log_likelihood": -0.0376660889415406,
+          "mean_log_u0_rate": 0.2593323603577,
+          "martingale_variance_accum": 0.4575551603673083
+        },
+        {
+          "depth": 1024,
+          "budget": 7.509175672278133,
+          "mean_sq_error_accum": 0.11362318341594345,
+          "mean_KL_accum": 0.2923158355483183,
+          "mean_log_likelihood": -0.29429774952750265,
+          "sem_log_likelihood": 0.0173309645955153,
+          "log_likelihood_quantiles": [
+            -1.6544140121887485,
+            -0.2851659323950607,
+            0.9503165884929383
+          ],
+          "mean_normalized_log_likelihood": -0.03919175184753916,
+          "mean_log_u0_rate": 0.2602971822715713,
+          "martingale_variance_accum": 0.5998011664825112
+        },
+        {
+          "depth": 4096,
+          "budget": 8.89510389696628,
+          "mean_sq_error_accum": 0.14194247849055613,
+          "mean_KL_accum": 0.36324441764196536,
+          "mean_log_likelihood": -0.354591282943011,
+          "sem_log_likelihood": 0.0194254883917981,
+          "log_likelihood_quantiles": [
+            -1.8406890921996797,
+            -0.3253365328980264,
+            1.0817625981285968
+          ],
+          "mean_normalized_log_likelihood": -0.03986364713108592,
+          "mean_log_u0_rate": 0.2604319234960244,
+          "martingale_variance_accum": 0.7420052747062179
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 0.5,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 3.3807289932289932,
+          "mean_sq_error_accum": 0.03290866849384449,
+          "mean_KL_accum": 0.0818261035243367,
+          "mean_log_likelihood": 0.08587162725048489,
+          "sem_log_likelihood": 0.008891027255452188,
+          "log_likelihood_quantiles": [
+            -0.6073202755424598,
+            0.10233006698764405,
+            0.7192782090948376
+          ],
+          "mean_normalized_log_likelihood": 0.02540032857483421,
+          "mean_log_u0_rate": 0.2767465180803045,
+          "martingale_variance_accum": 0.15482595899152968
+        },
+        {
+          "depth": 64,
+          "budget": 4.7438909037057675,
+          "mean_sq_error_accum": 0.05886184098581783,
+          "mean_KL_accum": 0.14781711178281465,
+          "mean_log_likelihood": 0.14707942172109056,
+          "sem_log_likelihood": 0.012076530178867114,
+          "log_likelihood_quantiles": [
+            -0.7994622267315397,
+            0.16846457266771409,
+            1.0224513221545992
+          ],
+          "mean_normalized_log_likelihood": 0.0310039637729015,
+          "mean_log_u0_rate": 0.27598015948616134,
+          "martingale_variance_accum": 0.28405902845707276
+        },
+        {
+          "depth": 256,
+          "budget": 6.124344962817281,
+          "mean_sq_error_accum": 0.08630221872635531,
+          "mean_KL_accum": 0.21685997224404135,
+          "mean_log_likelihood": 0.21514685621419943,
+          "sem_log_likelihood": 0.014720411246753206,
+          "log_likelihood_quantiles": [
+            -0.9351465282850422,
+            0.22747926672590424,
+            1.2832260081166138
+          ],
+          "mean_normalized_log_likelihood": 0.03512977428940074,
+          "mean_log_u0_rate": 0.2704574375072695,
+          "martingale_variance_accum": 0.4201275109112068
+        },
+        {
+          "depth": 1024,
+          "budget": 7.509175672278133,
+          "mean_sq_error_accum": 0.1143591317885993,
+          "mean_KL_accum": 0.28711509362653953,
+          "mean_log_likelihood": 0.27632494399940966,
+          "sem_log_likelihood": 0.016544490142952506,
+          "log_likelihood_quantiles": [
+            -0.9990521612897041,
+            0.2947668000652586,
+            1.4903459068511131
+          ],
+          "mean_normalized_log_likelihood": 0.036798305973787165,
+          "mean_log_u0_rate": 0.2658664952441455,
+          "martingale_variance_accum": 0.5598961348016912
+        },
+        {
+          "depth": 4096,
+          "budget": 8.89510389696628,
+          "mean_sq_error_accum": 0.14268599716087565,
+          "mean_KL_accum": 0.3578292345658105,
+          "mean_log_likelihood": 0.33944935232492035,
+          "sem_log_likelihood": 0.01868058201489961,
+          "log_likelihood_quantiles": [
+            -1.1148285041514834,
+            0.3528423828108461,
+            1.7334318192414124
+          ],
+          "mean_normalized_log_likelihood": 0.038161370148885085,
+          "mean_log_u0_rate": 0.2632399997214171,
+          "martingale_variance_accum": 0.7009275497008894
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 0.75,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 2.1200658477524255,
+          "mean_sq_error_accum": 0.014488983845095482,
+          "mean_KL_accum": 0.03607956727749826,
+          "mean_log_likelihood": -0.04279877584485868,
+          "sem_log_likelihood": 0.005870224568966462,
+          "log_likelihood_quantiles": [
+            -0.48430781372958515,
+            -0.04005197217667101,
+            0.3801570083788141
+          ],
+          "mean_normalized_log_likelihood": -0.020187474785385337,
+          "mean_log_u0_rate": 0.24737749575984483,
+          "martingale_variance_accum": 0.075133801636474
+        },
+        {
+          "depth": 64,
+          "budget": 2.363348096624022,
+          "mean_sq_error_accum": 0.019351852599326855,
+          "mean_KL_accum": 0.04844966982268586,
+          "mean_log_likelihood": -0.055366466320139876,
+          "sem_log_likelihood": 0.006933544278527166,
+          "log_likelihood_quantiles": [
+            -0.5892934523258327,
+            -0.05867791561854263,
+            0.4613342375849772
+          ],
+          "mean_normalized_log_likelihood": -0.023427131364706436,
+          "mean_log_u0_rate": 0.2570535507773556,
+          "martingale_variance_accum": 0.10021840600852042
+        },
+        {
+          "depth": 256,
+          "budget": 2.487497299788966,
+          "mean_sq_error_accum": 0.02188614498834815,
+          "mean_KL_accum": 0.05480808993134622,
+          "mean_log_likelihood": -0.06279942971970537,
+          "sem_log_likelihood": 0.007395658153870535,
+          "log_likelihood_quantiles": [
+            -0.6355400807797714,
+            -0.05459681450862891,
+            0.472968681163068
+          ],
+          "mean_normalized_log_likelihood": -0.025246029302236083,
+          "mean_log_u0_rate": 0.25922864273308305,
+          "martingale_variance_accum": 0.11300747514999705
+        },
+        {
+          "depth": 1024,
+          "budget": 2.549890603749262,
+          "mean_sq_error_accum": 0.023166298461113087,
+          "mean_KL_accum": 0.058003147909967794,
+          "mean_log_likelihood": -0.06508275001169511,
+          "sem_log_likelihood": 0.007634040183174932,
+          "log_likelihood_quantiles": [
+            -0.654861423114339,
+            -0.049092373799859174,
+            0.4791359181745642
+          ],
+          "mean_normalized_log_likelihood": -0.025523742044462578,
+          "mean_log_u0_rate": 0.26003879686830067,
+          "martingale_variance_accum": 0.11939443358479292
+        },
+        {
+          "depth": 4096,
+          "budget": 2.581127255917705,
+          "mean_sq_error_accum": 0.023809822853847484,
+          "mean_KL_accum": 0.059606750718755534,
+          "mean_log_likelihood": -0.0669822497089694,
+          "sem_log_likelihood": 0.007748564577326063,
+          "log_likelihood_quantiles": [
+            -0.6675433156859367,
+            -0.04738689585541709,
+            0.4942981368307055
+          ],
+          "mean_normalized_log_likelihood": -0.02595077385487305,
+          "mean_log_u0_rate": 0.26026814314905966,
+          "martingale_variance_accum": 0.12260484454849835
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 0.75,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 2.1200658477524255,
+          "mean_sq_error_accum": 0.014520799104700078,
+          "mean_KL_accum": 0.03508792616713783,
+          "mean_log_likelihood": 0.035651294702261103,
+          "sem_log_likelihood": 0.00586459646808231,
+          "log_likelihood_quantiles": [
+            -0.41684086507014123,
+            0.041239016616296004,
+            0.4567269409207113
+          ],
+          "mean_normalized_log_likelihood": 0.016816126131203236,
+          "mean_log_u0_rate": 0.2664122463551809,
+          "martingale_variance_accum": 0.06759451276658598
+        },
+        {
+          "depth": 64,
+          "budget": 2.363348096624022,
+          "mean_sq_error_accum": 0.019375380851323797,
+          "mean_KL_accum": 0.04728763677193018,
+          "mean_log_likelihood": 0.04854230797929335,
+          "sem_log_likelihood": 0.006785912219638001,
+          "log_likelihood_quantiles": [
+            -0.4609280217954061,
+            0.05407007955266241,
+            0.5456312799580006
+          ],
+          "mean_normalized_log_likelihood": 0.020539635294789926,
+          "mean_log_u0_rate": 0.2671819159953134,
+          "martingale_variance_accum": 0.0916114269161515
+        },
+        {
+          "depth": 256,
+          "budget": 2.487497299788966,
+          "mean_sq_error_accum": 0.021904676392493237,
+          "mean_KL_accum": 0.053609765154755386,
+          "mean_log_likelihood": 0.050659370498789436,
+          "sem_log_likelihood": 0.007220492339001379,
+          "log_likelihood_quantiles": [
+            -0.488495553332849,
+            0.05715514984065859,
+            0.5719024513368479
+          ],
+          "mean_normalized_log_likelihood": 0.02036559818701603,
+          "mean_log_u0_rate": 0.2629272582292249,
+          "martingale_variance_accum": 0.10422537995249301
+        },
+        {
+          "depth": 1024,
+          "budget": 2.549890603749262,
+          "mean_sq_error_accum": 0.02318615396517276,
+          "mean_KL_accum": 0.056804059127604146,
+          "mean_log_likelihood": 0.05642240921962802,
+          "sem_log_likelihood": 0.007418924291195849,
+          "log_likelihood_quantiles": [
+            -0.5169202559897399,
+            0.0680298110848136,
+            0.5950670040870724
+          ],
+          "mean_normalized_log_likelihood": 0.02212738426372749,
+          "mean_log_u0_rate": 0.2619289534180955,
+          "martingale_variance_accum": 0.11059585511300137
+        },
+        {
+          "depth": 4096,
+          "budget": 2.581127255917705,
+          "mean_sq_error_accum": 0.023829556087854416,
+          "mean_KL_accum": 0.05840653680352548,
+          "mean_log_likelihood": 0.057165676291446074,
+          "sem_log_likelihood": 0.00751652651255152,
+          "log_likelihood_quantiles": [
+            -0.5139694191219715,
+            0.0663148813999088,
+            0.6040036516617884
+          ],
+          "mean_normalized_log_likelihood": 0.02214756213990741,
+          "mean_log_u0_rate": 0.26091560865255414,
+          "martingale_variance_accum": 0.11380147486721114
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 1.25,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.3315461691721289,
+          "mean_sq_error_accum": 0.0036540702944122755,
+          "mean_KL_accum": 0.008605213838578039,
+          "mean_log_likelihood": -0.007546299674555918,
+          "sem_log_likelihood": 0.0028683249429486803,
+          "log_likelihood_quantiles": [
+            -0.22848912835353166,
+            -0.003260306745604164,
+            0.1989254534020551
+          ],
+          "mean_normalized_log_likelihood": -0.0056673210807611195,
+          "mean_log_u0_rate": 0.25011128496537127,
+          "martingale_variance_accum": 0.017508700603702843
+        },
+        {
+          "depth": 64,
+          "budget": 1.3402003333719363,
+          "mean_sq_error_accum": 0.003831162190713884,
+          "mean_KL_accum": 0.009047646390039028,
+          "mean_log_likelihood": -0.008533204001154957,
+          "sem_log_likelihood": 0.002985432692818517,
+          "log_likelihood_quantiles": [
+            -0.234695326719677,
+            -0.007006311457299741,
+            0.202915525996595
+          ],
+          "mean_normalized_log_likelihood": -0.006367110788344206,
+          "mean_log_u0_rate": 0.25716749098761005,
+          "martingale_variance_accum": 0.018400775041560142
+        },
+        {
+          "depth": 256,
+          "budget": 1.341324972895308,
+          "mean_sq_error_accum": 0.003854371382852033,
+          "mean_KL_accum": 0.009105468192569546,
+          "mean_log_likelihood": -0.008317199931624494,
+          "sem_log_likelihood": 0.002999443453915936,
+          "log_likelihood_quantiles": [
+            -0.236040407331255,
+            -0.003915972048007853,
+            0.20259383189628857
+          ],
+          "mean_normalized_log_likelihood": -0.00620073442282332,
+          "mean_log_u0_rate": 0.2599072107750454,
+          "martingale_variance_accum": 0.018516246735488642
+        },
+        {
+          "depth": 1024,
+          "budget": 1.3414669270939323,
+          "mean_sq_error_accum": 0.003857303135482603,
+          "mean_KL_accum": 0.009112768429218392,
+          "mean_log_likelihood": -0.008307721004960078,
+          "sem_log_likelihood": 0.003000063761784481,
+          "log_likelihood_quantiles": [
+            -0.23675503186418742,
+            -0.002473537303658267,
+            0.2029732085034781
+          ],
+          "mean_normalized_log_likelihood": -0.006193012169861982,
+          "mean_log_u0_rate": 0.2603806215385023,
+          "martingale_variance_accum": 0.01853085511624439
+        },
+        {
+          "depth": 4096,
+          "budget": 1.3414847145850244,
+          "mean_sq_error_accum": 0.0038576698786468152,
+          "mean_KL_accum": 0.009113681511508192,
+          "mean_log_likelihood": -0.008307324006502612,
+          "sem_log_likelihood": 0.0030000417601610705,
+          "log_likelihood_quantiles": [
+            -0.23675109587576273,
+            -0.002424478197848046,
+            0.20286630182655369
+          ],
+          "mean_normalized_log_likelihood": -0.006192634113667411,
+          "mean_log_u0_rate": 0.2603367520704804,
+          "martingale_variance_accum": 0.018532681521021513
+        }
+      ]
+    },
+    {
+      "mode": "decay",
+      "parameter": 1.25,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.3315461691721289,
+          "mean_sq_error_accum": 0.00369199798100826,
+          "mean_KL_accum": 0.008559842633461167,
+          "mean_log_likelihood": 0.010544713401421452,
+          "sem_log_likelihood": 0.002889973087482202,
+          "log_likelihood_quantiles": [
+            -0.22051419552575544,
+            0.015964910411422922,
+            0.210139431208096
+          ],
+          "mean_normalized_log_likelihood": 0.007919149666419368,
+          "mean_log_u0_rate": 0.2559062113195343,
+          "martingale_variance_accum": 0.016670274447016506
+        },
+        {
+          "depth": 64,
+          "budget": 1.3402003333719363,
+          "mean_sq_error_accum": 0.0038702379331579397,
+          "mean_KL_accum": 0.009004722582478263,
+          "mean_log_likelihood": 0.011678167208519507,
+          "sem_log_likelihood": 0.0029599752136796114,
+          "log_likelihood_quantiles": [
+            -0.22256642713051303,
+            0.019439364692398237,
+            0.21770250574665356
+          ],
+          "mean_normalized_log_likelihood": 0.008713747428444003,
+          "mean_log_u0_rate": 0.26090824411901925,
+          "martingale_variance_accum": 0.017549551742140984
+        },
+        {
+          "depth": 256,
+          "budget": 1.341324972895308,
+          "mean_sq_error_accum": 0.0038933907387311488,
+          "mean_KL_accum": 0.009062387876657575,
+          "mean_log_likelihood": 0.011671647132243636,
+          "sem_log_likelihood": 0.0029709661349664536,
+          "log_likelihood_quantiles": [
+            -0.22037334540747788,
+            0.020832474106940616,
+            0.21627222906178065
+          ],
+          "mean_normalized_log_likelihood": 0.008701580428380365,
+          "mean_log_u0_rate": 0.26053432641155067,
+          "martingale_variance_accum": 0.017665126515282962
+        },
+        {
+          "depth": 1024,
+          "budget": 1.3414669270939323,
+          "mean_sq_error_accum": 0.003896317277994949,
+          "mean_KL_accum": 0.009069672497546232,
+          "mean_log_likelihood": 0.011876428338285928,
+          "sem_log_likelihood": 0.0029713384582429306,
+          "log_likelihood_quantiles": [
+            -0.21987483836722357,
+            0.02006889375412419,
+            0.21668499158417917
+          ],
+          "mean_normalized_log_likelihood": 0.008853314307207155,
+          "mean_log_u0_rate": 0.2606292749245942,
+          "martingale_variance_accum": 0.017679622842401994
+        },
+        {
+          "depth": 4096,
+          "budget": 1.3414847145850244,
+          "mean_sq_error_accum": 0.003896684262751982,
+          "mean_KL_accum": 0.00907058620970657,
+          "mean_log_likelihood": 0.011908041587095132,
+          "sem_log_likelihood": 0.002970804434879466,
+          "log_likelihood_quantiles": [
+            -0.21984292586631518,
+            0.02017063720463662,
+            0.21664009901780615
+          ],
+          "mean_normalized_log_likelihood": 0.008876762782033467,
+          "mean_log_u0_rate": 0.2605213261302645,
+          "martingale_variance_accum": 0.017681448654475494
+        }
+      ]
+    },
+    {
+      "mode": "quantfixed",
+      "parameter": 8,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 0.25,
+          "mean_sq_error_accum": 0.018252298998309865,
+          "mean_KL_accum": 0.04034941972712096,
+          "mean_log_likelihood": -0.03218516808173853,
+          "sem_log_likelihood": 0.006417191798132876,
+          "log_likelihood_quantiles": [
+            -0.5244679867578245,
+            -0.023780827088560826,
+            0.4344540410434903
+          ],
+          "mean_normalized_log_likelihood": -0.12874067232695413,
+          "mean_log_u0_rate": 0.2484291742008397,
+          "martingale_variance_accum": 0.08113595950343246
+        },
+        {
+          "depth": 64,
+          "budget": 1.0,
+          "mean_sq_error_accum": 0.07570530560550905,
+          "mean_KL_accum": 0.16912290670332109,
+          "mean_log_likelihood": -0.15972448483122265,
+          "sem_log_likelihood": 0.012843662719632758,
+          "log_likelihood_quantiles": [
+            -1.0781806842966464,
+            -0.17544913774406945,
+            0.8120040761213622
+          ],
+          "mean_normalized_log_likelihood": -0.15972448483122265,
+          "mean_log_u0_rate": 0.25777718595938004,
+          "martingale_variance_accum": 0.33890362766457
+        },
+        {
+          "depth": 256,
+          "budget": 4.0,
+          "mean_sq_error_accum": 0.3044143186178309,
+          "mean_KL_accum": 0.6816224831272072,
+          "mean_log_likelihood": -0.6224591542395711,
+          "sem_log_likelihood": 0.025829768199335763,
+          "log_likelihood_quantiles": [
+            -2.5402897753058262,
+            -0.6372324863890411,
+            1.343016521516602
+          ],
+          "mean_normalized_log_likelihood": -0.15561478855989277,
+          "mean_log_u0_rate": 0.2591708958352707,
+          "martingale_variance_accum": 1.3689284012465373
+        },
+        {
+          "depth": 1024,
+          "budget": 16.0,
+          "mean_sq_error_accum": 1.222237007760471,
+          "mean_KL_accum": 2.738921359809109,
+          "mean_log_likelihood": -2.666296945840178,
+          "sem_log_likelihood": 0.052463342787570935,
+          "log_likelihood_quantiles": [
+            -6.539395399089766,
+            -2.6673645230196943,
+            1.2177064129391233
+          ],
+          "mean_normalized_log_likelihood": -0.16664355911501114,
+          "mean_log_u0_rate": 0.25990896967062677,
+          "martingale_variance_accum": 5.499670193404746
+        },
+        {
+          "depth": 4096,
+          "budget": 64.0,
+          "mean_sq_error_accum": 4.88883780593074,
+          "mean_KL_accum": 10.956559713697432,
+          "mean_log_likelihood": -10.894353633149372,
+          "sem_log_likelihood": 0.10228630697758992,
+          "log_likelihood_quantiles": [
+            -18.5500790059161,
+            -10.75992983416526,
+            -3.5963809417342665
+          ],
+          "mean_normalized_log_likelihood": -0.17022427551795893,
+          "mean_log_u0_rate": 0.2601364457033598,
+          "martingale_variance_accum": 21.99809348779533
+        }
+      ]
+    },
+    {
+      "mode": "quantfixed",
+      "parameter": 8,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 0.25,
+          "mean_sq_error_accum": 0.018251279400918887,
+          "mean_KL_accum": 0.04012376855540925,
+          "mean_log_likelihood": 0.039726670214442636,
+          "sem_log_likelihood": 0.006225797629679447,
+          "log_likelihood_quantiles": [
+            -0.4281715400234203,
+            0.03784015336167725,
+            0.49438344288479297
+          ],
+          "mean_normalized_log_likelihood": 0.15890668085777054,
+          "mean_log_u0_rate": 0.24622743638371436,
+          "martingale_variance_accum": 0.07985623282091002
+        },
+        {
+          "depth": 64,
+          "budget": 1.0,
+          "mean_sq_error_accum": 0.07547036625038353,
+          "mean_KL_accum": 0.16767543771954604,
+          "mean_log_likelihood": 0.1569963285404784,
+          "sem_log_likelihood": 0.012955156949352531,
+          "log_likelihood_quantiles": [
+            -0.811326263383383,
+            0.15665763554463646,
+            1.1001785878690078
+          ],
+          "mean_normalized_log_likelihood": 0.1569963285404784,
+          "mean_log_u0_rate": 0.2567021173843518,
+          "martingale_variance_accum": 0.33246494765563384
+        },
+        {
+          "depth": 256,
+          "budget": 4.0,
+          "mean_sq_error_accum": 0.30493082024532747,
+          "mean_KL_accum": 0.6795276445640895,
+          "mean_log_likelihood": 0.6791197136588842,
+          "sem_log_likelihood": 0.024714526182646943,
+          "log_likelihood_quantiles": [
+            -1.161054483422431,
+            0.6505408158956163,
+            2.504532644120922
+          ],
+          "mean_normalized_log_likelihood": 0.16977992841472106,
+          "mean_log_u0_rate": 0.25872109364276036,
+          "martingale_variance_accum": 1.3499294566773408
+        },
+        {
+          "depth": 1024,
+          "budget": 16.0,
+          "mean_sq_error_accum": 1.2232609552556202,
+          "mean_KL_accum": 2.7276879083893326,
+          "mean_log_likelihood": 2.7312994709797866,
+          "sem_log_likelihood": 0.05150805050657556,
+          "log_likelihood_quantiles": [
+            -1.1082426774350582,
+            2.7461994153451146,
+            6.605718694127328
+          ],
+          "mean_normalized_log_likelihood": 0.17070621693623667,
+          "mean_log_u0_rate": 0.2593632452312342,
+          "martingale_variance_accum": 5.420346056458997
+        },
+        {
+          "depth": 4096,
+          "budget": 64.0,
+          "mean_sq_error_accum": 4.892192527773569,
+          "mean_KL_accum": 10.911336722881142,
+          "mean_log_likelihood": 10.874902586272022,
+          "sem_log_likelihood": 0.10485374841028175,
+          "log_likelihood_quantiles": [
+            3.092714441412098,
+            10.89890198031916,
+            18.737484485199
+          ],
+          "mean_normalized_log_likelihood": 0.16992035291050034,
+          "mean_log_u0_rate": 0.2595982314654937,
+          "martingale_variance_accum": 21.691928533811282
+        }
+      ]
+    },
+    {
+      "mode": "quantdecay",
+      "parameter": 0.5,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.4375000000000002,
+          "mean_sq_error_accum": 0.12157791568340202,
+          "mean_KL_accum": 0.2652231386902121,
+          "mean_log_likelihood": -0.2563671554103186,
+          "sem_log_likelihood": 0.015905691919070018,
+          "log_likelihood_quantiles": [
+            -1.4810169152533068,
+            -0.24217750417724587,
+            0.9031768285927356
+          ],
+          "mean_normalized_log_likelihood": -0.17834236898109118,
+          "mean_log_u0_rate": 0.24771674630293994,
+          "martingale_variance_accum": 0.5384138498896265
+        },
+        {
+          "depth": 64,
+          "budget": 2.6027366780045322,
+          "mean_sq_error_accum": 0.22123659972911566,
+          "mean_KL_accum": 0.4983175604533985,
+          "mean_log_likelihood": -0.5131905912435671,
+          "sem_log_likelihood": 0.02226514360788822,
+          "log_likelihood_quantiles": [
+            -2.1757046125602817,
+            -0.5083042404801641,
+            1.1021910313678729
+          ],
+          "mean_normalized_log_likelihood": -0.19717345806838224,
+          "mean_log_u0_rate": 0.25713963587199967,
+          "martingale_variance_accum": 1.0084869929165468
+        },
+        {
+          "depth": 256,
+          "budget": 3.8715558974574407,
+          "mean_sq_error_accum": 0.32756955178806435,
+          "mean_KL_accum": 0.7423422524445398,
+          "mean_log_likelihood": -0.7726795486918978,
+          "sem_log_likelihood": 0.026736745078536867,
+          "log_likelihood_quantiles": [
+            -2.779728476950565,
+            -0.7439275708417468,
+            1.1743255821409828
+          ],
+          "mean_normalized_log_likelihood": -0.19957855941053004,
+          "mean_log_u0_rate": 0.2592246178228169,
+          "martingale_variance_accum": 1.4989701911579676
+        },
+        {
+          "depth": 1024,
+          "budget": 5.197267572489544,
+          "mean_sq_error_accum": 0.43759899180561246,
+          "mean_KL_accum": 0.9933350958583884,
+          "mean_log_likelihood": -1.0278346907820017,
+          "sem_log_likelihood": 0.031224445502521854,
+          "log_likelihood_quantiles": [
+            -3.3743656596769553,
+            -1.018779075662804,
+            1.2520481210061856
+          ],
+          "mean_normalized_log_likelihood": -0.19776443610919545,
+          "mean_log_u0_rate": 0.2599111886448112,
+          "martingale_variance_accum": 2.001445053690794
+        },
+        {
+          "depth": 4096,
+          "budget": 6.552795750447079,
+          "mean_sq_error_accum": 0.5506238090405523,
+          "mean_KL_accum": 1.2512821317721328,
+          "mean_log_likelihood": -1.2891298048466644,
+          "sem_log_likelihood": 0.03484001072839052,
+          "log_likelihood_quantiles": [
+            -3.9030155700739337,
+            -1.277114789644557,
+            1.3293201760681297
+          ],
+          "mean_normalized_log_likelihood": -0.1967297400897488,
+          "mean_log_u0_rate": 0.26031477854697244,
+          "martingale_variance_accum": 2.5172463127213405
+        }
+      ]
+    },
+    {
+      "mode": "quantdecay",
+      "parameter": 0.5,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 1.4375000000000002,
+          "mean_sq_error_accum": 0.12229606040342947,
+          "mean_KL_accum": 0.26014174453498445,
+          "mean_log_likelihood": 0.2610422230791875,
+          "sem_log_likelihood": 0.015840483786750133,
+          "log_likelihood_quantiles": [
+            -0.9490641903980838,
+            0.304642265834132,
+            1.4145199290515822
+          ],
+          "mean_normalized_log_likelihood": 0.1815945899681304,
+          "mean_log_u0_rate": 0.24947242302329425,
+          "martingale_variance_accum": 0.5005050432570033
+        },
+        {
+          "depth": 64,
+          "budget": 2.6027366780045322,
+          "mean_sq_error_accum": 0.22250531735497808,
+          "mean_KL_accum": 0.49165169234205414,
+          "mean_log_likelihood": 0.4962511773172038,
+          "sem_log_likelihood": 0.021644066786496243,
+          "log_likelihood_quantiles": [
+            -1.177991215861056,
+            0.49733002847471464,
+            2.129150517422885
+          ],
+          "mean_normalized_log_likelihood": 0.19066514930648687,
+          "mean_log_u0_rate": 0.2574890232974252,
+          "martingale_variance_accum": 0.9568629709918397
+        },
+        {
+          "depth": 256,
+          "budget": 3.8715558974574407,
+          "mean_sq_error_accum": 0.3286952449511146,
+          "mean_KL_accum": 0.7346012389222951,
+          "mean_log_likelihood": 0.7293940884006764,
+          "sem_log_likelihood": 0.02617279971957809,
+          "log_likelihood_quantiles": [
+            -1.1776591882305758,
+            0.7383261116605232,
+            2.6631854940770716
+          ],
+          "mean_normalized_log_likelihood": 0.18839818091731286,
+          "mean_log_u0_rate": 0.2600243703148629,
+          "martingale_variance_accum": 1.4396442101226032
+        },
+        {
+          "depth": 1024,
+          "budget": 5.197267572489544,
+          "mean_sq_error_accum": 0.4388964730631788,
+          "mean_KL_accum": 0.9858452751898367,
+          "mean_log_likelihood": 0.9832085860180655,
+          "sem_log_likelihood": 0.03029682043870378,
+          "log_likelihood_quantiles": [
+            -1.240613802371704,
+            0.9794034710439854,
+            3.200000568096696
+          ],
+          "mean_normalized_log_likelihood": 0.18917798098801725,
+          "mean_log_u0_rate": 0.25992378824007434,
+          "martingale_variance_accum": 1.9423273715558804
+        },
+        {
+          "depth": 4096,
+          "budget": 6.552795750447079,
+          "mean_sq_error_accum": 0.5519096599043404,
+          "mean_KL_accum": 1.2437139536472972,
+          "mean_log_likelihood": 1.2436691868919252,
+          "sem_log_likelihood": 0.033722206209256325,
+          "log_likelihood_quantiles": [
+            -1.1966823459316216,
+            1.2461389366181312,
+            3.694035777961253
+          ],
+          "mean_normalized_log_likelihood": 0.18979214891705926,
+          "mean_log_u0_rate": 0.26021478691888467,
+          "martingale_variance_accum": 2.4578397037055333
+        }
+      ]
+    },
+    {
+      "mode": "quantdecay",
+      "parameter": 0.75,
+      "sampling": "true",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 0.8130994897959185,
+          "mean_sq_error_accum": 0.08422295178638672,
+          "mean_KL_accum": 0.18467659642864107,
+          "mean_log_likelihood": -0.19089241720522704,
+          "sem_log_likelihood": 0.01366614431547279,
+          "log_likelihood_quantiles": [
+            -1.2481047943975694,
+            -0.18902441027094072,
+            0.8021845038014962
+          ],
+          "mean_normalized_log_likelihood": -0.23477129133747152,
+          "mean_log_u0_rate": 0.24633507476425742,
+          "martingale_variance_accum": 0.37558176534380533
+        },
+        {
+          "depth": 64,
+          "budget": 1.0372083172162223,
+          "mean_sq_error_accum": 0.10295037765350365,
+          "mean_KL_accum": 0.22765366825419125,
+          "mean_log_likelihood": -0.22698435467551573,
+          "sem_log_likelihood": 0.014981093646413946,
+          "log_likelihood_quantiles": [
+            -1.344795797591211,
+            -0.23898720106052926,
+            0.8616567555942332
+          ],
+          "mean_normalized_log_likelihood": -0.2188416260339313,
+          "mean_log_u0_rate": 0.25743864298770336,
+          "martingale_variance_accum": 0.46207328463852904
+        },
+        {
+          "depth": 256,
+          "budget": 1.158184427161298,
+          "mean_sq_error_accum": 0.11304561947172201,
+          "mean_KL_accum": 0.250702995971867,
+          "mean_log_likelihood": -0.24654034133439234,
+          "sem_log_likelihood": 0.015709246012085173,
+          "log_likelihood_quantiles": [
+            -1.4087049904563698,
+            -0.24487375831598962,
+            0.8981076664286716
+          ],
+          "mean_normalized_log_likelihood": -0.21286794706665244,
+          "mean_log_u0_rate": 0.2595588515293806,
+          "martingale_variance_accum": 0.5082369538028567
+        },
+        {
+          "depth": 1024,
+          "budget": 1.2199416075026372,
+          "mean_sq_error_accum": 0.11818340688385029,
+          "mean_KL_accum": 0.262422622398362,
+          "mean_log_likelihood": -0.25923708306956555,
+          "sem_log_likelihood": 0.016019475938820027,
+          "log_likelihood_quantiles": [
+            -1.4702786537010035,
+            -0.2630144581518655,
+            0.9398965585959651
+          ],
+          "mean_normalized_log_likelihood": -0.21249958315648737,
+          "mean_log_u0_rate": 0.26018899102847065,
+          "martingale_variance_accum": 0.5317404209755804
+        },
+        {
+          "depth": 4096,
+          "budget": 1.2510664652442531,
+          "mean_sq_error_accum": 0.12077696306072669,
+          "mean_KL_accum": 0.26833848919905573,
+          "mean_log_likelihood": -0.2603108851449864,
+          "sem_log_likelihood": 0.016108694205500904,
+          "log_likelihood_quantiles": [
+            -1.467477886299401,
+            -0.276912699830858,
+            0.9239751804961032
+          ],
+          "mean_normalized_log_likelihood": -0.20807118756409507,
+          "mean_log_u0_rate": 0.2604104672945621,
+          "martingale_variance_accum": 0.5435646348459969
+        }
+      ]
+    },
+    {
+      "mode": "quantdecay",
+      "parameter": 0.75,
+      "sampling": "implemented",
+      "paths": 2048,
+      "table": [
+        {
+          "depth": 16,
+          "budget": 0.8130994897959185,
+          "mean_sq_error_accum": 0.08341466512394301,
+          "mean_KL_accum": 0.17803189991136323,
+          "mean_log_likelihood": 0.17638362445697875,
+          "sem_log_likelihood": 0.0130384934970968,
+          "log_likelihood_quantiles": [
+            -0.8461161410666894,
+            0.19241464975649497,
+            1.091562991870195
+          ],
+          "mean_normalized_log_likelihood": 0.21692748140974683,
+          "mean_log_u0_rate": 0.2512532282126341,
+          "martingale_variance_accum": 0.34423867777488804
+        },
+        {
+          "depth": 64,
+          "budget": 1.0372083172162223,
+          "mean_sq_error_accum": 0.10215137716463758,
+          "mean_KL_accum": 0.22080387675624688,
+          "mean_log_likelihood": 0.21244405273536096,
+          "sem_log_likelihood": 0.01455200095693244,
+          "log_likelihood_quantiles": [
+            -0.9024453239583786,
+            0.23444685201394552,
+            1.2669356835468368
+          ],
+          "mean_normalized_log_likelihood": 0.2048229359609673,
+          "mean_log_u0_rate": 0.2582498713457714,
+          "martingale_variance_accum": 0.42944021102360735
+        },
+        {
+          "depth": 256,
+          "budget": 1.158184427161298,
+          "mean_sq_error_accum": 0.11225115602595002,
+          "mean_KL_accum": 0.24384633965283267,
+          "mean_log_likelihood": 0.2373607067091257,
+          "sem_log_likelihood": 0.015340936086904015,
+          "log_likelihood_quantiles": [
+            -0.9353159902716199,
+            0.2542961831268088,
+            1.3431268603178117
+          ],
+          "mean_normalized_log_likelihood": 0.2049420637530891,
+          "mean_log_u0_rate": 0.2597757905802863,
+          "martingale_variance_accum": 0.4754303953093054
+        },
+        {
+          "depth": 1024,
+          "budget": 1.2199416075026372,
+          "mean_sq_error_accum": 0.11739223718030214,
+          "mean_KL_accum": 0.2555725838271419,
+          "mean_log_likelihood": 0.24670458340724244,
+          "sem_log_likelihood": 0.015806130155294907,
+          "log_likelihood_quantiles": [
+            -0.9751733523777906,
+            0.25787326626175083,
+            1.3608353351321896
+          ],
+          "mean_normalized_log_likelihood": 0.20222655075456888,
+          "mean_log_u0_rate": 0.2599608361147138,
+          "martingale_variance_accum": 0.49889157090569464
+        },
+        {
+          "depth": 4096,
+          "budget": 1.2510664652442531,
+          "mean_sq_error_accum": 0.1199846792741294,
+          "mean_KL_accum": 0.2614857863940633,
+          "mean_log_likelihood": 0.2523497109169131,
+          "sem_log_likelihood": 0.015942347981833197,
+          "log_likelihood_quantiles": [
+            -0.990770877899624,
+            0.2682148139257374,
+            1.399854570360826
+          ],
+          "mean_normalized_log_likelihood": 0.20170767735161488,
+          "mean_log_u0_rate": 0.26016298733581744,
+          "martingale_variance_accum": 0.5107217426938641
+        }
+      ]
+    }
+  ],
+  "exact_high_resolution_digit_KL": 0.1900864990752366
+}

@@ -1,0 +1,11 @@
+# Exact Csaszar–Szilassi Hodge duality for weighted correction energies
+
+Construct the actual oriented Csaszar torus from 7 vertices, 21 edges and 14 triangles (i,i+1,i+3), (i,i+3,i+2) modulo 7. Its graph dual is the Heawood (Szilassi) graph. With signed primal incidence B and face boundary F, BF=0. For arbitrary positive diagonal edge metric G=diag(r_e), choose integral fundamental cycles on each graph and complete the face boundary bases by two primitive homology cycles X,Y. Their intersection pairing Q=XᵀY is unimodular (in this basis [[0,1],[1,0]]).
+
+Minimize weighted norm over boundaries in each homology class. H= XᵀGX − XᵀGF₀(F₀ᵀGF₀)⁻¹F₀ᵀGX is the primal harmonic metric (F₀ deletes one redundant face). Define H* the same way using dual cycles Y, dual boundaries Bᵀ, inverse metric G⁻¹. Orthogonal representatives are cross-paired by Q, since a closed cycle annihilates dual boundaries. The map G carries primal harmonic cycles to the dual harmonic subspace; their associated Gram matrices obey H*=QᵀH⁻¹Q. This holds for every positive weight, not just symmetric tetrahedral or equilateral metrics.
+
+The determinant identity is det H = (∏_e r_e) τ_primal(1/r)/τ_dual(r). Proof: the integral cycle Gram determinant by Cauchy–Binet is the complement-of-tree weighted sum, and block elimination of the integral face-plus-homology basis divides by the face Gram determinant τ_dual(r). It is the higher-genus counterpart of the usual planar tree duality; see Kenyon's surface vector-bundle matrix-tree theorem https://arxiv.org/abs/1001.4028.
+
+At unit weights H=[[2/3,1/3],[1/3,2/3]], H*=[[2,-1],[-1,2]]. The tree counts 16807 vs 50421 differ by exactly three because of the harmonic determinant 1/3. A primitive integer harmonic basis is supplied by the two lattice displacement coordinates; its Gram [[14,7],[7,14]] has discriminant 147 and group Z7 × Z21. Its 21-edge lattice glues orthogonally to the two cut lattices with index 352947. This is a new bridge from native toroidal geometry to exact electric/magnetic harmonic correction norms, not a claim about observed wave-particle duality or a full continuum electromagnetic theory.
+
+Twenty-five rational-weight cases test every identity exactly. They are verification of the general proof, not numerical evidence alone. Companion discriminant packet computes exact phase forms and gluing.
