@@ -1,0 +1,265 @@
+{
+  "repaired_dynamics": [
+    {
+      "cross_c": "7/55",
+      "dimension": 4,
+      "penalty": 2.0,
+      "g": 0.45,
+      "cutoff": 14,
+      "ground_energy": 0.9386565490240305,
+      "gap": 0.8847690730147545,
+      "geometry_cross_covariance": -0.00013174006512591826,
+      "geometry_negativity": 9.886658573473616e-05,
+      "universal_mixed_energy_hessian": "243/242000",
+      "native_repaired_syndrome_Gram": [
+        "105/121",
+        "-3/605"
+      ],
+      "time": [
+        {
+          "time": 0.5,
+          "logical_bell_entanglement_fidelity": 1.0000000000000129,
+          "syndrome_excitation": 0.03505801052547575,
+          "geometry_x2": 0.5040814285608878
+        },
+        {
+          "time": 1.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999999981,
+          "syndrome_excitation": 0.06939303572145117,
+          "geometry_x2": 0.5461464487896196
+        },
+        {
+          "time": 2.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999999658,
+          "syndrome_excitation": 0.015870592642013404,
+          "geometry_x2": 0.6644332903675803
+        },
+        {
+          "time": 4.0,
+          "logical_bell_entanglement_fidelity": 1.0000000000000757,
+          "syndrome_excitation": 0.008458736372318754,
+          "geometry_x2": 0.5221726347890038
+        }
+      ]
+    },
+    {
+      "cross_c": "3/11",
+      "dimension": 4,
+      "penalty": 2.0,
+      "g": 0.45,
+      "cutoff": 14,
+      "ground_energy": 0.9383830711465327,
+      "gap": 0.8662319410926075,
+      "geometry_cross_covariance": 0.00797928445305042,
+      "geometry_negativity": 0.00011641313356170939,
+      "universal_mixed_energy_hessian": "-1377/48400",
+      "native_repaired_syndrome_Gram": [
+        "105/121",
+        "17/121"
+      ],
+      "time": [
+        {
+          "time": 0.5,
+          "logical_bell_entanglement_fidelity": 1.0000000000000122,
+          "syndrome_excitation": 0.03503319050030018,
+          "geometry_x2": 0.5040810041011894
+        },
+        {
+          "time": 1.0,
+          "logical_bell_entanglement_fidelity": 0.999999999999996,
+          "syndrome_excitation": 0.069331755376555,
+          "geometry_x2": 0.5461445246965928
+        },
+        {
+          "time": 2.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999999616,
+          "syndrome_excitation": 0.017098184811071504,
+          "geometry_x2": 0.6655880478994077
+        },
+        {
+          "time": 4.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999999576,
+          "syndrome_excitation": 0.009950473112604108,
+          "geometry_x2": 0.521383056551183
+        }
+      ]
+    },
+    {
+      "cross_c": "1",
+      "dimension": 2,
+      "penalty": 2.0,
+      "g": 0.45,
+      "cutoff": 14,
+      "ground_energy": 0.9360131665579882,
+      "gap": 0.7845219133921736,
+      "geometry_cross_covariance": 0.04864508866666437,
+      "geometry_negativity": 0.022155340249662498,
+      "universal_mixed_energy_hessian": "-1701/9680",
+      "native_repaired_syndrome_Gram": [
+        "105/121",
+        "105/121"
+      ],
+      "time": [
+        {
+          "time": 0.5,
+          "logical_bell_entanglement_fidelity": 0.9999999999999969,
+          "syndrome_excitation": 0.03453645737516098,
+          "geometry_x2": 0.5040726159068657
+        },
+        {
+          "time": 1.0,
+          "logical_bell_entanglement_fidelity": 1.0000000000000084,
+          "syndrome_excitation": 0.0647348654923312,
+          "geometry_x2": 0.5458317956206146
+        },
+        {
+          "time": 2.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999999922,
+          "syndrome_excitation": 0.01996346190977183,
+          "geometry_x2": 0.6694592879666391
+        },
+        {
+          "time": 4.0,
+          "logical_bell_entanglement_fidelity": 0.999999999999911,
+          "syndrome_excitation": 0.012428526843804799,
+          "geometry_x2": 0.5037983469153683
+        }
+      ]
+    }
+  ],
+  "cutoff_check": [
+    {
+      "cross_c": "7/55",
+      "dimension": 4,
+      "penalty": 2.0,
+      "g": 0.45,
+      "cutoff": 18,
+      "ground_energy": 0.9386565490240384,
+      "gap": 0.8847690730147477,
+      "geometry_cross_covariance": -0.00013174006512565575,
+      "geometry_negativity": 9.886658573470008e-05,
+      "universal_mixed_energy_hessian": "243/242000",
+      "native_repaired_syndrome_Gram": [
+        "105/121",
+        "-3/605"
+      ],
+      "time": [
+        {
+          "time": 0.5,
+          "logical_bell_entanglement_fidelity": 1.0000000000000009,
+          "syndrome_excitation": 0.035058010525499506,
+          "geometry_x2": 0.5040814285608752
+        },
+        {
+          "time": 1.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999999838,
+          "syndrome_excitation": 0.06939303572147504,
+          "geometry_x2": 0.5461464487896008
+        },
+        {
+          "time": 2.0,
+          "logical_bell_entanglement_fidelity": 1.000000000000021,
+          "syndrome_excitation": 0.015870592641905934,
+          "geometry_x2": 0.6644332903676585
+        },
+        {
+          "time": 4.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999998204,
+          "syndrome_excitation": 0.008458736372519038,
+          "geometry_x2": 0.5221726348116745
+        }
+      ]
+    },
+    {
+      "cross_c": "3/11",
+      "dimension": 4,
+      "penalty": 2.0,
+      "g": 0.45,
+      "cutoff": 18,
+      "ground_energy": 0.9383830711465333,
+      "gap": 0.866231941092604,
+      "geometry_cross_covariance": 0.007979284453050921,
+      "geometry_negativity": 0.0001164131335620449,
+      "universal_mixed_energy_hessian": "-1377/48400",
+      "native_repaired_syndrome_Gram": [
+        "105/121",
+        "17/121"
+      ],
+      "time": [
+        {
+          "time": 0.5,
+          "logical_bell_entanglement_fidelity": 0.9999999999999999,
+          "syndrome_excitation": 0.03503319050032461,
+          "geometry_x2": 0.5040810041011771
+        },
+        {
+          "time": 1.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999999885,
+          "syndrome_excitation": 0.06933175537656977,
+          "geometry_x2": 0.5461445246965859
+        },
+        {
+          "time": 2.0,
+          "logical_bell_entanglement_fidelity": 1.0000000000001483,
+          "syndrome_excitation": 0.017098184810699135,
+          "geometry_x2": 0.6655880478996541
+        },
+        {
+          "time": 4.0,
+          "logical_bell_entanglement_fidelity": 1.000000000000023,
+          "syndrome_excitation": 0.009950473112193658,
+          "geometry_x2": 0.5213830565741472
+        }
+      ]
+    },
+    {
+      "cross_c": "1",
+      "dimension": 2,
+      "penalty": 2.0,
+      "g": 0.45,
+      "cutoff": 18,
+      "ground_energy": 0.9360131665579923,
+      "gap": 0.784521913392167,
+      "geometry_cross_covariance": 0.0486450886666675,
+      "geometry_negativity": 0.022155340249664302,
+      "universal_mixed_energy_hessian": "-1701/9680",
+      "native_repaired_syndrome_Gram": [
+        "105/121",
+        "105/121"
+      ],
+      "time": [
+        {
+          "time": 0.5,
+          "logical_bell_entanglement_fidelity": 0.9999999999999976,
+          "syndrome_excitation": 0.0345364573751592,
+          "geometry_x2": 0.5040726159068655
+        },
+        {
+          "time": 1.0,
+          "logical_bell_entanglement_fidelity": 1.0000000000000182,
+          "syndrome_excitation": 0.06473486549231533,
+          "geometry_x2": 0.545831795620628
+        },
+        {
+          "time": 2.0,
+          "logical_bell_entanglement_fidelity": 1.000000000000095,
+          "syndrome_excitation": 0.019963461909557334,
+          "geometry_x2": 0.6694592879667954
+        },
+        {
+          "time": 4.0,
+          "logical_bell_entanglement_fidelity": 0.9999999999998727,
+          "syndrome_excitation": 0.01242852684361384,
+          "geometry_x2": 0.5037983469376671
+        }
+      ]
+    }
+  ],
+  "actual_subcode_labels": [
+    7,
+    15
+  ],
+  "exact_after_repair_energy_outcome_TV": 0,
+  "exact_after_repair_syndrome_return_contrast": 0,
+  "all_order_logical_factorization": true
+}

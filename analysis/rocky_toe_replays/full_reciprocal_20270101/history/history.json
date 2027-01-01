@@ -1,0 +1,1866 @@
+{
+  "compression": [
+    {
+      "events": 6,
+      "histories": 10,
+      "max_local_rank_alphabet": 2,
+      "rank_widths": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "compressed_data_qutrits": 3,
+      "compressed_marker_qutrits": 7,
+      "total_compressed_qutrits": 10,
+      "token_tape_qutrits": 14,
+      "complete_extensions": "5",
+      "local_diamond_patterns": 3,
+      "undirected_path_flip_edges": "5",
+      "full_tape_flip_edges": "30",
+      "max_triple_alphabet_product": 8,
+      "enumerated_paths": 5,
+      "path_vs_token_checks": 25,
+      "explicit_tape_dimension": 35,
+      "projection_residual": 1.6653345369377348e-16,
+      "full_transfer_residual": 9.072891995008042e-16
+    },
+    {
+      "events": 10,
+      "histories": 16,
+      "max_local_rank_alphabet": 2,
+      "rank_widths": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "compressed_data_qutrits": 5,
+      "compressed_marker_qutrits": 11,
+      "total_compressed_qutrits": 16,
+      "token_tape_qutrits": 33,
+      "complete_extensions": "12",
+      "local_diamond_patterns": 5,
+      "undirected_path_flip_edges": "18",
+      "full_tape_flip_edges": "180",
+      "max_triple_alphabet_product": 8,
+      "enumerated_paths": 12,
+      "path_vs_token_checks": 108,
+      "explicit_tape_dimension": 132,
+      "projection_residual": 1.6653345369377348e-16,
+      "full_transfer_residual": 2.024498362227897e-14
+    },
+    {
+      "events": 16,
+      "histories": 27,
+      "max_local_rank_alphabet": 3,
+      "rank_widths": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "compressed_data_qutrits": 9,
+      "compressed_marker_qutrits": 17,
+      "total_compressed_qutrits": 26,
+      "token_tape_qutrits": 51,
+      "complete_extensions": "78",
+      "local_diamond_patterns": 10,
+      "undirected_path_flip_edges": "195",
+      "full_tape_flip_edges": "3120",
+      "max_triple_alphabet_product": 12,
+      "enumerated_paths": 78,
+      "path_vs_token_checks": 1170,
+      "explicit_tape_dimension": 1326,
+      "projection_residual": 4.996003610813204e-16,
+      "full_transfer_residual": 5.881309220613872e-14
+    },
+    {
+      "events": 27,
+      "histories": 56,
+      "max_local_rank_alphabet": 3,
+      "rank_widths": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "compressed_data_qutrits": 18,
+      "compressed_marker_qutrits": 28,
+      "total_compressed_qutrits": 46,
+      "token_tape_qutrits": 112,
+      "complete_extensions": "13110",
+      "local_diamond_patterns": 30,
+      "undirected_path_flip_edges": "65550",
+      "full_tape_flip_edges": "1769850",
+      "max_triple_alphabet_product": 27,
+      "enumerated_paths": 13110,
+      "path_vs_token_checks": 340860
+    },
+    {
+      "events": 56,
+      "histories": 232,
+      "max_local_rank_alphabet": 8,
+      "rank_widths": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "compressed_data_qutrits": 78,
+      "compressed_marker_qutrits": 57,
+      "total_compressed_qutrits": 135,
+      "token_tape_qutrits": 228,
+      "complete_extensions": "34331977926000",
+      "local_diamond_patterns": 259,
+      "undirected_path_flip_edges": "480647690964000",
+      "full_tape_flip_edges": "26916270693984000",
+      "max_triple_alphabet_product": 392
+    }
+  ],
+  "MPS": [
+    {
+      "events": 6,
+      "histories": 10,
+      "extensions": "5",
+      "max_mps_memory": 2,
+      "max_observed_schmidt_rank": 2,
+      "max_entropy_bits": 0.4287100716069233,
+      "exact_adder_checks": 24,
+      "count_width_without_global_counts": 10,
+      "actual_required_width": 3,
+      "max_possible_count_workspace_bits": 100,
+      "actual_min_width_workspace_bits": 30,
+      "max_probability_residual": 2.7755575615628914e-17,
+      "local_cut_spectra": [
+        {
+          "cut": 0,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 1,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 2,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4287100716069233,
+          "probabilities": [
+            0.9123105625617661,
+            0.08768943743823393
+          ]
+        },
+        {
+          "cut": 3,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4287100716069232,
+          "probabilities": [
+            0.9123105625617661,
+            0.0876894374382339
+          ]
+        },
+        {
+          "cut": 4,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 5,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "events": 10,
+      "histories": 16,
+      "extensions": "12",
+      "max_mps_memory": 2,
+      "max_observed_schmidt_rank": 2,
+      "max_entropy_bits": 0.4422899254134909,
+      "exact_adder_checks": 40,
+      "count_width_without_global_counts": 22,
+      "actual_required_width": 4,
+      "max_possible_count_workspace_bits": 352,
+      "actual_min_width_workspace_bits": 64,
+      "max_probability_residual": 1.1102230246251565e-16,
+      "local_cut_spectra": [
+        {
+          "cut": 0,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 1,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 2,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 3,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.38460762173540486,
+          "probabilities": [
+            0.9249182927993992,
+            0.07508170720060124
+          ]
+        },
+        {
+          "cut": 4,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4422899254134909,
+          "probabilities": [
+            0.9082482904638634,
+            0.09175170953613696
+          ]
+        },
+        {
+          "cut": 5,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4422899254134909,
+          "probabilities": [
+            0.9082482904638634,
+            0.09175170953613696
+          ]
+        },
+        {
+          "cut": 6,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.38460762173540547,
+          "probabilities": [
+            0.9249182927993987,
+            0.07508170720060127
+          ]
+        },
+        {
+          "cut": 7,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 8,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 9,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "events": 16,
+      "histories": 27,
+      "extensions": "78",
+      "max_mps_memory": 3,
+      "max_observed_schmidt_rank": 2,
+      "max_entropy_bits": 0.532794065737864,
+      "exact_adder_checks": 72,
+      "count_width_without_global_counts": 45,
+      "actual_required_width": 7,
+      "max_possible_count_workspace_bits": 1215,
+      "actual_min_width_workspace_bits": 189,
+      "max_probability_residual": 2.220446049250313e-16,
+      "local_cut_spectra": [
+        {
+          "cut": 0,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 1,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 2,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 3,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 4,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.36587486464150276,
+          "probabilities": [
+            0.9300130725961133,
+            0.06998692740388662
+          ]
+        },
+        {
+          "cut": 5,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4402909174779135,
+          "probabilities": [
+            0.9088517620282556,
+            0.09114823797174428
+          ]
+        },
+        {
+          "cut": 6,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5327940657378635,
+          "probabilities": [
+            0.8788022231460044,
+            0.12119777685399598
+          ]
+        },
+        {
+          "cut": 7,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4963366051841948,
+          "probabilities": [
+            0.8911832385228811,
+            0.10881676147711904
+          ]
+        },
+        {
+          "cut": 8,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4963366051841948,
+          "probabilities": [
+            0.8911832385228811,
+            0.10881676147711904
+          ]
+        },
+        {
+          "cut": 9,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.532794065737864,
+          "probabilities": [
+            0.878802223146004,
+            0.12119777685399598
+          ]
+        },
+        {
+          "cut": 10,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4402909174779134,
+          "probabilities": [
+            0.9088517620282557,
+            0.09114823797174428
+          ]
+        },
+        {
+          "cut": 11,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.36587486464150276,
+          "probabilities": [
+            0.9300130725961133,
+            0.06998692740388662
+          ]
+        },
+        {
+          "cut": 12,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 13,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 14,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 15,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "events": 27,
+      "histories": 56,
+      "extensions": "13110",
+      "max_mps_memory": 3,
+      "max_observed_schmidt_rank": 3,
+      "max_entropy_bits": 1.2328053718105472,
+      "exact_adder_checks": 168,
+      "count_width_without_global_counts": 94,
+      "actual_required_width": 14,
+      "max_possible_count_workspace_bits": 5264,
+      "actual_min_width_workspace_bits": 784,
+      "max_probability_residual": 2.220446049250313e-16,
+      "local_cut_spectra": [
+        {
+          "cut": 0,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 1,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 2,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 3,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 4,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 5,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.3567124824360321,
+          "probabilities": [
+            0.9324502659430076,
+            0.06754973405699276
+          ]
+        },
+        {
+          "cut": 6,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.437968587563318,
+          "probabilities": [
+            0.9095504474397627,
+            0.09044955256023757
+          ]
+        },
+        {
+          "cut": 7,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5670044315746088,
+          "probabilities": [
+            0.8664833132675916,
+            0.1335166867324084
+          ]
+        },
+        {
+          "cut": 8,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5474853343358008,
+          "probabilities": [
+            0.8735987523473852,
+            0.12640124765261485
+          ]
+        },
+        {
+          "cut": 9,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.6350973122408359,
+          "probabilities": [
+            0.855650905238276,
+            0.1375417577719386,
+            0.006807336989785418
+          ]
+        },
+        {
+          "cut": 10,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.6808622396798215,
+          "probabilities": [
+            0.8400442495758488,
+            0.15175751237524945,
+            0.008198238048901673
+          ]
+        },
+        {
+          "cut": 11,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.7317480822640658,
+          "probabilities": [
+            0.8394220884740107,
+            0.13723036490985627,
+            0.023347546616133127
+          ]
+        },
+        {
+          "cut": 12,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.8381480462162867,
+          "probabilities": [
+            0.8108408592556774,
+            0.15037680350395832,
+            0.03878233724036424
+          ]
+        },
+        {
+          "cut": 13,
+          "schmidt_rank": 3,
+          "entropy_bits": 1.2328053718105472,
+          "probabilities": [
+            0.6584865182378726,
+            0.23431685489259754,
+            0.10719662686952987
+          ]
+        },
+        {
+          "cut": 14,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.8381480462162869,
+          "probabilities": [
+            0.8108408592556775,
+            0.15037680350395846,
+            0.038782337240364284
+          ]
+        },
+        {
+          "cut": 15,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.7317480822640654,
+          "probabilities": [
+            0.8394220884740109,
+            0.13723036490985616,
+            0.023347546616133117
+          ]
+        },
+        {
+          "cut": 16,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.6808622396798215,
+          "probabilities": [
+            0.8400442495758488,
+            0.15175751237524945,
+            0.008198238048901673
+          ]
+        },
+        {
+          "cut": 17,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.6350973122408361,
+          "probabilities": [
+            0.855650905238276,
+            0.1375417577719387,
+            0.006807336989785421
+          ]
+        },
+        {
+          "cut": 18,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5474853343358008,
+          "probabilities": [
+            0.8735987523473852,
+            0.12640124765261485
+          ]
+        },
+        {
+          "cut": 19,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5670044315746088,
+          "probabilities": [
+            0.8664833132675916,
+            0.13351668673240843
+          ]
+        },
+        {
+          "cut": 20,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.437968587563318,
+          "probabilities": [
+            0.9095504474397627,
+            0.09044955256023757
+          ]
+        },
+        {
+          "cut": 21,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.3567124824360324,
+          "probabilities": [
+            0.9324502659430074,
+            0.06754973405699276
+          ]
+        },
+        {
+          "cut": 22,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 23,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 24,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 25,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 26,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "events": 56,
+      "histories": 232,
+      "extensions": "34331977926000",
+      "max_mps_memory": 8,
+      "max_observed_schmidt_rank": 7,
+      "max_entropy_bits": 1.7851145604093144,
+      "exact_adder_checks": 896,
+      "count_width_without_global_counts": 249,
+      "actual_required_width": 45,
+      "max_possible_count_workspace_bits": 57768,
+      "actual_min_width_workspace_bits": 10440,
+      "max_probability_residual": 1.1102230246251565e-16,
+      "local_cut_spectra": [
+        {
+          "cut": 0,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 1,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 2,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 3,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 4,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 5,
+          "schmidt_rank": 1,
+          "entropy_bits": 3.2034265038149176e-16,
+          "probabilities": [
+            0.9999999999999998
+          ]
+        },
+        {
+          "cut": 6,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.35177419089650225,
+          "probabilities": [
+            0.9337491432212682,
+            0.06625085677873205
+          ]
+        },
+        {
+          "cut": 7,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4363825890180265,
+          "probabilities": [
+            0.9100261310478963,
+            0.08997386895210402
+          ]
+        },
+        {
+          "cut": 8,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5831520919825603,
+          "probabilities": [
+            0.8604145576714882,
+            0.13958544232851228
+          ]
+        },
+        {
+          "cut": 9,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5736293912962004,
+          "probabilities": [
+            0.8640139250029223,
+            0.13598607499707782
+          ]
+        },
+        {
+          "cut": 10,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.6952128120553996,
+          "probabilities": [
+            0.8394475119940179,
+            0.1490896158768717,
+            0.011462872129110492
+          ]
+        },
+        {
+          "cut": 11,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.7453638623241459,
+          "probabilities": [
+            0.8199685841848006,
+            0.16760546855846167,
+            0.012425947256737551
+          ]
+        },
+        {
+          "cut": 12,
+          "schmidt_rank": 4,
+          "entropy_bits": 0.8311201352998969,
+          "probabilities": [
+            0.8086769295027857,
+            0.16198448187960723,
+            0.027819488048584758,
+            0.0015191005690223915
+          ]
+        },
+        {
+          "cut": 13,
+          "schmidt_rank": 4,
+          "entropy_bits": 0.9643738367683834,
+          "probabilities": [
+            0.7774139022523854,
+            0.17608298671066303,
+            0.03650085927851978,
+            0.010002251758431717
+          ]
+        },
+        {
+          "cut": 14,
+          "schmidt_rank": 4,
+          "entropy_bits": 1.4149402628491303,
+          "probabilities": [
+            0.6369239691539803,
+            0.21778529994169585,
+            0.10940772811310366,
+            0.035883002791219934
+          ]
+        },
+        {
+          "cut": 15,
+          "schmidt_rank": 4,
+          "entropy_bits": 1.3358245964010051,
+          "probabilities": [
+            0.6946432309804973,
+            0.15764885357728378,
+            0.08938501966894248,
+            0.05832289577327621
+          ]
+        },
+        {
+          "cut": 16,
+          "schmidt_rank": 5,
+          "entropy_bits": 1.3463672713678136,
+          "probabilities": [
+            0.689718379748124,
+            0.17482316660726613,
+            0.08954607172015923,
+            0.04146815427277353,
+            0.004444227651676954
+          ]
+        },
+        {
+          "cut": 17,
+          "schmidt_rank": 5,
+          "entropy_bits": 1.5352312352305757,
+          "probabilities": [
+            0.584179127332819,
+            0.23988688325803328,
+            0.1412057608699598,
+            0.02959461484588795,
+            0.005133613693299961
+          ]
+        },
+        {
+          "cut": 18,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.49718359848346,
+          "probabilities": [
+            0.6252940545922365,
+            0.21308118483495858,
+            0.11369285837600784,
+            0.04181339693285659,
+            0.0044208787980360735,
+            0.001697626465904125
+          ]
+        },
+        {
+          "cut": 19,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.6043013632477896,
+          "probabilities": [
+            0.6284298928739042,
+            0.18879312984007038,
+            0.10599966404492574,
+            0.04792273471304678,
+            0.016951797533861425,
+            0.011902780994191132
+          ]
+        },
+        {
+          "cut": 20,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.7462960939750114,
+          "probabilities": [
+            0.5920716125721053,
+            0.16781021293911771,
+            0.12761266053819847,
+            0.06901309208946085,
+            0.037730963498102635,
+            0.005761458363015197
+          ]
+        },
+        {
+          "cut": 21,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.676356866995385,
+          "probabilities": [
+            0.6094983993671409,
+            0.1921246634368856,
+            0.10899625752330923,
+            0.045115424340754724,
+            0.03407520637706881,
+            0.010190048954841066
+          ]
+        },
+        {
+          "cut": 22,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.6888406522421175,
+          "probabilities": [
+            0.5740560885193929,
+            0.21675790711271634,
+            0.14489996425539314,
+            0.03748518049624629,
+            0.016212142938523848,
+            0.00988111424796356,
+            0.0007076024297636746
+          ]
+        },
+        {
+          "cut": 23,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.7851145604093144,
+          "probabilities": [
+            0.5745979885962242,
+            0.19520660376409193,
+            0.12587355456192073,
+            0.06284339215144438,
+            0.02920463941044592,
+            0.007714654404697911,
+            0.004559167111174776
+          ]
+        },
+        {
+          "cut": 24,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.7094280638284916,
+          "probabilities": [
+            0.605612901264429,
+            0.18422026610565967,
+            0.11096143760354324,
+            0.05313612013649954,
+            0.03688179618915479,
+            0.007178956926574352,
+            0.00200852177413964
+          ]
+        },
+        {
+          "cut": 25,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.7555458324939768,
+          "probabilities": [
+            0.5725187882822325,
+            0.20336849810227103,
+            0.13531519496625935,
+            0.04727316824693107,
+            0.02973202924549809,
+            0.011365549440227943,
+            0.00042677171658025173
+          ]
+        },
+        {
+          "cut": 26,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.6032807505516342,
+          "probabilities": [
+            0.6018268341893557,
+            0.20605003959901277,
+            0.12901773289805502,
+            0.04918877506186321,
+            0.010217504085421972,
+            0.003637117132897992,
+            6.199703339345239e-05
+          ]
+        },
+        {
+          "cut": 27,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.171234900999906,
+          "probabilities": [
+            0.7393259999682448,
+            0.17337874806507597,
+            0.05851785830114746,
+            0.023367791243370885,
+            0.004475891291422217,
+            0.0009013062158368059,
+            3.240491490203106e-05
+          ]
+        },
+        {
+          "cut": 28,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.1712349009999066,
+          "probabilities": [
+            0.7393259999682446,
+            0.17337874806507603,
+            0.05851785830114755,
+            0.023367791243370885,
+            0.00447589129142223,
+            0.0009013062158368053,
+            3.240491490203112e-05
+          ]
+        },
+        {
+          "cut": 29,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.6032807505516335,
+          "probabilities": [
+            0.6018268341893558,
+            0.20605003959901252,
+            0.129017732898055,
+            0.04918877506186314,
+            0.010217504085421969,
+            0.003637117132897992,
+            6.199703339345241e-05
+          ]
+        },
+        {
+          "cut": 30,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.7555458324939768,
+          "probabilities": [
+            0.5725187882822325,
+            0.20336849810227103,
+            0.13531519496625946,
+            0.047273168246931084,
+            0.029732029245498035,
+            0.011365549440227931,
+            0.00042677171658025173
+          ]
+        },
+        {
+          "cut": 31,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.7094280638284913,
+          "probabilities": [
+            0.6056129012644288,
+            0.18422026610565947,
+            0.11096143760354313,
+            0.05313612013649956,
+            0.03688179618915479,
+            0.007178956926574343,
+            0.002008521774139637
+          ]
+        },
+        {
+          "cut": 32,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.7851145604093142,
+          "probabilities": [
+            0.5745979885962246,
+            0.19520660376409174,
+            0.12587355456192076,
+            0.06284339215144438,
+            0.02920463941044597,
+            0.007714654404697914,
+            0.004559167111174778
+          ]
+        },
+        {
+          "cut": 33,
+          "schmidt_rank": 7,
+          "entropy_bits": 1.6888406522421173,
+          "probabilities": [
+            0.5740560885193933,
+            0.21675790711271617,
+            0.14489996425539314,
+            0.03748518049624629,
+            0.01621214293852384,
+            0.00988111424796357,
+            0.0007076024297636749
+          ]
+        },
+        {
+          "cut": 34,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.6763568669953857,
+          "probabilities": [
+            0.6094983993671401,
+            0.19212466343688558,
+            0.10899625752330926,
+            0.04511542434075475,
+            0.034075206377068804,
+            0.010190048954841071
+          ]
+        },
+        {
+          "cut": 35,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.7462960939750112,
+          "probabilities": [
+            0.5920716125721056,
+            0.16781021293911758,
+            0.12761266053819847,
+            0.06901309208946085,
+            0.03773096349810267,
+            0.005761458363015197
+          ]
+        },
+        {
+          "cut": 36,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.6043013632477898,
+          "probabilities": [
+            0.6284298928739044,
+            0.18879312984007043,
+            0.10599966404492576,
+            0.04792273471304682,
+            0.016951797533861432,
+            0.011902780994191134
+          ]
+        },
+        {
+          "cut": 37,
+          "schmidt_rank": 6,
+          "entropy_bits": 1.4971835984834603,
+          "probabilities": [
+            0.6252940545922365,
+            0.21308118483495872,
+            0.11369285837600784,
+            0.041813396932856586,
+            0.004420878798036069,
+            0.001697626465904125
+          ]
+        },
+        {
+          "cut": 38,
+          "schmidt_rank": 5,
+          "entropy_bits": 1.5352312352305764,
+          "probabilities": [
+            0.5841791273328183,
+            0.2398868832580334,
+            0.1412057608699598,
+            0.02959461484588796,
+            0.005133613693299967
+          ]
+        },
+        {
+          "cut": 39,
+          "schmidt_rank": 5,
+          "entropy_bits": 1.3463672713678136,
+          "probabilities": [
+            0.6897183797481238,
+            0.17482316660726624,
+            0.0895460717201592,
+            0.04146815427277355,
+            0.004444227651676941
+          ]
+        },
+        {
+          "cut": 40,
+          "schmidt_rank": 4,
+          "entropy_bits": 1.3358245964010051,
+          "probabilities": [
+            0.6946432309804976,
+            0.15764885357728387,
+            0.08938501966894255,
+            0.05832289577327622
+          ]
+        },
+        {
+          "cut": 41,
+          "schmidt_rank": 4,
+          "entropy_bits": 1.4149402628491297,
+          "probabilities": [
+            0.6369239691539806,
+            0.2177852999416958,
+            0.10940772811310352,
+            0.035883002791219934
+          ]
+        },
+        {
+          "cut": 42,
+          "schmidt_rank": 4,
+          "entropy_bits": 0.9643738367683836,
+          "probabilities": [
+            0.7774139022523854,
+            0.17608298671066308,
+            0.0365008592785198,
+            0.010002251758431726
+          ]
+        },
+        {
+          "cut": 43,
+          "schmidt_rank": 4,
+          "entropy_bits": 0.8311201352998975,
+          "probabilities": [
+            0.8086769295027855,
+            0.1619844818796073,
+            0.027819488048584806,
+            0.0015191005690223904
+          ]
+        },
+        {
+          "cut": 44,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.7453638623241452,
+          "probabilities": [
+            0.8199685841848008,
+            0.16760546855846148,
+            0.012425947256737551
+          ]
+        },
+        {
+          "cut": 45,
+          "schmidt_rank": 3,
+          "entropy_bits": 0.6952128120554,
+          "probabilities": [
+            0.8394475119940177,
+            0.14908961587687172,
+            0.011462872129110502
+          ]
+        },
+        {
+          "cut": 46,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5736293912962007,
+          "probabilities": [
+            0.8640139250029221,
+            0.13598607499707788
+          ]
+        },
+        {
+          "cut": 47,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.5831520919825612,
+          "probabilities": [
+            0.8604145576714876,
+            0.13958544232851236
+          ]
+        },
+        {
+          "cut": 48,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.4363825890180272,
+          "probabilities": [
+            0.9100261310478959,
+            0.08997386895210405
+          ]
+        },
+        {
+          "cut": 49,
+          "schmidt_rank": 2,
+          "entropy_bits": 0.3517741908965033,
+          "probabilities": [
+            0.9337491432212676,
+            0.06625085677873209
+          ]
+        },
+        {
+          "cut": 50,
+          "schmidt_rank": 1,
+          "entropy_bits": 3.2034265038149176e-16,
+          "probabilities": [
+            0.9999999999999998
+          ]
+        },
+        {
+          "cut": 51,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 52,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 53,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 54,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        },
+        {
+          "cut": 55,
+          "schmidt_rank": 1,
+          "entropy_bits": -0.0,
+          "probabilities": [
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "protected": [
+    {
+      "diamond_rank": 8,
+      "local_symbol_sizes": [
+        2,
+        3,
+        2
+      ],
+      "nonzero_diamond_patterns": 2,
+      "logical_dimension": 27,
+      "physical_dimension": 19683,
+      "triple_centered_norm": 1.5153535218873175,
+      "six_share_direct_support_lower_bound": 6,
+      "pair_choice_unitary_checks": 81,
+      "max_unitary_residual": 5.531429052124158e-17,
+      "exact_one_share_detection_residual": 1.1102230246251565e-16,
+      "arbitrary_time_three_flagged_loss_checks": 27,
+      "arbitrary_time_loss_purification_error": 1.5826835946550106e-16,
+      "occupancy_patterns": 64,
+      "occupancy_pair_lift_checks": 216,
+      "occupancy_weighted_generator_error": 2.19687506927747e-16
+    },
+    {
+      "diamond_rank": 13,
+      "local_symbol_sizes": [
+        3,
+        3,
+        3
+      ],
+      "nonzero_diamond_patterns": 3,
+      "logical_dimension": 27,
+      "physical_dimension": 19683,
+      "triple_centered_norm": 2.000000000000001,
+      "six_share_direct_support_lower_bound": 6,
+      "pair_choice_unitary_checks": 81,
+      "max_unitary_residual": 7.303886282436042e-17,
+      "exact_one_share_detection_residual": 1.1102230246251565e-16,
+      "arbitrary_time_three_flagged_loss_checks": 27,
+      "arbitrary_time_loss_purification_error": 2.1317355818838904e-16,
+      "occupancy_patterns": 64,
+      "occupancy_pair_lift_checks": 216,
+      "occupancy_weighted_generator_error": 1.063266573411185e-16
+    }
+  ],
+  "causal_depth": [
+    {
+      "events": 6,
+      "histories": 10,
+      "causal_chain_depth": 4,
+      "chain": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "normalized_max_hop": 1,
+      "commutator_norm": 1.5451297313568182,
+      "refined_norm_bound": 1.7320508075688774,
+      "universal_bound": 2.0,
+      "refined_time_bound": 2.309401076758503,
+      "actual_transfer_time": 3.847649490485592,
+      "QFI": 4.000000000000001,
+      "max_count_FI_error": 3.1086244689504383e-15,
+      "opposite_time_alias_residual": 4.440892098500626e-16,
+      "single_shot_cramer_rao_sd": 0.5,
+      "actual_ratio_to_bound": 1.923824745242796,
+      "completion_probability": 0.9999999999999996
+    },
+    {
+      "events": 10,
+      "histories": 16,
+      "causal_chain_depth": 7,
+      "chain": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8,
+        9
+      ],
+      "normalized_max_hop": 1,
+      "commutator_norm": 1.5120900623787725,
+      "refined_norm_bound": 1.8793852415718169,
+      "universal_bound": 3.5,
+      "refined_time_bound": 3.7246222036656924,
+      "actual_transfer_time": 6.664324407237548,
+      "QFI": 2.2222222222222228,
+      "max_count_FI_error": 1.3322676295501878e-15,
+      "opposite_time_alias_residual": 3.3306690738754696e-16,
+      "single_shot_cramer_rao_sd": 0.6708203932499368,
+      "actual_ratio_to_bound": 1.9040926877821567,
+      "completion_probability": 1.0000000000000004
+    },
+    {
+      "events": 16,
+      "histories": 27,
+      "causal_chain_depth": 11,
+      "chain": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        14,
+        15
+      ],
+      "normalized_max_hop": 1,
+      "commutator_norm": 1.5181608260911936,
+      "refined_norm_bound": 1.941883634852104,
+      "universal_bound": 5.5,
+      "refined_time_bound": 5.6646030702235,
+      "actual_transfer_time": 10.17992368396926,
+      "QFI": 1.523809523809524,
+      "max_count_FI_error": 4.440892098500626e-16,
+      "opposite_time_alias_residual": 3.3306690738754696e-16,
+      "single_shot_cramer_rao_sd": 0.8100925873009825,
+      "actual_ratio_to_bound": 1.8508952152671383,
+      "completion_probability": 1.0000000000000013
+    },
+    {
+      "events": 27,
+      "histories": 56,
+      "causal_chain_depth": 17,
+      "chain": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        15,
+        17,
+        19,
+        21,
+        23,
+        24,
+        25,
+        26
+      ],
+      "normalized_max_hop": 1,
+      "commutator_norm": 1.5609502146954766,
+      "refined_norm_bound": 1.9727226068054446,
+      "universal_bound": 8.5,
+      "refined_time_bound": 8.617531903042964,
+      "actual_transfer_time": 15.390597961942367,
+      "QFI": 1.1250000000000002,
+      "max_count_FI_error": 8.881784197001252e-16,
+      "opposite_time_alias_residual": 3.677613769070831e-16,
+      "single_shot_cramer_rao_sd": 0.9428090415820632,
+      "actual_ratio_to_bound": 1.8106585837579257,
+      "completion_probability": 0.9999999999999993
+    },
+    {
+      "events": 56,
+      "histories": 232,
+      "causal_chain_depth": 28,
+      "chain": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28,
+        31,
+        34,
+        37,
+        40,
+        43,
+        45,
+        47,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "normalized_max_hop": 1,
+      "commutator_norm": 1.590584280699843,
+      "refined_norm_bound": 1.9890437907365466,
+      "universal_bound": 14.0,
+      "refined_time_bound": 14.07711591388923,
+      "actual_transfer_time": 25.32832971340211,
+      "QFI": 0.8615384615384617,
+      "max_count_FI_error": 8.881784197001252e-16,
+      "opposite_time_alias_residual": 1.6837575035405158e-16,
+      "single_shot_cramer_rao_sd": 1.0773645092141682,
+      "actual_ratio_to_bound": 1.8091664081001506,
+      "completion_probability": 1.0000000000000013
+    }
+  ],
+  "homogeneous_head": [
+    {
+      "sites": 4096,
+      "distance": 1,
+      "position_width_parameter": 0.0,
+      "time": 0.5,
+      "target_translation_fidelity": 0.19364451801445906,
+      "norm_error": 1.0582527243102815,
+      "cubic_dispersion_bound": 1.953212652517885
+    },
+    {
+      "sites": 4096,
+      "distance": 1,
+      "position_width_parameter": 4.0,
+      "time": 0.5,
+      "target_translation_fidelity": 0.9999984278187666,
+      "norm_error": 0.0012538667612861144,
+      "cubic_dispersion_bound": 0.0012607367663435612
+    },
+    {
+      "sites": 4096,
+      "distance": 1,
+      "position_width_parameter": 8.0,
+      "time": 0.5,
+      "target_translation_fidelity": 0.9999999752325267,
+      "norm_error": 0.00015737685262182514,
+      "cubic_dispersion_bound": 0.00015759209579294505
+    },
+    {
+      "sites": 4096,
+      "distance": 1,
+      "position_width_parameter": 16.0,
+      "time": 0.5,
+      "target_translation_fidelity": 0.9999999996122138,
+      "norm_error": 1.9692280636074682e-05,
+      "cubic_dispersion_bound": 1.9699011974118117e-05
+    },
+    {
+      "sites": 4096,
+      "distance": 1,
+      "position_width_parameter": 32.0,
+      "time": 0.5,
+      "target_translation_fidelity": 0.9999999999939373,
+      "norm_error": 2.462166102163488e-06,
+      "cubic_dispersion_bound": 2.4623764967647655e-06
+    },
+    {
+      "sites": 4096,
+      "distance": 32,
+      "position_width_parameter": 0.0,
+      "time": 16.0,
+      "target_translation_fidelity": 0.0198455316345024,
+      "norm_error": 1.3108209873909065,
+      "cubic_dispersion_bound": 62.50280488057232
+    },
+    {
+      "sites": 4096,
+      "distance": 32,
+      "position_width_parameter": 4.0,
+      "time": 16.0,
+      "target_translation_fidelity": 0.9984004004357009,
+      "norm_error": 0.04000299683926289,
+      "cubic_dispersion_bound": 0.04034357652299396
+    },
+    {
+      "sites": 4096,
+      "distance": 32,
+      "position_width_parameter": 8.0,
+      "time": 16.0,
+      "target_translation_fidelity": 0.9999746407296526,
+      "norm_error": 0.005035814842004824,
+      "cubic_dispersion_bound": 0.0050429470653742415
+    },
+    {
+      "sites": 4096,
+      "distance": 32,
+      "position_width_parameter": 16.0,
+      "time": 16.0,
+      "target_translation_fidelity": 0.999999602907866,
+      "norm_error": 0.0006301524996982454,
+      "cubic_dispersion_bound": 0.0006303683831717798
+    },
+    {
+      "sites": 4096,
+      "distance": 32,
+      "position_width_parameter": 32.0,
+      "time": 16.0,
+      "target_translation_fidelity": 0.9999999937922437,
+      "norm_error": 7.878931432889976e-05,
+      "cubic_dispersion_bound": 7.87960478964725e-05
+    },
+    {
+      "sites": 4096,
+      "distance": 128,
+      "position_width_parameter": 0.0,
+      "time": 64.0,
+      "target_translation_fidelity": 0.007877482691055383,
+      "norm_error": 1.3499961599770893,
+      "cubic_dispersion_bound": 250.01121952228928
+    },
+    {
+      "sites": 4096,
+      "distance": 128,
+      "position_width_parameter": 4.0,
+      "time": 64.0,
+      "target_translation_fidelity": 0.976521442682343,
+      "norm_error": 0.15368152106143343,
+      "cubic_dispersion_bound": 0.16137430609197584
+    },
+    {
+      "sites": 4096,
+      "distance": 128,
+      "position_width_parameter": 8.0,
+      "time": 64.0,
+      "target_translation_fidelity": 0.9995948798519333,
+      "norm_error": 0.020128616121440852,
+      "cubic_dispersion_bound": 0.020171788261496966
+    },
+    {
+      "sites": 4096,
+      "distance": 128,
+      "position_width_parameter": 16.0,
+      "time": 64.0,
+      "target_translation_fidelity": 0.9999936466808458,
+      "norm_error": 0.0025205811324048124,
+      "cubic_dispersion_bound": 0.002521473532687119
+    },
+    {
+      "sites": 4096,
+      "distance": 128,
+      "position_width_parameter": 32.0,
+      "time": 64.0,
+      "target_translation_fidelity": 0.9999999006759406,
+      "norm_error": 0.0003151572008405725,
+      "cubic_dispersion_bound": 0.00031518419158589
+    },
+    {
+      "sites": 4096,
+      "distance": 512,
+      "position_width_parameter": 0.0,
+      "time": 256.0,
+      "target_translation_fidelity": 0.0031262898185510694,
+      "norm_error": 1.3741082673973128,
+      "cubic_dispersion_bound": 1000.0448780891571
+    },
+    {
+      "sites": 4096,
+      "distance": 512,
+      "position_width_parameter": 4.0,
+      "time": 256.0,
+      "target_translation_fidelity": 0.8048941020096565,
+      "norm_error": 0.45352198257071064,
+      "cubic_dispersion_bound": 0.6454972243679034
+    },
+    {
+      "sites": 4096,
+      "distance": 512,
+      "position_width_parameter": 8.0,
+      "time": 256.0,
+      "target_translation_fidelity": 0.9936717713745892,
+      "norm_error": 0.07961326553126565,
+      "cubic_dispersion_bound": 0.08068715304598786
+    },
+    {
+      "sites": 4096,
+      "distance": 512,
+      "position_width_parameter": 16.0,
+      "time": 256.0,
+      "target_translation_fidelity": 0.9998983865392126,
+      "norm_error": 0.010080478274471187,
+      "cubic_dispersion_bound": 0.010085894130748476
+    },
+    {
+      "sites": 4096,
+      "distance": 512,
+      "position_width_parameter": 32.0,
+      "time": 256.0,
+      "target_translation_fidelity": 0.9999984108247638,
+      "norm_error": 0.0012606251889972085,
+      "cubic_dispersion_bound": 0.00126073676634356
+    },
+    {
+      "sites": 4096,
+      "distance": 1024,
+      "position_width_parameter": 0.0,
+      "time": 512.0,
+      "target_translation_fidelity": 0.001969446835916886,
+      "norm_error": 1.3824771606578319,
+      "cubic_dispersion_bound": 2000.0897561783142
+    },
+    {
+      "sites": 4096,
+      "distance": 1024,
+      "position_width_parameter": 4.0,
+      "time": 512.0,
+      "target_translation_fidelity": 0.6296423162566464,
+      "norm_error": 0.6426506955576774,
+      "cubic_dispersion_bound": 1.2909944487358067
+    },
+    {
+      "sites": 4096,
+      "distance": 1024,
+      "position_width_parameter": 8.0,
+      "time": 512.0,
+      "target_translation_fidelity": 0.976367143011155,
+      "norm_error": 0.15418871442384924,
+      "cubic_dispersion_bound": 0.16137430609197573
+    },
+    {
+      "sites": 4096,
+      "distance": 1024,
+      "position_width_parameter": 16.0,
+      "time": 512.0,
+      "target_translation_fidelity": 0.9995940521314853,
+      "norm_error": 0.020149170585820886,
+      "cubic_dispersion_bound": 0.020171788261496952
+    },
+    {
+      "sites": 4096,
+      "distance": 1024,
+      "position_width_parameter": 32.0,
+      "time": 512.0,
+      "target_translation_fidelity": 0.9999936434232705,
+      "norm_error": 0.00252122724698422,
+      "cubic_dispersion_bound": 0.00252147353268712
+    }
+  ]
+}

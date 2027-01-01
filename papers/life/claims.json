@@ -17715,5 +17715,152 @@
   "status": "theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/force/native_penalty.py",
   "kill": "incorrect joint eigenspaces, spectral Grams or native force contrast"
+ },
+ {
+  "id": "L2532",
+  "claim": "Full non-diagonal normal-coordinate metric-jet quotient has exact ranks30 and6 with Ricci annihilating cubic gauge shifts; unique local two-derivative scalar curvature within covariance ansatz",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/gravity/gravity.py",
+  "kill": "different exact jet ranks or invariant scalar"
+ },
+ {
+  "id": "L2533",
+  "claim": "Unrestricted nonlinear continuum constraint bracket forces ADM trace coefficient 1/(d−1) and common scalar Maxwell cone, including Gauss contribution",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/gravity/gravity.py",
+  "kill": "nonclosing full tensor bracket on arbitrary fields or different trace coefficient"
+ },
+ {
+  "id": "L2534",
+  "claim": "Actual finite-grid gradients violate uniform hypersurface closure near cutoff; commutative finite pointwise function algebra admits no nonzero derivations",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/gravity/gravity.py",
+  "kill": "finite Leibniz derivation or failed alias witness"
+ },
+ {
+  "id": "L2535",
+  "claim": "Nonzero charged Hopf raw-shape bracket gives explicit on-constraint-surface ADM anomaly and nontrivial twistor orbit bundle",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/gravity/gravity.py",
+  "kill": "zero anomaly at supplied configuration or trivial orbit bundle"
+ },
+ {
+  "id": "L2536",
+  "claim": "Static Kramers symmetric spectral force response scalar but circular drive distinguishes doublet, with exact sign-dependent Rabi transition",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/reciprocal/reciprocal.py",
+  "kill": "non-scalar symmetric Kramers compression or wrong Rabi sign split"
+ },
+ {
+  "id": "L2537",
+  "claim": "Fixed rank-one reciprocal conjugate attraction strictly aligns Clifford frames and locks angular stiffness to half coupling times quantum metric",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/reciprocal/reciprocal.py",
+  "kill": "different secular equation or alignment minimum"
+ },
+ {
+  "id": "L2538",
+  "claim": "Same five elementary quadrupole contractions universally select relative alignment with neutral metric m and stiffness 4Jm(1−m)",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/reciprocal/reciprocal.py",
+  "kill": "failed 16D block certificate, Schur bound or finite angle stiffness"
+ },
+ {
+  "id": "L2539",
+  "claim": "Positive conjugate-pair Duhamel word Gram proves strict relative alignment at every positive inverse temperature",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/reciprocal/reciprocal.py",
+  "kill": "failed positive Gram expansion or one-word partition bound"
+ },
+ {
+  "id": "L2540",
+  "claim": "Reciprocal neutral and adjoint holonomies separate; same quadrupole exchange on aligned network yields leading antiferromagnetic singlet projector terms",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/reciprocal/reciprocal.py",
+  "kill": "different doubled holonomy trace pairing or tangent exchange Gram"
+ },
+ {
+  "id": "L2541",
+  "claim": "Native central permutation parent makes arbitrary one-correctable-replica reciprocal dynamics factor exactly in the accessible cyclic syndrome space",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/force/dynamics.py",
+  "kill": "nontrivial logical action in single-replica syndrome factor"
+ },
+ {
+  "id": "L2542",
+  "claim": "Actual native repeated joint-error subcodes acquire all-order transparency with positive seven-ray equal-gap repair; signed support6 and positive class support10 sharp within architecture",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/force/repair.py",
+  "kill": "incorrect Specht gap, support obstruction or ground-code kernel"
+ },
+ {
+  "id": "L2543",
+  "claim": "Any locally free two-term line monad on smooth quintic has no H1(V*) conjugates; low-scale soft quadratic cannot repair old chiral D-flat height",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/matter/matter.md",
+  "kill": "intermediate line-bundle cohomology or invalid radial inequality"
+ },
+ {
+  "id": "L2544",
+  "claim": "Explicit stable equivariant three-term rank3 quintic monad yields four27 plus one conjugate27, net3 with Chern and projective-map certificates",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/matter/extra.py",
+  "kill": "failed fg=0, projective bundle, stability or invariant cohomology count"
+ },
+ {
+  "id": "L2545",
+  "claim": "Exact E6 order-five conjugate-height alignment census gives848 configurations with twelve visible gauge generators and available conjugate singlets",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/matter/heightpairs.py",
+  "kill": "different actual root/weight phase census or noncancelable visible D moment"
+ },
+ {
+  "id": "L2546",
+  "claim": "Sign-free unbound dilute reciprocal charge soft mode occupation bounded by O(n/L) via hybrid diamagnetism and trial energy",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/photon/unboundpole.py",
+  "kill": "failed diamagnetic inequality or soft mode occupation bound"
+ },
+ {
+  "id": "L2547",
+  "claim": "Nonlinear compact open-cubic weak-compactness limit retains two soft magnetic poles with unbound dilute matter; fixed-coupling matter-phase static bound",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/photon/unboundpole.py",
+  "kill": "failure of compact transfer, magnetic residue or static stiffness inequality"
+ },
+ {
+  "id": "L2548",
+  "claim": "Actual monad unweighted trace metric requires exactly four rational Euclidean copies; positive oscillator spectrum prevents exact nonzero lattice-preserving revival",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/geometry/geometry.py",
+  "kill": "Hasse-symbol error, failed rational isometry or commensurate conjugate frequencies"
+ },
+ {
+  "id": "L2549",
+  "claim": "Genus-six Bell triangle yields protected [[6,2,2]] action; second-order native SWAP Lie algebra dimension9 with invariant singlet and triplet u3",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/geometry/geometry.py",
+  "kill": "incorrect code distance, swap denominator or Lie closure"
+ },
+ {
+  "id": "L2550",
+  "claim": "Legal history MPS compressed rank alphabet and reversible local count sweep; projected three-record diamond needs six-share support with flagged recovery in supplied code",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/history/history.py",
+  "kill": "wrong rank alphabet, Schmidt ranks or support/erasure certificate"
+ },
+ {
+  "id": "L2551",
+  "claim": "Bounded ideal exchange rate yields causal-depth speed limit; count Fisher information saturates coherent clock QFI but opposite orientations alias in all classical probabilities",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/history/history.py",
+  "kill": "failed commutator bound or Fisher/overlap identity"
+ },
+ {
+  "id": "L2552",
+  "claim": "Supplied scalar Laplace-type spectral syndrome vacuum produces curvature and magnetic signs with heat-kernel coefficient controlled by nonminimal coupling and regulator",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/full_reciprocal_20270101/gravity/gravity.py",
+  "kill": "wrong regulated spectral coefficients or sign-control comparator"
  }
 ]
