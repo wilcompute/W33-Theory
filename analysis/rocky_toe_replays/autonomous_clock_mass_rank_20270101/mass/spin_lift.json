@@ -1,0 +1,111 @@
+{
+  "binary_tetra_group": 24,
+  "multiplication_checks": 576,
+  "max_group_residual": 2.220446049250313e-16,
+  "spinorial_decomposition": [
+    2,
+    2,
+    2
+  ],
+  "octahedron_vertices": 6,
+  "edges": 12,
+  "trace": 0,
+  "trace_square": 24,
+  "adjacency_spectrum": [
+    -1.4142135623730951,
+    -1.4142135623730951,
+    -1.4142135623730951,
+    -1.4142135623730951,
+    2.8284271247461903,
+    2.8284271247461903
+  ],
+  "two_fermion_vacuum": -5.656854249492381,
+  "flat_vacuum": -4.0,
+  "proof": "S^2/2+S^2/4<=Tr A^2=24, tight frame saturates; equality iff three qubit MUB",
+  "max_random_top_two_sum": 5.354831305272422,
+  "triangular_flux": [
+    {
+      "face": [
+        0,
+        1,
+        2
+      ],
+      "phase": 0.7853981633974483
+    },
+    {
+      "face": [
+        0,
+        3,
+        1
+      ],
+      "phase": 0.7853981633974483
+    },
+    {
+      "face": [
+        0,
+        2,
+        4
+      ],
+      "phase": 0.7853981633974483
+    },
+    {
+      "face": [
+        0,
+        4,
+        3
+      ],
+      "phase": 0.7853981633974483
+    },
+    {
+      "face": [
+        1,
+        5,
+        2
+      ],
+      "phase": 0.7853981633974483
+    },
+    {
+      "face": [
+        1,
+        3,
+        5
+      ],
+      "phase": 0.7853981633974483
+    },
+    {
+      "face": [
+        2,
+        5,
+        4
+      ],
+      "phase": 0.7853981633974483
+    },
+    {
+      "face": [
+        3,
+        4,
+        5
+      ],
+      "phase": 0.7853981633974483
+    }
+  ],
+  "chern_number": 1,
+  "equator_holonomy": -1,
+  "complex_conjugate_chern": -1,
+  "matching_spinor_rotation_checks": 24,
+  "raw_collision_covariance_residual": 1.1102230246251565e-16,
+  "signed_gap_spectrum": [
+    0.0007449081345180297,
+    0.0840213150677117,
+    0.40520232209608825,
+    4.394941527874562,
+    4.422642119613843,
+    5.897099965673028,
+    5.974785060954565,
+    7.306930656515963,
+    7.879619054332251
+  ],
+  "weighted_geometry_controls": 25,
+  "rotor_bound_constant": 10.676521683618143,
+  "rotor_scope": "seven independent cycle angles, supplied positive kinetic; full two-fermion matrix potential, no BO"
+}

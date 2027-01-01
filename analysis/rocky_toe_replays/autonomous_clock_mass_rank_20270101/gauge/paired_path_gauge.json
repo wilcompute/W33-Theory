@@ -1,0 +1,325 @@
+{
+  "scope": "Full finite Gauss sector of paired-path light orbitals; gauge field spin links dynamical but no separate heavy plaquette Hamiltonian on this open chain.",
+  "cases": [
+    {
+      "path": 3,
+      "spin": 0.5,
+      "states": 18,
+      "leading_signed_transfer": -2.0,
+      "expected_magnitude": 2.0,
+      "reflection_particle_hole_commutation_sign": 1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.005255517402668916,
+            -0.004756779759825177
+          ],
+          "half_splitting": 0.00024936882142186957,
+          "half_splitting_over_tN": 1.994950571374956,
+          "low_subspace_weight": 0.9949912192375192
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.022072778742232176,
+            -0.018114305297699567
+          ],
+          "half_splitting": 0.0019792367222663046,
+          "half_splitting_over_tN": 1.979236722266304,
+          "low_subspace_weight": 0.9798873328675812
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.09647575565285708,
+            -0.065923005872912
+          ],
+          "half_splitting": 0.015276374889972542,
+          "half_splitting_over_tN": 1.9095468612465674,
+          "low_subspace_weight": 0.9197816061816336
+        }
+      ]
+    },
+    {
+      "path": 4,
+      "spin": 0.5,
+      "states": 54,
+      "leading_signed_transfer": 0.0,
+      "expected_magnitude": 0.0,
+      "reflection_particle_hole_commutation_sign": -1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.005006269410680096,
+            -0.0050062694106795345
+          ],
+          "half_splitting": 2.8059152223924855e-16,
+          "half_splitting_over_tN": 4.489464355827976e-11,
+          "low_subspace_weight": 0.9949905889955384
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.020101218410482298,
+            -0.02010121841048011
+          ],
+          "half_splitting": 1.0946105133413653e-15,
+          "half_splitting_over_tN": 1.0946105133413651e-11,
+          "low_subspace_weight": 0.9798479116635901
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.0816711759983378,
+            -0.08167117599833724
+          ],
+          "half_splitting": 2.7755575615628914e-16,
+          "half_splitting_over_tN": 1.7347234759768068e-13,
+          "low_subspace_weight": 0.9175248831118027
+        }
+      ]
+    },
+    {
+      "path": 5,
+      "spin": 0.5,
+      "states": 162,
+      "leading_signed_transfer": -2.0,
+      "expected_magnitude": 2.0,
+      "reflection_particle_hole_commutation_sign": 1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.005006896189197358,
+            -0.005005643072165903
+          ],
+          "half_splitting": 6.265585157272553e-07,
+          "half_splitting_over_tN": 2.0049872503272166,
+          "low_subspace_weight": 0.9949905876310456
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.020121472750425116,
+            -0.020081077078431323
+          ],
+          "half_splitting": 2.0197835996896285e-05,
+          "half_splitting_over_tN": 2.019783599689628,
+          "low_subspace_weight": 0.9798475666502152
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.08234989468638494,
+            -0.08102149745154337
+          ],
+          "half_splitting": 0.0006641986174207859,
+          "half_splitting_over_tN": 2.075620679439955,
+          "low_subspace_weight": 0.9174424076907557
+        }
+      ]
+    },
+    {
+      "path": 5,
+      "spin": 1.5,
+      "states": 250,
+      "leading_signed_transfer": -2.0,
+      "expected_magnitude": 2.0,
+      "reflection_particle_hole_commutation_sign": 1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.0050068991370820016,
+            -0.005005646014153048
+          ],
+          "half_splitting": 6.26561464476573e-07,
+          "half_splitting_over_tN": 2.004996686325033,
+          "low_subspace_weight": 0.9949905773361062
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.02012166580701738,
+            -0.020081267056558903
+          ],
+          "half_splitting": 2.0199375229238564e-05,
+          "half_splitting_over_tN": 2.019937522923856,
+          "low_subspace_weight": 0.9798468994576257
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.08236391961993902,
+            -0.0810338166630031
+          ],
+          "half_splitting": 0.0006650514784679595,
+          "half_splitting_over_tN": 2.078285870212373,
+          "low_subspace_weight": 0.9173970287438525
+        }
+      ]
+    },
+    {
+      "path": 5,
+      "spin": 8.5,
+      "states": 252,
+      "leading_signed_transfer": -2.0,
+      "expected_magnitude": 2.0,
+      "reflection_particle_hole_commutation_sign": 1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.005006900072934118,
+            -0.00500564694813045
+          ],
+          "half_splitting": 6.265624018339695e-07,
+          "half_splitting_over_tN": 2.004999685868702,
+          "low_subspace_weight": 0.9949905740660632
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.020121727455113578,
+            -0.020081327716757056
+          ],
+          "half_splitting": 2.0199869178260874e-05,
+          "half_splitting_over_tN": 2.019986917826087,
+          "low_subspace_weight": 0.97984668593159
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.08236852403149345,
+            -0.08103785048284723
+          ],
+          "half_splitting": 0.0006653367743231081,
+          "half_splitting_over_tN": 2.0791774197597124,
+          "low_subspace_weight": 0.9173819859936638
+        }
+      ]
+    },
+    {
+      "path": 6,
+      "spin": 1.5,
+      "states": 900,
+      "leading_signed_transfer": 0.0,
+      "expected_magnitude": 0.0,
+      "reflection_particle_hole_commutation_sign": -1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.005006272576843579,
+            -0.00500627257684232
+          ],
+          "half_splitting": 6.292709409105868e-16,
+          "half_splitting_over_tN": 4.027334021827754e-08,
+          "low_subspace_weight": 0.994990577324189
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.02010146771734619,
+            -0.02010146771734222
+          ],
+          "half_splitting": 1.9845236565174673e-15,
+          "half_splitting_over_tN": 1.9845236565174665e-09,
+          "low_subspace_weight": 0.9798468870344066
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.08170032220519542,
+            -0.0817003222051932
+          ],
+          "half_splitting": 1.1102230246251565e-15,
+          "half_splitting_over_tN": 1.7347234759768064e-11,
+          "low_subspace_weight": 0.9173834250317218
+        }
+      ]
+    },
+    {
+      "path": 7,
+      "spin": 0.5,
+      "states": 1458,
+      "leading_signed_transfer": -2.0,
+      "expected_magnitude": 2.0,
+      "reflection_particle_hole_commutation_sign": 1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.0050062712062370306,
+            -0.005006268057681337
+          ],
+          "half_splitting": 1.5742778469718388e-09,
+          "half_splitting_over_tN": 2.015075644123953,
+          "low_subspace_weight": 0.994990587618808
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.02010148238661018,
+            -0.020101070142950688
+          ],
+          "half_splitting": 2.0612182974506787e-07,
+          "half_splitting_over_tN": 2.061218297450678,
+          "low_subspace_weight": 0.9798475538009936
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.08171620303327261,
+            -0.08165833761403231
+          ],
+          "half_splitting": 2.893270962014971e-05,
+          "half_splitting_over_tN": 2.2603679390741953,
+          "low_subspace_weight": 0.9174279530479257
+        }
+      ]
+    },
+    {
+      "path": 7,
+      "spin": 2.5,
+      "states": 3430,
+      "leading_signed_transfer": -2.0,
+      "expected_magnitude": 2.0,
+      "reflection_particle_hole_commutation_sign": 1,
+      "controls": [
+        {
+          "t_over_delta": 0.05,
+          "lowest_pair": [
+            -0.0050062746973949645,
+            -0.005006271548823155
+          ],
+          "half_splitting": 1.5742859047623847e-09,
+          "half_splitting_over_tN": 2.0150859580958516,
+          "low_subspace_weight": 0.9949905754136439
+        },
+        {
+          "t_over_delta": 0.1,
+          "lowest_pair": [
+            -0.02010170956456956,
+            -0.02010129728360901
+          ],
+          "half_splitting": 2.0614048027584042e-07,
+          "half_splitting_over_tN": 2.0614048027584033,
+          "low_subspace_weight": 0.9798467623707907
+        },
+        {
+          "t_over_delta": 0.2,
+          "lowest_pair": [
+            -0.08173183981314862,
+            -0.08167388554143214
+          ],
+          "half_splitting": 2.89771358582408e-05,
+          "half_splitting_over_tN": 2.263838738925062,
+          "low_subspace_weight": 0.9173743993472717
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "observed": {
+    "electron_MeV": "51099895069/100000000000",
+    "muon_MeV": "211316751/2000000",
+    "tau_MeV": "177693/100",
+    "generous_halfwidths": [
+      "3/2000000",
+      "23/1000000",
+      "9/10"
+    ]
+  },
+  "e_over_tau_interval": [
+    0.0002874276228267045,
+    0.0002877206188465285
+  ],
+  "mu_over_tau_interval": [
+    0.05943107749334863,
+    0.059491336576521794
+  ],
+  "middle_strength_interval": [
+    15.753218049937313,
+    15.770314501759048
+  ],
+  "q2_minors_signs": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "q3_minors_signs": [
+    1,
+    1,
+    1,
+    1,
+    -1
+  ],
+  "q2_extremal_gap": 0.00044795555818249425,
+  "q3_extremal_gap": 0.0002736825579668599,
+  "conditional_values": [
+    {
+      "q": 1,
+      "conditional_e_over_tau": 0.0006498119704650276,
+      "observed_over_prediction": 0.4425496292886341,
+      "conditional_cross_ratio": 0.18378941205701377
+    },
+    {
+      "q": 2,
+      "conditional_e_over_tau": 0.0004484353398119548,
+      "observed_over_prediction": 0.6412831931515591,
+      "conditional_cross_ratio": 0.12683310125950045
+    },
+    {
+      "q": 3,
+      "conditional_e_over_tau": 0.00027338863348829893,
+      "observed_over_prediction": 1.0518873552543766,
+      "conditional_cross_ratio": 0.0773238082639924
+    },
+    {
+      "q": 4,
+      "conditional_e_over_tau": 0.0001777168324454608,
+      "observed_over_prediction": 1.6181587454574282,
+      "conditional_cross_ratio": 0.050264497473648716
+    },
+    {
+      "q": 5,
+      "conditional_e_over_tau": 0.00012333159885594475,
+      "observed_over_prediction": 2.331714250883186,
+      "conditional_cross_ratio": 0.03488246303859908
+    },
+    {
+      "q": 7,
+      "conditional_e_over_tau": 6.859160199683443e-05,
+      "observed_over_prediction": 4.192554748172913,
+      "conditional_cross_ratio": 0.0194000892196943
+    },
+    {
+      "q": 9,
+      "conditional_e_over_tau": 4.3389769325705965e-05,
+      "observed_over_prediction": 6.627692451599267,
+      "conditional_cross_ratio": 0.012272134949982638
+    },
+    {
+      "q": 11,
+      "conditional_e_over_tau": 2.9845154607058858e-05,
+      "observed_over_prediction": 9.635535497229387,
+      "conditional_cross_ratio": 0.00844124711038581
+    },
+    {
+      "q": 13,
+      "conditional_e_over_tau": 2.1760330274238336e-05,
+      "observed_over_prediction": 13.215518469270137,
+      "conditional_cross_ratio": 0.006154577768714622
+    }
+  ],
+  "scope": "Exact falsifier of direct same-scale positive m=2 Gaussian-Pascal ladder assignment for any prime-power q and any common coupling ratio. Not a fit, not a running Yukawa or actual mass law."
+}

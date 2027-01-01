@@ -1,0 +1,807 @@
+{
+  "static_phase_local_optimizations": [
+    {
+      "bridge": 0.012345679012345678,
+      "scan": [
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "energy": -41.53288419580795,
+          "starting_MUB_energy": -41.53288419580126,
+          "gradient": 7.07032288981519e-09,
+          "count_average": 6.000001835151706,
+          "count_variance": 2.7791154789420097e-06,
+          "edge_defect": 6.650680006714538e-12,
+          "Gram_defect_squared": 5.6407750662465425e-11
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "energy": -41.532884195807945,
+          "starting_MUB_energy": -41.53288419580127,
+          "gradient": 1.3323252303686082e-09,
+          "count_average": 6.00000183515171,
+          "count_variance": 2.779115482038491e-06,
+          "edge_defect": 6.655120898813038e-12,
+          "Gram_defect_squared": 5.6456247973425935e-11
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "energy": -41.5027420856522,
+          "starting_MUB_energy": -41.50274208564494,
+          "gradient": 4.763683838669851e-10,
+          "count_average": 6.0000019323148965,
+          "count_variance": 2.8294657863862233e-06,
+          "edge_defect": 7.220002373742318e-12,
+          "Gram_defect_squared": 6.127034614213635e-11
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "energy": -41.50274208565219,
+          "starting_MUB_energy": -41.50274208564495,
+          "gradient": 5.296688887022575e-16,
+          "count_average": 6.0000019323148965,
+          "count_variance": 2.8294657904732318e-06,
+          "edge_defect": 7.225331444260519e-12,
+          "Gram_defect_squared": 6.1290331730449e-11
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "energy": -41.50274201543108,
+          "starting_MUB_energy": -41.50274201542461,
+          "gradient": 1.0296511010300962e-10,
+          "count_average": 6.00000179579242,
+          "count_variance": 2.7496143820086166e-06,
+          "edge_defect": 6.473932501194213e-12,
+          "Gram_defect_squared": 5.492239370538872e-11
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "energy": -41.50274201543108,
+          "starting_MUB_energy": -41.5027420154246,
+          "gradient": 5.161300319467981e-16,
+          "count_average": 6.000001795792413,
+          "count_variance": 2.749614389334354e-06,
+          "edge_defect": 6.473932501194213e-12,
+          "Gram_defect_squared": 5.4924814856970633e-11
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "energy": -41.50144037418626,
+          "starting_MUB_energy": -41.501440374179,
+          "gradient": 3.1558052515766554e-08,
+          "count_average": 6.000001928577415,
+          "count_variance": 2.807734623942043e-06,
+          "edge_defect": 7.16138259804211e-12,
+          "Gram_defect_squared": 6.076309018531668e-11
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "energy": -41.47269940283071,
+          "starting_MUB_energy": -41.47269940282365,
+          "gradient": 6.190433777272281e-09,
+          "count_average": 6.000001894921783,
+          "count_variance": 2.801409061644125e-06,
+          "edge_defect": 7.062794793455396e-12,
+          "Gram_defect_squared": 5.992384113364137e-11
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "energy": -41.4726994028307,
+          "starting_MUB_energy": -41.472699402823665,
+          "gradient": 2.4975786209603576e-08,
+          "count_average": 6.000001894921716,
+          "count_variance": 2.8014090116754153e-06,
+          "edge_defect": 6.9615424536095816e-12,
+          "Gram_defect_squared": 5.90739044518932e-11
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "energy": -41.46169814355311,
+          "starting_MUB_energy": -41.461698143545384,
+          "gradient": 8.776943794573182e-09,
+          "count_average": 6.000002001126757,
+          "count_variance": 2.8384634097582823e-06,
+          "edge_defect": 7.749356711883593e-12,
+          "Gram_defect_squared": 6.577148582568597e-11
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "energy": -41.46169813035735,
+          "starting_MUB_energy": -41.46169813035005,
+          "gradient": 7.151894438258733e-10,
+          "count_average": 6.000001943349013,
+          "count_variance": 2.8220345531775742e-06,
+          "edge_defect": 7.29993843151533e-12,
+          "Gram_defect_squared": 6.194925604375939e-11
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "energy": -41.42119424595692,
+          "starting_MUB_energy": -41.42119424594914,
+          "gradient": 2.128653454366977e-09,
+          "count_average": 6.000002016114571,
+          "count_variance": 2.852940977290247e-06,
+          "edge_defect": 7.760014852919994e-12,
+          "Gram_defect_squared": 6.58278084324801e-11
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "energy": -41.41001420174927,
+          "starting_MUB_energy": -41.41001420173778,
+          "gradient": 5.613198223971232e-09,
+          "count_average": 6.0000028298319705,
+          "count_variance": 3.7258170298166277e-06,
+          "edge_defect": 1.1448619829934614e-11,
+          "Gram_defect_squared": 9.713688544260043e-11
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "energy": -41.37272970875379,
+          "starting_MUB_energy": -41.3727297087416,
+          "gradient": 8.873030488357885e-11,
+          "count_average": 6.000002919963329,
+          "count_variance": 3.7708214945010587e-06,
+          "edge_defect": 1.2176037955669017e-11,
+          "Gram_defect_squared": 1.0331888220605358e-10
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "energy": -41.3727296681752,
+          "starting_MUB_energy": -41.3727296681637,
+          "gradient": 6.273898368561412e-16,
+          "count_average": 6.00000282989704,
+          "count_variance": 3.7257071330756147e-06,
+          "edge_defect": 1.1479706074624119e-11,
+          "Gram_defect_squared": 9.739130839127644e-11
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "energy": -41.334626958485295,
+          "starting_MUB_energy": -41.33462695847312,
+          "gradient": 2.3810342159917902e-15,
+          "count_average": 6.000002919973181,
+          "count_variance": 3.7707090227920292e-06,
+          "edge_defect": 1.2174261598829617e-11,
+          "Gram_defect_squared": 1.0332037563224889e-10
+        }
+      ]
+    },
+    {
+      "bridge": 0.1,
+      "scan": [
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "energy": -41.533631187366694,
+          "starting_MUB_energy": -41.53363115872078,
+          "gradient": 5.237538250806935e-10,
+          "count_average": 6.00012042994268,
+          "count_variance": 0.00018231886040309501,
+          "edge_defect": 2.865648696115386e-08,
+          "Gram_defect_squared": 2.43158335624045e-07
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "energy": -41.53363118736669,
+          "starting_MUB_energy": -41.53363115872078,
+          "gradient": 6.767312912019567e-10,
+          "count_average": 6.00012042994261,
+          "count_variance": 0.000182318860344078,
+          "edge_defect": 2.865637238613772e-08,
+          "Gram_defect_squared": 2.43157392282202e-07
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "energy": -41.503491996198875,
+          "starting_MUB_energy": -41.50349196510439,
+          "gradient": 5.580036522576754e-12,
+          "count_average": 6.000126806622813,
+          "count_variance": 0.00018562332007539262,
+          "edge_defect": 3.110627044833336e-08,
+          "Gram_defect_squared": 2.6394543579377706e-07
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "energy": -41.503491996198875,
+          "starting_MUB_energy": -41.503491965104374,
+          "gradient": 3.6181998050609153e-09,
+          "count_average": 6.000126806623255,
+          "count_variance": 0.00018562332046846534,
+          "edge_defect": 3.110699520192384e-08,
+          "Gram_defect_squared": 2.639516066453658e-07
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "energy": -41.50348738397612,
+          "starting_MUB_energy": -41.50348735611143,
+          "gradient": 6.2618403699581084e-09,
+          "count_average": 6.000117847160249,
+          "count_variance": 0.0001803835148339733,
+          "edge_defect": 2.787621955491204e-08,
+          "Gram_defect_squared": 2.3653759732564358e-07
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "energy": -41.50348738397612,
+          "starting_MUB_energy": -41.503487356111414,
+          "gradient": 1.1479513812891432e-10,
+          "count_average": 6.000117847159319,
+          "count_variance": 0.00018038351402214006,
+          "edge_defect": 2.7874705210706452e-08,
+          "Gram_defect_squared": 2.3652472912433947e-07
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "energy": -41.502188377341355,
+          "starting_MUB_energy": -41.50218834620934,
+          "gradient": 5.512201824061224e-12,
+          "count_average": 6.00012656166025,
+          "count_variance": 0.00018419846596952165,
+          "edge_defect": 3.114377200574836e-08,
+          "Gram_defect_squared": 2.642636652997869e-07
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "energy": -41.47344776820106,
+          "starting_MUB_energy": -41.47344773788052,
+          "gradient": 5.3261007120382015e-12,
+          "count_average": 6.000124352846163,
+          "count_variance": 0.00018378272109099807,
+          "edge_defect": 3.0331862355126304e-08,
+          "Gram_defect_squared": 2.573743699261779e-07
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "energy": -41.473447768201055,
+          "starting_MUB_energy": -41.47344773788052,
+          "gradient": 1.2759899535151955e-10,
+          "count_average": 6.000124352846196,
+          "count_variance": 0.00018378272111404907,
+          "edge_defect": 3.033190854040413e-08,
+          "Gram_defect_squared": 2.573747879272424e-07
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "energy": -41.462447903881966,
+          "starting_MUB_energy": -41.462447870732106,
+          "gradient": 1.451936548727154e-10,
+          "count_average": 6.000131323232931,
+          "count_variance": 0.00018621581094036693,
+          "edge_defect": 3.316273833320338e-08,
+          "Gram_defect_squared": 2.813951696141989e-07
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "energy": -41.46244703424891,
+          "starting_MUB_energy": -41.462447002830096,
+          "gradient": 5.496169480132232e-09,
+          "count_average": 6.000127530932781,
+          "count_variance": 0.0001851364472814955,
+          "edge_defect": 3.14301216164381e-08,
+          "Gram_defect_squared": 2.666934102954143e-07
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "energy": -41.42194491894013,
+          "starting_MUB_energy": -41.42194488548954,
+          "gradient": 7.981301618444826e-09,
+          "count_average": 6.0001323067033265,
+          "count_variance": 0.00018716545126243843,
+          "edge_defect": 3.346471455500932e-08,
+          "Gram_defect_squared": 2.8395754219599155e-07
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "energy": -41.41081500438307,
+          "starting_MUB_energy": -41.41081495497769,
+          "gradient": 1.5006593204045624e-11,
+          "count_average": 6.00018569767794,
+          "count_variance": 0.00024441268476483625,
+          "edge_defect": 4.9431049475856526e-08,
+          "Gram_defect_squared": 4.194363595930841e-07
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "energy": -41.37353312000031,
+          "starting_MUB_energy": -41.37353306758497,
+          "gradient": 3.1430320388963066e-09,
+          "count_average": 6.000191612982728,
+          "count_variance": 0.000247366229128897,
+          "edge_defect": 5.244343359578352e-08,
+          "Gram_defect_squared": 4.449972794721445e-07
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "energy": -41.373530453021466,
+          "starting_MUB_energy": -41.37353040361543,
+          "gradient": 1.499805835198281e-11,
+          "count_average": 6.0001857019456715,
+          "count_variance": 0.0002444054791842648,
+          "edge_defect": 4.943168985249713e-08,
+          "Gram_defect_squared": 4.1944180327417e-07
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "energy": -41.33543035339356,
+          "starting_MUB_energy": -41.33543030097929,
+          "gradient": 5.8393928885136e-12,
+          "count_average": 6.000191613627946,
+          "count_variance": 0.00024735885436738547,
+          "edge_defect": 5.24421883696391e-08,
+          "Gram_defect_squared": 4.449867226002293e-07
+        }
+      ]
+    },
+    {
+      "bridge": 1.0,
+      "scan": [
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "energy": -41.60885011562333,
+          "starting_MUB_energy": -41.60856290481142,
+          "gradient": 3.258861913872078e-12,
+          "count_average": 6.012295968667934,
+          "count_variance": 0.018031943849881008,
+          "edge_defect": 0.0002978936638031726,
+          "Gram_defect_squared": 0.002527711556965224
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "energy": -41.60885011562332,
+          "starting_MUB_energy": -41.60856290481142,
+          "gradient": 1.988658043794477e-09,
+          "count_average": 6.012295968617652,
+          "count_variance": 0.018031943807302074,
+          "edge_defect": 0.00029789358057374926,
+          "Gram_defect_squared": 0.002527710850758097
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "energy": -41.5790466726977,
+          "starting_MUB_energy": -41.578734550314614,
+          "gradient": 5.476509244300845e-16,
+          "count_average": 6.012951121769393,
+          "count_variance": 0.018370526014719973,
+          "edge_defect": 0.0003241907103115338,
+          "Gram_defect_squared": 0.002750849395909295
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "energy": -41.5790466726977,
+          "starting_MUB_energy": -41.5787345503146,
+          "gradient": 9.672143226925121e-11,
+          "count_average": 6.01295112176895,
+          "count_variance": 0.018370526014339358,
+          "edge_defect": 0.00032419070956901663,
+          "Gram_defect_squared": 0.002750849389589352
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "energy": -41.57853561530861,
+          "starting_MUB_energy": -41.578256257976804,
+          "gradient": 1.82901756240485e-09,
+          "count_average": 6.01203364946979,
+          "count_variance": 0.01784101953938111,
+          "edge_defect": 0.0002895824228277277,
+          "Gram_defect_squared": 0.0024571883387217567
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "energy": -41.57853561530861,
+          "starting_MUB_energy": -41.578256257976804,
+          "gradient": 1.8290176595492764e-09,
+          "count_average": 6.0120336494697915,
+          "count_variance": 0.017841019539379686,
+          "edge_defect": 0.00028958242282683955,
+          "Gram_defect_squared": 0.0024571883387213777
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "energy": -41.57756069801281,
+          "starting_MUB_energy": -41.57724800457811,
+          "gradient": 4.8426549783772595e-12,
+          "count_average": 6.0129290696855096,
+          "count_variance": 0.018237201462567642,
+          "edge_defect": 0.0003247473021614766,
+          "Gram_defect_squared": 0.0027555722343699613
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "energy": -41.54883956340631,
+          "starting_MUB_energy": -41.54853522757544,
+          "gradient": 2.226086912027252e-09,
+          "count_average": 6.012701780945173,
+          "count_variance": 0.018188922284654387,
+          "edge_defect": 0.0003159314704808125,
+          "Gram_defect_squared": 0.0026807674220221396
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "energy": -41.54883956340631,
+          "starting_MUB_energy": -41.548535227575435,
+          "gradient": 1.2982380419767164e-09,
+          "count_average": 6.012701781008604,
+          "count_variance": 0.01818892233874704,
+          "edge_defect": 0.0003159315774921012,
+          "Gram_defect_squared": 0.0026807683300187337
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "energy": -41.538036517139425,
+          "starting_MUB_energy": -41.53770317094935,
+          "gradient": 9.149418167543278e-10,
+          "count_average": 6.013420884658346,
+          "count_variance": 0.01844986275750595,
+          "edge_defect": 0.0003465622679721392,
+          "Gram_defect_squared": 0.002940678357442479
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "energy": -41.53791114083825,
+          "starting_MUB_energy": -41.53759559459556,
+          "gradient": 2.026447329384152e-09,
+          "count_average": 6.013027052297096,
+          "count_variance": 0.01832851286852595,
+          "edge_defect": 0.0003277832985899565,
+          "Gram_defect_squared": 0.0027813335182968295
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "energy": -41.49762663904138,
+          "starting_MUB_energy": -41.497290300009695,
+          "gradient": 9.256015287194176e-09,
+          "count_average": 6.013520329393135,
+          "count_variance": 0.018542310758637943,
+          "edge_defect": 0.0003497530832774487,
+          "Gram_defect_squared": 0.0029677533231267155
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "energy": -41.49152162371843,
+          "starting_MUB_energy": -41.49102929150139,
+          "gradient": 1.3910134618091225e-14,
+          "count_average": 6.018886292371774,
+          "count_variance": 0.024038429371885932,
+          "edge_defect": 0.0005184963992146407,
+          "Gram_defect_squared": 0.004399587838861252
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "energy": -41.45454766382889,
+          "starting_MUB_energy": -41.45402492826199,
+          "gradient": 2.002093329071118e-10,
+          "count_average": 6.019494504831694,
+          "count_variance": 0.02433925480929991,
+          "edge_defect": 0.0005512279454356062,
+          "Gram_defect_squared": 0.0046773242183825725
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "energy": -41.45423533107349,
+          "starting_MUB_energy": -41.453742991236254,
+          "gradient": 1.2894573978017302e-08,
+          "count_average": 6.018886717946989,
+          "count_variance": 0.02403776785447694,
+          "edge_defect": 0.0005185036990331682,
+          "Gram_defect_squared": 0.004399649779849344
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "energy": -41.41644326765059,
+          "starting_MUB_energy": -41.41592054201783,
+          "gradient": 7.2654947097733165e-09,
+          "count_average": 6.01949455916497,
+          "count_variance": 0.024338563059407063,
+          "edge_defect": 0.0005512170860848542,
+          "Gram_defect_squared": 0.004677232073695488
+        }
+      ]
+    }
+  ],
+  "spanning_tree": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "free_angles": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "rigorous_contact_interval": [
+    0,
+    0.015071077634206103
+  ],
+  "exact_count_margin": 0.030142155268412206,
+  "allocation_margin": 0.7797250762877603,
+  "dynamic_fixed_example": {
+    "bridge": 0.0013717421124828531,
+    "Z2_flip": 1.8816764231589208e-06,
+    "angle_kinetic": 2.8679719907924413e-10,
+    "excess": 0.001560076650376172,
+    "bad_sign_probability_bound": 0.05175730257122891,
+    "edge_defect_expectation_bound": 0.011318253699406922,
+    "Gram_defect_squared_expectation_bound": 0.09603856730448435
+  },
+  "scope": "continuous optimizations numerical (not global); rigorous bounds via Ky Fan and joint matter-field variational principle, supplied compact cycle-angle kinetic"
+}

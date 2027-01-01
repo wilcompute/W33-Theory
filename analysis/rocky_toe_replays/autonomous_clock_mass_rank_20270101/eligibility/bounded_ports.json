@@ -1,0 +1,809 @@
+{
+  "cycle_count_controls": [
+    {
+      "size": 2,
+      "levels_below_one": 1
+    },
+    {
+      "size": 3,
+      "levels_below_one": 1
+    },
+    {
+      "size": 4,
+      "levels_below_one": 1
+    },
+    {
+      "size": 5,
+      "levels_below_one": 1
+    },
+    {
+      "size": 6,
+      "levels_below_one": 1
+    },
+    {
+      "size": 7,
+      "levels_below_one": 3
+    },
+    {
+      "size": 8,
+      "levels_below_one": 3
+    },
+    {
+      "size": 9,
+      "levels_below_one": 3
+    },
+    {
+      "size": 10,
+      "levels_below_one": 3
+    },
+    {
+      "size": 11,
+      "levels_below_one": 3
+    },
+    {
+      "size": 12,
+      "levels_below_one": 3
+    },
+    {
+      "size": 13,
+      "levels_below_one": 5
+    },
+    {
+      "size": 14,
+      "levels_below_one": 5
+    },
+    {
+      "size": 15,
+      "levels_below_one": 5
+    }
+  ],
+  "bounded_degree_controls": [
+    {
+      "F": 3,
+      "port_order": 0,
+      "ports": 6,
+      "maximum_degree": 1,
+      "levels_below_one": 3,
+      "intra_levels_below_one": 6,
+      "ground_energy_per_port": -0.5,
+      "bound_excess_per_port": 0,
+      "positive_ground_laplacian_density": 0.0
+    },
+    {
+      "F": 3,
+      "port_order": 1,
+      "ports": 6,
+      "maximum_degree": 1,
+      "levels_below_one": 3,
+      "intra_levels_below_one": 6,
+      "ground_energy_per_port": -0.5,
+      "bound_excess_per_port": 0,
+      "positive_ground_laplacian_density": 0.0
+    },
+    {
+      "F": 3,
+      "port_order": 2,
+      "ports": 6,
+      "maximum_degree": 1,
+      "levels_below_one": 3,
+      "intra_levels_below_one": 6,
+      "ground_energy_per_port": -0.5,
+      "bound_excess_per_port": 0,
+      "positive_ground_laplacian_density": 0.0
+    },
+    {
+      "F": 4,
+      "port_order": 0,
+      "ports": 24,
+      "maximum_degree": 3,
+      "levels_below_one": 6,
+      "intra_levels_below_one": 10,
+      "ground_energy_per_port": 0.017826593062375846,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.5178265930623759
+    },
+    {
+      "F": 4,
+      "port_order": 1,
+      "ports": 24,
+      "maximum_degree": 3,
+      "levels_below_one": 6,
+      "intra_levels_below_one": 10,
+      "ground_energy_per_port": 0.017826593062375846,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.5178265930623759
+    },
+    {
+      "F": 4,
+      "port_order": 2,
+      "ports": 24,
+      "maximum_degree": 3,
+      "levels_below_one": 6,
+      "intra_levels_below_one": 10,
+      "ground_energy_per_port": 0.017826593062375846,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.5178265930623759
+    },
+    {
+      "F": 5,
+      "port_order": 0,
+      "ports": 60,
+      "maximum_degree": 3,
+      "levels_below_one": 12,
+      "intra_levels_below_one": 15,
+      "ground_energy_per_port": 0.24048958339026735,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7404895833902674
+    },
+    {
+      "F": 5,
+      "port_order": 1,
+      "ports": 60,
+      "maximum_degree": 3,
+      "levels_below_one": 12,
+      "intra_levels_below_one": 15,
+      "ground_energy_per_port": 0.2413310780205367,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7413310780205367
+    },
+    {
+      "F": 5,
+      "port_order": 2,
+      "ports": 60,
+      "maximum_degree": 3,
+      "levels_below_one": 12,
+      "intra_levels_below_one": 15,
+      "ground_energy_per_port": 0.2400699140813014,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7400699140813014
+    },
+    {
+      "F": 6,
+      "port_order": 0,
+      "ports": 120,
+      "maximum_degree": 3,
+      "levels_below_one": 22,
+      "intra_levels_below_one": 33,
+      "ground_energy_per_port": 0.24817348147369173,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7481734814736918
+    },
+    {
+      "F": 6,
+      "port_order": 1,
+      "ports": 120,
+      "maximum_degree": 3,
+      "levels_below_one": 21,
+      "intra_levels_below_one": 33,
+      "ground_energy_per_port": 0.24974180011956204,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.749741800119562
+    },
+    {
+      "F": 6,
+      "port_order": 2,
+      "ports": 120,
+      "maximum_degree": 3,
+      "levels_below_one": 21,
+      "intra_levels_below_one": 33,
+      "ground_energy_per_port": 0.2514278300748681,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7514278300748681
+    },
+    {
+      "F": 7,
+      "port_order": 0,
+      "ports": 210,
+      "maximum_degree": 3,
+      "levels_below_one": 39,
+      "intra_levels_below_one": 56,
+      "ground_energy_per_port": 0.2399497504208398,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7399497504208398
+    },
+    {
+      "F": 7,
+      "port_order": 1,
+      "ports": 210,
+      "maximum_degree": 3,
+      "levels_below_one": 36,
+      "intra_levels_below_one": 56,
+      "ground_energy_per_port": 0.23770939967889865,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7377093996788987
+    },
+    {
+      "F": 7,
+      "port_order": 2,
+      "ports": 210,
+      "maximum_degree": 3,
+      "levels_below_one": 36,
+      "intra_levels_below_one": 56,
+      "ground_energy_per_port": 0.23751319745562074,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7375131974556207
+    },
+    {
+      "F": 8,
+      "port_order": 0,
+      "ports": 336,
+      "maximum_degree": 3,
+      "levels_below_one": 59,
+      "intra_levels_below_one": 84,
+      "ground_energy_per_port": 0.23814351546901008,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.73814351546901
+    },
+    {
+      "F": 8,
+      "port_order": 1,
+      "ports": 336,
+      "maximum_degree": 3,
+      "levels_below_one": 58,
+      "intra_levels_below_one": 84,
+      "ground_energy_per_port": 0.23375467614921233,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7337546761492123
+    },
+    {
+      "F": 8,
+      "port_order": 2,
+      "ports": 336,
+      "maximum_degree": 3,
+      "levels_below_one": 58,
+      "intra_levels_below_one": 84,
+      "ground_energy_per_port": 0.2342182654422316,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7342182654422316
+    },
+    {
+      "F": 9,
+      "port_order": 0,
+      "ports": 504,
+      "maximum_degree": 3,
+      "levels_below_one": 89,
+      "intra_levels_below_one": 189,
+      "ground_energy_per_port": 0.23968615829259865,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7396861582925987
+    },
+    {
+      "F": 9,
+      "port_order": 1,
+      "ports": 504,
+      "maximum_degree": 3,
+      "levels_below_one": 87,
+      "intra_levels_below_one": 189,
+      "ground_energy_per_port": 0.23742495940241645,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7374249594024165
+    },
+    {
+      "F": 9,
+      "port_order": 2,
+      "ports": 504,
+      "maximum_degree": 3,
+      "levels_below_one": 87,
+      "intra_levels_below_one": 189,
+      "ground_energy_per_port": 0.23715379735044406,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7371537973504441
+    },
+    {
+      "F": 10,
+      "port_order": 0,
+      "ports": 720,
+      "maximum_degree": 3,
+      "levels_below_one": 129,
+      "intra_levels_below_one": 245,
+      "ground_energy_per_port": 0.23713309169986035,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7371330916998603
+    },
+    {
+      "F": 10,
+      "port_order": 1,
+      "ports": 720,
+      "maximum_degree": 3,
+      "levels_below_one": 126,
+      "intra_levels_below_one": 245,
+      "ground_energy_per_port": 0.2380307955331402,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7380307955331402
+    },
+    {
+      "F": 10,
+      "port_order": 2,
+      "ports": 720,
+      "maximum_degree": 3,
+      "levels_below_one": 127,
+      "intra_levels_below_one": 245,
+      "ground_energy_per_port": 0.23805219650693787,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7380521965069379
+    },
+    {
+      "F": 11,
+      "port_order": 0,
+      "ports": 990,
+      "maximum_degree": 3,
+      "levels_below_one": 179,
+      "intra_levels_below_one": 330,
+      "ground_energy_per_port": 0.23949518473079956,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7394951847307996
+    },
+    {
+      "F": 11,
+      "port_order": 1,
+      "ports": 990,
+      "maximum_degree": 3,
+      "levels_below_one": 176,
+      "intra_levels_below_one": 330,
+      "ground_energy_per_port": 0.23717022556987327,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7371702255698732
+    },
+    {
+      "F": 11,
+      "port_order": 2,
+      "ports": 990,
+      "maximum_degree": 3,
+      "levels_below_one": 177,
+      "intra_levels_below_one": 330,
+      "ground_energy_per_port": 0.2373561493214476,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7373561493214477
+    },
+    {
+      "F": 12,
+      "port_order": 0,
+      "ports": 1320,
+      "maximum_degree": 3,
+      "levels_below_one": 242,
+      "intra_levels_below_one": 426,
+      "ground_energy_per_port": 0.24095377447205701,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.740953774472057
+    },
+    {
+      "F": 12,
+      "port_order": 1,
+      "ports": 1320,
+      "maximum_degree": 3,
+      "levels_below_one": 234,
+      "intra_levels_below_one": 426,
+      "ground_energy_per_port": 0.23706131475449366,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7370613147544937
+    },
+    {
+      "F": 12,
+      "port_order": 2,
+      "ports": 1320,
+      "maximum_degree": 3,
+      "levels_below_one": 236,
+      "intra_levels_below_one": 426,
+      "ground_energy_per_port": 0.23703304174272347,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7370330417427234
+    },
+    {
+      "F": 13,
+      "port_order": 0,
+      "ports": 1716,
+      "maximum_degree": 3,
+      "levels_below_one": 318,
+      "intra_levels_below_one": 507,
+      "ground_energy_per_port": 0.23936112902064377,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7393611290206438
+    },
+    {
+      "F": 13,
+      "port_order": 1,
+      "ports": 1716,
+      "maximum_degree": 3,
+      "levels_below_one": 303,
+      "intra_levels_below_one": 507,
+      "ground_energy_per_port": 0.2372431010727411,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7372431010727412
+    },
+    {
+      "F": 13,
+      "port_order": 2,
+      "ports": 1716,
+      "maximum_degree": 3,
+      "levels_below_one": 304,
+      "intra_levels_below_one": 507,
+      "ground_energy_per_port": 0.23726014754505437,
+      "bound_excess_per_port": 0.027777777777777776,
+      "positive_ground_laplacian_density": 0.7372601475450543
+    }
+  ],
+  "global_charge_controls": [
+    {
+      "counts_F3_F4_F5_F6": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "bad_ports": 144,
+      "ground_excess": 101.6451987448005,
+      "proved_lower": 4.0,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 134.39870715486862
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 109.87725827954714
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 100.75674202786966
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "bad_ports": 144,
+      "ground_excess": 100.56874435782255,
+      "proved_lower": 4.0,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 134.39785749929797
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 109.43679194432849
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 98.99222267066017
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "bad_ports": 144,
+      "ground_excess": 74.56702940098212,
+      "proved_lower": 4.0,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 104.83579476602756
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 82.25769085584668
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 72.42127276359822
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "bad_ports": 132,
+      "ground_excess": 75.92211955517132,
+      "proved_lower": 3.6666666666666665,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 110.39764446698882
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 85.31489059416243
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 74.6170092575808
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        4,
+        0,
+        0,
+        1
+      ],
+      "bad_ports": 120,
+      "ground_excess": 82.16470128888656,
+      "proved_lower": 3.3333333333333335,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 115.98587824564433
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 89.25921977027085
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 80.62100601685309
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "bad_ports": 120,
+      "ground_excess": 77.48953264125137,
+      "proved_lower": 3.3333333333333335,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 115.98439124391462
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 88.48553862583262
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 76.81765874729365
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        4,
+        5,
+        0,
+        0
+      ],
+      "bad_ports": 120,
+      "ground_excess": 58.31953105498404,
+      "proved_lower": 3.3333333333333335,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 86.7987252849774
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 64.33799587656068
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 56.25821003672877
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        6,
+        2,
+        1,
+        0
+      ],
+      "bad_ports": 108,
+      "ground_excess": 61.423838869942735,
+      "proved_lower": 3.0,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 92.28561101487131
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 66.9411493732398
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 58.60535038513168
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "bad_ports": 96,
+      "ground_excess": 46.655624843987226,
+      "proved_lower": 2.6666666666666665,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 68.98788895680482
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 48.36525511876503
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 42.96496800276215
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        10,
+        1,
+        1,
+        0
+      ],
+      "bad_ports": 84,
+      "ground_excess": 49.75993265894593,
+      "proved_lower": 2.3333333333333335,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 74.39998214804064
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 50.5701034755935
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 45.35389720993292
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        12,
+        3,
+        0,
+        0
+      ],
+      "bad_ports": 72,
+      "ground_excess": 34.99171863299042,
+      "proved_lower": 2.0,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 51.40310298863881
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 34.15707350120712
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 31.02888542510645
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        14,
+        0,
+        1,
+        0
+      ],
+      "bad_ports": 60,
+      "ground_excess": 38.09602644794912,
+      "proved_lower": 1.6666666666666667,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 56.74064598135928
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 36.02325627706844
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 33.26268548004842
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        16,
+        2,
+        0,
+        0
+      ],
+      "bad_ports": 48,
+      "ground_excess": 23.327812421993613,
+      "proved_lower": 1.3333333333333333,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 34.04396885034714
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 21.49675420200654
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 19.903908214478868
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        20,
+        1,
+        0,
+        0
+      ],
+      "bad_ports": 24,
+      "ground_excess": 11.663906210996807,
+      "proved_lower": 0.6666666666666666,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 16.90987484211135
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 10.173845932370845
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 9.464368637774843
+        }
+      ]
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        24,
+        0,
+        0,
+        0
+      ],
+      "bad_ports": 0,
+      "ground_excess": 0.0,
+      "proved_lower": 0.0,
+      "thermal": [
+        {
+          "beta": 0.1,
+          "free_energy_excess": 0.0
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess": 0.0
+        },
+        {
+          "beta": 5.0,
+          "free_energy_excess": 0.0
+        }
+      ]
+    }
+  ],
+  "all_rank_proof": {
+    "A_cycle_low_fraction": "<=4/9 for d>=3",
+    "B_cycle_low_fraction": "<=1/2 for d>=2",
+    "bad_low_levels": "<=17a/18",
+    "ground_energy_excess_per_bad_port": "1/36",
+    "max_degree": 3
+  }
+}

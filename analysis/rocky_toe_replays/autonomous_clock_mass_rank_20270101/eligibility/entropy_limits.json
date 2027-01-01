@@ -1,0 +1,257 @@
+{
+  "burnside_census": [
+    {
+      "N": 2,
+      "partition_types": 2,
+      "gauge_orbits": 256,
+      "ungauged_configs": 256,
+      "controls": [
+        {
+          "k": 1,
+          "singleton_event_orbits": 128,
+          "singleton_orbit_fraction": 0.5,
+          "all_five_event_orbits": 8,
+          "all_five_fraction": 0.03125
+        },
+        {
+          "k": 1,
+          "singleton_event_orbits": 128,
+          "singleton_orbit_fraction": 0.5,
+          "all_five_event_orbits": 8,
+          "all_five_fraction": 0.03125
+        },
+        {
+          "k": 2,
+          "singleton_event_orbits": 128,
+          "singleton_orbit_fraction": 0.5,
+          "all_five_event_orbits": 8,
+          "all_five_fraction": 0.03125
+        }
+      ]
+    },
+    {
+      "N": 3,
+      "partition_types": 3,
+      "gauge_orbits": 282251,
+      "ungauged_configs": 1679616,
+      "controls": [
+        {
+          "k": 1,
+          "singleton_event_orbits": 187481,
+          "singleton_orbit_fraction": 0.664235024853765,
+          "all_five_event_orbits": 37001,
+          "all_five_fraction": 0.13109253820181327
+        },
+        {
+          "k": 2,
+          "singleton_event_orbits": 47449,
+          "singleton_orbit_fraction": 0.16810923610545223,
+          "all_five_event_orbits": 49,
+          "all_five_fraction": 0.00017360434506875086
+        },
+        {
+          "k": 3,
+          "singleton_event_orbits": 47449,
+          "singleton_orbit_fraction": 0.16810923610545223,
+          "all_five_event_orbits": 49,
+          "all_five_fraction": 0.00017360434506875086
+        }
+      ]
+    },
+    {
+      "N": 4,
+      "partition_types": 5,
+      "gauge_orbits": 4588603531,
+      "ungauged_configs": 110075314176,
+      "controls": [
+        {
+          "k": 1,
+          "singleton_event_orbits": 2867349643,
+          "singleton_orbit_fraction": 0.6248850273571391,
+          "all_five_event_orbits": 437421643,
+          "all_five_fraction": 0.09532783559199157
+        },
+        {
+          "k": 2,
+          "singleton_event_orbits": 1338524377,
+          "singleton_orbit_fraction": 0.29170626051196313,
+          "all_five_event_orbits": 9700297,
+          "all_five_fraction": 0.002113997632278769
+        },
+        {
+          "k": 4,
+          "singleton_event_orbits": 191374041,
+          "singleton_orbit_fraction": 0.04170637966586179,
+          "all_five_event_orbits": 681,
+          "all_five_fraction": 1.4841116592428477e-07
+        }
+      ]
+    },
+    {
+      "N": 5,
+      "partition_types": 7,
+      "gauge_orbits": 358318118583341,
+      "ungauged_configs": 42998169600000000,
+      "controls": [
+        {
+          "k": 1,
+          "singleton_event_orbits": 226934816362249,
+          "singleton_orbit_fraction": 0.6333333554537136,
+          "all_five_event_orbits": 36511582001689,
+          "all_five_fraction": 0.1018971135091981
+        },
+        {
+          "k": 3,
+          "singleton_event_orbits": 32845839922697,
+          "singleton_orbit_fraction": 0.09166670123341085,
+          "all_five_event_orbits": 2319602297,
+          "all_five_fraction": 6.4735836026680995e-06
+        },
+        {
+          "k": 5,
+          "singleton_event_orbits": 2985987361161,
+          "singleton_orbit_fraction": 0.008333341816390708,
+          "all_five_event_orbits": 14721,
+          "all_five_fraction": 4.108360486542366e-11
+        }
+      ]
+    },
+    {
+      "N": 6,
+      "partition_types": 11,
+      "gauge_orbits": 100306131218514392365,
+      "ungauged_configs": 72220413630873600000000,
+      "controls": [
+        {
+          "k": 1,
+          "singleton_event_orbits": 63387902334528054701,
+          "singleton_orbit_fraction": 0.6319444441181676,
+          "all_five_event_orbits": 10109320964418741221,
+          "all_five_fraction": 0.10078467628659547
+        },
+        {
+          "k": 3,
+          "singleton_event_orbits": 7801588137346374537,
+          "singleton_orbit_fraction": 0.07777777930992882,
+          "all_five_event_orbits": 285501782889297,
+          "all_five_fraction": 2.846304402542837e-06
+        },
+        {
+          "k": 6,
+          "singleton_event_orbits": 139314094050615817,
+          "singleton_orbit_fraction": 0.0013888891173274697,
+          "all_five_event_orbits": 524137,
+          "all_five_fraction": 5.225373500431202e-15
+        }
+      ]
+    },
+    {
+      "N": 7,
+      "partition_types": 15,
+      "gauge_orbits": 82606411299779452709715959,
+      "ungauged_configs": 416336312719673760153600000000,
+      "controls": [
+        {
+          "k": 1,
+          "singleton_event_orbits": 52219052865825206732318865,
+          "singleton_orbit_fraction": 0.6321428572453265,
+          "all_five_event_orbits": 8338538361713235393602865,
+          "all_five_fraction": 0.10094299256570535
+        },
+        {
+          "k": 4,
+          "singleton_event_orbits": 1507894814720813471037457,
+          "singleton_orbit_fraction": 0.01825396831789059,
+          "all_five_event_orbits": 167419192378634857,
+          "all_five_fraction": 2.0267094253867174e-09
+        },
+        {
+          "k": 7,
+          "singleton_event_orbits": 16390161154343271867025,
+          "singleton_orbit_fraction": 0.00019841270061791234,
+          "all_five_event_orbits": 25471105,
+          "all_five_fraction": 3.083429554585675e-19
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "partition_types": 22,
+      "gauge_orbits": 173238200586787492055929455966822,
+      "ungauged_configs": 6984964247141514123629140377600000000,
+      "controls": [
+        {
+          "k": 1,
+          "singleton_event_orbits": 109506994505223754453999290532702,
+          "singleton_orbit_fraction": 0.6321180555691804,
+          "all_five_event_orbits": 17483752167585289051633409229502,
+          "all_five_fraction": 0.10092319193090682
+        },
+        {
+          "k": 4,
+          "singleton_event_orbits": 3312664997939979096007600557428,
+          "singleton_orbit_fraction": 0.019122023818761765,
+          "all_five_event_orbits": 442908189179882920793348,
+          "all_five_fraction": 2.5566427478447416e-09
+        },
+        {
+          "k": 8,
+          "singleton_event_orbits": 4296582364426155187973153970,
+          "singleton_orbit_fraction": 2.4801587351247552e-05,
+          "all_five_event_orbits": 1628116890,
+          "all_five_fraction": 9.398140158956217e-24
+        }
+      ]
+    }
+  ],
+  "local_kinetic_reachability": [
+    {
+      "N": 2,
+      "adjacent_generators": 1,
+      "reachable": 2,
+      "diameter": 1
+    },
+    {
+      "N": 3,
+      "adjacent_generators": 2,
+      "reachable": 6,
+      "diameter": 3
+    },
+    {
+      "N": 4,
+      "adjacent_generators": 3,
+      "reachable": 24,
+      "diameter": 6
+    },
+    {
+      "N": 5,
+      "adjacent_generators": 4,
+      "reachable": 120,
+      "diameter": 10
+    },
+    {
+      "N": 6,
+      "adjacent_generators": 5,
+      "reachable": 720,
+      "diameter": 15
+    },
+    {
+      "N": 7,
+      "adjacent_generators": 6,
+      "reachable": 5040,
+      "diameter": 21
+    },
+    {
+      "N": 8,
+      "adjacent_generators": 7,
+      "reachable": 40320,
+      "diameter": 28
+    }
+  ],
+  "no_go": {
+    "orbit_dimension": "sum_(lambda partition N) z_lambda^7",
+    "singleton_event_fraction_bound": "p(N)/k!",
+    "finite_temperature": "for k=ceil(epsilon*N), exp(beta C N) p(N)/k! ->0 when beta=o(log N)",
+    "scope": "any O(N)-width Hamiltonian including local generating-set dynamics in gauge invariant full-cover Hilbert space"
+  }
+}

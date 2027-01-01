@@ -1,0 +1,40 @@
+{
+  "meshes": [
+    {
+      "L": 3,
+      "cells": 27,
+      "faces_tested": 81,
+      "elementary_canonical_moves": 162,
+      "diagonal_flip_checks": 81,
+      "exact_gauss_and_energy_checks": 162,
+      "max_nonidentity_metric_entries": 8,
+      "naive_diagonal_metric_max_double_energy_defect": 83,
+      "new_curl_rank_increment": 1,
+      "old_harmonic_sector_unchanged": true
+    },
+    {
+      "L": 4,
+      "cells": 64,
+      "faces_tested": 30,
+      "elementary_canonical_moves": 60,
+      "diagonal_flip_checks": 30,
+      "exact_gauss_and_energy_checks": 60,
+      "max_nonidentity_metric_entries": 8,
+      "naive_diagonal_metric_max_double_energy_defect": 59,
+      "new_curl_rank_increment": 1,
+      "old_harmonic_sector_unchanged": true
+    },
+    {
+      "L": 5,
+      "cells": 125,
+      "faces_tested": 30,
+      "elementary_canonical_moves": 60,
+      "diagonal_flip_checks": 30,
+      "exact_gauss_and_energy_checks": 60,
+      "max_nonidentity_metric_entries": 8,
+      "naive_diagonal_metric_max_double_energy_defect": 77,
+      "new_curl_rank_increment": 1,
+      "old_harmonic_sector_unchanged": true
+    }
+  ]
+}

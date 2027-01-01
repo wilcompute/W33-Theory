@@ -1,0 +1,173 @@
+\section{When exchange chooses its own clock, mass and rank}
+\label{sec:autonomous_exchange_mass}
+The preceding construction tied two distinct mass ladders to three-dimensional spatial charts, but the corresponding matter and geometrical sectors were selected by hand. We now ask whether one exchange law can select its own options and supply the source of attraction. The following conditional constructions remove several supplied choices and expose several new obstructions. None is yet a uniquely derived fundamental physical theory.
+
+\subsection{A quantum activity budget induces universal energy attraction}
+Take an arbitrary finite connected weighted graph. At each vertex a two-state record can be active (projector \(n_x\)) or inactive. The clock exchange Hamiltonian is
+\[
+ H_c=J\sum_{xy}w_{xy}(I-\operatorname{SWAP}_{xy}).
+\]
+The total activity \(Q=\sum_xn_x\) is conserved. In the sector \(Q=k\) of \(n\) clocks its exact unique ground state is the uniform Dicke vector \(|D_k\rangle\), since graph transpositions connect all \(k\)-subsets. Put \(p=k/n\), let \(L\) be the ordinary weighted graph Laplacian, and define
+\[
+ T a=\sum_x a_x(n_x-p)|D_k\rangle,\qquad
+ c_k=\frac{k(n-k)}{n(n-1)} .
+\]
+For mean-zero functions \(a\), permutation of the active labels gives the exact relations
+\[
+ H_c T=J T L,\qquad T^\dagger T=c_k P_0,
+ \quad P_0=I-\frac{\boldsymbol1\boldsymbol1^T}{n}.
+\]
+The second relation follows from the uniform-subset two-point function. The entire density response is therefore a copy of the single-label graph Laplacian inside the actual many-clock Hilbert space, not a scalar continuum ansatz. The general interchange/exclusion gap theorem is due to Caputo, Liggett and Richthammer (\url{https://arxiv.org/abs/0906.1238}). \C{L2982}
+
+Let \(h_x\) be the actual internal exchange-energy operator at a vertex; the same primitive eligibility condition couples every energy to its active clock,
+\[
+ H=H_c\otimes I+\epsilon\sum_xn_x\otimes h_x .
+\]
+For static energy eigenstates \(h_x\psi=m_x\psi\), the exact finite-volume expansion is
+\[
+ E(\epsilon)=\epsilon p\sum_xm_x
+       -\frac{\epsilon^2c_k}{J}m^TL^+m+O(\epsilon^3).
+\]
+Here the pseudoinverse removes the constant mode required by the fixed total activity. Indeed the centered source on the Dicke state is \(Tm\), and its reduced resolvent is \(TL^+m/J\). A pair of localized excitation energies has the cross-term
+\[
+ \boxed{V_{ab}=-\frac{2\epsilon^2 c_k}{J}m_a m_b G(x_a,x_b).}
+\]
+This is a reciprocal quantum response of the SWAP system, with no separately assigned species charge or inserted Gaussian potential. With \(g_a=\epsilon p m_a\) the pair factor in physical first-order energies is \(-2c_k g_a g_b/(Jp^2)\). Uniform sources shift the sector energy exactly linearly. The clock rate, number sector, active conditioning and host graph are still supplied. In finite periodic boxes the sign of \(G=L^+\) changes at long separation; the infinite-volume three-dimensional local Green function is positive. \C{L2983}
+
+At third order one obtains
+\[
+ E_3=\frac{k(n-k)(n-2k)}{J^2n(n-1)(n-2)}
+      \sum_x (m_x-\bar m)(L^+m)_x^2.
+\]
+This follows from the three-index moments of a uniform \(k\)-subset. At half activity, complement symmetry reverses the centered source and makes its energy even to all orders in its finite analytic regime. \C{L2984}
+For the fourth term the full many-clock resolvent reduces exactly to the two-label exclusion Laplacian \(L_2\). In units \(J=1\), set \(a=L^+m\), \(m_0=m-\bar m\), and subtract the uniform component from
+\[
+ b_{ij}=m_{0i}a_j+m_{0j}a_i+
+             \frac{m_{0i}a_i+m_{0j}a_j}{k-1}.
+\]
+If \(\mathcal G_2\) is the pair Gram obtained by counting union sizes of two pair labels, then
+\[
+ E_4=-b^T\mathcal G_2 L_2^+ b+
+             c_k^2(m_0^T L^+m_0)(a^Ta).
+\]
+Its Gram application uses only pair, marginal and total sums. Full-sector calculations agree, and the reduced calculation reaches 512 clocks with 130816 pair states rather than exponential many-clock storage. At side eight the neighboring unit-source pair coefficients are respectively \(-0.02918925\) and \(+0.00168906\) at orders two and four. These finite coefficients expose nonlinearity without implying volume-uniform convergence. \C{L2985}
+
+This is more than a static source model. For arbitrarily noncommuting matter energy densities the low clock-sector effective operator is
+\[
+ H_{\rm eff}=\epsilon p H_{\rm matter}
+     -\frac{\epsilon^2c_k}{J}\sum_{xy}(L^+)_{xy}h_xh_y
+     + O(\epsilon^3).
+\]
+The symmetric Green kernel makes the ordered sum Hermitian. We directly compared its operator matrix with the full quantum Feshbach expression, and its low spectrum with actual one- and two-fermion CAR hopping on finite graphs. The expected third-order energy error holds through successive coupling halvings. \C{L2986}
+However, moving an operator between adjacent energy densities leaves \(H_{\rm matter}\) invariant but changes the finite-scale induced interaction. This demonstrates the continuing need for a native microscopic energy localization rule. Universality of a monopole is weaker than universality of finite strain and stress. \C{L2987}
+
+\subsection{A new limit of the scalar clock force}
+In the clock ground state all density spectral weight is carried by \(\omega=J\lambda(k)\), with exact static susceptibility \(\chi=2c_k/(J\lambda(k))\). Its mode is quadratic, not relativistic. More generally a finite-range bounded Hamiltonian whose individual local terms conserve local total number has density oscillator-strength sum \(m_1=O(|k|^2)\). To see this, in each of the two commutators with normalized Fourier density subtract the constant local Fourier factor; each remaining factor is \(O(|k|)\). If all positive spectral weight couples to modes with \(\omega\ge v|k|\), then
+\[
+ \chi(0)=2\sum_j\frac{|M_j|^2}{\omega_j}
+       \le \frac{2m_1}{v^2|k|^2}=O(1).
+\]
+Thus a single locally conserved density cannot provide both the inverse-square static scalar force and only a linear propagating cone. The exact clock susceptibility is a genuine derivation of a static scalar interaction, but a constrained scalar and a separate transverse metric dynamical sector are necessary for relativistic gravity. \C{L2988}
+
+If all static excitations have positive energy and the activity budget is not fixed, the fully inactive product minimizes both positive Hamiltonians. The clock then switches off. For a nonzero centered source the first-order shift vanishes and the weak-source second-order energy selects maximum \(c_k\), hence half activity when \(n\) is even. A finite Schur bound controls the third-order remainder and gives strict energy selection for sufficiently weak sources. A strong unequal-sign source or a uniform positive offset destroys this conclusion. Centering requires a physical neutral source or chemical condition; energy minimization is not dynamical movement between conserved charge sectors. \C{L2989}
+
+Use now the actual FCC shifts from the tetrahedral occupation collision. The primitive basis has covolume sixteen and the sum of six edge outer products is \(16I\). In transforming momentum measure to the physical displacements, these two factors cancel. The leading infinite-volume Green coefficient is \(1/(4\pi r)\) in the chosen integer displacement units, not a fitted metric. On the periodic side-128 primitive cell the discrete normalized force along a native direction at separation eight agrees with the continuum coefficient to about one part in a thousand. This links two previously distinct constructions: the collision generates the host directions, and actual clock exchange on that host supplies the static Green function. Physical units and the fully dynamical geometry remain undetermined. \C{L2990}
+
+\subsection{The direct Gaussian-Pascal mass assignment is falsified for every finite field}
+The apparently close ternary cross-ratio of the last pass requires a stronger test. Allow even an arbitrary common ratio of the two elementary amplitudes, not a fit to each species. Normalize the heaviest chain gap to unity. If \(g\) is the intermediate gap and \(y\) its squared step, the middle length-three Gram characteristic polynomial is
+\[
+ x^3-(3+2y)x^2+(3+2y+y^2)x-1 .
+\]
+At its least root \(x=g^2\), solving gives \(y=(1-g)^2(1+g)/g\). The length-five chain then has squared step weights
+\[
+ y(q+q^{-1}),\quad y(q+1+q^{-1}),\quad
+ y(q+1+q^{-1}),\quad y(q+q^{-1}).
+\]
+Conjugating the inverse bidiagonal chain by alternating signs makes its entries nonnegative; increasing positive step magnitudes increases its largest singular value, decreasing the least original gap. At fixed intermediate gap this is strictly monotone in \(q\ge1\).
+
+We use broad intervals around the measured electron, muon and tau masses (\url{https://pdg.lbl.gov/2026/download/db2024.pdf}). Exact rational leading-minor signs prove that \(q=2\) gives a minimum possible light ratio above the measured maximum, and \(q=3\) a maximum possible ratio below the measured minimum. All prime powers are therefore excluded for this direct same-scale architecture. The ternary conditional prediction with the measured intermediate ratio is \(0.0002733886\), versus measured \(0.0002875740\), about 4.93 percent low. The cross-ratio proximity cannot be repaired by merely selecting a different finite field or common coupling. This is a useful falsification, not a fit or a physical running-mass extraction. \C{L2991}
+
+\subsection{Lapse selection by exact coarse graining and moving incidence}
+Suppose a symmetric positive endpoint clock factor obeys \(f(N,N)=N\). Eliminating a virtual mediator of local clock \(z\) at zero energy preserves the same coupling rule only if
+\[
+ f(x,z)f(z,y)/z=f(x,y).
+\]
+Setting \(x=y\) forces \(f(x,z)=\sqrt{xz}\). Thus the geometric-mean clock law is uniquely selected by this virtual-mediator consistency criterion, independently of the earlier supplied differential Ward assumption. At nonzero energy the eliminated resolvent contains the auxiliary inverse clock, and the energy-dependent normalization must be retained. \C{L2992}
+The resulting canonically normalized generator is \(H_N=N^{1/2}HN^{1/2}\). Its exact linear spectral source identity is
+\[
+ \langle a|\delta H|b\rangle
+  =\frac{E_a+E_b}{2}\langle a|\delta N|b\rangle
+\]
+at unit rate, for any Hermitian perturbation of the local clock. Every generated gap redshifts with its energy, independently of virtual pathway. Conversely, clocking matching hops alone versus raising hops alone in the ternary hierarchy gives distinct approximate gravitational charge ratios \((5,3,1)\) versus \((-4,-2,0)\) in the weak matching limit. This clarifies WHY a shared clock, not a separately assigned charge, matters for equivalence. \C{L2993}
+
+Actual incidence changes are now available as canonical rather than ad hoc moves. The finite integral subdivision maps couple edge and face cochains with an ancillary canonical pair. Across 282 subdivision moves and 141 diagonal flips, the full curl Poisson map, two Gauss identities and transported-Hodge energy are preserved. Resetting the Hodge form to a diagonal bare comparator breaks the energy identity. \C{L2994}
+The clock has a related obstruction: requiring all four subdivision ancestry choices to keep arbitrary independent diagonal rates diagonal under the same ancillary clock rule forces only one common rate across the entire connected mesh in the two tested sizes. A transported rate operator \(N'=TNT^{-1}\) instead preserves positivity and self-adjointness relative to the moving Hodge frame. Arbitrary diagonal coordinate clocks are therefore not a covariant sufficient datum. This is an exact incidence-changing transport, not a generated nonlinear Hamiltonian constraint algebra. \C{L2995}
+
+\subsection{Autonomous spin and signed flux selection from fermionic filling}
+The preceding matching doublet lacked the actual tetrahedral spin transformation. Keep the same six edge midpoint directions \(\pm e_i\) and their spinor-ray amplitudes. Under binary-tetrahedral lifts these rays transform monomially with central sign. The coherent-ray matrix \(V\) is a tight frame intertwining the physical spinor doublet. \C{L2996}
+Even more importantly, it can be selected by energy rather than an external sector projector. On the octahedron, let all orthogonal-edge adjacency phases vary freely at unit magnitude. For its six-dimensional Hermitian adjacency \(A\),
+\[
+ \operatorname{tr}A=0,\quad\operatorname{tr}A^2=24 .
+\]
+If \(S=\lambda_1+\lambda_2\) is the sum of top two eigenvalues, Cauchy within the first two and remaining four gives \(S\le4\sqrt2\). The spinorial adjacency
+\[
+ A=\sqrt2(3VV^\dagger-I)
+\]
+attains the bound. Thus two fermions filling \(-A\) autonomously select the spinorial flux family in this static full continuous phase domain, with energy \(-4\sqrt2\) versus flat \(-4\). \C{L2997}
+Equality forces a rank-two projector, diagonal weights \(1/3\), orthogonal opposite pairs and equal overlaps on all other pairs. The six rays form exactly three mutually unbiased spin bases; both handedness choices remain possible. \C{L2998}
+
+The signed count ladder likewise need not select the previously failed half-filled phase. Couple the chosen count band and six-edge phase band, initially direct sum, with equal primitive amplitude and total eight fermions rather than specifying their allocations. All sixteen sign patterns and competing fillings now certify the unique allocation six plus two. The exact optimized energy is approximately \(-41.5328726345\), with a positive count sign margin approximately \(0.0301421553\); the desired single off-diagonal pi pattern wins. The band composition, total eight charge and link phases as microscopic coordinates are supplied, not the choice of flux or separate fillings. \C{L2999}
+A reciprocal bridge of strength below half the sign margin preserves the sign sector by a Ky Fan bound even though band populations cease to be conserved. Variational bounds for positive quantum phase kinetic and sign-flip terms yield concentration near the selected static flux family. This is not purely adiabatic projection. \C{L3000}
+At unit bridge, numerical phase optimization across all sign choices still finds the desired class with actual interband occupancy variance about \(0.0180\). Only the small-bridge domain is proved globally; the unit-contact result is a numerical control. \C{L3001}
+The particle interpretation still encounters a sharp issue. In the actual eight-fermion ground state the highest filled level is \(-2\sqrt2\), whereas the first empty level is approximately \(-0.40520232\). Its fixed-number Fermi gap is therefore \(2.42322480\), not the small chiral singular values. Weyl bounds preserve a gap above two throughout the fixed-field weak-contact certification domain. At common zero chemical potential all nine negative count levels fill instead, and the flat count flux wins again. Thus phase selection is not by itself selection of a light physical matter vacuum. A probe sector or new interacting chemical-potential rule must be justified rather than silently equating the eigenvalues to physical masses. \C{L3019}
+
+\subsection{Autonomous rank-two selection from elementary complement flags}
+Take a variable number \(F\) of labels and their pair addresses. Permit exactly complements \(i\leftrightarrow\{j,k\}\) with \(i\notin\{j,k\}\). The corresponding degrees are determined by counting flags; normalized reciprocal incidence is a contraction. Filled staggered bands select \(F=3\) per retained record, where the incidence is precisely a complement permutation. Larger rank has too few available singleton directions for equivalent binding. Nevertheless unnormalized hopping alone can favor larger rank, so normalization is a real input. \C{L3002}
+A more microscopic shared flag-orbital parent realizes this comparison on actual complementary flags; counting all flag orbitals gives the same rank selection via concavity of the spectral energy gain. The number of physical complement flags is \(3\binom F3\). \C{L3003}
+
+We can remove normalization entirely in a different construction. Each flag has two ports. Pair-port exchange and intra-address coherence edges use the identical positive operator
+\[
+ (c_u^\dagger-c_v^\dagger)(c_u-c_v).
+\]
+Within each address, use any cyclic order of its ports; every vertex has degree at most three. At global half filling, fixed total port budget, \(F=3\) cells are disjoint dimers with exactly half their Laplacian eigenvalues zero. For \(F\ge4\), the one-address cycle spectra show that at most \(17a/18\) eigenvalues lie below one, where \(a\) is the flag count. Therefore across arbitrary mixed-rank cells,
+\[
+ \boxed{E_{\rm Laplacian}\ge\frac{\text{ports in higher-rank cells}}{36}.}
+\]
+The rank-two tiling saturates the zero bound, with no per-cell charge allocation requirement and no unequal couplings. Bose occupancy or omitting address coherence removes the selection. Thirty-three actual bounded-degree graph Hamiltonians through 1716 ports and fifteen mixed-rank partitions confirm the inequality. The rank-one symmetric chart directions are pair addresses, an integral basis of \(\mathrm{Sym}_{F-1}\). Thus this construction favors three chain labels and three chart directions at once. The variable-cell flag architecture, cyclic orders, Pauli statistics and global charge are supplied; this does not dynamically create the cells or derive a spatial metric. Nor are nondegenerate masses literally identified with interchangeable spatial directions. \C{L3004}
+There is a separate warning from the earlier permutation-cover geometry: even quotienting by simultaneous sheet relabeling leaves factorial entropy. Burnside's formula bounds the finite fraction of configurations closing a prescribed singleton relation by \(p(n)/k!\); with energy range \(O(n)\), inverse temperature \(o(\log n)\) cannot select an extensive closure density. Merely changing kinetic generators to local switches is insufficient if the configuration space remains unrestricted permutations. \C{L3005}
+
+\subsection{A parity-locked slow charged fermion and reciprocal gauge field}
+Rather than bind many constituents, route one charge through two branches of mediators with opposite onsite gaps. The exact zero-energy Schur block cancels diagonal self-energies; for odd \(N\) its off-diagonal contributions add with magnitude \(2t^N/D_{N-1}\), with \(D_\ell=\Delta D_{\ell-1}-t^2 D_{\ell-2}\). The resulting slow charge-one fermion band has a calculated positive residue rather than an externally prescribed mass scale. \C{L3006}
+Paired backtracking on actual finite-spin links supplies a positive quadratic electric stiffness independent of retained charge occupancy at leading order. \C{L3007}
+The full reciprocal CAR path has another exact symmetry: particle-hole branch swap and spatial reflection both commute with the Hamiltonian, but anticommute in the even-length sector. This gives exact double degeneracy and blocked endpoint splitting for even paths at all couplings. For odd paths the leading transfer is \(-2t^N/\Delta^{N-1}\); actual quantum-Gauss sectors through 3430 states agree. Connected diagonal interactions comparing two endpoints require virtual traversals of each link twice, so cannot appear below order \(2N\). \C{L3008}
+
+If the fine weak-rotor background favors pi flux per square, a coarse square of side \(N\) inherits phase \(N^2\pi\). Odd paths therefore simultaneously admit fermion transfer AND inherit the Dirac pi choice, while even paths are blocked. Homogenization of the generated electric coefficient and actual decorated band speed give a conditional scaling match when the spin size grows as the reciprocal weak-hopping power \(S\sim\epsilon^{3-N}\). The cost is very large representation size and tiny absolute speed; this is not a self-selected common cone or an interacting thermodynamic photon. \C{L3009}
+Actual one- and two-plaquette finite-spin circulation Hamiltonians converge to the oscillator frequencies in the stated scaling. Dirichlet--Neumann bracketing bounds the low eigenvalues of a formal sector exceeding 4.32 trillion states with only 29241 retained states and explicit exterior gap. This is a finite effective-ring test, not a full untruncated many-link dynamical photon certificate. \C{L3010}
+
+\subsection{A clock must learn the syndrome, not the protected alternative}
+For a classical exported timing record with conditional distribution \(p(y|i)\) on \(d\) protected logical alternatives, even adaptive branch recovery obeys
+\[
+ F_e\le d^{-2}\sum_y\left(\sum_i\sqrt{p(y|i)}\right)^2 .
+\]
+A fully discriminating label record reduces corrected entanglement fidelity to at most \(1/d\); repeated exports with uniform pair affinity contract the bound exponentially. \C{L3011}
+One supplied static equality-coupling Hamiltonian realizes the partial-record frontier, and perfect single-query label discrimination is possible only for \(d\le4\), even with an ancilla. \C{L3012}
+A good architecture is different: in the native H27 three-qutrit known-location shift-error sectors, one time-independent coherent syndrome-swap Hamiltonian maps the error labels into a blank pointer while restoring data and any quantum reference. All 81-dimensional tests agree with the exact intertwiner. This is a concrete autonomous correction step with supplied checks/error model, not yet an autonomous repeated clock or universal gate scheduler. \C{L3013}
+
+\subsection{The surviving proton channel and the necessity of a physical kinetic metric}
+The complete known prior bicubic support list was replayed with each candidate's own exact modular polynomial and Cech--Koszul source. At prime 101, of 763 valid samples out of 769, the joint \((\operatorname{rank}RRRR,\operatorname{rank}Ud)\) census is
+\[
+ (0,2):197,\quad(1,2):492,\quad(1,0):71,\quad(2,0):3.
+\]
+Not a single case is \((0,0)\). All 763 relevant incoming higher differential sources have dimension zero, so these are surviving cohomology ranks rather than uncorrected row-zero proxies. \C{L3014}
+Additional optional-term tests of the leading support across three fields and all nonzero mandatory coefficient pairs at primes seven and eleven yielded no escape among valid samples. This is a finite known-support tradeoff, not a theorem excluding every characteristic-zero model. \C{L3015}
+
+For the actual rational candidate a parameter-free ambient Fubini--Study polynomial quotient metric gives normalized up and down nonzero ratios about 0.424264 and 0.225538, and exactly orthogonal light left-family directions. In fact every diagonal ambient monomial weighting retains that zero overlap: off-diagonal physical CY/bundle metrics are necessary. \C{L3016}
+A sharper algebraic reason not to fit masses follows: for a rank-two Yukawa map and any positive target Gram with the same kernel one may choose the inverse right kinetic metric on its image to realize precisely that Gram. Therefore holomorphic Yukawa data without a physical kinetic metric do not determine nonzero mass ratios. \C{L3017}
+The hidden Spin(9) spinor--spinor--vector tree cubic also vanishes by the exact prior higher differential (not by a new selection rule). For the conditional gauge-only theory with eight spinors and two vectors, the one- and two-loop coefficients are \(b_0=3,b_1=-278\), admitting a perturbative interacting infrared fixed-point candidate. The conditional anomaly-maximized R charges are near 0.61046 and 0.61630. If all hidden matter acquires masses, holomorphic decoupling instead obeys
+\[
+ \Lambda_{\rm pure}^{21}=\Lambda_{\rm UV}^{3}
+                      (\det M_s)^4\det M_v .
+\]
+Thus a supplied geometric tunneling mass hierarchy would map to a weighted fractional confinement exponent; neither condensate nor the actual thresholds are derived. \C{L3018}
+
+\paragraph{Scope and reconciliation.} We checked the parallel history and retained the preceding independently replayed rank certificate and actual bicubic source selection. The new results jointly reduce supplied choices in the exchange programme: inverse-Laplacian energy response, lapse from virtual coarse graining, rank from bounded-degree coherence, signed flux and spinor from fermionic filling, and safe syndrome-responsive local control. They also expose direct mass-assignment, conserved-density relativistic, freely inactive-clock, finite diagonal clock transport and known-support proton obstructions. Many pieces remain conditional on supplied graph architecture, clocks, symmetry representation, total charges and low-energy limit. No physical gravitational coupling, measured particle spectrum, exact nonlinear refoliation or complete theory of everything is claimed.

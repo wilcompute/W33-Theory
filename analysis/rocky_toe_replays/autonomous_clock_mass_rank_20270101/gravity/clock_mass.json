@@ -1,0 +1,145 @@
+{
+  "clock_controls": [
+    {
+      "model": "signed_ladder",
+      "gaps": [
+        0.0007449081345180297,
+        0.08402131506771164,
+        0.4052023220960883
+      ],
+      "local_clock_ward_residual": 6.661338147750939e-15,
+      "weighted_norm_spectral_residual": 2.842170943040401e-14,
+      "particle_hole_positive_density_residual": 2.0816681711721685e-16,
+      "uniform_lapse_gaps_residual": 2.498001805406602e-16,
+      "matching_only_clock_gravitational_to_rest_mass": [
+        4.928630257919891,
+        2.5695577745307756,
+        1.2721841665039786
+      ],
+      "raising_only_clock_gravitational_to_rest_mass": [
+        -3.9286302579197874,
+        -1.5695577745307754,
+        -0.2721841665039778
+      ],
+      "full_clock_ratio": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "qPascal_3",
+      "gaps": [
+        0.0004688189303595086,
+        0.0765072663771218,
+        1.0
+      ],
+      "local_clock_ward_residual": 4.6629367034256575e-15,
+      "weighted_norm_spectral_residual": 4.440892098500626e-14,
+      "particle_hole_positive_density_residual": 1.755594367797153e-16,
+      "uniform_lapse_gaps_residual": 2.2238612860936424e-15,
+      "matching_only_clock_gravitational_to_rest_mass": [
+        4.949311853178046,
+        2.8271160770445,
+        0.9999999999999998
+      ],
+      "raising_only_clock_gravitational_to_rest_mass": [
+        -3.949311853178814,
+        -1.827116077044498,
+        0.0
+      ],
+      "full_clock_ratio": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "qPascal_3_weak_matching",
+      "gaps": [
+        4.806490446792654e-09,
+        8.326388903332942e-05,
+        0.1
+      ],
+      "local_clock_ward_residual": 4.440892098500626e-15,
+      "weighted_norm_spectral_residual": 3.730349362740526e-14,
+      "particle_hole_positive_density_residual": 2.2849560785132006e-17,
+      "uniform_lapse_gaps_residual": 1.0628162846332279e-15,
+      "matching_only_clock_gravitational_to_rest_mass": [
+        4.99949993839662,
+        2.998331953686179,
+        0.9999999999999999
+      ],
+      "raising_only_clock_gravitational_to_rest_mass": [
+        -3.9994999369068744,
+        -1.9983319536867294,
+        0.0
+      ],
+      "full_clock_ratio": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "shared_cone_controls": [
+    {
+      "name": "signed_ladder",
+      "cone_tests": [
+        {
+          "momentum_to_gap": 0.02,
+          "response_acceleration_over_minus_grad_lapse": [
+            0.9999000196250792,
+            0.9998973631047675,
+            1.000339172768243
+          ]
+        },
+        {
+          "momentum_to_gap": 0.01,
+          "response_acceleration_over_minus_grad_lapse": [
+            0.9999750011570844,
+            0.9999743369939751,
+            1.0000848112944403
+          ]
+        },
+        {
+          "momentum_to_gap": 0.005,
+          "response_acceleration_over_minus_grad_lapse": [
+            0.9999937500539742,
+            0.9999935838680397,
+            1.0000212039931935
+          ]
+        }
+      ]
+    },
+    {
+      "name": "qPascal_3",
+      "cone_tests": [
+        {
+          "momentum_to_gap": 0.02,
+          "response_acceleration_over_minus_grad_lapse": [
+            0.9999000198484204,
+            0.9998976680226196,
+            1.0152244584905266
+          ]
+        },
+        {
+          "momentum_to_gap": 0.01,
+          "response_acceleration_over_minus_grad_lapse": [
+            0.9999750012129063,
+            0.9999744132740588,
+            1.0038077784127752
+          ]
+        },
+        {
+          "momentum_to_gap": 0.005,
+          "response_acceleration_over_minus_grad_lapse": [
+            0.9999937500712142,
+            0.9999936030741347,
+            1.0009520486423098
+          ]
+        }
+      ]
+    }
+  ]
+}

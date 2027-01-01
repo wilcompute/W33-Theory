@@ -1,0 +1,623 @@
+{
+  "flag_and_port_controls": [
+    {
+      "F": 3,
+      "m": 2,
+      "address_records": 6,
+      "flags": 3,
+      "physical_flag_orbitals": 9,
+      "port_orbitals": 6,
+      "flag_parent_energy_free_energy_residual": 1.4210854715202004e-14,
+      "flag_parent_gain_per_total_orbital": 0.2440169358562924,
+      "flag_parent_gain_ignoring_flag_cost": 0.3660254037844386,
+      "port_levels_below2": 3,
+      "numerical_port_kernel": 3,
+      "port_ground_energy_per_port": -0.5,
+      "port_ground_energy_per_address_plus_port": -0.25,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 0.0,
+          "proved_lower_per_port": 0.0
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 0.0,
+          "proved_lower_per_port": 0.0
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 0.0,
+          "proved_lower_per_port": 0.0
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 0.0,
+          "proved_lower_per_port": 0.0
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 0.0,
+          "proved_lower_per_port": 0.0
+        }
+      ]
+    },
+    {
+      "F": 4,
+      "m": 3,
+      "address_records": 10,
+      "flags": 12,
+      "physical_flag_orbitals": 22,
+      "port_orbitals": 24,
+      "flag_parent_energy_free_energy_residual": 7.105427357601002e-15,
+      "flag_parent_gain_per_total_orbital": 0.1797710355119864,
+      "flag_parent_gain_ignoring_flag_cost": 0.3954962781263701,
+      "port_levels_below2": 9,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 0.017826593062375846,
+      "port_ground_energy_per_address_plus_port": 0.012583477455794715,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 0.7272324585245027,
+          "proved_lower_per_port": 0.11876038897294189
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 0.6426634482043566,
+          "proved_lower_per_port": 0.0949713732604306
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 0.5663803590628483,
+          "proved_lower_per_port": 0.0707773961896216
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 0.5002557674465778,
+          "proved_lower_per_port": 0.028777978975925617
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 0.5132121011011821,
+          "proved_lower_per_port": 0.008664339731234897
+        }
+      ]
+    },
+    {
+      "F": 5,
+      "m": 4,
+      "address_records": 15,
+      "flags": 30,
+      "physical_flag_orbitals": 45,
+      "port_orbitals": 60,
+      "flag_parent_energy_free_energy_residual": 1.7053025658242404e-13,
+      "flag_parent_gain_per_total_orbital": 0.13460260109992478,
+      "flag_parent_gain_ignoring_flag_cost": 0.4038078032997744,
+      "port_levels_below2": 14,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 0.6338059780733213,
+      "port_ground_energy_per_address_plus_port": 0.507044782458657,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 1.6772941492151563,
+          "proved_lower_per_port": 0.25335549647560934
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 1.4252101090782965,
+          "proved_lower_per_port": 0.20260559628891864
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 1.2408789913401632,
+          "proved_lower_per_port": 0.15099177853785942
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 1.1099442745444261,
+          "proved_lower_per_port": 0.06139302181530799
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 1.1289203235130547,
+          "proved_lower_per_port": 0.01848392475996778
+        }
+      ]
+    },
+    {
+      "F": 6,
+      "m": 5,
+      "address_records": 21,
+      "flags": 60,
+      "physical_flag_orbitals": 81,
+      "port_orbitals": 120,
+      "flag_parent_energy_free_energy_residual": 2.842170943040401e-14,
+      "flag_parent_gain_per_total_orbital": 0.10564894378508592,
+      "flag_parent_gain_ignoring_flag_cost": 0.4075030688853314,
+      "port_levels_below2": 20,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 1.2270835184149944,
+      "port_ground_energy_per_address_plus_port": 1.0443263986510591,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 2.8129500880449223,
+          "proved_lower_per_port": 0.31669437059451166
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 2.2308407740538954,
+          "proved_lower_per_port": 0.25325699536114826
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 1.8945499340848597,
+          "proved_lower_per_port": 0.18873972317232426
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 1.7062784498812862,
+          "proved_lower_per_port": 0.07674127726913497
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 1.7225438148864827,
+          "proved_lower_per_port": 0.023104905949959724
+        }
+      ]
+    },
+    {
+      "F": 7,
+      "m": 6,
+      "address_records": 28,
+      "flags": 105,
+      "physical_flag_orbitals": 133,
+      "port_orbitals": 210,
+      "flag_parent_energy_free_energy_residual": 1.1368683772161603e-13,
+      "flag_parent_gain_per_total_orbital": 0.08621099488138899,
+      "flag_parent_gain_ignoring_flag_cost": 0.40950222568659767,
+      "port_levels_below2": 27,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 1.7856533766935399,
+      "port_ground_energy_per_address_plus_port": 1.575576508847241,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 4.081390729293428,
+          "proved_lower_per_port": 0.3528880129481701
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 2.9554775164414835,
+          "proved_lower_per_port": 0.2822006519738509
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 2.486630574670847,
+          "proved_lower_per_port": 0.2103099772491613
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 2.270215637861103,
+          "proved_lower_per_port": 0.08551170895703612
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 2.2809063819382605,
+          "proved_lower_per_port": 0.025745466629955117
+        }
+      ]
+    },
+    {
+      "F": 8,
+      "m": 7,
+      "address_records": 36,
+      "flags": 168,
+      "physical_flag_orbitals": 204,
+      "port_orbitals": 336,
+      "flag_parent_energy_free_energy_residual": 2.2737367544323206e-13,
+      "flag_parent_gain_per_total_orbital": 0.07247911199428654,
+      "flag_parent_gain_ignoring_flag_cost": 0.41071496796762375,
+      "port_levels_below2": 35,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 2.324064691545265,
+      "port_ground_energy_per_address_plus_port": 2.099155205266691,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 5.417438341132581,
+          "proved_lower_per_port": 0.37607456508098264
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 3.5794563643228283,
+          "proved_lower_per_port": 0.30074268199136356
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 3.047107477922226,
+          "proved_lower_per_port": 0.22412842126713506
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 2.813706439383768,
+          "proved_lower_per_port": 0.09113026675709779
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 2.819358009888704,
+          "proved_lower_per_port": 0.027437075815577167
+        }
+      ]
+    },
+    {
+      "F": 9,
+      "m": 8,
+      "address_records": 45,
+      "flags": 252,
+      "physical_flag_orbitals": 297,
+      "port_orbitals": 504,
+      "flag_parent_energy_free_energy_residual": 0.0,
+      "flag_parent_gain_per_total_orbital": 0.06234986323622984,
+      "flag_parent_gain_ignoring_flag_cost": 0.41150909735911695,
+      "port_levels_below2": 44,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 2.8508814436372596,
+      "port_ground_energy_per_address_plus_port": 2.6172026367817462,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 6.750810300526957,
+          "proved_lower_per_port": 0.39209779216463353
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 4.14740185420357,
+          "proved_lower_per_port": 0.3135562799709455
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 3.5902495696231895,
+          "proved_lower_per_port": 0.23367775249906814
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 3.3447416306119933,
+          "proved_lower_per_port": 0.09501300995226238
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 3.346442180070362,
+          "proved_lower_per_port": 0.028606074033283465
+        }
+      ]
+    },
+    {
+      "F": 10,
+      "m": 9,
+      "address_records": 55,
+      "flags": 360,
+      "physical_flag_orbitals": 415,
+      "port_orbitals": 720,
+      "flag_parent_energy_free_energy_residual": 0.0,
+      "flag_parent_gain_per_total_orbital": 0.054610179270055244,
+      "flag_parent_gain_ignoring_flag_cost": 0.41205862540132593,
+      "port_levels_below2": 54,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 3.3705947403961,
+      "port_ground_energy_per_address_plus_port": 3.1313912426905706,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 8.016638842199661,
+          "proved_lower_per_port": 0.4037853225080025
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 4.693387264052092,
+          "proved_lower_per_port": 0.32290266908546406
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 4.122286932020835,
+          "proved_lower_per_port": 0.24064314704471346
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 3.8678422703551134,
+          "proved_lower_per_port": 0.09784512851814711
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 3.866521021718403,
+          "proved_lower_per_port": 0.02945875508619865
+        }
+      ]
+    },
+    {
+      "F": 11,
+      "m": 10,
+      "address_records": 66,
+      "flags": 495,
+      "physical_flag_orbitals": 561,
+      "port_orbitals": 990,
+      "flag_parent_energy_free_energy_residual": 0.0,
+      "flag_parent_gain_per_total_orbital": 0.04852414036391706,
+      "flag_parent_gain_ignoring_flag_cost": 0.412455193093295,
+      "port_levels_below2": 65,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 3.8856807415739874,
+      "port_ground_energy_per_address_plus_port": 3.6428256952256133,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 9.16673570091681,
+          "proved_lower_per_port": 0.41266236168375764
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 5.228109952516622,
+          "proved_lower_per_port": 0.33000153940998106
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 4.64685005596927,
+          "proved_lower_per_port": 0.24593357867908922
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 4.38563753696786,
+          "proved_lower_per_port": 0.09999620977493345
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 4.381989880235907,
+          "proved_lower_per_port": 0.03010639260146267
+        }
+      ]
+    },
+    {
+      "F": 12,
+      "m": 11,
+      "address_records": 78,
+      "flags": 660,
+      "physical_flag_orbitals": 738,
+      "port_orbitals": 1320,
+      "flag_parent_energy_free_energy_residual": 0.0,
+      "flag_parent_gain_per_total_orbital": 0.0436240903902054,
+      "flag_parent_gain_ignoring_flag_cost": 0.4127510090765588,
+      "port_levels_below2": 77,
+      "numerical_port_kernel": 1,
+      "port_ground_energy_per_port": 4.397594955450514,
+      "port_ground_energy_per_address_plus_port": 4.152235580253705,
+      "canonical_thermal_controls": [
+        {
+          "beta": 0.1,
+          "free_energy_excess_per_port": 10.177239047721756,
+          "proved_lower_per_port": 0.41962004103772793
+        },
+        {
+          "beta": 0.5,
+          "free_energy_excess_per_port": 5.755293235642808,
+          "proved_lower_per_port": 0.3355655188535215
+        },
+        {
+          "beta": 1.0,
+          "free_energy_excess_per_port": 5.1661897695671,
+          "proved_lower_per_port": 0.25008013320332967
+        },
+        {
+          "beta": 3.0,
+          "free_energy_excess_per_port": 4.899732585621579,
+          "proved_lower_per_port": 0.10168219238160385
+        },
+        {
+          "beta": 10.0,
+          "free_energy_excess_per_port": 4.8942666683792515,
+          "proved_lower_per_port": 0.030614000383696636
+        }
+      ]
+    }
+  ],
+  "global_half_filling_control": [
+    {
+      "counts_F3_F4_F5_F6": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "bad_ports": 144,
+      "ground_excess": 209.19735413181982,
+      "lower": 24.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "bad_ports": 144,
+      "ground_excess": 145.49331695980422,
+      "lower": 24.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "bad_ports": 144,
+      "ground_excess": 74.56702940098212,
+      "lower": 24.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "bad_ports": 132,
+      "ground_excess": 87.83079157528167,
+      "lower": 22.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        4,
+        0,
+        0,
+        1
+      ],
+      "bad_ports": 120,
+      "ground_excess": 173.19735413181982,
+      "lower": 20.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "bad_ports": 120,
+      "ground_excess": 115.69002502158251,
+      "lower": 20.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        4,
+        5,
+        0,
+        0
+      ],
+      "bad_ports": 120,
+      "ground_excess": 58.31953105498404,
+      "lower": 20.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        6,
+        2,
+        1,
+        0
+      ],
+      "bad_ports": 108,
+      "ground_excess": 66.27977168362295,
+      "lower": 18.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "bad_ports": 96,
+      "ground_excess": 46.655624843987226,
+      "lower": 16.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        10,
+        1,
+        1,
+        0
+      ],
+      "bad_ports": 84,
+      "ground_excess": 54.23389946137604,
+      "lower": 14.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        12,
+        3,
+        0,
+        0
+      ],
+      "bad_ports": 72,
+      "ground_excess": 34.99171863299042,
+      "lower": 12.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        14,
+        0,
+        1,
+        0
+      ],
+      "bad_ports": 60,
+      "ground_excess": 42.569993250379234,
+      "lower": 10.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        16,
+        2,
+        0,
+        0
+      ],
+      "bad_ports": 48,
+      "ground_excess": 23.327812421993613,
+      "lower": 8.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        20,
+        1,
+        0,
+        0
+      ],
+      "bad_ports": 24,
+      "ground_excess": 11.663906210996807,
+      "lower": 4.0
+    },
+    {
+      "counts_F3_F4_F5_F6": [
+        24,
+        0,
+        0,
+        0
+      ],
+      "bad_ports": 0,
+      "ground_excess": 0.0,
+      "lower": 0.0
+    }
+  ],
+  "statistics_and_coherence_falsifiers": [
+    {
+      "F": 3,
+      "fermion_energy_per_port_without_address_coherence": -0.5,
+      "boson_energy_per_port_with_address_coherence": -0.5
+    },
+    {
+      "F": 4,
+      "fermion_energy_per_port_without_address_coherence": -0.5,
+      "boson_energy_per_port_with_address_coherence": -0.5
+    },
+    {
+      "F": 5,
+      "fermion_energy_per_port_without_address_coherence": -0.5,
+      "boson_energy_per_port_with_address_coherence": -0.5
+    },
+    {
+      "F": 6,
+      "fermion_energy_per_port_without_address_coherence": -0.5,
+      "boson_energy_per_port_with_address_coherence": -0.5
+    },
+    {
+      "F": 7,
+      "fermion_energy_per_port_without_address_coherence": -0.5,
+      "boson_energy_per_port_with_address_coherence": -0.5
+    },
+    {
+      "F": 8,
+      "fermion_energy_per_port_without_address_coherence": -0.5,
+      "boson_energy_per_port_with_address_coherence": -0.5
+    }
+  ]
+}

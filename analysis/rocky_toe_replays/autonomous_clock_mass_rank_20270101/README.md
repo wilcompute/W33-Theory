@@ -1,0 +1,16 @@
+# Autonomous exchange choices, clock-mediated attraction and mass-ratio falsifiers
+1 January 2027, baseline master 38017cc797a0a794a2d9d8854346def8f9d66c6f. Conditional mathematics and reproducible finite simulations, not a claimed experimental TOE.
+
+## Seven independent investigations
+- **clockforce:** local quantum clock SWAP at fixed activity gives exact Dicke-to-Laplacian intertwiner, universal static energy-product attraction and effective noncommuting moving-CAR energy-energy operator, third/fourth coefficients and scalable two-label response, native FCC Green normalization. Exact conserved-density f-sum obstruction and clock-off/budget-selection gates. All-prime-power charged-lepton ratio falsifier for direct Gaussian-Pascal hierarchy.
+- **mass:** physical spinor lift on actual six tetrahedral edge rays, global continuous phase selection by two fermions, joint equal-strength total-eight count/edge flux and allocation certificate; nonzero reciprocal coupling robust in explicit weak domain plus unit-coupling numerical controls.
+- **eligibility:** variable rank selection from complementary flags; strongest version equal-unit discrepancy Hamiltonian of max degree three, global half filling and strictly positive penalty for non-rank-two active cells. Factorial entropy persists in quotient permutation geometry.
+- **gravity:** uniquely selected geometric-mean lapse under zero-energy mediator elimination, shared vs selective clock source, exact integral incidence subdivision/flip with transported Hodge, impossibility of universal diagonal local clock transport across those moves.
+- **gauge:** odd detuned-pair reciprocal charge path, even all-coupling parity obstruction, fine-to-coarse pi lock, generated electric stiffness, conditional weak-rotor common velocity scaling, actual finite-spin few-plaquette spectral brackets.
+- **flavor:** full same-candidate 769 support recomputation and exact source certificate, no Ud/RRRR simultaneous zero among 763 valid samples; family and coefficient refinements; exact ambient kinetic comparator, holomorphic normalization no-go and conditional hidden RG thresholds. Frozen upstream code and earlier rational data are attributed, not newly claimed.
+- **outside:** exact eligibility-record disturbance bound and static equality query, autonomous coherent H27 known-site shift correction with correctable syndrome (not logical label) control.
+
+## Replay
+Python 3 with NumPy, SciPy, SymPy and dependencies of the reused bicubic finite-field code. Run python verify.py (optionally specific group or script). It replays on disposable copies and compares frozen JSON, including a full sharded modular census (769+192+408). Numerical diagnostics use explicit tolerances; rational ranks/counts and symbolic constraints are exact. See component READMEs for assumptions and literature. Some spectral modules/complete census may take minutes; large-state computations use the documented sparse reductions, not dense multi-trillion matrices.
+
+Parallel intake: no new parallel commit had landed when this pass began; latest completion b1f9172b and actual support16960 data from 88c5492f used and credited. Previous eight parallel rank verifiers replayed on the preceding pass. Any incoming changes are preserved by the publication lease; no uncommitted local edits touched.

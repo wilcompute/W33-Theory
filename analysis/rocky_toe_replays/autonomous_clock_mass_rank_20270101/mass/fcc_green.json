@@ -1,0 +1,418 @@
+{
+  "native_lattice_basis": [
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      2,
+      0
+    ]
+  ],
+  "covolume": 16,
+  "metric_second_moment": [
+    [
+      16,
+      0,
+      0
+    ],
+    [
+      0,
+      16,
+      0
+    ],
+    [
+      0,
+      0,
+      16
+    ]
+  ],
+  "unnormalized_laplacian_symbol": "2 sum_e (1\u2212cos(d_e.k))=16|k|\u00b2+O(k\u2074)",
+  "physical_Fourier_measure": "16/(2\u03c0)^3 d\u00b3k",
+  "continuum_Green_coefficient": "1/(4\u03c0|x|)",
+  "grids": [
+    {
+      "L": 64,
+      "controls": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 2,
+          "r": 5.656854249492381,
+          "normalized_difference": 1.0225129297824858
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 4,
+          "r": 11.313708498984761,
+          "normalized_difference": 0.9985490695515664
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 6,
+          "r": 16.97056274847714,
+          "normalized_difference": 0.98622097509429
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 8,
+          "r": 22.627416997969522,
+          "normalized_difference": 0.9652391903240862
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 2,
+          "r": 13.856406460551018,
+          "normalized_difference": 0.9947163609318806
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 4,
+          "r": 27.712812921102035,
+          "normalized_difference": 0.9357520773342434
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 6,
+          "r": 41.569219381653056,
+          "normalized_difference": 0.7848011569285631
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 8,
+          "r": 55.42562584220407,
+          "normalized_difference": 0.534838768498654
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 2,
+          "r": 5.656854249492381,
+          "normalized_difference": 1.0225129297824862
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 4,
+          "r": 11.313708498984761,
+          "normalized_difference": 0.9985490695515676
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 6,
+          "r": 16.97056274847714,
+          "normalized_difference": 0.9862209750942914
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 8,
+          "r": 22.627416997969522,
+          "normalized_difference": 0.9652391903240858
+        }
+      ]
+    },
+    {
+      "L": 128,
+      "controls": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 2,
+          "r": 5.656854249492381,
+          "normalized_difference": 1.022987768967502
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 4,
+          "r": 11.313708498984761,
+          "normalized_difference": 1.0023563944999139
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 6,
+          "r": 16.97056274847714,
+          "normalized_difference": 0.9991346090343125
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 8,
+          "r": 22.627416997969522,
+          "normalized_difference": 0.9961408058648519
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 2,
+          "r": 13.856406460551018,
+          "normalized_difference": 1.0017504538957416
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 4,
+          "r": 27.712812921102035,
+          "normalized_difference": 0.9927117336608013
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 6,
+          "r": 41.569219381653056,
+          "normalized_difference": 0.973039045759614
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 8,
+          "r": 55.42562584220407,
+          "normalized_difference": 0.9351981978155118
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 2,
+          "r": 5.656854249492381,
+          "normalized_difference": 1.022987768967502
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 4,
+          "r": 11.313708498984761,
+          "normalized_difference": 1.0023563944999145
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 6,
+          "r": 16.97056274847714,
+          "normalized_difference": 0.9991346090343138
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 8,
+          "r": 22.627416997969522,
+          "normalized_difference": 0.9961408058648527
+        }
+      ]
+    },
+    {
+      "L": 192,
+      "controls": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 2,
+          "r": 5.656854249492381,
+          "normalized_difference": 1.0230354829343995
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 4,
+          "r": 11.313708498984761,
+          "normalized_difference": 1.002738312393538
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 6,
+          "r": 16.97056274847714,
+          "normalized_difference": 1.0004248538418457
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "step": 8,
+          "r": 22.627416997969522,
+          "normalized_difference": 0.9992039481824228
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 2,
+          "r": 13.856406460551018,
+          "normalized_difference": 1.0024534216706182
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 4,
+          "r": 27.712812921102035,
+          "normalized_difference": 0.9983739151648087
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 6,
+          "r": 41.569219381653056,
+          "normalized_difference": 0.9923020420124186
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "step": 8,
+          "r": 55.42562584220407,
+          "normalized_difference": 0.9810607553413134
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 2,
+          "r": 5.656854249492381,
+          "normalized_difference": 1.0230354829343995
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 4,
+          "r": 11.313708498984761,
+          "normalized_difference": 1.0027383123935387
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 6,
+          "r": 16.97056274847714,
+          "normalized_difference": 1.0004248538418472
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            0
+          ],
+          "step": 8,
+          "r": 22.627416997969522,
+          "normalized_difference": 0.9992039481824225
+        }
+      ]
+    }
+  ],
+  "scope": "static inverse Laplacian normalization in supplied native displacement units; actual gravitational coefficient and dynamics not derived"
+}

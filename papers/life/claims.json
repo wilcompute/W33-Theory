@@ -20865,5 +20865,271 @@
   "status": "exact characteristic-zero obstruction",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/visible_differential.py",
   "kill": "A vanishing deck-character-two surviving associator or nonperfect stated dual pairing"
+},
+{
+  "id": "L2982",
+  "claim": "The uniform fixed-activity quantum SWAP ground state has an exact one-density intertwiner with the weighted graph Laplacian and covariance k(n-k)/(n(n-1)) on zero-sum sources",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/clockforce.py",
+  "kill": "A discrepancy in the actual quantum sector covariance or intertwiner"
+},
+{
+  "id": "L2983",
+  "claim": "Conditioning every internal excitation energy on the local active clock gives an exact weak-source universal mass-product interaction proportional to the inverse graph Laplacian, without prescribing a Gaussian gravitational potential",
+  "status": "exact conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/clockforce.py",
+  "kill": "A discrepancy in the second-order resolvent or pair energy coefficient"
+},
+{
+  "id": "L2984",
+  "claim": "The third clock response coefficient is proportional to k(n-k)(n-2k), and complement symmetry makes the centered half-filled energy even in source strength",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/clockforce.py",
+  "kill": "A nonzero odd coefficient in a complement-symmetric sector"
+},
+{
+  "id": "L2985",
+  "claim": "The actual fourth-order many-clock response reduces exactly to the two-label exclusion resolvent, including connected and normalization terms",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/fourth.py",
+  "kill": "A disagreement with the full many-clock fourth-order coefficient"
+},
+{
+  "id": "L2986",
+  "claim": "For moving CAR particles with noncommuting local energy densities, the clock-induced second-order effective operator is the common inverse-Laplacian energy-energy kernel, verified by full tensor-product Feshbach elimination",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/energy_exchange.py",
+  "kill": "A nonzero operator residual or failed low-spectrum convergence"
+},
+{
+  "id": "L2987",
+  "claim": "Changing the microscopic local energy density by a neighboring divergence preserves total matter energy but changes the finite-scale clock-mediated interaction",
+  "status": "exact and computed falsifier",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/energy_exchange.py",
+  "kill": "Equality of both induced operators for the stated counterexample"
+},
+{
+  "id": "L2988",
+  "claim": "A finite-range locally number-conserving density has a quadratic f-sum bound, incompatible with both an inverse-Laplacian static susceptibility and only a linear-speed spectral cone in the same density channel",
+  "status": "exact conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/dynamic.py",
+  "kill": "A violating local commutator or spectral moment inequality"
+},
+{
+  "id": "L2989",
+  "claim": "Without a conserved activity restriction positive sources select the fully inactive clock, whereas a nonzero centered source energetically selects half activity at sufficiently weak coupling",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/budget.py",
+  "kill": "A lower-energy different-budget sector in the certified weak-source interval"
+},
+{
+  "id": "L2990",
+  "claim": "The native FCC collision displacements have covolume sixteen and second moment sixteen times identity, canceling in the infinite-volume Green normalization",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/fcc_green.py",
+  "kill": "A different primitive determinant or failed discrete Green identity"
+},
+{
+  "id": "L2991",
+  "claim": "The direct positive Gaussian-Pascal three-chain charged-lepton assignment is impossible for every prime-power q and every common matching/extension ratio within the stated broad measurement intervals",
+  "status": "exact rational falsifier",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/ratio_no_go.py",
+  "kill": "A failed Sylvester sign certificate or nonmonotone inverse norm"
+},
+{
+  "id": "L2992",
+  "claim": "Requiring universal zero-energy virtual-mediator elimination to preserve a symmetric locally normalized lapse law uniquely selects the geometric mean of the endpoint clock rates",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/schur_clock.py",
+  "kill": "A different positive endpoint law satisfying the functional equation"
+},
+{
+  "id": "L2993",
+  "claim": "The full clock-dressed exchange energy obeys a normalized spectral source identity; selectively clocking matching or raising alone leads to species-dependent and even opposite-sign mass response",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/clock_mass.py",
+  "kill": "A source-to-gap Ward violation or equal selective-clock ratios in the supplied hierarchy"
+},
+{
+  "id": "L2994",
+  "claim": "Actual canonical face subdivision and diagonal flips preserve Poisson incidence, both Gauss laws and transformed energy, but resetting Hodge geometry can change the energy",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/subdivision.py",
+  "kill": "A failed integral canonical map or contradictory diagonal-reset energy test"
+},
+{
+  "id": "L2995",
+  "claim": "Requiring all elementary subdivision ancestries to transport arbitrary clock rates diagonally with a shared ancillary pair forces only a single common rate; transported nondiagonal clocks repair local covariance",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/transported_clock.py",
+  "kill": "A second independent rate satisfying all constraints or failed transported clock adjoint"
+},
+{
+  "id": "L2996",
+  "claim": "The same six tetrahedral edge addresses admit a physical binary-tetrahedral spinor lift via octahedral coherent rays, repairing the ordinary matching representation obstruction",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/spin_lift.py",
+  "kill": "A failed physical spinor intertwiner or inconsistent central sign"
+},
+{
+  "id": "L2997",
+  "claim": "For two fermions on the unit-modulus octahedral link graph, the spinorial Berry flux saturates a trace-square bound and minimizes the static energy globally over all link phases",
+  "status": "exact global static certificate",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/spin_lift.py",
+  "kill": "A phase choice exceeding four square-root-two in the top-two eigenvalue sum"
+},
+{
+  "id": "L2998",
+  "claim": "The equality set of the octahedral trace bound forces three mutually unbiased qubit bases and admits opposite Berry orientations",
+  "status": "exact conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/spin_lift.py",
+  "kill": "A saturating Gram not of the specified mutually unbiased-ray type"
+},
+{
+  "id": "L2999",
+  "claim": "For equal primitive intra-band strength and total eight fermions, the signed count and octahedral phase bands select occupancy six plus two and the off-diagonal pi orientation class",
+  "status": "exact rational sector certificate",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/joint_vacuum.py",
+  "kill": "A competing allocation or sign with lower certified ground energy"
+},
+{
+  "id": "L3000",
+  "claim": "A nonzero reciprocal interband transfer below half the sign-sector gap preserves the signed-flux selection, and the bounded quantum phase kinetic perturbation yields concentration near the selected flux class",
+  "status": "exact conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/reciprocal.py",
+  "kill": "A violation of the fixed-particle Ky Fan or variational bound"
+},
+{
+  "id": "L3001",
+  "claim": "Unit interband transfer generates true count-edge occupation fluctuations while sampled phase optimization still prefers the desired sign sector; no global unit-contact theorem is asserted",
+  "status": "computed comparator",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/reciprocal.py",
+  "kill": "A contrary phase-optimized stated control or zero occupation variance"
+},
+{
+  "id": "L3002",
+  "claim": "A normalized complementary singleton-pair exchange parent selects F=3 at fixed resource count without a prescribed rank, while unnormalized hopping can favor larger ranks",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/rank_selector.py",
+  "kill": "A higher-rank energy-per-record violating the normalized bound"
+},
+{
+  "id": "L3003",
+  "claim": "A shared flag-orbital parent counts actual complementary triples and still selects F=3 through the uniform per-physical-orbital spectral deficit",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/flag_parent.py",
+  "kill": "A violation of the contraction/concavity energy comparison"
+},
+{
+  "id": "L3004",
+  "claim": "Equal unit positive port-discrepancy interactions select active rank two at global half filling; cyclic port coherence keeps maximum degree three and gives uniform penalty per bad port",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/bounded_ports.py",
+  "kill": "A higher-rank sector with too many low port eigenvalues or violated global energy bound"
+},
+{
+  "id": "L3005",
+  "claim": "Quotienting all permutation registers by simultaneous relabeling still leaves factorial entropy preventing native cover order at inverse temperature little-o of log N",
+  "status": "exact combinatorial bound",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/entropy_limits.py",
+  "kill": "A Burnside orbit count contradicting the factorial event bound"
+},
+{
+  "id": "L3006",
+  "claim": "Paired detuned mediator paths produce an exact slow charge-one odd-length transfer and suppress even-length paths by interference without constituent binding",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_cone.py",
+  "kill": "A wrong induced endpoint sign, residue, or odd-path leading band coefficient"
+},
+{
+  "id": "L3007",
+  "claim": "Actual finite-spin reciprocal particle-hole paired backtracking gives a generated electric stiffness whose quadratic electric-field coefficient does not depend on retained occupation",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_quantum_link.py",
+  "kill": "A different partner spectrum or occupation-dependent leading stiffness"
+},
+{
+  "id": "L3008",
+  "claim": "In the full reciprocal CAR Gauss path, even lengths have exact projective reflection/particle-hole double degeneracy and zero endpoint mixing at all couplings, whereas odd paths have the certified transfer",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_path_gauge.py",
+  "kill": "A failed symmetry commutator or lower-order odd transfer"
+},
+{
+  "id": "L3009",
+  "claim": "Odd geometric paths both retain the transfer and inherit pi flux from the fine square background; chosen growing-spin scaling can match the formal slow matter and quadratic Maxwell velocity but at substantial scale cost",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_cone.py",
+  "kill": "A mismatched coarse flux parity or failed homogenized speed diagnostic"
+},
+{
+  "id": "L3010",
+  "claim": "Actual finite-spin one- and two-plaquette circulation models have rigorously bracketed low spectra converging in the supplied large-spin weak-rotor scaling, rather than merely a Gaussian ansatz",
+  "status": "exact spectral bracket and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/spin_oscillator.py",
+  "kill": "A target eigenvalue outside the lower/upper truncation bracket"
+},
+{
+  "id": "L3011",
+  "claim": "Every exported timing/eligibility label record obeys a sharp corrected entanglement-fidelity bound even with adaptive branch-dependent recovery",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/outside/eligibility.py",
+  "kill": "A higher-fidelity instrument at the same exported label distribution"
+},
+{
+  "id": "L3012",
+  "claim": "One static permutation-invariant equality pulse saturates the label-readout tradeoff; perfect one-query discrimination of all d labels is impossible for d greater than four",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/outside/eligibility.py",
+  "kill": "A higher-dimensional perfect one-query discrimination control"
+},
+{
+  "id": "L3013",
+  "claim": "A single static H27 syndrome-swap Hamiltonian corrects the stated known-site shift family while coherently recording the syndrome and preserving arbitrary reference entanglement",
+  "status": "exact and computed conditional",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/outside/eligibility.py",
+  "kill": "A failed corrected logical intertwiner or nonunit reference fidelity"
+},
+{
+  "id": "L3014",
+  "claim": "Across the known exact-spectrum bicubic support census at prime 101, 763 valid same-candidate computations have no simultaneous vanishing of the Ud cubic and right-handed Massey span; the relevant incoming source vanishes",
+  "status": "exact modular census",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/full_scan.json",
+  "kill": "A valid same-candidate sample with both ranks zero or nonzero incoming source"
+},
+{
+  "id": "L3015",
+  "claim": "The leading support optional-term neighborhood and nonzero mandatory coefficient screens at primes seven and eleven yield no safe right-handed escape among valid evaluated members",
+  "status": "exact modular finite census",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/tune_scan.json",
+  "kill": "A valid scanned coefficient tuple with both ranks zero"
+},
+{
+  "id": "L3016",
+  "claim": "The actual exact rational bicubic ambient polynomial quotient metric has distinct orthogonal up and down light Q directions, persisting for every diagonal monomial metric; it cannot produce the observed light-family mixing",
+  "status": "exact algebraic comparator",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/fs_comparator.py",
+  "kill": "A nonzero off-diagonal light overlap in the stated metric family"
+},
+{
+  "id": "L3017",
+  "claim": "Holomorphic rank-two matrices cannot determine their nonzero physical masses without a kinetic metric; every positive target form with the same kernel admits a positive right metric realization",
+  "status": "exact algebraic no-go",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/fs_comparator.py",
+  "kill": "A counterexample to the constructive positive metric completion"
+},
+{
+  "id": "L3018",
+  "claim": "The exact hidden higher differential kills all tested hidden spinor-spinor-vector holomorphic cubic cup channels, leaving a conditional gauge-only Spin9 infrared fixed-point candidate and holomorphic threshold relation",
+  "status": "exact algebraic and conditional RG",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/hidden_rg.py",
+  "kill": "A surviving stated hidden cup target or inconsistent one/two-loop index"
+},
+{
+  "id": "L3019",
+  "claim": "The autonomously selected combined eight-fermion band has a fixed-number Fermi gap above two rather than its small chiral singular values; at zero common chemical potential the count phase instead favors flat flux",
+  "status": "exact and computed fixed-band falsifier",
+  "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/fermi_gate.py",
+  "kill": "A small occupied-vacuum particle-hole gap or signed minimum at zero chemical potential"
 }
 ]
