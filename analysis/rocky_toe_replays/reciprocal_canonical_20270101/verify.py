@@ -7,6 +7,16 @@ def compare(a,b,path=''):
  if isinstance(a,dict):
   if not isinstance(b,dict) or a.keys()!=b.keys():return [path+' keys']
   return sum((compare(a[k],b[k],path+'/'+k) for k in a),[])
+ if isinstance(a,list) and path.endswith('/idempotent_metric'):
+  # Each normalized residue eigenvector carries an arbitrary independent phase.
+  # Recover a common diagonal phase from the first row and verify the ENTIRE matrix.
+  try:
+   A=[[complex(v) for v in row]for row in a]; B=[[complex(v)for v in row]for row in b]
+   d=[1+0j]+[B[0][j]/A[0][j] for j in range(1,len(A))]
+   d=[v/abs(v) for v in d]
+   err=max(abs(A[i][j]*d[i].conjugate()*d[j]-B[i][j])for i in range(len(A))for j in range(len(A)))
+   return [] if err<2e-6 else [f'{path} phase-aligned matrix residual {err}']
+  except (ZeroDivisionError,TypeError,ValueError,IndexError):pass
  if isinstance(a,list):
   if not isinstance(b,list) or len(a)!=len(b):return [path+' length']
   return sum((compare(x,y,path+'/'+str(i))for i,(x,y) in enumerate(zip(a,b))),[])
