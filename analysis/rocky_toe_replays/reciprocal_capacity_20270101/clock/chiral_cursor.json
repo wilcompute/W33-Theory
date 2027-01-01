@@ -1,0 +1,83 @@
+[
+  {
+    "L": 8,
+    "penalty": 25,
+    "time": 14.137166941154069,
+    "worst_endpoint_fidelity": 0.961806471238514,
+    "max_coherent_norm_error": 0.19638062613931204,
+    "max_bus_occupation": 2.563048378092626e-05,
+    "rigorous_norm_bound": 1.7548013676088923
+  },
+  {
+    "L": 16,
+    "penalty": 25,
+    "time": 26.703537555513243,
+    "worst_endpoint_fidelity": 0.9956597667644018,
+    "max_coherent_norm_error": 0.06591625664054057,
+    "max_bus_occupation": 3.92624322367779e-06,
+    "rigorous_norm_bound": 0.846753500342291
+  },
+  {
+    "L": 32,
+    "penalty": 100,
+    "time": 51.83627878423159,
+    "worst_endpoint_fidelity": 0.9994790312940568,
+    "max_coherent_norm_error": 0.022826225612687726,
+    "max_bus_occupation": 3.465601108255019e-08,
+    "rigorous_norm_bound": 0.3426821804584458
+  },
+  {
+    "L": 64,
+    "penalty": 200,
+    "time": 102.10176124166827,
+    "worst_endpoint_fidelity": 0.9999360151996391,
+    "max_coherent_norm_error": 0.007999113945209396,
+    "max_bus_occupation": 1.1282542505700852e-09,
+    "rigorous_norm_bound": 0.1635032789475904
+  },
+  {
+    "L": 128,
+    "penalty": 400,
+    "time": 202.63272615654165,
+    "worst_endpoint_fidelity": 0.9999920673539596,
+    "max_coherent_norm_error": 0.0028164981402782276,
+    "max_bus_occupation": 3.5894868797518734e-11,
+    "rigorous_norm_bound": 0.07981630883737605
+  },
+  {
+    "L": 16,
+    "penalty": 4,
+    "time": 26.703537555513243,
+    "worst_endpoint_fidelity": 0.9954905054972698,
+    "max_coherent_norm_error": 0.06719069789175672,
+    "max_bus_occupation": 0.00016383741578999346,
+    "rigorous_norm_bound": 2.8138264678285227
+  },
+  {
+    "L": 32,
+    "penalty": 4,
+    "time": 51.83627878423159,
+    "worst_endpoint_fidelity": 0.9994563174149477,
+    "max_coherent_norm_error": 0.023318587067741092,
+    "max_bus_occupation": 2.236322374642197e-05,
+    "rigorous_norm_bound": 1.383269203318436
+  },
+  {
+    "L": 64,
+    "penalty": 4,
+    "time": 102.10176124166827,
+    "worst_endpoint_fidelity": 0.9999330960049645,
+    "max_coherent_norm_error": 0.008179554638622766,
+    "max_bus_occupation": 2.863737958749845e-06,
+    "rigorous_norm_bound": 0.6839745675282407
+  },
+  {
+    "L": 128,
+    "penalty": 4,
+    "time": 202.63272615654165,
+    "worst_endpoint_fidelity": 0.9999916973501468,
+    "max_coherent_norm_error": 0.0028814349009895508,
+    "max_bus_occupation": 3.5059439649245884e-07,
+    "rigorous_norm_bound": 0.3398617114226705
+  }
+]

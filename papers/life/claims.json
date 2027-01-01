@@ -17190,5 +17190,152 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13191_trace.py",
   "kill": "a start too cool to make them"
+ },
+ {
+  "id": "L2457",
+  "claim": "Left-regular A4 triangular K12 census yields 42 eligible orbits, 114 covers, 48 valid labeled maps and one abstract regular-action type",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/genus6/run.py",
+  "kill": "a missing exact cover or canonical map mismatch"
+ },
+ {
+  "id": "L2458",
+  "claim": "Actual genus-six K12 dual tree ratio is 2^15 and saturated harmonic lattice has rank12 with exact Smith and index data",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/genus6/run.py",
+  "kill": "different signed incidence determinant or prime-adic valuation"
+ },
+ {
+  "id": "L2459",
+  "claim": "Native genus-six surface CSS code has 66 physical qubits 12 logical qubits and exact primal and dual support distances 3 and 6",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/genus6_code/run.py",
+  "kill": "a shorter homologically nonzero cycle or failed CSS pairing"
+ },
+ {
+  "id": "L2460",
+  "claim": "The genus-six native H1 representation is exactly four standard tetrahedral triplets; commutant dimension16",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/genus6_code/run.py",
+  "kill": "a different cellular Lefschetz character"
+ },
+ {
+  "id": "L2461",
+  "claim": "Fenchel dual of native linear exchange cost is hard reciprocal current capacity; quantized thermal trace tends to Mahler volume product uniformly in shape",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/action/action.py",
+  "kill": "failed coherent-packet bound or trace inequality under supplied canonical variables"
+ },
+ {
+  "id": "L2462",
+  "claim": "Weighted K4 product obeys global quantitative gap 4/3 times squared relative weight spread, exact ordered-chamber polynomial certificate",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/action/action.py",
+  "kill": "negative ordered coefficient or counterexample positive weights"
+ },
+ {
+  "id": "L2463",
+  "claim": "Passive real gapped reciprocal ground elimination gives positive semidefinite inertia and zero radial inertia on hard band chambers, not ADM",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/action/action.py",
+  "kill": "a negative eigenvalue or nonzero radial derivative transition in comparator"
+ },
+ {
+  "id": "L2464",
+  "claim": "Actual toroidal gluing state prepared by supplied local routed modular SUM circuit and uncomputation; Fourier witness distinguishes mixture by factor352947",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/glue/glue.py",
+  "kill": "failed generator routing or coherence witness"
+ },
+ {
+  "id": "L2465",
+  "claim": "Gluing state has exact three Bell7 two GHZ7 and Bell3 normal form; omitted harmonic phase return probability1/147",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/glue/glue.py",
+  "kill": "failed local support map or missing-harmonic overlap"
+ },
+ {
+  "id": "L2466",
+  "claim": "Finite periodic-Gaussian Fourier transform on actual weighted reciprocal winding metrics realizes exact harmonic duality",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/glue/hodge_gaussian.py",
+  "kill": "Poisson summation or weighted transform mismatch"
+ },
+ {
+  "id": "L2467",
+  "claim": "Static positive-parent cursor implements protected Fourier polar transfer through gapped dark sector; actual singular modes verified",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/clock/clock.py",
+  "kill": "failed dark transport or endpoint fidelity at stated controls"
+ },
+ {
+  "id": "L2468",
+  "claim": "First-degree chiral exchange parent has midgap dark transfer; raw unflattened singular-mode pulse and collapsed wrap fail",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/clock/chiral_cursor.py",
+  "kill": "common raw transfer time or underestimated residual"
+ },
+ {
+  "id": "L2469",
+  "claim": "Projected native R=1 reflection-even exchange Lie rank52 and oriented control rank80 certified over two prime fields",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/clock/fiber.py",
+  "kill": "failed exact rank or reflection commutator certificate"
+ },
+ {
+  "id": "L2470",
+  "claim": "Exact compact recoil directed average is g times cycle rank over twice edge count, even with no magnetic dynamics; star gives twist reconstruction",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/compact/compactrecoil.py",
+  "kill": "failure of divergence or telescoping sum rule"
+ },
+ {
+  "id": "L2471",
+  "claim": "Exponential exact cubic-torus annihilator requirement can be bypassed by polynomial record budget using integer Gauss rounding and diamagnetic bounds",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/compact/compactrecoil.py",
+  "kill": "violated recurrence divisibility or supplied scaling bound"
+ },
+ {
+  "id": "L2472",
+  "claim": "Local adjacent gauge-record eligibility generates Ferrers histories and binomial exchange count through autonomous reciprocal hard-core transfer",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/arrow/arrow.py",
+  "kill": "wrong reachable history, Gauss violation or failed Slater transfer"
+ },
+ {
+  "id": "L2473",
+  "claim": "Exact local causal onset ia and rectangle hook-length virtual history count in reciprocal cascade; complete copy reverses",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/arrow/arrow.py",
+  "kill": "shorter local onset or incorrect tableau history count"
+ },
+ {
+  "id": "L2474",
+  "claim": "Actual E8 product-torus Cartan flux gives three chiral E6 27s but magnetic translation and mixed anomaly obstruct independent family phase locking",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/chiral/chiral.py",
+  "kill": "different root index or valid independent fixed phase under translation symmetry"
+ },
+ {
+  "id": "L2475",
+  "claim": "Explicit equivariant rank-three quintic monad verified surjective and stable; quotient index minus3 and five character multiplicities three",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/chiral/chiral.py",
+  "kill": "failed Groebner chart certificate, section rank or quotient index"
+ },
+ {
+  "id": "L2476",
+  "claim": "Stable SU3 family bundle permits no independent commuting order-five parallel Wilson; slope-zero line splitting on Picard-one quintic gives zero index",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/chiral/chiral.py",
+  "kill": "nontrivial order5 parallel holonomy in stable SU3 bundle or nonzero index of stated line splitting"
+ },
+ {
+  "id": "L2477",
+  "claim": "Neighbor dark-plane misalignment bounds bright coupling O(1/L); autonomous cursor transfer converges at fixed supplied gap penalty",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/clock/clock.py",
+  "kill": "failure of leakage bound or fixed-penalty convergence tests"
  }
 ]

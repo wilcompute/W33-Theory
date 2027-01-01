@@ -1,0 +1,1986 @@
+{
+  "status": "PASS",
+  "hard": [
+    {
+      "q": 9,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "band_states": 201,
+      "ambient": 729,
+      "dx": 0.6666666666666666,
+      "dp": 0.8888888888888888,
+      "hbar": 0.8488263631567751,
+      "Z_G": "2/3",
+      "T_G": "16",
+      "ZT": "32/3",
+      "capacity_volume": 128.0,
+      "capacity_grid_volume": 141.16872427983535,
+      "cut_sums": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "matrix_range": [
+        1.9232867714470492,
+        11.23113245223242
+      ],
+      "negative_offdiags": 4788,
+      "independent_DFT_residual": 1.740043296640139e-14,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 4.390010083136989,
+          "finite_Berezin_upper": 5.361741846170677,
+          "continuum_classical": 4.500000000000001,
+          "quantum_over_finite_upper": 0.8187656565883169,
+          "discrete_over_continuum": 1.191498188037928,
+          "quantum_over_continuum": 0.975557796252664
+        },
+        {
+          "beta": 1.0,
+          "quantum": 0.4151787598330232,
+          "finite_Berezin_upper": 0.9165585349710349,
+          "continuum_classical": 0.5625000000000001,
+          "quantum_over_finite_upper": 0.45297571730772623,
+          "discrete_over_continuum": 1.6294373955040617,
+          "quantum_over_continuum": 0.7380955730364855
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.09026774110044153,
+          "finite_Berezin_upper": 0.4380642899262669,
+          "continuum_classical": 0.16666666666666669,
+          "quantum_over_finite_upper": 0.20606048741301194,
+          "discrete_over_continuum": 2.628385739557601,
+          "quantum_over_continuum": 0.5416064466026491
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.02689357501160603,
+          "finite_Berezin_upper": 0.32666156967307647,
+          "continuum_classical": 0.07031250000000001,
+          "quantum_over_finite_upper": 0.08232855501956099,
+          "discrete_over_continuum": 4.64585343535042,
+          "quantum_over_continuum": 0.38248640016506347
+        }
+      ]
+    },
+    {
+      "q": 9,
+      "weights": [
+        1.5,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "band_states": 131,
+      "ambient": 729,
+      "dx": 0.6666666666666666,
+      "dp": 0.8888888888888888,
+      "hbar": 0.8488263631567751,
+      "Z_G": "856/1225",
+      "T_G": "15",
+      "ZT": "2568/245",
+      "capacity_volume": 120.0,
+      "capacity_grid_volume": 92.00548696844992,
+      "cut_sums": [
+        "7/2",
+        "4",
+        "4",
+        "4",
+        "5/2",
+        "5/2",
+        "7/2"
+      ],
+      "matrix_range": [
+        2.296451349142528,
+        11.324196455625318
+      ],
+      "negative_offdiags": 2614,
+      "independent_DFT_residual": 1.8660455852276868e-14,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 2.8709850805233925,
+          "finite_Berezin_upper": 3.6140098272937706,
+          "continuum_classical": 4.421938775510205,
+          "quantum_over_finite_upper": 0.7944043369337578,
+          "discrete_over_continuum": 0.817290788219198,
+          "quantum_over_continuum": 0.6492593466973402
+        },
+        {
+          "beta": 1.0,
+          "quantum": 0.2521913176294212,
+          "finite_Berezin_upper": 0.6288073890928529,
+          "continuum_classical": 0.5527423469387757,
+          "quantum_over_finite_upper": 0.40106290416409424,
+          "discrete_over_continuum": 1.1376139218848427,
+          "quantum_over_continuum": 0.4562547433286401
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.048047783418680205,
+          "finite_Berezin_upper": 0.29883197108106246,
+          "continuum_classical": 0.16377551020408168,
+          "quantum_over_finite_upper": 0.16078528426815,
+          "discrete_over_continuum": 1.82464381096225,
+          "quantum_over_continuum": 0.2933758738336859
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.012251264279396552,
+          "finite_Berezin_upper": 0.21986866003453806,
+          "continuum_classical": 0.06909279336734696,
+          "quantum_over_finite_upper": 0.05572083023324954,
+          "discrete_over_continuum": 3.1822227662088896,
+          "quantum_over_continuum": 0.17731609452030728
+        }
+      ]
+    },
+    {
+      "q": 9,
+      "weights": [
+        1.5,
+        0.5,
+        1,
+        1,
+        0.5,
+        1.5
+      ],
+      "band_states": 191,
+      "ambient": 729,
+      "dx": 0.6666666666666666,
+      "dp": 0.8888888888888888,
+      "hbar": 0.8488263631567751,
+      "Z_G": "94/135",
+      "T_G": "15",
+      "ZT": "94/9",
+      "capacity_volume": 120.0,
+      "capacity_grid_volume": 134.14540466392316,
+      "cut_sums": [
+        "3",
+        "3",
+        "5",
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "matrix_range": [
+        1.9351675153401122,
+        13.27969623778415
+      ],
+      "negative_offdiags": 4380,
+      "independent_DFT_residual": 1.7649509887616852e-14,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 4.326087898091153,
+          "finite_Berezin_upper": 5.29790048231852,
+          "continuum_classical": 4.406250000000001,
+          "quantum_over_finite_upper": 0.8165664705347443,
+          "discrete_over_continuum": 1.2023603931503022,
+          "quantum_over_continuum": 0.9818071825455097
+        },
+        {
+          "beta": 1.0,
+          "quantum": 0.41257621084121726,
+          "finite_Berezin_upper": 0.9112601894411594,
+          "continuum_classical": 0.5507812500000001,
+          "quantum_over_finite_upper": 0.4527534678040026,
+          "discrete_over_continuum": 1.6544865850846577,
+          "quantum_over_continuum": 0.7490745388322808
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.08909843645978163,
+          "finite_Berezin_upper": 0.4302634818417386,
+          "continuum_classical": 0.16319444444444448,
+          "quantum_over_finite_upper": 0.2070787789807228,
+          "discrete_over_continuum": 2.636508144051504,
+          "quantum_over_continuum": 0.5459648872429171
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.026354463063390985,
+          "finite_Berezin_upper": 0.31617734107655504,
+          "continuum_classical": 0.06884765625000001,
+          "quantum_over_finite_upper": 0.08335342113276188,
+          "discrete_over_continuum": 4.592419819324713,
+          "quantum_over_continuum": 0.38279390321861506
+        }
+      ]
+    },
+    {
+      "q": 9,
+      "weights": [
+        1.5,
+        0.9,
+        0.6,
+        1.1,
+        0.8,
+        1.1
+      ],
+      "band_states": 151,
+      "ambient": 729,
+      "dx": 0.6666666666666666,
+      "dp": 0.8888888888888888,
+      "hbar": 0.8488263631567751,
+      "Z_G": "265352/385237",
+      "T_G": "15291/1000",
+      "ZT": "507187179/48154625",
+      "capacity_volume": 122.328,
+      "capacity_grid_volume": 106.05212620027433,
+      "cut_sums": [
+        "3",
+        "17/5",
+        "43/10",
+        "43/10",
+        "5/2",
+        "31/10",
+        "17/5"
+      ],
+      "matrix_range": [
+        2.1604406277036845,
+        11.84753595039251
+      ],
+      "negative_offdiags": 3154,
+      "independent_DFT_residual": 1.7952113698177715e-14,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 3.3209469861910916,
+          "finite_Berezin_upper": 4.131957528728916,
+          "continuum_classical": 4.443386095118071,
+          "quantum_over_finite_upper": 0.8037224398123692,
+          "discrete_over_continuum": 0.9299118825772713,
+          "quantum_over_continuum": 0.7473910470755178
+        },
+        {
+          "beta": 1.0,
+          "quantum": 0.30026923176123194,
+          "finite_Berezin_upper": 0.7132137027449946,
+          "continuum_classical": 0.5554232618897589,
+          "quantum_over_finite_upper": 0.42100878124686203,
+          "discrete_over_continuum": 1.284090443598587,
+          "quantum_over_continuum": 0.5406133526701835
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.060206422070683836,
+          "finite_Berezin_upper": 0.33891071898982783,
+          "continuum_classical": 0.16456985537474336,
+          "quantum_over_finite_upper": 0.17764685121243065,
+          "discrete_over_continuum": 2.0593730134725554,
+          "quantum_over_continuum": 0.3658411313152539
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.016284557360161343,
+          "finite_Berezin_upper": 0.2502172369163466,
+          "continuum_classical": 0.06942790773621986,
+          "quantum_over_finite_upper": 0.06508167686947021,
+          "discrete_over_continuum": 3.6039864238312735,
+          "quantum_over_continuum": 0.23455347987774444
+        }
+      ]
+    },
+    {
+      "q": 13,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "band_states": 459,
+      "ambient": 2197,
+      "dx": 0.46153846153846156,
+      "dp": 0.6153846153846154,
+      "hbar": 0.5876490206469982,
+      "Z_G": "2/3",
+      "T_G": "16",
+      "ZT": "32/3",
+      "capacity_volume": 128.0,
+      "capacity_grid_volume": 106.9676832043696,
+      "cut_sums": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "matrix_range": [
+        1.561249712849703,
+        11.437461982172985
+      ],
+      "negative_offdiags": 15336,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 10.04743223876669,
+          "finite_Berezin_upper": 11.628079113218693,
+          "continuum_classical": 13.561728395061726,
+          "quantum_over_finite_upper": 0.864066381122645,
+          "discrete_over_continuum": 0.8574186692496261,
+          "quantum_over_continuum": 0.7408666466455185
+        },
+        {
+          "beta": 1.0,
+          "quantum": 0.9863727863428989,
+          "finite_Berezin_upper": 1.7041312213849937,
+          "continuum_classical": 1.6952160493827158,
+          "quantum_over_finite_upper": 0.5788126958563948,
+          "discrete_over_continuum": 1.0052590181679346,
+          "quantum_over_continuum": 0.5818566823397348
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.22369126939639422,
+          "finite_Berezin_upper": 0.6386850166793485,
+          "continuum_classical": 0.502286236854138,
+          "quantum_over_finite_upper": 0.3502372273572504,
+          "discrete_over_continuum": 1.2715558775400415,
+          "quantum_over_continuum": 0.4453462049794395
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.0712714297220752,
+          "finite_Berezin_upper": 0.37314275360361254,
+          "continuum_classical": 0.21190200617283947,
+          "quantum_over_finite_upper": 0.19100311887012134,
+          "discrete_over_continuum": 1.760921287829884,
+          "quantum_over_continuum": 0.3363414580602985
+        }
+      ]
+    },
+    {
+      "q": 13,
+      "weights": [
+        1.5,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "band_states": 573,
+      "ambient": 2197,
+      "dx": 0.46153846153846156,
+      "dp": 0.6153846153846154,
+      "hbar": 0.5876490206469982,
+      "Z_G": "856/1225",
+      "T_G": "15",
+      "ZT": "2568/245",
+      "capacity_volume": 120.0,
+      "capacity_grid_volume": 133.53482020937645,
+      "cut_sums": [
+        "7/2",
+        "4",
+        "4",
+        "4",
+        "5/2",
+        "5/2",
+        "7/2"
+      ],
+      "matrix_range": [
+        1.3747304556230862,
+        11.559081133466014
+      ],
+      "negative_offdiags": 20634,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 13.103634546062725,
+          "finite_Berezin_upper": 14.993489770124018,
+          "continuum_classical": 13.326473922902494,
+          "quantum_over_finite_upper": 0.8739549462442685,
+          "discrete_over_continuum": 1.1250905420943074,
+          "quantum_over_continuum": 0.9832784442359652
+        },
+        {
+          "beta": 1.0,
+          "quantum": 1.3651347574474733,
+          "finite_Berezin_upper": 2.2368914913732634,
+          "continuum_classical": 1.6658092403628117,
+          "quantum_over_finite_upper": 0.6102820645132837,
+          "discrete_over_continuum": 1.34282571927988,
+          "quantum_over_continuum": 0.8195024522436604
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.32686537834311746,
+          "finite_Berezin_upper": 0.839621644353333,
+          "continuum_classical": 0.49357310825564793,
+          "quantum_over_finite_upper": 0.3893008005943742,
+          "discrete_over_continuum": 1.7011089751641169,
+          "quantum_over_continuum": 0.6622430859296662
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.11096450255740357,
+          "finite_Berezin_upper": 0.48870647612267265,
+          "continuum_classical": 0.20822615504535147,
+          "quantum_over_finite_upper": 0.22705756518264314,
+          "discrete_over_continuum": 2.3469985123445842,
+          "quantum_over_continuum": 0.5329037677002469
+        }
+      ]
+    },
+    {
+      "q": 13,
+      "weights": [
+        1.5,
+        0.5,
+        1,
+        1,
+        0.5,
+        1.5
+      ],
+      "band_states": 419,
+      "ambient": 2197,
+      "dx": 0.46153846153846156,
+      "dp": 0.6153846153846154,
+      "hbar": 0.5876490206469982,
+      "Z_G": "94/135",
+      "T_G": "15",
+      "ZT": "94/9",
+      "capacity_volume": 120.0,
+      "capacity_grid_volume": 97.64588074647247,
+      "cut_sums": [
+        "3",
+        "3",
+        "5",
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "matrix_range": [
+        1.5926947137846108,
+        13.702769224041916
+      ],
+      "negative_offdiags": 13200,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 9.495245688519926,
+          "finite_Berezin_upper": 11.025114284056293,
+          "continuum_classical": 13.279192386831275,
+          "quantum_over_finite_upper": 0.8612378469628428,
+          "discrete_over_continuum": 0.8302548801830518,
+          "quantum_over_continuum": 0.7150469254392445
+        },
+        {
+          "beta": 1.0,
+          "quantum": 0.9356394786482589,
+          "finite_Berezin_upper": 1.630397251965795,
+          "continuum_classical": 1.6598990483539093,
+          "quantum_over_finite_upper": 0.573872090081202,
+          "discrete_over_continuum": 0.9822267526345227,
+          "quantum_over_continuum": 0.5636725194680453
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.2101500603497443,
+          "finite_Berezin_upper": 0.6094684969582839,
+          "continuum_classical": 0.4918219402530101,
+          "quantum_over_finite_upper": 0.3448087331807215,
+          "discrete_over_continuum": 1.2392055886013387,
+          "quantum_over_continuum": 0.42728890915609796
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.0662341673818529,
+          "finite_Berezin_upper": 0.3532764200647204,
+          "continuum_classical": 0.20748738104423867,
+          "quantum_over_finite_upper": 0.18748538996664077,
+          "discrete_over_continuum": 1.702640508963761,
+          "quantum_over_continuum": 0.31922021979607046
+        }
+      ]
+    },
+    {
+      "q": 13,
+      "weights": [
+        1.5,
+        0.9,
+        0.6,
+        1.1,
+        0.8,
+        1.1
+      ],
+      "band_states": 541,
+      "ambient": 2197,
+      "dx": 0.46153846153846156,
+      "dp": 0.6153846153846154,
+      "hbar": 0.5876490206469982,
+      "Z_G": "265352/385237",
+      "T_G": "15291/1000",
+      "ZT": "507187179/48154625",
+      "capacity_volume": 122.328,
+      "capacity_grid_volume": 126.07737824305873,
+      "cut_sums": [
+        "3",
+        "17/5",
+        "43/10",
+        "43/10",
+        "5/2",
+        "31/10",
+        "17/5"
+      ],
+      "matrix_range": [
+        1.4242195768572272,
+        12.191146180240546
+      ],
+      "negative_offdiags": 18938,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 12.236840255771828,
+          "finite_Berezin_upper": 14.046654648391865,
+          "continuum_classical": 13.39111008364115,
+          "quantum_over_finite_upper": 0.8711569097466753,
+          "discrete_over_continuum": 1.048953713370749,
+          "quantum_over_continuum": 0.9138032754073614
+        },
+        {
+          "beta": 1.0,
+          "quantum": 1.2517778702103945,
+          "finite_Berezin_upper": 2.080293854541779,
+          "continuum_classical": 1.6738887604551438,
+          "quantum_over_finite_upper": 0.6017312734340219,
+          "discrete_over_continuum": 1.2427909809109001,
+          "quantum_over_continuum": 0.7478261995558332
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.2954773592679135,
+          "finite_Berezin_upper": 0.7796932867028254,
+          "continuum_classical": 0.49596704013485743,
+          "quantum_over_finite_upper": 0.3789661451587342,
+          "discrete_over_continuum": 1.5720667375211477,
+          "quantum_over_continuum": 0.595760071450657
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.09868202266464056,
+          "finite_Berezin_upper": 0.45381446396560055,
+          "continuum_classical": 0.20923609505689297,
+          "quantum_over_finite_upper": 0.21745014868481743,
+          "discrete_over_continuum": 2.1689109799253554,
+          "quantum_over_continuum": 0.4716300150689016
+        }
+      ]
+    },
+    {
+      "q": 17,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "band_states": 1289,
+      "ambient": 4913,
+      "dx": 0.35294117647058826,
+      "dp": 0.47058823529411764,
+      "hbar": 0.44937866284770445,
+      "Z_G": "2/3",
+      "T_G": "16",
+      "ZT": "32/3",
+      "capacity_volume": 128.0,
+      "capacity_grid_volume": 134.33095868105028,
+      "cut_sums": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "matrix_range": [
+        1.0842705287671246,
+        11.58156464076057
+      ],
+      "negative_offdiags": 63336,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 28.949653783027077,
+          "finite_Berezin_upper": 32.02237382550186,
+          "continuum_classical": 30.327160493827165,
+          "quantum_over_finite_upper": 0.904044588973359,
+          "discrete_over_continuum": 1.05589752894999,
+          "quantum_over_continuum": 0.954578447557579
+        },
+        {
+          "beta": 1.0,
+          "quantum": 3.0846883550570903,
+          "finite_Berezin_upper": 4.4308823624244384,
+          "continuum_classical": 3.7908950617283956,
+          "quantum_over_finite_upper": 0.696179248904556,
+          "discrete_over_continuum": 1.1688222148793144,
+          "quantum_over_continuum": 0.8137097716576406
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.7693012837281645,
+          "finite_Berezin_upper": 1.5019894694529738,
+          "continuum_classical": 1.1232281664380432,
+          "quantum_over_finite_upper": 0.512188200632555,
+          "discrete_over_continuum": 1.3372078036611654,
+          "quantum_over_continuum": 0.6849020588290232
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.2748364262619024,
+          "finite_Berezin_upper": 0.7695532430300991,
+          "continuum_classical": 0.47386188271604945,
+          "quantum_over_finite_upper": 0.35713763635085205,
+          "discrete_over_continuum": 1.6240032614972657,
+          "quantum_over_continuum": 0.5799926862372081
+        }
+      ]
+    },
+    {
+      "q": 17,
+      "weights": [
+        1.5,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "band_states": 1221,
+      "ambient": 4913,
+      "dx": 0.35294117647058826,
+      "dp": 0.47058823529411764,
+      "hbar": 0.44937866284770445,
+      "Z_G": "856/1225",
+      "T_G": "15",
+      "ZT": "2568/245",
+      "capacity_volume": 120.0,
+      "capacity_grid_volume": 127.24445349073886,
+      "cut_sums": [
+        "7/2",
+        "4",
+        "4",
+        "4",
+        "5/2",
+        "5/2",
+        "7/2"
+      ],
+      "matrix_range": [
+        1.0878437351492287,
+        11.65368478122415
+      ],
+      "negative_offdiags": 58432,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 28.288899301323397,
+          "finite_Berezin_upper": 31.313969550026687,
+          "continuum_classical": 29.80107709750568,
+          "quantum_over_finite_upper": 0.903395503918132,
+          "discrete_over_continuum": 1.0507663681943777,
+          "quantum_over_continuum": 0.949257612695185
+        },
+        {
+          "beta": 1.0,
+          "quantum": 3.0688331574323606,
+          "finite_Berezin_upper": 4.4076405576381195,
+          "continuum_classical": 3.72513463718821,
+          "quantum_over_finite_upper": 0.6962530445261234,
+          "discrete_over_continuum": 1.1832164436786843,
+          "quantum_over_continuum": 0.8238180512446562
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.76557305020166,
+          "finite_Berezin_upper": 1.4977587359675824,
+          "continuum_classical": 1.103743596203914,
+          "quantum_over_finite_upper": 0.5111457752286682,
+          "discrete_over_continuum": 1.3569806802221076,
+          "quantum_over_continuum": 0.6936149417624546
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.2732477095339842,
+          "finite_Berezin_upper": 0.7675781540716397,
+          "continuum_classical": 0.46564182964852624,
+          "quantum_over_finite_upper": 0.3559868243833336,
+          "discrete_over_continuum": 1.648430414103947,
+          "quantum_over_continuum": 0.5868195083337677
+        }
+      ]
+    },
+    {
+      "q": 17,
+      "weights": [
+        1.5,
+        0.5,
+        1,
+        1,
+        0.5,
+        1.5
+      ],
+      "band_states": 1217,
+      "ambient": 4913,
+      "dx": 0.35294117647058826,
+      "dp": 0.47058823529411764,
+      "hbar": 0.44937866284770445,
+      "Z_G": "94/135",
+      "T_G": "15",
+      "ZT": "94/9",
+      "capacity_volume": 120.0,
+      "capacity_grid_volume": 126.82760024424995,
+      "cut_sums": [
+        "3",
+        "3",
+        "5",
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "matrix_range": [
+        1.09476792839268,
+        14.059476932512446
+      ],
+      "negative_offdiags": 57648,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 28.336528603061584,
+          "finite_Berezin_upper": 31.385494056908698,
+          "continuum_classical": 29.69534465020577,
+          "quantum_over_finite_upper": 0.9028543107105889,
+          "discrete_over_continuum": 1.056916308822542,
+          "quantum_over_continuum": 0.9542414454807558
+        },
+        {
+          "beta": 1.0,
+          "quantum": 3.0424366977967776,
+          "finite_Berezin_upper": 4.381894028747228,
+          "continuum_classical": 3.711918081275721,
+          "quantum_over_finite_upper": 0.6943200081601705,
+          "discrete_over_continuum": 1.1804931932229623,
+          "quantum_over_continuum": 0.819640043551593
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.7562137740215117,
+          "finite_Berezin_upper": 1.4856116896302956,
+          "continuum_classical": 1.0998275796372505,
+          "quantum_over_finite_upper": 0.5090251909701253,
+          "discrete_over_continuum": 1.3507678086416834,
+          "quantum_over_continuum": 0.6875748417501306
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.2691544313899929,
+          "finite_Berezin_upper": 0.7592597214396078,
+          "continuum_classical": 0.46398976015946514,
+          "quantum_over_finite_upper": 0.354495864576693,
+          "discrete_over_continuum": 1.6363717190195395,
+          "quantum_over_continuum": 0.580087007302681
+        }
+      ]
+    },
+    {
+      "q": 17,
+      "weights": [
+        1.5,
+        0.9,
+        0.6,
+        1.1,
+        0.8,
+        1.1
+      ],
+      "band_states": 1269,
+      "ambient": 4913,
+      "dx": 0.35294117647058826,
+      "dp": 0.47058823529411764,
+      "hbar": 0.44937866284770445,
+      "Z_G": "265352/385237",
+      "T_G": "15291/1000",
+      "ZT": "507187179/48154625",
+      "capacity_volume": 122.328,
+      "capacity_grid_volume": 132.24669244860573,
+      "cut_sums": [
+        "3",
+        "17/5",
+        "43/10",
+        "43/10",
+        "5/2",
+        "31/10",
+        "17/5"
+      ],
+      "matrix_range": [
+        1.0797673638836143,
+        12.378876753109992
+      ],
+      "negative_offdiags": 61650,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 29.203467578803366,
+          "finite_Berezin_upper": 32.29775063010433,
+          "continuum_classical": 29.9456184983746,
+          "quantum_over_finite_upper": 0.9041950912700149,
+          "discrete_over_continuum": 1.0785467874659995,
+          "quantum_over_continuum": 0.9752167109318007
+        },
+        {
+          "beta": 1.0,
+          "quantum": 3.1479423599223426,
+          "finite_Berezin_upper": 4.514504476503021,
+          "continuum_classical": 3.743202312296825,
+          "quantum_over_finite_upper": 0.6972952128648169,
+          "discrete_over_continuum": 1.20605409482474,
+          "quantum_over_continuum": 0.8409757467773011
+        },
+        {
+          "beta": 1.5,
+          "quantum": 0.7856002615224265,
+          "finite_Berezin_upper": 1.532133870108147,
+          "continuum_classical": 1.1090969814212814,
+          "quantum_over_finite_upper": 0.5127490990503161,
+          "discrete_over_continuum": 1.3814246145947975,
+          "quantum_over_continuum": 0.7083242265394126
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.28074913454818917,
+          "finite_Berezin_upper": 0.7845952407996009,
+          "continuum_classical": 0.4679002890371031,
+          "quantum_over_finite_upper": 0.35782671108490366,
+          "discrete_over_continuum": 1.6768428213930526,
+          "quantum_over_continuum": 0.6000191517854065
+        }
+      ]
+    },
+    {
+      "q": 21,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "band_states": 2075,
+      "ambient": 9261,
+      "dx": 0.2857142857142857,
+      "dp": 0.38095238095238093,
+      "hbar": 0.36378272706718934,
+      "Z_G": "2/3",
+      "T_G": "16",
+      "ZT": "32/3",
+      "capacity_volume": 128.0,
+      "capacity_grid_volume": 114.71763308498,
+      "cut_sums": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "matrix_range": [
+        0.9558256408113165,
+        11.652668900256339
+      ],
+      "negative_offdiags": 122100,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 46.883268537957385,
+          "finite_Berezin_upper": 51.063518034203355,
+          "continuum_classical": 57.16666666666667,
+          "quantum_over_finite_upper": 0.9181362809071252,
+          "discrete_over_continuum": 0.8932393825225076,
+          "quantum_over_continuum": 0.8201154846289921
+        },
+        {
+          "beta": 1.0,
+          "quantum": 5.082100739000109,
+          "finite_Berezin_upper": 6.874718854868104,
+          "continuum_classical": 7.145833333333334,
+          "quantum_over_finite_upper": 0.7392448835055105,
+          "discrete_over_continuum": 0.9620597814392681,
+          "quantum_over_continuum": 0.7111977710554087
+        },
+        {
+          "beta": 1.5,
+          "quantum": 1.2837529938125951,
+          "finite_Berezin_upper": 2.2205667935985134,
+          "continuum_classical": 2.117283950617284,
+          "quantum_over_finite_upper": 0.5781195132312252,
+          "discrete_over_continuum": 1.0487808179678109,
+          "quantum_over_continuum": 0.6063206559697971
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.46448227915645474,
+          "finite_Berezin_upper": 1.062787936904486,
+          "continuum_classical": 0.8932291666666667,
+          "quantum_over_finite_upper": 0.43704135418522194,
+          "discrete_over_continuum": 1.1898267281962758,
+          "quantum_over_continuum": 0.5200034845366723
+        }
+      ]
+    },
+    {
+      "q": 21,
+      "weights": [
+        1.5,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "band_states": 2217,
+      "ambient": 9261,
+      "dx": 0.2857142857142857,
+      "dp": 0.38095238095238093,
+      "hbar": 0.36378272706718934,
+      "Z_G": "856/1225",
+      "T_G": "15",
+      "ZT": "2568/245",
+      "capacity_volume": 120.0,
+      "capacity_grid_volume": 122.56818918043405,
+      "cut_sums": [
+        "7/2",
+        "4",
+        "4",
+        "4",
+        "5/2",
+        "5/2",
+        "7/2"
+      ],
+      "matrix_range": [
+        0.9052271937246392,
+        11.714816885856314
+      ],
+      "negative_offdiags": 132038,
+      "independent_DFT_residual": null,
+      "rows": [
+        {
+          "beta": 0.5,
+          "quantum": 51.87044229563619,
+          "finite_Berezin_upper": 56.30729673425545,
+          "continuum_classical": 56.17500000000002,
+          "quantum_over_finite_upper": 0.9212028512119987,
+          "discrete_over_continuum": 1.002355082051721,
+          "quantum_over_continuum": 0.9233723595128824
+        },
+        {
+          "beta": 1.0,
+          "quantum": 5.779331364861495,
+          "finite_Berezin_upper": 7.707580892349867,
+          "continuum_classical": 7.021875000000002,
+          "quantum_over_finite_upper": 0.749824289304281,
+          "discrete_over_continuum": 1.0976528195602833,
+          "quantum_over_continuum": 0.8230467453296296
+        },
+        {
+          "beta": 1.5,
+          "quantum": 1.478254483099221,
+          "finite_Berezin_upper": 2.4951729877426234,
+          "continuum_classical": 2.080555555555556,
+          "quantum_over_finite_upper": 0.5924456902832193,
+          "discrete_over_continuum": 1.1992820768856398,
+          "quantum_over_continuum": 0.7105094978848057
+        },
+        {
+          "beta": 2.0,
+          "quantum": 0.5421323767716911,
+          "finite_Berezin_upper": 1.1956973750225093,
+          "continuum_classical": 0.8777343750000003,
+          "quantum_over_finite_upper": 0.4534026653370259,
+          "discrete_over_continuum": 1.3622542412361471,
+          "quantum_over_continuum": 0.617649703843137
+        }
+      ]
+    }
+  ],
+  "cut_flow": [
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tests": 40,
+      "max_residual": 2.220446049250313e-16
+    },
+    {
+      "weights": [
+        1.5,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "tests": 40,
+      "max_residual": 4.440892098500626e-16
+    },
+    {
+      "weights": [
+        1.5,
+        0.5,
+        1,
+        1,
+        0.5,
+        1.5
+      ],
+      "tests": 40,
+      "max_residual": 4.440892098500626e-16
+    },
+    {
+      "weights": [
+        1.5,
+        0.9,
+        0.6,
+        1.1,
+        0.8,
+        1.1
+      ],
+      "tests": 40,
+      "max_residual": 4.440892098500626e-16
+    }
+  ],
+  "symmetry": [
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "permutations": 24,
+      "checks": 22320
+    },
+    {
+      "weights": [
+        1.5,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "permutations": 24,
+      "checks": 20640
+    },
+    {
+      "weights": [
+        1.5,
+        0.5,
+        1,
+        1,
+        0.5,
+        1.5
+      ],
+      "permutations": 24,
+      "checks": 22080
+    },
+    {
+      "weights": [
+        1.5,
+        0.9,
+        0.6,
+        1.1,
+        0.8,
+        1.1
+      ],
+      "permutations": 24,
+      "checks": 21120
+    }
+  ],
+  "soft": [
+    {
+      "q": 7,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "commutator_HS_squared": 104.45904137555249,
+      "rows": [
+        {
+          "beta": 0.005,
+          "Z_quant": 326.2474045898789,
+          "Z_GT": 326.24740459248375,
+          "ratio_to_quartic_commutator": 0.9575640938669068
+        },
+        {
+          "beta": 0.01,
+          "Z_quant": 310.3507242267051,
+          "Z_GT": 310.35072426661776,
+          "ratio_to_quartic_commutator": 0.9170138926251261
+        },
+        {
+          "beta": 0.02,
+          "Z_quant": 280.9474567788827,
+          "Z_GT": 280.94745736476665,
+          "ratio_to_quartic_commutator": 0.8413114606042209
+        },
+        {
+          "beta": 0.5,
+          "Z_quant": 5.408208763833016,
+          "Z_GT": 5.415315131177591,
+          "ratio_to_quartic_commutator": 0.026123588962550463
+        },
+        {
+          "beta": 1.0,
+          "Z_quant": 0.6285072627834857,
+          "Z_GT": 0.6412301973058158,
+          "ratio_to_quartic_commutator": 0.0029231593983150036
+        }
+      ]
+    },
+    {
+      "q": 7,
+      "weights": [
+        1.5,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "commutator_HS_squared": 91.01041661509191,
+      "rows": [
+        {
+          "beta": 0.005,
+          "Z_quant": 326.2133539329333,
+          "Z_GT": 326.21335393520286,
+          "ratio_to_quartic_commutator": 0.9576062954094683
+        },
+        {
+          "beta": 0.01,
+          "Z_quant": 310.28891863640945,
+          "Z_GT": 310.2889186711872,
+          "ratio_to_quartic_commutator": 0.9171109318859022
+        },
+        {
+          "beta": 0.02,
+          "Z_quant": 280.84635722373906,
+          "Z_GT": 280.8463577343095,
+          "ratio_to_quartic_commutator": 0.841503285065813
+        },
+        {
+          "beta": 0.5,
+          "Z_quant": 5.53635158198844,
+          "Z_GT": 5.542686223151454,
+          "ratio_to_quartic_commutator": 0.02672773400087955
+        },
+        {
+          "beta": 1.0,
+          "Z_quant": 0.6456009861738594,
+          "Z_GT": 0.65712482367311,
+          "ratio_to_quartic_commutator": 0.0030389059875608865
+        }
+      ]
+    },
+    {
+      "q": 7,
+      "weights": [
+        1.5,
+        0.5,
+        1,
+        1,
+        0.5,
+        1.5
+      ],
+      "commutator_HS_squared": 114.99616231500318,
+      "rows": [
+        {
+          "beta": 0.005,
+          "Z_quant": 326.22846395869624,
+          "Z_GT": 326.2284639615596,
+          "ratio_to_quartic_commutator": 0.9561496806179351
+        },
+        {
+          "beta": 0.01,
+          "Z_quant": 310.32064125927155,
+          "Z_GT": 310.3206413030825,
+          "ratio_to_quartic_commutator": 0.9143455364762139
+        },
+        {
+          "beta": 0.02,
+          "Z_quant": 280.9141934774947,
+          "Z_GT": 280.91419411879383,
+          "ratio_to_quartic_commutator": 0.8365050705237501
+        },
+        {
+          "beta": 0.5,
+          "Z_quant": 5.590853046381873,
+          "Z_GT": 5.598198720673971,
+          "ratio_to_quartic_commutator": 0.024528983153708474
+        },
+        {
+          "beta": 1.0,
+          "Z_quant": 0.6457144815884962,
+          "Z_GT": 0.6586569261165773,
+          "ratio_to_quartic_commutator": 0.0027011220411259046
+        }
+      ]
+    }
+  ],
+  "analytic_bounds": {
+    "d": 3,
+    "packet_position_constant": 3.24037034920393,
+    "rows": [
+      {
+        "hbar": 1.0,
+        "hard_delta": 0.7216398749260037,
+        "hard_lower": 9.039339286734093e-06,
+        "soft_lower": 0.039807107769203175,
+        "hard_regular_beats_C4": false,
+        "maximizer_spread_over_sum_bound": 1.0
+      },
+      {
+        "hbar": 0.1,
+        "hard_delta": 0.3489886426572633,
+        "hard_lower": 0.05524932760076889,
+        "soft_lower": 0.36080178375825983,
+        "hard_regular_beats_C4": false,
+        "maximizer_spread_over_sum_bound": 1.0
+      },
+      {
+        "hbar": 0.01,
+        "hard_delta": 0.12774358420887205,
+        "hard_lower": 0.42768379896398917,
+        "soft_lower": 0.7244293919859239,
+        "hard_regular_beats_C4": false,
+        "maximizer_spread_over_sum_bound": 1.0
+      },
+      {
+        "hbar": 0.001,
+        "hard_delta": 0.04232777662885721,
+        "hard_lower": 0.7692456381803036,
+        "soft_lower": 0.9030813376625371,
+        "hard_regular_beats_C4": false,
+        "maximizer_spread_over_sum_bound": 1.0
+      },
+      {
+        "hbar": 0.0001,
+        "hard_delta": 0.01358460242108451,
+        "hard_lower": 0.9209512202630786,
+        "soft_lower": 0.9682769783698276,
+        "hard_regular_beats_C4": false,
+        "maximizer_spread_over_sum_bound": 0.7952296761913321
+      },
+      {
+        "hbar": 1e-05,
+        "hard_delta": 0.004315963698480603,
+        "hard_lower": 0.9743546456625727,
+        "soft_lower": 0.989857519934371,
+        "hard_regular_beats_C4": true,
+        "maximizer_spread_over_sum_bound": 0.4529490420559674
+      },
+      {
+        "hbar": 1e-06,
+        "hard_delta": 0.0013668473053814697,
+        "hard_lower": 0.9918241046481616,
+        "soft_lower": 0.99678148077782,
+        "hard_regular_beats_C4": true,
+        "maximizer_spread_over_sum_bound": 0.25574824107842276
+      }
+    ]
+  },
+  "stability": {
+    "chambers": [
+      {
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "min_ratio": "16/3",
+        "positive_rhs_coefficients": 1926,
+        "equality_coefficients": 0
+      },
+      {
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1926,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "min_ratio": "16/3",
+        "positive_rhs_coefficients": 1926,
+        "equality_coefficients": 0
+      },
+      {
+        "order": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1926,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          2,
+          5,
+          3,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1926,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          2,
+          5,
+          4,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1926,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ],
+        "min_ratio": "16/3",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 0
+      },
+      {
+        "order": [
+          0,
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          3,
+          4,
+          2,
+          5
+        ],
+        "min_ratio": "16/3",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 0
+      },
+      {
+        "order": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          3,
+          5,
+          2,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          3,
+          5,
+          4,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ],
+        "min_ratio": "16/3",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 0
+      },
+      {
+        "order": [
+          0,
+          1,
+          4,
+          2,
+          5,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          4,
+          3,
+          2,
+          5
+        ],
+        "min_ratio": "16/3",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 0
+      },
+      {
+        "order": [
+          0,
+          1,
+          4,
+          3,
+          5,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          4,
+          5,
+          2,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          4,
+          5,
+          3,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          5,
+          2,
+          4,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          5,
+          3,
+          2,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          5,
+          3,
+          4,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          1,
+          5,
+          4,
+          2,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 2
+      },
+      {
+        "order": [
+          0,
+          1,
+          5,
+          4,
+          3,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 2
+      },
+      {
+        "order": [
+          0,
+          5,
+          1,
+          2,
+          3,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          5,
+          1,
+          2,
+          4,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          5,
+          1,
+          3,
+          2,
+          4
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          5,
+          1,
+          3,
+          4,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 1
+      },
+      {
+        "order": [
+          0,
+          5,
+          1,
+          4,
+          2,
+          3
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 2
+      },
+      {
+        "order": [
+          0,
+          5,
+          1,
+          4,
+          3,
+          2
+        ],
+        "min_ratio": "4",
+        "positive_rhs_coefficients": 1968,
+        "equality_coefficients": 2
+      }
+    ],
+    "coefficient_tests": 58788,
+    "gap_constant": "4/3",
+    "bound": "ZT <= 32/3 - (4/3)*(spread/sum_weights)^2"
+  },
+  "adiabatic": [
+    {
+      "q": 9,
+      "band_states": 201,
+      "ground_energy": 1.9232867714470783,
+      "gap": 1.3358982229092367,
+      "ground_min_amplitude": 0.03067598260943325,
+      "mass_eigenvalues": [
+        2.168404344971009e-19,
+        0.0015208592957794379,
+        0.001520859295779463,
+        0.0015208592957794988,
+        0.0016859768236298343,
+        0.0016859768236298545
+      ],
+      "quantum_metric_eigenvalues": [
+        4.336808689942018e-19,
+        0.0027054082919339374,
+        0.0027054082919339803,
+        0.002705408291934041,
+        0.002957893449967984,
+        0.002957893449968007
+      ],
+      "mass_radial_residual": 8.897892068560852e-18,
+      "Berry_max_abs": 0.0,
+      "mass": [
+        [
+          0.0013224219224330037,
+          -0.000280996137271651,
+          -0.00028099613727163887,
+          -0.00028099613727164136,
+          -0.0002809961372716306,
+          -0.00019843737334644272
+        ],
+        [
+          -0.00028099613727165096,
+          0.0013224219224330074,
+          -0.0002809961372716423,
+          -0.00028099613727163036,
+          -0.00019843737334645007,
+          -0.0002809961372716358
+        ],
+        [
+          -0.0002809961372716389,
+          -0.00028099613727164234,
+          0.001322421922433029,
+          -0.0001984373733464626,
+          -0.0002809961372716282,
+          -0.0002809961372716488
+        ],
+        [
+          -0.0002809961372716415,
+          -0.00028099613727163036,
+          -0.00019843737334646272,
+          0.0013224219224330267,
+          -0.0002809961372716497,
+          -0.0002809961372716442
+        ],
+        [
+          -0.00028099613727163063,
+          -0.00019843737334645,
+          -0.00028099613727162825,
+          -0.00028099613727164977,
+          0.0013224219224330035,
+          -0.0002809961372716456
+        ],
+        [
+          -0.00019843737334644286,
+          -0.0002809961372716357,
+          -0.0002809961372716489,
+          -0.0002809961372716442,
+          -0.00028099613727164554,
+          0.001322421922433018
+        ]
+      ],
+      "Fubini_Study": [
+        [
+          0.002338668629289641,
+          -0.0004929822416613492,
+          -0.0004929822416613296,
+          -0.0004929822416613333,
+          -0.0004929822416613175,
+          -0.00036673966264431414
+        ],
+        [
+          -0.0004929822416613493,
+          0.0023386686292896476,
+          -0.0004929822416613374,
+          -0.0004929822416613176,
+          -0.00036673966264432324,
+          -0.0004929822416613239
+        ],
+        [
+          -0.0004929822416613297,
+          -0.0004929822416613375,
+          0.002338668629289682,
+          -0.00036673966264434666,
+          -0.000492982241661313,
+          -0.0004929822416613424
+        ],
+        [
+          -0.0004929822416613334,
+          -0.0004929822416613175,
+          -0.0003667396626443467,
+          0.002338668629289679,
+          -0.0004929822416613478,
+          -0.0004929822416613369
+        ],
+        [
+          -0.0004929822416613175,
+          -0.0003667396626443234,
+          -0.0004929822416613129,
+          -0.0004929822416613479,
+          0.002338668629289643,
+          -0.0004929822416613418
+        ],
+        [
+          -0.0003667396626443142,
+          -0.000492982241661324,
+          -0.0004929822416613424,
+          -0.0004929822416613367,
+          -0.0004929822416613419,
+          0.002338668629289658
+        ]
+      ]
+    },
+    {
+      "q": 13,
+      "band_states": 459,
+      "ground_energy": 1.561249712849695,
+      "gap": 0.9878117491385461,
+      "ground_min_amplitude": 0.01434178150558512,
+      "mass_eigenvalues": [
+        -2.699768274059083e-55,
+        0.00044848713279055217,
+        0.00044848713279055586,
+        0.0004484871327905568,
+        0.001741964541580599,
+        0.0017419645415806485
+      ],
+      "quantum_metric_eigenvalues": [
+        8.673617379884035e-19,
+        0.0013372646050348704,
+        0.001337264605034875,
+        0.0013372646050348782,
+        0.004590578719800305,
+        0.004590578719800392
+      ],
+      "mass_radial_residual": 5.239344599048384e-18,
+      "Berry_max_abs": 0.0,
+      "mass": [
+        [
+          0.0008048984135888222,
+          -0.0002903274235967621,
+          -0.0002903274235967809,
+          -0.00029032742359677793,
+          -0.00029032742359676595,
+          0.00035641128079826707
+        ],
+        [
+          -0.00029032742359676205,
+          0.0008048984135888118,
+          -0.0002903274235967713,
+          -0.0002903274235967704,
+          0.00035641128079825574,
+          -0.00029032742359676357
+        ],
+        [
+          -0.0002903274235967809,
+          -0.0002903274235967714,
+          0.0008048984135888275,
+          0.0003564112807982685,
+          -0.0002903274235967692,
+          -0.0002903274235967789
+        ],
+        [
+          -0.00029032742359677793,
+          -0.00029032742359677045,
+          0.0003564112807982685,
+          0.0008048984135888223,
+          -0.000290327423596767,
+          -0.00029032742359677625
+        ],
+        [
+          -0.00029032742359676595,
+          0.00035641128079825585,
+          -0.0002903274235967692,
+          -0.000290327423596767,
+          0.000804898413588811,
+          -0.00029032742359676444
+        ],
+        [
+          0.00035641128079826707,
+          -0.0002903274235967636,
+          -0.00029032742359677896,
+          -0.00029032742359677625,
+          -0.00029032742359676444,
+          0.0008048984135888176
+        ]
+      ],
+      "Fubini_Study": [
+        [
+          0.0021988252091175594,
+          -0.0007650964533000427,
+          -0.0007650964533000761,
+          -0.0007650964533000705,
+          -0.0007650964533000479,
+          0.0008615606040826848
+        ],
+        [
+          -0.0007650964533000428,
+          0.0021988252091175407,
+          -0.0007650964533000589,
+          -0.000765096453300057,
+          0.0008615606040826651,
+          -0.0007650964533000453
+        ],
+        [
+          -0.0007650964533000759,
+          -0.0007650964533000589,
+          0.0021988252091175676,
+          0.0008615606040826871,
+          -0.0007650964533000565,
+          -0.0007650964533000722
+        ],
+        [
+          -0.0007650964533000705,
+          -0.0007650964533000573,
+          0.0008615606040826871,
+          0.0021988252091175602,
+          -0.000765096453300052,
+          -0.0007650964533000685
+        ],
+        [
+          -0.0007650964533000482,
+          0.0008615606040826651,
+          -0.0007650964533000565,
+          -0.0007650964533000517,
+          0.0021988252091175403,
+          -0.000765096453300048
+        ],
+        [
+          0.0008615606040826845,
+          -0.0007650964533000453,
+          -0.0007650964533000721,
+          -0.0007650964533000683,
+          -0.000765096453300048,
+          0.0021988252091175516
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "physical_edges": 66,
+  "logical_qubits": 12,
+  "primal_distance": 3,
+  "dual_distance": 6,
+  "primal_cycle_census": [
+    {
+      "length": 3,
+      "cycles": 220,
+      "nontrivial": 176,
+      "distinct_nontrivial_homology": 110
+    }
+  ],
+  "dual_cycle_census": [
+    {
+      "length": 3,
+      "cycles": 0,
+      "nontrivial": 0,
+      "distinct_nontrivial_homology": 0
+    },
+    {
+      "length": 4,
+      "cycles": 0,
+      "nontrivial": 0,
+      "distinct_nontrivial_homology": 0
+    },
+    {
+      "length": 5,
+      "cycles": 0,
+      "nontrivial": 0,
+      "distinct_nontrivial_homology": 0
+    },
+    {
+      "length": 6,
+      "cycles": 6,
+      "nontrivial": 6,
+      "distinct_nontrivial_homology": 6
+    }
+  ],
+  "orientation_preserving": 12,
+  "orientation_reversing": 0,
+  "characters": [
+    {
+      "order": 1,
+      "C0": 12,
+      "C1": 66,
+      "C2": 44,
+      "H1_character": 12
+    },
+    {
+      "order": 2,
+      "C0": 0,
+      "C1": -6,
+      "C2": 0,
+      "H1_character": -4
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    },
+    {
+      "order": 2,
+      "C0": 0,
+      "C1": -6,
+      "C2": 0,
+      "H1_character": -4
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    },
+    {
+      "order": 2,
+      "C0": 0,
+      "C1": -6,
+      "C2": 0,
+      "H1_character": -4
+    },
+    {
+      "order": 3,
+      "C0": 0,
+      "C1": 0,
+      "C2": 2,
+      "H1_character": 0
+    }
+  ],
+  "standard_triplet_copies": 4,
+  "commuting_endomorphism_dimension": 16,
+  "invariant_symmetric_form_dimension": 10,
+  "invariant_alternating_form_dimension": 6
+}
