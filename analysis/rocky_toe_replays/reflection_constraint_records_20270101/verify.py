@@ -13,6 +13,15 @@ def compare(a,b,path="$"):
         for k in a:
             if k not in ("empirical","conditional_average"):compare(a[k],b[k],f"{path}.{k}")
         return
+    # Relative error of a sixth-order tiny gap divides LAPACK eigenvalue
+    # roundoff by a number as small as 4.7e-8. Verify the diagnostic from
+    # the independently checked energies rather than compare its amplification.
+    if path.startswith("$.parent[") and isinstance(a,dict) and "leading_gap" in a:
+        for row in (a,b):
+            assert abs(row["relative_error"]-abs(row["gap"]-row["leading_gap"])/row["leading_gap"])<1e-12
+        for k in a:
+            if k!="relative_error":compare(a[k],b[k],f"{path}.{k}")
+        return
     if isinstance(a,bool) or isinstance(b,bool): assert a==b,path
     elif isinstance(a,(int,float)) and isinstance(b,(int,float)):
         if isinstance(a,int) and isinstance(b,int): assert a==b,path
