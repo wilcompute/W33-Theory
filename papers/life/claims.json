@@ -14684,5 +14684,61 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/null_exchange_fields_20261231/quantumflavor.py",
   "kill": "a branch overlap or trace-distance bound violating formula"
+ },
+ {
+  "id": "L2099",
+  "claim": "If exchange rates are the arrival chances of a short walk of duration t, the logarithm of the weighted tree count in four dimensions is a volume term plus Einstein's curvature term minus R V over 576 t; exact spectra of seven closed spaces agree within about 2 per cent in the limit",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13178_walk.py",
+  "kill": "a closed space whose curvature part needs another number"
+ },
+ {
+  "id": "L2100",
+  "claim": "On the grid the share of the linear Einstein table rises from 78 per cent for very short walks to 96 per cent at duration 8, with the strength still 1.5 times the predicted one and a sign change in between",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13178_grid8.py",
+  "kill": "a longer walk on a larger grid with a smaller share"
+ },
+ {
+  "id": "L2101",
+  "claim": "For 2400 draws of unequal rates of the ten pairs the lowest signed tree count always has exactly one time direction",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13178_sign.py",
+  "kill": "a draw with two"
+ },
+ {
+  "id": "L2102",
+  "claim": "In four dimensions a negative signed tree count always means one direction of one sign and three of the other, and four is the largest dimension with this property",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13178_sign.py",
+  "kill": "a negative count with two and two"
+ },
+ {
+  "id": "L2103",
+  "claim": "An energy that favours definite left and right labels alike, with the condition that no family mixture holds more than half of the record, ends at SU(3)xSU(2)xU(1) in 80 of 80 runs for five weightings; without the condition the left-right law remains",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13178_keep.py",
+  "kill": "a run with a lower state of another law"
+ },
+ {
+  "id": "L2104",
+  "claim": "No state that survives the loss of any one family has a larger sum of left and right definiteness than three halves, and the state with the standard model law reaches it",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13178_keep.py",
+  "kill": "a violation of subadditivity of linear entropy"
+ },
+ {
+  "id": "L2105",
+  "claim": "Two equal heights in families one step of 1/16 apart in depth give misfit 15.3 to 15.6 for 15 values with nothing fitted, while two steps apart fails with 41",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13178_tension.py",
+  "kill": "another draw with a clearly larger misfit"
+ },
+ {
+  "id": "L2106",
+  "claim": "With heights 16 apart and partner particles the measured strengths meet for partner masses of 13 TeV or more in six contents tried, with proton lifetime 2.5 to 3.3 times ten to the 35 years for one pair of Higgs doublets",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13178_partners.py",
+  "kill": "threshold effects that bring the partners below 10 TeV"
  }
 ]

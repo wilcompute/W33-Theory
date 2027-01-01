@@ -3,7 +3,7 @@ import glob, json, os, shutil, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, "..", "..")
 def safe(t):
     """underscores outside formulas would stop TeX"""
-    return "$".join(q if k % 2 else q.replace("\\_", "_").replace("_", "\\_") for k, q in enumerate(t.split("$")))
+    return "$".join(q if k % 2 else q.replace("\\_", "_").replace("_", "\\_").replace("^", "\\^{}") for k, q in enumerate(t.split("$")))
 
 
 def load(): return json.load(open(os.path.join(H, "claims.json"), encoding="utf-8"))

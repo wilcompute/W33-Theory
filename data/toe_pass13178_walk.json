@@ -1,0 +1,157 @@
+{
+ "rows": [
+  {
+   "space": "flat",
+   "t": 0.04,
+   "R": 0.0,
+   "measured": -0.0398651857550353,
+   "predicted": -0.0
+  },
+  {
+   "space": "flat",
+   "t": 0.02,
+   "R": 0.0,
+   "measured": -0.019933825000775406,
+   "predicted": -0.0
+  },
+  {
+   "space": "flat",
+   "t": 0.01,
+   "R": 0.0,
+   "measured": -0.008468567367334909,
+   "predicted": -0.0
+  },
+  {
+   "space": "S4",
+   "t": 0.04,
+   "R": 12.0,
+   "measured": -16.51045982111809,
+   "predicted": -12.0
+  },
+  {
+   "space": "S4",
+   "t": 0.02,
+   "R": 12.0,
+   "measured": -14.353924058373735,
+   "predicted": -12.0
+  },
+  {
+   "space": "S4",
+   "t": 0.01,
+   "R": 12.0,
+   "measured": -13.13732866311358,
+   "predicted": -12.0
+  },
+  {
+   "space": "S2xS2",
+   "t": 0.04,
+   "R": 4.0,
+   "measured": -4.622826272334945,
+   "predicted": -4.0
+  },
+  {
+   "space": "S2xS2",
+   "t": 0.02,
+   "R": 4.0,
+   "measured": -4.323836954040046,
+   "predicted": -4.0
+  },
+  {
+   "space": "S2xS2",
+   "t": 0.01,
+   "R": 4.0,
+   "measured": -4.1533234417476175,
+   "predicted": -4.0
+  },
+  {
+   "space": "S3xS1",
+   "t": 0.04,
+   "R": 6.0,
+   "measured": -6.944374195935794,
+   "predicted": -6.0
+  },
+  {
+   "space": "S3xS1",
+   "t": 0.02,
+   "R": 6.0,
+   "measured": -6.497607448064628,
+   "predicted": -6.0
+  },
+  {
+   "space": "S3xS1",
+   "t": 0.01,
+   "R": 6.0,
+   "measured": -6.242646886832481,
+   "predicted": -6.0
+  },
+  {
+   "space": "S2xS1xS1",
+   "t": 0.04,
+   "R": 2.0,
+   "measured": -2.175362812358189,
+   "predicted": -2.0
+  },
+  {
+   "space": "S2xS1xS1",
+   "t": 0.02,
+   "R": 2.0,
+   "measured": -2.091065627470804,
+   "predicted": -2.0
+  },
+  {
+   "space": "S2xS1xS1",
+   "t": 0.01,
+   "R": 2.0,
+   "measured": -2.0425134743072357,
+   "predicted": -2.0
+  },
+  {
+   "space": "S2xS2 unequal",
+   "t": 0.04,
+   "R": 2.5,
+   "measured": -2.6753355145404996,
+   "predicted": -2.5
+  },
+  {
+   "space": "S2xS2 unequal",
+   "t": 0.02,
+   "R": 2.5,
+   "measured": -2.592671670331328,
+   "predicted": -2.5
+  },
+  {
+   "space": "S2xS2 unequal",
+   "t": 0.01,
+   "R": 2.5,
+   "measured": -2.545135622025109,
+   "predicted": -2.5
+  },
+  {
+   "space": "CP2",
+   "t": 0.04,
+   "R": 24.0,
+   "measured": -49.99600663606696,
+   "predicted": -24.0
+  },
+  {
+   "space": "CP2",
+   "t": 0.02,
+   "R": 24.0,
+   "measured": -37.425450430741385,
+   "predicted": -24.0
+  },
+  {
+   "space": "CP2",
+   "t": 0.01,
+   "R": 24.0,
+   "measured": -30.45075983855533,
+   "predicted": -24.0
+  }
+ ],
+ "constants": {
+  "one_over_16piG_times_t": 0.0008680555555555555,
+  "newton_over_t": 22.91831180523293,
+  "walk_time_in_planck_area": 0.04363323129985824,
+  "vacuum_term": -2.1922889082043153
+ }
+}

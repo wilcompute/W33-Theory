@@ -1,0 +1,5 @@
+# Pass 13178 (Claude track)
+
+Exchange = heat kernel at time t: log det(1 - W) = volume term + Einstein term, -R V/(576 t), verified on 7 closed 4D spaces; on the A4 lattice the Einstein share grows from 78 to 96 per cent with t. CORRECTS 13177: odds = tree count is repulsive without labels, det to the minus 1/2 (fields) is attractive. Negative signed K5 tree count in 4D means one time direction (theorem, 4 maximal; lowest-count selection owned by quantum_tree_fields_20261231), 2400 of 2400 unequal draws. Height rule: pure labels but rho_F at most 1/2 (survive loss of one family) gives SM 80 of 80, bound by linear entropy subadditivity. Equal heights one depth step (1/16) apart: chi2 15.3 to 15.6 for 15, nothing fitted. Partners then at 13 TeV or more, proton 2.5 to 3.3e35 y for one bidoublet. Cosmological term, dynamics of the rule, real time open.
+
+Builds on Pass 13177 and on the other track's packets quantum_tree_records_20261231, quantum_tree_fields_20261231 and null_exchange_fields_20261231. Scripts: toe_pass13178_{walk,grid,grid8,sign,keep,tension,partners}.py; data/toe_pass13178_*.json; tests/test_toe_pass13178.py.
