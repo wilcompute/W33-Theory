@@ -1797,5 +1797,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13190_hold.py",
   "kill": "matter whose lowest state lies there"
+ },
+ {
+  "id": "I190",
+  "claim": "With the height scalars included the two loop count closes within 0.5 for a single E8 with heights from 0.8e16 to 1.8e16 GeV where the neutrino step fits and one free mass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_full.py",
+  "kill": "particles not counted here that shift the couplings by more than 0.5"
+ },
+ {
+  "id": "I191",
+  "claim": "A one loop mass of natural size for the partners of the twelve vectors gives a neutrino step near 0.007 eV and three times this size is needed",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_full.py",
+  "kill": "a calculation of the loop coefficient"
+ },
+ {
+  "id": "I192",
+  "claim": "Rotations of the five remaining directions of ten dimensional E8 give a non positive first winding coefficient so they cannot select the trinification turn",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_folds.py",
+  "kill": "a rotation with a positive coefficient"
  }
 ]

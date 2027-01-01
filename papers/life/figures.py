@@ -455,3 +455,14 @@ for m20, c20, s20, n20 in ((1e17, A, "o-", "turned carriers at 1e17 GeV"), (2e17
 ax[0].axhline(.5, color="0.5", lw=1, ls="--"); ax[1].axhline(.0501, color="0.5", lw=1, ls="--"); ax[1].text(3.1e16, .056, "measured", fontsize=9); ax[0].set_ylim(0, 3.2); ax[1].set_yscale("log"); ax[0].set_ylabel("smallest miss of the strengths"); ax[1].set_ylabel("larger neutrino mass step (eV)"); ax[0].legend(frameon=False, fontsize=9, loc="upper right")
 for a20 in ax: a20.axvline(1.5e16, color="0.6", lw=1, ls=":"); a20.set_xlabel("height (GeV)")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_recount.pdf")); f.savefig(os.path.join(H, "fig_recount.png"), dpi=110)
+
+f, ax = plt.subplots(1, 2, figsize=(9.4, 3.7)); r21 = [z for z in json.load(open(os.path.join(D8, "toe_pass13191_full.json")))["rows"] if z["m0"] == .3]; d21 = {}
+for z in r21:
+    if z["rule"] == "free": k21 = (z["M"], z["h"]); d21[k21] = min(d21.get(k21, (9, 0)), (z["miss"], z["neutrino"]))
+g21 = [(k[0], k[1]) for k, v in d21.items() if v[0] < .5 and .025 < v[1] < .1]; e21 = [(k[0], k[1]) for k, v in d21.items() if v[0] < .5 and not .025 < v[1] < .1]
+ax[0].plot(*zip(*e21), "o", mfc="white", color="0.45", ms=7, label="forces meet"); ax[0].plot(*zip(*g21), "o", color=A, ms=7, label="and the neutrinos fit"); ax[0].set_xscale("log"); ax[0].set_yscale("log"); ax[0].legend(frameon=False, fontsize=9); ax[0].set_xlabel("lightest turned carrier (GeV)"); ax[0].set_ylabel("height (GeV)")
+for u21, l21, m21, c21 in zip(sorted({z["u"] for z in r21 if z["rule"] == "loop"}), ("k = 1/3", "k = 1", "k = 3"), "^so", ("0.6", "0.25", A)): q21 = [z for z in r21 if z["rule"] == "loop" and z["u"] == u21 and z["miss"] < .5]; ax[1].plot([z["h"] for z in q21], [z["neutrino"] for z in q21], m21, color=c21, ms=7, label=l21)
+ax[1].axhline(.0501, color="0.5", lw=1, ls="--"); ax[1].text(4.2e16, .055, "measured", fontsize=9); ax[1].set_xscale("log"); ax[1].set_yscale("log"); ax[1].set_ylim(1e-3, .15); ax[1].legend(frameon=False, fontsize=9, loc="lower left"); ax[1].set_xlabel("height (GeV)"); ax[1].set_ylabel("typical neutrino mass step (eV)")
+from matplotlib.ticker import NullFormatter
+ax[1].xaxis.set_minor_formatter(NullFormatter()); ax[1].set_xticks([1e16, 2e16, 4e16, 8e16]); ax[1].set_xticklabels(["1e16", "2e16", "4e16", "8e16"]); ax[0].set_xlim(1.7e16, 7e17)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_fullcount.pdf")); f.savefig(os.path.join(H, "fig_fullcount.png"), dpi=110)

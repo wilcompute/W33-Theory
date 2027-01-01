@@ -1,0 +1,5 @@
+# Pass 13191 (Claude track)
+
+Full two loop count for one E8 (turn .4) with height scalars (masses from the commutator law; 20 untouched ones are complete 5, 5, 10 and drop out), touched adjoint fermions at the vector mass: meets within .5 with neutrino step .025 to .1 eV for h .8 to 1.8e16, M .5 to 2.5e17, mu .9 to 7e16; gravity shift .01. Loop mass mu = k 3 g^2/(16 pi^2 R): k = 1 gives step .007 eV, k = 3 fits. CORRECTS 13190: only TWO internal planes can rotate in M4 x S1 x 5; first winding number -4 (cos pi r1 - cos pi r2)^2 never positive, 646 folds with family phases fail; equal planes give exactly zero (supersymmetric). Z_n family clock anomaly free for all n, n = 5 smallest in the window (.39 to at least .429). Z5 mass tables: six ratios within 2.6 at eps .063, mixings fail; Z7 pairs charm with down. Heavy quarks: decay at 1e9 to 1e12 GeV, bend of gravitational waves 1e2 to 1e4 Hz. See L2447 of the other track for the same clock.
+
+Builds on Pass 13190 and on the other track's finite clock census. Scripts: toe_pass13191_{full,folds,clock,mix,seven,trace}.py; data/toe_pass13191_*.json; tests/test_toe_pass13191.py.

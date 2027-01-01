@@ -9,7 +9,7 @@ def safe(t):
 def load(): return json.load(open(os.path.join(H, "claims.json"), encoding="utf-8"))
 def check():
     tex = "".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(H, "sections", "*.tex"))); ids = [c["id"] for c in load()]
-    bad = [c["id"] + ": " + w for c in load() for w, t in (("unknown status", c["status"] not in ("theorem", "computed", "open", "withdrawn", "theorem and computed", "conditional theorem")), ("missing evidence", not os.path.exists(os.path.join(R, c["evidence"]))), ("not cited", "\\C{%s}" % c["id"] not in tex)) if t]
+    bad = [c["id"] + ": " + w for c in load() for w, t in (("unknown status", c["status"] not in ("theorem", "computed", "open", "withdrawn", "theorem and computed", "conditional theorem", "conditional theorem and computed")), ("missing evidence", not os.path.exists(os.path.join(R, c["evidence"]))), ("not cited", "\\C{%s}" % c["id"] not in tex)) if t]
     return bad + (["repeated id"] if len(set(ids)) < len(ids) else [])
 if __name__ == "__main__":
     b = check(); print("\n".join(b) or "claims: all evidence files exist, all cited")

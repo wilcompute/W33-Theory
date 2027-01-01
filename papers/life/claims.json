@@ -17148,5 +17148,47 @@
   "status": "theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_exchange_history_20270101/tree/tree.py",
   "kill": "failed covariance Hessian or Gaussian integral identity"
+ },
+ {
+  "id": "L2451",
+  "claim": "In the full count with the height particles the three strengths meet within 0.5 and the typical neutrino step lies between 0.025 and 0.1 eV for heights from 0.8e16 to 1.8e16 GeV in the world with one E8 with one free mass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_full.py",
+  "kill": "particles not counted here that shift the strengths by more than 0.5"
+ },
+ {
+  "id": "L2452",
+  "claim": "If the free mass comes from a loop of natural size then the forces meet only where the neutrino step is about 0.007 eV and a loop three times larger is needed to fit both",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_full.py",
+  "kill": "a calculation of the loop number"
+ },
+ {
+  "id": "L2453",
+  "claim": "A clock at the special point has balanced books for any number of steps and five is the smallest number with a turn in the working window",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_clock.py",
+  "kill": "a working turn with fewer steps"
+ },
+ {
+  "id": "L2454",
+  "claim": "Five step clocks order the six mass ratios within a factor of 2.6 with a step near one sixteenth but fail for the quark mixings and the seven step clock also fails for the first mixing",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_mix.py",
+  "kill": "a table of this kind with the right mixings"
+ },
+ {
+  "id": "L2455",
+  "claim": "At most two planes of the ten dimensional E8 can turn and then the first step number is never positive and none of 646 folds with family turns gives the circle turn we need",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_folds.py",
+  "kill": "a fold of this kind that leaves 18 to 24 carriers of E6"
+ },
+ {
+  "id": "L2456",
+  "claim": "After a hot start the heavy quarks decay between 1e9 and 1e12 GeV and bend the spectrum of older gravitational waves between about 1e2 and 1e4 Hz",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13191_trace.py",
+  "kill": "a start too cool to make them"
  }
 ]
