@@ -1,0 +1,264 @@
+{
+  "constants": {
+    "rho_lower": "19/20",
+    "coupling_decay": "2/3",
+    "weighted_decay": "6859/12000",
+    "band_fourier_paired_prefactor_upper": 44,
+    "route_prefactor_lower": 60,
+    "positive_margin_lower": 16,
+    "total_weighted_stage_sum": "810000"
+  },
+  "route_checks": [
+    {
+      "word_norm": 1,
+      "closure_gap": 13.285069158120152,
+      "rigorous_lower": 0.171475,
+      "gaps_per_sheet": [
+        13.285069158120152,
+        3.0586950379758946,
+        1.268349780553443,
+        0.3999315471301301
+      ]
+    },
+    {
+      "word_norm": 2,
+      "closure_gap": 6.117390075951789,
+      "rigorous_lower": 0.14701837812499996,
+      "gaps_per_sheet": [
+        6.117390075951789,
+        1.3346871703390093,
+        0.5204517956447745,
+        0.14485645494639243
+      ]
+    },
+    {
+      "word_norm": 3,
+      "closure_gap": 3.805049341660329,
+      "rigorous_lower": 0.1260498819449218,
+      "gaps_per_sheet": [
+        3.805049341660329,
+        0.7806776934671618,
+        0.28599240830995853,
+        0.07017817243639968
+      ]
+    },
+    {
+      "word_norm": 4,
+      "closure_gap": 2.6693743406780186,
+      "rigorous_lower": 0.10807201753252733,
+      "gaps_per_sheet": [
+        2.6693743406780186,
+        0.5146047269745111,
+        0.17705364875118335,
+        0.0382331180256017
+      ]
+    },
+    {
+      "word_norm": 8,
+      "closure_gap": 1.0292094539490222,
+      "rigorous_lower": 0.05839780486775448,
+      "gaps_per_sheet": [
+        1.0292094539490222,
+        0.15430852875027767,
+        0.041066914242207986,
+        0.005201618948262876
+      ]
+    },
+    {
+      "word_norm": 12,
+      "closure_gap": 0.53116094625355,
+      "rigorous_lower": 0.03155584295764536,
+      "gaps_per_sheet": [
+        0.53116094625355,
+        0.06160037136331198,
+        0.012540301208076698,
+        0.0009048107192768384
+      ]
+    },
+    {
+      "word_norm": 20,
+      "closure_gap": 0.1911655901280085,
+      "rigorous_lower": 0.009213959797390389,
+      "gaps_per_sheet": [
+        0.1911655901280085,
+        0.01300404737065719,
+        0.0015080178654613974,
+        3.3793553768646234e-05
+      ]
+    },
+    {
+      "word_norm": 32,
+      "closure_gap": 0.05500133611030833,
+      "rigorous_lower": 0.001453771341922545,
+      "gaps_per_sheet": [
+        0.05500133611030833,
+        0.0016139611368544138,
+        7.774291793793964e-05,
+        2.9177249416534323e-07
+      ]
+    }
+  ],
+  "dense_local_ring_controls": 27,
+  "dense_residual": 1.1368683772161603e-13,
+  "prime_controls": [
+    {
+      "prime": 13,
+      "cutoff": 2,
+      "beta": 1.0,
+      "types": 183,
+      "min_penalty": 0.0,
+      "max_penalty": 8558.381576575424,
+      "spectral_winner": [
+        1,
+        4,
+        5
+      ],
+      "rows": [
+        {
+          "relation_radius": 1,
+          "good_types": 144,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -45040.27355365918
+        },
+        {
+          "relation_radius": 2,
+          "good_types": 80,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -10590.417176709581
+        }
+      ]
+    },
+    {
+      "prime": 31,
+      "cutoff": 2,
+      "beta": 1.0,
+      "types": 993,
+      "min_penalty": 0.0,
+      "max_penalty": 8575.788018590656,
+      "spectral_winner": [
+        1,
+        9,
+        10
+      ],
+      "rows": [
+        {
+          "relation_radius": 1,
+          "good_types": 900,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -107642.07839016878
+        },
+        {
+          "relation_radius": 2,
+          "good_types": 728,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -25286.122182343854
+        }
+      ]
+    },
+    {
+      "prime": 31,
+      "cutoff": 3,
+      "beta": 1.0,
+      "types": 993,
+      "min_penalty": 0.0,
+      "max_penalty": 10605.142554219598,
+      "spectral_winner": [
+        1,
+        13,
+        4
+      ],
+      "rows": [
+        {
+          "relation_radius": 1,
+          "good_types": 900,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -118126.5266719445
+        },
+        {
+          "relation_radius": 2,
+          "good_types": 728,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -25285.572088672165
+        },
+        {
+          "relation_radius": 3,
+          "good_types": 360,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -10485.116104988494
+        }
+      ]
+    },
+    {
+      "prime": 61,
+      "cutoff": 3,
+      "beta": 1.0,
+      "types": 3783,
+      "min_penalty": 0.0,
+      "max_penalty": 10605.967838153489,
+      "spectral_winner": [
+        1,
+        8,
+        43
+      ],
+      "rows": [
+        {
+          "relation_radius": 1,
+          "good_types": 3600,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -232466.1168972722
+        },
+        {
+          "relation_radius": 2,
+          "good_types": 3248,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -49756.675875355046
+        },
+        {
+          "relation_radius": 3,
+          "good_types": 2400,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -20632.92151226177
+        }
+      ]
+    },
+    {
+      "prime": 61,
+      "cutoff": 4,
+      "beta": 1.0,
+      "types": 3783,
+      "min_penalty": 0.0,
+      "max_penalty": 11871.4490070509,
+      "spectral_winner": [
+        1,
+        8,
+        43
+      ],
+      "rows": [
+        {
+          "relation_radius": 1,
+          "good_types": 3600,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -242114.92569297526
+        },
+        {
+          "relation_radius": 2,
+          "good_types": 3248,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -59405.48465950892
+        },
+        {
+          "relation_radius": 3,
+          "good_types": 2400,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -20632.557839769663
+        },
+        {
+          "relation_radius": 4,
+          "good_types": 1368,
+          "log_good_probability": 0.0,
+          "log_bad_probability": -9649.648172928424
+        }
+      ]
+    }
+  ]
+}

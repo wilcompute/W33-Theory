@@ -1,0 +1,949 @@
+{
+  "no_bare_electric_or_magnetic": true,
+  "second_order": "-(3/49)t^2(UU\u2020+U\u2020U)",
+  "electric_coeff": "6t^2/[49(S+1/2)^2]",
+  "ring_offdiagonal_coeff": "33t^4/470596",
+  "exact_Gauss_hop_checks": 11088,
+  "full_two_cell_controls": [
+    {
+      "spin": "1/2",
+      "flux": "1/2",
+      "states": 1960,
+      "second_order": "-3/49",
+      "hop_shell_norm": 1.714285714285714,
+      "0.025": {
+        "ground": -3.8265380201708455e-05,
+        "coefficient": -0.06122460832273351,
+        "second_order_error": 1.1852681514740171e-07,
+        "vacuum_probability": 0.999998633373701
+      },
+      "0.05": {
+        "ground": -0.0001530624098090954,
+        "coefficient": -0.06122496392363815,
+        "second_order_error": 4.741277197864435e-07,
+        "vacuum_probability": 0.9999945333961331
+      },
+      "0.1": {
+        "ground": -0.0006122638626890077,
+        "coefficient": -0.06122638626890076,
+        "second_order_error": 1.8964729823975346e-06,
+        "vacuum_probability": 0.9999781320058511
+      },
+      "0.2": {
+        "ground": -0.0024492829997421277,
+        "coefficient": -0.06123207499355318,
+        "second_order_error": 7.585197634815688e-06,
+        "vacuum_probability": 0.999912502769298
+      }
+    },
+    {
+      "spin": "1",
+      "flux": "0",
+      "states": 2695,
+      "second_order": "-16/147",
+      "hop_shell_norm": 3.0476190476190466,
+      "0.025": {
+        "ground": -6.802744502900049e-05,
+        "coefficient": -0.10884391204640076,
+        "second_order_error": 3.746314347768953e-07,
+        "vacuum_probability": 0.9999975704307655
+      },
+      "0.05": {
+        "ground": -0.0002721125897203249,
+        "coefficient": -0.10884503588812994,
+        "second_order_error": 1.4984731639550164e-06,
+        "vacuum_probability": 0.9999902814112149
+      },
+      "0.1": {
+        "ground": -0.0010884953106524596,
+        "coefficient": -0.10884953106524593,
+        "second_order_error": 5.993650279950691e-06,
+        "vacuum_probability": 0.9999611206556895
+      },
+      "0.2": {
+        "ground": -0.004354700324179429,
+        "coefficient": -0.10886750810448571,
+        "second_order_error": 2.3970689519731136e-05,
+        "vacuum_probability": 0.9998444028230987
+      }
+    },
+    {
+      "spin": "1",
+      "flux": "1",
+      "states": 2107,
+      "second_order": "-8/147",
+      "hop_shell_norm": 1.5238095238095244,
+      "0.025": {
+        "ground": -3.4013731463568603e-05,
+        "coefficient": -0.05442197034170976,
+        "second_order_error": 2.0163422676661158e-07,
+        "vacuum_probability": 0.9999987852153723
+      },
+      "0.05": {
+        "ground": -0.0001360564381253315,
+        "coefficient": -0.05442257525013259,
+        "second_order_error": 8.065426495978967e-07,
+        "vacuum_probability": 0.9999951407054318
+      },
+      "0.1": {
+        "ground": -0.0005442499492889478,
+        "coefficient": -0.05442499492889477,
+        "second_order_error": 3.226221411779806e-06,
+        "vacuum_probability": 0.9999805603247358
+      },
+      "0.2": {
+        "ground": -0.0021773869687334063,
+        "coefficient": -0.05443467421833515,
+        "second_order_error": 1.290551085215974e-05,
+        "vacuum_probability": 0.9999222013434753
+      }
+    },
+    {
+      "spin": "3/2",
+      "flux": "1/2",
+      "states": 2842,
+      "second_order": "-3/28",
+      "hop_shell_norm": 3.0000000000000004,
+      "0.025": {
+        "ground": -6.696457666011047e-05,
+        "coefficient": -0.10714332265617672,
+        "second_order_error": 4.6551331958633035e-07,
+        "vacuum_probability": 0.9999976083870075
+      },
+      "0.05": {
+        "ground": -0.00026786179785734306,
+        "coefficient": -0.1071447191429372,
+        "second_order_error": 1.8620000800662062e-06,
+        "vacuum_probability": 0.999990433171721
+      },
+      "0.1": {
+        "ground": -0.001071503050158767,
+        "coefficient": -0.10715030501587668,
+        "second_order_error": 7.447873019539308e-06,
+        "vacuum_probability": 0.9999617266661824
+      },
+      "0.2": {
+        "ground": -0.004286905851411454,
+        "coefficient": -0.10717264628528633,
+        "second_order_error": 2.9789142429195725e-05,
+        "vacuum_probability": 0.9998468103503312
+      }
+    },
+    {
+      "spin": "3/2",
+      "flux": "3/2",
+      "states": 2114,
+      "second_order": "-9/196",
+      "hop_shell_norm": 1.2857142857142856,
+      "0.025": {
+        "ground": -2.8699085316123335e-05,
+        "coefficient": -0.045918536505797324,
+        "second_order_error": 1.6915885854562607e-07,
+        "vacuum_probability": 0.9999989750256402
+      },
+      "0.05": {
+        "ground": -0.00011479761009686469,
+        "coefficient": -0.04591904403874587,
+        "second_order_error": 6.766918070888472e-07,
+        "vacuum_probability": 0.9999958999729307
+      },
+      "0.1": {
+        "ground": -0.00045921074151268615,
+        "coefficient": -0.04592107415126861,
+        "second_order_error": 2.7068043298300593e-06,
+        "vacuum_probability": 0.999983597817528
+      },
+      "0.2": {
+        "ground": -0.0018371678136972743,
+        "coefficient": -0.045929195342431846,
+        "second_order_error": 1.0827995493067899e-05,
+        "vacuum_probability": 0.9999343580784202
+      }
+    },
+    {
+      "spin": "2",
+      "flux": "0",
+      "states": 2989,
+      "second_order": "-144/1225",
+      "hop_shell_norm": 3.2914285714285714,
+      "0.025": {
+        "ground": -7.346976580644568e-05,
+        "coefficient": -0.11755162529031306,
+        "second_order_error": 6.048821497989243e-07,
+        "vacuum_probability": 0.9999973760528615
+      },
+      "0.05": {
+        "ground": -0.00029388359989112364,
+        "coefficient": -0.11755343995644943,
+        "second_order_error": 2.41954828616997e-06,
+        "vacuum_probability": 0.9999895037262507
+      },
+      "0.1": {
+        "ground": -0.0011756069843994988,
+        "coefficient": -0.11756069843994986,
+        "second_order_error": 9.678031786600205e-06,
+        "vacuum_probability": 0.9999580071421833
+      },
+      "0.2": {
+        "ground": -0.004703589195212542,
+        "coefficient": -0.11758972988031352,
+        "second_order_error": 3.8709472150261215e-05,
+        "vacuum_probability": 0.9998319043828515
+      }
+    },
+    {
+      "spin": "2",
+      "flux": "1",
+      "states": 2849,
+      "second_order": "-24/245",
+      "hop_shell_norm": 2.7428571428571424,
+      "0.025": {
+        "ground": -6.122475816080595e-05,
+        "coefficient": -0.09795961305728951,
+        "second_order_error": 4.293838201246958e-07,
+        "vacuum_probability": 0.9999978133824378
+      },
+      "0.05": {
+        "ground": -0.00024490225309823515,
+        "coefficient": -0.09796090123929405,
+        "second_order_error": 1.717565824663203e-06,
+        "vacuum_probability": 0.9999912531860614
+      },
+      "0.1": {
+        "ground": -0.0009796605386532395,
+        "coefficient": -0.09796605386532392,
+        "second_order_error": 6.870191854538299e-06,
+        "vacuum_probability": 0.9999650072453404
+      },
+      "0.2": {
+        "ground": -0.003919466535117196,
+        "coefficient": -0.09798666337792988,
+        "second_order_error": 2.7479704460500742e-05,
+        "vacuum_probability": 0.9998599410071026
+      }
+    },
+    {
+      "spin": "2",
+      "flux": "2",
+      "states": 2114,
+      "second_order": "-48/1225",
+      "hop_shell_norm": 1.097142857142857,
+      "0.025": {
+        "ground": -2.448987874824906e-05,
+        "coefficient": -0.039183805997198486,
+        "second_order_error": 1.3252781073253006e-07,
+        "vacuum_probability": 0.9999991253560031
+      },
+      "0.05": {
+        "ground": -9.796050884253353e-05,
+        "coefficient": -0.03918420353701341,
+        "second_order_error": 5.300676256536629e-07,
+        "vacuum_probability": 0.9999965013228698
+      },
+      "0.1": {
+        "ground": -0.0003918579377986715,
+        "coefficient": -0.03918579377986715,
+        "second_order_error": 2.1203104793934835e-06,
+        "vacuum_probability": 0.9999860036731341
+      },
+      "0.2": {
+        "ground": -0.0015676862136687053,
+        "coefficient": -0.039192155341717626,
+        "second_order_error": 8.481872329872686e-06,
+        "vacuum_probability": 0.9999439887952901
+      }
+    },
+    {
+      "spin": "4",
+      "flux": "0",
+      "states": 3003,
+      "second_order": "-160/1323",
+      "hop_shell_norm": 3.3862433862433847,
+      "0.025": {
+        "ground": -7.558622890863087e-05,
+        "coefficient": -0.12093796625380936,
+        "second_order_error": 7.024594027016384e-07,
+        "vacuum_probability": 0.9999973004609586
+      },
+      "0.05": {
+        "ground": -0.00030235018399696795,
+        "coefficient": -0.12094007359878715,
+        "second_order_error": 2.809804380499159e-06,
+        "vacuum_probability": 0.9999892012852908
+      },
+      "0.1": {
+        "ground": -0.0012094850290514597,
+        "coefficient": -0.12094850290514596,
+        "second_order_error": 1.1239110739302838e-05,
+        "vacuum_probability": 0.9999567962046478
+      },
+      "0.2": {
+        "ground": -0.004839288743517834,
+        "coefficient": -0.12098221858794582,
+        "second_order_error": 4.495479353916476e-05,
+        "vacuum_probability": 0.9998270418473012
+      }
+    },
+    {
+      "spin": "4",
+      "flux": "1",
+      "states": 3003,
+      "second_order": "-152/1323",
+      "hop_shell_norm": 3.216931216931215,
+      "0.025": {
+        "ground": -7.180689706490653e-05,
+        "coefficient": -0.11489103530385042,
+        "second_order_error": 6.346991641009714e-07,
+        "vacuum_probability": 0.999997435440078
+      },
+      "0.05": {
+        "ground": -0.0002872323484542151,
+        "coefficient": -0.11489293938168602,
+        "second_order_error": 2.5387769996970677e-06,
+        "vacuum_probability": 0.999989741255693
+      },
+      "0.1": {
+        "ground": -0.001149005556440666,
+        "coefficient": -0.11490055564406657,
+        "second_order_error": 1.0155039380246866e-05,
+        "vacuum_probability": 0.9999589569490656
+      },
+      "0.2": {
+        "ground": -0.004597240776051524,
+        "coefficient": -0.11493101940128808,
+        "second_order_error": 4.061879660176293e-05,
+        "vacuum_probability": 0.9998356986277163
+      }
+    },
+    {
+      "spin": "4",
+      "flux": "2",
+      "states": 2996,
+      "second_order": "-128/1323",
+      "hop_shell_norm": 2.7089947089947075,
+      "0.025": {
+        "ground": -6.0468915204010204e-05,
+        "coefficient": -0.09675026432641631,
+        "second_order_error": 4.5329089098933295e-07,
+        "vacuum_probability": 0.9999978403759895
+      },
+      "0.05": {
+        "ground": -0.00024187906060633768,
+        "coefficient": -0.09675162424253506,
+        "second_order_error": 1.8132070097320874e-06,
+        "vacuum_probability": 0.9999913611437883
+      },
+      "0.1": {
+        "ground": -0.0009675706382184787,
+        "coefficient": -0.09675706382184784,
+        "second_order_error": 7.252786322520244e-06,
+        "vacuum_probability": 0.9999654388125346
+      },
+      "0.2": {
+        "ground": -0.0038711528612386708,
+        "coefficient": -0.09677882153096674,
+        "second_order_error": 2.901049544141998e-05,
+        "vacuum_probability": 0.9998616630536706
+      }
+    },
+    {
+      "spin": "4",
+      "flux": "3",
+      "states": 2849,
+      "second_order": "-88/1323",
+      "hop_shell_norm": 1.862433862433862,
+      "0.025": {
+        "ground": -4.157232435880653e-05,
+        "coefficient": -0.06651571897409043,
+        "second_order_error": 2.2388716677812504e-07,
+        "vacuum_probability": 0.9999985152643602
+      },
+      "0.05": {
+        "ground": -0.00016629097661733684,
+        "coefficient": -0.06651639064693472,
+        "second_order_error": 8.955600110660544e-07,
+        "vacuum_probability": 0.9999940608802378
+      },
+      "0.1": {
+        "ground": -0.0006651907733012617,
+        "coefficient": -0.06651907733012616,
+        "second_order_error": 3.582243202501778e-06,
+        "vacuum_probability": 0.9999762406856884
+      },
+      "0.2": {
+        "ground": -0.002661192964450685,
+        "coefficient": -0.06652982411126711,
+        "second_order_error": 1.4329024343451291e-05,
+        "vacuum_probability": 0.9999049173786966
+      }
+    },
+    {
+      "spin": "4",
+      "flux": "4",
+      "states": 2114,
+      "second_order": "-32/1323",
+      "hop_shell_norm": 0.6772486772486772,
+      "0.025": {
+        "ground": -1.5117192861480644e-05,
+        "coefficient": -0.024187508578369026,
+        "second_order_error": 5.58194876952578e-08,
+        "vacuum_probability": 0.9999994600979685
+      },
+      "0.05": {
+        "ground": -6.046919016428236e-05,
+        "coefficient": -0.02418767606571294,
+        "second_order_error": 2.2330683160931564e-07,
+        "vacuum_probability": 0.9999978403494757
+      },
+      "0.1": {
+        "ground": -0.0002418834599586641,
+        "coefficient": -0.024188345995866403,
+        "second_order_error": 8.932369850722655e-07,
+        "vacuum_probability": 0.9999913607195533
+      },
+      "0.2": {
+        "ground": -0.0009676410364288894,
+        "coefficient": -0.02419102591072223,
+        "second_order_error": 3.5731518409007346e-06,
+        "vacuum_probability": 0.9999654320233674
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "0",
+      "states": 3003,
+      "second_order": "-1728/14161",
+      "hop_shell_norm": 3.4167078596144345,
+      "0.025": {
+        "ground": -7.626625965465163e-05,
+        "coefficient": -0.12202601544744257,
+        "second_order_error": 7.347469270641005e-07,
+        "vacuum_probability": 0.9999972761728441
+      },
+      "0.05": {
+        "ground": -0.00030507054926064224,
+        "coefficient": -0.12202821970425687,
+        "second_order_error": 2.939003741361801e-06,
+        "vacuum_probability": 0.9999891041085591
+      },
+      "0.1": {
+        "ground": -0.0012203703664001447,
+        "coefficient": -0.12203703664001445,
+        "second_order_error": 1.175593949893916e-05,
+        "vacuum_probability": 0.9999564071093069
+      },
+      "0.2": {
+        "ground": -0.004882892128159049,
+        "coefficient": -0.1220723032039762,
+        "second_order_error": 4.7022503460697473e-05,
+        "vacuum_probability": 0.9998254792488722
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "1",
+      "states": 3003,
+      "second_order": "-1704/14161",
+      "hop_shell_norm": 3.369253583786456,
+      "0.025": {
+        "ground": -7.520699979336432e-05,
+        "coefficient": -0.1203311996693829,
+        "second_order_error": 7.145341523323578e-07,
+        "vacuum_probability": 0.9999973140044387
+      },
+      "0.05": {
+        "ground": -0.0003008333582084506,
+        "coefficient": -0.12033334328338022,
+        "second_order_error": 2.858148149653683e-06,
+        "vacuum_probability": 0.9999892554509765
+      },
+      "0.1": {
+        "ground": -0.0012034191765164653,
+        "coefficient": -0.12034191765164651,
+        "second_order_error": 1.143251641594345e-05,
+        "vacuum_probability": 0.999957012735574
+      },
+      "0.2": {
+        "ground": -0.004815048560053628,
+        "coefficient": -0.12037621400134069,
+        "second_order_error": 4.5728866110122945e-05,
+        "vacuum_probability": 0.9998279058590946
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "2",
+      "states": 3003,
+      "second_order": "-96/833",
+      "hop_shell_norm": 3.22689075630252,
+      "0.025": {
+        "ground": -7.202922127665375e-05,
+        "coefficient": -0.11524675404264598,
+        "second_order_error": 6.556032702276227e-07,
+        "vacuum_probability": 0.999997427499111
+      },
+      "0.05": {
+        "ground": -0.00028812180222516137,
+        "coefficient": -0.11524872089006452,
+        "second_order_error": 2.6224506887717602e-06,
+        "vacuum_probability": 0.9999897094764102
+      },
+      "0.1": {
+        "ground": -0.0011525658817794608,
+        "coefficient": -0.11525658817794605,
+        "second_order_error": 1.0489738570304552e-05,
+        "vacuum_probability": 0.9999588295853272
+      },
+      "0.2": {
+        "ground": -0.004611522254051402,
+        "coefficient": -0.11528805635128503,
+        "second_order_error": 4.1957911909279444e-05,
+        "vacuum_probability": 0.999835185225059
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "3",
+      "states": 3003,
+      "second_order": "-216/2023",
+      "hop_shell_norm": 2.9896193771626294,
+      "0.025": {
+        "ground": -6.673292733556883e-05,
+        "coefficient": -0.10677268373691011,
+        "second_order_error": 5.631239590464521e-07,
+        "vacuum_probability": 0.9999976166565164
+      },
+      "0.05": {
+        "ground": -0.00026693593286013174,
+        "coefficient": -0.10677437314405268,
+        "second_order_error": 2.252531101615274e-06,
+        "vacuum_probability": 0.9999904661794158
+      },
+      "0.1": {
+        "ground": -0.0010678113069248175,
+        "coefficient": -0.10678113069248173,
+        "second_order_error": 9.010079530663573e-06,
+        "vacuum_probability": 0.9999618575714195
+      },
+      "0.2": {
+        "ground": -0.004272326405079467,
+        "coefficient": -0.10680816012698666,
+        "second_order_error": 3.603951403559347e-05,
+        "vacuum_probability": 0.999847315952637
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "4",
+      "states": 3003,
+      "second_order": "-192/2023",
+      "hop_shell_norm": 2.6574394463667828,
+      "0.025": {
+        "ground": -5.93181233418792e-05,
+        "coefficient": -0.09490899734700671,
+        "second_order_error": 4.456910502048661e-07,
+        "vacuum_probability": 0.999997881476089
+      },
+      "0.05": {
+        "ground": -0.00023727583604396608,
+        "coefficient": -0.09491033441758641,
+        "second_order_error": 1.7827616299037619e-06,
+        "vacuum_probability": 0.9999915255509128
+      },
+      "0.1": {
+        "ground": -0.0009491568265579089,
+        "coefficient": -0.09491568265579087,
+        "second_order_error": 7.130999834362162e-06,
+        "vacuum_probability": 0.9999660965486059
+      },
+      "0.2": {
+        "ground": -0.0037974830049041404,
+        "coefficient": -0.09493707512260349,
+        "second_order_error": 2.852346664698746e-05,
+        "vacuum_probability": 0.99986429571824
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "5",
+      "states": 3003,
+      "second_order": "-1128/14161",
+      "hop_shell_norm": 2.2303509639149777,
+      "0.025": {
+        "ground": -4.978481680991479e-05,
+        "coefficient": -0.07965570689586365,
+        "second_order_error": 3.153274715922416e-07,
+        "vacuum_probability": 0.9999982219570372
+      },
+      "0.05": {
+        "ground": -0.00019914163202203574,
+        "coefficient": -0.07965665280881427,
+        "second_order_error": 1.2612404222123175e-06,
+        "vacuum_probability": 0.9999928875781946
+      },
+      "0.1": {
+        "ground": -0.000796604365074778,
+        "coefficient": -0.07966043650747778,
+        "second_order_error": 5.044939085721567e-06,
+        "vacuum_probability": 0.9999715463135374
+      },
+      "0.2": {
+        "ground": -0.003187022842363608,
+        "coefficient": -0.07967557105909018,
+        "second_order_error": 2.0179490698116198e-05,
+        "vacuum_probability": 0.9998861212687553
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "6",
+      "states": 2996,
+      "second_order": "-864/14161",
+      "hop_shell_norm": 1.7083539298072163,
+      "0.025": {
+        "ground": -3.8133017377665044e-05,
+        "coefficient": -0.06101282780426406,
+        "second_order_error": 1.8745400630348907e-07,
+        "vacuum_probability": 0.9999986380983376
+      },
+      "0.05": {
+        "ground": -0.0001525334754521042,
+        "coefficient": -0.06101339018084167,
+        "second_order_error": 7.498305839154229e-07,
+        "vacuum_probability": 0.9999945522449168
+      },
+      "0.1": {
+        "ground": -0.0006101563967598022,
+        "coefficient": -0.06101563967598021,
+        "second_order_error": 2.9993257224594783e-06,
+        "vacuum_probability": 0.9999782066047708
+      },
+      "0.2": {
+        "ground": -0.0024409855038140514,
+        "coefficient": -0.061024637595351275,
+        "second_order_error": 1.1997245093521569e-05,
+        "vacuum_probability": 0.999912788421446
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "7",
+      "states": 2849,
+      "second_order": "-552/14161",
+      "hop_shell_norm": 1.0914483440434994,
+      "0.025": {
+        "ground": -2.4362736893098412e-05,
+        "coefficient": -0.03898037902895745,
+        "second_order_error": 8.102740389065444e-08,
+        "vacuum_probability": 0.999999129898742
+      },
+      "0.05": {
+        "ground": -9.74515553548911e-05,
+        "coefficient": -0.03898062214195643,
+        "second_order_error": 3.24140402872819e-07,
+        "vacuum_probability": 0.9999965195311107
+      },
+      "0.1": {
+        "ground": -0.00038981594574168875,
+        "coefficient": -0.03898159457416887,
+        "second_order_error": 1.29657261530719e-06,
+        "vacuum_probability": 0.9999860771027547
+      },
+      "0.2": {
+        "ground": -0.0015594193735944393,
+        "coefficient": -0.038985484339860974,
+        "second_order_error": 5.186338307414107e-06,
+        "vacuum_probability": 0.9999442920638413
+      }
+    },
+    {
+      "spin": "8",
+      "flux": "8",
+      "states": 2114,
+      "second_order": "-192/14161",
+      "hop_shell_norm": 0.3796342066238261,
+      "0.025": {
+        "ground": -8.473989312065607e-06,
+        "coefficient": -0.013558382899304968,
+        "second_order_error": 1.837702546733655e-08,
+        "vacuum_probability": 0.9999996973567746
+      },
+      "0.05": {
+        "ground": -3.3896095092115736e-05,
+        "coefficient": -0.013558438036846292,
+        "second_order_error": 7.351456679169366e-08,
+        "vacuum_probability": 0.9999987894131697
+      },
+      "0.1": {
+        "ground": -0.00013558658597623315,
+        "coefficient": -0.013558658597623313,
+        "second_order_error": 2.940753438124277e-07,
+        "vacuum_probability": 0.999995157429834
+      },
+      "0.2": {
+        "ground": -0.0005423816346335921,
+        "coefficient": -0.0135595408658398,
+        "second_order_error": 1.1763435602985678e-06,
+        "vacuum_probability": 0.999980626153596
+      }
+    }
+  ],
+  "spin_scaling": [
+    {
+      "spin": "1/2",
+      "dimension": 2,
+      "kappa_per_t_squared": "6/49",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "9604/11",
+      "commutator_norm": 1.0,
+      "0.05": {
+        "electric_to_magnetic": 349236.3636363636,
+        "formal_gaussian_speed": 7.325722240457253e-07,
+        "carrier_speed": 0.1,
+        "speed_ratio": 7.325722240457253e-06
+      },
+      "0.1": {
+        "electric_to_magnetic": 87309.0909090909,
+        "formal_gaussian_speed": 5.860577792365802e-06,
+        "carrier_speed": 0.2,
+        "speed_ratio": 2.9302888961829013e-05
+      },
+      "0.2": {
+        "electric_to_magnetic": 21827.272727272724,
+        "formal_gaussian_speed": 4.688462233892642e-05,
+        "carrier_speed": 0.4,
+        "speed_ratio": 0.00011721155584731605
+      },
+      "1.0": {
+        "electric_to_magnetic": 873.0909090909091,
+        "formal_gaussian_speed": 0.005860577792365801,
+        "carrier_speed": 2.0,
+        "speed_ratio": 0.0029302888961829005
+      }
+    },
+    {
+      "spin": "1",
+      "dimension": 3,
+      "kappa_per_t_squared": "8/147",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "38416/99",
+      "commutator_norm": 0.8888888888888891,
+      "0.05": {
+        "electric_to_magnetic": 155216.16161616158,
+        "formal_gaussian_speed": 4.883814826971503e-07,
+        "carrier_speed": 0.1,
+        "speed_ratio": 4.883814826971502e-06
+      },
+      "0.1": {
+        "electric_to_magnetic": 38804.040404040396,
+        "formal_gaussian_speed": 3.907051861577202e-06,
+        "carrier_speed": 0.2,
+        "speed_ratio": 1.9535259307886007e-05
+      },
+      "0.2": {
+        "electric_to_magnetic": 9701.010101010099,
+        "formal_gaussian_speed": 3.125641489261762e-05,
+        "carrier_speed": 0.4,
+        "speed_ratio": 7.814103723154403e-05
+      },
+      "1.0": {
+        "electric_to_magnetic": 388.04040404040404,
+        "formal_gaussian_speed": 0.003907051861577201,
+        "carrier_speed": 2.0,
+        "speed_ratio": 0.0019535259307886005
+      }
+    },
+    {
+      "spin": "3/2",
+      "dimension": 4,
+      "kappa_per_t_squared": "3/98",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "2401/11",
+      "commutator_norm": 0.7499999999999999,
+      "0.05": {
+        "electric_to_magnetic": 87309.0909090909,
+        "formal_gaussian_speed": 3.6628611202286265e-07,
+        "carrier_speed": 0.1,
+        "speed_ratio": 3.6628611202286266e-06
+      },
+      "0.1": {
+        "electric_to_magnetic": 21827.272727272724,
+        "formal_gaussian_speed": 2.930288896182901e-06,
+        "carrier_speed": 0.2,
+        "speed_ratio": 1.4651444480914506e-05
+      },
+      "0.2": {
+        "electric_to_magnetic": 5456.818181818181,
+        "formal_gaussian_speed": 2.344231116946321e-05,
+        "carrier_speed": 0.4,
+        "speed_ratio": 5.8605777923658025e-05
+      },
+      "1.0": {
+        "electric_to_magnetic": 218.27272727272728,
+        "formal_gaussian_speed": 0.0029302888961829005,
+        "carrier_speed": 2.0,
+        "speed_ratio": 0.0014651444480914503
+      }
+    },
+    {
+      "spin": "2",
+      "dimension": 5,
+      "kappa_per_t_squared": "24/1225",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "38416/275",
+      "commutator_norm": 0.6400000000000001,
+      "0.05": {
+        "electric_to_magnetic": 55877.81818181817,
+        "formal_gaussian_speed": 2.930288896182901e-07,
+        "carrier_speed": 0.1,
+        "speed_ratio": 2.9302888961829008e-06
+      },
+      "0.1": {
+        "electric_to_magnetic": 13969.454545454542,
+        "formal_gaussian_speed": 2.3442311169463206e-06,
+        "carrier_speed": 0.2,
+        "speed_ratio": 1.1721155584731603e-05
+      },
+      "0.2": {
+        "electric_to_magnetic": 3492.3636363636356,
+        "formal_gaussian_speed": 1.8753848935570565e-05,
+        "carrier_speed": 0.4,
+        "speed_ratio": 4.688462233892641e-05
+      },
+      "1.0": {
+        "electric_to_magnetic": 139.69454545454545,
+        "formal_gaussian_speed": 0.0023442311169463203,
+        "carrier_speed": 2.0,
+        "speed_ratio": 0.0011721155584731601
+      }
+    },
+    {
+      "spin": "4",
+      "dimension": 9,
+      "kappa_per_t_squared": "8/1323",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "38416/891",
+      "commutator_norm": 0.3950617283950618,
+      "0.05": {
+        "electric_to_magnetic": 17246.24017957351,
+        "formal_gaussian_speed": 1.6279382756571674e-07,
+        "carrier_speed": 0.1,
+        "speed_ratio": 1.6279382756571673e-06
+      },
+      "0.1": {
+        "electric_to_magnetic": 4311.560044893377,
+        "formal_gaussian_speed": 1.302350620525734e-06,
+        "carrier_speed": 0.2,
+        "speed_ratio": 6.511753102628669e-06
+      },
+      "0.2": {
+        "electric_to_magnetic": 1077.8900112233443,
+        "formal_gaussian_speed": 1.0418804964205871e-05,
+        "carrier_speed": 0.4,
+        "speed_ratio": 2.6047012410514676e-05
+      },
+      "1.0": {
+        "electric_to_magnetic": 43.11560044893378,
+        "formal_gaussian_speed": 0.0013023506205257335,
+        "carrier_speed": 2.0,
+        "speed_ratio": 0.0006511753102628668
+      }
+    },
+    {
+      "spin": "8",
+      "dimension": 17,
+      "kappa_per_t_squared": "24/14161",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "38416/3179",
+      "commutator_norm": 0.22145328719723184,
+      "0.05": {
+        "electric_to_magnetic": 4833.721296005032,
+        "formal_gaussian_speed": 8.61849675347912e-08,
+        "carrier_speed": 0.1,
+        "speed_ratio": 8.61849675347912e-07
+      },
+      "0.1": {
+        "electric_to_magnetic": 1208.430324001258,
+        "formal_gaussian_speed": 6.894797402783296e-07,
+        "carrier_speed": 0.2,
+        "speed_ratio": 3.447398701391648e-06
+      },
+      "0.2": {
+        "electric_to_magnetic": 302.1075810003145,
+        "formal_gaussian_speed": 5.515837922226637e-06,
+        "carrier_speed": 0.4,
+        "speed_ratio": 1.3789594805566593e-05
+      },
+      "1.0": {
+        "electric_to_magnetic": 12.084303240012582,
+        "formal_gaussian_speed": 0.0006894797402783295,
+        "carrier_speed": 2.0,
+        "speed_ratio": 0.00034473987013916476
+      }
+    },
+    {
+      "spin": "16",
+      "dimension": 33,
+      "kappa_per_t_squared": "8/17787",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "38416/11979",
+      "commutator_norm": 0.11753902662993575,
+      "0.05": {
+        "electric_to_magnetic": 1282.778195174889,
+        "formal_gaussian_speed": 4.439831660883184e-08,
+        "carrier_speed": 0.1,
+        "speed_ratio": 4.4398316608831836e-07
+      },
+      "0.1": {
+        "electric_to_magnetic": 320.6945487937223,
+        "formal_gaussian_speed": 3.551865328706547e-07,
+        "carrier_speed": 0.2,
+        "speed_ratio": 1.7759326643532734e-06
+      },
+      "0.2": {
+        "electric_to_magnetic": 80.17363719843057,
+        "formal_gaussian_speed": 2.8414922629652376e-06,
+        "carrier_speed": 0.4,
+        "speed_ratio": 7.103730657413094e-06
+      },
+      "1.0": {
+        "electric_to_magnetic": 3.2069454879372237,
+        "formal_gaussian_speed": 0.0003551865328706546,
+        "carrier_speed": 2.0,
+        "speed_ratio": 0.0001775932664353273
+      }
+    },
+    {
+      "spin": "64",
+      "dimension": 129,
+      "kappa_per_t_squared": "8/271803",
+      "K_per_t_fourth": "33/235298",
+      "ratio_prefactor": "38416/183051",
+      "commutator_norm": 0.030767381767922607,
+      "0.05": {
+        "electric_to_magnetic": 83.94600411907062,
+        "formal_gaussian_speed": 1.1357708899933726e-08,
+        "carrier_speed": 0.1,
+        "speed_ratio": 1.1357708899933727e-07
+      },
+      "0.1": {
+        "electric_to_magnetic": 20.986501029767656,
+        "formal_gaussian_speed": 9.086167119946981e-08,
+        "carrier_speed": 0.2,
+        "speed_ratio": 4.5430835599734907e-07
+      },
+      "0.2": {
+        "electric_to_magnetic": 5.246625257441914,
+        "formal_gaussian_speed": 7.268933695957585e-07,
+        "carrier_speed": 0.4,
+        "speed_ratio": 1.8172334239893963e-06
+      },
+      "1.0": {
+        "electric_to_magnetic": 0.2098650102976766,
+        "formal_gaussian_speed": 9.086167119946979e-05,
+        "carrier_speed": 2.0,
+        "speed_ratio": 4.5430835599734896e-05
+      }
+    }
+  ]
+}

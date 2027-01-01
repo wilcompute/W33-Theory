@@ -1,0 +1,186 @@
+{
+  "cubic_local_clock_gram": [
+    {
+      "L": 3,
+      "dimension": 2,
+      "vertices": 9,
+      "links": 18,
+      "faces": 9,
+      "overlap_pairs": 54,
+      "gram_prefactor": 14,
+      "uniform_lower": 6,
+      "curvature_rank": 8,
+      "common_flat_dim": 1,
+      "boundary_squared_zero": true,
+      "exact_gram_identity": true
+    },
+    {
+      "L": 4,
+      "dimension": 2,
+      "vertices": 16,
+      "links": 32,
+      "faces": 16,
+      "overlap_pairs": 96,
+      "gram_prefactor": 14,
+      "uniform_lower": 6,
+      "curvature_rank": 15,
+      "common_flat_dim": 1,
+      "boundary_squared_zero": true,
+      "exact_gram_identity": true
+    },
+    {
+      "L": 3,
+      "dimension": 3,
+      "vertices": 27,
+      "links": 81,
+      "faces": 81,
+      "overlap_pairs": 486,
+      "gram_prefactor": 52,
+      "uniform_lower": 40,
+      "curvature_rank": 52,
+      "common_flat_dim": 29,
+      "boundary_squared_zero": true,
+      "exact_gram_identity": true
+    },
+    {
+      "L": 4,
+      "dimension": 3,
+      "vertices": 64,
+      "links": 192,
+      "faces": 192,
+      "overlap_pairs": 1152,
+      "gram_prefactor": 52,
+      "uniform_lower": 40,
+      "curvature_rank": 126,
+      "common_flat_dim": 66,
+      "boundary_squared_zero": true,
+      "exact_gram_identity": true
+    },
+    {
+      "L": 5,
+      "dimension": 3,
+      "vertices": 125,
+      "links": 375,
+      "faces": 375,
+      "overlap_pairs": 2250,
+      "gram_prefactor": 52,
+      "uniform_lower": 40,
+      "curvature_rank": 248,
+      "common_flat_dim": 127,
+      "boundary_squared_zero": true,
+      "exact_gram_identity": true
+    },
+    {
+      "L": 8,
+      "dimension": 3,
+      "vertices": 512,
+      "links": 1536,
+      "faces": 1536,
+      "overlap_pairs": 9216,
+      "gram_prefactor": 52,
+      "uniform_lower": 40,
+      "curvature_rank": 1022,
+      "common_flat_dim": 514,
+      "boundary_squared_zero": true,
+      "exact_gram_identity": true
+    },
+    {
+      "L": 3,
+      "dimension": 4,
+      "vertices": 81,
+      "links": 324,
+      "faces": 486,
+      "overlap_pairs": 2916,
+      "gram_prefactor": 114,
+      "uniform_lower": 98,
+      "curvature_rank": 240,
+      "common_flat_dim": 246,
+      "boundary_squared_zero": true,
+      "exact_gram_identity": true
+    }
+  ],
+  "coherent_hodge_dirac_fourier": [
+    {
+      "L": 3,
+      "modes": 27,
+      "max_symbol_residual": 3.1086244689504383e-15,
+      "zero_momenta": 1
+    },
+    {
+      "L": 4,
+      "modes": 64,
+      "max_symbol_residual": 3.1086244689504383e-15,
+      "zero_momenta": 1
+    },
+    {
+      "L": 8,
+      "modes": 512,
+      "max_symbol_residual": 3.9968028886505635e-15,
+      "zero_momenta": 1
+    },
+    {
+      "L": 16,
+      "modes": 4096,
+      "max_symbol_residual": 6.217248937900877e-15,
+      "zero_momenta": 1
+    }
+  ],
+  "two_clock_holonomies": [
+    {
+      "bias": 0.0,
+      "tau": 0.01,
+      "local_h": 0.2819082890541468,
+      "transfer_commutator_norm_squared": 0.000426774866058926,
+      "phase_holonomy_angle": 0.01911040284533662
+    },
+    {
+      "bias": 0.0,
+      "tau": 0.05,
+      "local_h": 0.6223625037147787,
+      "transfer_commutator_norm_squared": 0.005400376886801403,
+      "phase_holonomy_angle": 0.09080254974722815
+    },
+    {
+      "bias": 0.0,
+      "tau": 0.15,
+      "local_h": 1.0469679150031883,
+      "transfer_commutator_norm_squared": 0.02079021617297299,
+      "phase_holonomy_angle": 0.24255937517538909
+    },
+    {
+      "bias": 0.0,
+      "tau": 0.6,
+      "local_h": 1.8945590126722975,
+      "transfer_commutator_norm_squared": 0.06106195635350711,
+      "phase_holonomy_angle": 0.6494959067042626
+    },
+    {
+      "bias": 0.3,
+      "tau": 0.01,
+      "local_h": 0.11212349750831287,
+      "transfer_commutator_norm_squared": 1.483161609727406e-05,
+      "phase_holonomy_angle": 0.003039933301835418
+    },
+    {
+      "bias": 0.3,
+      "tau": 0.05,
+      "local_h": 0.39412463135609904,
+      "transfer_commutator_norm_squared": 0.0013192048587693688,
+      "phase_holonomy_angle": 0.037118353691526745
+    },
+    {
+      "bias": 0.3,
+      "tau": 0.15,
+      "local_h": 0.7969953732643894,
+      "transfer_commutator_norm_squared": 0.010670372533984085,
+      "phase_holonomy_angle": 0.14591870604186244
+    },
+    {
+      "bias": 0.3,
+      "tau": 0.6,
+      "local_h": 1.6342706689623718,
+      "transfer_commutator_norm_squared": 0.049188166709474776,
+      "phase_holonomy_angle": 0.5206939213458921
+    }
+  ]
+}

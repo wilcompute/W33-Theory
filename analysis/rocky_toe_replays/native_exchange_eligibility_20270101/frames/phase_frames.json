@@ -1,0 +1,178 @@
+{
+  "lattices": [
+    {
+      "L": 14,
+      "sites": 2744,
+      "independent_links": 8232,
+      "plaquettes": 8232,
+      "link_residual": 1.2412670766236366e-16,
+      "flux_residual": 5.978733960281817e-16,
+      "orbitals": 8
+    },
+    {
+      "L": 28,
+      "sites": 21952,
+      "independent_links": 65856,
+      "plaquettes": 65856,
+      "link_residual": 1.2412670766236366e-16,
+      "flux_residual": 7.021666937153402e-16,
+      "orbitals": 8
+    },
+    {
+      "L": 42,
+      "sites": 74088,
+      "independent_links": 222264,
+      "plaquettes": 222264,
+      "link_residual": 1.2412670766236366e-16,
+      "flux_residual": 7.216449660063518e-16,
+      "orbitals": 8
+    }
+  ],
+  "phase_response": [
+    {
+      "charge": 3,
+      "ground_dimension": 1,
+      "ground_norms": [
+        56
+      ],
+      "berry_occupation": "3/8",
+      "energy_shells": [
+        {
+          "gap": 12,
+          "diagonal": "0",
+          "off_diagonal": "0"
+        },
+        {
+          "gap": 16,
+          "diagonal": "3/64",
+          "off_diagonal": "-3/448"
+        },
+        {
+          "gap": 28,
+          "diagonal": "3/16",
+          "off_diagonal": "-3/112"
+        }
+      ],
+      "metric_diagonal": "15/64",
+      "induced_inertia_diagonal": "69/3584",
+      "checks": 192,
+      "inertia_inverse_prefactor": "3136/69",
+      "berry_winding_phase_turns": "-3/8"
+    },
+    {
+      "charge": 4,
+      "ground_dimension": 2,
+      "ground_norms": [
+        28,
+        28
+      ],
+      "berry_occupation": "1/2",
+      "energy_shells": [
+        {
+          "gap": 12,
+          "diagonal": "1/16",
+          "off_diagonal": "-1/112"
+        },
+        {
+          "gap": 28,
+          "diagonal": "3/16",
+          "off_diagonal": "-3/112"
+        }
+      ],
+      "metric_diagonal": "1/4",
+      "induced_inertia_diagonal": "1/42",
+      "checks": 512,
+      "inertia_inverse_prefactor": "147/4",
+      "berry_winding_phase_turns": "-1/2"
+    },
+    {
+      "charge": 5,
+      "ground_dimension": 1,
+      "ground_norms": [
+        56
+      ],
+      "berry_occupation": "5/8",
+      "energy_shells": [
+        {
+          "gap": 12,
+          "diagonal": "0",
+          "off_diagonal": "0"
+        },
+        {
+          "gap": 16,
+          "diagonal": "3/64",
+          "off_diagonal": "-3/448"
+        },
+        {
+          "gap": 28,
+          "diagonal": "3/16",
+          "off_diagonal": "-3/112"
+        }
+      ],
+      "metric_diagonal": "15/64",
+      "induced_inertia_diagonal": "69/3584",
+      "checks": 192,
+      "inertia_inverse_prefactor": "3136/69",
+      "berry_winding_phase_turns": "-5/8"
+    }
+  ],
+  "rotating_frame_controls": [
+    {
+      "charge": 3,
+      "duration": 4,
+      "return_probability": 0.999948477371791,
+      "phase_error": 0.09372034312024986
+    },
+    {
+      "charge": 3,
+      "duration": 16,
+      "return_probability": 0.9997473375914676,
+      "phase_error": 0.023647296223215254
+    },
+    {
+      "charge": 3,
+      "duration": 64,
+      "return_probability": 0.9999890383865683,
+      "phase_error": 0.005932189490302807
+    },
+    {
+      "charge": 4,
+      "duration": 4,
+      "return_probability": 0.997958303189497,
+      "phase_error": 0.1175410615095632
+    },
+    {
+      "charge": 4,
+      "duration": 16,
+      "return_probability": 0.9998607478043839,
+      "phase_error": 0.02932856227167969
+    },
+    {
+      "charge": 4,
+      "duration": 64,
+      "return_probability": 0.9999872416462211,
+      "phase_error": 0.007348737812765077
+    },
+    {
+      "charge": 5,
+      "duration": 4,
+      "return_probability": 0.9968349094540427,
+      "phase_error": 0.09661963848500262
+    },
+    {
+      "charge": 5,
+      "duration": 16,
+      "return_probability": 0.9999557875044836,
+      "phase_error": 0.023802448084996704
+    },
+    {
+      "charge": 5,
+      "duration": 64,
+      "return_probability": 0.9999963900019853,
+      "phase_error": 0.005940318195501904
+    }
+  ],
+  "orbital_color": "(x+2y+3z) mod 7 on even sublattice",
+  "amplitude": "1/sqrt(8)",
+  "six_angle_inverse_kinetic": "(7/(8m))*(I+J/2)"
+}

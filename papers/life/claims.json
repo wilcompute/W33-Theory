@@ -19906,5 +19906,348 @@
   "status": "exact rational boundary certificate",
   "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_geometry_20270101/flavor/conic_boundary.py",
   "kill": "A zero normal Jacobian or different local residue order"
+},
+{
+  "id": "L2845",
+  "claim": "On a cycle the maximum mean magnitude of normalized orbital overlap at given Bargmann phase is the radial boundary of the regular cyclic spectral polygon",
+  "status": "conditional geometric theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/gram_flux.py",
+  "kill": "A unit-vector loop exceeding the sharp radial bound"
+},
+{
+  "id": "L2846",
+  "claim": "A cubic pi-flux frame on a supplied even torus has maximum mean matched overlap one over square root of dimension, attained by the signed hypercube Gram construction",
+  "status": "conditional geometric theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/gram_flux.py",
+  "kill": "A compatible Gram violating the trace bound or failed signed hypercube construction"
+},
+{
+  "id": "L2847",
+  "claim": "For any rank-r local orbital compression of a matched scalar hopping, every filled-level energy is bounded below by the aligned r-copy energy",
+  "status": "conditional spectral theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/gram_flux.py",
+  "kill": "An all-filling spectral-majorization violation"
+},
+{
+  "id": "L2848",
+  "claim": "At finite temperature the projected hopping free-energy penalty is bounded below by its squared-overlap loss times the stated strong-concavity coefficient",
+  "status": "conditional thermal theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/gram_flux.py",
+  "kill": "A thermal trace violating the bound"
+},
+{
+  "id": "L2849",
+  "claim": "Every compact edge phase on the supplied cubic torus with side a multiple of fourteen can be independently represented by eight-orbital overlaps of magnitude 1/sqrt(8)",
+  "status": "exact geometric construction and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/phase_frames.py",
+  "kill": "An incompatible color collision, link phase, or plaquette holonomy"
+},
+{
+  "id": "L2850",
+  "claim": "Native phase-torus inertia is 69/3584 at charge three or five and 1/42 at charge four, with the stated isotropic centered Gram and Berry offsets",
+  "status": "exact rational response certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/phase_frames.py",
+  "kill": "A different elementary number-source shell covariance"
+},
+{
+  "id": "L2851",
+  "claim": "The inverse six-angle inertia is proportional to the identity plus half the all-ones matrix, giving a link-square and star-square energy in a supplied canonical rotor comparator",
+  "status": "conditional response calculation",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/phase_frames.py",
+  "kill": "A mismatch of the explicit inverse metric"
+},
+{
+  "id": "L2852",
+  "claim": "The two signed native charge-four logical states have disjoint supports precisely the two 14-block Cayley Steiner quadruple systems, with identical occupation marginals on every three chart modes",
+  "status": "exact integer certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/occupation_code.py",
+  "kill": "A differing support or a nonscalar three-mode occupation projector"
+},
+{
+  "id": "L2853",
+  "claim": "The differences of the two native block families generate the full sum-zero occupation lattice, so a product of static chart phases preserving the charge-four code is only a common phase",
+  "status": "exact arithmetic obstruction",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/occupation_code.py",
+  "kill": "A relative logical phase satisfying the complete difference relations"
+},
+{
+  "id": "L2854",
+  "claim": "With two reference orbitals the native charge-four phase orbit spans 28 dimensions and six of the twenty nominal balanced six-link spin-half ice patterns are absent",
+  "status": "exact finite certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/occupation_code.py",
+  "kill": "A different conditional occupation rank census"
+},
+{
+  "id": "L2855",
+  "claim": "One-site diagonal chart fields split the protected charge-four vacuum first at cubic order h cubed over 9408 despite occupation privacy through three modes",
+  "status": "exact perturbative theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/phase_splitting.py",
+  "kill": "A differing exact effective matrix or perturbative split"
+},
+{
+  "id": "L2856",
+  "claim": "The 28 native torsion quartet occupation fields split the vacuum at fourth order 5 h to the fourth over 38416, with opposite selected directions for the two designs",
+  "status": "exact perturbative theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/phase_splitting.py",
+  "kill": "A mismatched fourth-order matrix or non-torsion split at this order"
+},
+{
+  "id": "L2857",
+  "claim": "Each of the 42 free-winding quartet occupation fields generates a common six-dimensional cyclic factor times the logical identity with the native parent, and preserves the static ground doublet for absolute field below six",
+  "status": "exact operator certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/frames/paired_force.py",
+  "kill": "A nonscalar word Gram or an earlier ground crossing within the certified bound"
+},
+{
+  "id": "L2858",
+  "claim": "The 8477 rank-five hexagon-generated Heawood record spaces reduce to 8449 free rank-three groups and 28 free-rank-two times order-two free products",
+  "status": "exact finite presentation certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/eligibility/hex_records.py",
+  "kill": "A different exact Tietze reduction or presentation count"
+},
+{
+  "id": "L2859",
+  "claim": "The flag-deleted hexagon records leave three free directions; supplying their commutation produces locally three-dimensional transitive prime covers with acoustic torus geometry",
+  "status": "conditional finite and asymptotic theorem",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/eligibility/flat_records.py",
+  "kill": "An inconsistent flat-cover or short-relation certificate"
+},
+{
+  "id": "L2860",
+  "claim": "The fixed massive filled-band energy in the supplied flat connected prime cover family still favors a collapsed rank-one geometry over the genuine rank-three limit",
+  "status": "conditional thermodynamic falsifier",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/eligibility/collapse_selector.py",
+  "kill": "A reversed rigorously bounded energy comparison"
+},
+{
+  "id": "L2861",
+  "claim": "Summable antitwisted routed-matter energies can suppress all bounded relation vectors in the supplied connected flat prime sectors without imposing a projector on completed loops",
+  "status": "conditional thermodynamic selection theorem",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/eligibility/signed_selector.py",
+  "kill": "A bounded-relation sector escaping the explicit dominance inequality"
+},
+{
+  "id": "L2862",
+  "claim": "The defect count for a permutation against a supplied regular prime cycle has the stated cyclic-block inclusion-exclusion formula and logarithmic penalty crossover",
+  "status": "exact combinatorics and asymptotic theorem",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/eligibility/defect_crossover.py",
+  "kill": "A permutation census mismatch or a violation of the stated partition limit"
+},
+{
+  "id": "L2863",
+  "claim": "The same matched native fermion hopping induces positive electric quadratic stiffness for finite spin quantum links already at second order, without a supplied bare electric energy",
+  "status": "conditional perturbative theorem and finite controls",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gauge/quantum_link.py",
+  "kill": "A differing exact shell coefficient or Gauss violation"
+},
+{
+  "id": "L2864",
+  "claim": "For spin-half links the leading cubic ice-sector diagonal fourth-order energy is constant and the signed square ring flip emerges with coefficient 33/470596",
+  "status": "exact connected perturbative coefficient",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gauge/spin_ice.py",
+  "kill": "An incorrect local linked-cluster or diagonal ice count"
+},
+{
+  "id": "L2865",
+  "claim": "A saturated spin-half quantum link blocks the mixed virtual light hop and renormalizes native carrier hopping by 1 minus 3t squared over 1372 to leading order",
+  "status": "conditional perturbative theorem and finite controls",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gauge/charged_dressing.py",
+  "kill": "A nonzero blocked-hop matrix element or differing cubic coefficient"
+},
+{
+  "id": "L2866",
+  "claim": "The leading light CAR plus spin-half link Hamiltonian has coupled matter and electric curl spectral response on the same order-t scale in the stated open boxes",
+  "status": "exact finite gauge dynamics and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gauge/light_link.py",
+  "kill": "An inconsistent Gauss transition or spectral double-commutator identity"
+},
+{
+  "id": "L2867",
+  "claim": "A number-conserving endpoint Cayley exchange generates a strictly convex ancillary occupation energy on its stated controlled branch and hence positive electric stiffness",
+  "status": "conditional operator theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gauge/saturating_rishon.py",
+  "kill": "A failed invariant block or convexity expression"
+},
+{
+  "id": "L2868",
+  "claim": "The signed first-passage exchange clock composes the primitive resolvent into the stated inverse-hyperbolic square-root generator and massive relative continuum scaling",
+  "status": "conditional analytic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gravity/stopping_clock.py",
+  "kill": "A violation of the first-hit generating function"
+},
+{
+  "id": "L2869",
+  "claim": "Any positive count-stopping mixture of differentiable diffusive local transfer with finite mean count preserves analytic leading quadratic dispersion rather than a square-root cone",
+  "status": "conditional no-go theorem",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gravity/stopping_clock.py",
+  "kill": "A finite-mean positive mixture yielding the prohibited leading scale"
+},
+{
+  "id": "L2870",
+  "claim": "Forgetting the actual primitive unitary count at a first-hit level gives a random-unitary channel with attenuation of nontrivial relative phases rather than coherent relativistic evolution",
+  "status": "conditional channel theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gravity/stopping_clock.py",
+  "kill": "A nontrivial phase outside the stated exceptions with unit modulus"
+},
+{
+  "id": "L2871",
+  "claim": "Independent local rank-one source clocks in the cubic curl system have accumulated commutator Gram 52A minus A squared, bounded below by 40A",
+  "status": "exact finite operator theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gravity/coexact_clock.py",
+  "kill": "An integer matrix identity or active-curvature lower-bound failure"
+},
+{
+  "id": "L2872",
+  "claim": "The normalized serial coexact susceptibility has cubic scalar first-order correction but nonlocal second-order term, with the stated disjoint-face rational coefficient",
+  "status": "conditional asymptotic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gravity/susceptibility_depth.py",
+  "kill": "A disagreement of exact contraction or finite refinement controls"
+},
+{
+  "id": "L2873",
+  "claim": "The actual tilted gamma source kernel gives the stated uniform ordered chain from limiting clock to transfer, generator and response averaged clocks",
+  "status": "conditional operator inequality and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/gravity/metric_clock.py",
+  "kill": "A violation of the proved operator order in the stated domain"
+},
+{
+  "id": "L2874",
+  "claim": "The nodal conic after square-root base change has a regular spin sheaf whose branch basis explains the degree-one determinant factors in the earlier conic comparator",
+  "status": "conditional exact algebraic certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/spin_boundary.py",
+  "kill": "A failed spin-basis transformation or nodal determinant limit"
+},
+{
+  "id": "L2875",
+  "claim": "The explicit prior invariant quintic reducible-conic boundary is globally smooth in characteristic zero by full-rank finite-prime gradient Macaulay test",
+  "status": "exact finite-prime certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/smoothness.py",
+  "kill": "A rank or good reduction mismatch"
+},
+{
+  "id": "L2876",
+  "claim": "The normalized tangent-spin derivative has six unit Smith factors, two linear factors in the smoothing square root, and two persistent null factors",
+  "status": "exact rank and truncated-module certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/spin_boundary.py",
+  "kill": "A mismatch of the exact or finite-prime truncated ranks"
+},
+{
+  "id": "L2877",
+  "claim": "The degree-two algebraic pole is recovered independently from parameterized-map residue scaling, while numerator and residue bundle degrees agree at all degrees on the supplied GLSM map compactification",
+  "status": "conditional exact map calculation",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/map_residue.py",
+  "kill": "A disagreement of the map-evaluation, orbit-volume or numerator exponents"
+},
+{
+  "id": "L2878",
+  "claim": "The supplied charged-source GLSM comparator has a candidate forbidden-degree amplitude selection rule after the stated anomalies and compactness conditions are checked",
+  "status": "conditional symmetry selection audit",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/glsm_audit.py",
+  "kill": "A noncancelling stated current anomaly or allowed forbidden-charge holomorphic insertion"
+},
+{
+  "id": "L2879",
+  "claim": "The degree-two basepoint and multiple-cover map strata have the stated rank deficiencies and cannot be counted as ordinary isolated conic residues",
+  "status": "conditional algebraic rank certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/multicover.py",
+  "kill": "An inconsistent exact stratum rank"
+},
+{
+  "id": "L2880",
+  "claim": "A native positive order-three eleven-contact qubit experiment exceeds a three-message classical bound even with unlimited free shared randomness",
+  "status": "conditional exact operational witness",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/clocks/shared_seed_witness.py",
+  "kill": "A classical deterministic trit extremum exceeding the bound or failed physical table"
+},
+{
+  "id": "L2881",
+  "claim": "All 483 native optical logical Pauli classes admit the stated rational optimal transparent generators, with the lower support and negative-weight necessities",
+  "status": "exact finite locality and error-transparency certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/clocks/transparent_optical.py",
+  "kill": "An invalid rational primal/dual certificate or smaller allowed support generator"
+},
+{
+  "id": "L2882",
+  "claim": "Distinct projective prefix operations require orthogonal tags in the specified factorized tagged-clock architecture, and the reciprocal tag lock yields exact accepted endpoint protection from clock-only errors",
+  "status": "conditional subsystem theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/clocks/tagged_program.py",
+  "kill": "A nonscalar clock error intertwiner or wrong accepted endpoint"
+},
+{
+  "id": "L2883",
+  "claim": "The coded reciprocal cooldown experiment retains an unconditional violation of the free-shared-randomness trit bound including fair no-click replacements in the stated model",
+  "status": "conditional numerical and exact circuit certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/clocks/tagged_program.py",
+  "kill": "A failed pulse-time protection or normalized probability bound"
+},
+{
+  "id": "L2884",
+  "claim": "Causal stabilizer two-time combs obey the stated symplectic extension and weighted q-Pascal recurrence, with causal ranks counted without enumerating quantum channels",
+  "status": "exact finite and all-prime recurrence",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/outside/causal_pascal.py",
+  "kill": "An inconsistent extension or exhaustive rank count"
+},
+{
+  "id": "L2885",
+  "claim": "All 1312001 isotropic qutrit two-slot support spaces independently reproduce the causal support count 270745 and the exact retained-memory class histogram",
+  "status": "exact exhaustive finite certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/outside/direct_rref.py",
+  "kill": "A mismatch of independent RREF enumeration"
+},
+{
+  "id": "L2886",
+  "claim": "No-signaling in both time orders still allows entangled one-qutrit memory and the stated larger classical memory requirements, witnessed by actual Choi controls",
+  "status": "conditional memory theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/outside/memory_tester.py",
+  "kill": "A violated partial trace or a smaller memory realization under the theorem assumptions"
+},
+{
+  "id": "L2887",
+  "claim": "The causal support rank has a parity-dependent discrete theta limit derived from the weighted-word q-Pascal recurrence",
+  "status": "conditional asymptotic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/outside/rank_theta.py",
+  "kill": "A failed recurrence or rational limiting distribution certificate"
+},
+{
+  "id": "L2888",
+  "claim": "All 32466 specified single physical switches in the hard-flat connected prime-cover controls leave the desired connected flat sector",
+  "status": "exact finite no-go controls",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/eligibility/flat_records.py",
+  "kill": "A connected flat surviving physical switch in the enumerated control"
+},
+{
+  "id": "L2889",
+  "claim": "In the supplied normalized degree-d multiple covers of the two rigid line branches the native determinant factorizes into d repeated line blocks",
+  "status": "conditional algebraic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/multicover.py",
+  "kill": "A different block determinant or failed repeated-cover control"
+},
+{
+  "id": "L2890",
+  "claim": "The actual degree-two invariant boundary comparator has nonzero both principal Laurent coefficients in the parameterized-map residue calculation",
+  "status": "exact rational certificate",
+  "evidence": "analysis/rocky_toe_replays/native_exchange_eligibility_20270101/conic/map_residue.py",
+  "kill": "A vanishing principal coefficient in the specified comparator"
+},
+{
+  "id": "L2891",
+  "claim": "The parallel localized blank walk allocates exact regular A5 sector weights d squared over sixty, so its coherent uniform sector cannot be dynamically selected from a localized register by the supplied block-preserving walk",
+  "status": "parallel exact operator certificate",
+  "evidence": "analysis/rocky_toe_replays/record_sector_20270101/filter.py",
+  "kill": "A different sector weight or nonconserved projector"
+},
+{
+  "id": "L2892",
+  "claim": "The parallel symmetry-resolved blank walk has linear, cubic and quintic leading quasiphase distances and a quintet low branch with local second Chern number five under the specified orientation",
+  "status": "parallel exact asymptotic and topology certificate",
+  "evidence": "analysis/rocky_toe_replays/record_sector_20270101/charge.py",
+  "kill": "A nonzero lower-order quintet Schur term or mismatched orientation"
+},
+{
+  "id": "L2893",
+  "claim": "For the supplied bare intensive sheet-switch parent the parallel finite-rate proof excludes a local tree limit below 0.007906 and proves the local tree limit above 0.008945",
+  "status": "parallel conditional thermodynamic theorem",
+  "evidence": "analysis/rocky_toe_replays/record_sector_20270101/bounds.py",
+  "kill": "A failure of the word-switch cost or rational signed energy bounds"
 }
 ]

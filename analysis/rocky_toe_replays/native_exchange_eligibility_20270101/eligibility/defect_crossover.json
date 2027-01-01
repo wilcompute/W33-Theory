@@ -1,0 +1,255 @@
+{
+  "census": [
+    {
+      "p": 3,
+      "counts": {
+        "0": 3,
+        "3": 3
+      },
+      "permutations": 6
+    },
+    {
+      "p": 4,
+      "counts": {
+        "0": 4,
+        "3": 16,
+        "4": 4
+      },
+      "permutations": 24
+    },
+    {
+      "p": 5,
+      "counts": {
+        "0": 5,
+        "3": 50,
+        "4": 25,
+        "5": 40
+      },
+      "permutations": 120
+    },
+    {
+      "p": 6,
+      "counts": {
+        "0": 6,
+        "3": 120,
+        "4": 90,
+        "5": 288,
+        "6": 216
+      },
+      "permutations": 720
+    },
+    {
+      "p": 7,
+      "counts": {
+        "0": 7,
+        "3": 245,
+        "4": 245,
+        "5": 1176,
+        "6": 1764,
+        "7": 1603
+      },
+      "permutations": 5040
+    },
+    {
+      "p": 8,
+      "counts": {
+        "0": 8,
+        "3": 448,
+        "4": 560,
+        "5": 3584,
+        "6": 8064,
+        "7": 14656,
+        "8": 13000
+      },
+      "permutations": 40320
+    }
+  ],
+  "first_block_counts": [
+    0,
+    0,
+    1,
+    1,
+    8,
+    36,
+    229,
+    1625,
+    13208,
+    120288,
+    1214673,
+    13469897,
+    162744944,
+    2128047988,
+    29943053061
+  ],
+  "crossover_rows": [
+    {
+      "c": "0.25",
+      "p": 20,
+      "normalized_partition": 1.002389010430824,
+      "two_generator_flat_prob": 0.9952390468733986,
+      "limiting_partition": 1.0028478063724564
+    },
+    {
+      "c": "0.25",
+      "p": 50,
+      "normalized_partition": 1.0026580522041082,
+      "two_generator_flat_prob": 0.9947050164460144,
+      "limiting_partition": 1.0028478063724564
+    },
+    {
+      "c": "0.25",
+      "p": 100,
+      "normalized_partition": 1.0027518504112616,
+      "two_generator_flat_prob": 0.9945189341497808,
+      "limiting_partition": 1.0028478063724564
+    },
+    {
+      "c": "0.25",
+      "p": 250,
+      "normalized_partition": 1.0028091609496201,
+      "two_generator_flat_prob": 0.9944052638941209,
+      "limiting_partition": 1.0028478063724564
+    },
+    {
+      "c": "0.5",
+      "p": 20,
+      "normalized_partition": 1.0214077691513854,
+      "two_generator_flat_prob": 0.9585211191905468,
+      "limiting_partition": 1.0269456764156089
+    },
+    {
+      "c": "0.5",
+      "p": 50,
+      "normalized_partition": 1.0245385488705971,
+      "two_generator_flat_prob": 0.9526719817658227,
+      "limiting_partition": 1.0269456764156089
+    },
+    {
+      "c": "0.5",
+      "p": 100,
+      "normalized_partition": 1.0257041218885123,
+      "two_generator_flat_prob": 0.9505080480952084,
+      "limiting_partition": 1.0269456764156089
+    },
+    {
+      "c": "0.5",
+      "p": 250,
+      "normalized_partition": 1.0264391678839515,
+      "two_generator_flat_prob": 0.949147194000631,
+      "limiting_partition": 1.0269456764156089
+    },
+    {
+      "c": "0.8",
+      "p": 20,
+      "normalized_partition": 1.1089694086186035,
+      "two_generator_flat_prob": 0.8131316538681569,
+      "limiting_partition": 1.1724960341222195
+    },
+    {
+      "c": "0.8",
+      "p": 50,
+      "normalized_partition": 1.138087571746347,
+      "two_generator_flat_prob": 0.7720557086186146,
+      "limiting_partition": 1.1724960341222195
+    },
+    {
+      "c": "0.8",
+      "p": 100,
+      "normalized_partition": 1.1524292719764295,
+      "two_generator_flat_prob": 0.7529591897159635,
+      "limiting_partition": 1.1724960341222195
+    },
+    {
+      "c": "0.8",
+      "p": 250,
+      "normalized_partition": 1.1634150923713995,
+      "two_generator_flat_prob": 0.738806339339616,
+      "limiting_partition": 1.1724960341222195
+    },
+    {
+      "c": "0.95",
+      "p": 20,
+      "normalized_partition": 1.2127813370009104,
+      "two_generator_flat_prob": 0.6798842642964636,
+      "limiting_partition": 1.5453135889244511
+    },
+    {
+      "c": "0.95",
+      "p": 50,
+      "normalized_partition": 1.3023582418508632,
+      "two_generator_flat_prob": 0.5895750200761175,
+      "limiting_partition": 1.5453135889244511
+    },
+    {
+      "c": "0.95",
+      "p": 100,
+      "normalized_partition": 1.364264566422714,
+      "two_generator_flat_prob": 0.5372826308309621,
+      "limiting_partition": 1.5453135889244511
+    },
+    {
+      "c": "0.95",
+      "p": 250,
+      "normalized_partition": 1.4327707449491296,
+      "two_generator_flat_prob": 0.48713192131968175,
+      "limiting_partition": 1.5453135889244511
+    },
+    {
+      "c": "1",
+      "p": 20,
+      "normalized_partition": 1.2633448652630521,
+      "two_generator_flat_prob": 0.6265506154281617,
+      "limiting_partition": null
+    },
+    {
+      "c": "1",
+      "p": 50,
+      "normalized_partition": 1.3957089602179307,
+      "two_generator_flat_prob": 0.5133460998206124,
+      "limiting_partition": null
+    },
+    {
+      "c": "1",
+      "p": 100,
+      "normalized_partition": 1.5032824274514154,
+      "two_generator_flat_prob": 0.442505668460988,
+      "limiting_partition": null
+    },
+    {
+      "c": "1",
+      "p": 250,
+      "normalized_partition": 1.6529812560326136,
+      "two_generator_flat_prob": 0.36598572143195607,
+      "limiting_partition": null
+    },
+    {
+      "c": "1.1",
+      "p": 20,
+      "normalized_partition": 1.400006178202204,
+      "two_generator_flat_prob": 0.51019957859963,
+      "limiting_partition": null
+    },
+    {
+      "c": "1.1",
+      "p": 50,
+      "normalized_partition": 1.6984743550231116,
+      "two_generator_flat_prob": 0.3466426628110382,
+      "limiting_partition": null
+    },
+    {
+      "c": "1.1",
+      "p": 100,
+      "normalized_partition": 2.0669258735078255,
+      "two_generator_flat_prob": 0.23407239377446445,
+      "limiting_partition": null
+    },
+    {
+      "c": "1.1",
+      "p": 250,
+      "normalized_partition": 3.153307748209246,
+      "two_generator_flat_prob": 0.10056972998516445,
+      "limiting_partition": null
+    }
+  ],
+  "pure_defect_threshold": "beta J = log p - log c"
+}

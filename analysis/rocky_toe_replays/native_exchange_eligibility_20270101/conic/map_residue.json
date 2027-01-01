@@ -1,0 +1,135 @@
+{
+  "binary_evaluation_determinant": "-e**15",
+  "source_GL2_contracted_volume": "432*e**3",
+  "lifted_jacobian_identity": true,
+  "quotient_meromorphic_order": -2,
+  "Laurent_minus2": "-8190944267/4863907580323214704368384212851993816640117310339402918305466018108006026951900377959153235394267498097307669585685539865380813147489678782306947249262612987208170645707826923521447422353133395577686806924748446684173175154376481984925719560000",
+  "Laurent_minus1": "3600802826352035933495121625972786006431336900593034266276236649417953269489656802047094470395501829481376449278843057698787147050727593548490147425555267558904318927929211187940838874711034659459094189111775598995834588717871/202444718755295838324922044246233572469706033266062780562597891295201107530983336298817989583940448825632051026290991699473229463494835293320482901936398957799706289769506522495920617397627986400469199421390066722292968869801653416836662616432125254547192922774738834805632622315089435955021589960288689866185037230627685682688423558444720632396566840118620992699466472510981064063582682377204568979278008010128040455187327700594859471492699442796310784000000",
+  "Laurent_minus2_nonzero": true,
+  "Laurent_minus1_nonzero": true,
+  "quotient_controls": {
+    "1/1000": {
+      "map_jacobian_to_conic_ratio": "-1/1000000000000000000000000000000000000000000000",
+      "source_volume": "27/62500000"
+    },
+    "1/100": {
+      "map_jacobian_to_conic_ratio": "-1/1000000000000000000000000000000",
+      "source_volume": "27/62500"
+    },
+    "1": {
+      "map_jacobian_to_conic_ratio": "-1",
+      "source_volume": "432"
+    }
+  },
+  "missing_strata": {
+    "ordinary_basepoint": {
+      "rank": 7,
+      "expected_transverse_rank": 11,
+      "parameter_kernel_dimension": 8
+    },
+    "double_cover": {
+      "rank": 9,
+      "expected_transverse_rank": 11,
+      "parameter_kernel_dimension": 6
+    }
+  },
+  "all_degree_class_identity": "5(5d+1)-(5d+5)=6d+14d=20d",
+  "degrees": [
+    {
+      "degree": 1,
+      "P_dimension": 9,
+      "F_equations": 6,
+      "residue_degree": 20,
+      "visible_det_degree": 6,
+      "hidden_det_degree": 14
+    },
+    {
+      "degree": 2,
+      "P_dimension": 14,
+      "F_equations": 11,
+      "residue_degree": 40,
+      "visible_det_degree": 12,
+      "hidden_det_degree": 28
+    },
+    {
+      "degree": 3,
+      "P_dimension": 19,
+      "F_equations": 16,
+      "residue_degree": 60,
+      "visible_det_degree": 18,
+      "hidden_det_degree": 42
+    },
+    {
+      "degree": 4,
+      "P_dimension": 24,
+      "F_equations": 21,
+      "residue_degree": 80,
+      "visible_det_degree": 24,
+      "hidden_det_degree": 56
+    },
+    {
+      "degree": 5,
+      "P_dimension": 29,
+      "F_equations": 26,
+      "residue_degree": 100,
+      "visible_det_degree": 30,
+      "hidden_det_degree": 70
+    },
+    {
+      "degree": 6,
+      "P_dimension": 34,
+      "F_equations": 31,
+      "residue_degree": 120,
+      "visible_det_degree": 36,
+      "hidden_det_degree": 84
+    },
+    {
+      "degree": 7,
+      "P_dimension": 39,
+      "F_equations": 36,
+      "residue_degree": 140,
+      "visible_det_degree": 42,
+      "hidden_det_degree": 98
+    },
+    {
+      "degree": 8,
+      "P_dimension": 44,
+      "F_equations": 41,
+      "residue_degree": 160,
+      "visible_det_degree": 48,
+      "hidden_det_degree": 112
+    },
+    {
+      "degree": 9,
+      "P_dimension": 49,
+      "F_equations": 46,
+      "residue_degree": 180,
+      "visible_det_degree": 54,
+      "hidden_det_degree": 126
+    },
+    {
+      "degree": 10,
+      "P_dimension": 54,
+      "F_equations": 51,
+      "residue_degree": 200,
+      "visible_det_degree": 60,
+      "hidden_det_degree": 140
+    },
+    {
+      "degree": 11,
+      "P_dimension": 59,
+      "F_equations": 56,
+      "residue_degree": 220,
+      "visible_det_degree": 66,
+      "hidden_det_degree": 154
+    },
+    {
+      "degree": 12,
+      "P_dimension": 64,
+      "F_equations": 61,
+      "residue_degree": 240,
+      "visible_det_degree": 72,
+      "hidden_det_degree": 168
+    }
+  ]
+}

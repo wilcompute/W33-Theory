@@ -1,0 +1,78 @@
+{
+  "physical_states": 3920,
+  "heavy_Gauss_hops": 8400,
+  "uniform_Gauss_hops": 2450,
+  "virtual_gap": 28,
+  "one_dir_weight": "12/7",
+  "second_order": "-3/49 t^2 I",
+  "third_order_internal_light_hop_zero": true,
+  "renormalized_light_hopping": "t(1\u22123t\u00b2/1372)+O(t^5)",
+  "controls": [
+    {
+      "t": 0.025,
+      "lowest_pair": [
+        -0.025038231245138445,
+        0.024961700423732983
+      ],
+      "half_splitting": 0.024999965834435714,
+      "cubic_coefficient": 0.0021865961143952,
+      "mean_energy_over_t_squared": -0.06122465712437018,
+      "low_weight": 0.9999986333704343
+    },
+    {
+      "t": 0.05,
+      "lowest_pair": [
+        -0.050152789570672,
+        0.049846663774875316
+      ],
+      "half_splitting": 0.04999972667277366,
+      "cubic_coefficient": 0.0021866178107621255,
+      "mean_energy_over_t_squared": -0.06122515915933656,
+      "low_weight": 0.9999945333438349
+    },
+    {
+      "t": 0.1,
+      "lowest_pair": [
+        -0.10061008496780238,
+        0.09938554162328446
+      ],
+      "half_splitting": 0.09999781329554341,
+      "cubic_coefficient": 0.0021867044565915257,
+      "mean_energy_over_t_squared": -0.06122716722589612,
+      "low_weight": 0.9999781311690831
+    },
+    {
+      "t": 0.2,
+      "lowest_pair": [
+        -0.2024319115600805,
+        0.19753309562471139
+      ],
+      "half_splitting": 0.19998250359239594,
+      "cubic_coefficient": 0.0021870509505084175,
+      "mean_energy_over_t_squared": -0.06123519919211394,
+      "low_weight": 0.9999124893782729
+    },
+    {
+      "t": 0.4,
+      "lowest_pair": [
+        -0.4096627117006785,
+        0.390057168591622
+      ],
+      "half_splitting": 0.39985994014615023,
+      "cubic_coefficient": 0.0021884352164030364,
+      "mean_energy_over_t_squared": -0.061267322215801515,
+      "low_weight": 0.9996493928846367
+    },
+    {
+      "t": 0.8,
+      "lowest_pair": [
+        -0.8381699702151724,
+        0.759583430309195
+      ],
+      "half_splitting": 0.7988767002621837,
+      "cubic_coefficient": 0.0021939448004225193,
+      "mean_energy_over_t_squared": -0.061395734301544845,
+      "low_weight": 0.9985885469072249
+    }
+  ]
+}

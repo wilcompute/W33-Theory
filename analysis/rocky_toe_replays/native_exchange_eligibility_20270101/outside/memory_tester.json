@@ -1,0 +1,151 @@
+{
+  "test_operators": [
+    {
+      "e": 0,
+      "c": 1,
+      "excluded_dimension": 2,
+      "bound": "2/3",
+      "white_noise_score": "1/3",
+      "max_noise_for_exclusion": "1/2",
+      "half_threshold_noise": "1/4",
+      "trials_two_sided_95pct_Hoeffding": 266,
+      "controls": [
+        {
+          "noise": "0",
+          "witness": "1",
+          "excludes_dimension_D": true
+        },
+        {
+          "noise": "1/4",
+          "witness": "5/6",
+          "excludes_dimension_D": true
+        },
+        {
+          "noise": "1/2",
+          "witness": "2/3",
+          "excludes_dimension_D": false
+        },
+        {
+          "noise": "3/4",
+          "witness": "1/2",
+          "excludes_dimension_D": false
+        }
+      ]
+    },
+    {
+      "e": 0,
+      "c": 2,
+      "excluded_dimension": 8,
+      "bound": "8/9",
+      "white_noise_score": "1/9",
+      "max_noise_for_exclusion": "1/8",
+      "half_threshold_noise": "1/16",
+      "trials_two_sided_95pct_Hoeffding": 2391,
+      "controls": [
+        {
+          "noise": "0",
+          "witness": "1",
+          "excludes_dimension_D": true
+        },
+        {
+          "noise": "1/16",
+          "witness": "17/18",
+          "excludes_dimension_D": true
+        },
+        {
+          "noise": "1/8",
+          "witness": "8/9",
+          "excludes_dimension_D": false
+        },
+        {
+          "noise": "3/16",
+          "witness": "5/6",
+          "excludes_dimension_D": false
+        }
+      ]
+    },
+    {
+      "e": 1,
+      "c": 0,
+      "excluded_dimension": 2,
+      "bound": "2/3",
+      "white_noise_score": "1/9",
+      "max_noise_for_exclusion": "3/8",
+      "half_threshold_noise": "3/16",
+      "trials_two_sided_95pct_Hoeffding": 266,
+      "controls": [
+        {
+          "noise": "0",
+          "witness": "1",
+          "excludes_dimension_D": true
+        },
+        {
+          "noise": "3/16",
+          "witness": "5/6",
+          "excludes_dimension_D": true
+        },
+        {
+          "noise": "3/8",
+          "witness": "2/3",
+          "excludes_dimension_D": false
+        },
+        {
+          "noise": "9/16",
+          "witness": "1/2",
+          "excludes_dimension_D": false
+        }
+      ]
+    }
+  ],
+  "relaxed_saturators": [
+    {
+      "quantum_reference_dim": 3,
+      "uniform_labels": 1,
+      "retained_dim": 2,
+      "allocated_support": [
+        2
+      ],
+      "relaxed_saturating_score": "2/3"
+    },
+    {
+      "quantum_reference_dim": 1,
+      "uniform_labels": 9,
+      "retained_dim": 8,
+      "allocated_support": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "relaxed_saturating_score": "8/9"
+    },
+    {
+      "quantum_reference_dim": 3,
+      "uniform_labels": 3,
+      "retained_dim": 8,
+      "allocated_support": [
+        3,
+        3,
+        2
+      ],
+      "relaxed_saturating_score": "8/9"
+    },
+    {
+      "quantum_reference_dim": 3,
+      "uniform_labels": 3,
+      "retained_dim": 5,
+      "allocated_support": [
+        3,
+        2,
+        0
+      ],
+      "relaxed_saturating_score": "5/9"
+    }
+  ],
+  "note": "No external process-side record bypasses memory cut. A tester may save earlier readout for joint statistics but not feed it into process. Dimension bound pmax*D/d, with uniform label pmax=1/C; noisy label calibration must use upper pmax."
+}

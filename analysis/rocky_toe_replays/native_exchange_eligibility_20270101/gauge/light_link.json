@@ -1,0 +1,277 @@
+{
+  "scope": "exact projected leading O(t) light carrier/gauge model. Optional pure-heavy ring comparator does not include mixed O(t^3), O(t^4) terms.",
+  "controls": [
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "sites": 8,
+      "links": 12,
+      "states": 108,
+      "leading_hop_transitions": 528,
+      "ring_transitions": 84,
+      "kinetic_components": 1,
+      "largest_component": 108,
+      "matter_particles": 4,
+      "negative_CAR_fraction": 0.6666666666666666,
+      "static_free_pi_ground": -6.928203230275509,
+      "results": [
+        {
+          "pure_heavy_ring_over_t": 0,
+          "ground": -5.723221066147813,
+          "levels": [
+            -5.723221066147813,
+            -4.219982607908873,
+            -4.219982607908867,
+            -4.134150109709663
+          ],
+          "curl_variance": 0.6065550957565256,
+          "curl_mean_transition_frequency_over_t": 1.5726026940744635,
+          "curl_rms_frequency_over_t": 1.598693567317308,
+          "sum_rule_residual": 2.7755575615628914e-15,
+          "light_only_face_fsum": 0.9538701776913037,
+          "light_only_face_kinetic": -1.907740355382607,
+          "face_fsum_residual": 2.220446049250313e-16,
+          "reciprocal_time_controls": [
+            {
+              "tau": 0.0,
+              "expected_link_changes": 0.0,
+              "expected_matter_changes": 0.0
+            },
+            {
+              "tau": 0.5,
+              "expected_link_changes": 0.9269161257465708,
+              "expected_matter_changes": 1.8058025742266266
+            },
+            {
+              "tau": 1.0,
+              "expected_link_changes": 3.155994370416736,
+              "expected_matter_changes": 4.466398552480474
+            },
+            {
+              "tau": 2.0,
+              "expected_link_changes": 6.9077432378364785,
+              "expected_matter_changes": 1.6913522484171577
+            }
+          ]
+        },
+        {
+          "pure_heavy_ring_over_t": 7.012384295659121e-05,
+          "ground": -5.723242572739887,
+          "levels": [
+            -5.723242572739887,
+            -4.219987753038894,
+            -4.2199877530388825,
+            -4.134134253034767
+          ],
+          "curl_variance": 0.6065666123240594,
+          "curl_mean_transition_frequency_over_t": 1.5726319310785815,
+          "curl_rms_frequency_over_t": 1.5987265188655382,
+          "sum_rule_residual": 4.773959005888173e-15,
+          "light_only_face_fsum": 0.9538701775962437,
+          "light_only_face_kinetic": -1.9077403551924865,
+          "face_fsum_residual": 4.440892098500626e-16,
+          "reciprocal_time_controls": [
+            {
+              "tau": 0.0,
+              "expected_link_changes": 0.0,
+              "expected_matter_changes": 0.0
+            },
+            {
+              "tau": 0.5,
+              "expected_link_changes": 0.9269161405222,
+              "expected_matter_changes": 1.8058025738822794
+            },
+            {
+              "tau": 1.0,
+              "expected_link_changes": 3.1559943939452526,
+              "expected_matter_changes": 4.46639854985277
+            },
+            {
+              "tau": 2.0,
+              "expected_link_changes": 6.907743210828126,
+              "expected_matter_changes": 1.6913522467788424
+            }
+          ]
+        },
+        {
+          "pure_heavy_ring_over_t": 0.01,
+          "ground": -5.7262995615594265,
+          "levels": [
+            -5.7262995615594265,
+            -4.220751739696847,
+            -4.220751739696838,
+            -4.131898332496465
+          ],
+          "curl_variance": 0.6082061797004175,
+          "curl_mean_transition_frequency_over_t": 1.5767983544629585,
+          "curl_rms_frequency_over_t": 1.603445381104359,
+          "sum_rule_residual": 5.995204332975845e-15,
+          "light_only_face_fsum": 0.9538682332525825,
+          "light_only_face_kinetic": -1.9077364665051633,
+          "face_fsum_residual": 8.881784197001252e-16,
+          "reciprocal_time_controls": [
+            {
+              "tau": 0.0,
+              "expected_link_changes": 0.0,
+              "expected_matter_changes": 0.0
+            },
+            {
+              "tau": 0.5,
+              "expected_link_changes": 0.9272165976978314,
+              "expected_matter_changes": 1.8057955715891507
+            },
+            {
+              "tau": 1.0,
+              "expected_link_changes": 3.1564728032499447,
+              "expected_matter_changes": 4.466345116876565
+            },
+            {
+              "tau": 2.0,
+              "expected_link_changes": 6.9071939641357325,
+              "expected_matter_changes": 1.6913189406704003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shape": [
+        3,
+        2,
+        2
+      ],
+      "sites": 12,
+      "links": 20,
+      "states": 9792,
+      "leading_hop_transitions": 80384,
+      "ring_transitions": 27522,
+      "kinetic_components": 1,
+      "largest_component": 9792,
+      "matter_particles": 6,
+      "negative_CAR_fraction": 0.642764729299363,
+      "static_free_pi_ground": -10.828427124746188,
+      "results": [
+        {
+          "pure_heavy_ring_over_t": 0,
+          "ground": -8.564807195145711,
+          "levels": [
+            -8.564807195145711,
+            -8.409575764749697,
+            -8.408823666844585,
+            -8.324473787636904
+          ],
+          "curl_variance": 2.1126571615412293,
+          "curl_mean_transition_frequency_over_t": 0.3845302546696059,
+          "curl_rms_frequency_over_t": 0.7232989747690158,
+          "sum_rule_residual": 4.773959005888173e-15,
+          "light_only_face_fsum": 0.8123805963570199,
+          "light_only_face_kinetic": -1.62476119271404,
+          "face_fsum_residual": 1.1102230246251565e-16,
+          "reciprocal_time_controls": [
+            {
+              "tau": 0.0,
+              "expected_link_changes": 0.0,
+              "expected_matter_changes": 0.0
+            },
+            {
+              "tau": 0.5,
+              "expected_link_changes": 2.0505183040908244,
+              "expected_matter_changes": 3.9652721303647036
+            },
+            {
+              "tau": 1.0,
+              "expected_link_changes": 5.535422553673774,
+              "expected_matter_changes": 7.285457132904442
+            },
+            {
+              "tau": 2.0,
+              "expected_link_changes": 11.311938690645892,
+              "expected_matter_changes": 4.623872134899139
+            }
+          ]
+        },
+        {
+          "pure_heavy_ring_over_t": 7.012384295659121e-05,
+          "ground": -8.564983012263221,
+          "levels": [
+            -8.564983012263221,
+            -8.409648794637466,
+            -8.408876940263658,
+            -8.32450809277604
+          ],
+          "curl_variance": 2.112640694334264,
+          "curl_mean_transition_frequency_over_t": 0.3846569183512773,
+          "curl_rms_frequency_over_t": 0.7233762780703757,
+          "sum_rule_residual": 9.14823772291129e-14,
+          "light_only_face_fsum": 0.8123815448285967,
+          "light_only_face_kinetic": -1.6247630896571916,
+          "face_fsum_residual": 8.881784197001252e-16,
+          "reciprocal_time_controls": [
+            {
+              "tau": 0.0,
+              "expected_link_changes": 0.0,
+              "expected_matter_changes": 0.0
+            },
+            {
+              "tau": 0.5,
+              "expected_link_changes": 2.0505183306586376,
+              "expected_matter_changes": 3.965272129829192
+            },
+            {
+              "tau": 1.0,
+              "expected_link_changes": 5.535422610704327,
+              "expected_matter_changes": 7.28545712765143
+            },
+            {
+              "tau": 2.0,
+              "expected_link_changes": 11.31193869022696,
+              "expected_matter_changes": 4.623872139062305
+            }
+          ]
+        },
+        {
+          "pure_heavy_ring_over_t": 0.01,
+          "ground": -8.589962238403064,
+          "levels": [
+            -8.589962238403064,
+            -8.420053874008996,
+            -8.416623373570141,
+            -8.329434657167184
+          ],
+          "curl_variance": 2.1105202112663433,
+          "curl_mean_transition_frequency_over_t": 0.40270656566060153,
+          "curl_rms_frequency_over_t": 0.734640291208718,
+          "sum_rule_residual": 2.4646951146678475e-14,
+          "light_only_face_fsum": 0.8124610126589289,
+          "light_only_face_kinetic": -1.6249220253178591,
+          "face_fsum_residual": 6.661338147750939e-16,
+          "reciprocal_time_controls": [
+            {
+              "tau": 0.0,
+              "expected_link_changes": 0.0,
+              "expected_matter_changes": 0.0
+            },
+            {
+              "tau": 0.5,
+              "expected_link_changes": 2.0510585772024736,
+              "expected_matter_changes": 3.965261240248331
+            },
+            {
+              "tau": 1.0,
+              "expected_link_changes": 5.536582236779444,
+              "expected_matter_changes": 7.285350316538018
+            },
+            {
+              "tau": 2.0,
+              "expected_link_changes": 11.311930117272855,
+              "expected_matter_changes": 4.623956806295954
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

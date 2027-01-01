@@ -1,0 +1,79 @@
+{
+  "total_isotropic": 1312001,
+  "by_rank": [
+    {
+      "rank": 0,
+      "all_isotropic": 1,
+      "forward_causal": 1,
+      "both_orders_causal": 1
+    },
+    {
+      "rank": 1,
+      "all_isotropic": 3280,
+      "forward_causal": 2952,
+      "both_orders_causal": 2664
+    },
+    {
+      "rank": 2,
+      "all_isotropic": 298480,
+      "forward_causal": 188592,
+      "both_orders_causal": 120792
+    },
+    {
+      "rank": 3,
+      "all_isotropic": 918400,
+      "forward_causal": 78624,
+      "both_orders_causal": 20160
+    },
+    {
+      "rank": 4,
+      "all_isotropic": 91840,
+      "forward_causal": 576,
+      "both_orders_causal": 576
+    }
+  ],
+  "forward_memory": [
+    {
+      "e": 0,
+      "c": 0,
+      "supports": 3721
+    },
+    {
+      "e": 0,
+      "c": 1,
+      "supports": 48576
+    },
+    {
+      "e": 0,
+      "c": 2,
+      "supports": 46080
+    },
+    {
+      "e": 1,
+      "c": 0,
+      "supports": 172368
+    }
+  ],
+  "both_orders_memory": [
+    {
+      "e": 0,
+      "c": 0,
+      "supports": 3721
+    },
+    {
+      "e": 0,
+      "c": 1,
+      "supports": 34848
+    },
+    {
+      "e": 0,
+      "c": 2,
+      "supports": 27648
+    },
+    {
+      "e": 1,
+      "c": 0,
+      "supports": 77976
+    }
+  ]
+}

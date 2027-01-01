@@ -1,0 +1,198 @@
+{
+  "local_coefficients": {
+    "edge_fourth": "-51/268912",
+    "edge_second": "-3/49",
+    "edge_CRT_primes": 3,
+    "adjacent_clusters": [
+      {
+        "arrows": [
+          0,
+          0
+        ],
+        "second": "-6/49",
+        "fourth": "-111/336140",
+        "connected_fourth": "33/672280",
+        "CRT_primes": 9
+      },
+      {
+        "arrows": [
+          0,
+          1
+        ],
+        "second": "-6/49",
+        "fourth": "-4449/9411920",
+        "connected_fourth": "-879/9411920",
+        "CRT_primes": 11
+      },
+      {
+        "arrows": [
+          1,
+          0
+        ],
+        "second": "-6/49",
+        "fourth": "-4449/9411920",
+        "connected_fourth": "-879/9411920",
+        "CRT_primes": 11
+      },
+      {
+        "arrows": [
+          1,
+          1
+        ],
+        "second": "-6/49",
+        "fourth": "-43/134456",
+        "connected_fourth": "1/16807",
+        "CRT_primes": 10
+      }
+    ],
+    "cubic_diagonal_fourth_per_vertex": "-255/235298"
+  },
+  "ring_coefficient": {
+    "coefficient": "33/470596",
+    "histories": 24,
+    "ordering_types": {
+      "1": 4,
+      "2": 16,
+      "3": 4
+    }
+  },
+  "ice_square": {
+    "size": [
+      4,
+      4
+    ],
+    "vertices": 16,
+    "configurations": 2970,
+    "directed_flips": 17536,
+    "components": 69,
+    "largest_component": 990,
+    "flippability_distribution": {
+      "0": 60,
+      "2": 144,
+      "4": 560,
+      "5": 512,
+      "6": 800,
+      "8": 620,
+      "9": 128,
+      "10": 112,
+      "12": 32,
+      "16": 2
+    },
+    "adjacent_pair_census": {
+      "(0, 0)": 47520,
+      "(0, 1)": 190080,
+      "(1, 1)": 47520
+    },
+    "configuration_graph_bipartite": true,
+    "lowest_ring_levels": [
+      -8.467589423560776,
+      -8.08702525614975,
+      -7.463075252072283
+    ],
+    "levels_units": "positive ring coefficient; constant diagonal omitted"
+  },
+  "ice_cubic": [
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "sites": 8,
+      "quantum_links": 12,
+      "plaquettes": 6,
+      "states": 9,
+      "prunes": 3,
+      "initial_flippability": 4,
+      "directed_flips": 24,
+      "flippability_distribution": {
+        "2": 6,
+        "4": 3
+      },
+      "fixed_pair_counts_per_configuration": {
+        "(0, 0)": 4,
+        "(1, 1)": 4,
+        "(0, 1)": 16
+      },
+      "lowest_ring_levels": [
+        -2.82842712474619,
+        -1.4142135623730954,
+        -1.4142135623730943
+      ],
+      "boundary": "fixed external flux determined by checkerwise line orientations"
+    },
+    {
+      "shape": [
+        3,
+        3,
+        2
+      ],
+      "sites": 18,
+      "quantum_links": 33,
+      "plaquettes": 20,
+      "states": 292,
+      "prunes": 147,
+      "initial_flippability": 10,
+      "directed_flips": 1828,
+      "flippability_distribution": {
+        "3": 2,
+        "4": 21,
+        "5": 64,
+        "6": 99,
+        "7": 46,
+        "8": 48,
+        "9": 2,
+        "10": 10
+      },
+      "fixed_pair_counts_per_configuration": {
+        "(0, 0)": 20,
+        "(1, 1)": 20,
+        "(0, 1)": 52
+      },
+      "lowest_ring_levels": [
+        -6.7996323973095425,
+        -5.907946466553683,
+        -5.759396417204824
+      ],
+      "boundary": "fixed external flux determined by checkerwise line orientations"
+    },
+    {
+      "shape": [
+        4,
+        3,
+        2
+      ],
+      "sites": 24,
+      "quantum_links": 46,
+      "plaquettes": 29,
+      "states": 1662,
+      "prunes": 3386,
+      "initial_flippability": 13,
+      "directed_flips": 13376,
+      "flippability_distribution": {
+        "4": 9,
+        "5": 44,
+        "6": 206,
+        "7": 407,
+        "8": 386,
+        "9": 338,
+        "10": 139,
+        "11": 101,
+        "12": 14,
+        "13": 17,
+        "15": 1
+      },
+      "fixed_pair_counts_per_configuration": {
+        "(0, 0)": 32,
+        "(1, 1)": 32,
+        "(0, 1)": 72
+      },
+      "lowest_ring_levels": [
+        -8.81911964432009,
+        -7.981158073525629,
+        -7.805942279087788
+      ],
+      "boundary": "fixed external flux determined by checkerwise line orientations"
+    }
+  ]
+}
