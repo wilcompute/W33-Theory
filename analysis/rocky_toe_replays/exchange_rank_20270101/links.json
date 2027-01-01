@@ -1,0 +1,407 @@
+[
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 0.125,
+  "rule": "equal",
+  "energy": {
+   "uniform": -1.2988349574896914,
+   "positive": -1.3084659200376867,
+   "return": -1.3107810316799504,
+   "sea": -1.3117604897340072,
+   "free": -1.3138908070372262
+  },
+  "winner": "free",
+  "reflected": "sea"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 0.125,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -1.2988349574896914,
+   "positive": -1.2881760284138484,
+   "return": -1.271247919562672,
+   "sea": -1.2746383227237645,
+   "free": -1.2765773789938104
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 0.125,
+  "rule": "norm",
+  "energy": {
+   "uniform": -1.2988349574896914,
+   "positive": -1.3098320013796547,
+   "return": -1.315775261048485,
+   "sea": -1.3154507739379586,
+   "free": -1.3293209995564343
+  },
+  "winner": "free",
+  "reflected": "return"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 0.5,
+  "rule": "equal",
+  "energy": {
+   "uniform": -1.7160360397198473,
+   "positive": -1.7099611221039002,
+   "return": -1.7081129336200052,
+   "sea": -1.708043348598569,
+   "free": -1.7042481060879684
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 0.5,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -1.7160360397198469,
+   "positive": -1.5377384931357836,
+   "return": -1.3538317159611406,
+   "sea": -1.3763165100913897,
+   "free": -1.2478783994019735
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 0.5,
+  "rule": "norm",
+  "energy": {
+   "uniform": -1.7160360397198473,
+   "positive": -1.7180309909591118,
+   "return": -1.7460000429076943,
+   "sea": -1.7335335057575725,
+   "free": -1.8273410760712534
+  },
+  "winner": "free",
+  "reflected": "return"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 1,
+  "rule": "equal",
+  "energy": {
+   "uniform": -2.5393886753895694,
+   "positive": -2.533411366554527,
+   "return": -2.5314110091439894,
+   "sea": -2.531440114657435,
+   "free": -2.527915404623098
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 1,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -2.5393886753895694,
+   "positive": -2.0366256171368113,
+   "return": -1.50474142107751,
+   "sea": -1.5753050727490026,
+   "free": -1.156041664708096
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 1,
+  "size": 7,
+  "hop": 1,
+  "rule": "norm",
+  "energy": {
+   "uniform": -2.5393886753895694,
+   "positive": -2.544889058698016,
+   "return": -2.603357182117279,
+   "sea": -2.573786814537831,
+   "free": -2.797856725123688
+  },
+  "winner": "free",
+  "reflected": "return"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 0.125,
+  "rule": "equal",
+  "energy": {
+   "uniform": -1.3147252791007926,
+   "positive": -1.3272507591988234,
+   "return": -1.3310031226458945,
+   "sea": -1.3315692267092913,
+   "free": -1.3368382079050842
+  },
+  "winner": "free",
+  "reflected": "sea"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 0.125,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -1.3147252791007926,
+   "positive": -1.2971932715692924,
+   "return": -1.2718631829666163,
+   "sea": -1.277417226697947,
+   "free": -1.2784906442999326
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 0.125,
+  "rule": "norm",
+  "energy": {
+   "uniform": -1.3147252791007926,
+   "positive": -1.3272597083036055,
+   "return": -1.3310798282887846,
+   "sea": -1.3315917920872016,
+   "free": -1.3372072943449091
+  },
+  "winner": "free",
+  "reflected": "sea"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 0.5,
+  "rule": "equal",
+  "energy": {
+   "uniform": -1.866076372869174,
+   "positive": -1.867098703223124,
+   "return": -1.8675002562553487,
+   "sea": -1.8675512876716085,
+   "free": -1.867570620947637
+  },
+  "winner": "free",
+  "reflected": "sea"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 0.5,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -1.866076372869175,
+   "positive": -1.6295241646654306,
+   "return": -1.371493882936658,
+   "sea": -1.413777578728187,
+   "free": -1.2784906442999326
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 0.5,
+  "rule": "norm",
+  "energy": {
+   "uniform": -1.866076372869174,
+   "positive": -1.8672007908834034,
+   "return": -1.8684910092517055,
+   "sea": -1.8678894868088523,
+   "free": -1.8769352660101983
+  },
+  "winner": "free",
+  "reflected": "return"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 1,
+  "rule": "equal",
+  "energy": {
+   "uniform": -2.862174524157024,
+   "positive": -2.8625013468934486,
+   "return": -2.862629843010244,
+   "sea": -2.862624038017852,
+   "free": -2.862764253604513
+  },
+  "winner": "free",
+  "reflected": "return"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 1,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -2.862174524157024,
+   "positive": -2.274155151423003,
+   "return": -1.5835355019389734,
+   "sea": -1.7003298920434367,
+   "free": -1.2784906442999326
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 2,
+  "size": 13,
+  "hop": 1,
+  "rule": "norm",
+  "energy": {
+   "uniform": -2.862174524157024,
+   "positive": -2.8629003369657804,
+   "return": -2.8664778336245513,
+   "sea": -2.863941902712303,
+   "free": -2.8993944404159127
+  },
+  "winner": "free",
+  "reflected": "return"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 0.125,
+  "rule": "equal",
+  "energy": {
+   "uniform": -1.3168352327010608,
+   "positive": -1.3283592122293684,
+   "return": -1.331746939286476,
+   "sea": -1.332364436958636,
+   "free": -1.3368084614358027
+  },
+  "winner": "free",
+  "reflected": "sea"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 0.125,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -1.3168352327010615,
+   "positive": -1.2983660467455556,
+   "return": -1.2726828685422642,
+   "sea": -1.2781256308622617,
+   "free": -1.2780123279734021
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 0.125,
+  "rule": "norm",
+  "energy": {
+   "uniform": -1.3168352327010608,
+   "positive": -1.328614096229335,
+   "return": -1.33279470675827,
+   "sea": -1.3330921357906438,
+   "free": -1.3406308203900403
+  },
+  "winner": "free",
+  "reflected": "sea"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 0.5,
+  "rule": "equal",
+  "energy": {
+   "uniform": -1.881369203597267,
+   "positive": -1.8813425756938775,
+   "return": -1.881391686998017,
+   "sea": -1.8814224694526827,
+   "free": -1.8809751578085998
+  },
+  "winner": "sea",
+  "reflected": "sea"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 0.5,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -1.8813692035972673,
+   "positive": -1.6377661745815102,
+   "return": -1.3767908996346099,
+   "sea": -1.4182697779705864,
+   "free": -1.270837583075443
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 0.5,
+  "rule": "norm",
+  "energy": {
+   "uniform": -1.881369203597267,
+   "positive": -1.8822120815662555,
+   "return": -1.8877474661541207,
+   "sea": -1.8847859150674815,
+   "free": -1.914939936486306
+  },
+  "winner": "free",
+  "reflected": "return"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 1,
+  "rule": "equal",
+  "energy": {
+   "uniform": -2.9244893085670394,
+   "positive": -2.9235438730842,
+   "return": -2.9232394670201782,
+   "sea": -2.923244635828744,
+   "free": -2.922634373198356
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 1,
+  "rule": "overlap",
+  "energy": {
+   "uniform": -2.9244893085670394,
+   "positive": -2.3075933809054674,
+   "return": -1.5965781557713878,
+   "sea": -1.7156189452449462,
+   "free": -1.2478783994019735
+  },
+  "winner": "uniform",
+  "reflected": "uniform"
+ },
+ {
+  "twice_spin": 3,
+  "size": 19,
+  "hop": 1,
+  "rule": "norm",
+  "energy": {
+   "uniform": -2.9244893085670394,
+   "positive": -2.9249387582245663,
+   "return": -2.935481578015588,
+   "sea": -2.928754432993128,
+   "free": -3.008810588958142
+  },
+  "winner": "free",
+  "reflected": "return"
+ }
+]
