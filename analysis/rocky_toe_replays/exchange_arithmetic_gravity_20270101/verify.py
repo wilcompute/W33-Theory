@@ -19,6 +19,12 @@ def compare(a,b,path="$"):
         for i,(x,y) in enumerate(zip(a["response"],b["response"])):
             for k in ("nu","estimate","direct"):compare(x[k],y[k],f"{path}.response[{i}].{k}")
         return
+    # The exactly dark null source has a numerical central gap obtained
+    # by taking a square root of an eigensolver residual.  Independently
+    # require the null diagnostic to be below its roundoff scale.
+    if path=="$.null.gap":
+        assert 0<=a<2e-7 and 0<=b<2e-7,(path,a,b)
+        return
     if isinstance(a,bool) or isinstance(b,bool): assert a==b,path
     elif isinstance(a,(int,float)) and isinstance(b,(int,float)):
         if isinstance(a,int) and isinstance(b,int): assert a==b,path
