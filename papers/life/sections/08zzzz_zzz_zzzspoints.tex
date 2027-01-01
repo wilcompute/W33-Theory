@@ -1,0 +1,79 @@
+\section{Special points and the missing half of a family}
+\label{sec:specialpoints}
+Section~\ref{sec:onecircle} found a reason for three $SU(3)$: a small circle on which walks prefer a certain turn. It left several debts. Why did we need just two quark doublets and two down-type quarks to make the strengths meet? Where does the difference between left and right come from? What fixes the family charge, the size of the circle, and the beginning? We take them in the order of success.
+
+\subsection{The heavy quarks were on the circle all along}
+In Section~\ref{sec:onecircle} we chose two heavy quark doublets and two heavy down-type quarks \emph{because} they worked. Here is where they come from.
+
+A full set of matter has $27$ labels. Under three $SU(3)$ it falls into three groups of nine:
+\[
+27=\underbrace{(3,\bar 3,1)}_{\text{quarks}}+\underbrace{(1,3,\bar 3)}_{\text{leptons}}+\underbrace{(\bar 3,1,3)}_{\text{antiquarks}} .
+\]
+The turn of the circle acts differently on the three groups. One returns unchanged. The second returns with its clock advanced by a third of a round, the last by two thirds. Now recall what a small circle does to a particle. A wave must close on itself. If it returns unchanged, it may be perfectly flat, which costs no energy: such a particle is light. If it returns shifted by a third of a round, it \emph{must} bend, and bending on a tiny circle costs an enormous energy: such a particle is heavy. So from each full set that runs around the circle, \emph{only one group of nine stays light}.
+
+Look at the group of quarks. Its nine members are three colours times three left labels. Two of the left labels form the doublet, the third is a singlet. That is exactly one quark doublet $Q$ and one down-type quark $D$. Two full sets on the circle therefore leave \emph{two} $Q$ and \emph{two} $D$. These are the particles we had picked by hand.
+
+How many sets does nature need? The mass that makes the strengths meet depends on their number.
+\begin{center}
+\begin{tabular}{lcl}
+sets on the circle & mass needed (GeV) & verdict\\\hline
+1 & $0.07$ & excluded: such quarks would have been seen long ago\\
+2 & $8\times10^{7}$ & allowed\\
+3 & $9\times10^{10}$ & allowed
+\end{tabular}
+\end{center}
+So it takes at least two. The walks also have a say. With too many sets on the circle the turn changes. Two sets are tolerated if at least three particles with the $78$ labels run there too. \C{L2291}
+
+What we have not explained: the walks do not care \emph{which} group of nine stays light. Quarks are one of three equal choices. Had it been the leptons, the strengths would not meet. Nor do we know where the mass of $8\times10^{7}$ GeV comes from. And these quarks must be able to decay, or too many would be left over from the early universe. Still, a list chosen by hand has become one choice out of three.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_points}
+\caption{Left: lowest masses of the three groups of nine on the circle, in units of one over its radius; only one group has a massless copy. Middle: mass of the heavy quarks that makes the strengths meet, for one to four sets; the shaded region is excluded. Right: energy of the circle against its size for three particles with $78$ labels, one full set and ten neutral particles; three $SU(3)$ hold only in the shaded region, and the lowest point lies outside.}\label{fig:points}\end{figure}
+
+\subsection{Special points make left differ from right}
+On a plain circle every left-handed particle has a right-handed twin. Nature is not like that. The known cure is a hidden space with \emph{special points}. Take a flat sheet, roll it into a torus, and identify places that go into each other under a rotation by a third of a full turn. Three points do not move under this rotation. They are like the tips of a cone.
+
+Now let one large symmetry, $E_8$, act in this space. It has $248$ labels. Put in a single kind of matter particle, with the same $248$ labels as the forces. Let the rotation be tied to an $E_8$ turn of order three. Then $E_8$ breaks to $E_6$ times one more $SU(3)$, and a left-handed particle stays light exactly if the turn compensates the rotation. We counted them:
+\[
+248\ \longrightarrow\ \text{light left-handed matter: } (27,3).
+\]
+These are three complete families, with no mirror twins, and the extra $SU(3)$ is the family symmetry. This has been known for other spaces with the same rotation \cite{aranda,kim}. What matters for our story is a second fact. The components of the force field \emph{along} the hidden sheet obey the same rule. They survive as a field without spin with the same labels $(27,3)$. That is precisely the height field that we have used since Section~\ref{sec:entangledlaw}: $27$ labels for the carrier, three for the family. \C{L2292} In this picture matter, forces and heights are three faces of one object.
+
+\subsection{Two good things that do not want to live together}
+Can we have both: three families from the special points and three $SU(3)$ from a turn? We listed all $6561$ turns of order three around the torus that fit with the rotation. Whenever $E_6$ breaks to three $SU(3)$, exactly $27$ light matter states remain. That is at most \emph{one} family. The reason is simple. For each family only one of the three groups of nine survives. In the best case the three families contribute three different groups, and together these make one family. \C{L2293}
+
+The energies pull apart as well. If the force carriers dominate the walks, no turn is cheapest and all three families survive, but so does $E_6$. If matter dominates, turns are favoured. Letting the computer choose freely among all turns, we find the lowest state at an unexpected place: $22$ forces, the exceptional symmetry $G_2$ times one $SU(3)$, and matter that looks nothing like ours. \C{L2294}
+
+So with one torus and one matter field we cannot have everything. The way out that we see is a division of labour. Families sit at special points, where the walks around the circle do not reach them, and the circle breaks the forces. That was the condition of Section~\ref{sec:onecircle}. We have not built such a space.
+
+\subsection{What fixes the family charge?}
+If the family symmetry is the extra $SU(3)$ inside $E_8$, the three families are its three basic states. Their charges along one direction are $1,0,-1$. So equal steps are not an assumption any more, and the step is $k=1$. But there is a price. The sum of the charges over all matter is zero. The effect that fixed the size of the breaking field in Section~\ref{sec:onecircle} is proportional to this sum, and it disappears. We gain the steps and lose the size. The factor $1/16$ remains unexplained.
+
+The same origin also fixes the energy of the height field. The forces of $E_6$ and of the family $SU(3)$ both act on it, with the same strength. With $P$ for the family repulsion and $J$ for the cubic meeting point, their sum is
+\[
+\left(\tfrac16+\tfrac12P-\tfrac12|J|^2\right)+\left(\tfrac12P-\tfrac16\right)=P-\tfrac12|J|^2 .
+\]
+The constants cancel. We searched for the lowest value and found exactly zero, in all six runs. So the pure $E_8$ energy is a sum of squares again, and by Section~\ref{sec:familyforce} it chooses nothing by itself. The choice of two heights must come from smaller effects. \C{L2295}
+
+\subsection{How large is the circle?}
+Walks around the circle have an energy that depends on its size. Could the same walks that choose the turn also hold the circle at a fixed size? We let the matter with $78$ labels have a mass $M$ and added neutral particles. There is indeed a stable size, a few times $1/M$. But in all five mixtures we tried it lies just \emph{outside} the region with three $SU(3)$. The reason is clear once seen. The pull that keeps a circle small comes from the force carriers. With three $SU(3)$ most carriers are turned, their pull cancels, and the circle grows. It grows until the heavy matter no longer counts. Then $E_6$ comes back whole. \C{L2296} So these walks alone do not work. Something else must hold the circle, for example an energy spread through the hidden space. Then its size is one more unexplained number.
+
+\subsection{The beginning, if the volume is given}
+In Section~\ref{sec:onecircle} the riddle of empty space moved to the beginning: the energy before the choice of our forces had to be just right. Look at it once more from the end. In a law of given volume, nobody has to tune that number. The total is not put in. It \emph{follows} from the volume. For the simplest closed world, a four-dimensional sphere of volume $V$, the energy of empty space is fixed by geometry alone,
+\[
+\Lambda=\sqrt{\frac{24\pi^2}{V}}\quad\text{in Planck units},
+\]
+whatever constants the law contains, and a jump during a short early time hardly matters. Put in the volume of our own past, about $10^{240}$ in Planck units. The result is $21$ times the value we see. Without this idea the guess is wrong by a factor of more than $10^{100}$. \C{L2297} The same connection between volume and empty space was noticed long ago in another form \cite{soap}. It is a relation between two numbers, not an explanation of either: a large volume and a light empty space become one riddle instead of two. And an earlier test in this project found that a version of the idea in which $\Lambda$ keeps changing does not fit the sky.
+
+What about the hot start? Here the idea fails. With the usual rule for weights, every moment spent in the upper state is punished. For one growth time in one horizon the factor is about $e^{-3\times10^{11}}$. The most likely world of given volume would be cold and empty from the first moment. Ours was hot. There is another rule in use, with the opposite sign, which would favour a hot start. We know of no reason within our law to prefer it. \C{L2298}
+
+\subsection{What is settled and what is not}
+\begin{center}
+\begin{tabular}{p{.32\linewidth}p{.58\linewidth}}
+Explained, up to one choice in three & Why heavy quarks come as doublets with down-type partners, and why at least two sets.\\
+Found & Three families and the height field from one $E_8$ object at special points.\\
+Conflict & Three families and three $SU(3)$ do not come from the same simple space.\\
+Gained and lost & Equal family steps follow from $E_8$. The size of the mass factor does not.\\
+Closed & Walks alone as the reason for the size of the circle, in the mixtures tried.\\
+Halfway & Given volume ties light empty space to a large world. It does not explain a hot beginning.
+\end{tabular}
+\end{center}

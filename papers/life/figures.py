@@ -395,3 +395,12 @@ for r in J12("barrier"):
     if r["turned"] == 0 and r["length"] == 16: n12 = np.arange(len(r["energy"])) * 25; ax[2].plot(n12[1:], r["energy"][1:], "-" if r["links"] == "E6" else "--", color=A if r["links"] == "E6" else "0.4", lw=1.8)
 ax[2].text(890, .87, "three $SU(3)$", fontsize=8.5, ha="right", va="bottom"); ax[2].text(330, .45, "all of $E_6$", fontsize=8.5); ax[2].set_ylim(0, 1); ax[2].set_xlabel("steps"); ax[2].set_ylabel("energy of a flat slab")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_winding.pdf")); f.savefig(os.path.join(H, "fig_winding.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.8, 3.1)); J13 = lambda n: json.load(open(os.path.join(D8, "toe_pass13183_" + n + ".json")))
+for j, nm in enumerate(("quarks", "leptons", "antiquarks")):
+    for m in sorted({abs(n + j / 3) for n in range(-2, 3)}):
+        if m < 1.8: ax[0].plot([j - .32, j + .32], [m, m], color=A if m == 0 else "0.5", lw=3.5 if m == 0 else 1.8)
+ax[0].set_xticks(range(3)); ax[0].set_xticklabels(["quarks", "leptons", "antiquarks"]); ax[0].set_ylabel("mass (1/radius)"); ax[0].set_ylim(-.1, 1.8); ax[0].text(0, .07, "light", ha="center", fontsize=9)
+q13 = J13("light")["mass"]; ax[1].axhspan(1e-3, 1e3, color="0.5", alpha=.2, lw=0); ax[1].plot([int(k) for k in q13], list(q13.values()), "o", color=A, ms=8); ax[1].set_yscale("log"); ax[1].set_ylim(1e-3, 1e15); ax[1].set_xlim(.5, 4.5); ax[1].set_xticks([1, 2, 3, 4]); ax[1].set_xlabel("full sets on the circle"); ax[1].set_ylabel("quark mass needed (GeV)"); ax[1].text(4.4, 3, "excluded", fontsize=9, ha="right")
+k13 = np.arange(1, 61.); f13 = lambda z: (1 + z + z * z / 3) * np.exp(-z); u13 = [(78 + 0 * k13, 27 + 0 * k13), (np.where(k13 % 3 == 0, 78., -3.), np.where(k13 % 3 == 0, 27., 0.))]; L13 = np.linspace(3.9, 14, 500); v13 = np.array([min(((35 - 3 * a + 4 * b + 12 * a * f13(k13 * x)) / k13 ** 5).sum() for a, b in u13) / x ** 4 for x in L13]); s13 = next(r for r in J13("size") if (r["a"], r["b"]) == (12, 4))["turn_changes_at"][0]
+ax[2].axvspan(3.9, s13, color=A, alpha=.15, lw=0); ax[2].plot(L13, 1000 * v13, color=A, lw=2); i13 = int(np.argmin(v13)); ax[2].plot(L13[i13], 1000 * v13[i13], "o", color=A, ms=7); ax[2].axhline(0, color="0.7", lw=.8); ax[2].set_xlim(3.9, 14); ax[2].set_ylim(1000 * v13[i13] * 1.4, -2500 * v13[i13]); ax[2].set_xlabel("size of the circle (1/mass)"); ax[2].set_ylabel("energy (arbitrary units)"); ax[2].text(8.5, -1500 * v13[i13], "$E_6$ whole", fontsize=9)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_points.pdf")); f.savefig(os.path.join(H, "fig_points.png"), dpi=110)

@@ -313,6 +313,7 @@
 | Origin of the costs, why left, forces as repair? (13180) | first cost = E6 cubic; family ladder replaces the triple cost; third height would remove the photon; left and mirror one E6 vacuum; neutrinos 3 times heavy at best; counting-error vacuum energy closed; forces are half of error correction, heights the other half |
 | Why families repel, walls with forces, who repairs? (13181) | the E6 force itself is the family repulsion; cubic must exceed half the force; flat walls free if all E6 acts; a cold bath repairs a stored number, not its phase; sums of squares give zero only without a choice |
 | Why SU(3) cubed first, one family charge, strengths, given volume (13182) | a small circle with enough periodic adjoint matter selects it (character bound -3); one charge gives equal steps, not 1/16; strengths meet with heavy 2Q+2D, not with light partners; given volume silences the constant, not the transition |
+| Heavy quarks, special points, circle size, beginning (13183) | two bulk 27s leave exactly 2Q+2D; E8 on T2/Z3 gives three chiral families and the height field, but not together with SU(3) cubed; winding energy does not hold the circle; given volume ties vacuum energy to size, not the hot start |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

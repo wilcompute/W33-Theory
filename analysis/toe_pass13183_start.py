@@ -1,0 +1,6 @@
+"""Pass 13183 D: the beginning when the four-volume V is given.  (1) smoothest closed world (S^4): Lambda = 3 H^2, V = 8 pi^2/(3 H^4), whatever constant energy the law contains.  V = four-volume of our past.
+ (2) cost of a stay in the upper phase (energy step of 13182) for one growth time in one horizon."""
+import json
+import numpy as np
+MP = 2.435e18; H0 = 1.44e-42; Om, OL = .315, .685; t = np.linspace(1e-6, np.arcsinh(np.sqrt(OL / Om)) / 1.5 / np.sqrt(OL), 400001); a = (Om / OL) ** (1 / 3) * np.sinh(1.5 * np.sqrt(OL) * t) ** (2 / 3); d = np.diff(t); x = np.r_[0, np.cumsum((1 / a[1:] + 1 / a[:-1]) / 2 * d)]; V = float(np.trapezoid(a ** 3 * 4 * np.pi / 3 * (x[-1] - x) ** 3, t))   # in units H0^-4
+o = dict(past_volume_Hubble=V, past_volume_Planck=V * (MP / H0) ** 4, lambda_over_seen=float(3 * np.sqrt(8 * np.pi ** 2 / 3 / V) / (3 * OL)), volume_needed_Hubble=float(8 * np.pi ** 2 / 3 / OL ** 2)); E = json.load(open("../data/toe_pass13182_volume.json"))["0.5"]["step_scale_GeV"]; H = E ** 2 / MP / 3 ** .5; o["weight_exponent_upper_phase"] = float(E ** 4 * 4 * np.pi / 3 / H ** 4); o["closed_world_exponent_24pi2"] = float(24 * np.pi ** 2 * MP ** 4 / E ** 4); print(o); json.dump(o, open("../data/toe_pass13183_start.json", "w"), indent=1)
