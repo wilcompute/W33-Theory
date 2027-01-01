@@ -18233,5 +18233,166 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13196_susy.py",
   "kill": "another relation between the condensate and the gravitino"
+ },
+ {
+  "id": "L2606",
+  "claim": "Anonymous tensor exchange word traces reconstruct all nonisolated graph incidence including triangle versus star, with primitive endpoint exchange length L=2d-1",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/geometry/geometry.py",
+  "kill": "Ambiguous triple traces or shorter endpoint transposition"
+ },
+ {
+  "id": "L2607",
+  "claim": "Distinct elementary exchange word trace detects graphic forest independence and recovers spanning tree polynomial; closure under equal cost conjugation destroys locality",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/geometry/geometry.py",
+  "kill": "Nonforest trace equals forest trace or noncomplete conjugate closure"
+ },
+ {
+  "id": "L2608",
+  "claim": "Chronological partial exchange history has leading transfer coefficient equal to number of shortest temporal paths and exact zero when unreachable",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/geometry/geometry.py",
+  "kill": "Leading coefficient cancellation or transfer with no chronological path"
+ },
+ {
+  "id": "L2609",
+  "claim": "Joint optimization of neutral record current and arbitrary conductance budget selects diameter edges of response vectors; three distinct response coordinates exclude both toroidal polyhedra",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/gravity/gravity.py",
+  "kill": "Optimal active edge shorter than diameter or three-dimensional diameter graph counterexample"
+ },
+ {
+  "id": "L2610",
+  "claim": "Isotropic inverse Laplacian current plus oscillator vacuum spectral energy has only uniform or one high eigenvalue minimizers, diameter at most two and a uniform infrared gap at fixed ratio",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/gravity/gravity.py",
+  "kill": "Minimizer with two high eigenvalues or volume-vanishing gap at fixed ratio"
+ },
+ {
+  "id": "L2611",
+  "claim": "Arbitrary finite SU(2) Peter-Weyl link tower selected by blocked equal-chord parent with positive length- and cutoff-uniform gap",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/gauge/tower.py",
+  "kill": "Gram filter bound fails or extra parent ground channels"
+ },
+ {
+  "id": "L2612",
+  "claim": "Gauge-invariant split-endpoint vertex relays generate single-square Wilson hopping at fourth order with coefficient K=5h^4/J^3 after local diagonal counterterms",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/gauge/relay.py",
+  "kill": "Gauss violation or different fourth-order hopping"
+ },
+ {
+  "id": "L2613",
+  "claim": "Fixed graph SU(2) one-square weak-field oscillator limit requires growing representation cutoff of order (K/epsilon)^(1/4) or larger",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/gauge/continuum.py",
+  "kill": "Fixed cutoff approaches radial oscillator as coupling diverges"
+ },
+ {
+  "id": "L2614",
+  "claim": "Compact electric-link parity encodes CAR strings without separate parity links; magnetic loop operators require corresponding dressing; exact phase intertwiner on hard-core Gauss vertices",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/photon/paritygauge.py",
+  "kill": "Dressed configuration-cycle sign inconsistency"
+ },
+ {
+  "id": "L2615",
+  "claim": "Positive bare electric coefficient bounds canonical charged coupling when Dirac vacuum polarization diverges, even under magnetic residue renormalization",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/photon/paritygauge.py",
+  "kill": "Nonzero renormalized charge with divergent positive susceptibility"
+ },
+ {
+  "id": "L2616",
+  "claim": "Pass 13196 actual rank-five maps lift rationally, with all local chart and exterior ranks and physical top rank one checked in characteristic zero",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/matter/cert.py",
+  "kill": "Rank failure or invalid monad composition"
+ },
+ {
+  "id": "L2617",
+  "claim": "Missing coordinate forces surviving extra up-pair mirror character throughout stable monads of these types; all local equivariant bundle moduli monadic at certified point",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/matter/moduli.py",
+  "kill": "Local deformation lifts the forced mirror"
+ },
+ {
+  "id": "L2618",
+  "claim": "Ordinary down and proton products and all 495 first neutral-modulus projected derivatives vanish over Q in actual rank-five branch, with two finite-characteristic replays",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/matter/jets_exact.py",
+  "kill": "Nonzero projected derivative in certified branch"
+ },
+ {
+  "id": "L2619",
+  "claim": "Hidden rank-four symplectic monad admits an exact clock-invariant integral symplectic pairing; unavoidable spinor modes and vector lower bound give Spin(11) beta coefficient at most 16 while light",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/matter/hidden.py",
+  "kill": "Wrong symplectic pairing or light cohomology count"
+ },
+ {
+  "id": "L2620",
+  "claim": "Neutral dressed two-axis reference retains proper clock law in a quantum electric-charge sector; charged reference detunes at nonzero momentum",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/history/history.py",
+  "kill": "Neutral sector mismatch or no charged detuning"
+ },
+ {
+  "id": "L2621",
+  "claim": "Phase transport is necessary for universal additive two-axis clock; quantum Wilson mismatch controls two-tick completion",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/history/history.py",
+  "kill": "Clock completion independent of residual phase"
+ },
+ {
+  "id": "L2622",
+  "claim": "Stationary split-step gauge-carrier velocity and two clock quadratures have exact deficit twice directional linear entropy; gauge-assisted alignment restores conditional coherence but can disturb dynamics",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/history/history.py",
+  "kill": "Identity failure for stationary eigenstates or inaccessible ensemble bound"
+ },
+ {
+  "id": "L2623",
+  "claim": "Real tetrahedral weight cycles give independent cut and cycle SO(3) holonomies; complex family gives S(U(3) times U(3)) with no direct band-address controls",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/bridge/tree_transport.py",
+  "kill": "Curvature rank not six or seventeen"
+ },
+ {
+  "id": "L2624",
+  "claim": "Heawood cut and cycle full connection groups verified by exact modular curvature ranks; same construction scales to cube and K7",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/bridge/rank_graph.py",
+  "kill": "Modular curvature rank or group dimension fails"
+ },
+ {
+  "id": "L2625",
+  "claim": "Flat dual toroidal edge Hodge split 13,6,2 intertwines cut and face under inverse weights; independent real and complex winding holonomy from common exchange controls",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/bridge/toroidal_flag.py",
+  "kill": "Dual projector mismatch or curvature rank below 94/114"
+ },
+ {
+  "id": "L2626",
+  "claim": "Conductance replicator under neutral current preserves budget, dissipates energy and converges at objective error bounded by initial relative entropy divided by time",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/gravity/gravity.py",
+  "kill": "Positive energy drift or violated convergence certificate"
+ },
+ {
+  "id": "L2627",
+  "claim": "Four hard-core color-triplet orbital clusters per cell cannot occupy six negative-band states required by three unconstrained Wilson color copies",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/photon/paritygauge.py",
+  "kill": "Native occupancy accommodates six fermions without added degrees"
+ },
+ {
+  "id": "L2628",
+  "claim": "Standard Model gauge center cannot realize universal odd fermion parity; anomaly-free integer 3(B-L) with SM-neutral right-handed neutrinos supplies an odd charge and retained Z2 after charge-six breaking",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/photon/paritygauge.py",
+  "kill": "SM center phase acts minus one on every fermion or anomaly sum nonzero"
  }
 ]
