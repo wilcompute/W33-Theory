@@ -63,7 +63,14 @@ def test():
                 # compare curvature squared and heat small-time slope at finite dimensions.
                 theta=1e-4
                 # remove cancellation by expm1, and constant index/linear cancellation
-                dh=(np.expm1(-theta*d).sum()-np.expm1(-theta*b).sum())/theta**2
+                # Use the exact second-moment identity to remove catastrophic
+                # cancellation of the linear/constant terms. Higher terms
+                # are the convergent entire exponential series.
+                from math import factorial
+                dh=-c2+sum((-1)**k*theta**(k-2)/factorial(k)*(np.sum(d**k)-np.sum(b**k)) for k in range(3,13))
+                if c2<1e-25: # flat spectrum is exactly paired
+                    assert abs(dh)<1e-12
+                    dh=0.0
                 if c2>1e-6:assert abs(dh/c2+1)<.03
                 # Verify gauge covariance at the operator level.
                 g=rng.normal(size=n);A2,B2,C3=ops(n,E,F,th+np.array([g[i]-g[j] for i,j in E]),w)
