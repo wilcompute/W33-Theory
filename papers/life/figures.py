@@ -554,3 +554,20 @@ for k, cl, lb in (("ring_best_after_20", "0.5", "fixed order"), ("mean_best_afte
 ax[1].set_yscale("log"); ax[1].set_xticks(range(1, 9)); ax[1].set_xlabel("blank bits"); ax[1].set_ylabel("best chance to be back at the start"); ax[1].legend(frameon=False, fontsize=9, loc="lower left")
 for z in ax: z.spines[["top", "right"]].set_visible(False)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_allroads.pdf")); f.savefig(os.path.join(H, "fig_allroads.png"), dpi=110)
+# pass 13203: the new model and the price of an arrow
+d33 = json.load(open(D8 + "/toe_pass13203_down.json")); law = json.load(open(D8 + "/toe_pass13203_law.json"))
+fig, (a33, b33) = plt.subplots(1, 2, figsize=(10, 3.9)); cols = [A, "#9ec3f0", "#c9c9c4", "#8a8a85"]
+lab = ["both numbers kept", "only lepton number kept", "only baryon number kept", "neither kept"]; n = np.zeros((4, 3))
+for x in d33["rows"]:
+    lep = x["QdL_span"] == 1 and x["eWW"] == 0; n[(0 if not x["udd"] else 1) if lep else (2 if not x["udd"] else 3), x["up"] - 1] += 1
+left = np.zeros(3)
+for k in range(4):
+    a33.barh(range(3), n[k], left=left, color=cols[k], edgecolor="white", linewidth=1.5, height=.6, label=lab[k])
+    for i in range(3):
+        if n[k, i] > 25: a33.text(left[i] + n[k, i] / 2, i, "%d" % n[k, i], ha="center", va="center", fontsize=8, color="white" if k in (0, 3) else "#222222")
+    left += n[k]
+a33.set_yticks(range(3)); a33.set_yticklabels(["top only", "top, charm", "all three"]); a33.set_ylabel("heavy up-type quarks"); a33.set_xlabel("number of computed models"); a33.legend(fontsize=7.5, frameon=False, loc="upper center", bbox_to_anchor=(.5, 1.2), ncol=2)
+M = [r["M"] for r in law["rows"]]; b33.semilogy(M, [r["total"] for r in law["rows"]], color=A, lw=2, label="formula"); s = [r for r in law["rows"] if "measured_at_best_tick" in r]; b33.errorbar([r["M"] for r in s], [r["measured_at_best_tick"] for r in s], [r["spread"] for r in s], fmt="o", color="#222222", ms=5, label="simulated worlds"); b33.axvline(law["crossover_bits"], color="#8a8a85", lw=1, ls=":"); b33.text(law["crossover_bits"] + .15, .1, "from here each bit\nonly halves it", fontsize=8, color="#555555")
+b33.set_xlabel("blank bits"); b33.set_ylabel("chance to be back at the start"); b33.legend(fontsize=8, frameon=False, loc="lower left")
+for x in (a33, b33): x.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig(os.path.join(H, "fig_newmodel.pdf")); fig.savefig(os.path.join(H, "fig_newmodel.png"), dpi=110)

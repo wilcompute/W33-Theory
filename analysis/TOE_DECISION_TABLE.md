@@ -333,6 +333,7 @@
 | New class with five missing terms, B-L breaking, light families (13200) | Higgs pair without a condition; two heavy quarks for proton decay; second family apart from charm within a factor of a few; charm, electron, neutrino masses open |
 | Charm against neutrinos (13201) | tied in all sampled patterns; the one class with charm and one neutrino coupling is excluded by V_tb = 0; class N stays best; charm open |
 | All ways to charm in recipe R (13202) | closed by two independent searches; loops need partners near 1e10 GeV, which fails for the forces, bottom and tau; recipe must be changed |
+| SU(5) on two cubics / Z3 (13203) | exact spectrum, heavy top and charm, sixteen members without cubic baryon or lepton violation, stable; now the leading candidate; sizes, dimension five decays and selection open |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

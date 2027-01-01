@@ -2049,5 +2049,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13202_onescale.py",
   "kill": "a version with light bottom and tau and meeting forces"
+ },
+ {
+  "id": "I226",
+  "claim": "On two cubics folded by three there are smooth stable SU(5) members with exactly three families and one Higgs pair and a heavy top and charm",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13203_stable.py",
+  "kill": "an extra light particle in one of these members"
+ },
+ {
+  "id": "I227",
+  "claim": "In sixteen of these members every cubic coupling that breaks baryon or lepton number vanishes while two down quarks and three leptons are heavy",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13203_down.py",
+  "kill": "a nonzero dangerous cubic coupling"
+ },
+ {
+  "id": "I228",
+  "claim": "The sizes of the masses and the proton decay through heavy partners and the reason for the special fields are not known",
+  "status": "open",
+  "evidence": "analysis/toe_pass13203_down.py",
+  "kill": "a calculation of these quantities"
  }
 ]
