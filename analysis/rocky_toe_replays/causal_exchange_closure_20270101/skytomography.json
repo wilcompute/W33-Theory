@@ -1,0 +1,1003 @@
+{
+  "points": 40,
+  "lines": 40,
+  "spreads": 36,
+  "kramers_classes": 36,
+  "mixed_contexts": 24,
+  "supplement_census": {
+    "(2, 1)": 12,
+    "(4, 9)": 24
+  },
+  "details": [
+    {
+      "spread": [
+        0,
+        5,
+        10,
+        15,
+        23,
+        25,
+        30,
+        32,
+        34,
+        39
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        22,
+        31
+      ]
+    },
+    {
+      "spread": [
+        0,
+        5,
+        10,
+        15,
+        24,
+        26,
+        28,
+        33,
+        35,
+        37
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        22,
+        31
+      ]
+    },
+    {
+      "spread": [
+        0,
+        5,
+        11,
+        14,
+        22,
+        26,
+        30,
+        31,
+        35,
+        39
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        16,
+        19
+      ]
+    },
+    {
+      "spread": [
+        0,
+        6,
+        9,
+        15,
+        24,
+        25,
+        29,
+        32,
+        36,
+        37
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        18,
+        20
+      ]
+    },
+    {
+      "spread": [
+        0,
+        6,
+        11,
+        13,
+        22,
+        27,
+        29,
+        33,
+        35,
+        37
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        26,
+        39
+      ]
+    },
+    {
+      "spread": [
+        0,
+        6,
+        11,
+        13,
+        23,
+        25,
+        30,
+        31,
+        36,
+        38
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        26,
+        39
+      ]
+    },
+    {
+      "spread": [
+        0,
+        7,
+        9,
+        14,
+        22,
+        27,
+        29,
+        32,
+        34,
+        39
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        30,
+        35
+      ]
+    },
+    {
+      "spread": [
+        0,
+        7,
+        9,
+        14,
+        24,
+        26,
+        28,
+        31,
+        36,
+        38
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        30,
+        35
+      ]
+    },
+    {
+      "spread": [
+        0,
+        7,
+        10,
+        13,
+        23,
+        27,
+        28,
+        33,
+        34,
+        38
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        17,
+        21
+      ]
+    },
+    {
+      "spread": [
+        1,
+        4,
+        10,
+        15,
+        16,
+        19,
+        26,
+        30,
+        35,
+        39
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        22,
+        31
+      ]
+    },
+    {
+      "spread": [
+        1,
+        4,
+        11,
+        14,
+        17,
+        20,
+        26,
+        30,
+        36,
+        38
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        22,
+        31
+      ]
+    },
+    {
+      "spread": [
+        1,
+        4,
+        11,
+        14,
+        18,
+        21,
+        27,
+        29,
+        35,
+        39
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        22,
+        31
+      ]
+    },
+    {
+      "spread": [
+        1,
+        6,
+        8,
+        15,
+        16,
+        21,
+        24,
+        29,
+        33,
+        35
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        18,
+        20,
+        25,
+        37
+      ]
+    },
+    {
+      "spread": [
+        1,
+        6,
+        8,
+        15,
+        17,
+        19,
+        23,
+        30,
+        32,
+        36
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        18,
+        20,
+        25,
+        37
+      ]
+    },
+    {
+      "spread": [
+        1,
+        6,
+        11,
+        12,
+        17,
+        21,
+        23,
+        27,
+        33,
+        38
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        28,
+        34
+      ]
+    },
+    {
+      "spread": [
+        1,
+        7,
+        8,
+        14,
+        18,
+        20,
+        24,
+        29,
+        32,
+        36
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        25,
+        37
+      ]
+    },
+    {
+      "spread": [
+        1,
+        7,
+        10,
+        12,
+        16,
+        20,
+        24,
+        26,
+        33,
+        38
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        17,
+        21,
+        28,
+        34
+      ]
+    },
+    {
+      "spread": [
+        1,
+        7,
+        10,
+        12,
+        18,
+        19,
+        23,
+        27,
+        32,
+        39
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        17,
+        21,
+        28,
+        34
+      ]
+    },
+    {
+      "spread": [
+        2,
+        4,
+        9,
+        15,
+        16,
+        21,
+        25,
+        29,
+        34,
+        39
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        18,
+        20,
+        24,
+        32
+      ]
+    },
+    {
+      "spread": [
+        2,
+        4,
+        9,
+        15,
+        17,
+        19,
+        26,
+        28,
+        36,
+        37
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        18,
+        20,
+        24,
+        32
+      ]
+    },
+    {
+      "spread": [
+        2,
+        4,
+        11,
+        13,
+        18,
+        20,
+        25,
+        29,
+        36,
+        37
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        24,
+        32
+      ]
+    },
+    {
+      "spread": [
+        2,
+        5,
+        8,
+        15,
+        17,
+        21,
+        23,
+        28,
+        33,
+        34
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        27,
+        38
+      ]
+    },
+    {
+      "spread": [
+        2,
+        5,
+        11,
+        12,
+        17,
+        20,
+        22,
+        26,
+        33,
+        37
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        30,
+        35
+      ]
+    },
+    {
+      "spread": [
+        2,
+        5,
+        11,
+        12,
+        18,
+        21,
+        23,
+        25,
+        31,
+        39
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        30,
+        35
+      ]
+    },
+    {
+      "spread": [
+        2,
+        7,
+        8,
+        13,
+        16,
+        20,
+        22,
+        29,
+        33,
+        34
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        17,
+        21,
+        27,
+        38
+      ]
+    },
+    {
+      "spread": [
+        2,
+        7,
+        8,
+        13,
+        18,
+        19,
+        23,
+        28,
+        31,
+        36
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        17,
+        21,
+        27,
+        38
+      ]
+    },
+    {
+      "spread": [
+        2,
+        7,
+        9,
+        12,
+        16,
+        19,
+        22,
+        26,
+        31,
+        39
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        30,
+        35
+      ]
+    },
+    {
+      "spread": [
+        3,
+        4,
+        9,
+        14,
+        17,
+        21,
+        27,
+        28,
+        34,
+        38
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        23,
+        33
+      ]
+    },
+    {
+      "spread": [
+        3,
+        4,
+        10,
+        13,
+        16,
+        20,
+        25,
+        30,
+        34,
+        38
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        17,
+        21,
+        23,
+        33
+      ]
+    },
+    {
+      "spread": [
+        3,
+        4,
+        10,
+        13,
+        18,
+        19,
+        27,
+        28,
+        35,
+        37
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        17,
+        21,
+        23,
+        33
+      ]
+    },
+    {
+      "spread": [
+        3,
+        5,
+        8,
+        14,
+        17,
+        20,
+        22,
+        30,
+        32,
+        34
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        26,
+        39
+      ]
+    },
+    {
+      "spread": [
+        3,
+        5,
+        8,
+        14,
+        18,
+        21,
+        24,
+        28,
+        31,
+        35
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        16,
+        19,
+        26,
+        39
+      ]
+    },
+    {
+      "spread": [
+        3,
+        5,
+        10,
+        12,
+        18,
+        20,
+        24,
+        25,
+        32,
+        37
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        29,
+        36
+      ]
+    },
+    {
+      "spread": [
+        3,
+        6,
+        8,
+        13,
+        16,
+        19,
+        22,
+        30,
+        31,
+        35
+      ],
+      "kramers_local_swap": true,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "1": 16,
+        "4": 2
+      },
+      "extra_contexts": 2,
+      "minimal_cover_count": 1,
+      "example": [
+        26,
+        39
+      ]
+    },
+    {
+      "spread": [
+        3,
+        6,
+        9,
+        12,
+        16,
+        21,
+        24,
+        25,
+        31,
+        38
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        18,
+        20,
+        29,
+        36
+      ]
+    },
+    {
+      "spread": [
+        3,
+        6,
+        9,
+        12,
+        17,
+        19,
+        22,
+        27,
+        32,
+        37
+      ],
+      "kramers_local_swap": false,
+      "missing_count": 8,
+      "candidate_intersections": {
+        "0": 6,
+        "2": 12
+      },
+      "extra_contexts": 4,
+      "minimal_cover_count": 9,
+      "example": [
+        18,
+        20,
+        29,
+        36
+      ]
+    }
+  ],
+  "blind_unital_channels_tested": 864,
+  "perfect_distinction_pairs": 432,
+  "blind_subspace_rank_histogram": {
+    "16": 36
+  },
+  "max_residual": 2.1962142958723316e-16
+}

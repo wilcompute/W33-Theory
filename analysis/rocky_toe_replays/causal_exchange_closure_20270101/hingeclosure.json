@@ -1,0 +1,834 @@
+{
+  "unfold": {
+    "pair_coxeter_order": 3,
+    "explicit_six_ring": [
+      [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          2,
+          2,
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          -1,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          2,
+          2,
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ]
+      ]
+    ],
+    "normal_pair_cosines": {
+      "1/2": 6,
+      "-1/2": 6,
+      "-1": 3
+    },
+    "balls": [
+      {
+        "radius": 0,
+        "cells": 1,
+        "new": 1,
+        "rays": 4,
+        "boundary_faces": 4,
+        "internal_faces": 0,
+        "full_flat_hinges": 0,
+        "hinge_valences": {
+          "1": 6
+        }
+      },
+      {
+        "radius": 1,
+        "cells": 5,
+        "new": 4,
+        "rays": 8,
+        "boundary_faces": 12,
+        "internal_faces": 4,
+        "full_flat_hinges": 0,
+        "hinge_valences": {
+          "1": 12,
+          "3": 6
+        }
+      },
+      {
+        "radius": 2,
+        "cells": 17,
+        "new": 12,
+        "rays": 20,
+        "boundary_faces": 36,
+        "internal_faces": 16,
+        "full_flat_hinges": 0,
+        "hinge_valences": {
+          "1": 36,
+          "3": 12,
+          "5": 6
+        }
+      },
+      {
+        "radius": 3,
+        "cells": 47,
+        "new": 30,
+        "rays": 44,
+        "boundary_faces": 84,
+        "internal_faces": 52,
+        "full_flat_hinges": 6,
+        "hinge_valences": {
+          "1": 78,
+          "3": 36,
+          "5": 12,
+          "6": 6
+        }
+      },
+      {
+        "radius": 4,
+        "cells": 119,
+        "new": 72,
+        "rays": 104,
+        "boundary_faces": 204,
+        "internal_faces": 136,
+        "full_flat_hinges": 18,
+        "hinge_valences": {
+          "1": 192,
+          "3": 78,
+          "5": 36,
+          "6": 18
+        }
+      },
+      {
+        "radius": 5,
+        "cells": 287,
+        "new": 168,
+        "rays": 236,
+        "boundary_faces": 468,
+        "internal_faces": 340,
+        "full_flat_hinges": 54,
+        "hinge_valences": {
+          "1": 432,
+          "3": 192,
+          "5": 78,
+          "6": 54
+        }
+      },
+      {
+        "radius": 6,
+        "cells": 677,
+        "new": 390,
+        "rays": 548,
+        "boundary_faces": 1092,
+        "internal_faces": 808,
+        "full_flat_hinges": 132,
+        "hinge_valences": {
+          "1": 1014,
+          "3": 432,
+          "5": 192,
+          "6": 132
+        }
+      }
+    ]
+  },
+  "cone": {
+    "hinges": [
+      {
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "hinge_vertices": [
+          0,
+          1
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            1,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          0,
+          1,
+          3
+        ],
+        "hinge_vertices": [
+          0,
+          2
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            1,
+            2,
+            0,
+            2
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          0,
+          1,
+          4
+        ],
+        "hinge_vertices": [
+          1,
+          2
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          0,
+          2,
+          3
+        ],
+        "hinge_vertices": [
+          0,
+          3
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            1,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            2,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          0,
+          2,
+          4
+        ],
+        "hinge_vertices": [
+          1,
+          3
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          0,
+          3,
+          4
+        ],
+        "hinge_vertices": [
+          2,
+          3
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          1,
+          2,
+          3
+        ],
+        "hinge_vertices": [
+          0,
+          4
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            1,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            2,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          1,
+          2,
+          4
+        ],
+        "hinge_vertices": [
+          1,
+          4
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            2,
+            0,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          1,
+          3,
+          4
+        ],
+        "hinge_vertices": [
+          2,
+          4
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "cells": [
+          2,
+          3,
+          4
+        ],
+        "hinge_vertices": [
+          3,
+          4
+        ],
+        "charpoly": "lambda**4 - 2*lambda**2 + 1",
+        "matrix": [
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "bianchi": [
+      {
+        "radial_vertex": 0,
+        "ordered_bianchi": true,
+        "max_commutator_entry": 4,
+        "untransported_scalar_deficits": 4
+      },
+      {
+        "radial_vertex": 1,
+        "ordered_bianchi": true,
+        "max_commutator_entry": 4,
+        "untransported_scalar_deficits": 4
+      },
+      {
+        "radial_vertex": 2,
+        "ordered_bianchi": true,
+        "max_commutator_entry": 4,
+        "untransported_scalar_deficits": 4
+      },
+      {
+        "radial_vertex": 3,
+        "ordered_bianchi": true,
+        "max_commutator_entry": 4,
+        "untransported_scalar_deficits": 4
+      },
+      {
+        "radial_vertex": 4,
+        "ordered_bianchi": true,
+        "max_commutator_entry": 4,
+        "untransported_scalar_deficits": 4
+      }
+    ]
+  },
+  "closed": {
+    "4_simplex": {
+      "f": [
+        5,
+        10,
+        10,
+        5
+      ],
+      "edge_valences": {
+        "3": 10
+      },
+      "deficit_in_pi_over3": 30
+    },
+    "16_cell": {
+      "f": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "edge_valences": {
+        "4": 24
+      },
+      "deficit_in_pi_over3": 48
+    },
+    "torus_3": {
+      "f": [
+        27,
+        189,
+        324,
+        162
+      ],
+      "edge_valences": {
+        "6": 108,
+        "4": 81
+      },
+      "deficit_in_pi_over3": 162
+    },
+    "torus_4": {
+      "f": [
+        64,
+        448,
+        768,
+        384
+      ],
+      "edge_valences": {
+        "6": 256,
+        "4": 192
+      },
+      "deficit_in_pi_over3": 384
+    },
+    "torus_6": {
+      "f": [
+        216,
+        1512,
+        2592,
+        1296
+      ],
+      "edge_valences": {
+        "6": 864,
+        "4": 648
+      },
+      "deficit_in_pi_over3": 1296
+    }
+  },
+  "dimensions": {
+    "cosine": "1/(d - 2)",
+    "checks": [
+      {
+        "spacetime_dimension": 4,
+        "dihedral_cos": "1/2",
+        "necessary_integer": true,
+        "flat_valence": 6
+      },
+      {
+        "spacetime_dimension": 5,
+        "dihedral_cos": "1/3",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 6,
+        "dihedral_cos": "1/4",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 7,
+        "dihedral_cos": "1/5",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 8,
+        "dihedral_cos": "1/6",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 9,
+        "dihedral_cos": "1/7",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 10,
+        "dihedral_cos": "1/8",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 11,
+        "dihedral_cos": "1/9",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 12,
+        "dihedral_cos": "1/10",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 13,
+        "dihedral_cos": "1/11",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 14,
+        "dihedral_cos": "1/12",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 15,
+        "dihedral_cos": "1/13",
+        "necessary_integer": false,
+        "flat_valence": null
+      },
+      {
+        "spacetime_dimension": 16,
+        "dihedral_cos": "1/14",
+        "necessary_integer": false,
+        "flat_valence": null
+      }
+    ],
+    "only_finite_flat_dimension": 4
+  }
+}

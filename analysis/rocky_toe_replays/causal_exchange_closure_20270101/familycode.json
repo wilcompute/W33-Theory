@@ -1,0 +1,23 @@
+{
+  "code_dimension": 2,
+  "particle_count": 2,
+  "physical_sites": 3,
+  "local_levels": 3,
+  "KL_checks": 27,
+  "KL_residual": 1.1102230246251565e-16,
+  "entanglement_fidelity": {
+    "0": 1.0000000000000002,
+    "1": 1.0000000000000002,
+    "2": 1.0000000000000002
+  },
+  "parent_spectrum": {
+    "0": 2,
+    "1": 4,
+    "2": 6,
+    "3": 12,
+    "6": 3
+  },
+  "reduced_density_checks": 12,
+  "permutation_checks": 6,
+  "direct_sum_half_loss_flag_fidelity": 0.625
+}

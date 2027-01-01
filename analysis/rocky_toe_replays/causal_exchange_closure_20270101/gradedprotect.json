@@ -1,0 +1,260 @@
+{
+  "evaluations": 960,
+  "tests_3family": 12,
+  "weighted_curvature_controls": [
+    {
+      "geom": "K5",
+      "chi": 5,
+      "eps": 0,
+      "curvature_sq": 6.871609534825957e-32,
+      "exact_pair_residual": 4.263256414560601e-14,
+      "broken_action_t03_m02": 1.4210854715202004e-14,
+      "heat_quadratic_coefficient": 8.673617379884035e-11
+    },
+    {
+      "geom": "K5",
+      "chi": 5,
+      "eps": 0.001,
+      "curvature_sq": 1.8040865351747233e-05,
+      "exact_pair_residual": 3.055333763768431e-13,
+      "broken_action_t03_m02": 7.718378274290671e-06,
+      "heat_quadratic_coefficient": -1.8032970949821703e-05
+    },
+    {
+      "geom": "K5",
+      "chi": 5,
+      "eps": 0.01,
+      "curvature_sq": 0.0018039918872028457,
+      "exact_pair_residual": 2.0605739337042905e-13,
+      "broken_action_t03_m02": 0.000771673558528363,
+      "heat_quadratic_coefficient": -0.0018031866798329244
+    },
+    {
+      "geom": "K5",
+      "chi": 5,
+      "eps": 0.1,
+      "curvature_sq": 0.1794553690700131,
+      "exact_pair_residual": 9.947598300641403e-14,
+      "broken_action_t03_m02": 0.0755700348103332,
+      "heat_quadratic_coefficient": -0.17937528771355682
+    },
+    {
+      "geom": "K5",
+      "chi": 5,
+      "eps": 0.5,
+      "curvature_sq": 3.9530858319499234,
+      "exact_pair_residual": 1.4566126083082054e-13,
+      "broken_action_t03_m02": 1.3028603000923091,
+      "heat_quadratic_coefficient": -3.9513354869319395
+    },
+    {
+      "geom": "torus3",
+      "chi": 0,
+      "eps": 0,
+      "curvature_sq": 6.103040124530748e-31,
+      "exact_pair_residual": 8.704148513061227e-14,
+      "broken_action_t03_m02": 0.0,
+      "heat_quadratic_coefficient": 0.0
+    },
+    {
+      "geom": "torus3",
+      "chi": 0,
+      "eps": 0.001,
+      "curvature_sq": 3.2870447061533045e-05,
+      "exact_pair_residual": 2.2737367544323206e-13,
+      "broken_action_t03_m02": 8.867492368835883e-06,
+      "heat_quadratic_coefficient": -3.285167277100598e-05
+    },
+    {
+      "geom": "torus3",
+      "chi": 0,
+      "eps": 0.01,
+      "curvature_sq": 0.0032869265796554065,
+      "exact_pair_residual": 1.8474111129762605e-13,
+      "broken_action_t03_m02": 0.0008862996647707178,
+      "heat_quadratic_coefficient": -0.0032850141010176692
+    },
+    {
+      "geom": "torus3",
+      "chi": 0,
+      "eps": 0.1,
+      "curvature_sq": 0.3275135448350827,
+      "exact_pair_residual": 7.958078640513122e-13,
+      "broken_action_t03_m02": 0.08442359284401846,
+      "heat_quadratic_coefficient": -0.3273229187694682
+    },
+    {
+      "geom": "torus3",
+      "chi": 0,
+      "eps": 0.5,
+      "curvature_sq": 7.504905220197071,
+      "exact_pair_residual": 2.8066438062523957e-13,
+      "broken_action_t03_m02": 1.1289683465290636,
+      "heat_quadratic_coefficient": -7.500520029894708
+    },
+    {
+      "geom": "torus4",
+      "chi": 0,
+      "eps": 0,
+      "curvature_sq": 5.8870191519632105e-31,
+      "exact_pair_residual": 1.4210854715202004e-14,
+      "broken_action_t03_m02": 1.4210854715202004e-14,
+      "heat_quadratic_coefficient": 3.469446951953614e-10
+    },
+    {
+      "geom": "torus4",
+      "chi": 0,
+      "eps": 0.001,
+      "curvature_sq": 0.0002017131023351985,
+      "exact_pair_residual": 3.979039320256561e-13,
+      "broken_action_t03_m02": 3.091056379389556e-05,
+      "heat_quadratic_coefficient": -0.00020159776625838788
+    },
+    {
+      "geom": "torus4",
+      "chi": 0,
+      "eps": 0.01,
+      "curvature_sq": 0.02016924878453131,
+      "exact_pair_residual": 8.668621376273222e-13,
+      "broken_action_t03_m02": 0.0030887467349458575,
+      "heat_quadratic_coefficient": -0.02015781014330642
+    },
+    {
+      "geom": "torus4",
+      "chi": 0,
+      "eps": 0.1,
+      "curvature_sq": 1.9964219899975777,
+      "exact_pair_residual": 1.7337242752546445e-12,
+      "broken_action_t03_m02": 0.28842215823735273,
+      "heat_quadratic_coefficient": -1.9952885368240691
+    },
+    {
+      "geom": "torus4",
+      "chi": 0,
+      "eps": 0.5,
+      "curvature_sq": 39.03952859105911,
+      "exact_pair_residual": 1.9895196601282805e-13,
+      "broken_action_t03_m02": 3.6258988323377963,
+      "heat_quadratic_coefficient": -39.01683829077296
+    },
+    {
+      "geom": "torus6",
+      "chi": 0,
+      "eps": 0,
+      "curvature_sq": 2.0490382269359814e-30,
+      "exact_pair_residual": 1.1368683772161603e-13,
+      "broken_action_t03_m02": -8.526512829121202e-14,
+      "heat_quadratic_coefficient": 1.3877787807814457e-09
+    },
+    {
+      "geom": "torus6",
+      "chi": 0,
+      "eps": 0.001,
+      "curvature_sq": 0.00029775110901593323,
+      "exact_pair_residual": 1.1368683772161603e-13,
+      "broken_action_t03_m02": 3.206870130156858e-05,
+      "heat_quadratic_coefficient": -0.0002975730772902807
+    },
+    {
+      "geom": "torus6",
+      "chi": 0,
+      "eps": 0.01,
+      "curvature_sq": 0.02977305622459411,
+      "exact_pair_residual": 2.0463630789890885e-12,
+      "broken_action_t03_m02": 0.003205897451891815,
+      "heat_quadratic_coefficient": -0.029755135855236148
+    },
+    {
+      "geom": "torus6",
+      "chi": 0,
+      "eps": 0.1,
+      "curvature_sq": 2.956836303028157,
+      "exact_pair_residual": 2.2737367544323206e-13,
+      "broken_action_t03_m02": 0.31155355758420455,
+      "heat_quadratic_coefficient": -2.9550555176449667
+    },
+    {
+      "geom": "torus6",
+      "chi": 0,
+      "eps": 0.5,
+      "curvature_sq": 62.622430862910136,
+      "exact_pair_residual": 1.3073986337985843e-12,
+      "broken_action_t03_m02": 5.501441336074237,
+      "heat_quadratic_coefficient": -62.584204035820434
+    }
+  ],
+  "mass_split": [
+    {
+      "geom": "K5",
+      "delta": 0.001,
+      "action": 0.05218203898054696,
+      "linear_ratio": 0.9958076783617583
+    },
+    {
+      "geom": "K5",
+      "delta": 0.01,
+      "action": 0.5031970850383303,
+      "linear_ratio": 0.9602681895914902
+    },
+    {
+      "geom": "K5",
+      "delta": 0.1,
+      "action": 3.847366702651989,
+      "linear_ratio": 0.7342061327658095
+    },
+    {
+      "geom": "torus3",
+      "delta": 0.001,
+      "action": 0.008910665432985354,
+      "linear_ratio": 0.999836394582893
+    },
+    {
+      "geom": "torus3",
+      "delta": 0.01,
+      "action": 0.08897575381043765,
+      "linear_ratio": 0.9983676030053603
+    },
+    {
+      "geom": "torus3",
+      "delta": 0.1,
+      "action": 0.8769792317083684,
+      "linear_ratio": 0.9840294866301618
+    },
+    {
+      "geom": "torus4",
+      "delta": 0.001,
+      "action": 0.013709055758837962,
+      "linear_ratio": 0.9998518738991478
+    },
+    {
+      "geom": "torus4",
+      "delta": 0.01,
+      "action": 0.1369081690489935,
+      "linear_ratio": 0.9985216471782783
+    },
+    {
+      "geom": "torus4",
+      "delta": 0.1,
+      "action": 1.3512257561359178,
+      "linear_ratio": 0.9854986573107416
+    },
+    {
+      "geom": "torus6",
+      "delta": 0.001,
+      "action": 0.019378718675000073,
+      "linear_ratio": 0.9998950804003499
+    },
+    {
+      "geom": "torus6",
+      "delta": 0.01,
+      "action": 0.19360439090576165,
+      "linear_ratio": 0.9989518979926912
+    },
+    {
+      "geom": "torus6",
+      "delta": 0.1,
+      "action": 1.917971338282058,
+      "linear_ratio": 0.9896268879588852
+    }
+  ]
+}

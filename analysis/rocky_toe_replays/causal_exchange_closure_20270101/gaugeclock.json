@@ -1,0 +1,365 @@
+{
+  "status": "PASS",
+  "centralizer_ranks": {
+    "97": 15,
+    "193": 15
+  },
+  "nonabelian_exact_charpoly_gcd_degree": {
+    "97": 0,
+    "193": 0
+  },
+  "flat_echo": [
+    {
+      "g": 0.001,
+      "ordinary_amplitude": 0.0011967173584512653,
+      "echo_amplitude": 1.9901072778864961e-10,
+      "ordinary_over_g": 1.1967173584512654,
+      "echo_over_g3": 0.1990107277886496
+    },
+    {
+      "g": 0.002,
+      "ordinary_amplitude": 0.002393432467464312,
+      "echo_amplitude": 1.592084965475551e-09,
+      "ordinary_over_g": 1.196716233732156,
+      "echo_over_g3": 0.19901062068444386
+    },
+    {
+      "g": 0.004,
+      "ordinary_amplitude": 0.004786846939475375,
+      "echo_amplitude": 1.273665232603524e-08,
+      "ordinary_over_g": 1.1967117348688436,
+      "echo_over_g3": 0.1990101925943006
+    },
+    {
+      "g": 0.008,
+      "ordinary_amplitude": 0.009573549917004653,
+      "echo_amplitude": 1.018923420727371e-07,
+      "ordinary_over_g": 1.1966937396255817,
+      "echo_over_g3": 0.19900848061081464
+    },
+    {
+      "g": 0.016,
+      "ordinary_amplitude": 0.01914594819219562,
+      "echo_amplitude": 8.151106881917366e-07,
+      "ordinary_over_g": 1.1966217620122261,
+      "echo_over_g3": 0.19900163285931066
+    },
+    {
+      "g": 0.032,
+      "ordinary_amplitude": 0.03828268496989423,
+      "echo_amplitude": 6.519988017233694e-06,
+      "ordinary_over_g": 1.1963339053091948,
+      "echo_over_g3": 0.19897424368999309
+    }
+  ],
+  "exact_three_kick_average": [
+    {
+      "g": 0.14,
+      "scalar_residual": 7.28021923224409e-16,
+      "leakage_amplitude": 2.8081963637021684e-16
+    },
+    {
+      "g": 0.37,
+      "scalar_residual": 1.5373682798054654e-15,
+      "leakage_amplitude": 1.734279766639915e-16
+    },
+    {
+      "g": 1.0,
+      "scalar_residual": 2.7550816860519715e-15,
+      "leakage_amplitude": 6.654651668896714e-16
+    }
+  ],
+  "flat_shift_residual": 2.172217384091364e-16,
+  "static_nonabelian": [
+    {
+      "scale": 0.01,
+      "min_distance": 1.5817867614353076e-06,
+      "median_distance": 0.0007228800004382922,
+      "max_distance": 0.005111154004103224,
+      "min_schmidt_singular": 0.0003847999060894779,
+      "max_commutator": 0.0022468976883808205,
+      "shared_within_1e_9": 0
+    },
+    {
+      "scale": 0.03,
+      "min_distance": 1.5047890317821537e-05,
+      "median_distance": 0.0015026820885652363,
+      "max_distance": 0.007522022056018096,
+      "min_schmidt_singular": 0.0005920859238046631,
+      "max_commutator": 0.012616447037146828,
+      "shared_within_1e_9": 0
+    },
+    {
+      "scale": 0.1,
+      "min_distance": 0.00033048299356385803,
+      "median_distance": 0.006964469151882726,
+      "max_distance": 0.021158530161915937,
+      "min_schmidt_singular": 0.002753341700725597,
+      "max_commutator": 0.12352254878654749,
+      "shared_within_1e_9": 0
+    },
+    {
+      "scale": 0.3,
+      "min_distance": 0.0005885924850774935,
+      "median_distance": 0.02551473522558619,
+      "max_distance": 0.0830903121439467,
+      "min_schmidt_singular": 0.008027660393418444,
+      "max_commutator": 1.2913354089359008,
+      "shared_within_1e_9": 0
+    },
+    {
+      "scale": 1.0,
+      "min_distance": 0.00016771687885555622,
+      "median_distance": 0.055595422207292064,
+      "max_distance": 0.2828781669048846,
+      "min_schmidt_singular": 0.0126786861718851,
+      "max_commutator": 2.6746648902792374,
+      "shared_within_1e_9": 0
+    }
+  ],
+  "gauge_physical_env_dimension": 54,
+  "gauge_spinor_dimension": 216,
+  "gauge_spinone_dimension": 432,
+  "gauge_shift_checks": 216,
+  "gauge_loop_checks": 324,
+  "gauge_rows": [
+    {
+      "g": 0,
+      "k": 0,
+      "max_unitarity": 7.147430863305673e-15,
+      "nearest_max": 0.19880660591940733,
+      "nearest_median": 7.021666937153402e-16,
+      "shared_within_1e_9": 168,
+      "states": 216,
+      "track": [
+        {
+          "t": 1,
+          "electric_spinor": 1.1700000000000006,
+          "electric_spinone": 1.1700000000000004,
+          "flux_position_TV": 8.326672684688674e-17
+        },
+        {
+          "t": 2,
+          "electric_spinor": 2.4533333333333345,
+          "electric_spinone": 2.2016666666666675,
+          "flux_position_TV": 0.1666666666666668
+        },
+        {
+          "t": 3,
+          "electric_spinor": 3.3088888888888928,
+          "electric_spinone": 2.5850000000000013,
+          "flux_position_TV": 0.3611111111111114
+        },
+        {
+          "t": 4,
+          "electric_spinor": 3.5940740740740784,
+          "electric_spinone": 2.9309837962962986,
+          "flux_position_TV": 0.27372685185185214
+        },
+        {
+          "t": 5,
+          "electric_spinor": 3.278148148148153,
+          "electric_spinone": 2.6854706790123473,
+          "flux_position_TV": 0.21981095679012372
+        },
+        {
+          "t": 6,
+          "electric_spinor": 2.9748148148148204,
+          "electric_spinone": 2.350614149305558,
+          "flux_position_TV": 0.2527649176954737
+        },
+        {
+          "t": 7,
+          "electric_spinor": 2.9314814814814887,
+          "electric_spinone": 2.3142016300154338,
+          "flux_position_TV": 0.3697387527863516
+        },
+        {
+          "t": 8,
+          "electric_spinor": 2.9007407407407477,
+          "electric_spinone": 2.0249651421440995,
+          "flux_position_TV": 0.41308702591842483
+        }
+      ]
+    },
+    {
+      "g": 0.03,
+      "k": 0.07,
+      "max_unitarity": 1.3866867294270419e-14,
+      "nearest_max": 0.11033303552750494,
+      "nearest_median": 0.0010204035342197917,
+      "shared_within_1e_9": 0,
+      "states": 216,
+      "track": [
+        {
+          "t": 1,
+          "electric_spinor": 1.2642448590397886,
+          "electric_spinone": 1.2642448590397883,
+          "flux_position_TV": 1.2721079615043984e-16
+        },
+        {
+          "t": 2,
+          "electric_spinor": 2.605979884602614,
+          "electric_spinone": 2.355589462586223,
+          "flux_position_TV": 0.17238808524514893
+        },
+        {
+          "t": 3,
+          "electric_spinor": 3.408204555890948,
+          "electric_spinone": 2.6771490571454524,
+          "flux_position_TV": 0.3322907081261735
+        },
+        {
+          "t": 4,
+          "electric_spinor": 3.396359960809834,
+          "electric_spinone": 2.834995779709243,
+          "flux_position_TV": 0.18405948737378114
+        },
+        {
+          "t": 5,
+          "electric_spinor": 2.768371100728015,
+          "electric_spinone": 2.9345737325600605,
+          "flux_position_TV": 0.342763886754438
+        },
+        {
+          "t": 6,
+          "electric_spinor": 2.0312128649160437,
+          "electric_spinone": 3.109221837932524,
+          "flux_position_TV": 0.438437758523884
+        },
+        {
+          "t": 7,
+          "electric_spinor": 2.318244798284781,
+          "electric_spinone": 3.1936580090232436,
+          "flux_position_TV": 0.3685341413881862
+        },
+        {
+          "t": 8,
+          "electric_spinor": 2.945054306325773,
+          "electric_spinone": 3.2384032023533775,
+          "flux_position_TV": 0.21063180380962995
+        }
+      ]
+    },
+    {
+      "g": 0.14,
+      "k": 0.23,
+      "max_unitarity": 1.2663280154467685e-14,
+      "nearest_max": 0.14999355873632447,
+      "nearest_median": 0.0028767477697781525,
+      "shared_within_1e_9": 0,
+      "states": 216,
+      "track": [
+        {
+          "t": 1,
+          "electric_spinor": 2.0216938661887722,
+          "electric_spinone": 2.0216938661887727,
+          "flux_position_TV": 9.71445146547012e-17
+        },
+        {
+          "t": 2,
+          "electric_spinor": 3.283377570452324,
+          "electric_spinone": 3.1128853840402178,
+          "flux_position_TV": 0.09216839328697371
+        },
+        {
+          "t": 3,
+          "electric_spinor": 3.3466127842685283,
+          "electric_spinone": 3.151395019014406,
+          "flux_position_TV": 0.15645404678951286
+        },
+        {
+          "t": 4,
+          "electric_spinor": 3.08685825684048,
+          "electric_spinone": 3.3794900227681897,
+          "flux_position_TV": 0.229472946992754
+        },
+        {
+          "t": 5,
+          "electric_spinor": 2.964897578487225,
+          "electric_spinone": 3.4049339529158282,
+          "flux_position_TV": 0.28173827863623196
+        },
+        {
+          "t": 6,
+          "electric_spinor": 1.809176540743794,
+          "electric_spinone": 3.188982323095923,
+          "flux_position_TV": 0.45741021596720066
+        },
+        {
+          "t": 7,
+          "electric_spinor": 2.52927610675395,
+          "electric_spinone": 3.1803369694245665,
+          "flux_position_TV": 0.38945569908043864
+        },
+        {
+          "t": 8,
+          "electric_spinor": 2.89339287192717,
+          "electric_spinone": 2.4925381746629487,
+          "flux_position_TV": 0.24616295124816678
+        }
+      ]
+    },
+    {
+      "g": 0.37,
+      "k": 0.4,
+      "max_unitarity": 1.3850393749310213e-14,
+      "nearest_max": 0.026172661512074587,
+      "nearest_median": 0.0039384055835315155,
+      "shared_within_1e_9": 0,
+      "states": 216,
+      "track": [
+        {
+          "t": 1,
+          "electric_spinor": 2.9330666302646673,
+          "electric_spinone": 2.9330666302646677,
+          "flux_position_TV": 7.632783294297951e-17
+        },
+        {
+          "t": 2,
+          "electric_spinor": 3.4054881791846783,
+          "electric_spinone": 3.2180941760503474,
+          "flux_position_TV": 0.10819428472689493
+        },
+        {
+          "t": 3,
+          "electric_spinor": 3.597570098827345,
+          "electric_spinone": 3.1988498934252725,
+          "flux_position_TV": 0.2552324431220674
+        },
+        {
+          "t": 4,
+          "electric_spinor": 3.0445012401454004,
+          "electric_spinone": 2.91802205167411,
+          "flux_position_TV": 0.1629143834810057
+        },
+        {
+          "t": 5,
+          "electric_spinor": 2.511920448110893,
+          "electric_spinone": 2.737665471033875,
+          "flux_position_TV": 0.1840919099575435
+        },
+        {
+          "t": 6,
+          "electric_spinor": 2.5217841036426596,
+          "electric_spinone": 3.325481501649974,
+          "flux_position_TV": 0.2218023716184391
+        },
+        {
+          "t": 7,
+          "electric_spinor": 3.1993564657770945,
+          "electric_spinone": 3.0013739739135765,
+          "flux_position_TV": 0.17367968200578818
+        },
+        {
+          "t": 8,
+          "electric_spinor": 2.536776887057928,
+          "electric_spinone": 3.0858700708646625,
+          "flux_position_TV": 0.26929914748644057
+        }
+      ]
+    }
+  ],
+  "spectator_unflip_repair_max_distance": 8.37100982370484e-15,
+  "gauge_shift_max_commutator": 10.392304845413264
+}
