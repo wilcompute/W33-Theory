@@ -15405,5 +15405,243 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13179_next.py",
   "kill": "a seen deviation from Newton's law at laboratory distance with this origin"
+ },
+ {
+  "id": "L2202",
+  "claim": "Conserving missing-to-shared null ray intervals across a timelike facet forces congruent reflection if the new ray is across the facet",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/coxeter.py",
+  "kill": "a second non-reflected opposite-side null solution"
+ },
+ {
+  "id": "L2203",
+  "claim": "Strict acute ideal simplices with locally congruent reflections and complete exact flat nonoverlapping hinges exist only in d=4 for d>=4, without Coxeter chamber assumption",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/coxeter.py",
+  "kill": "a consistent higher-dimensional reflected ideal simplex under conditions"
+ },
+ {
+  "id": "L2204",
+  "claim": "In d4 exact cusp valences leave four patterns; all twelve odd-five loops of the three irregular patterns fail ray closure, leaving only regular valence six",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/coxeter.py",
+  "kill": "a closed odd-five candidate under projective permutation"
+ },
+ {
+  "id": "L2205",
+  "claim": "Actual flat geometric 2-to-3 move on reflected null tetrahedra exits strict signed-star sector, 1-to-4 needs timelike interior ray",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/coxeter.py",
+  "kill": "a strict acute flat three-cell hinge or future-null interior ray"
+ },
+ {
+  "id": "L2206",
+  "claim": "Identical closed Weyl loops with relative orientation reversal realize alias-free integer lapse constraint and positive repair parent",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/constraintclock.py",
+  "kill": "a failed modular phase or extra zero of repair under bound"
+ },
+ {
+  "id": "L2207",
+  "claim": "Finite single homogeneous lapse group averaging yields exact conditional evolution in selected frequency branch; not local gravitational algebra",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/constraintclock.py",
+  "kill": "a violation of phase-matched conditional histories"
+ },
+ {
+  "id": "L2208",
+  "claim": "Integer rotor constraint retains asymptotically vanishing massless modes by Pythagorean count; rational refinement does not repair irrational energies",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/constraintclock.py",
+  "kill": "a positive asymptotic fraction or rational nonsquare root"
+ },
+ {
+  "id": "L2209",
+  "claim": "Simple bounded phase repair gap falls as inverse fourth power of momentum cutoff for quadratic phase range",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/constraintclock.py",
+  "kill": "an alias-free fixed-strength phase repair within specified parent with uniform gap"
+ },
+ {
+  "id": "L2210",
+  "claim": "Compact forest-volume Berry momentum has local bound collapsing at both scale extremes; cannot be unrestricted canonical pair",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/constraintclock.py",
+  "kill": "a global canonical pair in the finite chart"
+ },
+ {
+  "id": "L2211",
+  "claim": "Two-cell supplied nearest shear potential fails first-class closure even after natural shift, with exact nested shell witness",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/constraintclock.py",
+  "kill": "a failure of explicit shell bracket calculation"
+ },
+ {
+  "id": "L2212",
+  "claim": "Independent tick-tagged null direction records have singlet probability equal squared Minkowski endpoint interval divided by four squared coordinate counts",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/clockunwrap.py",
+  "kill": "a failed Bloch determinant or Lorentz contraction"
+ },
+ {
+  "id": "L2213",
+  "claim": "Positive two-projector history and singlet comparison Hamiltonian has active spectral gap equal endpoint interval per coordinate count",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/clockunwrap.py",
+  "kill": "a different active two-projector spectrum"
+ },
+ {
+  "id": "L2214",
+  "claim": "Two same-count geometrical intervals with irrational ratio discriminate integer energy aliases under supplied coherent energy coupling; bounded noisy trials succeed",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/clockunwrap.py",
+  "kill": "an exact nonzero common alias or a failed certified noisy trial"
+ },
+ {
+  "id": "L2215",
+  "claim": "Explicit trinification cubic neutral singlet pair projection to 27 channel vanishes, leaving symmetric 351 channel",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/e6mixed.py",
+  "kill": "a nonzero cubic neutral pair derivative in specified embedding"
+ },
+ {
+  "id": "L2216",
+  "claim": "Charged and neutral weak projectors are orthogonal under neutral Higgs insertion; weak lift introduces nonzero mixed commutator",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/e6mixed.py",
+  "kill": "a different cubic or weak-generator product"
+ },
+ {
+  "id": "L2217",
+  "claim": "Filled finite Dirac-band weak virtual exchange gives leading attractive weighted overlap, favors alignment rather than commutator-square; tested deterministic routes give zero hits",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/e6mixed.py",
+  "kill": "a failed perturbative sum or successful tested route"
+ },
+ {
+  "id": "L2218",
+  "claim": "Six-partner seesaw exactly cancels right depth factors but scales with inverse unknown Majorana strength and inverse squared height; one combined species spurion rank at most three",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/e6mixed.py",
+  "kill": "a failed depth cancellation or rank-six single spurion"
+ },
+ {
+  "id": "L2219",
+  "claim": "Gauge flux transfer enumerates exact positive variational states and computes open 3x3 slabs through length sixteen and infinite strip without Hilbert enumeration",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/transferphoton.py",
+  "kill": "a different exact transfer contraction on reference cube"
+ },
+ {
+  "id": "L2220",
+  "claim": "Full unrestricted cube with 531441 states admits rigorous integer Collatz-Wielandt lower on periodic compact gauge energy per site",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/transferphoton.py",
+  "kill": "a violating integer component inequality"
+ },
+ {
+  "id": "L2221",
+  "claim": "Trial energy bounds and strip transfer do not establish fixed-coupling isotropic photon pole",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/transferphoton.py",
+  "kill": "a demonstrated nonvanishing transverse pole residue at fixed coupling"
+ },
+ {
+  "id": "L2222",
+  "claim": "Six-stage clock carrier with unique distributed local history tags retains cyclic holonomy and exact arbitrary clock-state single-site erasure including mediator",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/mediatorprotect.py",
+  "kill": "nonscalar erased-site compression for tagged isometry"
+ },
+ {
+  "id": "L2223",
+  "claim": "Tagged two-site parent retains exact protected doublet and sixth-order gap through finite couplings",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/mediatorprotect.py",
+  "kill": "a lower competing eigenstate or differing weak gap coefficient"
+ },
+ {
+  "id": "L2224",
+  "claim": "Encoded Bell measurement with protected orientation resources implements complementary gate, with missing column inference and gauge multiplicity tests",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/mediatorprotect.py",
+  "kill": "a failed Bell channel or encoded recovery"
+ },
+ {
+  "id": "L2225",
+  "claim": "All-copy survival energy reduces exactly to family Young shape scalar minimization; finite-N threshold explicit without Kronecker search",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/heightgap.py",
+  "kill": "an unattainable scalar bound for a family shape"
+ },
+ {
+  "id": "L2226",
+  "claim": "All-N critical ratio nine halves is sufficient and asymptotically sharp, with positive polynomial certificate",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/heightgap.py",
+  "kill": "a ratio above nine halves or failed balanced asymptote"
+ },
+ {
+  "id": "L2227",
+  "claim": "Normalized survival-law positive gap at most order inverse N squared even in selected phase; extensive normalization still vanishes",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/heightgap.py",
+  "kill": "an absent attainable next two-row family shape"
+ },
+ {
+  "id": "L2228",
+  "claim": "Full selected ground manifold has huge dimension and fails single carrier erasure, with trace distance one witness",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/heightgap.py",
+  "kill": "a scalar lost carrier reduction for both distinct label states"
+ },
+ {
+  "id": "L2229",
+  "claim": "One conserved independently jittered point per translated cell gives exact number variance R^d minus (R-1/3)^d in integer cubical windows",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/recordvariance.py",
+  "kill": "a failed analytic overlap identity"
+ },
+ {
+  "id": "L2230",
+  "claim": "Conserved count fluctuation in 4D scales as inverse radius to five halves rather than Poisson inverse squared; oversuppresses supplied vacuum estimate at microscopic scale",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/recordvariance.py",
+  "kill": "a different variance scaling in tested model"
+ },
+ {
+  "id": "L2231",
+  "claim": "Nonzero invariant ordinary connected pair correlation in Minkowski spacetime cannot be absolutely integrable; conventional hyperuniform cancellation needs another assumption",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/recordvariance.py",
+  "kill": "a nonzero integrable Lorentz-invariant ordinary pair correlation"
+ },
+ {
+  "id": "L2232",
+  "claim": "Independent fixed spinor spectral clock repairs irrational energy matching exactly but has growing degeneracy and nonperiodic phase resources",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/constraintclock.py",
+  "kill": "a failed squared-spectrum identity or covariant time-ray completeness on full degenerate clock"
+ },
+ {
+  "id": "L2233",
+  "claim": "At K/U=2 trial energy four percent from exact yet electric covariance differs by nearly 88 percent on 3x3x2 box",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/transferphoton.py",
+  "kill": "a different exact derivative or direct probe covariance"
+ },
+ {
+  "id": "L2234",
+  "claim": "Fixed-charge marker rail comparator preserves independent gauge factor under supplied multiplicity controls but original variable-charge switch open",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/mediatorprotect.py",
+  "kill": "a noncommuting multiplicity operation in specified fixed-charge representation"
+ },
+ {
+  "id": "L2235",
+  "claim": "Rational cubic-preserving matrix nullspaces recover full 78-dimensional E6 algebra and preserve neutral pair complement",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reflection_constraint_records_20270101/e6mixed.py",
+  "kill": "a missing root or nonzero invariant-subspace residual"
  }
 ]
