@@ -16735,5 +16735,47 @@
   "status": "theorem and computed",
   "evidence": "analysis/rocky_toe_replays/relational_vacuum_compensation_20270101/isophoton.py",
   "kill": "a failed weighted cycle inequality or Ritz upper bound"
+ },
+ {
+  "id": "L2392",
+  "claim": "Among all 6560 turns of order three and random starts with all eight angles free the lowest state of a free E8 with the contact cost keeps 10 of our 12 carriers, which corrects the 8 of the previous pass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_turns.py",
+  "kill": "a state of lower energy"
+ },
+ {
+  "id": "L2393",
+  "claim": "In sixteen variants of the point rule for an E8 parent no lowest state has twelve carriers together with only the quark group light",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_turns.py",
+  "kill": "a point rule that gives both"
+ },
+ {
+  "id": "L2394",
+  "claim": "The right turn wins if the spin states of carrier type minus three exceed four times the sets of matter minus twice the spinless copies, a rule read off from 18 worlds and confirmed in ten new ones",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_rule.py",
+  "kill": "a world that breaks the rule"
+ },
+ {
+  "id": "L2395",
+  "claim": "At ratio one the strengths meet for four sets with 20 or 24 spin states of carrier type and one spinless copy, and not for the four worlds tried with fewer carrier types",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_meet.py",
+  "kill": "a second order running that changes this list"
+ },
+ {
+  "id": "L2396",
+  "claim": "The walks around a plane folded by one third give a negative tension if the turn of E8 leaves E6 and a positive one if it leaves SU(9), with a size and sign that depend on how short walks are cut off",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_fold.py",
+  "kill": "a regular theory of the fold with the opposite sign"
+ },
+ {
+  "id": "L2397",
+  "claim": "A direction felt only by gravity with a top low enough for the ripples would make gravity strong below the energy of the circle",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_low.py",
+  "kill": "a low top without such a large direction"
  }
 ]

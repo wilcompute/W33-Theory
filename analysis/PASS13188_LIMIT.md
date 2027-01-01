@@ -1,0 +1,5 @@
+# Pass 13188 (Claude track)
+
+Limits of one E8 parent. All 6560 order three turns (1920 SU(9), 2240 E6 x SU(3), 2160, 240) plus random starts with the 13187 contact: lowest state keeps 10 of 12 forces (CORRECTS 8 in 13187). Sixteen point rules: never 12 forces with only the quark nine light. RULE: trinification turn wins iff a - 3 > 4N - 2 ns (a = spin 1/2 states of 78, N sets of 27, ns spinless 27), 28 of 28, ten predicted; not proved. One 10D E8: a = 8, ns at most 5: 5 > 6 fails. At ratio 1 only a = 20, 24 (N = 4, ns = 1) meet. Fold of one plane by a third: tension negative for the E6 turn (E8 trace 5), positive for SU(9) (trace -4), zero for balanced folds; size and sign depend on cutoff, 300 times too strong at M5. Gravity only direction with low top closed (M5 falls to 1.1e17). A second growth needs rate below about 1 GeV, then T below 1e9 GeV.
+
+Builds on Passes 13184 to 13187. Scripts: toe_pass13188_{turns,need,rule,meet,fold,low}.py; data/toe_pass13188_*.json; tests/test_toe_pass13188.py.

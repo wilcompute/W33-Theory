@@ -1734,5 +1734,26 @@
   "status": "open",
   "evidence": "analysis/toe_pass13187_parent.py",
   "kill": "a lower state that keeps twelve carriers"
+ },
+ {
+  "id": "I181",
+  "claim": "For an E8 parent with contact cost the lowest of all order three turns, relaxed in all eight angles, keeps 10 of the 12 carriers",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_turns.py",
+  "kill": "a state of lower energy"
+ },
+ {
+  "id": "I182",
+  "claim": "The trinification turn wins if net adjoint states exceed net fundamental states, in 28 of 28 worlds with ten of them predicted",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_rule.py",
+  "kill": "a world that breaks the rule"
+ },
+ {
+  "id": "I183",
+  "claim": "At cubic over force equal to one the couplings meet for four 27s with five or six adjoints and not with fewer",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13188_meet.py",
+  "kill": "a second order running that changes this list"
  }
 ]
