@@ -1923,5 +1923,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13196_hidden.py",
   "kill": "a second section of its exterior square"
+ },
+ {
+  "id": "I208",
+  "claim": "Among 48 monads with three families on the quintic with a free order five quotient exactly one usable recipe has no anti families namely the rank four one from O(-1) to five O plus O(2) to O(3)",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13197_recipes.py",
+  "kill": "a second recipe in the range without anti families"
+ },
+ {
+  "id": "I209",
+  "claim": "On a codimension one locus this model has three families and one doublet pair and no triplet and all Yukawa tables of rank three and in one version no holomorphic proton decay through fourth order at tree level",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13197_safe.py",
+  "kill": "a triplet or a nonzero closed triple product in this version"
+ },
+ {
+  "id": "I210",
+  "claim": "In this model the gauged difference of baryon and lepton number has no partner that breaks it at high scale and a light third neutrino needs breaking near 3e14 GeV",
+  "status": "open",
+  "evidence": "analysis/toe_pass13197_neutrino.py",
+  "kill": "a mechanism that breaks it without light exotics"
  }
 ]

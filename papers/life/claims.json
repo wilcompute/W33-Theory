@@ -18394,5 +18394,40 @@
   "status": "theorem and computed",
   "evidence": "analysis/rocky_toe_replays/causal_holonomy_20270101/photon/paritygauge.py",
   "kill": "SM center phase acts minus one on every fermion or anomaly sum nonzero"
+ },
+ {
+  "id": "L2629",
+  "claim": "Among all 48 monads with line bundles in the stated range on the quintic with a free order five quotient and three families exactly one usable recipe has no anti families",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13197_recipes.py",
+  "kill": "a second recipe in the range without anti families"
+ },
+ {
+  "id": "L2630",
+  "claim": "On one condition this rank four bundle has exactly one doublet pair and no triplet and no other extra matter and it is smooth on the quintic",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13197_kinds.py",
+  "kill": "a triplet or a second pair at a general point of the condition"
+ },
+ {
+  "id": "L2631",
+  "claim": "In one version all four mass tables have rank three while the triple products for proton decay at fourth order all vanish",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13197_safe.py",
+  "kill": "a nonzero closed triple product in this version"
+ },
+ {
+  "id": "L2632",
+  "claim": "Without a partner for the right handed neutrino the thirteenth carrier must be near 3e14 GeV heavy to give a light third neutrino",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13197_neutrino.py",
+  "kill": "a neutrino mass matrix with a light state at lower scale"
+ },
+ {
+  "id": "L2633",
+  "claim": "At two loops the three strengths miss by less than one half for partners up to 3.5e4 GeV if there is no extra matter",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13197_forces.py",
+  "kill": "another two loop coefficient"
  }
 ]

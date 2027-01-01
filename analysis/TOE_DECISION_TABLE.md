@@ -327,6 +327,7 @@
 | Twin explained and removed: rank four, fat point (13194) | no mirrors means equal characters; rank four monad on quintic / Z5, one entry zero: no triplets, two doublet pairs, only the top couples; entry, extra pairs, parity, sizes open |
 | Full height, exact families, proton rule (13195) | rank five monad; 13194 case given up (extra Q pair); new case: three families, no triplet, no extra quarks, 10 5bar 5bar zero, top only; three doublet pairs, one unexplained zero, no bottom or tau mass |
 | One Higgs pair, heavy twins, hidden field (13196) | generic bundle: three families, one doublet pair, no triplet, top only, one extra u pair; triple products zero; hidden SO(11) bundle with c2 = 6 closes the account; instantons and extra pair open |
+| No leftovers, all masses, B-L problem (13197) | one recipe of 48 has no anti families; one Higgs pair on one condition; all tables rank three with safe proton in one version; two loop forces meet; B-L breaking near 3e14 GeV has no mechanism; top size not computed |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |
