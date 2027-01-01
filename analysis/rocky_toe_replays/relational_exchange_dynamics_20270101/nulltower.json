@@ -1,0 +1,67 @@
+[
+  {
+    "depth": 1,
+    "modulus": 3,
+    "vertices": 81,
+    "degree": 20,
+    "spectrum": {
+      "-7": 20,
+      "2": 60,
+      "20": 1
+    },
+    "primitive_spectrum": {
+      "-7": 20,
+      "2": 60
+    },
+    "absolute_gap": 0.65
+  },
+  {
+    "depth": 2,
+    "modulus": 9,
+    "vertices": 6561,
+    "degree": 540,
+    "spectrum": {
+      "-189": 20,
+      "-27": 1080,
+      "0": 4860,
+      "54": 600,
+      "540": 1
+    },
+    "primitive_spectrum": {
+      "-27": 1080,
+      "0": 4860,
+      "54": 540
+    },
+    "absolute_gap": 0.65
+  },
+  {
+    "depth": 3,
+    "modulus": 27,
+    "vertices": 531441,
+    "degree": 14580,
+    "spectrum": {
+      "-5103": 20,
+      "-729": 1080,
+      "-486": 14580,
+      "0": 486000,
+      "243": 29160,
+      "1458": 600,
+      "14580": 1
+    },
+    "primitive_spectrum": {
+      "-486": 14580,
+      "0": 481140,
+      "243": 29160
+    },
+    "absolute_gap": 0.65
+  },
+  {
+    "depth": 4,
+    "modulus": 81,
+    "vertices": 43046721,
+    "degree": 393660,
+    "primitive_tests": 80,
+    "max_sample_primitive": 0.0055555555555556425,
+    "absolute_gap_proved": 0.65
+  }
+]

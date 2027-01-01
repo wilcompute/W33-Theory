@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "max_unitarity": 1.6539062316760996e-15,
+  "max_polynomial_factorization": 3.58442161883962e-14,
+  "max_exact_lift": 2.098751596693041e-15,
+  "max_closed_dispersion_residual": 5.367672863358296e-15,
+  "conserved_local_constraint_rank_histogram": {
+    "4": 100
+  },
+  "constraint_commutator_residual": 1.2329457867296756e-15,
+  "random_k_cases": 100,
+  "triangle_count": 512,
+  "sphere_vertices": 258,
+  "charges": [
+    {
+      "branch": -1,
+      "spinor_charge": -0.9999999999999996,
+      "spinone_charge": -2.000000000000002,
+      "max_triangle_flux_spinor": 0.02006092224474828,
+      "max_triangle_flux_spinone": 0.04014627712415035
+    },
+    {
+      "branch": 1,
+      "spinor_charge": 0.999999999999999,
+      "spinone_charge": 2.0000000000000004,
+      "max_triangle_flux_spinor": 0.020060922244749164,
+      "max_triangle_flux_spinone": 0.04014627712415209
+    }
+  ],
+  "velocity_convergence": [
+    {
+      "radius": 0.16,
+      "max_speed_error": 0.0003050161463069023,
+      "max_common_drift": 2.1510571102112408e-16
+    },
+    {
+      "radius": 0.08,
+      "max_speed_error": 7.620586523493511e-05,
+      "max_common_drift": 2.5673907444456745e-16
+    },
+    {
+      "radius": 0.04,
+      "max_speed_error": 1.9048454513836965e-05,
+      "max_common_drift": 3.7990444123892075e-16
+    },
+    {
+      "radius": 0.02,
+      "max_speed_error": 4.7619253710218246e-06,
+      "max_common_drift": 2.220446049250313e-16
+    }
+  ],
+  "max_ramsey_residual": 4.368727601899991e-14,
+  "ramsey_cases": 48,
+  "positivity": [
+    {
+      "speed": 0,
+      "min_effect_eigenvalues": [
+        0.25,
+        0.25
+      ],
+      "minimum_dilation_dimension": [
+        8,
+        12
+      ]
+    },
+    {
+      "speed": 0.16666666666666666,
+      "min_effect_eigenvalues": [
+        0.125,
+        0.125
+      ],
+      "minimum_dilation_dimension": [
+        8,
+        12
+      ]
+    },
+    {
+      "speed": 0.3333333333333333,
+      "min_effect_eigenvalues": [
+        -4.163336342344337e-17,
+        4.65251951566635e-18
+      ],
+      "minimum_dilation_dimension": [
+        4,
+        8
+      ]
+    },
+    {
+      "speed": 0.34,
+      "min_effect_eigenvalues": [
+        -0.005000000000000032,
+        -0.004999999999999995
+      ],
+      "minimum_dilation_dimension": null
+    },
+    {
+      "speed": 0.5,
+      "min_effect_eigenvalues": [
+        -0.1250000000000001,
+        -0.12499999999999997
+      ],
+      "minimum_dilation_dimension": null
+    },
+    {
+      "speed": 1,
+      "min_effect_eigenvalues": [
+        -0.5000000000000003,
+        -0.49999999999999994
+      ],
+      "minimum_dilation_dimension": null
+    }
+  ]
+}
