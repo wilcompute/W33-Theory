@@ -1,0 +1,435 @@
+{
+  "interface": {
+    "intrablock_sum_swap_eigenvalues": [
+      15,
+      7,
+      7,
+      7
+    ],
+    "leading_triplet_gap_coefficient": 8,
+    "all_unordered_link_pairs": 630,
+    "matched_hopping_motifs": 6,
+    "mismatched_full_Bell_motifs": 12,
+    "distinct_twirl_signatures": 6,
+    "signature_fields": [
+      "E00",
+      "E0T",
+      "ET0",
+      "hop",
+      "E6",
+      "Ebar3"
+    ],
+    "signatures": [
+      {
+        "values": [
+          "-1/8",
+          "-1/8",
+          "-1/8",
+          "-1/16",
+          "-5/32",
+          "-1/16"
+        ],
+        "count": 6,
+        "example": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "values": [
+          "-1/8",
+          "-1/8",
+          "-1/8",
+          "0",
+          "-1/8",
+          "-1/8"
+        ],
+        "count": 48,
+        "example": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "values": [
+          "-1/8",
+          "-1/8",
+          "1/24",
+          "0",
+          "1/24",
+          "1/24"
+        ],
+        "count": 144,
+        "example": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "values": [
+          "-1/8",
+          "1/24",
+          "-1/8",
+          "0",
+          "1/24",
+          "1/24"
+        ],
+        "count": 144,
+        "example": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "values": [
+          "-1/8",
+          "1/24",
+          "1/24",
+          "0",
+          "-1/24",
+          "1/24"
+        ],
+        "count": 96,
+        "example": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "values": [
+          "-1/8",
+          "1/24",
+          "1/24",
+          "0",
+          "0",
+          "-1/24"
+        ],
+        "count": 192,
+        "example": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    ],
+    "finite_common_clifford_mod_phase": 216,
+    "twirl_pulses": 648,
+    "max_twirl_residual": 1.1379786492955317e-15,
+    "pulse_cycle_checks": [
+      {
+        "cycle_time": 0.4,
+        "operator_norm_error": 4.911416436633741e-06
+      },
+      {
+        "cycle_time": 0.2,
+        "operator_norm_error": 1.2278755789004677e-06
+      },
+      {
+        "cycle_time": 0.1,
+        "operator_norm_error": 3.069715530921354e-07
+      }
+    ]
+  },
+  "full_ED": {
+    "exact_pair_projection_checks": [
+      {
+        "pattern": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "max_exact_projection_residual": 0.0
+      },
+      {
+        "pattern": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "max_exact_projection_residual": 0.0
+      },
+      {
+        "pattern": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "max_exact_projection_residual": 0.0
+      },
+      {
+        "pattern": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "max_exact_projection_residual": 0.0
+      }
+    ],
+    "finite_4096D_spectrum": [
+      {
+        "epsilon": 0.16,
+        "spectrum_error": 0.0010257237666655428,
+        "max_residual": 4.1244360459889904e-14,
+        "max_leakage": 0.00404452713744663,
+        "block_Krylov_dimension": 40
+      },
+      {
+        "epsilon": 0.08,
+        "spectrum_error": 0.00012834443198173062,
+        "max_residual": 3.324435677914959e-14,
+        "max_leakage": 0.0009560078259384097,
+        "block_Krylov_dimension": 40
+      },
+      {
+        "epsilon": 0.04,
+        "spectrum_error": 1.602843137860077e-05,
+        "max_residual": 7.393652034839461e-14,
+        "max_leakage": 0.0002320069900716426,
+        "block_Krylov_dimension": 40
+      }
+    ]
+  },
+  "two_particle": {
+    "relative_chain_length": 400,
+    "cases": [
+      {
+        "K": 0.0,
+        "channel": "6",
+        "V": -0.5,
+        "relative_hopping": 2.0,
+        "bound": false,
+        "extremal_energy": -3.999877448939053,
+        "analytic_bound_energy": null,
+        "contact_probability": 5.428387737349961e-07
+      },
+      {
+        "K": 0.0,
+        "channel": "bar3",
+        "V": 1.0,
+        "relative_hopping": 2.0,
+        "bound": false,
+        "extremal_energy": 3.9998778550386205,
+        "analytic_bound_energy": null,
+        "contact_probability": 1.2152063161114753e-06
+      },
+      {
+        "K": 1.5707963267948966,
+        "channel": "6",
+        "V": -0.5,
+        "relative_hopping": 1.4142135623730951,
+        "bound": false,
+        "extremal_energy": -2.828340560216693,
+        "analytic_bound_energy": null,
+        "contact_probability": 7.2949828054514e-07
+      },
+      {
+        "K": 1.5707963267948966,
+        "channel": "bar3",
+        "V": 1.0,
+        "relative_hopping": 1.4142135623730951,
+        "bound": false,
+        "extremal_energy": 2.828341359526948,
+        "analytic_bound_energy": null,
+        "contact_probability": 3.5029530318424333e-06
+      },
+      {
+        "K": 2.8,
+        "channel": "6",
+        "V": -0.5,
+        "relative_hopping": 0.33993428580048207,
+        "bound": true,
+        "extremal_energy": -0.7311106373253676,
+        "analytic_bound_energy": -0.7311106373253676,
+        "contact_probability": 0.5377787253492646
+      },
+      {
+        "K": 2.8,
+        "channel": "bar3",
+        "V": 1.0,
+        "relative_hopping": 0.33993428580048207,
+        "bound": true,
+        "extremal_energy": 1.1155553186626836,
+        "analytic_bound_energy": 1.1155553186626839,
+        "contact_probability": 0.8844446813373162
+      },
+      {
+        "K": 3.0,
+        "channel": "6",
+        "V": -0.5,
+        "relative_hopping": 0.1414744033354058,
+        "bound": true,
+        "extremal_energy": -0.5400300135982182,
+        "analytic_bound_energy": -0.5400300135982181,
+        "contact_probability": 0.9199399728035638
+      },
+      {
+        "K": 3.0,
+        "channel": "bar3",
+        "V": 1.0,
+        "relative_hopping": 0.1414744033354058,
+        "bound": true,
+        "extremal_energy": 1.020015006799109,
+        "analytic_bound_energy": 1.0200150067991092,
+        "contact_probability": 0.9799849932008909
+      },
+      {
+        "K": 3.141592653589793,
+        "channel": "6",
+        "V": -0.5,
+        "relative_hopping": 1.2246467991473532e-16,
+        "bound": true,
+        "extremal_energy": -0.5,
+        "analytic_bound_energy": -0.5,
+        "contact_probability": 1.0
+      },
+      {
+        "K": 3.141592653589793,
+        "channel": "bar3",
+        "V": 1.0,
+        "relative_hopping": 1.2246467991473532e-16,
+        "bound": true,
+        "extremal_energy": 1.0,
+        "analytic_bound_energy": 1.0,
+        "contact_probability": 1.0
+      }
+    ],
+    "one_particle_dispersion": "Delta-2t*sum_i cos(k_i)"
+  },
+  "transport": {
+    "covariance_checks": 32,
+    "max_covariance_residual": 1.1139521769569972e-16,
+    "commuting_link_spectrum": {
+      "spectrum": [
+        -2.0,
+        -1.9999999999999993,
+        -1.9999999999999993,
+        -5.576752967692058e-16,
+        -3.596102217184986e-16,
+        -2.0381438660141555e-16,
+        -5.465941131922213e-17,
+        -1.998784601362409e-17,
+        8.014422940669951e-16,
+        1.9999999999999996,
+        2.0,
+        2.000000000000001
+      ],
+      "phase": [
+        0.0,
+        1.0888646801245365e-17,
+        6.903125459153673e-18
+      ],
+      "arrival_probabilities": [
+        9.999333353332969e-09,
+        3.904622700974807e-07,
+        6.239591142320843e-06,
+        9.93353297398198e-05,
+        0.007626911854745046,
+        0.5013679656656197
+      ],
+      "leading_t4_coefficient": 1.0
+    },
+    "noncommuting_link_spectrum": {
+      "spectrum": [
+        -1.732050807568878,
+        -1.7320508075688774,
+        -1.7320508075688774,
+        -1.0000000000000004,
+        -1.0000000000000002,
+        -0.9999999999999993,
+        0.9999999999999994,
+        1.0000000000000002,
+        1.0000000000000002,
+        1.7320508075688765,
+        1.7320508075688767,
+        1.7320508075688774
+      ],
+      "phase": [
+        -2.0943951023931953,
+        -2.0943951023931953,
+        -2.0943951023931957
+      ],
+      "arrival_probabilities": [
+        2.499833337916597e-09,
+        9.76155668887765e-08,
+        1.5598976230134583e-06,
+        2.4833790966298055e-05,
+        0.0019064660926564098,
+        0.12280077995843497
+      ],
+      "leading_t4_coefficient": 0.2500000000000001
+    },
+    "times": [
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.3,
+      1.0
+    ],
+    "arrival_probability_ratio": [
+      0.24999999995833272,
+      0.24999999837220208,
+      0.2499999739459287,
+      0.24999958253868987,
+      0.24996566486740124,
+      0.24493144430439184
+    ],
+    "exact_short_time_ratio": "1/4",
+    "loop_holonomy": "omega^-1 I"
+  }
+}

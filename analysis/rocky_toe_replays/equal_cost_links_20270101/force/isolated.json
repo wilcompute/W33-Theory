@@ -1,0 +1,90 @@
+{
+  "physical_Gauss_dim": 6,
+  "flux_dimensions": {
+    "(1, 1, 1, 1)": 0,
+    "(1, 1, 2)": 3,
+    "(1, 3)": 3,
+    "(2, 2)": 0,
+    "(4,)": 0
+  },
+  "screening_overlap_paths": 24,
+  "exact_electric_block_eigenvalues": [
+    "2/3",
+    "4/3"
+  ],
+  "exact_total_electric_min": 2,
+  "grounds": [
+    {
+      "hopping": 0.8,
+      "electric": 0.7,
+      "magnetic": 0.4,
+      "gauge_vacuum_energy": 0.3793179826017614,
+      "neutral_gap": 0.3999999999999999,
+      "isolated_screened_triplet_gap": 1.820682017398237,
+      "gauge_dressing_mass_shift": 1.420682017398237,
+      "rigorous_mass_shift_lower_bound": 0.512435565298214,
+      "exact_mass_shift_formula_residual": 1.3322676295501878e-15,
+      "ground_flux_distribution": [
+        0.0,
+        0.5000000000000003,
+        0.4999999999999999,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "hopping": 0.8,
+      "electric": 0.7,
+      "magnetic": 1.5,
+      "gauge_vacuum_energy": 1.3127440778276878,
+      "neutral_gap": 0.3999999999999999,
+      "isolated_screened_triplet_gap": 1.9872559221723112,
+      "gauge_dressing_mass_shift": 1.5872559221723113,
+      "rigorous_mass_shift_lower_bound": 0.8,
+      "exact_mass_shift_formula_residual": 8.881784197001252e-16,
+      "ground_flux_distribution": [
+        0.0,
+        0.500000000000001,
+        0.4999999999999993,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "hopping": 0.8,
+      "electric": 0.2,
+      "magnetic": 2.0,
+      "gauge_vacuum_energy": 0.5693639796112404,
+      "neutral_gap": 0.3999999999999999,
+      "isolated_screened_triplet_gap": 2.2306360203887587,
+      "gauge_dressing_mass_shift": 1.8306360203887588,
+      "rigorous_mass_shift_lower_bound": 1.8,
+      "exact_mass_shift_formula_residual": 6.661338147750939e-16,
+      "ground_flux_distribution": [
+        0.0,
+        0.5000000000000042,
+        0.499999999999996,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "hopping": 1.6,
+      "electric": 0.2,
+      "magnetic": 2.0,
+      "gauge_vacuum_energy": 0.5693639796112404,
+      "neutral_gap": -1.2000000000000002,
+      "isolated_screened_triplet_gap": 0.6306360203887598,
+      "gauge_dressing_mass_shift": 1.83063602038876,
+      "rigorous_mass_shift_lower_bound": 1.8,
+      "exact_mass_shift_formula_residual": 4.440892098500626e-16,
+      "ground_flux_distribution": [
+        0.0,
+        0.5000000000000053,
+        0.49999999999999567,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}
