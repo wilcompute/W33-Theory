@@ -113,6 +113,30 @@
         4,
         5
       ],
+      "spectral_co_minimal": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          1,
+          7,
+          8
+        ],
+        [
+          1,
+          8,
+          7
+        ]
+      ],
+      "minimum_total_energy": -9.133527711447341,
+      "tie_tolerance": 1e-10,
       "rows": [
         {
           "relation_radius": 1,
@@ -140,6 +164,30 @@
         9,
         10
       ],
+      "spectral_co_minimal": [
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          1,
+          10,
+          9
+        ],
+        [
+          1,
+          20,
+          21
+        ],
+        [
+          1,
+          21,
+          20
+        ]
+      ],
+      "minimum_total_energy": -9.133527692173883,
+      "tie_tolerance": 1e-10,
       "rows": [
         {
           "relation_radius": 1,
@@ -164,9 +212,33 @@
       "max_penalty": 10605.142554219598,
       "spectral_winner": [
         1,
-        13,
-        4
+        4,
+        13
       ],
+      "spectral_co_minimal": [
+        [
+          1,
+          4,
+          13
+        ],
+        [
+          1,
+          13,
+          4
+        ],
+        [
+          1,
+          17,
+          26
+        ],
+        [
+          1,
+          26,
+          17
+        ]
+      ],
+      "minimum_total_energy": -9.133469902738863,
+      "tie_tolerance": 1e-10,
       "rows": [
         {
           "relation_radius": 1,
@@ -200,6 +272,30 @@
         8,
         43
       ],
+      "spectral_co_minimal": [
+        [
+          1,
+          8,
+          43
+        ],
+        [
+          1,
+          17,
+          52
+        ],
+        [
+          1,
+          43,
+          8
+        ],
+        [
+          1,
+          52,
+          17
+        ]
+      ],
+      "minimum_total_energy": -9.13346990272804,
+      "tie_tolerance": 1e-10,
       "rows": [
         {
           "relation_radius": 1,
@@ -233,6 +329,20 @@
         8,
         43
       ],
+      "spectral_co_minimal": [
+        [
+          1,
+          8,
+          43
+        ],
+        [
+          1,
+          43,
+          8
+        ]
+      ],
+      "minimum_total_energy": -9.13346990272804,
+      "tie_tolerance": 1e-10,
       "rows": [
         {
           "relation_radius": 1,

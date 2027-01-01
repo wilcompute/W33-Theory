@@ -60,8 +60,13 @@ def row(p,R,beta):
   if np.any(good)and np.any(~good):
    lg=float(logsumexp(w[good])-z);lb=float(logsumexp(w[~good])-z)
    results.append(dict(relation_radius=r,good_types=int(good.sum()),log_good_probability=lg,log_bad_probability=lb))
+ total=e+penalty
+ # Symmetry-related near-ties can differ by roundoff across BLAS builds.
+ # Store the entire numerically co-minimal orbit at explicit absolute tolerance.
+ minimum=float(total.min());tol=1e-10
+ winners=sorted(tuple(map(int,x)) for x in a[total<=minimum+tol])
  return dict(prime=p,cutoff=R,beta=beta,types=len(a),min_penalty=float(penalty.min()),
-  max_penalty=float(penalty.max()),spectral_winner=a[np.argmin(e+penalty)].tolist(),rows=results)
+  max_penalty=float(penalty.max()),spectral_winner=list(winners[0]),spectral_co_minimal=[list(w)for w in winners],minimum_total_energy=minimum,tie_tolerance=tol,rows=results)
 def main():
  c=proof_constants();controls=[]
  for r in (1,2,3,4,8,12,20,32):
