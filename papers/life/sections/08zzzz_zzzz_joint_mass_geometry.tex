@@ -1,0 +1,144 @@
+\section{One rank for the information ladder and the spatial chart}
+\label{sec:joint_mass_and_space}
+Two independent constructions now relate the mass hierarchy to the geometry of admissible exchange. Neither merely assigns masses to a separately chosen spatial kinetic term. The first uses a conditional fermionic collision among tetrahedral records; the second replaces a subset lattice by a subspace lattice. We state both the mechanisms and their failures, since a conditional dispersion is not yet an autonomous physical law.
+
+\subsection{An occupation-conditioned collision gives both interference and translation}
+Start from the previous 96 raw tetrahedral records: a binary subset and one of six distinguished edges, and retain its nine occupation-count classes. In the directed block \(D=hI+\lambda U\), changing the sign of the first complementary raise conditional on the distinguished pair being occupied makes precisely one off-diagonal elementary square carry negative product. The same outcome is obtained by conditional fermionic swap of the distinguished edge pair; no amplitude is changed. At \(h=1,\lambda=3\), its three light singular values are approximately \(0.00074491,0.08402132,0.40520232\), with cross-ratio \(0.04275586\). Its exact Jordan ranks remain \((9,6,4,2,1,0)\). Complementary leading minor norms squared are \((16,4,36)\) rather than \((36,36,36)\), giving limiting ratio \(1/48\), a factor eight below the positive ordinary Pascal limit. All sixteen square sign patterns were checked. The filled negative band nonetheless prefers the all-positive pattern: the prescribed collision sign has not been selected as a vacuum. \C{L2941} \C{L2942}
+
+Now attach to each new label its tetrahedral displacement \(X_i\); a spectator swap itself adds no displacement. An exchange diamond in which the first complement raise swaps an occupied label from \(i\) to \(j\) has alternative path difference
+\[
+  \Delta x=X_i-X_j.
+\]
+The same final record can therefore have genuinely distinct displacement histories. The twelve signed differences of the four tetrahedral positions span the scaled FCC lattice, with integral basis determinant sixteen in the chosen coordinates. With no conditional swap all edge voltages are the difference of an occupation potential and no closed displacement remains. The actual raw graph contains 192 one-bit transitions and 4704 Fano-mediated hops. The full projection, including the signs and Fourier phases, produces an exact isotropic FCC structure factor on the singly occupied first-complement raise. The ordinary unaugmented light branches have squared-gap curvatures of different signs: the middle branch has negative curvature, while the smallest and largest have positive curvature. Thus the collision jointly generates hierarchy and spatial rank but not by itself a universal kinetic cone. \C{L2943} \C{L2944}
+
+The 96-state record also contains an invariant 27-dimensional count-times-perfect-matching space. Its centered matching factor is an existing two-dimensional representation, leaving an 18-dimensional copy of the signed ladder twice. Four-step collision diamonds and partial path conjugations extract translations independently of record label (576 tested identities). On the FCC lift, put \(d_e=X_i-X_j\) for the six chosen edge directions and
+\[
+ v(k)=\frac1{16}\sum_e d_e\sin(k\cdot d_e),\qquad
+ W(k)=\sum_e(1-\cos(k\cdot d_e))^2 .
+\]
+Coherently assembling the compensated directed block and the two-dimensional Pauli kinetic matrix yields
+\[
+ H(k)=\begin{pmatrix}
+ I\otimes\sigma\cdot v&D(h+W)\otimes I_2\\
+ D(h+W)^\dagger\otimes I_2&-I\otimes\sigma\cdot v
+ \end{pmatrix},
+ \quad E_j^2=|v|^2+s_j(D)^2 .
+\]
+In the stated lattice units \(E_j^2=g_j^2+|k|^2+O(|k|^4)\); the Wilson term excludes additional massless nodes. This is a controlled Hamiltonian assembly with no extra raw propagation port, not the assertion that the unprogrammed microscopic law enacts it. \C{L2945} \C{L2946}
+In particular the Klein-four rotation subgroup fixes every matching label but acts without a common fixed spatial vector. The matching doublet cannot by itself carry the equivariant three-dimensional spin-vector action. The choice of spin frame is supplied; the actual bare sea on the three independently tested FCC grids also favors the scalar exchange sector rather than the doublet. \C{L2947} \C{L2948}
+
+\subsection{The Gaussian Pascal hierarchy gives a second, positive route}
+Take all subspaces of \(V=\mathbb F_q^{2m}\). Denote by \([j]_q=(q^j-1)/(q-1)\) the number of lines in \(j\) dimensions. Let \(U\) be the equal-amplitude extension operator, adding every one-dimensional extension of a given subspace. On rank \(k\),
+\[
+ [U^\dagger,U]=([2m-k]_q-[k]_q)I.
+\]
+Two different rank-\(k\) spaces either have unique common predecessor and successor or neither, so off-diagonal terms cancel. The diagonal counts extensions minus contractions. This is the established subspace-lattice Jordan-chain algebra; see Srinivasan, \url{https://arxiv.org/abs/1104.1481}. The project-specific application follows.
+
+Fix an \(m\)-plane \(L\). The uniform orbits under its general linear stabilizer are classified by \((k,r)=(\dim S,\dim(S\cap L))\). Their sizes are
+\[
+ q^{(m-r)(k-r)}{m\brack r}_q{m\brack k-r}_q .
+\]
+For every \(k\le m\), the invariant rank dimension is \(k+1\); injectivity of raising below the middle follows from the positive commutator. There is exactly one primitive chain starting at each \(r=0,\ldots,m\). Its length is \(2m-2r+1\), and its squared step amplitudes are
+\[
+ w_i^2=q^r[i+1]_q[2m-2r-i]_q .
+\]
+The full selected fiber dimension is \((m+1)^2\). For \(m=2\), raw enumeration over the fields of orders two, three and five verifies the nine-dimensional reduction and all step factors. \C{L2949}
+
+The chiral block \(hI+\lambda U\) has finite inverse series, so the smallest chain gap for a chain of length \(2j+1\) behaves as
+\[
+  g_j\sim\frac{h^{2j+1}}{\lambda^{2j}q^{(m-j)j}[2j]_q!}.
+\]
+Consequently, for \(m=2\) the hierarchy cross-ratio tends to
+\[
+ \boxed{\frac{g_2 g_0}{g_1^2}\ \,\longrightarrow\,\frac{q^2}{{4\brack 2}_q}} .
+\]
+The ternary value is \(9/130\), below the earlier ordinary-Pascal floor \(1/6\), without a negative microscopic edge. At equal unit direct and extension amplitudes the actual ternary gaps in decreasing order are \(1,0.0765072664,0.000468818930\), cross-ratio \(0.08009396065\). The measured charged-lepton cross-ratio is approximately \(0.08133594\), but the two individual ratios differ substantially. We explicitly reject fitting or claiming the observed masses from this near value alone (PDG: \url{https://pdg.lbl.gov/2026/download/db2024.pdf}). \C{L2950} \C{L2951}
+
+Equip the same finite vector space with the standard alternating form. The graph of a symmetric matrix between opposite Lagrangians is a Lagrangian again. The affine chart is the additive space of symmetric \(m\times m\) matrices. Rank-one differences correspond exactly to neighboring Lagrangians meeting in dimension \(m-1\). Diagonal outer products and those of sums of two basis vectors generate every symmetric coordinate. Thus the number \(F\) of distinct selected chains and the rank \(d\) of the additive chart obey
+\[
+ \boxed{F=m+1,\quad d=\frac{m(m+1)}2=\frac{F(F-1)}2.}
+\]
+Twenty-four exact integer compressed commutators and unimodular coordinate-span constructions support this all-rank argument. In this particular construction, three ladders and three spatial chart directions occur at the same rank. It has not selected ambient rank two over other ranks: finite charts, chosen symplectic form and their spatial lift remain inputs. \C{L2952}
+For the ternary chart, rank-one directions are the eight nonzero \((a,b,c)\) with \(ac=b^2\), and the 27-point Cayley graph has precise spectrum \(8^1,2^{12},(-1)^8,(-4)^6\). These follow from counting projective roots of each dual binary quadratic form; actual determinant adjacency verified in four fields. The four signed lifted directions yield second-moment matrix
+\[
+ \begin{pmatrix}3&0&2\\0&2&0\\2&0&3\end{pmatrix},
+ \quad\det=10.
+\]
+No continuum dimension claim follows from the finite spectrum alone. \C{L2953}
+
+\subsection{The symplectic selector repairs a real representation mismatch}
+The Lagrangian stabilizer in the symplectic group, unlike the full linear group, gives rank multiplicities \((1,2,5,2,1)\): two extra primitive middle directions. An additional independent complementary shear reduces the number but violates symplecticity. \C{L2954}
+Instead let \(F_{PL}\) be the full point--line incidence of projective three-space, \(P\) its kernel projector, and \(I_{\rm iso}\) the diagonal indicator of polar lines. We use
+\[
+ F_{PL}F_{PL}^{T}=(q^2+q)I+J.
+\]
+The ternary primitive middle space has dimension ninety, equal to the number of nonpolar lines. Yet its compression on nonpolar lines has spectrum
+\[
+ 0^{15},\ (4/13)^1,\ (1/2)^{24},\ 1^{50}.
+\]
+Projection of the nonpolar support misses fifteen dimensions; counts alone would fail. \C{L2955}
+The polar compression on the primitive space has spectrum \(0^{50},(1/2)^{24},(9/13)^1,1^{15}\). The isolated polar-contrast eigenvector is the projection of the polar indicator; in general its eigenvalue is \(q^2/(q^2+q+1)\). This follows from the polar point adjacency and the above full Gram relation. Consequently the positive term
+\[
+ \left[P I_{\rm iso}P-\frac{q^2}{q^2+q+1}P\right]^2
+\]
+on the middle rank, combined with the actual symplectic stabilizer orbit Hamiltonian, selects exactly nine directions and commutes with raising and lowering. Its ternary gap is \(25/676\). We verified its invariant spectrum in three fields; the high-support projector is a supplied selector, not yet a bounded elementary Hamiltonian. \C{L2956}
+
+There is also a transport obstruction. Bare swapping the marked plane while holding the raw record fixed gives overlaps on the length-five, three and one chains of the full linear orbit selection
+\[
+ \left(1,\frac{q-1}{q(q+1)},-\frac{1}{q(q+1)}\right)
+\]
+for neighboring planes; opposite planes give \((1,-q^{-2},q^{-3})\). These are the normalized Grassmann orbital eigenvalues. Moving both plane and record by the actual symplectic shear, on the other hand, gives the identity matrix in co-moving bases and intertwines every extension. \C{L2957}
+The repaired symplectic selector makes the singleton fully invariant, but preserves the suppressed bare three-chain overlap: at \(q=3\), the factors are \((1,1/6,1)\). Thus neither positive incidence hierarchy nor chart rank removes the need for a physical transport rule. \C{L2958}
+
+\subsection{Quantum dynamics can select native three-dimensional covers at fixed coupling}
+The finite-route selector of the preceding section was a static theorem. All eight permutation registers now fluctuate with kinetic term \(K=(J/N)\sum_j(\binom N2 I-A_j)\), where \(A_j\) is the transposition adjacency. A refined defect-counting inequality gives
+\[
+ H-Ne_*-4J(N-1)I\succeq
+ (7080-60J)D+(c/2-9J)F_{\rm fix}+L/2-152JI,
+\]
+where \(D\) counts native route defects, \(F_{\rm fix}\) counts fixed points of the residual generators and \(L\) is the positive excess-loop sum. The explicit constant is \(c\simeq0.000226867373\). At fixed \(J=10^{-5}\), positive coefficients and subextensive trial excess imply asymptotic native rank-three local order. The bound holds on the joint fermionic matter--geometry Fock Hilbert space by the operator variational bound for every controlled matter Hamiltonian, not only its adiabatic scalar projection. More than twenty-six million transposition checks support the combinatorial lemma. All-pair permutation kinetic, route species and energy weights are supplied. \C{L2959}
+A sufficiently large explicit \(J=2\times10^9\) instead rules out local native order by a uniform-permutation trial. The entropy of all eight registers grows like \(8N\log N\) and the energy range is only \(O(N)\); for inverse temperature \(\beta_N=o(\log N)\), an extensive fixed-point requirement is exponentially suppressed by a factorial probability bound. \C{L2960} For \(\beta_N/\log N\to\infty\), the Gibbs variational energy excess is subextensive and the weak-coupling selection persists. \C{L2961}
+A separate coupled 1848-dimensional CAR route model genuinely entangles matter and geometry and brackets its ground energy between bare and Slater-projected bounds. This is reciprocal microscopic dynamics in the supplied family, not an autonomous full space law. \C{L2962}
+
+\subsection{Pascal and Lucas histories on the same gauge loop}
+For an alternating occupied length-\(2m\) fermionic cycle, virtual histories must satisfy a local eligibility condition: a removing move can occur only after its two neighboring adding moves. The number of admissible partial histories is
+\[
+ \operatorname{tr}\begin{pmatrix}1&1\\1&2\end{pmatrix}^{m}
+ =L_{2m}=\varphi^{2m}+\varphi^{-2m}.
+\]
+Independently, expanding the filled staggered ring determinant or summing the weighted CAR histories yields its leading Wilson amplitude
+\[
+ (-1)^m\binom{2m-2}{m-1}\frac{t^{2m}}{\Delta^{2m-1}}.
+\]
+Thus Pascal and the golden ratio enter the same microscopic process through distinct combinatorics (weights and eligibility). Explicit weighted histories agree through 24 edges. \C{L2963}
+An all-coupling frozen-ring exponential flux bound and the exact separate-species winding-order selection establish long-loop suppression, not uniform convergence of a fully fluctuating matter theory. \C{L2964}
+In the pure ice reference with fixed winding on an odd-width transverse cylinder, a sheet twist creates an orthogonal translation-momentum state. Its two-sign mean excitation energy is at most \(2\pi^2|\lambda|L_z/L_y\). A 348912-state sector independently demonstrates this effect, with momentum gap about \(0.305875|\lambda|\) for length ten. This is a thin-cylinder theorem, not evidence for a three-dimensional Coulomb pole (higher-form LSM context: \url{https://arxiv.org/abs/1805.05367}). \C{L2965}
+The two-source current Ward identity is also exact. The conditional locally stable response bound is
+\[
+ K_{mm}(i\nu)\le
+ \left[\sqrt{|\lambda|\sum_p(\operatorname{curl}a)_p^2}
+       +\sqrt{\nu\operatorname{Var}(D)}\right]^2 .
+\]
+All native joint response controls obey it. Finite-frequency relative matter response cannot by itself establish a shared photon pole. \C{L2966} The fourth-order pure-ring Lieb--Robinson upper velocity \(26e|\lambda|\) in plaquette-chain units is parametrically below the gapped primitive carrier scale in the controlled perturbative regime. A common cone therefore needs a different scaling mechanism or dynamics. \C{L2967}
+
+\subsection{Finite curvature compensation: reciprocal evolution is not refoliation}
+On the active curl-Poisson matter space, independently sampled edge and face energy smearings generate rank-one shifts \(v_f e_e^T\). Commutators along incidence paths yield all such matrices; the generated algebra is \(\mathfrak{gl}(r)\), requiring a full positive Hodge metric orbit of dimension \(r(r+1)/2\). At 216 cells this is 92665 rather than 1296 local tensor variables. \C{L2968}
+Even with a single scalar lapse interpolated from actual vertices, the exact modular stress rank on the 27-cell cubic complex increases from 159 to at least 163 in four nested brackets; all six-component local metric variations have dimension at most 162. The result at two primes is a rational lower bound and excludes this particular natural congruence closure. \C{L2969}
+We implemented a contrasting local canonical model with log metric fields, reciprocal electric and magnetic stresses and exact split flows. Both Gauss laws survive numerically to \(2.53\times10^{-15}\), with second-order energy convergence and actual metric response. Nevertheless twenty exact positive-lapse tests violate the strong finite refoliation identity. \C{L2970} Full nonlocal canonical metric compensation closes the congruence algebra, but a single inverse-linked Hodge metric overgauges the matter to radial motion. Two independent Hodge tensors reproduce the original flat cubic curl spectrum at the cost of nonlocal storage. \C{L2971}
+This strengthens the case for evolving incidence and local transport rather than asking a fixed-complex matter shift algebra to act as a local spacetime gauge symmetry.
+
+\subsection{A falsifiable quantum temporal resource bound}
+For a normalized stabilizer process with \(e\) coherent predictive qudits crossing one cut, any causal implementation with coherent dimension at most \(D\) across that cut, even with unlimited classical memory and arbitrary nonstabilizer operations, has optimal normalized Choi trace distance
+\[
+ \boxed{\delta_{\min}=\max(0,1-D/q^e)}.
+\]
+Schmidt number bounds the Bell fidelity; a finite uniform subset compression attains the bound. This is exact at one specified cut, not an automatic simultaneous optimal approximation. \C{L2972}
+When \(q=3,e=2\), the predictive Weyl axes are exactly the forty points and forty compatible lines of W(3,3). A single retained qutrit can pass at most \(11/20\) of the uniform one-axis games and \(2/5\) of the compatible-line games, versus unit acceptance for the target. The causal 729-dimensional Choi circuits and arbitrary small-rank controls support the sharp bounds. This is a concrete possible experiment on temporal reuse under trusted testers and no quantum bypass, not a proof of single-photon ontology. \C{L2973}
+
+\subsection{The bicubic moves from finite-field screening to characteristic zero}
+For the actual parallel support-16960 seed-one visible monad, explicit rational coefficients with denominators dividing four solve the apolar syzygies and \(fg=0\). Their reduction is exactly the original prime-seven data. The previous full algebraic-closure Jacobian, tear and fixed-eigenspace rank certificates therefore persist over the rational lift, establishing smoothness, freeness and bundle regularity over characteristic zero. \C{L2974}
+The exact rational cohomology computations preserve the stated visible spectrum and stability gate, with three families and one Higgs pair after the Wilson projection. \C{L2975} The holomorphic up matrix is \(\operatorname{diag}(3,5,0)\) in the supplied polynomial basis; its dimensions and zero are meaningful, but this is not a Hermitian kinetic normalization or a physical mass ratio. \C{L2976}
+For the hidden symplectic monad, explicit Koszul--Cech lifting computes the higher differential of rank three in each of the three characters. This resolves the possible extra vector modes and gives the positive Spin(9) one-loop coefficient three for the specified matter spectrum. Rank specialization transfers the full rank certificate in the stated rational family. \C{L2977}
+For the visible lift, all twenty-seven triple QQ associators are constructed by solving the polynomial QQ primitives. Their classes lie in the Qd span in the row-zero quotient; Ud classes vanish already there. \C{L2978} The actual characteristic-zero incoming higher differential reduces both spans to the same one-dimensional line. Thus their holomorphic tree-level QQQL contribution vanishes on the three-dimensional lepton annihilator of the Qd coupling. This is an algebraic massive-mode elimination, not a full physical proton lifetime or a proof controlling arbitrary supersymmetry-breaking and higher-energy channels. \C{L2979} The exact cubic quotient also certifies down rank two, charged-lepton rank three, and the absence of the stated cubic R-parity-violating terms for the lepton annihilator. \C{L2980} However, the independent right-handed \(uude\) Massey association survives: twenty-seven \(u,e,u\) classes span a nonzero line with no incoming differential in its deck character. Its perfect dual pairing gives an unprotected holomorphic dimension-five direction. We cannot claim complete proton protection. \C{L2981}
+
+\paragraph{Parallel reconciliation.} The immediately preceding six-swap reflected rank and gap packet was replayed through its own entry point: law, routing, records, certificate, frames, echo, flavor and links all passed. Its full spatial rank and global gap certificates are compatible with the two distinct new mechanisms, but neither its positive address orbit nor our new collision and polar sectors is automatically a physically selected vacuum. This section preserves the parallel certificate rather than conflating it with the present new code. All detailed assumptions, proofs, source links and frozen verifiers are in the new research packet. The complete microscopic law, continuum gravitational constraint algebra, chiral gauge dynamics, normalized physical masses and measured fundamental constants remain open.

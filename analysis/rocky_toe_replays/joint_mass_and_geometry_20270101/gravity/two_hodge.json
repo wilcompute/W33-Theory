@@ -1,0 +1,44 @@
+{
+  "cubic_flat_controls": [
+    {
+      "L": 3,
+      "r": 52,
+      "flat_matrix_energy_and_flow_residual": 6.230325533309588e-14
+    },
+    {
+      "L": 4,
+      "r": 126,
+      "flat_matrix_energy_and_flow_residual": 9.58234667928398e-14
+    }
+  ],
+  "canonical_controls": [
+    {
+      "r": 2,
+      "moment_shell_residual": 0.0,
+      "metric_evolution_constraint_residual": 2.842170943040401e-14,
+      "regular_reduced_canonical_pairs": 4,
+      "extra_hodge_coordinate_count": 6
+    },
+    {
+      "r": 3,
+      "moment_shell_residual": 0.0,
+      "metric_evolution_constraint_residual": 2.8421709430404007e-13,
+      "regular_reduced_canonical_pairs": 6,
+      "extra_hodge_coordinate_count": 12
+    },
+    {
+      "r": 5,
+      "moment_shell_residual": 7.105427357601002e-15,
+      "metric_evolution_constraint_residual": 1.0231815394945443e-12,
+      "regular_reduced_canonical_pairs": 10,
+      "extra_hodge_coordinate_count": 30
+    },
+    {
+      "r": 8,
+      "moment_shell_residual": 2.842170943040401e-14,
+      "metric_evolution_constraint_residual": 4.320099833421409e-12,
+      "regular_reduced_canonical_pairs": 16,
+      "extra_hodge_coordinate_count": 72
+    }
+  ]
+}

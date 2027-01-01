@@ -1,0 +1,505 @@
+{
+  "scope": "Projected exact CAR light + supplied pure ring + supplied staggered gap; two jointly rephasable probes, not internal photon stiffness.",
+  "controls": [
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "states": 108,
+      "ring_over_t": 0.001,
+      "delta_over_t": 0,
+      "static_K_over_t": [
+        [
+          5.111376892741326e-05,
+          -5.1113768927526574e-05
+        ],
+        [
+          -5.111376892754182e-05,
+          5.111376892752651e-05
+        ]
+      ],
+      "curl_bound_over_t": 0.0009999999999999998,
+      "electric_variance": 0.10052411507833994,
+      "rows": [
+        {
+          "nu_over_t": 0.03,
+          "K_over_t": [
+            [
+              0.0001338382293286644,
+              -5.109545261002507e-05
+            ],
+            [
+              -5.1095452609956605e-05,
+              5.1113778205715e-05
+            ]
+          ],
+          "Ward_error": 7.383416794626285e-17,
+          "common_kernel_over_t": 8.276110231439772e-05,
+          "common_upper_over_t": 0.003015723452350198,
+          "cauchy_squared_left": 3.35827459900115e-16,
+          "cauchy_squared_upper": 7.678731067217293e-16,
+          "positive_static_stable_upper_over_t": 0.007488891143291826
+        },
+        {
+          "nu_over_t": 0.1,
+          "K_over_t": [
+            [
+              0.0009680760512587039,
+              -5.0910989940981204e-05
+            ],
+            [
+              -5.09109899409135e-05,
+              5.1113871678710065e-05
+            ]
+          ],
+          "Ward_error": 6.766898570011322e-17,
+          "common_kernel_over_t": 0.0009173679430555193,
+          "common_upper_over_t": 0.010052411507833994,
+          "cauchy_squared_left": 4.116099953135293e-14,
+          "cauchy_squared_upper": 9.426064190139464e-14,
+          "positive_static_stable_upper_over_t": 0.01739351914225686
+        },
+        {
+          "nu_over_t": 0.3,
+          "K_over_t": [
+            [
+              0.008134777803336712,
+              -4.9344977062657426e-05
+            ],
+            [
+              -4.9344977062596155e-05,
+              5.1114667704011566e-05
+            ]
+          ],
+          "Ward_error": 2.0816681711721685e-16,
+          "common_kernel_over_t": 0.00808720251691547,
+          "common_upper_over_t": 0.030157234523501983,
+          "cauchy_squared_left": 3.131804966313291e-12,
+          "cauchy_squared_upper": 7.268587452069038e-12,
+          "positive_static_stable_upper_over_t": 0.04214035512258529
+        },
+        {
+          "nu_over_t": 1.0,
+          "K_over_t": [
+            [
+              0.0736062964903858,
+              -3.656706615513493e-05
+            ],
+            [
+              -3.656706615511342e-05,
+              5.112137920761712e-05
+            ]
+          ],
+          "Ward_error": 1.3877787807814457e-16,
+          "common_kernel_over_t": 0.07358428373728317,
+          "common_upper_over_t": 0.10052411507833994,
+          "cauchy_squared_left": 2.1182802843027946e-10,
+          "cauchy_squared_upper": 5.599970095072252e-10,
+          "positive_static_stable_upper_over_t": 0.12157645809139853
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "states": 108,
+      "ring_over_t": 0.01,
+      "delta_over_t": 1,
+      "static_K_over_t": [
+        [
+          0.0012052484460194357,
+          -0.0012052484460195727
+        ],
+        [
+          -0.0012052484460195268,
+          0.0012052484460195725
+        ]
+      ],
+      "curl_bound_over_t": 0.009999999999999998,
+      "electric_variance": 0.1192761802703501,
+      "rows": [
+        {
+          "nu_over_t": 0.03,
+          "K_over_t": [
+            [
+              0.0013496613840471294,
+              -0.0012040255149410426
+            ],
+            [
+              -0.00120402551494104,
+              0.0012052644291427287
+            ]
+          ],
+          "Ward_error": 5.914593901451548e-16,
+          "common_kernel_over_t": 0.0001468747833077756,
+          "common_upper_over_t": 0.003578285408110503,
+          "cauchy_squared_left": 1.5349083991459989e-12,
+          "cauchy_squared_upper": 2.3475177501403852e-12,
+          "positive_static_stable_upper_over_t": 0.02554203968193358
+        },
+        {
+          "nu_over_t": 0.1,
+          "K_over_t": [
+            [
+              0.002798111447500695,
+              -0.0011917996608247126
+            ],
+            [
+              -0.0011917996608247212,
+              0.0012054242541593683
+            ]
+          ],
+          "Ward_error": 6.201636426617085e-16,
+          "common_kernel_over_t": 0.0016199363800106297,
+          "common_upper_over_t": 0.01192761802703501,
+          "cauchy_squared_left": 1.856295435345101e-10,
+          "cauchy_squared_upper": 2.847980015572045e-10,
+          "positive_static_stable_upper_over_t": 0.04377034498777416
+        },
+        {
+          "nu_over_t": 0.3,
+          "K_over_t": [
+            [
+              0.014693535831574622,
+              -0.0010942229855085864
+            ],
+            [
+              -0.0010942229855085816,
+              0.001206702609611736
+            ]
+          ],
+          "Ward_error": 1.9255430583342559e-16,
+          "common_kernel_over_t": 0.01371179247016919,
+          "common_upper_over_t": 0.03578285408110503,
+          "cauchy_squared_left": 1.2651665838386894e-08,
+          "cauchy_squared_upper": 1.9939189393419998e-08,
+          "positive_static_stable_upper_over_t": 0.08361556695295973
+        },
+        {
+          "nu_over_t": 1.0,
+          "K_over_t": [
+            [
+              0.09733347556763872,
+              -0.0005710378463847827
+            ],
+            [
+              -0.000571037846384783,
+              0.001213714192240826
+            ]
+          ],
+          "Ward_error": 2.220446049250313e-16,
+          "common_kernel_over_t": 0.09740511406710999,
+          "common_upper_over_t": 0.1192761802703501,
+          "cauchy_squared_left": 4.130328855228761e-07,
+          "cauchy_squared_upper": 8.24606976344397e-07,
+          "positive_static_stable_upper_over_t": 0.19834894777545303
+        }
+      ]
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "states": 108,
+      "ring_over_t": 0.1,
+      "delta_over_t": 4,
+      "static_K_over_t": [
+        [
+          0.009545220492677947,
+          -0.009545220492677727
+        ],
+        [
+          -0.009545220492676264,
+          0.009545220492677989
+        ]
+      ],
+      "curl_bound_over_t": 0.09999999999999998,
+      "electric_variance": 0.09369590341808999,
+      "rows": [
+        {
+          "nu_over_t": 0.03,
+          "K_over_t": [
+            [
+              0.009568654690536804,
+              -0.009478533504353449
+            ],
+            [
+              -0.009478533504353459,
+              0.00981237675440965
+            ]
+          ],
+          "Ward_error": 2.899156609226239e-16,
+          "common_kernel_over_t": 0.00042396443623954685,
+          "common_upper_over_t": 0.0028108771025426994,
+          "cauchy_squared_left": 1.1145131560808072e-07,
+          "cauchy_squared_upper": 1.1326475389292877e-07,
+          "positive_static_stable_upper_over_t": 0.1363422182778831
+        },
+        {
+          "nu_over_t": 0.1,
+          "K_over_t": [
+            [
+              0.009791113431141751,
+              -0.00886219921297251
+            ],
+            [
+              -0.008862199212972488,
+              0.012281312339567935
+            ]
+          ],
+          "Ward_error": 5.035034889022683e-16,
+          "common_kernel_over_t": 0.004348027344764688,
+          "common_upper_over_t": 0.009369590341809,
+          "cauchy_squared_left": 1.1690334572457295e-05,
+          "cauchy_squared_upper": 1.1896602168065205e-05,
+          "positive_static_stable_upper_over_t": 0.17058916349226141
+        },
+        {
+          "nu_over_t": 0.3,
+          "K_over_t": [
+            [
+              0.011131162200018613,
+              -0.005901471911693103
+            ],
+            [
+              -0.005901471911693067,
+              0.024133400804255453
+            ]
+          ],
+          "Ward_error": 2.1597307275911248e-16,
+          "common_kernel_over_t": 0.023461619180887898,
+          "common_upper_over_t": 0.028108771025426995,
+          "cauchy_squared_left": 0.0003324032311434511,
+          "cauchy_squared_upper": 0.00034226233101235703,
+          "positive_static_stable_upper_over_t": 0.2341441821396901
+        },
+        {
+          "nu_over_t": 1.0,
+          "K_over_t": [
+            [
+              0.018550664667018157,
+              -0.002316531594146337
+            ],
+            [
+              -0.0023165315941463416,
+              0.03830858741452171
+            ]
+          ],
+          "Ward_error": 1.5612511283791264e-16,
+          "common_kernel_over_t": 0.052226188893247184,
+          "common_upper_over_t": 0.09369590341808999,
+          "cauchy_squared_left": 0.0012954280821770162,
+          "cauchy_squared_upper": 0.0015022010340659878,
+          "positive_static_stable_upper_over_t": 0.38728919195680966
+        }
+      ]
+    },
+    {
+      "shape": [
+        3,
+        2,
+        2
+      ],
+      "states": 9792,
+      "ring_over_t": 0.01,
+      "delta_over_t": 0,
+      "static_K_over_t": [
+        [
+          0.0007929148900440719,
+          -0.000792914890037351
+        ],
+        [
+          -0.0007929148900347364,
+          0.0007929148900340586
+        ]
+      ],
+      "curl_bound_over_t": 0.004,
+      "electric_variance": 0.10245216797120715,
+      "rows": [
+        {
+          "nu_over_t": 0.03,
+          "K_over_t": [
+            [
+              0.0009285032085563638,
+              -0.0007859576112988553
+            ],
+            [
+              -0.000785957611297779,
+              0.0007936932144824796
+            ]
+          ],
+          "Ward_error": 8.5949314072159e-15,
+          "common_kernel_over_t": 0.0001502812004422091,
+          "common_upper_over_t": 0.0030735650391362146,
+          "cauchy_squared_left": 5.983955663114962e-11,
+          "cauchy_squared_upper": 1.1696753244221725e-10,
+          "positive_static_stable_upper_over_t": 0.014086199396221959
+        },
+        {
+          "nu_over_t": 0.1,
+          "K_over_t": [
+            [
+              0.002219639643343152,
+              -0.0007244260901671476
+            ],
+            [
+              -0.0007244260901664952,
+              0.0008005563084722665
+            ]
+          ],
+          "Ward_error": 1.0388825216756103e-14,
+          "common_kernel_over_t": 0.0015713437714817758,
+          "common_upper_over_t": 0.010245216797120716,
+          "cauchy_squared_left": 5.795810139284402e-09,
+          "cauchy_squared_upper": 1.2007295268163942e-08,
+          "positive_static_stable_upper_over_t": 0.02704847688015938
+        },
+        {
+          "nu_over_t": 0.3,
+          "K_over_t": [
+            [
+              0.010765436228392766,
+              -0.00048098667455534136
+            ],
+            [
+              -0.0004809866745533944,
+              0.0008269794527009418
+            ]
+          ],
+          "Ward_error": 1.24310284288498e-14,
+          "common_kernel_over_t": 0.010630442331984971,
+          "common_upper_over_t": 0.030735650391362144,
+          "cauchy_squared_left": 1.1971100253025794e-07,
+          "cauchy_squared_upper": 3.6212136899458927e-07,
+          "positive_static_stable_upper_over_t": 0.05691154735770365
+        },
+        {
+          "nu_over_t": 1.0,
+          "K_over_t": [
+            [
+              0.06976533979325161,
+              -0.000202436568042312
+            ],
+            [
+              -0.0002024365680416283,
+              0.000850269207209243
+            ]
+          ],
+          "Ward_error": 8.826273045769994e-15,
+          "common_kernel_over_t": 0.07021073586437691,
+          "common_upper_over_t": 0.10245216797120715,
+          "cauchy_squared_left": 4.196871283708768e-07,
+          "cauchy_squared_upper": 4.026888813868565e-06,
+          "positive_static_stable_upper_over_t": 0.1469396313091259
+        }
+      ]
+    },
+    {
+      "shape": [
+        3,
+        2,
+        2
+      ],
+      "states": 9792,
+      "ring_over_t": 0.01,
+      "delta_over_t": 2,
+      "static_K_over_t": [
+        [
+          0.0011280851312861495,
+          -0.0011280851312884465
+        ],
+        [
+          -0.0011280851312876667,
+          0.0011280851312897833
+        ]
+      ],
+      "curl_bound_over_t": 0.004,
+      "electric_variance": 0.0832464287058027,
+      "rows": [
+        {
+          "nu_over_t": 0.03,
+          "K_over_t": [
+            [
+              0.001376300371435879,
+              -0.0010997887432113852
+            ],
+            [
+              -0.0010997887432109593,
+              0.0011322256303623562
+            ]
+          ],
+          "Ward_error": 2.6867139697912823e-15,
+          "common_kernel_over_t": 0.0003089485153758907,
+          "common_upper_over_t": 0.002497392861174081,
+          "cauchy_squared_left": 1.0521516480724564e-09,
+          "cauchy_squared_upper": 1.2792010413866492e-09,
+          "positive_static_stable_upper_over_t": 0.012818649522533853
+        },
+        {
+          "nu_over_t": 0.1,
+          "K_over_t": [
+            [
+              0.003367352899625864,
+              -0.0008888977592076137
+            ],
+            [
+              -0.0008888977592067899,
+              0.0011624261379285148
+            ]
+          ],
+          "Ward_error": 6.063725910276929e-15,
+          "common_kernel_over_t": 0.002751983519139975,
+          "common_upper_over_t": 0.008324642870580271,
+          "cauchy_squared_left": 7.481777396613535e-08,
+          "cauchy_squared_upper": 9.450588430046546e-08,
+          "positive_static_stable_upper_over_t": 0.02386562575460208
+        },
+        {
+          "nu_over_t": 0.3,
+          "K_over_t": [
+            [
+              0.01055929172611042,
+              -0.0003918843174839142
+            ],
+            [
+              -0.00039188431748465673,
+              0.0012272164966749338
+            ]
+          ],
+          "Ward_error": 1.4651474478100113e-14,
+          "common_kernel_over_t": 0.011002739587816782,
+          "common_upper_over_t": 0.02497392861174081,
+          "cauchy_squared_left": 6.977798495907771e-07,
+          "cauchy_squared_upper": 1.090716598317525e-06,
+          "positive_static_stable_upper_over_t": 0.04896349733614937
+        },
+        {
+          "nu_over_t": 1.0,
+          "K_over_t": [
+            [
+              0.04005430658441761,
+              -0.00011215791693913746
+            ],
+            [
+              -0.0001121579169402232,
+              0.0012586240555376741
+            ]
+          ],
+          "Ward_error": 1.9734214262712158e-14,
+          "common_kernel_over_t": 0.041088614806075924,
+          "common_upper_over_t": 0.0832464287058027,
+          "cauchy_squared_left": 1.3143846069505494e-06,
+          "cauchy_squared_upper": 5.36366357562111e-06,
+          "positive_static_stable_upper_over_t": 0.12374222105633054
+        }
+      ]
+    }
+  ]
+}

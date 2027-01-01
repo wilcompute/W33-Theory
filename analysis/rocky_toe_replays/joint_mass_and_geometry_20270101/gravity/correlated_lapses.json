@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "L": 3,
+      "d": 2,
+      "modulus": 1009,
+      "active_rank": 8,
+      "initial_independent_shift_rank": 18,
+      "generated_shift_rank": 63,
+      "gl_rank": 64,
+      "sl_rank": 63,
+      "rank_by_closure_round": [
+        18,
+        57,
+        63,
+        63
+      ],
+      "initial_modular_traces": [
+        0
+      ],
+      "positive_interpolation": "vertex averages"
+    },
+    {
+      "L": 3,
+      "d": 2,
+      "modulus": 1013,
+      "active_rank": 8,
+      "initial_independent_shift_rank": 18,
+      "generated_shift_rank": 63,
+      "gl_rank": 64,
+      "sl_rank": 63,
+      "rank_by_closure_round": [
+        18,
+        57,
+        63,
+        63
+      ],
+      "initial_modular_traces": [
+        0
+      ],
+      "positive_interpolation": "vertex averages"
+    },
+    {
+      "L": 4,
+      "d": 2,
+      "modulus": 1009,
+      "active_rank": 15,
+      "initial_independent_shift_rank": 32,
+      "generated_shift_rank": 179,
+      "gl_rank": 225,
+      "sl_rank": 224,
+      "rank_by_closure_round": [
+        32,
+        104,
+        168,
+        179,
+        179
+      ],
+      "initial_modular_traces": [
+        0
+      ],
+      "positive_interpolation": "vertex averages"
+    },
+    {
+      "L": 4,
+      "d": 2,
+      "modulus": 1013,
+      "active_rank": 15,
+      "initial_independent_shift_rank": 32,
+      "generated_shift_rank": 179,
+      "gl_rank": 225,
+      "sl_rank": 224,
+      "rank_by_closure_round": [
+        32,
+        104,
+        168,
+        179,
+        179
+      ],
+      "initial_modular_traces": [
+        0
+      ],
+      "positive_interpolation": "vertex averages"
+    }
+  ],
+  "stress_rank_3d": [
+    {
+      "L": 3,
+      "d": 3,
+      "modulus": 1009,
+      "active_rank": 52,
+      "initial_stress_rank": 159,
+      "rank_after_sampled_nested_shifts_lower_bound": 163,
+      "local_metric_dimension": 162,
+      "sampled_brackets": 4
+    },
+    {
+      "L": 3,
+      "d": 3,
+      "modulus": 1013,
+      "active_rank": 52,
+      "initial_stress_rank": 159,
+      "rank_after_sampled_nested_shifts_lower_bound": 163,
+      "local_metric_dimension": 162,
+      "sampled_brackets": 4
+    }
+  ]
+}

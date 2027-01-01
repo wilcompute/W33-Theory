@@ -1,0 +1,91 @@
+{
+  "chain_d2_checks": 408,
+  "rows": [
+    {
+      "ch": 0,
+      "source_dimension": 2,
+      "history_sizes": [
+        [
+          33,
+          245,
+          862,
+          1632,
+          1128,
+          152
+        ],
+        [
+          33,
+          246,
+          866,
+          1641,
+          1133,
+          151
+        ]
+      ],
+      "source_matrices": [
+        [
+          46,
+          20
+        ],
+        [
+          32,
+          46
+        ]
+      ],
+      "cycle_dimension": 22,
+      "boundary_dimension": 20,
+      "differential_rank": 1,
+      "Qd_surviving_rank": 1,
+      "Massey_surviving_rank": 1,
+      "Massey_plus_Qd_surviving_rank": 1,
+      "down_matrix": [
+        [
+          "0",
+          "1",
+          "-36176366582339976/621449761894727"
+        ],
+        [
+          "0",
+          "7536743037987495/621449761894727",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "down_rank": 2,
+      "e_times_bar_projected_ranks": [
+        1,
+        1,
+        1
+      ],
+      "lepton_rank": 3
+    },
+    {
+      "ch": 2,
+      "source_dimension": 0,
+      "history_sizes": [],
+      "source_matrices": [
+        [
+          44,
+          18
+        ],
+        [
+          33,
+          44
+        ]
+      ],
+      "cycle_dimension": 18,
+      "boundary_dimension": 18,
+      "differential_rank": 0,
+      "RRRR_surviving_rank": 1,
+      "first_nonzero_RRRR": [
+        1,
+        0,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "fundamental_cycles": {
+    "routes": [
+      {
+        "edge": 2,
+        "route": [
+          12,
+          5,
+          7,
+          1,
+          10,
+          0
+        ],
+        "word": [
+          6
+        ],
+        "rooted_oriented_paths": 12
+      },
+      {
+        "edge": 10,
+        "route": [
+          8,
+          0,
+          10,
+          1,
+          7,
+          3
+        ],
+        "word": [
+          7
+        ],
+        "rooted_oriented_paths": 12
+      },
+      {
+        "edge": 12,
+        "route": [
+          8,
+          0,
+          10,
+          1,
+          11,
+          4
+        ],
+        "word": [
+          8
+        ],
+        "rooted_oriented_paths": 12
+      }
+    ],
+    "c_lower": "124777055102996067/550000000000000000000",
+    "c_lower_float": 0.00022686737291453831,
+    "J": "1/100000",
+    "reserve_half_positive": 2.343368645726915e-05,
+    "residual_loop_coefficients_retained_fraction_lower": 0.5,
+    "defect_margin": 7079.9994,
+    "kinetic_offset_per_sheet_asymptotic": 4e-05
+  },
+  "permutation_bound_census": [
+    {
+      "n": 2,
+      "permutations": 2,
+      "anchor_types": 2,
+      "commutator_move_checks": 4,
+      "core_move_checks": 2,
+      "max_down_bound_utilization": 0.0,
+      "max_same_bound_utilization": 0.5,
+      "operator_controls": [
+        {
+          "anchor_cycle_type": [
+            1,
+            1
+          ],
+          "largest_operator_bound_slack": -73.0
+        },
+        {
+          "anchor_cycle_type": [
+            2
+          ],
+          "largest_operator_bound_slack": -36.99999999999999
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "permutations": 6,
+      "anchor_types": 3,
+      "commutator_move_checks": 54,
+      "core_move_checks": 18,
+      "max_down_bound_utilization": 0.1,
+      "max_same_bound_utilization": 0.25,
+      "operator_controls": [
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            1
+          ],
+          "largest_operator_bound_slack": -135.0
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            2
+          ],
+          "largest_operator_bound_slack": -82.97753376103248
+        },
+        {
+          "anchor_cycle_type": [
+            3
+          ],
+          "largest_operator_bound_slack": -56.90011086488129
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "permutations": 24,
+      "anchor_types": 5,
+      "commutator_move_checks": 720,
+      "core_move_checks": 144,
+      "max_down_bound_utilization": 0.125,
+      "max_same_bound_utilization": 0.5,
+      "operator_controls": [
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_operator_bound_slack": -214.00000000000006
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            2
+          ],
+          "largest_operator_bound_slack": -145.9661042517587
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            3
+          ],
+          "largest_operator_bound_slack": -111.90000000004329
+        },
+        {
+          "anchor_cycle_type": [
+            2,
+            2
+          ],
+          "largest_operator_bound_slack": -73.94938330411331
+        },
+        {
+          "anchor_cycle_type": [
+            4
+          ],
+          "largest_operator_bound_slack": -75.93967030241353
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "permutations": 120,
+      "anchor_types": 7,
+      "commutator_move_checks": 8400,
+      "core_move_checks": 1200,
+      "max_down_bound_utilization": 0.14285714285714285,
+      "max_same_bound_utilization": 0.3333333333333333,
+      "operator_controls": [
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_operator_bound_slack": -310.00000000000006
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "largest_operator_bound_slack": -225.9591837902251
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            3
+          ],
+          "largest_operator_bound_slack": -183.89970752823848
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            2,
+            2
+          ],
+          "largest_operator_bound_slack": -137.93274643952256
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            4
+          ],
+          "largest_operator_bound_slack": -139.9253789432663
+        },
+        {
+          "anchor_cycle_type": [
+            2,
+            3
+          ],
+          "largest_operator_bound_slack": -93.9098454189226
+        },
+        {
+          "anchor_cycle_type": [
+            5
+          ],
+          "largest_operator_bound_slack": -94.94155698624695
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "permutations": 720,
+      "anchor_types": 11,
+      "commutator_move_checks": 118800,
+      "core_move_checks": 10800,
+      "max_down_bound_utilization": 0.125,
+      "max_same_bound_utilization": 0.5,
+      "operator_controls": [
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_operator_bound_slack": -423.0
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "largest_operator_bound_slack": -322.9545440645931
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "largest_operator_bound_slack": -272.8994107024411
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "largest_operator_bound_slack": -218.9214319358373
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            1,
+            4
+          ],
+          "largest_operator_bound_slack": -220.91552016825082
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            2,
+            3
+          ],
+          "largest_operator_bound_slack": -166.89703453770304
+        },
+        {
+          "anchor_cycle_type": [
+            1,
+            5
+          ],
+          "largest_operator_bound_slack": -167.92353671306455
+        },
+        {
+          "anchor_cycle_type": [
+            2,
+            2,
+            2
+          ],
+          "largest_operator_bound_slack": -110.89914495955641
+        },
+        {
+          "anchor_cycle_type": [
+            2,
+            4
+          ],
+          "largest_operator_bound_slack": -112.92674648370769
+        },
+        {
+          "anchor_cycle_type": [
+            3,
+            3
+          ],
+          "largest_operator_bound_slack": -113.86216679191492
+        },
+        {
+          "anchor_cycle_type": [
+            6
+          ],
+          "largest_operator_bound_slack": -113.92903181778355
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "permutations": 5040,
+      "anchor_types": 15,
+      "commutator_move_checks": 1587600,
+      "core_move_checks": 105840,
+      "max_down_bound_utilization": 0.14285714285714285,
+      "max_same_bound_utilization": 0.375,
+      "operator_controls": []
+    },
+    {
+      "n": 8,
+      "permutations": 40320,
+      "anchor_types": 22,
+      "commutator_move_checks": 24837120,
+      "core_move_checks": 1128960,
+      "max_down_bound_utilization": 0.14285714285714285,
+      "max_same_bound_utilization": 0.5,
+      "operator_controls": []
+    }
+  ],
+  "physical_quantum_controls": [
+    {
+      "n": 2,
+      "active_cotree_generators": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "states": 256,
+      "ground_static_energy": -217.6951846824258,
+      "max_static_potential": 254505876.09580418,
+      "operator_bound_controls": 256,
+      "quantum_controls": [
+        {
+          "J": 1e-05,
+          "shifted_ground_excess": -1.1343374861473749e-07,
+          "defects_per_sheet": 3.147593049307676e-26,
+          "residual_fixed_points_per_sheet": 1.0000000016014272,
+          "flat_probability": 1.0000000000000004,
+          "normalized_adjacency_expectation": 0.00010026786753317753,
+          "gap": 7.63508176326879e-08,
+          "normalized_ground_residual": 5.564051136994767e-16
+        },
+        {
+          "J": 1.0,
+          "shifted_ground_excess": -1.372325167826982,
+          "defects_per_sheet": 3.147271379638104e-16,
+          "residual_fixed_points_per_sheet": 1.3608577605367715,
+          "flat_probability": 0.9999999999999983,
+          "normalized_adjacency_expectation": 0.7440296932456907,
+          "gap": 0.9308008479223521,
+          "normalized_ground_residual": 4.39883056122024e-16
+        },
+        {
+          "J": 100.0,
+          "shifted_ground_excess": -149.8585327731437,
+          "defects_per_sheet": 3.147271385125169e-12,
+          "residual_fixed_points_per_sheet": 1.4982464960905773,
+          "flat_probability": 0.9999999999993223,
+          "normalized_adjacency_expectation": 0.7500000909715598,
+          "gap": 99.92075043405885,
+          "normalized_ground_residual": 3.6189683911042153e-16
+        },
+        {
+          "J": 10000.0,
+          "shifted_ground_excess": -15000.77227070736,
+          "defects_per_sheet": 3.147271393307576e-08,
+          "residual_fixed_points_per_sheet": 1.4999824225586804,
+          "flat_probability": 0.9999999932308388,
+          "normalized_adjacency_expectation": 0.750091399173144,
+          "gap": 9999.920625659584,
+          "normalized_ground_residual": 3.344453457751952e-16
+        },
+        {
+          "J": 1000000.0,
+          "shifted_ground_excess": -1509139.875341444,
+          "defects_per_sheet": 0.00031473680716076984,
+          "residual_fixed_points_per_sheet": 1.4999998242280332,
+          "flat_probability": 0.9999323078170667,
+          "normalized_adjacency_expectation": 0.7591401085752512,
+          "gap": 999999.9206285382,
+          "normalized_ground_residual": 5.027400101701955e-16
+        },
+        {
+          "J": 100000000.0,
+          "shifted_ground_excess": -246940193.2100624,
+          "defects_per_sheet": 3.303806756470718,
+          "residual_fixed_points_per_sheet": 1.4999999989546409,
+          "flat_probability": 0.4105776772840094,
+          "normalized_adjacency_expectation": 1.7135732286361365,
+          "gap": 76908548.71593747,
+          "normalized_ground_residual": 5.016381440851281e-16
+        },
+        {
+          "J": 1000000000.0,
+          "shifted_ground_excess": -3813379216.651857,
+          "defects_per_sheet": 6.359738185249573,
+          "residual_fixed_points_per_sheet": 1.4999999999607172,
+          "flat_probability": 0.04002431692877932,
+          "normalized_adjacency_expectation": 1.9989580842067651,
+          "gap": 954466636.1307411,
+          "normalized_ground_residual": 1.5333977848963749e-15
+        },
+        {
+          "J": 10000000000.0,
+          "shifted_ground_excess": -39811579872.37793,
+          "defects_per_sheet": 6.486806956158109,
+          "residual_fixed_points_per_sheet": 1.4999999999962976,
+          "flat_probability": 0.03201807075547938,
+          "normalized_adjacency_expectation": 1.9999904006745832,
+          "gap": 9954718810.811024,
+          "normalized_ground_residual": 7.939176598243559e-16
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "active_cotree_generators": [
+        6,
+        7,
+        8
+      ],
+      "states": 216,
+      "ground_static_energy": -326.7104178029346,
+      "max_static_potential": 27515021.4603576,
+      "operator_bound_controls": 216,
+      "quantum_controls": [
+        {
+          "J": 1e-05,
+          "shifted_ground_excess": -9.475711015541829e-09,
+          "defects_per_sheet": 5.628441076605043e-25,
+          "residual_fixed_points_per_sheet": 1.1476293118121271e-14,
+          "flat_probability": 1.0000000000000016,
+          "normalized_adjacency_expectation": 3.4420832382812286e-13,
+          "gap": 4.630639769471653e-09,
+          "normalized_ground_residual": 5.636866880195477e-16
+        },
+        {
+          "J": 1.0,
+          "shifted_ground_excess": -0.9184311480768484,
+          "defects_per_sheet": 1.0114652579090348e-14,
+          "residual_fixed_points_per_sheet": 2.218013692701023,
+          "flat_probability": 0.9999999999999882,
+          "normalized_adjacency_expectation": 0.48569454633433184,
+          "gap": 0.4681216968936416,
+          "normalized_ground_residual": 1.0882522797529443e-16
+        },
+        {
+          "J": 100.0,
+          "shifted_ground_excess": -147.43007423853985,
+          "defects_per_sheet": 9.028077323276198e-11,
+          "residual_fixed_points_per_sheet": 2.311828134798041,
+          "flat_probability": 0.9999999999110246,
+          "normalized_adjacency_expectation": 0.4933904702062383,
+          "gap": 59.676867906678126,
+          "normalized_ground_residual": 1.629682649978045e-16
+        },
+        {
+          "J": 10000.0,
+          "shifted_ground_excess": -14809.258593245944,
+          "defects_per_sheet": 9.017559726834593e-07,
+          "residual_fixed_points_per_sheet": 2.3126965874513474,
+          "flat_probability": 0.9999991113196507,
+          "normalized_adjacency_expectation": 0.49393719868744795,
+          "gap": 5984.7270420153945,
+          "normalized_ground_residual": 2.0320545764467128e-16
+        },
+        {
+          "J": 1000000.0,
+          "shifted_ground_excess": -1563622.0946296018,
+          "defects_per_sheet": 0.009148836363716821,
+          "residual_fixed_points_per_sheet": 2.27751378454414,
+          "flat_probability": 0.9910637316440266,
+          "normalized_adjacency_expectation": 0.5491779346624701,
+          "gap": 621337.9125527699,
+          "normalized_ground_residual": 1.1115953945809839e-16
+        },
+        {
+          "J": 100000000.0,
+          "shifted_ground_excess": -286806189.42017555,
+          "defects_per_sheet": 1.3761930329470122,
+          "residual_fixed_points_per_sheet": 1.0654100079936908,
+          "flat_probability": 0.2591417387413852,
+          "normalized_adjacency_expectation": 0.9980944435046007,
+          "gap": 94101391.79382613,
+          "normalized_ground_residual": 5.574616116570887e-16
+        },
+        {
+          "J": 1000000000.0,
+          "shifted_ground_excess": -2986297920.7244344,
+          "defects_per_sheet": 1.4878663718988523,
+          "residual_fixed_points_per_sheet": 1.0061585499964376,
+          "flat_probability": 0.22572562040507907,
+          "normalized_adjacency_expectation": 0.9999814359798384,
+          "gap": 993904138.6868877,
+          "normalized_ground_residual": 9.40175195007665e-16
+        },
+        {
+          "J": 10000000000.0,
+          "shifted_ground_excess": -29986247876.46356,
+          "defects_per_sheet": 1.4987895109096456,
+          "residual_fixed_points_per_sheet": 1.00061189344058,
+          "flat_probability": 0.22257062578892184,
+          "normalized_adjacency_expectation": 0.9999998149444882,
+          "gap": 9993887312.226013,
+          "normalized_ground_residual": 1.1253257005761484e-15
+        }
+      ]
+    }
+  ],
+  "thermal_window": {
+    "illustration_width_units": "B*beta_N=.1logN, half of sheets close",
+    "controls": [
+      {
+        "n": 10,
+        "k": 5,
+        "uniform_log_upper": -4.787491742782047,
+        "width_scaled_beta": 0.2302585092994046,
+        "log_gibbs_upper": -2.484906649788001
+      },
+      {
+        "n": 100,
+        "k": 50,
+        "uniform_log_upper": -148.47776695177305,
+        "width_scaled_beta": 0.4605170185988092,
+        "log_gibbs_upper": -102.42606509189213
+      },
+      {
+        "n": 1000,
+        "k": 500,
+        "uniform_log_upper": -2611.330458460156,
+        "width_scaled_beta": 0.6907755278982137,
+        "log_gibbs_upper": -1920.5549305619425
+      },
+      {
+        "n": 10000,
+        "k": 5000,
+        "uniform_log_upper": -37591.14350887677,
+        "width_scaled_beta": 0.9210340371976184,
+        "log_gibbs_upper": -28380.803136900584
+      },
+      {
+        "n": 100000,
+        "k": 50000,
+        "uniform_log_upper": -490995.2430498563,
+        "width_scaled_beta": 1.151292546497023,
+        "log_gibbs_upper": -375865.988400154
+      }
+    ],
+    "exact_no_go": "beta_N=o(logN) gives vanishing singleton-closure density",
+    "exact_sufficient": "beta_N/logN\u2192infinity gives o(N) excess energy and Z\u00b3 local ordering"
+  },
+  "anchor_fixed_points_counterexample": {
+    "n": 45,
+    "identity_anchor_q": 0,
+    "uniform_A_over_N": 22.0,
+    "invalid_if_F_omitted_bound": 19.0
+  }
+}

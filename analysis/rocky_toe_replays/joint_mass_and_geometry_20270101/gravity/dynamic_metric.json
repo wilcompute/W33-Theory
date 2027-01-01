@@ -1,0 +1,129 @@
+{
+  "meshes": [
+    {
+      "L": 3,
+      "d": 2,
+      "cells": 9,
+      "active_rank": 8,
+      "direct_shift_generators": 36,
+      "all_face_edge_rank_one_maps": 162,
+      "nonincident_maps_by_shortest_path": 126,
+      "max_bipartite_distance": 5,
+      "sample_exact_commutators": 126,
+      "shift_envelope_dim": 64,
+      "metric_orbit_dim": 36,
+      "local_symmetric_metric_components": 27,
+      "generated_remote_map_support_distance": 1
+    },
+    {
+      "L": 5,
+      "d": 2,
+      "cells": 25,
+      "active_rank": 24,
+      "direct_shift_generators": 100,
+      "all_face_edge_rank_one_maps": 1250,
+      "nonincident_maps_by_shortest_path": 1150,
+      "max_bipartite_distance": 9,
+      "sample_exact_commutators": 250,
+      "shift_envelope_dim": 576,
+      "metric_orbit_dim": 300,
+      "local_symmetric_metric_components": 75,
+      "generated_remote_map_support_distance": 2
+    },
+    {
+      "L": 3,
+      "d": 3,
+      "cells": 27,
+      "active_rank": 52,
+      "direct_shift_generators": 324,
+      "all_face_edge_rank_one_maps": 6561,
+      "nonincident_maps_by_shortest_path": 6237,
+      "max_bipartite_distance": 9,
+      "sample_exact_commutators": 250,
+      "shift_envelope_dim": 2704,
+      "metric_orbit_dim": 1378,
+      "local_symmetric_metric_components": 162,
+      "generated_remote_map_support_distance": 1
+    },
+    {
+      "L": 4,
+      "d": 3,
+      "cells": 64,
+      "active_rank": 126,
+      "direct_shift_generators": 768,
+      "all_face_edge_rank_one_maps": 36864,
+      "nonincident_maps_by_shortest_path": 36096,
+      "max_bipartite_distance": 12,
+      "sample_exact_commutators": 250,
+      "shift_envelope_dim": 15876,
+      "metric_orbit_dim": 8001,
+      "local_symmetric_metric_components": 384,
+      "generated_remote_map_support_distance": 2
+    },
+    {
+      "L": 5,
+      "d": 3,
+      "cells": 125,
+      "active_rank": 248,
+      "direct_shift_generators": 1500,
+      "all_face_edge_rank_one_maps": 140625,
+      "nonincident_maps_by_shortest_path": 139125,
+      "max_bipartite_distance": 15,
+      "sample_exact_commutators": 250,
+      "shift_envelope_dim": 61504,
+      "metric_orbit_dim": 30876,
+      "local_symmetric_metric_components": 750,
+      "generated_remote_map_support_distance": 2
+    },
+    {
+      "L": 6,
+      "d": 3,
+      "cells": 216,
+      "active_rank": 430,
+      "direct_shift_generators": 2592,
+      "all_face_edge_rank_one_maps": 419904,
+      "nonincident_maps_by_shortest_path": 417312,
+      "max_bipartite_distance": 18,
+      "sample_exact_commutators": 250,
+      "shift_envelope_dim": 184900,
+      "metric_orbit_dim": 92665,
+      "local_symmetric_metric_components": 1296,
+      "generated_remote_map_support_distance": 3
+    }
+  ],
+  "dynamic_Hodge_controls": [
+    {
+      "r": 2,
+      "stress_derivative_residual": 5.329070518200751e-15,
+      "kinetic_invariant_residual": 0,
+      "exact_lie_checks": 20,
+      "exact_weak_moment_checks": 20,
+      "metric_evolution_constraint_residual": 9.947598300641403e-14
+    },
+    {
+      "r": 3,
+      "stress_derivative_residual": 1.2434497875801753e-14,
+      "kinetic_invariant_residual": 0,
+      "exact_lie_checks": 20,
+      "exact_weak_moment_checks": 20,
+      "metric_evolution_constraint_residual": 5.684341886080802e-14
+    },
+    {
+      "r": 5,
+      "stress_derivative_residual": 4.263256414560601e-14,
+      "kinetic_invariant_residual": 0,
+      "exact_lie_checks": 20,
+      "exact_weak_moment_checks": 20,
+      "metric_evolution_constraint_residual": 1.1368683772161603e-13
+    },
+    {
+      "r": 8,
+      "stress_derivative_residual": 1.5276668818842154e-13,
+      "kinetic_invariant_residual": 0,
+      "exact_lie_checks": 20,
+      "exact_weak_moment_checks": 20,
+      "metric_evolution_constraint_residual": 6.821210263296962e-13
+    }
+  ],
+  "fully_reduced_single_pair_dof": 1
+}

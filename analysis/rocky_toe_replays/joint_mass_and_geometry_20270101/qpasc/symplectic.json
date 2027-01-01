@@ -1,0 +1,155 @@
+[
+  {
+    "transports": [
+      {
+        "rank_difference": 1,
+        "scalar": "1/6",
+        "multiplicities": [
+          3,
+          6
+        ],
+        "cotransport_error": 3.6637359812630166e-15
+      },
+      {
+        "rank_difference": 2,
+        "scalar": "-1/4",
+        "multiplicities": [
+          3,
+          6
+        ],
+        "cotransport_error": 3.6637359812630166e-15
+      }
+    ],
+    "symplectic_parent_nullity": 9,
+    "positive_parent_gap": 0.05668934240362837,
+    "mass_block_residual": 1.7763568394002505e-15,
+    "q": 2,
+    "points": 15,
+    "lines": 35,
+    "isotropic_lines": 15,
+    "nonisotropic_lines": 20,
+    "primitive_dimension": 20,
+    "isotropic_compression": {
+      "1/3": 9,
+      "4/7": 1,
+      "1": 5
+    },
+    "nonisotropic_compression": {
+      "0": 5,
+      "3/7": 1,
+      "2/3": 9,
+      "1": 5
+    },
+    "central_projected_polar_spectrum": {
+      "0": 5,
+      "1/3": 9,
+      "4/7": 1,
+      "1": 5
+    },
+    "isolated_contrast_eigenvalue": "4/7",
+    "squared_selector_gap": 0.056689342403628114,
+    "contrast_residual": 1.2566871346510768e-16
+  },
+  {
+    "transports": [
+      {
+        "rank_difference": 1,
+        "scalar": "1/6",
+        "multiplicities": [
+          3,
+          6
+        ],
+        "cotransport_error": 2.220446049250313e-15
+      },
+      {
+        "rank_difference": 2,
+        "scalar": "-1/9",
+        "multiplicities": [
+          3,
+          6
+        ],
+        "cotransport_error": 2.220446049250313e-15
+      }
+    ],
+    "symplectic_parent_nullity": 9,
+    "positive_parent_gap": 0.03698224852070979,
+    "mass_block_residual": 1.7763568394002505e-15,
+    "q": 3,
+    "points": 40,
+    "lines": 130,
+    "isotropic_lines": 40,
+    "nonisotropic_lines": 90,
+    "primitive_dimension": 90,
+    "isotropic_compression": {
+      "1/2": 24,
+      "9/13": 1,
+      "1": 15
+    },
+    "nonisotropic_compression": {
+      "0": 15,
+      "4/13": 1,
+      "1/2": 24,
+      "1": 50
+    },
+    "central_projected_polar_spectrum": {
+      "0": 50,
+      "1/2": 24,
+      "9/13": 1,
+      "1": 15
+    },
+    "isolated_contrast_eigenvalue": "9/13",
+    "squared_selector_gap": 0.036982248520710054,
+    "contrast_residual": 1.8824747269678055e-16
+  },
+  {
+    "transports": [
+      {
+        "rank_difference": 1,
+        "scalar": "2/15",
+        "multiplicities": [
+          3,
+          6
+        ],
+        "cotransport_error": 2.1094237467877974e-15
+      },
+      {
+        "rank_difference": 2,
+        "scalar": "-1/25",
+        "multiplicities": [
+          3,
+          6
+        ],
+        "cotransport_error": 2.1094237467877974e-15
+      }
+    ],
+    "symplectic_parent_nullity": 9,
+    "positive_parent_gap": 0.019539831194357597,
+    "mass_block_residual": 3.197442310920451e-14,
+    "q": 5,
+    "points": 156,
+    "lines": 806,
+    "isotropic_lines": 156,
+    "nonisotropic_lines": 650,
+    "primitive_dimension": 650,
+    "isotropic_compression": {
+      "2/3": 90,
+      "25/31": 1,
+      "1": 65
+    },
+    "nonisotropic_compression": {
+      "0": 65,
+      "6/31": 1,
+      "1/3": 90,
+      "1": 494
+    },
+    "central_projected_polar_spectrum": {
+      "0": 494,
+      "2/3": 90,
+      "25/31": 1,
+      "1": 65
+    },
+    "isolated_contrast_eigenvalue": "25/31",
+    "squared_selector_gap": 0.019539831194357725,
+    "contrast_residual": 6.349064223622744e-16
+  }
+]

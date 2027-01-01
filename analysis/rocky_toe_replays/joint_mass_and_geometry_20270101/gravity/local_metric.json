@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "L": 3,
+      "dt": 0.025,
+      "duration": 0.5,
+      "max_gauss_residual": 9.992007221626409e-16,
+      "max_relative_energy_error": 0.00023438564393806806,
+      "max_metric_log_variation": 0.15614399800149326
+    },
+    {
+      "L": 3,
+      "dt": 0.0125,
+      "duration": 0.5,
+      "max_gauss_residual": 1.4432899320127035e-15,
+      "max_relative_energy_error": 5.865362513010428e-05,
+      "max_metric_log_variation": 0.15617800328784281
+    },
+    {
+      "L": 3,
+      "dt": 0.00625,
+      "duration": 0.5,
+      "max_gauss_residual": 1.949829186997931e-15,
+      "max_relative_energy_error": 1.46713808588255e-05,
+      "max_metric_log_variation": 0.15618650617881064
+    },
+    {
+      "L": 3,
+      "dt": 0.003125,
+      "duration": 0.5,
+      "max_gauss_residual": 2.456368441983159e-15,
+      "max_relative_energy_error": 3.6680569808295242e-06,
+      "max_metric_log_variation": 0.15618863199925143
+    },
+    {
+      "L": 5,
+      "dt": 0.025,
+      "duration": 0.5,
+      "max_gauss_residual": 1.1102230246251565e-15,
+      "max_relative_energy_error": 6.500064385402868e-05,
+      "max_metric_log_variation": 0.15412321813116325
+    },
+    {
+      "L": 5,
+      "dt": 0.0125,
+      "duration": 0.5,
+      "max_gauss_residual": 1.3877787807814457e-15,
+      "max_relative_energy_error": 1.632543236025074e-05,
+      "max_metric_log_variation": 0.15406257953979005
+    },
+    {
+      "L": 5,
+      "dt": 0.00625,
+      "duration": 0.5,
+      "max_gauss_residual": 2.3314683517128287e-15,
+      "max_relative_energy_error": 4.086054633682359e-06,
+      "max_metric_log_variation": 0.15404742833205756
+    },
+    {
+      "L": 5,
+      "dt": 0.003125,
+      "duration": 0.5,
+      "max_gauss_residual": 2.525757381022231e-15,
+      "max_relative_energy_error": 1.0218070692045557e-06,
+      "max_metric_log_variation": 0.15404364105691215
+    }
+  ],
+  "strong_refoliation_counterexamples": [
+    {
+      "L": 3,
+      "positive_lapse_pairs": 10,
+      "exact_nested_normal_values": [
+        1,
+        -137,
+        127,
+        -414,
+        -477,
+        268,
+        -582,
+        -140,
+        49,
+        238
+      ],
+      "nonzero_count": 10,
+      "maximum_absolute_nested_defect": 582,
+      "scope": "anchored scalar lapse, flat q=0, metric momentum=0; strong comparator identity only"
+    },
+    {
+      "L": 5,
+      "positive_lapse_pairs": 10,
+      "exact_nested_normal_values": [
+        374,
+        331,
+        279,
+        13,
+        253,
+        -511,
+        -156,
+        125,
+        611,
+        -319
+      ],
+      "nonzero_count": 10,
+      "maximum_absolute_nested_defect": 611,
+      "scope": "anchored scalar lapse, flat q=0, metric momentum=0; strong comparator identity only"
+    }
+  ],
+  "scope": "diagonal q metric, supplied quadratic DeWitt-signature kinetic and neighbor stiffness; not Einstein curvature"
+}
