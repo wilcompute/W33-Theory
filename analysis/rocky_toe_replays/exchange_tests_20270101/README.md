@@ -26,11 +26,11 @@ Call the height charges i,j and the colour and weak charges of the unique five a
 
 Let X_l be three orbit fields, D the symmetric E6 cubic, W the gauge Wilson operator and P the average of its five powers. Use unit local cubic coefficients in orbit coordinates. In addition to sum D(X_l,X_l,X_l)/6, try
 
-    c/2 sum over l,k D(P X_l, (1-W) X_k, (1-W^-1) X_k).
+    c/2 sum over l,k D(P X_l, (1-W) X_k, (1-W) X_k).
 
 This treats the Wilson operator as a fixed spurion, with a sum over orbit labels in the neutral leg. It is a new coupling between distinct orbits. It requires an actual nonlocal mechanism on the quotient. The averaging acts on gauge indices before cancellation by deck phases. Using the combined action on already invariant states would give zero. Ordinary heterotic cohomology alone supplies no such term. The equal pairing and normalization in orbit coordinates are further choices.
 
-The charged pair has opposite residues, so the multiplier is w(q)=2-2 cos(2 pi q/5). All three possible height slots are included. Set A=c w(x), B=c w(2x), and use basis vectors e,f,g for the neutral-height, charged-height and remaining orbits. Heights have unit magnitude in this example. With u=(1,1,1) the colour and weak 3 by 6 blocks are
+Correction from [the mediator replay](../exchange_mediators_20270101/README.md). The older inverse on the second charged leg gave an extra factor of minus cosine after symmetrization. The expression above now agrees with winding.py. The charged pair has opposite residues, so the multiplier is w(q)=2-2 cos(2 pi q/5). All three possible height slots are included. Set A=c w(x), B=c w(2x), and use basis vectors e,f,g for the neutral-height, charged-height and remaining orbits. Heights have unit magnitude in this example. With u=(1,1,1) the colour and weak 3 by 6 blocks are
 
     M_T = [ee^T + A I | ff^T]
     M_H = [ee^T       | (f+A u) f^T].
